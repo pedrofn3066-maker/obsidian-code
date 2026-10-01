@@ -2802,6 +2802,263 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 1º Às hipóteses de substituição do instrumento de contrato, aplica-se, no que couber, o disposto no art. 92 desta Lei.
 > § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais).
 
+### Garantias (arts. 96 a 102)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 96 — garantia:** a critério da autoridade competente, em cada caso, pode ser exigida, mediante previsão no edital, em obras, serviços e fornecimentos. § 1º: cabe ao <mark style="background:#fff88f">contratado</mark> optar por (I) caução em dinheiro ou em títulos da dívida pública escriturais (registro em sistema centralizado do Banco Central, avaliados por valor econômico); (II) seguro-garantia; (III) fiança bancária; (IV) título de capitalização de pagamento único, com resgate pelo valor total (Lei 14.770/2023). § 2º: na suspensão do contrato por ordem ou inadimplemento da Administração, o contratado fica desobrigado de renovar a garantia ou endossar a apólice até a ordem de reinício ou o adimplemento. § 3º: o edital fixa prazo mínimo de <span class="g-prazo">1 mês</span>, contado da homologação e anterior à assinatura, para prestar a garantia na modalidade seguro-garantia. *(Lei 14.133/2021, PDF p.3)*
+- **Arts. 97 e 98 — seguro-garantia e percentuais:** art. 97: o seguro-garantia garante o fiel cumprimento das obrigações, inclusive multas, prejuízos e indenizações; (I) a vigência da apólice é igual ou superior à do contrato e acompanha as modificações por endosso; (II) o seguro <mark style="background:#fff88f">continua em vigor mesmo sem o pagamento do prêmio</mark>; parágrafo único: nos contratos de execução continuada ou fornecimento contínuo, a apólice pode ser substituída na renovação ou no aniversário, mantidas as condições e as coberturas e sem período descoberto (ressalvado o art. 96, § 2º). Art. 98: a garantia pode ser de <span class="g-num">até 5%</span> do valor inicial do contrato, com majoração até <span class="g-num">10%</span>, justificada por análise da complexidade técnica e dos riscos; nos serviços e fornecimentos contínuos com vigência superior a 1 ano e nas prorrogações, usa-se o valor anual. *(PDF p.3)*
+- **Arts. 99 a 102 — grande vulto, liberação e retomada:** art. 99: em obras e serviços de engenharia de grande vulto, seguro-garantia com cláusula de retomada (art. 102) em até <span class="g-num">30%</span> do valor inicial. Art. 100: a garantia é liberada ou restituída após a fiel execução ou a extinção por <span class="g-cond">culpa exclusiva da Administração</span> e, se em dinheiro, atualizada monetariamente. Art. 101: nos contratos em que a Administração entrega bens dos quais o contratado fica depositário, o valor desses bens é acrescido ao da garantia. Art. 102: em obras e serviços de engenharia, o edital pode exigir seguro-garantia com a obrigação de a seguradora, no inadimplemento, <mark style="background:#fff88f">assumir a execução e concluir o objeto</mark>: firma o contrato e os aditivos como interveniente anuente (acesso às instalações, acompanhamento, auditoria técnica e contábil, esclarecimentos ao responsável técnico), recebe empenho em seu nome ou de quem indicar (com regularidade fiscal) e pode subcontratar a conclusão. Parágrafo único: se conclui o objeto, a seguradora fica isenta de pagar a importância segurada; se não assume a execução, paga a integralidade. *(PDF p.3)*
+
+> [!tip]- Lupa: garantias: 5%, 10%, 30% e a retomada
+> **A ideia em uma frase:** a garantia tem um teto-padrão, um teto majorado e um teto para grande vulto, e o seguro-garantia pode vir com cláusula de retomada.
+>
+> **Passo a passo:** (1) quem escolhe a modalidade (caução, seguro-garantia, fiança, título de capitalização) é o contratado (art. 96, § 1º); (2) até 5% do valor inicial; até 10% se justificado por análise da complexidade técnica e dos riscos (art. 98); (3) grande vulto: seguro-garantia com retomada de até 30% (art. 99); (4) retomada: a seguradora assume e conclui a obra; se concluir, não paga a importância segurada; se não assumir, paga a integralidade (art. 102, p.ú.); (5) seguro-garantia: prazo mínimo de 1 mês após a homologação para o contratado prestá-lo (art. 96, § 3º), vigência igual ou superior à do contrato e continuidade mesmo sem pagamento do prêmio (art. 97); (6) liberação após a fiel execução ou a extinção por culpa exclusiva da Administração (art. 100).
+>
+> **O erro clássico:** dizer que a Administração escolhe a modalidade, trocar 5%, 10% e 30%, achar que o seguro perde a validade se o prêmio não for pago, ou esquecer que a seguradora que conclui a obra fica isenta de pagar a importância segurada.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: o art. 58, § 4º, manda prestar a garantia de proposta nas modalidades do art. 96, § 1º.
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: seguro-garantia (LIV) e grande vulto (XXII), com o valor atualizado por decreto, que define o art. 99.
+> - [[P1 - Direito Administrativo#Disposições setoriais (arts. 40 a 52)]]: o art. 121, § 3º, I, repete a caução, a fiança e o seguro-garantia nas contratações com dedicação exclusiva de mão de obra.
+
+> [!quote]- Texto literal: Art. 96 (Lei 14.133/2021, PDF p.3)
+> Art. 96. A critério da autoridade competente, em cada caso, poderá ser exigida, mediante previsão no edital, prestação de garantia nas contratações de obras, serviços e fornecimentos.
+> § 1º Caberá ao contratado optar por uma das seguintes modalidades de garantia:
+> I - caução em dinheiro ou em títulos da dívida pública emitidos sob a forma escritural, mediante registro em sistema centralizado de liquidação e de custódia autorizado pelo Banco Central do Brasil, e avaliados por seus valores econômicos, conforme definido pelo Ministério da Economia;
+> II - seguro-garantia;
+> III - fiança bancária emitida por banco ou instituição financeira devidamente autorizada a operar no País pelo Banco Central do Brasil.
+> IV - título de capitalização custeado por pagamento único, com resgate pelo valor total.
+> § 2º Na hipótese de suspensão do contrato por ordem ou inadimplemento da Administração, o contratado ficará desobrigado de renovar a garantia ou de endossar a apólice de seguro até a ordem de reinício da execução ou o adimplemento pela Administração.
+> § 3º O edital fixará prazo mínimo de 1 (um) mês, contado da data de homologação da licitação e anterior à assinatura do contrato, para a prestação da garantia pelo contratado quando optar pela modalidade prevista no inciso II do § 1º deste artigo.
+
+> [!quote]- Texto literal: Art. 97 (Lei 14.133/2021, PDF p.3)
+> Art. 97. O seguro-garantia tem por objetivo garantir o fiel cumprimento das obrigações assumidas pelo contratado perante à Administração, inclusive as multas, os prejuízos e as indenizações decorrentes de inadimplemento, observadas as seguintes regras nas contratações regidas por esta Lei:
+> I - o prazo de vigência da apólice será igual ou superior ao prazo estabelecido no contrato principal e deverá acompanhar as modificações referentes à vigência deste mediante a emissão do respectivo endosso pela seguradora;
+> II - o seguro-garantia continuará em vigor mesmo se o contratado não tiver pago o prêmio nas datas convencionadas.
+> Parágrafo único. Nos contratos de execução continuada ou de fornecimento contínuo de bens e serviços, será permitida a substituição da apólice de seguro-garantia na data de renovação ou de aniversário, desde que mantidas as mesmas condições e coberturas da apólice vigente e desde que nenhum período fique descoberto, ressalvado o disposto no § 2º do art. 96 desta Lei.
+
+> [!quote]- Texto literal: Art. 98 (Lei 14.133/2021, PDF p.3)
+> Art. 98. Nas contratações de obras, serviços e fornecimentos, a garantia poderá ser de até 5% (cinco por cento) do valor inicial do contrato, autorizada a majoração desse percentual para até 10% (dez por cento), desde que justificada mediante análise da complexidade técnica e dos riscos envolvidos.
+> Parágrafo único. Nas contratações de serviços e fornecimentos contínuos com vigência superior a 1 (um) ano, assim como nas subsequentes prorrogações, será utilizado o valor anual do contrato para definição e aplicação dos percentuais previstos no caput deste artigo.
+
+> [!quote]- Texto literal: Art. 99 (Lei 14.133/2021, PDF p.3)
+> Art. 99. Nas contratações de obras e serviços de engenharia de grande vulto, poderá ser exigida a prestação de garantia, na modalidade seguro-garantia, com cláusula de retomada prevista no art. 102 desta Lei, em percentual equivalente a até 30% (trinta por cento) do valor inicial do contrato.
+
+> [!quote]- Texto literal: Art. 100 (Lei 14.133/2021, PDF p.3)
+> Art. 100. A garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato ou após a sua extinção por culpa exclusiva da Administração e, quando em dinheiro, atualizada monetariamente.
+
+> [!quote]- Texto literal: Art. 101 (Lei 14.133/2021, PDF p.3)
+> Art. 101. Nos casos de contratos que impliquem a entrega de bens pela Administração, dos quais o contratado ficará depositário, o valor desses bens deverá ser acrescido ao valor da garantia.
+
+> [!quote]- Texto literal: Art. 102 (Lei 14.133/2021, PDF p.3)
+> Art. 102. Na contratação de obras e serviços de engenharia, o edital poderá exigir a prestação da garantia na modalidade seguro-garantia e prever a obrigação de a seguradora, em caso de inadimplemento pelo contratado, assumir a execução e concluir o objeto do contrato, hipótese em que:
+> I - a seguradora deverá firmar o contrato, inclusive os aditivos, como interveniente anuente e poderá:
+> a) ter livre acesso às instalações em que for executado o contrato principal;
+> b) acompanhar a execução do contrato principal;
+> c) ter acesso a auditoria técnica e contábil;
+> d) requerer esclarecimentos ao responsável técnico pela obra ou pelo fornecimento;
+> II - a emissão de empenho em nome da seguradora, ou a quem ela indicar para a conclusão do contrato, será autorizada desde que demonstrada sua regularidade fiscal;
+> III - a seguradora poderá subcontratar a conclusão do contrato, total ou parcialmente.
+> Parágrafo único. Na hipótese de inadimplemento do contratado, serão observadas as seguintes disposições:
+> I - caso a seguradora execute e conclua o objeto do contrato, estará isenta da obrigação de pagar a importância segurada indicada na apólice;
+> II - caso a seguradora não assuma a execução do contrato, pagará a integralidade da importância segurada indicada na apólice.
+
+### Alocação de riscos e prerrogativas (arts. 103 e 104)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 103 — matriz de alocação de riscos:** o contrato <span class="g-cond">pode</span> identificar os riscos previstos e presumíveis e prever matriz que os aloque entre contratante e contratado (assumidos pelo setor público, pelo privado ou compartilhados). § 1º: a alocação considera a natureza do risco, o beneficiário das prestações e a capacidade de cada setor para melhor gerenciá-lo. § 2º: os riscos com cobertura de seguradoras são <mark style="background:#fff88f">preferencialmente transferidos ao contratado</mark>. § 3º: a alocação é quantificada para projetar os custos no valor estimado. § 4º: a matriz define o <mark style="background:#fff88f">equilíbrio econômico-financeiro inicial</mark> diante de eventos supervenientes e é observada na solução de pleitos. § 5º: atendidas as condições do contrato e da matriz, o equilíbrio é mantido e as partes renunciam aos pedidos de restabelecimento ligados aos riscos assumidos, <span class="g-cond">exceto</span> (I) alterações unilaterais da Administração (art. 124, I) e (II) aumento ou redução, por lei superveniente, dos tributos diretamente pagos pelo contratado em razão do contrato. § 6º: podem ser usados métodos e padrões de entidades públicas e privadas, e os ministérios e secretarias supervisores podem definir parâmetros. *(PDF p.3)*
+- **Art. 104 — prerrogativas da Administração:** (I) <mark style="background:#fff88f">modificar unilateralmente</mark> o contrato, para adequá-lo ao interesse público, respeitados os direitos do contratado; (II) <mark style="background:#fff88f">extingui-lo unilateralmente</mark>, nos casos da lei; (III) fiscalizar a execução; (IV) aplicar sanções motivadas pela inexecução total ou parcial; (V) ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto, em (a) risco à prestação de serviços essenciais e (b) necessidade de acautelar apuração administrativa de faltas contratuais, inclusive após a extinção. § 1º: <span class="g-cond">as cláusulas econômico-financeiras e monetárias não podem ser alteradas sem prévia concordância do contratado</span>. § 2º: na modificação unilateral do inciso I, as cláusulas econômico-financeiras são revistas para manter o equilíbrio. *(PDF p.3)*
+
+> [!tip]- Lupa: o que a matriz de riscos fixa e o que escapa dela
+> **A ideia em uma frase:** a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções.
+>
+> **Passo a passo:** (1) o art. 103 diz que o contrato **pode** prever a matriz (a obrigatoriedade vem do art. 22, § 3º: grande vulto, contratação integrada e semi-integrada); (2) a alocação considera a natureza do risco, o beneficiário e a capacidade de gerenciá-lo (§ 1º); (3) o risco segurado vai preferencialmente ao contratado (§ 2º); (4) a alocação é quantificada no valor estimado (§ 3º); (5) a matriz é o equilíbrio inicial (§ 4º); (6) cumpridas as condições, as partes renunciam a pedidos de restabelecimento sobre os riscos assumidos, **exceto** alteração unilateral da Administração (art. 124, I) e tributos diretos alterados por lei superveniente (§ 5º).
+>
+> **O erro clássico:** dizer que a renúncia alcança a alteração unilateral, esquecer a exceção dos tributos, transferir ao contratado todo risco por "preferência" (a preferência é só para os que têm cobertura de seguradora) ou tratar a matriz como sempre obrigatória (o caput diz "poderá").
+
+> [!tip]- Lupa: prerrogativas e seus limites (art. 104)
+> **A ideia em uma frase:** a Administração pode modificar, extinguir, fiscalizar, sancionar e ocupar, mas as cláusulas econômico-financeiras pertencem também ao contratado.
+>
+> **Passo a passo:** (1) modifica unilateralmente, respeitados os direitos do contratado, e extingue unilateralmente nos casos da lei (I e II); (2) fiscaliza e aplica sanções motivadas (III e IV); (3) ocupa provisoriamente bens, pessoal e serviços em duas hipóteses: risco a serviços essenciais e acautelamento da apuração de faltas, inclusive após a extinção (V); (4) limite: cláusulas econômico-financeiras e monetárias só mudam com a prévia concordância do contratado (§ 1º); (5) se a Administração modifica unilateralmente, revê essas cláusulas para manter o equilíbrio (§ 2º).
+>
+> **O erro clássico:** dizer que a alteração unilateral pode mexer na equação econômica sem revisão, que a ocupação provisória cabe fora das duas hipóteses do inciso V ou que as sanções dispensam motivação.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 22 (matriz no edital, obrigatória em grande vulto, integrada e semi-integrada) e a matriz do art. 6º, XXVII.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, IX, manda a matriz de risco constar do contrato; o art. 92, XI, trata do prazo para o pedido de restabelecimento do equilíbrio.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: a jurisprudência de empreitada por preço global e de contratação integrada (aditivos, risco do projeto básico) é o outro lado da matriz.
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 sobre alteração unilateral (#3897573, arts. 124 a 132) parte do art. 104, I, e do art. 103, § 5º, I, e é o assunto do próximo bloco.
+
+> [!quote]- Texto literal: Art. 103 (Lei 14.133/2021, PDF p.3)
+> Art. 103. O contrato poderá identificar os riscos contratuais previstos e presumíveis e prever matriz de alocação de riscos, alocando-os entre contratante e contratado, mediante indicação daqueles a serem assumidos pelo setor público ou pelo setor privado ou daqueles a serem compartilhados.
+> § 1º A alocação de riscos de que trata o caput deste artigo considerará, em compatibilidade com as obrigações e os encargos atribuídos às partes no contrato, a natureza do risco, o beneficiário das prestações a que se vincula e a capacidade de cada setor para melhor gerenciá-lo.
+> § 2º Os riscos que tenham cobertura oferecida por seguradoras serão preferencialmente transferidos ao contratado.
+> § 3º A alocação dos riscos contratuais será quantificada para fins de projeção dos reflexos de seus custos no valor estimado da contratação.
+> § 4º A matriz de alocação de riscos definirá o equilíbrio econômico-financeiro inicial do contrato em relação a eventos supervenientes e deverá ser observada na solução de eventuais pleitos das partes.
+> § 5º Sempre que atendidas as condições do contrato e da matriz de alocação de riscos, será considerado mantido o equilíbrio econômico-financeiro, renunciando as partes aos pedidos de restabelecimento do equilíbrio relacionados aos riscos assumidos, exceto no que se refere:
+> I - às alterações unilaterais determinadas pela Administração, nas hipóteses do inciso I do caput do art. 124 desta Lei;
+> II - ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato.
+> § 6º Na alocação de que trata o caput deste artigo, poderão ser adotados métodos e padrões usualmente utilizados por entidades públicas e privadas, e os ministérios e secretarias supervisores dos órgãos e das entidades da Administração Pública poderão definir os parâmetros e o detalhamento dos procedimentos necessários a sua identificação, alocação e quantificação financeira.
+
+> [!quote]- Texto literal: Art. 104 (Lei 14.133/2021, PDF p.3)
+> Art. 104. O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de:
+> I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado;
+> II - extingui-los, unilateralmente, nos casos especificados nesta Lei;
+> III - fiscalizar sua execução;
+> IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste;
+> V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de:
+> a) risco à prestação de serviços essenciais;
+> b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato.
+> § 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado.
+> § 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
+
+### Duração e execução dos contratos (arts. 105 a 123)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arts. 105 a 107 — duração dos contratos contínuos:** art. 105: a duração é a prevista no edital, observadas, na contratação e a cada exercício, a disponibilidade de créditos orçamentários e, se passar de 1 exercício, a previsão no plano plurianual; parágrafo único: os restos a pagar de contratos plurianuais não são cancelados automaticamente antes de encerrada a vigência, nem os de contratos rescindidos (art. 90, §§ 8º e 9º). Art. 106: contratos de até <span class="g-prazo">5 anos</span> para serviços e fornecimentos contínuos, com (I) atesto da autoridade da maior vantagem econômica da contratação plurianual, (II) atesto, no início e a cada exercício, de créditos orçamentários e da vantagem da manutenção e (III) opção da Administração de extinguir o contrato, sem ônus, sem créditos ou se não houver mais vantagem. § 1º: a extinção só ocorre na próxima data de aniversário e não em prazo inferior a <span class="g-prazo">2 meses</span> dela. § 2º: vale para aluguel de equipamentos e uso de programas de informática. Art. 107: os contratos contínuos podem ser prorrogados sucessivamente, respeitada a vigência máxima de <span class="g-prazo">10 anos</span>, com previsão em edital e atesto de que condições e preços permanecem vantajosos, permitidas a negociação e a extinção sem ônus. *(PDF p.3)*
+- **Arts. 108 a 114 — outras durações:** art. 108: até <span class="g-prazo">10 anos</span> nas hipóteses do art. 75, IV, "f" e "g", V, VI, XII e XVI. Art. 109: prazo <mark style="background:#fff88f">indeterminado</mark> quando a Administração for usuária de serviço público em regime de monopólio, com créditos comprovados a cada exercício. Art. 110: na contratação que gera receita e no contrato de eficiência: até <span class="g-prazo">10 anos</span> sem investimento e até <span class="g-prazo">35 anos</span> com investimento (benfeitorias permanentes a expensas do contratado, revertidas ao patrimônio público). Art. 111: no escopo predefinido, a vigência é <mark style="background:#fff88f">prorrogada automaticamente</mark> se o objeto não for concluído; se por culpa do contratado, há mora e sanções, ou a Administração opta pela extinção e pela continuidade da execução. Art. 112: os prazos desta lei não excluem os de lei especial. Art. 113: no fornecimento com serviço associado, a vigência máxima soma o fornecimento inicial ou a entrega da obra ao serviço de operação e manutenção, este limitado a <span class="g-prazo">5 anos</span> do recebimento (prorrogação pelo art. 107). Art. 114: operação continuada de sistemas estruturantes de TI, até <span class="g-prazo">15 anos</span>. *(PDF p.3)*
+- **Art. 115 — execução:** o contrato é executado fielmente, e cada parte responde pela inexecução. § 1º: é proibido à Administração <span class="g-cond">retardar imotivadamente</span> obra ou serviço, inclusive na posse de novo chefe do Poder Executivo ou de novo titular do órgão. § 4º: em engenharia, se o licenciamento ambiental é responsabilidade da Administração, a manifestação ou licença prévia é obtida <mark style="background:#fff88f">antes da divulgação do edital</mark>. § 5º: impedimento, ordem de paralisação ou suspensão prorrogam o cronograma automaticamente, por simples apostila. § 6º: em obras, paralisação por mais de <span class="g-prazo">1 mês</span> exige aviso público no sítio oficial e em placa na obra, com motivo, responsável e data prevista de reinício. § 7º: os textos são elaborados pela Administração. O PDF não traz os §§ 2º e 3º. *(PDF p.3)*
+- **Arts. 116 a 120 — reserva de cargos, fiscal, preposto e responsabilidade:** art. 116: durante toda a execução, o contratado cumpre a reserva de cargos (pessoa com deficiência, reabilitado, aprendiz) e comprova quando solicitado. Art. 117: a execução é acompanhada por 1 ou mais <mark style="background:#fff88f">fiscais do contrato</mark>, designados conforme o art. 7º, com possibilidade de contratar terceiros para assisti-los; § 1º: registro próprio das ocorrências; § 2º: informam aos superiores o que ultrapassar sua competência; § 3º: auxílio do jurídico e do controle interno; § 4º: o terceiro assume <span class="g-cond">responsabilidade civil objetiva</span> pela veracidade e precisão das informações, firma termo de confidencialidade e <span class="g-cond">não exerce atribuição própria e exclusiva de fiscal</span>, e a contratação não exime o fiscal, nos limites das informações recebidas. Art. 118: preposto aceito pela Administração no local da obra ou do serviço. Art. 119: o contratado repara, corrige, remove, reconstrói ou substitui, a suas expensas, o objeto com vícios, defeitos ou incorreções. Art. 120: o contratado responde pelos danos causados à Administração ou a terceiros, e a fiscalização <mark style="background:#fff88f">não exclui nem reduz</mark> essa responsabilidade. *(PDF p.3)*
+- **Art. 121 — encargos e responsabilidade da Administração:** <mark style="background:#fff88f">somente o contratado</mark> responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais. § 1º: a inadimplência não transfere o pagamento à Administração, não onera o objeto nem restringe a regularização e o uso das obras, ressalvado o § 2º. § 2º: <span class="g-cond">exclusivamente</span> na dedicação exclusiva de mão de obra, a Administração responde <mark style="background:#fff88f">solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas</mark>, se comprovada falha na fiscalização. § 3º: nessas contratações, edital ou contrato podem prever, entre outras medidas, (I) caução, fiança ou seguro-garantia com cobertura para verbas rescisórias; (II) pagamento condicionado à quitação trabalhista; (III) depósito em conta vinculada; (IV) pagamento direto das verbas trabalhistas, deduzido do contratado; (V) valores de férias, 13º, ausências legais e verbas rescisórias pagos ao contratado só no fato gerador. § 4º: a conta vinculada é <span class="g-cond">absolutamente impenhorável</span>. § 5º: o recolhimento previdenciário observa o art. 31 da Lei 8.212/1991. *(PDF p.3)*
+- **Arts. 122 e 123 — subcontratação e decisão sobre reclamações:** art. 122: o contratado pode subcontratar partes até o limite autorizado pela Administração, sem prejuízo de suas responsabilidades; § 1º: comprova a capacidade técnica do subcontratado; § 2º: regulamento ou edital podem vedar, restringir ou condicionar; § 3º: <span class="g-cond">vedada</span> a subcontratação de quem (ou cujos dirigentes) tenha vínculo ou parentesco até o 3º grau com dirigente ou agente da licitação, da fiscalização ou da gestão, com vedação expressa no edital. Art. 123: a Administração decide <mark style="background:#fff88f">explicitamente</mark> sobre todas as solicitações e reclamações da execução, ressalvadas as manifestamente impertinentes, protelatórias ou sem interesse; salvo prazo específico, decide em <span class="g-prazo">1 mês</span> após a instrução, prorrogável por igual período, motivadamente. *(PDF p.3)*
+
+**Quadro: duração dos contratos (arts. 105 a 114)**
+
+| Contrato | Duração | Artigo |
+| --- | --- | --- |
+| Serviços e fornecimentos contínuos (prazo do contrato) | até 5 anos; extinção sem ônus só no aniversário, com 2 meses | 106 |
+| Serviços e fornecimentos contínuos (com prorrogações) | vigência máxima de 10 anos | 107 |
+| Hipóteses do art. 75, IV "f" e "g", V, VI, XII e XVI | até 10 anos | 108 |
+| Usuária de serviço público em monopólio | indeterminado | 109 |
+| Gera receita ou eficiência, sem investimento | até 10 anos | 110, I |
+| Gera receita ou eficiência, com investimento | até 35 anos | 110, II |
+| Escopo predefinido | prorrogação automática enquanto não concluído | 111 |
+| Fornecimento e serviço associado | fornecimento inicial mais operação e manutenção de até 5 anos | 113 |
+| Sistemas estruturantes de TI | até 15 anos | 114 |
+
+> [!tip]- Lupa: duração dos contratos contínuos: 5 anos, 10 anos e 2 meses
+> **A ideia em uma frase:** o contrato contínuo começa com até 5 anos e a vigência máxima chega a 10 anos, com saída sem ônus da Administração em data certa.
+>
+> **Passo a passo:** (1) até 5 anos, com atesto da maior vantagem econômica, de créditos orçamentários no início e a cada exercício e da vantagem da manutenção (art. 106); (2) a Administração pode extinguir sem ônus se faltarem créditos ou vantagem, mas só no próximo aniversário e não em prazo inferior a 2 meses dele (§ 1º); (3) prorrogações sucessivas respeitam a vigência máxima de 10 anos, com previsão em edital e atesto de que condições e preços seguem vantajosos (art. 107); (4) vale para aluguel de equipamentos e programas de informática (§ 2º).
+>
+> **O erro clássico:** trocar 5 por 10 anos, permitir a extinção sem ônus a qualquer momento, esquecer a previsão em edital e o atesto de vantajosidade na prorrogação, ou confundir os 2 meses com o prazo de 1 mês para a Administração decidir do art. 123.
+
+> [!tip]- Lupa: fiscal do contrato × terceiro assistente (art. 117)
+> **A ideia em uma frase:** o fiscal decide e responde; o terceiro contratado só o assiste e responde pelas informações que dá.
+>
+> **Passo a passo:** (1) o fiscal é designado conforme os requisitos do art. 7º, registra as ocorrências e determina o que for necessário (§ 1º), informa os superiores sobre o que excede sua competência (§ 2º) e conta com o jurídico e o controle interno (§ 3º); (2) o terceiro assistente assume responsabilidade civil objetiva pelas informações, firma confidencialidade e não exerce atribuição própria e exclusiva de fiscal (§ 4º, I); (3) a contratação do terceiro não exime o fiscal, nos limites das informações recebidas (§ 4º, II); (4) a fiscalização não reduz a responsabilidade do contratado (art. 120).
+>
+> **O erro clássico:** atribuir ao terceiro funções próprias do fiscal, dizer que o terceiro contratado exime o fiscal, ou achar que a fiscalização da Administração transfere a ela a responsabilidade do contratado.
+
+> [!tip]- Lupa: responsabilidade pelos encargos: regra e exceção (art. 121)
+> **A ideia em uma frase:** a regra é que só o contratado paga os encargos; a exceção atinge a Administração apenas na dedicação exclusiva de mão de obra, e com falha de fiscalização.
+>
+> **Passo a passo:** (1) regra: somente o contratado responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais, e a inadimplência não onera o objeto nem a regularização das obras (§ 1º); (2) exceção (§ 2º): só nas contratações de serviços contínuos com dedicação exclusiva de mão de obra, a Administração responde solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas, se comprovada falha na fiscalização; (3) medidas de proteção do § 3º: garantia, pagamento condicionado à quitação, conta vinculada, pagamento direto e valores só no fato gerador; (4) a conta vinculada é absolutamente impenhorável (§ 4º). Exemplo ilustrativo (sem lastro): num contrato de vigilância com dedicação exclusiva, o órgão que ignora a falta de recolhimento das verbas dos vigilantes e não fiscaliza responde pelos encargos previdenciários (solidariamente) e pelos trabalhistas (subsidiariamente).
+>
+> **O erro clássico:** dizer que a Administração responde sempre, inverter solidária e subsidiária, aplicar o § 2º a contratos sem dedicação exclusiva, esquecer a falha de fiscalização comprovada ou tratar a conta vinculada como penhorável.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os bullets de terceirização (art. 121, § 3º, responsabilidade subsidiária e Tema 725) ficam acima, e a regra do art. 121, §§ 2º e 3º, é a mesma.
+> - [[P1 - Direito Administrativo#Disposições setoriais (arts. 40 a 52)]]: o art. 48 (terceirização, vedações à Administração e ao contratado) e o art. 50 (comprovação trabalhista e do FGTS) são o desenho prévio do art. 121; a dedicação exclusiva é o art. 6º, XVI.
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: o fiscal do art. 117 é designado conforme os requisitos do art. 7º, com apoio do jurídico e do controle interno (art. 8º, § 3º).
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: a reserva de cargos do art. 116 é a cláusula do art. 92, XVII; a subcontratação do art. 122 se liga à qualificação técnica do art. 67, § 9º.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o licenciamento do art. 115, § 4º, e do art. 25, §§ 5º e 6º; o prazo de 1 mês do art. 123 é diferente dos 2 meses do art. 106, § 1º.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o parentesco até o 3º grau do art. 122, § 3º, é o do art. 14, IV, e o do art. 48, parágrafo único.
+
+> [!quote]- Texto literal: Art. 105 (Lei 14.133/2021, PDF p.3)
+> Art. 105. A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
+> Parágrafo único. Não serão objeto de cancelamento automático os restos a pagar vinculados a contratos de duração plurianual, senão depois de encerrada a vigência destes, nem os vinculados a contratos rescindidos, nos casos dos §§ 8º e 9º do art. 90 desta Lei.
+
+> [!quote]- Texto literal: Art. 106 (Lei 14.133/2021, PDF p.3)
+> Art. 106. A Administração poderá celebrar contratos com prazo de até 5 (cinco) anos nas hipóteses de serviços e fornecimentos contínuos, observadas as seguintes diretrizes:
+> I - a autoridade competente do órgão ou entidade contratante deverá atestar a maior vantagem econômica vislumbrada em razão da contratação plurianual;
+> II - a Administração deverá atestar, no início da contratação e de cada exercício, a existência de créditos orçamentários vinculados à contratação e a vantagem em sua manutenção;
+> III - a Administração terá a opção de extinguir o contrato, sem ônus, quando não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato não mais lhe oferece vantagem.
+> § 1º A extinção mencionada no inciso III do caput deste artigo ocorrerá apenas na próxima data de aniversário do contrato e não poderá ocorrer em prazo inferior a 2 (dois) meses, contado da referida data.
+> § 2º Aplica-se o disposto neste artigo ao aluguel de equipamentos e à utilização de programas de informática.
+
+> [!quote]- Texto literal: Art. 107 (Lei 14.133/2021, PDF p.3)
+> Art. 107. Os contratos de serviços e fornecimentos contínuos poderão ser prorrogados sucessivamente, respeitada a vigência máxima decenal, desde que haja previsão em edital e que a autoridade competente ateste que as condições e os preços permanecem vantajosos para a Administração, permitida a negociação com o contratado ou a extinção contratual sem ônus para qualquer das partes.
+
+> [!quote]- Texto literal: Art. 108 (Lei 14.133/2021, PDF p.3)
+> Art. 108. A Administração poderá celebrar contratos com prazo de até 10 (dez) anos nas hipóteses previstas nas alíneas “f” e “g” do inciso IV e nos incisos V, VI, XII e XVI do caput do art. 75 desta Lei.
+
+> [!quote]- Texto literal: Art. 109 (Lei 14.133/2021, PDF p.3)
+> Art. 109. A Administração poderá estabelecer a vigência por prazo indeterminado nos contratos em que seja usuária de serviço público oferecido em regime de monopólio, desde que comprovada, a cada exercício financeiro, a existência de créditos orçamentários vinculados à contratação.
+
+> [!quote]- Texto literal: Art. 110 (Lei 14.133/2021, PDF p.3)
+> Art. 110. Na contratação que gere receita e no contrato de eficiência que gere economia para a Administração, os prazos serão de:
+> I - até 10 (dez) anos, nos contratos sem investimento;
+> II - até 35 (trinta e cinco) anos, nos contratos com investimento, assim considerados aqueles que impliquem a elaboração de benfeitorias permanentes, realizadas exclusivamente a expensas do contratado, que serão revertidas ao patrimônio da Administração Pública ao término do contrato.
+
+> [!quote]- Texto literal: Art. 111 (Lei 14.133/2021, PDF p.3)
+> Art. 111. Na contratação que previr a conclusão de escopo predefinido, o prazo de vigência será automaticamente prorrogado quando seu objeto não for concluído no período firmado no contrato.
+> Parágrafo único. Quando a não conclusão decorrer de culpa do contratado:
+> I - o contratado será constituído em mora, aplicáveis a ele as respectivas sanções administrativas;
+> II - a Administração poderá optar pela extinção do contrato e, nesse caso, adotará as medidas admitidas em lei para a continuidade da execução contratual.
+
+> [!quote]- Texto literal: Art. 112 (Lei 14.133/2021, PDF p.3)
+> Art. 112. Os prazos contratuais previstos nesta Lei não excluem nem revogam os prazos contratuais previstos em lei especial.
+
+> [!quote]- Texto literal: Art. 113 (Lei 14.133/2021, PDF p.3)
+> Art. 113. O contrato firmado sob o regime de fornecimento e prestação de serviço associado terá sua vigência máxima definida pela soma do prazo relativo ao fornecimento inicial ou à entrega da obra com o prazo relativo ao serviço de operação e manutenção, este limitado a 5 (cinco) anos contados da data de recebimento do objeto inicial, autorizada a prorrogação na forma do art. 107 desta Lei.
+
+> [!quote]- Texto literal: Art. 114 (Lei 14.133/2021, PDF p.3)
+> Art. 114. O contrato que previr a operação continuada de sistemas estruturantes de tecnologia da informação poderá ter vigência máxima de 15 (quinze) anos.
+
+> [!quote]- Texto literal: Art. 115 (Lei 14.133/2021, PDF p.3)
+> Art. 115. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas desta Lei, e cada parte responderá pelas consequências de sua inexecução total ou parcial.
+> § 1º É proibido à Administração retardar imotivadamente a execução de obra ou serviço, ou de suas parcelas, inclusive na hipótese de posse do respectivo chefe do Poder Executivo ou de novo titular no órgão ou entidade contratante.
+> § 4º Nas contratações de obras e serviços de engenharia, sempre que a responsabilidade pelo licenciamento ambiental for da Administração, a manifestação prévia ou licença prévia, quando cabíveis, deverão ser obtidas antes da divulgação do edital.
+> § 5º Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias mediante simples apostila.
+> § 6º Nas contratações de obras, verificada a ocorrência do disposto no § 5º deste artigo por mais de 1 (um) mês, a Administração deverá divulgar, em sítio eletrônico oficial e em placa a ser afixada em local da obra de fácil visualização pelos cidadãos, aviso público de obra paralisada, com o motivo e o responsável pela inexecução temporária do objeto do contrato e a data prevista para o reinício da sua execução.
+> § 7º Os textos com as informações de que trata o § 6º deste artigo deverão ser elaborados pela Administração.
+
+> [!quote]- Texto literal: Art. 116 (Lei 14.133/2021, PDF p.3)
+> Art. 116. Ao longo de toda a execução do contrato, o contratado deverá cumprir a reserva de cargos prevista em lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem como as reservas de cargos previstas em outras normas específicas.
+> Parágrafo único. Sempre que solicitado pela Administração, o contratado deverá comprovar o cumprimento da reserva de cargos a que se refere o caput deste artigo, com a indicação dos empregados que preencherem as referidas vagas.
+
+> [!quote]- Texto literal: Art. 117 (Lei 14.133/2021, PDF p.3)
+> Art. 117. A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei, ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-los com informações pertinentes a essa atribuição.
+> § 1º O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, determinando o que for necessário para a regularização das faltas ou dos defeitos observados.
+> § 2º O fiscal do contrato informará a seus superiores, em tempo hábil para a adoção das medidas convenientes, a situação que demandar decisão ou providência que ultrapasse sua competência.
+> § 3º O fiscal do contrato será auxiliado pelos órgãos de assessoramento jurídico e de controle interno da Administração, que deverão dirimir dúvidas e subsidiá-lo com informações relevantes para prevenir riscos na execução contratual.
+> § 4º Na hipótese da contratação de terceiros prevista no caput deste artigo, deverão ser observadas as seguintes regras:
+> I - a empresa ou o profissional contratado assumirá responsabilidade civil objetiva pela veracidade e pela precisão das informações prestadas, firmará termo de compromisso de confidencialidade e não poderá exercer atribuição própria e exclusiva de fiscal de contrato;
+> II - a contratação de terceiros não eximirá de responsabilidade o fiscal do contrato, nos limites das informações recebidas do terceiro contratado.
+
+> [!quote]- Texto literal: Art. 118 (Lei 14.133/2021, PDF p.3)
+> Art. 118. O contratado deverá manter preposto aceito pela Administração no local da obra ou do serviço para representá-lo na execução do contrato.
+
+> [!quote]- Texto literal: Art. 119 (Lei 14.133/2021, PDF p.3)
+> Art. 119. O contratado será obrigado a reparar, corrigir, remover, reconstruir ou substituir, a suas expensas, no total ou em parte, o objeto do contrato em que se verificarem vícios, defeitos ou incorreções resultantes de sua execução ou de materiais nela empregados.
+
+> [!quote]- Texto literal: Art. 120 (Lei 14.133/2021, PDF p.3)
+> Art. 120. O contratado será responsável pelos danos causados diretamente à Administração ou a terceiros em razão da execução do contrato, e não excluirá nem reduzirá essa responsabilidade a fiscalização ou o acompanhamento pelo contratante.
+
+> [!quote]- Texto literal: Art. 121 (Lei 14.133/2021, PDF p.3)
+> Art. 121. Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato.
+> § 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo.
+> § 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
+> § 3º Nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento de obrigações trabalhistas pelo contratado, a Administração, mediante disposição em edital ou em contrato, poderá, entre outras medidas:
+> I - exigir caução, fiança bancária ou contratação de seguro-garantia com cobertura para verbas rescisórias inadimplidas;
+> II - condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas relativas ao contrato;
+> III - efetuar o depósito de valores em conta vinculada;
+> IV - em caso de inadimplemento, efetuar diretamente o pagamento das verbas trabalhistas, que serão deduzidas do pagamento devido ao contratado;
+> V - estabelecer que os valores destinados a férias, a décimo terceiro salário, a ausências legais e a verbas rescisórias dos empregados do contratado que participarem da execução dos serviços contratados serão pagos pelo contratante ao contratado somente na ocorrência do fato gerador.
+> § 4º Os valores depositados na conta vinculada a que se refere o inciso III do § 3º deste artigo são absolutamente impenhoráveis.
+> § 5º O recolhimento das contribuições previdenciárias observará o disposto no art. 31 da Lei nº 8.212, de 24 de julho de 1991.
+
+> [!quote]- Texto literal: Art. 122 (Lei 14.133/2021, PDF p.3)
+> Art. 122. Na execução do contrato e sem prejuízo das responsabilidades contratuais e legais, o contratado poderá subcontratar partes da obra, do serviço ou do fornecimento até o limite autorizado, em cada caso, pela Administração.
+> § 1º O contratado apresentará à Administração documentação que comprove a capacidade técnica do subcontratado, que será avaliada e juntada aos autos do processo correspondente.
+> § 2º ou edital de licitação poderão vedar, restringir ou estabelecer condições para a subcontratação.
+> § 3º Será vedada a subcontratação de pessoa física ou jurídica, se aquela ou os dirigentes desta mantiverem vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou se deles forem cônjuge, companheiro ou parente em linha reta, colateral, ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação.
+
+> [!quote]- Texto literal: Art. 123 (Lei 14.133/2021, PDF p.3)
+> Art. 123. A Administração terá o dever de explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à execução dos contratos regidos por esta Lei, ressalvados os requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do contrato.
+> Parágrafo único. Salvo disposição legal ou cláusula contratual que estabeleça prazo específico, concluída a instrução do requerimento, a Administração terá o prazo de 1 (um) mês para decidir, admitida a prorrogação motivada por igual período.
+
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
