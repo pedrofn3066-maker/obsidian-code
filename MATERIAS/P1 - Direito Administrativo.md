@@ -3373,6 +3373,341 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 150 (Lei 14.133/2021, PDF p.3)
 > Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.
 
+### Meios alternativos de resolução de controvérsias (arts. 151 a 154)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arts. 151 a 154:** nas contratações da lei podem ser usados meios alternativos de prevenção e resolução de controvérsias, <mark style="background:#fff88f">notadamente a conciliação, a mediação, o comitê de resolução de disputas e a arbitragem</mark>. Parágrafo único do art. 151: valem para controvérsias sobre <span class="g-cond">direitos patrimoniais disponíveis</span>, como o restabelecimento do equilíbrio econômico-financeiro, o inadimplemento de obrigações contratuais por qualquer das partes e o cálculo de indenizações. Art. 152: a arbitragem é <mark style="background:#fff88f">sempre de direito</mark> e observa o princípio da <mark style="background:#fff88f">publicidade</mark>. Art. 153: os contratos podem ser aditados para permitir a adoção desses meios. Art. 154: a escolha dos árbitros, dos colegiados arbitrais e dos comitês de resolução de disputas segue critérios isonômicos, técnicos e transparentes. *(Lei 14.133/2021, PDF p.4)*
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Hipóteses de extinção dos contratos (arts. 137 a 139)]]: o art. 138, II e III, prevê a extinção consensual (conciliação, mediação, comitê de resolução de disputas) e a determinada por decisão arbitral.
+> - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o restabelecimento do equilíbrio (art. 124, II, "d"; arts. 130 e 131) é uma das controvérsias do art. 151, parágrafo único.
+
+> [!quote]- Texto literal: Art. 151 (Lei 14.133/2021, PDF p.4)
+> Art. 151. Nas contratações regidas por esta Lei, poderão ser utilizados meios alternativos de prevenção e resolução de controvérsias, notadamente a conciliação, a mediação, o comitê de resolução de disputas e a arbitragem.
+> Parágrafo único. Será aplicado o disposto no caput deste artigo às controvérsias relacionadas a direitos patrimoniais disponíveis, como as questões relacionadas ao restabelecimento do equilíbrio econômico-financeiro do contrato, ao inadimplemento de obrigações contratuais por quaisquer das partes e ao cálculo de indenizações.
+
+> [!quote]- Texto literal: Art. 152 (Lei 14.133/2021, PDF p.4)
+> Art. 152. A arbitragem será sempre de direito e observará o princípio da publicidade.
+
+> [!quote]- Texto literal: Art. 153 (Lei 14.133/2021, PDF p.4)
+> Art. 153. Os contratos poderão ser aditados para permitir a adoção dos meios alternativos de resolução de controvérsias.
+
+> [!quote]- Texto literal: Art. 154 (Lei 14.133/2021, PDF p.4)
+> Art. 154. O processo de escolha dos árbitros, dos colegiados arbitrais e dos comitês de resolução de disputas observará critérios isonômicos, técnicos e transparentes.
+
+### Infrações e sanções administrativas (arts. 155 a 163)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 155 — as 12 infrações:** o licitante ou o contratado responde por (I) inexecução parcial; (II) inexecução parcial com grave dano à Administração, aos serviços públicos ou ao interesse coletivo; (III) inexecução total; (IV) não entregar a documentação exigida no certame; (V) não manter a proposta, salvo fato superveniente justificado; (VI) não celebrar o contrato ou não entregar a documentação da contratação, quando convocado dentro da validade da proposta; (VII) retardar a execução ou a entrega sem justificativa; (VIII) <mark style="background:#fff88f">declaração ou documentação falsa</mark>; (IX) <mark style="background:#fff88f">fraudar a licitação</mark> ou o contrato; (X) comportar-se de modo inidôneo ou cometer fraude; (XI) praticar atos ilícitos para frustrar a licitação; (XII) praticar ato lesivo do art. 5º da Lei 12.846/2013. *(PDF p.4)*
+- **Art. 156 — as 4 sanções:** (I) advertência; (II) multa; (III) impedimento de licitar e contratar; (IV) declaração de inidoneidade. § 1º: na aplicação, consideram-se a natureza e a gravidade, as peculiaridades do caso, as agravantes e atenuantes, os danos à Administração e a implantação ou o aperfeiçoamento de programa de integridade. § 2º: a advertência só é aplicada pela infração do art. 155, I, quando não se justificar penalidade mais grave. § 3º: a multa, calculada na forma do edital ou do contrato, não pode ser inferior a <span class="g-num">0,5%</span> nem superior a <span class="g-num">30%</span> do valor do contrato (licitado ou de contratação direta) e vale para qualquer infração do art. 155. § 4º: o impedimento vale para as infrações II, III, IV, V, VI e VII, quando não se justificar penalidade mais grave, e impede de licitar e contratar na Administração direta e indireta <span class="g-cond">do ente que aplicou</span>, pelo prazo máximo de <span class="g-prazo">3 anos</span>. § 5º: a inidoneidade vale para as infrações VIII, IX, X, XI e XII, e para as II a VII que justifiquem sanção mais grave que o impedimento, e impede de licitar e contratar na Administração direta e indireta de <span class="g-cond">todos os entes federativos</span>, por no mínimo <span class="g-prazo">3 anos</span> e no máximo <span class="g-prazo">6 anos</span>. § 6º: a inidoneidade é precedida de análise jurídica e, no Poder Executivo, é de <mark style="background:#fff88f">competência exclusiva</mark> de ministro de Estado, secretário estadual ou secretário municipal (e, em autarquia ou fundação, da autoridade máxima da entidade); nos demais Poderes, MP e Defensoria, de autoridade de nível equivalente. § 7º: advertência, impedimento e inidoneidade podem ser cumulados com a multa. § 8º: se a multa e as indenizações superarem o pagamento devido ao contratado, a diferença é descontada da garantia ou cobrada judicialmente. § 9º: as sanções não excluem, em hipótese alguma, a reparação integral do dano. *(PDF p.4)*
+- **Arts. 157 a 159 — defesa, processo e prescrição:** art. 157: na multa, a defesa é facultada no prazo de <span class="g-prazo">15 dias úteis</span> da intimação. Art. 158: o impedimento e a inidoneidade exigem <mark style="background:#fff88f">processo de responsabilização</mark>, conduzido por comissão de <span class="g-num">2 ou mais servidores estáveis</span> (ou empregados públicos dos quadros permanentes, preferencialmente com no mínimo 3 anos de serviço), que intima o licitante ou contratado para defesa escrita e especificação de provas em <span class="g-prazo">15 dias úteis</span>; § 2º: alegações finais em <span class="g-prazo">15 dias úteis</span> se deferidas novas provas; § 3º: indeferem-se, em decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas; § 4º: a prescrição é de <span class="g-prazo">5 anos</span>, contados da <span class="g-cond">ciência da infração pela Administração</span>, <span class="g-cond">interrompida</span> pela instauração do processo, <span class="g-cond">suspensa</span> pelo acordo de leniência da Lei 12.846 e por decisão judicial que inviabilize a apuração. Art. 159: os atos que são também atos lesivos da Lei 12.846/2013 são apurados e julgados conjuntamente, nos mesmos autos, no rito e pela autoridade da Lei 12.846. *(PDF p.4)*
+- **Arts. 160 a 163:** art. 160: a personalidade jurídica pode ser <mark style="background:#fff88f">desconsiderada</mark> quando usada com abuso do direito para facilitar, encobrir ou dissimular os ilícitos da lei ou para provocar confusão patrimonial, e os efeitos das sanções alcançam administradores e sócios com poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo coligada ou controlada, com contraditório, ampla defesa e análise jurídica. Art. 161: os órgãos informam e atualizam, em <span class="g-prazo">15 dias úteis</span> da aplicação, os dados das sanções para o **Ceis** e o **Cnep**; o Executivo regulamenta a soma de sanções de contratos distintos. Art. 162: o atraso injustificado sujeita à multa de mora, que a Administração pode converter em compensatória e extinguir unilateralmente o contrato, com outras sanções. Art. 163: a <mark style="background:#fff88f">reabilitação</mark> perante a própria autoridade que aplicou a penalidade exige, <span class="g-cond">cumulativamente</span>, (I) reparação integral do dano; (II) pagamento da multa; (III) <span class="g-prazo">1 ano</span> da aplicação, no impedimento, ou <span class="g-prazo">3 anos</span>, na inidoneidade; (IV) cumprimento das condições do ato punitivo; (V) análise jurídica prévia; parágrafo único: nas infrações VIII e XII, a reabilitação exige programa de integridade. *(PDF p.4)*
+
+**Quadro: as 4 sanções (art. 156)**
+
+| Sanção | Infrações do art. 155 | Prazo ou limite | Alcance e competência |
+| --- | --- | --- | --- |
+| I Advertência | só a do inciso I, se não justificar sanção mais grave (§ 2º) | — | — |
+| II Multa | qualquer infração (§ 3º) | 0,5% a 30% do valor do contrato | defesa em 15 dias úteis (art. 157) |
+| III Impedimento de licitar e contratar | II, III, IV, V, VI e VII, se não justificar sanção mais grave (§ 4º) | até 3 anos | Administração direta e indireta do ente que aplicou |
+| IV Declaração de inidoneidade | VIII, IX, X, XI e XII, e II a VII que justifiquem mais que o impedimento (§ 5º) | 3 a 6 anos | todos os entes; competência exclusiva de ministro ou secretário, com análise jurídica (§ 6º) |
+
+> [!tip]- Lupa: qual sanção para qual infração (art. 156)
+> **A ideia em uma frase:** as quatro sanções formam uma escala: advertência para o menos grave, multa para qualquer infração, impedimento até 3 anos no ente e inidoneidade de 3 a 6 anos em todos os entes.
+>
+> **Passo a passo:** (1) advertência: só a inexecução parcial (art. 155, I), quando não couber sanção mais grave; (2) multa: 0,5% a 30% do valor do contrato, por qualquer infração; (3) impedimento: infrações II a VII, no máximo 3 anos, na Administração direta e indireta do ente que aplicou; (4) inidoneidade: infrações VIII a XII (falsidade, fraude, comportamento inidôneo, atos ilícitos, ato lesivo da Lei 12.846), ou II a VII que justifiquem sanção mais grave; 3 a 6 anos, em todos os entes, por autoridade de competência exclusiva e com análise jurídica; (5) advertência, impedimento e inidoneidade podem ser cumulados com multa (§ 7º); (6) a sanção não exclui a reparação integral do dano (§ 9º), e a multa e as indenizações que superarem o pagamento devido saem da garantia ou são cobradas judicialmente (§ 8º). Exemplo ilustrativo (sem lastro): apresentar atestado falso numa licitação é infração VIII, sujeita a inidoneidade; entregar parte do objeto com atraso injustificado é infração VII, sujeita a impedimento ou multa.
+>
+> **O erro clássico:** trocar o teto do impedimento (3 anos) pela faixa da inidoneidade (3 a 6 anos), dizer que o impedimento vale em todos os entes, aplicar advertência a qualquer infração, fixar multa acima de 30% ou abaixo de 0,5%, ou achar que as sanções dispensam a reparação do dano.
+
+> [!tip]- Lupa: prazos do processo de responsabilização e a prescrição (arts. 157 a 159)
+> **A ideia em uma frase:** a multa tem defesa simples, e o impedimento e a inidoneidade exigem processo com comissão, mas os prazos são os mesmos 15 dias úteis.
+>
+> **Passo a passo:** (1) multa: defesa em 15 dias úteis da intimação (art. 157); (2) impedimento e inidoneidade: processo de responsabilização, comissão de 2 ou mais servidores estáveis, defesa escrita e provas em 15 dias úteis, alegações finais em 15 dias úteis se houver novas provas (art. 158); (3) são indeferidas, em decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas (§ 3º); (4) prescrição de 5 anos da ciência da infração pela Administração; interrompida pela instauração do processo; suspensa pelo acordo de leniência e por decisão judicial (§ 4º); (5) se o ato é também lesivo da Lei 12.846, apura-se e julga-se em conjunto, nos mesmos autos (art. 159).
+>
+> **O erro clássico:** usar 10 dias úteis, comissão de um só servidor, contar a prescrição da prática da infração (é da ciência pela Administração) ou trocar interrupção (instauração) por suspensão.
+
+> [!tip]- Lupa: reabilitação (art. 163)
+> **A ideia em uma frase:** reabilitar o sancionado exige cinco requisitos cumulativos, com prazos diferentes para impedimento e inidoneidade.
+>
+> **Passo a passo:** (1) perante a própria autoridade que aplicou a penalidade; (2) reparação integral do dano; (3) pagamento da multa; (4) 1 ano da aplicação, no impedimento, ou 3 anos, na inidoneidade; (5) cumprimento das condições do ato punitivo; (6) análise jurídica prévia, com posicionamento conclusivo; (7) nas infrações dos incisos VIII e XII do art. 155 (declaração falsa e ato lesivo da Lei 12.846), exige-se também programa de integridade. Os dados da sanção vão ao Ceis e ao Cnep em 15 dias úteis (art. 161).
+>
+> **O erro clássico:** tratar os requisitos como alternativos, trocar 1 ano por 3 (ou o contrário), dispensar a análise jurídica ou esquecer o programa de integridade nas infrações de declaração falsa e de ato lesivo.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 14, III, impede de disputar quem está impedido por sanção, e o § 1º estende o impedimento a quem atua para burlá-la.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 91, § 4º, manda consultar o Ceis e o Cnep antes de formalizar ou prorrogar o contrato.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o programa de integridade do art. 25, § 4º (grande vulto) conversa com o art. 156, § 1º, V, e o art. 163, parágrafo único.
+> - [[P1 - Direito Administrativo#Hipóteses de extinção dos contratos (arts. 137 a 139)]]: o art. 139 (execução da garantia, retenção de créditos) e o art. 162 (multa de mora convertida em compensatória e extinção unilateral).
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: heading ainda vazio; o art. 155, XII, e o art. 159 remetem aos atos lesivos e ao rito da Lei 12.846.
+> - [[2026-09-03 S5 Direito Administrativo]]: o caderno de 03/09 tinha "Infrações e sanções adm (14.133)" entre os erros a revisar.
+
+> [!quote]- Texto literal: Art. 155 (Lei 14.133/2021, PDF p.4)
+> Art. 155. O licitante ou o contratado será responsabilizado administrativamente pelas seguintes infrações:
+> I - dar causa à inexecução parcial do contrato;
+> II - dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo;
+> III - dar causa à inexecução total do contrato;
+> IV - deixar de entregar a documentação exigida para o certame;
+> V - não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+> VI - não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado dentro do prazo de validade de sua proposta;
+> VII - ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+> VIII - apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a execução do contrato;
+> IX - fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+> X - comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+> XI - praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+> XII - praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+> [!quote]- Texto literal: Art. 156 (Lei 14.133/2021, PDF p.4)
+> Art. 156. Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções:
+> I - advertência;
+> II - multa;
+> III - impedimento de licitar e contratar;
+> IV - declaração de inidoneidade para licitar ou contratar.
+> § 1º Na aplicação das sanções serão considerados:
+> I - a natureza e a gravidade da infração cometida;
+> II - as peculiaridades do caso concreto;
+> III - as circunstâncias agravantes ou atenuantes;
+> IV - os danos que dela provierem para a Administração Pública;
+> V - a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.
+> § 2º A sanção prevista no inciso I do caput deste artigo será aplicada exclusivamente pela infração administrativa prevista no inciso I do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave.
+> § 3º A sanção prevista no inciso II do caput deste artigo, calculada na forma do edital ou do contrato, não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado com contratação direta e será aplicada ao responsável por qualquer das infrações administrativas previstas no art. 155 desta Lei.
+> § 4º A sanção prevista no inciso III do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos.
+> § 5º A sanção prevista no inciso IV do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos VIII, IX, X, XI e XII do caput do art. 155 desta Lei, bem como pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do referido artigo que justifiquem a imposição de penalidade mais grave que a sanção referida no § 4º deste artigo, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos.
+> § 6º A sanção estabelecida no inciso IV do caput deste artigo será precedida de análise jurídica e observará as seguintes regras:
+> I - quando aplicada por órgão do Poder Executivo, será de competência exclusiva de ministro de Estado, de secretário estadual ou de secretário municipal e, quando aplicada por autarquia ou fundação, será de competência exclusiva da autoridade máxima da entidade;
+> II - quando aplicada por órgãos dos Poderes Legislativo e Judiciário, pelo Ministério Público e pela Defensoria Pública no desempenho da função administrativa, será de competência exclusiva de autoridade de nível hierárquico equivalente às autoridades referidas no inciso I deste parágrafo, na forma de regulamento.
+> § 7º As sanções previstas nos incisos I, III e IV do caput deste artigo poderão ser aplicadas cumulativamente com a prevista no inciso II do caput deste artigo.
+> § 8º Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento eventualmente devido pela Administração ao contratado, além da perda desse valor, a diferença será descontada da garantia prestada ou será cobrada judicialmente.
+> § 9º A aplicação das sanções previstas no caput deste artigo não exclui, em hipótese alguma, a obrigação de reparação integral do dano causado à Administração Pública.
+
+> [!quote]- Texto literal: Art. 157 (Lei 14.133/2021, PDF p.4)
+> Art. 157. Na aplicação da sanção prevista no inciso II do caput do art. 156 desta Lei, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de sua intimação.
+
+> [!quote]- Texto literal: Art. 158 (Lei 14.133/2021, PDF p.4)
+> Art. 158. A aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei requererá a instauração de processo de responsabilização, a ser conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+> § 1º Em órgão ou entidade da Administração Pública cujo quadro funcional não seja formado de servidores estatutários, a comissão a que se refere o caput deste artigo será composta de 2 (dois) ou mais empregados públicos pertencentes aos seus quadros permanentes, preferencialmente com, no mínimo, 3 (três) anos de tempo de serviço no órgão ou entidade.
+> § 2º Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+> § 3º Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
+> § 4º A prescrição ocorrerá em 5 (cinco) anos, contados da ciência da infração pela Administração, e será:
+> I - interrompida pela instauração do processo de responsabilização a que se refere o caput deste artigo;
+> II - suspensa pela celebração de acordo de leniência previsto na Lei nº 12.846, de 1º de agosto de 2013;
+> III - suspensa por decisão judicial que inviabilize a conclusão da apuração administrativa.
+
+> [!quote]- Texto literal: Art. 159 (Lei 14.133/2021, PDF p.4)
+> Art. 159. Os atos previstos como infrações administrativas nesta Lei ou em outras leis de licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846, de 1º de agosto de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade competente definidos na referida Lei.
+> Parágrafo único. (VETADO).
+
+> [!quote]- Texto literal: Art. 160 (Lei 14.133/2021, PDF p.4)
+> Art. 160. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+
+> [!quote]- Texto literal: Art. 161 (Lei 14.133/2021, PDF p.4)
+> Art. 161. Os órgãos e entidades dos Poderes Executivo, Legislativo e Judiciário de todos os entes federativos deverão, no prazo máximo 15 (quinze) dias úteis, contado da data de aplicação da sanção, informar e manter atualizados os dados relativos às sanções por eles aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e Suspensas (Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep), instituídos no âmbito do Poder Executivo federal.
+> Parágrafo único. Para fins de aplicação das sanções previstas nos incisos I, II, III e IV do caput do art. 156 desta Lei, o Poder Executivo regulamentará a forma de cômputo e as consequências da soma de diversas sanções aplicadas a uma mesma empresa e derivadas de contratos distintos.
+
+> [!quote]- Texto literal: Art. 162 (Lei 14.133/2021, PDF p.4)
+> Art. 162. O atraso injustificado na execução do contrato sujeitará o contratado a multa de mora, na forma prevista em edital ou em contrato.
+> Parágrafo único. A aplicação de multa de mora não impedirá que a Administração a converta em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras sanções previstas nesta Lei.
+
+> [!quote]- Texto literal: Art. 163 (Lei 14.133/2021, PDF p.4)
+> Art. 163. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que aplicou a penalidade, exigidos, cumulativamente:
+> I - reparação integral do dano causado à Administração Pública;
+> II - pagamento da multa;
+> III - transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de impedimento de licitar e contratar, ou de 3 (três) anos da aplicação da penalidade, no caso de declaração de inidoneidade;
+> IV - cumprimento das condições de reabilitação definidas no ato punitivo;
+> V - análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste artigo.
+> Parágrafo único. A sanção pelas infrações previstas nos incisos VIII e XII do caput do art. 155 desta Lei exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável.
+
+### Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arts. 164 e 165 — impugnação, recurso e reconsideração:** art. 164: qualquer pessoa pode impugnar o edital ou pedir esclarecimento, protocolando até <span class="g-prazo">3 dias úteis antes</span> da abertura; a resposta é divulgada em até <span class="g-prazo">3 dias úteis</span>, limitada ao último dia útil anterior à abertura. Art. 165: cabem (I) <mark style="background:#fff88f">recurso em 3 dias úteis</mark>, da intimação ou da ata, contra (a) deferimento ou indeferimento de pré-qualificação ou de inscrição em registro cadastral, alteração ou cancelamento; (b) julgamento das propostas; (c) habilitação ou inabilitação; (d) anulação ou revogação da licitação; (e) extinção do contrato por ato unilateral e escrito da Administração; e (II) pedido de reconsideração em <span class="g-prazo">3 dias úteis</span>, contra ato de que não caiba recurso hierárquico. § 1º (nas alíneas b e c): a <span class="g-cond">intenção de recorrer é manifestada imediatamente, sob pena de preclusão</span>; o prazo das razões conta da ata de habilitação ou inabilitação (ou da ata de julgamento, se houve inversão de fases, art. 17, § 1º); a apreciação é em <mark style="background:#fff88f">fase única</mark>. § 2º: o recurso vai à autoridade que editou o ato, que reconsidera em <span class="g-prazo">3 dias úteis</span> ou o encaminha à autoridade superior, que decide em até <span class="g-prazo">10 dias úteis</span>. § 3º: o acolhimento invalida apenas ato insuscetível de aproveitamento. § 4º: contrarrazões no mesmo prazo. § 5º: assegurada vista dos elementos indispensáveis à defesa. *(PDF p.4)*
+- **Arts. 166 a 168 — recursos contra sanções e efeito suspensivo:** art. 166: da advertência, da multa e do impedimento cabe recurso em <span class="g-prazo">15 dias úteis</span> da intimação, dirigido à autoridade que decidiu, que reconsidera em <span class="g-prazo">5 dias úteis</span> ou o encaminha à autoridade superior, que decide em até <span class="g-prazo">20 dias úteis</span>. Art. 167: da <mark style="background:#fff88f">declaração de inidoneidade</mark> cabe <span class="g-cond">apenas pedido de reconsideração</span>, em <span class="g-prazo">15 dias úteis</span>, decidido em até <span class="g-prazo">20 dias úteis</span>. Art. 168: o recurso e o pedido de reconsideração têm <mark style="background:#fff88f">efeito suspensivo</mark> até a decisão final; a autoridade é auxiliada pelo assessoramento jurídico. *(PDF p.4)*
+
+**Quadro: recursos e prazos (arts. 164 a 168)**
+
+| Ato | Via | Prazo | Reconsideração | Decisão superior |
+| --- | --- | --- | --- | --- |
+| Edital | impugnação ou esclarecimento | até 3 dias úteis antes da abertura | — | resposta em até 3 dias úteis |
+| Pré-qualificação, registro cadastral, julgamento, habilitação, anulação ou revogação, extinção unilateral | recurso | 3 dias úteis | 3 dias úteis | 10 dias úteis |
+| Ato sem recurso hierárquico | pedido de reconsideração | 3 dias úteis | — | — |
+| Advertência, multa e impedimento | recurso | 15 dias úteis | 5 dias úteis | 20 dias úteis |
+| Inidoneidade | só pedido de reconsideração | 15 dias úteis | — | 20 dias úteis |
+
+> [!tip]- Lupa: recursos: 3, 10, 15 e 20 dias úteis
+> **A ideia em uma frase:** o recurso comum tem prazos curtos (3 e 10 dias úteis), o das sanções tem prazos longos (15, 5 e 20), e a inidoneidade só admite reconsideração.
+>
+> **Passo a passo:** (1) impugnar o edital ou pedir esclarecimento: até 3 dias úteis antes da abertura; a resposta sai em até 3 dias úteis, limitada ao último dia útil antes da abertura (art. 164); (2) recurso em 3 dias úteis contra pré-qualificação, registro cadastral, julgamento, habilitação, anulação ou revogação e extinção unilateral; nas alíneas b e c, a intenção de recorrer é imediata, sob pena de preclusão, e a apreciação é em fase única (art. 165, § 1º); (3) a autoridade reconsidera em 3 dias úteis ou remete à superior, que decide em até 10 dias úteis (§ 2º); (4) sanções I, II e III: recurso em 15 dias úteis, reconsideração em 5, decisão em até 20 (art. 166); (5) inidoneidade: só pedido de reconsideração em 15 dias úteis, decidido em até 20 (art. 167); (6) todos têm efeito suspensivo (art. 168).
+>
+> **O erro clássico:** usar 5 dias úteis no recurso comum, deixar a intenção de recorrer para depois, admitir recurso hierárquico contra a inidoneidade (só reconsideração) ou dizer que o recurso não suspende o ato.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: as hipóteses do recurso (julgamento, habilitação, anulação, revogação) são as do art. 71, e as fases são as do art. 17, § 1º.
+> - [[P1 - Direito Administrativo#Instrumentos auxiliares (arts. 78 a 88)]]: o recurso contra a pré-qualificação e o registro cadastral (art. 165, I, a) se liga aos arts. 80 e 87 a 88.
+> - [[P1 - Direito Administrativo#Hipóteses de extinção dos contratos (arts. 137 a 139)]]: a extinção unilateral (art. 138, I) é recorrível (art. 165, I, e).
+> - [[P1 - Direito Administrativo#Infrações e sanções administrativas (arts. 155 a 163)]]: os recursos dos arts. 166 e 167 são contra as sanções do art. 156.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 13 (publicidade) e o art. 17 explicam as atas de que partem os prazos.
+
+> [!quote]- Texto literal: Art. 164 (Lei 14.133/2021, PDF p.4)
+> Art. 164. Qualquer pessoa é parte legítima para impugnar edital de licitação por irregularidade na aplicação desta Lei ou para solicitar esclarecimento sobre os seus termos, devendo protocolar o pedido até 3 (três) dias úteis antes da data de abertura do certame.
+> Parágrafo único. A resposta à impugnação ou ao pedido de esclarecimento será divulgada em sítio eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do certame.
+
+> [!quote]- Texto literal: Art. 165 (Lei 14.133/2021, PDF p.4)
+> Art. 165. Dos atos da Administração decorrentes da aplicação desta Lei cabem:
+> I - recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de:
+> a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em registro cadastral, sua alteração ou cancelamento;
+> b) julgamento das propostas;
+> c) ato de habilitação ou inabilitação de licitante;
+> d) anulação ou revogação da licitação;
+> e) extinção do contrato, quando determinada por ato unilateral e escrito da Administração;
+> II - pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data de intimação, relativamente a ato do qual não caiba recurso hierárquico.
+> § 1º Quanto ao recurso apresentado em virtude do disposto nas alíneas “b” e “c” do inciso I do caput deste artigo, serão observadas as seguintes disposições:
+> I - a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão, e o prazo para apresentação das razões recursais previsto no inciso I do caput deste artigo será iniciado na data de intimação ou de lavratura da ata de habilitação ou inabilitação ou, na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 desta Lei, da ata de julgamento;
+> II - a apreciação dar-se-á em fase única.
+> § 2º O recurso de que trata o inciso I do caput deste artigo será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 3 (três) dias úteis, encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+> § 3º O acolhimento do recurso implicará invalidação apenas de ato insuscetível de aproveitamento.
+> § 4º O prazo para apresentação de contrarrazões será o mesmo do recurso e terá início na data de intimação pessoal ou de divulgação da interposição do recurso.
+> § 5º Será assegurado ao licitante vista dos elementos indispensáveis à defesa de seus interesses.
+
+> [!quote]- Texto literal: Art. 166 (Lei 14.133/2021, PDF p.4)
+> Art. 166. Da aplicação das sanções previstas nos incisos I, II e III do caput do art. 156 desta Lei caberá recurso no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+> Parágrafo único. O recurso de que trata o caput deste artigo será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar no prazo de 5 (cinco) dias úteis, encaminhará o recurso com sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de 20 (vinte) dias úteis, contado do recebimento dos autos.
+
+> [!quote]- Texto literal: Art. 167 (Lei 14.133/2021, PDF p.4)
+> Art. 167. Da aplicação da sanção prevista no inciso IV do caput do art. 156 desta Lei caberá apenas pedido de reconsideração, que deverá ser apresentado no prazo de 15 (quinze) dias úteis, contado da data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu recebimento.
+
+> [!quote]- Texto literal: Art. 168 (Lei 14.133/2021, PDF p.4)
+> Art. 168. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que sobrevenha decisão final da autoridade competente.
+> Parágrafo único. Na elaboração de suas decisões, a autoridade competente será auxiliada pelo órgão de assessoramento jurídico, que deverá dirimir dúvidas e subsidiá-la com as informações necessárias.
+
+### Controle das contratações (arts. 169 a 173)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 169 — linhas de defesa:** as contratações se submetem a práticas contínuas e permanentes de gestão de riscos e controle preventivo (inclusive por tecnologia da informação), ao controle social e às linhas de defesa: (I) <mark style="background:#fff88f">1ª linha</mark>: servidores e empregados públicos, agentes de licitação e autoridades da estrutura de governança do órgão; (II) <mark style="background:#fff88f">2ª linha</mark>: unidades de assessoramento jurídico e de controle interno <span class="g-cond">do próprio órgão</span>; (III) <mark style="background:#fff88f">3ª linha</mark>: o <mark style="background:#fff88f">órgão central de controle interno da Administração e o tribunal de contas</mark>. § 1º: a implementação é responsabilidade da alta administração, considerados custos e benefícios, com medidas que promovam relações íntegras e confiáveis e o resultado mais vantajoso. § 2º: os órgãos de controle têm <span class="g-cond">acesso irrestrito</span> a documentos e informações, inclusive os classificados pela LAI, e o órgão com quem se compartilhou informação sigilosa passa a ser corresponsável pelo sigilo. § 3º: os integrantes das linhas de defesa, ao constatarem (I) simples impropriedade formal, adotam medidas de saneamento e de mitigação de riscos (aperfeiçoar controles, capacitar); (II) irregularidade que configure dano à Administração, apuram as infrações (com segregação de funções e individualização das condutas) e remetem cópias ao Ministério Público. *(PDF p.4)*
+- **Arts. 170 a 173:** art. 170: os órgãos de controle adotam critérios de <mark style="background:#fff88f">oportunidade, materialidade, relevância e risco</mark> e consideram as razões dos órgãos e os resultados obtidos; § 1º: as razões são encaminhadas até a conclusão da instrução e não são desentranhadas; § 2º: a omissão de informações não impede as deliberações nem retarda os prazos; § 3º: desconsideram-se documentos impertinentes ou protelatórios; § 4º: qualquer licitante, contratado ou pessoa pode representar aos órgãos de controle. Art. 171: na fiscalização, (I) oportunidade de manifestação dos gestores sobre propostas de impacto significativo; (II) procedimentos objetivos e imparciais e relatórios fundamentados nas evidências; (III) definição de objetivos nos regimes de preço global, integral, semi-integrada e integrada, com conformidade do preço global ao mercado. § 1º: ao <mark style="background:#fff88f">suspender cautelarmente</mark> a licitação, o tribunal de contas se pronuncia sobre o mérito em <span class="g-prazo">25 dias úteis</span>, do recebimento das informações, prorrogáveis <span class="g-cond">uma única vez</span>, definindo as causas e como o interesse público (objetos essenciais ou emergência) será atendido. § 2º: intimado, o órgão informa as medidas, presta informações e apura responsabilidade em <span class="g-prazo">10 dias úteis</span>, admitida prorrogação. § 3º: a decisão define as medidas de saneamento ou determina a anulação. § 4º: o descumprimento enseja responsabilidade e reparação ao erário. Art. 172: vetado. Art. 173: os tribunais de contas promovem, por suas escolas de contas, capacitação dos servidores e empregados das funções essenciais. *(PDF p.4)*
+
+**Quadro: as três linhas de defesa (art. 169)**
+
+| Linha | Quem integra | Macete |
+| --- | --- | --- |
+| 1ª | servidores e empregados públicos, agentes de licitação e autoridades da governança do órgão ou entidade | quem executa a contratação |
+| 2ª | unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade | quem a assessora por dentro |
+| 3ª | órgão central de controle interno da Administração e tribunal de contas | quem controla de fora |
+
+> [!tip]- Lupa: as três linhas de defesa e o que cada uma faz (art. 169)
+> **A ideia em uma frase:** o controle das contratações é em camadas: quem executa, quem assessora por dentro e quem controla de fora.
+>
+> **Passo a passo:** (1) 1ª linha: servidores, empregados, agentes de licitação e autoridades da governança do órgão; (2) 2ª linha: assessoria jurídica e controle interno do próprio órgão; (3) 3ª linha: órgão central de controle interno e tribunal de contas; (4) a alta administração implementa as práticas (§ 1º); (5) os órgãos de controle têm acesso irrestrito, inclusive a documentos classificados, e quem recebe informação sigilosa passa a ser corresponsável pelo sigilo (§ 2º); (6) simples impropriedade formal: saneamento e mitigação de riscos; dano à Administração: apuração das infrações e remessa ao Ministério Público (§ 3º). Contratados não integram nenhuma linha.
+>
+> **O erro clássico:** trocar as linhas (o seu erro de 01/10 marcou a 1ª no lugar da 3ª), incluir os contratados entre as linhas, dizer que o controle não alcança documentos sigilosos ou tratar simples impropriedade formal como infração a punir.
+
+> [!tip]- Lupa: suspensão cautelar pelo tribunal de contas (art. 171)
+> **A ideia em uma frase:** o tribunal de contas pode suspender a licitação cautelarmente, mas precisa decidir o mérito em prazo certo, e o órgão tem prazo para responder.
+>
+> **Passo a passo:** (1) suspensão cautelar: o tribunal julga o mérito em 25 dias úteis do recebimento das informações, prorrogáveis uma única vez, e define as causas e como o interesse público será atendido em objetos essenciais ou emergência (§ 1º); (2) o órgão intimado informa as medidas, presta as informações e apura a responsabilidade em 10 dias úteis, admitida prorrogação (§ 2º); (3) a decisão de mérito define as medidas de saneamento ou determina a anulação (§ 3º); (4) o descumprimento do § 2º gera responsabilidade e reparação do erário (§ 4º).
+>
+> **O erro clássico:** trocar 25 por 10 dias úteis (ou o contrário), admitir prorrogações sucessivas, esquecer que o tribunal define como o interesse público será atendido ou dizer que o órgão pode ignorar a ordem de suspensão.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o controle externo pelo tribunal de contas (3ª linha) e o seu erro de 24/09 sobre sustar ato ou contrato.
+> - [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]]: a competência do tribunal de contas na CF.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 24, I (o sigilo do orçamento não prevalece para os órgãos de controle) é o acesso irrestrito do art. 169, § 2º.
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: o art. 7º, § 2º (jurídico e controle interno) e o art. 8º, § 3º (apoio dos órgãos de assessoramento jurídico e de controle interno) são a 2ª linha.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 11, parágrafo único (governança e gestão de riscos da alta administração) é o § 1º do art. 169.
+> - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o § 2º do art. 169 prevê o acesso de controle a documentos classificados pela LAI.
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 (#3360901) marcou a 1ª linha (alternativa A) no lugar da 3ª (alternativa B).
+
+> [!quote]- Texto literal: Art. 169 (Lei 14.133/2021, PDF p.4)
+> Art. 169. As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estar subordinadas ao controle social, sujeitar-se-ão às seguintes linhas de defesa:
+> I - primeira linha de defesa, integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade;
+> II - segunda linha de defesa, integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade;
+> III - terceira linha de defesa, integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.
+> § 1º Na forma de regulamento, a implementação das práticas a que se refere o caput deste artigo será de responsabilidade da alta administração do órgão ou entidade e levará em consideração os custos e os benefícios decorrentes de sua implementação, optando-se pelas medidas que promovam relações íntegras e confiáveis, com segurança jurídica para todos os envolvidos, e que produzam o resultado mais vantajoso para a Administração, com eficiência, eficácia e efetividade nas contratações públicas.
+> § 2º Para a realização de suas atividades, os órgãos de controle deverão ter acesso irrestrito aos documentos e às informações necessárias à realização dos trabalhos, inclusive aos documentos classificados pelo órgão ou entidade nos termos da Lei nº 12.527, de 18 de novembro de 2011, e o órgão de controle com o qual foi compartilhada eventual informação sigilosa tornar-se-á corresponsável pela manutenção do seu sigilo.
+> § 3º Os integrantes das linhas de defesa a que se referem os incisos I, II e III do caput deste artigo observarão o seguinte:
+> I - quando constatarem simples impropriedade formal, adotarão medidas para o seu saneamento e para a mitigação de riscos de sua nova ocorrência, preferencialmente com o aperfeiçoamento dos controles preventivos e com a capacitação dos agentes públicos responsáveis;
+> II - quando constatarem irregularidade que configure dano à Administração, sem prejuízo das medidas previstas no inciso I deste § 3º, adotarão as providências necessárias para a apuração das infrações administrativas, observadas a segregação de funções e a necessidade de individualização das condutas, bem como remeterão ao Ministério Público competente cópias dos documentos cabíveis para a apuração dos ilícitos de sua competência.
+
+> [!quote]- Texto literal: Art. 170 (Lei 14.133/2021, PDF p.4)
+> Art. 170. Os órgãos de controle adotarão, na fiscalização dos atos previstos nesta Lei, critérios de oportunidade, materialidade, relevância e risco e considerarão as razões apresentadas pelos órgãos e entidades responsáveis e os resultados obtidos com a contratação, observado o disposto no § 3º do art. 169 desta Lei.
+> § 1º As razões apresentadas pelos órgãos e entidades responsáveis deverão ser encaminhadas aos órgãos de controle até a conclusão da fase de instrução do processo e não poderão ser desentranhadas dos autos.
+> § 2º A omissão na prestação das informações não impedirá as deliberações dos órgãos de controle nem retardará a aplicação de qualquer de seus prazos de tramitação e de deliberação.
+> § 3º Os órgãos de controle desconsiderarão os documentos impertinentes, meramente protelatórios ou de nenhum interesse para o esclarecimento dos fatos.
+> § 4º Qualquer licitante, contratado ou pessoa física ou jurídica poderá representar aos órgãos de controle interno ou ao tribunal de contas competente contra irregularidades na aplicação desta Lei.
+
+> [!quote]- Texto literal: Art. 171 (Lei 14.133/2021, PDF p.4)
+> Art. 171. Na fiscalização de controle será observado o seguinte:
+> I - viabilização de oportunidade de manifestação aos gestores sobre possíveis propostas de encaminhamento que terão impacto significativo nas rotinas de trabalho dos órgãos e entidades fiscalizados, a fim de que eles disponibilizem subsídios para avaliação prévia da relação entre custo e benefício dessas possíveis proposições;
+> II - adoção de procedimentos objetivos e imparciais e elaboração de relatórios tecnicamente fundamentados, baseados exclusivamente nas evidências obtidas e organizados de acordo com as normas de auditoria do respectivo órgão de controle, de modo a evitar que interesses pessoais e interpretações tendenciosas interfiram na apresentação e no tratamento dos fatos levantados;
+> III - definição de objetivos, nos regimes de empreitada por preço global, empreitada integral, contratação semi-integrada e contratação integrada, atendidos os requisitos técnicos, legais, orçamentários e financeiros, de acordo com as finalidades da contratação, devendo, ainda, ser perquirida a conformidade do preço global com os parâmetros de mercado para o objeto contratado, considerada inclusive a dimensão geográfica.
+> § 1º Ao suspender cautelarmente o processo licitatório, o tribunal de contas deverá pronunciar-se definitivamente sobre o mérito da irregularidade que tenha dado causa à suspensão no prazo de 25 (vinte e cinco) dias úteis, contado da data do recebimento das informações a que se refere o § 2º deste artigo, prorrogável por igual período uma única vez, e definirá objetivamente:
+> I - as causas da ordem de suspensão;
+> II - o modo como será garantido o atendimento do interesse público obstado pela suspensão da licitação, no caso de objetos essenciais ou de contratação por emergência.
+> § 2º Ao ser intimado da ordem de suspensão do processo licitatório, o órgão ou entidade deverá, no prazo de 10 (dez) dias úteis, admitida a prorrogação:
+> I - informar as medidas adotadas para cumprimento da decisão;
+> II - prestar todas as informações cabíveis;
+> III - proceder à apuração de responsabilidade, se for o caso.
+> § 3º A decisão que examinar o mérito da medida cautelar a que se refere o § 1º deste artigo deverá definir as medidas necessárias e adequadas, em face das alternativas possíveis, para o saneamento do processo licitatório, ou determinar a sua anulação.
+> § 4º O descumprimento do disposto no § 2º deste artigo ensejará a apuração de responsabilidade e a obrigação de reparação do prejuízo causado ao erário.
+
+> [!quote]- Texto literal: Art. 172 (Lei 14.133/2021, PDF p.4)
+> Art. 172. (VETADO).
+
+> [!quote]- Texto literal: Art. 173 (Lei 14.133/2021, PDF p.4)
+> Art. 173. Os tribunais de contas deverão, por meio de suas escolas de contas, promover eventos de capacitação para os servidores efetivos e empregados públicos designados para o desempenho das funções essenciais à execução desta Lei, incluídos cursos presenciais e a distância, redes de aprendizagem, seminários e congressos sobre contratações públicas.
+
+### Portal Nacional de Contratações Públicas (arts. 174 e 175)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 174 — PNCP:** sítio eletrônico oficial para (I) <mark style="background:#fff88f">divulgação centralizada e obrigatória</mark> dos atos exigidos pela lei e (II) <mark style="background:#fff88f">realização facultativa</mark> das contratações por órgãos e entidades dos três Poderes de todos os entes. § 1º: é gerido pelo **Comitê Gestor da Rede Nacional de Contratações Públicas**, presidido por representante indicado pelo Presidente da República e composto de <span class="g-num">3 representantes da União</span>, <span class="g-num">2 dos Estados e do DF</span> (indicados pelo Conselho Nacional de Secretários de Estado da Administração) e <span class="g-num">2 dos Municípios</span> (indicados pela Confederação Nacional de Municípios). § 2º: conterá, entre outras, (I) planos de contratação anuais; (II) catálogos eletrônicos de padronização; (III) editais de credenciamento e de pré-qualificação, avisos de contratação direta, editais de licitação e anexos; (IV) atas de registro de preços; (V) contratos e aditivos; (VI) notas fiscais eletrônicas. § 3º: oferece, entre outras, (I) registro cadastral unificado; (II) painel de preços, banco de preços em saúde e base nacional de notas fiscais; (III) planejamento e gerenciamento de contratações, com o cadastro de atesto de cumprimento de obrigações (art. 88, § 4º); (IV) sessões públicas eletrônicas; (V) acesso ao Ceis e ao Cnep; (VI) gestão compartilhada com a sociedade da execução do contrato (mensagens, acompanhamento de obras, comunicação com a população e relatório final); (VII) o Sicx. § 3º-A: as funcionalidades são os sistemas do Poder Executivo federal. § 4º: o PNCP adota dados abertos e observa a LAI. *(PDF p.4; § 3º, VII, e § 3º-A pela Lei 15.266/2025)*
+- **Art. 175:** os entes podem instituir sítio eletrônico oficial para divulgação complementar e realização das contratações. § 1º (redação da Lei 15.266/2025): desde que mantida a integração com o PNCP, as contratações podem ser realizadas por sistema eletrônico fornecido por <mark style="background:#fff88f">pessoa jurídica de direito público ou privado</mark>, na forma de regulamento do Poder Executivo federal. § 2º: até 31/12/2023, os Municípios deveriam fazer a divulgação complementar por extrato do edital em jornal diário de grande circulação local (prazo já vencido). *(PDF p.4)*
+
+> [!tip]- Lupa: PNCP: composição do Comitê e conteúdo
+> **A ideia em uma frase:** o PNCP concentra a divulgação obrigatória e é gerido por um comitê com 7 representantes, 3 da União, 2 dos Estados e DF e 2 dos Municípios.
+>
+> **Passo a passo:** (1) o PNCP serve à divulgação centralizada e obrigatória dos atos e à realização facultativa das contratações (art. 174, caput); (2) o Comitê Gestor da Rede Nacional de Contratações Públicas tem presidente indicado pelo Presidente da República, 3 representantes da União, 2 dos Estados e DF (indicados pelo Conselho Nacional de Secretários de Estado da Administração) e 2 dos Municípios (indicados pela Confederação Nacional de Municípios) (§ 1º); (3) conteúdo: planos de contratação, catálogos, editais, avisos, atas, contratos e aditivos, notas fiscais (§ 2º); (4) funcionalidades: registro cadastral unificado, painel de preços, planejamento, sessões públicas, Ceis e Cnep, gestão compartilhada e Sicx (§ 3º); (5) dados abertos e LAI (§ 4º); (6) o sítio complementar e os sistemas de terceiros devem manter a integração com o PNCP (art. 175).
+>
+> **O erro clássico:** inverter a composição do comitê (3 da União, 2 dos Estados e DF, 2 dos Municípios), dizer que a contratação pelo PNCP é obrigatória (a divulgação é que é obrigatória), ou achar que o sistema eletrônico só pode ser de pessoa jurídica de direito público (a redação vigente admite público ou privado).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Divulgação do edital (arts. 53 e 54)]]: o art. 54 manda divulgar o edital no PNCP, e o art. 94 condiciona a eficácia do contrato à divulgação (20 e 10 dias úteis).
+> - [[P1 - Direito Administrativo#Instrumentos auxiliares (arts. 78 a 88)]]: o registro cadastral unificado do PNCP (art. 87), o cadastro de atesto (art. 88, § 4º) e o Sicx (art. 79).
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o plano de contratações anual (art. 12, VII) e o catálogo eletrônico (art. 19, II) constam do PNCP; o painel de preços é o parâmetro do art. 23.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 94 e o PNCP; o art. 91, § 4º (Ceis e Cnep).
+
+> [!quote]- Texto literal: Art. 174 (Lei 14.133/2021, PDF p.4)
+> Art. 174. É criado o Portal Nacional de Contratações Públicas (PNCP), sítio eletrônico oficial destinado à:
+> I - divulgação centralizada e obrigatória dos atos exigidos por esta Lei;
+> II - realização facultativa das contratações pelos órgãos e entidades dos Poderes Executivo, Legislativo e Judiciário de todos os entes federativos.
+> § 1º O PNCP será gerido pelo Comitê Gestor da Rede Nacional de Contratações Públicas, a ser presidido por representante indicado pelo Presidente da República e composto de:
+> I - 3 (três) representantes da União indicados pelo Presidente da República;
+> II - 2 (dois) representantes dos Estados e do Distrito Federal indicados pelo Conselho Nacional de Secretários de Estado da Administração;
+> III - 2 (dois) representantes dos Municípios indicados pela Confederação Nacional de Municípios.
+> § 2º O PNCP conterá, entre outras, as seguintes informações acerca das contratações:
+> I - planos de contratação anuais;
+> II - catálogos eletrônicos de padronização;
+> III - editais de credenciamento e de pré-qualificação, avisos de contratação direta e editais de licitação e respectivos anexos;
+> IV - atas de registro de preços;
+> V - contratos e termos aditivos;
+> VI - notas fiscais eletrônicas, quando for o caso.
+> § 3º O PNCP deverá, entre outras funcionalidades, oferecer:
+> I - sistema de registro cadastral unificado;
+> II - painel para consulta de preços, banco de preços em saúde e acesso à base nacional de notas fiscais eletrônicas;
+> III - sistema de planejamento e gerenciamento de contratações, incluído o cadastro de atesto de cumprimento de obrigações previsto no § 4º do art. 88 desta Lei;
+> IV - sistema eletrônico para a realização de sessões públicas;
+> V - acesso ao Cadastro Nacional de Empresas Inidôneas e Suspensas (Ceis) e ao Cadastro Nacional de Empresas Punidas (Cnep);
+> VI - sistema de gestão compartilhada com a sociedade de informações referentes à execução do contrato, que possibilite:
+> a) envio, registro, armazenamento e divulgação de mensagens de texto ou imagens pelo interessado previamente identificado;
+> b) acesso ao sistema informatizado de acompanhamento de obras a que se refere o inciso III do caput do art. 19 desta Lei;
+> c) comunicação entre a população e representantes da Administração e do contratado designados para prestar as informações e esclarecimentos pertinentes, na forma de regulamento;
+> d) divulgação, na forma de regulamento, de relatório final com informações sobre a consecução dos objetivos que tenham justificado a contratação e eventuais condutas a serem adotadas para o aprimoramento das atividades da Administração.
+> VII – o Sicx.
+> § 3º-A. As funcionalidades a que se refere o § 3º deste artigo serão os sistemas adotados e oferecidos pelo Poder Executivo federal.
+> § 4º O PNCP adotará o formato de dados abertos e observará as exigências previstas na Lei nº 12.527, de 18 de novembro de 2011.
+
+> [!quote]- Texto literal: Art. 175 (Lei 14.133/2021, PDF p.4; § 1º na redação da Lei 15.266/2025)
+> Art. 175. Sem prejuízo do disposto no art. 174 desta Lei, os entes federativos poderão instituir sítio eletrônico oficial para divulgação complementar e realização das respectivas contratações.
+> § 1º Desde que mantida a integração com o PNCP, as contratações poderão ser realizadas por meio de sistema eletrônico fornecido por pessoa jurídica de direito público ou privado, na forma de regulamento do Poder Executivo federal.
+> § 2º Até 31 de dezembro de 2023, os Municípios deverão realizar divulgação complementar de suas contratações mediante publicação de extrato de edital de licitação em jornal diário de grande circulação local.
+
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
