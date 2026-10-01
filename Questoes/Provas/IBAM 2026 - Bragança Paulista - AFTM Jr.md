@@ -498,6 +498,7 @@
 > > [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] — marcado (callout `Prova anterior`, item IV: art. 13)
 > > [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]] — marcado (callout `Prova anterior`, item I: art. 7º, § 1º)
 > > [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]] — marcado (callout `Prova anterior`, item IV: art. 24)
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — marcado (callout `Prova anterior`, item II: art. 60)
 > > — o rol do art. 5º está na nota, com texto literal
 > > **Fonte:** resolução própria (o Planalto não abriu: ECONNRESET; sem fonte confirmada)
 

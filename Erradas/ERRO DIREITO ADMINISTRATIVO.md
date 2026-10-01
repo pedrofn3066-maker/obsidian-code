@@ -16,6 +16,9 @@ tags:
 - **Bens Públicos (domínio eminente x patrimonial, formas de uso por particular)** — 24/09: outros 2 de 5 erros foram aqui. Mesmo padrão: heading também estava vazio até hoje.
 - **Lei 9.784/1999 (processo administrativo federal)** — 29/09: 3 dos 7 erros do caderno C03 DADM vieram daqui — direitos do administrado no art. 3º (#4099196 e #2502984, IBAM) e prazo/prioridade nos arts. 49 e 69-A (#2926827). O heading do cofre só tem a jurisprudência do art. 54 (sem os arts. 2º a 9º): gargalo de conteúdo confirmado, não falha de leitura.
 - **Número de lei seca trocado (prazos e anos)** — 29/09: #2926827 (art. 49 da Lei 9.784: marquei 40 dias, é 30) e #3829769 (LAI, art. 24: marquei 35 anos para ultrassecreta, é 25). Mesmo padrão: alternativa com número que difere do texto legal. Grifar os números (25-15-5; 30 dias) ao absorver essas leis.
+- **Lei 14.133/2021 — fase contratual e controle (arts. 124 a 150 e 169)** — 01/10: 4 dos 7 erros do caderno C04 DADM (ISS/Santos) vieram daqui: alteração unilateral (#3897573), extinção a pedido do contratado (#3335972), nulidade (#3360892) e linhas de defesa (#3360901). A seção da Lei 14.133 no cofre para no art. 77: gargalo de conteúdo confirmado, não falha de leitura.
+- **Número e prazo trocados na Lei 14.133** — 01/10: 25% × 20% (art. 125, #3897573), 2 × 3 meses e 90 × 60 dias úteis (art. 137, § 2º, #3335972) e R$ 50.000 × R$ 20.000 (art. 75, II, #3182477). Mesmo padrão do bloco acima: grifar os números ao absorver os arts. 124 a 139.
+- **Comando "incorreto" (padrão de leitura, não de conteúdo)** — 01/10: #3360892 pedia a alternativa **incorreta** e marquei uma que repete o art. 150 quase literal. Antes de ler as alternativas, sublinhar o comando.
 
 ---
 
@@ -500,3 +503,231 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — não está no cofre: o heading só traz o comentário de uma questão sobre o art. 12 do Decreto 9.830/2019 (erro grosseiro); os arts. 21, 26 e 27 da LINDB entraram pelo comentário do TEC.
 > > **Fonte:** LINDB, arts. 21, 26 e 27 (fora do cofre, citados do comentário do TEC)
+
+### 01/10
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Previdenciário, GUARUJÁPREV 2023, #2926853) — Critérios de desempate (art. 60)
+> De acordo com o regramento constante da Lei nº 14.133/2021, indique, dentre as alternativas abaixo, aquela que contempla o segundo critério de desempate a ser utilizado em caso de empate entre duas ou mais propostas.
+>
+> (A) Desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
+> <mark style="background:#affad1">(B) Avaliação do desempenho contratual prévio dos licitantes, para a qual deverão, preferencialmente, ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos na Lei nº 14.133/2021.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme regulamento.</mark>
+> (D) Preferência de contratação para empresas estabelecidas no território do Estado em que o Município se localize.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+>
+> **TEC não publicou comentário nesta questão** — a ordem dos critérios vem do art. 60 da Lei 14.133/2021, que o cofre ainda não traz.
+>
+> > [!success] ✅ Resposta — B: o segundo critério é o <mark style="background:#fff88f">desempenho contratual prévio</mark> (art. 60, II)
+> > Em caso de empate, o art. 60 manda aplicar, **nesta ordem**: (I) <span class="g-cond">disputa final</span> (nova proposta em ato contínuo); (II) <mark style="background:#fff88f">avaliação do desempenho contratual prévio</mark>, preferencialmente por registros cadastrais; (III) <span class="g-cond">ações de equidade entre homens e mulheres</span> no ambiente de trabalho; (IV) <span class="g-cond">programa de integridade</span>.
+> >
+> > **(A)** é o 4º critério. **(C)** é o 3º (marquei este: pulei o desempenho contratual). **(D)** não é critério do caput: é preferência sucessiva do § 1º, só se **persistir** o empate depois dos quatro.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca monta as alternativas com os critérios do art. 60 e pede uma **posição** (2º). Quem decora o rol sem a ordem cai em (C) ou (A).
+>
+> > [!tip] 💡 Macete
+> > Ordem: lances → **histórico** → equidade → integridade.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] — art. 60 absorvido do PDF em 01/10 (texto literal, ordem do desempate e lupa); a ordem reconstituída acima bate com o texto da lei.
+> > **Fonte:** gabarito do TEC (alternativa B) · art. 60 da Lei 14.133/2021, conferido no PDF `MATERIAL/L14133.pdf` (texto do Planalto) · cofre `MATERIAS/P1 - Direito Administrativo.md`, seção Julgamento, habilitação e encerramento
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Franca 2023, #3182477) — Dispensa de licitação (art. 75)
+> Assinale a alternativa que corresponde à hipótese em que a licitação é dispensável.
+>
+> <mark style="background:#affad1">(A) Quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento.</mark>
+> (B) Quando houver inviabilidade de competição para aquisição de materiais, equipamentos, ou gêneros que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivo.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Quando visar contratação que envolva valores inferiores a R$ 20.000,00 (vinte mil reais), no caso de serviços de publicidade e divulgação.</mark>
+> (D) Quando objetivar contratação de profissional de qualquer setor artístico, diretamente ou através de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: art. 75, X
+> > É dispensável a licitação <mark style="background:#fff88f">quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento</mark> (**art. 75, X**).
+> >
+> > **(B)** é **inexigibilidade** (art. 74, I): a competição é inviável por fornecedor exclusivo. **(C)** inventa um valor e um objeto: o art. 75, II fala em <span class="g-num">R$ 50.000,00</span> para outros serviços e compras, e publicidade e divulgação aparece no art. 74, III como serviço em que a notória especialização é **vedada**. **(D)** é **inexigibilidade** (art. 74, II), com o requisito da consagração pela crítica ou pela opinião pública.
+>
+> > [!example]- 🧩 Quadro
+> > | Alt. | O que descreve | Instituto | Dispositivo |
+> > | --- | --- | --- | --- |
+> > | A | União intervém no domínio econômico (preços, abastecimento) | **dispensa** | art. 75, X |
+> > | B | produtor, empresa ou representante comercial exclusivo | inexigibilidade | art. 74, I |
+> > | C | valor baixo + publicidade | nenhum (R$ 50.000 é outros serviços e compras) | art. 75, II |
+> > | D | artista consagrado | inexigibilidade | art. 74, II |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca troca a **natureza** do caso: põe hipótese de inexigibilidade (exclusividade, artista) numa pergunta sobre dispensa, e cola o valor da dispensa a um objeto que a lei trata em outro lugar.
+>
+> > [!tip] 💡 Macete
+> > Pergunta de **dispensa** → o rol do art. 75 não tem "em especial"; exclusividade e artista são do art. 74 (inexigível).
+>
+> > [!quote]- 📜 Texto literal — art. 75, II e X, Lei 14.133/2021
+> > "Art. 75. É dispensável a licitação: [...] II - para contratação que envolva valores inferiores a <span class="g-num">R$ 50.000,00 (cinquenta mil reais)</span>, no caso de outros serviços e compras; [...] X - <mark style="background:#fff88f">quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento</mark>;" · "Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos; II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;" (citados do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] — grifado agora: o inciso X do art. 75 (texto literal). Os incisos I e II e a vedação de publicidade no art. 74, III já estavam grifados. O limite de R$ 50.000,00 é o valor original da lei; o cofre traz o atualizado (R$ 65.492,11, Decreto 12.807/2025).
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:1863` e `:1766` · comentário do TEC
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Analista Legislativo, CM Paracatu 2024, #3160711) — Alienação de bens públicos (arts. 76 e 77)
+> Com relação à alienação de bens públicos, é correto afirmar que:
+>
+> (A) a alienação de bens públicos móveis depende de prévia avaliação do bem, autorização legislativa e licitação na modalidade leilão.
+> (B) a alienação de bens imóveis públicos exigirá autorização legislativa e dependerá de licitação na modalidade pregão.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) a alienação de bens imóveis da administração pública cuja aquisição tenha sido derivada de dação em pagamento não dispensará autorização legislativa.</mark>
+> <mark style="background:#affad1">(D) para a venda de bens imóveis, será concedido direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação.</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: art. 77
+> > Na venda de imóveis há <mark style="background:#fff88f">direito de preferência ao licitante que comprove a ocupação do imóvel</mark>, desde que se submeta a todas as regras do edital (**art. 77**).
+> >
+> > **(C)** nega a regra do art. 76, § 1º: imóvel que veio de procedimento judicial ou **dação em pagamento** <span class="g-cond">dispensa a autorização legislativa</span> e exige só avaliação prévia e leilão. **(A)** móvel não exige autorização legislativa. **(B)** a modalidade é **leilão**, não pregão.
+>
+> > [!example]- 🧩 Quadro
+> > | | Exige | Modalidade | Observação |
+> > | --- | --- | --- | --- |
+> > | Imóvel (regra, art. 76, I) | avaliação + <span class="g-comp">autorização legislativa</span> | leilão | dispensa de licitação nas alíneas a a j |
+> > | Imóvel de dação ou procedimento judicial (§ 1º) | só avaliação prévia | leilão | <span class="g-cond">dispensa a autorização legislativa</span> |
+> > | Móvel (art. 76, II) | avaliação | leilão | sem autorização legislativa |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > (C) é a regra do imóvel **sem** a exceção do § 1º; (A) joga a autorização legislativa, que é exigência de imóvel, sobre o bem móvel; (B) troca leilão por pregão.
+>
+> > [!quote]- 📜 Texto literal — arts. 76, § 1º, e 77, Lei 14.133/2021
+> > "Art. 76. [...] § 1º A alienação de bens imóveis da Administração Pública cuja aquisição tenha sido derivada de procedimentos judiciais ou de dação em pagamento <span class="g-cond">dispensará autorização legislativa</span> e exigirá apenas avaliação prévia e licitação na modalidade leilão." · "Art. 77. Para a venda de bens imóveis, será concedido <mark style="background:#fff88f">direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação</mark>." (citados do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Alienação de bens (arts. 76 e 77)]] — já estava grifado (art. 76, § 1º e art. 77).
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:1912-1913` · comentário do TEC
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Engenheiro, Pref. Arraial do Cabo 2026, #3897573) — Alteração unilateral dos contratos (arts. 124 a 132)
+> Nos aditivos de contratos de obras celebrados com a Administração Pública, alterações unilaterais pelo órgão público devem obedecer aos requisitos da legislação. Assim, a seguinte afirmativa é compatível com os regulamentos da Lei nº 14.133/2021:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) o contratado será obrigado a aceitar acréscimos ou supressões de até 20% do valor inicial atualizado do contrato que se fizerem nas obras, e, no caso de reformas de edifícios e equipamentos, o limite para os acréscimos será de 50%</mark>
+> (B) as alterações contratuais poderão transfigurar o objeto da contratação, obedecendo ao limite de 10% do preço global de referência
+> (C) a formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso da execução do contrato, vedadas antecipações de seus efeitos em qualquer hipótese
+> <mark style="background:#affad1">(D) caso haja alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: art. 130
+> > Se a alteração unilateral <mark style="background:#fff88f">aumenta ou diminui os encargos do contratado</mark>, a Administração **deve restabelecer o equilíbrio econômico-financeiro inicial <mark style="background:#fff88f">no mesmo termo aditivo</mark>** (**art. 130**): dever da Administração e direito do contratado.
+> >
+> > **(A)** o limite é <span class="g-num">25%</span>, não 20% (art. 125); só nas **reformas de edifício ou equipamento** o acréscimo vai a <span class="g-num">50%</span>. **(B)** a alteração unilateral <span class="g-cond">não pode transfigurar o objeto</span> (art. 126). **(C)** a antecipação dos efeitos é admitida em caso de **justificada necessidade**, com termo aditivo em até <span class="g-prazo">1 mês</span> (art. 132).
+>
+> > [!example]- 🧩 Quadro
+> > | Art. | Regra | O que a banca troca |
+> > | --- | --- | --- |
+> > | 125 | acréscimos ou supressões de até <span class="g-num">25%</span>; reforma de edifício ou equipamento: acréscimos até <span class="g-num">50%</span> | 20% (alt. A); estender o 50% às supressões |
+> > | 126 | alteração unilateral <span class="g-cond">não pode transfigurar o objeto</span> | "poderão transfigurar" com limite de 10% (alt. B) |
+> > | 130 | alteração que aumente ou diminua encargos: reequilíbrio **no mesmo termo aditivo** | — (é a certa) |
+> > | 132 | termo aditivo é condição para executar, **salvo** necessidade justificada de antecipar, com formalização em até <span class="g-prazo">1 mês</span> | "vedadas em qualquer hipótese" (alt. C) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca altera o número (20% no lugar de 25%) e transforma ressalva em proibição absoluta ("em qualquer hipótese"). O 50% é só para **acréscimos** em reforma.
+>
+> > [!tip] 💡 Macete
+> > 25 para tudo; 50 só **acréscimo** de **reforma**.
+>
+> > [!quote]- 📜 Texto literal — arts. 125, 130 e 132, Lei 14.133/2021
+> > "Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até <span class="g-num">25% (vinte e cinco por cento)</span> do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de <span class="g-num">50% (cinquenta por cento)</span>." · "Art. 130. Caso haja alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, <mark style="background:#fff88f">no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial</mark>." · "Art. 132. A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso da execução do contrato, <span class="g-cond">salvo nos casos de justificada necessidade de antecipação de seus efeitos</span>, hipótese em que a formalização deverá ocorrer no prazo máximo de <span class="g-prazo">1 (um) mês</span>." (citados do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] — **não está no cofre**: a seção da Lei 14.133 vai até os arts. 76 e 77; a alteração dos contratos (arts. 124 a 136) entrou pelo comentário do TEC.
+> > **Fonte:** Lei 14.133/2021, arts. 125, 126, 130 e 132 (fora do cofre, citados do comentário do TEC)
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Analista de Compras, Licitações e Contratos, CM Bebedouro 2025, #3335972) — Extinção do contrato: direitos do contratado (art. 137, § 2º)
+> Uma das modalidades de extinção do contrato celebrado com a Administração é quando o contratado tiver direito de requerer a rescisão da avença. Sobre o tema, assinale a alternativa que, de acordo com a Lei nº 14.133/21, prevê uma hipótese em que o contratado terá direito à extinção do contrato.
+>
+> (A) Repetidas suspensões que totalizem 60 dias úteis, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas.
+> <mark style="background:#affad1">(B) No caso de supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato além do limite permitido na Lei.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Atraso superior a três meses, contado da emissão da nota fiscal, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos.</mark>
+> (D) No caso de suspensão de execução do contrato, por ordem escrita da Administração, por prazo superior a um mês.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B: art. 137, § 2º, I
+> > O contratado tem direito à extinção quando a **supressão** feita pela Administração <mark style="background:#fff88f">modifica o valor inicial do contrato além do limite do art. 125</mark> (<span class="g-num">25%</span>).
+> >
+> > Cada outra alternativa erra o número do mesmo § 2º: **(A)** são <span class="g-prazo">90 dias úteis</span>, não 60 (inc. III). **(C)** o atraso de pagamento é superior a <span class="g-prazo">2 meses</span>, não 3 (inc. IV). **(D)** a suspensão por ordem escrita é por prazo superior a <span class="g-prazo">3 meses</span>, não 1 (inc. II).
+>
+> > [!example]- 🧩 Quadro
+> > | Inciso | Hipótese de extinção a pedido do contratado | Prazo ou limite |
+> > | --- | --- | --- |
+> > | I | supressão além do limite do art. 125 | <span class="g-num">25%</span> |
+> > | II | suspensão por ordem escrita da Administração | mais de <span class="g-prazo">3 meses</span> |
+> > | III | repetidas suspensões | <span class="g-prazo">90 dias úteis</span> |
+> > | IV | atraso de pagamento, contado da emissão da nota fiscal | mais de <span class="g-prazo">2 meses</span> |
+> > | V | não liberação de área, local ou objeto, e de fontes de materiais naturais, inclusive por atraso em desapropriação, desocupação ou licenciamento ambiental | prazos contratuais |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca copia o inciso certo e troca só o **prazo**: 60 por 90, 1 por 3, 3 por 2. Marquei (C) por confundir os dois "meses" (suspensão = 3; atraso de pagamento = 2).
+>
+> > [!tip] 💡 Macete
+> > Suspensão **3** meses · atraso de pagamento **2** meses · repetidas suspensões **90** dias úteis.
+>
+> > [!quote]- 📜 Texto literal — art. 137, § 2º, Lei 14.133/2021
+> > "§ 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses: I - supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato além do limite permitido no art. 125 desta Lei; II - suspensão de execução do contrato, por ordem escrita da Administração, por prazo superior a <span class="g-prazo">3 (três) meses</span>; III - repetidas suspensões que totalizem <span class="g-prazo">90 (noventa) dias úteis</span>, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas; IV - atraso superior a <span class="g-prazo">2 (dois) meses</span>, contado da emissão da nota fiscal, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos; V - não liberação pela Administração, nos prazos contratuais, de área, local ou objeto, para execução de obra, serviço ou fornecimento, e de fontes de materiais naturais especificadas no projeto, inclusive devido a atraso ou descumprimento das obrigações atribuídas pelo contrato à Administração relacionadas a desapropriação, a desocupação de áreas públicas ou a licenciamento ambiental." (citado do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] — **não está no cofre**: a extinção dos contratos (arts. 137 a 139) entrou pelo comentário do TEC.
+> > **Fonte:** Lei 14.133/2021, art. 137, § 2º (fora do cofre, citado do comentário do TEC)
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Ilha Solteira 2025, #3360892) — Nulidade dos contratos (arts. 147 a 150)
+> Acerca das nulidades dos contratos é **incorreto** afirmar que:
+>
+> (A) constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato somente será adotada na hipótese em que se revelar medida de interesse público, com avaliação dos aspectos previstos na lei de licitação.
+> (B) caso a paralisação ou anulação não se revele medida de interesse público, o poder público deverá optar pela continuidade do contrato, e pela solução da irregularidade por meio de indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e da aplicação de penalidades cabíveis.
+> <mark style="background:#affad1">(C) a nulidade exonerará a Administração do dever de indenizar o contratado pelo que houver executado, bem como por outros prejuízos regularmente comprovados, devendo ser promovida a responsabilização individual de quem lhe tenha dado causa.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C (a única incorreta): a nulidade <span class="g-cond">não exonera</span> a Administração de indenizar
+> > Art. 149: a nulidade <mark style="background:#fff88f">não exonerará a Administração do dever de indenizar</mark> o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>. A alternativa C **tira o "não"** do verbo.
+> >
+> > **(A)** reproduz o art. 147 (suspensão ou nulidade só se for medida de interesse público). **(B)** reproduz o parágrafo único do art. 147 (continuidade do contrato e indenização por perdas e danos). **(D)** reproduz quase literalmente o art. 150 (objeto caracterizado e crédito orçamentário), sob pena de nulidade. Marquei (D), que estava **certa** numa questão que pedia a **incorreta**.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Dois sinais invertidos: o comando pede a alternativa **incorreta**, e a errada difere da lei por um único "não" (exonera × não exonera). Sublinhar o comando antes de ler as alternativas.
+>
+> > [!tip] 💡 Macete
+> > Nulidade **não** livra a Administração de pagar o que o contratado executou (se ele não deu causa).
+>
+> > [!quote]- 📜 Texto literal — arts. 149 e 150, Lei 14.133/2021
+> > "Art. 149. A nulidade <mark style="background:#fff88f">não exonerará a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada</mark> ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem lhe tenha dado causa." · "Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa." (citados do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] — **não está no cofre**: a nulidade dos contratos (arts. 147 a 150) entrou pelo comentário do TEC.
+> > **Fonte:** Lei 14.133/2021, arts. 147, parágrafo único, 149 e 150 (fora do cofre, citados do comentário do TEC)
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Ilha Solteira 2025, #3360901) — Linhas de defesa do controle das contratações (art. 169)
+> As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estarem subordinadas ao controle social, sujeitar-se-ão as linhas de defesa prevista em Lei. A terceira linha de defesa é integrada pelo (a) ou pelos (as):
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade.</mark>
+> <mark style="background:#affad1">(B) órgão central de controle interno da Administração e pelo Tribunal de Contas.</mark>
+> (C) próprios contratados pela Administração, responsáveis pela execução dos serviços.
+> (D) unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B: a 3ª linha é o <mark style="background:#fff88f">órgão central de controle interno da Administração e o tribunal de contas</mark> (art. 169, III)
+> > **(A)** é a 1ª linha (inc. I): servidores, empregados públicos, agentes de licitação e autoridades da governança. **(D)** é a 2ª linha (inc. II): assessoria jurídica e controle interno **do próprio órgão**. **(C)** não existe: contratados não integram as linhas de defesa.
+>
+> > [!example]- 🧩 Quadro
+> > | Linha | Quem integra | Alt. |
+> > | --- | --- | --- |
+> > | <span class="g-num">1ª</span> | servidores e empregados públicos, agentes de licitação e autoridades da governança do órgão ou entidade | A |
+> > | <span class="g-num">2ª</span> | unidades de assessoramento jurídico e de controle interno **do próprio órgão ou entidade** | D |
+> > | <span class="g-num">3ª</span> | **órgão central** de controle interno da Administração e **tribunal de contas** | B |
+>
+> > [!tip] 💡 Macete
+> > 1ª = quem **executa** a contratação · 2ª = quem a **assessora** por dentro do órgão · 3ª = quem **controla de fora** (controle central + tribunal de contas).
+>
+> > [!quote]- 📜 Texto literal — art. 169, Lei 14.133/2021
+> > "Art. 169. As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estar subordinadas ao controle social, sujeitar-se-ão às seguintes linhas de defesa: I - primeira linha de defesa, integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade; II - segunda linha de defesa, integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; III - terceira linha de defesa, integrada pelo <mark style="background:#fff88f">órgão central de controle interno da Administração e pelo tribunal de contas</mark>." (citado do comentário do TEC)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] — **não está no cofre**: o controle das contratações (arts. 169 a 173) entrou pelo comentário do TEC.
+> > **Fonte:** Lei 14.133/2021, art. 169 (fora do cofre, citado do comentário do TEC)

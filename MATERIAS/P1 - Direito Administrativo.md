@@ -1950,6 +1950,304 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 5º As propostas de todos os licitantes estarão sujeitas às mesmas regras e condições, na forma estabelecida no edital.
 > § 6º Observados os termos desta Lei, o edital não poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro, admitida a previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras, na forma definida no art. 26 desta Lei.
 
+### Divulgação do edital (arts. 53 e 54)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 53 — controle prévio de legalidade:** ao final da fase preparatória, o processo segue ao <mark style="background:#fff88f">órgão de assessoramento jurídico</mark>, que faz o controle prévio de legalidade por análise jurídica da contratação. § 1º: no parecer, o órgão (I) aprecia o processo por critérios objetivos prévios de atribuição de prioridade e (II) redige em linguagem simples, clara e objetiva, apreciando todos os elementos indispensáveis à contratação e expondo os pressupostos de fato e de direito (o inciso III foi vetado). § 3º: encerrada a instrução técnica e jurídica, a autoridade determina a divulgação do edital (art. 54). § 4º: o órgão jurídico também faz o controle prévio das <mark style="background:#fff88f">contratações diretas, acordos, termos de cooperação, convênios, ajustes, adesões a atas de registro de preços</mark>, outros instrumentos congêneres e seus aditivos. § 5º: a análise jurídica é <span class="g-cond">dispensável</span> nas hipóteses definidas em ato da autoridade jurídica máxima, considerados o baixo valor, a baixa complexidade, a entrega imediata do bem ou o uso de minutas padronizadas pelo órgão jurídico. *(Lei 14.133/2021, PDF p.2)*
+- **Art. 54 — publicidade do edital:** o inteiro teor do edital e seus anexos são divulgados e mantidos no <mark style="background:#fff88f">Portal Nacional de Contratações Públicas (PNCP)</mark>. § 1º: é obrigatória, sem prejuízo, a publicação de <span class="g-cond">extrato</span> no Diário Oficial do ente (ou, no consórcio público, do ente de maior nível) e em <span class="g-cond">jornal diário de grande circulação</span>. § 2º: é facultada a divulgação adicional em sítio eletrônico oficial do ente, admitida a divulgação direta a interessados cadastrados. § 3º: após a homologação, os documentos da fase preparatória que não integraram o edital e seus anexos são disponibilizados no PNCP (e, se o órgão entender cabível, no sítio do § 2º). *(PDF p.2)*
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: o art. 10 (defesa do agente que seguiu o parecer) cita o parecer jurídico do art. 53, § 1º.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 72, III, exige o parecer jurídico na contratação direta, que o art. 53, § 4º, sujeita ao controle prévio.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 25, § 3º (todos os elementos do edital divulgados no mesmo dia, sem cadastro) completa o art. 54.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 13 (publicidade dos atos) e o art. 17, II (fase de divulgação do edital).
+> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Divulgação do Edital de Licitação (arts. 53 a 54)" ainda não entrou em nenhum caderno.
+
+> [!quote]- Texto literal: Art. 53 (Lei 14.133/2021, PDF p.2)
+> Art. 53. Ao final da fase preparatória, o processo licitatório seguirá para o órgão de assessoramento jurídico da Administração, que realizará controle prévio de legalidade mediante análise jurídica da contratação.
+> § 1º Na elaboração do parecer jurídico, o órgão de assessoramento jurídico da Administração deverá:
+> I - apreciar o processo licitatório conforme critérios objetivos prévios de atribuição de prioridade;
+> II - redigir sua manifestação em linguagem simples e compreensível e de forma clara e objetiva, com apreciação de todos os elementos indispensáveis à contratação e com exposição dos pressupostos de fato e de direito levados em consideração na análise jurídica;
+> III - (VETADO).
+> § 3º Encerrada a instrução do processo sob os aspectos técnico e jurídico, a autoridade determinará a divulgação do edital de licitação conforme disposto no art. 54.
+> § 4º Na forma deste artigo, o órgão de assessoramento jurídico da Administração também realizará controle prévio de legalidade de contratações diretas, acordos, termos de cooperação, convênios, ajustes, adesões a atas de registro de preços, outros instrumentos congêneres e de seus termos aditivos.
+> § 5º É dispensável a análise jurídica nas hipóteses previamente definidas em ato da autoridade jurídica máxima competente, que deverá considerar o baixo valor, a baixa complexidade da contratação, a entrega imediata do bem ou a utilização de minutas de editais e instrumentos de contrato, convênio ou outros ajustes previamente padronizados pelo órgão de assessoramento jurídico.
+
+> [!quote]- Texto literal: Art. 54 (Lei 14.133/2021, PDF p.2)
+> Art. 54. A publicidade do edital de licitação será realizada mediante divulgação e manutenção do inteiro teor do ato convocatório e de seus anexos no Portal Nacional de Contratações Públicas (PNCP).
+> § 1º Sem prejuízo do disposto no caput, é obrigatória a publicação de extrato do edital no Diário Oficial da União, do Estado, do Distrito Federal ou do Município, ou, no caso de consórcio público, do ente de maior nível entre eles, bem como em jornal diário de grande circulação.
+> § 2º É facultada a divulgação adicional e a manutenção do inteiro teor do edital e de seus anexos em sítio eletrônico oficial do ente federativo do órgão ou entidade responsável pela licitação ou, no caso de consórcio público, do ente de maior nível entre eles, admitida, ainda, a divulgação direta a interessados devidamente cadastrados para esse fim.
+> § 3º Após a homologação do processo licitatório, serão disponibilizados no Portal Nacional de Contratações Públicas (PNCP) e, se o órgão ou entidade responsável pela licitação entender cabível, também no sítio referido no § 2º deste artigo, os documentos elaborados na fase preparatória que porventura não tenham integrado o edital e seus anexos.
+
+### Julgamento, habilitação e encerramento (arts. 55 a 71)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 55 — prazos mínimos de propostas e lances** (contados da divulgação do edital): bens, <span class="g-prazo">8 dias úteis</span> em menor preço ou maior desconto e <span class="g-prazo">15</span> nas demais hipóteses; serviços e obras, <span class="g-prazo">10</span> em menor preço ou maior desconto para serviços comuns e obras e serviços comuns de engenharia, <span class="g-prazo">25</span> para serviços especiais e obras e serviços especiais de engenharia, <span class="g-prazo">60</span> na contratação integrada e <span class="g-prazo">35</span> na semi-integrada ou nas demais hipóteses; maior lance, <span class="g-prazo">15</span>; técnica e preço ou melhor técnica ou conteúdo artístico, <span class="g-prazo">35</span>. § 1º: modificações no edital implicam nova divulgação na mesma forma e os mesmos prazos, <span class="g-cond">exceto</span> quando a alteração não comprometer a formulação das propostas. § 2º: no SUS (Ministério da Saúde), os prazos podem, por decisão fundamentada, ser reduzidos até a metade. *(PDF p.2)*
+- **Arts. 56 e 57 — modo de disputa:** pode ser, isolada ou conjuntamente, (I) **aberto** (lances públicos e sucessivos, crescentes ou decrescentes) ou (II) **fechado** (propostas em sigilo até a data e hora de divulgação). § 1º: <span class="g-cond">o fechado isolado é vedado</span> em menor preço ou maior desconto. § 2º: <span class="g-cond">o aberto é vedado</span> em técnica e preço. § 3º: são intermediários os lances iguais ou inferiores ao maior já ofertado (maior lance) ou iguais ou superiores ao menor já ofertado (demais critérios). § 4º: se a diferença para o segundo colocado for de <span class="g-num">pelo menos 5%</span>, a Administração pode admitir o reinício da disputa aberta para as demais colocações. § 5º: em obras e serviços de engenharia, o vencedor reelabora e apresenta as planilhas de quantitativos, custos unitários, BDI e encargos sociais, adequadas ao valor final. Art. 57: o edital pode fixar intervalo mínimo de diferença entre os lances. *(PDF p.2)*
+- **Art. 58 — garantia de proposta:** pode ser exigida, na apresentação da proposta, como requisito de pré-habilitação. § 1º: não pode superar <span class="g-num">1%</span> do valor estimado. § 2º: é devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação. § 3º: a recusa em assinar o contrato ou em apresentar os documentos implica a <mark style="background:#fff88f">execução do valor integral</mark>. § 4º: pode ser prestada nas modalidades do art. 96, § 1º. *(PDF p.2)*
+- **Art. 59 — desclassificação:** são desclassificadas as propostas que (I) tenham <mark style="background:#fff88f">vícios insanáveis</mark>; (II) desobedeçam às especificações técnicas pormenorizadas do edital; (III) tenham preços inexequíveis ou <span class="g-cond">acima do orçamento estimado</span>; (IV) não demonstrem a exequibilidade, quando exigida; (V) desconformes com outras exigências insanáveis. § 1º: a conformidade pode ser verificada só na proposta mais bem classificada. § 2º: diligências para aferir a exequibilidade. § 3º: em engenharia e arquitetura, consideram-se o preço global, os quantitativos e os preços unitários relevantes, conforme o critério do edital. § 4º: em obras e serviços de engenharia, são inexequíveis as propostas <span class="g-num">inferiores a 75%</span> do valor orçado. § 5º: nas obras e serviços de engenharia, exige-se <mark style="background:#fff88f">garantia adicional</mark> do vencedor cuja proposta for <span class="g-num">inferior a 85%</span> do valor orçado, equivalente à diferença entre o orçado e a proposta. *(PDF p.2)*
+- **Art. 60 — desempate, nesta ordem:** (I) <mark style="background:#fff88f">disputa final</mark> (nova proposta em ato contínuo); (II) <mark style="background:#fff88f">avaliação do desempenho contratual prévio</mark>, preferencialmente por registros cadastrais; (III) ações de <mark style="background:#fff88f">equidade entre homens e mulheres</mark> no ambiente de trabalho, conforme regulamento; (IV) programa de <mark style="background:#fff88f">integridade</mark>, conforme orientações dos órgãos de controle. § 1º: persistindo a igualdade, preferência sucessiva a bens e serviços de (I) empresas estabelecidas no território do Estado ou DF do órgão licitante (ou, se for Município, do Estado em que se localiza), (II) empresas brasileiras, (III) empresas que invistam em pesquisa e desenvolvimento de tecnologia no País, (IV) empresas que comprovem a prática de mitigação (Lei 12.187/2009). § 2º: não prejudica o art. 44 da LC 123/2006. *(PDF p.2)*
+- **Art. 61 — negociação:** definido o resultado, a Administração <span class="g-cond">pode</span> negociar condições mais vantajosas com o primeiro colocado. § 1º: pode negociar com os demais, na ordem de classificação, quando o primeiro, mesmo após a negociação, for desclassificado por permanecer acima do preço máximo. § 2º: é conduzida por agente de contratação ou comissão de contratação e, concluída, tem o resultado <mark style="background:#fff88f">divulgado a todos os licitantes e anexado aos autos</mark>. *(PDF p.2)*
+- **Arts. 62 e 63 — habilitação:** verifica o conjunto de informações e documentos necessários e suficientes para demonstrar a capacidade de realizar o objeto, dividida em (I) jurídica, (II) técnica, (III) fiscal, social e trabalhista e (IV) econômico-financeira. Art. 63: (I) pode-se exigir declaração de atendimento aos requisitos, com responsabilidade do declarante; (II) os documentos são exigidos <mark style="background:#fff88f">apenas do licitante vencedor</mark>, exceto quando a habilitação anteceder o julgamento; (III) os de regularidade fiscal, em qualquer caso, só <span class="g-cond">depois do julgamento</span> e do licitante mais bem classificado; (IV) declaração de cumprimento da reserva de cargos para pessoa com deficiência e reabilitado. § 1º: o edital exige, sob pena de desclassificação, declaração de que a proposta compreende a integralidade dos custos dos direitos trabalhistas. §§ 2º a 4º: quando a avaliação do local for imprescindível, o edital pode exigir, sob pena de inabilitação, que o licitante ateste que conhece o local, assegurada a vistoria prévia, <span class="g-cond">sempre com possibilidade de substituição</span> por declaração formal do responsável técnico, e com datas e horários diferentes para os interessados. *(PDF p.2)*
+- **Arts. 64 e 65 — documentos e saneamento:** após a entrega dos documentos de habilitação, <span class="g-cond">não se permite substituir ou apresentar novos documentos</span>, salvo em diligência para (I) complementar informações sobre os documentos já apresentados, para apurar fatos existentes à época da abertura, e (II) atualizar documentos cuja validade expirou após o recebimento das propostas. § 1º: a comissão pode sanar erros ou falhas que não alterem a substância e a validade jurídica dos documentos, por despacho fundamentado, registrado e acessível a todos. § 2º: se a habilitação antecipada já foi encerrada, não cabe excluir licitante por motivo de habilitação, salvo por fatos supervenientes ou só conhecidos após o julgamento. Art. 65: as condições de habilitação são definidas no edital; as empresas criadas no exercício da licitação atendem a todas as exigências, substituindo os demonstrativos contábeis pelo <mark style="background:#fff88f">balanço de abertura</mark>; a habilitação pode ser por processo eletrônico a distância. *(PDF p.2)*
+- **Arts. 66 e 67 — habilitação jurídica e técnica:** art. 66: a jurídica demonstra a capacidade de exercer direitos e assumir obrigações, limitada à prova da existência jurídica e, se cabível, de autorização para a atividade. Art. 67: a qualificação técnica é <mark style="background:#fff88f">restrita</mark> a (I) profissional registrado com atestado de responsabilidade técnica; (II) certidões ou atestados de capacidade operacional em serviços similares de complexidade equivalente ou superior; (III) pessoal técnico, instalações e aparelhamento; (IV) requisitos de lei especial; (V) registro ou inscrição na entidade profissional; (VI) declaração de conhecimento das condições locais. § 1º: atestados só das parcelas de maior relevância ou valor significativo, com valor individual igual ou superior a <span class="g-num">4%</span> do total estimado. § 2º: quantidades mínimas de <span class="g-num">até 50%</span> dessas parcelas, vedadas limitações de tempo e de locais. § 3º: salvo em engenharia, os incisos I e II podem ser substituídos por outra prova de conhecimento técnico e experiência. § 4º: atestados estrangeiros com tradução. § 5º: em serviços contínuos, tempo mínimo de execução que não pode superar <span class="g-prazo">3 anos</span>. § 6º: os profissionais indicados participam da obra ou serviço, com substituição por equivalente ou superior aprovada. § 8º: pode exigir a relação de compromissos que reduzam a disponibilidade do pessoal técnico. § 9º: atestados de potencial subcontratado, limitado a <span class="g-num">25%</span> do objeto. §§ 10 e 11: atestado em favor de consórcio sem identificar a atividade de cada um: no **homogêneo**, a experiência é reconhecida na proporção da participação (exceto serviços técnicos intelectuais, em que todas valem para cada uma); no **heterogêneo**, por campo de atuação. § 12: não valem atestados de profissionais que deram causa às sanções dos incisos III e IV do art. 156. *(PDF p.2; o § 7º está no texto literal)*
+- **Arts. 68 e 69 — fiscal, social e trabalhista; econômico-financeira:** art. 68: (I) CPF ou CNPJ; (II) cadastro de contribuintes estadual ou municipal, se houver, compatível com o ramo; (III) regularidade fiscal federal, estadual e municipal; (IV) Seguridade Social e FGTS; (V) Justiça do Trabalho; (VI) art. 7º, XXXIII, da CF (trabalho de menores). Art. 69: a econômico-financeira é comprovada <mark style="background:#fff88f">de forma objetiva, por coeficientes e índices previstos no edital</mark>, justificados no processo, e restrita a (I) balanço patrimonial, DRE e demais demonstrações dos <span class="g-num">2 últimos exercícios sociais</span> e (II) certidão negativa de falência. § 1º: declaração de contador sobre o atendimento dos índices. § 2º: <span class="g-cond">vedada</span> a exigência de valores mínimos de faturamento anterior e de índices de rentabilidade ou lucratividade. § 3º: relação de compromissos que diminuam a capacidade. § 4º: capital mínimo ou patrimônio líquido mínimo de <span class="g-num">até 10%</span> do valor estimado, em compras para entrega futura e em obras e serviços. § 5º: vedados índices e valores não usuais. § 6º: pessoa jurídica com menos de 2 anos apresenta só o último exercício. *(PDF p.2)*
+- **Art. 70 — documentação:** pode ser (I) em original, cópia ou outro meio admitido; (II) substituída por registro cadastral, se previsto no edital; (III) <mark style="background:#fff88f">dispensada, total ou parcialmente</mark>, nas contratações para entrega imediata, nas de valor inferior a <span class="g-num">1/4 do limite</span> de dispensa para compras em geral e nas de produto para pesquisa e desenvolvimento até <span class="g-num">R$ 300.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo). Parágrafo único: empresas estrangeiras que não funcionam no País apresentam documentos equivalentes, na forma de regulamento. *(PDF p.2)*
+- **Art. 71 — encerramento:** encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior pode (I) determinar o retorno dos autos para saneamento; (II) <mark style="background:#fff88f">revogar</mark> por conveniência e oportunidade; (III) <mark style="background:#fff88f">anular</mark>, de ofício ou por provocação, havendo <span class="g-cond">ilegalidade insanável</span>; (IV) <mark style="background:#fff88f">adjudicar o objeto e homologar</mark> a licitação. § 1º: ao anular, indica os atos com vícios insanáveis, torna sem efeito os dependentes e enseja apuração de responsabilidade. § 2º: o motivo da revogação é <span class="g-cond">fato superveniente devidamente comprovado</span>. § 3º: na anulação e na revogação, assegura-se a prévia manifestação dos interessados. § 4º: aplica-se, no que couber, à contratação direta e aos procedimentos auxiliares. *(PDF p.2)*
+
+**Quadro: prazos mínimos de propostas e lances (art. 55)**
+
+| Objeto ou critério | Prazo mínimo (dias úteis) | Inciso |
+| --- | --- | --- |
+| Bens, menor preço ou maior desconto | 8 | I, a |
+| Bens, demais hipóteses | 15 | I, b |
+| Serviços comuns e obras e serviços comuns de engenharia, menor preço ou maior desconto | 10 | II, a |
+| Serviços especiais e obras e serviços especiais de engenharia, menor preço ou maior desconto | 25 | II, b |
+| Contratação integrada | 60 | II, c |
+| Semi-integrada ou demais hipóteses de serviços e obras | 35 | II, d |
+| Maior lance (leilão) | 15 | III |
+| Técnica e preço ou melhor técnica ou conteúdo artístico | 35 | IV |
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item II (gab. C · oficial)
+> **Trecho usado:** "Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem"
+> **Como cobrou:** V/F; o item II diz que a competitividade não autoriza critérios de desempate que favoreçam empresas com práticas de desenvolvimento nacional sustentável, e a resolução da prova o considera falso: a lei prevê critérios de desempate além do menor preço (art. 60).
+> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+
+> [!tip]- Lupa: prazos mínimos do art. 55
+> **A ideia em uma frase:** o prazo depende do objeto (bens, serviços, obras), do critério de julgamento e do regime de execução, e cada faixa tem um número que a prova troca.
+>
+> **Passo a passo:** (1) bens: 8 dias úteis em menor preço ou maior desconto, 15 nas demais hipóteses; (2) serviços e obras em menor preço ou maior desconto: 10 para os comuns e 25 para os especiais; (3) 60 na contratação integrada; 35 na semi-integrada ou nas demais hipóteses; (4) maior lance: 15; técnica e preço ou melhor técnica ou conteúdo artístico: 35; (5) todos contados da divulgação do edital; modificação do edital reabre os mesmos prazos, salvo se não comprometer a formulação das propostas (§ 1º); no SUS, até metade (§ 2º).
+>
+> **O erro clássico:** usar dias corridos, trocar 60 (integrada) por 35 (semi-integrada), confundir os 25 dias úteis dos serviços especiais com os 25 do diálogo competitivo (art. 32, § 1º, I, é manifestação de interesse), ou esquecer que o concurso por melhor técnica tem 35.
+
+> [!tip]- Lupa: modo de disputa × critério de julgamento
+> **A ideia em uma frase:** o modo de disputa (aberto ou fechado) combina com alguns critérios e é vedado em outros.
+>
+> **Passo a passo:** (1) aberto: lances públicos e sucessivos; fechado: propostas em sigilo até a divulgação; a lei admite usar um ou os dois (art. 56, caput); (2) menor preço ou maior desconto: o fechado isolado é vedado (§ 1º); (3) técnica e preço: o aberto é vedado (§ 2º); (4) lance intermediário: no maior lance, igual ou inferior ao maior já ofertado; nos demais critérios, igual ou superior ao menor já ofertado (§ 3º); (5) reinício da disputa aberta: possível quando a diferença para o segundo colocado é de pelo menos 5% (§ 4º); (6) engenharia: o vencedor reelabora as planilhas de BDI e encargos (§ 5º).
+>
+> **O erro clássico:** dizer que o modo aberto vale em técnica e preço, que o fechado isolado vale em menor preço, que o reinício é obrigatório ou que a diferença é "no máximo 5%" (o texto diz "pelo menos").
+
+> [!tip]- Lupa: exequibilidade e garantia adicional em obras (75% e 85%)
+> **A ideia em uma frase:** o art. 59 fixa duas faixas sobre o valor orçado: abaixo de 75% a proposta é inexequível, e abaixo de 85% exige garantia adicional.
+>
+> **Passo a passo:** (1) proposta de pelo menos 85% do valor orçado: sem garantia adicional; (2) proposta entre 75% e 85%: segue, mas o vencedor apresenta garantia adicional equivalente à diferença entre o valor orçado e a proposta (§ 5º); (3) proposta inferior a 75%: inexequível, desclassificada (§ 4º). As duas regras valem para obras e serviços de engenharia. Exemplo ilustrativo (sem lastro): orçamento de R$ 1.000, proposta de R$ 800 (80%) exige garantia adicional de R$ 200, e uma de R$ 700 (70%) é inexequível.
+>
+> **O erro clássico:** trocar 75% por 85% (ou ao contrário), aplicar as faixas a bens e serviços comuns (os §§ 4º e 5º são de obras e serviços de engenharia) ou achar que a garantia adicional é um percentual fixo (é a diferença entre o orçado e a proposta).
+
+> [!tip]- Lupa: a ordem do desempate (art. 60)
+> **A ideia em uma frase:** o art. 60 tem quatro critérios em ordem fixa e, só depois, as preferências sucessivas do § 1º.
+>
+> **Passo a passo:** (1) disputa final; (2) desempenho contratual prévio, preferencialmente por registros cadastrais; (3) ações de equidade entre homens e mulheres; (4) programa de integridade; (5) se ainda houver igualdade, o § 1º dá preferência sucessiva a empresas do Estado ou DF (ou do Estado do Município), brasileiras, que invistam em pesquisa e desenvolvimento no País e que comprovem mitigação de gases (Lei 12.187/2009); (6) a LC 123, art. 44 (empate ficto de ME e EPP), segue aplicável (§ 2º).
+>
+> **O erro clássico:** trocar a posição de um critério (equidade antes do desempenho é o erro de 01/10), tratar as preferências do § 1º como quinto critério (só valem se o empate persistir depois dos quatro) ou dizer que o desempate nunca considera aspectos sociais ou de integridade (o item II da Q22 afirmava isso).
+
+> [!tip]- Lupa: diligência × substituição de documentos (art. 64)
+> **A ideia em uma frase:** depois de entregues os documentos de habilitação, a regra é não aceitar outros, e a diligência é a exceção estreita.
+>
+> **Passo a passo:** (1) regra: sem substituição nem novos documentos; (2) exceção por diligência: complementar informações sobre documentos já apresentados, para apurar fatos existentes à época da abertura, e atualizar documentos cuja validade expirou depois do recebimento das propostas (incisos I e II); (3) saneamento: erros ou falhas que não alterem a substância e a validade jurídica, por despacho fundamentado e acessível a todos (§ 1º); (4) habilitação antecipada já encerrada: sem exclusão por habilitação, salvo fatos supervenientes ou só conhecidos após o julgamento (§ 2º).
+>
+> **O erro clássico:** admitir documento que não existia na abertura, dizer que o saneamento pode alterar a substância do documento ou excluir licitante por motivo de habilitação depois de encerrada a fase antecipada, sem fato superveniente.
+
+> [!tip]- Lupa: qualificação técnica: 4%, 50%, 25% e 3 anos (art. 67)
+> **A ideia em uma frase:** a lei limita o que se pode exigir de atestado, e cada limite tem um número.
+>
+> **Passo a passo:** (1) atestados só das parcelas de maior relevância ou valor significativo: valor individual igual ou superior a 4% do total estimado (§ 1º); (2) quantidades mínimas de até 50% dessas parcelas, vedadas limitações de tempo e de locais (§ 2º); (3) serviços contínuos: tempo mínimo de execução de no máximo 3 anos (§ 5º); (4) atestado de potencial subcontratado: até 25% do objeto (§ 9º); (5) consórcio sem identificação da atividade de cada um: no homogêneo, proporcional à participação (exceto serviços técnicos intelectuais, em que todas valem para cada consorciada); no heterogêneo, por campo de atuação (§ 10).
+>
+> **O erro clássico:** trocar 4% por 5%, "até 50%" por "no mínimo 50%", exigir limitação de tempo ou de local no atestado, ou trocar o consórcio homogêneo pelo heterogêneo.
+
+> [!tip]- Lupa: habilitação econômico-financeira: o que se pode e não se pode exigir (art. 69)
+> **A ideia em uma frase:** a lei permite índices e capital mínimo, mas veda faturamento mínimo e índices de rentabilidade.
+>
+> **Passo a passo:** (1) documentos: balanço, DRE e demais demonstrações dos 2 últimos exercícios e certidão negativa de falência; (2) comprovação objetiva, por coeficientes e índices do edital, justificados no processo; (3) vedados o faturamento anterior mínimo e os índices de rentabilidade ou lucratividade (§ 2º) e os índices e valores não usuais (§ 5º); (4) capital mínimo ou patrimônio líquido mínimo de até 10% do valor estimado, em compras para entrega futura e em obras e serviços (§ 4º); (5) empresa com menos de 2 anos: só o último exercício (§ 6º).
+>
+> **O erro clássico:** admitir faturamento mínimo, tratar os 10% como "no mínimo", exigir 3 exercícios ou aplicar o capital mínimo a qualquer compra (o § 4º fala em compras para entrega futura e em obras e serviços).
+
+> [!tip]- Lupa: revogar, anular, adjudicar e homologar (art. 71)
+> **A ideia em uma frase:** a autoridade superior decide o destino da licitação, e cada decisão tem um motivo próprio.
+>
+> **Passo a passo:** (1) retorno dos autos para saneamento de irregularidades; (2) revogação: conveniência e oportunidade, por fato superveniente devidamente comprovado (§ 2º); (3) anulação: ilegalidade insanável, de ofício ou por provocação; indica os atos viciados, torna sem efeito os dependentes e enseja apuração de responsabilidade (§ 1º); (4) adjudicação do objeto e homologação; (5) na anulação e na revogação, prévia manifestação dos interessados (§ 3º); (6) vale também para a contratação direta e os procedimentos auxiliares (§ 4º).
+>
+> **O erro clássico:** revogar por ilegalidade (é anulação), revogar por fato anterior (tem de ser superveniente), dispensar a manifestação prévia, ou tratar a adjudicação como fase do art. 17 (ela aparece aqui, no art. 71, IV, como ato da autoridade superior, não no rol das fases).
+
+> [!info]- Valores atualizados do art. 70, III, e do art. 75, IV, "c" e § 7º (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: art. 70, III (produto para pesquisa e desenvolvimento, R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, IV, "c" (R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, § 7º (R$ 8.000,00 na lei) = **R$ 10.478,74**.
+> - **Fonte:** tabela do decreto na fonte secundária [Effecti](https://effecti.com.br/decreto-12807-de-2025/); o decreto no Planalto não abriu. Os valores batem com os já registrados (art. 37, § 2º, em R$ 392.952,63). (sem fonte oficial confirmada)
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 17 lista as fases (a adjudicação não é uma delas) e o § 1º permite antecipar a habilitação, que o art. 63, II, e o art. 64, § 2º, tratam.
+> - [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]]: o art. 55 liga o prazo ao critério (maior lance, técnica e preço, melhor técnica) e o art. 56 liga o modo de disputa a ele; os atestados do art. 67 retomam o art. 37, I.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a justificativa das parcelas de maior relevância (art. 18, IX) sustenta o art. 67, § 1º; o valor estimado (art. 23, § 2º) é o "orçado" do art. 59, §§ 4º e 5º.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] e [[P1 - Direito Administrativo#Definições (art. 6º)]]: o consórcio do art. 67, § 10, é o do art. 15; sobrepreço e superfaturamento (art. 6º, LVI e LVII) acompanham a exequibilidade do art. 59.
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: a negociação do art. 61, § 2º, é conduzida pelo agente de contratação ou pela comissão do art. 8º.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 71, § 4º, estende a anulação e a revogação à contratação direta; o art. 70, III, usa o limite de dispensa de compras do art. 75, II, e o valor de P&D do art. 75, IV, "c".
+> - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: o art. 60, § 2º, preserva o art. 44 da LC 123 (empate ficto de ME e EPP).
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: em 01/10 você errou a ordem do desempate (#2926853), marcando o 3º critério (equidade) no lugar do 2º (desempenho contratual).
+> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Fases da Licitação - Julgamento, Habilitação e Encerramento (arts. 55 a 71)" ainda não entrou em nenhum caderno.
+
+> [!quote]- Texto literal: Art. 55 (Lei 14.133/2021, PDF p.2)
+> Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
+> I - para aquisição de bens:
+> a) 8 (oito) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto;
+> b) 15 (quinze) dias úteis, nas hipóteses não abrangidas pela alínea “a” deste inciso;
+> II - no caso de serviços e obras:
+> a) 10 (dez) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços comuns e de obras e serviços comuns de engenharia;
+> b) 25 (vinte e cinco) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto, no caso de serviços especiais e de obras e serviços especiais de engenharia;
+> c) 60 (sessenta) dias úteis, quando o regime de execução for de contratação integrada;
+> d) 35 (trinta e cinco) dias úteis, quando o regime de execução for o de contratação semi-integrada ou nas hipóteses não abrangidas pelas alíneas “a”, “b” e “c” deste inciso;
+> III - para licitação em que se adote o critério de julgamento de maior lance, 15 (quinze) dias úteis;
+> IV - para licitação em que se adote o critério de julgamento de técnica e preço ou de melhor técnica ou conteúdo artístico, 35 (trinta e cinco) dias úteis.
+> § 1º Eventuais modificações no edital implicarão nova divulgação na mesma forma de sua divulgação inicial, além do cumprimento dos mesmos prazos dos atos e procedimentos originais, exceto quando a alteração não comprometer a formulação das propostas.
+> § 2º Os prazos previstos neste artigo poderão, mediante decisão fundamentada, ser reduzidos até a metade nas licitações realizadas pelo Ministério da Saúde, no âmbito do Sistema Único de Saúde (SUS).
+
+> [!quote]- Texto literal: Art. 56 (Lei 14.133/2021, PDF p.2)
+> Art. 56. O modo de disputa poderá ser, isolada ou conjuntamente:
+> I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
+> II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
+> § 1º A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
+> § 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
+> § 3º Serão considerados intermediários os lances:
+> I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
+> II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
+> § 4º Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, nos termos estabelecidos no instrumento convocatório, para a definição das demais colocações.
+> § 5º Nas licitações de obras ou serviços de engenharia, após o julgamento, o licitante vencedor deverá reelaborar e apresentar à Administração, por meio eletrônico, as planilhas com indicação dos quantitativos e dos custos unitários, bem como com detalhamento das Bonificações e Despesas Indiretas (BDI) e dos Encargos Sociais (ES), com os respectivos valores adequados ao valor final da proposta vencedora, admitida a utilização dos preços unitários, no caso de empreitada por preço global, empreitada integral, contratação semi-integrada e contratação integrada, exclusivamente para eventuais adequações indispensáveis no cronograma físico-financeiro e para balizar excepcional aditamento posterior do contrato.
+
+> [!quote]- Texto literal: Art. 57 (Lei 14.133/2021, PDF p.2)
+> Art. 57. O edital de licitação poderá estabelecer intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta.
+
+> [!quote]- Texto literal: Art. 58 (Lei 14.133/2021, PDF p.2)
+> Art. 58. Poderá ser exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia a título de garantia de proposta, como requisito de pré-habilitação.
+> § 1º A garantia de proposta não poderá ser superior a 1% (um por cento) do valor estimado para a contratação.
+> § 2º A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
+> § 3º Implicará execução do valor integral da garantia de proposta a recusa em assinar o contrato ou a não apresentação dos documentos para a contratação.
+> § 4º A garantia de proposta poderá ser prestada nas modalidades de que trata o § 1º do art. 96 desta Lei.
+
+> [!quote]- Texto literal: Art. 59 (Lei 14.133/2021, PDF p.2)
+> Art. 59. Serão desclassificadas as propostas que:
+> I - contiverem vícios insanáveis;
+> II - não obedecerem às especificações técnicas pormenorizadas no edital;
+> III - apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado para a contratação;
+> IV - não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+> V - apresentarem desconformidade com quaisquer outras exigências do edital, desde que insanável.
+> § 1º A verificação da conformidade das propostas poderá ser feita exclusivamente em relação à proposta mais bem classificada.
+> § 2º A Administração poderá realizar diligências para aferir a exequibilidade das propostas ou exigir dos licitantes que ela seja demonstrada, conforme disposto no inciso IV do caput deste artigo.
+> § 3º No caso de obras e serviços de engenharia e arquitetura, para efeito de avaliação da exequibilidade e de sobrepreço, serão considerados o preço global, os quantitativos e os preços unitários tidos como relevantes, observado o critério de aceitabilidade de preços unitário e global a ser fixado no edital, conforme as especificidades do mercado correspondente.
+> § 4º No caso de obras e serviços de engenharia, serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela Administração.
+> § 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85% (oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da proposta, sem prejuízo das demais garantias exigíveis de acordo com esta Lei.
+
+> [!quote]- Texto literal: Art. 60 (Lei 14.133/2021, PDF p.2)
+> Art. 60. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem:
+> I - disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à classificação;
+> II - avaliação do desempenho contratual prévio dos licitantes, para a qual deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos nesta Lei;
+> III - desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme regulamento;
+> IV - desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
+> § 1º Em igualdade de condições, se não houver desempate, será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:
+> I - empresas estabelecidas no território do Estado ou do Distrito Federal do órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no caso de licitação realizada por órgão ou entidade de Município, no território do Estado em que este se localize;
+> II - empresas brasileiras;
+> III - empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+> IV - empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de 29 de dezembro de 2009.
+> § 2º As regras previstas no caput deste artigo não prejudicarão a aplicação do disposto no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+
+> [!quote]- Texto literal: Art. 61 (Lei 14.133/2021, PDF p.2)
+> Art. 61. Definido o resultado do julgamento, a Administração poderá negociar condições mais vantajosas com o primeiro colocado.
+> § 1º A negociação poderá ser feita com os demais licitantes, segundo a ordem de classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua proposta permanecer acima do preço máximo definido pela Administração.
+> § 2º A negociação será conduzida por agente de contratação ou comissão de contratação, na forma de regulamento, e, depois de concluída, terá seu resultado divulgado a todos os licitantes e anexado aos autos do processo licitatório.
+
+> [!quote]- Texto literal: Art. 62 (Lei 14.133/2021, PDF p.2)
+> Art. 62. A habilitação é a fase da licitação em que se verifica o conjunto de informações e documentos necessários e suficientes para demonstrar a capacidade do licitante de realizar o objeto da licitação, dividindo-se em:
+> I - jurídica;
+> II - técnica;
+> III - fiscal, social e trabalhista;
+> IV - econômico-financeira.
+
+> [!quote]- Texto literal: Art. 63 (Lei 14.133/2021, PDF p.2)
+> Art. 63. Na fase de habilitação das licitações serão observadas as seguintes disposições:
+> I - poderá ser exigida dos licitantes a declaração de que atendem aos requisitos de habilitação, e o declarante responderá pela veracidade das informações prestadas, na forma da lei;
+> II - será exigida a apresentação dos documentos de habilitação apenas pelo licitante vencedor, exceto quando a fase de habilitação anteceder a de julgamento;
+> III - serão exigidos os documentos relativos à regularidade fiscal, em qualquer caso, somente em momento posterior ao julgamento das propostas, e apenas do licitante mais bem classificado;
+> IV - será exigida do licitante declaração de que cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+> § 1º Constará do edital de licitação cláusula que exija dos licitantes, sob pena de desclassificação, declaração de que suas propostas econômicas compreendem a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+> § 2º Quando a avaliação prévia do local de execução for imprescindível para o conhecimento pleno das condições e peculiaridades do objeto a ser contratado, o edital de licitação poderá prever, sob pena de inabilitação, a necessidade de o licitante atestar que conhece o local e as condições de realização da obra ou serviço, assegurado a ele o direito de realização de vistoria prévia.
+> § 3º Para os fins previstos no § 2º deste artigo, o edital de licitação sempre deverá prever a possibilidade de substituição da vistoria por declaração formal assinada pelo responsável técnico do licitante acerca do conhecimento pleno das condições e peculiaridades da contratação.
+> § 4º Para os fins previstos no § 2º deste artigo, se os licitantes optarem por realizar vistoria prévia, a Administração deverá disponibilizar data e horário diferentes para os eventuais interessados.
+
+> [!quote]- Texto literal: Art. 64 (Lei 14.133/2021, PDF p.2)
+> Art. 64. Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação de novos documentos, salvo em sede de diligência, para:
+> I - complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura do certame;
+> II - atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas.
+> § 1º Na análise dos documentos de habilitação, a comissão de licitação poderá sanar erros ou falhas que não alterem a substância dos documentos e sua validade jurídica, mediante despacho fundamentado registrado e acessível a todos, atribuindo-lhes eficácia para fins de habilitação e classificação.
+> § 2º Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes ou só conhecidos após o julgamento.
+
+> [!quote]- Texto literal: Art. 65 (Lei 14.133/2021, PDF p.2)
+> Art. 65. As condições de habilitação serão definidas no edital.
+> § 1º As empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências da habilitação e ficarão autorizadas a substituir os demonstrativos contábeis pelo balanço de abertura.
+> § 2º A habilitação poderá ser realizada por processo eletrônico de comunicação a distância, nos termos dispostos em regulamento.
+
+> [!quote]- Texto literal: Art. 66 (Lei 14.133/2021, PDF p.2)
+> Art. 66. A habilitação jurídica visa a demonstrar a capacidade de o licitante exercer direitos e assumir obrigações, e a documentação a ser apresentada por ele limita-se à comprovação de existência jurídica da pessoa e, quando cabível, de autorização para o exercício da atividade a ser contratada.
+
+> [!quote]- Texto literal: Art. 67 (Lei 14.133/2021, PDF p.2)
+> Art. 67. A documentação relativa à qualificação técnico-profissional e técnico-operacional será restrita a:
+> I - apresentação de profissional, devidamente registrado no conselho profissional competente, quando for o caso, detentor de atestado de responsabilidade técnica por execução de obra ou serviço de características semelhantes, para fins de contratação;
+> II - certidões ou atestados, regularmente emitidos pelo conselho profissional competente, quando for o caso, que demonstrem capacidade operacional na execução de serviços similares de complexidade tecnológica e operacional equivalente ou superior, bem como documentos comprobatórios emitidos na forma do § 3º do art. 88 desta Lei;
+> III - indicação do pessoal técnico, das instalações e do aparelhamento adequados e disponíveis para a realização do objeto da licitação, bem como da qualificação de cada membro da equipe técnica que se responsabilizará pelos trabalhos;
+> IV - prova do atendimento de requisitos previstos em lei especial, quando for o caso;
+> V - registro ou inscrição na entidade profissional competente, quando for o caso;
+> VI - declaração de que o licitante tomou conhecimento de todas as informações e das condições locais para o cumprimento das obrigações objeto da licitação.
+> § 1º A exigência de atestados será restrita às parcelas de maior relevância ou valor significativo do objeto da licitação, assim consideradas as que tenham valor individual igual ou superior a 4% (quatro por cento) do valor total estimado da contratação.
+> § 2º Observado o disposto no caput e no § 1º deste artigo, será admitida a exigência de atestados com quantidades mínimas de até 50% (cinquenta por cento) das parcelas de que trata o referido parágrafo, vedadas limitações de tempo e de locais específicos relativas aos atestados.
+> § 3º Salvo na contratação de obras e serviços de engenharia, as exigências a que se referem os incisos I e II do caput deste artigo, a critério da Administração, poderão ser substituídas por outra prova de que o profissional ou a empresa possui conhecimento técnico e experiência prática na execução de serviço de características semelhantes, hipótese em que as provas alternativas aceitáveis deverão ser previstas em regulamento.
+> § 4º Serão aceitos atestados ou outros documentos hábeis emitidos por entidades estrangeiras quando acompanhados de tradução para o português, salvo se comprovada a inidoneidade da entidade emissora.
+> § 5º Em se tratando de serviços contínuos, o edital poderá exigir certidão ou atestado que demonstre que o licitante tenha executado serviços similares ao objeto da licitação, em períodos sucessivos ou não, por um prazo mínimo, que não poderá ser superior a 3 (três) anos.
+> § 6º Os profissionais indicados pelo licitante na forma dos incisos I e III do caput deste artigo deverão participar da obra ou serviço objeto da licitação, e será admitida a sua substituição por profissionais de experiência equivalente ou superior, desde que aprovada pela Administração.
+> § 7º Sociedades empresárias estrangeiras atenderão à exigência prevista no inciso V do caput deste artigo por meio da apresentação, no momento da assinatura do contrato, da solicitação de registro perante a entidade profissional competente no Brasil.
+> § 8º Será admitida a exigência da relação dos compromissos assumidos pelo licitante que importem em diminuição da disponibilidade do pessoal técnico referido nos incisos I e III do caput deste artigo.
+> § 9º O edital poderá prever, para aspectos técnicos específicos, que a qualificação técnica seja demonstrada por meio de atestados relativos a potencial subcontratado, limitado a 25% (vinte e cinco por cento) do objeto a ser licitado, hipótese em que mais de um licitante poderá apresentar atestado relativo ao mesmo potencial subcontratado.
+> § 10. Em caso de apresentação por licitante de atestado de desempenho anterior emitido em favor de consórcio do qual tenha feito parte, se o atestado ou o contrato de constituição do consórcio não identificar a atividade desempenhada por cada consorciado individualmente, serão adotados os seguintes critérios na avaliação de sua qualificação técnica:
+> I - caso o atestado tenha sido emitido em favor de consórcio homogêneo, as experiências atestadas deverão ser reconhecidas para cada empresa consorciada na proporção quantitativa de sua participação no consórcio, salvo nas licitações para contratação de serviços técnicos especializados de natureza predominantemente intelectual, em que todas as experiências atestadas deverão ser reconhecidas para cada uma das empresas consorciadas;
+> II - caso o atestado tenha sido emitido em favor de consórcio heterogêneo, as experiências atestadas deverão ser reconhecidas para cada consorciado de acordo com os respectivos campos de atuação, inclusive nas licitações para contratação de serviços técnicos especializados de natureza predominantemente intelectual.
+> § 11. Na hipótese do § 10 deste artigo, para fins de comprovação do percentual de participação do consorciado, caso este não conste expressamente do atestado ou da certidão, deverá ser juntada ao atestado ou à certidão cópia do instrumento de constituição do consórcio.
+> § 12. Na documentação de que trata o inciso I do caput deste artigo, não serão admitidos atestados de responsabilidade técnica de profissionais que, na forma de regulamento, tenham dado causa à aplicação das sanções previstas nos incisos III e IV do caput do art. 156 desta Lei em decorrência de orientação proposta, de prescrição técnica ou de qualquer ato profissional de sua responsabilidade.
+
+> [!quote]- Texto literal: Art. 68 (Lei 14.133/2021, PDF p.2)
+> Art. 68. As habilitações fiscal, social e trabalhista serão aferidas mediante a verificação dos seguintes requisitos:
+> I - a inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro Nacional da Pessoa Jurídica (CNPJ);
+> II - a inscrição no cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao domicílio ou sede do licitante, pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+> III - a regularidade perante a Fazenda federal, estadual e/ou municipal do domicílio ou sede do licitante, ou outra equivalente, na forma da lei;
+> IV - a regularidade relativa à Seguridade Social e ao FGTS, que demonstre cumprimento dos encargos sociais instituídos por lei;
+> V - a regularidade perante a Justiça do Trabalho;
+> VI - o cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal.
+> § 1º Os documentos referidos nos incisos do caput deste artigo poderão ser substituídos ou supridos, no todo ou em parte, por outros meios hábeis a comprovar a regularidade do licitante, inclusive por meio eletrônico.
+> § 2º A comprovação de atendimento do disposto nos incisos III, IV e V do caput deste artigo deverá ser feita na forma da legislação específica.
+
+> [!quote]- Texto literal: Art. 69 (Lei 14.133/2021, PDF p.2)
+> Art. 69. A habilitação econômico-financeira visa a demonstrar a aptidão econômica do licitante para cumprir as obrigações decorrentes do futuro contrato, devendo ser comprovada de forma objetiva, por coeficientes e índices econômicos previstos no edital, devidamente justificados no processo licitatório, e será restrita à apresentação da seguinte documentação:
+> I - balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais;
+> II - certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do licitante.
+> § 1º A critério da Administração, poderá ser exigida declaração, assinada por profissional habilitado da área contábil, que ateste o atendimento pelo licitante dos índices econômicos previstos no edital.
+> § 2º Para o atendimento do disposto no caput deste artigo, é vedada a exigência de valores mínimos de faturamento anterior e de índices de rentabilidade ou lucratividade.
+> § 3º É admitida a exigência da relação dos compromissos assumidos pelo licitante que importem em diminuição de sua capacidade econômico-financeira, excluídas parcelas já executadas de contratos firmados.
+> § 4º A Administração, nas compras para entrega futura e na execução de obras e serviços, poderá estabelecer no edital a exigência de capital mínimo ou de patrimônio líquido mínimo equivalente a até 10% (dez por cento) do valor estimado da contratação.
+> § 5º É vedada a exigência de índices e valores não usualmente adotados para a avaliação de situação econômico-financeira suficiente para o cumprimento das obrigações decorrentes da licitação.
+> § 6º Os documentos referidos no inciso I do caput deste artigo limitar-se-ão ao último exercício no caso de a pessoa jurídica ter sido constituída há menos de 2 (dois) anos.
+
+> [!quote]- Texto literal: Art. 70 (Lei 14.133/2021, PDF p.2)
+> Art. 70. A documentação referida neste Capítulo poderá ser:
+> I - apresentada em original, por cópia ou por qualquer outro meio expressamente admitido pela Administração;
+> II - substituída por registro cadastral emitido por órgão ou entidade pública, desde que previsto no edital e que o registro tenha sido feito em obediência ao disposto nesta Lei;
+> III - dispensada, total ou parcialmente, nas contratações para entrega imediata, nas contratações em valores inferiores a 1/4 (um quarto) do limite para dispensa de licitação para compras em geral e nas contratações de produto para pesquisa e desenvolvimento até o valor de R$ 300.000,00 (trezentos mil reais).
+> Parágrafo único. As empresas estrangeiras que não funcionem no País deverão apresentar documentos equivalentes, na forma de regulamento emitido pelo Poder Executivo federal.
+
+> [!quote]- Texto literal: Art. 71 (Lei 14.133/2021, PDF p.2)
+> Art. 71. Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá:
+> I - determinar o retorno dos autos para saneamento de irregularidades;
+> II - revogar a licitação por motivo de conveniência e oportunidade;
+> III - proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade insanável;
+> IV - adjudicar o objeto e homologar a licitação.
+> § 1º Ao pronunciar a nulidade, a autoridade indicará expressamente os atos com vícios insanáveis, tornando sem efeito todos os subsequentes que deles dependam, e dará ensejo à apuração de responsabilidade de quem lhes tenha dado causa.
+> § 2º O motivo determinante para a revogação do processo licitatório deverá ser resultante de fato superveniente devidamente comprovado.
+> § 3º Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos interessados.
+> § 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
+
 ### Contratação direta (arts. 72 a 75)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1964,7 +2262,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Valores atualizados do art. 75, I e II (internet)
 > - **Decreto nº 12.807, de 29/12/2025**, com vigência a partir de 01/01/2026: obras e serviços de engenharia e manutenção de veículos (inciso I) = **R$ 130.984,20**; outros serviços e compras (inciso II) = **R$ 65.492,11** (reajuste de 4,41%). Os valores anteriores (Decreto 12.343/2024) eram R$ 125.451,15 e R$ 62.725,59.
-> - O valor atualizado do inciso IV, "c" (R$ 300.000,00 na lei) e do § 7º (R$ 8.000,00 na lei) **não foi confirmado**.
+> - Mesmo decreto, mesma fonte secundária: o inciso IV, "c" (R$ 300.000,00 na lei) passou a **R$ 392.952,63**, e o § 7º (R$ 8.000,00 na lei) a **R$ 10.478,74** (ver também a seção Julgamento, habilitação e encerramento, art. 70, III).
 > - **Fonte:** fontes secundárias ([Effecti](https://effecti.com.br/decreto-12807-de-2025/), [Lisix](https://blog.lisix.com.br/decreto-12-807-2025-os-novos-valores-de-dispensa-e-limites-da-lei-14-133)); o decreto no Planalto não abriu (ECONNRESET). Os valores de 2024 vêm do [TCU](https://licitacoesecontratos.tcu.gov.br/5-10-2-1-dispensa-em-razao-do-valor-incisos-i-e-ii-2/) e batem com o reajuste de 4,41%. (sem fonte oficial confirmada)
 
 > [!tip]- Lupa: inexigibilidade × dispensa
