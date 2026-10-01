@@ -2467,6 +2467,203 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 77 (Lei 14.133/2021, PDF p.2)
 > Art. 77. Para a venda de bens imóveis, será concedido direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação.
 
+### Instrumentos auxiliares (arts. 78 a 88)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 78 — os 5 procedimentos auxiliares:** (I) **credenciamento**; (II) **pré-qualificação**; (III) **procedimento de manifestação de interesse**; (IV) **sistema de registro de preços**; (V) **registro cadastral**. § 1º: obedecem a critérios claros e objetivos definidos em regulamento. § 2º: o julgamento da pré-qualificação (II) e da manifestação de interesse (III) segue o <mark style="background:#fff88f">mesmo procedimento das licitações</mark>. *(Lei 14.133/2021, PDF p.2)*
+- **Art. 79 — credenciamento:** pode ser usado em (I) contratação **paralela e não excludente** (contratações simultâneas, em condições padronizadas); (II) **seleção a critério de terceiros** (a escolha do contratado cabe ao beneficiário direto da prestação); (III) **mercados fluidos** (a flutuação constante do valor e das condições inviabiliza a licitação); (IV) **comércio eletrônico** (bens e serviços comuns padronizados no Sicx, Lei 15.266/2025). § 1º, regras (em regulamento): (I) edital de chamamento em sítio oficial, com <mark style="background:#fff88f">cadastramento permanente de novos interessados</mark>; (II) no inciso I, se o objeto não permitir contratar todos de uma vez, critérios objetivos de distribuição da demanda; (III) o edital prevê as condições padronizadas e, nos incisos I e II, define o valor da contratação; (IV) no inciso III, registro das cotações de mercado vigentes na contratação; (V) <span class="g-cond">vedado o cometimento a terceiros do objeto sem autorização expressa</span>; (VI) denúncia por qualquer das partes nos prazos do edital; (VII) no inciso IV, regulamento federal dispõe sobre admissão e permanência dos fornecedores (art. 87), formação de preços, prazos de entrega e recebimento, uso da plataforma, pagamento em prazo <span class="g-prazo">não superior a 30 dias</span> do recebimento e sanções (arts. 155 a 163). § 2º: o Sicx pode ser disponibilizado aos órgãos e entidades do art. 1º, empresas públicas, sociedades de economia mista, subsidiárias e entidades privadas sem fins lucrativos. *(PDF p.2–3; redação vigente do § 1º dada pela Lei 15.266/2025)*
+- **Art. 80 — pré-qualificação:** procedimento técnico-administrativo para selecionar previamente (I) licitantes que reúnam condições de habilitação para futura licitação ou licitação vinculada a programas de obras ou serviços definidos e (II) bens que atendam às exigências técnicas ou de qualidade. § 1º: aberta a licitantes, podem ser dispensados os documentos já no registro cadastral; aberta a bens, pode-se exigir comprovação de qualidade. § 2º: fica <mark style="background:#fff88f">permanentemente aberta</mark> para inscrição. § 3º: o edital traz as informações mínimas para definir o objeto, a modalidade, a forma da futura licitação e os critérios de julgamento. § 4º: os documentos são examinados em <span class="g-prazo">no máximo 10 dias úteis</span>, com correção ou reapresentação para ampliar a competição. § 5º: os bens e serviços pré-qualificados integram o catálogo. § 6º: pode ser em grupos ou segmentos por especialidade. § 7º: pode ser parcial ou total, assegurada a igualdade de condições. § 8º: validade de <span class="g-prazo">1 ano, no máximo</span> (atualizável a qualquer tempo) e não superior à validade dos documentos. § 9º: licitantes e bens pré-qualificados são obrigatoriamente divulgados. § 10: a licitação seguinte pode ser restrita a pré-qualificados. *(PDF p.3)*
+- **Art. 81 — manifestação de interesse:** a Administração pode solicitar à iniciativa privada, por edital de chamamento público, estudos, investigações, levantamentos e projetos de soluções inovadoras de relevância pública. § 1º: os estudos vinculados à contratação e úteis à licitação ficam à disposição dos interessados, e o vencedor ressarce os dispêndios conforme o edital. § 2º: a realização pela iniciativa privada (I) <mark style="background:#fff88f">não atribui direito de preferência</mark> na licitação; (II) não obriga o poder público a licitar; (III) não implica, por si só, direito a ressarcimento; (IV) é remunerada <span class="g-cond">somente pelo vencedor da licitação</span>, vedada a cobrança do poder público. § 3º: a aceitação exige parecer fundamentado (adequação e suficiência, premissas compatíveis com as necessidades, metodologia de maior economia e vantagem). § 4º: pode ser restrito a **startups** (MEI, microempresas e empresas de pequeno porte, de natureza emergente e grande potencial, dedicadas a soluções tecnológicas inovadoras), com validação prévia fundamentada em métricas objetivas na seleção definitiva da inovação. *(PDF p.3)*
+- **Art. 82 — edital do registro de preços:** observa as regras gerais e dispõe sobre (I) as especificidades e a quantidade máxima de cada item; (II) a quantidade mínima a cotar; (III) preços diferentes (locais de entrega, forma e local de acondicionamento, tamanho do lote, outros motivos justificados); (IV) proposta em quantitativo inferior ao máximo; (V) critério de julgamento: <mark style="background:#fff88f">menor preço ou maior desconto</mark> sobre tabela de preços do mercado; (VI) condições para alterar preços; (VII) registro de mais de um fornecedor, se aceitarem cotar ao preço do vencedor, com preferência pela ordem de classificação; (VIII) vedação de o órgão participar de mais de uma ata do mesmo objeto no prazo de validade da que já participou (salvo quantitativo inferior ao máximo); (IX) cancelamento da ata. § 1º: menor preço por **grupo de itens** só se for inviável adjudicar por item e evidenciada a vantagem técnica e econômica, com preço unitário máximo no edital. § 2º: a contratação posterior de item do grupo exige pesquisa de mercado (art. 23, §§ 1º a 3º) e demonstração de vantagem. § 3º: registro com indicação limitada a unidades de contratação, sem total a adquirir, <span class="g-cond">apenas</span> quando (I) primeira licitação do objeto, sem demandas anteriores, (II) alimento perecível ou (III) serviço integrado ao fornecimento de bens. § 4º: nesses casos, é obrigatório o valor máximo da despesa e é vedada a participação de outro órgão na ata. § 5º: pode servir a bens e serviços, inclusive obras e serviços de engenharia, com ampla pesquisa de mercado, seleção conforme regulamento, rotina de controle, atualização periódica dos preços, período de validade definido e inclusão em ata do licitante que aceitar cotar ao preço do vencedor e do que mantiver a proposta original. § 6º: pode, na forma de regulamento, ser usado em inexigibilidade e dispensa para aquisição ou contratação por mais de um órgão. *(PDF p.3)*
+- **Arts. 83 a 85:** art. 83: os preços registrados implicam compromisso de fornecimento nas condições estabelecidas, <mark style="background:#fff88f">mas não obrigam a Administração a contratar</mark>, facultada licitação específica, desde que motivada. Art. 84: a ata vigora por <span class="g-prazo">1 ano</span>, prorrogável por igual período se comprovado o preço vantajoso. Art. 85: obras e serviços de engenharia por registro de preços exigem (I) projeto padronizado, sem complexidade técnica e operacional, e (II) necessidade permanente ou frequente. *(PDF p.3)*
+- **Art. 86 — intenção de registro de preços e adesão:** na fase preparatória, o gerenciador faz o **procedimento público de intenção de registro de preços**, por no mínimo <span class="g-prazo">8 dias úteis</span>, para outros órgãos participarem da ata e para estimar o total; é dispensável se o gerenciador for o único contratante (§ 1º). § 2º: quem não participou pode aderir como **não participante**, com (I) justificativa da vantagem, (II) demonstração de que os valores são compatíveis com o mercado (art. 23) e (III) <span class="g-cond">prévia consulta e aceitação do gerenciador e do fornecedor</span>. § 3º (redação da Lei 14.770/2023): podem aderir (I) órgãos federais, estaduais, distritais e municipais, a ata de gerenciador federal, estadual ou distrital; (II) órgãos municipais, a ata de gerenciador municipal, se o registro de preços foi formalizado por licitação. § 4º: as contratações adicionais não podem exceder, por órgão, <span class="g-num">50%</span> dos quantitativos registrados para o gerenciador e os participantes. § 5º: o total das adesões não pode exceder <span class="g-num">o dobro</span> do quantitativo de cada item registrado, independentemente do número de aderentes. § 6º: a adesão à ata do Executivo federal por órgãos estaduais, distritais e municipais pode ser exigida para transferências voluntárias e não fica sujeita ao limite do § 5º se for execução descentralizada de programa federal, com preços compatíveis. § 7º: na aquisição emergencial de medicamentos e material médico-hospitalar, a adesão à ata do Ministério da Saúde não está sujeita ao § 5º. § 8º: <span class="g-cond">vedada</span> aos órgãos federais a adesão a ata de gerenciador estadual, distrital ou municipal. *(PDF p.3)*
+- **Arts. 87 e 88 — registro cadastral:** art. 87: os órgãos usam o <mark style="background:#fff88f">registro cadastral unificado do PNCP</mark>, para cadastro de licitantes e de contratados (redação da Lei 15.266/2025), na forma de regulamento do Poder Executivo federal. § 1º: é público, amplamente divulgado e permanentemente aberto, com <span class="g-cond">chamamento público pela internet, no mínimo anualmente</span>. § 2º: proibida a exigência de registro cadastral complementar para acesso a edital e anexos. § 3º: licitação restrita a fornecedores cadastrados, nos limites do regulamento e com ampla publicidade. § 4º: admite-se o fornecedor que se cadastra dentro do prazo de apresentação de propostas. Art. 88: ao requerer inscrição ou atualização, o interessado fornece os elementos de habilitação; § 1º: classificação por categorias e grupos, segundo a qualificação técnica e econômico-financeira, com regras objetivas divulgadas; § 2º: certificado renovável; § 3º: o contratante avalia a atuação do contratado e emite documento com o desempenho e as penalidades, que <mark style="background:#fff88f">consta do registro cadastral</mark>; § 4º: a anotação depende da regulamentação do cadastro de atesto de cumprimento de obrigações; § 5º: o registro pode ser alterado, suspenso ou cancelado; § 6º: o requerente pode participar da licitação até a decisão, e a celebração do contrato fica <span class="g-cond">condicionada ao certificado</span>. *(PDF p.3)*
+  ⚠️ O PDF reproduz o art. 79 (§ 1º), o art. 86 (§ 3º) e o art. 87 em redação antiga e em redação vigente (Leis 15.266/2025 e 14.770/2023). O resumo e o texto literal usam só as vigentes.
+
+> [!tip]- Lupa: credenciamento: as 4 hipóteses e as regras
+> **A ideia em uma frase:** o credenciamento é um cadastro aberto de interessados que a Administração contrata quando convocados, em quatro situações em que licitar não faz sentido.
+>
+> **Passo a passo:** (1) paralela e não excludente: vários contratados ao mesmo tempo, em condições padronizadas; (2) seleção a critério de terceiros: quem escolhe é o beneficiário direto da prestação; (3) mercados fluidos: o valor oscila e licitar é inviável; (4) comércio eletrônico no Sicx; (5) regras comuns: edital de chamamento permanente, critérios objetivos de distribuição da demanda se não couberem todos, condições padronizadas, valor definido (hipóteses I e II) ou cotações registradas (hipótese III), sem subcontratação sem autorização e denúncia pelas partes. Exemplo ilustrativo (sem lastro): clínicas credenciadas por um órgão, com o paciente escolhendo onde se tratar, são seleção a critério de terceiros.
+>
+> **O erro clássico:** tratar o credenciamento como dispensa (é hipótese de inexigibilidade, art. 74, IV), achar que o chamamento se encerra com a primeira lista (é permanente) ou trocar a regra do valor (definido nas hipóteses I e II) pela das cotações registradas (hipótese III).
+
+> [!tip]- Lupa: pré-qualificação: aberta, 10 dias úteis, 1 ano
+> **A ideia em uma frase:** a pré-qualificação seleciona antes da licitação licitantes ou bens, e fica sempre aberta.
+>
+> **Passo a passo:** (1) seleciona licitantes com condições de habilitação ou bens que atendam às exigências técnicas ou de qualidade; (2) permanentemente aberta para inscrição (§ 2º); (3) os documentos são examinados em no máximo 10 dias úteis, com correção ou reapresentação (§ 4º); (4) pode ser parcial ou total, com igualdade de condições (§ 7º); (5) validade de no máximo 1 ano, atualizável, e não superior à validade dos documentos (§ 8º); (6) a licitação seguinte pode ser restrita aos pré-qualificados (§ 10); (7) o julgamento segue o das licitações (art. 78, § 2º).
+>
+> **O erro clássico:** dizer que a validade pode chegar a 2 anos, contar o prazo de análise em dias corridos ou tratar a lista como fechada (é permanente).
+
+> [!tip]- Lupa: manifestação de interesse: o que ela não garante
+> **A ideia em uma frase:** a Administração aproveita estudos e projetos da iniciativa privada sem se obrigar a licitar nem a pagar.
+>
+> **Passo a passo:** (1) a Administração abre chamamento público e recebe estudos, investigações, levantamentos e projetos; (2) o realizador não tem preferência, não obriga o poder público a licitar e não tem, por si só, direito a ressarcimento; (3) se houver licitação, quem remunera é o vencedor, e é vedada a cobrança do poder público; (4) a aceitação exige parecer fundamentado; (5) o procedimento pode ser restrito a startups (§ 4º).
+>
+> **O erro clássico:** dizer que o autor dos estudos tem preferência, que a Administração é obrigada a licitar ou a pagar, ou que o ressarcimento é automático.
+
+> [!tip]- Lupa: registro de preços: critério e situações especiais
+> **A ideia em uma frase:** o edital do registro de preços tem critério de julgamento fixo e três regras que a prova troca.
+>
+> **Passo a passo:** (1) critério: menor preço ou maior desconto sobre tabela de preços do mercado (art. 82, V); (2) menor preço por grupo de itens: só se for inviável adjudicar por item e houver vantagem técnica e econômica, com preço unitário máximo (§ 1º); (3) registro sem indicar o total só em 3 situações: primeira licitação do objeto, alimento perecível e serviço integrado ao fornecimento de bens (§ 3º), com valor máximo e sem participação de outro órgão (§ 4º); (4) mais de um fornecedor, se aceitarem cotar ao preço do vencedor (VII); (5) pode servir a obras e serviços de engenharia (art. 85: projeto padronizado e necessidade frequente) e a inexigibilidade e dispensa (§ 6º).
+>
+> **O erro clássico:** usar técnica e preço no registro de preços, aplicar o registro "sem total" fora das 3 situações ou permitir que outro órgão participe da ata sem total.
+
+> [!tip]- Lupa: adesão à ata: 50% por órgão e o dobro no total
+> **A ideia em uma frase:** aderir à ata é exceção, com três condições e dois tetos que a prova troca.
+>
+> **Passo a passo:** (1) o gerenciador abre a intenção de registro de preços por no mínimo 8 dias úteis; (2) quem não participou pode aderir com justificativa da vantagem, preços compatíveis com o mercado (art. 23) e consulta e aceitação do gerenciador e do fornecedor; (3) quem pode aderir está no § 3º; (4) tetos: adicionais de até 50% dos quantitativos registrados, por órgão (§ 4º), e adesões somadas de até o dobro de cada item registrado (§ 5º); (5) fora do dobro: transferências voluntárias de programa federal e medicamentos do Ministério da Saúde (§§ 6º e 7º); (6) órgão federal não adere a ata de gerenciador estadual, distrital ou municipal (§ 8º). Exemplo ilustrativo (sem lastro): ata de 1.000 unidades para o gerenciador e os participantes: cada não participante adere a até 500, e todas as adesões somadas ficam em até 2.000.
+>
+> **O erro clássico:** trocar o 50% (por órgão) pelo dobro (no total), dispensar a aceitação do fornecedor ou permitir que órgão federal adira a ata de outro ente.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: credenciamento (XLIII), pré-qualificação (XLIV), registro de preços (XLV), ata (XLVI), gerenciador, participante e não participante (XLVII a XLIX); o registro cadastral substitui documentos de habilitação.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o credenciamento é hipótese de inexigibilidade (art. 74, IV), e o registro de preços pode servir a dispensa e inexigibilidade (art. 82, § 6º).
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: o art. 28, § 1º, remete aos procedimentos do art. 78, e o leiloeiro oficial, quando usado, é escolhido por credenciamento ou pregão (art. 31, § 1º).
+> - [[P1 - Direito Administrativo#Disposições setoriais (arts. 40 a 52)]]: a prova de conceito do art. 41, II, pode ser exigida na pré-qualificação permanente.
+> - [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]] e [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: o desempenho do contratado anotado no registro cadastral (art. 88, § 3º) alimenta a técnica e preço (arts. 36, § 3º, e 37, III), o desempate (art. 60, II) e a qualificação técnica (art. 67, II); o registro cadastral pode substituir documentos (art. 70, II).
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a pesquisa de mercado do art. 23 é exigida na adesão à ata (art. 86, § 2º, II) e no grupo de itens (art. 82, § 2º).
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 14, I, impede o autor do anteprojeto, do projeto básico ou executivo de disputar a licitação de obra ou serviço relacionado, regra a ter em mente ao lado dos estudos do art. 81.
+> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Instrumentos Auxiliares (arts. 78 a 88)" ainda não entrou em nenhum caderno.
+
+> [!quote]- Texto literal: Art. 78 (Lei 14.133/2021, PDF p.2)
+> Art. 78. São procedimentos auxiliares das licitações e das contratações regidas por esta Lei:
+> I - credenciamento;
+> II - pré-qualificação;
+> III - procedimento de manifestação de interesse;
+> IV - sistema de registro de preços;
+> V - registro cadastral.
+> § 1º Os procedimentos auxiliares de que trata o caput deste artigo obedecerão a critérios claros e objetivos definidos em regulamento.
+> § 2º O julgamento que decorrer dos procedimentos auxiliares das licitações previstos nos incisos II e III do caput deste artigo seguirá o mesmo procedimento das licitações.
+
+> [!quote]- Texto literal: Art. 79 (Lei 14.133/2021, PDF p.2–3; redação vigente, Lei 15.266/2025)
+> Art. 79. O credenciamento poderá ser usado nas seguintes hipóteses de contratação:
+> I - paralela e não excludente: caso em que é viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas;
+> II - com seleção a critério de terceiros: caso em que a seleção do contratado está a cargo do beneficiário direto da prestação;
+> III - em mercados fluidos: caso em que a flutuação constante do valor da prestação e das condições de contratação inviabiliza a seleção de agente por meio de processo de licitação.
+> IV - comércio eletrônico: caso em que a Administração visa a contratar bens e serviços comuns padronizados ofertados no Sistema de Compras Expressas (Sicx).
+> § 1º Os procedimentos de credenciamento serão definidos em regulamento, observadas as seguintes regras:
+> I - a Administração deverá divulgar e manter à disposição do público, em sítio eletrônico oficial, edital de chamamento de interessados, de modo a permitir o cadastramento permanente de novos interessados;
+> II - na hipótese do inciso I do caput deste artigo, quando o objeto não permitir a contratação imediata e simultânea de todos os credenciados, deverão ser adotados critérios objetivos de distribuição da demanda;
+> III - o edital de chamamento de interessados deverá prever as condições padronizadas de contratação e, nas hipóteses dos incisos I e II do caput deste artigo, deverá definir o valor da contratação;
+> IV - na hipótese do inciso III do caput deste artigo, a Administração deverá registrar as cotações de mercado vigentes no momento da contratação;
+> V - não será permitido o cometimento a terceiros do objeto contratado sem autorização expressa da Administração;
+> VI - será admitida a denúncia por qualquer das partes nos prazos fixados no edital.
+> VII - na hipótese do inciso IV do caput deste artigo, regulamento do Poder Executivo federal disporá sobre:
+> a) as condições de admissão e de permanência dos fornecedores, observado o disposto no art. 87 desta Lei;
+> b) as regras para inclusão de bens e serviços e para formação e alteração dos preços;
+> c) os prazos e os métodos para entrega e recebimento dos bens e serviços;
+> d) as regras de instrução processual e de uso da plataforma;
+> e) as condições de pagamento, com prazo não superior a 30 (trinta) dias, contado do recebimento do bem ou serviço;
+> f) as sanções aplicáveis ao responsável por infrações, observado o disposto nos arts. 155 a 163 desta Lei.
+> § 2º O Sicx poderá ser disponibilizado para os órgãos e entidades de que trata o caput do art. 1º desta Lei, para empresas públicas, para sociedades de economia mista e suas subsidiárias e para entidades privadas sem fins lucrativos.
+
+> [!quote]- Texto literal: Art. 80 (Lei 14.133/2021, PDF p.3)
+> Art. 80. A pré-qualificação é o procedimento técnico-administrativo para selecionar previamente:
+> I - licitantes que reúnam condições de habilitação para participar de futura licitação ou de licitação vinculada a programas de obras ou de serviços objetivamente definidos;
+> II - bens que atendam às exigências técnicas ou de qualidade estabelecidas pela Administração.
+> § 1º Na pré-qualificação observar-se-á o seguinte:
+> I - quando aberta a licitantes, poderão ser dispensados os documentos que já constarem do registro cadastral;
+> II - quando aberta a bens, poderá ser exigida a comprovação de qualidade.
+> § 2º O procedimento de pré-qualificação ficará permanentemente aberto para a inscrição de interessados.
+> § 3º Quanto ao procedimento de pré-qualificação, constarão do edital:
+> I - as informações mínimas necessárias para definição do objeto;
+> II - a modalidade, a forma da futura licitação e os critérios de julgamento.
+> § 4º A apresentação de documentos far-se-á perante órgão ou comissão indicada pela Administração, que deverá examiná-los no prazo máximo de 10 (dez) dias úteis e determinar correção ou reapresentação de documentos, quando for o caso, com vistas à ampliação da competição.
+> § 5º Os bens e os serviços pré-qualificados deverão integrar o catálogo de bens e serviços da Administração.
+> § 6º A pré-qualificação poderá ser realizada em grupos ou segmentos, segundo as especialidades dos fornecedores.
+> § 7º A pré-qualificação poderá ser parcial ou total, com alguns ou todos os requisitos técnicos ou de habilitação necessários à contratação, assegurada, em qualquer hipótese, a igualdade de condições entre os concorrentes.
+> § 8º Quanto ao prazo, a pré-qualificação terá validade:
+> I - de 1 (um) ano, no máximo, e poderá ser atualizada a qualquer tempo;
+> II - não superior ao prazo de validade dos documentos apresentados pelos interessados.
+> § 9º Os licitantes e os bens pré-qualificados serão obrigatoriamente divulgados e mantidos à disposição do público.
+> § 10. A licitação que se seguir ao procedimento da pré-qualificação poderá ser restrita a licitantes ou bens pré-qualificados.
+
+> [!quote]- Texto literal: Art. 81 (Lei 14.133/2021, PDF p.3)
+> Art. 81. A Administração poderá solicitar à iniciativa privada, mediante procedimento aberto de manifestação de interesse a ser iniciado com a publicação de edital de chamamento público, a propositura e a realização de estudos, investigações, levantamentos e projetos de soluções inovadoras que contribuam com questões de relevância pública, na forma de regulamento.
+> § 1º Os estudos, as investigações, os levantamentos e os projetos vinculados à contratação e de utilidade para a licitação, realizados pela Administração ou com a sua autorização, estarão à disposição dos interessados, e o vencedor da licitação deverá ressarcir os dispêndios correspondentes, conforme especificado no edital.
+> § 2º A realização, pela iniciativa privada, de estudos, investigações, levantamentos e projetos em decorrência do procedimento de manifestação de interesse previsto no caput deste artigo:
+> I - não atribuirá ao realizador direito de preferência no processo licitatório;
+> II - não obrigará o poder público a realizar licitação;
+> III - não implicará, por si só, direito a ressarcimento de valores envolvidos em sua elaboração;
+> IV - será remunerada somente pelo vencedor da licitação, vedada, em qualquer hipótese, a cobrança de valores do poder público.
+> § 3º Para aceitação dos produtos e serviços de que trata o caput deste artigo, a Administração deverá elaborar parecer fundamentado com a demonstração de que o produto ou serviço entregue é adequado e suficiente à compreensão do objeto, de que as premissas adotadas são compatíveis com as reais necessidades do órgão e de que a metodologia proposta é a que propicia maior economia e vantagem entre as demais possíveis.
+> § 4º O procedimento previsto no caput deste artigo poderá ser restrito a startups, assim considerados os microempreendedores individuais, as microempresas e as empresas de pequeno porte, de natureza emergente e com grande potencial, que se dediquem à pesquisa, ao desenvolvimento e à implementação de novos produtos ou serviços baseados em soluções tecnológicas inovadoras que possam causar alto impacto, exigida, na seleção definitiva da inovação, validação prévia fundamentada em métricas objetivas, de modo a demonstrar o atendimento das necessidades da Administração.
+
+> [!quote]- Texto literal: Art. 82 (Lei 14.133/2021, PDF p.3)
+> Art. 82. O edital de licitação para registro de preços observará as regras gerais desta Lei e deverá dispor sobre:
+> I - as especificidades da licitação e de seu objeto, inclusive a quantidade máxima de cada item que poderá ser adquirida;
+> II - a quantidade mínima a ser cotada de unidades de bens ou, no caso de serviços, de unidades de medida;
+> III - a possibilidade de prever preços diferentes:
+> a) quando o objeto for realizado ou entregue em locais diferentes;
+> b) em razão da forma e do local de acondicionamento;
+> c) quando admitida cotação variável em razão do tamanho do lote;
+> d) por outros motivos justificados no processo;
+> IV - a possibilidade de o licitante oferecer ou não proposta em quantitativo inferior ao máximo previsto no edital, obrigando-se nos limites dela;
+> V - o critério de julgamento da licitação, que será o de menor preço ou o de maior desconto sobre tabela de preços praticada no mercado;
+> VI - as condições para alteração de preços registrados;
+> VII - o registro de mais de um fornecedor ou prestador de serviço, desde que aceitem cotar o objeto em preço igual ao do licitante vencedor, assegurada a preferência de contratação de acordo com a ordem de classificação;
+> VIII - a vedação à participação do órgão ou entidade em mais de uma ata de registro de preços com o mesmo objeto no prazo de validade daquela de que já tiver participado, salvo na ocorrência de ata que tenha registrado quantitativo inferior ao máximo previsto no edital;
+> IX - as hipóteses de cancelamento da ata de registro de preços e suas consequências.
+> § 1º O critério de julgamento de menor preço por grupo de itens somente poderá ser adotado quando for demonstrada a inviabilidade de se promover a adjudicação por item e for evidenciada a sua vantagem técnica e econômica, e o critério de aceitabilidade de preços unitários máximos deverá ser indicado no edital.
+> § 2º Na hipótese de que trata o § 1º deste artigo, observados os parâmetros estabelecidos nos §§ 1º, 2º e 3º do art. 23 desta Lei, a contratação posterior de item específico constante de grupo de itens exigirá prévia pesquisa de mercado e demonstração de sua vantagem para o órgão ou entidade.
+> § 3º É permitido registro de preços com indicação limitada a unidades de contratação, sem indicação do total a ser adquirido, apenas nas seguintes situações:
+> I - quando for a primeira licitação para o objeto e o órgão ou entidade não tiver registro de demandas anteriores;
+> II - no caso de alimento perecível;
+> III - no caso em que o serviço estiver integrado ao fornecimento de bens.
+> § 4º Nas situações referidas no § 3º deste artigo, é obrigatória a indicação do valor máximo da despesa e é vedada a participação de outro órgão ou entidade na ata.
+> § 5º O sistema de registro de preços poderá ser usado para a contratação de bens e serviços, inclusive de obras e serviços de engenharia, observadas as seguintes condições:
+> I - realização prévia de ampla pesquisa de mercado;
+> II - seleção de acordo com os procedimentos previstos em regulamento;
+> III - desenvolvimento obrigatório de rotina de controle;
+> IV - atualização periódica dos preços registrados;
+> V - definição do período de validade do registro de preços;
+> VI - inclusão, em ata de registro de preços, do licitante que aceitar cotar os bens ou serviços em preços iguais aos do licitante vencedor na sequência de classificação da licitação e inclusão do licitante que mantiver sua proposta original.
+> § 6º O sistema de registro de preços poderá, na forma de regulamento, ser utilizado nas hipóteses de inexigibilidade e de dispensa de licitação para a aquisição de bens ou para a contratação de serviços por mais de um órgão ou entidade.
+
+> [!quote]- Texto literal: Art. 83 (Lei 14.133/2021, PDF p.3)
+> Art. 83. A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição pretendida, desde que devidamente motivada.
+
+> [!quote]- Texto literal: Art. 84 (Lei 14.133/2021, PDF p.3)
+> Art. 84. O prazo de vigência da ata de registro de preços será de 1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso.
+> Parágrafo único. O contrato decorrente da ata de registro de preços terá sua vigência estabelecida em conformidade com as disposições nela contidas.
+
+> [!quote]- Texto literal: Art. 85 (Lei 14.133/2021, PDF p.3)
+> Art. 85. A Administração poderá contratar a execução de obras e serviços de engenharia pelo sistema de registro de preços, desde que atendidos os seguintes requisitos:
+> I - existência de projeto padronizado, sem complexidade técnica e operacional;
+> II - necessidade permanente ou frequente de obra ou serviço a ser contratado.
+
+> [!quote]- Texto literal: Art. 86 (Lei 14.133/2021, PDF p.3; § 3º na redação da Lei 14.770/2023)
+> Art. 86. O órgão ou entidade gerenciadora deverá, na fase preparatória do processo licitatório, para fins de registro de preços, realizar procedimento público de intenção de registro de preços para, nos termos de regulamento, possibilitar, pelo prazo mínimo de 8 (oito) dias úteis, a participação de outros órgãos ou entidades na respectiva ata e determinar a estimativa total de quantidades da contratação.
+> § 1º O procedimento previsto no caput deste artigo será dispensável quando o órgão ou entidade gerenciadora for o único contratante.
+> § 2º Se não participarem do procedimento previsto no caput deste artigo, os órgãos e entidades poderão aderir à ata de registro de preços na condição de não participantes, observados os seguintes requisitos:
+> I - apresentação de justificativa da vantagem da adesão, inclusive em situações de provável desabastecimento ou descontinuidade de serviço público;
+> II - demonstração de que os valores registrados estão compatíveis com os valores praticados pelo mercado na forma do art. 23 desta Lei;
+> III - prévias consulta e aceitação do órgão ou entidade gerenciadora e do fornecedor.
+> § 3º A faculdade de aderir à ata de registro de preços na condição de não participante poderá ser exercida:
+> I - por órgãos e entidades da Administração Pública federal, estadual, distrital e municipal, relativamente a ata de registro de preços de órgão ou entidade gerenciadora federal, estadual ou distrital; ou
+> II - por órgãos e entidades da Administração Pública municipal, relativamente a ata de registro de preços de órgão ou entidade gerenciadora municipal, desde que o sistema de registro de preços tenha sido formalizado mediante licitação.
+> § 4º As aquisições ou as contratações adicionais a que se refere o § 2º deste artigo não poderão exceder, por órgão ou entidade, a 50% (cinquenta por cento) dos quantitativos dos itens do instrumento convocatório registrados na ata de registro de preços para o órgão gerenciador e para os órgãos participantes.
+> § 5º O quantitativo decorrente das adesões à ata de registro de preços a que se refere o § 2º deste artigo não poderá exceder, na totalidade, ao dobro do quantitativo de cada item registrado na ata de registro de preços para o órgão gerenciador e órgãos participantes, independentemente do número de órgãos não participantes que aderirem.
+> § 6º A adesão à ata de registro de preços de órgão ou entidade gerenciadora do Poder Executivo federal por órgãos e entidades da Administração Pública estadual, distrital e municipal poderá ser exigida para fins de transferências voluntárias, não ficando sujeita ao limite de que trata o § 5º deste artigo se destinada à execução descentralizada de programa ou projeto federal e comprovada a compatibilidade dos preços registrados com os valores praticados no mercado na forma do art. 23 desta Lei.
+> § 7º Para aquisição emergencial de medicamentos e material de consumo médico-hospitalar por órgãos e entidades da Administração Pública federal, estadual, distrital e municipal, a adesão à ata de registro de preços gerenciada pelo Ministério da Saúde não estará sujeita ao limite de que trata o § 5º deste artigo.
+> § 8º Será vedada aos órgãos e entidades da Administração Pública federal a adesão à ata de registro de preços gerenciada por órgão ou entidade estadual, distrital ou municipal.
+
+> [!quote]- Texto literal: Art. 87 (Lei 14.133/2021, PDF p.3; redação da Lei 15.266/2025)
+> Art. 87. Para os fins desta Lei, os órgãos e entidades da Administração Pública deverão utilizar o sistema de registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP), para efeito de cadastro unificado de licitantes e de contratados, na forma estabelecida em regulamento do Poder Executivo federal.
+> § 1º O sistema de registro cadastral unificado será público e deverá ser amplamente divulgado e estar permanentemente aberto aos interessados, e será obrigatória a realização de chamamento público pela internet, no mínimo anualmente, para atualização dos registros existentes e para ingresso de novos interessados.
+> § 2º É proibida a exigência, pelo órgão ou entidade licitante, de registro cadastral complementar para acesso a edital e anexos.
+> § 3º A Administração poderá realizar licitação restrita a fornecedores cadastrados, atendidos os critérios, as condições e os limites estabelecidos em regulamento, bem como a ampla publicidade dos procedimentos para o cadastramento.
+> § 4º Na hipótese a que se refere o § 3º deste artigo, será admitido fornecedor que realize seu cadastro dentro do prazo previsto no edital para apresentação de propostas.
+
+> [!quote]- Texto literal: Art. 88 (Lei 14.133/2021, PDF p.3)
+> Art. 88. Ao requerer, a qualquer tempo, inscrição no cadastro ou a sua atualização, o interessado fornecerá os elementos necessários exigidos para habilitação previstos nesta Lei.
+> § 1º O inscrito, considerada sua área de atuação, será classificado por categorias, subdivididas em grupos, segundo a qualificação técnica e econômico-financeira avaliada, de acordo com regras objetivas divulgadas em sítio eletrônico oficial.
+> § 2º Ao inscrito será fornecido certificado, renovável sempre que atualizar o registro.
+> § 3º A atuação do contratado no cumprimento de obrigações assumidas será avaliada pelo contratante, que emitirá documento comprobatório da avaliação realizada, com menção ao seu desempenho na execução contratual, baseado em indicadores objetivamente definidos e aferidos, e a eventuais penalidades aplicadas, o que constará do registro cadastral em que a inscrição for realizada.
+> § 4º A anotação do cumprimento de obrigações pelo contratado, de que trata o § 3º deste artigo, será condicionada à implantação e à regulamentação do cadastro de atesto de cumprimento de obrigações, apto à realização do registro de forma objetiva, em atendimento aos princípios da impessoalidade, da igualdade, da isonomia, da publicidade e da transparência, de modo a possibilitar a implementação de medidas de incentivo aos licitantes que possuírem ótimo desempenho anotado em seu registro cadastral.
+> § 5º A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro de inscrito que deixar de satisfazer exigências determinadas por esta Lei ou por regulamento.
+> § 6º O interessado que requerer o cadastro na forma do caput deste artigo poderá participar de processo licitatório até a decisão da Administração, e a celebração do contrato ficará condicionada à emissão do certificado referido no § 2º deste artigo.
+
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
