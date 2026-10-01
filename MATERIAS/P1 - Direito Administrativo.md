@@ -1653,6 +1653,109 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > XII - (VETADO).
 > § 2º Os profissionais contratados para os fins do inciso XI do § 1º deste artigo assinarão termo de confidencialidade e abster-se-ão de atividades que possam configurar conflito de interesses.
 
+### Critérios de julgamento (arts. 33 a 39)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 33 — os 6 critérios:** (I) menor preço; (II) maior desconto; (III) melhor técnica ou conteúdo artístico; (IV) técnica e preço; (V) <mark style="background:#fff88f">maior lance, no caso de leilão</mark>; (VI) maior retorno econômico. *(Lei 14.133/2021, PDF p.1)*
+- **Art. 34 — menor preço e maior desconto:** consideram o <mark style="background:#fff88f">menor dispêndio para a Administração</mark>, atendidos os parâmetros mínimos de qualidade do edital (vale também para técnica e preço, quando couber). § 1º: os custos indiretos (manutenção, utilização, reposição, depreciação, impacto ambiental e outros fatores do ciclo de vida) podem entrar no menor dispêndio, <span class="g-cond">sempre que objetivamente mensuráveis</span>, conforme regulamento. § 2º: o maior desconto tem como referência o <mark style="background:#fff88f">preço global fixado no edital</mark>, e o desconto é estendido aos eventuais termos aditivos. *(PDF p.1)*
+- **Art. 35 — melhor técnica ou conteúdo artístico:** considera <span class="g-cond">exclusivamente</span> as propostas técnicas ou artísticas dos licitantes, e o edital define o prêmio ou a remuneração dos vencedores. Parágrafo único: pode ser usado para a contratação de projetos e trabalhos de natureza técnica, científica ou artística. *(PDF p.1)*
+- **Art. 36 — técnica e preço:** a <mark style="background:#fff88f">maior pontuação</mark> resulta da ponderação, por fatores objetivos do edital, das notas de técnica e de preço. § 1º: o critério é escolhido quando o **ETP** demonstrar que avaliar e ponderar a qualidade técnica das propostas que superem os requisitos mínimos é relevante para a Administração, em: (I) serviços técnicos especializados de natureza predominantemente intelectual, caso em que o critério é <span class="g-cond">preferencialmente empregado</span>; (II) serviços majoritariamente dependentes de tecnologia sofisticada e de domínio restrito, atestado por autoridades técnicas de reconhecida qualificação; (III) bens e serviços especiais de TIC; (IV) obras e serviços especiais de engenharia; (V) objetos que admitam soluções específicas e alternativas e variações de execução, com repercussões significativas e concretamente mensuráveis sobre qualidade, produtividade, rendimento e durabilidade, à livre escolha dos licitantes por critérios objetivos do edital. § 2º: avaliam-se e ponderam-se primeiro as propostas técnicas e depois as de preço, <span class="g-num">na proporção máxima de 70%</span> de valoração para a proposta técnica. § 3º: o desempenho pretérito em contratos com a Administração entra na pontuação técnica (art. 88, §§ 3º e 4º, e regulamento). *(PDF p.1)*
+- **Art. 37, caput e § 1º — como se julga a técnica:** o julgamento por melhor técnica ou técnica e preço se faz por (I) verificação da capacitação e da experiência, por <mark style="background:#fff88f">atestados</mark> de obras, produtos ou serviços já realizados; (II) notas a quesitos qualitativos atribuídas por **banca** (conhecimento do objeto, metodologia, programa de trabalho, qualificação das equipes, relação dos produtos); (III) notas por desempenho em contratações anteriores (art. 88, § 3º, e registro cadastral unificado no PNCP). § 1º: a banca tem <span class="g-num">no mínimo 3 membros</span>, que podem ser servidores efetivos ou empregados públicos dos quadros permanentes ou profissionais contratados por conhecimento técnico, experiência ou renome, <span class="g-cond">desde que supervisionados</span> por profissionais designados conforme o art. 7º. *(PDF p.1–2)*
+- **Art. 37, § 2º:** <span class="g-cond">ressalvada a inexigibilidade</span>, na licitação de serviços técnicos especializados de natureza predominantemente intelectual das alíneas "a", "d" e "h" do art. 6º, XVIII (estudos técnicos, planejamentos e projetos; fiscalização, supervisão e gerenciamento; controles de qualidade e demais serviços de engenharia do inciso) com valor estimado <span class="g-num">superior a R$ 300.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo), o julgamento é por (I) melhor técnica ou (II) técnica e preço, <mark style="background:#fff88f">na proporção de 70% para a proposta técnica</mark>. *(PDF p.2)*
+- **Art. 38:** na melhor técnica ou na técnica e preço, a pontuação por <mark style="background:#fff88f">capacitação técnico-profissional</mark> exige que a execução do contrato tenha <span class="g-cond">participação direta e pessoal do profissional</span> correspondente. *(PDF p.2)*
+- **Art. 39 — maior retorno econômico:** usado <mark style="background:#fff88f">exclusivamente para a celebração de contrato de eficiência</mark>; considera a maior economia para a Administração, e a remuneração é um percentual que incide proporcionalmente à economia efetivamente obtida. § 1º: os licitantes apresentam (I) **proposta de trabalho** (obras, serviços ou bens, com os prazos, e a economia estimada, em unidade de medida e em unidade monetária) e (II) **proposta de preço** (percentual sobre a economia estimada em determinado período, em unidade monetária). § 2º: o edital prevê parâmetros objetivos de mensuração da economia, base da remuneração. § 3º: o retorno econômico é a economia estimada pela proposta de trabalho, <mark style="background:#fff88f">deduzida a proposta de preço</mark>. § 4º: se a economia prevista não for gerada, (I) a diferença entre a economia contratada e a obtida é descontada da remuneração e (II) se a diferença superar o limite máximo do contrato, o contratado se sujeita também a outras sanções. *(PDF p.2)*
+
+> [!tip]- Lupa: qual critério para qual modalidade
+> **A ideia em uma frase:** cada critério combina com uma modalidade ou com um tipo de objeto, e a prova troca um pelo outro.
+>
+> **Passo a passo:** (1) leilão → maior lance (art. 33, V; o leilão é a alienação a quem oferecer o maior lance, art. 6º, XL); (2) concurso → melhor técnica ou conteúdo artístico (art. 35; art. 6º, XXXIX); (3) pregão → menor preço ou maior desconto (art. 6º, XLI); (4) concorrência → qualquer um dos cinco critérios do art. 6º, XXXVIII (menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico, maior desconto); (5) maior retorno econômico só no contrato de eficiência (art. 39).
+>
+> **O erro clássico:** pregão por técnica e preço, leilão por maior desconto, concurso por menor preço, ou maior retorno econômico fora do contrato de eficiência.
+
+> [!tip]- Lupa: técnica e preço (quando usar e o 70%)
+> **A ideia em uma frase:** técnica e preço é um critério que o ETP precisa justificar, e a técnica nunca pode valer mais que 70% (no art. 36); no art. 37, § 2º, o 70% é a proporção prevista.
+>
+> **Passo a passo:** (1) o ETP demonstra que a qualidade técnica acima dos mínimos é relevante? Se não, o critério é de preço; (2) se sim, o objeto cabe numa das cinco hipóteses do art. 36, § 1º (nos serviços técnicos intelectuais, "preferencialmente"); (3) as propostas técnicas são avaliadas primeiro, depois as de preço, com no máximo 70% de peso para a técnica (§ 2º); (4) o desempenho pretérito entra na pontuação técnica (§ 3º); (5) no art. 37, § 2º, os serviços das alíneas "a", "d" e "h" do art. 6º, XVIII, acima do valor do parágrafo, são julgados por melhor técnica ou por técnica e preço com 70% de valoração técnica, ressalvada a inexigibilidade.
+>
+> **O erro clássico:** dizer que o 70% é o mínimo (o art. 36, § 2º, diz "proporção máxima"), que a técnica e preço é a regra, que nos serviços intelectuais é obrigatória (o § 1º, I, diz "preferencialmente") ou esquecer a ressalva da inexigibilidade no art. 37, § 2º.
+
+> [!tip]- Lupa: o cálculo do maior retorno econômico (art. 39)
+> **A ideia em uma frase:** vence quem promete a maior economia **depois de descontar o que cobra**, e o contratado só recebe proporcionalmente à economia que de fato gerar.
+>
+> **Passo a passo:** (1) cada licitante apresenta a proposta de trabalho (com a economia estimada) e a proposta de preço (um percentual sobre essa economia); (2) o retorno econômico da proposta é a economia estimada menos a proposta de preço (§ 3º); (3) vence o maior retorno econômico; (4) na execução, a remuneração é proporcional à economia efetivamente obtida; se a economia prevista não vier, a diferença é descontada da remuneração, e, se superar o limite máximo do contrato, há outras sanções (§ 4º). Exemplo ilustrativo (sem lastro): economia estimada de R$ 1.000 e preço de 20% dela (R$ 200) dá retorno econômico de R$ 800; se a economia obtida for R$ 900, a diferença de R$ 100 é descontada da remuneração.
+>
+> **O erro clássico:** calcular o retorno sem deduzir a proposta de preço, tratar a remuneração como valor fixo, ou usar o critério em contratos que não sejam de eficiência.
+
+> [!info]- Valor atualizado do art. 37, § 2º (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: o valor do art. 37, § 2º (R$ 300.000,00 na lei) passou a **R$ 392.952,63**, que é 3 vezes o limite de R$ 130.984,20 do art. 75, I; a relação confere.
+> - **Fonte:** fontes secundárias ([Effecti](https://effecti.com.br/decreto-12807-de-2025/), [Zênite](https://zenite.com.br/2026/01/05/comunicado-no-47-25-decreto-altera-valores-da-lei-14-133-para-compras-publicas/)); o decreto no Planalto não abriu. A busca trouxe também um valor de 2025 que não bate com o múltiplo e foi descartado. (sem fonte oficial confirmada)
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: o art. 6º, XXXVIII a XLII, liga cada modalidade a seus critérios; o inciso XVIII (alíneas a, d e h) é o do art. 37, § 2º; o inciso LIII é o contrato de eficiência do art. 39.
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: o leilão (art. 31) é julgado por maior lance, e o concurso (art. 30) por melhor técnica ou conteúdo artístico (art. 35).
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 18, VIII (modalidade, critério e modo de disputa) e o ETP embasam a escolha da técnica e preço; o art. 24, parágrafo único, e o art. 34, § 2º, tratam do maior desconto (preço estimado ou máximo no edital; desconto sobre o preço global).
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: a banca do art. 37, § 1º, é supervisionada por profissionais designados conforme o art. 7º; a comissão de 3 membros do art. 8º, § 2º, é outra regra.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 37, § 2º, ressalva a inexigibilidade do art. 74, III.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do concurso (julgado por melhor técnica; prazo de 35 dias úteis, art. 55, IV) fica acima.
+> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Critérios de Julgamento (arts. 33 a 39)" ainda não entrou em nenhum caderno.
+
+> [!quote]- Texto literal: Art. 33 (Lei 14.133/2021, PDF p.1)
+> Art. 33. O julgamento das propostas será realizado de acordo com os seguintes critérios:
+> I - menor preço;
+> II - maior desconto;
+> III - melhor técnica ou conteúdo artístico;
+> IV - técnica e preço;
+> V - maior lance, no caso de leilão;
+> VI - maior retorno econômico.
+
+> [!quote]- Texto literal: Art. 34 (Lei 14.133/2021, PDF p.1)
+> Art. 34. O julgamento por menor preço ou maior desconto e, quando couber, por técnica e preço considerará o menor dispêndio para a Administração, atendidos os parâmetros mínimos de qualidade definidos no edital de licitação.
+> § 1º Os custos indiretos, relacionados com as despesas de manutenção, utilização, reposição, depreciação e impacto ambiental do objeto licitado, entre outros fatores vinculados ao seu ciclo de vida, poderão ser considerados para a definição do menor dispêndio, sempre que objetivamente mensuráveis, conforme disposto em regulamento.
+> § 2º O julgamento por maior desconto terá como referência o preço global fixado no edital de licitação, e o desconto será estendido aos eventuais termos aditivos.
+
+> [!quote]- Texto literal: Art. 35 (Lei 14.133/2021, PDF p.1)
+> Art. 35. O julgamento por melhor técnica ou conteúdo artístico considerará exclusivamente as propostas técnicas ou artísticas apresentadas pelos licitantes, e o edital deverá definir o prêmio ou a remuneração que será atribuída aos vencedores.
+> Parágrafo único. O critério de julgamento de que trata o caput deste artigo poderá ser utilizado para a contratação de projetos e trabalhos de natureza técnica, científica ou artística.
+
+> [!quote]- Texto literal: Art. 36 (Lei 14.133/2021, PDF p.1)
+> Art. 36. O julgamento por técnica e preço considerará a maior pontuação obtida a partir da ponderação, segundo fatores objetivos previstos no edital, das notas atribuídas aos aspectos de técnica e de preço da proposta.
+> § 1º O critério de julgamento de que trata o caput deste artigo será escolhido quando estudo técnico preliminar demonstrar que a avaliação e a ponderação da qualidade técnica das propostas que superarem os requisitos mínimos estabelecidos no edital forem relevantes aos fins pretendidos pela Administração nas licitações para contratação de:
+> I - serviços técnicos especializados de natureza predominantemente intelectual, caso em que o critério de julgamento de técnica e preço deverá ser preferencialmente empregado;
+> II - serviços majoritariamente dependentes de tecnologia sofisticada e de domínio restrito, conforme atestado por autoridades técnicas de reconhecida qualificação;
+> III - bens e serviços especiais de tecnologia da informação e de comunicação;
+> IV - obras e serviços especiais de engenharia;
+> V - objetos que admitam soluções específicas e alternativas e variações de execução, com repercussões significativas e concretamente mensuráveis sobre sua qualidade, produtividade, rendimento e durabilidade, quando essas soluções e variações puderem ser adotadas à livre escolha dos licitantes, conforme critérios objetivamente definidos no edital de licitação.
+> § 2º No julgamento por técnica e preço, deverão ser avaliadas e ponderadas as propostas técnicas e, em seguida, as propostas de preço apresentadas pelos licitantes, na proporção máxima de 70% (setenta por cento) de valoração para a proposta técnica.
+> § 3º O desempenho pretérito na execução de contratos com a Administração Pública deverá ser considerado na pontuação técnica, observado o disposto nos §§ 3º e 4º do art. 88 desta Lei e em regulamento.
+
+> [!quote]- Texto literal: Art. 37 (Lei 14.133/2021, PDF p.1–2)
+> Art. 37. O julgamento por melhor técnica ou por técnica e preço deverá ser realizado por:
+> I - verificação da capacitação e da experiência do licitante, comprovadas por meio da apresentação de atestados de obras, produtos ou serviços previamente realizados;
+> II - atribuição de notas a quesitos de natureza qualitativa por banca designada para esse fim, de acordo com orientações e limites definidos em edital, considerados a demonstração de conhecimento do objeto, a metodologia e o programa de trabalho, a qualificação das equipes técnicas e a relação dos produtos que serão entregues;
+> III - atribuição de notas por desempenho do licitante em contratações anteriores aferida nos documentos comprobatórios de que trata o § 3º do art. 88 desta Lei e em registro cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP).
+> § 1º A banca referida no inciso II do caput deste artigo terá no mínimo 3 (três) membros e poderá ser composta de:
+> I - servidores efetivos ou empregados públicos pertencentes aos quadros permanentes da Administração Pública;
+> II - profissionais contratados por conhecimento técnico, experiência ou renome na avaliação dos quesitos especificados em edital, desde que seus trabalhos sejam supervisionados por profissionais designados conforme o disposto no art. 7º desta Lei.
+> § 2º Ressalvados os casos de inexigibilidade de licitação, na licitação para contratação dos serviços técnicos especializados de natureza predominantemente intelectual previstos nas alíneas “a”, “d” e “h” do inciso XVIII do caput do art. 6º desta Lei cujo valor estimado da contratação seja superior a R$ 300.000,00 (trezentos mil reais), o julgamento será por:
+> I - melhor técnica; ou
+> II - técnica e preço, na proporção de 70% (setenta por cento) de valoração da proposta técnica.
+
+> [!quote]- Texto literal: Art. 38 (Lei 14.133/2021, PDF p.2)
+> Art. 38. No julgamento por melhor técnica ou por técnica e preço, a obtenção de pontuação devido à capacitação técnico-profissional exigirá que a execução do respectivo contrato tenha participação direta e pessoal do profissional correspondente.
+
+> [!quote]- Texto literal: Art. 39 (Lei 14.133/2021, PDF p.2)
+> Art. 39. O julgamento por maior retorno econômico, utilizado exclusivamente para a celebração de contrato de eficiência, considerará a maior economia para a Administração, e a remuneração deverá ser fixada em percentual que incidirá de forma proporcional à economia efetivamente obtida na execução do contrato.
+> § 1º Nas licitações que adotarem o critério de julgamento de que trata o caput deste artigo, os licitantes apresentarão:
+> I - proposta de trabalho, que deverá contemplar:
+> a) as obras, os serviços ou os bens, com os respectivos prazos de realização ou fornecimento;
+> b) a economia que se estima gerar, expressa em unidade de medida associada à obra, ao bem ou ao serviço e em unidade monetária;
+> II - proposta de preço, que corresponderá a percentual sobre a economia que se estima gerar durante determinado período, expressa em unidade monetária.
+> § 2º O edital de licitação deverá prever parâmetros objetivos de mensuração da economia gerada com a execução do contrato, que servirá de base de cálculo para a remuneração devida ao contratado.
+> § 3º Para efeito de julgamento da proposta, o retorno econômico será o resultado da economia que se estima gerar com a execução da proposta de trabalho, deduzida a proposta de preço.
+> § 4º Nos casos em que não for gerada a economia prevista no contrato de eficiência:
+> I - a diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
+> II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis.
+
 ### Contratação direta (arts. 72 a 75)
 - [ ] status [dom:: 0] [peso:: 2]
 
