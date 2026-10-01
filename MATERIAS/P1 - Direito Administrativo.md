@@ -1756,6 +1756,200 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > I - a diferença entre a economia contratada e a efetivamente obtida será descontada da remuneração do contratado;
 > II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis.
 
+### Disposições setoriais (arts. 40 a 52)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 40, caput — planejamento de compras:** considera a expectativa de consumo anual e observa: (I) condições de aquisição e pagamento semelhantes às do setor privado; (II) <mark style="background:#fff88f">registro de preços</mark>, quando pertinente; (III) unidades e quantidades por consumo e utilização prováveis, com técnicas quantitativas adequadas, admitido o fornecimento contínuo; (IV) guarda e armazenamento que não deixem o material se deteriorar; (V) os princípios (a) da **padronização** (compatibilidade de especificações estéticas, técnicas ou de desempenho), (b) do **parcelamento**, quando for <span class="g-cond">tecnicamente viável e economicamente vantajoso</span>, e (c) da **responsabilidade fiscal** (despesa estimada comparada à prevista no orçamento). *(Lei 14.133/2021, PDF p.2)*
+- **Art. 40, §§ 1º a 4º:** § 1º: o termo de referência traz os elementos do art. 6º, XXIII, mais (I) especificação do produto, preferencialmente conforme catálogo eletrônico, (II) locais de entrega e regras de recebimento provisório e definitivo, (III) garantia, manutenção e assistência técnica. § 2º: no parcelamento, consideram-se a viabilidade de dividir em **lotes**, o aproveitamento do mercado local (economicidade, atendidos os parâmetros de qualidade) e o dever de ampliar a competição e evitar a concentração de mercado. § 3º: <mark style="background:#fff88f">o parcelamento não é adotado</mark> quando (I) a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar comprar o item do mesmo fornecedor; (II) o objeto for sistema único e integrado, com risco ao conjunto; (III) a padronização ou a escolha de marca levar a fornecedor exclusivo. § 4º: fundamentada no ETP, a Administração pode exigir que a manutenção e a assistência técnica sejam prestadas com deslocamento de técnico ou em unidade a distância compatível. *(PDF p.2)*
+- **Art. 41 — marca, amostra e solidariedade:** no fornecimento de bens, a Administração pode, <span class="g-cond">excepcionalmente</span>: (I) indicar uma ou mais marcas ou modelos, <span class="g-cond">desde que formalmente justificado</span>, em 4 hipóteses: (a) padronização do objeto; (b) compatibilidade com plataformas e padrões já adotados; (c) marca ou modelo vendido por mais de um fornecedor que sejam os únicos capazes de atender; (d) descrição mais bem compreendida pela marca ou modelo, apenas como referência; (II) exigir **amostra ou prova de conceito** na pré-qualificação permanente, no julgamento ou nos lances, ou na vigência do contrato ou da ata, se previsto no edital e justificada a necessidade; (III) vedar marca ou produto quando processo administrativo comprovar que o adquirido antes não atende a requisitos indispensáveis; (IV) solicitar, motivadamente, **carta de solidariedade** do fabricante, para licitante revendedor ou distribuidor. Parágrafo único: a amostra do inciso II, no julgamento ou nos lances, <mark style="background:#fff88f">restringe-se ao licitante provisoriamente vencedor</mark>. *(PDF p.2)*
+- **Art. 42 — prova de qualidade do similar:** por (I) conformidade com normas técnicas (órgãos oficiais, ABNT ou entidade credenciada pelo Inmetro); (II) declaração de atendimento satisfatório de outro órgão de nível federativo equivalente ou superior que adquiriu o produto; (III) certificação, laudo ou documento similar, de instituição oficial ou credenciada, inclusive quanto ao aspecto ambiental. § 1º: o edital pode exigir, como condição de aceitabilidade, certificação por instituição credenciada pelo **Conmetro**. § 2º: a Administração pode oferecer protótipo e exigir amostras do licitante provisoriamente vencedor, para diligência ou como condição para firmar o contrato. § 3º: as amostras podem ser examinadas por instituição de reputação ético-profissional indicada previamente no edital. *(PDF p.2)*
+- **Arts. 43, 44 e 44-A:** art. 43, **padronização**: o processo contém (I) parecer técnico do produto (especificações, desempenho, contratações anteriores, custo, manutenção e garantia), (II) <mark style="background:#fff88f">despacho motivado da autoridade superior</mark> com a adoção do padrão, (III) síntese da justificativa e descrição do padrão em sítio oficial. § 1º: é permitida a padronização com base em processo de outro órgão de nível federativo igual ou superior, com ato motivado (necessidade e riscos) e divulgado. § 2º: software de uso disseminado vai a regulamento. Art. 44: na possibilidade de compra ou locação, o ETP considera os custos e os benefícios de cada opção e indica a mais vantajosa. Art. 44-A (Lei 15.210/2025): na compra de equipamento de diagnóstico ou terapêutico do SUS acima do valor do art. 75, II, considera-se o aproveitamento ao longo da vida útil, e o edital demonstra a capacidade instalada ou o plano de atendimento aos requisitos de operação (§ 1º; §§ 2º a 5º vetados). *(PDF p.2)*
+- **Art. 45 — obras e serviços de engenharia:** devem respeitar, especialmente, as normas sobre (I) disposição final ambientalmente adequada dos resíduos sólidos; (II) mitigação por condicionantes e compensação ambiental do licenciamento; (III) produtos, equipamentos e serviços que reduzam o consumo de energia e de recursos naturais; (IV) avaliação de impacto de vizinhança; (V) proteção do patrimônio histórico, cultural, arqueológico e imaterial; (VI) acessibilidade para pessoas com deficiência ou mobilidade reduzida. *(PDF p.2)*
+- **Art. 46, caput e §§ 1º a 3º — regimes e projeto:** na execução indireta de obras e serviços de engenharia admitem-se 7 regimes: empreitada por preço unitário, por preço global, integral, tarefa, contratação integrada, semi-integrada e fornecimento e prestação de serviço associado. § 1º: <mark style="background:#fff88f">vedada obra ou serviço de engenharia sem projeto executivo</mark>, ressalvado o art. 18, § 3º. § 2º: na **contratação integrada**, a Administração <span class="g-cond">é dispensada do projeto básico</span> e elabora o anteprojeto (metodologia em ato do órgão competente; requisitos do art. 6º, XXIV). § 3º: na integrada, depois que o contratado elabora o projeto básico, desenhos, especificações, memoriais e cronograma físico-financeiro vão à <mark style="background:#fff88f">aprovação da Administração</mark>, que avalia a adequação ao edital e às normas técnicas; vedadas alterações que reduzam a qualidade ou a vida útil; a responsabilidade do contratado pelos riscos do projeto básico é integral. *(PDF p.2)*
+- **Art. 46, §§ 4º a 6º e 9º:** § 4º: na integrada e na semi-integrada, edital e contrato preveem as providências da **desapropriação** (responsável por cada fase, pagamento das indenizações, estimativa do valor, distribuição objetiva de riscos e em nome de quem se registram a imissão provisória e a propriedade). § 5º: na **semi-integrada**, o projeto básico pode ser alterado, com prévia autorização da Administração, se demonstrada a superioridade das inovações (menor custo, mais qualidade, menor prazo ou facilidade de manutenção ou operação), e o contratado assume a responsabilidade integral pelos riscos da alteração. § 6º: cada etapa é precedida da conclusão e da aprovação dos trabalhos das anteriores. § 9º: os regimes II, III, IV, V e VI (preço global, integral, tarefa, integrada e semi-integrada) são licitados por <mark style="background:#fff88f">preço global</mark>, com medição e pagamento por etapas do cronograma físico-financeiro ligadas a metas de resultado, <span class="g-cond">vedada a remuneração por preços unitários</span>. O PDF não traz os §§ 7º e 8º. *(PDF p.2)*
+- **Art. 47 — serviços:** as licitações de serviços atendem aos princípios (I) da padronização e (II) do parcelamento, quando tecnicamente viável e economicamente vantajoso. § 1º: no parcelamento, consideram-se a responsabilidade técnica, o custo de vários contratos frente à redução de custos com a divisão em itens e o dever de ampliar a competição e evitar a concentração de mercado. § 2º: na manutenção e na assistência técnica, o edital define o local de realização, admitida a exigência de deslocamento de técnico ou de unidade do contratado a distância compatível. *(PDF p.2)*
+- **Art. 48 — terceirização:** podem ser executadas por terceiros as atividades **materiais acessórias, instrumentais ou complementares** aos assuntos de competência legal do órgão, e é vedado à Administração ou a seus agentes: (I) indicar pessoas nominadas para executar o objeto; (II) fixar salário inferior ao definido em lei ou ato normativo; (III) estabelecer vínculo de subordinação com funcionário da prestadora; (IV) definir pagamento por exclusivo reembolso dos salários; (V) demandar tarefas fora do escopo do objeto; (VI) prever exigências que sejam intervenção indevida na gestão interna do contratado. Parágrafo único: durante o contrato, <span class="g-cond">é vedado ao contratado contratar cônjuge, companheiro ou parente até o 3º grau</span> de dirigente do órgão ou de agente que atue na licitação, na fiscalização ou na gestão, e a proibição consta do edital. *(PDF p.2)*
+- **Arts. 49 e 50:** art. 49: com justificativa expressa, a Administração pode contratar mais de uma empresa para o mesmo serviço, sem perda de economia de escala, quando (I) o objeto puder ser executado de forma <mark style="background:#fff88f">concorrente e simultânea</mark> e (II) a múltipla execução for conveniente; mantém controle individualizado de cada contratado (parágrafo único). Art. 50: na **dedicação exclusiva de mão de obra**, o contratado comprova, quando solicitado e <span class="g-cond">sob pena de multa</span>, o cumprimento das obrigações trabalhistas e do FGTS dos empregados envolvidos, em especial: registro de ponto; recibos de pagamento (salários, adicionais, horas extras, repouso semanal, 13º); comprovante de depósito do FGTS; recibo de férias e adicional; quitação das obrigações dos dispensados até a extinção do contrato; vale-transporte e vale-alimentação, conforme norma coletiva. *(PDF p.2)*
+- **Arts. 51 e 52:** art. 51: a **locação de imóveis** é precedida de licitação e de avaliação prévia do bem, do estado de conservação, dos custos de adaptações e do prazo de amortização, <span class="g-cond">ressalvado o art. 74, V</span>. Art. 52 (licitações internacionais): o edital se ajusta à política monetária e ao comércio exterior e atende aos órgãos competentes. § 1º: se o estrangeiro puder cotar em moeda estrangeira, o brasileiro também poderá. § 2º: o pagamento ao brasileiro é em <mark style="background:#fff88f">moeda corrente nacional</mark>. § 3º: as garantias de pagamento ao brasileiro são equivalentes às do estrangeiro. § 4º: os gravames sobre os preços constam do edital, por estimativas ou médias dos tributos. § 5º: as propostas de todos seguem as mesmas regras. § 6º: o edital não pode criar barreiras de acesso ao estrangeiro, admitida a margem de preferência do art. 26. *(PDF p.2)*
+
+> [!tip]- Lupa: parcelamento: quando adotar e quando não
+> **A ideia em uma frase:** parcelar é o princípio quando for tecnicamente viável e economicamente vantajoso, e a lei lista três casos em que não se parcela.
+>
+> **Passo a passo:** (1) o princípio vale para compras (art. 40, V, "b") e para serviços (art. 47, II); (2) em compras, avalia-se a divisão em lotes, o mercado local e o dever de ampliar a competição e evitar a concentração (art. 40, § 2º); em serviços, a responsabilidade técnica, o custo de vários contratos e a competição (art. 47, § 1º); (3) não se parcela quando a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar o mesmo fornecedor, quando o objeto for sistema único e integrado com risco ao conjunto, ou quando a padronização ou a marca levar a fornecedor exclusivo (art. 40, § 3º). Exemplo ilustrativo (sem lastro): componentes de um sistema único, em que a falha de um item compromete o todo, não se parcelam.
+>
+> **O erro clássico:** dizer que o parcelamento é sempre obrigatório (ou sempre vedado), esquecer os três casos do § 3º ou aplicar o inciso II a objetos que não formam sistema único e integrado.
+
+> [!tip]- Lupa: marca, amostra e carta de solidariedade (art. 41)
+> **A ideia em uma frase:** indicar marca é exceção justificada, e a amostra recai só sobre o licitante provisoriamente vencedor.
+>
+> **Passo a passo:** (1) o caput diz "excepcionalmente"; (2) indicar marca ou modelo exige justificativa formal e uma de 4 hipóteses (padronização, compatibilidade, únicas capazes ainda que vendidas por mais de um fornecedor, ou só como referência); (3) amostra ou prova de conceito: prevista no edital e justificada, e, no julgamento ou nos lances, só do licitante provisoriamente vencedor; (4) vedar uma marca ou produto exige processo administrativo que comprove o descumprimento anterior; (5) a carta de solidariedade é do fabricante, para licitante revendedor ou distribuidor, e motivada.
+>
+> **O erro clássico:** dizer que a marca pode ser indicada livremente, exigir amostra de todos os licitantes na fase de lances, ou pedir a carta de solidariedade ao próprio fabricante que participa (ela serve ao revendedor ou distribuidor).
+
+> [!tip]- Lupa: o projeto em cada regime (art. 46)
+> **A ideia em uma frase:** o regime define quem faz o projeto e quanto a Administração controla, mas em nenhum regime se faz obra sem projeto executivo.
+>
+> **Passo a passo:** (1) regra geral: vedada obra ou serviço de engenharia sem projeto executivo, salvo a ressalva do art. 18, § 3º (engenharia comum com termo de referência ou projeto básico); (2) integrada: a Administração só elabora o anteprojeto; o contratado faz o projeto básico, a Administração o aprova, são vedadas alterações que reduzam a qualidade ou a vida útil e o risco do projeto básico é integralmente dele (§§ 2º e 3º); (3) semi-integrada: o projeto básico pode ser alterado com autorização, se demonstrada a superioridade das inovações, com o risco da alteração do contratado (§ 5º); (4) integrada e semi-integrada: o edital e o contrato tratam da desapropriação (§ 4º); (5) regimes II a VI: preço global, medição por etapas e metas, sem preços unitários (§ 9º).
+>
+> **O erro clássico:** dizer que na integrada a Administração elabora o projeto básico, que a semi-integrada altera o projeto básico sem autorização, ou que a integrada admite remuneração por preços unitários (o § 9º veda).
+
+> [!tip]- Lupa: terceirização: o que a Administração não pode fazer (art. 48)
+> **A ideia em uma frase:** a Administração contrata o serviço, não a pessoa nem a gestão interna da prestadora.
+>
+> **Passo a passo:** (1) o objeto: atividades materiais acessórias, instrumentais ou complementares aos assuntos de competência legal do órgão; (2) a Administração e seus agentes não podem: indicar pessoas nominadas, fixar salário abaixo do legal, subordinar o funcionário da prestadora, pagar só por reembolso dos salários, mandar fazer tarefa fora do objeto ou intervir na gestão interna do contratado; (3) o contratado não pode contratar parentes até o 3º grau de dirigentes ou de agentes da licitação, da fiscalização ou da gestão, e a proibição consta do edital. Exemplo ilustrativo (sem lastro): o fiscal do contrato que pede a um funcionário da prestadora uma tarefa fora do escopo contratado incide no inciso V.
+>
+> **O erro clássico:** dizer que a Administração pode indicar o profissional terceirizado, definir o pagamento por reembolso dos salários, ou confundir a vedação ao contratado (parágrafo único) com as da Administração (incisos I a VI).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: termo de referência (XXIII), anteprojeto (XXIV), regimes de execução (XXVIII a XXXIV), dedicação exclusiva (XVI), registro de preços (XLV) e licitação internacional (XXXV).
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 18, § 3º (dispensa de projetos), liga-se ao art. 46, § 1º; o art. 22, § 4º (risco do projeto básico), aos §§ 3º e 5º do art. 46; o art. 25, §§ 5º e 6º (licenciamento), ao art. 45; e a margem de preferência do art. 26, ao art. 52, § 6º.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 74, § 1º (vedada preferência por marca) conversa com o art. 41; o art. 74, V e § 5º (locação), com o art. 51; o art. 75, II (limite), com o art. 44-A.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: a prova de conceito do art. 17, § 3º, é a do art. 41, II; o parentesco até o 3º grau do art. 14, IV, reaparece no art. 48, parágrafo único.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os bullets de terceirização (art. 121, § 3º; Tema 725; responsabilidade subsidiária) e a jurisprudência de empreitada por preço global e contratação integrada (que o art. 46, § 9º, explica) ficam acima.
+> - [[2026-09-18 Direito Administrativo]] e [[2026-09-14 Direito Administrativo]]: Disposições Setoriais, Compras, Serviços (arts. 40 a 52) saiu sem erro em 18/09; Jurisprudência de Licitações teve 3/8 em 14/09.
+
+> [!quote]- Texto literal: Art. 40 (Lei 14.133/2021, PDF p.2)
+> Art. 40. O planejamento de compras deverá considerar a expectativa de consumo anual e observar o seguinte:
+> I - condições de aquisição e pagamento semelhantes às do setor privado;
+> II - processamento por meio de sistema de registro de preços, quando pertinente;
+> III - determinação de unidades e quantidades a serem adquiridas em função de consumo e utilização prováveis, cuja estimativa será obtida, sempre que possível, mediante adequadas técnicas quantitativas, admitido o fornecimento contínuo;
+> IV - condições de guarda e armazenamento que não permitam a deterioração do material;
+> V - atendimento aos princípios:
+> a) da padronização, considerada a compatibilidade de especificações estéticas, técnicas ou de desempenho;
+> b) do parcelamento, quando for tecnicamente viável e economicamente vantajoso;
+> c) da responsabilidade fiscal, mediante a comparação da despesa estimada com a prevista no orçamento.
+> § 1º O termo de referência deverá conter os elementos previstos no inciso XXIII do caput do art. 6º desta Lei, além das seguintes informações:
+> I - especificação do produto, preferencialmente conforme catálogo eletrônico de padronização, observados os requisitos de qualidade, rendimento, compatibilidade, durabilidade e segurança;
+> II - indicação dos locais de entrega dos produtos e das regras para recebimentos provisório e definitivo, quando for o caso;
+> III - especificação da garantia exigida e das condições de manutenção e assistência técnica, quando for o caso.
+> § 2º Na aplicação do princípio do parcelamento, referente às compras, deverão ser considerados:
+> I - a viabilidade da divisão do objeto em lotes;
+> II - o aproveitamento das peculiaridades do mercado local, com vistas à economicidade, sempre que possível, desde que atendidos os parâmetros de qualidade; e
+> III - o dever de buscar a ampliação da competição e de evitar a concentração de mercado.
+> § 3º O parcelamento não será adotado quando:
+> I - a economia de escala, a redução de custos de gestão de contratos ou a maior vantagem na contratação recomendar a compra do item do mesmo fornecedor;
+> II - o objeto a ser contratado configurar sistema único e integrado e houver a possibilidade de risco ao conjunto do objeto pretendido;
+> III - o processo de padronização ou de escolha de marca levar a fornecedor exclusivo.
+> § 4º Em relação à informação de que trata o inciso III do § 1º deste artigo, desde que fundamentada em estudo técnico preliminar, a Administração poderá exigir que os serviços de manutenção e assistência técnica sejam prestados mediante deslocamento de técnico ou disponibilizados em unidade de prestação de serviços localizada em distância compatível com suas necessidades.
+
+> [!quote]- Texto literal: Art. 41 (Lei 14.133/2021, PDF p.2)
+> Art. 41. No caso de licitação que envolva o fornecimento de bens, a Administração poderá excepcionalmente:
+> I - indicar uma ou mais marcas ou modelos, desde que formalmente justificado, nas seguintes hipóteses:
+> a) em decorrência da necessidade de padronização do objeto;
+> b) em decorrência da necessidade de manter a compatibilidade com plataformas e padrões já adotados pela Administração;
+> c) quando determinada marca ou modelo comercializados por mais de um fornecedor forem os únicos capazes de atender às necessidades do contratante;
+> d) quando a descrição do objeto a ser licitado puder ser mais bem compreendida pela identificação de determinada marca ou determinado modelo aptos a servir apenas como referência;
+> II - exigir amostra ou prova de conceito do bem no procedimento de pré-qualificação permanente, na fase de julgamento das propostas ou de lances, ou no período de vigência do contrato ou da ata de registro de preços, desde que previsto no edital da licitação e justificada a necessidade de sua apresentação;
+> III - vedar a contratação de marca ou produto, quando, mediante processo administrativo, restar comprovado que produtos adquiridos e utilizados anteriormente pela Administração não atendem a requisitos indispensáveis ao pleno adimplemento da obrigação contratual;
+> IV - solicitar, motivadamente, carta de solidariedade emitida pelo fabricante, que assegure a execução do contrato, no caso de licitante revendedor ou distribuidor.
+> Parágrafo único. A exigência prevista no inciso II do caput deste artigo restringir-se-á ao licitante provisoriamente vencedor quando realizada na fase de julgamento das propostas ou de lances.
+
+> [!quote]- Texto literal: Art. 42 (Lei 14.133/2021, PDF p.2)
+> Art. 42. A prova de qualidade de produto apresentado pelos proponentes como similar ao das marcas eventualmente indicadas no edital será admitida por qualquer um dos seguintes meios:
+> I - comprovação de que o produto está de acordo com as normas técnicas determinadas pelos órgãos oficiais competentes, pela Associação Brasileira de Normas Técnicas (ABNT) ou por outra entidade credenciada pelo Inmetro;
+> II - declaração de atendimento satisfatório emitida por outro órgão ou entidade de nível federativo equivalente ou superior que tenha adquirido o produto;
+> III - certificação, certificado, laudo laboratorial ou documento similar que possibilite a aferição da qualidade e da conformidade do produto ou do processo de fabricação, inclusive sob o aspecto ambiental, emitido por instituição oficial competente ou por entidade credenciada.
+> § 1º O edital poderá exigir, como condição de aceitabilidade da proposta, certificação de qualidade do produto por instituição credenciada pelo Conselho Nacional de Metrologia, Normalização e Qualidade Industrial (Conmetro).
+> § 2º A Administração poderá, nos termos do edital de licitação, oferecer protótipo do objeto pretendido e exigir, na fase de julgamento das propostas, amostras do licitante provisoriamente vencedor, para atender a diligência ou, após o julgamento, como condição para firmar contrato.
+> § 3º No interesse da Administração, as amostras a que se refere o § 2º deste artigo poderão ser examinadas por instituição com reputação ético-profissional na especialidade do objeto, previamente indicada no edital.
+
+> [!quote]- Texto literal: Art. 43 (Lei 14.133/2021, PDF p.2)
+> Art. 43. O processo de padronização deverá conter:
+> I - parecer técnico sobre o produto, considerados especificações técnicas e estéticas, desempenho, análise de contratações anteriores, custo e condições de manutenção e garantia;
+> II - despacho motivado da autoridade superior, com a adoção do padrão;
+> III - síntese da justificativa e descrição sucinta do padrão definido, divulgadas em sítio eletrônico oficial.
+> § 1º É permitida a padronização com base em processo de outro órgão ou entidade de nível federativo igual ou superior ao do órgão adquirente, devendo o ato que decidir pela adesão a outra padronização ser devidamente motivado, com indicação da necessidade da Administração e dos riscos decorrentes dessa decisão, e divulgado em sítio eletrônico oficial.
+> § 2º As contratações de soluções baseadas em **software** de uso disseminado serão disciplinadas em regulamento que defina processo de gestão estratégica das contratações desse tipo de solução.
+
+> [!quote]- Texto literal: Art. 44 (Lei 14.133/2021, PDF p.2)
+> Art. 44. Quando houver a possibilidade de compra ou de locação de bens, o estudo técnico preliminar deverá considerar os custos e os benefícios de cada opção, com indicação da alternativa mais vantajosa.
+
+> [!quote]- Texto literal: Art. 44-A (Lei 15.210/2025) (Lei 14.133/2021, PDF p.2)
+> Art. 44-A. O processo licitatório para compra de equipamento destinado a procedimento diagnóstico ou terapêutico no âmbito do Sistema Único de Saúde (SUS) que tenha valor superior ao previsto no inciso II do art. 75 desta Lei deve levar em consideração o seu adequado aproveitamento ao longo de sua vida útil.
+> § 1º No edital de licitação, deve constar a demonstração da capacidade instalada para operação do equipamento ou o plano de atendimento aos requisitos necessários à operação.
+> § 2º (VETADO).
+> § 3º (VETADO).
+> § 4º (VETADO).
+> § 5º (VETADO).
+
+> [!quote]- Texto literal: Art. 45 (Lei 14.133/2021, PDF p.2)
+> Art. 45. As licitações de obras e serviços de engenharia devem respeitar, especialmente, as normas relativas a:
+> I - disposição final ambientalmente adequada dos resíduos sólidos gerados pelas obras contratadas;
+> II - mitigação por condicionantes e compensação ambiental, que serão definidas no procedimento de licenciamento ambiental;
+> III - utilização de produtos, de equipamentos e de serviços que, comprovadamente, favoreçam a redução do consumo de energia e de recursos naturais;
+> IV - avaliação de impacto de vizinhança, na forma da legislação urbanística;
+> V - proteção do patrimônio histórico, cultural, arqueológico e imaterial, inclusive por meio da avaliação do impacto direto ou indireto causado pelas obras contratadas;
+> VI - acessibilidade para pessoas com deficiência ou com mobilidade reduzida.
+
+> [!quote]- Texto literal: Art. 46 (Lei 14.133/2021, PDF p.2)
+> Art. 46. Na execução indireta de obras e serviços de engenharia, são admitidos os seguintes regimes:
+> I - empreitada por preço unitário;
+> II - empreitada por preço global;
+> III - empreitada integral;
+> IV - contratação por tarefa;
+> V - contratação integrada;
+> VI - contratação semi-integrada;
+> VII - fornecimento e prestação de serviço associado.
+> § 1º É vedada a realização de obras e serviços de engenharia sem projeto executivo, ressalvada a hipótese prevista no § 3º do art. 18 desta Lei.
+> § 2º A Administração é dispensada da elaboração de projeto básico nos casos de contratação integrada, hipótese em que deverá ser elaborado anteprojeto de acordo com metodologia definida em ato do órgão competente, observados os requisitos estabelecidos no inciso XXIV do art. 6º desta Lei.
+> § 3º Na contratação integrada, após a elaboração do projeto básico pelo contratado, o conjunto de desenhos, especificações, memoriais e cronograma físico-financeiro deverá ser submetido à aprovação da Administração, que avaliará sua adequação em relação aos parâmetros definidos no edital e conformidade com as normas técnicas, vedadas alterações que reduzam a qualidade ou a vida útil do empreendimento e mantida a responsabilidade integral do contratado pelos riscos associados ao projeto básico.
+> § 4º Nos regimes de contratação integrada e semi-integrada, o edital e o contrato, sempre que for o caso, deverão prever as providências necessárias para a efetivação de desapropriação autorizada pelo poder público, bem como:
+> I - o responsável por cada fase do procedimento expropriatório;
+> II - a responsabilidade pelo pagamento das indenizações devidas;
+> III - a estimativa do valor a ser pago a título de indenização pelos bens expropriados, inclusive de custos correlatos;
+> IV - a distribuição objetiva de riscos entre as partes, incluído o risco pela diferença entre o custo da desapropriação e a estimativa de valor e pelos eventuais danos e prejuízos ocasionados por atraso na disponibilização dos bens expropriados;
+> V - em nome de quem deverá ser promovido o registro de imissão provisória na posse e o registro de propriedade dos bens a serem desapropriados.
+> § 5º Na contratação semi-integrada, mediante prévia autorização da Administração, o projeto básico poderá ser alterado, desde que demonstrada a superioridade das inovações propostas pelo contratado em termos de redução de custos, de aumento da qualidade, de redução do prazo de execução ou de facilidade de manutenção ou operação, assumindo o contratado a responsabilidade integral pelos riscos associados à alteração do projeto básico.
+> § 6º A execução de cada etapa será obrigatoriamente precedida da conclusão e da aprovação, pela autoridade competente, dos trabalhos relativos às etapas anteriores.
+> § 9º Os regimes de execução a que se referem os incisos II, III, IV, V e VI do caput deste artigo serão licitados por preço global e adotarão sistemática de medição e pagamento associada à execução de etapas do cronograma físico-financeiro vinculadas ao cumprimento de metas de resultado, vedada a adoção de sistemática de remuneração orientada por preços unitários ou referenciada pela execução de quantidades de itens unitários.
+
+> [!quote]- Texto literal: Art. 47 (Lei 14.133/2021, PDF p.2)
+> Art. 47. As licitações de serviços atenderão aos princípios:
+> I - da padronização, considerada a compatibilidade de especificações estéticas, técnicas ou de desempenho;
+> II - do parcelamento, quando for tecnicamente viável e economicamente vantajoso.
+> § 1º Na aplicação do princípio do parcelamento deverão ser considerados:
+> I - a responsabilidade técnica;
+> II - o custo para a Administração de vários contratos frente às vantagens da redução de custos, com divisão do objeto em itens;
+> III - o dever de buscar a ampliação da competição e de evitar a concentração de mercado.
+> § 2º Na licitação de serviços de manutenção e assistência técnica, o edital deverá definir o local de realização dos serviços, admitida a exigência de deslocamento de técnico ao local da repartição ou a exigência de que o contratado tenha unidade de prestação de serviços em distância compatível com as necessidades da Administração.
+
+> [!quote]- Texto literal: Art. 48 (Lei 14.133/2021, PDF p.2)
+> Art. 48. Poderão ser objeto de execução por terceiros as atividades materiais acessórias, instrumentais ou complementares aos assuntos que constituam área de competência legal do órgão ou da entidade, vedado à Administração ou a seus agentes, na contratação do serviço terceirizado:
+> I - indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado;
+> II - fixar salário inferior ao definido em lei ou em ato normativo a ser pago pelo contratado;
+> III - estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado;
+> IV - definir forma de pagamento mediante exclusivo reembolso dos salários pagos;
+> V - demandar a funcionário de empresa prestadora de serviço terceirizado a execução de tarefas fora do escopo do objeto da contratação;
+> VI - prever em edital exigências que constituam intervenção indevida da Administração na gestão interna do contratado.
+> Parágrafo único. Durante a vigência do contrato, é vedado ao contratado contratar cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente do órgão ou entidade contratante ou de agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, devendo essa proibição constar expressamente do edital de licitação.
+
+> [!quote]- Texto literal: Art. 49 (Lei 14.133/2021, PDF p.2)
+> Art. 49. A Administração poderá, mediante justificativa expressa, contratar mais de uma empresa ou instituição para executar o mesmo serviço, desde que essa contratação não implique perda de economia de escala, quando:
+> I - o objeto da contratação puder ser executado de forma concorrente e simultânea por mais de um contratado; e
+> II - a múltipla execução for conveniente para atender à Administração.
+> Parágrafo único. Na hipótese prevista no caput deste artigo, a Administração deverá manter o controle individualizado da execução do objeto contratual relativamente a cada um dos contratados.
+
+> [!quote]- Texto literal: Art. 50 (Lei 14.133/2021, PDF p.2)
+> Art. 50. Nas contratações de serviços com regime de dedicação exclusiva de mão de obra, o contratado deverá apresentar, quando solicitado pela Administração, sob pena de multa, comprovação do cumprimento das obrigações trabalhistas e com o Fundo de Garantia do Tempo de Serviço (FGTS) em relação aos empregados diretamente envolvidos na execução do contrato, em especial quanto ao:
+> I - registro de ponto;
+> II - recibo de pagamento de salários, adicionais, horas extras, repouso semanal remunerado e décimo terceiro salário;
+> III - comprovante de depósito do FGTS;
+> IV - recibo de concessão e pagamento de férias e do respectivo adicional;
+> V - recibo de quitação de obrigações trabalhistas e previdenciárias dos empregados dispensados até a data da extinção do contrato;
+> VI - recibo de pagamento de vale-transporte e vale-alimentação, na forma prevista em norma coletiva.
+
+> [!quote]- Texto literal: Art. 51 (Lei 14.133/2021, PDF p.2)
+> Art. 51. Ressalvado o disposto no inciso V do caput do art. 74 desta Lei, a locação de imóveis deverá ser precedida de licitação e avaliação prévia do bem, do seu estado de conservação, dos custos de adaptações e do prazo de amortização dos investimentos necessários.
+
+> [!quote]- Texto literal: Art. 52 (Lei 14.133/2021, PDF p.2)
+> Art. 52. Nas licitações de âmbito internacional, o edital deverá ajustar-se às diretrizes da política monetária e do comércio exterior e atender às exigências dos órgãos competentes.
+> § 1º Quando for permitido ao licitante estrangeiro cotar preço em moeda estrangeira, o licitante brasileiro igualmente poderá fazê-lo.
+> § 2º O pagamento feito ao licitante brasileiro eventualmente contratado em virtude de licitação nas condições de que trata o § 1º deste artigo será efetuado em moeda corrente nacional.
+> § 3º As garantias de pagamento ao licitante brasileiro serão equivalentes àquelas oferecidas ao licitante estrangeiro.
+> § 4º Os gravames incidentes sobre os preços constarão do edital e serão definidos a partir de estimativas ou médias dos tributos.
+> § 5º As propostas de todos os licitantes estarão sujeitas às mesmas regras e condições, na forma estabelecida no edital.
+> § 6º Observados os termos desta Lei, o edital não poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro, admitida a previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras, na forma definida no art. 26 desta Lei.
+
 ### Contratação direta (arts. 72 a 75)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1860,7 +2054,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > VII - nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem;
 > VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;
 > IX - para a aquisição, por pessoa jurídica de direito público interno, de bens produzidos ou serviços prestados por órgão ou entidade que integrem a Administração Pública e que tenham sido criados para esse fim específico, desde que o preço contratado seja compatível com o praticado no mercado;
-> X - quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento;
+> X - <mark style="background:#fff88f">quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento</mark>;
 > XI - para celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação;
 > XII - para contratação em que houver transferência de tecnologia de produtos estratégicos para o Sistema Único de Saúde (SUS), conforme elencados em ato da direção nacional do SUS, inclusive por ocasião da aquisição desses produtos durante as etapas de absorção tecnológica, e em valores compatíveis com aqueles definidos no instrumento firmado para a transferência de tecnologia;
 > XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;
