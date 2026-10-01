@@ -3059,6 +3059,320 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 123. A Administração terá o dever de explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à execução dos contratos regidos por esta Lei, ressalvados os requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa execução do contrato.
 > Parágrafo único. Salvo disposição legal ou cláusula contratual que estabeleça prazo específico, concluída a instrução do requerimento, a Administração terá o prazo de 1 (um) mês para decidir, admitida a prorrogação motivada por igual período.
 
+### Alteração dos contratos e dos preços (arts. 124 a 136)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 124 — hipóteses de alteração (com justificativas):** (I) <mark style="background:#fff88f">unilateralmente</mark> pela Administração: (a) modificação do projeto ou das especificações, para melhor adequação técnica; (b) modificação do valor contratual por acréscimo ou diminuição quantitativa do objeto, nos limites da lei; (II) <mark style="background:#fff88f">por acordo entre as partes</mark>: (a) substituição da garantia de execução; (b) modificação do regime de execução ou do modo de fornecimento, por verificação técnica da inaplicabilidade dos termos originários; (c) modificação da forma de pagamento por circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a antecipação sem a contraprestação; (d) restabelecimento do equilíbrio econômico-financeiro inicial em caso de força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, que inviabilizem a execução, <span class="g-cond">respeitada a repartição objetiva de risco do contrato</span>. § 1º: se as alterações em obras e serviços de engenharia decorrerem de falhas de projeto, ensejam apuração de responsabilidade do responsável técnico e o ressarcimento dos danos. § 2º: a alínea "d" vale para engenharia quando a execução for obstada pelo atraso em desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado. *(Lei 14.133/2021, PDF p.3)*
+- **Arts. 125 e 126 — limites:** nas alterações unilaterais do art. 124, I, o contratado é obrigado a aceitar, nas mesmas condições, acréscimos ou supressões de até <span class="g-num">25%</span> do valor inicial atualizado do contrato; na reforma de edifício ou de equipamento, o limite para os <mark style="background:#fff88f">acréscimos</mark> é de <span class="g-num">50%</span>. Art. 126: as alterações unilaterais <span class="g-cond">não podem transfigurar o objeto</span> da contratação. *(PDF p.3)*
+- **Arts. 127 a 129:** art. 127: se o contrato não tem preços unitários para o que precisa ser aditado, eles são fixados pela relação geral entre o valor da proposta e o do orçamento-base sobre os preços referenciais ou de mercado vigentes na data do aditamento, respeitados os limites do art. 125. Art. 128: em obras e serviços de engenharia, a diferença percentual entre o valor global do contrato e o preço global de referência <mark style="background:#fff88f">não pode ser reduzida em favor do contratado</mark> por aditamentos que modifiquem a planilha orçamentária. Art. 129: na supressão, os materiais já adquiridos e colocados no local dos trabalhos são pagos pelos custos de aquisição comprovados e reajustados, podendo caber indenização por outros danos comprovados. *(PDF p.3)*
+- **Arts. 130 a 132 — equilíbrio e termo aditivo:** art. 130: se a alteração unilateral aumentar ou diminuir os encargos do contratado, a Administração restabelece, <mark style="background:#fff88f">no mesmo termo aditivo</mark>, o equilíbrio econômico-financeiro inicial. Art. 131: a extinção não impede o reconhecimento do desequilíbrio (indenização por termo indenizatório); parágrafo único: o pedido é formulado <span class="g-cond">durante a vigência e antes de eventual prorrogação</span> (art. 107). Art. 132: a formalização do termo aditivo é condição para o contratado executar as prestações determinadas no curso do contrato, <span class="g-cond">salvo</span> justificada necessidade de antecipar os efeitos, hipótese em que a formalização ocorre em até <span class="g-prazo">1 mês</span>. *(PDF p.3)*
+- **Arts. 133 a 136 — contratação integrada, tributos, repactuação e apostila:** art. 133: na contratação integrada ou semi-integrada, é <mark style="background:#fff88f">vedada a alteração dos valores</mark>, exceto (I) reequilíbrio por caso fortuito ou força maior; (II) alteração do projeto ou das especificações a pedido da Administração, sem erro ou omissão do contratado, nos limites do art. 125; (III) alteração do projeto na semi-integrada (art. 46, § 5º); (IV) evento superveniente alocado na matriz de riscos como de responsabilidade da Administração. Art. 134: os preços são alterados, para mais ou para menos, se, após a proposta, houver criação, alteração ou extinção de tributos ou encargos legais, ou disposições legais, com repercussão comprovada. Art. 135: nos serviços contínuos com dedicação exclusiva ou predominância de mão de obra, os preços são **repactuados** por demonstração analítica da variação dos custos, com data vinculada (I) à proposta, nos custos de mercado, e (II) ao acordo, convenção ou dissídio coletivo, nos custos de mão de obra; §§ 1º e 2º: a Administração não se vincula a cláusulas coletivas de matéria não trabalhista, de participação nos lucros, de direitos não previstos em lei ou de obrigações que só se aplicam a contratos com a Administração; § 3º: interregno mínimo de <span class="g-prazo">1 ano</span>, contado da proposta ou da última repactuação; § 4º: pode ser dividida em parcelas, respeitada a anualidade; § 5º: com mais de uma categoria, pode ser dividida por acordo, convenção ou dissídio; § 6º: é precedida de solicitação do contratado, com planilha de custos ou o novo acordo, convenção ou sentença normativa. Art. 136: <mark style="background:#fff88f">simples apostila</mark>, sem termo aditivo, para registros que não alteram o contrato, "como" (I) reajuste ou repactuação previstos no contrato; (II) atualizações, compensações ou penalizações financeiras das condições de pagamento; (III) mudança de razão ou denominação social; (IV) empenho de dotações. *(PDF p.3)*
+
+> [!tip]- Lupa: alteração unilateral × por acordo (art. 124)
+> **A ideia em uma frase:** a Administração altera sozinha só em duas situações; o resto exige acordo, e o reequilíbrio sempre respeita a matriz de riscos.
+>
+> **Passo a passo:** (1) unilateral: (a) projeto ou especificações, para melhor adequação técnica; (b) valor, por acréscimo ou diminuição quantitativa do objeto, nos limites da lei; (2) por acordo: substituição da garantia; regime de execução ou modo de fornecimento (por verificação técnica); forma de pagamento (sem antecipação sem contraprestação); reequilíbrio por força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, respeitada a repartição objetiva de risco; (3) falhas de projeto em engenharia geram apuração de responsabilidade do responsável técnico (§ 1º); (4) atraso em desapropriação, desocupação, servidão ou licenciamento, por causa alheia ao contratado, aplica a alínea "d" (§ 2º).
+>
+> **O erro clássico:** dizer que a mudança do regime de execução ou da forma de pagamento é unilateral, que o reequilíbrio ignora a repartição de risco do contrato, ou esquecer a responsabilização do responsável técnico nas falhas de projeto.
+
+> [!tip]- Lupa: alteração unilateral: 25%, 50%, objeto e equilíbrio (arts. 125 a 132)
+> **A ideia em uma frase:** a Administração pode alterar até um limite, não pode mudar o objeto, e tem de reequilibrar no mesmo termo aditivo.
+>
+> **Passo a passo:** (1) o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado (art. 125); (2) na reforma de edifício ou de equipamento, os **acréscimos** vão a 50% (as supressões seguem os 25%); (3) a alteração não pode transfigurar o objeto (art. 126); (4) se aumenta ou diminui os encargos, o equilíbrio é restabelecido no mesmo termo aditivo (art. 130); (5) o pedido de reequilíbrio é feito durante a vigência e antes da prorrogação, e a extinção não o impede (art. 131); (6) o termo aditivo é condição para executar, salvo antecipação justificada, com formalização em até 1 mês (art. 132); (7) na contratação integrada ou semi-integrada, os valores só mudam nas 4 hipóteses do art. 133. Exemplo ilustrativo (sem lastro): num contrato de R$ 1.000 atualizados, o acréscimo unilateral de uma obra nova pode chegar a R$ 250; numa reforma de edifício, a R$ 500.
+>
+> **O erro clássico:** trocar 25% por 20% ou 30%, estender o 50% às supressões, admitir que a alteração transfigure o objeto, deixar o reequilíbrio para termo aditivo posterior ou dizer que a antecipação dos efeitos é vedada em qualquer hipótese (a lei a admite, com justificativa e 1 mês).
+
+> [!tip]- Lupa: apostila × termo aditivo e a repactuação (arts. 135 e 136)
+> **A ideia em uma frase:** o que não altera o contrato vai por apostila, e a repactuação é o reequilíbrio de custos nos serviços com mão de obra.
+>
+> **Passo a passo:** (1) a apostila dispensa o termo aditivo em registros que não alteram o contrato, "como" o reajuste ou a repactuação previstos, as atualizações financeiras das condições de pagamento, a mudança de razão social e o empenho (art. 136; a lista é exemplificativa); (2) a repactuação vale para serviços contínuos com dedicação exclusiva ou predominância de mão de obra, por demonstração analítica dos custos, com data vinculada à proposta (custos de mercado) e ao acordo, convenção ou dissídio (mão de obra) (art. 135); (3) interregno mínimo de 1 ano da proposta ou da última repactuação (§ 3º); (4) precedida de solicitação do contratado, com planilha de custos ou o novo instrumento coletivo (§ 6º); (5) a Administração não se vincula a cláusulas coletivas sobre matéria não trabalhista, participação nos lucros, direitos não previstos em lei ou obrigações exclusivas de contratos públicos (§§ 1º e 2º).
+>
+> **O erro clássico:** tratar a repactuação como reajuste por índice, exigir termo aditivo para o reajuste previsto no contrato, tratar a lista do art. 136 como fechada ou trocar o interregno de 1 ano por outro prazo.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Alocação de riscos e prerrogativas (arts. 103 e 104)]]: o art. 104, I e § 2º, é a prerrogativa de modificar unilateralmente com revisão das cláusulas econômico-financeiras; o art. 103, § 5º, I, exclui a alteração unilateral da renúncia da matriz.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, XI (prazo de resposta ao pedido de reequilíbrio), §§ 3º, 4º e 6º (reajuste, repactuação e prazo de 1 mês) são o contexto dos arts. 131 e 135.
+> - [[P1 - Direito Administrativo#Disposições setoriais (arts. 40 a 52)]]: o art. 46, § 5º (alteração do projeto básico na semi-integrada) é o inciso III do art. 133; o art. 46, § 9º (preço global) explica a jurisprudência de aditivos.
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: a repactuação (LIX) e o reajustamento (LVIII) são conceituados ali.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: a jurisprudência (aditivos não admissíveis na empreitada por preço global e a ressalva da contratação integrada) é o outro lado dos arts. 124 e 133.
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 (#3897573) trocou o 25% do art. 125 por 20%.
+
+> [!quote]- Texto literal: Art. 124 (Lei 14.133/2021, PDF p.3)
+> Art. 124. Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos:
+> I - unilateralmente pela Administração:
+> a) quando houver modificação do projeto ou das especificações, para melhor adequação técnica a seus objetivos;
+> b) quando for necessária a modificação do valor contratual em decorrência de acréscimo ou diminuição quantitativa de seu objeto, nos limites permitidos por esta Lei;
+> II - por acordo entre as partes:
+> a) quando conveniente a substituição da garantia de execução;
+> b) quando necessária a modificação do regime de execução da obra ou do serviço, bem como do modo de fornecimento, em face de verificação técnica da inaplicabilidade dos termos contratuais originários;
+> c) quando necessária a modificação da forma de pagamento por imposição de circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a antecipação do pagamento em relação ao cronograma financeiro fixado sem a correspondente contraprestação de fornecimento de bens ou execução de obra ou serviço;
+> d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição objetiva de risco estabelecida no contrato.
+> § 1º Se forem decorrentes de falhas de projeto, as alterações de contratos de obras e serviços de engenharia ensejarão apuração de responsabilidade do responsável técnico e adoção das providências necessárias para o ressarcimento dos danos causados à Administração.
+> § 2º Será aplicado o disposto na alínea “d” do inciso II do caput deste artigo às contratações de obras e serviços de engenharia, quando a execução for obstada pelo atraso na conclusão de procedimentos de desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado.
+
+> [!quote]- Texto literal: Art. 125 (Lei 14.133/2021, PDF p.3)
+> Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+
+> [!quote]- Texto literal: Art. 126 (Lei 14.133/2021, PDF p.3)
+> Art. 126. As alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei não poderão transfigurar o objeto da contratação.
+
+> [!quote]- Texto literal: Art. 127 (Lei 14.133/2021, PDF p.3)
+> Art. 127. Se o contrato não contemplar preços unitários para obras ou serviços cujo aditamento se fizer necessário, esses serão fixados por meio da aplicação da relação geral entre os valores da proposta e o do orçamento-base da Administração sobre os preços referenciais ou de mercado vigentes na data do aditamento, respeitados os limites estabelecidos no art. 125 desta Lei.
+
+> [!quote]- Texto literal: Art. 128 (Lei 14.133/2021, PDF p.3)
+> Art. 128. Nas contratações de obras e serviços de engenharia, a diferença percentual entre o valor global do contrato e o preço global de referência não poderá ser reduzida em favor do contratado em decorrência de aditamentos que modifiquem a planilha orçamentária.
+
+> [!quote]- Texto literal: Art. 129 (Lei 14.133/2021, PDF p.3)
+> Art. 129. Nas alterações contratuais para supressão de obras, bens ou serviços, se o contratado já houver adquirido os materiais e os colocado no local dos trabalhos, estes deverão ser pagos pela Administração pelos custos de aquisição regularmente comprovados e monetariamente reajustados, podendo caber indenização por outros danos eventualmente decorrentes da supressão, desde que regularmente comprovados.
+
+> [!quote]- Texto literal: Art. 130 (Lei 14.133/2021, PDF p.3)
+> Art. 130. Caso haja alteração unilateral do contrato que aumente ou diminua os encargos do contratado, a Administração deverá restabelecer, no mesmo termo aditivo, o equilíbrio econômico-financeiro inicial.
+
+> [!quote]- Texto literal: Art. 131 (Lei 14.133/2021, PDF p.3)
+> Art. 131. A extinção do contrato não configurará óbice para o reconhecimento do desequilíbrio econômico-financeiro, hipótese em que será concedida indenização por meio de termo indenizatório.
+> Parágrafo único. O pedido de restabelecimento do equilíbrio econômico-financeiro deverá ser formulado durante a vigência do contrato e antes de eventual prorrogação nos termos do art. 107 desta Lei.
+
+> [!quote]- Texto literal: Art. 132 (Lei 14.133/2021, PDF p.3)
+> Art. 132. A formalização do termo aditivo é condição para a execução, pelo contratado, das prestações determinadas pela Administração no curso da execução do contrato, salvo nos casos de justificada necessidade de antecipação de seus efeitos, hipótese em que a formalização deverá ocorrer no prazo máximo de 1 (um) mês.
+
+> [!quote]- Texto literal: Art. 133 (Lei 14.133/2021, PDF p.3)
+> Art. 133. Nas hipóteses em que for adotada a contratação integrada ou semi-integrada, é vedada a alteração dos valores contratuais, exceto nos seguintes casos:
+> I - para restabelecimento do equilíbrio econômico-financeiro decorrente de caso fortuito ou força maior;
+> II - por necessidade de alteração do projeto ou das especificações para melhor adequação técnica aos objetivos da contratação, a pedido da Administração, desde que não decorrente de erros ou omissões por parte do contratado, observados os limites estabelecidos no art. 125 desta Lei;
+> III - por necessidade de alteração do projeto nas contratações semi-integradas, nos termos do § 5º do art. 46 desta Lei;
+> IV - por ocorrência de evento superveniente alocado na matriz de riscos como de responsabilidade da Administração.
+
+> [!quote]- Texto literal: Art. 134 (Lei 14.133/2021, PDF p.3)
+> Art. 134. Os preços contratados serão alterados, para mais ou para menos, conforme o caso, se houver, após a data da apresentação da proposta, criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de disposições legais, com comprovada repercussão sobre os preços contratados.
+
+> [!quote]- Texto literal: Art. 135 (Lei 14.133/2021, PDF p.3)
+> Art. 135. Os preços dos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra ou com predominância de mão de obra serão repactuados para manutenção do equilíbrio econômico-financeiro, mediante demonstração analítica da variação dos custos contratuais, com data vinculada:
+> I - à da apresentação da proposta, para custos decorrentes do mercado;
+> II - ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual a proposta esteja vinculada, para os custos de mão de obra.
+> § 1º A Administração não se vinculará às disposições contidas em acordos, convenções ou dissídios coletivos de trabalho que tratem de matéria não trabalhista, de pagamento de participação dos trabalhadores nos lucros ou resultados do contratado, ou que estabeleçam direitos não previstos em lei, como valores ou índices obrigatórios de encargos sociais ou previdenciários, bem como de preços para os insumos relacionados ao exercício da atividade.
+> § 2º É vedado a órgão ou entidade contratante vincular-se às disposições previstas nos acordos, convenções ou dissídios coletivos de trabalho que tratem de obrigações e direitos que somente se aplicam aos contratos com a Administração Pública.
+> § 3º A repactuação deverá observar o interregno mínimo de 1 (um) ano, contado da data da apresentação da proposta ou da data da última repactuação.
+> § 4º A repactuação poderá ser dividida em tantas parcelas quantas forem necessárias, observado o princípio da anualidade do reajuste de preços da contratação, podendo ser realizada em momentos distintos para discutir a variação de custos que tenham sua anualidade resultante em datas diferenciadas, como os decorrentes de mão de obra e os decorrentes dos insumos necessários à execução dos serviços.
+> § 5º Quando a contratação envolver mais de uma categoria profissional, a repactuação a que se refere o inciso II do caput deste artigo poderá ser dividida em tantos quantos forem os acordos, convenções ou dissídios coletivos de trabalho das categorias envolvidas na contratação.
+> § 6º A repactuação será precedida de solicitação do contratado, acompanhada de demonstração analítica da variação dos custos, por meio de apresentação da planilha de custos e formação de preços, ou do novo acordo, convenção ou sentença normativa que fundamenta a repactuação.
+
+> [!quote]- Texto literal: Art. 136 (Lei 14.133/2021, PDF p.3)
+> Art. 136. Registros que não caracterizam alteração do contrato podem ser realizados por simples apostila, dispensada a celebração de termo aditivo, como nas seguintes situações:
+> I - variação do valor contratual para fazer face ao reajuste ou à repactuação de preços previstos no próprio contrato;
+> II - atualizações, compensações ou penalizações financeiras decorrentes das condições de pagamento previstas no contrato;
+> III - alterações na razão ou na denominação social do contratado;
+> IV - empenho de dotações orçamentárias.
+
+### Hipóteses de extinção dos contratos (arts. 137 a 139)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 137, caput e §§ 1º e 4º — motivos de extinção:** formalmente motivada nos autos, com <mark style="background:#fff88f">contraditório e ampla defesa</mark>: (I) descumprimento ou cumprimento irregular de normas do edital, cláusulas, especificações, projetos ou prazos; (II) desatendimento de determinações regulares do fiscal ou de autoridade superior; (III) alteração social ou da finalidade ou estrutura da empresa que restrinja a capacidade de concluir; (IV) falência, insolvência civil, dissolução da sociedade ou falecimento do contratado; (V) caso fortuito ou força maior impeditivos; (VI) atraso na licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto dela resultante; (VII) atraso na liberação de áreas sujeitas a desapropriação, desocupação ou servidão, ou impossibilidade; (VIII) razões de interesse público, justificadas pela autoridade máxima; (IX) descumprimento da reserva de cargos. § 1º: regulamento pode especificar procedimentos e critérios. § 4º: os emitentes das garantias do art. 96 são notificados do início do processo de apuração de descumprimento. *(Lei 14.133/2021, PDF p.3)*
+- **Art. 137, §§ 2º e 3º — direitos do contratado à extinção:** o contratado tem direito à extinção em (I) supressão, pela Administração, que modifique o valor inicial além do limite do art. 125; (II) suspensão da execução, por ordem escrita da Administração, por prazo superior a <span class="g-prazo">3 meses</span>; (III) repetidas suspensões que totalizem <span class="g-prazo">90 dias úteis</span>, independentemente da indenização pelas desmobilizações e mobilizações; (IV) atraso superior a <span class="g-prazo">2 meses</span>, contado da emissão da nota fiscal, dos pagamentos devidos pela Administração; (V) não liberação, nos prazos contratuais, de área, local ou objeto e de fontes de materiais naturais do projeto, inclusive por atraso em desapropriação, desocupação ou licenciamento. § 3º: os incisos II, III e IV <span class="g-cond">não são admitidos</span> em calamidade pública, grave perturbação da ordem interna ou guerra, nem quando decorrerem de ato ou fato que o contratado praticou ou para o qual contribuiu; o contratado pode optar pela suspensão do cumprimento até a normalização, com reequilíbrio pela alínea "d" do art. 124, II. *(PDF p.3)*
+- **Arts. 138 e 139 — modalidades e consequências:** art. 138: a extinção pode ser (I) determinada por <mark style="background:#fff88f">ato unilateral e escrito da Administração</mark>, exceto se o descumprimento decorrer de sua própria conduta; (II) consensual, por acordo, conciliação, mediação ou comitê de resolução de disputas, desde que haja interesse da Administração; (III) determinada por decisão arbitral (cláusula compromissória ou compromisso arbitral) ou judicial. § 1º: a unilateral e a consensual são precedidas de autorização escrita e fundamentada da autoridade e reduzidas a termo no processo. § 2º: se a extinção decorrer de <span class="g-cond">culpa exclusiva da Administração</span>, o contratado é ressarcido pelos prejuízos comprovados e tem direito à devolução da garantia, aos pagamentos devidos até a extinção e ao custo da desmobilização. Art. 139: a extinção unilateral pode acarretar, sem prejuízo das sanções, (I) <mark style="background:#fff88f">assunção imediata do objeto</mark>, no estado e local em que se encontrar; (II) ocupação e utilização do local, instalações, equipamentos, material e pessoal necessários à continuidade; (III) execução da garantia (ressarcimento, verbas trabalhistas, fundiárias e previdenciárias, multas, e exigência de a seguradora assumir e concluir o objeto); (IV) retenção dos créditos até o limite dos prejuízos e multas. § 1º: os incisos I e II ficam a critério da Administração, que pode dar continuidade por execução direta ou indireta. § 2º: a ocupação do inciso II exige autorização expressa do ministro de Estado, secretário estadual ou secretário municipal competente. *(PDF p.3)*
+
+**Quadro: o que dá ao contratado direito à extinção (art. 137, § 2º)**
+
+| Inciso | Hipótese | Número que a prova troca |
+| --- | --- | --- |
+| I | supressão que ultrapasse o limite do art. 125 | 25% |
+| II | suspensão por ordem escrita da Administração | mais de 3 meses |
+| III | repetidas suspensões | 90 dias úteis |
+| IV | atraso nos pagamentos, contado da emissão da nota fiscal | mais de 2 meses |
+| V | não liberação de área, local, objeto ou fontes de materiais naturais | prazos contratuais |
+
+> [!tip]- Lupa: 3 meses, 90 dias úteis e 2 meses (art. 137, § 2º)
+> **A ideia em uma frase:** o contratado pode pedir a extinção em cinco hipóteses, e três delas têm prazos que a prova troca entre si.
+>
+> **Passo a passo:** (1) a Administração só extingue com motivação formal nos autos, com contraditório e ampla defesa (caput); (2) o contratado tem direito à extinção: supressão acima do limite do art. 125; suspensão por ordem escrita por mais de 3 meses; repetidas suspensões somando 90 dias úteis; atraso de pagamento superior a 2 meses, contado da emissão da nota fiscal; não liberação de área ou objeto (§ 2º); (3) os incisos II, III e IV não valem em calamidade pública, grave perturbação da ordem ou guerra, nem se o contratado deu causa, e ele pode optar por suspender o cumprimento até a normalização, com reequilíbrio (§ 3º); (4) os emitentes das garantias são notificados do processo de apuração (§ 4º).
+>
+> **O erro clássico:** trocar os 3 meses da suspensão pelos 2 meses do atraso de pagamento (ou por 1 mês), usar 60 no lugar de 90 dias úteis, aplicar os incisos II, III e IV em calamidade pública ou dispensar o contraditório.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o limite de 25% do art. 125 é o do art. 137, § 2º, I, e o reequilíbrio do art. 124, II, "d", é o da suspensão opcional do § 3º.
+> - [[P1 - Direito Administrativo#Alocação de riscos e prerrogativas (arts. 103 e 104)]]: o art. 104, II e V, é a prerrogativa de extinguir unilateralmente e de ocupar provisoriamente, que o art. 139 detalha.
+> - [[P1 - Direito Administrativo#Garantias (arts. 96 a 102)]]: a execução da garantia e a seguradora que assume a obra (art. 139, III) são a retomada do art. 102; o art. 100 trata da devolução na extinção por culpa exclusiva da Administração.
+> - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: a extinção por falta de créditos ou de vantagem (art. 106, III) é outra hipótese sem ônus; a reserva de cargos (art. 116) é o motivo do art. 137, IX.
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 (#3335972) trocou os 2 meses do atraso de pagamento por 3 meses.
+
+> [!quote]- Texto literal: Art. 137 (Lei 14.133/2021, PDF p.3)
+> Art. 137. Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa, as seguintes situações:
+> I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais, de especificações, de projetos ou de prazos;
+> II - desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e fiscalizar sua execução ou por autoridade superior;
+> III - alteração social ou modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade de concluir o contrato;
+> IV - decretação de falência ou de insolvência civil, dissolução da sociedade ou falecimento do contratado;
+> V - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
+> VI - atraso na obtenção da licença ambiental, ou impossibilidade de obtê-la, ou alteração substancial do anteprojeto que dela resultar, ainda que obtida no prazo previsto;
+> VII - atraso na liberação das áreas sujeitas a desapropriação, a desocupação ou a servidão administrativa, ou impossibilidade de liberação dessas áreas;
+> VIII - razões de interesse público, justificadas pela autoridade máxima do órgão ou da entidade contratante;
+> IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
+> § 1º poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
+> § 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses:
+> I - supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato além do limite permitido no art. 125 desta Lei;
+> II - suspensão de execução do contrato, por ordem escrita da Administração, por prazo superior a 3 (três) meses;
+> III - repetidas suspensões que totalizem 90 (noventa) dias úteis, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas;
+> IV - atraso superior a 2 (dois) meses, contado da emissão da nota fiscal, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos;
+> V - não liberação pela Administração, nos prazos contratuais, de área, local ou objeto, para execução de obra, serviço ou fornecimento, e de fontes de materiais naturais especificadas no projeto, inclusive devido a atraso ou descumprimento das obrigações atribuídas pelo contrato à Administração relacionadas a desapropriação, a desocupação de áreas públicas ou a licenciamento ambiental.
+> § 3º As hipóteses de extinção a que se referem os incisos II, III e IV do § 2º deste artigo observarão as seguintes disposições:
+> I - não serão admitidas em caso de calamidade pública, de grave perturbação da ordem interna ou de guerra, bem como quando decorrerem de ato ou fato que o contratado tenha praticado, do qual tenha participado ou para o qual tenha contribuído;
+> II - assegurarão ao contratado o direito de optar pela suspensão do cumprimento das obrigações assumidas até a normalização da situação, admitido o restabelecimento do equilíbrio econômico-financeiro do contrato, na forma da alínea “d” do inciso II do caput do art. 124 desta Lei.
+> § 4º Os emitentes das garantias previstas no art. 96 desta Lei deverão ser notificados pelo contratante quanto ao início de processo administrativo para apuração de descumprimento de cláusulas contratuais.
+
+> [!quote]- Texto literal: Art. 138 (Lei 14.133/2021, PDF p.3)
+> Art. 138. A extinção do contrato poderá ser:
+> I - determinada por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria conduta;
+> II - consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração;
+> III - determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial.
+> § 1º A extinção determinada por ato unilateral da Administração e a extinção consensual deverão ser precedidas de autorização escrita e fundamentada da autoridade competente e reduzidas a termo no respectivo processo.
+> § 2º Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos regularmente comprovados que houver sofrido e terá direito a:
+> I - devolução da garantia;
+> II - pagamentos devidos pela execução do contrato até a data de extinção;
+> III - pagamento do custo da desmobilização.
+
+> [!quote]- Texto literal: Art. 139 (Lei 14.133/2021, PDF p.3)
+> Art. 139. A extinção determinada por ato unilateral da Administração poderá acarretar, sem prejuízo das sanções previstas nesta Lei, as seguintes consequências:
+> I - assunção imediata do objeto do contrato, no estado e local em que se encontrar, por ato próprio da Administração;
+> II - ocupação e utilização do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução do contrato e necessários à sua continuidade;
+> III - execução da garantia contratual para:
+> a) ressarcimento da Administração Pública por prejuízos decorrentes da não execução;
+> b) pagamento de verbas trabalhistas, fundiárias e previdenciárias, quando cabível;
+> c) pagamento das multas devidas à Administração Pública;
+> d) exigência da assunção da execução e da conclusão do objeto do contrato pela seguradora, quando cabível;
+> IV - retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública e das multas aplicadas.
+> § 1º A aplicação das medidas previstas nos incisos I e II do caput deste artigo ficará a critério da Administração, que poderá dar continuidade à obra ou ao serviço por execução direta ou indireta.
+> § 2º Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa do ministro de Estado, do secretário estadual ou do secretário municipal competente, conforme o caso.
+
+### Recebimento do objeto do contrato (art. 140)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 140 — recebimento:** (I) em obras e serviços: (a) <mark style="background:#fff88f">provisoriamente</mark>, pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado, verificado o cumprimento das exigências técnicas; (b) <mark style="background:#fff88f">definitivamente</mark>, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais; (II) em compras: (a) provisoriamente, de forma sumária, pelo responsável pela fiscalização, com verificação posterior da conformidade; (b) definitivamente, por servidor ou comissão designada, mediante termo detalhado. § 1º: o objeto pode ser rejeitado, no todo ou em parte, se estiver em desacordo com o contrato. § 2º: o recebimento não exclui a responsabilidade civil pela solidez e segurança da obra ou serviço nem a ético-profissional pela perfeita execução. § 3º: os prazos e métodos de recebimento são definidos em regulamento ou no contrato. § 4º: salvo disposição em contrário, os ensaios, testes e provas exigidos por normas técnicas oficiais correm por conta do contratado. § 5º: no projeto de obra, o recebimento definitivo não exime o projetista ou consultor da responsabilidade objetiva por falha de projeto. § 6º: na obra, o recebimento definitivo não exime o contratado, pelo prazo mínimo de <span class="g-prazo">5 anos</span> (admitido prazo maior no edital e no contrato), da responsabilidade objetiva pela solidez e segurança dos materiais e serviços e pela funcionalidade, com dever de reparar, corrigir, reconstruir ou substituir em caso de vício, defeito ou incorreção. *(PDF p.3)*
+
+> [!tip]- Lupa: recebimento provisório × definitivo e os 5 anos
+> **A ideia em uma frase:** o recebimento tem dois momentos e uma responsabilidade que sobrevive ao recebimento definitivo.
+>
+> **Passo a passo:** (1) obras e serviços: provisório pelo responsável pela fiscalização, com termo detalhado e exigências técnicas; definitivo por servidor ou comissão designada, com termo detalhado e exigências contratuais; (2) compras: provisório de forma sumária, com verificação posterior; definitivo por servidor ou comissão designada, com termo detalhado; (3) o objeto pode ser rejeitado, no todo ou em parte (§ 1º); (4) o recebimento não exclui a responsabilidade civil pela solidez e segurança nem a ético-profissional (§ 2º); (5) ensaios e testes por conta do contratado, salvo disposição em contrário (§ 4º); (6) projeto de obra: o projetista responde objetivamente por falha de projeto (§ 5º); obra: responsabilidade objetiva do contratado por no mínimo 5 anos pela solidez, segurança e funcionalidade (§ 6º).
+>
+> **O erro clássico:** dizer que o recebimento definitivo encerra a responsabilidade, trocar os 5 anos por outro prazo (ou por um teto), confundir o recebimento provisório (fiscal) com o definitivo (servidor ou comissão designada) ou atribuir os ensaios à Administração.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: o art. 119 (reparar vícios, defeitos ou incorreções) e o art. 120 (responsabilidade que a fiscalização não reduz) são o contexto do § 6º do art. 140.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, VII e XIII (prazos de recebimento definitivo e garantia mínima do objeto) são cláusulas do contrato.
+> - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o art. 124, § 1º, e o art. 140, § 5º, tratam da responsabilidade por falhas de projeto.
+
+> [!quote]- Texto literal: Art. 140 (Lei 14.133/2021, PDF p.3)
+> Art. 140. O objeto do contrato será recebido:
+> I - em se tratando de obras e serviços:
+> a) provisoriamente, pelo responsável por seu acompanhamento e fiscalização, mediante termo detalhado, quando verificado o cumprimento das exigências de caráter técnico;
+> b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais;
+> II - em se tratando de compras:
+> a) provisoriamente, de forma sumária, pelo responsável por seu acompanhamento e fiscalização, com verificação posterior da conformidade do material com as exigências contratuais;
+> b) definitivamente, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais.
+> § 1º O objeto do contrato poderá ser rejeitado, no todo ou em parte, quando estiver em desacordo com o contrato.
+> § 2º O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela segurança da obra ou serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato, nos limites estabelecidos pela lei ou pelo contrato.
+> § 3º Os prazos e os métodos para a realização dos recebimentos provisório e definitivo serão definidos em regulamento ou no contrato.
+> § 4º Salvo disposição em contrário constante do edital ou de ato normativo, os ensaios, os testes e as demais provas para aferição da boa execução do objeto do contrato exigidos por normas técnicas oficiais correrão por conta do contratado.
+> § 5º Em se tratando de projeto de obra, o recebimento definitivo pela Administração não eximirá o projetista ou o consultor da responsabilidade objetiva por todos os danos causados por falha de projeto.
+> § 6º Em se tratando de obra, o recebimento definitivo pela Administração não eximirá o contratado, pelo prazo mínimo de 5 (cinco) anos, admitida a previsão de prazo de garantia superior no edital e no contrato, da responsabilidade objetiva pela solidez e pela segurança dos materiais e dos serviços executados e pela funcionalidade da construção, da reforma, da recuperação ou da ampliação do bem imóvel, e, em caso de vício, defeito ou incorreção identificados, o contratado ficará responsável pela reparação, pela correção, pela reconstrução ou pela substituição necessárias.
+
+### Pagamentos (arts. 141 a 146)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 141 — ordem cronológica:** o pagamento observa a ordem cronológica <mark style="background:#fff88f">para cada fonte diferenciada de recursos</mark>, subdividida em (I) fornecimento de bens, (II) locações, (III) prestação de serviços e (IV) realização de obras. § 1º: pode ser alterada, mediante <span class="g-cond">prévia justificativa da autoridade competente e posterior comunicação</span> ao controle interno e ao tribunal de contas, exclusivamente em (I) grave perturbação da ordem, emergência ou calamidade; (II) pagamento a microempresa, empresa de pequeno porte, agricultor familiar, produtor rural pessoa física, MEI e cooperativa, com risco de descontinuidade; (III) serviços dos sistemas estruturantes, com risco de descontinuidade; (IV) direitos de contratos em falência, recuperação judicial ou dissolução; (V) contrato imprescindível à integridade do patrimônio público ou ao funcionamento das atividades finalísticas, com risco de descontinuidade. § 2º: a inobservância imotivada enseja apuração de responsabilidade do agente. § 3º: o órgão divulga mensalmente, em seção de acesso à informação, a ordem cronológica e as justificativas de alteração. *(PDF p.3)*
+- **Arts. 142 a 146:** art. 142: o edital ou o contrato pode prever pagamento em <mark style="background:#fff88f">conta vinculada</mark> ou pela efetiva comprovação do fato gerador. Art. 143: em controvérsia sobre dimensão, qualidade ou quantidade, a <mark style="background:#fff88f">parcela incontroversa</mark> é liberada no prazo de pagamento. Art. 144: nas obras, fornecimentos e serviços, pode haver <mark style="background:#fff88f">remuneração variável</mark> vinculada ao desempenho (metas, padrões de qualidade, sustentabilidade, prazos de entrega); § 1º: pagamento em percentual sobre a economia, quando o objeto visar à racionalização de processo; § 2º: motivada e dentro do limite orçamentário. Art. 145: <span class="g-cond">não é permitido o pagamento antecipado</span>, parcial ou total, de parcelas de bens, obras ou serviços; § 1º: só se propiciar sensível economia de recursos ou for condição indispensável para o bem ou serviço, justificado no processo e previsto no edital ou no instrumento da contratação direta; § 2º: a Administração pode exigir garantia adicional; § 3º: se o objeto não for executado no prazo, o valor antecipado é devolvido. Art. 146: na liquidação da despesa, a contabilidade comunica à administração tributária as características da despesa e os valores pagos (art. 63 da Lei 4.320/1964). *(PDF p.3)*
+
+> [!tip]- Lupa: ordem cronológica e pagamento antecipado (arts. 141 e 145)
+> **A ideia em uma frase:** a ordem cronológica é a regra de pagamento, com cinco exceções, e a antecipação é proibida salvo duas hipóteses justificadas.
+>
+> **Passo a passo:** (1) ordem cronológica por fonte de recursos, subdividida em bens, locações, serviços e obras (art. 141); (2) alterar a ordem: justificativa prévia da autoridade e comunicação posterior ao controle interno e ao tribunal de contas, só nas 5 hipóteses do § 1º; (3) inobservância imotivada gera apuração de responsabilidade, e a ordem é divulgada mensalmente (§§ 2º e 3º); (4) pagamento antecipado é vedado (art. 145); (5) exceção: sensível economia de recursos ou condição indispensável, justificada no processo e prevista no edital, com possível garantia adicional e devolução se o objeto não for executado; (6) a parcela incontroversa é paga no prazo (art. 143).
+>
+> **O erro clássico:** dizer que a ordem é única, sem separar por fonte de recursos e por categoria, inverter a justificativa (prévia) e a comunicação ao controle (posterior), tratar o pagamento antecipado como regra ou reter a parcela incontroversa.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: o art. 121, § 3º, III (conta vinculada) é o instrumento que o art. 142 admite; o art. 121, § 3º, II, condiciona o pagamento à quitação trabalhista.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, V, VI e § 7º (condições de pagamento, medição e adimplemento) são cláusulas contratuais.
+> - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o art. 124, II, "c" (forma de pagamento sem antecipação) é a regra do art. 145.
+> - [[P1 - Direito Financeiro#Estágios da despesa]]: o art. 146 remete ao art. 63 da Lei 4.320/1964 (liquidação).
+
+> [!quote]- Texto literal: Art. 141 (Lei 14.133/2021, PDF p.3)
+> Art. 141. No dever de pagamento pela Administração, será observada a ordem cronológica para cada fonte diferenciada de recursos, subdividida nas seguintes categorias de contratos:
+> I - fornecimento de bens;
+> II - locações;
+> III - prestação de serviços;
+> IV - realização de obras.
+> § 1º A ordem cronológica referida no caput deste artigo poderá ser alterada, mediante prévia justificativa da autoridade competente e posterior comunicação ao órgão de controle interno da Administração e ao tribunal de contas competente, exclusivamente nas seguintes situações:
+> I - grave perturbação da ordem, situação de emergência ou calamidade pública;
+> II - pagamento a microempresa, empresa de pequeno porte, agricultor familiar, produtor rural pessoa física, microempreendedor individual e sociedade cooperativa, desde que demonstrado o risco de descontinuidade do cumprimento do objeto do contrato;
+> III - pagamento de serviços necessários ao funcionamento dos sistemas estruturantes, desde que demonstrado o risco de descontinuidade do cumprimento do objeto do contrato;
+> IV - pagamento de direitos oriundos de contratos em caso de falência, recuperação judicial ou dissolução da empresa contratada;
+> V - pagamento de contrato cujo objeto seja imprescindível para assegurar a integridade do patrimônio público ou para manter o funcionamento das atividades finalísticas do órgão ou entidade, quando demonstrado o risco de descontinuidade da prestação de serviço público de relevância ou o cumprimento da missão institucional.
+> § 2º A inobservância imotivada da ordem cronológica referida no caput deste artigo ensejará a apuração de responsabilidade do agente responsável, cabendo aos órgãos de controle a sua fiscalização.
+> § 3º O órgão ou entidade deverá disponibilizar, mensalmente, em seção específica de acesso à informação em seu sítio na internet, a ordem cronológica de seus pagamentos, bem como as justificativas que fundamentarem a eventual alteração dessa ordem.
+
+> [!quote]- Texto literal: Art. 142 (Lei 14.133/2021, PDF p.3)
+> Art. 142. Disposição expressa no edital ou no contrato poderá prever pagamento em conta vinculada ou pagamento pela efetiva comprovação do fato gerador.
+> Parágrafo único. (VETADO).
+
+> [!quote]- Texto literal: Art. 143 (Lei 14.133/2021, PDF p.3)
+> Art. 143. No caso de controvérsia sobre a execução do objeto, quanto a dimensão, qualidade e quantidade, a parcela incontroversa deverá ser liberada no prazo previsto para pagamento.
+
+> [!quote]- Texto literal: Art. 144 (Lei 14.133/2021, PDF p.3)
+> Art. 144. Na contratação de obras, fornecimentos e serviços, inclusive de engenharia, poderá ser estabelecida remuneração variável vinculada ao desempenho do contratado, com base em metas, padrões de qualidade, critérios de sustentabilidade ambiental e prazos de entrega definidos no edital de licitação e no contrato.
+> § 1º O pagamento poderá ser ajustado em base percentual sobre o valor economizado em determinada despesa, quando o objeto do contrato visar à implantação de processo de racionalização, hipótese em que as despesas correrão à conta dos mesmos créditos orçamentários, na forma de regulamentação específica.
+> § 2º A utilização de remuneração variável será motivada e respeitará o limite orçamentário fixado pela Administração para a contratação.
+
+> [!quote]- Texto literal: Art. 145 (Lei 14.133/2021, PDF p.3)
+> Art. 145. Não será permitido pagamento antecipado, parcial ou total, relativo a parcelas contratuais vinculadas ao fornecimento de bens, à execução de obras ou à prestação de serviços.
+> § 1º A antecipação de pagamento somente será permitida se propiciar sensível economia de recursos ou se representar condição indispensável para a obtenção do bem ou para a prestação do serviço, hipótese que deverá ser previamente justificada no processo licitatório e expressamente prevista no edital de licitação ou instrumento formal de contratação direta.
+> § 2º A Administração poderá exigir a prestação de garantia adicional como condição para o pagamento antecipado.
+> § 3º Caso o objeto não seja executado no prazo contratual, o valor antecipado deverá ser devolvido.
+
+> [!quote]- Texto literal: Art. 146 (Lei 14.133/2021, PDF p.3)
+> Art. 146. No ato de liquidação da despesa, os serviços de contabilidade comunicarão aos órgãos da administração tributária as características da despesa e os valores pagos, conforme o disposto no art. 63 da Lei nº 4.320, de 17 de março de 1964.
+
+### Nulidade dos contratos (arts. 147 a 150)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 147 — suspensão e nulidade só por interesse público:** constatada irregularidade na licitação ou na execução sem possibilidade de saneamento, a suspensão ou a declaração de nulidade <span class="g-cond">só será adotada se for medida de interesse público</span>, avaliados, entre outros: (I) impactos econômicos e financeiros do atraso na fruição do objeto; (II) riscos sociais, ambientais e à segurança da população; (III) motivação social e ambiental do contrato; (IV) custo da deterioração ou perda das parcelas executadas; (V) despesa de preservação das instalações e serviços já executados; (VI) despesa de desmobilização e retorno; (VII) medidas do titular do órgão para sanear os indícios; (VIII) custo total e estágio de execução; (IX) fechamento de postos de trabalho; (X) custo de nova licitação ou contrato; (XI) custo de oportunidade do capital durante a paralisação. Parágrafo único: se a paralisação ou anulação não for medida de interesse público, o poder público opta pela <mark style="background:#fff88f">continuidade do contrato</mark> e pela solução da irregularidade por <mark style="background:#fff88f">indenização por perdas e danos</mark>, sem prejuízo da responsabilidade e das penalidades. *(PDF p.3)*
+- **Arts. 148 a 150 — efeitos da nulidade:** art. 148: a declaração de nulidade exige análise prévia do interesse público (art. 147) e <mark style="background:#fff88f">opera retroativamente</mark>, impedindo os efeitos que o contrato deveria produzir e desconstituindo os já produzidos; § 1º: se não for possível o retorno à situação anterior, resolve-se por indenização por perdas e danos, sem prejuízo da responsabilidade; § 2º: para a continuidade da atividade administrativa, a autoridade pode decidir que a nulidade só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até <span class="g-prazo">6 meses</span>, <span class="g-cond">prorrogável uma única vez</span>. Art. 149: a nulidade <mark style="background:#fff88f">não exonera</mark> a Administração do dever de indenizar o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem deu causa. Art. 150: nenhuma contratação é feita sem a caracterização adequada do objeto e sem a indicação dos créditos orçamentários para as parcelas vincendas no exercício, sob pena de nulidade do ato e de responsabilização. *(PDF p.3)*
+
+> [!tip]- Lupa: nulidade do contrato: interesse público, indenização e eficácia futura
+> **A ideia em uma frase:** a nulidade é exceção: só se declara se for de interesse público, retroage, e nunca livra a Administração de pagar o que o contratado executou sem culpa.
+>
+> **Passo a passo:** (1) irregularidade sem saneamento: suspender ou declarar nula só se for medida de interesse público, avaliados 11 aspectos (art. 147); (2) se não for, o contrato continua e a irregularidade se resolve por indenização por perdas e danos, com responsabilização (art. 147, p.ú.); (3) declarada, a nulidade retroage e, se não der para voltar ao estado anterior, resolve-se por indenização (art. 148, § 1º); (4) a autoridade pode dar eficácia só futura, por até 6 meses, prorrogável uma única vez, para nova contratação (art. 148, § 2º); (5) a nulidade não exonera a Administração de indenizar o executado até a data da declaração e outros prejuízos comprovados, desde que não imputáveis ao contratado (art. 149); (6) sem objeto caracterizado e sem crédito orçamentário do exercício, a contratação é nula (art. 150).
+>
+> **O erro clássico:** dizer que a nulidade exonera a Administração de indenizar (o erro de 01/10), que ela é sempre declarada, que a eficácia futura chega a 12 meses ou pode ser prorrogada várias vezes, ou esquecer o "desde que não lhe seja imputável".
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: o art. 71, III (anulação da licitação por ilegalidade insanável) e o § 1º (apuração de responsabilidade) são o paralelo da nulidade do contrato.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 73 (contratação direta indevida, responsabilidade solidária do contratado e do agente) conversa com a responsabilização do art. 149.
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 94, § 1º (contrato urgente publicado fora do prazo é nulo) é outra nulidade, e o art. 95, § 2º (contrato verbal nulo) também.
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 (#3360892) marcou a alternativa D (art. 150, correta) em vez da C ("a nulidade exonerará…", falsa, art. 149).
+
+> [!quote]- Texto literal: Art. 147 (Lei 14.133/2021, PDF p.3)
+> Art. 147. Constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato somente será adotada na hipótese em que se revelar medida de interesse público, com avaliação, entre outros, dos seguintes aspectos:
+> I - impactos econômicos e financeiros decorrentes do atraso na fruição dos benefícios do objeto do contrato;
+> II - riscos sociais, ambientais e à segurança da população local decorrentes do atraso na fruição dos benefícios do objeto do contrato;
+> III - motivação social e ambiental do contrato;
+> IV - custo da deterioração ou da perda das parcelas executadas;
+> V - despesa necessária à preservação das instalações e dos serviços já executados;
+> VI - despesa inerente à desmobilização e ao posterior retorno às atividades;
+> VII - medidas efetivamente adotadas pelo titular do órgão ou entidade para o saneamento dos indícios de irregularidades apontados;
+> VIII - custo total e estágio de execução física e financeira dos contratos, dos convênios, das obras ou das parcelas envolvidas;
+> IX - fechamento de postos de trabalho diretos e indiretos em razão da paralisação;
+> X - custo para realização de nova licitação ou celebração de novo contrato;
+> XI - custo de oportunidade do capital durante o período de paralisação.
+> Parágrafo único. Caso a paralisação ou anulação não se revele medida de interesse público, o poder público deverá optar pela continuidade do contrato e pela solução da irregularidade por meio de indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e da aplicação de penalidades cabíveis.
+
+> [!quote]- Texto literal: Art. 148 (Lei 14.133/2021, PDF p.3)
+> Art. 148. A declaração de nulidade do contrato administrativo requererá análise prévia do interesse público envolvido, na forma do art. 147 desta Lei, e operará retroativamente, impedindo os efeitos jurídicos que o contrato deveria produzir ordinariamente e desconstituindo os já produzidos.
+> § 1º Caso não seja possível o retorno à situação fática anterior, a nulidade será resolvida pela indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e aplicação das penalidades cabíveis.
+> § 2º Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até 6 (seis) meses, prorrogável uma única vez.
+
+> [!quote]- Texto literal: Art. 149 (Lei 14.133/2021, PDF p.3)
+> Art. 149. A nulidade não exonerará a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, desde que não lhe seja imputável, e será promovida a responsabilização de quem lhe tenha dado causa.
+
+> [!quote]- Texto literal: Art. 150 (Lei 14.133/2021, PDF p.3)
+> Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.
+
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
