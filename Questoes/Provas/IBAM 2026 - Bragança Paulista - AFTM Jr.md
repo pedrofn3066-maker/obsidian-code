@@ -494,8 +494,8 @@
 > > <mark style="background:#fff88f">V, F, V, F</mark>: a segregação de funções é princípio expresso (I); a lei prevê critérios de desempate além do menor preço (art. 60), então a afirmação categórica de que isso violaria a isonomia é falsa (II); a motivação exige fatos e fundamentos jurídicos (III); a publicidade só é mitigada quanto ao orçamento estimado, não a toda a fase preparatória (IV falsa).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] — vizinho
-> > — lacuna: a nota traz fases e jurisprudência, não os princípios do art. 5º
+> > [[P1 - Direito Administrativo#Princípios (art. 5º)]] — marcado (callout `Prova anterior`)
+> > — o rol do art. 5º está na nota, com texto literal
 > > **Fonte:** resolução própria (o Planalto não abriu: ECONNRESET; sem fonte confirmada)
 
 ### Q23

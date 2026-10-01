@@ -828,7 +828,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ⚠️ Só os bens **dominicais** admitem alienação em condições ordinárias — os de uso comum e de uso especial **precisam ser desafetados** primeiro (transformados em dominicais) para poderem ser alienados.
 
 **Regime jurídico — os quatro atributos**
-- **Inalienabilidade relativa (alienabilidade condicionada)**: bens de uso comum e uso especial são **inalienáveis enquanto conservarem essa qualificação** (CC, art. 100); os dominicais **podem ser alienados**, observados os requisitos legais (Lei nº 14.133/2021, art. 76: para bens imóveis, em regra, autorização legislativa, avaliação prévia e licitação na modalidade **leilão** ou **concorrência**; para móveis, avaliação prévia e licitação, dispensada em hipóteses legais).
+- **Inalienabilidade relativa (alienabilidade condicionada)**: bens de uso comum e uso especial são **inalienáveis enquanto conservarem essa qualificação** (CC, art. 100); os dominicais **podem ser alienados**, observados os requisitos legais (Lei nº 14.133/2021, art. 76: para bens imóveis, em regra, autorização legislativa, avaliação prévia e licitação na modalidade **leilão**; para móveis, avaliação prévia e licitação, dispensada em hipóteses legais).
 - **Imprescritibilidade**: bens públicos **não podem ser adquiridos por usucapião**, de nenhuma espécie, **mesmo os dominicais** (CF, arts. 183, § 3º, e 191, parágrafo único; CC, art. 102; <mark style="background:rgba(240, 200, 0, 0.2)">Súmula 340 do STF</mark>). ⚠️ Essa é a pegadinha mais recorrente: parte da doutrina defende usucapião de dominical sem função social, mas para a banca e para o STF **todo bem público é imprescritível**, independentemente da afetação.
 - **Impenhorabilidade**: bens públicos não se sujeitam a penhora — a satisfação de créditos contra a Fazenda Pública segue o regime constitucional do **precatório** (CF, art. 100) ou de **requisição de pequeno valor (RPV)**.
 - **Não onerabilidade**: bens públicos não podem ser gravados com **direitos reais de garantia** (penhor, hipoteca, anticrese), consequência lógica da impenhorabilidade.
@@ -938,6 +938,325 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
   ⚠️ Concurso julgado só por melhor técnica/conteúdo artístico → prazo mínimo para apresentação de propostas de **35 dias úteis** (art. 55, IV).
 - Art. 74 — inexigível a licitação quando inviável a competição, entre outros casos: (IV) objetos que devam ou possam ser contratados por meio de <mark style="background:rgba(240, 200, 0, 0.2)">credenciamento</mark>; (V) aquisição ou locação de imóvel cujas características de instalação e localização tornem necessária sua escolha; (III) serviços técnicos especializados de natureza predominantemente intelectual com profissionais/empresas de <mark style="background:rgba(240, 200, 0, 0.2)">notória especialização</mark> — vedada a inexigibilidade para serviços de publicidade e divulgação — abrangendo: (a) estudos técnicos, planejamentos, projetos básicos e executivos; (b) pareceres, perícias e avaliações em geral; (c) assessorias e consultorias técnicas e auditorias financeiras e tributárias; (d) fiscalização, supervisão e gerenciamento de obras e serviços; (e) patrocínio ou defesa de causas judiciais e administrativas; (f) treinamento e aperfeiçoamento de pessoal; (g) restauração de obras de arte e de bens de valor histórico; (h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição.
   ⚠️ Credenciamento e notória especialização (ex.: consultoria técnica de profissional renomado) são hipóteses de **inexigibilidade**, não de dispensa.
+
+### Modalidades de licitação (arts. 28 a 32)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 28 — rol fechado:** <mark style="background:#fff88f">cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo</mark>. § 1º: além delas, a Administração pode usar os procedimentos auxiliares do art. 78. § 2º: <span class="g-cond">vedada</span> a criação de outras modalidades e a combinação das existentes. *(Lei 14.133/2021, PDF p.1)*
+- **Art. 29 — pregão × concorrência:** os dois seguem o rito comum do art. 17; <mark style="background:#fff88f">adota-se o pregão sempre que o objeto tiver padrões de desempenho e qualidade que possam ser objetivamente definidos no edital, por especificações usuais de mercado</mark>. Parágrafo único: o pregão <span class="g-cond">não se aplica</span> a serviços técnicos especializados de natureza predominantemente intelectual e a obras e serviços de engenharia, <span class="g-cond">exceto</span> os serviços de engenharia do art. 6º, XXI, "a". *(PDF p.1)*
+  ⚠️ Afirmar que o pregão não cabe em nenhum serviço de engenharia ignora a ressalva do parágrafo único (art. 6º, XXI, "a").
+- **Art. 30 — concurso:** o edital indica (I) a qualificação exigida dos participantes; (II) as diretrizes e formas de apresentação do trabalho; (III) as condições de realização e <mark style="background:#fff88f">o prêmio ou remuneração</mark> ao vencedor. Parágrafo único: nos concursos de projeto, o vencedor <span class="g-cond">cede à Administração todos os direitos patrimoniais</span> (art. 93) e autoriza sua execução, conforme conveniência e oportunidade. *(PDF p.1)*
+- **Art. 31 — leilão:** pode ser cometido a <mark style="background:#fff88f">leiloeiro oficial ou a servidor designado</mark> pela autoridade competente. § 1º: com leiloeiro oficial, a seleção é por <span class="g-cond">credenciamento ou pregão</span>, com critério de <mark style="background:#fff88f">maior desconto</mark> nas comissões (limite: percentuais da lei da profissão). § 2º: o edital sai em sítio eletrônico oficial com a descrição do bem (no imóvel: situação, divisas, matrícula e registros), o valor de avaliação e o preço mínimo, as condições de pagamento, o local dos móveis, veículos e semoventes, o sítio e o período do leilão (presencial só por inviabilidade técnica ou desvantagem) e os ônus e gravames. § 3º: o edital também é afixado em local de ampla circulação na sede da Administração. § 4º: <mark style="background:#fff88f">sem registro cadastral prévio e sem fase de habilitação</mark>; homologação após os lances, a fase recursal e o pagamento pelo vencedor. *(PDF p.1)*
+  ⚠️ Leilão **não tem habilitação** (art. 31, § 4º).
+- **Art. 32 — diálogo competitivo:** restrito a contratações em que a Administração (I) busca objeto com <mark style="background:#fff88f">inovação tecnológica ou técnica</mark>, sem poder satisfazer a necessidade sem adaptar soluções do mercado e sem conseguir definir as especificações com precisão (condições a, b e c, ligadas por "e"); e (II) precisa definir os meios e alternativas (solução técnica, requisitos técnicos, estrutura jurídica ou financeira). § 1º: edital com as necessidades e <span class="g-prazo">25 dias úteis</span> para manifestação de interesse; pré-seleção por critérios objetivos do edital; vedada a divulgação discriminatória e a revelação de soluções sem consentimento; reuniões registradas em ata e gravadas; fases sucessivas permitidas; concluído o diálogo, edital da fase competitiva com prazo <span class="g-prazo">não inferior a 60 dias úteis</span> para propostas; comissão com <span class="g-num">pelo menos 3</span> servidores efetivos ou empregados públicos dos quadros permanentes (assessoria técnica admitida). § 2º: os profissionais contratados assinam termo de confidencialidade e evitam conflito de interesses. *(PDF p.1)*
+
+**Quadro: o que a lei diz de cada modalidade (arts. 28 a 32)**
+
+| Modalidade | Critério ou base de uso | Particularidade que se troca entre modalidades |
+| --- | --- | --- |
+| Pregão | objeto com padrões de desempenho e qualidade definidos objetivamente por especificações usuais de mercado (art. 29) | não se aplica a serviço técnico intelectual nem a obra e engenharia, salvo a ressalva do parágrafo único (art. 29) |
+| Concorrência | segue o mesmo rito comum do art. 17 (art. 29) | — |
+| Concurso | edital com qualificação, diretrizes de apresentação e prêmio ou remuneração (art. 30) | no projeto, o vencedor cede os direitos patrimoniais (art. 30, parágrafo único) |
+| Leilão | leiloeiro oficial ou servidor designado (art. 31) | sem registro cadastral nem habilitação; homologação após lances, recursos e pagamento (art. 31, § 4º) |
+| Diálogo competitivo | objeto com inovação, necessidade de adaptar soluções de mercado e especificações imprecisas (art. 32, I) | 25 dias úteis para manifestação, 60 dias úteis para propostas, comissão com ao menos 3 servidores (art. 32, § 1º) |
+
+> [!tip]- Lupa: qual modalidade para qual objeto
+> **A ideia em uma frase:** a lei fecha o rol em cinco modalidades (art. 28) e dá a cada uma um critério de uso e uma marca própria; o erro de prova é atribuir a uma modalidade a marca de outra.
+>
+> **Passo a passo:** (1) objeto que o edital consegue especificar por padrões de mercado → pregão (art. 29); (2) trabalho técnico, científico ou artístico escolhido por prêmio ou remuneração → concurso (art. 30); (3) venda de bem → leilão (art. 31 e art. 76); (4) objeto inovador que o órgão ainda não sabe especificar → diálogo competitivo (art. 32); (5) a concorrência segue o mesmo rito comum do pregão (art. 29) e cobre o que o pregão não alcança. Exemplo ilustrativo (sem lastro): compra de material de escritório com especificação de mercado → pregão; plataforma de gestão inédita, que o órgão não consegue descrever → diálogo competitivo.
+>
+> **O erro clássico:** usar o pregão para serviço técnico intelectual ou obra; dar habilitação ao leilão; trocar 25 por 60 dias úteis no diálogo; ou "criar" uma modalidade nova ou combinar duas (art. 28, § 2º, veda as duas).
+
+> [!tip]- Lupa: as fases do diálogo competitivo
+> **A ideia em uma frase:** o diálogo competitivo separa a conversa com os licitantes pré-selecionados, em que a solução é construída, da fase competitiva, em que cada um propõe a solução já definida.
+>
+> **Passo a passo (art. 32, § 1º):** (1) edital com as necessidades e <span class="g-prazo">25 dias úteis</span> para manifestar interesse; (2) pré-seleção por critérios objetivos do edital, com todos os que os preencherem; (3) diálogo, com reuniões gravadas e em ata, até a Administração identificar a solução em decisão fundamentada; (4) ao declarar o diálogo concluído, juntar os registros aos autos e abrir edital da fase competitiva, com prazo <span class="g-prazo">não inferior a 60 dias úteis</span>; (5) esclarecimentos e ajustes às propostas só sem discriminar nem distorcer a concorrência; (6) a proposta vencedora segue os critérios divulgados no início da fase competitiva.
+>
+> **O erro clássico:** inverter os prazos (25 e 60 dias úteis), admitir dias corridos, permitir que a Administração revele a um licitante a solução de outro, ou compor a comissão com contratados externos em vez de ao menos 3 servidores efetivos ou empregados públicos.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Alienação de bens (arts. 76 e 77)]]: o art. 31 (leilão) é a modalidade exigida para alienar bens no art. 76; o leiloeiro oficial, quando usado, vem de credenciamento (art. 79, não detalhado aqui) ou de pregão.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os bullets do art. 6º (XLI pregão e XXXIX concurso, com prazo de 35 dias úteis, art. 55, IV) já estão acima e continuam válidos.
+> - [[ERRO DIREITO ADMINISTRATIVO#🎯 Mapeamento de Pontos Cegos]]: o padrão "número de lei seca trocado" (29/09) vale para os prazos de 25 e 60 dias úteis.
+> - [[2026-09-18 Direito Administrativo]]: o caderno de 18/09 teve Modalidades (arts. 28 a 32) sem erro; o erro das licitações foi Definições (art. 6º) e Fases (arts. 11 a 17).
+
+> [!quote]- Texto literal: Art. 28 (Lei 14.133/2021, PDF p.1)
+> Art. 28. São modalidades de licitação:
+> I - pregão;
+> II - concorrência;
+> III - concurso;
+> IV - leilão;
+> V - diálogo competitivo.
+> § 1º Além das modalidades referidas no caput deste artigo, a Administração pode servir-se dos procedimentos auxiliares previstos no art. 78 desta Lei.
+> § 2º É vedada a criação de outras modalidades de licitação ou, ainda, a combinação daquelas referidas no caput deste artigo.
+
+> [!quote]- Texto literal: Art. 29 (Lei 14.133/2021, PDF p.1)
+> Art. 29. A concorrência e o pregão seguem o rito procedimental comum a que se refere o art. 17 desta Lei, adotando-se o pregão sempre que o objeto possuir padrões de desempenho e qualidade que possam ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.
+> Parágrafo único. O pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual e de obras e serviços de engenharia, exceto os serviços de engenharia de que trata a alínea “a” do inciso XXI do caput do art. 6º desta Lei.
+
+> [!quote]- Texto literal: Art. 30 (Lei 14.133/2021, PDF p.1)
+> Art. 30. O concurso observará as regras e condições previstas em edital, que indicará:
+> I - a qualificação exigida dos participantes;
+> II - as diretrizes e formas de apresentação do trabalho;
+> III - as condições de realização e o prêmio ou remuneração a ser concedida ao vencedor.
+> Parágrafo único. Nos concursos destinados à elaboração de projeto, o vencedor deverá ceder à Administração Pública, nos termos do art. 93 desta Lei, todos os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.
+
+> [!quote]- Texto literal: Art. 31 (Lei 14.133/2021, PDF p.1)
+> Art. 31. O leilão poderá ser cometido a leiloeiro oficial ou a servidor designado pela autoridade competente da Administração, e regulamento deverá dispor sobre seus procedimentos operacionais.
+> § 1º Se optar pela realização de leilão por intermédio de leiloeiro oficial, a Administração deverá selecioná-lo mediante credenciamento ou licitação na modalidade pregão e adotar o critério de julgamento de maior desconto para as comissões a serem cobradas, utilizados como parâmetro máximo os percentuais definidos na lei que regula a referida profissão e observados os valores dos bens a serem leiloados.
+> § 2º O leilão será precedido da divulgação do edital em sítio eletrônico oficial, que conterá:
+> I - a descrição do bem, com suas características, e, no caso de imóvel, sua situação e suas divisas, com remissão à matrícula e aos registros;
+> II - o valor pelo qual o bem foi avaliado, o preço mínimo pelo qual poderá ser alienado, as condições de pagamento e, se for o caso, a comissão do leiloeiro designado;
+> III - a indicação do lugar onde estiverem os móveis, os veículos e os semoventes;
+> IV - o sítio da internet e o período em que ocorrerá o leilão, salvo se excepcionalmente for realizado sob a forma presencial por comprovada inviabilidade técnica ou desvantagem para a Administração, hipótese em que serão indicados o local, o dia e a hora de sua realização;
+> V - a especificação de eventuais ônus, gravames ou pendências existentes sobre os bens a serem leiloados.
+> § 3º Além da divulgação no sítio eletrônico oficial, o edital do leilão será afixado em local de ampla circulação de pessoas na sede da Administração e poderá, ainda, ser divulgado por outros meios necessários para ampliar a publicidade e a competitividade da licitação.
+> § 4º O leilão não exigirá registro cadastral prévio, não terá fase de habilitação e deverá ser homologado assim que concluída a fase de lances, superada a fase recursal e efetivado o pagamento pelo licitante vencedor, na forma definida no edital.
+
+> [!quote]- Texto literal: Art. 32 (Lei 14.133/2021, PDF p.1)
+> Art. 32. A modalidade diálogo competitivo é restrita a contratações em que a Administração:
+> I - vise a contratar objeto que envolva as seguintes condições:
+> a) inovação tecnológica ou técnica;
+> b) impossibilidade de o órgão ou entidade ter sua necessidade satisfeita sem a adaptação de soluções disponíveis no mercado; e
+> c) impossibilidade de as especificações técnicas serem definidas com precisão suficiente pela Administração;
+> II - verifique a necessidade de definir e identificar os meios e as alternativas que possam satisfazer suas necessidades, com destaque para os seguintes aspectos:
+> a) a solução técnica mais adequada;
+> b) os requisitos técnicos aptos a concretizar a solução já definida;
+> c) a estrutura jurídica ou financeira do contrato;
+> III - (VETADO).
+> § 1º Na modalidade diálogo competitivo, serão observadas as seguintes disposições:
+> I - a Administração apresentará, por ocasião da divulgação do edital em sítio eletrônico oficial, suas necessidades e as exigências já definidas e estabelecerá prazo mínimo de 25 (vinte e cinco) dias úteis para manifestação de interesse na participação da licitação;
+> II - os critérios empregados para pré-seleção dos licitantes deverão ser previstos em edital, e serão admitidos todos os interessados que preencherem os requisitos objetivos estabelecidos;
+> III - a divulgação de informações de modo discriminatório que possa implicar vantagem para algum licitante será vedada;
+> IV - a Administração não poderá revelar a outros licitantes as soluções propostas ou as informações sigilosas comunicadas por um licitante sem o seu consentimento;
+> V - a fase de diálogo poderá ser mantida até que a Administração, em decisão fundamentada, identifique a solução ou as soluções que atendam às suas necessidades;
+> VI - as reuniões com os licitantes pré-selecionados serão registradas em ata e gravadas mediante utilização de recursos tecnológicos de áudio e vídeo;
+> VII - o edital poderá prever a realização de fases sucessivas, caso em que cada fase poderá restringir as soluções ou as propostas a serem discutidas;
+> VIII - a Administração deverá, ao declarar que o diálogo foi concluído, juntar aos autos do processo licitatório os registros e as gravações da fase de diálogo, iniciar a fase competitiva com a divulgação de edital contendo a especificação da solução que atenda às suas necessidades e os critérios objetivos a serem utilizados para seleção da proposta mais vantajosa e abrir prazo, não inferior a 60 (sessenta) dias úteis, para todos os licitantes pré-selecionados na forma do inciso II deste parágrafo apresentarem suas propostas, que deverão conter os elementos necessários para a realização do projeto;
+> IX - a Administração poderá solicitar esclarecimentos ou ajustes às propostas apresentadas, desde que não impliquem discriminação nem distorçam a concorrência entre as propostas;
+> X - a Administração definirá a proposta vencedora de acordo com critérios divulgados no início da fase competitiva, assegurada a contratação mais vantajosa como resultado;
+> XI - o diálogo competitivo será conduzido por comissão de contratação composta de pelo menos 3 (três) servidores efetivos ou empregados públicos pertencentes aos quadros permanentes da Administração, admitida a contratação de profissionais para assessoramento técnico da comissão;
+> XII - (VETADO).
+> § 2º Os profissionais contratados para os fins do inciso XI do § 1º deste artigo assinarão termo de confidencialidade e abster-se-ão de atividades que possam configurar conflito de interesses.
+
+### Contratação direta (arts. 72 a 75)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 72 — instrução do processo:** a contratação direta (inexigibilidade e dispensa) é instruída com: (I) documento de formalização de demanda e, se for o caso, ETP, análise de riscos, termo de referência, projeto básico ou executivo; (II) estimativa de despesa (art. 23); (III) parecer jurídico e pareceres técnicos, se for o caso; (IV) compatibilidade com a previsão orçamentária; (V) comprovação de que o contratado atende à habilitação e à qualificação mínima; (VI) <mark style="background:#fff88f">razão da escolha do contratado</mark>; (VII) <mark style="background:#fff88f">justificativa de preço</mark>; (VIII) autorização da autoridade competente. Parágrafo único: o ato que autoriza a contratação ou o extrato do contrato é divulgado e mantido em sítio eletrônico oficial. *(PDF p.2)*
+- **Art. 73:** na contratação direta indevida com <span class="g-cond">dolo, fraude ou erro grosseiro</span>, <mark style="background:#fff88f">o contratado e o agente público respondem solidariamente pelo dano ao erário</mark>, sem prejuízo de outras sanções. *(PDF p.2)*
+- **Art. 74 — inexigibilidade (competição inviável; rol com "em especial"):** (I) fornecedor, produtor ou representante comercial <span class="g-cond">exclusivo</span>; (II) profissional do setor artístico, diretamente ou por empresário exclusivo, <span class="g-cond">consagrado pela crítica especializada ou pela opinião pública</span>; (III) serviços técnicos especializados de natureza predominantemente intelectual (alíneas a a h) com profissional ou empresa de <mark style="background:#fff88f">notória especialização</mark>, <span class="g-cond">vedada para serviços de publicidade e divulgação</span>; (IV) objetos que devam ou possam ser contratados por **credenciamento**; (V) compra ou locação de imóvel cujas características de instalações e localização tornem necessária a escolha. *(PDF p.2)*
+  - § 1º (I): a inviabilidade se prova por atestado ou contrato de exclusividade, declaração do fabricante ou outro documento idôneo; vedada a preferência por marca. § 2º (II): empresário exclusivo tem contrato, declaração ou carta de exclusividade **permanente e contínua**, no País ou em Estado; fica afastada a representação restrita a evento ou local. § 3º (III): notória especialização é o conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos, que permita inferir trabalho essencial e reconhecidamente adequado. § 4º (III): vedada a subcontratação ou a atuação de profissionais distintos dos que justificaram a inexigibilidade. § 5º (V): avaliação prévia do bem, certificação de inexistência de imóveis públicos vagos e disponíveis, e justificativas da singularidade e da vantagem. *(PDF p.2)*
+- **Art. 75 — dispensa por valor (I e II):** <span class="g-num">menos de R$ 100.000,00</span> para obras e serviços de engenharia ou manutenção de veículos automotores; <span class="g-num">menos de R$ 50.000,00</span> para outros serviços e compras (valores originais da lei; atualizados por decreto, ver o callout abaixo). § 1º, aferição: somatório do despendido no exercício financeiro pela respectiva **unidade gestora** e somatório da despesa com objetos de **mesma natureza** (mesmo ramo de atividade). § 2º: valores <span class="g-num">duplicados</span> para consórcio público e para autarquia ou fundação qualificada como agência executiva. § 3º: preferencialmente, aviso em sítio eletrônico oficial por <span class="g-prazo">no mínimo 3 dias úteis</span>, com a especificação do objeto e a manifestação de interesse em receber propostas adicionais. § 4º: preferencialmente, pagamento por cartão de pagamento, com extrato divulgado no PNCP. § 7º: o § 1º não se aplica a contratações de até <span class="g-num">R$ 8.000,00</span> de manutenção de veículos do órgão, com peças. *(PDF p.2)*
+- **Art. 75, III e VIII:** (III) mantidas todas as condições do edital de licitação realizada há <span class="g-prazo">menos de 1 ano</span>, quando não surgiram interessados ou propostas válidas, ou os preços foram manifestamente superiores aos de mercado; (VIII) emergência ou calamidade, só para os bens necessários e as parcelas de obras e serviços que possam ser concluídas em <span class="g-prazo">1 ano</span> da ocorrência, <span class="g-cond">vedadas a prorrogação dos contratos e a recontratação</span> da empresa já contratada com base no inciso. § 6º: considera-se emergencial a dispensa para manter a continuidade do serviço público, com valores de mercado (art. 23) e providências para concluir a licitação, sem prejuízo da apuração de responsabilidade de quem causou a situação. *(PDF p.2)*
+- **Art. 75, IV (a a m) e V a XVIII — demais hipóteses:** IV: peças de manutenção compradas do fornecedor original durante a garantia; acordo internacional aprovado pelo Congresso; produtos para pesquisa e desenvolvimento (engenharia limitada a <span class="g-num">R$ 300.000,00</span>); transferência de tecnologia por ICT pública ou agência de fomento; hortifrutigranjeiros, pães e perecíveis pelo preço do dia; alta complexidade tecnológica **e** defesa nacional (cumulativos); materiais, bens e abastecimento das Forças Armadas (g, h, i); catadores de recicláveis (j); obras de arte e objetos históricos (k); investigação com sigilo (l); medicamentos para doenças raras (m). V: Lei 10.973/2004. VI: segurança nacional. VII: guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem. IX: bens e serviços de órgão criado para esse fim, com preço de mercado. X: intervenção da União no domínio econômico. XI: contrato de programa. XII: transferência de tecnologia de produtos estratégicos do SUS. XIII: comissão de avaliação de técnica com técnico de notória especialização. XIV: associação de pessoas com deficiência. XV: instituição de ensino, pesquisa e inovação ou de recuperação social da pessoa presa. XVI: produtos estratégicos para a saúde fornecidos por fundação de apoio. XVII: cisternas e tecnologias sociais de água. XVIII: Programa Cozinha Solidária. § 5º: a alínea IV, "c", em obras e engenharia segue procedimentos especiais de regulamentação. *(PDF p.2)*
+  ⚠️ O PDF reproduz o inciso XVI em quatro redações (inclusive uma de medida provisória com "vigência encerrada") e o XVII em duas. O resumo e o texto literal usam a redação mais recente, a do XVI dada pela Lei 15.471/2026 (a última do PDF).
+
+> [!info]- Valores atualizados do art. 75, I e II (internet)
+> - **Decreto nº 12.807, de 29/12/2025**, com vigência a partir de 01/01/2026: obras e serviços de engenharia e manutenção de veículos (inciso I) = **R$ 130.984,20**; outros serviços e compras (inciso II) = **R$ 65.492,11** (reajuste de 4,41%). Os valores anteriores (Decreto 12.343/2024) eram R$ 125.451,15 e R$ 62.725,59.
+> - O valor atualizado do inciso IV, "c" (R$ 300.000,00 na lei) e do § 7º (R$ 8.000,00 na lei) **não foi confirmado**.
+> - **Fonte:** fontes secundárias ([Effecti](https://effecti.com.br/decreto-12807-de-2025/), [Lisix](https://blog.lisix.com.br/decreto-12-807-2025-os-novos-valores-de-dispensa-e-limites-da-lei-14-133)); o decreto no Planalto não abriu (ECONNRESET). Os valores de 2024 vêm do [TCU](https://licitacoesecontratos.tcu.gov.br/5-10-2-1-dispensa-em-razao-do-valor-incisos-i-e-ii-2/) e batem com o reajuste de 4,41%. (sem fonte oficial confirmada)
+
+> [!tip]- Lupa: inexigibilidade × dispensa
+> **A ideia em uma frase:** na inexigibilidade a competição é **inviável** (art. 74); na dispensa ela é possível, mas a lei **permite** não licitar (art. 75).
+>
+> **Passo a passo:** (1) a competição é impossível (fornecedor exclusivo, artista consagrado, notória especialização, credenciamento, imóvel único)? → inexigibilidade; o caput do art. 74 diz "em especial", então o rol é exemplificativo. (2) A competição seria possível, mas há valor baixo, licitação deserta ou fracassada, emergência ou uma hipótese temática? → dispensa; o art. 75 não traz "em especial". (3) Nos dois casos, o art. 72 exige a mesma instrução: razão da escolha, justificativa de preço e autorização da autoridade. Exemplo ilustrativo (sem lastro): contratar o único representante comercial de um equipamento → inexigibilidade; comprar material por valor abaixo do limite do inciso II → dispensa.
+>
+> **O erro clássico:** tratar credenciamento ou notória especialização como dispensa (são inexigibilidade, art. 74, III e IV); esquecer que a notória especialização tem vedação para publicidade e divulgação; ou admitir subcontratação na inexigibilidade do inciso III (art. 74, § 4º veda).
+
+> [!tip]- Lupa: o limite de valor da dispensa (art. 75, I e II)
+> **A ideia em uma frase:** o limite não é de cada contrato, e sim do que a unidade gestora gasta no exercício com objetos da mesma natureza.
+>
+> **Passo a passo:** (1) classificar o objeto: obra, serviço de engenharia ou manutenção de veículos → inciso I; outro serviço ou compra → inciso II; (2) somar tudo o que a unidade gestora gastou no exercício com objetos de mesma natureza, isto é, no mesmo ramo de atividade (§ 1º); (3) se o contratante é consórcio público ou autarquia ou fundação qualificada como agência executiva, dobrar o limite (§ 2º); (4) aplicar o valor atualizado por decreto; (5) preferir aviso por 3 dias úteis e pagamento por cartão (§§ 3º e 4º). Exemplo ilustrativo (sem lastro): se o limite fosse R$ 100 e a unidade já gastou R$ 70 no ramo, só cabem mais R$ 30 em dispensa de mesmo ramo; num consórcio público, o limite seria R$ 200.
+>
+> **O erro clássico:** comparar o limite com cada contrato isoladamente, esquecer o dobro do consórcio e da agência executiva, ou usar o valor original da lei (R$ 100.000 e R$ 50.000) quando a prova pede o atualizado, ou o inverso.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]] e [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o art. 75, § 2º, dobra os limites justamente para consórcio público e agência executiva.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o STF já registrado acima (vedação de recontratar por dispensa emergencial) é o art. 75, VIII; e o bullet do art. 74 (inexigibilidade) fica como resumo, com este texto completo.
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o "erro grosseiro" do art. 73 é definido ali (Decreto 9.830/2019, art. 12).
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] e [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o dano ao erário por contratação direta indevida (art. 73) se liga ao controle externo; em 24/09 você errou sustar ato ou contrato pelo TCU.
+> - [[ERRO DIREITO ADMINISTRATIVO#🎯 Mapeamento de Pontos Cegos]]: o padrão "número de lei seca trocado" vale para R$ 100.000, R$ 50.000, 3 dias úteis, 1 ano e R$ 8.000.
+> - [[2026-09-14 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8, o pior resultado do caderno.
+
+> [!quote]- Texto literal: Art. 72 (Lei 14.133/2021, PDF p.2)
+> Art. 72. O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os seguintes documentos:
+> I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo;
+> II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei;
+> III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos;
+> IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido;
+> V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária;
+> VI - razão da escolha do contratado;
+> VII - justificativa de preço;
+> VIII - autorização da autoridade competente.
+> Parágrafo único. O ato que autoriza a contratação direta ou o extrato decorrente do contrato deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial.
+
+> [!quote]- Texto literal: Art. 73 (Lei 14.133/2021, PDF p.2)
+> Art. 73. Na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis.
+
+> [!quote]- Texto literal: Art. 74 (Lei 14.133/2021, PDF p.2)
+> Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de:
+> I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;
+> II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;
+> III - contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação:
+> a) estudos técnicos, planejamentos, projetos básicos ou projetos executivos;
+> b) pareceres, perícias e avaliações em geral;
+> c) assessorias ou consultorias técnicas e auditorias financeiras ou tributárias;
+> d) fiscalização, supervisão ou gerenciamento de obras ou serviços;
+> e) patrocínio ou defesa de causas judiciais ou administrativas;
+> f) treinamento e aperfeiçoamento de pessoal;
+> g) restauração de obras de arte e de bens de valor histórico;
+> h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem no disposto neste inciso;
+> IV - objetos que devam ou possam ser contratados por meio de credenciamento;
+> V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
+> § 1º Para fins do disposto no inciso I do caput deste artigo, a Administração deverá demonstrar a inviabilidade de competição mediante atestado de exclusividade, contrato de exclusividade, declaração do fabricante ou outro documento idôneo capaz de comprovar que o objeto é fornecido ou prestado por produtor, empresa ou representante comercial exclusivos, vedada a preferência por marca específica.
+> § 2º Para fins do disposto no inciso II do caput deste artigo, considera-se empresário exclusivo a pessoa física ou jurídica que possua contrato, declaração, carta ou outro documento que ateste a exclusividade permanente e contínua de representação, no País ou em Estado específico, do profissional do setor artístico, afastada a possibilidade de contratação direta por inexigibilidade por meio de empresário com representação restrita a evento ou local específico.
+> § 3º Para fins do disposto no inciso III do caput deste artigo, considera-se de notória especialização o profissional ou a empresa cujo conceito no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos relacionados com suas atividades, permita inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato.
+> § 4º Nas contratações com fundamento no inciso III do caput deste artigo, é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade.
+> § 5º Nas contratações com fundamento no inciso V do caput deste artigo, devem ser observados os seguintes requisitos:
+> I - avaliação prévia do bem, do seu estado de conservação, dos custos de adaptações, quando imprescindíveis às necessidades de utilização, e do prazo de amortização dos investimentos;
+> II - certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto;
+> III - justificativas que demonstrem a singularidade do imóvel a ser comprado ou locado pela Administração e que evidenciem vantagem para ela.
+
+> [!quote]- Texto literal: Art. 75 (Lei 14.133/2021, PDF p.2; sem as remissões de vigência do Planalto e só com a redação vigente dos incisos XVI e XVII)
+> Art. 75. É dispensável a licitação:
+> I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores;
+> II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras;
+> III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:
+> a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
+> b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes;
+> IV - para contratação que tenha por objeto:
+> a) bens, componentes ou peças de origem nacional ou estrangeira necessários à manutenção de equipamentos, a serem adquiridos do fornecedor original desses equipamentos durante o período de garantia técnica, quando essa condição de exclusividade for indispensável para a vigência da garantia;
+> b) bens, serviços, alienações ou obras, nos termos de acordo internacional específico aprovado pelo Congresso Nacional, quando as condições ofertadas forem manifestamente vantajosas para a Administração;
+> c) produtos para pesquisa e desenvolvimento, limitada a contratação, no caso de obras e serviços de engenharia, ao valor de R$ 300.000,00 (trezentos mil reais);
+> d) transferência de tecnologia ou licenciamento de direito de uso ou de exploração de criação protegida, nas contratações realizadas por instituição científica, tecnológica e de inovação (ICT) pública ou por agência de fomento, desde que demonstrada vantagem para a Administração;
+> e) hortifrutigranjeiros, pães e outros gêneros perecíveis, no período necessário para a realização dos processos licitatórios correspondentes, hipótese em que a contratação será realizada diretamente com base no preço do dia;
+> f) bens ou serviços produzidos ou prestados no País que envolvam, cumulativamente, alta complexidade tecnológica e defesa nacional;
+> g) materiais de uso das Forças Armadas, com exceção de materiais de uso pessoal e administrativo, quando houver necessidade de manter a padronização requerida pela estrutura de apoio logístico dos meios navais, aéreos e terrestres, mediante autorização por ato do comandante da força militar;
+> h) bens e serviços para atendimento dos contingentes militares das forças singulares brasileiras empregadas em operações de paz no exterior, hipótese em que a contratação deverá ser justificada quanto ao preço e à escolha do fornecedor ou executante e ratificada pelo comandante da força militar;
+> i) abastecimento ou suprimento de efetivos militares em estada eventual de curta duração em portos, aeroportos ou localidades diferentes de suas sedes, por motivo de movimentação operacional ou de adestramento;
+> j) coleta, processamento e comercialização de resíduos sólidos urbanos recicláveis ou reutilizáveis, em áreas com sistema de coleta seletiva de lixo, realizados por associações ou cooperativas formadas exclusivamente de pessoas físicas de baixa renda reconhecidas pelo poder público como catadores de materiais recicláveis, com o uso de equipamentos compatíveis com as normas técnicas, ambientais e de saúde pública;
+> k) aquisição ou restauração de obras de arte e objetos históricos, de autenticidade certificada, desde que inerente às finalidades do órgão ou com elas compatível;
+> l) serviços especializados ou aquisição ou locação de equipamentos destinados ao rastreamento e à obtenção de provas previstas nos incisos II e V do caput do art. 3º da Lei nº 12.850, de 2 de agosto de 2013, quando houver necessidade justificada de manutenção de sigilo sobre a investigação;
+> m) aquisição de medicamentos destinados exclusivamente ao tratamento de doenças raras definidas pelo Ministério da Saúde;
+> V - para contratação com vistas ao cumprimento do disposto nos arts. 3º, 3º-A, 4º, 5º e 20 da Lei nº 10.973, de 2 de dezembro de 2004, observados os princípios gerais de contratação constantes da referida Lei;
+> VI - para contratação que possa acarretar comprometimento da segurança nacional, nos casos estabelecidos pelo Ministro de Estado da Defesa, mediante demanda dos comandos das Forças Armadas ou dos demais ministérios;
+> VII - nos casos de guerra, estado de defesa, estado de sítio, intervenção federal ou de grave perturbação da ordem;
+> VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;
+> IX - para a aquisição, por pessoa jurídica de direito público interno, de bens produzidos ou serviços prestados por órgão ou entidade que integrem a Administração Pública e que tenham sido criados para esse fim específico, desde que o preço contratado seja compatível com o praticado no mercado;
+> X - quando a União tiver que intervir no domínio econômico para regular preços ou normalizar o abastecimento;
+> XI - para celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de forma associada nos termos autorizados em contrato de consórcio público ou em convênio de cooperação;
+> XII - para contratação em que houver transferência de tecnologia de produtos estratégicos para o Sistema Único de Saúde (SUS), conforme elencados em ato da direção nacional do SUS, inclusive por ocasião da aquisição desses produtos durante as etapas de absorção tecnológica, e em valores compatíveis com aqueles definidos no instrumento firmado para a transferência de tecnologia;
+> XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;
+> XIV - para contratação de associação de pessoas com deficiência, sem fins lucrativos e de comprovada idoneidade, por órgão ou entidade da Administração Pública, para a prestação de serviços, desde que o preço contratado seja compatível com o praticado no mercado e os serviços contratados sejam prestados exclusivamente por pessoas com deficiência;
+> XV - para contratação de instituição brasileira que tenha por finalidade estatutária apoiar, captar e executar atividades de ensino, pesquisa, extensão, desenvolvimento institucional, científico e tecnológico e estímulo à inovação, inclusive para gerir administrativa e financeiramente essas atividades, ou para contratação de instituição dedicada à recuperação social da pessoa presa, desde que o contratado tenha inquestionável reputação ética e profissional e não tenha fins lucrativos;
+> XVI - para aquisição, por pessoa jurídica de direito público interno, de produtos estratégicos para a saúde fornecidos por produtores públicos por intermédio de fundação que, regimental ou estatutariamente, tenha por finalidade apoiar órgão da Administração Pública direta, sua autarquia ou fundação em projetos de ensino, pesquisa, extensão, desenvolvimento institucional, científico e tecnológico e de estímulo à inovação, inclusive na gestão administrativa e financeira necessária à execução desses projetos, ou em parcerias que envolvam transferência de tecnologia de produtos estratégicos para o SUS, nos termos do inciso XII deste caput, e que tenha sido criada para esse fim específico em data anterior à entrada em vigor desta Lei, desde que o preço contratado seja compatível com o praticado no mercado;
+> XVII - para contratação de entidades privadas sem fins lucrativos para a implementação de cisternas ou outras tecnologias sociais de acesso à água para consumo humano e produção de alimentos, a fim de beneficiar as famílias rurais de baixa renda atingidas pela seca ou pela falta regular de água; e
+> XVIII - para contratação de entidades privadas sem fins lucrativos, para a implementação do Programa Cozinha Solidária, que tem como finalidade fornecer alimentação gratuita preferencialmente à população em situação de vulnerabilidade e risco social, incluída a população em situação de rua, com vistas à promoção de políticas de segurança alimentar e nutricional e de assistência social e à efetivação de direitos sociais, dignidade humana, resgate social e melhoria da qualidade de vida.
+> § 1º Para fins de aferição dos valores que atendam aos limites referidos nos incisos I e II do caput deste artigo, deverão ser observados:
+> I - o somatório do que for despendido no exercício financeiro pela respectiva unidade gestora;
+> II - o somatório da despesa realizada com objetos de mesma natureza, entendidos como tais aqueles relativos a contratações no mesmo ramo de atividade.
+> § 2º Os valores referidos nos incisos I e II do caput deste artigo serão duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas na forma da lei.
+> § 3º As contratações de que tratam os incisos I e II do caput deste artigo serão preferencialmente precedidas de divulgação de aviso em sítio eletrônico oficial, pelo prazo mínimo de 3 (três) dias úteis, com a especificação do objeto pretendido e com a manifestação de interesse da Administração em obter propostas adicionais de eventuais interessados, devendo ser selecionada a proposta mais vantajosa.
+> § 4º As contratações de que tratam os incisos I e II do caput deste artigo serão preferencialmente pagas por meio de cartão de pagamento, cujo extrato deverá ser divulgado e mantido à disposição do público no Portal Nacional de Contratações Públicas (PNCP).
+> § 5º A dispensa prevista na alínea “c” do inciso IV do caput deste artigo, quando aplicada a obras e serviços de engenharia, seguirá procedimentos especiais instituídos em regulamentação específica.
+> § 6º Para os fins do inciso VIII do caput deste artigo, considera-se emergencial a contratação por dispensa com objetivo de manter a continuidade do serviço público, e deverão ser observados os valores praticados pelo mercado na forma do art. 23 desta Lei e adotadas as providências necessárias para a conclusão do processo licitatório, sem prejuízo de apuração de responsabilidade dos agentes públicos que deram causa à situação emergencial.
+> § 7º Não se aplica o disposto no § 1º deste artigo às contratações de até R$ 8.000,00 (oito mil reais) de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças.
+
+### Princípios (art. 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 5º:** na aplicação da lei serão observados <mark style="background:#fff88f">22 princípios</mark>: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, **segregação de funções**, **motivação**, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável, assim como as disposições da <span class="g-cond">LINDB (Decreto-Lei 4.657/1942)</span>. *(PDF p.1)*
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22 (gab. C · oficial)
+> **Trecho usado:** "segregação de funções, da motivação"
+> **Como cobrou:** V/F de quatro sentenças sobre princípios da Lei 14.133/2021; a certa é "(C) V, F, V, F". Os itens I (segregação de funções) e III (motivação) trazem princípios do rol do art. 5º; os itens II (critério de desempate) e IV (publicidade só a partir do edital) trazem afirmações categóricas que a resolução da prova considera falsas.
+> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+
+> [!tip]- Lupa: guardar o rol de 22 princípios
+> **A ideia em uma frase:** o art. 5º lista 22 princípios sem hierarquia entre eles; o mais seguro é reconhecer cada um pelo conteúdo, não só pelo nome decorado.
+>
+> **Passo a passo:** agrupamento próprio, só para memorizar (sem lastro no PDF): (1) os princípios gerais da Administração: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade; (2) planejamento e transparência (como a Administração se organiza e se mostra); (3) dois novos do rol: **segregação de funções** (quem pede não é quem fiscaliza) e **motivação** (os fatos e fundamentos de cada decisão); (4) as regras do certame: vinculação ao edital, julgamento objetivo, competitividade, celeridade; (5) os de equilíbrio: segurança jurídica, razoabilidade, proporcionalidade, economicidade, eficácia, desenvolvimento nacional sustentável.
+>
+> **O erro clássico:** negar que a segregação de funções esteja no rol (ela está, no art. 5º) ou afirmar que a publicidade só existe a partir do edital; o item que traz "sempre", "nunca" ou "somente" sobre um princípio merece desconfiança.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 5º manda aplicar a LINDB junto com os 22 princípios.
+> - [[2026-09-18 Direito Administrativo]]: Princípios (art. 5º) saiu sem erro em 18/09.
+> - [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]]: heading de jurisprudência sobre a Administração na CF/88 e os princípios, ainda vazio.
+
+> [!quote]- Texto literal: Art. 5º (Lei 14.133/2021, PDF p.1)
+> Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+
+### Alienação de bens (arts. 76 e 77)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 76, caput e I — imóveis:** a alienação, subordinada a <mark style="background:#fff88f">interesse público devidamente justificado</mark> e precedida de **avaliação**, exige <mark style="background:#fff88f">autorização legislativa e licitação na modalidade leilão</mark>, inclusive para os imóveis de autarquias e fundações. Licitação dispensada em: (a) dação em pagamento; (b) doação, só para outro órgão ou entidade da Administração de qualquer esfera (ressalvadas as alíneas f, g e h); (c) permuta por outros imóveis que atendam às finalidades da Administração, com a diferença apurada de no máximo a metade do valor do imóvel ofertado e torna de valores; (d) investidura; (e) venda a outro órgão ou entidade da Administração; (f) a (j) habitação e regularização fundiária de interesse social (imóveis residenciais; comerciais locais de até <span class="g-num">250 m²</span>; terras rurais da União e do Incra; legitimação de posse e legitimação fundiária). *(PDF p.2)*
+- **Art. 76, II — móveis:** exigem <mark style="background:#fff88f">licitação na modalidade leilão</mark>, dispensada em: (a) doação, só para fins e uso de interesse social, após avaliação de oportunidade e conveniência; (b) permuta, só entre órgãos ou entidades da Administração; (c) venda de ações (em bolsa); (d) venda de títulos; (e) venda de bens produzidos ou comercializados por entidades da Administração em razão de suas finalidades; (f) venda de materiais e equipamentos sem utilização previsível para outros órgãos. *(PDF p.2)*
+- **Art. 76, §§ 1º a 7º:** § 1º: imóvel vindo de procedimento judicial ou dação em pagamento <span class="g-cond">dispensa a autorização legislativa</span> e exige só avaliação prévia e leilão. § 2º: imóvel doado com base na alínea "b" reverte ao doador quando cessarem as razões da doação, e o beneficiário não pode aliená-lo. § 3º: título de propriedade ou de direito real de uso, com possível dispensa de licitação, para outro órgão ou entidade da Administração ou para pessoa natural que cumpra os requisitos de cultura, ocupação mansa e pacífica e exploração direta de área rural (limite do art. 6º, § 1º, da Lei 11.952/2009). § 4º: no caso da pessoa natural (§ 3º, II), a aplicação é <span class="g-cond">dispensada de autorização legislativa</span> e segue condicionamentos (posse anterior a 01/12/2004, imóvel em zona rural, extinção automática da concessão em caso de utilidade ou necessidade pública ou interesse social, entre outros). § 5º: <mark style="background:#fff88f">investidura</mark> é (I) a alienação, ao proprietário de imóvel lindeiro, de área remanescente ou resultante de obra pública inaproveitável isoladamente, por preço <span class="g-cond">não inferior ao da avaliação nem superior a 50%</span> do valor máximo permitido para dispensa de bens e serviços, ou (II) a alienação a possuidor direto, ou ao poder público, de imóvel residencial em núcleo urbano anexo a usina hidrelétrica. § 6º: a doação com encargo é licitada, e o instrumento traz encargos, prazo e cláusula de reversão, <span class="g-cond">sob pena de nulidade</span>; dispensa a licitação em caso de interesse público justificado. § 7º: se o donatário precisar oferecer o imóvel em garantia de financiamento, a reversão e as obrigações são garantidas por hipoteca em segundo grau em favor do doador. *(PDF p.2)*
+- **Art. 77:** na venda de bens imóveis, é concedido <mark style="background:#fff88f">direito de preferência ao licitante que comprove a ocupação do imóvel</mark>, submetendo-se a todas as regras do edital. *(PDF p.2)*
+
+**Quadro: imóveis × móveis (art. 76)**
+
+| | Imóveis (art. 76, I) | Móveis (art. 76, II) |
+| --- | --- | --- |
+| Regra | avaliação, autorização legislativa e leilão | avaliação e leilão (sem exigência de autorização legislativa no texto) |
+| Doação sem licitação | só para outro órgão ou entidade da Administração (com ressalvas f, g e h) | só para fins e uso de interesse social, após avaliação de oportunidade e conveniência |
+| Permuta sem licitação | por imóvel que atenda às finalidades da Administração, com diferença de no máximo metade do valor e torna | só entre órgãos ou entidades da Administração |
+| Venda sem licitação | a outro órgão ou entidade; investidura; programas de habitação e regularização | ações e títulos; bens produzidos pela própria Administração; materiais sem utilização previsível |
+
+> [!tip]- Lupa: licitação × autorização legislativa na alienação
+> **A ideia em uma frase:** nos imóveis a lei pede duas coisas diferentes, a **autorização legislativa** e o **leilão**; as dispensas das alíneas do inciso I tiram só a licitação, e os §§ 1º e 4º tiram só a autorização.
+>
+> **Passo a passo:** (1) bem móvel → avaliação e leilão; (2) bem imóvel → avaliação, autorização legislativa e leilão; (3) olhar se o caso cabe numa alínea do inciso I (dação, doação a órgão público, permuta, investidura, venda a órgão, habitação social): então **não** há licitação, mas a autorização legislativa continua; (4) olhar se o imóvel veio de procedimento judicial ou de dação (§ 1º) ou é área rural do § 3º, II (§ 4º): então **não** há autorização legislativa; (5) na investidura (§ 5º), o preço fica entre a avaliação e 50% do valor máximo para dispensa de bens e serviços. Exemplo ilustrativo (sem lastro): se o limite de dispensa fosse R$ 100, a investidura sairia por no mínimo o valor da avaliação e no máximo R$ 50.
+>
+> **O erro clássico:** dizer que a alienação de imóvel é por "leilão ou concorrência" (o inciso I diz só leilão); achar que uma dispensa de licitação também dispensa a autorização legislativa; ou trocar a doação de imóvel (só para órgão público) pela de móvel (só para interesse social).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Bens Públicos.]]: só os bens dominicais se alienam; esta é a regra que o art. 76 detalha. A nota de Bens Públicos foi corrigida de "leilão ou concorrência" para "leilão" (art. 76, I).
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: o leilão (art. 31) é a modalidade usada aqui; sem habilitação.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o limite de 50% da investidura (art. 76, § 5º) parte do valor máximo de dispensa do art. 75.
+
+> [!quote]- Texto literal: Art. 76 (Lei 14.133/2021, PDF p.2)
+> Art. 76. A alienação de bens da Administração Pública, subordinada à existência de interesse público devidamente justificado, será precedida de avaliação e obedecerá às seguintes normas:
+> I - tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, exigirá autorização legislativa e dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
+> a) dação em pagamento;
+> b) doação, permitida exclusivamente para outro órgão ou entidade da Administração Pública, de qualquer esfera de governo, ressalvado o disposto nas alíneas “f”, “g” e “h” deste inciso;
+> c) permuta por outros imóveis que atendam aos requisitos relacionados às finalidades precípuas da Administração, desde que a diferença apurada não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso;
+> d) investidura;
+> e) venda a outro órgão ou entidade da Administração Pública de qualquer esfera de governo;
+> f) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis residenciais construídos, destinados ou efetivamente usados em programas de habitação ou de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
+> g) alienação gratuita ou onerosa, aforamento, concessão de direito real de uso, locação e permissão de uso de bens imóveis comerciais de âmbito local, com área de até 250 m² (duzentos e cinquenta metros quadrados) e destinados a programas de regularização fundiária de interesse social desenvolvidos por órgão ou entidade da Administração Pública;
+> h) alienação e concessão de direito real de uso, gratuita ou onerosa, de terras públicas rurais da União e do Instituto Nacional de Colonização e Reforma Agrária (Incra) onde incidam ocupações até o limite de que trata o § 1º do art. 6º da Lei nº 11.952, de 25 de junho de 2009, para fins de regularização fundiária, atendidos os requisitos legais;
+> i) legitimação de posse de que trata o art. 29 da Lei nº 6.383, de 7 de dezembro de 1976, mediante iniciativa e deliberação dos órgãos da Administração Pública competentes;
+> j) legitimação fundiária e legitimação de posse de que trata a Lei nº 13.465, de 11 de julho de 2017;
+> II - tratando-se de bens móveis, dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
+> a) doação, permitida exclusivamente para fins e uso de interesse social, após avaliação de oportunidade e conveniência socioeconômica em relação à escolha de outra forma de alienação;
+> b) permuta, permitida exclusivamente entre órgãos ou entidades da Administração Pública;
+> c) venda de ações, que poderão ser negociadas em bolsa, observada a legislação específica;
+> d) venda de títulos, observada a legislação pertinente;
+> e) venda de bens produzidos ou comercializados por entidades da Administração Pública, em virtude de suas finalidades;
+> f) venda de materiais e equipamentos sem utilização previsível por quem deles dispõe para outros órgãos ou entidades da Administração Pública.
+> § 1º A alienação de bens imóveis da Administração Pública cuja aquisição tenha sido derivada de procedimentos judiciais ou de dação em pagamento dispensará autorização legislativa e exigirá apenas avaliação prévia e licitação na modalidade leilão.
+> § 2º Os imóveis doados com base na alínea “b” do inciso I do caput deste artigo, cessadas as razões que justificaram sua doação, serão revertidos ao patrimônio da pessoa jurídica doadora, vedada sua alienação pelo beneficiário.
+> § 3º A Administração poderá conceder título de propriedade ou de direito real de uso de imóvel, admitida a dispensa de licitação, quando o uso destinar-se a:
+> I - outro órgão ou entidade da Administração Pública, qualquer que seja a localização do imóvel;
+> II - pessoa natural que, nos termos de lei, regulamento ou ato normativo do órgão competente, haja implementado os requisitos mínimos de cultura, de ocupação mansa e pacífica e de exploração direta sobre área rural, observado o limite de que trata o § 1º do art. 6º da Lei nº 11.952, de 25 de junho de 2009.
+> § 4º A aplicação do disposto no inciso II do § 3º deste artigo será dispensada de autorização legislativa e submeter-se-á aos seguintes condicionamentos:
+> I - aplicação exclusiva às áreas em que a detenção por particular seja comprovadamente anterior a 1º de dezembro de 2004;
+> II - submissão aos demais requisitos e impedimentos do regime legal e administrativo de destinação e de regularização fundiária de terras públicas;
+> III - vedação de concessão para exploração não contemplada na lei agrária, nas leis de destinação de terras públicas ou nas normas legais ou administrativas de zoneamento ecológico-econômico;
+> IV - previsão de extinção automática da concessão, dispensada notificação, em caso de declaração de utilidade pública, de necessidade pública ou de interesse social;
+> V - aplicação exclusiva a imóvel situado em zona rural e não sujeito a vedação, impedimento ou inconveniente à exploração mediante atividade agropecuária;
+> VI - limitação a áreas de que trata o § 1º do art. 6º da Lei nº 11.952, de 25 de junho de 2009, vedada a dispensa de licitação para áreas superiores;
+> VII - acúmulo com o quantitativo de área decorrente do caso previsto na alínea “i” do inciso I do caput deste artigo até o limite previsto no inciso VI deste parágrafo.
+> § 5º Entende-se por investidura, para os fins desta Lei, a:
+> I - alienação, ao proprietário de imóvel lindeiro, de área remanescente ou resultante de obra pública que se tornar inaproveitável isoladamente, por preço que não seja inferior ao da avaliação nem superior a 50% (cinquenta por cento) do valor máximo permitido para dispensa de licitação de bens e serviços previsto nesta Lei;
+> II - alienação, ao legítimo possuidor direto ou, na falta dele, ao poder público, de imóvel para fins residenciais construído em núcleo urbano anexo a usina hidrelétrica, desde que considerado dispensável na fase de operação da usina e que não integre a categoria de bens reversíveis ao final da concessão.
+> § 6º A doação com encargo será licitada e de seu instrumento constarão, obrigatoriamente, os encargos, o prazo de seu cumprimento e a cláusula de reversão, sob pena de nulidade do ato, dispensada a licitação em caso de interesse público devidamente justificado.
+> § 7º Na hipótese do § 6º deste artigo, caso o donatário necessite oferecer o imóvel em garantia de financiamento, a cláusula de reversão e as demais obrigações serão garantidas por hipoteca em segundo grau em favor do doador.
+
+> [!quote]- Texto literal: Art. 77 (Lei 14.133/2021, PDF p.2)
+> Art. 77. Para a venda de bens imóveis, será concedido direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação.
 
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
