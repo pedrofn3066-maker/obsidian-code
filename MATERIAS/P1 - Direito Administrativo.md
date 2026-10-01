@@ -939,6 +939,354 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - Art. 74 — inexigível a licitação quando inviável a competição, entre outros casos: (IV) objetos que devam ou possam ser contratados por meio de <mark style="background:rgba(240, 200, 0, 0.2)">credenciamento</mark>; (V) aquisição ou locação de imóvel cujas características de instalação e localização tornem necessária sua escolha; (III) serviços técnicos especializados de natureza predominantemente intelectual com profissionais/empresas de <mark style="background:rgba(240, 200, 0, 0.2)">notória especialização</mark> — vedada a inexigibilidade para serviços de publicidade e divulgação — abrangendo: (a) estudos técnicos, planejamentos, projetos básicos e executivos; (b) pareceres, perícias e avaliações em geral; (c) assessorias e consultorias técnicas e auditorias financeiras e tributárias; (d) fiscalização, supervisão e gerenciamento de obras e serviços; (e) patrocínio ou defesa de causas judiciais e administrativas; (f) treinamento e aperfeiçoamento de pessoal; (g) restauração de obras de arte e de bens de valor histórico; (h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição.
   ⚠️ Credenciamento e notória especialização (ex.: consultoria técnica de profissional renomado) são hipóteses de **inexigibilidade**, não de dispensa.
 
+### Definições (art. 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 6º, I–IX — sujeitos:** (I) **órgão**: unidade de atuação integrante da estrutura da Administração Pública; (II) **entidade**: <mark style="background:#fff88f">unidade de atuação dotada de personalidade jurídica</mark>; (III) **Administração Pública**: administração direta e indireta de todos os entes, inclusive as entidades de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas; (IV) **Administração**: <mark style="background:#fff88f">órgão ou entidade por meio do qual a Administração Pública atua</mark>; (V) **agente público**: quem, por eleição, nomeação, designação, contratação ou outra forma de vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica da Administração Pública; (VI) **autoridade**: agente público com poder de decisão; (VII) **contratante**: pessoa jurídica da Administração Pública responsável pela contratação; (VIII) **contratado**: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração; (IX) **licitante**: quem participa ou manifesta a intenção de participar da licitação (equiparado o fornecedor que, a pedido da Administração, oferece proposta). *(Lei 14.133/2021, PDF p.1)*
+- **Art. 6º, X–XII:** (X) **compra**: aquisição remunerada de bens, de uma só vez ou parcelada; <mark style="background:#fff88f">imediata é a de entrega em até 30 dias</mark> da ordem de fornecimento; (XI) **serviço**: atividade para obter utilidade, intelectual ou material, de interesse da Administração; (XII) **obra**: atividade <mark style="background:#fff88f">privativa, por lei, das profissões de arquiteto e engenheiro</mark> que implica intervenção no meio ambiente, inova o espaço físico ou altera substancialmente as características originais de bem imóvel. *(PDF p.1)*
+- **Art. 6º, XIII, XIV e XXI — comum × especial:** (XIII) **comuns**: padrões de desempenho e qualidade <mark style="background:#fff88f">objetivamente definidos pelo edital, por especificações usuais de mercado</mark>; (XIV) **especiais**: não se descrevem assim, por alta heterogeneidade ou complexidade, <span class="g-cond">exigida justificativa prévia</span> do contratante; (XXI) **serviço de engenharia**: o que não é obra e é privativo, por lei, de arquiteto, engenheiro ou técnicos especializados; (a) **comum**: ações objetivamente padronizáveis de manutenção, adequação e adaptação de bens móveis e imóveis, <span class="g-cond">com preservação das características originais</span>; (b) **especial**: alta heterogeneidade ou complexidade. *(PDF p.1)*
+- **Art. 6º, XV–XVII — contratos de serviço:** (XV) **contínuos**: para manter a atividade administrativa, de necessidades permanentes ou prolongadas; (XVI) **contínuos com dedicação exclusiva de mão de obra**: modelo que exige, entre outros requisitos, que (a) os empregados fiquem à disposição nas dependências do contratante, (b) o contratado não compartilhe recursos humanos e materiais com outros contratos simultâneos e (c) o contratado possibilite a fiscalização da distribuição, controle e supervisão da mão de obra; (XVII) **não contínuos ou por escopo**: serviço específico em período predeterminado, <span class="g-cond">prorrogável, desde que justificadamente</span>, pelo prazo necessário à conclusão do objeto. *(PDF p.1)*
+- **Art. 6º, XVIII–XIX — intelectuais e notória especialização:** (XVIII) serviços técnicos especializados de natureza <mark style="background:#fff88f">predominantemente intelectual</mark>: (a) estudos técnicos, planejamentos, projetos básicos e executivos; (b) pareceres, perícias e avaliações; (c) assessorias, consultorias técnicas e auditorias financeiras e tributárias; (d) fiscalização, supervisão e gerenciamento de obras e serviços; (e) patrocínio ou defesa de causas judiciais e administrativas; (f) treinamento e aperfeiçoamento de pessoal; (g) restauração de obras de arte e bens históricos; (h) controles de qualidade e tecnológico, análises, testes, ensaios e demais serviços de engenharia enquadrados no inciso; (XIX) **notória especialização**: conceito no campo da especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos, que permite inferir trabalho essencial e reconhecidamente adequado. *(PDF p.1)*
+- **Art. 6º, XX e XXIII–XXVI — peças de planejamento:** (XX) **ETP**: documento da <mark style="background:#fff88f">primeira etapa do planejamento</mark> da contratação; caracteriza o interesse público e a melhor solução e dá base ao anteprojeto, ao termo de referência ou ao projeto básico; (XXIII) **termo de referência**: documento para contratar bens e serviços, com (a) objeto, (b) fundamentação (referência aos ETPs), (c) descrição da solução e do ciclo de vida, (d) requisitos, (e) modelo de execução, (f) modelo de gestão, (g) critérios de medição e pagamento, (h) forma e critérios de seleção do fornecedor, (i) estimativas do valor, com preços unitários referenciais e memórias de cálculo em documento separado e classificado, (j) adequação orçamentária; (XXIV) **anteprojeto**: já resumido acima (peça com os subsídios do projeto básico); (XXV) **projeto básico**: elementos necessários e suficientes, com precisão adequada, para definir e dimensionar a obra ou o serviço, <mark style="background:#fff88f">elaborado com base nos ETPs</mark>, que assegura a viabilidade técnica e o tratamento do impacto ambiental e permite avaliar o custo e definir métodos e prazo; contém (a) levantamentos topográficos e cadastrais, sondagens, ensaios e estudos socioambientais, (b) soluções técnicas globais e localizadas, (c) identificação dos serviços, materiais e equipamentos, (d) informações sobre métodos construtivos, instalações provisórias e condições organizacionais, (e) subsídios para o plano de licitação e gestão da obra, (f) orçamento detalhado do custo global, <span class="g-cond">obrigatório exclusivamente</span> para os regimes dos incisos I, II, III, IV e VII do art. 46; (XXVI) **projeto executivo**: elementos necessários e suficientes à execução completa da obra, com o detalhamento das soluções do projeto básico e a identificação de serviços, materiais e equipamentos, segundo as normas técnicas. *(PDF p.1)*
+- **Art. 6º, XXII e XXVII:** (XXII) obras, serviços e fornecimentos de **grande vulto**: valor estimado acima de <span class="g-num">R$ 200.000.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo); (XXVII) **matriz de riscos**: cláusula contratual que define riscos e responsabilidades e caracteriza o <mark style="background:#fff88f">equilíbrio econômico-financeiro inicial</mark> do contrato, com no mínimo (a) lista dos eventos supervenientes que podem afetá-lo e a previsão de eventual termo aditivo, (b) nas obrigações de resultado, as frações do objeto em que há liberdade de inovar em soluções, (c) nas obrigações de meio, as frações em que não há liberdade, com aderência à solução predefinida no anteprojeto ou projeto básico. *(PDF p.1)*
+- **Art. 6º, XXVIII–XXXIV — regimes de execução:** (XXVIII) empreitada por **preço unitário**: preço certo de unidades determinadas; (XXIX) por **preço global**: preço certo e total; (XXX) **empreitada integral**: o empreendimento inteiro, até a entrega em condições de entrada em operação, sob inteira responsabilidade do contratado; (XXXI) **tarefa**: mão de obra para pequenos trabalhos, por preço certo, com ou sem materiais; (XXXII) **contratação integrada**: o contratado <mark style="background:#fff88f">elabora os projetos básico e executivo</mark>, executa e entrega o objeto pronto; (XXXIII) **semi-integrada**: o contratado <mark style="background:#fff88f">elabora só o projeto executivo</mark>, executa e entrega o objeto; (XXXIV) **fornecimento e prestação de serviço associado**: além do fornecimento, o contratado opera, mantém ou ambos, por tempo determinado. *(PDF p.1)*
+- **Art. 6º, XXXV–XXXVII — conteúdo nacional:** (XXXV) **licitação internacional**: processada no território nacional, com participação de licitantes estrangeiros e possível cotação em moeda estrangeira, ou cujo objeto pode ou deve ser executado, no todo ou em parte, no exterior; (XXXVI) **serviço nacional**: prestado no território nacional nas condições estabelecidas pelo Poder Executivo federal; (XXXVII) **produto manufaturado nacional**: produzido no território nacional segundo o processo produtivo básico ou as regras de origem do Poder Executivo federal. *(PDF p.1)*
+- **Art. 6º, XXXVIII–XLII — modalidades (conceito):** (XXXVIII) **concorrência**: bens e serviços especiais e obras e serviços comuns e especiais de engenharia, julgada por (a) menor preço, (b) melhor técnica ou conteúdo artístico, (c) técnica e preço, (d) maior retorno econômico ou (e) maior desconto; (XXXIX) **concurso**: trabalho técnico, científico ou artístico, julgado por melhor técnica ou conteúdo artístico, com prêmio ou remuneração ao vencedor; (XL) **leilão**: <mark style="background:#fff88f">alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance</mark>; (XLI) **pregão**: obrigatório para bens e serviços comuns, por menor preço ou maior desconto; (XLII) **diálogo competitivo**: obras, serviços e compras em que a Administração dialoga com licitantes previamente selecionados por critérios objetivos, e eles apresentam <span class="g-cond">proposta final após o encerramento dos diálogos</span>. *(PDF p.1)*
+- **Art. 6º, XLIII–XLIX — procedimentos auxiliares:** (XLIII) **credenciamento**: chamamento público para interessados em prestar serviços ou fornecer bens, que se credenciam e executam quando convocados; (XLIV) **pré-qualificação**: procedimento seletivo prévio à licitação, por edital, para análise das condições de habilitação, total ou parcial, dos interessados ou do objeto; (XLV) **registro de preços**: procedimentos de registro formal de preços para contratações futuras, por contratação direta ou licitação em pregão ou concorrência; (XLVI) **ata de registro de preços**: documento vinculativo e obrigacional, compromisso para futura contratação; (XLVII) **gerenciador**: conduz o registro e gerencia a ata; (XLVIII) **participante**: participa dos procedimentos iniciais e <mark style="background:#fff88f">integra a ata</mark>; (XLIX) **não participante**: <span class="g-cond">não participa dos procedimentos iniciais e não integra a ata</span>. *(PDF p.1)*
+- **Art. 6º, L–LV:** (L) **comissão de contratação**: agentes públicos indicados, em caráter permanente ou especial, para receber, examinar e julgar documentos das licitações e dos procedimentos auxiliares; (LI) **catálogo eletrônico de padronização**: sistema informatizado e centralizado, com indicação de preços, para padronizar itens; (LII) **sítio eletrônico oficial**: da internet, certificado digitalmente por autoridade certificadora, em que o ente divulga de forma centralizada informações e serviços de governo digital; (LIII) **contrato de eficiência**: serviços (que podem incluir obras e bens) para gerar economia ao contratante em despesas correntes, remunerado por percentual da economia; (LIV) **seguro-garantia**: garante o fiel cumprimento das obrigações do contratado; (LV) **produtos para pesquisa e desenvolvimento**: bens, insumos, serviços e obras necessários à pesquisa científica e tecnológica, discriminados em projeto de pesquisa. *(PDF p.1)*
+- **Art. 6º, LVI–LIX — preço, dano e equilíbrio:** (LVI) **sobrepreço**: preço orçado ou contratado <mark style="background:#fff88f">expressivamente superior aos preços referenciais de mercado</mark>, de 1 item (nos preços unitários) ou do valor global (tarefa, empreitada por preço global ou integral, semi-integrada ou integrada); (LVII) **superfaturamento**: <mark style="background:#fff88f">dano ao patrimônio da Administração</mark>, caracterizado, entre outras situações, por (a) medição de quantidades superiores às executadas ou fornecidas, (b) deficiência de obras e serviços que diminua qualidade, vida útil ou segurança, (c) alterações no orçamento que desequilibrem o contrato em favor do contratado, (d) alterações financeiras que gerem recebimentos antecipados, distorção do cronograma, prorrogação injustificada com custos adicionais ou reajuste irregular; (LVIII) **reajustamento em sentido estrito**: aplicação do índice de correção monetária previsto no contrato, que retrata a variação efetiva do custo de produção (admitidos índices específicos ou setoriais); (LIX) **repactuação**: para <span class="g-cond">serviços contínuos com dedicação exclusiva de mão de obra ou predominância de mão de obra</span>, por análise da variação dos custos contratuais, prevista no edital com data vinculada à proposta (custos de mercado) ou ao acordo, convenção ou dissídio coletivo (custos de mão de obra). *(PDF p.1)*
+- **Art. 6º, LX:** **agente de contratação**: pessoa designada pela autoridade competente, <mark style="background:#fff88f">entre servidores efetivos ou empregados públicos dos quadros permanentes</mark>, para decidir, acompanhar a licitação, dar impulso ao procedimento e executar o necessário até a homologação. *(PDF p.1)*
+
+**Quadro: regimes de execução de obras e serviços (art. 6º, XXVIII a XXXIV)**
+
+| Regime | O que o contratado faz | Como o preço ou o escopo se fixa |
+| --- | --- | --- |
+| Empreitada por preço unitário (XXVIII) | executa a obra ou o serviço | preço certo de unidades determinadas |
+| Empreitada por preço global (XXIX) | executa a obra ou o serviço | preço certo e total |
+| Empreitada integral (XXX) | todo o empreendimento até a entrega em condições de operação | inteira responsabilidade do contratado |
+| Tarefa (XXXI) | mão de obra para pequenos trabalhos | preço certo, com ou sem materiais |
+| Contratação integrada (XXXII) | elabora os projetos básico e executivo, executa e entrega | contratado responsável por todo o ciclo |
+| Contratação semi-integrada (XXXIII) | elabora só o projeto executivo, executa e entrega | o projeto básico não é encargo do contratado |
+| Fornecimento e serviço associado (XXXIV) | fornece e opera ou mantém por tempo determinado | — |
+
+> [!tip]- Lupa: Administração Pública × Administração
+> **A ideia em uma frase:** a lei chama de "Administração Pública" o conjunto (administração direta e indireta de todos os entes) e de "Administração" o órgão ou entidade que age em cada contratação.
+>
+> **Passo a passo:** (1) se o texto fala do conjunto, com entidades de direito privado sob controle do poder público e fundações instituídas ou mantidas, é a Administração Pública (III); (2) se fala de quem conduz a licitação, é a Administração (IV), que pode ser um órgão (I, parte da estrutura) ou uma entidade (II, com personalidade jurídica); (3) quem assina o contrato como parte pública é o contratante (VII), pessoa jurídica. Exemplo ilustrativo (sem lastro): uma secretaria municipal que conduz o pregão é a "Administração"; o município com suas autarquias e fundações é a "Administração Pública".
+>
+> **O erro clássico:** atribuir personalidade jurídica ao órgão (é da entidade, II), ou trocar os conceitos III e IV.
+
+> [!tip]- Lupa: comum × especial
+> **A ideia em uma frase:** o que separa o comum do especial é conseguir descrever o objeto por padrões objetivos de desempenho e qualidade, de mercado.
+>
+> **Passo a passo:** (1) o edital consegue definir desempenho e qualidade por especificações usuais de mercado? Comum (XIII), e o pregão é obrigatório (XLI); (2) não consegue, por alta heterogeneidade ou complexidade? Especial (XIV), com justificativa prévia do contratante; (3) engenharia: obra (XII) inova o espaço físico ou altera substancialmente o bem imóvel; serviço de engenharia (XXI) é o resto privativo de arquiteto, engenheiro ou técnico; o serviço **comum** de engenharia é a manutenção, adequação ou adaptação padronizável que preserva as características originais (XXI, "a"). Exemplo ilustrativo (sem lastro): a manutenção padronizada de um prédio já existente é serviço comum de engenharia; construir um prédio novo é obra.
+>
+> **O erro clássico:** dizer que o pregão não cabe em nenhum serviço de engenharia (a ressalva do art. 29, p. único, remete ao XXI, "a"), ou que o objeto especial dispensa justificativa (o XIV a exige).
+
+> [!tip]- Lupa: do ETP ao projeto executivo
+> **A ideia em uma frase:** o planejamento anda em degraus, e cada peça se apoia na anterior.
+>
+> **Passo a passo:** (1) o ETP (XX) abre o planejamento e caracteriza o interesse público e a melhor solução; (2) ele dá base ao anteprojeto (XXIV), ao termo de referência (XXIII) ou ao projeto básico (XXV); (3) o projeto básico é elaborado com base nos ETPs e define e dimensiona a obra ou o serviço; (4) o projeto executivo (XXVI) detalha as soluções do projeto básico para a execução completa. O termo de referência serve a bens e serviços; o projeto básico, a obra ou serviço. Exemplo ilustrativo (sem lastro): para um posto de saúde novo, ETP → anteprojeto → projeto básico → projeto executivo.
+>
+> **O erro clássico:** inverter a ordem (executivo antes do básico), dizer que o projeto básico independe do ETP, ou esquecer que o orçamento detalhado do projeto básico é obrigatório **exclusivamente** para os regimes dos incisos I, II, III, IV e VII do art. 46.
+
+> [!tip]- Lupa: regimes de execução
+> **A ideia em uma frase:** o regime diz quem faz o projeto e como o preço ou o escopo se fixa.
+>
+> **Passo a passo:** (1) preço por unidade → empreitada por preço unitário; preço total → preço global; (2) o empreendimento inteiro, até entrar em operação → empreitada integral; (3) quem elabora o projeto? básico e executivo → integrada; só o executivo → semi-integrada. O art. 14, § 4º, confirma: a licitação pode incluir a elaboração dos projetos básico e executivo como encargo do contratado nas contratações integradas, e do executivo nos demais regimes. Exemplo ilustrativo (sem lastro): uma ponte contratada com o projeto básico já pronto pela Administração, cabendo ao contratado o executivo e a obra, é semi-integrada.
+>
+> **O erro clássico:** trocar integrada por semi-integrada (a diferença é o projeto básico), confundir empreitada por preço global com integral, ou tratar a tarefa como regime de obras grandes (é para pequenos trabalhos de mão de obra).
+
+> [!tip]- Lupa: gerenciador, participante e não participante
+> **A ideia em uma frase:** o registro de preços tem três posições, e só duas estão dentro da ata.
+>
+> **Passo a passo:** (1) o gerenciador conduz o conjunto de procedimentos e gerencia a ata (XLVII); (2) o participante entra nos procedimentos iniciais e **integra** a ata (XLVIII); (3) o não participante fica fora dos procedimentos iniciais e **não integra** a ata (XLIX).
+>
+> **O erro clássico:** dizer que o não participante integra a ata, ou confundir o gerenciador com o participante.
+
+> [!tip]- Lupa: sobrepreço × superfaturamento, reajustamento × repactuação
+> **A ideia em uma frase:** sobrepreço é sobre **preço**, superfaturamento é **dano** ao patrimônio; reajustamento aplica um **índice**, repactuação analisa **custos**.
+>
+> **Passo a passo:** (1) preço orçado ou contratado muito acima dos referenciais de mercado → sobrepreço (LVI), medido por item (preços unitários) ou pelo valor global (tarefa, preço global, integral, semi-integrada ou integrada); (2) medição a maior, deficiência que reduz qualidade, vida útil ou segurança, alterações que desequilibram o contrato, recebimentos antecipados → superfaturamento (LVII); (3) o contrato prevê um índice de correção monetária → reajustamento em sentido estrito (LVIII); (4) serviço contínuo com dedicação exclusiva ou predominância de mão de obra, analisando a variação dos custos contratuais → repactuação (LIX).
+>
+> **O erro clássico:** tratar sobrepreço como dano já consumado (é preço acima do referencial; o dano é o superfaturamento), ou aplicar repactuação a qualquer contrato (é para serviços contínuos com dedicação exclusiva ou predominância de mão de obra).
+
+> [!info]- Valor atualizado de grande vulto (art. 6º, XXII) (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: grande vulto = **R$ 261.968.421,04**, reajuste de 4,41%, o mesmo que levou os limites do art. 75 a R$ 130.984,20 e R$ 65.492,11.
+> - **Fonte:** fonte secundária ([Effecti](https://effecti.com.br/decreto-12807-de-2025/)); o decreto no Planalto não abriu. (sem fonte oficial confirmada)
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o art. 6º, III, define a Administração Pública como direta e indireta, com as entidades de direito privado sob controle e as fundações instituídas ou mantidas.
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: os conceitos XXXVIII a XLII daqui têm o regime de cada modalidade lá; o art. 6º, XXI, "a", é a ressalva do art. 29, parágrafo único.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 6º, XVIII e XIX, tem as mesmas alíneas e o mesmo conceito do art. 74, III e § 3º; o inciso XLIII (credenciamento) é o art. 74, IV.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do art. 6º, XXIV (anteprojeto), o do art. 18 (ETP) e a jurisprudência de empreitada por preço global × contratação integrada ficam acima; os regimes do art. 6º, XXVIII a XXXIV, explicam essa jurisprudência.
+> - [[2026-09-14 Direito Administrativo]] e [[2026-09-18 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8 em 14/09, e Definições (art. 6º) teve 0/1 em 18/09.
+
+> [!quote]- Texto literal: Art. 6º, I a IX (Lei 14.133/2021, PDF p.1)
+> Art. 6º Para os fins desta Lei, consideram-se:
+> I - órgão: unidade de atuação integrante da estrutura da Administração Pública;
+> II - entidade: unidade de atuação dotada de personalidade jurídica;
+> III - Administração Pública: administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as entidades com personalidade jurídica de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas;
+> IV - Administração: órgão ou entidade por meio do qual a Administração Pública atua;
+> V - agente público: indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;
+> VI - autoridade: agente público dotado de poder de decisão;
+> VII - contratante: pessoa jurídica integrante da Administração Pública responsável pela contratação;
+> VIII - contratado: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração;
+> IX - licitante: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, que participa ou manifesta a intenção de participar de processo licitatório, sendo-lhe equiparável, para os fins desta Lei, o fornecedor ou o prestador de serviço que, em atendimento à solicitação da Administração, oferece proposta;
+
+> [!quote]- Texto literal: Art. 6º, X a XII (Lei 14.133/2021, PDF p.1)
+> X - compra: aquisição remunerada de bens para fornecimento de uma só vez ou parceladamente, considerada imediata aquela com prazo de entrega de até 30 (trinta) dias da ordem de fornecimento;
+> XI - serviço: atividade ou conjunto de atividades destinadas a obter determinada utilidade, intelectual ou material, de interesse da Administração;
+> XII - obra: toda atividade estabelecida, por força de lei, como privativa das profissões de arquiteto e engenheiro que implica intervenção no meio ambiente por meio de um conjunto harmônico de ações que, agregadas, formam um todo que inova o espaço físico da natureza ou acarreta alteração substancial das características originais de bem imóvel;
+
+> [!quote]- Texto literal: Art. 6º, XIII, XIV e XXI (Lei 14.133/2021, PDF p.1)
+> XIII - bens e serviços comuns: aqueles cujos padrões de desempenho e qualidade podem ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado;
+> XIV - bens e serviços especiais: aqueles que, por sua alta heterogeneidade ou complexidade, não podem ser descritos na forma do inciso XIII do caput deste artigo, exigida justificativa prévia do contratante;
+> XXI - serviço de engenharia: toda atividade ou conjunto de atividades destinadas a obter determinada utilidade, intelectual ou material, de interesse para a Administração e que, não enquadradas no conceito de obra a que se refere o inciso XII do caput deste artigo, são estabelecidas, por força de lei, como privativas das profissões de arquiteto e engenheiro ou de técnicos especializados, que compreendem:
+> a) serviço comum de engenharia: todo serviço de engenharia que tem por objeto ações, objetivamente padronizáveis em termos de desempenho e qualidade, de manutenção, de adequação e de adaptação de bens móveis e imóveis, com preservação das características originais dos bens;
+> b) serviço especial de engenharia: aquele que, por sua alta heterogeneidade ou complexidade, não pode se enquadrar na definição constante da alínea “a” deste inciso;
+
+> [!quote]- Texto literal: Art. 6º, XV a XVII (Lei 14.133/2021, PDF p.1)
+> XV - serviços e fornecimentos contínuos: serviços contratados e compras realizadas pela Administração Pública para a manutenção da atividade administrativa, decorrentes de necessidades permanentes ou prolongadas;
+> XVI - serviços contínuos com regime de dedicação exclusiva de mão de obra: aqueles cujo modelo de execução contratual exige, entre outros requisitos, que:
+> a) os empregados do contratado fiquem à disposição nas dependências do contratante para a prestação dos serviços;
+> b) o contratado não compartilhe os recursos humanos e materiais disponíveis de uma contratação para execução simultânea de outros contratos;
+> c) o contratado possibilite a fiscalização pelo contratante quanto à distribuição, controle e supervisão dos recursos humanos alocados aos seus contratos;
+> XVII - serviços não contínuos ou contratados por escopo: aqueles que impõem ao contratado o dever de realizar a prestação de um serviço específico em período predeterminado, podendo ser prorrogado, desde que justificadamente, pelo prazo necessário à conclusão do objeto;
+
+> [!quote]- Texto literal: Art. 6º, XVIII e XIX (Lei 14.133/2021, PDF p.1)
+> XVIII - serviços técnicos especializados de natureza predominantemente intelectual: aqueles realizados em trabalhos relativos a:
+> a) estudos técnicos, planejamentos, projetos básicos e projetos executivos;
+> b) pareceres, perícias e avaliações em geral;
+> c) assessorias e consultorias técnicas e auditorias financeiras e tributárias;
+> d) fiscalização, supervisão e gerenciamento de obras e serviços;
+> e) patrocínio ou defesa de causas judiciais e administrativas;
+> f) treinamento e aperfeiçoamento de pessoal;
+> g) restauração de obras de arte e de bens de valor histórico;
+> h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição deste inciso;
+> XIX - notória especialização: qualidade de profissional ou de empresa cujo conceito, no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, organização, aparelhamento, equipe técnica ou outros requisitos relacionados com suas atividades, permite inferir que o seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto do contrato;
+
+> [!quote]- Texto literal: Art. 6º, XX e XXIII a XXVI (Lei 14.133/2021, PDF p.1)
+> XX - estudo técnico preliminar: documento constitutivo da primeira etapa do planejamento de uma contratação que caracteriza o interesse público envolvido e a sua melhor solução e dá base ao anteprojeto, ao termo de referência ou ao projeto básico a serem elaborados caso se conclua pela viabilidade da contratação;
+> XXIII - termo de referência: documento necessário para a contratação de bens e serviços, que deve conter os seguintes parâmetros e elementos descritivos:
+> a) definição do objeto, incluídos sua natureza, os quantitativos, o prazo do contrato e, se for o caso, a possibilidade de sua prorrogação;
+> b) fundamentação da contratação, que consiste na referência aos estudos técnicos preliminares correspondentes ou, quando não for possível divulgar esses estudos, no extrato das partes que não contiverem informações sigilosas;
+> c) descrição da solução como um todo, considerado todo o ciclo de vida do objeto;
+> d) requisitos da contratação;
+> e) modelo de execução do objeto, que consiste na definição de como o contrato deverá produzir os resultados pretendidos desde o seu início até o seu encerramento;
+> f) modelo de gestão do contrato, que descreve como a execução do objeto será acompanhada e fiscalizada pelo órgão ou entidade;
+> g) critérios de medição e de pagamento;
+> h) forma e critérios de seleção do fornecedor;
+> i) estimativas do valor da contratação, acompanhadas dos preços unitários referenciais, das memórias de cálculo e dos documentos que lhe dão suporte, com os parâmetros utilizados para a obtenção dos preços e para os respectivos cálculos, que devem constar de documento separado e classificado;
+> j) adequação orçamentária;
+> XXIV - anteprojeto: peça técnica com todos os subsídios necessários à elaboração do projeto básico, que deve conter, no mínimo, os seguintes elementos:
+> a) demonstração e justificativa do programa de necessidades, avaliação de demanda do público-alvo, motivação técnico-econômico-social do empreendimento, visão global dos investimentos e definições relacionadas ao nível de serviço desejado;
+> b) condições de solidez, de segurança e de durabilidade;
+> c) prazo de entrega;
+> d) estética do projeto arquitetônico, traçado geométrico e/ou projeto da área de influência, quando cabível;
+> e) parâmetros de adequação ao interesse público, de economia na utilização, de facilidade na execução, de impacto ambiental e de acessibilidade;
+> f) proposta de concepção da obra ou do serviço de engenharia;
+> g) projetos anteriores ou estudos preliminares que embasaram a concepção proposta;
+> h) levantamento topográfico e cadastral;
+> i) pareceres de sondagem;
+> j) memorial descritivo dos elementos da edificação, dos componentes construtivos e dos materiais de construção, de forma a estabelecer padrões mínimos para a contratação;
+> XXV - projeto básico: conjunto de elementos necessários e suficientes, com nível de precisão adequado para definir e dimensionar a obra ou o serviço, ou o complexo de obras ou de serviços objeto da licitação, elaborado com base nas indicações dos estudos técnicos preliminares, que assegure a viabilidade técnica e o adequado tratamento do impacto ambiental do empreendimento e que possibilite a avaliação do custo da obra e a definição dos métodos e do prazo de execução, devendo conter os seguintes elementos:
+> a) levantamentos topográficos e cadastrais, sondagens e ensaios geotécnicos, ensaios e análises laboratoriais, estudos socioambientais e demais dados e levantamentos necessários para execução da solução escolhida;
+> b) soluções técnicas globais e localizadas, suficientemente detalhadas, de forma a evitar, por ocasião da elaboração do projeto executivo e da realização das obras e montagem, a necessidade de reformulações ou variantes quanto à qualidade, ao preço e ao prazo inicialmente definidos;
+> c) identificação dos tipos de serviços a executar e dos materiais e equipamentos a incorporar à obra, bem como das suas especificações, de modo a assegurar os melhores resultados para o empreendimento e a segurança executiva na utilização do objeto, para os fins a que se destina, considerados os riscos e os perigos identificáveis, sem frustrar o caráter competitivo para a sua execução;
+> d) informações que possibilitem o estudo e a definição de métodos construtivos, de instalações provisórias e de condições organizacionais para a obra, sem frustrar o caráter competitivo para a sua execução;
+> e) subsídios para montagem do plano de licitação e gestão da obra, compreendidos a sua programação, a estratégia de suprimentos, as normas de fiscalização e outros dados necessários em cada caso;
+> f) orçamento detalhado do custo global da obra, fundamentado em quantitativos de serviços e fornecimentos propriamente avaliados, obrigatório exclusivamente para os regimes de execução previstos nos incisos I, II, III, IV e VII do caput do art. 46 desta Lei;
+> XXVI - projeto executivo: conjunto de elementos necessários e suficientes à execução completa da obra, com o detalhamento das soluções previstas no projeto básico, a identificação de serviços, de materiais e de equipamentos a serem incorporados à obra, bem como suas especificações técnicas, de acordo com as normas técnicas pertinentes;
+
+> [!quote]- Texto literal: Art. 6º, XXII e XXVII (Lei 14.133/2021, PDF p.1)
+> XXII - obras, serviços e fornecimentos de grande vulto: aqueles cujo valor estimado supera R$ 200.000.000,00 (duzentos milhões de reais);
+> XXVII - matriz de riscos: cláusula contratual definidora de riscos e de responsabilidades entre as partes e caracterizadora do equilíbrio econômico-financeiro inicial do contrato, em termos de ônus financeiro decorrente de eventos supervenientes à contratação, contendo, no mínimo, as seguintes informações:
+> a) listagem de possíveis eventos supervenientes à assinatura do contrato que possam causar impacto em seu equilíbrio econômico-financeiro e previsão de eventual necessidade de prolação de termo aditivo por ocasião de sua ocorrência;
+> b) no caso de obrigações de resultado, estabelecimento das frações do objeto com relação às quais haverá liberdade para os contratados inovarem em soluções metodológicas ou tecnológicas, em termos de modificação das soluções previamente delineadas no anteprojeto ou no projeto básico;
+> c) no caso de obrigações de meio, estabelecimento preciso das frações do objeto com relação às quais não haverá liberdade para os contratados inovarem em soluções metodológicas ou tecnológicas, devendo haver obrigação de aderência entre a execução e a solução predefinida no anteprojeto ou no projeto básico, consideradas as características do regime de execução no caso de obras e serviços de engenharia;
+
+> [!quote]- Texto literal: Art. 6º, XXVIII a XXXIV (Lei 14.133/2021, PDF p.1)
+> XXVIII - empreitada por preço unitário: contratação da execução da obra ou do serviço por preço certo de unidades determinadas;
+> XXIX - empreitada por preço global: contratação da execução da obra ou do serviço por preço certo e total;
+> XXX - empreitada integral: contratação de empreendimento em sua integralidade, compreendida a totalidade das etapas de obras, serviços e instalações necessárias, sob inteira responsabilidade do contratado até sua entrega ao contratante em condições de entrada em operação, com características adequadas às finalidades para as quais foi contratado e atendidos os requisitos técnicos e legais para sua utilização com segurança estrutural e operacional;
+> XXXI - contratação por tarefa: regime de contratação de mão de obra para pequenos trabalhos por preço certo, com ou sem fornecimento de materiais;
+> XXXII - contratação integrada: regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver os projetos básico e executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto;
+> XXXIII - contratação semi-integrada: regime de contratação de obras e serviços de engenharia em que o contratado é responsável por elaborar e desenvolver o projeto executivo, executar obras e serviços de engenharia, fornecer bens ou prestar serviços especiais e realizar montagem, teste, pré-operação e as demais operações necessárias e suficientes para a entrega final do objeto;
+> XXXIV - fornecimento e prestação de serviço associado: regime de contratação em que, além do fornecimento do objeto, o contratado responsabiliza-se por sua operação, manutenção ou ambas, por tempo determinado;
+
+> [!quote]- Texto literal: Art. 6º, XXXV a XXXVII (Lei 14.133/2021, PDF p.1)
+> XXXV - licitação internacional: licitação processada em território nacional na qual é admitida a participação de licitantes estrangeiros, com a possibilidade de cotação de preços em moeda estrangeira, ou licitação na qual o objeto contratual pode ou deve ser executado no todo ou em parte em território estrangeiro;
+> XXXVI - serviço nacional: serviço prestado em território nacional, nas condições estabelecidas pelo Poder Executivo federal;
+> XXXVII - produto manufaturado nacional: produto manufaturado produzido no território nacional de acordo com o processo produtivo básico ou com as regras de origem estabelecidas pelo Poder Executivo federal;
+
+> [!quote]- Texto literal: Art. 6º, XXXVIII a XLII (Lei 14.133/2021, PDF p.1)
+> XXXVIII - concorrência: modalidade de licitação para contratação de bens e serviços especiais e de obras e serviços comuns e especiais de engenharia, cujo critério de julgamento poderá ser:
+> a) menor preço;
+> b) melhor técnica ou conteúdo artístico;
+> c) técnica e preço;
+> d) maior retorno econômico;
+> e) maior desconto;
+> XXXIX - concurso: modalidade de licitação para escolha de trabalho técnico, científico ou artístico, cujo critério de julgamento será o de melhor técnica ou conteúdo artístico, e para concessão de prêmio ou remuneração ao vencedor;
+> XL - leilão: modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance;
+> XLI - pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento poderá ser o de menor preço ou o de maior desconto;
+> XLII - diálogo competitivo: modalidade de licitação para contratação de obras, serviços e compras em que a Administração Pública realiza diálogos com licitantes previamente selecionados mediante critérios objetivos, com o intuito de desenvolver uma ou mais alternativas capazes de atender às suas necessidades, devendo os licitantes apresentar proposta final após o encerramento dos diálogos;
+
+> [!quote]- Texto literal: Art. 6º, XLIII a XLIX (Lei 14.133/2021, PDF p.1)
+> XLIII - credenciamento: processo administrativo de chamamento público em que a Administração Pública convoca interessados em prestar serviços ou fornecer bens para que, preenchidos os requisitos necessários, se credenciem no órgão ou na entidade para executar o objeto quando convocados;
+> XLIV - pré-qualificação: procedimento seletivo prévio à licitação, convocado por meio de edital, destinado à análise das condições de habilitação, total ou parcial, dos interessados ou do objeto;
+> XLV - sistema de registro de preços: conjunto de procedimentos para realização, mediante contratação direta ou licitação nas modalidades pregão ou concorrência, de registro formal de preços relativos a prestação de serviços, a obras e a aquisição e locação de bens para contratações futuras;
+> XLVI - ata de registro de preços: documento vinculativo e obrigacional, com característica de compromisso para futura contratação, no qual são registrados o objeto, os preços, os fornecedores, os órgãos participantes e as condições a serem praticadas, conforme as disposições contidas no edital da licitação, no aviso ou instrumento de contratação direta e nas propostas apresentadas;
+> XLVII - órgão ou entidade gerenciadora: órgão ou entidade da Administração Pública responsável pela condução do conjunto de procedimentos para registro de preços e pelo gerenciamento da ata de registro de preços dele decorrente;
+> XLVIII - órgão ou entidade participante: órgão ou entidade da Administração Pública que participa dos procedimentos iniciais da contratação para registro de preços e integra a ata de registro de preços;
+> XLIX - órgão ou entidade não participante: órgão ou entidade da Administração Pública que não participa dos procedimentos iniciais da licitação para registro de preços e não integra a ata de registro de preços;
+
+> [!quote]- Texto literal: Art. 6º, L a LV (Lei 14.133/2021, PDF p.1)
+> L - comissão de contratação: conjunto de agentes públicos indicados pela Administração, em caráter permanente ou especial, com a função de receber, examinar e julgar documentos relativos às licitações e aos procedimentos auxiliares;
+> LI - catálogo eletrônico de padronização de compras, serviços e obras: sistema informatizado, de gerenciamento centralizado e com indicação de preços, destinado a permitir a padronização de itens a serem adquiridos pela Administração Pública e que estarão disponíveis para a licitação;
+> LII - sítio eletrônico oficial: sítio da internet, certificado digitalmente por autoridade certificadora, no qual o ente federativo divulga de forma centralizada as informações e os serviços de governo digital dos seus órgãos e entidades;
+> LIII - contrato de eficiência: contrato cujo objeto é a prestação de serviços, que pode incluir a realização de obras e o fornecimento de bens, com o objetivo de proporcionar economia ao contratante, na forma de redução de despesas correntes, remunerado o contratado com base em percentual da economia gerada;
+> LIV - seguro-garantia: seguro que garante o fiel cumprimento das obrigações assumidas pelo contratado;
+> LV - produtos para pesquisa e desenvolvimento: bens, insumos, serviços e obras necessários para atividade de pesquisa científica e tecnológica, desenvolvimento de tecnologia ou inovação tecnológica, discriminados em projeto de pesquisa;
+
+> [!quote]- Texto literal: Art. 6º, LVI a LIX (Lei 14.133/2021, PDF p.1)
+> LVI - sobrepreço: preço orçado para licitação ou contratado em valor expressivamente superior aos preços referenciais de mercado, seja de apenas 1 (um) item, se a licitação ou a contratação for por preços unitários de serviço, seja do valor global do objeto, se a licitação ou a contratação for por tarefa, empreitada por preço global ou empreitada integral, semi-integrada ou integrada;
+> LVII - superfaturamento: dano provocado ao patrimônio da Administração, caracterizado, entre outras situações, por:
+> a) medição de quantidades superiores às efetivamente executadas ou fornecidas;
+> b) deficiência na execução de obras e de serviços de engenharia que resulte em diminuição da sua qualidade, vida útil ou segurança;
+> c) alterações no orçamento de obras e de serviços de engenharia que causem desequilíbrio econômico-financeiro do contrato em favor do contratado;
+> d) outras alterações de cláusulas financeiras que gerem recebimentos contratuais antecipados, distorção do cronograma físico-financeiro, prorrogação injustificada do prazo contratual com custos adicionais para a Administração ou reajuste irregular de preços;
+> LVIII - reajustamento em sentido estrito: forma de manutenção do equilíbrio econômico-financeiro de contrato consistente na aplicação do índice de correção monetária previsto no contrato, que deve retratar a variação efetiva do custo de produção, admitida a adoção de índices específicos ou setoriais;
+> LIX - repactuação: forma de manutenção do equilíbrio econômico-financeiro de contrato utilizada para serviços contínuos com regime de dedicação exclusiva de mão de obra ou predominância de mão de obra, por meio da análise da variação dos custos contratuais, devendo estar prevista no edital com data vinculada à apresentação das propostas, para os custos decorrentes do mercado, e com data vinculada ao acordo, à convenção coletiva ou ao dissídio coletivo ao qual o orçamento esteja vinculado, para os custos decorrentes da mão de obra;
+
+> [!quote]- Texto literal: Art. 6º, LX (Lei 14.133/2021, PDF p.1)
+> LX - agente de contratação: pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
+
+### Objetivos, fases e formalidades (arts. 11 a 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 11 — objetivos:** (I) selecionar a proposta apta a gerar o <mark style="background:#fff88f">resultado de contratação mais vantajoso</mark>, inclusive quanto ao ciclo de vida do objeto; (II) tratamento isonômico e justa competição; (III) evitar contratações com sobrepreço, preços manifestamente inexequíveis e superfaturamento; (IV) incentivar a inovação e o desenvolvimento nacional sustentável. Parágrafo único: a **alta administração** é responsável pela governança das contratações e implementa processos e estruturas, inclusive de gestão de riscos e controles internos. *(PDF p.1)*
+- **Art. 12 — formalidades:** (I) documentos por escrito, com data, local e assinatura; (II) valores em moeda corrente nacional (ressalvado o art. 52); (III) <mark style="background:#fff88f">exigências meramente formais que não comprometam a qualificação ou a compreensão da proposta não afastam o licitante nem invalidam o processo</mark>; (IV) autenticidade de cópia perante agente da Administração, com original ou declaração de autenticidade por advogado; (V) reconhecimento de firma só em caso de dúvida, salvo imposição legal; (VI) atos preferencialmente digitais; (VII) <mark style="background:#fff88f">plano de contratações anual</mark>, na forma de regulamento. § 1º: o plano é divulgado em sítio eletrônico oficial. § 2º: permitida a assinatura digital com certificado ICP-Brasil. *(PDF p.1)*
+- **Art. 13 — publicidade:** os atos do processo licitatório são <mark style="background:#fff88f">públicos</mark>, ressalvado o sigilo imprescindível à segurança da sociedade e do Estado, na forma da lei. Parágrafo único: a publicidade é **diferida** (I) quanto ao conteúdo das propostas, <span class="g-cond">até a abertura</span>, e (II) quanto ao orçamento da Administração, nos termos do art. 24. *(PDF p.1)*
+- **Art. 14 — impedimentos (direta ou indiretamente):** (I) autor do anteprojeto, projeto básico ou executivo, quando a licitação versar sobre obra, serviço ou bens a ele relacionados; (II) empresa responsável pelo projeto, ou da qual o autor seja dirigente, gerente, controlador, acionista com <span class="g-num">mais de 5% do capital votante</span>, responsável técnico ou subcontratado; (III) quem está impedido por sanção; (IV) quem tem vínculo técnico, comercial, econômico, financeiro, trabalhista ou civil com dirigente do órgão, agente que atue na licitação, fiscalização ou gestão, ou seu cônjuge, companheiro ou parente até o <span class="g-num">3º grau</span>, e a vedação deve constar do edital; (V) controladoras, controladas ou coligadas <span class="g-cond">concorrendo entre si</span>; (VI) quem, nos <span class="g-prazo">5 anos anteriores à divulgação do edital</span>, foi condenado judicialmente, com trânsito em julgado, por trabalho infantil, trabalho análogo ao de escravo ou contratação de adolescentes em casos vedados. § 1º: o impedimento do inciso III vale para quem atua em substituição, para burlar a sanção. § 2º: autor do projeto e empresa podem apoiar o planejamento, a licitação ou a gestão, a serviço exclusivo da Administração e sob supervisão exclusiva de agentes públicos. § 3º: empresas do mesmo grupo econômico equiparam-se ao autor. § 4º: não impede a licitação que inclua a elaboração dos projetos como encargo do contratado (integrada: básico e executivo; demais regimes: executivo). § 5º: nos projetos financiados por agência estrangeira ou organismo financeiro internacional, não pode participar quem está no rol de sancionados dessas entidades ou foi declarado inidôneo. *(PDF p.1)*
+- **Art. 15 — consórcio de empresas:** salvo vedação justificada, pessoa jurídica pode participar em consórcio, com: (I) compromisso público ou particular de constituição subscrito pelos consorciados; (II) <mark style="background:#fff88f">empresa líder</mark> responsável pela representação; (III) somatório dos quantitativos na habilitação técnica e dos valores na econômico-financeira; (IV) impedimento de participar, na mesma licitação, de mais de um consórcio ou isoladamente; (V) <span class="g-cond">responsabilidade solidária</span> na licitação e na execução. § 1º: acréscimo de <span class="g-num">10% a 30%</span> sobre o valor exigido de licitante individual na habilitação econômico-financeira, salvo justificação. § 2º: não se aplica ao consórcio composto só de microempresas e empresas de pequeno porte. § 3º: o vencedor constitui e registra o consórcio antes do contrato. § 4º: o edital pode limitar o número de consorciadas, com justificativa técnica aprovada. § 5º: a substituição exige autorização expressa e os mesmos quantitativos e valores da substituída. *(PDF p.1)*
+- **Art. 16 — cooperativas:** podem participar quando (I) constituídas e em funcionamento segundo a Lei 5.764/1971, a Lei 12.690/2012 e a LC 130/2009; (II) apresentam demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas; (III) <mark style="background:#fff88f">qualquer cooperado, com igual qualificação, seja capaz de executar o objeto</mark>, vedado à Administração indicar nominalmente pessoas; (IV) o objeto, para as cooperativas da Lei 12.690/2012, referir-se a serviços especializados do objeto social, executados de forma complementar à sua atuação. *(PDF p.1)*
+- **Art. 17 — fases:** em sequência, (I) preparatória; (II) divulgação do edital; (III) propostas e lances, quando for o caso; (IV) julgamento; (V) habilitação; (VI) recursal; (VII) homologação. O § 1º e o ⚠️ da adjudicação estão no bullet acima. § 2º: licitações <mark style="background:#fff88f">preferencialmente eletrônicas</mark>; a forma presencial exige motivação, e a sessão é registrada em ata e gravada em áudio e vídeo. § 3º: se previsto no edital, na fase de julgamento o licitante provisoriamente vencedor pode passar por análise de conformidade da proposta (amostras, exame de conformidade, prova de conceito). § 4º: no meio eletrônico, a Administração pode exigir como condição de validade e eficácia que os atos dos licitantes sejam eletrônicos. § 5º: na presencial excepcional, a sessão de propostas é gravada e a gravação é juntada aos autos após o encerramento. § 6º: pode exigir certificação por organização acreditada pelo Inmetro para estudos e projetos, conclusão de fases ou objetos de contratos e material e corpo técnico da habilitação. *(PDF p.1)*
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item IV (gab. C · oficial)
+> **Trecho usado:** "II - quanto ao orçamento da Administração, nos termos do art. 24 desta Lei."
+> **Como cobrou:** V/F; o item IV diz que a publicidade é mitigada pelo sigilo da fase preparatória, com divulgação obrigatória só a partir do edital, e a resolução da prova o considera falso (a publicidade só é mitigada quanto ao orçamento estimado).
+> **Lastro:** [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q22]]
+
+> [!tip]- Lupa: quem não pode disputar a licitação (art. 14)
+> **A ideia em uma frase:** o art. 14 fecha a porta para quem teria vantagem indevida (autor do projeto), conflito (vínculo com quem decide), sanção ou ligação societária que anula a competição.
+>
+> **Passo a passo:** (1) a pessoa elaborou o projeto ou é dirigente, controladora ou acionista com mais de 5% do capital votante da empresa que o fez? → I ou II; (2) está impedida por sanção, ou atua no lugar de quem está? → III e § 1º; (3) tem vínculo ou parentesco até o 3º grau com dirigente ou agente da licitação, fiscalização ou gestão? → IV, e o edital deve trazer essa proibição; (4) é controladora, controlada ou coligada de outra concorrente? → V (só se concorrerem entre si); (5) foi condenada com trânsito em julgado, nos 5 anos anteriores à divulgação do edital, por trabalho infantil ou escravo? → VI. Exemplo ilustrativo (sem lastro): uma construtora controlada pela empresa que fez o projeto básico não pode disputar a obra; o autor do projeto pode, a serviço exclusivo da Administração e sob supervisão de agentes públicos, apoiar o planejamento (§ 2º).
+>
+> **O erro clássico:** trocar "mais de 5%" por "5% ou mais", contar os 5 anos a partir do contrato (e não da divulgação do edital), achar que controladas e coligadas ficam sempre impedidas (só quando **concorrem entre si**), ou esquecer que o autor do projeto pode apoiar a Administração, sob supervisão (§ 2º).
+
+> [!tip]- Lupa: consórcio de empresas × consórcio público
+> **A ideia em uma frase:** o consórcio do art. 15 é de **licitantes** que somam suas capacidades para disputar; o consórcio público é de **entes federativos**, com personalidade jurídica, regido pela Lei 11.107/2005.
+>
+> **Passo a passo (art. 15):** (1) compromisso de constituição subscrito; (2) empresa líder; (3) soma dos quantitativos (técnica) e dos valores (econômico-financeira) das consorciadas; (4) nenhuma consorciada em outro consórcio nem isoladamente na mesma licitação; (5) responsabilidade solidária; (6) acréscimo de 10% a 30% no valor exigido, salvo justificação ou consórcio só de ME e EPP; (7) o vencedor constitui e registra o consórcio antes do contrato.
+>
+> **O erro clássico:** misturar com o consórcio público (cujos limites do art. 75 são dobrados, § 2º), inverter o acréscimo (10% a 30% é sobre o valor exigido do licitante individual) ou esquecer que a regra de soma vale para a habilitação técnica e a econômico-financeira.
+
+> [!tip]- Lupa: as fases do art. 17 e a habilitação antecipada
+> **A ideia em uma frase:** a ordem legal tem 7 fases, e a única inversão permitida é a habilitação vir antes das propostas e do julgamento.
+>
+> **Passo a passo:** (1) preparatória; (2) edital; (3) propostas e lances, quando for o caso; (4) julgamento; (5) habilitação; (6) recursal; (7) homologação. A inversão do § 1º (habilitação antes de III e IV) exige **ato motivado** com os benefícios **e** previsão expressa no edital. Não existe fase de adjudicação no rol. A forma é preferencialmente eletrônica; a presencial é excepcional, motivada, em ata e gravada em áudio e vídeo (§§ 2º e 5º). Exemplo ilustrativo (sem lastro): num leilão não há habilitação (art. 31, § 4º), então a ordem dessa modalidade não segue os 7 passos.
+>
+> **O erro clássico:** incluir a adjudicação como fase, antecipar a habilitação sem previsão no edital ou sem ato motivado, ou tratar a licitação presencial como regra.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do art. 17 (as 7 fases e o § 1º) e o do art. 18 (plano de contratações anual e ETP) ficam acima, e a seção traz os §§ 2º a 6º do art. 17 e o plano do art. 12, VII.
+> - [[P1 - Direito Administrativo#Princípios (art. 5º)]]: os objetivos do art. 11 (isonomia, inovação, desenvolvimento nacional sustentável) e os impedimentos do art. 14 retomam princípios do art. 5º (igualdade, impessoalidade, moralidade, competitividade).
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]]: sobrepreço e superfaturamento (art. 11, III) estão nos incisos LVI e LVII.
+> - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: a publicidade do art. 13 e o sigilo imprescindível à segurança da sociedade e do Estado remetem à LAI.
+> - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: instituto diferente do consórcio de empresas do art. 15.
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: o leilão não tem habilitação (art. 31, § 4º), e o diálogo competitivo tem suas fases próprias (art. 32, § 1º).
+> - [[2026-09-18 Direito Administrativo]]: Objetivos, Fases e Formalidades (arts. 11 a 17) teve 0/1 em 18/09.
+
+> [!quote]- Texto literal: Art. 11 (Lei 14.133/2021, PDF p.1)
+> Art. 11. O processo licitatório tem por objetivos:
+> I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto;
+> II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição;
+> III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos;
+> IV - incentivar a inovação e o desenvolvimento nacional sustentável.
+> Parágrafo único. A alta administração do órgão ou entidade é responsável pela governança das contratações e deve implementar processos e estruturas, inclusive de gestão de riscos e controles internos, para avaliar, direcionar e monitorar os processos licitatórios e os respectivos contratos, com o intuito de alcançar os objetivos estabelecidos no caput deste artigo, promover um ambiente íntegro e confiável, assegurar o alinhamento das contratações ao planejamento estratégico e às leis orçamentárias e promover eficiência, efetividade e eficácia em suas contratações.
+
+> [!quote]- Texto literal: Art. 12 (Lei 14.133/2021, PDF p.1)
+> Art. 12. No processo licitatório, observar-se-á o seguinte:
+> I - os documentos serão produzidos por escrito, com data e local de sua realização e assinatura dos responsáveis;
+> II - os valores, os preços e os custos utilizados terão como expressão monetária a moeda corrente nacional, ressalvado o disposto no art. 52 desta Lei;
+> III - o desatendimento de exigências meramente formais que não comprometam a aferição da qualificação do licitante ou a compreensão do conteúdo de sua proposta não importará seu afastamento da licitação ou a invalidação do processo;
+> IV - a prova de autenticidade de cópia de documento público ou particular poderá ser feita perante agente da Administração, mediante apresentação de original ou de declaração de autenticidade por advogado, sob sua responsabilidade pessoal;
+> V - o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade, salvo imposição legal;
+> VI - os atos serão preferencialmente digitais, de forma a permitir que sejam produzidos, comunicados, armazenados e validados por meio eletrônico;
+> VII - a partir de documentos de formalização de demandas, os órgãos responsáveis pelo planejamento de cada ente federativo poderão, na forma de regulamento, elaborar plano de contratações anual, com o objetivo de racionalizar as contratações dos órgãos e entidades sob sua competência, garantir o alinhamento com o seu planejamento estratégico e subsidiar a elaboração das respectivas leis orçamentárias.
+> § 1º O plano de contratações anual de que trata o inciso VII do caput deste artigo deverá ser divulgado e mantido à disposição do público em sítio eletrônico oficial e será observado pelo ente federativo na realização de licitações e na execução dos contratos.
+> § 2º É permitida a identificação e assinatura digital por pessoa física ou jurídica em meio eletrônico, mediante certificado digital emitido em âmbito da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil).
+
+> [!quote]- Texto literal: Art. 13 (Lei 14.133/2021, PDF p.1)
+> Art. 13. Os atos praticados no processo licitatório são públicos, ressalvadas as hipóteses de informações cujo sigilo seja imprescindível à segurança da sociedade e do Estado, na forma da lei.
+> Parágrafo único. A publicidade será diferida:
+> I - quanto ao conteúdo das propostas, até a respectiva abertura;
+> II - quanto ao orçamento da Administração, nos termos do art. 24 desta Lei.
+
+> [!quote]- Texto literal: Art. 14 (Lei 14.133/2021, PDF p.1)
+> Art. 14. Não poderão disputar licitação ou participar da execução de contrato, direta ou indiretamente:
+> I - autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ele relacionados;
+> II - empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários;
+> III - pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta;
+> IV - aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação;
+> V - empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si;
+> VI - pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista.
+> § 1º O impedimento de que trata o inciso III do caput deste artigo será também aplicado ao licitante que atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+> § 2º A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a empresa a que se referem os incisos I e II do caput deste artigo poderão participar no apoio das atividades de planejamento da contratação, de execução da licitação ou de gestão do contrato, desde que sob supervisão exclusiva de agentes públicos do órgão ou entidade.
+> § 3º Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+> § 4º O disposto neste artigo não impede a licitação ou a contratação de obra ou serviço que inclua como encargo do contratado a elaboração do projeto básico e do projeto executivo, nas contratações integradas, e do projeto executivo, nos demais regimes de execução.
+> § 5º Em licitações e contratações realizadas no âmbito de projetos e programas parcialmente financiados por agência oficial de cooperação estrangeira ou por organismo financeiro internacional com recursos do financiamento ou da contrapartida nacional, não poderá participar pessoa física ou jurídica que integre o rol de pessoas sancionadas por essas entidades ou que seja declarada inidônea nos termos desta Lei.
+
+> [!quote]- Texto literal: Art. 15 (Lei 14.133/2021, PDF p.1)
+> Art. 15. Salvo vedação devidamente justificada no processo licitatório, pessoa jurídica poderá participar de licitação em consórcio, observadas as seguintes normas:
+> I - comprovação de compromisso público ou particular de constituição de consórcio, subscrito pelos consorciados;
+> II - indicação da empresa líder do consórcio, que será responsável por sua representação perante a Administração;
+> III - admissão, para efeito de habilitação técnica, do somatório dos quantitativos de cada consorciado e, para efeito de habilitação econômico-financeira, do somatório dos valores de cada consorciado;
+> IV - impedimento de a empresa consorciada participar, na mesma licitação, de mais de um consórcio ou de forma isolada;
+> V - responsabilidade solidária dos integrantes pelos atos praticados em consórcio, tanto na fase de licitação quanto na de execução do contrato.
+> § 1º O edital deverá estabelecer para o consórcio acréscimo de 10% (dez por cento) a 30% (trinta por cento) sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação.
+> § 2º O acréscimo previsto no § 1º deste artigo não se aplica aos consórcios compostos, em sua totalidade, de microempresas e pequenas empresas, assim definidas em lei.
+> § 3º O licitante vencedor é obrigado a promover, antes da celebração do contrato, a constituição e o registro do consórcio, nos termos do compromisso referido no inciso I do caput deste artigo.
+> § 4º Desde que haja justificativa técnica aprovada pela autoridade competente, o edital de licitação poderá estabelecer limite máximo para o número de empresas consorciadas.
+> § 5º A substituição de consorciado deverá ser expressamente autorizada pelo órgão ou entidade contratante e condicionada à comprovação de que a nova empresa do consórcio possui, no mínimo, os mesmos quantitativos para efeito de habilitação técnica e os mesmos valores para efeito de qualificação econômico-financeira apresentados pela empresa substituída para fins de habilitação do consórcio no processo licitatório que originou o contrato.
+
+> [!quote]- Texto literal: Art. 16 (Lei 14.133/2021, PDF p.1)
+> Art. 16. Os profissionais organizados sob a forma de cooperativa poderão participar de licitação quando:
+> I - a constituição e o funcionamento da cooperativa observarem as regras estabelecidas na legislação aplicável, em especial a Lei nº 5.764, de 16 de dezembro de 1971, a Lei nº 12.690, de 19 de julho de 2012, e a Lei Complementar nº 130, de 17 de abril de 2009;
+> II - a cooperativa apresentar demonstrativo de atuação em regime cooperado, com repartição de receitas e despesas entre os cooperados;
+> III - qualquer cooperado, com igual qualificação, for capaz de executar o objeto contratado, vedado à Administração indicar nominalmente pessoas;
+> IV - o objeto da licitação referir-se, em se tratando de cooperativas enquadradas na Lei nº 12.690, de 19 de julho de 2012, a serviços especializados constantes do objeto social da cooperativa, a serem executados de forma complementar à sua atuação.
+
+> [!quote]- Texto literal: Art. 17 (Lei 14.133/2021, PDF p.1)
+> Art. 17. O processo de licitação observará as seguintes fases, em sequência:
+> I - preparatória;
+> II - de divulgação do edital de licitação;
+> III - de apresentação de propostas e lances, quando for o caso;
+> IV - de julgamento;
+> V - de habilitação;
+> VI - recursal;
+> VII - de homologação.
+> § 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.
+> § 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada, devendo a sessão pública ser registrada em ata e gravada em áudio e vídeo.
+> § 3º Desde que previsto no edital, na fase a que se refere o inciso IV do caput deste artigo, o órgão ou entidade licitante poderá, em relação ao licitante provisoriamente vencedor, realizar análise e avaliação da conformidade da proposta, mediante homologação de amostras, exame de conformidade e prova de conceito, entre outros testes de interesse da Administração, de modo a comprovar sua aderência às especificações definidas no termo de referência ou no projeto básico.
+> § 4º Nos procedimentos realizados por meio eletrônico, a Administração poderá determinar, como condição de validade e eficácia, que os licitantes pratiquem seus atos em formato eletrônico.
+> § 5º Na hipótese excepcional de licitação sob a forma presencial a que refere o § 2º deste artigo, a sessão pública de apresentação de propostas deverá ser gravada em áudio e vídeo, e a gravação será juntada aos autos do processo licitatório depois de seu encerramento.
+> § 6º A Administração poderá exigir certificação por organização independente acreditada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) como condição para aceitação de:
+> I - estudos, anteprojetos, projetos básicos e projetos executivos;
+> II - conclusão de fases ou de objetos de contratos;
+> III - material e corpo técnico apresentados por empresa para fins de habilitação.
+
 ### Modalidades de licitação (arts. 28 a 32)
 - [ ] status [dom:: 0] [peso:: 2]
 

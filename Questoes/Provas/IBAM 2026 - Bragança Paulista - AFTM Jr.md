@@ -495,6 +495,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Administrativo#Princípios (art. 5º)]] — marcado (callout `Prova anterior`)
+> > [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] — marcado (callout `Prova anterior`, item IV: art. 13)
 > > — o rol do art. 5º está na nota, com texto literal
 > > **Fonte:** resolução própria (o Planalto não abriu: ECONNRESET; sem fonte confirmada)
 
