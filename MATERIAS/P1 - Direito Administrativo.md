@@ -3708,6 +3708,215 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 1º Desde que mantida a integração com o PNCP, as contratações poderão ser realizadas por meio de sistema eletrônico fornecido por pessoa jurídica de direito público ou privado, na forma de regulamento do Poder Executivo federal.
 > § 2º Até 31 de dezembro de 2023, os Municípios deverão realizar divulgação complementar de suas contratações mediante publicação de extrato de edital de licitação em jornal diário de grande circulação local.
 
+### Municípios de pequeno porte (art. 176)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 176 — Municípios com até 20.000 habitantes:** têm <span class="g-prazo">6 anos</span>, contados da data de publicação da lei (1º/04/2021, conforme o PDF), para cumprir (I) os requisitos do art. 7º e do art. 8º, caput; (II) a licitação sob a forma eletrônica (art. 17, § 2º); (III) as regras de divulgação em sítio eletrônico oficial. Parágrafo único: enquanto não adotarem o PNCP, esses Municípios <mark style="background:#fff88f">publicam em diário oficial</mark> as informações que a lei exige em sítio eletrônico (admitido o extrato) e <mark style="background:#fff88f">disponibilizam a versão física</mark> dos documentos em suas repartições, vedada a cobrança, salvo o custo de reprodução gráfica do edital ou da cópia. Contagem própria (sem lastro): 6 anos a partir de 1º/04/2021 chegam a 1º/04/2027. *(Lei 14.133/2021, PDF p.4)*
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Portal Nacional de Contratações Públicas (arts. 174 e 175)]]: o PNCP que esses Municípios podem adiar; o art. 176 é o transitório do art. 174.
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: os requisitos do art. 7º e do art. 8º, caput (agente de contratação) são os que o prazo de 6 anos adia.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: a licitação eletrônica do art. 17, § 2º.
+
+> [!quote]- Texto literal: Art. 176 (Lei 14.133/2021, PDF p.4)
+> Art. 176. Os Municípios com até 20.000 (vinte mil) habitantes terão o prazo de 6 (seis) anos, contado da data de publicação desta Lei, para cumprimento:
+> I - dos requisitos estabelecidos no art. 7º e no caput do art. 8º desta Lei;
+> II - da obrigatoriedade de realização da licitação sob a forma eletrônica a que se refere o § 2º do art. 17 desta Lei;
+> III - das regras relativas à divulgação em sítio eletrônico oficial.
+> Parágrafo único. Enquanto não adotarem o PNCP, os Municípios a que se refere o caput deste artigo deverão:
+> I - publicar, em diário oficial, as informações que esta Lei exige que sejam divulgadas em sítio eletrônico oficial, admitida a publicação de extrato;
+> II - disponibilizar a versão física dos documentos em suas repartições, vedada a cobrança de qualquer valor, salvo o referente ao fornecimento de edital ou de cópia de documento, que não será superior ao custo de sua reprodução gráfica.
+
+### Alterações legislativas e crimes em licitações (arts. 177 a 180)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arts. 177, 179 e 180 — CPC, concessões e PPP:** art. 177: acrescenta o inciso IV ao art. 1.048 do CPC, com <mark style="background:#fff88f">prioridade de tramitação</mark> nos processos em que se discuta a aplicação das normas gerais de licitação e contratação (art. 22, XXVII, da CF). Art. 179: dá nova redação ao art. 2º, II e III, da Lei 8.987/1995: a concessão de serviço público (e a precedida de obra pública) é delegada mediante licitação na modalidade <mark style="background:#fff88f">concorrência ou diálogo competitivo</mark>. Art. 180: dá nova redação ao art. 10, caput, da Lei 11.079/2004: a parceria público-privada é precedida de licitação na modalidade <mark style="background:#fff88f">concorrência ou diálogo competitivo</mark>. *(PDF p.4)*
+- **Art. 178 — crimes em licitações e contratos (Código Penal, Capítulo II-B do Título XI, arts. 337-E a 337-P):** (337-E) **contratação direta ilegal**, admitir, possibilitar ou dar causa à contratação direta fora das hipóteses legais; (337-F) **frustração do caráter competitivo**; (337-G) **patrocínio de contratação indevida**; (337-H) **modificação ou pagamento irregular em contrato**, inclusive <mark style="background:#fff88f">pagar fatura com preterição da ordem cronológica</mark>; (337-I) **perturbação de processo licitatório**; (337-J) **violação de sigilo** de proposta; (337-K) **afastamento de licitante** por violência, grave ameaça, fraude ou vantagem (o parágrafo único alcança quem desiste de licitar por vantagem); (337-L) **fraude em licitação ou contrato**, por qualquer dos meios dos incisos I a V; (337-M) **contratação inidônea**, admitir à licitação (caput) ou celebrar contrato (§ 1º) com empresa ou profissional declarado inidôneo; (337-N) **impedimento indevido** de inscrição nos registros cadastrais; (337-O) **omissão grave de dado ou informação por projetista**, com pena em dobro se visar benefício (§ 2º); (337-P) a multa segue a metodologia do Código Penal e <span class="g-num">não pode ser inferior a 2%</span> do valor do contrato licitado ou da contratação direta. As penas estão no quadro abaixo. *(PDF p.4)*
+
+**Quadro: crimes em licitações e contratos (Código Penal, arts. 337-E a 337-P)**
+
+| Artigo | Crime | Pena |
+| --- | --- | --- |
+| 337-E | contratação direta ilegal | reclusão, 4 a 8 anos, e multa |
+| 337-F | frustração do caráter competitivo de licitação | reclusão, 4 a 8 anos, e multa |
+| 337-G | patrocínio de contratação indevida | reclusão, 6 meses a 3 anos, e multa |
+| 337-H | modificação ou pagamento irregular em contrato (inclui pagar fatura fora da ordem cronológica) | reclusão, 4 a 8 anos, e multa |
+| 337-I | perturbação de processo licitatório | **detenção**, 6 meses a 3 anos, e multa |
+| 337-J | violação de sigilo em licitação | **detenção**, 2 a 3 anos, e multa |
+| 337-K | afastamento de licitante | reclusão, 3 a 5 anos, e multa, além da pena da violência |
+| 337-L | fraude em licitação ou contrato | reclusão, 4 a 8 anos, e multa |
+| 337-M, caput | admitir à licitação empresa ou profissional declarado inidôneo | reclusão, 1 a 3 anos, e multa |
+| 337-M, § 1º | celebrar contrato com empresa ou profissional declarado inidôneo | reclusão, 3 a 6 anos, e multa |
+| 337-N | impedimento indevido (registros cadastrais) | reclusão, 6 meses a 2 anos, e multa |
+| 337-O | omissão grave de dado ou informação por projetista | reclusão, 6 meses a 3 anos, e multa; dobro se visar benefício (§ 2º) |
+| 337-P | multa dos crimes do capítulo | não inferior a 2% do valor do contrato |
+
+> [!tip]- Lupa: crimes em licitações: reclusão × detenção e os anos
+> **A ideia em uma frase:** os 12 artigos do capítulo têm poucas faixas de pena, e só dois crimes são de detenção.
+>
+> **Passo a passo:** (1) reclusão de 4 a 8 anos: contratação direta ilegal (E), frustração do caráter competitivo (F), modificação ou pagamento irregular (H) e fraude (L); (2) reclusão de 3 a 5 anos: afastamento de licitante (K); (3) contratação inidônea: reclusão de 1 a 3 anos para admitir à licitação (M, caput) e de 3 a 6 anos para celebrar o contrato (M, § 1º); (4) reclusão de 6 meses a 3 anos: patrocínio de contratação indevida (G) e omissão grave do projetista (O, em dobro se visar benefício); reclusão de 6 meses a 2 anos: impedimento indevido (N); (5) **detenção**: perturbação de processo licitatório (I, 6 meses a 3 anos) e violação de sigilo (J, 2 a 3 anos); (6) a multa não é inferior a 2% do valor do contrato (P). Exemplo ilustrativo (sem lastro): o servidor que revela a terceiros o teor de uma proposta antes da abertura pratica a violação de sigilo (J); pagar uma fatura passando na frente de outra na ordem cronológica é pagamento irregular (H, art. 141).
+>
+> **O erro clássico:** trocar reclusão por detenção (só os arts. 337-I e 337-J são de detenção), colocar a violação de sigilo na faixa de 4 a 8 anos, confundir admitir com celebrar contrato com inidôneo (1 a 3 contra 3 a 6) ou esquecer que pagar fatura fora da ordem cronológica é crime do art. 337-H.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes contra a Administração Pública]]: o Capítulo II-B do Título XI do Código Penal, dos crimes em licitações e contratos, integra os crimes contra a Administração Pública (os arts. 337-E a 337-P não estão na nota de Penal).
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: a contratação direta ilegal do art. 337-E é a do art. 73 (responsabilidade solidária por dolo, fraude ou erro grosseiro).
+> - [[P1 - Direito Administrativo#Pagamentos (arts. 141 a 146)]]: pagar fatura com preterição da ordem cronológica (art. 141) é crime do art. 337-H.
+> - [[P1 - Direito Administrativo#Infrações e sanções administrativas (arts. 155 a 163)]]: o art. 337-M (contratar com inidôneo) liga-se à inidoneidade do art. 156, IV; os atos do art. 155 que são também crimes seguem a apuração conjunta com a Lei 12.846.
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: o art. 337-J (sigilo da proposta) protege o sigilo do modo fechado (art. 56).
+> - [[P1 - Direito Administrativo#- Parcerias Público-Privadas (Lei nº 11.079/2004).]] e [[P1 - Direito Administrativo#- Serviço Público.]]: a concorrência ou o diálogo competitivo dos arts. 179 e 180 (Leis 8.987 e 11.079).
+
+> [!quote]- Texto literal: Art. 177 (Lei 14.133/2021, PDF p.4)
+> Art. 177. O caput do art. 1.048 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), passa a vigorar acrescido do seguinte inciso IV: “Art.1.048. … …
+> IV - em que se discuta a aplicação do disposto nas normas gerais de licitação e contratação a que se refere o inciso XXVII do caput do art. 22 da Constituição Federal. … ” (NR)
+
+> [!quote]- Texto literal: Art. 178 (Lei 14.133/2021, PDF p.4)
+> Art. 178. O Título XI da Parte Especial do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), passa a vigorar acrescido do seguinte Capítulo II-B: “CAPÍTULO II-B DOS CRIMES EM LICITAÇÕES E CONTRATOS ADMINISTRATIVOS
+> **Contratação direta ilegal** Art. 337-E. Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses previstas em lei: Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.
+> **Frustração do caráter competitivo de licitação** Art. 337-F. Frustrar ou fraudar, com o intuito de obter para si ou para outrem vantagem decorrente da adjudicação do objeto da licitação, o caráter competitivo do processo licitatório**:** Pena - reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.
+> **Patrocínio de contratação indevida** Art. 337-G. Patrocinar, direta ou indiretamente, interesse privado perante a Administração Pública, dando causa à instauração de licitação ou à celebração de contrato cuja invalidação vier a ser decretada pelo Poder Judiciário: Pena - reclusão, de 6 (seis) meses a 3 (três) anos, e multa.
+> **Modificação ou pagamento irregular em contrato administrativo** Art. 337-H. Admitir, possibilitar ou dar causa a qualquer modificação ou vantagem, inclusive prorrogação contratual, em favor do contratado, durante a execução dos contratos celebrados com a Administração Pública, sem autorização em lei, no edital da licitação ou nos respectivos instrumentos contratuais, ou, ainda, pagar fatura com preterição da ordem cronológica de sua exigibilidade: Pena - reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.
+> **Perturbação de processo licitatório** Art. 337-I. Impedir, perturbar ou fraudar a realização de qualquer ato de processo licitatório: Pena - detenção, de 6 (seis) meses a 3 (três) anos, e multa.
+> **Violação de sigilo em licitação** Art. 337-J. Devassar o sigilo de proposta apresentada em processo licitatório ou proporcionar a terceiro o ensejo de devassá-lo: Pena - detenção, de 2 (dois) anos a 3 (três) anos, e multa.
+> **Afastamento de licitante** Art. 337-K. Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo: Pena - reclusão, de 3 (três) anos a 5 (cinco) anos, e multa, além da pena correspondente à violência.
+> Parágrafo único. Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida.
+> **Fraude em licitação ou contrato** Art. 337-L. Fraudar, em prejuízo da Administração Pública, licitação ou contrato dela decorrente, mediante:
+> I - entrega de mercadoria ou prestação de serviços com qualidade ou em quantidade diversas das previstas no edital ou nos instrumentos contratuais;
+> II - fornecimento, como verdadeira ou perfeita, de mercadoria falsificada, deteriorada, inservível para consumo ou com prazo de validade vencido;
+> III - entrega de uma mercadoria por outra;
+> IV - alteração da substância, qualidade ou quantidade da mercadoria ou do serviço fornecido;
+> V - qualquer meio fraudulento que torne injustamente mais onerosa para a Administração Pública a proposta ou a execução do contrato: Pena - reclusão, de 4 (quatro) anos a 8 (oito) anos, e multa.
+> **Contratação inidônea** Art. 337-M. Admitir à licitação empresa ou profissional declarado inidôneo: Pena - reclusão, de 1 (um) ano a 3 (três) anos, e multa.
+> § 1º Celebrar contrato com empresa ou profissional declarado inidôneo: Pena - reclusão, de 3 (três) anos a 6 (seis) anos, e multa.
+> § 2º Incide na mesma pena do caput deste artigo aquele que, declarado inidôneo, venha a participar de licitação e, na mesma pena do § 1º deste artigo, aquele que, declarado inidôneo, venha a contratar com a Administração Pública.
+> **Impedimento indevido** Art. 337-N. Obstar, impedir ou dificultar injustamente a inscrição de qualquer interessado nos registros cadastrais ou promover indevidamente a alteração, a suspensão ou o cancelamento de registro do inscrito: Pena - reclusão, de 6 (seis) meses a 2 (dois) anos, e multa.
+> **Omissão grave de dado ou de informação por projetista** Art. 337-O. Omitir, modificar ou entregar à Administração Pública levantamento cadastral ou condição de contorno em relevante dissonância com a realidade, em frustração ao caráter competitivo da licitação ou em detrimento da seleção da proposta mais vantajosa para a Administração Pública, em contratação para a elaboração de projeto básico, projeto executivo ou anteprojeto, em diálogo competitivo ou em procedimento de manifestação de interesse: Pena - reclusão, de 6 (seis) meses a 3 (três) anos, e multa.
+> § 1º Consideram-se condição de contorno as informações e os levantamentos suficientes e necessários para a definição da solução de projeto e dos respectivos preços pelo licitante, incluídos sondagens, topografia, estudos de demanda, condições ambientais e demais elementos ambientais impactantes, considerados requisitos mínimos ou obrigatórios em normas técnicas que orientam a elaboração de projetos.
+> § 2º Se o crime é praticado com o fim de obter benefício, direto ou indireto, próprio ou de outrem, aplica-se em dobro a pena prevista no caput deste artigo.
+> Art. 337-P. A pena de multa cominada aos crimes previstos neste Capítulo seguirá a metodologia de cálculo prevista neste Código e não poderá ser inferior a 2% (dois por cento) do valor do contrato licitado ou celebrado com contratação direta.
+
+> [!quote]- Texto literal: Art. 179 (Lei 14.133/2021, PDF p.4)
+> Art. 179. Os incisos II e III do caput do art. 2º da Lei nº 8.987, de 13 de fevereiro de 1995, passam a vigorar com a seguinte redação: “Art. 2º … …
+> II - concessão de serviço público: a delegação de sua prestação, feita pelo poder concedente, mediante licitação, na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e por prazo determinado;
+> III - concessão de serviço público precedida da execução de obra pública: a construção, total ou parcial, conservação, reforma, ampliação ou melhoramento de quaisquer obras de interesse público, delegados pelo poder concedente, mediante licitação, na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para a sua realização, por sua conta e risco, de forma que o investimento da concessionária seja remunerado e amortizado mediante a exploração do serviço ou da obra por prazo determinado; … ” (NR)
+
+> [!quote]- Texto literal: Art. 180 (Lei 14.133/2021, PDF p.4)
+> Art. 180. O caput do art. 10 da Lei nº 11.079, de 30 de dezembro de 2004, passa a vigorar com a seguinte redação: “Art. 10. A contratação de parceria público-privada será precedida de licitação na modalidade concorrência ou diálogo competitivo, estando a abertura do processo licitatório condicionada a: … ” (NR) DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+
+### Disposições transitórias e finais (arts. 181 a 194)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arts. 181 e 182:** art. 181: os entes instituem <mark style="background:#fff88f">centrais de compras</mark>, para compras em grande escala para vários órgãos e entidades; nos Municípios com até <span class="g-num">10.000 habitantes</span>, constituem-se preferencialmente consórcios públicos (Lei 11.107/2005). Art. 182: o Poder Executivo federal atualiza, a cada <span class="g-prazo">1º de janeiro</span>, pelo <mark style="background:#fff88f">IPCA-E</mark> (ou índice substituto), os valores fixados pela lei, que são divulgados no PNCP. *(PDF p.4)*
+- **Art. 183 — contagem de prazos:** exclui-se o dia do começo e inclui-se o do vencimento; (I) prazos em <mark style="background:#fff88f">dias corridos</mark> são contínuos; (II) em meses ou anos, <mark style="background:#fff88f">de data a data</mark> (§ 3º: se o mês do vencimento não tiver o dia equivalente, vale o último dia do mês); (III) em <mark style="background:#fff88f">dias úteis</mark>, só os dias de expediente administrativo no órgão competente. § 1º: o dia do começo é o <span class="g-cond">primeiro dia útil seguinte</span> à disponibilização da informação na internet ou a data de juntada do aviso de recebimento, se a notificação for pelos Correios. § 2º: prorroga-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente, se o expediente encerrar antes da hora normal ou se houver indisponibilidade da comunicação eletrônica. *(PDF p.4)*
+- **Arts. 184 e 184-A — convênios:** art. 184: a lei se aplica, no que couber e na ausência de norma específica, a convênios, acordos, ajustes e instrumentos congêneres, na forma de regulamento do Poder Executivo federal. § 2º (Lei 14.770/2023): quando, no caso do art. 124, II, "d", o valor global se mostrar insuficiente, podem ser (I) usados saldos ou rendimentos de aplicação, (II) aportados novos recursos pelo concedente ou (III) reduzidas metas e etapas sem comprometer a fruição ou a funcionalidade do objeto. § 3º: nas transferências voluntárias, são permitidos ajustes no objeto sem transposição de recursos entre categorias de programação ou órgãos, com justificativa objetiva e, em obras, mantidas as características pactuadas. § 4º: saldos e rendimentos são creditados ao convênio. Art. 184-A (Lei 14.770/2023): regime simplificado para convênios, contratos de repasse e instrumentos congêneres da União com valor global de até <span class="g-num">R$ 1.500.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo): (I) plano de trabalho com parâmetros objetivos; (II) minuta simplificada; (III) liberação em <mark style="background:#fff88f">parcela única</mark>; (IV) verificação por visita de constatação. §§ 1º a 4º: acompanhamento por boletins de medição, fotos georreferenciadas e vistorias no marco de 100% do cronograma; sem análise nem aceite de termo de referência, projeto, orçamento ou licitação; registros condicionam a parcela única; vale para os instrumentos celebrados após a publicação. *(PDF p.4)*
+- **Arts. 185 a 189:** art. 185: os crimes do Capítulo II-B (arts. 337-E a 337-P do Código Penal) aplicam-se às licitações e contratos da <mark style="background:#fff88f">Lei 13.303/2016</mark> (estatais). Art. 186: esta lei se aplica <mark style="background:#fff88f">subsidiariamente</mark> às Leis 8.987/1995, 11.079/2004 e 12.232/2010. Art. 187: Estados, DF e Municípios podem aplicar os regulamentos da União. Art. 188: vetado. Art. 189: aplica-se esta lei às hipóteses em que a legislação faça referência expressa às Leis 8.666/1993, 10.520/2002 e aos arts. 1º a 47-A da Lei 12.462/2011. *(PDF p.4)*
+- **Arts. 190 a 194 — transição e revogação:** art. 190: o contrato com instrumento assinado antes da vigência continua regido pela <mark style="background:#fff88f">legislação revogada</mark>. Art. 191 (redação vigente): até o decurso do prazo do art. 193, II, a Administração podia licitar ou contratar diretamente pela lei ou pelas leis antigas, com a opção indicada no edital ou no aviso, <span class="g-cond">vedada a aplicação combinada</span>; parágrafo único: se optasse pelas leis antigas, o contrato seguiria por elas em toda a vigência. Art. 192: o contrato de imóvel do patrimônio da União, autarquias e fundações segue a legislação pertinente, com esta lei subsidiariamente. Art. 193: revogam-se (I) os arts. 89 a 108 da Lei 8.666/1993, na data da publicação; (II) em <span class="g-prazo">30 de dezembro de 2023</span> (redação da LC 198/2023), a Lei 8.666/1993, a Lei 10.520/2002 e os arts. 1º a 47-A da Lei 12.462/2011. Art. 194: a lei entra em vigor na data da publicação (1º/04/2021). *(PDF p.4; o PDF reproduz os arts. 191 e 193, II, em três redações, e uso a vigente)*
+
+> [!tip]- Lupa: contagem de prazos (art. 183)
+> **A ideia em uma frase:** a lei fixa como todos os prazos dela são contados: sem o dia do começo, com o do vencimento, e, em dias úteis, só com expediente.
+>
+> **Passo a passo:** (1) exclui-se o dia do começo e inclui-se o do vencimento; (2) dias corridos: contínuos; meses e anos: de data a data, e, se o mês do vencimento não tiver o dia equivalente, vale o último dia do mês (§ 3º); (3) dias úteis: só os dias com expediente administrativo no órgão competente; (4) o dia do começo é o primeiro dia útil seguinte à disponibilização na internet ou a data de juntada do aviso de recebimento nos Correios (§ 1º); (5) se o vencimento cair em dia sem expediente, com expediente encerrado antes da hora ou com indisponibilidade da comunicação eletrônica, prorroga-se ao primeiro dia útil seguinte (§ 2º). Exemplo ilustrativo (sem lastro): uma informação disponibilizada na internet numa sexta-feira tem o dia do começo na segunda-feira (primeiro dia útil seguinte); a partir dela se contam, por exemplo, os 3 dias úteis do recurso do art. 165.
+>
+> **O erro clássico:** contar o dia do começo, contar dias úteis incluindo sábados e domingos, tratar o prazo em meses como 30 dias (é de data a data) ou esquecer a prorrogação quando o vencimento cai em dia sem expediente.
+
+> [!tip]- Lupa: o que a lei revogou e quando (arts. 190 a 194)
+> **A ideia em uma frase:** durante a transição, a lei nova e as antigas conviveram, mas sem mistura, e as leis antigas foram revogadas em data certa.
+>
+> **Passo a passo:** (1) contrato assinado antes da vigência continua regido pela lei antiga (art. 190); (2) até a revogação, a Administração podia licitar ou contratar diretamente pela lei nova ou pelas antigas, indicando a opção no edital ou no aviso, vedada a aplicação combinada; se optasse pelas antigas, o contrato seguia por elas (art. 191); (3) revogações: arts. 89 a 108 da Lei 8.666 na publicação; Lei 8.666, Lei 10.520 (pregão) e arts. 1º a 47-A da Lei 12.462 (RDC) em 30 de dezembro de 2023 (art. 193); (4) vigência desde a publicação, em 1º/04/2021 (art. 194); (5) referências expressas à Lei 8.666, à Lei 10.520 e ao RDC passam a valer para esta lei (art. 189).
+>
+> **O erro clássico:** dizer que a opção podia misturar as leis, que as leis antigas foram revogadas dois anos após a publicação (redação original do inciso II) em vez de 30/12/2023, ou que os contratos assinados antes passaram para a lei nova.
+
+> [!info]- Valor atualizado do art. 184-A (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: o limite do regime simplificado de convênios (R$ 1.500.000,00 na lei) passou a **R$ 1.646.430,90** (R$ 1.576.882,20 em 2025). É a atualização anual do art. 182, que a lei manda divulgar no PNCP.
+> - **Fonte:** tabela do decreto na fonte secundária [Effecti](https://effecti.com.br/decreto-12807-de-2025/); o decreto no Planalto não abriu. (sem fonte oficial confirmada)
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: os consórcios preferenciais dos Municípios com até 10.000 habitantes para as centrais de compras do art. 181.
+> - [[P1 - Direito Administrativo#Definições (art. 6º)]], [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]], [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]], [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] e [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: os valores atualizados por decreto (arts. 6º, XXII; 37, § 2º; 70, III; 75; 95, § 2º) seguem o art. 182.
+> - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] e [[P1 - Direito Administrativo#Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)]]: os prazos em dias úteis (arts. 55, 94 e 164 a 167) são contados pelo art. 183.
+> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: heading ainda vazio; o art. 184 e o art. 184-A tratam dos convênios e do regime simplificado.
+> - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o art. 184, § 2º, remete ao reequilíbrio do art. 124, II, "d".
+> - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: o art. 185 aplica os crimes do art. 178 às licitações das estatais.
+> - [[P1 - Direito Administrativo#Municípios de pequeno porte (art. 176)]]: os prazos transitórios dos Municípios com até 20.000 habitantes.
+
+> [!quote]- Texto literal: Art. 181 (Lei 14.133/2021, PDF p.4)
+> Art. 181. Os entes federativos instituirão centrais de compras, com o objetivo de realizar compras em grande escala, para atender a diversos órgãos e entidades sob sua competência e atingir as finalidades desta Lei.
+> Parágrafo único. No caso dos Municípios com até 10.000 (dez mil) habitantes, serão preferencialmente constituídos consórcios públicos para a realização das atividades previstas no caput deste artigo, nos termos da Lei nº 11.107, de 6 de abril de 2005.
+
+> [!quote]- Texto literal: Art. 182 (Lei 14.133/2021, PDF p.4)
+> Art. 182. O Poder Executivo federal atualizará, a cada dia 1º de janeiro, pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E) ou por índice que venha a substituí-lo, os valores fixados por esta Lei, os quais serão divulgados no PNCP.
+
+> [!quote]- Texto literal: Art. 183 (Lei 14.133/2021, PDF p.4)
+> Art. 183. Os prazos previstos nesta Lei serão contados com exclusão do dia do começo e inclusão do dia do vencimento e observarão as seguintes disposições:
+> I - os prazos expressos em dias corridos serão computados de modo contínuo;
+> II - os prazos expressos em meses ou anos serão computados de data a data;
+> III - nos prazos expressos em dias úteis, serão computados somente os dias em que ocorrer expediente administrativo no órgão ou entidade competente.
+> § 1º Salvo disposição em contrário, considera-se dia do começo do prazo:
+> I - o primeiro dia útil seguinte ao da disponibilização da informação na internet;
+> II - a data de juntada aos autos do aviso de recebimento, quando a notificação for pelos correios.
+> § 2º Considera-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente, se o expediente for encerrado antes da hora normal ou se houver indisponibilidade da comunicação eletrônica.
+> § 3º Na hipótese do inciso II do caput deste artigo, se no mês do vencimento não houver o dia equivalente àquele do início do prazo, considera-se como termo o último dia do mês.
+
+> [!quote]- Texto literal: Art. 184 (Lei 14.133/2021, PDF p.4)
+> Art. 184. Aplicam-se as disposições desta Lei, no que couber e na ausência de norma específica, aos convênios, acordos, ajustes e outros instrumentos congêneres celebrados por órgãos e entidades da Administração Pública, na forma estabelecida em regulamento do Poder Executivo federal.
+> § 1º (VETADO).
+> § 2º Quando, verificada qualquer das hipóteses da alínea d do inciso II do caput do art. 124 desta Lei, o valor global inicialmente pactuado demonstrar-se insuficiente para a execução do objeto, poderão ser:
+> I - utilizados saldos de recursos ou rendimentos de aplicação financeira;
+> II - aportados novos recursos pelo concedente;
+> III - reduzidas as metas e as etapas, desde que isso não comprometa a fruição ou a funcionalidade do objeto pactuado.
+> § 3º São permitidos ajustes nos instrumentos celebrados com recursos de transferências voluntárias, para promover alterações em seu objeto, desde que:
+> I - isso não importe transposição, remanejamento ou transferência de recursos de uma categoria de programação para outra ou de um órgão para outro;
+> II - seja apresentada justificativa objetiva pelo convenente; e
+> III - quando se tratar de obra, seja mantido o que foi pactuado quanto a suas características.
+> § 4º Os saldos remanescentes e os rendimentos financeiros auferidos na forma do § 1º deste artigo serão obrigatoriamente computados a crédito do convênio e aplicados no objeto de sua finalidade e na ampliação de meta, quando possível, sem prejuízo da funcionalidade do objeto pactuado, devendo constar de demonstrativo específico que integrará as prestações de contas do ajuste.
+
+> [!quote]- Texto literal: Art. 184-A (Lei 14.133/2021, PDF p.4)
+> Art. 184-A. À celebração, à execução, ao acompanhamento e à prestação de contas dos convênios, contratos de repasse e instrumentos congêneres em que for parte a União, com valor global de até R$ 1.500.000,00 (um milhão e quinhentos mil reais), aplicar-se-á o seguinte regime simplificado:
+> I - o plano de trabalho aprovado conterá parâmetros objetivos para caracterizar o cumprimento do objeto;
+> II - a minuta dos instrumentos deverá ser simplificada;
+> III - a liberação dos recursos dar-se-á em parcela única;
+> IV - a verificação da execução do objeto ocorrerá mediante visita de constatação da compatibilidade com o plano de trabalho.
+> § 1º O acompanhamento pela concedente ou mandatária será realizado pela verificação dos boletins de medição e fotos georreferenciadas registradas pela empresa executora e pelo convenente do Transferegov e por vistorias **in loco**, realizadas considerando o marco de execução de 100% (cem por cento) do cronograma físico, podendo ocorrer outras vistorias, quando necessárias.
+> § 2º Não haverá análise nem aceite de termo de referência, anteprojeto, projeto, orçamento, resultado do processo licitatório ou outro documento necessário para o início da execução do objeto, e caberá à concedente ou mandatária verificar o cumprimento do objeto pactuado ao final da execução do instrumento.
+> § 3º Quando exigidos, os registros dos projetos de engenharia, dos documentos de titularidade de área, do licenciamento ambiental e do processo licitatório pelo convenente no Transferegov constituirão condição para a liberação da parcela única dos recursos de que trata o inciso III do caput deste artigo.
+> § 4º O regime simplificado de que trata este artigo aplica-se aos convênios, contratos de repasse e instrumentos congêneres celebrados após a publicação desta Lei.
+
+> [!quote]- Texto literal: Art. 185 (Lei 14.133/2021, PDF p.4)
+> Art. 185. Aplicam-se às licitações e aos contratos regidos pela Lei nº 13.303, de 30 de junho de 2016, as disposições do Capítulo II-B do Título XI da Parte Especial do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal).
+
+> [!quote]- Texto literal: Art. 186 (Lei 14.133/2021, PDF p.4)
+> Art. 186. Aplicam-se as disposições desta Lei subsidiariamente à Lei nº 8.987, de 13 de fevereiro de 1995, à Lei nº 11.079, de 30 de dezembro de 2004, e à Lei nº 12.232, de 29 de abril de 2010.
+
+> [!quote]- Texto literal: Art. 187 (Lei 14.133/2021, PDF p.4)
+> Art. 187. Os Estados, o Distrito Federal e os Municípios poderão aplicar os regulamentos editados pela União para execução desta Lei.
+
+> [!quote]- Texto literal: Art. 188 (Lei 14.133/2021, PDF p.4)
+> Art. 188. (VETADO).
+
+> [!quote]- Texto literal: Art. 189 (Lei 14.133/2021, PDF p.4)
+> Art. 189. Aplica-se esta Lei às hipóteses previstas na legislação que façam referência expressa à Lei nº 8.666, de 21 de junho de 1993, à Lei nº 10.520, de 17 de julho de 2002, e aos arts. 1º a 47-A da Lei nº 12.462, de 4 de agosto de 2011.
+
+> [!quote]- Texto literal: Art. 190 (Lei 14.133/2021, PDF p.4)
+> Art. 190. O contrato cujo instrumento tenha sido assinado antes da entrada em vigor desta Lei continuará a ser regido de acordo com as regras previstas na legislação revogada.
+
+> [!quote]- Texto literal: Art. 191 (Lei 14.133/2021, PDF p.4; redação vigente)
+> Art. 191. Até o decurso do prazo de que trata o inciso II do caput do art. 193, a Administração poderá optar por licitar ou contratar diretamente de acordo com esta Lei ou de acordo com as leis citadas no referido inciso, e a opção escolhida deverá ser indicada expressamente no edital ou no aviso ou instrumento de contratação direta, vedada a aplicação combinada desta Lei com as citadas no referido inciso.
+> Parágrafo único. Na hipótese do caput deste artigo, se a Administração optar por licitar de acordo com as leis citadas no inciso II do caput do art. 193 desta Lei, o contrato respectivo será regido pelas regras nelas previstas durante toda a sua vigência.
+
+> [!quote]- Texto literal: Art. 192 (Lei 14.133/2021, PDF p.4)
+> Art. 192. O contrato relativo a imóvel do patrimônio da União ou de suas autarquias e fundações continuará regido pela legislação pertinente, aplicada esta Lei subsidiariamente.
+
+> [!quote]- Texto literal: Art. 193 (Lei 14.133/2021, PDF p.4; inciso II na redação da LC 198/2023)
+> Art. 193. Revogam-se:
+> I - os arts. 89 a 108 da Lei nº 8.666, de 21 de junho de 1993, na data de publicação desta Lei;
+> II - em 30 de dezembro de 2023:
+> a) a Lei nº 8.666, de 21 de junho de 1993;
+> b) a Lei nº 10.520, de 17 de julho de 2002; e
+> c) os arts. 1º a 47-A da Lei nº 12.462, de 4 de agosto de 2011.
+
+> [!quote]- Texto literal: Art. 194 (Lei 14.133/2021, PDF p.4)
+> Art. 194. Esta Lei entra em vigor na data de sua publicação.
+
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
