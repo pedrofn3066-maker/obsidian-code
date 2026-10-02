@@ -56,7 +56,7 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 # Bloco A
 ## - Juros Simples e Compostos;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 **1. ANÁLISE DOS TÓPICOS**
 
@@ -114,7 +114,12 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 **2.1.2 FÓRMULAS DOS JUROS SIMPLES**
 
 - J=C.i.nJ=C.i.n - Fórmula do juro total
-- M=C.(1+i.n)M=C.(1+i.n) - Fórmula do montante no regime de capitalização simples 
+- M=C.(1+i.n)M=C.(1+i.n) - <mark class="prova" style="background:rgba(0,170,170,0.28)">Fórmula do montante no regime de capitalização simples</mark> 
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q11 (gab. A · preliminar)
+> **Trecho usado:** "Fórmula do montante no regime de capitalização simples"
+> **Como cobrou:** cálculo — capital a partir do montante em juros simples: "juros simples de 1,0% ao mês, que gerou um montante de R$ 11.842,00 após 24 meses"; a certa é "(A) 9.550,00" (11.842 ÷ 1,24)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q11]]
 
 ❗Veja a aplicação das fórmulas de juros simples na cobrança recente da FCC na **⚡Q**uestão** [#793932](https://www.tecconcursos.com.br/questoes/793932)**  
 
@@ -183,11 +188,16 @@ Onde: 
 | 0<n<1                  | O montante simples é maior do que o montante composto. |
 | n>1                    | O montante simples é menor do que o montante composto. |
 ## - Descontos Simples e Compostos (racional e comercial);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 **1.3 Descontos**
 
-**1 - Desconto simples (comercial > racional ):** A FCC possui um histórico consideravelmente maior de descontos simples do que de descontos compostos. A maioria das questões cobra a aplicação das fórmulas (o que torna essencial saber todas elas), entretanto cuidado com alguns raciocínios peculiares para a aplicação dessas fórmulas.  
+**1 - <mark class="prova" style="background:rgba(0,170,170,0.28)">Desconto simples (comercial > racional )</mark>:** A FCC possui um histórico consideravelmente maior de descontos simples do que de descontos compostos. A maioria das questões cobra a aplicação das fórmulas (o que torna essencial saber todas elas), entretanto cuidado com alguns raciocínios peculiares para a aplicação dessas fórmulas.  
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q12 (gab. D · preliminar)
+> **Trecho usado:** "Desconto simples (comercial > racional )"
+> **Como cobrou:** cálculo — quitar R$ 5.000,00 (em 3 meses) e R$ 12.000,00 (em 6 meses) no mês 4, a 2% ao mês de juros simples; a certa é "(D) R$ 16.550,00 e R$ 16.850,00" (≈ 16.638)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q12]]
 
 **2 - Desconto composto (racional > comercial):** Mesma observação do tópico anterior, precisaremos das fórmulas para resolver a imensa maioria dos enunciados. 
 

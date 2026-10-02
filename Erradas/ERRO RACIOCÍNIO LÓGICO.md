@@ -121,6 +121,8 @@ tags:
 > > [!info] 🔗 Na matéria
 > > Análise combinatória **não está no cofre**: `P1 - Raciocínio Lógico` não tem heading de combinatória ou contagem, e `P1 - Estatística` só traz "Cálculo de Probabilidades Usando Análise Combinatória" (linha 272), vazio.
 > > **Fonte:** comentário do TEC (C(n,p)) · (sem fonte no cofre) · TEC #3912759
+>
+> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q17 (gab. E, preliminar) cobrou a mesma técnica, combinação C(n,p) com ordem irrelevante, aplicada em escolhas sucessivas (C(7,3)·C(4,2)·C(2,2) = 210) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]
 
 > [!question]- 01/10 (mesma captura, sem hora registrada) · Raciocínio Lógico · VUNESP (Analista Técnico Científico, MPE SP, 2025) — Princípio da contagem: senha com grupos juntos
 > A senha para abertura de um cofre deve ser formada por 7 caracteres. Desses caracteres, 2 devem ser letras distintas do alfabeto, escolhidas de A a E, 2 devem ser símbolos distintos, dentre quatro disponíveis, e 3 devem ser algarismos escolhidos de 1 a 5, podendo ou não ser repetidos. Os caracteres de cada um desses grupos (de letras, de símbolos e de algarismos) devem estar juntos, mas os grupos podem ocorrer em qualquer ordem. Com essas condições, o número de senhas diferentes que podem ser formadas está no intervalo
@@ -152,3 +154,5 @@ tags:
 > > [!info] 🔗 Na matéria
 > > Análise combinatória **não está no cofre** (ver a entrada de #3912759, no mesmo caderno).
 > > **Fonte:** comentário do TEC (princípio multiplicativo e permutação simples) · (sem fonte no cofre) · TEC #3732047
+>
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q17 (gab. E, preliminar) cobrou análise combinatória por combinações sucessivas, não o princípio multiplicativo de senhas · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]

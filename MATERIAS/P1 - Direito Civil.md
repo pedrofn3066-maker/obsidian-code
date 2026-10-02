@@ -70,13 +70,23 @@ No silêncio da lei, é de 45 dias a Vacatio Legis, **mas nada impede que a lei
 
 - **Prática**: na data da publicação ou em outra data que a própria lei determinar; se isso não ocorrer aplica-se a regra teórica, que é supletiva. 
 - **Vigência sincrônica** (ou simultânea): prazo único em todo País, sendo simultânea sua obrigatoriedade.
-- **Estados Estrangeiros**: **03 (três) meses** após a publicação (art. 1°, §1°, LINDB) - **Atenção! 03 meses não é sinônimo de 90 dias!!**
+- **Estados Estrangeiros**: **<mark class="prova" style="background:rgba(0,170,170,0.28)">03 (três) meses</mark>** após a publicação (art. 1°, §1°, LINDB) - **Atenção! 03 meses não é sinônimo de 90 dias!!**
 - **Alteração da lei (correção) durante o prazo de vacatio legis**: prazo recomeça a contar a partir da nova publicação (art. 1°, §3°, LINDB).
 - **Alteração da lei após o prazo de vacatio**: considera-se _lei nova_ (art. 1°, §4°, LINDB).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q49 (gab. D · preliminar)
+> **Trecho usado:** "Estados Estrangeiros: 03 (três) meses após a publicação (art. 1°, §1°, LINDB)"
+> **Como cobrou:** exceção — a certa é "(D) salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência"; (B) troca 3 meses por "45 dias", (C) faz a contagem correr da primeira publicação e (A) diz que a correção "não se considera lei nova"
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q49]]
+
+> [!tip]- Lupa de prova: LINDB — 45 dias × 3 meses
+> **O padrão:** a questão lista cinco regras da LINDB e troca prazo ou efeito em quatro delas (padrão de 1 prova, não confirmado).
+> **A armadilha:** (B) "45 dias depois de oficialmente publicada" para os Estados estrangeiros; (C) "começará a correr da primeira publicação".
+> **Como resolver:** a nota diz 3 meses nos Estados estrangeiros, prazo que recomeça na correção durante a vacatio e lei nova se a correção vem depois (DCiv:73-75).
 - **Contagem**: inclui-se o dia do começo (dia da publicação) e também o último dia do prazo, entrando a lei em vigor no dia subsequente à sua consumação integral, ainda que este seja domingo ou feriado (art. 8°, §1°, LC n° 95/98, alterado pela LC n° 107/01).
 
 ### 1.2. EFICÁCIA DA LEI
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Regra:** a lei é permanente (eficácia contínua).
 - **Princípio da Continuidade -** conceito do art. 2º da LINDB

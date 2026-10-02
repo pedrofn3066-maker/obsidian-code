@@ -164,7 +164,12 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **Como cobrou:** troca de termo — a certa é "(B) decorrem da ideia de Estado gerencial, são parte da administração pública indireta e são categorizadas como autarquias." As erradas trocam a categoria por "fundações públicas" (A) e "empresas públicas" (C), ou a administração indireta por "administração pública direta" (D e E).
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q42]]
 
-**Agência executiva**: é uma **qualificação** (não uma nova entidade) que autarquias ou fundações públicas **já existentes** podem receber, mediante **contrato de gestão** com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira (Lei nº 9.649/1998, arts. 51 e 52; Decreto nº 2.487/1998).
+**Agência executiva**: é uma **qualificação** (não uma nova entidade) que autarquias ou fundações públicas **já existentes** podem receber, <mark class="prova" style="background:rgba(0,170,170,0.28)">mediante **contrato de gestão** com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira</mark> (Lei nº 9.649/1998, arts. 51 e 52; Decreto nº 2.487/1998).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q29 (gab. A · preliminar)
+> **Trecho usado:** "mediante contrato de gestão com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira"
+> **Como cobrou:** conceito — contrato de gestão na CF: a certa é "(A) propicia a ampliação da autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta, mediante a fixação de metas de desempenho"; (C) restringe às agências executivas
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q29]]
 
 ⚠️ Pegadinha recorrente: agência reguladora e agência executiva **não são categorias que se excluem** — uma autarquia pode, teoricamente, acumular status regulador **e** qualificação de agência executiva, mas na prática cada rótulo persegue objetivo diferente (regular um setor x ganhar eficiência gerencial via contrato de gestão).
 
@@ -386,9 +391,19 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
 
 ## - Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Qualquer interessado** poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, devendo o pedido conter a **identificação do requerente e a especificação da informação requerida.**
+- **Qualquer interessado** poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, devendo o pedido conter a **<mark class="prova" style="background:rgba(0,170,170,0.28)">identificação do requerente e a especificação da informação requerida.</mark>**
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q23 (gab. D · preliminar)
+> **Trecho usado:** "devendo o pedido conter a identificação do requerente e a especificação da informação requerida"
+> **Como cobrou:** literalidade — pedido apócrifo de relatórios de empresa contratada; a certa é "(D) informações produzidas por particulares em razão de vínculo com o Poder Público estão sujeitas ao acesso previsto na LAI, porém a identificação do requerente é condição para o atendimento"; a (B) diz que seria "lícito" não exigir identificação
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
+
+> [!tip]- Lupa de prova: LAI — sem motivo, mas com identificação
+> **O padrão:** o caso monta um pedido sem identificação e põe lado a lado "não exigir motivo" e "não exigir identificação" (padrão de 1 prova, não confirmado).
+> **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque o pedido deve conter a identificação.
+> **Como resolver:** a nota diz que o pedido contém a identificação do requerente e a especificação da informação, e que não se exige motivação (DA:391-393).
 - Qualquer **pessoa, natural ou jurídica,** poderá formular pedido de acesso à informação. - **Decreto 7.724.**
 - **Não** deve ser exigida **motivação para o acesso.**
 
@@ -1380,12 +1395,22 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > III - material e corpo técnico apresentados por empresa para fins de habilitação.
 
 ### Agentes da contratação (arts. 7º a 10)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Art. 7º — quem pode ser designado:** a autoridade máxima do órgão ou da entidade (ou quem as normas de organização indicarem) promove <mark style="background:#fff88f">gestão por competências</mark> e designa agentes públicos para as funções essenciais à lei, que: (I) sejam, <span class="g-cond">preferencialmente</span>, servidor efetivo ou empregado público dos quadros permanentes; (II) tenham atribuições relacionadas a licitações e contratos ou formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo; (III) <span class="g-cond">não sejam cônjuge ou companheiro</span> de licitantes ou contratados habituais da Administração, nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o 3º grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 7º, §§ 1º e 2º — segregação de funções:** a autoridade observa o princípio da <mark style="background:#fff88f">segregação de funções</mark>, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, para reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na contratação. § 2º: o caput e o § 1º, inclusive os requisitos, aplicam-se também aos órgãos de assessoramento jurídico e de controle interno. *(PDF p.1)*
 - **Art. 8º — agente de contratação:** a licitação é conduzida por <mark style="background:#fff88f">agente de contratação</mark>, designado pela autoridade competente <span class="g-cond">entre servidores efetivos ou empregados públicos dos quadros permanentes</span>, para tomar decisões, acompanhar o trâmite, dar impulso ao procedimento e executar o necessário até a homologação. § 1º: é auxiliado por **equipe de apoio** e <mark style="background:#fff88f">responde individualmente pelos atos que praticar</mark>, salvo quando induzido a erro pela atuação da equipe. § 5º: no pregão, o agente que conduz o certame é o **pregoeiro**. *(PDF p.1)*
 - **Art. 8º, §§ 2º a 4º — comissão e apoio:** § 2º: em licitação de bens ou serviços especiais, atendido o art. 7º, o agente pode ser substituído por **comissão de contratação com no mínimo 3 membros**, que respondem <mark style="background:#fff88f">solidariamente</mark> por todos os atos da comissão, <span class="g-cond">ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata</span> lavrada na reunião da decisão. § 3º: as regras de atuação do agente, da equipe, da comissão e dos fiscais e gestores de contratos vêm em regulamento, com possibilidade de apoio dos órgãos de assessoramento jurídico e de controle interno. § 4º: em licitação de bens ou serviços especiais cujo objeto não seja rotineiramente contratado, pode-se contratar, por prazo determinado, empresa ou profissional especializado para assessorar os agentes. *(PDF p.1)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q47 (gab. B · preliminar)
+> **Trecho usado:** "agente de contratação, designado pela autoridade competente entre servidores efetivos ou empregados públicos dos quadros permanentes"
+> **Como cobrou:** troca de termo — a certa é "(B) o agente de contratação é pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública"; (A) tira o "salvo induzido a erro", (C) e (D) trocam "pode" por "é vedada", (E) tira o apoio jurídico e de controle interno
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q47]]
+
+> [!tip]- Lupa de prova: Agente de contratação — verbo permissivo × vedado
+> **O padrão:** a banca pega os §§ 1º a 4º do art. 8º e inverte o verbo: "pode" vira "é vedada" e "deve" vira "não deve" (padrão de 2 provas, não confirmado).
+> **A armadilha:** (C) "é vedada a substituição do agente de contratação por comissão de contratação"; (D) "é vedada a contratação de serviço de empresa ou de profissional especializado".
+> **Como resolver:** a nota diz que o agente pode ser substituído por comissão de no mínimo 3 membros em bens ou serviços especiais (§2º) e que se pode contratar assessoria especializada (§4º) (DA:1388).
 - **Art. 9º — vedações:** é vedado ao agente designado para atuar em licitações e contratos, ressalvados os casos previstos em lei: (I) admitir, prever, incluir ou tolerar situações que (a) comprometam, restrinjam ou frustrem o caráter competitivo (inclusive em cooperativas), (b) estabeleçam preferências ou distinções em razão de <mark style="background:#fff88f">naturalidade, sede ou domicílio dos licitantes</mark> ou (c) sejam impertinentes ou irrelevantes para o objeto; (II) dar tratamento diferenciado entre empresas brasileiras e estrangeiras, inclusive quanto a moeda, modalidade e local de pagamento, mesmo com financiamento de agência internacional; (III) opor resistência injustificada ao andamento dos processos, retardar indevidamente ou deixar de praticar ato de ofício, ou praticá-lo contra disposição expressa em lei. § 1º: <span class="g-cond">não pode participar</span>, direta ou indiretamente, da licitação ou da execução do contrato agente público de órgão ou entidade licitante ou contratante, observados os conflitos de interesses no exercício ou após o exercício do cargo ou emprego. § 2º: as vedações se estendem a terceiro que auxilie a contratação como integrante de equipe de apoio, profissional especializado ou funcionário ou representante de empresa de assessoria técnica. *(PDF p.1)*
 - **Art. 10 — defesa do agente:** se autoridades e servidores que participaram da licitação e dos contratos precisarem se defender nas esferas administrativa, controladora ou judicial por ato praticado com <mark style="background:#fff88f">estrita observância de orientação constante de parecer jurídico</mark> (art. 53, § 1º), a advocacia pública promove, <mark style="background:#fff88f">a critério do agente público</mark>, sua representação judicial ou extrajudicial. § 1º: não se aplica quando houver <span class="g-cond">provas da prática de atos ilícitos dolosos</span> nos autos (o inciso I foi vetado). § 2º: vale também se o agente já não ocupa o cargo, emprego ou função em que praticou o ato. *(PDF p.1)*
 

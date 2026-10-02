@@ -215,13 +215,18 @@ Nível P1: definição e classificação dos três elementos; circulante × não
 
 
 ### Dividendos
-- [ ] status [dom:: 4] [peso:: 1.2]
+- [ ] status [dom:: 4] [peso:: 1.2] [prova:: 1]
 
 Nível P1: calcular o dividendo obrigatório e saber como cada tipo de distribuição mexe no PL.
 
 → [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e\|Dividendos na Avançada]] — art. 201, base de cálculo (LLE ajustado), os três cenários do estatuto, lançamentos e dividendo adicional proposto.
 
-**Conta que a banca cobra:** dividendo obrigatório = percentual × lucro líquido **ajustado**, e a base desconta a reserva legal e as outras reservas **constituídas no ano**.
+**Conta que a banca cobra:** dividendo obrigatório = percentual × lucro líquido **ajustado**, e <mark class="prova" style="background:rgba(0,170,170,0.28)">a base desconta a reserva legal e as outras reservas **constituídas no ano**</mark>.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q67 (gab. A · preliminar)
+> **Trecho usado:** "dividendo obrigatório = percentual × lucro líquido ajustado, e a base desconta a reserva legal e as outras reservas constituídas no ano"
+> **Como cobrou:** cálculo — lucro líquido de R$ 10.080.000, reserva legal de 5%, estatutária de 10% e dividendo de 10% do lucro deduzido da reserva legal; a certa é "(A) 957.600 e 28.022.400"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q67]]
 
 Exemplo: lucro líquido 1.000; reserva legal constituída 50 (5%); estatuto omisso; sem outras reservas.
 - Base (LLE ajustado) = 1.000 − 50 = 950

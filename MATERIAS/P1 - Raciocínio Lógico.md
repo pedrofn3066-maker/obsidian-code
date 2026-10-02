@@ -168,7 +168,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 ### - Teoria dos Conjuntos;
 - [ ] status [dom:: 0] [peso:: 2]
 ### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem gera outro resultado?) e **pode repetir?**. Os dois erros do caderno de 01/10 foram decidir isso errado.
 
@@ -181,6 +181,11 @@ Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem 
 | Escolher **p** de **n**, **ordem importa** | arranjo **A(n,p) = n! / (n − p)!** | presidente e vice entre 5: 5 × 4 = 20 |
 | Escolher **p** de **n**, **ordem não importa** | combinação **C(n,p) = n! / [p! × (n − p)!]** | comitê de 2 entre 5: 10 |
 | Escolher **p** com repetição permitida, ordem importa | **n^p** | senha de 3 algarismos de 1 a 5: 5³ = 125 |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q17 (gab. E · preliminar)
+> **Trecho usado:** "Escolher p de n, ordem não importa | combinação C(n,p) = n! / [p! × (n − p)!]"
+> **Como cobrou:** cálculo — "Sete processos de auditoria devem ser distribuídos entre três auditores" (3, 2 e 2); a certa é "(E) 210" (C(7,3)·C(4,2)·C(2,2))
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q17]]
 
 Relação que ajuda a conferir: **A(n,p) = C(n,p) × p!**. Se a ordem importa, arranjo é a combinação vezes as p! formas de ordenar o grupo escolhido.
 

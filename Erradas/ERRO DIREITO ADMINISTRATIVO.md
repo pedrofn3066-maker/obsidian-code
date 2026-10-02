@@ -84,7 +84,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > >
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:431-438` (arts. 39 e 42-43)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou as definições do art. 5º, V, VI e VII (titular, controlador, operador), a noção que a sua Obs. diz ter fixado, sem a responsabilidade solidária do operador (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou as definições do art. 5º, V, VI e VII (titular, controlador, operador), a noção que a sua Obs. diz ter fixado, sem a responsabilidade solidária do operador (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]]
 
 > [!question]- 21/09 19:14 · Direito Administrativo (LGPD) · FCC (Auditor SEFAZ AP) — Aplicação da lei (art. 3º)
 > #2163505 FCC - 2022 - Auditor da Receita Estadual (SEFAZ AP)
@@ -117,7 +117,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > >
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:292-298` (art. 8º)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) não cobrou a nulidade da autorização genérica (art. 8º, § 4º); a alternativa B dava o consentimento como irrevogável, distrator contra o art. 8º, § 5º (revogável a qualquer momento), e a regra decisiva foi o art. 7º (rol de bases legais, sem hierarquia) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial, item II) tratou o consentimento como uma das hipóteses legais do art. 7º · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) não cobrou a nulidade da autorização genérica (art. 8º, § 4º); a alternativa B dava o consentimento como irrevogável, distrator contra o art. 8º, § 5º (revogável a qualquer momento), e a regra decisiva foi o art. 7º (rol de bases legais, sem hierarquia) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial, item II) tratou o consentimento como uma das hipóteses legais do art. 7º · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
 
 > [!question]- 21/09 19:16 · Direito Administrativo (LGPD) · CEBRASPE — Transferência de dados pelo Poder Público a entidade privada
 > #4144827 CEBRASPE (CESPE) - 2026 - Assistente em Arrecadação (Pref Porto Velho)
@@ -150,7 +150,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > >
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:355-361` (art. 23) · a parte de acesso parcial da LAI é da lei, sem trecho no cofre (conferir em planalto.gov.br, Lei 12.527/2011)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q44 (gab. C, preliminar) cobrou a LAI, art. 6º, III (órgãos assegurarem a proteção da informação sigilosa e da informação pessoal); a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial) cobrou o art. 23 da LGPD (tratamento pelo poder público: finalidade pública e encarregado), mas nenhuma das 8 provas cobrou o acesso parcial da LAI · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q44 (gab. C, preliminar) cobrou a LAI, art. 6º, III (órgãos assegurarem a proteção da informação sigilosa e da informação pessoal); a IBAM 2026 Guarulhos Agente de Fiscalização Q30 (gab. A, oficial) cobrou o art. 23 da LGPD (tratamento pelo poder público: finalidade pública e encarregado); a FCC 2026 SEFAZ-CE (Gerais) Q23 (gab. D, preliminar) cobrou a LAI no pedido anônimo sobre relatórios de empresa contratada (identificação do requerente e informação produzida por particular em razão de vínculo); nenhuma das 9 provas cobrou o acesso parcial da LAI · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
 
 > [!question]- 21/09 19:18 · Direito Administrativo (LGPD) · FCC (Fiscal MT) — Responsabilidade por dano
 > #3863311 FCC - 2026 - Fiscal de Tributos Estaduais (MT)
@@ -182,7 +182,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > >
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:435-438`
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou só as definições do art. 5º, V, VI e VII (titular, controlador, operador), não quando o operador responde solidariamente (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou só as definições do art. 5º, V, VI e VII (titular, controlador, operador), não quando o operador responde solidariamente (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]]
 
 ### 24/09
 
@@ -305,7 +305,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]] — não está no cofre: os princípios do art. 37, caput, não têm nota própria (a subseção existe, mas está vazia). Entrou por doutrina.
 > > **Fonte:** doutrina padrão (CF, art. 37, caput; art. 5º, II), sem comentário do TEC e sem lastro no cofre · (sem fonte confirmada)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Q50 (mesmo concurso, ano e enunciado): registro confere; você marcou C e o gabarito preliminar é A (não é o oficial) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q50]] · ✅ a mesma regra voltou na IBAM 2026 Guarulhos Agente de Fiscalização Q23 (gab. D, oficial): a Administração só faz o que a norma autoriza (legalidade, art. 37, caput) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q23]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Q50 (mesmo concurso, ano e enunciado): registro confere; você marcou C e o gabarito preliminar é A (não é o oficial) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q50]] · ✅ a mesma regra voltou na IBAM 2026 Guarulhos Agente de Fiscalização Q23 (gab. D, oficial): a Administração só faz o que a norma autoriza (legalidade, art. 37, caput) · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q23]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Agente de Fiscalização, Pref. Guarulhos 2026, #4099196) — Lei 9.784/1999: motivação (art. 2º) e ciência da tramitação (art. 3º, II)
 > O processo administrativo observa princípios próprios, entre eles o dever de motivação dos atos da Administração. Acerca do assunto, registre (**V**), para as afirmativas **verdadeiras**, e (**F**), para as **falsas**.
@@ -340,7 +340,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]] — não está no cofre: o heading só traz a jurisprudência do art. 54 (decadência de 5 anos); os arts. 2º e 3º entraram pelo comentário do TEC.
 > > **Fonte:** Lei 9.784/1999, arts. 2º e 3º (fora do cofre, citados do comentário do TEC)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Agente de Fiscalização Q25 (mesmo concurso, ano e enunciado; gab. E, oficial): registro e gabarito batem; você marcou B (F, V, F, V) e errou o item I · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q25]] · a IBAM 2026 Guarulhos Q156 (gab. C, preliminar) cobrou a motivação do ato por outro ângulo (autotutela, com competência legal e procedimento) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q156]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🟰 É a própria questão desta prova — IBAM 2026 Guarulhos Agente de Fiscalização Q25 (mesmo concurso, ano e enunciado; gab. E, oficial): registro e gabarito batem; você marcou B (F, V, F, V) e errou o item I · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q25]] · a IBAM 2026 Guarulhos Q156 (gab. C, preliminar) cobrou a motivação do ato por outro ângulo (autotutela, com competência legal e procedimento) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q156]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Arquiteto e Urbanista, CAU RJ 2023, #2502984) — Lei 9.784/1999: direitos do administrado (art. 3º), recebimento de documentos (art. 6º) e legitimados (art. 9º)
 > Com relação às disposições da Lei Federal do Processo Administrativo (Lei nº 9.784/1999), é **correta** a seguinte afirmativa:
@@ -434,7 +434,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] — não está no cofre: o heading cobre pedidos e recursos (20 + 10 dias, recurso em 10 dias), mas não a classificação do art. 24; entrou pelo comentário do TEC.
 > > **Fonte:** Lei 12.527/2011, art. 24 (fora do cofre, citado do comentário do TEC)
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — mesmo diploma, sem o art. 24: IBAM 2026 Guarulhos Q43 (gab. E, preliminar) cobrou o art. 1º, parágrafo único (quem se submete à LAI) e Q44 (gab. C, preliminar) o art. 6º, III; nenhuma das 8 provas cobrou graus de sigilo e prazos máximos, e a IBAM 2026 Guarulhos Agente de Fiscalização Q29 (gab. C, oficial) cobrou o art. 3º, I (acesso como regra, sigilo como exceção) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q29]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — mesmo diploma, sem o art. 24: IBAM 2026 Guarulhos Q43 (gab. E, preliminar) cobrou o art. 1º, parágrafo único (quem se submete à LAI) e Q44 (gab. C, preliminar) o art. 6º, III; nenhuma das 9 provas cobrou graus de sigilo e prazos máximos, e a IBAM 2026 Guarulhos Agente de Fiscalização Q29 (gab. C, oficial) cobrou o art. 3º, I (acesso como regra, sigilo como exceção) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q44]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q29]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Auditor de Controle Interno, Pref. Balneário Piçarras 2024, #3267586) — LGPD: finalidade x adequação (art. 6º), fundamentos (art. 2º) e exceção jornalística (art. 4º, II)
 > Correspondem às diretrizes dispostas na Lei Federal nº 13.709/2018, (Lei Geral de Proteção de Dados), pertinente proteção da privacidade e direitos fundamentais de liberdade, aplicáveis aos municípios, o que se descreve nos itens:
@@ -467,7 +467,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] — já estava no cofre; grifado agora: art. 4º, II (fins jornalísticos e artísticos), art. 2º, III e V, art. 6º, II (adequação).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:403, 424-426, 445`
 >
-> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) trouxe o art. 6º, III (necessidade) só como alternativa errada (A); a IBAM 2026 Guarulhos Agente de Fiscalização Q54 (gab. E, oficial) cobrou o princípio da finalidade (art. 6º, I) na consulta a cadastros pela fiscalização, sem distingui-lo da adequação; nenhuma das 8 provas cobrou finalidade x adequação, os fundamentos do art. 2º ou a exceção jornalística do art. 4º, II · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]]
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q34 (gab. E, preliminar) trouxe o art. 6º, III (necessidade) só como alternativa errada (A); a IBAM 2026 Guarulhos Agente de Fiscalização Q54 (gab. E, oficial) cobrou o princípio da finalidade (art. 6º, I) na consulta a cadastros pela fiscalização, sem distingui-lo da adequação; nenhuma das 9 provas cobrou finalidade x adequação, os fundamentos do art. 2º ou a exceção jornalística do art. 4º, II · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q34]] · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Auditor Municipal de Controle Interno, CGM SP 2025, #1077464) — LINDB: invalidação (art. 21), compromisso (art. 26) e compensação (art. 27)
 > A decisão de invalidação de uma licença expedida para determinado empreendimento habitacional deve, de acordo com as disposições do Decreto-Lei nº 4.657/1942
@@ -503,6 +503,8 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — não está no cofre: o heading só traz o comentário de uma questão sobre o art. 12 do Decreto 9.830/2019 (erro grosseiro); os arts. 21, 26 e 27 da LINDB entraram pelo comentário do TEC.
 > > **Fonte:** LINDB, arts. 21, 26 e 27 (fora do cofre, citados do comentário do TEC)
+>
+> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q49 (gab. D, preliminar) cobrou outros dispositivos da LINDB (art. 2º, §3º, sem repristinação; art. 1º, §§1º, 3º e 4º, vigência); este cobra a invalidação (art. 21) e o compromisso · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q49]]
 
 ### 01/10
 

@@ -935,7 +935,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3247?indice=1&materia=370)
 
 Brasileiro nato:
-- Nascido na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país (⚠️ se estiverem, o filho é estrangeiro mesmo nascendo em solo brasileiro).
+- Nascido na República Federativa do Brasil, <mark class="prova" style="background:rgba(0,170,170,0.28)">ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país</mark> (⚠️ se estiverem, o filho é estrangeiro mesmo nascendo em solo brasileiro).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q43 (gab. D · preliminar)
+> **Trecho usado:** "Nascido na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"
+> **Como cobrou:** conceito — filho de alemães nascido no Brasil enquanto os pais passeavam a turismo e irmã nascida na Alemanha; a certa é "(D) apenas Adamastor é brasileiro nato e somente ele poderá vir a exercer o cargo desejado"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q43]]
 - Nascido no estrangeiro, de pai ou mãe brasileira, desde que um deles esteja a serviço do Brasil (nesse caso, nato mesmo nascendo fora).
 - Nascido no estrangeiro, de pai ou mãe brasileira sem estarem a serviço do Brasil (nacionalidade potestativa) — nato se: registrado em repartição brasileira competente, ou vier residir no Brasil e optar pela nacionalidade brasileira a qualquer tempo após a maioridade (requisitos não cumulativos).
 
@@ -945,7 +950,7 @@ Brasileiro naturalizado (nacionalidade secundária/derivada):
 - STF: cumpridos os requisitos, há direito subjetivo à nacionalidade; o reconhecimento tem efeito declaratório, não constitutivo.
         
 #### Distinções Constitucionais entre Brasileiros Natos e Naturalizados
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3248?indice=1&materia=370)
 
 Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Ministro do STF; carreira diplomática; oficial das Forças Armadas; Ministro de Estado da Defesa — além do Presidente do CNJ e do TSE (por serem, respectivamente, o Presidente do STF e um ministro do STF). A CF veda que lei infraconstitucional crie outras distinções entre natos e naturalizados.
@@ -984,7 +989,7 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 ### Direitos Políticos (arts. 14 a 16 da CF/1988)
     
 #### Soberania Popular (Voto, Plebiscito, Referendo, Iniciativa Popular), Alistamento e Elegibilidade
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indice=1&materia=370)
         
 > As idades mínimas para se candidatar a cargos eletivos no Brasil são:  
@@ -998,9 +1003,14 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 - Direitos políticos positivos: participação ativa via plebiscito, referendo, iniciativa popular. Negativos: inelegibilidade, perda e suspensão dos direitos políticos.
 - Plebiscito: consulta antes da edição da norma. Referendo: consulta depois. Iniciativa popular (art. 61, § 2º): projeto de lei subscrito por no mínimo 1% do eleitorado nacional, distribuído por pelo menos 5 Estados, com não menos de 0,3% dos eleitores em cada um (bizu: 1 – 5 – 0,3).
 - Sufrágio = <mark class="prova" style="background:rgba(0,170,170,0.28)">capacidade ativa (alistabilidade, votar) + capacidade passiva (elegibilidade, ser votado)</mark>.
-- Alistamento e voto (art. 14, § 1º e § 2º): obrigatório para maiores de 18 anos; facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18; vedado a estrangeiros e, durante o serviço militar obrigatório, a conscritos.
+- Alistamento e voto (art. 14, § 1º e § 2º): <mark class="prova" style="background:rgba(0,170,170,0.28)">obrigatório para maiores de 18 anos; facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18; vedado a estrangeiros</mark> e, durante o serviço militar obrigatório, a conscritos.
   - TSE: médicos, dentistas, farmacêuticos e veterinários em serviço militar obrigatório são considerados conscritos.
   - TSE: pessoa com deficiência que não possa cumprir as obrigações eleitorais não se sujeita a sanção.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q44 (gab. C · preliminar)
+> **Trecho usado:** "obrigatório para maiores de 18 anos; facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18; vedado a estrangeiros"
+> **Como cobrou:** rol — quatro pessoas (61 anos, 16 anos, naturalizada de 30 anos, francesa de 40 anos analfabeta); a certa é "(C) Aloísio e Adalgisa, sendo facultativos para Martin e proibidos para Branca"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q44]]
 - § 4º: são inelegíveis os inalistáveis e os analfabetos — analfabetos são alistáveis (podem votar) mas não elegíveis (não podem ser votados).
 - Domicílio eleitoral (onde está o título) é diferente de domicílio civil.
 - STF: desfiliação e infidelidade partidária geram perda de mandato apenas no sistema proporcional.
@@ -2153,7 +2163,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 
     
 ### - Da Câmara dos Deputados (art. 51 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/399?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 51, caput e incisos I a V (Planalto)
@@ -2162,6 +2172,11 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > [!tip]- Lupa: "autorizar" (Câmara) × "processar e julgar" (Senado) — a dupla que nunca se confunde
 > **A ideia em uma frase:** no rito de crime de responsabilidade do Presidente, a Câmara é o **juízo de admissibilidade** e o Senado é o **juízo de mérito** — a Câmara não julga, só **autoriza** (por 2/3) que o processo seja instaurado; quem efetivamente **processa e julga** é o Senado (art. 52, I), já detalhado no heading acima. ⚠️ Esse 2/3 é da Câmara **toda** (não é maioria absoluta, é quórum qualificado).
 > **Inciso II — tomada de contas por omissão do Executivo:** só existe se o Presidente **não apresentar** suas contas ao Congresso dentro do prazo (60 dias da abertura da sessão legislativa) — na hipótese normal (contas apresentadas em dia), quem aprecia é o **TCU** por parecer prévio (art. 71, I) e quem julga é o Congresso; a Câmara só "toma as contas" (função de cobrança/suprimento) na hipótese excepcional de omissão.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q45 (gab. E · preliminar)
+> **Trecho usado:** "no rito de crime de responsabilidade do Presidente, a Câmara é o juízo de admissibilidade"
+> **Como cobrou:** quórum e rito — a certa é "(E) por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Senado Federal, ficando suspenso de suas funções após a instauração do processo pelo Senado Federal e, se decorrido o prazo de cento e oitenta dias… sem prejuízo do regular prosseguimento do processo"; (A) a (D) trocam quórum, órgão julgador e efeito do prazo
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q45]]
 
 ### - Do Senado Federal (art. 52 da CF/1988)
 - [ ] status [dom:: 0] [peso:: 2]

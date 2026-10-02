@@ -412,7 +412,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-14
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -444,6 +444,11 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 | Erro material (intencional ou não) | Retrospectiva |
 | Erro imaterial **intencional** | Retrospectiva |
 | Erro imaterial **não intencional** | Sem aplicação (não corrige) |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar)
+> **Trecho usado:** "Mudança de estimativa contábil → Prospectiva"
+> **Como cobrou:** cálculo — máquina de R$ 15.300.000, vida útil de 20 anos revista para 15 e residual de R$ 1.080.000; a certa é "(E) 12.780.000" (14.580.000 − 2 × 900.000)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]]
 
 Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
 
@@ -685,18 +690,28 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
 **Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
 #### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 Sequência que evita comparar grandezas incompatíveis:
 1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
 2. **Valor recuperável** → maior entre valor em uso e valor justo líquido de despesas de venda.
 3. **Comparação** → <mark class="prova" style="background:rgba(0,170,170,0.28)">contábil > recuperável: reconhece perda pela diferença</mark>; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e requisitos de reversão atendidos, avalia a reversão dentro do teto normativo.
-4. **Atualização prospectiva** → após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente.
+4. **Atualização prospectiva** → <mark class="prova" style="background:rgba(0,170,170,0.28)">após perda ou reversão, recalcula a depreciação/amortização/exaustão futura</mark> pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q130 (gab. C · preliminar)
 > **Trecho usado:** "contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda"
 > **Como cobrou:** conceito — o valor recuperável é inferior ao valor contábil do ativo; a certa é "(C) reduzir o valor contábil do ativo até seu valor recuperável, reconhecendo a perda conforme os critérios contábeis aplicáveis." e as erradas trocam por "(A) manter o ativo pelo valor contábil original até sua baixa definitiva", "(B) transferir automaticamente o ativo para o ativo circulante", "(D) reconhecer imediatamente uma reserva de lucros" e "(E) reclassificar o ativo como despesa antecipada".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q130]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q66 (gab. D · preliminar)
+> **Trecho usado:** "Atualização prospectiva → após perda ou reversão, recalcula a depreciação/amortização/exaustão futura"
+> **Como cobrou:** cálculo — intangível de R$ 6.912.000 (vida remanescente de 18 anos), valor em uso de R$ 6.560.000 e valor justo líquido de R$ 6.240.000; a certa é "(D) R$ 384.000 e uma receita de reversão do impairment no valor de R$ 32.000"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q66]]
+
+> [!tip]- Lupa de prova: Impairment — duas etapas
+> **O padrão:** a conta tem dois degraus: amortizar sobre o saldo já reduzido e só depois comparar com o valor recuperável (padrão de 1 prova, não confirmado).
+> **A armadilha:** (A) e (B) amortizam R$ 400.000 (custo original ÷ 20) e (C) reverte os R$ 288.000 da perda anterior inteira.
+> **Como resolver:** a nota diz que, após perda ou reversão, a amortização futura é recalculada pelo valor contábil revisado (CAC:694) e que o valor recuperável é o maior entre valor em uso e valor justo líquido (CAC:647).
 
 **Lançamento da perda:** `D Perda por Redução ao Valor Recuperável (Despesa) / C Perdas Acumuladas (Retificadora do Ativo)`.
 **Lançamento da reversão:** `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`.
@@ -782,6 +797,11 @@ Juros, em regra, **não** entram no custo — são despesa pelo regime de compet
 | instalação, montagem e **testes** | **garantia estendida** |
 | honorários profissionais diretamente relacionados | |
 | benefícios a empregados decorrentes da aquisição (CPC 33) — vale-refeição, vale-transporte | |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q63 (gab. C · preliminar)
+> **Trecho usado:** "custo de aquisição + imposto de importação + tributos não recuperáveis sobre a compra"
+> **Como cobrou:** cálculo — compra de R$ 4.041.000 com R$ 552.000 de tributos recuperáveis e R$ 384.000 não recuperáveis, frete de R$ 120.000 e venda de 80%; a certa é "(C) 5.860.800" (5.860.800 = 8.748.000 − 2.887.200)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q63]]
 
 ⚠️ **Venda de itens gerados durante os testes** do imobilizado (antes de ele estar em condições de operar, ex.: peças-piloto produzidas no teste de uma máquina) **não abate o custo do imobilizado** — o produto da venda e o custo desses itens vão para o **resultado**, mensurado pelas regras do CPC 16 (Estoques), não pelo CPC 27.
 
@@ -1217,7 +1237,7 @@ Venda com prejuízo     D Caixa / C (−) Ações em Tesouraria / D Reserva LVAT
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
     
 ## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 **Passivo de prazo ou valor incertos.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
 
@@ -1244,6 +1264,11 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
 | **Provável** (>50%) | **SIM** | SIM |
 | **Possível** | NÃO | SIM |
 | **Remota** | NÃO | NÃO |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q65 (gab. B · preliminar)
+> **Trecho usado:** "Provável (>50%) | SIM | SIM"
+> **Como cobrou:** cálculo — quatro processos com probabilidades provável e possível entre 2024 e 2025; a certa é "(B) Resultado positivo de 2.400.000 e um saldo de 9.600.000"
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q65]]
 
 Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) quanto do **ativo**: ativo contingente só é **reconhecido** quando **praticamente certo**; quando apenas **provável**, só se divulga; possível/remoto nem isso.
 

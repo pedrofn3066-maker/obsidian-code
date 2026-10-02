@@ -149,7 +149,7 @@ O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da re
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 0] [peso:: 14.0] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 14.0] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
 
@@ -164,12 +164,22 @@ A regressão linear simples estima **como Y varia em função de X**, <mark clas
 - β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).
 - α (linear) = ȳ − β·x̄ — a reta sempre passa pelo ponto (x̄, ȳ), a média das duas variáveis.
 
-**Coeficiente de determinação (R²)** — mede **quanto da variação de Y o modelo explica**, de 0 a 1 (ou 0% a 100%): **R² = SQM/SQT**, soma dos quadrados do modelo dividida pela soma dos quadrados totais (SQT = SQM + SQR, sendo SQR a soma dos quadrados dos resíduos — o que o modelo **não** explica). R² = 1 → ajuste perfeito, todos os pontos na reta; R² = 0 → o modelo não explica nada da variação de Y. Numa regressão **simples** (uma só variável X), R² = r² (o quadrado do coeficiente de correlação de Pearson).
+**Coeficiente de determinação (R²)** — mede **<mark class="prova" style="background:rgba(0,170,170,0.28)">quanto da variação de Y o modelo explica</mark>**, de 0 a 1 (ou 0% a 100%): **R² = SQM/SQT**, soma dos quadrados do modelo dividida pela soma dos quadrados totais (SQT = SQM + SQR, sendo SQR a soma dos quadrados dos resíduos — o que o modelo **não** explica). R² = 1 → ajuste perfeito, todos os pontos na reta; R² = 0 → o modelo não explica nada da variação de Y. Numa regressão **simples** (uma só variável X), R² = r² (o quadrado do coeficiente de correlação de Pearson).
 
 > [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
 > **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
 >
 > **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "mede quanto da variação de Y o modelo explica"
+> **Como cobrou:** interpretação de modelo — regressão com R² = 0,92 e erro padrão de R$ 10.000,00; o gabarito é "(D) Como as vendas declaradas estão dentro de dois erros padrão da estimativa, o auditor deve aceitar o valor sem realizar testes adicionais" (por eliminação); (B) chama de outlier um resíduo de 1 erro padrão, (C) inverte X e Y, (E) erra o r (≈ 0,96)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
+> **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
+> **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
 
 ### Análise Bidimensional: Outros Temas
 - [ ] status [dom:: 0] [peso:: 2]
@@ -335,6 +345,11 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
 | **Uniforme discreta** | todos os valores de a a b **igualmente prováveis** | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar)
+> **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
+> **Como cobrou:** cálculo — Poisson com média de 10 processos por turno e filtro de 20% de urgentes (exatamente três processos, dois urgentes); a certa é "(C) 16 × e^−10" (P(N=3) × C(3,2)·0,2²·0,8)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]]
+
 (q = 1-p em todas as linhas que usam q.)
 
 **Poisson como limite da Binomial:** quando n é muito grande e p é muito pequeno (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
@@ -422,8 +437,13 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 **A ideia central:** parte de uma afirmação sobre um parâmetro populacional (**H0**) e usa os dados de uma amostra para decidir se há evidência estatística suficiente para **rejeitá-la**.
 
-**H0 (hipótese nula):** a afirmação testada, assumida verdadeira até prova em contrário — geralmente vem com "=", "≤" ou "≥".
+**H0 (hipótese nula):** <mark class="prova" style="background:rgba(0,170,170,0.28)">a afirmação testada, assumida verdadeira até prova em contrário</mark> — geralmente vem com "=", "≤" ou "≥".
 **H1 (hipótese alternativa):** o que se aceita **se** H0 for rejeitada — é a negação de H0, com "≠", "<" ou ">".
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q22 (gab. E · preliminar)
+> **Trecho usado:** "a afirmação testada, assumida verdadeira até prova em contrário"
+> **Como cobrou:** conceito — H0 do teste "no máximo, 2 segundos"; "(A) A hipótese nula deve ser definida como o tempo médio de resposta sendo maior do que 2 segundos" inverte H0; a certa é "(E) O Erro Tipo I ocorreria se o auditor concluísse que o sistema é lento… quando na verdade o sistema opera dentro do tempo prometido"
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q22]]
 
 **Tipos de teste, conforme H1** (a palavra do enunciado que define o tipo):
 

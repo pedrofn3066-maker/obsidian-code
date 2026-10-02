@@ -152,20 +152,25 @@ O orçamento público pode ser analisado sob múltiplos ângulos simultâneos:
 - **Técnico/administrativo (ou contábil)**: instrumento de planejamento, execução e controle da gestão, com classificações e técnicas padronizadas (função, natureza da despesa, programas).
 
 #### Técnicas/Espécies Orçamentárias (Orçamento Programa, Tradicional, Participativo, Base Zero, etc)
-- [ ] status [dom:: 3.5] [peso:: 2]
+- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1454?indice=1&materia=4226)
 
 - **Orçamento Tradicional (clássico)**: técnica mais antiga; foco nos **meios/objetos de gasto** (o que se compra — pessoal, material), sem vínculo com objetivos ou metas de governo; elaboração tipicamente **incremental**, partindo do valor do exercício anterior.
 - **Orçamento de Desempenho (*performance budget*)**: evolução do tradicional, com foco nas **realizações** (produtos e serviços entregues), buscando eficiência — mas ainda sem integração formal com um planejamento de médio/longo prazo.
 - **Orçamento-Programa**: técnica **oficialmente adotada no Brasil** (Decreto-Lei nº 200/1967, art. 16, e Lei nº 4.320/1964) — integra planejamento e orçamento por meio de uma estrutura programática (função, subfunção, **programa**, ação) vinculada a objetivos e metas. É a técnica vigente hoje, materializada no trinômio PPA/LDO/LOA.
 - **Orçamento Base Zero (OBZ)**: cada despesa deve ser **justificada do zero** a cada exercício, sem tomar como piso automático o valor já gasto no exercício anterior — contrapõe-se à lógica incremental do orçamento tradicional.
-- **Orçamento Participativo**: técnica em que a **população participa diretamente** das decisões de alocação de recursos, por audiências e consultas públicas — reforçado no plano legal pelo art. 48, parágrafo único, da LRF (incentivo à participação popular na elaboração e discussão do PPA, da LDO e da LOA).
+- **Orçamento Participativo**: técnica em que a **<mark class="prova" style="background:rgba(0,170,170,0.28)">população participa diretamente</mark>** das decisões de alocação de recursos, por audiências e consultas públicas — reforçado no plano legal pelo art. 48, parágrafo único, da LRF (incentivo à participação popular na elaboração e discussão do PPA, da LDO e da LOA).
 
 > [!tip]- Lupa: não confundir "participativo" (técnica) com "transparência" (princípio/instrumento de controle)
 > **A ideia em uma frase:** orçamento participativo é uma **técnica de elaboração** (a sociedade ajuda a decidir prioridades antes de o orçamento ser votado); os mecanismos de transparência da LRF (audiências públicas do art. 48-A, divulgação em tempo real) são **instrumentos de controle e publicidade** durante e depois da execução — coisas parecidas, mas de momentos e finalidades diferentes.
 
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]]: o PPA é exatamente onde a técnica de orçamento-programa se materializa em programas, objetivos e metas.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q24 (gab. C · preliminar)
+> **Trecho usado:** "técnica em que a população participa diretamente das decisões de alocação de recursos"
+> **Como cobrou:** conceito — orçamento participativo e valor público; a certa é "(C) busca ampliar a incorporação das preferências sociais no processo de alocação de recursos públicos"; as erradas atribuem consenso Executivo-Legislativo, eliminação de conflitos, substituição do planejamento ou fim de restrições orçamentárias
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q24]]
 
 
 
@@ -181,7 +186,7 @@ O orçamento público pode ser analisado sob múltiplos ângulos simultâneos:
 
 
 ### - Princípios Orçamentários
-- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 2]
 
 ![[Pasted image 20260815174827.png]]
 
@@ -207,6 +212,16 @@ D- **D**espesa.
 ⚠️ **Pegadinha:** despesa orçamentária depende de autorização legislativa — **exceto** as despesas urgentes e imprevistas, abertas por **créditos extraordinários**. Isso não fere a Universalidade; é a própria exceção que a norma prevê.
 
 **Exclusividade** — ver [[#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)|seção LOA]], art. 165 §8º: <mark style="background:#fff88f">a LOA não pode conter matéria estranha à previsão da receita e à fixação da despesa, salvo a autorização para créditos suplementares e operações de crédito por ARO.</mark>
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q68 (gab. D · preliminar)
+> **Trecho usado:** "a LOA não pode conter matéria estranha à previsão da receita e à fixação da despesa"
+> **Como cobrou:** conceito — LOA com dispositivo de reestruturação de carreira e receita pelo valor líquido; a certa é "(D) desrespeitam princípios orçamentários, mais especificamente os da exclusividade e do orçamento bruto"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q68]]
+
+> [!tip]- Lupa de prova: Exclusividade e orçamento bruto
+> **O padrão:** a banca junta duas violações num caso só (matéria estranha na LOA e receita pelo valor líquido); erro recente em DF:662 (orçamento bruto).
+> **A armadilha:** (E) "transparência e não vinculação da receita de impostos" e (C) "legalidade e não vinculação" trocam o par de princípios.
+> **Como resolver:** a nota cobre a exclusividade (DF:209); o princípio do orçamento bruto não está na nota (sugestão: /triar-inbox).
 
 **Não Vinculação — dois complementos ao mnemônico "iFOD"/GATES/CGU acima:**
 - É **permitida** a vinculação de receitas **próprias** geradas pelos impostos — a vedação atinge a receita do imposto em si, não as receitas próprias do ente decorrentes dele.
@@ -334,18 +349,23 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 
 
 ### LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964)
-- [ ] status [dom:: 2.5] [peso:: 2]
+- [ ] status [dom:: 2.5] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1465?indice=1&materia=4226)
 
 **Anexo de Riscos Fiscais (LDO):**
 **Inclui:**
-- passivos contingentes
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">passivos contingentes</mark>
 - riscos que possam afetar receitas ou despesas
 - providências a serem adotadas caso o risco se concretize
 <mark style="background:#ff4d4f">Não inclui:</mark>
 - despesas previsíveis
 - obrigações legais permanentes
 - eventos já incorporados ao planejamento orçamentário
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q59 (gab. B · preliminar)
+> **Trecho usado:** "Inclui: passivos contingentes; riscos que possam afetar receitas ou despesas; providências a serem adotadas caso o risco se concretize"
+> **Como cobrou:** literalidade — a certa é "(B) conterá Anexo de Riscos Fiscais, onde serão avaliados os passivos contingentes e outros riscos capazes de afetar as contas públicas"; (A) "metas bimestrais", (D) "ao final de um quadrimestre", (E) "despesas não obrigatórias de caráter eventual"
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q59]]
 
 
 ### LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)
@@ -372,10 +392,20 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 
 
 ## - Emendas
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 **EMENDAS INDIVIDUAIS IMPOSITIVAS**
-- **Não** podem ser utilizadas em despesa com pessoal e serviço da dívida
+- **Não** <mark class="prova" style="background:rgba(0,170,170,0.28)">podem ser utilizadas em despesa com pessoal e serviço da dívida</mark>
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q58 (gab. D · preliminar)
+> **Trecho usado:** "Não podem ser utilizadas em despesa com pessoal e serviço da dívida"
+> **Como cobrou:** troca de termo — a certa é "(D) emendas individuais impositivas poderão alocar recursos a Estados, ao Distrito Federal e a Municípios por meio de transferência especial ou transferência com finalidade definida, sendo vedada… a aplicação… no pagamento de despesas com pessoal"; (A) repete o art. 166, §3º, II, trocando as exclusões por "despesa de qualquer natureza"
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q58]]
+
+> [!tip]- Lupa de prova: Emendas — a distratora do art. 166, §3º
+> **O padrão:** a banca repete o texto do §3º, II, e troca o que é excluído da anulação de despesa (erro recente em DF:727, mesma distratora).
+> **A armadilha:** (A) "admitidos apenas os provenientes de anulação de despesa de qualquer natureza": a regra exclui dotações de pessoal, serviço da dívida e transferências tributárias constitucionais.
+> **Como resolver:** a nota lista as três exclusões do art. 166, §3º, II (DF:357-360) e diz que as individuais impositivas não podem ir para pessoal e serviço da dívida (DF:378).
 - **Não** integram cálculo da RCL para limites
 **Finalidade definida (recurso vinculado)**
 - Aplicação obrigatória em áreas de atuação da união
@@ -385,7 +415,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 - Aplicação obrigatória em área finalísticas de atuação do Executivo
 
 ## - Ciclo orçamentário
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
 
 > [!tip]- Lupa: as 4 fases e por que elas se sobrepõem
 > **A ideia em uma frase:** o ciclo orçamentário é a sequência de etapas pelas quais passa o orçamento, do planejamento ao controle — mas, na prática, **vários ciclos correm ao mesmo tempo**: enquanto se **executa** o orçamento do ano corrente, já se **elabora** o do ano seguinte e ainda se **controla/avalia** o do ano anterior. Não é uma linha reta que termina em dezembro; é um processo contínuo e superposto.
@@ -400,6 +430,11 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > **Trecho usado:** "Controle e avaliação: concomitante às demais fases (não é só o último passo) — controle interno, de cada Poder, e externo"
 > **Como cobrou:** conceito — V/F com quatro itens (gab. B: V, F, F, V). É verdadeiro que "a fase de controle e avaliação… compreende a fiscalização exercida pela própria administração, pelos órgãos de controle externo e pela participação social"; é falso que "o ciclo orçamentário federal coincide rigorosamente com o ano civil, impedindo que a vigência de qualquer programa ou crédito se estenda para exercícios posteriores" (a nota adverte contra tratar o ciclo como linear e fechado no exercício).
 > **Lastro:** PDF p. 6 · [[IBAM 2025 - Mauá - AFTM#Q35]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q57 (gab. E · preliminar)
+> **Trecho usado:** "os projetos vão à Comissão mista permanente de Senadores e Deputados (art. 166, § 1º)"
+> **Como cobrou:** prazo/número — a certa é "(E) … projeto da Lei de Diretrizes Orçamentárias até 15 de abril e o projeto da Lei Orçamentária Anual até 31 de agosto, sendo avaliados inicialmente por Comissão Mista de Senadores e Deputados"; (A) 30 de abril e 15 de agosto; (B) inverte LOA e LDO
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q57]]
 
 **Nomenclatura alternativa (cobrada por sinônimo):** parte da doutrina chama as mesmas 4 fases de **elaboração → aprovação → execução → controle**; outra parte desdobra a execução em **programação financeira** + **execução propriamente dita**, chegando a 5 fases. Não há um número "oficial" na CF ou na Lei 4.320 — o examinador costuma testar se você reconhece a mesma fase sob nomes diferentes, não a contagem exata.
 
@@ -431,6 +466,16 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > **O padrão:** pergunta "qual está correta" sobre o orçamento municipal e põe a regra certa (uma exceção à não afetação) ao lado de alternativas que trocam uma vedação pela outra. (padrão de 1 prova, não confirmado)
 > **A armadilha:** a "(C)" nega à LOA algo que a nota diz que ela pode: o art. 165, § 8º tira da exclusividade a abertura de créditos suplementares e a contratação de operações de crédito, inclusive por antecipação de receita.
 > **Como resolver:** separe as duas vedações como a nota separa: Exclusividade (art. 165, § 8º) e Não afetação de imposto (art. 167, IV). Na segunda, ensino e saúde estão na lista taxativa de exceções — por isso a "(D)" fecha.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q56 (gab. E · preliminar)
+> **Trecho usado:** "Exceções taxativas: repartição constitucional (arts. 158 e 159), saúde (art. 198, § 2º), educação (art. 212), administração tributária (art. 37, XXII)"
+> **Como cobrou:** rol — a certa é "(E) Não Vinculação da Receita de Impostos… ressalvadas, entre outras, a repartição de 25% do produto da arrecadação do ICMS do Estado aos Municípios, a destinação de recursos para serviços públicos de saúde, para o desenvolvimento do ensino e para realização de atividades da administração tributária"; (D) põe a ressalva da exclusividade dentro da proibição
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q56]]
+
+> [!tip]- Lupa de prova: Não afetação × exclusividade
+> **O padrão:** a banca mistura duas regras de nome parecido do art. 165-167 e troca a ressalva de uma pela outra (heading em 2 provas e erro recente em DF:302).
+> **A armadilha:** (D) "incluindo-se na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito": na exclusividade, essa autorização fica fora da proibição.
+> **Como resolver:** a nota diz que a exclusividade proíbe matéria estranha, salvo a autorização de créditos suplementares e operações de crédito (DF:209), e lista as exceções taxativas da não afetação (DF:421).
 
 **§ 1º — investimento plurianual:** nenhum investimento que ultrapasse um exercício financeiro pode começar sem estar no PPA (ou sem lei que o inclua), sob pena de **crime de responsabilidade** — é o mesmo dispositivo já citado no heading do PPA acima, agora do lado das vedações.
 **§ 3º — crédito extraordinário:** só para despesas **imprevisíveis e urgentes** (guerra, comoção interna, calamidade pública) — é a hipótese que dispensa até a prévia autorização legislativa (via medida provisória, art. 62).
@@ -849,7 +894,17 @@ Se a despesa empenhada for **anulada no próprio exercício**, o valor reverte �
 
 ### Dívida fundada e dívida flutuante (Lei 4.320)
 
-A <mark>dívida flutuante</mark> compreende (art. 92): (I) os **restos a pagar**, excluídos os serviços da dívida; (II) os **serviços da dívida a pagar**; (III) os **depósitos**; (IV) os **débitos de tesouraria**. A <mark>dívida fundada</mark> compreende os compromissos de **exigibilidade superior a 12 meses**, contraídos para atender a desequilíbrio orçamentário ou financeiro, ou a obras e serviços públicos (art. 98) (Lei 4.320, p. 19-20).
+A <mark>dívida flutuante</mark> compreende (art. 92): <mark class="prova" style="background:rgba(0,170,170,0.28)">(I) os **restos a pagar**, excluídos os serviços da dívida</mark>; (II) os **serviços da dívida a pagar**; (III) os **depósitos**; (IV) os **débitos de tesouraria**. A <mark>dívida fundada</mark> compreende os compromissos de **exigibilidade superior a 12 meses**, contraídos para atender a desequilíbrio orçamentário ou financeiro, ou a obras e serviços públicos (art. 98) (Lei 4.320, p. 19-20).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q61 (gab. E · preliminar)
+> **Trecho usado:** "A dívida flutuante compreende (art. 92): (I) os restos a pagar, excluídos os serviços da dívida"
+> **Como cobrou:** rol — a certa é "(E) A dívida flutuante compreende os restos a pagar, cujo registro deve ser feito por exercício e por credor, distinguindo-se as despesas processadas das não processadas"; (A) a (D) mexem nos arts. 36, 37, 71 e 73
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q61]]
+
+> [!tip]- Lupa de prova: Lei 4.320 — uma letra por artigo
+> **O padrão:** cada alternativa errada altera um artigo diferente da Lei 4.320; só a certa é do art. 92 (erro recente em DF:281).
+> **A armadilha:** (C) "por lei ou decreto" (o fundo especial só nasce por lei) e (D) "não será transferido para o exercício seguinte" (o saldo positivo é transferido).
+> **Como resolver:** a nota lista os quatro componentes da dívida flutuante (DF:852) e traz os arts. 71 e 73 sobre fundo especial (DF:286-293).
 
 ⚠️ Não confundir com a nomenclatura da LRF: lá, a dívida se chama **consolidada** (compromissos > 12 meses, art. 29, I, LC 101 — equivalente à fundada) e **mobiliária** (títulos emitidos). A Lei 4.320 usa fundada/flutuante; a LRF usa consolidada/mobiliária — bancas trocam os pares.
 
@@ -906,7 +961,7 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 # Bloco D:
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
@@ -1034,6 +1089,11 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 - A concessão, ampliação ou prorrogação de benefício tributário com renúncia exige: estimativa do impacto orçamentário-financeiro **no exercício de vigência e nos 2 seguintes**; atendimento à LDO; e <mark>pelo menos 1</mark> de duas condições: (I) demonstrar que a renúncia foi considerada na estimativa de receita da LOA e não afeta as metas fiscais; (II) medidas de compensação no mesmo período, por **aumento de receita** (elevação de alíquotas, ampliação da base, majoração ou criação de tributo ou contribuição).
 - §1º: a renúncia compreende anistia, remissão, subsídio, crédito presumido, isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo com redução discriminada de tributos ou contribuições e outros benefícios de tratamento diferenciado.
 - §2º: se a concessão decorrer da condição II, o benefício só <mark>entra em vigor</mark> quando implementadas as medidas de compensação.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q60 (gab. C · preliminar)
+> **Trecho usado:** "se a concessão decorrer da condição II, o benefício só entra em vigor quando implementadas as medidas de compensação"
+> **Como cobrou:** condição — a certa é "(C) A concessão de benefício de natureza tributária da qual decorra renúncia de receita deverá estar acompanhada de estimativa do impacto orçamentário-financeiro… e, se acompanhada de medidas de compensação, só entrará em vigor quando estas forem implementadas"; (A) troca impostos por "contribuições e taxas" e (D) tira a medida provisória
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q60]]
 - §3º: **não se aplica** (I) às alterações de alíquota do II, IE, IPI e IOF (art. 153, I, II, IV e V, da CF, na forma do §1º) e (II) ao cancelamento de débito de montante inferior ao custo de cobrança.
 
 | Termo (quadro "Se ligue" do PDF, p. 7) | O que é |

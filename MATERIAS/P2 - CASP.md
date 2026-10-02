@@ -85,7 +85,17 @@ prioridade: crítico
 
 Componente central da transparência contábil do setor público. Engloba as demonstrações contábeis **e** as notas explicativas — não é só o conjunto de demonstrações. Elaborado para atender **usuários em geral**, não uma necessidade específica de um grupo.
 
-**Usuários primários:** usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes. Outros usuários (analistas, mídia, agências de risco, entidades de auditoria) usam a informação, mas não é para eles que o RCPG é feito.
+**Usuários primários:** <mark class="prova" style="background:rgba(0,170,170,0.28)">usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes</mark>. Outros usuários (analistas, mídia, agências de risco, entidades de auditoria) usam a informação, mas não é para eles que o RCPG é feito.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q69 (gab. C · preliminar)
+> **Trecho usado:** "usuários de serviços e seus representantes (Legislativo) + provedores de recursos e seus representantes"
+> **Como cobrou:** exceção — a certa é "(C) a associação de moradores e o deputado estadual, pois representam, respectivamente, usuários dos serviços e o Poder Legislativo"; (A) inclui o banco de fomento como provedor e (D) usa a "prerrogativa de exigir relatórios específicos"
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q69]]
+
+> [!tip]- Lupa de prova: Usuários primários — o banco de fomento
+> **O padrão:** o caso põe um banco financiador ao lado de usuários de serviço e Legislativo (padrão de 1 prova, não confirmado).
+> **A armadilha:** (A) "provedor voluntário de recursos financeiros à entidade": parece usuário primário, mas não é o público para quem o RCPG é feito.
+> **Como resolver:** a nota lista os usuários primários e diz que analistas, mídia, agências de risco e entidades de auditoria usam a informação, mas o RCPG não é feito para eles (CASP:88).
 
 **Regime:** os RCPGs devem ser elaborados com base no **regime de competência** (Estrutura Conceitual, item 1.1). O CFC aplica esses conceitos no desenvolvimento das NBCs TSP e das demais disposições sobre elaboração e divulgação dos RCPGs.
 
@@ -661,7 +671,17 @@ Passivo contingente   D Controle de Passivos Contingentes (7.4.1) / C Execução
 Ativo contingente     D Atos Potenciais Ativos (7.1.1) / C Execução de Atos Potenciais Ativos (8.1.1)
 ```
 
-⚠️ **Ativo contingente exige um degrau a mais** que o passivo: mesmo **provável**, só divulga — a entrada só é reconhecida (deixa de ser contingente) quando **praticamente certa**. Assimetria idêntica à do CPC 25.
+⚠️ **Ativo contingente exige um degrau a mais** que o passivo: <mark class="prova" style="background:rgba(0,170,170,0.28)">mesmo **provável**, só divulga</mark> — a entrada só é reconhecida (deixa de ser contingente) quando **praticamente certa**. Assimetria idêntica à do CPC 25.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q70 (gab. E · preliminar)
+> **Trecho usado:** "Ativo contingente exige um degrau a mais que o passivo: mesmo provável, só divulga"
+> **Como cobrou:** cálculo — seis situações (provável, possível, remota, entrada provável, parcela própria de obrigação conjunta); a certa é "(E) R$ 2.230.500,00 de provisão, apenas"; (B) e (C) põem os R$ 433.000,00 no ativo
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]]
+
+> [!tip]- Lupa de prova: Ativo contingente "provável"
+> **O padrão:** o caso inclui uma ação do Estado a receber (entrada provável) para atrair a letra que lança o valor no ativo (erro recente em CASP:322).
+> **A armadilha:** (B) "R$ 2.230.500,00 de provisão e R$ 433.000,00 no ativo" e (C) "R$ 2.430.500,00… e R$ 433.000,00 no ativo".
+> **Como resolver:** a nota diz que ativo contingente exige um degrau a mais: mesmo provável, só divulga, e só é reconhecido quando praticamente certo (CASP:664).
 
 Se um passivo contingente antes possível/remoto se tornar **provável**, vira **provisão** no período da mudança de probabilidade.
 

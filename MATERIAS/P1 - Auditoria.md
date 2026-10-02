@@ -60,10 +60,17 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 > NBC TA 200 (R1), item 11 — <mark style="background:rgba(240, 200, 0, 0.2)">objetivos gerais do auditor independente</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante</mark>, independentemente de causada por fraude ou erro; (ii) emitir e apresentar relatório com base nas evidências, comunicando-se com a administração e o mercado conforme as normas exigirem.
   ⚠️ "Aumentar a confiança da sociedade e dos usuários da informação" é o objetivo da auditoria em si — banca costuma confundir isso com os objetivos gerais do auditor do item 11, que são só os dois acima.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q75 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar)
 > **Trecho usado:** "(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente de causada por fraude ou erro"
 > **Como cobrou:** exceção — a certa é "(D) I e III, apenas": o item III diz que a auditoria independente "busca obter segurança razoável para fundamentar sua conclusão acerca das demonstrações contábeis". O item II é o falso: "A auditoria independente tem como finalidade exclusiva identificar todas as fraudes praticadas pela administração da entidade".
 > **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q155]]
+> **Como cobrou (FCC 2026 · SEFAZ-CE · Q75):** conceito — a certa é "(D) a responsabilidade primária pela prevenção e detecção de fraudes é da administração e dos responsáveis pela governança, cabendo ao auditor independente obter segurança razoável de que as demonstrações contábeis estão livres de distorções relevantes decorrentes de fraude ou erro"; (A) e (B) trocam o responsável primário
+> **Lastro (Q75):** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]]
+
+> [!tip]- Lupa de prova: NBC TA 240 — quem responde pela fraude
+> **O padrão:** a banca troca o responsável primário pela prevenção e detecção de fraudes (heading em 2 provas e erro recente em AUD:127).
+> **A armadilha:** (A) "a principal responsabilidade… é do auditor independente" e (B) "a auditoria interna e o conselho fiscal assumem… a responsabilidade primária".
+> **Como resolver:** a nota traz o objetivo do auditor (segurança razoável de que não há distorção relevante, por fraude ou erro); a atribuição primária à administração não está na nota (sugestão: /absorver-pdf da NBC TA 240).
 
 ## Auditoria Interna;
 - [ ] status [dom:: 3.5] [peso:: 2] [prova:: 1]
@@ -110,13 +117,18 @@ h) as orientações e as expectativas externadas pela administração aos audito
 i) o conhecimento da missão e objetivos estratégicos da entidade.
 
 ## - Planejamento de Auditoria Independente;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 #revisar/7dias [cad:: 7d] [prox:: 2026-08-28]
 >Vejam que a definição de **trabalho de auditoria inicial** envolve duas **possibilidades alternativas**:
 - OU as **Demonstrações** do ano anterior **não foram auditadas**;
 - OU foram **auditadas por auditor independente antecessor** (que também é definido pela Norma em questão).
 
 > A3. **O auditor pode optar por discutir esses elementos do planejamento com a administração da entidade, de forma a facilitar a condução e o gerenciamento do trabalho de auditoria** (por exemplo, coordenar alguns dos procedimentos de auditoria planejados com o trabalho do pessoal da entidade). Apesar de normalmente essas discussões ocorrerem, a estratégia global de auditoria e o plano de auditoria continuam sendo de responsabilidade do auditor. Na discussão de temas incluídos na estratégia global de auditoria ou no plano de auditoria deve-se atentar para não comprometer a eficácia dessa auditoria. Por exemplo, a discussão com a administração da natureza e da época de procedimentos de auditoria detalhados pode comprometer a eficácia da auditoria ao tornar tais procedimentos demasiadamente previsíveis.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q74 (gab. C · preliminar)
+> **Trecho usado:** "O auditor pode optar por discutir esses elementos do planejamento com a administração da entidade"
+> **Como cobrou:** conceito — a certa é "(C) o planejamento adequado auxilia o auditor na identificação tempestiva de problemas potenciais, na adequada alocação de recursos e na realização eficaz e eficiente da auditoria"; (E) diz que o auditor "não deve discutir aspectos do planejamento com a administração"
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q74]]
 
 
 ## - Documentação de Auditoria/Papéis de Trabalho.
@@ -301,7 +313,7 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 
 
 ## - Fraude e Erro;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 A hipótese de Cressey (1953), também é conhecida como triângulo de fraude, contempla 03 dimensões do comportamento fraudulento: a **pressão**, a **oportunidade** e a **racionalização**.
 A **pressão**, também conhecida como <u>motivação OU <font color="#c0504d">INCENTIVO</font></u>, preceitua a existência de problemas financeiros que não podem ser compartilhados;
