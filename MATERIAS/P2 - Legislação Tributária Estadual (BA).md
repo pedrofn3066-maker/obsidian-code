@@ -496,7 +496,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 > - Transição do ICMS para o IBS (callout "EC 132/2023" já na nota): mesma data de 2033 da revogação pela LC 214/2025.
 
 ## - Lei Complementar nº 105/2001
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 Art. 1º — as instituições financeiras conservam sigilo em suas operações ativas e passivas e serviços prestados. § 1º considera instituição financeira, para os efeitos desta Lei: bancos de qualquer espécie; distribuidoras e corretoras de valores mobiliários e de câmbio; sociedades de crédito, financiamento e investimento; sociedades de crédito imobiliário; administradoras de cartão de crédito; sociedades de arrendamento mercantil; administradoras de mercado de balcão organizado; cooperativas de crédito; associações de poupança e empréstimo; bolsas de valores e de mercadorias e futuros; entidades de liquidação e compensação; e outras que o CMN assim considerar. § 2º as empresas de <mark>factoring</mark> se equiparam às instituições financeiras para os efeitos desta Lei. *(LC 105/2001, art. 1º, caput e §§ 1º-2º, p. 1)*
 
@@ -552,10 +552,11 @@ Art. 6º — <mark class="prova" style="background:rgba(0,170,170,0.28)">as auto
 > [!quote]- Texto literal: Art. 6º, caput (LC 105/2001)
 > Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
 
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q11 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
 > **Trecho usado:** "as autoridades e os agentes fiscais tributários da União, Estados, DF e Municípios só podem examinar documentos, livros e registros de instituições financeiras"
-> **Como cobrou:** literalidade — o item IV, falso, diz que "a prerrogativa de acesso a informações bancárias sem autorização judicial é exclusiva da Receita Federal do Brasil, não se estendendo aos Fiscos estaduais e municipais".
-> **Lastro:** Caderno tipo 3, p. 19 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
+> **Q11 (SEFAZ-CE, 2026) — como cobrou:** literalidade — soma de quatro afirmativas (gab. C: II e III): a II repete o art. 6º (processo administrativo ou procedimento fiscal em curso e exame indispensável) e a III o art. 1º, §2º (factoring obedece às normas das instituições financeiras); a I troca o CMN e o BCB pela AMBIMA e a IV nega ao BCB o sigilo, que não lhe pode ser oposto (art. 2º, §1º)
+> **Q39 (Bragança Paulista, 2026) — como cobrou:** literalidade — o item IV, falso, diz que "a prerrogativa de acesso a informações bancárias sem autorização judicial é exclusiva da Receita Federal do Brasil, não se estendendo aos Fiscos estaduais e municipais".
+> **Lastro:** Q11: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q11]] · Q39: Caderno tipo 3, p. 19 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
 
 > [!tip]- Lupa: os dois requisitos cumulativos do art. 6º
 > **A ideia:** o art. 6º dá ao Fisco acesso direto às contas bancárias do contribuinte, sem passar pelo Judiciário — mas só sob duas condições que têm de estar presentes **ao mesmo tempo**.

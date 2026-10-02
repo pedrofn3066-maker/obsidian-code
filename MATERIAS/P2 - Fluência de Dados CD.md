@@ -96,7 +96,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 
 ## -  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
  **ILM (Information Lifecycle Management)**, ou **Gestão do Ciclo de Vida da Informação**, é um conjunto de políticas, processos e tecnologias usados para gerenciar as informações (dados) ao longo de todo o seu ciclo de vida – desde a criação até a destruição. O ILM busca garantir que os dados sejam armazenados, acessados e descartados de forma eficiente, segura e em conformidade com regulamentos e políticas organizacionais.
 
@@ -137,6 +137,11 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 | **Redução de Dimensionalidade** | Simplificação de conjuntos de dados reduzindo o número de variáveis.                                                 | Usar para melhorar a performance e a interpretabilidade de modelos.                                                                     | Reduz a complexidade do modelo, <mark style="background:#fff88f">prevenindo overfitting.</mark> | PCA (Análise de Componentes Principais) para reduzir variáveis de entrada.            |
 | **Remoção de Outliers**         | Identificação e eliminação de valores anômalos que distorcem a análise.                                              | Usar quando outliers prejudicam a precisão do modelo ou análise.                                                                        | Melhora a precisão dos modelos e a qualidade da análise.                                        | Remoção de valores de temperatura extremamente altos/baixos que são erros de medição. |
 **1.5 Tipos de Dados Ausentes**
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q61 (gab. B · preliminar)
+> **Trecho usado:** "Anonimização: Remoção ou substituição de informações identificáveis para proteger a privacidade."
+> **Como cobrou:** conceito — a certa é "(B) anonimização de dados, desde que a reversão não possa ser realizada por meios técnicos razoáveis disponíveis"; a (C) chama de pseudonimização o que não permite reidentificação, a (A) é criptografia reversível, a (D) bloqueio e a (E) compartilhamento
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q61]]
 
 |Tipo de Dados Ausentes|Características|Métodos Recomendados|Exemplos|
 |---|---|---|---|
@@ -192,7 +197,12 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 
 #### Engenheiro de dados × cientista de dados
 
-<mark style="background:#fff88f">Engenheiro de dados</mark>: projeta, implementa e mantém **pipelines de dados**, processos de integração, mecanismos de armazenamento e disponibilização de informações (item CORRETO). Desenvolve e otimiza pipelines que movem informações de múltiplas fontes para bancos de dados, data warehouses ou plataformas em nuvem, garantindo dados limpos, confiáveis e acessíveis. Gerencia o processamento em escala (fluxos em tempo real e em lote) para dar suporte a análise, BI e aprendizado de máquina, e cria a infraestrutura que torna possível a análise avançada.
+<mark style="background:#fff88f">Engenheiro de dados</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">projeta, implementa e mantém</mark> **pipelines de dados**, processos de integração, mecanismos de armazenamento e disponibilização de informações (item CORRETO). Desenvolve e otimiza pipelines que movem informações de múltiplas fontes para bancos de dados, data warehouses ou plataformas em nuvem, garantindo dados limpos, confiáveis e acessíveis. Gerencia o processamento em escala (fluxos em tempo real e em lote) para dar suporte a análise, BI e aprendizado de máquina, e cria a infraestrutura que torna possível a análise avançada.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q68 (gab. A · preliminar)
+> **Trecho usado:** "Engenheiro de dados: projeta, implementa e mantém pipelines de dados, processos de integração, mecanismos de armazenamento e disponibilização de informações"
+> **Como cobrou:** conceito — a certa é "(A) é responsável por projetar, implementar e manter pipelines de dados"; as erradas dão ao engenheiro os papéis do cientista de dados (B), do auditor (C), do gestor financeiro (D) e do analista de visualização (E)
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q68]]
 
 ⚠️ **Erro que cometi:** confundi com o cientista de dados. **Elaborar modelos estatísticos preditivos e construir algoritmos de aprendizado de máquina para identificar padrões automaticamente** é atribuição do cientista de dados, não do engenheiro.
 
@@ -274,7 +284,7 @@ As **áreas de conhecimento** descrevem o escopo e o contexto de conjuntos de at
 **Redução -** Tenta reduzir o volume de dados sem provocar grandes alterações no resultado. Compressão de atributos e redução do número de dados.
 <mark style="background:rgba(240, 200, 0, 0.2)">Discretização</mark> – Faz parte do processo de redução, mas tem papel importante, especialmente com dados numéricos. <font color="#ff0000">Visa estabelecer valores discretos para variáveis contínuas.</font>
 ## Data Mining: fases do KDD (Knowledge Discovery in Databases)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 Processo de descoberta de conhecimento em bancos de dados (Navathe), em seis fases:
 
@@ -289,13 +299,14 @@ As quatro primeiras fases compõem o pré-processamento.
 
 ⚠️ Não confundir enriquecimento com fases vizinhas: seleção de amostras pertence à fase de seleção; deduplicação de registros pertence à limpeza; integração de bases diferentes é combinar dados de fontes distintas numa única base; tratamento de valores nulos é técnica de limpeza — nenhuma dessas é enriquecimento.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q70 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
 > **Trecho usado:** "Mineração de dados — identificação de padrões e relacionamentos (agrupamento, regressão, classificação, associação etc.)."
-> **Como cobrou:** conceito — V/F: o item diz que a mineração "consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" e é falso; a certa é "(E) V, F, V, F" (no PDF as alternativas C e E repetem essa sequência).
-> **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q28]]
+> **Q70 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(A) a identificação de grupos de contribuintes… por técnicas de agrupamento, enquanto tendências e projeções… por métodos estatísticos e modelos aplicados a séries históricas"; as erradas invertem agrupamento e projeção (C e D), exigem classificação supervisionada (B) ou dispensam métodos estatísticos (E)
+> **Q28 (Guarulhos, 2026) — como cobrou:** conceito — V/F: o item diz que a mineração "consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" e é falso; a certa é "(E) V, F, V, F" (no PDF as alternativas C e E repetem essa sequência).
+> **Lastro:** Q70: PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q70]] · Q28: PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q28]]
 
 > [!tip]- Lupa de prova: Mineração de dados: o que ela faz
-> **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado)
+> **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q70 cobrou o agrupamento (clusterização) de contribuintes em contraste com projeções e tendências.
 > **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" — a fase 5 é identificação de padrões e relacionamentos.
 > **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
 

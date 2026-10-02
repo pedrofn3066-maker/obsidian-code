@@ -241,6 +241,11 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 | Efetiva × potencial | efetiva: usufruído pelo contribuinte; potencial: serviço disponível, ainda que não utilizado |
 | Específico × divisível | específico: pode ser destacado em unidades autônomas; divisível: utilizável separadamente por cada usuário |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q77 (gab. D · preliminar)
+> **Trecho usado:** "Fato gerador | (i) exercício regular do poder de polícia ou (ii) utilização, efetiva ou potencial, de serviço público específico e divisível"
+> **Como cobrou:** conceito — a certa é "(D) taxas constituem contraprestação por um serviço público específico, enquanto impostos não possuem contraprestação direta"; a (B) e a (C) invertem a vinculação, a (A) inverte a compulsoriedade e a (E) restringe a taxa à União
+> **Lastro:** PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q77]]
+
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q86 (gab. D · preliminar)
 > **Trecho usado:** "Específico × divisível | específico: pode ser destacado em unidades autônomas; divisível: utilizável separadamente por cada usuário"
 > **Como cobrou:** jurisprudência — "Taxa de Pavimentação" apurada pela divisão do custo da obra pela testada; a certa é "(D) O tributo municipal em tese é eivado de inconstitucionalidade, pois serviços de pavimentação de vias e logradouros públicos possuem caráter geral, indivisível e destina-se à coletividade". A "(B)" vê poder de polícia e a "(C)" só admite a inconstitucionalidade se o proprietário fosse imune ou isento do IPTU.
@@ -528,7 +533,17 @@ O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do
 
 #### Anterioridade — CTN × CF (art. 104 × CF 150, III)
 
-O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104); a CF/88 a estendeu a **todos os tributos** (art. 150, III, "b" — exercício; "c" — 90 dias).
+O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104); a CF/88 a estendeu a **<mark class="prova" style="background:rgba(0,170,170,0.28)">todos os tributos</mark>** (art. 150, III, "b" — exercício; "c" — 90 dias).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q5 (gab. E · preliminar)
+> **Trecho usado:** "a CF/88 a estendeu a todos os tributos (art. 150, III, "b" — exercício; "c" — 90 dias)"
+> **Como cobrou:** cálculo — três leis publicadas em 1º/7/2024: a Lei 002 sobe a base em 10% e baixa a alíquota de 5% para 4% (1,10 × 4% = 4,4%), logo não majora e vale desde a publicação (E); a Lei 003 só cria obrigação acessória; as erradas aplicam 90 dias ou 1º/1/2025 à acessória, à Lei 002 e à Lei 001
+> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q5]]
+
+> [!tip]- Lupa de prova: Anterioridade: o que é tributo e o que é carga
+> **O padrão:** três leis hipotéticas em um só enunciado, e só uma majora tributo: alíquota (Lei 001), base com alíquota menor (Lei 002) e obrigação acessória (Lei 003). O heading também foi cobrado na Guarulhos Q89. (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** (A) e (C) aplicam 90 dias ou 1º de janeiro de 2025 à obrigação acessória; (B) ignora que a Lei 001 só entra em vigor em 1º/7/2025; (D) exige 1º de janeiro de 2025 para uma lei que não majora.
+> **Como resolver:** a anterioridade vale para tributos (trecho acima); confira se a lei cria ou majora tributo: 1,10 × 4% = 4,4% é menor que 5%. Que obrigação acessória fica fora é inferência, a nota não traz.
 
 | Exceção à anterioridade **anual** | Exceção à anterioridade **nonagesimal** |
 | --- | --- |
@@ -658,7 +673,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **A armadilha:** Guarulhos Q63 (E): "atribuição que não pode ser revogada por ato unilateral da pessoa jurídica de direito público que a tenha conferido, uma vez estabelecida", colada ao começo certo do art. 7º.
 > **Como resolver:** na linha "Revogação" da tabela: a atribuição das funções vale a qualquer tempo por ato unilateral do ente que conferiu (art. 7º, § 2º); a competência, essa, nunca se delega.
 
-⚠️ **Não é delegação** cometer a **pessoa de direito privado** o encargo ou a função de arrecadar tributos (art. 7º, §3º). Tributo cuja receita seja distribuída a outros entes fica na competência legislativa **daquele a que foi atribuído** (art. 6º, par. único).
+⚠️ **Não é delegação** cometer a **pessoa de direito privado** o encargo ou a função de arrecadar tributos (art. 7º, §3º). <mark class="prova" style="background:rgba(0,170,170,0.28)">Tributo cuja receita seja distribuída a outros entes fica na competência legislativa</mark> **daquele a que foi atribuído** (art. 6º, par. único).
 
 > [!quote]- Texto literal: Art. 7º e Art. 8º (CTN Guruja, p. 8)
 > Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do artigo 18 da Constituição.
@@ -670,6 +685,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
 >
 > Art. 8º O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q10 (gab. A · preliminar)
+> **Trecho usado:** "Tributo cuja receita seja distribuída a outros entes fica na competência legislativa daquele a que foi atribuído (art. 6º, par. único)"
+> **Como cobrou:** literalidade — a certa é "(A) a atribuição constitucional de competência tributária compreende a competência legislativa plena… que não se transferirá, mesmo nos casos de tributos cuja receita seja distribuída"; as erradas tornam indelegáveis arrecadar e fiscalizar (B e C), dão à União o IBS não exercido (D) e fixam carência de 180 dias para revogar a atribuição (E)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q10]]
 
 #### Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -726,7 +746,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 ## Legislação Tributária;   
 ### Fontes da legislação tributária (arts. 96 a 100 do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 *(CTN comentado, Guruja, p. 40–42)*
 
@@ -765,6 +785,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > II - as decisões a que se refere o inciso II do artigo 100 quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;
 > III - os convênios a que se refere o inciso IV do artigo 100 na data neles prevista.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q12 (gab. B · preliminar)
+> **Trecho usado:** "V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas"
+> **Como cobrou:** literalidade — item III (certo; gab. B: II e III): somente a lei pode cominar penalidades; o item I erra ao dizer que a lei de infrações se interpreta "sempre" da maneira mais favorável ao acusado (o art. 112 vale só em caso de dúvida)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
+
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q51 (gab. B · preliminar)
 > **Trecho usado:** "Art. 97, II: a atualização monetária da base de cálculo não é majoração de tributo"
 > **Como cobrou:** literalidade — a certa é "(B) A majoração de um tributo, para ser válida, deve ser estabelecida por lei, sendo que a modificação da base de cálculo que importe em torná-lo mais oneroso é equiparada à majoração, salvo a mera atualização monetária da base de cálculo, que pode ser realizada por decreto". A "(D)" diz que a atualização por decreto "constitui majoração indireta".
@@ -791,7 +816,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 
 ### VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 tec resumo:
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 ![[Pasted image 20260821145018.png|832]]
@@ -807,6 +832,11 @@ tec resumo:
 
 > Art. 144. O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
 > Art. 106. A lei aplica-se a ato ou fato pretérito: [...] II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q12 (gab. B · preliminar)
+> **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração."
+> **Como cobrou:** literalidade — item II (certo; gab. B: II e III): a lei aplica-se a ato pretérito não definitivamente julgado quando deixe de defini-lo como infração
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - As decisões do **CARF** <mark>não são</mark> "práticas reiteradamente observadas e aceitas pelas autoridades administrativas" do art. 100, III, do CTN (STJ, 2ª T., AREsp 2.554.882/SP, 21/5/2024, Info 814). — *Resumo Jurisp. Trib., p. 40*
@@ -2121,12 +2151,12 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 208-C, I remete expressamente ao art. 151, III, do próprio CTN (impugnação suspende a exigibilidade).
 
 ### Disposições Finais e Transitórias (arts. 209 a 218 do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 *(CTN comentado, Guruja, p. 88–90; captura 20/09)*
 
 - **Art. 209:** "Fazenda Pública", quando empregada na Lei <mark>sem qualificação</mark>, abrange a da União, dos Estados, do DF e dos Municípios.
-- **Art. 210:** os prazos da Lei ou da legislação tributária são <mark>contínuos</mark>; <mark>exclui-se o dia de início e inclui-se o de vencimento</mark>. Parágrafo único: só se iniciam ou vencem em <mark>dia de expediente normal</mark> na repartição em que corra o processo ou deva ser praticado o ato.
+- **Art. 210:** <mark class="prova" style="background:rgba(0,170,170,0.28)">os prazos da Lei ou da legislação tributária são</mark> <mark>contínuos</mark>; <mark>exclui-se o dia de início e inclui-se o de vencimento</mark>. Parágrafo único: só se iniciam ou vencem em <mark>dia de expediente normal</mark> na repartição em que corra o processo ou deva ser praticado o ato.
 - **Art. 211:** o Conselho Técnico de Economia e Finanças, do Ministério da Fazenda, presta assistência técnica aos governos estaduais e municipais para a aplicação uniforme da Lei. ⚠️ Comentário do PDF: o Conselho **não existe mais** na estrutura atual do Ministério; o artigo é registro histórico da preocupação com a segurança jurídica e a uniformidade de aplicação.
 - **Art. 212:** os Poderes Executivos federal, estaduais e municipais expedem, por decreto, em até <mark>90 dias</mark> da entrada em vigor da Lei, a **consolidação em texto único** da legislação de cada tributo, repetindo a providência até <mark>31 de janeiro de cada ano</mark>.
 - **Arts. 213 a 216:** ⚠️ dispositivos de época, sem uso hoje. **Art. 213** (convênio entre Estados da mesma região geoeconômica para alíquota uniforme do imposto do art. 52) e seu parágrafo único (Municípios, alíquota do art. 60): as seções desses impostos foram <mark>inteiramente revogadas</mark>; com a CF/88 os benefícios do ICMS passaram ao CONFAZ (LC 24/75) e a ideia de regiões geoeconômicas foi substituída pelo pacto federativo nacional. **Art. 214** (convênios para excluir ou limitar o imposto na exportação): hoje a exportação é imune por **CF/88, art. 155, § 2º, X, "a"**. **Arts. 215 e 216**: transitórios de **1967** (reajuste da alíquota do art. 52 por lei estadual; medidas do art. 21 da EC 18/1965).
@@ -2174,11 +2204,17 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — a Q122 (errada em 20/09) tinha na alternativa C a contagem invertida; a regra própria da LC 227 continua pendente lá.
 > - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]] — o art. 208, capturado junto, foi para esse heading.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q159 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q2 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q159 (gab. D · preliminar)
 > **Trecho usado:** "Art. 210: os prazos da Lei ou da legislação tributária são contínuos; exclui-se o dia de início e inclui-se o de vencimento. Parágrafo único: só se iniciam ou vencem em dia de expediente normal"
-> **Como cobrou:** literalidade — pela Lei Municipal nº 5.420/1999, que repete o art. 210 do CTN; a certa é "(D) de forma contínua, excluindo-se o dia do início e incluindo-se o do vencimento, observando-se que o prazo somente se inicia e vence em dia de expediente normal no órgão competente". A "(A)" inverte a exclusão ("incluindo-se o dia da ciência e excluindo-se obrigatoriamente o dia do vencimento"); a "(C)" e a "(E)" trocam a contagem contínua por "dias corridos" ou "exclusivamente em dias úteis".
-> **Lastro:** PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q159]]
+> **Q2 (SEFAZ-CE, 2026) — como cobrou:** literalidade — a certa é "(A) no próprio CTN ou na legislação tributária serão contínuos"; as erradas acrescentam "salvo disposição de lei em contrário" (B), dias úteis (E) ou separam o CTN da legislação tributária (C e D)
+> **Q159 (Guarulhos, 2026) — como cobrou:** literalidade — pela Lei Municipal nº 5.420/1999, que repete o art. 210 do CTN; a certa é "(D) de forma contínua, excluindo-se o dia do início e incluindo-se o do vencimento, observando-se que o prazo somente se inicia e vence em dia de expediente normal no órgão competente". A "(A)" inverte a exclusão ("incluindo-se o dia da ciência e excluindo-se obrigatoriamente o dia do vencimento"); a "(C)" e a "(E)" trocam a contagem contínua por "dias corridos" ou "exclusivamente em dias úteis".
+> **Lastro:** Q2: PDF p. 2 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q2]] · Q159: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q159]]
 > **Ponte:** a lupa "art. 210, contagem dos prazos", neste heading, já trata do erro de inverter a contagem.
+
+> [!tip]- Lupa de prova: CTN art. 210: o que a banca acrescenta à contagem
+> **O padrão:** duas provas cobram o art. 210 pela literalidade: a Guarulhos Q159, pela lei municipal que o repete, e a FCC 2026 SEFAZ-CE Q2, direto no CTN. (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** a errada acrescenta "salvo disposição de lei em contrário" (B) ou troca por dias úteis (E), e separa o CTN da legislação tributária (C e D).
+> **Como resolver:** o art. 210 vale para os dois: prazos contínuos, exclui-se o dia de início e inclui-se o de vencimento (a lupa "art. 210" deste heading traz o passo a passo).
 
 ### Art. 37, XXII (CF/88): as administrações tributárias
 - [ ] status [dom:: 0] [peso:: 3]
@@ -3818,7 +3854,7 @@ Efeitos da exclusão de ofício *(art. 84)*:
 
 
 ### Da Fiscalização e das Penalidades (Res. CGSN 140, arts. 85 a 99)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 **Fiscalização** *(art. 85, p. 85–86)*
 
@@ -3829,11 +3865,16 @@ Efeitos da exclusão de ofício *(art. 84)*:
 
 **AINF e lançamento** *(arts. 87 a 92, p. 87–91)*
 
-- O **AINF** (Auto de Infração e Notificação Fiscal), emitido pelo **Sefisc**, é o <mark>documento único de autuação</mark> para inadimplemento de obrigação **principal**; para obrigações **acessórias** usam-se os documentos de cada ente (§2º). O AINF é lavrado <mark>sempre com o CNPJ da matriz</mark> e considera a receita de <mark>todos</mark> os estabelecimentos (§§3º e 4º). A competência para autuar obrigação acessória é <mark>privativa</mark> do ente perante o qual ela devia ser cumprida, e a multa é do ente autuante (§§5º a 7º). O PDF marca como cobrado: FGV 2023 (Q. 2590868). *(p. 87)*
+- O **AINF** (Auto de Infração e Notificação Fiscal), emitido pelo **Sefisc**, é o <mark>documento único de autuação</mark> para inadimplemento de obrigação **principal**; para obrigações **acessórias** usam-se os documentos de cada ente (§2º). O AINF é lavrado <mark>sempre com o CNPJ da matriz</mark> e considera a receita de <mark>todos</mark> os estabelecimentos (§§3º e 4º). A competência para autuar obrigação acessória é <mark>privativa</mark> do ente perante o qual ela devia ser cumprida, <mark class="prova" style="background:rgba(0,170,170,0.28)">e a multa é do ente autuante</mark> (§§5º a 7º). O PDF marca como cobrado: FGV 2023 (Q. 2590868). *(p. 87)*
 - ⚠️ Os débitos resultantes das informações da Defis, da DASN-Simei ou do PGDAS-D <mark>estão constituídos</mark>, sendo <mark>vedado o lançamento de ofício</mark>. *(§8º, redação de 2025)*
 - O valor do AINF é pago por **DAS** (art. 90).
 - **Presunções** *(art. 91)*: aplicam-se <mark>todas</mark> as presunções de omissão de receita da legislação dos tributos do Simples; a tributação prévia por estimativa não dispensa a apuração da base real nem a emissão de documento fiscal (salvo prerrogativas do MEI).
 - **Omissão de receita de origem não identificável**, com atividades de ICMS e ISS *(art. 92)*: autua-se pela <mark>maior das alíquotas</mark> da faixa de enquadramento entre as tabelas aplicáveis; se iguais, pela tabela com a maior alíquota na última faixa; a parte não federal é rateada entre Estados, DF e Municípios pelos percentuais de ICMS e ISS.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q3 (gab. C · preliminar)
+> **Trecho usado:** "O AINF é lavrado sempre com o CNPJ da matriz e considera a receita de todos os estabelecimentos (§§3º e 4º)"
+> **Como cobrou:** literalidade — soma de quatro afirmativas verdadeiras (gab. C): ação fiscal por estabelecimento com a receita de todos e AINF com o CNPJ da matriz (I); competência privativa para autuar obrigação acessória, com os documentos de cada ente (II); multa do ente autuante (III); AINF como documento único de autuação da obrigação principal (IV)
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q3]]
 
 **Infrações e multas** *(arts. 93 a 99, p. 91–95)*
 
@@ -4229,7 +4270,7 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 
 
 ### 2. Imposto sobre Serviços - ISS
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
 Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas não sobre leasing operacional.
 > RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
@@ -4266,13 +4307,14 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
     - Serviço **não previsto na Lei**
         - **ICMS** sobre serviços + mercadorias
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q97 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q14 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q97 (gab. E · preliminar)
 > **Trecho usado:** "Serviço previsto na Lei · Sem ressalvas: ISS sobre serviços + mercadorias · Com ressalvas: ICMS sobre mercadorias e ISS sobre serviços"
-> **Como cobrou:** exceção — a certa é "(E) A incidência do ISSQN afasta a cobrança do ICMS sobre os serviços expressamente previstos em lei, ainda que envolvam o fornecimento de mercadorias, salvo nos casos em que a própria norma legal ressalve expressamente a incidência do imposto estadual sobre os bens fornecidos". A "(B)" e a "(D)" usam "exclusivamente" para reparo de veículos, bufê e obras de construção civil.
-> **Lastro:** PDF p. 9 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]]
+> **Q14 (SEFAZ-CE, 2026) — como cobrou:** exceção — a certa é "(A) obras de arte sob encomenda" (item 40.01, sem ressalva); as erradas são itens da lista que só afastam o ICMS com material fornecido pelo tomador: ourivesaria e lapidação (B), instalação e montagem de máquinas (C), alfaiataria e costura (D), colocação de assoalhos e gesso (E)
+> **Q97 (Guarulhos, 2026) — como cobrou:** exceção — a certa é "(E) A incidência do ISSQN afasta a cobrança do ICMS sobre os serviços expressamente previstos em lei, ainda que envolvam o fornecimento de mercadorias, salvo nos casos em que a própria norma legal ressalve expressamente a incidência do imposto estadual sobre os bens fornecidos". A "(B)" e a "(D)" usam "exclusivamente" para reparo de veículos, bufê e obras de construção civil.
+> **Lastro:** Q14: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q14]] · Q97: PDF p. 9 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]]
 
 > [!tip]- Lupa de prova: ISS × ICMS: a ressalva do subitem
-> **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado)
+> **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q14 repetiu o padrão com cinco itens da lista: um sem ressalva (certo) e quatro com a ressalva do material do tomador.
 > **A armadilha:** (B) "a totalidade de suas receitas tributadas exclusivamente pelo ISSQN, sendo vedada a cobrança de ICMS sobre as peças e alimentos fornecidos"; (D) as mercadorias produzidas fora do local "ficam sujeitas exclusivamente ao ISSQN"; (A) incidência "apenas sobre serviços que constituam a atividade econômica principal".
 > **Como resolver:** serviço previsto na lei, sem ressalva: ISS sobre serviços e mercadorias; com ressalva: ICMS sobre as mercadorias e ISS sobre os serviços. O ISS incide ainda que o serviço não seja a atividade preponderante do prestador; na nota, o bufê é ISS e a alimentação fornecida é ICMS.
 

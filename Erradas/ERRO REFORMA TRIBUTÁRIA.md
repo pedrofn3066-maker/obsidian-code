@@ -64,7 +64,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > **Revisão Ativa:** princípios do processo administrativo tributário do IBS :: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé
 > **Pendência:** o prazo certo de intimação depende do texto da LC 227/26, que a nota ainda não tem.
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🟰 É a própria questão desta prova — a IBAM 2026 Guarulhos Q122 (gab. E, preliminar) é este registro: marcou D e o gabarito é E, como aqui; a prova resolvida traz a intimação após 10 dias (LC 214, art. 333, §2º), não 15; a Q160 (gab. E) cobrou a ciência dos atos na Lei municipal 5.420/1999 (art. 4º: pessoal, carta com AR, edital), não o prazo de intimação do IBS · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q160]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🟰 É a própria questão desta prova — a IBAM 2026 Guarulhos Q122 (gab. E, preliminar) é este registro: marcou D e o gabarito é E, como aqui; a prova resolvida traz a intimação após 10 dias (LC 214, art. 333, §2º), não 15; a Q160 (gab. E) cobrou a ciência dos atos na Lei municipal 5.420/1999 (art. 4º: pessoal, carta com AR, edital), não o prazo de intimação do IBS · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q160]] · a FCC 2026 SEFAZ-CE Q19 (gab. E, preliminar) cobra o art. 57 (sistema eletrônico do CGIBS) como a certa, o que aqui era o distrator (A) com o e-CAC · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]]
 
 - **Corrigindo o item:** A sociedade em conta de participação poderá optar pelo regime regular do IBS e da CBS, No entanto, caso ela não exerça essa opção, o ~~**sócio participante**~~ **sócio ostensivo** ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a ~~**sócios ostensivos**~~ **sócios participantes**.
 
@@ -93,7 +93,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:535`, `:537` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 São Vicente Q24 (gab. B) cobrou o art. 6º (não incidência: serviços de PF por relação de emprego, transferência entre estabelecimentos) e citou a doação com crédito (art. 5º); este cobra o fornecimento não oneroso a empregados (art. 5º, I, "b") · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q24]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 São Vicente Q24 (gab. B) cobrou o art. 6º (não incidência: serviços de PF por relação de emprego, transferência entre estabelecimentos) e citou a doação com crédito (art. 5º); este cobra o fornecimento não oneroso a empregados (art. 5º, I, "b") · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q24]]
 
 > [!question]- 21/09 08:34 · Reforma Tributária · — — Ordem de prevalência das desonerações
 > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -129,7 +129,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:538` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não é regra decisiva nas 5 provas absorvidas; a São Vicente Q34 só usa "partes relacionadas" como gatilho do valor de mercado (art. 12, §4º), sem cobrar o piso de 25% (art. 5º, §3º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não é regra decisiva nas 8 provas absorvidas; a São Vicente Q34 só usa "partes relacionadas" como gatilho do valor de mercado (art. 12, §4º), sem cobrar o piso de 25% (art. 5º, §3º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 
 > [!question]- 21/09 08:35 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) — Relação de controle
 > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -148,7 +148,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:539` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não aparece nas 5 provas absorvidas; a São Vicente Q34 só toca "partes relacionadas" como gatilho do valor de mercado, sem cobrar o conceito de controle (art. 5º, §5º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não aparece nas 8 provas absorvidas; a São Vicente Q34 só toca "partes relacionadas" como gatilho do valor de mercado, sem cobrar o conceito de controle (art. 5º, §5º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 
 > [!question]- 21/09 08:36 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) #3258362 — Imunidade nos fornecimentos do poder público
 > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -188,7 +188,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:577` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading (art. 10), outro dispositivo — a IBAM 2026 São Vicente Q38 (gab. C) cobrou o §1º, I (transporte iniciado no País: início) e trouxe as antecipações do §4º só como alternativa (A); este cobra o §7º (5 dias, débitos) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q38]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo heading (art. 10), outro dispositivo — a IBAM 2026 São Vicente Q38 (gab. C) cobrou o §1º, I (transporte iniciado no País: início) e trouxe as antecipações do §4º só como alternativa (A); a FCC 2026 SEFAZ-CE Q15 (gab. D, preliminar) cobrou o §2º (administração pública: o fato gerador é o pagamento) e trouxe o §4º (pagamento antecipado) só na alternativa (E); este cobra o §7º (5 dias, débitos) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q38]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q15]]
 
 > [!question]- 21/09 08:38 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) #3277646 — Base de cálculo: o transporte integra o valor da operação
 > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -210,7 +210,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:609-611` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q124 (gab. C, preliminar) cobrou a mesma regra: o valor da operação é o valor integral cobrado a qualquer título, inclusive juros, multas, seguros e transporte (art. 12, §1º), e a alternativa (D), errada, veda o transporte como este item; a São Vicente Q34 (gab. C) cobrou o valor de mercado (§4º) e usou o §1º e o §2º só como distratores (A), (B) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q124]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q124 (gab. C, preliminar) cobrou a mesma regra: o valor da operação é o valor integral cobrado a qualquer título, inclusive juros, multas, seguros e transporte (art. 12, §1º), e a alternativa (D), errada, veda o transporte como este item; a São Vicente Q34 (gab. C) cobrou o valor de mercado (§4º) e usou o §1º e o §2º só como distratores (A), (B) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q124]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 
 > [!question]- 21/09 08:39 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) #3289019 — Base de cálculo: valor de mercado entre partes relacionadas
 > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -231,7 +231,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:538`, `:536`, `:611` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q34 (gab. C) cobrou a mesma regra: a base é o valor de mercado na falta de valor da operação, sem valor determinado ou entre partes relacionadas (art. 12, §4º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q34 (gab. C) cobrou a mesma regra: a base é o valor de mercado na falta de valor da operação, sem valor determinado ou entre partes relacionadas (art. 12, §4º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 
 > [!question]- 21/09 16:58 · Reforma Tributária · Inéditas (AFRFB 2026) — Denominação errônea da defesa ou do recurso
 > Julgue o item conforme a LC 227/2026 (CGIBS):
@@ -279,7 +279,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md` (seção do processo administrativo do IBS) · LC 227/2026 no PDF `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading, outro dispositivo — a IBAM 2026 Guarulhos Q122 (gab. E, preliminar), a que o texto acima cita, cobrou o art. 55 (princípios do PAT do IBS) e usou o art. 57 (sistema eletrônico do CGIBS, não o e-CAC) só como distrator, na alternativa (A), com os prazos em dias úteis (art. 62) na (C); este cobra o art. 57 como a certa (E) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-CE Q19 (gab. E, preliminar) é este registro: marcou A, o gabarito é E, como aqui (art. 57, sistema eletrônico); a IBAM 2026 Guarulhos Q122 (gab. E, preliminar), que o texto acima cita, cobrou o art. 55 e usou o art. 57 só como distrator, com os prazos em dias úteis (art. 62) na (C) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]]
 
 > [!question]- 21/09 16:59 · Reforma Tributária · Inéditas (AFRFB 2026, #4036476) — Tempestividade suscitada em preliminar
 > Julgue o item conforme a LC 227/2026 (CGIBS):
@@ -321,7 +321,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md` (seção do processo administrativo do IBS) · LC 227/2026 no PDF `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q157 (gab. B, preliminar) cobrou a diligência de ofício na Lei municipal 5.420/1999 (art. 46: com prazo fixado e indeferimento das prescindíveis; art. 48, §2º: converter o julgamento em diligência) e a Q159 (gab. D) a contagem dos prazos da mesma lei (contínuos, exclui o início e inclui o vencimento, art. 2º); nenhuma cobrou o prazo de 20 dias úteis do art. 70 da LC 227 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q157]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q159]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q157 (gab. B, preliminar) cobrou a diligência de ofício na Lei municipal 5.420/1999 (art. 46: com prazo fixado e indeferimento das prescindíveis; art. 48, §2º: converter o julgamento em diligência) e a Q159 (gab. D) a contagem dos prazos da mesma lei (contínuos, exclui o início e inclui o vencimento, art. 2º); nenhuma cobrou o prazo de 20 dias úteis do art. 70 da LC 227 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q157]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q159]]
 
 > [!question]- 21/09 17:01 · Reforma Tributária · Inéditas (AFRFB 2026, #4036489) — Rito sumário: menor complexidade
 > Julgue o item conforme a LC 227/2026 (CGIBS):
@@ -536,7 +536,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]]
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1622`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 Guarulhos Q117 (gab. A, preliminar) cobrou o art. 2º, caput, da LC 227 (o que os entes fazem exclusivamente pelo CGIBS: regulamento único e uniformização da interpretação, arrecadação, compensação, retenção, distribuição e contencioso; CF art. 156-B, I a III); este cobra a competência da Diretoria Executiva sobre a legislação do IBS (art. 27, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q117]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 Guarulhos Q117 (gab. A, preliminar) cobrou o art. 2º, caput, da LC 227 (o que os entes fazem exclusivamente pelo CGIBS: regulamento único e uniformização da interpretação, arrecadação, compensação, retenção, distribuição e contencioso; CF art. 156-B, I a III); este cobra a competência da Diretoria Executiva sobre a legislação do IBS (art. 27, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q117]]; a FCC 2026 SEFAZ-CE Q18 (gab. C, preliminar) cobrou o art. 2º, §1º, I (harmonizar normas e procedimentos com o Executivo federal) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q18]]
 
 > [!question]- 15/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3929562) — Competência da Diretoria Executiva sobre orçamento do CGIBS (art. 27, XIX)
 > Julgue o item que segue conforme a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -557,6 +557,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [!info] 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]]
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1622`
+>
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a FCC 2026 SEFAZ-CE Q18 (gab. C, preliminar) cobrou as competências do CGIBS no art. 2º, §1º, I (harmonizar normas com o Executivo federal); este cobra a competência da Diretoria Executiva sobre o orçamento (art. 27, XIX) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q18]]
 
 > [!question]- 15/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3929564) — Interlocução com RFB/PGFN: Diretoria Executiva, não Assessoria (art. 27, XXIII)
 > Julgue o item que segue conforme a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -667,7 +669,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o § 2º-A ainda não está registrado nessa nota (a nota resume o art. 33 até o § 7º, sem o § 2º-A da LC 227/2026); vale acrescentar na próxima passada pelo `/absorver-pdf` da LC 227/2026.
 > > **Fonte:** comentário do TEC (LC 214/2025 + LC 227/2026, art. 33)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q31 (gab. A) cobrou a mesma regra: transação sem identificação dos valores implica opção pelo simplificado (§2º-A do art. 33); a Guarulhos Q116 (gab. D, preliminar) só trouxe o simplificado como opcional (art. 33, §6º), na alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q31 (gab. A) cobrou a mesma regra: transação sem identificação dos valores implica opção pelo simplificado (§2º-A do art. 33); a Guarulhos Q116 (gab. D, preliminar) só trouxe o simplificado como opcional (art. 33, §6º), na alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3354359) — Split payment padrão: consulta indisponível — CGIBS/RFB transferem ao fornecedor, não ao adquirente (§4º)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -694,7 +696,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]] — já registrado ("CGIBS e RFB calculam a dedução das parcelas já extintas e transferem ao fornecedor o excedente em até 3 dias úteis"); trecho já estava correto no cofre, sem grifo de mark, o Pedro só não tinha fixado.
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:712`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo mecanismo, outro dispositivo — a IBAM 2026 Bragança Q31 (gab. A) usou a consulta prévia do art. 32 só como distrator, na alternativa (C); a São Vicente Q52 (gab. D) cobriu o art. 31, caput (segregar e recolher na liquidação financeira), no mesmo heading; a Guarulhos Q116 (gab. D, preliminar) trouxe o art. 31 (segregar e recolher na liquidação) na alternativa (B), certa · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo mecanismo, outro dispositivo — a IBAM 2026 Bragança Q31 (gab. A) usou a consulta prévia do art. 32 só como distrator, na alternativa (C); a São Vicente Q52 (gab. D) cobriu o art. 31, caput (segregar e recolher na liquidação financeira), no mesmo heading; a Guarulhos Q116 (gab. D, preliminar) trouxe o art. 31 (segregar e recolher na liquidação) na alternativa (B), certa · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3354367) — Split payment: prestadores de pagamento não são responsáveis tributários (art. 34, V, "b")
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -718,7 +720,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o não-responsabilidade dos prestadores já está registrada aqui, com a mesma pegadinha de 20/09 na ponte da nota.
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:720`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — a IBAM 2026 Bragança Q31 (gab. A) usou o art. 34, V (prestadores não são responsáveis tributários) só como distrator, na alternativa (B); a São Vicente Q52 (gab. D) cobrou o art. 31 (a certa manda segregar e recolher na liquidação); a Guarulhos Q116 (gab. D, preliminar) cobrou o art. 34, II (parcelamento) e trouxe o art. 34, V só na alternativa (E), certa, a que a Obs. acima já cita · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — a IBAM 2026 Bragança Q31 (gab. A) usou o art. 34, V (prestadores não são responsáveis tributários) só como distrator, na alternativa (B); a São Vicente Q52 (gab. D) cobrou o art. 31 (a certa manda segregar e recolher na liquidação); a Guarulhos Q116 (gab. D, preliminar) cobrou o art. 34, II (parcelamento) e trouxe o art. 34, V só na alternativa (E), certa, a que a Obs. acima já cita · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q116]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3354373) — Recolhimento pelo adquirente quando o instrumento de pagamento não permite split (art. 36)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -737,7 +739,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — já grifado ("3 dias úteis" do § 3º), o trecho do caput e § 1º usado nesta resposta está sem mark, mas o texto já está correto no cofre.
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:734`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q29 (gab. C, item II) cobrou a mesma regra: o adquirente do regime regular pode pagar o imposto se o pagamento ao fornecedor for por instrumento que não permita o split (art. 36) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q29 (gab. C, item II) cobrou a mesma regra: o adquirente do regime regular pode pagar o imposto se o pagamento ao fornecedor for por instrumento que não permita o split (art. 36) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3370870) — Ressarcimento integral ou parcial: o remanescente pode ser compensado **ou ressarcido**, não só compensado (art. 39, § 1º)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -764,7 +766,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Ressarcimento (arts. 39 e 40)]] — já registrado corretamente ("utilizável em compensação ou ressarcimento posterior"); já estava certo no cofre, o erro foi só na leitura do enunciado.
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:753`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q29 (gab. C, item III) cobrou o art. 39: o saldo a recuperar pode ser ressarcido, integral ou parcialmente, e o remanescente vira crédito · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a IBAM 2026 São Vicente Q29 (gab. C, item III) cobrou o art. 39: o saldo a recuperar pode ser ressarcido, integral ou parcialmente, e o remanescente vira crédito · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3314342) — Alíquota reduzida na saída NÃO gera estorno dos créditos de entrada (art. 47, § 10)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -1083,7 +1085,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] — a nota **já está atualizada** com "adquirente e destinatário" (linha `:899`); o § 2º revogado não está mais lá, o que está certo.
 > > **Fonte:** comentário do TEC (LC 214/2025 alterada pela LC 227/2026, art. 80) · cofre `MATERIAS/P2 - Reforma Tributária.md:899`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading, outro dispositivo — a IBAM 2026 Guarulhos Q123 (gab. C, preliminar) cobrou o art. 79 (exportações de bens e serviços são imunes ao IBS e à CBS, não isentas nem tributadas); este cobra o consumo no exterior na exportação de serviços (art. 80, §1º-A) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q123]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo heading, outro dispositivo — a IBAM 2026 Guarulhos Q123 (gab. C, preliminar) cobrou o art. 79 (exportações de bens e serviços são imunes ao IBS e à CBS, não isentas nem tributadas); este cobra o consumo no exterior na exportação de serviços (art. 80, §1º-A) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q123]]
 
 > [!question]- 26/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3411500) — Cancelamento da habilitação de empresa comercial exportadora: rito literal (art. 83)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -1157,6 +1159,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [!info] 🔗 Na matéria
 > > Não está no cofre — `MATERIAS/P2 - Reforma Tributária.md` ainda não cobre o Livro do ITCMD da LC 227/2026 (arts. 146 a 159).
 > > **Fonte:** comentário do TEC (LC 227/2026, art. 150, IV)
+>
+> **Prova anterior (01/10 · 8 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q1 (gab. D, preliminar) cobrou a mesma regra (art. 150, IV: a extinção do fideicomisso não incide, para qualquer lado) e o art. 151, I, d (o fato gerador na substituição fideicomissária é o óbito) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q1]]
 
 > [!question]- 28/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #4056182) — ITCMD: fato gerador na instituição do usufruto convencional (art. 151, II, "c")
 > Julgue o item a seguir de acordo com a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -1180,6 +1184,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [!info] 🔗 Na matéria
 > > Não está no cofre — `MATERIAS/P2 - Reforma Tributária.md` ainda não cobre o Livro do ITCMD da LC 227/2026 (arts. 146 a 159).
 > > **Fonte:** comentário do TEC (LC 227/2026, art. 151, II, "c")
+>
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q35 (gab. C, preliminar) cobrou o outro lado do usufruto, pela Lei 15.812 do Ceará: a extinção do usufruto não incide (art. 7º, III; na LC 227, art. 150, II); este cobra a instituição do usufruto convencional como fato gerador (art. 151, II, c) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q35]]
 
 > [!question]- 28/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #4056190) — ITCMD: com seguro prestamista, base de cálculo é o valor cheio do bem (art. 153, I)
 > Julgue o item a seguir de acordo com a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -1250,7 +1256,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > Não está no cofre — `MATERIAS/P2 - Reforma Tributária.md` ainda não cobre o Livro do ITCMD da LC 227/2026 (arts. 146 a 159).
 > > **Fonte:** comentário do TEC (LC 227/2026, art. 159, §§ 1º-2º)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q84 (gab. A, preliminar) cobrou o ITCMD na Constituição (art. 155, §1º, IV e VI: alíquotas máximas pelo Senado e progressividade pelo valor do quinhão, do legado ou da doação) e trouxe na alternativa (D) a competência sobre móveis pelo domicílio do de cujus ou do doador (art. 155, §1º, II), que a resolução aponta como também correta; este cobra a pluralidade de domicílio na LC 227 (art. 159, §2º) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q84]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q84 (gab. A, preliminar) cobrou o ITCMD na Constituição (art. 155, §1º, IV e VI: alíquotas máximas pelo Senado e progressividade pelo valor do quinhão, do legado ou da doação) e trouxe na alternativa (D) a competência sobre móveis pelo domicílio do de cujus ou do doador (art. 155, §1º, II), que a resolução aponta como também correta; este cobra a pluralidade de domicílio na LC 227 (art. 159, §2º) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q84]]; a FCC 2026 SEFAZ-CE Q7 (gab. C, preliminar) cobrou o art. 158 (imóvel no exterior com doador no exterior: Estado do domicílio do donatário), do mesmo livro · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q7]]
 
 > [!question]- 28/09 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (Pref. Barueri, 2026) — COSIP: cobrança só no exercício seguinte (art. 149-A c/c art. 150, I e III)
 > De acordo com a Constituição Federal, os municípios poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos. De acordo com a citada Constituição, se a contribuição para o custeio, a expansão e a melhoria do serviço de
@@ -1358,7 +1364,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)|Split payment (arts. 31 a 35)]] — o § 1º-A está lá; já estava no cofre (sem grifar agora).
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:710` · TEC #4042639 · comentário do TEC (LC 214/2025, art. 31, redação da LC 227/2026)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 Bragança Q31 (gab. A) cobrou o procedimento simplificado (arts. 33 a 35); este cobra a transação iniciada pelo recebedor (art. 31, §1º-A); a São Vicente Q52 (gab. D) cobrou o art. 31, caput · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2026 Bragança Q31 (gab. A) cobrou o procedimento simplificado (arts. 33 a 35); este cobra a transação iniciada pelo recebedor (art. 31, §1º-A); a São Vicente Q52 (gab. D) cobrou o art. 31, caput · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q31]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q52]]
 
 > [!question]- 28/09 (mesma captura, sem hora registrada) · Reforma Tributária · CEBRASPE (SEFAZ SE, 2025) — Não cumulatividade: imunidade/isenção anulam crédito; alíquota zero mantém (arts. 51 e 52) e mesmas regras para IBS e CBS (art. 149-B, IV, CF)
 > No que diz respeito à não cumulatividade do IBS e da contribuição social sobre bens e serviços (CBS), assinale a opção **correta**.
@@ -1397,7 +1403,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)|Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — arts. 51 e 52 já estavam no cofre; art. 52 já com "mantêm-se" grifado. Art. 149-B, IV: [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|Contribuições e Administração Pública]].
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:836` · TEC #3641748 · comentário do TEC (LC 214/2025, arts. 47, 51, 52, 57 e 108; CF, art. 149-B)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q118 (gab. A, preliminar) cobrou a não cumulatividade na Constituição (art. 156-A, §1º, VIII: compensa o cobrado em todas as aquisições, excetuados só o uso ou consumo pessoal definido em lei complementar e as hipóteses constitucionais), ponto que a alternativa (C) deste item usa como distrator; este cobra os efeitos da imunidade, isenção e alíquota zero (arts. 51 e 52) e a igualdade de regras entre IBS e CBS (art. 149-B, IV) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q118]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a IBAM 2026 Guarulhos Q118 (gab. A, preliminar) cobrou a não cumulatividade na Constituição (art. 156-A, §1º, VIII: compensa o cobrado em todas as aquisições, excetuados só o uso ou consumo pessoal definido em lei complementar e as hipóteses constitucionais), ponto que a alternativa (C) deste item usa como distrator; este cobra os efeitos da imunidade, isenção e alíquota zero (arts. 51 e 52) e a igualdade de regras entre IBS e CBS (art. 149-B, IV) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q118]]
 
 ### 29/09
 
@@ -1593,3 +1599,43 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [!info] 🔗 Na matéria
 > > **Não está no cofre** (busca por automóvel, deficiência e táxi só achou outros assuntos): os arts. 149 e 420 da LC 214 entraram pelo comentário do TEC; nada foi grifado.
 > > **Fonte:** comentário do TEC (LC 214/2025, arts. 149 e 420) · (não conferi se a LC 227/2026 alterou os dispositivos)
+
+### 01/10
+
+> [!question]- 01/10 (pergunta no chat, sem hora registrada) · Reforma Tributária · dúvida do Pedro (sem banca) — IPI × Imposto Seletivo no mesmo bem (ADCT, art. 126, III, "b")
+> O IPI e o Imposto Seletivo podem incidir sobre o mesmo bem?
+>
+> **Obs.:** vi que a razão seria evitar onerar excessivamente; queria entender melhor e saber se há julgado ou jurisprudência.
+>
+> > [!success] ✅ Resposta — Não: <mark style="background:#fff88f">o IPI não incide de forma cumulativa com o Imposto Seletivo</mark>
+> > Desde 2027 o IPI tem as alíquotas <span class="g-num">reduzidas a zero</span>, <span class="g-cond">exceto</span> os produtos com industrialização incentivada na Zona Franca de Manaus (ZFM), e <mark style="background:#fff88f">não incidirá de forma cumulativa com o IS</mark> (**ADCT, art. 126, III, "a" e "b"**). Na prática, o bem que ainda paga IPI (o "IPI-ZFM") não paga IS, e o bem que paga IS não paga IPI.
+> >
+> > **Por quê.** (1) A EC 132 foi desenhada como uma **troca**: o IS substitui o IPI, e a doutrina nota que os dois têm incidência e comportamento econômico muito parecidos. Cobrar os dois sobre o mesmo produto seria dupla incidência federal seletiva. (2) O IPI só sobrevive para **preservar o diferencial competitivo da ZFM** (ADCT, arts. 40 e 92-A), então a regra mantém essa exceção sem empilhar o IS sobre ela. A fonte que achei diz "evitar tributação cumulativa" (concomitante), não usa "onerar excessivamente". Sua leitura é compatível, mas é inferência: o efeito prático é evitar carga dupla, só que o texto fala em cumulatividade.
+> >
+> > **"Cumulativa" aqui não é a do crédito.** Não confundir com a não cumulatividade (IPI tem débito e crédito; o IS incide uma única vez, sem crédito). No art. 126, "cumulativa" quer dizer **acumulada**: dois tributos sobre o mesmo bem.
+>
+> > [!example]- 🧩 Quadro
+> > | | IPI (a partir de 2027) | Imposto Seletivo |
+> > | --- | --- | --- |
+> > | Alíquota | <span class="g-num">zero</span>, <span class="g-cond">exceto</span> produtos com industrialização incentivada na ZFM | fixada em lei ordinária, específica ou ad valorem |
+> > | Lógica | não cumulativo (débito e crédito) | incide <span class="g-prazo">uma única vez</span>, sem crédito |
+> > | No mesmo bem | **não incide** com o IS (art. 126, III, "b") | **não incide** sobre o bem que paga IPI-ZFM |
+> > | Convive com ICMS/ISS/IBS/CBS? | n/a | **sim**: pode ter o mesmo fato gerador e base de cálculo de outros tributos (art. 153, § 6º, V) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca pode trocar "não incidirá cumulativamente" por "poderá incidir" ou "incidirá normalmente", ou dizer que o IPI foi **extinto** em 2027 (ele só teve as alíquotas zeradas, com exceção da ZFM). Também pode estender a vedação do art. 126 para IBS e CBS, o que é errado: o IS integra a base deles.
+>
+> > [!tip] 💡 Macete
+> > IPI e IS são **substitutos**, não somados: o IPI que sobra (ZFM) não leva IS.
+>
+> > [!note]- ⚖️ Jurisprudência
+> > **Sobre o art. 126, III, "b" não encontrei julgado do STF nem do STJ.** É regra nova (EC 132/2023, com efeitos em 2027) e a busca só achou doutrina. Julgado relacionado: no **RE 592.891 e RE 596.614** o STF fixou que há direito ao creditamento de IPI na entrada de insumos, matéria-prima e embalagem adquiridos na ZFM sob isenção, com base no art. 43, § 2º, III da CF e no art. 40 do ADCT. Ele mostra que o IPI-ZFM é tratado como **incentivo regional constitucional**, o que ajuda a entender por que ele sobrevive à reforma. O número do Tema de repercussão geral não ficou confirmado. Lacuna apontada pela doutrina: até a data do artigo (nov/2024) não havia norma dispondo sobre a não incidência do IS nas operações com bens da ZFM; não conferi se a LC 214/2025 fechou isso.
+>
+> > [!quote]- 📜 Texto literal — art. 126, III, ADCT
+> > "Art. 126. A partir de 2027: [...] III - o IPI: a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>." (texto do cofre, resumo da EC 132)
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] e a tabela de transição de 2027 (linha 1416) — o art. 126, III, "b" já estava na nota; **grifado agora** em `:1474`. A razão da regra (troca IPI → IS, IPI-ZFM, arts. 40 e 92-A) **não está no cofre**; entrou pela internet.
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1416`, `:1474`, `:355-359`, `:1201` · internet: [Conjur, 28/11/2024](https://www.conjur.com.br/2024-nov-28/imposto-seletivo-ipi-e-o-diferencial-competitivo-da-zfm-na-reforma-tributaria/) (razão: evitar tributação cumulativa) · [Andrade, RDTA v. 56, IBDT 2024](https://revista.ibdt.org.br/index.php/RDTA/article/download/2523/2299) (troca IPI → IS; IPI-ZFM; arts. 40 e 92-A) · [STF, RE 592.891 e 596.614](https://www.sedep.com.br/noticias/stf-reconhece-direito-a-creditamento-de-ipi-de-insumos-da-zona-franca-de-manaus/) (fonte secundária; o portal do STF não abriu) · o Planalto não abriu
+>
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q20 (gab. C, preliminar) cobrou a competência para criar o imposto seletivo (art. 153, VIII) e a IBAM 2026 Guarulhos Q119 (gab. A, preliminar) a sua finalidade; nenhuma das 8 provas cobrou a convivência com o IPI (ADCT, art. 126, III, b) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q119]]

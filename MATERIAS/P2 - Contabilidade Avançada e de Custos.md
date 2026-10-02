@@ -308,7 +308,7 @@ A distinção **insubsistência × superveniência** existe no guia como figura,
 
 
 ### - Ajuste a Valor Presente (CPC 12); e
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações</mark> — o fluxo pode ser de entrada ou de saída.
 
@@ -328,9 +328,14 @@ A distinção **insubsistência × superveniência** existe no guia como figura,
 - <mark style="background:#fff88f">IRPJ diferido, ativo ou passivo, **não** é passível de AVP.</mark>
 - Também **não** sofrem AVP: adiantamento em dinheiro para recebimento ou pagamento em bens e serviços; financiamentos do BNDES contratados com taxa de juros **diferente da praticada pelo mercado** em geral; contrato de mútuo **sem data definida de vencimento**.
 - Valor justo e valor presente **podem coincidir, mas não são sinônimos**.
-- AVP de venda a longo prazo **reduz a receita bruta de vendas** na DRE.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">AVP de venda a longo prazo</mark> **reduz a receita bruta de vendas** na DRE.
 - Se financiar a venda for prática da empresa, a receita de juros **pode** aparecer na DRE como receita operacional.
 - Item 27: o desconto a valor presente é exigido para passivos **contratuais e não contratuais**, e a taxa deve necessariamente considerar o **risco de crédito**.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q49 (gab. A · preliminar)
+> **Trecho usado:** "AVP de venda a longo prazo reduz a receita bruta de vendas na DRE."
+> **Como cobrou:** cálculo — venda de 18,2 mi para 01/06/2026 com taxa de 25% no período: valor presente 14.560.000; receita de vendas 20.160.000 e receita financeira de dezembro 182.000 (1 mês de 1,25%) (gab. A)
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q49]]
 
 > [!quote]- Texto literal — CPC 12 (R1), item 26
 > Os elementos integrantes do ativo e do passivo decorrentes de operações de longo prazo, ou de curto prazo quando houver efeito relevante, devem ser ajustados a valor presente com base em taxas de desconto que reflitam as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo e do passivo em suas datas originais.
@@ -1058,6 +1063,15 @@ Garante a integridade do Capital Social — serve só para **compensar prejuízo
 - **5% mínimo** do (LLE − Prejuízo Acumulado), antes de qualquer outra destinação.
 - **Teto**: RLegal atual + RLegal a constituir = <mark style="background:#fff88f"><span class="g-num">**20% do CS Realizado**</span></mark>.
 - **Dispensa** de constituir no exercício se RLegal + Reservas de Capital já somam **30% do CS**.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q54 (gab. E · preliminar)
+> **Trecho usado:** "Teto: RLegal atual + RLegal a constituir = 20% do CS Realizado"
+> **Como cobrou:** cálculo — reserva legal de 5% do lucro limitada a 20% do capital, e dividendo de 25% pelo estatuto sobre o lucro após a reserva legal (gab. E, preliminar); o resultado depende do capital usado no teto (ver o aviso abaixo)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** E (14.800.000), que só fecha com o teto de 20% calculado sobre o capital de 8 mi, anterior ao aumento. **A nota:** "20% do CS Realizado" (l.1059). **Pendência:** com o capital de 9 mi de 31/12/2025 a reserva legal cabe inteira (250.000), o dividendo é 1.187.500 e a resposta seria C (14.812.500). Conferir o recurso ou o gabarito definitivo.
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]]
 
 **Exemplo numérico** (abate o prejuízo acumulado antes dos 5%):
 ```
@@ -2180,7 +2194,7 @@ Os componentes dos outros resultados abrangentes incluem:
 # Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-14
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 
 Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e não para investimento ou outros fins. Para que um investimento se qualifique como equivalente de caixa, ele precisa ter conversibilidade imediata em um montante conhecido de caixa e estar sujeito a um insignificante risco de mudança de valor. **Portanto, um investimento normalmente se qualifica como equivalente de caixa somente quando tem vencimento de curto prazo, por exemplo, três meses ou menos, a contar da data de aquisição.**
 
@@ -2224,12 +2238,22 @@ FC = FCO + FCI + FCF
 
 **FCF — Financiamento**, recursos recebidos de **terceiros** (PC/PNC) ou dos **sócios** (PL):
 - (+) empréstimos obtidos — inclusive entre empresas do mesmo grupo
-- (+) integralização de Capital Social **em dinheiro**
+- (+) <mark class="prova" style="background:rgba(0,170,170,0.28)">integralização de Capital Social</mark> **em dinheiro**
 - (−) pagamento de principal de empréstimo **tomado**
 - (±) compra/venda de ações da **própria** empresa
 - (−) pagamento de dividendos/JCP
 
 ⚠️ **Só entra no FCF o dividendo/JCP efetivamente pago** — é fluxo de **caixa**. Dividendo apenas **provisionado** para pagamento futuro não aparece na DFC do período.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q47 (gab. C · preliminar)
+> **Trecho usado:** "(+) integralização de Capital Social em dinheiro"
+> **Como cobrou:** cálculo — financiamento: aumento de capital só em dinheiro (30.000) + empréstimos novos (112.000, sem os juros não pagos) − dividendos pagos (50.000) = 92.000 (gab. C)
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q47]]
+
+> [!tip]- Lupa de prova: DFC: o que não é caixa no financiamento
+> **O padrão:** o enunciado traz duas frases que tiram valores da conta: juros não pagos (viram dívida) e aumento de capital parte em dinheiro e parte por reservas. (padrão de 1 prova, não confirmado)
+> **A armadilha:** somar a variação do capital (60.000) e a dos empréstimos (216.000) sem excluir a incorporação de reservas e os juros capitalizados.
+> **Como resolver:** só entram no FCF a integralização em dinheiro e o dividendo efetivamente pago (trecho acima); o dividendo declarado não é caixa até ser pago.
 
 <mark style="background:#fff88f">Juros e dividendos/JCP têm classificação principal e alternativa (item 34) — a entidade escolhe e divulga qual usa:</mark>
 
@@ -2267,6 +2291,11 @@ O **resultado final é sempre o mesmo** — só o **FCO** muda de apresentação
 ```
 
 ⚠️ **Só o método direto** exige, obrigatoriamente, a conciliação entre lucro líquido e o FCO — apresentar o direto sem essa conciliação é erro.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q46 (gab. B · preliminar)
+> **Trecho usado:** "Indireto (reconciliação) — parte do Resultado Líquido do Exercício e ajusta"
+> **Como cobrou:** cálculo — método indireto: 122.000 + depreciação 52.000 − equivalência 24.000 + despesas financeiras não pagas 104.000 − lucro na venda de terrenos 56.000 − variações do giro 104.000 = 94.000 (gab. B)
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q46]]
 
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
 
@@ -2696,9 +2725,14 @@ Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 
 ### Margem de Contribuição
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
-**MCu (Margem de Contribuição Unitária)** = Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária
+**MCu (Margem de Contribuição Unitária)** = <mark class="prova" style="background:rgba(0,170,170,0.28)">Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária</mark>
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q57 (gab. A · preliminar)
+> **Trecho usado:** "MCu (Margem de Contribuição Unitária) = Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária"
+> **Como cobrou:** cálculo — ponto de equilíbrio contábil = custos e despesas fixos / MCu: 576.000 / 64 = 9.000 (gab. A); na MCu saem também os impostos (15%) e a comissão (5%) do preço
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]]
 
 ### Alavancagem Operacional (GAO)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -2747,9 +2781,9 @@ A decomposição fecha no mesmo número por outro caminho:
 ⚠️ Variação desfavorável no custo de matéria-prima **não** significa necessariamente desperdício — significa que o custo **real** foi maior que o **projetado**. Variação favorável não significa necessariamente economia de recursos. Nenhuma das duas pode ser tomada como verdade absoluta sem mais dados do enunciado.
 
 ### Custeio Baseado em Atividades (ABC)
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-16
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-16
 
-O método ABC reduz as distorções do rateio de custos indiretos de fabricação — por isso é indicado para esse tipo de custo. A apropriação é feita por **rastreamento**, não por rateio simples.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">O método ABC reduz as distorções do rateio de custos indiretos de fabricação</mark> — por isso é indicado para esse tipo de custo. A apropriação é feita por **rastreamento**, não por rateio simples.
 
 Fluxo: **Custo → Departamento → Atividade → Produto**
 
@@ -2757,6 +2791,11 @@ Fluxo: **Custo → Departamento → Atividade → Produto**
 - Entre atividades e produto: **direcionadores de custos de Atividades** (2º estágio).
 
 Sequência mais cobrada em prova: Direcionador de Recurso → Atividade, depois Direcionador de Atividade → Produto. Mnemônico: **RAAP** (R→A, A→P).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q59 (gab. E · preliminar)
+> **Trecho usado:** "O método ABC reduz as distorções do rateio de custos indiretos de fabricação"
+> **Como cobrou:** cálculo — ABC com três atividades e direcionadores percentuais: hardware 372.000 e software 2.036.000 (gab. E)
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q59]]
 
 ### Custeio Direto/Variável — comparação com Absorção, RKW e ABC
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-16

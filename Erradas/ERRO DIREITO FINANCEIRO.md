@@ -13,8 +13,10 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - Dívida Ativa — 2 erros no caderno C02 (23/09/2026): requisitos da cessão onerosa de créditos (art. 39-A) e lançamento contábil (PCASP) dos juros/encargos de mora — o segundo está fora do cofre (código de conta específico, não é conceito legal).
-- PPA x LDO x LOA — 4 erros no caderno C01 (16/09/2026): confundiu PPA com LDO em definição direta e literal do art. 165, §1º, CF (2x seguidas, questões #2904122 e #2503100), errou regra do processo legislativo orçamentário — recursos sem despesa correspondente após rejeição do PLOA (#3178039) — e a regra de cumulatividade LOA+LDO para revisão geral anual, STF RE 905.357 (#3166989). Padrão: sabe os conceitos isolados, mas troca qual lei faz o quê — revisar o quadro comparativo de vigência/função em [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] e o processo legislativo (art. 166) na seção LOA antes da próxima bateria de AFO.
+- PPA x LDO x LOA — 4 erros no caderno C01 (16/09/2026): confundiu PPA com LDO em definição direta e literal do art. 165, §1º, CF (2x seguidas, questões #2904122 e #2503100), errou regra do processo legislativo orçamentário — recursos sem despesa correspondente após rejeição do PLOA (#3178039) — e a regra de cumulatividade LOA+LDO para revisão geral anual, STF RE 905.357 (#3166989). Padrão: sabe os conceitos isolados, mas troca qual lei faz o quê — revisar o quadro comparativo de vigência/função em [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] e o processo legislativo (art. 166) na seção LOA antes da próxima bateria de AFO. Mais 2 no caderno C04 AFO (01/10/2026): marquei LOA para as metas anuais de resultado nominal e primário, que são do Anexo de Metas Fiscais da LDO (#3886007), e só a compatibilidade com o PPA nas emendas ao PLOA, quando o art. 166, §3º exige PPA e LDO (#2904074).
 - Despesas com Pessoal (arts. 18 a 24 da LRF) — 3 erros no caderno C03 (26/09/2026): revisão geral anual como exceção à vedação de aumento acima de 95% do limite (art. 22, §ún., I) (#3728849), repartição do limite municipal de 60% da RCL — 6% Legislativo/54% Executivo — confundida com a repartição estadual (#2840119), e classificação da terceirização que substitui servidor como "Outras Despesas de Pessoal" (art. 18, §1º) (#1937057). Padrão: sabe o teto geral (60% para Municípios) mas erra o detalhe fino do capítulo — exceções ao limite, repartição por Poder/esfera e classificação contábil — revisar arts. 18 a 22 em [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] antes da próxima bateria de AFO.
+- Classificação por Natureza da Receita — 2 erros no caderno C04 AFO (01/10/2026): confundi dois eixos de classificação. Em #1803832 marquei "resultado financeiro do contribuinte" (imposto de renda, só uma espécie) quando a origem comum do tributo é o patrimônio particular; em #1109268 o enunciado fixava "categorias econômicas" e marquei "derivadas", que classifica pela origem. Regra: origem (originária × derivada) é um eixo; categoria econômica (corrente × de capital) é outro. Ver [[P1 - Direito Financeiro#Classificação por Natureza da Receita]].
+- Classificação da Despesa Orçamentária — 2 erros no caderno C04 AFO (01/10/2026): marquei "programa" para a ação com operações limitadas no tempo, que é o projeto (#2841918), e "investimento" para aquisição de imóveis, que na Lei 4.320 é inversão financeira (#2926854). A classificação programática (programa, atividade, projeto, operação especial) não está no cofre; a econômica está em [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]].
 - 
 
 ---
@@ -121,7 +123,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)]] — cobre orçamentária x extraorçamentária, mas a distinção efetiva x não efetiva (VPA) não está nessa nota nem em CASP; não está no cofre.
 > > **Fonte:** comentário do TEC (MCASP 10ª Ed.) · (sem fonte no cofre)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não é regra decisiva nas 5 provas absorvidas; a Mauá Q34 cobra a classificação das receitas correntes e o superávit corrente, não a receita efetiva × não efetiva · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não é regra decisiva nas 8 provas absorvidas; a Mauá Q34 cobra a classificação das receitas correntes e o superávit corrente, não a receita efetiva × não efetiva · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Câmara Municipal de Bebedouro, 2025) — Estágios da receita: previsão, lançamento, arrecadação, recolhimento (V/F)
 > A receita pública, conforme entendimento da doutrina contábil, possui ao menos quatro estágios. Analise: **I.** todos os estágios são obrigatórios para todas as receitas, sem exceção. **II.** o estágio de previsão corresponde à estimativa de arrecadação constante na LOA. **III.** o estágio de arrecadação consiste na transferência dos valores arrecadados à conta específica do Tesouro. Está correto o que se afirma em:
@@ -146,7 +148,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Estágios da Receita Pública]] — já estava grifado (previsão, lançamento, arrecadação, recolhimento); o erro clássico de trocar arrecadação por recolhimento já está anotado na lupa dessa seção.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:477,485` · MCASP 11ª Ed. (item I, fora do cofre, citado do comentário do TEC)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não é regra decisiva nas 5 provas absorvidas; a Mauá Q33 cobra o estágio da despesa (liquidação), não os estágios da receita · [[IBAM 2025 - Mauá - AFTM#Q33]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não é regra decisiva nas 8 provas absorvidas; a Mauá Q33 cobra o estágio da despesa (liquidação), não os estágios da receita · [[IBAM 2025 - Mauá - AFTM#Q33]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Instituto de Previdência Cabista, 2025) — Dívida Ativa: requisitos da cessão onerosa de créditos (art. 39-A)
 > A União, o Estado, o DF ou o Município poderá ceder onerosamente, nos termos da Lei 4.320 e de lei específica, direitos originados de créditos tributários e não tributários, inclusive inscritos em dívida ativa, a pessoas jurídicas de direito privado ou a fundos de investimento CVM. A cessão dos direitos creditórios deverá:
@@ -221,7 +223,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — já cobre Inversões Financeiras na tabela de categorias econômicas; texto é resumo (não literal), então não grifei.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:559`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não é regra decisiva nas 5 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não é regra decisiva nas 8 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Câmara Municipal de Cabo Frio, 2024) — Classificação da despesa: Transferências Correntes
 > Nos termos da Lei 4.320/64, as dotações para despesas às quais não corresponda contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à manutenção de outras entidades de direito público ou privado são chamadas de:
@@ -246,7 +248,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — cita Transferências Correntes na tabela (subvenções, inativos, pensionistas, juros da dívida), mas sem o texto literal do §2º/§6º; não grifei por ser resumo, não citação literal.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:559` (geral) · Lei 4.320/64 art. 12 §§2º e 6º (literal, fora do cofre, citado do comentário do TEC)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** ⚪ Não é regra decisiva nas 5 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** ⚪ Não é regra decisiva nas 8 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Prefeitura Municipal de Balneário Piçarras, 2024) — Estrutura programática: Projeto x Atividade x Operação Especial
 > Constitui instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações, **limitadas no tempo**, das quais resulta um produto que concorre para a **expansão ou o aperfeiçoamento** da ação de Governo:
@@ -293,7 +295,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]] — já estava grifado (dívida flutuante/dívida fundada em amarelo).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:642`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading (Restos a pagar), outro dispositivo — a IBAM 2025 Mauá Q21 (gab. C, preliminar) cobrou a inscrição e a distinção entre processados e não processados (art. 36); este cobra os restos a pagar como dívida flutuante (art. 92) · [[IBAM 2025 - Mauá - AFTM#Q21]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo heading (Restos a pagar), outro dispositivo — a IBAM 2025 Mauá Q21 (gab. C, preliminar) cobrou a inscrição e a distinção entre processados e não processados (art. 36); este cobra os restos a pagar como dívida flutuante (art. 92) · [[IBAM 2025 - Mauá - AFTM#Q21]]
 
 ### 16/09
 
@@ -328,7 +330,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — grifei agora o trecho da Exclusividade (créditos suplementares e ARO como exceções); a Não Afetação já está no mnemônico "iFOD"/GATES, mas sem o texto literal do art. 167, IV.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:143` (grifado agora) · CF/88 art. 165 §8º e art. 167, IV (literal, citado do comentário do TEC)
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🟰 É a própria questão da prova (Q19, gab. D): registro e gabarito batem com o que você anotou; não conta como recorrência · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🟰 É a própria questão da prova (Q19, gab. D): registro e gabarito batem com o que você anotou; não conta como recorrência · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
 
 > [!question]- 16/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Caruaru, 2023) — PPA x LDO: qual lei traz as diretrizes de médio prazo
 > Documento que traz as diretrizes, objetivos e metas de médio prazo da administração pública e que prevê, entre outras coisas, as grandes obras públicas a serem realizadas nos próximos anos. Deve ser elaborado criteriosamente, imaginando-se aonde se quer chegar nos próximos quatro anos. Expressa a visão estratégica da gestão pública. A descrição acima se refere a:
@@ -653,4 +655,347 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — já tem lupa própria "RREO × RGF" (linhas 1232-1237).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1224`
 >
-> **Prova anterior (29/09 · 5 provas absorvidas):** 🔶 Mesmo heading (LRF, relatórios), outro dispositivo — a IBAM 2025 Mauá Q32 (gab. D, preliminar) cobrou o Relatório de Gestão Fiscal quadrimestral (art. 54); este cobra o prazo do RREO bimestral (arts. 52-53) · [[IBAM 2025 - Mauá - AFTM#Q32]]
+> **Prova anterior (01/10 · 8 provas absorvidas):** 🔶 Mesmo heading (LRF, relatórios), outro dispositivo — a IBAM 2025 Mauá Q32 (gab. D, preliminar) cobrou o Relatório de Gestão Fiscal quadrimestral (art. 54); este cobra o prazo do RREO bimestral (arts. 52-53) · [[IBAM 2025 - Mauá - AFTM#Q32]]
+
+### 01/10
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Caruaru, 2023) — Orçamento bruto (Lei 4.320, art. 6º)
+> Das alternativas abaixo, aquela que apresenta uma assertiva correta, segundo as leis e normas vigentes orçamentárias, é a seguinte:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) o princípio do orçamento bruto nos ensina que todas as parcelas da receita e da despesa devem aparecer no orçamento em seus valores brutos e líquidos, sem qualquer tipo de dedução</mark>
+> (B) todas as receitas e despesas constarão da lei do orçamento pelos seus totais e valores líquidos, vedadas quaisquer deduções.
+> <mark style="background:#affad1">(C) as cotas de receitas que uma entidade pública deva transferir a outra incluir-se-ão, como despesa, no orçamento da entidade obrigada à transferência e, como receita, no orçamento da que as deva receber.</mark>
+> (D) o princípio do orçamento bruto obriga registrarem-se receitas e despesas na LOA pelo valor total e líquido, vedadas quaisquer deduções
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: a transferência entre entidades aparece inteira nos dois orçamentos (art. 6º, §1º, Lei 4.320)
+> > No orçamento bruto, receitas e despesas entram na LOA <mark style="background:#fff88f">pelo valor total e bruto</mark>, <span class="g-cond">vedadas quaisquer deduções</span> (MCASP, 2.5; art. 6º da Lei 4.320). A alternativa C é a aplicação prática: a cota que uma entidade transfere a outra é **despesa** de quem transfere e **receita** de quem recebe.
+> >
+> > **(A)** "valores brutos e líquidos", **(B)** "valores líquidos" e **(D)** "valor total e líquido" trocam "bruto" por "líquido", o oposto do princípio.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Três das quatro alternativas repetem a definição com um único termo trocado ("bruto" vira "líquido"). A certa é a que não repete a definição: aplica o princípio ao caso da transferência (§1º).
+>
+> > [!tip] 💡 Macete
+> > Bruto = nada é abatido: a transferência aparece por inteiro como despesa em quem manda e como receita em quem recebe.
+>
+> > [!quote]- 📜 Texto literal — art. 6º, §1º, Lei 4.320/1964 · MCASP 2.5
+> > Art. 6º § 1º <span class="g-cond">As cotas de receitas que uma entidade pública deva transferir a outra incluir-se-ão, como despesa, no orçamento da entidade obrigada à transferência e, como receita, no orçamento da que as deva receber.</span>
+> >
+> > MCASP (9ª ed.), 2.5 Orçamento bruto: "Previsto pelo art. 6º da Lei nº 4.320/1964, obriga registrarem-se receitas e despesas na LOA pelo valor total e bruto, vedadas quaisquer deduções."
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — traz unidade, universalidade, exclusividade e não vinculação; **orçamento bruto não está no cofre** (não aparece em nenhum trecho da nota).
+> > **Fonte:** TEC #2904119 (comentário da questão), com MCASP 9ª ed. e Lei 4.320, art. 6º, §1º, citados nele · cofre `MATERIAS/P1 - Direito Financeiro.md:183`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Praia Grande, 2024) — LDO: metas anuais de resultado nominal e primário
+> O orçamento público brasileiro é composto por leis que vão estabelecer como deverá ser a execução orçamentária dos entes públicos no Brasil. Estas leis são conhecidas como peças orçamentárias, sendo que, àquela onde são estabelecidos em metas anuais, os resultados nominal e primário, é a lei:
+>
+> (A) do plano de metas.
+> (B) do plano plurianual.
+> <mark style="background:#affad1">(C) de diretrizes orçamentárias.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) orçamentária anual.</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: LDO, pelo Anexo de Metas Fiscais (art. 4º, §1º, LRF)
+> > Integra o projeto da <mark style="background:#fff88f">LDO o Anexo de Metas Fiscais</mark>, com metas anuais, em valores correntes e constantes, de receitas, despesas, resultados nominal e primário e montante da dívida, <span class="g-prazo">para o exercício a que se referirem e para os dois seguintes</span>.
+> >
+> > **(A)** "plano de metas" não é instrumento orçamentário. **(B)** o PPA fixa diretrizes, objetivos e metas para despesas de capital e programas de duração continuada (art. 165, §1º, CF). **(D)** a LOA fixa a despesa e estima a receita, com os orçamentos fiscal, de investimento e da seguridade social (art. 165, §5º, CF).
+>
+> > [!example]- 🧩 Quadro
+> > | Lei | O que traz | Base |
+> > | --- | --- | --- |
+> > | **PPA** | diretrizes, objetivos e metas (DOM), de forma regionalizada, para despesas de capital e programas de duração continuada | art. 165, §1º, CF |
+> > | **LDO** | metas e prioridades (MP); diretrizes de política fiscal e respectivas metas; orienta a LOA; dispõe sobre alterações na legislação tributária; Anexo de Metas Fiscais | art. 165, §2º, CF · art. 4º, §1º, LRF |
+> > | **LOA** | fixa a despesa e estima a receita: orçamentos fiscal, de investimento e da seguridade social | art. 165, §5º, CF |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A palavra "metas" aparece em duas leis: o PPA tem metas (DOM) para despesas de capital e programas continuados; as metas anuais de resultado nominal e primário estão no Anexo de Metas Fiscais da LDO.
+>
+> > [!tip] 💡 Macete
+> > PPA = **DOM** (Diretrizes, Objetivos e Metas) · LDO = **MP** (Metas e Prioridades).
+>
+> > [!quote]- 📜 Texto literal — art. 4º, §1º, LRF
+> > Art. 4º § 1º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, resultados nominal e primário e montante da dívida pública, para o exercício a que se referirem e para os dois seguintes.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — já traz o Anexo de Metas Fiscais com "para o exercício e os dois seguintes" (linha 957), e o "Anexo de Metas Fiscais" já estava grifado.
+> > **Fonte:** TEC #3886007 (comentário da questão, com art. 165 da CF e art. 4º da LRF) · cofre `MATERIAS/P1 - Direito Financeiro.md:957`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Caruaru, 2023) — Emendas ao PLOA (CF, art. 166, §3º)
+> As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente podem ser aprovadas caso:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) sejam compatíveis com o plano plural</mark>
+> (B) indiquem os recursos necessários, admitidos apenas os provenientes de despesas adicionais
+> <mark style="background:#affad1">(C) sejam relacionadas com a correção de erros ou omissões.</mark>
+> (D) sejam relacionadas com os dispositivos do texto do projeto de desenvolvimento
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: emenda relacionada à <mark style="background:#fff88f">correção de erros ou omissões</mark> (art. 166, §3º, III, "a", CF)
+> > O §3º lista os casos em que a emenda pode ser aprovada: compatibilidade com o **PPA e a LDO** (I); recursos indicados e provenientes de <mark style="background:#fff88f">anulação de despesa</mark> (II); ou relação com a correção de erros ou omissões ou com os dispositivos do texto do projeto de lei (III).
+> >
+> > **(A)** cita só o PPA; a compatibilidade exigida é com a LDO e o PPA. **(B)** os recursos admitidos são de **anulação de despesa**, não de "despesas adicionais". **(D)** o texto é "projeto de **lei**", não "projeto de desenvolvimento".
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Cada alternativa erra por uma troca pequena dentro do rol do §3º: o PPA sozinho (falta a LDO), "despesas adicionais" no lugar de "anulação de despesa" e "projeto de desenvolvimento" no lugar de "projeto de lei". A que sobra, "erros ou omissões", é a que repete o inciso III, "a".
+>
+> > [!quote]- 📜 Texto literal — art. 166, §3º, CF
+> > Art. 166 § 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente podem ser aprovadas caso:
+> >
+> > I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias;
+> >
+> > II - indiquem os recursos necessários, admitidos apenas os provenientes de <mark style="background:#fff88f">anulação de despesa</mark>, excluídas as que incidam sobre:
+> > a) dotações para pessoal e seus encargos;
+> > b) serviço da dívida;
+> > c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou
+> >
+> > III - sejam relacionadas:
+> > a) com a <mark style="background:#fff88f">correção de erros ou omissões</mark>; ou
+> > b) com os dispositivos do texto do projeto de lei.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — art. 166, §3º, II e III, está literal (linhas 356-363); grifado agora: "anulação de despesa" e "erros ou omissões" (estavam só em negrito). **O inciso I (compatível com PPA e LDO) não está no literal da nota**, só aparece de passagem na lupa de [[P1 - Direito Financeiro#- Ciclo orçamentário]] (linha 394).
+> > **Fonte:** TEC #2904074 (comentário da questão, com o art. 166, §3º, CF) · cofre `MATERIAS/P1 - Direito Financeiro.md:356-363`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Analista de Controle Interno, Pref. Cubatão, 2023) — Mensalidade sindical retida na folha: receita extraorçamentária
+> Os órgãos públicos ao contabilizarem suas folhas de pagamentos, em geral, efetuam retenções, por conta da legislação como é o caso do Imposto de Renda Retido na Fonte e das Contribuições Previdenciárias (parte do empregado), como também por força de convênios, como é o caso das consignações e ainda, podem ocorrer retenções por conta de mensalidade sindical para aqueles servidores públicos sindicalizados. No caso da mensalidade sindical, descontado dos salários dos servidores públicos, no sistema orçamentário, este registro será considerado:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Receita Orçamentária de Contribuições.</mark>
+> <mark style="background:#affad1">(B) Receita Extraorçamentária – mensalidade sindical.</mark>
+> (C) Variação Patrimonial Aumentativa de Contribuições.
+> (D) Variação Patrimonial Diminutiva – mensalidade sindical.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B: receita extraorçamentária
+> > O valor retido do servidor <mark style="background:#fff88f">não é do órgão, que é mero depositário</mark>. Receber o desconto é **ingresso extraorçamentário**, e repassá-lo ao sindicato é **dispêndio extraorçamentário** (MCASP, 10ª ed.: recolhimento de consignações e retenções).
+> >
+> > **(A)** trata o valor como receita orçamentária do ente, mas ele é de terceiro. O TEC justifica o gabarito só pela natureza extraorçamentária; não comenta (C) e (D).
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > "Contribuições" também é uma categoria da receita corrente, mas a mensalidade sindical é valor de terceiro retido, não receita do ente.
+>
+> > [!tip] 💡 Macete
+> > Retido na folha para repassar a terceiro: o órgão só guarda o dinheiro, então entra e sai fora da LOA (extraorçamentário).
+>
+> > [!quote]- 📜 Texto literal — MCASP 10ª ed. (citado no comentário)
+> > São exemplos de ingressos extraorçamentários: os depósitos em caução, as fianças, as operações de crédito por antecipação de receita orçamentária (ARO), a emissão de moeda, e <span class="g-cond">outras entradas compensatórias no ativo e passivo financeiros</span>.
+> >
+> > Recolhimento de Consignações / Retenções – são recolhimentos de valores anteriormente retidos na folha de salários de pessoal ou nos pagamentos de serviços de terceiros.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)]] — já traz a receita extraorçamentária (ARO, papel-moeda, depósitos de terceiros e caução, linhas 487-506); **retenção em folha e consignação não aparecem no cofre**.
+> > **Fonte:** TEC #2842027 (comentário da questão, com MCASP 10ª ed.) · cofre `MATERIAS/P1 - Direito Financeiro.md:487-506`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Auditor, Pref. Paty do Alferes, 2020) — Tributo é receita derivada: origem no patrimônio particular
+> A receita pública pode ser originária ou derivada. Os tributos estão incluídos nesta última qualificação e os recursos correspondentes vêm sempre:
+>
+> (A) da exploração comercial
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) do resultado financeiro do contribuinte</mark>
+> <mark style="background:#affad1">(C) do patrimônio particular</mark>
+> (D) da oferta de serviços públicos
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: do patrimônio particular
+> > A receita tributária (impostos, taxas e contribuições de melhoria) é <mark style="background:#fff88f">receita derivada, obtida do patrimônio particular</mark>.
+> >
+> > **(A)** exploração comercial é receita de atividades econômicas (agropecuária, industrial e de serviços). **(B)** "resultado financeiro do contribuinte" lembra o imposto de renda, que é só uma das espécies de receita tributária. **(D)** oferta de serviços públicos lembra as taxas, outra espécie.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > (B) e (D) descrevem uma **espécie** de tributo (imposto de renda; taxa) como se fosse a origem de todos. O enunciado pergunta pela origem comum: "vêm sempre".
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Classificação por Natureza da Receita]] — já traz "Tributo é receita derivada, instituída pelas entidades de direito público" (linha 524); grifado agora: "receita derivada".
+> > **Fonte:** TEC #1803832 (comentário da questão, com MCASP 9ª ed.) · cofre `MATERIAS/P1 - Direito Financeiro.md:524`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Santos, 2016) — Tributos: categoria econômica corrente
+> A receita, no âmbito da gestão pública, pode ser resultante do Poder Coercitivo, como também pode ser originada do poder de gestão. Nesse contexto, a classificação das receitas tem como objetivo a identificação da origem dos recursos orçamentários. De acordo com o artigo 11 da Lei nº 4.320/64, tratando se dos aspectos relacionados às categorias econômicas, as entradas provenientes da cobrança de tributos são classificadas como receitas:
+>
+> (A) orçamentárias.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) derivadas.</mark>
+> <mark style="background:#affad1">(C) correntes.</mark>
+> (D) efetivas.
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: correntes
+> > Pelo art. 11, as receitas se dividem, quanto à <mark style="background:#fff88f">categoria econômica</mark>, em **correntes** e **de capital**; a cobrança de tributos é receita corrente (tributária).
+> >
+> > **(B)** "derivada" é verdadeira para tributo, mas classifica pela **origem** (poder coercitivo), não é categoria econômica, que é o que o enunciado fixa.
+>
+> > [!example]- 🧩 Quadro
+> > | Categoria | Itens (mnemônico do TEC) |
+> > | --- | --- |
+> > | **Corrente** — *TRIBUTA CON PAIS* | **Tributos** (contribuições de melhoria, impostos, taxas) · **CON**tribuições · **P**atrimonial · **A**gropecuária · **I**ndustrial · **S**erviços · Transferências correntes · Outras receitas correntes |
+> > | **Capital** — *OPERA ALI AMOR* | **OPERA**ções de crédito · **ALI**enações de bens · **AMOR**tização de empréstimos · Transferências de capital · Outras receitas de capital |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O enunciado abre falando de poder coercitivo (origem) e só depois fixa "aspectos relacionados às categorias econômicas". A alternativa B é verdadeira no eixo da origem; a pergunta está no eixo da categoria.
+>
+> > [!tip] 💡 Macete
+> > Corrente: **TRIBUTA CON PAIS**. Capital: **OPERA ALI AMOR**.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Classificação por Natureza da Receita]] — a tabela correntes × capital já está (linhas 524-530); os mnemônicos não estão.
+> > **Fonte:** TEC #1109268 (comentário da questão) · cofre `MATERIAS/P1 - Direito Financeiro.md:524`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Técnico, CM Cabo Frio, 2024) — Ação orçamentária: projeto × atividade × programa
+> A ação orçamentária utilizada para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou o aperfeiçoamento da ação de governo denomina-se:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) programa</mark>
+> (B) atividade
+> <mark style="background:#affad1">(C) projeto</mark>
+> (D) operações especiais
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: projeto (MCASP, 10ª ed.)
+> > <mark style="background:#fff88f">Projeto</mark> é o instrumento de programação para alcançar o objetivo de um programa, com conjunto de operações <span class="g-prazo">limitadas no tempo</span>, de que resulta um produto que concorre para a expansão ou o aperfeiçoamento da ação de governo.
+> >
+> > **(A)** programa é o instrumento que articula várias ações em torno de um objetivo comum; não é a ação. **(B)** atividade tem operações de modo contínuo e permanente. **(D)** operação especial não gera produto nem contraprestação direta.
+>
+> > [!example]- 🧩 Quadro
+> > | | Operações | Resultado |
+> > | --- | --- | --- |
+> > | **Programa** | articula um conjunto de ações | objetivo comum: solução de um problema ou atendimento de uma demanda |
+> > | **Atividade** | de modo **contínuo e permanente** | produto ou serviço necessário à manutenção da ação de governo |
+> > | **Projeto** | **limitadas no tempo** | produto que concorre para a expansão ou o aperfeiçoamento da ação de governo |
+> > | **Operação especial** | não contribuem para manter, expandir ou aperfeiçoar a ação de governo | **sem produto** e sem contraprestação direta em bens ou serviços |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O enunciado já diz "para alcançar o objetivo de um programa": o programa é o nível acima, não a ação. O que separa projeto de atividade é "limitadas no tempo" × "contínuo e permanente".
+>
+> > [!quote]- 📜 Texto literal — MCASP 10ª ed. (citado no comentário)
+> > **Programa** é o instrumento de organização da atuação governamental que articula um conjunto de ações que concorrem para a concretização de um objetivo comum preestabelecido, visando à solução de um problema ou ao atendimento de determinada necessidade ou demanda da sociedade.
+> >
+> > **Atividade** é um instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto ou serviço necessário à manutenção da ação de Governo.
+> >
+> > **Projeto** é um instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações, <span class="g-prazo">limitadas no tempo</span>, das quais resulta um produto que concorre para a expansão ou o aperfeiçoamento da ação de Governo.
+> >
+> > **Operação Especial:** despesas que não contribuem para a manutenção, expansão ou aperfeiçoamento das ações de governo, das quais não resulta um produto, e não gera contraprestação direta sob a forma de bens ou serviços.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — traz só a classificação econômica da Lei 4.320; **programa, atividade, projeto e operação especial não estão no cofre** (nem em Direito Financeiro nem em CASP).
+> > **Fonte:** TEC #2841918 (comentário da questão, com MCASP 10ª ed.) · cofre `MATERIAS/P1 - Direito Financeiro.md:733` (heading mais próximo)
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Procurador Previdenciário, GUARUJÁPREV, 2023) — Aquisição de imóveis: inversão financeira (Lei 4.320)
+> De acordo com o regramento constante da Lei nº 4.320/64, as dotações destinadas à aquisição de imóveis correspondem a uma despesa de capital classificada como:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) investimento.</mark>
+> (B) transferência corrente.
+> <mark style="background:#affad1">(C) inversão financeira.</mark>
+> (D) transferência de capital.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: inversão financeira
+> > Pela Lei 4.320, as despesas de capital são investimentos, inversões financeiras e transferências de capital, e a <mark style="background:#fff88f">aquisição de imóveis é inversão financeira</mark>.
+> >
+> > **(A)** investimento são obras públicas, equipamentos e instalações e material permanente. **(B)** transferência corrente é despesa **corrente**, e o enunciado já diz despesa de capital. **(D)** transferência de capital é amortização da dívida pública e auxílios para obras, equipamentos ou inversões financeiras.
+>
+> > [!example]- 🧩 Quadro
+> > | Investimentos | Inversões Financeiras | Transferências de Capital |
+> > | --- | --- | --- |
+> > | obras públicas | **aquisição de imóveis** | amortização da dívida pública |
+> > | serviços em regime de programação especial | aquisição de títulos representativos de capital de empresa em funcionamento | auxílios para obras públicas |
+> > | equipamentos e instalações | constituição de fundos rotativos | auxílios para equipamentos e instalações |
+> > | material permanente | concessão de empréstimos | auxílios para inversões financeiras |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Imóvel parece investimento (como obra e equipamento), mas na Lei 4.320 a aquisição de imóveis é inversão financeira. A questão pede "o regramento da Lei 4.320"; a classificação do MCASP (pessoal e encargos, juros, outras correntes; investimentos, inversões financeiras, amortização) é outra.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — a tabela do art. 12 já traz "aquisição de imóveis/bens de capital já em uso" em Inversões Financeiras (linha 743); grifado agora.
+> > **Fonte:** TEC #2926854 (comentário da questão) · cofre `MATERIAS/P1 - Direito Financeiro.md:743`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Analista de Compras, Licitações e Contratos, CM Bebedouro, 2025) — Ciclo orçamentário e estágios da despesa
+> A elaboração do orçamento público é apenas o primeiro passo para a consecução das finalidades da Administração Pública, de modo que o orçamento deve ser executado, fiscalizado e deve haver um acompanhamento das metas nele previstas. Considerando o procedimento de execução do orçamento, analise as afirmativas a seguir.
+>
+> I. O ciclo orçamentário é composto por etapas como a elaboração de propostas, apreciação legislativa, execução, controle e avaliação.
+> II. A despesa orçamentária passa por três estágios: empenho, liquidação e pagamento.
+> III. A execução orçamentária é o processo de reservar dotação orçamentária para um fim específico.
+>
+> Está correto o que se afirma em:
+>
+> (A) II, apenas.
+> <mark style="background:#affad1">(B) I e II, apenas.</mark>
+> (C) I e III, apenas.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) I, II e III.</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B: I e II certas, III errada
+> > **I** certa: o ciclo tem quatro fases, elaboração (Executivo), estudo e aprovação (Legislativo), execução (Executivo) e controle e avaliação (Legislativo + Tribunal de Contas). **II** certa: empenho, liquidação e pagamento. **III** errada: <mark style="background:#fff88f">reservar dotação orçamentária para um fim específico é o empenho</mark>, só o primeiro estágio da execução da despesa, e não a execução orçamentária inteira.
+>
+> > [!example]- 🧩 Quadro
+> > | Estágio | O que é |
+> > | --- | --- |
+> > | **Empenho** (art. 58) | ato de autoridade competente que cria para o Estado obrigação de pagamento, pendente ou não de implemento de condição; reserva de dotação para um fim específico |
+> > | **Liquidação** (art. 63) | verificação do direito adquirido pelo credor, com base nos títulos e documentos comprobatórios do crédito |
+> > | **Pagamento** | entrega de numerário ao credor, só após a regular liquidação |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O item III coloca o nome do todo ("execução orçamentária") onde a definição é só do primeiro estágio (empenho).
+>
+> > [!tip] 💡 Macete
+> > Execução da despesa = empenho, liquidação e pagamento. "Reservar dotação" é só o primeiro.
+>
+> > [!quote]- 📜 Texto literal — art. 58, Lei 4.320/1964 · MCASP 11ª ed.
+> > Art. 58 O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento <span class="g-cond">pendente ou não de implemento de condição</span>.
+> >
+> > MCASP (11ª ed.): Empenho [...] <mark style="background:#fff88f">Consiste na reserva de dotação orçamentária para um fim específico.</mark>
+> >
+> > MCASP (11ª ed.): O pagamento consiste na entrega de numerário ao credor por meio de cheque nominativo, ordens de pagamentos ou crédito em conta, e só pode ser efetuado após a regular liquidação da despesa.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]] — já traz empenho, liquidação, pagamento e o art. 58 literal (linhas 754-763); a frase do MCASP "consiste na reserva de dotação orçamentária" **não está no cofre**. Ciclo de quatro fases: [[P1 - Direito Financeiro#- Ciclo orçamentário]] (linhas 393-396).
+> > **Fonte:** TEC #3336012 (comentário da questão, com MCASP 11ª ed. e Kohama) · cofre `MATERIAS/P1 - Direito Financeiro.md:754-763`
+
+> [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, CM Cabo Frio, 2024) — Suprimento de fundos: lançamento patrimonial na liquidação
+> A Prefeitura de Cabo Frio concedeu R$ 3.500 em adiantamento (suprimento de fundos) a uma servidora. Desse valor, R$ 2.000 são para contratação de serviços a serem executados por pessoa jurídica e R$ 1.500 são para aquisição de material de consumo.
+>
+> Sobre o registro contábil da concessão deste adiantamento, a fase da despesa e e é feito o lançamento patrimonial de débito de um ativo e crédito de um passivo se chama:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) empenho</mark>
+> (B) fixação
+> (C) pagamento
+> <mark style="background:#affad1">(D) liquidação</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: liquidação (MCASP, 10ª ed.)
+> > Na <mark style="background:#fff88f">liquidação</mark>, o lançamento patrimonial é débito em **Adiantamentos Concedidos a Pessoal e a Terceiros** (ativo) e crédito em **Outras Obrigações de Curto Prazo, Suprimento de Fundos** (passivo).
+> >
+> > **(A)** no empenho não há lançamento patrimonial, só orçamentário e de controle. **(B)** a fixação é lançamento orçamentário (dotação inicial). **(C)** no pagamento o par é o inverso: débito no passivo e crédito no ativo (caixa).
+>
+> > [!example]- 🧩 Quadro
+> > | Momento | Lançamento patrimonial |
+> > | --- | --- |
+> > | Fixação | nenhum (só orçamentário: D Dotação Inicial / C Crédito Disponível) |
+> > | Empenho | nenhum (só orçamentário e de controle) |
+> > | **Liquidação** | **D Adiantamentos Concedidos (ativo) / C Suprimento de Fundos (passivo)** |
+> > | Pagamento | D Suprimento de Fundos (passivo) / C Caixa e Equivalentes (ativo) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > "Concessão do adiantamento" faz pensar no momento em que o dinheiro sai (pagamento). Mas o par "débito de ativo e crédito de passivo" é o da liquidação; no pagamento o passivo é baixado e o caixa diminui.
+>
+> > [!quote]- 📜 Texto literal — MCASP 10ª ed. (citado no comentário)
+> > b. Momento da liquidação e reconhecimento do direito:
+> >
+> > Natureza da informação: patrimonial
+> > D 1.1.3.1.x.xx.xx Adiantamentos Concedidos a Pessoal e a Terceiros (P)
+> > C 2.1.8.9.x.xx.xx Outras Obrigações de Curto Prazo – Suprimento de Fundos (F)
+> >
+> > c. Momento do pagamento ao suprido:
+> >
+> > Natureza da informação: patrimonial
+> > D 2.1.8.9.x.xx.xx Outras Obrigações de Curto Prazo – Suprimento de Fundos (F)
+> > C 1.1.1.1.1.xx.xx Caixa e Equivalentes de Caixa em Moeda Nacional (F)
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Suprimento de fundos]] — traz arts. 68-69 e a lupa do regime; **os lançamentos patrimoniais (contas 1.1.3.1 e 2.1.8.9) não estão no cofre**. Em [[P2 - CASP#- Balanço Financeiro]] (linha 1123) o suprimento aparece só como o caso "concedido e usado", VPD que reduz o ativo.
+> > **Fonte:** TEC #2840081 (comentário da questão, com MCASP 10ª ed.) · cofre `MATERIAS/P1 - Direito Financeiro.md:871-897`

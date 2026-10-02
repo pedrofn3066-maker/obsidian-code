@@ -354,12 +354,12 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 § 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente podem ser aprovadas caso:
-II - indiquem os recursos necessários, **admitidos apenas os provenientes de anulação de despesa**, excluídas as que incidam sobre:
+II - indiquem os recursos necessários, **admitidos apenas os provenientes de <mark style="background:#fff88f">anulação de despesa</mark>**, excluídas as que incidam sobre:
 a) dotações para pessoal e seus encargos;
 b) serviço da dívida;
 c) transferências tributárias constitucionais para Estados, Municípios e Distrito Federal; ou
 III - sejam relacionadas:
-a) com a correção de **erros ou omissões;** ou
+a) com a correção de **<mark style="background:#fff88f">erros ou omissões</mark>;** ou
 b) com os **dispositivos do texto do projeto de lei.**
 
 CF/88
@@ -521,7 +521,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1487?indice=1&materia=1486)
 
-A receita se classifica em duas <mark>categorias econômicas</mark>: **Receitas Correntes** e **Receitas de Capital** (art. 11). Tributo é receita derivada, instituída pelas entidades de direito público (impostos, taxas e contribuições) — art. 9º (Lei 4.320, p. 8).
+A receita se classifica em duas <mark>categorias econômicas</mark>: **Receitas Correntes** e **Receitas de Capital** (art. 11). Tributo é <mark style="background:#fff88f">receita derivada</mark>, instituída pelas entidades de direito público (impostos, taxas e contribuições) — art. 9º (Lei 4.320, p. 8).
 
 | Receitas Correntes | Receitas de Capital |
 | --- | --- |
@@ -618,7 +618,7 @@ A destinação se classifica em: <mark>Vinculada</mark> — vinculação entre o
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 8º, parágrafo único, da LRF (recurso vinculado só para seu objeto) é a base legal citada pelo próprio capítulo de FR do MCASP.
     
 ### Classificação da Receita por Identificador de Resultado Primário
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/4208?indice=1&materia=1486)
 
 *Fonte: MCASP 11ª ed., Parte I, item 3.2.5, p. 55.*
@@ -647,6 +647,12 @@ A <mark>Classificação da Receita para Apuração do Resultado Primário</mark>
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o Anexo de Metas Fiscais da LDO (art. 4º, §1º, LRF) fixa metas de resultado primário — esta classificação da receita é o insumo para apurá-las.
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: resultado primário x nominal, na ótica macroeconômica.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q74 (gab. C · preliminar) e Q78 (gab. E · preliminar)
+> **Trecho usado:** "O resultado primário (receitas primárias − despesas primárias) mede o esforço fiscal sem o efeito de dívida — por isso juros e operações de crédito ficam de fora."
+> **Q74 — como cobrou:** cálculo — resultado primário = 500 − 350 − 80 = 70 bilhões; os juros nominais (120) e a receita de privatização (10) ficam fora (gab. C)
+> **Q78 — como cobrou:** conceito — a certa é "(E) à diferença entre receitas e despesas não financeiras (exclui o pagamento de juros)"; a (A) inclui os juros, que é o resultado nominal (gab. E)
+> **Lastro:** Q74: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q74]] · Q78: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q78]]
     
 ### Estágios da Receita Pública
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-26
@@ -740,7 +746,7 @@ A despesa se classifica nas mesmas duas <mark>categorias econômicas</mark> da r
 | Despesas Correntes | Despesas de Capital |
 | --- | --- |
 | **Despesas de Custeio** (pessoal civil/militar, material de consumo, serviços de terceiros, encargos diversos) | **Investimentos** (obras públicas, equipamentos e instalações, material permanente, constituição de capital de empresas industriais/agrícolas) |
-| **Transferências Correntes** (subvenções sociais e econômicas, inativos, pensionistas, juros da dívida pública, contribuições de previdência) | **Inversões Financeiras** (aquisição de imóveis/bens de capital já em uso, aquisição de títulos de capital de empresas já constituídas, constituição/aumento de capital de empresas comerciais ou financeiras) |
+| **Transferências Correntes** (subvenções sociais e econômicas, inativos, pensionistas, juros da dívida pública, contribuições de previdência) | **Inversões Financeiras** (<mark style="background:#fff88f">aquisição de imóveis/bens de capital já em uso</mark>, aquisição de títulos de capital de empresas já constituídas, constituição/aumento de capital de empresas comerciais ou financeiras) |
 | | **Transferências de Capital** (amortização da dívida pública, auxílios para obras/equipamentos/inversões financeiras) |
 
 (Lei 4.320, art. 12, §§1º-6º, p. 9-11)

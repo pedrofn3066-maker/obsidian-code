@@ -301,7 +301,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
@@ -309,8 +309,18 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 ⚠️ Antes da EC 132 o artigo previa só a iluminação pública. Alternativa com a redação antiga é armadilha.
 
-**Art. 149-B:** IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
+**Art. 149-B:** <mark class="prova" style="background:rgba(0,170,170,0.28)">IBS e CBS seguem as mesmas regras quanto a</mark> (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
 - Parágrafo único: observam as imunidades do <mark style="background:#fff88f">art. 150, VI</mark> (impostos); **não** se aplica a elas o <mark style="background:#fff88f">art. 195, § 7º</mark> (isenção de contribuição para a seguridade social das entidades beneficentes de assistência social).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
+> **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos"
+> **Como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
+
+> [!tip]- Lupa de prova: CF 149-B: o "exceto" que a banca acrescenta
+> **O padrão:** cinco afirmativas sobre as regras comuns de IBS e CBS, com três acréscimos falsos. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (I) imunidades "exceto nos casos de exportação"; (IV) "forma de aplicação" da isenção das entidades beneficentes; (V) "exceto… depósito fechado ou armazém geral".
+> **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único afasta o art. 195, §7º; desconfie de qualquer "exceto" que a nota não traz.
 
 **Art. 149-C:** o produto de IBS e CBS sobre operações contratadas pela administração direta, autarquias e fundações públicas (inclusive importações) vai <mark style="background:#fff88f">integralmente ao ente contratante</mark>, mediante redução a zero das alíquotas devidas aos demais entes e equivalente elevação da alíquota do tributo devido ao contratante.
 - § 1º: as operações podem ter alíquotas reduzidas de modo uniforme, nos termos de LC.
@@ -336,16 +346,17 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - Art. 150, § 2º: a imunidade recíproca (VI, "a") vale para autarquias e fundações instituídas e mantidas pelo poder público e para a <mark style="background:#fff88f">empresa pública prestadora de serviço postal</mark>, no que se refere a patrimônio, renda e serviços vinculados às suas finalidades essenciais ou delas decorrentes (nova redação da EC 132).
 
 ### Imposto Seletivo (art. 153, VIII e § 6º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8–9.*
 
 Art. 153, VIII: compete à União instituir imposto sobre <mark style="background:#fff88f">produção, extração, comercialização ou importação</mark> (PECI) <mark class="prova" style="background:rgba(0,170,170,0.28)">de bens e serviços prejudiciais à saúde ou ao meio ambiente</mark>, nos termos de LC.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q119 (gab. A · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q20 (gab. C · preliminar) e IBAM 2026 · Guarulhos · Q119 (gab. A · preliminar)
 > **Trecho usado:** "Art. 153, VIII: compete à União instituir imposto sobre produção, extração, comercialização ou importação (PECI) de bens e serviços prejudiciais à saúde ou ao meio ambiente"
-> **Como cobrou:** conceito — pede a finalidade do imposto seletivo; a certa é "(A) desestimular o consumo de bens e serviços prejudiciais à saúde e ao meio ambiente." As erradas trocam o destinatário e a função: "financiar exclusivamente os Municípios" (B), "financiar exclusivamente os Estados" (C), "substituir o imposto de renda sobre o ganho de capital" (D) e "onerar de forma mais robusta as grandes rendas" (E). A nota dá o objeto (bens e serviços prejudiciais) e a competência da União; a finalidade de desestimular o consumo é a leitura extrafiscal desse objeto.
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q119]]
+> **Q20 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(C) atribuição de competência para se instituir um tributo novo, sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente"; as erradas trocam a natureza do IBS e da CBS (A), o critério de repartição (B), os tributos extintos (D: IPI e IOF seguem) e a origem dos recursos do fundo regional (E)
+> **Q119 (Guarulhos, 2026) — como cobrou:** conceito — pede a finalidade do imposto seletivo; a certa é "(A) desestimular o consumo de bens e serviços prejudiciais à saúde e ao meio ambiente." As erradas trocam o destinatário e a função: "financiar exclusivamente os Municípios" (B), "financiar exclusivamente os Estados" (C), "substituir o imposto de renda sobre o ganho de capital" (D) e "onerar de forma mais robusta as grandes rendas" (E). A nota dá o objeto (bens e serviços prejudiciais) e a competência da União; a finalidade de desestimular o consumo é a leitura extrafiscal desse objeto.
+> **Lastro:** Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · Q119: PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q119]]
 
 **§ 6º:**
 
@@ -360,7 +371,7 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 | VII | Na <mark style="background:#fff88f">extração</mark>, cobrado independentemente da destinação; alíquota máxima de <mark style="background:#fff88f">1%</mark> do valor de mercado do produto |
 
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
 
@@ -381,8 +392,18 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 
 **IPVA (§ 6º):**
 - I: alíquotas mínimas fixadas pelo <mark style="background:#fff88f">Senado Federal</mark>;
-- II: pode ter alíquotas <mark style="background:#fff88f">diferenciadas</mark> em função do tipo, do valor, da utilização e do impacto ambiental;
+- II: pode ter alíquotas <mark style="background:#fff88f">diferenciadas</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">em função do tipo, do valor, da utilização e do impacto ambiental</mark>;
 - III: incide sobre a propriedade de veículos automotores <mark style="background:#fff88f">terrestres, aquáticos e aéreos</mark>, **excetuados**: a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; b) embarcações de PJ com outorga para transporte aquaviário **ou** de PF/PJ que pratique pesca industrial, artesanal, científica ou de subsistência; c) plataformas que se locomovem na água por meios próprios (inclusive as de exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva) e embarcações com essa mesma finalidade principal; d) tratores e máquinas agrícolas.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q13 (gab. E · preliminar)
+> **Trecho usado:** "II: pode ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental"
+> **Como cobrou:** rol/lista fechada — soma de cinco afirmativas (gab. E: I e V); a II diz "exceto aéreos", a III põe as alíquotas mínimas no Congresso (são do Senado) e a IV faz da diferenciação um dever ("deverá")
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q13]]
+
+> [!tip]- Lupa de prova: IPVA na CF: três trocas clássicas
+> **O padrão:** cinco afirmativas sobre o §6º do art. 155, com três trocas no texto constitucional. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (II) "exceto aéreos"; (III) alíquotas mínimas "fixadas pelo Congresso Nacional"; (IV) "deverá ter alíquotas diferenciadas em função da capacidade contributiva".
+> **Como resolver:** no quadro do §6º: mínimas pelo Senado, diferenciação facultativa ("pode") por tipo, valor, utilização e impacto ambiental, e incidência sobre veículos terrestres, aquáticos e aéreos, menos as exceções.
 
 > [!quote]- Texto literal: Art. 155, § 1º, II, com o alerta do resumo (IMPORTANTE) (Resumo EC 132, p. 9)
 >
@@ -407,7 +428,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > II – Ter alíquotas diferentes de acordo com a localização e o uso do imóvel; (Incluído por Emenda Constitucional nº 29 de 13/09/2000) III – Ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído por Emenda Constitucional nº 132 de 20/12/2023)
 
 ### Repartição das receitas tributárias (arts. 158 a 162)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
 
@@ -427,7 +448,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **Ponte:** [[ERRO DIREITO CONSTITUCIONAL]] guarda o seu erro de 25/09 (Saquarema 2023) sobre o mesmo art. 158.
 
 > [!tip]- Lupa de prova: Art. 158: os percentuais trocados entre tributos
-> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca)
+> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca) A FCC 2026 SEFAZ-CE Q4 cobrou o §2º, III (5% por indicadores ambientais) com os percentuais dos outros critérios trocados nas erradas.
 > **A armadilha:** a "(A)" põe o percentual do ICMS (25%) no IPVA, que é 50%; a "(B)" e a "(C)" inventam 50% do imposto seletivo e 35% do IBS.
 > **Como resolver:** o quadro do art. 158 na nota: ITR 50%, IPVA 50% (veículos licenciados no território), ICMS 25% e IBS 25% do que é distribuído aos Estados.
 
@@ -440,6 +461,11 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 | II | <mark style="background:#fff88f">10%</mark> | indicadores de aprendizagem e equidade (nível socioeconômico dos educandos), conforme lei estadual |
 | III | <mark style="background:#fff88f">5%</mark> | indicadores de preservação ambiental, conforme lei estadual |
 | IV | <mark style="background:#fff88f">5%</mark> | montantes iguais para todos os Municípios do Estado |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q4 (gab. D · preliminar)
+> **Trecho usado:** "III | 5% | indicadores de preservação ambiental, conforme lei estadual"
+> **Como cobrou:** rol/lista fechada — a certa é "(D) 5% com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual"; as erradas trocam critério e percentual: 80% por área (A), 15% por frequência às aulas (B), 20% pelo PIB (C) e 10% em montantes iguais (E)
+> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]]
 
 **Art. 159 (a União entrega):**
 - I: do produto de <mark style="background:#fff88f">IR, IPI e Imposto Seletivo</mark>, 50% assim: a) <mark style="background:#fff88f">21,5%</mark> ao FPE; b) <mark style="background:#fff88f">22,5%</mark> ao FPM; c) <mark style="background:#fff88f">3%</mark> a programas de financiamento do setor produtivo do Norte, Nordeste e Centro-Oeste (metade dos recursos da região ao semiárido do Nordeste); d) <mark style="background:#fff88f">1%</mark> ao FPM, entregue no primeiro decêndio de <mark style="background:#fff88f">dezembro</mark>; e) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">julho</mark>; f) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">setembro</mark>.
@@ -692,13 +718,18 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Momento de ocorrência do fato gerador (art. 10)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
 - **Regra (IMPORTANTE):** o fato gerador ocorre no momento do **fornecimento**, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*
 - **§1º — considera-se ocorrido o fornecimento** no momento: <mark class="prova" style="background:rgba(0,170,170,0.28)">(I) do **início do transporte**, no serviço de transporte iniciado no País</mark>; (II) do **término do transporte**, no transporte de carga iniciado no exterior; (III) do **término do fornecimento**, nos demais serviços; (IV) em que o bem for **encontrado** desacobertado de documentação fiscal idônea; (V) da **aquisição do bem** em licitação pública de bem apreendido ou abandonado ou em leilão judicial. *(Resumo LC 214 Tít. I, p. 19)*
-- §2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do <mark>pagamento</mark>. §3º: na execução continuada ou fracionada, ocorre na <mark>primeira</mark> entre: (I) exigibilidade da parte da contraprestação de cada pagamento; (II) pagamento da obrigação. *(Resumo LC 214 Tít. I, p. 20)*
+- §2º: <mark class="prova" style="background:rgba(0,170,170,0.28)">nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do</mark> <mark>pagamento</mark>. §3º: na execução continuada ou fracionada, ocorre na <mark>primeira</mark> entre: (I) exigibilidade da parte da contraprestação de cada pagamento; (II) pagamento da obrigação. *(Resumo LC 214 Tít. I, p. 20)*
 - **§4º — pagamento antes do fornecimento:** (I) a cada parcela paga, exigem-se **antecipações** (base = valor da parcela; alíquotas vigentes na emissão do DF-e do pagamento ou na data do pagamento, <mark>o que ocorrer primeiro</mark>), lançadas como débitos na apuração; (II) na data do fornecimento, calculam-se os valores **definitivos** (base = valor total, incluindo as parcelas antecipadas; alíquotas vigentes na data do fornecimento). Antecipação menor que o definitivo: a diferença vira débito; maior: aplicam-se as regras de pagamento indevido ou a maior. *(Resumo LC 214 Tít. I, p. 20)*
 - §5º: se não houver o fornecimento (inclusive por distrato), aplicam-se as regras do **cancelamento**. §6º: a extinção dos débitos do §4º permite ao adquirente **apropriar crédito** (arts. 47 a 57). §7º: o regulamento estabelecerá hipóteses em que, observado o prazo máximo de <mark>5 dias</mark> entre o pagamento antecipado e o fornecimento, as antecipações constem como débitos do período de apuração do fornecimento. *(Resumo LC 214 Tít. I, p. 20–21)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q15 (gab. D · preliminar)
+> **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento"
+> **Como cobrou:** literalidade — a certa é "(D) em que se realiza o pagamento, na hipótese de aquisição de bens e serviços pela administração pública direta"; a (B) repete a troca início × término do transporte e a (E) toma o pagamento antecipado como fato gerador (o §4º manda antecipar, não fixa o fato gerador)
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q15]]
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q38 (gab. C · preliminar)
 > **Trecho usado:** "§1º — considera-se ocorrido o fornecimento no momento: (I) do início do transporte, no serviço de transporte iniciado no País; (II) do término do transporte, no transporte de carga iniciado no exterior"
@@ -706,13 +737,13 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Lastro:** PDF p. 20 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q38]]
 
 > [!tip]- Lupa de prova: Transporte: início × término
-> **O padrão:** a errada troca o marco do fato gerador do transporte. (padrão de 1 prova, não confirmado)
+> **O padrão:** a errada troca o marco do fato gerador do transporte. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q15 repetiu a troca na alternativa (B), com "término do transporte" no serviço de transporte de pessoas.
 > **A armadilha:** "no término do transporte" para o serviço de transporte iniciado no País.
 > **Como resolver:** início: transporte iniciado no País; término: transporte de carga iniciado no exterior (§1º, I e II).
 
 
 ## Local da operação (art. 11)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
 > O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
@@ -729,6 +760,11 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 | IX. Telefonia fixa e demais comunicações por cabos, fios, fibras | local de instalação do terminal |
 | X. Bem ou serviço não abrangido pelos demais | onerosa: domicílio principal do **adquirente** residente no País ou, se o adquirente não for residente, do **destinatário** residente; não onerosa: domicílio principal do **destinatário** residente |
  *(Resumo LC 214 Tít. I, p. 21–23)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q16 (gab. B · preliminar)
+> **Trecho usado:** "I. Bem móvel material | entrega ou disponibilização ao destinatário"
+> **Como cobrou:** rol/lista fechada — a certa é "(B) bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário"; as erradas trocam o local por domicílio do prestador (A), por destinatário de bem imaterial (C), por desembarque (D) e por domicílio na telefonia móvel (E)
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q16]]
 
 - **§1º:** (I) operação **não presencial**: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro responsável pelo transporte (se é do adquirente); (II) **veículo automotor** terrestre, aquático ou aéreo: domicílio principal do destinatário; (III) local onde se encontra o bem móvel material: aquisição em licitação de bem apreendido ou abandonado, leilão judicial, ou irregularidade por falta de documentação ou documentação inidônea. *(Resumo LC 214 Tít. I, p. 23)*
 - §2º: imóvel em mais de um Município: o **Município onde está a maior parte da área**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
@@ -806,17 +842,27 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 > O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
 
-- **Art. 21 — é contribuinte:** (I) o **fornecedor** que realizar operações (a) no desenvolvimento de atividade econômica, (b) de modo habitual ou em volume que a caracterize, ou (c) de forma profissional, ainda que a profissão não seja regulamentada; (II) o **adquirente**, ainda que não enquadrado no inciso I, na aquisição de bem apreendido ou abandonado em licitação pública ou em leilão judicial; (III) o **importador**; (IV) quem a LC previr expressamente. *(Resumo LC 214 Tít. I, p. 32)*
+- **Art. 21 — é contribuinte:** (I) o **fornecedor** que realizar operações (a) no desenvolvimento de atividade econômica, (b) de modo habitual ou em volume que a caracterize, ou (c) <mark class="prova" style="background:rgba(0,170,170,0.28)">de forma profissional, ainda que a profissão não seja regulamentada</mark>; (II) o **adquirente**, ainda que não enquadrado no inciso I, na aquisição de bem apreendido ou abandonado em licitação pública ou em leilão judicial; (III) o **importador**; (IV) quem a LC previr expressamente. *(Resumo LC 214 Tít. I, p. 32)*
 - §1º: o contribuinte é obrigado a se inscrever nos cadastros. §2º: o fornecedor no exterior deve se cadastrar como **contribuinte**, se realizar operações no País, ou como **responsável**, no caso de importações. §4º: na importação de bens materiais, o §2º só vale para remessas internacionais em **tributação simplificada** (art. 95). *(Resumo LC 214 Tít. I, p. 32–33)*
 - **Art. 22 — a plataforma digital, ainda que no exterior, é responsável** (I) <mark class="prova" style="background:rgba(0,170,170,0.28)">**solidariamente com o adquirente ou destinatário e em substituição ao fornecedor**, se este for residente ou domiciliado no exterior</mark>; (II) **solidariamente com o fornecedor residente no País** se (a) não prestar as informações do §5º, (b) o fornecedor for contribuinte, ainda que não inscrito, e não emitir DF-e no valor da operação, ou (c) a operação não for registrada em DF-e. *(Resumo LC 214 Tít. I, p. 33)*
 - §2º (IMPORTANTE): **não é plataforma digital** quem executa **somente uma** destas atividades: acesso à internet; pagamentos por instituições autorizadas pelo Banco Central; publicidade; busca ou comparação de fornecedores, <mark>desde que não cobre com base nas vendas</mark>. §11: a plataforma **não responde** nas operações em que não controle nenhum dos elementos essenciais. §3º: o fornecedor no exterior é dispensado de inscrição se atua exclusivamente por plataforma inscrita no regime regular. *(Resumo LC 214 Tít. I, p. 33–35)*
 - §§4º a 7º: CGIBS e RFB informam à plataforma a condição de contribuinte do fornecedor não inscrito; a plataforma informa as operações ao CGIBS e à RFB e, se iniciar o pagamento, as informações para o **split payment**. §7º: a plataforma <mark>não responde pelas diferenças</mark> se o split for possível e ela apresentou as informações dos §§5º e 6º. §10: se responsável, é **solidária** pelos débitos do fornecedor residente inscrito; nos demais casos, calculam-se pelo **regime regular**. *(Resumo LC 214 Tít. I, p. 34–35)*
 - §§12 e 13: com anuência do fornecedor residente, a plataforma pode **optar** por emitir DF-e em seu nome e pagar o tributo ou por ser **substituta tributária** (emitir DF-e, apurar e pagar). §14: se a plataforma emitir o DF-e em até <mark>30 dias</mark> do prazo devido e pagar, os acréscimos e a penalidade recaem só sobre o fornecedor. §15: indisponível a informação sobre as regras do fornecedor, pode usar as **alíquotas de referência**; a diferença é paga pelo fornecedor (alíquota maior) ou devolvida (menor). *(Resumo LC 214 Tít. I, p. 35–36)*
 - **Art. 23:** a plataforma, inclusive a do exterior, deve se inscrever no regime regular. Se o fornecedor ou a plataforma no exterior **não** se inscrever: o IBS e a CBS são segregados e recolhidos, pelas **alíquotas de referência**, nas remessas, pela **instituição que realiza o câmbio**; a diferença é paga pelo adquirente ou importador (alíquota maior) ou devolvida (menor). *(Resumo LC 214 Tít. I, p. 36)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q17 (gab. A · preliminar)
+> **Trecho usado:** "(c) de forma profissional, ainda que a profissão não seja regulamentada"
+> **Como cobrou:** literalidade — a certa é "(A) o fornecedor que realizar operações, de forma profissional, ainda que a profissão não seja regulamentada"; a (B) restringe o importador com "apenas", a (C) e a (E) inventam critérios (regulamento, cadastro) e a (D) faz do adquirente sem documento fiscal um contribuinte
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q17]]
+
+> [!tip]- Lupa de prova: IBS: quem é contribuinte (art. 21)
+> **O padrão:** o heading de sujeição passiva já foi cobrado na São Vicente Q31 (art. 22, plataformas) e agora na FCC Q17 (art. 21, contribuinte). (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** (B) "apenas" o importador pessoa jurídica que revende; (D) o adquirente de bem sem documento fiscal; (C) e (E) pessoas "previstas no Regulamento" ou "inscritas no Cadastro".
+> **Como resolver:** art. 21, I: fornecedor com atividade econômica, habitualidade ou volume, ou forma profissional; o adquirente só é contribuinte nas hipóteses do inciso II (bem apreendido ou abandonado em licitação ou leilão).
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q31 (gab. C · preliminar)
 > **Trecho usado:** "Art. 22 — a plataforma digital, ainda que no exterior, é responsável (I) solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, se este for residente ou domiciliado no exterior"
@@ -1471,7 +1517,7 @@ As leis instituidoras de IBS e CBS estabelecem mecanismos, <mark style="backgrou
 >
 > III - o IPI:
 >
-> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) não incidirá de forma cumulativa com o Imposto Seletivo.
+> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
 >
 > Art. 127. Em 2027 e 2028, o IBS será cobrado à alíquota estadual de 0,05% e à alíquota municipal de 0,05%. Parágrafo único. No período referido no caput, a alíquota da CBS será reduzida em 0,1 ponto percentual.
 >
@@ -1675,7 +1721,7 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
@@ -1714,6 +1760,11 @@ O § 1º acrescenta outras 24 competências, sem repetir a ressalva de exclusivi
 | XXII | editar atos exclusivos ou conjuntos com o Executivo federal |
 | XXIII | instituir programas de incentivo à cidadania e à educação fiscal |
 | XXIV | exercer outras competências conferidas em lei complementar |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q18 (gab. C · preliminar)
+> **Trecho usado:** "I | harmonizar normas, interpretações, obrigações acessórias e procedimentos com o Executivo federal (regras comuns IBS/CBS)"
+> **Como cobrou:** literalidade — a certa é "(C) atuar, juntamente com o Poder Executivo federal, com vistas a harmonizar normas, interpretações, obrigações acessórias e procedimentos" (§1º, I); a (E) troca "coordenar" por "realizar" fiscalização e cobrança, a (A) põe a inscrição em dívida ativa e a cobrança com o CGIBS e a (B) estende a criação de acessórias a ICMS, IPI e ISS
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q18]]
 
 Entre os demais parágrafos: § 3º — controle centralizado das inscrições em dívida ativa, por sistema único. § 4º — o regulamento único define o prazo máximo de cobrança administrativa, <mark>não superior a 12 meses</mark>, contado da constituição definitiva do crédito. § 5º — exaurido esse prazo, a administração tributária encaminha o expediente à procuradoria para cobrança judicial ou extrajudicial. § 7º — CGIBS, RFB e PGFN podem implementar soluções integradas de administração e cobrança (não confundir com o § 8º).
 
@@ -2059,13 +2110,23 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 
 
 ## Processo administrativo tributário do IBS (LC 227/26)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
 *Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito:</mark> <mark>simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé</mark>, dentre outros.
 
-⚠️ Alternativas que o gabarito deu como erradas: (A) formação, tramitação e julgamento por sistema eletrônico <mark>e-CAC da Receita Federal</mark>; (B) intervenção pelo <mark>tomador de serviços ou adquirente</mark> como substituto processual; (C) prazos em <mark>dias corridos</mark>, incluindo o dia da intimação e excluindo o do vencimento; (D) sujeito passivo intimado <mark>15 dias</mark> após a data do comprovante de entrega no DTE ou no sistema de comunicação eletrônica.
+⚠️ Alternativas que o gabarito deu como erradas: (A) <mark class="prova" style="background:rgba(0,170,170,0.28)">formação, tramitação e julgamento por sistema eletrônico</mark> <mark>e-CAC da Receita Federal</mark>; (B) intervenção pelo <mark>tomador de serviços ou adquirente</mark> como substituto processual; (C) prazos em <mark>dias corridos</mark>, incluindo o dia da intimação e excluindo o do vencimento; (D) sujeito passivo intimado <mark>15 dias</mark> após a data do comprovante de entrega no DTE ou no sistema de comunicação eletrônica.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q19 (gab. E · preliminar)
+> **Trecho usado:** "Alternativas que o gabarito deu como erradas: (A) formação, tramitação e julgamento por sistema eletrônico e-CAC da Receita Federal"
+> **Como cobrou:** troca de termo — a certa é "(E) o processo terá sua formação, sua tramitação e seu julgamento realizados mediante utilização de sistema eletrônico" (art. 57); a (C) usa dias corridos (são dias úteis, art. 62), a (A) presume a veracidade do documento eletrônico e a (D) fala em recibo de juntada, quando o ato vale pelo protocolo eletrônico
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]]
+
+> [!tip]- Lupa de prova: PAT do IBS: o art. 57 é a certa, os arts. 58 a 63 são as erradas
+> **O padrão:** duas provas usam o art. 57 (sistema eletrônico do CGIBS): a FCC Q19 como a certa e a Guarulhos Q122 como distrator (e-CAC). As erradas são fabricadas sobre os arts. 58 a 63. (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** (A) "presunção de autoria, de veracidade, de integridade" (o art. 58 só dá valor de original); (B) "áudio visual" e "pré-gravada"; (C) "dias corridos"; (D) "recibo de juntada".
+> **Como resolver:** o texto genérico "sistema eletrônico" é o art. 57; prazo é em dias úteis; o ato eletrônico vale no dia e na hora do envio, comprovado por protocolo (registro de 21/09 em [[ERRO REFORMA TRIBUTÁRIA]]).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
 > **Trecho usado:** "Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé"
