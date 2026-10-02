@@ -1431,7 +1431,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Princípios (art. 5º)]]: economicidade e eficiência (art. 20) e desenvolvimento nacional sustentável (art. 26) estão no rol do art. 5º.
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o sigilo do orçamento do art. 24 contrasta com a publicidade da LAI.
 > - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: o programa de integridade do art. 25, § 4º (heading ainda vazio).
-> - [[2026-09-18 Direito Administrativo]]: Objetivos, Fases e Formalidades teve 0/1 em 18/09; o assunto do TEC "Instrução do Processo Licitatório (arts. 18 a 27)" ainda não entrou em nenhum caderno.
+> - [[2026-09-18 Direito Administrativo]] e [[2026-10-01 Direito Administrativo]]: Objetivos, Fases e Formalidades teve 0/1 em 18/09; o assunto do TEC "Instrução do Processo Licitatório (arts. 18 a 27)" entrou no caderno de 01/10 e saiu sem erro.
 
 > [!quote]- Texto literal: Art. 18 (Lei 14.133/2021, PDF p.1)
 > Art. 18. A fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias, bem como abordar todas as considerações técnicas, mercadológicas e de gestão que podem interferir na contratação, compreendidos:
@@ -1697,7 +1697,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: a banca do art. 37, § 1º, é supervisionada por profissionais designados conforme o art. 7º; a comissão de 3 membros do art. 8º, § 2º, é outra regra.
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 37, § 2º, ressalva a inexigibilidade do art. 74, III.
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do concurso (julgado por melhor técnica; prazo de 35 dias úteis, art. 55, IV) fica acima.
-> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Critérios de Julgamento (arts. 33 a 39)" ainda não entrou em nenhum caderno.
+> - [[2026-10-01 Direito Administrativo]]: o assunto do TEC "Critérios de Julgamento (arts. 33 a 39)" entrou no caderno de 01/10 com 0/1. A questão errada foi a do desempate (art. 60, #2926853), que o TEC classifica aqui e que está na seção [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] (ordem: disputa final, desempenho contratual, equidade, integridade).
 
 > [!quote]- Texto literal: Art. 33 (Lei 14.133/2021, PDF p.1)
 > Art. 33. O julgamento das propostas será realizado de acordo com os seguintes critérios:
@@ -1961,7 +1961,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 72, III, exige o parecer jurídico na contratação direta, que o art. 53, § 4º, sujeita ao controle prévio.
 > - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 25, § 3º (todos os elementos do edital divulgados no mesmo dia, sem cadastro) completa o art. 54.
 > - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 13 (publicidade dos atos) e o art. 17, II (fase de divulgação do edital).
-> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Divulgação do Edital de Licitação (arts. 53 a 54)" ainda não entrou em nenhum caderno.
+> - [[2026-10-01 Direito Administrativo]]: o assunto do TEC "Divulgação do Edital de Licitação (arts. 53 a 54)" entrou no caderno de 01/10 e saiu sem erro.
 
 > [!quote]- Texto literal: Art. 53 (Lei 14.133/2021, PDF p.2)
 > Art. 53. Ao final da fase preparatória, o processo licitatório seguirá para o órgão de assessoramento jurídico da Administração, que realizará controle prévio de legalidade mediante análise jurídica da contratação.
@@ -2082,7 +2082,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 71, § 4º, estende a anulação e a revogação à contratação direta; o art. 70, III, usa o limite de dispensa de compras do art. 75, II, e o valor de P&D do art. 75, IV, "c".
 > - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: o art. 60, § 2º, preserva o art. 44 da LC 123 (empate ficto de ME e EPP).
 > - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: em 01/10 você errou a ordem do desempate (#2926853), marcando o 3º critério (equidade) no lugar do 2º (desempenho contratual).
-> - [[2026-09-18 Direito Administrativo]]: o assunto do TEC "Fases da Licitação - Julgamento, Habilitação e Encerramento (arts. 55 a 71)" ainda não entrou em nenhum caderno.
+> - [[2026-10-01 Direito Administrativo]]: o assunto do TEC "Fases da Licitação - Julgamento, Habilitação e Encerramento (arts. 55 a 71)" entrou no caderno de 01/10 e saiu sem erro; o desempate do art. 60, que o TEC classifica em Critérios de Julgamento, foi o erro #2926853.
 
 > [!quote]- Texto literal: Art. 55 (Lei 14.133/2021, PDF p.2)
 > Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
