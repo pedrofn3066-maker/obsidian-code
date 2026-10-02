@@ -939,6 +939,78 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - Art. 74 — inexigível a licitação quando inviável a competição, entre outros casos: (IV) objetos que devam ou possam ser contratados por meio de <mark style="background:rgba(240, 200, 0, 0.2)">credenciamento</mark>; (V) aquisição ou locação de imóvel cujas características de instalação e localização tornem necessária sua escolha; (III) serviços técnicos especializados de natureza predominantemente intelectual com profissionais/empresas de <mark style="background:rgba(240, 200, 0, 0.2)">notória especialização</mark> — vedada a inexigibilidade para serviços de publicidade e divulgação — abrangendo: (a) estudos técnicos, planejamentos, projetos básicos e executivos; (b) pareceres, perícias e avaliações em geral; (c) assessorias e consultorias técnicas e auditorias financeiras e tributárias; (d) fiscalização, supervisão e gerenciamento de obras e serviços; (e) patrocínio ou defesa de causas judiciais e administrativas; (f) treinamento e aperfeiçoamento de pessoal; (g) restauração de obras de arte e de bens de valor histórico; (h) controles de qualidade e tecnológico, análises, testes e ensaios de campo e laboratoriais, instrumentação e monitoramento de parâmetros específicos de obras e do meio ambiente e demais serviços de engenharia que se enquadrem na definição.
   ⚠️ Credenciamento e notória especialização (ex.: consultoria técnica de profissional renomado) são hipóteses de **inexigibilidade**, não de dispensa.
 
+### Âmbito de aplicação (arts. 1º a 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 1º, caput e incisos — quem a lei alcança:** estabelece <mark style="background:#fff88f">normas gerais</mark> de licitação e contratação para as Administrações públicas <mark style="background:#fff88f">diretas, autárquicas e fundacionais</mark> da União, dos Estados, do DF e dos Municípios, e abrange (I) os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do DF e os do Legislativo dos Municípios, <span class="g-cond">quando no desempenho de função administrativa</span>; (II) os fundos especiais e as demais entidades controladas, direta ou indiretamente, pela Administração Pública. *(Lei 14.133/2021, PDF p.1)*
+- **Art. 1º, §§ 1º a 5º — exceções e regimes especiais:** § 1º: <mark style="background:#fff88f">não são abrangidas</mark> as empresas públicas, as sociedades de economia mista e suas subsidiárias, regidas pela Lei 13.303/2016, <span class="g-cond">ressalvado o art. 178</span> (crimes em licitações). § 2º: as contratações das repartições sediadas no exterior obedecem às peculiaridades locais e aos princípios da lei, na forma de regulamentação específica de ministro de Estado. § 3º: nas licitações com recursos de empréstimo ou doação de agência oficial de cooperação estrangeira ou organismo financeiro de que o Brasil seja parte, podem ser admitidas (I) condições de acordos internacionais aprovados pelo Congresso e ratificados pelo Presidente e (II) condições peculiares das agências ou organismos, desde que (a) exigidas para obter o empréstimo ou doação, (b) não conflitem com os princípios constitucionais, (c) indicadas no contrato de empréstimo ou doação e com parecer favorável do órgão jurídico do contratante do financiamento antes da celebração (a alínea d foi vetada). § 4º: a documentação enviada ao Senado para autorizar o empréstimo faz referência a essas condições. § 5º: as contratações da gestão das reservas internacionais do País, inclusive serviços conexos, seguem ato normativo próprio do Banco Central, observado o art. 37, caput, da CF. *(PDF p.1)*
+- **Art. 2º — a que objetos se aplica:** (I) <mark style="background:#fff88f">alienação e concessão de direito real de uso de bens</mark>; (II) compra, inclusive por encomenda; (III) locação; (IV) concessão e permissão de uso de bens públicos; (V) prestação de serviços, inclusive os técnico-profissionais especializados; (VI) obras e serviços de arquitetura e engenharia; (VII) contratações de tecnologia da informação e de comunicação. *(PDF p.1)*
+- **Art. 3º — o que fica fora:** não se subordinam ao regime da lei (I) os contratos de <mark style="background:#fff88f">operação de crédito, interno ou externo, e gestão de dívida pública</mark>, incluídas a contratação de agente financeiro e a concessão de garantia a esses contratos; (II) as contratações sujeitas a <mark style="background:#fff88f">normas previstas em legislação própria</mark>. *(PDF p.1)*
+- **Art. 4º — ME e EPP:** aplicam-se às licitações e contratos da lei os <mark style="background:#fff88f">arts. 42 a 49 da LC 123/2006</mark>. § 1º: não se aplicam (I) em bens ou serviços em geral, ao <span class="g-cond">item</span> cujo valor estimado for superior à receita bruta máxima admitida para enquadramento como empresa de pequeno porte; (II) em obras e serviços de engenharia, às <span class="g-cond">licitações</span> cujo valor estimado for superior a essa receita bruta máxima. § 2º: os benefícios ficam limitados às microempresas e empresas de pequeno porte que, no ano-calendário da licitação, <span class="g-cond">ainda não tenham celebrado contratos</span> com a Administração cujos valores somados extrapolem a receita bruta máxima da EPP, e o órgão exige declaração de observância desse limite. § 3º: nas contratações com vigência superior a 1 ano, considera-se o <span class="g-num">valor anual</span> do contrato na aplicação dos §§ 1º e 2º. *(PDF p.1)*
+
+> [!tip]- Lupa: o que a lei alcança e o que fica fora (arts. 1º a 3º)
+> **A ideia em uma frase:** a lei vale para a Administração direta, autárquica e fundacional de todos os entes e para sete tipos de objeto, e deixa de fora as estatais, as operações de crédito e o que tiver lei própria.
+>
+> **Passo a passo:** (1) quem: Administrações diretas, autárquicas e fundacionais, os Poderes Legislativo e Judiciário na função administrativa, fundos especiais e entidades controladas (art. 1º, caput, I e II); (2) quem fica fora: empresas públicas, sociedades de economia mista e subsidiárias (Lei 13.303), ressalvado o art. 178 (§ 1º); (3) o quê: alienação e direito real de uso, compra (inclusive por encomenda), locação, concessão e permissão de uso de bens, serviços, obras e serviços de engenharia e TIC (art. 2º); (4) o que fica fora: operações de crédito e gestão da dívida pública (com agente financeiro e garantia) e contratações com legislação própria (art. 3º); (5) regimes especiais: repartições no exterior (§ 2º), empréstimo ou doação de organismo estrangeiro (§ 3º) e reservas internacionais, por ato do Banco Central (§ 5º). Exemplo ilustrativo (sem lastro): a compra de material pela prefeitura segue a lei; a contratação de um agente financeiro para uma operação de crédito do município não.
+>
+> **O erro clássico:** incluir as estatais no regime da lei (o § 1º as exclui, ressalvado o art. 178), dizer que a alienação de bens não é objeto da lei (o art. 2º, I, a inclui), tratar a operação de crédito como contratação comum, ou estender o Legislativo e o Judiciário a toda a atividade (só quando exercem função administrativa).
+
+> [!tip]- Lupa: ME e EPP: limite do item, da licitação e do ano (art. 4º)
+> **A ideia em uma frase:** o tratamento diferenciado de ME e EPP tem dois limites de valor, que mudam conforme o objeto, e um limite anual por empresa.
+>
+> **Passo a passo:** (1) o caput aplica os arts. 42 a 49 da LC 123 (regularidade fiscal, empate ficto, licitações exclusivas); (2) bens e serviços em geral: o benefício não vale para o **item** acima da receita bruta máxima da EPP (§ 1º, I); (3) obras e serviços de engenharia: não vale para a **licitação** acima desse teto (§ 1º, II); (4) o benefício é só para ME e EPP que, no ano-calendário da licitação, ainda não celebraram contratos com a Administração que somem mais que o teto, com declaração do licitante (§ 2º); (5) em contratos com vigência superior a 1 ano, usa-se o valor anual (§ 3º).
+>
+> **O erro clássico:** aplicar o teto à licitação inteira nas compras (é por item) ou ao item nas obras (é por licitação), esquecer a declaração do licitante, ou usar o valor global em contrato plurianual (o § 3º manda usar o anual).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o art. 1º alcança a Administração direta, autárquica e fundacional, e as entidades controladas.
+> - [[P1 - Direito Administrativo#Disposições transitórias e finais (arts. 181 a 194)]]: o art. 178 (crimes) é a ressalva do art. 1º, § 1º, e o art. 185 aplica esses crimes às estatais; o art. 186 aplica a lei subsidiariamente às Leis 8.987, 11.079 e 12.232 (legislação própria do art. 3º, II).
+> - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 92, § 1º, I e III (financiamento internacional e unidades no exterior) retoma o art. 1º, §§ 2º e 3º.
+> - [[P1 - Direito Administrativo#Alienação de bens (arts. 76 e 77)]] e [[P1 - Direito Administrativo#- Bens Públicos.]]: o art. 2º, I e IV, inclui a alienação e a concessão e permissão de uso de bens públicos.
+> - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: as estatais seguem a Lei 13.303, fora da lei (art. 1º, § 1º).
+> - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]] e [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]]: as regras que o art. 4º aplica e a receita bruta máxima da EPP.
+> - [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]: o seu erro de 21/09 sobre ME e EPP em licitações (#974730) trata dessas mesmas regras.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] e [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 5º e os objetivos do art. 11 vêm logo depois deste âmbito.
+
+> [!quote]- Texto literal: Art. 1º (Lei 14.133/2021, PDF p.1)
+> Art. 1º Esta Lei estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, e abrange:
+> I - os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do Distrito Federal e os órgãos do Poder Legislativo dos Municípios, quando no desempenho de função administrativa;
+> II - os fundos especiais e as demais entidades controladas direta ou indiretamente pela Administração Pública.
+> § 1º Não são abrangidas por esta Lei as empresas públicas, as sociedades de economia mista e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016, ressalvado o disposto no art. 178 desta Lei.
+> § 2º As contratações realizadas no âmbito das repartições públicas sediadas no exterior obedecerão às peculiaridades locais e aos princípios básicos estabelecidos nesta Lei, na forma de regulamentação específica a ser editada por ministro de Estado.
+> § 3º Nas licitações e contratações que envolvam recursos provenientes de empréstimo ou doação oriundos de agência oficial de cooperação estrangeira ou de organismo financeiro de que o Brasil seja parte, podem ser admitidas:
+> I - condições decorrentes de acordos internacionais aprovados pelo Congresso Nacional e ratificados pelo Presidente da República;
+> II - condições peculiares à seleção e à contratação constantes de normas e procedimentos das agências ou dos organismos, desde que:
+> a) sejam exigidas para a obtenção do empréstimo ou doação;
+> b) não conflitem com os princípios constitucionais em vigor;
+> c) sejam indicadas no respectivo contrato de empréstimo ou doação e tenham sido objeto de parecer favorável do órgão jurídico do contratante do financiamento previamente à celebração do referido contrato;
+> d) (VETADO).
+> § 4º A documentação encaminhada ao Senado Federal para autorização do empréstimo de que trata o § 3º deste artigo deverá fazer referência às condições contratuais que incidam na hipótese do referido parágrafo.
+> § 5º As contratações relativas à gestão, direta e indireta, das reservas internacionais do País, inclusive as de serviços conexos ou acessórios a essa atividade, serão disciplinadas em ato normativo próprio do Banco Central do Brasil, assegurada a observância dos princípios estabelecidos no caput do art. 37 da Constituição Federal.
+
+> [!quote]- Texto literal: Art. 2º (Lei 14.133/2021, PDF p.1)
+> Art. 2º Esta Lei aplica-se a:
+> I - alienação e concessão de direito real de uso de bens;
+> II - compra, inclusive por encomenda;
+> III - locação;
+> IV - concessão e permissão de uso de bens públicos;
+> V - prestação de serviços, inclusive os técnico-profissionais especializados;
+> VI - obras e serviços de arquitetura e engenharia;
+> VII - contratações de tecnologia da informação e de comunicação.
+
+> [!quote]- Texto literal: Art. 3º (Lei 14.133/2021, PDF p.1)
+> Art. 3º Não se subordinam ao regime desta Lei:
+> I - contratos que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública, incluídas as contratações de agente financeiro e a concessão de garantia relacionadas a esses contratos;
+> II - contratações sujeitas a normas previstas em legislação própria.
+
+> [!quote]- Texto literal: Art. 4º (Lei 14.133/2021, PDF p.1)
+> Art. 4º Aplicam-se às licitações e contratos disciplinados por esta Lei as disposições constantes dos arts. 42 a 49 da Lei Complementar nº 123, de 14 de dezembro de 2006.
+> § 1º As disposições a que se refere o caput deste artigo não são aplicadas:
+> I - no caso de licitação para aquisição de bens ou contratação de serviços em geral, ao item cujo valor estimado for superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte;
+> II - no caso de contratação de obras e serviços de engenharia, às licitações cujo valor estimado for superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte.
+> § 2º A obtenção de benefícios a que se refere o caput deste artigo fica limitada às microempresas e às empresas de pequeno porte que, no ano-calendário de realização da licitação, ainda não tenham celebrado contratos com a Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte, devendo o órgão ou entidade exigir do licitante declaração de observância desse limite na licitação.
+> § 3º Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato na aplicação dos limites previstos nos §§ 1º e 2º deste artigo.
+
 ### Definições (art. 6º)
 - [ ] status [dom:: 0] [peso:: 2]
 
