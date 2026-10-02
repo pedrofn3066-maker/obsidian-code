@@ -142,6 +142,61 @@ Nível P1: identificar em qual demonstração cada evento aparece, e as três at
 
 Relacionado e já escrito: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA]] — a diferença entre ORA e resultado é o que separa DRA de DRE.
 
+### Qual demonstração responde a pergunta
+- [ ] status [dom:: 0] [peso:: 2]
+
+A questão costuma descrever a pergunta e pedir a demonstração. Troca típica: DVA × DMPL em "distribuição do lucro", DRE × Balanço em "capacidade de pagar o curto prazo".
+
+| Demonstração | Responde | Não confundir com |
+| --- | --- | --- |
+| **BP** | posição patrimonial em uma **data**: ativos, passivos, PL, liquidez | DRE (que é de **período**) |
+| **DRE** | desempenho do **período**: receitas, despesas, lucro | DRA (que soma o que a DRE não reconhece) |
+| **DRA** | resultado do período **mais** os ORA (resultado abrangente) | DRE |
+| **DMPL** | **todas as movimentações das contas do PL**: lucro, reservas, dividendos, capital, tesouraria; é onde se vê o **destino do lucro** | DVA (distribui riqueza, não lucro) |
+| **DFC** | entradas e saídas de **caixa** por atividade (operacional, investimento, financiamento) | DRE (regime de competência) |
+| **DVA** | **riqueza gerada** e como é distribuída (pessoal, governo, terceiros, sócios) | DMPL |
+
+⚠️ A palavra "distribuição" aparece em DVA e em DMPL. DVA distribui **valor adicionado** entre quem contribuiu para gerá-lo; DMPL mostra a **destinação do lucro** (reservas, dividendos, retido). Foi a troca do caderno C06 (30/09), que está em Erradas/ERRO CONTABILIDADE GERAL.
+
+### DMPL
+- [ ] status [dom:: 0] [peso:: 2]
+
+Nível P1: saber o que a DMPL mostra e **o que muda o saldo total do PL**.
+
+→ [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\|DMPL na Avançada]] — colunas e linhas, tabela do que altera ou não o saldo, DRA contida na DMPL.
+
+- **Facultativa** pela Lei 6.404, **obrigatória** pelo CPC 26. Quando é apresentada, dispensa a DLPA.
+- É a demonstração mais abrangente do PL: a DLPA mostra só a conta de lucros/prejuízos.
+- **Constituir reserva de lucros não altera o total do PL** (só move de conta); **constituir reserva de capital altera**. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total.
+
+### DRA
+- [ ] status [dom:: 1] [peso:: 2.4]
+
+Nível P1: **resultado abrangente = lucro líquido + outros resultados abrangentes (ORA)**, e saber o que é ORA.
+
+→ [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA na Avançada]] — composição completa, DRA × DMPL.
+
+**Definição que a banca repete:** resultado abrangente é a mutação do PL no período que **não** vem de transações com os sócios na qualidade de proprietários. Então aumento de capital, dividendos e compra de ações em tesouraria **ficam fora**.
+
+**Fórmula que fecha a conta:** variação do PL = resultado abrangente ± transações com os sócios.
+
+Exemplo: PL inicial 1.000; lucro líquido 200; ORA de hedge de fluxo de caixa +50; dividendos pagos 80; aumento de capital com recursos dos sócios 100.
+- Resultado abrangente = 200 + 50 = **250** (dividendos e aumento de capital não entram)
+- PL final = 1.000 + 250 − 80 + 100 = **1.270**
+
+ORA que a banca cita (todos vão para o PL, em Ajustes de Avaliação Patrimonial, e não passam pela DRE):
+- ganhos e perdas **atuariais** de plano de benefício definido
+- **conversão cambial** de demonstrações de operação no exterior
+- **hedge de fluxo de caixa** (parte efetiva)
+- ativos financeiros a **valor justo por meio de ORA**
+- ORA de investida avaliada por **equivalência patrimonial**
+
+⚠️ A Avançada escreve "ativos financeiros disponíveis para venda". Esse é o nome antigo (CPC 38); hoje o CPC 48 fala em valor justo por meio de ORA. A banca ainda pode usar o nome antigo.
+
+⚠️ Pelo CPC 26, os ORA são agrupados em **os que não serão reclassificados para o resultado** (por exemplo, ganhos e perdas atuariais) e **os que poderão ser** (por exemplo, conversão cambial e hedge de fluxo de caixa). Quando o item é reclassificado, o valor sai do ORA e passa pela DRE.
+
+⚠️ DRE e DRA são apresentadas **separadamente**. A DRA pode estar contida na DMPL, mas apresentá-la **somente** na DMPL é vedado.
+
 
 ## Ativo, passivo e patrimônio líquido
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -157,6 +212,30 @@ Nível P1: definição e classificação dos três elementos; circulante × não
 > **Trecho usado:** "Cuidado com o ciclo operacional: ele classifica em circulante e não circulante, mas não define o exercício social"
 > **Como cobrou:** rol — pede a incorreta: "(C) As obrigações da companhia… serão classificadas no passivo circulante quando se vencerem no exercício seguinte, e no passivo não circulante se tiverem vencimento em prazo maior, sem qualquer exceção relacionada ao ciclo operacional". A nota traz o ciclo operacional como critério da classificação; o art. 180 (fora da nota) ressalva o ciclo maior que o exercício.
 > **Lastro:** PDF p. 25 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q48]]
+
+
+### Dividendos
+- [ ] status [dom:: 4] [peso:: 1.2]
+
+Nível P1: calcular o dividendo obrigatório e saber como cada tipo de distribuição mexe no PL.
+
+→ [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e\|Dividendos na Avançada]] — art. 201, base de cálculo (LLE ajustado), os três cenários do estatuto, lançamentos e dividendo adicional proposto.
+
+**Conta que a banca cobra:** dividendo obrigatório = percentual × lucro líquido **ajustado**, e a base desconta a reserva legal e as outras reservas **constituídas no ano**.
+
+Exemplo: lucro líquido 1.000; reserva legal constituída 50 (5%); estatuto omisso; sem outras reservas.
+- Base (LLE ajustado) = 1.000 − 50 = 950
+- Dividendo obrigatório = 50% × 950 = **475**
+- Lançamento: `D Lucros Acumulados 475 / C Dividendos a Pagar 475` (passivo)
+
+⚠️ Percentual: estatuto **omisso** = 50%; assembleia que altera o estatuto para introduzir norma = **não inferior a 25%**; estatuto com percentual fixado = esse percentual. Trocar 50% por 25% é o erro mais fácil.
+
+Como cada coisa mexe no PL:
+- **Dividendo obrigatório** é a única destinação do resultado que **reduz o PL** (as reservas só movem conta). Quando declarado, vira **passivo**.
+- **Dividendo adicional proposto**: declarado **antes** do encerramento do período, fica **no PL** até a assembleia aprovar (depois vai para o passivo); declarado **depois**, não se contabiliza e vai só em **nota explicativa**.
+- **Dividendos recebidos** de investida: pelo **MEP**, reduzem o saldo do investimento (`D Dividendos a Receber / C Investimentos`) e não são receita; pelo **método de custo**, são receita. Ver [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|MEP]].
+
+<mark style="background:#fff88f">Lacuna:</mark> o título da seção na Avançada inclui **juros sobre capital próprio**, mas ela só trata de dividendos. Hoje o cofre só diz que o JCP é tratado como dividendo e **não entra na DRE** (seção da DRE, na Avançada). Limite, retenção e efeito tributário do JCP ficaram sem nota e dependem de fonte oficial antes de entrarem.
 
 
 ## Estoques e custo das mercadorias vendidas
@@ -225,11 +304,35 @@ Medem a capacidade de pagamento. AC = Ativo Circulante, PC = Passivo Circulante,
 | Índice | Fórmula | Leitura |
 | --- | --- | --- |
 | Liquidez Corrente (LC) | AC / PC | quanto de AC para cada R$1 de dívida de curto prazo |
-| Liquidez Seca (LS) | (AC − Estoques) / PC | igual à LC, mas sem depender de vender estoque |
+| Liquidez Seca (LS) | (AC − Estoques) / PC (algumas fontes tiram também as despesas antecipadas) | igual à LC, mas sem depender de vender estoque |
 | Liquidez Imediata (LI) | Disponibilidades / PC | só caixa e equivalentes cobrem a dívida de curto prazo |
 | Liquidez Geral (LG) | (AC + Realizável a Longo Prazo) / (PC + PNC) | inclui curto **e** longo prazo — o mais cauteloso |
 
-Em todos: quanto maior, melhor (acima de 1 é considerado sadio) — exceto a Liquidez Imediata, que costuma ser baixa mesmo em empresa saudável, por não ser eficiente manter caixa parado.
+Em todos: quanto maior, maior a folga para pagar as dívidas (acima de 1 é considerado sadio) — exceto a Liquidez Imediata, que costuma ser baixa mesmo em empresa saudável, por não ser eficiente manter caixa parado.
+
+⚠️ **Liquidez alta demais não é "mais seguro", é ativo ocioso.** A liquidez corrente muito acima de 1 pode indicar estoque encalhado, clientes demorando a pagar ou caixa parado: **ineficiência** na gestão do capital de giro, não risco. Foi o erro do caderno C06 (#3872710), em que a leitura saiu invertida.
+
+**Capital Circulante Líquido: CCL = AC − PC.** LC > 1 equivale a CCL positivo; LC = 1 a CCL zero; LC < 1 a CCL negativo.
+
+Exemplo para fixar o que cada índice inclui. Disponibilidades 50, Clientes 130, Estoques 120 (AC = 300); Realizável a Longo Prazo 100; PC 150; PNC 200.
+- LC = 300 / 150 = **2,0**
+- LS = (300 − 120) / 150 = **1,2**
+- LI = 50 / 150 = **0,33**
+- LG = (300 + 100) / (150 + 200) = 400 / 350 = **1,14**
+- CCL = 300 − 150 = **150**
+
+A ordem é sempre LI ≤ LS ≤ LC, porque cada um tira itens do numerador da seguinte; a LG pode ficar acima ou abaixo da LC, conforme o longo prazo.
+
+**Como um fato muda cada índice** (a banca pergunta isso trocando uma palavra):
+
+| Fato | LC | LS | LI | CCL |
+| --- | --- | --- | --- | --- |
+| **Pagar dívida de curto prazo com caixa** (AC e PC caem o mesmo valor) | sobe se LC > 1; cai se LC < 1 | idem (sobe se LS > 1) | cai se LI < 1, que é o caso comum | não muda |
+| **Comprar mercadoria a prazo** (AC e PC sobem o mesmo valor) | cai se LC > 1 | cai | cai | não muda |
+| **Comprar mercadoria à vista** (caixa vira estoque) | não muda | cai | cai | não muda |
+| **Passar a vender a prazo em vez de à vista** | não muda | não muda | **cai** (menos caixa) | não muda |
+
+Prova da primeira linha: LC = 200/100 = 2,0; paga 50 com caixa → 150/50 = 3,0 (subiu). Com LC = 50/100 = 0,5; paga 20 → 30/80 = 0,375 (caiu). O CCL não mexe porque AC e PC caem juntos. A última linha foi a questão da loja que passou a vender a prazo (TEC #3231483): só a Liquidez Imediata é afetada, porque Clientes entra na LC, LS e LG.
 
 ### Índices de Endividamento (Estrutura de Capital)
 
@@ -301,9 +404,21 @@ Mede a geração de caixa operacional "bruta", isolada de decisões de financiam
 | | O que mede | Fórmula |
 | --- | --- | --- |
 | **Alavancagem Operacional (GAO)** | efeito de Δ vendas sobre o lucro operacional, via custos fixos | GAO = 1 + (Custos Fixos / Lucro) — desenvolvido em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)\|Avançada — Bloco C]] |
-| **Alavancagem Financeira (GAF)** | efeito do capital de terceiros sobre o retorno do sócio | GAF = ROE / ROA (equivalente: LAJIR / LAIR) |
+| **Alavancagem Financeira (GAF)** | efeito do capital de terceiros sobre o retorno do sócio | GAF = ROE / ROA |
 
-GAF > 1: a dívida trabalha a favor do acionista (o retorno sobre o Ativo supera o custo da dívida, e o excedente potencializa o ROE) → alavancagem financeira favorável. GAF < 1: desfavorável (o custo da dívida corrói o retorno do sócio). GAF = 1: neutra.
+GAF > 1: a dívida trabalha a favor do acionista (o retorno sobre o Ativo supera o custo da dívida, e o excedente potencializa o ROE) → alavancagem financeira favorável. GAF < 1: desfavorável (o custo da dívida corrói o retorno do sócio). GAF = 1: neutra (ou nula, conforme o autor).
+
+**Como calcular** (o enunciado costuma dar os insumos):
+- ROE = Lucro Líquido / Patrimônio Líquido
+- ROA = retorno sobre o Ativo. Em boa parte das questões é Lucro Líquido / Ativo Total; alguns autores usam o resultado operacional (antes do custo da dívida) no numerador. **Use a base que o enunciado der**, e confira se pede Ativo ou Ativo médio.
+
+Exemplo: LL 120; PL 400; Ativo Total 1.000.
+- ROE = 120 / 400 = 30%; ROA = 120 / 1.000 = 12%
+- GAF = 30% / 12% = **2,5** → favorável
+
+⚠️ **Não confundir os dois "graus".** A **alavancagem operacional** (GAO) parte dos **custos fixos** e liga vendas a lucro operacional; a **financeira** parte do **capital de terceiros** e liga retorno do ativo a retorno do sócio. Quem tem dívida e custo fixo alto tem as duas, e o risco soma.
+
+⚠️ A fórmula LAJIR / LAIR, que aparecia aqui como "equivalente", é outra medida: o grau de alavancagem financeira da administração financeira, que mede a sensibilidade do lucro por ação à variação do LAJIR. Não é o ROE / ROA. Se a questão der LAJIR e LAIR, aplique essa; se der ROE e ROA, aplique a primeira.
 
 
 ## Noções de contabilidade aplicada ao setor público (CASP) — cobertura preventiva

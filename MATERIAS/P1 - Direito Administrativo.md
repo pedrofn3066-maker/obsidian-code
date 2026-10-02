@@ -2207,12 +2207,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85% (oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da proposta, sem prejuízo das demais garantias exigíveis de acordo com esta Lei.
 
 > [!quote]- Texto literal: Art. 60 (Lei 14.133/2021, PDF p.2)
-> Art. 60. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem:
-> I - disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à classificação;
-> II - avaliação do desempenho contratual prévio dos licitantes, para a qual deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos nesta Lei;
-> III - desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, conforme regulamento;
-> IV - desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
-> § 1º Em igualdade de condições, se não houver desempate, será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:
+> Art. 60. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, <span class="g-cond">nesta ordem</span>:
+> I - <span class="g-cond">disputa final</span>, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à classificação;
+> II - <mark style="background:#fff88f">avaliação do desempenho contratual prévio</mark> dos licitantes, para a qual deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações previstos nesta Lei;
+> III - desenvolvimento pelo licitante de <span class="g-cond">ações de equidade entre homens e mulheres</span> no ambiente de trabalho, conforme regulamento;
+> IV - desenvolvimento pelo licitante de <span class="g-cond">programa de integridade</span>, conforme orientações dos órgãos de controle.
+> § 1º <span class="g-cond">Em igualdade de condições, se não houver desempate</span>, será assegurada preferência, sucessivamente, aos bens e serviços produzidos ou prestados por:
 > I - empresas estabelecidas no território do Estado ou do Distrito Federal do órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no caso de licitação realizada por órgão ou entidade de Município, no território do Estado em que este se localize;
 > II - empresas brasileiras;
 > III - empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
@@ -2400,8 +2400,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 75 (Lei 14.133/2021, PDF p.2; sem as remissões de vigência do Planalto e só com a redação vigente dos incisos XVI e XVII)
 > Art. 75. É dispensável a licitação:
-> I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores;
-> II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras;
+> I - para contratação que envolva valores inferiores a <span class="g-num">R$ 100.000,00 (cem mil reais)</span>, no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores;
+> II - para contratação que envolva valores inferiores a <span class="g-num">R$ 50.000,00 (cinquenta mil reais)</span>, no caso de outros serviços e compras;
 > III - para contratação que mantenha todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano, quando se verificar que naquela licitação:
 > a) não surgiram licitantes interessados ou não foram apresentadas propostas válidas;
 > b) as propostas apresentadas consignaram preços manifestamente superiores aos praticados no mercado ou incompatíveis com os fixados pelos órgãos oficiais competentes;
@@ -2499,7 +2499,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 76 (Lei 14.133/2021, PDF p.2)
 > Art. 76. A alienação de bens da Administração Pública, subordinada à existência de interesse público devidamente justificado, será precedida de avaliação e obedecerá às seguintes normas:
-> I - tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, exigirá autorização legislativa e dependerá de licitação na modalidade leilão, dispensada a realização de licitação nos casos de:
+> I - tratando-se de bens imóveis, inclusive os pertencentes às autarquias e às fundações, <span class="g-cond">exigirá autorização legislativa e dependerá de licitação na modalidade leilão</span>, dispensada a realização de licitação nos casos de:
 > a) dação em pagamento;
 > b) doação, permitida exclusivamente para outro órgão ou entidade da Administração Pública, de qualquer esfera de governo, ressalvado o disposto nas alíneas “f”, “g” e “h” deste inciso;
 > c) permuta por outros imóveis que atendam aos requisitos relacionados às finalidades precípuas da Administração, desde que a diferença apurada não ultrapasse a metade do valor do imóvel que será ofertado pela União, segundo avaliação prévia, e ocorra a torna de valores, sempre que for o caso;
@@ -2517,7 +2517,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > d) venda de títulos, observada a legislação pertinente;
 > e) venda de bens produzidos ou comercializados por entidades da Administração Pública, em virtude de suas finalidades;
 > f) venda de materiais e equipamentos sem utilização previsível por quem deles dispõe para outros órgãos ou entidades da Administração Pública.
-> § 1º A alienação de bens imóveis da Administração Pública cuja aquisição tenha sido derivada de procedimentos judiciais ou de dação em pagamento dispensará autorização legislativa e exigirá apenas avaliação prévia e licitação na modalidade leilão.
+> § 1º A alienação de bens imóveis da Administração Pública cuja aquisição tenha sido derivada de procedimentos judiciais ou de dação em pagamento <span class="g-cond">dispensará autorização legislativa e exigirá apenas avaliação prévia e licitação na modalidade leilão</span>.
 > § 2º Os imóveis doados com base na alínea “b” do inciso I do caput deste artigo, cessadas as razões que justificaram sua doação, serão revertidos ao patrimônio da pessoa jurídica doadora, vedada sua alienação pelo beneficiário.
 > § 3º A Administração poderá conceder título de propriedade ou de direito real de uso de imóvel, admitida a dispensa de licitação, quando o uso destinar-se a:
 > I - outro órgão ou entidade da Administração Pública, qualquer que seja a localização do imóvel;
@@ -2537,7 +2537,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 7º Na hipótese do § 6º deste artigo, caso o donatário necessite oferecer o imóvel em garantia de financiamento, a cláusula de reversão e as demais obrigações serão garantidas por hipoteca em segundo grau em favor do doador.
 
 > [!quote]- Texto literal: Art. 77 (Lei 14.133/2021, PDF p.2)
-> Art. 77. Para a venda de bens imóveis, será concedido direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação.
+> Art. 77. Para a venda de bens imóveis, será concedido <span class="g-cond">direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação</span>.
 
 ### Instrumentos auxiliares (arts. 78 a 88)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3183,7 +3183,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Será aplicado o disposto na alínea “d” do inciso II do caput deste artigo às contratações de obras e serviços de engenharia, quando a execução for obstada pelo atraso na conclusão de procedimentos de desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado.
 
 > [!quote]- Texto literal: Art. 125 (Lei 14.133/2021, PDF p.3)
-> Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+> Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até <span class="g-num">25% (vinte e cinco por cento)</span> do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, <span class="g-cond">no caso de reforma de edifício ou de equipamento</span>, o limite para os acréscimos será de <span class="g-num">50% (cinquenta por cento)</span>.
 
 > [!quote]- Texto literal: Art. 126 (Lei 14.133/2021, PDF p.3)
 > Art. 126. As alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei não poderão transfigurar o objeto da contratação.
@@ -3279,13 +3279,13 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > IX - não cumprimento das obrigações relativas à reserva de cargos prevista em lei, bem como em outras normas específicas, para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz.
 > § 1º poderá especificar procedimentos e critérios para verificação da ocorrência dos motivos previstos no caput deste artigo.
 > § 2º O contratado terá direito à extinção do contrato nas seguintes hipóteses:
-> I - supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato além do limite permitido no art. 125 desta Lei;
-> II - suspensão de execução do contrato, por ordem escrita da Administração, por prazo superior a 3 (três) meses;
-> III - repetidas suspensões que totalizem 90 (noventa) dias úteis, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas;
-> IV - atraso superior a 2 (dois) meses, contado da emissão da nota fiscal, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos;
-> V - não liberação pela Administração, nos prazos contratuais, de área, local ou objeto, para execução de obra, serviço ou fornecimento, e de fontes de materiais naturais especificadas no projeto, inclusive devido a atraso ou descumprimento das obrigações atribuídas pelo contrato à Administração relacionadas a desapropriação, a desocupação de áreas públicas ou a licenciamento ambiental.
+> I - supressão, por parte da Administração, de obras, serviços ou compras que acarrete modificação do valor inicial do contrato <span class="g-cond">além do limite permitido no art. 125 desta Lei</span>;
+> II - suspensão de execução do contrato, por ordem escrita da Administração, por prazo <span class="g-prazo">superior a 3 (três) meses</span>;
+> III - repetidas suspensões que totalizem <span class="g-prazo">90 (noventa) dias úteis</span>, independentemente do pagamento obrigatório de indenização pelas sucessivas e contratualmente imprevistas desmobilizações e mobilizações e outras previstas;
+> IV - atraso <span class="g-prazo">superior a 2 (dois) meses, contado da emissão da nota fiscal</span>, dos pagamentos ou de parcelas de pagamentos devidos pela Administração por despesas de obras, serviços ou fornecimentos;
+> V - não liberação pela Administração, <span class="g-prazo">nos prazos contratuais</span>, de área, local ou objeto, para execução de obra, serviço ou fornecimento, e de fontes de materiais naturais especificadas no projeto, inclusive devido a atraso ou descumprimento das obrigações atribuídas pelo contrato à Administração relacionadas a desapropriação, a desocupação de áreas públicas ou a licenciamento ambiental.
 > § 3º As hipóteses de extinção a que se referem os incisos II, III e IV do § 2º deste artigo observarão as seguintes disposições:
-> I - não serão admitidas em caso de calamidade pública, de grave perturbação da ordem interna ou de guerra, bem como quando decorrerem de ato ou fato que o contratado tenha praticado, do qual tenha participado ou para o qual tenha contribuído;
+> I - <span class="g-cond">não serão admitidas em caso de calamidade pública, de grave perturbação da ordem interna ou de guerra</span>, bem como quando decorrerem de ato ou fato que o contratado tenha praticado, do qual tenha participado ou para o qual tenha contribuído;
 > II - assegurarão ao contratado o direito de optar pela suspensão do cumprimento das obrigações assumidas até a normalização da situação, admitido o restabelecimento do equilíbrio econômico-financeiro do contrato, na forma da alínea “d” do inciso II do caput do art. 124 desta Lei.
 > § 4º Os emitentes das garantias previstas no art. 96 desta Lei deverão ser notificados pelo contratante quanto ao início de processo administrativo para apuração de descumprimento de cláusulas contratuais.
 
@@ -3440,7 +3440,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até 6 (seis) meses, prorrogável uma única vez.
 
 > [!quote]- Texto literal: Art. 149 (Lei 14.133/2021, PDF p.3)
-> Art. 149. A nulidade não exonerará a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, desde que não lhe seja imputável, e será promovida a responsabilização de quem lhe tenha dado causa.
+> Art. 149. A nulidade <span class="g-cond">não exonerará</span> a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem lhe tenha dado causa.
 
 > [!quote]- Texto literal: Art. 150 (Lei 14.133/2021, PDF p.3)
 > Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.
@@ -3689,9 +3689,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 169 (Lei 14.133/2021, PDF p.4)
 > Art. 169. As contratações públicas deverão submeter-se a práticas contínuas e permanentes de gestão de riscos e de controle preventivo, inclusive mediante adoção de recursos de tecnologia da informação, e, além de estar subordinadas ao controle social, sujeitar-se-ão às seguintes linhas de defesa:
-> I - primeira linha de defesa, integrada por servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade;
-> II - segunda linha de defesa, integrada pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade;
-> III - terceira linha de defesa, integrada pelo órgão central de controle interno da Administração e pelo tribunal de contas.
+> I - primeira linha de defesa, integrada por <span class="g-comp">servidores e empregados públicos, agentes de licitação e autoridades que atuam na estrutura de governança do órgão ou entidade</span>;
+> II - segunda linha de defesa, integrada pelas <span class="g-comp">unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade</span>;
+> III - terceira linha de defesa, integrada pelo <span class="g-comp">órgão central de controle interno da Administração e pelo tribunal de contas</span>.
 > § 1º Na forma de regulamento, a implementação das práticas a que se refere o caput deste artigo será de responsabilidade da alta administração do órgão ou entidade e levará em consideração os custos e os benefícios decorrentes de sua implementação, optando-se pelas medidas que promovam relações íntegras e confiáveis, com segurança jurídica para todos os envolvidos, e que produzam o resultado mais vantajoso para a Administração, com eficiência, eficácia e efetividade nas contratações públicas.
 > § 2º Para a realização de suas atividades, os órgãos de controle deverão ter acesso irrestrito aos documentos e às informações necessárias à realização dos trabalhos, inclusive aos documentos classificados pelo órgão ou entidade nos termos da Lei nº 12.527, de 18 de novembro de 2011, e o órgão de controle com o qual foi compartilhada eventual informação sigilosa tornar-se-á corresponsável pela manutenção do seu sigilo.
 > § 3º Os integrantes das linhas de defesa a que se referem os incisos I, II e III do caput deste artigo observarão o seguinte:

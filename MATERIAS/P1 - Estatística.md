@@ -256,6 +256,26 @@ P(A∩B∩C) = 0,6 × 0,4 × 0,3 = 0,072 = 7,2%
     
 ## Probabilidade da União
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/889?indice=1&materia=882)
+
+**P(A∪B) = P(A) + P(B) − P(A∩B)** — probabilidade de ocorrer A **ou** B (pelo menos um dos dois). O "ou" é inclusivo: vale A sozinho, B sozinho e os dois juntos.
+
+⚠️ Somar P(A) + P(B) conta a interseção duas vezes; por isso se subtrai P(A∩B) uma vez. Esquecer o desconto é a pegadinha clássica.
+
+Dois casos particulares:
+- **Mutuamente excludentes** (A∩B = ∅, não ocorrem juntos): P(A∩B) = 0, então P(A∪B) = P(A) + P(B).
+- **Independentes**: P(A∩B) = P(A) × P(B), então P(A∪B) = P(A) + P(B) − P(A)×P(B).
+
+Exemplo (dado): A = número par = {2, 4, 6}; B = número maior que 3 = {4, 5, 6}. A∩B = {4, 6}.
+P(A∪B) = 3/6 + 3/6 − 2/6 = 4/6 = 2/3
+
+Exemplo (pesquisa): 60% leem o jornal A, 50% leem o B, 30% leem os dois.
+- P(A∪B) = 0,6 + 0,5 − 0,3 = 0,8 → 80% leem pelo menos um
+- P(nenhum) = 1 − 0,8 = 0,2 → 20% (atalho: o complementar de "A ou B" é "nem A nem B")
+
+Três eventos (inclusão–exclusão, os sinais alternam):
+- P(A∪B∪C) = P(A) + P(B) + P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C)
+
+Ver [[#Probabilidade da Intersecção]] (cálculo de P(A∩B)) e [[#Eventos Independentes e Eventos Mutuamente Excludentes]] (qual dos dois casos particulares usar).
     
 ## Eventos Independentes e Eventos Mutuamente Excludentes
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/888?indice=1&materia=882)
@@ -265,12 +285,34 @@ P(A∩B∩C) = 0,6 × 0,4 × 0,3 = 0,072 = 7,2%
     
 ## Teorema da Probabilidade Total
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
+
+Serve para achar a probabilidade de um evento A quando ele pode acontecer por **caminhos diferentes**, cada um com a sua probabilidade.
+
+**Condição:** os eventos B₁, B₂, …, Bₙ formam uma **partição** do espaço amostral: são mutuamente excludentes e juntos cobrem tudo, então **P(B₁) + … + P(Bₙ) = 1**.
+
+**P(A) = P(B₁)×P(A|B₁) + P(B₂)×P(A|B₂) + … + P(Bₙ)×P(A|Bₙ)**
+
+Em palavras: percorra cada caminho, multiplique a probabilidade de entrar nele pela probabilidade de A dentro dele (é a [[#Probabilidade da Intersecção]], P(Bᵢ∩A)) e some os caminhos. Na árvore de probabilidades, cada ramo é um produto e a resposta é a soma dos ramos que terminam em A.
+
+Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, com 2%, 3% e 5% de defeito. P(peça defeituosa)?
+- X: 0,50 × 0,02 = 0,010
+- Y: 0,30 × 0,03 = 0,009
+- Z: 0,20 × 0,05 = 0,010
+- P(defeito) = 0,010 + 0,009 + 0,010 = 0,029 = **2,9%**
+
+⚠️ Antes de aplicar, confira se os P(Bᵢ) somam 100%. Se os caminhos não cobrem tudo, falta um ramo e a conta sai menor.
+
+⚠️ Não confundir com Bayes. A probabilidade total pergunta "qual a chance de A?" e a resposta é a soma acima. Bayes pergunta "sabendo que A ocorreu, qual a chance de ter vindo de Bᵢ?" e usa a probabilidade total como denominador. No exemplo, P(Z | defeito) = 0,010 / 0,029 ≈ 34,5%. Ver [[#Teorema de Bayes]].
     
 ## Teorema de Bayes
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/891?indice=1&materia=882)
     
 ## Cálculo de Probabilidades Usando Análise Combinatória
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
+
+**P = casos favoráveis / casos possíveis**, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
+
+Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as duas pretas) = C(3,2) / C(5,2) = 3 / 10. Confere com o cálculo em cascata da [[#Probabilidade da Intersecção]]: 3/5 × 2/4 = 3/10.
     
 ## Cálculo de Probabilidade a Partir de Áreas
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)

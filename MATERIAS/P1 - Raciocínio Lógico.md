@@ -167,6 +167,43 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 - [ ] status [dom:: 0] [peso:: 2]
 ### - Teoria dos Conjuntos;
 - [ ] status [dom:: 0] [peso:: 2]
+### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
+- [ ] status [dom:: 0] [peso:: 2]
+
+Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem gera outro resultado?) e **pode repetir?**. Os dois erros do caderno de 01/10 foram decidir isso errado.
+
+| Situação | Fórmula | Exemplo |
+| --- | --- | --- |
+| Etapas em sequência, uma escolha em cada | **multiplica** as possibilidades de cada etapa (princípio fundamental) | 3 camisas × 2 calças = 6 conjuntos |
+| Casos que não acontecem juntos ("ou") | **soma** os casos | 3 voos ou 2 ônibus = 5 caminhos |
+| **Todos** os elementos, só trocando de lugar | permutação simples **n!** | 4 pessoas em fila: 4! = 24 |
+| Permutação com elementos repetidos | **n! / (a! × b! × …)** | anagramas de ARARA: 5! / (3! × 2!) = 10 |
+| Escolher **p** de **n**, **ordem importa** | arranjo **A(n,p) = n! / (n − p)!** | presidente e vice entre 5: 5 × 4 = 20 |
+| Escolher **p** de **n**, **ordem não importa** | combinação **C(n,p) = n! / [p! × (n − p)!]** | comitê de 2 entre 5: 10 |
+| Escolher **p** com repetição permitida, ordem importa | **n^p** | senha de 3 algarismos de 1 a 5: 5³ = 125 |
+
+Relação que ajuda a conferir: **A(n,p) = C(n,p) × p!**. Se a ordem importa, arranjo é a combinação vezes as p! formas de ordenar o grupo escolhido.
+
+**Combinação (caderno de 01/10, #3912759).** Comitê de 4 professores entre 11, e "a ordem dos escolhidos não influencia": C(11,4) = (11 × 10 × 9 × 8) / (4 × 3 × 2 × 1) = 7.920 / 24 = **330**. Dividir por 4! é o que tira a ordem; esquecer a divisão dá 7.920 (arranjo).
+
+Propriedades para simplificar a conta: C(n,p) = C(n, n − p); C(n,0) = 1; C(n,1) = n. Por exemplo, C(11,4) = C(11,7).
+
+**Grupos "juntos" (caderno de 01/10, #3732047).** "Devem estar juntos" transforma cada grupo em um **bloco**. Conta-se o que há dentro de cada bloco, multiplica-se e permutam-se os **blocos**.
+
+Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 4, 3 algarismos de 1 a 5 (podem repetir); cada grupo junto, grupos em qualquer ordem.
+- letras: 5 × 4 = 20 (distintas, a posição conta)
+- símbolos: 4 × 3 = 12
+- algarismos: 5 × 5 × 5 = 125 (repetem)
+- ordem dos 3 blocos: 3! = 6
+- total: 20 × 12 × 125 × 6 = **180.000**
+
+⚠️ Numa senha a **posição** de cada caractere conta. Letras distintas pedem arranjo (5 × 4), não combinação (C(5,2) = 10 daria 90.000), e só os algarismos admitem repetição. Permutar os 7 caracteres (7!) em vez dos 3 blocos é o outro erro típico.
+
+Dois recursos que aparecem junto:
+- **Elemento obrigatório:** comitê de 4 entre 11 com um professor X sempre incluído: C(10,3) = 120. Sem X: C(10,4) = 210. Soma 120 + 210 = 330, que fecha com o total.
+- **"Pelo menos um":** conte o total e **tire o caso "nenhum"**. Comitê de 4 entre 7 homens e 4 mulheres com pelo menos 1 mulher: C(11,4) − C(7,4) = 330 − 35 = **295**.
+
+Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois se contam por combinação. Ver [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]].
 ### - Porcentagem;
 - [ ] status [dom:: 0] [peso:: 2]
 ### - Regra de 3;
