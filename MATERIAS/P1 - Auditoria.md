@@ -339,6 +339,139 @@ Resumo tec:
 ## - Testes em Áreas Específicas das Demonstrações Contábeis;
 - [ ] status [dom:: 2] [peso:: 2]
 
+> Fonte: Bizu do Guruja, Auditoria Privada, Bloco D (captura 01/10). O Bizu traz também diagramas (ordem dos testes, layout da NFS-e) que não vieram em texto e não entraram aqui.
+
+### Testes de superavaliação e subavaliação
+
+Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são testadas para superavaliação e para subavaliação</mark>. Ao testar as contas devedoras para superavaliação, as credoras são testadas junto, na mesma direção (consequência do método das partidas dobradas).
+
+| | Teste principal | Contas | De onde o auditor parte |
+| --- | --- | --- | --- |
+| **SUPER**avaliação | contas **devedoras** | Ativo, Despesa | do **razão geral** para o documento da transação (do MAIOR para o menor) |
+| **SUB**avaliação | contas **credoras** | Passivo, Receita | do **documento** da transação para o razão geral (do MENOR para o maior) |
+
+**Testes secundários** (dependem de todo o contexto; são o inverso dos principais): Ativo subavaliado · Passivo superavaliado · Despesa subavaliada · Receita superavaliada.
+
+**Por que alguém distorce nessa direção:**
+- superavaliar Ativo e subavaliar Passivo **aumenta o PL**, o que ajuda a atrair investidores;
+- superavaliar Despesa e subavaliar Receita **reduz o lucro**, e com ele o tributo a pagar.
+
+> [!tip]- Lupa: super × sub — de onde o teste parte
+> **A ideia em uma frase:** a palavra dá a direção do caminho. SUPER parte do maior (o saldo no razão) e desce até o documento; SUB parte do menor (o documento) e sobe até o razão.
+> **Passo a passo:** (1) veja se a conta é devedora (Ativo, Despesa) ou credora (Passivo, Receita); (2) devedora → teste principal é de superavaliação, razão → documento; credora → teste principal é de subavaliação, documento → razão; (3) o teste secundário é sempre o inverso. Exemplo do seu caderno: despesa ativada indevidamente no estoque faz o Ativo subir e a despesa sumir da DRE, então o lucro sobe. Efeito **super**, nunca sub (ver [[ERRO AUDITORIA]], 24/09).
+> **Leitura a partir do próprio Bizu** (confira antes de usar em prova): o caminho do SUB (documento → razão) é o mesmo do **rastreamento** (integridade), e o do SUPER (razão → documento) é o do **vouching** (existência), definidos logo abaixo.
+> **Onde costuma escorregar:** inverter a direção (super partindo do documento) ou o grupo de contas (Passivo no teste de super). Foi o que aconteceu nas três questões seguidas de 24/09, em que o efeito saiu invertido.
+
+### Rastreamento × vouching
+
+- **Rastreamento:** direção do teste é dos **documentos** para os **registros contábeis**; verifica a <mark style="background:rgba(240, 200, 0, 0.2)">INTEGRIDADE</mark>.
+- **Vouching:** direção do teste é dos **registros contábeis** para os **documentos**; verifica a <mark style="background:rgba(240, 200, 0, 0.2)">EXISTÊNCIA</mark>.
+
+### Ordem dos procedimentos (o Bizu avisa que é cobrada em prova)
+
+> [!quote]- Teste para **subavaliação** (documento → razão geral)
+> 1. selecionar e inspecionar o documento-suporte;
+> 2. verificar a inclusão do valor do documento no registro inicial;
+> 3. conferir a soma do registro inicial;
+> 4. verificar a inclusão do valor total do registro inicial no registro intermediário;
+> 5. conferir a soma do registro intermediário;
+> 6. verificar a inclusão do valor total do registro intermediário no registro final;
+> 7. conferir a soma do registro final;
+> 8. verificar a inclusão do valor total do registro final no razão geral;
+> 9. conferir a soma do razão geral.
+
+> [!quote]- Teste para **superavaliação** (razão geral → documento)
+> 1. conferir a soma da conta do razão geral;
+> 2. selecionar débito e conferir seu valor com o valor total do registro final;
+> 3. conferir a soma do registro final;
+> 4. selecionar parcela no registro final e conferir seu valor com o valor total do registro intermediário;
+> 5. conferir a soma do registro intermediário;
+> 6. selecionar parcela no registro intermediário e conferir seu valor com o valor total do registro inicial;
+> 7. conferir a soma do registro inicial;
+> 8. selecionar parcela no registro inicial e conferir o seu valor com a documentação comprobatória.
+
+### Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)
+
+- 💣 **Saldo credor de caixa:** em condições normais a conta Caixa não pode ter saldo credor. Caso clássico: receita de vendas não escriturada para não pagar imposto.
+- 💣 **Ativos ocultos ou fictícios:**
+  - **oculto:** não registrado, mas existe. Pode ser consequência do saldo credor de caixa: sem saldo, a empresa não consegue escriturar a compra de novas mercadorias;
+  - **fictício:** registrado, mas não existe. Ex.: máquina mantida no Imobilizado para aproveitar créditos, mas o bem não existe ou já foi alienado.
+- 💣 **Passivos ocultos ou fictícios:**
+  - **oculto:** não registrado, mas existe. Ex.: dívidas não registradas ou registradas a menor;
+  - **fictício:** registrado, mas não existe. Pode ser consequência do saldo credor de caixa: sem escriturar a entrada de dinheiro, a empresa não contabiliza o pagamento de fornecedores e empréstimos, cumpre as obrigações e as mantém nos registros.
+- **Suprimentos não comprovados.**
+- **Omissão do registro de pagamentos efetuados.**
+- **Desfalques de caixa:**
+  - **encobertos:** feitos por lançamento de compensação nos registros contábeis;
+  - **não encobertos:** sem lançamento contábil na contrapartida;
+  - **lapping:** em geral na cobrança de contas a receber; atribui-se o pagamento de um cliente a outro, e os recebimentos mais novos quitam as dívidas mais antigas;
+  - **kiting:** aproveita o tempo de compensação dos cheques para encobrir faltas decorrentes de apropriação indébita.
+
+> [!tip]- Lupa: oculto × fictício
+> **A ideia em uma frase:** "oculto" e "fictício" se separam por duas perguntas, *está registrado?* e *existe?*, e valem igual para Ativo e Passivo.
+> **Quadro:**
+> | | Registrado? | Existe? |
+> | --- | --- | --- |
+> | **Oculto** (Ativo ou Passivo) | não | sim |
+> | **Fictício** (Ativo ou Passivo) | sim | não |
+>
+> **Onde costuma escorregar:** trocar as definições ("ativo fictício é o que existe e não foi registrado") ou achar que o termo vale só para um lado do balanço. Vale para os dois. O Bizu cita o saldo credor de caixa como possível origem tanto do ativo oculto quanto do passivo fictício.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)|Reforma Tributária › Fiscalização: omissão de receita e presunções (art. 335)]] — o art. 335 da LC 214/2025 lista como omissão de receita o saldo credor de caixa, o passivo com obrigação já paga ou não comprovada, a falta de escrituração de pagamentos e o ativo oculto: são os mesmos itens da lista acima, com a base legal.
+> - [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Contabilidade Avançada › Tributos sobre Lucro]] — a mesma presunção pelo art. 293 do RIR.
+> - [[ERRO AUDITORIA]] — quadro de 27/09 (FCC SEFAZ SP) sobre efeitos de fraudes e erros em disponibilidades, o mesmo mecanismo de partidas dobradas.
+
+### Auditoria do imobilizado
+
+**Objetivos:**
+- determinar sua existência física e a permanência em uso;
+- determinar se pertence à empresa;
+- determinar se foram utilizados os princípios de contabilidade, em bases uniformes;
+- determinar se o imobilizado não contém despesas capitalizadas e, por outro lado, se as despesas não contêm itens capitalizáveis;
+- determinar se os bens foram adequadamente depreciados monetariamente, em bases aceitáveis;
+- determinar a existência de imobilizado penhorado, dado em garantia ou com restrição de uso;
+- determinar se está corretamente classificado nas demonstrações financeiras e se as divulgações cabíveis constam em notas explicativas;
+- estudar e avaliar o controle interno existente para os bens do imobilizado.
+
+**Procedimentos (ilustrativos):**
+- **Exame físico:** inspeção física dos bens do imobilizado, das obras em andamento e do imobilizado fora de uso;
+- **Confirmação:** cartórios (escrituras), fornecedores (bens adquiridos a prazo) e advogados (processos em andamento);
+- **Documentos originais:** exame documental das compras e das vendas de imobilizado.
+
+### Auditoria em investimentos
+
+**Objetivos:**
+- determinar a existência de um sistema adequado de controle interno sobre investimentos e sobre os lucros deles decorrentes;
+- determinar que os investimentos apresentados nos registros do cliente existem e são de propriedade dele;
+- determinar avaliação adequada dos investimentos e apresentação correta nas demonstrações financeiras;
+- descobrir e divulgar eventuais ônus sobre os investimentos;
+- determinar o registro adequado de resultados e de receitas com investimentos.
+
+> [!warning]- Trecho cortado no Bizu
+> Os procedimentos para existência e propriedade dos investimentos "normalmente compreendem exame ou confirmação", e o texto do Bizu termina aí, sem a lista. Complete pela NBC/livro-texto antes de dar o item como estudado.
+
+### Auditoria das contas de resultado — objetivos
+
+- determinar se todas as receitas, custos e despesas atribuídos ao período estão devidamente comprovados e contabilizados;
+- determinar se as que não são do período, ou que beneficiem exercícios futuros, estão corretamente diferidas;
+- determinar se estão contabilizadas de acordo com os princípios de contabilidade, em bases uniformes;
+- determinar se estão corretamente classificadas nas demonstrações contábeis e se as divulgações cabíveis constam em notas explicativas.
+
+### Passivo — principais erros
+
+| Erro | Objetivo da distorção | Efeito |
+| --- | --- | --- |
+| **Subavaliação do passivo** | esconder situação de dificuldade financeira, fraudar o fisco, ludibriar credores e sócios | falso quociente de liquidez; melhora a aparência da empresa junto a credores |
+| **Superavaliação do passivo** | aumentar o capital de terceiros para prejudicar credores e sócios, com intenção pseudorruinosa | juros falsos, por causa de dívidas falsas |
+| **Valores fictícios** (dívidas inexistentes, sem substância) | aumentar o volume das obrigações para iludir credores e sócios ou justificar sonegação fiscal | falso quociente de liquidez; interfere no cálculo do Imposto de Renda |
+| **Valores ocultos** | beneficiar a situação financeira; omitir compras realizadas e, assim, atingir o grupo de resultados | afeta o Imposto de Renda |
+| **Simulação** (dívida de curto prazo classificada como de longo prazo) | influenciar o quociente de liquidez a curto prazo, melhorando a aparência para credores | falso quociente de liquidez |
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Evidência em Auditoria;|Evidência em Auditoria]] — a confirmação de cartórios, fornecedores e advogados usada no imobilizado é a **confirmação externa** (antes "circularização"); o quadro de terminologia está ali.
+> - [[P1 - Auditoria#- Fraude e Erro;|Fraude e Erro]] — lapping, kiting e desfalques de caixa são fraude; o triângulo de Cressey explica o motivo.
+
 
 ## - Transações com Partes Relacionadas;
 - [ ] status [dom:: 0] [peso:: 2]

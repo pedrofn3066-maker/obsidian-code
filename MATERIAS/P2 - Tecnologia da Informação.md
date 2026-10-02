@@ -67,7 +67,7 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 - [ ] status [dom:: 0] [peso:: 3]
 
 ### Segurança da informação; malwares; backup
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-18
 
 #### 1. Resumo Teórico 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -200,7 +200,12 @@ Algumas questões tentam confundir com termos que parecem relacionados, mas não
 | **O que você tem** | Token, smartcard, celular, certificado, aplicativo autenticador. |
 | **O que você é** | Biometria: digital, face, íris, voz etc. |
 
-Boas práticas de senha: comprimento e complexidade, <mark class="prova" style="background:rgba(0,170,170,0.28)">não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA</mark>. **TOTP** é baseado em **tempo**; **HOTP**, em **contador**.
+Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.28)">comprimento e complexidade</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA</mark>. **TOTP** é baseado em **tempo**; **HOTP**, em **contador**.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q17 (gab. D · oficial)
+> **Trecho usado:** "Boas práticas de senha: comprimento e complexidade"
+> **Como cobrou:** conceito — seis itens V/F (gab. D: F, F, V, V, V, V). O item 3 ("senhas com combinações variadas de caracteres" reduzem riscos de acesso indevido) é o que a nota cobre; login compartilhado, encerramento de sessão e atualização cadastral só se resolvem por inferência.
+> **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q17]]
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q17 (gab. C · oficial)
 > **Trecho usado:** "não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA"

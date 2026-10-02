@@ -1264,7 +1264,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
 
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-23
+- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
 - **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
 - (I) Prefeito, Vice e Vereadores: mandato de **4 anos**, pleito direto e **simultâneo em todo o País**. (II) Eleição de Prefeito e Vice no **1º domingo de outubro** do ano anterior ao término do mandato; regras do art. 77 (2º turno) nos <mark>Municípios com mais de 200 mil eleitores</mark>. (III) <mark>Posse de Prefeito e Vice em 1º de janeiro</mark> do ano subsequente ao da eleição. *(p. 29)*
@@ -1462,7 +1462,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 
 **Competências dos Municípios (art. 30)** *(p. 31–32)*
 - (I) <mark>legislar sobre assuntos de interesse local</mark>; (II) <mark>suplementar a legislação federal e a estadual no que couber</mark>; (III) instituir e arrecadar seus tributos e aplicar suas rendas, com obrigação de prestar contas e publicar balancetes; (IV) criar, organizar e suprimir **distritos**, observada a legislação estadual; (V) organizar e prestar, diretamente ou sob concessão ou permissão, os serviços públicos de interesse local, incluído o <mark>transporte coletivo, que tem caráter essencial</mark>.
-- (VI) programas de **educação infantil e ensino fundamental** e (VII) atendimento à **saúde**, ambos **com a cooperação técnica e financeira da União e do Estado**; (VIII) ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano; (IX) proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
+- (VI) programas de **educação infantil e ensino fundamental** e (VII) atendimento à **saúde**, ambos **com a cooperação técnica e financeira da União e do Estado**; (VIII) ordenamento territorial, mediante <mark class="prova" style="background:rgba(0,170,170,0.28)">planejamento e controle do uso, parcelamento e ocupação do solo urbano</mark>; (IX) proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
 > [!quote]- Texto literal: art. 30 (CF/88 EC 139, p. 31–32)
 > Art. 30. Compete aos Municípios:
@@ -1484,6 +1484,16 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > VIII – promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano;
 >
 > IX – promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
+> **Trecho usado:** "legislar sobre assuntos de interesse local; (II) suplementar a legislação federal e a estadual no que couber"
+> **Como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
+> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
+> **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
+> **Como cobrou:** conceito — a certa (D): "O Município exerce o poder de polícia sobre matérias de interesse local, incluindo posturas e uso do solo"; as erradas exigem autorização da União (A), delegam a particulares por contrato verbal (B), reservam o uso do solo ao governo estadual (C) ou o delegam ao Estado por comunicação verbal (E).
+> **Lastro:** PDF p. 24 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q48]]
 
 **Fiscalização do Município (art. 31)** *(p. 32)*
 - **Caput:** <mark>controle externo pelo Poder Legislativo Municipal</mark> e controle interno pelos sistemas do Executivo Municipal, na forma da lei.
@@ -1595,7 +1605,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 - [ ] status [dom:: 0] [peso:: 2]
 
 ### Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 *Concurso público (inciso I e jurisprudência), acumulação (XVI-XVII) e responsabilidade civil (§ 6º) já estão detalhados nos headings abaixo ("Agentes Públicos", "Acumulação Remunerada", "Responsabilidade Civil"); o mandato eletivo do servidor (art. 38) já está resumido no heading "Dos Servidores Públicos". Aqui vai o texto literal do caput e o restante dos incisos.*
 
@@ -1669,6 +1679,11 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - **XIII — vedação de vinculação/equiparação:** a remuneração de um cargo não pode ser definida "por referência" a outro cargo (ex.: "o servidor X ganha o mesmo que o servidor Y, sempre que o Y tiver reajuste") — cada carreira precisa de lei específica própria (inciso X).
 > - **XXI — licitação:** regra, não exceção — "ressalvados os casos especificados em lei" é a única brecha (dispensa/inexigibilidade, tratadas em lei infraconstitucional, não na própria CF).
 > - **XVIII e XXII — precedência da administração fazendária:** dois dispositivos sobre a mesma ideia em momentos diferentes — o fisco tem prioridade administrativa (XVIII, texto original) e, desde a EC 42/2003, também prioridade de **recursos** e dever de **atuação integrada** entre os fiscos dos diferentes entes (XXII) — é a base constitucional do compartilhamento de cadastros entre Receita Federal, Sefaz estaduais e Secretarias municipais de Fazenda.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q34 (gab. E · oficial)
+> **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE"
+> **Como cobrou:** rol — a certa (E): "Legalidade, impessoalidade, moralidade, publicidade e eficiência"; as erradas misturam princípios que não estão no caput (hierarquia, oralidade, celeridade, autonomia, oficialidade; comutatividade, gratuidade, provisoriedade; discricionariedade, sigilo, autotutela, supremacia; subsidiariedade, cooperação, informalidade).
+> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q34]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q50 (gab. A · preliminar)
 > **Trecho usado:** "obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência"
@@ -1762,7 +1777,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o inciso XXII (administrações tributárias) convive com o sigilo do art. 198 do CTN.
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
@@ -1876,6 +1891,11 @@ Resumo tec:
 > [!info]- Ponte
 > - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado sobre a perda do cargo do estável e a avaliação periódica de desempenho (art. 41, § 1º, III).
 > - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o bullet sobre perda do cargo do estável, com a redução de despesa com pessoal, está nesse heading.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
+> **Trecho usado:** "O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa"
+> **Como cobrou:** conceito — quarto item de V/F (gab. B: V, F, F, V): "O servidor estável perde o cargo por sentença judicial transitada em julgado ou processo administrativo com ampla defesa" (V). Os outros itens são de outros dispositivos (art. 30, art. 37, II e art. 182).
+> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
 
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2241,7 +2261,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
 
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 > [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
 > Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
@@ -2254,6 +2274,11 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **Controle interno:** cada Poder (Executivo, Legislativo, Judiciário) mantém o seu próprio sistema — não existe um controle interno único e centralizado para toda a Administração.
 > - **Quem presta contas** não é só o gestor público: **qualquer pessoa física ou jurídica**, pública ou privada, que utilize/arrecade/guarde/gerencie/administre dinheiro ou bem público, ou que assuma obrigação pecuniária em nome da União, cai na regra — inclusive um particular que recebeu convênio ou subvenção.
 > **O erro clássico:** achar que o TCU fiscaliza "por delegação" do Congresso (ele auxilia, não substitui) ou que o controle interno é um órgão único da Administração (é um sistema, um para cada Poder — art. 74).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q36 (gab. E · oficial)
+> **Trecho usado:** "Controle externo: a cargo do Congresso Nacional, exercido com o auxílio do TCU"
+> **Como cobrou:** conceito — a certa (E): "O controle externo é exercido pelo Poder Legislativo com auxílio do Tribunal de Contas competente"; as erradas o atribuem a entidade privada contratada (A), organização internacional (B), ao próprio órgão controlado (C) e ao chefe do Executivo, sem auxílio técnico (D).
+> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q36]]
 
 **Congresso Nacional (art. 49, V, CF)** — susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, só age se o TCU apontar irregularidade e o Executivo não sanar no prazo.
 

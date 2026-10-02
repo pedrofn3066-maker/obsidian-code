@@ -78,7 +78,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 
 ## - Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Centralização x Descentralização x Desconcentração**
 
@@ -105,7 +105,12 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 - Classificação quanto à estrutura: **simples** (sem outros órgãos agregados) x **compostos** (reúnem outros órgãos menores).
 - Classificação quanto à atuação funcional: **singulares/unipessoais** (um agente) x **colegiados/pluripessoais** (vários agentes, decisão por manifestação conjunta).
 
-**Administração Pública Direta**: o conjunto de órgãos **integrados** na estrutura da própria pessoa federativa (União, Estados, DF, Municípios), sem personalidade jurídica própria — todos respondem sob a personalidade do ente político.
+**Administração Pública Direta**: o conjunto de órgãos **integrados** na estrutura da própria pessoa federativa (União, Estados, DF, Municípios), <mark class="prova" style="background:rgba(0,170,170,0.28)">sem personalidade jurídica própria</mark> — todos respondem sob a personalidade do ente político.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q33 (gab. D · oficial)
+> **Trecho usado:** "o conjunto de órgãos integrados na estrutura da própria pessoa federativa (União, Estados, DF, Municípios), sem personalidade jurídica própria"
+> **Como cobrou:** conceito — a certa (D): "órgãos integrados à estrutura do ente, sem personalidade jurídica própria"; as erradas descrevem entidades com personalidade e patrimônio próprios (A), organizações sociais (B), empresas contratadas (C) e fundações de direito privado (E).
+> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q33]]
 
 **Administração Pública Indireta**: pessoas jurídicas **próprias**, criadas para executar de forma descentralizada atividades de interesse público, vinculadas (não subordinadas) ao ente político que as criou. Integram-na quatro espécies: **autarquias, fundações públicas, empresas públicas e sociedades de economia mista** (CF, art. 37, XIX; Decreto-Lei nº 200/1967, art. 4º, II).
 
@@ -409,7 +414,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
     
 ⚠️ _Os órgãos do Poder Judiciário e do Ministério Público informarão ao Conselho Nacional de Justiça e ao Conselho Nacional do Ministério Público, respectivamente, as decisões que, em grau de recurso, negarem acesso a informações de interesse público._
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
-- [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 3] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 
 **Alcance (art. 1º):** aplica-se ao tratamento de dados por pessoa natural ou jurídica, de direito público ou privado, inclusive nos meios digitais. Parágrafo único (EC 115/2022 + Lei nº 13.853): as normas gerais são de interesse nacional e devem ser observadas pela União, Estados, DF e Municípios.
 
@@ -435,7 +440,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **A armadilha:** (A) "titular; encarregado; operador", (B) "controlador; titular; operador", (C) "operador; controlador; titular" e (E) "titular; operador; controlador" trocam de lugar os termos que a descrição define.
 > **Como resolver:** titular é a pessoa natural a quem se referem os dados; controlador decide sobre o tratamento; operador trata em nome do controlador; o encarregado é o canal de comunicação, e não é agente de tratamento.
 
-**Dez princípios (art. 6º), além da boa-fé:** finalidade, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas (accountability). ⚠️ Os três últimos são os mais esquecidos.
+**Dez princípios (art. 6º), além da boa-fé:** <mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade</mark>, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas (accountability). ⚠️ Os três últimos são os mais esquecidos.
 
 
 **Complementos aos arts. 1º a 6º**
@@ -496,6 +501,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: o princípio da **responsabilização e prestação de contas** (X) é o *accountability* que a nota de Fluência de Dados trata na governança.
 > - [[P1 - Direito Constitucional#-Habeas Data]]: o art. 5º, LXXIX, é do mesmo art. 5º da CF em que a nota de Constitucional trata o habeas data.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q54 (gab. E · oficial)
+> **Trecho usado:** "finalidade, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados"
+> **Como cobrou:** conceito — a certa (E): "a consulta observa as finalidades do ato fiscalizatório e os princípios da proteção de dados pessoais"; as erradas admitem enviar os dados a parentes do administrado (A), divulgá-los a terceiros (B), dispensar finalidade (C) ou comercializá-los (D).
+> **Lastro:** PDF p. 26 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q54]]
+
+> [!tip]- Lupa de prova: finalidade como regra do tratamento
+> **O padrão:** a certa só diz que o tratamento segue a finalidade e os princípios da lei; as erradas liberam o dado a quem não tem finalidade (parentes, terceiros, empresas) (padrão de 1 prova, não confirmado).
+> **A armadilha:** (A) "envio dos dados pessoais coletados a parentes do administrado, sem comunicação ao titular"; (B) "divulgação dos dados pessoais obtidos a terceiros estranhos ao processo de fiscalização"; (C) "dispensa qualquer finalidade definida"; (D) "comercialização dos dados pessoais coletados".
+> **Como resolver:** a nota traz a finalidade como o primeiro princípio do art. 6º (propósitos legítimos, específicos, explícitos e informados) e a necessidade (mínimo necessário); desconfie de alternativa que dispense a finalidade ou abra o dado a quem não participa do processo. Você já errou finalidade × adequação em [[ERRO DIREITO ADMINISTRATIVO]] (29/09).
 
 ## LGPD — Requisitos do tratamento (arts. 7º a 16)
 - [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-09-22
@@ -591,16 +606,21 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 21:** os dados referentes ao **exercício regular de direitos** pelo titular **não podem ser usados em seu prejuízo**. **Art. 22:** a defesa dos titulares pode ser exercida **em juízo**, individual ou coletivamente. (LGPD, p. 21)
 
 ## LGPD — Poder Público (arts. 23 a 32)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Regras (arts. 23 a 30)** (LGPD, p. 21-24):
-- **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **finalidade pública**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
+- **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **<mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade pública</mark>**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
 - **Quem a LAI abrange** (quadro da fonte, p. 21): órgãos públicos da administração direta dos Poderes Executivo, Legislativo (incluídas as Cortes de Contas), Judiciário e o Ministério Público; autarquias, fundações públicas, empresas públicas, sociedades de economia mista e demais entidades controladas direta ou indiretamente por União, Estados, DF e Municípios.
 - **§ 1º:** a ANPD pode dispor sobre as formas de publicidade. **§ 2º:** a LGPD **não dispensa** a instituição das autoridades da LAI. **§ 3º:** os **prazos e procedimentos** para o titular exercer direitos perante o Poder Público observam a **legislação específica**, em especial o **Habeas Data** (Lei 9.507/1997), a **Lei Geral do Processo Administrativo** (Lei 9.784/1999) e a **LAI**.
 - **§ 4º:** **serviços notariais e de registro** exercidos em caráter privado, por delegação, têm o **mesmo tratamento** das PJ de direito público do caput. **§ 5º:** os órgãos notariais e de registro fornecem acesso aos dados **por meio eletrônico** à administração pública.
 - **Art. 24:** **empresas públicas e sociedades de economia mista** que atuam **em regime de concorrência** (CF, art. 173) têm o mesmo tratamento das **PJ de direito privado particulares**. **Parágrafo único:** quando **operacionalizarem políticas públicas**, no âmbito da execução delas, têm o mesmo tratamento dos órgãos e entidades do Poder Público.
 - **Art. 25:** os dados são mantidos em **formato interoperável e estruturado** para o uso compartilhado, com vistas à execução de políticas públicas, à prestação de serviços públicos, à descentralização da atividade pública e à disseminação e acesso às informações pelo público em geral.
 - **Art. 26:** o uso compartilhado pelo Poder Público atende a **finalidades específicas** de execução de políticas públicas e atribuição legal, respeitados os princípios do art. 6º. **§ 2º:** os contratos e convênios do § 1º são **comunicados à ANPD**.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q30 (gab. A · oficial)
+> **Trecho usado:** "o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
+> **Como cobrou:** conceito — três afirmativas (gab. A: I, II e III). A I cobra o art. 23, caput (tratamento pelo poder público observa princípios e finalidade pública); a II (consentimento como hipótese legal, art. 7º) e a III (encarregado, art. 41) estão em outros headings.
+> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
 
 > § 1º É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, exceto:  
 > I - em casos de execução descentralizada de atividade pública que exija a transferência, exclusivamente para esse fim específico e determinado, observado o disposto na Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação);  
@@ -4003,9 +4023,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/2220?indice=1&materia=537)
     
 ### Classificação dos Agentes Públicos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - <mark style="background:rgba(240, 200, 0, 0.2)">Agentes políticos</mark> integram a categoria dos agentes públicos, exercendo funções de direção e orientação estatal.
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1165?indice=1&materia=537)
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q31 (gab. A · oficial)
+> **Trecho usado:** "Agentes políticos integram a categoria dos agentes públicos, exercendo funções de direção e orientação estatal"
+> **Como cobrou:** conceito — três afirmativas (gab. A: II e III). A II repete a nota; a I restringe o conceito de agente público aos servidores efetivos concursados (falsa) e a III cobra o servidor estatutário, sem trecho na nota.
+> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q31]]
     
 ### Funções, Cargos e Empregos Públicos
 - [ ] status [dom:: 0] [peso:: 2]
