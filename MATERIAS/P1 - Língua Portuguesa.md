@@ -177,7 +177,7 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 - [ ] status [dom:: 0] [peso:: 2]
 
 ## Pontuação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 _"Os volumes consumidos são (...) devolvidos à natureza, mas muitas vezes [são] **tão** modificados **que** seu reúso depende de grandes esforços de recuperação."_  
 Inserimos entre colchetes a forma verbal "são", que foi omitida no original. Fizemos isso apenas para que você perceba que existe uma oração aí. Pois bem, a banca propõe esta redação, com a vírgula logo após "modificados":  

@@ -250,7 +250,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 
 ## - Testes e Procedimentos em Auditoria;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2736)
 
 > NBC TA 330, item 18 — <mark style="background:rgba(240, 200, 0, 0.2)">independentemente dos riscos identificados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo de contas e divulgações significativas</mark>. Obrigação expressa, não condicionada ao nível de risco avaliado.
@@ -262,8 +262,13 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > - **Procedimento substantivo:** procedimento de auditoria planejado para **detectar distorções relevantes no nível de afirmações**; compreende (a) **testes de detalhes** (de classes de transações, saldos de contas e divulgações) e (b) **procedimentos analíticos substantivos**.
 
 **Duas abordagens gerais de resposta ao risco** (NBC TA 330, item 8 c/c item 18):
-- **Abordagem combinada:** o auditor executa **testes de controle**, conjugados com **procedimentos substantivos** — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos substantivos não bastam.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Abordagem combinada:**</mark> o auditor executa **testes de controle**, conjugados com **procedimentos substantivos** — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos substantivos não bastam.
 - **Abordagem substantiva:** o auditor **não** testa a efetividade operacional dos controles, e responde ao risco **apenas** com procedimentos substantivos. Mesmo nessa abordagem, o item 18 **obriga** procedimentos substantivos para **toda** classe de transações, saldo de contas e divulgação significativos — já registrado acima.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q15 (gab. C · preliminar)
+> **Trecho usado:** "Abordagem combinada: o auditor executa testes de controle, conjugados com procedimentos substantivos — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos…"
+> **Como cobrou:** troca de termo — as alternativas trocam as finalidades de cada procedimento; a certa é "(C) os testes de controle e os testes substantivos são procedimentos complementares de auditoria, não excludentes entre si, uma vez que os testes de controle influenciam a extensão dos testes substantivos"
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q15]]
 
 > ⚠️ **Risco significativo** (NBC TA 330, item 21) — se o auditor optar por **não** testar a efetividade operacional dos controles relativos a um risco avaliado como **significativo**, os procedimentos substantivos executados em resposta a esse risco **devem incluir testes de detalhes**. Um procedimento analítico substantivo, isoladamente, **não é suficiente** diante de risco significativo.
 
@@ -285,7 +290,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 
 ## - Evidência em Auditoria;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 ## Tipos de evidências 
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 ![[Pasted image 20260817090428.png|751]]
@@ -295,10 +300,16 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 <mark class="prova" style="background:rgba(0,170,170,0.28)">A **suficiência de evidência** é a </mark><mark style="background:#fff88f">mensuração da quantidade de evidências</mark>. A quantidade de evidência necessária é influenciada pelos riscos da informação do objeto ser distorcida de forma relevante (quanto maior forem os riscos, mais evidência será necessária) e também pela qualidade dessas evidências (quanto melhor a qualidade, menos será necessária).
 <mark class="prova" style="background:rgba(0,170,170,0.28)">A **Adequação de evidência** é a </mark><mark style="background:#fff88f">mensuração da qualidade da evidência</mark>; ou seja, sua relevância e confiabilidade em fornecer fundamentação para a conclusão do auditor independente.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q145 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q16 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q145 (gab. E · preliminar)
 > **Trecho usado:** "A suficiência de evidência é a mensuração da quantidade de evidências" e "A Adequação de evidência é a mensuração da qualidade da evidência; ou seja, sua relevância e confiabilidade"
-> **Como cobrou:** troca de termo — os itens I e II repetem a nota (suficiência = quantidade; adequação = qualidade, "relevância e confiabilidade"); o item III troca: "A obtenção de grande quantidade de evidências elimina a necessidade de avaliar sua qualidade". A certa é "(E) I e II, apenas".
-> **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
+> **Q16 (SEFAZ-GO, 2026) — como cobrou:** conceito — três afirmações sobre evidência (natureza cumulativa, fontes diferentes, adequação); a certa é "(A) I e II"; o item III diz que a adequação se refere "exclusivamente à quantidade de evidências"
+> **Q145 (Guarulhos, 2026) — como cobrou:** troca de termo — os itens I e II repetem a nota (suficiência = quantidade; adequação = qualidade, "relevância e confiabilidade"); o item III troca: "A obtenção de grande quantidade de evidências elimina a necessidade de avaliar sua qualidade". A certa é "(E) I e II, apenas".
+> **Lastro:** Q16: PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q16]] · Q145: PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
+
+> [!tip]- Lupa de prova: - Evidência em Auditoria
+> **O padrão:** o item II junta duas ideias (ceticismo e consistência entre fontes) e o item III troca "qualidade" por "quantidade"; é questão que você já errou (TEC #3975968, marcou C). (padrão de 1 prova, não confirmado)
+> **A armadilha:** (C) "I" e (E) "II e III": o III só erra pela palavra "exclusivamente" e por inverter adequação e suficiência.
+> **Como resolver:** suficiência = quantidade; adequação = qualidade (relevância e confiabilidade); I e II são literais da NBC TA 500.
 
 > [!tip]- Lupa de prova: Suficiência é quantidade, adequação é qualidade
 > **O padrão:** a banca decide a questão pelo par suficiência × adequação: suficiência mede a quantidade e adequação mede a qualidade (relevância e confiabilidade). Você já errou este par em [[ERRO AUDITORIA]] (FCC SEFAZ GO, 22/09). Padrão de 1 prova do IBAM, não confirmado.
@@ -306,10 +317,15 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 > **Como resolver:** pela nota, suficiência é a "mensuração da quantidade de evidências" e adequação é a "mensuração da qualidade da evidência", isto é, sua relevância e confiabilidade. A nota liga as duas (quanto melhor a qualidade, menos evidência será necessária), mas cada uma mede uma coisa: quantidade não supre qualidade.
 
 **Terminologia clássica × NBC TA 500** (bancas alternam os dois vocabulários):
-- Circularização (Confirmação) → <mark style="background:rgba(240, 200, 0, 0.2)">Confirmação Externa</mark>
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Circularização (Confirmação)</mark> → <mark style="background:rgba(240, 200, 0, 0.2)">Confirmação Externa</mark>
 - Conferência de cálculos → <mark style="background:rgba(240, 200, 0, 0.2)">Recálculo</mark>
 - Averiguação (Inquérito) → <mark style="background:rgba(240, 200, 0, 0.2)">Indagação</mark>
 - Exame e contagem física + Inspeção de documentos → <mark style="background:rgba(240, 200, 0, 0.2)">Inspeção</mark> (conceito único: exame de registros/documentos em papel ou mídia eletrônica e exame físico de ativo tangível)
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q23 (gab. C · preliminar)
+> **Trecho usado:** "Circularização (Confirmação) → Confirmação Externa"
+> **Como cobrou:** conceito — auditoria do ativo circulante; a certa é "(C) é mais confiável quando é obtida de fontes independentes externas à entidade; assim, para confirmação de saldos bancários, os extratos bancários apresentados pela empresa devem ser confirmados junto às instituições financeiras, utilizando-se o procedimento chamado circularização bancária"
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]]
 
 
 ## - Fraude e Erro;
@@ -567,11 +583,16 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
 
 ### 2. AJUSTE SINIEF Nº 02/2009 — EFD
-- [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-15
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-15
 
 - Poderão utilizar a **EFD** os contribuintes do **ICMS** e/ou do **IPI**.
     
-- A **EFD** compõe-se da **totalidade** das informações, em meio **digital**, **necessárias à apuração dos impostos** referentes às operações e prestações praticadas pelo contribuinte, **bem como outras de interesse das administrações tributárias** das unidades federadas e da Secretaria da RFB.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">A **EFD** compõe-se da **totalidade** das informações</mark>, em meio **digital**, **necessárias à apuração dos impostos** referentes às operações e prestações praticadas pelo contribuinte, **bem como outras de interesse das administrações tributárias** das unidades federadas e da Secretaria da RFB.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q20 (gab. B · preliminar)
+> **Trecho usado:** "A EFD compõe-se da totalidade das informações, em meio digital, necessárias à apuração dos impostos referentes às operações e prestações praticadas pelo contribuinte, bem como…"
+> **Como cobrou:** conceito — EFD-ICMS/IPI no projeto SPED; a certa é "(B) são sujeitas à informação aquelas relativas às entradas e saídas de mercadorias, contendo quantidade, descrição e valores [...] em posse ou pertencentes ao estabelecimento do contribuinte declarante, ou fora do estabelecimento e em poder de terceiros"; a (E) diz que a EFD tem periodicidade anual
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q20]]
     
 - **Obrigatoriedade da EFD:**
     
@@ -780,7 +801,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Conceitos de SPED e seus Módulos]] — a EFD-ICMS/IPI é um dos módulos do SPED; este Guia Prático é o detalhamento técnico dela.
 
 ### 3. AJUSTE SINIEF Nº 07/2005 — NF-e
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - ⭐ **NF-e:** Documento emitido e armazenado **eletronicamente**, de existência **apenas digital**, com o intuito de **documentar operações e prestações**, cuja **validade jurídica** é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da UF do contribuinte, **ANTES da ocorrência do fato gerador**.
 - - A **NF-e**, **modelo 55**, poderá ser utilizada pelos contribuintes do **IPI ou ICMS** em substituição à:
@@ -798,8 +819,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
         
     - **Em regra**, a NF-e será **transmitida** por meio da utilização software desenvolvido ou adquirido pelo **CONTRIBUINTE**.
         
-        - Na hipótese da NF-e for emitida por sistema eletrônico **disponibilizado pelas ADMINISTRAÇÕES TRIBUTÁRIAS** das UFs em seus correspondentes endereços eletrônicos, contendo a assinatura digital da respectiva administração tributária teremos a **Nota Fiscal AVULSA eletrônica – NFA-e, modelo 55**.
+        - <mark class="prova" style="background:rgba(0,170,170,0.28)">Na hipótese da NF-e for emitida por sistema</mark> eletrônico **disponibilizado pelas ADMINISTRAÇÕES TRIBUTÁRIAS** das UFs em seus correspondentes endereços eletrônicos, contendo a assinatura digital da respectiva administração tributária teremos a **Nota Fiscal AVULSA eletrônica – NFA-e, modelo 55**.
 - O arquivo digital da NF-e <mark style="background:#fff88f">só poderá ser utilizado como **documento fiscal**, após</mark>:
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q17 (gab. E · preliminar)
+> **Trecho usado:** "Na hipótese da NF-e for emitida por sistema eletrônico disponibilizado pelas ADMINISTRAÇÕES TRIBUTÁRIAS das UFs em seus correspondentes endereços eletrônicos, contendo a assinatura digital da…"
+> **Como cobrou:** troca de termo — conceitos de NF-e e NFC-e; a certa é "(E) na hipótese de a NF-e ser emitida por sistema eletrônico disponibilizado pelas administrações tributárias das unidades federadas [...] passa a receber a denominação de Nota Fiscal Avulsa eletrônica - NFA-e, modelo 55"; a (D) atribui a validade jurídica à assinatura do Fisco, e a (A) chama o DANFE de nota fiscal
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q17]]
+
+> [!tip]- Lupa de prova: 3. AJUSTE SINIEF Nº 07/2005
+> **O padrão:** a pergunta pede a alternativa correta entre cinco afirmações sobre NF-e e NFC-e; quase todas trazem um conceito certo com um detalhe trocado. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "O DANFE é um tipo de nota fiscal impressa em papel"; (D) "validade jurídica garantida pela assinatura digital do Fisco Estadual"; (B) "pode ser substituído pela Nota Fiscal de Venda a Consumidor".
+> **Como resolver:** DANFE é documento auxiliar (não é a nota); quem assina é o emitente; a NFC-e é que substitui a nota modelo 2 e o cupom fiscal; NF-e emitida pelo sistema do Fisco é NFA-e.
     
     1. Ser **transmitido** eletronicamente à administração tributária.
         

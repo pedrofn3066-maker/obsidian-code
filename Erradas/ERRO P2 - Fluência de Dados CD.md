@@ -200,7 +200,7 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > [[P2 - Fluência de Dados CD#Governança colegiada]] — a colegiada está no cofre; **centralizada e compartilhada não estão** (entraram pelo comentário do TEC), nada foi grifado.
 > > **Fonte:** comentário do TEC (DAMA-DMBOK 2) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:172`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Fluência de Dados (Governança e Qualidade de Dados) · FGV (Analista Administrativo, TCE-RR, 2025) — Dimensão de qualidade: tempo de resposta e acesso
 > #3251573 FGV - 2025 - Analista Administrativo (TCE-RR)

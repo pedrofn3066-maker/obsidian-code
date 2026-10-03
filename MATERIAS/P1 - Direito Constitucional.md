@@ -455,7 +455,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -539,10 +539,15 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > XV – é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;
 
-→ **Direito de reunião** - art. 5º, XVI. Não exige autorização, apenas prévio aviso; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade (lícita, pacífica, sem armas) e lugar (determinado, podendo ser móvel, como em passeatas). ⚠️ Uma pessoa armada durante a reunião não é motivo, por si só, para sua dissolução.
+→ **Direito de reunião** - art. 5º, XVI. <mark class="prova" style="background:rgba(0,170,170,0.28)">Não exige autorização, apenas prévio aviso</mark>; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade (lícita, pacífica, sem armas) e lugar (determinado, podendo ser móvel, como em passeatas). ⚠️ Uma pessoa armada durante a reunião não é motivo, por si só, para sua dissolução.
 
 > [!quote]- Texto literal: art. 5º, XVI (CF/88 EC 139, p. 13)
 > XVI – todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q25 (gab. B · preliminar)
+> **Trecho usado:** "Não exige autorização, apenas prévio aviso; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade…"
+> **Como cobrou:** conceito — ementa que fala em protesto e em atos inconvenientes aos não participantes; a certa é "(B) reunião"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q25]]
 
 → **Liberdade de associação** - art. 5º, XVII a XXI. Independe de autorização estatal e de personalidade jurídica; ninguém é obrigado a se associar ou a permanecer associado; suspensão só por decisão judicial, dissolução só por decisão judicial transitada em julgado; vedada associação de caráter paramilitar.
 - Representação judicial (XXI): associação, em regra, precisa de autorização expressa dos associados para defender seus interesses em juízo — exceto o mandado de segurança coletivo (substituição processual, autorização genérica, Súmula 629/STF). Apenas os associados que autorizaram a representação ficam sujeitos à execução do título judicial.
@@ -1021,7 +1026,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q56]]
 
 #### Inelegibilidades (Direitos Políticos)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1881?indice=1&materia=370)
 
 
@@ -1046,11 +1051,16 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 - Inelegibilidade absoluta: para todos os cargos (ex.: inalistáveis, analfabetos). Relativa: para alguns cargos.
 - Reeleição (§ 5º): Presidente, Governadores, Prefeitos e quem os houver sucedido/substituído no curso do mandato podem se reeleger para um único período subsequente. STF veda o "prefeito itinerante" — impossibilidade de terceiro mandato consecutivo mesmo em Município diferente; quem exerceu dois mandatos consecutivos de chefe do Executivo não pode se candidatar a vice; vices que assumiram o mandato em curso podem se candidatar a mais um mandato.
 - Desincompatibilização (§ 6º): Presidente, Governadores e Prefeitos devem renunciar ao mandato até 6 meses antes do pleito para concorrer a outros cargos (não precisa se for para o mesmo cargo; vices não precisam se desincompatibilizar). Em desmembramento de municípios, exige-se desincompatibilização do município de origem para concorrer no derivado.
-- Inelegibilidade reflexa (§ 7º): cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, salvo se já titulares de mandato eletivo e candidatos à reeleição. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade reflexa.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Inelegibilidade reflexa (§ 7º)</mark>: cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, salvo se já titulares de mandato eletivo e candidatos à reeleição. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade reflexa.
 - Inelegibilidade do militar (§ 8º): com menos de 10 anos de serviço, deve se afastar da atividade; com mais de 10 anos, é agregado e, se eleito, passa à inatividade na diplomação.
 - Só lei complementar nacional cria novas hipóteses de inelegibilidade (condições de elegibilidade podem vir de lei ordinária federal).
 - Mandato impugnado: Justiça Eleitoral, 15 dias da diplomação, em segredo de justiça.
 - Sucessão x substituição no Executivo, e efeito sobre a reeleição:
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "Inelegibilidade reflexa (§ 7º): cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição…"
+> **Como cobrou:** conceito — a (B) diz que o cônjuge e o parente por afinidade de segundo grau de chefe do Executivo são inelegíveis para a Assembleia; a certa (C) trata só a candidatura da servidora, pois a inelegibilidade reflexa vale no território do titular
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
 
 | Assunção | Momento (em relação ao pleito) | Configura 1º mandato de titular? | Eleições ao cargo que ainda pode disputar |
 | --- | --- | --- | --- |
@@ -1274,7 +1284,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
 
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-23
 
 - **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
 - (I) Prefeito, Vice e Vereadores: mandato de **4 anos**, pleito direto e **simultâneo em todo o País**. (II) Eleição de Prefeito e Vice no **1º domingo de outubro** do ano anterior ao término do mandato; regras do art. 77 (2º turno) nos <mark>Municípios com mais de 200 mil eleitores</mark>. (III) <mark>Posse de Prefeito e Vice em 1º de janeiro</mark> do ano subsequente ao da eleição. *(p. 29)*
@@ -1495,10 +1505,16 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 >
 > IX – promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q22 (gab. B · preliminar) e IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
 > **Trecho usado:** "legislar sobre assuntos de interesse local; (II) suplementar a legislação federal e a estadual no que couber"
-> **Como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
+> **Q22 (SEFAZ-GO, 2026) — como cobrou:** troca de termo — voto sobre lei de relicitação de contratos de parceria; a certa é "(B) constitucional, por se tratar de exercício regular de competência suplementar do Município para legislar com vistas a atender ao interesse local"; a (A) e a (D) trocam o ente por "Estado"
+> **Q24 (Guarulhos (Agente de Fiscalização G), 2026) — como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
+> **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
+
+> [!tip]- Lupa de prova: Municípios - Organização e Competências
+> **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "competência própria do Estado" e (D) "competência suplementar do Estado"; (E) dá ao Município competência para "editar normas gerais".
+> **Como resolver:** interesse local + suplementar a lei federal e estadual é o art. 30, I e II (Município); as normas gerais de licitação são da União (art. 22, XXVII).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
 > **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
@@ -1787,7 +1803,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o inciso XXII (administrações tributárias) convive com o sigilo do art. 198 do CTN.
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
@@ -1808,7 +1824,12 @@ Resumo tec:
 - Art. 39, § 7º: os entes (inclusive Municípios) podem usar a economia de despesas correntes em cada esfera de governo para aplicar em programas de qualidade e produtividade, incluindo prêmios ou incentivos.
 - Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
 - **Reintegração** (art. 41, § 2º): forma de provimento derivado pela qual o servidor estável, invalidada por sentença judicial sua demissão, retorna ao cargo. O eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço.
-- **Mandato eletivo do servidor** (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato. Mandato municipal: Prefeito é afastado e opta pela remuneração (cargo ou mandato); <mark class="prova" style="background:rgba(0,170,170,0.28)">Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver</mark>. Em qualquer caso de afastamento para mandato eletivo, o tempo de serviço conta para todos os efeitos legais, exceto para promoção por merecimento (art. 38, IV).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Mandato eletivo do servidor** (art. 38)</mark>: mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato. Mandato municipal: Prefeito é afastado e opta pela remuneração (cargo ou mandato); <mark class="prova" style="background:rgba(0,170,170,0.28)">Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver</mark>. Em qualquer caso de afastamento para mandato eletivo, o tempo de serviço conta para todos os efeitos legais, exceto para promoção por merecimento (art. 38, IV).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "Mandato eletivo do servidor (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato.…"
+> **Como cobrou:** conceito — servidora cônjuge de prefeito candidata a deputada estadual; a certa é "(C) apenas ela poderá se filiar e se candidatar ao mandato pretendido; se eleita, ficará afastada do cargo efetivo e seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento"; a (D) é a regra do vereador
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
 
 **Art. 38 (mandato eletivo), Art. 39 (sistema remuneratório) e Art. 41 (estabilidade)**
 
@@ -2276,7 +2297,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
 
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
 > [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
 > Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
@@ -2302,7 +2323,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 <mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
 
 ### - Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
@@ -2360,7 +2381,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
 
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
-- [ ] status [dom:: 2] [peso:: 2]
+- [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/404?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 75, caput e parágrafo único (redação dada pela EC nº 139/2026, Planalto)
@@ -3006,7 +3027,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1963?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
@@ -3050,7 +3071,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 **Isonomia (II):** veda distinção por ocupação profissional — "advogado paga menos IPTU que médico" seria inconstitucional, independentemente do nome dado ao rendimento.
 
-**Vedação de confisco (IV):** aplica-se também às **multas** tributárias, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a caso pela razoabilidade/proporcionalidade, sem percentual fixo na CF.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Vedação de confisco (IV):** aplica-se também às **multas** tributárias</mark>, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a caso pela razoabilidade/proporcionalidade, sem percentual fixo na CF.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q45 (gab. C · preliminar)
+> **Trecho usado:** "Vedação de confisco (IV): aplica-se também às multas tributárias, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a…"
+> **Como cobrou:** troca de termo — não confisco e penalidades por sonegação; a certa é "(C) tributo com efeito de confisco, sendo que o Supremo Tribunal Federal estendeu a aplicação dessa regra também às penalidades pecuniárias por sonegação de imposto"; as erradas trocam "tributo" por "imposto" e o órgão (STJ, Senado)
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q45]]
+
+> [!tip]- Lupa de prova: Limitações do Poder de Tributar
+> **O padrão:** as cinco alternativas repetem a mesma frase com "imposto" ou "tributo" e atribuem a decisão a STF, STJ ou Senado. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (A), (B) e (D) dizem "imposto" e (E) acerta o alcance, mas diz que o STF classifica as penalidades como tributo.
+> **Como resolver:** art. 150, IV, fala em "tributo"; o STF estendeu a vedação às multas, sem tratá-las como tributo (art. 3º, CTN).
 
 **Imunidades do inciso VI — quatro grupos, dois regimes distintos:**
 - **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou com contraprestação/tarifa (§ 3º) — nem exonera o promitente comprador do imposto sobre o imóvel.
@@ -3381,7 +3412,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]] — as Súmulas 683 e 684 completam as SV 43 e 44 já registradas sobre concurso.
 
 ### Jurisprudência: federalismo e competências
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–14 (súmulas) e p. 21–25 (julgados).
 
@@ -3442,7 +3473,7 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 - É constitucional - e não viola o regime de repartição de competências, a iniciativa privativa do chefe do Poder Executivo e a autonomia universitária - lei estadual, de iniciativa parlamentar, que, para respeitar os adeptos de determinados segmentos religiosos, prevê a realização de provas de concursos e exames vestibulares no período compreendido entre as 18h de sábado e as 18h da sexta-feira seguinte. *(STF. Plenário. ADI 3.901/PA, Rel. Min. Edson Fachin, julgado em 19/09/2025 (Info 1191). — p. 23)*
 - É inconstitucional - por usurpar a competência privativa da União para legislar sobre as diretrizes e bases da educação nacional - lei municipal que proíbe o uso da denominada linguagem neutra na grade curricular e no material didático das suas instituições de ensino públicas ou privadas. *(STF. Plenário. ADPF 1.165/MG, Rel. Min. Cármen Lúcia, julgado em 03/02/2025 (Info 1164). — p. 23)*
 - É inconstitucional - à luz do dever estatal de proteção à saúde populacional - lei municipal que proíbe, em seu território, a vacinação compulsória e a respectiva imposição de restrições e sanções a pessoas não vacinadas, uma vez que desestimula a adesão à imunização e gera risco à saúde da coletividade. *(STF. Plenário. ADPF 946/MG, Rel. Min. Luís Roberto Barroso, julgado em 06/11/2024 (Info 1158). — p. 23)*
-- É formalmente inconstitucional norma decorrente de emenda parlamentar que não guarda estrita pertinência temática com a matéria tratada em projeto de lei de iniciativa reservada originalmente encaminhado à Casa Legislativa. *(STF. Plenário. ADI 7.230/MG, Rel. Min. Gilmar Mendes, julgado em 30/08/2024 (Info 1148). — p. 23)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">É formalmente inconstitucional norma decorrente de emenda parlamentar que não guarda estrita pertinência temática</mark> com a matéria tratada em projeto de lei de iniciativa reservada originalmente encaminhado à Casa Legislativa. *(STF. Plenário. ADI 7.230/MG, Rel. Min. Gilmar Mendes, julgado em 30/08/2024 (Info 1148). — p. 23)*
 - É inconstitucional - por violar a competência privativa da União para legislar sobre diretrizes e bases da educação, bem como os princípios da dignidade da pessoa humana e da igualdade - norma municipal que veda expressões relativas a identidade, ideologia ou orientação de gênero nos currículos escolares da rede pública local. *(STF. Plenário. ADPF 462/SC, Rel. Min. Edson Fachin, julgado em 28/06/2024 (Info 1143). — p. 24)*
 - É constitucional lei municipal que, ao regulamentar apenas o seu interesse local, sem criar novas figuras ou institutos de licitação ou contratação, estabelece diretrizes gerais para a prorrogação e relicitação dos contratos de parceria entre o município e a iniciativa privada. *(STF. Plenário. ADPF 971/SP, Rel. Min. Gilmar Mendes, julgado em 29/05/2023 (Info 1096). — p. 24)*
 - É inconstitucional lei estadual que concede vantagens e aumento de vencimentos a seus servidores públicos sem prévia estimativa de impacto orçamentário e financeiro. *(STF. Plenário. ADI 6.090/RR, Rel. Min. Dias Toffoli, julgado em 12/6/2023 (Info 1098). — p. 24)*
@@ -3452,13 +3483,23 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 - Compete à União definir regras de suspensão e interrupção do fornecimento dos serviços de energia elétrica. *(STF. Plenário. ADI 5798/TO, Rel. Min. Rosa Weber, julgado em 3/11/2021 (Info 1036). — p. 25)*
 - A competência da União para legislar privativamente sobre sistemas de consórcios e sorteios, inclusive loterias, não obsta a competência material (administrativa) para a exploração dessas atividades pelos entes estaduais ou municipais, nem a competência regulamentar dessa exploração. *(STF. Plenário. ADPF 492/RJ, Rel. Min. Gilmar Mendes, julgado em 30/9/2020 (Info 993). — p. 25)*
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q29 (gab. B · preliminar)
+> **Trecho usado:** "É formalmente inconstitucional norma decorrente de emenda parlamentar que não guarda estrita pertinência temática com a matéria tratada em projeto de lei de iniciativa reservada…"
+> **Como cobrou:** conceito — emenda que só troca a espécie do projeto (lei ordinária para complementar) e lei parlamentar sobre transparência de licitações; a certa é "(B) ambas as situações são compatíveis com a Constituição Federal"; a (D) diz que a sanção sana o vício
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q29]]
+
+> [!tip]- Lupa de prova: Jurisprudência: federalismo e competências
+> **O padrão:** o enunciado traz duas situações (I e II) e a banca junta alternativas que declaram uma, outra ou as duas incompatíveis. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "extrapolação do poder de emenda parlamentar" e (D) "sancionados [...] sanando eventuais vícios de iniciativa".
+> **Como resolver:** o limite do poder de emenda é a pertinência temática e a não criação de despesa; trocar a espécie sem mudar o teor não viola nenhum dos dois, e a sanção não convalida vício de iniciativa.
+
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — o tópico em que você errou em 22/09 (75%) e 25/09 (67%); as SV 2, 39 e 46 e os julgados de competência entram aqui.
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — SV 38 e 49 e Súm. STF 419.
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]] — os julgados sobre criação de municípios e regiões metropolitanas.
 
 ### Jurisprudência: direitos e garantias fundamentais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
@@ -3468,7 +3509,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 - **SV 11:** **algemas** só em caso de **resistência**, fundado receio de **fuga** ou perigo à integridade, com **justificativa por escrito**, sob pena de responsabilidade e de nulidade da prisão ou do ato.
 - **SV 12:** a cobrança de **taxa de matrícula** em universidades públicas viola o art. 206, IV.
 - **SV 14:** o **defensor** tem **acesso amplo** às provas já documentadas em investigação de polícia judiciária que digam respeito à defesa do representado.
-- **SV 21:** é inconstitucional exigir **depósito ou arrolamento prévios** para admitir **recurso administrativo**.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**SV 21:** é inconstitucional exigir **depósito ou arrolamento prévios**</mark> para admitir **recurso administrativo**.
 - **SV 25:** é ilícita a **prisão civil de depositário infiel**, qualquer que seja a modalidade do depósito.
 - **SV 40:** a **contribuição confederativa** (art. 8º, IV) só é exigível dos **filiados** ao sindicato.
 - **SV 56:** a falta de **estabelecimento penal adequado** não autoriza manter o condenado em regime mais gravoso (parâmetros do RE 641.320/RS).
@@ -3504,6 +3545,11 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > > **Súmula STF 693** (p. 15) — Não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.
 > >
 > > **Súmula STJ 403** (p. 12) — Independe de prova do prejuízo a indenização pela publicação não autorizada de imagem de pessoa com fins econômicos ou comerciais.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q21 (gab. C · preliminar)
+> **Trecho usado:** "SV 21: é inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo."
+> **Como cobrou:** conceito — lei estadual que exige depósito prévio para admitir recurso administrativo; a certa é "(C) materialmente, por ofensa a normas definidoras de direitos e garantias fundamentais, cabendo ser objeto de ação direta de inconstitucionalidade, seja perante o STF ou perante o Tribunal de Justiça do Estado respectivo"; as de reclamação usam a súmula contra lei em tese
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q21]]
 
 **Julgados** (22):
 

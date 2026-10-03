@@ -186,7 +186,7 @@ O orçamento público pode ser analisado sob múltiplos ângulos simultâneos:
 
 
 ### - Princípios Orçamentários
-- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 2]
+- [x] status [dom:: 3.5] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 
 ![[Pasted image 20260815174827.png]]
 
@@ -236,7 +236,7 @@ D- **D**espesa.
 
 
 ## - Créditos Adicionais
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1740)
 
 *Fonte: Lei nº 4.320/1964, arts. 40-46. Origem: `(Lei 4.320, p. 20-22)`.*
@@ -251,7 +251,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1740)
 
 (Lei 4.320, art. 41-42 e 44, p. 20-21)
 
-A abertura de suplementares e especiais **depende da existência de recursos disponíveis** (art. 43). São recursos, desde que não comprometidos (art. 43, §1º): (I) superávit financeiro do exercício anterior; (II) excesso de arrecadação; (III) anulação parcial/total de dotações ou de créditos adicionais; (IV) produto de operações de crédito autorizadas.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">A abertura de suplementares e especiais **depende da existência de recursos disponíveis**</mark> (art. 43). São recursos, desde que não comprometidos (art. 43, §1º): (I) superávit financeiro do exercício anterior; (II) excesso de arrecadação; (III) anulação parcial/total de dotações ou de créditos adicionais; (IV) produto de operações de crédito autorizadas.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q43 (gab. E · preliminar)
+> **Trecho usado:** "A abertura de suplementares e especiais depende da existência de recursos disponíveis (art. 43). São recursos, desde que não comprometidos (art. 43, §1º): (I) superávit…"
+> **Como cobrou:** conceito — a certa é "(E) a abertura de créditos especiais depende de prévia autorização legislativa e da indicação dos recursos correspondentes"; a (C) estende a autorização genérica da LOA aos créditos especiais
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q43]]
 
 Fórmulas do próprio PDF, a partir dos termos legais dos §§2º-3º (a notação em si é <mark>exemplo ilustrativo (sem lastro)</mark> quanto ao formato, mas os componentes vêm da lei):
 
@@ -392,7 +397,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 
 
 ## - Emendas
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 **EMENDAS INDIVIDUAIS IMPOSITIVAS**
 - **Não** <mark class="prova" style="background:rgba(0,170,170,0.28)">podem ser utilizadas em despesa com pessoal e serviço da dívida</mark>
@@ -410,9 +415,14 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 **Finalidade definida (recurso vinculado)**
 - Aplicação obrigatória em áreas de atuação da união
 **Transferência especial (recurso não vinculado)**
-- Independe de convênio ou instrumento similar
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Independe de convênio ou instrumento similar</mark>
 - Aplicação mínima de 70% em despesas de capital
 - Aplicação obrigatória em área finalísticas de atuação do Executivo
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q44 (gab. C · preliminar)
+> **Trecho usado:** "Independe de convênio ou instrumento similar"
+> **Como cobrou:** conceito — emenda parlamentar de transferência especial a município; a certa é "(C) se dispensa a celebração de convênio, contrato de repasse ou instrumento congênere"; a (A) exige aplicar tudo em investimentos (o mínimo é 70% em despesas de capital)
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q44]]
 
 ## - Ciclo orçamentário
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
@@ -524,17 +534,18 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 *Fonte destes tópicos (Receita e Despesa, Bloco C): Lei nº 4.320/1964, arts. 2º a 98 (PDF didático, ed. 2 colunas). Origem por página: `(Lei 4.320, p. N)`.*
 
 ### Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-26
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1524?indice=1&materia=1486)
 
 <mark>Receita orçamentária</mark> é a que integra o total da Lei de Orçamento e se sujeita aos estágios de previsão, lançamento, arrecadação e recolhimento. Pelo art. 57, ressalvada a exceção do art. 3º, parágrafo único, classificam-se como receita orçamentária **todas as receitas arrecadadas**, sob as rubricas próprias, inclusive as provenientes de operações de crédito, **ainda que não previstas no Orçamento** (Lei 4.320, p. 22-23).
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Receita extraorçamentária** é a que não integra o total da LOA</mark>: pelo art. 3º, parágrafo único, não se consideram, para fins da universalidade do orçamento, as <mark>operações de crédito por antecipação da receita (ARO)</mark>, as emissões de papel-moeda e outras entradas compensatórias no ativo e passivo financeiros (Lei 4.320, p. 5-6). São ingressos de caixa que não representam receita definitiva — por isso ficam fora do total que a LOA discrimina.
 
-> [!example]- Prova anterior: IBAM 2025 · Mauá · Q39 (gab. C · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q42 (gab. B · preliminar) e IBAM 2025 · Mauá · Q39 (gab. C · preliminar)
 > **Trecho usado:** "Receita extraorçamentária é a que não integra o total da LOA"
-> **Como cobrou:** conceito — V/F sobre três itens (gab. C: I e III). É falso que "a devolução de cauções em dinheiro aos prestadores de serviços constitui um dispêndio extraorçamentário que exige prévia autorização na Lei Orçamentária Anual". São verdadeiros que os ingressos extraorçamentários "aumentam as disponibilidades financeiras do órgão público e provocam simultaneamente o aumento do passivo financeiro" e que "salários não reclamados e depósitos de terceiros" representam obrigações a restituir.
-> **Lastro:** PDF p. 7 · [[IBAM 2025 - Mauá - AFTM#Q39]]
+> **Q42 (SEFAZ-GO, 2026) — como cobrou:** conceito — a certa é "(B) constituem ingressos financeiros aos quais está associado um passivo correspondente, não constituindo, pois, fonte disponível para geração de despesa pública"; as erradas descrevem receitas orçamentárias (derivadas, de capital, de crédito, excesso de arrecadação)
+> **Q39 (Mauá, 2025) — como cobrou:** conceito — V/F sobre três itens (gab. C: I e III). É falso que "a devolução de cauções em dinheiro aos prestadores de serviços constitui um dispêndio extraorçamentário que exige prévia autorização na Lei Orçamentária Anual". São verdadeiros que os ingressos extraorçamentários "aumentam as disponibilidades financeiras do órgão público e provocam simultaneamente o aumento do passivo financeiro" e que "salários não reclamados e depósitos de terceiros" representam obrigações a restituir.
+> **Lastro:** Q42: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q42]] · Q39: PDF p. 7 · [[IBAM 2025 - Mauá - AFTM#Q39]]
 
 > [!tip]- Lupa de prova: Extraorçamentário: entra e sai sem a LOA
 > **O padrão:** três itens sobre ingressos e dispêndios extraorçamentários, um deles sobre devolução de caução. (padrão de 1 prova, não confirmado)
@@ -961,7 +972,7 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 # Bloco D:
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
@@ -1054,6 +1065,16 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 
 > [!quote]- Texto literal: Art. 9º, caput (LC 101 Guruja, p. 5)
 > Art. 9.º Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes e o Ministério Público promoverão, por ato próprio e nos montantes necessários, nos trinta dias subseqüentes, limitação de empenho e movimentação financeira, segundo os critérios fixados pela lei de diretrizes orçamentárias.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q45 (gab. D · preliminar)
+> **Trecho usado:** "Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas…"
+> **Como cobrou:** troca de termo — receita que pode não comportar a meta de resultado primário; a certa é "(D) o Executivo e os demais Poderes deverão proceder, por ato próprio, à limitação de empenho e movimentação financeira"; a (B) e a (C) falam em cancelar empenhos e restos a pagar e a (A) em aumentar receitas
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q45]]
+
+> [!tip]- Lupa de prova: Lei de Responsabilidade Fiscal (LRF) — Bloco VII
+> **O padrão:** a pergunta descreve só o gatilho (receita que não comporta a meta) e as alternativas oferecem respostas fiscais diferentes. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (B) "suspensão da execução orçamentária, com cancelamento dos empenhos" e (C) "cancelamento automático de restos a pagar".
+> **Como resolver:** art. 9º: limitação de empenho e de movimentação financeira, por ato próprio de cada Poder, nos trinta dias seguintes ao bimestre; não há cancelamento automático.
 
 > [!tip]- Lupa: limitação de empenho, passo a passo
 > **A ideia em uma frase:** se a arrecadação não sustenta a meta, cada Poder corta despesa a tempo, sem esperar o fim do ano.
@@ -1234,7 +1255,7 @@ Repartição do limite global (art. 20), em % da RCL:
 - §1º: <mark>dispensa-se</mark> a compensação do art. 17 no aumento decorrente de (I) concessão a quem preencha as condições legais, (II) expansão quantitativa do atendimento e dos serviços, (III) reajuste para preservar o valor real. §2º: vale para saúde, previdência e assistência social, inclusive de servidores e militares, ativos e inativos, e pensionistas.
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 *Fonte deste bloco: LC 101/2000 comentada (Guruja), arts. 25 a 75, texto atualizado até as LC 212 e 224/2025. Origem por página: `(LC 101 Guruja, p. N)`.*
 
@@ -1300,12 +1321,17 @@ Repartição do limite global (art. 20), em % da RCL:
 - §5º: contratos de crédito externo não podem ter cláusula de **compensação automática** de débitos e créditos. §6º: a verificação vale no mínimo **90** e no máximo **270 dias**, a critério do Ministério da Fazenda.
 - Art. 33: a instituição financeira que contrata com ente (exceto dívida mobiliária ou externa) exige a comprovação das condições e limites. §1º: a operação feita com infração é <mark>nula</mark>, cancelada com devolução do principal, **vedados juros e encargos**. §2º: se a devolução não ocorrer no exercício de ingresso dos recursos, consigna-se reserva específica na LOA seguinte. §3º: até o cancelamento, a amortização ou a reserva, aplicam-se ao ente as restrições do art. 23, §3º.
 - **Vedações.** Art. 34: o Banco Central <mark>não emitirá títulos</mark> da dívida pública a partir de **2 anos** após a publicação da LC. Art. 35: é vedada operação de crédito entre entes (diretamente ou por fundo, autarquia, fundação ou estatal dependente), ainda que por novação, refinanciamento ou postergação; §1º excetua operações de instituição financeira estatal com outro ente que não se destinem a financiar despesa corrente (salvo estruturação de projetos e contraprestações de PPP ou concessão, LC 212/2025) nem a refinanciar dívida não contraída com a própria instituição; §2º: Estados e Municípios podem comprar títulos da União como aplicação de disponibilidades. Art. 36: é proibida a operação entre instituição financeira estatal e o ente que a controla, como **beneficiário**. Art. 37: **equiparam-se a operação de crédito** e são vedados: (I) captação por antecipação de receita de tributo cujo fato gerador ainda não ocorreu (sem prejuízo do art. 150, §7º, da CF); (II) recebimento antecipado de valores de empresa em que o Poder Público tenha a maioria do capital votante, salvo lucros e dividendos; (III) assunção direta de compromisso ou confissão de dívida com fornecedor mediante emissão, aceite ou aval de título de crédito (não vale para estatais dependentes); (IV) assunção de obrigação com fornecedores, sem autorização orçamentária, para pagamento a posteriori.
-- **ARO (art. 38):** serve para insuficiência de caixa durante o exercício e cumpre o art. 32 e mais: (I) só **a partir do 10º dia** do início do exercício; (II) liquidada, com juros e encargos, até **10 de dezembro**; (III) só é autorizada se não houver cobrança de outros encargos além da taxa de juros, prefixada ou indexada à taxa básica financeira; (IV) **proibida** enquanto houver operação anterior não resgatada e no **último ano de mandato**. §1º: liquidada no prazo do inciso II, não é computada no art. 167, III, da CF. §2º: Estados e Municípios contratam ARO com a instituição financeira vencedora em processo competitivo eletrônico do BC.
+- **ARO (art. 38):** serve para insuficiência de caixa durante o exercício e cumpre o art. 32 e mais: (I) só **a partir do 10º dia** do início do exercício; (II) liquidada, com juros e encargos, até **10 de dezembro**; (III) só é autorizada se não houver cobrança de outros encargos além da taxa de juros, prefixada ou indexada à taxa básica financeira; (IV) <mark class="prova" style="background:rgba(0,170,170,0.28)">**proibida** enquanto houver operação anterior não resgatada</mark> e no **último ano de mandato**. §1º: liquidada no prazo do inciso II, não é computada no art. 167, III, da CF. §2º: Estados e Municípios contratam ARO com a instituição financeira vencedora em processo competitivo eletrônico do BC.
 - **BC (art. 39):** sujeito às vedações do art. 35 e mais (I) comprar título da dívida na data da colocação no mercado (salvo o §2º); (II) permuta de título de ente por título da dívida pública federal; (III) conceder garantia. §2º: só compra diretamente títulos da União para refinanciar a dívida mobiliária federal vincenda na sua carteira, em leilão público, à taxa média do dia (§3º). §4º: o Tesouro não pode adquirir títulos da dívida federal da carteira do BC, salvo para reduzir a dívida mobiliária.
 - **Garantia (art. 40):** exige o art. 32 e, para a União, os limites do Senado. §1º: condiciona-se a **contragarantia** de valor igual ou superior ao da garantia e à adimplência do pleiteante; não se exige de órgãos do próprio ente; a contragarantia da União a Estados e Municípios (e dos Estados aos Municípios) pode ser a vinculação de receitas tributárias e transferências constitucionais, com poderes de retenção. §5º: é <mark>nula</mark> a garantia acima dos limites do Senado. §6º: a administração indireta e suas controladas e subsidiárias **não** concedem garantia, ainda que com recursos de fundos (§7º e §8º trazem as exceções). §10: o ente cuja dívida foi honrada pela União ou por Estado fica sem novo crédito ou financiamento até liquidar.
 
 > [!quote]- Texto literal: Art. 38, caput e incisos I a IV (LC 101 Guruja, p. 18)
 > Art. 38. A operação de crédito por antecipação de receita destina-se a atender insuficiência de caixa durante o exercício financeiro e cumprirá as exigências mencionadas no art. 32 e mais as seguintes: I - realizar-se-á somente a partir do décimo dia do início do exercício; II - deverá ser liquidada, com juros e outros encargos incidentes, até o dia dez de dezembro de cada ano; III - não será autorizada se forem cobrados outros encargos que não a taxa de juros da operação, obrigatoriamente prefixada ou indexada à taxa básica financeira, ou à que vier a esta substituir; IV - estará proibida: a) enquanto existir operação anterior da mesma natureza não integralmente resgatada; b) no último ano de mandato do Presidente, Governador ou Prefeito Municipal.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q41 (gab. C · preliminar)
+> **Trecho usado:** "proibida enquanto houver operação anterior não resgatada e no último ano de mandato. §1º: liquidada no prazo do inciso II, não é computada no art.…"
+> **Como cobrou:** rol/lista fechada — ARO para despesas de pessoal e custeio; a certa é "(C) possível, mediante autorização legal específica, sendo vedada caso haja outra ARO não integralmente liquidada, bem como no último ano do mandato do Chefe do Executivo"; a (B) fala em quitação "até o final do exercício" (a lei diz 10 de dezembro) e a (A) em "último quadrimestre"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q41]]
 
 > [!warning]- Pendência: trechos cortados no PDF
 > Nas p. 17 e 18 os quadros da CF/88 com o art. 167, III, aparecem cortados ("aprovados pelo Pode…", "apr…"). Não completei. Além disso, o art. 32, §7º, do PDF cita o "Ministério da Economia" (copiei como está).
@@ -1665,7 +1691,7 @@ Diferente da LRF (que segrega só o limite de **pessoal** por Poder — art. 20)
 > Não entraram nesta seção o art. 12 (transição para o exercício de 2023) e o art. 14 (crédito suplementar específico de 2024, LC 207/2024) — são regras transitórias de exercícios já encerrados, sem valor de prova hoje. O art. 15 (vigência) também ficou de fora por não ter conteúdo substantivo.
 
 ## - Lei de Crimes Fiscais (Lei nº 10.028/2000)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 *Fonte: Lei nº 10.028/2000 (texto oficial, Presidência da República/Casa Civil). É o "braço penal e administrativo" da LRF. Origem: `(Lei 10.028/2000, p. 1)` — a lei inteira cabe numa única página corrida.*
 
@@ -1683,6 +1709,16 @@ A Lei 10.028/2000 fez quatro coisas: (1) alterou o art. 339 do Código Penal (de
 | 359-F | Deixar de ordenar, autorizar ou promover o cancelamento de restos a pagar inscritos acima do permitido em lei | detenção, 6 meses a 2 anos | art. 42 / disponibilidade de caixa |
 | 359-G | Ordenar, autorizar ou executar ato que aumente a despesa total com pessoal, **nos 180 dias** anteriores ao final do mandato/legislatura | reclusão, 1 a 4 anos | art. 21, parágrafo único |
 | 359-H | Ordenar, autorizar ou promover oferta pública/colocação no mercado de títulos da dívida **sem terem sido criados por lei ou sem estarem registrados** em sistema centralizado de liquidação e custódia | reclusão, 1 a 4 anos | art. 32 (dívida mobiliária) |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q52 (gab. C · preliminar)
+> **Trecho usado:** "Prestar garantia em operação de crédito sem contragarantia em valor igual ou superior à garantia prestada | detenção, 3 meses a 1 ano | art.…"
+> **Como cobrou:** troca de termo — quatro das cinco alternativas são tipos do Código Penal com um dado trocado; a certa é "(C) ao efetuar operação de crédito em que seja exigida garantia do poder público, não exige contragarantia em valor igual ou maior"; as erradas trocam "Senado Federal" por "Câmara dos Deputados" (A), "superior" por "inferior" (B), 180 por "trezentos e sessenta dias" (D) e "dois últimos quadrimestres" por "três últimos" (E)
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q52]]
+
+> [!tip]- Lupa de prova: - Lei de Crimes Fiscais
+> **O padrão:** o enunciado pede qual conduta é crime e cada alternativa reescreve um dos arts. 359-A a 359-H com um número ou ente trocado. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "resolução da Câmara dos Deputados", (B) "valor inferior ao permitido", (D) "trezentos e sessenta dias", (E) "três últimos quadrimestres".
+> **Como resolver:** decore o dado de cada tipo: 359-A (Senado), 359-F (restos a pagar acima do permitido), 359-G (180 dias), 359-C (dois últimos quadrimestres), 359-E (contragarantia igual ou superior).
 
 - Parágrafo único do art. 359-A: incide na mesma pena quem ordena/autoriza/realiza operação de crédito (I) com inobservância de limite, condição ou montante de lei ou de resolução do Senado; ou (II) quando o montante da dívida consolidada ultrapassa o limite máximo autorizado por lei — <mark>equipara duas hipóteses</mark> ao crime do caput, além da falta de autorização legislativa.
 

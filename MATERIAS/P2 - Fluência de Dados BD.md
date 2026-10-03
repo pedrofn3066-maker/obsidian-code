@@ -188,7 +188,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 
 
 ## - OLAP e suas diferenças com OLTP
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 _O OLAP (On-Line Analytical Processing) é uma ferramenta de análise de dados usada para examinar grandes volumes de informações armazenadas em Data Warehouses → seu foco é permitir análises multidimensionais baseadas em **cubos de dados** → cada cubo contém **dimensões** (como tempo, produto, região) e **medidas** (como vendas ou lucro)._
 
@@ -208,10 +208,15 @@ As **operações OLAP** permitem explorar o cubo de dados de diferentes formas
 → **Slice:** fixa um valor em uma dimensão → cria uma fatia (ex.: vendas de carros em todas as regiões).  
 → **Dice:** seleciona múltiplos valores → forma um subcubo (ex.: vendas de motos e bicicletas no Sul e Norte entre 2018 e 2019).  
 → **Pivot (Rotate):** gira o cubo → altera a forma de visualização (ex.: trocar linhas por colunas).  
-→ **Drill Down (Roll Down):** aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês).  
+→ <mark class="prova" style="background:rgba(0,170,170,0.28)">**Drill Down (Roll Down):**</mark> aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês).  
 → **Drill Up (Roll Up):** reduz o detalhamento → aumenta a granularidade (ex.: de mês → ano).  
 → **Drill Across:** navega entre níveis da mesma dimensão (ex.: de região → município, sem passar por estado).  
 → **Drill Through:** muda de dimensão na análise (ex.: sair da dimensão região e analisar tempo)._
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q4 (gab. C · preliminar)
+> **Trecho usado:** "Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
+> **Como cobrou:** troca de termo — comparar ano → mês → dia; a certa é "(C) execução de drill-down na dimensão tempo, navegando de agregações anuais para mensais e diárias"; as erradas trocam a operação por roll-up (A), slice (D) e dice (E)
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q4]]
 
 Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional.
 
@@ -457,7 +462,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 
 ## NoSQL
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 |Tipo de banco NoSQL|Estrutura|Melhor uso|
 |---|---|---|
@@ -470,6 +475,11 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 > **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
 > **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q29]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
+> **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"
+> **Como cobrou:** conceito — vínculos entre empresas, sócios e notas com consultas de caminhos; a certa é "(B) banco de grafos com nós, relacionamentos e propriedades, com consultas orientadas a padrões e caminhos"
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q1]]
 
 Como é possível notar nos exemplos acima, os dados em documentos podem conter **atributos aninhados e arrays**.  O **atributo aninhado** presente nesse exemplo é o campo:
 "preferencias": {

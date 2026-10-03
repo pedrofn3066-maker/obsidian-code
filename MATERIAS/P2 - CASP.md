@@ -77,7 +77,7 @@ prioridade: crítico
 
 **Fonte:** NBC TSP Estrutura Conceitual + [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Gilmar Possati, Estratégia Concursos, 2018). ⚠️ **Revisada (R1)** em DOU 07/04/2026 — a seção "Elementos das demonstrações contábeis" abaixo já incorpora os conceitos novos da R1 (Direitos, Unidade Contábil, Acordos Vinculantes); o restante do capítulo (RCPG, características qualitativas, usuários) ainda reflete só o Possati 2018, não conferido contra o texto revisado.
 
-**Alcance:** a Estrutura Conceitual e as demais NBC TSP aplicam-se **obrigatoriamente** às entidades do setor público na elaboração dos RCPGs — governos, poderes (inclusive tribunais de contas, defensorias, MP), autarquias, fundações públicas, fundos, consórcios públicos e **empresas estatais dependentes**. Empresas estatais **independentes** ficam fora do alcance, salvo aplicação facultativa.
+**Alcance:** a Estrutura Conceitual e as demais NBC TSP aplicam-se **obrigatoriamente** às entidades do setor público na elaboração dos RCPGs — governos, poderes (inclusive tribunais de contas, defensorias, MP), autarquias, fundações públicas, fundos, consórcios públicos e **empresas estatais dependentes**. <mark style="background:#fff88f">Empresas estatais **independentes** ficam fora do alcance</mark>, <span class="g-cond">salvo aplicação facultativa</span>.
 
 **Autoridade:** em conflito entre a Estrutura Conceitual e uma NBC TSP específica, **prevalece a norma específica**.
 
@@ -158,8 +158,8 @@ Ente governamental ou outra organização, programa ou área identificável de a
     - **Benefícios econômicos** (5.10): **entradas de caixa ou reduções das saídas de caixa**, derivadas (a) da utilização do ativo na produção e na venda de serviços, (b) da troca direta do ativo por caixa ou por outros recursos, ou (c) da **extinção ou redução de um passivo por meio da transferência de um ativo**.
 - **Passivo** (5.14A, três condições cumulativas, espelhando o tripé do Ativo): (a) a entidade **tem uma obrigação**; (b) a obrigação é **para transferir recursos**; (c) é obrigação **presente**, decorrente de evento(s) passado(s). Obrigação legal ou não legalmente vinculada, mas inevitável pela entidade. ⚠️ **Poder soberano não afasta a definição de passivo** (5.15E) — o governo poder alterar a lei não significa que a obrigação atual deixe de ser passivo.
 - **Situação Patrimonial Líquida:** ativos − passivos (após outros recursos/obrigações). Pode ser residual positivo ou negativo.
-- **Receita:** aumento na situação líquida **não oriundo de contribuição dos proprietários**.
-- **Despesa:** diminuição na situação líquida **não oriunda de distribuição aos proprietários**.
+- **Receita:** aumento na situação líquida <mark style="background:#fff88f">**não oriundo de contribuição dos proprietários**</mark>.
+- **Despesa:** diminuição na situação líquida <mark style="background:#fff88f">**não oriunda de distribuição aos proprietários**</mark>.
 - **Unidade contábil** (5.26A-H, **conceito novo da R1**): o direito/obrigação (ou grupo) ao qual se aplicam os critérios de reconhecimento e mensuração — pode haver unidade de reconhecimento diferente da unidade de mensuração. ⚠️ **Não confundir com compensação** (netting): unidade contábil agrupa direitos/obrigações interdependentes num único ativo/passivo; compensação seria liquidar ativo e passivo já reconhecidos separadamente — a Estrutura Conceitual diz que compensação **geralmente não é apropriada**.
 - **Acordos vinculantes igualmente não executados** (5.26I-J, **conceito novo da R1**, equivalente a *executory contracts*): quando nenhuma parte cumpriu suas obrigações (ou ambas cumpriram igualmente em parte), o direito e a obrigação de trocar recursos são interdependentes e formam **um único ativo ou passivo** — ativo se os termos forem atualmente favoráveis à entidade, passivo se desfavoráveis. Quando uma parte cumpre primeiro, o combinado vira ativo puro (direito a receber) ou passivo puro (obrigação a transferir).
 
@@ -866,7 +866,7 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 **Objetivo cobrado em prova:** contribuir para a adequada tomada de decisão e para a **racionalização de custos** no setor público (MCASP 11ª ed., objetivo *h*). Item CERTO.
 
-**Competência e alcance:** a **STN** é o órgão central que cria, altera, codifica e detalha as contas — atribuição da LRF. Uso **obrigatório** para toda a administração direta e indireta (inclusive empresas estatais **dependentes**); **facultativo** para as demais. Atualizado **anualmente**.
+**Competência e alcance:** a **STN** é o órgão central que cria, altera, codifica e detalha as contas — atribuição da LRF. Uso **obrigatório** para toda a administração direta e indireta (inclusive empresas estatais **dependentes**); <mark style="background:#fff88f">**facultativo** para as demais</mark>. Atualizado **anualmente**.
 
 #### As 3 naturezas de informação e as 8 classes
 
@@ -1087,7 +1087,7 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 
 #### Resultado Orçamentário
 
-**Resultado Orçamentário = Receita Arrecadada − Despesa Empenhada** — compara receitas realizadas (arrecadadas) com despesas executadas (empenhadas), conforme MCASP.
+<mark style="background:#fff88f">**Resultado Orçamentário = Receita Arrecadada − Despesa Empenhada**</mark> — compara receitas realizadas (arrecadadas) com despesas executadas (empenhadas), conforme MCASP.
 
 **Exemplo 1:** receita arrecadada de R$ 100 mil, despesa empenhada de R$ 140 mil → 100 − 140 = **−40 mil (déficit)**.
 

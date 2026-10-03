@@ -308,14 +308,20 @@ A distinção **insubsistência × superveniência** existe no guia como figura,
 
 
 ### - Ajuste a Valor Presente (CPC 12); e
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-14
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações</mark> — o fluxo pode ser de entrada ou de saída.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q138 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q25 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q138 (gab. D · preliminar)
 > **Trecho usado:** "Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações"
-> **Como cobrou:** conceito — ativo ou passivo financeiro com fluxos de caixa liquidados em períodos futuros; a certa é "(D) trazer a valor atual fluxos de caixa futuros, considerando uma taxa de desconto apropriada." e as erradas trocam por "(A) substituir obrigatoriamente o custo histórico pelo valor justo em todos os ativos", "(B) reavaliar exclusivamente ativos não financeiros", "(C) reconhecer apenas os efeitos da inflação sobre os saldos contábeis" e "(E) eliminar os juros contratuais das obrigações de longo prazo".
-> **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q138]]
+> **Q25 (SEFAZ-GO, 2026) — como cobrou:** cálculo — imóvel pago em parcelas com taxa implícita de 12%, mais registro e reformas; a certa é "(D) um ativo no valor de R$ 5.900.000, em 31/12/2022"; a (C) soma as parcelas sem ajustar a valor presente
+> **Q138 (Guarulhos, 2026) — como cobrou:** conceito — ativo ou passivo financeiro com fluxos de caixa liquidados em períodos futuros; a certa é "(D) trazer a valor atual fluxos de caixa futuros, considerando uma taxa de desconto apropriada." e as erradas trocam por "(A) substituir obrigatoriamente o custo histórico pelo valor justo em todos os ativos", "(B) reavaliar exclusivamente ativos não financeiros", "(C) reconhecer apenas os efeitos da inflação sobre os saldos contábeis" e "(E) eliminar os juros contratuais das obrigações de longo prazo".
+> **Lastro:** Q25: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q25]] · Q138: PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q138]]
+
+> [!tip]- Lupa de prova: - Ajuste a Valor Presente (CPC 12)
+> **O padrão:** o enunciado dá parcelas futuras sem informar a taxa e pede o valor do ativo na data da compra, mais gastos pagos à vista. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (C) "6.750.560" soma as parcelas nominais; (E) "5.400.000" esquece o registro e as reformas.
+> **Como resolver:** o custo é o valor presente das parcelas (descobrir a taxa implícita) mais os gastos necessários para pôr o imóvel em uso.
 
 **Quando ajustar (Lei das S/A):**
 - **Ativos** (art. 183, VIII): elementos de **longo prazo** são ajustados sempre; os demais, quando houver **efeito relevante**.
@@ -412,7 +418,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -445,10 +451,11 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 | Erro imaterial **intencional** | Retrospectiva |
 | Erro imaterial **não intencional** | Sem aplicação (não corrige) |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar)
 > **Trecho usado:** "Mudança de estimativa contábil → Prospectiva"
-> **Como cobrou:** cálculo — máquina de R$ 15.300.000, vida útil de 20 anos revista para 15 e residual de R$ 1.080.000; a certa é "(E) 12.780.000" (14.580.000 − 2 × 900.000)
-> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]]
+> **Q66 (SEFAZ-GO, 2026) — como cobrou:** cálculo — vida útil e valor residual redefinidos no fim de 2023; o efeito é prospectivo, e a certa é "(B) 2.130.000"
+> **Q64 (SEFAZ-CE (Gerais), 2026) — como cobrou:** cálculo — máquina de R$ 15.300.000, vida útil de 20 anos revista para 15 e residual de R$ 1.080.000; a certa é "(E) 12.780.000" (14.580.000 − 2 × 900.000)
+> **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]]
 
 Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
 
@@ -690,7 +697,7 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
 **Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
 #### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 Sequência que evita comparar grandezas incompatíveis:
 1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
@@ -702,6 +709,11 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Trecho usado:** "contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda"
 > **Como cobrou:** conceito — o valor recuperável é inferior ao valor contábil do ativo; a certa é "(C) reduzir o valor contábil do ativo até seu valor recuperável, reconhecendo a perda conforme os critérios contábeis aplicáveis." e as erradas trocam por "(A) manter o ativo pelo valor contábil original até sua baixa definitiva", "(B) transferir automaticamente o ativo para o ativo circulante", "(D) reconhecer imediatamente uma reserva de lucros" e "(E) reclassificar o ativo como despesa antecipada".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q130]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q70 (gab. E · preliminar)
+> **Trecho usado:** "após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente."
+> **Como cobrou:** cálculo — intangível com impairment em 2023 e novo teste em 2024 (valor em uso 820.000 e valor justo líquido 780.000); a certa é "(E) reconhecer uma despesa de amortização no valor de R$ 48.000 e uma receita de reversão do \"impairment\" no valor de R$ 4.000"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q70]]
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q66 (gab. D · preliminar)
 > **Trecho usado:** "Atualização prospectiva → após perda ou reversão, recalcula a depreciação/amortização/exaustão futura"
@@ -723,7 +735,7 @@ Sequência que evita comparar grandezas incompatíveis:
 **Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#Reavaliação|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
 
 ### - Instrumentos Financeiros (CPC 48);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 Três categorias, e o que muda entre elas é **onde a variação do valor justo vai parar**:
 
@@ -732,6 +744,11 @@ Três categorias, e o que muda entre elas é **onde a variação do valor justo 
 | **Valor justo por meio do resultado** | negociação imediata | valor justo | **DRE** (receita financeira) |
 | **Valor justo por meio de ORA** | manter para fluxo de caixa **ou** vender | valor justo | **PL** — Ajuste de Avaliação Patrimonial |
 | **Custo amortizado** | manter até o vencimento, recebendo o fluxo contratual | pela **curva** | não há ajuste — o valor justo é irrelevante |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q27 (gab. A · preliminar)
+> **Trecho usado:** "Valor justo por meio de ORA | manter para fluxo de caixa ou vender | valor justo | PL — Ajuste de Avaliação Patrimonial"
+> **Como cobrou:** cálculo — aplicações de R$ 1.200.000 em três categorias com juros de 1% ao mês; a certa é "(A) 13.500" (juros de custo amortizado 6.000 e de VJORA 4.500 mais a variação de VJR 3.000)
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
 
 A primeira categoria é o conceito **residual**: os demais títulos caem nela.
 
@@ -855,11 +872,16 @@ _**VI – no intangível:**_ _os direitos que tenham por objeto **bens incorpór
 **Amortização (item 97, CPC 04 R1)** — intangível com vida útil **definida** é amortizado de forma sistemática ao longo da vida útil estimada. A amortização começa quando o ativo está **disponível para uso**, isto é, no local e nas condições necessárias para funcionar do modo pretendido pela administração.
 
 ### - Depreciação, Amortização e Exaustão;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 **Componentes separados.** Cada componente de um item do imobilizado com custo significativo em relação ao total **deve** ser depreciado separadamente — a turbina de um avião, por exemplo.
 
 <mark style="background:#fff88f">Início: quando o ativo está **disponível para uso**, no local e nas condições pretendidas — não quando o uso começa.</mark> Término: quando classificado como mantido para venda ou baixado, o que ocorrer primeiro.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar)
+> **Trecho usado:** "Início: quando o ativo está disponível para uso, no local e nas condições pretendidas — não quando o uso começa. Término: quando classificado como mantido…"
+> **Como cobrou:** cálculo — equipamento comprado em 30/11/2022 e usado em 02/01/2023, vida útil redefinida no fim de 2023; a certa é "(B) 2.130.000" (a depreciação começa quando o bem fica disponível para uso)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]]
 
 ⚠️ **Ociosidade não cessa a depreciação.** Ela cessa por baixa, por transferência para ativo não circulante mantido para venda ou para estoque — e quando o valor residual passa a superar o contábil, porque aí não há o que depreciar.
 
@@ -882,6 +904,11 @@ _**VI – no intangível:**_ _os direitos que tenham por objeto **bens incorpór
 > **Trecho usado:** "Linear | (Custo − Residual) × Período ÷ Vida útil"
 > **Como cobrou:** cálculo — máquina de R$ 500.000,00, vida útil de 10 anos e valor residual de R$ 50.000,00, método linear; a certa é "(E) R$ 45.000,00." ((500.000 − 50.000) ÷ 10) e as erradas usam o custo "(A) R$ 500.000,00", o valor depreciável "(B) R$ 450.000,00" e o residual "(C) R$ 50.000,00".
 > **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q140]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q75 (gab. D · preliminar)
+> **Trecho usado:** "Unidades produzidas | (Custo − Residual) × Produção realizada ÷ Produção total"
+> **Como cobrou:** cálculo — caminhão depreciado por quilômetros rodados e vendido em 2024; a certa é "(D) lucro de R$ 150.000" (depreciação de 400.000 km × R$ 1,00 por km)
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q75]]
 
 Coeficiente **K** só se usa na vida útil **fiscal**: 1 turno (8h) K=1,0 · 2 turnos (16h) K=1,5 · 3 turnos (24h) K=2,0.
 
@@ -935,13 +962,18 @@ O desconto antecipa o recebimento, mas o risco de crédito permanece com a empre
 O ativo (duplicata a receber) permanece intacto; o passivo nasce pelo valor de face (50.000), e os encargos entram como conta retificadora do próprio passivo, não do ativo.
 
 ## - Debêntures
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 Debêntures são títulos de crédito emitidos por S/A para captar recursos, dando ao detentor direito a participação nos lucros, juros, correção monetária e, em alguns casos, conversão em ações.
 
 **Debênture × empréstimo:** na debênture a própria empresa emite os títulos e o público os compra; no empréstimo ela capta junto a um banco. A diferença muda a contabilização.
 
-**Registro inicial** — o montante captado é registrado **líquido** de juros e custos de transação; não há despesa no momento da captação, e juros e CT são apropriados conforme o fato gerador ocorre. Exemplo do guia — empréstimo de $100, juros de $10 e CT de $3:
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Registro inicial** — o montante captado é registrado **líquido** de juros e custos de transação</mark>; não há despesa no momento da captação, e juros e CT são apropriados conforme o fato gerador ocorre. Exemplo do guia — empréstimo de $100, juros de $10 e CT de $3:
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q26 (gab. E · preliminar)
+> **Trecho usado:** "Registro inicial — o montante captado é registrado líquido de juros e custos de transação; não há despesa no momento da captação, e juros e…"
+> **Como cobrou:** cálculo — debêntures vendidas com ágio e custos de transação, taxa efetiva de 9%; a certa é "(E) 3.814.560 e 40.939.609" (despesa sobre o valor líquido de custos e saldo após a parcela)
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
 
 ```
 D – Banco                    87    (líquido de juros e CT)
@@ -1081,13 +1113,19 @@ Para compensar **Prejuízos Acumulados**, a ordem é obrigatória: **1º Lucros 
 Garante a integridade do Capital Social — serve só para **compensar prejuízo** ou **aumentar o CS**. **Vedado** usá-la para distribuir dividendos.
 
 - **5% mínimo** do (LLE − Prejuízo Acumulado), antes de qualquer outra destinação.
-- **Teto**: RLegal atual + RLegal a constituir = <mark style="background:#fff88f"><span class="g-num">**20% do CS Realizado**</span></mark>.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Teto**: RLegal atual + RLegal a constituir</mark> = <mark style="background:#fff88f"><span class="g-num">**20% do CS Realizado**</span></mark>.
 - **Dispensa** de constituir no exercício se RLegal + Reservas de Capital já somam **30% do CS**.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q54 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q67 (gab. C · preliminar) e FCC 2026 · SEFAZ-CE · Q54 (gab. E · preliminar)
 > **Trecho usado:** "Teto: RLegal atual + RLegal a constituir = 20% do CS Realizado"
-> **Como cobrou:** cálculo — reserva legal de 5% do lucro limitada a 20% do capital, e dividendo de 25% pelo estatuto sobre o lucro após a reserva legal (gab. E, preliminar); o resultado depende do capital usado no teto (ver o aviso abaixo)
-> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]]
+> **Q67 (SEFAZ-GO, 2026) — como cobrou:** cálculo — destinação do lucro de R$ 2.400.000 (reserva legal, estatutária, dividendo de 25% e expansão); a certa é "(C) 16.230.000" (a reserva legal de 120.000 fica abaixo do teto de 20% do capital)
+> **Q54 (SEFAZ-CE, 2026) — como cobrou:** cálculo — reserva legal de 5% do lucro limitada a 20% do capital, e dividendo de 25% pelo estatuto sobre o lucro após a reserva legal (gab. E, preliminar); o resultado depende do capital usado no teto (ver o aviso abaixo)
+> **Lastro:** Q67: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q67]] · Q54: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]]
+
+> [!tip]- Lupa de prova: Reserva Legal
+> **O padrão:** o enunciado diz que a reserva legal segue a Lei 6.404 e dá o saldo anterior (2.100.000) e o capital (12.000.000); a conta só fecha se o teto de 20% for verificado. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (A), (B) e (E) vêm de ignorar a reserva legal ou o dividendo sobre a base ajustada.
+> **Como resolver:** reserva legal = 5% do lucro, limitada a 20% do capital (saldo anterior + nova); dividendo e estatutária incidem sobre o lucro após a reserva legal; só o dividendo sai do PL.
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** E (14.800.000), que só fecha com o teto de 20% calculado sobre o capital de 8 mi, anterior ao aumento. **A nota:** "20% do CS Realizado" (l.1059). **Pendência:** com o capital de 9 mi de 31/12/2025 a reserva legal cabe inteira (250.000), o dividendo é 1.187.500 e a resposta seria C (14.812.500). Conferir o recurso ou o gabarito definitivo.
@@ -1237,9 +1275,19 @@ Venda com prejuízo     D Caixa / C (−) Ações em Tesouraria / D Reserva LVAT
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
     
 ## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
-**Passivo de prazo ou valor incertos.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivo de prazo ou valor incertos</mark>.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q71 (gab. D · preliminar)
+> **Trecho usado:** "Passivo de prazo ou valor incertos. Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão:"
+> **Como cobrou:** cálculo — quatro processos, dois prováveis e dois possíveis; a certa é "(D) um ganho de 480.000 e um saldo de 1.920.000" (só perda provável gera provisão; a redução é reversão)
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q71]]
+
+> [!tip]- Lupa de prova: - Provisões, Passivos e Ativos Contingentes
+> **O padrão:** o enunciado traz provisão anterior e a nova probabilidade de cada processo; é preciso comparar o saldo final com o inicial. (3 provas já absorvidas na mesma regra)
+> **A armadilha:** (A) e (B) usam o saldo de 2.940.000, que soma processos possíveis.
+> **Como resolver:** só perda provável vira provisão (possível só se divulga); o resultado é a diferença entre o saldo final e o inicial, e a redução é ganho por reversão.
 
 1. **Obrigação presente**, derivada de evento **passado** — legal (contrato ou lei) ou **não formalizada** (práticas passadas, políticas publicadas, declaração de responsabilidade que criam expectativa válida de que a empresa cumprirá);
 2. **Provável** (>50%) que haverá saída de recursos;
@@ -1258,6 +1306,11 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
 #### Provisão × passivo contingente × ativo contingente
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">A única variável que muda entre as três é a **probabilidade**</mark>:
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q72 (gab. B · preliminar)
+> **Trecho usado:** "A única variável que muda entre as três é a probabilidade:"
+> **Como cobrou:** conceito — a certa é "(B) III e IV" (provisão se reconhece com perda provável; ativo contingente não se reconhece); a I manda reconhecer todo ativo contingente e a II, todo passivo contingente
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q72]]
 
 | Probabilidade | Registro contábil | Notas explicativas |
 | --- | --- | --- |
@@ -1919,7 +1972,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 # Bloco E:
 
 ## - Apresentação das Demonstrações Contábeis (CPC 26);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 
 **DEMONSTRATIVOS CONTÁBEIS OBRIGATÓRIOS:**
@@ -1961,10 +2014,16 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 - **Quebra de covenant** (cláusula contratual de dívida): a exigibilidade continua **Circulante** mesmo que o credor tenha concordado, **após** a data do balanço, em não exigir pagamento antecipado. Só vira **Não Circulante** se o credor tiver concordado, **até** a data do balanço, em dar dilação de prazo que termine pelo menos 12 meses após a data do balanço.
 - **Notas Explicativas** devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas; divulgar informação exigida pelos Pronunciamentos que não tenha sido apresentada nas DC's; e prover informação adicional relevante para a compreensão das DC's, mesmo que não exigida.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q134 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q69 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q134 (gab. D · preliminar)
 > **Trecho usado:** "Ciclo operacional: tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes"
-> **Como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante". Este heading define só o ciclo operacional (12 meses se não identificável), não o critério de circulante.
-> **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
+> **Q69 (SEFAZ-GO, 2026) — como cobrou:** conceito — ciclo operacional de 20 meses e venda a prazo para fevereiro de 2026; a certa é "(A) ativo circulante, ativo não circulante, ativo não circulante e ativo circulante"
+> **Q134 (Guarulhos, 2026) — como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante". Este heading define só o ciclo operacional (12 meses se não identificável), não o critério de circulante.
+> **Lastro:** Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
+
+> [!tip]- Lupa de prova: - Apresentação das Demonstrações Contábeis
+> **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (20) e uma venda a receber em 14 meses. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (B) e (D) classificam a venda de 2026 como não circulante pela regra dos 12 meses.
+> **Como resolver:** o circulante usa o ciclo operacional quando ele é maior que 12 meses: a venda a receber em 14 meses é circulante; equipamento e marca de 8 anos são não circulantes.
 
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q36 (gab. B · preliminar)
 > **Trecho usado:** "Notas Explicativas devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas"
@@ -1986,7 +2045,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/996)
 
 
 ## - Demonstração do Resultado do Exercício;
-- [ ] status [dom:: 4] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 4] [peso:: 3] [prova:: 2]
 
 Obrigatória para **todas** as empresas. Demonstrativo **dinâmico** (cobre um período, não uma data).
 
@@ -2016,6 +2075,11 @@ Receita Bruta                                = Faturamento bruto − IPI
 (−) Participações estatutárias, em cascata (ver abaixo)
 = Resultado Líquido do Exercício (RLE)
 ```
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q73 (gab. C · preliminar)
+> **Trecho usado:** "= Receita Líquida ⟵ ponto de partida da DRE pelo CPC 26"
+> **Como cobrou:** cálculo — lucro bruto com devoluções, abatimentos, impostos sobre vendas e CMV; a certa é "(C) 8.000.000"
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q73]]
 
 CMV: cálculo e lançamento em [[#- Estoques (CPC 16)\|Estoques]].
 
@@ -2055,7 +2119,7 @@ Relacionado: [[#- Demonstração do Resultado Abrangente (DRA); e\|DRA]], que ca
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/998)
 
 ## - Demonstração do Valor Adicionado (CPC 09);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 Demonstra a **riqueza gerada** pela entidade e como ela é **distribuída** entre quem contribuiu para gerá-la — empregados, financiadores, acionistas, governo — e a parcela **não distribuída**.
 
@@ -2103,6 +2167,16 @@ DVA **consolidada** parte das demonstrações consolidadas e evidencia a partici
    Capital de Terceiros — juros, aluguéis, arrendamento operacional, royalties
    Capital Próprio — dividendos do exercício, JCP, lucros retidos, prejuízo (sinal negativo)
 ```
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q28 (gab. C · preliminar)
+> **Trecho usado:** "Pessoal — remuneração, benefícios, FGTS"
+> **Como cobrou:** cálculo — DRE de Vendas Baratas com tributos recuperáveis de R$ 54.000; a certa é "(C) 536.000 e 43.200" (valor adicionado líquido e pessoal com salários e FGTS, sem o INSS patronal)
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q28]]
+
+> [!tip]- Lupa de prova: - Demonstração do Valor Adicionado (CPC 09)
+> **O padrão:** o enunciado dá a DRE e um dado extra (tributos recuperáveis do CMV) e pede dois valores; o INSS patronal aparece junto de salários e FGTS. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) e (D) param no valor adicionado bruto (606.000); (A) e (D) tiram o FGTS do pessoal.
+> **Como resolver:** insumos = CMV + tributos recuperáveis; menos depreciação dá o valor adicionado líquido; na distribuição, pessoal = remuneração direta e FGTS, e o INSS patronal vai para impostos e contribuições.
 
 ⚠️ **CMV entra líquido de tributos** — mesmo cálculo da DRE, mas cuidado ao somar de volta os tributos recuperáveis na linha de insumos.
 
@@ -2291,7 +2365,17 @@ FC = FCO + FCI + FCF
 
 ### Método direto × indireto
 
-O **resultado final é sempre o mesmo** — só o **FCO** muda de apresentação entre os dois métodos.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">O **resultado final é sempre o mesmo**</mark> — só o **FCO** muda de apresentação entre os dois métodos.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q32 (gab. B · preliminar)
+> **Trecho usado:** "O resultado final é sempre o mesmo — só o FCO muda de apresentação entre os dois métodos."
+> **Como cobrou:** cálculo — caixa das atividades operacionais pelo método indireto com balanços e DRE; a certa é "(B) 972.000 (negativo)"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q32]]
+
+> [!tip]- Lupa de prova: Método direto × indireto
+> **O padrão:** o enunciado traz DRE, dois balanços e informações adicionais (nenhum pagamento de juros, nenhuma venda de veículos), e a conta exige separar o que é operacional. (3 provas já absorvidas na mesma regra)
+> **A armadilha:** (D) "2.217.600 (positivo)" esquece as variações do giro; (C) "1.731.600 (positivo)" trata a despesa financeira como operacional.
+> **Como resolver:** parta do lucro líquido; some depreciação, provisões e perdas; retire equivalência e lucro na venda de terrenos (investimento) e some de volta as despesas financeiras não pagas (financiamento); desconte as variações do giro.
 
 **Direto** — lista todos os recebimentos e pagamentos de caixa diretamente.
 - ↑Ativo ou ↓Passivo/PL = **aplicação** de recursos = consumo de caixa
@@ -2426,7 +2510,7 @@ Um exemplo ocorre quando materiais adquiridos para revenda são utilizados na co
 <mark style="background:rgba(240, 200, 0, 0.2)">Nessa situação, o reconhecimento como despesa ocorrerá gradualmente ao longo da vida útil do ativo, por meio dos mecanismos normais de apropriação contábil, como a depreciação.</mark>
 
 ## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-15
+- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-15
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/2251?indice=1&materia=4607)
 
 ![](https://www.techconcursos.com.br/img/teoria/fique-ligado.png)
@@ -2437,8 +2521,13 @@ As **operações com mercadorias** compõem a **parte inicial da Demonstraç�
 Para que um bem seja considerado **mercadoria**, ele deve estar relacionado à **atividade principal** da empresa e **destinado à venda**.
 ### 1.2.1. Entrada das Mercadorias no Estoque
 
-As mercadorias ingressam no estoque pelo seu valor de **custo**. Esse custo representa o total de **gastos necessários** para que a **mercadoria esteja disponível** para venda.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">As mercadorias ingressam no estoque pelo seu valor de **custo**</mark>. Esse custo representa o total de **gastos necessários** para que a **mercadoria esteja disponível** para venda.
  Assim, o **custo da mercadoria não é composto apenas pelo preço pago ao fornecedor**. Também **integram esse valor todos os gastos necessáriospara colocar a mercadoria em condições de uso ou venda**.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q74 (gab. A · preliminar)
+> **Trecho usado:** "As mercadorias ingressam no estoque pelo seu valor de custo. Esse custo representa o total de gastos necessários para que a mercadoria esteja disponível para…"
+> **Como cobrou:** cálculo — lote comprado com frete, seguro e tributos recuperáveis e não recuperáveis; a certa é "(A) 192.000" (custo de 960.000, dos quais ficam 20%)
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
 
 ### 1.2.2. Saída das Mercadorias do Estoque
 Quando ocorre a venda de uma mercadoria, ela deixa o estoque pelo valor correspondente ao seu custo. Esse valor é registrado contabilmente como **Custo das Mercadorias Vendidas (CMV)**. O CMV representa exatamente **quanto aquela mercadoria custou para a empresa antes de ser vendida**. Em outras palavras, quando a venda ocorre, a entidade reconhece simultaneamente:
@@ -2484,8 +2573,13 @@ Resumidamente, as características do Abatimento são:
 O **abatimento** sempre ocorre **após a realização da operação** original e, por essa razão, **não aparece na nota fiscal** da venda.
 
 ### 1.5. Desconto Incondicional
-O **desconto incondicional** recebe este nome porque **não depende das condições de pagamento**. O desconto incondicional é dado sempre **no momento da venda** das mercadorias, podendo ser concedido, por exemplo, para compras em grande quantidade, por interesse promocional, para clientes preferenciais ou mesmo por “pechincha” do comprador.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">O **desconto incondicional** recebe este nome porque **não depende das condições de pagamento**</mark>. O desconto incondicional é dado sempre **no momento da venda** das mercadorias, podendo ser concedido, por exemplo, para compras em grande quantidade, por interesse promocional, para clientes preferenciais ou mesmo por “pechincha” do comprador.
 Suas principais características são:.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q68 (gab. E · preliminar)
+> **Trecho usado:** "O desconto incondicional recebe este nome porque não depende das condições de pagamento. O desconto incondicional é dado sempre no momento da venda das mercadorias,…"
+> **Como cobrou:** cálculo — vendas com desconto comercial por quantidade e impostos de 10% sobre o líquido; a certa é "(E) 1.465.200" (o desconto incondicional reduz a receita; tributo recuperável sai do custo; comissão e frete na venda ficam abaixo do lucro bruto)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q68]]
 
 - É concedido no <mark style="background:#fff88f">momento</mark> da venda;
 - Não depende da forma ou da data de pagamento;
@@ -2806,9 +2900,20 @@ A decomposição fecha no mesmo número por outro caminho:
 ⚠️ Variação desfavorável no custo de matéria-prima **não** significa necessariamente desperdício — significa que o custo **real** foi maior que o **projetado**. Variação favorável não significa necessariamente economia de recursos. Nenhuma das duas pode ser tomada como verdade absoluta sem mais dados do enunciado.
 
 ### Custeio Baseado em Atividades (ABC)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-16
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-16
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">O método ABC reduz as distorções do rateio de custos indiretos de fabricação</mark> — por isso é indicado para esse tipo de custo. A apropriação é feita por **rastreamento**, não por rateio simples.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q35 e Q36 (gab. A e E · preliminar)
+> **Trecho usado:** "O método ABC reduz as distorções do rateio de custos indiretos de fabricação — por isso é indicado para esse tipo de custo. A apropriação…"
+> **Q35 (SEFAZ-GO, 2026) — como cobrou:** cálculo — custos indiretos rateados por direcionadores; a certa é "(A) 372.000" (custos diretos 100.000 mais indiretos 272.000)
+> **Q36 (SEFAZ-GO, 2026) — como cobrou:** cálculo — lucro bruto da divulgação de produtos com o mesmo rateio; a certa é "(E) 844.000" (receita 2.880.000 menos diretos 1.248.000 e indiretos 788.000)
+> **Lastro:** Q35: PDF p. 10 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q35]] · Q36: PDF p. 11 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: Custeio Baseado em Atividades (ABC)
+> **O padrão:** as duas questões usam a mesma tabela de direcionadores (percentuais por serviço) e pedem custo total e lucro bruto. (2 questões da mesma prova)
+> **A armadilha:** (B) "272.000" esquece os custos diretos; (C) "1.632.000" e (D) "1.102.000" erram o rateio dos indiretos.
+> **Como resolver:** multiplique cada atividade pelo percentual do direcionador de cada serviço e some os diretos (quantidade × custo unitário).
 
 Fluxo: **Custo → Departamento → Atividade → Produto**
 

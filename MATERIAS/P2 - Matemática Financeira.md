@@ -56,7 +56,7 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 # Bloco A
 ## - Juros Simples e Compostos;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
 
 **1. ANÁLISE DOS TÓPICOS**
 
@@ -116,10 +116,11 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 - J=C.i.nJ=C.i.n - Fórmula do juro total
 - M=C.(1+i.n)M=C.(1+i.n) - <mark class="prova" style="background:rgba(0,170,170,0.28)">Fórmula do montante no regime de capitalização simples</mark> 
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q11 (gab. A · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q19 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q11 (gab. A · preliminar)
 > **Trecho usado:** "Fórmula do montante no regime de capitalização simples"
-> **Como cobrou:** cálculo — capital a partir do montante em juros simples: "juros simples de 1,0% ao mês, que gerou um montante de R$ 11.842,00 após 24 meses"; a certa é "(A) 9.550,00" (11.842 ÷ 1,24)
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q11]]
+> **Q19 (SEFAZ-GO, 2026) — como cobrou:** cálculo — duas aplicações de R$ 10.000 (juros simples de 2% ao mês e compostos de 1% ao mês) por dois meses; a certa é "(B) R$ 199,00" (10.400 − 10.201)
+> **Q11 (SEFAZ-CE (Gerais), 2026) — como cobrou:** cálculo — capital a partir do montante em juros simples: "juros simples de 1,0% ao mês, que gerou um montante de R$ 11.842,00 após 24 meses"; a certa é "(A) 9.550,00" (11.842 ÷ 1,24)
+> **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q11: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q11]]
 
 ❗Veja a aplicação das fórmulas de juros simples na cobrança recente da FCC na **⚡Q**uestão** [#793932](https://www.tecconcursos.com.br/questoes/793932)**  
 
@@ -147,15 +148,16 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 **1.2 FÓRMULAS**
 
-- M=C.(1+i)nM=C.(1+i)n
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">M=C.(1+i)nM=C.(1+i)n</mark>
 - M=C+JM=C+J
 - J=C.[(1+i)n−1]J=C.[(1+i)n−1]
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q12 (gab. C · preliminar) e IBAM 2025 · Mauá · Q14 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q19 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q12 (gab. C · preliminar) e IBAM 2025 · Mauá · Q14 (gab. D · preliminar)
 > **Trecho usado:** "M=C.(1+i)n - Fórmula do montante no regime de capitalização composta"
+> **Q19 (SEFAZ-GO, 2026) — como cobrou:** cálculo — o montante composto de 1% ao mês em dois meses é 10.000 × 1,01² = 10.201, base da diferença para o simples (certa: "(B) R$ 199,00")
 > **Q12 (São Vicente, 2026) — como cobrou:** cálculo — "Um município aplicou R$ 150.000,00 em um fundo financeiro de curto prazo que remunera 1,2% ao mês, em regime de capitalização composta… por 10 meses… (considere (1,012)10 = 1,1267)". A certa é "(C) R$ 169.005,00" (150.000 × 1,1267).
 > **Q14 (Mauá, 2025) — como cobrou:** cálculo — "R$ 25.000,00 em um fundo que rende juros compostos à taxa de 1,6% ao ano, com capitalização anual… valor futuro desse investimento ao final [de 2 anos]". A certa é "(D) R$ 25.806,40" (25.000 × 1,016²).
-> **Lastro:** Q12: PDF p. 7 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q12]] · Q14: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q14]]
+> **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q12: PDF p. 7 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q12]] · Q14: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q14]]
 
 Onde: 
 

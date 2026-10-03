@@ -123,7 +123,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)]] — cobre orçamentária x extraorçamentária, mas a distinção efetiva x não efetiva (VPA) não está nessa nota nem em CASP; não está no cofre.
 > > **Fonte:** comentário do TEC (MCASP 10ª Ed.) · (sem fonte no cofre)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ⚪ Não é regra decisiva nas 9 provas absorvidas; a Mauá Q34 cobra a classificação das receitas correntes e o superávit corrente, não a receita efetiva × não efetiva · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a Mauá Q34 cobra a classificação das receitas correntes e o superávit corrente, não a receita efetiva × não efetiva · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Câmara Municipal de Bebedouro, 2025) — Estágios da receita: previsão, lançamento, arrecadação, recolhimento (V/F)
 > A receita pública, conforme entendimento da doutrina contábil, possui ao menos quatro estágios. Analise: **I.** todos os estágios são obrigatórios para todas as receitas, sem exceção. **II.** o estágio de previsão corresponde à estimativa de arrecadação constante na LOA. **III.** o estágio de arrecadação consiste na transferência dos valores arrecadados à conta específica do Tesouro. Está correto o que se afirma em:
@@ -148,7 +148,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Estágios da Receita Pública]] — já estava grifado (previsão, lançamento, arrecadação, recolhimento); o erro clássico de trocar arrecadação por recolhimento já está anotado na lupa dessa seção.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:477,485` · MCASP 11ª Ed. (item I, fora do cofre, citado do comentário do TEC)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ⚪ Não é regra decisiva nas 9 provas absorvidas; a Mauá Q33 cobra o estágio da despesa (liquidação), não os estágios da receita · [[IBAM 2025 - Mauá - AFTM#Q33]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a Mauá Q33 cobra o estágio da despesa (liquidação), não os estágios da receita · [[IBAM 2025 - Mauá - AFTM#Q33]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Instituto de Previdência Cabista, 2025) — Dívida Ativa: requisitos da cessão onerosa de créditos (art. 39-A)
 > A União, o Estado, o DF ou o Município poderá ceder onerosamente, nos termos da Lei 4.320 e de lei específica, direitos originados de créditos tributários e não tributários, inclusive inscritos em dívida ativa, a pessoas jurídicas de direito privado ou a fundos de investimento CVM. A cessão dos direitos creditórios deverá:
@@ -223,7 +223,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — já cobre Inversões Financeiras na tabela de categorias econômicas; texto é resumo (não literal), então não grifei.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:559`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ⚪ Não é regra decisiva nas 9 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Câmara Municipal de Cabo Frio, 2024) — Classificação da despesa: Transferências Correntes
 > Nos termos da Lei 4.320/64, as dotações para despesas às quais não corresponda contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à manutenção de outras entidades de direito público ou privado são chamadas de:
@@ -248,7 +248,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — cita Transferências Correntes na tabela (subvenções, inativos, pensionistas, juros da dívida), mas sem o texto literal do §2º/§6º; não grifei por ser resumo, não citação literal.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:559` (geral) · Lei 4.320/64 art. 12 §§2º e 6º (literal, fora do cofre, citado do comentário do TEC)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ⚪ Não é regra decisiva nas 9 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a classificação da despesa por natureza só aparece como afirmação verdadeira no terceiro item da Mauá Q34 · [[IBAM 2025 - Mauá - AFTM#Q34]]
 
 > [!question]- 23/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Prefeitura Municipal de Balneário Piçarras, 2024) — Estrutura programática: Projeto x Atividade x Operação Especial
 > Constitui instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações, **limitadas no tempo**, das quais resulta um produto que concorre para a **expansão ou o aperfeiçoamento** da ação de Governo:
@@ -295,7 +295,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Dívida fundada e dívida flutuante (Lei 4.320)]] — já estava grifado (dívida flutuante/dívida fundada em amarelo).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:642`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q61 (gab. E, preliminar) cobrou a mesma regra: a dívida flutuante compreende os restos a pagar (art. 92), com registro por exercício e por credor; a IBAM 2025 Mauá Q21 (gab. C, preliminar) cobrou o outro dispositivo, a inscrição e a distinção entre processados e não processados (art. 36) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q61]] · [[IBAM 2025 - Mauá - AFTM#Q21]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q61 (gab. E, preliminar) cobrou a mesma regra: a dívida flutuante compreende os restos a pagar (art. 92), com registro por exercício e por credor; a IBAM 2025 Mauá Q21 (gab. C, preliminar) cobrou o outro dispositivo, a inscrição e a distinção entre processados e não processados (art. 36) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q61]] · [[IBAM 2025 - Mauá - AFTM#Q21]]
 
 ### 16/09
 
@@ -330,7 +330,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — grifei agora o trecho da Exclusividade (créditos suplementares e ARO como exceções); a Não Afetação já está no mnemônico "iFOD"/GATES, mas sem o texto literal do art. 167, IV.
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:143` (grifado agora) · CF/88 art. 165 §8º e art. 167, IV (literal, citado do comentário do TEC)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🟰 É a própria questão da prova da IBAM 2026 Bragança (Q19, gab. D): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q56 (gab. E, preliminar) cobrou a mesma dupla: a certa é a não vinculação com as ressalvas do art. 167, IV, e a (D) joga a ressalva da exclusividade para dentro da proibição · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q56]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova da IBAM 2026 Bragança (Q19, gab. D): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q56 (gab. E, preliminar) cobrou a mesma dupla: a certa é a não vinculação com as ressalvas do art. 167, IV, e a (D) joga a ressalva da exclusividade para dentro da proibição · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q56]]
 
 > [!question]- 16/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Caruaru, 2023) — PPA x LDO: qual lei traz as diretrizes de médio prazo
 > Documento que traz as diretrizes, objetivos e metas de médio prazo da administração pública e que prevê, entre outras coisas, as grandes obras públicas a serem realizadas nos próximos anos. Deve ser elaborado criteriosamente, imaginando-se aonde se quer chegar nos próximos quatro anos. Expressa a visão estratégica da gestão pública. A descrição acima se refere a:
@@ -490,6 +490,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — já traz o art. 13 com "metas bimestrais de arrecadação" em negrito (linha 941).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:941`
+>
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesma norma (LRF), outro dispositivo — FCC 2026 SEFAZ-GO (Básicos) Q45 (gab. D, preliminar) cobrou o art. 9º: se a receita não comporta a meta, os Poderes limitam empenho e movimentação financeira por ato próprio; as metas bimestrais do art. 13 são o desdobramento que alimenta essa avaliação · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q45]]
 
 > [!question]- 26/09 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Santos, 2016) — Despesa obrigatória de caráter continuado — prazo (LRF, art. 17)
 > A Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000) define como despesa corrente de caráter continuado a que decorre de ato que cria a obrigação legal de sua execução por período superior a:
@@ -655,7 +657,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — já tem lupa própria "RREO × RGF" (linhas 1232-1237).
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1224`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo heading (LRF, relatórios), outro dispositivo — a IBAM 2025 Mauá Q32 (gab. D, preliminar) cobrou o Relatório de Gestão Fiscal quadrimestral (art. 54); este cobra o prazo do RREO bimestral (arts. 52-53) · [[IBAM 2025 - Mauá - AFTM#Q32]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (LRF, relatórios), outro dispositivo — a IBAM 2025 Mauá Q32 (gab. D, preliminar) cobrou o Relatório de Gestão Fiscal quadrimestral (art. 54); este cobra o prazo do RREO bimestral (arts. 52-53) · [[IBAM 2025 - Mauá - AFTM#Q32]]
 
 ### 01/10
 
@@ -689,7 +691,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — traz unidade, universalidade, exclusividade e não vinculação; **orçamento bruto não está no cofre** (não aparece em nenhum trecho da nota).
 > > **Fonte:** TEC #2904119 (comentário da questão), com MCASP 9ª ed. e Lei 4.320, art. 6º, §1º, citados nele · cofre `MATERIAS/P1 - Direito Financeiro.md:183`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q68 (gab. D, preliminar) cobrou o orçamento bruto: consignar a receita pelo valor líquido viola o art. 6º da Lei 4.320 (junto com a exclusividade) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q68]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q68 (gab. D, preliminar) cobrou o orçamento bruto: consignar a receita pelo valor líquido viola o art. 6º da Lei 4.320 (junto com a exclusividade) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q68]]
 
 > [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Contador, Pref. Praia Grande, 2024) — LDO: metas anuais de resultado nominal e primário
 > O orçamento público brasileiro é composto por leis que vão estabelecer como deverá ser a execução orçamentária dos entes públicos no Brasil. Estas leis são conhecidas como peças orçamentárias, sendo que, àquela onde são estabelecidos em metas anuais, os resultados nominal e primário, é a lei:
@@ -762,7 +764,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] — art. 166, §3º, II e III, está literal (linhas 356-363); grifado agora: "anulação de despesa" e "erros ou omissões" (estavam só em negrito). **O inciso I (compatível com PPA e LDO) não está no literal da nota**, só aparece de passagem na lupa de [[P1 - Direito Financeiro#- Ciclo orçamentário]] (linha 394).
 > > **Fonte:** TEC #2904074 (comentário da questão, com o art. 166, §3º, CF) · cofre `MATERIAS/P1 - Direito Financeiro.md:356-363`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q58 (gab. D, preliminar) cobrou o mesmo dispositivo: a alternativa (A) repete o art. 166, §3º, II, com a anulação de despesa "de qualquer natureza", sem as exclusões de pessoal, dívida e transferências · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q58]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q58 (gab. D, preliminar) cobrou o mesmo dispositivo: a alternativa (A) repete o art. 166, §3º, II, com a anulação de despesa "de qualquer natureza", sem as exclusões de pessoal, dívida e transferências · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q58]] · E a FCC 2026 SEFAZ-GO (Básicos) Q44 (gab. C, preliminar) cobrou outro dispositivo do mesmo heading (Emendas): a transferência especial do art. 166-A, que dispensa convênio · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q44]]
 
 > [!question]- 01/10 (mesma captura, sem hora registrada) · AFO e Direito Financeiro · IBAM (Analista de Controle Interno, Pref. Cubatão, 2023) — Mensalidade sindical retida na folha: receita extraorçamentária
 > Os órgãos públicos ao contabilizarem suas folhas de pagamentos, em geral, efetuam retenções, por conta da legislação como é o caso do Imposto de Renda Retido na Fonte e das Contribuições Previdenciárias (parte do empregado), como também por força de convênios, como é o caso das consignações e ainda, podem ocorrer retenções por conta de mensalidade sindical para aqueles servidores públicos sindicalizados. No caso da mensalidade sindical, descontado dos salários dos servidores públicos, no sistema orçamentário, este registro será considerado:

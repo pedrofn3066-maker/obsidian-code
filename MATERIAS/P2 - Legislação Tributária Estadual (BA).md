@@ -95,7 +95,7 @@ Método de leitura em três colunas para cada instituto — nacional, estadual, 
 > i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.
 
 ## - Lei Complementar nº 87/96  
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-15
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-15
 parei no artigo 7, antes de substituicao tributaria
 
 As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelos headings de instituto dentro de `# - ICMS` (Incidência, Não incidência, Contribuinte, Responsável, Substituição tributária, Diferimento, Local da operação, Fato gerador, Base de cálculo, Arbitramento, Alíquotas, Não cumulatividade, Vedações/estorno, Crédito acumulado, Apuração, Regimes especiais, Benefícios fiscais, Obrigações acessórias) — ver o `dom::` de cada um. Abaixo, a **leitura corrida da lei**, artigo por artigo, sem os comentários: só o texto (arts. VETADO e o Anexo transitório de partilha de recursos 2003-2006 foram omitidos, por não terem conteúdo normativo vigente testável).
@@ -120,6 +120,16 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 > Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 > § 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; III – adquira em licitação mercadorias ou bens apreendidos ou abandonados; IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
 > § 2º É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro Estado, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto; II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q47 (gab. A · preliminar)
+> **Trecho usado:** "Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações…"
+> **Como cobrou:** literalidade — a certa é "(A) qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior"; a (B) troca por "habitualidade mensal" e restringe à pessoa jurídica
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q47]]
+
+> [!tip]- Lupa de prova: - Lei Complementar nº 87/96
+> **O padrão:** a pergunta copia o art. 4º como alternativa certa e reescreve o conceito nas demais. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) "a pessoa jurídica, ou entidade não personalizada, que realize, com habitualidade mensal"; (D) é o conceito de responsável.
+> **Como resolver:** art. 4º: pessoa física ou jurídica, habitualidade ou intuito comercial; consumidor e arrematante só entram no §1º.
 
 > Art. 5º Lei poderá atribuir a terceiros a responsabilidade pelo pagamento do imposto e acréscimos devidos pelo contribuinte ou responsável, quando os atos ou omissões daqueles concorrerem para o não recolhimento do tributo.
 
@@ -333,7 +343,7 @@ b) em caso de sucessão "inter vivos", tais como venda de estabelecimento ou fun
 - § 7º Operações e prestações interestaduais a **consumidor final localizado na BA** (contribuinte ou não): o Estado tem direito à <mark style="background:#fff88f">diferença entre a alíquota interna e a interestadual</mark>.
 
 ## - Lei Complementar nº 24/75  
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/2321)
 
 ![[Captura de Tela 2026-09-01 às 11.24.48.png|748]]
@@ -406,6 +416,11 @@ II - a exigibilidade do imposto não-pago ou devolvido e a i**neficácia da lei 
 
 > Os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação.
 (LC 24/75, art. 3º, p. 1)
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q48 (gab. E · preliminar)
+> **Trecho usado:** "Os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação."
+> **Como cobrou:** literalidade — a certa é "(E) os convênios celebrados podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação"; as erradas trocam a ratificação (A), "unilateralmente" (B), a vinculação (C) e a sanção (D)
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q48]]
 
 **Art. 4º, §1º-2º — ratificação pelos Estados**
 

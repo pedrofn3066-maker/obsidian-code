@@ -42,7 +42,7 @@ tags:
 > **_Evento subsequente é ~~aquele ocorrido após o encerramento e a publicação das demonstrações contábeis.~~_**
   **ERRADO.** Na verdade, <font color="#c00000">eventos subsequentes</font> são aqueles ocorridos <mark style="background:#affad1">entre a data das demonstrações contábeis e a data do relatório do auditor independente e fatos que chegaram ao conhecimento do auditor independente após a data do seu relatório.</mark>
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q151 (gab. E, preliminar) cobrou a NBC TA 560 pelo procedimento do auditor diante de evento entre a data-base e a conclusão do trabalho (avaliar a natureza, se revela condição já existente na data-base e se exige ajuste ou divulgação); a definição de evento subsequente só aparece no enunciado · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q151]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q151 (gab. E, preliminar) cobrou a NBC TA 560 pelo procedimento do auditor diante de evento entre a data-base e a conclusão do trabalho (avaliar a natureza, se revela condição já existente na data-base e se exige ajuste ou divulgação); a definição de evento subsequente só aparece no enunciado · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q151]]
 
 - Se, após ter sido comunicada pelo auditor, a empresa auditada alterar as referidas demonstrações financeiras em consonância com o fato que chegou posteriormente ao conhecimento do auditor, ~~este não estará mais obrigado a aplicar qualquer procedimento de auditoria em decorrência da alteração efetuada pela empresa auditada.~~
 	**INCORRETO**. Nesta situação, o auditor deve **aplicar os procedimentos de auditoria necessários nas circunstâncias da alteração**, conforme NBC TA 560:
@@ -122,7 +122,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#Tipos de evidências|Auditoria › Tipos de evidências]] — **grifado agora:** "mensuração da quantidade" (suficiência) e "mensuração da qualidade" (adequação). Os itens A5 e A12 não estão no cofre (entraram pela internet).
 > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:227` · internet NBC TA 500 (R1), itens 5, A5 e A12 — https://www.legisweb.com.br/legislacao/?id=496590
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — IBAM 2026 Guarulhos Q145 (gab. E, preliminar) cobrou a mesma regra (NBC TA 500: suficiência = quantidade, adequação = qualidade, com o item II verdadeiro de novo); o distrator do item III é outro: lá a adequação virava quantidade, aqui "muita evidência dispensa avaliar a qualidade" · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-GO (Específicos) Q16 (gab. A, preliminar): é este registro (TEC #3975968), marcou C e o gabarito é A, como aqui; esta não conta como recorrência · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q16]]. ✅ Condiz — IBAM 2026 Guarulhos Q145 (gab. E, preliminar) cobrou a mesma regra (NBC TA 500: suficiência = quantidade, adequação = qualidade, com o item II verdadeiro de novo); o distrator do item III é outro: lá a adequação virava quantidade, aqui "muita evidência dispensa avaliar a qualidade" · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
 
 > [!question]- 22/09 13:24 · Auditoria · FGV (CFC/CVM 28º EQT 2025) — NBC TA 240: procedimento obrigatório contra burla de controles pela administração
 > TEC #3412082. A NBC TA 240 (R1) aborda as responsabilidades do auditor em relação à detecção de fraudes em auditorias de demonstrações contábeis, destacando que o auditor deve obter uma segurança razoável de que as demonstrações estão livres de distorções relevantes, sejam elas causadas por erro ou por fraude. A norma ressalta que a responsabilidade pela prevenção e detecção de fraudes
@@ -181,7 +181,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#- Fraude e Erro;|Auditoria › Fraude e Erro]] — o cofre só tem o triângulo da fraude; os itens 32 e 38 **não estão no cofre** (nada a grifar).
 > > **Fonte:** internet NBC TA 240 (R1), itens 32 e 38 — https://www.legisweb.com.br/legislacao/?id=496113 · resposta do professor colada na captura
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q149 (gab. E, preliminar) cobrou a NBC TA 240 pela distinção fraude (ato intencional) × erro (não intencional) e trouxe como distrator "o auditor é responsável pela prevenção de todas as fraudes"; FCC 2026 SEFAZ-CE (Gerais) Q75 (gab. D, preliminar) cobrou a responsabilidade primária da administração e dos responsáveis pela governança, com lançamentos manuais de encerramento no cenário; nenhuma das 9 provas cobrou o procedimento obrigatório contra burla de controles (item 32) como pergunta · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q149]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q149 (gab. E, preliminar) cobrou a NBC TA 240 pela distinção fraude (ato intencional) × erro (não intencional) e trouxe como distrator "o auditor é responsável pela prevenção de todas as fraudes"; FCC 2026 SEFAZ-CE (Gerais) Q75 (gab. D, preliminar) cobrou a responsabilidade primária da administração e dos responsáveis pela governança, com lançamentos manuais de encerramento no cenário; nenhuma das 9 provas cobrou o procedimento obrigatório contra burla de controles (item 32) como pergunta · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q149]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · E a FCC 2026 SEFAZ-GO (Específicos) Q14 (gab. D, preliminar) cobrou outro dispositivo da NBC TA 240: os fatores de risco de fraude (rotatividade da administração, sistemas ineficazes, projeções agressivas) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q14]]
 
 ### 24/09
 
@@ -213,6 +213,8 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — grifado agora: a regra do volume anormal/ociosidade.
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1), itens 13 e 38
+>
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai), sem tratar de ociosidade anormal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Despesa de propaganda ativada no custo das mercadorias
 > TEC #3883372. Suponha que, ao auditar o ciclo de compras e estoques, o auditor detecte que despesas de propaganda foram ativadas no custo das mercadorias. Nessa situação, o registro, na formação dos custos de estoque, provoca, no exercício corrente
@@ -236,6 +238,8 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [!info] 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — mesmo trecho grifado na questão anterior.
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1)
+>
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai); a despesa de propaganda não aparece · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Reserva de Lucros a Realizar: equivalência patrimonial excluída indevidamente
 > TEC #3883380. Uma companhia aberta, que detém participações em coligadas avaliadas pelo MEP, apurou lucro líquido de R$ 1.000.000, dos quais R$ 400.000 referem-se a ganho por equivalência patrimonial. A administração destinou R$ 300.000 para a reserva de lucros a realizar, alegando que apenas as variações monetárias de ativos de longo prazo (R$ 100.000) compunham o lucro não realizado financeiramente. Nessa situação hipotética, considerando a legislação vigente, o auditor deve concluir que
@@ -285,7 +289,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Auditoria › Conceitos de SPED e seus Módulos]] — tabela de módulos (ECD está lá); o papel do PVA na validação está descrito no cofre para a EFD, não está explícito para a ECD.
 > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:474` (PVA-EFD) · (o ponto "PVA valida a ECD" fica sem fonte confirmada — TEC não trouxe comentário nesta questão)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — nenhuma das 9 provas cobrou o PVA nem a validação da ECD; a Guarulhos Q131 (gab. C, preliminar) trata a ECD como fonte a conciliar com a ECF e as NF-e antes de concluir (nenhuma prevalece automaticamente) e a Guarulhos Manhã Q33 (gab. B, preliminar) liga o SPED à recepção, validação e guarda de livros e a ECD à substituição dos livros em papel · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q131]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — nenhuma das 9 provas cobrou o PVA nem a validação da ECD; a Guarulhos Q131 (gab. C, preliminar) trata a ECD como fonte a conciliar com a ECF e as NF-e antes de concluir (nenhuma prevalece automaticamente) e a Guarulhos Manhã Q33 (gab. B, preliminar) liga o SPED à recepção, validação e guarda de livros e a ECD à substituição dos livros em papel · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q131]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
 
 > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · FCC (SEFAZ MT 2026) — NF-e: validade jurídica depende da autorização de uso
 > TEC #3863286. No curso de procedimento de auditoria fiscal em empresa comercial contribuinte do ICMS, o Auditor Fiscal do Estado do Mato Grosso analisou as aquisições de mercadorias registradas na EFD-ICMS/IPI e confrontou essas informações com as NF-e constantes no Portal Nacional da NF-e. Verificou-se que determinadas mercadorias haviam sido recebidas fisicamente pela empresa e registradas no estoque, mas algumas NF-e correspondentes apresentavam inconsistências formais, enquanto outras não possuíam registro de autorização de uso na base da SEFAZ. Sobre a Nota Fiscal Eletrônica, o Ajuste SINIEF 07/05 dispõe:
@@ -315,6 +319,8 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#3. AJUSTE SINIEF Nº 07/2005 — NF-e|Auditoria › Ajuste SINIEF nº 07/2005 — NF-e]] — grifado agora: "só poderá ser utilizado como documento fiscal, após" e "Ter seu uso autorizado por meio de Autorização de Uso da NF-e".
 > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:597`, `:601` · TEC (comentário da questão), Ajuste SINIEF 07/05
+>
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q17 (gab. E, preliminar) cobrou a NF-e: a certa é a NFA-e (NF-e emitida em sistema da administração tributária) e a alternativa (D) erra a validade jurídica, atribuindo ao Fisco a assinatura digital que é do emitente; a autorização de uso não é a regra decisiva ali · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q17]]
 
 ### 27/09
 
@@ -403,7 +409,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;|Auditoria › Testes em Áreas Específicas das Demonstrações Contábeis]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
 > > **Fonte:** TEC (comentário da questão)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q141 (gab. C), Q144 (gab. E) e Q153 (gab. C), todas preliminares, cobraram passivo fictício, suprimento de sócio sem comprovação (o empréstimo simulado do seu item III) e saldo credor de caixa pela ótica da presunção de omissão de receita (LC 214/2025 art. 335; RIR art. 293), não pela correlação situação × lançamento em disponibilidades, que nenhuma prova cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q141 (gab. C), Q144 (gab. E) e Q153 (gab. C), todas preliminares, cobraram passivo fictício, suprimento de sócio sem comprovação (o empréstimo simulado do seu item III) e saldo credor de caixa pela ótica da presunção de omissão de receita (LC 214/2025 art. 335; RIR art. 293), não pela correlação situação × lançamento em disponibilidades, que nenhuma prova cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]] · E a FCC 2026 SEFAZ-GO (Específicos) Q23 (gab. C, preliminar) cobrou a auditoria do ativo circulante pela evidência de fonte externa independente (circularização bancária) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]]
 
 > [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA 2026) — SPED: microempresários não são "usuários" do sistema (art. 2º, Decreto 6.022/2007)
 > A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
@@ -424,6 +430,8 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007|Auditoria › Decreto nº 6.022/2007]] — já traz a lista fechada de usuários; não grifado com `<mark>`, não mexi na nota agora.
 > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:326`
+>
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (SPED/EFD), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q20 (gab. B, preliminar) cobrou o conteúdo da EFD-ICMS/IPI no SPED (entradas, saídas e estoques), não o conceito de "usuário" do art. 2º do Decreto 6.022/2007 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q20]]
 
 ### 29/09
 
@@ -459,7 +467,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;|Testes e Procedimentos em Auditoria]] — o cofre já traz o item 18 (substantivos obrigatórios) e a definição de procedimento substantivo (`:244`, `:248`); a regra do **encerramento** (conciliar com os registros) **não está no cofre**, nada foi grifado.
 > > **Fonte:** comentário do TEC (NBC TA 330) · cofre `MATERIAS/P1 - Auditoria.md:244-248`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q76 (gab. C, preliminar) cobrou a NBC TA 501: a certa inclui a "reconciliação entre informações contábeis, fiscais e operacionais" como evidência sobre estoques; esta cobra a classificação do confronto como procedimento substantivo (NBC TA 330) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q76]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q76 (gab. C, preliminar) cobrou a NBC TA 501: a certa inclui a "reconciliação entre informações contábeis, fiscais e operacionais" como evidência sobre estoques; esta cobra a classificação do confronto como procedimento substantivo (NBC TA 330) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q76]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (Auditor Fiscal SEFAZ RN, 2026) #3883352 — Risco de amostragem × risco não resultante da amostragem (NBC TA 530)
 > A amostragem é considerada essencial para a realização de auditorias que envolvam grande volume de dados. Por envolver a aplicação de procedimentos de auditoria em menos de 100% dos itens da população relevante, o procedimento implica risco de amostragem. Assinale a opção em que a situação descrita decorre do risco de amostragem em auditoria.
@@ -490,7 +498,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#- Amostragem em Auditoria;|Amostragem em Auditoria]] — o cofre só cobre a avaliação da taxa esperada de desvio (A7); risco de amostragem × não amostragem **não está no cofre** (entrou pelo comentário do TEC), nada foi grifado.
 > > **Fonte:** comentário do TEC (NBC TA 530, A1) · cofre `MATERIAS/P1 - Auditoria.md:323`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q77 (gab. B, preliminar) cobrou o conceito de risco de amostragem (NBC TA 530): a conclusão pela amostra diferir da que viria com toda a população; a (E) o troca por "deixar de aplicar testes substantivos" · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q77]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q77 (gab. B, preliminar) cobrou o conceito de risco de amostragem (NBC TA 530): a conclusão pela amostra diferir da que viria com toda a população; a (E) o troca por "deixar de aplicar testes substantivos" · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q77]] · E a FCC 2026 SEFAZ-GO (Específicos) Q19 (gab. C, preliminar) cobrou outro ângulo da amostragem: a seleção por julgamento profissional (amostragem não estatística), sem tratar do risco de amostragem · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q19]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Administrativo FunSaúde CE, 2021) #1806342 — Continuidade: condição operacional × financeira (NBC TA 570)
 > Na execução de procedimentos de avaliação de risco, o auditor deve verificar se existem eventos ou condições que possam levantar dúvida significativa quanto à capacidade de continuidade operacional da entidade.
@@ -556,7 +564,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading **sem conteúdo** (`:337`); a NBC TA 705 **não está no cofre**. O item 11 da NBC TA 200 está em `:60`, mas o item 12 não.
 > > **Fonte:** comentário do TEC (NBC TA 200 R1, item 12; NBC TA 705; NBC TA 706) · cofre `MATERIAS/P1 - Auditoria.md:337`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q80 (gab. E, preliminar) cobrou o outro lado (NBC TA 700): opinião não modificada quando as demonstrações estão adequadas, com abstenção e "impossibilidade de auditoria" como distratores sem base · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q80 (gab. E, preliminar) cobrou o outro lado (NBC TA 700): opinião não modificada quando as demonstrações estão adequadas, com abstenção e "impossibilidade de auditoria" como distratores sem base · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]
 
 > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Judiciário TRT 24ª Região, 2025) #3395889 — Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13)
 > Um auditor independente foi nomeado para auditar as demonstrações contábeis de uma entidade do setor público.

@@ -17,6 +17,9 @@ tags:
 - Demonstração das Mutações do Patrimônio Líquido (DMPL) — 2 erros no caderno C02 (23/09/2026): onde entra o ajuste de exercício anterior, e a conta patrimônio social/capital social.
 - Headings vazios em `MATERIAS/P2 - CASP.md` — caderno C03 (25/09/2026) achou 5 assuntos errados que **não estão no cofre**: Bens Públicos (heading "Bens, inventário" vazio), Crédito (heading vazio), Custos de Empréstimos (heading vazio), Ativo Biológico e Produto Agrícola — NBC TSP 26 (sem heading), FUNDEB/RPPS — Procedimentos Contábeis Específicos (heading vazio). Não é ponto cego de revisão, é lacuna de conteúdo — candidato a `/absorver-pdf` ou `/triar-inbox` se o Pedro quiser preencher.
 - Passivo/Ativo Contingente × Provisão — 2 erros no caderno C03 (25/09/2026), mesmo assunto "Provisões, Passivos e Ativos Contingentes" que **já está bem coberto no cofre**: errou a aplicação (o que entra em conta patrimonial × conta de controle), não a falta de fonte.
+- Plano de Contas (PCASP) e escrituração — 4 erros no caderno C04 (02/10/2026): nível da conta (item × subgrupo), 5º nível Inter OFSS na consolidação, grupo 3.6 da VPD (redução ao valor recuperável) e estorno de empenho (contas de controle). **Lacuna de conteúdo:** o cofre só tem estrutura geral (9 dígitos/7 níveis) e a fixação da despesa; faltam os grupos da classe 3, a tabela do 5º nível e os lançamentos de empenho/liquidação/estorno e DDR.
+- Cálculos de orçamento e financeiro — 3 erros no caderno C04 (02/10/2026): disponibilidade orçamentária, resultado orçamentário e superávit financeiro. **Padrão comportamental, não de conteúdo:** nos três a conta usou dado que não pertence (em 2 deles a diferença é exatamente um item de ruído do enunciado: restos a pagar pagos de 54.000; saldo patrimonial no lugar do financeiro) — a fórmula estava certa, a seleção dos números não. Antes de somar, riscar o que é extraorçamentário, de exercício anterior ou de outro estágio.
+- Definições com termo trocado (MCASP / NBC TSP Estrutura Conceitual) — 2 erros no caderno C04 (02/10/2026): "internas/externas" e "oriundos/não oriundos"; depreciação × redução ao valor recuperável. O texto está certo e o **nome** está errado: conferir o nome contra o que o texto descreve.
 
 ---
 
@@ -347,7 +350,7 @@ tags:
 > > [[P2 - CASP#- Provisões, passivos e ativos contingentes]] — as 3 condições da provisão, a tabela de probabilidade e a regra "nem passivo nem ativo contingente entram em contas patrimoniais, só em contas de controle" já estão no cofre.
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:627` (condições da provisão) · `MATERIAS/P2 - CASP.md:652` (contas de controle)
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — a mesma regra caiu na IBAM 2026 Guarulhos Q128 (gab. D, preliminar: passivo contingente não se reconhece no balanço) e Q126 (gab. E, preliminar: as 3 condições da provisão); o seu erro aqui foi no lado do ativo contingente, que Guarulhos não cobrou · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar): registro e gabarito batem com o que você anotou; esta não conta como recorrência. ✅ Condiz — a mesma regra caiu na IBAM 2026 Guarulhos Q128 (gab. D, preliminar: passivo contingente não se reconhece no balanço) e Q126 (gab. E, preliminar: as 3 condições da provisão); o seu erro aqui foi no lado do ativo contingente, que Guarulhos não cobrou · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]]
 
 > [!question]- 25/09 (mesma captura, sem hora registrada) · CASP · IBAM (Contador Pref Caruaru, 2023) — Provisão × contingência: o que é reconhecido em conta patrimonial (MCASP)
 > Em consonância com os requisitos previstos no MCASP, é uma afirmativa correta relativamente ao tratamento contábil das provisões, passivos contingentes e ativos contingentes:
@@ -364,7 +367,7 @@ tags:
 > > [[P2 - CASP#- Provisões, passivos e ativos contingentes]] — mesma regra da entrada anterior desta rodada (Q4122629); segundo erro seguido no mesmo assunto, registrado em 🎯 Mapeamento de Pontos Cegos.
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:627`
 >
-> **Prova anterior (02/10 · 9 provas absorvidas):** ✅ Condiz — IBAM 2026 Guarulhos Q128 (gab. D, preliminar) trouxe como distrator a mesma ideia que você marcou aqui (item III: reconhecer o passivo contingente no balanço) e a banca o deu como falso: é o erro que se repete; Q126 (gab. E, preliminar) cobrou o lado certo, provisão reconhecida com os 3 requisitos; FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar) repetiu a regra no cálculo: só a provisão entra em conta patrimonial, e passivo e ativo contingente (mesmo provável) ficam fora · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]]
+> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — IBAM 2026 Guarulhos Q128 (gab. D, preliminar) trouxe como distrator a mesma ideia que você marcou aqui (item III: reconhecer o passivo contingente no balanço) e a banca o deu como falso: é o erro que se repete; Q126 (gab. E, preliminar) cobrou o lado certo, provisão reconhecida com os 3 requisitos; FCC 2026 SEFAZ-CE (Gerais) Q70 (gab. E, preliminar) repetiu a regra no cálculo: só a provisão entra em conta patrimonial, e passivo e ativo contingente (mesmo provável) ficam fora · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q128]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q126]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q70]]
 
 > [!question]- 25/09 (mesma captura, sem hora registrada) · CASP · IBAM (Contador CM Blumenau, 2024) — Receita de transação com contraprestação: condições de estimativa confiável (MCASP)
 > O resultado de uma transação pode ser estimado confiavelmente quando todas as condições forem satisfeitas. Descreve corretamente uma das condições a serem satisfeitas:
@@ -451,3 +454,480 @@ tags:
 > > [[P2 - CASP#- Procedimentos contábeis específicos]] — heading existe mas está **vazio** no cofre; FUNDEB/RPPS não estão lá ainda.
 > > **Fonte:** comentário do TEC, MCASP 11ª Ed. (sem fonte confirmada no cofre)
 > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:342`
+
+### 02/10
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Contador Pref Caruaru, 2023) — Campo de aplicação do MCASP: quem aplica só de forma facultativa
+> As normas e orientações do Manual de Contabilidade Aplicada ao Setor Público - MCASP são facultativamente aplicadas:
+>
+> (A) aos órgãos, secretarias, departamentos, agências e autarquias
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) aos fundos e consórcios públicos</mark>
+> (C) às empresas estatais dependentes
+> <mark style="background:#affad1">(D) aos conselhos profissionais</mark>
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: conselhos profissionais ficam fora do conceito de "setor público" do MCASP
+> > <mark style="background:#fff88f">Quem está dentro do conceito de entidade do setor público aplica o MCASP de forma obrigatória; quem está fora aplica de forma facultativa</mark> (ou por determinação do seu regulador). Conselhos profissionais e as demais entidades fora do conceito — <span class="g-cond">incluídas as empresas estatais independentes</span> — são as facultativas.
+> >
+> > **(B)** fundos e consórcios públicos estão **dentro** do conceito → obrigatório. **(A)** e **(C)** idem: órgãos, secretarias, departamentos, agências, autarquias e empresas estatais **dependentes** são obrigatórios.
+>
+> > [!example]- 🧩 Quadro — obrigatório × facultativo
+> > | Entidade | Aplica o MCASP |
+> > | --- | --- |
+> > | Poderes e órgãos (inclusive tribunais de contas, defensorias, MP) | Obrigatório |
+> > | Secretarias, departamentos, agências, autarquias, fundações | Obrigatório |
+> > | Fundos e consórcios públicos | Obrigatório (← onde caí) |
+> > | Empresas estatais **dependentes** | Obrigatório |
+> > | Empresas estatais **independentes** | Facultativo |
+> > | Conselhos profissionais e demais fora do conceito | Facultativo (ou por determinação do regulador) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Fundos e consórcios "parecem" entidades à parte, mas o MCASP os põe dentro do conceito de setor público. A banca pergunta pelo **facultativo** (o avesso do que se decora) e esconde a resposta numa entidade que não é governo.
+>
+> > [!tip] 💡 Macete
+> > Dependente → obrigatório · independente e conselho → facultativo.
+>
+> > [!quote]- 📜 Texto literal — MCASP 10ª ed. (campo de aplicação, via comentário do TEC)
+> > Os <span class="g-comp">Conselhos Profissionais</span> e as demais entidades não compreendidas no conceito de entidades do setor público, incluídas as empresas estatais independentes, <mark style="background:#fff88f">poderão aplicar as normas estabelecidas no MCASP de maneira facultativa</mark> ou por determinação dos respectivos órgãos reguladores, fiscalizadores e congêneres.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- NBC TSP - Estrutura Conceitual]] (alcance, linha 80) e [[P2 - CASP#- PCASP e escrituração contábil pública]] (linha 869) — já tinham "obrigatório" e "facultativo para as demais"; **grifado agora**. "Conselhos profissionais" não aparece no cofre.
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:80` e `:869` · comentário do TEC, MCASP 10ª Ed. · TEC Q2904241
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Técnico de Nível Médio Pref Cubatão, 2019) — Estrutura Conceitual: receita, despesa e contribuição dos proprietários
+> Analise as sentenças abaixo.
+>
+> (2) Receitas e despesas originam-se de transações com contraprestação e sem contraprestação, de outros eventos, tais como: aumentos e decréscimos não realizados de ativos e passivos; do consumo dos ativos por meio da depreciação; e da redução do potencial de serviços e da capacidade de gerar benefícios econômicos por meio da redução ao valor recuperável.
+> (4) Contribuição dos proprietários corresponde a entrada de recursos para a entidade a título de contribuição de partes internas, que estabelece a participação delas no patrimônio da entidade.
+> (8) Despesa corresponde a diminuições na situação patrimonial líquida da entidade não oriundas de distribuições aos proprietários.
+> (16) O superávit ou o déficit da entidade para o exercício é a diferença entre as receitas e as despesas que constam na demonstração que evidencia o desempenho das entidades do setor público.
+> (32) Receita corresponde a aumentos na situação patrimonial líquida da entidade oriundos de contribuições dos proprietários.
+>
+> Assinale a alternativa abaixo que corresponda a soma dos números destacados entre parênteses da(s) sentença(s) que é (são) verdadeira(s).
+>
+> (A) 62.
+> (B) 60.
+> <mark style="background:#affad1">(C) 26.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) 14.</mark>
+>
+> **Marquei:** 🟥 D (14 = 2 + 4 + 8) · **Gabarito:** 🟩 C (26 = 2 + 8 + 16)
+>
+> > [!success] ✅ Resposta — C (26 = 2 + 8 + 16): receita e despesa se definem "pelo avesso" do dono
+> > <mark style="background:#fff88f">Receita = aumento da situação patrimonial líquida <span class="g-cond">não oriundo</span> de contribuição dos proprietários; despesa = diminuição <span class="g-cond">não oriunda</span> de distribuição aos proprietários.</mark> A contribuição dos proprietários entra de partes <span class="g-cond">externas</span>.
+> >
+> > A soma 14 mostra o que aconteceu: o item **(4)** foi aceito como verdadeiro (a troca "internas" passou) e o **(16)** ficou de fora, embora esteja certo.
+>
+> > [!example]- 🧩 Quadro — os 5 itens
+> > | Item | Valor | Veredito | Por quê |
+> > | --- | --- | --- | --- |
+> > | (2) | 2 | ✅ certo | Receitas e despesas vêm de transações (com ou sem contraprestação) **e de outros eventos** (depreciação, redução ao valor recuperável, ajustes não realizados) |
+> > | (4) | 4 | ❌ errado | Contribuição dos proprietários vem de partes **externas**, não "internas"; estabelece **ou aumenta** a participação no patrimônio |
+> > | (8) | 8 | ✅ certo | Despesa = diminuição **não oriunda** de distribuições aos proprietários |
+> > | (16) | 16 | ✅ certo | Superávit/déficit = receitas − despesas da demonstração de desempenho |
+> > | (32) | 32 | ❌ errado | Receita é **não** oriunda de contribuição dos proprietários — o item tirou o "não" |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Troca de uma palavra só: **"internas"** no lugar de "externas" e **"oriundos"** no lugar de "não oriundos". Em questão de soma, um item errado aceito já derruba o total.
+>
+> > [!tip] 💡 Macete
+> > Receita não vem do dono; despesa não vai para o dono. E quem põe recurso como dono vem de **fora** (externas).
+>
+> > [!quote]- 📜 Texto literal — NBC TSP Estrutura Conceitual, itens 5.29, 5.30, 5.32 e 5.33 (via comentário do TEC)
+> > 5.29 Receita corresponde a aumentos na situação patrimonial líquida da entidade <mark style="background:#fff88f">não oriundos</mark> de contribuições dos proprietários.
+> > 5.30 Despesa corresponde a diminuições na situação patrimonial líquida da entidade <mark style="background:#fff88f">não oriundas</mark> de distribuições aos proprietários.
+> > 5.32 O superávit ou o déficit da entidade para o exercício é a diferença entre as receitas e as despesas que constam na demonstração que evidencia o desempenho das entidades do setor público.
+> > 5.33 Contribuição dos proprietários corresponde a entrada de recursos para a entidade a título de contribuição de partes <span class="g-cond">externas</span>, que estabelece ou aumenta a participação delas no patrimônio líquido da entidade.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#Elementos das demonstrações contábeis]] — receita e despesa (linhas 161-162) já estavam; **grifado agora** o "não oriundo". Contribuição dos proprietários, superávit/déficit e o item (2) não estão no cofre. A numeração 5.29-5.33 é a do TEC (texto anterior à revisão R1 de 2026, que renumerou parte dos itens).
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:161` · comentário do TEC, NBC TSP Estrutura Conceitual · TEC Q2138771
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Analista de Controle Interno Pref São Sebastião, 2023) — Peças de manutenção de veículos: elemento de despesa (material de consumo)
+> A aquisição de peças para manutenção de veículos adquiridos por órgãos públicos municipais no Estado de São Paulo, exige que se tenha saldo disponível em uma dotação orçamentária na categoria econômica de despesas correntes e grupo de natureza da despesa de outras despesas correntes, mas vai exigir ainda uma dotação com elemento de despesa do tipo:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) peças de manutenção.</mark>
+> (B) outros serviços de terceiros PJ.
+> <mark style="background:#affad1">(C) material de consumo.</mark>
+> (D) material permanente.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: peça que só repõe o uso normal do bem é material de consumo (3.3.90.30)
+> > O enunciado já entrega categoria econômica (3, corrente) e grupo (3, outras despesas correntes); falta o **elemento**. <mark style="background:#fff88f">Peça para reposição que mantém o uso normal do bem, com a mesma configuração, é material de consumo — elemento 30</mark> (critério da **incorporabilidade**).
+> >
+> > **(A)** "peças de manutenção" não é um elemento de despesa: a peça entra dentro do elemento 30 ("material para manutenção, reposição e aplicação"). **(B)** é serviço (mão de obra), não compra de material. **(D)** só se a peça **melhorasse ou ampliasse** o bem — aí iria para capital.
+>
+> > [!example]- 🧩 Quadro — critérios do material de consumo (basta 1)
+> > | Critério | Resumo |
+> > | --- | --- |
+> > | **Durabilidade** | Uso normal perde ou reduz as condições de funcionamento em no máximo **2 anos** |
+> > | **Fragilidade** | Estrutura quebradiça, deformável ou danificável |
+> > | **Perecibilidade** | Sofre modificação química/física, deteriora ou perde a característica com o uso |
+> > | **Incorporabilidade** | Destinado a incorporar-se a outro bem e não sai sem prejuízo do principal. **Repor** peça (mesma configuração) → 3.3.90.30 · **melhorar/adicionar** → 4.4.90.30 |
+> > | **Transformabilidade** | Adquirido para ser transformado |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A alternativa A inventa um elemento que **soa certo** ("peças de manutenção"). Elemento de despesa é rol oficial; a peça cai no elemento 30 pelo critério da incorporabilidade, e a distinção reposição × melhoria é o que decide entre consumo (3.3) e capital (4.4).
+>
+> > [!tip] 💡 Macete
+> > Peça que só **repõe** → consumo (3.3.90.30). Peça que **melhora** → capital (4.4.90.30).
+>
+> > [!quote]- 📜 Texto literal — MCASP 11ª ed., critério da incorporabilidade (via comentário do TEC)
+> > d. Critério da Incorporabilidade: se está destinado à incorporação a outro bem, e não pode ser retirado sem prejuízo das características físicas e funcionais do principal. Pode ser utilizado para a constituição de novos bens, melhoria ou adições complementares de bens em utilização (sendo classificado como <span class="g-num">4.4.90.30</span>), ou para a <mark style="background:#fff88f">reposição de peças para manutenção do seu uso normal que contenham a mesma configuração</mark> (sendo classificado como <span class="g-num">3.3.90.30</span>).
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Bens, inventário]] — heading **vazio** no cofre; consumo × permanente e os elementos de despesa não estão lá. Ponte parcial: [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] (custeio × investimento, linha 804).
+> > **Fonte:** comentário do TEC, MCASP 10ª/11ª Ed. (sem fonte confirmada no cofre) · TEC Q3180206
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Pref Guarujá, 2023) — Definições do MCASP: avaliação patrimonial, valor realizável líquido, depreciação, redução ao valor recuperável
+> Assinale a alternativa correta.
+>
+> (A) Valor realizável líquido é a atribuição de valor monetário a itens do ativo e do passivo decorrentes de julgamento fundamentado em consenso entre as partes e que traduza, com razoabilidade, a evidenciação dos atos e dos fatos administrativos.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) Depreciação é a perda de benefícios econômicos futuros ou potencial de serviços de ativo superior ao reconhecimento sistemático da redução dos benefícios econômicos futuros ou potencial de serviços do ativo devido à depreciação. Reflete, portanto, o declínio na utilidade do ativo para a entidade que o controla.</mark>
+> <mark style="background:#affad1">(C) Influência significativa é o poder de uma entidade do setor público participar nas decisões de políticas financeiras e operacionais de outra entidade que dela receba recursos financeiros a qualquer título ou que represente participação acionária, sem controlar de forma individual ou conjunta essas políticas.</mark>
+> (D) Avaliação patrimonial é a quantia que a entidade do setor público espera obter com a alienação ou a utilização de itens de inventário quando deduzidos os gastos estimados para seu acabamento, alienação ou utilização.
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: as outras três têm a definição certa com o nome trocado
+> > <mark style="background:#fff88f">Influência significativa = poder de participar das decisões financeiras e operacionais de outra entidade, <span class="g-cond">sem controlar</span> (individual ou conjuntamente)</mark>. Nas demais, o texto é verdadeiro, mas pertence a outro termo:
+> >
+> > **(A)** descreve **avaliação patrimonial**, não VRL. **(B)** descreve **redução ao valor recuperável**, não depreciação. **(D)** descreve **valor realizável líquido**, não avaliação patrimonial.
+>
+> > [!example]- 🧩 Quadro — nome × definição
+> > | Termo | Definição (resumo) | Onde a banca pôs o nome errado |
+> > | --- | --- | --- |
+> > | **Avaliação patrimonial** | Valor monetário atribuído a itens do ativo e do passivo, por julgamento fundamentado em consenso entre as partes | texto em (A), com o nome "VRL" |
+> > | **Valor realizável líquido (VRL)** | Quantia esperada com alienação/utilização de **estoques**, deduzidos os gastos para acabamento, alienação ou utilização | texto em (D), com o nome "avaliação patrimonial" |
+> > | **Redução ao valor recuperável** | Perda de benefícios econômicos/potencial de serviços **superior** à redução sistemática da depreciação | texto em (B), com o nome "depreciação" |
+> > | **Influência significativa** | Participar das decisões financeiras e operacionais **sem controlar** | (C) — certa |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Nome e definição trocados em ciclo entre as alternativas: A↔D, e a definição de redução ao valor recuperável posta sob o nome "depreciação". Ler o texto até o fim não basta — é preciso **conferir o nome** com o que o texto descreve.
+>
+> > [!tip] 💡 Macete
+> > Redução ao valor recuperável = a perda **além** da depreciação (a depreciação é o desgaste normal e sistemático; o teste de recuperabilidade pega o que passou disso).
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Redução ao valor recuperável]] (mecânica do teste, mas **sem** a definição literal "superior à depreciação") · [[P2 - CASP#- Estoque]] (VRL na mensuração, linha 441) · [[P2 - CASP#- Avaliação patrimonial]] (heading **vazio**). Influência significativa não está no cofre.
+> > **Fonte:** comentário do TEC, MCASP 10ª Ed. (sem fonte confirmada no cofre) · TEC Q2833083
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — PCASP: nível de desdobramento da conta (item, subgrupo)
+> De acordo com a estrutura do Plano de Contas Aplicadas ao Setor Público (PCASP), as contas contábeis 1.2.1.1.2.01.00. Créditos Tributários a Receber e 2.1.3.0.00.00. Fornecedores e Contas a Pagar a Curto Prazo, estão classificadas e codificadas, respectivamente, nos seguintes níveis de desdobramento:
+>
+> <mark style="background:#affad1">(A) item e subgrupo</mark>
+> (B) subtítulo e título
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) subitem e grupo</mark>
+> (D) classe e subtítulo
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: o nível da conta é o último bloco diferente de zero
+> > <mark style="background:#fff88f">Leia o código da esquerda para a direita e pare no último bloco que não é zero.</mark> Em **1.2.1.1.2.<span class="g-num">01</span>.00** o último ≠ 0 é o 6º bloco → **item** (o subitem, 7º, está zerado). Em **2.1.<span class="g-num">3</span>.0.00.00** o último ≠ 0 é o 3º dígito → **subgrupo** (título e abaixo, zerados).
+> >
+> > **(C)** leu o "01" como subitem e o "1" (2º dígito) como grupo; o subitem é o **7º** bloco e, nas duas contas, está zerado.
+>
+> > [!example]- 🧩 Quadro — as duas contas nos 7 níveis
+> > | Nível | Dígitos | 1.2.1.1.2.01.00 | 2.1.3.0.00.00 |
+> > | --- | --- | --- | --- |
+> > | 1 Classe | 1 | 1 | 2 |
+> > | 2 Grupo | 1 | 2 | 1 |
+> > | 3 Subgrupo | 1 | 1 | **3** ← para aqui |
+> > | 4 Título | 1 | 1 | 0 |
+> > | 5 Subtítulo | 1 | 2 | (zerado) |
+> > | 6 Item | 2 | **01** ← para aqui | (zerado) |
+> > | 7 Subitem | 2 | 00 | (zerado) |
+> >
+> > O enunciado escreveu a 2ª conta com um dígito a menos (comprimiu o subtítulo); o que decide é o **3**, último dígito diferente de zero.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Conta com **zeros à direita**: o nível é onde os zeros começam. Quem lê "tem dígito no 6º bloco, então é subitem" erra a contagem — o 6º é o **item** (2 dígitos); o **subitem** é o 7º.
+>
+> > [!tip] 💡 Macete
+> > Classe · Grupo · Subgrupo · Título · Subtítulo = **1 dígito** cada; Item e Subitem = **2 dígitos** cada (1+1+1+1+1+2+2 = 9). O nível é o último bloco ≠ 0.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#Código da conta — 9 dígitos, 7 níveis]] — já estava com a estrutura (sem nomes de contas).
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:900` · comentário do TEC, MCASP 7ª Ed. · TEC Q653401
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — PCASP: 5º nível (subtítulo) para consolidação, Inter OFSS
+> Conforme a legislação vigente a fim de possibilitar a consolidação nacional quando da elaboração do Balanço do Setor Público Nacional, foi criado no PCASP, um mecanismo para a segregação dos valores das transações que serão incluídas ou excluídas na consolidação, utilizando-se, obrigatoriamente, os algarismos de 1 a 5 no 5º nível de desdobramento da estrutura das contas de natureza patrimonial. Em um determinado mês o Município ABC ao registrar a contribuição patronal da prefeitura, para o Regime Geral do Previdência Social (RGPS) efetuou na sua contabilidade, o seguinte lançamento contábil:
+>
+> Débito: 3.1.2.2.Y xx.xx Encargos Patronais - RGPS - Inter OFSS - União
+> Crédito: 2.1.1.4.Y xx.xx Encargos Sociais a Pagar - Inter OFSS - União
+>
+> No lançamento, a letra "Y", na codificação das contas utilizadas, corresponde o dígito numérico do 5º nível que deveria ter sido utilizado. Para cumprimento do procedimento de consolidação, este dígito numérico deveria corresponder ao seguinte algarismo:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) 1</mark>
+> (B) 2
+> <mark style="background:#affad1">(C) 3</mark>
+> (D) 5
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C (3): operação entre Município e União, vista do ente que registra
+> > <mark style="background:#fff88f">O 5º nível (subtítulo) das contas patrimoniais marca com quem foi a operação, para a consolidação excluir os saldos recíprocos.</mark> A contribuição patronal ao RGPS é do Município com a **União**, então a conta é <span class="g-cond">Inter OFSS</span>. O dígito certo é o que a tabela do MCASP dá para "Município × União", aplicado **do ponto de vista do ente que está registrando**.
+> >
+> > **(A)** 1 é o dígito do **Intra** OFSS (operação dentro do mesmo ente) — e o próprio nome das contas, "Inter OFSS – União", já mostra que não é intra.
+> >
+> > ⚠️ A tabela dos dígitos veio como **imagem** no comentário do TEC e não entrou no JSON. O **3** é o gabarito do TEC (MCASP 7ª ed.); confira a tabela no MCASP antes de decorar a numeração.
+>
+> > [!example]- 🧩 Quadro — Intra × Inter OFSS
+> > | | Intra OFSS | Inter OFSS |
+> > | --- | --- | --- |
+> > | Contraparte | Mesmo ente (dentro do OFSS) | Ente **diferente** (União, Estado, Município) |
+> > | Exemplo da questão | — | Município × União (RGPS) |
+> > | Consolidação | Elimina na consolidação do próprio ente | Elimina na consolidação **nacional** |
+>
+> > [!tip] 💡 Macete
+> > Intra = dentro da família (mesmo ente). Inter = entre famílias (entes diferentes) — e o dígito depende de **quem** registra.
+>
+> > [!info] 🔗 Na matéria
+> > Consolidação por Intra/Inter OFSS e o 5º nível **não estão no cofre** (ponto relacionado: [[P2 - CASP#- PCASP e escrituração contábil pública]], só estrutura geral).
+> > **Fonte:** comentário do TEC, MCASP 7ª Ed. (tabela em imagem; sem fonte confirmada no cofre) · TEC Q653422
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — PCASP: redução ao valor recuperável do imobilizado (classe e grupo da VPD)
+> No exercício financeiro de 2013, uma determinada prefeitura recebeu, por doação de empresários do município, três ambulâncias e cinco caminhões para serem utilizados pelo hospital municipal e diversas secretarias. Em 31/12/2016, após a identificação por meio do teste de recuperabilidade, de que determinados veículos não geravam benefícios econômicos esperados ou potenciais de serviço compatíveis com seus valores contábeis, foi efetuado o reconhecimento da redução ao valor recuperável. Para registro desse fato, foi realizado com base no PCASP, lançamento do valor correspondente a crédito de uma conta classificada na classe grupo 1.2 e, consequentemente, lançamento a débito em uma conta classificada na seguinte classe e grupo:
+>
+> <mark style="background:#affad1">(A) 3.6</mark>
+> (B) 3.5
+> (C) 3.3
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) 3.4</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A (3.6): redução ao valor recuperável é "desvalorização e perda de ativos"
+> > O crédito reduz o imobilizado (1.2); o débito é uma **VPD** (classe 3). <mark style="background:#fff88f">Redução ao valor recuperável de imobilizado fica no grupo 3.6 — Desvalorização e perda de ativos e incorporação de passivos</mark> (conta 3.6.1.5). **(D)** 3.4 é VPD **financeira**, sem relação com perda de valor do bem.
+>
+> > [!example]- 🧩 Quadro — grupos da classe 3 que a questão confronta
+> > | Grupo | Nome | Ideia |
+> > | --- | --- | --- |
+> > | 3.3 | Uso de bens, serviços e consumo de capital fixo | desgaste **normal** (depreciação = consumo de capital fixo) |
+> > | 3.4 | VPD financeiras | juros e encargos |
+> > | 3.5 | Transferências e delegações concedidas | repasses |
+> > | **3.6** | Desvalorização e perda de ativos e incorporação de passivos | **redução ao valor recuperável (3.6.1.5)**, perdas |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Os dados de 2013 (doação) e de 2016 (teste) são ruído. O que decide é o **fato**: perda de valor **além** do desgaste normal → 3.6 (perda), não 3.3 (uso/depreciação) nem 3.4 (financeira).
+>
+> > [!tip] 💡 Macete
+> > Usou o bem → 3.3 (consumo). Perdeu valor além do uso → 3.6 (perda).
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Redução ao valor recuperável]] — mecânica do teste está lá; os grupos 3.3/3.4/3.5/3.6 da classe 3 **não estão no cofre** (só o exemplo `3.9.7`).
+> > **Fonte:** comentário do TEC, PCASP 2020 (sem fonte confirmada no cofre) · TEC Q653444
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Caruaru, 2023) — Escrituração: estorno de empenho (lançamento de controle)
+> A secretaria de educação de uma determinada prefeitura, para suprir três departamentos, necessitou adquirir cinco notebooks. Realizou, em 22/08/2022, o pedido formal ao fornecedor, emitindo a respectiva nota de empenho. Posteriormente, em 01/09/2022, por estar fora das especificações, devolveu duas unidades para serem trocadas. Entretanto, o fornecedor não pôde atender a solicitação da troca por não ter mais em estoque o equipamento pretendido. Em consequência pelo não atendimento, foi feita a anulação da parcela correspondente comprometida a essas duas unidades. Independente da natureza da informação, um dos lançamentos contábeis que deveria ter sido feito para o registro da transação ocorrida no início do mês de setembro seria.
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Débito: Crédito Empenhado a Liquidar / Crédito: Dotação Inicial</mark>
+> (B) Débito: Crédito Empenhado Liquidado a Pagar / Crédito: Crédito Disponível
+> (C) Débito: Disponibilidade por Destinação de Recursos - Execução da Disponibilidade de Recurso / Crédito: Disponibilidade por Destinação de Recursos - Comprometida por Empenho
+> <mark style="background:#affad1">(D) Débito: Disponibilidade por Destinação de Recursos - Comprometida por Empenho / Crédito: Disponibilidade por Destinação de Recursos - Execução da Disponibilidade de Recursos</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: estornar é lançar o espelho do empenho, aqui na natureza de controle
+> > <mark style="background:#fff88f">Anular o empenho = refazer o lançamento original com débito e crédito invertidos.</mark> O enunciado diz "independente da natureza da informação", então vale o lançamento de **controle**: o empenho era D *Execução da DDR* / C *DDR Comprometida por Empenho*; o estorno é **D DDR Comprometida por Empenho / C Execução da DDR**.
+> >
+> > **(A)** usa *Dotação Inicial* (classe 5, **fixação** da despesa), que não se mexe quando um empenho é anulado. **(B)** erra a conta: o estorno orçamentário debita *Crédito Empenhado a **Liquidar*** (não "Liquidado a Pagar") e credita *Crédito Disponível*. **(C)** é o próprio **empenho** de controle, com débito e crédito na ordem original, não o estorno.
+>
+> > [!example]- 🧩 Quadro — fato × natureza × lançamento
+> > | Fato | Natureza | Débito | Crédito |
+> > | --- | --- | --- | --- |
+> > | Fixação da despesa (LOA) | orçamentária | Dotação Inicial (5.2.2.1.1) | Crédito Disponível (6.2.2.1.1) |
+> > | Empenho | orçamentária | Crédito Disponível | Crédito Empenhado a Liquidar (6.2.2.1.3.01) |
+> > | Empenho | controle | Execução da DDR (8.2.1.1.1) | DDR Comprometida por Empenho (8.2.1.1.2) |
+> > | Liquidação | orçamentária | Crédito Empenhado em Liquidação (6.2.2.1.3.02) | Crédito Empenhado Liquidado a Pagar (6.2.2.1.3.03) |
+> > | **Estorno do empenho** | orçamentária | Crédito Empenhado a Liquidar | Crédito Disponível |
+> > | **Estorno do empenho** | controle | **DDR Comprometida por Empenho** | **Execução da DDR** ← gabarito |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > As quatro alternativas misturam contas de **classes diferentes** (5, 6 e 8) e de **momentos diferentes** (fixação, empenho, liquidação). A frase "independente da natureza da informação" abre a porta para a resposta estar na conta de **controle**, e não na orçamentária.
+>
+> > [!tip] 💡 Macete
+> > Estorno = lançamento **espelho**: onde debitou, credita; onde creditou, debita.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#Lançamento da fixação da despesa (classes 5 e 6)]] — cobre só a **fixação**; empenho, liquidação, estorno e as contas de controle (DDR, classe 8) **não estão no cofre**.
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:893` (só fixação) · comentário do TEC, MCASP 11ª Ed. (sem fonte confirmada no cofre para empenho/estorno) · TEC Q3058674
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — Balanço Orçamentário: disponibilidade orçamentária (contingenciamento, suplementar, destaque, empenho)
+> A Lei Orçamentária do exercício de 2016 de uma determinada prefeitura fixava uma dotação inicial de despesas no valor de R$ 450.000. No início de janeiro, o prefeito através de um decreto, contingenciou uma parcela de R$ 75.000. Posteriormente no início do mês de junho, para atender um programa com insuficiência de dotação, conseguiu a aprovação de um crédito suplementar, com recursos de excesso de arrecadação, no valor de R$ 15.000. No mês de outubro realizou um destaque de crédito no valor de R$ 40.000. No final do exercício, o registro da execução orçamentária do município apresentava as seguintes informações:
+>
+> | | |
+> | --- | --- |
+> | Crédito Empenhado a Liquidar | R$ 60.000 |
+> | Crédito Empenhado Liquidado a Pagar | R$ 70.000 |
+> | Crédito Empenhado Pago | R$ 200.000 |
+>
+> Sabendo-se que não foi feito o descontingenciamento da dotação inicial, a disponibilidade orçamentária do município em 31/12/2016 era de:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) R$ 225.000</mark>
+> (B) R$ 159.000
+> (C) R$ 60.000
+> <mark style="background:#affad1">(D) R$ 20.000</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D (R$ 20.000): parte-se da dotação e tira-se **tudo** que já foi empenhado
+> > <mark style="background:#fff88f">Disponibilidade = dotação atualizada − tudo que foi empenhado, em qualquer estágio (a liquidar + liquidado a pagar + pago).</mark>
+> >
+> > 450.000 (dotação inicial)
+> > − <span class="g-num">75.000</span> contingenciamento → 375.000
+> > + <span class="g-num">15.000</span> suplementar por excesso de arrecadação → 390.000
+> > − <span class="g-num">40.000</span> destaque → 350.000
+> > − <span class="g-num">330.000</span> empenhado (60.000 + 70.000 + 200.000) → **20.000**
+> >
+> > O 225.000 marcado bate com 450.000 + 15.000 − 40.000 − 200.000: pelo visto ficou de fora o contingenciamento (75.000) e só se tirou o **Pago**, esquecendo o empenhado a liquidar e o liquidado a pagar (reconstrução provável do erro).
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Três ruídos: **(1)** o empenho tem 3 estágios e a dotação é consumida já no **empenho**, não no pagamento; **(2)** o contingenciamento entra como redução da disponibilidade (a questão avisa que ele **não** foi revertido); **(3)** o destaque, aqui, a banca tratou como redução — o comentário do TEC lembra que, entre secretarias do mesmo Poder, ele não reduziria a dotação do município como um todo.
+>
+> > [!tip] 💡 Macete
+> > Disponível = dotação atualizada − o que já foi **empenhado** (pago ou não).
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]] (quadro principal: dotação atualizada × empenhada × saldo) — o cálculo com contingenciamento e destaque **não está no cofre**. Ponte: [[P1 - Direito Financeiro#- Programação e descentralização orçamentária e financeira]] (destaque = descentralização **externa**, linha 1539).
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1054` (geral) · comentário do TEC · TEC Q653418
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — Balanço Orçamentário: resultado da execução orçamentária (arrecadada − empenhada)
+> A Lei Orçamentária do Município ABC consignava uma previsão de receita e fixação de despesa, em valores iguais, de R$ 5.000.000. No exercício, conforme registrados na tesouraria, ocorreram ingressos de recursos financeiros das seguintes fontes:
+>
+> | Fontes | R$ |
+> | --- | --- |
+> | Impostos | 1.265.000 |
+> | Taxas e Contribuições | 23.000 |
+> | Receitas de serviços | 157.000 |
+> | Dívida ativa não tributária | 36.000 |
+> | Operações de crédito internas | 270.000 |
+> | Transferências intergovernamentais | 360.000 |
+> | Aluguéis e arrendamentos | 67.500 |
+> | Caução em dinheiro | 60.750 |
+> | Alienação de bens móveis | 85.000 |
+>
+> Em 31 dezembro, a execução orçamentária da despesa no exercício estava, resumidamente, expressa no seguinte quadro demonstrativo:
+>
+> | Rubricas | Empenho | Liquidação | Pagamento |
+> | --- | --- | --- | --- |
+> | Pessoal e Encargos | 1.660.500 | 1.660.500 | 1.642.500 |
+> | Juros e Encargos da Dívida | 11.250 | 11.250 | 11.250 |
+> | Outras Despesas Correntes | 216.000 | 216.000 | 211.500 |
+> | Investimentos | 360.000 | 315.000 | 292.500 |
+> | Amortização empréstimos | 45.000 | 45.000 | 45.000 |
+>
+> Como informações complementares temos que: durante o exercício não houve uma retificação na LOA e foram feitos diversos pagamentos de restos a pagar, inscritos no exercício anterior, no montante de R$ 54.000.
+>
+> Na elaboração do balanço orçamentário referente ao exercício findo, estava demonstrado que o resultado da execução orçamentária correspondeu um:
+>
+> <mark style="background:#affad1">(A) déficit de R$ 29.250</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) déficit de R$ 83.250</mark>
+> (C) superávit de R$ 31.500
+> (D) superávit de R$ 66.750
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: <mark style="background:#fff88f">resultado orçamentário = receita arrecadada − despesa empenhada</mark> = 2.263.500 − 2.292.750 = **déficit de R$ 29.250**
+> > Receitas orçamentárias: 1.265.000 + 23.000 + 157.000 + 36.000 + 270.000 + 360.000 + 67.500 + 85.000 = <span class="g-num">2.263.500</span>. Despesas empenhadas: 1.660.500 + 11.250 + 216.000 + 360.000 + 45.000 = <span class="g-num">2.292.750</span>.
+> >
+> > A diferença para o 83.250 marcado é exatamente **54.000**: o pagamento de **restos a pagar** do exercício anterior foi descontado de novo. Aquelas despesas foram empenhadas no exercício passado e pertencem a ele (art. 35, II) — pagá-las agora é movimento **financeiro**, não entra no resultado orçamentário.
+>
+> > [!example]- 🧩 Quadro — o que entra e o que fica de fora
+> > | Item | Entra? | Por quê |
+> > | --- | --- | --- |
+> > | Impostos, taxas, serviços, dívida ativa não tributária, aluguéis, transferências | Sim | receitas orçamentárias correntes |
+> > | Operações de crédito internas e alienação de bens móveis | Sim | receitas orçamentárias de capital |
+> > | **Caução em dinheiro** (60.750) | **Não** | receita **extraorçamentária** (garantia que será devolvida) |
+> > | Despesas, pelo valor **empenhado** | Sim | art. 35, II — a coluna Liquidação/Pagamento não importa |
+> > | **Pagamento de restos a pagar** (54.000) | **Não** | empenhado no exercício anterior |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A questão enche o enunciado de dados que **não** entram na conta: a caução (receita que não é orçamentária), as colunas de liquidação e pagamento, e o pagamento de restos a pagar do ano anterior.
+>
+> > [!tip] 💡 Macete
+> > Orçamentário = arrecadou − **empenhou**. Caixa, pago e restos a pagar de anos anteriores ficam de fora.
+>
+> > [!quote]- 📜 Texto literal — Lei 4.320/64, art. 35
+> > Art. 35. Pertencem ao exercício financeiro: I - as <mark style="background:#fff88f">receitas nele arrecadadas</mark>; II - as <mark style="background:#fff88f">despesas nele legalmente empenhadas</mark>.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#Resultado Orçamentário]] — fórmula já estava; **grifada agora**. O art. 35 já está em [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]] (linha 210). Caução como receita extraorçamentária não está no cofre.
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1090` e `:210` · comentário do TEC · TEC Q653462
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Contador CM Cabo Frio, 2024) — Balanço Patrimonial: superávit financeiro (ativo financeiro − passivo financeiro)
+> **Balanço Patrimonial**
+>
+> | ATIVO | R$ | PASSIVO | R$ |
+> | --- | --- | --- | --- |
+> | Ativo Financeiro | 1.400 | Passivo Financeiro | 1.200 |
+> | Ativo Permanente | 1.300 | Passivo Permanente | 1.050 |
+>
+> Foi apurado o seguinte superávit financeiro:
+>
+> <mark style="background:#affad1">(A) R$ 200</mark>
+> (B) R$ 250
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) R$ 450</mark>
+> (D) R$ 1.500
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: <mark style="background:#fff88f">superávit financeiro = ativo financeiro − passivo financeiro</mark> = 1.400 − 1.200 = **200**
+> > O 450 marcado é outra coisa: é o **saldo patrimonial** — (1.400 + 1.300) − (1.200 + 1.050) = 2.700 − 2.250. Mistura o financeiro com o permanente.
+> >
+> > A fórmula completa do art. 43, §2º ainda ajusta por créditos adicionais transferidos e operações de crédito vinculadas, mas a questão pede só o básico.
+>
+> > [!example]- 🧩 Quadro — de onde saem os números das alternativas
+> > | Alternativa | Cálculo | Resultado |
+> > | --- | --- | --- |
+> > | **(A) superávit financeiro** | AF − PF = 1.400 − 1.200 | **200** |
+> > | (B) | AP − PP = 1.300 − 1.050 | 250 |
+> > | **(C) saldo patrimonial (o que marquei)** | (AF + AP) − (PF + PP) = 2.700 − 2.250 | 450 |
+> > | (D) | ativo total − PF = 2.700 − 1.200 | 1.500 |
+> >
+> > As linhas (B) e (D) são reconstrução minha de como a banca montou os distratores.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Tabela com 4 números e só 2 importam; os distratores são combinações dos outros dois. Quem pede "financeiro" quer só linha **financeira**.
+>
+> > [!tip] 💡 Macete
+> > Financeiro só conversa com financeiro: AF − PF. Total do ativo − total do passivo é o **saldo patrimonial**.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#- Créditos Adicionais]] — fórmula do superávit financeiro (art. 43, §2º) já estava (linhas 263 e 271). Ponte: definição de ativo financeiro em [[P1 - Direito Financeiro]] linha 1526. [[P2 - CASP#- BP]] não traz AF/PF.
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:263` · comentário do TEC · TEC Q2840250
+
+> [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Contador CM Cabo Frio, 2024) — DVP (Anexo 15, Lei 4.320): variações resultantes × independentes da execução orçamentária
+> Na Demonstração das Variações Patrimoniais:
+>
+> (A) a receita de serviços é exemplo de variação ativa independente da execução orçamentária
+> (B) inscrição da dívida ativa é exemplo de variação passiva independente da execução orçamentária
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) o cancelamento de dívidas passivas é exemplo de variação ativa resultante da execução orçamentária</mark>
+> <mark style="background:#affad1">(D) a receita orçamentária e as mutações patrimoniais da despesa são variações ativas resultantes da execução orçamentária</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: receita orçamentária e mutações patrimoniais da despesa são variações ativas **resultantes** da execução
+> > <mark style="background:#fff88f">Cada fato tem duas etiquetas: ativa ou passiva, e resultante ou independente da execução orçamentária.</mark> Só o **(D)** acerta as duas.
+> >
+> > **(A)** receita de serviços é receita orçamentária → **resultante**, não independente. **(B)** inscrição da dívida ativa é variação **ativa** independente (não passiva). **(C)** cancelamento de dívida passiva reduz o passivo sem passar pelo orçamento → ativa **independente**, não resultante.
+>
+> > [!example]- 🧩 Quadro — as 4 alternativas
+> > | Fato | Natureza | Via | Alternativa |
+> > | --- | --- | --- | --- |
+> > | Receita de serviços | ativa | **resultante** | (A) disse "independente" → errada |
+> > | Receita orçamentária e mutações patrimoniais da despesa | ativa | **resultante** | (D) → certa |
+> > | Inscrição da dívida ativa | ativa | **independente** | (B) disse "passiva" → errada |
+> > | Cancelamento de dívidas passivas | ativa | **independente** | (C) disse "resultante" → errada |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Troca de **uma** das duas etiquetas por alternativa: "independente" por "resultante" (A e C), ou "passiva" por "ativa" (B). Pergunta de teste: o fato passou pelo orçamento (arrecadação ou empenho)? Se sim → resultante. Se surgiu sem arrecadar nem empenhar (inscrever ou cancelar dívida) → independente.
+> >
+> > ⚠️ Essa classificação é a do Anexo 15 da Lei 4.320/64; a DVP atual do MCASP usa VPA/VPD.
+>
+> > [!tip] 💡 Macete
+> > Dívida (inscrita ou cancelada) não passa pelo caixa do orçamento → **independente**. Receita orçamentária → **resultante**.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Patrimônio público]] (art. 104 e "duas vias", linhas 382-384) — a ideia resultantes × independentes já estava, com exemplos de doação, baixa e reavaliação; dívida ativa e cancelamento de passivo **não estão** como exemplo. [[P2 - CASP#- DVP]] só tem o conteúdo mínimo da NBC TSP 11 (sem o Anexo 15).
+> > **Fonte:** cofre `MATERIAS/P2 - CASP.md:382` · comentário do TEC (Anexo 15 da Lei 4.320/64) · TEC Q2840294

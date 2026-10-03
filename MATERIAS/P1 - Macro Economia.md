@@ -77,13 +77,13 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 ![[Pasted image 20260830132744.png]]
 
 ###  PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1653?indice=1&materia=1648)
 Os preços de mercado fornecem um caminho enganoso ao comparar o produto nacional em dois anos diferentes, uma vez que o valor do dinheiro pode alterar-se no tempo como resultado da inflação. Um aumento no produto nacional a preços correntes pode refletir uma combinação de um incremento nos preços com um incremento na produção real. 
 
 Para calcular o incremento na produção real, o PNB a preços correntes deve ser deflacionado por um incide de preços (um índice de preços é uma média ponderada de preços). Nesse sentido, o PIB nominal usa os preços correntes para avaliar a produção de bens e serviços da economia. Por sua vez, o PIB real usa preços constantes de um ano-base para avaliar a produção de bens e serviços da economia. 
 
-Para fazermos esse ajuste, temos que utilizar o chamado “deflator implícito do PIB”, que é <mark class="prova" style="background:rgba(0,170,170,0.28)">calculado como a razão entre o PIB nominal e o PIB real</mark>, medindo assim o nível de preços da economia.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">Para fazermos esse ajuste, temos que utilizar o chamado “deflator implícito do PIB”</mark>, que é <mark class="prova" style="background:rgba(0,170,170,0.28)">calculado como a razão entre o PIB nominal e o PIB real</mark>, medindo assim o nível de preços da economia.
 ![[Pasted image 20260819162402.png]]
 O PIB (real), sob a ótica da produção, corresponde ao produto entre preço (do ano base) e quantidade do período em questão.
 
@@ -91,6 +91,11 @@ O PIB (real), sob a ótica da produção, corresponde ao produto entre preço (d
 > **Trecho usado:** "deflator implícito do PIB, que é calculado como a razão entre o PIB nominal e o PIB real"
 > **Como cobrou:** cálculo — "PIB nominal de R$ 5 trilhões e o PIB real (ano-base 2020) de R$ 4 trilhões"; a certa é "(C) 125%"
 > **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q35]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q64 (gab. D · preliminar)
+> **Trecho usado:** "Para fazermos esse ajuste, temos que utilizar o chamado “deflator implícito do PIB”, que é calculado como a razão entre o PIB nominal e o…"
+> **Como cobrou:** cálculo — deflator do PIB de 2024 com base em 2022 (PIB nominal 2.500 ÷ PIB real a preços de 2022 1.400); a certa é "(D) 178"
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q64]]
 
 Q20<mark style="background:#fff88f">24</mark>.P20<mark style="background:rgba(163, 67, 31, 0.2)">22</mark>=PIBr2024
 Cotonetes =300xR$2,00=R$600,00 (A)

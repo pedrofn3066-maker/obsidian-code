@@ -54,7 +54,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 ### Aplicação da Lei Penal no Tempo (arts. 1º a 4º e 10 a 12 do CP)
     
 #### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)
-- [ ] status [dom:: 4] [peso:: 2]
+- [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4231?indice=1&materia=4228)
 
 ![](https://cdn.tecconcursos.com.br/img/teoria/fique-ligado.png)

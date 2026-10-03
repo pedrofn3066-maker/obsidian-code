@@ -301,7 +301,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
@@ -312,17 +312,23 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 **Art. 149-B:** <mark class="prova" style="background:rgba(0,170,170,0.28)">IBS e CBS seguem as mesmas regras quanto a</mark> (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
 - Parágrafo único: observam as imunidades do <mark style="background:#fff88f">art. 150, VI</mark> (impostos); **não** se aplica a elas o <mark style="background:#fff88f">art. 195, § 7º</mark> (isenção de contribuição para a seguridade social das entidades beneficentes de assistência social).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q49 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
 > **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos"
-> **Como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
+> **Q49 (SEFAZ-GO, 2026) — como cobrou:** rol/lista fechada — as mesmas regras do IBS e da CBS; a certa é "(B) fatos geradores, bases de cálculo, hipóteses de não incidência e imunidades"; as erradas acrescentam "prazo de pagamento e de parcelamento" (C), "fiscalização" (D) e "contencioso" (E), que o art. 149-B não lista
+> **Q8 (SEFAZ-CE, 2026) — como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
+> **Lastro:** Q49: PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q49]] · Q8: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
+
+> [!tip]- Lupa de prova: Contribuições e Administração Pública
+> **O padrão:** a pergunta pede o rol exato de regras comuns e cada alternativa mistura itens do art. 149-B com itens de fora. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (C) "regras de prazo de pagamento e de parcelamento do tributo", (D) "procedimento de fiscalização", (E) "julgamento no contencioso tributário".
+> **Como resolver:** art. 149-B: fatos geradores, bases, não incidência e sujeitos passivos; imunidades; regimes específicos; não cumulatividade e creditamento. Nada de prazo, fiscalização ou contencioso.
 
 > [!tip]- Lupa de prova: CF 149-B: o "exceto" que a banca acrescenta
 > **O padrão:** cinco afirmativas sobre as regras comuns de IBS e CBS, com três acréscimos falsos. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (I) imunidades "exceto nos casos de exportação"; (IV) "forma de aplicação" da isenção das entidades beneficentes; (V) "exceto… depósito fechado ou armazém geral".
 > **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único afasta o art. 195, §7º; desconfie de qualquer "exceto" que a nota não traz.
 
-**Art. 149-C:** o produto de IBS e CBS sobre operações contratadas pela administração direta, autarquias e fundações públicas (inclusive importações) vai <mark style="background:#fff88f">integralmente ao ente contratante</mark>, mediante redução a zero das alíquotas devidas aos demais entes e equivalente elevação da alíquota do tributo devido ao contratante.
+**Art. 149-C:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o produto de IBS e CBS sobre operações contratadas pela administração direta</mark>, autarquias e fundações públicas (inclusive importações) vai <mark style="background:#fff88f">integralmente ao ente contratante</mark>, mediante redução a zero das alíquotas devidas aos demais entes e equivalente elevação da alíquota do tributo devido ao contratante.
 - § 1º: as operações podem ter alíquotas reduzidas de modo uniforme, nos termos de LC.
 - § 2º: LC pode prever hipóteses de não aplicação do caput e do § 1º.
 - § 3º: nas importações da administração direta, autarquias e fundações, a <mark style="background:#fff88f">imunidade recíproca</mark> (art. 150, VI, "a") é implementada na forma do caput e do § 1º, com igualdade de tratamento em relação às aquisições internas.
@@ -332,6 +338,11 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica.
 >
 > Antes da alteração promovida pela Reforma Tributária, o art. 149-A previa que Municípios e o Distrito Federal poderiam instituir contribuição, na forma das respectivas leis, para o custeio do serviço de iluminação pública. Portanto, fique atento a eventuais questões que tentem induzir a erro, indicando na alternativa a antiga disposição do art. 149-A da CF 1988.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q52 (gab. A · preliminar)
+> **Trecho usado:** "o produto de IBS e CBS sobre operações contratadas pela administração direta, autarquias e fundações públicas (inclusive importações) vai integralmente ao ente contratante, mediante redução…"
+> **Como cobrou:** conceito — destino do IBS e da CBS nas compras públicas; a certa é "(A) será integralmente destinado ao ente federativo contratante, mediante redução a zero das alíquotas dos tributos devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q52]]
 
 > [!quote]- Texto literal: Art. 149-B, parágrafo único (ATENÇÃO no resumo) (Resumo EC 132, p. 7)
 >
@@ -428,7 +439,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > II – Ter alíquotas diferentes de acordo com a localização e o uso do imóvel; (Incluído por Emenda Constitucional nº 29 de 13/09/2000) III – Ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído por Emenda Constitucional nº 132 de 20/12/2023)
 
 ### Repartição das receitas tributárias (arts. 158 a 162)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
 
@@ -483,9 +494,19 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **A armadilha:** a competência do IS é da União (o que a "(A)" acerta), e isso puxa o candidato a aceitar o resto da frase.
 > **Como resolver:** competência e destino do produto são coisas separadas: a nota lista o Imposto Seletivo no produto que compõe FPE e FPM (art. 159, I) e no repasse de 10% aos Estados e ao DF (art. 159, II).
 
-**Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR).** Objetivo: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a Estados e DF para: estudos, projetos e obras de infraestrutura; fomento a atividades produtivas de elevado potencial de emprego e renda (inclusive subvenções); desenvolvimento científico e tecnológico e inovação.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR).** Objetivo</mark>: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a Estados e DF para: estudos, projetos e obras de infraestrutura; fomento a atividades produtivas de elevado potencial de emprego e renda (inclusive subvenções); desenvolvimento científico e tecnológico e inovação.
 - § 1º vedada a retenção ou restrição ao recebimento; § 2º Estados e DF <mark style="background:#fff88f">priorizam</mark> projetos de sustentabilidade ambiental e redução de emissões de carbono; § 3º cabe a eles decidir a aplicação.
 - § 4º coeficientes individuais: <mark style="background:#fff88f">população 30%</mark> + <mark style="background:#fff88f">coeficiente do FPE (art. 159, I, "a") 70%</mark>. § 5º o <mark style="background:#fff88f">TCU</mark> regulamenta e calcula os coeficientes.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q54 (gab. A · preliminar)
+> **Trecho usado:** "Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR). Objetivo: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a…"
+> **Como cobrou:** troca de termo — objetivos do FNDR; a certa é "(A) tem o objetivo de reduzir as desigualdades regionais e sociais, mediante a entrega de recursos da União aos Estados e ao Distrito Federal"; a (C) troca "emprego e renda" por "lucros e ganhos"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q54]]
+
+> [!tip]- Lupa de prova: Repartição das receitas tributárias
+> **O padrão:** a pergunta descreve o fundo e as alternativas inventam objetivos ou beneficiários. (3 provas já absorvidas no mesmo heading)
+> **A armadilha:** (C) "fomento das atividades produtivas, com elevado potencial de geração de lucros e ganhos"; (E) "financiar, diretamente, investidores e empresários".
+> **Como resolver:** FNDR: recursos da União a Estados e DF para estudos e obras de infraestrutura, fomento a atividades com potencial de emprego e renda e desenvolvimento científico e tecnológico; sem financiar investidores.
 
 **Arts. 161 e 162:** LC (I) define <mark style="background:#fff88f">valor adicionado</mark> para o art. 158, § 1º, I; (II) fixa normas sobre a entrega dos recursos do art. 159; (III) dispõe sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações. O TCU calcula as quotas dos fundos de participação. Art. 162: os entes divulgam, até o último dia do mês seguinte ao da arrecadação, os tributos arrecadados, recursos recebidos, valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio (dados da União discriminados por Estado e Município; os dos Estados, por Município).
 
@@ -537,7 +558,7 @@ CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 | **CBS** — Contribuição Social sobre Bens e Serviços | <mark style="background:#fff88f">exclusiva</mark> da União |
 
 ## Comitê Gestor do IBS: distribuição do produto da arrecadação (**GURUJA**)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 **Papel da lei complementar (LC nº 214/2025)** — para o IBS, cabe à LC dispor sobre:
 1. distribuição do produto da arrecadação: forma de cálculo, tratamento de operações com imposto não recolhido, distribuição em regimes favorecidos/específicos/diferenciados;
@@ -550,19 +571,29 @@ Uma única lei complementar institui IBS e CBS — LC nº 214/2025, promulgada e
 > I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII (cashback);
 > II - distribuirá o produto da arrecadação do imposto, deduzida a retenção do inciso I, ao ente federativo de destino das operações que não tenham gerado creditamento.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q53 (gab. B · preliminar)
+> **Trecho usado:** "I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de…"
+> **Como cobrou:** conceito — o Comitê Gestor ao distribuir o IBS; a certa é "(B) reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração, e o equivalente aos valores decorrentes das hipóteses de devolução do imposto a pessoas físicas"; a (C) e a (E) vedam qualquer retenção
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q53]]
+
 Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva para saldo credor/ressarcimento das empresas (-) reserva para cashback da população (=) saldo distribuído a Estados e Municípios.
 
 ## Neutralidade e definições (LC 214, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
 - <mark>Princípio da neutralidade</mark> (art. 2º, IMPORTANTE): IBS e CBS devem evitar distorcer as decisões de consumo e de organização da atividade econômica, observadas as exceções da CF e da LC. *(Resumo LC 214 Tít. I, p. 7)*
 - **Operações com bens:** todas as que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos. **Serviços:** todas as demais (art. 3º, I). *(Resumo LC 214 Tít. I, p. 7)*
-- **Fornecimento:** (a) entrega ou disponibilização de bem material; (b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; (c) prestação ou disponibilização de serviço (art. 3º, II). *(Resumo LC 214 Tít. I, p. 7)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Fornecimento:** (a) entrega ou disponibilização de bem material</mark>; (b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; (c) prestação ou disponibilização de serviço (art. 3º, II). *(Resumo LC 214 Tít. I, p. 7)*
 - **Fornecedor:** PF ou PJ, residente ou domiciliado no País ou no exterior, que realiza o fornecimento. **Adquirente:** (a) obrigado ao pagamento ou a outra contraprestação; (b) nos pagamentos por conta e ordem ou em nome de terceiros, aquele por conta de quem decorre a obrigação. **Destinatário:** aquele a quem se fornece o bem ou serviço, <mark>podendo ser o próprio adquirente ou não</mark> (art. 3º, III a V). *(Resumo LC 214 Tít. I, p. 7–8)*
 - §1º: <mark>energias com valor econômico</mark> equiparam-se a bens materiais. §2º: incluem-se no conceito de fornecedor as **entidades sem personalidade jurídica** (sociedade em comum, sociedade em conta de participação, consórcio, condomínio e fundo de investimento). §3º: **locação, arrendamento e cessão temporária** do bem são operações com bens. *(Resumo LC 214 Tít. I, p. 8)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q50 (gab. C · preliminar)
+> **Trecho usado:** "Fornecimento: (a) entrega ou disponibilização de bem material; (b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; (c) prestação ou disponibilização…"
+> **Como cobrou:** literalidade — a certa é "(C) a entrega ou disponibilização de bem material; a instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; e a prestação ou disponibilização de serviço"; as erradas criam conceitos (fornecimento indireto, só entrega de imóvel)
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q50]]
 
 
 # BLOCO 2.  LC 214: Regra-Matriz de Incidência Tributária (RMIT) (IBS/CBS sobre Operações II)
@@ -718,9 +749,9 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Momento de ocorrência do fato gerador (art. 10)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
-- **Regra (IMPORTANTE):** o fato gerador ocorre no momento do **fornecimento**, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regra (IMPORTANTE):** o fato gerador ocorre no momento do **fornecimento**</mark>, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*
 - **§1º — considera-se ocorrido o fornecimento** no momento: <mark class="prova" style="background:rgba(0,170,170,0.28)">(I) do **início do transporte**, no serviço de transporte iniciado no País</mark>; (II) do **término do transporte**, no transporte de carga iniciado no exterior; (III) do **término do fornecimento**, nos demais serviços; (IV) em que o bem for **encontrado** desacobertado de documentação fiscal idônea; (V) da **aquisição do bem** em licitação pública de bem apreendido ou abandonado ou em leilão judicial. *(Resumo LC 214 Tít. I, p. 19)*
 - §2º: <mark class="prova" style="background:rgba(0,170,170,0.28)">nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do</mark> <mark>pagamento</mark>. §3º: na execução continuada ou fracionada, ocorre na <mark>primeira</mark> entre: (I) exigibilidade da parte da contraprestação de cada pagamento; (II) pagamento da obrigação. *(Resumo LC 214 Tít. I, p. 20)*
 - **§4º — pagamento antes do fornecimento:** (I) a cada parcela paga, exigem-se **antecipações** (base = valor da parcela; alíquotas vigentes na emissão do DF-e do pagamento ou na data do pagamento, <mark>o que ocorrer primeiro</mark>), lançadas como débitos na apuração; (II) na data do fornecimento, calculam-se os valores **definitivos** (base = valor total, incluindo as parcelas antecipadas; alíquotas vigentes na data do fornecimento). Antecipação menor que o definitivo: a diferença vira débito; maior: aplicam-se as regras de pagamento indevido ou a maior. *(Resumo LC 214 Tít. I, p. 20)*
@@ -730,6 +761,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento"
 > **Como cobrou:** literalidade — a certa é "(D) em que se realiza o pagamento, na hipótese de aquisição de bens e serviços pela administração pública direta"; a (B) repete a troca início × término do transporte e a (E) toma o pagamento antecipado como fato gerador (o §4º manda antecipar, não fixa o fato gerador)
 > **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q15]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q51 (gab. D · preliminar)
+> **Trecho usado:** "Regra (IMPORTANTE): o fato gerador ocorre no momento do fornecimento, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*"
+> **Como cobrou:** troca de termo — três alternativas começam com "do fornecimento"; a certa é "(D) do fornecimento, nas operações com bens ou com serviços, ainda que de execução continuada ou fracionada"; a (A) e a (C) excluem a execução fracionada ou continuada e a (E) usa a aquisição pela administração direta
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q51]]
+
+> [!tip]- Lupa de prova: Momento de ocorrência do fato gerador
+> **O padrão:** as alternativas (A), (C) e (D) começam igual e só mudam o fecho. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (A) "mas não no caso de execução fracionada" e (C) "exceto no caso de execução continuada ou fracionada".
+> **Como resolver:** art. 10: fornecimento, ainda que continuada ou fracionada; nas compras da administração direta o marco é o pagamento (§2º).
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q38 (gab. C · preliminar)
 > **Trecho usado:** "§1º — considera-se ocorrido o fornecimento no momento: (I) do início do transporte, no serviço de transporte iniciado no País; (II) do término do transporte, no transporte de carga iniciado no exterior"
@@ -743,7 +784,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Local da operação (art. 11)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
 > O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
@@ -761,10 +802,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 | X. Bem ou serviço não abrangido pelos demais | onerosa: domicílio principal do **adquirente** residente no País ou, se o adquirente não for residente, do **destinatário** residente; não onerosa: domicílio principal do **destinatário** residente |
  *(Resumo LC 214 Tít. I, p. 21–23)*
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q16 (gab. B · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q57 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE · Q16 (gab. B · preliminar)
 > **Trecho usado:** "I. Bem móvel material | entrega ou disponibilização ao destinatário"
-> **Como cobrou:** rol/lista fechada — a certa é "(B) bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário"; as erradas trocam o local por domicílio do prestador (A), por destinatário de bem imaterial (C), por desembarque (D) e por domicílio na telefonia móvel (E)
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q16]]
+> **Q57 (SEFAZ-GO, 2026) — como cobrou:** caso concreto — compra na loja (retirada pelo cliente) e compra com entrega em casa; a certa é "(E) na primeira compra, o endereço da loja de Bernardo e, na segunda compra, o endereço da residência de Antônio"; a (B) e a (C) separam IBS e CBS, que têm a mesma regra
+> **Q16 (SEFAZ-CE, 2026) — como cobrou:** rol/lista fechada — a certa é "(B) bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário"; as erradas trocam o local por domicílio do prestador (A), por destinatário de bem imaterial (C), por desembarque (D) e por domicílio na telefonia móvel (E)
+> **Lastro:** Q57: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q57]] · Q16: PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q16]]
+
+> [!tip]- Lupa de prova: Local da operação (art. 11)
+> **O padrão:** o caso narra duas compras do mesmo comprador e a banca oferece alternativas que misturam o endereço da loja e o da residência, e os dois tributos. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (B) "para o IBS [...] para a CBS" e (C) "o IBS adota o princípio de destino, [...] a CBS, o da origem".
+> **Como resolver:** bem móvel material: local da entrega ou disponibilização ao destinatário; operação não presencial: o destino final indicado pelo adquirente; IBS e CBS seguem a mesma regra.
 
 - **§1º:** (I) operação **não presencial**: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro responsável pelo transporte (se é do adquirente); (II) **veículo automotor** terrestre, aquático ou aéreo: domicílio principal do destinatário; (III) local onde se encontra o bem móvel material: aquisição em licitação de bem apreendido ou abandonado, leilão judicial, ou irregularidade por falta de documentação ou documentação inidônea. *(Resumo LC 214 Tít. I, p. 23)*
 - §2º: imóvel em mais de um Município: o **Município onde está a maior parte da área**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
@@ -772,12 +819,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Base de cálculo: complementos (arts. 12 e 13)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 > A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 já estão no texto colado acima. Aqui, o restante.
 
 - **Art. 12, §1º — o valor da operação compreende** <mark class="prova" style="background:rgba(0,170,170,0.28)">o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos</mark>; <mark>descontos condicionais</mark>; transporte cobrado como parte da operação (pelo próprio fornecedor ou por sua conta e ordem); tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor (exceto os do §2º); demais importâncias, inclusive seguros e taxas. *(Resumo LC 214 Tít. I, p. 25–26)*
-- **§2º — não integram:** IBS e CBS incidentes; IPI; <mark>descontos incondicionais</mark>; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); **de 1º/1/2026 a 31/12/2032**, o montante dos tributos dos arts. 155, II, 156, III, 195, I, "b" e IV, e do PIS/Pasep (art. 239); a **COSIP** (art. 149-A). *(Resumo LC 214 Tít. I, p. 26)*
+- **<mark class="prova" style="background:rgba(0,170,170,0.28)">§2º — não integram:** IBS e CBS incidentes</mark>; IPI; <mark>descontos incondicionais</mark>; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); **de 1º/1/2026 a 31/12/2032**, o montante dos tributos dos arts. 155, II, 156, III, 195, I, "b" e IV, e do PIS/Pasep (art. 239); a **COSIP** (art. 149-A). *(Resumo LC 214 Tít. I, p. 26)*
 - §3º: **desconto incondicional** é a parcela redutora do preço que consta do documento fiscal e não depende de evento posterior, inclusive em programa de fidelidade concedido de forma não onerosa pelo fornecedor. §4º: <mark class="prova" style="background:rgba(0,170,170,0.28)">a base é o **valor de mercado** quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas</mark> (art. 5º, IV). *(Resumo LC 214 Tít. I, p. 26–27)*
 - §5º: valor em moeda estrangeira: taxa de câmbio apurada pelo Banco Central. §6º: **derivativos** fora das condições de mercado que ocultem o valor da operação: o ganho no derivativo <mark>compõe a base</mark>. §7º: devolução ou cancelamento: mesma base da operação original. §8º: transporte internacional de passageiros com ida e volta vendidas em conjunto: base = <mark>metade</mark> do valor cobrado. §9º: energia elétrica em aquisição multilateral: valor da liquidação financeira apurada pela CCEE, observada a participação proporcional dos estabelecimentos. *(Resumo LC 214 Tít. I, p. 27)*
 - **Art. 13 — o valor da operação é arbitrado** quando: (I) não exibidos à fiscalização os elementos que comprovem o valor (inclusive por perda, extravio, desaparecimento ou sinistro), nos casos de (a) operação sem documento fiscal ou com documentação inidônea ou (b) valor declarado notoriamente inferior ao de mercado; (II) em qualquer outra hipótese em que as declarações, informações ou documentos forem omissos, conflitantes ou não merecerem fé. *(Resumo LC 214 Tít. I, p. 27)*
@@ -786,6 +833,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "o valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos"
 > **Como cobrou:** literalidade — a certa é "(C) Correspondem ao valor da operação assim compreendida como o valor total cobrado pelo fornecedor do cliente a título de bens e serviços, podendo incluir, juros, multas e encargos, além de outros custos previstos em lei, como os seguros, por exemplo." As erradas trocam o que entra e o que sai: "excetuados os descontos condicionais ou incondicionais e eventuais penalidades ou juros" (B), "sendo vedada a inclusão do valor do transporte" (D) e "incluídos o IBS e a CBS incidentes na operação" (E).
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q124]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q58 (gab. C · preliminar)
+> **Trecho usado:** "§2º — não integram: IBS e CBS incidentes; IPI; descontos incondicionais; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); de 1º/1/2026…"
+> **Como cobrou:** cálculo — venda de R$ 8.000 com ICMS de 960, PIS/COFINS de 400 e alíquotas de IBS 15% e CBS 10% já incluídas; a certa é "(C) R$ 5.312,00 e R$ 5.312,00" (8.000 − 960 − 400 = 6.640, dividido por 1,25)
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q58]]
+
+> [!tip]- Lupa de prova: Base de cálculo: complementos
+> **O padrão:** o enunciado dá desconto de quantidade, tributos antigos embutidos e alíquotas "já incluídas"; quatro das cinco alternativas calculam duas bases diferentes. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (A) e (D) dividem por alíquotas separadas; (B) "6.400,00" e (E) "8.640,00" somam ou subtraem sem tirar IBS e CBS.
+> **Como resolver:** de 2026 a 2032 ICMS e PIS/COFINS ficam fora da base, e o IBS e a CBS também (por fora): base = (valor − ICMS − PIS/COFINS) ÷ (1 + soma das alíquotas).
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q34 (gab. C · preliminar)
 > **Trecho usado:** "§4º: a base é o valor de mercado quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas"
@@ -884,14 +941,24 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não contribuintes (art. 26)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 - **Art. 26 (IMPORTANTE) — não são contribuintes**, ressalvado o art. 156-A, §1º, II, da CF: condomínio edilício; consórcio (Lei 6.404/76, art. 278); sociedade em conta de participação; **nanoempreendedor** (PF com receita bruta **inferior a 50% do limite do MEI**, R$ 40.500,00, que não aderiu ao MEI); **fundos de investimento**; produtor rural (art. 164); transportador autônomo de carga (art. 169); entidades de autogestão em saúde sem fins lucrativos; entidades fechadas de previdência complementar. O inciso X foi vetado. *(Resumo LC 214 Tít. I, p. 39)*
-- **§1º — podem optar pelo regime regular:** as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o transportador autônomo de carga. *(Resumo LC 214 Tít. I, p. 39–40)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**§1º — podem optar pelo regime regular:**</mark> as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o transportador autônomo de carga. *(Resumo LC 214 Tít. I, p. 39–40)*
 - **§2º — condomínio edilício:** se optar pelo regular, o IBS e a CBS incidem sobre <mark>todas as taxas</mark> e valores cobrados dos condôminos e de terceiros; se não optar e as taxas dos condôminos forem **menos de 80%** da receita total, incide sobre as operações que realizar (art. 21, I) e credita na proporção da receita tributada. §3º: **consórcio** sem opção: os consorciados pagam na proporção de suas participações. §4º: **SCP** sem opção: o **sócio ostensivo** paga, vedada a exclusão de valores devidos a sócios participantes. *(Resumo LC 214 Tít. I, p. 40)*
 - **§5º-A — fundos que não são contribuintes:** (I) **FII e Fiagro** com imóveis que cumulativamente (a) tenham cotas negociadas exclusivamente em bolsa ou balcão organizado e no mínimo <mark>100 cotistas</mark>, e (b) não tenham cotista PF com <mark>20% ou mais</mark> das cotas (ou dos rendimentos), conjunto de PFs ligadas (parentes até o 2º grau) com <mark>40% ou mais</mark>, nem PJs (com controladores, controladas e coligadas) com <mark>mais de 50%</mark>, exceto entidade fechada de previdência; (II) FII e Fiagro que não atendam ao inciso I, com cotas detidas em **mais de 95%** por fundos qualificados, previdência complementar ou fundos de pensão; (III) demais fundos cujo patrimônio seja formado só por participações societárias e ativos financeiros permitidos pela CVM. *(Resumo LC 214 Tít. I, p. 41–42)*
 - **§6º-A — são contribuintes do regime regular:** FII e Fiagro que não atendam ao §5º-A ou estejam sujeitos à tributação de PJ; **FIDC** e demais fundos que liquidem antecipadamente recebíveis, salvo entidade de investimento. §7º-A: FII e Fiagro do §5º-A **podem optar a qualquer momento, de forma irretratável**, pelo regime regular. §5º-B: a posse temporária de bens obtidos em recuperação de ativos não descaracteriza os requisitos. *(Resumo LC 214 Tít. I, p. 41–42)*
 - §9º: as entidades de autogestão em saúde e as de previdência complementar fechada **passam a ser contribuintes** se descumprirem o art. 14 do CTN. §10: para o enquadramento como nanoempreendedor, a receita bruta da PF que presta **transporte privado individual de passageiros ou entrega de bens**, inclusive por plataformas, é de <mark>25% do valor bruto mensal recebido</mark> (motoristas de aplicativo). §11: o regulamento poderá prever obrigações acessórias simplificadas. *(Resumo LC 214 Tít. I, p. 43)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q59 (gab. D · preliminar)
+> **Trecho usado:** "§1º — podem optar pelo regime regular: as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o…"
+> **Como cobrou:** troca de termo — não contribuintes que podem optar pelo regime regular; a certa é "(D) da sociedade em conta de participação, sem personalidade jurídica"; a (E) coloca o consórcio de venda de veículos, que não é o consórcio do art. 26, e a (B) o autônomo de pessoas, quando o do art. 26 é o de carga
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q59]]
+
+> [!tip]- Lupa de prova: Não contribuintes (art. 26)
+> **O padrão:** a pergunta lista cinco figuras que "parecem" não contribuintes e só uma pode optar. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (E) "consórcio de venda de veículos, com ou sem sorteio" e (B) "transportador autônomo de pessoas, na modalidade táxi ou aplicativo".
+> **Como resolver:** art. 26, §1º: condomínio edilício, consórcio (Lei 6.404, art. 278), SCP, nanoempreendedor, produtor rural e transportador autônomo de carga.
 
 
 
@@ -899,14 +966,19 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 # BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)
 
 ## Modalidades de extinção dos débitos (arts. 27 e 28)
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-27
+- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-27
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
-- **Art. 27 — os débitos são extintos por:** (I) **compensação** com créditos de IBS e de CBS apropriados; (II) **pagamento pelo contribuinte**; (III) **recolhimento na liquidação financeira** (*split payment*); (IV) **recolhimento pelo adquirente**; (V) **pagamento pelo responsável**. *(Resumo LC 214 Tít. I, p. 43)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 27 — os débitos são extintos por:**</mark> (I) **compensação** com créditos de IBS e de CBS apropriados; (II) **pagamento pelo contribuinte**; (III) **recolhimento na liquidação financeira** (*split payment*); (IV) **recolhimento pelo adquirente**; (V) **pagamento pelo responsável**. *(Resumo LC 214 Tít. I, p. 43)*
 - **Imputação** (parágrafo único): nos incisos **I e II**, aos débitos não extintos do período, em <mark>ordem cronológica do documento fiscal</mark>; nos **III e IV**, <mark>vinculada à respectiva operação</mark>; no **V**, vinculada à operação específica ou, se não houver, imputada como nos incisos I e II. *(Resumo LC 214 Tít. I, p. 44)*
 - **Art. 28 — energia elétrica (IMPORTANTE):** o recolhimento relativo a importação, geração, comercialização, distribuição e transmissão é feito **exclusivamente** (I) pela **distribuidora**, no ambiente de contratação regulada e na cobrança pelo uso dos sistemas de distribuição no ambiente livre; (II) pelo **alienante**, na compra no ambiente livre para consumo ou quando o adquirente não é do regime regular; (III) na aquisição multilateral para consumo, pelo **comercializador varejista** (unidades representadas) ou pelo **estabelecimento consumidor**; (IV) pela **transmissora**, na transmissão e conexão à rede básica. *(Resumo LC 214 Tít. I, p. 44)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q55 (gab. B · preliminar)
+> **Trecho usado:** "Art. 27 — os débitos são extintos por: (I) compensação com créditos de IBS e de CBS apropriados; (II) pagamento pelo contribuinte; (III) recolhimento na…"
+> **Como cobrou:** rol/lista fechada — modalidades de pagamento do IBS e da CBS; a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação"; a (C) acrescenta créditos de ICMS, ISS, IPI e COFINS à compensação
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]]
 
 > [!tip]- Lupa: split payment como modalidade de extinção — ineditismo frente à substituição tributária e à retenção na fonte
 > **A ideia em uma frase:** o split payment (art. 27, III) não cria mais uma hipótese de responsabilidade tributária de terceiro, como a substituição tributária do ICMS ou a retenção na fonte do ISS/IRRF — ele segrega, em tempo real, o valor do imposto já embutido no preço, no exato instante em que o dinheiro troca de mãos.
@@ -981,15 +1053,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
-- **Art. 36:** o adquirente contribuinte do **regime regular** <mark class="prova" style="background:rgba(0,170,170,0.28)">pode pagar o IBS e a CBS da operação se o pagamento ao fornecedor for feito por instrumento **que não permita a segregação** do split</mark>. §1º: a opção se exerce **exclusivamente** pelo recolhimento. §3º: o valor recolhido (I) só paga débitos ainda não extintos das respectivas operações; (II) o excedente é transferido ao contribuinte em até <mark>3 dias úteis</mark>. §4º: CGIBS e RFB criam mecanismo para o fornecedor **acompanhar** o recolhimento. *(Resumo LC 214 Tít. I, p. 51–52)*
+- **Art. 36:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o adquirente contribuinte do **regime regular** </mark><mark class="prova" style="background:rgba(0,170,170,0.28)">pode pagar o IBS e a CBS da operação se o pagamento ao fornecedor for feito por instrumento **que não permita a segregação** do split</mark>. §1º: a opção se exerce **exclusivamente** pelo recolhimento. §3º: o valor recolhido (I) só paga débitos ainda não extintos das respectivas operações; (II) o excedente é transferido ao contribuinte em até <mark>3 dias úteis</mark>. §4º: CGIBS e RFB criam mecanismo para o fornecedor **acompanhar** o recolhimento. *(Resumo LC 214 Tít. I, p. 51–52)*
 - **Art. 37:** o art. 29 (pagamento pelo contribuinte) aplica-se, no que couber, ao pagamento por aquele a quem a LC atribuir a condição de **responsável**. *(Resumo LC 214 Tít. I, p. 52)*
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q29 (gab. C · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q55 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q29 (gab. C · preliminar)
 > **Trecho usado:** "Art. 36: o adquirente contribuinte do regime regular pode pagar o IBS e a CBS da operação se o pagamento ao fornecedor for feito por instrumento que não permita a segregação do split"
-> **Como cobrou:** conceito — o item II é verdadeiro: "O adquirente de bens ou serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá optar por pagar o imposto incidente sobre a operação, caso o pagamento ao fornecedor seja efetuado por instrumento que não permita o split payment". O item I é falso: "a responsabilidade solidária impede a aplicação do split payment" (o art. 37 aplica ao responsável as regras do art. 29).
-> **Lastro:** PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
+> **Q55 (SEFAZ-GO, 2026) — como cobrou:** literalidade — a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação" (art. 36, §1º)
+> **Q29 (São Vicente, 2026) — como cobrou:** conceito — o item II é verdadeiro: "O adquirente de bens ou serviços que seja contribuinte do IBS e da CBS pelo regime regular poderá optar por pagar o imposto incidente sobre a operação, caso o pagamento ao fornecedor seja efetuado por instrumento que não permita o split payment". O item I é falso: "a responsabilidade solidária impede a aplicação do split payment" (o art. 37 aplica ao responsável as regras do art. 29).
+> **Lastro:** Q55: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]] · Q29: PDF p. 15 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q29]]
 
 
 ## Pagamento indevido ou a maior (art. 38)
@@ -1140,11 +1213,21 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Importações: incidência e bens imateriais e serviços (arts. 63 e 64)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
 
 - **Art. 63:** IBS e CBS **incidem sobre a importação** de bens ou serviços do exterior por PF, PJ ou entidade sem personalidade, ainda que **não inscrita** no regime regular, <mark>qualquer que seja a finalidade</mark>. *(Resumo LC 214 Tít. I, p. 69)*
-- **Art. 64:** é **importação** de serviço ou bem imaterial o fornecimento por residente ou domiciliado no exterior <mark>cujo consumo ocorra no País</mark>, ainda que realizado no exterior. §1º: há consumo no País se o local da operação for no País (art. 11, II a IX) ou, nos demais casos, se o adquirente ou destinatário tiver residência ou domicílio no País. §2º: também é importação de serviço a prestação por residente no exterior (I) **executada no País**; (II) relacionada a **bem imóvel ou móvel localizado no País**; (III) relacionada a bem móvel remetido ao exterior para execução do serviço que retorne ao País. §3º: consumo **simultâneo** no País e no exterior: só a parcela consumida no País é importação. *(Resumo LC 214 Tít. I, p. 69–70)*
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 64:** é **importação** de serviço ou bem imaterial</mark> o fornecimento por residente ou domiciliado no exterior <mark>cujo consumo ocorra no País</mark>, ainda que realizado no exterior. §1º: há consumo no País se o local da operação for no País (art. 11, II a IX) ou, nos demais casos, se o adquirente ou destinatário tiver residência ou domicílio no País. §2º: também é importação de serviço a prestação por residente no exterior (I) **executada no País**; (II) relacionada a **bem imóvel ou móvel localizado no País**; (III) relacionada a bem móvel remetido ao exterior para execução do serviço que retorne ao País. §3º: consumo **simultâneo** no País e no exterior: só a parcela consumida no País é importação. *(Resumo LC 214 Tít. I, p. 69–70)*
 - **§5º:** (I) o fato gerador ocorre no momento do art. 10; (II) base = valor da operação (art. 12); (III) as **alíquotas** são as do fornecimento do mesmo bem ou serviço no País; (IV) o local é o da operação (art. 11, II a IX) ou o domicílio principal do adquirente ou destinatário; (V) o **adquirente é contribuinte** (IMPORTANTE); (VI) se o adquirente for do exterior, o **destinatário** é o contribuinte; (VII) o adquirente do regime regular apropria crédito (arts. 47 a 56); (VIII) o fornecedor no exterior é **responsável solidário**; (IX) as **plataformas digitais**, ainda que no exterior, respondem pelas importações realizadas por seu intermédio. *(Resumo LC 214 Tít. I, p. 70–71)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q56 (gab. C · preliminar)
+> **Trecho usado:** "Art. 64: é importação de serviço ou bem imaterial o fornecimento por residente ou domiciliado no exterior cujo consumo ocorra no País, ainda que realizado…"
+> **Como cobrou:** conceito — fato gerador na importação; a certa é "(C) considera-se importação de serviço ou de bem imaterial, inclusive direitos, o fornecimento realizado por residente ou domiciliado no exterior, cujo consumo ocorra no País, ainda que o fornecimento seja realizado no exterior"; a (B) põe o fornecedor no exterior como contribuinte
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q56]]
+
+> [!tip]- Lupa de prova: Importações: incidência e bens imateriais
+> **O padrão:** a pergunta pede a regra de importação de serviço e as erradas mexem no fato gerador, no contribuinte e na base de cálculo. É um tema em que você já errou o critério de "consumo no País" (LC 227). (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "no momento do pagamento da compra"; (B) "será o fornecedor no exterior"; (D) base com "excluídos [...] Imposto de Importação, Imposto Seletivo".
+> **Como resolver:** art. 64: fornecimento por residente no exterior com consumo no País; o adquirente é o contribuinte (§5º); a base inclui II e IS e exclui IPI, ICMS e ISS.
 
 
 ## Importação de bens materiais (arts. 65 a 78)
@@ -1160,9 +1243,9 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Exportações (arts. 79 a 83)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-27
 
-- **Art. 79:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são **imunes** as exportações de bens e serviços</mark>, assegurados ao exportador a apropriação e utilização dos **créditos** das suas aquisições, observadas as vedações dos arts. 49 e 51. **Art. 80 (IMPORTANTE):** é exportação de serviço ou bem imaterial o fornecimento **para residente ou domiciliado no exterior e consumo no exterior**. *(Resumo LC 214 Tít. I, p. 78)*
+- **Art. 79:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são **imunes** as exportações de bens e serviços</mark>, assegurados ao exportador a apropriação e utilização dos **créditos** das suas aquisições, observadas as vedações dos arts. 49 e 51. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 80 (IMPORTANTE):** é exportação de serviço ou bem imaterial</mark> o fornecimento **para residente ou domiciliado no exterior e consumo no exterior**. *(Resumo LC 214 Tít. I, p. 78)*
 - **§1º — também é exportação:** (I) o serviço para residente no exterior relacionado a **imóvel no exterior** ou a **bem móvel que ingresse no País para o serviço e retorne** ao exterior; (II) os bens e serviços **vinculados direta e exclusivamente** à exportação de bens materiais (comissão de agente, seguro de cargas, despacho aduaneiro, armazenagem, transporte de cargas, manuseio de cargas e de contêineres, unitização, consolidação documental, agenciamento, remessas expressas, pesagem e medição, refrigeração, arrendamento ou locação de contêineres, instalação e montagem e treinamento para uso de mercadorias exportadas). §1º-A: há **consumo no exterior** se o local da operação não for no País ou, nos demais casos, se adquirente e destinatário forem residentes no exterior. *(Resumo LC 214 Tít. I, p. 78–79)*
 - §4º: quem não promover a exportação dos bens do §1º, II, **recolhe** IBS e CBS com juros e multa de mora desde a operação, como responsável. §5º: fornecimento **simultâneo** no País e no exterior: só a parcela executada ou consumida no exterior é exportação. *(Resumo LC 214 Tít. I, p. 79)*
 - **Exportação de bens materiais sem saída do território (art. 81):** a imunidade alcança os bens (I) totalmente incorporados a bem **temporariamente no País** de propriedade do comprador estrangeiro; (II) entregues a órgão público em **licitação internacional**; (III) entregues ao **Ministério da Defesa** para produto de defesa nacional, por acordo internacional; (IV) entregues a empresa autorizada a operar **loja franca**; (V) **aeronave** industrializada no País vendida a empresa no exterior e entregue a fornecedor de transporte aéreo regular no País; (VI) entregues para incorporação a **embarcação ou plataforma** em construção ou conversão contratada por empresa no exterior, para petróleo e gás; (VII) destinados **exclusivamente** a exploração e produção de petróleo e gás, vendidos a empresa no exterior. *(Resumo LC 214 Tít. I, p. 80)*
@@ -1176,6 +1259,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "Art. 79: são imunes as exportações de bens e serviços, assegurados ao exportador a apropriação e utilização dos créditos das suas aquisições"
 > **Como cobrou:** troca de termo — pergunta como as exportações de bens e serviços são tratadas em relação ao IBS e à CBS; a certa é "(C) imunes em relação ao IBS e a CBS." As erradas trocam o regime: "isentas" (D), "tributadas somente pela CBS" (A), "tributadas somente pelo IBS" (B) e "tributadas pelo IBS e a CBS" (E).
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q123]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q60 (gab. B · preliminar)
+> **Trecho usado:** "Art. 80 (IMPORTANTE): é exportação de serviço ou bem imaterial o fornecimento para residente ou domiciliado no exterior e consumo no exterior. *(Resumo LC 214…"
+> **Como cobrou:** troca de termo — exportação de bens e serviços; a certa é "(B) considera-se exportação de serviço ou de bem imaterial, inclusive direitos, o fornecimento para residente ou domiciliado no exterior e consumo no exterior"; a (C) trata a venda a comercial exportadora como imunidade (é suspensão) e a (E) estende ao todo o fornecimento simultâneo
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q60]]
+
+> [!tip]- Lupa de prova: Exportações (arts. 79 a 83)
+> **O padrão:** as alternativas trocam o regime (imunidade, suspensão) e o alcance (parcela × todo). (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (C) "não incide o IBS e a CBS, pois tal operação se encontra albergada pela imunidade constitucional" e (E) "o fornecimento, como um todo, será considerado exportação".
+> **Como resolver:** art. 80: residente no exterior e consumo no exterior; art. 82: suspensão na venda com fim específico de exportação a comercial exportadora; no fornecimento simultâneo só a parcela do exterior é exportação (§5º).
 
 > [!tip]- Lupa de prova: Exportação: imune, não isenta
 > **O padrão:** a errada mais tentadora troca "imunes" por "isentas". (padrão de 1 prova, não confirmado)

@@ -272,8 +272,13 @@ P(A∩B∩C) = 0,6 × 0,4 × 0,3 = 0,072 = 7,2%
 ⚠️ Somar P(A) + P(B) conta a interseção duas vezes; por isso se subtrai P(A∩B) uma vez. Esquecer o desconto é a pegadinha clássica.
 
 Dois casos particulares:
-- **Mutuamente excludentes** (A∩B = ∅, não ocorrem juntos): P(A∩B) = 0, então P(A∪B) = P(A) + P(B).
+- **<mark class="prova" style="background:rgba(0,170,170,0.28)">Mutuamente excludentes** (A∩B = ∅, não ocorrem juntos)</mark>: P(A∩B) = 0, então P(A∪B) = P(A) + P(B).
 - **Independentes**: P(A∩B) = P(A) × P(B), então P(A∪B) = P(A) + P(B) − P(A)×P(B).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q14 (gab. C · preliminar)
+> **Trecho usado:** "Mutuamente excludentes (A∩B = ∅, não ocorrem juntos): P(A∩B) = 0, então P(A∪B) = P(A) + P(B)."
+> **Como cobrou:** cálculo — A e B disjuntos, P(A∪C) = 2/3, P(B∪C) = 3/4 e P(A∪B∪C) = 11/12; a certa é "(C) 1/2"
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q14]]
 
 Exemplo (dado): A = número par = {2, 4, 6}; B = número maior que 3 = {4, 5, 6}. A∩B = {4, 6}.
 P(A∪B) = 3/6 + 3/6 − 2/6 = 4/6 = 2/3
@@ -296,7 +301,17 @@ Ver [[#Probabilidade da Intersecção]] (cálculo de P(A∩B)) e [[#Eventos Inde
 ## Teorema da Probabilidade Total
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
 
-Serve para achar a probabilidade de um evento A quando ele pode acontecer por **caminhos diferentes**, cada um com a sua probabilidade.
+Serve para achar a probabilidade de um evento A <mark class="prova" style="background:rgba(0,170,170,0.28)">quando ele pode acontecer por **caminhos diferentes**</mark>, cada um com a sua probabilidade.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q15 (gab. A · preliminar)
+> **Trecho usado:** "quando ele pode acontecer por caminhos diferentes, cada um com a sua probabilidade."
+> **Como cobrou:** cálculo — árvore de chuva, trânsito e atraso; a certa é "(A) 11/48" (1/3·3/8 + 2/3·5/32)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q15]]
+
+> [!tip]- Lupa de prova: Teorema da Probabilidade Total
+> **O padrão:** o enunciado dá probabilidades condicionais em quatro caminhos (chuva e trânsito, chuva sem trânsito, sem chuva com trânsito, sem chuva sem trânsito). (padrão de 1 prova, não confirmado)
+> **A armadilha:** as erradas vêm de somar só dois caminhos ou de esquecer o peso de cada ramo (1/3 e 2/3); a de 7/48 e a de 13/48 são parciais.
+> **Como resolver:** monte uma linha por caminho (probabilidade do ramo × probabilidade condicional) e some; confira que os pesos do ramo somam 1.
 
 **Condição:** os eventos B₁, B₂, …, Bₙ formam uma **partição** do espaço amostral: são mutuamente excludentes e juntos cobrem tudo, então **P(B₁) + … + P(Bₙ) = 1**.
 
@@ -368,7 +383,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 ---
 
 # Distribuições Contínuas
-- [ ] status [dom:: 0] [peso:: 9.9]
+- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 1]
 
 *Fonte: Estratégia Concursos, "Resumo das Variáveis Aleatórias Contínuas" (ISS-BH).*
 
@@ -376,7 +391,12 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 **Uniforme contínua:** f(x) = 1/(b-a) para a≤x≤b (densidade constante — mesma "altura" em todo o intervalo). E(X) = (a+b)/2, V(X) = (b-a)²/12. Probabilidade de um sub-intervalo = proporção do comprimento (ex.: X uniforme em [0,50], P(X>20) = 30/50 = 0,6).
 
-**Exponencial:** f(x) = λ·e^(-λx), x≥0; F(x) = 1 - e^(-λx) (função acumulada). E(X) = 1/λ, V(X) = 1/λ². Modela **tempo até o próximo evento** (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o **tempo entre eventos** segue Exponencial(λ) — mesma taxa λ, duas perguntas diferentes (quantos eventos × quanto tempo até o próximo).
+**Exponencial:** f(x) = λ·e^(-λx), x≥0; F(x) = 1 - e^(-λx) (função acumulada). E(X) = 1/λ, V(X) = 1/λ². <mark class="prova" style="background:rgba(0,170,170,0.28)">Modela **tempo até o próximo evento**</mark> (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o **tempo entre eventos** segue Exponencial(λ) — mesma taxa λ, duas perguntas diferentes (quantos eventos × quanto tempo até o próximo).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q11 (gab. E · preliminar)
+> **Trecho usado:** "Modela tempo até o próximo evento (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o…"
+> **Como cobrou:** conceito — componente que já funciona 500 horas, com vida exponencial; a certa é "(E) é exatamente a mesma, pois a distribuição assume que a chance de falha futura não depende do tempo que já passou". A nota traz a exponencial (tempo até o próximo evento), não a falta de memória; as erradas falam em tempo máximo fixo (A), desgaste (C) e qualidade (D)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q11]]
 
 **Normal (Gaussiana):** a distribuição contínua mais cobrada em prova. Simétrica em torno da média μ, parametrizada por μ e σ² (ou σ).
 
@@ -397,7 +417,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Amostragem e Intervalos de Confiança
-- [ ] status [dom:: 0] [peso:: 7.6]
+- [ ] status [dom:: 0] [peso:: 7.6] [prova:: 1]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -411,7 +431,12 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 - σ **conhecido** (ou n≥30, usando s no lugar de σ pelo TCL): **IC = x̄ ± z_(α/2) · (σ/√n)**
 - σ **desconhecido** e n<30 (população normal): **IC = x̄ ± t_(α/2, n-1) · (s/√n)**, com n-1 graus de liberdade
 
-**Margem de erro** = a metade do intervalo = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Margem de erro** = a metade do intervalo</mark> = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar)
+> **Trecho usado:** "Margem de erro = a metade do intervalo = z_(α/2)·(σ/√n) (ou o termo equivalente com t)."
+> **Como cobrou:** cálculo — menor tamanho de amostra para estimar uma proporção com erro menor que 2% e confiança de 90% (Z = 1,64); a certa é "(D) 1681" (n = z²·p(1−p)/e² com p = 0,5). A nota traz a margem de erro, não o isolamento do n
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q12]]
 
 **IC para proporção:** p̂ ± z_(α/2) · √[p̂(1-p̂)/n]
 
@@ -431,7 +456,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Testes de Hipóteses
-- [ ] status [dom:: 0] [peso:: 9.9]
+- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 1]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Teste de Hipóteses" (ISS-BH) — seção nova, era o principal ponto de dificuldade relatado.*
 
@@ -461,7 +486,12 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 | **Não rejeitar H0** | decisão correta | Erro Tipo II (β) |
 
 **α (nível de significância)** = P(erro tipo I) = probabilidade de rejeitar H0 sendo ela verdadeira. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
-**β** = P(erro tipo II) = probabilidade de não rejeitar H0 sendo ela falsa. **Potência do teste = 1-β** = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
+**β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. **Potência do teste = 1-β** = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q16 (gab. C · preliminar)
+> **Trecho usado:** "probabilidade de não rejeitar H0 sendo ela falsa. Potência do teste = 1-β = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa."
+> **Como cobrou:** cálculo — erro tipo II de um teste (rejeita H0: p = 1/2 com 3 caras ou 3 coroas) quando p = 2/3; a certa é "(C) 2/3" (β = 1 − 1/3)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q16]]
 
 ⚠️ α e β **não** têm relação direta simples (não somam 1) — para n fixo, reduzir um tende a aumentar o outro; a forma de reduzir os dois ao mesmo tempo é **aumentar o tamanho da amostra**.
 

@@ -19,6 +19,7 @@ Dúvidas respondidas, por matéria:
 - [[ERRO DIREITO FINANCEIRO#💭 Dúvidas respondidas|Direito Financeiro]]
 - [[ERRO CONTABILIDADE GERAL#💭 Dúvidas respondidas|Contabilidade Geral]]
 - [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS#💭 Dúvidas respondidas|Legislação Municipal de Santos (ISS Santos)]]
+- [[ERRO DIREITO CONSTITUCIONAL DE SANTOS#💭 Dúvidas respondidas|Direito Constitucional de Santos (ISS Santos)]]
 - [[ERRO ESTATÍSTICA#💭 Dúvidas respondidas|Estatística]]
 - [[ERRO RACIOCÍNIO LÓGICO#💭 Dúvidas respondidas|Raciocínio Lógico]]
 - [[ERRO PORTUGUÊS#💭 Dúvidas respondidas|Português]]

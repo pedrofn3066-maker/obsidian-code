@@ -69,7 +69,7 @@ De qualquer forma, não é matéria separada de LTE: é a mesma matéria em outr
 
 # Bloco A:  
 ## Conceito de Tributo;   
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-22
+- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?indice=1&materia=3680)
 
 **O poder público tem o dever de lançar e cobrar o tributo devido, não há análise de conveniência e de oportunidade, não há discricionariedade.**
@@ -82,6 +82,11 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 > Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
 > I - a denominação e demais características formais adotadas pela lei;
 > II - a destinação legal do produto da sua arrecadação.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q43 (gab. A · preliminar)
+> **Trecho usado:** "Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:"
+> **Como cobrou:** conceito — "ICMS-Circulação Única" sobre a propriedade de relógios de luxo; a certa é "(A) referido Estado não poderia criar esse imposto, pois o fato de ele ser denominado ICMS-Circulação Única não reflete a verdadeira natureza jurídica desse tributo"
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q43]]
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Classificação dos Tributos;]] e [[P2 - Direito Tributário#Espécies de Tributos;]]: onde a nota classifica e lista as espécies; o art. 4º (natureza pelo fato gerador, não pelo nome nem pela destinação) é o critério que separa uma da outra.
@@ -1035,7 +1040,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 > [!quote]- Texto literal: Art. 113, Art. 115, Art. 116 e Art. 117 (CTN Guruja, p. 45–47)
 > Art. 113 A obrigação tributária é principal ou acessória.
 >
-> § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
+> § 1º A obrigação principal <mark style="background:#fff88f">surge com a ocorrência do fato gerador</mark>, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
 >
 > § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interesse da arrecadação ou da fiscalização dos tributos.
 >
@@ -1321,7 +1326,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 0] [peso:: 3] [prova:: 5] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 6] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
@@ -1434,6 +1439,11 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 >
 > § 4º Se a lei não fixar prazo à homologação, será ele de 5 (cinco) anos, a contar da ocorrência do fato gerador; expirado esse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, salvo se comprovada a ocorrência de dolo, fraude ou simulação.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar)
+> **Trecho usado:** "§ 4º Se a lei não fixar prazo à homologação, será ele de 5 (cinco) anos, a contar da ocorrência do fato gerador; expirado esse…"
+> **Como cobrou:** cálculo — o item III (erro na base de cálculo, valor devidamente escriturado e pago a menor) já estava decaído em maio de 2025 pelo art. 150, §4º; a certa é "(D) I e II"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
+
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]]: o lançamento no ICMS da Bahia.
 
@@ -1480,6 +1490,16 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 | Conteúdo da lei | prazo de duração; condições para a concessão individual; informações complementares: tributos abrangidos, número de prestações e vencimentos (a lei pode delegar à autoridade), garantias a prestar (se individual) |
 | Créditos abrangidos | definitivamente constituídos na data da lei **ou** com lançamento já iniciado por ato regularmente notificado |
 | Não se aplica | dolo, fraude ou simulação |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q38 (gab. E · preliminar)
+> **Trecho usado:** "Créditos abrangidos | definitivamente constituídos na data da lei ou com lançamento já iniciado por ato regularmente notificado"
+> **Como cobrou:** conceito — moratória geral e individual sobre infrações já lançadas e denunciadas espontaneamente; a certa é "(E) a moratória concedida não alcançará as infrações que foram objeto de lançamento de ofício, seguido de processo administrativo tributário, nem aquelas objeto de denúncia espontânea"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
+
+> [!tip]- Lupa de prova: Moratória (arts. 152 a 155)
+> **O padrão:** o enunciado põe datas de decisão definitiva (maio e outubro de 2025), de denúncia (maio), de depósito (julho) e de lei (setembro) para decidir o que a moratória alcança. Há recurso público pedindo anulação. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) inclui a infração com simulação; (A), (C) e (D) erram sobre a denúncia espontânea.
+> **Como resolver:** art. 154: abrange créditos definitivamente constituídos à data da lei ou com lançamento já iniciado por ato notificado, e não aproveita dolo, fraude ou simulação.
 
 ⚠️ **Moratória individual não gera direito adquirido.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Revogação de ofício se o beneficiado não satisfazia ou deixou de satisfazer as condições ou requisitos</mark>:
 
@@ -1713,12 +1733,18 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito; ou data em que se tornar definitiva a decisão que anulou o lançamento anterior por **vício formal**; antecipação da contagem: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
 | Interrupção | — | despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial |
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial)
 > **Trecho usado:** "Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito | constituição definitiva"
+> **Q40 (SEFAZ-GO, 2026) — como cobrou:** cálculo — três infrações do mesmo dia (06/02/2020) com fiscalização em maio de 2025; a certa é "(D) I e II" (sem pagamento e com simulação vale o art. 173, I; o pagamento a menor sem dolo já decaiu pelo art. 150, §4º)
 > **Q66 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(C) A Fazenda Pública dispõe de novo prazo de cinco anos para efetuar o lançamento, contado da data em que se tornar definitiva a decisão que anulou o lançamento anterior por vício formal"; a "(B)" usa o termo do inciso I ("primeiro dia do exercício seguinte") e a "(E)" estende a regra "indistintamente aos vícios formais e materiais".
 > **Q25 — como cobrou:** troca de termo — o item IV diz que "a prescrição se inicia a partir do ajuizamento da execução" (falso). Gab. C: "A sentença I é verdadeira e a sentença IV é falsa".
 > **Q35 — como cobrou:** cálculo — ISSQN de janeiro de 2019, AIIM lavrado em março de 2024. O item (2) afirma decadência "pois o lançamento do AIIM ocorreu após o prazo legal de cinco anos"; a soma do gabarito (12 = 4 + 8) o deixa fora.
-> **Lastro:** Q66: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q66]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+> **Lastro:** Q40: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · Q66: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q66]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+
+> [!tip]- Lupa de prova: Decadência e prescrição
+> **O padrão:** os três itens têm a mesma data do fato gerador e mudam o pagamento antecipado e o dolo. (4 provas já absorvidas no mesmo heading)
+> **A armadilha:** (E) "I e III" e (A) "II e III" tratam a III (pago a menor, sem dolo) como lançável; (B) e (C) tratam só um item como lançável.
+> **Como resolver:** conte 5 anos do fato gerador (150, §4º) se houve pagamento antecipado sem dolo, fraude ou simulação; sem pagamento ou com dolo, fraude ou simulação, conte do 1º dia do exercício seguinte (173, I).
 
 > [!tip]- Lupa de prova: Decadência e prescrição: o marco inicial
 > **O padrão:** as duas questões não perguntam o prazo (é de 5 anos nos dois), perguntam de onde ele começa a contar. (padrão de 1 prova, não confirmado)
@@ -2718,7 +2744,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > VI - caso a opção seja indeferida por pendências impeditivas do ingresso no Simples Nacional, o contribuinte poderá regularizá-las no prazo de até 30 (trinta) dias contados a partir da data de inscrição no CNPJ. (2025)
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
@@ -2892,7 +2918,7 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 - **Exceções do §1º** *(p. 19)*: os incisos V e VIII não se aplicam a participações em cooperativas de crédito, centrais de compras, bolsas de subcontratação, consórcio e SPE (arts. 50 e 56 da LC 123), associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos que tenham como objetivo social a defesa exclusiva dos interesses econômicos das ME e EPP.
 - **§2º** *(p. 20)*: as vedações não se aplicam à PJ que se dedica exclusivamente à atividade tributada na forma do art. 25 (ou a ela em conjunto com atividade não vedada) nem à prestação de outros serviços não vedados expressamente.
 - **Cessão ou locação de mão de obra** *(inciso XXI e §3º, p. 20)*: é a atividade do art. 112, §1º; a vedação <mark>não se aplica</mark> às atividades das alíneas "a" a "c" do inciso XI do art. 5º (construção, vigilância/limpeza/conservação e advocacia).
-- **Transporte intermunicipal e interestadual de passageiros** *(inciso XVI e §§4º e 5º, p. 20–21)*: a vedação tem exceções para a modalidade <mark>fluvial</mark> e, nas demais, para o transporte <mark>urbano ou metropolitano</mark> (entre Municípios limítrofes ou em trajetos de regiões metropolitanas, aglomerações urbanas e microrregiões, como serviço público de transporte coletivo) e para o <mark>fretamento contínuo</mark> de estudantes ou trabalhadores em área metropolitana (contrato escrito, documento fiscal, número determinado de viagens, destino único e usuários definidos).
+- **<mark class="prova" style="background:rgba(0,170,170,0.28)">Transporte intermunicipal e interestadual de passageiros</mark>** *(inciso XVI e §§4º e 5º, p. 20–21)*: a vedação tem exceções para a modalidade <mark>fluvial</mark> e, nas demais, para o transporte <mark>urbano ou metropolitano</mark> (entre Municípios limítrofes ou em trajetos de regiões metropolitanas, aglomerações urbanas e microrregiões, como serviço público de transporte coletivo) e para o <mark>fretamento contínuo</mark> de estudantes ou trabalhadores em área metropolitana (contrato escrito, documento fiscal, número determinado de viagens, destino único e usuários definidos).
 - **Receita do ano anterior à opção** *(§6º, p. 21)*: para o inciso I, não compõem a receita bruta os valores destacados a título de <mark>IPI</mark> e os devidos a título de <mark>ICMS retido por ST</mark> pelo contribuinte substituto.
 
 > [!quote]- Texto literal: Art. 15 (Res. CGSN 140, p. 18–21)
@@ -2962,6 +2988,21 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > **Trecho usado:** "XII - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos"
 > **Como cobrou:** rol — pede o que "não condiz": "(D) as microempresas ou empresas de pequeno porte que explorem os serviços de assessoria creditícia, gestão de crédito, seleção de riscos podem optar pelo regime simplificado desde que atuem exclusivamente de forma virtual". A atividade é vedada, sem exceção pelo meio virtual.
 > **Lastro:** PDF p. 6 · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q39 (gab. C · preliminar)
+> **Trecho usado:** "Transporte intermunicipal e interestadual de passageiros *(inciso XVI e §§4º e 5º, p. 20–21)*: a vedação tem exceções para a modalidade fluvial e, nas demais,…"
+> **Como cobrou:** conceito — a mesma questão: a vedação do transporte intermunicipal e interestadual de passageiros (inciso XVI e §§ 4º e 5º) deixa só o transporte intramunicipal e o fluvial
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q39 (gab. C · preliminar)
+> **Trecho usado:** "XIII - que possua titular ou sócio domiciliado no exterior; (2025)"
+> **Como cobrou:** conceito — irmãos domiciliados no exterior querem abrir empresa de transporte de passageiros; a certa é "(C) depois de terem transferido os domicílios de ambos para o Brasil, e se a empresa prestar serviço de transporte intramunicipal de passageiros"; a (B) e a (D) bastam um sócio
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
+
+> [!tip]- Lupa de prova: Dos Tributos e Contribuições (arts. 12 a 41
+> **O padrão:** o enunciado mistura o domicílio dos sócios com o tipo de transporte (intramunicipal, intermunicipal, interestadual; fluvial ou rodoviário). (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (B) e (D) "se pelo menos um dos irmãos transferir seu domicílio"; (A) e (E) mantêm o transporte rodoviário intermunicipal e interestadual.
+> **Como resolver:** sócio domiciliado no exterior veda a empresa (todos precisam estar no país); o transporte intermunicipal e interestadual de passageiros é vedado salvo fluvial ou urbano/metropolitano; o intramunicipal pode.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: onde a nota lista as causas de suspensão da exigibilidade (art. 151 do CTN); o inciso XV só veda o débito cuja exigibilidade **não** está suspensa.
@@ -4468,7 +4509,7 @@ A base de cálculo do imposto é o **preço do serviço.**
 
 **⚠️Preste bastante atenção aqui!**
 
-§ 1 o   O imposto **não será objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros**, **inclusive de redução de base de cálculo ou de crédito presumido ou outorgado**, ou sob qualquer outra forma que resulte, **direta ou indiretamente**, em **carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no  caput** , **exceto** **para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa a esta Lei Complementar.** 
+§ 1 o   O imposto <mark style="background:#fff88f">**não será objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros**</mark>, **inclusive de redução de base de cálculo ou de crédito presumido ou outorgado**, ou sob qualquer outra forma que resulte, **direta ou indiretamente**, em **carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no  caput** , <span class="g-cond">**exceto**</span> **para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa a esta Lei Complementar.** 
 
 7.02 - Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos 
 
@@ -4743,7 +4784,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 
 ## Planejamento Tributário: Elisão, Evasão e Elusão Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 3.5] [peso:: 3] ✅ 2026-10-02
 
 **Art. 116, Parágrafo único do CTN:**
 "Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, **observados os procedimentos a serem estabelecidos em lei %%ordinária%%**."
@@ -4810,7 +4851,7 @@ A dívida regularmente inscrita goza de <mark class="prova" style="background:rg
 💡 A presunção relativa admite prova em contrário, cabendo ao sujeito passivo apresentar provas inequívocas que afastem a certeza ou liquidez do crédito.
 
 #### 1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [x] status [dom:: 3.5] [peso:: 3] [prova:: 1] ✅ 2026-10-02
 
 O CTN estabelece os **requisitos obrigatórios** que devem constar no termo de inscrição da dívida ativa, conforme o art. 202:
 
@@ -4836,7 +4877,7 @@ O CTN estabelece os **requisitos obrigatórios** que devem constar no termo de i
 ⚠️ A omissão ou erro nos requisitos acima são causas de **nulidade da inscrição** e do processo de cobrança dela decorrente, conforme o art. 203 do CTN.
 
 #### 1.2.3. Substituição da CDA
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 4] [peso:: 3] [prova:: 2] ✅ 2026-10-02
 
 Segundo a **Súmula 392 do STJ**: _“<mark class="prova" style="background:rgba(0,170,170,0.28)">a Fazenda Pública pode substituir a certidão de dívida ativa (CDA) até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução</mark>”_.
 
