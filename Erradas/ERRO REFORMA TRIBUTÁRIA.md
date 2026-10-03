@@ -23,6 +23,8 @@ tags:
 - **Livro do ITCMD (arts. 146 a 159 da LC nº 227/2026) — 6/6 erros do caderno C04 RETRI Expert ISS/Santos (28/09/2026):** ponto cego de **conteúdo**, não de comportamento (3 erros marcaram Certo devendo ser Errado, 3 marcaram Errado devendo ser Certo — sem viés de direção). Assunto novo, ainda ausente de `MATERIAS/P2 - Reforma Tributária.md`: imunidade/não incidência (arts. 149-150 — fideicomisso, usufruto), momento do fato gerador (art. 151), base de cálculo em bem financiado/consorciado com ou sem seguro prestamista (art. 153) e competência sobre bens móveis por domicílio, inclusive pluralidade (art. 159).
 - **Fiscalização e Lançamento de Ofício (arts. 324 a 341 da LC nº 214/2025) — 5/7 erros do caderno C06 RETRI Ninja (29/09/2026):** ponto cego de **conteúdo**. Quem fiscaliza/lança cada tributo (CBS = União; IBS = Estados, DF e Municípios, art. 324); os quatro convênios/regras da administração (art. 325 provas e contraditório, art. 326 fiscalização de pequeno valor, art. 327 julgamento entre Ministério da Fazenda e Comitê Gestor, art. 330 auto de infração com o ente só no IBS); REF (art. 340, § 2º); e o rol do art. 335 (saldo **credor** × devedor; prova idônea afasta o inciso VII). Os arts. 324, 325, 330 e 338 a 340 ainda não estão no cofre.
 - **Padrão comportamental confirmado (C06, 29/09/2026):** 3 dos 7 erros foram marcar Errado em item que era cópia literal (art. 335, § 1º; art. 340, § 2º; art. 420, § 1º) — a mesma desconfiança de item longo e específico já registrada acima. Nos outros 4 (art. 324, art. 330, saldo devedor, valor recuperável) havia troca real de termo.
+- **Padrão comportamental confirmado (C07, 03/10/2026):** 3 dos 9 erros (art. 138, insumos agropecuários; art. 192, § 7º, derivativos; art. 200, II, "a", garantia) foram marcar Errado em item que era cópia literal do dispositivo, de novo. Os outros 6 foram o inverso: marcar Certo em item com **um único termo trocado** (prazo de 2 para 4 anos; ato conjunto a cada 120 dias para ato isolado semestral; pagamento para ato; locador para locatário; mensal para anual, com negativo trocado por positivo; vedada para permitida). Nos dois sentidos, o que decidia o item estava em uma palavra só.
+- **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
 
 ---
 
@@ -1647,3 +1649,274 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1416`, `:1474`, `:355-359`, `:1201` · internet: [Conjur, 28/11/2024](https://www.conjur.com.br/2024-nov-28/imposto-seletivo-ipi-e-o-diferencial-competitivo-da-zfm-na-reforma-tributaria/) (razão: evitar tributação cumulativa) · [Andrade, RDTA v. 56, IBDT 2024](https://revista.ibdt.org.br/index.php/RDTA/article/download/2523/2299) (troca IPI → IS; IPI-ZFM; arts. 40 e 92-A) · [STF, RE 592.891 e 596.614](https://www.sedep.com.br/noticias/stf-reconhece-direito-a-creditamento-de-ipi-de-insumos-da-zona-franca-de-manaus/) (fonte secundária; o portal do STF não abriu) · o Planalto não abriu
 >
 > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q20 (gab. C, preliminar) cobrou a competência para criar o imposto seletivo (art. 153, VIII) e a IBAM 2026 Guarulhos Q119 (gab. A, preliminar) a sua finalidade; nenhuma das 9 provas cobrou a convivência com o IPI (ADCT, art. 126, III, b) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q119]]
+
+### 03/10
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3320461) — Redução de 60% para insumos agropecuários e aquícolas do Anexo IX (art. 138)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> Ficam reduzidas em 60% as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos insumos agropecuários e aquícolas relacionados no Anexo IX desta Lei Complementar.
+>
+> (C) <mark style="background:#affad1">Certo</mark>
+> (E) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — Certo
+> > **Art. 138:** as alíquotas do IBS e da CBS ficam <mark style="background:#fff88f">reduzidas em <span class="g-num">60%</span></mark> no fornecimento dos insumos agropecuários e aquícolas <span class="g-cond">relacionados no Anexo IX</span>, com a especificação das classificações NCM/SH e NBS.
+> >
+> > O item é cópia do artigo. O que importa é a limitação: **não são todos** os insumos agropecuários e aquícolas, só os listados no Anexo IX (decorar o número do anexo não é necessário).
+>
+> > [!quote]- 📜 Texto literal — art. 138, LC 214/2025
+> > "Art. 138. Ficam reduzidas em <span class="g-num">60% (sessenta por cento)</span> as alíquotas do IBS e da CBS incidentes sobre o fornecimento dos insumos agropecuários e aquícolas <span class="g-cond">relacionados no Anexo IX</span> desta Lei Complementar, com a especificação das respectivas classificações da NCM/SH e da NBS."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)]] — o cofre traz a base constitucional (redução de <span class="g-num">60%</span> para "insumos agropecuários e aquícolas", item 11 da tabela do § 1º). O art. 138 da LC 214 e o Anexo IX **não estão no cofre** (entraram pelo comentário do TEC); nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 138 e Anexo IX) · cofre `MATERIAS/P2 - Reforma Tributária.md:1378-1387` · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3325879) — Alíquota zero em automóvel para taxista: intervalo de 2 anos (arts. 149 e 152)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> As reduções de alíquotas incidentes sobre a venda de automóveis de passageiros poderão ser usufruídas, na hipótese de aquisição por taxistas, em intervalos não inferiores a 4 anos.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 152, I:** na aquisição por motorista profissional de táxi (art. 149, I), a alíquota zero pode ser usufruída <mark style="background:#fff88f">em intervalos não inferiores a <span class="g-prazo">2 anos</span></mark>, e não 4.
+> >
+> > **(C)** troca o prazo: <span class="g-num">4</span> no lugar de <span class="g-prazo">2 anos</span>.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O número **4** já aparece no art. 149 como exigência do veículo ("no mínimo, 4 (quatro) portas"). O item o desloca para o intervalo entre as compras.
+>
+> > [!quote]- 📜 Texto literal — arts. 149, I e 152, I, LC 214/2025
+> > "Art. 149. Ficam reduzidas a zero as alíquotas do IBS e da CBS incidentes sobre a venda de automóveis de passageiros de fabricação nacional de, no mínimo, <span class="g-num">4 (quatro) portas</span>, inclusive a de acesso ao bagageiro, quando adquiridos por: I - motoristas profissionais que exerçam, comprovadamente, em automóvel de sua propriedade, atividade de condutor autônomo de passageiros, na condição de titular de autorização, permissão ou concessão do poder público, e que destinem o automóvel à utilização na categoria de aluguel (táxi); [...]"
+> >
+> > "Art. 152. As reduções de alíquotas de que trata o art. 149 desta Lei Complementar poderão ser usufruídas: I - na hipótese do inciso I do caput do art. 149 desta Lei Complementar, <mark style="background:#fff88f">em intervalos não inferiores a <span class="g-prazo">2 (dois) anos</span></mark>; [...]"
+>
+> > [!info] 🔗 Na matéria
+> > **Não está no cofre** (a busca por táxi só achou outro assunto, uma questão de ISS): os arts. 149 e 152 da LC 214 entraram pelo comentário do TEC; nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, arts. 149 e 152, I) · (não conferi se a LC 227/2026 alterou os dispositivos)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #4133758) — Lista de medicamentos com alíquota zero: ato conjunto a cada 120 dias (art. 146, § 3º)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> A relação dos medicamentos beneficiados com a alíquota zero do IBS e da CBS em razão do seu registro sanitário ou por constituírem soros e vacinas deve ser divulgada semestralmente por ato isolado do Ministério da Saúde, cabendo aos órgãos fazendários a mera conferência formal dos itens listados.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 146, § 3º:** a lista é divulgada por <mark style="background:#fff88f">ato conjunto do <span class="g-comp">Ministério da Fazenda e do CGIBS</span>, <span class="g-cond">ouvido</span> o Ministério da Saúde</mark>, a cada <span class="g-prazo">120 dias</span>.
+> >
+> > O item erra em três pontos de uma vez (veja o quadro): quem edita, a periodicidade e o papel do Ministério da Saúde.
+>
+> > [!example]- 🧩 Quadro
+> > | | O item diz | A lei diz (art. 146, § 3º) |
+> > | --- | --- | --- |
+> > | Quem divulga | ato **isolado** do Ministério da Saúde | ato <span class="g-comp">conjunto</span> do Ministério da Fazenda e do CGIBS |
+> > | Papel do Ministério da Saúde | edita | só é <span class="g-cond">ouvido</span> |
+> > | Periodicidade | <span class="g-prazo">semestral</span> (180 dias) | <span class="g-prazo">a cada 120 dias</span> |
+> > | Órgãos fazendários | "mera conferência formal" | coeditam o ato |
+>
+> > [!tip] 💡 Macete
+> > Lista de medicamentos: **120 dias**, ato **conjunto** (Fazenda + CGIBS); a Saúde só é ouvida.
+>
+> > [!quote]- 📜 Texto literal — art. 146, § 3º, LC 214/2025
+> > "§ 3º <mark style="background:#fff88f">Ato conjunto do <span class="g-comp">Ministério da Fazenda e do CGIBS</span>, <span class="g-cond">ouvido o Ministério da Saúde</span>, divulgará, a cada <span class="g-prazo">120 (cento e vinte) dias</span></mark>, a lista dos medicamentos que terão direito a alíquota zero do IBS e da CBS, conforme disposto no caput deste artigo e no inciso III do § 1º deste artigo."
+>
+> > [!info] 🔗 Na matéria
+> > **Não está no cofre** (a busca por medicamentos só achou o inciso da redução de 60% da EC 132, outro regime): o art. 146 da LC 214 entrou pelo comentário do TEC; nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 146, caput, §§ 1º e 3º) · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3331658) — Derivativos de entidades financeiras na base de cálculo (art. 192, § 7º)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> As receitas e despesas com instrumentos financeiros derivativos contratados pelas entidades financeiras também serão computadas na base de cálculo do IBS e da CBS.
+>
+> (C) <mark style="background:#affad1">Certo</mark>
+> (E) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — Certo
+> > **Art. 192, § 7º:** nas operações de crédito, câmbio e com títulos e valores mobiliários, as <mark style="background:#fff88f">receitas e despesas com instrumentos financeiros derivativos</mark> contratados pelas entidades que realizam essas operações <span class="g-cond">também são computadas</span> na base de cálculo.
+> >
+> > Derivativo é o contrato cujo valor deriva de outro ativo, taxa ou indicador. O item é cópia do parágrafo.
+> >
+> > Não confundir com o **art. 12, § 6º** (regra geral da base de cálculo), que trata de derivativo **fora das condições de mercado** que oculte o valor da operação: o ganho compõe a base.
+>
+> > [!quote]- 📜 Texto literal — art. 192, § 7º, LC 214/2025
+> > "§ 7º <mark style="background:#fff88f">As receitas e despesas com instrumentos financeiros derivativos contratados pelas entidades que realizam as operações previstas neste artigo também serão computadas na base de cálculo.</mark>"
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Serviços financeiros e operações com bens imóveis (EC 132, art. 10)]] — traz só a definição constitucional de serviços financeiros; o art. 192, § 7º **não está no cofre** (entrou pelo comentário do TEC). O art. 12, § 6º está em `:829`. Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 192, § 7º) · cofre `MATERIAS/P2 - Reforma Tributária.md:829`, `:1420` · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3338025) — Bem dado em garantia retomado pelo credor: incidência na alienação (art. 200)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> Em caso de bens móveis ou imóveis que tenham sido objeto de garantia constituída em favor de credor sujeito ao regime específico do IBS e da CBS, caso o credor tome o bem de volta, não haverá incidência dos tributos na alienação do bem pelo credor, se o prestador da garantia não for contribuinte.
+>
+> (C) <mark style="background:#affad1">Certo</mark>
+> (E) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — Certo
+> > **Art. 200, II, "a":** na alienação do bem pelo credor, <mark style="background:#fff88f">não há incidência do IBS e da CBS</mark> <span class="g-cond">se o prestador da garantia não for contribuinte</span>. Se for contribuinte (alínea "b"), há incidência pelas mesmas regras que valeriam se ele mesmo tivesse vendido o bem.
+> >
+> > Exemplo: o banco toma de volta o imóvel financiado e o vende. Se o devedor não era contribuinte, a venda do banco não é tributada.
+>
+> > [!example]- 🧩 Quadro
+> > | Momento | Incidência |
+> > | --- | --- |
+> > | Consolidação da propriedade pelo credor (inciso I) | **não** incide |
+> > | Alienação pelo credor, prestador da garantia **não** contribuinte (II, "a") | **não** incide |
+> > | Alienação pelo credor, prestador da garantia **contribuinte** (II, "b") | incide, pelas regras do prestador (§ 1º: o adquirente segue as mesmas regras) |
+> > | Devolução do excesso ao prestador (§ 2º) | calcula-se sobre o valor da alienação <span class="g-cond">líquido</span> de IBS e CBS |
+>
+> > [!quote]- 📜 Texto literal — art. 200, I e II, LC 214/2025
+> > "Art. 200. Na alienação de bens móveis ou imóveis que tenham sido objeto de garantia constituída em favor de credor sujeito ao regime específico desta Seção, cuja propriedade tenha sido por ele consolidada ou a ele transmitida em pagamento da dívida, deverá ser observado o seguinte: I - a consolidação da propriedade do bem pelo credor não estará sujeita à incidência do IBS e da CBS; e II - na alienação do bem pelo credor: a) <mark style="background:#fff88f">não haverá incidência do IBS e da CBS, <span class="g-cond">se o prestador da garantia não for contribuinte</span> desses tributos</mark>; ou b) haverá incidência do IBS e da CBS pelas mesmas regras de apuração que seriam aplicáveis caso a alienação fosse realizada diretamente pelo prestador da garantia, se este for contribuinte do IBS e da CBS."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Serviços financeiros e operações com bens imóveis (EC 132, art. 10)]] — só a definição constitucional de serviços financeiros; o art. 200 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 200) · cofre `MATERIAS/P2 - Reforma Tributária.md:1420` · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3343292) — Fato gerador na locação, cessão onerosa e arrendamento de imóvel: momento do pagamento (art. 254, III)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> Na locação, cessão onerosa ou arrendamento de bem imóvel, considera-se ocorrido o fato gerador do IBS e da CBS no momento do ato de locação, cessão onerosa ou arrendamento.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 254, III:** na locação, cessão onerosa ou arrendamento de imóvel, o fato gerador ocorre <mark style="background:#fff88f">no momento do <span class="g-prazo">pagamento</span></mark>, e não no ato da locação. Pelo § 2º, o IBS e a CBS são devidos **em cada pagamento**.
+> >
+> > O momento "no ato" é o dos incisos I e II (alienação e ato translativo ou constitutivo de direitos reais), não o da locação.
+>
+> > [!example]- 🧩 Quadro
+> > | Operação com imóvel (art. 254) | Fato gerador |
+> > | --- | --- |
+> > | I — alienação | momento do <span class="g-prazo">ato</span> de alienação |
+> > | II — cessão ou ato oneroso translativo/constitutivo de direitos reais (exceto garantia) | momento da <span class="g-prazo">celebração do ato</span> |
+> > | III — locação, cessão onerosa, arrendamento | momento do <span class="g-prazo">pagamento</span> |
+> > | IV — administração e intermediação | momento do <span class="g-prazo">pagamento</span> |
+> > | V — construção civil | momento do <span class="g-prazo">fornecimento</span> |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Troca o momento do inciso III pelo dos incisos I e II ("no ato"). Os incisos III e IV (locação e administração) andam juntos: pagamento.
+>
+> > [!tip] 💡 Macete
+> > Venda e direito real: **no ato**. Aluguel e administração: **no pagamento**. Obra: **no fornecimento**.
+>
+> > [!quote]- 📜 Texto literal — art. 254, III e § 2º, LC 214/2025
+> > "Art. 254. Considera-se ocorrido o fato gerador do IBS e da CBS: [...] III - na locação, cessão onerosa ou arrendamento de bem imóvel, <mark style="background:#fff88f">no momento do <span class="g-prazo">pagamento</span></mark>; IV - no serviço de administração e intermediação de bem imóvel, no momento do pagamento; e V - no serviço de construção civil, no momento do fornecimento. [...] § 2º Nas hipóteses de que tratam os incisos III e IV do caput deste artigo, o IBS e a CBS incidentes na operação serão devidos em cada pagamento."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Serviços financeiros e operações com bens imóveis (EC 132, art. 10)]] — o cofre só lista, no nível da EC, as operações com bens imóveis (locação e arrendamento, administração e intermediação); o art. 254 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 254) · cofre `MATERIAS/P2 - Reforma Tributária.md:1420-1429` · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3343305) — Contribuinte na locação, cessão onerosa e arrendamento de imóvel: o locador (art. 263, III)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> Na locação, cessão onerosa ou arrendamento de bem imóvel, o contribuinte do IBS e da CBS é o locatário, o cessionário ou o arrendatário.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 263, III:** o contribuinte é <mark style="background:#fff88f">o <span class="g-comp">locador, o cedente ou o arrendador</span></mark>, e não o locatário, o cessionário ou o arrendatário.
+> >
+> > O item inverte o polo da relação: quem recebe o aluguel é quem recolhe.
+>
+> > [!example]- 🧩 Quadro
+> > | Operação (art. 263) | Contribuinte |
+> > | --- | --- |
+> > | I — alienação de imóvel ou direito a ele relativo | o alienante |
+> > | II — cessão ou ato oneroso instituidor/translativo de direitos reais (exceto garantia) | quem cede, institui ou transmite |
+> > | III — locação, cessão onerosa, arrendamento | <span class="g-comp">locador, cedente ou arrendador</span> |
+> > | IV — adjudicação, remição e arrematação em leilão judicial | o <span class="g-comp">adquirente</span> |
+> > | V — serviços de construção | o prestador |
+> > | VI — administração e intermediação | o prestador |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Inverte o sujeito passivo. A única hipótese do artigo em que o contribuinte é o **adquirente** é o inciso IV (adjudicação, remição e arrematação em leilão judicial), não a locação.
+>
+> > [!tip] 💡 Macete
+> > Quem **recebe** o aluguel (locador, cedente, arrendador) é o contribuinte.
+>
+> > [!quote]- 📜 Texto literal — art. 263, III, LC 214/2025
+> > "Art. 263. São contribuintes das operações de que trata este Capítulo: [...] III - <mark style="background:#fff88f">o <span class="g-comp">locador, o cedente ou o arrendador</span></mark>, na locação, cessão onerosa ou arrendamento de bem imóvel; IV - o adquirente, no caso de adjudicação, remição e arrematação em leilão judicial de bem imóvel; V - o prestador de serviços de construção; VI - o prestador de serviços de administração e intermediação de bem imóvel."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Serviços financeiros e operações com bens imóveis (EC 132, art. 10)]] — só a lista constitucional das operações com imóveis; o art. 263 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 263) · cofre `MATERIAS/P2 - Reforma Tributária.md:1420-1429` · (não conferi se a LC 227/2026 alterou o dispositivo)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3442143) — Compensação pela troca IPI → IS: apuração mensal e sinal da diferença (art. 477)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> No que diz respeito à apuração anual da compensação relativa à eventual redução no montante dos valores entregues a título de repartição de receita tributária dos Imposto sobre renda e proventos de qualquer natureza e sobre produtos industrializados e do Imposto Seletivo, caso a diferença entre o valor de referência para o ano e o valor entregue, no ano, em decorrência da repartição de receita tributária sobre o produto da arrecadação do IPI e do Imposto Seletivo seja positivo, o valor apurado será deduzido do montante apurado no ano subsequente.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 477, §§ 1º e 2º:** a compensação é apurada <mark style="background:#fff88f"><span class="g-prazo">mensalmente</span></mark> (a partir de <span class="g-prazo">janeiro de 2027</span>), pela diferença entre o valor de referência **do mês** e o valor entregue **no mês**. Quando a diferença é <span class="g-cond">negativa</span>, ela é deduzida do montante apurado no **mês subsequente**; quando <span class="g-cond">positiva</span>, é entregue no <span class="g-prazo">segundo mês subsequente</span>.
+> >
+> > O item troca quatro termos: **(1)** "anual" por mensal; **(2)** "para o ano / no ano" por "para o mês / no mês"; **(3)** "positivo" por negativo (positivo é entregue, não deduzido); **(4)** "ano subsequente" por mês subsequente.
+>
+> > [!example]- 🧩 Quadro
+> > | Diferença (valor de referência − valor entregue) | Destino (art. 477, § 2º) |
+> > | --- | --- |
+> > | <span class="g-cond">Negativa</span> | deduzida do montante apurado no <span class="g-prazo">mês subsequente</span> |
+> > | <span class="g-cond">Positiva</span> | entregue no <span class="g-prazo">segundo mês subsequente</span> ao da apuração, na forma do art. 159, I e II, da CF |
+>
+> > [!tip] 💡 Macete
+> > Tudo é **mensal**. Negativo é descontado no mês seguinte; positivo é pago em dois meses.
+>
+> > [!quote]- 📜 Texto literal — art. 477, caput, §§ 1º e 2º, LC 214/2025
+> > "Art. 477. A partir de 2027, a União compensará, na forma deste Título, eventual redução no montante dos valores entregues nos termos do art. 159, incisos I e II, da Constituição Federal, em razão da substituição da arrecadação do IPI, pela arrecadação do Imposto Seletivo [...]. § 1º A compensação de que trata o caput será apurada <mark style="background:#fff88f"><span class="g-prazo">mensalmente</span>, a partir de janeiro de 2027</mark>, pela diferença entre: I - o valor de referência para o mês, calculado nos termos do art. 478 [...]; e II - o valor entregue, no mês, em decorrência da aplicação do disposto nos incisos I e II do caput do art. 159 da Constituição Federal sobre o produto da arrecadação do IPI e do Imposto Seletivo. § 2º O valor apurado nos termos do § 1º: I - quando <span class="g-cond">negativo</span>, será deduzido do montante apurado na forma do § 1º no mês subsequente; II - quando <span class="g-cond">positivo</span>, será entregue no segundo mês subsequente ao da apuração, na forma prevista nos incisos I e II do caput do art. 159 da Constituição Federal."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — o cofre traz o art. 159, I e II (IR, IPI e Imposto Seletivo repartidos com FPE, FPM e os 10% das exportações) em `:481-483`; a compensação dos arts. 477 a 479 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, arts. 477 e 478; CF, art. 159) · cofre `MATERIAS/P2 - Reforma Tributária.md:481-483` · (não conferi se a LC 227/2026 alterou os dispositivos)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3470271) — Recursos da compensação do IS: vedada qualquer restrição à entrega (art. 479, § 2º)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+>
+> No que diz respeito ao recursos da compensação - a qual é realizada pela União a título de eventual redução no montante dos valores entregues na repartição de receita tributária em razão da substituição da arrecadação do IPI pela arrecadação do Imposto Seletivo - é permitida a restrição à entrega desses recursos aos Estados, ao Distrito Federal e aos Municípios em caso descumprimento de normas financeiras ou fiscais por parte desses entes federativos.
+>
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (E) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — Errado
+> > **Art. 479, § 2º:** é <mark style="background:#fff88f"><span class="g-cond">vedada</span> a retenção ou qualquer restrição à entrega e ao emprego dos recursos da compensação</mark> aos Estados, ao DF e aos Municípios, conforme o art. 160 da CF. O item troca "vedada" por "permitida" e inventa uma hipótese (descumprimento de normas financeiras ou fiscais) que o parágrafo não traz.
+> >
+> > As ressalvas do § 1º (I a VI) são de **vinculação** dos recursos a órgão, fundo ou despesa (administração tributária, garantias às operações de crédito por antecipação de receita, pagamento de débitos com a União, saúde, ensino), não de retenção da entrega.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Inverte a vedação do § 2º e acrescenta uma condição que parece razoável (punir ente inadimplente). Também pode confundir a **vedação de retenção** (§ 2º) com as **ressalvas à vinculação** (§ 1º).
+>
+> > [!quote]- 📜 Texto literal — art. 479, §§ 1º e 2º, LC 214/2025
+> > "§ 1º É vedada a vinculação dos recursos da compensação de que trata o caput a órgão, fundo ou despesa, ressalvados: I - a realização de atividades da administração tributária; II - a prestação de garantias às operações de crédito por antecipação de receita; III - o pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia; IV - os percentuais mínimos para ações e serviços de saúde previstos no art. 198, § 2º, da Constituição Federal; V - os percentuais mínimos a serem aplicados na manutenção e desenvolvimento do ensino conforme art. 212 da Constituição Federal; e VI - a parcela destinada à manutenção e ao desenvolvimento do ensino na educação básica e à remuneração condigna de seus profissionais, conforme art. 212-A da Constituição Federal.
+> >
+> > § 2º <mark style="background:#fff88f">É <span class="g-cond">vedada</span> a retenção ou qualquer restrição à entrega e ao emprego dos recursos da compensação</mark> de que trata o caput aos <span class="g-comp">Estados, ao Distrito Federal e aos Municípios</span>, conforme art. 160 da Constituição Federal."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — o cofre traz o art. 159 e a repartição; o art. 479 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (LC 214/2025, art. 479, §§ 1º e 2º; CF, art. 160) · cofre `MATERIAS/P2 - Reforma Tributária.md:481-483` · (não conferi se a LC 227/2026 alterou os dispositivos)
