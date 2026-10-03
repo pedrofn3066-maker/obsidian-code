@@ -1432,6 +1432,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > <mark style="background:#fff88f">O ITBI <span class="g-cond">não incide</span> sobre a transmissão de bens incorporados ao patrimônio de pessoa jurídica em realização de capital</mark> (art. 156, §2º, I, CF; art. 36, I, CTN), <span class="g-cond">salvo</span> se a atividade preponderante do adquirente for a compra e venda de imóveis, a locação ou o arrendamento mercantil (art. 37 do CTN). A XYZ vende roupa: a ressalva não se aplica, a imunidade vale.
 > >
 > > **(D)** erra duas vezes: nem há ITBI na operação e, mesmo que houvesse, o imposto compete ao Município da **situação do bem** (art. 156, §2º, II), não ao do domicílio do transmitente. **(A)** subscrever ações em aumento de capital não é operação de IOF. **(C)** a integralização é onerosa (recebe ações de valor igual ao do imóvel), logo não é doação e não há ITCMD.
+> >
+> > **Limite da imunidade — Tema 796/STF (RE 796.376):** a imunidade cobre só o valor do imóvel que corresponde ao <span class="g-num">capital subscrito</span>. <mark style="background:#fff88f">O <span class="g-cond">excedente</span> do valor do imóvel sobre o capital a integralizar paga ITBI</mark>. Aqui o enunciado crava "valor do imóvel = valor das ações", então não há excedente. Tese: "A imunidade em relação ao ITBI, prevista no inciso I do § 2º do art. 156 da CF, não alcança o valor dos bens que exceder o limite do capital a ser integralizado".
 >
 > > [!example]- 🧩 Quadro — as quatro alternativas
 > > | Alt. | Imposto citado | Por que erra |
@@ -1454,7 +1456,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — art. 156, §2º (linha 4693, já grifado em "não incide" e "salvo"), art. 37 (linha 4670) e art. 41, situação do bem (linha 4682) já estavam; já estava grifado.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4693` e `:4670` · comentário do TEC, com CF arts. 153, V, 155, I e 156 e CTN arts. 36 e 37 · TEC #4189317
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4693` e `:4670` · comentário do TEC, com CF arts. 153, V, 155, I e 156 e CTN arts. 36 e 37 · TEC #4189317 · internet [STF, Tema 796](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=11457068) (Tema 796 **não está no cofre**)
 
 > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Procurador do Município, Pref. Porto Velho, 2026) — ITBI sem progressividade (Súm. 656) e IPTU com alíquotas diferenciadas (Tema 523)
 > Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores.

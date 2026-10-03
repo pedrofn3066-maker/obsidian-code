@@ -12,7 +12,7 @@ tags:
 
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
-- 
+- **Comando invertido (provável, 03/10):** em 2 dos 5 erros do caderno C05 (IBAM Guarujá 2023: acentuação #2833003 e "não pode ser inferência" #2833006) a alternativa marcada é a que responderia ao comando *ao contrário* — (D) "desagradável" está certa, e (A) "I, apenas" é o único item que **é** inferência. Antes de marcar, reescrever o comando com as próprias palavras ("quero a ERRADA", "quero o que NÃO se infere").
 - 
 
 ---
@@ -185,3 +185,169 @@ Correção: **É** de rigor haver nos moldes clássicos de uma fábula passag
 > > [!info] 🔗 Na matéria
 > > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio; argumentativo x expositivo e progressão dedutiva não estão no cofre.
 > > **Fonte:** TEC #4172034 (sem comentário publicado) · gabarito do TEC · (sem fonte no cofre)
+
+### 03/10
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor, Pref. Guarujá, 2023) — Acentuação: ditongo aberto "ei" em paroxítona (idéias)
+> *(texto-base "Faz sentido não ter filhos devido à crise climática?" omitido: o item só olha os fragmentos.)* No texto, propositalmente, inserimos acento gráfico em vocábulo que não o possui se considerada a gramática normativa vigente. Assinale a alternativa em que o fragmento com tal termo foi introduzido.
+>
+> <mark style="background:#affad1">(A) "Essas idéias ganharam força por meio dos esforços de grupos ativistas",</mark>
+> (B) "um pai ou uma mãe produz, em média".
+> (C) "Dado o potencial impacto climático".
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) "parece desagradável para muitos".</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: "idéias" perdeu o acento no Novo Acordo
+> > <mark style="background:#fff88f">Os ditongos abertos <span class="g-cond">ei</span> e <span class="g-cond">oi</span> não são mais acentuados em palavras <span class="g-cond">paroxítonas</span></mark> (Novo Acordo Ortográfico): ideia, heroico, plateia, jiboia, europeia, estreia, geleia. Em "idéias" o acento é o intruso, e é isso que o comando pede.
+> >
+> > **(B)** "média" é paroxítona terminada em ditongo crescente (mé-dia): acento correto. **(C)** "climático" é proparoxítona (cli-má-ti-co): acento correto. **(D)** "desagradável" é paroxítona terminada em <span class="g-cond">-l</span> (de-sa-gra-dá-vel): acento correto. As três têm o acento certo; só a (A) tem acento a mais.
+>
+> > [!example]- 🧩 Quadro — as quatro palavras
+> > | Alt. | Palavra | Classificação | Acento |
+> > | --- | --- | --- | --- |
+> > | **(A)** | idéias | paroxítona com ditongo aberto "ei" | **indevido** (hoje: ideias) |
+> > | (B) | média | paroxítona em ditongo crescente | correto |
+> > | (C) | climático | proparoxítona | correto (toda proparoxítona leva) |
+> > | (D) | desagradável | paroxítona em -l | correto |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O comando pede o fragmento com acento **indevido**: três alternativas estão certas e a que "parece mais certa" (D, paroxítona em -l) não pode ser marcada. A banca escolheu uma palavra que antes do Acordo levava acento (idéia) para pegar quem lembra da grafia antiga.
+>
+> > [!tip] 💡 Macete
+> > Paroxítona com ditongo aberto ei/oi: **sem** acento (ideia, heroico). Oxítona (herói, troféu, papéis) continua com acento; o comentário do TEC só trata das paroxítonas.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Língua Portuguesa]] não tem seção de acentuação; só o acento diferencial de "vem/vêm" (em Concordância nominal e verbal). A regra dos ditongos abertos **não está no cofre** (veio do comentário do TEC).
+> > **Fonte:** comentário do TEC · TEC #2833003
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor, Pref. Guarujá, 2023) — Colocação pronominal: negação atrai o pronome (não os ter)
+> *(texto-base "Faz sentido não ter filhos devido à crise climática?" omitido: o item só olha os fragmentos.)* Aponte, dentre as alternativas a seguir, a única em que a substituição dos elementos em destaque por pronome oblíquo se deu adequadamente e em consonância com a norma culta.
+>
+> <mark style="background:#affad1">(A) "é um ato no qual você conscientemente provoca mais emissões de carbono" - é um ato no qual você conscientemente as provoca mais.</mark>
+> (B) "Se condenarmos o consumo excessivo" - Se condenarmos-lo.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(C) "pode ser melhor não ter filhos" - pode ser melhor não tê-los.</mark>
+> (D) "Mas propor limites éticos" - Mas propor-lhes.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: objeto direto feminino plural = "as", com próclise
+> > "Emissões de carbono" é <span class="g-cond">objeto direto</span> de "provoca", feminino plural: o pronome é <mark style="background:#fff88f">"as"</mark>. O advérbio "conscientemente", sem pausa depois, é <span class="g-cond">fator de atração</span>: próclise ("você conscientemente as provoca").
+> >
+> > **(C)** a negação "não" atrai o pronome: <span class="g-cond">próclise obrigatória</span>, "não **os** ter" (só admitiria ênclise se houvesse pausa depois do "não"). **(B)** com "se" (oração subordinada desenvolvida) a preferência é a próclise, "Se **o** condenarmos"; e "condenarmos-lo" nem é a forma de ênclise (seria "condenarmo-lo"). **(D)** "limites éticos" é objeto direto, então não cabe "lhes" (objeto indireto): "propô-los" ou "os propor".
+>
+> > [!example]- 🧩 Quadro — as quatro alternativas
+> > | Alt. | Função do termo | Pronome certo | Posição |
+> > | --- | --- | --- | --- |
+> > | **(A)** | objeto direto (f. pl.) | **as** | próclise (advérbio atrai) |
+> > | (B) | objeto direto (m. sg.) | o | próclise (oração com "se") |
+> > | (C) | objeto direto (m. pl.) | os | próclise (negação "não" atrai) |
+> > | (D) | objeto direto (m. pl.) | os (não "lhes") | "propô-los" ou "os propor" |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca põe ênclise onde há fator de atração (a (C) tem "não") e troca o pronome do objeto direto pelo do indireto (a (D) usa "lhes" para objeto direto).
+>
+> > [!tip] 💡 Macete
+> > "Não", "nunca", "jamais" puxam o pronome para antes do verbo: **não os ter**. O/a/os/as = objeto direto; lhe/lhes = objeto indireto.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Colocação pronominal]] — heading existe mas está vazio; fatores de atração e o/lhe **não estão no cofre** (vieram do comentário do TEC).
+> > **Fonte:** comentário do TEC (cita Cunha e Cintra, *Nova gramática do português contemporâneo*, p. 324-325) · TEC #2833005
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor, Pref. Guarujá, 2023) — Interpretação: o que NÃO se infere do texto (comando negativo)
+> Texto-base (resumido): Murtaugh e Schlax calcularam que um filho nos EUA acrescenta cerca de 10 mil t de CO2, o que é muito porque os filhos terão filhos, perpetuando as emissões; procriar é comparado ao consumo excessivo, "um ato no qual você conscientemente provoca mais emissões de carbono do que é ético"; **especialistas em ética** propõem limites ao tamanho das famílias; as ideias ganharam força por meio de **grupos ativistas** (BirthStrike, Population Matters); os eticistas concordam que a crise não tem precedentes e exige repensar o que é eticamente exigido dos indivíduos.
+>
+> Sobre o texto foram apresentadas as seguintes considerações.
+>
+> I. O fato de que os filhos provavelmente terão filhos, perpetuando as emissões de CO2, é, segundo o estatístico Paul Murtaugh e o cientista climático Michael Schlax, o motivo pelo qual cerca de dez mil toneladas desse gás podem ser acrescentadas à atmosfera, em países com altas emissões, como, por exemplo, os Estados Unidos.
+> II. De acordo com o texto, provocamos de forma inconsciente mais emissões de carbono do que seria ético, o que inibe no ser humano o instinto de procriação.
+> III. Especialistas em ética combatem veementemente teorias de grupos ativistas como o movimento BirthStrike e a instituição de caridade britânica Population Matters segundo as quais não devemos ter mais de uma criança por casal ou até mesmo, nas circunstâncias atuais, abstermo-nos de procriar.
+> IV. Os chamados "eticistas climáticos" abstiveram-se de propor limites ao tamanho de uma família, sob o argumento de que já atravessamos crises ambientais de maior gravidade e, a despeito disso, sobrevivemos sem grandes sequelas.
+>
+> Não pode ser considerada inferência da leitura do texto o afirmado em:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) **I**, apenas.</mark>
+> (B) **I e III**, apenas.
+> (C) **II e IV**, apenas.
+> <mark style="background:#affad1">(D) **II, III e IV**, apenas.</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: só o item I é inferência; II, III e IV não (o TEC não publicou comentário; deduzido pelo gabarito e pelo texto)
+> > <mark style="background:#fff88f">O comando é negativo: o certo é listar o que o texto **não** autoriza</mark>. O item I é a única inferência válida (os filhos terão filhos e perpetuam as emissões, por isso o número é alto).
+> >
+> > **(II)** o texto diz que provocamos as emissões <span class="g-cond">conscientemente</span> e não fala em inibir o instinto de procriar. **(III)** quem propõe os limites são os especialistas em ética; os grupos ativistas dão **força** a essas ideias, então ninguém as "combate veementemente". **(IV)** os eticistas **propõem** limites e dizem que a crise exige repensar; nada de "abstiveram-se" nem de "crises maiores que sobrevivemos".
+>
+> > [!example]- 🧩 Quadro — o que cada item faz com o texto
+> > | Item | O que o texto diz | Veredito |
+> > | --- | --- | --- |
+> > | I | filhos terão filhos, perpetuando as emissões (10 mil t nos EUA) | inferência válida |
+> > | II | emissões provocadas "conscientemente"; nada sobre inibir o instinto | contraria / extrapola |
+> > | III | especialistas propõem limites; ativistas fortalecem as ideias | inverte os papéis |
+> > | IV | eticistas propõem repensar limites | afirma o oposto |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Comando negativo ("**Não** pode ser considerada inferência"): a letra certa lista os itens falsos. A (A) "I, apenas" é justamente o único item que **é** inferência.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio; inferência e comando negativo **não estão no cofre**.
+> > **Fonte:** TEC #2833006 (sem comentário publicado) · gabarito do TEC e leitura do texto-base · (sem fonte no cofre)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor, Pref. Guarujá, 2023) — Interpretação: crítica inferida de uma charge
+> *(a charge não veio no export do TEC.)* A charge a seguir será utilizada na resolução da questão. Da charge apresentada podemos inferir uma crítica:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) à lassidão do operariado brasileiro.</mark>
+> (B) ao elevado número de afastamentos em razão de falsos acidentes de trabalho.
+> (C) à concessão excessiva de aposentadorias sem levar em conta critérios como idade e tempo de serviço.
+> <mark style="background:#affad1">(D) à alienação decorrente de alguns processos de trabalho.</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: crítica à alienação decorrente de alguns processos de trabalho (o TEC não publicou comentário)
+> > O gabarito é <mark style="background:#fff88f">a alienação causada pelo próprio processo de trabalho</mark>, e não uma falha do trabalhador. Sem a charge no export e sem comentário, não dá para conferir o desenho; fica o registro do gabarito.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — heading existe mas está vazio.
+> > **Fonte:** TEC #2832981 (sem comentário publicado) · gabarito do TEC · (sem fonte confirmada)
+
+> [!question]- 03/10 (mesma captura, sem hora registrada) · Português · IBAM (Controlador Interno, Pref. Piracaia, 2019) — Vocativo, "obrigado", "para" de finalidade e imperativo
+> Analise as proposições a seguir.
+>
+> I. "Oh, poderoso da mídia de massa". - a vírgula empregada justifica-se por isolar o vocativo.
+> II. "Obrigado pela artificialidade das soluções rápidas" - o termo sublinhado foi inadequadamente empregado: por ser invariável, não deve ter flexionado gênero ou número.
+> III. "manipulação traiçoeira dos desejos para fins comerciais" - o vocábulo em destaque, no contexto, é indicativo de finalidade.
+> IV. "Mantenha sua luz oscilante para sempre" - o verbo em destaque foi conjugado no modo imperativo terceira pessoa do singular.
+>
+> Está correto o asseverado em:
+>
+> (A) uma proposição, apenas.
+> <mark style="background:rgba(163, 67, 31, 0.2)">(B) duas proposições, apenas.</mark>
+> <mark style="background:#affad1">(C) três proposições, apenas.</mark>
+> (D) todas as proposições apresentadas.
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> **Obs.:** entendi que a vírgula de "Oh, poderoso da mídia de massa" separa mais a interjeição do que o vocativo; só a vírgula mais à frente, depois de "massa", seria por causa do vocativo.
+>
+> > [!success] ✅ Resposta — C: I, III e IV certas; só a II erra
+> > <mark style="background:#fff88f">"Obrigado" **varia** em gênero e número com quem agradece</mark> (obrigado, obrigada, obrigados, obrigadas): Calvin é homem e fala sozinho, então "obrigado" está adequado. O item II chama de invariável uma palavra que varia.
+> >
+> > **(I)** certa: "poderoso da mídia de massa" é <span class="g-cond">vocativo</span> (termo que chama o interlocutor), e a vírgula o isola. **(III)** certa: "para fins comerciais" introduz <span class="g-cond">finalidade</span>. **(IV)** certa: "Mantenha" é imperativo afirmativo na <span class="g-cond">3ª pessoa do singular</span> (você), formado do presente do subjuntivo.
+> > Nuance: no trecho citado no item I a única vírgula é a que vem depois da interjeição "Oh"; o vocativo só se fecha com a vírgula seguinte, na frase completa ("Oh, poderoso da mídia de massa, obrigado por elevar…"). A banca deu o item como certo mesmo assim. Quem lê o item I com esse rigor chega a duas certas (B). (sem fonte oficial: não achei recurso nem parecer da banca)
+>
+> > [!example]- 🧩 Quadro — o que cada item testou
+> > | Item | Tema | Veredito |
+> > | --- | --- | --- |
+> > | I | vírgula que isola o vocativo | certo |
+> > | II | "obrigado" é invariável? | **errado**: varia com quem agradece |
+> > | III | "para" = finalidade | certo |
+> > | IV | "mantenha" = imperativo, 3ª pessoa do singular | certo |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O item II vem com ar de regra gramatical ("por ser invariável"), mas inverte o fato: "obrigado" concorda com quem agradece. Ao marcar "duas", ficou de fora um dos três itens certos.
+>
+> > [!tip] 💡 Macete
+> > "Obrigado" concorda com **quem agradece**: homem "obrigado", mulher "obrigada". Imperativo de **você/vocês** vem do presente do subjuntivo (mantenha, mantenham).
+>
+> > [!info] 🔗 Na matéria
+> > Vocativo, concordância de "obrigado" e imperativo **não estão no cofre** (vieram do comentário do TEC); o mais próximo é [[P1 - Língua Portuguesa#Pontuação]] (vírgula).
+> > **Fonte:** comentário do TEC · TEC #769678

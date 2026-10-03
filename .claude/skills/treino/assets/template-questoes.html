@@ -309,6 +309,8 @@ Nunca remova o .disclaimer. Cada questão precisa de "fonte" apontando pra um ar
     var h = '';
     h += '<div class="rtitle ' + (acertou ? 'good' : 'bad') + '">' + (acertou ? '✅ Você acertou' : '❌ Resposta') + ' — ' + q.gabarito + '</div>';
     h += '<p>' + q.explicacao + '</p>';
+    if (q.natureza === 'literal') h += '<p><b>📋 Cópia literal da lei.</b> Sem pegadinha: desconfiar de texto detalhado não é critério.</p>';
+    if (q.natureza === 'trocado') h += '<p><b>🔀 Detalhe trocado.</b> Era Errado: compare palavra por palavra.</p>';
     if (q.pegadinha) h += '<p><b>⚠️ Pegadinha:</b> ' + q.pegadinha + '</p>';
     h += '<div class="fonte">Fonte: ' + q.fonte + '</div>';
     resp.innerHTML = h;
@@ -328,6 +330,21 @@ Nunca remova o .disclaimer. Cada questão precisa de "fonte" apontando pra um ar
       html += '<div class="brow"><span>' + q.bloco + ' · ' + q.tema + '</span><span class="' + (ok?'ok':'no') + '">' + (ok ? 'certo' : 'marcou ' + respostas[i] + ', gabarito ' + q.gabarito) + '</span></div>';
     });
     html += '</div>';
+    var nat = {literal:[0,0], trocado:[0,0]};
+    QUESTOES.forEach(function(q, i){
+      if (!nat[q.natureza]) return;
+      nat[q.natureza][1]++;
+      if (respostas[i] === q.gabarito) nat[q.natureza][0]++;
+    });
+    if (nat.literal[1] + nat.trocado[1] > 0){
+      html += '<div class="note-final"><b>Literal × trocado.</b> Cópias literais da lei: ' + nat.literal[0] + '/' + nat.literal[1] + ' · itens com detalhe trocado: ' + nat.trocado[0] + '/' + nat.trocado[1] + '. ';
+      if (nat.literal[1] && nat.trocado[1]){
+        var taxaLit = nat.literal[0] / nat.literal[1], taxaTro = nat.trocado[0] / nat.trocado[1];
+        if (taxaLit < taxaTro) html += 'Errou mais nos literais: tende a desconfiar de texto que é cópia da lei.';
+        else if (taxaTro < taxaLit) html += 'Errou mais nos trocados: tende a aceitar item sem comparar o detalhe.';
+      }
+      html += '</div>';
+    }
     html += '<div class="note-final">Isto é treino avulso, não caderno do TEC — não vai pro <code>Diario</code> nem pro <code>dom</code>. Se algum tema aqui pareceu novo de verdade, é sinal pra voltar na nota e reler antes de partir pra questões reais no TEC.</div>';
     html += '<div class="nav" style="justify-content:center; margin-top:20px;"><button class="btn" id="btnRestart">Refazer</button></div>';
     html += '</div>';
