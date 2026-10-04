@@ -32,7 +32,7 @@ tags:
 
 - [ ] Testes em Áreas Específicas das Demonstrações Contábeis [dom:: 2] [peso:: 21.7]
 - [ ] Testes e Procedimentos em Auditoria [dom:: 4] [peso:: 14.6]
-- [ ] Fraude e Erro [dom:: 5] [peso:: 11.3]
+- [x] Fraude e Erro [dom:: 5] [peso:: 11.3] ✅ 2026-10-04
 - [ ] Amostragem em Auditoria [dom:: 4] [peso:: 9.9]
 - [ ] Normas Profissionais do Auditor Independente [dom:: 4] [peso:: 8.5]
 - [ ] Materialidade, Relevância e Risco em Auditoria Independente [dom:: 3] [peso:: 7.1]

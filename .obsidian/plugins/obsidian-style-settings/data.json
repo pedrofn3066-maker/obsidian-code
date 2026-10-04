@@ -164,5 +164,7 @@
   "anuppuccin-theme-settings-extended@@catppuccin-theme-dark-extended": "ctp-amoled-dark",
   "anuppuccin-theme-settings@@anp-td-highlight": "anp-table-full",
   "anuppuccin-theme-settings@@anp-header-margin-value": 15,
-  "anuppuccin-theme-settings@@file-line-width": 850
+  "anuppuccin-theme-settings@@file-line-width": 850,
+  "anuppuccin-theme-settings@@anp-callout-select": "none",
+  "anuppuccin-theme-settings@@bold-weight": "600"
 }
