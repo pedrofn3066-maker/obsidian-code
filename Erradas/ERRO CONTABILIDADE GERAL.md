@@ -17,6 +17,10 @@ tags:
 - **Cálculo de rentabilidade usando a base errada** — 2 erros (ROE calculado sobre o Passivo em vez do Patrimônio Líquido; giro/margem com ativo total em vez de ativo total **médio**, quando o enunciado fornece a média). Sempre conferir qual base o enunciado está pedindo antes de aplicar a fórmula decorada.
 - **Matéria 100% nova** — sem histórico de estudo antes deste caderno; todo o bloco "Análise das demonstrações" foi escrito do zero em [[P1 - Contabilidade Geral#Análise das demonstrações]] em 2026-09-24, a partir de fórmulas buscadas na internet (não havia fonte no vault nem no VINTEUM).
 - **Qual demonstração responde a pergunta + leitura da liquidez (caderno C06 CTBG Ninja, 30/09/2026):** 3 dos 5 erros do caderno vieram daqui. Em #3822815 marquei DVA para "destino do lucro" (é DMPL) e em #3363522 marquei DRE para "capacidade de pagar o curto prazo" (é o Balanço); em #3872710 inverti a leitura da liquidez corrente excessiva (ineficiência, não risco). Falta no cofre a finalidade comparada de cada demonstração e a ressalva de que liquidez alta demais é ativo ocioso.
+- **Padrão comportamental (caderno C07 CTBG Ninja, 04/10/2026):** 2 dos 7 erros foram desconfiar de item literal do CPC. Em #2131203 marquei como incorreta a (A), que é cópia do CPC 27, item 52 (depreciar mesmo com valor justo acima do contábil); a errada era a (C), que inverte o item 53 (residual "não é significativo, imaterial"). Em #3823132 deixei de fora a assertiva II, cópia do CPC 09, item 49, e a questão só fechava com as três. O item contraintuitivo ou genérico pareceu suspeito e o literal estava certo.
+- **Natureza do saldo e variação do CCL (C07 CTBG, 04/10/2026):** 2 erros de cálculo. Balancete (#400604): classificar cada conta como devedora ou credora, errei por R$ 7.500, o valor da EPCLD (credora). CCL (#1117772): o enunciado dá o **aumento** do CCL, não o CCL; o caminho é CCL do ano-base + aumento e só então AC = CCL + PC. Nenhum dos dois exercícios está no cofre.
+- **CPC 26, divulgar × destacar (C07 CTBG, 04/10/2026):** 1 erro (#3692333). Período diferente de um ano (item 36) e continuidade (item 25) são divulgações; o que vai "de forma destacada" é a lista do item 51 (começa pelo nome da entidade). O item 51 não está no cofre.
+- **Lei 6.404/76, direito societário (C07 CTBG, 04/10/2026):** 2 erros de conteúdo. Constituição da companhia por subscrição pública × particular (arts. 82 e 88) e recesso (art. 109, V) × outras proteções do minoritário (art. 15, § 2º; art. 141; art. 254-A). Não há nota de Direito Empresarial em `MATERIAS/`; a questão de recesso é da prova de Santos (IBAM, 2020).
 
 ---
 
@@ -562,3 +566,304 @@ tags:
 > > [!info] 🔗 Na matéria
 > > [[P1 - Contabilidade Geral#Índices de Liquidez]] — as fórmulas (AC / PC e variações) já estão; a pergunta "qual demonstração mostra direto" é a mesma de [[ERRO CONTABILIDADE GERAL#💭 Dúvidas respondidas|DMPL (#3822815)]] e não está escrita como tal. Nada grifado.
 > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:221` · comentário do TEC, com Lei 6.404/76 art. 178 · TEC #3363522
+
+### 04/10
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Técnico da Receita Estadual, SEFAZ-MA, 2016) — Balancete de verificação: total dos saldos credores
+> Atenção: Para responder à questão, considere as informações abaixo.
+>
+> A Empresa Atlanta S.A., antes da apuração do resultado do exercício de 2015, apresentava as seguintes contas e seus respectivos saldos em 31/12/2015, em reais:
+>
+> | Conta | Saldo |
+> | --- | --- |
+> | Ações em Tesouraria | 2.500,00 |
+> | Marcas e Patentes | 22.000,00 |
+> | Adiantamento de Clientes | 25.000,00 |
+> | Ajuste de Avaliação Patrimonial (saldo credor) | 12.000,00 |
+> | Alugueis Pagos Antecipadamente | 22.500,00 |
+> | Caixa e Equivalentes de Caixa | 15.000,00 |
+> | Capital Social | 230.000,00 |
+> | Clientes | 250.000,00 |
+> | Custo das Mercadorias Vendidas | 210.000,00 |
+> | Depreciação Acumulada | 45.000,00 |
+> | Despesa com Alugueis | 45.000,00 |
+> | Despesa com EPCLD | 7.500,00 |
+> | Despesa com Salários | 75.000,00 |
+> | Despesa de Depreciação | 30.000,00 |
+> | Despesa Financeira | 6.500,00 |
+> | Despesas com Imposto de Renda e Contribuição Social sobre o Lucro | 33.000,00 |
+> | Devoluções de Vendas | 20.000,00 |
+> | Empréstimos a Pagar | 160.000,00 |
+> | Estimativa para Crédito de Liquidação Duvidosa (EPCLD) | 7.500,00 |
+> | Estoques | 100.000,00 |
+> | Fornecedores | 82.000,00 |
+> | Investimentos Permanentes em Outras Empresas | 58.000,00 |
+> | Máquinas e Equipamentos | 300.000,00 |
+> | Provisões Trabalhistas | 105.000,00 |
+> | Receita Bruta de Vendas | 590.000,00 |
+> | Receita de Dividendos | 2.000,00 |
+> | Reserva de Lucros a Realizar | 6.500,00 |
+> | Reserva Legal | 12.000,00 |
+> | Resultado Negativo de Equivalência Patrimonial | 10.000,00 |
+> | Reversão de Provisões Trabalhistas | 40.000,00 |
+> | Tributos sobre Vendas | 110.000,00 |
+>
+> No Balancete de Verificação de 31/12/2015, antes da apuração do resultado do exercício, o total dos saldos credores foi, em reais, de
+>
+> (A) <mark style="background:#affad1">1.317.000,00.</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">1.309.500,00.</mark>
+> (C) 1.319.500,00.
+> (D) 1.232.000,00.
+> (E) 1.314.000,00.
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A
+> > O total dos saldos credores é <mark style="background:#fff88f"><span class="g-num">R$ 1.317.000,00</span></mark>, igual ao total dos saldos devedores: o balancete fecha. Quem manda é a **natureza do saldo** de cada conta, não o nome. Credoras (13 contas): 25.000 + 12.000 + 230.000 + 45.000 + 160.000 + 7.500 + 82.000 + 105.000 + 590.000 + 2.000 + 6.500 + 12.000 + 40.000.
+> >
+> > **(B)** fica R$ 7.500 abaixo do total certo, que é exatamente o valor da EPCLD (credora). Qual conta ficou de fora ou no lado errado na sua conta não dá para saber pelo gabarito.
+>
+> > [!example]- 🧩 Quadro
+> > | Conta | Natureza do saldo | Por quê |
+> > | --- | --- | --- |
+> > | Ações em Tesouraria | devedor | redutora do PL |
+> > | Devoluções de Vendas · Tributos sobre Vendas | devedor | deduções da receita bruta |
+> > | Resultado Negativo de Equivalência Patrimonial | devedor | despesa (resultado negativo) |
+> > | Depreciação Acumulada · EPCLD | **credor** | redutoras do ativo |
+> > | Adiantamento de Clientes | **credor** | passivo (recebeu antes de entregar) |
+> > | Reversão de Provisões Trabalhistas · Receita de Dividendos | **credor** | receitas |
+> > | Ajuste de Avaliação Patrimonial | **credor** | PL (o enunciado já diz "saldo credor") |
+>
+> > [!tip] 💡 Macete
+> > O balancete fecha, então some o lado com menos contas (13 credoras contra 18 devedoras) e confira se o total é igual ao do outro lado.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#Balancete de verificação]] (ponte para [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação]]) — o cofre traz a finalidade (partidas dobradas) e o que o balancete **não** detecta; a natureza do saldo das contas redutoras e de resultado, e o exercício de somar os saldos, **não estão no cofre** (a busca por saldos devedores e credores não achou). Nada foi grifado.
+> > **Fonte:** comentário do TEC (balancete organizado conta a conta, total 1.317.000,00 nos dois lados) · cofre `MATERIAS/P1 - Contabilidade Geral.md:107` · TEC #400604
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Analista I, Pref. Cubatão, 2019) — Depreciação (CPC 27): valor residual e valor depreciável
+> Assinale a alternativa **incorreta**.
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, desde que o valor residual do ativo não exceda o seu valor contábil.</mark>
+> (B) O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil.
+> (C) <mark style="background:#affad1">O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente é significativo e por isso material para o cálculo do valor depreciável.</mark>
+> (D) A depreciação do ativo se inicia quando este está disponível para uso, ou seja, quando está no local e em condição de funcionamento na forma pretendida pela administração. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda (ou incluído em um grupo de ativos classificado como mantido para venda).
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C
+> > **CPC 27, item 53:** na prática, o valor residual frequentemente <mark style="background:#fff88f"><span class="g-cond">não é significativo</span> e por isso <span class="g-cond">imaterial</span></mark> para o cálculo do valor depreciável. A alternativa inverte para "é significativo" e "material".
+> >
+> > **(A)** é o item 52, literal: depreciar mesmo com valor justo acima do contábil, desde que o residual não supere o contábil. **(B)** é o item 51. **(D)** é o item 55.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A (A) soa contraintuitiva (depreciar um ativo que valorizou), mas é cópia do item 52. A errada é a (C), que troca "não é significativo / imaterial" por "é significativo / material".
+>
+> > [!tip] 💡 Macete
+> > Valor residual: na prática, **insignificante** e por isso **imaterial**.
+>
+> > [!quote]- 📜 Texto literal — CPC 27, itens 51 a 53 e 55
+> > "51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil [...]
+> >
+> > 52. A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, <span class="g-cond">desde que o valor residual do ativo não exceda o seu valor contábil</span>. A reparação e a manutenção de um ativo não evitam a necessidade de depreciá-lo.
+> >
+> > 53. O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente <mark style="background:#fff88f">não é significativo e por isso imaterial</mark> para o cálculo do valor depreciável.
+> >
+> > 55. A depreciação do ativo se inicia quando este está disponível para uso [...]. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda [...] ou, ainda, na data em que o ativo é baixado, o que ocorrer primeiro. Portanto, a depreciação não cessa quando o ativo se torna ocioso ou é retirado do uso normal, a não ser que o ativo esteja totalmente depreciado. [...]"
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;|Depreciação, Amortização e Exaustão]] — já traz o início (disponível para uso), o término (mantido para venda) e que a ociosidade não cessa a depreciação (itens 52 e 55, em `:886`). O item 53 (residual "não significativo, imaterial") e a revisão do item 51 **não aparecem** na busca; nada foi grifado.
+> > **Fonte:** comentário do TEC (CPC 27, itens 51 a 53 e 55) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:874`, `:886` · TEC #2131203
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Contador, IPC Arraial do Cabo, 2025) — CPC 26: informação que deve ser divulgada de forma destacada (item 51)
+> As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa:
+>
+> (A) a razão de se usar período mais longo ou mais curto
+> (B) o fato de que não são inteiramente comparáveis os valores comparativos apresentados em certas demonstrações
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">os eventos ou condições que possam lançar dúvidas significativas acerca da capacidade de a entidade continuar em operação</mark>
+> (D) <mark style="background:#affad1">o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior</mark>
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D
+> > **CPC 26 (R1), item 51, "a":** a entidade deve apresentar <mark style="background:#fff88f">de forma destacada</mark> o <span class="g-comp">nome da entidade</span> (ou outro meio de identificação) e qualquer alteração nessa identificação desde o fim do período anterior.
+> >
+> > **(A)** e **(B)** são divulgações do item 36 (período mais longo ou mais curto que um ano), mas não estão na lista de destaque. **(C)** é divulgação do item 25 (incertezas de continuidade), também sem destaque especial.
+>
+> > [!example]- 🧩 Quadro
+> > | Alternativa | Item do CPC 26 | É de destaque (item 51)? |
+> > | --- | --- | --- |
+> > | (A) razão do período mais longo ou mais curto | 36, "a" | não, é divulgação |
+> > | (B) montantes comparativos não inteiramente comparáveis | 36, "b" | não, é divulgação |
+> > | (C) incertezas sobre a continuidade | 25 | não, é divulgação (quando existirem) |
+> > | (D) nome da entidade e alteração | 51, "a" | **sim** |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > As três erradas são exigências reais do CPC 26, só que de divulgação, não de destaque. A pergunta é sobre o que vai "de forma destacada" (item 51), e a (C) é a que mais parece importante.
+>
+> > [!quote]- 📜 Texto literal — CPC 26 (R1), itens 51, 36 e 25
+> > "51. A entidade deve apresentar as seguintes informações <mark style="background:#fff88f">de forma destacada</mark> e repeti-las quando necessário para a adequada compreensão das informações apresentadas: (a) o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior. [...]"
+> >
+> > "36. O conjunto completo das demonstrações contábeis deve ser apresentado pelo menos anualmente (inclusive informação comparativa). Quando se altera a data de encerramento [...] e as demonstrações contábeis são apresentadas para um período mais longo ou mais curto do que um ano, a entidade deve divulgar, além do período abrangido: (a) a razão para usar um período mais longo ou mais curto; e (b) o fato de que não são inteiramente comparáveis os montantes comparativos apresentados nessas demonstrações."
+> >
+> > "25. [...] Quando a administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação no futuro previsível, essas incertezas devem ser divulgadas. [...]"
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — o cofre traz a continuidade (item 25, em `:2005`); a lista de destaque do item 51 e o período diferente de um ano (item 36) **não apareceram** na busca (entraram pelo comentário do TEC). Nada foi grifado.
+> > **Fonte:** comentário do TEC (CPC 26 (R1), itens 25, 36 e 51) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1974` · TEC #3692333
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Gestor Governamental, SCGE-PE, 2026) — DVA: tributos, receita bruta e utilidade da demonstração
+> Em relação à Demonstração do Valor Adicionado (DVA) e seus componentes, considere:
+>
+> **I**. Na DVA os tributos não são vistos como redutores do valor adicionado, mas como distribuição do valor adicionado gerado pela empresa para o Governo.
+>
+> **II**. Uma das utilidades da DVA é analisar a capacidade de geração de valor e a forma de distribuição das riquezas de cada empresa.
+>
+> **III**. Na Demonstração do Valor Adicionado deve ser considerada a Receita Bruta de Vendas (incluindo os tributos sobre a venda) para o cálculo do valor adicionado.
+>
+> Está correto o que se afirma em:
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> (B) <mark style="background:#affad1">I, II e III.</mark>
+> (C) III, apenas.
+> (D) I, apenas.
+> (E) II, apenas.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B
+> > As três estão corretas (CPC 09). **I** (item 21): a receita entra <span class="g-cond">antes dos tributos</span>, porque eles são destinação da riqueza ao governo, no segundo bloco. **II** (item 49): a DVA serve para ver <mark style="background:#fff88f">a capacidade de geração e a distribuição da riqueza</mark>. **III** (item 14): a receita é a <mark style="background:#fff88f">bruta, com os tributos incluídos</mark>, ao contrário da DRE.
+> >
+> > **(A)** descarta a II, que estava certa. As demais (C, D, E) descartam duas.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A II é a mais genérica das três e fácil de tratar como "enfeite". Aqui ela é cópia do item 49, e a questão só fechava com as três.
+>
+> > [!tip] 💡 Macete
+> > DVA: receita **bruta** (com tributos) na entrada; tributos como **distribuição** ao governo na saída.
+>
+> > [!quote]- 📜 Texto literal — CPC 09 (R1), itens 14, 21 e 49
+> > "14. [...] Receita de contrato com cliente — <mark style="background:#fff88f">inclui os valores dos tributos incidentes sobre essas receitas</mark> (por exemplo, ICMS, IPI, PIS e COFINS), ou seja, corresponde ao ingresso bruto ou faturamento bruto, mesmo quando na Demonstração do Resultado do Período tais tributos estejam fora do cômputo dessas receitas."
+> >
+> > "21. Os valores dessas receitas devem ser apresentados de forma bruta, ou seja, antes dos tributos sobre tais receitas, pois os tributos são considerados no segundo bloco, já que representam <mark style="background:#fff88f">uma destinação da riqueza para o governo</mark>."
+> >
+> > "49. A análise da DVA pode ainda ser efetuada combinando suas informações com variáveis de mercado, para verificar como se comporta a capacidade da geração da riqueza da empresa e sua distribuição em diferentes ambientes econômicos."
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);|Demonstração do Valor Adicionado (CPC 09)]] — a estrutura já tem "(+) Vendas (receita bruta, inclusive IPI e tributos)" em `:2141` e "Governo" na distribuição; o item 49 (utilidade da análise) **não apareceu** na busca. Nada foi grifado.
+> > **Fonte:** comentário do TEC (CPC 09 (R1), itens 14, 21 e 49) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2121`, `:2141` · TEC #3823132
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista Desenvolvimento Gestão Júnior, Metrô-SP, 2019) — Capital circulante líquido: ativo circulante a partir da variação
+> Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
+>
+> Ativo circulante em 31 de dezembro de 2017: R$ 1.100,00
+> Passivo circulante em 31 de dezembro de 2017: R$ 1.000,00
+> Passivo circulante em 31 de dezembro de 2018: R$ 1.500,00
+> Aumento do capital circulante líquido de 2017 para 2018: R$ 400,00
+>
+> O valor do ativo circulante da empresa em 31 de dezembro de 2018 é
+>
+> (A) R$ 500,00
+> (B) − R$ 1.000,00
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.800,00</mark>
+> (D) <mark style="background:#affad1">R$ 2.000,00</mark>
+> (E) R$ 2.100,00
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D
+> > O enunciado dá a **variação** do CCL (+400), não o CCL de 2018. Primeiro ache o CCL de 2017 e some o aumento, depois volte para o ativo: <mark style="background:#fff88f">CCL = AC − PC</mark>.
+> >
+> > CCL 2017 = 1.100 − 1.000 = <span class="g-num">100</span> · CCL 2018 = 100 + 400 = <span class="g-num">500</span> · AC 2018 = CCL 2018 + PC 2018 = 500 + 1.500 = <span class="g-num">2.000</span>.
+> >
+> > Pelo caminho do TEC (variação): 400 = (AC 2018 − 1.100) − (1.500 − 1.000), logo AC 2018 = 2.000. **(A)** R$ 500 é só o CCL de 2018, sem somar o passivo circulante.
+>
+> > [!example]- 🧩 Quadro
+> > | Passo | Conta | Resultado |
+> > | --- | --- | --- |
+> > | 1 | CCL 2017 = AC − PC | 1.100 − 1.000 = 100 |
+> > | 2 | CCL 2018 = CCL 2017 + aumento | 100 + 400 = 500 |
+> > | 3 | AC 2018 = CCL 2018 + PC 2018 | 500 + 1.500 = **2.000** |
+>
+> > [!tip] 💡 Macete
+> > "Aumento do CCL" é variação: calcule o CCL do ano-base, some o aumento e só então isole o ativo circulante (AC = CCL + PC).
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#Índices de Liquidez]] — traz CCL = AC − PC (`:321`), CCL positivo, zero e negativo; o cálculo **reverso** a partir da variação do CCL **não está no cofre**. Nada foi grifado.
+> > **Fonte:** comentário do TEC (equação da variação do CCL) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321` · TEC #1117772
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref. Cuiabá, 2016) — Constituição da companhia por subscrição particular (Lei 6.404, arts. 82 e 88)
+> Leia o fragmento a seguir.
+>
+> "Na constituição da companhia por _____ não há utilização de _____ organizado e assinado pelos fundadores. O documento utilizado para formalizar a constituição é a _____."
+>
+> Assinale a opção que completa corretamente as lacunas do fragmento acima.
+>
+> (A) <mark style="background:#affad1">subscrição particular – prospecto – ata da deliberação dos subscritores em assembleia geral ou escritura pública.</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">subscrição particular – laudo de avaliação dos bens – ata da deliberação dos subscritores em assembleia geral.</mark>
+> (C) subscrição particular – estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
+> (D) subscrição particular – o estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
+> (E) subscrição pública – projeto de estatuto – escritura pública.
+>
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A
+> > Na **subscrição particular** <span class="g-cond">não há prospecto</span> nem registro na CVM, e a constituição se formaliza por <mark style="background:#fff88f">deliberação dos subscritores em assembleia geral <span class="g-cond">ou</span> escritura pública</mark> (**art. 88**). O prospecto organizado e assinado pelos fundadores é documento do pedido de registro da **subscrição pública** (**art. 82, § 1º, "c"**).
+> >
+> > **(B)** põe "laudo de avaliação dos bens" onde o gabarito tem o prospecto e deixa de fora a escritura pública. **(C)** e **(D)** trocam o prospecto pelo estudo de viabilidade (que também é da pública) e deixam só a escritura. **(E)** fala em subscrição pública, mas a pública exige assembleia geral de constituição.
+>
+> > [!example]- 🧩 Quadro
+> > | | Subscrição pública | Subscrição particular |
+> > | --- | --- | --- |
+> > | Registro na CVM | **prévio**, obrigatório (art. 82) | não há |
+> > | Intermediação | instituição financeira (art. 82) | — |
+> > | Documentos do pedido | estudo de viabilidade, projeto de estatuto, **prospecto** (art. 82, § 1º) | nenhum desses |
+> > | Formalização | assembleia geral de constituição | assembleia dos subscritores **ou** escritura pública (art. 88) |
+>
+> > [!tip] 💡 Macete
+> > Particular = **sem prospecto**; formaliza por assembleia **ou** escritura. Pública = CVM + prospecto + estudo + projeto de estatuto.
+>
+> > [!quote]- 📜 Texto literal — Lei 6.404/1976, arts. 82 e 88
+> > "Art. 82. A constituição de companhia por <span class="g-cond">subscrição pública</span> depende do prévio registro da emissão na Comissão de Valores Mobiliários, e a subscrição somente poderá ser efetuada com a intermediação de instituição financeira. § 1º O pedido de registro de emissão obedecerá às normas expedidas pela Comissão de Valores Mobiliários e será instruído com: a) o estudo de viabilidade econômica e financeira do empreendimento; b) o projeto do estatuto social; c) o prospecto, organizado e assinado pelos fundadores e pela instituição financeira intermediária."
+> >
+> > "Art. 88. A constituição da companhia por <mark style="background:#fff88f">subscrição particular</mark> do capital pode fazer-se por <mark style="background:#fff88f">deliberação dos subscritores em assembléia-geral ou por escritura pública</mark>, considerando-se fundadores todos os subscritores."
+>
+> > [!info] 🔗 Na matéria
+> > **Não está no cofre** (a busca por subscrição particular não achou nada, e não há nota de Direito Empresarial em `MATERIAS/`): os arts. 82 e 88 da Lei 6.404 entraram pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
+> > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 82 e 88) · TEC #337203
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos, 2020) — Direito de recesso do acionista (Lei 6.404, art. 109, V)
+> É correto afirmar que o direito de recesso, um dos instrumentos de proteção dos acionistas minoritários nas sociedades anônimas, consiste:
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">no equilíbrio das ações com e sem direito a voto, determinando que o número de ações preferenciais sem direito a voto, ou sujeitas à restrição no exercício-desse direito, não ultrapasse 50% do total das ações emitidas.</mark>
+> (B) na proteção do minoritário no caso de fechamento do capital de companhia aberta.
+> (C) na faculdade conferida aos acionistas minoritários de participar na composição do conselho de administração da companhia por meio de eleição de um conselheiro.
+> (D) <mark style="background:#affad1">na faculdade de o acionista retirar-se da sociedade em circunstâncias legalmente previstas, recebendo o valor de suas ações.</mark>
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D
+> > **Art. 109, V:** nem o estatuto nem a assembleia podem privar o acionista do direito de <mark style="background:#fff88f">retirar-se da sociedade nos casos previstos em lei</mark>, com **reembolso** do valor das ações (exemplo: art. 252, § 1º). Recesso é o mesmo que direito de retirada.
+> >
+> > As outras três são proteções reais do minoritário, mas **outros** institutos: **(A)** limite de <span class="g-num">50%</span> de ações preferenciais sem voto (art. 15, § 2º); **(B)** oferta pública no fechamento de capital e prêmio ao minoritário (art. 254-A); **(C)** eleição em separado e voto múltiplo no conselho de administração (art. 141).
+>
+> > [!example]- 🧩 Quadro
+> > | Alternativa | Instituto | Artigo | É recesso? |
+> > | --- | --- | --- | --- |
+> > | (A) | limite de ações preferenciais sem voto | art. 15, § 2º | não |
+> > | (B) | proteção no fechamento de capital (oferta pública, prêmio) | art. 254-A | não |
+> > | (C) | eleição em separado de conselheiro, voto múltiplo | art. 141 | não |
+> > | (D) | retirada da sociedade com reembolso | art. 109, V | **sim** |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Cada errada é uma proteção verdadeira do minoritário em outro artigo da Lei 6.404. O item só pede reconhecer o recesso como **saída com reembolso**. É prova do concurso de Santos (IBAM, 2020).
+>
+> > [!tip] 💡 Macete
+> > Recesso = **sair** da companhia e **receber** o valor das ações.
+>
+> > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 109, I a V
+> > "Art. 109. Nem o estatuto social nem a assembleia-geral poderão privar o acionista dos direitos de: I - participar dos lucros sociais; II - participar do acervo da companhia, em caso de liquidação; III - fiscalizar, na forma prevista nesta Lei, a gestão dos negócios sociais; IV - preferência para a subscrição de ações, partes beneficiárias conversíveis em ações, debêntures conversíveis em ações e bônus de subscrição, observado o disposto nos artigos 171 e 172; V - <mark style="background:#fff88f"><span class="g-cond">retirar-se da sociedade nos casos previstos nesta Lei</span></mark>."
+>
+> > [!info] 🔗 Na matéria
+> > **Não está no cofre** (a busca por recesso e direito de retirada só achou o recesso legislativo e processual, outros assuntos): o art. 109 da Lei 6.404 entrou pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
+> > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 15, 109, 141, 252 e 254-A; Tomazette, Curso de Direito Empresarial) · TEC #1550791
