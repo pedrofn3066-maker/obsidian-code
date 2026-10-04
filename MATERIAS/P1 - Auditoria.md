@@ -745,11 +745,44 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 - superavaliar Ativo e subavaliar Passivo **aumenta o PL**, o que ajuda a atrair investidores;
 - superavaliar Despesa e subavaliar Receita **reduz o lucro**, e com ele o tributo a pagar.
 
+**Exemplos do PDF** *(Fernandes, 2000, citado pelo TEC, pp. 4–5)*: a experiência mostra ser mais prático dirigir o teste principal de **super** às contas devedoras e o de **sub** às credoras. Como a escrituração é por partidas dobradas, o outro lado é testado por tabela:
+- salários de janeiro/19X1 provisionados indevidamente em 19X0: a despesa de pessoal fica **super** e, junto, Salários a pagar (Passivo Circulante) também fica **super**;
+- fatura de compra de matéria-prima não registrada, descoberta ao testar Fornecedores para sub: Fornecedores a pagar e Matéria-prima (Estoques, Ativo Circulante) ficam **sub**.
+
 > [!tip]- Lupa: super × sub — de onde o teste parte
 > **A ideia em uma frase:** a palavra dá a direção do caminho. SUPER parte do maior (o saldo no razão) e desce até o documento; SUB parte do menor (o documento) e sobe até o razão.
 > **Passo a passo:** (1) veja se a conta é devedora (Ativo, Despesa) ou credora (Passivo, Receita); (2) devedora → teste principal é de superavaliação, razão → documento; credora → teste principal é de subavaliação, documento → razão; (3) o teste secundário é sempre o inverso. Exemplo do seu caderno: despesa ativada indevidamente no estoque faz o Ativo subir e a despesa sumir da DRE, então o lucro sobe. Efeito **super**, nunca sub (ver [[ERRO AUDITORIA]], 24/09).
 > **Leitura a partir do próprio Bizu** (confira antes de usar em prova): o caminho do SUB (documento → razão) é o mesmo do **rastreamento** (integridade), e o do SUPER (razão → documento) é o do **vouching** (existência), definidos logo abaixo.
 > **Onde costuma escorregar:** inverter a direção (super partindo do documento) ou o grupo de contas (Passivo no teste de super). Foi o que aconteceu nas três questões seguidas de 24/09, em que o efeito saiu invertido.
+
+### Que teste vai com qual conta
+
+O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entram no teste de superavaliação enquanto as do **Passivo** entram no de subavaliação *(TEC, pp. 23 e 26–27)*.
+
+| Grupo | Conta | Teste | Como o PDF descreve |
+| --- | --- | --- | --- |
+| Ativo (super) | Caixa | contagem física | verifica a quantidade de numerário em caixa |
+| Ativo (super) | Bancos | conferência com os extratos | saldos dos extratos conferem com os do balanço |
+| Ativo (super) | Clientes | liquidação subsequente e cut-off de vendas | verifica se houve quitação na data prevista e se as vendas foram contabilizadas pelo regime de competência (notas fiscais emitidas no mês contabilizadas no próprio mês) |
+| Ativo (super) | Aplicações financeiras | apropriação de rendimento pró-rata | rendimentos contabilizados no próprio mês |
+| Ativo (super) | Permanente | cálculo global | verificam-se os lançamentos de depreciação e correção monetária cabíveis a cada bem |
+| Passivo (sub) | Fornecedores | liquidação subsequente | dívidas pagas em tempo hábil; lançamentos pelo regime de competência |
+| Passivo (sub) | Impostos | liquidação subsequente e cálculo global | provisionado no mês de competência e pago na data correta; saldo da conta (ou receita a tributar) × alíquota, conferindo se foi provisionado ou pago conforme a lei |
+| Passivo (sub) | Patrimônio líquido | cálculo global, correção monetária e exame de documentos | variações ocorridas corretamente demonstradas |
+
+> [!warning]- Dois trechos confusos no PDF (p. 26)
+> - Clientes, construção civil: o PDF diz que a conta "poderá ser testada verificando se seu saldo é igual ao de receita do exercício futuro (verificar se a receita está sendo apropriada à medida que se recebe)". A comparação não fica clara; confira em Crepaldi antes de usar.
+> - Permanente: o PDF diz "será pago o valor das contas do permanente", sem sentido contábil (provável erro de transcrição). O quadro guarda só a parte que se entende.
+
+> [!tip]- Lupa: que teste vai com qual conta
+> **A ideia em uma frase:** cada teste responde a uma pergunta diferente sobre a conta, e a banca costuma trocar o nome do teste por outro; o nome já dá a pergunta.
+> **Passo a passo:** contagem física: o numerário existe no caixa? Liquidação subsequente: o que estava em aberto foi quitado depois do balanço, na data prevista? Pró-rata: o rendimento foi apropriado no próprio mês? Cálculo global: o saldo bate com a base × taxa? Cut-off: o fato foi registrado no período certo? Exemplo do PDF (Impostos): pega-se o saldo da conta ou a receita a tributar, aplica-se a alíquota e verifica-se se foi provisionado ou pago conforme a lei. Exemplo ilustrativo (sem lastro): receita tributável de R$ 200.000 × alíquota de 5% = R$ 10.000; se o passivo mostra R$ 6.000, a conta está subavaliada.
+> **O erro clássico:** trocar os pares (contagem física em Clientes, liquidação subsequente em Caixa) ou aplicar teste de superavaliação a conta do Passivo. No PDF o Ativo é super e o Passivo é sub.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Testes de superavaliação e subavaliação]]: a regra de direção (razão → documento, documento → razão) de que esses testes dependem.
+> - [[P1 - Auditoria#Testes de corte (cut-off)]]: o detalhe do teste de Clientes.
+> - [[ERRO AUDITORIA]] (24/09): as três questões em que a direção do efeito saiu invertida.
 
 ### Rastreamento × vouching
 
@@ -779,6 +812,28 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 > 7. conferir a soma do registro inicial;
 > 8. selecionar parcela no registro inicial e conferir o seu valor com a documentação comprobatória.
 
+**Como a distorção aparece** *(TEC, pp. 24–25)*:
+
+| Teste | O que quer detectar | A distorção aparece como |
+| --- | --- | --- |
+| Superavaliação (razão → documento) | superavaliação de **débitos** | falta de documento ou documento inválido; soma a maior dos registros ou do razão geral; transporte a maior do valor do documento para o registro inicial, ou de um registro para outro ou para o razão geral |
+| Subavaliação (documento → razão) | subavaliação de **créditos** | não inclusão do documento no registro inicial; soma a menor dos registros ou do razão geral; transporte a menor do valor do documento para o registro inicial, ou de um registro para outro ou para o razão geral |
+
+> [!warning]- Divergência entre o TEC e o Bizu na ordem dos passos
+> O TEC (pp. 24–25) lista **8 passos** na superavaliação e **7** na subavaliação; o Bizu acima lista 8 e 9. Na superavaliação a sequência coincide, exceto que o passo 2 do TEC manda conferir o débito "com o valor total do registro geral", onde o Bizu diz "registro final". Na subavaliação o TEC pula dois passos: depois de conferir a soma do registro intermediário, vai direto a "verificar a inclusão do valor total do registro final no razão geral", sem a inclusão do total do intermediário no final e sem a soma do registro final. Vale a sequência completa do Bizu; o esquema das pp. 29–30 do TEC mostra a cadeia inteira (documento, registro inicial, intermediário, final, razão).
+
+### Testes de corte (cut-off)
+
+O corte serve principalmente para verificar a observância do **princípio da competência**: receitas e despesas devem estar no período a que pertencem *(TEC, p. 12)*. Também se aplica a elementos patrimoniais, como **estoques de mercadorias** e **duplicatas a receber**. Para assegurar que não há valores de um exercício registrados no anterior ou no posterior, o teste pode incluir *(p. 13)*:
+
+1. determinar o momento em que os registros auxiliares e os documentos relacionados refletem o levantamento do inventário (mercadorias adquiridas no ano 2 não podem constar do inventário do ano 1);
+2. pedir informação a clientes, fornecedores e bancos sobre direitos e obrigações que devam constar das demonstrações do exercício;
+3. confrontar as notas fiscais de venda emitidas até o encerramento com os documentos de despacho, para confirmar a remessa das mercadorias até a data do balanço. <mark style="background:rgba(240, 200, 0, 0.2)">A receita de vendas se realiza na entrega ao cliente</mark>, não na emissão da nota.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Que teste vai com qual conta]]: o cut-off de vendas é o teste de Clientes no quadro de contas.
+> - [[P1 - Auditoria#- Evidência em Auditoria;]]: o pedido de informação a clientes, fornecedores e bancos é a confirmação externa, cujo quadro de terminologia está ali.
+
 ### Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)
 
 - 💣 **Saldo credor de caixa:** em condições normais a conta Caixa não pode ter saldo credor. Caso clássico: receita de vendas não escriturada para não pagar imposto.
@@ -795,6 +850,64 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
   - **não encobertos:** sem lançamento contábil na contrapartida;
   - **lapping:** em geral na cobrança de contas a receber; atribui-se o pagamento de um cliente a outro, e os recebimentos mais novos quitam as dívidas mais antigas;
   - **kiting:** aproveita o tempo de compensação dos cheques para encobrir faltas decorrentes de apropriação indébita.
+
+**Casos do PDF para ativo fictício e passivo oculto** *(TEC, pp. 3–4)*:
+- **fictício** (registrado, mas sem existência): empresário paga compromissos pessoais com recursos da empresa e manda o contador registrar como "Despesas Diversas" de determinado cliente, `D – Despesas Diversas / C – Caixa`. O gasto não tem respaldo e foi lançado só para "fechar" a contabilidade (o lançamento do exemplo é uma despesa sem lastro, usada pelo PDF para ilustrar o registro de algo que não existe);
+- **oculto** (existe, mas não está contabilizado): funcionário dispensado move reclamação trabalhista que a entidade não registra.
+
+O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é contabilizado.
+
+**Presunções legais: o detalhe do TEC** *(pp. 5–7; o PDF cita acórdãos do Conselho de Contribuintes e não indica o artigo da lei)*
+
+**Saldo credor de Caixa.** A escrituração que indica saldo credor de Caixa constitui <mark style="background:rgba(240, 200, 0, 0.2)">presunção legal de omissão de receitas</mark> *(p. 5)*. Na reconstituição do saldo, excluem-se valores de cheques que, embora destinados a suprir a conta, foram compensados por depósitos bancários; se ainda resultar saldo credor, presume-se receita omitida e não tributada.
+
+> [!quote]- Texto literal: reconstituição do Caixa (Acórdão 107-04.318, conforme o PDF, p. 5)
+> "Se a reconstituição do saldo da conta Caixa, mediante a exclusão de valores representados por cheques que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
+
+**Suprimentos não comprovados.** Provada a omissão de receita (por indícios na escrituração ou outro elemento de prova), a autoridade pode **arbitrá-la** pelo valor dos recursos de Caixa fornecidos por administradores, sócios de sociedade não anônima, titular de empresa individual ou acionista controlador, se a efetividade da entrega e a origem não forem comprovadas *(p. 5)*. Vale para empréstimo e para aumento de capital; a prova exige documentação hábil, idônea e coincidente em datas e valores.
+
+> [!quote]- Texto literal: suprimentos não comprovados (conforme o PDF, p. 5)
+> A legislação do Imposto de Renda determina que uma vez provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de Caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da Companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.
+>
+> "A prova da origem e efetiva entrega dos recursos, tanto para suprimento de caixa, como para integralização de capital, deve ser comprovada por documentação hábil, idônea e coincidente, em datas e valores, por administradores, sócios da sociedade não anônima, titular da empresa individual ou pelo acionista controlador da companhia." [Acórdão 1025, DF/Fortaleza/3ª Turma – de 04/04/2002]
+
+**Levantamento quantitativo por espécie** *(p. 6)*. Compara, por espécie, as quantidades de matérias-primas e produtos intermediários usados no processo produtivo:
+- **lado A:** estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período;
+- **lado B:** produtos vendidos escriturados no Diário + estoque final (Registro de Inventário);
+- <mark style="background:rgba(240, 200, 0, 0.2)">A maior que B</mark> (diferença positiva): presume-se venda de produtos sem emissão ou sem registro de notas fiscais;
+- <mark style="background:rgba(240, 200, 0, 0.2)">A menor que B</mark> (diferença negativa): presume-se compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados;
+- receita omitida = diferença de quantidades × **preços médios de venda ou de compra, conforme o caso**, em cada período de apuração. Aplica-se também às empresas comerciais, quanto às mercadorias adquiridas para revenda.
+
+> [!quote]- Texto literal: levantamento quantitativo por espécie (conforme o PDF, p. 6; a lei não é citada)
+> A legislação vigente estabelece outra hipótese de presunção legal de omissão de receitas, que consiste na identificação de receitas omitidas através de levantamento, por espécie, das quantidades de matérias primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica. Para efeito de determinação da receita omitida será apurada a diferença, positiva ou negativa, entre as somas das seguintes quantidades: A = Estoques de produtos, no início do período, constantes no Registro de Inventário + produtos fabricados + matérias primas e produtos intermediários utilizados no período. B = Produtos vendidos escriturados no Diário + estoques, no final do período, constantes no Registro de Inventário.
+>
+> Diferença positiva: Se a soma de "A" for maior que a de "B" ficará configurada a presunção de venda de produtos sem a emissão ou sem registro de notas fiscais.
+>
+> Diferença negativa: Se, ao contrário, "A" resultar menor que "B", presumir-se-á que houve compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados.
+>
+> Considera-se receita omitida o valor resultante da multiplicação das diferenças de quantidades de produtos ou de matérias-primas e produtos intermediários pelos respectivos preços médios de venda ou de compra, conforme o caso, em cada período de apuração abrangido pelo levantamento. O critério de apuração de receita omitida aplica-se, também, às empresas comerciais, relativamente às mercadorias adquiridas para revenda.
+
+> [!tip]- Lupa: levantamento quantitativo, lado A × lado B
+> **A ideia em uma frase:** conferir se tudo o que a empresa tinha ou produziu foi vendido ou ainda está no estoque; a sobra ou a falta indica receita ou compra fora dos livros.
+> **Passo a passo:** (1) some o lado A (o que havia e entrou no processo); (2) some o lado B (o que saiu vendido e o que sobrou); (3) A maior que B: o que "sumiu" foi vendido sem nota; A menor que B: há mais saída do que entrada, então houve compra paga com ingresso não escriturado; (4) multiplique a diferença de quantidade pelo preço médio. Exemplo ilustrativo (sem lastro): lado A = 1.000 unidades e lado B = 900 unidades dão diferença positiva de 100; com preço médio de R$ 50, a receita omitida presumida é de R$ 5.000.
+> **O erro clássico:** inverter o sinal (positiva = venda omitida; negativa = compra omitida) ou achar que a diferença já é a receita, esquecendo de multiplicar pelo preço médio. O PDF diz "de venda ou de compra, conforme o caso" sem amarrar cada preço a cada sinal; a associação venda-positiva e compra-negativa é leitura, não está escrita.
+
+**Depósitos bancários sem origem comprovada.** São presunção legal de omissão de receita os valores creditados em conta de depósito ou de investimento da pessoa jurídica cuja origem ela, **regularmente intimada**, não comprova com documentação hábil e idônea *(pp. 6–7)*. A regra não prejudica o sigilo bancário e serve para caracterizar e quantificar o ilícito a partir de informações obtidas de forma legítima, com ampla defesa do contribuinte.
+
+> [!quote]- Texto literal: depósitos bancários (conforme o PDF, pp. 6–7; a lei não é citada)
+> Constituem, também, presunção legal de omissão de receita, os valores creditados em conta de depósito ou de investimento mantida junto à instituição financeira, em relação aos quais o titular pessoa jurídica, regularmente intimado, não comprove, mediante documentação hábil e idônea, a origem dos recursos utilizados nas respectivas operações. Essa norma, que não prejudica a proteção do sigilo bancário, tem por objetivo, a partir da obtenção legítima das informações, a caracterização e quantificação do ilícito fiscal, sem nenhum arbítrio, mas de forma justa e correta, haja vista que a metodologia permite a mais ampla defesa por parte do contribuinte.
+
+**Omissão do registro de pagamentos efetuados.** A não escrituração de pagamentos feitos (compras omitidas) caracteriza omissão de receitas *(p. 7)*. A falta de registro contábil e fiscal da aquisição de mercadorias autoriza a presunção, em montante igual ao custo delas, **ressalvada prova em contrário**; a falta de contabilização de compras faz presumir que os custos foram pagos com recursos mantidos à margem da escrituração.
+
+> [!quote]- Texto literal: pagamentos não escriturados (acórdãos, conforme o PDF, p. 7)
+> "A falta de registro contábil e fiscal de aquisição de mercadorias autoriza a presunção de omissão de receita, em montante correspondente ao custo dessas mercadorias, ressalvada prova em contrário (tributação que se solidifica quando o contribuinte não apresenta prova que descaracteriza a presunção)." [Acórdão 1.044 – CSRF-MF/1ª turma – 26/11/90]
+>
+> "A falta de contabilização de compras autoriza a presunção de que os valores dos respectivos custos foram pagos com recursos mantidos à 171 margem da escrituração, omitidos, portanto, dos resultados da empresa." [Acórdão 103-12.162 1º CC MF/3ª Câmara – de 09/11/93]
+>
+> O "171" antes de "margem" é ruído do PDF, transcrito como veio.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]: os mesmos institutos com base legal na LC 214/2025: inc. II (saldo credor de caixa), IV (falta de escrituração de pagamentos), VI (falta de registro contábil de documento relativo a operações com bens ou serviços), VII (valores creditados sem origem comprovada), VIII (suprimento de caixa) e IX (diferença no controle quantitativo). Lá estão o ônus da prova do sujeito passivo (§ 2º) e as questões do IBAM (Q141, Q144, Q150 e Q153) sobre esses incisos.
 
 > [!tip]- Lupa: oculto × fictício
 > **A ideia em uma frase:** "oculto" e "fictício" se separam por duas perguntas, *está registrado?* e *existe?*, e valem igual para Ativo e Passivo.
@@ -827,6 +940,38 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 - **Exame físico:** inspeção física dos bens do imobilizado, das obras em andamento e do imobilizado fora de uso;
 - **Confirmação:** cartórios (escrituras), fornecedores (bens adquiridos a prazo) e advogados (processos em andamento);
 - **Documentos originais:** exame documental das compras e das vendas de imobilizado.
+- **Cálculo:** recálculo da depreciação *(TEC, p. 11)*.
+
+### Perda de valor do imobilizado e do intangível (Lei 6.404/76)
+
+O PDF reproduz a Lei das S.A. (sem citar o artigo) como base do teste de recuperabilidade, que o auditor usa para descobrir irregularidades *(TEC, pp. 19–21)*. A diminuição do valor dos elementos do imobilizado e do intangível é registrada periodicamente em três contas:
+
+| Conta | Corresponde à perda de valor de |
+| --- | --- |
+| **Depreciação** | direitos que têm por objeto **bens físicos** sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência |
+| **Amortização** | capital aplicado em direitos da **propriedade industrial ou comercial** e outros de existência ou exercício de **duração limitada**, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado |
+| **Exaustão** | direitos cujo objeto sejam **recursos minerais ou florestais**, ou bens aplicados nessa exploração, em decorrência da exploração |
+
+Além disso, a companhia deve analisar **periodicamente** a recuperação dos valores do imobilizado e do intangível para: (I) registrar perdas quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam, ou quando comprovado que não poderão produzir resultados suficientes para recuperar o valor; (II) revisar e ajustar os critérios de vida útil econômica estimada e de cálculo da depreciação, exaustão e amortização.
+
+> [!quote]- Texto literal: perda de valor do imobilizado e do intangível (Lei 6.404/76, conforme o PDF, pp. 20–21)
+> Segundo a Lei 6.404/76, a diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente nas contas de:
+>
+> a) **depreciação**, quando corresponder à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência;
+>
+> b) **amortização**, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
+>
+> c) **exaustão**, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+>
+> Além disso, a companhia deverá efetuar, periodicamente, análise sobre a recuperação dos valores registrados no imobilizado e no intangível, a fim de que sejam:
+>
+> I – registradas as perdas de valor do capital aplicado quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou
+>
+> II – revisados e ajustados os critérios utilizados para determinação da vida útil econômica estimada e para cálculo da depreciação, exaustão e amortização.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);]]: o CPC 01 em detalhe (indicadores, teste anual dos três casos, roteiro de cálculo, lançamento da perda e da reversão).
+> - [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]]: início e término da depreciação, métodos e vida útil.
 
 ### Auditoria em investimentos
 
@@ -836,16 +981,51 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 - determinar avaliação adequada dos investimentos e apresentação correta nas demonstrações financeiras;
 - descobrir e divulgar eventuais ônus sobre os investimentos;
 - determinar o registro adequado de resultados e de receitas com investimentos.
+- determinar a existência dos investimentos em poder da companhia ou em custódia com terceiros, e a aplicação dos princípios de contabilidade em bases uniformes *(TEC, p. 10)*.
+
+**Exemplos de procedimentos** *(TEC, p. 10)*: exame e contagem física dos investimentos; confirmação com terceiros; exame documental de vendas e compras; cálculo da participação acionária; exame dos registros; correlação entre contas do ativo e do passivo; análise da equivalência patrimonial; observação da classificação adequada.
 
 > [!warning]- Trecho cortado no Bizu
 > Os procedimentos para existência e propriedade dos investimentos "normalmente compreendem exame ou confirmação", e o texto do Bizu termina aí, sem a lista. Complete pela NBC/livro-texto antes de dar o item como estudado.
+>
+> O TEC (p. 10) traz os exemplos de procedimentos listados acima, que cobrem em parte a lacuna. Não é a lista da NBC: continua valendo completar pela norma.
 
 ### Auditoria das contas de resultado — objetivos
 
 - determinar se todas as receitas, custos e despesas atribuídos ao período estão devidamente comprovados e contabilizados;
 - determinar se as que não são do período, ou que beneficiem exercícios futuros, estão corretamente diferidas;
+- determinar se custos e despesas estão corretamente contrapostos às receitas devidas *(TEC, p. 12)*;
 - determinar se estão contabilizadas de acordo com os princípios de contabilidade, em bases uniformes;
 - determinar se estão corretamente classificadas nas demonstrações contábeis e se as divulgações cabíveis constam em notas explicativas.
+
+**Exemplos de procedimentos** *(TEC, p. 12)*: exame das contas correlatas ao balanço patrimonial; estudo e avaliação dos controles internos e testes de procedimentos; estudo, análise e exame das contas de resultado.
+
+### Objetivos de auditoria por conta do balanço
+
+Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade aplicados em bases uniformes** e **classificação correta nas demonstrações, com divulgação em notas explicativas** *(TEC, pp. 7–12)*. O que muda é o objetivo específico. Os procedimentos variam conforme o auditor; os do quadro são exemplos do PDF *(p. 7)*. Imobilizado, investimentos e resultado estão acima.
+
+| Conta | Objetivos específicos | Exemplos de procedimentos |
+| --- | --- | --- |
+| **Disponibilidades** *(pp. 7–8)* | existência (na companhia, em bancos ou com terceiros); pertencer à companhia; restrições de uso ou vinculações em garantia | contagem de caixa e fundo fixo, aplicações financeiras, confirmação de saldos bancários, pessoas autorizadas a assinar, cheques pagos, avisos bancários, atas, contratos, conciliações, razão auxiliar dos bancos, juros pagos ou recebidos |
+| **Contas a receber** *(p. 8)* | existência e representatividade contra os devedores; propriedade da companhia; restrições de uso, garantias ou contingências | contagem de duplicatas e títulos a receber, adiantamentos a fornecedores e funcionários, exame de vendas e contratos, cálculo de juros, investigação detalhada das vendas e da baixa de duplicatas, inquérito |
+| **Estoques** *(pp. 8–9)* | existência (na companhia, em custódia com terceiros ou em trânsito); propriedade; estoques penhorados ou dados em garantia | exame de matérias-primas, produtos em processo e acabados, confirmação com terceiros, notas fiscais de compra e venda, contratos, cálculo de impostos, preço unitário |
+| **Despesas antecipadas** *(p. 9)* | representar gastos efetivos que beneficiarão o período subsequente | confirmação com seguradoras, faturas, notas fiscais, apólices, cálculo da amortização mensal, observação dos controles internos |
+| **Realizável a longo prazo** *(pp. 9–10)* | os mesmos de caixa, contas a receber e estoques; muda só a realização, em prazo superior a um exercício | os mesmos de caixa, contas a receber e estoques |
+| **Passivos** *(p. 11)* | pertencer à companhia; ativos dados em garantia ou vinculações aos passivos | contagem de contas a pagar, confirmação com fornecedores, notas fiscais, cálculo dos encargos, impostos a pagar, verificação de passivos não registrados |
+| **Patrimônio líquido** *(pp. 11–12)* | ações ou títulos do capital social adequadamente autorizados e emitidos; cumprimento do estatuto e das obrigações sociais e legais; restrições de uso das contas patrimoniais | contagem das ações, confirmação da participação acionária, atas e estatutos, contas de reserva, correlação entre saldos de reservas e resultado do exercício |
+
+> [!quote]- Texto literal: classificação do realizável a longo prazo (conforme o PDF, p. 10; o artigo não é citado)
+> A Lei das S.A. determina a classificação como realizável a longo prazo para os direitos após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia.
+
+> [!tip]- Lupa: o que muda de uma conta para outra
+> **A ideia em uma frase:** todas as contas dividem o mesmo esqueleto (princípios contábeis uniformes, classificação e notas explicativas); a pergunta que muda é a específica de cada uma.
+> **Passo a passo:** (1) identifique a conta que o enunciado trata; (2) olhe na coluna do meio do quadro o objetivo dela; (3) descarte a alternativa que traz o objetivo de outra conta. Exemplo ilustrativo (sem lastro): o item fala em "ações adequadamente autorizadas e emitidas": é patrimônio líquido; se falasse em "existência física e permanência em uso", seria imobilizado.
+> **Onde costuma escorregar:** transplantar o objetivo de uma conta para outra. No rol do PDF, "existência" aparece em disponibilidades, contas a receber, estoques, investimentos e imobilizado; despesas antecipadas, passivos e patrimônio líquido têm objetivos próprios (gasto efetivo para o período seguinte, titularidade e garantias, autorização e emissão das ações).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Auditoria do imobilizado]] e [[P1 - Auditoria#Auditoria em investimentos]]: as duas contas do ativo que a nota já tinha, no mesmo formato de objetivos e procedimentos.
+> - [[P1 - Auditoria#Passivo — principais erros]]: os erros e as intenções de quem distorce o passivo; o quadro acima dá o que o auditor quer determinar.
+> - [[ERRO AUDITORIA]]: o quadro de 27/09 sobre efeitos de fraudes e erros em disponibilidades (a mesma matéria, vista pelo lado do lançamento).
 
 ### Passivo — principais erros
 
@@ -889,6 +1069,27 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 # Bloco D:
 
 ## - Auditoria Fiscal;
+
+**Auditoria fiscal (tributária)** *(TEC, pp. 1–3, a partir de Crepaldi, 2015)*: tem por objetivo analisar <mark style="background:rgba(240, 200, 0, 0.2)">se todas as obrigações tributárias estão sendo seguidas corretamente</mark> pela empresa, o que inclui pagamento e recuperação de impostos e demais aspectos fiscais. Segundo o texto, ela permite:
+
+- observar a correta contabilização das despesas;
+- levantar créditos tributários ignorados pela contabilidade, que poderiam ser reavidos ou compensados;
+- constatar se os procedimentos contábeis estão em consonância com as determinações da Receita Federal e das Fazendas estaduais e municipais;
+- investigar a escrituração dos créditos permitidos pela legislação e a correção de apropriações, amortizações, deduções e lançamentos;
+- verificar se os regimes de caixa e de competência são geridos de maneira satisfatória;
+- averiguar se a empresa evita, de forma eficiente, o cálculo de tributos sobre subvenções e incentivos fiscais no patrimônio líquido;
+- conferir se as retenções tributárias seguem a legislação;
+- rever as adições e exclusões das empresas no Lucro Real;
+- levantar se foram escriturados todos os livros e controles exigidos pelo fisco;
+- propor economia tributária e levantar dados para reformulações societárias e planejamentos tributários.
+
+⚠️ <mark style="background:rgba(240, 200, 0, 0.2)">Só pode ser realizada por servidor público empregado no ente tributante</mark> *(p. 2)*. O Auditor Fiscal é a autoridade administrativa incumbida de verificar o correto funcionamento do sistema tributário. Nessa auditoria ele testa áreas específicas das demonstrações para identificar fraudes e erros da administração com reflexo na base de cálculo do tributo, e o **Balanço Patrimonial** é o demonstrativo que ganha importância *(p. 3)*. Os testes estão em [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]].
+
+> [!quote]- Texto literal: art. 142 do CTN (TEC, p. 2)
+> "Compete privativamente a autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo o caso, propor aplicação da penalidade cabível".
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Lançamento]]: o art. 142 já está lá, com o mnemônico VDCIP; é o dispositivo que o PDF usa para sustentar que a auditoria fiscal cabe ao servidor da administração tributária.
 
 ### 1. DECRETO Nº 6.022/2007
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-15
@@ -1282,6 +1483,32 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > O auditor **deve** revisar o resultado das estimativas contábeis anteriores ou, quando aplicável, sua reestimativa subsequente — é procedimento **obrigatório** de avaliação de risco (entender como a administração trabalha e se há tendenciosidade), **não condicionado a suspeita prévia de erro/fraude**. Essa revisão retrospectiva serve para auxiliar na identificação e na avaliação dos riscos de distorção relevante no período corrente.
 
 > NBC TA 501, item 10 — identificado risco de distorção relevante relativo a litígios ou reclamações (ou indícios de que outros possam existir), o auditor deve, além dos demais procedimentos exigidos, <mark style="background:rgba(240, 200, 0, 0.2)">comunicar-se diretamente com os consultores jurídicos externos da entidade</mark>, por meio de circularização (carta de indagação aos advogados) elaborada pela administração e enviada pelo auditor, solicitando que os consultores se comuniquem diretamente com o auditor. Se lei, regulamento ou o órgão jurídico proibir o contato direto, o auditor executa procedimentos alternativos.
+
+**CPC 25 (R2): Provisões, Passivos Contingentes e Ativos Contingentes** *(TEC, pp. 13–18, 28)*. O capítulo o trata como dispositivo que aparece com frequência em Auditoria.
+
+- **Provisão** é passivo de prazo ou de valor incertos; **passivo** é obrigação presente, derivada de evento passado, cuja liquidação deve resultar em saída de recursos *(p. 14)*.
+- <mark style="background:rgba(240, 200, 0, 0.2)">Provisão se reconhece quando</mark> há obrigação presente (legal ou não formalizada) de evento passado, saída de recursos provável e estimativa confiável. Faltando uma das três, nenhuma provisão *(p. 16)*.
+- **Passivo contingente** não se reconhece; divulga-se, a menos que seja remota a saída de recursos *(p. 16)*. Tem duas origens: obrigação possível, cuja existência depende de evento futuro incerto fora do controle da entidade, ou obrigação presente não reconhecida porque a saída não é provável ou o valor não pode ser mensurado com confiabilidade *(pp. 14–15)*.
+- **Ativo contingente** não se reconhece; divulga-se quando for provável a entrada de benefícios. Se o ganho é praticamente certo, o ativo deixa de ser contingente e é reconhecido no período da mudança de estimativa *(pp. 16–17)*.
+- Em casos extremamente raros, há passivo que não pode ser reconhecido por não ser mensurável com confiabilidade: continua sendo contingente e a divulgação é requerida *(p. 17)*. É o ramo "não (raro)" do fluxograma da p. 18.
+
+> [!quote]- Texto literal: reconhecimento da provisão (CPC 25, conforme o PDF, p. 16)
+> Uma provisão deve ser reconhecida quando: (a) a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado; (b) seja provável que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, nenhuma provisão deve ser reconhecida.
+
+> [!quote]- Texto literal: passivo e ativo contingentes (CPC 25, conforme o PDF, pp. 16–17)
+> A entidade não deve reconhecer um passivo contingente. O passivo contingente é divulgado, a menos que seja remota a possibilidade de uma saída de recursos que incorporam benefícios econômicos. (p. 16)
+>
+> A entidade não deve reconhecer um ativo contingente. [...] O ativo contingente é divulgado quando for provável a entrada de benefícios econômicos. (p. 16)
+>
+> Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente. Uma contingência passiva também é originada em casos extremamente raros nos quais há um passivo que não pode ser reconhecido porque não pode ser mensurado confiavelmente. Divulgação é requerida para o passivo contingente. (p. 17)
+
+> [!warning]- Fluxograma da p. 18: o segundo losango "Saída provável?"
+> No esquema, o losango central (alcançado quando a obrigação presente é "não" e a saída é provável, ou quando a obrigação é "sim" e a saída não é provável) também se chama "Saída provável?". O "sim" dele leva a "Não fazer nada" e o "não" leva a "Divulgar o passivo contingente". Lido assim, contradiz o texto da p. 16 (passivo contingente se divulga, a menos que a saída seja remota). O rótulo parece errado; vale o texto das pp. 14–17.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a versão completa do CPC 25, com a tabela provável/possível/remota e as provas já absorvidas.
+> - [[P2 - CASP#- Provisões, passivos e ativos contingentes]]: a mesma estrutura na ótica pública, com contas de controle do PCASP.
+> - O procedimento da NBC TA 501, item 10 (circularização aos consultores jurídicos), logo acima, trata dos litígios e reclamações dos quais costumam sair essas obrigações.
 
 ## - Continuidade Normal das Atividades da Entidade;
 - [ ] status [dom:: 0] [peso:: 2]
