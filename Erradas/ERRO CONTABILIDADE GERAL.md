@@ -633,6 +633,7 @@ tags:
 > > | Adiantamento de Clientes | **credor** | passivo (recebeu antes de entregar) |
 > > | Reversão de Provisões Trabalhistas · Receita de Dividendos | **credor** | receitas |
 > > | Ajuste de Avaliação Patrimonial | **credor** | PL (o enunciado já diz "saldo credor") |
+> > | Capital Social · Reserva Legal · Reserva de Lucros a Realizar | **credor** | contas do PL: o que os sócios aportaram e o lucro retido. A exceção do PL é a conta redutora (Ações em Tesouraria, devedora) |
 >
 > > [!tip] 💡 Macete
 > > O balancete fecha, então some o lado com menos contas (13 credoras contra 18 devedoras) e confira se o total é igual ao do outro lado.
