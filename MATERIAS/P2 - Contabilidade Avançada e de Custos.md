@@ -1124,10 +1124,10 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
 - **Lucro** não é crédito direto no Capital Social: o resultado passa por Lucros Acumulados e reservas, e só vira capital por **capitalização de lucros ou de reservas** (art. 169).
 - **Custo de transação** na emissão maior que o ágio: o excedente retifica o Capital Social.
 
-⚠️ **Subscrito ≠ realizado.** Quem pega o PL de uma questão e soma "Capital Social" sem olhar o "a realizar" erra o total. O que mede reserva legal é o **Capital Realizado**.
+⚠️ **Subscrito ≠ realizado.** Quem soma "Capital Social" sem olhar o "a realizar" erra o total do PL. O teto da reserva legal, porém, é percentual do **capital social** (art. 193), sem a palavra "realizado" (ver a correção em [[#Reserva Legal]]).
 
 **Onde esta conta aparece em outras partes do cofre**
-- Reserva Legal: teto de <span class="g-num">20% do CS Realizado</span>; e L·E·C·O não podem ultrapassar o Capital Social (ver [[#- Reservas de Lucros]]).
+- Reserva Legal: teto de <span class="g-num">20% do capital social (art. 193)</span>; e L·E·C·O não podem ultrapassar o Capital Social (ver [[#- Reservas de Lucros]]).
 - DFC: integralização de capital **em dinheiro** é atividade de **financiamento** (ver [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]).
 - Conversão de demonstrações: o capital social usa a taxa **histórica**, a do dia da integralização.
 - Tributário: transmissão de bem para integralizar capital social é **não incidência** do ITBI ([[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]).
@@ -1208,12 +1208,24 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
 
 ### - Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)
 - [ ] status [dom:: 0] [peso:: 3]
+Preferenciais e capitalização (Lei 6.404/1976, art. 17, p. 1):
+- **§ 5º:** salvo no caso de ações com dividendo fixo, o estatuto <mark style="background:#fff88f">não pode excluir ou restringir</mark> o direito das preferenciais de participar dos aumentos de capital decorrentes da capitalização de reservas ou lucros (art. 169). Ver [[#- Capital Social (Subscrito, a Realizar, Realizado)]].
+- **§ 6º:** o estatuto pode dar às preferenciais com prioridade em dividendo **cumulativo** o direito de recebê-lo, no exercício em que o lucro for insuficiente, <mark style="background:#fff88f">à conta das reservas de capital</mark> do art. 182, § 1º. Ver [[#- Reservas de Capital]].
+
+> [!warning]- Numeração: o "artigo 17, § 5º" do art. 200, V e do art. 201
+> Os arts. 200, V e 201 mandam ver o "artigo 17, § 5º" para o dividendo pago com reserva de capital. No texto atual essa regra é a do **§ 6º**; o § 5º trata da participação em capitalização. Os dois parágrafos foram reescritos pela Lei 10.303/2001 (anotação do PDF), e as remissões dos arts. 200 e 201 ficaram com a numeração antiga. Em prova, leia a regra pelo conteúdo, não pelo número do parágrafo.
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 17, §§ 5º e 6º (p. 1)
+> § 5o Salvo no caso de ações com dividendo fixo, o estatuto não pode excluir ou restringir o direito das ações preferenciais de participar dos aumentos de capital decorrentes da capitalização de reservas ou lucros (art. 169).(Redação dada pela Lei nº 10.303, de 2001)
+>
+> § 6o O estatuto pode conferir às ações preferenciais com prioridade na distribuição de dividendo cumulativo, o direito de recebê-lo, no exercício em que o lucro for insuficiente, à conta das reservas de capital de que trata o § 1o do art. 182.(Redação dada pela Lei nº 10.303, de 2001)
+
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4728?indice=1&materia=4726)
     
 ### - Reservas de Lucros
 - [ ] status [dom:: 0] [peso:: 3]
 
-São **parte do PL** que representa lucro retido, **não distribuído** como dividendo. O guia organiza as sete pelo mnemônico **LECORE + I e D**, e o somatório de **L·E·C·O** não pode ultrapassar o **Capital Social** — atingido o limite, a assembleia delibera entre integralizar/aumentar o CS ou distribuir dividendos.
+São **parte do PL** que representa lucro retido, **não distribuído** como dividendo. O guia organiza as sete pelo mnemônico **LECORE + I e D**, e o saldo das reservas de lucros, **exceto** contingências, incentivos fiscais e lucros a realizar, não pode ultrapassar o **Capital Social** (art. 199) — atingido o limite, a assembleia delibera entre integralizar/aumentar o CS ou distribuir dividendos.
 
 | Sigla | Reserva | Pode ultrapassar o CS? |
 | --- | --- | --- |
@@ -1225,6 +1237,13 @@ São **parte do PL** que representa lucro retido, **não distribuído** como div
 | **E** | Especial p/ dividendos obrigatórios não distribuídos | não |
 | **I** | Incentivos fiscais (RIF) | **sim** |
 | **D** | Prêmio na Emissão de Debêntures (RPED) | **sim** |
+
+> [!warning]- Atenção: a linha da RPED na tabela
+> A coluna "Pode ultrapassar o CS?" marca a RPED como **sim**. O art. 199 excetua só as reservas para contingências, de incentivos fiscais e de lucros a realizar; a RPED não aparece nos arts. 189 a 202 do PDF. Mantive a linha como estava, mas ela não tem lastro nestes artigos.
+> **Lastro:** Lei 6.404/1976, art. 199 (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 199 (p. 4)
+> Art. 199. O saldo das reservas de lucros, exceto as para contingências, de incentivos fiscais e de lucros a realizar, <mark style="background:#fff88f">não poderá ultrapassar o capital social</mark>. Atingindo esse limite, a assembléia deliberará sobre aplicação do excesso na integralização ou no aumento do capital social ou na distribuição de dividendos. (Redação dada pela Lei nº 11.638,de 2007)
 
 **Lançamento-padrão**, igual para qualquer uma das sete:
 
@@ -1240,8 +1259,8 @@ Para compensar **Prejuízos Acumulados**, a ordem é obrigatória: **1º Lucros 
 Garante a integridade do Capital Social — serve só para **compensar prejuízo** ou **aumentar o CS**. **Vedado** usá-la para distribuir dividendos.
 
 - **5% mínimo** do (LLE − Prejuízo Acumulado), antes de qualquer outra destinação.
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Teto**: RLegal atual + RLegal a constituir</mark> = <mark style="background:#fff88f"><span class="g-num">**20% do CS Realizado**</span></mark>.
-- **Dispensa** de constituir no exercício se RLegal + Reservas de Capital já somam **30% do CS**.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Teto**: RLegal atual + RLegal a constituir</mark> = <mark style="background:#fff88f"><span class="g-num">**20% do capital social**</span></mark>.
+- **Dispensa** de constituir no exercício se RLegal + Reservas de Capital já somam **30% do capital social**.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q67 (gab. C · preliminar) e FCC 2026 · SEFAZ-CE · Q54 (gab. E · preliminar)
 > **Trecho usado:** "Teto: RLegal atual + RLegal a constituir = 20% do CS Realizado"
@@ -1266,9 +1285,29 @@ Lucro Líquido do Exercício (LLE) ......... 100.000
 ∴ Reserva Legal = 90.000 × 5% = 4.500
 ```
 
+> [!warning]- Correção pelo PDF: o art. 193 diz "capital social", não "realizado"
+> A nota dizia que o teto de 20% (e a dispensa de 30%) se calculam sobre o **CS Realizado**. O art. 193 e o seu § 1º dizem só "capital social". Troquei o texto dos tópicos acima. Os callouts "Prova anterior" citam a redação antiga como "Trecho usado" (lastro histórico), e a pendência de Q54 (SEFAZ-CE) em "Gabarito × nota" continua em aberto: conferir qual capital a banca usou no cálculo.
+> **Lastro:** Lei 6.404/1976, art. 193, caput e § 1º (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 193 (p. 4)
+> Art. 193. Do lucro líquido do exercício, 5% (cinco por cento) serão aplicados, antes de qualquer outra destinação, na constituição da reserva legal, <mark style="background:#fff88f">que não excederá de 20% (vinte por cento) do capital social</mark>.
+>
+> § 1º A companhia poderá deixar de constituir a reserva legal no exercício em que o saldo dessa reserva, acrescido do montante das reservas de capital de que trata o § 1º do artigo 182, <mark style="background:#fff88f">exceder de 30% (trinta por cento) do capital social</mark>.
+>
+> § 2º A reserva legal tem por fim assegurar a integridade do capital social e somente poderá ser utilizada para compensar prejuízos ou aumentar o capital.
+
 #### Reserva Estatutária
 
 O estatuto cria reservas próprias, desde que defina para cada uma: **finalidade**, **parcela anual do LL** destinada, e **limite máximo**.
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 194 (p. 4)
+> Art. 194. O estatuto poderá criar reservas desde que, para cada uma:
+>
+> I - indique, de modo preciso e completo, a sua finalidade;
+>
+> II - fixe os critérios para determinar a parcela anual dos lucros líquidos que serão destinados à sua constituição; e
+>
+> III - estabeleça o limite máximo da reserva.
 
 #### Reserva de Contingência
 
@@ -1281,9 +1320,37 @@ Reversão (perda não     D Reserva para Contingência / C Lucros Acumulados
   (perda ocorreu)
 ```
 
+
+- **Proposta (art. 195, § 1º):** deve indicar a <span class="g-cond">causa da perda prevista</span> e justificar, com razões de prudência, a constituição.
+- **Reversão (§ 2º):** no exercício em que deixarem de existir as razões ou em que ocorrer a perda.
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 195 (p. 4)
+> Art. 195. A assembléia-geral poderá, por proposta dos órgãos da administração, destinar parte do lucro líquido à formação de reserva com a finalidade de compensar, em exercício futuro, a diminuição do lucro decorrente de <mark style="background:#fff88f">perda julgada provável, cujo valor possa ser estimado</mark>.
+>
+> § 1º A proposta dos órgãos da administração deverá indicar a causa da perda prevista e justificar, com as razões de prudência que a recomendem, a constituição da reserva.
+>
+> § 2º A reserva será revertida no exercício em que deixarem de existir as razões que justificaram a sua constituição ou em que ocorrer a perda.
+
 #### Reserva Orçamentária
 
-Assembleia retém parcela do LL prevista em **orçamento**, com duração de até **5 exercícios** (salvo projeto de investimento de prazo maior). Não pode prejudicar a destinação a outras reservas — reter R$ 100 para um investimento de R$ 100 não é a mesma coisa que reter **a totalidade** como reserva.
+Assembleia retém parcela do LL prevista em **orçamento de capital** previamente aprovado, com duração de até **5 exercícios** (salvo projeto de investimento de prazo maior). Não pode ser aprovada <mark style="background:#fff88f">em prejuízo da distribuição do dividendo obrigatório</mark> (art. 198).
+
+- **Orçamento (art. 196, § 1º):** deve compreender todas as fontes de recursos e aplicações de capital, fixo ou circulante; <span class="g-prazo">até 5 exercícios</span>, salvo execução de projeto de investimento por prazo maior.
+- **Aprovação (§ 2º):** pela assembleia ordinária que deliberar sobre o balanço; revisado **anualmente** quando durar mais de um exercício.
+- **Limite (art. 198):** vale também para as reservas estatutárias (art. 194): nem elas nem a retenção podem ser aprovadas em prejuízo do dividendo obrigatório.
+
+> [!warning]- Correção pelo PDF: o limite é o dividendo obrigatório (art. 198)
+> A nota dizia que a retenção "não pode prejudicar a destinação a outras reservas" e dava o exemplo de reter R$ 100 para um investimento de R$ 100. O art. 198 fala em **dividendo obrigatório**. Troquei a frase e tirei o exemplo, que explicava a versão antiga.
+> **Lastro:** Lei 6.404/1976, arts. 196 e 198 (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, arts. 196 e 198 (p. 4)
+> Art. 196. A assembléia-geral poderá, por proposta dos órgãos da administração, deliberar reter parcela do lucro líquido do exercício prevista em orçamento de capital por ela previamente aprovado.
+>
+> § 1º O orçamento, submetido pelos órgãos da administração com a justificação da retenção de lucros proposta, deverá compreender todas as fontes de recursos e aplicações de capital, fixo ou circulante, e poderá ter a duração de até 5 (cinco) exercícios, salvo no caso de execução, por prazo maior, de projeto de investimento.
+>
+> § 2o O orçamento poderá ser aprovado pela assembléia-geral ordinária que deliberar sobre o balanço do exercício e revisado anualmente, quando tiver duração superior a um exercício social. (Redação dada pela Lei nº 10.303, de 2001)
+>
+> Art. 198. A destinação dos lucros para constituição das reservas de que trata o artigo 194 e a retenção nos termos do artigo 196 não poderão ser aprovadas, em cada exercício, <mark style="background:#fff88f">em prejuízo da distribuição do dividendo obrigatório</mark> (artigo 202).
 
 #### Reserva de Lucros a Realizar (RLR)
 
@@ -1293,19 +1360,50 @@ Existe porque **lucro é valor econômico, não financeiro** — parte dele pode
 - **Resultado Financeiro < Dividendos** → constitui pelo **excesso**, para não destinar lucro ainda não realizado.
 
 ```
-Lucro NÃO Realizado = (+) Equivalência Patrimonial positiva + (+) Receitas a Longo Prazo
-Lucro Realizado      = LLE − Equivalência Patrimonial positiva − Ganhos de Longo Prazo
+Lucro NÃO Realizado = (+) Equivalência Patrimonial positiva + (+) ganhos a valor de mercado com realização financeira após o fim do exercício seguinte
+Lucro Realizado      = LLE − Equivalência Patrimonial positiva − esses ganhos a valor de mercado
 ```
 
-Só pode ser usada para **dividendo obrigatório** ou **absorção de prejuízos**.
+Só pode ser usada para o **pagamento do dividendo obrigatório** (art. 197, § 2º).
+
+**Pelo art. 197** (p. 4): quando o dividendo obrigatório ultrapassa a **parcela realizada** do lucro líquido, a assembleia pode destinar o **excesso** à reserva de lucros a realizar. É realizada a parcela que <span class="g-cond">exceder a soma</span> de (I) o resultado líquido positivo da equivalência patrimonial e (II) o lucro, rendimento ou ganho líquidos em operações ou contabilização de ativo e passivo pelo valor de mercado <span class="g-prazo">cuja realização financeira ocorra após o término do exercício social seguinte</span>.
+
+> [!tip]- Lupa: a parcela realizada e o excesso
+> **A ideia:** não pagar dividendo com lucro que ainda não virou dinheiro; o que passar da parte realizada fica guardado.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido 1.000; equivalência positiva 300; ganho a valor de mercado a realizar só depois do exercício seguinte 100. Parcela realizada = 1.000 − (300 + 100) = **600**. Dividendo obrigatório de 500: cabe na parcela realizada, **não** constitui reserva. Dividendo obrigatório de 700: excesso de 700 − 600 = **100** vai para a reserva de lucros a realizar.
+>
+> **O erro clássico:** (a) somar à equivalência todo "ganho de longo prazo" e esquecer o critério do art. 197, § 1º, II (valor de mercado, realização após o fim do exercício seguinte); (b) usar a reserva para absorver prejuízo, quando o § 2º limita ao dividendo obrigatório; (c) esquecer que, realizado o lucro, ele entra no primeiro dividendo (art. 202, III).
+
+> [!warning]- Correção pelo PDF: lucro realizado e uso da reserva (art. 197)
+> A nota somava à equivalência "Receitas a Longo Prazo" e dizia que a reserva serve a dividendo **ou** a absorção de prejuízo. O art. 197, § 1º, II, fala em ganhos a **valor de mercado** com realização após o fim do exercício seguinte, e o § 2º limita o uso ao **pagamento do dividendo obrigatório**. Troquei as duas passagens. O art. 189, parágrafo único, manda absorver prejuízo pelas "reservas de lucros" em geral, mas o § 2º do 197 é a regra específica desta reserva.
+> **Lastro:** Lei 6.404/1976, art. 197, §§ 1º e 2º (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 197 (p. 4)
+> Art. 197. No exercício em que o montante do dividendo obrigatório, calculado nos termos do estatuto ou do art. 202, ultrapassar <mark style="background:#fff88f">a parcela realizada do lucro líquido</mark> do exercício, a assembléia-geral poderá, por proposta dos órgãos de administração, destinar o excesso à constituição de reserva de lucros a realizar.
+>
+> § 1o Para os efeitos deste artigo, considera-se realizada a parcela do lucro líquido do exercício que exceder da soma dos seguintes valores: (Redação dada pela Lei nº 10.303, de 2001)
+>
+> I - o resultado líquido positivo da equivalência patrimonial (art. 248); e (Incluído pela Lei nº 10.303, de 2001)
+>
+> II – o lucro, rendimento ou ganho líquidos em operações ou contabilização de ativo e passivo pelo valor de mercado, cujo prazo de realização financeira ocorra após o término do exercício social seguinte. (Redação dada pela Lei nº 11.638,de 2007)
+>
+> § 2o A reserva de lucros a realizar <mark style="background:#fff88f">somente poderá ser utilizada para pagamento do dividendo obrigatório</mark> e, para efeito do inciso III do art. 202, serão considerados como integrantes da reserva os lucros a realizar de cada exercício que forem os primeiros a serem realizados em dinheiro. (Incluído pela Lei nº 10.303, de 2001) Limite da Constituição de Reservas e
 
 #### Reserva Especial para Dividendos Obrigatórios Não Distribuídos
 
-Quando o dividendo obrigatório deixa de ser exigível por incompatibilidade com a situação financeira da companhia (recuperação judicial, alto endividamento), o lucro não distribuído vai para esta reserva — e será pago como dividendo assim que a situação permitir, se não for absorvido por prejuízos futuros. ⚠️ Não confundir com a RLR.
+Quando o dividendo obrigatório deixa de ser exigível por incompatibilidade com a situação financeira da companhia (recuperação judicial, alto endividamento), o lucro não distribuído vai para esta reserva — e será pago como dividendo assim que a situação permitir, se não for absorvido por prejuízos futuros. ⚠️ Não confundir com a RLR. Base legal: art. 202, §§ 4º e 5º (texto literal em [[#- Dividendos e Juros sobre Capital Próprio; e]]).
 
 #### Reserva de Incentivos Fiscais (RIF) e RPED
 
-Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenções governamentais** (RIF) ou de **prêmio na emissão de debêntures** (RPED) vai para a reserva; **constituída e não distribuída como dividendo**, pode ser **excluída da base de cálculo de IR/CSLL**.
+Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenções governamentais** (RIF) ou de **prêmio na emissão de debêntures** (RPED) vai para a reserva; **constituída e não distribuída como dividendo**. Na **RIF**, o art. 195-A permite <mark style="background:#fff88f">excluir essa parcela da base de cálculo do dividendo obrigatório</mark> (inciso I do art. 202), por proposta da administração e decisão da assembleia.
+
+> [!warning]- Correção pelo PDF: a exclusão da RIF é da base do dividendo, não do IR/CSLL
+> A nota dizia que a parcela "pode ser excluída da base de cálculo de IR/CSLL". O art. 195-A fala em exclusão da base de cálculo do **dividendo obrigatório**. Troquei o texto acima. A RPED não consta dos arts. 189 a 202 do PDF, então a regra dela ficou como estava.
+> **Lastro:** Lei 6.404/1976, art. 195-A (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 195-A (p. 4)
+> Art. 195-A. A assembléia geral poderá, por proposta dos órgãos de administração, destinar para a reserva de incentivos fiscais a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, que poderá ser <mark style="background:#fff88f">excluída da base de cálculo do dividendo obrigatório</mark> (inciso I do caput do art. 202 desta Lei). (Incluído pela Lei nº 11.638,de 2007)
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4729?indice=1&materia=4726)
     
@@ -1327,6 +1425,23 @@ Ao contrário das [[#- Reservas de Lucros\|Reservas de Lucros]], **não vêm do 
 - resgate de partes beneficiárias;
 - incorporação ao Capital Social;
 - dividendos de ações **preferenciais**, quando essa vantagem estiver assegurada.
+
+⚠️ O inciso V do art. 200 e o art. 201 remetem ao "artigo 17, § 5º" para o dividendo pago com reserva de capital. No texto atual do art. 17, essa regra é o **§ 6º**; o § 5º trata da participação em aumentos de capital (ver [[#- Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)]]).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 200 (p. 4)
+> Art. 200. As reservas de capital <mark style="background:#fff88f">somente poderão ser utilizadas para:</mark>
+>
+> I - absorção de prejuízos que ultrapassarem os lucros acumulados e as reservas de lucros (artigo 189, parágrafo único);
+>
+> II - resgate, reembolso ou compra de ações;
+>
+> III - resgate de partes beneficiárias;
+>
+> IV - incorporação ao capital social;
+>
+> V - pagamento de dividendo a ações preferenciais, quando essa vantagem lhes for assegurada (artigo 17, § 5º).
+>
+> Parágrafo único. A reserva constituída com o produto da venda de partes beneficiárias poderá ser destinada ao resgate desses títulos.
 
 #### PAPB — Partes Beneficiárias
 
@@ -1383,6 +1498,43 @@ Venda com prejuízo     D Caixa / C (−) Ações em Tesouraria / D Reserva LVAT
     
 ### - Lucros e Prejuízos Acumulados
 - [ ] status [dom:: 0] [peso:: 3]
+Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem absorve o prejuízo.
+
+**Do resultado ao lucro líquido** (Lei 6.404/1976, p. 4):
+- <mark style="background:#fff88f">Prejuízos acumulados e a provisão para o IR saem primeiro</mark>, **antes de qualquer participação** (art. 189).
+- Depois, as participações estatutárias de empregados, administradores e partes beneficiárias, <span class="g-cond">sucessivamente e nessa ordem</span>, cada uma sobre o lucro que remanescer depois da anterior (art. 190). As debêntures e os fundos de assistência entram pelo art. 187, VI (ver [[#Participações estatutárias — cálculo em cascata]]).
+- **Lucro líquido do exercício** é o que sobra depois das participações do art. 190 (art. 191).
+- A administração leva à assembleia ordinária, com as demonstrações, a **proposta de destinação** do lucro líquido (art. 192).
+
+**Prejuízo do exercício:** absorvido <mark style="background:#fff88f">obrigatoriamente</mark> por lucros acumulados, reservas de lucros e reserva legal, <span class="g-cond">nessa ordem</span> (art. 189, parágrafo único). As reservas de capital só entram para o prejuízo que ultrapassar lucros acumulados e reservas de lucros (art. 200, I).
+
+| Ordem | Absorve o prejuízo | Base |
+| --- | --- | --- |
+| 1º | Lucros acumulados | art. 189, parágrafo único |
+| 2º | Reservas de lucros | art. 189, parágrafo único |
+| 3º | Reserva legal | art. 189, parágrafo único; art. 193, § 2º |
+| 4º | Reservas de capital, só o que passar | art. 200, I |
+
+> [!tip]- Lupa: ordem de absorção do prejuízo
+> **A ideia:** o prejuízo gasta primeiro o lucro que ainda não tem destino e deixa por último a reserva que protege o capital.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): prejuízo de 100; lucros acumulados 20, reservas de lucros 30, reserva legal 40, reserva de capital 50. 1º) 20 saem dos lucros acumulados, restam 80; 2º) 30 das reservas de lucros, restam 50; 3º) 40 da reserva legal, restam 10; 4º) os 10 finais saem da reserva de capital (art. 200, I).
+>
+> **O erro clássico:** (a) pular a ordem, usando a reserva legal antes das outras reservas de lucros ou a reserva de capital antes de esgotar lucros acumulados e reservas de lucros; (b) abater o prejuízo acumulado **duas vezes**, uma ao chegar ao lucro líquido do art. 191 e outra na base da reserva legal. A nota usa "LLE" como o resultado da DRE e abate o prejuízo acumulado uma vez; releia o enunciado para ver se o "lucro líquido" dado já é o do art. 191.
+
+> [!quote]- Texto literal: Lei 6.404/1976, arts. 189 a 192 (p. 4)
+> Art. 189. Do resultado do exercício <mark style="background:#fff88f">serão deduzidos, antes de qualquer participação, os prejuízos acumulados e a provisão para o Imposto sobre a Renda</mark>.
+>
+> Parágrafo único. o prejuízo do exercício será obrigatoriamente absorvido pelos lucros acumulados, pelas reservas de lucros e pela reserva legal, <mark style="background:#fff88f">nessa ordem</mark>.
+>
+> Art. 190. As participações estatutárias de empregados, administradores e partes beneficiárias serão determinadas, sucessivamente e <mark style="background:#fff88f">nessa ordem</mark>, com base nos lucros que remanescerem depois de deduzida a participação anteriormente calculada.
+>
+> Parágrafo único. Aplica-se ao pagamento das participações dos administradores e das partes beneficiárias o disposto nos parágrafos do artigo 201.
+>
+> Art. 191. Lucro líquido do exercício é o resultado do exercício que remanescer depois de deduzidas as participações de que trata o artigo 190.
+>
+> Art. 192. Juntamente com as demonstrações financeiras do exercício, os órgãos da administração da companhia apresentarão à assembléia-geral ordinária, observado o disposto nos artigos 193 a 203 e no estatuto, proposta sobre a destinação a ser dada ao lucro líquido do exercício.
+
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4734?indice=1&materia=4726)
     
 ### - Opções Outorgadas Reconhecidas
@@ -2068,12 +2220,9 @@ Lucro líquido ajustado, que é a base de cálculo:
 | |
 | --- |
 | (+) Lucro líquido do exercício |
-| (+) Reversão da reserva de contingência |
-| (−) Prejuízos acumulados |
-| (−) Reserva legal |
-| (−) Reserva de contingência |
-| (−) Reserva de incentivos fiscais |
-| (−) Reserva para debêntures |
+| (−) Reserva legal **constituída no exercício** (art. 202, I, "a") |
+| (−) Reserva para contingências **constituída no exercício** (art. 202, I, "b") |
+| (+) Reversão da reserva para contingências **formada em exercícios anteriores** (art. 202, I, "b") |
 
 ⚠️ <mark style="background:#fff88f">**As reservas usadas no ajuste são as constituídas <span class="g-cond">no ano da distribuição</span>**</mark> — não as que já vinham de anos anteriores. É onde a questão costuma pegar.
 
@@ -2092,6 +2241,61 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 **Dividendos adicionais propostos:** o saldo remanescente de lucros acumulados **não distribuídos** — se **declarado antes** do encerramento do período contábil, fica registrado no **PL** até a aprovação pela Assembleia (quando migra para o Passivo); se **declarado depois** do período contábil, **não é contabilizado**, só é **divulgado em Nota Explicativa**.
 
 **Lançamento do adicional proposto antes do período contábil:** `D Lucros Acumulados / C Dividendo Adicional Proposto (PL)`.
+
+**Outras regras do art. 202** (Lei 6.404/1976, p. 4):
+- **Inciso III:** os lucros da reserva de lucros a realizar, quando realizados e se não absorvidos por prejuízo, são <mark style="background:#fff88f">acrescidos ao primeiro dividendo declarado após a realização</mark>.
+- **§ 1º:** o estatuto pode fixar o dividendo como % do lucro ou do capital, <span class="g-cond">com precisão e minúcia</span>, sem sujeitar os minoritários ao arbítrio da administração ou da maioria.
+- **§ 3º:** a assembleia pode aprovar dividendo menor que o obrigatório, ou reter todo o lucro, <span class="g-cond">desde que nenhum acionista presente se oponha</span>, em: **(I)** companhias abertas só para captar por debêntures não conversíveis em ações; **(II)** companhias fechadas, exceto as controladas por abertas que não se enquadrem no inciso I.
+- **§ 4º:** o dividendo não é obrigatório no exercício em que a administração informa à assembleia ordinária ser <mark style="background:#fff88f">incompatível com a situação financeira</mark>. O conselho fiscal, se em funcionamento, dá parecer; na aberta, a administração envia justificativa à CVM em <span class="g-prazo">5 dias</span> da assembleia.
+- **§ 5º:** o lucro não distribuído pelo § 4º vira **reserva especial** e, se não absorvido por prejuízo, é pago assim que a situação financeira permitir.
+- **§ 6º:** os lucros **não destinados** às reservas dos arts. 193 a 197 devem ser distribuídos como dividendos.
+
+> [!tip]- Lupa: do lucro líquido ao dividendo obrigatório
+> **A ideia:** o mínimo é metade do lucro que sobra depois de separar as reservas obrigatórias **do ano**, e só então se calcula o percentual.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido 1.000; reserva legal do ano 50; reserva para contingências do ano 100; sem reversão. Lucro líquido ajustado = 1.000 − 50 − 100 = 850. Estatuto omisso: dividendo = 850 ÷ 2 = **425**. Se houvesse reversão de 40 de contingência de anos anteriores, o ajustado seria 890 e o dividendo, 445.
+>
+> **O erro clássico:** (a) abater reserva de anos anteriores em vez da constituída no ano; (b) esquecer de **somar** a reversão da contingência; (c) aplicar 25% quando o estatuto é omisso (os 25% são o piso se a assembleia **alterar** o estatuto omisso, § 2º); (d) tratar o dividendo como devido mesmo quando a administração informou a incompatibilidade com a situação financeira (§ 4º).
+
+> [!warning]- Correção pelo PDF: o lucro líquido ajustado do art. 202, I
+> A tabela da nota listava também **prejuízos acumulados**, **reserva de incentivos fiscais** e **reserva para debêntures**. O inciso I do art. 202 cita só a reserva legal, a de contingências e a reversão desta. Os prejuízos acumulados já saem antes, do resultado (art. 189); e a parcela da reserva de incentivos fiscais pode ser **excluída da base do dividendo obrigatório** pelo art. 195-A, por decisão da assembleia. Troquei a tabela pela redação do inciso I. A reserva para debêntures (RPED) não consta dos arts. 189 a 202 do PDF.
+> **Lastro:** Lei 6.404/1976, art. 202, I e § 2º (p. 4)
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 201 (p. 4)
+> <mark style="background:#fff88f">Art. 201. A companhia somente pode pagar dividendos</mark> à conta de lucro líquido do exercício, de lucros acumulados e de reserva de lucros; e à conta de reserva de capital, no caso das ações preferenciais de que trata o § 5º do artigo 17.
+>
+> § 1º A distribuição de dividendos com inobservância do disposto neste artigo implica responsabilidade solidária dos administradores e fiscais, que deverão repor à caixa social a importância distribuída, sem prejuízo da ação penal que no caso couber.
+>
+> § 2º Os acionistas não são obrigados a restituir os dividendos que em boa-fé tenham recebido. Presume-se a má-fé quando os dividendos forem distribuídos sem o levantamento do balanço ou em desacordo com os resultados deste.
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 202 (p. 4)
+> Art. 202. Os acionistas têm direito de receber como dividendo obrigatório, em cada exercício, a parcela dos lucros estabelecida no estatuto ou, se este for omisso, a importância determinada de acordo com as seguintes normas: (Redação dada pela Lei nº 10.303, de 2001) (Vide Lei nº 12.838, de 2013)
+>
+> I - metade do lucro líquido do exercício diminuído ou acrescido dos seguintes valores: (Redação dada pela Lei nº 10.303, de 2001)
+>
+> a) importância destinada à constituição da reserva legal (art. 193); e (Incluída pela Lei nº 10.303, de 2001)
+>
+> b) importância destinada à formação da reserva para contingências (art. 195) e reversão da mesma reserva formada em exercícios anteriores; (Incluída pela Lei nº 10.303, de 2001)
+>
+> II - o pagamento do dividendo determinado nos termos do inciso I poderá ser limitado ao montante do lucro líquido do exercício que tiver sido realizado, desde que a diferença seja registrada como reserva de lucros a realizar (art. 197); (Redação dada pela Lei nº 10.303, de 2001)
+>
+> III - os lucros registrados na reserva de lucros a realizar, quando realizados e se não tiverem sido absorvidos por prejuízos em exercícios subseqüentes, deverão ser acrescidos ao primeiro dividendo declarado após a realização. (Redação dada pela Lei nº 10.303, de 2001)
+>
+> § 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do capital social, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
+>
+> § 2o Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado nos termos do inciso I deste artigo. (Redação dada pela Lei nº 10.303, de 2001)
+>
+> § 3o A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o lucro líquido, nas seguintes sociedades: (Redação dada pela Lei nº 10.303, de 2001)
+>
+> I - companhias abertas exclusivamente para a captação de recursos por debêntures não conversíveis em ações; (Incluído pela Lei nº 10.303, de 2001)
+>
+> II - companhias fechadas, exceto nas controladas por companhias abertas que não se enquadrem na condição prevista no inciso I. (Incluído pela Lei nº 10.303, de 2001)
+>
+> § 4º O dividendo previsto neste artigo não será obrigatório no exercício social em que os órgãos da administração informarem à assembléia-geral ordinária ser ele incompatível com a situação financeira da companhia. O conselho fiscal, se em funcionamento, deverá dar parecer sobre essa informação e, na companhia aberta, seus administradores encaminharão à Comissão de Valores Mobiliários, dentro de 5 (cinco) dias da realização da assembléia-geral, exposição justificativa da informação transmitida à assembléia.
+>
+> § 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como reserva especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
+>
+> § 6o Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como dividendos. (Incluído pela Lei nº 10.303, de 2001)
 
 ## - Lei 6.404 e suas alterações
 - [ ] status [dom:: 0] [peso:: 3]
