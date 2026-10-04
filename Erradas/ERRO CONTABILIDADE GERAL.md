@@ -663,6 +663,26 @@ tags:
 > > [!tip] 💡 Macete
 > > Valor residual: na prática, **insignificante** e por isso **imaterial**.
 >
+> > [!tip]- 🔍 Lupa: depreciação é uma escada de custo, não um termômetro de mercado
+> > **A ideia:** depreciar é **repartir o custo** do ativo ao longo da vida útil. O preço de mercado não entra nessa conta.
+> >
+> > **O passo a passo** (exemplo ilustrativo (sem lastro)):
+> >
+> > ```
+> > Custo de compra .......... 1.000   topo da escada
+> > (−) Valor residual ....... 200     o piso
+> > = Valor depreciável ...... 800
+> > ÷ Vida útil .............. 10 anos
+> > = Degrau ................. 80 por ano
+> > ```
+> >
+> > Depois de 3 anos o valor contábil é 1.000 − 240 = **760**. Se o valor justo subir para 1.500, a escada **não muda**: continua descendo 80 por ano até o piso de 200. Só para se o valor residual alcançar ou superar o valor contábil, porque aí não há mais o que depreciar.
+> >
+> > **O erro clássico:** achar que "o bem valorizou, então não deprecia". É por isso que a (A) parece errada e a banca a usa como isca. A errada de verdade é a (C), que diz que o piso (residual) é "significativo e material", quando na prática ele costuma ser **imaterial** (item 53).
+> >
+> > **Frase para guardar:** a depreciação segue o **custo**, não o mercado; o que a faz parar é o **piso** (valor residual).
+> > **Lastro:** CPC 27, itens 52 e 53 (comentário do TEC) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:886` (o piso e a cessação)
+>
 > > [!quote]- 📜 Texto literal — CPC 27, itens 51 a 53 e 55
 > > "51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil [...]
 > >
