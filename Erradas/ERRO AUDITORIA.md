@@ -13,9 +13,10 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Capitalização indevida de despesa no estoque (CPC 16) — superavaliação × subavaliação:** 24/09, errei 3 questões seguidas (TEC #3883365, #3883372, #3883380) invertendo a direção do efeito. Regra fixa: despesa ativada indevidamente no Ativo → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe** — é sempre "super", nunca "sub".
-- **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal.
+- **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal. **04/10:** mais dois erros no mesmo assunto, agora na ECD (#3293587, gabarito Errado: órgãos públicos, autarquias e fundações não apresentam ECD; #4023891, gabarito Certo: mapeamento para as contas referenciais só das contas analíticas, ainda sem fonte no cofre). Já são 4 erros em SPED/Decreto 6.022 (24/09, 27/09 e 04/10 ×2): vale revisar o heading de ECD e ECF antes do próximo caderno.
 - **Opinião modificada: abstenção × adversa (NBC TA 705/200) — 2 erros no caderno C05 AUD Ninja (29/09/2026):** marquei adversa nos dois casos em que o auditor **não obteve evidência** e a renúncia era impossível (#3976540 e #3395889). Regra: obteve evidência e as distorções são relevantes e generalizadas → adversa; não obteve evidência e o efeito possível é relevante e generalizado → abstenção.
 - **Listas de norma que a banca cobra ao pé da letra, ainda fora do cofre (29/09/2026):** conciliar demonstrações com registros no encerramento (NBC TA 330), risco de amostragem × não amostragem (NBC TA 530), indicadores financeiros × operacionais de continuidade (NBC TA 570), indicadores de deficiência significativa (NBC TA 265, A7). Os headings dessas partes estão vazios em `MATERIAS/P1 - Auditoria.md`; vale passar por `/absorver-pdf` ou `/triar-inbox`.
+- **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`.
 - 
 
 ---
@@ -623,3 +624,82 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > [!info] 🔗 Na matéria
 > > [[P1 - Auditoria#- Controle Interno da Entidade Auditada;|Controle Interno da Entidade Auditada]] — heading **sem conteúdo** (`:738`); a NBC TA 265 **não está no cofre**, nada foi grifado.
 > > **Fonte:** comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`
+
+### 04/10
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista Legislativo ALMS, 2026) #3930472 — Montagem do arquivo final: prazo de 60 dias (NBC TA 230)
+> Sobre a montagem da documentação de auditoria, é correto afirmar que:
+>
+> (A) após a montagem do arquivo final de auditoria ter sido completada, o auditor pode descartar a documentação de auditoria de natureza administrativa antes do fim do período de guarda.
+> (B) o período de retenção para trabalhos de auditoria geralmente não é inferior a 10 anos a contar da data do relatório do auditor.
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">a conclusão da montagem do arquivo final de auditoria após a data do relatório do auditor envolve a execução de novos procedimentos de auditoria e novas conclusões.</mark>
+> (D) <mark style="background:#affad1">um limite de tempo apropriado para concluir a montagem do arquivo final de auditoria geralmente não ultrapassa 60 dias após a data do relatório do auditor.</mark>
+> (E) a documentação de auditoria elaborada após a execução do trabalho de auditoria tende a ser mais precisa do que aquela elaborada quando o trabalho é executado.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D
+> > A <mark style="background:#fff88f">montagem do arquivo final</mark> deve ser concluída em prazo apropriado que <span class="g-prazo">geralmente não ultrapassa 60 dias</span> após a data do relatório do auditor (**NBC TA 230 (R1)**, combinada com a **NBC PA 01**, segundo o comentário do TEC).
+> > 
+> > **(A)** depois de completo o arquivo, o auditor <span class="g-cond">não descarta</span> documentação de nenhuma natureza antes do fim do período de retenção. **(B)** a retenção geralmente <span class="g-cond">não é inferior a</span> <span class="g-prazo">5 anos</span>, não 10. **(C)** a montagem é processo <span class="g-cond">puramente administrativo</span>: não envolve novos procedimentos nem novas conclusões. **(E)** documentação feita muito depois tende a ser **menos** precisa.
+>
+> > [!example]- 🧩 Quadro
+> > | Fase | Prazo | Pode | Não pode |
+> > | --- | --- | --- | --- |
+> > | Data do relatório | marco do fim dos testes | — | — |
+> > | Montagem do arquivo final | até <span class="g-prazo">60 dias</span> após o relatório | descartar documentação superada; índices, referências cruzadas, checklists | novos testes ou novas conclusões |
+> > | Retenção | mínimo geral de <span class="g-prazo">5 anos</span> do relatório | acrescentar ou modificar, documentando razões, quem e quando | descartar ou apagar qualquer papel de trabalho |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Cada alternativa troca um dado: o descarte (A) vale **durante** a montagem, não depois dela; a retenção (B) sobe de 5 para 10 anos; a montagem (C) vira "execução de novos procedimentos"; a precisão (E) inverte, pois a documentação tardia é menos precisa.
+>
+> > [!tip] 💡 Macete
+> > 60 dias para fechar a pasta, 5 anos para guardá-la.
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Auditoria#- Documentação de Auditoria/Papéis de Trabalho.|Documentação de Auditoria/Papéis de Trabalho]] — o heading traz o item 8 da NBC TA 230 (suficiência da documentação), mas **não tem** o prazo de montagem nem o de retenção; nada foi grifado.
+> > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:134`
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA, 2026) #4023891 — ECD: mapeamento para as contas referenciais
+> A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
+>
+> O mapeamento das contas contábeis da entidade para as contas referenciais da ECD deve ser realizado apenas em relação às contas analíticas.
+>
+> (A) <mark style="background:#affad1">Certo</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
+>
+> > [!success] ✅ Resposta — Certo
+> > O gabarito confirma a afirmativa como escrita: o mapeamento para as contas referenciais da ECD vale <mark style="background:#fff88f">apenas para as contas analíticas</mark>. O TEC não publicou comentário e o cofre não trata de plano de contas referencial; a regra está deduzida do gabarito (sem fonte confirmada).
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — o heading cobre obrigados, dispensados, prazo e efeitos da ECD, mas **não** o mapeamento para contas referenciais nem a distinção analítica × sintética; nada foi grifado. Fica para absorver por `/triar-inbox` ou `/absorver-pdf` quando houver fonte.
+> > **Fonte:** gabarito do TEC (sem comentário) · cofre `MATERIAS/P1 - Auditoria.md:1444` · (sem fonte confirmada)
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (FUNPRESP-EXE, 2025) #3293587 — ECD: órgãos públicos, autarquias e fundações não apresentam
+> Acerca de retenção tributária e obrigações fiscais acessórias, julgue o item a seguir, considerando a legislação pertinente em vigor.
+>
+> Os órgãos públicos, as autarquias e as fundações públicas devem apresentar a escrituração contábil digital (ECD).
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> (B) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+>
+> > [!success] ✅ Resposta — Errado
+> > A ECD é obrigação acessória do SPED (**Decreto 6.022/2007**), e os <mark style="background:#fff88f">órgãos públicos não estão na lista de obrigados</mark>: seguem regras contábeis do setor público (**Lei 4.320/64** e MCASP). Na **IN RFB 2.003/2021, art. 3º, § 1º**, que o cofre registra, <span class="g-cond">órgãos públicos</span> estão entre os **dispensados**.
+>
+> > [!example]- 🧩 Quadro
+> > | | Quem | Fonte no cofre |
+> > | --- | --- | --- |
+> > | Obrigadas (art. 3º) | pessoas jurídicas, inclusive equiparadas e imunes/isentas, obrigadas a manter escrituração contábil pela legislação comercial | IN RFB 2.003/2021 |
+> > | Dispensadas (art. 3º, § 1º) | Simples Nacional; **órgãos públicos**; inativas; imunes/isentas com receita anual abaixo de <span class="g-num">R$ 4,8 milhões</span>; lucro presumido com Livro Caixa; Itaipu Binacional | IN RFB 2.003/2021 |
+> > | ECF, dispensa (§ 1º, II) | órgãos públicos, autarquias e fundações públicas | ECF, art. 1º |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O item inverte a dispensa: apresenta como obrigados os mesmos entes que as normas dispensam. Para a ECF a dispensa cita expressamente "órgãos públicos, autarquias e fundações públicas"; para a ECD, o cofre lista "órgãos públicos".
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — "Órgãos públicos" já estava na lista de dispensados (art. 3º, § 1º); **grifado agora** (linha 1454).
+> > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:1454`

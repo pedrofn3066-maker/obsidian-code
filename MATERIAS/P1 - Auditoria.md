@@ -1451,7 +1451,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Obrigadas** (art. 3º): pessoas jurídicas, **inclusive as equiparadas** e as **entidades imunes e isentas**, obrigadas a manter escrituração contábil nos termos da legislação comercial.
 - **Dispensadas** (art. 3º, § 1º):
     - Optantes pelo **Simples Nacional**.
-    - **Órgãos públicos.**
+    - <mark style="background:#fff88f">**Órgãos públicos.**</mark>
     - Pessoas jurídicas **inativas**.
     - Entidades **imunes/isentas** com receita total anual inferior a **R$ 4.800.000,00**.
     - **Lucro presumido** com escrituração contábil simplificada (Livro Caixa), nas condições da lei.
