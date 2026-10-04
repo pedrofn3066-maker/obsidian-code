@@ -1077,8 +1077,135 @@ Exemplos: Reserva Legal, Reserva para Expansão, Reserva de Lucros a Realizar.
 - Reservas de Capital e de Lucros;
 - Ajustes de Avaliação Patrimonial;
 - Lucros/Prejuízos Acumulados.
-- [Capital Social (Subscrito, a Realizar, Realizado)](https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4727?indice=1&materia=4726)
     
+### - Capital Social (Subscrito, a Realizar, Realizado)
+- [ ] status [dom:: 0] [peso:: 3]
+
+Nível P2: o que a conta guarda, como ela é apresentada no PL e o que a movimenta.
+
+**O que é.** O <mark style="background:#fff88f">valor que os sócios se comprometeram a aportar</mark> na companhia: a parte do PL que vem **dos donos**, não do lucro da operação. Tem **natureza credora** e é uma conta **quase fixa**, porque só muda por **aumento** ou **redução** de capital.
+
+| Estado | O que é | Natureza |
+| --- | --- | --- |
+| **Subscrito** | o total prometido pelos sócios | credora |
+| **(−) Capital a Realizar** (a integralizar) | a parcela subscrita que ainda **não foi paga** | **devedora**, redutora do PL |
+| **Realizado** (integralizado) | o que já entrou: subscrito − a realizar | resultado da dedução |
+
+**O que a lei diz** (Lei 6.404/1976, texto no Planalto; páginas do PDF em `MATERIAL/Contabilidade Avançada /Lei 6.404compilada.pdf`):
+- **A conta** <mark style="background:#fff88f">discrimina o montante subscrito e, por dedução, a parcela ainda não realizada</mark> (art. 182, p. 3).
+- **Valor e alteração:** o estatuto fixa o valor do capital social, <span class="g-cond">expresso em moeda nacional</span> (art. 5º); só se modifica pelos preceitos da Lei e do estatuto (art. 6º) (p. 1).
+- **Formação:** contribuições em <span class="g-cond">dinheiro ou em qualquer espécie de bens suscetíveis de avaliação em dinheiro</span> (art. 7º); os bens são avaliados por <span class="g-num">3 peritos</span> ou empresa especializada, nomeados em assembleia dos subscritores (art. 8º) (p. 1).
+- **Constituição (art. 80, p. 2):** (I) subscrição de todas as ações, <span class="g-num">pelo menos por 2 pessoas</span>; (II) entrada de <span class="g-num">10% no mínimo</span> do preço de emissão das ações subscritas em dinheiro; (III) depósito bancário da parte realizada em dinheiro.
+- **Aumento (p. 3):** art. 166 traz quatro hipóteses; por subscrição, só <span class="g-num">depois de realizados 3/4</span>, no mínimo, do capital (art. 170); por capitalização de lucros ou de reservas, altera o valor nominal ou distribui ações novas na proporção das que cada acionista possui (art. 169).
+- **Redução (art. 173, p. 3):** se houver perda, até o montante dos prejuízos acumulados, ou se a assembleia julgar o capital excessivo.
+- **Ágio:** é vedada a emissão por preço inferior ao nominal (art. 13); a contribuição que ultrapassar o valor nominal é reserva de capital (art. 13, § 2º, e art. 182, § 1º, "a") (p. 1 e 3).
+- **Ações em tesouraria** são destacadas no balanço como <mark style="background:#fff88f">dedução da conta do PL que registrar a origem</mark> dos recursos aplicados (art. 182, § 5º, p. 3).
+
+Apresentação no PL (exemplo ilustrativo (sem lastro): subscrito 100.000, pagos 60.000):
+
+```
+Capital Social Subscrito          100.000
+(−) Capital a Realizar            (40.000)
+Capital Social Realizado           60.000
+```
+
+**Lançamentos-padrão** (prática contábil geral, exemplo ilustrativo (sem lastro) no PDF)
+
+```
+Subscrição                  D Capital a Realizar 100.000 / C Capital Social 100.000
+Integralização em dinheiro  D Caixa 60.000 / C Capital a Realizar 60.000
+Integralização em bens      D Imobilizado, Estoques... (pelo valor de avaliação) / C Capital a Realizar
+Capitalização de reservas   D Reserva XXX (PL) / C Capital Social   (só move de conta: total do PL não muda)
+Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o total do PL)
+```
+
+**O que fica fora do Capital Social**
+- O **ágio** na emissão (excedente sobre o valor nominal) não é capital: vai para a reserva de capital **RAEA**. Ex.: `D Debêntures a Resgatar 100 / C Capital Social 80 (valor nominal) / C RAEA 20 (ágio)` (ver [[#- Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)|Ações]] e [[#- Reservas de Capital|Reservas de Capital]]).
+- **Lucro** não é crédito direto no Capital Social: o resultado passa por Lucros Acumulados e reservas, e só vira capital por **capitalização de lucros ou de reservas** (art. 169).
+- **Custo de transação** na emissão maior que o ágio: o excedente retifica o Capital Social.
+
+⚠️ **Subscrito ≠ realizado.** Quem pega o PL de uma questão e soma "Capital Social" sem olhar o "a realizar" erra o total. O que mede reserva legal é o **Capital Realizado**.
+
+**Onde esta conta aparece em outras partes do cofre**
+- Reserva Legal: teto de <span class="g-num">20% do CS Realizado</span>; e L·E·C·O não podem ultrapassar o Capital Social (ver [[#- Reservas de Lucros]]).
+- DFC: integralização de capital **em dinheiro** é atividade de **financiamento** (ver [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]).
+- Conversão de demonstrações: o capital social usa a taxa **histórica**, a do dia da integralização.
+- Tributário: transmissão de bem para integralizar capital social é **não incidência** do ITBI ([[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]).
+
+> [!example]- Como cobrou (caderno): FCC 2016 · SEFAZ-MA · balancete (TEC #400604)
+> **Como cobrou:** cálculo — total dos saldos credores do balancete; o Capital Social entra com R$ 230.000 no lado credor, junto de Reserva Legal e Reserva de Lucros a Realizar, enquanto Ações em Tesouraria (devedora) fica no lado dos débitos.
+> **O padrão:** a banca mistura contas do PL de natureza credora e devedora no mesmo enunciado.
+> **Lastro:** [[ERRO CONTABILIDADE GERAL#💭 Dúvidas respondidas]]
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 182 (p. 3)
+> Art. 182. <mark style="background:#fff88f">A conta do capital social discriminará o montante subscrito e, por dedução, a parcela ainda não realizada.</mark>
+>
+> § 1º Serão classificadas como reservas de capital as contas que registrarem:
+>
+> a) a contribuição do subscritor de ações que ultrapassar o valor nominal e a parte do preço de emissão das ações sem valor nominal que ultrapassar a importância destinada à formação do capital social, inclusive nos casos de conversão em ações de debêntures ou partes beneficiárias;
+>
+> b) o produto da alienação de partes beneficiárias e bônus de subscrição;
+>
+> § 2° Será ainda registrado como reserva de capital o resultado da correção monetária do capital realizado, enquanto não-capitalizado.
+>
+> § 3o Serão classificadas como ajustes de avaliação patrimonial, enquanto não computadas no resultado do exercício em obediência ao regime de competência, as contrapartidas de aumentos ou diminuições de valor atribuídos a elementos do ativo e do passivo, em decorrência da sua avaliação a valor justo, nos casos previstos nesta Lei ou, em normas expedidas pela Comissão de Valores Mobiliários, com base na competência conferida pelo § 3o do art. 177 desta Lei. (Redação dada pela Lei nº 11.941, de 2009)
+>
+> § 4º Serão classificados como reservas de lucros as contas constituídas pela apropriação de lucros da companhia.
+>
+> § 5º <mark style="background:#fff88f">As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do patrimônio líquido que registrar a origem dos recursos aplicados na sua aquisição.</mark>
+
+> [!quote]- Texto literal: Lei 6.404/1976, arts. 5º a 8º e 13 (p. 1)
+> Art. 5º O estatuto da companhia fixará o valor do capital social, expresso em moeda nacional.
+>
+> Parágrafo único. A expressão monetária do valor do capital social realizado será corrigida anualmente (artigo 167).
+>
+> Art. 6º O capital social somente poderá ser modificado com observância dos preceitos desta Lei e do estatuto social (artigos 166 a 174).
+>
+> Art. 7º O capital social poderá ser formado com contribuições em dinheiro ou em qualquer espécie de bens suscetíveis de avaliação em dinheiro.
+>
+> Art. 8º A avaliação dos bens será feita por 3 (três) peritos ou por empresa especializada, nomeados em assembléia-geral dos subscritores, convocada pela imprensa e presidida por um dos fundadores, instalando-se em primeira convocação com a presença desubscritores que representem metade, pelo menos, do capital social, e em segunda convocação com qualquer número.
+>
+> Art. 13. É vedada a emissão de ações por preço inferior ao seu valor nominal.
+>
+> § 1º A infração do disposto neste artigo importará nulidade do ato ou operação e responsabilidade dos infratores, sem prejuízo da ação penal que no caso couber.
+>
+> § 2º A contribuição do subscritor que ultrapassar o valor nominal constituirá reserva de capital (artigo 182, § 1º).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 80 (p. 2)
+> Art. 80. A constituição da companhia depende do cumprimento dos seguintes requisitos preliminares:
+>
+> I - subscrição, pelo menos por 2 (duas) pessoas, de todas as ações em que se divide o capital social fixado no estatuto;
+>
+> II - realização, como entrada, de 10% (dez por cento), no mínimo, do preço de emissão das ações subscritas em dinheiro;
+>
+> III - depósito, no Banco do Brasil S/A., ou em outro estabelecimento bancário autorizado pela Comissão de Valores Mobiliários, da parte do capital realizado em dinheiro.
+>
+> Parágrafo único. O disposto no número II não se aplica às companhias para as quais a lei exige realização inicial de parte maior do capital social.
+
+> [!quote]- Texto literal: Lei 6.404/1976, arts. 166, 169, 170 e 173 (p. 3)
+> Art. 166. O capital social pode ser aumentado:
+>
+> I - por deliberação da assembléia-geral ordinária, para correção da expressão monetária do seu valor (artigo 167);
+>
+> II - por deliberação da assembléia-geral ou do conselho de administração, observado o que a respeito dispuser o estatuto, nos casos de emissão de ações dentro do limite autorizado no estatuto (artigo 168);
+>
+> III - por conversão, em ações, de debêntures ou parte beneficiárias e pelo exercício de direitos conferidos por bônus de subscrição, ou de opção de compra de ações;
+>
+> IV - por deliberação da assembléia-geral extraordinária convocada para decidir sobre reforma do estatuto social, no caso de inexistir autorização de aumento, ou de estar a mesma esgotada.
+>
+> Art. 169. O aumento mediante capitalização de lucros ou de reservas importará alteração do valor nominal das ações ou distribuições das ações novas, correspondentes ao aumento, entre acionistas, na proporção do número de ações que possuírem.
+>
+> § 1º Na companhia com ações sem valor nominal, a capitalização de lucros ou de reservas poderá ser efetivada sem modificação do número de ações.
+>
+> Art. 170. Depois de realizados 3/4 (três quartos), no mínimo, do capital social, a companhia pode aumentá-lo mediante subscrição pública ou particular de ações.
+>
+> Art. 173. A assembléia-geral poderá deliberar a redução do capital social se houver perda, até o montante dos prejuízos acumulados, ou se julgá-lo excessivo.
+>
+> § 1º A proposta de redução do capital social, quando de iniciativa dos administradores, não poderá ser submetida à deliberação da assembléia-geral sem o parecer do conselho fiscal, se em funcionamento.
+
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4727?indice=1&materia=4726)
+    
+
 ### - Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)
 - [ ] status [dom:: 0] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4728?indice=1&materia=4726)
