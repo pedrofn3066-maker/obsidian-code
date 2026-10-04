@@ -2510,6 +2510,89 @@ A relação dos Estados que adotam sublimites é publicada a cada ano por meio d
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]]: o art. 145, §3º, da CF (com o bizu "STJ Coopera para a Defesa do Meio Ambiente") traz a mesma lista; o art. 2º-A da Resolução a repete para o Simples e, no princípio da cooperação, acrescenta a "integração das administrações tributárias".
 
+**LC 123/2006: gestão do tratamento favorecido (arts. 1º e 2º)**
+
+- **Novas obrigações para ME e EPP** *(art. 1º, §§3º a 7º, p. 1)*: ressalvado o Capítulo IV, toda nova obrigação deve trazer, no instrumento que a criou, a <mark style="background:#fff88f">especificação do tratamento diferenciado, simplificado e favorecido</mark> (§3º) e, quando houver procedimentos adicionais, <span class="g-prazo">prazo máximo</span> para os órgãos fiscalizadores (§4º). Descumprido o prazo, a obrigação fica <span class="g-cond">inexigível</span> até a visita de fiscalização orientadora e o reinício do prazo (§5º). Sem especificação ou sem prazos, também fica <span class="g-cond">inexigível</span> (§6º). A inobservância é atentado aos direitos e garantias legais do exercício profissional da atividade empresarial (§7º).
+- **Valores em moeda** *(art. 1º, §1º)*: o CGSN aprecia a necessidade de revisar, a partir de <span class="g-prazo">1º de janeiro de 2015</span>, os valores expressos em moeda na LC.
+- **Três instâncias** *(art. 2º, I a III, p. 1)*: o <mark style="background:#fff88f">CGSN</mark> (vinculado ao Ministério da Fazenda) trata dos <span class="g-comp">aspectos tributários</span>; o <mark style="background:#fff88f">Fórum Permanente das ME e EPP</mark> trata dos <span class="g-comp">demais aspectos</span>, ressalvado o inciso III; o <mark style="background:#fff88f">CGSIM</mark> (vinculado ao Ministério da Fazenda) trata dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas.
+- **Composição do CGSN** *(inciso I e §§8º-A e 8º-B)*: <span class="g-num">4</span> representantes da União (<span class="g-num">3</span> da Receita Federal e <span class="g-num">1</span> do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que o substituir), <span class="g-num">2</span> dos Estados e do DF, <span class="g-num">2</span> dos Municípios, <span class="g-num">1</span> do Sebrae e <span class="g-num">1</span> das confederações nacionais de ME/EPP; a vaga das confederações é ocupada em <mark style="background:#fff88f">rodízio anual</mark>.
+- **Presidência e indicação** *(§§1º a 3º)*: CGSN e CGSIM são <mark style="background:#fff88f">presididos e coordenados por representantes da União</mark>. Os representantes dos Estados e do DF são indicados pelo <mark style="background:#fff88f">CONFAZ</mark>; os dos Municípios, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios. As entidades de representação são as regularmente constituídas há pelo menos <span class="g-prazo">1 ano</span> antes da publicação da LC. Os membros do CGSN e do CGSIM são designados pelo <span class="g-comp">Ministro de Estado da Fazenda</span>, por indicação dos órgãos e entidades vinculados (§8º).
+- **Regimento, quórum e deliberação** *(§§4º, 4º-A e 4º-B)*: regimento interno por resolução. O quórum mínimo das reuniões do CGSN é de <span class="g-num">3/4</span> **dos membros**, entre eles o Presidente ou seu substituto. As deliberações são tomadas por <span class="g-num">3/4</span> **dos componentes presentes**, em reunião presencial ou virtual, ressalvada a decisão que determine a exclusão de ocupações autorizadas a atuar como MEI, que exige <span class="g-cond">unanimidade</span>.
+- **Competências** *(§§6º e 7º)*: ao CGSN compete regulamentar a opção, a exclusão, a tributação, a fiscalização, a arrecadação, a cobrança, a dívida ativa, o recolhimento e demais itens do regime do art. 12. Ao CGSIM compete regulamentar, na forma da lei, a inscrição, o cadastro, a abertura, o alvará, o arquivamento, as licenças e os registros de empresários e pessoas jurídicas de qualquer porte, atividade ou composição societária. O Fórum orienta e assessora a política nacional de desenvolvimento das ME/EPP e avalia a sua implantação (§5º).
+- **Declaração única** *(§§9º a 13)*: o CGSN pode determinar a forma, a periodicidade e o prazo de entrega, à RFB, de <mark style="background:#fff88f">uma única declaração</mark> (fatos geradores, base de cálculo, contribuição previdenciária, FGTS e outras informações) e do recolhimento dessas contribuições e do FGTS, que pode ser unificado com os tributos do Simples (§10). A declaração <span class="g-cond">substitui</span> as demais informações, formulários e declarações das empresas que contratam trabalhadores, inclusive FGTS, Rais e Caged (§11), e tem caráter <mark style="background:#fff88f">declaratório</mark>: é instrumento hábil e suficiente para exigir o que não foi recolhido (§13).
+
+> [!quote]- Texto literal: Art. 1º, §§1º e 3º a 7º (LC 123/2006, p. 1)
+> § 1º Cabe ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
+> § 3º Ressalvado o disposto no Capítulo IV, toda nova obrigação que atinja as microempresas e empresas de pequeno porte deverá apresentar, no instrumento que a instituiu, <mark style="background:#fff88f">especificação do tratamento diferenciado, simplificado e favorecido para cumprimento</mark>. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 4º Na especificação do tratamento diferenciado, simplificado e favorecido de que trata o § 3º, deverá constar <span class="g-prazo">prazo máximo</span>, quando forem necessários procedimentos adicionais, para que os órgãos fiscalizadores cumpram as medidas necessárias à emissão de documentos, realização de vistorias e atendimento das demandas realizadas pelas microempresas e empresas de pequeno porte com o objetivo de cumprir a nova obrigação. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 5º Caso o órgão fiscalizador descumpra os prazos estabelecidos na especificação do tratamento diferenciado e favorecido, conforme o disposto no § 4º, a nova obrigação será <span class="g-cond">inexigível</span> até que seja realizada visita para fiscalização orientadora e seja reiniciado o prazo para regularização.
+> § 6º A ausência de especificação do tratamento diferenciado, simplificado e favorecido ou da determinação de prazos máximos, de acordo com os §§ 3º e 4º, tornará a nova obrigação inexigível para as microempresas e empresas de pequeno porte. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 7º A inobservância do disposto nos §§ 3º a 6º resultará em <mark style="background:#fff88f">atentado aos direitos e garantias legais</mark> assegurados ao exercício profissional da atividade empresarial. (Incluído pela Lei Complementar nº 147, de 2014)
+
+> [!quote]- Texto literal: Art. 2º (LC 123/2006, redação vigente, p. 1)
+> Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
+> I - <mark style="background:#fff88f">Comitê Gestor do Simples Nacional</mark>, vinculado ao Ministério da Fazenda, composto de <span class="g-num">4 (quatro) representantes da União</span>, <span class="g-num">2 (dois) dos Estados e do Distrito Federal</span>, <span class="g-num">2 (dois) dos Municípios</span>, <span class="g-num">1 (um) do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae)</span> e <span class="g-num">1 (um) das confederações nacionais</span> de representação do segmento de microempresas e empresas de pequeno porte referidas no art. 11 da Lei Complementar nº 147, de 7 de agosto de 2014, para tratar dos <span class="g-comp">aspectos tributários</span>; (Redação dada pela Lei Complementar nº 214, de 2025)
+> II - <mark style="background:#fff88f">Fórum Permanente das Microempresas e Empresas de Pequeno Porte</mark>, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos <span class="g-comp">demais aspectos</span>, ressalvado o disposto no inciso III do caput deste artigo;
+> III - Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - <mark style="background:#fff88f">CGSIM</mark>, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas. (Redação dada pela Lei Complementar nº 214, de 2025)
+> § 1º Os Comitês de que tratam os incisos I e III do caput deste artigo serão <mark style="background:#fff88f">presididos e coordenados por representantes da União</mark>.
+> § 2º Os representantes dos Estados e do Distrito Federal nos Comitês referidos nos incisos I e III do caput deste artigo serão indicados pelo Conselho Nacional de Política Fazendária - <span class="g-comp">CONFAZ</span> e os dos Municípios serão indicados, um pela entidade representativa das Secretarias de Finanças das Capitais e outro pelas entidades de representação nacional dos Municípios brasileiros.
+> § 3º As entidades de representação referidas no inciso III do caput e no § 2º deste artigo serão aquelas regularmente constituídas há pelo menos <span class="g-prazo">1 (um) ano</span> antes da publicação desta Lei Complementar.
+> § 4º Os comitês de que tratam os incisos I e III do caput deste artigo elaborarão seus regimentos internos mediante resolução, observado, quanto ao CGSN, o disposto nos §§ 4º-A e 4º-B deste artigo. (Redação dada pela Lei Complementar nº 188, de 2021)
+> § 4º-A. O quórum mínimo para a realização das reuniões do CGSN será de <span class="g-num">3/4 (três quartos) dos membros</span>, dos quais um deles será necessariamente o Presidente ou seu substituto. (Redação dada pela Lei Complementar nº 214, de 2025)
+> § 4º-B. As deliberações do CGSN serão tomadas por <span class="g-num">3/4 (três quartos) dos componentes presentes</span> às reuniões, presenciais ou virtuais, ressalvadas as decisões que determinem a exclusão de ocupações autorizadas a atuar na qualidade de Microempreendedor Individual (MEI), quando a <span class="g-cond">deliberação deverá ser unânime</span>. (Incluído pela Lei Complementar nº 188, de 2021)
+> § 5º O Fórum referido no inciso II do caput deste artigo tem por finalidade orientar e assessorar a formulação e coordenação da política nacional de desenvolvimento das microempresas e empresas de pequeno porte, bem como acompanhar e avaliar a sua implantação, sendo presidido e coordenado pela Secretaria da Micro e Pequena Empresa da Presidência da República. (Redação dada pela Lei nº 12.792, de 2013)
+> § 6º Ao Comitê de que trata o inciso I do caput deste artigo compete regulamentar a opção, exclusão, tributação, fiscalização, arrecadação, cobrança, dívida ativa, recolhimento e demais itens relativos ao regime de que trata o art. 12 desta Lei Complementar, observadas as demais disposições desta Lei Complementar.
+> § 7º Ao Comitê de que trata o inciso III do caput deste artigo compete, na forma da lei, regulamentar a inscrição, cadastro, abertura, alvará, arquivamento, licenças, permissão, autorização, registros e demais itens relativos à abertura, legalização e funcionamento de empresários e de pessoas jurídicas de qualquer porte, atividade econômica ou composição societária.
+> § 8º Os membros do CGSN e do CGSIM serão designados pelo <span class="g-comp">Ministro de Estado da Fazenda</span>, mediante indicação dos órgãos e entidades vinculados. (Redação dada pela Lei Complementar nº 214, de 2025)
+> § 8º-A. Dos membros da União que compõem o CGSN, 3 (três) serão representantes da Secretaria Especial da Receita Federal do Brasil e 1 (um) do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte ou do órgão que vier a substituí-lo. (Redação dada pela Lei Complementar nº 214, de 2025)
+> § 8º-B. A vaga das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte no comitê de que trata o inciso I do caput deste artigo será ocupada em regime de <mark style="background:#fff88f">rodízio anual</mark> entre as confederações. (Incluído pela Lei Complementar nº 188, de 2021)
+> § 9º O CGSN poderá determinar, com relação à microempresa e à empresa de pequeno porte optante pelo Simples Nacional, a forma, a periodicidade e o prazo: (Incluído pela Lei Complementar nº 147, de 2014)
+> I - de entrega à Secretaria da Receita Federal do Brasil - RFB de uma única declaração com dados relacionados a fatos geradores, base de cálculo e valores da contribuição para a Seguridade Social devida sobre a remuneração do trabalho, inclusive a descontada dos trabalhadores a serviço da empresa, do Fundo de Garantia do Tempo de Serviço - FGTS e outras informações de interesse do Ministério do Trabalho e Emprego - MTE, do Instituto Nacional do Seguro Social - INSS e do Conselho Curador do FGTS, observado o disposto no § 7º deste artigo; e (Incluído pela Lei Complementar nº 147, de 2014)
+> II - do recolhimento das contribuições descritas no inciso I e do FGTS. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 10. O recolhimento de que trata o inciso II do § 9º deste artigo poderá se dar de forma unificada relativamente aos tributos apurados na forma do Simples Nacional. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 11. A entrega da declaração de que trata o inciso I do § 9º substituirá, na forma regulamentada pelo CGSN, a obrigatoriedade de entrega de todas as informações, formulários e declarações a que estão sujeitas as demais empresas ou equiparados que contratam trabalhadores, inclusive relativamente ao recolhimento do FGTS, à Relação Anual de Informações Sociais e ao Cadastro Geral de Empregados e Desempregados. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 12. Na hipótese de recolhimento do FGTS na forma do inciso II do § 9º deste artigo, deve-se assegurar a transferência dos recursos e dos elementos identificadores do recolhimento ao gestor desse fundo para crédito na conta vinculada do trabalhador. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 13. O documento de que trata o inciso I do § 9º tem caráter declaratório, constituindo instrumento hábil e suficiente para a exigência dos tributos, contribuições e dos débitos fundiários que não tenham sido recolhidos resultantes das informações nele prestadas. (Incluído pela Lei Complementar nº 147, de 2014)
+
+Quadro: as três instâncias do art. 2º e o que cada uma faz
+
+| Instância | Trata de | Composição e vínculo |
+| --- | --- | --- |
+| **CGSN** (inciso I) | aspectos **tributários** do Simples; regulamenta opção, exclusão, tributação, fiscalização, arrecadação, cobrança e dívida ativa (§6º) | Ministério da Fazenda; 4 União · 2 Estados/DF · 2 Municípios · 1 Sebrae · 1 confederações |
+| **Fórum Permanente** (inciso II) | **demais aspectos** do tratamento favorecido; orienta a política nacional e avalia a implantação (§5º) | órgãos federais competentes e entidades vinculadas ao setor |
+| **CGSIM** (inciso III) | **atos cadastrais tributários** e processo de registro e legalização; regulamenta inscrição, alvará, licenças e registros (§7º) | Ministério da Fazenda; União, Estados, Municípios, DF e órgãos de apoio e de registro |
+
+> [!tip]- Lupa: quem é quem no art. 2º (CGSN, Fórum e CGSIM)
+> **A ideia em uma frase:** o art. 2º reparte a gestão do tratamento favorecido por assunto; o que a banca troca é o assunto, o número de representantes e o quórum.
+>
+> **Passo a passo:**
+> 1. Pergunte pelo assunto: tributos do Simples → CGSN; os demais aspectos → Fórum Permanente; cadastro, registro e legalização → CGSIM.
+> 2. Na composição do CGSN, guarde **4-2-2-1-1**: União 4, Estados e DF 2, Municípios 2, Sebrae 1, confederações 1. A União leva o dobro de cada ente federado, e 3 dos 4 da União são da Receita Federal.
+> 3. No voto, não troque os objetos: o quórum de reunião é 3/4 **dos membros** (com o Presidente ou o substituto); a decisão é 3/4 **dos presentes**; só a exclusão de ocupação do MEI exige unanimidade.
+>
+> *Exemplo ilustrativo (sem lastro):* com os 10 membros do CGSN, 3/4 pede ao menos 8 presentes (7,5 arredondado para cima); estando os 8, a decisão comum precisa de 6 votos (3/4 de 8).
+>
+> **O erro clássico:** trocar o número dos Municípios (a prova pôs 4, que é o da União, no lugar de 2); chamar o CGSIM de "empresa pública" quando ele é comitê; e listar só o CGSN, esquecendo o Fórum Permanente. Foram os três tropeços de 04/10 (IDECAN/SEFAZ RR e FUNDATEC/Criciúma).
+
+> [!tip]- Lupa: nova obrigação sem tratamento favorecido é inexigível
+> **A ideia em uma frase:** a LC protege a ME/EPP de obrigação criada sem o "pacote" de tratamento favorecido e sem prazo para o Fisco; sem o pacote, não se cobra.
+>
+> **Passo a passo:**
+> 1. A obrigação nova é tributária do Simples? O Capítulo IV fica ressalvado e segue as próprias regras.
+> 2. O instrumento que a criou especificou o tratamento diferenciado, simplificado e favorecido (§3º)? Se não, é inexigível (§6º).
+> 3. Havendo procedimentos adicionais, fixou prazo máximo para o órgão (§4º)? Se não, é inexigível (§6º).
+> 4. O órgão estourou o prazo? A obrigação fica inexigível até a visita de fiscalização orientadora e o reinício do prazo (§5º).
+> 5. Em qualquer dos casos, a inobservância dos §§3º a 6º é atentado aos direitos e garantias legais do exercício profissional (§7º).
+>
+> *Exemplo ilustrativo (sem lastro):* o Município cria uma licença nova para ME, mas o ato não diz em quantos dias o órgão emite o documento; enquanto o prazo não for fixado, a exigência não pode ser cobrada da ME.
+>
+> **O erro clássico:** tratar a inexigibilidade como "multa reduzida" ou "prazo maior", e esquecer a ressalva do Capítulo IV (os tributos do Simples não seguem esta regra).
+
+> [!info]- Ponte
+> - [[ERRO DIREITO TRIBUTÁRIO]]: as entradas de 04/10 (#2865868 e #2311321) são as duas questões que errei sobre o art. 2º; o comentário do TEC delas ficou lá, com a resposta de cada alternativa.
+> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: os princípios e a administração integrada do Simples (Res. CGSN 140, arts. 2º-A e 2º-B) completam o papel do CGSN e do CGSIM.
+> - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: a dispensa de Rais do MEI (art. 108) é a versão da Resolução do que o §11 diz da declaração única.
+
 ### Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -2624,6 +2707,31 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo tema pelo ângulo estadual (a nota registra a ADI 6.030 sobre ST e DIFAL para optantes); os sublimites de ICMS/ISS e a mesma régua de 20% estão em [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], no item "Sublimites".
+
+**LC 123/2006: conceito, enquadramento e extensão da LC (arts. 3º, 3º-A e 3º-B)**
+
+- **Quem pode ser ME ou EPP** *(art. 3º, caput, p. 1)*: a sociedade empresária, a sociedade simples, a <mark style="background:#fff88f">empresa individual de responsabilidade limitada</mark> e o empresário do art. 966 do Código Civil, <span class="g-cond">devidamente registrados</span> no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso.
+- **Contratos anteriores** *(§3º)*: o enquadramento e o desenquadramento <span class="g-cond">não implicam alteração, denúncia ou restrição</span> em relação a contratos firmados antes.
+- **Início de atividades: a mudança de porte é no ano seguinte** *(§§7º e 8º)*: observado o §2º, a ME que exceder o limite do inciso I passa, no ano-calendário seguinte, à condição de <mark style="background:#fff88f">EPP</mark>; a EPP que não ultrapassar o limite do inciso I passa, no ano-calendário seguinte, à condição de <mark style="background:#fff88f">ME</mark>.
+- **Regulamentação** *(§16)*: o art. 3º é regulamentado por resolução do CGSN.
+- **Produtor rural e agricultor familiar** *(art. 3º-A)*: aplicam-se a eles os arts. 6º e 7º, os Capítulos V a X, a Seção IV do Capítulo XI e o Capítulo XII, desde que tenham situação regular na Previdência Social e no Município e receita bruta anual até o limite do art. 3º, II. O parágrafo único exclui o <span class="g-cond">Capítulo IV</span> (tributos).
+- **Fora do Simples também vale** *(art. 3º-B)*: os dispositivos da LC, <span class="g-cond">com exceção do Capítulo IV</span>, aplicam-se a todas as ME e EPP definidas nos incisos I e II do caput e no §4º do art. 3º, ainda que não enquadradas no Simples Nacional, <mark style="background:#fff88f">por vedação ou por opção</mark>.
+
+> [!quote]- Texto literal: Art. 3º (caput, §§3º, 7º, 8º e 16), art. 3º-A e art. 3º-B (LC 123/2006, p. 1)
+> Art. 3º Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a <mark style="background:#fff88f">empresa individual de responsabilidade limitada</mark> e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), <span class="g-cond">devidamente registrados</span> no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
+> I - no caso da microempresa, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais); e
+> II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 3º O enquadramento do empresário ou da sociedade simples ou empresária como microempresa ou empresa de pequeno porte bem como o seu desenquadramento <span class="g-cond">não implicarão alteração, denúncia ou qualquer restrição</span> em relação a contratos por elas anteriormente firmados.
+> § 7º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a microempresa que, no ano-calendário, exceder o limite de receita bruta anual previsto no inciso I do caput deste artigo <mark style="background:#fff88f">passa, no ano-calendário seguinte, à condição de empresa de pequeno porte</mark>.
+> § 8º Observado o disposto no § 2º deste artigo, no caso de início de atividades, a empresa de pequeno porte que, no ano-calendário, não ultrapassar o limite de receita bruta anual previsto no inciso I do caput deste artigo <mark style="background:#fff88f">passa, no ano-calendário seguinte, à condição de microempresa</mark>.
+> § 16. O disposto neste artigo será regulamentado por resolução do CGSN. (Incluído pela Lei Complementar nº 147, de 2014)
+> Art. 3º-A. Aplica-se ao produtor rural pessoa física e ao agricultor familiar conceituado na Lei nº 11.326, de 24 de julho de 2006, com situação regular na Previdência Social e no Município que tenham auferido receita bruta anual até o limite de que trata o inciso II do caput do art. 3º o disposto nos arts. 6º e 7º, nos Capítulos V a X, na
+> Parágrafo único. A equiparação de que trata o caput não se aplica às disposições do Capítulo IV desta Lei Complementar. (Incluído pela Lei Complementar nº 147, de 2014)
+> Art. 3º-B. Os dispositivos desta Lei Complementar, <span class="g-cond">com exceção dos dispostos no Capítulo IV</span>, são aplicáveis a todas as microempresas e empresas de pequeno porte, assim definidas pelos incisos I e II do caput e § 4º do art. 3º, <mark style="background:#fff88f">ainda que não enquadradas no regime tributário do Simples Nacional, por vedação ou por opção</mark>. (Incluído pela Lei Complementar nº 147, de 2014)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]]: o art. 3º-B manda aplicar a LC (menos o Capítulo IV) a quem está fora do Simples por vedação ou por opção, e o rol de vedações é justamente o do §4º tratado nesse heading.
+> - [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]]: o art. 2º, §10 da Res. CGSN 140 ("fracionar não adianta") é a versão da Resolução do art. 3º, §19 da LC.
 
 ### Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -2742,6 +2850,94 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > IV - REVOGADO (2025)
 > V - a opção produzirá efeitos a partir da data de inscrição no CNPJ; e (2025)
 > VI - caso a opção seja indeferida por pendências impeditivas do ingresso no Simples Nacional, o contribuinte poderá regularizá-las no prazo de até 30 (trinta) dias contados a partir da data de inscrição no CNPJ. (2025)
+
+**LC 123/2006: abertura, registro e baixa de empresas (arts. 4º a 11)**
+
+- **Unicidade e trâmite simplificado** *(art. 4º, caput e §1º, p. 1)*: os órgãos dos 3 âmbitos devem considerar a <mark style="background:#fff88f">unicidade do processo de registro e de legalização</mark> e evitar a duplicidade de exigências. A abertura, o registro, a alteração e a baixa de ME/EPP, e qualquer exigência para o início do funcionamento, têm trâmite <mark style="background:#fff88f">especial e simplificado</mark>, preferencialmente eletrônico e <span class="g-cond">opcional</span> para o empreendedor. Podem ser dispensados firma com assinatura autógrafa, capital, requerimentos, demais assinaturas, estado civil e regime de bens e a remessa de documentos (inciso I).
+- **Custo zero para o MEI** *(§3º)*: ressalvado o disposto na LC, ficam reduzidos a <span class="g-num">0 (zero)</span> todos os custos, inclusive prévios, de abertura, inscrição, registro, funcionamento, alvará, licença, cadastro, alterações e baixa do MEI, incluídos taxas, emolumentos e contribuições de órgãos de registro, licenciamento, sindicais, regulamentação, anotação de responsabilidade técnica, vistoria e fiscalização de profissões regulamentadas.
+- **Vigilância sanitária** *(§3º-A)*: o agricultor familiar (identificado pela DAP, física ou jurídica), o MEI e o empreendedor de economia solidária ficam <mark style="background:#fff88f">isentos</mark> de taxas e outros valores de fiscalização da vigilância sanitária.
+- **Cobrança associativa do MEI** *(§4º)*: só a partir de <mark style="background:#fff88f">demanda prévia do próprio MEI</mark>, por contrato com assinatura autógrafa. Para emitir boletos, os bancos exigem das instituições sindicais e associativas autorização prévia específica do CGSIM (I); o desrespeito configura vantagem ilícita pelo induzimento ao erro em prejuízo do MEI (II).
+- **Fraude no registro do MEI** *(§6º)*: o pedido de baixa é feito <span class="g-cond">exclusivamente por meio eletrônico</span>, com <span class="g-comp">efeitos retroativos à data de registro</span>, e não se aplicam os efeitos do art. 29, §1º.
+- **Pesquisa prévia** *(art. 5º)*: os órgãos mantêm à disposição, presencialmente e na internet, informações integradas que deem certeza sobre a documentação exigível e a viabilidade do registro. A pesquisa deve informar (I) o endereço e a possibilidade de exercer a atividade no local, (II) os requisitos das licenças, por atividade, porte, grau de risco e localização, e (III) a possibilidade de uso do nome empresarial.
+- **Requisitos sanitários e graus de risco** *(art. 6º)*: segurança sanitária, metrologia, controle ambiental e prevenção contra incêndios devem ser simplificados e uniformizados. Os órgãos <mark style="background:#fff88f">só vistoriam depois do início de operação</mark>, quando o grau de risco for compatível (§1º); as atividades de alto risco exigem vistoria prévia (§2º). Sem lei local sobre grau de risco, aplica-se resolução do CGSIM (§3º). Em <span class="g-cond">baixo grau de risco</span>, o licenciamento sai pelo simples fornecimento de dados e por declaração do titular (§4º), sem impedir a inscrição fiscal (§5º).
+- **Alvará de Funcionamento Provisório** *(art. 7º)*: exceto em atividade de alto risco, os Municípios <mark style="background:#fff88f">emitem</mark> alvará provisório, que permite iniciar a operação imediatamente após o registro. O parágrafo único autoriza o Município a concedê-lo ao MEI, à ME e à EPP (I) instaladas em área ou edificação sem regulação fundiária e imobiliária, inclusive habite-se, ou (II) em residência do MEI ou do titular ou sócio, quando a atividade não gerar grande circulação de pessoas.
+- **Entrada única e identificação cadastral** *(art. 8º)*: aos empresários e pessoas jurídicas se assegura (I) entrada única de dados e documentos, (II) processo de registro e legalização integrado por sistema informatizado, com <span class="g-comp">sequenciamento</span> de consulta prévia de nome e de viabilidade de localização → registro empresarial → inscrições fiscais → licenciamento, e base nacional cadastral única, e (III) identificação nacional cadastral única, que <mark style="background:#fff88f">corresponde ao número do CNPJ</mark> e substitui as demais inscrições (§2º). O sistema deve garantir compartilhamento irrestrito dos dados e autonomia de cada órgão (§1º); é vedada exigência não prevista em lei (§3º); a coordenação é do <span class="g-comp">CGSIM</span> (§4º).
+- **Registro independe da regularidade fiscal** *(art. 9º, caput e §§1º e 2º)*: o registro de atos constitutivos, alterações e baixas, em qualquer órgão dos 3 âmbitos, ocorre <mark style="background:#fff88f">independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas</mark>. ME e EPP ficam dispensadas de certidão de inexistência de condenação criminal (substituída por declaração do titular ou administrador) e de prova de quitação de tributo ou contribuição.
+- **Baixa** *(art. 9º, §§4º a 7º)*: a baixa não impede lançar e cobrar depois tributos, contribuições e penalidades (§4º) e importa <span class="g-cond">responsabilidade solidária</span> de empresários, titulares, sócios e administradores no período dos fatos geradores (§5º). Os órgãos têm <span class="g-prazo">60 (sessenta) dias</span> para efetivar a baixa (§6º); ultrapassado o prazo sem manifestação, <mark style="background:#fff88f">presume-se a baixa</mark> das ME e EPP (§7º).
+- **Exigências vedadas** *(arts. 10 e 11)*: não podem ser exigidos documentos adicionais aos do Registro Público de Empresas Mercantis e do Registro Civil de Pessoas Jurídicas (salvo autorização prévia), documento de propriedade ou contrato de locação do imóvel (salvo para comprovar o endereço) e comprovação de regularidade de prepostos com órgãos de classe. É vedada qualquer exigência documental ou formal que exceda o estrito limite dos requisitos do ato de registro, alteração ou baixa.
+
+> [!quote]- Texto literal: Arts. 4º a 6º (LC 123/2006, p. 1)
+> Art. 4º Na elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, deverão considerar a <mark style="background:#fff88f">unicidade do processo de registro e de legalização</mark> de empresários e de pessoas jurídicas, para tanto devendo articular as competências próprias com aquelas dos demais membros, e buscar, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, da perspectiva do usuário.
+> § 1º O processo de abertura, registro, alteração e baixa da microempresa e empresa de pequeno porte, bem como qualquer exigência para o início de seu funcionamento, deverão ter <mark style="background:#fff88f">trâmite especial e simplificado</mark>, preferencialmente eletrônico, <span class="g-cond">opcional para o empreendedor</span>, observado o seguinte: (Redação dada pela Lei Complementar nº 147, de 2014)
+> I - poderão ser dispensados o uso da firma, com a respectiva assinatura autógrafa, o capital, requerimentos, demais assinaturas, informações relativas ao estado civil e regime de bens, bem como remessa de documentos, na forma estabelecida pelo CGSIM; e
+> § 3º Ressalvado o disposto nesta Lei Complementar, ficam reduzidos a <span class="g-num">0 (zero)</span> todos os custos, inclusive prévios, relativos à abertura, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento e aos demais itens relativos ao Microempreendedor Individual, incluindo os valores referentes a taxas, a emolumentos e a demais contribuições relativas aos órgãos de registro, de licenciamento, sindicais, de regulamentação, de anotação de responsabilidade técnica, de vistoria e de fiscalização do exercício de profissões regulamentadas. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 3º-A. O agricultor familiar, definido conforme a Lei nº 11.326, de 24 de julho de 2006, e identificado pela Declaração de Aptidão ao Pronaf - DAP física ou jurídica, bem como o MEI e o empreendedor de economia solidária <span class="g-cond">ficam isentos</span> de taxas e outros valores relativos à fiscalização da vigilância sanitária.
+> § 4º No caso do MEI, de que trata o art. 18-A desta Lei Complementar, a cobrança associativa ou oferta de serviços privados relativos aos atos de que trata o § 3º deste artigo somente poderá ser efetuada a partir de <mark style="background:#fff88f">demanda prévia do próprio MEI</mark>, firmado por meio de contrato com assinatura autógrafa, observandose que: (Incluído pela Lei Complementar nº 147, de 2014)
+> I - para a emissão de boletos de cobrança, os bancos públicos e privados deverão exigir das instituições sindicais e associativas autorização prévia específica a ser emitida pelo CGSIM; (Incluído pela Lei Complementar nº 147, de 2014)
+> II - o desrespeito ao disposto neste parágrafo configurará vantagem ilícita pelo induzimento ao erro em prejuízo do MEI, aplicando-se as sanções previstas em lei. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 6º Na ocorrência de fraude no registro do Microempreendedor Individual - MEI feito por terceiros, o pedido de baixa deve ser feito por meio exclusivamente eletrônico, <span class="g-comp">com efeitos retroativos à data de registro</span>, na forma a ser regulamentada pelo CGSIM, não sendo aplicáveis os efeitos do § 1º do art. 29 desta Lei Complementar. (Incluído pela Lei Complementar nº 155, de 2016)
+> Art. 5º Os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, no âmbito de suas atribuições, deverão manter à disposição dos usuários, de forma presencial e pela rede mundial de computadores, informações, orientações e instrumentos, de forma integrada e consolidada, que permitam pesquisas prévias às etapas de registro ou inscrição, alteração e baixa de empresários e pessoas jurídicas, de modo a prover ao usuário certeza quanto à documentação exigível e quanto à viabilidade do registro ou inscrição.
+> Parágrafo único. As pesquisas prévias à elaboração de ato constitutivo ou de sua alteração deverão bastar a que o usuário seja informado pelos órgãos e entidades competentes:
+> I - da descrição oficial do endereço de seu interesse e da possibilidade de exercício da atividade desejada no local escolhido;
+> II - de todos os requisitos a serem cumpridos para obtenção de licenças de autorização de funcionamento, segundo a atividade pretendida, o porte, o grau de risco e a localização; e
+> III - da possibilidade de uso do nome empresarial de seu interesse.
+> Art. 6º Os requisitos de segurança sanitária, metrologia, controle ambiental e prevenção contra incêndios, para os fins de registro e legalização de empresários e pessoas jurídicas, deverão ser simplificados, racionalizados e uniformizados pelos órgãos envolvidos na abertura e fechamento de empresas, no âmbito de suas competências.
+> § 1º Os órgãos e entidades envolvidos na abertura e fechamento de empresas que sejam responsáveis pela emissão de licenças e autorizações de funcionamento <mark style="background:#fff88f">somente realizarão vistorias após o início de operação do estabelecimento</mark>, quando a atividade, por sua natureza, comportar grau de risco compatível com esse procedimento.
+> § 2º Os órgãos e entidades competentes definirão, em 6 (seis) meses, contados da publicação desta Lei Complementar, as atividades cujo grau de risco seja considerado alto e que exigirão vistoria prévia.
+> § 3º Na falta de legislação estadual, distrital ou municipal específica relativa à definição do grau de risco da atividade aplicar-se-á resolução do CGSIM. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 4º A classificação de <span class="g-cond">baixo grau de risco</span> permite ao empresário ou à pessoa jurídica a obtenção do licenciamento de atividade mediante o simples fornecimento de dados e a substituição da comprovação prévia do cumprimento de exigências e restrições por declarações do titular ou responsável.
+> § 5º O disposto neste artigo não é impeditivo da inscrição fiscal. (Incluído pela Lei Complementar nº 147, de 2014)
+
+> [!quote]- Texto literal: Arts. 7º e 8º (LC 123/2006, p. 1)
+> Art. 7º Exceto nos casos em que o grau de risco da atividade seja considerado alto, os Municípios emitirão <mark style="background:#fff88f">Alvará de Funcionamento Provisório</mark>, que permitirá o início de operação do estabelecimento imediatamente após o ato de registro.
+> Parágrafo único. Nos casos referidos no caput deste artigo, poderá o Município conceder Alvará de Funcionamento Provisório para o microempreendedor individual, para microempresas e para empresas de pequeno porte:
+> I - instaladas em área ou edificação desprovidas de regulação fundiária e imobiliária, inclusive habite-se; ou (Incluído pela Lei Complementar nº 147, de 2014)
+> II - em residência do microempreendedor individual ou do titular ou sócio da microempresa ou empresa de pequeno porte, na hipótese em que a atividade não gere grande circulação de pessoas.
+> Art. 8º Será assegurado aos empresários e pessoas jurídicas: (Redação dada pela Lei Complementar nº 147, de 2014)
+> I - entrada única de dados e documentos; (Incluído pela Lei Complementar nº 147, de 2014)
+> II - processo de registro e legalização integrado entre os órgãos e entes envolvidos, por meio de sistema informatizado que garanta: (Incluído pela Lei Complementar nº 147, de 2014)
+> a) <span class="g-comp">sequenciamento</span> das seguintes etapas: consulta prévia de nome empresarial e de viabilidade de localização, registro empresarial, inscrições fiscais e licenciamento de atividade; (Incluído pela Lei Complementar nº 147, de 2014)
+> b) criação da base nacional cadastral única de empresas; (Incluído pela Lei Complementar nº 147, de 2014)
+> III - identificação nacional cadastral única que <mark style="background:#fff88f">corresponderá ao número de inscrição no Cadastro Nacional de Pessoas Jurídicas - CNPJ</mark>. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 1º O sistema de que trata o inciso II do caput deve garantir aos órgãos e entidades integrados: (Incluído pela Lei Complementar nº 147, de 2014)
+> I - compartilhamento irrestrito dos dados da base nacional única de empresas; (Incluído pela Lei Complementar nº 147, de 2014)
+> II - autonomia na definição das regras para comprovação do cumprimento de exigências nas respectivas etapas do processo. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 2º A identificação nacional cadastral única substituirá para todos os efeitos as demais inscrições, sejam elas federais, estaduais ou municipais, após a implantação do sistema a que se refere o inciso II do caput, no prazo e na forma estabelecidos pelo <span class="g-comp">CGSIM</span>. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 3º É vedado aos órgãos e entidades integrados ao sistema informatizado de que trata o inciso II do caput o estabelecimento de exigências não previstas em lei. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 4º A coordenação do desenvolvimento e da implantação do sistema de que trata o inciso II do caput ficará a cargo do CGSIM. (Incluído pela Lei Complementar nº 147, de 2014)
+
+> [!quote]- Texto literal: Arts. 9º a 11 (LC 123/2006, p. 1)
+> Art. 9º O registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos 3 (três) âmbitos de governo ocorrerá <mark style="background:#fff88f">independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas</mark>, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações são dispensados das seguintes exigências:
+> I - certidão de inexistência de condenação criminal, que será substituída por declaração do titular ou administrador, firmada sob as penas da lei, de não estar impedido de exercer atividade mercantil ou a administração de sociedade, em virtude de condenação criminal;
+> II - prova de quitação, regularidade ou inexistência de débito referente a tributo ou contribuição de qualquer natureza.
+> § 2º Não se aplica às microempresas e às empresas de pequeno porte o disposto no § 2º do art. 1º da Lei nº 8.906, de 4 de julho de 1994.
+> § 4º A baixa do empresário ou da pessoa jurídica não impede que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 5º A solicitação de baixa do empresário ou da pessoa jurídica importa <span class="g-cond">responsabilidade solidária</span> dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 6º Os órgãos referidos no caput deste artigo terão o prazo de <span class="g-prazo">60 (sessenta) dias</span> para efetivar a baixa nos respectivos cadastros.
+> § 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, <mark style="background:#fff88f">presumir-se-á a baixa</mark> dos registros das microempresas e a das empresas de pequeno porte.
+> Art. 10. <span class="g-cond">Não poderão ser exigidos</span> pelos órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo:
+> I - excetuados os casos de autorização prévia, quaisquer documentos adicionais aos requeridos pelos órgãos executores do Registro Público de Empresas Mercantis e Atividades Afins e do Registro Civil de Pessoas Jurídicas;
+> II - documento de propriedade ou contrato de locação do imóvel onde será instalada a sede, filial ou outro estabelecimento, salvo para comprovação do endereço indicado;
+> III - comprovação de regularidade de prepostos dos empresários ou pessoas jurídicas com seus órgãos de classe, sob qualquer forma, como requisito para deferimento de ato de inscrição, alteração ou baixa de empresa, bem como para autenticação de instrumento de escrituração.
+> Art. 11. Fica vedada a instituição de qualquer tipo de exigência de natureza documental ou formal, restritiva ou condicionante, pelos órgãos envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, que exceda o estrito limite dos requisitos pertinentes à essência do ato de registro, alteração ou baixa da empresa.
+
+> [!tip]- Lupa: a baixa em 60 dias e a presunção de baixa
+> **A ideia em uma frase:** o registro e a baixa não esperam a regularização fiscal, mas o Fisco não perde o crédito e quem pede a baixa continua respondendo.
+>
+> **Passo a passo:**
+> 1. O pedido de registro, alteração ou baixa não pode ser barrado por débito tributário, previdenciário ou trabalhista (art. 9º, caput; §1º, II dispensa a prova de quitação).
+> 2. Os órgãos têm 60 dias para efetivar a baixa (§6º).
+> 3. Passados os 60 dias sem manifestação do órgão, presume-se a baixa da ME ou da EPP (§7º).
+> 4. Depois da baixa, tributos e penalidades ainda podem ser lançados e cobrados (§4º), e titulares, sócios e administradores respondem solidariamente pelo período dos fatos geradores (§5º).
+>
+> *Exemplo ilustrativo (sem lastro):* a ME pede a baixa em março com DAS atrasado; o órgão não responde; passados os 60 dias, a baixa é presumida, mas o Fisco pode lançar o débito e cobrar dos sócios.
+>
+> **O erro clássico:** ler a baixa como perdão da dívida, ou dizer que o órgão pode exigir quitação antes de baixar; e esquecer que o silêncio do órgão por 60 dias vale como baixa (§7º).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Municipal de Santos#Taxas (Lei nº 3.750/1971, arts. 91 a 162)]]: na taxa de licença de localização e funcionamento de Santos o MEI do SIMEI é isento (§8º): é o "custo zero" do art. 4º, §3º visto pelo lado municipal.
+> - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
@@ -3214,12 +3410,99 @@ Fator "r" *(art. 26, p. 38–41)*: razão entre a **folha de salários dos 12 me
 > III - se a FS12 e a RBT12r forem maiores do que 0 (zero), o fator "r" corresponderá à divisão entre a FS12 e a RBT12r; e
 > IV - se a FS12 for igual a 0 (zero) e a RBT12r for maior do que 0 (zero), o fator "r" corresponderá a 0,01 (um centésimo). (2019)
 
+**LC 123/2006: quais serviços vão para o Anexo III, IV ou V (art. 18, §§5º-B a 5º-M)**
+
+- **Anexo III por padrão** *(§5º-B, p. 1–2)*: creche, pré-escola e ensino (fundamental, técnico, médio, línguas, artes, preparatórios para concursos, gerenciais, escolas livres), exceto as academias e escolas de esportes do §5º-D, II e III; agência terceirizada de correios; agência de viagem e turismo; centro de formação de condutores; <mark style="background:#fff88f">agência lotérica</mark>; instalação, reparos e manutenção em geral, usinagem, solda e tratamento de metais; transporte municipal de passageiros; escritórios de serviços contábeis; produções cinematográficas, audiovisuais, artísticas e culturais; fisioterapia; corretagem de seguros; arquitetura e urbanismo; medicina (inclusive laboratorial) e enfermagem; odontologia e prótese dentária; psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite.
+- **Mais Anexo III** *(§5º-D)*: administração e locação de imóveis de terceiros; academias de dança, capoeira, ioga e artes marciais; academias de atividades físicas, desportivas e natação e escolas de esportes; elaboração de programas de computador e de páginas eletrônicas (desde que desenvolvidos em estabelecimento do optante); licenciamento ou cessão de direito de uso de programas; montadoras de estandes para feiras; <mark style="background:#fff88f">laboratórios de análises clínicas</mark> e de patologia; tomografia, diagnóstico por imagem e ressonância; prótese em geral.
+- **Anexo IV** *(§5º-C)*: construção de imóveis e obras de engenharia (inclusive subempreitada, projetos, paisagismo e decoração de interiores), serviço de <mark style="background:#fff88f">vigilância, limpeza ou conservação</mark> e <mark style="background:#fff88f">serviços advocatícios</mark>. A <span class="g-cond">CPP não está incluída no Simples</span>: é recolhida pela legislação das demais pessoas jurídicas. A vedação do art. 17, XII (cessão de mão de obra) não alcança essas atividades (§5º-H).
+- **Anexo V por padrão** *(§5º-I)*: medicina veterinária; comissaria, despachantes, tradução e interpretação; engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas, pesquisa, design, desenho e agronomia; representação comercial e intermediação de negócios; perícia, leilão e avaliação; auditoria, economia, consultoria, gestão, organização, controle e administração; jornalismo e publicidade; agenciamento (exceto de mão de obra); e outras atividades intelectuais de natureza técnica, científica, desportiva, artística ou cultural, regulamentadas ou não, não sujeitas a outro anexo.
+- **Fator r de 28%** *(§§5º-J, 5º-K e 5º-M)*: as atividades do §5º-I vão para o <mark style="background:#fff88f">Anexo III</mark> se a folha de salários dividida pela receita bruta for <span class="g-num">igual ou superior a 28%</span>. Se a relação for <span class="g-num">inferior a 28%</span>, vão para o <mark style="background:#fff88f">Anexo V</mark> as atividades dos incisos XVI, XVIII, XIX, XX e XXI do §5º-B e as do §5º-D. A razão usa os montantes pagos e auferidos nos <span class="g-prazo">doze meses anteriores</span> ao período de apuração (§5º-K).
+- **Comunicação e transportes** *(§5º-E)* e **demais serviços do art. 17, §2º** *(§5º-F)*: os de comunicação e de transporte interestadual e intermunicipal de cargas e os transportes do art. 17, VI (inclusive fluvial) seguem o Anexo III, deduzida a parcela do ISS e acrescida a parcela do ICMS do Anexo I; os serviços do art. 17, §2º vão para o Anexo III, salvo previsão expressa dos Anexos IV ou V.
+
+> [!quote]- Texto literal: Art. 18, §§5º-B a 5º-M (LC 123/2006, p. 1–2)
+> § 5º-B Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, serão tributadas na forma do Anexo III desta Lei Complementar as seguintes atividades de prestação de serviços:
+> I - creche, pré-escola e estabelecimento de ensino fundamental, escolas técnicas, profissionais e de ensino médio, de línguas estrangeiras, de artes, cursos técnicos de pilotagem, preparatórios para concursos, gerenciais e escolas livres, exceto as previstas nos incisos II e III do § 5º-D deste artigo;
+> II - agência terceirizada de correios;
+> III - agência de viagem e turismo;
+> IV - centro de formação de condutores de veículos automotores de transporte terrestre de passageiros e de carga;
+> V - <mark style="background:#fff88f">agência lotérica</mark>;
+> IX - serviços de instalação, de reparos e de manutenção em geral, bem como de usinagem, solda, tratamento e revestimento em metais;
+> XIII - transporte municipal de passageiros;
+> XIV - escritórios de serviços contábeis, observado o disposto nos §§ 22-B e 22-C deste artigo.
+> XV - produções cinematográficas, audiovisuais, artísticas e culturais, sua exibição ou apresentação, inclusive no caso de música, literatura, artes cênicas, artes visuais, cinematográficas e audiovisuais.
+> XVI - fisioterapia; (Incluído pela Lei Complementar nº 147, de 2014)
+> XVII - corretagem de seguros. (Incluído pela Lei Complementar nº 147, de 2014)
+> XVIII - arquitetura e urbanismo; (Incluído pela Lei Complementar nº 155, de 2016)
+> XIX - medicina, inclusive laboratorial, e enfermagem; (Incluído pela Lei Complementar nº 155, de 2016)
+> XX - odontologia e prótese dentária; (Incluído pela Lei Complementar nº 155, de 2016)
+> XXI - psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 5º-C Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do <span class="g-comp">Anexo IV</span> desta Lei Complementar, hipótese em que não estará incluída no Simples Nacional a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis:
+> I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores;
+> VI - serviço de <mark style="background:#fff88f">vigilância, limpeza ou conservação</mark>.
+> VII - <mark style="background:#fff88f">serviços advocatícios</mark>. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 5º-D. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do Anexo III desta Lei Complementar: (Redação dada pela Lei Complementar nº 155, de 2016)
+> I - administração e locação de imóveis de terceiros; (Redação dada pela Lei Complementar nº 147, de 2014)
+> II - academias de dança, de capoeira, de ioga e de artes marciais;
+> III - academias de atividades físicas, desportivas, de natação e escolas de esportes;
+> IV - elaboração de programas de computadores, inclusive jogos eletrônicos, desde que desenvolvidos em estabelecimento do optante;
+> V - licenciamento ou cessão de direito de uso de programas de computação;
+> VI - planejamento, confecção, manutenção e atualização de páginas eletrônicas, desde que realizados em estabelecimento do optante;
+> IX - empresas montadoras de estandes para feiras;
+> XII - <mark style="background:#fff88f">laboratórios de análises clínicas ou de patologia clínica</mark>;
+> XIII - serviços de tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, bem como ressonância magnética;
+> XIV - serviços de prótese em geral.
+> § 5º-E. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços de comunicação e de transportes interestadual e intermunicipal de cargas, e de transportes autorizados no inciso VI do caput do art. 17, inclusive na modalidade fluvial, serão tributadas na forma do Anexo III, deduzida a parcela correspondente ao ISS e acrescida a parcela correspondente ao ICMS prevista no Anexo I. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 5º-F. As atividades de prestação de serviços referidas no § 2º do art. 17 desta Lei Complementar serão tributadas na forma do Anexo III desta Lei Complementar, salvo se, para alguma dessas atividades, houver previsão expressa de tributação na forma dos Anexos IV ou V desta Lei Complementar. (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 5º-H. A vedação de que trata o inciso XII do caput do art. 17 desta Lei Complementar não se aplica às atividades referidas no § 5º-C deste artigo.
+> § 5º-I. Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as seguintes atividades de prestação de serviços serão tributadas na forma do <span class="g-comp">Anexo V</span> desta Lei Complementar: (Redação dada pela Lei Complementar nº 155, de 2016)
+> II - medicina veterinária; (Incluído pela Lei Complementar nº 147, de 2014)
+> V - serviços de comissaria, de despachantes, de tradução e de interpretação; (Incluído pela Lei Complementar nº 147, de 2014)
+> VI - engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia; (Redação dada pela Lei Complementar nº 155, de 2016)
+> VII - representação comercial e demais atividades de intermediação de negócios e serviços de terceiros; (Incluído pela Lei Complementar nº 147, de 2014)
+> VIII - perícia, leilão e avaliação; (Incluído pela Lei Complementar nº 147, de 2014)
+> IX - auditoria, economia, consultoria, gestão, organização, controle e administração; (Incluído pela Lei Complementar nº 147, de 2014)
+> X - jornalismo e publicidade; (Incluído pela Lei Complementar nº 147, de 2014)
+> XI - agenciamento, exceto de mão de obra; (Incluído pela Lei Complementar nº 147, de 2014)
+> XII - outras atividades do setor de serviços que tenham por finalidade a prestação de serviços decorrentes do exercício de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas à tributação na forma dos Anexos III ou IV desta Lei Complementar. (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 5º-J. As atividades de prestação de serviços a que se refere o § 5º-I serão tributadas na forma do Anexo III desta Lei Complementar caso a razão entre a folha de salários e a receita bruta da pessoa jurídica seja igual ou superior a <span class="g-num">28% (vinte e oito por cento)</span>. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 5º-K. Para o cálculo da razão a que se referem os §§ 5º-J e 5º-M, serão considerados, respectivamente, os montantes pagos e auferidos nos <span class="g-prazo">doze meses anteriores</span> ao período de apuração para fins de enquadramento no regime tributário do Simples Nacional. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 5º-M. Quando a relação entre a folha de salários e a receita bruta da microempresa ou da empresa de pequeno porte for inferior a 28% (vinte e oito por cento), serão tributadas na forma do Anexo V desta Lei Complementar as atividades previstas: (Incluído pela Lei Complementar nº 155, de 2016)
+> I - nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B deste artigo; (Incluído pela Lei Complementar nº 155, de 2016)
+> II - no § 5º-D deste artigo. (Incluído pela Lei Complementar nº 155, de 2016)
+
+Quadro: para onde vai cada grupo de serviços (art. 18, §§5º-B a 5º-M)
+
+| Grupo de serviços | Anexo | Condição |
+| --- | --- | --- |
+| §5º-B: ensino, correios, viagem, formação de condutores, lotérica, instalação e manutenção, transporte municipal, contabilidade, produções culturais, corretagem de seguros | **III** | sempre (o fator r não os move) |
+| §5º-B, XVI, XVIII, XIX, XX e XXI: fisioterapia, arquitetura, medicina e enfermagem, odontologia, psicologia e afins | **III** | fator r ≥ 28%; se < 28%, vão para o **V** (§5º-M, I) |
+| §5º-D: administração de imóveis, academias, programas de computador, estandes, laboratórios, diagnóstico por imagem, prótese | **III** | fator r ≥ 28%; se < 28%, vão para o **V** (§5º-M, II) |
+| §5º-C: construção e obras de engenharia, vigilância, limpeza e conservação, advocacia | **IV** | sempre; CPP fora do Simples |
+| §5º-I: veterinária, engenharia, auditoria e consultoria, jornalismo e publicidade, representação comercial etc. | **V** | fator r < 28%; se ≥ 28%, vão para o **III** (§5º-J) |
+
+> [!tip]- Lupa: Anexo III, IV ou V: a ordem de decisão
+> **A ideia em uma frase:** cada serviço tem um anexo de partida; só alguns grupos mudam de anexo conforme o fator r, e a banca embaralha quais.
+>
+> **Passo a passo:**
+> 1. Comece pelo §5º-C: construção, vigilância, limpeza ou conservação e advocacia são **Anexo IV**, e a CPP fica fora do DAS.
+> 2. Se o serviço é intelectual do §5º-I (veterinária, engenharia, auditoria, consultoria, jornalismo etc.), parte do **Anexo V**; com fator r ≥ 28%, passa ao **III**.
+> 3. Se é saúde, arquitetura ou psicologia (§5º-B, XVI e XVIII a XXI) ou serviço do §5º-D (academias, laboratórios, programas de computador etc.), parte do **Anexo III**; com fator r < 28%, passa ao **V**.
+> 4. Os demais serviços do §5º-B (ensino, correios, viagem, lotérica, transporte municipal, contabilidade, instalação e manutenção etc.) ficam no **III** de qualquer jeito.
+>
+> *Exemplo ilustrativo (sem lastro):* uma clínica de fisioterapia que gasta 30% da receita com folha (fator r 0,30) fica no Anexo III; com 20% (fator r 0,20), vai para o Anexo V.
+>
+> **O erro clássico:** mandar advocacia ou construção para o III ou V; esquecer que o fator r só mexe nos grupos dos §§5º-B (XVI, XVIII a XXI), 5º-D e 5º-I; e inverter o sentido do 28% (para os do §5º-I, 28% ou mais **melhora** para o III).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o quadro "segregação de receitas e fator r" da Res. CGSN 140 (arts. 25 e 26) usa a mesma régua de 0,28 e resume as atividades por anexo; aqui estão as listas completas do art. 18.
+> - [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]]: o §5º-H e o art. 17, §1º ligam estas listas às vedações de atividade.
+
 **Res. CGSN 140/2018: retenção de ISS na fonte** *(art. 27, p. 41–44)*
 
-- A retenção de ISS do optante ocorre, nos termos dos arts. 3º e 6º da LC 116/2003, se observado <mark>cumulativamente</mark> o art. 27. A alíquota da retenção é o **percentual efetivo de ISS** dos Anexos III, IV ou V para a faixa do **mês anterior** ao da prestação: RBT12 dos 12 meses que antecederem o mês anterior, ou média × 12 se a empresa tem menos de 13 meses.
+- A retenção de ISS do optante ocorre, nos termos dos arts. 3º e 6º da LC 116/2003, se observado <mark>cumulativamente</mark> o art. 27. A alíquota da retenção é o **percentual efetivo de ISS** dos Anexos III, IV ou V para a faixa do **<span class="g-prazo">mês anterior</span>** ao da prestação: RBT12 dos 12 meses que antecederem o mês anterior, ou média × 12 se a empresa tem menos de 13 meses.
 - **Mês de início de atividade:** alíquota de <mark>2%</mark>; a diferença apurada é recolhida pela prestadora, em guia própria do Município, no mês subsequente ao do início.
-- **Alíquota não informada** no documento fiscal: aplica-se <mark>5%</mark>. Se a informada for inferior à devida, a responsabilidade do prestador não se exime (a diferença é paga em guia do Município).
-- **ISS por valor fixo:** não há retenção, salvo ISS devido a outro Município.
+- **Alíquota não informada** no documento fiscal: aplica-se <mark>5%</mark>. Se a informada for inferior à devida, a responsabilidade do prestador <span class="g-cond">não se exime</span> (a diferença é paga em guia do Município).
+- **ISS por valor fixo:** <span class="g-cond">não há retenção</span>, salvo ISS devido a outro Município.
 - ⚠️ O valor retido e recolhido é <mark>definitivo</mark>, não é partilhado com os Municípios, e a receita que sofreu retenção <mark>não tem ISS recolhido pelo Simples</mark>.
 - Isenção ou redução municipal: a prestadora informa no documento fiscal a alíquota aplicável e a legislação concessiva (§1º). Falsidade nessas informações sujeita às penalidades criminais e tributárias (§3º).
 
@@ -3230,9 +3513,9 @@ Fator "r" *(art. 26, p. 38–41)*: razão entre a **folha de salários dos 12 me
 > b) a média aritmética da receita bruta total dos meses que antecederem o mês anterior ao da prestação, multiplicada por 12 (doze), na hipótese de a empresa ter iniciado suas atividades há menos de 13 (treze) meses da prestação;
 > II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividade da ME ou EPP, a alíquota aplicável será de 2% (dois por cento);
 > III - na hipótese prevista no inciso II, constatando-se que houve diferença entre a alíquota utilizada e a efetivamente apurada, caberá à ME ou à EPP prestadora dos serviços efetuar o recolhimento da diferença no mês subsequente ao do início de atividade em guia própria do Município;
-> IV - na hipótese de a ME ou a EPP estar sujeita à tributação do ISS pelo Simples Nacional por valores fixos mensais, não caberá a retenção a que se refere o caput, salvo quando o ISS for devido a outro Município;
+> IV - na hipótese de a ME ou a EPP estar sujeita à tributação do ISS pelo Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput, salvo quando o ISS for devido a outro Município;
 > V - na hipótese de a ME ou EPP não informar no documento fiscal a alíquota de que tratam os incisos I e II, aplicar-se-á a alíquota de 5% (cinco por cento);
-> VI - não será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento da diferença será realizado em guia própria do Município; e
+> VI - <span class="g-cond">não será eximida</span> a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento da diferença será realizado em guia própria do Município; e
 > VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os Municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido pelo Simples Nacional.
 >
 > § 1º Na hipótese prevista no caput, caso a prestadora de serviços esteja abrangida por isenção ou redução do ISS em face de legislação municipal ou distrital que tenha instituído benefícios à ME ou à EPP optante pelo Simples Nacional, na forma prevista no art. 31, caberá a ela informar no documento fiscal a alíquota aplicável na retenção na fonte, bem como a legislação concessiva do respectivo benefício.
@@ -3436,6 +3719,117 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 >
 > Parágrafo único. Aplica-se o disposto no caput na hipótese de a ME ou a EPP auferir receitas sujeitas ao Anexo IV desta Resolução, de forma isolada ou concomitantemente com receitas sujeitas aos Anexos I, II, III ou V desta Resolução.
 
+**LC 123/2006: opção e comunicação eletrônica (art. 16)**
+
+- **Opção** *(art. 16, caput e §§1º a 3º e 6º, p. 1)*: dá-se na forma do ato do CGSN e é <mark style="background:#fff88f">irretratável para todo o ano-calendário</mark>. Vale a receita bruta do <span class="g-prazo">ano-calendário anterior</span> ao da opção (§1º). Faz-se em <span class="g-prazo">janeiro, até o último dia útil</span>, com efeitos a partir do primeiro dia do ano-calendário (§2º); no início de atividade, os efeitos vêm da data de início, nos termos do ato do CGSN (§3º). O indeferimento é formalizado por ato da Administração Tributária (§6º).
+- **Sistema de comunicação eletrônica** *(§§1º-A a 1º-D)*: a opção implica <mark style="background:#fff88f">aceitação do sistema de comunicação eletrônica</mark>, usado para cientificar o sujeito passivo de atos administrativos (inclusive indeferimento de opção, exclusão e ações fiscais), encaminhar notificações e intimações e expedir avisos. As comunicações são feitas em portal próprio, sem Diário Oficial nem via postal (I); são <mark style="background:#fff88f">pessoais</mark> para todos os efeitos legais (II); a ciência com certificação digital ou código de acesso tem os requisitos de validade (III); a comunicação considera-se realizada no dia da consulta (IV) ou, se a consulta cair em dia não útil, no primeiro dia útil seguinte (V). A consulta deve ocorrer em até <span class="g-prazo">45 (quarenta e cinco) dias</span> da disponibilização, ou prazo maior fixado pelo CGSN, sob pena de ser considerada realizada no término do prazo (§1º-C). Enquanto não houver regulamentação, os entes podem usar sistemas próprios (§1º-D).
+- **Opção automática de 2007** *(§§4º e 5º)*: foram consideradas inscritas no Simples em <span class="g-prazo">1º de julho de 2007</span> as ME/EPP regularmente optantes pelo regime da Lei 9.317/1996, salvo as impedidas por alguma vedação da LC; o CGSN regulamenta.
+
+> [!quote]- Texto literal: Art. 16 (LC 123/2006, p. 1)
+> Art. 16. A opção pelo Simples Nacional da pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, <mark style="background:#fff88f">sendo irretratável para todo o ano-calendário</mark>.
+> § 1º Para efeito de enquadramento no Simples Nacional, considerar-se-á microempresa ou empresa de pequeno porte aquela cuja receita bruta no <span class="g-prazo">ano-calendário anterior</span> ao da opção esteja compreendida dentro dos limites previstos no art. 3º desta Lei Complementar.
+> § 1º-A. A opção pelo Simples Nacional implica <mark style="background:#fff88f">aceitação de sistema de comunicação eletrônica</mark>, destinado, dentre outras finalidades, a:
+> I - cientificar o sujeito passivo de quaisquer tipos de atos administrativos, incluídos os relativos ao indeferimento de opção, à exclusão do regime e a ações fiscais;
+> II - encaminhar notificações e intimações; e
+> III - expedir avisos em geral.
+> § 1º-B. O sistema de comunicação eletrônica de que trata o § 1º-A será regulamentado pelo CGSN, observando-se o seguinte:
+> I - as comunicações serão feitas, por meio eletrônico, em portal próprio, dispensando-se a sua publicação no Diário Oficial e o envio por via postal;
+> II - a comunicação feita na forma prevista no caput será <mark style="background:#fff88f">considerada pessoal para todos os efeitos legais</mark>;
+> III - a ciência por meio do sistema de que trata o § 1º-A com utilização de certificação digital ou de código de acesso possuirá os requisitos de validade;
+> IV - considerar-se-á realizada a comunicação no dia em que o sujeito passivo efetivar a consulta eletrônica ao teor da comunicação; e
+> V - na hipótese do inciso IV, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
+> § 1º-C. A consulta referida nos incisos IV e V do § 1º-B deverá ser feita em até <span class="g-prazo">45 (quarenta e cinco) dias</span> contados da data da disponibilização da comunicação no portal a que se refere o inciso I do § 1º-B, ou em prazo superior estipulado pelo CGSN, sob pena de ser considerada automaticamente realizada na data do término desse prazo.
+> § 1º-D. Enquanto não editada a regulamentação de que trata o § 1º-B, os entes federativos poderão utilizar sistemas de comunicação eletrônica, com regras próprias, para as finalidades previstas no § 1º-A, podendo a referida regulamentação prever a adoção desses sistemas como meios complementares de comunicação.
+> § 2º A opção de que trata o caput deste artigo deverá ser realizada no <span class="g-prazo">mês de janeiro, até o seu último dia útil</span>, produzindo efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no § 3º deste artigo.
+> § 3º A opção produzirá efeitos a partir da data do início de atividade, desde que exercida nos termos, prazo e condições a serem estabelecidos no ato do Comitê Gestor a que se refere o caput deste artigo.
+> § 4º Serão consideradas inscritas no Simples Nacional, em 1º de julho de 2007, as microempresas e empresas de pequeno porte regularmente optantes pelo regime tributário de que trata a Lei nº 9.317, de 5 de dezembro de 1996, salvo as que estiverem impedidas de optar por alguma vedação imposta por esta Lei Complementar.
+> § 5º O Comitê Gestor regulamentará a opção automática prevista no § 4º deste artigo.
+> § 6º O indeferimento da opção pelo Simples Nacional será formalizado mediante ato da Administração Tributária segundo regulamentação do Comitê Gestor.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Do Processo (Res. CGSN 140, arts. 121 a 141-G)]]: o art. 122 da Resolução (DTE-SN) regulamenta este sistema de comunicação eletrônica.
+> - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: a Res. CGSN 140, art. 6º (opção pelo Portal, até o último dia útil de janeiro) repete o §2º deste artigo.
+
+**LC 123/2006: vedações ao ingresso, na numeração da LC (art. 17)**
+
+- **O que muda em relação à Resolução** *(art. 17, p. 1)*: o rol de atividades e situações que impedem o recolhimento pelo Simples é o mesmo da Res. CGSN 140 (art. 15), mas com **outra numeração**; a prova costuma citar o inciso da LC. As formas jurídicas vedadas (cooperativa, sociedade por ações) e os vínculos societários estão no **art. 3º, §4º**, não no art. 17.
+- **Redação de 2025** *(II e XV)*: o inciso II veda a ME/EPP <mark style="background:#fff88f">cujo titular ou sócio seja domiciliado no exterior</mark> (antes, só o sócio), e o inciso XV veda a <mark style="background:#fff88f">locação de imóveis próprios</mark> sem a antiga exceção para serviços tributados pelo ISS.
+- **Débito** *(V)*: veda quem possui débito com o INSS ou com as Fazendas Públicas Federal, Estadual ou Municipal <span class="g-cond">cuja exigibilidade não esteja suspensa</span>.
+- **Transporte de passageiros** *(VI)*: veda o transporte intermunicipal e interestadual de passageiros, <span class="g-cond">exceto</span> na modalidade <mark style="background:#fff88f">fluvial</mark>, com características de transporte urbano ou metropolitano ou sob fretamento contínuo em área metropolitana para estudantes ou trabalhadores.
+- **Produção e atacado** *(X)*: cigarros, armas, munições e explosivos (a); <mark style="background:#fff88f">cervejas sem álcool</mark> (b, 4); e bebidas alcoólicas (c), exceto as produzidas ou vendidas no atacado por micro e pequenas cervejarias, micro e pequenas vinícolas, produtores de licores e micro e pequenas destilarias. As empresas da alínea c devem ser registradas no Ministério da Agricultura (§5º).
+- **Cessão de mão de obra** *(XII)* e **loteamento e incorporação** *(XIV)*; **cadastro** *(XVI)*: ausência de inscrição ou irregularidade em cadastro fiscal, quando exigível (para o MEI, vale o art. 4º, §4º).
+- **Exceções** *(§§1º e 2º)*: as vedações de atividade <span class="g-cond">não se aplicam</span> a quem se dedica exclusivamente às atividades dos §§5º-B a 5º-E do art. 18 (ou as exerce em conjunto com atividades não vedadas); também pode optar quem presta outros serviços sem vedação expressa, desde que não incorra em nenhuma vedação da LC.
+
+> [!quote]- Texto literal: Art. 17 (LC 123/2006, redação vigente, p. 1)
+> Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte: (Redação dada pela Lei Complementar nº 167, de 2019)
+> I - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management) ou compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) ou que execute operações de empréstimo, de financiamento e de desconto de títulos de crédito, exclusivamente com recursos próprios, tendo como contrapartes microempreendedores individuais, microempresas e empresas de pequeno porte, inclusive sob a forma de empresa simples de crédito; (Redação dada pela Lei Complementar nº 167, de 2019)
+> II - <mark style="background:#fff88f">cujo titular ou sócio seja domiciliado no exterior</mark>; (Redação dada pela Lei Complementar nº 214, de 2025)
+> III - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal;
+> V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, <span class="g-cond">cuja exigibilidade não esteja suspensa</span>;
+> VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, <mark style="background:#fff88f">exceto quando na modalidade fluvial</mark> ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores; (Redação dada pela Lei Complementar nº 147, de 2014)
+> VII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
+> VIII - que exerça atividade de importação ou fabricação de automóveis e motocicletas;
+> IX - que exerça atividade de importação de combustíveis;
+> X - que exerça atividade de produção ou venda no atacado de:
+> a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
+> b) bebidas não alcoólicas a seguir descritas: (Redação dada pela Lei Complementar nº 155, de 2016)
+> c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por: (Incluído pela Lei Complementar nº 155, de 2016)
+> XII - que realize cessão ou locação de mão-de-obra;
+> XIV - que se dedique ao loteamento e à incorporação de imóveis.
+> XV - que realize atividade de <mark style="background:#fff88f">locação de imóveis próprios</mark>; (Redação dada pela Lei Complementar nº 214, de 2025)
+> XVI - com ausência de inscrição ou com irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
+> § 1º As vedações relativas a exercício de atividades previstas no caput deste artigo <span class="g-cond">não se aplicam</span> às pessoas jurídicas que se dediquem exclusivamente às atividades referidas nos §§ 5º-B a 5º-E do art. 18 desta Lei Complementar, ou as exerçam em conjunto com outras atividades que não tenham sido objeto de vedação no caput deste artigo.
+> § 2º Também poderá optar pelo Simples Nacional a microempresa ou empresa de pequeno porte que se dedique à prestação de outros serviços que não tenham sido objeto de vedação expressa neste artigo, desde que não incorra em nenhuma das hipóteses de vedação previstas nesta Lei Complementar.
+> § 4º Na hipótese do inciso XVI do caput, deverá ser observado, para o MEI, o disposto no art. 4º desta Lei Complementar.
+> § 5º As empresas que exerçam as atividades previstas nos itens da alínea c do inciso X do caput deste artigo deverão obrigatoriamente ser registradas no Ministério da Agricultura, Pecuária e Abastecimento e obedecerão também à regulamentação da Agência Nacional de Vigilância Sanitária e da Secretaria da Receita Federal do Brasil quanto à produção e à comercialização de bebidas alcoólicas. (Incluído pela Lei Complementar nº 155, de 2016)
+> (Alínea b do inciso X, itens vigentes) 4 - cervejas sem álcool;
+> (Alínea c do inciso X) 1. micro e pequenas cervejarias; 2. micro e pequenas vinícolas; 3. produtores de licores; 4. micro e pequenas destilarias. (Incluído pela Lei Complementar nº 155, de 2016)
+
+Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
+
+| Vedação | LC 123, art. 17 | Res. CGSN 140, art. 15 |
+| --- | --- | --- |
+| factoring, assessoria creditícia e afins | I | XII |
+| titular ou sócio domiciliado no exterior | II | XIII |
+| capital com entidade da administração pública | III | XIV |
+| débito com INSS ou Fazendas, exigibilidade não suspensa | V | XV |
+| transporte intermunicipal e interestadual de passageiros (exceto fluvial etc.) | VI | XVI |
+| geradora, transmissora, distribuidora ou comercializadora de energia elétrica | VII | XVII |
+| importação ou fabricação de automóveis e motocicletas | VIII | XVIII |
+| importação de combustíveis | IX | XIX |
+| produção ou venda no atacado de cigarros, armas, cervejas sem álcool, bebidas alcoólicas | X | XX |
+| cessão ou locação de mão de obra | XII | XXI |
+| loteamento e incorporação de imóveis | XIV | XXII |
+| locação de imóveis próprios | XV | XXIII |
+| ausência de inscrição ou cadastro fiscal irregular | XVI | XXIV |
+| cooperativa (salvo de consumo) e sociedade por ações | art. 3º, §4º, VI e X | VII e XI |
+
+> [!info]- Ponte
+> - [[ERRO DIREITO TRIBUTÁRIO]]: a entrada de 04/10 da FGV/Pref. Rio (#2590863, "a única que não impede") cita o art. 17 pelo número da LC; a alternativa certa era o transporte fluvial (VI).
+> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: a Res. CGSN 140, art. 15 traz o mesmo rol com o numeramento da Resolução, e o transporte fluvial já está grifado ali.
+> - [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]]: cooperativa e sociedade por ações vêm do art. 3º, §4º, não do art. 17.
+
+**LC 123/2006: repasses e declaração anual do MEI (arts. 22 e 25-B)**
+
+- **Repasses** *(art. 22, p. 2)*: o CGSN define o sistema de repasses do total arrecadado, inclusive encargos legais, para o Município ou DF (ISS), o Estado ou DF (ICMS), o INSS (contribuição previdenciária) e, com a LC 227/2026, o <mark style="background:#fff88f">CGIBS</mark>, do valor do IBS (IV). Do IBS recolhido **pelo MEI**, <span class="g-num">50%</span> vão ao Município (ou DF) do estabelecimento (V) e <span class="g-num">50%</span> ao Estado (ou DF) do estabelecimento (VI).
+- **Declaração anual do MEI** *(art. 25-B)*: o MEI apresenta à Receita Federal declaração única e simplificada de informações socioeconômicas e fiscais; as informações têm caráter <mark style="background:#fff88f">declaratório</mark>, constituindo <span class="g-cond">confissão de dívida</span> e instrumento hábil e suficiente para exigir os tributos e contribuições não recolhidos.
+
+> [!quote]- Texto literal: Arts. 22 e 25-B (LC 123/2006, p. 2)
+> Art. 22. O CGSN definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o: (Redação dada pela Lei Complementar nº 227, de 2026)
+> I - Município ou Distrito Federal, do valor correspondente ao ISS;
+> II - Estado ou Distrito Federal, do valor correspondente ao ICMS;
+> III - Instituto Nacional do Seguro Social, do valor correspondente à Contribuição para manutenção da Seguridade Social.
+> IV - <mark style="background:#fff88f">Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS)</mark>, do valor correspondente ao Imposto sobre Bens e Serviços (IBS), ressalvado o disposto nos incisos V e VI deste caput; (Incluído pela Lei Complementar nº 227, de 2026)
+> V - Município, ou o Distrito Federal, do estabelecimento, do valor correspondente a <span class="g-num">50% (cinquenta por cento) do valor do IBS recolhido pelo MEI</span>; e (Incluído pela Lei Complementar nº 227, de 2026)
+> VI - Estado, ou o Distrito Federal, do estabelecimento, do valor correspondente a 50% (cinquenta por cento) do valor do IBS recolhido pelo MEI. (Incluído pela Lei Complementar nº 227, de 2026)
+> Parágrafo único. Enquanto o Comitê Gestor não regulamentar o prazo para o repasse previsto no inciso II do caput deste artigo, esse será efetuado nos prazos estabelecidos nos convênios celebrados no âmbito do colegiado a que se refere a alínea g do inciso XII do § 2º do art. 155 da Constituição Federal.
+> Art. 25-B. O MEI, definido no art. 18-A, deverá apresentar anualmente à Secretaria Especial da Receita Federal do Brasil declaração única e simplificada de informações socioeconômicas e fiscais, observados prazo e modelo aprovados pelo CGSN. (Incluído pela Lei Complementar nº 214, de 2025)
+> Parágrafo único. As informações da declaração referida no caput têm caráter declaratório, constituindo <span class="g-cond">confissão de dívida</span> e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nela prestadas. (Incluído pela Lei Complementar nº 214, de 2025)
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]: o optante do Simples pode apurar e recolher IBS e CBS pelo regime regular (art. 41, §3º); o art. 22 da LC 123 trata do repasse do IBS recolhido no regime do Simples.
+> - [[P2 - Direito Tributário#Do Processo Administrativo Fiscal e Judicial do Simples (arts. 39 a 41 da LC nº 123/2006)]]: o CGIBS do art. 22, IV é o mesmo colegiado que julga o contencioso do Simples quando o tributo é IBS (art. 39, II).
+
 ### Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -3524,6 +3918,114 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: onde a nota trata do MEI pela Res. CGSN 140 (opção, desenquadramento e obrigações).
+
+**LC 123/2006: valores fixos, limites e desenquadramento do MEI (art. 18-A, §§2º a 12, 15, 15-A e 17)**
+
+- **Limite no início de atividade** *(§2º, p. 2)*: <span class="g-num">R$ 6.750,00</span> multiplicados pelo número de meses entre o início da atividade e o fim do ano-calendário, contada a fração de mês como mês inteiro.
+- **Valores fixos mensais** *(§3º, V)*: o MEI com receita anual até R$ 81.000,00 recolhe a soma de <span class="g-num">R$ 45,65</span> (contribuição previdenciária do inciso IV) + <span class="g-num">R$ 1,00</span> de ICMS, se contribuinte do ICMS, + <span class="g-num">R$ 5,00</span> de ISS, se contribuinte do ISS. O valor da alínea "a" é reajustado na mesma data dos benefícios do RGPS, mantendo a equivalência com a contribuição do art. 21, §2º da Lei 8.212/1991 (§11).
+- **O que não vale na vigência da opção** *(§3º, I a III e VI)*: não se aplicam o §18 do art. 18 (valores fixos de ICMS e ISS), a redução do §20 do art. 18 nem qualquer dedução na base de cálculo, nem as isenções específicas estaduais ou municipais para ME/EPP que abranjam a faixa até o limite; o MEI tem <mark style="background:#fff88f">isenção dos tributos dos incisos I a VI do art. 13</mark> (IRPJ, IPI, CSLL, Cofins, PIS/Pasep e CPP), ressalvado o art. 18-C.
+- **Efeitos da opção** *(§5º, I a III)*: irretratável para todo o ano-calendário, no início do ano com efeitos de 1º de janeiro, ou desde o início de atividade nas condições do ato do CGSN.
+- **Desenquadramento** *(§§6º a 10)*: de ofício ou por comunicação do MEI à RFB (§6º). Comunicação (§7º): (I) **por opção**, no início do ano-calendário, com efeitos de 1º de janeiro; (II) **obrigatória** se incorrer em alguma vedação do §4º, até o último dia útil do mês seguinte, com efeitos a partir do <span class="g-prazo">mês subsequente</span> à situação; (III) **obrigatória** se exceder o limite do §1º: até <span class="g-num">20%</span>, efeitos em 1º de janeiro do ano seguinte; acima de <span class="g-num">20%</span>, <span class="g-comp">retroativos a 1º de janeiro</span> do ano do excesso; (IV) o mesmo para o limite do §2º (início de atividade), com retroação ao início de atividade acima de 20%. Sem a comunicação, o desenquadramento é de ofício (§8º). O desenquadrado passa a recolher pela regra geral do Simples (§9º). No excesso de até 20%, recolhe-se a diferença sem acréscimos, em parcela única, com a apuração de janeiro do ano seguinte (§10).
+- **Mudança de CNPJ** *(§17)*: a alteração de dados no CNPJ vale como comunicação obrigatória de desenquadramento se (I) muda a natureza jurídica para distinta de empresário individual, (II) inclui atividade não autorizada pelo CGSN ou (III) abre filial.
+- **Inadimplência e remissão** *(§§15 e 15-A)*: a falta de recolhimento do valor da alínea "a" do §3º, V faz a competência em atraso <span class="g-cond">não contar como carência</span> para os benefícios previdenciários. Estados, DF e Municípios ficam autorizados a remitir os débitos das alíneas "b" e "c" (ICMS e ISS fixos), isolada ou simultaneamente.
+- **Benefícios previdenciários** *(§12)*: aplica-se ao MEI que optou pela contribuição reduzida o disposto no §4º do art. 55 e no §2º do art. 94 da Lei 8.213/1991, exceto se optar pela complementação do §3º do art. 21 da Lei 8.212/1991.
+
+> [!quote]- Texto literal: Art. 18-A, §§2º, 3º, 5º a 12, 15, 15-A e 17 (LC 123/2006, p. 2)
+> § 2º No caso de início de atividades, o limite de que trata o § 1º será de <span class="g-num">R$ 6.750,00</span> (seis mil, setecentos e cinquenta reais) multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro. (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 3º Na vigência da opção pela sistemática de recolhimento prevista no caput deste artigo:
+> I - não se aplica o disposto no § 18 do art. 18 desta Lei Complementar;
+> II - não se aplica a redução prevista no § 20 do art. 18 desta Lei Complementar ou qualquer dedução na base de cálculo;
+> III - não se aplicam as isenções específicas para as microempresas e empresas de pequeno porte concedidas pelo Estado, Município ou Distrito Federal a partir de 1º de julho de 2007 que abranjam integralmente a faixa de receita bruta anual até o limite previsto no § 1º;
+> IV - a opção pelo enquadramento como Microempreendedor Individual importa opção pelo recolhimento da contribuição referida no inciso X do § 1º do art. 13 desta Lei Complementar na forma prevista no § 2º do art. 21 da Lei nº 8.212, de 24 de julho de 1991;
+> V - o MEI, com receita bruta anual igual ou inferior a R$ 81.000,00 (oitenta e um mil reais), recolherá, na forma regulamentada pelo Comitê Gestor, valor fixo mensal correspondente à soma das seguintes parcelas: (Redação dada pela Lei Complementar nº 155, de 2016)
+> a) <span class="g-num">R$ 45,65</span> (quarenta e cinco reais e sessenta e cinco centavos), a título da contribuição prevista no inciso IV deste parágrafo;
+> b) <span class="g-num">R$ 1,00</span> (um real), a título do imposto referido no inciso VII do caput do art. 13 desta Lei Complementar, caso seja contribuinte do ICMS; e
+> c) <span class="g-num">R$ 5,00</span> (cinco reais), a título do imposto referido no inciso VIII do caput do art. 13 desta Lei Complementar, caso seja contribuinte do ISS;
+> VI - sem prejuízo do disposto nos §§ 1º a 3º do art. 13, o MEI terá isenção dos tributos referidos nos incisos I a VI do caput daquele artigo, ressalvado o disposto no art. 18-C.
+> § 5º A opção de que trata o caput deste artigo dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, observando-se que:
+> I - será <mark style="background:#fff88f">irretratável para todo o ano-calendário</mark>;
+> II - deverá ser realizada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no inciso III;
+> III - produzirá efeitos a partir da data do início de atividade desde que exercida nos termos, prazo e condições a serem estabelecidos em ato do Comitê Gestor a que se refere o caput deste parágrafo.
+> § 6º O desenquadramento da sistemática de que trata o caput deste artigo será realizado de ofício ou mediante comunicação do MEI.
+> § 7º O desenquadramento mediante comunicação do MEI à Secretaria da Receita Federal do Brasil - RFB dar-se-á:
+> I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário da comunicação;
+> II - obrigatoriamente, quando o MEI incorrer em alguma das situações previstas no § 4º deste artigo, devendo a comunicação ser efetuada <span class="g-prazo">até o último dia útil do mês subseqüente</span> àquele em que ocorrida a situação de vedação, produzindo efeitos a partir do mês subseqüente ao da ocorrência da situação impeditiva;
+> III - obrigatoriamente, quando o MEI exceder, no ano-calendário, o limite de receita bruta previsto no § 1º deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrido o excesso, produzindo efeitos:
+> a) a partir de 1º de janeiro do ano-calendário subseqüente ao da ocorrência do excesso, na hipótese de não ter ultrapassado o referido limite em <span class="g-num">mais de 20% (vinte por cento)</span>;
+> b) <span class="g-comp">retroativamente a 1º de janeiro</span> do ano-calendário da ocorrência do excesso, na hipótese de ter ultrapassado o referido limite em mais de 20% (vinte por cento);
+> IV - obrigatoriamente, quando o MEI exceder o limite de receita bruta previsto no § 2º deste artigo, devendo a comunicação ser efetuada até o último dia útil do mês subseqüente àquele em que ocorrido o excesso, produzindo efeitos:
+> a) a partir de 1º de janeiro do ano-calendário subseqüente ao da ocorrência do excesso, na hipótese de não ter ultrapassado o referido limite em mais de 20% (vinte por cento);
+> b) retroativamente ao início de atividade, na hipótese de ter ultrapassado o referido limite em mais de 20% (vinte por cento).
+> § 8º O desenquadramento de ofício dar-se-á quando verificada a falta de comunicação de que trata o § 7º deste artigo.
+> § 9º O Empresário Individual desenquadrado da sistemática de recolhimento prevista no caput deste artigo passará a recolher os tributos devidos pela regra geral do Simples Nacional a partir da data de início dos efeitos do desenquadramento, ressalvado o disposto no § 10 deste artigo.
+> § 10. Nas hipóteses previstas nas alíneas a dos incisos III e IV do § 7º deste artigo, o MEI deverá recolher a diferença, sem acréscimos, em parcela única, juntamente com a da apuração do mês de janeiro do ano-calendário subseqüente ao do excesso, na forma a ser estabelecida em ato do Comitê Gestor.
+> § 11. O valor referido na alínea a do inciso V do § 3º deste artigo será reajustado, na forma prevista em lei ordinária, na mesma data de reajustamento dos benefícios de que trata a Lei nº 8.213, de 24 de julho de 1991, de forma a manter equivalência com a contribuição de que trata o § 2º do art. 21 da Lei nº 8.212, de 24 de julho de 1991.
+> § 12. Aplica-se ao MEI que tenha optado pela contribuição na forma do § 1º deste artigo o disposto no § 4º do art. 55 e no § 2º do art. 94, ambos da Lei nº 8.213, de 24 de julho de 1991, exceto se optar pela complementação da contribuição previdenciária a que se refere o § 3º do art. 21 da Lei nº 8.212, de 24 de julho de 1991.
+> § 15. A inadimplência do recolhimento do valor previsto na alínea “a” do inciso V do § 3º tem como consequência a <span class="g-cond">não contagem da competência em atraso para fins de carência</span> para obtenção dos benefícios previdenciários respectivos.
+> § 15-A. Ficam autorizados os Estados, o Distrito Federal e os Municípios a promover a remissão dos débitos decorrentes dos valores previstos nas alíneas b e c do inciso V do § 3º, inadimplidos isolada ou simultaneamente. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 17. A alteração de dados no CNPJ informada pelo empresário à Secretaria da Receita Federal do Brasil equivalerá à comunicação obrigatória de desenquadramento da sistemática de recolhimento de que trata este artigo, nas seguintes hipóteses:
+> I - alteração para natureza jurídica distinta de empresário individual a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil);
+> II - inclusão de atividade econômica não autorizada pelo CGSN;
+> III - abertura de filial.
+
+> [!tip]- Lupa: a mecânica do desenquadramento do MEI
+> **A ideia em uma frase:** o MEI sai da sistemática de valores fixos por três portas (opção, vedação nova, excesso de receita) e o momento dos efeitos depende da porta e do tamanho do excesso.
+>
+> **Passo a passo:**
+> 1. Por opção: comunica no início do ano-calendário e os efeitos valem de 1º de janeiro do ano da comunicação (§7º, I).
+> 2. Por vedação nova do §4º (por exemplo, abriu filial): comunica até o último dia útil do mês seguinte; efeitos a partir do mês subsequente à situação (§7º, II; §17).
+> 3. Por excesso do limite anual (§1º): comunica até o último dia útil do mês seguinte; excesso de até 20% → efeitos em 1º de janeiro do ano seguinte; mais de 20% → retroativos a 1º de janeiro do ano do excesso (§7º, III).
+> 4. Excesso do limite de início de atividade (§2º): até 20% → ano seguinte; mais de 20% → retroativo ao início de atividade (§7º, IV).
+> 5. Desenquadrado, recolhe pela regra geral (§9º); no excesso de até 20%, paga a diferença em parcela única, sem acréscimos, com a apuração de janeiro (§10).
+>
+> *Exemplo ilustrativo (sem lastro):* o MEI com limite anual de R$ 81.000,00 fatura R$ 95.000,00 em 2026; o excesso (R$ 14.000,00) é menor que 20% do limite (R$ 16.200,00), então o desenquadramento vale a partir de 1º/01/2027; se tivesse faturado R$ 100.000,00 (excesso de R$ 19.000,00, acima de R$ 16.200,00), retroagiria a 1º/01/2026.
+>
+> **O erro clássico:** dizer que a opção pelos valores fixos pode ser alterada no meio do ano (o §5º, I a torna irretratável para todo o ano-calendário; a saída por opção só vale no início do ano, §7º, I) e trocar a régua de 20% (até 20%: ano seguinte; acima de 20%: retroativo).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: o quadro de desenquadramento do Simei da Resolução é a versão detalhada do §7º; a régua de 20% é a mesma da lupa "a régua dos 20% nos limites e sublimites" em [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]].
+> - [[ERRO DIREITO TRIBUTÁRIO]]: a entrada de 04/10 da FGV/Pref. Rio (#2590850) errou a irretratabilidade da opção do MEI (§5º, I).
+
+**LC 123/2006: dispensas, cancelamento e baixa do MEI (art. 18-A, §§13, 15-B, 16-A, 18, 19, 19-B, 21, 22 e 25)**
+
+- **Dispensas** *(§13, p. 2)*: ressalvado o art. 18-C, o MEI está <span class="g-cond">dispensado</span> (I) do art. 32, IV da Lei 8.212/1991, (II) de apresentar a <mark style="background:#fff88f">Relação Anual de Informações Sociais (Rais)</mark> e (III) de declarar ausência de fato gerador à Caixa para a Certidão de Regularidade do FGTS.
+- **Cancelamento automático** *(§15-B)*: a inscrição do MEI pode ser cancelada automaticamente após <span class="g-prazo">12 (doze) meses</span> consecutivos sem recolhimento **ou declarações**, independentemente de notificação; a informação é publicada no Portal do Empreendedor, na forma do CGSIM.
+- **Baixa pelo portal** *(§16-A)*: a baixa do MEI via portal eletrônico <mark style="background:#fff88f">dispensa a comunicação aos órgãos da administração pública</mark>.
+- **Município só cancela com regulamentação própria** *(§18)*: os Municípios só podem cancelar a inscrição do MEI se tiverem regulamentação própria de classificação de risco e processo simplificado de inscrição e legalização, conforme a LC e as resoluções do CGSIM.
+- **Conselhos** *(§§19, 19-A e 19-B)*: é vedado aos conselhos representativos de categorias econômicas exigir obrigações diversas das da LC para inscrever o MEI; o MEI inscrito no conselho profissional como pessoa física fica dispensado de nova inscrição como empresário individual; é vedado aos conselhos profissionais exigir inscrição ou fiscalizar quando a ocupação do MEI não exige registro profissional da pessoa física.
+- **Outras garantias** *(§§21, 22 e 25)*: registro nos cadastros oficiais do guia de turismo inscrito como MEI (§21); <span class="g-cond">vedado às concessionárias de serviço público</span> aumentar tarifas do MEI pela mudança de pessoa física para jurídica (§22); o MEI pode usar a residência como sede do estabelecimento quando o local próprio não for indispensável (§25).
+
+> [!quote]- Texto literal: Art. 18-A, §§13, 15-B, 16-A, 18, 19, 19-A, 19-B, 21, 22 e 25 (LC 123/2006, p. 2)
+> § 13. O MEI está dispensado, ressalvado o disposto no art. 18-C desta Lei Complementar, de:
+> I - atender o disposto no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991;
+> II - apresentar a <mark style="background:#fff88f">Relação Anual de Informações Sociais (Rais)</mark>; e
+> III - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
+> § 15-B. O MEI poderá ter sua inscrição automaticamente cancelada após período de <span class="g-prazo">12 (doze) meses</span> consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+> § 16-A A baixa do MEI via portal eletrônico <mark style="background:#fff88f">dispensa a comunicação aos órgãos da administração pública</mark>. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 18. Os Municípios somente poderão realizar o cancelamento da inscrição do MEI caso tenham <span class="g-cond">regulamentação própria de classificação de risco</span> e o respectivo processo simplificado de inscrição e legalização, em conformidade com esta Lei Complementar e com as resoluções do CGSIM.
+> § 19. Fica vedada aos conselhos representativos de categorias econômicas a exigência de obrigações diversas das estipuladas nesta Lei Complementar para inscrição do MEI em seus quadros, sob pena de responsabilidade. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 19-A O MEI inscrito no conselho profissional de sua categoria na qualidade de pessoa física é dispensado de realizar nova inscrição no mesmo conselho na qualidade de empresário individual. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 19-B. São vedadas aos conselhos profissionais, sob pena de responsabilidade, a exigência de inscrição e a execução de qualquer tipo de ação fiscalizadora quando a ocupação do MEI não exigir registro profissional da pessoa física. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 21. Assegurar-se-á o registro nos cadastros oficiais ao guia de turismo inscrito como MEI. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 22. <span class="g-cond">Fica vedado às concessionárias de serviço público</span> o aumento das tarifas pagas pelo MEI por conta da modificação da sua condição de pessoa física para pessoa jurídica. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 25. O MEI poderá utilizar sua residência como sede do estabelecimento, quando não for indispensável a existência de local próprio para o exercício da atividade. (Incluído pela Lei Complementar nº 154, de 2016)
+
+> [!tip]- Lupa: cancelar, baixar, dispensar: os três verbos do MEI
+> **A ideia em uma frase:** o MEI sai do cadastro por cancelamento (o Estado faz, depois de 12 meses de inatividade) ou por baixa (ele faz, pelo portal), e já nasce dispensado de certas obrigações; a banca troca o verbo, o prazo e o sujeito.
+>
+> **Passo a passo:**
+> 1. Cancelamento automático: 12 meses consecutivos sem recolhimento **ou declarações**, sem notificação, com publicação no Portal do Empreendedor (§15-B).
+> 2. Quem cancela é o Município? Só se tiver regulamentação própria de classificação de risco e processo simplificado (§18).
+> 3. Baixa: feita pelo MEI no portal, dispensa comunicar os órgãos públicos (§16-A).
+> 4. Dispensas (§13): Rais, art. 32, IV da Lei 8.212/91 e declaração de ausência de fato gerador do FGTS; tudo ressalvado o art. 18-C (MEI com empregado).
+>
+> *Exemplo ilustrativo (sem lastro):* o MEI não paga o DAS nem entrega a DASN por 12 meses seguidos: pode ter a inscrição cancelada sem aviso; quem baixa por conta própria no portal não precisa avisar nenhum outro órgão.
+>
+> **O erro clássico:** trocar o prazo (180 dias ou 24 meses no lugar de 12), trocar "recolhimento ou declarações" por só "recolher tributos", dizer que o MEI está obrigado à Rais e negar que ele possa optar pelos valores fixos. Foi o que derrubou as questões CEBRASPE/Maringá e FGV/Rio de 04/10.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO TRIBUTÁRIO]]: as entradas de 04/10 da CEBRASPE/Pref. Maringá (#2270033: 180 dias × 12 meses; baixa pelo portal; Rais) e da FGV/Pref. Rio (#2590850: 24 meses × 12 meses) são exatamente estes parágrafos.
+> - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: a Res. CGSN 140, art. 108 (dispensas do MEI sem empregado) repete a dispensa de Rais.
 
 ### Da Presunção de Omissão de Receita (art. 34 da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -3628,6 +4130,109 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 >
 > **O erro clássico:** achar que o débito impede a participação (foi o que derrubou o item I na CEBRASPE, MPC TCE-PA 2019, marcada C em vez de E). O segundo erro é tratar a subcontratação como **obrigatória**: no art. 48, II é "poderá".
 
+**LC 123/2006: empate ficto, objetivos, subcontratação e exportação (arts. 45, 47, 48 §§2º e 3º, 49-A)**
+
+- **Procedimento do empate** *(art. 45, I a III, §§1º a 3º, p. 3)*: ocorrendo o empate do art. 44, (I) a ME/EPP mais bem classificada <mark style="background:#fff88f">poderá apresentar proposta de preço inferior</mark> à vencedora, e o objeto é adjudicado a seu favor; (II) se não contratar, são convocadas as remanescentes que se enquadrem no empate, na ordem de classificação, para o mesmo direito; (III) se houver equivalência entre as propostas, <span class="g-cond">sorteio</span> entre elas. Não ocorrendo contratação, o objeto é adjudicado à proposta originalmente vencedora (§1º). Só vale quando a melhor oferta inicial **não** foi de ME/EPP (§2º). No pregão, a ME/EPP mais bem classificada é convocada para nova proposta em até <span class="g-prazo">5 (cinco) minutos</span> após o encerramento dos lances, sob pena de <span class="g-cond">preclusão</span> (§3º).
+- **Objetivos** *(art. 47)*: nas contratações públicas da administração direta e indireta, autárquica e fundacional, de todos os entes, o tratamento diferenciado e simplificado deve promover o desenvolvimento econômico e social no âmbito municipal e regional, a eficiência das políticas públicas e o incentivo à inovação tecnológica. Enquanto não houver legislação estadual, municipal ou regulamento mais favorável, aplica-se a legislação federal (parágrafo único).
+- **Subcontratação e prioridade local** *(art. 48, §§2º e 3º)*: na subcontratação do inciso II, os empenhos e pagamentos podem ser destinados <mark style="background:#fff88f">diretamente às ME/EPP subcontratadas</mark> (§2º). Os benefícios podem, justificadamente, dar prioridade às ME/EPP sediadas local ou regionalmente, até o limite de <span class="g-num">10%</span> do melhor preço válido (§3º).
+- **Mercado externo** *(art. 49-A)*: as ME/EPP beneficiárias do Simples têm regime de exportação com procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento. As prestadoras de logística internacional contratadas por elas podem realizar licenciamento, despacho, consolidação e desconsolidação de carga e contratar seguro, câmbio, transporte e armazenagem.
+
+> [!quote]- Texto literal: Arts. 45, 47, 48 (§§2º e 3º) e 49-A (LC 123/2006, p. 3)
+> Art. 45. Para efeito do disposto no art. 44 desta Lei Complementar, ocorrendo o empate, proceder-se-á da seguinte forma: (Vide Lei nº 14.133, de 2021
+> I - a microempresa ou empresa de pequeno porte mais bem classificada <mark style="background:#fff88f">poderá apresentar proposta de preço inferior</mark> àquela considerada vencedora do certame, situação em que será adjudicado em seu favor o objeto licitado;
+> II - não ocorrendo a contratação da microempresa ou empresa de pequeno porte, na forma do inciso I do caput deste artigo, serão convocadas as remanescentes que porventura se enquadrem na hipótese dos §§ 1º e 2º do art. 44 desta Lei Complementar, na ordem classificatória, para o exercício do mesmo direito;
+> III - no caso de equivalência dos valores apresentados pelas microempresas e empresas de pequeno porte que se encontrem nos intervalos estabelecidos nos §§ 1º e 2º do art. 44 desta Lei Complementar, será realizado <span class="g-cond">sorteio</span> entre elas para que se identifique aquela que primeiro poderá apresentar melhor oferta.
+> § 1º Na hipótese da não-contratação nos termos previstos no caput deste artigo, o objeto licitado será adjudicado em favor da proposta originalmente vencedora do certame.
+> § 2º O disposto neste artigo somente se aplicará quando a melhor oferta inicial não tiver sido apresentada por microempresa ou empresa de pequeno porte.
+> § 3º No caso de pregão, a microempresa ou empresa de pequeno porte mais bem classificada será convocada para apresentar nova proposta no prazo máximo de <span class="g-prazo">5 (cinco) minutos</span> após o encerramento dos lances, sob pena de <span class="g-cond">preclusão</span>.
+> Art. 47. Nas contratações públicas da administração direta e indireta, autárquica e fundacional, federal, estadual e municipal, deverá ser concedido tratamento diferenciado e simplificado para as microempresas e empresas de pequeno porte objetivando a promoção do desenvolvimento econômico e social no âmbito municipal e regional, a ampliação da eficiência das políticas públicas e o incentivo à inovação tecnológica. (Redação dada pela Lei Complementar nº 147, de 2014) (Vide Lei nº 14.133, de 2021
+> Parágrafo único. No que diz respeito às compras públicas, enquanto não sobrevier legislação estadual, municipal ou regulamento específico de cada órgão mais favorável à microempresa e empresa de pequeno porte, aplica-se a legislação federal. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 2º Na hipótese do inciso II do caput deste artigo, os empenhos e pagamentos do órgão ou entidade da administração pública poderão ser destinados <mark style="background:#fff88f">diretamente às microempresas e empresas de pequeno porte subcontratadas</mark>.
+> § 3º Os benefícios referidos no caput deste artigo poderão, justificadamente, estabelecer a prioridade de contratação para as microempresas e empresas de pequeno porte sediadas local ou regionalmente, até o limite de <span class="g-num">10% (dez por cento) do melhor preço válido</span>. (Incluído pela Lei Complementar nº 147, de 2014)
+> Art. 49-A. A microempresa e a empresa de pequeno porte beneficiárias do SIMPLES usufruirão de regime de exportação que contemplará procedimentos simplificados de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento. (Incluído pela Lei Complementar nº 147, de 2014)
+> Parágrafo único. As pessoas jurídicas prestadoras de serviço de logística internacional, quando contratadas pelas empresas descritas nesta Lei Complementar, estão autorizadas a realizar atividades relativas a licenciamento administrativo, despacho aduaneiro, consolidação e desconsolidação de carga e a contratar seguro, câmbio, transporte e armazenagem de mercadorias, objeto da prestação do serviço, de forma simplificada e por meio eletrônico, na forma de regulamento. (Redação dada pela Lei Complementar nº 155, de 2016)
+
+> [!tip]- Lupa: o empate ficto passo a passo
+> **A ideia em uma frase:** o empate ficto dá à ME/EPP a chance de cobrir a melhor oferta, mas só quando a melhor oferta inicial **não** é de ME/EPP e a diferença está dentro de 10% (5% no pregão).
+>
+> **Passo a passo:**
+> 1. Verifique se a proposta mais bem classificada foi de ME/EPP: se foi, não há empate ficto (art. 45, §2º).
+> 2. Se não foi, olhe as propostas de ME/EPP até 10% acima (5% no pregão) da melhor (art. 44, §§1º e 2º).
+> 3. A ME/EPP mais bem classificada dentro dessa faixa pode cobrir a melhor oferta: no pregão, tem 5 minutos após os lances (art. 45, §3º).
+> 4. Se cobrir, ganha; se não, chama-se a próxima ME/EPP da faixa, na ordem de classificação, e se as propostas forem iguais, há sorteio (art. 45, II e III).
+> 5. Se nenhuma cobrir, vence a proposta originalmente vencedora (art. 45, §1º).
+>
+> *Exemplo ilustrativo (sem lastro):* a melhor proposta é de R$ 100,00, de empresa que não é ME/EPP, e duas ME/EPP ofertam R$ 108,00 e R$ 109,00. Numa licitação com faixa de 10% (até R$ 110,00), as duas estão na faixa e a de R$ 108,00 é chamada primeiro para cobrir a melhor oferta; no pregão, a faixa é de 5% (até R$ 105,00), então nenhuma delas está na faixa e não há empate ficto.
+>
+> **O erro clássico:** aplicar o empate ficto quando a melhor oferta já é de ME/EPP, trocar 10% e 5% entre modalidades e esquecer o prazo de 5 minutos e a preclusão no pregão.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: neste heading o art. 44 (10% e 5%) e o art. 48 (R$ 80.000,00, subcontratação e cota de 25%) já estão com literal; o art. 45 é o passo seguinte do empate.
+> - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: este heading trata da compra e venda para os mercados nacional e internacional por meio de SPE, tema vizinho do regime de exportação simplificado do art. 49-A.
+
+### Das Obrigações Trabalhistas e da Fiscalização Orientadora (arts. 50 a 55 da LC nº 123/2006)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Consórcio para segurança e medicina do trabalho** *(art. 50, p. 3)*: as ME/EPP são estimuladas pelo poder público e pelos Serviços Sociais Autônomos a formar consórcios para acesso a serviços especializados em segurança e medicina do trabalho.
+- **Dispensas trabalhistas** *(art. 51)*: as ME/EPP são dispensadas (I) da afixação de Quadro de Trabalho, (II) da anotação das férias nos livros ou fichas de registro, (III) de empregar e matricular aprendizes nos cursos dos Serviços Nacionais de Aprendizagem, (IV) da posse do livro "Inspeção do Trabalho" e (V) de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.
+- **O que não se dispensa** *(art. 52)*: <span class="g-cond">não</span> se dispensam (I) anotações na CTPS, (II) arquivamento dos comprovantes das obrigações trabalhistas e previdenciárias enquanto não prescreverem, (III) apresentação da GFIP e (IV) apresentação das Relações Anuais de Empregados, da Rais e do Caged.
+- **Justiça do Trabalho** *(art. 54)*: é <mark style="background:#fff88f">facultado</mark> ao empregador de ME/EPP fazer-se substituir ou representar por terceiros que conheçam dos fatos, ainda que sem vínculo trabalhista ou societário.
+- **Fiscalização orientadora** *(art. 55, caput, §§1º a 9º)*: a fiscalização dos aspectos trabalhista, metrológico, sanitário, ambiental, de segurança, de relações de consumo e de uso e ocupação do solo é <mark style="background:#fff88f">prioritariamente orientadora</mark> quando a atividade comportar grau de risco compatível. Vale o critério de <span class="g-comp">dupla visita</span> para lavrar auto de infração (§1º), exceto falta de registro de empregado ou de anotação da CTPS, ou reincidência, fraude, resistência ou embaraço à fiscalização. A regra vale também para multa por obrigação acessória dessas matérias, inclusive quando o cumprimento é unificado com matéria de outra natureza, <span class="g-cond">exceto a trabalhista</span> (§5º). A inobservância da dupla visita gera <span class="g-cond">nulidade do auto de infração</span>, seja a obrigação principal ou acessória (§6º). Os órgãos definem em <span class="g-prazo">12 (doze) meses</span> as atividades de alto risco, que ficam fora da regra (§3º). A regra não se aplica ao processo administrativo fiscal de tributos, que segue os arts. 39 e 40 (§4º), nem a infrações por ocupação irregular de faixa não edificável, de área de equipamentos urbanos, de preservação permanente e de faixas de domínio público (§9º). A inobservância do caput é atentado aos direitos e garantias do exercício profissional (§8º); a fixação de multas e sanções deve respeitar o tratamento diferenciado (§7º).
+
+> [!quote]- Texto literal: Arts. 50 a 55 (LC 123/2006, p. 3)
+> Art. 50. As microempresas e as empresas de pequeno porte serão estimuladas pelo poder público e pelos Serviços Sociais Autônomos a formar consórcios para acesso a serviços especializados em segurança e medicina do trabalho.
+> Art. 51. As microempresas e as empresas de pequeno porte são <span class="g-cond">dispensadas</span>:
+> I - da afixação de Quadro de Trabalho em suas dependências;
+> II - da anotação das férias dos empregados nos respectivos livros ou fichas de registro;
+> III - de empregar e matricular seus aprendizes nos cursos dos Serviços Nacionais de Aprendizagem;
+> IV - da posse do livro intitulado “Inspeção do Trabalho”; e
+> V - de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.
+> Art. 52. O disposto no art. 51 desta Lei Complementar não dispensa as microempresas e as empresas de pequeno porte dos seguintes procedimentos:
+> I - anotações na Carteira de Trabalho e Previdência Social - CTPS;
+> II - arquivamento dos documentos comprobatórios de cumprimento das obrigações trabalhistas e previdenciárias, enquanto não prescreverem essas obrigações;
+> III - apresentação da Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social - GFIP;
+> IV - apresentação das Relações Anuais de Empregados e da Relação Anual de Informações Sociais - RAIS e do Cadastro Geral de Empregados e Desempregados - CAGED.
+> Art. 54. É <mark style="background:#fff88f">facultado ao empregador</mark> de microempresa ou de empresa de pequeno porte fazer-se substituir ou representar perante a Justiça do Trabalho por terceiros que conheçam dos fatos, ainda que não possuam vínculo trabalhista ou societário.
+> Art. 55. A fiscalização, no que se refere aos aspectos trabalhista, metrológico, sanitário, ambiental, de segurança, de relações de consumo e de uso e ocupação do solo das microempresas e das empresas de pequeno porte, deverá ser <mark style="background:#fff88f">prioritariamente orientadora</mark> quando a atividade ou situação, por sua natureza, comportar grau de risco compatível com esse procedimento. (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 1º Será observado o <span class="g-comp">critério de dupla visita</span> para lavratura de autos de infração, salvo quando for constatada infração por falta de registro de empregado ou anotação da Carteira de Trabalho e Previdência Social - CTPS, ou, ainda, na ocorrência de reincidência, fraude, resistência ou embaraço à fiscalização.
+> § 3º Os órgãos e entidades competentes definirão, em <span class="g-prazo">12 (doze) meses</span>, as atividades e situações cujo grau de risco seja considerado alto, as quais não se sujeitarão ao disposto neste artigo.
+> § 4º O disposto neste artigo não se aplica ao processo administrativo fiscal relativo a tributos, que se dará na forma dos arts. 39 e 40 desta Lei Complementar.
+> § 5º O disposto no § 1º aplica-se à lavratura de multa pelo descumprimento de obrigações acessórias relativas às matérias do caput, inclusive quando previsto seu cumprimento de forma unificada com matéria de outra natureza, exceto a trabalhista. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 6º A inobservância do critério de dupla visita implica <span class="g-cond">nulidade do auto de infração</span> lavrado sem cumprimento ao disposto neste artigo, independentemente da natureza principal ou acessória da obrigação. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 7º Os órgãos e entidades da administração pública federal, estadual, distrital e municipal deverão observar o princípio do tratamento diferenciado, simplificado e favorecido por ocasião da fixação de valores decorrentes de multas e demais sanções administrativas. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 8º A inobservância do disposto no caput deste artigo implica atentado aos direitos e garantias legais assegurados ao exercício profissional da atividade empresarial. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 9º O disposto no caput deste artigo não se aplica a infrações relativas à ocupação irregular da reserva de faixa não edificável, de área destinada a equipamentos urbanos, de áreas de preservação permanente e nas faixas de domínio público das rodovias, ferrovias e dutovias ou de vias e logradouros públicos. (Incluído pela Lei Complementar nº 147, de 2014)
+
+Quadro: dupla visita (art. 55, §1º e §6º)
+
+| Situação | Regra |
+| --- | --- |
+| fiscalização trabalhista, metrológica, sanitária, ambiental, de segurança, de consumo ou de uso do solo | **dupla visita** antes do auto de infração |
+| infração por falta de registro de empregado ou de anotação da CTPS | **sem** dupla visita |
+| reincidência, fraude, resistência ou embaraço à fiscalização | **sem** dupla visita |
+| atividade de alto risco (§3º) | fora da regra orientadora |
+| ocupação irregular de faixa não edificável, área de preservação, via pública etc. (§9º) | fora da regra orientadora |
+| processo administrativo fiscal de tributos (§4º) | segue os arts. 39 e 40, não o art. 55 |
+| auto lavrado sem dupla visita (§6º) | **nulo**, obrigação principal ou acessória |
+
+> [!tip]- Lupa: dupla visita: a regra e o que a derruba
+> **A ideia em uma frase:** a primeira visita orienta, a segunda autua; sem a primeira, o auto é nulo, salvo nas hipóteses em que a lei tira a orientação.
+>
+> **Passo a passo:**
+> 1. Veja a matéria: trabalhista, metrológica, sanitária, ambiental, de segurança, de consumo ou de uso do solo? Se for tributo, o art. 55 não vale (§4º).
+> 2. Veja o risco: alto risco fica fora (§3º), e as hipóteses do §9º também.
+> 3. Veja a infração: falta de registro de empregado, falta de anotação da CTPS, reincidência, fraude, resistência ou embaraço dispensam a dupla visita (§1º).
+> 4. Nas demais, a primeira visita é orientadora; só a segunda autua.
+> 5. Auto lavrado sem dupla visita é nulo (§6º), seja a obrigação principal ou acessória.
+>
+> *Exemplo ilustrativo (sem lastro):* a Vigilância Sanitária autua a ME na primeira visita por alvará sanitário desatualizado, sem fraude nem reincidência, em atividade de risco compatível com a regra: o auto é nulo; se fosse falta de registro de empregado, a autuação direta seria válida.
+>
+> **O erro clássico:** estender a dupla visita ao processo tributário (o §4º manda aplicar os arts. 39 e 40), esquecer que reincidência e fraude a dispensam e achar que a nulidade só vale para obrigação principal (o §6º inclui a acessória).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Da Fiscalização e das Penalidades (Res. CGSN 140, arts. 85 a 99)]]: a fiscalização do Simples (tributária) tem regras próprias na Res. CGSN 140; o art. 55, §4º da LC manda separá-la desta fiscalização orientadora.
+> - [[P2 - Direito Tributário#Do Processo Administrativo Fiscal e Judicial do Simples (arts. 39 a 41 da LC nº 123/2006)]]: o art. 55, §4º remete a esses arts. 39 e 40 o processo administrativo fiscal de tributos.
+
 ### Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
 
@@ -3667,6 +4272,56 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > 5. Vedado: exercer atividade vedada às ME/EPP.
 >
 > **O erro clássico:** trocar o regime de apuração (lucro presumido, cumulativo) ou dizer que "ao menos uma" sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
+
+### Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Pequeno empresário** *(art. 68, p. 3)*: para aplicar os arts. 970 e 1.179 do Código Civil, é o empresário individual caracterizado como <mark style="background:#fff88f">microempresa</mark> que aufira receita bruta anual até o limite do §1º do art. 18-A (o do MEI).
+- **Sem reunião nem assembleia** *(art. 70, caput)*: as ME/EPP são <span class="g-cond">desobrigadas</span> de reuniões e assembleias em qualquer das situações da legislação civil, que são substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
+- **Quando a reunião volta** *(§§1º e 2º)*: a dispensa <span class="g-cond">não se aplica</span> se o contrato dispuser em contrário, se houver justa causa que enseje a exclusão de sócio ou se um ou mais sócios puserem em risco a continuidade da empresa por atos de inegável gravidade; nesses casos, faz-se reunião ou assembleia de acordo com a legislação civil.
+- **Sem publicação** *(art. 71)*: os empresários e as sociedades da LC ficam <mark style="background:#fff88f">dispensados da publicação de qualquer ato societário</mark>, nos termos da legislação civil.
+- **Protesto de título** *(art. 73)*: quando o devedor é ME/EPP, (I) sobre os emolumentos do tabelião não incidem acréscimos de taxas, custas e contribuições (ressalvadas as despesas de correio, condução e edital); (II) para pagar em cartório, não se pode exigir cheque de emissão de estabelecimento bancário (mas a quitação por cheque fica condicionada à liquidação); (III) o cancelamento do protesto por pagamento independe de anuência do credor, salvo impossibilidade de apresentar o original; (IV) o devedor prova a qualidade de ME/EPP com documento da Junta Comercial ou do Registro Civil das Pessoas Jurídicas; (V) cheque sem fundos <span class="g-cond">suspende por 1 (um) ano</span> todos os benefícios, ainda que sem protesto lavrado.
+- **Títulos de crédito** *(art. 73-A)*: são vedadas cláusulas contratuais que limitem a emissão ou a circulação de títulos de crédito ou de direitos creditórios originados de compra e venda de produtos e serviços por ME/EPP.
+
+> [!quote]- Texto literal: Arts. 68, 70, 71, 73 e 73-A (LC 123/2006, p. 3)
+> Art. 68. Considera-se <mark style="background:#fff88f">pequeno empresário</mark>, para efeito de aplicação do disposto nos arts. 970 e 1.179 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), o empresário individual caracterizado como microempresa na forma desta Lei Complementar que aufira receita bruta anual até o limite previsto no § 1º do art. 18-A.
+> Art. 70. As microempresas e as empresas de pequeno porte são <span class="g-cond">desobrigadas</span> da realização de reuniões e assembléias em qualquer das situações previstas na legislação civil, as quais serão substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
+> § 1º O disposto no caput deste artigo <span class="g-cond">não se aplica caso haja disposição contratual em contrário</span>, caso ocorra hipótese de justa causa que enseje a exclusão de sócio ou caso um ou mais sócios ponham em risco a continuidade da empresa em virtude de atos de inegável gravidade.
+> § 2º Nos casos referidos no § 1º deste artigo, realizar-se-á reunião ou assembléia de acordo com a legislação civil.
+> Art. 71. Os empresários e as sociedades de que trata esta Lei Complementar, nos termos da legislação civil, ficam <mark style="background:#fff88f">dispensados da publicação de qualquer ato societário</mark>.
+> Art. 73. O protesto de título, quando o devedor for microempresário ou empresa de pequeno porte, é sujeito às seguintes condições:
+> I - sobre os emolumentos do tabelião não incidirão quaisquer acréscimos a título de taxas, custas e contribuições para o Estado ou Distrito Federal, carteira de previdência, fundo de custeio de atos gratuitos, fundos especiais do Tribunal de Justiça, bem como de associação de classe, criados ou que venham a ser criados sob qualquer título ou denominação, ressalvada a cobrança do devedor das despesas de correio, condução e publicação de edital para realização da intimação;
+> II - para o pagamento do título em cartório, não poderá ser exigido cheque de emissão de estabelecimento bancário, mas, feito o pagamento por meio de cheque, de emissão de estabelecimento bancário ou não, a quitação dada pelo tabelionato de protesto será condicionada à efetiva liquidação do cheque;
+> III - o cancelamento do registro de protesto, fundado no pagamento do título, será feito independentemente de declaração de anuência do credor, salvo no caso de impossibilidade de apresentação do original protestado;
+> IV - para os fins do disposto no caput e nos incisos I, II e III do caput deste artigo, o devedor deverá provar sua qualidade de microempresa ou de empresa de pequeno porte perante o tabelionato de protestos de títulos, mediante documento expedido pela Junta Comercial ou pelo Registro Civil das Pessoas Jurídicas, conforme o caso;
+> V - quando o pagamento do título ocorrer com cheque sem a devida provisão de fundos, serão automaticamente suspensos pelos cartórios de protesto, <span class="g-prazo">pelo prazo de 1 (um) ano</span>, todos os benefícios previstos para o devedor neste artigo, independentemente da lavratura e registro do respectivo protesto.
+> Art. 73-A. São vedadas cláusulas contratuais relativas à limitação da emissão ou circulação de títulos de crédito ou direitos creditórios originados de operações de compra e venda de produtos e serviços por microempresas e empresas de pequeno porte. (Incluído pela Lei Complementar nº 147, de 2014) CAPÍTULO XII
+
+Quadro: art. 70, o quórum da ME/EPP contra o do Código Civil
+
+| Ponto | Regra da LC 123, art. 70 | Observação |
+| --- | --- | --- |
+| reunião ou assembleia | **dispensada** em qualquer situação da lei civil | o contrato pode dispor em contrário (§1º) |
+| quórum que a substitui | **primeiro número inteiro superior à metade** do capital social | mais de 50% do capital decide |
+| quando se reúne mesmo assim | justa causa para excluir sócio; sócio que põe a empresa em risco por atos de inegável gravidade | §§1º e 2º: reunião ou assembleia pela lei civil |
+| publicação do ato societário | **dispensada** | art. 71 |
+
+> [!tip]- Lupa: o quórum de mais da metade do capital
+> **A ideia em uma frase:** numa ME ou EPP, quem tem mais da metade do capital decide sem convocar reunião; o número que o enunciado dá (por exemplo 3/5) é só o capital dos sócios que votaram, não o quórum.
+>
+> **Passo a passo:**
+> 1. Confirme que a sociedade é ME ou EPP: se sim, vale o art. 70, e a assembleia ou reunião é dispensada.
+> 2. Some o capital dos sócios que votaram a favor e compare com a metade do capital social.
+> 3. Se passar da metade, a deliberação é válida (o "primeiro número inteiro superior à metade").
+> 4. Verifique as exceções do §1º: cláusula contratual contrária, justa causa para exclusão de sócio ou sócio que ponha a empresa em risco; aí se reúne.
+>
+> *Exemplo ilustrativo (sem lastro):* sociedade com capital de 1.000 quotas: o "primeiro número inteiro superior à metade" é 501; sócios com 600 quotas aprovam sem reunião, como Lafaiete e Carmelo na questão de 04/10, que detinham 3/5 do capital.
+>
+> **O erro clássico:** tomar o 3/5 do enunciado como se fosse o quórum exigido e achar que é quórum do Código Civil (3/4, 4/5 ou unanimidade); a LC 123 substitui isso pela maioria do capital para ME/EPP.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO TRIBUTÁRIO]]: a entrada de 04/10 da FGV/SEF MG (#2266206) é exatamente o art. 70, e eu marquei o 3/5 como quórum.
+> - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: a SPE é outra regra de natureza societária da LC 123, dentro do mesmo Estatuto, com consequência tributária própria.
 
 ### Do Parcelamento (Res. CGSN 140, arts. 46 a 57)
 - [ ] status [dom:: 0] [peso:: 3]

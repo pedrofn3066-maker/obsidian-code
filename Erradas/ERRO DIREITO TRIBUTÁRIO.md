@@ -22,6 +22,7 @@ tags:
 - **Padrão de comportamento — alternativa que restringe ou acrescenta o que o artigo não diz (caderno 08 DTRIB, 30/09/2026):** em 4 dos 6 erros (#3846262 "apenas impostos", #2771924 "sigilo", #3178298 rol inflado com prazo de recurso e memória de cálculo, #3054076 "puramente objetivos") escolhi a alternativa que cria uma restrição ou exigência que o dispositivo não traz. Antes de marcar, conferir a alternativa contra o texto do artigo, sem completar o que a lei não diz.
 - **Tributos municipais (ITBI, IPTU, ISS) — caderno C11 LTM (02/10/2026):** 5 erros, e quatro deles em dispositivo que o cofre **já tinha**: ITBI sem incidência na realização de capital (#4189317, art. 156, §2º, I e CTN 36/37; marquei "domicílio" em vez de situação do bem), ISS×ICMS e o subitem 40.01 (#4122705, a mesma questão já absorvida da prova SEFAZ-CE) e o piso de 2% sem benefício (#4163873, art. 8º-A, §1º), além de obrigação × crédito × vencimento no ISS por homologação (#3912061). **Lacunas de conteúdo:** Súmula 656 (ITBI sem progressividade), Tema 523 numerado (IPTU) e art. 2º, I da LC 116 (exportação de serviços) não estão no cofre.
 - **Padrão de comportamento — o acréscimo ou restritor no fim da frase (caderno C11, 02/10/2026; repete o padrão de 30/09):** em 2 dos 5 erros aceitei a parte que conhecia e deixei passar o que a frase acrescentava ou restringia: #4056948 ("**somente** são legítimas após a EC 29/2000") e #4163873 (5% e 2% certos, mas "admitidas isenções em casos sociais"). Ler até o ponto final e perguntar o que a frase **acrescenta** ao que o artigo diz.
+- **Simples Nacional (LC 123/2006) — caderno C09 DTRIB Ninja ISS/Santos (04/10/2026):** os 7 erros do caderno são da LC 123, e **4 dos 7 caíram em dispositivo que o cofre não tem**: o art. 2º (CGSN, Fórum Permanente e CGSIM: #2865868 e #2311321, dois erros no mesmo assunto), o art. 70 (ME/EPP deliberam por mais da metade do capital, #2266206) e os §§ 13, 15-B e 16-A do art. 18-A (MEI: Rais, cancelamento em **12 meses**, baixa pelo portal, #2270033). Os outros 3 (#2336241 retenção de ISS, #2590850 MEI, #2590863 impedimentos do art. 17) já tinham lastro grifado no cofre: ali o erro foi de memória da regra. **Conteúdo, não comportamento:** 4 dos 7 foram um dado trocado que eu não tinha fixado — 4 representantes dos Municípios no CGSN em vez de 2 (#2311321), 180 dias em vez de 12 meses (#2270033), opção do MEI "alterável" em vez de irretratável (#2590850) e 3/5 tomado como quórum em vez de "mais da metade" (#2266206). Reler o art. 2º, o art. 18-A (§§ 5º, 13, 15-B, 16-A) e o art. 70 antes da próxima bateria; os dois primeiros ainda precisam entrar no cofre. Ver as entradas de 04/10.
 - 
 
 ---
@@ -1585,3 +1586,300 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — art. 3º (linha 4398), art. 6º (linha 4453) e as alíquotas com a vedação do art. 8º-A, §1º (linhas 4505-4512) já estavam; **grifado agora** o "não será objeto de concessão de isenções" e o "exceto". O **art. 2º, I (exportação de serviços) não está no cofre** (só o art. 2º, III).
 > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4512` e `:4453` · comentário do TEC, com LC 116/2003 arts. 2º, 3º, 6º, 8º e 8º-A · TEC #4163873
+
+### 04/10
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FUNDATEC (Auditor Fiscal, Pref. Criciúma, 2024) — LC 123, art. 2º: quem gere o tratamento favorecido
+> Segundo a Lei Complementar Federal nº 123/2006, são instâncias responsáveis por gerir o tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte:
+>
+> I. Comitê Gestor do Simples Nacional.
+> II. Fórum Permanente das Microempresas e Empresas de Pequeno Porte.
+> III. Empresa pública de gestão da rede nacional para simplificação do registro e da legalização de empresas e negócios.
+>
+> Quais estão corretas?
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Apenas I.</mark>
+> (B) Apenas II.
+> (C) Apenas III.
+> <mark style="background:#affad1">(D) Apenas I e II.</mark>
+> (E) I, II e III.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D: o CGSN e o Fórum Permanente gerem o tratamento favorecido; o item III descreve o CGSIM, que é comitê, não empresa pública
+> > <mark style="background:#fff88f">O **art. 2º da LC 123** reparte a gestão em três instâncias, cada uma com o seu assunto</mark>: o CGSN trata dos <span class="g-comp">aspectos tributários</span>, o Fórum Permanente dos <span class="g-comp">demais aspectos</span> (os não tributários) e o CGSIM dos <span class="g-comp">atos cadastrais tributários</span> e do registro e legalização de empresas (REDESIM).
+> >
+> > **(I)** certo. **(II)** certo. **(III)** errado: essa função é do **CGSIM**, um **comitê** vinculado ao Ministério da Fazenda; a LC não cria empresa pública nenhuma. Marquei só o I: acertei o CGSN e deixei de fora o Fórum, que também está no rol.
+>
+> > [!example]- 🧩 Quadro — as três instâncias do art. 2º
+> > | Instância | Trata de | Natureza |
+> > | --- | --- | --- |
+> > | **CGSN** (inciso I) | aspectos **tributários** do Simples | comitê tripartite (União, Estados/DF, Municípios) + Sebrae + confederações; vinculado ao Ministério da Fazenda |
+> > | **Fórum Permanente** (II) | **demais aspectos** do tratamento favorecido (não tributários) | órgãos federais competentes + entidades do setor |
+> > | **CGSIM** (III) | atos cadastrais tributários e processo de registro e legalização (REDESIM) | comitê vinculado ao Ministério da Fazenda, com União, Estados, Municípios, DF e órgãos de registro |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O item III copia a **função** do CGSIM (gerir a REDESIM) e troca a **natureza**: "empresa pública" no lugar de "comitê". Quem reconhece a função aceita o item sem checar o substantivo.
+>
+> > [!tip] 💡 Macete
+> > CGSN = **tributos** · Fórum = **o resto** · CGSIM = **cadastro e registro**. Nenhuma das três é empresa: duas são comitê e a outra é fórum.
+>
+> > [!quote]- 📜 Texto literal — LC 123/2006, art. 2º, I a III
+> > Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
+> > I - <mark style="background:#fff88f">Comitê Gestor do Simples Nacional</mark>, vinculado ao Ministério da Fazenda, composto de <span class="g-num">4 (quatro)</span> representantes da União, <span class="g-num">2 (dois)</span> dos Estados e do Distrito Federal, <span class="g-num">2 (dois)</span> dos Municípios, <span class="g-num">1 (um)</span> do Sebrae e <span class="g-num">1 (um)</span> das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte, para tratar dos <span class="g-comp">aspectos tributários</span>;
+> > II - <mark style="background:#fff88f">Fórum Permanente das Microempresas e Empresas de Pequeno Porte</mark>, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos <span class="g-comp">demais aspectos</span>, ressalvado o disposto no inciso III do caput deste artigo;
+> > III - <mark style="background:#fff88f">Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM</mark>, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — o art. 1º está lá (linha 2481), mas o **art. 2º (CGSN, Fórum e CGSIM) não está no cofre**: só aparece o CGSN como quem publica os sublimites (linha 2477). Entrou pelo comentário do TEC; falta absorver (`/triar-inbox`).
+> > **Fonte:** comentário do TEC (LC 123/2006, art. 2º) · cofre `MATERIAS/P2 - Direito Tributário.md:2481` e `:2477` · TEC #2865868
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · IDECAN (Técnico de Tributos Estaduais, SEFAZ RR, 2022) — CGSN: quantos representantes dos Municípios
+> Assinale abaixo a quantidade de representantes que a Lei Complementar nº 123/06 prevê para os Municípios no Comitê Gestor do Simples Nacional:
+>
+> (A) 0 (zero).
+> (B) 1 (um).
+> <mark style="background:#affad1">(C) 2 (dois).</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) 4 (quatro).</mark>
+> (E) 8 (oito).
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: os Municípios têm 2 representantes no CGSN
+> > <mark style="background:#fff88f">O CGSN tem <span class="g-num">10</span> membros: <span class="g-num">4</span> da União, <span class="g-num">2</span> dos Estados e do DF, <span class="g-num">2</span> dos Municípios, <span class="g-num">1</span> do Sebrae e <span class="g-num">1</span> das confederações nacionais</mark> (art. 2º, I, LC 123).
+> >
+> > **(D)** o número 4 é o da **União**, não o dos Municípios. **(B)** é o número do Sebrae (e das confederações). **(A)** e **(E)** não existem na lei.
+>
+> > [!example]- 🧩 Quadro — composição do CGSN
+> > | Quem | Representantes |
+> > | --- | --- |
+> > | União | **4** |
+> > | Estados e DF (juntos) | **2** |
+> > | Municípios | **2** |
+> > | Sebrae | **1** |
+> > | Confederações nacionais de ME/EPP | **1** |
+> > | **Total** | **10** |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca põe como distrator o número de **outro** ente (4 da União) ao lado do certo. Quem lembra "tem um 4 e um 2" e não guarda de quem é cada um acerta no chute.
+>
+> > [!tip] 💡 Macete
+> > **4-2-2-1-1:** a União leva o dobro de cada ente federado (4 contra 2 e 2); Sebrae e confederações, 1 cada.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — **não está no cofre** (a composição do CGSN vem só no art. 2º, I, que a nota não traz). Texto literal do inciso I na entrada anterior de hoje (#2865868). Entrou pelo comentário do TEC.
+> > **Fonte:** comentário do TEC (LC 123/2006, art. 2º, I; o texto do TEC ainda diz "Ministério da Economia", a redação vigente é "Ministério da Fazenda") · TEC #2311321
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor Tributário, Pref. Maringá, 2022) — MEI: baixa pelo portal e cancelamento automático
+> De acordo com a Lei Complementar n.º 123/2006, o microempreendedor individual (MEI)
+>
+> (A) não pode optar pelo recolhimento de tributos abrangidos pelo Simples Nacional em valores fixos mensais.
+> (B) não constitui opção em que possa se enquadrar o empreendedor que exerça atividades de industrialização no âmbito rural.
+> <mark style="background:#affad1">(C) está dispensado de comunicar a sua baixa aos órgãos da administração pública, quando feita via portal eletrônico.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) está sujeito ao cancelamento automático de sua inscrição após cento e oitenta dias consecutivos sem recolher tributos.</mark>
+> (E) está obrigado a apresentar relação anual de informações sociais à Receita Federal do Brasil (RFB).
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: a baixa do MEI pelo portal eletrônico dispensa comunicar os órgãos públicos
+> > <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública</mark> (art. 18-A, <span class="g-cond">§ 16-A</span>, LC 123).
+> >
+> > **(D)** troca o prazo: o cancelamento automático vem após <span class="g-prazo">12 meses</span> consecutivos sem recolhimento **ou declarações**, e não 180 dias (§ 15-B). **(A)** o MEI **pode** optar pelos valores fixos mensais (caput). **(B)** cabe MEI o empreendedor que exerça industrialização, comercialização e serviços no âmbito rural (§ 1º, III). **(E)** o MEI está **dispensado** da Rais (§ 13, II).
+>
+> > [!example]- 🧩 Quadro — as cinco alternativas
+> > | Alt. | Dispositivo | Regra | Veredito |
+> > | --- | --- | --- | --- |
+> > | (A) | art. 18-A, caput | MEI **pode** optar pelos valores fixos mensais | **F** |
+> > | (B) | art. 18-A, § 1º, III | industrialização rural **cabe** no MEI | **F** |
+> > | (C) | art. 18-A, § 16-A | baixa via portal **dispensa** comunicar os órgãos | **V** |
+> > | (D) | art. 18-A, § 15-B | cancelamento automático em **12 meses**, não 180 dias | **F** |
+> > | (E) | art. 18-A, § 13, II | MEI **dispensado** da Rais | **F** |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Quatro alternativas negam ("não pode", "não constitui", "obrigado") o que a lei **permite ou dispensa**; a D mexe só no número (180 dias × 12 meses) e ainda troca "sem recolhimento ou declarações" por "sem recolher tributos".
+>
+> > [!tip] 💡 Macete
+> > MEI some do cadastro depois de **um ano** sem pagar nem declarar, e sai por conta própria pelo portal sem avisar mais ninguém.
+>
+> > [!quote]- 📜 Texto literal — LC 123/2006, art. 18-A, §§ 13, 15-B e 16-A
+> > § 13. O MEI está <span class="g-cond">dispensado</span>, ressalvado o disposto no art. 18-C desta Lei Complementar, de:
+> > I - atender o disposto no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991;
+> > II - apresentar a <mark style="background:#fff88f">Relação Anual de Informações Sociais (Rais)</mark>; e
+> > III - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
+> > § 15-B. O MEI poderá ter sua inscrição automaticamente cancelada após período de <span class="g-prazo">12 (doze) meses</span> consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+> > § 16-A. <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública.</mark>
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — o caput (valores fixos) e o § 1º (empreendedor rural) já estavam e já estavam grifados (linhas 3466-3467); os **§§ 13, 15-B e 16-A não estão no cofre**. A dispensa da Rais aparece só na Resolução, em [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]] (art. 108, linha 4029). Falta absorver.
+> > **Fonte:** comentário do TEC (o texto cita "LC 116/2003" por engano; os dispositivos são da LC 123/2006) · cofre `MATERIAS/P2 - Direito Tributário.md:3466`, `:3467` e `:4029` · TEC #2270033
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Auditor de Controle Externo, TCM SP, 2023) — Simples Nacional: retenção na fonte de ISS
+> Nos termos do que dispõe a Lei Complementar no 123/06, a retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional deverá observar as normas que especifica e somente será permitida se observado o local onde se considera o serviço prestado e o imposto devido, conforme as determinações da lei que rege a matéria.
+>
+> Assinale a alternativa na qual consta corretamente uma das normas, exigidas para tal fim, pela Lei Complementar no 123/06.
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Caberá a retenção na fonte de ISS, na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais.</mark>
+> (B) Será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município.
+> <mark style="background:#affad1">(C) O valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e, sobre a receita de prestação de serviços que sofreu a retenção, não haverá incidência de ISS a ser recolhido no Simples Nacional.</mark>
+> (D) A alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês subsequente ao da prestação.
+> (E) Na hipótese de o serviço sujeito à retenção ser prestado no mês de início das atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 3%.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: o ISS retido é definitivo, não é partilhado e a receita retida não paga ISS de novo no Simples
+> > <mark style="background:#fff88f">O valor retido e recolhido é definitivo, não se reparte com os Municípios e tira aquela receita do ISS do DAS</mark> (art. 21, § 4º, <span class="g-cond">VII</span>, LC 123).
+> >
+> > **(A)** inverte o inciso IV: com ISS por **valor fixo mensal**, <span class="g-cond">não cabe</span> a retenção. **(B)** inverte o VI: a responsabilidade do prestador **não** é eximida. **(D)** troca o mês: a alíquota é a do <span class="g-prazo">mês anterior</span> ao da prestação, não do subsequente. **(E)** troca o número: no mês de início de atividade a alíquota é <span class="g-num">2%</span>, não 3%.
+>
+> > [!example]- 🧩 Quadro — art. 21, § 4º: o que cada alternativa mexeu
+> > | Alt. | Inciso | Regra certa | O que a banca trocou |
+> > | --- | --- | --- | --- |
+> > | (A) | IV | valor fixo mensal: **não** cabe retenção | "caberá" |
+> > | (B) | VI | alíquota informada menor que a devida: responsabilidade do prestador **não** é eximida | "será eximida" |
+> > | (C) | VII | valor retido é **definitivo**, sem partilha, sem novo ISS no Simples | — (certa) |
+> > | (D) | I | alíquota efetiva do **mês anterior** | "subsequente" |
+> > | (E) | II | mês de início de atividade: **2%** | "3%" |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Todas as alternativas são incisos reais do § 4º, e quatro delas só inverteram o sinal ou trocaram um dado (caberá/não caberá, eximida/não eximida, anterior/subsequente, 2%/3%). Para acertar, é preciso lembrar **a regra**, não só o assunto.
+>
+> > [!tip] 💡 Macete
+> > Retenção de ISS do optante: alíquota do **mês anterior**, **2%** no início, **5%** se o documento não trouxer alíquota; **valor fixo não retém**; o que reteve é **definitivo**.
+>
+> > [!quote]- 📜 Texto literal — LC 123/2006, art. 21, § 4º, I, II, IV, VI e VII
+> > § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar no 116, de 31 de julho de 2003, e deverá observar as seguintes normas:
+> > I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no <span class="g-prazo">mês anterior</span> ao da prestação;
+> > II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de <span class="g-num">2% (dois por cento)</span>;
+> > IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput deste parágrafo;
+> > VI - <span class="g-cond">não será eximida</span> a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
+> > VII - <mark style="background:#fff88f">o valor retido, devidamente recolhido, será definitivo</mark>, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — a retenção está pela Resolução CGSN 140, art. 27 (linhas 3219-3222 e literal em 3226-3236), com o mesmo conteúdo do art. 21, § 4º da LC; o item "definitivo" (linha 3223) já estava grifado. **Grifado agora:** "mês anterior", "não há retenção" (valor fixo) e "não se exime", mais "não caberá a retenção" e "não será eximida" no literal.
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3219-3236` · comentário do TEC (LC 123/2006, art. 21, § 4º) · TEC #2336241
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — MEI: IPTU favorecido, empregado, startup e irretratabilidade
+> Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é **correto** afirmar que:
+>
+> <mark style="background:#affad1">(A) a tributação municipal do IPTU deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir;</mark>
+> (B) poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, com dois empregados que recebam exclusivamente um salário mínimo ou o piso salarial da categoria profissional;
+> (C) o MEI constituído na forma de startup pode optar pela sistemática de recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês;
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) a opção pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta auferida no mês pelo MEI, poderá ser alterada dentro do mesmo ano-calendário;</mark>
+> (E) o MEI poderá ter sua inscrição automaticamente cancelada somente após o período de 24 meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+>
+> > [!success] ✅ Resposta — A: o IPTU do MEI que atua em casa tem a menor alíquota da localidade
+> > <mark style="background:#fff88f">A tributação municipal do IPTU deve assegurar tratamento mais favorecido ao MEI que exerce a atividade no local em que reside, com a menor alíquota vigente</mark> (art. 18-D, LC 123), sem prejuízo de isenção ou imunidade.
+> >
+> > **(D)** a opção pelos valores fixos é <span class="g-prazo">irretratável para todo o ano-calendário</span> (art. 18-A, § 5º, I); marquei como se pudesse mudar no meio do ano. **(B)** o MEI rural tem <span class="g-num">um único</span> empregado (art. 18-C), não dois. **(C)** MEI constituído como startup <span class="g-cond">não pode</span> optar (art. 18-A, § 4º, V). **(E)** o cancelamento automático é em <span class="g-prazo">12 meses</span> (§ 15-B), não 24.
+>
+> > [!example]- 🧩 Quadro — as cinco alternativas
+> > | Alt. | Dispositivo | Regra | Veredito |
+> > | --- | --- | --- | --- |
+> > | (A) | art. 18-D | IPTU: menor alíquota (residencial ou comercial) ao MEI que atua em casa | **V** |
+> > | (B) | art. 18-C | MEI rural: **um único** empregado, salário mínimo ou piso | **F** (dois) |
+> > | (C) | art. 18-A, § 4º, V | startup **não pode** optar pelos valores fixos | **F** |
+> > | (D) | art. 18-A, § 5º, I | opção **irretratável** no ano-calendário | **F** |
+> > | (E) | art. 18-A, § 15-B | cancelamento automático em **12 meses** | **F** (24) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A (D) usa o vocabulário certo ("valores fixos mensais, independentemente da receita") e só troca o fim: "poderá ser alterada" no lugar de "irretratável". A (E) é cópia do § 15-B com o prazo dobrado, no mesmo molde do 180 dias da questão CEBRASPE anterior.
+>
+> > [!tip] 💡 Macete
+> > Opção do MEI: **irretratável no ano**; empregado do MEI: **um** só; cancelamento automático: **12** meses; startup: **fora**.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — já estavam e já estavam grifados: IPTU (art. 18-D, linha 3473), vedação da startup (§ 4º, V, linha 3468), um único empregado (art. 18-C, linha 3471) e irretratabilidade (§ 5º, I, linha 3474). O **§ 15-B (12 meses) não está no cofre**.
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3468-3474` · comentário do TEC (LC 123/2006, arts. 18-A, 18-C e 18-D) · TEC #2590850
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — Simples Nacional: a única situação que não impede a opção
+> A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional.
+>
+> A única situação que não impede a adesão ao Simples Nacional por parte de tais empresas é:
+>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(A) possuir débito de foro com a União cuja exigibilidade não esteja suspensa;</mark>
+> <mark style="background:#affad1">(B) prestar serviço de transporte intermunicipal de passageiros por via fluvial;</mark>
+> (C) exercer atividade de produção de munição;
+> (D) exercer atividade de produção de cervejas sem álcool por cervejaria de grande porte;
+> (E) realizar cessão de mão de obra.
+>
+> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+>
+> > [!success] ✅ Resposta — B: o transporte intermunicipal de passageiros só é vedado se não for fluvial
+> > <mark style="background:#fff88f">O transporte intermunicipal e interestadual de passageiros impede o Simples, <span class="g-cond">exceto</span> na modalidade fluvial</mark>, no transporte urbano ou metropolitano e no fretamento contínuo em área metropolitana (art. 17, <span class="g-cond">VI</span>, LC 123).
+> >
+> > **(C)** produção de munição: art. 17, X, "a". **(D)** cerveja sem álcool: art. 17, X, "b", 4; a exceção de micro e pequenas cervejarias vale só para bebida **alcoólica** (alínea "c"), então o porte da cervejaria não salva. **(E)** cessão ou locação de mão de obra: art. 17, XII. **(A)** o TEC não comenta esta alternativa; a leitura que fecha com o gabarito é o art. 17, V (débito com as Fazendas Públicas, exigibilidade não suspensa), que não distingue a origem do débito (inferência minha, não está no comentário).
+>
+> > [!example]- 🧩 Quadro — art. 17: o que impede e o que passa
+> > | Alt. | Situação | Art. 17 | Impede? |
+> > | --- | --- | --- | --- |
+> > | (A) | débito com a União, exigibilidade **não** suspensa | V | **sim** |
+> > | (B) | transporte intermunicipal de passageiros **fluvial** | VI (exceção) | **não** |
+> > | (C) | produção de munição | X, "a" | **sim** |
+> > | (D) | produção de cerveja **sem álcool** (qualquer porte) | X, "b", 4 | **sim** |
+> > | (E) | cessão ou locação de mão de obra | XII | **sim** |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O enunciado pede a **única que não impede**: comando negativo escondido na última linha. A banca embute a exceção (fluvial) dentro de uma vedação conhecida (transporte de passageiros), de modo que quem lembra "transporte de passageiros veda" derruba a certa.
+>
+> > [!tip] 💡 Macete
+> > Transporte de passageiros no Simples: **fluvial** e **urbano/metropolitano** passam; o resto do intermunicipal e interestadual trava.
+>
+> > [!quote]- 📜 Texto literal — LC 123/2006, art. 17, V, VI, X e XII
+> > Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
+> > V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade <span class="g-cond">não esteja suspensa</span>;
+> > VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, <mark style="background:#fff88f"><span class="g-cond">exceto</span> quando na modalidade fluvial</mark> ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
+> > X - que exerça atividade de produção ou venda no atacado de: a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes; b) bebidas não alcoólicas a seguir descritas: [...] 4 - cervejas sem álcool; c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por: 1. micro e pequenas cervejarias; [...];
+> > XII - que realize cessão ou locação de mão-de-obra;
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o rol aparece pela Resolução CGSN 140, art. 15 (a LC é art. 17, a numeração dos incisos muda): XV (débito, linha 2900) e XVI (transporte e fluvial, linhas 2921 e 2941-2942) **já estavam grifados**; munição e cervejas sem álcool no literal (linhas 2950-2951).
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2900`, `:2921` e `:2950` · comentário do TEC (LC 123/2006, art. 17) · TEC #2590863
+
+> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal da Receita Estadual, SEF MG, 2023) — LC 123, art. 70: quórum nas sociedades ME/EPP
+> A sociedade empresária Santa Luzia Antiguidades Ltda., enquadrada como empresa de pequeno porte, é composta pelos sócios Fabriciano, Lafaiete, Timóteo e Carmelo.
+>
+> Os sócios Lafaiete e Carmelo são titulares de quotas que representam, em conjunto, 3/5 (três quintos) do capital social, esse no valor de R$ 975.000,00 (novecentos e setenta e cinco mil reais).
+>
+> O contrato social tem cláusula de regência supletiva pelas normas da sociedade simples; é vedada a negociação das quotas a pessoa que não seja sócio e a administração só pode ser atribuída a sócio, sem delegação de poderes a quem não seja sócio.
+>
+> Os sócios Lafaiete e Carmelo aprovaram a dissolução da sociedade no dia 1º de agosto de 2022, sem a manifestação dos demais sócios, eis que não foi realizada reunião de sócios.
+>
+> Considerados os dados sobre a sociedade e a deliberação tomada, assinale a afirmativa **correta**.
+>
+> (A) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada pela unanimidade dos sócios em razão de a sociedade ser enquadrada como empresa de pequeno porte e da regência supletiva pelas normas da sociedade simples.
+> (B) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada por, no mínimo, 3/4 (três quartos) do capital social, em razão de a sociedade ser enquadrada como empresa de pequeno porte.
+> <mark style="background:#affad1">(C) A deliberação tomada pelos sócios foi regular por ter sido aprovada por deliberação acima do primeiro número inteiro superior à metade do capital social, quórum para as sociedades enquadradas como empresa de pequeno porte.</mark>
+> <mark style="background:rgba(163, 67, 31, 0.2)">(D) A deliberação tomada pelos sócios foi regular por ter sido aprovada por 3/5 (três quintos) do capital social, quorum exigido para as deliberações nas sociedades enquadradas como empresa de pequeno porte.</mark>
+> (E) A deliberação tomada pelos sócios foi irregular pois deveria ter sido aprovada por, no mínimo, 4/5 (quatro quintos) do capital social, em razão da regência supletiva pelas normas da sociedade simples.
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+>
+> > [!success] ✅ Resposta — C: ME e EPP deliberam pelo primeiro número inteiro acima da metade do capital, sem reunião
+> > <mark style="background:#fff88f">ME e EPP são desobrigadas de reuniões e assembleias, e a deliberação se faz pelo <span class="g-num">primeiro número inteiro superior à metade</span> do capital social</mark> (art. 70, caput, LC 123). Os sócios com <span class="g-num">3/5</span> do capital passam folgado desse mínimo.
+> >
+> > **(D)** acertou o resultado (regular) e errou o fundamento: **3/5 não é o quórum**, é só a participação dos dois sócios; o quórum é "mais da metade". **(A), (B) e (E)** exigem unanimidade, 3/4 e 4/5, quóruns do Código Civil que a LC 123 afasta para ME/EPP.
+>
+> > [!example]- 🧩 Quadro — art. 70 em três linhas
+> > | Ponto | Regra | Base |
+> > | --- | --- | --- |
+> > | Reunião ou assembleia | **dispensada** em qualquer situação da lei civil | art. 70, caput |
+> > | Quórum que a substitui | primeiro número inteiro **superior à metade** do capital social | art. 70, caput |
+> > | Quando volta a reunião | contrato em contrário, justa causa para excluir sócio, ou sócio que põe a empresa em risco por atos de inegável gravidade | art. 70, §§ 1º e 2º |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > O enunciado dá o número **3/5** do capital e a alternativa D o promove a "quórum exigido". A banca confunde o dado do caso com a regra. Também joga a regência supletiva da sociedade simples como cortina de fumaça: para ME/EPP, o art. 70 da LC 123 prevalece sobre o quórum da lei civil.
+>
+> > [!tip] 💡 Macete
+> > ME/EPP: **mais de 50% do capital decide**, e não precisa nem reunir.
+>
+> > [!quote]- 📜 Texto literal — LC 123/2006, arts. 70 e 71
+> > Art. 70. As microempresas e as empresas de pequeno porte são <span class="g-cond">desobrigadas</span> da realização de reuniões e assembleias em qualquer das situações previstas na legislação civil, as quais serão substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
+> > § 1º O disposto no caput deste artigo <span class="g-cond">não se aplica</span> caso haja disposição contratual em contrário, caso ocorra hipótese de justa causa que enseje a exclusão de sócio ou caso um ou mais sócios ponham em risco a continuidade da empresa em virtude de atos de inegável gravidade.
+> > § 2º Nos casos referidos no § 1º deste artigo, realizar-se-á reunião ou assembleia de acordo com a legislação civil.
+> > Art. 71. Os empresários e as sociedades de que trata esta Lei Complementar, nos termos da legislação civil, ficam dispensados da publicação de qualquer ato societário.
+>
+> > [!info] 🔗 Na matéria
+> > **Não está no cofre:** `MATERIAS/P2 - Direito Tributário.md` termina o Simples em "Dos Tributos e Contribuições" (arts. 12 a 41); o heading das regras civis e empresariais (arts. 68 a 73-A) não existe. Entrou pelo comentário do TEC; falta absorver.
+> > **Fonte:** comentário do TEC (LC 123/2006, arts. 70 e 71; cita Tomazette, Curso de direito empresarial, v. 1) · TEC #2266206
