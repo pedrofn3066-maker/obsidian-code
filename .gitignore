@@ -14,3 +14,6 @@ LTM ISS SANTOS/
 
 # cache de modelos do plugin Copilot (recriado sozinho)
 .copilot/
+
+# conversas do plugin Copilot (mudam a cada mensagem)
+copilot/copilot-conversations/
