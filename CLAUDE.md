@@ -1,0 +1,62 @@
+# CLAUDE.md — vault-ba
+
+Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do Brasil, direto e sem enrolação.
+
+## Objetivo
+
+- **Foco original:** SEFAZ-BA (auditor fiscal). Bancas: FCC, CESPE/CEBRASPE, VUNESP, FGV.
+- **Também:** ISS Santos (AFTM, edital nº 74/2026), banca **IBAM**. Desde 22/09/2026, as matérias comuns aos dois concursos (Constitucional, Administrativo geral, Auditoria, Contabilidade etc.) aceitam questões IBAM.
+- Legislação **específica** de um concurso não se mistura: a de Santos mora em `LTM ISS SANTOS/` (gitignorado, temporário até a prova); a da Bahia, em `MATERIAS/P2 - Legislação Tributária Estadual (BA).md`. Em dúvida sobre onde algo entra, pergunte antes.
+- Até 18/10/2026, tudo do ISS Santos fica só neste vault.
+
+## Mapa de pastas
+
+| Pasta | O que tem |
+| --- | --- |
+| `MATERIAS/` | Uma nota por matéria (`P1 -` / `P2 -`) e os `MOC -`. O frontmatter traz `bloco`, `peso`, `pontos`, `prioridade`, e há uma tabela VINTEUM (peso × domínio). Notas chegam a 1400+ linhas: **não leia inteira**, use `python3 PY/indice-materia.py "MATERIAS/<nota>.md"` para ver a árvore de headings com a linha exata. |
+| `Erradas/` | `ERRO <MATÉRIA>.md`: caderno de erros por matéria. Entradas ficam em `## 💭 Dúvidas respondidas`. |
+| `Questoes/Diario/` | Uma nota por caderno do TEC (`AAAA-MM-DD Slot Matéria`). Dados no frontmatter. Ver `Questoes/LEIA-ME.md`. |
+| `Questoes/Paineis/` | Painéis Dataview (Plano do dia, Fila de revisão, Ganho potencial etc.). Leem o `Diario`, não os `ERRO *.md`. |
+| `Questoes/Capturas.md` | Caixa de entrada de anotações rápidas, esvaziada pelo `/triar-inbox`. |
+| `Questoes/Provas/` | Provas antigas resolvidas. |
+| `LTM ISS SANTOS/` | Tudo do ISS Santos (LOM, tributário municipal, erros próprios). |
+| `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |
+| `TEMPLATE/` | Modelos de nota. |
+| `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis e wiki gerada (esquema em `WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
+
+## Skills e comandos
+
+Em `.claude/skills/` e `.claude/commands/`:
+
+- `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
+- `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
+- `/tutor` — explicação com mnemônicas, usando `==marcações de flashcard==`.
+- `/tec-erros` — JSON de erradas do TEC → entradas em `Erradas/ERRO <matéria>.md`.
+- `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
+- `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
+- `/absorver-pdf` e `/absorver-provas` — absorvem PDF ou prova antiga, **propondo antes de escrever**.
+
+Antes de executar um desses, leia o arquivo do comando: as regras estão lá.
+
+## Regras que valem sempre
+
+1. **Propor antes de escrever em `MATERIAS/`.** Nos comandos de absorção, nada entra na nota antes de o Pedro aprovar a tabela de distribuição.
+2. **Lastro, ponte, lupa.** Fato de lei ou PDF vem só da fonte, citado. Ponte liga ao que o cofre já tem e não traz fato novo. Explicação didática vai em callout recolhido, e todo exemplo inventado é rotulado `exemplo ilustrativo (sem lastro)`.
+3. **Cofre primeiro, internet depois, fonte oficial sempre.** Não invente número de artigo, prazo ou alíquota.
+4. **Flashcards do `/treino` vão sempre para o Anki**: blocos ```` ```flashcard ```` na nota de origem, avisando para sincronizar o plugin. Artifact só se o Pedro pedir "sem Anki". Questões continuam só em Artifact.
+5. **Erros por matéria:** LOM de Santos e CE-SP vão para `LTM ISS SANTOS/ERRO DIREITO CONSTITUCIONAL DE SANTOS.md`. CTM (Lei 3.750/1971), ITBI, PAF, dívida ativa e NFS-e vão para `ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS.md`.
+6. **Timing do TEC:** o Pedro roda `/tec-erros` ao longo do dia e `/importar-tec` só no fechamento. `Questoes/Diario/` sem o caderno do dia pela manhã **não é falha**. Não crie mecanismo paralelo.
+7. **Contabilidade pública:** confira o número da NBC TSP contra a lista vigente do CFC antes de tratar fonte de 2018–2021 como atual. A NBC TSP 07 continua valendo até 1º/1/2027, quando entra a NBC TSP 37. `P2 - CASP.md` tem a tabela de vigência.
+8. **IBAM ainda tem poucas entradas.** Ao notar como a banca cobra (estilo, pegadinha recorrente), registre.
+
+## Como trabalhar com o Pedro
+
+- Em fluxos passo a passo ("faz do 1 ao 6 uma por vez"), faça perguntas curtas e termine com **uma ação recomendada**, de preferência como opção clicável, para ele só confirmar. Isso é preferência de processo: não vai em nota nenhuma.
+- Respostas objetivas. Explique o que fez e o que não deu para verificar.
+- Não faça commit, push nem apague arquivos sem ele pedir.
+
+## Armadilhas técnicas
+
+- **PDF de prova escaneado** (FCC) não tem texto. Renderize as páginas, rode OCR com Apple Vision (`swift`, `VNRecognizeTextRequest`, pt-BR) e **leia a imagem** para tabelas, gráficos e frações, porque o OCR embaralha esses trechos. Guarde o OCR bruto em `.vault-meta/provas/`.
+- `PY/agendar_revisoes.py` (tags `#revisar/Nd`) é um mecanismo à parte e pouco usado. Não tente unificá-lo com o Plano do dia.
+- `.copilot/` e `copilot/copilot-conversations/` são gitignorados e mudam a cada mensagem.
