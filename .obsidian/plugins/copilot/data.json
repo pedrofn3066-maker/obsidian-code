@@ -363,7 +363,7 @@
   "convertedDocOutputFolder": "",
   "agentMode": {
     "byok": {},
-    "activeBackend": "opencode",
+    "activeBackend": "claude",
     "backends": {
       "opencode": {
         "defaultModel": {
@@ -437,7 +437,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Use the default model (currently Opus 5.5) · $4/$20 per Mtok"
+        "description": "Sonnet 5.5 · Efficient for routine tasks"
       },
       "configuredModelId": "0d5fc6f4-be6b-4f87-a487-ac5bffdeb1c0",
       "configuredAt": 1791133976142
@@ -446,8 +446,8 @@
       "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
       "info": {
         "id": "opus",
-        "displayName": "Opus",
-        "description": "Opus 5.5 · Best for everyday, complex tasks · $4/$20 per Mtok"
+        "displayName": "Opus 5.5",
+        "description": "For complex work and everyday tasks"
       },
       "configuredModelId": "1733efee-f863-4938-aabc-0b0ad826b5d5",
       "configuredAt": 1791133976143
@@ -455,19 +455,9 @@
     {
       "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
       "info": {
-        "id": "claude-fable-5-1[1m]",
-        "displayName": "Fable",
-        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks"
-      },
-      "configuredModelId": "bfd591ec-a74b-45fe-8ffb-8468c486d6ed",
-      "configuredAt": 1791133976143
-    },
-    {
-      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
-      "info": {
         "id": "sonnet",
-        "displayName": "Sonnet",
-        "description": "Sonnet 5.5 · Efficient for routine tasks · $2/$10 per Mtok"
+        "displayName": "Sonnet 5.5",
+        "description": "Most efficient for simpler tasks"
       },
       "configuredModelId": "281bf762-25ce-4e9a-bcfa-3acef474866e",
       "configuredAt": 1791133976143
@@ -476,8 +466,8 @@
       "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
       "info": {
         "id": "haiku",
-        "displayName": "Haiku",
-        "description": "Haiku 4.5 · Fastest for quick answers · $1/$5 per Mtok"
+        "displayName": "Haiku 4.5",
+        "description": "Fastest for quick answers"
       },
       "configuredModelId": "2651aed7-0e08-402d-a768-6b3f79c7c008",
       "configuredAt": 1791133976143
@@ -637,6 +627,247 @@
       },
       "configuredModelId": "c6d7a483-0467-42cb-a906-18f6f65af3b3",
       "configuredAt": 1791134955692
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "fable",
+        "displayName": "Fable 5.1",
+        "description": "For your toughest challenges"
+      },
+      "configuredModelId": "e7fea14e-b894-415d-83a8-d6b9fc5b5a77",
+      "configuredAt": 1791164414381
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-sonnet-5",
+        "displayName": "Sonnet 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-06-29",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.2,
+          "cacheWrite": 2.5
+        },
+        "description": "Efficient for routine tasks"
+      },
+      "configuredModelId": "72704cba-9e89-4e83-95f5-2a115fcb3c72",
+      "configuredAt": 1791164414381
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-opus-5",
+        "displayName": "Opus 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-24",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "description": "Best for everyday, complex tasks"
+      },
+      "configuredModelId": "e9d42258-8623-4940-a5d0-691a182e1701",
+      "configuredAt": 1791164414382
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-fable-5",
+        "displayName": "Fable 5",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-06-07",
+        "cost": {
+          "input": 10,
+          "output": 50,
+          "cacheRead": 1,
+          "cacheWrite": 12.5
+        },
+        "description": "Most capable for your hardest and longest-running tasks"
+      },
+      "configuredModelId": "afbedce5-3cfc-4ab7-987f-5d84ff279c16",
+      "configuredAt": 1791164414382
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-opus-4-8",
+        "displayName": "Opus 4.8",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-05-28",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "description": "Best for everyday, complex tasks"
+      },
+      "configuredModelId": "71b448b8-5a67-443f-a256-9e46aa6b6f1f",
+      "configuredAt": 1791164414382
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-opus-4-7",
+        "displayName": "Opus 4.7",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-04-14",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "description": "Best for everyday, complex tasks"
+      },
+      "configuredModelId": "1d10ba55-55c1-4d78-b610-554d860c046d",
+      "configuredAt": 1791164414382
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-opus-4-6",
+        "displayName": "Opus 4.6",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-02-04",
+        "cost": {
+          "input": 5,
+          "output": 25,
+          "cacheRead": 0.5,
+          "cacheWrite": 6.25
+        },
+        "description": "Best for everyday, complex tasks"
+      },
+      "configuredModelId": "dec790cb-7f78-4fcf-b43a-0845469d1779",
+      "configuredAt": 1791164414382
+    },
+    {
+      "providerId": "790cfc0a-660c-48be-a9d8-00854decc522",
+      "info": {
+        "id": "claude-sonnet-4-6",
+        "displayName": "Sonnet 4.6",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-02-17",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cacheRead": 0.3,
+          "cacheWrite": 3.75
+        },
+        "description": "Efficient for routine tasks"
+      },
+      "configuredModelId": "e498fca4-0229-418f-8db8-7be36726dc0d",
+      "configuredAt": 1791164414383
     }
   ],
   "backends": {
@@ -644,7 +875,6 @@
       "enabledModels": [
         "0d5fc6f4-be6b-4f87-a487-ac5bffdeb1c0",
         "1733efee-f863-4938-aabc-0b0ad826b5d5",
-        "bfd591ec-a74b-45fe-8ffb-8468c486d6ed",
         "281bf762-25ce-4e9a-bcfa-3acef474866e",
         "2651aed7-0e08-402d-a768-6b3f79c7c008"
       ]

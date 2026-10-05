@@ -3,14 +3,17 @@
   "enabledCssSnippets": [
     "custom-background",
     "painel",
-    "topazio",
     "outline-heading-colors",
     "grifos",
     "branco",
     "radialStatusButAwesome",
     "notion-cards",
+    "vault-colors",
+    "floating-status-bar",
     "extended-colorschemes",
-    "vault-colors"
+    "topazio",
+    "copilot-conforto",
+    "copilot-conforto-creme"
   ],
   "theme": "moonstone",
   "baseFontSize": 18,
