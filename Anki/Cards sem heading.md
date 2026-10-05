@@ -1,0 +1,1215 @@
+---
+tipo: anki-organizado
+---
+
+# Cards sem heading atribuído
+
+> Cards dos baralhos de matérias do edital de Santos cuja similaridade com qualquer heading ficou abaixo do mínimo (0,12). Lista compacta (baralho · pergunta). Podem ser de tópicos que a nota ainda não tem, ou de assuntos fora de Santos.
+
+## Raciocínio, Estatística e Matemática Financeira (120)
+
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · São proposições categóricas: — ➢ Todo A é B; — ➢ Nenhum A é B; — ➢ Algum A é B; — ➢ Algum A não é B.
+- 09. Raciocínio Lógico > 02. Conectivos · O item abaixo está certo ou errado? — A negação de uma proposição P é representada por ~P
+- 09. Raciocínio Lógico > 05. Proposições; valores lógicos das proposiçõ · "Se bebo chá, tenho sono" — Quais são as possíveis equivalências da frase acima?
+- 09. Raciocínio Lógico > 05. Proposições; valores lógicos das proposiçõ · "Bebo chá ou tenho sono" — Qual é a equivalência da frase acima?
+- 09. Raciocínio Lógico > 05. Proposições; valores lógicos das proposiçõ · O item abaixo está certo ou errado? — "Nenhum atleta possui lesões" — A negação da frase acima é "Todos os atletas possuem lesões".
+- 09. Raciocínio Lógico > 05. Proposições; valores lógicos das proposiçõ · O item abaixo está certo ou errado? — "Todos os atletas possuem lesões" — A negação da frase acima é "Nenhum atleta possui lesões"
+- Super Combo - Flashcards ANKI > 05 - Matemática · Quais são as medidas de comprimento? — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 05 - Matemática · Quais são as medidas de área? — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 05 - Matemática · Quais são as medidas de volume? — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 05 - Matemática · Quais são as medidas de tempo? — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 05 - Matemática · Quais são as medidas de massa? — @shmoraisss.anki
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Dentre os tipos de variáveis, o que são variáveis qualitativas?
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Dentre os tipos de variáveis, o que são variáveis quantitativas?
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Como as variáveis qualitativas podem ser subdivididas?
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Julgue se o item a seguir está certo ou errado. — Caso uma empresa decida classificar seus funcionários com base no grau de escolaridade que
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Julgue se o item a seguir está certo ou errado. — No tocante a variáveis estatísticas, a utilização da variável "cor dos olhos" para classif
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Qual é a classificação da variável "CEP"?
+- SEFAZ GO - Auditor Fiscal > Raciocínio Lógico, Matemática Financeira e · Como a variável "classe econômica das famílias" pode ser classificada?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Quais frases não são consideradas proposições? (5)
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · O que é uma proposição simples?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Em relação aos conectivos lógicos, o que se entende por conjunção?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Em relação aos conectivos lógicos, o que se entende por bicondicional?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Como fazer a negação de uma conjunção?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Como fazer a negação de uma disjunção inclusiva?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Como fazer a negação de uma bicondicional?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Como fazer a negação de uma disjunção exclusiva?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Quais são as possíveis equivalências de uma condicional?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Qual é a equivalência da bicondicional?
+- Super Combo - Flashcards ANKI > 06 - Raciocínio Lógico · Qual é a equivalência da disjunção exclusiva?
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Julgue se o item a seguir está certo ou errado. — o conjunto {-4, -2, -1, +1, +2, +4} representa o conjunto
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Julgue se o item a seguir está certo ou errado. — o conjunto de todos os múltiplos inteiros do número 4 é i
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Julgue se o item a seguir está certo ou errado. — o elemento simétrico da adição de números inteiros é o nú
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — Sabe-se que x e y são números inteiros. Nessas condições e considerando as op
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — Sabe-se que x e y são números inteiros. Nessas condições e considerando as op
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — Sabe-se que x e y são números inteiros. Nessas condições e considerando as op
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — Sabe-se que x e y são números inteiros. Nessas condições e considerando as op
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — Sabe-se que x e y são números inteiros. Nessas condições e considerando as op
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2024 — Uma caixa d´agua com capacidade para 1000 litros está totalmente cheia. Uma pessoa pega dessa caixa 1/4 dessa
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2024 — Um pacote de farinha tem 500 g (gramas). Se João, para fazer um bolo, gastou 1/2 pacote, então ele gastou o e
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Uma estante contém 30 livros de romance, 20 livros de biografias e 15 livros de ficção
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Maria comprou uma garrafa de 500 ml de xarope para gripe. Ela utilizou 3/10 do xarope 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Em uma cidade, um bairro específico possui 1.200 habitantes. Sabe-se que 750 pessoas s
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (SEC BA) - 2023 — Ubirajara saiu para caçar e levou com ele um arco e 25 flechas. Como ele é um bom caçador usou apenas 1
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (SEC BA) - 2023 — A fração que a área hachurada da figura abaixo representa é: — A) 8/16 — B) 9/16 — C) 7/16 — D) 6/16 — 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Advogado (EBSERH) - 2023 — Uma pizza foi cortada em 8 partes iguais. Duas pessoas comeram 1/4 da pizza cada uma. Assinale a alterna
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Técnico (EBSERH) - 2023 — Se uma pizza foi dividida em oito partes iguais e duas dessas partes forem comidas, assinale a alternativ
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Supervisor de Coleta e Qualidade (IBGE) - 2023 — Uma sala de aula possui um total de 30 alunos, dos quais 18 são meninos. Portanto,
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Paulo recebeu seu 13º salário no valor de R$ 1.800,00 e dividiu aos seus 3 filhos de forma diretamente prop
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Mobilidade Urbana Júnior (EMDEC) - 2019 — Um restaurante opera com duas modalidades de preços. Cobra R$ 5,00 cada 100 gra
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Auxiliar da Perícia Oficial (PCie PR) - 2017 — José tem três filhas, Ana de 15 anos, Alice de 20 anos e Andressa de 25 anos.
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Uma máquina pode produzir 25 peças em uma hora de trabalho. — Podemos dizer que em 12 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Em um hospital, quatro médicos atendem, em média, 54 pacientes por dia. — Considerando
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Em uma escola, 120 alunos consomem 15 litros de suco durante o intervalo. Se a escola 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2023 — Um homem gasta 2 hora e meia para chegar ao trabalho. Em minutos ele gasta___________ nesse percurso. — Assin
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2021 — Ana viajou com seu carro a uma velocidade média de 60 km/h durante 6 horas. Se a velocidade média do carro 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Analista de Previdência e Assistência à Saúde (AMPASS) - 2024 — Em uma indústria, 120 operários trabalham de manhã, 130 trabalham à
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Uma loja vende uma de suas camisetas por R$ 85,00 cada e já com desconto de 15% do val
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Um agricultor plantou uma área retangular de terra com laranjeiras. Ele plantou 8 file
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Em uma cidade, há duas empresas, A e B, que oferecem serviços de entrega de alimentos.
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Administrador (UFPB) - 2023 — Paulo gastou 40% de 60% do valor que recebeu de indenização trabalhista e ainda lhe restou R$ 1.140,0
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (SEED PR) - 2023 — Atualmente, uma empresa consome y litros de gasolina por dia. Devido um reajuste nos preços, haverá um
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Paulo foi a uma loja e pagou R$ 238,00 por um produto, já incluso 15% de desconto sobre o
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — João é um taxista que cobra R$ 2,50 pela bandeirada (taxa fixa) e mais R$ 1,20 por qui
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Monitor (MGS) - 2022 — Uma caixa d’água com capacidade para 3000 litros de água está completamente cheia. No fundo da caixa há um r
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Almoxarife (MGS) - 2024 — Um pacote de açúcar contém 1,2 kg. Se Joana precisa de 400 gramas de açúcar para fazer um bolo, após ela 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Advogado (IMBEL) - 2024 — A soma 4 mm² + 1,3 cm² é igual a: — A) 1,34 cm² — B) 0,134 cm² — C) 0,0134 cm² — D) 13,4 cm² — E) 134 cm²
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Um recipiente possui 600 ml de suco de laranja. — Ao servir o suco em copos de volumes
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — O valor de 88 segundos equivale a: — A) 2 min e 18 s — B) 1 min e 10 s — C) 1 min e 28
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Uma atleta percorreu um percurso em exatos 1h e 22 min. — Se ela tivesse feito um temp
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Sabemos que a medida de uma polegada equivale a 2,54 cm. — Sendo assim, a medida de 5 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Um pacote de farinha de trigo tem uma massa de 3,5 kg. Você vai precisar de 1,3 kg par
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente de Apoio Operacional (IMBEL) - 2024 — Em uma balança foi colocado um saco de arroz de 1,5 kg e outro com 750 g. — A marcação
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar Técnico Industrial (IMBEL) - 2024 — Para encher somente 3/5 de um tonel com capacidade de 50 litros, foram utilizadas algu
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (SEC BA) - 2023 — Um lutador de boxe, alguns dias antes da luta estava com uma massa corporal de 78 kg, mas a categoria e
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Assistente Administrativo (MGS) - 2023 — Utilizando do Raciocínio Lógico-Matemático, resolva a seguinte questão: "No centro, gastei
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2023 — Joana trabalha em uma loja e faltam 105 dias para suas férias, portanto ela trabalhará ______ semanas até sua
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Porteiro (MGS) - 2023 — Um galão de leite tem capacidade de 3 litros. Assinale a alternativa que apresenta quantos copos de 200 ml 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Porteiro (MGS) - 2023 — Uma garrafa de refrigerante tem 600 ml. Supondo que você beba um terço dessa garrafa. Assinale a alternativ
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador (MGS) - 2023 — Sabemos que 1 L (litro) equivale a 1000 ml (mililitros). Em um recipiente de plástico de 435 ml podemos diz
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador (MGS) - 2023 — João está construindo uma prateleira para sua sala de estar e precisa calcular as dimensões em centímetros.
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Coordenador Censitário de Área (IBGE) - 2022 — A distância, em linha reta, do escritório utilizado por um coordenador censitário at
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Censitário (IBGE) - 2022 — Ao realizar o censo numa região, o agente verificou que percorreu, em um dia, a distância de 4,8 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Uma receita de bolo industrial diz que ele fica pronto em 90 minutos. Esse mesmo tempo medido em horas, equ
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Almoxarife (MGS) - 2022 — Ao fechar o caixa num supermercado, Maria verificou que havia 17 notas de 2 reais, 23 notas de 5 reais, 3
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Porteiro (MGS) - 2022 — Uma padaria vende suco natural de goiaba em pequenas garrafas de 350 ml. Se uma pessoa compra 11 garrafas d
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2022 — Ana Paula foi prestar um concurso e iniciou a prova às 13 horas e 17 minutos e terminou às 16 horas e 10 minu
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Joana trabalhou em certo dia um total de 212 minutos na parte da manhã e um total de 178 minutos na parte d
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2022 — Marcia chegou ao trabalho em certo dia às 7 horas e 13 minutos e saiu às 14 horas e 7 minutos. Nessas condiçõ
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador de Máquinas e Equipamentos (Pref Dourados) - 2022 — Uma panificadora necessita de 2670 gramas de açúcar para uma determina
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador de Máquinas e Equipamentos (Pref Dourados) - 2022 — Um pacote de arroz de 5 kg (quilogramas) é suficiente para preparar 25
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2021 — Considerando D como sendo o total de divisores inteiros não negativos do número 18 e M o total de múltiplos
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Um administrador de um cartório verificou que Ana faz atendimento de cada cliente de 15 em 15 minutos, Beat
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Um carpinteiro possui duas tábuas cujas medidas são 48 cm e 72 cm e quer dividi-las em pedaços iguais, cuja
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (SEC BA) - 2023 — Os divisores positivos do número 6, se somados geram o número: — A) 16 — B) 11 — C) 15 — D) 10 — E) 12
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Oficial de Manutenção Júnior (EMDEC) - 2019 — Três amigos de infância costumam voltar à cidade natal em intervalos regulares distin
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Soldado (PM SE) - 2018 — Um comerciante vende balas em pacotinhos, sempre com a mesma quantidade. Ao fazer isso, percebeu que dentr
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Condutor de Veículos (CM Araraquara) - 2018 — Os veículos de uma empresa serão realocados entre as diferentes filiais. Dispõem-se d
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Assistente de Saneamento (EMBASA) - 2017 — Um marceneiro possui duas barras de ferro, uma com 1,40 metros de comprimento e outra co
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Assistente de Saneamento (EMBASA) - 2017 — Considerando A o MDC (maior divisor comum) entre os números 24 e 60 e B o MMC (menor múl
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor (Pref Petrópolis) - 2015 — Ao calcular a divisibilidade, é correto afirmar que 52 é múltiplo de 4. Assinale a alternativa
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Motorista (Franca) - 2012 — O mdc (máximo divisor comum) e o mmc (mínimo múltiplo comum) entre os números 20 e 24 são, respectivame
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Motorista (Franca) - 2012 — Paulo foi ao médico, e este lhe receitou três comprimidos: o 1° a cada 2 horas, o 2° a cada 3 horas e o
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxliar Técnico Industrial (IMBEL) - 2024 — Um tanque possui 3/4 de sua capacidade preenchida com água. Se 2/3 da água é retirada d
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente (MGS) - 2023 — Assinale a alternativa que apresenta a forma decimal da fração 1/10. — A) 1,001 — B) 0,1 — C) 1,0 — D) 10,1
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Porteiro (MGS) - 2023 — Uma pizza de mussarela foi dividida em 8 pedaços. Você comeu 3/8 e seu amigo comeu 2/8, assinale a alternat
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador (MGS) - 2023 — Em uma loja de doces, uma caixa de chocolates possui 24 bombons. Joana comprou 3/4 da caixa de chocolates, 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2023 — Joana comprou uma caixa contendo 30 bombons. Sabe-se que ela já comeu 1/3 deles. A quantidade de bombons qu
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Gustavo gasta 1/8 do salário que recebe com alimentação e 3/4 com moradia. Após pagar essas dívidas ainda l
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Almoxarife (MGS) - 2022 — Numa escola 504 alunos representam 3/5 de todos os alunos matriculados. Desse modo, o número que represen
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Operador de Máquinas e Equipamentos (Pref Dourados) - 2022 — Dona Maria irá fazer uma festa para os netos. Ela está montando sanduí
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Coordenador Censitário de Área (IBGE) - 2022 — Um coordenador verificou que 68% da operação censitária já estava concluída, faltand
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Agente Censitário (IBGE) - 2022 — Um agente censitário visitou 25% dos locais necessários para completar sua atribuição. Se ainda f
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Especialista de Fomento (AFEAM) - 2022 — Uma loja de brinquedos vende o produto B a R$ Y. Após um aumento de 12% no preço de venda,
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Monitor (MGS) - 2022 — Um restaurante aumentou o número de funcionários que antes era 80 e agora passou a ser 100. Assinale a alter
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Em uma agência bancária o número de funcionário caiu de 350 para 280. Em relação ao número inicial de funci
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2022 — Num certo dia o Sr. Robson responsável por uma empresa de inspeção veicular identificou que dos 50 veículos
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor da Carreira de Magistério da Educação Básica (SEED RR) - 2021 — Sabe-se que a concentração de glicose é de 3% num frasco 
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor da Carreira de Magistério da Educação Básica (SEED RR) - 2021 — Um pacote de viagem custa R$ 3.500,00, já incluído o valo
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Professor de Educação Básica I (Pref Vinhedo) - 2019 — No começo de um trimestre, um produto em uma loja tinha um preço P1. Em segu
+- Super Combo - Flashcards ANKI > 05 - Matemática · ➢ IBFC - Auxiliar (MGS) - 2019 — Sabendo que 40% do preço de um televisor custa R$ 960,00, então o valor do televisor com 10% de desconto é 
+
+## Administrativo (279)
+
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou re
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Só por lei se pode sujeitar a exame psicotécnico a habilitação de candidato a cargo público.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É inconstitucional a vinculação do reajuste de vencimentos de servidores estaduais ou municipais a índices federais de correção monetária.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O direito ao auxílio-alimentação não se estende aos servidores inativos.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Não cabe ao Poder Judiciário, que não tem função legislativa, aumentar vencimentos de servidores públicos sob o fundamento de isonomia.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · São imprescritíveis as ações indenizatórias por danos morais e materiais decorrentes de atos de perseguição política com violação de direito
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de processo administrativo disciplinar
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A portaria de instauração do processo administrativo disciplinar prescinde da exposição detalhada dos fatos a serem apurados.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · No processo administrativo para imposição de multa de trânsito, são necessárias as notificações da autuação e da aplicação da pena decorrent
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Os registros de propriedade particular de imóveis situados em terrenos de marinha não são oponíveis à União.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O estágio probatório não protege o funcionário contra a extinção do cargo.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · À falta de lei, funcionário em disponibilidade não pode exigir, judicialmente, o seu aproveitamento, que fica subordinado ao critério de con
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É inconstitucional a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É possível cumular a indenização do dano moral com a reparação econômica da Lei n. 10.559/2002 (Lei da Anistia Política).
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A Câmara de Vereadores não possui personalidade jurídica, apenas personalidade judiciária, somente podendo demandar em juízo para defender o
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O portador de visão monocular tem direito de concorrer, em concurso público, às vagas reservadas aos deficientes.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O portador de surdez unilateral não se qualifica como pessoa com deficiência para o fim de disputar as vagas reservadas em concursos público
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É inconstitucional toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público destinado ao
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Diretor de sociedade de economia mista pode ser destituído no curso do mandato.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O diploma ou habilitação legal para o exercício do cargo deve ser exigido na posse e não na inscrição para o concurso público.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O limite de idade para a inscrição em concurso público só se legitima quando possa ser justificado pela natureza das atribuições do cargo a 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É inconstitucional o veto não motivado à participação de candidato a concurso público.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Dentro do prazo de validade do concurso, o candidato aprovado tem direito à nomeação, quando o cargo for preenchido sem observância da class
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A nomeação de funcionário sem concurso pode ser desfeita antes da posse.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O cálculo de gratificações e outras vantagens do servidor público não incide sobre o abono utilizado para se atingir o salário mínimo.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Salvo nos casos previstos na Constituição, o salário mínimo não pode ser usado como indexador de base de cálculo de vantagem de servidor púb
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Não ofende a Constituição a correção monetária no pagamento com atraso dos vencimentos dos servidores públicos.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Reitor de universidade não é livremente demissível pelo presidente da república durante o prazo de sua investidura.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela lei vigente ao tempo em que o militar, ou o servidor civil
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Servidor vitalício está sujeito à aposentadoria compulsória, em razão da idade.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Reconhecido o desvio de função, o servidor faz jus às diferenças salariais decorrentes.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A prescrição das prestações anteriores ao período previsto em lei não ocorre, quando não tiver sido negado, antes daquele prazo, o próprio d
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, quando não tiver sido negado o próprio direito recl
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É inadmissível segunda punição de servidor público, baseada no mesmo processo em que se fundou a primeira.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O pagamento da multa por infração de trânsito não inibe a discussão judicial do débito.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Os bancos comerciais não estão sujeitos a registro nos Conselhos Regionais de Economia.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Não pode ocorrer ou permanecer a inscrição do município em cadastros restritivos fundada em irregularidades na gestão anterior quando, na ge
+- 02. Direito Administrativo > 01. Conceitos, Princípios e Fontes do Dir · O item abaixo está — certo ou errado? — O ordenamento jurídico brasileiro adotou o sistema administrativo — inglês.
+- 02. Direito Administrativo > 03. Atos Administrativos · O item abaixo está certo ou errado? — Conforme — a teoria dos motivos determinantes, o ato administrativo torna-se nulo se — inexistentes ou
+- 02. Direito Administrativo > 03. Atos Administrativos · Em quais vícios será admitida a convalidação do ato — administrativo ?
+- 02. Direito Administrativo > 03. Atos Administrativos · O item abaixo está certo ou errado? — Admite-se — a convalidação quando há vício na competência, em qualquer caso.
+- 02. Direito Administrativo > 03. Atos Administrativos · A ratificação é quando o ato administrativo é convalidado pela mesma autoridade — que praticou o ato.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · A Administração pode submeter a licitação a prévia consulta pública.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — No processo de licitação, poderá ser estabelecida margem de preferência para bens manufaturados e serv
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — No processo de licitação, poderá ser estabelecida margem de preferência para bens reciclados, recicláv
+- 02. Direito Administrativo > 03. Atos Administrativos · Quais são os atos enunciativos?
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · Os casos de licitação dispensável estão previstos em rol taxativo.
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · O item abaixo está certo ou errado? — Os órgãos públicos superiores gozam de autonomia administrativa ou — financeira.
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · Os — órgãos superiores são dotados de competências — diretivas ou decisórias.
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · Ensino, — pesquisa científica, desenvolvimento tecnológico, proteção e preservação do — meio ambiente, cultura e saúde são áreas de atuação 
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · As áreas de atuação das organizações — sociais são taxativas. Quais estão faltando? — 1 - — Pesquisa Científica — 2 - [...] — 3 - — Cultura 
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · As áreas de atuação das organizações — sociais são taxativas. Quais estão faltando? — 1 - [...] — 2 - — Ensino — 3 - — Cultura — 4 - [...] —
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · As áreas de atuação das organizações — sociais são taxativas. Quais estão faltando? — 1 - — Pesquisa Científica — 2 - — Ensino — 3 - [...] —
+- 02. Direito Administrativo > 04. Organização da Administração Pública  · O item abaixo está certo ou — errado? — As — entidades do chamado "Sistema S", como SESI, SESC, SENAI e SEBRAE são — exemplos de serviços so
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · Como é chamada uma licitação que não surjam interessados?
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · Como é chamada uma licitação na qual não sejam apresentadas propostas válidas?
+- 02. Direito Administrativo > 05. Serviços Públicos · O item abaixo está certo ou errado? — É admitida a subconcessão, independentemente de autorização pelo poder concedente.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · É da competência exclusiva do Congresso Nacional apreciar os relatórios sobre a execução dos planos de governo.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · É da competência exclusiva do Congresso Nacional escolher dois terços dos membros do Tribunal de Contas da União.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · O item abaixo está certo ou errado? — É imprescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · O item abaixo está certo ou errado? — As decisões do Tribunal de que resulte imputação de débito ou multa não terão — eficácia de título exe
+- 02. Direito Administrativo > 07. Controle da Administração Pública · A representação é o meio para denunciar irregularidades feitas na própria administração.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · A reclamação é o meio para interpor recurso contra decisão administrativa que afetam direitos ou interesses legítimos do interessado.
+- 02. Direito Administrativo > 07. Controle da Administração Pública · O item abaixo está certo ou errado? — É constitucional — a exigência de depósito ou arrolamento prévios de dinheiro ou bens para — admissibi
+- 02. Direito Administrativo > 08. Bens Públicos · O item abaixo está certo ou errado? — As terras tradicionalmente ocupadas pelos índios pertencem aos estados.
+- 02. Direito Administrativo > 08. Bens Públicos · O item abaixo está certo ou errado? — Os recursos minerais, inclusive os do subsolo, pertencem ao município nos quais estejam localizados.
+- 02. Direito Administrativo > 08. Bens Públicos · O item abaixo está certo ou errado? — Ilhas oceânicas e costeiras, inclusive as que sejam sede de Municípios, são bens da União.
+- 02. Direito Administrativo > 08. Bens Públicos · Terrenos de marinha e seus acrescidos são bens da União.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · As entidades qualificadas como organizações sociais são declaradas como entidades de interesse social e utilidade pública, para todos os efe
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · São cláusulas necessárias do protocolo de intenções as que estabeleçam a autorização para a gestão associada de serviços públicos, explicita
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — Salvo nos casos previstos na Constituição, o salário-mínimo não pode ser — usado como indexador de bas
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — Salvo nos casos previstos na Constituição, o salário-mínimo não pode ser substituído por decisão judic
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — Viola a Constituição o estabelecimento de remuneração inferior ao — salário-mínimo para as praças pres
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — O cálculo de gratificações e outras vantagens do servidor público incide sobre o abono utilizado para 
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — É constitucional a vinculação do reajuste de vencimentos de — servidores estaduais ou municipais a índ
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — Por meio de decreto se pode sujeitar a exame psicotécnico a habilitação de candidato a cargo público.
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — O direito ao auxílio-alimentação se estende aos servidores inativos.
+- Jurisprudência de Direito Administrativo > 02. Súmulas · A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos.
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — É admissível, por ato administrativo, restringir, em razão da idade, inscrição em concurso para cargo 
+- Jurisprudência de Direito Administrativo > 02. Súmulas · O item abaixo está certo ou errado? — Cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob fundamento de isonomia.
+- Jurisprudência de Direito Administrativo > 02. Súmulas · É ilegítima a exigência de depósito prévio para admissibilidade de recurso administrativo.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — A União não é parte legítima para figurar no polo passivo das ações em que Estado-membro impugna inscr
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — O Município não poderá obter certidão positiva de débitos com efeito de negativa quando a Câmara Munic
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É constitucional a Lei Complementar nº 179/2021, que definiu os objetivos e conferiu autonomia ao Banco Central do Brasil, além de ter trata
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · Cabe ADPF contra Edital de Leilão sob o argumento de que ele teria — violado o princípio da separação de poderes, a reserva do Poder — Legis
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · As fundações públicas de direito privado não fazem jus à isenção das — custas processuais.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — A isenção das custas processuais somente se aplica para as entidades com personalidade de direito públ
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Submetem-se ao regime de precatório as empresas públicas dotadas de personalidade jurídica de direito 
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É constitucional a constituição de fundação pública de direito privado para a prestação de serviço público de saúde.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É inconstitucional a suspensão do exercício profissional em razão do inadimplemento de anuidades devidas à entidade de classe.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · As entidades dos serviços sociais autônomos não possuem legitimidade passiva nas ações judiciais em que se discute a relação jurídico-tribut
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · Os serviços sociais autônomos gozam de imunidade tributária.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · Em regra, os conselhos profissionais gozam das prerrogativas processuais da Fazenda Pública.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · Em regra, não cabe ao Poder Judiciário anular cláusula de contrato de concessão de serviço público que autoriza o reajuste de tarifa telefôn
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — A portaria interministerial editada pelos Ministérios da Educação e do Planejamento demanda a manifest
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É legal a imposição — de limitação métrica ao funcionamento de rádios comunitárias por meio de ato — r
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Não é possível a manutenção de quiosques e trailers instalados sobre calçadas sem a regular aprovação 
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Salvo situações excepcionais, devidamente comprovadas, o — implemento de transporte público coletivo p
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Código de Trânsito Brasileiro (CTB) pode exigir a quitação do pagamento dos tributos, encargos — e mul
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É devida a cobrança promovida por concessionária de rodovia, em face de autarquia prestadora de serviç
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É inconstitucional a transferência da concessão e do controle societário das concessionárias de serviç
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — As concessionárias de serviço público não poderão cobrar pela utilização de faixas de domínio por outr
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É vedada a contratação dos Correios para prestação de serviços de logística sem licitação.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Sociedade empresária em recuperação judicial pode participar de licitação, desde que demonstre, na fas
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É possível a cobrança da tarifa de esgotamento sanitário ainda que não haja o cumprimento de todas as 
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É inconstitucional lei estadual que exija Certidão negativa de Violação aos Direitos do Consumidor dos interessados em participar de licitaç
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Pertence à União os terrenos de marinha situados em ilha costeira que seja sede de Município.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · As terras devolutas pertencem, em regra, aos Estados.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · A requisição administrativa não pode se voltar contra bem ou serviço de outro ente federativo.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É possível o compartilhamento, para outros órgãos e autoridades públicas, das provas obtidas no acordo de leniência.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Médico de hospital conveniado com o SUS que cobra do paciente por uma cirurgia que já foi paga pelo pl
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Sociedade empresária em recuperação judicial não pode participar de licitação.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — O implemento de transporte público coletivo não pressupõe prévia licitação.
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · Qual é o Princípio legitima a obteção de certidão positiva por Município cuja Camara Municipal está em débitos com a Fazenda Nacional?
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · É possível ao Município obter certidão positiva de débitos com efeito de negativa quando a Câmara Municipal do mesmo ente possui débitos com
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · No regime de transparência brasileiro, é dever do Estado demonstrar razões ainda mais fortes para rejeitar o atendimento ao dever de transpa
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · A qual ente federativo pertecem, em regra, as terras devolutas?
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · As terras devolutas indispensáveis à preservação ambiental são propriedade de qual ente federativo?
+- Jurisprudência de Direito Administrativo > 01. Informativos (por tema) · O item abaixo está certo ou errado? — As terras devolutas pertencem exclusivamente aos Estados-membros.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — A repactuação poderá ser dividida em tantas parcelas quantas forem necessárias.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — A repactuação poderá ser dividida em no máximo 24 parcelas.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — A repactuação poderá ser dividida em no máximo 36 parcelas.
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — O contrato cujo instrumento tenha sido assinado antes da entrada em vigor desta Lei continuará a ser r
+- 02. Direito Administrativo > 10. Nova Lei de Licitações (Lei Federal n · O item abaixo está certo ou errado? — O contrato cujo instrumento tenha sido assinado antes da entrada em vigor desta Lei passará a ser regi
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que caracteriza uma entidade política?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Como são classificados os órgãos públicos quanto à atuação funcional?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que são órgãos simples ou unitários?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que são órgãos singulares ou unipessoais?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que são órgãos colegiados ou pluripessoais?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que são órgãos subalternos?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Quais são as prerrogativas das autarquias?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Qual é o objeto das fundações?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que se entende por contrato de gestão?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · São assegurados às organizações sociais os créditos previstos no orçamento e as respectivas liberações financeiras, de acordo com o cronogra
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · É facultado ao Poder Executivo a cessão especial de servidor para as organizações sociais, com ônus para a origem.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Em quais casos poderá ocorrer a desqualificação da entidade como organização social?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A desqualificação da entidade como organização social importará reversão dos bens permitidos e dos valores entregues à utilização da organiz
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Poderá ser adicionada aos créditos orçamentários destinados ao custeio do contrato de gestão parcela de recursos para compensar desligamento
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que representa o Governo Soberano?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que caracteriza o Sistema inglês ou de jurisdição única?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · Quais são as formas possíveis de se realizar a convalidação de um ato administrativo?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que justifica a cassação de um ato administrativo?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · O que diz a teoria dos motivos determinantes?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · A teoria dos motivos determinantes é aplicável aos casos de motivação não obrigatória?
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · A dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor público, s
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · O servidor público não poderá jamais desprezar o elemento ético de sua conduta. Assim, não terá que decidir somente entre o legal e o ilegal
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ exercer suas atribuições com rapidez, perfeição e rendimento, pondo fim ou procurando prio
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ ser probo, reto, leal e justo, demonstrando toda a integridade do seu caráter, escolhendo 
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ ser cortês, ter urbanidade, disponibilidade e atenção, respeitando a capacidade e as limit
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ resistir a todas as pressões de superiores hierárquicos, de contratantes, interessados e o
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ ser assíduo e frequente ao serviço, na certeza de que sua ausência provoca danos ao trabal
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · São deveres fundamentais do servidor público: — ➢ cumprir, de acordo com as normas do serviço e as instruções superiores, as tarefas de seu 
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · É vedado ao servidor público: — ➢ permitir que perseguições, simpatias, antipatias, caprichos, paixões ou interesses de ordem pessoal interf
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · É vedado ao servidor público: — ➢ pleitear, solicitar, provocar, sugerir ou receber qualquer tipo de ajuda financeira, gratificação, prêmio,
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · A pena aplicável ao servidor público pela Comissão de Ética é a de censura e sua fundamentação constará do respectivo parecer, assinado por 
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · A remuneração do servidor público é custeada pelos tributos pagos direta ou indiretamente por todos, até por ele próprio, e por isso se exig
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · A função pública deve ser tida como exercício profissional e, portanto, se integra na vida particular de cada servidor público. Assim, os fa
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · Toda pessoa tem direito à verdade. O servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses da própria pessoa interessa
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · A cortesia, a boa vontade, o cuidado e o tempo dedicados ao serviço público caracterizam o esforço pela disciplina. Tratar mal uma pessoa qu
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · Deixar o servidor público qualquer pessoa à espera de solução que compete ao setor em que exerça suas funções, permitindo a formação de long
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · O servidor deve prestar toda a sua atenção às ordens legais de seus superiores, velando atentamente por seu cumprimento, e, assim, evitando 
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · Toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, o que quase sempre conduz à d
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · O servidor que trabalha em harmonia com a estrutura organizacional, respeitando seus colegas e cada concidadão, colabora e de todos pode rec
+- Super Combo - Flashcards ANKI > 65 - Decreto 1.171/1994 - Ética no Set · À Comissão de Ética incumbe fornecer, aos organismos encarregados da execução do quadro de carreira dos servidores, os registros sobre sua c
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · De acordo com o DL 200/67, no que consiste a Administração Direta?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · De acordo com o DL 200/67, a ação governamental compreenderá a elaboração e atualização de quais instrumentos básicos?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · De que forma a coordenação será exercida?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Os órgãos que operam na mesma área geográfica serão submetidos à coordenação com qual objetivo?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Quando ficar demonstrada a inviabilidade de celebração de convênio com os órgãos estaduais e municipais que exerçam atividades idênticas, qu
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A quem compete elaborar os programas gerais, setoriais e regionais de duração plurianual?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A quem compete a aprovação dos planos e programas gerais, setoriais e regionais?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A quem compete orientar e dirigir a elaboração do programa setorial e regional correspondente a cada Ministério?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A quem compete auxiliar diretamente o Presidente da República na coordenação, revisão e consolidação dos programas setoriais e regionais e n
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Em cada ano, será elaborado um orçamento-programa, que pormenorizará a etapa do programa plurianual a ser realizada no exercício seguinte e 
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Quais recursos serão considerados na elaboração do orçamento-programa?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Toda atividade deverá ajustar-se à programação governamental e ao orçamento-programa.
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · Os compromissos financeiros só poderão ser assumidos em consonância com a programação financeira de desembolso.
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Assegurar a observância da legislaç
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Promover a execução dos programas d
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Coordenar as atividades dos órgãos 
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Avaliar o comportamento administrat
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Proteger a administração dos órgãos
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Fortalecer o sistema do mérito.
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Acompanhar os custos globais dos pr
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · A supervisão ministerial tem por principais objetivos, na área de competência do Ministro de Estado: — ➢ Fornecer ao órgão próprio do Minist
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · No que se refere à Administração Indireta, o que a supervisão ministerial deverá assegurar, essencialmente?
+- Super Combo - Flashcards ANKI > 70 - Decreto-Lei 200/1967 - Organizaçã · De que forma a supervisão ministerial é exercida?
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Sobre o que a Lei 14.129/2021 dispõe?
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · São princípios e diretrizes do Governo Digital e da eficiência pública: — ➢ a desburocratização, a modernização, o fortalecimento e a simpli
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · São princípios e diretrizes do Governo Digital e da eficiência pública: — ➢ a simplificação dos procedimentos de solicitação, oferta e acomp
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · São princípios e diretrizes do Governo Digital e da eficiência pública: — ➢ a interoperabilidade de sistemas e a promoção de dados abertos;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · São princípios e diretrizes do Governo Digital e da eficiência pública: — ➢ a acessibilidade da pessoa com deficiência ou com mobilidade red
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · São princípios e diretrizes do Governo Digital e da eficiência pública: — ➢ o tratamento adequado a idosos, nos termos do Estatuto do Idoso;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · O que se considera dado acessível ao público?
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · O que se considera formato aberto?
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As Plataformas de Governo Digital deverão ter, pelo menos, quais funcionalidades?
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Fica estabelecido o número de inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro Nacional da Pessoa Jurídica (CNPJ) como número s
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Na promoção da transparência ativa de dados, o poder público deverá observar os seguintes requisitos: — ➢ garantia de acesso irrestrito aos 
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Na promoção da transparência ativa de dados, o poder público deverá observar os seguintes requisitos: — ➢ permissão irrestrita de uso de bas
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Na promoção da transparência ativa de dados, o poder público deverá observar os seguintes requisitos: — ➢ completude de bases de dados, as q
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Na promoção da transparência ativa de dados, o poder público deverá observar os seguintes requisitos: — ➢ fomento ao desenvolvimento de nova
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os órgãos e as entidades referidos na Lei 14.129/2021, mediante opção do usuário, poderão realizar todas as comunicações, as notificações e 
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · O administrado poderá, a qualquer momento e independentemente de fundamentação, optar pelo fim das comunicações, das notificações e das inti
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As ferramentas usadas para os atos realizados em meio eletrônico: — ➢ disporão de meios que permitam comprovar a autoria das comunicações, d
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As ferramentas usadas para os atos realizados em meio eletrônico: — ➢ terão meios de comprovação de emissão e de recebimento, ainda que não 
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As ferramentas usadas para os atos realizados em meio eletrônico: — ➢ poderão ser utilizadas mesmo que legislação especial preveja apenas as
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As ferramentas usadas para os atos realizados em meio eletrônico: — ➢ serão passíveis de auditoria;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · As ferramentas usadas para os atos realizados em meio eletrônico: — ➢ conservarão os dados de envio e de recebimento por, pelo menos, 5 (cin
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os entes públicos poderão instituir laboratórios de inovação, abertos à participação e à colaboração da sociedade.
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ colaboração interinstitucional e com a sociedade;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ promoção e experimentação de tecnologias abertas e livres;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ uso de práticas de desenvolvimento e prototipação de softwares e de métodos ágeis par
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ foco na sociedade e no cidadão;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ fomento à participação social e à transparência pública;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ incentivo à inovação;
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ apoio ao empreendedorismo inovador e fomento a ecossistema de inovação tecnológica di
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ apoio a políticas públicas orientadas por dados e com base em evidências, a fim de su
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ estímulo à participação de servidores, de estagiários e de colaboradores em suas ativ
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · Os laboratórios de inovação terão como diretrizes: — ➢ difusão de conhecimento no âmbito da administração pública.
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · O acesso e a conexão para o uso de serviços públicos poderão ser garantidos total ou parcialmente pelo governo, com o objetivo de:
+- Super Combo - Flashcards ANKI > 49 - Lei 14.129/2021 - Governo Digital · A Lei 14.129/2021 entrou em vigor após que prazo, no caso da União?
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — O Estatuto dos Funcionários Públicos Civis do Estado de São Paulo prevê, a respeit
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — O Estatuto dos Funcionários Públicos Civis do Estado de São Paulo prevê, a respeit
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — O Estatuto dos Funcionários Públicos Civis do Estado de São Paulo prevê, a respeit
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2017 — Escrevente Técnico Judiciário apresenta recurso de multa de trânsito, recebida por
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2015 — Escrivão-Diretor da 1a Vara Cível da Comarca X determina que Escrevente Técnico Ju
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Nos casos de indenização à Fazenda Estadual, o funcionário será obrigado a repor a
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito das penas disciplinares, de acordo com a Lei no 10.261/68, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito das penas disciplinares, de acordo com a Lei no 10.261/68, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito das penas disciplinares, de acordo com a Lei no 10.261/68, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito das penas disciplinares, de acordo com a Lei no 10.261/68, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — Considere que Mário é oficial administrativo e trabalha no atendimento ao público.
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — Considere que João é servidor público vinculado ao Tribunal de Justiça de São Paul
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito da extinção da punibilidade da pena disciplinar pela prescrição, com ba
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito da extinção da punibilidade da pena disciplinar pela prescrição, com ba
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito da extinção da punibilidade da pena disciplinar pela prescrição, com ba
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito da extinção da punibilidade da pena disciplinar pela prescrição, com ba
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — A respeito da extinção da punibilidade da pena disciplinar pela prescrição, com ba
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — Caso a apuração de infrações disciplinares seja feita por processo disciplinar, de
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — De acordo com a Lei nº 10.261/68, o processo disciplinar será concluído, em regra,
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2021 — Considerando o disposto no Estatuto dos Funcionários Públicos Civis do Estado de S
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Nos termos da Lei nº 10.261/1968, quanto ao procedimento disciplinar, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Nos termos da Lei nº 10.261/1968, quanto ao procedimento disciplinar, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Nos termos da Lei nº 10.261/1968, quanto ao procedimento disciplinar, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Nos termos da Lei nº 10.261/1968, quanto ao procedimento disciplinar, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Nos termos da Lei nº 10.261/1968, quanto ao procedimento disciplinar, julgue o ite
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Sobre o direito de petição, julgue o item a seguir. — A Administração poderá recus
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Sobre o direito de petição, julgue o item a seguir. — Se o agente público se recus
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Sobre o direito de petição, julgue o item a seguir. — É direito assegurado a qualq
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Nos termos do que dispõe a Lei n.º 10.261/68, ao funcionário público é proibido — 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Nos termos do que dispõe a Lei n.º 10.261/68, ao funcionário público é proibido — 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Nos termos do que dispõe a Lei n.º 10.261/68, ao funcionário público é proibido — 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — De acordo com o que dispõe a Lei n.º 10.261/68, é proibido ao funcionário público 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — De acordo com o que dispõe a Lei n.º 10.261/68, é proibido ao funcionário público 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — De acordo com o que dispõe a Lei n.º 10.261/68, é proibido ao funcionário público 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — De acordo com o que dispõe a Lei n.º 10.261/68, é proibido ao funcionário público 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — De acordo com o que dispõe a Lei n.º 10.261/68, é proibido ao funcionário público 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — Consoante o Estatuto dos Funcionários Públicos Civis do Estado de São Paulo, será 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2013 — No tocante às penalidades previstas no Estatuto dos Funcionários Públicos Civis do
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2013 — No tocante às penalidades previstas no Estatuto dos Funcionários Públicos Civis do
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2013 — No tocante às penalidades previstas no Estatuto dos Funcionários Públicos Civis do
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Sobre a pena de suspensão prevista na Lei n.o 10.261/68, é correto afirmar que — n
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Sobre a pena de suspensão prevista na Lei n.o 10.261/68, é correto afirmar que — n
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Sobre a pena de suspensão prevista na Lei n.o 10.261/68, é correto afirmar que — s
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Sobre a pena de suspensão prevista na Lei n.o 10.261/68, é correto afirmar que — s
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2007 — Extingue-se a punibilidade pela prescrição da falta sujeita à suspensão em — A) 1 
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2017 — Determinada a instauração de sindicância ou processo administrativo, ou no seu cur
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Conforme dispõe a Lei n.o 10.261/68, quando a infração não estiver suficientemente
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2021 — A respeito das testemunhas no processo administrativo, o Estatuto dos Funcionários
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2021 — A respeito das testemunhas no processo administrativo, o Estatuto dos Funcionários
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE RS) - 2015 — A respeito dos atos administrativos, julgue o item a seguir. — A administração pú
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE BA) - 2017 — Julgue o item subsequente com relação ao controle administrativo. — É constitucion
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Analista Ministerial (MPC TCE-PA) - 2019 — No que concerne aos agentes públicos, julgue o item a seguir. — Servidor púb
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Soldado Bombeiro Militar (CBM PA) - 2024 — A respeito dos agentes públicos, é correto afirmar que os jurados, os mesári
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Assistente (CAU BR) - 2024 — Em relação aos agentes públicos, julgue o item a seguir. — Servidor público com cargo efet
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Técnico Ambiental (ICMBio) - 2022 — Acerca do conceito de ato administrativo, julgue o item a seguir. — Ato administrat
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRT 8ª Região) - 2022 — A respeito dos atos administrativos, julgue o item a seguir. — A motivação
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Técnico Fazendário (Pref Camaçari) - 2024 — É requisito do ato administrativo a — A) presunção de legitimidade. — B) fi
+- Super Combo - Flashcards ANKI > 03 - Direito Administrativo · ➢ CEBRASPE (CESPE) - Analista em Ciência e Tecnologia (CAPES) - 2024 — Julgue o item a seguir, relativo a atos administrativos. — Os element
+
+## Orçamento, Finanças e Contabilidade Pública (38)
+
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais.
+- Super Combo - Flashcards ANKI > 24 - Contabilidade Pública · Ativo biológico é o animal ou planta vivos. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 24 - Contabilidade Pública · Transformação biológica compreende o processo de crescimento, degeneração, produção e procriação que causam mudanças qualitativas e quantita
+- Super Combo - Flashcards ANKI > 24 - Contabilidade Pública · Produção agrícola corresponde ao produto obtido de ativo biológico da entidade. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 24 - Contabilidade Pública · Meta física é a quantidade de produto a ser ofertado por ação, de forma regionalizada, se for o caso, num determinado período e instituída p
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As decisões do Tribunal de Contas de que resulte imputação de débito ou multa terão eficácia de título executivo. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Os Ministros do TCU serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos: — ➢ mais de trinta e cinco (35) e menos de set
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · O TCU, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exe
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Os Ministros do TCU terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Ju
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · O auditor, quando em substituição a Ministro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuiçõ
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidade
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de 
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As Constituições Estaduais disporão sobre os Tribunais de Contas respectivos, que serão integrados por sete Conselheiros. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Os Ministros do TCU (9) serão escolhidos: — ➢ um terço (3) pelo Presidente da República, com aprovação do Senado Federal, sendo dois alterna
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Preliminar é a decisão pela qual o Relator ou o Tribunal, antes de pronunciar-se quanto ao mérito das contas, resolve: — ➢ sobrestar o julga
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Definitiva é a decisão pela qual o Tribunal julga as contas regulares, regulares com ressalva, ou irregulares. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Terminativa é a decisão pela qual o Tribunal: — ➢ ordena o trancamento das contas que forem consideradas iliquidáveis; — ➢ determina o arqui
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As contas serão julgadas irregulares, quando comprovada qualquer das seguintes ocorrências: — ➢ omissão no dever de prestar contas; — ➢ prát
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As contas serão julgadas regulares com ressalva, quando evidenciarem impropriedade ou qualquer outra falta de natureza formal de que não res
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As funções dos Tribunais de Contas incluem: — ➢ Fiscalizadora; — ➢ Judicante; — ➢ Sancionadora; — ➢ Consultiva; — ➢ Informativa; — ➢ Correti
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · A iniciativa de projetos de lei que tratem sobre a organização e o funcionamento dos Tribunais de Contas é reservada privativamente ao própr
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · O Tribunal de Contas da União efetuará o cálculo das quotas referentes aos fundos de participação dos estados (FPE) e dos municípios (FPM). 
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · A resposta à consulta tem caráter normativo e constitui prejulgamento da tese, mas não do fato ou caso concreto. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As contas serão consideradas iliquidáveis quando caso fortuito ou de força maior, comprovadamente alheio à vontade do responsável, tornar ma
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · A denúncia será apurada em caráter sigiloso, até que se comprove a sua procedência, e somente poderá ser arquivada após efetuadas as diligên
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · No resguardo dos direitos e garantias individuais, o Tribunal de Contas dará tratamento sigiloso às denúncias formuladas, até decisão defini
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · As deliberações dos Tribunais de Contas poderão ter a forma de: — ➢ instrução normativa; — ➢ decisão normativa; — ➢ resolução; — ➢ parecer; 
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Interessado é aquele que, em qualquer etapa do processo, tenha reconhecida, pelo relator ou pelo Tribunal, razão legítima para intervir no p
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · São instrumentos de fiscalização utilizados pelos Tribunais de Contas: — ➢ Levantamento; — ➢ Auditoria; — ➢ Monitoramento; — ➢ Acompanhament
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Inspeção é o instrumento de fiscalização utilizado pelos Tribunais de Contas para suprir omissões e lacunas de informações, esclarecer dúvid
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · Monitoramento é o instrumento de fiscalização utilizado pelos Tribunais de Contas para verificar o cumprimento de suas deliberações e os res
+- Super Combo - Flashcards ANKI > 30 - Controle Externo · O Presidente do TCU, ao deixar o cargo, passará a integrar a câmara a que pertencia o seu sucessor. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · Por que o PPBS fracassou?
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · O que significa dizer que, no OBZ, "nada está garantido"?
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · O que a função alocativa busca inibir e incentivar?
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · Quais exemplos de medidas que o governo pode adotar para estabilizar a economia?
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · Quais são os tipos de padronização das ações?
+- Super Combo - Flashcards ANKI > 21 - Direito Financeiro (AFO) · Quais são os atributos do subtítulo?
+
+## Auditoria (19)
+
+- Super Combo - Flashcards ANKI > 29 - Auditoria · Auditoria operacional foca em determinar se intervenções, programas e instituições estão operando em conformidade com os princípios de econo
+- Super Combo - Flashcards ANKI > 29 - Auditoria · A primeira linha de defesa contempla os controles primários, que devem ser instituídos e mantidos pelos gestores responsáveis pela implement
+- Super Combo - Flashcards ANKI > 29 - Auditoria · As instâncias de segunda linha de defesa estão situadas ao nível da gestão e objetivam assegurar que as atividades realizadas pela primeira 
+- Super Combo - Flashcards ANKI > 29 - Auditoria · As instâncias de segunda linha de defesa são destinadas a apoiar o desenvolvimento dos controles internos da gestão e realizar atividades de
+- Super Combo - Flashcards ANKI > 29 - Auditoria · A terceira linha de defesa é representada pela atividade de auditoria interna governamental, que presta serviços de avaliação e de consultor
+- Super Combo - Flashcards ANKI > 29 - Auditoria · Componentes do COSO I: — ➢ Ambiente de controle; — ➢ Avaliação de riscos; — ➢ Atividades de controle; — ➢ Informação e comunicação; — ➢ Moni
+- Super Combo - Flashcards ANKI > 29 - Auditoria · Componentes do COSO II: — ➢ Ambiente interno; — ➢ Fixação de objetivos; — ➢ Identificação de eventos; — ➢ Avaliação de riscos; — ➢ Resposta 
+- Super Combo - Flashcards ANKI > 29 - Auditoria · O principal objetivo da Declaração de Lima é reforçar a necessidade de uma auditoria governamental independente. — @shmoraisss.anki
+- SEFAZ GO - Auditor Fiscal > Auditoria · Inspeções externas são conduzidas pela autoridade supervisora externa, relacionadas com o sistema de gestão de qualidade da firma ou trabalh
+- SEFAZ GO - Auditor Fiscal > Auditoria · Revisor da qualidade do trabalho é outro sócio ou outro indivíduo, dentro da firma ou externo, nomeado pela própria firma para realizar a re
+- SEFAZ GO - Auditor Fiscal > Auditoria · O acompanhamento da contagem física dos estoques envolve: — ➢ inspeção do estoque para determinar a existência e avaliar as condições e exec
+- SEFAZ GO - Auditor Fiscal > Auditoria · Critérios aplicados são aqueles aplicados pela administração na elaboração das demonstrações contábeis condensadas. — @shmoraisss.anki
+- SEFAZ GO - Auditor Fiscal > Auditoria · Registros contábeis compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências elet
+- SEFAZ GO - Auditor Fiscal > Auditoria · A inspeção do estoque, ao acompanhar sua contagem física, ajuda o auditor a averiguar a existência do estoque (embora não necessariamente a 
+- SEFAZ GO - Auditor Fiscal > Auditoria · Solicitação de confirmação positiva é a solicitação de que a parte que confirma responda diretamente ao auditor indicando se concorda ou dis
+- 13. Auditoria Privada > 09. Testes e Procedimentos em Auditoria · O item abaixo está certo ou errado? — O pedido de confirmação negativo consiste em solicitar que o credor responda somente quando a informaç
+- 13. Auditoria Privada > 09. Testes e Procedimentos em Auditoria · O item abaixo está certo ou errado? — O pedido de confirmação positivo consiste em solicitar que o credor responda somente quando a informaç
+- 13. Auditoria Privada > 09. Testes e Procedimentos em Auditoria · O item abaixo está certo ou errado? — Se o auditor precisa de informações mais detalhadas sobre seguros contratados pela empresa auditada, a
+- 13. Auditoria Privada > 09. Testes e Procedimentos em Auditoria · O item abaixo está certo ou errado? — As ferramentas automatizadas podem ser usadas para observar ou inspecionar, em especial, ativos atravé
+
+## Contabilidade (299)
+
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A inscrição do empresário far-se-á mediante requerimento que contenha: — ➢ o seu nome, nacionalidade, domicílio, estado civil e, se casado, 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Faculta-se aos cônjuges contratar sociedade, entre si ou com terceiros, desde que não tenham casado no regime da comunhão universal de bens,
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · É nula a estipulação contratual que exclua qualquer sócio de participar dos lucros e das perdas. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Os administradores respondem solidariamente perante a sociedade e os terceiros prejudicados, por culpa no desempenho de suas funções. — @shm
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na sociedade limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integral
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade limitada é administrada por uma ou mais pessoas designadas no contrato social ou em ato separado. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Da decisão que decreta a falência cabe agravo, e da sentença que julga a improcedência do pedido cabe apelação. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Quem por dolo requerer a falência de outrem será condenado, na sentença que julgar improcedente o pedido, a indenizar o devedor, apurando-se
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Desde a decretação da falência ou do sequestro, o devedor perde o direito de administrar os seus bens ou deles dispor. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Logo após a arrecadação dos bens, com a juntada do respectivo auto ao processo de falência, será iniciada a realização do ativo. — @shmorais
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A falência, ao promover o afastamento do devedor de suas atividades, visa a: — ➢ preservar e a otimizar a utilização produtiva dos bens, dos
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A falência é mecanismo de preservação de benefícios econômicos e sociais decorrentes da atividade empresarial, por meio da liquidação imedia
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · As ações que devam ser propostas no juízo da falência estão sujeitas a distribuição por dependência. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Pode o estabelecimento ser objeto unitário de direitos e de negócios jurídicos, translativos ou constitutivos, que sejam compatíveis com a s
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Pode a sociedade limitada adotar firma ou denominação, integradas pela palavra final "limitada" ou a sua abreviatura. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A firma será composta com o nome de um ou mais sócios, desde que pessoas físicas, de modo indicativo da relação social. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A denominação deve designar o objeto da sociedade, sendo permitido nela figurar o nome de um ou mais sócios. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na falta de prazo estipulado em lei ou em ato do poder público, será considerada caduca a autorização se a sociedade não entrar em funcionam
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada. — @shmoraisss.anki
+- 05. Contabilidade Geral > 03.  Escrituração Contábil · O item abaixo está certo ou errado? — A transferência ocorre posteriormente, de forma complementar. As contas estão corretas, mas os valores
+- 05. Contabilidade Geral > 03.  Escrituração Contábil · O item abaixo está certo ou errado? — A complementação anula completamente com o lançamento inverso anterior feito de forma errônea.
+- 05. Contabilidade Geral > 03.  Escrituração Contábil · O item abaixo está certo ou errado? — A transferência transfere o valor de uma conta para outra (lançamento único).
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · O controle é a função de monitorar constantemente o patrimônio no dia a dia, evitando que sofra algum processo de redução por conta de event
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · As aziendas podem ser classificadas quanto a seus proprietários: — ➢ entidades públicas; — ➢ entidades particulares. — @shmoraisss.anki
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · Patrimônio: — ➢ é o objeto da contabilidade; — ➢ é o conjunto de bens, direitos e obrigações vinculados a uma determinada entidade, com ou s
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · O aspecto qualitativo consiste em qualificar, dar nomes aos elementos que compõem o patrimônio, permitindo que se conheça a natureza de cada
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · O aspecto quantitativo do patrimônio consiste em atribuir aos respectivos elementos (bens, direitos e obrigações) seus valores em moeda. — @
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · Impostos e contribuições que podem incidir sobre as compras: — ➢ ICMS; — ➢ ISS; — ➢ PIS; — ➢ COFINS; — ➢ IPI. — @shmoraisss.anki
+- SEFAZ GO - Auditor Fiscal > Contabilidade Geral e Avançada · O Plenário do Supremo Tribunal Federal decidiu que o ICMS não integra a base de cálculo das contribuições para o PIS e a COFINS. — @shmorais
+- Super Combo - Flashcards ANKI > 23 - Contabilidade Geral · Rendimentos ou vantagens representam o valor a ser pago ao empregado. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O processo de abertura, registro, alteração e baixa do microempreendedor individual, bem como qualquer exigência para o início de seu funcio
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O Registro Público de Empresas Mercantis a cargo das Juntas Comerciais deverá registrar contratos ou alterações contratuais de sociedade que
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A aprovação do juiz não exime o representante ou assistente do menor ou do interdito da responsabilidade pelos atos dos gerentes nomeados. —
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Se ao alienante não restarem bens suficientes para solver o seu passivo, a eficácia da alienação do estabelecimento depende do pagamento de 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O adquirente do estabelecimento responde pelo pagamento dos débitos anteriores à transferência, desde que regularmente contabilizados, conti
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Salvo disposição em contrário, a transferência importa a sub-rogação do adquirente nos contratos estipulados para exploração do estabelecime
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A cessão dos créditos referentes ao estabelecimento transferido produzirá efeito em relação aos respectivos devedores, desde o momento da pu
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Os documentos necessários ao registro deverão ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos. — @shmora
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · As pessoas obrigadas a requerer o registro responderão por perdas e danos, em caso de omissão ou demora. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O anúncio de convocação da assembléia de sócios será publicado por três vezes, ao menos, devendo mediar, entre a data da primeira inserção e
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O ato sujeito a registro, ressalvadas disposições especiais da lei, não pode, antes do cumprimento das respectivas formalidades, ser oposto 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O empresário opera sob firma constituída por seu nome, completo ou abreviado, aditando-lhe, se quiser, designação mais precisa da sua pessoa
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A omissão da palavra "limitada" determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a den
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade em conta de participação não pode ter firma ou denominação. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na falta de estipulação diversa, consideram-se solidários os poderes conferidos a dois ou mais gerentes. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A inscrição do nome empresarial será cancelada, a requerimento de qualquer interessado, quando cessar o exercício da atividade para que foi 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · O nome de sócio que vier a falecer, for excluído ou se retirar, não pode ser conservado na firma social. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente t
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A constituição da sociedade em conta de participação independe de qualquer formalidade e pode provar-se por todos os meios de direito. — @sh
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: — ➢ 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · É ineficaz em relação a terceiros qualquer pacto separado, contrário ao disposto no instrumento do contrato. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na sociedade em comandita simples tomam parte sócios de duas categorias: — ➢ os comanditados, pessoas físicas, responsáveis solidária e ilim
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · A sociedade limitada pode ser constituída por 1 (uma) ou mais pessoas. — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · São características da sociedade cooperativa: — ➢ variabilidade, ou dispensa do capital social; — @shmoraisss.anki
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · São características da sociedade cooperativa: — ➢ concurso de sócios em número mínimo necessário a compor a administração da sociedade, sem 
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · São características da sociedade cooperativa: — ➢ limitação do valor da soma de quotas do capital social que cada sócio poderá tomar; — @shm
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · São características da sociedade cooperativa: — ➢ intransferibilidade das quotas do capital a terceiros estranhos à sociedade, ainda que por
+- 11. Análise das Demonstrações Contábeis > 04. Estrutura de capital e Í · O item abaixo está certo ou errado? — Os índices de endividamento evidenciam a política da empresa referente ao dispêndio de recursos.
+- 11. Análise das Demonstrações Contábeis > 04. Estrutura de capital e Í · Qual é a fórmula do Índice de Endividamento Oneroso (EO)?
+- 11. Análise das Demonstrações Contábeis > 04. Estrutura de capital e Í · Qual é a fórmula da Composição do Endividamento?
+- 11. Análise das Demonstrações Contábeis > 04. Estrutura de capital e Í · Qual é a fórmula da Garantia de Capital de Terceiros (GCT)?
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção o
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Considera-se empresário quem exerce profissão intelectual, de natureza científica, literária ou artíst
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O empresário que instituir sucursal, filial ou agência, em lugar sujeito à jurisdição de outro Registr
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Em qualquer caso, a constituição do estabelecimento secundário deverá ser averbada no Registro Público
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A lei não poderá conferir tratamento favorecido, diferenciado e simplificado ao empresário rural e ao 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O empresário, cuja atividade rural constitua sua principal profissão deve, obrigatoriamente, requerer 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O empresário, cuja atividade rural constitua sua principal profissão pode, observadas as formalidades 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Podem exercer a atividade de empresário os que estiverem em pleno gozo da capacidade civil e não forem
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Poderá o incapaz continuar pessoalmente a empresa antes exercida por ele enquanto capaz, por seus pais
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · Poderá o incapaz, por meio de representante ou devidamente assistido, continuar a empresa antes exercida por ele enquanto capaz, por seus pa
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O sócio incapaz pode exercer a administração da sociedade.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Sociedade que envolva sócio incapaz deverá ter o capital totalmente integralizado para registro dos co
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O sócio relativamente incapaz deve ser assistido e o absolutamente incapaz deve ser representado por s
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Faculta-se aos cônjuges contratar sociedade, entre si ou com terceiros, desde que tenham casado no reg
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O estabelecimento se confunde com o local onde se exerce a atividade empresarial, que poderá ser físic
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Quando o local onde se exerce a atividade empresarial for virtual, o endereço informado para fins de r
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O estabelecimento não poderá ser objeto unitário de direitos e de negócios jurídicos, translativos ou 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · Se ao alienante não restarem bens suficientes para solver o seu passivo, a eficácia da alienação do estabelecimento depende do pagamento de 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O adquirente do estabelecimento não responde pelo pagamento dos débitos anteriores à transferência.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A cessão dos créditos referentes ao estabelecimento transferido produzirá efeito em relação aos respec
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A sociedade simples vincula-se ao Registro Civil das Pessoas Jurídicas.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · Os documentos necessários ao registro deverão ser apresentados no prazo de trinta dias, contado da lavratura dos atos respectivos.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — As pessoas obrigadas a requerer o registro responderão por perdas e danos, em caso de omissão ou demor
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Cabe ao órgão incumbido do registro verificar a regularidade das publicações determinadas em lei.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Cumpre à autoridade competente, após efetivar o registro, verificar a autenticidade e a legitimidade d
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Cumpre à autoridade competente, antes de efetivar o registro, fiscalizar a observância das prescrições
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Das irregularidades encontradas deve ser notificado o requerente, que, se for o caso, poderá saná-las,
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O ato sujeito a registro, ressalvadas disposições especiais da lei, não pode, antes do cumprimento das respectivas formalidades, ser oposto 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Equipara-se ao nome empresarial, para os efeitos da proteção da lei, a denominação das sociedades simp
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O empresário opera sob firma constituída por seu nome, completo ou abreviado, aditando-lhe, se quiser, designação mais precisa da sua pessoa
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A sociedade em que houver sócios de responsabilidade ilimitada operará sob firma.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A sociedade em que houver sócios de responsabilidade ilimitada operará sob firma, na qual somente os n
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Não pode a sociedade limitada adotar firma ou denominação.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A denominação deve designar o objeto da sociedade, não sendo permitido nela figurar o nome de um ou ma
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A omissão da palavra "limitada" determina a responsabilidade solidária e ilimitada dos administradores que assim empregarem a firma ou a den
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A sociedade cooperativa funciona sob denominação.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A sociedade anônima opera sob denominação integrada pelas expressões ‘sociedade anônima’ ou ‘companhia’, por extenso ou abreviadamente, facu
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Pode constar da denominação o nome do fundador, acionista, ou pessoa que haja concorrido para o bom êx
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A sociedade em comandita por ações pode, em lugar de firma, adotar denominação aditada da expressão ‘comandita por ações’, facultada a desig
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A sociedade em conta de participação pode ter firma ou denominação.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O nome de empresário deve distinguir-se de qualquer outro já inscrito no mesmo registro.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Se o empresário tiver nome idêntico ao de outros já inscritos, deverá acrescentar designação que o dis
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O nome empresarial poderá ser objeto de alienação.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O adquirente de estabelecimento, por ato entre vivos, pode, se o contrato o permitir, usar o nome do alienante, precedido do seu próprio, co
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O nome de sócio que vier a falecer, for excluído ou se retirar, pode ser conservado na firma social.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O preposto, salvo autorização expressa, não pode negociar por conta própria ou de terceiro.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Considera-se gerente o preposto permanente no exercício da empresa, na sede desta, ou em sucursal, fil
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Quando a lei não exigir poderes especiais, considera-se o gerente autorizado a praticar todos os atos 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Na falta de estipulação diversa, consideram-se solidários os poderes conferidos a dois ou mais gerente
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · As limitações contidas na outorga de poderes, para serem opostas a terceiros, dependem do arquivamento e averbação do instrumento no Registr
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O preponente não responde com o gerente pelos atos que este pratique em seu próprio nome, mas à conta 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O gerente não pode estar em juízo em nome do preponente.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · No exercício de suas funções, os prepostos são pessoalmente responsáveis, perante os preponentes, pelos atos culposos
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · No exercício de suas funções, os prepostos são pessoalmente responsáveis, perante terceiros, solidariamente com o preponente, pelos atos dol
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · Salvo disposição especial de lei, os livros obrigatórios e, se for o caso, as fichas, antes de postos em uso, devem ser autenticados no Regi
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A autenticação não se fará sem que esteja inscrito o empresário, ou a sociedade empresária, que poderá fazer autenticar livros não obrigatór
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A escrituração ficará sob a responsabilidade de contabilista legalmente habilitado, salvo se nenhum ho
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A escrituração será feita em idioma e moeda corrente nacionais ou estrangeiras.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — É permitido o uso de código de números ou de abreviaturas, que constem de livro próprio, regularmente 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — Autoridade, juiz ou tribunal sempre poderá fazer ou ordenar diligência para verificar se o empresário 
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O juiz poderá autorizar a exibição integral dos livros e papéis de escrituração em qualquer situação.
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — O juiz ou tribunal que conhecer de medida cautelar ou de ação pode ordenar que os livros de qualquer d
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · O item abaixo está certo ou errado? — A recusa na apresentação dos livros determinada por meio de ordem judicial presume como verdadeiro o a
+- 18. Direito Empresarial > 01. Direito de Empresa (Código Civil) · A confissão resultante da recusa na apresentação dos livros por meio de ordem judicial pode ser elidida por prova documental em contrário.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A atividade pode restringir-se à realização de um ou mais negócios determinados.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Independentemente de seu objeto, considera-se empresária a sociedade por ações.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Independentemente de seu objeto, considera-se simples a cooperativa.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Enquanto não inscritos os atos constitutivos, reger-se-á sociedade, inclusive por ações em organização
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Os sócios, nas relações entre si ou com terceiros, podem provar a existência da sociedade de qualquer 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Os bens e dívidas sociais constituem patrimônio especial, do qual os sócios são titulares em comum.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O sócio que contratou pela sociedade será excluído do benefício de ordem.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Obriga-se perante terceiro tão-somente o sócio ostensivo.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O sócio participante obriga-se exclusivamente perante sócio ostensivo, nos termos do contrato social.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A sociedade em conta de participação depende de registro na Junta Comercial.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A sociedade em conta de participação pode provar-se por todos os meios de direito.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Salvo estipulação em contrário, o sócio — ostensivo não pode admitir novo sócio sem o consentimento expresso dos demais.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Aplica-se à sociedade em conta de — participação, subsidiariamente e no que com ela for compatível, o 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A sociedade simples que instituir sucursal, filial ou agência na — circunscrição de outro Registro Civ
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — As obrigações dos sócios — começam imediatamente com o contrato, se este não fixar outra data.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A cessão total ou parcial de quota, sem — a correspondente modificação do contrato social sem o consen
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Até dois anos depois de averbada a — modificação do contrato, responde o cedente solidariamente com o cessionário, — perante a sociedade e t
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Os sócios são obrigados, na forma e — prazo previstos, às contribuições estabelecidas no contrato soci
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O sócio que, a título de quota social, — transmitir domínio, posse ou uso, responde pela solvência do 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Salvo estipulação em contrário, o sócio — participa dos lucros e das perdas, na proporção das respecti
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Salvo estipulação em contrário, o sócio cuja contribuição consiste em serviços, somente participa dos 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · É nula a estipulação contratual que — exclua qualquer sócio de participar dos lucros e das perdas.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A distribuição de lucros ilícitos ou fictícios acarreta responsabilidade solidária dos administradores que a realizarem e dos sócios que os 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Os administradores respondem solidariamente perante a sociedade e os terceiros prejudicados, por culpa no — desempenho de suas funções.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Os bens particulares dos sócios não — podem ser executados por dívidas da sociedade, senão depois de e
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O sócio, admitido em sociedade já — constituída, não se exime das dívidas sociais anteriores à admissão.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — São irrevogáveis os poderes do sócio investido na administração por cláusula expressa do contrato soci
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — São irrevogáveis, a qualquer tempo, os poderes conferidos a sócio por ato separado, ou a quem não seja
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Sem prejuízo da responsabilidade perante terceiros, podem os sócios, no ato constitutivo, ou por unâni
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Na sociedade em comandita simples, os comanditários, pessoas físicas são responsáveis — solidária e il
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Na sociedade em comandita simples, os comanditários são obrigados somente pelo valor de sua quota.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — No caso de morte de sócio — comanditário, a sociedade, salvo disposição do contrato, continuará com os
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Não pode o comanditário ser constituído — procurador da sociedade, para negócio determinado e com pode
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Na sociedade limitada, a — responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todo
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A sociedade limitada pode ser constituída por 1 (uma) ou mais pessoas.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Se for unipessoal, aplicar-se-ão ao documento de constituição do sócio único, no que couber, as dispos
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A sociedade limitada rege-se, nas — omissões, pelas normas da sociedade simples.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O contrato social poderá prever a regência supletiva da sociedade limitada pelas normas da sociedade anônima.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Pela exata estimação de bens conferidos ao capital social respondem solidariamente todos os sócios, até o prazo de cinco anos da data do reg
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · É vedada contribuição que consista em prestação de serviços.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Na omissão do contrato, o sócio pode ceder sua quota, total ou parcialmente, a quem seja sócio, independentemente de — audiência dos outros,
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A sociedade limitada é administrada por uma ou mais pessoas designadas no contrato social ou em ato se
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A administração atribuída no contrato a todos os sócios se estende de pleno direito aos que posteriorm
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O exercício do cargo de administrador cessa pela destituição, em qualquer tempo, do titular.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O uso da firma ou denominação social é privativo dos administradores que tenham os necessários poderes
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O contrato pode instituir conselho fiscal com membros residentes no País ou no Exterior.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — O contrato pode instituir conselho fiscal composto de três ou mais membros.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · É assegurado aos sócios minoritários, que representarem pelo menos um quinto do capital social, o direito de eleger, separadamente, um dos m
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A remuneração dos membros do conselho fiscal será fixada, anualmente, pela assembléia dos sócios que os eleger.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A assembléia dos sócios instala-se com a presença, em segunda convocação, com qualquer número.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — A assembléia será presidida e secretariada por sócios escolhidos entre os presentes.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · As deliberações infringentes do contrato ou da lei tornam ilimitada a responsabilidade dos que expressamente as aprovaram.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O sócio poderá participar e votar a distância em reunião ou em assembleia, nos termos do regulamento do órgão competente do Poder Executivo 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · A reunião ou a assembleia poderá ser realizada de forma digital.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Pode a sociedade reduzir o capital, mediante a correspondente modificação do contrato depois de integralizado, se houver perdas irreparáveis
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Pode a sociedade reduzir o capital, mediante a correspondente modificação do contrato, se excessivo em relação ao objeto da sociedade.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operaç
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — No caso de morte de sócio, liquidar-se-á sua quota, salvo se o contrato dispuser diferentemente.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O item abaixo está certo ou errado? — No caso de morte de sócio, liquidar-se-á sua quota, salvo se, por acordo com os herdeiros, regular-se 
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · O contrato pode prever outras causas de dissolução, a serem verificadas judicialmente quando contestadas.
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Compete ao liquidante representar a sociedade e praticar todos os atos necessários à sua liquidação, inclusive alienar bens móveis ou imóvei
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Respeitados os direitos dos credores preferenciais, pagará o liquidante as dívidas sociais proporcionalmente, sem distinção entre vencidas e
+- 18. Direito Empresarial > 02. Da Sociedade (Código Civil) · Se o ativo for superior ao passivo, pode o liquidante, sob sua responsabilidade pessoal, pagar integralmente as dívidas vencidas.
+- 18. Direito Empresarial > 03. Sociedade Anônima (Lei 6.404/76) · Os administradores são solidariamente responsáveis pelos prejuízos causados em virtude do não cumprimento dos deveres impostos por lei para 
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O credor é obrigado a receber o pagamento antes do vencimento do título.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — Pagando, pode o devedor exigir do credor, além da entrega do título, quitação regular.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — No vencimento, o credor pode recusar pagamento parcial.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O devedor que paga o título antes do vencimento fica responsável pela validade no pagamento.
+- 18. Direito Empresarial > 04. Títulos de Crédito · Considera-se lugar de emissão e de pagamento, quando não indicado no título, o domicílio do emitente.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O aval deve ser dado no verso ou no anverso do próprio título.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — Para a validade do aval, dado no anverso do título, é suficiente a simples assinatura do avalista.
+- 18. Direito Empresarial > 04. Títulos de Crédito · É vedado o aval parcial.
+- 18. Direito Empresarial > 04. Títulos de Crédito · A omissão de qualquer requisito legal, que tire ao escrito a sua validade como título de crédito, não implica a invalidade do negócio jurídi
+- 18. Direito Empresarial > 04. Títulos de Crédito · Considera-se não escrito o aval cancelado.
+- 18. Direito Empresarial > 04. Títulos de Crédito · Considera-se não escrita no título a cláusula proibitiva de endosso.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O endosso deve ser lançado pelo endossante apenas no verso do próprio título.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — É nulo o endosso parcial.
+- 18. Direito Empresarial > 04. Títulos de Crédito · Considera-se não escrita no endosso qualquer condição a que o subordine o endossante.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — É válido o título ao portador emitido sem autorização de lei especial.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O endosso posterior ao vencimento produz os mesmos efeitos do anterior.
+- 18. Direito Empresarial > 04. Títulos de Crédito · Não pode o devedor opor ao endossatário de endosso-penhor as exceções que tinha contra o endossante, salvo se aquele tiver agido de má-fé.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O título nominativo também pode ser transferido por endosso que contenha o nome do endossatário.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — A transferência de título ao portador se faz por simples tradição.
+- 18. Direito Empresarial > 04. Títulos de Crédito · Considera-se legítimo possuidor o portador do título à ordem com série regular e ininterrupta de endossos, ainda que o último seja em branco
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — Aquele que paga o título está obrigado a verificar a regularidade da série de endossos e a autenticida
+- 18. Direito Empresarial > 04. Títulos de Crédito · Ressalvada cláusula expressa em contrário, constante do endosso, não responde o endossante pelo cumprimento da prestação constante do título
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O aval posterior ao vencimento produz os mesmos efeitos do anteriormente — dado.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O endossatário de endosso em branco pode mudá-lo para endosso em preto, completando-o com o seu nome o
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O possuidor de título ao portador tem direito à prestação nele indicada, mediante comprovação em juízo
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — Pagando o título, tem o avalista ação de regresso contra o seu avalizado e demais coobrigados posterio
+- 18. Direito Empresarial > 04. Títulos de Crédito · Subsiste a responsabilidade do avalista, ainda que nula a obrigação daquele a quem se equipara, a menos que a nulidade decorra de vício de f
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O título de crédito, incompleto ao tempo da emissão, deve ser preenchido de conformidade com os ajuste
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — A transferência por endosso completa-se com a tradição do título.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — A aquisição de título à ordem, por meio diverso do endosso, tem efeito de — cessão civil.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O proprietário, que perder ou extraviar título, ou for injustamente desapossado dele, poderá obter nov
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — O devedor só poderá opor ao portador exceção fundada em direito pessoal, ou em nulidade de sua obrigaç
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — A prestação é devida desde que o título não tenha entrado em circulação contra a vontade do emitente.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — É título nominativo o emitido em favor de pessoa cujo nome conste no registro do emitente.
+- 18. Direito Empresarial > 04. Títulos de Crédito · O item abaixo está certo ou errado? — Ressalvada proibição legal, pode o título nominativo ser transformado em à ordem ou ao portador, a ped
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · Nas coisas vendidas conjuntamente, o defeito oculto de uma não autoriza a rejeição de todas.
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Não existindo cláusula contratual que estipule em contrário, as despesas de escritura e registro ficar
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Na comissão mercantil, o comissário poderá responder solidariamente com as pessoas com quem tratar em 
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · Até o momento da tradição, os riscos da coisa correm por conta do vendedor.
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · Até o momento da tradição, os riscos do preço correm por conta do comprador.
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Salvo motivo de força maior, o comissário responderá por qualquer prejuízo que ocasionar ao comitente,
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O crédito do comissário, relativo a comissões e despesas feitas, goza de — privilégio geral, no caso de falência ou insolvência do comitente
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — São aplicáveis à comissão, no que couber, as regras sobre agência.
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — O contrato de comissão tem por objeto a aquisição ou a venda de bens pelo comissário, em nome do comit
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — O comissário não responde pela insolvência das pessoas com quem tratar, exceto em caso de culpa ou se 
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — É permitida no contrato de representação comercial a inclusão de cláusulas del credere.
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O INPI fará o registro dos contratos que impliquem transferência de tecnologia, contratos de franquia e similares para produzirem efeitos em
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Em função da exclusividade aplicada aos contratos de agência, o agente tem direito à remuneração dos n
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Pelo contrato de distribuição, uma pessoa assume, em caráter não eventual e sem vínculos de dependênci
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · A mora decorrerá do simples vencimento do prazo para pagamento e poderá ser comprovada por carta registrada com aviso de recebimento, não se
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · Pelo Decreto-Lei nº 911/69, após deferida e cumprida a medida liminar de busca e apreensão, no prazo de cinco dias, o devedor fiduciante pod
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · No contrato de alienação fiduciária de bem móvel, a mora de qualquer das obrigações contratuais por parte do fiduciante facultará ao fiduciá
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — Em um contrato de faturização, a cláusula de totalidade é aquela que possibilita ao faturizador, dentr
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — A faturizadora é considerada instituição financeira.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — O juízo do local onde está estabelecida a filial de empresa com sede fora do Brasil é competente para 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · A Lei nº 11.101/05, que regula a recuperação judicial, a extrajudicial e a falência do empresário e da sociedade empresária não se aplica a 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · A Lei nº 11.101/05, que regula a recuperação judicial, a extrajudicial e a falência do empresário e da sociedade empresária não se aplica a 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · A Lei nº 11.101/05, que regula a recuperação judicial, a extrajudicial e a falência do empresário e da sociedade empresária não se aplica a 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Em se tratando de empresa nacional, é competente para homologar plano de recuperação extrajudicial e deferir a recuperação judicial o juízo 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Nos processos de recuperação judicial, o acordo resultante de conciliação ou de mediação independe de 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Nos processos de recuperação judicial, admitem-se conciliações e mediações antecedentes ou incidentais
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A decretação da falência implica a suspensão das execuções ajuizadas contra o devedor relativas a créd
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Em uma recuperação judicial, caso um credor tenha despesas decorrentes de contratação de perito judicial para a apuração de haveres contra o
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · A decretação da falência ou o deferimento do processamento da recuperação judicial implica proibição de qualquer forma de retenção, arresto,
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O deferimento do processamento da recuperação judicial tem como consequência a suspensão do curso da prescrição das obrigações do devedor.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A distribuição do pedido de falência ou de recuperação judicial torna preventa a jurisdição para qualq
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Na falência, após realizadas as intimações e publicado o edital, o juiz instaurará, de ofício, para cada Fazenda Pública credora, incidente 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Instaurado o incidente de classificação de crédito público, as execuções fiscais permanecerão suspensas até o encerramento da falência, sem 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · A alienação de bens ou a — garantia outorgada pelo devedor a adquirente ou a financiador de boa-fé, desde — que realizada mediante autorizaç
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Na recuperação judicial de companhia aberta, serão obrigatórios a formação e o funcionamento do conselho fiscal, enquanto durar a fase da re
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Uma vez deferida a recuperação judicial, o devedor em crise perde a administração da empresa.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Poderá requerer recuperação judicial o devedor falido, cujas responsabilidades decorrentes da falência
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A recuperação judicial tem por objetivo viabilizar a superação de crise econômico-financeira vivenciad
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — O plano de recuperação terá de ser apresentado pelo devedor em juízo no prazo de sessenta dias, prorro
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A desconsideração da personalidade jurídica é admitida no processo falimentar.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — As custas do processo falimentar são consideradas créditos extraconcursais.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — As custas do processo falimentar serão pagas com precedência àqueles decorrentes das obrigações que se
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A falência do locador resolve o contrato de locação e, em se tratando da falência do locatário, o admi
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Consideram-se encerrados, no momento de decretação da falência, os contratos de contas correntes do fa
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · É vedada a extensão da falência ou de seus efeitos, no todo ou em parte, aos sócios de responsabilidade limitada, aos controladores e aos ad
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A decretação da falência do empresário o inabilita para o exercício de qualquer atividade empresarial,
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Os créditos remanescentes da recuperação judicial serão considerados habilitados quando definitivament
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Após o reconhecimento de um processo estrangeiro principal, somente se iniciará no Brasil um processo 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Os efeitos do processo ajuizado no Brasil devem restringir-se aos bens e ao estabelecimento do devedor
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Processo estrangeiro principal é qualquer processo estrangeiro aberto no país em que o devedor tenha o centro de seus interesses principais.
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · Estabelecimento é qualquer local de operações em que o devedor desenvolva uma atividade econômica não transitória com o emprego de recursos 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O — pedido de homologação do plano de recuperação extrajudicial não acarretará — suspensão de direitos, ações ou execuções, nem a impossibil
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — A falência incide tanto sobre a sociedade empresária regular quanto sobre o empresário de fato, mas a 
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Nos termos da Lei de Falências, os créditos extraconcursais incluem a quantia fornecida à massa por um
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · O item abaixo está certo ou errado? — Não será decretada a falência do devedor que ausenta-se sem deixar representante habilitado e com recu
+- 20. Direito Empresarial > 06. Recuperação Judicial e Falência (Lei nº  · No interregno entre a decretação da falência e a alienação judicial, os créditos devidos à Fazenda Municipal, referentes aos fatos geradores
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — A Circular de Oferta de Franquia conterá obrigatoriamente declaração de que o franqueador assegurará a
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O contrato de faturização é considerado um contrato atípico
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O contrato de faturização é considerado um contrato bilateral
+- 20. Direito Empresarial > 05. Contratos no direito empresarial · O item abaixo está certo ou errado? — As sociedades de fomento mercantil, ao realizarem aquisições de direitos creditórios, não podem ser co
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Salvo autorização expressa, o que acontece se o preposto negociar por conta própria ou de terceiro, ou participar, — embora indiretamente, d
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Considera-se perfeita a entrega de papéis, bens ou valores ao preposto, encarregado pelo preponente, se os recebeu — sem protesto, salvo nos
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Nos termos do Código Civil, o que se considera gerente?
+- Super Combo - Flashcards ANKI > 14 - Direito Empresarial · Na falta de estipulação diversa, consideram-se solidários os poderes conferidos a dois ou mais gerentes.
+
+## Constitucional (118)
+
+- 01. Direito Constitucional > 01. Introdução ao Direito Constitucional · O item abaixo está certo ou errado? — Quando a lei anterior à Constituição é materialmente compatível com esta, ela é considerada recepciona
+- 01. Direito Constitucional > 01. Introdução ao Direito Constitucional · O item abaixo está certo ou errado? — No Brasil, desde que feito expressamente, é possível restaurar eficácia de lei que não estava em vigor
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É livre a manifestação do pensamento, sendo permitido o anonimato.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, mor
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É livre a expressão da atividade intelectual, artística, científica e de comunicação, vedada a censura
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações 
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionai
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É livre a locomoção no território nacional em tempo de guerra, podendo qualquer pessoa, nos termos da 
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Ninguém poderá ser compelido a associar-se ou a permanecer associado.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — O direito de propriedade não é garantido e ela pode não atender a sua função social.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Haverá justa e prévia indenização em dinheiro no caso de desapropriação por necessidade ou utilidade p
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A justa e prévia indenização, nos casos de desapropriação, poderá ser paga mediante títulos da dívida 
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — O direito exclusivo de utilização, publicação ou reprodução de obras de autores é transmissível aos he
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Os autores de inventos industriais terão privilégio perpétuo para sua utilização, tendo em vista a pro
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Não há crime sem lei anterior que o defina, mas há pena sem prévia cominação legal.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos te
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · A prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A prática de tortura, o tráfico ilícito de entorpecentes e drogas afins são crimes imprescritíveis.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — São crimes inafiançáveis e insuscetíveis de graça ou anistia a prática de terrorismo e os definidos co
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a o
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A pena será cumprida em estabelecimentos distintos, independente da natureza do delito, a idade e o se
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Devido às condições precárias do sistema prisional brasileiro, não é permitido às presidiárias permane
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — Em alguns casos são admissíveis, no processo, as provas obtidas por meios ilícitos.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — A prisão de qualquer pessoa e o local onde ela se encontre devem ser comunicados ao juiz competente e 
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É assegurado, nos termos da lei, o direito à proteção dos dados pessoais, exceto nos meios digitais.
+- 01. Direito Constitucional > 02. Constituição Federal (Lei Seca) · O item abaixo está certo ou errado? — É obrigatória a promoção do juiz que figure por três vezes consecutivas ou cinco alternadas em lista d
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ FGV - Auditor de Finanças e Controle do Tesouro Estadual (SEFAZ AM) - 2022 — A Lei nº XX, do Estado Alfa, foi editada com o objetivo de di
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — A liberdade de expressão não alcança a prática de discursos dolosos, com intuito manifestamente difama
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — A liberdade de expressão não existe para a manifestação de opiniões errôneas.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — A liberdade de expressão existe para a manifestação de opiniões contrárias, jocosas e inclusive opiniõ
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · A liberdade de expressão não existe para atentados contra o Estado Democrático de Direito.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · Os dados obtidos por meio da quebra dos sigilos bancário, telefônico e fiscal devem ser mantidos sob reserva.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É imune ao pagamento de taxas para registro da regularização migratória o estrangeiro que demonstre su
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É cabível a condenação de empresa jornalística à publicação do resultado da demanda quando o ofendido 
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · A exigência constitucional de aviso prévio relativamente ao direito de reunião é satisfeita com a veiculação de informação que permita ao po
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · Retirar de circulação produto audiovisual disponibilizado em plataforma de “streaming” apenas porque seu conteúdo desagrada parcela da popul
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — Veículo de imprensa jornalística possui direito líquido e certo de obter dados públicos sobre óbitos r
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É inconstitucional lei que autorize o trabalho de gestantes e lactantes em atividades insalubres.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — Viola a Constituição Federal a exclusão dos aprendizes do rol de beneficiados por piso salarial region
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É proibido tratamento diferenciado entre a licença-maternidade e a licença-adotante.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — A liberdade de informação jornalística legitima a utilização de informações sigilosas obtidas por meio
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · É inconstitucional lei distrital que preveja percentual de vagas nas universidades públicas reservadas para alunos que estudaram nas escolas
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É possível a determinação judicial ao fornecimento de medicamentos com base em prescrição elaborada po
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · É constitucional a norma geral federal que reserva fração mínima de um terço da carga horária dos professores da educação básica para dedica
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · Ante conflito entre a liberdade de expressão de agente político, na defesa da coisa pública, e honra de terceiro, há de prevalecer o interes
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — A ausência de registro na ANVISA não impede, como regral geral, o fornecimento de medicamento por deci
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — O Estado pode ser obrigado a fornecer medicamentos experimentais.
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · É constitucional a lei de proteção animal que, a fim de resguardar a liberdade religiosa, permite o sacrifício ritual de animais em cultos d
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — O direito à retratação e ao esclarecimento da verdade não possui previsão na Constituição da República
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É exigível o consentimento de pessoa biografada relativamente a obras biográficas literárias ou audiov
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — O servidor público que seja pai solo, faz jus à licença materidade e ao salário maternidade da mesma f
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · É válida a atuação supletiva e excepcional de delegados de polícia e de policiais a fim de afastar o agressor do lar, domicílio ou local de 
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · É inadmissível que a gestão e a percepção dos frutos da empreitada metropolitana comum, incluídos os valores referentes a eventual concessão
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · A excepcionalidade e a gravidade que circundam a intervenção federal, bem como a complexidade que emana do cumprimento da ordem de desocupaç
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — Ação de controle concentrado de constitucionalidade pode ser utilizada como sucedâneo das vias process
+- 16. Jurisprudência Direito Constitucional > 01. Informativos (por tema · O item abaixo está certo ou errado? — É recorrível a decisão na qual o relator indefere pedido de ingresso de amicus curiae na ação.
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · Os serviços notariais e de registro são exercidos em caráter privado, por delegação do Poder Público.
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo atualmente existentes a 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · A lei disporá sobre as hipóteses e condições em que o Poder Público dará assistência aos herdeiros e dependentes carentes de pessoas vitimad
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · Lei regulará as atividades, disciplinará a responsabilidade civil e criminal dos notários, dos oficiais de registro e de seus prepostos, e d
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · A fiscalização e o controle sobre o comércio exterior, essenciais à defesa dos interesses fazendários nacionais, serão exercidos pelo Minist
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · Nos dez primeiros anos da criação de Estado, serão observadas as seguintes normas básicas: — ➢ o Governo terá no máximo dez Secretarias;
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · Desmembramento de serventia de justiça não viola o princípio de vitaliciedade do serventuário.
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2023 — Autoridade municipal, no período noturno, pretendia fazer uso temporário de propri
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2021 — Assinale a alternativa que contempla hipótese de crime para o qual a Constituição 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — De acordo com texto expresso na Constituição da República Federativa do Brasil (CR
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2018 — De acordo com texto expresso na Constituição da República Federativa do Brasil (CR
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — Levando-se em conta o que dispõe a Constituição Federal, julgue o item que se segu
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — Levando-se em conta o que dispõe a Constituição Federal, julgue o item que se segu
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2014 — Levando-se em conta o que dispõe a Constituição Federal, julgue o item que se segu
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2013 — Julgue se o item a seguir está em consonância com o texto da Constituição Federal 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2013 — Julgue se o item a seguir está em consonância com o texto da Constituição Federal 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Julgue se o item a seguir contempla corretamente um direito garantido expressament
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Julgue se o item a seguir contempla corretamente um direito garantido expressament
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Julgue se o item a seguir contempla corretamente um direito garantido expressament
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2012 — Julgue se o item a seguir contempla corretamente um direito garantido expressament
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2011 — Julgue se a alternativa que está, expressamente, de acordo com o texto da Constitu
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Julgue se a alternativa a seguir está em consonância com o texto da Constituição F
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Julgue se a alternativa a seguir está em consonância com o texto da Constituição F
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Julgue se a alternativa a seguir está em consonância com o texto da Constituição F
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — Julgue se a alternativa a seguir está em consonância com o texto da Constituição F
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2010 — A Constituição Federal Brasileira — não contempla em seu texto a possibilidade de 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrevente Técnico Judiciário (TJ SP) - 2021 — É um dos direitos constitucionais dos trabalhadores urbanos e rurais: — participaç
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE PE) - 2017 — A respeito dos direitos e deveres individuais e coletivos, julgue o item subsequen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE PE) - 2017 — A respeito dos direitos e deveres individuais e coletivos, julgue o item subsequen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE PE) - 2017 — A respeito dos direitos e deveres individuais e coletivos, julgue o item subsequen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE PE) - 2017 — A respeito dos direitos e deveres individuais e coletivos, julgue o item subsequen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE TO) - 2017 — A respeito dos direitos e das garantias fundamentais, julgue o item a seguir, de a
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE TO) - 2017 — A respeito dos direitos e das garantias fundamentais, julgue o item a seguir, de a
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE MT) - Administrativa - 2015 — Acerca do regramento constitucional dos direitos fundamentais, j
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE MT) - Administrativa - 2015 — Acerca do regramento constitucional dos direitos fundamentais, j
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE MT) - Administrativa - 2015 — Acerca do regramento constitucional dos direitos fundamentais, j
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE ES) - Judiciária - 2011 — Julgue o item que se segue, relativo aos direitos e às garantias fun
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Analista Judiciário (TRE MT) - Administrativa - 2010 — Com relação aos direitos e deveres políticos estipulados na CF, 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ CEBRASPE (CESPE) - Técnico Judiciário (TRE MS) - 2013 — A respeito do tratamento dado aos servidores públicos pela CF, julgue o item a seg
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Orientador Social (Pref Marília) - 2023 — Com relação ao item XLIV da Constituição Federal Brasileira – constitui crime inafiançá
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Guarda Metropolitano (Pref Palmas) - 2023 — Julgue se a alternativa contempla uma hipótese em que um Guarda Municipal poderia ade
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Soldado da Polícia Militar do Estado de São Paulo - 2023 — Considere que Luciana tem um filho de sete meses de vida, amamenta, ma
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Analista (Pref Pindamonhangaba) - 2023 — No tocante às associações, a Constituição Federal estabelece que — é livre a sua criação
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Analista (Pref Pindamonhangaba) - 2023 — No tocante às associações, a Constituição Federal estabelece que — a sua criação e, na f
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Analista (Pref Pindamonhangaba) - 2023 — No tocante às associações, a Constituição Federal estabelece que — ninguém poderá ser co
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Notário e Registrador (TJ AL) - 2023 — Sobre o princípio da duração razoável do processo, julgue o item que se segue. — foi inclu
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Notário e Registrador (TJ AL) - 2023 — Segundo o texto da Constituição Federal, é garantido(a) — a plena liberdade de associação 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Notário e Registrador (TJ AL) - 2023 — Segundo o texto da Constituição Federal, é garantido(a) — a criação de associações e a de 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Notário e Registrador (TJ AL) - 2023 — Segundo o texto da Constituição Federal, é garantido(a) — a livre manifestação do pensamen
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Notário e Registrador (TJ AL) - 2023 — Segundo o texto da Constituição Federal, é garantido(a) — aos autores o direito exclusivo 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Escrivão de Polícia (PC SP) - 2023 — Num plantão de uma delegacia de polícia, agentes policiais apresentaram à autoridade policia
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Técnico em Segurança do Trabalho (Pref Pindamonhangaba) - 2023 — A área de Segurança e Saúde do Trabalhador está presente no text
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Analista (Pref Pindamonhangaba) - 2023 — Quanto aos direitos dos trabalhadores urbanos e rurais, julgue se a alternativa a seguir
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Agente de Controle Ambiental (Pref Campinas) - 2022 — Julgue se a alternativa expressa um direito social, dentre outros, previsto
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Agente de Controle Ambiental (Pref Campinas) - 2022 — Julgue se a alternativa expressa um direito social, dentre outros, previsto
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Técnico Legislativo (CM Pradópolis) - 2016 — A Constituição Federal, no seu Título II, dispõe sobre os Direitos e Garantias Funda
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Técnico Legislativo (CM Pradópolis) - 2016 — A Constituição Federal, no seu Título II, dispõe sobre os Direitos e Garantias Funda
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Analista Legislativo (CM Registro) - 2016 — No que se refere aos direitos sociais, é correto afirmar que, nas empresas de — mais 
+- Super Combo - Flashcards ANKI > 02 - Direito Constitucional · ➢ VUNESP - Assistente Legislativo (CM SBO) - 2023 — Determinado Prefeito procedeu a contratação de agentes públicos por tempo determinado. S
+
+## Tributário e Reforma (58)
+
+- 03. Direito Tributário > 03. Código Tributário Nacional (Lei Seca) · O item abaixo está certo ou errado? — A contribuição de melhoria relativa a cada imóvel será determinada pelo rateio da parcela do custo da 
+- 03. Direito Tributário > 03. Código Tributário Nacional (Lei Seca) · O item abaixo está certo ou errado? — Julgada procedente a consignação em pagamento, o pagamento se reputa efetuado e a importância consigna
+- 03. Direito Tributário > 01. Introdução ao Direito Tributário · A receita é originária quando for decorrente da exploração, pelo Estado, de seu próprio patrimônio.
+- 03. Direito Tributário > 01. Introdução ao Direito Tributário · A receita é derivada quando for decorrente da exploração do patrimônio particular com o uso do poder de soberania do Estado.
+- 03. Direito Tributário > 01. Introdução ao Direito Tributário · Quando o Estado obtém receita por meio de tributos podemos dizer que se trata de uma receita derivada.
+- 03. Direito Tributário > 01. Introdução ao Direito Tributário · Quando o Estado obtém receita por meio de aluguéis de imóveis podemos dizer que se trata de uma receita originária.
+- 03. Direito Tributário > 01. Introdução ao Direito Tributário · O tributo parafiscal é aquele cuja função preponderante é arrecadar para entidades que atuam paralelamente ao Estado de modo independente, o
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — O ICMS incide sobre alienação de salvados de sinistro pelas seguradoras.
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — Calcula-se o imposto de transmissão causa mortis sobre o saldo credor da promessa de compra e venda de imóvel, no momento da aber
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — Sobre os honorários do advogado contratado pelo inventariante, com a homologação do juiz, incide o imposto de transmissão "causa 
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — É ilegítima a incidência do ICMS na comercialização de exemplares de obras cinematográficas, gravados em fitas de videocassete.
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — O contribuinte faz jus à concessão ou à manutenção da isenção do imposto de renda, não se lhe exigindo a demonstração da contempo
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — O ISS incide sobre o valor dos serviços de assistência médica, excluindo-se deles as refeições, os medicamentos e as diárias hosp
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — A obtenção ou a renovação do Certificado de Entidade Beneficente de Assistência Social (Cebas) exime a entidade do cumprimento do
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · (C ou E) — As sociedades corretoras de seguros, que não se confundem com as sociedades de valores mobiliários ou com os agentes autônomos de
+- Super Combo - Flashcards ANKI > 19 - Direito Tributário · ➢ FGV - Técnico da Fazenda Estadual (SEFAZ AM) - 2022 — Determinado Estado da Federação passou a cobrar IPVA dos donos de bicicletas elétric
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — O ICMS incide sobre a alienação de salvados de sinistro pelas seguradoras.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — É inadmissível a interdição de estabelecimento como meio coercitivo para cobrança de tributo.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — É inadmissível a apreensão de mercadorias como meio coercitivo para pagamento de tributos.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — Constitui fato gerador do ICMS a saída física de máquinas, utensílios e implementos a título de comoda
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — É lícito à autoridade proibir que o contribuinte em débito adquira estampilhas, despache mercadorias n
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — O imposto de transmissão "causa mortis" é devido pela alíquota vigente ao tempo da abertura da inventá
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O ITCMD não é exigível antes da homologação do cálculo.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — O ITCMD não é exigível após a homologação do cálculo.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · É ilegítima a cobrança de ICMS sobre o fornecimento de alimentação e bebidas em restaurante ou estabelecimento similar, sem lei estadual que
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — Não é isenta de ICMS a mercadoria importada de país signatário do GATT, ou membro da ALALC.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — É legítima a incidência do ICMS na comercialização de exemplares de obras cinematográficas, gravados e
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · Qual garantia constitucional é violada caso a taxa judiciária seja calculada sem limite sobre o valor da causa?
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · A indenização recebida pela adesão ao programa de incentivo à demissão voluntária não está sujeita à incidência do imposto de renda.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — O ISS incide sobre o valor dos serviços de assistência médica, não se incluindo neles as refeições, os
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O ICMS não incide no serviço dos provedores de acesso à Internet.
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — As empresas de construção civil estão obrigadas a pagar ICMS sobre mercadorias adquiridas como insumos
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · O item abaixo está certo ou errado? — Não incide IR sobre os valores percebidos a título de indenização por horas extraordinárias trabalhada
+- 17. Jurisprudência Direito Tributário > 02. Súmulas · Não incide IR sobre a indenização por danos morais.
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É possível que atos infralegais imponham condições para a concessão de parcelamento tributário
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · Não viola o princípio da legalidade tributária a lei que, prescrevendo o teto, possibilita o ato normativo infralegal fixar o valor de taxa,
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · É inconstitucional norma que prevê a incidência do imposto de renda sobre valores — percebidos pelo alimentado a título de alimentos ou pens
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Incide IR sobre o preço recebido em virtude de cessão com deságio de precatório
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — A cobrança de IPI sobre veículo importado para uso próprio configura bitributação.
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — Sujeita-se a anterioridade nonagesimal a postergação do direito do contribuinte do ICMS de usufruir de
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — É legítima a incidência do ISSQN nas prestações de serviços de reparos navais em embarcações de bandei
+- 17. Jurisprudência Direito Tributário > 01. Informativos (por tema) · O item abaixo está certo ou errado? — O Imposto sobre ISSQN não incide sobre o contrato de franquia em virtude da natureza híbrida do contra
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Julgue se o item a seguir está certo ou errado. — Tanto as administradoras de cartões de crédito quanto as associações de poupança e emprést
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Julgue se o item a seguir está certo ou errado. — Na hipótese de haver fornecimento de informações constantes de cadastro de emitentes de ch
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Julgue se o item a seguir está certo ou errado. — Não constitui violação do dever de sigilo o fornecimento de dados financeiros e de pagamen
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Julgue se o item a seguir está certo ou errado. — O dever de sigilo é extensivo ao Banco Central do Brasil, em relação às operações que real
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · O Banco Central do Brasil e a Comissão de Valores Mobiliários fornecerão à Advocacia-Geral da União as informações e os documentos necessári
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ pagamentos efetuados em moeda corrente ou em cheques;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ emissão de ordens de crédito ou documentos assemelhados;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ contratos de mútuo;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ descontos de duplicatas, notas promissórias e outros títulos de c
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ aquisições e vendas de títulos de renda fixa ou variável;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ aplicações em fundos de investimentos;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Segundo a Lei do Sigilo Bancário, consideram-se operações financeiras: — ➢ aquisições de moeda estrangeira;
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Quando, no exercício de suas atribuições, o Banco Central do Brasil e a Comissão de Valores Mobiliários verificarem a ocorrência de crime de
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · O que acontece se houver a quebra de sigilo, fora das hipóteses autorizadas na Lei do Sigilo Bancário?
+- SEFAZ GO - Auditor Fiscal > Direito Tributário · Qual é a pena aplicável para a conduta de omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos da 
+- Reforma Tributária · Segundo LC 214/25 - Reforma Tributária; — O IVA dual é o modelo adotado em outros países;
+
+## Língua Portuguesa (191)
+
+- 10. Português > 01. Ortografia · Pode-se utilizar porque para substituir "pois", "uma vez que" e "para que".
+- 10. Português > 01. Ortografia · Pode-se utilizar por que para substituir a expressão "por que motivo".
+- 10. Português > 01. Ortografia · Utiliza-se porquê com valor de substantivo.
+- 10. Português > 01. Ortografia · Utiliza-se por quê em setenças interrogativas, no final da frase.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Você sabe porquê ele não compareceu ao exame?
+- 10. Português > 01. Ortografia · Complete a lacuna: — Faltamos ao compromisso, porque foi necessário.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Ele foi excluído do grupo por que?
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Desconhecemos o porquê de tanta rebeldia.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Não frequentou as aulas porquê estava doente.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Por quê você não frequentou as aulas neste semestre?
+- 10. Português > 01. Ortografia · Ele foi questionado várias vezes por que não manifestou seu interesse em participar do concurso.
+- 10. Português > 01. Ortografia · Há um porquê a ser esclarecido.
+- 10. Português > 01. Ortografia · Por que ele se mantém em silêncio?
+- 10. Português > 01. Ortografia · Ele se nega a falar por quê?
+- 10. Português > 01. Ortografia · Por que você me chamou?
+- 10. Português > 01. Ortografia · O item abaixo está certo — ou errado? — "Dia-a-dia" vai melhorando a saúde — do paciente.
+- 10. Português > 01. Ortografia · O item abaixo está certo — ou errado? — A — palavra “micro-ondas” foi — escrita corretamente.
+- 10. Português > 01. Ortografia · O item abaixo está certo — ou errado? — A palavra “viceprefeito” foi — escrita corretamente.
+- 10. Português > 01. Ortografia · O item abaixo está certo — ou errado? — A — palavra “mal-feito” foi — escrita corretamente.
+- 10. Português > 01. Ortografia · O item abaixo está certo — ou errado? — A palavra "super-romântico" foi escrita corretamente.
+- 10. Português > 01. Ortografia · Uma — vida completa é construída dia a dia.
+- 10. Português > 01. Ortografia · A minha vizinha é muito mal-educada..
+- 10. Português > 01. Ortografia · Esse é o — novo gerente que veio nos coordenar.
+- 10. Português > 01. Ortografia · Em regra, usa-se o hífen em prefixos quando?
+- 10. Português > 01. Ortografia · Em regra, não se usa o hífen em prefixos quando?
+- 10. Português > 01. Ortografia · Por que não se utiliza hífen na seguinte palavra "superenvelhecimento"?
+- 10. Português > 01. Ortografia · "Onde você está?"
+- 10. Português > 01. Ortografia · Nós ficaremos onde.
+- 10. Português > 01. Ortografia · Não sei aonde irei assim.
+- 10. Português > 01. Ortografia · Aonde você vai hoje?
+- 10. Português > 01. Ortografia · O lugar aonde eu vou não é da sua conta.
+- 10. Português > 01. Ortografia · Este é o livro donde tirei os meus posicionamentos.
+- 10. Português > 01. Ortografia · Donde vem tanta injustiça?
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Aonde" é utilizado com verbos que indicam movimento.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Usamos “onde” com verbos que, quando questionados, aceitam a expressão em algum lugar.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Usamos “onde” com verbos que indicam lugar estático.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — As expressões onde, de onde e daonde são equivalentes e podem ser utilizadas de acordo com as normas g
+- 10. Português > 01. Ortografia · Quais são os termos equivalentes da palavra "onde"?
+- 10. Português > 01. Ortografia · Qual a caracaterística dos verbos para ser utilizado o "onde"?
+- 10. Português > 01. Ortografia · "Aonde" é utilizado quando?
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Fevereiro é o mês onde acontece o carnaval." — O emprego do "onde" está correto.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Ele disse que não vinha mais, foi onde fiquei desanimado." — O emprego do "onde" está correto.
+- 10. Português > 01. Ortografia · Aonde foi o seu pai? Não vejo ele desde cedo.
+- 10. Português > 01. Ortografia · Onde está a minha caneta?
+- 10. Português > 01. Ortografia · Donde você veio?
+- 10. Português > 01. Ortografia · O país donde vim é muito frio.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — As palavras "inter-relação", "microorganismo", "sobre-humano" e"superpoder" estão utililizando o empre
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — As palavras "ultra-secreto" e "anti-reforma" estão utilizando de forma correta o emprego do hífen.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — A palavra "cara-a-cara" está de acordo com as regras do hífen.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — O termo "ultrassom" não deve ser separado por hífen, pois quando o prefixo termina com vogal e a palav
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Os convidados da festa que já chegaram são: Júlia, Renata, Paulo e Marcos."
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — O professor disse: — - A prova não será fácil.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Caos e revolta na cidade: cobrança de impostos abusiva faz o povo se rebelar."
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Cindy (a aluna mais inteligente da turma) passou em 1º lugar." — Os parênteses foram empregados para 
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — O chefe perguntou a Pedro: — - Por que você chegou atrasado na reunião? — Os dois-pontos foram utiliza
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — Utiliza-se o ponto de exclamação [ ! ] após vocativo, imperativo, interjeição ou qualquer frase que de
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Você já estudou hoje?" — A interrogação é utilizada para perguntas indiretas.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "O meu amigo — o que nunca se interessou por nada — vai começar a estudar para concursos."
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Vai, Carlos! Ser gauche na vida." – Carlos Drummond de Andrade. — As aspas são utilizadas entre citaç
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — O travessão [ — ] tem a função de iniciar um discurso direto.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — O ponto e vírgula [ ; ] pode separar itens em uma enumeração.
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — As aspas [ " " ] servem para isolar expressões que fogem à norma e também são usadas em citações dentr
+- 10. Português > 01. Ortografia · O item abaixo está certo ou errado? — "Não sei se devo aceitar o convite..." — As reticências foram utilizadas para indicar uma objetividade
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "Ler todo livro é difícil" manterá o sentido se reescrita: "Ler o livro inteiro é difícil".
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Na frase: “O muro do terreno foi derrubado”, a palavra sublinhada equivale a um substantivo concreto.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — São exemplos de substantivos abstratos "tristeza", "sabedoria, "barulho".
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "derrota, anjo, oposição." — São exemplos de três substantivos abstratos.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "Deus, diabo, fé." — Temos exemplos de três substantivos concretos.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — O substantivo “chefe” equivale a um substantivo comum de — dois gêneros.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Substantivos sobrecomuns são os substantivos que têm um só — gênero gramatical para designar pessoas d
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Comum-de-dois são substantivos que apresentam uma só forma — para os dois gêneros, mas distinguem o ma
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Substantivos epicenos necessitam de contexto ou do artigo — para determina o gênero feminino ou mascul
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Na frase, “A equipe toda trabalhou muito”, há um substantivo coletivo.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — São substantivos epicenos peixe, cão, cobra.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — O adjetivo “argentino-boliviano” é biforme.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — No trecho “... plano político-social...”, o vocábulo "político-social" é um adjetivo composto e — bifo
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “A rede pública foi a que mais cresceu em número de matrículas.” — Na frase acima, encontramos dois ad
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — O verbo “avaliaram” é um verbo regular.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “...Deve haver políticas sociais voltadas para os pequenos agricultores..." — O verbo "haver" é impess
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — A forma verbal “disse” é regular.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “A agenda da inovação é tão avassaladora que — não haverá sociedade que dela não se beneficiará.” — O 
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “A agenda da inovação é tão avassaladora que — não haverá sociedade que dela não se beneficiará” o ver
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “A agenda da inovação é tão avassaladora que não haverá — sociedade que dela não se beneficiará.” — A 
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Verbos regulares são aqueles cujos radicais se mantêm inalterados em todas as suas — flexões e cujas d
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — A forma verbal “propicie” está flexionada no tempo futuro do modo — subjuntivo.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "Há décadas, países como China e Índia têm enviado estudantes para países — centrais, com resultados m
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "Havia enormes poças de água molhada nas partes baixas do terreno." — O verbo "haver" poderia ser subs
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — “Visitei o museu de minha cidade, o qual me deixou maravilhado.” — Na frase, usou-se “o qual” — no lug
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Na frase, “Os livros não só instruem, mas também divertem.”, a locução conjuntiva, “mas — também” tran
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — "Há ainda a ressaltar a diferença entre estas duas estratégias." — A conjunção "ainda" na frase acima,
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Na frase, “Penso, logo existo.”, a conjunção “logo” expressa explicação e pode ser substituída — por “
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — Na frase, “Não aprovo nem permitirei essas coisas.”, a conjunção “nem” transmite o sentido de — adição
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — I - A sua pesquisa é clara e objetiva. — II - Tentei chegar mais cedo, e não consegui. — A conjunção c
+- 10. Português > 02. Morfologia · Na frase, “Carlos fala, e não faz.”, a conjunção — "e" expressa adversidade.
+- 10. Português > 02. Morfologia · Na frase, "Não tenha receio, pois eu a protegerei.", a conjunção “pois” apresenta valor explicativo.
+- 10. Português > 02. Morfologia · "Ou escolho agora, ou fico sem presente de aniversário." — O "ou" é uma conjunção que expressa valor semântico de — alternância.
+- 10. Português > 02. Morfologia · O item abaixo está certo ou errado? — São conjunções subordinativas concessivas: porquanto, conquanto, embora e se bem que.
+- 10. Português > 02. Morfologia · "...mas o tatu pensa de outra maneira. Não que ele seja insensível aos amavios do plenilúnio; é sensível, e muito. Não lhe deixam, porém, cu
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Havia, igualmente, painéis mostrando a cadeia alimentar — marítima, as expedições pioneiras nas profu
+- 10. Português > 03. Sintaxe · A frase "Há muitos anos não venho aqui." apresenta um sujeito inexistente.
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Ó mar salgado, quanto do teu sal São lágrimas de Portugal”. — A expressão destaca é o sujeito da fras
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Fernando Pessoa, o maior poeta português, lançou em vida um único livro: Mensagem." — Na frase acima 
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Segundo Marcos Bagno, especialista no assunto, dizer que o brasileiro não sabe português é um dos mit
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "No período colonial, o Brasil foi orientado pelo direito lusitano." — A vírgula após “colonial" é uti
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Senhores, está havendo um engano. O nosso cozinheiro está chegando, e vai provar que o nosso restaura
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — O vocativo é um chamamento, é o termo — que põe em evidência algum ser a quem se dirige.
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "Três coisas são fundamentais nos estudos: organização, disciplina e compromisso." — Na frase, encontr
+- 10. Português > 03. Sintaxe · Qual é a classificação do aposto destacado na frase abaixo? — "Senhora, romance de José de Alencar, sempre é citado em vestibulares e no Ene
+- 10. Português > 03. Sintaxe · Qual é a classificação do aposto destacado na frase abaixo? — "Nossa empresa possui três ideais fundamentais: qualidade, segurança e honesti
+- 10. Português > 03. Sintaxe · O item abaixo está certo ou errado? — "...declarou o coordenador do Departamento de Saúde Pública da OMS, Carlos Dora." — O termo destacado 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que é um dígrafo?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que é um ditongo?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que é um tritongo?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que é um hiato?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais oxítonas são acentuadas?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais paroxítonas são acentuadas?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais palavras são acentuadas pela regra do hiato?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais são as exceções à regra do hiato?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a regra básica do hífen para os casos de prefixos?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a regra do hífen no caso do prefixo "co"?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · No caso dos prefixos "bem" e "mal", qual é a regra do hífen aplicável?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Além da regra básica do hífen para prefixos, com quais outros prefixos deve-se utilizar hífen?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a diferença entre Mal e Mau?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a diferença entre Mas e Mais?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a diferença entre Se não e Senão?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a diferença entre Acerca de e Cerca de?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que é um dífono?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando uma palavra será classificada como paroxítona?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando uma palavra será classificada como proparoxítona?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Em quais hipóteses a crase será obrigatória?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O uso da vírgula antes do "e" será obrigatório em quais situações?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando o uso da vírgula antes do "e" será desaconselhável?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Utiliza-se vírgula para: — ➢ separar orações interferentes e orações adjetivas explicativas;
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais são os tipos de aposto?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando pode-se utilizar o ponto e vírgula?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando deve-se utilizar o sinal de dois pontos?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando deve-se utilizar o travessão?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais são os tipos de orações subordinadas adjetivas?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quando o uso de uma oração subordinada adjetiva restritiva será impossível?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Quais são os tipos de sujeito?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que caracteriza o sujeito simples?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · O que caracteriza o sujeito oculto?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Como ocorre a concordância verbal com termo coletivo ou expressão partitiva?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Como ocorre a concordância verbal com milhão, bilhão, trilhão, etc?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Na concordância nominal, os determinantes do substantivo devem concordar com ele em gênero e número.
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · Qual é a diferença entre preposições relacionais e preposições nocionais?
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ Agente de Correios (ECT) - 2011 — Tocando em frente — Almir Sater e Renato Teixeira — Ando devagar — Porque já tive pressa — E levo esse s
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ Agente de Correios (ECT) - 2011 — Texto para a questão — O novo estatuto dos Correios permite à estatal associar-se a companhias públicas 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ Agente de Correios (ECT) - 2011 — No tempo em que se andava a cavalo para entregar cartas, era preciso pôr arreios no cavalo, ou seja, era
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ Agente de Correios (ECT) - 2011 — Texto para a questão. — Arrancar a máscara — “Arrancar a máscara” é evidenciar a verdadeira face, revela
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre o uso da impessoalidade nas redações oficiais, julgue o item a seguir. — A redação 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre o uso da impessoalidade nas redações oficiais, julgue o item a seguir. — Uma redaçã
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre o uso da impessoalidade nas redações oficiais, julgue o item a seguir. — Quando ass
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre o uso da impessoalidade nas redações oficiais, julgue o item a seguir. — A redação 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre a formalidade e a padronização das redações oficiais, leia e julgue o item que se s
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre a formalidade e a padronização das redações oficiais, leia e julgue o item que se s
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre a formalidade e a padronização das redações oficiais, leia e julgue o item que se s
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (SAEB BA) - 2023 — Sobre a formalidade e a padronização das redações oficiais, leia e julgue o item que se s
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Escrivão de Polícia (PC BA) - 2022 — Considere o texto a seguir para responder a questão. — Texto II — Assunto: Debates sobre o Pla
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (DPE MT) - 2022 — Redação oficial é a maneira pela qual o Poder Público redige comunicações oficiais e atos 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Guarda Municipal (Pref Manaus) - 2024 — Em referência à Redação Oficial, julgue o item que se segue, em relação ao termo que está e
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Guarda Municipal (Pref Manaus) - 2024 — Em referência à Redação Oficial, julgue o item que se segue, em relação ao termo que está e
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Guarda Municipal (Pref Manaus) - 2024 — Em referência à Redação Oficial, julgue o item que se segue, em relação ao termo que está e
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Escrivão de Polícia (PC BA) - 2022 — Em relação aos pronomes de tratamento empregados, julgue o item que se segue. — a substituição
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Escrivão de Polícia (PC BA) - 2022 — Em relação aos pronomes de tratamento empregados, julgue o item que se segue. — Em um document
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — O vocativo a ser empregado em comunicações dirigidas aos Chefes de Poder é: — A) Digníssimo 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Policial Penal (DGPP GO) - 2024 — A fim de simplificar e uniformizar os fechos para as correspondências oficiais, a Instrução Norma
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Com o objetivo de simplificar e uniformizar o emprego dos fechos para todas as modalidades d
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Julgue o seguinte item sobre a “Identificação do Signatário” nas correspondências oficiais. 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Julgue o seguinte item sobre a “Identificação do Signatário” nas correspondências oficiais. 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Julgue o seguinte item sobre a “Identificação do Signatário” nas correspondências oficiais. 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Julgue o seguinte item sobre a “Identificação do Signatário” nas correspondências oficiais. 
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Delegado de Polícia (PC BA) - 2022 — De acordo com as normas oficiais apontadas para os documento do tipo "Padrão Ofício", julgue o
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Delegado de Polícia (PC BA) - 2022 — De acordo com as normas oficiais apontadas para os documento do tipo "Padrão Ofício", julgue o
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Delegado de Polícia (PC BA) - 2022 — De acordo com as normas oficiais apontadas para os documento do tipo "Padrão Ofício", julgue o
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Delegado de Polícia (PC BA) - 2022 — De acordo com as normas oficiais apontadas para os documento do tipo "Padrão Ofício", julgue o
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Profissional de Nível Médio (Pref Cuiabá) - 2019 — O endereçamento é a parte do documento que informa quem receberá o expediente. E
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Agente de Saúde (Pref Cuiabá) - 2023 — Julgue o item a seguir sobre o emprego do itálico na redação oficial. — Títulos de publicaçõ
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (DPE MT) - 2022 — A mensagem em redação oficial é o instrumento de comunicação oficial entre Chefes dos Pode
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — Em regra, a exposição de motivos é dirigida ao Presidente da República por um Ministro de Es
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Assistente de Previdência e Assistência à Saúde (AMPASS) - 2024 — Sobre o uso do Correio eletrônico (e-mail) nas redações oficiais,
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Assistente de Previdência e Assistência à Saúde (AMPASS) - 2024 — Sobre o uso do Correio eletrônico (e-mail) nas redações oficiais,
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (DPE MT) - 2022 — Segundo o Manual de Redação da Presidência da República, julgue o seguinte item sobre e-ma
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Técnico Administrativo (DPE MT) - 2022 — Segundo o Manual de Redação da Presidência da República, julgue o seguinte item sobre e-ma
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — A respeito do uso do Correio Eletrônico, julgue o item que se segue. — não se recomenda o pr
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — A respeito do uso do Correio Eletrônico, julgue o item que se segue. — deve empregar uma var
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — A respeito do uso do Correio Eletrônico, julgue o item que se segue. — apresenta uma definiç
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — A respeito do uso do Correio Eletrônico, julgue o item que se segue. — transformou-se na pri
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Assistente Administrativo de Contratos e Convênios (FSA) - 2019 — Quanto aos Princípios Constitucionais que orientam a Redação Ofic
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Redator (CM Feira de Santana) - 2018 — A respeito da linguagem dos Atos e Comunicações Oficiais, julgue o item que se segue. — Os a
+- Super Combo - Flashcards ANKI > 01 - Língua Portuguesa · ➢ IBFC - Assistente Administrativo (MGS) - 2023 — Julgue o item que se segue, em relação à ortografia e acentuação das palavras. — Os pais c
+
+## Estatística (17)
+
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por população?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Em quais casos a população será considerada finita?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Quais são as principais desvantagens de se realizar um censo?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por frequência absoluta?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por frequência relativa?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por densidade de frequência?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por histogramas?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Por que se diz que o uso de um histograma pode causar algum nível de perda de informações?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por gráficos em linhas?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por gráficos em barras?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por gráficos em colunas?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por gráficos de setores?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que se entende por moda?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · O que é somatório ou notação sigma?
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Julgue se o item a seguir está certo ou errado. — Em uma turma de 20 alunos, as idades são: 15, 16, 17, 18, 15, 16, 15, 19, 20, 17, 16, 16, 
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Julgue se o item a seguir está certo ou errado. — Em uma competição de corrida, os tempos (em minutos) de conclusão de uma amostra de partic
+- Super Combo - Flashcards ANKI > 28 - Estatística (noções) · Julgue se o item a seguir está certo ou errado. — Em uma pesquisa sobre a altura dos alunos de uma escola, os seguintes dados foram obtidos:
+
+## REF (0)
+
+
+## DT (0)
+
+
+## CONST (0)
+
+
+## ADM (0)
+
+
+## FIN (0)
+
+
+## CASP (0)
+
+
+## FINPUB (0)
+
+
+## CG (0)
+
+
+## CAV (0)
+
+
+## AUD (0)
+
+
+## PORT (0)
+
+
+## RL (0)
+
+
+## MF (0)
+
+
+## EST (0)
+
