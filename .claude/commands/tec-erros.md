@@ -43,7 +43,7 @@ Se várias questões do mesmo lote erram por um **padrão de comportamento** (ex
 
 ## Passo 5 — heading de dia
 
-Igual o `/tirar-duvida` faz: antes da primeira entrada de hoje em `## 💭 Dúvidas respondidas`, insira `### dd/mm` (sem hora) se ainda não existir um heading pra esse dia nessa nota — linha em branco antes e depois. Não repita o heading se já tiver entrada de hoje ali (é só a primeira do dia que abre o heading).
+Igual o `/tirar-duvida` faz: antes da primeira entrada de hoje em `## 💭 Dúvidas respondidas`, insira `### dd/mm` (sem hora) se ainda não existir um heading pra esse dia nessa nota — linha em branco antes e depois. Não repita o heading se já tiver entrada de hoje ali (é só a primeira do dia que abre o heading). Escreva sempre no formato plano (heading + callouts `> [!question]-`); depois de gravar todas as entradas do lote, rode `python3 PY/erros-dias.py "Erradas/ERRO <MATÉRIA>.md"` (uma vez): ele envolve o dia num bloco recolhível `[!calendar]-` e deixa o dia mais novo no topo.
 
 ## Antes de reportar como feito
 

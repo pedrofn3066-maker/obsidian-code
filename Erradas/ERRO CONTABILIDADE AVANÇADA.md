@@ -88,268 +88,271 @@ Um quinto processo, considerado remoto no ano anterior, foi condenado em última
 
 ## 💭 Dúvidas respondidas
 
-*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, a mais nova no fim.)*
-
-### 22/09
-
-> [!question]- 22/09 20:00 · Contabilidade Avançada · FCC (SEFAZ PI 2015) — Passivo com juros compostos + correção por índice de preços
-> TEC #256477. Em 30/09/2013, uma empresa obteve um empréstimo no valor de R$ 200.000,00 que será liquidado integralmente (principal e juros) em 30/09/2016. A taxa de juros compostos contratada foi 1% ao mês e o saldo do empréstimo é corrigido por um índice de preços que variou 3% entre a data da obtenção do empréstimo e a data de 31/12/2013. Considere que os meses são de 30 dias corridos.
->
-> O valor contábil evidenciado no Balanço Patrimonial de 31/12/2013 deste empréstimo foi, em reais:
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) 206.000,00</mark> · <mark style="background:#affad1">(B) 212.242,01</mark> · (C) 212.180,00 · (D) 272.000,00 · (E) 280.160,00
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
-> **Resolução do professor (colada):**
-> 1) Cálculo do montante em 31/12/2013 (3 meses): Montante = 200.000 × (1,01)³ = 206.060,20
-> 2) Correção pelo índice de preços de 3%: Valor contábil = 206.060,20 + 3% = 212.242,01
-> **Obs.:** boa questão. Nunca tinha feito ainda questão com essa noção de correção de índice de preço atrelado depois do juros do empréstimo.
->
-> > [!success] ✅ Resposta — B (212.242,01)
-> > <mark style="background:#fff88f">Os juros compostos capitalizam primeiro (sobre o principal); a correção pelo índice de preços incide depois, sobre o saldo já capitalizado</mark> — não sobre os R$ 200.000,00 originais. É capitalização em dois estágios, um em cima do outro.
-> >
-> > 1. **Juros compostos**, 3 meses (30/09 a 31/12/2013), taxa 1% a.m.: Montante = 200.000 × (1,01)<span class="g-num">³</span> = **206.060,20**.
-> > 2. **Correção pelo índice de preços**, <span class="g-num">3%</span>, sobre o montante já com juros: 206.060,20 × 1,03 = **212.242,01**.
->
-> > [!example]- 🧩 Quadro — por que a A e a D erram
-> > | Alt. | O que fez | Erro |
-> > | --- | --- | --- |
-> > | **A — 206.000,00** | 200.000 × (1 + 3 × 1%) | usou **juros simples** (foi o seu erro) em vez de compostos, e nem aplicou a correção |
-> > | **B — 212.242,01** | 200.000 × 1,01³ × 1,03 | correto: juros compostos, depois correção |
-> > | **D — 272.000,00** | provavelmente aplica a correção sobre os 3 anos inteiros do contrato, não sobre o trimestre até 31/12/2013 | mistura o prazo total com a data de corte do balanço |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Duas capitalizações em sequência (juros compostos → correção monetária), e a pergunta pede a data de corte do **balanço** (31/12/2013), não a data de vencimento do contrato (30/09/2016). Fácil aplicar só uma das duas ou usar o prazo errado.
->
-> > [!tip] 💡 Macete
-> > Quando o enunciado tem **duas taxas** (juros do contrato + índice de preços), capitalize uma **depois da outra**, nunca some as taxas antes de aplicar (1% × 3 meses ≠ mesma base do índice de 3%).
->
-> > [!info] 🔗 Na matéria
-> > Esse padrão (capitalizar juros compostos e depois aplicar uma correção sobre o saldo) segue a mesma lógica do método de **Empréstimos** do cofre (VCL → Encargos do Período → Saldo Líquido, `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`), mas a combinação específica juros + índice de preços **não está no cofre** — nada a grifar.
-> > **Fonte:** resolução do professor colada na captura · cálculo conferido nesta resposta (sem necessidade de fonte externa — é matemática financeira, não dispositivo de norma)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (passivo a juros compostos), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) calculou a despesa e o saldo das debêntures pela taxa efetiva, sem correção por índice de preços · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
-
-> [!question]- 22/09 20:12 · Contabilidade Avançada · FCC (SEFAZ AP 2022) — Empréstimo a custo amortizado: VCL, taxa efetiva e custo de transação
-> TEC #2163349. No dia 01/12/2017 a empresa Endividada S.A. obteve um empréstimo nas seguintes condições negociadas com a instituição financeira:
->
-> − Valor do empréstimo: R$ 11.020.000,00
-> − Data de vencimento: 01/12/2019
-> − Forma de liquidação: pagamento integral (principal e juros) na data de vencimento
-> − Taxa de juros compostos negociada: 3% ao mês
-> − Na data da obtenção do empréstimo a empresa pagou, para a instituição financeira, custos de transação no valor total de R$ 1.020.000,00
->
-> Sabendo-se que este empréstimo é mensurado pelo custo amortizado e que a taxa de custo efetivo da operação é 3,42% a.m., o valor dos encargos financeiros reconhecido na Demonstração do Resultado de 2017, referente a este empréstimo foi, em reais,
-> (A) 330.600,00 · (B) 300.000,00 · <mark style="background:#affad1">(C) 342.000,00</mark> · (D) 1.320.000,00 · (E) 1.362.000,00
->
-> **Marquei:** 🟩 C · **Gabarito:** 🟩 C (acertei)
-> **Obs.:** mas sinto dúvida quando fala sobre encargos financeiros. Eu tenho dúvidas se o custo de transação para obtenção do empréstimo entra. Eu sei que pelas respostas não entra, mas me gera desconforto. Esse custo de transação para obtenção do empréstimo entra em algum cálculo de demonstração contábil ou só serve para reduzir o valor do empréstimo? Queria que fizesse o lançamento do balanço patrimonial na data da obtenção do empréstimo para entender como as contas aparecem.
->
-> > [!success] ✅ Resposta — C (342.000,00) e o papel do custo de transação
-> > <mark style="background:#fff88f">O custo de transação nunca vira uma despesa própria: ele só reduz o valor de captação líquido (VCL), que é a base sobre a qual a taxa efetiva incide</mark>. É por isso que, quanto maior o CT, maior a taxa efetiva (3,42% > 3% nominal) — o custo é "embutido" no juro, não lançado à parte.
-> >
-> > 1. **VCL** = Valor do Empréstimo − Custo de Transação = 11.020.000 − 1.020.000 = **<span class="g-num">10.000.000,00</span>**.
-> > 2. **Encargos financeiros de 2017** (1 mês, de 01/12 a 31/12/2017) = VCL × Taxa Efetiva = 10.000.000 × 3,42% = **342.000,00**.
-> >
-> > O custo de transação **não aparece de novo** em nenhum cálculo posterior: ele já fez seu efeito ao reduzir o VCL, que é o saldo que cresce mês a mês pelos encargos até chegar ao valor de resgate no vencimento.
->
-> > [!example]- 🧩 Quadro — lançamento na obtenção do empréstimo (01/12/2017)
-> > **Método líquido** (o que o cofre usa em Empréstimos — registra direto pelo VCL):
-> > ```
-> > D Caixa                         10.000.000
-> > C Empréstimos a Pagar (Passivo)              10.000.000
-> > ```
-> > **Método bruto** (o que o cofre usa em Debêntures — mesmo resultado líquido, com conta retificadora):
-> > ```
-> > D Caixa                         10.000.000
-> > D Custo de Transação a Apropriar    1.020.000   (retificadora do passivo)
-> > C Empréstimos a Pagar (Passivo)              11.020.000
-> > ```
-> > Nos dois, o **saldo líquido do passivo** em 01/12/2017 é R$ 10.000.000,00 (= VCL). Em 31/12/2017, some o encargo do mês:
-> > ```
-> > D Despesas Financeiras (DRE)       342.000
-> > C Empréstimos a Pagar (Passivo)              342.000
-> > ```
-> > Saldo do passivo em 31/12/2017 = 10.000.000 + 342.000 = **10.342.000,00**, e assim por diante, mês a mês, até atingir o valor de resgate em 01/12/2019.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A (A) 330.600 usa a taxa nominal de 3% sobre o VCL (10.000.000 × 3,3%… não bate) ou sobre o valor cheio; a (D) e (E) aplicam a taxa sobre o valor bruto do empréstimo (11.020.000), sem descontar o CT — o erro mais comum é esquecer que a taxa efetiva incide sobre o **líquido**, não sobre o valor contratado.
->
-> > [!tip] 💡 Macete
-> > Custo de transação **não é despesa**, é **desconto na entrada**: emagrece o VCL, e é essa base emagrecida que cresce pela taxa efetiva até virar o valor cheio lá na frente.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;|Contabilidade Avançada › Empréstimos]] — **grifado agora:** as fórmulas VCL = Valor do Empréstimo − Custo de Transação e Encargos = VCL × Taxa Efetiva (mesmo método do exemplo do cofre, só com números diferentes).
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q51 (gab. D, preliminar) cobrou a mesma regra: o custo de transação reduz o valor líquido recebido (22.000.000 − 608.765,77) e os encargos saem da taxa efetiva sobre ele (7,5% × 21.391.234,23 = 1.604.342,57) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q51]] · E a FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) repetiu a regra: os custos de transação reduzem o valor líquido recebido e os juros saem pela taxa efetiva (9%) sobre ele · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
-
-### 27/09
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (AMAZUL 2026) — Equivalência patrimonial: resultado negativo quando a investida tem prejuízo
-> TEC #3798971. Uma sociedade empresária apresentou, em sua Demonstração do Resultado, entre as despesas operacionais, a conta "resultado com equivalência patrimonial", com saldo negativo de R$18.000.
->
-> O fato foi considerado
-> (A) incorreto, uma vez que o reconhecimento com equivalência patrimonial não pode ser negativo.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(B) incorreto, uma vez que esse resultado deve ser apresentado como "outras receitas e despesas operacionais".</mark>
-> (C) incorreto, uma vez que esse fato é reconhecido na Demonstração das mutações do patrimônio líquido.
-> <mark style="background:#affad1">(D) correto, uma vez que quando a empresa investida apresenta prejuízo, o resultado com equivalência patrimonial é negativo.</mark>
-> (E) correto, uma vez que a conta é sempre reconhecida como despesa, já que abrange os gastos da empresa investida.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > <mark style="background:#fff88f">Quando a investida tem prejuízo, a investidora reconhece sua participação proporcional como despesa (resultado negativo) de equivalência patrimonial</mark>, e esse resultado passa pela DRE — não é sempre receita, nem está limitado a valores positivos.
-> >
-> > - **(A)** pode sim ser negativo: é exatamente o caso de investida com prejuízo.
-> > - **(B)** é discussão de nomenclatura dentro da DRE; não muda o fato de o saldo poder ser negativo.
-> > - **(C)** o resultado de equivalência (lucro ou prejuízo da investida) passa pela DRE, não direto pela DMPL — só outros resultados abrangentes da investida vão direto ao PL.
-> > - **(E)** não é sempre despesa: quando a investida tem lucro, o resultado de equivalência é receita.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca embaralha "a conta é sempre despesa/nunca pode ser negativa" com o fato de que o sinal do resultado de equivalência **acompanha o resultado da investida** — lucro na investida → receita; prejuízo na investida → despesa (negativo).
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)|Resultado da Equivalência Patrimonial (REP)]] — a nota já registra o "Resultado Negativo de Equivalência Patrimonial" (limite ao saldo do investimento em coligadas), mas não é texto literal de norma, então não grifei; o ponto específico testado aqui (que esse resultado transita pela DRE, não pela DMPL) não está explícito na nota.
-> > **Fonte:** comentário do TEC (CPC 18 R2, método da equivalência patrimonial)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE cobrou a mesma regra: na Q55 (gab. A, preliminar) o prejuízo de 4 mi da controlada gera equivalência negativa de 3,6 mi (90%), e na Q43 (gab. C) 90% × (−20 + 10) = −9 mi; a IBAM 2026 Guarulhos Q127 (gab. C, preliminar) cobrou o MEP só como método de avaliação de coligada (influência significativa, CPC 18/art. 248 da Lei 6.404) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q55]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · E a FCC 2026 SEFAZ-GO (Específicos) Q31 (gab. D, preliminar) cobrou outro ângulo do MEP: a equivalência de 40% do lucro e o dividendo apenas proposto, que não reduz o investimento · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q31]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (ALEGO 2026) — Ativo Imobilizado (NBC TG 27): divulgação de indenização de terceiros
-> TEC #3823679. De acordo com a NBC TG 27 (R4) – Ativo Imobilizado, as demonstrações contábeis devem divulgar, entre outros pontos, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da(o)
->
-> (A) Balanço Patrimonial.
-> <mark style="background:#affad1">(B) Demonstração do Resultado.</mark>
-> (C) Demonstração do Valor Adicionado.
-> (D) Demonstração de Lucros ou Prejuízos Acumulados.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) Demonstração das Mutações do Patrimônio Líquido.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">A indenização de terceiros por imobilizado desvalorizado, perdido ou abandonado transita pelo resultado do período</mark> — por isso, quando não divulgada separadamente, ela aparece no corpo da própria **Demonstração do Resultado** (item 74(d), NBC TG 27 R4), não no BP, na DVA, na DLPA ou na DMPL.
-> > - **(A)** o BP mostra posição patrimonial numa data, não é o veículo indicado pela norma.
-> > - **(C)** a DVA evidencia distribuição de riqueza gerada, sem previsão normativa para essa divulgação.
-> > - **(D)** a DLPA trata das mutações de lucros acumulados, não de divulgações sobre imobilizado.
-> > - **(E)** mesma lógica: a DMPL não é o demonstrativo apontado pela norma para esse caso.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Troca a DRE pela DMPL (E) — ambas "soam" como lugar de divulgação de eventos patrimoniais, mas a norma aponta especificamente o corpo da demonstração do **resultado**, porque a indenização já transitou pelo resultado do período.
->
-> > [!quote]- 📜 Texto literal — NBC TG 27 (R4), item 74(d)
-> > "o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da demonstração do resultado."
->
-> > [!info] 🔗 Na matéria
-> > Não achei heading de Ativo Imobilizado nem em `P2 - Contabilidade Avançada e de Custos.md` nem em `P1 - Contabilidade Geral.md` — não está no cofre.
-> > **Fonte:** comentário do TEC, citando NBC TG 27 (R4), item 74(d)
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (AMAZUL 2026) — Contas a Receber: exemplo (duplicatas de vendas a prazo)
-> TEC #3798925. No âmbito da Contabilidade, as contas a receber representam direitos que a entidade possui em relação a terceiros, decorrentes de transações cujo recebimento ocorrerá futuramente. Esses direitos podem surgir, por exemplo, de vendas a prazo, de valores depositados em instituições financeiras ou de outros contratos que asseguram o recebimento de recursos.
->
-> Considerando o conceito de contas a receber, assinale a opção que apresenta corretamente um exemplo dessa categoria contábil.
-> (A) Equipamentos adquiridos para uso operacional da empresa.
-> <mark style="background:#affad1">(B) Duplicatas emitidas em razão de vendas a prazo realizadas pela entidade.</mark>
-> (C) Obrigações assumidas pela empresa com fornecedores de mercadorias.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) Gastos antecipados relacionados a seguros contratados para exercícios futuros.</mark>
-> (E) Investimentos mantidos para obtenção de controle societário em outras empresas.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">Duplicatas emitidas por venda a prazo são o exemplo clássico de contas a receber</mark>: direito de receber de terceiro, decorrente de transação já realizada.
-> > - **(A)** equipamentos são ativo imobilizado, bem tangível de uso, não direito de recebimento.
-> > - **(C)** obrigações com fornecedores são passivo (contas a pagar), o oposto de contas a receber.
-> > - **(D)** seguro a vencer é despesa antecipada (direito a apropriar como despesa), não valor a receber de terceiro.
-> > - **(E)** investimentos permanentes ficam no Ativo Não Circulante – Investimentos, não em contas a receber.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Mistura direito de receber dinheiro de terceiro (contas a receber) com despesa antecipada já paga (D) — as duas ficam no ativo circulante, mas são categorias diferentes.
->
-> > [!info] 🔗 Na matéria
-> > Não achei heading de Contas a Receber/Balanço Patrimonial (conceito de duplicatas) nem em `P2 - Contabilidade Avançada e de Custos.md` nem em `P1 - Contabilidade Geral.md` — não está no cofre.
-> > **Fonte:** comentário do TEC
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 30/09
 
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FCC (Auditor Fiscal da Fazenda Estadual, SEFAZ CE, 2026) — Resultado abrangente total: lucro líquido + ORA
-> As informações a seguir foram obtidas das demonstrações contábeis de uma empresa, referem-se ao ano de 2024 e os valores estão expressos em reais:
->
-> Aumento do Capital Social 6.000.000 · Ajuste a valor justo de Propriedades para investimentos 420.000 · Lucro antes de impostos e contribuições 4.750.000 · Distribuição de dividendos 1.260.000 · Ajuste positivo de ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes (líquido de tributos) 720.000 · Lucro líquido do exercício 4.200.000 · Ajuste negativo de ativos financeiros mensurados ao valor justo por meio do resultado 500.000 · Ganho na conversão de demonstrações contábeis de empresa coligada no exterior 900.000 · Ganho na alienação de investimentos 750.000
->
-> Utilizando as informações apresentadas, o valor total do resultado abrangente evidenciado pela empresa na Demonstração do Resultado Abrangente no exercício de 2024 foi, em reais,
->
-> (A) 4.560.000
-> <mark style="background:#affad1">(B) 5.820.000</mark>
-> (C) 5.070.000
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) 5.320.000</mark>
-> (E) 4.920.000
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: R$ 5.820.000
-> > <mark style="background:#fff88f">Resultado abrangente = lucro líquido + ORA</mark>: 4.200.000 + 720.000 (ativos financeiros ao VJ por ORA) + 900.000 (conversão de demonstrações no exterior, CPC 02) = **5.820.000**.
+> [!calendar]- 📅 30/09/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FCC (Auditor Fiscal da Fazenda Estadual, SEFAZ CE, 2026) — Resultado abrangente total: lucro líquido + ORA
+> > As informações a seguir foram obtidas das demonstrações contábeis de uma empresa, referem-se ao ano de 2024 e os valores estão expressos em reais:
 > >
-> > **(D)** 5.320.000 = 5.820.000 − 500.000: você subtraiu o ajuste negativo de ativos financeiros ao VJ **por meio do resultado**, mas ele já está dentro do lucro líquido (4.200.000), então desconta duas vezes. Também ficam de fora, por já estarem no lucro ou serem transações com sócios: propriedade para investimento ao valor justo (vai ao resultado, CPC 28), ganho na alienação de investimentos, aumento de capital e dividendos (mutações do PL) e o lucro antes de impostos (parte do LLE, que já é o ponto de partida).
+> > Aumento do Capital Social 6.000.000 · Ajuste a valor justo de Propriedades para investimentos 420.000 · Lucro antes de impostos e contribuições 4.750.000 · Distribuição de dividendos 1.260.000 · Ajuste positivo de ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes (líquido de tributos) 720.000 · Lucro líquido do exercício 4.200.000 · Ajuste negativo de ativos financeiros mensurados ao valor justo por meio do resultado 500.000 · Ganho na conversão de demonstrações contábeis de empresa coligada no exterior 900.000 · Ganho na alienação de investimentos 750.000
+> >
+> > Utilizando as informações apresentadas, o valor total do resultado abrangente evidenciado pela empresa na Demonstração do Resultado Abrangente no exercício de 2024 foi, em reais,
+> >
+> > (A) 4.560.000
+> > <mark style="background:#affad1">(B) 5.820.000</mark>
+> > (C) 5.070.000
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) 5.320.000</mark>
+> > (E) 4.920.000
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: R$ 5.820.000
+> > > <mark style="background:#fff88f">Resultado abrangente = lucro líquido + ORA</mark>: 4.200.000 + 720.000 (ativos financeiros ao VJ por ORA) + 900.000 (conversão de demonstrações no exterior, CPC 02) = **5.820.000**.
+> > >
+> > > **(D)** 5.320.000 = 5.820.000 − 500.000: você subtraiu o ajuste negativo de ativos financeiros ao VJ **por meio do resultado**, mas ele já está dentro do lucro líquido (4.200.000), então desconta duas vezes. Também ficam de fora, por já estarem no lucro ou serem transações com sócios: propriedade para investimento ao valor justo (vai ao resultado, CPC 28), ganho na alienação de investimentos, aumento de capital e dividendos (mutações do PL) e o lucro antes de impostos (parte do LLE, que já é o ponto de partida).
+> >
+> > > [!example]- 🧩 Quadro — cada item do enunciado
+> > > | Item | Valor | Entra no resultado abrangente? |
+> > > | --- | --- | --- |
+> > > | Lucro líquido | 4.200.000 | ponto de partida |
+> > > | Ativos fin. ao VJ por **ORA** | 720.000 | sim (ORA) |
+> > > | Conversão de coligada no exterior | 900.000 | sim (ORA, CPC 02) |
+> > > | Ativos fin. ao VJ por **resultado** | −500.000 | não, já está no lucro líquido |
+> > > | Propriedade para investimento a VJ | 420.000 | não, vai ao resultado (CPC 28) |
+> > > | Ganho na alienação de investimentos | 750.000 | não, já está no lucro líquido |
+> > > | Aumento de capital; dividendos | 6.000.000; 1.260.000 | não, são transações com sócios |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca lista itens que parecem "ajuste de valor justo" mas só os rotulados **por meio de outros resultados abrangentes** são ORA; o ajuste "por meio do resultado" e o da propriedade para investimento já estão no lucro. Também põe lucro antes de impostos e transações com sócios como distratores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — a conversão cambial de operações no exterior (linha 2142) foi grifada agora. A lista de ORA do cofre traz AAP (ativos "disponíveis para venda", CPC 38) e **não** o item "ativos financeiros ao VJ por ORA" (CPC 48) nem a regra de que a propriedade para investimento a valor justo vai ao resultado; ficam fora do cofre.
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2142` · comentário do TEC, com CPC 02 e CPC 28 · TEC #4122852
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-CE Q52 (gab. B, preliminar) é este registro: marcou D, o gabarito é B, como aqui · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q52]] · E a FCC 2026 SEFAZ-GO (Específicos) Q27 (gab. A, preliminar) cobriu o outro lado do valor justo por OCI: só os juros dos ativos a VJORA vão ao resultado, o restante da variação vai ao OCI · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
 >
-> > [!example]- 🧩 Quadro — cada item do enunciado
-> > | Item | Valor | Entra no resultado abrangente? |
-> > | --- | --- | --- |
-> > | Lucro líquido | 4.200.000 | ponto de partida |
-> > | Ativos fin. ao VJ por **ORA** | 720.000 | sim (ORA) |
-> > | Conversão de coligada no exterior | 900.000 | sim (ORA, CPC 02) |
-> > | Ativos fin. ao VJ por **resultado** | −500.000 | não, já está no lucro líquido |
-> > | Propriedade para investimento a VJ | 420.000 | não, vai ao resultado (CPC 28) |
-> > | Ganho na alienação de investimentos | 750.000 | não, já está no lucro líquido |
-> > | Aumento de capital; dividendos | 6.000.000; 1.260.000 | não, são transações com sócios |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca lista itens que parecem "ajuste de valor justo" mas só os rotulados **por meio de outros resultados abrangentes** são ORA; o ajuste "por meio do resultado" e o da propriedade para investimento já estão no lucro. Também põe lucro antes de impostos e transações com sócios como distratores.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] — a conversão cambial de operações no exterior (linha 2142) foi grifada agora. A lista de ORA do cofre traz AAP (ativos "disponíveis para venda", CPC 38) e **não** o item "ativos financeiros ao VJ por ORA" (CPC 48) nem a regra de que a propriedade para investimento a valor justo vai ao resultado; ficam fora do cofre.
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2142` · comentário do TEC, com CPC 02 e CPC 28 · TEC #4122852
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova — a FCC 2026 SEFAZ-CE Q52 (gab. B, preliminar) é este registro: marcou D, o gabarito é B, como aqui · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q52]] · E a FCC 2026 SEFAZ-GO (Específicos) Q27 (gab. A, preliminar) cobriu o outro lado do valor justo por OCI: só os juros dos ativos a VJORA vão ao resultado, o restante da variação vai ao OCI · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FCC (Analista Legislativo, ALERR, 2026) — Dividendo mínimo obrigatório e adicional: teto da reserva legal
+> > O Patrimônio Líquido apresentado por uma empresa no Balanço Patrimonial de 31/12/2024 era composto pelas contas a seguir: Capital Social 12.000.000 · Reserva Legal 2.100.000 · Reserva Estatutária 600.000 · Reserva de Lucros a Realizar 150.000 · Reserva para Contingências 450.000 · Total do PL 15.300.000.
+> >
+> > Em 2025: lucro líquido de R$ 7.200.000; constituídas Reserva Legal (conforme a Lei das S.A.) e Reserva Estatutária de 10% do Lucro Líquido deduzido da Reserva Legal; revertida a totalidade da Reserva de Lucros a Realizar.
+> >
+> > Sabendo-se que o estatuto da empresa é omisso quanto ao critério para cálculo do dividendo mínimo obrigatório e que foi proposto pagamento de dividendos adicionais com o saldo remanescente, os valores que deveriam ter sido evidenciados no Balanço Patrimonial de 31/12/2024, como dividendo mínimo obrigatório e como dividendos adicionais propostos, eram respectivamente, em reais:
+> >
+> > (A) 3.525.000 e 2.685.000.
+> > <mark style="background:#affad1">(B) 3.450.000 e 2.910.000.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) 3.420.000 e 2.886.000.</mark>
+> > (D) 3.450.000 e 2.760.000.
+> > (E) 3.420.000 e 2.736.000.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: mínimo 3.450.000 e adicional 2.910.000
+> > > **1) Reserva legal:** 5% × 7.200.000 = 360.000, mas o <mark style="background:#fff88f">teto é 20% do capital social</mark> (2.400.000) e o saldo já é 2.100.000, então só cabem <span class="g-num">300.000</span>. **2) Estatutária:** 10% × (7.200.000 − 300.000) = 690.000. **3) Mínimo obrigatório** (estatuto omisso, art. 202, I): <span class="g-num">50%</span> × (7.200.000 − 300.000) = **3.450.000**. **4) Adicional** = 7.200.000 + 150.000 (reversão da RLR) − 300.000 − 690.000 − 3.450.000 = **2.910.000**.
+> > >
+> > > **(C)** é o erro que você fez: reserva legal pelos 5% cheios (360.000), sem o teto, o que dá mínimo de 3.420.000 e adicional de 2.886.000. **(E)** é o mesmo erro sem a reversão da RLR. **(D)** acerta o mínimo mas esquece de somar a reversão da RLR (150.000) no adicional. **(A)** usa base diferente.
+> >
+> > > [!example]- 🧩 Quadro — a conta passo a passo
+> > > | Passo | Cálculo | Valor |
+> > > | --- | --- | --- |
+> > > | Reserva legal | 5% de 7,2 mi = 360 mil, limitada pelo teto (20% × 12 mi − 2,1 mi) | 300.000 |
+> > > | Reserva estatutária | 10% × (7,2 mi − 300 mil) | 690.000 |
+> > > | Dividendo mínimo | 50% × (7,2 mi − 300 mil) | 3.450.000 |
+> > > | Adicional proposto | 7,2 mi + 150 mil (RLR revertida) − 300 mil − 690 mil − 3.450 mil | 2.910.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado dá o capital social e o saldo da reserva legal para você checar o **teto de 20% do capital**. A reserva estatutária **não** entra no ajuste da base do mínimo (só reserva legal e reserva para contingências, art. 202, I), e a reversão da RLR não muda o mínimo, mas aumenta o adicional.
+> >
+> > > [!tip] 💡 Macete
+> > > Reserva legal: **5% do lucro, nunca acima de 20% do capital** (saldo atual + nova). Estatuto omisso, dividendo = **50%** do lucro ajustado.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 193 e 202, I, Lei 6.404/76
+> > > Art. 193. Do lucro líquido do exercício, <span class="g-num">5% (cinco por cento)</span> serão aplicados, antes de qualquer outra destinação, na constituição da reserva legal, que <span class="g-cond">não excederá de 20% (vinte por cento) do capital social</span>.
+> > > Art. 202. (…) I - <span class="g-num">metade</span> do lucro líquido do exercício diminuído ou acrescido dos seguintes valores: a) importância destinada à constituição da reserva legal (art. 193); e b) importância destinada à formação da reserva para contingências (art. 195) e reversão da mesma reserva formada em exercícios anteriores;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] (50% com estatuto omisso, linha 1865, e "reservas constituídas no ano da distribuição", linha 1859) e [[P2 - Contabilidade Avançada e de Custos#Reserva Legal]] (teto de 20% do capital social, linha 1059): todos grifados agora. A regra de que a reserva estatutária fica fora do ajuste e o tratamento da reversão da RLR no adicional **não estão escritos** no cofre. O enunciado diz "31/12/2024" mas o lucro é de 2025 (o TEC lê como 31/12/2025; não muda a conta).
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1059`, `:1859` e `:1865` · comentário do TEC, com Lei 6.404/76 arts. 193 e 202 · TEC #4110671
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q67 (gab. A, preliminar) cobrou a mesma regra: o dividendo obrigatório incide sobre o lucro líquido deduzido da reserva legal constituída no período; a FCC 2026 SEFAZ-CE Q54 (Específicos, gab. E, preliminar) cobrou outro ângulo, o teto de 20% do capital para a reserva legal com dividendo de 25% pelo estatuto · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q67]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]] · E a FCC 2026 SEFAZ-GO (Básicos) Q67 (gab. C, preliminar) repetiu a regra: o dividendo obrigatório de 25% incide sobre o lucro líquido deduzido da reserva legal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q67]]
 
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FCC (Analista Legislativo, ALERR, 2026) — Dividendo mínimo obrigatório e adicional: teto da reserva legal
-> O Patrimônio Líquido apresentado por uma empresa no Balanço Patrimonial de 31/12/2024 era composto pelas contas a seguir: Capital Social 12.000.000 · Reserva Legal 2.100.000 · Reserva Estatutária 600.000 · Reserva de Lucros a Realizar 150.000 · Reserva para Contingências 450.000 · Total do PL 15.300.000.
->
-> Em 2025: lucro líquido de R$ 7.200.000; constituídas Reserva Legal (conforme a Lei das S.A.) e Reserva Estatutária de 10% do Lucro Líquido deduzido da Reserva Legal; revertida a totalidade da Reserva de Lucros a Realizar.
->
-> Sabendo-se que o estatuto da empresa é omisso quanto ao critério para cálculo do dividendo mínimo obrigatório e que foi proposto pagamento de dividendos adicionais com o saldo remanescente, os valores que deveriam ter sido evidenciados no Balanço Patrimonial de 31/12/2024, como dividendo mínimo obrigatório e como dividendos adicionais propostos, eram respectivamente, em reais:
->
-> (A) 3.525.000 e 2.685.000.
-> <mark style="background:#affad1">(B) 3.450.000 e 2.910.000.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) 3.420.000 e 2.886.000.</mark>
-> (D) 3.450.000 e 2.760.000.
-> (E) 3.420.000 e 2.736.000.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: mínimo 3.450.000 e adicional 2.910.000
-> > **1) Reserva legal:** 5% × 7.200.000 = 360.000, mas o <mark style="background:#fff88f">teto é 20% do capital social</mark> (2.400.000) e o saldo já é 2.100.000, então só cabem <span class="g-num">300.000</span>. **2) Estatutária:** 10% × (7.200.000 − 300.000) = 690.000. **3) Mínimo obrigatório** (estatuto omisso, art. 202, I): <span class="g-num">50%</span> × (7.200.000 − 300.000) = **3.450.000**. **4) Adicional** = 7.200.000 + 150.000 (reversão da RLR) − 300.000 − 690.000 − 3.450.000 = **2.910.000**.
+### 27/09
+
+> [!calendar]- 📅 27/09/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (AMAZUL 2026) — Equivalência patrimonial: resultado negativo quando a investida tem prejuízo
+> > TEC #3798971. Uma sociedade empresária apresentou, em sua Demonstração do Resultado, entre as despesas operacionais, a conta "resultado com equivalência patrimonial", com saldo negativo de R$18.000.
 > >
-> > **(C)** é o erro que você fez: reserva legal pelos 5% cheios (360.000), sem o teto, o que dá mínimo de 3.420.000 e adicional de 2.886.000. **(E)** é o mesmo erro sem a reversão da RLR. **(D)** acerta o mínimo mas esquece de somar a reversão da RLR (150.000) no adicional. **(A)** usa base diferente.
+> > O fato foi considerado
+> > (A) incorreto, uma vez que o reconhecimento com equivalência patrimonial não pode ser negativo.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) incorreto, uma vez que esse resultado deve ser apresentado como "outras receitas e despesas operacionais".</mark>
+> > (C) incorreto, uma vez que esse fato é reconhecido na Demonstração das mutações do patrimônio líquido.
+> > <mark style="background:#affad1">(D) correto, uma vez que quando a empresa investida apresenta prejuízo, o resultado com equivalência patrimonial é negativo.</mark>
+> > (E) correto, uma vez que a conta é sempre reconhecida como despesa, já que abrange os gastos da empresa investida.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > <mark style="background:#fff88f">Quando a investida tem prejuízo, a investidora reconhece sua participação proporcional como despesa (resultado negativo) de equivalência patrimonial</mark>, e esse resultado passa pela DRE — não é sempre receita, nem está limitado a valores positivos.
+> > >
+> > > - **(A)** pode sim ser negativo: é exatamente o caso de investida com prejuízo.
+> > > - **(B)** é discussão de nomenclatura dentro da DRE; não muda o fato de o saldo poder ser negativo.
+> > > - **(C)** o resultado de equivalência (lucro ou prejuízo da investida) passa pela DRE, não direto pela DMPL — só outros resultados abrangentes da investida vão direto ao PL.
+> > > - **(E)** não é sempre despesa: quando a investida tem lucro, o resultado de equivalência é receita.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca embaralha "a conta é sempre despesa/nunca pode ser negativa" com o fato de que o sinal do resultado de equivalência **acompanha o resultado da investida** — lucro na investida → receita; prejuízo na investida → despesa (negativo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)|Resultado da Equivalência Patrimonial (REP)]] — a nota já registra o "Resultado Negativo de Equivalência Patrimonial" (limite ao saldo do investimento em coligadas), mas não é texto literal de norma, então não grifei; o ponto específico testado aqui (que esse resultado transita pela DRE, não pela DMPL) não está explícito na nota.
+> > > **Fonte:** comentário do TEC (CPC 18 R2, método da equivalência patrimonial)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE cobrou a mesma regra: na Q55 (gab. A, preliminar) o prejuízo de 4 mi da controlada gera equivalência negativa de 3,6 mi (90%), e na Q43 (gab. C) 90% × (−20 + 10) = −9 mi; a IBAM 2026 Guarulhos Q127 (gab. C, preliminar) cobrou o MEP só como método de avaliação de coligada (influência significativa, CPC 18/art. 248 da Lei 6.404) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q55]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q43]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · E a FCC 2026 SEFAZ-GO (Específicos) Q31 (gab. D, preliminar) cobrou outro ângulo do MEP: a equivalência de 40% do lucro e o dividendo apenas proposto, que não reduz o investimento · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q31]]
 >
-> > [!example]- 🧩 Quadro — a conta passo a passo
-> > | Passo | Cálculo | Valor |
-> > | --- | --- | --- |
-> > | Reserva legal | 5% de 7,2 mi = 360 mil, limitada pelo teto (20% × 12 mi − 2,1 mi) | 300.000 |
-> > | Reserva estatutária | 10% × (7,2 mi − 300 mil) | 690.000 |
-> > | Dividendo mínimo | 50% × (7,2 mi − 300 mil) | 3.450.000 |
-> > | Adicional proposto | 7,2 mi + 150 mil (RLR revertida) − 300 mil − 690 mil − 3.450 mil | 2.910.000 |
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (ALEGO 2026) — Ativo Imobilizado (NBC TG 27): divulgação de indenização de terceiros
+> > TEC #3823679. De acordo com a NBC TG 27 (R4) – Ativo Imobilizado, as demonstrações contábeis devem divulgar, entre outros pontos, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da(o)
+> >
+> > (A) Balanço Patrimonial.
+> > <mark style="background:#affad1">(B) Demonstração do Resultado.</mark>
+> > (C) Demonstração do Valor Adicionado.
+> > (D) Demonstração de Lucros ou Prejuízos Acumulados.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) Demonstração das Mutações do Patrimônio Líquido.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">A indenização de terceiros por imobilizado desvalorizado, perdido ou abandonado transita pelo resultado do período</mark> — por isso, quando não divulgada separadamente, ela aparece no corpo da própria **Demonstração do Resultado** (item 74(d), NBC TG 27 R4), não no BP, na DVA, na DLPA ou na DMPL.
+> > > - **(A)** o BP mostra posição patrimonial numa data, não é o veículo indicado pela norma.
+> > > - **(C)** a DVA evidencia distribuição de riqueza gerada, sem previsão normativa para essa divulgação.
+> > > - **(D)** a DLPA trata das mutações de lucros acumulados, não de divulgações sobre imobilizado.
+> > > - **(E)** mesma lógica: a DMPL não é o demonstrativo apontado pela norma para esse caso.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca a DRE pela DMPL (E) — ambas "soam" como lugar de divulgação de eventos patrimoniais, mas a norma aponta especificamente o corpo da demonstração do **resultado**, porque a indenização já transitou pelo resultado do período.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TG 27 (R4), item 74(d)
+> > > "o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da demonstração do resultado."
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não achei heading de Ativo Imobilizado nem em `P2 - Contabilidade Avançada e de Custos.md` nem em `P1 - Contabilidade Geral.md` — não está no cofre.
+> > > **Fonte:** comentário do TEC, citando NBC TG 27 (R4), item 74(d)
 >
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado dá o capital social e o saldo da reserva legal para você checar o **teto de 20% do capital**. A reserva estatutária **não** entra no ajuste da base do mínimo (só reserva legal e reserva para contingências, art. 202, I), e a reversão da RLR não muda o mínimo, mas aumenta o adicional.
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Contabilidade Avançada · FGV (AMAZUL 2026) — Contas a Receber: exemplo (duplicatas de vendas a prazo)
+> > TEC #3798925. No âmbito da Contabilidade, as contas a receber representam direitos que a entidade possui em relação a terceiros, decorrentes de transações cujo recebimento ocorrerá futuramente. Esses direitos podem surgir, por exemplo, de vendas a prazo, de valores depositados em instituições financeiras ou de outros contratos que asseguram o recebimento de recursos.
+> >
+> > Considerando o conceito de contas a receber, assinale a opção que apresenta corretamente um exemplo dessa categoria contábil.
+> > (A) Equipamentos adquiridos para uso operacional da empresa.
+> > <mark style="background:#affad1">(B) Duplicatas emitidas em razão de vendas a prazo realizadas pela entidade.</mark>
+> > (C) Obrigações assumidas pela empresa com fornecedores de mercadorias.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) Gastos antecipados relacionados a seguros contratados para exercícios futuros.</mark>
+> > (E) Investimentos mantidos para obtenção de controle societário em outras empresas.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">Duplicatas emitidas por venda a prazo são o exemplo clássico de contas a receber</mark>: direito de receber de terceiro, decorrente de transação já realizada.
+> > > - **(A)** equipamentos são ativo imobilizado, bem tangível de uso, não direito de recebimento.
+> > > - **(C)** obrigações com fornecedores são passivo (contas a pagar), o oposto de contas a receber.
+> > > - **(D)** seguro a vencer é despesa antecipada (direito a apropriar como despesa), não valor a receber de terceiro.
+> > > - **(E)** investimentos permanentes ficam no Ativo Não Circulante – Investimentos, não em contas a receber.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mistura direito de receber dinheiro de terceiro (contas a receber) com despesa antecipada já paga (D) — as duas ficam no ativo circulante, mas são categorias diferentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não achei heading de Contas a Receber/Balanço Patrimonial (conceito de duplicatas) nem em `P2 - Contabilidade Avançada e de Custos.md` nem em `P1 - Contabilidade Geral.md` — não está no cofre.
+> > > **Fonte:** comentário do TEC
+
+### 22/09
+
+> [!calendar]- 📅 22/09/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/09 20:00 · Contabilidade Avançada · FCC (SEFAZ PI 2015) — Passivo com juros compostos + correção por índice de preços
+> > TEC #256477. Em 30/09/2013, uma empresa obteve um empréstimo no valor de R$ 200.000,00 que será liquidado integralmente (principal e juros) em 30/09/2016. A taxa de juros compostos contratada foi 1% ao mês e o saldo do empréstimo é corrigido por um índice de preços que variou 3% entre a data da obtenção do empréstimo e a data de 31/12/2013. Considere que os meses são de 30 dias corridos.
+> >
+> > O valor contábil evidenciado no Balanço Patrimonial de 31/12/2013 deste empréstimo foi, em reais:
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) 206.000,00</mark> · <mark style="background:#affad1">(B) 212.242,01</mark> · (C) 212.180,00 · (D) 272.000,00 · (E) 280.160,00
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> > **Resolução do professor (colada):**
+> > 1) Cálculo do montante em 31/12/2013 (3 meses): Montante = 200.000 × (1,01)³ = 206.060,20
+> > 2) Correção pelo índice de preços de 3%: Valor contábil = 206.060,20 + 3% = 212.242,01
+> > **Obs.:** boa questão. Nunca tinha feito ainda questão com essa noção de correção de índice de preço atrelado depois do juros do empréstimo.
+> >
+> > > [!success] ✅ Resposta — B (212.242,01)
+> > > <mark style="background:#fff88f">Os juros compostos capitalizam primeiro (sobre o principal); a correção pelo índice de preços incide depois, sobre o saldo já capitalizado</mark> — não sobre os R$ 200.000,00 originais. É capitalização em dois estágios, um em cima do outro.
+> > >
+> > > 1. **Juros compostos**, 3 meses (30/09 a 31/12/2013), taxa 1% a.m.: Montante = 200.000 × (1,01)<span class="g-num">³</span> = **206.060,20**.
+> > > 2. **Correção pelo índice de preços**, <span class="g-num">3%</span>, sobre o montante já com juros: 206.060,20 × 1,03 = **212.242,01**.
+> >
+> > > [!example]- 🧩 Quadro — por que a A e a D erram
+> > > | Alt. | O que fez | Erro |
+> > > | --- | --- | --- |
+> > > | **A — 206.000,00** | 200.000 × (1 + 3 × 1%) | usou **juros simples** (foi o seu erro) em vez de compostos, e nem aplicou a correção |
+> > > | **B — 212.242,01** | 200.000 × 1,01³ × 1,03 | correto: juros compostos, depois correção |
+> > > | **D — 272.000,00** | provavelmente aplica a correção sobre os 3 anos inteiros do contrato, não sobre o trimestre até 31/12/2013 | mistura o prazo total com a data de corte do balanço |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas capitalizações em sequência (juros compostos → correção monetária), e a pergunta pede a data de corte do **balanço** (31/12/2013), não a data de vencimento do contrato (30/09/2016). Fácil aplicar só uma das duas ou usar o prazo errado.
+> >
+> > > [!tip] 💡 Macete
+> > > Quando o enunciado tem **duas taxas** (juros do contrato + índice de preços), capitalize uma **depois da outra**, nunca some as taxas antes de aplicar (1% × 3 meses ≠ mesma base do índice de 3%).
+> >
+> > > [!info] 🔗 Na matéria
+> > > Esse padrão (capitalizar juros compostos e depois aplicar uma correção sobre o saldo) segue a mesma lógica do método de **Empréstimos** do cofre (VCL → Encargos do Período → Saldo Líquido, `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`), mas a combinação específica juros + índice de preços **não está no cofre** — nada a grifar.
+> > > **Fonte:** resolução do professor colada na captura · cálculo conferido nesta resposta (sem necessidade de fonte externa — é matemática financeira, não dispositivo de norma)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (passivo a juros compostos), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) calculou a despesa e o saldo das debêntures pela taxa efetiva, sem correção por índice de preços · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
 >
-> > [!tip] 💡 Macete
-> > Reserva legal: **5% do lucro, nunca acima de 20% do capital** (saldo atual + nova). Estatuto omisso, dividendo = **50%** do lucro ajustado.
->
-> > [!quote]- 📜 Texto literal — arts. 193 e 202, I, Lei 6.404/76
-> > Art. 193. Do lucro líquido do exercício, <span class="g-num">5% (cinco por cento)</span> serão aplicados, antes de qualquer outra destinação, na constituição da reserva legal, que <span class="g-cond">não excederá de 20% (vinte por cento) do capital social</span>.
-> > Art. 202. (…) I - <span class="g-num">metade</span> do lucro líquido do exercício diminuído ou acrescido dos seguintes valores: a) importância destinada à constituição da reserva legal (art. 193); e b) importância destinada à formação da reserva para contingências (art. 195) e reversão da mesma reserva formada em exercícios anteriores;
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e]] (50% com estatuto omisso, linha 1865, e "reservas constituídas no ano da distribuição", linha 1859) e [[P2 - Contabilidade Avançada e de Custos#Reserva Legal]] (teto de 20% do capital social, linha 1059): todos grifados agora. A regra de que a reserva estatutária fica fora do ajuste e o tratamento da reversão da RLR no adicional **não estão escritos** no cofre. O enunciado diz "31/12/2024" mas o lucro é de 2025 (o TEC lê como 31/12/2025; não muda a conta).
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1059`, `:1859` e `:1865` · comentário do TEC, com Lei 6.404/76 arts. 193 e 202 · TEC #4110671
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q67 (gab. A, preliminar) cobrou a mesma regra: o dividendo obrigatório incide sobre o lucro líquido deduzido da reserva legal constituída no período; a FCC 2026 SEFAZ-CE Q54 (Específicos, gab. E, preliminar) cobrou outro ângulo, o teto de 20% do capital para a reserva legal com dividendo de 25% pelo estatuto · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q67]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q54]] · E a FCC 2026 SEFAZ-GO (Básicos) Q67 (gab. C, preliminar) repetiu a regra: o dividendo obrigatório de 25% incide sobre o lucro líquido deduzido da reserva legal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q67]]
+> > [!question]- 22/09 20:12 · Contabilidade Avançada · FCC (SEFAZ AP 2022) — Empréstimo a custo amortizado: VCL, taxa efetiva e custo de transação
+> > TEC #2163349. No dia 01/12/2017 a empresa Endividada S.A. obteve um empréstimo nas seguintes condições negociadas com a instituição financeira:
+> >
+> > − Valor do empréstimo: R$ 11.020.000,00
+> > − Data de vencimento: 01/12/2019
+> > − Forma de liquidação: pagamento integral (principal e juros) na data de vencimento
+> > − Taxa de juros compostos negociada: 3% ao mês
+> > − Na data da obtenção do empréstimo a empresa pagou, para a instituição financeira, custos de transação no valor total de R$ 1.020.000,00
+> >
+> > Sabendo-se que este empréstimo é mensurado pelo custo amortizado e que a taxa de custo efetivo da operação é 3,42% a.m., o valor dos encargos financeiros reconhecido na Demonstração do Resultado de 2017, referente a este empréstimo foi, em reais,
+> > (A) 330.600,00 · (B) 300.000,00 · <mark style="background:#affad1">(C) 342.000,00</mark> · (D) 1.320.000,00 · (E) 1.362.000,00
+> >
+> > **Marquei:** 🟩 C · **Gabarito:** 🟩 C (acertei)
+> > **Obs.:** mas sinto dúvida quando fala sobre encargos financeiros. Eu tenho dúvidas se o custo de transação para obtenção do empréstimo entra. Eu sei que pelas respostas não entra, mas me gera desconforto. Esse custo de transação para obtenção do empréstimo entra em algum cálculo de demonstração contábil ou só serve para reduzir o valor do empréstimo? Queria que fizesse o lançamento do balanço patrimonial na data da obtenção do empréstimo para entender como as contas aparecem.
+> >
+> > > [!success] ✅ Resposta — C (342.000,00) e o papel do custo de transação
+> > > <mark style="background:#fff88f">O custo de transação nunca vira uma despesa própria: ele só reduz o valor de captação líquido (VCL), que é a base sobre a qual a taxa efetiva incide</mark>. É por isso que, quanto maior o CT, maior a taxa efetiva (3,42% > 3% nominal) — o custo é "embutido" no juro, não lançado à parte.
+> > >
+> > > 1. **VCL** = Valor do Empréstimo − Custo de Transação = 11.020.000 − 1.020.000 = **<span class="g-num">10.000.000,00</span>**.
+> > > 2. **Encargos financeiros de 2017** (1 mês, de 01/12 a 31/12/2017) = VCL × Taxa Efetiva = 10.000.000 × 3,42% = **342.000,00**.
+> > >
+> > > O custo de transação **não aparece de novo** em nenhum cálculo posterior: ele já fez seu efeito ao reduzir o VCL, que é o saldo que cresce mês a mês pelos encargos até chegar ao valor de resgate no vencimento.
+> >
+> > > [!example]- 🧩 Quadro — lançamento na obtenção do empréstimo (01/12/2017)
+> > > **Método líquido** (o que o cofre usa em Empréstimos — registra direto pelo VCL):
+> > > ```
+> > > D Caixa                         10.000.000
+> > > C Empréstimos a Pagar (Passivo)              10.000.000
+> > > ```
+> > > **Método bruto** (o que o cofre usa em Debêntures — mesmo resultado líquido, com conta retificadora):
+> > > ```
+> > > D Caixa                         10.000.000
+> > > D Custo de Transação a Apropriar    1.020.000   (retificadora do passivo)
+> > > C Empréstimos a Pagar (Passivo)              11.020.000
+> > > ```
+> > > Nos dois, o **saldo líquido do passivo** em 01/12/2017 é R$ 10.000.000,00 (= VCL). Em 31/12/2017, some o encargo do mês:
+> > > ```
+> > > D Despesas Financeiras (DRE)       342.000
+> > > C Empréstimos a Pagar (Passivo)              342.000
+> > > ```
+> > > Saldo do passivo em 31/12/2017 = 10.000.000 + 342.000 = **10.342.000,00**, e assim por diante, mês a mês, até atingir o valor de resgate em 01/12/2019.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) 330.600 usa a taxa nominal de 3% sobre o VCL (10.000.000 × 3,3%… não bate) ou sobre o valor cheio; a (D) e (E) aplicam a taxa sobre o valor bruto do empréstimo (11.020.000), sem descontar o CT — o erro mais comum é esquecer que a taxa efetiva incide sobre o **líquido**, não sobre o valor contratado.
+> >
+> > > [!tip] 💡 Macete
+> > > Custo de transação **não é despesa**, é **desconto na entrada**: emagrece o VCL, e é essa base emagrecida que cresce pela taxa efetiva até virar o valor cheio lá na frente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;|Contabilidade Avançada › Empréstimos]] — **grifado agora:** as fórmulas VCL = Valor do Empréstimo − Custo de Transação e Encargos = VCL × Taxa Efetiva (mesmo método do exemplo do cofre, só com números diferentes).
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:776`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q51 (gab. D, preliminar) cobrou a mesma regra: o custo de transação reduz o valor líquido recebido (22.000.000 − 608.765,77) e os encargos saem da taxa efetiva sobre ele (7,5% × 21.391.234,23 = 1.604.342,57) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q51]] · E a FCC 2026 SEFAZ-GO (Específicos) Q26 (gab. E, preliminar) repetiu a regra: os custos de transação reduzem o valor líquido recebido e os juros saem pela taxa efetiva (9%) sobre ele · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]

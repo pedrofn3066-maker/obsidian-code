@@ -45,7 +45,7 @@ def main():
     entradas = []
     atual = None
     for l in linhas:
-        m = re.match(r"^> \[!question\]- (\d{2})/(\d{2})\b(.*)", l)
+        m = re.match(r"^>(?: >)* \[!question\]- (\d{2})/(\d{2})\b(.*)", l)
         if m:
             atual = {"dia": int(m.group(1)), "mes": int(m.group(2)),
                      "titulo": m.group(3), "marquei": "", "gab": "", "nat": ""}

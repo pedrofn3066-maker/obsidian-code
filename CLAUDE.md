@@ -14,7 +14,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 | Pasta | O que tem |
 | --- | --- |
 | `MATERIAS/` | Uma nota por matéria (`P1 -` / `P2 -`) e os `MOC -`. O frontmatter traz `bloco`, `peso`, `pontos`, `prioridade`, e há uma tabela VINTEUM (peso × domínio). Notas chegam a 1400+ linhas: **não leia inteira**, use `python3 PY/indice-materia.py "MATERIAS/<nota>.md"` para ver a árvore de headings com a linha exata. |
-| `Erradas/` | `ERRO <MATÉRIA>.md`: caderno de erros por matéria. Entradas ficam em `## 💭 Dúvidas respondidas`. |
+| `Erradas/` | `ERRO <MATÉRIA>.md`: caderno de erros por matéria. Entradas ficam em `## 💭 Dúvidas respondidas`, agrupadas por dia em blocos recolhíveis (`[!calendar]-`), dia mais novo no topo. Depois de gravar qualquer entrada, rode `python3 PY/erros-dias.py "<nota>"` (vale também para os `ERRO *` de `LTM ISS SANTOS/`). |
 | `Questoes/Diario/` | Uma nota por caderno do TEC (`AAAA-MM-DD Slot Matéria`). Dados no frontmatter. Ver `Questoes/LEIA-ME.md`. |
 | `Questoes/Paineis/` | Painéis Dataview (Plano do dia, Fila de revisão, Ganho potencial etc.). Leem o `Diario`, não os `ERRO *.md`. |
 | `Questoes/Capturas.md` | Caixa de entrada de anotações rápidas, esvaziada pelo `/triar-inbox`. |

@@ -74,333 +74,335 @@ _[...]_
 
 ## 💭 Dúvidas respondidas
 
-*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, a mais nova no fim.)*
-
-### 22/09
-
-> [!question]- 22/09 22:07 · Direito Constitucional · IBAM (Procurador, Pref Praia Grande 2024) — Competência concorrente: o que NÃO é (art. 24)
-> TEC #3178028. Indique, dentre as alternativas abaixo, aquela que contempla matéria que NÃO é de competência legislativa concorrente da União, Estados e Distrito Federal.
->
-> (A) Produção e consumo.
-> <mark style="background:#affad1">(B) Trânsito e transporte.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Procedimento em matéria processual.</mark>
-> (D) Proteção e integração social das pessoas portadoras de deficiência.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
-> **Obs.:** os temas de competências concorrentes, privativas, exclusivas e comuns me confundem. Tenho dificuldade de saber qual matéria está em qual "casa". Me explique melhor e o mais didático possível.
->
-> > [!success] ✅ Resposta — B (Trânsito e transporte NÃO é concorrente)
-> > <mark>Trânsito e transporte é competência **privativa da União** (art. 22, XI)</mark> — legislar sozinha, sem espaço para Estado ou DF. As outras três **são** concorrentes (art. 24): produção e consumo (V), procedimento em matéria processual (XI) e proteção/integração social das pessoas com deficiência (XIV).
-> >
-> > **A pegadinha da C:** <mark>"procedimento em matéria processual" (art. 24, XI) **é** concorrente</mark> — o que é privativo da União é o **direito processual** inteiro (art. 22, I). "Procedimento" é só o ritual dentro do processo; "processual" sozinho, no art. 22, é a disciplina inteira. Você provavelmente leu "processual" e associou à União.
->
-> > [!example]- 🧩 Quadro — quatro competências, duas perguntas para separar
-> > | Pergunta | Art. 21 (fazer) | Art. 22 (legislar) | Art. 23 (fazer) | Art. 24 (legislar) |
-> > | --- | --- | --- | --- | --- |
-> > | Quem? | só União | só União | U+E+DF+**M** | U+E+DF (**sem M**) |
-> > | Verbo? | executar/manter | legislar | executar/manter | legislar |
-> > | Válvula? | nenhuma | LC autoriza Estado em ponto específico | LCs de cooperação | §§1º-4º: normas gerais × suplementar/plena |
-> >
-> > Nesta questão: trânsito e transporte = **legislar + só União** → cai no 22. Os outros três = **legislar + vários entes** → caem no 24.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Trocar um item do art. 22 (só União) por um item do 24 (vários entes), ou vice-versa, contando com a semelhança do nome ("processual" × "procedimento processual"; "trânsito e transporte" × "educação para a segurança do trânsito", que essa sim é comum, art. 23, XII).
->
-> > [!tip] 💡 Macete
-> > Pergunte primeiro **"legislar" ou "fazer"?** Só depois **"um ente só" ou "vários"?** As duas perguntas juntas colocam o item na casa certa sem decorar a lista inteira.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora:** "trânsito e transporte" (art. 22, XI) e "procedimentos em matéria processual" (art. 24, XI). O cofre já tinha até essa lupa comparativa inteira (linha 807) montada exatamente com esse par.
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:766` e `:776`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (repartição de competências), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar) cobrou a competência suplementar do Município (art. 30, I e II) para lei de relicitação, trocando "Município" por "Estado" nas erradas, e não a lista do art. 24 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]]
-
-> [!question]- 22/09 22:10 · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Mecânica do art. 24: normas gerais, suplementar, plena
-> TEC #1748614. A repartição de competência concorrente constitucional de que trata o art. 24 da Constituição Federal permite à União legislar acerca de normas gerais, aos Estados e ao Distrito Federal legislar sobre matéria de interesse regional, bem como aos Municípios (art. 30 da CF) legislar sobre matéria de interesse local, conforme as matérias especificadas no texto Constitucional. Sobre esse tema, é correto concluir que:
->
-> (A) a superveniência de lei federal sobre normas gerais <mark style="background:rgba(163, 67, 31, 0.2)">suspende a eficácia da lei estadual, no que lhe for similar.</mark>
-> (B) em existindo lei federal sobre normas gerais, os Estados poderão exercer a competência legislativa plena, para atender a suas peculiaridades.
-> (C) a competência da União para legislar sobre normas gerais exclui a competência suplementar dos Estados.
-> <mark style="background:#affad1">(D) no âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
-> **Obs.:** dispositivos não tão comuns de serem olhados na Constituição me confundem. Me explique melhor os temas do artigo 20 a 24 da Constituição, caso não tenha já no valt-ba, para eu conseguir entender melhor.
->
-> > [!success] ✅ Resposta — D (art. 24, § 1º, literal)
-> > <mark>"A competência da União limitar-se-á a estabelecer normas gerais" é o § 1º do art. 24, praticamente literal</mark>. As outras três trocam **qual parágrafo diz o quê**:
-> >
-> > - **(A)** troca a palavra do § 4º: é **"suspende a eficácia"**, mas **"no que lhe for contrário"**, não "similar" (o que é semelhante não colide, então não há por que suspender).
-> > - **(B)** inverte o § 3º: a competência **plena** do Estado existe **na falta** de lei federal, não quando ela já existe.
-> > - **(C)** inverte o § 2º: normas gerais da União **não excluem** a competência suplementar dos Estados — o oposto do que a C afirma.
->
-> > [!example]- 🧩 Quadro — os quatro parágrafos do art. 24
-> > | § | Regra | Quando vale |
-> > | --- | --- | --- |
-> > | 1º | União só faz **normas gerais** | sempre |
-> > | 2º | isso **não exclui** a **suplementar** dos Estados | há lei federal |
-> > | 3º | Estado legisla **plena** | **não** há lei federal |
-> > | 4º | lei federal nova **suspende a eficácia** da lei estadual **contrária** (não revoga, não suspende tudo) | lei federal chega depois |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Toda vez que aparecer "revoga" no lugar de "suspende a eficácia", ou "toda a lei" no lugar de "no que lhe for contrário", é o § 4º sendo violado — clássico da IBAM e da FCC nesse artigo.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — os §§ 1º a 4º **já estavam grifados** (texto literal na linha 780 e a lupa da "engrenagem do art. 24" na linha 813); nada novo a grifar.
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:774` (resumo) e `:779` (texto literal dos §§ 1º a 4º)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (normas gerais e competência suplementar), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar): a alternativa (C) fala em competência suplementar em matéria concorrente, mas a certa é a do Município (art. 30, II) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]]
-
-> [!question]- 22/09 22:12 · Direito Constitucional · IBAM (Procurador Legislativo, CM Paraíba do Sul 2025) — Subsídios de Prefeito, Vice e Secretários: iniciativa de lei
-> TEC #3724487. Com base em disposição da Constituição Federal acerca dos subsídios do Prefeito, Vice-Prefeito e Secretários Municipais, é correto afirmar que:
->
-> (A) subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo Municipal.
-> <mark style="background:#affad1">(B) subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais devem ser fixados por lei de iniciativa da Câmara Municipal.</mark>
-> (C) subsídios do Prefeito, do Vice-Prefeito devem ser fixados por lei de iniciativa da Câmara Municipal enquanto os subsídios dos Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo.
-> (D) subsídio do Prefeito deve ser fixado por lei de iniciativa da Câmara Municipal enquanto os subsídios do Vice-Prefeito e Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo Municipal.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
-> **Obs.:** até que pela lógica faz sentido, mas dê uma olhada na Constituição sobre os temas de Municípios para me responder essa, e coloque no valt-ba mais sobre os temas ligados a municípios na CF.
->
-> > [!success] ✅ Resposta — B (art. 29, V, CF, literal)
-> > <mark>Prefeito, Vice-Prefeito e Secretários Municipais têm o subsídio fixado por lei de iniciativa da Câmara Municipal</mark> — os três juntos, no mesmo inciso, pela mesma iniciativa. A ideia "cada Poder cuida do seu" (que fez você marcar A) não vale aqui: é a **Câmara** quem inicia a lei para os três cargos do Executivo.
-> >
-> > Só o subsídio dos **Vereadores** (inciso VI, à parte) segue outra lógica: fixado pelas próprias Câmaras, mas **em cada legislatura para a subsequente**, dentro de um teto por faixa de população.
->
-> > [!example]- 🧩 Quadro — quem fixa o quê (art. 29, V e VI)
-> > | Cargo | Fixado por | Iniciativa | Quando vale |
-> > | --- | --- | --- | --- |
-> > | Prefeito, Vice, Secretários | lei | **Câmara Municipal** | qualquer momento |
-> > | Vereadores | lei | Câmara Municipal | **só para a legislatura seguinte**, com teto (% do subsídio do Deputado Estadual) |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Achar que, por analogia à separação de Poderes, o Executivo propõe seu próprio subsídio (como acontece, em parte, em outras esferas). No art. 29, V, é sempre a Câmara quem inicia, para os três cargos do Executivo municipal.
->
-> > [!tip] 💡 Macete
-> > Subsídio de **quem manda no Executivo** (Prefeito, Vice, Secretários) é iniciativa de **quem fiscaliza** (Câmara) — ninguém fixa o próprio salário.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — **grifado agora:** "lei de iniciativa da Câmara Municipal" (art. 29, V). A seção de Municípios (arts. 29 a 31) já está inteira no cofre desde a última sessão — inclui posse, subsídio dos Vereadores e teto, art. 29-A (teto do Legislativo), julgamento do Prefeito, tribunal de contas municipal etc.; não precisa de `/absorver-pdf` para isso, já é conteúdo do valt-ba.
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:899`
-
-> [!question]- 22/09 22:15 · Direito Constitucional · VUNESP (Auditor de Controle Interno, Pref Santo André 2024) — Auditoria de precatórios municipais: o que a fiscalização valida
-> TEC #2905463. Considere que o órgão de controle interno do Município X irá realizar uma auditoria no órgão da procuradoria do município responsável pela gestão dos precatórios municipais. Dentre as práticas a seguir, aponte a conduta que poderá ser validada pelo setor de fiscalização.
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Designação de casos especiais para o recebimento de valor de condenação, fora da ordem cronológica de precatórios, desde que justificada pelo interesse público.</mark>
-> (B) Imposição de concordância do devedor para a cessão de precatórios.
-> <mark style="background:#affad1">(C) Consignação de dotação orçamentária diretamente ao Poder Judiciário, para pagamento dos precatórios.</mark>
-> (D) Definição, por decreto, de regime especial de pagamento de créditos de precatórios, prevendo vinculação de percentual da receita líquida para esse fim.
-> (E) Fixação em meio salário mínimo do valor para pagamento de créditos por requisições de pequeno valor.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C (art. 100, § 6º)
-> > <mark>As dotações orçamentárias para pagar precatórios são consignadas diretamente ao Poder Judiciário</mark> (§ 6º) — é regra, não irregularidade. As outras quatro violam a CF:
-> >
-> > - **(A)** o **caput** proíbe expressamente a **designação de casos ou pessoas** — nem "interesse público" abre exceção.
-> > - **(B)** o § 13 permite ceder o crédito **independentemente da concordância do devedor**.
-> > - **(D)** o § 15 exige **lei complementar** para criar regime especial — decreto não serve.
-> > - **(E)** o § 4º fixa o **piso da RPV** no valor do **maior benefício do RGPS**, não em meio salário mínimo.
->
-> > [!example]- 🧩 Quadro — por que cada errada é ilegal
-> > | Alt. | O que faz | Dispositivo violado |
-> > | --- | --- | --- |
-> > | A | escolhe caso por interesse público | caput — veda designação de casos/pessoas |
-> > | B | exige concordância do devedor para ceder | § 13 — cessão independe da concordância |
-> > | C | consigna a dotação ao Judiciário | § 6º — **é a regra** (correta) |
-> > | D | cria regime especial por decreto | § 15 — exige **lei complementar** |
-> > | E | RPV em meio salário mínimo | § 4º — piso é o maior benefício do RGPS |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Questão de auditoria/fiscalização costuma listar quatro práticas que "parecem" razoáveis (interesse público, segurança do devedor, celeridade por decreto) e uma que soa burocrática mas é a única prevista na CF (C).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — **grifado agora:** "consignadas ao Poder Judiciário" (§ 6º). O caput (vedação de designar casos) e o § 13 (cessão sem concordância) **já estavam grifados**.
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1276` (caput), `:1281` (§6º), `:1312` (§13), `:1318` (§15), `:1279` (§4º)
-
-> [!question]- 22/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Municipal, Pref Franca 2023) — Precatórios: regime geral do art. 100
-> TEC #3182458. Quanto às obrigações pecuniárias exigíveis contra as Fazendas Públicas Federal, Estaduais, Distrital e Municipais, decorrentes de sentença judiciária transitada em julgado, pode-se dizer que:
->
-> (A) serão pagas mediante expedição de precatório devidamente expedido pelo Tribunal competente, observada a ordem cronológica de apresentação de nascimento do beneficiário, e o tempo de duração do processo.
-> <mark style="background:#affad1">(B) serão satisfeitas exclusivamente por ordem cronológica de apresentação dos precatórios e à conta dos respectivos créditos, com preferência reservada aos débitos de natureza alimentícia.</mark>
-> (C) uma vez expedido o respectivo precatório, não há que se diferenciar a ordem de pagamento pela natureza jurídica que originou a condenação judicial, independente da condição do beneficiário.
-> (D) os beneficiários que contem com idade superior a 60 anos, poderão solicitar o fracionamento do precatório para aplicação da celeridade processual, <mark style="background:rgba(163, 67, 31, 0.2)">convertendo em quantidade de ofícios requisitórios de pequeno valor.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B (caput + § 1º)
-> > <mark>O caput manda pagar exclusivamente pela ordem cronológica de apresentação dos precatórios, à conta dos créditos respectivos</mark>, e o § 1º reserva **preferência aos débitos alimentares** dentro dessa fila. É a junção dos dois dispositivos, quase literal.
-> >
-> > - **(A)** inventa um critério que a CF não tem: a ordem é de **apresentação do precatório**, não de "nascimento do beneficiário" nem do "tempo de duração do processo".
-> > - **(C)** é o oposto do § 1º: **há**, sim, diferenciação pela natureza do crédito (alimentar sai na frente do comum) e pela condição do titular (§ 2º, a superpreferência).
-> > - **(D)** <mark>o § 8º veda exatamente isso</mark>: fracionar a execução para transformar parte dela em RPV. O que o idoso pode é a **superpreferência** do § 2º (pagamento prioritário até 3× a RPV), não converter o precatório inteiro em vários RPVs.
->
-> > [!example]- 🧩 Quadro — as três camadas da fila
-> > | Camada | Quem | Limite |
-> > | --- | --- | --- |
-> > | 1ª — superpreferência (§2º) | alimentar + 60 anos, doença grave ou deficiência | até **3× a RPV**, pode fracionar |
-> > | 2ª — alimentares (§1º) | demais créditos alimentares | sem limite de valor |
-> > | 3ª — comuns (caput) | os demais | ordem cronológica pura |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Confundir a **superpreferência por idade/doença** (que dá prioridade dentro da fila, com limite de valor) com um atalho para **sair da fila via RPV** (que o § 8º proíbe).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — o caput e o § 1º **já estavam grifados**; **grifado agora:** a vedação de fracionar para virar RPV (§ 8º).
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1276` (caput), `:1277` (§1º), `:1278` (§2º), `:1283` (§8º)
-
-> [!question]- 22/09 (mesma captura, sem hora registrada) · Direito Constitucional · CEBRASPE (Auditor de Controle Externo, TCE-RO 2019) — Ordem de prioridade entre RPV e precatório superpreferencial
-> TEC #1037663. De acordo com as normas constitucionais, tem prioridade de recebimento de seus créditos por sentença judicial transitada em julgado
->
-> (A) beneficiário de precatório alimentar sobre beneficiário de requisição de pequeno valor.
-> <mark style="background:#affad1">(B) beneficiário de requisição de pequeno valor sobre beneficiário de precatório portador de doença grave.</mark>
-> (C) beneficiário de precatório, que tenha deficiência, sobre beneficiário de requisição de pequeno valor.
-> (D) beneficiário de precatório alimentar sobre beneficiário de precatório que tenha mais de sessenta anos de idade.
-> (E) beneficiário de precatório alimentar sobre beneficiário de precatório portador de doença grave.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: a RPV nem entra na fila do precatório
-> > <mark>O § 3º tira a obrigação de pequeno valor do regime de precatórios</mark>: ela não disputa lugar na fila, é paga por fora, sem esperar a ordem cronológica nem a superpreferência. Por isso o beneficiário de RPV recebe **antes** até do titular do precatório superpreferencial (idoso, doença grave ou deficiência do § 2º) — que, apesar de furar a fila **dos precatórios**, continua sendo um **precatório**, sujeito ao rito e ao orçamento do exercício seguinte.
-> >
-> > **(D)** e **(E)** erram na direção oposta: colocam o alimentar comum (§ 1º) **acima** da superpreferência (§ 2º), quando é o contrário — >60 anos, doença grave e deficiência **furam a fila** até dos demais alimentares.
->
-> > [!example]- 🧩 Quadro — ordem real de recebimento
-> > | Ordem | Quem | Por quê |
-> > | --- | --- | --- |
-> > | 1º | **RPV** | fora do regime de precatórios (§ 3º) — nem entra na fila |
-> > | 2º | Superpreferência (§ 2º) | 60 anos, doença grave ou deficiência, até 3× a RPV |
-> > | 3º | Alimentares comuns (§ 1º) | preferência sobre os créditos comuns |
-> > | 4º | Comuns (caput) | ordem cronológica pura |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Comparar dois precatórios (alimentar × superpreferencial) e esquecer que a RPV é a categoria mais rápida de todas, por não competir na mesma fila.
->
-> > [!tip] 💡 Macete
-> > RPV não **fura** a fila: ela **nem está** na fila.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — **grifado agora:** "não se aplica" (§ 3º, a exclusão da RPV do regime de precatórios).
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1279` (§3º) e `:1278` (§2º)
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 25/09
 
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal de Tributos Municipais, Pref Jundiaí 2017) — TCU: apreciar × julgar contas do Presidente, natureza jurídica do órgão
-> A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta será exercida pelo Congresso Nacional, mediante controle externo, com auxílio do TCU, e pelo controle interno de cada Poder. Considerando o papel do TCU no controle externo, é possível afirmar:
->
-> (A) tendo em vista a hierarquia e subordinação existente entre o TCU e os demais Tribunais de Contas, compete a ele revisar as decisões das demais cortes de contas.
-> (B) as decisões do TCU das quais resulte imputação de débito ou multa não possuem eficácia de título executivo extrajudicial em virtude do postulado da inafastabilidade do Poder Judiciário.
-> <mark style="background:#affad1">(C) o TCU como órgão que é não possui personalidade jurídica, porém detém capacidade postulatória para defesa em juízo de suas competências e direitos próprios.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) dentre as competências constitucionalmente atribuídas ao TCU, se encontra a de apreciar e julgar as contas prestadas pelo Exmo. Sr. Presidente da República.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
-> **Obs.:** Pedro sinalizou que as competências do TCU ainda deixam dúvida de forma geral — ver a Lupa "apreciar × julgar" já registrada no cofre, que é exatamente o ponto testado aqui.
->
-> > [!success] ✅ Resposta — C
-> > O TCU **não tem personalidade jurídica própria**, mas o STF reconhece a órgãos de estatura constitucional (Tribunais de Contas, Ministério Público) <mark style="background:#fff88f">capacidade processual para defender suas próprias competências e prerrogativas em juízo</mark> (RE 595.176 AgR/DF). **(A)** erra: não há hierarquia entre o TCU e os TCs estaduais/municipais — cada um fiscaliza pela origem do recurso (federal/estadual/municipal). **(B)** erra: pelo art. 71, § 3º, a decisão condenatória do TCU **tem** eficácia de título executivo. **(D)** é a pegadinha clássica: o TCU só **aprecia** as contas do Presidente, mediante parecer prévio (art. 71, I) — quem **julga** é o **Congresso Nacional** (art. 49, IX).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Trocar "apreciar" por "julgar" nas contas do Presidente da República — o TCU emite só parecer prévio; julgar é competência exclusiva do Congresso.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] — a Lupa "apreciar × julgar" e o art. 71, § 3º (título executivo) já estão no cofre; não precisei regrifar.
-> > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1444` (Lupa) e `:1441` (§ 3º)
-
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Previdenciário, GUARUJÁPREV 2023) — Competência dos Tribunais de Contas Estaduais
-> Indique, dentre as alternativas abaixo, aquela que contempla ação que se insere na esfera de competência dos Tribunais de Contas Estaduais.
->
-> <mark style="background:#affad1">(A) Determinar à autoridade administrativa que promova a anulação do contrato e, se for o caso, da licitação de que se originou em caso de ilegalidade.</mark>
-> (B) Sustar, se não atendido, a execução de contrato administrativo celebrado pelo Município.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Analisar a prestação de contas da aplicação de recursos financeiros oriundos do Fundo Nacional de Assistência Social, repassados aos Estados e Municípios.</mark>
-> (D) Examinar previamente a validade de contratos administrativos celebrados pelo Município.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
-> **Obs.:** Pedro sinalizou que Tribunais de Contas estaduais e municipais também são um gap de conteúdo (não só o TCU).
->
-> > [!success] ✅ Resposta — A (dedução: o TEC não publicou comentário para esta questão)
-> > O art. 75, caput, estende aos Tribunais de Contas estaduais/municipais, no que couber, as regras do TCU (art. 70-75). Anular contrato/licitação ilegal é **controle de legalidade posterior**, correspondente ao poder do art. 71, IX/X do TCU (mandar sustar/corrigir ato ilegal), aplicável por simetria ao TCE. **(C)** é a armadilha: fiscalizar recursos **repassados pela União** (FNAS) a Estados/Municípios é competência do **TCU** (art. 71, VI), não do TCE — o TCE fiscaliza os repasses que **o próprio Estado** faz aos Municípios, não os da União.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#- Tribunais de Contas Estaduais, Distrital e Municipais]] (extensão via art. 75) e [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] (art. 71, VI, sobre recursos repassados pela União) — já no cofre; não precisei regrifar.
-> > **Fonte:** TEC (sem comentário publicado) · cofre `MATERIAS/P1 - Direito Constitucional.md:1485` e `:1431`
-
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Advogado, CAU RJ 2023) — Taxas e contribuições: base de cálculo e fato gerador
-> Em conformidade com a Constituição Federal, no que diz respeito às taxas e às contribuições, é correta a seguinte afirmativa:
->
-> (A) as taxas podem ter base de cálculo própria de impostos.
-> (B) as taxas podem remunerar serviços públicos indivisíveis.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) as contribuições de melhoria podem ter fato gerador próprio de impostos.</mark>
-> <mark style="background:#affad1">(D) as contribuições de melhoria têm caráter vinculado a uma atividade estatal específica.</mark>
-> (E) as contribuições sociais têm destinação específica e são arrecadadas pela União, pelos Estados e pelos Municípios.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
-> **Obs.:** Pedro ficou em dúvida na C porque entendeu que a valorização imobiliária também poderia ser fato gerador do IR — pergunta direta: "seria pego pelo IR essa valorização?"
->
-> > [!success] ✅ Resposta — D
-> > Contribuição de melhoria é tributo **vinculado**: sua cobrança depende de uma atuação estatal específica — a realização de obra pública da qual resulte valorização imobiliária (art. 145, III, CF). **(A)** e **(B)** erram porque invertem o art. 145, § 2º e o inciso II: taxa **não pode** ter base de cálculo de imposto, e só remunera serviço **específico e divisível** (nunca indivisível). **(E)** erra: contribuições sociais são competência **exclusiva da União** (art. 149), não dos Estados/Municípios.
+> [!calendar]- 📅 25/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal de Tributos Municipais, Pref Jundiaí 2017) — TCU: apreciar × julgar contas do Presidente, natureza jurídica do órgão
+> > A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta será exercida pelo Congresso Nacional, mediante controle externo, com auxílio do TCU, e pelo controle interno de cada Poder. Considerando o papel do TCU no controle externo, é possível afirmar:
 > >
-> > **Sobre a dúvida da C** — não, a valorização imobiliária **em si** não é fato gerador do IR. O IR (art. 43, CTN) incide sobre a **aquisição de disponibilidade econômica ou jurídica** de renda/proventos; o cofre já registra que o "ganho de capital" (uma espécie de provento) só se configura na **venda do imóvel por valor superior ao de aquisição** — é a **realização** da valorização, não a valorização em tese enquanto o imóvel continua na posse do dono. Contribuição de melhoria tributa a valorização **no momento da obra** (fato gerador vinculado à atuação estatal); um eventual IR sobre ganho de capital só nasceria **depois**, e só **se** o imóvel for alienado — são fatos geradores distintos, não o "mesmo" fato gerador de um imposto. Por isso a C está errada: o fato gerador da contribuição de melhoria não é "próprio de imposto", é próprio dela mesma (a valorização decorrente da obra).
+> > (A) tendo em vista a hierarquia e subordinação existente entre o TCU e os demais Tribunais de Contas, compete a ele revisar as decisões das demais cortes de contas.
+> > (B) as decisões do TCU das quais resulte imputação de débito ou multa não possuem eficácia de título executivo extrajudicial em virtude do postulado da inafastabilidade do Poder Judiciário.
+> > <mark style="background:#affad1">(C) o TCU como órgão que é não possui personalidade jurídica, porém detém capacidade postulatória para defesa em juízo de suas competências e direitos próprios.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) dentre as competências constitucionalmente atribuídas ao TCU, se encontra a de apreciar e julgar as contas prestadas pelo Exmo. Sr. Presidente da República.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> > **Obs.:** Pedro sinalizou que as competências do TCU ainda deixam dúvida de forma geral — ver a Lupa "apreciar × julgar" já registrada no cofre, que é exatamente o ponto testado aqui.
+> >
+> > > [!success] ✅ Resposta — C
+> > > O TCU **não tem personalidade jurídica própria**, mas o STF reconhece a órgãos de estatura constitucional (Tribunais de Contas, Ministério Público) <mark style="background:#fff88f">capacidade processual para defender suas próprias competências e prerrogativas em juízo</mark> (RE 595.176 AgR/DF). **(A)** erra: não há hierarquia entre o TCU e os TCs estaduais/municipais — cada um fiscaliza pela origem do recurso (federal/estadual/municipal). **(B)** erra: pelo art. 71, § 3º, a decisão condenatória do TCU **tem** eficácia de título executivo. **(D)** é a pegadinha clássica: o TCU só **aprecia** as contas do Presidente, mediante parecer prévio (art. 71, I) — quem **julga** é o **Congresso Nacional** (art. 49, IX).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "apreciar" por "julgar" nas contas do Presidente da República — o TCU emite só parecer prévio; julgar é competência exclusiva do Congresso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] — a Lupa "apreciar × julgar" e o art. 71, § 3º (título executivo) já estão no cofre; não precisei regrifar.
+> > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1444` (Lupa) e `:1441` (§ 3º)
 >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] (taxas/contribuição de melhoria) + [[P2 - Direito Tributário]]:3580 (ganho de capital como provento, só na venda) — ambos já no cofre; não precisei regrifar.
-> > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1852` e `MATERIAS/P2 - Direito Tributário.md:3580`
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Previdenciário, GUARUJÁPREV 2023) — Competência dos Tribunais de Contas Estaduais
+> > Indique, dentre as alternativas abaixo, aquela que contempla ação que se insere na esfera de competência dos Tribunais de Contas Estaduais.
+> >
+> > <mark style="background:#affad1">(A) Determinar à autoridade administrativa que promova a anulação do contrato e, se for o caso, da licitação de que se originou em caso de ilegalidade.</mark>
+> > (B) Sustar, se não atendido, a execução de contrato administrativo celebrado pelo Município.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) Analisar a prestação de contas da aplicação de recursos financeiros oriundos do Fundo Nacional de Assistência Social, repassados aos Estados e Municípios.</mark>
+> > (D) Examinar previamente a validade de contratos administrativos celebrados pelo Município.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> > **Obs.:** Pedro sinalizou que Tribunais de Contas estaduais e municipais também são um gap de conteúdo (não só o TCU).
+> >
+> > > [!success] ✅ Resposta — A (dedução: o TEC não publicou comentário para esta questão)
+> > > O art. 75, caput, estende aos Tribunais de Contas estaduais/municipais, no que couber, as regras do TCU (art. 70-75). Anular contrato/licitação ilegal é **controle de legalidade posterior**, correspondente ao poder do art. 71, IX/X do TCU (mandar sustar/corrigir ato ilegal), aplicável por simetria ao TCE. **(C)** é a armadilha: fiscalizar recursos **repassados pela União** (FNAS) a Estados/Municípios é competência do **TCU** (art. 71, VI), não do TCE — o TCE fiscaliza os repasses que **o próprio Estado** faz aos Municípios, não os da União.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Tribunais de Contas Estaduais, Distrital e Municipais]] (extensão via art. 75) e [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] (art. 71, VI, sobre recursos repassados pela União) — já no cofre; não precisei regrifar.
+> > > **Fonte:** TEC (sem comentário publicado) · cofre `MATERIAS/P1 - Direito Constitucional.md:1485` e `:1431`
 >
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q20 e Q32 cobraram a base de cálculo da taxa pela SV 29, e a Q32 (item 8), a contribuição de melhoria · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]; a São Vicente Q59 (gab. D) usou o §2º com a SV 29 como distrator, na alternativa (C) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]] — e a IBAM 2026 Guarulhos Tarde Q85 (gab. D, preliminar) cobrou a contribuição de melhoria vinculada à valorização (limite total = custo da obra, limite individual = acréscimo de cada imóvel, CTN arts. 81 e 82), e a Q86 (gab. D, preliminar), a taxa de pavimentação como serviço geral e indivisível, a mesma regra da alternativa (B) deste item · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q85]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]]
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Advogado, CAU RJ 2023) — Taxas e contribuições: base de cálculo e fato gerador
+> > Em conformidade com a Constituição Federal, no que diz respeito às taxas e às contribuições, é correta a seguinte afirmativa:
+> >
+> > (A) as taxas podem ter base de cálculo própria de impostos.
+> > (B) as taxas podem remunerar serviços públicos indivisíveis.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) as contribuições de melhoria podem ter fato gerador próprio de impostos.</mark>
+> > <mark style="background:#affad1">(D) as contribuições de melhoria têm caráter vinculado a uma atividade estatal específica.</mark>
+> > (E) as contribuições sociais têm destinação específica e são arrecadadas pela União, pelos Estados e pelos Municípios.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> > **Obs.:** Pedro ficou em dúvida na C porque entendeu que a valorização imobiliária também poderia ser fato gerador do IR — pergunta direta: "seria pego pelo IR essa valorização?"
+> >
+> > > [!success] ✅ Resposta — D
+> > > Contribuição de melhoria é tributo **vinculado**: sua cobrança depende de uma atuação estatal específica — a realização de obra pública da qual resulte valorização imobiliária (art. 145, III, CF). **(A)** e **(B)** erram porque invertem o art. 145, § 2º e o inciso II: taxa **não pode** ter base de cálculo de imposto, e só remunera serviço **específico e divisível** (nunca indivisível). **(E)** erra: contribuições sociais são competência **exclusiva da União** (art. 149), não dos Estados/Municípios.
+> > >
+> > > **Sobre a dúvida da C** — não, a valorização imobiliária **em si** não é fato gerador do IR. O IR (art. 43, CTN) incide sobre a **aquisição de disponibilidade econômica ou jurídica** de renda/proventos; o cofre já registra que o "ganho de capital" (uma espécie de provento) só se configura na **venda do imóvel por valor superior ao de aquisição** — é a **realização** da valorização, não a valorização em tese enquanto o imóvel continua na posse do dono. Contribuição de melhoria tributa a valorização **no momento da obra** (fato gerador vinculado à atuação estatal); um eventual IR sobre ganho de capital só nasceria **depois**, e só **se** o imóvel for alienado — são fatos geradores distintos, não o "mesmo" fato gerador de um imposto. Por isso a C está errada: o fato gerador da contribuição de melhoria não é "próprio de imposto", é próprio dela mesma (a valorização decorrente da obra).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] (taxas/contribuição de melhoria) + [[P2 - Direito Tributário]]:3580 (ganho de capital como provento, só na venda) — ambos já no cofre; não precisei regrifar.
+> > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1852` e `MATERIAS/P2 - Direito Tributário.md:3580`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q20 e Q32 cobraram a base de cálculo da taxa pela SV 29, e a Q32 (item 8), a contribuição de melhoria · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]; a São Vicente Q59 (gab. D) usou o §2º com a SV 29 como distrator, na alternativa (C) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]] — e a IBAM 2026 Guarulhos Tarde Q85 (gab. D, preliminar) cobrou a contribuição de melhoria vinculada à valorização (limite total = custo da obra, limite individual = acréscimo de cada imóvel, CTN arts. 81 e 82), e a Q86 (gab. D, preliminar), a taxa de pavimentação como serviço geral e indivisível, a mesma regra da alternativa (B) deste item · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q85]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]]
+>
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal Municipal, Pref Caruaru 2023) — Limitações ao poder de tributar: legalidade, confisco, pedágio, anterioridade
+> > Com relação aos limites ao poder de tributar, assinale a alternativa correta:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) É vedado à União, aos Estados, ao Distrito Federal e aos Municípios exigir tributo sem lei que o estabeleça, mas é possível aumentar o valor do tributo por meio de ato administrativo.</mark>
+> > (B) É vedado utilizar tributo com efeito de confisco, exceto na hipótese de IPTU progressivo incidente em imóvel utilizado para cultivo de plantas psicotrópicas.
+> > (C) É vedada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público.
+> > <mark style="background:#affad1">(D) É vedado cobrar tributos no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (princípio da anterioridade anual, art. 150, III, "b")
+> > > <mark style="background:#fff88f">A CF exige lei em sentido estrito tanto para instituir quanto para majorar tributo</mark> — não há exceção por ato administrativo, o que já derruba a **(A)**. **(B)** confunde institutos: a vedação ao confisco (art. 150, IV) é **absoluta**, sem exceções no texto constitucional; a menção a "plantas psicotrópicas" é da **expropriação** do art. 243 (sanção patrimonial sem indenização), que não é tributo. **(C)** inverte a regra: o art. 150, V **ressalva expressamente** a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — a Lupa da tabela anterioridade anual × nonagesimal já está no cofre; não precisei regrifar.
+> > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1893`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Limitações do Poder de Tributar), outro ângulo — a IBAM 2026 São Vicente Q44 cobrou as exceções da anterioridade (IPI, IPVA) e a Q30, os arts. 151 e 152; a alternativa (A) deste item (aumentar tributo por ato administrativo) nega a mesma reserva legal do art. 97 que a Q51 cobrou · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]; a Guarulhos Tarde Q89 (gab. C, preliminar) cobrou a anterioridade anual e a nonagesimal cumulativas para o ITCMD (art. 150, III, "b" e "c"), o mesmo ângulo da alternativa (D) deste item, e não o da (A) que o Pedro marcou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+>
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Analista Tributário, Pref Saquarema 2023) — Repartição das receitas tributárias: o que cabe ao Município
+> > No que tange à repartição das receitas tributárias, a alternativa que apresenta corretamente o que caberá ao Município é:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) o produto da arrecadação do imposto e das contribuições federais sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituíram e mantiverem.</mark>
+> > (B) cinquenta por cento do produto da arrecadação do IPVA estadual, assim divididos em sistema de simples rateio, independentemente de onde estejam licenciados.
+> > <mark style="background:#affad1">(C) até 35% da participação sobre o ICMS, observada, obrigatoriamente, a distribuição de, no mínimo, dez pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, conforme lei estadual.</mark>
+> > (D) metade do produto da arrecadação das taxas ambientais cobradas pelos Estados, com base no local onde estiver estabelecido o contribuinte.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> > **Obs.:** Pedro relatou "alucinação mental" nessa questão — dúvida real na A, e não lembrava bem da C.
+> >
+> > > [!success] ✅ Resposta — C (art. 158, IV, "a", e § 1º, II, CF)
+> > > Pertence aos Municípios <mark style="background:#fff88f">25% do ICMS estadual</mark>, sendo no mínimo 65% pelo valor adicionado fiscal (VAF) e **até 35% conforme lei estadual**, respeitado o piso de 10 pontos percentuais com base em indicadores de aprendizagem/equidade. **(A)** erra por um detalhe fino: pertence ao Município o IR da União retido na fonte sobre pagamentos feitos **por ele** — mas **não** "as contribuições federais", só o **imposto** (art. 158, I). **(B)** erra: o IPVA repassado (50%) é sobre veículos **licenciados no território do Município**, não "independentemente de onde estejam licenciados" (é rateio por local de licenciamento, não simples rateio). **(D)** não tem previsão constitucional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — a tabela "mapa da repartição" já cobre exatamente os percentuais de ICMS (25%/65% VAF/35% lei estadual) e IPVA (50%, por licenciamento); não precisei regrifar.
+> > > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:2037` (ICMS) e `:2044` (art. 157, I)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o mesmo dispositivo, o art. 158 (o que cabe ao Município: 25% do ICMS, 50% do IPVA), trocando o percentual do IPVA; a IBAM 2026 Bragança Q30 cobriu a repartição do Imposto Seletivo no FPM · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q30]]
+>
+> > [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Emenda parlamentar a projeto de iniciativa exclusiva do Executivo (orçamento)
+> > Em virtude de fortes chuvas, certo Município concedeu aluguel social aos moradores em risco de deslizamento. Após quase um ano, o Chefe do Executivo apresentou projeto de lei para revogar o benefício, mas foi aposta emenda parlamentar para mantê-lo por mais um ano. A respeito, é correto afirmar:
+> >
+> > (A) o Poder Legislativo pode apresentar emendas supressivas, restritivas e ampliativas.
+> > <mark style="background:#affad1">(B) as restrições ao poder da emenda ficam reduzidas à proibição de aumento da despesa e à hipótese de impertinência da emenda ao tema do projeto.</mark>
+> > (C) as emendas parlamentares não poderão versar sobre projetos orçamentários previstos no art. 165, I, II e III da Constituição Federal.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) por implicar aumento de despesa, a emenda parlamentar não deverá prosperar, uma vez que esta iniciativa é privada do Chefe do Poder Executivo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> > **Obs.:** Pedro sinalizou que orçamento público (finanças públicas) também é um gap de conteúdo.
+> >
+> > > [!success] ✅ Resposta — B
+> > > O STF admite emenda parlamentar a projeto de iniciativa exclusiva do Presidente desde que haja <mark style="background:#fff88f">pertinência temática e não haja aumento de despesa</mark> — **exceto nos projetos orçamentários** (art. 165, I a III), onde a CF **admite expressamente** aumento de despesa por emenda (art. 63, I, c/c art. 166, §§ 3º e 4º). **(A)** erra a nomenclatura: os tipos de emenda são aditiva, aglutinativa, substitutiva, modificativa e supressiva — não existem "restritivas" ou "ampliativas". **(C)** inverte a regra: a CF não veda emendas a projetos orçamentários, pelo contrário, regula-as especificamente (art. 166, §§ 1º-2º). **(D)** é a pegadinha do enunciado: o caso é **exatamente** a exceção (orçamento) em que o aumento de despesa por emenda **é permitido**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] — o cofre cobre PPA/LDO/LOA e a vedação geral de vincular receita, mas o dispositivo específico desta questão (art. 63, I, c/c art. 166, §§ 3º-4º, sobre emenda a projeto de iniciativa exclusiva) não está lá — não está no cofre.
+> > > **Fonte:** TEC (comentário da questão)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-GO (Básicos) Q29 (gab. B, preliminar) cobrou os limites do poder de emenda (pertinência temática, sem criar despesa) e deu como compatível a emenda que só muda a espécie do projeto, sem alterar o teor · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q29]]. 🔶 Mesmo tópico (processo legislativo), outro ângulo — a IBAM 2026 Guarulhos Manhã Q54 (gab. E, preliminar) cobrou a lei delegada (art. 68, caput e §2º: solicitação do Presidente e resolução do Congresso), a MP (60 + 60 dias) e a iniciativa popular, não a emenda parlamentar a projeto de iniciativa exclusiva (art. 63, I) nem o art. 166; nenhuma das 9 provas cobrou a regra de emenda com aumento de despesa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q54]]
 
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal Municipal, Pref Caruaru 2023) — Limitações ao poder de tributar: legalidade, confisco, pedágio, anterioridade
-> Com relação aos limites ao poder de tributar, assinale a alternativa correta:
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) É vedado à União, aos Estados, ao Distrito Federal e aos Municípios exigir tributo sem lei que o estabeleça, mas é possível aumentar o valor do tributo por meio de ato administrativo.</mark>
-> (B) É vedado utilizar tributo com efeito de confisco, exceto na hipótese de IPTU progressivo incidente em imóvel utilizado para cultivo de plantas psicotrópicas.
-> (C) É vedada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público.
-> <mark style="background:#affad1">(D) É vedado cobrar tributos no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D (princípio da anterioridade anual, art. 150, III, "b")
-> > <mark style="background:#fff88f">A CF exige lei em sentido estrito tanto para instituir quanto para majorar tributo</mark> — não há exceção por ato administrativo, o que já derruba a **(A)**. **(B)** confunde institutos: a vedação ao confisco (art. 150, IV) é **absoluta**, sem exceções no texto constitucional; a menção a "plantas psicotrópicas" é da **expropriação** do art. 243 (sanção patrimonial sem indenização), que não é tributo. **(C)** inverte a regra: o art. 150, V **ressalva expressamente** a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — a Lupa da tabela anterioridade anual × nonagesimal já está no cofre; não precisei regrifar.
-> > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:1893`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Limitações do Poder de Tributar), outro ângulo — a IBAM 2026 São Vicente Q44 cobrou as exceções da anterioridade (IPI, IPVA) e a Q30, os arts. 151 e 152; a alternativa (A) deste item (aumentar tributo por ato administrativo) nega a mesma reserva legal do art. 97 que a Q51 cobrou · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]; a Guarulhos Tarde Q89 (gab. C, preliminar) cobrou a anterioridade anual e a nonagesimal cumulativas para o ITCMD (art. 150, III, "b" e "c"), o mesmo ângulo da alternativa (D) deste item, e não o da (A) que o Pedro marcou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q89]]
+### 22/09
 
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Analista Tributário, Pref Saquarema 2023) — Repartição das receitas tributárias: o que cabe ao Município
-> No que tange à repartição das receitas tributárias, a alternativa que apresenta corretamente o que caberá ao Município é:
+> [!calendar]- 📅 22/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 22/09 22:07 · Direito Constitucional · IBAM (Procurador, Pref Praia Grande 2024) — Competência concorrente: o que NÃO é (art. 24)
+> > TEC #3178028. Indique, dentre as alternativas abaixo, aquela que contempla matéria que NÃO é de competência legislativa concorrente da União, Estados e Distrito Federal.
+> >
+> > (A) Produção e consumo.
+> > <mark style="background:#affad1">(B) Trânsito e transporte.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) Procedimento em matéria processual.</mark>
+> > (D) Proteção e integração social das pessoas portadoras de deficiência.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> > **Obs.:** os temas de competências concorrentes, privativas, exclusivas e comuns me confundem. Tenho dificuldade de saber qual matéria está em qual "casa". Me explique melhor e o mais didático possível.
+> >
+> > > [!success] ✅ Resposta — B (Trânsito e transporte NÃO é concorrente)
+> > > <mark>Trânsito e transporte é competência **privativa da União** (art. 22, XI)</mark> — legislar sozinha, sem espaço para Estado ou DF. As outras três **são** concorrentes (art. 24): produção e consumo (V), procedimento em matéria processual (XI) e proteção/integração social das pessoas com deficiência (XIV).
+> > >
+> > > **A pegadinha da C:** <mark>"procedimento em matéria processual" (art. 24, XI) **é** concorrente</mark> — o que é privativo da União é o **direito processual** inteiro (art. 22, I). "Procedimento" é só o ritual dentro do processo; "processual" sozinho, no art. 22, é a disciplina inteira. Você provavelmente leu "processual" e associou à União.
+> >
+> > > [!example]- 🧩 Quadro — quatro competências, duas perguntas para separar
+> > > | Pergunta | Art. 21 (fazer) | Art. 22 (legislar) | Art. 23 (fazer) | Art. 24 (legislar) |
+> > > | --- | --- | --- | --- | --- |
+> > > | Quem? | só União | só União | U+E+DF+**M** | U+E+DF (**sem M**) |
+> > > | Verbo? | executar/manter | legislar | executar/manter | legislar |
+> > > | Válvula? | nenhuma | LC autoriza Estado em ponto específico | LCs de cooperação | §§1º-4º: normas gerais × suplementar/plena |
+> > >
+> > > Nesta questão: trânsito e transporte = **legislar + só União** → cai no 22. Os outros três = **legislar + vários entes** → caem no 24.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar um item do art. 22 (só União) por um item do 24 (vários entes), ou vice-versa, contando com a semelhança do nome ("processual" × "procedimento processual"; "trânsito e transporte" × "educação para a segurança do trânsito", que essa sim é comum, art. 23, XII).
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte primeiro **"legislar" ou "fazer"?** Só depois **"um ente só" ou "vários"?** As duas perguntas juntas colocam o item na casa certa sem decorar a lista inteira.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora:** "trânsito e transporte" (art. 22, XI) e "procedimentos em matéria processual" (art. 24, XI). O cofre já tinha até essa lupa comparativa inteira (linha 807) montada exatamente com esse par.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:766` e `:776`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (repartição de competências), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar) cobrou a competência suplementar do Município (art. 30, I e II) para lei de relicitação, trocando "Município" por "Estado" nas erradas, e não a lista do art. 24 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]]
 >
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) o produto da arrecadação do imposto e das contribuições federais sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituíram e mantiverem.</mark>
-> (B) cinquenta por cento do produto da arrecadação do IPVA estadual, assim divididos em sistema de simples rateio, independentemente de onde estejam licenciados.
-> <mark style="background:#affad1">(C) até 35% da participação sobre o ICMS, observada, obrigatoriamente, a distribuição de, no mínimo, dez pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, conforme lei estadual.</mark>
-> (D) metade do produto da arrecadação das taxas ambientais cobradas pelos Estados, com base no local onde estiver estabelecido o contribuinte.
+> > [!question]- 22/09 22:10 · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Mecânica do art. 24: normas gerais, suplementar, plena
+> > TEC #1748614. A repartição de competência concorrente constitucional de que trata o art. 24 da Constituição Federal permite à União legislar acerca de normas gerais, aos Estados e ao Distrito Federal legislar sobre matéria de interesse regional, bem como aos Municípios (art. 30 da CF) legislar sobre matéria de interesse local, conforme as matérias especificadas no texto Constitucional. Sobre esse tema, é correto concluir que:
+> >
+> > (A) a superveniência de lei federal sobre normas gerais <mark style="background:rgba(163, 67, 31, 0.2)">suspende a eficácia da lei estadual, no que lhe for similar.</mark>
+> > (B) em existindo lei federal sobre normas gerais, os Estados poderão exercer a competência legislativa plena, para atender a suas peculiaridades.
+> > (C) a competência da União para legislar sobre normas gerais exclui a competência suplementar dos Estados.
+> > <mark style="background:#affad1">(D) no âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> > **Obs.:** dispositivos não tão comuns de serem olhados na Constituição me confundem. Me explique melhor os temas do artigo 20 a 24 da Constituição, caso não tenha já no valt-ba, para eu conseguir entender melhor.
+> >
+> > > [!success] ✅ Resposta — D (art. 24, § 1º, literal)
+> > > <mark>"A competência da União limitar-se-á a estabelecer normas gerais" é o § 1º do art. 24, praticamente literal</mark>. As outras três trocam **qual parágrafo diz o quê**:
+> > >
+> > > - **(A)** troca a palavra do § 4º: é **"suspende a eficácia"**, mas **"no que lhe for contrário"**, não "similar" (o que é semelhante não colide, então não há por que suspender).
+> > > - **(B)** inverte o § 3º: a competência **plena** do Estado existe **na falta** de lei federal, não quando ela já existe.
+> > > - **(C)** inverte o § 2º: normas gerais da União **não excluem** a competência suplementar dos Estados — o oposto do que a C afirma.
+> >
+> > > [!example]- 🧩 Quadro — os quatro parágrafos do art. 24
+> > > | § | Regra | Quando vale |
+> > > | --- | --- | --- |
+> > > | 1º | União só faz **normas gerais** | sempre |
+> > > | 2º | isso **não exclui** a **suplementar** dos Estados | há lei federal |
+> > > | 3º | Estado legisla **plena** | **não** há lei federal |
+> > > | 4º | lei federal nova **suspende a eficácia** da lei estadual **contrária** (não revoga, não suspende tudo) | lei federal chega depois |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Toda vez que aparecer "revoga" no lugar de "suspende a eficácia", ou "toda a lei" no lugar de "no que lhe for contrário", é o § 4º sendo violado — clássico da IBAM e da FCC nesse artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — os §§ 1º a 4º **já estavam grifados** (texto literal na linha 780 e a lupa da "engrenagem do art. 24" na linha 813); nada novo a grifar.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:774` (resumo) e `:779` (texto literal dos §§ 1º a 4º)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (normas gerais e competência suplementar), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q22 (gab. B, preliminar): a alternativa (C) fala em competência suplementar em matéria concorrente, mas a certa é a do Município (art. 30, II) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]]
 >
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
-> **Obs.:** Pedro relatou "alucinação mental" nessa questão — dúvida real na A, e não lembrava bem da C.
+> > [!question]- 22/09 22:12 · Direito Constitucional · IBAM (Procurador Legislativo, CM Paraíba do Sul 2025) — Subsídios de Prefeito, Vice e Secretários: iniciativa de lei
+> > TEC #3724487. Com base em disposição da Constituição Federal acerca dos subsídios do Prefeito, Vice-Prefeito e Secretários Municipais, é correto afirmar que:
+> >
+> > (A) subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo Municipal.
+> > <mark style="background:#affad1">(B) subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais devem ser fixados por lei de iniciativa da Câmara Municipal.</mark>
+> > (C) subsídios do Prefeito, do Vice-Prefeito devem ser fixados por lei de iniciativa da Câmara Municipal enquanto os subsídios dos Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo.
+> > (D) subsídio do Prefeito deve ser fixado por lei de iniciativa da Câmara Municipal enquanto os subsídios do Vice-Prefeito e Secretários Municipais devem ser fixados por lei de iniciativa do Chefe do Poder Executivo Municipal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> > **Obs.:** até que pela lógica faz sentido, mas dê uma olhada na Constituição sobre os temas de Municípios para me responder essa, e coloque no valt-ba mais sobre os temas ligados a municípios na CF.
+> >
+> > > [!success] ✅ Resposta — B (art. 29, V, CF, literal)
+> > > <mark>Prefeito, Vice-Prefeito e Secretários Municipais têm o subsídio fixado por lei de iniciativa da Câmara Municipal</mark> — os três juntos, no mesmo inciso, pela mesma iniciativa. A ideia "cada Poder cuida do seu" (que fez você marcar A) não vale aqui: é a **Câmara** quem inicia a lei para os três cargos do Executivo.
+> > >
+> > > Só o subsídio dos **Vereadores** (inciso VI, à parte) segue outra lógica: fixado pelas próprias Câmaras, mas **em cada legislatura para a subsequente**, dentro de um teto por faixa de população.
+> >
+> > > [!example]- 🧩 Quadro — quem fixa o quê (art. 29, V e VI)
+> > > | Cargo | Fixado por | Iniciativa | Quando vale |
+> > > | --- | --- | --- | --- |
+> > > | Prefeito, Vice, Secretários | lei | **Câmara Municipal** | qualquer momento |
+> > > | Vereadores | lei | Câmara Municipal | **só para a legislatura seguinte**, com teto (% do subsídio do Deputado Estadual) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que, por analogia à separação de Poderes, o Executivo propõe seu próprio subsídio (como acontece, em parte, em outras esferas). No art. 29, V, é sempre a Câmara quem inicia, para os três cargos do Executivo municipal.
+> >
+> > > [!tip] 💡 Macete
+> > > Subsídio de **quem manda no Executivo** (Prefeito, Vice, Secretários) é iniciativa de **quem fiscaliza** (Câmara) — ninguém fixa o próprio salário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — **grifado agora:** "lei de iniciativa da Câmara Municipal" (art. 29, V). A seção de Municípios (arts. 29 a 31) já está inteira no cofre desde a última sessão — inclui posse, subsídio dos Vereadores e teto, art. 29-A (teto do Legislativo), julgamento do Prefeito, tribunal de contas municipal etc.; não precisa de `/absorver-pdf` para isso, já é conteúdo do valt-ba.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:899`
 >
-> > [!success] ✅ Resposta — C (art. 158, IV, "a", e § 1º, II, CF)
-> > Pertence aos Municípios <mark style="background:#fff88f">25% do ICMS estadual</mark>, sendo no mínimo 65% pelo valor adicionado fiscal (VAF) e **até 35% conforme lei estadual**, respeitado o piso de 10 pontos percentuais com base em indicadores de aprendizagem/equidade. **(A)** erra por um detalhe fino: pertence ao Município o IR da União retido na fonte sobre pagamentos feitos **por ele** — mas **não** "as contribuições federais", só o **imposto** (art. 158, I). **(B)** erra: o IPVA repassado (50%) é sobre veículos **licenciados no território do Município**, não "independentemente de onde estejam licenciados" (é rateio por local de licenciamento, não simples rateio). **(D)** não tem previsão constitucional.
+> > [!question]- 22/09 22:15 · Direito Constitucional · VUNESP (Auditor de Controle Interno, Pref Santo André 2024) — Auditoria de precatórios municipais: o que a fiscalização valida
+> > TEC #2905463. Considere que o órgão de controle interno do Município X irá realizar uma auditoria no órgão da procuradoria do município responsável pela gestão dos precatórios municipais. Dentre as práticas a seguir, aponte a conduta que poderá ser validada pelo setor de fiscalização.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Designação de casos especiais para o recebimento de valor de condenação, fora da ordem cronológica de precatórios, desde que justificada pelo interesse público.</mark>
+> > (B) Imposição de concordância do devedor para a cessão de precatórios.
+> > <mark style="background:#affad1">(C) Consignação de dotação orçamentária diretamente ao Poder Judiciário, para pagamento dos precatórios.</mark>
+> > (D) Definição, por decreto, de regime especial de pagamento de créditos de precatórios, prevendo vinculação de percentual da receita líquida para esse fim.
+> > (E) Fixação em meio salário mínimo do valor para pagamento de créditos por requisições de pequeno valor.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C (art. 100, § 6º)
+> > > <mark>As dotações orçamentárias para pagar precatórios são consignadas diretamente ao Poder Judiciário</mark> (§ 6º) — é regra, não irregularidade. As outras quatro violam a CF:
+> > >
+> > > - **(A)** o **caput** proíbe expressamente a **designação de casos ou pessoas** — nem "interesse público" abre exceção.
+> > > - **(B)** o § 13 permite ceder o crédito **independentemente da concordância do devedor**.
+> > > - **(D)** o § 15 exige **lei complementar** para criar regime especial — decreto não serve.
+> > > - **(E)** o § 4º fixa o **piso da RPV** no valor do **maior benefício do RGPS**, não em meio salário mínimo.
+> >
+> > > [!example]- 🧩 Quadro — por que cada errada é ilegal
+> > > | Alt. | O que faz | Dispositivo violado |
+> > > | --- | --- | --- |
+> > > | A | escolhe caso por interesse público | caput — veda designação de casos/pessoas |
+> > > | B | exige concordância do devedor para ceder | § 13 — cessão independe da concordância |
+> > > | C | consigna a dotação ao Judiciário | § 6º — **é a regra** (correta) |
+> > > | D | cria regime especial por decreto | § 15 — exige **lei complementar** |
+> > > | E | RPV em meio salário mínimo | § 4º — piso é o maior benefício do RGPS |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Questão de auditoria/fiscalização costuma listar quatro práticas que "parecem" razoáveis (interesse público, segurança do devedor, celeridade por decreto) e uma que soa burocrática mas é a única prevista na CF (C).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — **grifado agora:** "consignadas ao Poder Judiciário" (§ 6º). O caput (vedação de designar casos) e o § 13 (cessão sem concordância) **já estavam grifados**.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1276` (caput), `:1281` (§6º), `:1312` (§13), `:1318` (§15), `:1279` (§4º)
 >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — a tabela "mapa da repartição" já cobre exatamente os percentuais de ICMS (25%/65% VAF/35% lei estadual) e IPVA (50%, por licenciamento); não precisei regrifar.
-> > **Fonte:** TEC (comentário da questão) · cofre `MATERIAS/P1 - Direito Constitucional.md:2037` (ICMS) e `:2044` (art. 157, I)
+> > [!question]- 22/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Municipal, Pref Franca 2023) — Precatórios: regime geral do art. 100
+> > TEC #3182458. Quanto às obrigações pecuniárias exigíveis contra as Fazendas Públicas Federal, Estaduais, Distrital e Municipais, decorrentes de sentença judiciária transitada em julgado, pode-se dizer que:
+> >
+> > (A) serão pagas mediante expedição de precatório devidamente expedido pelo Tribunal competente, observada a ordem cronológica de apresentação de nascimento do beneficiário, e o tempo de duração do processo.
+> > <mark style="background:#affad1">(B) serão satisfeitas exclusivamente por ordem cronológica de apresentação dos precatórios e à conta dos respectivos créditos, com preferência reservada aos débitos de natureza alimentícia.</mark>
+> > (C) uma vez expedido o respectivo precatório, não há que se diferenciar a ordem de pagamento pela natureza jurídica que originou a condenação judicial, independente da condição do beneficiário.
+> > (D) os beneficiários que contem com idade superior a 60 anos, poderão solicitar o fracionamento do precatório para aplicação da celeridade processual, <mark style="background:rgba(163, 67, 31, 0.2)">convertendo em quantidade de ofícios requisitórios de pequeno valor.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (caput + § 1º)
+> > > <mark>O caput manda pagar exclusivamente pela ordem cronológica de apresentação dos precatórios, à conta dos créditos respectivos</mark>, e o § 1º reserva **preferência aos débitos alimentares** dentro dessa fila. É a junção dos dois dispositivos, quase literal.
+> > >
+> > > - **(A)** inventa um critério que a CF não tem: a ordem é de **apresentação do precatório**, não de "nascimento do beneficiário" nem do "tempo de duração do processo".
+> > > - **(C)** é o oposto do § 1º: **há**, sim, diferenciação pela natureza do crédito (alimentar sai na frente do comum) e pela condição do titular (§ 2º, a superpreferência).
+> > > - **(D)** <mark>o § 8º veda exatamente isso</mark>: fracionar a execução para transformar parte dela em RPV. O que o idoso pode é a **superpreferência** do § 2º (pagamento prioritário até 3× a RPV), não converter o precatório inteiro em vários RPVs.
+> >
+> > > [!example]- 🧩 Quadro — as três camadas da fila
+> > > | Camada | Quem | Limite |
+> > > | --- | --- | --- |
+> > > | 1ª — superpreferência (§2º) | alimentar + 60 anos, doença grave ou deficiência | até **3× a RPV**, pode fracionar |
+> > > | 2ª — alimentares (§1º) | demais créditos alimentares | sem limite de valor |
+> > > | 3ª — comuns (caput) | os demais | ordem cronológica pura |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir a **superpreferência por idade/doença** (que dá prioridade dentro da fila, com limite de valor) com um atalho para **sair da fila via RPV** (que o § 8º proíbe).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — o caput e o § 1º **já estavam grifados**; **grifado agora:** a vedação de fracionar para virar RPV (§ 8º).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1276` (caput), `:1277` (§1º), `:1278` (§2º), `:1283` (§8º)
 >
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o mesmo dispositivo, o art. 158 (o que cabe ao Município: 25% do ICMS, 50% do IPVA), trocando o percentual do IPVA; a IBAM 2026 Bragança Q30 cobriu a repartição do Imposto Seletivo no FPM · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q30]]
-
-> [!question]- 25/09 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Jurídico I, Pref Piraí 2019) — Emenda parlamentar a projeto de iniciativa exclusiva do Executivo (orçamento)
-> Em virtude de fortes chuvas, certo Município concedeu aluguel social aos moradores em risco de deslizamento. Após quase um ano, o Chefe do Executivo apresentou projeto de lei para revogar o benefício, mas foi aposta emenda parlamentar para mantê-lo por mais um ano. A respeito, é correto afirmar:
->
-> (A) o Poder Legislativo pode apresentar emendas supressivas, restritivas e ampliativas.
-> <mark style="background:#affad1">(B) as restrições ao poder da emenda ficam reduzidas à proibição de aumento da despesa e à hipótese de impertinência da emenda ao tema do projeto.</mark>
-> (C) as emendas parlamentares não poderão versar sobre projetos orçamentários previstos no art. 165, I, II e III da Constituição Federal.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) por implicar aumento de despesa, a emenda parlamentar não deverá prosperar, uma vez que esta iniciativa é privada do Chefe do Poder Executivo.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
-> **Obs.:** Pedro sinalizou que orçamento público (finanças públicas) também é um gap de conteúdo.
->
-> > [!success] ✅ Resposta — B
-> > O STF admite emenda parlamentar a projeto de iniciativa exclusiva do Presidente desde que haja <mark style="background:#fff88f">pertinência temática e não haja aumento de despesa</mark> — **exceto nos projetos orçamentários** (art. 165, I a III), onde a CF **admite expressamente** aumento de despesa por emenda (art. 63, I, c/c art. 166, §§ 3º e 4º). **(A)** erra a nomenclatura: os tipos de emenda são aditiva, aglutinativa, substitutiva, modificativa e supressiva — não existem "restritivas" ou "ampliativas". **(C)** inverte a regra: a CF não veda emendas a projetos orçamentários, pelo contrário, regula-as especificamente (art. 166, §§ 1º-2º). **(D)** é a pegadinha do enunciado: o caso é **exatamente** a exceção (orçamento) em que o aumento de despesa por emenda **é permitido**.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] — o cofre cobre PPA/LDO/LOA e a vedação geral de vincular receita, mas o dispositivo específico desta questão (art. 63, I, c/c art. 166, §§ 3º-4º, sobre emenda a projeto de iniciativa exclusiva) não está lá — não está no cofre.
-> > **Fonte:** TEC (comentário da questão)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-GO (Básicos) Q29 (gab. B, preliminar) cobrou os limites do poder de emenda (pertinência temática, sem criar despesa) e deu como compatível a emenda que só muda a espécie do projeto, sem alterar o teor · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q29]]. 🔶 Mesmo tópico (processo legislativo), outro ângulo — a IBAM 2026 Guarulhos Manhã Q54 (gab. E, preliminar) cobrou a lei delegada (art. 68, caput e §2º: solicitação do Presidente e resolução do Congresso), a MP (60 + 60 dias) e a iniciativa popular, não a emenda parlamentar a projeto de iniciativa exclusiva (art. 63, I) nem o art. 166; nenhuma das 9 provas cobrou a regra de emenda com aumento de despesa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q54]]
+> > [!question]- 22/09 (mesma captura, sem hora registrada) · Direito Constitucional · CEBRASPE (Auditor de Controle Externo, TCE-RO 2019) — Ordem de prioridade entre RPV e precatório superpreferencial
+> > TEC #1037663. De acordo com as normas constitucionais, tem prioridade de recebimento de seus créditos por sentença judicial transitada em julgado
+> >
+> > (A) beneficiário de precatório alimentar sobre beneficiário de requisição de pequeno valor.
+> > <mark style="background:#affad1">(B) beneficiário de requisição de pequeno valor sobre beneficiário de precatório portador de doença grave.</mark>
+> > (C) beneficiário de precatório, que tenha deficiência, sobre beneficiário de requisição de pequeno valor.
+> > (D) beneficiário de precatório alimentar sobre beneficiário de precatório que tenha mais de sessenta anos de idade.
+> > (E) beneficiário de precatório alimentar sobre beneficiário de precatório portador de doença grave.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: a RPV nem entra na fila do precatório
+> > > <mark>O § 3º tira a obrigação de pequeno valor do regime de precatórios</mark>: ela não disputa lugar na fila, é paga por fora, sem esperar a ordem cronológica nem a superpreferência. Por isso o beneficiário de RPV recebe **antes** até do titular do precatório superpreferencial (idoso, doença grave ou deficiência do § 2º) — que, apesar de furar a fila **dos precatórios**, continua sendo um **precatório**, sujeito ao rito e ao orçamento do exercício seguinte.
+> > >
+> > > **(D)** e **(E)** erram na direção oposta: colocam o alimentar comum (§ 1º) **acima** da superpreferência (§ 2º), quando é o contrário — >60 anos, doença grave e deficiência **furam a fila** até dos demais alimentares.
+> >
+> > > [!example]- 🧩 Quadro — ordem real de recebimento
+> > > | Ordem | Quem | Por quê |
+> > > | --- | --- | --- |
+> > > | 1º | **RPV** | fora do regime de precatórios (§ 3º) — nem entra na fila |
+> > > | 2º | Superpreferência (§ 2º) | 60 anos, doença grave ou deficiência, até 3× a RPV |
+> > > | 3º | Alimentares comuns (§ 1º) | preferência sobre os créditos comuns |
+> > > | 4º | Comuns (caput) | ordem cronológica pura |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comparar dois precatórios (alimentar × superpreferencial) e esquecer que a RPV é a categoria mais rápida de todas, por não competir na mesma fila.
+> >
+> > > [!tip] 💡 Macete
+> > > RPV não **fura** a fila: ela **nem está** na fila.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — **grifado agora:** "não se aplica" (§ 3º, a exclusão da RPV do regime de precatórios).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1279` (§3º) e `:1278` (§2º)

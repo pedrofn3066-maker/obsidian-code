@@ -52,839 +52,842 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
-*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, a mais nova no fim.)*
-
-### 24/09
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGE SP 2025) — Análise Horizontal × Vertical: definição e objetivo de cada uma
-> TEC #3735708. A Lei nº 6.404/1976 e, por extensão, as práticas contábeis no Setor Público (MCASP) enfatizam a importância da informação comparativa para o usuário. O MCASP define comparabilidade como a qualidade da informação que permite aos usuários identificar semelhanças e diferenças entre dois conjuntos de fenômenos. A análise e interpretação dos resultados econômicos e financeiros de uma entidade são frequentemente realizadas utilizando técnicas que se baseiam em dados comparativos. Duas das ferramentas analíticas mais comuns são a Análise Horizontal (AH) e a Análise Vertical (AV). Assinale a opção que descreve corretamente o objetivo e a aplicação primária da AH e da AV.
->
-> (A) AH e AV são restrições inerentes à informação contábil, junto com Materialidade e Custo-benefício.
-> <mark style="background:#affad1">(B) AH compara o saldo de uma conta em diferentes períodos (exercício findo × exercício anterior), ideal para identificar tendências e taxa de crescimento.</mark>
-> (C) AV compara o desempenho da entidade com a média de mercado, usando indicadores de liquidez (Liquidez Relativa), enquanto AH compara ativos e passivos.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) AV mede a evolução das contas patrimoniais e de resultado ao longo de períodos sucessivos, enquanto AH mede a proporção de cada item em relação a um total de referência dentro do mesmo período.</mark>
-> (E) AH é restrita ao Balanço Patrimonial e apura o percentual de cada elemento em relação ao Ativo Total, enquanto AV é usada na DRE para calcular o resultado patrimonial.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">A Análise Horizontal (AH) compara a **mesma conta em períodos diferentes** — mede evolução/tendência ao longo do tempo. A Análise Vertical (AV) compara **contas diferentes dentro do mesmo período** — mede participação percentual na estrutura</mark>. A alternativa D **inverte exatamente essas duas definições**, que foi a armadilha em que caí.
-> >
-> > - **(A)** AH/AV não são restrições da informação contábil — restrições (CPC 00) são custo, materialidade e equilíbrio entre características qualitativas. AH/AV são técnicas de análise aplicadas *sobre* a informação já elaborada.
-> > - **(C)** AV não compara com médias de mercado nem usa "liquidez relativa" (termo que não existe na literatura padrão) — seu foco é a estrutura interna da própria demonstração.
-> > - **(D)** inverte os dois conceitos (o erro que cometi).
-> > - **(E)** AH não é restrita ao BP, e AV não calcula "resultado patrimonial" — ambas se aplicam ao BP e à DRE, cada uma com sua base de referência (ver quadro).
->
-> > [!example]- 🧩 Quadro — AH × AV, fórmula e base de referência
-> > | | Análise Horizontal | Análise Vertical |
-> > | --- | --- | --- |
-> > | Compara | mesma conta, períodos diferentes | contas diferentes, mesmo período |
-> > | Também chamada | análise dinâmica/de evolução | análise de estrutura/estática |
-> > | Fórmula (variação %) | (Valor atual − Valor base) / Valor base × 100 | Valor da conta / Valor de referência × 100 |
-> > | Fórmula (índice, forma do TEC) | (Valor em X₂ / Valor em X₁) × 100 | idem, contra a base |
-> > | Referência no BP | mesma conta em anos diferentes | Ativo Total (ou Passivo Total) |
-> > | Referência na DRE | mesma conta em anos diferentes | Receita Líquida de Vendas |
-> > | Variantes | Base Fixa (sempre contra X₁) × Base Móvel (contra o ano anterior) | — |
-> >
-> > A "fórmula-índice" do TEC (valor atual/valor base × 100) e a "fórmula-variação" do cofre (diferença/base × 100) são a mesma conta: um índice de 120 na fórmula do TEC equivale a uma variação de +20% na fórmula do cofre — só a apresentação muda.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Trocar a direção das duas é o erro mais comum e o que caí aqui: decorar "uma é tempo, outra é estrutura" sem fixar **qual é qual** engana igual. Fixe pelo nome: **Horizontal** — como uma linha do tempo horizontal, olhando a mesma conta ano a ano. **Vertical** — como uma coluna de cima para baixo, comparando contas diferentes dentro do mesmo balanço.
->
-> > [!quote]- 📜 Texto literal — CPC 00 (R2), item 2.25
-> > "Comparabilidade é a característica qualitativa que permite aos usuários identificar e compreender similaridades e diferenças entre itens. Diferentemente das outras características qualitativas, a comparabilidade não se refere a um único item. A comparação exige, no mínimo, dois itens."
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — bloco escrito nesta mesma sessão (não havia fonte no cofre antes). O trecho do CPC 00 sobre comparabilidade **não está no cofre** — entrou só pela internet, sem grifar em `MATERIAS/` (o bloco de Análise Vertical/Horizontal não cita esse CPC).
-> > **Fonte:** TEC (comentário da questão) · CPC 00 (R2), item 2.25 (Estrutura Conceitual)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE-MG 2018) — A característica principal da Análise Horizontal
-> TEC #725425. A principal característica da análise horizontal das demonstrações financeiras de uma empresa é
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) ser calculada como percentual de determinada conta em relação a um valor-base.</mark>
-> (B) comparar as posições da empresa com outros padrões do seu ramo de atuação.
-> (C) demonstrar a proporção das fontes e das aplicações de recursos da empresa.
-> (D) avaliar a situação da empresa independentemente das alterações inflacionárias.
-> <mark style="background:#affad1">(E) medir a evolução das contas, o que permite avaliar tendências futuras.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > <mark style="background:#fff88f">A alternativa A é, ao pé da letra, a definição da Análise **Vertical** (percentual de uma conta contra um valor-base) — foi essa a troca que caí, a mesma armadilha da questão anterior (TEC #3735708), só que formulada como "característica" em vez de comparar as duas técnicas lado a lado</mark>. A AH mede evolução no tempo → permite inferir tendência futura.
-> >
-> > - **(B)** comparação com padrões do ramo (benchmarking setorial) é análise **intertemporal entre empresas**, não o que a AH/AV fazem — ambas são análise **temporal na própria empresa**.
-> > - **(C)** proporção de fontes e aplicações de recursos é conteúdo de DOAR/Fluxo de Caixa, não de AH.
-> > - **(D)** ao comparar contas em exercícios diferentes, a AH mostra a variação **nominal** (variação real + inflação do período) — não isola o efeito inflacionário sozinha.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Terceiro erro seguido no mesmo par de conceitos (AH × AV) nesta mesma captura — é o "calcanhar de Aquiles" já registrado em 🎯 Mapeamento de Pontos Cegos.
->
-> > [!tip] 💡 Macete
-> > Toda vez que a alternativa falar em "percentual/proporção de uma conta em relação a uma base" → é **Vertical**. Toda vez que falar em "evolução/variação ao longo dos períodos/tendência" → é **Horizontal**.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco da questão anterior.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Auditor Fiscal Tributos Municipais — Pref Santos 2016) — Qual análise mede a participação de cada elemento no Ativo Total
-> TEC #1105238. No tocante à análise de demonstrações contábeis, a análise de balanço objetiva uma avaliação da situação da empresa em seus aspectos econômicos, financeiros e patrimoniais. Nesse contexto, a análise que procura evidenciar a participação de cada elemento patrimonial do Ativo e do Passivo em relação ao Ativo Total, é denominada de Análise:
->
-> (A) de Indicadores.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(B) Horizontal.</mark>
-> <mark style="background:#affad1">(C) Vertical.</mark>
-> (D) Final.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C
-> > "Participação de cada elemento em relação a um total" é, por definição, a **Análise Vertical** — o mesmo conceito que já apareceu nas duas questões anteriores desta captura, dessa vez com banca **IBAM**, a mesma banca do concurso de **ISS Santos** (edital de referência do Pedro), o que reforça a prioridade deste ponto cego.
-> >
-> > - **(A)** "Análise de Indicadores" é o nome do terceiro grande grupo de técnicas (índices de liquidez/endividamento/rentabilidade/atividade), não da participação percentual.
-> > - **(B)** Horizontal mede evolução no tempo, não participação num total do mesmo período.
-> > - **(D)** "Análise Final" não é um termo técnico da disciplina.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Terceira vez seguida caindo na inversão AH↔AV. A partir daqui, qualquer questão que descrever "participação/proporção/percentual de X em relação ao total" é Vertical — sem exceção.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco.
-> > **Fonte:** TEC (comentário da questão, cita Renata Freitas de Camargo)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RS 2018) — Descobrir o valor do Estoque a partir dos quatro índices de liquidez
-> TEC #731820. Na fiscalização dos estoques de uma empresa, o técnico tributário responsável recebeu apenas as seguintes informações: a empresa possui R$ 100 de passivo não circulante; a empresa possui R$ 100 de ativo não circulante (realizável a longo prazo); a empresa não possui despesas pagas antecipadamente. Os índices de liquidez calculados foram: geral 2,0 · corrente 4,0 · seca 2,8 · imediata 2,8. Nesse caso, o valor dos estoques da empresa é igual a
->
-> (A) R$ 140.
-> (B) R$ 200.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) R$ 50.</mark>
-> <mark style="background:#affad1">(D) R$ 60.</mark>
-> (E) R$ 100.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D (R$ 60,00)
-> > <mark style="background:#fff88f">Cada índice de liquidez "sobra" uma incógnita de cada vez — a estratégia é isolar Passivo Circulante primeiro (cruzando Liquidez Geral com Liquidez Corrente), depois usar a diferença entre Liquidez Corrente e Liquidez Seca para achar o Estoque</mark>, já que a única diferença entre as duas fórmulas é justamente essa conta.
-> >
-> > **1) Liquidez Geral** (dá uma equação envolvendo AC e PC, usando ANC=100 e PNC=100 já conhecidos):
-> > Liquidez Geral = (AC + ANC) / (PC + PNC) → 2,0 = (AC + 100) / (PC + 100) → <span class="g-num">AC = 2·PC + 100</span>
-> >
-> > **2) Liquidez Corrente** (segunda equação com as mesmas duas incógnitas):
-> > Liquidez Corrente = AC / PC → 4,0 = AC / PC → <span class="g-num">AC = 4·PC</span>
-> >
-> > **3) Resolver o sistema:** 4·PC = 2·PC + 100 → 2·PC = 100 → **PC = 50** → AC = 4 × 50 = **200**.
-> >
-> > **4) Isolar o Estoque pela diferença Corrente − Seca:** como Liquidez Seca = (AC − Estoques) / PC, a diferença entre os dois índices × PC dá direto o Estoque:
-> > (4,0 − 2,8) × 50 = 1,2 × 50 = **Estoques = R$ 60,00**.
->
-> > [!example]- 🧩 Quadro — o que cada índice de liquidez inclui no numerador
-> > | Índice | Numerador | O que exclui em relação ao AC |
-> > | --- | --- | --- |
-> > | Geral | AC + Realizável a Longo Prazo | (denominador também soma PNC) |
-> > | Corrente | AC | — |
-> > | Seca | AC − Estoques | estoques |
-> > | Imediata | Disponibilidades | estoques **e** contas a receber |
-> >
-> > **Conferência extra:** como Liquidez Seca (2,8) = Liquidez Imediata (2,8) neste caso, e não há despesas antecipadas, isso só é possível se **Contas a Receber = 0** — o Ativo Circulante desta empresa é só Caixa (R$ 140) + Estoques (R$ 60) = R$ 200. Bate com o AC calculado no passo 3.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A alternativa (C) R$ 50 é justamente o valor do **Passivo Circulante**, não do Estoque — fácil confundir no meio de tantas incógnitas. Sempre confira, ao final, qual grandeza a pergunta pediu.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez|P1 — Índices de Liquidez]] — grifado agora: nenhum trecho a marcar (o bloco já é só fórmula, sem lei seca).
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE-MG 2018) — Qual índice de liquidez ignora estoque obsoleto
-> TEC #725419. Se, em certo momento do exercício financeiro, os estoques de determinada empresa estiverem obsoletos e não representarem com fidelidade os saldos apresentados nas demonstrações contábeis, o indicador para demonstrar corretamente a tendência da empresa de cumprir, ou não, suas obrigações de curto prazo é o indicador de liquidez
->
-> (A) do endividamento.
-> (B) imediata.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) corrente.</mark>
-> <mark style="background:#affad1">(D) seca.</mark>
-> (E) geral.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D (Liquidez Seca)
-> > <mark style="background:#fff88f">A Liquidez Seca é o único índice desenhado exatamente para o cenário do enunciado: capacidade de pagar dívidas de curto prazo **sem depender do estoque**</mark> (útil quando o estoque está obsoleto, deteriorado ou de baixíssima rotação — o exemplo clássico do TEC é incêndio/inundação). Marquei Corrente por engano, que inclui o estoque no numerador e por isso é distorcida justamente pelo problema descrito.
-> >
-> > - **(A)** "endividamento" nem é um índice de liquidez — mede a composição das fontes passivas (capital de terceiros × próprio), não capacidade de pagamento via ativo.
-> > - **(B)** Imediata é ainda mais restritiva (só Disponibilidades) — resolveria o problema, mas não é o índice "padrão" para esse cenário específico; a resposta-padrão de banca para "estoque não confiável" é sempre Seca.
-> > - **(C)** Corrente inclui o estoque no numerador — é justamente o índice que fica distorcido pelo problema do enunciado.
-> > - **(E)** Geral olha para o longo prazo (inclui PNC e Realizável a LP) — não é o foco de "obrigações de curto prazo".
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez|P1 — Índices de Liquidez]] — mesmo bloco da questão anterior.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RJ 2025) — ROE: rentabilidade sobre o capital próprio
-> TEC #3402637. Uma organização apresentou, no início do ano, um total de ativo no valor de R$ 60.000, um passivo exigível de R$ 45.000 e contabilizou, ao final do ano, um lucro líquido do exercício de R$ 3.000. Nessa situação hipotética, a organização obteve, sobre o capital próprio, uma rentabilidade de
->
-> (A) 71,42%.
-> (B) 70,00%.
-> (C) 50,00%.
-> <mark style="background:#affad1">(D) 20,00%.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) 6,66%.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D (20,00%)
-> > <mark style="background:#fff88f">"Rentabilidade sobre o capital próprio" é o ROE = Lucro Líquido / Patrimônio Líquido — não sobre o Ativo nem sobre o Passivo</mark>. Marquei 6,66% porque dividi 3.000 pelo Passivo Exigível (45.000) em vez de calcular o PL primeiro — é exatamente o erro que o "6,66%" da alternativa E foi desenhado para capturar.
-> >
-> > 1. **Patrimônio Líquido** (equação fundamental): PL = Ativo − Passivo = 60.000 − 45.000 = **R$ 15.000**.
-> > 2. **ROE** = Lucro Líquido / PL × 100 = 3.000 / 15.000 × 100 = **20,00%**.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca monta as alternativas para capturar bases erradas: (E) 6,66% = 3.000/45.000 (dividiu pelo Passivo, meu erro); (C) 50% = 3.000/6.000 não bate com nada direto, mas outras batem com Ativo total ou combinações erradas. Regra fixa: **ROE sempre no Patrimônio Líquido**, nunca no Ativo (isso é ROA) nem no Passivo.
->
-> > [!tip] 💡 Macete
-> > ROE = retorno do **E**quity (capital próprio/PL). ROA = retorno do **A**tivo (tudo que a empresa tem, próprio + de terceiros). Nunca confundir a letra final do índice com "Ativo".
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|P1 — Índices de Rentabilidade e Lucratividade]] — grifado agora: nenhum trecho a marcar (fórmula pura, sem lei seca).
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE PR 2024) — Fraude nas vendas: qual índice é "o mais impactado" de verdade
-> TEC #3046981. Texto associado com balancete de verificação e DRE de três exercícios (X1, X2, X3), ciclo operacional e financeiro de 365 dias, contas a pagar = fornecedores. Um auditor apurou que a empresa inflou as vendas de X3 em R$ 300,00 por meio de lançamento fictício em contas a receber de R$ 300,00. Após a retificação das contas (removendo os R$ 300 de vendas e de contas a receber, com o resultado menor impactando o PL), é correto afirmar que:
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) o índice de rentabilidade mais impactado pelo ajuste foi o de margem líquida, responsável por aferir a lucratividade da empresa e garantir a máxima de que prejuízo é sinônimo de volume de vendas inferior ao ativo.</mark>
-> (B) o ajuste refletiu diretamente nos índices de liquidez (corrente, geral, imediata e seca), e o maior impacto foi no índice de liquidez seca, que caiu pela metade.
-> (C) o ajuste realizado não impactou a representatividade de contas a receber, já que seu saldo ficou inalterado, o mesmo de X2 (R$ 150,00).
-> (D) a rentabilidade da empresa ficou comprometida, contudo o giro do ativo é o único indicador não impactado, já que o ajuste preservou a proporcionalidade entre vendas e investimentos.
-> <mark style="background:#affad1">(E) o artifício utilizado pela empresa escondia a real situação de seu negócio, só revelada após os ajustes: a estrutura de capitais em situação desfavorável, sem folga financeira e a consequente maior dificuldade para captar recursos no mercado.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > O ajuste (−R$ 300 em vendas, contas a receber e PL) piora **três frentes ao mesmo tempo** — não uma isolada: <mark style="background:#fff88f">a queda do PL aumenta o endividamento relativo, a queda das contas a receber reduz a liquidez, e a queda do lucro reduz a rentabilidade</mark>. É esse quadro combinado — estrutura de capital mais frágil, sem folga financeira, maior dificuldade de captar recursos — que a alternativa E descreve, e nenhuma das outras captura o efeito completo.
-> >
-> > - **(A)** a margem líquida cai, sim, mas não é "a mais impactada" isoladamente, e a segunda parte da frase ("prejuízo é sinônimo de volume de vendas inferior ao ativo") é uma afirmação inventada, sem relação com a definição de margem líquida (Lucro Líquido/Receita Líquida) — foi essa "explicação bonita mas errada" que me convenceu a marcar A.
-> > - **(B)** os índices de liquidez caem, mas não "pela metade" — é um exagero numérico que a questão não sustenta com os dados.
-> > - **(C)** falso: contas a receber caem de R$ 450 (inflado) para R$ 150 — a representatividade muda, sim.
-> > - **(D)** falso: o giro do ativo (Receita/Ativo) também é afetado, porque vendas e ativo (via contas a receber) caem em proporções diferentes.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca oferece alternativas que pegam um efeito **real** (queda de margem, de liquidez) e o embrulham numa afirmação **exagerada ou inventada** ao lado — o candidato reconhece o efeito certo e marca sem checar o resto da frase. Leia a alternativa inteira, não só a primeira metade.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] · [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Rentabilidade]] — os três blocos que a questão combina.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (Pref Maringá 2022) — ROE, ROI e Margem Operacional Líquida: julgamento de itens com cálculo
-> TEC #2270071. Balanço patrimonial comparativo X1 × X0 (Circulante, Não circulante, PL) + receita operacional líquida, lucro operacional líquido e **ativo total médio** de cada ano. Julgue: I) o ROE cresceu mais de 25%; II) o ROI (margem de lucro × giro dos ativos) teve evolução favorável superior a 10%; III) a margem operacional líquida (MOL) variou menos de 1%.
->
-> (A) Apenas o item I está certo.
-> <mark style="background:#affad1">(B) Apenas o item II está certo.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Apenas os itens I e III estão certos.</mark>
-> (D) Apenas os itens II e III estão certos.
-> (E) Todos os itens estão certos.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B (só o item II)
-> > <mark style="background:#fff88f">O ponto que decide a questão é a base do denominador: o enunciado dá o "ativo total **médio**" pronto — é ele que entra no ROI, não o ativo total do fim do período</mark>.
-> >
-> > **I — ROE = Lucro Líquido / PL** (PL X0 = 12.071, PL X1 = 7.960):
-> > ROE X0 = 2.330/12.071 = 19,30% · ROE X1 = 1.850/7.960 = 23,24% → variação de **+20,41%** (não +25%) → **item I errado**.
-> >
-> > **II — ROI = Lucro Operacional / Ativo Total Médio** (17.500 em X0, 26.000... — atenção: no enunciado X0=26.000 e X1=17.500, ativo caiu):
-> > ROI X0 = 2.330/26.000 = 8,97% · ROI X1 = 1.850/17.500 = 10,57% → variação de **+17,88%** (> 10%) → **item II certo**.
-> >
-> > **III — Margem Operacional Líquida = Lucro Líquido / Receita Líquida:**
-> > MOL X0 = 2.330/58.000 = 4,02% · MOL X1 = 1.850/40.000 = 4,63% → variação de **+15,17%** (bem acima de 1%) → **item III errado**.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Duas armadilhas empilhadas: (1) usar o ativo total do balanço em vez do **ativo total médio** que o próprio enunciado forneceu pronto; (2) calcular a variação em pontos percentuais (23,24 − 19,30 = 3,94 p.p.) em vez da **variação percentual relativa** ((23,24−19,30)/19,30 = 20,41%) — o enunciado pede "cresceu mais de 25%", que é variação relativa, não diferença em pontos.
->
-> > [!tip] 💡 Macete
-> > Quando o enunciado já dá "ativo total médio" pronto na tabela, é porque a fórmula-padrão do índice pede average — use o valor dado, não recalcule com o ativo de fechamento.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|P1 — Índices de Rentabilidade e Lucratividade]] — grifado agora: nenhum trecho a marcar (fórmula pura). Vale registrar no próprio bloco, na próxima revisão, que ROI/ROA de banca às vezes usa **ativo médio** — nuance que ainda não está explícita na nota.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ PR 2026) — Planejamento financeiro de curto prazo = gestão do capital de giro
-> TEC #3872704. O planejamento financeiro é tradicionalmente dividido entre decisões de curto e de longo prazos, cada uma com objetivos, instrumentos e impactos distintos sobre a gestão da empresa. Nesse contexto, o planejamento financeiro de curto prazo está diretamente associado à
->
-> (A) avaliação dos projetos estratégicos e transformadores.
-> <mark style="background:#affad1">(B) gestão do capital de giro.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) estrutura de capital.</mark>
-> (D) política de dividendos.
-> (E) decisão dos investimentos estratégicos.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B (gestão do capital de giro)
-> > A questão não veio com comentário do TEC — resposta deduzida pela alternativa correta e pela teoria padrão de finanças corporativas (confirmada na internet, ver Fonte). <mark style="background:#fff88f">O planejamento financeiro de **curto prazo** cuida do dia a dia do caixa: capital de giro, ciclo financeiro, contas a receber/pagar, estoques — manter a operação líquida. O de **longo prazo** cuida de decisões estruturais: estrutura de capital (mix dívida × capital próprio), orçamento de capital/investimentos estratégicos e política de dividendos</mark> — as outras quatro alternativas são todas decisões de **longo prazo**, o que faz delas distratores da mesma categoria errada.
-> >
-> > - **(A)** e **(E)** avaliação/decisão de projetos e investimentos estratégicos = orçamento de capital, decisão de **longo** prazo.
-> > - **(C)** estrutura de capital = decisão de financiamento de **longo** prazo (mix dívida/PL) — marquei essa por confundir "capital" com "capital de giro", mas são conceitos distintos.
-> > - **(D)** política de dividendos = decisão de **longo** prazo sobre destinação do lucro.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > As cinco alternativas testam se você sabe separar **curto prazo (operacional/giro)** de **longo prazo (estrutural/estratégico)** — "estrutura de capital" soa parecido com "capital de giro" só na palavra "capital", mas são polos opostos do planejamento financeiro.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Capital de Giro e Necessidade de Capital de Giro (NCG)|P1 — Capital de Giro]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Estrutura de Capital]] — os dois polos da questão.
-> > **Fonte:** internet — teoria padrão de finanças corporativas (Insper, artigos ABEPRO/CBC sobre decisões de investimento × estrutura de capital); TEC não publicou comentário para esta questão.
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (MPC TCE-PA 2019) — Economia ao alongar o prazo de pagamento (ciclo de caixa)
-> TEC #972199. Uma empresa quita suas contas a pagar no décimo dia após a compra (PMPC = 10). O prazo médio de recebimento é de 30 dias (PMRV = 30) e a idade média do estoque é de 40 dias (PMRE = 40). Atualmente, a empresa investe R$ 36 milhões em seu ciclo operacional e analisa um plano que estenda o PMPC em 20 dias. A empresa obtém 10% a.a. em suas aplicações. Considerando que não há desconto por pagamento antecipado e que o ano tem 360 dias, o resultado final da economia obtida com o plano será igual a
->
-> (A) R$ 400.000.
-> <mark style="background:#affad1">(B) R$ 1.200.000.</mark>
-> (C) R$ 2.000.000.
-> (D) R$ 5.000.000.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) R$ 6.000.000.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B (R$ 1.200.000)
-> > <mark style="background:#fff88f">O investimento em capital de giro é proporcional ao Ciclo Financeiro (Ciclo de Caixa) em dias — reduzir o ciclo reduz o investimento necessário na mesma proporção, e a economia é o rendimento de 10% a.a. sobre a diferença de investimento</mark>, não sobre o valor total de R$ 36 milhões (meu erro, que gerou 6M = 36M × ~16,7%, sem relação com a fórmula certa).
-> >
-> > 1. **Ciclo Operacional** = PMRE + PMRV = 40 + 30 = **70 dias**.
-> > 2. **Ciclo Financeiro atual (CF₁)** = CO − PMPC = 70 − 10 = **60 dias** → financia R$ 36 milhões.
-> > 3. **Novo PMPC** = 10 + 20 = 30 dias → **Ciclo Financeiro novo (CF₂)** = 70 − 30 = **40 dias**.
-> > 4. **Novo investimento** (regra de três, proporcional aos dias do ciclo): 60 dias → R$ 36M ⟹ 40 dias → **R$ 24M**.
-> > 5. **Gasto de oportunidade antes:** 36M × 10% = R$ 3,6M. **Gasto depois:** 24M × 10% = R$ 2,4M.
-> > 6. **Economia** = 3,6M − 2,4M = **R$ 1.200.000**.
->
-> > [!example]- 🧩 Quadro — antes × depois do plano
-> > | | PMPC | Ciclo Financeiro | Investimento no ciclo | Custo de oportunidade (10% a.a.) |
-> > | --- | --- | --- | --- | --- |
-> > | Antes | 10 dias | 60 dias | R$ 36.000.000 | R$ 3.600.000 |
-> > | Depois | 30 dias | 40 dias | R$ 24.000.000 | R$ 2.400.000 |
-> > | **Economia** | | | | **R$ 1.200.000** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A (E) R$ 6.000.000 tenta capturar quem aplica os 10% direto sobre o valor investido sem refazer a proporção pelo novo ciclo — ignora que alongar o pagamento em 20 dias **não libera 20 dias de caixa linearmente sobre os R$ 36M inteiros**, e sim reduz o ciclo de 60 para 40 dias (um terço a menos), que é a proporção que precisa ser aplicada ao investimento.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Ciclo Operacional e Ciclo Financeiro|P1 — Ciclo Operacional e Ciclo Financeiro]] — grifado agora: nenhum trecho a marcar (fórmula pura, sem lei seca). Boa questão para revisar: liga ciclo financeiro a investimento em capital de giro, algo que o bloco do cofre menciona só conceitualmente ("mais Necessidade de Capital de Giro") sem o passo numérico de regra de três — vale completar na próxima revisão.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGM Cuiabá 2025) — Mudança de recebimento à vista para a prazo: qual índice é impactado de verdade
-> TEC #3231483. Em 2023, uma loja de roupas vendia mediante recebimento à vista, apenas. Em 2024, a loja começou a realizar vendas com recebimento a prazo, em até 60 dias. Em relação ao impacto direto no cálculo dos indicadores da loja, analise: I. Liquidez imediata; II. Liquidez seca; III. Margem bruta; IV. Margem líquida; V. Endividamento geral. A mudança no modo de recebimento das vendas impacta diretamente o que se afirma em:
->
-> <mark style="background:#affad1">(A) I, somente.</mark>
-> (B) V, somente.
-> (C) I e II, somente.
-> (D) III e IV, somente.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) I, II e V, somente.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A (só a Liquidez Imediata)
-> > <mark style="background:#fff88f">A única diferença contábil entre vender à vista e a prazo (até 60 dias) é qual conta do Ativo Circulante é debitada — Caixa ou Clientes. O total do Ativo Circulante não muda</mark>, então qualquer índice que use o AC **inteiro** (não uma conta específica) fica intocado.
-> >
-> > - **(I) Liquidez Imediata** — **afetada.** Numerador é só Disponibilidades (caixa); vendendo a prazo, o caixa recebe menos, então a Liquidez Imediata cai.
-> > - **(II) Liquidez Seca** — **não afetada.** (AC − Estoques)/PC: como o AC total não muda (só migra de Caixa para Clientes) e os Estoques baixam igual em ambos os cenários, o resultado é o mesmo. Marquei errado por achar que trocar "caixa" por "recebível" mexeria na liquidez seca — mas ela olha o AC como bloco, não a conta específica.
-> > - **(III) Margem Bruta** e **(IV) Margem Líquida** — **não afetadas.** Usam só contas de **resultado** (Lucro Bruto/Líquido sobre Receita Líquida); a forma de recebimento não muda nenhuma conta de resultado.
-> > - **(V) Endividamento Geral** — **não afetado.** Usa o Ativo Total, que não muda com a troca de Caixa por Clientes dentro do próprio Ativo Circulante.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A armadilha é achar que "mexer numa conta do AC" afeta todo índice que usa AC — só afeta os que usam a **conta específica** (Disponibilidades, no caso da Liquidez Imediata). Índices que usam o AC como total (Seca, Corrente) ou só contas de resultado (margens) ficam de fora.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Margens]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] — os três blocos testados juntos.
-> > **Fonte:** TEC (comentário da questão)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RJ 2025) — Qual fórmula de índice está correta
-> TEC #3385424. No que diz respeito à análise do balanço patrimonial, assinale a opção correta.
->
-> (A) O índice de liquidez seca é calculado pela fórmula (ativo não circulante – estoques) / passivo circulante.
-> (B) A liquidez corrente é expressa pela fórmula ativo total / passivo circulante.
-> (C) O endividamento total é calculado pela fórmula passivo não circulante / (ativo circulante + ativo não circulante).
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) O índice de participação no capital de terceiros pode ser determinado pela fórmula passivo não circulante / patrimônio líquido.</mark>
-> <mark style="background:#affad1">(E) A imobilização do patrimônio líquido pode ser expressa pela fórmula (investimentos + imobilizado + intangível) / patrimônio líquido.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > <mark style="background:#fff88f">Todas as alternativas erradas trocam uma peça específica da fórmula-padrão — a única forma de acertar de cara é saber cada fórmula de cabeça, sem "achar familiar"</mark>. A (D), que marquei, esquece o **Passivo Circulante** no numerador da Participação de Capital de Terceiros — deixa só o PNC, quando o correto soma PC + PNC (capital de terceiros = toda dívida, curto e longo prazo).
-> >
-> > **(E) correta:** Imobilização do PL = (Investimentos + Imobilizado + Intangível) / PL — repare que o numerador **não é o Ativo Não Circulante inteiro**, é só o "ativo permanente" (exclui o Realizável a Longo Prazo, que é um direito/crédito, não uma aplicação fixa). **Corrigi essa mesma nuance no cofre** depois de ver esta questão (ver 🔗 Na matéria).
->
-> > [!example]- 🧩 Quadro — a fórmula certa de cada alternativa errada
-> > | Alt. | O que a banca escreveu (errado) | Fórmula correta |
-> > | --- | --- | --- |
-> > | (A) Liquidez Seca | (ANC − Estoques) / PC | **(AC** − Estoques) / PC |
-> > | (B) Liquidez Corrente | Ativo Total / PC | **AC** / PC |
-> > | (C) Endividamento Total | PNC / (AC + ANC) | **(PC + PNC)** / Ativo Total |
-> > | (D) Participação Cap. Terceiros | PNC / PL | **(PC + PNC)** / PL |
-> > | (E) Imobilização do PL | — | (Investimentos + Imobilizado + Intangível) / PL ✅ |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Padrão de toda a questão: pegar a fórmula certa e trocar **uma única peça** (AC por ANC ou Ativo Total; PC+PNC por só PNC) — a fórmula "parece" certa de relance. Decorar numerador **e** denominador de cada índice, sem confiar na semelhança visual.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|P1 — Índices de Endividamento]] — **corrigido agora**: a fórmula da Imobilização do PL/IRNC estava simplificada como "ANC / PL" na primeira versão do bloco (escrita nesta mesma sessão, antes de eu ver esta questão); ajustada para "(Investimentos + Imobilizado + Intangível) / PL", confirmada também na internet.
-> > **Fonte:** TEC (comentário da questão) · confirmação internet (Suno/Mais Retorno — grau de imobilização do PL exclui Realizável a Longo Prazo)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (CAGE RS 2018) — Interpretar um Grau de Alavancagem Financeira de 1,35
-> TEC #594195. Se o grau de alavancagem financeira de determinada sociedade anônima for igual a 1,35, isso significa que
->
-> (A) o retorno para os acionistas é 135% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente com capital próprio.
-> <mark style="background:#affad1">(B) o retorno para os acionistas é 35% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente com capital próprio.</mark>
-> (C) os recursos de terceiros são 1,35 vezes maiores que os recursos próprios da referida empresa.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) os recursos próprios dessa empresa são 1,35 vezes maiores que os recursos de terceiros.</mark>
-> (E) o retorno para os acionistas é 35% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente pelo capital de terceiros.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">O GAF não mede proporção de dívida × capital próprio no balanço (isso é o índice de Participação de Capital de Terceiros) — mede o **efeito multiplicador da dívida sobre o retorno do acionista**</mark>. Marquei D por confundir GAF com estrutura de capital — são coisas diferentes, e essa é exatamente a distinção que a alternativa (C) e (D) tentam capturar como erro.
-> >
-> > **Fórmula:** GAF = Lucro Operacional antes dos Juros (LAJIR) / (LAJIR − Despesas Financeiras).
-> >
-> > **Interpretação de GAF = 1,35:** o retorno que sobra para o acionista, depois de pagar os juros da dívida, é **1,35× maior** do que seria se a empresa não tivesse nenhuma dívida (100% capital próprio) — ou seja, **35% de retorno adicional** por ter usado capital de terceiros de forma vantajosa (o retorno operacional supera o custo da dívida).
-> >
-> > - **(A)** confunde a interpretação do índice (1,35) com "135% a mais" — o correto é ler o **excedente sobre 1** (0,35 = 35%), não o valor bruto do índice.
-> > - **(C)/(D)** confundem GAF com **composição de capital** (quanto de dívida × quanto de PL no balanço) — GAF não mede isso, mede retorno.
-> > - **(E)** inverte a base de comparação: o GAF compara com a estrutura **sem** dívida (só capital próprio), não com uma estrutura só de dívida.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > GAF > 1 → **favorável** (dívida ajuda o retorno do acionista) · GAF = 1 → **neutro** · GAF < 1 → **desfavorável** (dívida corrói o retorno). A leitura do "quanto" sempre é (GAF − 1) × 100%, nunca o valor do índice direto.
->
-> > [!tip] 💡 Macete
-> > GAF é sobre **retorno**, não sobre **quantidade de dívida** — se a alternativa fala em "recursos de terceiros são X vezes os recursos próprios", é armadilha (isso é Participação de Capital de Terceiros, outro índice).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Financeira]] — grifado agora: nenhum trecho a marcar (fórmula pura). A nota já tinha a fórmula GAF = ROE/ROA; esta questão confirma a fórmula alternativa (LAJIR/(LAJIR−Desp. Financeiras)), equivalente.
-> > **Fonte:** TEC (comentário da questão, cita Natália Diniz e Assaf Neto)
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Sefaz AM 2022) — Interpretar um Grau de Alavancagem Operacional de 5,00
-> TEC #1990637. Uma sociedade empresária que fabricava e vendia bonecas apresenta em determinado ano alavancagem operacional de 5,00. Isso significa que
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) a receita aumenta em 5% a cada aumento de 1% nas vendas.</mark>
-> <mark style="background:#affad1">(B) o lucro aumenta em 5% a cada aumento de 1% nas vendas.</mark>
-> (C) a receita aumenta em 1% a cada aumento de 5% nas vendas.
-> (D) o lucro aumenta em 1% a cada aumento de 5% nas vendas.
-> (E) o caixa aumenta em 5% a cada aumento de 1% na receita.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">O GAO mede o efeito de uma variação % nas **vendas** sobre o **lucro**, nunca sobre a própria receita</mark> — "receita variar por causa de vendas variarem" não faz sentido (receita = vendas, é praticamente a mesma grandeza); o que amplifica é o **lucro**, por causa da alavanca dos custos fixos. Marquei A por não prestar atenção em qual das duas grandezas (receita × lucro) o GAO relaciona.
-> >
-> > GAO = %Δ Lucro / %Δ Vendas → GAO = 5,00 significa que, para cada 1% de variação nas vendas, o lucro varia **5%** — na mesma direção (para cima ou para baixo).
-> >
-> > - **(A)** troca "lucro" por "receita" — receita não é "alavancada" por vendas, ela **é** a variação de vendas.
-> > - **(C)/(D)** invertem numerador e denominador da razão (1% para 5%, em vez de 5% para 1%).
-> > - **(E)** troca lucro por caixa — o GAO é sobre o resultado contábil (lucro), não sobre caixa (que envolve outros efeitos, como prazos de recebimento/pagamento).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Mesma estrutura de armadilha da questão anterior (GAF): decorar a direção certa da razão (o que varia **por causa** de quê) é mais importante que decorar o número isolado. GAO relaciona **vendas → lucro**, nunca receita → receita ou lucro → caixa.
->
-> > [!tip] 💡 Macete
-> > Quanto maiores os **custos fixos** em relação ao total, maior o GAO — pense nos custos fixos como uma "alavanca": pequenas variações nas vendas fazem o lucro balançar muito mais, porque os custos fixos não acompanham. Esse é o par da Alavancagem Operacional já registrado em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C]] (GAO = 1 + Custos Fixos/Lucro).
-> >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Operacional × Financeira]] · [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C (GAO)]] — mesmo índice, duas notas ligadas.
-> > **Fonte:** TEC (comentário da questão, cita material próprio de MBA em Controladoria e Finanças)
-
-### 30/09
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista Legislativo, ALEGO, 2026) — DMPL: demonstração que mostra o destino do lucro
-> Em 31/12/2025, uma entidade apresentou lucro de R$ 180.000.
->
-> Um analista desejava obter informações sobre a parcela do lucro que seria reinvestida na entidade, suas apropriações e distribuições.
->
-> Para isso, é necessário analisar a seguinte demonstração
->
-> (A) Balanço Patrimonial.
-> (B) Demonstração do Resultado.
-> (C) Demonstração dos Fluxos de Caixa.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) Demonstração do Valor Adicionado.</mark>
-> <mark style="background:#affad1">(E) Demonstração das Mutações do Patrimônio Líquido.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E: DMPL
-> > A pergunta é pelo **caminho do lucro** dentro da entidade (reservas, distribuição, retenção): <mark style="background:#fff88f">a DMPL evidencia todas as movimentações das contas do patrimônio líquido no período</mark>, incluindo lucro, reservas e dividendos.
-> >
-> > **(D)** erra: a DVA mostra a **riqueza gerada e distribuída** a empregados, governo, financiadores e sócios, não a destinação do lucro contábil. **(B)** só apura o lucro (R$ 180.000), sem seu destino. **(A)** mostra saldos em uma data, sem as movimentações. **(C)** trata de entradas e saídas de caixa.
->
-> > [!example]- 🧩 Quadro — que pergunta cada demonstração responde
-> > | Demonstração | Responde | Não responde |
-> > | --- | --- | --- |
-> > | BP | posição patrimonial em uma data | o que moveu os saldos |
-> > | DRE | como se chegou ao lucro | para onde o lucro foi |
-> > | DFC | entradas e saídas de caixa | destinação do lucro |
-> > | DVA | quem recebeu a riqueza gerada (empregados, governo, financiadores, sócios) | destinação do lucro contábil |
-> > | DMPL | movimentação de todas as contas do PL: lucro, reservas, dividendos | — |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > "Distribuição" aparece nas duas: a DVA distribui **riqueza** entre agentes; a DMPL mostra a **destinação do lucro** (reservas, dividendos, retido). A palavra "distribuições" no enunciado não aponta a DVA.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#DFC, DMPL e DVA]] e [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] (Avançada, linha 2076: superconjunto da DLPA, mais abrangente do PL) — a finalidade comparada de cada demonstração (BP, DRE, DFC, DVA) **não está no cofre**; nada grifado.
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2076` · comentário do TEC (cita CPC 26 e Lei 6.404/76) · TEC #3822815
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (Agente Fazendário Estadual, SEFAZ PR, 2026) — Liquidez corrente excessivamente alta: ineficiência operacional
-> Os indicadores de liquidez são amplamente utilizados na avaliação da capacidade de uma empresa honrar suas obrigações. Entre eles, a liquidez corrente é frequentemente interpretada como sinal de segurança financeira. Contudo, níveis excessivamente elevados de liquidez nem sempre representam uma situação desejável, pois podem ser interpretados como
->
-> <mark style="background:#affad1">(A) ineficiência operacional.</mark>
-> (B) fragilidade patrimonial.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) aumento do risco financeiro.</mark>
-> (D) redução do capital de giro.
-> (E) garantia de baixa rentabilidade.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A: ineficiência operacional
-> > Liquidez Corrente = <mark style="background:#fff88f">Ativo Circulante ÷ Passivo Circulante</mark>. Quando fica **excessivamente** alta, a empresa mantém recursos demais em ativo circulante sem aplicá-los: caixa ocioso, estoques excessivos, duplicatas a receber altas (crédito frouxo).
-> >
-> > **(C)** inverte: liquidez alta **reduz** o risco financeiro de curto prazo; o risco sobe quando a liquidez é baixa. **(B)** inverte: muito ativo circulante fortalece o patrimônio. **(D)** inverte: capital de giro = AC − PC, então sobe com a liquidez. **(E)** erra pelo "garantia": liquidez alta *pode* se associar a baixa rentabilidade, mas não garante.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado cobra a ressalva contra a regra "quanto maior, melhor". Duas alternativas parecem negativas (B, C) mas contradizem a leitura da liquidez alta; "garantia" em (E) é o absolutismo que a banca usa para derrubar uma alternativa quase certa.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez]] — traz as fórmulas (LC, LS, LI, LG), mas diz "quanto maior, melhor" e só a Liquidez Imediata tem a ressalva de caixa parado; a leitura de **liquidez corrente excessiva = ativo ocioso** **não está no cofre**. Não alterei a nota.
-> > **Fonte:** cofre (parcial) `MATERIAS/P1 - Contabilidade Geral.md:221` · comentário do TEC · TEC #3872710
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista de Controle Interno, Pref. Canaã dos Carajás, 2025) — Demonstração que mostra a capacidade de pagar obrigações de curto prazo
-> Uma pessoa recebe uma proposta de emprego. Ela deseja verificar se a entidade que fez a proposta parece ter recursos suficientes para pagar as suas obrigações de curto prazo.
->
-> Assinale a opção que indica a demonstração contábil em que a pessoa pode obter essa informação de forma direta.
->
-> <mark style="background:#affad1">(A) Balanço patrimonial.</mark>
-> (B) Demonstração dos fluxos de caixa.
-> (C) Demonstração do valor adicionado.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) Demonstração do resultado do exercício.</mark>
-> (E) Demonstração das mutações do patrimônio líquido.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A: Balanço Patrimonial
-> > O BP separa <mark style="background:#fff88f">Ativo Circulante e Passivo Circulante</mark>, e é a relação entre os dois que mostra, **de forma direta**, se há recursos para as obrigações de curto prazo (base da liquidez corrente, AC/PC; Lei 6.404/76, art. 178).
-> >
-> > **(D)** erra: a DRE mede desempenho (receitas e despesas), não o que há disponível frente ao que vence. **(B)** mostra entradas e saídas de caixa, mas não o total das obrigações em aberto. **(C)** e **(E)** não tratam de capacidade de pagamento.
->
-> > [!tip] 💡 Macete
-> > Liquidez e solvência saem do **BP** (estoque, em uma data); DRE, DFC e DVA mostram **fluxos do período**.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez]] — as fórmulas (AC / PC e variações) já estão; a pergunta "qual demonstração mostra direto" é a mesma de [[ERRO CONTABILIDADE GERAL#💭 Dúvidas respondidas|DMPL (#3822815)]] e não está escrita como tal. Nada grifado.
-> > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:221` · comentário do TEC, com Lei 6.404/76 art. 178 · TEC #3363522
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 04/10
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Técnico da Receita Estadual, SEFAZ-MA, 2016) — Balancete de verificação: total dos saldos credores
-> Atenção: Para responder à questão, considere as informações abaixo.
->
-> A Empresa Atlanta S.A., antes da apuração do resultado do exercício de 2015, apresentava as seguintes contas e seus respectivos saldos em 31/12/2015, em reais:
->
-> | Conta | Saldo |
-> | --- | --- |
-> | Ações em Tesouraria | 2.500,00 |
-> | Marcas e Patentes | 22.000,00 |
-> | Adiantamento de Clientes | 25.000,00 |
-> | Ajuste de Avaliação Patrimonial (saldo credor) | 12.000,00 |
-> | Alugueis Pagos Antecipadamente | 22.500,00 |
-> | Caixa e Equivalentes de Caixa | 15.000,00 |
-> | Capital Social | 230.000,00 |
-> | Clientes | 250.000,00 |
-> | Custo das Mercadorias Vendidas | 210.000,00 |
-> | Depreciação Acumulada | 45.000,00 |
-> | Despesa com Alugueis | 45.000,00 |
-> | Despesa com EPCLD | 7.500,00 |
-> | Despesa com Salários | 75.000,00 |
-> | Despesa de Depreciação | 30.000,00 |
-> | Despesa Financeira | 6.500,00 |
-> | Despesas com Imposto de Renda e Contribuição Social sobre o Lucro | 33.000,00 |
-> | Devoluções de Vendas | 20.000,00 |
-> | Empréstimos a Pagar | 160.000,00 |
-> | Estimativa para Crédito de Liquidação Duvidosa (EPCLD) | 7.500,00 |
-> | Estoques | 100.000,00 |
-> | Fornecedores | 82.000,00 |
-> | Investimentos Permanentes em Outras Empresas | 58.000,00 |
-> | Máquinas e Equipamentos | 300.000,00 |
-> | Provisões Trabalhistas | 105.000,00 |
-> | Receita Bruta de Vendas | 590.000,00 |
-> | Receita de Dividendos | 2.000,00 |
-> | Reserva de Lucros a Realizar | 6.500,00 |
-> | Reserva Legal | 12.000,00 |
-> | Resultado Negativo de Equivalência Patrimonial | 10.000,00 |
-> | Reversão de Provisões Trabalhistas | 40.000,00 |
-> | Tributos sobre Vendas | 110.000,00 |
->
-> No Balancete de Verificação de 31/12/2015, antes da apuração do resultado do exercício, o total dos saldos credores foi, em reais, de
->
-> (A) <mark style="background:#affad1">1.317.000,00.</mark>
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">1.309.500,00.</mark>
-> (C) 1.319.500,00.
-> (D) 1.232.000,00.
-> (E) 1.314.000,00.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A
-> > O total dos saldos credores é <mark style="background:#fff88f"><span class="g-num">R$ 1.317.000,00</span></mark>, igual ao total dos saldos devedores: o balancete fecha. Quem manda é a **natureza do saldo** de cada conta, não o nome. Credoras (13 contas): 25.000 + 12.000 + 230.000 + 45.000 + 160.000 + 7.500 + 82.000 + 105.000 + 590.000 + 2.000 + 6.500 + 12.000 + 40.000.
+> [!calendar]- 📅 04/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Técnico da Receita Estadual, SEFAZ-MA, 2016) — Balancete de verificação: total dos saldos credores
+> > Atenção: Para responder à questão, considere as informações abaixo.
 > >
-> > **(B)** fica R$ 7.500 abaixo do total certo, que é exatamente o valor da EPCLD (credora). Qual conta ficou de fora ou no lado errado na sua conta não dá para saber pelo gabarito.
+> > A Empresa Atlanta S.A., antes da apuração do resultado do exercício de 2015, apresentava as seguintes contas e seus respectivos saldos em 31/12/2015, em reais:
+> >
+> > | Conta | Saldo |
+> > | --- | --- |
+> > | Ações em Tesouraria | 2.500,00 |
+> > | Marcas e Patentes | 22.000,00 |
+> > | Adiantamento de Clientes | 25.000,00 |
+> > | Ajuste de Avaliação Patrimonial (saldo credor) | 12.000,00 |
+> > | Alugueis Pagos Antecipadamente | 22.500,00 |
+> > | Caixa e Equivalentes de Caixa | 15.000,00 |
+> > | Capital Social | 230.000,00 |
+> > | Clientes | 250.000,00 |
+> > | Custo das Mercadorias Vendidas | 210.000,00 |
+> > | Depreciação Acumulada | 45.000,00 |
+> > | Despesa com Alugueis | 45.000,00 |
+> > | Despesa com EPCLD | 7.500,00 |
+> > | Despesa com Salários | 75.000,00 |
+> > | Despesa de Depreciação | 30.000,00 |
+> > | Despesa Financeira | 6.500,00 |
+> > | Despesas com Imposto de Renda e Contribuição Social sobre o Lucro | 33.000,00 |
+> > | Devoluções de Vendas | 20.000,00 |
+> > | Empréstimos a Pagar | 160.000,00 |
+> > | Estimativa para Crédito de Liquidação Duvidosa (EPCLD) | 7.500,00 |
+> > | Estoques | 100.000,00 |
+> > | Fornecedores | 82.000,00 |
+> > | Investimentos Permanentes em Outras Empresas | 58.000,00 |
+> > | Máquinas e Equipamentos | 300.000,00 |
+> > | Provisões Trabalhistas | 105.000,00 |
+> > | Receita Bruta de Vendas | 590.000,00 |
+> > | Receita de Dividendos | 2.000,00 |
+> > | Reserva de Lucros a Realizar | 6.500,00 |
+> > | Reserva Legal | 12.000,00 |
+> > | Resultado Negativo de Equivalência Patrimonial | 10.000,00 |
+> > | Reversão de Provisões Trabalhistas | 40.000,00 |
+> > | Tributos sobre Vendas | 110.000,00 |
+> >
+> > No Balancete de Verificação de 31/12/2015, antes da apuração do resultado do exercício, o total dos saldos credores foi, em reais, de
+> >
+> > (A) <mark style="background:#affad1">1.317.000,00.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">1.309.500,00.</mark>
+> > (C) 1.319.500,00.
+> > (D) 1.232.000,00.
+> > (E) 1.314.000,00.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O total dos saldos credores é <mark style="background:#fff88f"><span class="g-num">R$ 1.317.000,00</span></mark>, igual ao total dos saldos devedores: o balancete fecha. Quem manda é a **natureza do saldo** de cada conta, não o nome. Credoras (13 contas): 25.000 + 12.000 + 230.000 + 45.000 + 160.000 + 7.500 + 82.000 + 105.000 + 590.000 + 2.000 + 6.500 + 12.000 + 40.000.
+> > >
+> > > **(B)** fica R$ 7.500 abaixo do total certo, que é exatamente o valor da EPCLD (credora). Qual conta ficou de fora ou no lado errado na sua conta não dá para saber pelo gabarito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Natureza do saldo | Por quê |
+> > > | --- | --- | --- |
+> > > | Ações em Tesouraria | devedor | redutora do PL |
+> > > | Devoluções de Vendas · Tributos sobre Vendas | devedor | deduções da receita bruta |
+> > > | Resultado Negativo de Equivalência Patrimonial | devedor | despesa (resultado negativo) |
+> > > | Depreciação Acumulada · EPCLD | **credor** | redutoras do ativo |
+> > > | Adiantamento de Clientes | **credor** | passivo (recebeu antes de entregar) |
+> > > | Reversão de Provisões Trabalhistas · Receita de Dividendos | **credor** | receitas |
+> > > | Ajuste de Avaliação Patrimonial | **credor** | PL (o enunciado já diz "saldo credor") |
+> > > | Capital Social · Reserva Legal · Reserva de Lucros a Realizar | **credor** | contas do PL: o que os sócios aportaram e o lucro retido. A exceção do PL é a conta redutora (Ações em Tesouraria, devedora) |
+> >
+> > > [!tip] 💡 Macete
+> > > O balancete fecha, então some o lado com menos contas (13 credoras contra 18 devedoras) e confira se o total é igual ao do outro lado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Balancete de verificação]] (ponte para [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação]]) — o cofre traz a finalidade (partidas dobradas) e o que o balancete **não** detecta; a natureza do saldo das contas redutoras e de resultado, e o exercício de somar os saldos, **não estão no cofre** (a busca por saldos devedores e credores não achou). Nada foi grifado.
+> > > **Fonte:** comentário do TEC (balancete organizado conta a conta, total 1.317.000,00 nos dois lados) · cofre `MATERIAS/P1 - Contabilidade Geral.md:107` · TEC #400604
 >
-> > [!example]- 🧩 Quadro
-> > | Conta | Natureza do saldo | Por quê |
-> > | --- | --- | --- |
-> > | Ações em Tesouraria | devedor | redutora do PL |
-> > | Devoluções de Vendas · Tributos sobre Vendas | devedor | deduções da receita bruta |
-> > | Resultado Negativo de Equivalência Patrimonial | devedor | despesa (resultado negativo) |
-> > | Depreciação Acumulada · EPCLD | **credor** | redutoras do ativo |
-> > | Adiantamento de Clientes | **credor** | passivo (recebeu antes de entregar) |
-> > | Reversão de Provisões Trabalhistas · Receita de Dividendos | **credor** | receitas |
-> > | Ajuste de Avaliação Patrimonial | **credor** | PL (o enunciado já diz "saldo credor") |
-> > | Capital Social · Reserva Legal · Reserva de Lucros a Realizar | **credor** | contas do PL: o que os sócios aportaram e o lucro retido. A exceção do PL é a conta redutora (Ações em Tesouraria, devedora) |
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Analista I, Pref. Cubatão, 2019) — Depreciação (CPC 27): valor residual e valor depreciável
+> > Assinale a alternativa **incorreta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, desde que o valor residual do ativo não exceda o seu valor contábil.</mark>
+> > (B) O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil.
+> > (C) <mark style="background:#affad1">O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente é significativo e por isso material para o cálculo do valor depreciável.</mark>
+> > (D) A depreciação do ativo se inicia quando este está disponível para uso, ou seja, quando está no local e em condição de funcionamento na forma pretendida pela administração. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda (ou incluído em um grupo de ativos classificado como mantido para venda).
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > **CPC 27, item 53:** na prática, o valor residual frequentemente <mark style="background:#fff88f"><span class="g-cond">não é significativo</span> e por isso <span class="g-cond">imaterial</span></mark> para o cálculo do valor depreciável. A alternativa inverte para "é significativo" e "material".
+> > >
+> > > **(A)** é o item 52, literal: depreciar mesmo com valor justo acima do contábil, desde que o residual não supere o contábil. **(B)** é o item 51. **(D)** é o item 55.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) soa contraintuitiva (depreciar um ativo que valorizou), mas é cópia do item 52. A errada é a (C), que troca "não é significativo / imaterial" por "é significativo / material".
+> >
+> > > [!tip] 💡 Macete
+> > > Valor residual: na prática, **insignificante** e por isso **imaterial**.
+> >
+> > > [!tip]- 🔍 Lupa: depreciação é uma escada de custo, não um termômetro de mercado
+> > > **A ideia:** depreciar é **repartir o custo** do ativo ao longo da vida útil. O preço de mercado não entra nessa conta.
+> > >
+> > > **O passo a passo** (exemplo ilustrativo (sem lastro)):
+> > >
+> > > ```
+> > > Custo de compra .......... 1.000   topo da escada
+> > > (−) Valor residual ....... 200     o piso
+> > > = Valor depreciável ...... 800
+> > > ÷ Vida útil .............. 10 anos
+> > > = Degrau ................. 80 por ano
+> > > ```
+> > >
+> > > Depois de 3 anos o valor contábil é 1.000 − 240 = **760**. Se o valor justo subir para 1.500, a escada **não muda**: continua descendo 80 por ano até o piso de 200. Só para se o valor residual alcançar ou superar o valor contábil, porque aí não há mais o que depreciar.
+> > >
+> > > **O erro clássico:** achar que "o bem valorizou, então não deprecia". É por isso que a (A) parece errada e a banca a usa como isca. A errada de verdade é a (C), que diz que o piso (residual) é "significativo e material", quando na prática ele costuma ser **imaterial** (item 53).
+> > >
+> > > **Frase para guardar:** a depreciação segue o **custo**, não o mercado; o que a faz parar é o **piso** (valor residual).
+> > > **Lastro:** CPC 27, itens 52 e 53 (comentário do TEC) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:886` (o piso e a cessação)
+> >
+> > > [!quote]- 📜 Texto literal — CPC 27, itens 51 a 53 e 55
+> > > "51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil [...]
+> > >
+> > > 52. A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, <span class="g-cond">desde que o valor residual do ativo não exceda o seu valor contábil</span>. A reparação e a manutenção de um ativo não evitam a necessidade de depreciá-lo.
+> > >
+> > > 53. O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente <mark style="background:#fff88f">não é significativo e por isso imaterial</mark> para o cálculo do valor depreciável.
+> > >
+> > > 55. A depreciação do ativo se inicia quando este está disponível para uso [...]. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda [...] ou, ainda, na data em que o ativo é baixado, o que ocorrer primeiro. Portanto, a depreciação não cessa quando o ativo se torna ocioso ou é retirado do uso normal, a não ser que o ativo esteja totalmente depreciado. [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;|Depreciação, Amortização e Exaustão]] — já traz o início (disponível para uso), o término (mantido para venda) e que a ociosidade não cessa a depreciação (itens 52 e 55, em `:886`). O item 53 (residual "não significativo, imaterial") e a revisão do item 51 **não aparecem** na busca; nada foi grifado.
+> > > **Fonte:** comentário do TEC (CPC 27, itens 51 a 53 e 55) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:874`, `:886` · TEC #2131203
 >
-> > [!tip] 💡 Macete
-> > O balancete fecha, então some o lado com menos contas (13 credoras contra 18 devedoras) e confira se o total é igual ao do outro lado.
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Contador, IPC Arraial do Cabo, 2025) — CPC 26: informação que deve ser divulgada de forma destacada (item 51)
+> > As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa:
+> >
+> > (A) a razão de se usar período mais longo ou mais curto
+> > (B) o fato de que não são inteiramente comparáveis os valores comparativos apresentados em certas demonstrações
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os eventos ou condições que possam lançar dúvidas significativas acerca da capacidade de a entidade continuar em operação</mark>
+> > (D) <mark style="background:#affad1">o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **CPC 26 (R1), item 51, "a":** a entidade deve apresentar <mark style="background:#fff88f">de forma destacada</mark> o <span class="g-comp">nome da entidade</span> (ou outro meio de identificação) e qualquer alteração nessa identificação desde o fim do período anterior.
+> > >
+> > > **(A)** e **(B)** são divulgações do item 36 (período mais longo ou mais curto que um ano), mas não estão na lista de destaque. **(C)** é divulgação do item 25 (incertezas de continuidade), também sem destaque especial.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Item do CPC 26 | É de destaque (item 51)? |
+> > > | --- | --- | --- |
+> > > | (A) razão do período mais longo ou mais curto | 36, "a" | não, é divulgação |
+> > > | (B) montantes comparativos não inteiramente comparáveis | 36, "b" | não, é divulgação |
+> > > | (C) incertezas sobre a continuidade | 25 | não, é divulgação (quando existirem) |
+> > > | (D) nome da entidade e alteração | 51, "a" | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As três erradas são exigências reais do CPC 26, só que de divulgação, não de destaque. A pergunta é sobre o que vai "de forma destacada" (item 51), e a (C) é a que mais parece importante.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 26 (R1), itens 51, 36 e 25
+> > > "51. A entidade deve apresentar as seguintes informações <mark style="background:#fff88f">de forma destacada</mark> e repeti-las quando necessário para a adequada compreensão das informações apresentadas: (a) o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior. [...]"
+> > >
+> > > "36. O conjunto completo das demonstrações contábeis deve ser apresentado pelo menos anualmente (inclusive informação comparativa). Quando se altera a data de encerramento [...] e as demonstrações contábeis são apresentadas para um período mais longo ou mais curto do que um ano, a entidade deve divulgar, além do período abrangido: (a) a razão para usar um período mais longo ou mais curto; e (b) o fato de que não são inteiramente comparáveis os montantes comparativos apresentados nessas demonstrações."
+> > >
+> > > "25. [...] Quando a administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação no futuro previsível, essas incertezas devem ser divulgadas. [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — o cofre traz a continuidade (item 25, em `:2005`); a lista de destaque do item 51 e o período diferente de um ano (item 36) **não apareceram** na busca (entraram pelo comentário do TEC). Nada foi grifado.
+> > > **Fonte:** comentário do TEC (CPC 26 (R1), itens 25, 36 e 51) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1974` · TEC #3692333
 >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Balancete de verificação]] (ponte para [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação]]) — o cofre traz a finalidade (partidas dobradas) e o que o balancete **não** detecta; a natureza do saldo das contas redutoras e de resultado, e o exercício de somar os saldos, **não estão no cofre** (a busca por saldos devedores e credores não achou). Nada foi grifado.
-> > **Fonte:** comentário do TEC (balancete organizado conta a conta, total 1.317.000,00 nos dois lados) · cofre `MATERIAS/P1 - Contabilidade Geral.md:107` · TEC #400604
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Gestor Governamental, SCGE-PE, 2026) — DVA: tributos, receita bruta e utilidade da demonstração
+> > Em relação à Demonstração do Valor Adicionado (DVA) e seus componentes, considere:
+> >
+> > **I**. Na DVA os tributos não são vistos como redutores do valor adicionado, mas como distribuição do valor adicionado gerado pela empresa para o Governo.
+> >
+> > **II**. Uma das utilidades da DVA é analisar a capacidade de geração de valor e a forma de distribuição das riquezas de cada empresa.
+> >
+> > **III**. Na Demonstração do Valor Adicionado deve ser considerada a Receita Bruta de Vendas (incluindo os tributos sobre a venda) para o cálculo do valor adicionado.
+> >
+> > Está correto o que se afirma em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (B) <mark style="background:#affad1">I, II e III.</mark>
+> > (C) III, apenas.
+> > (D) I, apenas.
+> > (E) II, apenas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As três estão corretas (CPC 09). **I** (item 21): a receita entra <span class="g-cond">antes dos tributos</span>, porque eles são destinação da riqueza ao governo, no segundo bloco. **II** (item 49): a DVA serve para ver <mark style="background:#fff88f">a capacidade de geração e a distribuição da riqueza</mark>. **III** (item 14): a receita é a <mark style="background:#fff88f">bruta, com os tributos incluídos</mark>, ao contrário da DRE.
+> > >
+> > > **(A)** descarta a II, que estava certa. As demais (C, D, E) descartam duas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A II é a mais genérica das três e fácil de tratar como "enfeite". Aqui ela é cópia do item 49, e a questão só fechava com as três.
+> >
+> > > [!tip] 💡 Macete
+> > > DVA: receita **bruta** (com tributos) na entrada; tributos como **distribuição** ao governo na saída.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 09 (R1), itens 14, 21 e 49
+> > > "14. [...] Receita de contrato com cliente — <mark style="background:#fff88f">inclui os valores dos tributos incidentes sobre essas receitas</mark> (por exemplo, ICMS, IPI, PIS e COFINS), ou seja, corresponde ao ingresso bruto ou faturamento bruto, mesmo quando na Demonstração do Resultado do Período tais tributos estejam fora do cômputo dessas receitas."
+> > >
+> > > "21. Os valores dessas receitas devem ser apresentados de forma bruta, ou seja, antes dos tributos sobre tais receitas, pois os tributos são considerados no segundo bloco, já que representam <mark style="background:#fff88f">uma destinação da riqueza para o governo</mark>."
+> > >
+> > > "49. A análise da DVA pode ainda ser efetuada combinando suas informações com variáveis de mercado, para verificar como se comporta a capacidade da geração da riqueza da empresa e sua distribuição em diferentes ambientes econômicos."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);|Demonstração do Valor Adicionado (CPC 09)]] — a estrutura já tem "(+) Vendas (receita bruta, inclusive IPI e tributos)" em `:2141` e "Governo" na distribuição; o item 49 (utilidade da análise) **não apareceu** na busca. Nada foi grifado.
+> > > **Fonte:** comentário do TEC (CPC 09 (R1), itens 14, 21 e 49) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2121`, `:2141` · TEC #3823132
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista Desenvolvimento Gestão Júnior, Metrô-SP, 2019) — Capital circulante líquido: ativo circulante a partir da variação
+> > Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
+> >
+> > Ativo circulante em 31 de dezembro de 2017: R$ 1.100,00
+> > Passivo circulante em 31 de dezembro de 2017: R$ 1.000,00
+> > Passivo circulante em 31 de dezembro de 2018: R$ 1.500,00
+> > Aumento do capital circulante líquido de 2017 para 2018: R$ 400,00
+> >
+> > O valor do ativo circulante da empresa em 31 de dezembro de 2018 é
+> >
+> > (A) R$ 500,00
+> > (B) − R$ 1.000,00
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.800,00</mark>
+> > (D) <mark style="background:#affad1">R$ 2.000,00</mark>
+> > (E) R$ 2.100,00
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O enunciado dá a **variação** do CCL (+400), não o CCL de 2018. Primeiro ache o CCL de 2017 e some o aumento, depois volte para o ativo: <mark style="background:#fff88f">CCL = AC − PC</mark>.
+> > >
+> > > CCL 2017 = 1.100 − 1.000 = <span class="g-num">100</span> · CCL 2018 = 100 + 400 = <span class="g-num">500</span> · AC 2018 = CCL 2018 + PC 2018 = 500 + 1.500 = <span class="g-num">2.000</span>.
+> > >
+> > > Pelo caminho do TEC (variação): 400 = (AC 2018 − 1.100) − (1.500 − 1.000), logo AC 2018 = 2.000. **(A)** R$ 500 é só o CCL de 2018, sem somar o passivo circulante.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Resultado |
+> > > | --- | --- | --- |
+> > > | 1 | CCL 2017 = AC − PC | 1.100 − 1.000 = 100 |
+> > > | 2 | CCL 2018 = CCL 2017 + aumento | 100 + 400 = 500 |
+> > > | 3 | AC 2018 = CCL 2018 + PC 2018 | 500 + 1.500 = **2.000** |
+> >
+> > > [!tip] 💡 Macete
+> > > "Aumento do CCL" é variação: calcule o CCL do ano-base, some o aumento e só então isole o ativo circulante (AC = CCL + PC).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez]] — traz CCL = AC − PC (`:321`), CCL positivo, zero e negativo; o cálculo **reverso** a partir da variação do CCL **não está no cofre**. Nada foi grifado.
+> > > **Fonte:** comentário do TEC (equação da variação do CCL) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321` · TEC #1117772
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref. Cuiabá, 2016) — Constituição da companhia por subscrição particular (Lei 6.404, arts. 82 e 88)
+> > Leia o fragmento a seguir.
+> >
+> > "Na constituição da companhia por _____ não há utilização de _____ organizado e assinado pelos fundadores. O documento utilizado para formalizar a constituição é a _____."
+> >
+> > Assinale a opção que completa corretamente as lacunas do fragmento acima.
+> >
+> > (A) <mark style="background:#affad1">subscrição particular – prospecto – ata da deliberação dos subscritores em assembleia geral ou escritura pública.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">subscrição particular – laudo de avaliação dos bens – ata da deliberação dos subscritores em assembleia geral.</mark>
+> > (C) subscrição particular – estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
+> > (D) subscrição particular – o estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
+> > (E) subscrição pública – projeto de estatuto – escritura pública.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na **subscrição particular** <span class="g-cond">não há prospecto</span> nem registro na CVM, e a constituição se formaliza por <mark style="background:#fff88f">deliberação dos subscritores em assembleia geral <span class="g-cond">ou</span> escritura pública</mark> (**art. 88**). O prospecto organizado e assinado pelos fundadores é documento do pedido de registro da **subscrição pública** (**art. 82, § 1º, "c"**).
+> > >
+> > > **(B)** põe "laudo de avaliação dos bens" onde o gabarito tem o prospecto e deixa de fora a escritura pública. **(C)** e **(D)** trocam o prospecto pelo estudo de viabilidade (que também é da pública) e deixam só a escritura. **(E)** fala em subscrição pública, mas a pública exige assembleia geral de constituição.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Subscrição pública | Subscrição particular |
+> > > | --- | --- | --- |
+> > > | Registro na CVM | **prévio**, obrigatório (art. 82) | não há |
+> > > | Intermediação | instituição financeira (art. 82) | — |
+> > > | Documentos do pedido | estudo de viabilidade, projeto de estatuto, **prospecto** (art. 82, § 1º) | nenhum desses |
+> > > | Formalização | assembleia geral de constituição | assembleia dos subscritores **ou** escritura pública (art. 88) |
+> >
+> > > [!tip] 💡 Macete
+> > > Particular = **sem prospecto**; formaliza por assembleia **ou** escritura. Pública = CVM + prospecto + estudo + projeto de estatuto.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/1976, arts. 82 e 88
+> > > "Art. 82. A constituição de companhia por <span class="g-cond">subscrição pública</span> depende do prévio registro da emissão na Comissão de Valores Mobiliários, e a subscrição somente poderá ser efetuada com a intermediação de instituição financeira. § 1º O pedido de registro de emissão obedecerá às normas expedidas pela Comissão de Valores Mobiliários e será instruído com: a) o estudo de viabilidade econômica e financeira do empreendimento; b) o projeto do estatuto social; c) o prospecto, organizado e assinado pelos fundadores e pela instituição financeira intermediária."
+> > >
+> > > "Art. 88. A constituição da companhia por <mark style="background:#fff88f">subscrição particular</mark> do capital pode fazer-se por <mark style="background:#fff88f">deliberação dos subscritores em assembléia-geral ou por escritura pública</mark>, considerando-se fundadores todos os subscritores."
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Não está no cofre** (a busca por subscrição particular não achou nada, e não há nota de Direito Empresarial em `MATERIAS/`): os arts. 82 e 88 da Lei 6.404 entraram pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
+> > > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 82 e 88) · TEC #337203
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos, 2020) — Direito de recesso do acionista (Lei 6.404, art. 109, V)
+> > É correto afirmar que o direito de recesso, um dos instrumentos de proteção dos acionistas minoritários nas sociedades anônimas, consiste:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no equilíbrio das ações com e sem direito a voto, determinando que o número de ações preferenciais sem direito a voto, ou sujeitas à restrição no exercício-desse direito, não ultrapasse 50% do total das ações emitidas.</mark>
+> > (B) na proteção do minoritário no caso de fechamento do capital de companhia aberta.
+> > (C) na faculdade conferida aos acionistas minoritários de participar na composição do conselho de administração da companhia por meio de eleição de um conselheiro.
+> > (D) <mark style="background:#affad1">na faculdade de o acionista retirar-se da sociedade em circunstâncias legalmente previstas, recebendo o valor de suas ações.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **Art. 109, V:** nem o estatuto nem a assembleia podem privar o acionista do direito de <mark style="background:#fff88f">retirar-se da sociedade nos casos previstos em lei</mark>, com **reembolso** do valor das ações (exemplo: art. 252, § 1º). Recesso é o mesmo que direito de retirada.
+> > >
+> > > As outras três são proteções reais do minoritário, mas **outros** institutos: **(A)** limite de <span class="g-num">50%</span> de ações preferenciais sem voto (art. 15, § 2º); **(B)** oferta pública no fechamento de capital e prêmio ao minoritário (art. 254-A); **(C)** eleição em separado e voto múltiplo no conselho de administração (art. 141).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Instituto | Artigo | É recesso? |
+> > > | --- | --- | --- | --- |
+> > > | (A) | limite de ações preferenciais sem voto | art. 15, § 2º | não |
+> > > | (B) | proteção no fechamento de capital (oferta pública, prêmio) | art. 254-A | não |
+> > > | (C) | eleição em separado de conselheiro, voto múltiplo | art. 141 | não |
+> > > | (D) | retirada da sociedade com reembolso | art. 109, V | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada errada é uma proteção verdadeira do minoritário em outro artigo da Lei 6.404. O item só pede reconhecer o recesso como **saída com reembolso**. É prova do concurso de Santos (IBAM, 2020).
+> >
+> > > [!tip] 💡 Macete
+> > > Recesso = **sair** da companhia e **receber** o valor das ações.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 109, I a V
+> > > "Art. 109. Nem o estatuto social nem a assembleia-geral poderão privar o acionista dos direitos de: I - participar dos lucros sociais; II - participar do acervo da companhia, em caso de liquidação; III - fiscalizar, na forma prevista nesta Lei, a gestão dos negócios sociais; IV - preferência para a subscrição de ações, partes beneficiárias conversíveis em ações, debêntures conversíveis em ações e bônus de subscrição, observado o disposto nos artigos 171 e 172; V - <mark style="background:#fff88f"><span class="g-cond">retirar-se da sociedade nos casos previstos nesta Lei</span></mark>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Não está no cofre** (a busca por recesso e direito de retirada só achou o recesso legislativo e processual, outros assuntos): o art. 109 da Lei 6.404 entrou pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
+> > > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 15, 109, 141, 252 e 254-A; Tomazette, Curso de Direito Empresarial) · TEC #1550791
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Analista I, Pref. Cubatão, 2019) — Depreciação (CPC 27): valor residual e valor depreciável
-> Assinale a alternativa **incorreta**.
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, desde que o valor residual do ativo não exceda o seu valor contábil.</mark>
-> (B) O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil.
-> (C) <mark style="background:#affad1">O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente é significativo e por isso material para o cálculo do valor depreciável.</mark>
-> (D) A depreciação do ativo se inicia quando este está disponível para uso, ou seja, quando está no local e em condição de funcionamento na forma pretendida pela administração. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda (ou incluído em um grupo de ativos classificado como mantido para venda).
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C
-> > **CPC 27, item 53:** na prática, o valor residual frequentemente <mark style="background:#fff88f"><span class="g-cond">não é significativo</span> e por isso <span class="g-cond">imaterial</span></mark> para o cálculo do valor depreciável. A alternativa inverte para "é significativo" e "material".
-> >
-> > **(A)** é o item 52, literal: depreciar mesmo com valor justo acima do contábil, desde que o residual não supere o contábil. **(B)** é o item 51. **(D)** é o item 55.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A (A) soa contraintuitiva (depreciar um ativo que valorizou), mas é cópia do item 52. A errada é a (C), que troca "não é significativo / imaterial" por "é significativo / material".
->
-> > [!tip] 💡 Macete
-> > Valor residual: na prática, **insignificante** e por isso **imaterial**.
->
-> > [!tip]- 🔍 Lupa: depreciação é uma escada de custo, não um termômetro de mercado
-> > **A ideia:** depreciar é **repartir o custo** do ativo ao longo da vida útil. O preço de mercado não entra nessa conta.
-> >
-> > **O passo a passo** (exemplo ilustrativo (sem lastro)):
-> >
-> > ```
-> > Custo de compra .......... 1.000   topo da escada
-> > (−) Valor residual ....... 200     o piso
-> > = Valor depreciável ...... 800
-> > ÷ Vida útil .............. 10 anos
-> > = Degrau ................. 80 por ano
-> > ```
-> >
-> > Depois de 3 anos o valor contábil é 1.000 − 240 = **760**. Se o valor justo subir para 1.500, a escada **não muda**: continua descendo 80 por ano até o piso de 200. Só para se o valor residual alcançar ou superar o valor contábil, porque aí não há mais o que depreciar.
-> >
-> > **O erro clássico:** achar que "o bem valorizou, então não deprecia". É por isso que a (A) parece errada e a banca a usa como isca. A errada de verdade é a (C), que diz que o piso (residual) é "significativo e material", quando na prática ele costuma ser **imaterial** (item 53).
-> >
-> > **Frase para guardar:** a depreciação segue o **custo**, não o mercado; o que a faz parar é o **piso** (valor residual).
-> > **Lastro:** CPC 27, itens 52 e 53 (comentário do TEC) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:886` (o piso e a cessação)
->
-> > [!quote]- 📜 Texto literal — CPC 27, itens 51 a 53 e 55
-> > "51. O valor residual e a vida útil de um ativo são revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil [...]
-> >
-> > 52. A depreciação é reconhecida mesmo que o valor justo do ativo exceda o seu valor contábil, <span class="g-cond">desde que o valor residual do ativo não exceda o seu valor contábil</span>. A reparação e a manutenção de um ativo não evitam a necessidade de depreciá-lo.
-> >
-> > 53. O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente <mark style="background:#fff88f">não é significativo e por isso imaterial</mark> para o cálculo do valor depreciável.
-> >
-> > 55. A depreciação do ativo se inicia quando este está disponível para uso [...]. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda [...] ou, ainda, na data em que o ativo é baixado, o que ocorrer primeiro. Portanto, a depreciação não cessa quando o ativo se torna ocioso ou é retirado do uso normal, a não ser que o ativo esteja totalmente depreciado. [...]"
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;|Depreciação, Amortização e Exaustão]] — já traz o início (disponível para uso), o término (mantido para venda) e que a ociosidade não cessa a depreciação (itens 52 e 55, em `:886`). O item 53 (residual "não significativo, imaterial") e a revisão do item 51 **não aparecem** na busca; nada foi grifado.
-> > **Fonte:** comentário do TEC (CPC 27, itens 51 a 53 e 55) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:874`, `:886` · TEC #2131203
+### 30/09
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Contador, IPC Arraial do Cabo, 2025) — CPC 26: informação que deve ser divulgada de forma destacada (item 51)
-> As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa:
->
-> (A) a razão de se usar período mais longo ou mais curto
-> (B) o fato de que não são inteiramente comparáveis os valores comparativos apresentados em certas demonstrações
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">os eventos ou condições que possam lançar dúvidas significativas acerca da capacidade de a entidade continuar em operação</mark>
-> (D) <mark style="background:#affad1">o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior</mark>
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > **CPC 26 (R1), item 51, "a":** a entidade deve apresentar <mark style="background:#fff88f">de forma destacada</mark> o <span class="g-comp">nome da entidade</span> (ou outro meio de identificação) e qualquer alteração nessa identificação desde o fim do período anterior.
+> [!calendar]- 📅 30/09/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista Legislativo, ALEGO, 2026) — DMPL: demonstração que mostra o destino do lucro
+> > Em 31/12/2025, uma entidade apresentou lucro de R$ 180.000.
 > >
-> > **(A)** e **(B)** são divulgações do item 36 (período mais longo ou mais curto que um ano), mas não estão na lista de destaque. **(C)** é divulgação do item 25 (incertezas de continuidade), também sem destaque especial.
->
-> > [!example]- 🧩 Quadro
-> > | Alternativa | Item do CPC 26 | É de destaque (item 51)? |
-> > | --- | --- | --- |
-> > | (A) razão do período mais longo ou mais curto | 36, "a" | não, é divulgação |
-> > | (B) montantes comparativos não inteiramente comparáveis | 36, "b" | não, é divulgação |
-> > | (C) incertezas sobre a continuidade | 25 | não, é divulgação (quando existirem) |
-> > | (D) nome da entidade e alteração | 51, "a" | **sim** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > As três erradas são exigências reais do CPC 26, só que de divulgação, não de destaque. A pergunta é sobre o que vai "de forma destacada" (item 51), e a (C) é a que mais parece importante.
->
-> > [!quote]- 📜 Texto literal — CPC 26 (R1), itens 51, 36 e 25
-> > "51. A entidade deve apresentar as seguintes informações <mark style="background:#fff88f">de forma destacada</mark> e repeti-las quando necessário para a adequada compreensão das informações apresentadas: (a) o nome da entidade à qual as demonstrações contábeis dizem respeito ou outro meio que permita sua identificação, bem como qualquer alteração que possa ter ocorrido nessa identificação desde o término do período anterior. [...]"
+> > Um analista desejava obter informações sobre a parcela do lucro que seria reinvestida na entidade, suas apropriações e distribuições.
 > >
-> > "36. O conjunto completo das demonstrações contábeis deve ser apresentado pelo menos anualmente (inclusive informação comparativa). Quando se altera a data de encerramento [...] e as demonstrações contábeis são apresentadas para um período mais longo ou mais curto do que um ano, a entidade deve divulgar, além do período abrangido: (a) a razão para usar um período mais longo ou mais curto; e (b) o fato de que não são inteiramente comparáveis os montantes comparativos apresentados nessas demonstrações."
+> > Para isso, é necessário analisar a seguinte demonstração
 > >
-> > "25. [...] Quando a administração tiver ciência, ao fazer a sua avaliação, de incertezas relevantes relacionadas com eventos ou condições que possam lançar dúvidas significativas acerca da capacidade da entidade continuar em operação no futuro previsível, essas incertezas devem ser divulgadas. [...]"
+> > (A) Balanço Patrimonial.
+> > (B) Demonstração do Resultado.
+> > (C) Demonstração dos Fluxos de Caixa.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) Demonstração do Valor Adicionado.</mark>
+> > <mark style="background:#affad1">(E) Demonstração das Mutações do Patrimônio Líquido.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E: DMPL
+> > > A pergunta é pelo **caminho do lucro** dentro da entidade (reservas, distribuição, retenção): <mark style="background:#fff88f">a DMPL evidencia todas as movimentações das contas do patrimônio líquido no período</mark>, incluindo lucro, reservas e dividendos.
+> > >
+> > > **(D)** erra: a DVA mostra a **riqueza gerada e distribuída** a empregados, governo, financiadores e sócios, não a destinação do lucro contábil. **(B)** só apura o lucro (R$ 180.000), sem seu destino. **(A)** mostra saldos em uma data, sem as movimentações. **(C)** trata de entradas e saídas de caixa.
+> >
+> > > [!example]- 🧩 Quadro — que pergunta cada demonstração responde
+> > > | Demonstração | Responde | Não responde |
+> > > | --- | --- | --- |
+> > > | BP | posição patrimonial em uma data | o que moveu os saldos |
+> > > | DRE | como se chegou ao lucro | para onde o lucro foi |
+> > > | DFC | entradas e saídas de caixa | destinação do lucro |
+> > > | DVA | quem recebeu a riqueza gerada (empregados, governo, financiadores, sócios) | destinação do lucro contábil |
+> > > | DMPL | movimentação de todas as contas do PL: lucro, reservas, dividendos | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Distribuição" aparece nas duas: a DVA distribui **riqueza** entre agentes; a DMPL mostra a **destinação do lucro** (reservas, dividendos, retido). A palavra "distribuições" no enunciado não aponta a DVA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DFC, DMPL e DVA]] e [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] (Avançada, linha 2076: superconjunto da DLPA, mais abrangente do PL) — a finalidade comparada de cada demonstração (BP, DRE, DFC, DVA) **não está no cofre**; nada grifado.
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2076` · comentário do TEC (cita CPC 26 e Lei 6.404/76) · TEC #3822815
 >
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações Contábeis (CPC 26)]] — o cofre traz a continuidade (item 25, em `:2005`); a lista de destaque do item 51 e o período diferente de um ano (item 36) **não apareceram** na busca (entraram pelo comentário do TEC). Nada foi grifado.
-> > **Fonte:** comentário do TEC (CPC 26 (R1), itens 25, 36 e 51) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1974` · TEC #3692333
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (Agente Fazendário Estadual, SEFAZ PR, 2026) — Liquidez corrente excessivamente alta: ineficiência operacional
+> > Os indicadores de liquidez são amplamente utilizados na avaliação da capacidade de uma empresa honrar suas obrigações. Entre eles, a liquidez corrente é frequentemente interpretada como sinal de segurança financeira. Contudo, níveis excessivamente elevados de liquidez nem sempre representam uma situação desejável, pois podem ser interpretados como
+> >
+> > <mark style="background:#affad1">(A) ineficiência operacional.</mark>
+> > (B) fragilidade patrimonial.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) aumento do risco financeiro.</mark>
+> > (D) redução do capital de giro.
+> > (E) garantia de baixa rentabilidade.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: ineficiência operacional
+> > > Liquidez Corrente = <mark style="background:#fff88f">Ativo Circulante ÷ Passivo Circulante</mark>. Quando fica **excessivamente** alta, a empresa mantém recursos demais em ativo circulante sem aplicá-los: caixa ocioso, estoques excessivos, duplicatas a receber altas (crédito frouxo).
+> > >
+> > > **(C)** inverte: liquidez alta **reduz** o risco financeiro de curto prazo; o risco sobe quando a liquidez é baixa. **(B)** inverte: muito ativo circulante fortalece o patrimônio. **(D)** inverte: capital de giro = AC − PC, então sobe com a liquidez. **(E)** erra pelo "garantia": liquidez alta *pode* se associar a baixa rentabilidade, mas não garante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado cobra a ressalva contra a regra "quanto maior, melhor". Duas alternativas parecem negativas (B, C) mas contradizem a leitura da liquidez alta; "garantia" em (E) é o absolutismo que a banca usa para derrubar uma alternativa quase certa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez]] — traz as fórmulas (LC, LS, LI, LG), mas diz "quanto maior, melhor" e só a Liquidez Imediata tem a ressalva de caixa parado; a leitura de **liquidez corrente excessiva = ativo ocioso** **não está no cofre**. Não alterei a nota.
+> > > **Fonte:** cofre (parcial) `MATERIAS/P1 - Contabilidade Geral.md:221` · comentário do TEC · TEC #3872710
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista de Controle Interno, Pref. Canaã dos Carajás, 2025) — Demonstração que mostra a capacidade de pagar obrigações de curto prazo
+> > Uma pessoa recebe uma proposta de emprego. Ela deseja verificar se a entidade que fez a proposta parece ter recursos suficientes para pagar as suas obrigações de curto prazo.
+> >
+> > Assinale a opção que indica a demonstração contábil em que a pessoa pode obter essa informação de forma direta.
+> >
+> > <mark style="background:#affad1">(A) Balanço patrimonial.</mark>
+> > (B) Demonstração dos fluxos de caixa.
+> > (C) Demonstração do valor adicionado.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) Demonstração do resultado do exercício.</mark>
+> > (E) Demonstração das mutações do patrimônio líquido.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: Balanço Patrimonial
+> > > O BP separa <mark style="background:#fff88f">Ativo Circulante e Passivo Circulante</mark>, e é a relação entre os dois que mostra, **de forma direta**, se há recursos para as obrigações de curto prazo (base da liquidez corrente, AC/PC; Lei 6.404/76, art. 178).
+> > >
+> > > **(D)** erra: a DRE mede desempenho (receitas e despesas), não o que há disponível frente ao que vence. **(B)** mostra entradas e saídas de caixa, mas não o total das obrigações em aberto. **(C)** e **(E)** não tratam de capacidade de pagamento.
+> >
+> > > [!tip] 💡 Macete
+> > > Liquidez e solvência saem do **BP** (estoque, em uma data); DRE, DFC e DVA mostram **fluxos do período**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez]] — as fórmulas (AC / PC e variações) já estão; a pergunta "qual demonstração mostra direto" é a mesma de [[ERRO CONTABILIDADE GERAL#💭 Dúvidas respondidas|DMPL (#3822815)]] e não está escrita como tal. Nada grifado.
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:221` · comentário do TEC, com Lei 6.404/76 art. 178 · TEC #3363522
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Gestor Governamental, SCGE-PE, 2026) — DVA: tributos, receita bruta e utilidade da demonstração
-> Em relação à Demonstração do Valor Adicionado (DVA) e seus componentes, considere:
->
-> **I**. Na DVA os tributos não são vistos como redutores do valor adicionado, mas como distribuição do valor adicionado gerado pela empresa para o Governo.
->
-> **II**. Uma das utilidades da DVA é analisar a capacidade de geração de valor e a forma de distribuição das riquezas de cada empresa.
->
-> **III**. Na Demonstração do Valor Adicionado deve ser considerada a Receita Bruta de Vendas (incluindo os tributos sobre a venda) para o cálculo do valor adicionado.
->
-> Está correto o que se afirma em:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
-> (B) <mark style="background:#affad1">I, II e III.</mark>
-> (C) III, apenas.
-> (D) I, apenas.
-> (E) II, apenas.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > As três estão corretas (CPC 09). **I** (item 21): a receita entra <span class="g-cond">antes dos tributos</span>, porque eles são destinação da riqueza ao governo, no segundo bloco. **II** (item 49): a DVA serve para ver <mark style="background:#fff88f">a capacidade de geração e a distribuição da riqueza</mark>. **III** (item 14): a receita é a <mark style="background:#fff88f">bruta, com os tributos incluídos</mark>, ao contrário da DRE.
-> >
-> > **(A)** descarta a II, que estava certa. As demais (C, D, E) descartam duas.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A II é a mais genérica das três e fácil de tratar como "enfeite". Aqui ela é cópia do item 49, e a questão só fechava com as três.
->
-> > [!tip] 💡 Macete
-> > DVA: receita **bruta** (com tributos) na entrada; tributos como **distribuição** ao governo na saída.
->
-> > [!quote]- 📜 Texto literal — CPC 09 (R1), itens 14, 21 e 49
-> > "14. [...] Receita de contrato com cliente — <mark style="background:#fff88f">inclui os valores dos tributos incidentes sobre essas receitas</mark> (por exemplo, ICMS, IPI, PIS e COFINS), ou seja, corresponde ao ingresso bruto ou faturamento bruto, mesmo quando na Demonstração do Resultado do Período tais tributos estejam fora do cômputo dessas receitas."
-> >
-> > "21. Os valores dessas receitas devem ser apresentados de forma bruta, ou seja, antes dos tributos sobre tais receitas, pois os tributos são considerados no segundo bloco, já que representam <mark style="background:#fff88f">uma destinação da riqueza para o governo</mark>."
-> >
-> > "49. A análise da DVA pode ainda ser efetuada combinando suas informações com variáveis de mercado, para verificar como se comporta a capacidade da geração da riqueza da empresa e sua distribuição em diferentes ambientes econômicos."
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);|Demonstração do Valor Adicionado (CPC 09)]] — a estrutura já tem "(+) Vendas (receita bruta, inclusive IPI e tributos)" em `:2141` e "Governo" na distribuição; o item 49 (utilidade da análise) **não apareceu** na busca. Nada foi grifado.
-> > **Fonte:** comentário do TEC (CPC 09 (R1), itens 14, 21 e 49) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2121`, `:2141` · TEC #3823132
+### 24/09
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista Desenvolvimento Gestão Júnior, Metrô-SP, 2019) — Capital circulante líquido: ativo circulante a partir da variação
-> Considere as seguintes informações do demonstrativo de origem e aplicação de recursos.
->
-> Ativo circulante em 31 de dezembro de 2017: R$ 1.100,00
-> Passivo circulante em 31 de dezembro de 2017: R$ 1.000,00
-> Passivo circulante em 31 de dezembro de 2018: R$ 1.500,00
-> Aumento do capital circulante líquido de 2017 para 2018: R$ 400,00
->
-> O valor do ativo circulante da empresa em 31 de dezembro de 2018 é
->
-> (A) R$ 500,00
-> (B) − R$ 1.000,00
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.800,00</mark>
-> (D) <mark style="background:#affad1">R$ 2.000,00</mark>
-> (E) R$ 2.100,00
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O enunciado dá a **variação** do CCL (+400), não o CCL de 2018. Primeiro ache o CCL de 2017 e some o aumento, depois volte para o ativo: <mark style="background:#fff88f">CCL = AC − PC</mark>.
+> [!calendar]- 📅 24/09/2026 (14 dúvidas · clique para expandir)
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGE SP 2025) — Análise Horizontal × Vertical: definição e objetivo de cada uma
+> > TEC #3735708. A Lei nº 6.404/1976 e, por extensão, as práticas contábeis no Setor Público (MCASP) enfatizam a importância da informação comparativa para o usuário. O MCASP define comparabilidade como a qualidade da informação que permite aos usuários identificar semelhanças e diferenças entre dois conjuntos de fenômenos. A análise e interpretação dos resultados econômicos e financeiros de uma entidade são frequentemente realizadas utilizando técnicas que se baseiam em dados comparativos. Duas das ferramentas analíticas mais comuns são a Análise Horizontal (AH) e a Análise Vertical (AV). Assinale a opção que descreve corretamente o objetivo e a aplicação primária da AH e da AV.
 > >
-> > CCL 2017 = 1.100 − 1.000 = <span class="g-num">100</span> · CCL 2018 = 100 + 400 = <span class="g-num">500</span> · AC 2018 = CCL 2018 + PC 2018 = 500 + 1.500 = <span class="g-num">2.000</span>.
+> > (A) AH e AV são restrições inerentes à informação contábil, junto com Materialidade e Custo-benefício.
+> > <mark style="background:#affad1">(B) AH compara o saldo de uma conta em diferentes períodos (exercício findo × exercício anterior), ideal para identificar tendências e taxa de crescimento.</mark>
+> > (C) AV compara o desempenho da entidade com a média de mercado, usando indicadores de liquidez (Liquidez Relativa), enquanto AH compara ativos e passivos.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) AV mede a evolução das contas patrimoniais e de resultado ao longo de períodos sucessivos, enquanto AH mede a proporção de cada item em relação a um total de referência dentro do mesmo período.</mark>
+> > (E) AH é restrita ao Balanço Patrimonial e apura o percentual de cada elemento em relação ao Ativo Total, enquanto AV é usada na DRE para calcular o resultado patrimonial.
 > >
-> > Pelo caminho do TEC (variação): 400 = (AC 2018 − 1.100) − (1.500 − 1.000), logo AC 2018 = 2.000. **(A)** R$ 500 é só o CCL de 2018, sem somar o passivo circulante.
->
-> > [!example]- 🧩 Quadro
-> > | Passo | Conta | Resultado |
-> > | --- | --- | --- |
-> > | 1 | CCL 2017 = AC − PC | 1.100 − 1.000 = 100 |
-> > | 2 | CCL 2018 = CCL 2017 + aumento | 100 + 400 = 500 |
-> > | 3 | AC 2018 = CCL 2018 + PC 2018 | 500 + 1.500 = **2.000** |
->
-> > [!tip] 💡 Macete
-> > "Aumento do CCL" é variação: calcule o CCL do ano-base, some o aumento e só então isole o ativo circulante (AC = CCL + PC).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Contabilidade Geral#Índices de Liquidez]] — traz CCL = AC − PC (`:321`), CCL positivo, zero e negativo; o cálculo **reverso** a partir da variação do CCL **não está no cofre**. Nada foi grifado.
-> > **Fonte:** comentário do TEC (equação da variação do CCL) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321` · TEC #1117772
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref. Cuiabá, 2016) — Constituição da companhia por subscrição particular (Lei 6.404, arts. 82 e 88)
-> Leia o fragmento a seguir.
->
-> "Na constituição da companhia por _____ não há utilização de _____ organizado e assinado pelos fundadores. O documento utilizado para formalizar a constituição é a _____."
->
-> Assinale a opção que completa corretamente as lacunas do fragmento acima.
->
-> (A) <mark style="background:#affad1">subscrição particular – prospecto – ata da deliberação dos subscritores em assembleia geral ou escritura pública.</mark>
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">subscrição particular – laudo de avaliação dos bens – ata da deliberação dos subscritores em assembleia geral.</mark>
-> (C) subscrição particular – estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
-> (D) subscrição particular – o estudo de viabilidade econômica e financeira do empreendimento – escritura pública.
-> (E) subscrição pública – projeto de estatuto – escritura pública.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A
-> > Na **subscrição particular** <span class="g-cond">não há prospecto</span> nem registro na CVM, e a constituição se formaliza por <mark style="background:#fff88f">deliberação dos subscritores em assembleia geral <span class="g-cond">ou</span> escritura pública</mark> (**art. 88**). O prospecto organizado e assinado pelos fundadores é documento do pedido de registro da **subscrição pública** (**art. 82, § 1º, "c"**).
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
 > >
-> > **(B)** põe "laudo de avaliação dos bens" onde o gabarito tem o prospecto e deixa de fora a escritura pública. **(C)** e **(D)** trocam o prospecto pelo estudo de viabilidade (que também é da pública) e deixam só a escritura. **(E)** fala em subscrição pública, mas a pública exige assembleia geral de constituição.
->
-> > [!example]- 🧩 Quadro
-> > | | Subscrição pública | Subscrição particular |
-> > | --- | --- | --- |
-> > | Registro na CVM | **prévio**, obrigatório (art. 82) | não há |
-> > | Intermediação | instituição financeira (art. 82) | — |
-> > | Documentos do pedido | estudo de viabilidade, projeto de estatuto, **prospecto** (art. 82, § 1º) | nenhum desses |
-> > | Formalização | assembleia geral de constituição | assembleia dos subscritores **ou** escritura pública (art. 88) |
->
-> > [!tip] 💡 Macete
-> > Particular = **sem prospecto**; formaliza por assembleia **ou** escritura. Pública = CVM + prospecto + estudo + projeto de estatuto.
->
-> > [!quote]- 📜 Texto literal — Lei 6.404/1976, arts. 82 e 88
-> > "Art. 82. A constituição de companhia por <span class="g-cond">subscrição pública</span> depende do prévio registro da emissão na Comissão de Valores Mobiliários, e a subscrição somente poderá ser efetuada com a intermediação de instituição financeira. § 1º O pedido de registro de emissão obedecerá às normas expedidas pela Comissão de Valores Mobiliários e será instruído com: a) o estudo de viabilidade econômica e financeira do empreendimento; b) o projeto do estatuto social; c) o prospecto, organizado e assinado pelos fundadores e pela instituição financeira intermediária."
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">A Análise Horizontal (AH) compara a **mesma conta em períodos diferentes** — mede evolução/tendência ao longo do tempo. A Análise Vertical (AV) compara **contas diferentes dentro do mesmo período** — mede participação percentual na estrutura</mark>. A alternativa D **inverte exatamente essas duas definições**, que foi a armadilha em que caí.
+> > >
+> > > - **(A)** AH/AV não são restrições da informação contábil — restrições (CPC 00) são custo, materialidade e equilíbrio entre características qualitativas. AH/AV são técnicas de análise aplicadas *sobre* a informação já elaborada.
+> > > - **(C)** AV não compara com médias de mercado nem usa "liquidez relativa" (termo que não existe na literatura padrão) — seu foco é a estrutura interna da própria demonstração.
+> > > - **(D)** inverte os dois conceitos (o erro que cometi).
+> > > - **(E)** AH não é restrita ao BP, e AV não calcula "resultado patrimonial" — ambas se aplicam ao BP e à DRE, cada uma com sua base de referência (ver quadro).
 > >
-> > "Art. 88. A constituição da companhia por <mark style="background:#fff88f">subscrição particular</mark> do capital pode fazer-se por <mark style="background:#fff88f">deliberação dos subscritores em assembléia-geral ou por escritura pública</mark>, considerando-se fundadores todos os subscritores."
->
-> > [!info] 🔗 Na matéria
-> > **Não está no cofre** (a busca por subscrição particular não achou nada, e não há nota de Direito Empresarial em `MATERIAS/`): os arts. 82 e 88 da Lei 6.404 entraram pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
-> > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 82 e 88) · TEC #337203
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Empresarial · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos, 2020) — Direito de recesso do acionista (Lei 6.404, art. 109, V)
-> É correto afirmar que o direito de recesso, um dos instrumentos de proteção dos acionistas minoritários nas sociedades anônimas, consiste:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">no equilíbrio das ações com e sem direito a voto, determinando que o número de ações preferenciais sem direito a voto, ou sujeitas à restrição no exercício-desse direito, não ultrapasse 50% do total das ações emitidas.</mark>
-> (B) na proteção do minoritário no caso de fechamento do capital de companhia aberta.
-> (C) na faculdade conferida aos acionistas minoritários de participar na composição do conselho de administração da companhia por meio de eleição de um conselheiro.
-> (D) <mark style="background:#affad1">na faculdade de o acionista retirar-se da sociedade em circunstâncias legalmente previstas, recebendo o valor de suas ações.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > **Art. 109, V:** nem o estatuto nem a assembleia podem privar o acionista do direito de <mark style="background:#fff88f">retirar-se da sociedade nos casos previstos em lei</mark>, com **reembolso** do valor das ações (exemplo: art. 252, § 1º). Recesso é o mesmo que direito de retirada.
+> > > [!example]- 🧩 Quadro — AH × AV, fórmula e base de referência
+> > > | | Análise Horizontal | Análise Vertical |
+> > > | --- | --- | --- |
+> > > | Compara | mesma conta, períodos diferentes | contas diferentes, mesmo período |
+> > > | Também chamada | análise dinâmica/de evolução | análise de estrutura/estática |
+> > > | Fórmula (variação %) | (Valor atual − Valor base) / Valor base × 100 | Valor da conta / Valor de referência × 100 |
+> > > | Fórmula (índice, forma do TEC) | (Valor em X₂ / Valor em X₁) × 100 | idem, contra a base |
+> > > | Referência no BP | mesma conta em anos diferentes | Ativo Total (ou Passivo Total) |
+> > > | Referência na DRE | mesma conta em anos diferentes | Receita Líquida de Vendas |
+> > > | Variantes | Base Fixa (sempre contra X₁) × Base Móvel (contra o ano anterior) | — |
+> > >
+> > > A "fórmula-índice" do TEC (valor atual/valor base × 100) e a "fórmula-variação" do cofre (diferença/base × 100) são a mesma conta: um índice de 120 na fórmula do TEC equivale a uma variação de +20% na fórmula do cofre — só a apresentação muda.
 > >
-> > As outras três são proteções reais do minoritário, mas **outros** institutos: **(A)** limite de <span class="g-num">50%</span> de ações preferenciais sem voto (art. 15, § 2º); **(B)** oferta pública no fechamento de capital e prêmio ao minoritário (art. 254-A); **(C)** eleição em separado e voto múltiplo no conselho de administração (art. 141).
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a direção das duas é o erro mais comum e o que caí aqui: decorar "uma é tempo, outra é estrutura" sem fixar **qual é qual** engana igual. Fixe pelo nome: **Horizontal** — como uma linha do tempo horizontal, olhando a mesma conta ano a ano. **Vertical** — como uma coluna de cima para baixo, comparando contas diferentes dentro do mesmo balanço.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00 (R2), item 2.25
+> > > "Comparabilidade é a característica qualitativa que permite aos usuários identificar e compreender similaridades e diferenças entre itens. Diferentemente das outras características qualitativas, a comparabilidade não se refere a um único item. A comparação exige, no mínimo, dois itens."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — bloco escrito nesta mesma sessão (não havia fonte no cofre antes). O trecho do CPC 00 sobre comparabilidade **não está no cofre** — entrou só pela internet, sem grifar em `MATERIAS/` (o bloco de Análise Vertical/Horizontal não cita esse CPC).
+> > > **Fonte:** TEC (comentário da questão) · CPC 00 (R2), item 2.25 (Estrutura Conceitual)
 >
-> > [!example]- 🧩 Quadro
-> > | Alternativa | Instituto | Artigo | É recesso? |
-> > | --- | --- | --- | --- |
-> > | (A) | limite de ações preferenciais sem voto | art. 15, § 2º | não |
-> > | (B) | proteção no fechamento de capital (oferta pública, prêmio) | art. 254-A | não |
-> > | (C) | eleição em separado de conselheiro, voto múltiplo | art. 141 | não |
-> > | (D) | retirada da sociedade com reembolso | art. 109, V | **sim** |
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE-MG 2018) — A característica principal da Análise Horizontal
+> > TEC #725425. A principal característica da análise horizontal das demonstrações financeiras de uma empresa é
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) ser calculada como percentual de determinada conta em relação a um valor-base.</mark>
+> > (B) comparar as posições da empresa com outros padrões do seu ramo de atuação.
+> > (C) demonstrar a proporção das fontes e das aplicações de recursos da empresa.
+> > (D) avaliar a situação da empresa independentemente das alterações inflacionárias.
+> > <mark style="background:#affad1">(E) medir a evolução das contas, o que permite avaliar tendências futuras.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">A alternativa A é, ao pé da letra, a definição da Análise **Vertical** (percentual de uma conta contra um valor-base) — foi essa a troca que caí, a mesma armadilha da questão anterior (TEC #3735708), só que formulada como "característica" em vez de comparar as duas técnicas lado a lado</mark>. A AH mede evolução no tempo → permite inferir tendência futura.
+> > >
+> > > - **(B)** comparação com padrões do ramo (benchmarking setorial) é análise **intertemporal entre empresas**, não o que a AH/AV fazem — ambas são análise **temporal na própria empresa**.
+> > > - **(C)** proporção de fontes e aplicações de recursos é conteúdo de DOAR/Fluxo de Caixa, não de AH.
+> > > - **(D)** ao comparar contas em exercícios diferentes, a AH mostra a variação **nominal** (variação real + inflação do período) — não isola o efeito inflacionário sozinha.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceiro erro seguido no mesmo par de conceitos (AH × AV) nesta mesma captura — é o "calcanhar de Aquiles" já registrado em 🎯 Mapeamento de Pontos Cegos.
+> >
+> > > [!tip] 💡 Macete
+> > > Toda vez que a alternativa falar em "percentual/proporção de uma conta em relação a uma base" → é **Vertical**. Toda vez que falar em "evolução/variação ao longo dos períodos/tendência" → é **Horizontal**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco da questão anterior.
+> > > **Fonte:** TEC (comentário da questão)
 >
-> > [!warning] ⚠️ Pegadinha da banca
-> > Cada errada é uma proteção verdadeira do minoritário em outro artigo da Lei 6.404. O item só pede reconhecer o recesso como **saída com reembolso**. É prova do concurso de Santos (IBAM, 2020).
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Auditor Fiscal Tributos Municipais — Pref Santos 2016) — Qual análise mede a participação de cada elemento no Ativo Total
+> > TEC #1105238. No tocante à análise de demonstrações contábeis, a análise de balanço objetiva uma avaliação da situação da empresa em seus aspectos econômicos, financeiros e patrimoniais. Nesse contexto, a análise que procura evidenciar a participação de cada elemento patrimonial do Ativo e do Passivo em relação ao Ativo Total, é denominada de Análise:
+> >
+> > (A) de Indicadores.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) Horizontal.</mark>
+> > <mark style="background:#affad1">(C) Vertical.</mark>
+> > (D) Final.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > "Participação de cada elemento em relação a um total" é, por definição, a **Análise Vertical** — o mesmo conceito que já apareceu nas duas questões anteriores desta captura, dessa vez com banca **IBAM**, a mesma banca do concurso de **ISS Santos** (edital de referência do Pedro), o que reforça a prioridade deste ponto cego.
+> > >
+> > > - **(A)** "Análise de Indicadores" é o nome do terceiro grande grupo de técnicas (índices de liquidez/endividamento/rentabilidade/atividade), não da participação percentual.
+> > > - **(B)** Horizontal mede evolução no tempo, não participação num total do mesmo período.
+> > > - **(D)** "Análise Final" não é um termo técnico da disciplina.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez seguida caindo na inversão AH↔AV. A partir daqui, qualquer questão que descrever "participação/proporção/percentual de X em relação ao total" é Vertical — sem exceção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Análise Vertical e Horizontal|P1 — Análise Vertical e Horizontal]] — mesmo bloco.
+> > > **Fonte:** TEC (comentário da questão, cita Renata Freitas de Camargo)
 >
-> > [!tip] 💡 Macete
-> > Recesso = **sair** da companhia e **receber** o valor das ações.
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RS 2018) — Descobrir o valor do Estoque a partir dos quatro índices de liquidez
+> > TEC #731820. Na fiscalização dos estoques de uma empresa, o técnico tributário responsável recebeu apenas as seguintes informações: a empresa possui R$ 100 de passivo não circulante; a empresa possui R$ 100 de ativo não circulante (realizável a longo prazo); a empresa não possui despesas pagas antecipadamente. Os índices de liquidez calculados foram: geral 2,0 · corrente 4,0 · seca 2,8 · imediata 2,8. Nesse caso, o valor dos estoques da empresa é igual a
+> >
+> > (A) R$ 140.
+> > (B) R$ 200.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) R$ 50.</mark>
+> > <mark style="background:#affad1">(D) R$ 60.</mark>
+> > (E) R$ 100.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (R$ 60,00)
+> > > <mark style="background:#fff88f">Cada índice de liquidez "sobra" uma incógnita de cada vez — a estratégia é isolar Passivo Circulante primeiro (cruzando Liquidez Geral com Liquidez Corrente), depois usar a diferença entre Liquidez Corrente e Liquidez Seca para achar o Estoque</mark>, já que a única diferença entre as duas fórmulas é justamente essa conta.
+> > >
+> > > **1) Liquidez Geral** (dá uma equação envolvendo AC e PC, usando ANC=100 e PNC=100 já conhecidos):
+> > > Liquidez Geral = (AC + ANC) / (PC + PNC) → 2,0 = (AC + 100) / (PC + 100) → <span class="g-num">AC = 2·PC + 100</span>
+> > >
+> > > **2) Liquidez Corrente** (segunda equação com as mesmas duas incógnitas):
+> > > Liquidez Corrente = AC / PC → 4,0 = AC / PC → <span class="g-num">AC = 4·PC</span>
+> > >
+> > > **3) Resolver o sistema:** 4·PC = 2·PC + 100 → 2·PC = 100 → **PC = 50** → AC = 4 × 50 = **200**.
+> > >
+> > > **4) Isolar o Estoque pela diferença Corrente − Seca:** como Liquidez Seca = (AC − Estoques) / PC, a diferença entre os dois índices × PC dá direto o Estoque:
+> > > (4,0 − 2,8) × 50 = 1,2 × 50 = **Estoques = R$ 60,00**.
+> >
+> > > [!example]- 🧩 Quadro — o que cada índice de liquidez inclui no numerador
+> > > | Índice | Numerador | O que exclui em relação ao AC |
+> > > | --- | --- | --- |
+> > > | Geral | AC + Realizável a Longo Prazo | (denominador também soma PNC) |
+> > > | Corrente | AC | — |
+> > > | Seca | AC − Estoques | estoques |
+> > > | Imediata | Disponibilidades | estoques **e** contas a receber |
+> > >
+> > > **Conferência extra:** como Liquidez Seca (2,8) = Liquidez Imediata (2,8) neste caso, e não há despesas antecipadas, isso só é possível se **Contas a Receber = 0** — o Ativo Circulante desta empresa é só Caixa (R$ 140) + Estoques (R$ 60) = R$ 200. Bate com o AC calculado no passo 3.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa (C) R$ 50 é justamente o valor do **Passivo Circulante**, não do Estoque — fácil confundir no meio de tantas incógnitas. Sempre confira, ao final, qual grandeza a pergunta pediu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez|P1 — Índices de Liquidez]] — grifado agora: nenhum trecho a marcar (o bloco já é só fórmula, sem lei seca).
+> > > **Fonte:** TEC (comentário da questão)
 >
-> > [!quote]- 📜 Texto literal — Lei 6.404/1976, art. 109, I a V
-> > "Art. 109. Nem o estatuto social nem a assembleia-geral poderão privar o acionista dos direitos de: I - participar dos lucros sociais; II - participar do acervo da companhia, em caso de liquidação; III - fiscalizar, na forma prevista nesta Lei, a gestão dos negócios sociais; IV - preferência para a subscrição de ações, partes beneficiárias conversíveis em ações, debêntures conversíveis em ações e bônus de subscrição, observado o disposto nos artigos 171 e 172; V - <mark style="background:#fff88f"><span class="g-cond">retirar-se da sociedade nos casos previstos nesta Lei</span></mark>."
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE-MG 2018) — Qual índice de liquidez ignora estoque obsoleto
+> > TEC #725419. Se, em certo momento do exercício financeiro, os estoques de determinada empresa estiverem obsoletos e não representarem com fidelidade os saldos apresentados nas demonstrações contábeis, o indicador para demonstrar corretamente a tendência da empresa de cumprir, ou não, suas obrigações de curto prazo é o indicador de liquidez
+> >
+> > (A) do endividamento.
+> > (B) imediata.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) corrente.</mark>
+> > <mark style="background:#affad1">(D) seca.</mark>
+> > (E) geral.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (Liquidez Seca)
+> > > <mark style="background:#fff88f">A Liquidez Seca é o único índice desenhado exatamente para o cenário do enunciado: capacidade de pagar dívidas de curto prazo **sem depender do estoque**</mark> (útil quando o estoque está obsoleto, deteriorado ou de baixíssima rotação — o exemplo clássico do TEC é incêndio/inundação). Marquei Corrente por engano, que inclui o estoque no numerador e por isso é distorcida justamente pelo problema descrito.
+> > >
+> > > - **(A)** "endividamento" nem é um índice de liquidez — mede a composição das fontes passivas (capital de terceiros × próprio), não capacidade de pagamento via ativo.
+> > > - **(B)** Imediata é ainda mais restritiva (só Disponibilidades) — resolveria o problema, mas não é o índice "padrão" para esse cenário específico; a resposta-padrão de banca para "estoque não confiável" é sempre Seca.
+> > > - **(C)** Corrente inclui o estoque no numerador — é justamente o índice que fica distorcido pelo problema do enunciado.
+> > > - **(E)** Geral olha para o longo prazo (inclui PNC e Realizável a LP) — não é o foco de "obrigações de curto prazo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez|P1 — Índices de Liquidez]] — mesmo bloco da questão anterior.
+> > > **Fonte:** TEC (comentário da questão)
 >
-> > [!info] 🔗 Na matéria
-> > **Não está no cofre** (a busca por recesso e direito de retirada só achou o recesso legislativo e processual, outros assuntos): o art. 109 da Lei 6.404 entrou pelo comentário do TEC. Registrada aqui pelo nome do caderno (CTBG).
-> > **Fonte:** comentário do TEC (Lei 6.404/1976, arts. 15, 109, 141, 252 e 254-A; Tomazette, Curso de Direito Empresarial) · TEC #1550791
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RJ 2025) — ROE: rentabilidade sobre o capital próprio
+> > TEC #3402637. Uma organização apresentou, no início do ano, um total de ativo no valor de R$ 60.000, um passivo exigível de R$ 45.000 e contabilizou, ao final do ano, um lucro líquido do exercício de R$ 3.000. Nessa situação hipotética, a organização obteve, sobre o capital próprio, uma rentabilidade de
+> >
+> > (A) 71,42%.
+> > (B) 70,00%.
+> > (C) 50,00%.
+> > <mark style="background:#affad1">(D) 20,00%.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) 6,66%.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (20,00%)
+> > > <mark style="background:#fff88f">"Rentabilidade sobre o capital próprio" é o ROE = Lucro Líquido / Patrimônio Líquido — não sobre o Ativo nem sobre o Passivo</mark>. Marquei 6,66% porque dividi 3.000 pelo Passivo Exigível (45.000) em vez de calcular o PL primeiro — é exatamente o erro que o "6,66%" da alternativa E foi desenhado para capturar.
+> > >
+> > > 1. **Patrimônio Líquido** (equação fundamental): PL = Ativo − Passivo = 60.000 − 45.000 = **R$ 15.000**.
+> > > 2. **ROE** = Lucro Líquido / PL × 100 = 3.000 / 15.000 × 100 = **20,00%**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca monta as alternativas para capturar bases erradas: (E) 6,66% = 3.000/45.000 (dividiu pelo Passivo, meu erro); (C) 50% = 3.000/6.000 não bate com nada direto, mas outras batem com Ativo total ou combinações erradas. Regra fixa: **ROE sempre no Patrimônio Líquido**, nunca no Ativo (isso é ROA) nem no Passivo.
+> >
+> > > [!tip] 💡 Macete
+> > > ROE = retorno do **E**quity (capital próprio/PL). ROA = retorno do **A**tivo (tudo que a empresa tem, próprio + de terceiros). Nunca confundir a letra final do índice com "Ativo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|P1 — Índices de Rentabilidade e Lucratividade]] — grifado agora: nenhum trecho a marcar (fórmula pura, sem lei seca).
+> > > **Fonte:** TEC (comentário da questão)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (TCE PR 2024) — Fraude nas vendas: qual índice é "o mais impactado" de verdade
+> > TEC #3046981. Texto associado com balancete de verificação e DRE de três exercícios (X1, X2, X3), ciclo operacional e financeiro de 365 dias, contas a pagar = fornecedores. Um auditor apurou que a empresa inflou as vendas de X3 em R$ 300,00 por meio de lançamento fictício em contas a receber de R$ 300,00. Após a retificação das contas (removendo os R$ 300 de vendas e de contas a receber, com o resultado menor impactando o PL), é correto afirmar que:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) o índice de rentabilidade mais impactado pelo ajuste foi o de margem líquida, responsável por aferir a lucratividade da empresa e garantir a máxima de que prejuízo é sinônimo de volume de vendas inferior ao ativo.</mark>
+> > (B) o ajuste refletiu diretamente nos índices de liquidez (corrente, geral, imediata e seca), e o maior impacto foi no índice de liquidez seca, que caiu pela metade.
+> > (C) o ajuste realizado não impactou a representatividade de contas a receber, já que seu saldo ficou inalterado, o mesmo de X2 (R$ 150,00).
+> > (D) a rentabilidade da empresa ficou comprometida, contudo o giro do ativo é o único indicador não impactado, já que o ajuste preservou a proporcionalidade entre vendas e investimentos.
+> > <mark style="background:#affad1">(E) o artifício utilizado pela empresa escondia a real situação de seu negócio, só revelada após os ajustes: a estrutura de capitais em situação desfavorável, sem folga financeira e a consequente maior dificuldade para captar recursos no mercado.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ajuste (−R$ 300 em vendas, contas a receber e PL) piora **três frentes ao mesmo tempo** — não uma isolada: <mark style="background:#fff88f">a queda do PL aumenta o endividamento relativo, a queda das contas a receber reduz a liquidez, e a queda do lucro reduz a rentabilidade</mark>. É esse quadro combinado — estrutura de capital mais frágil, sem folga financeira, maior dificuldade de captar recursos — que a alternativa E descreve, e nenhuma das outras captura o efeito completo.
+> > >
+> > > - **(A)** a margem líquida cai, sim, mas não é "a mais impactada" isoladamente, e a segunda parte da frase ("prejuízo é sinônimo de volume de vendas inferior ao ativo") é uma afirmação inventada, sem relação com a definição de margem líquida (Lucro Líquido/Receita Líquida) — foi essa "explicação bonita mas errada" que me convenceu a marcar A.
+> > > - **(B)** os índices de liquidez caem, mas não "pela metade" — é um exagero numérico que a questão não sustenta com os dados.
+> > > - **(C)** falso: contas a receber caem de R$ 450 (inflado) para R$ 150 — a representatividade muda, sim.
+> > > - **(D)** falso: o giro do ativo (Receita/Ativo) também é afetado, porque vendas e ativo (via contas a receber) caem em proporções diferentes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca oferece alternativas que pegam um efeito **real** (queda de margem, de liquidez) e o embrulham numa afirmação **exagerada ou inventada** ao lado — o candidato reconhece o efeito certo e marca sem checar o resto da frase. Leia a alternativa inteira, não só a primeira metade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] · [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Rentabilidade]] — os três blocos que a questão combina.
+> > > **Fonte:** TEC (comentário da questão)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (Pref Maringá 2022) — ROE, ROI e Margem Operacional Líquida: julgamento de itens com cálculo
+> > TEC #2270071. Balanço patrimonial comparativo X1 × X0 (Circulante, Não circulante, PL) + receita operacional líquida, lucro operacional líquido e **ativo total médio** de cada ano. Julgue: I) o ROE cresceu mais de 25%; II) o ROI (margem de lucro × giro dos ativos) teve evolução favorável superior a 10%; III) a margem operacional líquida (MOL) variou menos de 1%.
+> >
+> > (A) Apenas o item I está certo.
+> > <mark style="background:#affad1">(B) Apenas o item II está certo.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) Apenas os itens I e III estão certos.</mark>
+> > (D) Apenas os itens II e III estão certos.
+> > (E) Todos os itens estão certos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (só o item II)
+> > > <mark style="background:#fff88f">O ponto que decide a questão é a base do denominador: o enunciado dá o "ativo total **médio**" pronto — é ele que entra no ROI, não o ativo total do fim do período</mark>.
+> > >
+> > > **I — ROE = Lucro Líquido / PL** (PL X0 = 12.071, PL X1 = 7.960):
+> > > ROE X0 = 2.330/12.071 = 19,30% · ROE X1 = 1.850/7.960 = 23,24% → variação de **+20,41%** (não +25%) → **item I errado**.
+> > >
+> > > **II — ROI = Lucro Operacional / Ativo Total Médio** (17.500 em X0, 26.000... — atenção: no enunciado X0=26.000 e X1=17.500, ativo caiu):
+> > > ROI X0 = 2.330/26.000 = 8,97% · ROI X1 = 1.850/17.500 = 10,57% → variação de **+17,88%** (> 10%) → **item II certo**.
+> > >
+> > > **III — Margem Operacional Líquida = Lucro Líquido / Receita Líquida:**
+> > > MOL X0 = 2.330/58.000 = 4,02% · MOL X1 = 1.850/40.000 = 4,63% → variação de **+15,17%** (bem acima de 1%) → **item III errado**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas armadilhas empilhadas: (1) usar o ativo total do balanço em vez do **ativo total médio** que o próprio enunciado forneceu pronto; (2) calcular a variação em pontos percentuais (23,24 − 19,30 = 3,94 p.p.) em vez da **variação percentual relativa** ((23,24−19,30)/19,30 = 20,41%) — o enunciado pede "cresceu mais de 25%", que é variação relativa, não diferença em pontos.
+> >
+> > > [!tip] 💡 Macete
+> > > Quando o enunciado já dá "ativo total médio" pronto na tabela, é porque a fórmula-padrão do índice pede average — use o valor dado, não recalcule com o ativo de fechamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|P1 — Índices de Rentabilidade e Lucratividade]] — grifado agora: nenhum trecho a marcar (fórmula pura). Vale registrar no próprio bloco, na próxima revisão, que ROI/ROA de banca às vezes usa **ativo médio** — nuance que ainda não está explícita na nota.
+> > > **Fonte:** TEC (comentário da questão)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ PR 2026) — Planejamento financeiro de curto prazo = gestão do capital de giro
+> > TEC #3872704. O planejamento financeiro é tradicionalmente dividido entre decisões de curto e de longo prazos, cada uma com objetivos, instrumentos e impactos distintos sobre a gestão da empresa. Nesse contexto, o planejamento financeiro de curto prazo está diretamente associado à
+> >
+> > (A) avaliação dos projetos estratégicos e transformadores.
+> > <mark style="background:#affad1">(B) gestão do capital de giro.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) estrutura de capital.</mark>
+> > (D) política de dividendos.
+> > (E) decisão dos investimentos estratégicos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (gestão do capital de giro)
+> > > A questão não veio com comentário do TEC — resposta deduzida pela alternativa correta e pela teoria padrão de finanças corporativas (confirmada na internet, ver Fonte). <mark style="background:#fff88f">O planejamento financeiro de **curto prazo** cuida do dia a dia do caixa: capital de giro, ciclo financeiro, contas a receber/pagar, estoques — manter a operação líquida. O de **longo prazo** cuida de decisões estruturais: estrutura de capital (mix dívida × capital próprio), orçamento de capital/investimentos estratégicos e política de dividendos</mark> — as outras quatro alternativas são todas decisões de **longo prazo**, o que faz delas distratores da mesma categoria errada.
+> > >
+> > > - **(A)** e **(E)** avaliação/decisão de projetos e investimentos estratégicos = orçamento de capital, decisão de **longo** prazo.
+> > > - **(C)** estrutura de capital = decisão de financiamento de **longo** prazo (mix dívida/PL) — marquei essa por confundir "capital" com "capital de giro", mas são conceitos distintos.
+> > > - **(D)** política de dividendos = decisão de **longo** prazo sobre destinação do lucro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As cinco alternativas testam se você sabe separar **curto prazo (operacional/giro)** de **longo prazo (estrutural/estratégico)** — "estrutura de capital" soa parecido com "capital de giro" só na palavra "capital", mas são polos opostos do planejamento financeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Capital de Giro e Necessidade de Capital de Giro (NCG)|P1 — Capital de Giro]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Estrutura de Capital]] — os dois polos da questão.
+> > > **Fonte:** internet — teoria padrão de finanças corporativas (Insper, artigos ABEPRO/CBC sobre decisões de investimento × estrutura de capital); TEC não publicou comentário para esta questão.
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (MPC TCE-PA 2019) — Economia ao alongar o prazo de pagamento (ciclo de caixa)
+> > TEC #972199. Uma empresa quita suas contas a pagar no décimo dia após a compra (PMPC = 10). O prazo médio de recebimento é de 30 dias (PMRV = 30) e a idade média do estoque é de 40 dias (PMRE = 40). Atualmente, a empresa investe R$ 36 milhões em seu ciclo operacional e analisa um plano que estenda o PMPC em 20 dias. A empresa obtém 10% a.a. em suas aplicações. Considerando que não há desconto por pagamento antecipado e que o ano tem 360 dias, o resultado final da economia obtida com o plano será igual a
+> >
+> > (A) R$ 400.000.
+> > <mark style="background:#affad1">(B) R$ 1.200.000.</mark>
+> > (C) R$ 2.000.000.
+> > (D) R$ 5.000.000.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) R$ 6.000.000.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (R$ 1.200.000)
+> > > <mark style="background:#fff88f">O investimento em capital de giro é proporcional ao Ciclo Financeiro (Ciclo de Caixa) em dias — reduzir o ciclo reduz o investimento necessário na mesma proporção, e a economia é o rendimento de 10% a.a. sobre a diferença de investimento</mark>, não sobre o valor total de R$ 36 milhões (meu erro, que gerou 6M = 36M × ~16,7%, sem relação com a fórmula certa).
+> > >
+> > > 1. **Ciclo Operacional** = PMRE + PMRV = 40 + 30 = **70 dias**.
+> > > 2. **Ciclo Financeiro atual (CF₁)** = CO − PMPC = 70 − 10 = **60 dias** → financia R$ 36 milhões.
+> > > 3. **Novo PMPC** = 10 + 20 = 30 dias → **Ciclo Financeiro novo (CF₂)** = 70 − 30 = **40 dias**.
+> > > 4. **Novo investimento** (regra de três, proporcional aos dias do ciclo): 60 dias → R$ 36M ⟹ 40 dias → **R$ 24M**.
+> > > 5. **Gasto de oportunidade antes:** 36M × 10% = R$ 3,6M. **Gasto depois:** 24M × 10% = R$ 2,4M.
+> > > 6. **Economia** = 3,6M − 2,4M = **R$ 1.200.000**.
+> >
+> > > [!example]- 🧩 Quadro — antes × depois do plano
+> > > | | PMPC | Ciclo Financeiro | Investimento no ciclo | Custo de oportunidade (10% a.a.) |
+> > > | --- | --- | --- | --- | --- |
+> > > | Antes | 10 dias | 60 dias | R$ 36.000.000 | R$ 3.600.000 |
+> > > | Depois | 30 dias | 40 dias | R$ 24.000.000 | R$ 2.400.000 |
+> > > | **Economia** | | | | **R$ 1.200.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (E) R$ 6.000.000 tenta capturar quem aplica os 10% direto sobre o valor investido sem refazer a proporção pelo novo ciclo — ignora que alongar o pagamento em 20 dias **não libera 20 dias de caixa linearmente sobre os R$ 36M inteiros**, e sim reduz o ciclo de 60 para 40 dias (um terço a menos), que é a proporção que precisa ser aplicada ao investimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Ciclo Operacional e Ciclo Financeiro|P1 — Ciclo Operacional e Ciclo Financeiro]] — grifado agora: nenhum trecho a marcar (fórmula pura, sem lei seca). Boa questão para revisar: liga ciclo financeiro a investimento em capital de giro, algo que o bloco do cofre menciona só conceitualmente ("mais Necessidade de Capital de Giro") sem o passo numérico de regra de três — vale completar na próxima revisão.
+> > > **Fonte:** TEC (comentário da questão)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGM Cuiabá 2025) — Mudança de recebimento à vista para a prazo: qual índice é impactado de verdade
+> > TEC #3231483. Em 2023, uma loja de roupas vendia mediante recebimento à vista, apenas. Em 2024, a loja começou a realizar vendas com recebimento a prazo, em até 60 dias. Em relação ao impacto direto no cálculo dos indicadores da loja, analise: I. Liquidez imediata; II. Liquidez seca; III. Margem bruta; IV. Margem líquida; V. Endividamento geral. A mudança no modo de recebimento das vendas impacta diretamente o que se afirma em:
+> >
+> > <mark style="background:#affad1">(A) I, somente.</mark>
+> > (B) V, somente.
+> > (C) I e II, somente.
+> > (D) III e IV, somente.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) I, II e V, somente.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A (só a Liquidez Imediata)
+> > > <mark style="background:#fff88f">A única diferença contábil entre vender à vista e a prazo (até 60 dias) é qual conta do Ativo Circulante é debitada — Caixa ou Clientes. O total do Ativo Circulante não muda</mark>, então qualquer índice que use o AC **inteiro** (não uma conta específica) fica intocado.
+> > >
+> > > - **(I) Liquidez Imediata** — **afetada.** Numerador é só Disponibilidades (caixa); vendendo a prazo, o caixa recebe menos, então a Liquidez Imediata cai.
+> > > - **(II) Liquidez Seca** — **não afetada.** (AC − Estoques)/PC: como o AC total não muda (só migra de Caixa para Clientes) e os Estoques baixam igual em ambos os cenários, o resultado é o mesmo. Marquei errado por achar que trocar "caixa" por "recebível" mexeria na liquidez seca — mas ela olha o AC como bloco, não a conta específica.
+> > > - **(III) Margem Bruta** e **(IV) Margem Líquida** — **não afetadas.** Usam só contas de **resultado** (Lucro Bruto/Líquido sobre Receita Líquida); a forma de recebimento não muda nenhuma conta de resultado.
+> > > - **(V) Endividamento Geral** — **não afetado.** Usa o Ativo Total, que não muda com a troca de Caixa por Clientes dentro do próprio Ativo Circulante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A armadilha é achar que "mexer numa conta do AC" afeta todo índice que usa AC — só afeta os que usam a **conta específica** (Disponibilidades, no caso da Liquidez Imediata). Índices que usam o AC como total (Seca, Corrente) ou só contas de resultado (margens) ficam de fora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Liquidez|Liquidez]] · [[P1 - Contabilidade Geral#Índices de Rentabilidade e Lucratividade (margens)|Margens]] · [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|Endividamento]] — os três blocos testados juntos.
+> > > **Fonte:** TEC (comentário da questão)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (SEFAZ RJ 2025) — Qual fórmula de índice está correta
+> > TEC #3385424. No que diz respeito à análise do balanço patrimonial, assinale a opção correta.
+> >
+> > (A) O índice de liquidez seca é calculado pela fórmula (ativo não circulante – estoques) / passivo circulante.
+> > (B) A liquidez corrente é expressa pela fórmula ativo total / passivo circulante.
+> > (C) O endividamento total é calculado pela fórmula passivo não circulante / (ativo circulante + ativo não circulante).
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) O índice de participação no capital de terceiros pode ser determinado pela fórmula passivo não circulante / patrimônio líquido.</mark>
+> > <mark style="background:#affad1">(E) A imobilização do patrimônio líquido pode ser expressa pela fórmula (investimentos + imobilizado + intangível) / patrimônio líquido.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">Todas as alternativas erradas trocam uma peça específica da fórmula-padrão — a única forma de acertar de cara é saber cada fórmula de cabeça, sem "achar familiar"</mark>. A (D), que marquei, esquece o **Passivo Circulante** no numerador da Participação de Capital de Terceiros — deixa só o PNC, quando o correto soma PC + PNC (capital de terceiros = toda dívida, curto e longo prazo).
+> > >
+> > > **(E) correta:** Imobilização do PL = (Investimentos + Imobilizado + Intangível) / PL — repare que o numerador **não é o Ativo Não Circulante inteiro**, é só o "ativo permanente" (exclui o Realizável a Longo Prazo, que é um direito/crédito, não uma aplicação fixa). **Corrigi essa mesma nuance no cofre** depois de ver esta questão (ver 🔗 Na matéria).
+> >
+> > > [!example]- 🧩 Quadro — a fórmula certa de cada alternativa errada
+> > > | Alt. | O que a banca escreveu (errado) | Fórmula correta |
+> > > | --- | --- | --- |
+> > > | (A) Liquidez Seca | (ANC − Estoques) / PC | **(AC** − Estoques) / PC |
+> > > | (B) Liquidez Corrente | Ativo Total / PC | **AC** / PC |
+> > > | (C) Endividamento Total | PNC / (AC + ANC) | **(PC + PNC)** / Ativo Total |
+> > > | (D) Participação Cap. Terceiros | PNC / PL | **(PC + PNC)** / PL |
+> > > | (E) Imobilização do PL | — | (Investimentos + Imobilizado + Intangível) / PL ✅ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Padrão de toda a questão: pegar a fórmula certa e trocar **uma única peça** (AC por ANC ou Ativo Total; PC+PNC por só PNC) — a fórmula "parece" certa de relance. Decorar numerador **e** denominador de cada índice, sem confiar na semelhança visual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Índices de Endividamento (Estrutura de Capital)|P1 — Índices de Endividamento]] — **corrigido agora**: a fórmula da Imobilização do PL/IRNC estava simplificada como "ANC / PL" na primeira versão do bloco (escrita nesta mesma sessão, antes de eu ver esta questão); ajustada para "(Investimentos + Imobilizado + Intangível) / PL", confirmada também na internet.
+> > > **Fonte:** TEC (comentário da questão) · confirmação internet (Suno/Mais Retorno — grau de imobilização do PL exclui Realizável a Longo Prazo)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (CAGE RS 2018) — Interpretar um Grau de Alavancagem Financeira de 1,35
+> > TEC #594195. Se o grau de alavancagem financeira de determinada sociedade anônima for igual a 1,35, isso significa que
+> >
+> > (A) o retorno para os acionistas é 135% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente com capital próprio.
+> > <mark style="background:#affad1">(B) o retorno para os acionistas é 35% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente com capital próprio.</mark>
+> > (C) os recursos de terceiros são 1,35 vezes maiores que os recursos próprios da referida empresa.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) os recursos próprios dessa empresa são 1,35 vezes maiores que os recursos de terceiros.</mark>
+> > (E) o retorno para os acionistas é 35% maior que aquele que obteriam caso a empresa fosse financiada exclusivamente pelo capital de terceiros.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">O GAF não mede proporção de dívida × capital próprio no balanço (isso é o índice de Participação de Capital de Terceiros) — mede o **efeito multiplicador da dívida sobre o retorno do acionista**</mark>. Marquei D por confundir GAF com estrutura de capital — são coisas diferentes, e essa é exatamente a distinção que a alternativa (C) e (D) tentam capturar como erro.
+> > >
+> > > **Fórmula:** GAF = Lucro Operacional antes dos Juros (LAJIR) / (LAJIR − Despesas Financeiras).
+> > >
+> > > **Interpretação de GAF = 1,35:** o retorno que sobra para o acionista, depois de pagar os juros da dívida, é **1,35× maior** do que seria se a empresa não tivesse nenhuma dívida (100% capital próprio) — ou seja, **35% de retorno adicional** por ter usado capital de terceiros de forma vantajosa (o retorno operacional supera o custo da dívida).
+> > >
+> > > - **(A)** confunde a interpretação do índice (1,35) com "135% a mais" — o correto é ler o **excedente sobre 1** (0,35 = 35%), não o valor bruto do índice.
+> > > - **(C)/(D)** confundem GAF com **composição de capital** (quanto de dívida × quanto de PL no balanço) — GAF não mede isso, mede retorno.
+> > > - **(E)** inverte a base de comparação: o GAF compara com a estrutura **sem** dívida (só capital próprio), não com uma estrutura só de dívida.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > GAF > 1 → **favorável** (dívida ajuda o retorno do acionista) · GAF = 1 → **neutro** · GAF < 1 → **desfavorável** (dívida corrói o retorno). A leitura do "quanto" sempre é (GAF − 1) × 100%, nunca o valor do índice direto.
+> >
+> > > [!tip] 💡 Macete
+> > > GAF é sobre **retorno**, não sobre **quantidade de dívida** — se a alternativa fala em "recursos de terceiros são X vezes os recursos próprios", é armadilha (isso é Participação de Capital de Terceiros, outro índice).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Financeira]] — grifado agora: nenhum trecho a marcar (fórmula pura). A nota já tinha a fórmula GAF = ROE/ROA; esta questão confirma a fórmula alternativa (LAJIR/(LAJIR−Desp. Financeiras)), equivalente.
+> > > **Fonte:** TEC (comentário da questão, cita Natália Diniz e Assaf Neto)
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Sefaz AM 2022) — Interpretar um Grau de Alavancagem Operacional de 5,00
+> > TEC #1990637. Uma sociedade empresária que fabricava e vendia bonecas apresenta em determinado ano alavancagem operacional de 5,00. Isso significa que
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) a receita aumenta em 5% a cada aumento de 1% nas vendas.</mark>
+> > <mark style="background:#affad1">(B) o lucro aumenta em 5% a cada aumento de 1% nas vendas.</mark>
+> > (C) a receita aumenta em 1% a cada aumento de 5% nas vendas.
+> > (D) o lucro aumenta em 1% a cada aumento de 5% nas vendas.
+> > (E) o caixa aumenta em 5% a cada aumento de 1% na receita.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">O GAO mede o efeito de uma variação % nas **vendas** sobre o **lucro**, nunca sobre a própria receita</mark> — "receita variar por causa de vendas variarem" não faz sentido (receita = vendas, é praticamente a mesma grandeza); o que amplifica é o **lucro**, por causa da alavanca dos custos fixos. Marquei A por não prestar atenção em qual das duas grandezas (receita × lucro) o GAO relaciona.
+> > >
+> > > GAO = %Δ Lucro / %Δ Vendas → GAO = 5,00 significa que, para cada 1% de variação nas vendas, o lucro varia **5%** — na mesma direção (para cima ou para baixo).
+> > >
+> > > - **(A)** troca "lucro" por "receita" — receita não é "alavancada" por vendas, ela **é** a variação de vendas.
+> > > - **(C)/(D)** invertem numerador e denominador da razão (1% para 5%, em vez de 5% para 1%).
+> > > - **(E)** troca lucro por caixa — o GAO é sobre o resultado contábil (lucro), não sobre caixa (que envolve outros efeitos, como prazos de recebimento/pagamento).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma estrutura de armadilha da questão anterior (GAF): decorar a direção certa da razão (o que varia **por causa** de quê) é mais importante que decorar o número isolado. GAO relaciona **vendas → lucro**, nunca receita → receita ou lucro → caixa.
+> >
+> > > [!tip] 💡 Macete
+> > > Quanto maiores os **custos fixos** em relação ao total, maior o GAO — pense nos custos fixos como uma "alavanca": pequenas variações nas vendas fazem o lucro balançar muito mais, porque os custos fixos não acompanham. Esse é o par da Alavancagem Operacional já registrado em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C]] (GAO = 1 + Custos Fixos/Lucro).
+> > >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Operacional × Financeira]] · [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C (GAO)]] — mesmo índice, duas notas ligadas.
+> > > **Fonte:** TEC (comentário da questão, cita material próprio de MBA em Controladoria e Finanças)

@@ -75,631 +75,636 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 ## 💭 Dúvidas respondidas
 
-*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, a mais nova no fim.)*
-
-### 22/09
-
-> [!question]- 22/09 13:22 · Auditoria · FCC (SEFAZ GO 2026) — Evidência de auditoria: cumulativa, fontes diferentes, adequação
-> TEC #3975968. A evidência em auditoria compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. Com base nas Normas Brasileiras de Contabilidade (NBC TA), considere as afirmações a seguir:
->
-> I. A evidência de auditoria possui natureza cumulativa e é obtida principalmente por meio dos procedimentos realizados durante o curso do trabalho, sendo indispensável para fundamentar a opinião e o relatório do auditor.
-> II. O ceticismo profissional exige que o auditor mantenha uma postura alerta, entendendo-se que se obtém maior segurança quando as evidências são consistentes e provenientes de fontes ou naturezas diferentes do que quando consideradas individualmente.
-> III. A suficiência e a adequação são medidas interdependentes, em que a adequação se refere <span class="g-cond">exclusivamente</span> à quantidade de evidências obtidas de fontes externas e de especialistas para garantir que o erro seja minimizado.
->
-> Está correto o que se afirma APENAS em
-> <mark style="background:#affad1">(A) I e II.</mark> · (B) III. · <mark style="background:rgba(163, 67, 31, 0.2)">(C) I.</mark> · (D) I e III. · (E) II e III.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
-> **Obs.:** já acertei diversas vezes essa questão, mas no final do item II, depois do "entendendo-se", achei que o texto tinha fugido da definição de ceticismo profissional.
->
-> > [!success] ✅ Resposta — A (I e II)
-> > <mark style="background:#fff88f">I e II estão certos; o III erra ao dizer que adequação é quantidade</mark>. Adequação = **qualidade** (relevância e confiabilidade); suficiência = **quantidade** (NBC TA 500, item 5).
-> >
-> > - **I** — item **A5**, quase literal: a evidência tem natureza cumulativa e vem principalmente dos procedimentos do curso do trabalho.
-> > - **II** — depois do "entendendo-se" vem o item **A12**, literal. A ponte com o ceticismo é da banca, mas o conteúdo é norma pura: certo.
-> > - **III** — interdependentes, sim (qualidade melhor → menos quantidade), mas "<span class="g-cond">exclusivamente</span> à quantidade… de fontes externas" é invenção.
->
-> > [!example]- 🧩 Quadro — suficiência × adequação
-> > | | Suficiência | Adequação |
-> > | --- | --- | --- |
-> > | Mede | **quantidade** | **qualidade** |
-> > | Depende de | risco de distorção relevante e qualidade da evidência | relevância + confiabilidade |
-> > | Relação | quanto maior o risco, mais evidência | quanto melhor a qualidade, menos quantidade |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A FCC cola dois trechos verdadeiros com um conector ("entendendo-se", "razão pela qual"). Não marque errado por estranhar a ligação: procure a palavra que quebra o item — aqui, *exclusivamente* e *quantidade* no III.
->
-> > [!tip] 💡 Macete
-> > **S**uficiência = **S**oma (quantidade) · **A**dequação = **A**tributos (qualidade).
->
-> > [!quote]- 📜 Texto literal — NBC TA 500 (R1)
-> > **A5.** (…) Ela tem natureza cumulativa e é obtida principalmente a partir dos procedimentos de auditoria realizados durante o curso do trabalho.
-> >
-> > **A12.** Geralmente, obtém-se mais segurança com evidência de auditoria consistente obtida a partir de fontes diferentes ou de natureza diferente do que a partir de itens de evidência de auditoria considerados individualmente.
-> >
-> > **Item 5.** Adequação: a medida da qualidade da evidência de auditoria, isto é, a sua relevância e confiabilidade (…). Suficiência: a medida da quantidade da evidência de auditoria (…).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#Tipos de evidências|Auditoria › Tipos de evidências]] — **grifado agora:** "mensuração da quantidade" (suficiência) e "mensuração da qualidade" (adequação). Os itens A5 e A12 não estão no cofre (entraram pela internet).
-> > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:227` · internet NBC TA 500 (R1), itens 5, A5 e A12 — https://www.legisweb.com.br/legislacao/?id=496590
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-GO (Específicos) Q16 (gab. A, preliminar): é este registro (TEC #3975968), marcou C e o gabarito é A, como aqui; esta não conta como recorrência · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q16]]. ✅ Condiz — IBAM 2026 Guarulhos Q145 (gab. E, preliminar) cobrou a mesma regra (NBC TA 500: suficiência = quantidade, adequação = qualidade, com o item II verdadeiro de novo); o distrator do item III é outro: lá a adequação virava quantidade, aqui "muita evidência dispensa avaliar a qualidade" · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
-
-> [!question]- 22/09 13:24 · Auditoria · FGV (CFC/CVM 28º EQT 2025) — NBC TA 240: procedimento obrigatório contra burla de controles pela administração
-> TEC #3412082. A NBC TA 240 (R1) aborda as responsabilidades do auditor em relação à detecção de fraudes em auditorias de demonstrações contábeis, destacando que o auditor deve obter uma segurança razoável de que as demonstrações estão livres de distorções relevantes, sejam elas causadas por erro ou por fraude. A norma ressalta que a responsabilidade pela prevenção e detecção de fraudes
->
-> (A) considerar se seria apropriado o Administrador retirar-se da Presidência da Empresa, quando essa saída for possível conforme a lei ou regulamentação aplicável.
-> (B) avaliar se os procedimentos analíticos aplicados perto do final do período, na formação da conclusão global, de que as demonstrações contábeis, como um todo, estão consistentes com o entendimento sobre a entidade e do seu ambiente.
-> (C) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do suspeito do trabalho e as razões para o seu afastamento.
-> (D) <mark style="background:rgba(163, 67, 31, 0.2)">determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário a comunicação às autoridades reguladoras.</mark> No Brasil, existem obrigações determinadas pelas autoridades reguladoras.
-> (E) <mark style="background:#affad1">testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis.</mark> Ao definir e aplicar procedimentos de auditoria para tais testes, o auditor deve selecionar lançamentos contábeis e outros ajustes feitos no final do período sob exame.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
->
-> **Resposta do professor (colada):**
-> reposta do professor : d) determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário a comunicação às autoridades reguladoras. No Brasil, existem obrigações determinadas pelas autoridades reguladoras.
->
-> INCORRETO. Na verdade, a alternativa traz um procedimento relacionado à situação na qual o auditor não tem condições de continuar o trabalho e não em resposta aos riscos relacionados com controles burlados pela administração. Vejamos o que a NBC TA 240 prevê sobre o tema:
-> Auditor sem condições de continuar o trabalho
->
-> 38. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar circunstâncias excepcionais que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve:
->
-> (a) determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário ou não o auditor informar à pessoa ou pessoas que aprovaram a contratação da auditoria ou, em alguns casos, às autoridades reguladoras. No Brasil, existem obrigações determinadas pelas autoridades reguladoras;
->
-> (...)
->
-> Portanto, a alternativa não atende ao solicitado pelo comando da questão. Logo, está incorreta.
->
-> e) testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis. Ao definir e aplicar procedimentos de auditoria para tais testes, o auditor deve selecionar lançamentos contábeis e outros ajustes feitos no final do período sob exame.
->
-> CORRETO. Conforme explicamos anteriormente, é a alternativa correta.
->
-> Diante do exposto, observe que a única alternativa que traz um procedimento que o auditor deve definir e aplicar, independentemente da avaliação dos riscos de que a administração burle controles é a letra E.
->
-> > [!success] ✅ Resposta — E
-> > **NBC TA 240, item 32(a).** <mark style="background:#fff88f">Independentemente da avaliação do risco de a administração burlar controles</mark>, o auditor **sempre** testa lançamentos contábeis e outros ajustes no razão geral, com foco nos do fim do período.
-> >
-> > - **(D)** é do item **38(a)**: reação quando o auditor <span class="g-cond">não tem condições de continuar</span> o trabalho por causa de fraude — outra situação.
-> > - **(A)** e **(C)** deformam o mesmo item 38 (quem pode se retirar é o auditor, do trabalho).
-> > - **(B)** é avaliação da evidência perto do fim, não resposta obrigatória à burla de controles.
->
-> > [!example]- 🧩 Quadro — as duas situações da NBC TA 240 que a banca mistura
-> > | | Burla de controles pela administração (item 32) | Auditor sem condições de continuar (item 38) |
-> > | --- | --- | --- |
-> > | Quando | **sempre**, qualquer que seja o risco avaliado | circunstância excepcional causada por fraude |
-> > | O que fazer | (a) testar **lançamentos** e ajustes; (b) revisar **estimativas** contábeis quanto a tendenciosidade; (c) avaliar **transações** significativas fora do curso normal | determinar responsabilidades legais (comunicar a quem contratou ou ao regulador); considerar **retirar-se do trabalho**; discutir a saída com a administração e a governança |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A FGV pôs como distratores os procedimentos do item 38 (não continuar o trabalho). O comando fala em responsabilidade pela prevenção/detecção e burla de controles → só a E responde.
->
-> > [!tip] 💡 Macete
-> > Burla de controles → **L-E-T**: **L**ançamentos, **E**stimativas, **T**ransações fora do normal. Comunicar autoridade ou retirar-se = cenário de não continuar.
->
-> > [!quote]- 📜 Texto literal — NBC TA 240 (R1), item 32
-> > Independentemente da avaliação do auditor dos riscos de que a administração burle controles, o auditor deve definir e aplicar procedimentos de auditoria para: (a) testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis. (…)
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Fraude e Erro;|Auditoria › Fraude e Erro]] — o cofre só tem o triângulo da fraude; os itens 32 e 38 **não estão no cofre** (nada a grifar).
-> > **Fonte:** internet NBC TA 240 (R1), itens 32 e 38 — https://www.legisweb.com.br/legislacao/?id=496113 · resposta do professor colada na captura
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q149 (gab. E, preliminar) cobrou a NBC TA 240 pela distinção fraude (ato intencional) × erro (não intencional) e trouxe como distrator "o auditor é responsável pela prevenção de todas as fraudes"; FCC 2026 SEFAZ-CE (Gerais) Q75 (gab. D, preliminar) cobrou a responsabilidade primária da administração e dos responsáveis pela governança, com lançamentos manuais de encerramento no cenário; nenhuma das 9 provas cobrou o procedimento obrigatório contra burla de controles (item 32) como pergunta · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q149]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · E a FCC 2026 SEFAZ-GO (Específicos) Q14 (gab. D, preliminar) cobrou outro dispositivo da NBC TA 240: os fatores de risco de fraude (rotatividade da administração, sistemas ineficazes, projeções agressivas) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q14]]
-
-### 24/09
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Ativação indevida de custo de ociosidade anormal no estoque
-> TEC #3883365. Considere que o auditor tenha constatado que uma indústria ativara custos de ociosidade anormal no valor dos estoques de produtos em elaboração. Nessa situação, tal procedimento, sob a ótica da auditoria de custos e resultados, provocará
->
-> (A) redução da carga tributária por diferimento de despesas.
-> (B) inconsistência material apenas no fluxo de caixa das atividades.
-> <mark style="background:#affad1">(C) superavaliação do ativo circulante e do lucro líquido do período.</mark>
-> (D) elevação indevida do custo das mercadorias vendidas.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) subavaliação do ativo circulante e do lucro líquido do período.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 C
-> **Obs.:** por que a empresa iria querer fazer isso?
->
-> > [!success] ✅ Resposta — C
-> > <mark style="background:#fff88f">Ativar (capitalizar) uma despesa obrigatória no estoque infla o Ativo e "esconde" a despesa da DRE — logo, Ativo e Lucro ficam superavaliados, nunca subavaliados</mark>. O CPC 16 (R1), itens 13 e 38, exige que o custo de ociosidade anormal (produção abaixo da capacidade normal) seja reconhecido direto como despesa do período, sem transitar pelo estoque.
-> >
-> > **Por que a empresa faria isso (sua dúvida):** normalmente não é golpe fiscal — o efeito tributário é ruim para a empresa (lucro maior → mais IRPJ/CSLL, alternativa A errada por isso). O motivo costuma ser **window dressing**: mostrar Ativo maior e Lucro maior para acionistas, bancos e credores (garante empréstimo, sustenta o preço da ação, cumpre covenant de balanço). Também pode ser erro genuíno de quem não sabe separar custo de estoque de despesa do período.
-> >
-> > - **(A)** o efeito é o oposto: lucro maior → base de IRPJ/CSLL maior, não menor.
-> > - **(B)** o erro atinge Balanço e DRE, não só o fluxo de caixa.
-> > - **(D)** o CMV só seria afetado quando esses produtos "em elaboração" fossem concluídos e vendidos — o enunciado deixa claro que ainda não foram.
-> > - **(E)** inverte a direção: é superavaliação, não subavaliação.
->
-> > [!tip] 💡 Macete
-> > Ativou despesa indevida no estoque → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe**. As três vão sempre na mesma direção (super-super-super).
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — grifado agora: a regra do volume anormal/ociosidade.
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1), itens 13 e 38
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai), sem tratar de ociosidade anormal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Despesa de propaganda ativada no custo das mercadorias
-> TEC #3883372. Suponha que, ao auditar o ciclo de compras e estoques, o auditor detecte que despesas de propaganda foram ativadas no custo das mercadorias. Nessa situação, o registro, na formação dos custos de estoque, provoca, no exercício corrente
->
-> (A) uma redução no capital circulante líquido.
-> <mark style="background:#affad1">(B) uma superavaliação do lucro líquido e do ativo circulante.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) uma subavaliação do lucro líquido e do ativo circulante.</mark>
-> (D) uma redução indevida no valor do custo das vendas (CMV).
-> (E) um aumento no saldo das reservas de lucros a realizar.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > Despesa de propaganda é gasto de **venda**, nunca compõe custo de estoque (CPC 16). Ativá-la no estoque <mark style="background:#fff88f">infla o Ativo Circulante e, por tirar a despesa da DRE, infla também o Lucro Líquido</mark> — mesmo mecanismo da questão anterior (TEC #3883365): despesa capitalizada indevidamente sempre superavalia os dois, nunca subavalia.
-> >
-> > - **(A)** o CCL (AC − PC) sobe, porque o Ativo Circulante subiu — não reduz.
-> > - **(C)** inverte a direção (é super, não subavaliação).
-> > - **(D)** o CMV só seria afetado se as mercadorias já tivessem sido vendidas no período; o enunciado fala em "formação dos custos", ainda não vendidas.
-> > - **(E)** Reserva de Lucros a Realizar não tem relação com erro de capitalização indevida de despesa operacional/comercial — serve para lucro contábil ainda não realizado financeiramente (equivalência patrimonial, ganhos de longo prazo).
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — mesmo trecho grifado na questão anterior.
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai); a despesa de propaganda não aparece · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Reserva de Lucros a Realizar: equivalência patrimonial excluída indevidamente
-> TEC #3883380. Uma companhia aberta, que detém participações em coligadas avaliadas pelo MEP, apurou lucro líquido de R$ 1.000.000, dos quais R$ 400.000 referem-se a ganho por equivalência patrimonial. A administração destinou R$ 300.000 para a reserva de lucros a realizar, alegando que apenas as variações monetárias de ativos de longo prazo (R$ 100.000) compunham o lucro não realizado financeiramente. Nessa situação hipotética, considerando a legislação vigente, o auditor deve concluir que
->
-> <mark style="background:#affad1">(A) a reserva está subavaliada, devendo o ganho de equivalência integrar a parcela de lucros não realizados.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(B) o ajuste de avaliação patrimonial deveria absorver o ganho de equivalência antes da destinação ao PL.</mark>
-> (C) o dividendo obrigatório deve ser reduzido proporcionalmente ao valor total do ganho de equivalência.
-> (D) a reserva legal deve ser calculada apenas sobre o lucro realizado financeiramente, excluindo o MEP.
-> (E) o procedimento está correto, pois o lucro de equivalência é considerado realizado no momento do balanço.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
-> **Obs.:** tive dificuldade de entender essa questão.
->
-> > [!success] ✅ Resposta — A
-> > Pela **Lei nº 6.404/76, art. 197, § 1º, I**, o <mark style="background:#fff88f">ganho de equivalência patrimonial (MEP) é, por definição legal, lucro NÃO realizado financeiramente</mark> — junto com ganhos de ativos de longo prazo. A administração só contou os R$ 100.000 de ativos de longo prazo e esqueceu os R$ 400.000 de MEP: o lucro não realizado correto é R$ 500.000 (400.000 + 100.000), não R$ 300.000. A reserva ficou **subavaliada** em R$ 200.000.
-> >
-> > **Por que essa reserva existe (sua dúvida):** ela serve para a empresa **não ser obrigada a pagar em dinheiro um dividendo sobre lucro que ainda não virou caixa**. O ganho de MEP é só reconhecimento contábil de que a coligada/controlada lucrou — a investidora não recebeu esse valor (só receberia se a investida distribuísse dividendos). Se a lei obrigasse distribuir ~25% desse "lucro de papel", a empresa poderia ter que desembolsar caixa que não tem; a RLR segura essa parcela até ela se realizar de fato.
-> >
-> > - **(B)** Ajuste de Avaliação Patrimonial (AAP) é para ganhos que **ainda não passaram pelo resultado** (ex.: reavaliação a valor justo de certos ativos/passivos). O ganho de MEP **já transitou pela DRE** como receita — não é função do AAP.
-> > - **(C)** a lei não manda "reduzir o dividendo proporcionalmente"; manda destinar o excesso (dividendo obrigatório − lucro realizado) para a RLR.
-> > - **(D)** a Reserva Legal (art. 193, 5% do lucro líquido) incide sobre o **lucro líquido total**, MEP incluso — sem exclusão.
-> > - **(E)** é o contrário: a lei classifica o MEP como não realizado justamente porque o dinheiro ainda não entrou no caixa da investidora.
->
-> > [!quote]- 📜 Texto literal — Lei nº 6.404/76, art. 197, § 1º, I
-> > "(…) considera-se lucro não realizado financeiramente 'o resultado líquido positivo da equivalência patrimonial (art. 248)'."
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Contabilidade Avançada e de Custos#Reserva de Lucros a Realizar (RLR)|Contabilidade Avançada e de Custos › Reserva de Lucros a Realizar (RLR)]] — já traz a fórmula (Lucro Não Realizado = Equivalência Patrimonial positiva + Receitas a Longo Prazo); não deu para grifar porque o trecho está em bloco de código.
-> > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:989` · TEC (comentário da questão), Lei nº 6.404/76, art. 197, § 1º, I
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA 2026) — SPED: validação da ECD via PVA
-> TEC #4023866 (Certo/Errado). A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
->
-> "A validação da ECD é realizada via Programa Validador e Assinador (PVA)."
->
-> <mark style="background:#affad1">Certo</mark> · <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
->
-> **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
-> **Obs.:** não peguei bem a ideia do PVA.
->
-> > [!success] ✅ Resposta — Certo
-> > O TEC não publicou comentário para esta questão. <mark style="background:#fff88f">PVA = Programa Validador e Assinador</mark>: é o software (fornecido pela Receita Federal/UFs) que roda no computador do contribuinte, valida o leiaute do arquivo digital, aplica a assinatura digital e transmite o arquivo à administração tributária — é o "portão de entrada" comum a praticamente todos os módulos do SPED (ECD, ECF, EFD-ICMS/IPI…), cada um com sua versão (PVA-ECD, PVA-EFD…). Sem passar pelo PVA e ser validado, o arquivo não é aceito como escrituração transmitida.
-> >
-> > O cofre confirma esse papel do PVA de forma explícita para a **EFD-ICMS/IPI** ("o PVA-EFD… faz a validação de consistência de leiaute, e também a assinatura digital e o envio do arquivo"); para a **ECD** especificamente essa frase não está registrada no cofre — o mecanismo é o mesmo em todo o SPED, mas fica como ponto sem fonte literal confirmada aqui.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Auditoria › Conceitos de SPED e seus Módulos]] — tabela de módulos (ECD está lá); o papel do PVA na validação está descrito no cofre para a EFD, não está explícito para a ECD.
-> > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:474` (PVA-EFD) · (o ponto "PVA valida a ECD" fica sem fonte confirmada — TEC não trouxe comentário nesta questão)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — nenhuma das 9 provas cobrou o PVA nem a validação da ECD; a Guarulhos Q131 (gab. C, preliminar) trata a ECD como fonte a conciliar com a ECF e as NF-e antes de concluir (nenhuma prevalece automaticamente) e a Guarulhos Manhã Q33 (gab. B, preliminar) liga o SPED à recepção, validação e guarda de livros e a ECD à substituição dos livros em papel · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q131]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
-
-> [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · FCC (SEFAZ MT 2026) — NF-e: validade jurídica depende da autorização de uso
-> TEC #3863286. No curso de procedimento de auditoria fiscal em empresa comercial contribuinte do ICMS, o Auditor Fiscal do Estado do Mato Grosso analisou as aquisições de mercadorias registradas na EFD-ICMS/IPI e confrontou essas informações com as NF-e constantes no Portal Nacional da NF-e. Verificou-se que determinadas mercadorias haviam sido recebidas fisicamente pela empresa e registradas no estoque, mas algumas NF-e correspondentes apresentavam inconsistências formais, enquanto outras não possuíam registro de autorização de uso na base da SEFAZ. Sobre a Nota Fiscal Eletrônica, o Ajuste SINIEF 07/05 dispõe:
->
-> <mark style="background:#affad1">(A) O arquivo digital da NF-e somente pode ser considerado documento fiscal após a concessão de autorização de uso pela administração tributária.</mark>
-> (B) A circulação física da mercadoria é suficiente para convalidar eventual irregularidade formal da NF-e.
-> (C) A simples existência do arquivo XML da NF-e, ainda que sem autorização de uso, é suficiente para caracterizá-la como documento fiscal idôneo.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) A autorização de uso da NF-e implica validação do conteúdo tributário da operação pela administração tributária.</mark>
-> (E) O destinatário não possui responsabilidade quanto à verificação da validade e autenticidade da NF-e recebida.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
-> **Obs.:** não entendi bem essa de depender de autorização de uso pela administração tributária.
->
-> > [!success] ✅ Resposta — A
-> > <mark style="background:#fff88f">O XML da NF-e sozinho não é documento fiscal</mark> — ele só vira documento fiscal válido depois de duas coisas: (1) ser transmitido à administração tributária e (2) essa administração conceder a **Autorização de Uso**. Antes disso é só um arquivo digital sem efeito jurídico-fiscal: é por isso que a lei faz depender de autorização — sem ela, o Fisco não tem como saber que aquela nota existe, é autêntica e é única (a Autorização de Uso é o que identifica a NF-e de forma única no sistema, antes mesmo de o fato gerador ocorrer).
-> >
-> > **(D) é a pegadinha:** a autorização de uso valida só a **forma** (leiaute, assinatura, integridade do arquivo, cadastro do emitente) — ela **não valida o conteúdo tributário** (se a alíquota está certa, se a base de cálculo está certa). Por isso a administração pode autorizar o uso de uma NF-e e, mesmo assim, lançar de ofício um crédito tributário depois sobre a mesma operação: autorizar o uso não é "carimbar como correta".
-> >
-> > - **(B)** a mercadoria circular fisicamente não convalida NF-e com irregularidade formal grave — a nota continua não sendo documento fiscal idôneo se emitida com dolo, fraude, simulação ou erro.
-> > - **(C)** XML sem autorização de uso não tem validade fiscal — é "inexistente" para fins de crédito/estoque.
-> > - **(E)** o destinatário tem, sim, o dever de verificar a validade e autenticidade da NF-e recebida.
->
-> > [!quote]- 📜 Texto literal — Ajuste SINIEF 07/05, cláusula 1ª, § 1º e cláusula 4ª, § 3º
-> > "Considera-se Nota Fiscal Eletrônica - NF-e - o documento emitido e armazenado eletronicamente, de existência apenas digital, (…) cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador."
-> > "§ 3º A concessão da Autorização de Uso: I - é resultado da aplicação de regras formais especificadas no MOC e não implica a convalidação das informações tributárias contidas na NF-e (…)"
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#3. AJUSTE SINIEF Nº 07/2005 — NF-e|Auditoria › Ajuste SINIEF nº 07/2005 — NF-e]] — grifado agora: "só poderá ser utilizado como documento fiscal, após" e "Ter seu uso autorizado por meio de Autorização de Uso da NF-e".
-> > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:597`, `:601` · TEC (comentário da questão), Ajuste SINIEF 07/05
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q17 (gab. E, preliminar) cobrou a NF-e: a certa é a NFA-e (NF-e emitida em sistema da administração tributária) e a alternativa (D) erra a validade jurídica, atribuindo ao Fisco a assinatura digital que é do emitente; a autorização de uso não é a regra decisiva ali · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q17]]
-
-### 27/09
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · FGV (AMAZUL 2026) — Opinião modificada: limitação de escopo relevante mas não generalizada → ressalva
-> Na realização de auditoria independente de uma entidade, ao verificar os saldos a receber de empresas localizadas no exterior, o auditor independente não conseguiu obter evidência apropriada e suficiente de auditoria para fundamentar a sua opinião.
->
-> O auditor concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados.
->
-> Nesse caso o auditor deve emitir, em seu relatório,
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) opinião adversa.</mark>
-> (B) opinião sem ressalva.
-> <mark style="background:#affad1">(C) opinião com ressalva.</mark>
-> (D) opinião personalizada.
-> (E) abstenção de opinião.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C
-> > A modificação de opinião cruza duas variáveis: (1) se o auditor **obteve** ou **não obteve** evidência apropriada e suficiente; (2) se os efeitos são <span class="g-cond">relevantes e generalizados</span> ou <span class="g-cond">relevantes, mas não generalizados</span>. Aqui o auditor **não obteve evidência** (limitação de escopo) e concluiu que o efeito seria <mark style="background:#fff88f">relevante, mas não generalizado</mark> — isso cai exatamente na casa da **opinião com ressalva**.
-> >
-> > - **(A)** opinião adversa exige que o auditor **tenha obtido** evidência suficiente e constatado distorção relevante **e generalizada** — aqui faltou evidência, não houve distorção confirmada.
-> > - **(B)** sem ressalva exigiria evidência suficiente sem achado relevante.
-> > - **(D)** "opinião personalizada" não existe como categoria da NBC TA 700/705.
-> > - **(E)** abstenção de opinião é a saída certa quando a limitação de escopo é relevante **e generalizada** — o enunciado diz que não era generalizada.
-> >
-> > [!example]- 🧩 Quadro — matriz de modificação de opinião (NBC TA 705)
-> > | | Relevante, não generalizado | Relevante e generalizado |
-> > | --- | --- | --- |
-> > | Auditor **não obteve** evidência suficiente (limitação de escopo) | Opinião **com ressalva** | **Abstenção** de opinião |
-> > | Auditor **obteve** evidência e achou distorção | Opinião **com ressalva** | Opinião **adversa** |
-> >
-> > [!tip] 💡 Macete
-> > "Não generalizado" = sempre ressalva, seja por falta de evidência ou por distorção encontrada. "Generalizado" é que decide entre abstenção (faltou evidência) ou adversa (achou distorção).
-> >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Auditoria › Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
-> > **Fonte:** TEC (comentário da questão), NBC TA 705 — Modificações na Opinião do Auditor Independente
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · FCC (SEFAZ SP 2026) — Auditoria de disponibilidades: efeitos de fraudes/erros no caixa
-> Durante os procedimentos de auditoria aplicados pelo auditor fiscal do Estado de São Paulo, podem ser identificadas situações em que se evidenciam a superavaliação ou subavaliação das disponibilidades no ativo circulante.
->
-> Situações verificadas pelo auditor:
-> I. Simulação de cancelamento de vendas de mercadorias efetivamente entregues e recebidas, sem devolução/cancelamento real.
-> II. Pagamento de empréstimos (passivos) não comprovados documentalmente.
-> III. Contração de empréstimos simulados que não existem.
-> IV. Despesas contabilizadas por valor menor do que o efetivamente comprovado.
-> V. Vendas à vista registradas equivocadamente como se fossem a prazo.
->
-> Conclusões a correlacionar (nesta ordem):
-> 1. Créditos em disponibilidades que diminuem também o passivo.
-> 2. Falta de débitos (existentes) em disponibilidades, debitados em outra conta de ativo.
-> 3. Créditos a menor em disponibilidades, que inflam o saldo e reduzem indevidamente a despesa.
-> 4. Créditos irregulares em disponibilidades, que reduzem indevidamente a receita.
-> 5. Débitos irregulares em disponibilidades, que aumentam indevidamente o passivo.
->
-> (A) III – V – I – IV – II.
-> (B) I – IV – V – II – III.
-> <mark style="background:#affad1">(C) II – V – IV – I – III.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) III – V – IV – I – II.</mark>
-> (E) I – V – IV – II – III.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C (II – V – IV – I – III)
-> > <mark style="background:#fff88f">Cada situação tem uma direção fixa de lançamento em disponibilidades</mark>: crédito = saída de caixa, débito = entrada de caixa — e o par mais fácil de confundir é II × III, ambos sobre "empréstimo".
-> >
-> > [!example] 🧩 Quadro — correlação situação × conclusão
-> > | # | Conclusão | Situação | Por quê |
-> > | --- | --- | --- | --- |
-> > | 1ª | Crédito em disponibilidades que diminui o passivo | **II** | Pagou empréstimo sem comprovar — saída de caixa (crédito) fictícia, reduz o passivo |
-> > | 2ª | Falta débito, foi para outro ativo | **V** | Venda à vista lançada como a prazo — debitou "Clientes" em vez de "Caixa" |
-> > | 3ª | Crédito a menor, infla saldo e reduz despesa | **IV** | Despesa lançada a menor — o crédito (saída) também sai a menor, sobra caixa e sobra lucro |
-> > | 4ª | Crédito irregular, reduz receita | **I** | Cancelamento fictício de venda real — estorna receita e credita (tira) caixa que na verdade entrou |
-> > | 5ª | Débito irregular, aumenta passivo | **III** | Empréstimo simulado que não existe — entrada de caixa (débito) fictícia, cria passivo fictício |
-> >
-> > **Onde errei (D → III–V–IV–I–II):** troquei a 1ª e a 5ª posição — coloquei III (empréstimo simulado, entrada de caixa) na 1ª conclusão (que é de saída/crédito) e II (pagamento de empréstimo, saída de caixa) na 5ª (que é de entrada/débito). Inverti o sentido do fluxo de caixa dos dois.
-> >
-> > [!warning] ⚠️ Pegadinha da banca
-> > II (pagar empréstimo não comprovado → crédito, saída) e III (empréstimo simulado → débito, entrada) são o par mais parecido do lote — os dois falam de "empréstimo", mas em direções opostas de caixa. A banca conta com essa troca.
-> >
-> > [!tip] 💡 Macete
-> > **Pagou** empréstimo → **saiu** dinheiro → **crédito** em caixa → passivo **some**. **Pegou** (simulou) empréstimo → **entrou** dinheiro → **débito** em caixa → passivo **aparece**.
-> >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;|Auditoria › Testes em Áreas Específicas das Demonstrações Contábeis]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
-> > **Fonte:** TEC (comentário da questão)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q141 (gab. C), Q144 (gab. E) e Q153 (gab. C), todas preliminares, cobraram passivo fictício, suprimento de sócio sem comprovação (o empréstimo simulado do seu item III) e saldo credor de caixa pela ótica da presunção de omissão de receita (LC 214/2025 art. 335; RIR art. 293), não pela correlação situação × lançamento em disponibilidades, que nenhuma prova cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]] · E a FCC 2026 SEFAZ-GO (Específicos) Q23 (gab. C, preliminar) cobrou a auditoria do ativo circulante pela evidência de fonte externa independente (circularização bancária) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA 2026) — SPED: microempresários não são "usuários" do sistema (art. 2º, Decreto 6.022/2007)
-> A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
->
-> "Os microempresários e os pequenos empresários são usuários do SPED."
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
-> <mark style="background:#affad1">(B) Errado</mark>
->
-> **Marquei:** 🟥 Certo (A) · **Gabarito:** 🟩 Errado (B)
->
-> > [!success] ✅ Resposta — Errado
-> > O TEC não publicou comentário para esta questão. O art. 2º do Decreto 6.022/2007 traz uma <mark style="background:#fff88f">lista fechada de "usuários" do SPED</mark>: a Receita Federal, as administrações tributárias de Estados/DF/Municípios (via convênio) e órgãos federais com competência de regulação/fiscalização de empresários e PJ. Microempresários e pequenos empresários (como qualquer empresário/PJ) são o **objeto** da escrituração unificada pelo SPED, não os "usuários" no sentido legal do Decreto — essa é a mesma troca de sujeito já registrada em [[#🎯 Mapeamento de Pontos Cegos]].
-> >
-> > [!quote]- 📜 Texto literal — art. 2º, Decreto nº 6.022/2007 (via cofre)
-> > "Usuários do SPED: Secretaria da Receita Federal do Ministério da Fazenda; administrações tributárias dos Estados, do Distrito Federal e dos Municípios, mediante convênio celebrado com a Secretaria da Receita Federal; órgãos e entidades da administração pública federal direta e indireta que tenham atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas, inclusive imunes ou isentas."
-> >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007|Auditoria › Decreto nº 6.022/2007]] — já traz a lista fechada de usuários; não grifado com `<mark>`, não mexi na nota agora.
-> > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:326`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (SPED/EFD), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q20 (gab. B, preliminar) cobrou o conteúdo da EFD-ICMS/IPI no SPED (entradas, saídas e estoques), não o conceito de "usuário" do art. 2º do Decreto 6.022/2007 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q20]]
-
-### 29/09
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista Legislativo ALMS, 2026) #3952163 — Confrontar demonstrações com os registros contábeis é procedimento substantivo (NBC TA 330)
-> Quando o auditor confronta ou concilia as informações nas demonstrações contábeis com os registros contábeis que as suportam, está realizando
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">revisão analítica.</mark>
-> (B) recálculos.
-> (C) procedimentos analíticos.
-> (D) <mark style="background:#affad1">procedimentos substantivos.</mark>
-> (E) circularização.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > Na NBC TA 330, os <mark style="background:#fff88f">procedimentos substantivos</mark> do <span class="g-cond">processo de encerramento</span> das demonstrações incluem **confrontar ou conciliar** as demonstrações com os registros contábeis que as suportam, além de examinar lançamentos de diário relevantes e outros ajustes. É <span class="g-cond">obrigatório</span>, qualquer que seja o risco avaliado.
-> > 
-> > **(A)/(C)** revisão e procedimentos analíticos estudam índices e relações para achar flutuações atípicas, não conciliam saldo com livro. **(B)** recálculo é conferir a exatidão matemática. **(E)** circularização é resposta por escrito de terceiro.
->
-> > [!example]- 🧩 Quadro
-> > | Procedimento | O que faz |
-> > | --- | --- |
-> > | Substantivo (gênero) | detecta distorção relevante nas afirmações: testes de detalhes + analíticos substantivos |
-> > | Conciliar demonstrações × registros | teste de detalhes do encerramento: substantivo |
-> > | Analítico / revisão analítica | índices e relações plausíveis, atrás de flutuações |
-> > | Recálculo | exatidão matemática |
-> > | Circularização | confirmação externa, escrita, de terceiro |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Três termos parecem "conferir números" (analítico, recálculo, conciliação); o verbo do enunciado é **confrontar/conciliar com os registros**, que é teste de detalhes, logo substantivo.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;|Testes e Procedimentos em Auditoria]] — o cofre já traz o item 18 (substantivos obrigatórios) e a definição de procedimento substantivo (`:244`, `:248`); a regra do **encerramento** (conciliar com os registros) **não está no cofre**, nada foi grifado.
-> > **Fonte:** comentário do TEC (NBC TA 330) · cofre `MATERIAS/P1 - Auditoria.md:244-248`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q76 (gab. C, preliminar) cobrou a NBC TA 501: a certa inclui a "reconciliação entre informações contábeis, fiscais e operacionais" como evidência sobre estoques; esta cobra a classificação do confronto como procedimento substantivo (NBC TA 330) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q76]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (Auditor Fiscal SEFAZ RN, 2026) #3883352 — Risco de amostragem × risco não resultante da amostragem (NBC TA 530)
-> A amostragem é considerada essencial para a realização de auditorias que envolvam grande volume de dados. Por envolver a aplicação de procedimentos de auditoria em menos de 100% dos itens da população relevante, o procedimento implica risco de amostragem. Assinale a opção em que a situação descrita decorre do risco de amostragem em auditoria.
->
-> (A) <mark style="background:#affad1">identificação de distorção relevante no teste de detalhe, quando, de fato, ela não existe</mark>
-> (B) interpretação equivocada da evidência de auditoria
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">não reconhecimento de um desvio ou de uma distorção</mark>
-> (D) planejamento inadequado dos procedimentos de auditoria
-> (E) utilização de procedimentos de auditoria inapropriados
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A
-> > <mark style="background:#fff88f">Risco de amostragem</mark> é a chance de a **amostra** não representar a população e levar a conclusão errada. Achar distorção relevante na amostra que não existe na população é o risco de <span class="g-cond">rejeição incorreta</span> (afeta a **eficiência**: trabalho extra).
-> > 
-> > **(B)**, **(C)**, **(D)** e **(E)** são falhas do auditor (interpretar mal a evidência, <span class="g-cond">não reconhecer</span> o desvio ou distorção que está no item examinado, planejar mal, usar procedimento inapropriado): risco **não resultante da amostragem**.
->
-> > [!example]- 🧩 Quadro
-> > | Efeito | Teste de controles | Teste de detalhes |
-> > | --- | --- | --- |
-> > | **Eficácia** (auditor confia demais) | acha o controle **mais** eficaz do que é | **não** acha a distorção da população na amostra |
-> > | **Eficiência** (auditor desconfia demais) | acha o controle **menos** eficaz do que é | **acha** distorção na amostra que não existe na população |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > "Não reconhecer um desvio" parece o erro clássico de amostra que deixou passar o problema, mas na NBC TA 530 é exemplo de **risco não resultante da amostragem**: o desvio estava no item examinado e o auditor não o viu. Risco de amostragem é a amostra "enganando" o auditor.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Amostragem em Auditoria;|Amostragem em Auditoria]] — o cofre só cobre a avaliação da taxa esperada de desvio (A7); risco de amostragem × não amostragem **não está no cofre** (entrou pelo comentário do TEC), nada foi grifado.
-> > **Fonte:** comentário do TEC (NBC TA 530, A1) · cofre `MATERIAS/P1 - Auditoria.md:323`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q77 (gab. B, preliminar) cobrou o conceito de risco de amostragem (NBC TA 530): a conclusão pela amostra diferir da que viria com toda a população; a (E) o troca por "deixar de aplicar testes substantivos" · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q77]] · E a FCC 2026 SEFAZ-GO (Específicos) Q19 (gab. C, preliminar) cobrou outro ângulo da amostragem: a seleção por julgamento profissional (amostragem não estatística), sem tratar do risco de amostragem · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q19]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Administrativo FunSaúde CE, 2021) #1806342 — Continuidade: condição operacional × financeira (NBC TA 570)
-> Na execução de procedimentos de avaliação de risco, o auditor deve verificar se existem eventos ou condições que possam levantar dúvida significativa quanto à capacidade de continuidade operacional da entidade.
->
-> Assinale a opção que indica as condições operacionais que, individual ou coletivamente, podem levantar dúvida significativa quanto à capacidade da entidade de manter sua continuidade operacional.
->
-> (A) Indicativos de retirada de suporte financeiro por credores.
-> (B) Fluxos de caixa operacionais negativos indicados por demonstrações contábeis históricas ou prospectivas.
-> (C) <mark style="background:#affad1">Intenções da administração de liquidar a entidade.</mark>
-> (D) Mudança nas condições de pagamento a fornecedores, de a prazo para pagamento à vista.
-> (E) <mark style="background:rgba(163, 67, 31, 0.2)">Incapacidade de obter financiamento para o desenvolvimento de novos produtos essenciais ou outros investimentos essenciais.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C
-> > A NBC TA 570 separa os indicadores em grupos. <mark style="background:#fff88f">Intenções da administração de liquidar a entidade ou cessar as operações</mark> está no grupo <span class="g-comp">operacional</span>. As alternativas (A), (B), (D) e (E) constam do grupo <span class="g-comp">financeiro</span>.
->
-> > [!example]- 🧩 Quadro
-> > | Grupo | Exemplos |
-> > | --- | --- |
-> > | Financeiro | PL ou capital circulante líquido negativo; empréstimos vencendo sem renovação; retirada de suporte por credores; fluxo de caixa operacional negativo; índices adversos; prejuízos; atraso ou suspensão de dividendos; incapacidade de pagar credores ou cumprir contratos; **pagamento a fornecedores de prazo para à vista**; **incapacidade de financiar novos produtos/investimentos essenciais** |
-> > | Operacional | **intenção de liquidar ou cessar**; perda de pessoal-chave; perda de mercado, cliente, franquia, licença ou fornecedor importante; dificuldades trabalhistas; escassez de suprimentos; concorrente altamente competitivo |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado pede as condições **operacionais** e quatro alternativas são financeiras que parecem operacionais (financiamento de novos produtos, pagamento à vista). O par de identificação: dinheiro/crédito → financeiro; pessoas, mercado, suprimentos, decisão de encerrar → operacional.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;|Continuidade Normal das Atividades da Entidade]] — heading **sem conteúdo** (`:749`); a lista da NBC TA 570 **não está no cofre**, nada foi grifado.
-> > **Fonte:** comentário do TEC (NBC TA 570, indicadores financeiros e operacionais) · cofre `MATERIAS/P1 - Auditoria.md:749`
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Cadastro Nacional de Auditores Independentes CFC, 2026) #3976540 — Sem segurança razoável, ressalva insuficiente e sem renúncia: abster-se (NBC TA 200 R1)
-> Ao realizar a auditoria de uma entidade, um auditor independente constatou que não era possível obter segurança razoável. Além disso, considerou a opinião com ressalva em seu relatório insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis. Ainda, a renúncia do trabalho não era possível, de acordo com a regulamentação.
->
-> De acordo com a NBC TA 200 (R1) – OBJETIVOS GERAIS DO AUDITOR INDEPENDENTE E A CONDUÇÃO DA AUDITORIA EM CONFORMIDADE COM NORMAS DE AUDITORIA, nesse caso, o auditor deve
->
-> (A) <mark style="background:#affad1">abster-se de emitir a sua opinião.</mark>
-> (B) acrescentar uma ênfase em seu relatório.
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">emitir um relatório com opinião adversa.</mark>
-> (D) repetir a opinião emitida no período anterior.
-> (E) assumir a responsabilidade pela situação da entidade.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A
-> > NBC TA 200 (R1), item 12: quando <span class="g-cond">não é possível obter segurança razoável</span> e a ressalva é insuficiente, o auditor <mark style="background:#fff88f">abstém-se de emitir opinião</mark> ou renuncia ao trabalho, se a renúncia for possível. O enunciado exclui a renúncia, então resta a abstenção.
-> > 
-> > **(C)** opinião adversa pressupõe que o auditor **obteve** evidência e concluiu que as distorções são relevantes e generalizadas; aqui o problema é **não conseguir** evidência. **(B)** ênfase só destaca assunto já divulgado nas demonstrações (NBC TA 706). **(D)** repetir opinião ignora o período corrente. **(E)** o auditor não assume responsabilidade pela entidade.
->
-> > [!example]- 🧩 Quadro — NBC TA 705
-> > | Opinião | Base | Efeitos |
-> > | --- | --- | --- |
-> > | Com ressalva | distorção **ou** impossibilidade de obter evidência | relevantes, **não generalizados** |
-> > | Adversa | **obteve** evidência e há distorções | relevantes **e generalizados** |
-> > | Abstenção | **não obteve** evidência | possíveis efeitos relevantes **e generalizados** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > "Modificação grave" leva a marcar adversa. A chave é a **origem**: distorção comprovada (evidência obtida) → adversa; limitação de alcance (evidência não obtida) → abstenção.
->
-> > [!tip] 💡 Macete
-> > Obteve evidência e está tudo errado → **adversa**; não conseguiu evidência e o efeito seria generalizado → **abstenção**.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading **sem conteúdo** (`:337`); a NBC TA 705 **não está no cofre**. O item 11 da NBC TA 200 está em `:60`, mas o item 12 não.
-> > **Fonte:** comentário do TEC (NBC TA 200 R1, item 12; NBC TA 705; NBC TA 706) · cofre `MATERIAS/P1 - Auditoria.md:337`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q80 (gab. E, preliminar) cobrou o outro lado (NBC TA 700): opinião não modificada quando as demonstrações estão adequadas, com abstenção e "impossibilidade de auditoria" como distratores sem base · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Judiciário TRT 24ª Região, 2025) #3395889 — Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13)
-> Um auditor independente foi nomeado para auditar as demonstrações contábeis de uma entidade do setor público.
->
-> No entanto, o auditor não conseguiu obter evidência de auditoria apropriada e suficiente. Além disso, ele concluiu que possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes e generalizados, de modo que uma ressalva na opinião seria inadequada para comunicar a gravidade da situação.
->
-> Não é possível ao auditor renunciar ao trabalho de auditoria antes da emissão do seu relatório.
->
-> Nesse caso, ele deve
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">emitir um relatório com opinião adversa.</mark>
-> (B) destacar o fato em um parágrafo de ênfase.
-> (C) destacar o fato em um parágrafo de Outros Assuntos.
-> (D) emitir o seu relatório com atraso, após o prazo acordado.
-> (E) <mark style="background:#affad1">abster-se de expressar uma opinião sobre as demonstrações contábeis.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > NBC TA 705, item 13(b): sem evidência apropriada e suficiente e com possíveis efeitos <span class="g-cond">relevantes e generalizados</span>, o auditor deve (i) renunciar, se praticável e possível, ou (ii) se a renúncia não for possível, <mark style="background:#fff88f">abster-se de expressar opinião</mark>.
-> > 
-> > **(A)** adversa exige evidência **obtida** (item 8). **(B)** ênfase é para assunto **apropriadamente divulgado** nas demonstrações. **(C)** Outros Assuntos é para assunto **não divulgado** relevante para entender a auditoria ou o relatório. **(D)** atrasar o relatório não é solução prevista.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Mesmo cruzamento da questão #3976540 (CFC): adversa × abstenção. Aqui o gatilho é explícito, "não conseguiu obter evidência", e a adversa exige o contrário.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading **sem conteúdo** (`:337`); NBC TA 705 e NBC TA 706 **não estão no cofre**, nada foi grifado.
-> > **Fonte:** comentário do TEC (NBC TA 705, itens 8 e 13; NBC TA 706, item 7) · cofre `MATERIAS/P1 - Auditoria.md:337`
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Técnico Legislativo ALEP, 2024) #2893655 — Indicadores de deficiência significativa do controle interno (NBC TA 265, A7)
-> Em relação aos indicadores de deficiência significativa do controle interno, analise as afirmações a seguir:
->
-> I. Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
-> II. Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade.
-> III. Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude.
->
-> De acordo com a NBC TA 265 – Comunicação de Deficiências de Controle Interno, os indicadores de deficiência significativa do controle interno incluem o que se afirma em
->
-> (A) I, somente.
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, somente.</mark>
-> (C) I e III, somente.
-> (D) II e III, somente.
-> (E) <mark style="background:#affad1">I, II e III.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; <mark style="background:#fff88f">distorção detectada pelo auditor</mark> que o controle interno não preveniu nem corrigiu; e <span class="g-cond">reapresentação de demonstrações</span> anteriores para corrigir distorção relevante por erro ou fraude.
-> > 
-> > Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Item III soa como consequência e não como sinal, mas está na lista. Item longo que copia a norma tende a ser literal.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Controle Interno da Entidade Auditada;|Controle Interno da Entidade Auditada]] — heading **sem conteúdo** (`:738`); a NBC TA 265 **não está no cofre**, nada foi grifado.
-> > **Fonte:** comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 04/10
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista Legislativo ALMS, 2026) #3930472 — Montagem do arquivo final: prazo de 60 dias (NBC TA 230)
-> Sobre a montagem da documentação de auditoria, é correto afirmar que:
+> [!calendar]- 📅 04/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista Legislativo ALMS, 2026) #3930472 — Montagem do arquivo final: prazo de 60 dias (NBC TA 230)
+> > Sobre a montagem da documentação de auditoria, é correto afirmar que:
+> >
+> > (A) após a montagem do arquivo final de auditoria ter sido completada, o auditor pode descartar a documentação de auditoria de natureza administrativa antes do fim do período de guarda.
+> > (B) o período de retenção para trabalhos de auditoria geralmente não é inferior a 10 anos a contar da data do relatório do auditor.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a conclusão da montagem do arquivo final de auditoria após a data do relatório do auditor envolve a execução de novos procedimentos de auditoria e novas conclusões.</mark>
+> > (D) <mark style="background:#affad1">um limite de tempo apropriado para concluir a montagem do arquivo final de auditoria geralmente não ultrapassa 60 dias após a data do relatório do auditor.</mark>
+> > (E) a documentação de auditoria elaborada após a execução do trabalho de auditoria tende a ser mais precisa do que aquela elaborada quando o trabalho é executado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A <mark style="background:#fff88f">montagem do arquivo final</mark> deve ser concluída em prazo apropriado que <span class="g-prazo">geralmente não ultrapassa 60 dias</span> após a data do relatório do auditor (**NBC TA 230 (R1)**, combinada com a **NBC PA 01**, segundo o comentário do TEC).
+> > > 
+> > > **(A)** depois de completo o arquivo, o auditor <span class="g-cond">não descarta</span> documentação de nenhuma natureza antes do fim do período de retenção. **(B)** a retenção geralmente <span class="g-cond">não é inferior a</span> <span class="g-prazo">5 anos</span>, não 10. **(C)** a montagem é processo <span class="g-cond">puramente administrativo</span>: não envolve novos procedimentos nem novas conclusões. **(E)** documentação feita muito depois tende a ser **menos** precisa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fase | Prazo | Pode | Não pode |
+> > > | --- | --- | --- | --- |
+> > > | Data do relatório | marco do fim dos testes | — | — |
+> > > | Montagem do arquivo final | até <span class="g-prazo">60 dias</span> após o relatório | descartar documentação superada; índices, referências cruzadas, checklists | novos testes ou novas conclusões |
+> > > | Retenção | mínimo geral de <span class="g-prazo">5 anos</span> do relatório | acrescentar ou modificar, documentando razões, quem e quando | descartar ou apagar qualquer papel de trabalho |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada alternativa troca um dado: o descarte (A) vale **durante** a montagem, não depois dela; a retenção (B) sobe de 5 para 10 anos; a montagem (C) vira "execução de novos procedimentos"; a precisão (E) inverte, pois a documentação tardia é menos precisa.
+> >
+> > > [!tip] 💡 Macete
+> > > 60 dias para fechar a pasta, 5 anos para guardá-la.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Documentação de Auditoria/Papéis de Trabalho.|Documentação de Auditoria/Papéis de Trabalho]] — o heading traz o item 8 da NBC TA 230 (suficiência da documentação), mas **não tem** o prazo de montagem nem o de retenção; nada foi grifado.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:134`
 >
-> (A) após a montagem do arquivo final de auditoria ter sido completada, o auditor pode descartar a documentação de auditoria de natureza administrativa antes do fim do período de guarda.
-> (B) o período de retenção para trabalhos de auditoria geralmente não é inferior a 10 anos a contar da data do relatório do auditor.
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">a conclusão da montagem do arquivo final de auditoria após a data do relatório do auditor envolve a execução de novos procedimentos de auditoria e novas conclusões.</mark>
-> (D) <mark style="background:#affad1">um limite de tempo apropriado para concluir a montagem do arquivo final de auditoria geralmente não ultrapassa 60 dias após a data do relatório do auditor.</mark>
-> (E) a documentação de auditoria elaborada após a execução do trabalho de auditoria tende a ser mais precisa do que aquela elaborada quando o trabalho é executado.
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA, 2026) #4023891 — ECD: mapeamento para as contas referenciais
+> > A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
+> >
+> > O mapeamento das contas contábeis da entidade para as contas referenciais da ECD deve ser realizado apenas em relação às contas analíticas.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > O gabarito confirma a afirmativa como escrita: o mapeamento para as contas referenciais da ECD vale <mark style="background:#fff88f">apenas para as contas analíticas</mark>. O TEC não publicou comentário e o cofre não trata de plano de contas referencial; a regra está deduzida do gabarito (sem fonte confirmada).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — o heading cobre obrigados, dispensados, prazo e efeitos da ECD, mas **não** o mapeamento para contas referenciais nem a distinção analítica × sintética; nada foi grifado. Fica para absorver por `/triar-inbox` ou `/absorver-pdf` quando houver fonte.
+> > > **Fonte:** gabarito do TEC (sem comentário) · cofre `MATERIAS/P1 - Auditoria.md:1444` · (sem fonte confirmada)
 >
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > A <mark style="background:#fff88f">montagem do arquivo final</mark> deve ser concluída em prazo apropriado que <span class="g-prazo">geralmente não ultrapassa 60 dias</span> após a data do relatório do auditor (**NBC TA 230 (R1)**, combinada com a **NBC PA 01**, segundo o comentário do TEC).
-> > 
-> > **(A)** depois de completo o arquivo, o auditor <span class="g-cond">não descarta</span> documentação de nenhuma natureza antes do fim do período de retenção. **(B)** a retenção geralmente <span class="g-cond">não é inferior a</span> <span class="g-prazo">5 anos</span>, não 10. **(C)** a montagem é processo <span class="g-cond">puramente administrativo</span>: não envolve novos procedimentos nem novas conclusões. **(E)** documentação feita muito depois tende a ser **menos** precisa.
->
-> > [!example]- 🧩 Quadro
-> > | Fase | Prazo | Pode | Não pode |
-> > | --- | --- | --- | --- |
-> > | Data do relatório | marco do fim dos testes | — | — |
-> > | Montagem do arquivo final | até <span class="g-prazo">60 dias</span> após o relatório | descartar documentação superada; índices, referências cruzadas, checklists | novos testes ou novas conclusões |
-> > | Retenção | mínimo geral de <span class="g-prazo">5 anos</span> do relatório | acrescentar ou modificar, documentando razões, quem e quando | descartar ou apagar qualquer papel de trabalho |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Cada alternativa troca um dado: o descarte (A) vale **durante** a montagem, não depois dela; a retenção (B) sobe de 5 para 10 anos; a montagem (C) vira "execução de novos procedimentos"; a precisão (E) inverte, pois a documentação tardia é menos precisa.
->
-> > [!tip] 💡 Macete
-> > 60 dias para fechar a pasta, 5 anos para guardá-la.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#- Documentação de Auditoria/Papéis de Trabalho.|Documentação de Auditoria/Papéis de Trabalho]] — o heading traz o item 8 da NBC TA 230 (suficiência da documentação), mas **não tem** o prazo de montagem nem o de retenção; nada foi grifado.
-> > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:134`
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (FUNPRESP-EXE, 2025) #3293587 — ECD: órgãos públicos, autarquias e fundações não apresentam
+> > Acerca de retenção tributária e obrigações fiscais acessórias, julgue o item a seguir, considerando a legislação pertinente em vigor.
+> >
+> > Os órgãos públicos, as autarquias e as fundações públicas devem apresentar a escrituração contábil digital (ECD).
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > A ECD é obrigação acessória do SPED (**Decreto 6.022/2007**), e os <mark style="background:#fff88f">órgãos públicos não estão na lista de obrigados</mark>: seguem regras contábeis do setor público (**Lei 4.320/64** e MCASP). Na **IN RFB 2.003/2021, art. 3º, § 1º**, que o cofre registra, <span class="g-cond">órgãos públicos</span> estão entre os **dispensados**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Quem | Fonte no cofre |
+> > > | --- | --- | --- |
+> > > | Obrigadas (art. 3º) | pessoas jurídicas, inclusive equiparadas e imunes/isentas, obrigadas a manter escrituração contábil pela legislação comercial | IN RFB 2.003/2021 |
+> > > | Dispensadas (art. 3º, § 1º) | Simples Nacional; **órgãos públicos**; inativas; imunes/isentas com receita anual abaixo de <span class="g-num">R$ 4,8 milhões</span>; lucro presumido com Livro Caixa; Itaipu Binacional | IN RFB 2.003/2021 |
+> > > | ECF, dispensa (§ 1º, II) | órgãos públicos, autarquias e fundações públicas | ECF, art. 1º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item inverte a dispensa: apresenta como obrigados os mesmos entes que as normas dispensam. Para a ECF a dispensa cita expressamente "órgãos públicos, autarquias e fundações públicas"; para a ECD, o cofre lista "órgãos públicos".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — "Órgãos públicos" já estava na lista de dispensados (art. 3º, § 1º); **grifado agora** (linha 1454).
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:1454`
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA, 2026) #4023891 — ECD: mapeamento para as contas referenciais
-> A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
->
-> O mapeamento das contas contábeis da entidade para as contas referenciais da ECD deve ser realizado apenas em relação às contas analíticas.
->
-> (A) <mark style="background:#affad1">Certo</mark>
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
->
-> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
->
-> > [!success] ✅ Resposta — Certo
-> > O gabarito confirma a afirmativa como escrita: o mapeamento para as contas referenciais da ECD vale <mark style="background:#fff88f">apenas para as contas analíticas</mark>. O TEC não publicou comentário e o cofre não trata de plano de contas referencial; a regra está deduzida do gabarito (sem fonte confirmada).
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — o heading cobre obrigados, dispensados, prazo e efeitos da ECD, mas **não** o mapeamento para contas referenciais nem a distinção analítica × sintética; nada foi grifado. Fica para absorver por `/triar-inbox` ou `/absorver-pdf` quando houver fonte.
-> > **Fonte:** gabarito do TEC (sem comentário) · cofre `MATERIAS/P1 - Auditoria.md:1444` · (sem fonte confirmada)
+### 29/09
 
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (FUNPRESP-EXE, 2025) #3293587 — ECD: órgãos públicos, autarquias e fundações não apresentam
-> Acerca de retenção tributária e obrigações fiscais acessórias, julgue o item a seguir, considerando a legislação pertinente em vigor.
+> [!calendar]- 📅 29/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FCC (Analista Legislativo ALMS, 2026) #3952163 — Confrontar demonstrações com os registros contábeis é procedimento substantivo (NBC TA 330)
+> > Quando o auditor confronta ou concilia as informações nas demonstrações contábeis com os registros contábeis que as suportam, está realizando
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">revisão analítica.</mark>
+> > (B) recálculos.
+> > (C) procedimentos analíticos.
+> > (D) <mark style="background:#affad1">procedimentos substantivos.</mark>
+> > (E) circularização.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na NBC TA 330, os <mark style="background:#fff88f">procedimentos substantivos</mark> do <span class="g-cond">processo de encerramento</span> das demonstrações incluem **confrontar ou conciliar** as demonstrações com os registros contábeis que as suportam, além de examinar lançamentos de diário relevantes e outros ajustes. É <span class="g-cond">obrigatório</span>, qualquer que seja o risco avaliado.
+> > > 
+> > > **(A)/(C)** revisão e procedimentos analíticos estudam índices e relações para achar flutuações atípicas, não conciliam saldo com livro. **(B)** recálculo é conferir a exatidão matemática. **(E)** circularização é resposta por escrito de terceiro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Procedimento | O que faz |
+> > > | --- | --- |
+> > > | Substantivo (gênero) | detecta distorção relevante nas afirmações: testes de detalhes + analíticos substantivos |
+> > > | Conciliar demonstrações × registros | teste de detalhes do encerramento: substantivo |
+> > > | Analítico / revisão analítica | índices e relações plausíveis, atrás de flutuações |
+> > > | Recálculo | exatidão matemática |
+> > > | Circularização | confirmação externa, escrita, de terceiro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três termos parecem "conferir números" (analítico, recálculo, conciliação); o verbo do enunciado é **confrontar/conciliar com os registros**, que é teste de detalhes, logo substantivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;|Testes e Procedimentos em Auditoria]] — o cofre já traz o item 18 (substantivos obrigatórios) e a definição de procedimento substantivo (`:244`, `:248`); a regra do **encerramento** (conciliar com os registros) **não está no cofre**, nada foi grifado.
+> > > **Fonte:** comentário do TEC (NBC TA 330) · cofre `MATERIAS/P1 - Auditoria.md:244-248`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q76 (gab. C, preliminar) cobrou a NBC TA 501: a certa inclui a "reconciliação entre informações contábeis, fiscais e operacionais" como evidência sobre estoques; esta cobra a classificação do confronto como procedimento substantivo (NBC TA 330) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q76]]
 >
-> Os órgãos públicos, as autarquias e as fundações públicas devem apresentar a escrituração contábil digital (ECD).
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (Auditor Fiscal SEFAZ RN, 2026) #3883352 — Risco de amostragem × risco não resultante da amostragem (NBC TA 530)
+> > A amostragem é considerada essencial para a realização de auditorias que envolvam grande volume de dados. Por envolver a aplicação de procedimentos de auditoria em menos de 100% dos itens da população relevante, o procedimento implica risco de amostragem. Assinale a opção em que a situação descrita decorre do risco de amostragem em auditoria.
+> >
+> > (A) <mark style="background:#affad1">identificação de distorção relevante no teste de detalhe, quando, de fato, ela não existe</mark>
+> > (B) interpretação equivocada da evidência de auditoria
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não reconhecimento de um desvio ou de uma distorção</mark>
+> > (D) planejamento inadequado dos procedimentos de auditoria
+> > (E) utilização de procedimentos de auditoria inapropriados
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">Risco de amostragem</mark> é a chance de a **amostra** não representar a população e levar a conclusão errada. Achar distorção relevante na amostra que não existe na população é o risco de <span class="g-cond">rejeição incorreta</span> (afeta a **eficiência**: trabalho extra).
+> > > 
+> > > **(B)**, **(C)**, **(D)** e **(E)** são falhas do auditor (interpretar mal a evidência, <span class="g-cond">não reconhecer</span> o desvio ou distorção que está no item examinado, planejar mal, usar procedimento inapropriado): risco **não resultante da amostragem**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Efeito | Teste de controles | Teste de detalhes |
+> > > | --- | --- | --- |
+> > > | **Eficácia** (auditor confia demais) | acha o controle **mais** eficaz do que é | **não** acha a distorção da população na amostra |
+> > > | **Eficiência** (auditor desconfia demais) | acha o controle **menos** eficaz do que é | **acha** distorção na amostra que não existe na população |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não reconhecer um desvio" parece o erro clássico de amostra que deixou passar o problema, mas na NBC TA 530 é exemplo de **risco não resultante da amostragem**: o desvio estava no item examinado e o auditor não o viu. Risco de amostragem é a amostra "enganando" o auditor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;|Amostragem em Auditoria]] — o cofre só cobre a avaliação da taxa esperada de desvio (A7); risco de amostragem × não amostragem **não está no cofre** (entrou pelo comentário do TEC), nada foi grifado.
+> > > **Fonte:** comentário do TEC (NBC TA 530, A1) · cofre `MATERIAS/P1 - Auditoria.md:323`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — FCC 2026 SEFAZ-CE (Gerais) Q77 (gab. B, preliminar) cobrou o conceito de risco de amostragem (NBC TA 530): a conclusão pela amostra diferir da que viria com toda a população; a (E) o troca por "deixar de aplicar testes substantivos" · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q77]] · E a FCC 2026 SEFAZ-GO (Específicos) Q19 (gab. C, preliminar) cobrou outro ângulo da amostragem: a seleção por julgamento profissional (amostragem não estatística), sem tratar do risco de amostragem · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q19]]
 >
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
-> (B) <mark style="background:#affad1">Errado</mark>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Administrativo FunSaúde CE, 2021) #1806342 — Continuidade: condição operacional × financeira (NBC TA 570)
+> > Na execução de procedimentos de avaliação de risco, o auditor deve verificar se existem eventos ou condições que possam levantar dúvida significativa quanto à capacidade de continuidade operacional da entidade.
+> >
+> > Assinale a opção que indica as condições operacionais que, individual ou coletivamente, podem levantar dúvida significativa quanto à capacidade da entidade de manter sua continuidade operacional.
+> >
+> > (A) Indicativos de retirada de suporte financeiro por credores.
+> > (B) Fluxos de caixa operacionais negativos indicados por demonstrações contábeis históricas ou prospectivas.
+> > (C) <mark style="background:#affad1">Intenções da administração de liquidar a entidade.</mark>
+> > (D) Mudança nas condições de pagamento a fornecedores, de a prazo para pagamento à vista.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Incapacidade de obter financiamento para o desenvolvimento de novos produtos essenciais ou outros investimentos essenciais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A NBC TA 570 separa os indicadores em grupos. <mark style="background:#fff88f">Intenções da administração de liquidar a entidade ou cessar as operações</mark> está no grupo <span class="g-comp">operacional</span>. As alternativas (A), (B), (D) e (E) constam do grupo <span class="g-comp">financeiro</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grupo | Exemplos |
+> > > | --- | --- |
+> > > | Financeiro | PL ou capital circulante líquido negativo; empréstimos vencendo sem renovação; retirada de suporte por credores; fluxo de caixa operacional negativo; índices adversos; prejuízos; atraso ou suspensão de dividendos; incapacidade de pagar credores ou cumprir contratos; **pagamento a fornecedores de prazo para à vista**; **incapacidade de financiar novos produtos/investimentos essenciais** |
+> > > | Operacional | **intenção de liquidar ou cessar**; perda de pessoal-chave; perda de mercado, cliente, franquia, licença ou fornecedor importante; dificuldades trabalhistas; escassez de suprimentos; concorrente altamente competitivo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede as condições **operacionais** e quatro alternativas são financeiras que parecem operacionais (financiamento de novos produtos, pagamento à vista). O par de identificação: dinheiro/crédito → financeiro; pessoas, mercado, suprimentos, decisão de encerrar → operacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;|Continuidade Normal das Atividades da Entidade]] — heading **sem conteúdo** (`:749`); a lista da NBC TA 570 **não está no cofre**, nada foi grifado.
+> > > **Fonte:** comentário do TEC (NBC TA 570, indicadores financeiros e operacionais) · cofre `MATERIAS/P1 - Auditoria.md:749`
 >
-> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Cadastro Nacional de Auditores Independentes CFC, 2026) #3976540 — Sem segurança razoável, ressalva insuficiente e sem renúncia: abster-se (NBC TA 200 R1)
+> > Ao realizar a auditoria de uma entidade, um auditor independente constatou que não era possível obter segurança razoável. Além disso, considerou a opinião com ressalva em seu relatório insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis. Ainda, a renúncia do trabalho não era possível, de acordo com a regulamentação.
+> >
+> > De acordo com a NBC TA 200 (R1) – OBJETIVOS GERAIS DO AUDITOR INDEPENDENTE E A CONDUÇÃO DA AUDITORIA EM CONFORMIDADE COM NORMAS DE AUDITORIA, nesse caso, o auditor deve
+> >
+> > (A) <mark style="background:#affad1">abster-se de emitir a sua opinião.</mark>
+> > (B) acrescentar uma ênfase em seu relatório.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">emitir um relatório com opinião adversa.</mark>
+> > (D) repetir a opinião emitida no período anterior.
+> > (E) assumir a responsabilidade pela situação da entidade.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > NBC TA 200 (R1), item 12: quando <span class="g-cond">não é possível obter segurança razoável</span> e a ressalva é insuficiente, o auditor <mark style="background:#fff88f">abstém-se de emitir opinião</mark> ou renuncia ao trabalho, se a renúncia for possível. O enunciado exclui a renúncia, então resta a abstenção.
+> > > 
+> > > **(C)** opinião adversa pressupõe que o auditor **obteve** evidência e concluiu que as distorções são relevantes e generalizadas; aqui o problema é **não conseguir** evidência. **(B)** ênfase só destaca assunto já divulgado nas demonstrações (NBC TA 706). **(D)** repetir opinião ignora o período corrente. **(E)** o auditor não assume responsabilidade pela entidade.
+> >
+> > > [!example]- 🧩 Quadro — NBC TA 705
+> > > | Opinião | Base | Efeitos |
+> > > | --- | --- | --- |
+> > > | Com ressalva | distorção **ou** impossibilidade de obter evidência | relevantes, **não generalizados** |
+> > > | Adversa | **obteve** evidência e há distorções | relevantes **e generalizados** |
+> > > | Abstenção | **não obteve** evidência | possíveis efeitos relevantes **e generalizados** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Modificação grave" leva a marcar adversa. A chave é a **origem**: distorção comprovada (evidência obtida) → adversa; limitação de alcance (evidência não obtida) → abstenção.
+> >
+> > > [!tip] 💡 Macete
+> > > Obteve evidência e está tudo errado → **adversa**; não conseguiu evidência e o efeito seria generalizado → **abstenção**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading **sem conteúdo** (`:337`); a NBC TA 705 **não está no cofre**. O item 11 da NBC TA 200 está em `:60`, mas o item 12 não.
+> > > **Fonte:** comentário do TEC (NBC TA 200 R1, item 12; NBC TA 705; NBC TA 706) · cofre `MATERIAS/P1 - Auditoria.md:337`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-CE (Gerais) Q80 (gab. E, preliminar) cobrou o outro lado (NBC TA 700): opinião não modificada quando as demonstrações estão adequadas, com abstenção e "impossibilidade de auditoria" como distratores sem base · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]
 >
-> > [!success] ✅ Resposta — Errado
-> > A ECD é obrigação acessória do SPED (**Decreto 6.022/2007**), e os <mark style="background:#fff88f">órgãos públicos não estão na lista de obrigados</mark>: seguem regras contábeis do setor público (**Lei 4.320/64** e MCASP). Na **IN RFB 2.003/2021, art. 3º, § 1º**, que o cofre registra, <span class="g-cond">órgãos públicos</span> estão entre os **dispensados**.
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Judiciário TRT 24ª Região, 2025) #3395889 — Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13)
+> > Um auditor independente foi nomeado para auditar as demonstrações contábeis de uma entidade do setor público.
+> >
+> > No entanto, o auditor não conseguiu obter evidência de auditoria apropriada e suficiente. Além disso, ele concluiu que possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes e generalizados, de modo que uma ressalva na opinião seria inadequada para comunicar a gravidade da situação.
+> >
+> > Não é possível ao auditor renunciar ao trabalho de auditoria antes da emissão do seu relatório.
+> >
+> > Nesse caso, ele deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">emitir um relatório com opinião adversa.</mark>
+> > (B) destacar o fato em um parágrafo de ênfase.
+> > (C) destacar o fato em um parágrafo de Outros Assuntos.
+> > (D) emitir o seu relatório com atraso, após o prazo acordado.
+> > (E) <mark style="background:#affad1">abster-se de expressar uma opinião sobre as demonstrações contábeis.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > NBC TA 705, item 13(b): sem evidência apropriada e suficiente e com possíveis efeitos <span class="g-cond">relevantes e generalizados</span>, o auditor deve (i) renunciar, se praticável e possível, ou (ii) se a renúncia não for possível, <mark style="background:#fff88f">abster-se de expressar opinião</mark>.
+> > > 
+> > > **(A)** adversa exige evidência **obtida** (item 8). **(B)** ênfase é para assunto **apropriadamente divulgado** nas demonstrações. **(C)** Outros Assuntos é para assunto **não divulgado** relevante para entender a auditoria ou o relatório. **(D)** atrasar o relatório não é solução prevista.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesmo cruzamento da questão #3976540 (CFC): adversa × abstenção. Aqui o gatilho é explícito, "não conseguiu obter evidência", e a adversa exige o contrário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading **sem conteúdo** (`:337`); NBC TA 705 e NBC TA 706 **não estão no cofre**, nada foi grifado.
+> > > **Fonte:** comentário do TEC (NBC TA 705, itens 8 e 13; NBC TA 706, item 7) · cofre `MATERIAS/P1 - Auditoria.md:337`
 >
-> > [!example]- 🧩 Quadro
-> > | | Quem | Fonte no cofre |
-> > | --- | --- | --- |
-> > | Obrigadas (art. 3º) | pessoas jurídicas, inclusive equiparadas e imunes/isentas, obrigadas a manter escrituração contábil pela legislação comercial | IN RFB 2.003/2021 |
-> > | Dispensadas (art. 3º, § 1º) | Simples Nacional; **órgãos públicos**; inativas; imunes/isentas com receita anual abaixo de <span class="g-num">R$ 4,8 milhões</span>; lucro presumido com Livro Caixa; Itaipu Binacional | IN RFB 2.003/2021 |
-> > | ECF, dispensa (§ 1º, II) | órgãos públicos, autarquias e fundações públicas | ECF, art. 1º |
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Auditoria · FGV (Técnico Legislativo ALEP, 2024) #2893655 — Indicadores de deficiência significativa do controle interno (NBC TA 265, A7)
+> > Em relação aos indicadores de deficiência significativa do controle interno, analise as afirmações a seguir:
+> >
+> > I. Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
+> > II. Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade.
+> > III. Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude.
+> >
+> > De acordo com a NBC TA 265 – Comunicação de Deficiências de Controle Interno, os indicadores de deficiência significativa do controle interno incluem o que se afirma em
+> >
+> > (A) I, somente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, somente.</mark>
+> > (C) I e III, somente.
+> > (D) II e III, somente.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; <mark style="background:#fff88f">distorção detectada pelo auditor</mark> que o controle interno não preveniu nem corrigiu; e <span class="g-cond">reapresentação de demonstrações</span> anteriores para corrigir distorção relevante por erro ou fraude.
+> > > 
+> > > Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item III soa como consequência e não como sinal, mas está na lista. Item longo que copia a norma tende a ser literal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Controle Interno da Entidade Auditada;|Controle Interno da Entidade Auditada]] — heading **sem conteúdo** (`:738`); a NBC TA 265 **não está no cofre**, nada foi grifado.
+> > > **Fonte:** comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`
+
+### 27/09
+
+> [!calendar]- 📅 27/09/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · FGV (AMAZUL 2026) — Opinião modificada: limitação de escopo relevante mas não generalizada → ressalva
+> > Na realização de auditoria independente de uma entidade, ao verificar os saldos a receber de empresas localizadas no exterior, o auditor independente não conseguiu obter evidência apropriada e suficiente de auditoria para fundamentar a sua opinião.
+> >
+> > O auditor concluiu que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes, mas não generalizados.
+> >
+> > Nesse caso o auditor deve emitir, em seu relatório,
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) opinião adversa.</mark>
+> > (B) opinião sem ressalva.
+> > <mark style="background:#affad1">(C) opinião com ressalva.</mark>
+> > (D) opinião personalizada.
+> > (E) abstenção de opinião.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A modificação de opinião cruza duas variáveis: (1) se o auditor **obteve** ou **não obteve** evidência apropriada e suficiente; (2) se os efeitos são <span class="g-cond">relevantes e generalizados</span> ou <span class="g-cond">relevantes, mas não generalizados</span>. Aqui o auditor **não obteve evidência** (limitação de escopo) e concluiu que o efeito seria <mark style="background:#fff88f">relevante, mas não generalizado</mark> — isso cai exatamente na casa da **opinião com ressalva**.
+> > >
+> > > - **(A)** opinião adversa exige que o auditor **tenha obtido** evidência suficiente e constatado distorção relevante **e generalizada** — aqui faltou evidência, não houve distorção confirmada.
+> > > - **(B)** sem ressalva exigiria evidência suficiente sem achado relevante.
+> > > - **(D)** "opinião personalizada" não existe como categoria da NBC TA 700/705.
+> > > - **(E)** abstenção de opinião é a saída certa quando a limitação de escopo é relevante **e generalizada** — o enunciado diz que não era generalizada.
+> > >
+> > > [!example]- 🧩 Quadro — matriz de modificação de opinião (NBC TA 705)
+> > > | | Relevante, não generalizado | Relevante e generalizado |
+> > > | --- | --- | --- |
+> > > | Auditor **não obteve** evidência suficiente (limitação de escopo) | Opinião **com ressalva** | **Abstenção** de opinião |
+> > > | Auditor **obteve** evidência e achou distorção | Opinião **com ressalva** | Opinião **adversa** |
+> > >
+> > > [!tip] 💡 Macete
+> > > "Não generalizado" = sempre ressalva, seja por falta de evidência ou por distorção encontrada. "Generalizado" é que decide entre abstenção (faltou evidência) ou adversa (achou distorção).
+> > >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Auditoria › Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
+> > > **Fonte:** TEC (comentário da questão), NBC TA 705 — Modificações na Opinião do Auditor Independente
 >
-> > [!warning] ⚠️ Pegadinha da banca
-> > O item inverte a dispensa: apresenta como obrigados os mesmos entes que as normas dispensam. Para a ECF a dispensa cita expressamente "órgãos públicos, autarquias e fundações públicas"; para a ECD, o cofre lista "órgãos públicos".
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · FCC (SEFAZ SP 2026) — Auditoria de disponibilidades: efeitos de fraudes/erros no caixa
+> > Durante os procedimentos de auditoria aplicados pelo auditor fiscal do Estado de São Paulo, podem ser identificadas situações em que se evidenciam a superavaliação ou subavaliação das disponibilidades no ativo circulante.
+> >
+> > Situações verificadas pelo auditor:
+> > I. Simulação de cancelamento de vendas de mercadorias efetivamente entregues e recebidas, sem devolução/cancelamento real.
+> > II. Pagamento de empréstimos (passivos) não comprovados documentalmente.
+> > III. Contração de empréstimos simulados que não existem.
+> > IV. Despesas contabilizadas por valor menor do que o efetivamente comprovado.
+> > V. Vendas à vista registradas equivocadamente como se fossem a prazo.
+> >
+> > Conclusões a correlacionar (nesta ordem):
+> > 1. Créditos em disponibilidades que diminuem também o passivo.
+> > 2. Falta de débitos (existentes) em disponibilidades, debitados em outra conta de ativo.
+> > 3. Créditos a menor em disponibilidades, que inflam o saldo e reduzem indevidamente a despesa.
+> > 4. Créditos irregulares em disponibilidades, que reduzem indevidamente a receita.
+> > 5. Débitos irregulares em disponibilidades, que aumentam indevidamente o passivo.
+> >
+> > (A) III – V – I – IV – II.
+> > (B) I – IV – V – II – III.
+> > <mark style="background:#affad1">(C) II – V – IV – I – III.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) III – V – IV – I – II.</mark>
+> > (E) I – V – IV – II – III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C (II – V – IV – I – III)
+> > > <mark style="background:#fff88f">Cada situação tem uma direção fixa de lançamento em disponibilidades</mark>: crédito = saída de caixa, débito = entrada de caixa — e o par mais fácil de confundir é II × III, ambos sobre "empréstimo".
+> > >
+> > > [!example] 🧩 Quadro — correlação situação × conclusão
+> > > | # | Conclusão | Situação | Por quê |
+> > > | --- | --- | --- | --- |
+> > > | 1ª | Crédito em disponibilidades que diminui o passivo | **II** | Pagou empréstimo sem comprovar — saída de caixa (crédito) fictícia, reduz o passivo |
+> > > | 2ª | Falta débito, foi para outro ativo | **V** | Venda à vista lançada como a prazo — debitou "Clientes" em vez de "Caixa" |
+> > > | 3ª | Crédito a menor, infla saldo e reduz despesa | **IV** | Despesa lançada a menor — o crédito (saída) também sai a menor, sobra caixa e sobra lucro |
+> > > | 4ª | Crédito irregular, reduz receita | **I** | Cancelamento fictício de venda real — estorna receita e credita (tira) caixa que na verdade entrou |
+> > > | 5ª | Débito irregular, aumenta passivo | **III** | Empréstimo simulado que não existe — entrada de caixa (débito) fictícia, cria passivo fictício |
+> > >
+> > > **Onde errei (D → III–V–IV–I–II):** troquei a 1ª e a 5ª posição — coloquei III (empréstimo simulado, entrada de caixa) na 1ª conclusão (que é de saída/crédito) e II (pagamento de empréstimo, saída de caixa) na 5ª (que é de entrada/débito). Inverti o sentido do fluxo de caixa dos dois.
+> > >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > II (pagar empréstimo não comprovado → crédito, saída) e III (empréstimo simulado → débito, entrada) são o par mais parecido do lote — os dois falam de "empréstimo", mas em direções opostas de caixa. A banca conta com essa troca.
+> > >
+> > > [!tip] 💡 Macete
+> > > **Pagou** empréstimo → **saiu** dinheiro → **crédito** em caixa → passivo **some**. **Pegou** (simulou) empréstimo → **entrou** dinheiro → **débito** em caixa → passivo **aparece**.
+> > >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;|Auditoria › Testes em Áreas Específicas das Demonstrações Contábeis]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
+> > > **Fonte:** TEC (comentário da questão)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q141 (gab. C), Q144 (gab. E) e Q153 (gab. C), todas preliminares, cobraram passivo fictício, suprimento de sócio sem comprovação (o empréstimo simulado do seu item III) e saldo credor de caixa pela ótica da presunção de omissão de receita (LC 214/2025 art. 335; RIR art. 293), não pela correlação situação × lançamento em disponibilidades, que nenhuma prova cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]] · E a FCC 2026 SEFAZ-GO (Específicos) Q23 (gab. C, preliminar) cobrou a auditoria do ativo circulante pela evidência de fonte externa independente (circularização bancária) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]]
 >
-> > [!info] 🔗 Na matéria
-> > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]] — "Órgãos públicos" já estava na lista de dispensados (art. 3º, § 1º); **grifado agora** (linha 1454).
-> > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Auditoria.md:1454`
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA 2026) — SPED: microempresários não são "usuários" do sistema (art. 2º, Decreto 6.022/2007)
+> > A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
+> >
+> > "Os microempresários e os pequenos empresários são usuários do SPED."
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
+> > <mark style="background:#affad1">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 Certo (A) · **Gabarito:** 🟩 Errado (B)
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O TEC não publicou comentário para esta questão. O art. 2º do Decreto 6.022/2007 traz uma <mark style="background:#fff88f">lista fechada de "usuários" do SPED</mark>: a Receita Federal, as administrações tributárias de Estados/DF/Municípios (via convênio) e órgãos federais com competência de regulação/fiscalização de empresários e PJ. Microempresários e pequenos empresários (como qualquer empresário/PJ) são o **objeto** da escrituração unificada pelo SPED, não os "usuários" no sentido legal do Decreto — essa é a mesma troca de sujeito já registrada em [[#🎯 Mapeamento de Pontos Cegos]].
+> > >
+> > > [!quote]- 📜 Texto literal — art. 2º, Decreto nº 6.022/2007 (via cofre)
+> > > "Usuários do SPED: Secretaria da Receita Federal do Ministério da Fazenda; administrações tributárias dos Estados, do Distrito Federal e dos Municípios, mediante convênio celebrado com a Secretaria da Receita Federal; órgãos e entidades da administração pública federal direta e indireta que tenham atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas, inclusive imunes ou isentas."
+> > >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007|Auditoria › Decreto nº 6.022/2007]] — já traz a lista fechada de usuários; não grifado com `<mark>`, não mexi na nota agora.
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:326`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (SPED/EFD), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q20 (gab. B, preliminar) cobrou o conteúdo da EFD-ICMS/IPI no SPED (entradas, saídas e estoques), não o conceito de "usuário" do art. 2º do Decreto 6.022/2007 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q20]]
+
+### 24/09
+
+> [!calendar]- 📅 24/09/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Ativação indevida de custo de ociosidade anormal no estoque
+> > TEC #3883365. Considere que o auditor tenha constatado que uma indústria ativara custos de ociosidade anormal no valor dos estoques de produtos em elaboração. Nessa situação, tal procedimento, sob a ótica da auditoria de custos e resultados, provocará
+> >
+> > (A) redução da carga tributária por diferimento de despesas.
+> > (B) inconsistência material apenas no fluxo de caixa das atividades.
+> > <mark style="background:#affad1">(C) superavaliação do ativo circulante e do lucro líquido do período.</mark>
+> > (D) elevação indevida do custo das mercadorias vendidas.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) subavaliação do ativo circulante e do lucro líquido do período.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> > **Obs.:** por que a empresa iria querer fazer isso?
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">Ativar (capitalizar) uma despesa obrigatória no estoque infla o Ativo e "esconde" a despesa da DRE — logo, Ativo e Lucro ficam superavaliados, nunca subavaliados</mark>. O CPC 16 (R1), itens 13 e 38, exige que o custo de ociosidade anormal (produção abaixo da capacidade normal) seja reconhecido direto como despesa do período, sem transitar pelo estoque.
+> > >
+> > > **Por que a empresa faria isso (sua dúvida):** normalmente não é golpe fiscal — o efeito tributário é ruim para a empresa (lucro maior → mais IRPJ/CSLL, alternativa A errada por isso). O motivo costuma ser **window dressing**: mostrar Ativo maior e Lucro maior para acionistas, bancos e credores (garante empréstimo, sustenta o preço da ação, cumpre covenant de balanço). Também pode ser erro genuíno de quem não sabe separar custo de estoque de despesa do período.
+> > >
+> > > - **(A)** o efeito é o oposto: lucro maior → base de IRPJ/CSLL maior, não menor.
+> > > - **(B)** o erro atinge Balanço e DRE, não só o fluxo de caixa.
+> > > - **(D)** o CMV só seria afetado quando esses produtos "em elaboração" fossem concluídos e vendidos — o enunciado deixa claro que ainda não foram.
+> > > - **(E)** inverte a direção: é superavaliação, não subavaliação.
+> >
+> > > [!tip] 💡 Macete
+> > > Ativou despesa indevida no estoque → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe**. As três vão sempre na mesma direção (super-super-super).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — grifado agora: a regra do volume anormal/ociosidade.
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1), itens 13 e 38
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai), sem tratar de ociosidade anormal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Despesa de propaganda ativada no custo das mercadorias
+> > TEC #3883372. Suponha que, ao auditar o ciclo de compras e estoques, o auditor detecte que despesas de propaganda foram ativadas no custo das mercadorias. Nessa situação, o registro, na formação dos custos de estoque, provoca, no exercício corrente
+> >
+> > (A) uma redução no capital circulante líquido.
+> > <mark style="background:#affad1">(B) uma superavaliação do lucro líquido e do ativo circulante.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) uma subavaliação do lucro líquido e do ativo circulante.</mark>
+> > (D) uma redução indevida no valor do custo das vendas (CMV).
+> > (E) um aumento no saldo das reservas de lucros a realizar.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Despesa de propaganda é gasto de **venda**, nunca compõe custo de estoque (CPC 16). Ativá-la no estoque <mark style="background:#fff88f">infla o Ativo Circulante e, por tirar a despesa da DRE, infla também o Lucro Líquido</mark> — mesmo mecanismo da questão anterior (TEC #3883365): despesa capitalizada indevidamente sempre superavalia os dois, nunca subavalia.
+> > >
+> > > - **(A)** o CCL (AC − PC) sobe, porque o Ativo Circulante subiu — não reduz.
+> > > - **(C)** inverte a direção (é super, não subavaliação).
+> > > - **(D)** o CMV só seria afetado se as mercadorias já tivessem sido vendidas no período; o enunciado fala em "formação dos custos", ainda não vendidas.
+> > > - **(E)** Reserva de Lucros a Realizar não tem relação com erro de capitalização indevida de despesa operacional/comercial — serve para lucro contábil ainda não realizado financeiramente (equivalência patrimonial, ganhos de longo prazo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|Contabilidade Avançada e de Custos › Estoques (CPC 16)]] — mesmo trecho grifado na questão anterior.
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2091` · TEC (comentário da questão), CPC 16 (R1)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (custo do estoque), outro ângulo — FCC 2026 SEFAZ-GO (Básicos) Q74 (gab. A, preliminar) cobrou o que entra no custo do estoque (frete e seguro entram, tributo recuperável sai); a despesa de propaganda não aparece · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (SEFAZ RN 2026) — Reserva de Lucros a Realizar: equivalência patrimonial excluída indevidamente
+> > TEC #3883380. Uma companhia aberta, que detém participações em coligadas avaliadas pelo MEP, apurou lucro líquido de R$ 1.000.000, dos quais R$ 400.000 referem-se a ganho por equivalência patrimonial. A administração destinou R$ 300.000 para a reserva de lucros a realizar, alegando que apenas as variações monetárias de ativos de longo prazo (R$ 100.000) compunham o lucro não realizado financeiramente. Nessa situação hipotética, considerando a legislação vigente, o auditor deve concluir que
+> >
+> > <mark style="background:#affad1">(A) a reserva está subavaliada, devendo o ganho de equivalência integrar a parcela de lucros não realizados.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) o ajuste de avaliação patrimonial deveria absorver o ganho de equivalência antes da destinação ao PL.</mark>
+> > (C) o dividendo obrigatório deve ser reduzido proporcionalmente ao valor total do ganho de equivalência.
+> > (D) a reserva legal deve ser calculada apenas sobre o lucro realizado financeiramente, excluindo o MEP.
+> > (E) o procedimento está correto, pois o lucro de equivalência é considerado realizado no momento do balanço.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> > **Obs.:** tive dificuldade de entender essa questão.
+> >
+> > > [!success] ✅ Resposta — A
+> > > Pela **Lei nº 6.404/76, art. 197, § 1º, I**, o <mark style="background:#fff88f">ganho de equivalência patrimonial (MEP) é, por definição legal, lucro NÃO realizado financeiramente</mark> — junto com ganhos de ativos de longo prazo. A administração só contou os R$ 100.000 de ativos de longo prazo e esqueceu os R$ 400.000 de MEP: o lucro não realizado correto é R$ 500.000 (400.000 + 100.000), não R$ 300.000. A reserva ficou **subavaliada** em R$ 200.000.
+> > >
+> > > **Por que essa reserva existe (sua dúvida):** ela serve para a empresa **não ser obrigada a pagar em dinheiro um dividendo sobre lucro que ainda não virou caixa**. O ganho de MEP é só reconhecimento contábil de que a coligada/controlada lucrou — a investidora não recebeu esse valor (só receberia se a investida distribuísse dividendos). Se a lei obrigasse distribuir ~25% desse "lucro de papel", a empresa poderia ter que desembolsar caixa que não tem; a RLR segura essa parcela até ela se realizar de fato.
+> > >
+> > > - **(B)** Ajuste de Avaliação Patrimonial (AAP) é para ganhos que **ainda não passaram pelo resultado** (ex.: reavaliação a valor justo de certos ativos/passivos). O ganho de MEP **já transitou pela DRE** como receita — não é função do AAP.
+> > > - **(C)** a lei não manda "reduzir o dividendo proporcionalmente"; manda destinar o excesso (dividendo obrigatório − lucro realizado) para a RLR.
+> > > - **(D)** a Reserva Legal (art. 193, 5% do lucro líquido) incide sobre o **lucro líquido total**, MEP incluso — sem exclusão.
+> > > - **(E)** é o contrário: a lei classifica o MEP como não realizado justamente porque o dinheiro ainda não entrou no caixa da investidora.
+> >
+> > > [!quote]- 📜 Texto literal — Lei nº 6.404/76, art. 197, § 1º, I
+> > > "(…) considera-se lucro não realizado financeiramente 'o resultado líquido positivo da equivalência patrimonial (art. 248)'."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reserva de Lucros a Realizar (RLR)|Contabilidade Avançada e de Custos › Reserva de Lucros a Realizar (RLR)]] — já traz a fórmula (Lucro Não Realizado = Equivalência Patrimonial positiva + Receitas a Longo Prazo); não deu para grifar porque o trecho está em bloco de código.
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:989` · TEC (comentário da questão), Lei nº 6.404/76, art. 197, § 1º, I
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (ANSA 2026) — SPED: validação da ECD via PVA
+> > TEC #4023866 (Certo/Errado). A respeito do Sistema Público de Escrituração Digital (SPED) e da escrituração contábil digital (ECD), julgue o item subsequente.
+> >
+> > "A validação da ECD é realizada via Programa Validador e Assinador (PVA)."
+> >
+> > <mark style="background:#affad1">Certo</mark> · <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> > **Obs.:** não peguei bem a ideia do PVA.
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > O TEC não publicou comentário para esta questão. <mark style="background:#fff88f">PVA = Programa Validador e Assinador</mark>: é o software (fornecido pela Receita Federal/UFs) que roda no computador do contribuinte, valida o leiaute do arquivo digital, aplica a assinatura digital e transmite o arquivo à administração tributária — é o "portão de entrada" comum a praticamente todos os módulos do SPED (ECD, ECF, EFD-ICMS/IPI…), cada um com sua versão (PVA-ECD, PVA-EFD…). Sem passar pelo PVA e ser validado, o arquivo não é aceito como escrituração transmitida.
+> > >
+> > > O cofre confirma esse papel do PVA de forma explícita para a **EFD-ICMS/IPI** ("o PVA-EFD… faz a validação de consistência de leiaute, e também a assinatura digital e o envio do arquivo"); para a **ECD** especificamente essa frase não está registrada no cofre — o mecanismo é o mesmo em todo o SPED, mas fica como ponto sem fonte literal confirmada aqui.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Auditoria › Conceitos de SPED e seus Módulos]] — tabela de módulos (ECD está lá); o papel do PVA na validação está descrito no cofre para a EFD, não está explícito para a ECD.
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:474` (PVA-EFD) · (o ponto "PVA valida a ECD" fica sem fonte confirmada — TEC não trouxe comentário nesta questão)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — nenhuma das 9 provas cobrou o PVA nem a validação da ECD; a Guarulhos Q131 (gab. C, preliminar) trata a ECD como fonte a conciliar com a ECF e as NF-e antes de concluir (nenhuma prevalece automaticamente) e a Guarulhos Manhã Q33 (gab. B, preliminar) liga o SPED à recepção, validação e guarda de livros e a ECD à substituição dos livros em papel · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q131]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
+>
+> > [!question]- 24/09 (mesma captura, sem hora registrada) · Auditoria · FCC (SEFAZ MT 2026) — NF-e: validade jurídica depende da autorização de uso
+> > TEC #3863286. No curso de procedimento de auditoria fiscal em empresa comercial contribuinte do ICMS, o Auditor Fiscal do Estado do Mato Grosso analisou as aquisições de mercadorias registradas na EFD-ICMS/IPI e confrontou essas informações com as NF-e constantes no Portal Nacional da NF-e. Verificou-se que determinadas mercadorias haviam sido recebidas fisicamente pela empresa e registradas no estoque, mas algumas NF-e correspondentes apresentavam inconsistências formais, enquanto outras não possuíam registro de autorização de uso na base da SEFAZ. Sobre a Nota Fiscal Eletrônica, o Ajuste SINIEF 07/05 dispõe:
+> >
+> > <mark style="background:#affad1">(A) O arquivo digital da NF-e somente pode ser considerado documento fiscal após a concessão de autorização de uso pela administração tributária.</mark>
+> > (B) A circulação física da mercadoria é suficiente para convalidar eventual irregularidade formal da NF-e.
+> > (C) A simples existência do arquivo XML da NF-e, ainda que sem autorização de uso, é suficiente para caracterizá-la como documento fiscal idôneo.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) A autorização de uso da NF-e implica validação do conteúdo tributário da operação pela administração tributária.</mark>
+> > (E) O destinatário não possui responsabilidade quanto à verificação da validade e autenticidade da NF-e recebida.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> > **Obs.:** não entendi bem essa de depender de autorização de uso pela administração tributária.
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">O XML da NF-e sozinho não é documento fiscal</mark> — ele só vira documento fiscal válido depois de duas coisas: (1) ser transmitido à administração tributária e (2) essa administração conceder a **Autorização de Uso**. Antes disso é só um arquivo digital sem efeito jurídico-fiscal: é por isso que a lei faz depender de autorização — sem ela, o Fisco não tem como saber que aquela nota existe, é autêntica e é única (a Autorização de Uso é o que identifica a NF-e de forma única no sistema, antes mesmo de o fato gerador ocorrer).
+> > >
+> > > **(D) é a pegadinha:** a autorização de uso valida só a **forma** (leiaute, assinatura, integridade do arquivo, cadastro do emitente) — ela **não valida o conteúdo tributário** (se a alíquota está certa, se a base de cálculo está certa). Por isso a administração pode autorizar o uso de uma NF-e e, mesmo assim, lançar de ofício um crédito tributário depois sobre a mesma operação: autorizar o uso não é "carimbar como correta".
+> > >
+> > > - **(B)** a mercadoria circular fisicamente não convalida NF-e com irregularidade formal grave — a nota continua não sendo documento fiscal idôneo se emitida com dolo, fraude, simulação ou erro.
+> > > - **(C)** XML sem autorização de uso não tem validade fiscal — é "inexistente" para fins de crédito/estoque.
+> > > - **(E)** o destinatário tem, sim, o dever de verificar a validade e autenticidade da NF-e recebida.
+> >
+> > > [!quote]- 📜 Texto literal — Ajuste SINIEF 07/05, cláusula 1ª, § 1º e cláusula 4ª, § 3º
+> > > "Considera-se Nota Fiscal Eletrônica - NF-e - o documento emitido e armazenado eletronicamente, de existência apenas digital, (…) cuja validade jurídica é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da unidade federada do contribuinte, antes da ocorrência do fato gerador."
+> > > "§ 3º A concessão da Autorização de Uso: I - é resultado da aplicação de regras formais especificadas no MOC e não implica a convalidação das informações tributárias contidas na NF-e (…)"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#3. AJUSTE SINIEF Nº 07/2005 — NF-e|Auditoria › Ajuste SINIEF nº 07/2005 — NF-e]] — grifado agora: "só poderá ser utilizado como documento fiscal, após" e "Ter seu uso autorizado por meio de Autorização de Uso da NF-e".
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:597`, `:601` · TEC (comentário da questão), Ajuste SINIEF 07/05
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q17 (gab. E, preliminar) cobrou a NF-e: a certa é a NFA-e (NF-e emitida em sistema da administração tributária) e a alternativa (D) erra a validade jurídica, atribuindo ao Fisco a assinatura digital que é do emitente; a autorização de uso não é a regra decisiva ali · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q17]]
+
+### 22/09
+
+> [!calendar]- 📅 22/09/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/09 13:22 · Auditoria · FCC (SEFAZ GO 2026) — Evidência de auditoria: cumulativa, fontes diferentes, adequação
+> > TEC #3975968. A evidência em auditoria compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. Com base nas Normas Brasileiras de Contabilidade (NBC TA), considere as afirmações a seguir:
+> >
+> > I. A evidência de auditoria possui natureza cumulativa e é obtida principalmente por meio dos procedimentos realizados durante o curso do trabalho, sendo indispensável para fundamentar a opinião e o relatório do auditor.
+> > II. O ceticismo profissional exige que o auditor mantenha uma postura alerta, entendendo-se que se obtém maior segurança quando as evidências são consistentes e provenientes de fontes ou naturezas diferentes do que quando consideradas individualmente.
+> > III. A suficiência e a adequação são medidas interdependentes, em que a adequação se refere <span class="g-cond">exclusivamente</span> à quantidade de evidências obtidas de fontes externas e de especialistas para garantir que o erro seja minimizado.
+> >
+> > Está correto o que se afirma APENAS em
+> > <mark style="background:#affad1">(A) I e II.</mark> · (B) III. · <mark style="background:rgba(163, 67, 31, 0.2)">(C) I.</mark> · (D) I e III. · (E) II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> > **Obs.:** já acertei diversas vezes essa questão, mas no final do item II, depois do "entendendo-se", achei que o texto tinha fugido da definição de ceticismo profissional.
+> >
+> > > [!success] ✅ Resposta — A (I e II)
+> > > <mark style="background:#fff88f">I e II estão certos; o III erra ao dizer que adequação é quantidade</mark>. Adequação = **qualidade** (relevância e confiabilidade); suficiência = **quantidade** (NBC TA 500, item 5).
+> > >
+> > > - **I** — item **A5**, quase literal: a evidência tem natureza cumulativa e vem principalmente dos procedimentos do curso do trabalho.
+> > > - **II** — depois do "entendendo-se" vem o item **A12**, literal. A ponte com o ceticismo é da banca, mas o conteúdo é norma pura: certo.
+> > > - **III** — interdependentes, sim (qualidade melhor → menos quantidade), mas "<span class="g-cond">exclusivamente</span> à quantidade… de fontes externas" é invenção.
+> >
+> > > [!example]- 🧩 Quadro — suficiência × adequação
+> > > | | Suficiência | Adequação |
+> > > | --- | --- | --- |
+> > > | Mede | **quantidade** | **qualidade** |
+> > > | Depende de | risco de distorção relevante e qualidade da evidência | relevância + confiabilidade |
+> > > | Relação | quanto maior o risco, mais evidência | quanto melhor a qualidade, menos quantidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC cola dois trechos verdadeiros com um conector ("entendendo-se", "razão pela qual"). Não marque errado por estranhar a ligação: procure a palavra que quebra o item — aqui, *exclusivamente* e *quantidade* no III.
+> >
+> > > [!tip] 💡 Macete
+> > > **S**uficiência = **S**oma (quantidade) · **A**dequação = **A**tributos (qualidade).
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 500 (R1)
+> > > **A5.** (…) Ela tem natureza cumulativa e é obtida principalmente a partir dos procedimentos de auditoria realizados durante o curso do trabalho.
+> > >
+> > > **A12.** Geralmente, obtém-se mais segurança com evidência de auditoria consistente obtida a partir de fontes diferentes ou de natureza diferente do que a partir de itens de evidência de auditoria considerados individualmente.
+> > >
+> > > **Item 5.** Adequação: a medida da qualidade da evidência de auditoria, isto é, a sua relevância e confiabilidade (…). Suficiência: a medida da quantidade da evidência de auditoria (…).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Tipos de evidências|Auditoria › Tipos de evidências]] — **grifado agora:** "mensuração da quantidade" (suficiência) e "mensuração da qualidade" (adequação). Os itens A5 e A12 não estão no cofre (entraram pela internet).
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:227` · internet NBC TA 500 (R1), itens 5, A5 e A12 — https://www.legisweb.com.br/legislacao/?id=496590
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova FCC 2026 SEFAZ-GO (Específicos) Q16 (gab. A, preliminar): é este registro (TEC #3975968), marcou C e o gabarito é A, como aqui; esta não conta como recorrência · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q16]]. ✅ Condiz — IBAM 2026 Guarulhos Q145 (gab. E, preliminar) cobrou a mesma regra (NBC TA 500: suficiência = quantidade, adequação = qualidade, com o item II verdadeiro de novo); o distrator do item III é outro: lá a adequação virava quantidade, aqui "muita evidência dispensa avaliar a qualidade" · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q145]]
+>
+> > [!question]- 22/09 13:24 · Auditoria · FGV (CFC/CVM 28º EQT 2025) — NBC TA 240: procedimento obrigatório contra burla de controles pela administração
+> > TEC #3412082. A NBC TA 240 (R1) aborda as responsabilidades do auditor em relação à detecção de fraudes em auditorias de demonstrações contábeis, destacando que o auditor deve obter uma segurança razoável de que as demonstrações estão livres de distorções relevantes, sejam elas causadas por erro ou por fraude. A norma ressalta que a responsabilidade pela prevenção e detecção de fraudes
+> >
+> > (A) considerar se seria apropriado o Administrador retirar-se da Presidência da Empresa, quando essa saída for possível conforme a lei ou regulamentação aplicável.
+> > (B) avaliar se os procedimentos analíticos aplicados perto do final do período, na formação da conclusão global, de que as demonstrações contábeis, como um todo, estão consistentes com o entendimento sobre a entidade e do seu ambiente.
+> > (C) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do suspeito do trabalho e as razões para o seu afastamento.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário a comunicação às autoridades reguladoras.</mark> No Brasil, existem obrigações determinadas pelas autoridades reguladoras.
+> > (E) <mark style="background:#affad1">testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis.</mark> Ao definir e aplicar procedimentos de auditoria para tais testes, o auditor deve selecionar lançamentos contábeis e outros ajustes feitos no final do período sob exame.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > **Resposta do professor (colada):**
+> > reposta do professor : d) determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário a comunicação às autoridades reguladoras. No Brasil, existem obrigações determinadas pelas autoridades reguladoras.
+> >
+> > INCORRETO. Na verdade, a alternativa traz um procedimento relacionado à situação na qual o auditor não tem condições de continuar o trabalho e não em resposta aos riscos relacionados com controles burlados pela administração. Vejamos o que a NBC TA 240 prevê sobre o tema:
+> > Auditor sem condições de continuar o trabalho
+> >
+> > 38. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar circunstâncias excepcionais que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve:
+> >
+> > (a) determinar as responsabilidades profissionais e legais aplicáveis à situação, inclusive se é necessário ou não o auditor informar à pessoa ou pessoas que aprovaram a contratação da auditoria ou, em alguns casos, às autoridades reguladoras. No Brasil, existem obrigações determinadas pelas autoridades reguladoras;
+> >
+> > (...)
+> >
+> > Portanto, a alternativa não atende ao solicitado pelo comando da questão. Logo, está incorreta.
+> >
+> > e) testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis. Ao definir e aplicar procedimentos de auditoria para tais testes, o auditor deve selecionar lançamentos contábeis e outros ajustes feitos no final do período sob exame.
+> >
+> > CORRETO. Conforme explicamos anteriormente, é a alternativa correta.
+> >
+> > Diante do exposto, observe que a única alternativa que traz um procedimento que o auditor deve definir e aplicar, independentemente da avaliação dos riscos de que a administração burle controles é a letra E.
+> >
+> > > [!success] ✅ Resposta — E
+> > > **NBC TA 240, item 32(a).** <mark style="background:#fff88f">Independentemente da avaliação do risco de a administração burlar controles</mark>, o auditor **sempre** testa lançamentos contábeis e outros ajustes no razão geral, com foco nos do fim do período.
+> > >
+> > > - **(D)** é do item **38(a)**: reação quando o auditor <span class="g-cond">não tem condições de continuar</span> o trabalho por causa de fraude — outra situação.
+> > > - **(A)** e **(C)** deformam o mesmo item 38 (quem pode se retirar é o auditor, do trabalho).
+> > > - **(B)** é avaliação da evidência perto do fim, não resposta obrigatória à burla de controles.
+> >
+> > > [!example]- 🧩 Quadro — as duas situações da NBC TA 240 que a banca mistura
+> > > | | Burla de controles pela administração (item 32) | Auditor sem condições de continuar (item 38) |
+> > > | --- | --- | --- |
+> > > | Quando | **sempre**, qualquer que seja o risco avaliado | circunstância excepcional causada por fraude |
+> > > | O que fazer | (a) testar **lançamentos** e ajustes; (b) revisar **estimativas** contábeis quanto a tendenciosidade; (c) avaliar **transações** significativas fora do curso normal | determinar responsabilidades legais (comunicar a quem contratou ou ao regulador); considerar **retirar-se do trabalho**; discutir a saída com a administração e a governança |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FGV pôs como distratores os procedimentos do item 38 (não continuar o trabalho). O comando fala em responsabilidade pela prevenção/detecção e burla de controles → só a E responde.
+> >
+> > > [!tip] 💡 Macete
+> > > Burla de controles → **L-E-T**: **L**ançamentos, **E**stimativas, **T**ransações fora do normal. Comunicar autoridade ou retirar-se = cenário de não continuar.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 240 (R1), item 32
+> > > Independentemente da avaliação do auditor dos riscos de que a administração burle controles, o auditor deve definir e aplicar procedimentos de auditoria para: (a) testar a adequação dos lançamentos contábeis registrados no razão geral e outros ajustes efetuados na elaboração das demonstrações contábeis. (…)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Fraude e Erro;|Auditoria › Fraude e Erro]] — o cofre só tem o triângulo da fraude; os itens 32 e 38 **não estão no cofre** (nada a grifar).
+> > > **Fonte:** internet NBC TA 240 (R1), itens 32 e 38 — https://www.legisweb.com.br/legislacao/?id=496113 · resposta do professor colada na captura
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q149 (gab. E, preliminar) cobrou a NBC TA 240 pela distinção fraude (ato intencional) × erro (não intencional) e trouxe como distrator "o auditor é responsável pela prevenção de todas as fraudes"; FCC 2026 SEFAZ-CE (Gerais) Q75 (gab. D, preliminar) cobrou a responsabilidade primária da administração e dos responsáveis pela governança, com lançamentos manuais de encerramento no cenário; nenhuma das 9 provas cobrou o procedimento obrigatório contra burla de controles (item 32) como pergunta · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q149]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · E a FCC 2026 SEFAZ-GO (Específicos) Q14 (gab. D, preliminar) cobrou outro dispositivo da NBC TA 240: os fatores de risco de fraude (rotatividade da administração, sistemas ineficazes, projeções agressivas) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q14]]

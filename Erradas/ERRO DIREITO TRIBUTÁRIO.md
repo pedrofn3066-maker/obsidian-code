@@ -104,1865 +104,1874 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 ## 💭 Dúvidas respondidas
 
-*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, a mais nova no fim.)*
-
-### 20/09
-
-> [!question]- 20/09 15:51 · Direito Tributário · IBAM (ISS Guarulhos) — Certidão positiva com efeitos de negativa
-> Assertiva: A existência de crédito tributário formalizado e vencido impede, em qualquer hipótese, a expedição de certidão positiva com efeitos de negativa enquanto não houver pagamento integral do débito.
->
-> Obs.: era uma das opções da prova; fiquei na dúvida se era certa, mas o gabarito era outro e acertei.
->
-> > [!success] Resposta
-> > **Falsa.** "Em qualquer hipótese" é o erro: a CPEN sai com crédito não vencido, com penhora efetivada ou com exigibilidade suspensa (art. 206 CTN).
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1382`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q40 (gab. D) cobrou que crédito com exigibilidade suspensa não impede a certidão (art. 206, CPEN), na alternativa (A), que é a errada; a IBAM 2026 Guarulhos Q95 (gab. C, preliminar) cobrou a mesma regra do art. 206 na alternativa correta (crédito não vencido, com penhora efetivada ou com exigibilidade suspensa tem efeito de negativa). Esta assertiva é a alternativa (B) da própria Guarulhos Q62 (gab. E, preliminar, Súmula 446 STJ): falsa, como você respondeu, então registro e gabarito batem · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
-
-> [!question]- 20/09 15:52 · Direito Tributário · IBAM (ISS Guarulhos) — Responsabilidade tributária
-> O CTN define responsável tributário como aquele que, sem revestir a condição de contribuinte, tenha sua obrigação decorrente de disposição expressa de lei. Analise as afirmações e assinale a alternativa correta.
->
-> I. A responsabilidade tributária, de acordo com o momento em que surge o vínculo, poderá ser classificada como por substituição ou por transferência.
-> II. O adquirente de boa-fé não pode ser responsabilizado pelo tributo que deixou de ser oportunamente recolhido pela empresa vendedora que realizou a operação mediante indevida emissão de nota fiscal.
-> III. Na responsabilidade por transferência, a lei atribui a outros o dever de pagar o tributo, tendo em vista eventos futuros ao surgimento da obrigação tributária.
-> IV. A responsabilidade por transferência abrange os modos de responsabilidade por sucessão, por solidariedade, por terceiros e por substituição.
->
-> (A) Somente a sentença IV é falsa.
-> (B) As sentenças II e IV são verdadeiras.
-> (C) A sentença I é verdadeira e a sentença III é falsa.
-> (D) Somente a sentença III é verdadeira.
-> (E) Somente a sentença I é falsa.
->
-> **Marquei: **B · **Gabarito:** A
->
-> > [!success] Resposta
-> > **A.** Só a IV é falsa: a transferência abrange sucessão, solidariedade e terceiros, mas não a substituição, que é categoria à parte. Erro típico: marcar a IV como verdadeira.
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:759` (só cobre o art. 128) · classificação substituição × transferência e item II (adquirente de boa-fé): sem fonte confirmada
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q65, gab. A, preliminar): você marcou B e o gabarito é A (só a IV é falsa: a substituição não entra na responsabilidade por transferência); não conta como recorrência. Fora ela, nenhuma das 9 provas cobrou a classificação substituição × transferência: a Guarulhos Q64 e a Q102 (gab. E e C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435 no mesmo heading, outro dispositivo; a Bragança Q34 cobra a responsabilidade do tomador no ISS (art. 6º da LC 116), como a Guarulhos Q94 (tomador solidário, sem benefício de ordem) e a Q96 (retenção na fonte pelo tomador), outro dispositivo; a Arraial Q3 usa os arts. 133 e 135 só nas alternativas (C) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q65]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q96]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
-
-> [!question]- 20/09 15:53 · Direito Tributário · IBAM (ISS Guarulhos) — Crédito tributário
-> De acordo com a legislação tributária, o crédito tributário é constituído mediante lançamento, ressalvadas as hipóteses reconhecidas pela jurisprudência. Analise as afirmativas e assinale a alternativa correta.
->
-> I. O crédito tributário decorre da obrigação principal, mas as circunstâncias que modificam o crédito tributário ou que excluem sua exigibilidade não afetam a obrigação tributária.
-> II. O crédito tributário regularmente constituído somente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos em lei, não podendo a autoridade administrativa dispensar sua efetivação fora das hipóteses legais, sob pena de responsabilidade funcional.
-> III. A entrega de declaração pelo contribuinte, reconhecendo o débito fiscal, constitui o crédito tributário, dispensando qualquer outra providência por parte do fisco.
->
-> (A) Somente o item I está correto.
-> (B) Todos os itens estão corretos.
-> (C) Somente o item II está correto.
-> (D) Somente os itens I e II estão corretos.
-> (E) Todos os itens estão incorretos.
->
-> **Marquei: **C · **Gabarito:** B
->
-> > [!success] Resposta
-> > **B.** Os três estão corretos: art. 140 CTN (circunstâncias que modificam o crédito não afetam a obrigação), art. 141 (taxatividade) e Súmula 436 STJ (a declaração constitui o crédito).
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:863` e `MATERIAS/P2 - Direito Tributário.md:869` · art. 140: sem fonte confirmada
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q68, gab. B, preliminar): você marcou C e o gabarito é B (os três itens corretos: arts. 140 e 141 e Súmula 436); não conta como recorrência. O item II (art. 141, taxatividade) também foi cobrado pela IBAM 2025 Arraial do Cabo Q7 (gab. B); no mesmo heading (Lançamento), a Guarulhos Q67 (art. 150, homologação expressa ou tácita), a Q100 (arts. 146, 147, §1º, e 150, §4º) e a Q109 (art. 145, rol fechado de alteração do lançamento) cobraram outros dispositivos · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q68]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q7]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q67]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q100]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q109]]
-
-> [!question]- 20/09 15:54 · Direito Tributário · IBAM (ISS Guarulhos) — Dívida ativa e CDA
-> Acerca da dívida ativa tributária e da Certidão de Dívida Ativa, assinale a alternativa correta.
->
-> (A) A inscrição em dívida ativa constitui, por si só, o crédito tributário, razão pela qual somente após esse ato nasce a obrigação de pagamento pelo contribuinte.
-> (B) A Certidão de Dívida Ativa possui presunção absoluta de certeza e liquidez, não podendo o sujeito passivo discutir vícios formais ou materiais que tenham ocorrido na inscrição ou no lançamento que lhe deu origem.
-> (C) A Certidão de Dívida Ativa deve ser obrigatoriamente acompanhada de demonstrativo de cálculo do débito para que possa embasar validamente a execução fiscal.
-> (D) A Fazenda Pública pode substituir a Certidão de Dívida Ativa até a prolação da sentença de embargos para corrigir erro material ou formal, desde que não haja modificação do sujeito passivo da execução.
-> (E) Em ações de execução fiscal, a petição inicial pode ser indeferida sob o argumento da falta de indicação do CPF ou CNPJ da parte executada.
->
-> **Marquei: **C · **Gabarito:** D
->
-> > [!success] Resposta
-> > **D** (Súmula 392 STJ): a CDA pode ser substituída até a sentença dos embargos, só para erro material ou formal, sem trocar o sujeito passivo.
-> > A: falsa (a inscrição não constitui o crédito) · B: presunção é relativa (art. 204 CTN) · C: demonstrativo dispensável (Súm. 559) · E: falta de CPF/CNPJ não indefere a inicial (Súm. 558).
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1971`, `:2001`, `:2138`, `:2140`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q69, gab. D, preliminar): você marcou C e o gabarito é D (Súmula 392 STJ; a C erra pela Súmula 559); não conta como recorrência. Mesmo heading (Substituição da CDA), outro dispositivo — a IBAM 2026 São Vicente Q49 (gab. B) cobrou o art. 203 (nulidade sanável até a 1ª instância; defesa só sobre a parte modificada) e o art. 204 (presunção relativa); a "presunção absoluta" é o distrator do item IV da Q49 e da alternativa (B) deste item; a Guarulhos Q108 (gab. A, preliminar) cobrou o art. 204, caput (presunção de certeza e liquidez e prova pré-constituída); este cobra a Súmula 392 do STJ. A Bragança Q37 e a Mauá Q22 só citam a CDA como alternativa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q69]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q108]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q37]]
-
-> [!question]- 20/09 20:45 · Direito Tributário · FCC (SEFAZ SP 2026) — Moratória e isenção heterônomas
-> É prerrogativa das pessoas jurídicas de direito público interno conceder isenções e moratória. À luz do CTN e da CF, a União:
->
-> (A) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, nem pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios.
-> (B) pode conceder moratória, em caráter individual, mediante despacho de autoridade federal, inclusive quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
-> (C) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, mas pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal.
-> (D) pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal, bem como pode conceder moratória, em caráter geral ou individual, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
-> (E) não pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, mesmo quando concedê-la aos tributos de competência federal, mas pode conceder moratória, em caráter geral, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
->
-> **Marquei:** B · **Gabarito:** E
->
-> > [!success] Resposta
-> > **E.** Isenção heterônoma a União **não** pode dar (CF, art. 151, III). Moratória heterônoma ela **pode**, mas só **em caráter geral** e se conceder ao mesmo tempo aos tributos federais e às obrigações de direito privado (CTN, art. 152, I, "b"). A "B" erra ao trocar para caráter **individual**: o individual é por despacho da autoridade, com autorização em lei (art. 152, II), e a via da União sobre tributo alheio é a geral.
-> >
-> > **Pegadinha:** a banca alterna "geral/individual" e "isenção/moratória" nas alternativas; só a combinação *sem isenção + moratória geral* fecha.
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:961-966`, `:322`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
-
-> [!question]- 20/09 20:48 · Direito Tributário · IBAM (Fiscal de Tributos, Pref. C. de Macacu 2024) — Parcelamento
-> No que se refere ao parcelamento do crédito tributário é correto afirmar que:
->
-> (A) pode ser parcelado de forma compulsória se não quitado até a data de seu vencimento
-> (B) não pode ser objeto de parcelamento o crédito tributário e fiscal que tenha sido denunciado espontaneamente pelo contribuinte
-> (C) o parcelamento de crédito tributário e fiscal, quando ajuizado, deverá ser isento do pagamento das custas e honorários advocatícios
-> (D) o pedido de parcelamento do crédito tributário deve ser formulado pelo sujeito passivo da obrigação tributária ou fiscal, somente após a assinatura do Termo de Reconhecimento de Dívida
->
-> **Marquei:** B · **Gabarito:** D
->
-> **Obs.:** O parcelamento depende de requerimento do sujeito passivo, conforme o art. 155-A, caput, do CTN. Embora o CTN não detalhe os procedimentos administrativos, é prática e exigência comum que o contribuinte reconheça formalmente a dívida para obter o parcelamento. Esse reconhecimento é uma condição lógica: só é possível parcelar o que foi reconhecido como devido. Portanto, está alinhada à sistemática do parcelamento.
->
-> > [!success] Resposta
-> > **D.** É a única que descreve o rito comum: o sujeito passivo **pede** o parcelamento e, para isso, **reconhece o débito** (termo de reconhecimento de dívida, que é confissão). A "A" está errada porque parcelamento não é compulsório: é benefício concedido "na forma e condição estabelecidas em lei específica" (CTN, art. 155-A, caput), a pedido do devedor. A "B" não tem base no CTN: a denúncia espontânea não impede parcelar o débito. A "C" (isenção de custas e honorários) não decorre do CTN.
-> >
-> > **Pegadinha:** a "D" é cobrança de prática administrativa, não de literalidade do CTN; a banca prefere a alternativa que ninguém consegue derrubar pela lei.
-> >
-> > **Fonte:** (sem fonte confirmada): o art. 155-A do CTN não está no cofre (só o parcelamento do Simples, `MATERIAS/P2 - Direito Tributário.md:2415-2432`) e o Planalto não abriu na checagem. A leitura do art. 155-A vem da anotação do Pedro e da memória do CTN.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo assunto, outro ângulo — a IBAM 2026 Bragança Q35 (gab. C) cobrou o parcelamento como causa de suspensão da exigibilidade (item 4); a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) também, na alternativa correta (parcelamento, isenção e compensação), e a Q87 usou parcelamento e moratória como distrator de exclusão na alternativa (E); este cobra o requerimento e o reconhecimento da dívida · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
-
-> [!question]- 20/09 20:50 · Direito Tributário · FCC (AFRE SEFAZ SP 2026, #3846928) — Consulta e art. 161, §2º: juros de mora, garantia e atualização monetária
-> Independentemente das regras adotadas a respeito de consulta em matéria tributária, por cada uma das pessoas jurídicas de direito público interno brasileiras, o CTN estabelece que, na pendência de consulta sobre o crédito tributário, NÃO:
->
-> (A) incidirá atualização monetária, nem se aplicarão quaisquer medidas de garantia previstas no CTN, ou em leis tributárias, desde a data do protocolo de formulação da consulta até o 30º (trigésimo) dia posterior à data da notificação da resposta ao contribuinte, podendo incidir sobre o crédito tributário, nesse período, apenas juros de mora.
-> <mark style="background:#affad1">(B) incidirão juros de mora ou penalidade pecuniária, nem se aplicará qualquer medida de garantia prevista no CTN, ou em leis tributárias, desde que a consulta tenha sido formulada dentro do prazo legal para pagamento do crédito tributário.</mark>
-> (C) incidirá atualização monetária, desde que ela tenha sido formulada antes da lavratura de Auto de Infração e Imposição de Multa (AIIM), podendo ser aplicadas, todavia, a critério do consultor e diante dos fatos narrados pelo consulente, medidas de garantia previstas no CTN, ou em leis tributárias.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) incidirão juros de mora, penalidade pecuniária ou atualização monetária, desde que ela tenha sido formulada antes da ocorrência do fato gerador.</mark>
-> (E) incidirão juros de mora ou penalidade pecuniária, desde que ela tenha sido formulada antes da lavratura de AIIM, podendo ser aplicadas, todavia, a critério do consultor e diante dos fatos narrados pelo consulente, medidas de garantia previstas no CTN, ou em leis tributárias.
->
-> **Marquei:** 🟥 D (20/09) e depois **de novo** 🟥 D (27/09) · **Gabarito:** 🟩 B
-> **Obs.:** errei essa questão de novo em 27/09/2026, com a mesma alternativa (D) — não é distração, é lacuna de entendimento real sobre o que o art. 161, §2º afasta. Reforçando a explicação abaixo até fixar.
->
-> > [!success] ✅ Resposta — B
-> > <mark style="background:#fff88f">O art. 161, §2º do CTN é uma **suspensão temporária e condicional** dos encargos do caput (juros de mora, penalidade pecuniária e medidas de garantia) — ela só existe **enquanto a consulta estiver pendente de resposta**, e só nasce se a consulta foi **protocolada dentro do prazo legal de pagamento** do tributo.</mark> Não existe exceção para atualização monetária (ela nunca é afastada) nem qualquer regra que vincule o benefício ao momento da lavratura do AIIM ou à ocorrência do fato gerador — esses dois marcos são **inventados pela banca**, não estão no dispositivo.
-> >
-> > **A lógica por trás da regra (por que existe o §2º):** o CTN não quer punir o contribuinte que age de boa-fé e tem dúvida genuína sobre como a lei tributária deve ser aplicada ao seu caso. Se ele pergunta à Fazenda **antes de vencer o prazo de pagamento**, é justo que o "relógio" dos encargos moratórios (juros e multa) e das medidas de garantia (ex.: arrolamento de bens, indisponibilidade) fique parado até a Fazenda responder — afinal, o atraso em pagar não é culpa do contribuinte, é o próprio Fisco quem está demorando a esclarecer a dúvida. **A atualização monetária é outra coisa: ela não é punição, é só a reposição do valor da moeda corroído pela inflação** — por isso ela **nunca** para de correr, mesmo com consulta pendente, porque não seria justo o Fisco "perder poder de compra" enquanto espera responder.
-> >
-> > **O que o §2º exige, em 3 requisitos cumulativos (decore nessa ordem):**
-> > 1. **Existir consulta formal** (não é qualquer dúvida verbal, é o instituto formal de consulta tributária).
-> > 2. **Protocolada dentro do prazo legal de pagamento** do crédito (o marco é sempre esse — nunca "antes do fato gerador", nunca "antes do AIIM").
-> > 3. **Enquanto ela estiver pendente** (sem resposta definitiva da Fazenda) — respondida a consulta, os encargos voltam a correr normalmente a partir daí.
-> >
-> > **O que fica suspenso:** juros de mora + penalidade pecuniária (multa) + medidas de garantia (todas as três, juntas, sem exceção parcial).
-> > **O que NUNCA para:** atualização monetária (não é encargo, é recomposição de valor).
-> >
-> > **Diagnóstico do seu erro (por que a D continua parecendo certa):** a "D" descreve corretamente **o que fica suspenso** (juros, multa e atualização monetária — mas note que ela erra ao incluir a atualização monetária, que nunca é suspensa) e erra só o marco temporal ("antes da ocorrência do fato gerador" em vez de "dentro do prazo legal de pagamento"). O cérebro tende a fixar no "o quê" (juros/multa) e deslizar no "quando" (o marco temporal) porque o enunciado é longo e o marco vem sempre no fim da frase, depois de "desde que". **Treino para não cair de novo:** ao ler qualquer alternativa sobre consulta tributária, ignore tudo antes da palavra "desde que"/"caso" e cheque **só o marco temporal** primeiro — se não for exatamente "dentro do prazo legal para pagamento", já pode eliminar a alternativa, não importa o resto do texto.
->
-> > [!example]- 🧩 Quadro — por que cada alternativa erra
-> > | Alt. | O que descreve | Erro |
-> > | --- | --- | --- |
-> > | **A** | Afasta atualização monetária e garantia; permite só juros de mora; marco = 30 dias após a resposta | Inventa a exclusão da atualização monetária (nunca é afastada) e o prazo de "30 dias após a resposta" não existe no §2º — o benefício vale **enquanto pendente**, não por um prazo fixo depois |
-> > | **B — correta** | Afasta juros de mora + penalidade + garantia; marco = consulta dentro do prazo legal de pagamento | Bate exatamente com o art. 161, §2º c/c caput |
-> > | **C** | Afasta atualização monetária; marco = antes do AIIM; garantia "a critério do consultor" | Erra em três pontos: atualização monetária não é afastada, o marco não é o AIIM, e a garantia não fica a critério subjetivo de ninguém — é afastada por lei, ponto |
-> > | **D — marquei (2x)** | Afasta juros, multa **e atualização monetária**; marco = antes do fato gerador | Erra ao incluir a atualização monetária no que é afastado, e erra o marco (não é o fato gerador, é o prazo de pagamento) |
-> > | **E** | Afasta juros e multa (sem citar atualização); marco = antes do AIIM; garantia "a critério do consultor" | Marco errado (AIIM em vez de prazo de pagamento) e garantia não é discricionária |
-> >
-> > **Padrão que a FCC repete nessa família de questão:** troca o marco temporal por outro evento processual que "soa" plausível (fato gerador, lavratura do AIIM, prazo pós-resposta) e mexe se a garantia/atualização monetária entram ou não na suspensão. **Os dois pontos que decidem a questão são sempre esses dois:** (1) o marco temporal exato e (2) se a atualização monetária está ou não incluída (nunca está).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A "D" (sua marcação nas duas vezes) é a mais traiçoeira porque acerta a "textura" da resposta certa (fala em juros + multa, tom de regra geral) mas erra dois detalhes finos ao mesmo tempo: inclui a atualização monetária (que nunca é excluída) e troca o marco temporal pelo fato gerador. A "E" e a "C" repetem o mesmo truque com o AIIM como marco falso, e ainda inventam que a garantia fica "a critério do consultor" — a lei não dá discricionariedade nenhuma aqui, é afastamento automático por força do §2º.
->
-> > [!tip] 💡 Macete
-> > **"Consulta a tempo, congela os 3: juros, multa e garantia — mas o relógio da inflação nunca para."** Se a alternativa disser que a atualização monetária some, já está errada. Se o marco não for "dentro do prazo de pagamento", já está errada.
->
-> > [!quote]- 📜 Texto literal — art. 161, caput, §1º e §2º, CTN
-> > Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
-> > § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
-> > <span class="g-cond">§ 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</span>
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito Tributário › Pagamento (arts. 158 a 164)]] — já estava grifado (o §2º já vinha em amarelo em `MATERIAS/P2 - Direito Tributário.md:1020`, e a tabela de Pagamento na linha 1041 já resume "não incidem enquanto pendente consulta formal feita dentro do prazo de pagamento"). **Correção:** a fonte anterior (`:997-1000`) apontava para o trecho errado (moratória, art. 155) por engano — a referência certa é `:1016-1020`.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1016-1020` e `:1041` · CTN, art. 161, §2º
-
-> [!question]- 20/09 20:51 · Direito Tributário · IBAM (Técnico Fazendário Pref. Caruaru 2023, #3093908) — Interrupção da prescrição
-> A prescrição se interrompe pelo:
->
-> (A) depósito integral do tributo devido
-> (B) protesto judicial
-> (C) parcelamento
-> (D) mandado de segurança
->
-> **Marquei:** B · **Gabarito:** B (acertou)
->
-> **Obs.:** a questão gerou dúvida no pessoal do TEC e nem o professor respondeu.
->
-> > [!success] Resposta
-> > **B.** É hipótese literal de interrupção (CTN, art. 174, parágrafo único, II). Depósito integral e mandado de segurança (com liminar) **suspendem a exigibilidade** (art. 151), que é outra figura; não são causas de interrupção.
-> >
-> > **Por que gerou dúvida:** o **parcelamento** também suspende a exigibilidade (art. 151, VI), mas o pedido de parcelamento costuma ser tratado pela jurisprudência do STJ como ato inequívoco de reconhecimento do débito (art. 174, IV), o que **interrompe** a prescrição. Por isso a "C" pode parecer certa; a banca ficou com a hipótese expressa, a "B".
-> >
-> > **Atenção à vigência:** a LC 208/2024 passou o inciso II para "protesto judicial **ou extrajudicial**". Em prova de 2023 vale a redação antiga (só judicial), por isso a "B" fechava; hoje o extrajudicial também interrompe. Ver `MATERIAS/P2 - Direito Tributário.md:1132`.
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1144-1149`, `:929` · (sem fonte confirmada) a parte do STJ e a redação vigente do inciso II, por falta de acesso ao Planalto.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo dispositivo, outro ângulo — a IBAM 2026 São Vicente Q60 (gab. A, incorreta) cobrou o art. 174 do CTN pelo lado inverso: a inscrição em dívida ativa não interrompe a prescrição tributária (a suspensão de 180 dias da LEF vale só para a não tributária); a IBAM 2026 Guarulhos Q87 (gab. C, preliminar) cobrou o art. 174 pela prescrição da ação de cobrança como causa de extinção do crédito (art. 156, V), sem tratar das causas de interrupção; este cobra o protesto como causa de interrupção · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
-
-### 21/09
-
-> [!question]- 21/09 09:23 · Direito Tributário · (banca não informada) — Súmula STJ 614: legitimidade ativa do locatário
-> Alternativa avaliada como **errada**: o locatário teria legitimidade ativa para postular a declaração de inexistência de relação jurídica tributária ou a repetição de indébito do IPTU, da Taxa de Conservação e Limpeza Pública e da Taxa de Iluminação Pública do imóvel alugado.
->
-> > [!success] Resposta
-> > **Errada.** Segundo o STJ, o locatário não é contribuinte nem responsável tributário; logo, não tem legitimidade ativa para discutir a relação jurídico-tributária nem para repetir indébito de IPTU e de taxas do imóvel alugado (Súmula STJ 614).
-> >
-> > **Pegadinha:** a banca dá ao locatário o direito de pedir a devolução porque o contrato de locação o obriga a pagar; convenção particular não muda o sujeito passivo (CTN, art. 123).
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2966-2967`, anexado hoje a partir desta dúvida · (sem conferência no site do STJ; texto da súmula conforme colado)
-
-> [!question]- 21/09 09:24 · Direito Tributário · (banca não informada) — Súmula STJ 399: sujeito passivo do IPTU
-> (C) cabe à legislação municipal estabelecer o sujeito passivo do IPTU.
->
-> **Gabarito:** correta.
->
-> > [!success] Resposta
-> > **Correta.** Súmula STJ 399: "Cabe à legislação municipal estabelecer o sujeito passivo do IPTU." Ela trata do compromissário-vendedor cujo nome ainda consta no registro: o promitente comprador pode figurar no polo passivo **junto com** o proprietário registrado, e cabe ao legislador municipal eleger o sujeito passivo entre as hipóteses do CTN (art. 34).
-> >
-> > **Pegadinha:** a banca troca para "a lei complementar" ou "o CTN define um só sujeito passivo"; o CTN só dá o rol (proprietário, titular do domínio útil, possuidor a qualquer título) e a lei municipal escolhe.
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2961` (tese) e `:2964` (súmula, anexada hoje) · (sem conferência no site do STJ; texto da súmula conforme colado)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2026 Bragança Q28 (gab. A) cobrou o proprietário como sujeito passivo do IPTU, independentemente de habite-se ou de uso; a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a competência do Município da situação do bem; nenhuma das 9 provas cobrou a Súmula 399 (a lei municipal elege o sujeito passivo) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q28]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
-
-> [!question]- 21/09 15:56 · Direito Tributário · CEBRASPE (SEFAZ RS 2019, #776454) — Cooperativa, ICMS-ST e DAS
-> Cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento de ICMS por substituição tributária, alegando já ter pago o tributo no DAS do Simples Nacional. De acordo com a LC 123/2006, o argumento:
->
-> (A) é válido caso o tributo tenha sido integralmente pago na forma do Simples Nacional.
-> (B) não é válido, pois nenhuma cooperativa poderá aderir ao Simples Nacional.
-> (C) não é válido, pois essa cooperativa não pode aderir ao Simples Nacional e não pode recolher ICMS por substituição tributária pelo documento de arrecadação única mensal.
-> (D) não é válido, pois, embora possa recolher o ICMS-ST pelo documento único, não pode aderir ao Simples Nacional.
-> (E) não é válido, pois, embora possa se enquadrar como microempresa, não pode aderir ao Simples Nacional.
->
-> **Marquei:** E · **Gabarito:** C
->
-> > [!success] Resposta
-> > **C.** Duas travas, e a alternativa tem que trazer as duas:
-> >
-> > 1. **Cooperativa (salvo de consumo) não pode ser ME/EPP nem optar** pelo Simples: art. 3º, §4º, VI. Ela é excluída "para nenhum efeito legal" do tratamento diferenciado.
-> > 2. **ICMS devido por substituição tributária fica fora do DAS**: art. 13, §1º, XIII, "a". Vale até para quem é optante; o DAS não quita o ICMS-ST.
-> >
-> > **Por que E erra:** diz que ela "poderia se enquadrar como microempresa". O §4º, VI a barra de ser ME/EPP, não só de optar. **Por que D erra:** afirma que o ICMS-ST pode ir no DAS, o que é falso.
-> >
-> > **Pegadinha:** a banca acerta o primeiro ponto e erra o segundo (ou o contrário). Confira sempre os dois.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º VI e art. 13 §1º XIII "a" · cofre `MATERIAS/P2 - Direito Tributário.md:1907` (vedações por forma jurídica)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe duas vedações do art. 3º, §4º, só como distratores: a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E); a cooperativa (inciso VI) e o ICMS-ST fora do DAS (art. 13, §1º, XIII, a) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
-
-> [!question]- 21/09 15:56 · Direito Tributário · VUNESP (Pref GRU 2019, #879962) — Vedações: S/A e fretamento contínuo
-> "Transportando Pessoas XPTO S/A" presta transporte coletivo municipal de trabalhadores, na modalidade fretamento contínuo. De acordo com a legislação, essa empresa:
->
-> (A) poderá ser optante do Simples Nacional, independentemente de se enquadrar como ME ou EPP.
-> (B) não poderá ser optante do Simples Nacional, em razão da sua forma de constituição.
-> (C) poderá usufruir dos benefícios tributários do Simples Nacional, ainda que não seja optante, em razão da natureza do serviço.
-> (D) poderá usufruir apenas dos benefícios não tributários do Simples Nacional, mesmo que seja optante.
-> (E) não poderá ser optante, porque não realiza transporte de estudantes de baixa renda.
->
-> **Marquei:** D · **Gabarito:** B
->
-> > [!success] Resposta
-> > **B.** O que veda a empresa é a **forma de constituição: sociedade por ações** (art. 3º, §4º, X; na Res. CGSN 140, art. 15, XI). Sociedade por ações fica fora do tratamento diferenciado "para nenhum efeito legal".
-> >
-> > **A pegadinha é o transporte.** A vedação de transporte de passageiros do art. 17 é só de **intermunicipal e interestadual** (com exceções, como fretamento contínuo em área metropolitana para estudantes ou trabalhadores). O serviço aqui é **municipal**, então nem entra nessa vedação. E "não realiza transporte de estudantes de baixa renda" (E) é invenção: a exceção é para estudantes ou trabalhadores, e nem seria necessária.
-> >
-> > **Por que D erra:** o §4º diz "para nenhum efeito legal", então nem benefícios não tributários sobram.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º X · cofre `MATERIAS/P2 - Direito Tributário.md:1907` e `:1915` (vedações e transporte)
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2025 Arraial do Cabo Q18 (gab. D) cobrou a vedação do art. 17, XII, da LC 123 (assessoria creditícia e gestão de crédito); a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e repetiu a vedação da S/A (art. 3º, §4º, X) como distrator na alternativa (E); este cobra a vedação por forma de constituição (S/A) e a exceção do fretamento contínuo · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]] · E a FCC 2026 SEFAZ-GO (Específicos) Q39 (gab. C, preliminar) cobrou outro ângulo das vedações: sócio domiciliado no exterior e transporte intermunicipal e interestadual de passageiros (salvo fluvial) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
-
-> [!question]- 21/09 15:57 · Direito Tributário · FCC (Pref Barueri 2026, #3906950) — O que o DAS não exclui
-> O recolhimento por documento único não exclui a incidência de outros impostos e contribuições devidos como contribuinte ou responsável, aplicando-se a legislação das demais pessoas jurídicas. Observar-se-á a legislação aplicável às demais PJ em relação a:
->
-> I. ISSQN devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte.
-> II. IPTU devido pelas empresas de pequeno porte, quando for feita a opção pelo seu pagamento parcelado.
-> III. ISSQN devido na importação de serviços.
-> IV. IBS devido pelas empresas de pequeno porte, relativamente às prestações de serviços envolvendo o fornecimento de bens materiais sujeitos a esse imposto.
->
-> (A) I, II, III e IV.  (B) II e IV, apenas.  (C) I e III, apenas.  (D) I e IV, apenas.  (E) II e III, apenas.
->
-> **Marquei:** D · **Gabarito:** C
->
-> > [!success] Resposta
-> > **C (I e III).** São exatamente os dois casos de ISS do art. 13, §1º, XIV: **(a)** ISS sujeito a substituição tributária ou retenção na fonte e **(b)** ISS na importação de serviços.
-> >
-> > **IV** (IBS) você marcou por entrar na D: o item mistura ISS e IBS, e o IBS não consta desse rol de exceções do §1º. **II** cria uma condição que a lei não tem: "IPTU com opção pelo pagamento parcelado" não está no §1º. (IPTU só cairia na cláusula residual do XV, "demais tributos não relacionados", sem essa condição de parcelamento.)
-> >
-> > **Dica:** decore o ISS do §1º pelos dois gatilhos, **retenção/substituição** e **importação**.
-> >
-> > ⚠️ **Ponto que confere pouco:** não achei fundamento na LC 123 para o gabarito descartar o II além de "a condição do parcelamento não existe". Se cair de novo, siga a literalidade do XIV.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 13 §1º, XIII a XV · (pouco confiável no item II, ver aviso)
-
-> [!question]- 21/09 15:57 · Direito Tributário · CEBRASPE (SEFAZ AC 2024, #2924815) — Requisitos do MEI
-> Para se enquadrar como MEI, o empresário deve atender requisitos cumulativos, sendo-lhe permitido:
->
-> (A) contratar no máximo um único empregado, remunerado com um salário mínimo ou o piso da categoria.
-> (B) ser constituído na forma de startup.
-> (C) ser optante pelo lucro presumido e seguir os requisitos da modalidade escolhida.
-> (D) auferir receita bruta acumulada nos anos-calendário anterior e em curso de até R$ 180 mil.
-> (E) possuir dois ou mais estabelecimentos.
->
-> **Marquei:** C · **Gabarito:** A
->
-> > [!success] Resposta
-> > **A.** Art. 18-C: pode ser MEI quem tem **um único empregado** que receba **exclusivamente 1 salário mínimo ou o piso da categoria**.
-> >
-> > **Por que as outras erram:**
-> > - **B:** startup é vedada ao MEI (art. 18-A, §4º, V, incluído pela LC 167/2019).
-> > - **C:** o MEI é **optante pelo Simples Nacional**, não pelo lucro presumido (art. 18-A, §1º).
-> > - **D:** o limite é **R$ 81.000,00** no ano-calendário anterior (art. 18-A, §1º), não R$ 180 mil.
-> > - **E:** mais de um estabelecimento é vedado (art. 18-A, §4º, II).
-> >
-> > ⚠️ O PDF traz o texto antigo e o novo lado a lado (R$ 60 mil cortado, R$ 81 mil vigente). Na prova, use o valor do último texto.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §1º e §4º, art. 18-C
-
-> [!question]- 21/09 15:57 · Direito Tributário · FCC (Pref J Guararapes 2024, #3113729) — Omissão de receita
-> De acordo com a LC 123/2006, no que diz respeito à omissão de receita:
->
-> (A) as administrações poderão utilizar notificação prévia para autorregularização, que constituirá início de procedimento fiscal.
-> (B) se utilizarem a notificação prévia, fica prejudicada a possibilidade de ação fiscal individual.
-> (C) é permitida a assistência mútua e a permuta de informações entre as Fazendas, para planejamento ou execução de procedimentos fiscais, mediante convênio específico.
-> (D) aplicam-se às ME e EPP as presunções de omissão de receita existentes nas legislações dos impostos e contribuições incluídos no Simples Nacional.
-> (E) aplicam-se às ME e EPP, exclusivamente, as presunções de omissão de receita da legislação do Imposto de Renda.
->
-> **Marquei:** C · **Gabarito:** D
->
-> > [!success] Resposta
-> > **D.** É a literalidade do **art. 34, caput**: valem as presunções de omissão de receita **da legislação de cada tributo incluído no Simples** (não só a do IR).
-> >
-> > **O que derruba as outras (art. 34):**
-> > - **A:** a notificação prévia **não** constituirá início de procedimento fiscal (§3º).
-> > - **B:** a notificação vale "**sem prejuízo de ação fiscal individual**" (§3º).
-> > - **C:** a assistência mútua e a permuta de informações são permitidas (§1º) **sem exigir convênio específico**. O erro está no "mediante convênio".
-> > - **E:** "exclusivamente" do IR é falso; vale a legislação de todos os tributos do Simples.
-> >
-> > **Pegadinha:** a banca adiciona um requisito que a lei não tem ("convênio específico") ou inverte um efeito ("constituirá", "prejudicada").
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 34, caput, §1º e §3º
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tema (presunções de omissão de receita), outro dispositivo — a IBAM 2026 Guarulhos Tarde cobrou as presunções do art. 335 da LC 214/2025 (RIR, art. 293) em quatro questões: Q141 (gab. C, passivo fictício, inciso III), Q144 (gab. E, suprimento de caixa por sócio, inciso VIII), Q150 (gab. A, diferença de estoques, inciso IX) e Q153 (gab. C, saldo credor de caixa, inciso II); este cobra o art. 34 da LC 123 (presunções da legislação de cada tributo do Simples) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q150]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
-
-> [!question]- 21/09 15:58 · Direito Tributário · VUNESP (Pref SP 2023, #2635932) — Regras gerais do Estatuto (MEI e cooperativa)
-> De acordo com a LC 123/2006, é correto afirmar que:
->
-> (A) o empresário individual que exerça atividade de comercialização e processamento de produtos extrativistas, observadas as condições da lei, poderá optar pela sistemática de recolhimento do Simples Nacional.
-> (B) o MEI constituído na forma de startup poderá optar pelo Simples, em valores fixos mensais, independentemente da receita bruta do mês.
-> (C) o desenquadramento do empresário individual como microempresa implicará alteração ou restrição em relação a contratos anteriormente firmados.
-> (D) o MEI é política pública para legalização de pequenos e médios empresários, com formalização de caráter eminentemente econômico e fiscal.
-> (E) poderão se beneficiar do tratamento diferenciado as PJ constituídas como cooperativa, salvo as de consumo.
->
-> **Marquei:** E · **Gabarito:** A
->
-> > [!success] Resposta
-> > **A.** Art. 18-A, §4º-A: quem exerce **comercialização e processamento de produtos extrativistas** pode optar pelo MEI, observadas as demais condições.
-> >
-> > **Por que as outras erram:**
-> > - **B:** MEI **startup** é vedado (art. 18-A, §4º, V).
-> > - **C:** o desenquadramento **não implica** alteração, denúncia ou restrição em contratos anteriores (art. 3º, §3º).
-> > - **D:** o art. 18-E diz que o MEI visa à formalização de **pequenos empreendimentos** e à inclusão social e previdenciária, e a formalização **não tem caráter eminentemente econômico ou fiscal** (§1º).
-> > - **E:** cooperativa, **salvo as de consumo**, é justamente a que **não pode** se beneficiar do tratamento diferenciado (art. 3º, §4º, VI). Você inverteu a regra: a exceção (consumo) é a única que pode.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §4º-A, art. 3º §3º e §4º VI, art. 18-E
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E) só como distratores; a cooperativa, salvo as de consumo (art. 3º, §4º, VI), e o MEI (art. 18-A) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
-
-> [!question]- 21/09 15:58 · Direito Tributário · CEBRASPE (MPC TCE-PA 2019, #974730) — ME/EPP em licitações
-> Julgue os itens, sobre o tratamento das ME e EPP em licitações:
->
-> I. ME e EPP poderão participar de licitação mesmo que possuam débitos tributários pendentes de regularização.
-> II. Nas licitações, o desempate dá preferência às ME/EPP; empate é proposta igual ou até 10% superior à melhor (em pregão, até 5%).
-> III. A lei prevê hipóteses especiais de licitações direcionadas, direta ou indiretamente, a ME e EPP.
-> IV. Poderão emitir cédula de crédito microempresarial as ME/EPP titulares de créditos de empenhos liquidados por órgãos da União, dos Estados, do DF e dos Municípios não pagos em até 30 dias da liquidação.
->
-> (A) Apenas I e III.  (B) Apenas I e IV.  (C) Apenas II e III.  (D) Apenas II e IV.  (E) Todos certos.
->
-> **Marquei:** C · **Gabarito:** E
->
-> > [!success] Resposta
-> > **E (todos certos).**
-> >
-> > - **I:** art. 43: a ME/EPP **apresenta toda a documentação fiscal mesmo com restrição** e, se houver, ganha prazo para regularizar quando for declarada vencedora. A regularidade só é exigida para **assinatura do contrato** (art. 42).
-> > - **II:** art. 44, §1º e §2º: empate em até **10%** e, no **pregão**, até **5%**.
-> > - **III:** art. 48: licitação exclusiva nos itens de até R$ 80 mil, subcontratação que a administração **pode** exigir (II) e cota de até 25% para bens divisíveis.
-> > - **IV:** art. 46: cédula de crédito microempresarial para empenhos liquidados **não pagos em 30 dias**.
-> >
-> > Você marcou C por descartar o **I**, achando que débito pendente barraria a participação. O engano típico: o débito não impede participar, só atrasa a regularização exigida até a assinatura.
-> >
-> > ⚠️ O PDF traz a redação com "Vide Lei 14.133/2021": as regras convivem com a Lei de Licitações atual.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), arts. 42, 43, 44, 46 e 48
-
-> [!question]- 21/09 15:59 · Direito Tributário · VUNESP (Pref SP 2023, #2635938) — Sociedade de propósito específico (SPE)
-> Nos termos que autoriza a LC 123/2006, a sociedade de propósito específico:
->
-> (A) não terá direito a créditos relativos a impostos e contribuições abrangidos pelo Simples Nacional na aquisição de bens destinados à exportação.
-> (B) poderá ser integrada por pessoas jurídicas, desde que ao menos uma delas seja optante pelo Simples Nacional.
-> (C) apurará o IRPJ com base no lucro presumido.
-> (D) deverá apurar Cofins e PIS/PASEP de modo cumulativo.
-> (E) poderá exercer atividade vedada às ME e EPP, ainda que optantes.
->
-> **Marquei:** C · **Gabarito:** A
->
-> > [!success] Resposta
-> > **A.** Art. 56, §3º: a aquisição de bens destinados à exportação pela SPE **não gera direito a créditos** de impostos e contribuições do Simples.
-> >
-> > **Por que as outras erram (art. 56):**
-> > - **B:** **não podem integrar** a SPE PJ **não optantes** (§1º). Todas têm de ser optantes, não basta uma.
-> > - **C:** a SPE apura IRPJ pelo **lucro real**, com escrituração de Diário e Razão (§2º, IV).
-> > - **D:** Cofins e PIS/PASEP **não cumulativos** (§2º, V).
-> > - **E:** a SPE **não pode** exercer atividade vedada às ME/EPP optantes (§5º).
-> >
-> > **Macete SPE:** sociedade **limitada**, sócios **optantes**, lucro **real**, PIS/Cofins **não cumulativo**, exporta **só** bens dos sócios e **sem crédito**.
-> >
-> > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 56 §1º a §5º
-
-> [!question]- 21/09 20:43 · Direito Tributário · IBAM (Pref Araraquara) — Taxa de licença e ciclos do poder de polícia
-> #1120324 IBAM - 2016 - Auditor Fiscal Tributário Municipal (Pref Araraquara)
-> A taxa de licença para funcionamento de um estabelecimento urbano tem como hipótese de incidência:
-> (A) a prestação do serviço público de licenciamento de atividades urbanas.
-> (B) o exercício do Poder de Polícia, na sua fase de consentimento de polícia.
-> (C) a prestação do serviço público de ordenamento do solo urbano.
-> (D) o exercício do Poder de Polícia, na sua fase de fiscalização de polícia.
->
-> **Marquei:** A · **Gabarito:** B
->
-> **Obs. (comentário do professor, resumido):** a taxa de licença para funcionamento resulta do poder de polícia, não da prestação de serviço público. Ciclos do poder de polícia: **Ordem** (norma legal que fixa condições e restrições); **Consentimento** (autorização do Estado para o particular exercer a atividade ou usar a propriedade, caso da licença de funcionamento); **Fiscalização** (o Estado confere se a Ordem e o Consentimento estão sendo cumpridos); **Sanção** (medida coercitiva pelo descumprimento).
->
-> > [!success] Resposta
-> > Gabarito B. A licença de funcionamento é taxa de **poder de polícia**, e o ato que a gera é o **consentimento** (alvará/licença). A errou por tratar como serviço público; D troca a fase pela fiscalização, que é o fato gerador de outra taxa (a de fiscalização do estabelecimento).
-> >
-> > O fato gerador da taxa é o exercício **regular** do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível (CTN, arts. 77 e 78). Pegadinha: alternativa que chama licença ou alvará de "serviço público".
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:204-212` (arts. 77 e 78 do CTN). Os quatro ciclos do poder de polícia não têm trecho no cofre, vêm do comentário do professor.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (taxa de licença), outro ângulo — a IBAM 2026 Guarulhos Tarde cobrou a taxa de licença do Código Tributário Municipal (Lei 7.966/2021): Q83 (gab. B, taxa anual do feirante, art. 163), Q92 (gab. E, contribuinte na ocupação do solo, arts. 176 e 177) e Q98 (gab. B, incidência na outorga e na renovação, art. 178); a Guarulhos Manhã Q61 (gab. A) trouxe o poder de polícia só como distrator na alternativa (B), sobre a taxa por postes; nenhuma das 9 provas cobrou os ciclos do poder de polícia (ordem, consentimento, fiscalização e sanção) que este cobra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q83]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q92]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q98]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
-
-> [!question]- 21/09 20:45 · Direito Tributário · IBAM (Procurador Autárquico IBASS) — COSIP e progressividade
-> #2360047 IBAM - 2023 - Procurador Autárquico (IBASS)
-> O Prefeito do Município de Saquarema consulta você sobre a possibilidade de fixação de alíquotas progressivas para a contribuição para o custeio da iluminação pública entre os consumidores de energia elétrica. O objetivo seria fazer incidir uma alíquota maior sobre a conta daqueles que consomem mais.
-> De forma a emitir um parecer correto, sua breve resposta deve ser:
-> (A) é possível, por não afrontar o princípio da capacidade contributiva; aliás nem é imposto, nem taxa, é sim sui generis
-> (B) é possível, por não afrontar o princípio da capacidade contributiva, pois se trata de um imposto
-> (C) não é possível, por afrontar o princípio da capacidade contributiva, pois se trata de taxa revestida de contribuição
-> (D) não é possível, por afrontar o princípio da capacidade contributiva, pois não se pode presumir riqueza de consumo maior
->
-> **Marquei:** D · **Gabarito:** A
->
-> **Obs.:** não conhecia esse dispositivo. Novidade para mim.
->
-> **Comentário do professor (resumido):** a questão cobra a jurisprudência do STF sobre a COSIP, **RE 573.675** (Plenário, Rel. Min. Ricardo Lewandowski, repercussão geral, 25/03/2009). (I) Restringir os contribuintes aos consumidores de energia elétrica não ofende a isonomia, pois não dá para identificar todos os beneficiários. (II) A progressividade, que resulta do rateio do custo da iluminação entre os consumidores, não afronta a capacidade contributiva. (III) É tributo **sui generis**: não é imposto, porque a receita tem finalidade específica, nem taxa, porque não há contraprestação individualizada. A capacidade contributiva vale, de modo geral, para todas as espécies tributárias (CF, art. 145, § 1º; STF, RE 406.955 AgR, sobre IPVA).
->
-> > [!success] Resposta
-> > Gabarito A. Segundo o STF (RE 573.675), a COSIP (CF, art. 149-A) é tributo **sui generis**, nem imposto nem taxa. Alíquota progressiva pelo consumo de energia é possível: ela só faz o rateio do custo do serviço e não fere a capacidade contributiva. B e C erram a natureza jurídica; D erra a conclusão.
-> >
-> > Reforço: a **SV 41** proíbe remunerar iluminação pública por **taxa**. O art. 149-A, após a EC 132, também cobre sistemas de monitoramento para segurança e preservação de logradouros públicos, e a cobrança pode vir na fatura de energia. Pegadinha: alternativa que chama a COSIP de taxa ou de imposto.
-> >
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br).
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
-
-### 22/09
-
-> [!question]- 22/09 13:45 · Direito Tributário · VUNESP (Pref. Aparecida-SP 2024) — Taxas: efetivo, potencial, específico e divisível
-> TEC #3210119. No que se refere às taxas pela utilização de serviços públicos, é correto afirmar que tais serviços, a fim de legitimarem a cobrança do tributo, são considerados
->
-> (A) divisíveis, quando possam ser destacados em unidades autônomas de intervenção, de utilidade ou de necessidades públicas.
-> (B) específicos, quando suscetíveis de utilização, separadamente, por parte de cada um dos seus usuários.
-> (C) <mark style="background:#affad1">utilizados potencialmente pelo contribuinte quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento.</mark>
-> (D) <mark style="background:rgba(163, 67, 31, 0.2)">utilizados efetivamente pelo contribuinte quando, sendo de utilização compulsória, sejam postos à sua disposição em efetivo funcionamento.</mark>
-> (E) utilizados potencialmente pelo contribuinte quando por ele usufruídos a qualquer título.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
-> **Obs.:** sempre confundo essa parte de potencial, efetivo, divisível e específico com relação às taxas.
->
-> > [!success] ✅ Resposta — C
-> > **Art. 79, I, "b", CTN, literal.** Utilização potencial = <mark style="background:#fff88f">utilização compulsória + posto à disposição + atividade administrativa em efetivo funcionamento</mark>. A banca só trocou as definições entre os pares:
-> >
-> > - **(A)** e **(B)** invertem **específico** × **divisível**.
-> > - **(D)** e **(E)** invertem **efetivo** × **potencial**. Na D, "efetivo funcionamento" é do **serviço** (está rodando), não do uso.
->
-> > [!example]- 🧩 Quadro — os quatro termos do art. 79
-> > | Termo | Definição (art. 79) | Gancho |
-> > | --- | --- | --- |
-> > | **Efetivamente** | usufruído a qualquer título | usei |
-> > | **Potencialmente** | utilização <span class="g-cond">compulsória</span> + posto à disposição + atividade em efetivo funcionamento | podia usar, e era obrigatório |
-> > | **Específico** | destacado em **unidades autônomas** de intervenção, utilidade ou necessidade pública | sei **qual** serviço é |
-> > | **Divisível** | utilização **separada por cada usuário** | sei **quanto** cada um usou |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A VUNESP mantém o texto do CTN e troca só o rótulo (específico ↔ divisível, efetivo ↔ potencial). Leia a definição e pergunte qual rótulo é dela, não o contrário.
->
-> > [!tip] 💡 Macete
-> > **ES**pecífico = **dES**tacado · **DIV**isível = **DIV**idido por usuário · **POT**encial = **P**osto + **O**brigatório + **T**rabalhando.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Taxas (arts. 77 a 80)|Direito Tributário › Taxas]] — **grifado agora:** art. 79, I, "b" (núcleo da utilização potencial), II ("destacados em unidades autônomas") e III ("utilização, separadamente, por parte de cada um").
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:216`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q32 (gab. A) cobrou o serviço "específico e divisível" nos itens (2) e (16), e a IBAM 2026 Guarulhos Q86 (gab. D, preliminar) cobrou o mesmo par (CTN, arts. 77 e 79) ao afastar a taxa de pavimentação, obra de benefício geral e indivisível; a Guarulhos Manhã Q61 (gab. A, preliminar) cobrou a taxa estadual de bombeiros (STF, Tema 1.282), com a utilização efetiva ou potencial só no texto da alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
-
-> [!question]- 22/09 13:48 · Direito Tributário · VUNESP (ISS São Paulo 2023) — Contribuições sociais e CIDE: art. 149, §2º, CF
-> TEC #2635863. Segundo o regramento constitucional, no que se refere às contribuições sociais e de intervenção no domínio econômico, é correto afirmar que
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">incidirão sobre as receitas decorrentes de exportação</mark> e também sobre a importação de bens ou serviços.
-> (B) incidirão sobre bens ou serviços cujo destinatário seja pessoa jurídica, não podendo a pessoa natural ser equiparada para esse fim.
-> (C) terão alíquotas ad valorem tendo por base a unidade de medida adotada na exportação e na importação de bens ou serviços.
-> (D) incidirão sobre as receitas decorrentes de exportação de bens ou serviços e não incidirão sobre a importação de serviços.
-> (E) <mark style="background:#affad1">poderão ter alíquotas ad valorem tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 E
-> **Obs.:** o texto da Constituição falando sobre esse tributo não é de muita recorrência minha. É um gap que vem sendo explorado em concursos de nível municipal.
->
-> **Resposta do professor (colada):**
-> resposta do professor:
-> e)  poderão ter alíquotas ad valorem tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro. CORRETA.
->
-> A sentença segue o regramento constitucional (CF);
-> Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
-> § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
-> III - poderão ter alíquotas:
-> a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;
-> b) específica, tendo por base a unidade de medida adotada.
->
-> > [!success] ✅ Resposta — E
-> > **Art. 149, §2º, III, "a", CF.** <mark style="background:#fff88f">As contribuições sociais e a CIDE não incidem sobre receitas de exportação e incidem também sobre a importação</mark>; as alíquotas podem ser ad valorem ou específicas.
-> >
-> > - **(A)** e **(D)** — exportação é <span class="g-cond">não incidência</span> (§2º, I).
-> > - **(D)** — importação de serviços **incide** (§2º, II).
-> > - **(C)** — mistura ad valorem com **unidade de medida**, que é da alíquota **específica**.
-> > - **(B)** — a pessoa natural importadora <span class="g-cond">pode</span> ser equiparada a pessoa jurídica, na forma da lei (§3º).
->
-> > [!example]- 🧩 Quadro — art. 149, §2º
-> > | Inciso | Regra | Erra |
-> > | --- | --- | --- |
-> > | I | **não** incidem sobre receitas de **exportação** | A, D |
-> > | II | incidem **também** sobre a **importação** de produtos ou serviços | D |
-> > | III, a | alíquota **ad valorem**: faturamento, receita bruta, valor da operação; na importação, **valor aduaneiro** | — (é a E) |
-> > | III, b | alíquota **específica**: **unidade de medida** adotada | C |
-> > | §3º | pessoa natural importadora <span class="g-cond">pode</span> ser equiparada a PJ | B |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Trocar o sinal da exportação/importação e cruzar as duas espécies de alíquota (ad valorem com unidade de medida).
->
-> > [!tip] 💡 Macete
-> > **E**xportação **E**xonera · **I**mportação **I**ncide · **ad valorem** = **valor** (faturamento, receita, operação, aduaneiro) · **específica** = **medida**.
->
-> > [!quote]- 📜 Texto literal — CF, art. 149
-> > § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
-> > I - <span class="g-cond">não incidirão</span> sobre as receitas decorrentes de exportação;
-> > II - incidirão também sobre a importação de produtos estrangeiros ou serviços;
-> > III - poderão ter alíquotas: a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; b) específica, tendo por base a unidade de medida adotada.
-> > § 3º A pessoa natural destinatária das operações de importação <span class="g-cond">poderá</span> ser equiparada a pessoa jurídica, na forma da lei.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Espécies de Tributos;|Direito Tributário › Espécies de Tributos]] — o cofre só tem o caput do art. 149; o §2º e o §3º **não estão no cofre** (nada a grifar).
-> > **Fonte:** internet CF, art. 149, §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm · resposta do professor colada na captura
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
-
-> [!question]- 22/09 13:51 · Direito Tributário · IBAM (Pref. Mogi Mirim 2026) — IPTU: zona urbana, base de cálculo e progressividade
-> TEC #4163857. O IPTU incide sobre a propriedade, o domínio útil ou a posse de bem imóvel localizado na zona urbana do município. Analise as afirmativas a seguir.
->
-> I. Para fins deste imposto, considera-se zona urbana a definida em lei municipal, observado o requisito mínimo de existência de pelo menos <span class="g-num">dois melhoramentos</span> construídos pelo poder público.
-> II. A base de cálculo do imposto é o valor venal do imóvel, o qual <span class="g-cond">não deve considerar</span> o valor dos bens móveis mantidos em caráter permanente para fins de exploração do bem.
-> III. O imposto predial e territorial urbano pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes de acordo com a localização e o uso do prédio.
->
-> Está correto o que se afirma em: (A) II, apenas. · (B) I e III, apenas. · <mark style="background:#affad1">(C) I, II e III.</mark> · (D) I e II, apenas.
->
-> **Marquei:** 🟩 C · **Gabarito:** 🟩 C (acertei)
-> **Obs.:** acertei, mas essa parte de a zona urbana definida em lei municipal ter que observar os requisitos mínimos de melhoramentos me confunde com algum outro dispositivo que não lembro bem, mas fala que existe a possibilidade de ser dispensada essa prerrogativa obrigatória. E a base de cálculo do IPTU: sempre fico na dúvida se os bens móveis integram ou não, porque tenho na memória que algum outro tributo considera para sua base de cálculo, mas não me recordo bem.
->
-> > [!success] ✅ Resposta — C (todas certas)
-> > - **I** — art. 32, §1º, CTN: mínimo de <span class="g-num">2 dos 5</span> melhoramentos, construídos ou mantidos pelo poder público.
-> > - **II** — art. 33, parágrafo único, CTN: <mark style="background:#fff88f">não se considera o valor dos bens móveis mantidos no imóvel</mark>, em caráter permanente ou temporário.
-> > - **III** — art. 156, §1º, I e II, CF (depois da EC 29/2000): progressivo pelo valor; alíquotas diferentes por localização e uso.
-> >
-> > **O dispositivo que dispensa os melhoramentos** é o **art. 32, §2º, CTN**: áreas urbanizáveis ou de expansão urbana, de loteamentos aprovados, podem ser consideradas urbanas <span class="g-cond">mesmo que localizadas fora</span> da zona do §1º (Súmula 626 STJ — ver o callout seguinte).
-> >
-> > **Os bens móveis que você lembra** são provavelmente o **imóvel por acessão intelectual** do Código Civil de 1916 (móvel que o dono deixa de propósito no imóvel, como as máquinas de uma fábrica). Era imóvel para o direito civil — e é justamente o que o art. 33 manda tirar da base. O CC/2002 nem tem mais essa categoria.
->
-> > [!example]- 🧩 Quadro — os três pontos do IPTU cobrados
-> > | Ponto | Regra | Dispositivo |
-> > | --- | --- | --- |
-> > | Zona urbana | lei municipal + <span class="g-num">2 de 5</span> melhoramentos | CTN 32, §1º |
-> > | Expansão urbana | loteamento aprovado, **sem** exigir melhoramentos | CTN 32, §2º · Súmula 626 STJ |
-> > | Base de cálculo | valor venal, **sem** os bens móveis | CTN 33, parágrafo único |
-> > | Alíquotas | progressiva pelo valor; diferente por localização e uso | CF 156, §1º (EC 29/2000) |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > "Requisito mínimo de melhoramentos" está certo para a zona urbana, mas a banca pode dizer que ele vale "em qualquer hipótese" — aí erra, por causa do §2º.
->
-> > [!quote]- 📜 Texto literal — CTN, arts. 32, §2º, e 33, parágrafo único
-> > Art. 32, § 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, <span class="g-cond">mesmo que localizados fora</span> das zonas definidas nos termos do parágrafo anterior.
-> >
-> > Art. 33, parágrafo único. Na determinação da base de cálculo, <span class="g-cond">não se considera</span> o valor dos bens móveis mantidos, em caráter permanente ou temporário, no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula 626. O art. 32, §2º, está no cofre só como resumo (linha da tabela "Flexibilização"); o art. 33, parágrafo único, **não está no cofre**.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3268` e `:3247` · internet CTN — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a mesma regra do item III, o IPTU progressivo pelo valor do imóvel (CF, art. 156, §1º, I), junto com a base atualizada pelo Executivo e a competência do Município da situação do bem; a Q91 (gab. A, preliminar) cobrou a zona urbana e o loteamento aprovado pela lei de Guarulhos (outro ângulo do item I); a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou o valor venal como base de cálculo (item II), sem tratar dos bens móveis · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]]
-
-> [!question]- 22/09 13:53 · Direito Tributário · (continuação da IBAM Mogi Mirim) — Súmula 626 STJ: zona urbana × área de expansão urbana
-> Sempre importante relembrar a Súmula 626 do STJ: "A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN."
->
-> **Obs.:** sobre a questão anterior, que estava com dúvida sobre os melhoramentos exigíveis para ter zona urbana: essa súmula responde, mas ainda fica nebuloso para mim entender a diferença. Me explique.
->
-> > [!success] ✅ Resposta
-> > São **dois caminhos** para o imóvel pagar IPTU, e <mark style="background:#fff88f">o requisito dos melhoramentos só vale no primeiro</mark>: a **zona urbana** propriamente dita (§1º). Na **área urbanizável ou de expansão urbana** (§2º), basta a lei municipal e o loteamento aprovado.
-> >
-> > Lógica: a área de expansão ainda **vai** receber a infraestrutura. Exigir os melhoramentos agora impediria o Município de tributar o loteamento que ele mesmo aprovou para virar cidade.
->
-> > [!example]- 🧩 Quadro — zona urbana × expansão urbana
-> > | | Zona urbana (§1º) | Área urbanizável / de expansão (§2º) |
-> > | --- | --- | --- |
-> > | O que é | o miolo já urbanizado | loteamento aprovado, ainda sendo ocupado |
-> > | Quem define | <span class="g-comp">lei municipal</span> | <span class="g-comp">lei municipal</span> |
-> > | Melhoramentos | **mínimo <span class="g-num">2 de 5</span>**, construídos ou mantidos pelo poder público | **dispensados** (Súmula 626) |
->
-> > [!warning] ⚠️ Cuidado — destinação rural
-> > Imóvel em zona urbana, mas **usado para exploração rural** (extrativa vegetal, agrícola, pecuária ou agroindustrial), paga **ITR**, não IPTU (DL 57/66, art. 15; STJ, REsp 1.112.646/SP, repetitivo). Localização é a regra; destinação rural comprovada é a exceção.
->
-> > [!tip] 💡 Macete
-> > Cidade **pronta** → prova os melhoramentos. Cidade **em obra** → basta o loteamento aprovado.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula STJ 626 ("não está condicionada à existência dos melhoramentos").
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3257` e `:3269` · internet CTN art. 32, §2º — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou a base de cálculo (valor venal); a IBAM 2026 Guarulhos Q91 (gab. A, preliminar) cobrou a zona urbana pela lei municipal, com o loteamento aprovado fora dos melhoramentos equiparado a urbano (Lei 6.793/2010, art. 1º, §2º), mesma ideia do art. 32, §2º, do CTN; este cobra a zona urbana e a área de expansão (art. 32, §§ 1º e 2º, e Súmula 626) · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]]
-
-> [!question]- 22/09 13:55 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ISS nas súmulas do STF e do STJ
-> TEC #2635915. Tendo por base os enunciados das Cortes Superiores, no que concerne ao Imposto Sobre Serviços de Qualquer Natureza (ISS), assinale a alternativa correta.
->
-> (A) O imposto sobre serviços <span class="g-cond">incide</span> sobre os depósitos, as comissões e taxas de desconto, cobrados pelos estabelecimentos bancários.
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">O ISS <span class="g-cond">não incide</span> na operação de arrendamento mercantil de coisas móveis.</mark>
-> (C) O fornecimento de concreto, por empreitada, para construção civil, preparado no trajeto até a obra em betoneiras acopladas a caminhões, <span class="g-cond">não é</span> prestação de serviço, sujeitando-se apenas à incidência do ICMS.
-> (D) O ISS <span class="g-cond">não incide</span> sobre o valor de serviços de assistência médica, incluindo-se neles as refeições, os medicamentos e as diárias hospitalares.
-> (E) <mark style="background:#affad1">No tocante à base de cálculo, o ISSQN incide apenas sobre a taxa de agenciamento quando o serviço prestado por sociedade empresária de trabalho temporário for de intermediação, devendo, entretanto, englobar também os valores dos salários e encargos sociais dos trabalhadores por ela contratados nas hipóteses de fornecimento de mão de obra.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 E
-> **Obs.:** acho que já errei duas vezes essa questão. Não consigo visualizar bem ainda para acertar.
->
-> > [!success] ✅ Resposta — E
-> > **Súmula 524 STJ, literal.** <mark style="background:#fff88f">Intermediação → base é só a taxa de agenciamento; fornecimento de mão de obra → base inclui salários e encargos</mark>. As outras quatro são súmulas com o **sinal invertido**.
-> >
-> > **Para visualizar a E:** no **agenciamento** a empresa só faz a ponte (o vínculo do trabalhador é com o tomador), então o serviço dela vale a comissão. No **fornecimento**, os trabalhadores são dela: o que ela vende é a mão de obra inteira, salário incluído. É o mesmo par que o cofre já usa no local de pagamento do ISS.
->
-> > [!example]- 🧩 Quadro — as cinco súmulas
-> > | Alt. | Súmula | O que ela diz de verdade |
-> > | --- | --- | --- |
-> > | A | **588 STF** | ISS <span class="g-cond">não</span> incide sobre depósitos, comissões e taxas de desconto bancários |
-> > | B | **138 STJ** | ISS <span class="g-cond">incide</span> no arrendamento mercantil de coisas móveis (STF: leasing financeiro e lease-back sim; operacional não) |
-> > | C | **167 STJ** | concreto por empreitada, preparado na betoneira a caminho da obra, **é serviço**, sujeito <span class="g-cond">apenas</span> ao ISS |
-> > | D | **274 STJ** | ISS <span class="g-cond">incide</span> sobre assistência médica, **incluindo** refeições, medicamentos e diárias hospitalares |
-> > | E | **524 STJ** | intermediação → só a taxa de agenciamento; fornecimento de mão de obra → salários e encargos entram |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Em questão de súmulas de ISS, a VUNESP mantém o enunciado e inverte o verbo (incide ↔ não incide). Você marcou a B porque a 138 STJ tem o sinal oposto.
->
-> > [!tip] 💡 Macete
-> > **Banco** (depósito, comissão, desconto) = **não**. **Leasing, concreto, hospital** = **sim**, e só ISS. Trabalho temporário: **ponte** = comissão; **equipe própria** = tudo.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|Direito Tributário › ISS]] — o cofre tem agenciamento × fornecimento (linha 3366) e o leasing no STF (linha 3277), mas **nenhuma das cinco súmulas** (nada a grifar).
-> > **Fonte:** internet súmulas 588 STF e 138, 167, 274, 524 STJ — https://scon.stj.jus.br/SCON/sumstj/ · https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (ISS), outro ângulo — a IBAM 2026 Bragança Q34 (gab. D) cobrou a responsabilidade do tomador e o lançamento por homologação; a IBAM 2026 Guarulhos Q97 (gab. E, preliminar) cobrou a incidência do ISS em relação ao ICMS (CTM, art. 140, §6º); este cobra incidência e base de cálculo pelas súmulas · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]] · E a FCC 2026 SEFAZ-GO (Específicos) Q37 (gab. D, preliminar) cobrou outro ângulo do ISS pelas súmulas: a SV 31 (locação de bens móveis não sofre ISS) e o transporte intramunicipal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q37]]
-
-> [!question]- 22/09 13:56 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ITBI na consolidação da propriedade fiduciária
-> TEC #2635884. Acerca do imposto sobre a transmissão onerosa de bens imóveis (ITBI), ocorrendo a consolidação da propriedade em razão do inadimplemento do devedor fiduciante, é correto afirmar, com base na jurisprudência do STJ, que
->
-> (A) nas operações diretas, sem intermediação de instituição financeira, incide sobre a compra e venda entre vendedor e comprador e não sobre a constituição da garantia, assim, se a garantia é executada em razão do inadimplemento do fiduciante, não há novo fato gerador do imposto.
-> (B) na transferência de imóvel pela compra e pela venda feitas com alienação fiduciária, há incidência do imposto em razão da compra e venda, mas não há incidência do imposto sobre o direito real de garantia oriundo do pacto acessório de alienação fiduciária, porquanto legalmente excetuado como hipótese de incidência, motivo pelo qual a operação inversa também não caracteri[za fato gerador].
-> (C) nessa operação, embora haja fato gerador do imposto, não haverá pagamento, porque se trata de transmissão do direito real de garantia, que é hipótese de exclusão tributária constitucionalmente qualificada.
-> (D) <mark style="background:rgba(163, 67, 31, 0.2)">nessa operação, não há transferência de propriedade, posto que previamente ela já foi dada em garantia</mark> pelo devedor fiduciante ao credor fiduciário, como consequência do pacto acessório de alienação fiduciária, motivo pelo qual eventual nova cobrança do imposto caracterizará bitributação, vedada constitucionalmente.
-> (E) <mark style="background:#affad1">quando a propriedade se consolida em nome do credor fiduciário, por causa do inadimplemento do devedor fiduciante, ocorre novo fato gerador</mark>, conforme definido na Constituição Federal e no Código Tributário Nacional, consubstanciado na efetiva transferência do direito real, em sua plenitude, em favor do credor e, por esse motivo, incide o imposto.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
-> **Obs.:** me explique bem esse dispositivo, que ainda está nebuloso para mim.
->
-> **Resposta com o entendimento do STJ (colada):**
-> resposta com entendimento do stf:
-> Esse é o entendimento do STJ:
-> RECURSO ESPECIAL. TRIBUTÁRIO. CONTRATO DE COMPRA E VENDA COM ALIENAÇÃO FIDUCIÁRIA. INADIMPLEMENTO DO DEVEDOR FIDUCIANTE. POSSE PLENA DO CREDOR FIDUCIÁRIO. INCIDÊNCIA DE ITBI. OBJETO DA DEMANDA (...) 4. Na transferência de imóvel pela compra e pela venda feitas com alienação fiduciária, há incidência do ITBI em razão da compra e venda, mas não há incidência do ITBI sobre o direito real de garantia oriundo do pacto acessório de alienação fiduciária, porquanto legalmente excetuado como hipótese de incidência (art. 156, II, CF; art. 35, II, CTN). Em outras palavras, em operações triangulares, em que existe uma instituição financeira, o vendedor transfere ao comprador a propriedade plena (com incidência do ITBI), e então o comprador, agora devedor fiduciante, entrega ao banco, credor fiduciário, a propriedade fiduciária (nessa operação não há o pagamento do citado tributo, pois se trata de transmissão do direito real de garantia, que é hipótese de exclusão tributária). Em operações diretas, sem intermediação de instituição financeira, o ITBI incide sobre a compra e a venda feitas entre vendedor e comprador e não sobre a constituição da garantia. CONSOLIDAÇÃO DA PROPRIEDADE PELO INADIMPLEMENTO DO DEVEDOR FIDUCIANTE - CARACTERIZAÇÃO DO FATO GERADOR DO ITBI NOS TERMOS DO ART. 156 DA CF E 35 DO CTN 5. Hipótese distinta se dá quando a propriedade se consolida em nome do credor fiduciário ante o inadimplemento do devedor fiduciante. Nesse caso ocorre novo fato gerador, nos termos definidos pela CF e pelo CTN, consubstanciado na efetiva transferência do direito real de propriedade, em sua plenitude, em favor do credor. 6. O fato de o credor fiduciário ter a propriedade resolúvel não significa dizer que não há transmissão de propriedade, nem que não ocorre o fato gerador do ITBI. Isso porque a propriedade fiduciária é qualificada como direito real de garantia (art. 1.367 do CC/2002), com regime jurídico correspondente, razão pela qual não há incidência do ITBI na constituição da aludida garantia. A propósito, elucidativo o teor do citado dispositivo: "Art. 1.367. A propriedade fiduciária em garantia de bens móveis ou imóveis sujeita-se às disposições do Capítulo I do Título X do Livro III da Parte Especial deste Código e, no que for específico, à legislação especial pertinente, não se equiparando, para quaisquer efeitos, à propriedade plena de que trata o art. 1.231." 7. O credor fiduciário, portanto, é mero detentor do citado direito de garantia, e não pleno proprietário, o que somente ocorre com a consolidação pelo inadimplemento da dívida pelo devedor, nos termos do parágrafo único do art. 1.368-B da mesma codificação: "Art. 1.368-B. A alienação fiduciária em garantia de bem móvel ou imóvel confere direito real de aquisição ao fiduciante, seu cessionário ou sucessor. Parágrafo único. O credor fiduciário que se tornar proprietário pleno do bem, por efeito de realização da garantia, mediante consolidação da propriedade, adjudicação, dação ou outra forma pela qual lhe tenha sido transmitida a propriedade plena, passa a responder pelo pagamento dos tributos sobre a propriedade e a posse, taxas, despesas condominiais e quaisquer outros encargos, tributários ou não, incidentes sobre o bem objeto da garantia, a partir da data em que vier a ser imitido na posse direta do bem." 8. Por isso é que incide o tributo em tal momento, pois há transmissão da propriedade plena do bem, que é exatamente o fato gerador do ITBI descrito como "transmissão a qualquer título da propriedade". Tanto é assim que o art. 26, § 7º, da Lei 9.514/1997 regula o procedimento registral ressaltando, inclusive de recolhimento do ITBI. (...) (REsp n. 1.837.704/DF, relator Ministro Herman Benjamin, Segunda Turma, julgado em 5/12/2019, DJe de 27/5/2020.)
->
-> > [!success] ✅ Resposta — E
-> > **STJ, REsp 1.837.704/DF.** <mark style="background:#fff88f">Na consolidação, o credor fiduciário vira proprietário pleno: há transmissão da propriedade e, portanto, novo fato gerador do ITBI</mark>. Na constituição da garantia, não — direito real de garantia está <span class="g-cond">excetuado</span> (art. 156, II, CF; art. 35, II, CTN).
-> >
-> > - **(D)** trata a garantia como se o banco já fosse dono. Não era: a propriedade fiduciária **não se equipara** à propriedade plena (art. 1.367 CC). Não há bitributação: são dois fatos geradores diferentes (momentos 1 e 3 do quadro).
-> > - **(A)** e **(B)** usam trechos verdadeiros do acórdão (momentos 1 e 2) e tiram deles a conclusão errada para o momento 3.
-> > - **(C)** chama a garantia de "exclusão tributária"; ali simplesmente não há fato gerador.
->
-> > [!example]- 🧩 Quadro — os três momentos da alienação fiduciária
-> > | Momento | O que passa | ITBI? |
-> > | --- | --- | --- |
-> > | 1. Compra e venda (vendedor → comprador) | propriedade plena | **incide** |
-> > | 2. Comprador dá o imóvel em garantia ao banco | propriedade **fiduciária** = direito real de **garantia** | **não incide** — <span class="g-cond">exceto</span> os de garantia |
-> > | 3. Inadimplência → propriedade **se consolida** no credor | credor vira **proprietário pleno** | **incide** — novo fato gerador (Lei 9.514/97, art. 26, §7º, exige o ITBI para averbar) |
-> > | (3') Devedor quita a dívida | garantia se cancela, nada é transmitido | não incide |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > "Bitributação" e "a propriedade já tinha sido dada em garantia" soam bem, mas confundem garantia com propriedade plena. A pergunta certa em cada momento: alguém recebeu **propriedade plena**?
->
-> > [!tip] 💡 Macete
-> > ITBI segue a **propriedade plena**: compra (**sim**) → garantia (**não**) → consolidação (**sim**).
->
-> > [!quote]- 📜 Texto literal — CTN, art. 35, II
-> > II - a transmissão, a qualquer título, de direitos reais sobre imóveis, <span class="g-cond">exceto</span> os direitos reais de garantia;
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|Direito Tributário › ITBI]] — o cofre tem o fato gerador em resumo ("exceto os de garantia", linha 3520), sem texto literal para grifar; o caso da alienação fiduciária **não está no cofre**.
-> > **Fonte:** ementa do STJ colada na captura · internet CTN art. 35 — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (ITBI), outro ângulo — a IBAM 2026 Guarulhos Q104 (gab. A, preliminar) cobrou o fato gerador do ITBI (transmissão inter vivos onerosa de imóvel, CF, art. 156, II) e a não incidência na integralização de capital e na incorporação (art. 156, §2º, I); a Bragança Q20 traz a base de cálculo só na alternativa (B); este cobra a consolidação da propriedade fiduciária como novo fato gerador (REsp 1.837.704/DF) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
-
-### 27/09
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor, Pref. Paty do Alferes 2020, #1803853) — Repercussão econômica (imposto direto × indireto)
-> Quando a carga tributária é transferida pelo contribuinte de direito a terceiros, que passam a ser contribuintes de fato, enquanto a responsabilidade de efetuar o pagamento do tributo permanece com o primeiro, ocorre o que a doutrina denomina:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">difusão</mark>
-> (B) <mark style="background:#affad1">repercussão</mark>
-> (C) transmissão
-> (D) dispersão
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > Na classificação quanto à translação do ônus financeiro: **imposto direto** = quem a lei manda pagar (contribuinte de direito) é quem sofre o encargo; **imposto indireto** = o encargo é transferido a outra pessoa (contribuinte de fato) pelo fenômeno da <mark style="background:#fff88f">repercussão</mark> econômica (Sabbag).
-> >
-> > **(A)** e **(D)** — "difusão" e "dispersão" não têm definição na doutrina tributária. **(C)** "transmissão" é termo do Direito Civil (transmissão de obrigações), não da classificação direto/indireto.
->
-> > [!tip] 💡 Macete
-> > Repercussão = **repassa** o encargo pra frente (ex.: ICMS/IPI — o consumidor final paga de fato).
->
-> > [!info] 🔗 Na matéria
-> > Não está no cofre — a classificação direto/indireto pela translação do ônus (repercussão) não aparece em [[P2 - Direito Tributário]].
-> > **Fonte:** comentário do TEC, citando Sabbag, Eduardo. Manual de Direito Tributário, 9. ed., Saraiva, 2017.
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor-Fiscal Tributário, Pref. São Vicente 2026, #3962609) — Princípios do art. 145, §§3º e 4º (EC 132/2023)
-> Considerando o que determina a Constituição Federal em seu capítulo sobre o Sistema Tributário Nacional, Princípios Gerais e a doutrina majoritária sobre os princípios tributários, assinale a alternativa correta.
->
-> (A) O princípio da justiça tributária, introduzido pela EC nº 132/2023, exige que todos os tributos sejam progressivos, de modo a garantir que a carga tributária seja distribuída de forma equitativa entre os contribuintes, vedando-se qualquer tributo com alíquota fixa.
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">A busca pela atenuação de efeitos regressivos, conforme o § 4º do Art. 145 da CF/88, implica que o legislador deve priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo, como forma de promover a equidade fiscal e a capacidade contributiva.</mark>
-> (C) A vedação contida no § 2º do Art. 145 da CF/88 impede que o valor venal de um imóvel seja utilizado como critério para a determinação da base de cálculo de uma taxa de serviço público municipal, como a taxa de coleta de lixo, por configurar identidade com a base de cálculo do IPTU.
-> (D) <mark style="background:#affad1">O princípio da defesa do meio ambiente, agora expresso no § 3º do Art. 145 da CF/88, legitima a instituição de tributos com função extrafiscal, cujo objetivo principal é desestimular condutas ambientalmente danosas, alinhando a política fiscal à sustentabilidade.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O art. 145, §3º, CF (EC 132/2023) elevou a <mark style="background:#fff88f">defesa do meio ambiente</mark> a princípio expresso do Sistema Tributário Nacional — daí o Imposto Seletivo (art. 153, VIII), o "imposto do pecado", com função **extrafiscal** (desestimular condutas nocivas), não só arrecadatória.
-> >
-> > **(A)** o §3º não exige progressividade em todos os tributos nem veda alíquota fixa — convive com a proporcionalidade (ex.: alíquotas de referência do IBS/CBS). **(B)** o §4º manda **atenuar** efeitos regressivos, mas não obriga priorizar renda/patrimônio sobre consumo — isso se faz por mecanismos específicos (Cesta Básica Nacional, Cashback), não por uma "prioridade" genérica. **(C)** a Súmula Vinculante 29/STF permite usar elemento da base de cálculo de um imposto (valor venal) na taxa, desde que não haja identidade integral — a taxa de lixo pode usar o valor venal como critério.
->
-> > [!example]- 🧩 Quadro — os 5 novos princípios do STN (art. 145, §3º)
-> > | Princípio | Aplicação prática |
-> > | --- | --- |
-> > | Simplicidade | legislação única do IBS |
-> > | Transparência | fim do cálculo "por dentro" |
-> > | Justiça tributária | Cashback + Cesta Básica Nacional |
-> > | Cooperação | Comitê Gestor do IBS |
-> > | Defesa do meio ambiente | Imposto Seletivo + IPVA por impacto ambiental |
->
-> > [!quote]- 📜 Texto literal — CF, art. 145, §§3º e 4º
-> > § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.
-> > § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]] — já estava grifado (simplicidade/transparência/justiça tributária/cooperação/defesa do meio ambiente e "regressivos", em amarelo).
-> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:197` · comentário do TEC, com CF art. 153, VIII.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q2 (gab. C), a IBAM 2026 Guarulhos Q93 (gab. C, preliminar) e a Q121 (gab. D, preliminar) cobraram a mesma regra, o art. 145, §3º, da CF (simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente); a própria questão desta prova é a IBAM 2026 São Vicente Q59 (gab. D): registro e gabarito batem com o que você anotou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q2]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q121]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Controlador Geral, Pref. Itatiba 2025, #3585817) — Imunidade religiosa: IPTU e Imposto de Importação
-> Determinada entidade religiosa está localizada no município de São Paulo e ocupa uma grande área onde realiza semanalmente seus cultos e promove sua atividade assistencial, que consiste na capacitação de pessoas com deficiência e doação de equipamentos não fabricados no Brasil para auxiliá-las. Em vista disso, a entidade religiosa
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">é imune ao Imposto Predial e Territorial Urbano (IPTU) apenas na área utilizada para realização dos cultos, mas deve pagar o Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.</mark>
-> (B) não é imune ao IPTU, pois houve desvirtuamento da utilização de seu espaço e deve pagar Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
-> (C) é imune ao IPTU em toda a área ocupada, mas deve pagar o Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
-> (D) <mark style="background:#affad1">é imune tanto ao IPTU em toda a área ocupada como ao Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.</mark>
-> (E) é imune ao IPTU apenas na área utilizada para realização dos cultos, e também ao Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O STF interpreta a imunidade religiosa (art. 150, VI, "b", CF) de forma **ampla/teleológica**: abrange <mark style="background:#fff88f">todo o imóvel</mark>, sem fracionar entre área de culto e área assistencial, pois a assistência social é finalidade essencial da entidade (RE 325822). A imunidade também **alcança o Imposto de Importação** sobre bens destinados a essa finalidade essencial.
-> >
-> > **(A)** e **(E)** restringem o IPTU à área do culto — errado, o STF não fraciona o imóvel. **(B)** trata a atividade assistencial como "desvirtuamento" — é o contrário, é finalidade essencial. **(C)** acerta no IPTU mas erra ao cobrar o Imposto de Importação.
->
-> > [!quote]- 📜 Texto literal — CF, art. 150, VI, "b" e § 4º / CTN, art. 9º, IV, "b"
-> > Art. 150, VI - instituir impostos sobre: b) templos de qualquer culto;
-> > § 4º As vedações do inciso VI, "b" e "c", compreendem somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas.
-> > CTN, art. 9º, IV, b) entidades religiosas e templos de qualquer culto, <mark style="background:#fff88f">inclusive suas organizações assistenciais e beneficentes</mark>.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88|Direito Tributário › Imunidades do art. 9º, CTN, diante da CF]] — grifado agora ("inclusive suas organizações assistenciais e beneficentes").
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:350` · comentário do TEC, com STF RE 325822.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo assunto (imunidades), outro ângulo — a IBAM 2026 São Vicente Q30 (item 2) e Q44 (item IV) usaram a imunidade como distrator (a das instituições sem fins lucrativos depende do art. 14 do CTN; a recíproca não alcança atividade econômica); este cobra a imunidade religiosa, o IPTU e o imposto de importação · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor de Controle Externo, TCE-PA 2024, #3043737) — Não afetação de receita de impostos (art. 167, IV, CF)
-> Com base na jurisprudência do Supremo Tribunal Federal, não ofende o princípio orçamentário da não afetação ou da não vinculação das receitas
->
-> (A) lei estadual que institui programa que vincula parte da receita do ICMS ao Fundo Estadual de Cultura.
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">lei estadual que majorou a alíquota do ICMS e vinculou parte da diferença apurada ao custeio da segurança pública do Estado.</mark>
-> (C) lei municipal que institui reajuste automático vencimentos dos servidores daquele município, vinculado ao incremento da arrecadação do ISS.
-> (D) norma estadual que destinou uma porcentagem da receita resultante de impostos à manutenção e conservação das escolas públicas.
-> (E) <mark style="background:#affad1">lei municipal que vinculou a fundo o produto da participação do Município na receita de ICMS.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > O art. 167, IV, CF veda vincular receita de imposto a fundo/despesa, **ressalvadas** as exceções taxativas: <mark style="background:#fff88f">repartição constitucional (arts. 158 e 159)</mark>, saúde, educação, administração tributária e garantia de ARO. A quota do Município na receita do ICMS **é** repartição constitucional (art. 158, IV) — logo, vinculá-la a fundo não ofende a não afetação.
-> >
-> > As outras quatro (A, B, C, D) vinculam receita a causas **fora** da lista taxativa — cultura, segurança pública, reajuste salarial atrelado a arrecadação e escolas não estão nas exceções do art. 167, IV, mesmo sendo causas "boas" — e o STF já declarou todas inconstitucionais (ADI 2529; RE 411044 AgR; RE 218874; ADI 820).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > As quatro alternativas erradas vinculam receita a causas que "parecem" legítimas (cultura, segurança, educação, salário) — mas a lista de exceções do art. 167, IV é **taxativa**: só repartição constitucional, saúde, educação (ensino), administração tributária e ARO. Causa boa não basta; tem que estar na lista.
->
-> > [!quote]- 📜 Texto literal — CF, art. 167, IV
-> > IV - a vinculação de receita de impostos a órgão, fundo ou despesa, <mark style="background:#fff88f">ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159</mark>, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, e a prestação de garantias às operações de crédito por antecipação de receita;
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88|Direito Financeiro › Não afetação de imposto (art. 167, IV)]] — grifado agora ("ressalvadas a repartição... arts. 158 e 159"). Ver também [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.|Direito Tributário › Repartição de Receitas]] (jurisprudência do FPM/ICMS).
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:396` · comentário do TEC, com ADI 2529, RE 411044 AgR, RE 218874, ADI 820.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q19 (gab. D) cobrou o mesmo dispositivo, o art. 167, IV, CF, e suas exceções à não afetação de imposto · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor de Controle Externo, TCE-PR 2024, #3048791) — Repartição de receitas: IBS e indicadores ambientais
-> No que concerne à repartição de receitas tributárias, assinale a opção correta, de acordo com a Constituição Federal de 1988 (CF), as alterações implementadas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária) e a jurisprudência do STF.
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">É ilegítimo à União condicionar a entrega e o emprego dos recursos constitucionalmente previstos em favor de determinado estado, neles compreendidos adicionais e acréscimos relativos a impostos, ao pagamento de créditos de titularidade do ente central.</mark>
-> (B) Conforme a disciplina do texto constitucional, as contribuições sociais e de intervenção no domínio econômico instituídas pela União não se sujeitam à repartição de receitas em favor dos entes menores.
-> (C) <mark style="background:#affad1">Os indicadores de preservação ambiental são aptos a influenciar o quantitativo das receitas a serem entregues pelos estados aos municípios, considerado o imposto sobre bens e serviços.</mark>
-> (D) A CF autoriza a dedução do percentual de desvinculação de receitas do montante a ser transferido aos estados e municípios em decorrência das normas constitucionais de repartição de receitas.
-> (E) A renúncia de receitas decorrente da concessão de benefícios e isenções fiscais, pela União, relativamente a tributos federais deverá ser objeto de compensação em favor do Fundo de Participação de Municípios e das respectivas quotas devidas às municipalidades.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C
-> > Do IBS estadual, 25% vai aos Municípios (art. 158, IV, "b", CF), distribuído por: <mark style="background:#fff88f">80% população, 10% educação, 5% preservação ambiental, 5% igual entre os Municípios</mark> (art. 158, § 2º). Logo, o indicador ambiental **influencia** o repasse do IBS estadual aos Municípios.
-> >
-> > **(A)** é o inverso do texto: o art. 160, § 1º, I, CF **permite** a União condicionar a entrega ao pagamento de créditos seus. **(B)** errado quanto à CIDE-combustíveis: 29% dela vai a Estados/DF (art. 159, III). **(D)** o STF não autoriza deduzir a desvinculação de receitas (DRU) do valor repassado a Estados/Municípios. **(E)** não há previsão de compensação ao FPM por renúncia fiscal da União.
->
-> > [!info] 🔗 Na matéria
-> > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — o cofre já tem o dado ("Art. 158, IV: 25% do ICMS e do IBS dos Estados. IBS: 80% população, 10% educação, 5% meio ambiente, 5% iguais"), num resumo — não é texto literal, não há trecho pra grifar.
-> > **Fonte:** comentário do TEC, com CF art. 158, § 2º, art. 156-A, § 1º, VII, e art. 160, § 1º.
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q4 (gab. D, preliminar) cobrou o mesmo dispositivo (art. 158, §2º, III: 5% do IBS por indicadores de preservação ambiental), com os demais percentuais trocados nas erradas; a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o art. 158, IV (percentual do ICMS; o do IPVA é 50%) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]]
-
-> [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Especialista da Fazenda Estadual, SEFAZ-AC 2024, #2924837) — Contribuição confederativa × contribuição sindical
-> De acordo com a Constituição Federal de 1988, a contribuição fixada pela assembleia-geral para custeio do sistema confederativo do respectivo sindicato
->
-> (A) depende de instituição por lei.
-> (B) <mark style="background:#affad1">não tem natureza jurídica de tributo.</mark>
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">tem natureza jurídica tributária de contribuição social sindical.</mark>
-> (D) é compulsória.
-> (E) é cobrada de todos os trabalhadores, incluídos os não filiados.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > A **contribuição confederativa** (art. 8º, IV, CF) é fixada pela **assembleia-geral**, não por lei, e só é cobrada dos **filiados** (Súmula Vinculante 40, STF) — por não ser compulsória nem legal, <mark style="background:#fff88f">não tem natureza tributária</mark>. É diferente da **contribuição sindical** (antigo imposto sindical, arts. 578 e ss. da CLT), que era compulsória até a reforma trabalhista de 2017 e hoje depende de autorização expressa e prévia do trabalhador.
-> >
-> > **(C)** confunde as duas: quem tem natureza tributária histórica é a contribuição *sindical*, não a *confederativa* perguntada no enunciado. **(A)/(D)/(E)** erram porque a confederativa não depende de lei, não é compulsória e só atinge filiados.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado fala em "contribuição fixada pela assembleia-geral para custeio do sistema confederativo" — isso é a **confederativa**, mesmo citando "sindicato" no nome. A banca conta com a confusão com a contribuição *sindical* (essa sim, com histórico tributário).
->
-> > [!quote]- 📜 Texto literal — CF, art. 8º, IV
-> > IV - a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, <span class="g-cond">independentemente</span> da contribuição prevista em lei;
->
-> > [!info] 🔗 Na matéria
-> > Não está no cofre — [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] só cobre a contribuição **sindical** (art. 217, CTN), não a confederativa (art. 8º, IV, CF).
-> > **Fonte:** comentário do TEC, com CF art. 8º, IV, e Súmula Vinculante 40/STF.
-
-### 29/09
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Analista Tributário, Pref. Saquarema 2023, #2703738) — Normas complementares (art. 100, CTN)
-> Sobre as normas complementares do Direito Tributário, é correto dizer que:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">a elas são reservadas, dentre outras, as normas gerais do Direito Tributário.</mark>
-> (B) <mark style="background:#affad1">estabelecem, normalmente, o prazo para recolhimento do tributo, regras de fiscalização e outros assuntos.</mark>
-> (C) exigem um quórum qualificado para a sua aprovação.
-> (D) somente podem ser revogadas por normas da mesma natureza.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B
-> > As **normas complementares** (art. 100, CTN) são atos <mark style="background:#fff88f">infralegais</mark>: atos normativos das autoridades administrativas, decisões administrativas com eficácia normativa, práticas reiteradas e convênios. Como só a **lei** define os elementos essenciais do tributo (art. 97), o ato infralegal cuida do procedimental — <span class="g-prazo">prazo de recolhimento</span> e fiscalização (SV 50/STF: mudar o prazo de recolhimento não exige anterioridade).
-> >
-> > **(A)** confunde com **lei complementar**: quem trata de normas gerais é a LC (art. 146, III, CF). **(C)** ato administrativo não passa por votação legislativa, então não tem quórum. **(D)** norma de hierarquia superior revoga a inferior (uma lei pode revogar um decreto).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Nomes parecidos: "normas complementares" (art. 100, infralegais) × "lei complementar" (art. 146, III, CF, normas gerais). A alternativa A troca uma pela outra.
->
-> > [!quote]- 📜 Texto literal — art. 100, CTN
-> > Art. 100. São <mark style="background:#fff88f">normas complementares</mark> das leis, dos tratados e das convenções internacionais e dos decretos:
-> > I - os atos normativos expedidos pelas autoridades administrativas;
-> > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
-> > III - as práticas reiteradamente observadas pelas autoridades administrativas;
-> > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
-> > Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)|Fontes da legislação tributária (arts. 96 a 100)]] — o art. 100 já está no cofre em texto literal, mas a questão testa o conceito (norma complementar × lei complementar), não uma palavra do artigo, então não grifei. A SV 50 está em [[Sumulas Vinculantes - Direito Tributario]] (wiki), não em `MATERIAS/`.
-> > **Fonte:** comentário do TEC, com CTN arts. 96, 97 e 100, CF art. 146, III, e SV 50/STF · cofre `MATERIAS/P2 - Direito Tributário.md:696`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Fontes da legislação), outro dispositivo — a IBAM 2026 São Vicente Q51 (gab. B) cobrou o art. 97 (reserva legal e atualização monetária da base); este cobra o art. 100 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Assistente Econômico Financeiro, CM Santo André 2015, #816699) — Interpretação literal (art. 111) × infrações (art. 112)
-> A propósito das normas sobre vigência, aplicação e interpretação da legislação tributária, assinale a alternativa **incorreta**.
->
-> (A) Em matéria tributária, os atos normativos regularmente expedidos pelo Secretário de Fazenda, salvo disposição em contrário, entram em vigor na data de sua publicação.
-> (B) O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei.
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">A lei tributária não pode alterar o alcance de institutos de direito privado, utilizados, pela Constituição do Estado, para definir ou limitar competências tributárias.</mark>
-> (D) <mark style="background:#affad1">Interpreta-se literalmente a legislação que disponha sobre suspensão do crédito tributário, outorga de isenção e infrações tributárias.</mark>
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O art. 111 manda interpretar literalmente só três coisas: <mark style="background:#fff88f">suspensão ou exclusão do crédito</mark>, outorga de isenção e dispensa de obrigações acessórias. **Infrações tributárias não estão no rol** — pelo art. 112, a lei que define infrações ou comina penalidades se interpreta da maneira <mark style="background:#fff88f">mais favorável ao acusado</mark>, em caso de dúvida.
-> >
-> > **(A)** art. 100, I + art. 103, I: ato normativo de autoridade vigora na data da publicação, salvo disposição em contrário. **(B)** art. 108, § 1º. **(C)** art. 110 (o texto do CTN inclui as Constituições dos Estados) — está certa; era a alternativa a evitar por o comando pedir a incorreta.
->
-> > [!example]- 🧩 Quadro — art. 108 × 111 × 112
-> > | Situação | Como interpretar | Base |
-> > | --- | --- | --- |
-> > | Suspensão/exclusão do crédito, isenção, dispensa de acessórias | Literalmente | art. 111 |
-> > | Infrações e penalidades (dúvida) | Da maneira mais favorável ao acusado | art. 112 |
-> > | Lacuna na lei | Analogia → princípios → equidade; analogia não cria tributo (§ 1º) e equidade não dispensa tributo devido (§ 2º) | art. 108 |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca trocou o inciso III do art. 111 ("dispensa de obrigações acessórias") por "infrações tributárias", que é matéria do art. 112 (interpretação mais favorável, oposto da literal).
->
-> > [!quote]- 📜 Texto literal — arts. 111 e 112, CTN
-> > Art. 111. Interpreta-se literalmente a legislação tributária que disponha sobre: I - suspensão ou exclusão do crédito tributário; II - outorga de isenção; III - <mark style="background:#fff88f">dispensa do cumprimento de obrigações tributárias acessórias</mark>.
-> > Art. 112. A lei tributária que define infrações, ou lhe comina penalidades, <mark style="background:#fff88f">interpreta-se da maneira mais favorável ao acusado</mark>, em caso de dúvida quanto: I - à capitulação legal do fato; II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos; III - à autoria, imputabilidade ou punibilidade; IV - à natureza da penalidade aplicável, ou à sua graduação.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);|Interpretação e Integração (arts. 107 a 112)]] — grifado agora: o rol do art. 111 e "mais favorável ao acusado" do art. 112.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:805` e `:830` · comentário do TEC, com CTN arts. 100, 103, 108, 110, 111 e 112
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Interpretação e Integração), outro dispositivo — a IBAM 2026 São Vicente Q22 (gab. C) cobrou os arts. 108 a 110 (equidade, analogia e institutos de direito privado); a FCC 2026 SEFAZ-CE Q12 (gab. B, preliminar) trouxe o art. 112 só no item I, como afirmação falsa ("sempre" no lugar de "em caso de dúvida"); este cobra o art. 111 × art. 112 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q22]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos 2020, #1550812) — Solidariedade (arts. 124 e 125, CTN)
-> De acordo com as normas gerais de direito tributário a respeito da solidariedade tributária, não é correto afirmar que salvo disposição de lei em contrário:
->
-> (A) <mark style="background:#affad1">não comporta benefício de ordem.</mark>
-> (B) o pagamento efetuado por um dos obrigados aproveita aos demais
-> (C) a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
-> (D) <mark style="background:rgba(163, 67, 31, 0.2)">a remissão de credito exonera todos os obrigados, salvo se outorgado pessoalmente a um deles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A
-> > A ausência de benefício de ordem vem do **parágrafo único do art. 124** e vale <mark style="background:#fff88f">sem ressalva</mark>: a lei não pode dizer o contrário. Já os **efeitos do art. 125** abrem com <span class="g-cond">"Salvo disposição de lei em contrário"</span>. Por isso, só a A não pode ser afirmada "salvo disposição de lei em contrário".
-> >
-> > **(B)** art. 125, I. **(C)** art. 125, III. **(D)** art. 125, II (isenção ou remissão exonera todos, salvo se pessoal, e o saldo continua solidário) — é literal do CTN, então está certa e não podia ser marcada num comando que pedia a errada.
->
-> > [!example]- 🧩 Quadro — solidariedade (arts. 124 e 125)
-> > | Regra | Vale "salvo lei em contrário"? |
-> > | --- | --- |
-> > | Sem benefício de ordem (art. 124, par. único) | **Não**: sem ressalva |
-> > | Pagamento de um aproveita aos demais (art. 125, I) | Sim |
-> > | Isenção/remissão exonera todos, salvo se pessoal, com saldo solidário (art. 125, II) | Sim |
-> > | Interrupção da prescrição favorece ou prejudica os demais (art. 125, III) | Sim |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Mistura o par. único do art. 124 (sem ressalva) com os efeitos do art. 125 (com ressalva). Só o art. 125 começa com "Salvo disposição de lei em contrário"; a alternativa que fica de fora da ressalva é a resposta.
->
-> > [!quote]- 📜 Texto literal — arts. 124 e 125, CTN
-> > Art. 124. São solidariamente obrigadas: I - as pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal; II - as pessoas expressamente designadas por lei.
-> > Parágrafo único. A solidariedade referida neste artigo <mark style="background:#fff88f">não comporta benefício de ordem</mark>.
-> > Art. 125. <span class="g-cond">Salvo disposição de lei em contrário</span>, são os seguintes os efeitos da solidariedade: I - o pagamento efetuado por um dos obrigados aproveita aos demais; II - a isenção ou remissão de crédito exonera todos os obrigados, salvo se outorgada pessoalmente a um deles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo; III - a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Sujeito Passivo|Sujeito Passivo]] — grifado agora: "não comporta benefício de ordem" (art. 124, par. único) e "Salvo disposição de lei em contrário" (art. 125).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:981` e `:983` · comentário do TEC
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q94 (gab. E, preliminar) cobrou a mesma regra do art. 124, parágrafo único (solidariedade sem benefício de ordem), pela lei do ISS de Guarulhos (o tomador que não exige nota fiscal é solidário com o prestador); a alternativa (D), com benefício de ordem, é o distrator · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Franca 2019, #1122232) — Capacidade tributária passiva (art. 126), domicílio (art. 127) e responsabilidade (arts. 132 e 136)
-> Segundo o Código Tributário Nacional, assinale a alternativa correta.
->
-> (A) Quanto às pessoas jurídicas de direito privado, na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera-se como tal qualquer de suas repartições no território da entidade tributante.
-> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Salvo disposição de lei em contrário, a responsabilidade por infrações da legislação tributária depende da intenção do agente ou do responsável.</mark>
-> (C) A pessoa jurídica de direito público que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
-> (D) <mark style="background:#affad1">A capacidade tributária passiva independe da capacidade civil das pessoas naturais.</mark>
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > **Art. 126, I, CTN:** a capacidade tributária passiva <mark style="background:#fff88f">independe da capacidade civil</mark> das pessoas naturais (nem de restrição a atividades civis, comerciais ou profissionais, nem de a PJ estar regularmente constituída).
-> >
-> > **(B)** o art. 136 diz o oposto: a responsabilidade por infração <mark style="background:#fff88f">independe da intenção</mark> do agente (responsabilidade objetiva), salvo lei em contrário. **(A)** "qualquer de suas repartições" é regra da PJ de direito **público** (art. 127, III); PJ de direito privado é a sede ou cada estabelecimento (art. 127, II). **(C)** o art. 132 fala em PJ de direito **privado** sucessora, não de direito público.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Três alternativas trocam pares opostos: **privado × público** (A e C) e **depende × independe** (B). Vale conferir o tipo de pessoa jurídica e o verbo antes de aceitar a frase.
->
-> > [!tip] 💡 Macete
-> > Público = **qualquer repartição**; privado = **sede** (ou cada estabelecimento, para os fatos nele ocorridos).
->
-> > [!quote]- 📜 Texto literal — arts. 126 e 136, CTN
-> > Art. 126. A capacidade tributária passiva <mark style="background:#fff88f">independe</mark>: I - da capacidade civil das pessoas naturais; II - de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios; III - de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional.
-> > Art. 136. <span class="g-cond">Salvo disposição de lei em contrário</span>, a responsabilidade por infrações da legislação tributária <mark style="background:#fff88f">independe da intenção</mark> do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Domicílio tributário (art. 127)|Domicílio tributário (art. 127)]] — grifado agora: "o lugar da sua sede" (II) e "qualquer de suas repartições" (III). [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — art. 136 grifado agora ("independe da intenção" e "Salvo disposição de lei em contrário"). O **rol do art. 126** não está no cofre: a linha 966 traz só o resumo e avisa que o PDF cortou o rol (entrou pelo comentário do TEC).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1007`, `:1008` e `:1047` · comentário do TEC, com CTN arts. 126, 127, 132 e 136
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q64 (gab. E, preliminar) e a Q102 (gab. C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435; a Q102 traz o art. 132 (fusão) só na alternativa (B); o art. 136 (responsabilidade por infração independe da intenção) e o art. 126 (capacidade passiva) só aparece na FCC 2026 SEFAZ-CE Q26 (gab. A, preliminar), pela regra equivalente do Decreto CE 33.327 (art. 22, IV: a inexistência de estabelecimento fixo é irrelevante) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q26]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Analista Tributário, Pref. Saquarema 2023, #2703718) — Incorporação de empresa (art. 132) × aquisição de estabelecimento (art. 133)
-> Uma escola localizada no distrito de Bacaxá encontrava-se em verdadeira crise financeira, devendo só de imposto sobre serviços de qualquer natureza mais de R$ 30.000,00. Em razão os vislumbrar uma considerável oportunidade local, um poderoso grupo econômico do setor decidiu adquirir e incorporar esta escola. Contudo, ao ser cobrado administrativamente pelo tributo devido pela pequena escola, informou que não era o contribuinte na época e que, portanto, seriam os antigos sócios que deveriam responder. Este argumento está incorreto pelo seguinte motivo:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">a pessoa jurídica de direito privado que adquirir de outra estabelecimento comercial e continuar a respectiva exploração responde pelo tributos relativos ao fundo ou estabelecimento adquirido devidos até a data do ato integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade.</mark>
-> (B) a pessoa jurídica de direito privado que adquirir de outra estabelecimento comercial e continuar a respectiva exploração responde pelos tributos relativos ao fundo ou estabelecimento adquirido, devidos até a data do ato subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar dentro de seis meses.
-> (C) a pessoa jurídica de direito privado, que resultar de fusão de outra, é responsável pelo tributos devidos até a data do ato pelas pessoas jurídicas de direito privado fusionadas.
-> (D) <mark style="background:#affad1">a pessoa jurídica de direito privado, que resultar da incorporação de outra, é responsável pelos tributos devidos até a data do ato pelas pessoas jurídicas de direito privado incorporadas.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O grupo **incorporou** a escola, e o **art. 132, CTN** manda a PJ de direito privado que resulta de <mark style="background:#fff88f">fusão, transformação ou incorporação</mark> responder pelos tributos devidos <span class="g-prazo">até a data do ato</span> pelas PJs sucedidas — então o ISS de R$ 30.000,00 é dela, e "os antigos sócios" não afastam a cobrança.
-> >
-> > **(A)** e **(B)** descrevem corretamente o **art. 133** (compra de fundo de comércio ou estabelecimento), mas o caso é incorporação de pessoa jurídica, não aquisição de estabelecimento. **(C)** descreve o art. 132 para **fusão**; o caso é incorporação.
->
-> > [!example]- 🧩 Quadro — art. 132 × art. 133
-> > | | Art. 132 | Art. 133 |
-> > | --- | --- | --- |
-> > | Fato | PJ de direito privado resulta de fusão, transformação ou incorporação | Alguém adquire fundo de comércio ou estabelecimento e continua a exploração |
-> > | Responde por | tributos devidos até a data do ato pelas PJs sucedidas | tributos do fundo ou estabelecimento, até a data do ato |
-> > | Alcance | não distingue: a sucedida é absorvida ou mudou de forma | **integral** se o alienante cessar; **subsidiária** se ele continuar ou iniciar nova atividade em até 6 meses |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O verbo "adquirir" no enunciado puxa o art. 133 (fundo de comércio), mas o fato é **incorporação** de pessoa jurídica (art. 132). As alternativas A, B e C estão certas em abstrato e erradas para este caso.
->
-> > [!quote]- 📜 Texto literal — art. 132, CTN
-> > Art. 132. A pessoa jurídica de direito privado que resultar de <mark style="background:#fff88f">fusão, transformação ou incorporação</mark> de outra ou em outra é responsável pelos tributos devidos <span class="g-prazo">até à data do ato</span> pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
-> > Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — o **art. 132 não está no cofre**: o texto literal pula do art. 131 (linha 1091) para o 133 (linha 1096). O art. 133 já tem tabela e lupa (linhas 1069 e 1132). Fica como candidato a `/triar-inbox`. Relaciona-se ao lembrete de 24/09 em `Questoes/Duvidas.md` ("reler responsabilidade tributária de fundos de comércio").
-> > **Fonte:** comentário do TEC, com CTN arts. 132 e 133 · cofre `MATERIAS/P2 - Direito Tributário.md:1069` e `:1096`
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q102 (gab. C, preliminar) cobrou o art. 135, III (e a Súmula 430) e trouxe o art. 132 (fusão) como alternativa (B), verdadeira; a Guarulhos Manhã Q64 (gab. E) cobrou o mesmo art. 135, III; a IBAM 2025 Arraial do Cabo Q3 usa o art. 133 só na alternativa (C); nenhuma das 9 provas cobrou a incorporação (art. 132) ou o art. 133 como regra decisiva · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q3]]
-
-> [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Procurador, Pref. Paty do Alferes 2020, #1804932) — Compensação e jurisprudência do STJ (Súmulas 460 e 461, art. 170-A)
-> A compensação é medida que resolve o crédito tributário entre os sujeitos da relação jurídica. Sobre este instituto, tendo em consideração a jurisprudência do Superior Tribunal de Justiça, a alternativa correta é a seguinte:
->
-> (A) <mark style="background:rgba(163, 67, 31, 0.2)">cuida-se de causa de extinção do crédito tributário, por esse motivo admite-se seja excluída a responsabilidade tributária pela denúncia espontânea operada na compensação.</mark>
-> (B) é possível operar a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
-> (C) se o contribuinte operar compensação por conta própria, ele poderá impetrar mandado de segurança para convalidar a extinção do crédito tributário.
-> (D) <mark style="background:#affad1">o contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito tributário certificado por sentença declaratória transitada em julgado.</mark>
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > **Súmula 461/STJ:** o contribuinte <mark style="background:#fff88f">pode optar</mark> por precatório ou por compensação para receber o indébito certificado em sentença declaratória transitada em julgado. Ambas são formas de execução do julgado à disposição do credor.
-> >
-> > **(A)** a compensação só extingue o crédito **depois de homologada** (condição resolutória); sem pagamento ou depósito, não há denúncia espontânea do art. 138 (REsp 1.461.757/RS). **(B)** o art. 170-A **veda** compensar antes do <span class="g-cond">trânsito em julgado</span> quando o tributo é objeto de contestação judicial. **(C)** a Súmula 460/STJ diz que é incabível MS para convalidar compensação feita por conta própria pelo contribuinte.
->
-> > [!example]- 🧩 Quadro — compensação, alternativa por alternativa
-> > | Tema | Regra | Base |
-> > | --- | --- | --- |
-> > | Denúncia espontânea via compensação | Não vale: compensação depende de homologação, não é pagamento nem depósito | art. 138 + REsp 1.461.757/RS |
-> > | Compensar tributo em discussão judicial | Vedado antes do trânsito em julgado | art. 170-A |
-> > | Compensação por conta própria | MS incabível para convalidar | Súm. 460/STJ |
-> > | Indébito por sentença declaratória transitada | Contribuinte opta: precatório ou compensação | Súm. 461/STJ |
->
-> > [!tip] 💡 Macete
-> > **460 = MS não convalida; 461 = quem escolhe é o contribuinte** (precatório ou compensação).
->
-> > [!quote]- 📜 Texto literal — art. 170-A, CTN e Súmulas 460/461, STJ
-> > Art. 170-A. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, <span class="g-cond">antes do trânsito em julgado</span> da respectiva decisão judicial.
-> > Súmula 460: é incabível o mandado de segurança para convalidar a compensação tributária realizada pelo contribuinte.
-> > Súmula 461: o contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito tributário certificado por sentença declaratória transitada em julgado.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito tributário]] — as Súmulas 460 e 461 estão na linha 1316; grifadas agora. O art. 170-A aparece só no resumo da tabela de [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)|Outras modalidades]] (linha 1409), sem texto literal para grifar. A tese da compensação × denúncia espontânea (REsp 1.461.757/RS) **não está no cofre**; o art. 138 já estava grifado (linha 1084).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1316` e `:1409` · comentário do TEC, com CTN arts. 138 e 170-A, Súmulas 460/461/STJ e REsp 1.461.757/RS
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Outras modalidades), outro ângulo — a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) cobrou a compensação como causa de extinção do crédito (art. 156, II), sem tratar do art. 170-A nem das Súmulas 460 e 461; a Guarulhos Manhã Q49 (gab. A, preliminar) cobrou o mandado de segurança em geral (CF, art. 5º, LXIX; Lei 12.016/2009, art. 5º, II; Súmula 267/STF), o mesmo remédio da Súmula 460, mas não a convalidação de compensação · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
-
-### 30/09
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal de Receita Estadual, SEFAZ SP, 2026) — Lançamento por homologação: abrange tributos, não só impostos
-> A legislação tributária estadual, relativamente a determinada exação, atribui ao sujeito passivo o dever de antecipar o pagamento do montante devido, sem prévio exame da autoridade administrativa, cabendo a essa autoridade administrativa, tomando conhecimento da atividade exercida pelo sujeito passivo, homologá-la expressamente.
->
-> De acordo com o Código Tributário Nacional, a modalidade de lançamento descrita no parágrafo anterior pode ser utilizada para constituir crédito tributário APENAS em relação a
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) impostos.</mark>
-> <mark style="background:#affad1">(B) tributos.</mark>
-> (C) penalidades.
-> (D) impostos e penalidades.
-> (E) tributos e penalidades.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: tributos
-> > O art. 150 do CTN fala em <mark style="background:#fff88f"><span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> — não restringe a impostos.
-> >
-> > **(A)** e **(D)** inventam uma restrição a impostos que o CTN não faz. **(C)**, **(D)** e **(E)** incluem penalidades, que não são tributo (art. 3º: prestação que <span class="g-cond">não constitua sanção de ato ilícito</span>).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O "APENAS em relação a" convida a escolher a espécie mais conhecida (impostos). O CTN usa o gênero **tributos**; a banca troca o gênero por uma espécie (impostos) ou soma penalidade, que está fora do conceito de tributo.
->
-> > [!quote]- 📜 Texto literal — art. 150, caput, CTN
-> > Art. 150. O lançamento por homologação, que ocorre quanto aos <span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Lançamento]] — art. 150 na linha 1397, grifado agora ("tributos cuja legislação atribua… o dever de antecipar o pagamento").
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1397` · comentário do TEC, com CTN arts. 3º e 150 · TEC #3846262
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal e Tributário, Pref. Barueri, 2026) — Extinção × suspensão do crédito: parcelamento, depósito, dação em pagamento
-> De acordo com o Código Tributário Nacional, o pagamento é uma das formas de extinção do crédito tributário, mas não a única. Conforme o disposto no referido Código, também extingue o crédito tributário:
->
-> I. o parcelamento;
-> II. a decisão judicial passada em julgado;
-> III. a dação em pagamento em bens móveis e imóveis, na forma e condições estabelecidas em lei;
-> IV. a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
-> V. o depósito do seu montante integral e a posterior conversão desse depósito em renda.
->
-> Está correto o que consta de
->
-> (A) I, II, III, IV e V.
-> <mark style="background:#affad1">(B) II e IV, apenas.</mark>
-> (C) I, III e IV, apenas.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) II, III e V, apenas.</mark>
-> (E) I e V, apenas.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: só II e IV
-> > O art. 156 é o rol de <mark style="background:#fff88f">extinção</mark>; o art. 151 é o de <span class="g-cond">suspensão</span>. Extinguem: II (<mark style="background:#fff88f">decisão judicial passada em julgado</mark>, art. 156, X) e IV (decisão administrativa irreformável, art. 156, IX).
-> >
-> > **(I)** erra: o **parcelamento suspende** (art. 151, VI), não extingue. **(III)** erra: o CTN só admite dação em pagamento em <span class="g-cond">bens imóveis</span> (art. 156, XI). **(V)** erra: o depósito do montante integral **suspende** (art. 151, II); só a **conversão do depósito em renda** extingue (art. 156, VI) — a banca colou os dois momentos.
->
-> > [!example]- 🧩 Quadro — os cinco itens
-> > | Item | Instituto | Efeito no CTN | Base |
-> > | --- | --- | --- | --- |
-> > | I | parcelamento | suspende a exigibilidade | art. 151, VI |
-> > | II | decisão judicial passada em julgado | extingue | art. 156, X |
-> > | III | dação em pagamento em bens móveis e imóveis | só **imóveis** extingue | art. 156, XI |
-> > | IV | decisão administrativa irreformável | extingue | art. 156, IX |
-> > | V | depósito do montante integral + conversão em renda | depósito suspende; a conversão extingue | art. 151, II · art. 156, VI |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O item V junta dois atos de efeitos diferentes: o **depósito** (suspende) e a **conversão em renda** (extingue), e o enunciado atribui a extinção ao conjunto. No III, a banca acrescenta "móveis" à dação: "De acordo com o CTN" pede a literalidade (só imóveis), mesmo que a ADI 2.405 do STF admita lei estadual ou municipal com outros bens.
->
-> > [!tip] 💡 Macete
-> > Suspensão = **MODERCOPA**: **MO**ratória, **DE**pósito, **R**eclamações/recursos, **CO**m liminar em MS, **P**rocedimento judicial (liminar/tutela), **PA**rcelamento. Quem está na sigla suspende; não extingue.
->
-> > [!quote]- 📜 Texto literal — arts. 151 (II e VI) e 156 (VI, IX, X e XI), CTN
-> > Art. 151. Suspendem a exigibilidade do crédito tributário: II - o depósito do seu montante integral; VI – o parcelamento.
-> > Art. 156. Extinguem o crédito tributário: VI - a conversão de depósito em renda; IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória; X - a decisão judicial passada em julgado; XI - a dação em pagamento em <span class="g-cond">bens imóveis</span>, na forma e condições estabelecidas em lei.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Extinção do Crédito tributário]] e [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — art. 156 (linhas 1645–1656: VI, IX, X e XI) e art. 151 (II e VI, linhas 1476 e 1480), grifados agora. A Súmula 653/STJ (pedido de parcelamento interrompe a prescrição) e a ADI 2.405/STF (dação em bens móveis por lei local) **não estão no cofre**.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1645` e `:1475` · comentário do TEC, com CTN arts. 151 e 156, Súmula 653/STJ e ADI 2.405/STF · TEC #3906968
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Tributário Municipal, Pref. São José dos Campos, 2024) — Intimação à administradora de imóveis: dever de informar (art. 197, III)
-> A Administradora de imóveis PDQA foi intimada pela Receita Federal a prestar informações dos imóveis e valor dos aluguéis em nome do seu cliente, Sr. Alexandre Batista, para apuração de possível sonegação de Imposto de Renda nos últimos anos. Em relação a tal intimação, a Administradora deve
->
-> (A) negar as informações, pois só pode prestá-las em caso de ordem judicial.
-> (B) prestar as informações em relação aos imóveis, mas não em relação aos valores dos aluguéis.
-> (C) negar as informações, pois só pode prestá-las em caso de ordem judicial ou requisição do Ministério Público.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) negar as informações, devido ao sigilo bancário e fiscal do cliente.</mark>
-> <mark style="background:#affad1">(E) prestar as informações tanto em relação aos imóveis quanto ao valor dos aluguéis.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E: prestar as informações sobre imóveis e aluguéis
-> > O art. 197, III, obriga as <mark style="background:#fff88f">empresas de administração de bens</mark>, <span class="g-cond">mediante intimação escrita</span>, a prestar <span class="g-cond">todas as informações de que disponham</span> sobre bens, negócios ou atividades de terceiros.
-> >
-> > **(D)** erra: o sigilo bancário e fiscal do cliente não protege a administradora, que não tem dever legal de segredo (o parágrafo único do art. 197 só afasta o dever quando o informante está legalmente obrigado ao segredo por cargo, ofício, função, ministério, atividade ou profissão). **(A)** e **(C)** inventam reserva de jurisdição. **(B)** divide a informação, e o CTN diz "todas".
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca põe "sigilo" como isca: o art. 198 veda que o **Fisco** divulgue informação, mas não libera terceiros listados no art. 197 de informar. O sigilo que dispensa a informação é o do parágrafo único (segredo profissional legal, como advogado e médico).
->
-> > [!quote]- 📜 Texto literal — art. 197, caput, III e parágrafo único, CTN
-> > Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros: (…) III - as empresas de administração de bens; (…)
-> > Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o art. 197 aparece só com os incisos II (bancos) e IV (corretores, leiloeiros e despachantes), na linha 1898; o **inciso III (administração de bens) não está no cofre**, então não grifei nada.
-> > **Fonte:** cofre (parcial) `MATERIAS/P2 - Direito Tributário.md:1898` · comentário do TEC, com CTN art. 197 · TEC #2771924
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Tributos, Pref. Caraguatatuba, 2024) — Primeira formalidade da fiscalização: termo de início (art. 196)
-> A primeira formalidade que deve ser seguida quando do início de um procedimento de Fiscalização Tributária é a
->
-> (A) prestação de informações ao Fisco.
-> (B) intimação formal das pessoas investigadas.
-> <mark style="background:#affad1">(C) lavratura de termo de fiscalização.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) emissão do auto de infração.</mark>
-> (E) quebra do sigilo bancário.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C: lavratura do termo de fiscalização
-> > O art. 196 manda a autoridade lavrar <mark style="background:#fff88f">os termos necessários para que se documente o início do procedimento</mark>, e a legislação fixa o <span class="g-prazo">prazo máximo</span> para concluí-lo.
-> >
-> > **(D)** erra: o auto de infração é o **fim** da fiscalização, depois de apurada a infração, não a primeira formalidade. **(A)**, **(B)** e **(E)** são providências que vêm depois do termo.
->
-> > [!quote]- 📜 Texto literal — art. 196, CTN
-> > Art. 196. A autoridade administrativa que proceder ou presidir a quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o início do procedimento, na forma da legislação aplicável, que fixará <span class="g-prazo">prazo máximo</span> para a conclusão daquelas.
-> > Parágrafo único. Os termos a que se refere este artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado deles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere este artigo.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o heading cobre os arts. 197 e 198, mas o **art. 196 (termo de início) não está no cofre**; não grifei nada.
-> > **Fonte:** comentário do TEC, com CTN art. 196 · (sem fonte no cofre) · TEC #2917873
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Requisitos obrigatórios do termo de inscrição em dívida ativa (art. 202)
-> Dentre outros elementos, indique entre as alternativas abaixo os dados que devem constar obrigatoriamente no termo de inscrição em dívida ativa.
->
-> (A) O valor total devido, sendo desnecessária a indicação da maneira de calcular os juros de mora eventualmente acrescidos
-> (B) O valor total devido e a data em que foi inscrita, somente
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) A origem e natureza do crédito, bem como o valor, a legislação, o endereço, o prazo de recurso, o valor específico dos juros e memória de cálculo detalhada</mark>
-> <mark style="background:#affad1">(D) O nome do devedor e, sendo o caso, o dos corresponsáveis, bem como, sempre que possível, o domicílio ou a residência de um e de outros</mark>
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D: nome do devedor e corresponsáveis, com domicílio ou residência "sempre que possível"
-> > O art. 202, I, traz exatamente isso. O inciso II pede só <mark style="background:#fff88f">a quantia devida e a maneira de calcular os juros de mora</mark>.
-> >
-> > **(C)** erra ao inflar o rol: o CTN **não** exige <span class="g-cond">prazo de recurso</span>, <span class="g-cond">valor específico dos juros</span> nem <span class="g-cond">memória de cálculo detalhada</span> (só a *maneira de calcular* os juros). **(A)** tira a maneira de calcular os juros, que é obrigatória (II). **(B)** diz "somente", mas o rol tem cinco incisos.
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca infla o rol com itens que soam técnicos (prazo de recurso, memória de cálculo), ou o encolhe com "somente" e "desnecessária". O art. 202 é taxativo e enxuto: devedor, quantia e maneira de calcular juros, origem e natureza com a lei, data da inscrição e número do processo administrativo, este só "sendo caso".
->
-> > [!quote]- 📜 Texto literal — art. 202, CTN
-> > Art. 202. O termo de inscrição da dívida ativa, autenticado pela autoridade competente, indicará obrigatoriamente: I - o nome do devedor e, sendo caso, o dos co-responsáveis, bem como, sempre que possível, o domicílio ou a residência de um e de outros; II - a quantia devida e a maneira de calcular os juros de mora acrescidos; III - a origem e natureza do crédito, mencionada especificamente a disposição da lei em que seja fundado; IV - a data em que foi inscrita; V - sendo caso, o número do processo administrativo de que se originar o crédito.
-> > Parágrafo único. A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha da inscrição.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]] — art. 202 na linha 1964 (incisos I e II grifados agora); o mesmo artigo reaparece em [[P2 - Direito Tributário#1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa]] (linha 4770), sem grifo.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1964` · comentário do TEC, com CTN art. 202 · TEC #3178298
-
-> [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal, Pref. Piracicaba, 2024) — Sonegação: exige dolo, avaliado pela autoridade fiscal
-> No que se refere à sonegação de tributos, a lei brasileira
->
-> (A) admite a responsabilização do contribuinte independentemente de apuração de culpa ou dolo, prescindindo de instauração de processo administrativo para exercício da ampla defesa.
-> (B) equipara sonegação, fraude, conluio e erro material, estabelecendo a incidência de multa moratória e qualificada, independentemente de dolo ou culpa do contribuinte.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) adota critérios puramente objetivos para aferir a prática de sonegação, fraude ou conluio pelo contribuinte.</mark>
-> (D) estabelece que a omissão de receitas comprova a ocorrência de dolo do contribuinte, caracterizando hipótese de sonegação tributária, sujeita a sanção de multa cominatória.
-> <mark style="background:#affad1">(E) considera, para sua caracterização, a interpretação da autoridade fiscal para aferir a intenção do contribuinte de não cumprir a respectiva obrigação tributária.</mark>
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E: a caracterização depende da aferição da intenção pela autoridade fiscal
-> > Sonegação, fraude e conluio exigem <span class="g-cond">dolo</span>: além do não pagamento (critério objetivo), há a <mark style="background:#fff88f">intenção de ludibriar o Fisco</mark> (critério subjetivo), que a autoridade fiscal avalia.
-> >
-> > **(C)** erra: "puramente objetivos" ignora o dolo. **(A)** dispensa a culpa/dolo e a ampla defesa (CF, art. 5º, LV). **(B)** equipara sonegação, fraude e conluio ao **erro material**, que não exige dolo. **(D)** faz da omissão de receitas prova automática de dolo, mas ela é só indício (pode ser erro, sem dolo).
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca testa "objetivo × subjetivo": o não pagamento é o resultado objetivo, mas a **sonegação** se define pelo dolo.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Planejamento Tributário: Elisão, Evasão e Elusão Fiscal]] — o heading traz o art. 116, parágrafo único (desconsideração de negócio dissimulado), mas não a noção de sonegação, fraude e conluio nem o dolo; **não está no cofre**. A multa qualificada por sonegação aparece na linha 508 (100%, até 150% na reincidência).
-> > **Fonte:** comentário do TEC, com CF art. 5º, LV · (sem fonte no cofre) · TEC #3054076
->
-> **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (dolo, fraude e simulação), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar): o subfaturamento comprovado (item II) é simulação e afasta o prazo do art. 150, §4º · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
-
-### 02/10
-
-> [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Procurador Jurídico, CM Caraguatatuba, 2026) — ISS com apuração trimestral: lançamento por homologação
-> Suponha que a legislação de um determinado município disponha sobre regime especial de apuração do imposto sobre serviços de qualquer natureza, estabelecendo período trimestral de apuração, pelo próprio contribuinte, do imposto devido, com pagamento dentro do vencimento legal, fixado no 15º dia do mês subsequente ao mês de apuração. Com base na legislação nacional, é correto afirmar, sobre essa situação hipotética, que
->
-> (A) a obrigação tributária surge apenas após decorrido o prazo de vencimento do tributo sem o correspondente pagamento.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(B) o crédito tributário nasce com a ocorrência do fato gerador, independentemente do período de apuração.</mark>
-> (C) o município não possui competência para dispor sobre a apuração do imposto sobre serviços, pois as regras deste imposto se encontram na Lei Complementar nº 116/2003.
-> <mark style="background:#affad1">(D) a situação corresponde a um caso de lançamento por homologação, no qual cabe ao contribuinte antecipar o pagamento sem prévio exame da autoridade administrativa.</mark>
-> (E) a data de vencimento do tributo é elemento essencial da regra matriz de incidência tributária, devendo, portanto, atender à legalidade estrita.
->
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D: o contribuinte apura e paga antes de o Fisco examinar nada, e isso é lançamento por homologação
-> > <mark style="background:#fff88f">Apurar o imposto e pagar antecipadamente, sem prévio exame da autoridade, é o <span class="g-comp">lançamento por homologação</span> (art. 150 do CTN)</mark>. O período trimestral e o regime especial são ruído: mudam a periodicidade, não a modalidade de lançamento.
-> >
-> > **(B)** troca os institutos: o fato gerador faz nascer a **obrigação** (art. 113, §1º); o **crédito** só se constitui pelo **lançamento** (art. 142). **(A)** confunde nascimento com mora: o vencimento é só o fim do prazo de pagamento voluntário. **(C)** erra a competência: o ISS é do Município (art. 156, III, CF) e a LC 116 traz as normas gerais; a apuração é detalhada pela lei municipal. **(E)** a data de vencimento não integra a regra-matriz (aspectos material, espacial, temporal, pessoal e quantitativo).
->
-> > [!example]- 🧩 Quadro — obrigação × crédito × vencimento × homologação
-> > | Conceito | Quando ocorre | Base |
-> > | --- | --- | --- |
-> > | **Obrigação principal** | com a ocorrência do fato gerador | art. 113, §1º |
-> > | **Crédito tributário** | constituído pelo lançamento (privativo da autoridade) | art. 142 |
-> > | Efeitos do lançamento | reporta-se à data do fato gerador e rege-se pela lei então vigente | art. 144 |
-> > | **Vencimento** | termo final do pagamento voluntário; **não** é elemento da regra-matriz | — |
-> > | **Homologação** | expressa ou tácita (5 anos do fato gerador), salvo dolo, fraude ou simulação | art. 150, §4º |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca embaralha **obrigação** com **crédito** (B), **nascimento** com **vencimento** (A, E) e ainda joga a competência do município (C). O enunciado descreve a homologação sem usar o nome, e o regime especial trimestral é só distração.
->
-> > [!tip] 💡 Macete
-> > **Obrigação** nasce com o **fato gerador**; **crédito** nasce com o **lançamento**; **vencimento** só marca o prazo de pagar.
->
-> > [!quote]- 📜 Texto literal — arts. 113, §1º, 142 e 150 (caput e §4º), CTN
-> > Art. 113 [...] § 1º A obrigação principal <mark style="background:#fff88f">surge com a ocorrência do fato gerador</mark>, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
-> > Art. 142. Compete <span class="g-comp">privativamente à autoridade administrativa</span> constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
-> > Art. 150. O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de <mark style="background:#fff88f">antecipar o pagamento sem prévio exame da autoridade administrativa</mark>, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
-> > § 4º Se a lei não fixar prazo a homologação, será ele de <span class="g-prazo">cinco anos</span>, a contar da ocorrência do fato gerador; expirado esse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, <span class="g-cond">salvo se comprovada a ocorrência de dolo, fraude ou simulação</span>.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Lançamento]] — art. 142 (VDCIP), art. 150 e o ISS por homologação (Q34 IBAM) já estavam, com art. 150 grifado desde 30/09; o art. 113, §1º está no cofre (linha 1043) e **foi grifado agora**. Ponte: [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] e [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]].
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1043` e `:1397` · comentário do TEC, com CTN arts. 113, 142, 144 e 150 · TEC #3912061
-
-> [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (OAB Exame Nacional Unificado, 2026) — ITBI: imunidade na integralização de capital com imóvel
-> Marcelo foi convidado a integrar os quadros sociais da sociedade empresária XYZ S.A., uma sociedade anônima brasileira de capital fechado, que atua no ramo de comércio de roupas e tem como atuais sócios, Eduardo e Marcos. O capital social foi aumentado, gerando novas ações que serão subscritas por Marcelo, para que assuma a condição de sócio.
->
-> A título de pagamento para a subscrição de tais ações, Marcelo transferiu um imóvel de sua propriedade em integralização de capital, em troca recebendo uma determinada quantidade de ações da sociedade empresária.
->
-> Ciente de que o valor de mercado do imóvel corresponde exatamente ao valor das ações subscritas, sobre a tributação dessa operação, assinale a afirmativa correta.
->
-> (A) Incidirá sobre a aquisição das ações o imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários (IOF).
-> <mark style="background:#affad1">(B) A transferência de propriedade do imóvel de Marcelo para a sociedade empresária, para fins de integralização de capital social, não é uma operação tributável.</mark>
-> (C) A integralização de capital social por meio de um bem imóvel equipara-se a uma doação e deverá incidir o Imposto sobre Transmissão Causa Mortis e Doações de Bens e Direitos (ITCMD).
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) O Imposto sobre a Transmissão de Bens Imóveis (ITBI), incidente na transferência de propriedade do imóvel entre Marcelo e a sociedade empresária XYZ S.A., em troca das novas ações, é devido ao município do domicílio de Marcelo.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: integralização de capital com imóvel é imunidade do ITBI
-> > <mark style="background:#fff88f">O ITBI <span class="g-cond">não incide</span> sobre a transmissão de bens incorporados ao patrimônio de pessoa jurídica em realização de capital</mark> (art. 156, §2º, I, CF; art. 36, I, CTN), <span class="g-cond">salvo</span> se a atividade preponderante do adquirente for a compra e venda de imóveis, a locação ou o arrendamento mercantil (art. 37 do CTN). A XYZ vende roupa: a ressalva não se aplica, a imunidade vale.
-> >
-> > **(D)** erra duas vezes: nem há ITBI na operação e, mesmo que houvesse, o imposto compete ao Município da **situação do bem** (art. 156, §2º, II), não ao do domicílio do transmitente. **(A)** subscrever ações em aumento de capital não é operação de IOF. **(C)** a integralização é onerosa (recebe ações de valor igual ao do imóvel), logo não é doação e não há ITCMD.
-> >
-> > **Limite da imunidade — Tema 796/STF (RE 796.376):** a imunidade cobre só o valor do imóvel que corresponde ao <span class="g-num">capital subscrito</span>. <mark style="background:#fff88f">O <span class="g-cond">excedente</span> do valor do imóvel sobre o capital a integralizar paga ITBI</mark>. Aqui o enunciado crava "valor do imóvel = valor das ações", então não há excedente. Tese: "A imunidade em relação ao ITBI, prevista no inciso I do § 2º do art. 156 da CF, não alcança o valor dos bens que exceder o limite do capital a ser integralizado".
->
-> > [!example]- 🧩 Quadro — as quatro alternativas
-> > | Alt. | Imposto citado | Por que erra |
-> > | --- | --- | --- |
-> > | (A) | IOF (União) | subscrição/integralização não é operação de crédito, câmbio, seguro ou com títulos e valores mobiliários |
-> > | **(B)** | — | **imunidade do ITBI** na realização de capital |
-> > | (C) | ITCMD (Estados) | há contraprestação (ações); doação é ato gratuito |
-> > | (D) | ITBI (Municípios) | não incide; e a competência é do município da **situação do bem**, não do domicílio |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A (D) mistura uma regra certa (competência do ITBI é do município de situação do bem) com uma premissa errada (que haveria ITBI). O enunciado ainda crava "valor do imóvel = valor das ações" para afastar a ideia de liberalidade e a atividade da empresa (roupas) para afastar a ressalva do art. 37.
->
-> > [!tip] 💡 Macete
-> > Realizou capital com imóvel → **não incide**, a não ser que a empresa viva de imóvel (> **50%** da receita em **2 anos antes + 2 depois**). E ITBI, quando incide, é da **situação do bem**.
->
-> > [!quote]- 📜 Texto literal — art. 156, §2º, CF · arts. 36 e 37, CTN
-> > Art. 156, § 2º O imposto previsto no inciso II: I - <span class="g-cond">não incide</span> sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, <span class="g-cond">salvo</span> se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil; II - compete ao <span class="g-comp">Município da situação do bem</span>.
-> > Art. 36. Ressalvado o disposto no artigo seguinte, o imposto não incide sobre a transmissão dos bens ou direitos referidos no artigo anterior: I - quando efetuada para sua incorporação ao patrimônio de pessoa jurídica em pagamento de capital nela subscrito.
-> > Art. 37. O disposto no artigo anterior não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição. § 1º Considera-se caracterizada a atividade preponderante [...] quando mais de <span class="g-num">50%</span> da receita operacional da pessoa jurídica adquirente, nos <span class="g-prazo">2 anos anteriores</span> e nos <span class="g-prazo">2 anos subsequentes</span> à aquisição, decorrer de transações mencionadas neste artigo.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — art. 156, §2º (linha 4693, já grifado em "não incide" e "salvo"), art. 37 (linha 4670) e art. 41, situação do bem (linha 4682) já estavam; já estava grifado.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4693` e `:4670` · comentário do TEC, com CF arts. 153, V, 155, I e 156 e CTN arts. 36 e 37 · TEC #4189317 · internet [STF, Tema 796](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=11457068) (Tema 796 **não está no cofre**)
-
-> [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Procurador do Município, Pref. Porto Velho, 2026) — ITBI sem progressividade (Súm. 656) e IPTU com alíquotas diferenciadas (Tema 523)
-> Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores.
->
-> <mark style="background:#affad1">(A) A instituição e a cobrança do ITBI não podem ser realizadas por meio de alíquotas progressivas com base no valor venal do imóvel.</mark>
-> (B) O IBS, cuja competência é compartilhada entre estados e municípios, integrará sua própria base de cálculo.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) Segundo entendimento do STF, as alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais somente são legítimas em relação ao período posterior à alteração implementada na CF pela Emenda Constitucional n.º 29/2000.</mark>
-> (D) A competência para tributar serviços é exclusiva dos municípios, considerada a prerrogativa para instituir e cobrar o ISS.
-> (E) A base de cálculo do IPTU, por expressa previsão constitucional, pode ser atualizada por ato do Poder Executivo, desde que observados os limites definidos em lei complementar.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A: ITBI não pode ter alíquota progressiva pelo valor do imóvel (Súmula 656/STF)
-> > <mark style="background:#fff88f">Imposto real só tem alíquota progressiva se a Constituição autorizar</mark>. Para o IPTU a EC 29/2000 autorizou a progressividade pelo valor; para o ITBI não há autorização, então vale a **Súmula 656** (progressividade pelo valor venal, inconstitucional).
-> >
-> > **(C)** o "somente" é o erro: alíquotas **diferenciadas** por uso e edificação eram constitucionais mesmo **antes** da EC 29/2000 (Tema 523, RE 666.156); o que dependia da EC era a progressividade **pelo valor**. **(B)** o IBS **não** integra a própria base (cálculo "por fora", art. 156-A, §1º, IX). **(D)** serviço não é só do Município: o ICMS (transporte e comunicação) é estadual e o IBS é de competência compartilhada. **(E)** a atualização da base do IPTU pelo Executivo se faz conforme critérios de **lei municipal**, não de lei complementar (art. 156, §1º, III).
->
-> > [!example]- 🧩 Quadro — progressividade por valor × diferenciação por uso
-> > | Imposto | Progressividade pelo valor | Diferenciação por uso/destinação | Base |
-> > | --- | --- | --- | --- |
-> > | **ITBI** | **vedada** | não prevista na CF | Súmula 656/STF |
-> > | **IPTU** | permitida **após** a EC 29/2000 | permitida **mesmo antes** da EC 29/2000 | art. 156, §1º, I e II, CF · Temas 94 e 523/STF |
-> > | **ITCMD** | permitida | não se aplica | art. 155, §1º, VI, CF · Tema 21/STF |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Igualar **diferenciação de alíquotas** (residencial × comercial, edificado × não edificado) com **progressividade pelo valor**. A primeira sempre foi constitucional; a segunda só passou a valer no IPTU após a EC 29/2000. O "somente" da (C) é o restritor que a derruba.
->
-> > [!tip] 💡 Macete
-> > IPTU: progressividade pelo valor **pode** (pós EC 29) · ITBI: **não** pode (Súm. 656) · diferenciar por uso: **sempre pôde**.
->
-> > [!quote]- 📜 Texto literal — Súmula 656/STF · Tema 523/STF
-> > Súmula 656: É <span class="g-cond">inconstitucional</span> a lei que estabelece alíquotas progressivas para o imposto de transmissão "inter vivos" de bens imóveis - ITBI com base no valor venal do imóvel.
-> > Tema 523 (RE 666.156/RJ): São <mark style="background:#fff88f">constitucionais as leis municipais anteriores à Emenda Constitucional nº 29/2000</mark>, que instituíram alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]] — a nota traz o art. 156, §1º (linhas 4226-4227) e o aviso "progressividade × alíquotas diferenciadas" (linha 4243, com a Súmula 668 e o julgamento de 11/05/2020, sem o número do Tema 523). A **Súmula 656 (ITBI) não está no cofre**, nem o Tema 523 numerado. O IBS "por fora" não conferi no cofre.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4243` (parcial) · comentário do TEC, com Súmula 656/STF, Temas 523 e 94/STF e CF art. 156, §1º e 156-A · TEC #4056948
-
-> [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal da Fazenda Estadual, SEFAZ CE, 2026) — ISS × ICMS: lista de serviços sem condicionante de material (subitem 40.01)
-> A Lei Complementar nº 116, de 31 de julho de 2003, estabelece, no § 2º de seu art. 1º, que, ressalvadas as exceções expressas na lista anexa à referida Lei Complementar, os serviços nela mencionados não ficam sujeitos ao ICMS, ainda que sua prestação envolva fornecimento de mercadorias. A referida Lista de Serviços contempla várias hipóteses em que a incidência do ISS ocorrerá na prestação de serviços em que o material for fornecido pelo tomador do serviço/usuário final, pois, caso contrário, o valor da prestação de serviços poderá integrar a base de cálculo do ICMS incidente sobre a saída da mercadoria que recebeu a referida prestação de serviços.
->
-> Tendo em vista as considerações acima e o disposto na Lei Complementar nº 116/03, haverá incidência apenas do ISS, não ficando sujeita ao ICMS, mesmo quando o material for fornecido pelo prestador do serviço, a prestação de serviço de
->
-> <mark style="background:#affad1">(A) obras de arte sob encomenda.</mark>
-> (B) serviços de ourivesaria e lapidação.
-> (C) instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final.
-> (D) alfaiataria e costura.
-> <mark style="background:rgba(163, 67, 31, 0.2)">(E) colocação e instalação de assoalhos, revestimentos de parede e placas de gesso.</mark>
->
-> **Marquei:** 🟥 E · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A: obras de arte sob encomenda (40.01) não têm condição de material
-> > A pergunta pede o subitem da lista **sem ressalva** sobre quem fornece o material. <mark style="background:#fff88f">Só o 40.01 (obras de arte sob encomenda) é ISS integral</mark>, mesmo que o artista forneça tinta, tela ou mármore. As demais são condicionadas: se o **prestador** fornece o material, há circulação de mercadoria e incide ICMS sobre a saída.
-> >
-> > **(E)** é o 7.06, que só fica no ISS <span class="g-cond">com material fornecido pelo tomador</span>.
->
-> > [!example]- 🧩 Quadro — subitens da lista e a condição do material
-> > | Subitem | Serviço | Condição para o ISS afastar o ICMS |
-> > | --- | --- | --- |
-> > | 7.06 | colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres | com material fornecido pelo **tomador** |
-> > | 14.06 | instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final | **exclusivamente** com material fornecido pelo usuário |
-> > | 14.09 | alfaiataria e costura | quando o material for fornecido pelo usuário final, **exceto aviamento** |
-> > | 39.01 | serviços de ourivesaria e lapidação | quando o material for fornecido pelo tomador |
-> > | **40.01** | **obras de arte sob encomenda** | **nenhuma** ← gabarito |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Os cinco itens parecem iguais, e a ressalva do material fica no **fim** do subitem (quase sempre entre parênteses). A banca copia o item pela metade; quem lê só o nome do serviço não vê a condição.
->
-> > [!tip] 💡 Macete
-> > Obra de arte sob encomenda é a **única sem ressalva** nesta lista: o artista põe o material e continua só ISS.
->
-> > [!quote]- 📜 Texto literal — LC 116/2003, subitem 40.01 e demais (lista anexa)
-> > 7.06 - Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, <span class="g-cond">com material fornecido pelo tomador do serviço</span>.
-> > 14.06 - Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, <span class="g-cond">exclusivamente com material por ele fornecido</span>.
-> > 14.09 - Alfaiataria e costura, <span class="g-cond">quando o material for fornecido pelo usuário final</span>, exceto aviamento.
-> > 39.01 - Serviços de ourivesaria e lapidação (<span class="g-cond">quando o material for fornecido pelo tomador do serviço</span>).
-> > 40.01 - <mark style="background:#fff88f">Obras de arte sob encomenda.</mark>
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — o ponto "ISS × ICMS: serviço previsto na lei, sem ou com ressalva" (linhas 4343-4350) **já estava, com esta mesma questão** (FCC 2026 SEFAZ-CE, Q14, linha 4353) e já estava grifado. Esta é a mesma questão que o cofre já absorvera da prova: vale rever o bloco ali.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4353` · comentário do TEC, com LC 116/2003, art. 1º, §2º e lista anexa · TEC #4122705
-
-> [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor de Controle Interno, Pref. Mogi Mirim, 2026) — ISS (LC 116): local da prestação, alíquotas e benefícios, exportação, substituição tributária
-> O ISSQN é um imposto municipal que incide sobre a prestação de serviços definidos em lista anexa à lei complementar nacional. Acerca do assunto, registre (V) para as afirmativas verdadeiras e (F) para as falsas.
->
-> (__) O serviço considera-se prestado no local do estabelecimento prestador ou, na sua falta, no local do domicílio do prestador, ressalvadas as exceções legais.
-> (__) A alíquota máxima do Imposto sobre Serviços de Qualquer Natureza é fixada em cinco por cento e a mínima em dois por cento, admitidas isenções em casos sociais.
-> (__) O imposto não incide sobre as exportações de serviços para o exterior, salvo se o serviço for executado no Brasil e o resultado aqui se verifique tecnicamente.
-> (__) Quando o tomador é nomeado substituto tributário (em regra por lei municipal), ele assume a responsabilidade total pela retenção e pagamento, desobrigando o prestador de serviço dessa tarefa.
->
-> Após análise, assinale a alternativa que apresenta a sequência correta dos itens acima.
->
-> (A) V, F, F, V.
-> <mark style="background:#affad1">(B) V, F, V, V.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(C) V, V, V, V.</mark>
-> (D) F, V, F, V.
->
-> **Marquei:** 🟥 C (V, V, V, V) · **Gabarito:** 🟩 B (V, F, V, V)
->
-> > [!success] ✅ Resposta — B (V, F, V, V): só o 2º item é falso
-> > <mark style="background:#fff88f">O 2º item acerta os limites (5% e 2%) mas inventa "admitidas isenções em casos sociais"</mark>: a LC 116 veda isenção, incentivo ou benefício que resulte em carga menor que a da alíquota mínima, <span class="g-cond">exceto</span> para os subitens **7.02, 7.05 e 16.01** (art. 8º-A, §1º).
-> >
-> > Os outros três são verdadeiros: **(1º)** art. 3º, caput (estabelecimento prestador, ou domicílio na falta dele); **(3º)** art. 2º, I (exportação de serviços não sofre ISS; o parágrafo único tira da exportação o serviço desenvolvido no Brasil cujo resultado aqui se verifique); **(4º)** art. 6º, caput (lei municipal pode atribuir a responsabilidade a terceiro, **excluindo** a do contribuinte).
->
-> > [!example]- 🧩 Quadro — os quatro itens
-> > | Item | V/F | Base |
-> > | --- | --- | --- |
-> > | 1º local da prestação | **V** | art. 3º, caput: estabelecimento prestador ou, na falta, domicílio do prestador, salvo os incisos I a XXV |
-> > | 2º alíquotas e isenções | **F** | art. 8º, II (máx. 5%) e art. 8º-A (mín. 2%); §1º veda isenções/benefícios abaixo do piso |
-> > | 3º exportação | **V** | art. 2º, I (não incide) e parágrafo único (exceção: executado no Brasil com resultado aqui) |
-> > | 4º substituto tributário | **V** | art. 6º, caput: a lei pode excluir a responsabilidade do contribuinte ou torná-la supletiva |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > **Meia-verdade:** o item 2 traz o número certo (5% e 2%) e cola no fim uma frase falsa ("admitidas isenções em casos sociais"). Quem confere só o número aceita o item inteiro.
-> >
-> > No item 4 o que decide é a **lei municipal**: a exclusão do prestador só vale quando a lei assim dispõe (art. 6º); sem lei, a responsabilidade do tomador não exclui a do contribuinte (ponte com o cofre, linha 4457).
->
-> > [!tip] 💡 Macete
-> > ISS: **piso de 2%**, e benefício que fure o piso é **vedado** (só 7.02, 7.05 e 16.01 escapam).
->
-> > [!quote]- 📜 Texto literal — LC 116/2003, arts. 6º (caput) e 8º-A (caput e §1º)
-> > Art. 6º Os Municípios e o Distrito Federal, <span class="g-comp">mediante lei</span>, poderão atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, <mark style="background:#fff88f">excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo</mark> do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
-> > Art. 8º-A. A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de <span class="g-num">2%</span> (dois por cento).
-> > § 1º O imposto <mark style="background:#fff88f">não será objeto de concessão de isenções</mark>, incentivos ou benefícios tributários ou financeiros, inclusive de redução de base de cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra forma que resulte, direta ou indiretamente, em carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no caput, <span class="g-cond">exceto</span> para os serviços a que se referem os subitens <span class="g-num">7.02, 7.05 e 16.01</span> da lista anexa a esta Lei Complementar.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — art. 3º (linha 4398), art. 6º (linha 4453) e as alíquotas com a vedação do art. 8º-A, §1º (linhas 4505-4512) já estavam; **grifado agora** o "não será objeto de concessão de isenções" e o "exceto". O **art. 2º, I (exportação de serviços) não está no cofre** (só o art. 2º, III).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4512` e `:4453` · comentário do TEC, com LC 116/2003 arts. 2º, 3º, 6º, 8º e 8º-A · TEC #4163873
-
-### 04/10
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FUNDATEC (Auditor Fiscal, Pref. Criciúma, 2024) — LC 123, art. 2º: quem gere o tratamento favorecido
-> Segundo a Lei Complementar Federal nº 123/2006, são instâncias responsáveis por gerir o tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte:
->
-> I. Comitê Gestor do Simples Nacional.
-> II. Fórum Permanente das Microempresas e Empresas de Pequeno Porte.
-> III. Empresa pública de gestão da rede nacional para simplificação do registro e da legalização de empresas e negócios.
->
-> Quais estão corretas?
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Apenas I.</mark>
-> (B) Apenas II.
-> (C) Apenas III.
-> <mark style="background:#affad1">(D) Apenas I e II.</mark>
-> (E) I, II e III.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D: o CGSN e o Fórum Permanente gerem o tratamento favorecido; o item III descreve o CGSIM, que é comitê, não empresa pública
-> > <mark style="background:#fff88f">O **art. 2º da LC 123** reparte a gestão em três instâncias, cada uma com o seu assunto</mark>: o CGSN trata dos <span class="g-comp">aspectos tributários</span>, o Fórum Permanente dos <span class="g-comp">demais aspectos</span> (os não tributários) e o CGSIM dos <span class="g-comp">atos cadastrais tributários</span> e do registro e legalização de empresas (REDESIM).
-> >
-> > **(I)** certo. **(II)** certo. **(III)** errado: essa função é do **CGSIM**, um **comitê** vinculado ao Ministério da Fazenda; a LC não cria empresa pública nenhuma. Marquei só o I: acertei o CGSN e deixei de fora o Fórum, que também está no rol.
->
-> > [!example]- 🧩 Quadro — as três instâncias do art. 2º
-> > | Instância | Trata de | Natureza |
-> > | --- | --- | --- |
-> > | **CGSN** (inciso I) | aspectos **tributários** do Simples | comitê tripartite (União, Estados/DF, Municípios) + Sebrae + confederações; vinculado ao Ministério da Fazenda |
-> > | **Fórum Permanente** (II) | **demais aspectos** do tratamento favorecido (não tributários) | órgãos federais competentes + entidades do setor |
-> > | **CGSIM** (III) | atos cadastrais tributários e processo de registro e legalização (REDESIM) | comitê vinculado ao Ministério da Fazenda, com União, Estados, Municípios, DF e órgãos de registro |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O item III copia a **função** do CGSIM (gerir a REDESIM) e troca a **natureza**: "empresa pública" no lugar de "comitê". Quem reconhece a função aceita o item sem checar o substantivo.
->
-> > [!tip] 💡 Macete
-> > CGSN = **tributos** · Fórum = **o resto** · CGSIM = **cadastro e registro**. Nenhuma das três é empresa: duas são comitê e a outra é fórum.
->
-> > [!quote]- 📜 Texto literal — LC 123/2006, art. 2º, I a III
-> > Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
-> > I - <mark style="background:#fff88f">Comitê Gestor do Simples Nacional</mark>, vinculado ao Ministério da Fazenda, composto de <span class="g-num">4 (quatro)</span> representantes da União, <span class="g-num">2 (dois)</span> dos Estados e do Distrito Federal, <span class="g-num">2 (dois)</span> dos Municípios, <span class="g-num">1 (um)</span> do Sebrae e <span class="g-num">1 (um)</span> das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte, para tratar dos <span class="g-comp">aspectos tributários</span>;
-> > II - <mark style="background:#fff88f">Fórum Permanente das Microempresas e Empresas de Pequeno Porte</mark>, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos <span class="g-comp">demais aspectos</span>, ressalvado o disposto no inciso III do caput deste artigo;
-> > III - <mark style="background:#fff88f">Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM</mark>, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — o art. 1º está lá (linha 2481), mas o **art. 2º (CGSN, Fórum e CGSIM) não está no cofre**: só aparece o CGSN como quem publica os sublimites (linha 2477). Entrou pelo comentário do TEC; falta absorver (`/triar-inbox`).
-> > **Fonte:** comentário do TEC (LC 123/2006, art. 2º) · cofre `MATERIAS/P2 - Direito Tributário.md:2481` e `:2477` · TEC #2865868
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · IDECAN (Técnico de Tributos Estaduais, SEFAZ RR, 2022) — CGSN: quantos representantes dos Municípios
-> Assinale abaixo a quantidade de representantes que a Lei Complementar nº 123/06 prevê para os Municípios no Comitê Gestor do Simples Nacional:
->
-> (A) 0 (zero).
-> (B) 1 (um).
-> <mark style="background:#affad1">(C) 2 (dois).</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) 4 (quatro).</mark>
-> (E) 8 (oito).
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C: os Municípios têm 2 representantes no CGSN
-> > <mark style="background:#fff88f">O CGSN tem <span class="g-num">10</span> membros: <span class="g-num">4</span> da União, <span class="g-num">2</span> dos Estados e do DF, <span class="g-num">2</span> dos Municípios, <span class="g-num">1</span> do Sebrae e <span class="g-num">1</span> das confederações nacionais</mark> (art. 2º, I, LC 123).
-> >
-> > **(D)** o número 4 é o da **União**, não o dos Municípios. **(B)** é o número do Sebrae (e das confederações). **(A)** e **(E)** não existem na lei.
->
-> > [!example]- 🧩 Quadro — composição do CGSN
-> > | Quem | Representantes |
-> > | --- | --- |
-> > | União | **4** |
-> > | Estados e DF (juntos) | **2** |
-> > | Municípios | **2** |
-> > | Sebrae | **1** |
-> > | Confederações nacionais de ME/EPP | **1** |
-> > | **Total** | **10** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca põe como distrator o número de **outro** ente (4 da União) ao lado do certo. Quem lembra "tem um 4 e um 2" e não guarda de quem é cada um acerta no chute.
->
-> > [!tip] 💡 Macete
-> > **4-2-2-1-1:** a União leva o dobro de cada ente federado (4 contra 2 e 2); Sebrae e confederações, 1 cada.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — **não está no cofre** (a composição do CGSN vem só no art. 2º, I, que a nota não traz). Texto literal do inciso I na entrada anterior de hoje (#2865868). Entrou pelo comentário do TEC.
-> > **Fonte:** comentário do TEC (LC 123/2006, art. 2º, I; o texto do TEC ainda diz "Ministério da Economia", a redação vigente é "Ministério da Fazenda") · TEC #2311321
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor Tributário, Pref. Maringá, 2022) — MEI: baixa pelo portal e cancelamento automático
-> De acordo com a Lei Complementar n.º 123/2006, o microempreendedor individual (MEI)
->
-> (A) não pode optar pelo recolhimento de tributos abrangidos pelo Simples Nacional em valores fixos mensais.
-> (B) não constitui opção em que possa se enquadrar o empreendedor que exerça atividades de industrialização no âmbito rural.
-> <mark style="background:#affad1">(C) está dispensado de comunicar a sua baixa aos órgãos da administração pública, quando feita via portal eletrônico.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) está sujeito ao cancelamento automático de sua inscrição após cento e oitenta dias consecutivos sem recolher tributos.</mark>
-> (E) está obrigado a apresentar relação anual de informações sociais à Receita Federal do Brasil (RFB).
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C: a baixa do MEI pelo portal eletrônico dispensa comunicar os órgãos públicos
-> > <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública</mark> (art. 18-A, <span class="g-cond">§ 16-A</span>, LC 123).
-> >
-> > **(D)** troca o prazo: o cancelamento automático vem após <span class="g-prazo">12 meses</span> consecutivos sem recolhimento **ou declarações**, e não 180 dias (§ 15-B). **(A)** o MEI **pode** optar pelos valores fixos mensais (caput). **(B)** cabe MEI o empreendedor que exerça industrialização, comercialização e serviços no âmbito rural (§ 1º, III). **(E)** o MEI está **dispensado** da Rais (§ 13, II).
->
-> > [!example]- 🧩 Quadro — as cinco alternativas
-> > | Alt. | Dispositivo | Regra | Veredito |
-> > | --- | --- | --- | --- |
-> > | (A) | art. 18-A, caput | MEI **pode** optar pelos valores fixos mensais | **F** |
-> > | (B) | art. 18-A, § 1º, III | industrialização rural **cabe** no MEI | **F** |
-> > | (C) | art. 18-A, § 16-A | baixa via portal **dispensa** comunicar os órgãos | **V** |
-> > | (D) | art. 18-A, § 15-B | cancelamento automático em **12 meses**, não 180 dias | **F** |
-> > | (E) | art. 18-A, § 13, II | MEI **dispensado** da Rais | **F** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Quatro alternativas negam ("não pode", "não constitui", "obrigado") o que a lei **permite ou dispensa**; a D mexe só no número (180 dias × 12 meses) e ainda troca "sem recolhimento ou declarações" por "sem recolher tributos".
->
-> > [!tip] 💡 Macete
-> > MEI some do cadastro depois de **um ano** sem pagar nem declarar, e sai por conta própria pelo portal sem avisar mais ninguém.
->
-> > [!quote]- 📜 Texto literal — LC 123/2006, art. 18-A, §§ 13, 15-B e 16-A
-> > § 13. O MEI está <span class="g-cond">dispensado</span>, ressalvado o disposto no art. 18-C desta Lei Complementar, de:
-> > I - atender o disposto no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991;
-> > II - apresentar a <mark style="background:#fff88f">Relação Anual de Informações Sociais (Rais)</mark>; e
-> > III - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
-> > § 15-B. O MEI poderá ter sua inscrição automaticamente cancelada após período de <span class="g-prazo">12 (doze) meses</span> consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
-> > § 16-A. <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública.</mark>
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — o caput (valores fixos) e o § 1º (empreendedor rural) já estavam e já estavam grifados (linhas 3466-3467); os **§§ 13, 15-B e 16-A não estão no cofre**. A dispensa da Rais aparece só na Resolução, em [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]] (art. 108, linha 4029). Falta absorver.
-> > **Fonte:** comentário do TEC (o texto cita "LC 116/2003" por engano; os dispositivos são da LC 123/2006) · cofre `MATERIAS/P2 - Direito Tributário.md:3466`, `:3467` e `:4029` · TEC #2270033
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Auditor de Controle Externo, TCM SP, 2023) — Simples Nacional: retenção na fonte de ISS
-> Nos termos do que dispõe a Lei Complementar no 123/06, a retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional deverá observar as normas que especifica e somente será permitida se observado o local onde se considera o serviço prestado e o imposto devido, conforme as determinações da lei que rege a matéria.
->
-> Assinale a alternativa na qual consta corretamente uma das normas, exigidas para tal fim, pela Lei Complementar no 123/06.
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Caberá a retenção na fonte de ISS, na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais.</mark>
-> (B) Será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município.
-> <mark style="background:#affad1">(C) O valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e, sobre a receita de prestação de serviços que sofreu a retenção, não haverá incidência de ISS a ser recolhido no Simples Nacional.</mark>
-> (D) A alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês subsequente ao da prestação.
-> (E) Na hipótese de o serviço sujeito à retenção ser prestado no mês de início das atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 3%.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C: o ISS retido é definitivo, não é partilhado e a receita retida não paga ISS de novo no Simples
-> > <mark style="background:#fff88f">O valor retido e recolhido é definitivo, não se reparte com os Municípios e tira aquela receita do ISS do DAS</mark> (art. 21, § 4º, <span class="g-cond">VII</span>, LC 123).
-> >
-> > **(A)** inverte o inciso IV: com ISS por **valor fixo mensal**, <span class="g-cond">não cabe</span> a retenção. **(B)** inverte o VI: a responsabilidade do prestador **não** é eximida. **(D)** troca o mês: a alíquota é a do <span class="g-prazo">mês anterior</span> ao da prestação, não do subsequente. **(E)** troca o número: no mês de início de atividade a alíquota é <span class="g-num">2%</span>, não 3%.
->
-> > [!example]- 🧩 Quadro — art. 21, § 4º: o que cada alternativa mexeu
-> > | Alt. | Inciso | Regra certa | O que a banca trocou |
-> > | --- | --- | --- | --- |
-> > | (A) | IV | valor fixo mensal: **não** cabe retenção | "caberá" |
-> > | (B) | VI | alíquota informada menor que a devida: responsabilidade do prestador **não** é eximida | "será eximida" |
-> > | (C) | VII | valor retido é **definitivo**, sem partilha, sem novo ISS no Simples | — (certa) |
-> > | (D) | I | alíquota efetiva do **mês anterior** | "subsequente" |
-> > | (E) | II | mês de início de atividade: **2%** | "3%" |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > Todas as alternativas são incisos reais do § 4º, e quatro delas só inverteram o sinal ou trocaram um dado (caberá/não caberá, eximida/não eximida, anterior/subsequente, 2%/3%). Para acertar, é preciso lembrar **a regra**, não só o assunto.
->
-> > [!tip] 💡 Macete
-> > Retenção de ISS do optante: alíquota do **mês anterior**, **2%** no início, **5%** se o documento não trouxer alíquota; **valor fixo não retém**; o que reteve é **definitivo**.
->
-> > [!quote]- 📜 Texto literal — LC 123/2006, art. 21, § 4º, I, II, IV, VI e VII
-> > § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar no 116, de 31 de julho de 2003, e deverá observar as seguintes normas:
-> > I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no <span class="g-prazo">mês anterior</span> ao da prestação;
-> > II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de <span class="g-num">2% (dois por cento)</span>;
-> > IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput deste parágrafo;
-> > VI - <span class="g-cond">não será eximida</span> a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
-> > VII - <mark style="background:#fff88f">o valor retido, devidamente recolhido, será definitivo</mark>, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — a retenção está pela Resolução CGSN 140, art. 27 (linhas 3219-3222 e literal em 3226-3236), com o mesmo conteúdo do art. 21, § 4º da LC; o item "definitivo" (linha 3223) já estava grifado. **Grifado agora:** "mês anterior", "não há retenção" (valor fixo) e "não se exime", mais "não caberá a retenção" e "não será eximida" no literal.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3219-3236` · comentário do TEC (LC 123/2006, art. 21, § 4º) · TEC #2336241
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — MEI: IPTU favorecido, empregado, startup e irretratabilidade
-> Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é **correto** afirmar que:
->
-> <mark style="background:#affad1">(A) a tributação municipal do IPTU deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir;</mark>
-> (B) poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, com dois empregados que recebam exclusivamente um salário mínimo ou o piso salarial da categoria profissional;
-> (C) o MEI constituído na forma de startup pode optar pela sistemática de recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês;
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) a opção pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta auferida no mês pelo MEI, poderá ser alterada dentro do mesmo ano-calendário;</mark>
-> (E) o MEI poderá ter sua inscrição automaticamente cancelada somente após o período de 24 meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 A
->
-> > [!success] ✅ Resposta — A: o IPTU do MEI que atua em casa tem a menor alíquota da localidade
-> > <mark style="background:#fff88f">A tributação municipal do IPTU deve assegurar tratamento mais favorecido ao MEI que exerce a atividade no local em que reside, com a menor alíquota vigente</mark> (art. 18-D, LC 123), sem prejuízo de isenção ou imunidade.
-> >
-> > **(D)** a opção pelos valores fixos é <span class="g-prazo">irretratável para todo o ano-calendário</span> (art. 18-A, § 5º, I); marquei como se pudesse mudar no meio do ano. **(B)** o MEI rural tem <span class="g-num">um único</span> empregado (art. 18-C), não dois. **(C)** MEI constituído como startup <span class="g-cond">não pode</span> optar (art. 18-A, § 4º, V). **(E)** o cancelamento automático é em <span class="g-prazo">12 meses</span> (§ 15-B), não 24.
->
-> > [!example]- 🧩 Quadro — as cinco alternativas
-> > | Alt. | Dispositivo | Regra | Veredito |
-> > | --- | --- | --- | --- |
-> > | (A) | art. 18-D | IPTU: menor alíquota (residencial ou comercial) ao MEI que atua em casa | **V** |
-> > | (B) | art. 18-C | MEI rural: **um único** empregado, salário mínimo ou piso | **F** (dois) |
-> > | (C) | art. 18-A, § 4º, V | startup **não pode** optar pelos valores fixos | **F** |
-> > | (D) | art. 18-A, § 5º, I | opção **irretratável** no ano-calendário | **F** |
-> > | (E) | art. 18-A, § 15-B | cancelamento automático em **12 meses** | **F** (24) |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A (D) usa o vocabulário certo ("valores fixos mensais, independentemente da receita") e só troca o fim: "poderá ser alterada" no lugar de "irretratável". A (E) é cópia do § 15-B com o prazo dobrado, no mesmo molde do 180 dias da questão CEBRASPE anterior.
->
-> > [!tip] 💡 Macete
-> > Opção do MEI: **irretratável no ano**; empregado do MEI: **um** só; cancelamento automático: **12** meses; startup: **fora**.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — já estavam e já estavam grifados: IPTU (art. 18-D, linha 3473), vedação da startup (§ 4º, V, linha 3468), um único empregado (art. 18-C, linha 3471) e irretratabilidade (§ 5º, I, linha 3474). O **§ 15-B (12 meses) não está no cofre**.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3468-3474` · comentário do TEC (LC 123/2006, arts. 18-A, 18-C e 18-D) · TEC #2590850
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — Simples Nacional: a única situação que não impede a opção
-> A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional.
->
-> A única situação que não impede a adesão ao Simples Nacional por parte de tais empresas é:
->
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) possuir débito de foro com a União cuja exigibilidade não esteja suspensa;</mark>
-> <mark style="background:#affad1">(B) prestar serviço de transporte intermunicipal de passageiros por via fluvial;</mark>
-> (C) exercer atividade de produção de munição;
-> (D) exercer atividade de produção de cervejas sem álcool por cervejaria de grande porte;
-> (E) realizar cessão de mão de obra.
->
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
->
-> > [!success] ✅ Resposta — B: o transporte intermunicipal de passageiros só é vedado se não for fluvial
-> > <mark style="background:#fff88f">O transporte intermunicipal e interestadual de passageiros impede o Simples, <span class="g-cond">exceto</span> na modalidade fluvial</mark>, no transporte urbano ou metropolitano e no fretamento contínuo em área metropolitana (art. 17, <span class="g-cond">VI</span>, LC 123).
-> >
-> > **(C)** produção de munição: art. 17, X, "a". **(D)** cerveja sem álcool: art. 17, X, "b", 4; a exceção de micro e pequenas cervejarias vale só para bebida **alcoólica** (alínea "c"), então o porte da cervejaria não salva. **(E)** cessão ou locação de mão de obra: art. 17, XII. **(A)** o TEC não comenta esta alternativa; a leitura que fecha com o gabarito é o art. 17, V (débito com as Fazendas Públicas, exigibilidade não suspensa), que não distingue a origem do débito (inferência minha, não está no comentário).
->
-> > [!example]- 🧩 Quadro — art. 17: o que impede e o que passa
-> > | Alt. | Situação | Art. 17 | Impede? |
-> > | --- | --- | --- | --- |
-> > | (A) | débito com a União, exigibilidade **não** suspensa | V | **sim** |
-> > | (B) | transporte intermunicipal de passageiros **fluvial** | VI (exceção) | **não** |
-> > | (C) | produção de munição | X, "a" | **sim** |
-> > | (D) | produção de cerveja **sem álcool** (qualquer porte) | X, "b", 4 | **sim** |
-> > | (E) | cessão ou locação de mão de obra | XII | **sim** |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado pede a **única que não impede**: comando negativo escondido na última linha. A banca embute a exceção (fluvial) dentro de uma vedação conhecida (transporte de passageiros), de modo que quem lembra "transporte de passageiros veda" derruba a certa.
->
-> > [!tip] 💡 Macete
-> > Transporte de passageiros no Simples: **fluvial** e **urbano/metropolitano** passam; o resto do intermunicipal e interestadual trava.
->
-> > [!quote]- 📜 Texto literal — LC 123/2006, art. 17, V, VI, X e XII
-> > Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
-> > V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade <span class="g-cond">não esteja suspensa</span>;
-> > VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, <mark style="background:#fff88f"><span class="g-cond">exceto</span> quando na modalidade fluvial</mark> ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
-> > X - que exerça atividade de produção ou venda no atacado de: a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes; b) bebidas não alcoólicas a seguir descritas: [...] 4 - cervejas sem álcool; c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por: 1. micro e pequenas cervejarias; [...];
-> > XII - que realize cessão ou locação de mão-de-obra;
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o rol aparece pela Resolução CGSN 140, art. 15 (a LC é art. 17, a numeração dos incisos muda): XV (débito, linha 2900) e XVI (transporte e fluvial, linhas 2921 e 2941-2942) **já estavam grifados**; munição e cervejas sem álcool no literal (linhas 2950-2951).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2900`, `:2921` e `:2950` · comentário do TEC (LC 123/2006, art. 17) · TEC #2590863
-
-> [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal da Receita Estadual, SEF MG, 2023) — LC 123, art. 70: quórum nas sociedades ME/EPP
-> A sociedade empresária Santa Luzia Antiguidades Ltda., enquadrada como empresa de pequeno porte, é composta pelos sócios Fabriciano, Lafaiete, Timóteo e Carmelo.
->
-> Os sócios Lafaiete e Carmelo são titulares de quotas que representam, em conjunto, 3/5 (três quintos) do capital social, esse no valor de R$ 975.000,00 (novecentos e setenta e cinco mil reais).
->
-> O contrato social tem cláusula de regência supletiva pelas normas da sociedade simples; é vedada a negociação das quotas a pessoa que não seja sócio e a administração só pode ser atribuída a sócio, sem delegação de poderes a quem não seja sócio.
->
-> Os sócios Lafaiete e Carmelo aprovaram a dissolução da sociedade no dia 1º de agosto de 2022, sem a manifestação dos demais sócios, eis que não foi realizada reunião de sócios.
->
-> Considerados os dados sobre a sociedade e a deliberação tomada, assinale a afirmativa **correta**.
->
-> (A) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada pela unanimidade dos sócios em razão de a sociedade ser enquadrada como empresa de pequeno porte e da regência supletiva pelas normas da sociedade simples.
-> (B) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada por, no mínimo, 3/4 (três quartos) do capital social, em razão de a sociedade ser enquadrada como empresa de pequeno porte.
-> <mark style="background:#affad1">(C) A deliberação tomada pelos sócios foi regular por ter sido aprovada por deliberação acima do primeiro número inteiro superior à metade do capital social, quórum para as sociedades enquadradas como empresa de pequeno porte.</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(D) A deliberação tomada pelos sócios foi regular por ter sido aprovada por 3/5 (três quintos) do capital social, quorum exigido para as deliberações nas sociedades enquadradas como empresa de pequeno porte.</mark>
-> (E) A deliberação tomada pelos sócios foi irregular pois deveria ter sido aprovada por, no mínimo, 4/5 (quatro quintos) do capital social, em razão da regência supletiva pelas normas da sociedade simples.
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 C
->
-> > [!success] ✅ Resposta — C: ME e EPP deliberam pelo primeiro número inteiro acima da metade do capital, sem reunião
-> > <mark style="background:#fff88f">ME e EPP são desobrigadas de reuniões e assembleias, e a deliberação se faz pelo <span class="g-num">primeiro número inteiro superior à metade</span> do capital social</mark> (art. 70, caput, LC 123). Os sócios com <span class="g-num">3/5</span> do capital passam folgado desse mínimo.
-> >
-> > **(D)** acertou o resultado (regular) e errou o fundamento: **3/5 não é o quórum**, é só a participação dos dois sócios; o quórum é "mais da metade". **(A), (B) e (E)** exigem unanimidade, 3/4 e 4/5, quóruns do Código Civil que a LC 123 afasta para ME/EPP.
->
-> > [!example]- 🧩 Quadro — art. 70 em três linhas
-> > | Ponto | Regra | Base |
-> > | --- | --- | --- |
-> > | Reunião ou assembleia | **dispensada** em qualquer situação da lei civil | art. 70, caput |
-> > | Quórum que a substitui | primeiro número inteiro **superior à metade** do capital social | art. 70, caput |
-> > | Quando volta a reunião | contrato em contrário, justa causa para excluir sócio, ou sócio que põe a empresa em risco por atos de inegável gravidade | art. 70, §§ 1º e 2º |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > O enunciado dá o número **3/5** do capital e a alternativa D o promove a "quórum exigido". A banca confunde o dado do caso com a regra. Também joga a regência supletiva da sociedade simples como cortina de fumaça: para ME/EPP, o art. 70 da LC 123 prevalece sobre o quórum da lei civil.
->
-> > [!tip] 💡 Macete
-> > ME/EPP: **mais de 50% do capital decide**, e não precisa nem reunir.
->
-> > [!quote]- 📜 Texto literal — LC 123/2006, arts. 70 e 71
-> > Art. 70. As microempresas e as empresas de pequeno porte são <span class="g-cond">desobrigadas</span> da realização de reuniões e assembleias em qualquer das situações previstas na legislação civil, as quais serão substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
-> > § 1º O disposto no caput deste artigo <span class="g-cond">não se aplica</span> caso haja disposição contratual em contrário, caso ocorra hipótese de justa causa que enseje a exclusão de sócio ou caso um ou mais sócios ponham em risco a continuidade da empresa em virtude de atos de inegável gravidade.
-> > § 2º Nos casos referidos no § 1º deste artigo, realizar-se-á reunião ou assembleia de acordo com a legislação civil.
-> > Art. 71. Os empresários e as sociedades de que trata esta Lei Complementar, nos termos da legislação civil, ficam dispensados da publicação de qualquer ato societário.
->
-> > [!info] 🔗 Na matéria
-> > **Não está no cofre:** `MATERIAS/P2 - Direito Tributário.md` termina o Simples em "Dos Tributos e Contribuições" (arts. 12 a 41); o heading das regras civis e empresariais (arts. 68 a 73-A) não existe. Entrou pelo comentário do TEC; falta absorver.
-> > **Fonte:** comentário do TEC (LC 123/2006, arts. 70 e 71; cita Tomazette, Curso de direito empresarial, v. 1) · TEC #2266206
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 05/10
 
-> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFT Jaboatão dos Guararapes, 2024, #3116105) — ISS: local do serviço de escolta (LC 116/2003, art. 3º; subitens 11.02 × 11.03)
-> A Prefeitura de determinado Município pernambucano contratou, por 02 anos, empresa localizada no Município de Salvador/BA, especializada na prestação de serviços de escolta de cargas e de veículos, para prestar serviço de escolta, 24h por dia, ao veículo oficial utilizado pelo Prefeito, que tem sofrido, nos últimos meses, várias ameaças contra sua integridade física. Em razão dessas ameaças, inclusive, o Prefeito passou a residir provisoriamente no Município de Recife/PE.
->
-> Nesse caso, considerando a disciplina estabelecida na Lei Complementar federal nº 116/2003, e na Constituição Federal de 1988, verifica-se que
->
-> (A) há ISS devido parcialmente ao Município de Recife e parcialmente ao Município que contratou os serviços dessa empresa.
-> (B) o ISS incidente sobre essa prestação de serviços é devido ao Município que contratou os serviços dessa empresa.
-> (C) não há ISS devido a qualquer Município, em razão de imunidade recíproca.
-> (D) <mark style="background:rgba(163, 67, 31, 0.2)">o ISS incidente sobre essa prestação de serviços é devido ao Município de Recife.</mark>
-> (E) <mark style="background:#affad1">o ISS incidente sobre essa prestação de serviços é devido ao Município de Salvador.</mark>
->
-> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
->
-> > [!success] ✅ Resposta — E
-> > Escolta de cargas e veículos é o subitem **11.03** da lista anexa, e **só o 11.02** (vigilância, segurança ou monitoramento) tem exceção no **art. 3º, XVI**, que leva o ISS ao local <span class="g-comp">dos bens, dos semoventes ou do domicílio das pessoas vigiadas</span>. Como o 11.03 não está nas exceções, vale a **regra geral** do art. 3º, caput: <mark style="background:#fff88f">ISS devido no local do estabelecimento prestador</mark> (Salvador/BA).
+> [!calendar]- 📅 05/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFT Jaboatão dos Guararapes, 2024, #3116105) — ISS: local do serviço de escolta (LC 116/2003, art. 3º; subitens 11.02 × 11.03)
+> > A Prefeitura de determinado Município pernambucano contratou, por 02 anos, empresa localizada no Município de Salvador/BA, especializada na prestação de serviços de escolta de cargas e de veículos, para prestar serviço de escolta, 24h por dia, ao veículo oficial utilizado pelo Prefeito, que tem sofrido, nos últimos meses, várias ameaças contra sua integridade física. Em razão dessas ameaças, inclusive, o Prefeito passou a residir provisoriamente no Município de Recife/PE.
 > >
-> > **(A)** a LC 116 não fraciona o imposto: o ISS tem um único Município credor por fato gerador. **(B)** o domicílio do tomador só é critério nas exceções do art. 3º, e a escolta não está entre elas. **(C)** a imunidade recíproca (CF, art. 150, VI, a) protege os entes, não a empresa privada que lhes presta serviço. **(D)** é a isca: Recife seria o local se o serviço fosse o 11.02; o Prefeito morar lá não muda o subitem.
->
-> > [!example]- 🧩 Quadro
-> > | Subitem | Serviço | Onde o ISS é devido |
-> > | --- | --- | --- |
-> > | 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes | Local dos bens, dos semoventes ou do domicílio das pessoas vigiadas (art. 3º, XVI) |
-> > | 11.03 | Escolta, inclusive de veículos e cargas | Regra geral: <span class="g-comp">estabelecimento prestador</span> (art. 3º, caput) |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca põe o Prefeito **morando em Recife** para atrair a exceção do art. 3º, XVI. Mas a exceção é só do **subitem 11.02**; o serviço contratado é de **escolta (11.03)**. As exceções do art. 3º são taxativas e de interpretação restritiva: confira o **subitem** antes de procurar o local de exceção.
->
-> > [!quote]- 📜 Texto literal — art. 3º, caput e XVI, LC nº 116/2003 (comentário do TEC)
-> > Art. 3º O serviço considera-se prestado, e o imposto, devido, <mark style="background:#fff88f">no local do estabelecimento prestador</mark> ou, na falta do estabelecimento, no local do domicílio do prestador, <span class="g-cond">exceto nas hipóteses previstas nos incisos I a XXV</span>, quando o imposto será devido no local:
+> > Nesse caso, considerando a disciplina estabelecida na Lei Complementar federal nº 116/2003, e na Constituição Federal de 1988, verifica-se que
 > >
-> > XVI - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no <span class="g-num">subitem 11.02</span> da lista anexa;
+> > (A) há ISS devido parcialmente ao Município de Recife e parcialmente ao Município que contratou os serviços dessa empresa.
+> > (B) o ISS incidente sobre essa prestação de serviços é devido ao Município que contratou os serviços dessa empresa.
+> > (C) não há ISS devido a qualquer Município, em razão de imunidade recíproca.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o ISS incidente sobre essa prestação de serviços é devido ao Município de Recife.</mark>
+> > (E) <mark style="background:#affad1">o ISS incidente sobre essa prestação de serviços é devido ao Município de Salvador.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Escolta de cargas e veículos é o subitem **11.03** da lista anexa, e **só o 11.02** (vigilância, segurança ou monitoramento) tem exceção no **art. 3º, XVI**, que leva o ISS ao local <span class="g-comp">dos bens, dos semoventes ou do domicílio das pessoas vigiadas</span>. Como o 11.03 não está nas exceções, vale a **regra geral** do art. 3º, caput: <mark style="background:#fff88f">ISS devido no local do estabelecimento prestador</mark> (Salvador/BA).
+> > >
+> > > **(A)** a LC 116 não fraciona o imposto: o ISS tem um único Município credor por fato gerador. **(B)** o domicílio do tomador só é critério nas exceções do art. 3º, e a escolta não está entre elas. **(C)** a imunidade recíproca (CF, art. 150, VI, a) protege os entes, não a empresa privada que lhes presta serviço. **(D)** é a isca: Recife seria o local se o serviço fosse o 11.02; o Prefeito morar lá não muda o subitem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Subitem | Serviço | Onde o ISS é devido |
+> > > | --- | --- | --- |
+> > > | 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes | Local dos bens, dos semoventes ou do domicílio das pessoas vigiadas (art. 3º, XVI) |
+> > > | 11.03 | Escolta, inclusive de veículos e cargas | Regra geral: <span class="g-comp">estabelecimento prestador</span> (art. 3º, caput) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe o Prefeito **morando em Recife** para atrair a exceção do art. 3º, XVI. Mas a exceção é só do **subitem 11.02**; o serviço contratado é de **escolta (11.03)**. As exceções do art. 3º são taxativas e de interpretação restritiva: confira o **subitem** antes de procurar o local de exceção.
+> >
+> > > [!quote]- 📜 Texto literal — art. 3º, caput e XVI, LC nº 116/2003 (comentário do TEC)
+> > > Art. 3º O serviço considera-se prestado, e o imposto, devido, <mark style="background:#fff88f">no local do estabelecimento prestador</mark> ou, na falta do estabelecimento, no local do domicílio do prestador, <span class="g-cond">exceto nas hipóteses previstas nos incisos I a XXV</span>, quando o imposto será devido no local:
+> > >
+> > > XVI - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no <span class="g-num">subitem 11.02</span> da lista anexa;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — a regra geral do art. 3º, caput já estava no cofre e já estava grifada; **não estão no cofre** o inciso XVI (11.02) nem o subitem 11.03 (a nota traz só alguns incisos, como I, III, XV, XVIII e XX), e não os acrescentei aqui (isso é `/triar-inbox`).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:5053` · TEC (comentário da questão), LC nº 116/2003, art. 3º, XVI e lista anexa (11.02 e 11.03)
 >
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — a regra geral do art. 3º, caput já estava no cofre e já estava grifada; **não estão no cofre** o inciso XVI (11.02) nem o subitem 11.03 (a nota traz só alguns incisos, como I, III, XV, XVIII e XX), e não os acrescentei aqui (isso é `/triar-inbox`).
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:5053` · TEC (comentário da questão), LC nº 116/2003, art. 3º, XVI e lista anexa (11.02 e 11.03)
+> > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal Pref Piracicaba, 2022, #2173344) — Preço público: uso de espaço da rua por restaurante
+> > Trata-se de exemplo de preço público:
+> >
+> > (A) cobrança realizada junto à conta de consumo de energia elétrica residencial para formação de fundo de universalização de acesso à energia.
+> > (B) cobrança pela análise de pedido de concessão de alvará de funcionamento de estabelecimento empresarial sujeito a licenciamento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">cobrança de assinatura mensal por empresa concessionária de serviços de telecomunicação por telefone móvel (telefone celular).</mark>
+> > (D) <mark style="background:#affad1">cobrança pela utilização de espaço na rua por restaurante, para colocação de mesas de uso reservado.</mark>
+> > (E) cobrança de custas judiciais para ingresso com ação civil ordinária declaratória de inexistência de relação jurídico-tributária.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O restaurante quer usar um espaço público para fim próprio e o Poder Público autoriza: a cobrança nasce da convergência de duas vontades e é <mark style="background:#fff88f"><span class="g-cond">facultativa</span></mark>, sem serviço público específico e divisível nem poder de polícia. É **preço público**, remuneração não tributária.
+> > >
+> > > **(A)** fundo de universalização não corresponde a serviço público específico (comentário do TEC). **(B)** análise de alvará é exercício de **poder de polícia**, então é taxa (CTN, art. 78). **(C)** a assinatura da telefonia **móvel** não é preço público para o TEC (que cita doutrina: não é tarifa nem taxa); a Súmula 356 do STJ reconhece a tarifa básica só na telefonia **fixa**. **(E)** custas judiciais são **taxa** judiciária (ADI 948), por serem remuneração do serviço jurisdicional.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Cobrança | Natureza | Por quê |
+> > > | --- | --- | --- |
+> > > | (A) fundo de universalização de energia | não é preço público | não há serviço público específico |
+> > > | (B) análise de alvará de funcionamento | taxa | exercício do poder de polícia (art. 78, CTN) |
+> > > | (C) assinatura mensal de telefonia móvel | não é preço público | a Súmula 356 do STJ é só da telefonia **fixa** |
+> > > | (D) uso de espaço da rua por restaurante | **preço público** | uso facultativo de bem público, mediante autorização |
+> > > | (E) custas judiciais | taxa judiciária | remuneração do serviço jurisdicional (ADI 948) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca junta cinco cobranças do Estado e pede a única **não tributária**. O que decide é o regime: <span class="g-cond">facultativo/contratual</span> (preço público) × <span class="g-cond">compulsório</span> com serviço ou polícia (taxa). A (C) puxa a Súmula 356 do STJ, que é de telefonia **fixa**; a (B) e a (E) parecem "serviço" mas são taxa.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula STF 545 (cofre) e art. 78, CTN (comentário do TEC)
+> > > Súmula STF 545. <mark style="background:#fff88f">Preços de serviços públicos e taxas não se confundem</mark>, porque estas, diferentemente daqueles, são <span class="g-cond">compulsórias</span> e têm sua cobrança condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
+> > >
+> > > Art. 78. Considera-se <span class="g-comp">poder de polícia</span> atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Espécies de Tributos;]] — o cofre já trazia a regra "o regime jurídico é o parâmetro que diferencia taxa de tarifa" (direito público × direito privado), **grifada agora**; entraram agora, pela internet, o parágrafo **Preço público (tarifa) × taxa** (uso facultativo de bem público) e a **Súmula 356 do STJ** (telefonia fixa), com fonte. Em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] entrou a **ADI 948/GO** (custas judiciais são taxa), com a ressalva de que o portal do STF não abriu (a ementa veio do comentário do TEC). Em [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]], a Súmula STF 545 e "preço público/tarifa é facultativo; taxa é compulsória" já estavam e foram **grifadas agora**.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:140`, `:142` (preço público e Súm. 356), `:259` (ADI 948), `:523`, `:527` · TEC (comentário da questão), [STJ, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3), CTN, art. 78
+>
+> > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFT Pref Bragança Paulista, 2026, #4172053) — 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C (a incorreta é a taxa de lixo com "vedada a mesma base do IPTU"; a SV 29 só veda a **integral identidade**)
+> >
+> > **Por que a (B) estava certa:** o ITBI incide sobre a transmissão *inter vivos* onerosa, e sua base é o valor do imóvel em condições normais de mercado, sem vínculo com a base do IPTU, que nem serve de piso (STJ, Tema 1.113, REsp 1.937.821, via comentário do TEC). O Tema 1.113 entrou no cofre em 05/10, pela internet: [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]], com as três teses e a fonte do STJ.
+> >
+> > **Repetição:** a SV 29 e a base de cálculo da taxa já pegaram em 27/09 (IBAM, São Vicente). Resolução completa e Lupa da prova: [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]].
 
-> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal Pref Piracicaba, 2022, #2173344) — Preço público: uso de espaço da rua por restaurante
-> Trata-se de exemplo de preço público:
->
-> (A) cobrança realizada junto à conta de consumo de energia elétrica residencial para formação de fundo de universalização de acesso à energia.
-> (B) cobrança pela análise de pedido de concessão de alvará de funcionamento de estabelecimento empresarial sujeito a licenciamento.
-> (C) <mark style="background:rgba(163, 67, 31, 0.2)">cobrança de assinatura mensal por empresa concessionária de serviços de telecomunicação por telefone móvel (telefone celular).</mark>
-> (D) <mark style="background:#affad1">cobrança pela utilização de espaço na rua por restaurante, para colocação de mesas de uso reservado.</mark>
-> (E) cobrança de custas judiciais para ingresso com ação civil ordinária declaratória de inexistência de relação jurídico-tributária.
->
-> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
->
-> > [!success] ✅ Resposta — D
-> > O restaurante quer usar um espaço público para fim próprio e o Poder Público autoriza: a cobrança nasce da convergência de duas vontades e é <mark style="background:#fff88f"><span class="g-cond">facultativa</span></mark>, sem serviço público específico e divisível nem poder de polícia. É **preço público**, remuneração não tributária.
-> >
-> > **(A)** fundo de universalização não corresponde a serviço público específico (comentário do TEC). **(B)** análise de alvará é exercício de **poder de polícia**, então é taxa (CTN, art. 78). **(C)** a assinatura da telefonia **móvel** não é preço público para o TEC (que cita doutrina: não é tarifa nem taxa); a Súmula 356 do STJ reconhece a tarifa básica só na telefonia **fixa**. **(E)** custas judiciais são **taxa** judiciária (ADI 948), por serem remuneração do serviço jurisdicional.
->
-> > [!example]- 🧩 Quadro
-> > | Cobrança | Natureza | Por quê |
-> > | --- | --- | --- |
-> > | (A) fundo de universalização de energia | não é preço público | não há serviço público específico |
-> > | (B) análise de alvará de funcionamento | taxa | exercício do poder de polícia (art. 78, CTN) |
-> > | (C) assinatura mensal de telefonia móvel | não é preço público | a Súmula 356 do STJ é só da telefonia **fixa** |
-> > | (D) uso de espaço da rua por restaurante | **preço público** | uso facultativo de bem público, mediante autorização |
-> > | (E) custas judiciais | taxa judiciária | remuneração do serviço jurisdicional (ADI 948) |
->
-> > [!warning] ⚠️ Pegadinha da banca
-> > A banca junta cinco cobranças do Estado e pede a única **não tributária**. O que decide é o regime: <span class="g-cond">facultativo/contratual</span> (preço público) × <span class="g-cond">compulsório</span> com serviço ou polícia (taxa). A (C) puxa a Súmula 356 do STJ, que é de telefonia **fixa**; a (B) e a (E) parecem "serviço" mas são taxa.
->
-> > [!quote]- 📜 Texto literal — Súmula STF 545 (cofre) e art. 78, CTN (comentário do TEC)
-> > Súmula STF 545. <mark style="background:#fff88f">Preços de serviços públicos e taxas não se confundem</mark>, porque estas, diferentemente daqueles, são <span class="g-cond">compulsórias</span> e têm sua cobrança condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
-> >
-> > Art. 78. Considera-se <span class="g-comp">poder de polícia</span> atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
->
-> > [!info] 🔗 Na matéria
-> > [[P2 - Direito Tributário#Espécies de Tributos;]] — o cofre já trazia a regra "o regime jurídico é o parâmetro que diferencia taxa de tarifa" (direito público × direito privado), **grifada agora**; entraram agora, pela internet, o parágrafo **Preço público (tarifa) × taxa** (uso facultativo de bem público) e a **Súmula 356 do STJ** (telefonia fixa), com fonte. Em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] entrou a **ADI 948/GO** (custas judiciais são taxa), com a ressalva de que o portal do STF não abriu (a ementa veio do comentário do TEC). Em [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]], a Súmula STF 545 e "preço público/tarifa é facultativo; taxa é compulsória" já estavam e foram **grifadas agora**.
-> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:140`, `:142` (preço público e Súm. 356), `:259` (ADI 948), `:523`, `:527` · TEC (comentário da questão), [STJ, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3), CTN, art. 78
+### 04/10
 
-> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFT Pref Bragança Paulista, 2026, #4172053) — 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 C (a incorreta é a taxa de lixo com "vedada a mesma base do IPTU"; a SV 29 só veda a **integral identidade**)
+> [!calendar]- 📅 04/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FUNDATEC (Auditor Fiscal, Pref. Criciúma, 2024) — LC 123, art. 2º: quem gere o tratamento favorecido
+> > Segundo a Lei Complementar Federal nº 123/2006, são instâncias responsáveis por gerir o tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte:
+> >
+> > I. Comitê Gestor do Simples Nacional.
+> > II. Fórum Permanente das Microempresas e Empresas de Pequeno Porte.
+> > III. Empresa pública de gestão da rede nacional para simplificação do registro e da legalização de empresas e negócios.
+> >
+> > Quais estão corretas?
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Apenas I.</mark>
+> > (B) Apenas II.
+> > (C) Apenas III.
+> > <mark style="background:#affad1">(D) Apenas I e II.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: o CGSN e o Fórum Permanente gerem o tratamento favorecido; o item III descreve o CGSIM, que é comitê, não empresa pública
+> > > <mark style="background:#fff88f">O **art. 2º da LC 123** reparte a gestão em três instâncias, cada uma com o seu assunto</mark>: o CGSN trata dos <span class="g-comp">aspectos tributários</span>, o Fórum Permanente dos <span class="g-comp">demais aspectos</span> (os não tributários) e o CGSIM dos <span class="g-comp">atos cadastrais tributários</span> e do registro e legalização de empresas (REDESIM).
+> > >
+> > > **(I)** certo. **(II)** certo. **(III)** errado: essa função é do **CGSIM**, um **comitê** vinculado ao Ministério da Fazenda; a LC não cria empresa pública nenhuma. Marquei só o I: acertei o CGSN e deixei de fora o Fórum, que também está no rol.
+> >
+> > > [!example]- 🧩 Quadro — as três instâncias do art. 2º
+> > > | Instância | Trata de | Natureza |
+> > > | --- | --- | --- |
+> > > | **CGSN** (inciso I) | aspectos **tributários** do Simples | comitê tripartite (União, Estados/DF, Municípios) + Sebrae + confederações; vinculado ao Ministério da Fazenda |
+> > > | **Fórum Permanente** (II) | **demais aspectos** do tratamento favorecido (não tributários) | órgãos federais competentes + entidades do setor |
+> > > | **CGSIM** (III) | atos cadastrais tributários e processo de registro e legalização (REDESIM) | comitê vinculado ao Ministério da Fazenda, com União, Estados, Municípios, DF e órgãos de registro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item III copia a **função** do CGSIM (gerir a REDESIM) e troca a **natureza**: "empresa pública" no lugar de "comitê". Quem reconhece a função aceita o item sem checar o substantivo.
+> >
+> > > [!tip] 💡 Macete
+> > > CGSN = **tributos** · Fórum = **o resto** · CGSIM = **cadastro e registro**. Nenhuma das três é empresa: duas são comitê e a outra é fórum.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 2º, I a III
+> > > Art. 2º O tratamento diferenciado e favorecido a ser dispensado às microempresas e empresas de pequeno porte de que trata o art. 1º desta Lei Complementar será gerido pelas instâncias a seguir especificadas:
+> > > I - <mark style="background:#fff88f">Comitê Gestor do Simples Nacional</mark>, vinculado ao Ministério da Fazenda, composto de <span class="g-num">4 (quatro)</span> representantes da União, <span class="g-num">2 (dois)</span> dos Estados e do Distrito Federal, <span class="g-num">2 (dois)</span> dos Municípios, <span class="g-num">1 (um)</span> do Sebrae e <span class="g-num">1 (um)</span> das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte, para tratar dos <span class="g-comp">aspectos tributários</span>;
+> > > II - <mark style="background:#fff88f">Fórum Permanente das Microempresas e Empresas de Pequeno Porte</mark>, com a participação dos órgãos federais competentes e das entidades vinculadas ao setor, para tratar dos <span class="g-comp">demais aspectos</span>, ressalvado o disposto no inciso III do caput deste artigo;
+> > > III - <mark style="background:#fff88f">Comitê para Integração das Administrações Tributárias e Gestão da Rede Nacional para Simplificação do Registro e da Legalização de Empresas e Negócios - CGSIM</mark>, vinculado ao Ministério da Fazenda, composto por representantes da União, Estados, Municípios e Distrito Federal e demais órgãos de apoio e de registro, na forma definida pelo Poder Executivo, para tratar dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — o art. 1º está lá (linha 2481), mas o **art. 2º (CGSN, Fórum e CGSIM) não está no cofre**: só aparece o CGSN como quem publica os sublimites (linha 2477). Entrou pelo comentário do TEC; falta absorver (`/triar-inbox`).
+> > > **Fonte:** comentário do TEC (LC 123/2006, art. 2º) · cofre `MATERIAS/P2 - Direito Tributário.md:2481` e `:2477` · TEC #2865868
 >
-> **Por que a (B) estava certa:** o ITBI incide sobre a transmissão *inter vivos* onerosa, e sua base é o valor do imóvel em condições normais de mercado, sem vínculo com a base do IPTU, que nem serve de piso (STJ, Tema 1.113, REsp 1.937.821, via comentário do TEC). O Tema 1.113 entrou no cofre em 05/10, pela internet: [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]], com as três teses e a fonte do STJ.
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · IDECAN (Técnico de Tributos Estaduais, SEFAZ RR, 2022) — CGSN: quantos representantes dos Municípios
+> > Assinale abaixo a quantidade de representantes que a Lei Complementar nº 123/06 prevê para os Municípios no Comitê Gestor do Simples Nacional:
+> >
+> > (A) 0 (zero).
+> > (B) 1 (um).
+> > <mark style="background:#affad1">(C) 2 (dois).</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) 4 (quatro).</mark>
+> > (E) 8 (oito).
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: os Municípios têm 2 representantes no CGSN
+> > > <mark style="background:#fff88f">O CGSN tem <span class="g-num">10</span> membros: <span class="g-num">4</span> da União, <span class="g-num">2</span> dos Estados e do DF, <span class="g-num">2</span> dos Municípios, <span class="g-num">1</span> do Sebrae e <span class="g-num">1</span> das confederações nacionais</mark> (art. 2º, I, LC 123).
+> > >
+> > > **(D)** o número 4 é o da **União**, não o dos Municípios. **(B)** é o número do Sebrae (e das confederações). **(A)** e **(E)** não existem na lei.
+> >
+> > > [!example]- 🧩 Quadro — composição do CGSN
+> > > | Quem | Representantes |
+> > > | --- | --- |
+> > > | União | **4** |
+> > > | Estados e DF (juntos) | **2** |
+> > > | Municípios | **2** |
+> > > | Sebrae | **1** |
+> > > | Confederações nacionais de ME/EPP | **1** |
+> > > | **Total** | **10** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe como distrator o número de **outro** ente (4 da União) ao lado do certo. Quem lembra "tem um 4 e um 2" e não guarda de quem é cada um acerta no chute.
+> >
+> > > [!tip] 💡 Macete
+> > > **4-2-2-1-1:** a União leva o dobro de cada ente federado (4 contra 2 e 2); Sebrae e confederações, 1 cada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] — **não está no cofre** (a composição do CGSN vem só no art. 2º, I, que a nota não traz). Texto literal do inciso I na entrada anterior de hoje (#2865868). Entrou pelo comentário do TEC.
+> > > **Fonte:** comentário do TEC (LC 123/2006, art. 2º, I; o texto do TEC ainda diz "Ministério da Economia", a redação vigente é "Ministério da Fazenda") · TEC #2311321
 >
-> **Repetição:** a SV 29 e a base de cálculo da taxa já pegaram em 27/09 (IBAM, São Vicente). Resolução completa e Lupa da prova: [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]].
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor Tributário, Pref. Maringá, 2022) — MEI: baixa pelo portal e cancelamento automático
+> > De acordo com a Lei Complementar n.º 123/2006, o microempreendedor individual (MEI)
+> >
+> > (A) não pode optar pelo recolhimento de tributos abrangidos pelo Simples Nacional em valores fixos mensais.
+> > (B) não constitui opção em que possa se enquadrar o empreendedor que exerça atividades de industrialização no âmbito rural.
+> > <mark style="background:#affad1">(C) está dispensado de comunicar a sua baixa aos órgãos da administração pública, quando feita via portal eletrônico.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) está sujeito ao cancelamento automático de sua inscrição após cento e oitenta dias consecutivos sem recolher tributos.</mark>
+> > (E) está obrigado a apresentar relação anual de informações sociais à Receita Federal do Brasil (RFB).
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: a baixa do MEI pelo portal eletrônico dispensa comunicar os órgãos públicos
+> > > <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública</mark> (art. 18-A, <span class="g-cond">§ 16-A</span>, LC 123).
+> > >
+> > > **(D)** troca o prazo: o cancelamento automático vem após <span class="g-prazo">12 meses</span> consecutivos sem recolhimento **ou declarações**, e não 180 dias (§ 15-B). **(A)** o MEI **pode** optar pelos valores fixos mensais (caput). **(B)** cabe MEI o empreendedor que exerça industrialização, comercialização e serviços no âmbito rural (§ 1º, III). **(E)** o MEI está **dispensado** da Rais (§ 13, II).
+> >
+> > > [!example]- 🧩 Quadro — as cinco alternativas
+> > > | Alt. | Dispositivo | Regra | Veredito |
+> > > | --- | --- | --- | --- |
+> > > | (A) | art. 18-A, caput | MEI **pode** optar pelos valores fixos mensais | **F** |
+> > > | (B) | art. 18-A, § 1º, III | industrialização rural **cabe** no MEI | **F** |
+> > > | (C) | art. 18-A, § 16-A | baixa via portal **dispensa** comunicar os órgãos | **V** |
+> > > | (D) | art. 18-A, § 15-B | cancelamento automático em **12 meses**, não 180 dias | **F** |
+> > > | (E) | art. 18-A, § 13, II | MEI **dispensado** da Rais | **F** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quatro alternativas negam ("não pode", "não constitui", "obrigado") o que a lei **permite ou dispensa**; a D mexe só no número (180 dias × 12 meses) e ainda troca "sem recolhimento ou declarações" por "sem recolher tributos".
+> >
+> > > [!tip] 💡 Macete
+> > > MEI some do cadastro depois de **um ano** sem pagar nem declarar, e sai por conta própria pelo portal sem avisar mais ninguém.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 18-A, §§ 13, 15-B e 16-A
+> > > § 13. O MEI está <span class="g-cond">dispensado</span>, ressalvado o disposto no art. 18-C desta Lei Complementar, de:
+> > > I - atender o disposto no inciso IV do caput do art. 32 da Lei nº 8.212, de 24 de julho de 1991;
+> > > II - apresentar a <mark style="background:#fff88f">Relação Anual de Informações Sociais (Rais)</mark>; e
+> > > III - declarar ausência de fato gerador para a Caixa Econômica Federal para emissão da Certidão de Regularidade Fiscal perante o FGTS.
+> > > § 15-B. O MEI poderá ter sua inscrição automaticamente cancelada após período de <span class="g-prazo">12 (doze) meses</span> consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+> > > § 16-A. <mark style="background:#fff88f">A baixa do MEI via portal eletrônico dispensa a comunicação aos órgãos da administração pública.</mark>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — o caput (valores fixos) e o § 1º (empreendedor rural) já estavam e já estavam grifados (linhas 3466-3467); os **§§ 13, 15-B e 16-A não estão no cofre**. A dispensa da Rais aparece só na Resolução, em [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]] (art. 108, linha 4029). Falta absorver.
+> > > **Fonte:** comentário do TEC (o texto cita "LC 116/2003" por engano; os dispositivos são da LC 123/2006) · cofre `MATERIAS/P2 - Direito Tributário.md:3466`, `:3467` e `:4029` · TEC #2270033
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Auditor de Controle Externo, TCM SP, 2023) — Simples Nacional: retenção na fonte de ISS
+> > Nos termos do que dispõe a Lei Complementar no 123/06, a retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional deverá observar as normas que especifica e somente será permitida se observado o local onde se considera o serviço prestado e o imposto devido, conforme as determinações da lei que rege a matéria.
+> >
+> > Assinale a alternativa na qual consta corretamente uma das normas, exigidas para tal fim, pela Lei Complementar no 123/06.
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Caberá a retenção na fonte de ISS, na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais.</mark>
+> > (B) Será eximida a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município.
+> > <mark style="background:#affad1">(C) O valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os municípios, e, sobre a receita de prestação de serviços que sofreu a retenção, não haverá incidência de ISS a ser recolhido no Simples Nacional.</mark>
+> > (D) A alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no mês subsequente ao da prestação.
+> > (E) Na hipótese de o serviço sujeito à retenção ser prestado no mês de início das atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de 3%.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: o ISS retido é definitivo, não é partilhado e a receita retida não paga ISS de novo no Simples
+> > > <mark style="background:#fff88f">O valor retido e recolhido é definitivo, não se reparte com os Municípios e tira aquela receita do ISS do DAS</mark> (art. 21, § 4º, <span class="g-cond">VII</span>, LC 123).
+> > >
+> > > **(A)** inverte o inciso IV: com ISS por **valor fixo mensal**, <span class="g-cond">não cabe</span> a retenção. **(B)** inverte o VI: a responsabilidade do prestador **não** é eximida. **(D)** troca o mês: a alíquota é a do <span class="g-prazo">mês anterior</span> ao da prestação, não do subsequente. **(E)** troca o número: no mês de início de atividade a alíquota é <span class="g-num">2%</span>, não 3%.
+> >
+> > > [!example]- 🧩 Quadro — art. 21, § 4º: o que cada alternativa mexeu
+> > > | Alt. | Inciso | Regra certa | O que a banca trocou |
+> > > | --- | --- | --- | --- |
+> > > | (A) | IV | valor fixo mensal: **não** cabe retenção | "caberá" |
+> > > | (B) | VI | alíquota informada menor que a devida: responsabilidade do prestador **não** é eximida | "será eximida" |
+> > > | (C) | VII | valor retido é **definitivo**, sem partilha, sem novo ISS no Simples | — (certa) |
+> > > | (D) | I | alíquota efetiva do **mês anterior** | "subsequente" |
+> > > | (E) | II | mês de início de atividade: **2%** | "3%" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas são incisos reais do § 4º, e quatro delas só inverteram o sinal ou trocaram um dado (caberá/não caberá, eximida/não eximida, anterior/subsequente, 2%/3%). Para acertar, é preciso lembrar **a regra**, não só o assunto.
+> >
+> > > [!tip] 💡 Macete
+> > > Retenção de ISS do optante: alíquota do **mês anterior**, **2%** no início, **5%** se o documento não trouxer alíquota; **valor fixo não retém**; o que reteve é **definitivo**.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 21, § 4º, I, II, IV, VI e VII
+> > > § 4º A retenção na fonte de ISS das microempresas ou das empresas de pequeno porte optantes pelo Simples Nacional somente será permitida se observado o disposto no art. 3º da Lei Complementar no 116, de 31 de julho de 2003, e deverá observar as seguintes normas:
+> > > I - a alíquota aplicável na retenção na fonte deverá ser informada no documento fiscal e corresponderá à alíquota efetiva de ISS a que a microempresa ou a empresa de pequeno porte estiver sujeita no <span class="g-prazo">mês anterior</span> ao da prestação;
+> > > II - na hipótese de o serviço sujeito à retenção ser prestado no mês de início de atividades da microempresa ou da empresa de pequeno porte, deverá ser aplicada pelo tomador a alíquota efetiva de <span class="g-num">2% (dois por cento)</span>;
+> > > IV - na hipótese de a microempresa ou empresa de pequeno porte estar sujeita à tributação do ISS no Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput deste parágrafo;
+> > > VI - <span class="g-cond">não será eximida</span> a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento dessa diferença será realizado em guia própria do Município;
+> > > VII - <mark style="background:#fff88f">o valor retido, devidamente recolhido, será definitivo</mark>, não sendo objeto de partilha com os municípios, e sobre a receita de prestação de serviços que sofreu a retenção não haverá incidência de ISS a ser recolhido no Simples Nacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — a retenção está pela Resolução CGSN 140, art. 27 (linhas 3219-3222 e literal em 3226-3236), com o mesmo conteúdo do art. 21, § 4º da LC; o item "definitivo" (linha 3223) já estava grifado. **Grifado agora:** "mês anterior", "não há retenção" (valor fixo) e "não se exime", mais "não caberá a retenção" e "não será eximida" no literal.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3219-3236` · comentário do TEC (LC 123/2006, art. 21, § 4º) · TEC #2336241
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — MEI: IPTU favorecido, empregado, startup e irretratabilidade
+> > Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é **correto** afirmar que:
+> >
+> > <mark style="background:#affad1">(A) a tributação municipal do IPTU deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir;</mark>
+> > (B) poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, com dois empregados que recebam exclusivamente um salário mínimo ou o piso salarial da categoria profissional;
+> > (C) o MEI constituído na forma de startup pode optar pela sistemática de recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta por ele auferida no mês;
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) a opção pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional em valores fixos mensais, independentemente da receita bruta auferida no mês pelo MEI, poderá ser alterada dentro do mesmo ano-calendário;</mark>
+> > (E) o MEI poderá ter sua inscrição automaticamente cancelada somente após o período de 24 meses consecutivos sem recolhimento ou declarações, independentemente de qualquer notificação, devendo a informação ser publicada no Portal do Empreendedor, na forma regulamentada pelo CGSIM.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: o IPTU do MEI que atua em casa tem a menor alíquota da localidade
+> > > <mark style="background:#fff88f">A tributação municipal do IPTU deve assegurar tratamento mais favorecido ao MEI que exerce a atividade no local em que reside, com a menor alíquota vigente</mark> (art. 18-D, LC 123), sem prejuízo de isenção ou imunidade.
+> > >
+> > > **(D)** a opção pelos valores fixos é <span class="g-prazo">irretratável para todo o ano-calendário</span> (art. 18-A, § 5º, I); marquei como se pudesse mudar no meio do ano. **(B)** o MEI rural tem <span class="g-num">um único</span> empregado (art. 18-C), não dois. **(C)** MEI constituído como startup <span class="g-cond">não pode</span> optar (art. 18-A, § 4º, V). **(E)** o cancelamento automático é em <span class="g-prazo">12 meses</span> (§ 15-B), não 24.
+> >
+> > > [!example]- 🧩 Quadro — as cinco alternativas
+> > > | Alt. | Dispositivo | Regra | Veredito |
+> > > | --- | --- | --- | --- |
+> > > | (A) | art. 18-D | IPTU: menor alíquota (residencial ou comercial) ao MEI que atua em casa | **V** |
+> > > | (B) | art. 18-C | MEI rural: **um único** empregado, salário mínimo ou piso | **F** (dois) |
+> > > | (C) | art. 18-A, § 4º, V | startup **não pode** optar pelos valores fixos | **F** |
+> > > | (D) | art. 18-A, § 5º, I | opção **irretratável** no ano-calendário | **F** |
+> > > | (E) | art. 18-A, § 15-B | cancelamento automático em **12 meses** | **F** (24) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (D) usa o vocabulário certo ("valores fixos mensais, independentemente da receita") e só troca o fim: "poderá ser alterada" no lugar de "irretratável". A (E) é cópia do § 15-B com o prazo dobrado, no mesmo molde do 180 dias da questão CEBRASPE anterior.
+> >
+> > > [!tip] 💡 Macete
+> > > Opção do MEI: **irretratável no ano**; empregado do MEI: **um** só; cancelamento automático: **12** meses; startup: **fora**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] — já estavam e já estavam grifados: IPTU (art. 18-D, linha 3473), vedação da startup (§ 4º, V, linha 3468), um único empregado (art. 18-C, linha 3471) e irretratabilidade (§ 5º, I, linha 3474). O **§ 15-B (12 meses) não está no cofre**.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3468-3474` · comentário do TEC (LC 123/2006, arts. 18-A, 18-C e 18-D) · TEC #2590850
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — Simples Nacional: a única situação que não impede a opção
+> > A Lei Complementar nº 123/2006 veicula algumas situações que, caso presentes, impedem a microempresa ou empresa de pequeno porte de recolher os impostos e contribuições na forma do Simples Nacional.
+> >
+> > A única situação que não impede a adesão ao Simples Nacional por parte de tais empresas é:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) possuir débito de foro com a União cuja exigibilidade não esteja suspensa;</mark>
+> > <mark style="background:#affad1">(B) prestar serviço de transporte intermunicipal de passageiros por via fluvial;</mark>
+> > (C) exercer atividade de produção de munição;
+> > (D) exercer atividade de produção de cervejas sem álcool por cervejaria de grande porte;
+> > (E) realizar cessão de mão de obra.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: o transporte intermunicipal de passageiros só é vedado se não for fluvial
+> > > <mark style="background:#fff88f">O transporte intermunicipal e interestadual de passageiros impede o Simples, <span class="g-cond">exceto</span> na modalidade fluvial</mark>, no transporte urbano ou metropolitano e no fretamento contínuo em área metropolitana (art. 17, <span class="g-cond">VI</span>, LC 123).
+> > >
+> > > **(C)** produção de munição: art. 17, X, "a". **(D)** cerveja sem álcool: art. 17, X, "b", 4; a exceção de micro e pequenas cervejarias vale só para bebida **alcoólica** (alínea "c"), então o porte da cervejaria não salva. **(E)** cessão ou locação de mão de obra: art. 17, XII. **(A)** o TEC não comenta esta alternativa; a leitura que fecha com o gabarito é o art. 17, V (débito com as Fazendas Públicas, exigibilidade não suspensa), que não distingue a origem do débito (inferência minha, não está no comentário).
+> >
+> > > [!example]- 🧩 Quadro — art. 17: o que impede e o que passa
+> > > | Alt. | Situação | Art. 17 | Impede? |
+> > > | --- | --- | --- | --- |
+> > > | (A) | débito com a União, exigibilidade **não** suspensa | V | **sim** |
+> > > | (B) | transporte intermunicipal de passageiros **fluvial** | VI (exceção) | **não** |
+> > > | (C) | produção de munição | X, "a" | **sim** |
+> > > | (D) | produção de cerveja **sem álcool** (qualquer porte) | X, "b", 4 | **sim** |
+> > > | (E) | cessão ou locação de mão de obra | XII | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede a **única que não impede**: comando negativo escondido na última linha. A banca embute a exceção (fluvial) dentro de uma vedação conhecida (transporte de passageiros), de modo que quem lembra "transporte de passageiros veda" derruba a certa.
+> >
+> > > [!tip] 💡 Macete
+> > > Transporte de passageiros no Simples: **fluvial** e **urbano/metropolitano** passam; o resto do intermunicipal e interestadual trava.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 17, V, VI, X e XII
+> > > Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
+> > > V - que possua débito com o Instituto Nacional do Seguro Social - INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade <span class="g-cond">não esteja suspensa</span>;
+> > > VI - que preste serviço de transporte intermunicipal e interestadual de passageiros, <mark style="background:#fff88f"><span class="g-cond">exceto</span> quando na modalidade fluvial</mark> ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
+> > > X - que exerça atividade de produção ou venda no atacado de: a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes; b) bebidas não alcoólicas a seguir descritas: [...] 4 - cervejas sem álcool; c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por: 1. micro e pequenas cervejarias; [...];
+> > > XII - que realize cessão ou locação de mão-de-obra;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o rol aparece pela Resolução CGSN 140, art. 15 (a LC é art. 17, a numeração dos incisos muda): XV (débito, linha 2900) e XVI (transporte e fluvial, linhas 2921 e 2941-2942) **já estavam grifados**; munição e cervejas sem álcool no literal (linhas 2950-2951).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2900`, `:2921` e `:2950` · comentário do TEC (LC 123/2006, art. 17) · TEC #2590863
+>
+> > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal da Receita Estadual, SEF MG, 2023) — LC 123, art. 70: quórum nas sociedades ME/EPP
+> > A sociedade empresária Santa Luzia Antiguidades Ltda., enquadrada como empresa de pequeno porte, é composta pelos sócios Fabriciano, Lafaiete, Timóteo e Carmelo.
+> >
+> > Os sócios Lafaiete e Carmelo são titulares de quotas que representam, em conjunto, 3/5 (três quintos) do capital social, esse no valor de R$ 975.000,00 (novecentos e setenta e cinco mil reais).
+> >
+> > O contrato social tem cláusula de regência supletiva pelas normas da sociedade simples; é vedada a negociação das quotas a pessoa que não seja sócio e a administração só pode ser atribuída a sócio, sem delegação de poderes a quem não seja sócio.
+> >
+> > Os sócios Lafaiete e Carmelo aprovaram a dissolução da sociedade no dia 1º de agosto de 2022, sem a manifestação dos demais sócios, eis que não foi realizada reunião de sócios.
+> >
+> > Considerados os dados sobre a sociedade e a deliberação tomada, assinale a afirmativa **correta**.
+> >
+> > (A) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada pela unanimidade dos sócios em razão de a sociedade ser enquadrada como empresa de pequeno porte e da regência supletiva pelas normas da sociedade simples.
+> > (B) A deliberação tomada pelos sócios foi irregular, pois deveria ter sido aprovada por, no mínimo, 3/4 (três quartos) do capital social, em razão de a sociedade ser enquadrada como empresa de pequeno porte.
+> > <mark style="background:#affad1">(C) A deliberação tomada pelos sócios foi regular por ter sido aprovada por deliberação acima do primeiro número inteiro superior à metade do capital social, quórum para as sociedades enquadradas como empresa de pequeno porte.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) A deliberação tomada pelos sócios foi regular por ter sido aprovada por 3/5 (três quintos) do capital social, quorum exigido para as deliberações nas sociedades enquadradas como empresa de pequeno porte.</mark>
+> > (E) A deliberação tomada pelos sócios foi irregular pois deveria ter sido aprovada por, no mínimo, 4/5 (quatro quintos) do capital social, em razão da regência supletiva pelas normas da sociedade simples.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: ME e EPP deliberam pelo primeiro número inteiro acima da metade do capital, sem reunião
+> > > <mark style="background:#fff88f">ME e EPP são desobrigadas de reuniões e assembleias, e a deliberação se faz pelo <span class="g-num">primeiro número inteiro superior à metade</span> do capital social</mark> (art. 70, caput, LC 123). Os sócios com <span class="g-num">3/5</span> do capital passam folgado desse mínimo.
+> > >
+> > > **(D)** acertou o resultado (regular) e errou o fundamento: **3/5 não é o quórum**, é só a participação dos dois sócios; o quórum é "mais da metade". **(A), (B) e (E)** exigem unanimidade, 3/4 e 4/5, quóruns do Código Civil que a LC 123 afasta para ME/EPP.
+> >
+> > > [!example]- 🧩 Quadro — art. 70 em três linhas
+> > > | Ponto | Regra | Base |
+> > > | --- | --- | --- |
+> > > | Reunião ou assembleia | **dispensada** em qualquer situação da lei civil | art. 70, caput |
+> > > | Quórum que a substitui | primeiro número inteiro **superior à metade** do capital social | art. 70, caput |
+> > > | Quando volta a reunião | contrato em contrário, justa causa para excluir sócio, ou sócio que põe a empresa em risco por atos de inegável gravidade | art. 70, §§ 1º e 2º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado dá o número **3/5** do capital e a alternativa D o promove a "quórum exigido". A banca confunde o dado do caso com a regra. Também joga a regência supletiva da sociedade simples como cortina de fumaça: para ME/EPP, o art. 70 da LC 123 prevalece sobre o quórum da lei civil.
+> >
+> > > [!tip] 💡 Macete
+> > > ME/EPP: **mais de 50% do capital decide**, e não precisa nem reunir.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, arts. 70 e 71
+> > > Art. 70. As microempresas e as empresas de pequeno porte são <span class="g-cond">desobrigadas</span> da realização de reuniões e assembleias em qualquer das situações previstas na legislação civil, as quais serão substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
+> > > § 1º O disposto no caput deste artigo <span class="g-cond">não se aplica</span> caso haja disposição contratual em contrário, caso ocorra hipótese de justa causa que enseje a exclusão de sócio ou caso um ou mais sócios ponham em risco a continuidade da empresa em virtude de atos de inegável gravidade.
+> > > § 2º Nos casos referidos no § 1º deste artigo, realizar-se-á reunião ou assembleia de acordo com a legislação civil.
+> > > Art. 71. Os empresários e as sociedades de que trata esta Lei Complementar, nos termos da legislação civil, ficam dispensados da publicação de qualquer ato societário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Não está no cofre:** `MATERIAS/P2 - Direito Tributário.md` termina o Simples em "Dos Tributos e Contribuições" (arts. 12 a 41); o heading das regras civis e empresariais (arts. 68 a 73-A) não existe. Entrou pelo comentário do TEC; falta absorver.
+> > > **Fonte:** comentário do TEC (LC 123/2006, arts. 70 e 71; cita Tomazette, Curso de direito empresarial, v. 1) · TEC #2266206
+
+### 02/10
+
+> [!calendar]- 📅 02/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Procurador Jurídico, CM Caraguatatuba, 2026) — ISS com apuração trimestral: lançamento por homologação
+> > Suponha que a legislação de um determinado município disponha sobre regime especial de apuração do imposto sobre serviços de qualquer natureza, estabelecendo período trimestral de apuração, pelo próprio contribuinte, do imposto devido, com pagamento dentro do vencimento legal, fixado no 15º dia do mês subsequente ao mês de apuração. Com base na legislação nacional, é correto afirmar, sobre essa situação hipotética, que
+> >
+> > (A) a obrigação tributária surge apenas após decorrido o prazo de vencimento do tributo sem o correspondente pagamento.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) o crédito tributário nasce com a ocorrência do fato gerador, independentemente do período de apuração.</mark>
+> > (C) o município não possui competência para dispor sobre a apuração do imposto sobre serviços, pois as regras deste imposto se encontram na Lei Complementar nº 116/2003.
+> > <mark style="background:#affad1">(D) a situação corresponde a um caso de lançamento por homologação, no qual cabe ao contribuinte antecipar o pagamento sem prévio exame da autoridade administrativa.</mark>
+> > (E) a data de vencimento do tributo é elemento essencial da regra matriz de incidência tributária, devendo, portanto, atender à legalidade estrita.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: o contribuinte apura e paga antes de o Fisco examinar nada, e isso é lançamento por homologação
+> > > <mark style="background:#fff88f">Apurar o imposto e pagar antecipadamente, sem prévio exame da autoridade, é o <span class="g-comp">lançamento por homologação</span> (art. 150 do CTN)</mark>. O período trimestral e o regime especial são ruído: mudam a periodicidade, não a modalidade de lançamento.
+> > >
+> > > **(B)** troca os institutos: o fato gerador faz nascer a **obrigação** (art. 113, §1º); o **crédito** só se constitui pelo **lançamento** (art. 142). **(A)** confunde nascimento com mora: o vencimento é só o fim do prazo de pagamento voluntário. **(C)** erra a competência: o ISS é do Município (art. 156, III, CF) e a LC 116 traz as normas gerais; a apuração é detalhada pela lei municipal. **(E)** a data de vencimento não integra a regra-matriz (aspectos material, espacial, temporal, pessoal e quantitativo).
+> >
+> > > [!example]- 🧩 Quadro — obrigação × crédito × vencimento × homologação
+> > > | Conceito | Quando ocorre | Base |
+> > > | --- | --- | --- |
+> > > | **Obrigação principal** | com a ocorrência do fato gerador | art. 113, §1º |
+> > > | **Crédito tributário** | constituído pelo lançamento (privativo da autoridade) | art. 142 |
+> > > | Efeitos do lançamento | reporta-se à data do fato gerador e rege-se pela lei então vigente | art. 144 |
+> > > | **Vencimento** | termo final do pagamento voluntário; **não** é elemento da regra-matriz | — |
+> > > | **Homologação** | expressa ou tácita (5 anos do fato gerador), salvo dolo, fraude ou simulação | art. 150, §4º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca embaralha **obrigação** com **crédito** (B), **nascimento** com **vencimento** (A, E) e ainda joga a competência do município (C). O enunciado descreve a homologação sem usar o nome, e o regime especial trimestral é só distração.
+> >
+> > > [!tip] 💡 Macete
+> > > **Obrigação** nasce com o **fato gerador**; **crédito** nasce com o **lançamento**; **vencimento** só marca o prazo de pagar.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 113, §1º, 142 e 150 (caput e §4º), CTN
+> > > Art. 113 [...] § 1º A obrigação principal <mark style="background:#fff88f">surge com a ocorrência do fato gerador</mark>, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
+> > > Art. 142. Compete <span class="g-comp">privativamente à autoridade administrativa</span> constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível.
+> > > Art. 150. O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de <mark style="background:#fff88f">antecipar o pagamento sem prévio exame da autoridade administrativa</mark>, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> > > § 4º Se a lei não fixar prazo a homologação, será ele de <span class="g-prazo">cinco anos</span>, a contar da ocorrência do fato gerador; expirado esse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, <span class="g-cond">salvo se comprovada a ocorrência de dolo, fraude ou simulação</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Lançamento]] — art. 142 (VDCIP), art. 150 e o ISS por homologação (Q34 IBAM) já estavam, com art. 150 grifado desde 30/09; o art. 113, §1º está no cofre (linha 1043) e **foi grifado agora**. Ponte: [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] e [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]].
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1043` e `:1397` · comentário do TEC, com CTN arts. 113, 142, 144 e 150 · TEC #3912061
+>
+> > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (OAB Exame Nacional Unificado, 2026) — ITBI: imunidade na integralização de capital com imóvel
+> > Marcelo foi convidado a integrar os quadros sociais da sociedade empresária XYZ S.A., uma sociedade anônima brasileira de capital fechado, que atua no ramo de comércio de roupas e tem como atuais sócios, Eduardo e Marcos. O capital social foi aumentado, gerando novas ações que serão subscritas por Marcelo, para que assuma a condição de sócio.
+> >
+> > A título de pagamento para a subscrição de tais ações, Marcelo transferiu um imóvel de sua propriedade em integralização de capital, em troca recebendo uma determinada quantidade de ações da sociedade empresária.
+> >
+> > Ciente de que o valor de mercado do imóvel corresponde exatamente ao valor das ações subscritas, sobre a tributação dessa operação, assinale a afirmativa correta.
+> >
+> > (A) Incidirá sobre a aquisição das ações o imposto sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários (IOF).
+> > <mark style="background:#affad1">(B) A transferência de propriedade do imóvel de Marcelo para a sociedade empresária, para fins de integralização de capital social, não é uma operação tributável.</mark>
+> > (C) A integralização de capital social por meio de um bem imóvel equipara-se a uma doação e deverá incidir o Imposto sobre Transmissão Causa Mortis e Doações de Bens e Direitos (ITCMD).
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) O Imposto sobre a Transmissão de Bens Imóveis (ITBI), incidente na transferência de propriedade do imóvel entre Marcelo e a sociedade empresária XYZ S.A., em troca das novas ações, é devido ao município do domicílio de Marcelo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: integralização de capital com imóvel é imunidade do ITBI
+> > > <mark style="background:#fff88f">O ITBI <span class="g-cond">não incide</span> sobre a transmissão de bens incorporados ao patrimônio de pessoa jurídica em realização de capital</mark> (art. 156, §2º, I, CF; art. 36, I, CTN), <span class="g-cond">salvo</span> se a atividade preponderante do adquirente for a compra e venda de imóveis, a locação ou o arrendamento mercantil (art. 37 do CTN). A XYZ vende roupa: a ressalva não se aplica, a imunidade vale.
+> > >
+> > > **(D)** erra duas vezes: nem há ITBI na operação e, mesmo que houvesse, o imposto compete ao Município da **situação do bem** (art. 156, §2º, II), não ao do domicílio do transmitente. **(A)** subscrever ações em aumento de capital não é operação de IOF. **(C)** a integralização é onerosa (recebe ações de valor igual ao do imóvel), logo não é doação e não há ITCMD.
+> > >
+> > > **Limite da imunidade — Tema 796/STF (RE 796.376):** a imunidade cobre só o valor do imóvel que corresponde ao <span class="g-num">capital subscrito</span>. <mark style="background:#fff88f">O <span class="g-cond">excedente</span> do valor do imóvel sobre o capital a integralizar paga ITBI</mark>. Aqui o enunciado crava "valor do imóvel = valor das ações", então não há excedente. Tese: "A imunidade em relação ao ITBI, prevista no inciso I do § 2º do art. 156 da CF, não alcança o valor dos bens que exceder o limite do capital a ser integralizado".
+> >
+> > > [!example]- 🧩 Quadro — as quatro alternativas
+> > > | Alt. | Imposto citado | Por que erra |
+> > > | --- | --- | --- |
+> > > | (A) | IOF (União) | subscrição/integralização não é operação de crédito, câmbio, seguro ou com títulos e valores mobiliários |
+> > > | **(B)** | — | **imunidade do ITBI** na realização de capital |
+> > > | (C) | ITCMD (Estados) | há contraprestação (ações); doação é ato gratuito |
+> > > | (D) | ITBI (Municípios) | não incide; e a competência é do município da **situação do bem**, não do domicílio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (D) mistura uma regra certa (competência do ITBI é do município de situação do bem) com uma premissa errada (que haveria ITBI). O enunciado ainda crava "valor do imóvel = valor das ações" para afastar a ideia de liberalidade e a atividade da empresa (roupas) para afastar a ressalva do art. 37.
+> >
+> > > [!tip] 💡 Macete
+> > > Realizou capital com imóvel → **não incide**, a não ser que a empresa viva de imóvel (> **50%** da receita em **2 anos antes + 2 depois**). E ITBI, quando incide, é da **situação do bem**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156, §2º, CF · arts. 36 e 37, CTN
+> > > Art. 156, § 2º O imposto previsto no inciso II: I - <span class="g-cond">não incide</span> sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, <span class="g-cond">salvo</span> se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil; II - compete ao <span class="g-comp">Município da situação do bem</span>.
+> > > Art. 36. Ressalvado o disposto no artigo seguinte, o imposto não incide sobre a transmissão dos bens ou direitos referidos no artigo anterior: I - quando efetuada para sua incorporação ao patrimônio de pessoa jurídica em pagamento de capital nela subscrito.
+> > > Art. 37. O disposto no artigo anterior não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição. § 1º Considera-se caracterizada a atividade preponderante [...] quando mais de <span class="g-num">50%</span> da receita operacional da pessoa jurídica adquirente, nos <span class="g-prazo">2 anos anteriores</span> e nos <span class="g-prazo">2 anos subsequentes</span> à aquisição, decorrer de transações mencionadas neste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] — art. 156, §2º (linha 4693, já grifado em "não incide" e "salvo"), art. 37 (linha 4670) e art. 41, situação do bem (linha 4682) já estavam; já estava grifado.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4693` e `:4670` · comentário do TEC, com CF arts. 153, V, 155, I e 156 e CTN arts. 36 e 37 · TEC #4189317 · internet [STF, Tema 796](https://portal.stf.jus.br/jurisprudenciaRepercussao/verPronunciamento.asp?pronunciamento=11457068) (Tema 796 **não está no cofre**)
+>
+> > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Procurador do Município, Pref. Porto Velho, 2026) — ITBI sem progressividade (Súm. 656) e IPTU com alíquotas diferenciadas (Tema 523)
+> > Acerca da disciplina constitucional relativa aos tributos em espécie, assinale a opção correta, observada a jurisprudência dos tribunais superiores.
+> >
+> > <mark style="background:#affad1">(A) A instituição e a cobrança do ITBI não podem ser realizadas por meio de alíquotas progressivas com base no valor venal do imóvel.</mark>
+> > (B) O IBS, cuja competência é compartilhada entre estados e municípios, integrará sua própria base de cálculo.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) Segundo entendimento do STF, as alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais somente são legítimas em relação ao período posterior à alteração implementada na CF pela Emenda Constitucional n.º 29/2000.</mark>
+> > (D) A competência para tributar serviços é exclusiva dos municípios, considerada a prerrogativa para instituir e cobrar o ISS.
+> > (E) A base de cálculo do IPTU, por expressa previsão constitucional, pode ser atualizada por ato do Poder Executivo, desde que observados os limites definidos em lei complementar.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: ITBI não pode ter alíquota progressiva pelo valor do imóvel (Súmula 656/STF)
+> > > <mark style="background:#fff88f">Imposto real só tem alíquota progressiva se a Constituição autorizar</mark>. Para o IPTU a EC 29/2000 autorizou a progressividade pelo valor; para o ITBI não há autorização, então vale a **Súmula 656** (progressividade pelo valor venal, inconstitucional).
+> > >
+> > > **(C)** o "somente" é o erro: alíquotas **diferenciadas** por uso e edificação eram constitucionais mesmo **antes** da EC 29/2000 (Tema 523, RE 666.156); o que dependia da EC era a progressividade **pelo valor**. **(B)** o IBS **não** integra a própria base (cálculo "por fora", art. 156-A, §1º, IX). **(D)** serviço não é só do Município: o ICMS (transporte e comunicação) é estadual e o IBS é de competência compartilhada. **(E)** a atualização da base do IPTU pelo Executivo se faz conforme critérios de **lei municipal**, não de lei complementar (art. 156, §1º, III).
+> >
+> > > [!example]- 🧩 Quadro — progressividade por valor × diferenciação por uso
+> > > | Imposto | Progressividade pelo valor | Diferenciação por uso/destinação | Base |
+> > > | --- | --- | --- | --- |
+> > > | **ITBI** | **vedada** | não prevista na CF | Súmula 656/STF |
+> > > | **IPTU** | permitida **após** a EC 29/2000 | permitida **mesmo antes** da EC 29/2000 | art. 156, §1º, I e II, CF · Temas 94 e 523/STF |
+> > > | **ITCMD** | permitida | não se aplica | art. 155, §1º, VI, CF · Tema 21/STF |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Igualar **diferenciação de alíquotas** (residencial × comercial, edificado × não edificado) com **progressividade pelo valor**. A primeira sempre foi constitucional; a segunda só passou a valer no IPTU após a EC 29/2000. O "somente" da (C) é o restritor que a derruba.
+> >
+> > > [!tip] 💡 Macete
+> > > IPTU: progressividade pelo valor **pode** (pós EC 29) · ITBI: **não** pode (Súm. 656) · diferenciar por uso: **sempre pôde**.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula 656/STF · Tema 523/STF
+> > > Súmula 656: É <span class="g-cond">inconstitucional</span> a lei que estabelece alíquotas progressivas para o imposto de transmissão "inter vivos" de bens imóveis - ITBI com base no valor venal do imóvel.
+> > > Tema 523 (RE 666.156/RJ): São <mark style="background:#fff88f">constitucionais as leis municipais anteriores à Emenda Constitucional nº 29/2000</mark>, que instituíram alíquotas diferenciadas de IPTU para imóveis edificados e não edificados, residenciais e não residenciais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]] — a nota traz o art. 156, §1º (linhas 4226-4227) e o aviso "progressividade × alíquotas diferenciadas" (linha 4243, com a Súmula 668 e o julgamento de 11/05/2020, sem o número do Tema 523). A **Súmula 656 (ITBI) não está no cofre**, nem o Tema 523 numerado. O IBS "por fora" não conferi no cofre.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4243` (parcial) · comentário do TEC, com Súmula 656/STF, Temas 523 e 94/STF e CF art. 156, §1º e 156-A · TEC #4056948
+>
+> > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal da Fazenda Estadual, SEFAZ CE, 2026) — ISS × ICMS: lista de serviços sem condicionante de material (subitem 40.01)
+> > A Lei Complementar nº 116, de 31 de julho de 2003, estabelece, no § 2º de seu art. 1º, que, ressalvadas as exceções expressas na lista anexa à referida Lei Complementar, os serviços nela mencionados não ficam sujeitos ao ICMS, ainda que sua prestação envolva fornecimento de mercadorias. A referida Lista de Serviços contempla várias hipóteses em que a incidência do ISS ocorrerá na prestação de serviços em que o material for fornecido pelo tomador do serviço/usuário final, pois, caso contrário, o valor da prestação de serviços poderá integrar a base de cálculo do ICMS incidente sobre a saída da mercadoria que recebeu a referida prestação de serviços.
+> >
+> > Tendo em vista as considerações acima e o disposto na Lei Complementar nº 116/03, haverá incidência apenas do ISS, não ficando sujeita ao ICMS, mesmo quando o material for fornecido pelo prestador do serviço, a prestação de serviço de
+> >
+> > <mark style="background:#affad1">(A) obras de arte sob encomenda.</mark>
+> > (B) serviços de ourivesaria e lapidação.
+> > (C) instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final.
+> > (D) alfaiataria e costura.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) colocação e instalação de assoalhos, revestimentos de parede e placas de gesso.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: obras de arte sob encomenda (40.01) não têm condição de material
+> > > A pergunta pede o subitem da lista **sem ressalva** sobre quem fornece o material. <mark style="background:#fff88f">Só o 40.01 (obras de arte sob encomenda) é ISS integral</mark>, mesmo que o artista forneça tinta, tela ou mármore. As demais são condicionadas: se o **prestador** fornece o material, há circulação de mercadoria e incide ICMS sobre a saída.
+> > >
+> > > **(E)** é o 7.06, que só fica no ISS <span class="g-cond">com material fornecido pelo tomador</span>.
+> >
+> > > [!example]- 🧩 Quadro — subitens da lista e a condição do material
+> > > | Subitem | Serviço | Condição para o ISS afastar o ICMS |
+> > > | --- | --- | --- |
+> > > | 7.06 | colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres | com material fornecido pelo **tomador** |
+> > > | 14.06 | instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final | **exclusivamente** com material fornecido pelo usuário |
+> > > | 14.09 | alfaiataria e costura | quando o material for fornecido pelo usuário final, **exceto aviamento** |
+> > > | 39.01 | serviços de ourivesaria e lapidação | quando o material for fornecido pelo tomador |
+> > > | **40.01** | **obras de arte sob encomenda** | **nenhuma** ← gabarito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os cinco itens parecem iguais, e a ressalva do material fica no **fim** do subitem (quase sempre entre parênteses). A banca copia o item pela metade; quem lê só o nome do serviço não vê a condição.
+> >
+> > > [!tip] 💡 Macete
+> > > Obra de arte sob encomenda é a **única sem ressalva** nesta lista: o artista põe o material e continua só ISS.
+> >
+> > > [!quote]- 📜 Texto literal — LC 116/2003, subitem 40.01 e demais (lista anexa)
+> > > 7.06 - Colocação e instalação de tapetes, carpetes, assoalhos, cortinas, revestimentos de parede, vidros, divisórias, placas de gesso e congêneres, <span class="g-cond">com material fornecido pelo tomador do serviço</span>.
+> > > 14.06 - Instalação e montagem de aparelhos, máquinas e equipamentos, inclusive montagem industrial, prestados ao usuário final, <span class="g-cond">exclusivamente com material por ele fornecido</span>.
+> > > 14.09 - Alfaiataria e costura, <span class="g-cond">quando o material for fornecido pelo usuário final</span>, exceto aviamento.
+> > > 39.01 - Serviços de ourivesaria e lapidação (<span class="g-cond">quando o material for fornecido pelo tomador do serviço</span>).
+> > > 40.01 - <mark style="background:#fff88f">Obras de arte sob encomenda.</mark>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — o ponto "ISS × ICMS: serviço previsto na lei, sem ou com ressalva" (linhas 4343-4350) **já estava, com esta mesma questão** (FCC 2026 SEFAZ-CE, Q14, linha 4353) e já estava grifado. Esta é a mesma questão que o cofre já absorvera da prova: vale rever o bloco ali.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4353` · comentário do TEC, com LC 116/2003, art. 1º, §2º e lista anexa · TEC #4122705
+>
+> > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor de Controle Interno, Pref. Mogi Mirim, 2026) — ISS (LC 116): local da prestação, alíquotas e benefícios, exportação, substituição tributária
+> > O ISSQN é um imposto municipal que incide sobre a prestação de serviços definidos em lista anexa à lei complementar nacional. Acerca do assunto, registre (V) para as afirmativas verdadeiras e (F) para as falsas.
+> >
+> > (__) O serviço considera-se prestado no local do estabelecimento prestador ou, na sua falta, no local do domicílio do prestador, ressalvadas as exceções legais.
+> > (__) A alíquota máxima do Imposto sobre Serviços de Qualquer Natureza é fixada em cinco por cento e a mínima em dois por cento, admitidas isenções em casos sociais.
+> > (__) O imposto não incide sobre as exportações de serviços para o exterior, salvo se o serviço for executado no Brasil e o resultado aqui se verifique tecnicamente.
+> > (__) Quando o tomador é nomeado substituto tributário (em regra por lei municipal), ele assume a responsabilidade total pela retenção e pagamento, desobrigando o prestador de serviço dessa tarefa.
+> >
+> > Após análise, assinale a alternativa que apresenta a sequência correta dos itens acima.
+> >
+> > (A) V, F, F, V.
+> > <mark style="background:#affad1">(B) V, F, V, V.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) V, V, V, V.</mark>
+> > (D) F, V, F, V.
+> >
+> > **Marquei:** 🟥 C (V, V, V, V) · **Gabarito:** 🟩 B (V, F, V, V)
+> >
+> > > [!success] ✅ Resposta — B (V, F, V, V): só o 2º item é falso
+> > > <mark style="background:#fff88f">O 2º item acerta os limites (5% e 2%) mas inventa "admitidas isenções em casos sociais"</mark>: a LC 116 veda isenção, incentivo ou benefício que resulte em carga menor que a da alíquota mínima, <span class="g-cond">exceto</span> para os subitens **7.02, 7.05 e 16.01** (art. 8º-A, §1º).
+> > >
+> > > Os outros três são verdadeiros: **(1º)** art. 3º, caput (estabelecimento prestador, ou domicílio na falta dele); **(3º)** art. 2º, I (exportação de serviços não sofre ISS; o parágrafo único tira da exportação o serviço desenvolvido no Brasil cujo resultado aqui se verifique); **(4º)** art. 6º, caput (lei municipal pode atribuir a responsabilidade a terceiro, **excluindo** a do contribuinte).
+> >
+> > > [!example]- 🧩 Quadro — os quatro itens
+> > > | Item | V/F | Base |
+> > > | --- | --- | --- |
+> > > | 1º local da prestação | **V** | art. 3º, caput: estabelecimento prestador ou, na falta, domicílio do prestador, salvo os incisos I a XXV |
+> > > | 2º alíquotas e isenções | **F** | art. 8º, II (máx. 5%) e art. 8º-A (mín. 2%); §1º veda isenções/benefícios abaixo do piso |
+> > > | 3º exportação | **V** | art. 2º, I (não incide) e parágrafo único (exceção: executado no Brasil com resultado aqui) |
+> > > | 4º substituto tributário | **V** | art. 6º, caput: a lei pode excluir a responsabilidade do contribuinte ou torná-la supletiva |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > **Meia-verdade:** o item 2 traz o número certo (5% e 2%) e cola no fim uma frase falsa ("admitidas isenções em casos sociais"). Quem confere só o número aceita o item inteiro.
+> > >
+> > > No item 4 o que decide é a **lei municipal**: a exclusão do prestador só vale quando a lei assim dispõe (art. 6º); sem lei, a responsabilidade do tomador não exclui a do contribuinte (ponte com o cofre, linha 4457).
+> >
+> > > [!tip] 💡 Macete
+> > > ISS: **piso de 2%**, e benefício que fure o piso é **vedado** (só 7.02, 7.05 e 16.01 escapam).
+> >
+> > > [!quote]- 📜 Texto literal — LC 116/2003, arts. 6º (caput) e 8º-A (caput e §1º)
+> > > Art. 6º Os Municípios e o Distrito Federal, <span class="g-comp">mediante lei</span>, poderão atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, <mark style="background:#fff88f">excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo</mark> do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
+> > > Art. 8º-A. A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de <span class="g-num">2%</span> (dois por cento).
+> > > § 1º O imposto <mark style="background:#fff88f">não será objeto de concessão de isenções</mark>, incentivos ou benefícios tributários ou financeiros, inclusive de redução de base de cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra forma que resulte, direta ou indiretamente, em carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no caput, <span class="g-cond">exceto</span> para os serviços a que se referem os subitens <span class="g-num">7.02, 7.05 e 16.01</span> da lista anexa a esta Lei Complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — art. 3º (linha 4398), art. 6º (linha 4453) e as alíquotas com a vedação do art. 8º-A, §1º (linhas 4505-4512) já estavam; **grifado agora** o "não será objeto de concessão de isenções" e o "exceto". O **art. 2º, I (exportação de serviços) não está no cofre** (só o art. 2º, III).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4512` e `:4453` · comentário do TEC, com LC 116/2003 arts. 2º, 3º, 6º, 8º e 8º-A · TEC #4163873
+
+### 30/09
+
+> [!calendar]- 📅 30/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal de Receita Estadual, SEFAZ SP, 2026) — Lançamento por homologação: abrange tributos, não só impostos
+> > A legislação tributária estadual, relativamente a determinada exação, atribui ao sujeito passivo o dever de antecipar o pagamento do montante devido, sem prévio exame da autoridade administrativa, cabendo a essa autoridade administrativa, tomando conhecimento da atividade exercida pelo sujeito passivo, homologá-la expressamente.
+> >
+> > De acordo com o Código Tributário Nacional, a modalidade de lançamento descrita no parágrafo anterior pode ser utilizada para constituir crédito tributário APENAS em relação a
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) impostos.</mark>
+> > <mark style="background:#affad1">(B) tributos.</mark>
+> > (C) penalidades.
+> > (D) impostos e penalidades.
+> > (E) tributos e penalidades.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: tributos
+> > > O art. 150 do CTN fala em <mark style="background:#fff88f"><span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> — não restringe a impostos.
+> > >
+> > > **(A)** e **(D)** inventam uma restrição a impostos que o CTN não faz. **(C)**, **(D)** e **(E)** incluem penalidades, que não são tributo (art. 3º: prestação que <span class="g-cond">não constitua sanção de ato ilícito</span>).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O "APENAS em relação a" convida a escolher a espécie mais conhecida (impostos). O CTN usa o gênero **tributos**; a banca troca o gênero por uma espécie (impostos) ou soma penalidade, que está fora do conceito de tributo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, caput, CTN
+> > > Art. 150. O lançamento por homologação, que ocorre quanto aos <span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Lançamento]] — art. 150 na linha 1397, grifado agora ("tributos cuja legislação atribua… o dever de antecipar o pagamento").
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1397` · comentário do TEC, com CTN arts. 3º e 150 · TEC #3846262
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal e Tributário, Pref. Barueri, 2026) — Extinção × suspensão do crédito: parcelamento, depósito, dação em pagamento
+> > De acordo com o Código Tributário Nacional, o pagamento é uma das formas de extinção do crédito tributário, mas não a única. Conforme o disposto no referido Código, também extingue o crédito tributário:
+> >
+> > I. o parcelamento;
+> > II. a decisão judicial passada em julgado;
+> > III. a dação em pagamento em bens móveis e imóveis, na forma e condições estabelecidas em lei;
+> > IV. a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
+> > V. o depósito do seu montante integral e a posterior conversão desse depósito em renda.
+> >
+> > Está correto o que consta de
+> >
+> > (A) I, II, III, IV e V.
+> > <mark style="background:#affad1">(B) II e IV, apenas.</mark>
+> > (C) I, III e IV, apenas.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) II, III e V, apenas.</mark>
+> > (E) I e V, apenas.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: só II e IV
+> > > O art. 156 é o rol de <mark style="background:#fff88f">extinção</mark>; o art. 151 é o de <span class="g-cond">suspensão</span>. Extinguem: II (<mark style="background:#fff88f">decisão judicial passada em julgado</mark>, art. 156, X) e IV (decisão administrativa irreformável, art. 156, IX).
+> > >
+> > > **(I)** erra: o **parcelamento suspende** (art. 151, VI), não extingue. **(III)** erra: o CTN só admite dação em pagamento em <span class="g-cond">bens imóveis</span> (art. 156, XI). **(V)** erra: o depósito do montante integral **suspende** (art. 151, II); só a **conversão do depósito em renda** extingue (art. 156, VI) — a banca colou os dois momentos.
+> >
+> > > [!example]- 🧩 Quadro — os cinco itens
+> > > | Item | Instituto | Efeito no CTN | Base |
+> > > | --- | --- | --- | --- |
+> > > | I | parcelamento | suspende a exigibilidade | art. 151, VI |
+> > > | II | decisão judicial passada em julgado | extingue | art. 156, X |
+> > > | III | dação em pagamento em bens móveis e imóveis | só **imóveis** extingue | art. 156, XI |
+> > > | IV | decisão administrativa irreformável | extingue | art. 156, IX |
+> > > | V | depósito do montante integral + conversão em renda | depósito suspende; a conversão extingue | art. 151, II · art. 156, VI |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item V junta dois atos de efeitos diferentes: o **depósito** (suspende) e a **conversão em renda** (extingue), e o enunciado atribui a extinção ao conjunto. No III, a banca acrescenta "móveis" à dação: "De acordo com o CTN" pede a literalidade (só imóveis), mesmo que a ADI 2.405 do STF admita lei estadual ou municipal com outros bens.
+> >
+> > > [!tip] 💡 Macete
+> > > Suspensão = **MODERCOPA**: **MO**ratória, **DE**pósito, **R**eclamações/recursos, **CO**m liminar em MS, **P**rocedimento judicial (liminar/tutela), **PA**rcelamento. Quem está na sigla suspende; não extingue.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 151 (II e VI) e 156 (VI, IX, X e XI), CTN
+> > > Art. 151. Suspendem a exigibilidade do crédito tributário: II - o depósito do seu montante integral; VI – o parcelamento.
+> > > Art. 156. Extinguem o crédito tributário: VI - a conversão de depósito em renda; IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória; X - a decisão judicial passada em julgado; XI - a dação em pagamento em <span class="g-cond">bens imóveis</span>, na forma e condições estabelecidas em lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] e [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — art. 156 (linhas 1645–1656: VI, IX, X e XI) e art. 151 (II e VI, linhas 1476 e 1480), grifados agora. A Súmula 653/STJ (pedido de parcelamento interrompe a prescrição) e a ADI 2.405/STF (dação em bens móveis por lei local) **não estão no cofre**.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1645` e `:1475` · comentário do TEC, com CTN arts. 151 e 156, Súmula 653/STJ e ADI 2.405/STF · TEC #3906968
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Tributário Municipal, Pref. São José dos Campos, 2024) — Intimação à administradora de imóveis: dever de informar (art. 197, III)
+> > A Administradora de imóveis PDQA foi intimada pela Receita Federal a prestar informações dos imóveis e valor dos aluguéis em nome do seu cliente, Sr. Alexandre Batista, para apuração de possível sonegação de Imposto de Renda nos últimos anos. Em relação a tal intimação, a Administradora deve
+> >
+> > (A) negar as informações, pois só pode prestá-las em caso de ordem judicial.
+> > (B) prestar as informações em relação aos imóveis, mas não em relação aos valores dos aluguéis.
+> > (C) negar as informações, pois só pode prestá-las em caso de ordem judicial ou requisição do Ministério Público.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) negar as informações, devido ao sigilo bancário e fiscal do cliente.</mark>
+> > <mark style="background:#affad1">(E) prestar as informações tanto em relação aos imóveis quanto ao valor dos aluguéis.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E: prestar as informações sobre imóveis e aluguéis
+> > > O art. 197, III, obriga as <mark style="background:#fff88f">empresas de administração de bens</mark>, <span class="g-cond">mediante intimação escrita</span>, a prestar <span class="g-cond">todas as informações de que disponham</span> sobre bens, negócios ou atividades de terceiros.
+> > >
+> > > **(D)** erra: o sigilo bancário e fiscal do cliente não protege a administradora, que não tem dever legal de segredo (o parágrafo único do art. 197 só afasta o dever quando o informante está legalmente obrigado ao segredo por cargo, ofício, função, ministério, atividade ou profissão). **(A)** e **(C)** inventam reserva de jurisdição. **(B)** divide a informação, e o CTN diz "todas".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe "sigilo" como isca: o art. 198 veda que o **Fisco** divulgue informação, mas não libera terceiros listados no art. 197 de informar. O sigilo que dispensa a informação é o do parágrafo único (segredo profissional legal, como advogado e médico).
+> >
+> > > [!quote]- 📜 Texto literal — art. 197, caput, III e parágrafo único, CTN
+> > > Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros: (…) III - as empresas de administração de bens; (…)
+> > > Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão de cargo, ofício, função, ministério, atividade ou profissão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o art. 197 aparece só com os incisos II (bancos) e IV (corretores, leiloeiros e despachantes), na linha 1898; o **inciso III (administração de bens) não está no cofre**, então não grifei nada.
+> > > **Fonte:** cofre (parcial) `MATERIAS/P2 - Direito Tributário.md:1898` · comentário do TEC, com CTN art. 197 · TEC #2771924
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Tributos, Pref. Caraguatatuba, 2024) — Primeira formalidade da fiscalização: termo de início (art. 196)
+> > A primeira formalidade que deve ser seguida quando do início de um procedimento de Fiscalização Tributária é a
+> >
+> > (A) prestação de informações ao Fisco.
+> > (B) intimação formal das pessoas investigadas.
+> > <mark style="background:#affad1">(C) lavratura de termo de fiscalização.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) emissão do auto de infração.</mark>
+> > (E) quebra do sigilo bancário.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: lavratura do termo de fiscalização
+> > > O art. 196 manda a autoridade lavrar <mark style="background:#fff88f">os termos necessários para que se documente o início do procedimento</mark>, e a legislação fixa o <span class="g-prazo">prazo máximo</span> para concluí-lo.
+> > >
+> > > **(D)** erra: o auto de infração é o **fim** da fiscalização, depois de apurada a infração, não a primeira formalidade. **(A)**, **(B)** e **(E)** são providências que vêm depois do termo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 196, CTN
+> > > Art. 196. A autoridade administrativa que proceder ou presidir a quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o início do procedimento, na forma da legislação aplicável, que fixará <span class="g-prazo">prazo máximo</span> para a conclusão daquelas.
+> > > Parágrafo único. Os termos a que se refere este artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado deles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere este artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o heading cobre os arts. 197 e 198, mas o **art. 196 (termo de início) não está no cofre**; não grifei nada.
+> > > **Fonte:** comentário do TEC, com CTN art. 196 · (sem fonte no cofre) · TEC #2917873
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Requisitos obrigatórios do termo de inscrição em dívida ativa (art. 202)
+> > Dentre outros elementos, indique entre as alternativas abaixo os dados que devem constar obrigatoriamente no termo de inscrição em dívida ativa.
+> >
+> > (A) O valor total devido, sendo desnecessária a indicação da maneira de calcular os juros de mora eventualmente acrescidos
+> > (B) O valor total devido e a data em que foi inscrita, somente
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) A origem e natureza do crédito, bem como o valor, a legislação, o endereço, o prazo de recurso, o valor específico dos juros e memória de cálculo detalhada</mark>
+> > <mark style="background:#affad1">(D) O nome do devedor e, sendo o caso, o dos corresponsáveis, bem como, sempre que possível, o domicílio ou a residência de um e de outros</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: nome do devedor e corresponsáveis, com domicílio ou residência "sempre que possível"
+> > > O art. 202, I, traz exatamente isso. O inciso II pede só <mark style="background:#fff88f">a quantia devida e a maneira de calcular os juros de mora</mark>.
+> > >
+> > > **(C)** erra ao inflar o rol: o CTN **não** exige <span class="g-cond">prazo de recurso</span>, <span class="g-cond">valor específico dos juros</span> nem <span class="g-cond">memória de cálculo detalhada</span> (só a *maneira de calcular* os juros). **(A)** tira a maneira de calcular os juros, que é obrigatória (II). **(B)** diz "somente", mas o rol tem cinco incisos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca infla o rol com itens que soam técnicos (prazo de recurso, memória de cálculo), ou o encolhe com "somente" e "desnecessária". O art. 202 é taxativo e enxuto: devedor, quantia e maneira de calcular juros, origem e natureza com a lei, data da inscrição e número do processo administrativo, este só "sendo caso".
+> >
+> > > [!quote]- 📜 Texto literal — art. 202, CTN
+> > > Art. 202. O termo de inscrição da dívida ativa, autenticado pela autoridade competente, indicará obrigatoriamente: I - o nome do devedor e, sendo caso, o dos co-responsáveis, bem como, sempre que possível, o domicílio ou a residência de um e de outros; II - a quantia devida e a maneira de calcular os juros de mora acrescidos; III - a origem e natureza do crédito, mencionada especificamente a disposição da lei em que seja fundado; IV - a data em que foi inscrita; V - sendo caso, o número do processo administrativo de que se originar o crédito.
+> > > Parágrafo único. A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha da inscrição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]] — art. 202 na linha 1964 (incisos I e II grifados agora); o mesmo artigo reaparece em [[P2 - Direito Tributário#1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa]] (linha 4770), sem grifo.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1964` · comentário do TEC, com CTN art. 202 · TEC #3178298
+>
+> > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal, Pref. Piracicaba, 2024) — Sonegação: exige dolo, avaliado pela autoridade fiscal
+> > No que se refere à sonegação de tributos, a lei brasileira
+> >
+> > (A) admite a responsabilização do contribuinte independentemente de apuração de culpa ou dolo, prescindindo de instauração de processo administrativo para exercício da ampla defesa.
+> > (B) equipara sonegação, fraude, conluio e erro material, estabelecendo a incidência de multa moratória e qualificada, independentemente de dolo ou culpa do contribuinte.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) adota critérios puramente objetivos para aferir a prática de sonegação, fraude ou conluio pelo contribuinte.</mark>
+> > (D) estabelece que a omissão de receitas comprova a ocorrência de dolo do contribuinte, caracterizando hipótese de sonegação tributária, sujeita a sanção de multa cominatória.
+> > <mark style="background:#affad1">(E) considera, para sua caracterização, a interpretação da autoridade fiscal para aferir a intenção do contribuinte de não cumprir a respectiva obrigação tributária.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E: a caracterização depende da aferição da intenção pela autoridade fiscal
+> > > Sonegação, fraude e conluio exigem <span class="g-cond">dolo</span>: além do não pagamento (critério objetivo), há a <mark style="background:#fff88f">intenção de ludibriar o Fisco</mark> (critério subjetivo), que a autoridade fiscal avalia.
+> > >
+> > > **(C)** erra: "puramente objetivos" ignora o dolo. **(A)** dispensa a culpa/dolo e a ampla defesa (CF, art. 5º, LV). **(B)** equipara sonegação, fraude e conluio ao **erro material**, que não exige dolo. **(D)** faz da omissão de receitas prova automática de dolo, mas ela é só indício (pode ser erro, sem dolo).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca testa "objetivo × subjetivo": o não pagamento é o resultado objetivo, mas a **sonegação** se define pelo dolo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Planejamento Tributário: Elisão, Evasão e Elusão Fiscal]] — o heading traz o art. 116, parágrafo único (desconsideração de negócio dissimulado), mas não a noção de sonegação, fraude e conluio nem o dolo; **não está no cofre**. A multa qualificada por sonegação aparece na linha 508 (100%, até 150% na reincidência).
+> > > **Fonte:** comentário do TEC, com CF art. 5º, LV · (sem fonte no cofre) · TEC #3054076
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (dolo, fraude e simulação), outro ângulo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar): o subfaturamento comprovado (item II) é simulação e afasta o prazo do art. 150, §4º · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
+
+### 29/09
+
+> [!calendar]- 📅 29/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Analista Tributário, Pref. Saquarema 2023, #2703738) — Normas complementares (art. 100, CTN)
+> > Sobre as normas complementares do Direito Tributário, é correto dizer que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a elas são reservadas, dentre outras, as normas gerais do Direito Tributário.</mark>
+> > (B) <mark style="background:#affad1">estabelecem, normalmente, o prazo para recolhimento do tributo, regras de fiscalização e outros assuntos.</mark>
+> > (C) exigem um quórum qualificado para a sua aprovação.
+> > (D) somente podem ser revogadas por normas da mesma natureza.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As **normas complementares** (art. 100, CTN) são atos <mark style="background:#fff88f">infralegais</mark>: atos normativos das autoridades administrativas, decisões administrativas com eficácia normativa, práticas reiteradas e convênios. Como só a **lei** define os elementos essenciais do tributo (art. 97), o ato infralegal cuida do procedimental — <span class="g-prazo">prazo de recolhimento</span> e fiscalização (SV 50/STF: mudar o prazo de recolhimento não exige anterioridade).
+> > >
+> > > **(A)** confunde com **lei complementar**: quem trata de normas gerais é a LC (art. 146, III, CF). **(C)** ato administrativo não passa por votação legislativa, então não tem quórum. **(D)** norma de hierarquia superior revoga a inferior (uma lei pode revogar um decreto).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Nomes parecidos: "normas complementares" (art. 100, infralegais) × "lei complementar" (art. 146, III, CF, normas gerais). A alternativa A troca uma pela outra.
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, CTN
+> > > Art. 100. São <mark style="background:#fff88f">normas complementares</mark> das leis, dos tratados e das convenções internacionais e dos decretos:
+> > > I - os atos normativos expedidos pelas autoridades administrativas;
+> > > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
+> > > III - as práticas reiteradamente observadas pelas autoridades administrativas;
+> > > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
+> > > Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)|Fontes da legislação tributária (arts. 96 a 100)]] — o art. 100 já está no cofre em texto literal, mas a questão testa o conceito (norma complementar × lei complementar), não uma palavra do artigo, então não grifei. A SV 50 está em [[Sumulas Vinculantes - Direito Tributario]] (wiki), não em `MATERIAS/`.
+> > > **Fonte:** comentário do TEC, com CTN arts. 96, 97 e 100, CF art. 146, III, e SV 50/STF · cofre `MATERIAS/P2 - Direito Tributário.md:696`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Fontes da legislação), outro dispositivo — a IBAM 2026 São Vicente Q51 (gab. B) cobrou o art. 97 (reserva legal e atualização monetária da base); este cobra o art. 100 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q51]]
+>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Assistente Econômico Financeiro, CM Santo André 2015, #816699) — Interpretação literal (art. 111) × infrações (art. 112)
+> > A propósito das normas sobre vigência, aplicação e interpretação da legislação tributária, assinale a alternativa **incorreta**.
+> >
+> > (A) Em matéria tributária, os atos normativos regularmente expedidos pelo Secretário de Fazenda, salvo disposição em contrário, entram em vigor na data de sua publicação.
+> > (B) O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A lei tributária não pode alterar o alcance de institutos de direito privado, utilizados, pela Constituição do Estado, para definir ou limitar competências tributárias.</mark>
+> > (D) <mark style="background:#affad1">Interpreta-se literalmente a legislação que disponha sobre suspensão do crédito tributário, outorga de isenção e infrações tributárias.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. 111 manda interpretar literalmente só três coisas: <mark style="background:#fff88f">suspensão ou exclusão do crédito</mark>, outorga de isenção e dispensa de obrigações acessórias. **Infrações tributárias não estão no rol** — pelo art. 112, a lei que define infrações ou comina penalidades se interpreta da maneira <mark style="background:#fff88f">mais favorável ao acusado</mark>, em caso de dúvida.
+> > >
+> > > **(A)** art. 100, I + art. 103, I: ato normativo de autoridade vigora na data da publicação, salvo disposição em contrário. **(B)** art. 108, § 1º. **(C)** art. 110 (o texto do CTN inclui as Constituições dos Estados) — está certa; era a alternativa a evitar por o comando pedir a incorreta.
+> >
+> > > [!example]- 🧩 Quadro — art. 108 × 111 × 112
+> > > | Situação | Como interpretar | Base |
+> > > | --- | --- | --- |
+> > > | Suspensão/exclusão do crédito, isenção, dispensa de acessórias | Literalmente | art. 111 |
+> > > | Infrações e penalidades (dúvida) | Da maneira mais favorável ao acusado | art. 112 |
+> > > | Lacuna na lei | Analogia → princípios → equidade; analogia não cria tributo (§ 1º) e equidade não dispensa tributo devido (§ 2º) | art. 108 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca trocou o inciso III do art. 111 ("dispensa de obrigações acessórias") por "infrações tributárias", que é matéria do art. 112 (interpretação mais favorável, oposto da literal).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 111 e 112, CTN
+> > > Art. 111. Interpreta-se literalmente a legislação tributária que disponha sobre: I - suspensão ou exclusão do crédito tributário; II - outorga de isenção; III - <mark style="background:#fff88f">dispensa do cumprimento de obrigações tributárias acessórias</mark>.
+> > > Art. 112. A lei tributária que define infrações, ou lhe comina penalidades, <mark style="background:#fff88f">interpreta-se da maneira mais favorável ao acusado</mark>, em caso de dúvida quanto: I - à capitulação legal do fato; II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos; III - à autoria, imputabilidade ou punibilidade; IV - à natureza da penalidade aplicável, ou à sua graduação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);|Interpretação e Integração (arts. 107 a 112)]] — grifado agora: o rol do art. 111 e "mais favorável ao acusado" do art. 112.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:805` e `:830` · comentário do TEC, com CTN arts. 100, 103, 108, 110, 111 e 112
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Interpretação e Integração), outro dispositivo — a IBAM 2026 São Vicente Q22 (gab. C) cobrou os arts. 108 a 110 (equidade, analogia e institutos de direito privado); a FCC 2026 SEFAZ-CE Q12 (gab. B, preliminar) trouxe o art. 112 só no item I, como afirmação falsa ("sempre" no lugar de "em caso de dúvida"); este cobra o art. 111 × art. 112 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q22]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q12]]
+>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor Fiscal de Tributos Municipais, Pref. Santos 2020, #1550812) — Solidariedade (arts. 124 e 125, CTN)
+> > De acordo com as normas gerais de direito tributário a respeito da solidariedade tributária, não é correto afirmar que salvo disposição de lei em contrário:
+> >
+> > (A) <mark style="background:#affad1">não comporta benefício de ordem.</mark>
+> > (B) o pagamento efetuado por um dos obrigados aproveita aos demais
+> > (C) a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a remissão de credito exonera todos os obrigados, salvo se outorgado pessoalmente a um deles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A ausência de benefício de ordem vem do **parágrafo único do art. 124** e vale <mark style="background:#fff88f">sem ressalva</mark>: a lei não pode dizer o contrário. Já os **efeitos do art. 125** abrem com <span class="g-cond">"Salvo disposição de lei em contrário"</span>. Por isso, só a A não pode ser afirmada "salvo disposição de lei em contrário".
+> > >
+> > > **(B)** art. 125, I. **(C)** art. 125, III. **(D)** art. 125, II (isenção ou remissão exonera todos, salvo se pessoal, e o saldo continua solidário) — é literal do CTN, então está certa e não podia ser marcada num comando que pedia a errada.
+> >
+> > > [!example]- 🧩 Quadro — solidariedade (arts. 124 e 125)
+> > > | Regra | Vale "salvo lei em contrário"? |
+> > > | --- | --- |
+> > > | Sem benefício de ordem (art. 124, par. único) | **Não**: sem ressalva |
+> > > | Pagamento de um aproveita aos demais (art. 125, I) | Sim |
+> > > | Isenção/remissão exonera todos, salvo se pessoal, com saldo solidário (art. 125, II) | Sim |
+> > > | Interrupção da prescrição favorece ou prejudica os demais (art. 125, III) | Sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mistura o par. único do art. 124 (sem ressalva) com os efeitos do art. 125 (com ressalva). Só o art. 125 começa com "Salvo disposição de lei em contrário"; a alternativa que fica de fora da ressalva é a resposta.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 124 e 125, CTN
+> > > Art. 124. São solidariamente obrigadas: I - as pessoas que tenham interesse comum na situação que constitua o fato gerador da obrigação principal; II - as pessoas expressamente designadas por lei.
+> > > Parágrafo único. A solidariedade referida neste artigo <mark style="background:#fff88f">não comporta benefício de ordem</mark>.
+> > > Art. 125. <span class="g-cond">Salvo disposição de lei em contrário</span>, são os seguintes os efeitos da solidariedade: I - o pagamento efetuado por um dos obrigados aproveita aos demais; II - a isenção ou remissão de crédito exonera todos os obrigados, salvo se outorgada pessoalmente a um deles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo; III - a interrupção da prescrição, em favor ou contra um dos obrigados, favorece ou prejudica aos demais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sujeito Passivo|Sujeito Passivo]] — grifado agora: "não comporta benefício de ordem" (art. 124, par. único) e "Salvo disposição de lei em contrário" (art. 125).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:981` e `:983` · comentário do TEC
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q94 (gab. E, preliminar) cobrou a mesma regra do art. 124, parágrafo único (solidariedade sem benefício de ordem), pela lei do ISS de Guarulhos (o tomador que não exige nota fiscal é solidário com o prestador); a alternativa (D), com benefício de ordem, é o distrator · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]]
+>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Franca 2019, #1122232) — Capacidade tributária passiva (art. 126), domicílio (art. 127) e responsabilidade (arts. 132 e 136)
+> > Segundo o Código Tributário Nacional, assinale a alternativa correta.
+> >
+> > (A) Quanto às pessoas jurídicas de direito privado, na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera-se como tal qualquer de suas repartições no território da entidade tributante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Salvo disposição de lei em contrário, a responsabilidade por infrações da legislação tributária depende da intenção do agente ou do responsável.</mark>
+> > (C) A pessoa jurídica de direito público que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+> > (D) <mark style="background:#affad1">A capacidade tributária passiva independe da capacidade civil das pessoas naturais.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **Art. 126, I, CTN:** a capacidade tributária passiva <mark style="background:#fff88f">independe da capacidade civil</mark> das pessoas naturais (nem de restrição a atividades civis, comerciais ou profissionais, nem de a PJ estar regularmente constituída).
+> > >
+> > > **(B)** o art. 136 diz o oposto: a responsabilidade por infração <mark style="background:#fff88f">independe da intenção</mark> do agente (responsabilidade objetiva), salvo lei em contrário. **(A)** "qualquer de suas repartições" é regra da PJ de direito **público** (art. 127, III); PJ de direito privado é a sede ou cada estabelecimento (art. 127, II). **(C)** o art. 132 fala em PJ de direito **privado** sucessora, não de direito público.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três alternativas trocam pares opostos: **privado × público** (A e C) e **depende × independe** (B). Vale conferir o tipo de pessoa jurídica e o verbo antes de aceitar a frase.
+> >
+> > > [!tip] 💡 Macete
+> > > Público = **qualquer repartição**; privado = **sede** (ou cada estabelecimento, para os fatos nele ocorridos).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 126 e 136, CTN
+> > > Art. 126. A capacidade tributária passiva <mark style="background:#fff88f">independe</mark>: I - da capacidade civil das pessoas naturais; II - de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios; III - de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional.
+> > > Art. 136. <span class="g-cond">Salvo disposição de lei em contrário</span>, a responsabilidade por infrações da legislação tributária <mark style="background:#fff88f">independe da intenção</mark> do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Domicílio tributário (art. 127)|Domicílio tributário (art. 127)]] — grifado agora: "o lugar da sua sede" (II) e "qualquer de suas repartições" (III). [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — art. 136 grifado agora ("independe da intenção" e "Salvo disposição de lei em contrário"). O **rol do art. 126** não está no cofre: a linha 966 traz só o resumo e avisa que o PDF cortou o rol (entrou pelo comentário do TEC).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1007`, `:1008` e `:1047` · comentário do TEC, com CTN arts. 126, 127, 132 e 136
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q64 (gab. E, preliminar) e a Q102 (gab. C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435; a Q102 traz o art. 132 (fusão) só na alternativa (B); o art. 136 (responsabilidade por infração independe da intenção) e o art. 126 (capacidade passiva) só aparece na FCC 2026 SEFAZ-CE Q26 (gab. A, preliminar), pela regra equivalente do Decreto CE 33.327 (art. 22, IV: a inexistência de estabelecimento fixo é irrelevante) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q26]]
+>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Analista Tributário, Pref. Saquarema 2023, #2703718) — Incorporação de empresa (art. 132) × aquisição de estabelecimento (art. 133)
+> > Uma escola localizada no distrito de Bacaxá encontrava-se em verdadeira crise financeira, devendo só de imposto sobre serviços de qualquer natureza mais de R$ 30.000,00. Em razão os vislumbrar uma considerável oportunidade local, um poderoso grupo econômico do setor decidiu adquirir e incorporar esta escola. Contudo, ao ser cobrado administrativamente pelo tributo devido pela pequena escola, informou que não era o contribuinte na época e que, portanto, seriam os antigos sócios que deveriam responder. Este argumento está incorreto pelo seguinte motivo:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a pessoa jurídica de direito privado que adquirir de outra estabelecimento comercial e continuar a respectiva exploração responde pelo tributos relativos ao fundo ou estabelecimento adquirido devidos até a data do ato integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade.</mark>
+> > (B) a pessoa jurídica de direito privado que adquirir de outra estabelecimento comercial e continuar a respectiva exploração responde pelos tributos relativos ao fundo ou estabelecimento adquirido, devidos até a data do ato subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar dentro de seis meses.
+> > (C) a pessoa jurídica de direito privado, que resultar de fusão de outra, é responsável pelo tributos devidos até a data do ato pelas pessoas jurídicas de direito privado fusionadas.
+> > (D) <mark style="background:#affad1">a pessoa jurídica de direito privado, que resultar da incorporação de outra, é responsável pelos tributos devidos até a data do ato pelas pessoas jurídicas de direito privado incorporadas.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O grupo **incorporou** a escola, e o **art. 132, CTN** manda a PJ de direito privado que resulta de <mark style="background:#fff88f">fusão, transformação ou incorporação</mark> responder pelos tributos devidos <span class="g-prazo">até a data do ato</span> pelas PJs sucedidas — então o ISS de R$ 30.000,00 é dela, e "os antigos sócios" não afastam a cobrança.
+> > >
+> > > **(A)** e **(B)** descrevem corretamente o **art. 133** (compra de fundo de comércio ou estabelecimento), mas o caso é incorporação de pessoa jurídica, não aquisição de estabelecimento. **(C)** descreve o art. 132 para **fusão**; o caso é incorporação.
+> >
+> > > [!example]- 🧩 Quadro — art. 132 × art. 133
+> > > | | Art. 132 | Art. 133 |
+> > > | --- | --- | --- |
+> > > | Fato | PJ de direito privado resulta de fusão, transformação ou incorporação | Alguém adquire fundo de comércio ou estabelecimento e continua a exploração |
+> > > | Responde por | tributos devidos até a data do ato pelas PJs sucedidas | tributos do fundo ou estabelecimento, até a data do ato |
+> > > | Alcance | não distingue: a sucedida é absorvida ou mudou de forma | **integral** se o alienante cessar; **subsidiária** se ele continuar ou iniciar nova atividade em até 6 meses |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O verbo "adquirir" no enunciado puxa o art. 133 (fundo de comércio), mas o fato é **incorporação** de pessoa jurídica (art. 132). As alternativas A, B e C estão certas em abstrato e erradas para este caso.
+> >
+> > > [!quote]- 📜 Texto literal — art. 132, CTN
+> > > Art. 132. A pessoa jurídica de direito privado que resultar de <mark style="background:#fff88f">fusão, transformação ou incorporação</mark> de outra ou em outra é responsável pelos tributos devidos <span class="g-prazo">até à data do ato</span> pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+> > > Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de pessoas jurídicas de direito privado, quando a exploração da respectiva atividade seja continuada por qualquer sócio remanescente, ou seu espólio, sob a mesma ou outra razão social, ou sob firma individual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária|Responsabilidade Tributária]] — o **art. 132 não está no cofre**: o texto literal pula do art. 131 (linha 1091) para o 133 (linha 1096). O art. 133 já tem tabela e lupa (linhas 1069 e 1132). Fica como candidato a `/triar-inbox`. Relaciona-se ao lembrete de 24/09 em `Questoes/Duvidas.md` ("reler responsabilidade tributária de fundos de comércio").
+> > > **Fonte:** comentário do TEC, com CTN arts. 132 e 133 · cofre `MATERIAS/P2 - Direito Tributário.md:1069` e `:1096`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Responsabilidade Tributária), outro dispositivo — a IBAM 2026 Guarulhos Q102 (gab. C, preliminar) cobrou o art. 135, III (e a Súmula 430) e trouxe o art. 132 (fusão) como alternativa (B), verdadeira; a Guarulhos Manhã Q64 (gab. E) cobrou o mesmo art. 135, III; a IBAM 2025 Arraial do Cabo Q3 usa o art. 133 só na alternativa (C); nenhuma das 9 provas cobrou a incorporação (art. 132) ou o art. 133 como regra decisiva · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q3]]
+>
+> > [!question]- 29/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Procurador, Pref. Paty do Alferes 2020, #1804932) — Compensação e jurisprudência do STJ (Súmulas 460 e 461, art. 170-A)
+> > A compensação é medida que resolve o crédito tributário entre os sujeitos da relação jurídica. Sobre este instituto, tendo em consideração a jurisprudência do Superior Tribunal de Justiça, a alternativa correta é a seguinte:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cuida-se de causa de extinção do crédito tributário, por esse motivo admite-se seja excluída a responsabilidade tributária pela denúncia espontânea operada na compensação.</mark>
+> > (B) é possível operar a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
+> > (C) se o contribuinte operar compensação por conta própria, ele poderá impetrar mandado de segurança para convalidar a extinção do crédito tributário.
+> > (D) <mark style="background:#affad1">o contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito tributário certificado por sentença declaratória transitada em julgado.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **Súmula 461/STJ:** o contribuinte <mark style="background:#fff88f">pode optar</mark> por precatório ou por compensação para receber o indébito certificado em sentença declaratória transitada em julgado. Ambas são formas de execução do julgado à disposição do credor.
+> > >
+> > > **(A)** a compensação só extingue o crédito **depois de homologada** (condição resolutória); sem pagamento ou depósito, não há denúncia espontânea do art. 138 (REsp 1.461.757/RS). **(B)** o art. 170-A **veda** compensar antes do <span class="g-cond">trânsito em julgado</span> quando o tributo é objeto de contestação judicial. **(C)** a Súmula 460/STJ diz que é incabível MS para convalidar compensação feita por conta própria pelo contribuinte.
+> >
+> > > [!example]- 🧩 Quadro — compensação, alternativa por alternativa
+> > > | Tema | Regra | Base |
+> > > | --- | --- | --- |
+> > > | Denúncia espontânea via compensação | Não vale: compensação depende de homologação, não é pagamento nem depósito | art. 138 + REsp 1.461.757/RS |
+> > > | Compensar tributo em discussão judicial | Vedado antes do trânsito em julgado | art. 170-A |
+> > > | Compensação por conta própria | MS incabível para convalidar | Súm. 460/STJ |
+> > > | Indébito por sentença declaratória transitada | Contribuinte opta: precatório ou compensação | Súm. 461/STJ |
+> >
+> > > [!tip] 💡 Macete
+> > > **460 = MS não convalida; 461 = quem escolhe é o contribuinte** (precatório ou compensação).
+> >
+> > > [!quote]- 📜 Texto literal — art. 170-A, CTN e Súmulas 460/461, STJ
+> > > Art. 170-A. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, <span class="g-cond">antes do trânsito em julgado</span> da respectiva decisão judicial.
+> > > Súmula 460: é incabível o mandado de segurança para convalidar a compensação tributária realizada pelo contribuinte.
+> > > Súmula 461: o contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito tributário certificado por sentença declaratória transitada em julgado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito tributário]] — as Súmulas 460 e 461 estão na linha 1316; grifadas agora. O art. 170-A aparece só no resumo da tabela de [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)|Outras modalidades]] (linha 1409), sem texto literal para grifar. A tese da compensação × denúncia espontânea (REsp 1.461.757/RS) **não está no cofre**; o art. 138 já estava grifado (linha 1084).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1316` e `:1409` · comentário do TEC, com CTN arts. 138 e 170-A, Súmulas 460/461/STJ e REsp 1.461.757/RS
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Outras modalidades), outro ângulo — a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) cobrou a compensação como causa de extinção do crédito (art. 156, II), sem tratar do art. 170-A nem das Súmulas 460 e 461; a Guarulhos Manhã Q49 (gab. A, preliminar) cobrou o mandado de segurança em geral (CF, art. 5º, LXIX; Lei 12.016/2009, art. 5º, II; Súmula 267/STF), o mesmo remédio da Súmula 460, mas não a convalidação de compensação · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
+
+### 27/09
+
+> [!calendar]- 📅 27/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor, Pref. Paty do Alferes 2020, #1803853) — Repercussão econômica (imposto direto × indireto)
+> > Quando a carga tributária é transferida pelo contribuinte de direito a terceiros, que passam a ser contribuintes de fato, enquanto a responsabilidade de efetuar o pagamento do tributo permanece com o primeiro, ocorre o que a doutrina denomina:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">difusão</mark>
+> > (B) <mark style="background:#affad1">repercussão</mark>
+> > (C) transmissão
+> > (D) dispersão
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na classificação quanto à translação do ônus financeiro: **imposto direto** = quem a lei manda pagar (contribuinte de direito) é quem sofre o encargo; **imposto indireto** = o encargo é transferido a outra pessoa (contribuinte de fato) pelo fenômeno da <mark style="background:#fff88f">repercussão</mark> econômica (Sabbag).
+> > >
+> > > **(A)** e **(D)** — "difusão" e "dispersão" não têm definição na doutrina tributária. **(C)** "transmissão" é termo do Direito Civil (transmissão de obrigações), não da classificação direto/indireto.
+> >
+> > > [!tip] 💡 Macete
+> > > Repercussão = **repassa** o encargo pra frente (ex.: ICMS/IPI — o consumidor final paga de fato).
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não está no cofre — a classificação direto/indireto pela translação do ônus (repercussão) não aparece em [[P2 - Direito Tributário]].
+> > > **Fonte:** comentário do TEC, citando Sabbag, Eduardo. Manual de Direito Tributário, 9. ed., Saraiva, 2017.
+>
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Auditor-Fiscal Tributário, Pref. São Vicente 2026, #3962609) — Princípios do art. 145, §§3º e 4º (EC 132/2023)
+> > Considerando o que determina a Constituição Federal em seu capítulo sobre o Sistema Tributário Nacional, Princípios Gerais e a doutrina majoritária sobre os princípios tributários, assinale a alternativa correta.
+> >
+> > (A) O princípio da justiça tributária, introduzido pela EC nº 132/2023, exige que todos os tributos sejam progressivos, de modo a garantir que a carga tributária seja distribuída de forma equitativa entre os contribuintes, vedando-se qualquer tributo com alíquota fixa.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A busca pela atenuação de efeitos regressivos, conforme o § 4º do Art. 145 da CF/88, implica que o legislador deve priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo, como forma de promover a equidade fiscal e a capacidade contributiva.</mark>
+> > (C) A vedação contida no § 2º do Art. 145 da CF/88 impede que o valor venal de um imóvel seja utilizado como critério para a determinação da base de cálculo de uma taxa de serviço público municipal, como a taxa de coleta de lixo, por configurar identidade com a base de cálculo do IPTU.
+> > (D) <mark style="background:#affad1">O princípio da defesa do meio ambiente, agora expresso no § 3º do Art. 145 da CF/88, legitima a instituição de tributos com função extrafiscal, cujo objetivo principal é desestimular condutas ambientalmente danosas, alinhando a política fiscal à sustentabilidade.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O art. 145, §3º, CF (EC 132/2023) elevou a <mark style="background:#fff88f">defesa do meio ambiente</mark> a princípio expresso do Sistema Tributário Nacional — daí o Imposto Seletivo (art. 153, VIII), o "imposto do pecado", com função **extrafiscal** (desestimular condutas nocivas), não só arrecadatória.
+> > >
+> > > **(A)** o §3º não exige progressividade em todos os tributos nem veda alíquota fixa — convive com a proporcionalidade (ex.: alíquotas de referência do IBS/CBS). **(B)** o §4º manda **atenuar** efeitos regressivos, mas não obriga priorizar renda/patrimônio sobre consumo — isso se faz por mecanismos específicos (Cesta Básica Nacional, Cashback), não por uma "prioridade" genérica. **(C)** a Súmula Vinculante 29/STF permite usar elemento da base de cálculo de um imposto (valor venal) na taxa, desde que não haja identidade integral — a taxa de lixo pode usar o valor venal como critério.
+> >
+> > > [!example]- 🧩 Quadro — os 5 novos princípios do STN (art. 145, §3º)
+> > > | Princípio | Aplicação prática |
+> > > | --- | --- |
+> > > | Simplicidade | legislação única do IBS |
+> > > | Transparência | fim do cálculo "por dentro" |
+> > > | Justiça tributária | Cashback + Cesta Básica Nacional |
+> > > | Cooperação | Comitê Gestor do IBS |
+> > > | Defesa do meio ambiente | Imposto Seletivo + IPVA por impacto ambiental |
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 145, §§3º e 4º
+> > > § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente.
+> > > § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]] — já estava grifado (simplicidade/transparência/justiça tributária/cooperação/defesa do meio ambiente e "regressivos", em amarelo).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:197` · comentário do TEC, com CF art. 153, VIII.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2025 Arraial do Cabo Q2 (gab. C), a IBAM 2026 Guarulhos Q93 (gab. C, preliminar) e a Q121 (gab. D, preliminar) cobraram a mesma regra, o art. 145, §3º, da CF (simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente); a própria questão desta prova é a IBAM 2026 São Vicente Q59 (gab. D): registro e gabarito batem com o que você anotou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q2]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q121]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q59]]
+>
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Controlador Geral, Pref. Itatiba 2025, #3585817) — Imunidade religiosa: IPTU e Imposto de Importação
+> > Determinada entidade religiosa está localizada no município de São Paulo e ocupa uma grande área onde realiza semanalmente seus cultos e promove sua atividade assistencial, que consiste na capacitação de pessoas com deficiência e doação de equipamentos não fabricados no Brasil para auxiliá-las. Em vista disso, a entidade religiosa
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é imune ao Imposto Predial e Territorial Urbano (IPTU) apenas na área utilizada para realização dos cultos, mas deve pagar o Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.</mark>
+> > (B) não é imune ao IPTU, pois houve desvirtuamento da utilização de seu espaço e deve pagar Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
+> > (C) é imune ao IPTU em toda a área ocupada, mas deve pagar o Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
+> > (D) <mark style="background:#affad1">é imune tanto ao IPTU em toda a área ocupada como ao Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.</mark>
+> > (E) é imune ao IPTU apenas na área utilizada para realização dos cultos, e também ao Imposto de Importação incidente sobre equipamentos utilizados na atividade assistencial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O STF interpreta a imunidade religiosa (art. 150, VI, "b", CF) de forma **ampla/teleológica**: abrange <mark style="background:#fff88f">todo o imóvel</mark>, sem fracionar entre área de culto e área assistencial, pois a assistência social é finalidade essencial da entidade (RE 325822). A imunidade também **alcança o Imposto de Importação** sobre bens destinados a essa finalidade essencial.
+> > >
+> > > **(A)** e **(E)** restringem o IPTU à área do culto — errado, o STF não fraciona o imóvel. **(B)** trata a atividade assistencial como "desvirtuamento" — é o contrário, é finalidade essencial. **(C)** acerta no IPTU mas erra ao cobrar o Imposto de Importação.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 150, VI, "b" e § 4º / CTN, art. 9º, IV, "b"
+> > > Art. 150, VI - instituir impostos sobre: b) templos de qualquer culto;
+> > > § 4º As vedações do inciso VI, "b" e "c", compreendem somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas.
+> > > CTN, art. 9º, IV, b) entidades religiosas e templos de qualquer culto, <mark style="background:#fff88f">inclusive suas organizações assistenciais e beneficentes</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88|Direito Tributário › Imunidades do art. 9º, CTN, diante da CF]] — grifado agora ("inclusive suas organizações assistenciais e beneficentes").
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:350` · comentário do TEC, com STF RE 325822.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo assunto (imunidades), outro ângulo — a IBAM 2026 São Vicente Q30 (item 2) e Q44 (item IV) usaram a imunidade como distrator (a das instituições sem fins lucrativos depende do art. 14 do CTN; a recíproca não alcança atividade econômica); este cobra a imunidade religiosa, o IPTU e o imposto de importação · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q30]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q44]]
+>
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor de Controle Externo, TCE-PA 2024, #3043737) — Não afetação de receita de impostos (art. 167, IV, CF)
+> > Com base na jurisprudência do Supremo Tribunal Federal, não ofende o princípio orçamentário da não afetação ou da não vinculação das receitas
+> >
+> > (A) lei estadual que institui programa que vincula parte da receita do ICMS ao Fundo Estadual de Cultura.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">lei estadual que majorou a alíquota do ICMS e vinculou parte da diferença apurada ao custeio da segurança pública do Estado.</mark>
+> > (C) lei municipal que institui reajuste automático vencimentos dos servidores daquele município, vinculado ao incremento da arrecadação do ISS.
+> > (D) norma estadual que destinou uma porcentagem da receita resultante de impostos à manutenção e conservação das escolas públicas.
+> > (E) <mark style="background:#affad1">lei municipal que vinculou a fundo o produto da participação do Município na receita de ICMS.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O art. 167, IV, CF veda vincular receita de imposto a fundo/despesa, **ressalvadas** as exceções taxativas: <mark style="background:#fff88f">repartição constitucional (arts. 158 e 159)</mark>, saúde, educação, administração tributária e garantia de ARO. A quota do Município na receita do ICMS **é** repartição constitucional (art. 158, IV) — logo, vinculá-la a fundo não ofende a não afetação.
+> > >
+> > > As outras quatro (A, B, C, D) vinculam receita a causas **fora** da lista taxativa — cultura, segurança pública, reajuste salarial atrelado a arrecadação e escolas não estão nas exceções do art. 167, IV, mesmo sendo causas "boas" — e o STF já declarou todas inconstitucionais (ADI 2529; RE 411044 AgR; RE 218874; ADI 820).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As quatro alternativas erradas vinculam receita a causas que "parecem" legítimas (cultura, segurança, educação, salário) — mas a lista de exceções do art. 167, IV é **taxativa**: só repartição constitucional, saúde, educação (ensino), administração tributária e ARO. Causa boa não basta; tem que estar na lista.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 167, IV
+> > > IV - a vinculação de receita de impostos a órgão, fundo ou despesa, <mark style="background:#fff88f">ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159</mark>, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, e a prestação de garantias às operações de crédito por antecipação de receita;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88|Direito Financeiro › Não afetação de imposto (art. 167, IV)]] — grifado agora ("ressalvadas a repartição... arts. 158 e 159"). Ver também [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.|Direito Tributário › Repartição de Receitas]] (jurisprudência do FPM/ICMS).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:396` · comentário do TEC, com ADI 2529, RE 411044 AgR, RE 218874, ADI 820.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q19 (gab. D) cobrou o mesmo dispositivo, o art. 167, IV, CF, e suas exceções à não afetação de imposto · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q19]]
+>
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Auditor de Controle Externo, TCE-PR 2024, #3048791) — Repartição de receitas: IBS e indicadores ambientais
+> > No que concerne à repartição de receitas tributárias, assinale a opção correta, de acordo com a Constituição Federal de 1988 (CF), as alterações implementadas pela Emenda Constitucional n.º 132/2023 (Reforma Tributária) e a jurisprudência do STF.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">É ilegítimo à União condicionar a entrega e o emprego dos recursos constitucionalmente previstos em favor de determinado estado, neles compreendidos adicionais e acréscimos relativos a impostos, ao pagamento de créditos de titularidade do ente central.</mark>
+> > (B) Conforme a disciplina do texto constitucional, as contribuições sociais e de intervenção no domínio econômico instituídas pela União não se sujeitam à repartição de receitas em favor dos entes menores.
+> > (C) <mark style="background:#affad1">Os indicadores de preservação ambiental são aptos a influenciar o quantitativo das receitas a serem entregues pelos estados aos municípios, considerado o imposto sobre bens e serviços.</mark>
+> > (D) A CF autoriza a dedução do percentual de desvinculação de receitas do montante a ser transferido aos estados e municípios em decorrência das normas constitucionais de repartição de receitas.
+> > (E) A renúncia de receitas decorrente da concessão de benefícios e isenções fiscais, pela União, relativamente a tributos federais deverá ser objeto de compensação em favor do Fundo de Participação de Municípios e das respectivas quotas devidas às municipalidades.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Do IBS estadual, 25% vai aos Municípios (art. 158, IV, "b", CF), distribuído por: <mark style="background:#fff88f">80% população, 10% educação, 5% preservação ambiental, 5% igual entre os Municípios</mark> (art. 158, § 2º). Logo, o indicador ambiental **influencia** o repasse do IBS estadual aos Municípios.
+> > >
+> > > **(A)** é o inverso do texto: o art. 160, § 1º, I, CF **permite** a União condicionar a entrega ao pagamento de créditos seus. **(B)** errado quanto à CIDE-combustíveis: 29% dela vai a Estados/DF (art. 159, III). **(D)** o STF não autoriza deduzir a desvinculação de receitas (DRU) do valor repassado a Estados/Municípios. **(E)** não há previsão de compensação ao FPM por renúncia fiscal da União.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — o cofre já tem o dado ("Art. 158, IV: 25% do ICMS e do IBS dos Estados. IBS: 80% população, 10% educação, 5% meio ambiente, 5% iguais"), num resumo — não é texto literal, não há trecho pra grifar.
+> > > **Fonte:** comentário do TEC, com CF art. 158, § 2º, art. 156-A, § 1º, VII, e art. 160, § 1º.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-CE Q4 (gab. D, preliminar) cobrou o mesmo dispositivo (art. 158, §2º, III: 5% do IBS por indicadores de preservação ambiental), com os demais percentuais trocados nas erradas; a IBAM 2025 Arraial do Cabo Q6 (gab. D) cobrou o art. 158, IV (percentual do ICMS; o do IPVA é 50%) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]]
+>
+> > [!question]- 27/09 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (Especialista da Fazenda Estadual, SEFAZ-AC 2024, #2924837) — Contribuição confederativa × contribuição sindical
+> > De acordo com a Constituição Federal de 1988, a contribuição fixada pela assembleia-geral para custeio do sistema confederativo do respectivo sindicato
+> >
+> > (A) depende de instituição por lei.
+> > (B) <mark style="background:#affad1">não tem natureza jurídica de tributo.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">tem natureza jurídica tributária de contribuição social sindical.</mark>
+> > (D) é compulsória.
+> > (E) é cobrada de todos os trabalhadores, incluídos os não filiados.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A **contribuição confederativa** (art. 8º, IV, CF) é fixada pela **assembleia-geral**, não por lei, e só é cobrada dos **filiados** (Súmula Vinculante 40, STF) — por não ser compulsória nem legal, <mark style="background:#fff88f">não tem natureza tributária</mark>. É diferente da **contribuição sindical** (antigo imposto sindical, arts. 578 e ss. da CLT), que era compulsória até a reforma trabalhista de 2017 e hoje depende de autorização expressa e prévia do trabalhador.
+> > >
+> > > **(C)** confunde as duas: quem tem natureza tributária histórica é a contribuição *sindical*, não a *confederativa* perguntada no enunciado. **(A)/(D)/(E)** erram porque a confederativa não depende de lei, não é compulsória e só atinge filiados.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado fala em "contribuição fixada pela assembleia-geral para custeio do sistema confederativo" — isso é a **confederativa**, mesmo citando "sindicato" no nome. A banca conta com a confusão com a contribuição *sindical* (essa sim, com histórico tributário).
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 8º, IV
+> > > IV - a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, <span class="g-cond">independentemente</span> da contribuição prevista em lei;
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não está no cofre — [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] só cobre a contribuição **sindical** (art. 217, CTN), não a confederativa (art. 8º, IV, CF).
+> > > **Fonte:** comentário do TEC, com CF art. 8º, IV, e Súmula Vinculante 40/STF.
+
+### 22/09
+
+> [!calendar]- 📅 22/09/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 22/09 13:45 · Direito Tributário · VUNESP (Pref. Aparecida-SP 2024) — Taxas: efetivo, potencial, específico e divisível
+> > TEC #3210119. No que se refere às taxas pela utilização de serviços públicos, é correto afirmar que tais serviços, a fim de legitimarem a cobrança do tributo, são considerados
+> >
+> > (A) divisíveis, quando possam ser destacados em unidades autônomas de intervenção, de utilidade ou de necessidades públicas.
+> > (B) específicos, quando suscetíveis de utilização, separadamente, por parte de cada um dos seus usuários.
+> > (C) <mark style="background:#affad1">utilizados potencialmente pelo contribuinte quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">utilizados efetivamente pelo contribuinte quando, sendo de utilização compulsória, sejam postos à sua disposição em efetivo funcionamento.</mark>
+> > (E) utilizados potencialmente pelo contribuinte quando por ele usufruídos a qualquer título.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> > **Obs.:** sempre confundo essa parte de potencial, efetivo, divisível e específico com relação às taxas.
+> >
+> > > [!success] ✅ Resposta — C
+> > > **Art. 79, I, "b", CTN, literal.** Utilização potencial = <mark style="background:#fff88f">utilização compulsória + posto à disposição + atividade administrativa em efetivo funcionamento</mark>. A banca só trocou as definições entre os pares:
+> > >
+> > > - **(A)** e **(B)** invertem **específico** × **divisível**.
+> > > - **(D)** e **(E)** invertem **efetivo** × **potencial**. Na D, "efetivo funcionamento" é do **serviço** (está rodando), não do uso.
+> >
+> > > [!example]- 🧩 Quadro — os quatro termos do art. 79
+> > > | Termo | Definição (art. 79) | Gancho |
+> > > | --- | --- | --- |
+> > > | **Efetivamente** | usufruído a qualquer título | usei |
+> > > | **Potencialmente** | utilização <span class="g-cond">compulsória</span> + posto à disposição + atividade em efetivo funcionamento | podia usar, e era obrigatório |
+> > > | **Específico** | destacado em **unidades autônomas** de intervenção, utilidade ou necessidade pública | sei **qual** serviço é |
+> > > | **Divisível** | utilização **separada por cada usuário** | sei **quanto** cada um usou |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A VUNESP mantém o texto do CTN e troca só o rótulo (específico ↔ divisível, efetivo ↔ potencial). Leia a definição e pergunte qual rótulo é dela, não o contrário.
+> >
+> > > [!tip] 💡 Macete
+> > > **ES**pecífico = **dES**tacado · **DIV**isível = **DIV**idido por usuário · **POT**encial = **P**osto + **O**brigatório + **T**rabalhando.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Taxas (arts. 77 a 80)|Direito Tributário › Taxas]] — **grifado agora:** art. 79, I, "b" (núcleo da utilização potencial), II ("destacados em unidades autônomas") e III ("utilização, separadamente, por parte de cada um").
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:216`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q32 (gab. A) cobrou o serviço "específico e divisível" nos itens (2) e (16), e a IBAM 2026 Guarulhos Q86 (gab. D, preliminar) cobrou o mesmo par (CTN, arts. 77 e 79) ao afastar a taxa de pavimentação, obra de benefício geral e indivisível; a Guarulhos Manhã Q61 (gab. A, preliminar) cobrou a taxa estadual de bombeiros (STF, Tema 1.282), com a utilização efetiva ou potencial só no texto da alternativa (A) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q86]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
+>
+> > [!question]- 22/09 13:48 · Direito Tributário · VUNESP (ISS São Paulo 2023) — Contribuições sociais e CIDE: art. 149, §2º, CF
+> > TEC #2635863. Segundo o regramento constitucional, no que se refere às contribuições sociais e de intervenção no domínio econômico, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">incidirão sobre as receitas decorrentes de exportação</mark> e também sobre a importação de bens ou serviços.
+> > (B) incidirão sobre bens ou serviços cujo destinatário seja pessoa jurídica, não podendo a pessoa natural ser equiparada para esse fim.
+> > (C) terão alíquotas ad valorem tendo por base a unidade de medida adotada na exportação e na importação de bens ou serviços.
+> > (D) incidirão sobre as receitas decorrentes de exportação de bens ou serviços e não incidirão sobre a importação de serviços.
+> > (E) <mark style="background:#affad1">poderão ter alíquotas ad valorem tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> > **Obs.:** o texto da Constituição falando sobre esse tributo não é de muita recorrência minha. É um gap que vem sendo explorado em concursos de nível municipal.
+> >
+> > **Resposta do professor (colada):**
+> > resposta do professor:
+> > e)  poderão ter alíquotas ad valorem tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro. CORRETA.
+> >
+> > A sentença segue o regramento constitucional (CF);
+> > Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+> > § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
+> > III - poderão ter alíquotas:
+> > a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;
+> > b) específica, tendo por base a unidade de medida adotada.
+> >
+> > > [!success] ✅ Resposta — E
+> > > **Art. 149, §2º, III, "a", CF.** <mark style="background:#fff88f">As contribuições sociais e a CIDE não incidem sobre receitas de exportação e incidem também sobre a importação</mark>; as alíquotas podem ser ad valorem ou específicas.
+> > >
+> > > - **(A)** e **(D)** — exportação é <span class="g-cond">não incidência</span> (§2º, I).
+> > > - **(D)** — importação de serviços **incide** (§2º, II).
+> > > - **(C)** — mistura ad valorem com **unidade de medida**, que é da alíquota **específica**.
+> > > - **(B)** — a pessoa natural importadora <span class="g-cond">pode</span> ser equiparada a pessoa jurídica, na forma da lei (§3º).
+> >
+> > > [!example]- 🧩 Quadro — art. 149, §2º
+> > > | Inciso | Regra | Erra |
+> > > | --- | --- | --- |
+> > > | I | **não** incidem sobre receitas de **exportação** | A, D |
+> > > | II | incidem **também** sobre a **importação** de produtos ou serviços | D |
+> > > | III, a | alíquota **ad valorem**: faturamento, receita bruta, valor da operação; na importação, **valor aduaneiro** | — (é a E) |
+> > > | III, b | alíquota **específica**: **unidade de medida** adotada | C |
+> > > | §3º | pessoa natural importadora <span class="g-cond">pode</span> ser equiparada a PJ | B |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o sinal da exportação/importação e cruzar as duas espécies de alíquota (ad valorem com unidade de medida).
+> >
+> > > [!tip] 💡 Macete
+> > > **E**xportação **E**xonera · **I**mportação **I**ncide · **ad valorem** = **valor** (faturamento, receita, operação, aduaneiro) · **específica** = **medida**.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 149
+> > > § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
+> > > I - <span class="g-cond">não incidirão</span> sobre as receitas decorrentes de exportação;
+> > > II - incidirão também sobre a importação de produtos estrangeiros ou serviços;
+> > > III - poderão ter alíquotas: a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; b) específica, tendo por base a unidade de medida adotada.
+> > > § 3º A pessoa natural destinatária das operações de importação <span class="g-cond">poderá</span> ser equiparada a pessoa jurídica, na forma da lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Espécies de Tributos;|Direito Tributário › Espécies de Tributos]] — o cofre só tem o caput do art. 149; o §2º e o §3º **não estão no cofre** (nada a grifar).
+> > > **Fonte:** internet CF, art. 149, §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm · resposta do professor colada na captura
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
+>
+> > [!question]- 22/09 13:51 · Direito Tributário · IBAM (Pref. Mogi Mirim 2026) — IPTU: zona urbana, base de cálculo e progressividade
+> > TEC #4163857. O IPTU incide sobre a propriedade, o domínio útil ou a posse de bem imóvel localizado na zona urbana do município. Analise as afirmativas a seguir.
+> >
+> > I. Para fins deste imposto, considera-se zona urbana a definida em lei municipal, observado o requisito mínimo de existência de pelo menos <span class="g-num">dois melhoramentos</span> construídos pelo poder público.
+> > II. A base de cálculo do imposto é o valor venal do imóvel, o qual <span class="g-cond">não deve considerar</span> o valor dos bens móveis mantidos em caráter permanente para fins de exploração do bem.
+> > III. O imposto predial e territorial urbano pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes de acordo com a localização e o uso do prédio.
+> >
+> > Está correto o que se afirma em: (A) II, apenas. · (B) I e III, apenas. · <mark style="background:#affad1">(C) I, II e III.</mark> · (D) I e II, apenas.
+> >
+> > **Marquei:** 🟩 C · **Gabarito:** 🟩 C (acertei)
+> > **Obs.:** acertei, mas essa parte de a zona urbana definida em lei municipal ter que observar os requisitos mínimos de melhoramentos me confunde com algum outro dispositivo que não lembro bem, mas fala que existe a possibilidade de ser dispensada essa prerrogativa obrigatória. E a base de cálculo do IPTU: sempre fico na dúvida se os bens móveis integram ou não, porque tenho na memória que algum outro tributo considera para sua base de cálculo, mas não me recordo bem.
+> >
+> > > [!success] ✅ Resposta — C (todas certas)
+> > > - **I** — art. 32, §1º, CTN: mínimo de <span class="g-num">2 dos 5</span> melhoramentos, construídos ou mantidos pelo poder público.
+> > > - **II** — art. 33, parágrafo único, CTN: <mark style="background:#fff88f">não se considera o valor dos bens móveis mantidos no imóvel</mark>, em caráter permanente ou temporário.
+> > > - **III** — art. 156, §1º, I e II, CF (depois da EC 29/2000): progressivo pelo valor; alíquotas diferentes por localização e uso.
+> > >
+> > > **O dispositivo que dispensa os melhoramentos** é o **art. 32, §2º, CTN**: áreas urbanizáveis ou de expansão urbana, de loteamentos aprovados, podem ser consideradas urbanas <span class="g-cond">mesmo que localizadas fora</span> da zona do §1º (Súmula 626 STJ — ver o callout seguinte).
+> > >
+> > > **Os bens móveis que você lembra** são provavelmente o **imóvel por acessão intelectual** do Código Civil de 1916 (móvel que o dono deixa de propósito no imóvel, como as máquinas de uma fábrica). Era imóvel para o direito civil — e é justamente o que o art. 33 manda tirar da base. O CC/2002 nem tem mais essa categoria.
+> >
+> > > [!example]- 🧩 Quadro — os três pontos do IPTU cobrados
+> > > | Ponto | Regra | Dispositivo |
+> > > | --- | --- | --- |
+> > > | Zona urbana | lei municipal + <span class="g-num">2 de 5</span> melhoramentos | CTN 32, §1º |
+> > > | Expansão urbana | loteamento aprovado, **sem** exigir melhoramentos | CTN 32, §2º · Súmula 626 STJ |
+> > > | Base de cálculo | valor venal, **sem** os bens móveis | CTN 33, parágrafo único |
+> > > | Alíquotas | progressiva pelo valor; diferente por localização e uso | CF 156, §1º (EC 29/2000) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Requisito mínimo de melhoramentos" está certo para a zona urbana, mas a banca pode dizer que ele vale "em qualquer hipótese" — aí erra, por causa do §2º.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, arts. 32, §2º, e 33, parágrafo único
+> > > Art. 32, § 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, <span class="g-cond">mesmo que localizados fora</span> das zonas definidas nos termos do parágrafo anterior.
+> > >
+> > > Art. 33, parágrafo único. Na determinação da base de cálculo, <span class="g-cond">não se considera</span> o valor dos bens móveis mantidos, em caráter permanente ou temporário, no imóvel, para efeito de sua utilização, exploração, aformoseamento ou comodidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula 626. O art. 32, §2º, está no cofre só como resumo (linha da tabela "Flexibilização"); o art. 33, parágrafo único, **não está no cofre**.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3268` e `:3247` · internet CTN — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a mesma regra do item III, o IPTU progressivo pelo valor do imóvel (CF, art. 156, §1º, I), junto com a base atualizada pelo Executivo e a competência do Município da situação do bem; a Q91 (gab. A, preliminar) cobrou a zona urbana e o loteamento aprovado pela lei de Guarulhos (outro ângulo do item I); a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou o valor venal como base de cálculo (item II), sem tratar dos bens móveis · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]]
+>
+> > [!question]- 22/09 13:53 · Direito Tributário · (continuação da IBAM Mogi Mirim) — Súmula 626 STJ: zona urbana × área de expansão urbana
+> > Sempre importante relembrar a Súmula 626 do STJ: "A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN."
+> >
+> > **Obs.:** sobre a questão anterior, que estava com dúvida sobre os melhoramentos exigíveis para ter zona urbana: essa súmula responde, mas ainda fica nebuloso para mim entender a diferença. Me explique.
+> >
+> > > [!success] ✅ Resposta
+> > > São **dois caminhos** para o imóvel pagar IPTU, e <mark style="background:#fff88f">o requisito dos melhoramentos só vale no primeiro</mark>: a **zona urbana** propriamente dita (§1º). Na **área urbanizável ou de expansão urbana** (§2º), basta a lei municipal e o loteamento aprovado.
+> > >
+> > > Lógica: a área de expansão ainda **vai** receber a infraestrutura. Exigir os melhoramentos agora impediria o Município de tributar o loteamento que ele mesmo aprovou para virar cidade.
+> >
+> > > [!example]- 🧩 Quadro — zona urbana × expansão urbana
+> > > | | Zona urbana (§1º) | Área urbanizável / de expansão (§2º) |
+> > > | --- | --- | --- |
+> > > | O que é | o miolo já urbanizado | loteamento aprovado, ainda sendo ocupado |
+> > > | Quem define | <span class="g-comp">lei municipal</span> | <span class="g-comp">lei municipal</span> |
+> > > | Melhoramentos | **mínimo <span class="g-num">2 de 5</span>**, construídos ou mantidos pelo poder público | **dispensados** (Súmula 626) |
+> >
+> > > [!warning] ⚠️ Cuidado — destinação rural
+> > > Imóvel em zona urbana, mas **usado para exploração rural** (extrativa vegetal, agrícola, pecuária ou agroindustrial), paga **ITR**, não IPTU (DL 57/66, art. 15; STJ, REsp 1.112.646/SP, repetitivo). Localização é a regra; destinação rural comprovada é a exceção.
+> >
+> > > [!tip] 💡 Macete
+> > > Cidade **pronta** → prova os melhoramentos. Cidade **em obra** → basta o loteamento aprovado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|Direito Tributário › IPTU]] — **grifado agora:** Súmula STJ 626 ("não está condicionada à existência dos melhoramentos").
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3257` e `:3269` · internet CTN art. 32, §2º — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2025 Arraial do Cabo Q12 (gab. A) cobrou a base de cálculo (valor venal); a IBAM 2026 Guarulhos Q91 (gab. A, preliminar) cobrou a zona urbana pela lei municipal, com o loteamento aprovado fora dos melhoramentos equiparado a urbano (Lei 6.793/2010, art. 1º, §2º), mesma ideia do art. 32, §2º, do CTN; este cobra a zona urbana e a área de expansão (art. 32, §§ 1º e 2º, e Súmula 626) · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q12]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q91]]
+>
+> > [!question]- 22/09 13:55 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ISS nas súmulas do STF e do STJ
+> > TEC #2635915. Tendo por base os enunciados das Cortes Superiores, no que concerne ao Imposto Sobre Serviços de Qualquer Natureza (ISS), assinale a alternativa correta.
+> >
+> > (A) O imposto sobre serviços <span class="g-cond">incide</span> sobre os depósitos, as comissões e taxas de desconto, cobrados pelos estabelecimentos bancários.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O ISS <span class="g-cond">não incide</span> na operação de arrendamento mercantil de coisas móveis.</mark>
+> > (C) O fornecimento de concreto, por empreitada, para construção civil, preparado no trajeto até a obra em betoneiras acopladas a caminhões, <span class="g-cond">não é</span> prestação de serviço, sujeitando-se apenas à incidência do ICMS.
+> > (D) O ISS <span class="g-cond">não incide</span> sobre o valor de serviços de assistência médica, incluindo-se neles as refeições, os medicamentos e as diárias hospitalares.
+> > (E) <mark style="background:#affad1">No tocante à base de cálculo, o ISSQN incide apenas sobre a taxa de agenciamento quando o serviço prestado por sociedade empresária de trabalho temporário for de intermediação, devendo, entretanto, englobar também os valores dos salários e encargos sociais dos trabalhadores por ela contratados nas hipóteses de fornecimento de mão de obra.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> > **Obs.:** acho que já errei duas vezes essa questão. Não consigo visualizar bem ainda para acertar.
+> >
+> > > [!success] ✅ Resposta — E
+> > > **Súmula 524 STJ, literal.** <mark style="background:#fff88f">Intermediação → base é só a taxa de agenciamento; fornecimento de mão de obra → base inclui salários e encargos</mark>. As outras quatro são súmulas com o **sinal invertido**.
+> > >
+> > > **Para visualizar a E:** no **agenciamento** a empresa só faz a ponte (o vínculo do trabalhador é com o tomador), então o serviço dela vale a comissão. No **fornecimento**, os trabalhadores são dela: o que ela vende é a mão de obra inteira, salário incluído. É o mesmo par que o cofre já usa no local de pagamento do ISS.
+> >
+> > > [!example]- 🧩 Quadro — as cinco súmulas
+> > > | Alt. | Súmula | O que ela diz de verdade |
+> > > | --- | --- | --- |
+> > > | A | **588 STF** | ISS <span class="g-cond">não</span> incide sobre depósitos, comissões e taxas de desconto bancários |
+> > > | B | **138 STJ** | ISS <span class="g-cond">incide</span> no arrendamento mercantil de coisas móveis (STF: leasing financeiro e lease-back sim; operacional não) |
+> > > | C | **167 STJ** | concreto por empreitada, preparado na betoneira a caminho da obra, **é serviço**, sujeito <span class="g-cond">apenas</span> ao ISS |
+> > > | D | **274 STJ** | ISS <span class="g-cond">incide</span> sobre assistência médica, **incluindo** refeições, medicamentos e diárias hospitalares |
+> > > | E | **524 STJ** | intermediação → só a taxa de agenciamento; fornecimento de mão de obra → salários e encargos entram |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em questão de súmulas de ISS, a VUNESP mantém o enunciado e inverte o verbo (incide ↔ não incide). Você marcou a B porque a 138 STJ tem o sinal oposto.
+> >
+> > > [!tip] 💡 Macete
+> > > **Banco** (depósito, comissão, desconto) = **não**. **Leasing, concreto, hospital** = **sim**, e só ISS. Trabalho temporário: **ponte** = comissão; **equipe própria** = tudo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|Direito Tributário › ISS]] — o cofre tem agenciamento × fornecimento (linha 3366) e o leasing no STF (linha 3277), mas **nenhuma das cinco súmulas** (nada a grifar).
+> > > **Fonte:** internet súmulas 588 STF e 138, 167, 274, 524 STJ — https://scon.stj.jus.br/SCON/sumstj/ · https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (ISS), outro ângulo — a IBAM 2026 Bragança Q34 (gab. D) cobrou a responsabilidade do tomador e o lançamento por homologação; a IBAM 2026 Guarulhos Q97 (gab. E, preliminar) cobrou a incidência do ISS em relação ao ICMS (CTM, art. 140, §6º); este cobra incidência e base de cálculo pelas súmulas · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q97]] · E a FCC 2026 SEFAZ-GO (Específicos) Q37 (gab. D, preliminar) cobrou outro ângulo do ISS pelas súmulas: a SV 31 (locação de bens móveis não sofre ISS) e o transporte intramunicipal · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q37]]
+>
+> > [!question]- 22/09 13:56 · Direito Tributário · VUNESP (ISS São Paulo 2023) — ITBI na consolidação da propriedade fiduciária
+> > TEC #2635884. Acerca do imposto sobre a transmissão onerosa de bens imóveis (ITBI), ocorrendo a consolidação da propriedade em razão do inadimplemento do devedor fiduciante, é correto afirmar, com base na jurisprudência do STJ, que
+> >
+> > (A) nas operações diretas, sem intermediação de instituição financeira, incide sobre a compra e venda entre vendedor e comprador e não sobre a constituição da garantia, assim, se a garantia é executada em razão do inadimplemento do fiduciante, não há novo fato gerador do imposto.
+> > (B) na transferência de imóvel pela compra e pela venda feitas com alienação fiduciária, há incidência do imposto em razão da compra e venda, mas não há incidência do imposto sobre o direito real de garantia oriundo do pacto acessório de alienação fiduciária, porquanto legalmente excetuado como hipótese de incidência, motivo pelo qual a operação inversa também não caracteri[za fato gerador].
+> > (C) nessa operação, embora haja fato gerador do imposto, não haverá pagamento, porque se trata de transmissão do direito real de garantia, que é hipótese de exclusão tributária constitucionalmente qualificada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">nessa operação, não há transferência de propriedade, posto que previamente ela já foi dada em garantia</mark> pelo devedor fiduciante ao credor fiduciário, como consequência do pacto acessório de alienação fiduciária, motivo pelo qual eventual nova cobrança do imposto caracterizará bitributação, vedada constitucionalmente.
+> > (E) <mark style="background:#affad1">quando a propriedade se consolida em nome do credor fiduciário, por causa do inadimplemento do devedor fiduciante, ocorre novo fato gerador</mark>, conforme definido na Constituição Federal e no Código Tributário Nacional, consubstanciado na efetiva transferência do direito real, em sua plenitude, em favor do credor e, por esse motivo, incide o imposto.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> > **Obs.:** me explique bem esse dispositivo, que ainda está nebuloso para mim.
+> >
+> > **Resposta com o entendimento do STJ (colada):**
+> > resposta com entendimento do stf:
+> > Esse é o entendimento do STJ:
+> > RECURSO ESPECIAL. TRIBUTÁRIO. CONTRATO DE COMPRA E VENDA COM ALIENAÇÃO FIDUCIÁRIA. INADIMPLEMENTO DO DEVEDOR FIDUCIANTE. POSSE PLENA DO CREDOR FIDUCIÁRIO. INCIDÊNCIA DE ITBI. OBJETO DA DEMANDA (...) 4. Na transferência de imóvel pela compra e pela venda feitas com alienação fiduciária, há incidência do ITBI em razão da compra e venda, mas não há incidência do ITBI sobre o direito real de garantia oriundo do pacto acessório de alienação fiduciária, porquanto legalmente excetuado como hipótese de incidência (art. 156, II, CF; art. 35, II, CTN). Em outras palavras, em operações triangulares, em que existe uma instituição financeira, o vendedor transfere ao comprador a propriedade plena (com incidência do ITBI), e então o comprador, agora devedor fiduciante, entrega ao banco, credor fiduciário, a propriedade fiduciária (nessa operação não há o pagamento do citado tributo, pois se trata de transmissão do direito real de garantia, que é hipótese de exclusão tributária). Em operações diretas, sem intermediação de instituição financeira, o ITBI incide sobre a compra e a venda feitas entre vendedor e comprador e não sobre a constituição da garantia. CONSOLIDAÇÃO DA PROPRIEDADE PELO INADIMPLEMENTO DO DEVEDOR FIDUCIANTE - CARACTERIZAÇÃO DO FATO GERADOR DO ITBI NOS TERMOS DO ART. 156 DA CF E 35 DO CTN 5. Hipótese distinta se dá quando a propriedade se consolida em nome do credor fiduciário ante o inadimplemento do devedor fiduciante. Nesse caso ocorre novo fato gerador, nos termos definidos pela CF e pelo CTN, consubstanciado na efetiva transferência do direito real de propriedade, em sua plenitude, em favor do credor. 6. O fato de o credor fiduciário ter a propriedade resolúvel não significa dizer que não há transmissão de propriedade, nem que não ocorre o fato gerador do ITBI. Isso porque a propriedade fiduciária é qualificada como direito real de garantia (art. 1.367 do CC/2002), com regime jurídico correspondente, razão pela qual não há incidência do ITBI na constituição da aludida garantia. A propósito, elucidativo o teor do citado dispositivo: "Art. 1.367. A propriedade fiduciária em garantia de bens móveis ou imóveis sujeita-se às disposições do Capítulo I do Título X do Livro III da Parte Especial deste Código e, no que for específico, à legislação especial pertinente, não se equiparando, para quaisquer efeitos, à propriedade plena de que trata o art. 1.231." 7. O credor fiduciário, portanto, é mero detentor do citado direito de garantia, e não pleno proprietário, o que somente ocorre com a consolidação pelo inadimplemento da dívida pelo devedor, nos termos do parágrafo único do art. 1.368-B da mesma codificação: "Art. 1.368-B. A alienação fiduciária em garantia de bem móvel ou imóvel confere direito real de aquisição ao fiduciante, seu cessionário ou sucessor. Parágrafo único. O credor fiduciário que se tornar proprietário pleno do bem, por efeito de realização da garantia, mediante consolidação da propriedade, adjudicação, dação ou outra forma pela qual lhe tenha sido transmitida a propriedade plena, passa a responder pelo pagamento dos tributos sobre a propriedade e a posse, taxas, despesas condominiais e quaisquer outros encargos, tributários ou não, incidentes sobre o bem objeto da garantia, a partir da data em que vier a ser imitido na posse direta do bem." 8. Por isso é que incide o tributo em tal momento, pois há transmissão da propriedade plena do bem, que é exatamente o fato gerador do ITBI descrito como "transmissão a qualquer título da propriedade". Tanto é assim que o art. 26, § 7º, da Lei 9.514/1997 regula o procedimento registral ressaltando, inclusive de recolhimento do ITBI. (...) (REsp n. 1.837.704/DF, relator Ministro Herman Benjamin, Segunda Turma, julgado em 5/12/2019, DJe de 27/5/2020.)
+> >
+> > > [!success] ✅ Resposta — E
+> > > **STJ, REsp 1.837.704/DF.** <mark style="background:#fff88f">Na consolidação, o credor fiduciário vira proprietário pleno: há transmissão da propriedade e, portanto, novo fato gerador do ITBI</mark>. Na constituição da garantia, não — direito real de garantia está <span class="g-cond">excetuado</span> (art. 156, II, CF; art. 35, II, CTN).
+> > >
+> > > - **(D)** trata a garantia como se o banco já fosse dono. Não era: a propriedade fiduciária **não se equipara** à propriedade plena (art. 1.367 CC). Não há bitributação: são dois fatos geradores diferentes (momentos 1 e 3 do quadro).
+> > > - **(A)** e **(B)** usam trechos verdadeiros do acórdão (momentos 1 e 2) e tiram deles a conclusão errada para o momento 3.
+> > > - **(C)** chama a garantia de "exclusão tributária"; ali simplesmente não há fato gerador.
+> >
+> > > [!example]- 🧩 Quadro — os três momentos da alienação fiduciária
+> > > | Momento | O que passa | ITBI? |
+> > > | --- | --- | --- |
+> > > | 1. Compra e venda (vendedor → comprador) | propriedade plena | **incide** |
+> > > | 2. Comprador dá o imóvel em garantia ao banco | propriedade **fiduciária** = direito real de **garantia** | **não incide** — <span class="g-cond">exceto</span> os de garantia |
+> > > | 3. Inadimplência → propriedade **se consolida** no credor | credor vira **proprietário pleno** | **incide** — novo fato gerador (Lei 9.514/97, art. 26, §7º, exige o ITBI para averbar) |
+> > > | (3') Devedor quita a dívida | garantia se cancela, nada é transmitido | não incide |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Bitributação" e "a propriedade já tinha sido dada em garantia" soam bem, mas confundem garantia com propriedade plena. A pergunta certa em cada momento: alguém recebeu **propriedade plena**?
+> >
+> > > [!tip] 💡 Macete
+> > > ITBI segue a **propriedade plena**: compra (**sim**) → garantia (**não**) → consolidação (**sim**).
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 35, II
+> > > II - a transmissão, a qualquer título, de direitos reais sobre imóveis, <span class="g-cond">exceto</span> os direitos reais de garantia;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|Direito Tributário › ITBI]] — o cofre tem o fato gerador em resumo ("exceto os de garantia", linha 3520), sem texto literal para grifar; o caso da alienação fiduciária **não está no cofre**.
+> > > **Fonte:** ementa do STJ colada na captura · internet CTN art. 35 — https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (ITBI), outro ângulo — a IBAM 2026 Guarulhos Q104 (gab. A, preliminar) cobrou o fato gerador do ITBI (transmissão inter vivos onerosa de imóvel, CF, art. 156, II) e a não incidência na integralização de capital e na incorporação (art. 156, §2º, I); a Bragança Q20 traz a base de cálculo só na alternativa (B); este cobra a consolidação da propriedade fiduciária como novo fato gerador (REsp 1.837.704/DF) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
+
+### 21/09
+
+> [!calendar]- 📅 21/09/2026 (12 dúvidas · clique para expandir)
+> > [!question]- 21/09 09:23 · Direito Tributário · (banca não informada) — Súmula STJ 614: legitimidade ativa do locatário
+> > Alternativa avaliada como **errada**: o locatário teria legitimidade ativa para postular a declaração de inexistência de relação jurídica tributária ou a repetição de indébito do IPTU, da Taxa de Conservação e Limpeza Pública e da Taxa de Iluminação Pública do imóvel alugado.
+> >
+> > > [!success] Resposta
+> > > **Errada.** Segundo o STJ, o locatário não é contribuinte nem responsável tributário; logo, não tem legitimidade ativa para discutir a relação jurídico-tributária nem para repetir indébito de IPTU e de taxas do imóvel alugado (Súmula STJ 614).
+> > >
+> > > **Pegadinha:** a banca dá ao locatário o direito de pedir a devolução porque o contrato de locação o obriga a pagar; convenção particular não muda o sujeito passivo (CTN, art. 123).
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2966-2967`, anexado hoje a partir desta dúvida · (sem conferência no site do STJ; texto da súmula conforme colado)
+>
+> > [!question]- 21/09 09:24 · Direito Tributário · (banca não informada) — Súmula STJ 399: sujeito passivo do IPTU
+> > (C) cabe à legislação municipal estabelecer o sujeito passivo do IPTU.
+> >
+> > **Gabarito:** correta.
+> >
+> > > [!success] Resposta
+> > > **Correta.** Súmula STJ 399: "Cabe à legislação municipal estabelecer o sujeito passivo do IPTU." Ela trata do compromissário-vendedor cujo nome ainda consta no registro: o promitente comprador pode figurar no polo passivo **junto com** o proprietário registrado, e cabe ao legislador municipal eleger o sujeito passivo entre as hipóteses do CTN (art. 34).
+> > >
+> > > **Pegadinha:** a banca troca para "a lei complementar" ou "o CTN define um só sujeito passivo"; o CTN só dá o rol (proprietário, titular do domínio útil, possuidor a qualquer título) e a lei municipal escolhe.
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2961` (tese) e `:2964` (súmula, anexada hoje) · (sem conferência no site do STJ; texto da súmula conforme colado)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (IPTU), outro ângulo — a IBAM 2026 Bragança Q28 (gab. A) cobrou o proprietário como sujeito passivo do IPTU, independentemente de habite-se ou de uso; a IBAM 2026 Guarulhos Q101 (gab. B, preliminar) cobrou a competência do Município da situação do bem; nenhuma das 9 provas cobrou a Súmula 399 (a lei municipal elege o sujeito passivo) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q28]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q101]]
+>
+> > [!question]- 21/09 15:56 · Direito Tributário · CEBRASPE (SEFAZ RS 2019, #776454) — Cooperativa, ICMS-ST e DAS
+> > Cooperativa criada para industrializar produtos rurais insurgiu-se contra lançamento de ICMS por substituição tributária, alegando já ter pago o tributo no DAS do Simples Nacional. De acordo com a LC 123/2006, o argumento:
+> >
+> > (A) é válido caso o tributo tenha sido integralmente pago na forma do Simples Nacional.
+> > (B) não é válido, pois nenhuma cooperativa poderá aderir ao Simples Nacional.
+> > (C) não é válido, pois essa cooperativa não pode aderir ao Simples Nacional e não pode recolher ICMS por substituição tributária pelo documento de arrecadação única mensal.
+> > (D) não é válido, pois, embora possa recolher o ICMS-ST pelo documento único, não pode aderir ao Simples Nacional.
+> > (E) não é válido, pois, embora possa se enquadrar como microempresa, não pode aderir ao Simples Nacional.
+> >
+> > **Marquei:** E · **Gabarito:** C
+> >
+> > > [!success] Resposta
+> > > **C.** Duas travas, e a alternativa tem que trazer as duas:
+> > >
+> > > 1. **Cooperativa (salvo de consumo) não pode ser ME/EPP nem optar** pelo Simples: art. 3º, §4º, VI. Ela é excluída "para nenhum efeito legal" do tratamento diferenciado.
+> > > 2. **ICMS devido por substituição tributária fica fora do DAS**: art. 13, §1º, XIII, "a". Vale até para quem é optante; o DAS não quita o ICMS-ST.
+> > >
+> > > **Por que E erra:** diz que ela "poderia se enquadrar como microempresa". O §4º, VI a barra de ser ME/EPP, não só de optar. **Por que D erra:** afirma que o ICMS-ST pode ir no DAS, o que é falso.
+> > >
+> > > **Pegadinha:** a banca acerta o primeiro ponto e erra o segundo (ou o contrário). Confira sempre os dois.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º VI e art. 13 §1º XIII "a" · cofre `MATERIAS/P2 - Direito Tributário.md:1907` (vedações por forma jurídica)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe duas vedações do art. 3º, §4º, só como distratores: a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E); a cooperativa (inciso VI) e o ICMS-ST fora do DAS (art. 13, §1º, XIII, a) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+>
+> > [!question]- 21/09 15:56 · Direito Tributário · VUNESP (Pref GRU 2019, #879962) — Vedações: S/A e fretamento contínuo
+> > "Transportando Pessoas XPTO S/A" presta transporte coletivo municipal de trabalhadores, na modalidade fretamento contínuo. De acordo com a legislação, essa empresa:
+> >
+> > (A) poderá ser optante do Simples Nacional, independentemente de se enquadrar como ME ou EPP.
+> > (B) não poderá ser optante do Simples Nacional, em razão da sua forma de constituição.
+> > (C) poderá usufruir dos benefícios tributários do Simples Nacional, ainda que não seja optante, em razão da natureza do serviço.
+> > (D) poderá usufruir apenas dos benefícios não tributários do Simples Nacional, mesmo que seja optante.
+> > (E) não poderá ser optante, porque não realiza transporte de estudantes de baixa renda.
+> >
+> > **Marquei:** D · **Gabarito:** B
+> >
+> > > [!success] Resposta
+> > > **B.** O que veda a empresa é a **forma de constituição: sociedade por ações** (art. 3º, §4º, X; na Res. CGSN 140, art. 15, XI). Sociedade por ações fica fora do tratamento diferenciado "para nenhum efeito legal".
+> > >
+> > > **A pegadinha é o transporte.** A vedação de transporte de passageiros do art. 17 é só de **intermunicipal e interestadual** (com exceções, como fretamento contínuo em área metropolitana para estudantes ou trabalhadores). O serviço aqui é **municipal**, então nem entra nessa vedação. E "não realiza transporte de estudantes de baixa renda" (E) é invenção: a exceção é para estudantes ou trabalhadores, e nem seria necessária.
+> > >
+> > > **Por que D erra:** o §4º diz "para nenhum efeito legal", então nem benefícios não tributários sobram.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 3º §4º X · cofre `MATERIAS/P2 - Direito Tributário.md:1907` e `:1915` (vedações e transporte)
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesma norma, outro dispositivo — a IBAM 2025 Arraial do Cabo Q18 (gab. D) cobrou a vedação do art. 17, XII, da LC 123 (assessoria creditícia e gestão de crédito); a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e repetiu a vedação da S/A (art. 3º, §4º, X) como distrator na alternativa (E); este cobra a vedação por forma de constituição (S/A) e a exceção do fretamento contínuo · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q18]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]] · E a FCC 2026 SEFAZ-GO (Específicos) Q39 (gab. C, preliminar) cobrou outro ângulo das vedações: sócio domiciliado no exterior e transporte intermunicipal e interestadual de passageiros (salvo fluvial) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q39]]
+>
+> > [!question]- 21/09 15:57 · Direito Tributário · FCC (Pref Barueri 2026, #3906950) — O que o DAS não exclui
+> > O recolhimento por documento único não exclui a incidência de outros impostos e contribuições devidos como contribuinte ou responsável, aplicando-se a legislação das demais pessoas jurídicas. Observar-se-á a legislação aplicável às demais PJ em relação a:
+> >
+> > I. ISSQN devido em relação aos serviços sujeitos à substituição tributária ou retenção na fonte.
+> > II. IPTU devido pelas empresas de pequeno porte, quando for feita a opção pelo seu pagamento parcelado.
+> > III. ISSQN devido na importação de serviços.
+> > IV. IBS devido pelas empresas de pequeno porte, relativamente às prestações de serviços envolvendo o fornecimento de bens materiais sujeitos a esse imposto.
+> >
+> > (A) I, II, III e IV.  (B) II e IV, apenas.  (C) I e III, apenas.  (D) I e IV, apenas.  (E) II e III, apenas.
+> >
+> > **Marquei:** D · **Gabarito:** C
+> >
+> > > [!success] Resposta
+> > > **C (I e III).** São exatamente os dois casos de ISS do art. 13, §1º, XIV: **(a)** ISS sujeito a substituição tributária ou retenção na fonte e **(b)** ISS na importação de serviços.
+> > >
+> > > **IV** (IBS) você marcou por entrar na D: o item mistura ISS e IBS, e o IBS não consta desse rol de exceções do §1º. **II** cria uma condição que a lei não tem: "IPTU com opção pelo pagamento parcelado" não está no §1º. (IPTU só cairia na cláusula residual do XV, "demais tributos não relacionados", sem essa condição de parcelamento.)
+> > >
+> > > **Dica:** decore o ISS do §1º pelos dois gatilhos, **retenção/substituição** e **importação**.
+> > >
+> > > ⚠️ **Ponto que confere pouco:** não achei fundamento na LC 123 para o gabarito descartar o II além de "a condição do parcelamento não existe". Se cair de novo, siga a literalidade do XIV.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 13 §1º, XIII a XV · (pouco confiável no item II, ver aviso)
+>
+> > [!question]- 21/09 15:57 · Direito Tributário · CEBRASPE (SEFAZ AC 2024, #2924815) — Requisitos do MEI
+> > Para se enquadrar como MEI, o empresário deve atender requisitos cumulativos, sendo-lhe permitido:
+> >
+> > (A) contratar no máximo um único empregado, remunerado com um salário mínimo ou o piso da categoria.
+> > (B) ser constituído na forma de startup.
+> > (C) ser optante pelo lucro presumido e seguir os requisitos da modalidade escolhida.
+> > (D) auferir receita bruta acumulada nos anos-calendário anterior e em curso de até R$ 180 mil.
+> > (E) possuir dois ou mais estabelecimentos.
+> >
+> > **Marquei:** C · **Gabarito:** A
+> >
+> > > [!success] Resposta
+> > > **A.** Art. 18-C: pode ser MEI quem tem **um único empregado** que receba **exclusivamente 1 salário mínimo ou o piso da categoria**.
+> > >
+> > > **Por que as outras erram:**
+> > > - **B:** startup é vedada ao MEI (art. 18-A, §4º, V, incluído pela LC 167/2019).
+> > > - **C:** o MEI é **optante pelo Simples Nacional**, não pelo lucro presumido (art. 18-A, §1º).
+> > > - **D:** o limite é **R$ 81.000,00** no ano-calendário anterior (art. 18-A, §1º), não R$ 180 mil.
+> > > - **E:** mais de um estabelecimento é vedado (art. 18-A, §4º, II).
+> > >
+> > > ⚠️ O PDF traz o texto antigo e o novo lado a lado (R$ 60 mil cortado, R$ 81 mil vigente). Na prova, use o valor do último texto.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §1º e §4º, art. 18-C
+>
+> > [!question]- 21/09 15:57 · Direito Tributário · FCC (Pref J Guararapes 2024, #3113729) — Omissão de receita
+> > De acordo com a LC 123/2006, no que diz respeito à omissão de receita:
+> >
+> > (A) as administrações poderão utilizar notificação prévia para autorregularização, que constituirá início de procedimento fiscal.
+> > (B) se utilizarem a notificação prévia, fica prejudicada a possibilidade de ação fiscal individual.
+> > (C) é permitida a assistência mútua e a permuta de informações entre as Fazendas, para planejamento ou execução de procedimentos fiscais, mediante convênio específico.
+> > (D) aplicam-se às ME e EPP as presunções de omissão de receita existentes nas legislações dos impostos e contribuições incluídos no Simples Nacional.
+> > (E) aplicam-se às ME e EPP, exclusivamente, as presunções de omissão de receita da legislação do Imposto de Renda.
+> >
+> > **Marquei:** C · **Gabarito:** D
+> >
+> > > [!success] Resposta
+> > > **D.** É a literalidade do **art. 34, caput**: valem as presunções de omissão de receita **da legislação de cada tributo incluído no Simples** (não só a do IR).
+> > >
+> > > **O que derruba as outras (art. 34):**
+> > > - **A:** a notificação prévia **não** constituirá início de procedimento fiscal (§3º).
+> > > - **B:** a notificação vale "**sem prejuízo de ação fiscal individual**" (§3º).
+> > > - **C:** a assistência mútua e a permuta de informações são permitidas (§1º) **sem exigir convênio específico**. O erro está no "mediante convênio".
+> > > - **E:** "exclusivamente" do IR é falso; vale a legislação de todos os tributos do Simples.
+> > >
+> > > **Pegadinha:** a banca adiciona um requisito que a lei não tem ("convênio específico") ou inverte um efeito ("constituirá", "prejudicada").
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 34, caput, §1º e §3º
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tema (presunções de omissão de receita), outro dispositivo — a IBAM 2026 Guarulhos Tarde cobrou as presunções do art. 335 da LC 214/2025 (RIR, art. 293) em quatro questões: Q141 (gab. C, passivo fictício, inciso III), Q144 (gab. E, suprimento de caixa por sócio, inciso VIII), Q150 (gab. A, diferença de estoques, inciso IX) e Q153 (gab. C, saldo credor de caixa, inciso II); este cobra o art. 34 da LC 123 (presunções da legislação de cada tributo do Simples) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q141]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q144]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q150]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q153]]
+>
+> > [!question]- 21/09 15:58 · Direito Tributário · VUNESP (Pref SP 2023, #2635932) — Regras gerais do Estatuto (MEI e cooperativa)
+> > De acordo com a LC 123/2006, é correto afirmar que:
+> >
+> > (A) o empresário individual que exerça atividade de comercialização e processamento de produtos extrativistas, observadas as condições da lei, poderá optar pela sistemática de recolhimento do Simples Nacional.
+> > (B) o MEI constituído na forma de startup poderá optar pelo Simples, em valores fixos mensais, independentemente da receita bruta do mês.
+> > (C) o desenquadramento do empresário individual como microempresa implicará alteração ou restrição em relação a contratos anteriormente firmados.
+> > (D) o MEI é política pública para legalização de pequenos e médios empresários, com formalização de caráter eminentemente econômico e fiscal.
+> > (E) poderão se beneficiar do tratamento diferenciado as PJ constituídas como cooperativa, salvo as de consumo.
+> >
+> > **Marquei:** E · **Gabarito:** A
+> >
+> > > [!success] Resposta
+> > > **A.** Art. 18-A, §4º-A: quem exerce **comercialização e processamento de produtos extrativistas** pode optar pelo MEI, observadas as demais condições.
+> > >
+> > > **Por que as outras erram:**
+> > > - **B:** MEI **startup** é vedado (art. 18-A, §4º, V).
+> > > - **C:** o desenquadramento **não implica** alteração, denúncia ou restrição em contratos anteriores (art. 3º, §3º).
+> > > - **D:** o art. 18-E diz que o MEI visa à formalização de **pequenos empreendimentos** e à inclusão social e previdenciária, e a formalização **não tem caráter eminentemente econômico ou fiscal** (§1º).
+> > > - **E:** cooperativa, **salvo as de consumo**, é justamente a que **não pode** se beneficiar do tratamento diferenciado (art. 3º, §4º, VI). Você inverteu a regra: a exceção (consumo) é a única que pode.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 18-A §4º-A, art. 3º §3º e §4º VI, art. 18-E
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (Vedações da LC 123), outro inciso — a IBAM 2026 Guarulhos Q107 (gab. A, preliminar) cobrou a opção pelo Portal do Simples (Res. CGSN 140, art. 6º) e trouxe a filial de pessoa jurídica com sede no exterior (C) e a sociedade por ações (E) só como distratores; a cooperativa, salvo as de consumo (art. 3º, §4º, VI), e o MEI (art. 18-A) nenhuma das 9 provas cobrou · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q107]]
+>
+> > [!question]- 21/09 15:58 · Direito Tributário · CEBRASPE (MPC TCE-PA 2019, #974730) — ME/EPP em licitações
+> > Julgue os itens, sobre o tratamento das ME e EPP em licitações:
+> >
+> > I. ME e EPP poderão participar de licitação mesmo que possuam débitos tributários pendentes de regularização.
+> > II. Nas licitações, o desempate dá preferência às ME/EPP; empate é proposta igual ou até 10% superior à melhor (em pregão, até 5%).
+> > III. A lei prevê hipóteses especiais de licitações direcionadas, direta ou indiretamente, a ME e EPP.
+> > IV. Poderão emitir cédula de crédito microempresarial as ME/EPP titulares de créditos de empenhos liquidados por órgãos da União, dos Estados, do DF e dos Municípios não pagos em até 30 dias da liquidação.
+> >
+> > (A) Apenas I e III.  (B) Apenas I e IV.  (C) Apenas II e III.  (D) Apenas II e IV.  (E) Todos certos.
+> >
+> > **Marquei:** C · **Gabarito:** E
+> >
+> > > [!success] Resposta
+> > > **E (todos certos).**
+> > >
+> > > - **I:** art. 43: a ME/EPP **apresenta toda a documentação fiscal mesmo com restrição** e, se houver, ganha prazo para regularizar quando for declarada vencedora. A regularidade só é exigida para **assinatura do contrato** (art. 42).
+> > > - **II:** art. 44, §1º e §2º: empate em até **10%** e, no **pregão**, até **5%**.
+> > > - **III:** art. 48: licitação exclusiva nos itens de até R$ 80 mil, subcontratação que a administração **pode** exigir (II) e cota de até 25% para bens divisíveis.
+> > > - **IV:** art. 46: cédula de crédito microempresarial para empenhos liquidados **não pagos em 30 dias**.
+> > >
+> > > Você marcou C por descartar o **I**, achando que débito pendente barraria a participação. O engano típico: o débito não impede participar, só atrasa a regularização exigida até a assinatura.
+> > >
+> > > ⚠️ O PDF traz a redação com "Vide Lei 14.133/2021": as regras convivem com a Lei de Licitações atual.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), arts. 42, 43, 44, 46 e 48
+>
+> > [!question]- 21/09 15:59 · Direito Tributário · VUNESP (Pref SP 2023, #2635938) — Sociedade de propósito específico (SPE)
+> > Nos termos que autoriza a LC 123/2006, a sociedade de propósito específico:
+> >
+> > (A) não terá direito a créditos relativos a impostos e contribuições abrangidos pelo Simples Nacional na aquisição de bens destinados à exportação.
+> > (B) poderá ser integrada por pessoas jurídicas, desde que ao menos uma delas seja optante pelo Simples Nacional.
+> > (C) apurará o IRPJ com base no lucro presumido.
+> > (D) deverá apurar Cofins e PIS/PASEP de modo cumulativo.
+> > (E) poderá exercer atividade vedada às ME e EPP, ainda que optantes.
+> >
+> > **Marquei:** C · **Gabarito:** A
+> >
+> > > [!success] Resposta
+> > > **A.** Art. 56, §3º: a aquisição de bens destinados à exportação pela SPE **não gera direito a créditos** de impostos e contribuições do Simples.
+> > >
+> > > **Por que as outras erram (art. 56):**
+> > > - **B:** **não podem integrar** a SPE PJ **não optantes** (§1º). Todas têm de ser optantes, não basta uma.
+> > > - **C:** a SPE apura IRPJ pelo **lucro real**, com escrituração de Diário e Razão (§2º, IV).
+> > > - **D:** Cofins e PIS/PASEP **não cumulativos** (§2º, V).
+> > > - **E:** a SPE **não pode** exercer atividade vedada às ME/EPP optantes (§5º).
+> > >
+> > > **Macete SPE:** sociedade **limitada**, sócios **optantes**, lucro **real**, PIS/Cofins **não cumulativo**, exporta **só** bens dos sócios e **sem crédito**.
+> > >
+> > > **Fonte:** LC 123/2006 (PDF do Planalto que você enviou), art. 56 §1º a §5º
+>
+> > [!question]- 21/09 20:43 · Direito Tributário · IBAM (Pref Araraquara) — Taxa de licença e ciclos do poder de polícia
+> > #1120324 IBAM - 2016 - Auditor Fiscal Tributário Municipal (Pref Araraquara)
+> > A taxa de licença para funcionamento de um estabelecimento urbano tem como hipótese de incidência:
+> > (A) a prestação do serviço público de licenciamento de atividades urbanas.
+> > (B) o exercício do Poder de Polícia, na sua fase de consentimento de polícia.
+> > (C) a prestação do serviço público de ordenamento do solo urbano.
+> > (D) o exercício do Poder de Polícia, na sua fase de fiscalização de polícia.
+> >
+> > **Marquei:** A · **Gabarito:** B
+> >
+> > **Obs. (comentário do professor, resumido):** a taxa de licença para funcionamento resulta do poder de polícia, não da prestação de serviço público. Ciclos do poder de polícia: **Ordem** (norma legal que fixa condições e restrições); **Consentimento** (autorização do Estado para o particular exercer a atividade ou usar a propriedade, caso da licença de funcionamento); **Fiscalização** (o Estado confere se a Ordem e o Consentimento estão sendo cumpridos); **Sanção** (medida coercitiva pelo descumprimento).
+> >
+> > > [!success] Resposta
+> > > Gabarito B. A licença de funcionamento é taxa de **poder de polícia**, e o ato que a gera é o **consentimento** (alvará/licença). A errou por tratar como serviço público; D troca a fase pela fiscalização, que é o fato gerador de outra taxa (a de fiscalização do estabelecimento).
+> > >
+> > > O fato gerador da taxa é o exercício **regular** do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível (CTN, arts. 77 e 78). Pegadinha: alternativa que chama licença ou alvará de "serviço público".
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:204-212` (arts. 77 e 78 do CTN). Os quatro ciclos do poder de polícia não têm trecho no cofre, vêm do comentário do professor.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo tópico (taxa de licença), outro ângulo — a IBAM 2026 Guarulhos Tarde cobrou a taxa de licença do Código Tributário Municipal (Lei 7.966/2021): Q83 (gab. B, taxa anual do feirante, art. 163), Q92 (gab. E, contribuinte na ocupação do solo, arts. 176 e 177) e Q98 (gab. B, incidência na outorga e na renovação, art. 178); a Guarulhos Manhã Q61 (gab. A) trouxe o poder de polícia só como distrator na alternativa (B), sobre a taxa por postes; nenhuma das 9 provas cobrou os ciclos do poder de polícia (ordem, consentimento, fiscalização e sanção) que este cobra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q83]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q92]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q98]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]
+>
+> > [!question]- 21/09 20:45 · Direito Tributário · IBAM (Procurador Autárquico IBASS) — COSIP e progressividade
+> > #2360047 IBAM - 2023 - Procurador Autárquico (IBASS)
+> > O Prefeito do Município de Saquarema consulta você sobre a possibilidade de fixação de alíquotas progressivas para a contribuição para o custeio da iluminação pública entre os consumidores de energia elétrica. O objetivo seria fazer incidir uma alíquota maior sobre a conta daqueles que consomem mais.
+> > De forma a emitir um parecer correto, sua breve resposta deve ser:
+> > (A) é possível, por não afrontar o princípio da capacidade contributiva; aliás nem é imposto, nem taxa, é sim sui generis
+> > (B) é possível, por não afrontar o princípio da capacidade contributiva, pois se trata de um imposto
+> > (C) não é possível, por afrontar o princípio da capacidade contributiva, pois se trata de taxa revestida de contribuição
+> > (D) não é possível, por afrontar o princípio da capacidade contributiva, pois não se pode presumir riqueza de consumo maior
+> >
+> > **Marquei:** D · **Gabarito:** A
+> >
+> > **Obs.:** não conhecia esse dispositivo. Novidade para mim.
+> >
+> > **Comentário do professor (resumido):** a questão cobra a jurisprudência do STF sobre a COSIP, **RE 573.675** (Plenário, Rel. Min. Ricardo Lewandowski, repercussão geral, 25/03/2009). (I) Restringir os contribuintes aos consumidores de energia elétrica não ofende a isonomia, pois não dá para identificar todos os beneficiários. (II) A progressividade, que resulta do rateio do custo da iluminação entre os consumidores, não afronta a capacidade contributiva. (III) É tributo **sui generis**: não é imposto, porque a receita tem finalidade específica, nem taxa, porque não há contraprestação individualizada. A capacidade contributiva vale, de modo geral, para todas as espécies tributárias (CF, art. 145, § 1º; STF, RE 406.955 AgR, sobre IPVA).
+> >
+> > > [!success] Resposta
+> > > Gabarito A. Segundo o STF (RE 573.675), a COSIP (CF, art. 149-A) é tributo **sui generis**, nem imposto nem taxa. Alíquota progressiva pelo consumo de energia é possível: ela só faz o rateio do custo do serviço e não fere a capacidade contributiva. B e C erram a natureza jurídica; D erra a conclusão.
+> > >
+> > > Reforço: a **SV 41** proíbe remunerar iluminação pública por **taxa**. O art. 149-A, após a EC 132, também cobre sistemas de monitoramento para segurança e preservação de logradouros públicos, e a cobrança pode vir na fatura de energia. Pegadinha: alternativa que chama a COSIP de taxa ou de imposto.
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br).
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
+
+### 20/09
+
+> [!calendar]- 📅 20/09/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 20/09 15:51 · Direito Tributário · IBAM (ISS Guarulhos) — Certidão positiva com efeitos de negativa
+> > Assertiva: A existência de crédito tributário formalizado e vencido impede, em qualquer hipótese, a expedição de certidão positiva com efeitos de negativa enquanto não houver pagamento integral do débito.
+> >
+> > Obs.: era uma das opções da prova; fiquei na dúvida se era certa, mas o gabarito era outro e acertei.
+> >
+> > > [!success] Resposta
+> > > **Falsa.** "Em qualquer hipótese" é o erro: a CPEN sai com crédito não vencido, com penhora efetivada ou com exigibilidade suspensa (art. 206 CTN).
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1382`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** ✅ Condiz — a IBAM 2026 Bragança Q40 (gab. D) cobrou que crédito com exigibilidade suspensa não impede a certidão (art. 206, CPEN), na alternativa (A), que é a errada; a IBAM 2026 Guarulhos Q95 (gab. C, preliminar) cobrou a mesma regra do art. 206 na alternativa correta (crédito não vencido, com penhora efetivada ou com exigibilidade suspensa tem efeito de negativa). Esta assertiva é a alternativa (B) da própria Guarulhos Q62 (gab. E, preliminar, Súmula 446 STJ): falsa, como você respondeu, então registro e gabarito batem · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]]
+>
+> > [!question]- 20/09 15:52 · Direito Tributário · IBAM (ISS Guarulhos) — Responsabilidade tributária
+> > O CTN define responsável tributário como aquele que, sem revestir a condição de contribuinte, tenha sua obrigação decorrente de disposição expressa de lei. Analise as afirmações e assinale a alternativa correta.
+> >
+> > I. A responsabilidade tributária, de acordo com o momento em que surge o vínculo, poderá ser classificada como por substituição ou por transferência.
+> > II. O adquirente de boa-fé não pode ser responsabilizado pelo tributo que deixou de ser oportunamente recolhido pela empresa vendedora que realizou a operação mediante indevida emissão de nota fiscal.
+> > III. Na responsabilidade por transferência, a lei atribui a outros o dever de pagar o tributo, tendo em vista eventos futuros ao surgimento da obrigação tributária.
+> > IV. A responsabilidade por transferência abrange os modos de responsabilidade por sucessão, por solidariedade, por terceiros e por substituição.
+> >
+> > (A) Somente a sentença IV é falsa.
+> > (B) As sentenças II e IV são verdadeiras.
+> > (C) A sentença I é verdadeira e a sentença III é falsa.
+> > (D) Somente a sentença III é verdadeira.
+> > (E) Somente a sentença I é falsa.
+> >
+> > **Marquei: **B · **Gabarito:** A
+> >
+> > > [!success] Resposta
+> > > **A.** Só a IV é falsa: a transferência abrange sucessão, solidariedade e terceiros, mas não a substituição, que é categoria à parte. Erro típico: marcar a IV como verdadeira.
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:759` (só cobre o art. 128) · classificação substituição × transferência e item II (adquirente de boa-fé): sem fonte confirmada
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q65, gab. A, preliminar): você marcou B e o gabarito é A (só a IV é falsa: a substituição não entra na responsabilidade por transferência); não conta como recorrência. Fora ela, nenhuma das 9 provas cobrou a classificação substituição × transferência: a Guarulhos Q64 e a Q102 (gab. E e C, preliminar) cobraram o art. 135, III, e as Súmulas 430 e 435 no mesmo heading, outro dispositivo; a Bragança Q34 cobra a responsabilidade do tomador no ISS (art. 6º da LC 116), como a Guarulhos Q94 (tomador solidário, sem benefício de ordem) e a Q96 (retenção na fonte pelo tomador), outro dispositivo; a Arraial Q3 usa os arts. 133 e 135 só nas alternativas (C) e (D) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q65]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q64]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q102]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q94]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q96]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q34]]
+>
+> > [!question]- 20/09 15:53 · Direito Tributário · IBAM (ISS Guarulhos) — Crédito tributário
+> > De acordo com a legislação tributária, o crédito tributário é constituído mediante lançamento, ressalvadas as hipóteses reconhecidas pela jurisprudência. Analise as afirmativas e assinale a alternativa correta.
+> >
+> > I. O crédito tributário decorre da obrigação principal, mas as circunstâncias que modificam o crédito tributário ou que excluem sua exigibilidade não afetam a obrigação tributária.
+> > II. O crédito tributário regularmente constituído somente se modifica ou extingue, ou tem sua exigibilidade suspensa ou excluída, nos casos previstos em lei, não podendo a autoridade administrativa dispensar sua efetivação fora das hipóteses legais, sob pena de responsabilidade funcional.
+> > III. A entrega de declaração pelo contribuinte, reconhecendo o débito fiscal, constitui o crédito tributário, dispensando qualquer outra providência por parte do fisco.
+> >
+> > (A) Somente o item I está correto.
+> > (B) Todos os itens estão corretos.
+> > (C) Somente o item II está correto.
+> > (D) Somente os itens I e II estão corretos.
+> > (E) Todos os itens estão incorretos.
+> >
+> > **Marquei: **C · **Gabarito:** B
+> >
+> > > [!success] Resposta
+> > > **B.** Os três estão corretos: art. 140 CTN (circunstâncias que modificam o crédito não afetam a obrigação), art. 141 (taxatividade) e Súmula 436 STJ (a declaração constitui o crédito).
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:863` e `MATERIAS/P2 - Direito Tributário.md:869` · art. 140: sem fonte confirmada
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q68, gab. B, preliminar): você marcou C e o gabarito é B (os três itens corretos: arts. 140 e 141 e Súmula 436); não conta como recorrência. O item II (art. 141, taxatividade) também foi cobrado pela IBAM 2025 Arraial do Cabo Q7 (gab. B); no mesmo heading (Lançamento), a Guarulhos Q67 (art. 150, homologação expressa ou tácita), a Q100 (arts. 146, 147, §1º, e 150, §4º) e a Q109 (art. 145, rol fechado de alteração do lançamento) cobraram outros dispositivos · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q68]] · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q7]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q67]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q100]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q109]]
+>
+> > [!question]- 20/09 15:54 · Direito Tributário · IBAM (ISS Guarulhos) — Dívida ativa e CDA
+> > Acerca da dívida ativa tributária e da Certidão de Dívida Ativa, assinale a alternativa correta.
+> >
+> > (A) A inscrição em dívida ativa constitui, por si só, o crédito tributário, razão pela qual somente após esse ato nasce a obrigação de pagamento pelo contribuinte.
+> > (B) A Certidão de Dívida Ativa possui presunção absoluta de certeza e liquidez, não podendo o sujeito passivo discutir vícios formais ou materiais que tenham ocorrido na inscrição ou no lançamento que lhe deu origem.
+> > (C) A Certidão de Dívida Ativa deve ser obrigatoriamente acompanhada de demonstrativo de cálculo do débito para que possa embasar validamente a execução fiscal.
+> > (D) A Fazenda Pública pode substituir a Certidão de Dívida Ativa até a prolação da sentença de embargos para corrigir erro material ou formal, desde que não haja modificação do sujeito passivo da execução.
+> > (E) Em ações de execução fiscal, a petição inicial pode ser indeferida sob o argumento da falta de indicação do CPF ou CNPJ da parte executada.
+> >
+> > **Marquei: **C · **Gabarito:** D
+> >
+> > > [!success] Resposta
+> > > **D** (Súmula 392 STJ): a CDA pode ser substituída até a sentença dos embargos, só para erro material ou formal, sem trocar o sujeito passivo.
+> > > A: falsa (a inscrição não constitui o crédito) · B: presunção é relativa (art. 204 CTN) · C: demonstrativo dispensável (Súm. 559) · E: falta de CPF/CNPJ não indefere a inicial (Súm. 558).
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1971`, `:2001`, `:2138`, `:2140`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q69, gab. D, preliminar): você marcou C e o gabarito é D (Súmula 392 STJ; a C erra pela Súmula 559); não conta como recorrência. Mesmo heading (Substituição da CDA), outro dispositivo — a IBAM 2026 São Vicente Q49 (gab. B) cobrou o art. 203 (nulidade sanável até a 1ª instância; defesa só sobre a parte modificada) e o art. 204 (presunção relativa); a "presunção absoluta" é o distrator do item IV da Q49 e da alternativa (B) deste item; a Guarulhos Q108 (gab. A, preliminar) cobrou o art. 204, caput (presunção de certeza e liquidez e prova pré-constituída); este cobra a Súmula 392 do STJ. A Bragança Q37 e a Mauá Q22 só citam a CDA como alternativa · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q69]] · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q108]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q37]]
+>
+> > [!question]- 20/09 20:45 · Direito Tributário · FCC (SEFAZ SP 2026) — Moratória e isenção heterônomas
+> > É prerrogativa das pessoas jurídicas de direito público interno conceder isenções e moratória. À luz do CTN e da CF, a União:
+> >
+> > (A) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, nem pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios.
+> > (B) pode conceder moratória, em caráter individual, mediante despacho de autoridade federal, inclusive quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
+> > (C) não pode conceder moratória de tributos da competência dos Estados, do DF ou dos Municípios, em caráter geral, mesmo quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado, mas pode conceder isenções quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal.
+> > (D) pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-las aos tributos de competência federal, bem como pode conceder moratória, em caráter geral ou individual, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
+> > (E) não pode conceder isenções de tributos da competência dos Estados, do DF ou dos Municípios, mesmo quando concedê-la aos tributos de competência federal, mas pode conceder moratória, em caráter geral, quanto a tributos de competência dos Estados, do DF ou dos Municípios, quando, simultaneamente, concedê-la aos tributos de competência federal e às obrigações de direito privado.
+> >
+> > **Marquei:** B · **Gabarito:** E
+> >
+> > > [!success] Resposta
+> > > **E.** Isenção heterônoma a União **não** pode dar (CF, art. 151, III). Moratória heterônoma ela **pode**, mas só **em caráter geral** e se conceder ao mesmo tempo aos tributos federais e às obrigações de direito privado (CTN, art. 152, I, "b"). A "B" erra ao trocar para caráter **individual**: o individual é por despacho da autoridade, com autorização em lei (art. 152, II), e a via da União sobre tributo alheio é a geral.
+> > >
+> > > **Pegadinha:** a banca alterna "geral/individual" e "isenção/moratória" nas alternativas; só a combinação *sem isenção + moratória geral* fecha.
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:961-966`, `:322`
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
+>
+> > [!question]- 20/09 20:48 · Direito Tributário · IBAM (Fiscal de Tributos, Pref. C. de Macacu 2024) — Parcelamento
+> > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
+> >
+> > (A) pode ser parcelado de forma compulsória se não quitado até a data de seu vencimento
+> > (B) não pode ser objeto de parcelamento o crédito tributário e fiscal que tenha sido denunciado espontaneamente pelo contribuinte
+> > (C) o parcelamento de crédito tributário e fiscal, quando ajuizado, deverá ser isento do pagamento das custas e honorários advocatícios
+> > (D) o pedido de parcelamento do crédito tributário deve ser formulado pelo sujeito passivo da obrigação tributária ou fiscal, somente após a assinatura do Termo de Reconhecimento de Dívida
+> >
+> > **Marquei:** B · **Gabarito:** D
+> >
+> > **Obs.:** O parcelamento depende de requerimento do sujeito passivo, conforme o art. 155-A, caput, do CTN. Embora o CTN não detalhe os procedimentos administrativos, é prática e exigência comum que o contribuinte reconheça formalmente a dívida para obter o parcelamento. Esse reconhecimento é uma condição lógica: só é possível parcelar o que foi reconhecido como devido. Portanto, está alinhada à sistemática do parcelamento.
+> >
+> > > [!success] Resposta
+> > > **D.** É a única que descreve o rito comum: o sujeito passivo **pede** o parcelamento e, para isso, **reconhece o débito** (termo de reconhecimento de dívida, que é confissão). A "A" está errada porque parcelamento não é compulsório: é benefício concedido "na forma e condição estabelecidas em lei específica" (CTN, art. 155-A, caput), a pedido do devedor. A "B" não tem base no CTN: a denúncia espontânea não impede parcelar o débito. A "C" (isenção de custas e honorários) não decorre do CTN.
+> > >
+> > > **Pegadinha:** a "D" é cobrança de prática administrativa, não de literalidade do CTN; a banca prefere a alternativa que ninguém consegue derrubar pela lei.
+> > >
+> > > **Fonte:** (sem fonte confirmada): o art. 155-A do CTN não está no cofre (só o parcelamento do Simples, `MATERIAS/P2 - Direito Tributário.md:2415-2432`) e o Planalto não abriu na checagem. A leitura do art. 155-A vem da anotação do Pedro e da memória do CTN.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo assunto, outro ângulo — a IBAM 2026 Bragança Q35 (gab. C) cobrou o parcelamento como causa de suspensão da exigibilidade (item 4); a IBAM 2026 Guarulhos Q110 (gab. D, preliminar) também, na alternativa correta (parcelamento, isenção e compensação), e a Q87 usou parcelamento e moratória como distrator de exclusão na alternativa (E); este cobra o requerimento e o reconhecimento da dívida · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
+>
+> > [!question]- 20/09 20:50 · Direito Tributário · FCC (AFRE SEFAZ SP 2026, #3846928) — Consulta e art. 161, §2º: juros de mora, garantia e atualização monetária
+> > Independentemente das regras adotadas a respeito de consulta em matéria tributária, por cada uma das pessoas jurídicas de direito público interno brasileiras, o CTN estabelece que, na pendência de consulta sobre o crédito tributário, NÃO:
+> >
+> > (A) incidirá atualização monetária, nem se aplicarão quaisquer medidas de garantia previstas no CTN, ou em leis tributárias, desde a data do protocolo de formulação da consulta até o 30º (trigésimo) dia posterior à data da notificação da resposta ao contribuinte, podendo incidir sobre o crédito tributário, nesse período, apenas juros de mora.
+> > <mark style="background:#affad1">(B) incidirão juros de mora ou penalidade pecuniária, nem se aplicará qualquer medida de garantia prevista no CTN, ou em leis tributárias, desde que a consulta tenha sido formulada dentro do prazo legal para pagamento do crédito tributário.</mark>
+> > (C) incidirá atualização monetária, desde que ela tenha sido formulada antes da lavratura de Auto de Infração e Imposição de Multa (AIIM), podendo ser aplicadas, todavia, a critério do consultor e diante dos fatos narrados pelo consulente, medidas de garantia previstas no CTN, ou em leis tributárias.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) incidirão juros de mora, penalidade pecuniária ou atualização monetária, desde que ela tenha sido formulada antes da ocorrência do fato gerador.</mark>
+> > (E) incidirão juros de mora ou penalidade pecuniária, desde que ela tenha sido formulada antes da lavratura de AIIM, podendo ser aplicadas, todavia, a critério do consultor e diante dos fatos narrados pelo consulente, medidas de garantia previstas no CTN, ou em leis tributárias.
+> >
+> > **Marquei:** 🟥 D (20/09) e depois **de novo** 🟥 D (27/09) · **Gabarito:** 🟩 B
+> > **Obs.:** errei essa questão de novo em 27/09/2026, com a mesma alternativa (D) — não é distração, é lacuna de entendimento real sobre o que o art. 161, §2º afasta. Reforçando a explicação abaixo até fixar.
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">O art. 161, §2º do CTN é uma **suspensão temporária e condicional** dos encargos do caput (juros de mora, penalidade pecuniária e medidas de garantia) — ela só existe **enquanto a consulta estiver pendente de resposta**, e só nasce se a consulta foi **protocolada dentro do prazo legal de pagamento** do tributo.</mark> Não existe exceção para atualização monetária (ela nunca é afastada) nem qualquer regra que vincule o benefício ao momento da lavratura do AIIM ou à ocorrência do fato gerador — esses dois marcos são **inventados pela banca**, não estão no dispositivo.
+> > >
+> > > **A lógica por trás da regra (por que existe o §2º):** o CTN não quer punir o contribuinte que age de boa-fé e tem dúvida genuína sobre como a lei tributária deve ser aplicada ao seu caso. Se ele pergunta à Fazenda **antes de vencer o prazo de pagamento**, é justo que o "relógio" dos encargos moratórios (juros e multa) e das medidas de garantia (ex.: arrolamento de bens, indisponibilidade) fique parado até a Fazenda responder — afinal, o atraso em pagar não é culpa do contribuinte, é o próprio Fisco quem está demorando a esclarecer a dúvida. **A atualização monetária é outra coisa: ela não é punição, é só a reposição do valor da moeda corroído pela inflação** — por isso ela **nunca** para de correr, mesmo com consulta pendente, porque não seria justo o Fisco "perder poder de compra" enquanto espera responder.
+> > >
+> > > **O que o §2º exige, em 3 requisitos cumulativos (decore nessa ordem):**
+> > > 1. **Existir consulta formal** (não é qualquer dúvida verbal, é o instituto formal de consulta tributária).
+> > > 2. **Protocolada dentro do prazo legal de pagamento** do crédito (o marco é sempre esse — nunca "antes do fato gerador", nunca "antes do AIIM").
+> > > 3. **Enquanto ela estiver pendente** (sem resposta definitiva da Fazenda) — respondida a consulta, os encargos voltam a correr normalmente a partir daí.
+> > >
+> > > **O que fica suspenso:** juros de mora + penalidade pecuniária (multa) + medidas de garantia (todas as três, juntas, sem exceção parcial).
+> > > **O que NUNCA para:** atualização monetária (não é encargo, é recomposição de valor).
+> > >
+> > > **Diagnóstico do seu erro (por que a D continua parecendo certa):** a "D" descreve corretamente **o que fica suspenso** (juros, multa e atualização monetária — mas note que ela erra ao incluir a atualização monetária, que nunca é suspensa) e erra só o marco temporal ("antes da ocorrência do fato gerador" em vez de "dentro do prazo legal de pagamento"). O cérebro tende a fixar no "o quê" (juros/multa) e deslizar no "quando" (o marco temporal) porque o enunciado é longo e o marco vem sempre no fim da frase, depois de "desde que". **Treino para não cair de novo:** ao ler qualquer alternativa sobre consulta tributária, ignore tudo antes da palavra "desde que"/"caso" e cheque **só o marco temporal** primeiro — se não for exatamente "dentro do prazo legal para pagamento", já pode eliminar a alternativa, não importa o resto do texto.
+> >
+> > > [!example]- 🧩 Quadro — por que cada alternativa erra
+> > > | Alt. | O que descreve | Erro |
+> > > | --- | --- | --- |
+> > > | **A** | Afasta atualização monetária e garantia; permite só juros de mora; marco = 30 dias após a resposta | Inventa a exclusão da atualização monetária (nunca é afastada) e o prazo de "30 dias após a resposta" não existe no §2º — o benefício vale **enquanto pendente**, não por um prazo fixo depois |
+> > > | **B — correta** | Afasta juros de mora + penalidade + garantia; marco = consulta dentro do prazo legal de pagamento | Bate exatamente com o art. 161, §2º c/c caput |
+> > > | **C** | Afasta atualização monetária; marco = antes do AIIM; garantia "a critério do consultor" | Erra em três pontos: atualização monetária não é afastada, o marco não é o AIIM, e a garantia não fica a critério subjetivo de ninguém — é afastada por lei, ponto |
+> > > | **D — marquei (2x)** | Afasta juros, multa **e atualização monetária**; marco = antes do fato gerador | Erra ao incluir a atualização monetária no que é afastado, e erra o marco (não é o fato gerador, é o prazo de pagamento) |
+> > > | **E** | Afasta juros e multa (sem citar atualização); marco = antes do AIIM; garantia "a critério do consultor" | Marco errado (AIIM em vez de prazo de pagamento) e garantia não é discricionária |
+> > >
+> > > **Padrão que a FCC repete nessa família de questão:** troca o marco temporal por outro evento processual que "soa" plausível (fato gerador, lavratura do AIIM, prazo pós-resposta) e mexe se a garantia/atualização monetária entram ou não na suspensão. **Os dois pontos que decidem a questão são sempre esses dois:** (1) o marco temporal exato e (2) se a atualização monetária está ou não incluída (nunca está).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A "D" (sua marcação nas duas vezes) é a mais traiçoeira porque acerta a "textura" da resposta certa (fala em juros + multa, tom de regra geral) mas erra dois detalhes finos ao mesmo tempo: inclui a atualização monetária (que nunca é excluída) e troca o marco temporal pelo fato gerador. A "E" e a "C" repetem o mesmo truque com o AIIM como marco falso, e ainda inventam que a garantia fica "a critério do consultor" — a lei não dá discricionariedade nenhuma aqui, é afastamento automático por força do §2º.
+> >
+> > > [!tip] 💡 Macete
+> > > **"Consulta a tempo, congela os 3: juros, multa e garantia — mas o relógio da inflação nunca para."** Se a alternativa disser que a atualização monetária some, já está errada. Se o marco não for "dentro do prazo de pagamento", já está errada.
+> >
+> > > [!quote]- 📜 Texto literal — art. 161, caput, §1º e §2º, CTN
+> > > Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
+> > > § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
+> > > <span class="g-cond">§ 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</span>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito Tributário › Pagamento (arts. 158 a 164)]] — já estava grifado (o §2º já vinha em amarelo em `MATERIAS/P2 - Direito Tributário.md:1020`, e a tabela de Pagamento na linha 1041 já resume "não incidem enquanto pendente consulta formal feita dentro do prazo de pagamento"). **Correção:** a fonte anterior (`:997-1000`) apontava para o trecho errado (moratória, art. 155) por engano — a referência certa é `:1016-1020`.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1016-1020` e `:1041` · CTN, art. 161, §2º
+>
+> > [!question]- 20/09 20:51 · Direito Tributário · IBAM (Técnico Fazendário Pref. Caruaru 2023, #3093908) — Interrupção da prescrição
+> > A prescrição se interrompe pelo:
+> >
+> > (A) depósito integral do tributo devido
+> > (B) protesto judicial
+> > (C) parcelamento
+> > (D) mandado de segurança
+> >
+> > **Marquei:** B · **Gabarito:** B (acertou)
+> >
+> > **Obs.:** a questão gerou dúvida no pessoal do TEC e nem o professor respondeu.
+> >
+> > > [!success] Resposta
+> > > **B.** É hipótese literal de interrupção (CTN, art. 174, parágrafo único, II). Depósito integral e mandado de segurança (com liminar) **suspendem a exigibilidade** (art. 151), que é outra figura; não são causas de interrupção.
+> > >
+> > > **Por que gerou dúvida:** o **parcelamento** também suspende a exigibilidade (art. 151, VI), mas o pedido de parcelamento costuma ser tratado pela jurisprudência do STJ como ato inequívoco de reconhecimento do débito (art. 174, IV), o que **interrompe** a prescrição. Por isso a "C" pode parecer certa; a banca ficou com a hipótese expressa, a "B".
+> > >
+> > > **Atenção à vigência:** a LC 208/2024 passou o inciso II para "protesto judicial **ou extrajudicial**". Em prova de 2023 vale a redação antiga (só judicial), por isso a "B" fechava; hoje o extrajudicial também interrompe. Ver `MATERIAS/P2 - Direito Tributário.md:1132`.
+> > >
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1144-1149`, `:929` · (sem fonte confirmada) a parte do STJ e a redação vigente do inciso II, por falta de acesso ao Planalto.
+> >
+> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo dispositivo, outro ângulo — a IBAM 2026 São Vicente Q60 (gab. A, incorreta) cobrou o art. 174 do CTN pelo lado inverso: a inscrição em dívida ativa não interrompe a prescrição tributária (a suspensão de 180 dias da LEF vale só para a não tributária); a IBAM 2026 Guarulhos Q87 (gab. C, preliminar) cobrou o art. 174 pela prescrição da ação de cobrança como causa de extinção do crédito (art. 156, V), sem tratar das causas de interrupção; este cobra o protesto como causa de interrupção · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
