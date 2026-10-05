@@ -1,10 +1,10 @@
 ---
-materia: P1 - Auditoria
+materia: P2 - CASP
 tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Auditoria]]
+# 🤖 Resumos Claude: [[P2 - CASP]]
 
 ## 💭 Dúvidas respondidas
 

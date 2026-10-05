@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Micro e Finanças Públicas]]
+# 🤖 Resumos Claude: [[P1 - Micro e Finanças Públicas]]
 
 ## 💭 Dúvidas respondidas
 

@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Macro Economia]]
+# 🤖 Resumos Claude: [[P1 - Macro Economia]]
 
 ## 💭 Dúvidas respondidas
 

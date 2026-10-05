@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Direito Financeiro]]
+# 🤖 Resumos Claude: [[P1 - Direito Financeiro]]
 
 ## 💭 Dúvidas respondidas
 
@@ -48,6 +48,6 @@ tags:
 > > Pedro, no seu último caderno, você errou questões de LDO porque a frase começava com conceitos fáceis e enfiava uma pegadinha de processo legislativo no final. Quando ler questões de orçamento, **sublinhe as siglas (PPA, LDO, LOA)** e force o seu cérebro a fazer o "check" contra a função de cada personagem da boate. Se falarem de reajuste de servidor (STF RE 905.357), lembre-se: exige **LOA (orçamento) E LDO (autorização)** de forma cumulativa!
 > 
 > > [!info]- 🔗 Na matéria / Diagnóstico
-> > **Vínculos:** [[MATERIAS/P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] | [[Gemini - P1 - Direito Financeiro]]
+> > **Vínculos:** [[MATERIAS/P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] | [[Claude - P1 - Direito Financeiro]]
 > > **Diagnóstico do Cofre:** Regular. A nota original trazia conceitos soltos sem o cruzamento analítico de competências, o que levou a erros consecutivos de troca literal de dispositivos do art. 165, § 1º, CF.
 > > **Recomendação de Melhoria:** Substituir o texto corrido antigo por este Quadro de Confronto direto e usar a mnemônica da Boate como checklist rápido de revisão pré-bateria.

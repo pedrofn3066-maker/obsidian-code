@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Direito Constitucional]]
+# 🤖 Resumos Claude: [[P1 - Direito Constitucional]]
 
 ## 💭 Dúvidas respondidas
 

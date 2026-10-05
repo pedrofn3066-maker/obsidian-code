@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Raciocínio Lógico]]
+# 🤖 Resumos Claude: [[P1 - Raciocínio Lógico]]
 
 ## 💭 Dúvidas respondidas
 

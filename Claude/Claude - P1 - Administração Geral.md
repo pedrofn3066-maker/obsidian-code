@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Administração Geral]]
+# 🤖 Resumos Claude: [[P1 - Administração Geral]]
 
 ## 💭 Dúvidas respondidas
 

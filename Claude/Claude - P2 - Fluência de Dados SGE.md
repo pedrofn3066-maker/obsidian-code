@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P2 - Fluência de Dados SGE]]
+# 🤖 Resumos Claude: [[P2 - Fluência de Dados SGE]]
 
 ## 💭 Dúvidas respondidas
 

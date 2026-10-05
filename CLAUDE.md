@@ -20,6 +20,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 | `Questoes/Capturas.md` | Caixa de entrada de anotações rápidas, esvaziada pelo `/triar-inbox`. |
 | `Questoes/Provas/` | Provas antigas resolvidas. |
 | `LTM ISS SANTOS/` | Tudo do ISS Santos (LOM, tributário municipal, erros próprios). |
+| `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
 | `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |
 | `TEMPLATE/` | Modelos de nota. |
 | `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis e wiki gerada (esquema em `WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
@@ -30,7 +31,7 @@ Em `.claude/skills/` e `.claude/commands/`:
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
-- `/tutor` — explicação com mnemônicas, usando `==marcações de flashcard==`.
+- `/tutor` — explicação com humor, Palácio da Memória e `==termo crucial==` (cloze do plugin de flashcards, diferente dos blocos ```` ```flashcard ```` do `/treino`). Nasceu para o Gemini e agora é compartilhado: os dois agentes usam o mesmo arquivo. Ao final pergunta se deve salvar em `Claude/Claude - <Matéria>.md` (callouts colapsáveis) e registrar em `Claude/Claude - Controle de Estudos Diários.md`. Só grava depois do "sim" do Pedro.
 - `/tec-erros` — JSON de erradas do TEC → entradas em `Erradas/ERRO <matéria>.md`.
 - `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.

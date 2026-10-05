@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Língua Portuguesa]]
+# 🤖 Resumos Claude: [[P1 - Língua Portuguesa]]
 
 ## 💭 Dúvidas respondidas
 

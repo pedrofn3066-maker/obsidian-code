@@ -1,10 +1,10 @@
 ---
-materia: P1 - Penal
+materia: P1 - Auditoria
 tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Penal]]
+# 🤖 Resumos Claude: [[P1 - Auditoria]]
 
 ## 💭 Dúvidas respondidas
 

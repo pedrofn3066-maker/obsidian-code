@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P2 - Finanças Públicas]]
+# 🤖 Resumos Claude: [[P2 - Finanças Públicas]]
 
 ## 💭 Dúvidas respondidas
 

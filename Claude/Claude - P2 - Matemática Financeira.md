@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P2 - Matemática Financeira]]
+# 🤖 Resumos Claude: [[P2 - Matemática Financeira]]
 
 ## 💭 Dúvidas respondidas
 

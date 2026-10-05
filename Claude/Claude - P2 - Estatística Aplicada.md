@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P2 - Estatística Aplicada]]
+# 🤖 Resumos Claude: [[P2 - Estatística Aplicada]]
 
 ## 💭 Dúvidas respondidas
 

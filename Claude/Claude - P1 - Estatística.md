@@ -4,7 +4,7 @@ tipo: gemini-resumos
 tags:
 ---
 
-# 🤖 Resumos Gemini: [[P1 - Estatística]]
+# 🤖 Resumos Claude: [[P1 - Estatística]]
 
 ## 💭 Dúvidas respondidas
 
