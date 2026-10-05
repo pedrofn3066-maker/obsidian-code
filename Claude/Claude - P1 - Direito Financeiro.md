@@ -12,44 +12,57 @@ tags:
 
 > [!question]- 04/10/2026 · P1 - Direito Financeiro · PPA x LDO x LOA (Funções e Diferenças)
 > **Pergunta:** entender melhor as diferenças entre PPA, LDO e LOA
-> 
+>
 > **Explicação do Tutor:**
-> Pedro, dominar a trindade orçamentária sem decoreba é simples se você enxergar a engrenagem fiscal de forma integrada. Menos texto verbal, mais impacto cognitivo! Expanda os blocos abaixo para estudar cada dimensão do tema:
-> 
+> Três leis, três prazos: o ==PPA== planeja <span class="g-num">4 anos</span>, a ==LDO== orienta e a ==LOA== executa, as duas por <span class="g-prazo">1 ano</span>. O que a banca troca é **quem carrega o quê**: <mark style="background:#fff88f">diretrizes, objetivos e metas (DOM) são do PPA</mark> (art. 165, §1º, CF); as metas e prioridades, as diretrizes de política fiscal e as <span class="g-cond">metas anuais de resultado nominal e primário</span> são da LDO (art. 165, §2º, CF; Anexo de Metas Fiscais, art. 4º, §1º, LRF). A LOA só estima a receita e fixa a despesa, nos <span class="g-num">três</span> orçamentos (fiscal, de investimento e da seguridade social, art. 165, §5º). O nome "Lei de **Diretrizes** Orçamentárias" é a isca clássica: parece plano de médio prazo, mas é anual.
+>
 > > [!example]- 📊 Quadro de Confronto: PPA vs LDO vs LOA
-> > | Critério | ==PPA (Plano Plurianual)== | ==LDO (Diretrizes Orçamentárias)== | ==LOA (Orçamentária Anual)== |
+> > | Critério | ==PPA== | ==LDO== | ==LOA== |
 > > | :--- | :--- | :--- | :--- |
-> > | **Função Central** | Planejamento de médio prazo. | Ponte de ligação. Define metas fiscais. | Execução prática. Dinheiro na mesa. |
-> > | **Mantra/Sigla** | **DOM** (==Diretrizes, Objetivos e Metas==) | ==Metas, prioridades== e regras fiscais. | ==Estima receita e fixa despesa==. |
-> > | **Vigência** | ==4 anos== (inicia no 2º ano do mandato). | ==Anual== (orienta a LOA). | ==Anual== (ano civil: 01/01 a 31/12). |
-> > | **Conteúdo Chave** | Despesas de capital e programas contínuos. | ==Anexo de Metas Fiscais (AMF)==. | Três orçamentos (==Fiscal, Seguridade e Estatais==). |
-> 
+> > | **Função** | Planejamento de médio prazo | Ponte entre o PPA e a LOA | Execução: estima receita e fixa despesa |
+> > | **Vigência** | 4 anos (do 2º ano do mandato ao fim do 1º exercício do mandato seguinte) | 1 ano, mas o Anexo de Metas Fiscais olha o exercício **e os dois seguintes** | 1 ano (o exercício financeiro) |
+> > | **Sigla** | **DOM**: Diretrizes, Objetivos e Metas | **MP**: Metas e Prioridades | 3 orçamentos: fiscal, investimento, seguridade |
+> > | **Conteúdo-chave** | Despesas de capital, as delas decorrentes e programas de duração continuada, de forma regionalizada | Metas fiscais (resultado nominal e primário), orientação da LOA, alterações na legislação tributária | Receita estimada e despesa fixada; sem dispositivo estranho (Exclusividade, art. 165, §8º) |
+> > | **Base** | art. 165, §1º, CF | art. 165, §2º, CF · art. 4º, §1º, LRF | art. 165, §5º a §8º, CF |
+>
 > > [!todo]- 🌿 Mapa Conceitual: O Ciclo do Dinheiro
-> > * 🗺️ **PPA (Visão de Médio Prazo)** ➔ Planeja as grandes obras (despesas de capital).
-> >   * ➔ 🚦 **LDO (O Filtro Anual)** ➔ Restringe e orienta.
-> >     * ➔ Define as metas fiscais de resultado nominal e primário (AMF).
-> >     * ➔ Autoriza reajustes de pessoal (requisito cumulativo com a LOA).
-> >     * ➔ Rege alterações na legislação tributária.
-> >     * ➔ 💸 **LOA (A Execução)** ➔ Executa dividida em 3 pistas:
-> >       * ➔ Fiscal (Administração Geral).
-> >       * ➔ Seguridade Social (Saúde, Previdência e Assistência).
-> >       * ➔ Investimento de Estatais (Estatais independentes).
-> 
+> > * 🗺️ **PPA** (4 anos) ➔ DOM, regionalizado
+> >   * ➔ Despesas de capital + as delas decorrentes + programas de duração continuada
+> >   * ➔ Investimento que passa de um exercício precisa estar no PPA (art. 167, §1º, CF)
+> >   * ➔ 🚦 **LDO** (1 ano) ➔ MP + política fiscal
+> >     * ➔ Anexo de Metas Fiscais: resultado nominal e primário, exercício e dois seguintes
+> >     * ➔ Orienta a LOA e dispõe sobre alterações na legislação tributária
+> >     * ➔ 💸 **LOA** (1 ano) ➔ estima a receita e fixa a despesa
+> >       * ➔ Fiscal · Investimento · Seguridade Social
+> >       * ➔ Emenda ao PLOA: compatível com **PPA e LDO** (art. 166, §3º, I)
+> >       * ➔ Revisão geral anual: dotação na LOA **e** previsão na LDO (STF, RE 905.357)
+>
 > > [!success]- ✅ Palácio da Memória / Mnemônica
 > > **Boate "Orçamento Sem Limites"**
-> > * **Na Entrada (O PPA - Promoter Visionário):** Um promoter magro de óculos escuros, flutuando em uma nuvem. Segura um neon escrito **DOM** (==Diretrizes, Objetivos, Metas==) e grita: *"Em 4 anos, a boate terá filial em Marte!"* Ele não tem dinheiro hoje, só ideias de médio prazo.
-> > * **Na Chapelaria (A LDO - Segurança "Chatoboy"):** Um segurança gigante com uma prancheta de **Regras da LDO**. Ele calcula as ==metas anuais de resultado primário e nominal== de cada cliente e avisa: *"Só entra na pista se a regra fiscal permitir e orientar a entrada!"* Na parede há uma placa: *"Mudamos regras tributárias na entrada!"*
-> > * **Na Pista de Dança (A LOA - Barman Louco e as Três Pistas):** O barman joga dinheiro físico na pista de dança dividida em 3 ambientes: ==Fiscal== (infraestrutura geral), ==Seguridade Social== (vovôs de jaleco com enfermeiras servindo energético) e o ==Investimento das Estatais== (camarote VIP das estatais ricas jogando notas pro alto).
-> 
+> > * **Na Entrada (PPA, o Promoter Visionário):** flutua numa nuvem segurando um neon **DOM** (==Diretrizes, Objetivos, Metas==) e grita: *"Em 4 anos temos filial em Marte!"* Só tem ideia, nenhum dinheiro na mão.
+> > * **Na Chapelaria (LDO, o Segurança Chatoboy):** prancheta com **MP** (==Metas e Prioridades==). Calcula a meta de resultado ==nominal e primário== de cada cliente, para este ano e os dois seguintes, e avisa: *"Só entra na pista se a regra fiscal deixar!"* Na parede, uma placa: *"Mudou o imposto? Fala comigo."*
+> > * **Na Pista (LOA, o Barman Louco):** joga dinheiro na pista dividida em 3 ambientes: ==Fiscal== (infraestrutura), ==Seguridade Social== (vovôs de jaleco servindo energético) e ==Investimento== (camarote VIP das estatais jogando notas pro alto). O barman só distribui; quem calculou a meta foi o segurança.
+>
 > > [!warning]- ⚠️ Pegadinha da Banca
-> > As bancas adoram duas sacanagens clássicas:
-> > 1. Colocar as "metas anuais de resultado nominal e primário" na LOA. Lembre-se: metas de resultado são do **Anexo de Metas Fiscais (AMF) da LDO** (art. 4º, § 1º da LRF). O segurança da chapelaria (LDO) calcula a meta, o barman (LOA) só distribui.
-> > 2. Dizer que emendas parlamentares ao PLOA só precisam ser compatíveis com o PPA. A CF exige compatibilidade cumulativa com o **PPA e com a LDO** (Art. 166, § 3º, I, CF).
-> 
+> > 1. **"Diretrizes" no nome da LDO.** Você marcou LDO para a definição literal do PPA (art. 165, §1º) duas vezes seguidas em 16/09. LDO é anual; o plano de médio prazo é o PPA.
+> > 2. **Meta de resultado na LOA ou no PPA.** As metas anuais de resultado nominal e primário estão no Anexo de Metas Fiscais da LDO. Você marcou LOA em 01/10.
+> > 3. **Emenda "compatível só com o PPA".** O art. 166, §3º, I exige compatibilidade com o PPA **e com a LDO**; e os recursos só podem vir de **anulação de despesa**, nunca de "despesas adicionais".
+> > 4. **"Somente a LOA" ou "somente a LDO" para reajuste de servidor.** A tese do STF é **cumulativa**: dotação na LOA e previsão na LDO.
+>
 > > [!quote]- 🧠 Dica de Comportamento
-> > Pedro, no seu último caderno, você errou questões de LDO porque a frase começava com conceitos fáceis e enfiava uma pegadinha de processo legislativo no final. Quando ler questões de orçamento, **sublinhe as siglas (PPA, LDO, LOA)** e force o seu cérebro a fazer o "check" contra a função de cada personagem da boate. Se falarem de reajuste de servidor (STF RE 905.357), lembre-se: exige **LOA (orçamento) E LDO (autorização)** de forma cumulativa!
-> 
+> > Seis erros neste tema no `ERRO DIREITO FINANCEIRO`: quatro no caderno C01 (16/09: PPA × LDO duas vezes, processo legislativo, revisão geral anual) e dois no C04 AFO (01/10: metas da LDO e emendas ao PLOA). O padrão é trocar uma sigla pela outra, ou aceitar alternativa com "somente"/"só". Ao ler a questão, sublinhe as siglas e a palavra restritiva, e confira cada uma contra o personagem da boate.
+>
+> > [!quote]- 📜 Texto literal — art. 165, §§1º e 2º, CF
+> > § 1º A lei que instituir o <mark style="background:#fff88f">plano plurianual</mark> estabelecerá, <span class="g-cond">de forma regionalizada</span>, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
+> >
+> > § 2º A <mark style="background:#fff88f">lei de diretrizes orçamentárias</mark> compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento.
+>
 > > [!info]- 🔗 Na matéria / Diagnóstico
-> > **Vínculos:** [[MATERIAS/P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] | [[Claude - P1 - Direito Financeiro]]
-> > **Diagnóstico do Cofre:** Regular. A nota original trazia conceitos soltos sem o cruzamento analítico de competências, o que levou a erros consecutivos de troca literal de dispositivos do art. 165, § 1º, CF.
-> > **Recomendação de Melhoria:** Substituir o texto corrido antigo por este Quadro de Confronto direto e usar a mnemônica da Boate como checklist rápido de revisão pré-bateria.
+> > **Onde está:** [[P1 - Direito Financeiro#PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)]] (`MATERIAS/P1 - Direito Financeiro.md:332`), [[P1 - Direito Financeiro#LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964)]] (`:356`), [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] (`:376`) · não grifado agora
+> > **Peso:** 12,3% VINTEUM (Instrumentos Orçamentários) · dom 0; trackers PPA 2,5, LDO 2,5, LOA 2,7
+> > **Seus erros:** [[ERRO DIREITO FINANCEIRO#💭 Dúvidas respondidas]] · 6 erros, 16/09 (C01) e 01/10 (C04 AFO)
+> > **Provas:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q59]] (LDO, riscos fiscais), [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q58]] e [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q44]] (emendas) · citadas nas anotações da matéria; `provas-recorrencia.py` não retornou contagem
+> > **Vizinhas:** [[P1 - Direito Financeiro#- Emendas]], [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]], [[P1 - Direito Financeiro#- Ciclo orçamentário]]
+> > **Diagnóstico do cofre:** parcial. O heading da LDO (`:356`) só traz o Anexo de Riscos Fiscais; o Anexo de Metas Fiscais está na LRF (`:1029`). O art. 165, §§1º-2º literal e a tese do RE 905.357 não estão em `MATERIAS/`, só nos cadernos de erro.
+> > **Recomendação:** trazer o art. 165, §§1º-2º, o art. 166, §3º, I e a tese da revisão geral anual para os headings de PPA/LDO; quem escreve é `/triar-inbox` ou `/absorver-pdf`. A vigência do PPA (2º ano do mandato ao 1º exercício do seguinte) veio do comentário do TEC registrado em 16/09; não conferi no texto constitucional/ADCT nesta resposta.
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:332,356,376,1029` · `Erradas/ERRO DIREITO FINANCEIRO.md` (entradas de 16/09 e 01/10) · (sem fonte oficial lida agora)

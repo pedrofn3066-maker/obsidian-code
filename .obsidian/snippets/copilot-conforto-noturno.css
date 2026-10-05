@@ -1,0 +1,21 @@
+/* Copilot — modo noturno âmbar (menos luz azul para estudar à noite).
+   Ligue JUNTO com "copilot-conforto": este arquivo só troca as cores.
+   Vale para claro e escuro, só nas abas do Copilot. Para sair do modo noturno, desligue este snippet. */
+
+body .workspace-leaf-content[data-type="copilot-chat-view"],
+body .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+body .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+body .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #2a2219;
+  --cc-bg-2: #332a1f;
+  --cc-bg-3: #3d3326;
+  --cc-border: #54463a;
+  --cc-text: #ead9bd;
+  --cc-muted: #bba68a;
+  --cc-accent: #e0a458;
+  --cc-strong: #fff1d6;
+  --cc-link: #e0a458;
+  --cc-link-soft: #5a4630;
+  --background-modifier-hover: var(--cc-bg-3);
+  --text-faint: #8f7c64;
+}

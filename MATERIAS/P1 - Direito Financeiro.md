@@ -332,6 +332,13 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 ### PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)
 - [ ] status [dom:: 2.5] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1464?indice=1&materia=4226)
+
+> [!quote]- Texto literal: art. 165, §1º, CF (erro 16/09, caderno C01)
+> § 1º A lei que instituir o <mark style="background:#fff88f">plano plurianual</mark> estabelecerá, <span class="g-cond">de forma regionalizada</span>, as diretrizes, objetivos e metas da administração pública federal para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada.
+
+> [!warning]- Pendência de autoria: vigência do PPA
+> O comentário do TEC registrado em 16/09 diz que o PPA vale <span class="g-num">4 anos</span>, do segundo ano de um mandato até o encerramento do primeiro exercício financeiro do mandato seguinte. Sem fonte oficial lida: conferir no texto constitucional/ADCT antes de tratar como lastro.
+
 **Diretrizes:** são as normas e orientações de caráter geral/amplo e estratégico para o Governo, utilizadas para que os objetivos delineados sejam alcançados. Por exemplo, o desenvolvimento sustentável, a valorização cultural ou a melhoria contínua da qualidade dos serviços públicos podem ser considerados diretrizes para o PPA;
 
 **Objetivos:** representam as escolhas de políticas públicas que permitem atingir os resultados pretendidos; em outras palavras, refletem os propósitos do Governo (o que deve ser feito) para o período correspondente do PPA, em consonância com as diretrizes traçadas;
@@ -357,6 +364,19 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 - [ ] status [dom:: 2.5] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1465?indice=1&materia=4226)
 
+> [!quote]- Texto literal: art. 165, §2º, CF (erro 16/09, caderno C01)
+> § 2º A <mark style="background:#fff88f">lei de diretrizes orçamentárias</mark> compreenderá as metas e prioridades da administração pública federal, estabelecerá as diretrizes de política fiscal e respectivas metas, em consonância com trajetória sustentável da dívida pública, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento.
+
+**Revisão geral anual (art. 37, X, CF):** depende, <mark style="background:#fff88f">cumulativamente</mark>, de dotação na LOA e de previsão na LDO (STF, RE 905.357; erro 16/09, caderno C01).
+
+> [!quote]- Texto literal: STF, RE 905.357 (tese, citada no comentário do TEC; sem fonte oficial lida)
+> "A revisão geral anual da remuneração dos servidores públicos depende, cumulativamente, de dotação na Lei Orçamentária Anual e de previsão na Lei de Diretrizes Orçamentárias."
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o Anexo de Metas Fiscais da LDO (art. 4º, §1º, LRF), com as metas de resultado nominal e primário, está nesse heading.
+> - [[P1 - Direito Financeiro#- Emendas]]: emenda ao PLOA exige compatibilidade com o PPA **e** a LDO (art. 166, §3º, I, na seção da LOA, abaixo); errou em 01/10.
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o art. 37, X, tem a mesma tese da revisão geral anual.
+
 **Anexo de Riscos Fiscais (LDO):**
 **Inclui:**
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">passivos contingentes</mark>
@@ -379,6 +399,7 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
 § 3º As emendas ao projeto de lei do orçamento anual ou aos projetos que o modifiquem somente podem ser aprovadas caso:
+I - sejam compatíveis com o plano plurianual <mark style="background:#fff88f">e com a lei de diretrizes orçamentárias</mark>;
 II - indiquem os recursos necessários, **admitidos apenas os provenientes de <mark style="background:#fff88f">anulação de despesa</mark>**, excluídas as que incidam sobre:
 a) dotações para pessoal e seus encargos;
 b) serviço da dívida;
@@ -1220,6 +1241,7 @@ Repartição do limite global (art. 20), em % da RCL:
 - Art. 23: ultrapassado o limite do art. 20, o excedente é eliminado **nos dois quadrimestres seguintes**, sendo <mark>pelo menos 1/3 no primeiro</mark>, com as providências dos §§3º e 4º do art. 169 da CF. §1º: a redução de cargos e funções pode ser por extinção ou por diminuição dos valores atribuídos. §2º: é facultada a redução temporária de jornada, com adequação dos vencimentos.
 - §3º: se a redução não vier no prazo, e **enquanto durar o excesso**, o Poder ou órgão **não pode** (I) receber transferências voluntárias, (II) obter garantia de outro ente, (III) contratar operações de crédito (exceto para pagar dívida mobiliária e para reduzir despesa com pessoal). §4º: as restrições valem **de imediato** se o excesso ocorrer no **1º quadrimestre do último ano do mandato**.
 - §5º: as restrições do §3º **não se aplicam** ao Município em caso de queda de receita real superior a **10%** em relação ao quadrimestre correspondente do ano anterior, por (I) diminuição do FPM decorrente de isenções da União e (II) diminuição de royalties e participações especiais. §6º: isso só vale se a despesa total com pessoal do quadrimestre não ultrapassar o limite do art. 19, considerada a RCL do mesmo quadrimestre do ano anterior atualizada monetariamente.
+- **Revisão geral anual (art. 37, X, CF):** depende, <mark style="background:#fff88f">cumulativamente</mark>, de dotação na LOA e de previsão na LDO (STF, RE 905.357, tese citada no comentário do TEC; erro 16/09, caderno C01). Ponte: o art. 22, p.ú., I, acima ressalva a revisão geral do art. 37, X, da vedação dos 95%.
 
 | Faixa | O que acontece | Base |
 | --- | --- | --- |

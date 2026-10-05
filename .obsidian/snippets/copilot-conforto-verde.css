@@ -1,0 +1,34 @@
+/* Copilot — variante verde-sálvia acinzentada (bem dessaturada, para leitura longa).
+   Ligue JUNTO com "copilot-conforto"; este arquivo só troca as cores de fundo.
+   Para voltar ao azul, desligue este snippet.
+   Use um OU outro: verde e noturno não foram feitos para ficarem ligados ao mesmo tempo.
+   Mais cinza = menos vivo: para suavizar ainda mais, aproxime os valores de --cc-bg* do cinza (R=G=B). */
+
+body .workspace-leaf-content[data-type="copilot-chat-view"],
+body .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+body .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+body .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #f5f8f6;
+  --cc-bg-2: #edf2ef;
+  --cc-bg-3: #e1e9e4;
+  --cc-border: #d6dfd9;
+  --cc-text: #2b3631;
+  --cc-muted: #5d6f65;
+  --cc-accent: #5a8a73;
+  --cc-strong: #1f3a2d;
+  --text-faint: #93a39a;
+}
+
+body.theme-dark .workspace-leaf-content[data-type="copilot-chat-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #1f2623;
+  --cc-bg-2: #262f2b;
+  --cc-bg-3: #2f3a35;
+  --cc-border: #3d4b44;
+  --cc-text: #d4ded8;
+  --cc-muted: #9bb0a5;
+  --cc-accent: #8fc3a9;
+  --cc-strong: #eef6f1;
+}

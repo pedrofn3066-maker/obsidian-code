@@ -1,0 +1,38 @@
+/* Copilot — variante creme (amarelado bem de leve, tipo papel).
+   Ligue JUNTO com "copilot-conforto"; este arquivo só troca as cores de fundo e de texto.
+   O negrito e os links ficam verde-floresta (o violeta do copilot-conforto só vale nas outras variantes). Para voltar ao azul, desligue este snippet.
+   Use um OU outro: creme, verde e noturno não foram feitos para ficarem ligados ao mesmo tempo.
+   Para mais amarelo, suba o R e o G e baixe o B de --cc-bg (ex.: #faf7ec). */
+
+body .workspace-leaf-content[data-type="copilot-chat-view"],
+body .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+body .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+body .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #faf8f1;
+  --cc-bg-2: #f4f2e8;
+  --cc-bg-3: #ece8d9;
+  --cc-border: #e3dfcf;
+  --cc-text: #35332b;
+  --cc-muted: #6a644f;
+  --text-faint: #a39d88;
+  /* destaque verde-floresta (troca o violeta só nesta variante).
+     Vinho, se quiser voltar: strong #6e2433, link #8a3342, soft #f0d9d6 (escuro: #f2cdd3, #e59aa8, #5a2f38) */
+  --cc-strong: #0a5c32;
+  --cc-link: #0f7a42;
+  --cc-link-soft: #cdeed6;
+}
+
+body.theme-dark .workspace-leaf-content[data-type="copilot-chat-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+body.theme-dark .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #26241d;
+  --cc-bg-2: #2e2b23;
+  --cc-bg-3: #38342a;
+  --cc-border: #4a4538;
+  --cc-text: #e3ddcc;
+  --cc-muted: #b0a78f;
+  --cc-strong: #9af0bd;
+  --cc-link: #5fe39a;
+  --cc-link-soft: #1f5a3a;
+}

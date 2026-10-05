@@ -1648,6 +1648,12 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes [...], o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;
 > XXII - as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.
 
+> [!quote]- Texto literal: STF, RE 905.357, revisão geral anual (art. 37, X) (tese citada no comentário do TEC; sem fonte oficial lida)
+> "A revisão geral anual da remuneração dos servidores públicos depende, cumulativamente, de dotação na Lei Orçamentária Anual e de previsão na Lei de Diretrizes Orçamentárias."
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 22, p.ú., I, da LRF ressalva a revisão geral do art. 37, X, da vedação dos 95%; a tese também está nas seções da LDO e de despesa com pessoal.
+
 **Incisos que o callout acima não traz** *(CF/88 EC 139, p. 34–35)*
 - **I:** cargos, empregos e funções públicas acessíveis aos brasileiros que preencham os requisitos legais e, na forma da lei, aos estrangeiros. **II:** a investidura depende de <mark>aprovação prévia em concurso público</mark>, de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo, ressalvadas as nomeações para <mark>cargo em comissão declarado em lei de livre nomeação e exoneração</mark>.
 - **V:** as <mark>funções de confiança</mark> são exercidas exclusivamente por servidores ocupantes de cargo efetivo; os <mark>cargos em comissão</mark> são preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei; ambos só para <mark>direção, chefia e assessoramento</mark>.

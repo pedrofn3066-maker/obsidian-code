@@ -1797,7 +1797,7 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 # LC 227/26 . Comitê Gestor do IBS (CGIBS)
 
 ## Instituição e natureza jurídica do CGIBS (art. 1º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 5] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo I (Disposições Gerais), art. 1º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7.
 
@@ -1814,7 +1814,7 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
@@ -1874,7 +1874,7 @@ Entre os demais parágrafos: § 3º — controle centralizado das inscrições e
 ---
 
 ## Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fiscalização e a Cobrança Compartilhadas e Coordenadas do IBS), arts. 3º a 6º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.19-24.
 
@@ -1899,7 +1899,7 @@ Art. 6º: as regras dos arts. 3º a 5º aplicam-se também aos créditos do IBS 
 ---
 
 ## Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), art. 7º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.24-28.
 
@@ -1929,7 +1929,7 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 ---
 
 ## Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
 
@@ -1947,13 +1947,15 @@ Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório c
 > **O passo a passo:** (1) CNM organiza a eleição dos 14 membros por voto igual (1 Município = 1 voto); (2) FNP organiza a eleição dos 13 membros por voto ponderado pela população; (3) em cada eleição, chapas (mín. 2) disputam mais de 50% dos votos válidos, com 2º turno se ninguém atingir esse percentual; (4) se a chapa vencedora não atingir o piso de representatividade, reabre-se a eleição para a outra associação também apresentar chapa.
 > **O erro clássico:** trocar o critério do piso entre as duas eleições — <mark>30% dos Municípios</mark> é o piso da eleição da CNM (voto igual); <mark>30% da população</mark> é o piso da eleição da FNP (voto ponderado) — não são intercambiáveis.
 
+*Chapa = lista fechada de candidatos que concorre em bloco. <mark>CNM</mark> = Confederação Nacional de Municípios (<span class="g-num">14</span> titulares, voto igual); <mark>FNP</mark> = Frente Nacional de Prefeitas e Prefeitos (<span class="g-num">13</span> titulares, voto ponderado pela população). Cada titular tem <span class="g-num">2 suplentes</span> de Municípios distintos (§ 5º, II). <span class="g-cond">O DF não vota</span> nessa eleição (§ 8º).* — LC 227/2026, art. 8º, §§ 5º a 8º (PDF p. 30–31)
+
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA#CEBRASPE]] — erro já registrado: a exigência de "notórios conhecimentos de administração tributária" (art. 9º, caput) vale para a composição do Conselho Superior como um todo, não é uma exigência isolada do cargo de Presidente.
 
 ---
 
 ## Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.36-38.
 
@@ -1969,7 +1971,7 @@ Art. 11 lista 22 competências do Conselho Superior — destaque para: eleger/de
 ---
 
 ## Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.39-42.
 
@@ -1997,7 +1999,7 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 ---
 
 ## Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
 
@@ -2018,7 +2020,7 @@ Art. 20: competências da Assessoria — planejar/coordenar/supervisionar progra
 ---
 
 ## Corregedoria do CGIBS (arts. 21 e 22)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.44-45.
 

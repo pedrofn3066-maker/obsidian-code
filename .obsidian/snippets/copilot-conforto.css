@@ -1,0 +1,173 @@
+/* Copilot — conforto visual (azul-gelo suave, acento índigo discreto).
+   Vale só para as abas do Copilot; o resto do vault não muda.
+   Ajuste apenas as variáveis abaixo. Para desfazer, desligue o snippet.
+   Opcionais: "copilot-conforto-verde" (verde-sálvia no lugar do azul)
+              "copilot-conforto-noturno" (âmbar para estudar à noite). */
+
+.workspace-leaf-content[data-type="copilot-chat-view"],
+.workspace-leaf-content[data-type="copilot-agent-chat-view"],
+.workspace-leaf-content[data-type="copilot-plan-preview-view"],
+.workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  /* paleta clara: azul-gelo com 20% menos saturação, perto do branco */
+  --cc-bg: #f7f9fd;
+  --cc-bg-2: #eff3fa;
+  --cc-bg-3: #e5ebf5;
+  --cc-border: #dae2ee;
+  --cc-text: #2c3a4b;
+  --cc-muted: #5a6c83;
+  --cc-accent: #3f6fa8;
+  --cc-strong: #4b2a85;   /* negrito: roxo profundo, mais escuro que o texto */
+
+  /* acento violeta, fora do dourado e do teal do vault (topázio): links, seleção, citações */
+  --cc-link: #5f3a9c;
+  --cc-link-soft: #e4daf5;
+
+  /* leitura */
+  --cc-font: "Charter", "Iowan Old Style", "Georgia", "Times New Roman", serif;
+  --cc-font-size: 15.5px;
+  --cc-line-height: 1.7;
+  --cc-max-width: 72ch;
+  --cc-font-weight: 500;   /* 400 = normal, 500 = médio, 600 = semi-negrito */
+  --cc-stroke: 0.2px;      /* engrossa o traço em qualquer fonte; 0 desliga */
+
+  /* foco: opacidade das mensagens antigas (1 = sem esmaecer) */
+  --cc-old-opacity: 0.68;
+
+  --background-primary: var(--cc-bg);
+  --background-primary-alt: var(--cc-bg-2);
+  --background-secondary: var(--cc-bg-2);
+  --background-secondary-alt: var(--cc-bg-3);
+  --background-modifier-border: var(--cc-border);
+  --background-modifier-hover: var(--cc-bg-3);
+  --text-normal: var(--cc-text);
+  --text-muted: var(--cc-muted);
+  --text-faint: #8fa0b5;
+  --interactive-accent: var(--cc-accent);
+  --text-accent: var(--cc-link);
+  --text-accent-hover: var(--cc-link);
+  --link-color: var(--cc-link);
+  --text-selection: var(--cc-link-soft);
+  --blockquote-border-color: var(--cc-link-soft);
+
+  background-color: var(--cc-bg);
+  color: var(--cc-text);
+}
+
+/* paleta escura: azul-petróleo suave, sem preto puro, azul-índigo claro */
+.theme-dark .workspace-leaf-content[data-type="copilot-chat-view"],
+.theme-dark .workspace-leaf-content[data-type="copilot-agent-chat-view"],
+.theme-dark .workspace-leaf-content[data-type="copilot-plan-preview-view"],
+.theme-dark .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  --cc-bg: #1d2633;
+  --cc-bg-2: #243041;
+  --cc-bg-3: #2d3b50;
+  --cc-border: #3a4a61;
+  --cc-text: #d5deea;
+  --cc-muted: #9aabc2;
+  --cc-accent: #7fb0e6;
+  --cc-strong: #e3d4ff;
+  --cc-link: #b99cf0;
+  --cc-link-soft: #443466;
+}
+
+/* texto das respostas: fonte de leitura, largura limitada, respiro */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content,
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content {
+  font-family: var(--cc-font);
+  font-size: var(--cc-font-size);
+  font-weight: var(--cc-font-weight);
+  -webkit-text-stroke: var(--cc-stroke) currentColor;
+  line-height: var(--cc-line-height) !important;
+  max-width: var(--cc-max-width);
+  letter-spacing: 0.005em;
+}
+
+/* negrito continua mais forte que o texto base.
+   O topazio.css pinta todo <strong> de dourado com brilho; aqui o chat usa roxo profundo, sem brilho. */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content :is(strong, b, h1, h2, h3, h4),
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content :is(strong, b, h1, h2, h3, h4) {
+  font-weight: 700;
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content :is(strong, b, strong em, em strong),
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content :is(strong, b, strong em, em strong) {
+  color: var(--cc-strong, var(--cc-text));
+  text-shadow: none;
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content p,
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content p {
+  margin-block: 0.6em;
+}
+
+/* código e tabelas mantêm a fonte do tema, para não desalinhar */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content :is(pre, code, table),
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content :is(pre, code, table) {
+  font-family: var(--font-monospace);
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content table,
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content table {
+  font-family: var(--font-text);
+  border-color: var(--cc-border);
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content pre,
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content pre {
+  background-color: var(--cc-bg-2);
+  border: 1px solid var(--cc-border);
+  border-radius: 8px;
+}
+
+/* callouts dentro do chat: suaves, cantos arredondados */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .callout,
+.workspace-leaf-content[data-type="copilot-chat-view"] .callout {
+  border-radius: 8px;
+  border-width: 0 0 0 3px;
+  background-color: color-mix(in srgb, var(--callout-color) 8%, var(--cc-bg));
+}
+
+/* seleção de texto em azul suave */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] ::selection,
+.workspace-leaf-content[data-type="copilot-chat-view"] ::selection {
+  background-color: var(--cc-link-soft);
+}
+
+/* foco: esmaece mensagens antigas; voltam ao passar o mouse ou ao focar */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] [data-message-key]:not(:last-child),
+.workspace-leaf-content[data-type="copilot-chat-view"] [data-message-key]:not(:last-child) {
+  opacity: var(--cc-old-opacity);
+  transition: opacity 0.2s ease;
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] [data-message-key]:not(:last-child):is(:hover, :focus-within),
+.workspace-leaf-content[data-type="copilot-chat-view"] [data-message-key]:not(:last-child):is(:hover, :focus-within) {
+  opacity: 1;
+}
+
+/* barra de rolagem discreta */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] ::-webkit-scrollbar-thumb,
+.workspace-leaf-content[data-type="copilot-chat-view"] ::-webkit-scrollbar-thumb {
+  background-color: var(--cc-border);
+  border-radius: 8px;
+}
+
+/* Reforço: seletores amplos (vale para qualquer elemento dentro da aba) e !important,
+   para vencer o topazio.css e classes do plugin que não usam .message-content. */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] :is(strong, b),
+.workspace-leaf-content[data-type="copilot-chat-view"] :is(strong, b) {
+  color: var(--cc-strong, var(--cc-text)) !important;
+  text-shadow: none !important;
+  font-weight: 700 !important;
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] :is(.markdown-rendered, .markdown-preview-view, .message-content) :is(p, li, td, th, blockquote),
+.workspace-leaf-content[data-type="copilot-chat-view"] :is(.markdown-rendered, .markdown-preview-view, .message-content) :is(p, li, td, th, blockquote) {
+  font-weight: var(--cc-font-weight);
+  -webkit-text-stroke: var(--cc-stroke) currentColor;
+}
+
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] a,
+.workspace-leaf-content[data-type="copilot-chat-view"] a {
+  color: var(--cc-link) !important;
+}
