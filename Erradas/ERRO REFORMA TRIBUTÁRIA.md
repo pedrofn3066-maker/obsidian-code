@@ -14,6 +14,7 @@ tags:
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Padrão comportamental, não de conteúdo:** no caderno C01 RETRI (23/09/2026), 5 dos 6 erros de "Estrutura Organizacional do CGIBS" foram marcar Errado em item que era cópia literal do art. 27/29/32/41 (competência de órgão) — desconfiança da extensão/detalhe do item, não falta de conteúdo. Item longo e específico sobre competência costuma ser literal, não pegadinha. **Confirmado de novo no caderno C04 RETRI (24/09/2026):** 3 dos 8 erros (split payment, art. 32 § 4º / art. 34, V / art. 55) foram de novo marcar Errado em item literal correto — o padrão não é pontual, é recorrente. **E de novo no caderno C1 RETRI Guruja (28/09/2026):** 3 dos 5 erros (CBS art. 195, § 18; fornecedor art. 3º, § 2º; split payment art. 31, § 1º-A, II) foram marcar Errado em item que era lei seca literal.
 - Da Estrutura Organizacional do CGIBS (arts. 7º a 39 da LC nº 227/2026) — 6/7 erros do caderno C01 RETRI (23/09/2026) vieram daqui.
+- **Caderno C01 RETRI Expert ISS/Santos (05/10/2026), 6 erros, 2 deles repetidos:** #3929564 (Diretoria Executiva × Assessoria, art. 27, XXIII) e #3945655 (art. 32, V) já tinham sido erradas em 15/09 e foram erradas de novo, com a mesma alternativa marcada. Em ambos a lição já estava no cofre; o que falta é fixar. Os outros 4: quórum do art. 10 (30% × **mais de 50%** da população), escala da retenção do art. 109 (80% só até 2032, depois 90% e 1/45 ao ano) e as deduções do FCP/Fundeb/CGIBS nos arts. 122 e 123 (2 erros, ponto cego de **conteúdo**: Fundeb e CGIBS incidem também sobre o FCP; no componente de fundos estaduais só o CGIBS). Padrão comportamental de novo: 3 dos 6 foram marcar Errado em item que era Certo.
 - **Modalidades de Extinção dos Débitos — split payment (arts. 27 a 37):** 4/8 erros do caderno C04 RETRI (24/09/2026). Confusão entre procedimento **padrão** (art. 32, exige identificação e consulta ao sistema) × **simplificado** (art. 33, percentual preestabelecido, e agora com opção automática por omissão — art. 33, § 2º-A, LC 227/2026); e entre **fornecedor** × **adquirente** nos prazos de devolução do excedente (sempre ao fornecedor, em 3 dias úteis).
 - **Não Cumulatividade (arts. 47 a 56):** 3/8 erros do caderno C04 RETRI (24/09/2026). Estorno de crédito por alíquota reduzida (não ocorre — art. 47, § 10 — ao contrário de imunidade/isenção, que anulam créditos pelo art. 51); vedação/exceção de transferência de créditos (art. 55: vedada em regra, exceto sucessão por fusão/cisão/incorporação); e a relação regime regular × diferenciado × Simples Nacional (art. 41: regular compreende diferenciado; art. 47, § 9º: crédito ao comprar de optante do Simples fora do regular). **Reforço no caderno C1 RETRI Guruja (28/09/2026):** trocar imunidade/isenção por alíquota zero (arts. 51 × 52) — imunidade e isenção **anulam** o crédito, alíquota zero **mantém**.
 - **Operacionalização, Importações e Exportações do IBS/CBS (arts. 58 a 83) — 9/9 erros do caderno C05 RETRI Ninja (26/09/2026):** o lote inteiro veio desse subtópico, ainda pouco estudado. Dois problemas de conteúdo distintos, mais o padrão comportamental de sempre:
@@ -569,23 +570,36 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 >
 > Compete à Assessoria de Relações Institucionais e Interfederativas, conforme disposto no regimento interno, promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN.
 >
-> <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
-> <mark style="background:#affad1">(B) Errado</mark>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark> — o órgão trocado é <span class="g-comp">Assessoria de Relações Institucionais e Interfederativas</span>
+> (B) <mark style="background:#affad1">Errado</mark>
 >
-> **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+> 🔁 **Caiu de novo em 05/10** (caderno C01) e errei igual: [[ERRO REFORMA TRIBUTÁRIA#^q3929564-0510|ver 05/10]]
 >
-> > [!success] ✅ Resposta — B: essa competência é da Diretoria Executiva
-> > <mark style="background:#fff88f">Promover a interlocução com administrações tributárias, Procuradorias, RFB e PGFN</mark> é competência da **Diretoria Executiva** (art. 27, XXIII), não da Assessoria de Relações Institucionais e Interfederativas — apesar do nome desta sugerir o contrário.
+> > [!success] ✅ Resposta — B (Errado)
+> > Promover a interlocução com as administrações tributárias, as Procuradorias, a RFB e a PGFN é competência da <mark style="background:#fff88f"><span class="g-comp">Diretoria Executiva</span></mark> (**art. 27, XXIII**), e não da Assessoria de Relações Institucionais e Interfederativas, embora o nome desta sugira o contrário.
+> >
+> > O item copia o inciso XXIII quase inteiro e troca só o órgão competente.
+>
+> > [!example]- 🧩 Quadro
+> > | Órgão | Interlocução | Base |
+> > | --- | --- | --- |
+> > | <span class="g-comp">Diretoria Executiva</span> | com as administrações tributárias e as Procuradorias dos entes, com a RFB e com a PGFN | art. 27, XXIII |
+> > | Assessoria de Relações Institucionais e Interfederativas | institucional com Estados/DF/Municípios, <span class="g-cond">ressalvado o art. 27, XXIII</span>, com o Legislativo federal e com entidades de representação dos contribuintes | art. 20, VII, "a", "b" e "c" |
 >
 > > [!warning] ⚠️ Pegadinha da banca
-> > Troca do órgão responsável: atribui à Assessoria de Relações Institucionais uma competência que é da Diretoria Executiva. O cofre já tinha essa pegadinha documentada antes desta questão.
+> > Troca do **órgão**: o nome "Relações Institucionais e Interfederativas" parece dono da interlocução, e o item aproveita isso. A saída é a ressalva do art. 20, VII, "a" (<span class="g-cond">ressalvado o art. 27, XXIII</span>): interlocução com administrações tributárias, Procuradorias, RFB e PGFN é da Diretoria Executiva.
 >
-> > [!quote]- 📜 Texto literal — art. 27, XXIII
-> > "promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN;"
+> > [!quote]- 📜 Texto literal — art. 27, caput e XXIII, LC nº 227/2026 (comentário do TEC)
+> > Art. 27. Compete à <span class="g-comp">Diretoria Executiva</span>, conforme disposto no regimento interno:
+> >
+> > XXIII - <mark style="background:#fff88f">promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN</mark>;
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — pegadinha já grifada nessa nota, com ponte pro art. 20 (Assessoria).
-> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1624`
+> > [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — a pegadinha (XXIII × Assessoria) já estava grifada; o texto literal do inciso XXIII foi **grifado agora**. Ponte: [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]], onde o art. 20, VII, "a" ressalva o art. 27, XXIII.
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2075`, `:2078`, `:2010` · TEC (comentário da questão), LC nº 227/2026, art. 27, XXIII
+
+^q3929564
 
 > [!question]- 15/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3929567) — Incumbências do Diretor-Executivo (art. 29, I e II)
 > Julgue o item que segue conforme a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -612,20 +626,36 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 >
 > Compete à Diretoria de Arrecadação e Cobrança coordenar as atividades de cobrança, abrangendo as diversas modalidades de pagamento, parcelamento, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes.
 >
-> <mark style="background:#affad1">(A) Certo</mark>
-> <mark style="background:rgba(163, 67, 31, 0.2)">(B) Errado</mark>
+> (A) <mark style="background:#affad1">Certo</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
 >
-> **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
+> 🔁 **Caiu de novo em 05/10** (caderno C01) e errei igual: [[ERRO REFORMA TRIBUTÁRIA#^q3945655-0510|ver 05/10]]
 >
-> > [!success] ✅ Resposta — A: item literal do art. 32, V
-> > A lista de modalidades (pagamento, parcelamento, protesto, arrolamento, cadastro de inadimplentes, devedores contumazes) é <mark style="background:#fff88f">cópia literal do art. 32, V</mark> — competência da Diretoria de Arrecadação e Cobrança. Cuidado: essa Diretoria só cuida da cobrança **administrativa**; a cobrança **judicial** é da Diretoria de Procuradorias (art. 38, II) — mas essa questão não testou essa distinção.
+> > [!success] ✅ Resposta — A (Certo)
+> > Item **cópia literal do art. 32, V**: a <span class="g-comp">Diretoria de Arrecadação e Cobrança</span> <mark style="background:#fff88f">coordena as atividades de cobrança</mark>, e a lei lista as modalidades: <span class="g-cond">pagamento, parcelamento, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes</span>.
+> >
+> > O item é longo e específico, mas não troca nada: não há palavra trocada para achar.
 >
-> > [!quote]- 📜 Texto literal — art. 32, V
-> > "V - coordenar as atividades de cobrança, abrangendo as diversas modalidades de pagamento, parcelamento, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes;"
+> > [!example]- 🧩 Quadro
+> > | Diretoria | Cobrança | Base |
+> > | --- | --- | --- |
+> > | <span class="g-comp">Arrecadação e Cobrança</span> | coordena a cobrança **administrativa** (modalidades de pagamento, parcelamento, protesto etc.) | art. 32, V |
+> > | <span class="g-comp">Procuradorias</span> | coordena a cobrança **judicial** e extrajudicial | art. 38, II |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Esta questão não trocou nada. A troca que a banca costuma fazer é de **diretoria**: atribuir a cobrança judicial à Diretoria de Arrecadação e Cobrança, que só cuida da fase **administrativa**; a judicial é das Procuradorias (art. 38, II).
+>
+> > [!quote]- 📜 Texto literal — art. 32, caput e V, LC nº 227/2026 (comentário do TEC)
+> > Art. 32. Compete à <span class="g-comp">Diretoria de Arrecadação e Cobrança</span>:
+> >
+> > V - <mark style="background:#fff88f">coordenar as atividades de cobrança</mark>, abrangendo as diversas modalidades de pagamento, parcelamento, protesto, arrolamento administrativo de bens, inscrição em cadastro de inadimplentes e de proteção ao crédito e tratamento de devedores contumazes;
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Reforma Tributária#As diretorias do CGIBS (arts. 30 a 39)]] — a nota já tem a pegadinha administrativa × judicial documentada, útil pra próxima vez.
-> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1644`, `:1653`
+> > [[P2 - Reforma Tributária#As diretorias do CGIBS (arts. 30 a 39)]] — a tabela traz só a síntese do art. 32 (sem o inciso V literal) e a pegadinha administrativa × judicial já estava grifada; **não acrescentei** o literal do art. 32, V (isso é `/triar-inbox`).
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2095`, `:2101`, `:2104` · TEC (comentário da questão), LC nº 227/2026, art. 32, V
+
+^q3945655
 
 > [!question]- 15/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3950387) — Relatório Resumido da Execução Orçamentária: demonstrativo de receitas (art. 41, II, "a")
 > Julgue o item que segue conforme a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
@@ -1920,3 +1950,164 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > [!info] 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — o cofre traz o art. 159 e a repartição; o art. 479 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
 > > **Fonte:** comentário do TEC (LC 214/2025, art. 479, §§ 1º e 2º; CF, art. 160) · cofre `MATERIAS/P2 - Reforma Tributária.md:481-483` · (não conferi se a LC 227/2026 alterou os dispositivos)
+
+### 05/10
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3890791) — Conselho Superior: quórum de aprovação, mais de 50% da população (art. 10)
+> Julgue o item que segue conforme a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
+>
+> A aprovação das deliberações do Conselho Superior do CGIBS, em relação ao conjunto dos Estados e do Distrito Federal, exige votos da maioria absoluta de seus representantes e também de representantes dessas unidades federativas que correspondam a pelo menos 30% (trinta por cento) da população do País.
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark> — o número trocado é <span class="g-num">30%</span>
+> (B) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+>
+> > [!success] ✅ Resposta — B (Errado)
+> > No conjunto dos Estados e do DF, o **art. 10, I, "b"** exige representantes que correspondam a <mark style="background:#fff88f"><span class="g-num">mais de 50%</span> da população do País</mark>, e não "pelo menos 30%". A maioria absoluta dos representantes (alínea "a") está certa no item.
+> >
+> > Os dois requisitos do conjunto Estados + DF valem **cumulativamente** entre si e com o quórum do conjunto Municípios + DF (inciso II: maioria absoluta dos representantes).
+>
+> > [!example]- 🧩 Quadro
+> > | Conjunto | Para aprovar deliberação do Conselho Superior |
+> > | --- | --- |
+> > | Estados e DF (I) | maioria absoluta dos representantes **e** representantes de Estados/DF que somem <span class="g-num">mais de 50%</span> da população do País |
+> > | Municípios e DF (II) | maioria absoluta dos representantes |
+> >
+> > Todos os requisitos são cumulativos.
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Troca de **número**: <span class="g-num">mais de 50%</span> da população vira "pelo menos 30%". O 30% existe na LC 227 em outro lugar (art. 26, § 3º: pelo menos 30% das vagas da Diretoria Executiva para mulheres), mas não neste quórum.
+>
+> > [!tip] 💡 Macete
+> > O DF soma voto **nos dois conjuntos** (I e II); no art. 8º, § 8º, ele não vota na eleição dos representantes municipais.
+>
+> > [!quote]- 📜 Texto literal — art. 10, LC nº 227/2026
+> > Art. 10. A aprovação das deliberações do Conselho Superior do CGIBS dar-se-á, <span class="g-cond">cumulativamente</span>, pelos votos:
+> >
+> > I - em relação ao conjunto dos Estados e do Distrito Federal:
+> >
+> > a) da <span class="g-num">maioria absoluta</span> de seus representantes; e
+> >
+> > b) de representantes de Estados e do Distrito Federal que correspondam a <mark style="background:#fff88f"><span class="g-num">mais de 50% (cinquenta por cento)</span> da população do País</mark>; e
+> >
+> > II - em relação ao conjunto dos Municípios e do Distrito Federal, da <span class="g-num">maioria absoluta</span> de seus representantes.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] — o art. 10 já estava no resumo, grifado ("cumulativamente" e "50% da população"), com a observação sobre o DF nos dois conjuntos; já estava grifado.
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1960`, `:1967` · TEC (comentário da questão), LC nº 227/2026, art. 10
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3929564) — 🔁 já resolvida em [[ERRO REFORMA TRIBUTÁRIA#^q3929564|15/09: Interlocução com RFB/PGFN, Diretoria Executiva, não Assessoria (art. 27, XXIII)]]
+> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado) — o mesmo erro da primeira vez. Resolução completa (e melhorada) na entrada de 15/09, no link do título.
+
+^q3929564-0510
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #3945655) — 🔁 já resolvida em [[ERRO REFORMA TRIBUTÁRIA#^q3945655|15/09: Diretoria de Arrecadação e Cobrança, modalidades de cobrança (art. 32, V)]]
+> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo) — o mesmo erro da primeira vez. Resolução completa (e melhorada) na entrada de 15/09, no link do título.
+
+^q3945655-0510
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #4035222) — Retenção da transição: 80% só de 2029 a 2032 (art. 109)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
+>
+> No âmbito da transição federativa do IBS, a retenção do produto da arrecadação destinada a compor os fundos de compensação e amortecer perdas financeiras será fixada uniformemente no percentual de 80% durante todo o período compreendido entre os anos de 2029 e 2077.
+>
+> (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark> — o item trata como <span class="g-num">fixa</span> uma retenção que é escalonada
+> (B) <mark style="background:#affad1">Errado</mark>
+>
+> **Marquei:** 🟥 A (Certo) · **Gabarito:** 🟩 B (Errado)
+>
+> > [!success] ✅ Resposta — B (Errado)
+> > A retenção do **art. 109** não é uniforme: <mark style="background:#fff88f"><span class="g-num">80%</span> de 2029 a 2032</mark>, <span class="g-num">90%</span> em 2033 e, de 2034 a 2077, o percentual de 2033 <span class="g-num">reduzido à razão de 1/45 por ano</span>. O 80% vale só nos quatro primeiros anos.
+> >
+> > As multas punitivas e os juros de mora sobre elas **não** entram nessa retenção (parágrafo único).
+>
+> > [!example]- 🧩 Quadro
+> > | Período | Retenção (art. 109) |
+> > | --- | --- |
+> > | <span class="g-prazo">2029 a 2032</span> | <span class="g-num">80%</span> |
+> > | <span class="g-prazo">2033</span> | <span class="g-num">90%</span> |
+> > | <span class="g-prazo">2034 a 2077</span> | percentual de 2033, reduzido à razão de <span class="g-num">1/45</span> por ano |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca troca o **escalonamento** por um percentual único ("fixada uniformemente"), ou desloca o 80% para o período inteiro. A mesma escala está na Constituição (ADCT, art. 131, § 1º), então vale tanto cobrada pela LC 227 quanto pela EC 132.
+>
+> > [!quote]- 📜 Texto literal — art. 109, LC nº 227/2026 (comentário do TEC)
+> > Art. 109. De 2029 a 2077, serão retidos do produto da arrecadação do IBS destinada a cada Estado e Município e ao Distrito Federal, nos termos do art. 108 desta Lei Complementar:
+> >
+> > I - de <span class="g-prazo">2029 a 2032</span>, <mark style="background:#fff88f"><span class="g-num">80% (oitenta por cento)</span></mark>;
+> >
+> > II - em <span class="g-prazo">2033</span>, <span class="g-num">90% (noventa por cento)</span>; e
+> >
+> > III - de <span class="g-prazo">2034 a 2077</span>, percentual correspondente ao aplicado em 2033, reduzido à razão de <span class="g-num">1/45 (um quarenta e cinco avos)</span> por ano.
+> >
+> > Parágrafo único. Para efeito de aplicação do disposto na alínea "b" do inciso I do § 5º do art. 156-A da Constituição Federal, <span class="g-cond">as multas punitivas</span> impostas por descumprimento de obrigação tributária principal ou acessória, inclusive os juros de mora sobre elas incidentes, não estarão sujeitas à retenção prevista no caput deste artigo.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] — o art. 109 já estava no resumo e no literal, grifado; já estava grifado. Ponte: [[P2 - Reforma Tributária#ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)]], com a mesma escala 80% → 90% → 1/45 na Constituição (tabela já grifada).
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2584`, `:2591`, `:1712` · TEC (comentário da questão), LC nº 227/2026, art. 109
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #4035249) — Fundeb e CGIBS também incidem sobre o Fundo de Combate à Pobreza do Estado (art. 122, § 1º)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
+>
+> As deduções para o Fundeb e para o financiamento do CGIBS incidirão também sobre o valor destinado ao Fundo de Combate à Pobreza do Estado.
+>
+> (A) <mark style="background:#affad1">Certo</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
+>
+> > [!success] ✅ Resposta — A (Certo)
+> > O **art. 122** deduz da receita do Estado a parcela do Fundo de Combate à Pobreza (FCP) e, no **§ 1º**, manda deduzir o Fundeb e o financiamento do CGIBS <mark style="background:#fff88f">do montante apurado <span class="g-cond">e do valor destinado ao FCP</span></mark>. O FCP não fica de fora: Fundeb e CGIBS incidem também sobre ele.
+> >
+> > Isso vale para o componente do ICMS (art. 121, I, "a"). Para o componente das contribuições a fundos estaduais (art. 121, I, "b") a regra é outra, no art. 123 (ver a questão #4035250 logo abaixo).
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > Achar que o FCP é "intocável". A banca monta o item como regra que parece estranha, mas que é o texto do § 1º: **"também"** sobre o valor do FCP.
+>
+> > [!quote]- 📜 Texto literal — art. 122, caput e § 1º, LC nº 227/2026 (comentário do TEC)
+> > Art. 122. Da receita destinada a cada Estado, nos termos da alínea "a" do inciso I do caput do art. 121 desta Lei Complementar, [...] será deduzida parcela destinada ao Fundo de Combate à Pobreza do Estado, no percentual previsto na respectiva legislação.
+> >
+> > § 1º Do montante apurado na forma do caput deste artigo <mark style="background:#fff88f"><span class="g-cond">e do valor destinado ao Fundo de Combate à Pobreza do Estado</span> serão deduzidos</mark>:
+> >
+> > I - o percentual previsto no inciso II do caput do art. 212-A da Constituição Federal destinado ao Fundeb; e
+> >
+> > II - o percentual destinado ao financiamento do CGIBS.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — o resumo do art. 121 traz a cadeia FCP → Fundeb → CGIBS, mas **não diz** que Fundeb e CGIBS incidem também sobre o valor do FCP (art. 122, § 1º). A Lupa (linhas 2710-2713) diz que cada corte incide sobre o que restou do corte anterior e que calcular Fundeb/CGIBS sobre a base bruta é erro clássico, o que **conflita** com o § 1º (conferido no PDF, `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.153-156: nos arts. 122 a 127 o § 1º manda deduzir "do montante apurado [...] e do valor destinado ao Fundo de Combate à Pobreza"). Lupa **corrigida** nesta mesma data (passos 3 a 5 e erro clássico, com tabela dos seis componentes), assim como o resumo da Seção I (arts. 118 a 120).
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2690`, `:2710` · TEC (comentário da questão), LC nº 227/2026, art. 122
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRFB 2026, #4035250) — Parcela de fundos estaduais: deduz CGIBS, mas não Fundeb (arts. 121, I, "b", e 123)
+> Julgue o item a seguir de acordo com a Lei Complementar nº 227/2026, que institui o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e dá outras providências.
+>
+> Diferente do que ocorre com a parcela do ICMS histórico, a receita de transição decorrente das contribuições aos fundos estaduais sofre a dedução para o financiamento do CGIBS, mas é imune à retenção destinada ao Fundeb.
+>
+> (A) <mark style="background:#affad1">Certo</mark>
+> (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+>
+> **Marquei:** 🟥 B (Errado) · **Gabarito:** 🟩 A (Certo)
+>
+> > [!success] ✅ Resposta — A (Certo)
+> > Para o Estado, a receita de transição tem dois componentes (art. 121, I): **(a)** ICMS e **(b)** contribuições a fundos estaduais. No componente **"b"**, o **art. 123, § 1º** prevê só <mark style="background:#fff88f">a dedução do <span class="g-cond">financiamento do CGIBS</span></mark> (além do FCP), **sem** Fundeb. No componente "a" (art. 122, § 1º) deduzem-se Fundeb **e** CGIBS.
+>
+> > [!example]- 🧩 Quadro
+> > | Componente da receita do Estado | Artigo | Fundo de Combate à Pobreza | Fundeb | CGIBS |
+> > | --- | --- | --- | --- | --- |
+> > | (a) ICMS (art. 121, I, "a") | 122 | deduzido | <span class="g-cond">deduzido</span> | deduzido |
+> > | (b) contribuições a fundos estaduais (art. 121, I, "b") | 123 | deduzido | <span class="g-cond">não há dedução</span> | deduzido |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca compara as **duas parcelas** e pergunta qual leva o Fundeb. Só o componente do ICMS leva. Cuidado para não generalizar a cadeia FCP → Fundeb → CGIBS para os dois componentes.
+>
+> > [!tip] 💡 Macete
+> > ICMS paga Fundeb; fundo estadual (b) não.
+>
+> > [!quote]- 📜 Texto literal — art. 123, caput e § 1º, LC nº 227/2026 (comentário do TEC)
+> > Art. 123. Da receita destinada a cada Estado, nos termos da alínea "b" do inciso I do caput do art. 121 desta Lei Complementar, [...] será deduzida parcela destinada ao Fundo de Combate à Pobreza do Estado, no percentual previsto na respectiva legislação.
+> >
+> > § 1º Do montante apurado na forma do caput deste artigo e do valor destinado ao Fundo de Combate à Pobreza do Estado, <mark style="background:#fff88f">será deduzido o percentual destinado ao financiamento do CGIBS</mark>.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — o resumo do art. 121 já dizia "Fundeb (só no componente ligado a ICMS/imposto equivalente)", mas sem grifo: **grifado agora**. Os arts. 122 e 123 não têm texto literal no cofre.
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2690` · TEC (comentário da questão), LC nº 227/2026, arts. 115, 121, I, e 123

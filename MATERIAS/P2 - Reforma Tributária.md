@@ -2075,7 +2075,7 @@ Art. 27 lista <mark>27 competências</mark> da Diretoria Executiva, todas "confo
 ⚠️ Pegadinha de banca: a competência do inciso XXIII — <mark>promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, DF e Municípios, com a RFB e com a PGFN</mark> — é da Diretoria Executiva, não da Assessoria de Relações Institucionais e Interfederativas (art. 20), mesmo o nome desta sugerindo o contrário (o art. 20, VII, "a" ressalva expressamente essa exceção).
 
 > [!quote]- Texto literal — Art. 27, XXIII (p.49)
-> "promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN;"
+> "<mark style="background:#fff88f">promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, com a RFB e com a PGFN</mark>;"
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] — mesma pegadinha em espelho (art. 20, VII, "a" ressalva o art. 27, XXIII).
@@ -2683,11 +2683,11 @@ LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita dos Entes 
 
 **Seção I — destinação da Receita-Base (arts. 118 a 120, espelhados para Estado/Município/DF)**
 
-A Receita-Base de cada ente (art. 111) é **acrescida** das multas punitivas e juros de mora quando o próprio ente promoveu a fiscalização (se dois ou mais entes fiscalizaram em conjunto, o CGIBS rateia); e **deduzida** de: compensação/ressarcimento do saldo credor de ICMS; compensação por estoque de mercadoria sujeita à substituição tributária em 31/12/2032; devolução específica de IBS a pessoas físicas (lei própria do ente). Se essas deduções excederem a Receita-Base do período, o excedente é descontado nos períodos seguintes da Seção II. Do saldo resultante, é deduzida a parcela do **Fundo de Combate à Pobreza** (percentual da lei do ente); do que resulta, deduz-se o percentual do **Fundeb** (art. 212-A, II, CF) e o percentual de **financiamento do CGIBS**. Transferência ao ente no mesmo prazo do art. 104, §3º (3 dias úteis).
+A Receita-Base de cada ente (art. 111) é **acrescida** das multas punitivas e juros de mora quando o próprio ente promoveu a fiscalização (se dois ou mais entes fiscalizaram em conjunto, o CGIBS rateia); e **deduzida**: no **Estado** (art. 118) e no **DF** (art. 120), de compensação/ressarcimento do saldo credor de ICMS, de compensação por estoque de mercadoria sujeita à substituição tributária em 31/12/2032 e de devolução específica de IBS a pessoas físicas (lei própria do ente); no **Município** (art. 119), só da devolução específica. Se essas deduções excederem a Receita-Base do período, o excedente é descontado nos períodos seguintes da Seção II. Do montante apurado, é deduzida a parcela do **Fundo de Combate à Pobreza** (percentual da lei do ente). Depois: no **Estado**, sai a parcela dos Municípios (art. 158, IV, "b", CF, distribuída pelo art. 128) e, **do montante e também do valor do Fundo**, o **Fundeb** (art. 212-A, II, CF) e o financiamento do **CGIBS** (art. 118, §§ 3º e 4º); no **Município**, só o CGIBS, sobre o montante e o valor do Fundo, **sem Fundeb** (art. 119, § 3º); no **DF**, Fundeb e CGIBS sobre o montante e o valor do Fundo, mas o Fundeb só incide na **parcela estadual** (a do ICMS, proporcional à receita média de referência — art. 120, §§ 3º e 4º). Transferência ao ente no mesmo prazo do art. 104, §3º (3 dias úteis).
 
 **Seção II — destinação da receita distribuída pelos Caps. III e IV (arts. 121 a 127)**
 
-Art. 121: a receita transferida nos termos dos arts. 114 e 117 (já deduzido o excedente da Seção I, quando houver) é **segregada pelos mesmos componentes** do art. 115 — Estado: (a) parcela ICMS "puro", (b) parcela de contribuições a fundos estaduais; DF: (a) ICMS, (b) ISSQN; Município: (a) ISSQN, (b) parcela de ICMS entregue pelo Estado. Cada componente (arts. 122 a 127, dois artigos espelhados por ente) sofre a **mesma cadeia de deduções**: Fundo de Combate à Pobreza → Fundeb (só no componente ligado a ICMS/imposto equivalente) → financiamento do CGIBS. Transferência no mesmo prazo do art. 104, §3º.
+Art. 121: a receita transferida nos termos dos arts. 114 e 117 (já deduzido o excedente da Seção I, quando houver) é **segregada pelos mesmos componentes** do art. 115 — Estado: (a) parcela ICMS "puro", (b) parcela de contribuições a fundos estaduais; DF: (a) ICMS, (b) ISSQN; Município: (a) ISSQN, (b) parcela de ICMS entregue pelo Estado. Cada componente (arts. 122 a 127, dois artigos espelhados por ente) sofre a **mesma cadeia de deduções**: Fundo de Combate à Pobreza → <mark style="background:#fff88f">Fundeb (<span class="g-cond">só no componente ligado a ICMS/imposto equivalente</span>)</mark> → financiamento do CGIBS. Transferência no mesmo prazo do art. 104, §3º.
 
 **Seção III — destinação da parcela municipal do art. 158, IV, "b", CF (art. 128)**
 
@@ -2709,8 +2709,19 @@ Art. 131 — o CGIBS envia aos entes as informações de classificação dos cr�
 
 > [!tip]- Lupa: a ordem das deduções em cascata
 > **A ideia em uma frase:** antes de o dinheiro chegar ao caixa livre do ente, a lei resolve primeiro as compensações da transição do ICMS e as prioridades constitucionais (educação/combate à pobreza), nessa ordem.
-> **O passo a passo:** (1) Receita-Base (ou receita segregada por componente); (2) soma multas/juros de fiscalização própria; (3) desconta saldo credor de ICMS, estoque de ST e devolução específica (só na Seção I); (4) desconta o Fundo de Combate à Pobreza sobre o que sobrou; (5) desconta Fundeb e financiamento do CGIBS sobre o resultado do passo 4 — cada corte incide sobre o que restou do corte anterior, não sobre o valor bruto original.
-> **O erro clássico:** calcular Fundeb ou CGIBS como percentual da Receita-Base bruta, em vez de sobre o valor já líquido do Fundo de Combate à Pobreza.
+> **O passo a passo:** (1) Receita-Base (Seção I) ou receita segregada por componente (Seção II); (2) soma multas/juros de fiscalização própria (Seção I); (3) desconta, na Seção I, a devolução específica de IBS a pessoas físicas (os três entes) e, só para Estado e DF, o saldo credor de ICMS e o estoque de ST; (4) deduz o Fundo de Combate à Pobreza do ente (Seção I: do montante apurado; Seção II: da receita do componente, caput dos arts. 122 a 127); (5) deduz o Fundeb e o financiamento do CGIBS **do montante apurado e também do valor do Fundo** (Seção I: arts. 118, § 4º, 119, § 3º e 120, § 3º; Seção II: § 1º dos arts. 122 a 127). Ou seja, a base de Fundeb e CGIBS é o montante líquido do Fundo **somado** ao valor do Fundo, e não só o que sobrou depois dele. Particularidades da Seção I: o Estado separa antes a parcela dos Municípios (art. 118, § 3º, que vai para o art. 128); o Município só deduz o CGIBS, sem Fundeb (art. 119, § 3º); no DF, o Fundeb só incide na parcela estadual, a do ICMS (art. 120, § 4º).
+> **O erro clássico:** tratar o Fundo de Combate à Pobreza como intocável, calculando Fundeb ou CGIBS só sobre o que sobrou depois dele. O § 1º manda deduzir também sobre o valor do Fundo. E generalizar o Fundeb: só incide nos componentes de ICMS (tabela abaixo).
+>
+> | Ente | Componente | Dedução (além do Fundo de Combate à Pobreza) | Artigo |
+> | --- | --- | --- | --- |
+> | Estado | (a) ICMS | Fundeb e CGIBS | 122 |
+> | Estado | (b) contribuições a fundos estaduais | só CGIBS | 123 |
+> | DF | (a) ICMS | Fundeb e CGIBS | 124 |
+> | DF | (b) ISSQN | só CGIBS | 125 |
+> | Município | (a) ISSQN | só CGIBS | 126 |
+> | Município | (b) ICMS entregue pelo Estado | Fundeb e CGIBS | 127 |
+>
+> *Conferido no PDF da LC 227/2026 (`MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`): Seção I nas p.147-151 e Seção II (tabela) nas p.153-156.*
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)]] — a dedução "financiamento do CGIBS" (arts. 118 a 128) alimenta esse orçamento.

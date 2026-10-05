@@ -1883,3 +1883,41 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > [!info] 🔗 Na matéria
 > > **Não está no cofre:** `MATERIAS/P2 - Direito Tributário.md` termina o Simples em "Dos Tributos e Contribuições" (arts. 12 a 41); o heading das regras civis e empresariais (arts. 68 a 73-A) não existe. Entrou pelo comentário do TEC; falta absorver.
 > > **Fonte:** comentário do TEC (LC 123/2006, arts. 70 e 71; cita Tomazette, Curso de direito empresarial, v. 1) · TEC #2266206
+
+### 05/10
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFT Jaboatão dos Guararapes, 2024, #3116105) — ISS: local do serviço de escolta (LC 116/2003, art. 3º; subitens 11.02 × 11.03)
+> A Prefeitura de determinado Município pernambucano contratou, por 02 anos, empresa localizada no Município de Salvador/BA, especializada na prestação de serviços de escolta de cargas e de veículos, para prestar serviço de escolta, 24h por dia, ao veículo oficial utilizado pelo Prefeito, que tem sofrido, nos últimos meses, várias ameaças contra sua integridade física. Em razão dessas ameaças, inclusive, o Prefeito passou a residir provisoriamente no Município de Recife/PE.
+>
+> Nesse caso, considerando a disciplina estabelecida na Lei Complementar federal nº 116/2003, e na Constituição Federal de 1988, verifica-se que
+>
+> (A) há ISS devido parcialmente ao Município de Recife e parcialmente ao Município que contratou os serviços dessa empresa.
+> (B) o ISS incidente sobre essa prestação de serviços é devido ao Município que contratou os serviços dessa empresa.
+> (C) não há ISS devido a qualquer Município, em razão de imunidade recíproca.
+> (D) <mark style="background:rgba(163, 67, 31, 0.2)">o ISS incidente sobre essa prestação de serviços é devido ao Município de Recife.</mark>
+> (E) <mark style="background:#affad1">o ISS incidente sobre essa prestação de serviços é devido ao Município de Salvador.</mark>
+>
+> **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+>
+> > [!success] ✅ Resposta — E
+> > Escolta de cargas e veículos é o subitem **11.03** da lista anexa, e **só o 11.02** (vigilância, segurança ou monitoramento) tem exceção no **art. 3º, XVI**, que leva o ISS ao local <span class="g-comp">dos bens, dos semoventes ou do domicílio das pessoas vigiadas</span>. Como o 11.03 não está nas exceções, vale a **regra geral** do art. 3º, caput: <mark style="background:#fff88f">ISS devido no local do estabelecimento prestador</mark> (Salvador/BA).
+> >
+> > **(A)** a LC 116 não fraciona o imposto: o ISS tem um único Município credor por fato gerador. **(B)** o domicílio do tomador só é critério nas exceções do art. 3º, e a escolta não está entre elas. **(C)** a imunidade recíproca (CF, art. 150, VI, a) protege os entes, não a empresa privada que lhes presta serviço. **(D)** é a isca: Recife seria o local se o serviço fosse o 11.02; o Prefeito morar lá não muda o subitem.
+>
+> > [!example]- 🧩 Quadro
+> > | Subitem | Serviço | Onde o ISS é devido |
+> > | --- | --- | --- |
+> > | 11.02 | Vigilância, segurança ou monitoramento de bens, pessoas e semoventes | Local dos bens, dos semoventes ou do domicílio das pessoas vigiadas (art. 3º, XVI) |
+> > | 11.03 | Escolta, inclusive de veículos e cargas | Regra geral: <span class="g-comp">estabelecimento prestador</span> (art. 3º, caput) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca põe o Prefeito **morando em Recife** para atrair a exceção do art. 3º, XVI. Mas a exceção é só do **subitem 11.02**; o serviço contratado é de **escolta (11.03)**. As exceções do art. 3º são taxativas e de interpretação restritiva: confira o **subitem** antes de procurar o local de exceção.
+>
+> > [!quote]- 📜 Texto literal — art. 3º, caput e XVI, LC nº 116/2003 (comentário do TEC)
+> > Art. 3º O serviço considera-se prestado, e o imposto, devido, <mark style="background:#fff88f">no local do estabelecimento prestador</mark> ou, na falta do estabelecimento, no local do domicílio do prestador, <span class="g-cond">exceto nas hipóteses previstas nos incisos I a XXV</span>, quando o imposto será devido no local:
+> >
+> > XVI - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no <span class="g-num">subitem 11.02</span> da lista anexa;
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — a regra geral do art. 3º, caput já estava no cofre e já estava grifada; **não estão no cofre** o inciso XVI (11.02) nem o subitem 11.03 (a nota traz só alguns incisos, como I, III, XV, XVIII e XX), e não os acrescentei aqui (isso é `/triar-inbox`).
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:5053` · TEC (comentário da questão), LC nº 116/2003, art. 3º, XVI e lista anexa (11.02 e 11.03)
