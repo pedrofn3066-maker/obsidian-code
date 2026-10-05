@@ -1796,6 +1796,22 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 
 # LC 227/26 . Comitê Gestor do IBS (CGIBS)
 
+> [!info]- 🎯 Bizu Guruja (RETRI.4632, 05/10/2026): o que revisar primeiro para o ISS Santos
+> Critério do bizu: chance de cair × facilidade de fixar × peso no edital; tudo municipal sobe, tudo estadual desce. O `PY/plano-dia.py` usa esta mesma ordem (Checklist Santos: ×1,6 / ×1,2 / ×0,7).
+>
+> **ALTA, revise sempre, mesmo acertando:**
+> - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] (fato gerador, valor venal e competência) e [[P2 - Direito Tributário#COSIP (art. 82-A)]]
+> - [[P2 - Reforma Tributária#Instituição e natureza jurídica do CGIBS (art. 1º)]] e [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]]
+> - [[P2 - Reforma Tributária#Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)]]
+> - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)]] e [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] (quórum de três condições)
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] (prazos, dias úteis, recesso) e [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] (cota-parte 80/10/5/5)
+>
+> **MÉDIA, se sobrar tempo:** [[P2 - Reforma Tributária#Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)]], [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]], [[P2 - Reforma Tributária#Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)]], [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] (retenções dos arts. 109 e 110), provimentos vinculantes (art. 74), recurso de ofício (art. 77, § 3º) e transparência e orçamento (arts. 41 a 48).
+>
+> **BAIXA, só depois de tudo:** [[P2 - Reforma Tributária#As diretorias do CGIBS (arts. 30 a 39)]] (guarde só os três pares que a banca troca), regimes específicos do art. 113, receita média de referência (arts. 115 e 116), transição do ICMS em detalhe (arts. 132 a 145) e ITCMD (arts. 146 a 164).
+>
+> ⚠️ Prioridade baixa não é "não cai". E o item 15 do bizu (cota-parte por VAF) está errado: veja a pegadinha em [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]].
+
 ## Instituição e natureza jurídica do CGIBS (art. 1º)
 - [x] status [dom:: 5] [peso:: 3] ✅ 2026-10-05
 
@@ -1819,6 +1835,13 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
 O caput do art. 2º dá aos Estados, DF e Municípios <mark>3 competências exclusivas</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo</mark>. O § 8º acrescenta, à parte, uma quarta: <mark>cabe exclusivamente ao CGIBS criar obrigações acessórias do IBS</mark> — os entes federativos não podem fazê-lo.
+
+```flashcard
+front: Quais as 3 competências exercidas exclusivamente por meio do CGIBS (art. 2º)? A fiscalização está entre elas?
+back: (I) regulamento único e uniformização da interpretação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo. ==A fiscalização não está==: é executada pelos entes e só coordenada pelo CGIBS (art. 4º).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Competências administrativas do CGIBS (art. 2º)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
 > **Trecho usado:** "3 competências exclusivas, exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS"
@@ -1880,6 +1903,13 @@ LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fisc
 
 Art. 3º: a administração tributária de cada ente pode fiscalizar sujeitos passivos (I) situados no seu território, ainda que realizem operações destinadas a outros entes; ou (II) em qualquer localidade, se a operação for destinada ao seu território (ou houver indício disso) ou por <mark>delegação</mark> do ente competente.
 
+```flashcard
+front: Quando uma administração tributária pode fiscalizar sujeito passivo fora do seu território?
+back: Quando a operação é **destinada ao seu território** (inclusive se houver só **indício** disso) ou por **delegação** do ente competente (art. 3º, II).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+
 Art. 4º: o CGIBS coordena a fiscalização entre os entes, <mark>vedada a segregação de fiscalização por atividade econômica, porte do sujeito passivo ou outro critério</mark>. § 1º: multa punitiva e juros de mora sobre ela pertencem ao ente que promoveu a fiscalização. §§ 2º-3º tratam da fiscalização concomitante por 2 ou mais entes — regime de <mark>titular, cotitular e participante</mark>: regra geral, 1 titular e 1 cotitular de esferas federativas diversas; exceção, se for o DF ou não houver interessado de esfera diversa, titular e cotitular podem ser da mesma esfera; as demais administrações que se habilitarem viram "participantes", e há <mark>delegação presumida</mark> para quem não se habilitar, salvo manifestação em contrário no prazo regulamentar. O lançamento é feito pelo somatório das alíquotas do Município e do Estado de destino, com créditos individualizados por ente, desde que ao menos um titular/cotitular tenha se habilitado ou recebido delegação.
 
 Art. 5º: o CGIBS coordena a cobrança e a representação (administrativa e judicial), exercidas exclusivamente por servidores efetivos de carreira específica — administração tributária (cobrança/representação administrativa) ou procurador (cobrança extrajudicial/judicial e representação judicial). § 4º permite delegar essas atividades entre entes, nos termos das diretrizes do CGIBS.
@@ -1905,6 +1935,36 @@ LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), ar
 
 Art. 7º define os <mark>7 órgãos da estrutura básica</mark> do CGIBS: Conselho Superior; Presidência e Vice-Presidência; Diretoria Executiva e suas diretorias; Secretaria-Geral; Assessoria de Relações Institucionais e Interfederativas; Corregedoria; e Auditoria Interna. §§ 1º-2º: sigilo fiscal obrigatório a membros, empregados e servidores do CGIBS, inclusive <mark>após o desligamento</mark>, sob pena de responsabilização civil, administrativa, tributária e penal.
 
+> [!tip]- Lupa: mapa dos órgãos e quem dirige cada um
+> **A ideia em uma frase:** o Conselho Superior está no topo e todos os outros órgãos lhe são subordinados (arts. 18, 19, 21, 23 e 25); as 9 diretorias integram a Diretoria Executiva (art. 30).
+>
+> ```mermaid
+> flowchart TD
+>     CS["🏛️ CONSELHO SUPERIOR<br/>54 membros (27 Estados+DF / 27 Municípios+DF)<br/>preside: o Presidente"]
+>     CS --> PRES["👤 Presidência<br/>Presidente + 2 Vices (eleitos entre os membros, 2 anos)"]
+>     CS --> SG["Secretaria-Geral<br/>dirigida pelo 2º Vice (mesma esfera do Presidente)"]
+>     CS --> ARI["Assessoria de Relações Institucionais e Interfederativas<br/>dirigida pelo 1º Vice (esfera diversa)"]
+>     CS --> COR["Corregedoria<br/>Corregedor-Geral"]
+>     CS --> AUD["Auditoria Interna<br/>Auditor Interno-Geral"]
+>     CS --> DE["⚙️ DIRETORIA EXECUTIVA<br/>Diretor-Executivo (eleito pelo CS, alterna a cada 2 anos)"]
+>     DE --> D["9 diretorias (arts. 31 a 39)"]
+>     TCs["🔍 Controle EXTERNO (art. 40): Tribunais de Contas"] -.fiscaliza.-> CS
+> ```
+>
+> | Órgão | Quem dirige | Competência-síntese |
+> | --- | --- | --- |
+> | Conselho Superior | Presidente | elege/destitui diretores, corregedor e auditor (art. 11, I); avoca competências da Diretoria Executiva (XXI) |
+> | Presidência | Presidente | preside sessões, <mark>dá posse</mark>, representa o CGIBS (art. 12) |
+> | Secretaria-Geral | <mark>2º Vice</mark> | apoio técnico-administrativo ao Conselho (art. 18) |
+> | Assessoria (ARI) | <mark>1º Vice</mark> | ouvidoria e interlocução institucional (arts. 19 e 20) |
+> | Corregedoria | Corregedor-Geral | sindicância e PAD (art. 22) |
+> | Auditoria Interna | Auditor Interno-Geral | controle interno (art. 23) |
+> | Diretoria Executiva | Diretor-Executivo | órgão técnico e executivo (art. 25) |
+>
+> **O erro clássico:** quem elege e destitui os diretores é o <mark>Conselho Superior</mark> (art. 11, I); o Presidente só <mark>dá posse</mark> (art. 12, VI).
+>
+> **Mnemônico** (`exemplo ilustrativo (sem lastro)`): o 1º Vice (esfera **diversa**) dirige a Assessoria, que olha para **fora** (Interfederativas); o 2º Vice (**mesma** esfera) dirige a Secretaria-Geral, que cuida da **casa**.
+
 Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos temporais distintos.
 
 ⚠️ Pegadinha de banca: a lei separa o conflito **durante** o exercício do cargo (§ 3º) do conflito **após** o exercício (§ 5º) — incisos e prazos não se misturam.
@@ -1924,6 +1984,7 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 > **O erro clássico:** aplicar o prazo de 6 meses do § 5º também à vedação de divulgar informação privilegiada — essa é vedada a qualquer tempo, sem prazo.
 
 > [!info]- Ponte
+> - [[Claude - P2 - Reforma Tributária#05/10]] — aula do tutor sobre os órgãos (analogia da S.A., Palácio da Memória e pegadinhas).
 > - [[2026-09-15 Reforma Tributária]] — caderno testou "Estrutura Organizacional do CGIBS (arts. 7º a 39)" e errou 15/21 (71%), a maior massa de erro do caderno.
 
 ---
@@ -1934,6 +1995,13 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
 
 Art. 8º: composição de <mark>54 membros</mark> titulares (+ suplentes) em 2 grupos — <mark>27</mark> representantes de cada Estado e do DF (indicados pelo chefe do Executivo) e <mark>27</mark> representantes do conjunto dos Municípios e do DF, eleitos: <mark>14</mark> por voto igual de cada Município (chapas da <mark>CNM</mark>) e <mark>13</mark> por voto ponderado pela população (chapas da <mark>FNP</mark>). O DF tem assento nos <mark>dois</mark> grupos.
+
+```flashcard
+front: O Conselho Superior do CGIBS tem 54 membros. Como são escolhidos os 27 representantes dos Municípios?
+back: **14** por voto **igualitário** (chapas da CNM) e **13** por voto **ponderado pela população** (chapas da FNP); não são os 27 por voto igual. Os outros 27 são dos Estados e do DF, indicados pelos chefes dos Executivos. O DF tem assento nos dois grupos (art. 8º).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 
 Mecânica eleitoral (§§ 2º a 11): eleições distintas e eletrônicas (só o chefe do Executivo municipal em exercício vota); garantida representação mínima de <mark>1 Município por região</mark> do País (DF pode representar o Centro-Oeste); processo eleitoral único, organizado pela CNM (14 membros) e pela FNP (13 membros); cada Município só indica 1 membro; chapas em número mínimo de <mark>2</mark>, cada titular com <mark>2 suplentes de Municípios distintos</mark>; vence quem obtiver mais de <mark>50%</mark> dos votos válidos, senão 2º turno entre as 2 mais votadas; § 8º — o DF <mark>não</mark> vota nessas eleições municipais; acompanhamento por 4 membros do próprio Conselho, escolhidos pelos 27 representantes municipais; foro: circunscrição judiciária de Brasília/DF.
 
@@ -1971,7 +2039,7 @@ Art. 11 lista 22 competências do Conselho Superior — destaque para: eleger/de
 ---
 
 ## Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)
-- [ ] status [dom:: 2] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.39-42.
 
@@ -1999,7 +2067,7 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 ---
 
 ## Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)
-- [ ] status [dom:: 2] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
 
@@ -2020,7 +2088,7 @@ Art. 20: competências da Assessoria — planejar/coordenar/supervisionar progra
 ---
 
 ## Corregedoria do CGIBS (arts. 21 e 22)
-- [ ] status [dom:: 2] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.44-45.
 
@@ -2036,7 +2104,7 @@ Art. 22 lista as competências da Corregedoria — instaurar sindicância/PAD, d
 ---
 
 ## Auditoria Interna do CGIBS (arts. 23 e 24)
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção VI (Da Auditoria Interna), arts. 23 e 24. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.45-46.
 
@@ -2244,6 +2312,13 @@ Art. 60 São assegurados às partes o devido processo legal, o contraditório e 
 Art. 61 A errônea denominação dada à defesa ou ao recurso <mark>não prejudicará a parte interessada</mark>, desde que observados os prazos e os demais requisitos previstos neste Título.
 Art. 62 Na contagem dos prazos processuais previstos neste Título, serão considerados <mark>somente os dias úteis</mark>, excluído o dia do começo e incluído o dia do vencimento, exceto se houver expressa disposição em contrário nesta Lei Complementar ou na Lei Complementar nº 214, de 16 de janeiro de 2025.
 § 4º Se não houver prazo expressamente previsto para a prática do ato a cargo da parte, o prazo será de <mark>10 (dez) dias</mark>.
+
+```flashcard
+front: Como se contam os prazos do PAT do IBS e qual o prazo supletivo?
+back: Só em **dias úteis**, excluído o dia do começo e incluído o do vencimento; sem prazo expresso para o ato da parte, o prazo é de ==10 dias== (art. 62, caput e § 4º).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Processo administrativo tributário do IBS (LC 227/26)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 Art. 63 Consideram-se realizados os atos processuais por meio eletrônico <mark>no dia e na hora do seu envio ao sistema</mark>, o que deverá ser comprovado ao interessado mediante fornecimento de <mark>protocolo eletrônico</mark>.
 LC nº 214/2025, art. 333, § 2º (reproduzido no PDF): Considera-se intimado o sujeito passivo após <mark>10 (dez) dias</mark> contados da data registrada no comprovante de entrega no DTE ou no sistema de comunicação eletrônica, caso o sujeito passivo não efetue a consulta durante esse prazo.
 
@@ -2290,6 +2365,13 @@ Art. 79. Caberá recurso de uniformização, dirigido à <mark>Câmara Superior 
 § 6º Não é cabível a interposição de recurso de uniformização em relação à legislação comum do IBS e da CBS, hipótese em que será observado o disposto no art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
 LC nº 214/2025, art. 323-G. Cabe <mark>recurso especial</mark>, no prazo de <mark>10 (dez) dias úteis</mark>, contra decisão do CGIBS proferida por Câmara Recursal de Julgamento ou por Câmara de Julgamento de primeira instância no rito sumário, ou contra decisão de Câmara, turma de Câmara, turma extraordinária ou turma especial do Conselho Administrativo de Recursos Fiscais (Carf), que conferir à <mark>legislação comum do IBS e da CBS</mark> interpretação do direito divergente [...]. § 1º O recurso de que trata o caput será apreciado pela <mark>Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS</mark>.
 Art. 80 Da decisão de qualquer instância administrativa, caberá pedido de retificação para a própria Câmara que a proferiu [...], no prazo de <mark>5 (cinco) dias</mark>, contado da intimação da decisão, exclusivamente para corrigir erro de fato, eliminar contradição ou obscuridade ou suprir omissão [...].
+
+```flashcard
+front: PAT do IBS: prazos de impugnação, recurso, contrarrazões, retificação e uniformização.
+back: Impugnação **20 dias**; recurso e contrarrazões **20 dias** (em dobro se a vencida for a Fazenda); pedido de retificação **5 dias** (art. 80); recurso de uniformização e contrarrazões **10 dias** (arts. 79 e 80). Todos em dias úteis.
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Processo administrativo tributário do IBS (LC 227/26)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 
 ⚠️ Pegadinhas de banca: (1) <mark>uniformização x especial</mark>: o da legislação <mark>específica do IBS</mark> (Câmara Superior, 10 dias) é a uniformização; o da legislação <mark>comum IBS + CBS</mark> (Câmara Nacional, 10 dias úteis) é o especial; (2) o rol de não cabimento do recurso de ofício se amplia por <mark>ato do CGIBS</mark>, não só por lei complementar; (3) o rito sumário não comporta recurso de ofício.
 
@@ -2691,9 +2773,25 @@ A Receita-Base de cada ente (art. 111) é **acrescida** das multas punitivas e j
 
 Art. 121: a receita transferida nos termos dos arts. 114 e 117 (já deduzido o excedente da Seção I, quando houver) é **segregada pelos mesmos componentes** do art. 115 — Estado: (a) parcela ICMS "puro", (b) parcela de contribuições a fundos estaduais; DF: (a) ICMS, (b) ISSQN; Município: (a) ISSQN, (b) parcela de ICMS entregue pelo Estado. Cada componente (arts. 122 a 127, dois artigos espelhados por ente) sofre a **mesma cadeia de deduções**: Fundo de Combate à Pobreza → <mark style="background:#fff88f">Fundeb (<span class="g-cond">só no componente ligado a ICMS/imposto equivalente</span>)</mark> → financiamento do CGIBS. Transferência no mesmo prazo do art. 104, §3º.
 
+```flashcard
+front: A parcela municipal do IBS originada do ISS sofre dedução para o Fundeb?
+back: **Não.** Só a parcela originada da cota-parte do **ICMS** tem dedução de Fundeb (art. 127); a do **ISS** (art. 126) só deduz o financiamento do CGIBS (além do Fundo de Combate à Pobreza).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+
 **Seção III — destinação da parcela municipal do art. 158, IV, "b", CF (art. 128)**
 
 O CGIBS transfere aos Municípios o valor retido pelo art. 118, §3º, nos critérios do art. 158, §2º, CF: <mark>80%</mark> na proporção da população; <mark>10%</mark> por indicadores de aprendizagem/equidade (lei estadual); <mark>5%</mark> por indicadores ambientais (lei estadual); <mark>5%</mark> em montantes iguais para todos os Municípios do Estado. Descontam-se, também aqui, Fundeb e financiamento do CGIBS.
+
+⚠️ Pegadinha de banca e erro do bizu do Guruja: o item 15 do bizu (RETRI.4632) diz que, na cota-parte municipal do IBS, os **80%** seguem o **VAF** (valor adicionado fiscal). Está **errado**: o art. 128, I, da LC 227/2026 (e o art. 158, § 2º, I, da CF) manda distribuir **80% na proporção da população** (conferido no PDF, p.156). Os outros critérios são 10% (aprendizagem e equidade), 5% (preservação ambiental) e 5% em partes iguais.
+
+```flashcard
+front: Quem distribui aos Municípios a parcela do IBS-Estadual que lhes cabe, e por quais critérios?
+back: O **CGIBS**, e não o Estado (art. 118, § 3º, c/c art. 128). Critérios: ==80% população==, 10% aprendizagem e equidade (lei estadual), 5% preservação ambiental (lei estadual) e 5% em montantes iguais para todos os Municípios do Estado.
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 
 **Seção IV — Disposições Finais (arts. 129 a 131)**
 

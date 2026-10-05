@@ -9,7 +9,11 @@ slot do dia, por subtópico da matéria que a Grade Semanal marca para o slot.
     python3 PY/plano-dia.py --diag Penal        # audita casamentos e métricas de uma matéria
     python3 PY/plano-dia.py --diag-santos       # confere LTM ISS SANTOS/Checklist Santos por bloco.md
 
-Até SANTOS_ATE (18/10/2026), os slots de Santos só sugerem tópicos do edital de Santos (modo Santos).
+Até SANTOS_ATE (18/10/2026), os slots de Santos só sugerem tópicos do edital de Santos (modo Santos),
+com o roteiro da reta final (ROTEIRO_RETA_FINAL) dando ×1,5 ao assunto da fase do dia.
+
+Cada item com heading mostra o chip 🃏 dos flashcards desse heading (Anki/ … - cards por heading.md, via
+Anki/Cards por heading - índice.md) e cada slot fecha com a seção Flashcards.
 
 Cada item traz também o ASSUNTO no TEC (código, nome, nº de questões e link, lidos de
 Questoes/TEC - Árvore de assuntos.md, gerada por PY/tec-arvore.py) e ONDE achar (link do
@@ -62,11 +66,14 @@ ENFASE = {
     "S4": [("revisar", 2), ("questoes", 2), ("ler", 1)],
     "S5": [("questoes", 2), ("revisar", 2), ("ler", 2)],
 }
-ROTULO_ACAO = {"ler": "Ler", "questoes": "Fazer questões", "revisar": "Revisar"}
+ROTULO_ACAO = {"ler": "Ler", "questoes": "Fazer questões", "revisar": "Revisar", "flash": "Flashcards"}
+N_FLASH = 3  # headings de flashcards por slot (seção "Flashcards", depois das demais)
+MIN_CARDS_FLASH = 3  # heading com menos cards só aparece como chip no item, não como bloco de revisão
+BIZU_ALTA = "Bizu Guruja — prioridade ALTA"  # tópico do Checklist Santos: revisar sempre
 
 # Roteiro do slot. São ESTIMATIVAS (ajuste ao seu ritmo): minutos por item e a reserva de
 # registro no fim. Item que não cabe no orçamento do slot vira "se sobrar tempo".
-MIN_ACAO = {"ler": 20, "questoes": 25, "revisar": 12}
+MIN_ACAO = {"ler": 20, "questoes": 25, "revisar": 12, "flash": 10}
 MIN_REGISTRO = 5
 QUESTOES_POR_ITEM = "10–15"
 
@@ -664,6 +671,101 @@ def pares_do_caderno(materia):
 
 
 # ---------------------------------------------------------------------------
+# Roteiro da reta final (ISS Santos) e flashcards por heading
+# ---------------------------------------------------------------------------
+
+# Fases da nota "Claude/Claude - Diagnóstico e Plano Reta Final ISS Santos" (dias 1 a 14 a partir de 04/10).
+# Itens cujo tópico/heading casa com alguma palavra da fase do dia ganham ×BOOST_FASE no score. A grade
+# continua mandando na matéria de cada slot; o roteiro só reordena dentro dela.
+BOOST_FASE = 1.5
+ROTEIRO_RETA_FINAL = [
+    (date(2026, 10, 4), date(2026, 10, 5), "ISS/ITBI (LC 116) e Constituição da Cia (Lei 6.404)",
+     ("issqn", "imposto sobre servicos", "itbi", "impostos municipais", "sociedades por acoes", "6.404")),
+    (date(2026, 10, 6), date(2026, 10, 9), "Taxas de Santos, PAF e Dívida Ativa (CTM)",
+     ("taxas", "processo administrativo fiscal", "divida ativa", "nfs-e", "3.750")),
+    (date(2026, 10, 10), date(2026, 10, 13), "Reforma Tributária (LC 214 e 227) e LOM de Santos",
+     ("reforma", "lc 214", "lc 227", "cgibs", "ibs", "cbs", "lei organica", "loms", "ce-sp")),
+    (date(2026, 10, 14), date(2026, 10, 17), "LRF, Auditoria governamental e Estatística",
+     ("responsabilidade fiscal", "lrf", "auditoria", "estatistica", "probabilidade", "dispersao")),
+]
+PROVA_SANTOS = date(2026, 10, 18)
+
+
+def fase_reta_final(hoje):
+    """(n do dia 1-14, descrição, palavras) da fase do roteiro, ou None fora de 04/10-17/10 e do modo Santos."""
+    if not santos_ativo(hoje):
+        return None
+    for ini, fim, desc, palavras in ROTEIRO_RETA_FINAL:
+        if ini <= hoje <= fim:
+            return (hoje - ROTEIRO_RETA_FINAL[0][0]).days + 1, desc, palavras
+    return None
+
+
+def boost_fase(u, fase):
+    if not fase:
+        return 1.0
+    alvo = chave(" ".join(filter(None, [u.santos or "", u.topico, u.heading_txt() or ""])))
+    return BOOST_FASE if any(chave(p) in alvo for p in fase[2]) else 1.0
+
+
+CARDS_DIR = VAULT / "Anki"
+INDICE_CARDS = CARDS_DIR / "Cards por heading - índice.md"
+_cards = None
+
+
+def cartoes():
+    """{stem da nota: {chave(heading): {'n', 'arquivo', 'secao'}}} lido de Anki/Cards por heading - índice.md
+    e dos arquivos '… - cards por heading*.md' (tabela Resumo + seções `##`, na mesma ordem). {} se não houver."""
+    global _cards
+    if _cards is not None:
+        return _cards
+    _cards = {}
+    if not INDICE_CARDS.exists():
+        return _cards
+    for l in nfc(INDICE_CARDS.read_text(encoding="utf-8")).split("\n"):
+        c = celulas(l)
+        if not c or len(c) < 3 or not c[0].startswith("[["):
+            continue
+        stem = re.match(r"\[\[([^\]#|]+)", c[0]).group(1).strip()
+        for nome in re.findall(r"\[\[([^\]#|]+)\]\]", c[2]):
+            arq = CARDS_DIR / f"{nome}.md"
+            if not arq.exists():
+                continue
+            linhas = nfc(arq.read_text(encoding="utf-8")).split("\n")
+            resumo, secoes, em_resumo = [], [], False
+            for ln in linhas:
+                if ln.startswith("## "):
+                    em_resumo = ln.strip() == "## Resumo"
+                    if not em_resumo:
+                        secoes.append(ln[3:].strip())
+                elif em_resumo:
+                    m = re.match(r"^\|\s*\[\[[^\]#|]+#([^\]|]+)\]\]\s*\|\s*(\d+)\s*\|", ln)
+                    if m:
+                        resumo.append((m.group(1).strip(), int(m.group(2))))
+            por_chave = {chave(x): x for x in secoes}
+            for k, (head, n) in enumerate(resumo):
+                secao = secoes[k] if len(secoes) == len(resumo) else (
+                    por_chave.get(chave(head.replace(":", " -"))) or por_chave.get(chave(head)))
+                if secao:
+                    _cards.setdefault(stem, {})[chave(limpar_titulo(head))] = {
+                        "n": n, "arquivo": arq.relative_to(VAULT).as_posix(), "secao": secao}
+    return _cards
+
+
+def cards_do(u):
+    """Flashcards do heading do item, ou None (sem heading, sem arquivo ou heading sem card)."""
+    if not u.heading:
+        return None
+    c = cartoes().get(u.nota_exibida().stem, {}).get(chave(u.heading_txt() or ""))
+    return c if c and c["n"] > 0 else None
+
+
+def uri_cards(c):
+    return (f"obsidian://adv-uri?vault={quote(VAULT.name)}&filepath={quote(c['arquivo'])}"
+            f"&heading={quote(c['secao'])}")
+
+
+# ---------------------------------------------------------------------------
 # Unidades de estudo (subtópicos) e classificação
 # ---------------------------------------------------------------------------
 
@@ -968,6 +1070,9 @@ def dicas(acao, u, razoes, hoje):
 
     if not u.heading:
         onde.append((f"Criar heading em {u.nota.stem}", uri(u.nota)))
+    cartao = cards_do(u)
+    if cartao:
+        onde.append((f"🃏 {cartao['n']} cards · {cartao['secao']}", uri_cards(cartao)))
     no = no_tec(u)
     if no:
         qtd = f" ({no['n']:,})".replace(",", ".") if no["n"] is not None else ""
@@ -1006,8 +1111,33 @@ def dicas(acao, u, razoes, hoje):
         como = (f"Tópico do edital de Santos sem heading no vault-ba: crie “{u.topico}” em {u.nota.stem} "
                 "a partir da lei/material e marque o que a banca cobra. " + como)
     if u.ibam:
-        como += f" IBAM: {u.ibam}"
+        como += f" {u.ibam}" if u.ibam.startswith("Guruja") else f" IBAM: {u.ibam}"
+    if cartao and acao in ("revisar", "questoes"):
+        como += f" Antes ou depois: {cartao['n']} flashcards deste heading (chip 🃏)."
     return {"onde": onde, "como": como, "tec": no}
+
+
+def secao_flash(itens_plano, unidades, hoje):
+    """Seção 'Flashcards' do slot: primeiro os headings que já estão em Revisar/Fazer questões (o card
+    reforça o que o plano manda revisar ou testar), depois os de maior peso com cards. Até N_FLASH."""
+    vistos, saida = set(), []
+    nos_itens = [(a, u) for a, its in itens_plano for u, _, ex in its if ex.get("cabe", True)]
+    resto = sorted(unidades, key=lambda x: -x.peso)
+    for origem, u in [(a, u) for a, u in nos_itens if a in ("revisar", "questoes")] + [(None, u) for u in resto]:
+        c = cards_do(u)
+        k = (u.nota_exibida().stem, u.heading_txt())
+        if not c or c["n"] < MIN_CARDS_FLASH or k in vistos or len(saida) >= N_FLASH:
+            continue
+        vistos.add(k)
+        motivo = {"revisar": "heading que o plano manda revisar", "questoes": "heading do plano em Fazer questões"}.get(
+            origem, "heading de maior peso do slot com cards")
+        extra = {"onde": [(f"🃏 {c['n']} cards · {c['secao']}", uri_cards(c)),
+                          (f"Heading · {u.heading_txt()}", uri(u.heading[0], u.heading[3]))],
+                 "como": ("Passe os cards do heading no Anki (ou abra o chip 🃏). Errou ou hesitou: volte ao "
+                          "heading, releia o trecho e refaça o card. Reveja aqui só o que o heading cobre."),
+                 "tec": None}
+        saida.append((u, [f"{c['n']} flashcards", motivo], extra))
+    return saida
 
 
 def alocar(minutos, secoes):
@@ -1281,6 +1411,7 @@ def plano(hoje):
     dia = DIAS[hoje.weekday()]
     grade = ler_grade()
 
+    fase_rf = fase_reta_final(hoje)
     slots = []
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
@@ -1351,8 +1482,13 @@ def plano(hoje):
                 por_acao = {"ler": [], "questoes": [], "revisar": []}
                 for u in unidades:
                     r = classificar(u, hoje)
+                    if not r and (u.santos or "").startswith(BIZU_ALTA) and u.conteudo >= MIN_CONTEUDO:
+                        # bizu Guruja: prioridade ALTA se revisa sempre, mesmo acertando e mesmo em dia
+                        r = ("revisar", u.peso * 0.5, ["bizu Guruja: prioridade ALTA, revisar sempre (mesmo acertando)"])
+                    if not r and fase_rf and boost_fase(u, fase_rf) > 1 and u.conteudo >= MIN_CONTEUDO:
+                        r = ("revisar", u.peso * 0.4, [f"roteiro da reta final (dia {fase_rf[0]}): {fase_rf[1]}"])
                     if r:
-                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota), u, r[2]))
+                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf), u, r[2]))
                 for acao, n in ENFASE.get(slot, [("ler", 2), ("questoes", 2), ("revisar", 2)]):
                     if acao == "ler" and fase in ("consolidação", "reta final"):
                         continue
@@ -1361,6 +1497,10 @@ def plano(hoje):
                     itens = sorted(por_acao[acao], key=lambda x: -x[0])[:n]
                     s["secoes"].append((acao, [(u, razoes, dicas(acao, u, razoes, hoje))
                                                for _, u, razoes in itens]))
+                alocar(minutos, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
+                flash = secao_flash(s["secoes"], unidades, hoje)
+                if flash:
+                    s["secoes"].append(("flash", flash))
                 s["usado"], s["orcamento"] = alocar(minutos, s["secoes"])
         slots.append(s)
 
@@ -1368,6 +1508,8 @@ def plano(hoje):
           else "S1 · 30 min · revisão ativa — use o painel S1 - Revisão de ontem")
     return {"data": hoje, "dia": NOME_DIA[hoje.weekday()], "semana": semana, "fase": fase,
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
+            "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
+                            "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
             "fechamento_ok": fech is not None}
 
 
@@ -1416,6 +1558,10 @@ def faixa(extra):
 def render_texto(p):
     out = [f"PLANO DO DIA — {p['dia']}, {p['data'].strftime('%d/%m/%Y')} · "
            f"semana {p['semana']} do ciclo · fase {p['fase']}", "", p["s1"], f"Fechamento: {p['fechamento']}"]
+    if p.get("reta_final"):
+        rf = p["reta_final"]
+        out.append(f"RETA FINAL ISS SANTOS — dia {rf['dia']} de 14 · faltam {rf['faltam']} dias para a prova · "
+                   f"fase: {rf['desc']} (×{BOOST_FASE:g} no assunto da fase)")
     if not p["tem_grade"]:
         out.append("\n(tabela da Grade Semanal não encontrada)")
     for s in p["slots"]:
@@ -1490,12 +1636,13 @@ li.item.simulado { border-left: 3px solid #7b5cc4; padding-left: .6rem; }
 li.item.corrigir { border-left: 3px solid #c0392b; padding-left: .6rem; }
 li.item.fechar { border-left: 3px solid #1f9c96; padding-left: .6rem; }
 li.item.escrever { border-left: 3px solid #c9822a; padding-left: .6rem; }
-li.item.ler, li.item.questoes, li.item.revisar { border-left: 3px solid; padding-left: .6rem; }
-li.item.ler { border-color: #3a7ebf; } li.item.questoes { border-color: #2f9e58; } li.item.revisar { border-color: #c9822a; }
+li.item.ler, li.item.questoes, li.item.revisar, li.item.flash { border-left: 3px solid; padding-left: .6rem; }
+li.item.ler { border-color: #3a7ebf; } li.item.questoes { border-color: #2f9e58; } li.item.revisar { border-color: #c9822a; } li.item.flash { border-color: #8e5ac8; }
 .dica { margin: 1rem 0; padding: .6rem .9rem; border-radius: .5rem; font-size: .88rem;
   background: rgba(74,125,187,.12); border: 1px solid rgba(74,125,187,.3); }
 .dica strong { display: block; margin-bottom: .2rem; }
-h3.ler { color: #3a7ebf; } h3.questoes { color: #2f9e58; } h3.revisar { color: #c9822a; }
+h3.ler { color: #3a7ebf; } h3.questoes { color: #2f9e58; } h3.revisar { color: #c9822a; } h3.flash { color: #8e5ac8; }
+.dica.reta { background: rgba(201,130,42,.12); border-color: rgba(201,130,42,.4); }
 ul.itens { list-style: none; margin: 0; padding: 0; }
 li.item { display: flex; gap: .7rem; margin: .7rem 0; align-items: flex-start; }
 li.item .chk { display: flex; flex-direction: column; align-items: center; gap: .15rem; min-width: 4.6rem; }
@@ -1575,6 +1722,11 @@ def render_html(p):
          f'<div class="sub">semana {p["semana"]} do ciclo · fase {escape(p["fase"])}</div>',
          f'<div class="s1">{escape(p["s1"])}</div>',
          f'<div class="{"funcao" if p["fechamento_ok"] else "aviso"}">Fechamento: {escape(p["fechamento"])}</div>']
+    if p.get("reta_final"):
+        rf = p["reta_final"]
+        h.append(f'<div class="dica reta"><strong>Reta final ISS Santos · dia {rf["dia"]} de 14 · faltam '
+                 f'{rf["faltam"]} dias para a prova (18/10)</strong>Fase de hoje: {escape(rf["desc"])}. '
+                 f'O assunto da fase sobe ×{BOOST_FASE:g} dentro de cada slot; a grade continua mandando na matéria.</div>')
     if not p["tem_grade"]:
         h.append('<div class="aviso">Tabela da Grade Semanal não encontrada.</div>')
 

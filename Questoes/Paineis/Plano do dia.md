@@ -90,6 +90,16 @@ O slot fecha com **5 min de registro**: anotar o que foi erro de leitura, de lac
 
 A página HTML tem **checklist do dia**: cada item tem um checkbox, com progresso por slot e no topo, e **Ocultar feitos** limpa a tela conforme você avança. O estado fica no navegador (por dia). Os chips *S1 · revisão de ontem* e *Capturas* ficam na barra fixa.
 
+## Reta final do ISS Santos, bizu do Guruja e flashcards (05/10/2026)
+
+Até a prova (18/10/2026) o plano ganhou três reforços, todos opcionais e sem armazenar nada:
+
+- **Roteiro por fase.** `ROTEIRO_RETA_FINAL` no topo do script segue a nota [[Claude - Diagnóstico e Plano Reta Final ISS Santos]]: 04–05/10 ISS/ITBI e Lei 6.404; 06–09/10 Taxas de Santos, PAF e Dívida Ativa; 10–13/10 Reforma Tributária e LOM; 14–17/10 LRF, Auditoria governamental e Estatística. O topo da página mostra "dia N de 14 · faltam X dias" e o assunto da fase ganha ×1,5 no score **dentro do slot** (a grade continua mandando na matéria). Assunto da fase que estaria "em dia" entra em *Revisar* com o motivo "roteiro da reta final".
+- **Bizu do Guruja.** O `Checklist Santos por bloco` ganhou três tópicos, **ALTA / MÉDIA / BAIXA**, com os headings que o bizu de Reforma Tributária (RETRI.4632) priorizou: foco ×1,6 / ×1,2 / ×0,7. Heading de prioridade **ALTA** que estaria em dia entra em *Revisar* mesmo assim ("revisar sempre, mesmo acertando"). O texto do bizu vai no "como" do item, sem o prefixo "IBAM:".
+- **Flashcards por heading.** Cada item com heading mostra o chip **🃏 N cards · heading**, que abre o heading certo em `Anki/<matéria> - cards por heading.md` (lido de `Anki/Cards por heading - índice.md`). Cada slot fecha com a seção **Flashcards** (até 3 headings, 10 min cada, só os de pelo menos 3 cards): primeiro os que já estão em *Revisar* ou *Fazer questões* e cabem no slot, depois os de maior peso com cards. Sem a pasta `Anki/`, o plano roda igual, sem os chips.
+
+Para conferir o que o script leu: `python3 PY/plano-dia.py --diag-santos` (Checklist) e `--texto --data AAAA-MM-DD` (qualquer dia).
+
 ## Mapeamentos que o script assume
 
 - **Direito Tributário** inclui `P2 - Reforma Tributária` (a grade não dá slot próprio à Reforma). **Ciências de Dados** são as quatro notas de Fluência de Dados (mesmo checklist). **Segurança da Informação** é `P2 - Tecnologia da Informação` inteira. **Contabilidade de Custos** é só a seção `# CONTABILIDADE DE CUSTOS` da nota de Avançada, com o checklist próprio dela.

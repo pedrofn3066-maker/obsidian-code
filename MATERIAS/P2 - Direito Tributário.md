@@ -338,6 +338,13 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 Instituída por **lei municipal ou distrital**, respeitados legalidade, irretroatividade, **anterioridade anual e nonagesimal** (CF 150, I e III, "a", "b", "c").
 Desde a **Lei Complementar nº 227/2026**, o art. 82-A deixou de cobrir só iluminação pública: o Município e o DF podem instituir a contribuição também para custear, expandir e melhorar <mark>sistemas de monitoramento para segurança e preservação de logradouros públicos</mark>. ⚠️ É <mark>facultada</mark> a cobrança na fatura de energia elétrica — não é obrigatório usar essa via.
 
+```flashcard
+front: Além da iluminação pública, o que a COSIP (art. 82-A do CTN) passou a poder custear?
+back: **Sistemas de monitoramento para segurança e preservação de logradouros públicos**; e não só o custeio: também a **expansão** e a **melhoria** (LC 227/2026).
+```
+**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "COSIP (art. 82-A)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+
 > [!quote]- Texto literal: Art. 82-A, caput e §§1º-2º (L. 5.172/1966, redação da LC 227/2026, p. 1)
 > Art. 82-A Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal.
 >
@@ -5322,6 +5329,13 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 | Base de cálculo | valor venal do bem ou direito; critérios técnicos (pelo menos 1): preços do mercado imobiliário, dados de cartórios/bancos, características do imóvel, outros parâmetros técnicos |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
 
+```flashcard
+front: ITBI (CTN, art. 35): quais as hipóteses do fato gerador e qual a exclusão expressa?
+back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóveis; transmissão onerosa de **direitos reais** sobre imóveis, ==exceto os de garantia==; e **cessão onerosa** de direitos relativos a essas transmissões.
+```
+**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+
 ⚠️ **Base de cálculo do ITBI × IPTU (STJ, Tema 1.113):** a expressão "valor venal" do art. 38 do CTN é o <mark style="background:#fff88f">valor do imóvel transmitido <span class="g-cond">em condições normais de mercado</span></mark>, e a base do ITBI <span class="g-cond">não está vinculada à base do IPTU</span>, que nem sequer pode ser usada como **piso** de tributação. O valor da transação declarado pelo contribuinte goza da **presunção** de que é condizente com o valor de mercado, e o Município **não pode arbitrar previamente** a base com um valor de referência fixado unilateralmente; o Fisco só afasta o valor declarado por <span class="g-cond">processo administrativo próprio</span>.
 
 > [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
@@ -5361,6 +5375,13 @@ Art. 39: **revogado (2026)**.
 >
 > § 4º O disposto neste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.
 **Art. 38, §§3º-4º** (Incluídos pela LC 227/2026): as administrações tributárias municipais/distritais devem <mark>divulgar os critérios</mark> usados para estimar o valor venal, e o contribuinte pode contestá-los por <mark>avaliação contraditória</mark> em procedimento específico (§3º); os serviços registrais e notariais (cartórios) devem <mark>compartilhar as informações</mark> das operações com imóveis com o Fisco municipal/distrital, sob pena de multa (§4º).
+
+```flashcard
+front: O Município pode fixar o valor venal do ITBI sem divulgar os critérios utilizados?
+back: **Não.** A administração tributária deve **divulgar os critérios** de estimativa do valor venal, e o contribuinte pode contestá-los por **avaliação contraditória** (art. 38, § 3º, CTN, incluído pela LC 227/2026).
+```
+**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 
 **Art. 41** (redação da LC 227/2026): o imposto compete ao <mark>Município da situação do bem</mark>, ou ao Distrito Federal — mesma regra de sempre, só reescrita.
 
