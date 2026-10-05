@@ -31,7 +31,7 @@ Em `.claude/skills/` e `.claude/commands/`:
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
-- `/tutor` — explicação com humor, Palácio da Memória e `==termo crucial==` (cloze do plugin de flashcards, diferente dos blocos ```` ```flashcard ```` do `/treino`). Nasceu para o Gemini e agora é compartilhado: os dois agentes usam o mesmo arquivo. Ao final pergunta se deve salvar em `Claude/Claude - <Matéria>.md` (callouts colapsáveis, agrupados por heading `### DD/MM` como nos `ERRO *.md`) e registrar em `Claude/Claude - Controle de Estudos Diários.md`. Só grava depois do "sim" do Pedro.
+- `/tutor` — aula didática (humor, Palácio da Memória, `==termo crucial==`, que é cloze do plugin de flashcards e não os blocos ```` ```flashcard ```` do `/treino`) sempre costurada ao cofre: heading exato, peso VINTEUM, erros do Pedro, provas que cobraram e diagnóstico da nota. Nasceu para o Gemini e agora é compartilhado: os agentes usam o mesmo arquivo. Detalhes de gravação em `copilot/skills/tutor/salvar.md`; `PY/checar-pontes.py` confere os wikilinks da nota salva. Ao final pergunta se deve salvar em `Claude/Claude - <Matéria>.md` (callouts colapsáveis, agrupados por heading `### DD/MM` como nos `ERRO *.md`) e registrar em `Claude/Claude - Controle de Estudos Diários.md`. Só grava depois do "sim" do Pedro.
 - `/tec-erros` — JSON de erradas do TEC → entradas em `Erradas/ERRO <matéria>.md`.
 - `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
