@@ -137,7 +137,17 @@ Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a
 Art. 78. Parágrafo único. Considera-se regular o **exercício do poder de polícia** quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que <mark style="background:rgba(240, 200, 0, 0.2)">a lei tenha como discricionária</mark>, sem abuso ou desvio de poder.
 
 ![](https://cdn.tecconcursos.com.br/img/teoria/importante.png)
-**O regime jurídico servirá como principal parâmetro para diferenciar as taxas das tarifas.** As taxas, por serem tributos, estão sujeitas ao direito público e seus princípios. Já as tarifas, seguem os princípios do direito privado.
+<mark style="background:#fff88f">**O regime jurídico servirá como principal parâmetro para diferenciar as taxas das tarifas.**</mark> As taxas, por serem tributos, estão sujeitas ao <span class="g-comp">direito público</span> e seus princípios. Já as tarifas, seguem os princípios do <span class="g-comp">direito privado</span>.
+
+⚠️ **Preço público (tarifa) × taxa:** a remuneração pelo <mark style="background:#fff88f">uso <span class="g-cond">facultativo</span> de bem público, mediante autorização</mark>, é **preço público** e tem natureza **não tributária**: nasce do acordo entre o particular que quer usar o bem e o Poder Público que autoriza, sem <span class="g-cond">compulsoriedade</span>, sem serviço público específico e divisível e sem poder de polícia. Exemplo: restaurante que paga para pôr mesas de uso reservado em espaço da rua. *(Exemplo e raciocínio do comentário do TEC, que cita Ricardo Alexandre (doutrina). O critério da compulsoriedade é o da Súmula STF 545, que está abaixo, em "Limitações ao Poder de Tributar".)*
+
+> [!quote]- Súmula 356 do STJ: tarifa básica da telefonia fixa
+> "É legítima a cobrança da tarifa básica pelo uso dos serviços de telefonia <span class="g-cond">fixa</span>."
+>
+> STJ, Primeira Seção, julgada em 25/06/2008, DJ 08/09/2008. Precedentes: REsp 994.144/RS, 983.501/RS, 870.600/PB, 872.584/RS e 911.802/RS.
+>
+> ⚠️ A súmula fala só em telefonia **fixa**. Para a assinatura mensal da telefonia **móvel**, o comentário do TEC cita doutrina (Nehemias Melo) de que não seria nem tarifa nem taxa: é opinião doutrinária, não súmula.
+> **Fonte (internet, 05/10/2026):** [STJ, arquivo do cidadão, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3) (enunciado, órgão, datas e precedentes).
 
 ⚠️ Taxa pela emissão de guia/carnê de recolhimento é inconstitucional (STF): a emissão do carnê (ex.: IPTU) não é serviço público prestado ao contribuinte, mas atividade administrativa de arrecadação no interesse exclusivo do Fisco.
 
@@ -245,6 +255,12 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 | Poder de polícia regular | órgão competente, dentro da lei, com devido processo legal, sem abuso ou desvio de poder |
 | Efetiva × potencial | efetiva: usufruído pelo contribuinte; potencial: serviço disponível, ainda que não utilizado |
 | Específico × divisível | específico: pode ser destacado em unidades autônomas; divisível: utilizável separadamente por cada usuário |
+
+⚠️ **Custas judiciais são taxa (taxa judiciária):** o STF entende que a taxa judiciária é **tributo da espécie taxa**, porque remunera serviço público **específico e divisível** (a prestação jurisdicional), e não preço público. Deve ser <span class="g-cond">proporcional ao custo da atividade do Estado</span> a que se vincula e ter <span class="g-cond">um limite</span>, para não inviabilizar o acesso à Justiça (ADI 948/GO).
+
+> [!quote]- Ementa da ADI 948/GO (Rel. Min. Francisco Rezek, Pleno, 09/11/1995)
+> "TAXA JUDICIÁRIA. NATUREZA JURÍDICA: TRIBUTO DA ESPÉCIE TAXA. [...] Ela resulta da prestação de serviço público específico e divisível, cuja base de cálculo é o valor da atividade estatal deferida diretamente ao contribuinte. A taxa judiciária deve, pois, ser proporcional ao custo da atividade do Estado a que se vincula. E há de ter um limite, sob pena de inviabilizar, à vista do valor cobrado, o acesso de muitos à Justiça. Ação direta julgada parcialmente procedente, para declarar a inconstitucionalidade dos §§ 2º e 5º do artigo 114 do Código Tributário de Goiás."
+> **Fonte:** ementa transcrita no comentário do TEC (questão #2173344, VUNESP/Piracicaba 2022). O portal do STF não abriu na consulta (HTTP 403); o resultado (taxa, proporcionalidade, limite, §§ 2º e 5º do art. 114 inconstitucionais) bate com resumos em páginas secundárias. Conferir no portal do STF quando possível.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q77 (gab. D · preliminar)
 > **Trecho usado:** "Fato gerador | (i) exercício regular do poder de polícia ou (ii) utilização, efetiva ou potencial, de serviço público específico e divisível"
@@ -504,11 +520,11 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 **Imunidade subjetiva (art. 150, VI, "c")** — vedado instituir impostos sobre patrimônio, renda ou serviços de: partidos políticos (inclusive suas fundações), entidades sindicais **dos trabalhadores**, instituições de educação e de assistência social sem fins lucrativos — atendidos os requisitos de lei.
 
 **Princípio da anualidade tributária — extinto pela CF/88.** Antes de 1988, um tributo só podia ser cobrado se constasse da Lei Orçamentária Anual (Súmula STF 545). A CF/88 não repetiu essa exigência: hoje a previsão na LOA não é condição para a cobrança do tributo.
-> Súmula STF 545. Preços de serviços públicos e taxas não se confundem, porque estas, diferentemente daqueles, são compulsórias e têm sua cobrança condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
+> Súmula STF 545. <mark style="background:#fff88f">Preços de serviços públicos e taxas não se confundem</mark>, porque estas, diferentemente daqueles, são <span class="g-cond">compulsórias</span> e têm sua cobrança condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
 
 Mesmo sem a anualidade, a legalidade tributária estrita permanece: não há tributação sem representação democrática (STF, RE 414.249 AgR).
 
-Distinção de regime: preço público/tarifa é facultativo; taxa é compulsória e pressupõe serviço público de prestação obrigatória ou exercício de poder de polícia (STF, STA 710 MC).
+Distinção de regime: <mark style="background:#fff88f">preço público/tarifa é <span class="g-cond">facultativo</span>; taxa é <span class="g-cond">compulsória</span></mark> e pressupõe serviço público de prestação obrigatória ou exercício de poder de polícia (STF, STA 710 MC).
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Anterioridade geral e nonagesimal** aplica-se à <mark>redução ou supressão de benefícios e incentivos fiscais</mark>, porque configuram majoração indireta de tributos, observadas as exceções constitucionais de cada tributo (STF, Plenário, RE 1.473.645/PA, 21/03/2025, Info 1170; no mesmo sentido RE 564.225 AgR-EDv-AgR, 20/11/2019). — *Resumo Jurisp. Trib., p. 8–9*
@@ -5305,6 +5321,18 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 | Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
 | Base de cálculo | valor venal do bem ou direito; critérios técnicos (pelo menos 1): preços do mercado imobiliário, dados de cartórios/bancos, características do imóvel, outros parâmetros técnicos |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
+
+⚠️ **Base de cálculo do ITBI × IPTU (STJ, Tema 1.113):** a expressão "valor venal" do art. 38 do CTN é o <mark style="background:#fff88f">valor do imóvel transmitido <span class="g-cond">em condições normais de mercado</span></mark>, e a base do ITBI <span class="g-cond">não está vinculada à base do IPTU</span>, que nem sequer pode ser usada como **piso** de tributação. O valor da transação declarado pelo contribuinte goza da **presunção** de que é condizente com o valor de mercado, e o Município **não pode arbitrar previamente** a base com um valor de referência fixado unilateralmente; o Fisco só afasta o valor declarado por <span class="g-cond">processo administrativo próprio</span>.
+
+> [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
+> "A base de cálculo do ITBI é o valor do imóvel transmitido em condições normais de mercado, não estando vinculada à base de cálculo do IPTU, que nem sequer pode ser utilizada como piso de tributação."
+>
+> "O valor da transação declarado pelo contribuinte goza da presunção de que é condizente com o valor de mercado, que somente pode ser afastada pelo fisco mediante a regular instauração de processo administrativo próprio."
+>
+> "O Município não pode arbitrar previamente a base de cálculo do ITBI com respaldo em valor de referência por ele estabelecido de forma unilateral."
+>
+> Primeira Seção do STJ, julgado em 24/02/2022 (REsp 1.937.821/SP, Rel. Min. Gurgel de Faria; DJe 03/03/2022; Informativo 730).
+> **Fonte (internet, 05/10/2026):** [STJ, notícia sobre o julgamento](https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/09032022-Base-de-calculo-do-ITBI-e-o-valor-do-imovel-transmitido-em-condicoes-normais-de-mercado--define-Primeira-Secao.aspx) (teses 1 e 3 literais; a tese 2 conforme resumo da mesma Seção) e Informativo de Jurisprudência nº 730 (data e relator). Conferir a redação integral da tese 2 no acórdão.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q104 (gab. A · preliminar)
 > **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia"

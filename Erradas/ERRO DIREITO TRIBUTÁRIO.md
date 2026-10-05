@@ -23,6 +23,7 @@ tags:
 - **Tributos municipais (ITBI, IPTU, ISS) — caderno C11 LTM (02/10/2026):** 5 erros, e quatro deles em dispositivo que o cofre **já tinha**: ITBI sem incidência na realização de capital (#4189317, art. 156, §2º, I e CTN 36/37; marquei "domicílio" em vez de situação do bem), ISS×ICMS e o subitem 40.01 (#4122705, a mesma questão já absorvida da prova SEFAZ-CE) e o piso de 2% sem benefício (#4163873, art. 8º-A, §1º), além de obrigação × crédito × vencimento no ISS por homologação (#3912061). **Lacunas de conteúdo:** Súmula 656 (ITBI sem progressividade), Tema 523 numerado (IPTU) e art. 2º, I da LC 116 (exportação de serviços) não estão no cofre.
 - **Padrão de comportamento — o acréscimo ou restritor no fim da frase (caderno C11, 02/10/2026; repete o padrão de 30/09):** em 2 dos 5 erros aceitei a parte que conhecia e deixei passar o que a frase acrescentava ou restringia: #4056948 ("**somente** são legítimas após a EC 29/2000") e #4163873 (5% e 2% certos, mas "admitidas isenções em casos sociais"). Ler até o ponto final e perguntar o que a frase **acrescenta** ao que o artigo diz.
 - **Simples Nacional (LC 123/2006) — caderno C09 DTRIB Ninja ISS/Santos (04/10/2026):** os 7 erros do caderno são da LC 123, e **4 dos 7 caíram em dispositivo que o cofre não tem**: o art. 2º (CGSN, Fórum Permanente e CGSIM: #2865868 e #2311321, dois erros no mesmo assunto), o art. 70 (ME/EPP deliberam por mais da metade do capital, #2266206) e os §§ 13, 15-B e 16-A do art. 18-A (MEI: Rais, cancelamento em **12 meses**, baixa pelo portal, #2270033). Os outros 3 (#2336241 retenção de ISS, #2590850 MEI, #2590863 impedimentos do art. 17) já tinham lastro grifado no cofre: ali o erro foi de memória da regra. **Conteúdo, não comportamento:** 4 dos 7 foram um dado trocado que eu não tinha fixado — 4 representantes dos Municípios no CGSN em vez de 2 (#2311321), 180 dias em vez de 12 meses (#2270033), opção do MEI "alterável" em vez de irretratável (#2590850) e 3/5 tomado como quórum em vez de "mais da metade" (#2266206). Reler o art. 2º, o art. 18-A (§§ 5º, 13, 15-B, 16-A) e o art. 70 antes da próxima bateria; os dois primeiros ainda precisam entrar no cofre. Ver as entradas de 04/10.
+- **Taxa × preço público e SV 29 — caderno C10 DTRIB Ninja ISS/Santos (05/10/2026):** 2 erros. (1) Preço público (VUNESP/Piracicaba, #2173344): marquei a assinatura da telefonia **móvel**; a Súmula 356 do STJ é da telefonia **fixa**, e o preço público é o uso **facultativo** de bem público (espaço da rua). Alvará (poder de polícia) e custas judiciais são taxa. (2) IBAM/Bragança Q20 (#4172053): marquei a (B), do ITBI, como incorreta; a incorreta era a (C), que transforma a SV 29 em proibição total. É a **segunda vez** na SV 29 (27/09, São Vicente): decorar "não há integral identidade" e desconfiar de "vedada" e "sempre".
 - 
 
 ---
@@ -1921,3 +1922,47 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] — a regra geral do art. 3º, caput já estava no cofre e já estava grifada; **não estão no cofre** o inciso XVI (11.02) nem o subitem 11.03 (a nota traz só alguns incisos, como I, III, XV, XVIII e XX), e não os acrescentei aqui (isso é `/triar-inbox`).
 > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:5053` · TEC (comentário da questão), LC nº 116/2003, art. 3º, XVI e lista anexa (11.02 e 11.03)
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Agente Fiscal Pref Piracicaba, 2022, #2173344) — Preço público: uso de espaço da rua por restaurante
+> Trata-se de exemplo de preço público:
+>
+> (A) cobrança realizada junto à conta de consumo de energia elétrica residencial para formação de fundo de universalização de acesso à energia.
+> (B) cobrança pela análise de pedido de concessão de alvará de funcionamento de estabelecimento empresarial sujeito a licenciamento.
+> (C) <mark style="background:rgba(163, 67, 31, 0.2)">cobrança de assinatura mensal por empresa concessionária de serviços de telecomunicação por telefone móvel (telefone celular).</mark>
+> (D) <mark style="background:#affad1">cobrança pela utilização de espaço na rua por restaurante, para colocação de mesas de uso reservado.</mark>
+> (E) cobrança de custas judiciais para ingresso com ação civil ordinária declaratória de inexistência de relação jurídico-tributária.
+>
+> **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+>
+> > [!success] ✅ Resposta — D
+> > O restaurante quer usar um espaço público para fim próprio e o Poder Público autoriza: a cobrança nasce da convergência de duas vontades e é <mark style="background:#fff88f"><span class="g-cond">facultativa</span></mark>, sem serviço público específico e divisível nem poder de polícia. É **preço público**, remuneração não tributária.
+> >
+> > **(A)** fundo de universalização não corresponde a serviço público específico (comentário do TEC). **(B)** análise de alvará é exercício de **poder de polícia**, então é taxa (CTN, art. 78). **(C)** a assinatura da telefonia **móvel** não é preço público para o TEC (que cita doutrina: não é tarifa nem taxa); a Súmula 356 do STJ reconhece a tarifa básica só na telefonia **fixa**. **(E)** custas judiciais são **taxa** judiciária (ADI 948), por serem remuneração do serviço jurisdicional.
+>
+> > [!example]- 🧩 Quadro
+> > | Cobrança | Natureza | Por quê |
+> > | --- | --- | --- |
+> > | (A) fundo de universalização de energia | não é preço público | não há serviço público específico |
+> > | (B) análise de alvará de funcionamento | taxa | exercício do poder de polícia (art. 78, CTN) |
+> > | (C) assinatura mensal de telefonia móvel | não é preço público | a Súmula 356 do STJ é só da telefonia **fixa** |
+> > | (D) uso de espaço da rua por restaurante | **preço público** | uso facultativo de bem público, mediante autorização |
+> > | (E) custas judiciais | taxa judiciária | remuneração do serviço jurisdicional (ADI 948) |
+>
+> > [!warning] ⚠️ Pegadinha da banca
+> > A banca junta cinco cobranças do Estado e pede a única **não tributária**. O que decide é o regime: <span class="g-cond">facultativo/contratual</span> (preço público) × <span class="g-cond">compulsório</span> com serviço ou polícia (taxa). A (C) puxa a Súmula 356 do STJ, que é de telefonia **fixa**; a (B) e a (E) parecem "serviço" mas são taxa.
+>
+> > [!quote]- 📜 Texto literal — Súmula STF 545 (cofre) e art. 78, CTN (comentário do TEC)
+> > Súmula STF 545. <mark style="background:#fff88f">Preços de serviços públicos e taxas não se confundem</mark>, porque estas, diferentemente daqueles, são <span class="g-cond">compulsórias</span> e têm sua cobrança condicionada à prévia autorização orçamentária, em relação à lei que as instituiu.
+> >
+> > Art. 78. Considera-se <span class="g-comp">poder de polícia</span> atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Espécies de Tributos;]] — o cofre já trazia a regra "o regime jurídico é o parâmetro que diferencia taxa de tarifa" (direito público × direito privado), **grifada agora**; entraram agora, pela internet, o parágrafo **Preço público (tarifa) × taxa** (uso facultativo de bem público) e a **Súmula 356 do STJ** (telefonia fixa), com fonte. Em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] entrou a **ADI 948/GO** (custas judiciais são taxa), com a ressalva de que o portal do STF não abriu (a ementa veio do comentário do TEC). Em [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]], a Súmula STF 545 e "preço público/tarifa é facultativo; taxa é compulsória" já estavam e foram **grifadas agora**.
+> > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:140`, `:142` (preço público e Súm. 356), `:259` (ADI 948), `:523`, `:527` · TEC (comentário da questão), [STJ, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3), CTN, art. 78
+
+> [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFT Pref Bragança Paulista, 2026, #4172053) — 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
+> **Marquei:** 🟥 B · **Gabarito:** 🟩 C (a incorreta é a taxa de lixo com "vedada a mesma base do IPTU"; a SV 29 só veda a **integral identidade**)
+>
+> **Por que a (B) estava certa:** o ITBI incide sobre a transmissão *inter vivos* onerosa, e sua base é o valor do imóvel em condições normais de mercado, sem vínculo com a base do IPTU, que nem serve de piso (STJ, Tema 1.113, REsp 1.937.821, via comentário do TEC). O Tema 1.113 entrou no cofre em 05/10, pela internet: [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]], com as três teses e a fonte do STJ.
+>
+> **Repetição:** a SV 29 e a base de cálculo da taxa já pegaram em 27/09 (IBAM, São Vicente). Resolução completa e Lupa da prova: [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]].

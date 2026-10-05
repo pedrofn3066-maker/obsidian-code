@@ -433,7 +433,7 @@
 > **Gabarito:** 🟩 C (oficial) · **Minha resolução:** 🟩 C (concorda)
 >
 > > [!success] ✅ Resposta — C
-> > <mark style="background:#fff88f">A incorreta é a (C)</mark>: a SV 29 admite usar um ou mais elementos da base de cálculo de imposto, desde que **não haja integral identidade**; não veda por inteiro a base do IPTU. As demais estão de acordo: COSIP é tributo (A), o ITBI tem base no valor venal sem se vincular ao do IPTU (B) e a imunidade recíproca alcança autarquias e fundações (D).
+> > <mark style="background:#fff88f">A incorreta é a (C)</mark>: a SV 29 admite usar um ou mais elementos da base de cálculo de imposto, desde que **não haja integral identidade**; não veda por inteiro a base do IPTU. As demais estão de acordo: COSIP é tributo (A), o ITBI tem base no valor venal sem se vincular ao do IPTU (B) e a imunidade recíproca alcança autarquias e fundações (D). Sobre a (B), o comentário do TEC cita o Tema 1.113 do STJ (REsp 1.937.821): a base do ITBI é o valor do imóvel em condições normais de mercado, sem vínculo com a base do IPTU, que nem serve de piso (o Tema 1.113 foi acrescentado ao cofre em 05/10, na seção do ITBI).
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] — marcado (callout `Prova anterior`)
