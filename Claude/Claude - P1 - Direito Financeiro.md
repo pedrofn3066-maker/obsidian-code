@@ -8,6 +8,8 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/10
+
 > [!question]- 04/10/2026 · P1 - Direito Financeiro · PPA x LDO x LOA (Funções e Diferenças)
 > **Pergunta:** entender melhor as diferenças entre PPA, LDO e LOA
 > 
