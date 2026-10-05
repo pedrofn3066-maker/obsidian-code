@@ -24,7 +24,7 @@
 
   /* leitura */
   --cc-font: "Charter", "Iowan Old Style", "Georgia", "Times New Roman", serif;
-  --cc-font-size: 15.5px;
+  --cc-font-size: 17.8px;
   --cc-line-height: 1.7;
   --cc-max-width: 72ch;
   --cc-font-weight: 500;   /* 400 = normal, 500 = médio, 600 = semi-negrito */
@@ -80,6 +80,14 @@
   line-height: var(--cc-line-height) !important;
   max-width: var(--cc-max-width);
   letter-spacing: 0.005em;
+}
+
+/* o Copilot fixa o tamanho no elemento interno (.markdown-rendered, classe tw-text-sm = 0.875rem),
+   então o font-size do .message-content não chega ao texto. Aqui o interno usa o mesmo tamanho. */
+.workspace-leaf-content[data-type="copilot-agent-chat-view"] .message-content .markdown-rendered,
+.workspace-leaf-content[data-type="copilot-chat-view"] .message-content .markdown-rendered {
+  font-size: var(--cc-font-size) !important;
+  line-height: var(--cc-line-height) !important;
 }
 
 /* negrito continua mais forte que o texto base.

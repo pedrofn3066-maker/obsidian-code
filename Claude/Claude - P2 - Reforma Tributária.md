@@ -8,4 +8,61 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/10
 
+> [!question]- 05/10/2026 · P2 - Reforma Tributária · Órgãos do CGIBS: subordinações, quem preside e competências que confundem
+> **Pergunta:** visual dos órgãos do CGIBS com subordinações, principais competências, quem preside cada um e as competências que geram dúvida, com analogia lógica.
+>
+> **Explicação do Tutor:**
+> O art. 7º lista ==7 órgãos==. O ==Conselho Superior== (54 membros) está no topo e **todos** os demais lhe são subordinados: Secretaria-Geral, Assessoria, Corregedoria, Auditoria Interna e Diretoria Executiva. As 9 diretorias integram a Diretoria Executiva. O Presidente preside o Conselho, mas quem ==elege e destitui== os diretores é o próprio Conselho (art. 11, I). Ao Presidente cabe só ==dar posse== (art. 12, VI). Fora da estrutura, o controle externo é dos Tribunais de Contas (art. 40).
+>
+> > [!example]- 🗺️ Mapa dos órgãos (diagrama)
+> > ```mermaid
+> > flowchart TD
+> >     CS["🏛️ CONSELHO SUPERIOR<br/>54 membros (27 Estados+DF / 27 Municípios+DF)<br/>preside: o Presidente"]
+> >     CS --> PRES["👤 Presidência<br/>Presidente + 2 Vices (eleitos entre os membros, 2 anos)"]
+> >     CS --> SG["Secretaria-Geral<br/>dirigida pelo 2º Vice (mesma esfera do Presidente)"]
+> >     CS --> ARI["Assessoria de Relações Institucionais e Interfederativas<br/>dirigida pelo 1º Vice (esfera diversa)"]
+> >     CS --> COR["Corregedoria<br/>Corregedor-Geral"]
+> >     CS --> AUD["Auditoria Interna<br/>Auditor Interno-Geral"]
+> >     CS --> DE["⚙️ DIRETORIA EXECUTIVA<br/>Diretor-Executivo (eleito pelo CS, alterna a cada 2 anos)"]
+> >     DE --> D["9 diretorias (arts. 31 a 39): Fiscalização · Arrecadação e Cobrança · Tributação · Informações Econômico-Fiscais · TIC · Revisão do Crédito Tributário · Administrativa · Procuradorias · Tesouraria"]
+> >     TCs["🔍 Controle EXTERNO (art. 40): Tribunais de Contas"] -.fiscaliza.-> CS
+> > ```
+>
+> > [!example]- 📊 Quadro de Confronto — quem dirige e o que faz
+> > | Órgão | Quem dirige | Competência-síntese |
+> > | --- | --- | --- |
+> > | Conselho Superior | Presidente | Elege/destitui diretores, corregedor e auditor (art. 11, I); aprova regulamento único e contas; **avoca** competências da Diretoria Executiva (XXI) |
+> > | Presidência | Presidente | Preside sessões, ==dá posse==, promulga resoluções, representa o CGIBS (art. 12) |
+> > | Secretaria-Geral | ==2º Vice== | Apoio técnico-administrativo ao Conselho; integração dos órgãos (art. 18) |
+> > | Assessoria (ARI) | ==1º Vice== | Ouvidoria, comunicação, interlocução institucional (arts. 19 e 20) |
+> > | Corregedoria | Corregedor-Geral | Sindicância e PAD (art. 22) |
+> > | Auditoria Interna | Auditor Interno-Geral | Controle interno; ==30%== de mulheres (art. 23, § 3º) |
+> > | Diretoria Executiva | Diretor-Executivo | Órgão técnico e executivo (art. 25) |
+>
+> > [!success]- ✅ Palácio da Memória / Mnemônica
+> > Analogia: o CGIBS é uma **S.A.** O Conselho Superior é o Conselho de Administração (elege e demite a diretoria, pode "puxar" uma decisão). O Presidente conduz a reunião e dá posse, mas não elege sozinho. A Diretoria Executiva é a diretoria, e o Diretor-Executivo é o CEO. Corregedoria e Auditoria respondem ao conselho, não ao CEO. Os Tribunais de Contas são o auditor externo. (`exemplo ilustrativo (sem lastro)`)
+> > Mnemônico dos Vices: o 1º Vice tem esfera **diversa** e dirige a Assessoria, que olha para **fora** (Interfederativas). O 2º Vice tem a **mesma** esfera e dirige a Secretaria-Geral, que cuida da **casa**. (`exemplo ilustrativo (sem lastro)`)
+> > Palácio: trono redondo com 54 cadeiras (Conselho); mordomo com chave (Presidência dá posse); 2º Vice na secretária (Secretaria-Geral); 1º Vice na janela virada para a rua (Assessoria); juiz de toga CLT no porão (Corregedoria); fiscal com lupa (Auditoria); chef com 9 panelas na cozinha (Diretoria Executiva e as 9 diretorias).
+>
+> > [!warning]- ⚠️ Pegadinha da Banca
+> > 1. Interlocução com administrações tributárias, Procuradorias, RFB e PGFN é da ==Diretoria Executiva== (art. 27, XXIII), não da Assessoria; o art. 20, VII, "a" ressalva isso.
+> > 2. Cobrança ==judicial== é da Diretoria de ==Procuradorias== (art. 38, II); Arrecadação e Cobrança só faz a ==administrativa== (art. 32, V).
+> > 3. Secretaria-Geral = 2º Vice; Assessoria = 1º Vice.
+> > 4. Conselho elege e destitui (art. 11, I); Presidente só dá posse (art. 12, VI).
+> > 5. Conselho aprova e pode avocar; a Diretoria Executiva executa e propõe.
+> > 6. Corregedoria: empregado público próprio → regime da ==CLT==; servidor cedido → regime do ==ente de origem==, com comissão de servidores desse ente (art. 22, VII e VIII).
+>
+> > [!quote]- 🧠 Dica de Comportamento
+> > Em 23/09 e 29/09 você marcou Errado em item que era cópia literal da lei. Quando a competência vier longa e detalhada, ache primeiro o sujeito (qual órgão) em vez de desconfiar do tamanho do texto. Em 05/10 repetiu os dois erros de 15/09 (itens 1 e 2 da pegadinha).
+>
+> > [!info]- 🔗 Na matéria / Diagnóstico
+> > **Onde está:** [[P2 - Reforma Tributária#Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)]] (`MATERIAS/P2 - Reforma Tributária.md:1901`); demais headings nas linhas 1931, 1973, 2001, 2022, 2038, 2054, 2070 e 2087
+> > **Peso:** 2% VINTEUM ("Comitê Gestor — LC nº 227/2026") · dom 0
+> > **Seus erros:** [[ERRO REFORMA TRIBUTÁRIA#💭 Dúvidas respondidas]] · estrutura do CGIBS, 15/09, 23/09 e 05/10
+> > **Provas:** nenhuma prova antiga cobrou (`PY/provas-recorrencia.py` sem resultado)
+> > **Vizinhas:** [[P2 - Reforma Tributária#Controle Externo do CGIBS (art. 40)]], [[P2 - Reforma Tributária#Contencioso administrativo: Comitê de Harmonização e delegação do julgamento]]
+> > **Diagnóstico do cofre:** ok, conteúdo completo nas linhas 1901 a 2115
+> > **Recomendação:** falta uma visão única da hierarquia; encaixar o diagrama no heading da linha 1901 via `/triar-inbox`. Corregedoria, Auditoria e Diretoria Executiva estão com `[ ]` e dom 0.
+> > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1901-2115` (LC 227/2026, arts. 7º a 40)

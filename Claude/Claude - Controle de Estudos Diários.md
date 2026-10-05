@@ -21,6 +21,10 @@ tags:
 >   * **Assunto:** Precatórios, art. 100 da CF (ordem cronológica, preferências, RPV, 1º de fevereiro, teto do § 23) e a ligação com o IBS (ADCT 104, IV).
 >   * **Mnemônica:** Palácio da Memória da fila da balada (RPV na porta lateral, VIP, garçons, pista).
 >   * **Ação:** Salvo em Claude - P1 - Direito Constitucional, com diagnóstico parcial do cofre (ADCT 102 a 105 sem literal; art. 158 não lido).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Órgãos do CGIBS (LC 227/2026): subordinações, quem dirige cada um e competências que geram dúvida.
+>   * **Mnemônica:** Analogia da S.A. (Conselho = conselho de administração) e Palácio do trono com 54 cadeiras; 1º Vice olha para fora (Assessoria), 2º Vice cuida da casa (Secretaria-Geral).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária, com diagrama Mermaid e diagnóstico ok do cofre (linhas 1901 a 2115).
 
 > [!calendar]- 📅 04/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
