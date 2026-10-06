@@ -18,8 +18,10 @@ tags:
 - Headings vazios em `MATERIAS/P2 - CASP.md` — caderno C03 (25/09/2026) achou 5 assuntos errados que **não estão no cofre**: Bens Públicos (heading "Bens, inventário" vazio), Crédito (heading vazio), Custos de Empréstimos (heading vazio), Ativo Biológico e Produto Agrícola — NBC TSP 26 (sem heading), FUNDEB/RPPS — Procedimentos Contábeis Específicos (heading vazio). Não é ponto cego de revisão, é lacuna de conteúdo — candidato a `/absorver-pdf` ou `/triar-inbox` se o Pedro quiser preencher.
 - Passivo/Ativo Contingente × Provisão — 2 erros no caderno C03 (25/09/2026), mesmo assunto "Provisões, Passivos e Ativos Contingentes" que **já está bem coberto no cofre**: errou a aplicação (o que entra em conta patrimonial × conta de controle), não a falta de fonte.
 - Plano de Contas (PCASP) e escrituração — 4 erros no caderno C04 (02/10/2026): nível da conta (item × subgrupo), 5º nível Inter OFSS na consolidação, grupo 3.6 da VPD (redução ao valor recuperável) e estorno de empenho (contas de controle). **Lacuna de conteúdo:** o cofre só tem estrutura geral (9 dígitos/7 níveis) e a fixação da despesa; faltam os grupos da classe 3, a tabela do 5º nível e os lançamentos de empenho/liquidação/estorno e DDR.
-- Cálculos de orçamento e financeiro — 3 erros no caderno C04 (02/10/2026): disponibilidade orçamentária, resultado orçamentário e superávit financeiro. **Padrão comportamental, não de conteúdo:** nos três a conta usou dado que não pertence (em 2 deles a diferença é exatamente um item de ruído do enunciado: restos a pagar pagos de 54.000; saldo patrimonial no lugar do financeiro) — a fórmula estava certa, a seleção dos números não. Antes de somar, riscar o que é extraorçamentário, de exercício anterior ou de outro estágio.
+- Cálculos de orçamento e financeiro — 3 erros no caderno C04 (02/10/2026): disponibilidade orçamentária, resultado orçamentário e superávit financeiro. **Padrão comportamental, não de conteúdo:** nos três a conta usou dado que não pertence (em 2 deles a diferença é exatamente um item de ruído do enunciado: restos a pagar pagos de 54.000; saldo patrimonial no lugar do financeiro) — a fórmula estava certa, a seleção dos números não. Antes de somar, riscar o que é extraorçamentário, de exercício anterior ou de outro estágio. **Reincidência (06/10/2026, caderno C05):** 3 dos 6 erros foram conta: saldo de exercícios anteriores no Balanço Orçamentário (marquei 55.000 e esqueci os créditos reabertos de 10.000), VPD paga antecipadamente (marquei 5.000, somando dois estoques que não entram) e título em dólar (marquei 127.720; a conta era 20.000 × taxa de fechamento de 6,20). Nos dois primeiros o erro é de seleção do que entra na soma, o mesmo padrão.
 - Definições com termo trocado (MCASP / NBC TSP Estrutura Conceitual) — 2 erros no caderno C04 (02/10/2026): "internas/externas" e "oriundos/não oriundos"; depreciação × redução ao valor recuperável. O texto está certo e o **nome** está errado: conferir o nome contra o que o texto descreve.
+- Despesa patrimonial × orçamentária e classificação das variações patrimoniais — 2 erros no caderno C05 (06/10/2026): marquei o empenho como momento da despesa patrimonial de material de expediente (é o consumo, na saída do estoque) e marquei "qualitativa" para a apropriação mensal do 13º, que é VPD quantitativa. Regra: empenho é fato orçamentário; VPA/VPD (quantitativas) mudam o patrimônio líquido, qualitativa é só permuta. O cofre tem a regra geral (regimes, linhas 205-225), mas não os exemplos de estoque e de VP por fato.
+- Lacunas de conteúdo achadas no caderno C05 (06/10/2026), **fora do cofre**: Estrutura Conceitual item 8.11 (informação para avaliar eficiência e eficácia na prestação de serviços), NBC TSP 24 (itens monetários × taxa de fechamento; **absorvida em 06/10** no `P2 - CASP`, heading "Efeitos das mudanças nas taxas de câmbio", com a vigência na tabela) e VPD paga antecipadamente × estoque. Candidatos a `/absorver-pdf` ou `/triar-inbox`.
 
 ---
 
@@ -54,6 +56,237 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 06/10
+
+> [!calendar]- 📅 06/10/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · FGV (Analista AMAZUL, 2026) — Estrutura Conceitual: o que o usuário do RCPG precisa saber (item 8.11)
+> > A Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público estabelece os conceitos que devem ser aplicados no desenvolvimento das demais Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBCs TSP) do Conselho Federal de Contabilidade (CFC) destinados às entidades do setor público. Além disso, tais conceitos são aplicáveis à elaboração e à divulgação formal dos Relatórios Contábeis de Propósito Geral das Entidades do Setor Público (RCPGs).
+> >
+> > Considerando a finalidade dos RCPGs, assinale a opção que apresenta **corretamente** uma informação necessária aos usuários desses relatórios.
+> >
+> > (A) Estimar o valor das ações emitidas pela entidade para fins de negociação no mercado financeiro.
+> > (B) Avaliar a capacidade da entidade de maximizar o lucro operacional ao longo dos exercícios.
+> > <mark style="background:#affad1">(C) Verificar se a entidade prestou serviços de forma eficiente e eficaz à sociedade.</mark>
+> > (D) Identificar o potencial de distribuição de dividendos acumulados em exercícios futuros.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) Mensurar o retorno econômico esperado pelos investidores privados que financiam a entidade.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A necessidade de informação dos usuários inclui avaliar se a entidade adquiriu recursos com economicidade e <mark style="background:#fff88f">os utilizou de forma eficiente e eficaz para alcançar os seus objetivos na prestação de serviços</mark> (item 8.11, b).
+> > >
+> > > **(A)** o setor público, em regra, não tem ações emitidas (só estatais).
+> > > **(B)** o objetivo é <span class="g-cond">prestar serviços à sociedade</span>, não obter lucro.
+> > > **(D)** sem foco em lucro, não há foco em distribuição de dividendos.
+> > > **(E)** é retorno financeiro de investidor privado, lógica do setor privado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quatro distratores trazem a lógica do mercado (ação, lucro, dividendo, retorno do investidor). A certa é a única do vocabulário do setor público: serviço prestado, eficiência e eficácia.
+> >
+> > > [!quote]- 📜 Texto literal — item 8.11, NBC TSP Estrutura Conceitual (comentário do TEC)
+> > > 8.11 As necessidades de informação dos usuários identificados no Capítulo 2 corroboram a seleção da informação para as demonstrações contábeis. Essas necessidades incluem a informação sobre a situação patrimonial, o desempenho e os fluxos de caixa da entidade para:
+> > > (a) possibilitar aos usuários identificarem os recursos da entidade e as demandas por estes recursos na data do relatório;
+> > > (b) informar as avaliações de questões como se a entidade adquiriu recursos com economicidade e os utilizou de forma eficiente e eficaz para alcançar os seus objetivos na prestação de serviços; e
+> > > (c) informar as avaliações do desempenho e a liquidez e solvência da entidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Características do setor público e informação dos RCPGs]] — o cofre já tem "objetivo: prestar serviços à sociedade, não dar lucro" (linha 106), mas **não traz o item 8.11** nem a lista (a), (b), (c); não grifei nada. A numeração 8.11 vem do comentário do TEC; a Estrutura Conceitual foi revisada (R1, DOU 07/04/2026) e o item pode ter mudado de número, não conferi.
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:106` · TEC #3798932 (comentário da questão), NBC TSP Estrutura Conceitual
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · CEBRASPE (Analista em Finanças Públicas SEFAZ-RJ, 2025) — Despesa patrimonial de material de expediente: reconhecida no consumo do estoque
+> > Determinada entidade pública promoveu licitação para a aquisição de material de expediente em janeiro de 2024. Selecionado o fornecedor, foi emitida a nota de empenho em fevereiro de 2024, tendo sido a entrega do material efetuada em março de 2024. Em abril de 2024, o material foi requisitado por um setor da referida entidade pública, cujo consumo ocorreu em maio de 2024. Nessa situação hipotética, focada no ambiente do setor público, deve ter sido registrada, em 2024, uma despesa sob o enfoque patrimonial no mês de
+> >
+> > (A) janeiro, quando foi efetuada a licitação.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) fevereiro, quando foi emitida a nota de empenho.</mark>
+> > (C) março, quando o fornecedor fez a entrega do material.
+> > (D) abril, quando o material foi requisitado por um setor da entidade.
+> > <mark style="background:#affad1">(E) maio, quando o material foi consumido pelo setor da entidade.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No enfoque patrimonial a despesa (VPD) segue o <span class="g-cond">fato gerador</span>, e para material em estoque ele ocorre na <mark style="background:#fff88f">saída do estoque, quando o setor consome o material</mark> (maio). O empenho (fevereiro) é fato **orçamentário**.
+> > >
+> > > **(A)** licitação e contrato só geram registro em contas de controle, sem afetar o patrimônio.
+> > > **(B)** o empenho gera despesa orçamentária e não afeta a natureza patrimonial.
+> > > **(C)** a entrega é permuta: sobe o estoque e sobe a obrigação com fornecedores, sem mudar o PL.
+> > > **(D)** a requisição não baixa o ativo: o material continua no estoque.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Mês | Fato | Natureza | Lançamento |
+> > > | --- | --- | --- | --- |
+> > > | Jan | licitação e contrato | controle | sem efeito patrimonial |
+> > > | Fev | empenho | orçamentária | D 6.2.2.1.1 Crédito Disponível / C 6.2.2.1.3.01 Crédito Empenhado a Liquidar |
+> > > | Mar | entrega | patrimonial (permutativo) | D 1.1.5.6 Estoque - Almoxarifado / C 2.1.3 Fornecedores e Contas a Pagar a CP |
+> > > | Abr | requisição | nenhum | o material ainda está no estoque |
+> > > | Mai | consumo | patrimonial (**VPD**) | D 3.3.1.1.1 Consumo de Material / C 1.1.5.6 Estoques - Almoxarifado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca dá cinco datas e pergunta a da **despesa patrimonial**: quem marca o empenho confunde despesa orçamentária (empenho) com despesa patrimonial (fato gerador). Em estoque, o fato gerador é o consumo, não a compra nem a requisição.
+> >
+> > > [!quote]- 📜 Texto literal — art. 35, Lei 4.320/1964 (comentário do TEC)
+> > > Art. 35. Pertencem ao exercício financeiro:
+> > > I - as receitas nele arrecadadas;
+> > > II - as despesas nele legalmente empenhadas
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]] — a regra geral (despesa orçamentária no empenho, patrimonial no fato gerador) **já estava** no cofre (linhas 205-225), mas **não o exemplo do estoque** (consumo de material); nada a grifar. Estoques: [[P2 - CASP#- Estoque]].
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:205-225` · TEC #3385303 (comentário da questão), MCASP 11ª ed.
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · FCC (Agente Técnico MPE-AM, 2024) — Variações patrimoniais: quantitativa × qualitativa em cada fato
+> > Considere o que estabelece o Manual de Contabilidade Aplicada ao Setor Público.
+> >
+> > Uma variação patrimonial
+> >
+> > (A) qualitativa é decorrente do registro contábil da baixa de estoques pela distribuição gratuita de produtos durante evento organizado por uma entidade pública.
+> > <mark style="background:#affad1">(B) quantitativa é decorrente do registro contábil da reversão, em 15/01/2024, de provisões para riscos cíveis reconhecidas em 16/08/2022.</mark>
+> > (C) qualitativa é decorrente do registro contábil do lançamento de receitas com Impostos, Taxas e Contribuições de Melhorias.
+> > (D) quantitativa é decorrente do registro contábil do empenho de despesa com Serviços de Tecnologia da Informação e Comunicação - Pessoa Jurídica.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) qualitativa é decorrente do registro contábil da apropriação mensal por regime de competência do 13º salário dos servidores de uma entidade pública.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A reversão de provisão reduz um passivo e reconhece uma receita patrimonial: é <mark style="background:#fff88f">variação quantitativa aumentativa (VPA)</mark> (D 2.x.7 Provisões / C 4.9.7.1 Reversão de Provisões).
+> > >
+> > > **(A)** baixa de estoque por distribuição gratuita é VPD (quantitativa diminutiva): D 3.3.12 VPD Distribuição de Material Gratuito / C 1.1.5 Estoques.
+> > > **(C)** o lançamento de tributo no fato gerador é VPA (quantitativa aumentativa): D 1.1.2.1 Créditos Tributários a Receber / C 4.1.1.2 Impostos.
+> > > **(D)** o empenho é fato orçamentário e **não** afeta o patrimônio.
+> > > **(E)** a apropriação mensal do 13º é VPD (quantitativa diminutiva): D 3.1.1 Remuneração a pessoal - 13º Salário / C 2.1.1.1 Pessoal a pagar - 13º Salário.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alt. | Fato | Natureza | Marca da banca |
+> > > | --- | --- | --- | --- |
+> > > | A | baixa de estoque por distribuição gratuita | VPD, quantitativa | disse "qualitativa" |
+> > > | **B** | reversão de provisão | **VPA, quantitativa** | certa |
+> > > | C | lançamento de tributo (fato gerador) | VPA, quantitativa | disse "qualitativa" |
+> > > | D | empenho | só orçamentária | disse "quantitativa" |
+> > > | E | apropriação mensal do 13º | VPD, quantitativa | disse "qualitativa" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três alternativas rotulam de "qualitativa" um fato que muda o patrimônio líquido (VPA ou VPD, ambas quantitativas), e uma rotula de "quantitativa" um fato só orçamentário. Qualitativa é a **permuta**, que não altera o PL.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Variação patrimonial]] — o cofre traz a classificação (quantitativa/qualitativa/mista) e exemplos como alienação e caução, mas **não estes cinco fatos** (reversão de provisão, distribuição gratuita, lançamento de tributo, 13º salário); nada a grifar.
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:260-300` · TEC #2873974 (comentário da questão), MCASP 10ª ed.
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · FGV (Auditor Estadual de Controle CGE-SP, 2025) — Título em moeda estrangeira: item monetário pela taxa de fechamento (NBC TSP 24)
+> > Em 01/07/2024, uma entidade do setor público adquiriu um título de renda dos Estados Unidos cujo valor nominal era de US$ 20,000, com validade de 9 meses. Na data, o dólar estava cotado a R$ 5,60.
+> >
+> > Em 31/12/2024, a cotação do dólar era R$ 6,20.
+> >
+> > No segundo semestre de 2024, a inflação norte-americana foi de 2%, enquanto a brasileira foi de 5%.
+> >
+> > No Balanço Patrimonial de 31/12/2024, a entidade reconheceu o título por
+> >
+> > (A) R$ 108.640.
+> > (B) R$ 112.000.
+> > (C) R$ 120.280.
+> > <mark style="background:#affad1">(D) R$ 124.000.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) R$ 127.720.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O título é <span class="g-cond">item monetário</span> (direito a receber em quantia fixa ou determinável de moeda) e é mensurado <mark style="background:#fff88f">à taxa de câmbio da data das demonstrações (taxa de fechamento)</mark>: US$ 20.000 × <span class="g-num">6,20</span> = <span class="g-num">R$ 124.000</span>.
+> > >
+> > > **(B)** R$ 112.000 = 20.000 × 5,60, a taxa da data da compra.
+> > > **(E)** R$ 127.720 não sai da conta do comentário. A inflação (2% e 5%) está no enunciado, mas não entra no cálculo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado traz dois dados que não entram na conta: a cotação da compra (R$ 5,60) e a inflação dos dois países. Só a taxa de fechamento (R$ 6,20) importa.
+> >
+> > > [!quote]- 📜 Texto literal — itens 10 e 27, NBC TSP 24 (R1), e MCASP 11ª ed. (PDF do CFC e comentário do TEC)
+> > > 10 […] Taxa de fechamento é a taxa de câmbio à vista vigente na data das demonstrações contábeis. […] Itens monetários são unidades de moeda mantidas em caixa, direitos a serem recebidos e obrigações a serem pagas em quantia fixa ou determinável de moeda.
+> > >
+> > > 27. Em cada período das demonstrações contábeis: (a) os itens monetários em moeda estrangeira devem ser convertidos, utilizando-se a taxa de fechamento; (b) os itens não monetários que são mensurados ao custo histórico em moeda estrangeira devem ser convertidos, utilizando-se a taxa de câmbio da data da transação; e (c) os itens não monetários que são mensurados ao seu valor justo ou pelo valor operacional corrente em moeda estrangeira devem ser convertidos, utilizando-se a taxa de câmbio da data em que o valor justo ou o valor operacional corrente for determinado.
+> > >
+> > > As disponibilidades são mensuradas ou avaliadas pelo valor original, feita a conversão, quando em moeda estrangeira, à taxa de câmbio vigente na data das demonstrações contábeis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Não está no cofre.** `MATERIAS/P2 - CASP.md` só cita a variação cambial na DFC (linha 1248); não há heading nem texto sobre NBC TSP 24 (itens monetários × não monetários, taxa de fechamento). A NBC TSP 24 também **não consta** da tabela de vigência da nota. Conferida em 06/10 contra o PDF do CFC (NBC TSP 24 (R1), de 11/12/2025): o item 10 (definições) e o item 27(a) confirmam o texto do comentário; a R1 só se aplica aos exercícios iniciados a partir de 1º/1/2027 e revoga a NBC TSP 24 de 26/11/2019, que continua valendo em 2026.
+> > > **Fonte:** TEC #3735545 (comentário da questão), NBC TSP 24 (R1), itens 10 e 27(a), conferidos no PDF do CFC (`~/Downloads/NBCTSP24(R1).pdf`), e MCASP 11ª ed.
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · FGV (Analista AMAZUL, 2026) — VPD paga antecipadamente: só o aluguel; material de consumo vai para estoque
+> > Em 30/12/2025, os fatos a seguir ocorreram em uma entidade do setor público:
+> >
+> > Compra, à vista, de material de escritório para ser utilizado durante o primeiro trimestre de 2026: R$2.000
+> >
+> > Compra, à vista, de estoque de produtos de limpeza que serão utilizados no primeiro semestre de 2026: R$3.000.
+> >
+> > Pagamento antecipado de aluguel de veículo que será utilizado durante todo o ano de 2026: R$24.000.
+> >
+> > Considerando que todos os valores são considerados materiais, no Balanço Patrimonial, em 31/12/2025, a entidade reconheceu como "Variações Patrimoniais Diminutivas (VPD) Pagas Antecipadamente" o seguinte montante:
+> >
+> > (A) R$2.000.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) R$5.000.</mark>
+> > <mark style="background:#affad1">(C) R$24.000.</mark>
+> > (D) R$27.000.
+> > (E) R$29.000.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só o aluguel é VPD paga antecipadamente: D VPD antecipada 24.000 / C Caixa 24.000. <mark style="background:#fff88f">Compra de material à vista vai para Estoques, não para VPD antecipada</mark> (D Estoques / C Caixa).
+> > >
+> > > **(B)** R$ 5.000 = 2.000 + 3.000, que são os dois estoques.
+> > > **(A)** é só o material de escritório (estoque). **(D)** e **(E)** somam estoques ao aluguel.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fato | Lançamento em 30/12/2025 | Entra em "VPD paga antecipadamente"? |
+> > > | --- | --- | --- |
+> > > | Material de escritório, R$ 2.000 | D Estoques / C Caixa | não |
+> > > | Produtos de limpeza, R$ 3.000 | D Estoques / C Caixa | não |
+> > > | Aluguel de veículo de 2026, R$ 24.000 | D VPD antecipada / C Caixa | **sim, R$ 24.000** |
+> > >
+> > > Apropriação em 2026, mês a mês: D VPD 2.000 (24.000 / 12) / C VPD antecipada 2.000.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Material de consumo comprado hoje para usar depois **parece** despesa antecipada, mas é estoque; o antecipado é o **serviço** pago antes de ser usado (aluguel). Por isso a conta de 2.000 + 3.000 = 5.000 está errada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Não está no cofre.** Procurei "VPD paga antecipadamente"/"despesa antecipada" em `MATERIAS/P2 - CASP.md` e não achei; o heading [[P2 - CASP#- Estoque]] cobre o que é estoque, mas não a distinção em relação à VPD paga antecipadamente.
+> > > **Fonte:** TEC #3799022 (comentário da questão), lançamentos do próprio comentário (sem norma citada)
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · CASP · FGV (Auditor Público Interno CGM Cuiabá, 2025) — Balanço Orçamentário: o que compõe o Saldo de Exercícios Anteriores
+> > Uma entidade do setor público apresentava os seguintes saldos em seu Balanço Orçamentário em 31/12/2023:
+> >
+> > - Créditos adicionais autorizados nos últimos quatro meses do exercício anterior ao de referência e reabertos no exercício de referência: R$ 10.000
+> > - Reserva de contingências: R$ 20.000
+> > - Superávit financeiro de exercícios anteriores: R$ 25.000
+> > - Recursos arrecadados em exercícios anteriores: R$ 30.000
+> >
+> > Assinale a opção que indica o Saldo de Exercícios Anteriores no Balanço Orçamentário de 31/12/2023:
+> >
+> > (A) R$ 40.000.
+> > (B) R$ 45.000.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) R$ 55.000.</mark>
+> > <mark style="background:#affad1">(D) R$ 65.000.</mark>
+> > (E) R$ 85.000.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Saldo de Exercícios Anteriores reúne <span class="g-num">três</span> componentes: <mark style="background:#fff88f">recursos arrecadados em exercícios anteriores (30.000) + superávit financeiro de exercícios anteriores (25.000) + créditos adicionais reabertos (10.000)</mark> = <span class="g-num">R$ 65.000</span>. A reserva de contingências (20.000) não está nessa lista.
+> > >
+> > > **(C)** R$ 55.000 = 30.000 + 25.000: deixou de fora os créditos adicionais reabertos (10.000).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado traz quatro valores, mas o saldo tem só três componentes; a reserva de contingências entra como ruído. O erro oposto é esquecer o terceiro componente, os créditos reabertos, que é o menos lembrado.
+> >
+> > > [!tip] 💡 Macete
+> > > Três componentes: **arrecadado antes**, **superávit financeiro** e **crédito reaberto** (autorizado nos últimos 4 meses do ano anterior).
+> >
+> > > [!quote]- 📜 Texto literal — Saldos de Exercícios Anteriores, MCASP 11ª ed. (comentário do TEC)
+> > > Demonstra o valor dos recursos provenientes de exercícios anteriores que serão utilizados para custear despesas do exercício corrente. Estão compreendidos nessa rubrica:
+> > > a. Recursos arrecadados em exercícios anteriores
+> > > b. Superávit financeiro de exercícios anteriores
+> > > c. Créditos adicionais autorizados nos últimos quatro meses do exercício anterior ao de referência e reabertos no exercício de referência
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] — o cofre trata de **dois** dos três componentes (superávit financeiro e reabertura de créditos, linhas 1074-1077), mas **não traz a lista de três nem "recursos arrecadados em exercícios anteriores"**; o texto é lupa, não literal, então não grifei.
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1073-1077` · TEC #3231491 (comentário da questão), MCASP 11ª ed.
 
 ### 02/10
 
@@ -270,9 +503,11 @@ tags:
 > > > [!success] ✅ Resposta — C (3): operação entre Município e União, vista do ente que registra
 > > > <mark style="background:#fff88f">O 5º nível (subtítulo) das contas patrimoniais marca com quem foi a operação, para a consolidação excluir os saldos recíprocos.</mark> A contribuição patronal ao RGPS é do Município com a **União**, então a conta é <span class="g-cond">Inter OFSS</span>. O dígito certo é o que a tabela do MCASP dá para "Município × União", aplicado **do ponto de vista do ente que está registrando**.
 > > >
-> > > **(A)** 1 é o dígito do **Intra** OFSS (operação dentro do mesmo ente) — e o próprio nome das contas, "Inter OFSS – União", já mostra que não é intra.
+> > > **(A)** 1 é o dígito de **Consolidação** (a conta **não** é excluída na consolidação); o **Intra** OFSS (operação dentro do mesmo ente) é o **2**. Além disso, o próprio nome das contas, "Inter OFSS – União", já mostra que não é intra.
 > > >
-> > > ⚠️ A tabela dos dígitos veio como **imagem** no comentário do TEC e não entrou no JSON. O **3** é o gabarito do TEC (MCASP 7ª ed.); confira a tabela no MCASP antes de decorar a numeração.
+> > > **Tabela dos dígitos** (5º nível, contas patrimoniais): **1** Consolidação · **2** Intra · **3** Inter União · **4** Inter Estado · **5** Inter Município. Fonte: bizu Guruja CASP.4701.128372 §1.4.4, que transcreve o MCASP 9ª ed. ([[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]]). Bate com o gabarito do TEC (3). A numeração na 11ª ed. ainda não foi conferida.
+> > >
+> > > *Correção de 06/10: esta explicação dizia que o 1 era o Intra e que a tabela estava só em imagem, sem conferência.*
 > >
 > > > [!example]- 🧩 Quadro — Intra × Inter OFSS
 > > > | | Intra OFSS | Inter OFSS |
@@ -285,8 +520,8 @@ tags:
 > > > Intra = dentro da família (mesmo ente). Inter = entre famílias (entes diferentes) — e o dígito depende de **quem** registra.
 > >
 > > > [!info] 🔗 Na matéria
-> > > Consolidação por Intra/Inter OFSS e o 5º nível **não estão no cofre** (ponto relacionado: [[P2 - CASP#- PCASP e escrituração contábil pública]], só estrutura geral).
-> > > **Fonte:** comentário do TEC, MCASP 7ª Ed. (tabela em imagem; sem fonte confirmada no cofre) · TEC Q653422
+> > > O 5º nível e a consolidação Intra/Inter OFSS entraram no cofre em 06/10: [[P2 - CASP#5º nível (subtítulo): consolidação — Intra e Inter OFSS]] (no heading [[P2 - CASP#- PCASP e escrituração contábil pública]]).
+> > > **Fonte:** comentário do TEC, MCASP 7ª Ed. (tabela em imagem) · tabela dos dígitos conferida no bizu Guruja (MCASP 9ª ed.) · TEC Q653422
 >
 > > [!question]- 02/10 (mesma captura, sem hora registrada) · CASP · IBAM (Auditor Fiscal Pref Jundiaí, 2017) — PCASP: redução ao valor recuperável do imobilizado (classe e grupo da VPD)
 > > No exercício financeiro de 2013, uma determinada prefeitura recebeu, por doação de empresários do município, três ambulâncias e cinco caminhões para serem utilizados pelo hospital municipal e diversas secretarias. Em 31/12/2016, após a identificação por meio do teste de recuperabilidade, de que determinados veículos não geravam benefícios econômicos esperados ou potenciais de serviço compatíveis com seus valores contábeis, foi efetuado o reconhecimento da redução ao valor recuperável. Para registro desse fato, foi realizado com base no PCASP, lançamento do valor correspondente a crédito de uma conta classificada na classe grupo 1.2 e, consequentemente, lançamento a débito em uma conta classificada na seguinte classe e grupo:
@@ -811,8 +1046,8 @@ tags:
 > > > "Composto por três quadros: 1. Quadro Principal (...). 2. Quadro da Execução de Restos a Pagar Não Processados. 3. Quadro da Execução de Restos a Pagar Processados." · "Processados: já passaram pela liquidação — por isso não têm coluna 'Liquidados'."
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - CASP#- Balanço Orçamentário]] — item III resolvido daqui; item IV ainda sem fonte confirmada nesta nota.
-> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:997`, `:1017` · (item IV sem fonte confirmada)
+> > > [[P2 - CASP#- Balanço Orçamentário]] — item III resolvido daqui. **Item IV (atualizado em 06/10):** o MCASP 11ª ed. (PDF p. 559) lista como causas da Previsão Atualizada o registro de excesso de arrecadação ou de operações de crédito (usados para abrir créditos adicionais) e a criação de novas naturezas de receita não previstas na LOA, o que parece coincidir com a redação do item, cujo gabarito é F. Divergência não resolvida: a redação "fontes usadas em créditos adicionais" é mais ampla que a do MCASP (que não cita superávit financeiro nem anulação de dotação como causa), o que pode explicar o F, mas não confirmei. Ver [[P2 - CASP#Colunas do Quadro Principal]].
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:997`, `:1017` · (item IV: ver acima, divergência não resolvida)
 >
 > > [!question]- 23/09 (mesma captura, sem hora registrada) · CASP · IBAM (Instituto de Previdência Cabista, 2025) — Balanço Financeiro x DVP: definição (art. 103 x art. 104, Lei 4.320/64)
 > > Os resultados gerais do exercício serão demonstrados no Balanço Orçamentário, no Balanço Financeiro, no Balanço Patrimonial, na Demonstração das Variações Patrimoniais, segundo a Lei nº 4.320/64. O Balanço Financeiro demonstrará:

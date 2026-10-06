@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>Guruja Bizu — bookmarklets</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; line-height: 1.6; color: #1e293b; }
+  a.bookmarklet { display: inline-block; padding: 12px 22px; background: #7c3aed; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px; cursor: grab; margin-right: 8px; }
+  a.pdf { background: #0f766e; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  ol { padding-left: 20px; }
+  .aviso { background: #fef3c7; border-radius: 8px; padding: 12px 16px; margin-top: 24px; font-size: 0.95em; }
+</style>
+</head>
+<body>
+  <h1>🎯 Guruja Bizu</h1>
+  <p>Arraste os <strong>dois</strong> botões para a barra de favoritos do Safari
+  (menu <strong>Visualizar → Mostrar Barra de Favoritos</strong>, se ela estiver escondida).</p>
+
+  <p><a class="bookmarklet" id="bk" href="#">🎯 Guruja Bizu</a> <a class="bookmarklet pdf" id="bkpdf" href="#">📄 Guruja Bizu PDF</a></p>
+
+  <h2>Uso</h2>
+  <ol>
+    <li>No Guruja, abra uma atividade e clique na aba <strong>Bizu</strong>.</li>
+    <li><strong>🎯 Guruja Bizu</strong>: baixa o texto em <code>guruja-bizu-AAAAMMDD-HHMM.md</code> e cada imagem do bizu como arquivo <code>guruja-bizu-…-img-N.png</code>. No texto, cada imagem aparece no lugar certo como <code>![imagem N](…)</code>. O Safari pode perguntar uma vez se permite baixar vários arquivos: permita.</li>
+    <li><strong>📄 Guruja Bizu PDF</strong>: abre o bizu numa janela nova, só com o conteúdo, e chama a impressão. Na janela de impressão, use o menu <strong>PDF → Salvar como PDF</strong> (canto inferior esquerdo). Se o Safari bloquear a janela, permita pop-ups para o portal.guruja.com.br.</li>
+    <li>Avise o Claude que já pode ler.</li>
+  </ol>
+
+  <div class="aviso">
+    <strong>Se uma imagem não baixar:</strong> o texto traz <code>nao baixou</code> e o endereço dela. Isso acontece quando a imagem fica em outro domínio sem permissão. Nesse caso o PDF é o caminho, porque ele imprime o que o navegador já mostra.
+  </div>
+
+  <script type="text/plain" id="codigo">
+(async () => {
+  try {
+    const visivel = (e) => e.getClientRects().length > 0;
+    const tam = (e) => ((e.innerText || '').trim().length);
+    const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+    const sel = String(window.getSelection() || '').trim();
+    const limpar = (t) => t.replace(/document\.addEventListener\('copy'[\s\S]*$/, '').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+    const painelBizu = document.querySelector('[id*="content-bizu"]');
+    const docs = [];
+    if (painelBizu) { for (const f of painelBizu.querySelectorAll('iframe')) { try { const d = f.contentDocument; if (d && d.body && (d.body.innerText || '').trim().length > 50) docs.push(d); } catch (e) {} } }
+    const textoDocs = docs.map(d => (d.body.innerText || '').trim()).join('\n\n');
+
+    const agora = new Date();
+    const p = (n) => String(n).padStart(2, '0');
+    const stamp = agora.getFullYear() + p(agora.getMonth() + 1) + p(agora.getDate()) + '-' + p(agora.getHours()) + p(agora.getMinutes());
+    const base = 'guruja-bizu-' + stamp;
+    const baixar = (blob, nome) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); };
+    const imagens = [];
+    let txt = '', origem = '';
+
+    if (sel.length > 200) {
+      txt = sel; origem = 'seleção';
+    } else if (textoDocs.length > 200) {
+      origem = 'iframe do painel do bizu';
+      const partes = [];
+      for (const d of docs) {
+        const feitas = [];
+        for (const im of d.querySelectorAll('img')) {
+          const n = imagens.length + 1;
+          const url = im.currentSrc || im.src;
+          try {
+            const r = await fetch(url, { credentials: 'include' });
+            if (!r.ok) throw new Error('HTTP ' + r.status);
+            const b = await r.blob();
+            const ext = ({ 'image/png': 'png', 'image/jpeg': 'jpg', 'image/gif': 'gif', 'image/webp': 'webp', 'image/svg+xml': 'svg' })[b.type] || 'png';
+            const nome = base + '-img-' + n + '.' + ext;
+            imagens.push({ n, nome, blob: b });
+            feitas.push({ im, texto: '![imagem ' + n + '](' + nome + ')' });
+          } catch (e) {
+            imagens.push({ n, falhou: true });
+            feitas.push({ im, texto: '![imagem ' + n + ' - nao baixou (' + e.message + ')](' + url.slice(0, 200) + ')' });
+          }
+        }
+        const marcas = feitas.map(x => { const m = d.createElement('div'); m.textContent = x.texto; x.im.after(m); return m; });
+        partes.push((d.body.innerText || '').trim());
+        marcas.forEach(m => m.remove());
+      }
+      txt = partes.join('\n\n');
+    } else {
+      const maior = (lista) => lista.filter(e => visivel(e) && tam(e) > 200).sort((a, b) => tam(b) - tam(a))[0];
+      const sel1 = '[id*="bizu" i],[class*="bizu" i],[aria-label*="bizu" i],[data-tab*="bizu" i]';
+      let el = maior([...document.querySelectorAll(sel1)]);
+      if (el) { origem = 'painel do bizu'; }
+      else {
+        const ancoras = [...document.querySelectorAll('h1,h2,h3,h4,h5,h6,button,a,li,span,div,[role="tab"]')]
+          .filter(e => visivel(e) && /bizu/i.test(e.innerText || '') && tam(e) < 40);
+        for (const an of ancoras) {
+          let up = an.parentElement;
+          while (up && up !== document.body && tam(up) < 400) up = up.parentElement;
+          if (up && up !== document.body && tam(up) < document.body.innerText.length * 0.7) { el = up; origem = 'bloco ao redor do rótulo "bizu"'; break; }
+        }
+      }
+      if (!el) {
+        el = maior([...document.querySelectorAll('[role="tabpanel"],.tab-pane.active,.tab-content .active')]);
+        if (el) origem = 'painel de aba ativo';
+      }
+      if (!el) { el = document.querySelector('main') || document.body; origem = 'página inteira'; }
+      txt = (el.innerText || '').trim();
+      const temBizu = /bizu/i.test(document.body.innerText) ? 'a palavra "bizu" aparece na página' : 'a palavra "bizu" NÃO aparece nesta página (talvez outra rota, aba ou iframe)';
+      if (origem === 'página inteira' || origem === 'painel de aba ativo') origem += ' — ' + temBizu;
+    }
+
+    txt = limpar(txt);
+    if (txt.length < 50) { alert('Quase nada de texto encontrado (' + txt.length + ' caracteres). Abra a aba Bizu de uma atividade e tente de novo.'); return; }
+
+    const cab = '# ' + (document.title || 'Guruja Bizu') + '\n\n'
+      + '- url: ' + location.href + '\n'
+      + '- capturado em: ' + agora.toLocaleString('pt-BR') + '\n'
+      + '- origem do texto: ' + origem + '\n'
+      + '- imagens: ' + imagens.filter(i => !i.falhou).length + ' baixadas' + (imagens.some(i => i.falhou) ? ', ' + imagens.filter(i => i.falhou).length + ' falharam' : '') + '\n\n---\n\n';
+
+    baixar(new Blob([cab + txt + '\n'], { type: 'text/markdown;charset=utf-8' }), base + '.md');
+    for (const im of imagens) { if (im.blob) { await sleep(500); baixar(im.blob, im.nome); } }
+    alert('Pronto! Baixado: ' + base + '.md\n' + txt.length + ' caracteres · origem: ' + origem + '\nImagens: ' + imagens.filter(i => !i.falhou).length + ' baixadas, ' + imagens.filter(i => i.falhou).length + ' falharam');
+  } catch (e) {
+    alert('Erro: ' + e.message);
+  }
+})();
+  </script>
+
+  <script type="text/plain" id="codigopdf">
+(async () => {
+  try {
+    const painel = document.querySelector('[id*="content-bizu"]');
+    const f = painel && painel.querySelector('iframe');
+    let d = null;
+    try { d = f && f.contentDocument; } catch (e) {}
+    if (!d || !d.body) { alert('Não achei o conteúdo do bizu. Abra a aba Bizu de uma atividade e tente de novo.'); return; }
+    const w = window.open('', '_blank');
+    if (!w) { alert('O Safari bloqueou a janela. Permita pop-ups para este site e clique de novo.'); return; }
+    const estilos = [...d.querySelectorAll('style,link[rel="stylesheet"]')].map(e => e.outerHTML).join('');
+    const corpo = d.body.innerHTML.replace(/<script[\s\S]*?<\/script>/gi, '');
+    w.document.open();
+    w.document.write('<!doctype html><html><head><meta charset="utf-8"><base href="' + location.origin + '/"><title>Guruja Bizu</title>' + estilos + '<style>body{max-width:800px;margin:20px auto;padding:0 16px;} img{max-width:100%;height:auto;}</style></head><body>' + corpo + '</body></html>');
+    w.document.close();
+    const imgs = [...w.document.images];
+    await Promise.race([
+      Promise.all(imgs.map(i => i.complete ? 1 : new Promise(r => { i.onload = r; i.onerror = r; }))),
+      new Promise(r => setTimeout(r, 10000))
+    ]);
+    const falhas = imgs.filter(i => !(i.complete && i.naturalWidth > 0)).length;
+    if (falhas) alert(falhas + ' de ' + imgs.length + ' imagens não carregaram na janela nova. Elas podem sair em branco no PDF.');
+    w.focus();
+    w.print();
+  } catch (e) {
+    alert('Erro: ' + e.message);
+  }
+})();
+  </script>
+
+  <script>
+    const linha = (id) => document.getElementById(id).textContent.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join(' ');
+    document.getElementById('bk').href = 'javascript:' + encodeURIComponent(linha('codigo'));
+    document.getElementById('bkpdf').href = 'javascript:' + encodeURIComponent(linha('codigopdf'));
+  </script>
+</body>
+</html>
