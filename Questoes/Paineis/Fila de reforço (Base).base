@@ -1,0 +1,60 @@
+filters:
+  and:
+    - 'file.inFolder("Questoes/Diario")'
+    - 'materia'
+    - 'total > 0'
+    - 'acertos / total < 0.7'
+    - 'data >= today() - "30d"'
+
+formulas:
+  pct: '(acertos / total * 100).round(1)'
+  acao: 'if(acertos / total < 0.6, "Releitura", "Refazer em 7d")'
+
+properties:
+  data:
+    displayName: Data
+  materia:
+    displayName: Matéria
+  assuntos:
+    displayName: Assuntos
+  formula.pct:
+    displayName: "%"
+  formula.acao:
+    displayName: Ação
+  erro_tipo:
+    displayName: Causa do erro
+
+views:
+  - type: kanban
+    name: Kanban
+    groupBy:
+      property: formula.acao
+      direction: ASC
+    groupOrder:
+      - Releitura
+      - Refazer em 7d
+    sort:
+      - property: formula.pct
+        direction: ASC
+    order:
+      - file.name
+      - materia
+      - formula.pct
+      - erro_tipo
+  - type: table
+    name: Tabela
+    groupBy:
+      property: formula.acao
+      direction: ASC
+    groupOrder:
+      - Releitura
+      - Refazer em 7d
+    sort:
+      - property: formula.pct
+        direction: ASC
+    order:
+      - data
+      - materia
+      - assuntos
+      - formula.pct
+      - erro_tipo

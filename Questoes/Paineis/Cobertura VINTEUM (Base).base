@@ -1,0 +1,64 @@
+filters:
+  and:
+    - 'file.inFolder("MATERIAS")'
+    - 'bloco'
+
+formulas:
+  dias_sem_revisar: 'if(revisado, (today() - date(revisado)).days, "")'
+
+properties:
+  file.name:
+    displayName: Nota
+  disciplina:
+    displayName: Disciplina
+  bloco:
+    displayName: Bloco
+  prova:
+    displayName: Prova
+  peso:
+    displayName: Peso
+  pontos:
+    displayName: Pontos
+  prioridade:
+    displayName: Prioridade
+  revisado:
+    displayName: Revisado em
+  formula.dias_sem_revisar:
+    displayName: Dias sem revisar
+
+views:
+  - type: table
+    name: Por bloco
+    groupBy:
+      property: bloco
+      direction: ASC
+    sort:
+      - property: peso
+        direction: DESC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - prova
+      - peso
+      - pontos
+      - prioridade
+      - revisado
+      - formula.dias_sem_revisar
+  - type: kanban
+    name: Por prioridade
+    groupBy:
+      property: prioridade
+      direction: ASC
+    groupOrder:
+      - crítico
+      - importante
+      - complementar
+    sort:
+      - property: peso
+        direction: DESC
+    order:
+      - file.name
+      - bloco
+      - pontos
+      - formula.dias_sem_revisar
