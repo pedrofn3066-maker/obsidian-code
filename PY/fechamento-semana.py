@@ -91,7 +91,7 @@ NOME_RODIZIO = {
 
 
 # Barra de botões dos painéis (estilo em .obsidian/snippets/painel.css)
-BOTOES = '<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>'
+BOTOES = '<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>'
 
 def proxima_segunda(hoje):
     """Domingo -> amanhã. Segunda -> hoje (esqueceu no domingo). Terça a sábado -> a próxima."""
@@ -281,7 +281,7 @@ def montar(hoje, seg):
          f"Semana de **{seg.strftime('%d/%m/%Y')}** · fechado em {hoje.strftime('%d/%m/%Y')} · janela de {JANELA} dias "
          f"({len(cads)} cadernos) · meta {META:.0%}.", "",
          "Gerado por `PY/fechamento-semana.py` — não edite à mão, "
-         "[▶ rode de novo](obsidian://shell-commands/?vault=vault-ba&execute=fechasemana01). O [[Plano do dia]] lê o bloco "
+         "[▶ rode de novo](obsidian://shell-commands/?vault=nexus&execute=fechasemana01). O [[Plano do dia]] lê o bloco "
          "`json` no fim desta nota e só o aplica nos dias da semana acima.", "",
          "A grade continua sendo o piso: o fechamento só decide o rodízio de S5, a ordem dos tópicos dentro do slot "
          f"e o item extra de questões/revisão dos {TOP} primeiros blocos.", "",

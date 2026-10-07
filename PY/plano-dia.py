@@ -147,7 +147,7 @@ RLM_ESTAT_MATFIN = [("P2 - Matemática Financeira", None), ("P1 - Estatística",
                      ("P2 - Estatística Aplicada", None), ("P1 - Raciocínio Lógico", None)]
 
 # Blocos do edital nº 74/2026 (IBAM, AFTM Santos, prova 18/10/2026) que reaproveitam notas do
-# vault-ba (compartilhadas com o SEFAZ-BA) — só "Legislação Municipal" é exclusivo de Santos
+# nexus (compartilhadas com o SEFAZ-BA) — só "Legislação Municipal" é exclusivo de Santos
 # (nota em LTM_SANTOS). Ver Questoes/Slots (Grade Semanal).md, seção "ISS Santos".
 LEGISLACAO_MUNICIPAL_SANTOS = [("P2 - Legislação Tributária Municipal de Santos", None)]
 CONST_ADMIN_SANTOS = [("P1 - Direito Constitucional", None), ("P1 - Direito Administrativo", None)]
@@ -218,7 +218,7 @@ GRADE_PARA_NOTAS["fiscalizacao, simples e tecnologia santos"] = [
 
 # MODO SANTOS (até SANTOS_ATE): nos rótulos abaixo, os itens do slot vêm SÓ dos tópicos do edital de
 # Santos listados em LTM ISS SANTOS/Checklist Santos por bloco.md — cada heading de Santos aponta para os
-# tópicos/headings do vault-ba que o cobrem. Tópico do SEFAZ-BA fora do edital de Santos não entra.
+# tópicos/headings do nexus que o cobrem. Tópico do SEFAZ-BA fora do edital de Santos não entra.
 # Depois de SANTOS_ATE o script volta sozinho ao comportamento normal (GRADE_PARA_NOTAS/RODIZIOS).
 CHECKLIST_SANTOS = LTM_SANTOS / "Checklist Santos por bloco.md"
 SANTOS_ATE = date(2026, 10, 18)
@@ -1108,7 +1108,7 @@ def dicas(acao, u, razoes, hoje):
         como = ("Recuperação ativa: escreva de memória o que lembra do heading (3 min) e só então "
                 "abra. O que faltar volta para a próxima revisão.")
     if u.source_santos_criar():
-        como = (f"Tópico do edital de Santos sem heading no vault-ba: crie “{u.topico}” em {u.nota.stem} "
+        como = (f"Tópico do edital de Santos sem heading no nexus: crie “{u.topico}” em {u.nota.stem} "
                 "a partir da lei/material e marque o que a banca cobra. " + como)
     if u.ibam:
         como += f" {u.ibam}" if u.ibam.startswith("Guruja") else f" IBAM: {u.ibam}"
@@ -1267,7 +1267,7 @@ def ler_checklist_santos():
 
 
 def _achar_unidade(base, stem, heading, topico):
-    """Unidade do vault-ba para uma linha de cobertura: tópico do checklist da nota (exato, depois
+    """Unidade do nexus para uma linha de cobertura: tópico do checklist da nota (exato, depois
     prefixo, depois semelhança) ou heading direto (vira unidade própria ancorada nele)."""
     if heading:
         n = carregar(stem)
@@ -1844,7 +1844,7 @@ def diagnostico(texto, hoje):
 
 
 def diagnostico_santos():
-    """Confere se cada linha do Checklist Santos casa com um tópico/heading do vault-ba."""
+    """Confere se cada linha do Checklist Santos casa com um tópico/heading do nexus."""
     dados = ler_checklist_santos()
     problemas = 0
     for b in dados.values():
@@ -1876,7 +1876,7 @@ def main():
     ap.add_argument("--texto", action="store_true", help="imprime no terminal em vez de abrir HTML")
     ap.add_argument("--diag", metavar="MATÉRIA", help="audita casamentos e métricas de uma matéria")
     ap.add_argument("--diag-santos", action="store_true",
-                    help="confere o Checklist Santos por bloco contra as notas do vault-ba")
+                    help="confere o Checklist Santos por bloco contra as notas do nexus")
     a = ap.parse_args()
     hoje = date.fromisoformat(a.data) if a.data else date.today()
 

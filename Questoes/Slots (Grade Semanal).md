@@ -30,7 +30,7 @@ Grade padrão: 6h/dia, 42h/semana.
 > [!info] Modo Santos no plano do dia (28/09 → 18/10)
 > Os slots desta grade não usam mais os checklists do SEFAZ-BA: `PY/plano-dia.py` lê
 > `LTM ISS SANTOS/Checklist Santos por bloco.md`, que lista os headings de tópico do edital de Santos e, embaixo de
-> cada um, os tópicos/headings do vault-ba que o cobrem. Só entra no plano o que está lá (nada de ICMS, Penal,
+> cada um, os tópicos/headings do nexus que o cobrem. Só entra no plano o que está lá (nada de ICMS, Penal,
 > Custos, VPL/TIR, governança de TI…), com peso do bloco no edital × `foco` vindo da
 > análise de inteligência de prova das 5 provas IBAM (28/09). Conferir a cobertura: `python3 PY/plano-dia.py --diag-santos`.
 > A partir de 19/10 o script volta sozinho ao comportamento normal.

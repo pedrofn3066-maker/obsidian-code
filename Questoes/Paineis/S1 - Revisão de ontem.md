@@ -4,7 +4,7 @@ tipo: painel
 
 # S1 — Revisão de ontem
 
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
 
 Painel do slot **S1** (30 min, todos os dias): recuperação de memória do que entrou no vault no dia anterior, **sem consultar a nota**.
 
@@ -51,26 +51,26 @@ Se vier vazio, **não conclua que ontem não teve questões** — conclua que n�
 
 ## 3. O que você escreveu (não só onde)
 
-**[▶ Ver o que entrou ontem](obsidian://shell-commands/?vault=vault-ba&execute=s1ontem01)** — ou `Cmd+P` → *Execute: S1 - Revisão de ontem*. Roda `PY/s1-ontem.py` pelo plugin Shell commands e abre a página no navegador; erro do script aparece como notificação no Obsidian. Só funciona no Mac (o iPhone não roda Python).
+**[▶ Ver o que entrou ontem](obsidian://shell-commands/?vault=nexus&execute=s1ontem01)** — ou `Cmd+P` → *Execute: S1 - Revisão de ontem*. Roda `PY/s1-ontem.py` pelo plugin Shell commands e abre a página no navegador; erro do script aparece como notificação no Obsidian. Só funciona no Mac (o iPhone não roda Python).
 
 Os blocos acima dizem em que arquivo você mexeu. Para ver o **texto** que entrou, é preciso git — o Dataview não lê histórico. Use o git pelo *conteúdo*, e o bloco 1 pela *data*: `--since` filtra por data de commit, então um commit de recuperação vai te mostrar, sob a data de ontem, coisa escrita dias antes. Cruze sempre com a tabela do bloco 1 antes de concluir que escreveu algo ontem.
 
 Está empacotado em `PY/s1-ontem.sh`. No Terminal — a aba ao lado da conversa no Claude Code, ou o Terminal.app — cole:
 
 ```
-sh "$HOME/Documents/vault-ba/PY/s1-ontem.sh"
+sh "$HOME/Documents/nexus/PY/s1-ontem.sh"
 ```
 
 Funciona de qualquer diretório; o script se localiza sozinho. Acrescente `-p` no fim para ver o **texto** que entrou em vez de só a lista de arquivos:
 
 ```
-sh "$HOME/Documents/vault-ba/PY/s1-ontem.sh" -p
+sh "$HOME/Documents/nexus/PY/s1-ontem.sh" -p
 ```
 
 Terminal é ruim pra ler prosa longa — monoespaçado, sem quebra de linha decente. Pra leitura de verdade (não só checagem rápida), use `PY/s1-ontem.py`: mesma consulta do `-p` acima, mas monta uma página HTML formatada (parágrafos, listas, tabelas, `[[wikilinks]]`, fórmulas `$…$` renderizadas com KaTeX) e abre sozinha no navegador. Ela já vem pensada pro S1: cada nota fechada, só com hora e nome — tente lembrar e só então abra. Atalhos: `j`/`k` navegam, `1` lembrei, `2` parcial, `3` não lembrei (a marca fica salva no dia), `e` abre/fecha tudo, `c` liga o modo cloze (borra os termos em negrito; clique pra revelar). Cada nota tem o link *Abrir no Obsidian*. Sem internet as fórmulas aparecem como LaTeX cru:
 
 ```
-python3 "$HOME/Documents/vault-ba/PY/s1-ontem.py"
+python3 "$HOME/Documents/nexus/PY/s1-ontem.py"
 ```
 
 Sem argumento — não tem modo lista-só, porque essa versão existe só pra ler o texto. Pra checagem rápida "onde eu mexi" sem sair do terminal, o `.sh` sem `-p` continua sendo o mais rápido.

@@ -11,7 +11,7 @@ metadata:
 
 # Treino (do erro ao item)
 
-Paths relativos à raiz do cofre (`vault-ba/`). Um lote tem duas camadas: **erro** — variação do que o Pedro errou no TEC — e **base** — os vizinhos do mesmo dispositivo que ele ainda não errou (conceito, prazo, data, lista). Pelo menos metade do lote é **erro**.
+Paths relativos à raiz do cofre (`nexus/`). Um lote tem duas camadas: **erro** — variação do que o Pedro errou no TEC — e **base** — os vizinhos do mesmo dispositivo que ele ainda não errou (conceito, prazo, data, lista). Pelo menos metade do lote é **erro**.
 
 **Regra de saída (Pedro, 28/09/2026):** flashcards vão sempre pro Anki ([ANKI.md](ANKI.md)); só "sem Anki", "só me mostra" publica o HTML de flashcards. **Questões** saem sempre em Artifact, sem escrever no cofre. Nada aqui substitui o TEC, conta pro `dom` ou entra no Diario.
 

@@ -1,4 +1,4 @@
-# CLAUDE.md — vault-ba
+# CLAUDE.md — nexus
 
 Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do Brasil, direto e sem enrolação.
 
@@ -44,7 +44,7 @@ Antes de executar um desses, leia o arquivo do comando: as regras estão lá.
 1. **Propor antes de escrever em `MATERIAS/`.** Nos comandos de absorção, nada entra na nota antes de o Pedro aprovar a tabela de distribuição.
 2. **Lastro, ponte, lupa.** Fato de lei ou PDF vem só da fonte, citado. Ponte liga ao que o cofre já tem e não traz fato novo. Explicação didática vai em callout recolhido, e todo exemplo inventado é rotulado `exemplo ilustrativo (sem lastro)`.
 3. **Cofre primeiro, internet depois, fonte oficial sempre.** Não invente número de artigo, prazo ou alíquota.
-4. **Flashcards do `/treino` vão sempre para o Anki**: blocos ```` ```flashcard ```` na nota de origem, avisando para sincronizar o plugin. Artifact só se o Pedro pedir "sem Anki". Questões continuam só em Artifact.
+4. **Flashcards:** desde 07/10/2026 o Pedro não usa o plugin `flashcards-obsidian` (desativado) e não está criando cards novos; estuda pelo Claude Code no cofre, com a skill `/aula`. O `/treino` **não gera flashcards por padrão** (nem blocos ```` ```flashcard ````, nem aviso de sincronizar). Só se o Pedro pedir, e aí pergunte como ele quer receber. Questões continuam só em Artifact.
 5. **Erros por matéria:** LOM de Santos e CE-SP vão para `LTM ISS SANTOS/ERRO DIREITO CONSTITUCIONAL DE SANTOS.md`. CTM (Lei 3.750/1971), ITBI, PAF, dívida ativa e NFS-e vão para `ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS.md`.
 6. **Timing do TEC:** o Pedro roda `/tec-erros` ao longo do dia e `/importar-tec` só no fechamento. `Questoes/Diario/` sem o caderno do dia pela manhã **não é falha**. Não crie mecanismo paralelo.
 7. **Contabilidade pública:** confira o número da NBC TSP contra a lista vigente do CFC antes de tratar fonte de 2018–2021 como atual. A NBC TSP 07 continua valendo até 1º/1/2027, quando entra a NBC TSP 37. `P2 - CASP.md` tem a tabela de vigência.

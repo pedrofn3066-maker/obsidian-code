@@ -12,7 +12,7 @@ metadata:
 
 # Tirar dúvida (cofre primeiro, internet depois)
 
-Paths relativos à raiz do cofre (`vault-ba/`). Responde a dúvida de estudo. **Não edita o cofre por conta própria** — só lê. As únicas escritas permitidas são: guardar a dúvida em `Questoes/Duvidas.md` quando o Pedro pedir (ver "Guardar a dúvida"), mover a entrada já respondida para o caderno de erros da matéria (ver "Arrumar o layout e mover para o caderno da matéria") e grifar, na nota de `MATERIAS/`, o dispositivo que a resposta usou (ver "Grifar o dispositivo na matéria") — só envolvendo texto que já existe, nunca acrescentando conteúdo.
+Paths relativos à raiz do cofre (`nexus/`). Responde a dúvida de estudo. **Não edita o cofre por conta própria** — só lê. As únicas escritas permitidas são: guardar a dúvida em `Questoes/Duvidas.md` quando o Pedro pedir (ver "Guardar a dúvida"), mover a entrada já respondida para o caderno de erros da matéria (ver "Arrumar o layout e mover para o caderno da matéria") e grifar, na nota de `MATERIAS/`, o dispositivo que a resposta usou (ver "Grifar o dispositivo na matéria") — só envolvendo texto que já existe, nunca acrescentando conteúdo.
 
 ## Modo padrão: esvaziar `## Dúvida`
 

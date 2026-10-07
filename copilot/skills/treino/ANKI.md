@@ -1,6 +1,6 @@
 # Flashcards no Anki (padrão da skill `treino`)
 
-Lido no Passo 6 da skill. Flashcards passam por aqui sempre, sem o Pedro precisar pedir; ele só precisa pedir para NÃO mandar. Gere os cards (Passo 3), ancore (Passo 2) e escreva na sintaxe do plugin **Flashcards** (perfil Anki `vault-ba`), direto no cofre.
+Lido no Passo 6 da skill. Flashcards passam por aqui sempre, sem o Pedro precisar pedir; ele só precisa pedir para NÃO mandar. Gere os cards (Passo 3), ancore (Passo 2) e escreva na sintaxe do plugin **Flashcards** (perfil Anki `nexus`), direto no cofre.
 
 ## Onde escrever
 

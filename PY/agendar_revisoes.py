@@ -35,8 +35,8 @@ Se uma linha tiver mais de uma tag, vence a cadência MAIS CURTA.
 
 USO
 ---
-    python3 agendar_revisoes.py --vault "/caminho/vault-ba"            # simulação
-    python3 agendar_revisoes.py --vault "/caminho/vault-ba" --apply    # grava
+    python3 agendar_revisoes.py --vault "/caminho/nexus"            # simulação
+    python3 agendar_revisoes.py --vault "/caminho/nexus" --apply    # grava
 
 Rode sempre sem --apply primeiro.
 """

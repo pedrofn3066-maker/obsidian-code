@@ -1,7 +1,7 @@
 #!/bin/sh
 # Mostra o que entrou no vault ontem — bloco 3 do painel "S1 - Revisão de ontem".
-# Uso:  sh ~/…/vault-ba/PY/s1-ontem.sh          (só os arquivos)
-#       sh ~/…/vault-ba/PY/s1-ontem.sh -p       (com o texto que entrou)
+# Uso:  sh ~/…/nexus/PY/s1-ontem.sh          (só os arquivos)
+#       sh ~/…/nexus/PY/s1-ontem.sh -p       (com o texto que entrou)
 #
 # QUAIS arquivos: por mtime (mesma regra do bloco 1 do painel). O mtime é a única
 # fonte do momento real da escrita; a data de commit atribui tudo ao dia em que

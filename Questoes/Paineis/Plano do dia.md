@@ -4,7 +4,7 @@ tipo: painel
 
 # Plano do dia
 
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=vault-ba&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
 
 A [[Slots (Grade Semanal)]] diz **qual matéria** cai em cada slot. Não diz o que fazer dentro dela — e numa matéria de 26 tópicos, abrir a nota e escolher na hora é onde o slot se perde: o olho vai para o que está mais à mão, não para o que vale mais ponto.
 
@@ -17,20 +17,20 @@ Este painel responde, para cada slot do dia, **quais subtópicos ler, quais prat
 
 ## Como rodar
 
-**[▶ Gerar o plano de hoje](obsidian://shell-commands/?vault=vault-ba&execute=planodia01)** — ou `Cmd+P` → *Execute: Plano do dia*. Os dois rodam o script pelo plugin Shell commands e abrem a página no navegador; erro do script aparece como notificação no Obsidian. Só funciona no Mac (o iPhone não roda Python).
+**[▶ Gerar o plano de hoje](obsidian://shell-commands/?vault=nexus&execute=planodia01)** — ou `Cmd+P` → *Execute: Plano do dia*. Os dois rodam o script pelo plugin Shell commands e abrem a página no navegador; erro do script aparece como notificação no Obsidian. Só funciona no Mac (o iPhone não roda Python).
 
 O Dataview não lê histórico do git, então o cálculo mora em `PY/plano-dia.py` — mesmo arranjo do bloco 3 de [[S1 - Revisão de ontem]]. No Terminal (a aba ao lado da conversa no Claude Code, ou o Terminal.app):
 
 ```
-python3 "$HOME/Documents/vault-ba/PY/plano-dia.py"
+python3 "$HOME/Documents/nexus/PY/plano-dia.py"
 ```
 
 Abre uma página no navegador com o plano de hoje. Cada tópico é um link que abre a nota **direto no heading** (via Advanced URI). Variações:
 
 ```
-python3 "$HOME/Documents/vault-ba/PY/plano-dia.py" --data 2026-09-16
-python3 "$HOME/Documents/vault-ba/PY/plano-dia.py" --texto
-python3 "$HOME/Documents/vault-ba/PY/plano-dia.py" --diag Penal
+python3 "$HOME/Documents/nexus/PY/plano-dia.py" --data 2026-09-16
+python3 "$HOME/Documents/nexus/PY/plano-dia.py" --texto
+python3 "$HOME/Documents/nexus/PY/plano-dia.py" --diag Penal
 ```
 
 `--data` planeja outro dia (útil no domingo, para ver a semana). `--texto` imprime no terminal. `--diag` mostra, para uma matéria, cada tópico com o heading que o script escolheu, o conteúdo contado, os cadernos casados e a ação resultante — é o comando para desconfiar de uma recomendação.
@@ -39,9 +39,9 @@ Nada é armazenado: cada execução lê o estado atual das notas, do Diario e da
 
 ## Fechamento de domingo
 
-**[▶ Gerar o fechamento da semana](obsidian://shell-commands/?vault=vault-ba&execute=fechasemana01)** — ou `Cmd+P` → *Execute: Fechamento da semana*. Mostra uma notificação com a prioridade e os rodízios; se não for domingo, ela avisa.
+**[▶ Gerar o fechamento da semana](obsidian://shell-commands/?vault=nexus&execute=fechasemana01)** — ou `Cmd+P` → *Execute: Fechamento da semana*. Mostra uma notificação com a prioridade e os rodízios; se não for domingo, ela avisa.
 
-Rode no slot de fechamento do domingo — pelo botão ou, no terminal, `python3 "$HOME/Documents/vault-ba/PY/fechamento-semana.py"` (só depois de registrar o simulado e a correção). Ele congela, para a semana que começa na segunda, o que o [[Ganho potencial]], a [[Fila de reforço]] e o edital dizem e grava em [[Fechamento da semana]]. `--dry-run` só imprime; não grava.
+Rode no slot de fechamento do domingo — pelo botão ou, no terminal, `python3 "$HOME/Documents/nexus/PY/fechamento-semana.py"` (só depois de registrar o simulado e a correção). Ele congela, para a semana que começa na segunda, o que o [[Ganho potencial]], a [[Fila de reforço]] e o edital dizem e grava em [[Fechamento da semana]]. `--dry-run` só imprime; não grava.
 
 A grade continua sendo o piso — a matéria de cada slot não muda. O plano do dia lê o fechamento em três pontos:
 

@@ -24,7 +24,7 @@ renderizadas com KaTeX (CDN) — sem internet, aparecem como LaTeX cru. Marcas
 "lembrei / parcial / não lembrei" ficam no localStorage do navegador, por dia.
 Atalhos: j/k navegam, 1/2/3 marcam, e abre/fecha tudo, c liga o modo cloze.
 
-Uso:  python3 ~/…/vault-ba/PY/s1-ontem.py
+Uso:  python3 ~/…/nexus/PY/s1-ontem.py
 """
 
 import re

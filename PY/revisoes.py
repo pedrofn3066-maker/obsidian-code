@@ -10,11 +10,11 @@ TRÊS COMANDOS
 
 USO
 ---
-    python3 revisoes.py agendar    --vault "/caminho/vault-ba"
-    python3 revisoes.py agendar    --vault "/caminho/vault-ba" --apply
-    python3 revisoes.py escalonar  --vault "/caminho/vault-ba"
-    python3 revisoes.py escalonar  --vault "/caminho/vault-ba" --apply
-    python3 revisoes.py cobertura  --vault "/caminho/vault-ba"
+    python3 revisoes.py agendar    --vault "/caminho/nexus"
+    python3 revisoes.py agendar    --vault "/caminho/nexus" --apply
+    python3 revisoes.py escalonar  --vault "/caminho/nexus"
+    python3 revisoes.py escalonar  --vault "/caminho/nexus" --apply
+    python3 revisoes.py cobertura  --vault "/caminho/nexus"
 
 Sem --apply, todo comando roda em simulação e não grava nada.
 `cobertura` é somente leitura e nunca grava.
