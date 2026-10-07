@@ -415,9 +415,9 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 | Técnica | Ideia central |
 | --- | --- |
-| **Distância de Mahalanobis** | Considera estrutura de variância e covariância; útil em dados multivariados. |
+| **Distância de Mahalanobis** | <mark style="background:#fff88f">Considera estrutura de variância e covariância</mark>; útil em dados multivariados. |
 | **Modelos probabilísticos** | Podem identificar observações de baixa probabilidade sob o modelo estimado. |
-| **Transformações** | Podem reduzir assimetria e influência de valores extremos, mas não significam necessariamente "remover definitivamente" outliers (pp. 2-3). |
+| **Transformações** | <mark style="background:#fff88f">Podem reduzir assimetria e influência de valores extremos</mark>, mas <span class="g-cond">não significam necessariamente</span> "remover definitivamente" outliers (pp. 2-3). |
 
 ⚠️ <mark style="background:#fff88f">OUTLIER ≠ ERRO obrigatoriamente.</mark> Primeiro identifique a causa; depois decida se deve **tratar, transformar, manter ou excluir** (p. 3).
 
@@ -474,8 +474,8 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | **Redes neurais** | Multicamadas, com camadas de **entrada, ocultas e saída**; em arquiteturas densamente conectadas, os neurônios de uma camada podem se conectar aos da seguinte (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 4-5). |
 
 **Naive Bayes, em passos (p. 5):**
-- *Treinamento:* (1) estima as probabilidades das classes; (2) estima as probabilidades condicionais dos atributos.
-- *Predição:* (3) calcula a probabilidade de cada classe para a nova entrada; (4) escolhe a classe de maior probabilidade.
+- *Treinamento:* <mark style="background:#fff88f">(1) estima as probabilidades das classes; (2) estima as probabilidades condicionais dos atributos</mark>.
+- *Predição:* (3) calcula a probabilidade de cada classe para a nova entrada; <mark style="background:#fff88f">(4) escolhe a classe de maior probabilidade</mark>.
 
 Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HIPERPLANO · NAIVE BAYES = PROBABILIDADE</mark> (pp. 4, 11).
 
@@ -517,6 +517,36 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 ⚠️ <mark style="background:#fff88f">Treino muito bom + teste significativamente pior → forte indício de OVERFITTING.</mark> Não olhe só o desempenho absoluto: compare **treino × dados novos** (p. 13).
 
 Mnemônico do bizu: **OVER = "decorou". UNDER = "nem aprendeu direito"** (pp. 6, 13).
+
+**Trade-off viés-variância** (material 3.8, enviado pelo Pedro): todo modelo de ML enfrenta esse dilema.
+
+- **Viés (bias):** erro por **suposições simplistas**. Modelo com alto viés é muito simples e **não captura a complexidade** dos dados.
+- **Variância:** erro por **excesso de complexidade**. Modelo com alta variância é sensível demais aos dados de treino e **não generaliza** para dados novos. Isso leva a dois problemas: **underfitting** e **overfitting**.
+
+| Problema | Descrição | Desempenho | Causa |
+| --- | --- | --- | --- |
+| **Underfitting** (subajuste) | O modelo é **simples demais** | Ruim no treino **e** no teste | **Alto viés**, baixa variância |
+| **Overfitting** (sobreajuste) | O modelo é **complexo demais**; "decora" os dados de treino, incluindo o **ruído** | Ótimo no treino, **ruim no teste** | Baixo viés, **alta variância** |
+
+Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
+
+| Ajuste | Como a linha se comporta |
+| --- | --- |
+| **Underfitted** | Reta simples, que não acompanha a forma dos pontos |
+| **Good fit / robust** | Curva suave que segue a tendência dos pontos |
+| **Overfitted** | Linha irregular que passa por quase todos os pontos, ruído incluído |
+
+<mark style="background:#fff88f">O modelo ideal é o que generaliza bem</mark>: bom desempenho nos dados de treino **e** nos de teste (dados novos), no equilíbrio entre viés e variância (quadro "Anota aí", material 3.8).
+
+> [!tip]- Lupa: os dois eixos do overfitting
+> **A ideia em uma frase:** viés e variância descrevem o **erro do modelo**; treino e teste mostram **onde ele aparece**.
+> **O passo a passo:** (1) Treino ótimo e teste ruim: o modelo decorou, então **baixo viés + alta variância** (overfitting). (2) Ruim nos dois: ele nem aprendeu, então **alto viés + baixa variância** (underfitting). (3) Bom nos dois: viés e variância baixos, o **modelo ideal**. Exemplo ilustrativo (sem lastro): acurácia de 99% no treino e 70% no teste aponta overfitting; 60% no treino e 58% no teste aponta underfitting.
+> **O erro clássico:** marcar "baixa variância" para o overfitting, ou juntar alto viés com alta variância; a banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]] — lá, "viés" é o **viés algorítmico** (preconceito reproduzido pelo sistema); aqui é **viés estatístico** (erro por modelo simples demais). Mesma palavra, assuntos diferentes.
+> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — a comparação **treino × teste** que revela o overfitting.
+> - [[ERRO P2 - Fluência de Dados CD#💭 Dúvidas respondidas]] — caderno de 07/10, #3879019 (FADESP 2026).
 
 > [!example]- Prova anterior: questão comentada #3863445 (gab. A)
 > **Trecho usado:** "Há overfitting quando o modelo se ajusta excessivamente aos dados de treinamento, apresentando desempenho elevado nesses dados, mas desempenho significativamente inferior em dados novos."

@@ -13,6 +13,7 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **DAMA-DMBOK (governança e qualidade de dados): 6 erros em 29/09, todos de conteúdo.** Misturei itens da mesma família: categoria × dimensão (intrínseca/contextual/representacional/acessibilidade × acurácia/completude), MAR × MNAR, governança centralizada × compartilhada × colegiada, disponibilidade × performance, Integração × Dados Mestres, accuracy × consistency. Estudar por **quadro comparativo** e por pergunta-chave de cada item.
+- **Machine Learning e Data Mining (07/10/2026, caderno C05): 9 erros, todos de conteúdo (nenhum padrão de comportamento).** (1) **Métodos de treino/teste:** troquei holdout, bootstrap e K-Fold nos dois sentidos (#3603549 e #1921415); no cofre só há holdout e K-Fold, **bootstrap, leave-one-out, estratificado e resubstituição faltam**. (2) **Overfitting = baixo viés + alta variância** (#3879019): a nota só tem treino × dados novos, **viés × variância falta**. (3) **Algoritmos que não estão no cofre:** árvore de decisão e MLP × "todos conectados" (#3258717), regressão logística multinomial × ordinal (#3975962), Random Forest × Naive Bayes (#2346889). (4) **Outliers e MSE:** GMM não está no cofre (#3235138); "menor MSE = melhor" só vale para o mesmo problema (#3195655). (5) **MAR × MNAR** (#3401316): a causa estar em outra variável observada é MAR.
 - 
 
 ---
@@ -62,6 +63,309 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 07/10
+
+> [!calendar]- 📅 07/10/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Data Mining) · FGV (Auditor de Controle Externo, TCE-PI, 2025) — Técnicas de detecção de outliers
+> > #3235138 FGV - 2025 - Auditor de Controle Externo (TCE-PI)
+> > Com relação às técnicas de Detecção de Outliers, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+> >
+> > ( ) A Distância de Mahalanobis é uma técnica eficaz para detectar outliers em dados multivariados, pois leva em consideração a média e a covariância dos dados, permitindo identificar pontos que são outliers em relação à distribuição conjunta das variáveis.
+> > ( ) Modelos de Misturas Gaussianas (GMM) não devem ser utilizados para detectar outliers com distribuições não normais, pois levam em consideração apenas distribuições Gaussianas.
+> > ( ) A Transformação Logarítmica é uma técnica comum e eficiente para remover outliers de forma definitiva em conjuntos de dados simétricos e assimétricos.
+> >
+> > As afirmativas são, respectivamente,
+> >
+> > (A) V – V – V.
+> > (B) <mark style="background:#affad1">V – V – F.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">V – F – F.</mark>
+> > (D) F – F – F.
+> > (E) F – V – V.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> > **Obs.:** o comentário do TEC traz só links (Mahalanobis, GMM, transformação logarítmica), sem explicar item a item.
+> >
+> > > [!success] ✅ Resposta — B
+> > > Item I **V**: a <mark style="background:#fff88f">Distância de Mahalanobis</mark> considera <span class="g-comp">média e covariância</span>, por isso serve a dados multivariados. Item III **F**: transformação <mark style="background:#fff88f">reduz assimetria</mark>, mas não é <span class="g-cond">remoção definitiva</span> de outliers.
+> > >
+> > > Item II **V** pelo gabarito do TEC (marquei F, e foi aí que errei). **(sem fonte confirmada)**: o comentário não explica por que a restrição do GMM a distribuições gaussianas vale como verdadeira; o cofre só tem "modelos probabilísticos" em geral.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois itens com cara de armadilha (um com "definitiva", outro com "não devem… apenas") e um deles é a regra da banca, não a intuição: o item II fecha a questão como verdadeiro. Em item longo e negativo, **leia o gabarito como regra da banca** e não pela dedução própria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Outliers: identificação e tratamento]] — Mahalanobis (linha 418) e transformações (linha 420) já estavam; grifado agora o que a questão testou. **GMM não está no cofre.**
+> > > **Fonte:** comentário do TEC (só links) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:418-420`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Data Mining) · FGV (Auditor de Controle Externo, TCE-RR, 2025) — Árvore de decisão, MLP e SVM
+> > #3258717 FGV - 2025 - Auditor de Controle Externo (TCE RR)
+> > Acerca dos algoritmos de mineração de dados, analise as afirmativas a seguir, e assinale (V) para a verdadeira e (F) para a falsa.
+> >
+> > (   ) Uma árvore de decisão é um grafo cíclico direcionado em que cada nó é um nó de divisão.
+> > (   ) Em uma rede neural artificial multicamadas os neurônios estão conectados a todos os neurônios da camada anterior.
+> > (   ) As máquinas de vetores de suporte (SVM - Support Vector Machine) são aplicadas em problemas de classificação nos quais busca-se dividir os dados por meio de um hiperplano.
+> >
+> > As afirmativas são, respectivamente,
+> >
+> > (A) V – V – F.
+> > (B) V – F – V.
+> > (C) F – V – F.
+> > (D) <mark style="background:#affad1">F – F – V.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">V – V – V.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **I – F:** árvore de decisão é <mark style="background:#fff88f">hierárquica e acíclica</mark>, e nem todo nó é de divisão (há **raiz, nós internos e folhas**; a folha traz a decisão final). **II – F:** só a **MLP tradicional** tem camadas totalmente conectadas; "multicamadas" é categoria mais ampla (CNN, conexões esparsas). **III – V:** SVM é classificação com <mark style="background:#fff88f">hiperplano de maior margem</mark> entre as classes; os <span class="g-comp">vetores de suporte</span> definem a fronteira.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Afirmou | Correto |
+> > > | --- | --- | --- |
+> > > | Árvore de decisão | grafo **cíclico**, todo nó divide | **acíclica**; raiz, internos (testes) e folhas (decisão) |
+> > > | Rede multicamadas | conectada a **todos** os da camada anterior | só na MLP densa (*fully connected*); CNN etc. não |
+> > > | SVM | hiperplano p/ classificação | certo: maximiza a **margem**; vetores de suporte |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Palavras absolutas ("todos os neurônios", "cada nó é de divisão") sobre uma categoria ampla. O que vale para a MLP tradicional foi estendido a toda rede multicamadas.
+> >
+> > > [!tip] 💡 Macete
+> > > Árvore = **sem ciclo**; "todos conectados" = **MLP densa**, não toda rede; SVM = **hiperplano de maior margem**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] — SVM (linha 472) e redes neurais "densamente conectadas" (linha 474) já estavam; **árvore de decisão não está no cofre** (entrou pelo comentário do TEC). Nada grifado.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:472-474`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Data Mining) · FGV (Analista de Controle Externo, TCE-PE, 2025) — Bootstrap × K-Fold × Holdout
+> > #3603549 FGV - 2025 - Analista de Controle Externo (TCE-PE)
+> > A Mineração de Dados é a etapa do processo de KDD responsável por extrair modelos de conhecimento a partir dos dados disponíveis. Após a construção desses modelos, é fundamental avaliar sua qualidade. Para garantir uma avaliação imparcial, os dados utilizados na criação do modelo não devem ser os mesmos empregados em sua validação. Assim, o processo de KDD deve utilizar, no mínimo, dois conjuntos distintos de dados: um conjunto de treinamento e um conjunto de testes.
+> >
+> > Selecione a opção que identifica o método de particionamento de dados em que o “conjunto de treinamento” é gerado por N sorteios aleatórios com reposição a partir do conjunto de dados original (que contém N registros). Já o “conjunto de testes” é composto pelos registros não selecionados para o “conjunto de treinamento”.
+> >
+> > (A) Holdout.
+> > (B) <mark style="background:#affad1">Bootstrap.</mark>
+> > (C) Leave-One-Out.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">K-Fold CrossValidation.</mark>
+> > (E) Stratifield K-Fold CrossValidation.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">Bootstrap</mark>: treino por <span class="g-cond">N sorteios com reposição</span> do conjunto original (N registros); teste = os registros <span class="g-cond">não sorteados</span>.
+> > >
+> > > **(A)** holdout divide em percentual fixo p (treino) e 1−p (teste), normalmente p > 1/2. **(C)** leave-one-out é o caso de K-Fold em que cada subconjunto tem 1 registro. **(D)** K-Fold: K subconjuntos disjuntos de ~N/K, cada um é teste uma vez, K modelos. **(E)** estratificado: K-Fold que mantém a proporção das classes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Método | Como forma treino e teste |
+> > > | --- | --- |
+> > > | Holdout | uma divisão aleatória, % fixa (p > 1/2 treino) |
+> > > | K-Fold | K partes **disjuntas**; cada uma é teste uma vez; K modelos |
+> > > | Stratified K-Fold | K-Fold com a **proporção das classes** preservada |
+> > > | Leave-One-Out | K-Fold com **1 registro** por parte (caro; amostra pequena) |
+> > > | Bootstrap | **N sorteios com reposição**; teste = não sorteados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Com reposição" e "registros não selecionados" são o selo do bootstrap. K-Fold particiona em partes disjuntas, **sem reposição**. Mesmo gesto do erro em #1921415 (hoje): confundir método de reamostragem com método de partição.
+> >
+> > > [!tip] 💡 Macete
+> > > **Reposição → bootstrap. Fatias disjuntas → K-Fold.**
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — só **holdout e K-Fold** (linhas 541-542); **bootstrap, leave-one-out e estratificado não estão no cofre** (entraram pelo comentário do TEC). Nada grifado.
+> > > **Fonte:** comentário do TEC (Ferlin, 2008) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:539-542`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FCC (Auditor Fiscal da Receita Estadual, SEFAZ-GO, 2026) — Regressão logística multinomial
+> > #3975962 FCC - 2026 - Auditor Fiscal da Receita Estadual (SEFAZ GO)
+> > Um sistema de triagem de um órgão estadual classifica contribuintes em “regular”, “indício” e “alto risco” com base em múltiplos indicadores fiscais, com categorias sem ordenação assumida e necessidade de probabilidades por classe. O modelo de regressão logística multinomial estimado no cenário descrito é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a estimação de uma probabilidade agregada para o conjunto de classes, obtida por regressão linear dos indicadores fiscais e aplicada às três categorias.</mark>
+> > (B) um modelo que impõe ordem natural entre classes (regular < indício < alto risco) por construção dos coeficientes.
+> > (C) <mark style="background:#affad1">a probabilidade de cada classe em relação a uma categoria de referência, através do uso de funções logísticas por classe e normalização.</mark>
+> > (D) um escore contínuo de risco, proporcional linearmente aos indicadores fiscais, aplicável às três classes.
+> > (E) um conjunto de regressões lineares autônomas, uma por classe, assumindo resíduos aproximadamente normais.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na multinomial o algoritmo escolhe uma <mark style="background:#fff88f">categoria de referência</mark> (âncora) e estima, por classe, funções logísticas que comparam as chances (log-odds) contra ela; uma <span class="g-cond">normalização</span> (ex.: softmax) faz as probabilidades das classes somarem 1.
+> > >
+> > > **(A)** não existe probabilidade agregada nem regressão linear para obtê-la. **(B)** ordem imposta é a regressão logística **ordinal**; o enunciado diz "sem ordenação". **(D)** a saída passa pela função logística (limitada a 0-1), não é escore linear. **(E)** regressão linear não serve a classificação (pode dar −20% ou 150%) e o modelo logístico não pressupõe resíduos normais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modelo | Saída | Classes |
+> > > | --- | --- | --- |
+> > > | Regressão linear | valor contínuo | — |
+> > > | Logística (binária) | P(Y=1), entre 0 e 1 | 2 |
+> > > | **Multinomial** | P de cada classe vs. **referência** + normalização | 3 ou mais, **sem ordem** |
+> > > | Ordinal | P com **ordem natural** entre classes | 3 ou mais, **ordenadas** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O nome "regressão" engana: a logística é **classificação**. Quem lê "regressão" e pensa em regressão linear cai na (A), (D) ou (E). O detalhe do enunciado ("sem ordenação assumida") decide entre multinomial e ordinal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] — o quadro define **regressão = valor numérico contínuo** (linha 452) e classificação = categoria; **regressão logística e a multinomial não estão no cofre** (entraram pelo comentário do TEC). Nada grifado.
+> > > **Fonte:** comentário do TEC (Hastie et al., 2009; Fávero & Belfiore, 2017) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:446-453`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Qualidade e preparação de dados) · FGV (Auditor Fiscal, SEFAZ-PR, 2025) — Dados ausentes: MAR
+> > #3401316 FGV - 2025 - Auditor Fiscal (SEFAZ PR)
+> > Em uma planilha do Excel contendo dados de uma pesquisa sobre saúde mental, observa-se que a taxa de resposta sobre a severidade da depressão é menor entre os homens em comparação com as mulheres.
+> >
+> > Considere que a primeira coluna da planilha representa o campo “sexo” e está completamente preenchida, mas há dados ausentes na segunda coluna – “severidade da depressão”.
+> >
+> > Sabendo que a ausência dessas respostas está relacionada ao sexo dos respondentes (uma variável observável), mas não à severidade em si, assinale a opção que indica como podemos classificar os valores não preenchidos na coluna B da planilha.
+> >
+> > (A) MCAR – Missing Completely at Random.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">MNAR – Missing Not at Random.</mark>
+> > (C) <mark style="background:#affad1">MAR – Missing at Random.</mark>
+> > (D) NAR – Not at Random.
+> > (E) NCNAR – Not Completely not at Random.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">MAR</mark>: a ausência se explica por <span class="g-cond">outra variável observada</span> (aqui, o sexo, completo), e **não** pela própria severidade. Se dependesse do valor ausente, seria MNAR; se fosse puro acaso para todos, MCAR. **(D)** e **(E)** não são tipos de dado ausente.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | A ausência depende de… |
+> > > | --- | --- |
+> > > | MCAR | de nada: igual probabilidade para todos os casos |
+> > > | **MAR** | de **outra variável observada** (sexo) |
+> > > | MNAR | da **própria variável ausente** ou de algo **não observado** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não aleatório" soa como "tem causa", mas MNAR exige causa **na própria variável faltante**. Aqui a causa é observável (sexo): é MAR, apesar do nome "at Random" parecer o contrário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]] — tabela "1.5 Tipos de Dados Ausentes" (linhas 147-150): MAR ("outras variáveis observadas") **já estava grifado**.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:148-150`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref Cuiabá, 2024) — Erro médio quadrático
+> > #3195655 FGV - 2024 - Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá)
+> > Considere dois conjuntos de dados distintos, denotados por C1 e C2, ambos do mesmo tamanho. A cada conjunto foi aplicado o mesmo método de regressão linear. O erro médio quadrático obtido para C1 foi menor do que para C2. Com base no exposto, analise as afirmativas a seguir, e assinale V para a verdadeira e F para a falsa.
+> >
+> > ( ) O erro médio quadrático é uma métrica típica de erro em problemas de regressão cujo valor varia entre 0 e 1.
+> > ( ) Pode-se afirmar que o conjunto de dados C1 está melhor ajustado ao modelo do que o conjunto de dados C2.
+> > ( ) Pode-se afirmar que para melhorar o ajuste do conjunto de dados C2 é preciso aumentar seu tamanho.
+> >
+> > As afirmativas são, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">F-V-F.</mark>
+> > (B) F-F-V.
+> > (C) V-F-V.
+> > (D) V-V-F.
+> > (E) <mark style="background:#affad1">F-F-F.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > **1 – F:** o MSE é métrica de regressão, mas <span class="g-cond">não fica entre 0 e 1</span>; vale 0 no modelo perfeito e pode passar de 1. **2 – F** (meu erro): só o MSE menor **não permite afirmar** que C1 está melhor ajustado, porque são conjuntos distintos e o valor depende do contexto/escala (comentário: temperatura com MSE 38 × preço de carros com MSE 25.000). **3 – F:** aumentar o tamanho não melhora o ajuste por si; ajuda **adicionar variáveis influentes**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Quanto menor o erro, melhor o ajuste" vale para comparar **modelos no mesmo problema**; a banca trocou isso por "C1 melhor que C2" em conjuntos diferentes. E "mais dados" não é sinônimo de melhor ajuste.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — o MSE (linha 546) já traz "menor = melhor" e "não fica obrigatoriamente entre 0 e 1: a escala depende da variável", **já grifado como ⚠️**. Falta o limite da comparação entre conjuntos distintos (entrou pelo comentário).
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:546`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FADESP (Auditor Fiscal de Receitas Estaduais, SEFA-PA, 2026) — Overfitting: viés e variância
+> > #3879019 FADESP - 2026 - Auditor Fiscal de Receitas Estaduais (SEFA PA)
+> > Em aprendizado de máquina supervisionado, o fenômeno overfitting ocorre quando o modelo apresenta
+> >
+> > (A) alto viés e baixa variância, com acurácia em treino inferior à observada em teste.
+> > (B) baixo viés e baixa variância, com acurácia em treino superior à observada em validação.
+> > (C) alto viés e alta variância, com acurácia em validação superior à observada em treino.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">baixa variância, com acurácia em treino superior à observada em teste.</mark>
+> > (E) <mark style="background:#affad1">baixo viés e alta variância, com acurácia em teste inferior à observada em treino.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">Overfitting = baixo viés + alta variância</mark>: o modelo se ajustou ao treino (viés baixo), mas decorou o ruído e não generaliza (variância alta); a acurácia em **teste fica abaixo** da de treino.
+> > >
+> > > **(D)** meu erro: o "erro fatal" é dizer **baixa variância**; a marca do overfitting é a variância alta. **(A)** alto viés + baixa variância é **underfitting**. **(B)** baixo viés + baixa variância é o **modelo ideal**. **(C)** alto viés + alta variância não é a definição de overfitting.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Problema | Descrição | Desempenho | Causa |
+> > > | --- | --- | --- | --- |
+> > > | **Underfitting** (subajuste) | modelo simples demais | ruim no treino **e** no teste | **alto viés**, baixa variância |
+> > > | **Overfitting** (sobreajuste) | complexo demais; "decora" o treino, incluindo o ruído | ótimo no treino, ruim no teste | baixo viés, **alta variância** |
+> > >
+> > > Viés (bias) = erro por suposições simplistas (não captura a complexidade). Variância = erro por excesso de complexidade (sensível ao treino, não generaliza). O modelo ideal tem bom desempenho em treino **e** teste: equilíbrio entre viés e variância (material de estudo, seção 3.8).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca mistura **os dois eixos** (viés/variância e treino/teste) em pares trocados: (A) é o underfitting, (B) o ideal, (D) corta o viés e erra a variância. Decore o par completo, não metade.
+> >
+> > > [!tip] 💡 Macete
+> > > **OVER decorou: viés baixo, VARIÂNCIA ALTA.** **UNDER nem aprendeu: VIÉS ALTO, variância baixa.**
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Overfitting e underfitting]] — a nota traz o comportamento **treino × dados novos**, mas **não traz viés × variância** (entrou pelo comentário do TEC e pelo material 3.8).
+> > > **Fonte:** comentário do TEC (Hastie et al., 2009; Faceli et al., 2021) · material de estudo do Pedro (seção 3.8, imagem) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:509-519`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal da Receita Federal, RFB, 2023) — Algoritmo dos passos: Naive Bayes
+> > #2346889 FGV - 2023 - Auditor Fiscal da Receita Federal do Brasil
+> > No contexto dos algoritmos utilizados em análise de dados, considere os passos a seguir:
+> >
+> > 1. recebe os dados de treinamento como entrada, que incluem atributos e categorias;
+> > 2. calcula a probabilidade de cada categoria ocorrer com base na quantidade de exemplos de cada categoria no conjunto de dados;
+> > 3. calcula a probabilidade condicional para cada atributo, ou seja, a probabilidade de um atributo dada uma categoria;
+> > 4. para uma nova entrada, calcula a probabilidade de cada categoria dada a entrada;
+> > 5. seleciona a categoria com a maior probabilidade condicional como a previsão para a nova entrada;
+> > 6. repete os passos 4 e 5 para todas as entradas desconhecidas.
+> >
+> > Assinale o algoritmo que é implementado nos passos acima.
+> >
+> > (A) Regressão Logística.
+> > (B) <mark style="background:#affad1">Naive Bayes.</mark>
+> > (C) K-Means.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Random Forest.</mark>
+> > (E) Regressão Linear.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">Naive Bayes</mark>: estima P(categoria) por contagem e P(atributo | categoria), e para a nova entrada escolhe a categoria de **maior probabilidade** (produto das condicionais, assumindo atributos independentes).
+> > >
+> > > **(D)** Random Forest é um **conjunto de árvores de decisão** (amostras aleatórias, voto majoritário ou média). **(C)** K-Means é agrupamento. **(A)** logística modela P por função sigmoide, não conta categorias. **(E)** regressão linear ajusta Y = β0 + β1X1 + … minimizando o quadrado dos resíduos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Naive Bayes | K-Means |
+> > > | --- | --- | --- |
+> > > | Tipo | **classificação** | **agrupamento** |
+> > > | Suposição | atributos **independentes** | nenhuma |
+> > > | Objetivo | maximizar a probabilidade condicional | minimizar a distância quadrática |
+> > > | Centroides | não | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Probabilidade condicional" e "categoria de maior probabilidade" são o selo do Naive Bayes. Floresta aleatória não calcula probabilidade por contagem de categorias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] — o Naive Bayes **em passos** (linhas 476-478) **já estava**, grifado agora; **Random Forest não está no cofre** (entrou pelo comentário).
+> > > **Fonte:** comentário do TEC (Webb et al., 2005) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:473-478`
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Treinamento e avaliação de modelos) · FADESP (Fiscal de Receitas Estaduais, SEFA-PA, 2022) — Holdout
+> > #1921415 FADESP - 2022 - Fiscal de Receitas Estaduais (SEFA PA)
+> > Considerando-se as estratégias para treinamento, validação e teste nas análises preditivas, a estratégia que pressupõe a criação de dois subconjuntos de dados disjuntos, a partir do conjunto de dados disponível para uso na indução do modelo, em que um dos subconjuntos será usado para treinamento (indução) do modelo preditivo e o segundo, para teste após o término de treinamento e, consequentemente, para aplicação das medidas de avaliação do modelo, é
+> >
+> > (A) resubstituição.
+> > (B) <mark style="background:#affad1">holdout.</mark>
+> > (C) validação cruzada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">bootstrap.</mark>
+> > (E) validação cruzada leave-one-out.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">Holdout</mark>: <span class="g-cond">dois subconjuntos disjuntos</span>, um para treino (indução) e outro para teste; proporções usuais **70/30 ou 60/40**.
+> > >
+> > > **(A)** resubstituição: treino e teste são **idênticos**. **(C)** validação cruzada: em algum momento **todos** os dados servem de teste. **(D)** bootstrap: **reamostragem** que gera um novo conjunto a partir do original. **(E)** leave-one-out: n−1 para treino e 1 para teste, repetindo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Dois subconjuntos disjuntos" = holdout. Bootstrap também separa treino e teste, mas por **reamostragem**, não por partição única. Par do erro em #3603549 (hoje): troquei os dois métodos nos dois sentidos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — o holdout (linha 541) já diz "subconjuntos distintos, treinamento e teste"; os percentuais 70/30 e 60/40 e **resubstituição, bootstrap e leave-one-out não estão no cofre**.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:541`
 
 ### 29/09
 
