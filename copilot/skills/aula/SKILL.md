@@ -94,9 +94,11 @@ Formatos:
 - **Complete a lacuna** para número, prazo e alíquota, quando quiser forçar a lembrança sem opções.
 - **Ordene** para sequência.
 
+**Resposta compacta.** Termine o lote com uma linha de instrução do formato, por exemplo: `Responda numa linha: 1 C, 2 E, 3 B`. Aceite essa forma (e variações como `1c 2e 3b`). Lacuna e "ordene" levam uma resposta por linha. Justificativa só se o Pedro quiser dar.
+
 Todo item é rotulado `item ilustrativo (sem lastro de prova)` no primeiro lote da conversa (basta uma vez, avisando que vale para todos), e carrega a Fonte **só na correção**, nunca no enunciado: `nota:linha` e `PDF (arquivo, p. N)` ou `pdf-md:linha`. O item de redação literal sai do **PDF** (não do resumo da nota); o texto da nota só serve de apoio. Se você não consegue apontar a linha, não escreva o item. Inclua pelo menos **um item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. Nunca invente artigo, número, prazo ou exceção.
 
-**Concluído** quando cada item aponta para uma linha lida, cobre um ponto diferente e o lote mistura tipos.
+**Concluído** quando cada item aponta para uma linha lida, cobre um ponto diferente, o lote mistura tipos e termina com a linha de formato de resposta.
 
 ## Passo 5 — corrigir
 
