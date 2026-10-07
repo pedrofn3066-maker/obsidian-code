@@ -310,6 +310,38 @@ As quatro primeiras fases compõem o pré-processamento.
 > **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" — a fase 5 é identificação de padrões e relacionamentos.
 > **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
 
+
+## CRISP-DM: as seis fases
+- [ ] status [dom:: 0] [peso:: 3]
+
+O **CRISP-DM** é um modelo de referência para projetos de mineração de dados. O ciclo é <mark style="background:#fff88f">iterativo</mark>: o resultado de uma fase pode exigir voltar às anteriores. O trabalho não se resume a escolher um algoritmo: envolve entender o problema, coletar e entender os dados, preparar, modelar, avaliar e implantar (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 1-2).
+
+| Fase | Objetivo |
+| --- | --- |
+| **Business Understanding** | Compreender objetivos, necessidades, restrições e critérios de sucesso do negócio. |
+| **Data Understanding** | Coletar dados iniciais, explorá-los e identificar problemas de qualidade. |
+| **Data Preparation** | Selecionar, limpar, integrar e transformar os dados que alimentarão o modelo. |
+| **Modeling** | Selecionar técnicas, treinar modelos e ajustar parâmetros. |
+| **Evaluation** | Verificar desempenho técnico e aderência aos objetivos do negócio. |
+| **Deployment** | Colocar os resultados em uso e planejar operação, acompanhamento e manutenção. |
+
+Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREPARAÇÃO → MODELAGEM → AVALIAÇÃO → IMPLANTAÇÃO</mark> (p. 2). Visão geral da mineração: DADO → PREPARAÇÃO → MODELO → AVALIAÇÃO → USO; "um bom modelo começa pela compreensão correta do problema e dos dados" (p. 1).
+
+⚠️ **Data Understanding ≠ Data Preparation:** primeiro se **conhece e explora** os dados; depois, quando necessário, se **limpa, seleciona, integra e transforma** (p. 15).
+
+> [!example]- Prova anterior: FCC 2026 · TEC #3846377 (gab. A)
+> **Trecho usado:** "Business Understanding → Data Understanding → Modeling → Evaluation → Deployment"
+> **Como cobrou:** associação — cinco atividades (definir objetivos de negócio; mapear fontes e avaliar qualidade e completude; selecionar técnicas e estratégia de validação; avaliar métricas alinhadas ao negócio; integrar o score, monitorar e recalibrar) ligadas às fases. Os distratores trocam fases: objetivos de negócio em Data Understanding, fontes e qualidade em Data Preparation, Evaluation e Deployment invertidos, e seleção de técnicas em Data Preparation. O órgão não aparece no bizu.
+> **Lastro:** Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 13-15
+
+> [!tip]- Lupa: as seis fases em uma pergunta cada
+> **A ideia em uma frase:** cada fase do CRISP-DM responde a uma pergunta diferente sobre o projeto, e a banca troca a pergunta de lugar.
+> **O passo a passo:** (1) Qual é o objetivo do negócio? **Business Understanding**. (2) Que dados existem e com que qualidade? **Data Understanding**. (3) Como deixá-los prontos para o modelo? **Data Preparation**. (4) Qual técnica e qual validação? **Modeling**. (5) O desempenho serve ao negócio? **Evaluation**. (6) Como pôr em uso e acompanhar? **Deployment**. Na questão do bizu, "integrar score, monitorar e recalibrar" é Deployment.
+> **O erro clássico:** pôr a seleção de técnicas em Data Preparation (é Modeling), mapear fontes e qualidade em Data Preparation (é Data Understanding) ou inverter Evaluation e Deployment.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] — o KDD também tem seis fases, mas começa na seleção de dados e termina no relatório; o CRISP-DM começa no negócio e termina na implantação.
+
 ## XML
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 (https://www.w3schools.com/xml/schema_facets.asp).
@@ -375,6 +407,23 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 - **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
 - **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
 
+
+### Outliers: identificação e tratamento
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Outliers** são observações com comportamento significativamente diferente do padrão predominante; podem representar **erro, evento raro ou informação legítima e relevante** (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 2).
+
+| Técnica | Ideia central |
+| --- | --- |
+| **Distância de Mahalanobis** | Considera estrutura de variância e covariância; útil em dados multivariados. |
+| **Modelos probabilísticos** | Podem identificar observações de baixa probabilidade sob o modelo estimado. |
+| **Transformações** | Podem reduzir assimetria e influência de valores extremos, mas não significam necessariamente "remover definitivamente" outliers (pp. 2-3). |
+
+⚠️ <mark style="background:#fff88f">OUTLIER ≠ ERRO obrigatoriamente.</mark> Primeiro identifique a causa; depois decida se deve **tratar, transformar, manter ou excluir** (p. 3).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
+
 ## Espaço Latente
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
 
@@ -384,6 +433,137 @@ Representação abstrata e compactada dos dados, usada por algoritmos de aprendi
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
 
 Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos arbitrários — adequada para classificar, processar e prever séries temporais com gaps de duração desconhecida. A insensibilidade ao comprimento do gap dá vantagem à LSTM sobre RNNs tradicionais ("vanilla"), Modelos Ocultos de Markov (MOM) e outros métodos de aprendizado de sequências.
+
+
+## Aprendizado de máquina: tipos de aprendizado e tipos de problema
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
+
+| Aprendizado | Característica |
+| --- | --- |
+| **Supervisionado** | Treina com exemplos **rotulados**, como classificação e regressão. |
+| **Não supervisionado** | Busca estruturas e agrupamentos **sem rótulos** prévios. |
+| **Por reforço** | O agente aprende por interação com o ambiente, por **recompensas e penalidades** (pp. 3-4). |
+
+| Problema | Saída | Exemplo do bizu |
+| --- | --- | --- |
+| **Classificação** | Categoria ou classe | Regular, médio risco, alto risco |
+| **Regressão** | Valor numérico contínuo | Estimar arrecadação futura |
+| **Clusterização** | Grupos formados por similaridade, sem rótulos prévios | Segmentar contribuintes (p. 4) |
+
+Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço</mark> (p. 4).
+
+> [!tip]- Lupa: o dado decide o tipo
+> **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
+> **O passo a passo:** (1) Os exemplos têm rótulo? Sim: **supervisionado**. Se a saída é uma classe (regular, médio risco, alto risco), é **classificação**; se é um número (arrecadação futura), é **regressão**. (2) Não têm rótulo e o objetivo é formar grupos de contribuintes? **Não supervisionado**, na forma de **clusterização**. (3) O agente aprende tentando e recebendo recompensa ou penalidade? **Reforço**.
+> **O erro clássico:** chamar de regressão qualquer previsão (se a saída é uma categoria, é classificação) e dizer que a clusterização usa rótulos prévios.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — a base de IA, com cadernos marcados como erro em 06/09, 11/09, 19/09 e 02/10.
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o tema vizinho: outliers e anomalias.
+
+## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
+- [ ] status [dom:: 0] [peso:: 3]
+
+| Algoritmo | Ideia |
+| --- | --- |
+| **KNN** (K-Nearest Neighbors) | Classifica a nova observação pelos **exemplos mais próximos**, segundo uma medida de distância. |
+| **SVM** (Support Vector Machine) | Busca um **hiperplano** de separação entre classes, procurando **maximizar a margem** entre elas. |
+| **Naive Bayes** | Classificador **probabilístico**, baseado no Teorema de Bayes, que assume **independência condicional** entre atributos dada a classe. |
+| **Redes neurais** | Multicamadas, com camadas de **entrada, ocultas e saída**; em arquiteturas densamente conectadas, os neurônios de uma camada podem se conectar aos da seguinte (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 4-5). |
+
+**Naive Bayes, em passos (p. 5):**
+- *Treinamento:* (1) estima as probabilidades das classes; (2) estima as probabilidades condicionais dos atributos.
+- *Predição:* (3) calcula a probabilidade de cada classe para a nova entrada; (4) escolhe a classe de maior probabilidade.
+
+Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HIPERPLANO · NAIVE BAYES = PROBABILIDADE</mark> (pp. 4, 11).
+
+> [!tip]- Lupa: três jeitos de decidir a classe
+> **A ideia em uma frase:** KNN, SVM e Naive Bayes respondem à mesma pergunta, "a que classe pertence esta observação?", por caminhos diferentes: vizinhança, fronteira e probabilidade.
+> **O passo a passo:** (1) KNN: olha quem está **perto** da nova observação. (2) SVM: traça um **hiperplano** entre as classes, com a maior margem possível. (3) Naive Bayes: **treina** estimando as probabilidades das classes e dos atributos, e **prediz** calculando a probabilidade de cada classe e escolhendo a maior.
+> **O erro clássico:** trocar o nome pela ideia (KNN com hiperplano, SVM com vizinhos) e entender a independência do Naive Bayes como entre as classes: ela é entre os **atributos**, dada a classe.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
+
+## Clusterização: K-Means, DBSCAN e SOM
+- [ ] status [dom:: 0] [peso:: 3]
+
+| Algoritmo | Características |
+| --- | --- |
+| **K-Means** | Particiona os dados em **K** grupos e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**. |
+| **DBSCAN** | Agrupa por **densidade**, identifica **ruídos/outliers** e pode encontrar grupos de **formatos arbitrários**. |
+| **SOM** | **Mapa auto-organizável**: rede neural não supervisionada, útil para organização e visualização, preservando relações topológicas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 5). |
+
+Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K · DBSCAN → densidade + ruído + formatos arbitrários · SOM → mapa auto-organizável</mark> (pp. 5-6).
+
+> [!tip]- Lupa: três jeitos de formar grupos sem rótulo
+> **A ideia em uma frase:** os três formam grupos sem saber a resposta de antemão, e cada um parte de um critério: centros (K-Means), densidade (DBSCAN) ou mapa (SOM).
+> **O passo a passo:** (1) Você já sabe quantos grupos quer? **K-Means**: precisa de K, e outliers o desviam. (2) Há ruído e grupos de forma irregular? **DBSCAN**: agrupa por densidade e já marca o que é ruído. (3) Quer organizar e visualizar preservando a vizinhança? **SOM**.
+> **O erro clássico:** dizer que o K-Means detecta ruído (ele é sensível a outliers), que o DBSCAN exige K, ou que o SOM é supervisionado.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
+
+## Overfitting e underfitting
+- [ ] status [dom:: 0] [peso:: 3]
+
+| Fenômeno | Comportamento | Treinamento | Dados novos |
+| --- | --- | --- | --- |
+| **Overfitting** | O modelo se ajusta **excessivamente** ao treinamento e perde capacidade de **generalização** | Muito bom | Piora significativamente |
+| **Underfitting** | O modelo é simples ou insuficientemente ajustado e tem desempenho ruim **até no treinamento** | Ruim ou insuficiente | Também ruim (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 6, 12) |
+
+⚠️ <mark style="background:#fff88f">Treino muito bom + teste significativamente pior → forte indício de OVERFITTING.</mark> Não olhe só o desempenho absoluto: compare **treino × dados novos** (p. 13).
+
+Mnemônico do bizu: **OVER = "decorou". UNDER = "nem aprendeu direito"** (pp. 6, 13).
+
+> [!example]- Prova anterior: questão comentada #3863445 (gab. A)
+> **Trecho usado:** "Há overfitting quando o modelo se ajusta excessivamente aos dados de treinamento, apresentando desempenho elevado nesses dados, mas desempenho significativamente inferior em dados novos."
+> **Como cobrou:** conceito — a certa descreve desempenho elevado no treino com queda consistente em dados novos. Os distratores: divisão treino/teste sem estratificação não define underfitting (B); a incapacidade de representar o treino é underfitting, mas aqui o treino é alto (C); underfitting não é "baixa variância em conjuntos desbalanceados" (D); AUC-ROC próxima do aleatório no teste indica baixo poder discriminativo, mas isso sozinho não define overfitting (E). Banca e ano não aparecem no bizu.
+> **Lastro:** Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 12-13
+
+> [!tip]- Lupa: a comparação treino × novo
+> **A ideia em uma frase:** um modelo vale pelo que faz com dado que nunca viu, e não pelo que faz com o dado em que treinou.
+> **O passo a passo:** (1) Compare o desempenho no **treino** com o desempenho em **dados novos**. (2) Ótimo no treino e pior fora: **overfitting** (decorou). (3) Ruim já no treino: **underfitting** (não aprendeu). Exemplo do bizu: AUC-ROC perto do acaso no teste, sozinha, não diz overfitting.
+> **O erro clássico:** olhar só o desempenho absoluto e declarar overfitting por um mau resultado no teste, esquecendo de comparar com o treino.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
+
+## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
+- [ ] status [dom:: 0] [peso:: 3]
+
+A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, para evitar estimativas excessivamente otimistas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 7).
+
+| Método | Como funciona |
+| --- | --- |
+| **Holdout** | Separa os dados em subconjuntos distintos, tipicamente **treinamento e teste**: aprende em um, é avaliado em outro. |
+| **K-Fold cross-validation** | Divide os dados em **K partes**; em cada rodada, uma parte valida e as demais treinam, alternando a parte reservada (p. 7). |
+
+- **Matriz de confusão:** compara a **classe real** com a **classe prevista**. Em matriz multiclasse, as previsões corretas ficam na **diagonal principal**.
+- **Acurácia** = número de previsões corretas ÷ total de previsões. ⚠️ **Isolada, pode enganar** em conjuntos muito desbalanceados; dependendo do problema, observam-se também **precisão, recall e F1-score** (p. 7).
+- **MSE** (Mean Squared Error) = média[(valor real − valor previsto)²]; métrica de **regressão**. Quanto **menor**, melhor o ajuste. ⚠️ O MSE **não** fica obrigatoriamente entre 0 e 1: a escala depende da variável (pp. 7-8).
+
+Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · K-FOLD = várias rodadas · ACURÁCIA = acertos ÷ total · MSE menor = melhor</mark> (pp. 7, 11).
+
+> [!tip]- Lupa: contas de avaliação
+> **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, em dados que ele não usou para aprender.
+> **O passo a passo:** (1) Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas). (2) Classificação: monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total. Exemplo ilustrativo (sem lastro): uma diagonal de 40 + 30 + 20 = 90 acertos em 100 previsões dá acurácia de 90%. (3) Regressão: eleve cada erro ao quadrado e tire a média. Exemplo ilustrativo (sem lastro): erros de 2, −1 e 3 dão (4 + 1 + 9) ÷ 3 ≈ 4,67, bem acima de 1.
+> **O erro clássico:** achar que acurácia alta basta em dados muito desbalanceados, que o MSE vai de 0 a 1, ou que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
+
+## Transfer learning
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Transfer learning** reutiliza o conhecimento de um modelo previamente treinado em uma **nova tarefa relacionada**. É comum partir de modelos pré-treinados em grandes bases e adaptá-los ao problema específico. A adaptação pode envolver **congelamento de parte das camadas**, **substituição das camadas finais** e **fine-tuning** de pesos selecionados (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 8).
+
+Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não começa do zero</mark>: aproveita conhecimento prévio e adapta o modelo (p. 8).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Espaço Latente]] e [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outras peças do mesmo bloco de redes neurais.
 
 # Bloco D: PLN, IA e LLMs
 
@@ -440,6 +620,15 @@ GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar tex
 Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos, gerar código, chatbots e assistentes digitais — qualquer tarefa de geração ou compreensão de texto.
 
 **Incorporações de palavras (word embeddings):** os LLMs representam as palavras por <mark style="background:#fff88f">vetores multidimensionais</mark>, de modo que palavras com significados contextuais semelhantes ou com outras relações fiquem **próximas entre si no espaço vetorial**. Com isso, os transformadores pré-processam o texto como representações numéricas por meio do **codificador** e entendem o contexto de palavras e frases de significado semelhante, bem como outras relações entre palavras, como partes do discurso. Os LLMs aplicam esse conhecimento da linguagem por meio do **decodificador** para produzir um resultado exclusivo. Item que descreve isso foi dado como CORRETO.
+
+
+## Índice de Jaccard (similaridade entre conjuntos)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O **Índice de Jaccard** mede a similaridade entre dois conjuntos: **J(A,B) = |A ∩ B| ÷ |A ∪ B|**, ou seja, <mark style="background:#fff88f">INTERSEÇÃO ÷ UNIÃO</mark>. Quanto **maior** o índice, maior a proporção de elementos compartilhados entre os conjuntos (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 8-9, em Processamento de Linguagem Natural).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] — o bizu coloca o Jaccard dentro de PLN, como medida de similaridade.
 
 # Bloco E: Power BI, AED, Ferramentas de BI e Visualização de Dados, Ferramentas de análise de dados e observabilidade
 
@@ -551,6 +740,45 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 > **Trecho usado:** "Em BI, vale a tríade: dado (registro bruto) → informação (dado organizado) → conhecimento (valor gerado a partir da informação, para apoiar a decisão)."
 > **Como cobrou:** troca de termo — a errada E inverte os conceitos: "A informação corresponde ao registro bruto captado da realidade, ao passo que o dado é o produto de sua interpretação"; a A põe o conhecimento antes da informação. A certa (B) diz que o dado é registro bruto, e a informação resulta de significado e contexto.
 > **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q27]]
+
+
+## Indicadores de TI: KPI
+- [ ] status [dom:: 0] [peso:: 3]
+
+**KPI** (Key Performance Indicator) é um indicador-chave para acompanhar o desempenho em relação a **objetivos relevantes**. Deve estar associado a uma **finalidade clara** e permitir acompanhamento e tomada de decisão (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 9).
+
+| Dimensão | Exemplos |
+| --- | --- |
+| **Produtividade** | Eficiência dos processos e recursos, tempo de ciclo, tempo de entrega, produção por trabalhador |
+| **Qualidade** | Erros, defeitos, conformidade e satisfação |
+| **Capacidade** | Volume máximo ou potencial de processamento ou entrega (p. 9) |
+
+Mnemônico do bizu: <mark style="background:#fff88f">PRODUTIVIDADE → relação entre resultados e recursos/tempo utilizados</mark> (p. 9).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- Business Intelligence e Analytics]] — o KPI como saída de BI e painéis.
+> - [[P2 - Fluência de Dados CD#- Inteligência Fiscal]] — indicadores fiscais.
+
+## SLA, OLA e contrato de apoio
+- [ ] status [dom:: 0] [peso:: 3]
+
+| Instrumento | Função |
+| --- | --- |
+| **SLA** | Acordo de nível de serviço entre **provedor e cliente**, com metas e compromissos de serviço. |
+| **OLA** | Acordo operacional entre **áreas ou equipes internas** que dão suporte à entrega do serviço. |
+| **Contrato de apoio** | Compromisso com **fornecedor externo** necessário para sustentar o serviço (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 9-10). |
+
+⚠️ **SLA não é catálogo de serviços:** o catálogo descreve os serviços disponíveis; o SLA formaliza os **níveis de serviço acordados** (p. 9).
+
+Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → INTERNO · CONTRATO DE APOIO → FORNECEDOR EXTERNO</mark> (p. 10).
+
+> [!tip]- Lupa: quem promete o quê a quem
+> **A ideia em uma frase:** os três formalizam compromissos que sustentam um serviço, e o que os distingue é com quem o compromisso é firmado.
+> **O passo a passo:** (1) O compromisso é com o **cliente** do serviço? **SLA**. (2) É entre **áreas da própria organização**? **OLA**. (3) É com um **fornecedor de fora**? **Contrato de apoio**. Exemplo ilustrativo (sem lastro): a equipe de infraestrutura promete à equipe de sistemas um prazo para liberar ambientes: é um OLA.
+> **O erro clássico:** chamar de SLA o acordo entre equipes internas (é OLA) e confundir SLA com catálogo de serviços.
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]] — a governança de TI, tema vizinho dos instrumentos de serviço.
 
 ## - Data Warehouse e Data Mart
 - [ ] status [dom:: 0] [peso:: 3]
