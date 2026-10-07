@@ -1,6 +1,6 @@
 ---
 name: aula
-description: Aula interativa sobre um heading ou trecho: explica, treina em lotes curtos no chat, corrige e registra os erros no caderno. Use quando o Pedro pedir "aula de X" ou "me treina em X", ou indicar um trecho para dominar.
+description: 'Aula interativa sobre um heading ou trecho: explica, treina em lotes curtos no chat, corrige e registra os erros no caderno. Use quando o Pedro pedir "aula de X" ou "me treina em X", ou indicar um trecho para dominar.'
 metadata:
   copilot-enabled-agents: claude,opencode
 ---
