@@ -12,8 +12,9 @@
     "floating-status-bar",
     "extended-colorschemes",
     "topazio",
+    "copilot-conforto",
     "copilot-conforto-creme",
-    "copilot-conforto"
+    "frame-laterais"
   ],
   "theme": "moonstone",
   "baseFontSize": 18,

@@ -8,6 +8,7 @@
 .workspace-leaf-content[data-type="copilot-agent-chat-view"],
 .workspace-leaf-content[data-type="copilot-plan-preview-view"],
 .workspace-leaf-content[data-type="copilot-relevant-notes-view"] {
+  zoom: 1.1;   /* +10% em tudo no Copilot (mensagens, campo de entrada, botões) */
   /* paleta clara: azul-gelo com 20% menos saturação, perto do branco */
   --cc-bg: #f7f9fd;
   --cc-bg-2: #eff3fa;

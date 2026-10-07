@@ -1,0 +1,8 @@
+/* Estende o azul do colorful frame (AnuPpuccin) ao topo das barras laterais */
+.anp-colorful-frame:not(.anp-card-layout, .anp-border-layout) .workspace-split.mod-left-split .workspace-tab-header-container,
+.anp-colorful-frame:not(.anp-card-layout, .anp-border-layout) .workspace-split.mod-right-split .workspace-tab-header-container {
+  background-color: var(--colorful-frame-color);
+  --icon-color: var(--colorful-icon-color-alt);
+  --icon-color-hover: var(--colorful-icon-color);
+  --tab-text-color: var(--colorful-icon-color-alt);
+}

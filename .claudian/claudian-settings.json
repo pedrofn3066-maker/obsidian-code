@@ -34,7 +34,6 @@
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
       "environmentHash": "",
-      "responseStyle": "Default",
       "modelAliases": {},
       "visibleModels": [
         "haiku",
@@ -93,7 +92,10 @@
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": []
         }
-      ]
+      ],
+      "outputStyle": null,
+      "promptSuggestions": false,
+      "discoveredOutputStyles": []
     },
     "codex": {
       "enabled": false,
@@ -109,7 +111,8 @@
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
       "responseStyle": "pragmatic",
-      "selectedModels": []
+      "selectedModels": [],
+      "responseVerbosity": "default"
     },
     "grok": {
       "cliPath": "",
@@ -162,7 +165,6 @@
     "claude": "yolo"
   },
   "pendingProviderSessionInvalidations": {},
-  "maxWarmAgentProcesses": 5,
   "enableAutoScroll": true,
   "showMessageTimestamps": false,
   "deferMathRenderingDuringStreaming": true,
