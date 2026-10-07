@@ -1,6 +1,6 @@
 ---
 name: aula
-description: Aula interativa de treino sobre um heading ou trecho que o Pedro indicar — explica em linguagem simples, mostra o caminho passo a passo (a "cinemática"), faz questões em lotes curtos no chat (conceitos, datas, prazos, alíquotas, listas, exceções, pegadinhas), corrige uma a uma e registra no caderno de erros o que ele errou. Use quando ele pedir "aula de X", "me treina em X", "quero dominar esse heading/trecho", "faz questões desse trecho", ou marcar um trecho para estudo.
+description: Aula interativa sobre um heading ou trecho: explica, treina em lotes curtos no chat, corrige e registra os erros no caderno. Use quando o Pedro pedir "aula de X" ou "me treina em X", ou indicar um trecho para dominar.
 metadata:
   copilot-enabled-agents: claude,opencode
 ---
@@ -59,7 +59,18 @@ Se o trecho tiver "redação anterior"/"revogado" (Reforma Tributária muda com 
 
 **Concluído** quando você leu o trecho na nota **e** no PDF-fonte (ou disse que não achou o PDF), fez o cruzamento nota × PDF e tem a lista de pontos com a linha de cada um, nos dois arquivos.
 
-## Passo 2 — explicar simples
+## Passo 2 — alvo (o que treinar primeiro)
+
+Rode `python3 PY/risco-heading.py "<nota>" "<heading>"`. Ele só imprime **evidência**: as provas que marcaram o heading (por banca, com o tema de cada questão), os erros do Pedro ali (com a direção LITERAL × TROCADO) e, se o heading tem filhos, uma tabela de provas e erros por sub-heading. Os limites dele estão no docstring: `dom:: 0` é neutro de partida, não avaliação; erro sem o wikilink `[[Nota#Heading]]` não aparece (cerca de 80% das entradas têm), então o número é piso.
+
+1. **Heading grande:** comece pelo sub-heading com mais provas e erros, não pelo primeiro da nota.
+2. **Cruze** cada ponto da lista do Passo 1 com o **tema** das linhas de prova e de erro (artigo, número, instituto). Ponto com evidência sobe; ponto sem nenhuma vai por último.
+3. **Mostre o alvo** ao Pedro: 3 a 5 pontos, cada um com o motivo em uma linha ("5 provas, 4 delas IBAM; você errou 2x, sempre trocando o prazo"). Diga quantas provas são de cada banca. A amostra é pequena e a IBAM ainda tem poucas entradas, então é sinal, não regra.
+4. Sem prova e sem erro: diga "sem sinal" e siga a ordem de tipos do Passo 4.
+
+**Concluído** quando cada ponto do alvo cita a evidência que o colocou ali, ou leva o rótulo "sem sinal".
+
+## Passo 3 — explicar simples
 
 A regra é **simples antes de técnico**. Em ordem:
 
@@ -71,11 +82,11 @@ A regra é **simples antes de técnico**. Em ordem:
 
 Curto: o ponto é ele conseguir responder, não ler uma aula. Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
-## Passo 3 — lote de questões no chat
+## Passo 4 — lote de questões no chat
 
 Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem **no chat, numeradas, sem gabarito**, e a resposta dele é a próxima mensagem. Questões não vão para Artifact nem para arquivo (ao contrário do `/treino`).
 
-Cubra pontos **diferentes** a cada lote, na ordem: conceitos, depois números e prazos, depois listas e sujeitos, depois exceções e pegadinhas, e por último comparações e sequência. O que ele errou antes volta em lote posterior, com outra redação.
+Cubra pontos **diferentes** a cada lote, na ordem do **alvo** (Passo 2). O que ele errou volta em lote posterior, com outra redação, e erro LITERAL × TROCADO decide o tipo do item (cópia fiel ou detalhe trocado). Sem alvo ou com o alvo esgotado, siga a ordem de tipos: conceitos, depois números e prazos, depois listas e sujeitos, depois exceções e pegadinhas, e por último comparações e sequência.
 
 Formatos:
 - **Certo/Errado** como padrão. Em lei seca use o **par gêmeo** do `/treino`: um item **literal** (cópia fiel, Certo) e um **trocado** (o mesmo texto com **um** detalhe trocado, Errado), separados por pelo menos um item. O valor trocado tem de existir em outro dispositivo da mesma nota.
@@ -87,7 +98,7 @@ Todo item é rotulado `item ilustrativo (sem lastro de prova)` no primeiro lote 
 
 **Concluído** quando cada item aponta para uma linha lida, cobre um ponto diferente e o lote mistura tipos.
 
-## Passo 4 — corrigir
+## Passo 5 — corrigir
 
 Quando ele responder, corrija **item por item**, curto:
 
@@ -95,7 +106,7 @@ Quando ele responder, corrija **item por item**, curto:
 - **Errou:** o que mudou (`X → Y`), o texto literal do dispositivo com os grifos (`g-prazo`, `g-cond`, `g-comp`, `g-num`, regras em `copilot/skills/tirar-duvida/SKILL.md`), e a pegadinha em uma linha.
 - Feche com **o padrão** do lote (ex.: "você foi bem no conceito, errou o detalhe fino"), sem elogio vazio.
 
-## Passo 5 — próximo passo (uma ação recomendada)
+## Passo 6 — próximo passo (uma ação recomendada)
 
 Depois da correção, ofereça em uma pergunta curta, com a recomendação primeiro e como opção clicável (`AskUserQuestion`) quando disponível, para ele só confirmar:
 
@@ -106,7 +117,7 @@ Depois da correção, ofereça em uma pergunta curta, com a recomendação prime
 
 Subir de dificuldade só quando ele acerta o lote; se errou, repita os mesmos pontos com outra redação antes de avançar.
 
-## Passo 6 — registrar no caderno (só com o "sim")
+## Passo 7 — registrar no caderno (só com o "sim")
 
 Só escreve depois de ele confirmar. O que vai e onde:
 
