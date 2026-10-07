@@ -15,8 +15,9 @@ tags:
 - **Capitalização indevida de despesa no estoque (CPC 16) — superavaliação × subavaliação:** 24/09, errei 3 questões seguidas (TEC #3883365, #3883372, #3883380) invertendo a direção do efeito. Regra fixa: despesa ativada indevidamente no Ativo → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe** — é sempre "super", nunca "sub".
 - **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal. **04/10:** mais dois erros no mesmo assunto, agora na ECD (#3293587, gabarito Errado: órgãos públicos, autarquias e fundações não apresentam ECD; #4023891, gabarito Certo: mapeamento para as contas referenciais só das contas analíticas, ainda sem fonte no cofre). Já são 4 erros em SPED/Decreto 6.022 (24/09, 27/09 e 04/10 ×2): vale revisar o heading de ECD e ECF antes do próximo caderno.
 - **Opinião modificada: abstenção × adversa (NBC TA 705/200) — 2 erros no caderno C05 AUD Ninja (29/09/2026):** marquei adversa nos dois casos em que o auditor **não obteve evidência** e a renúncia era impossível (#3976540 e #3395889). Regra: obteve evidência e as distorções são relevantes e generalizadas → adversa; não obteve evidência e o efeito possível é relevante e generalizado → abstenção.
-- **Listas de norma que a banca cobra ao pé da letra, ainda fora do cofre (29/09/2026):** conciliar demonstrações com registros no encerramento (NBC TA 330), risco de amostragem × não amostragem (NBC TA 530), indicadores financeiros × operacionais de continuidade (NBC TA 570), indicadores de deficiência significativa (NBC TA 265, A7). Os headings dessas partes estão vazios em `MATERIAS/P1 - Auditoria.md`; vale passar por `/absorver-pdf` ou `/triar-inbox`.
+- **Listas de norma que a banca cobra ao pé da letra, ainda fora do cofre (29/09/2026):** conciliar demonstrações com registros no encerramento (NBC TA 330), risco de amostragem × não amostragem (NBC TA 530), indicadores financeiros × operacionais de continuidade (NBC TA 570), indicadores de deficiência significativa (NBC TA 265, A7). Os headings dessas partes estão vazios em `MATERIAS/P1 - Auditoria.md`; vale passar por `/absorver-pdf` ou `/triar-inbox`. **Reincidência (06/10/2026):** refiz as mesmas 4 questões (#3952163, #1806342, #3976540, #2893655) e errei as 4 de novo, 3 delas com alternativa diferente da primeira vez (e a #2893655 com a mesma B). Marcar outra letra indica que não é decoreba da alternativa: o conteúdo ainda não fixou. Reler o comentário não bastou; falta a regra na nota da matéria.
 - **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`.
+- **Conceitos em par trocados — caderno C07 AUD Ninja ISS/Santos (06/10/2026):** 3 dos 4 erros foram a banca trocando a definição de um conceito pela do vizinho: risco inerente × de controle × de detecção (#3604614: pus "medidas mitigadoras" no inerente), extensão × natureza do procedimento (#3736939: dei "finalidade e tipo" à extensão) e rastreamento × vouching (#3734564: marquei rastreamento onde era vouching). Regra de bolso: RI e RC são da entidade e RD é do auditor; **natureza** = tipo/finalidade e **extensão** = quantidade; **vouching** parte do registro e confere o documento (existência), **rastreamento** parte do documento e confere o registro (integridade). Só o último estava no cofre; o literal dos riscos (NBC TA 200 (R1), 13) e a definição de natureza × extensão ainda não estão. O 4º erro (#3195445) é a **NBC TA 530** (itens 9, 10, 11 e 14), de novo fora do cofre, já listada em 29/09.
 - 
 
 ---
@@ -76,6 +77,173 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 06/10
+
+> [!calendar]- 📅 06/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Auditoria · FGV (TCE-PE, 2025) — Risco de auditoria: risco inerente × de controle × de detecção
+> > O risco de auditoria (RA) é uma relação entre o risco inerente (RI), o risco de controle (RC) e o risco de detecção (RD), podendo ser assim representado: RA = RI x RC x RD. Considerando os conceitos que envolvem o risco de auditoria e os riscos inerente, de controle e de detecção, assinale a afirmativa que apresenta uma proposição correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O risco inerente é associado ao contexto da organização, considerando os objetos a serem auditados e <span class="g-cond">as medidas mitigadoras implementadas pela entidade</span>.</mark>
+> > (B) O risco de distorção relevante é uma relação entre o risco de controle e o risco de detecção.
+> > (C) O risco de detecção é relativo ao nível de eficácia das medidas de controle implementadas, ou seja, o quanto elas são aptas à mitigar a ocorrência de um evento de risco ou o seu impacto potencial.
+> > (D) O risco de controle é relativo aos procedimentos de auditoria realizados pelo auditor para manter o risco de auditoria no nível aceitável.
+> > (E) <mark style="background:#affad1">Para um maior nível de asseguração o auditor deverá aceitar um baixo nível de risco de auditoria.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Há <mark style="background:#fff88f">relação inversa entre asseguração e risco de auditoria aceito</mark>: para obter **segurança razoável** o auditor reúne evidência apropriada e suficiente que reduza o risco de auditoria a um <span class="g-cond">nível aceitavelmente baixo</span> (**NBC TA 200 (R1), item 17**).
+> > >
+> > > **(A)** o risco inerente é medido <span class="g-cond">antes da consideração de quaisquer controles</span>; "medidas mitigadoras" são do **risco de controle** (item 13(n)).
+> > > **(B)** risco de distorção relevante = <span class="g-comp">inerente + controle</span>; o risco de detecção não entra (item 13(m)).
+> > > **(C)** descreve a eficácia dos controles da entidade, isto é, o **risco de controle**; o de detecção é o dos **procedimentos do auditor** (item 13(e)).
+> > > **(D)** inverteu: atribuiu ao risco de controle a definição do de detecção (item 13(h)).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De quem é | O que é | Armadilha da banca |
+> > > | --- | --- | --- | --- |
+> > > | **Inerente (RI)** | da entidade | suscetibilidade a distorção **antes** de qualquer controle | enfiar "medidas mitigadoras" nele |
+> > > | **De controle (RC)** | da entidade | o controle interno **não** previne, detecta nem corrige a distorção a tempo | dar a ele a definição de detecção |
+> > > | **De detecção (RD)** | do **auditor** | os procedimentos do auditor **não** detectam a distorção existente | dar a ele a eficácia dos controles |
+> > > | **Distorção relevante (RDR)** | da entidade | RI + RC, antes da auditoria | incluir o RD |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca **empresta a definição de um risco ao vizinho**: mitigadoras no inerente (A), eficácia dos controles no de detecção (C), procedimentos do auditor no de controle (D) e o de detecção dentro do RDR (B). Antes de ler as alternativas, fixe quem é de quem: inerente e controle são da **entidade** e existem sem auditoria; só o de detecção o auditor **manipula** (natureza, época e extensão dos procedimentos).
+> >
+> > > [!tip] 💡 Macete
+> > > **Inerente = antes do controle · Controle = o controle da casa falha · Detecção = eu, auditor, não acho.**
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 200 (R1), itens 13(e), 13(h), 13(m), 13(n) e 17
+> > > 13(n) Risco inerente é a suscetibilidade de uma afirmação a respeito de uma transação, saldo contábil ou divulgação, a uma distorção que possa ser relevante, individualmente ou em conjunto com outras distorções, <span class="g-cond">antes da consideração de quaisquer controles relacionados</span>.
+> > >
+> > > 13(m) Risco de distorção relevante é o risco de que as demonstrações contábeis contenham distorção relevante antes da auditoria. Consiste em dois componentes, descritos a seguir no nível das afirmações: (i) risco inerente; e (ii) risco de controle.
+> > >
+> > > 13(e) Risco de detecção é o risco de que os procedimentos executados <mark style="background:#fff88f">pelo auditor</mark> para reduzir o risco de auditoria a um nível aceitavelmente baixo não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções.
+> > >
+> > > 13(h) Risco de controle é o risco de que uma distorção que possa ocorrer em uma afirmação sobre uma classe de transação, saldo contábil ou divulgação e que possa ser relevante, individualmente ou em conjunto com outras distorções, não seja prevenida, detectada e corrigida tempestivamente <mark style="background:#fff88f">pelo controle interno da entidade</mark>.
+> > >
+> > > 17. Para obter segurança razoável, o auditor deve obter evidência de auditoria apropriada e suficiente para reduzir o risco de auditoria a um nível aceitavelmente baixo e, com isso, possibilitar ao auditor obter conclusões razoáveis para fundamentar a sua opinião.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — o cofre já traz o risco de detecção ("função da eficácia do procedimento de auditoria"), o RDR = inerente + controle e a impossibilidade de risco zero; **não tem** o texto literal de 13(h), 13(n), 13(m), 13(e) nem o item 17 (relação inversa asseguração × risco aceito). Não grifei nada: o trecho é resumo, sem dispositivo literal; absorver o literal fica para `/triar-inbox` ou `/absorver-pdf`.
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:208` e `:214` · TEC #3604614 (comentário, que cita a NBC TA 200 (R1))
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Auditoria · FGV (CGE-SP, 2025) — Procedimentos de auditoria: extensão × natureza
+> > Sobre os procedimentos de Auditoria, analise as afirmativas a seguir.
+> >
+> > I. Na determinação da extensão e da profundidade das operações a serem examinadas, o auditor interno deve se basear no grau de segurança e no tipo de evidência que pretende obter.
+> > II. O auditor deve verificar se há necessidade de que todos os itens componentes do universo sob análise sejam revisados de acordo com a mesma extensão e profundidade.
+> > III. <mark style="background:rgba(163, 67, 31, 0.2)">A extensão do procedimento de auditoria refere-se à sua finalidade e ao seu tipo.</mark> — o termo trocado é <span class="g-cond">extensão</span> (o certo é *natureza*)
+> >
+> > (A) II, apenas.
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) I e III, apenas.
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **I** e **II** estão certos. **III** é falso: <mark style="background:#fff88f">extensão é **quantidade**</mark> (quanto vou testar, a abrangência dos testes); **finalidade e tipo** do procedimento são a <mark style="background:#fff88f">**natureza**</mark>.
+> > >
+> > > **I:** quanto maior a segurança buscada, mais operações são examinadas, e com mais profundidade; o tipo de evidência também dimensiona o alcance. **II:** o item pede ao auditor **verificar se há necessidade** de a mesma extensão valer para todos (não diz que será igual), avaliação válida de planejamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FGV trocou **extensão** por **natureza** só no item III. Os itens I e II, mais longos e cheios de "profundidade" e "universo", parecem os suspeitos, mas são os certos. Marquei o III como certo por ler "finalidade e tipo" sem checar de qual conceito era a definição.
+> >
+> > > [!tip] 💡 Macete
+> > > **Natureza = tipo/finalidade (o quê). Extensão = quantidade (quanto).**
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — a definição de natureza × extensão **não está no cofre**; [[P1 - Auditoria#2. RISCO DE AUDITORIA]] (linha 217) usa "natureza, época e extensão" sem definir cada termo. A questão fala do **auditor interno**; o comentário do TEC não cita norma.
+> > > **Fonte:** TEC #3736939 (comentário, sem dispositivo citado) · cofre `MATERIAS/P1 - Auditoria.md:217` (uso dos três termos) · (sem fonte confirmada para a definição)
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Auditoria · FGV (CGE-SP, 2025) — Técnicas de auditoria: inspeção, circularização e vouching
+> > Ao realizar um trabalho de auditoria interna, a equipe aplicou as técnicas de auditoria a seguir.
+> >
+> > I. Verificar os registros de documentos ou de ativos, com a finalidade de formar opinião quanto à existência física do objeto examinado;
+> > II. Obter de declaração formal e independente de partes externas a respeito de fatos ligados às operações da Unidade Auditada;
+> > III. Selecionar primeiramente as transações e, em seguida, verificar se existe de fato a documentação que lhe serve de base e, por conseguinte, se aquela transação ocorreu.
+> >
+> > Assinale a opção que indica corretamente, na ordem apresentada, as técnicas de auditoria empregadas pela equipe.
+> >
+> > (A) <mark style="background:#affad1">Inspeção, Circularização e Vouching.</mark>
+> > (B) Observação, Auditoria e Verificação.
+> > (C) Observação, Circularização e Confirmação.
+> > (D) Observação, Inspeção e Confirmação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Inspeção, Circularização e Rastreamento.</mark> — o termo trocado é <span class="g-cond">Rastreamento</span>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > **I** = <mark style="background:#fff88f">inspeção</mark> (registros, documentos ou ativos, para a existência física). **II** = <mark style="background:#fff88f">circularização</mark> (confirmação externa: declaração formal e independente de partes externas). **III** = <mark style="background:#fff88f">vouching</mark>: <span class="g-cond">primeiro seleciona as transações</span> e depois confere se existe a documentação-base.
+> > >
+> > > O **rastreamento** é a direção oposta: parte dos **documentos** e confere se a transação foi **registrada** no sistema contábil. Errei só o item III, trocando vouching por rastreamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Rastreamento | Vouching |
+> > > | --- | --- | --- |
+> > > | Ponto de partida | **documento** | **transação** (registro contábil) |
+> > > | Confere se… | foi registrada no sistema | existe a documentação-base |
+> > > | Garante | **integridade** (nada ficou sem registro) | **existência** (a transação ocorreu) |
+> >
+> > > [!tip] 💡 Macete
+> > > **Vouching** = do lançamento **ao comprovante** (a transação é real?). **Rastreamento** = do comprovante **ao lançamento** (tudo foi registrado?).
+> >
+> > > [!quote]- 📜 Texto literal — Manual de Orientações Técnicas da Auditoria Interna Governamental do Poder Executivo do Estado de São Paulo, itens 4.3.4.6.1, 4.3.4.6.4 e 4.3.4.6.9
+> > > 4.3.4.6.1 Inspeção: A inspeção consiste na verificação de registros, de documentos ou de ativos, que proporcionará ao auditor interno governamental a formação de opinião quanto à existência física do objeto ou do item examinado.
+> > >
+> > > 4.3.4.6.4 Confirmação externa (circularização): A confirmação externa, ou circularização, é a técnica utilizada para a obtenção de declaração formal e independente de partes externas (pessoas, empresas, órgãos fiscalizadores etc.) a respeito de fatos ligados às operações da Unidade Auditada.
+> > >
+> > > 4.3.4.6.9 Rastreamento e vouching: [...] no rastreamento, o auditor primeiramente seleciona documentos que representam transações e, posteriormente verifica se aquelas transações foram de fato registradas no sistema contábil; <mark style="background:#fff88f">no vouching, o auditor seleciona primeiramente as transações e, em seguida, verifica se existe de fato a documentação que lhe serve de base</mark> e, por conseguinte, se aquela transação de fato ocorreu.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Rastreamento × vouching]] — o cofre já traz a direção e o objetivo de cada um (rastreamento: documentos → registros, integridade; vouching: registros → documentos, existência), com os dois objetivos já grifados. [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — a tabela "Terminologia clássica × NBC TA 500" já liga circularização a confirmação externa e inspeção a exame de registros e ativo tangível.
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:787-789` e `:315-323` · TEC #3734564 (comentário, que cita o Manual de SP)
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Auditoria · FGV (Pref. Cuiabá, 2024) — Amostragem: tratamento de item em que o procedimento não se aplica (NBC TA 530)
+> > Ao utilizar a amostragem nas análises a serem realizadas em um processo de auditoria, o auditor deve observar a seguinte regra:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">adotar os mesmos procedimentos de auditoria para todos os itens selecionados.</mark> — o item 9 diz procedimentos <span class="g-cond">apropriados à finalidade</span>, não "os mesmos"
+> > (B) caso o procedimento de auditoria não seja aplicável ao item selecionado na amostra, o auditor não pode aplicar o mesmo procedimento em um item substituto.
+> > (C) <mark style="background:#affad1">se o auditor não puder aplicar os procedimentos de auditoria definidos ou procedimentos alternativos adequados em um item selecionado, deve tratar esse item como um desvio do controle previsto, no caso de testes de controles ou uma distorção, no caso de testes de detalhes.</mark>
+> > (D) ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria, que independe das características da população da qual será retirada a amostra.
+> > (E) para os testes de detalhes, não se exige que o auditor projete, para a população, as distorções encontradas na amostra.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Literalidade do **item 11 da NBC TA 530**: se o auditor <mark style="background:#fff88f">não puder aplicar os procedimentos definidos nem alternativos adequados</mark> a um item selecionado, **trata o item como desvio do controle previsto** (testes de controles) ou **como distorção** (testes de detalhes).
+> > >
+> > > **(A)** item 9: executar procedimentos <span class="g-cond">apropriados à finalidade</span> para **cada** item. **(B)** item 10: se o procedimento não for aplicável ao item, **executa-o em um item substituto**. **(D)** item 6: a amostra considera a finalidade **e as características da população**. **(E)** item 14: nos testes de detalhes o auditor **deve projetar** as distorções para a população.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Regra | Palavra que a banca troca |
+> > > | --- | --- | --- |
+> > > | 6 | considerar a finalidade **e** as características da população | "independe das características" |
+> > > | 9 | procedimentos **apropriados à finalidade**, para cada item | "os mesmos procedimentos" |
+> > > | 10 | procedimento inaplicável → executar em item **substituto** | "não pode aplicar em item substituto" |
+> > > | 11 | sem procedimento possível → **desvio** (controles) ou **distorção** (detalhes) | (é o certo) |
+> > > | 14 | testes de detalhes: **projetar** as distorções para a população | "não se exige" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cinco alternativas, cada uma negando ou adaptando **um** item da norma: "os mesmos", "não pode", "independe", "não se exige". Só a C é cópia do item 11. Em NBC TA 530, desconfie do **absoluto negativo**; o item literal é o certo.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 530, itens 6, 9, 10, 11 e 14
+> > > 6. Ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria <mark style="background:#fff88f">e as características da população da qual será retirada a amostra</mark>.
+> > >
+> > > 9. O auditor deve executar os procedimentos de auditoria, <span class="g-cond">apropriados à finalidade</span>, para cada item selecionado.
+> > >
+> > > 10. Se o procedimento de auditoria não for aplicável ao item selecionado, o auditor deve executar o procedimento em um item que substitua o anteriormente selecionado.
+> > >
+> > > 11. Se o auditor não puder aplicar os procedimentos de auditoria definidos ou procedimentos alternativos adequados em um item selecionado, o auditor deve tratar esse item <mark style="background:#fff88f">como um desvio do controle previsto, no caso de testes de controles ou uma distorção, no caso de testes de detalhes</mark>.
+> > >
+> > > 14. Para os testes de detalhes, o auditor <mark style="background:#fff88f">deve projetar, para a população, as distorções encontradas na amostra</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;]] — o cofre só traz o A7 (características da população, item 6 na prática) e a Q154 do IBAM; os itens **9, 10, 11 e 14 não estão no cofre** (já listado em Pontos Cegos em 29/09 como "NBC TA 530 fora do cofre"). Não acrescentei.
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:351` (heading e A7) · TEC #3195445 (comentário, que cita a NBC TA 530)
 
 ### 04/10
 

@@ -455,7 +455,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-10-05
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -463,6 +463,17 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
 
 **Princípio da legalidade x princípio da reserva legal** (Marcelo Novelino): a legalidade tem abrangência mais ampla, incidindo sobre todas as espécies normativas elaboradas em conformidade com o processo legislativo constitucional (leis em sentido amplo); a reserva legal incide apenas sobre campos materiais específicos, submetidos exclusivamente ao tratamento do Poder Legislativo (leis em sentido estrito, exigidas por norma constitucional expressa).
+
+> [!quote]- Texto literal: reserva legal (Senado, Vocabulário Controlado Básico)
+> "É a exigência de lei formal para a regulamentação de determinadas matérias, como previsto no art. 150, inciso I, da Constituição Federal de 1988." Termos equivalentes no vocabulário: legalidade estrita, reserva de lei, reserva de parlamento. A "legalidade" aparece como termo relacionado, não como sinônimo. Fonte: https://adm.senado.leg.br/vcb/vocab/index.php?tema=22496
+
+> [!tip]- Lupa: reserva legal absoluta × relativa × qualificada
+> **Doutrina, sem lastro oficial** (divisão não confirmada em fonte oficial; a atribuição a Alexandre de Moraes veio de busca na internet e não foi conferida na obra).
+> - **Absoluta:** a lei traz sozinha todos os requisitos; não há complemento por ato infralegal.
+> - **Relativa:** a lei fixa só os parâmetros e um ato infralegal (decreto, regulamento) complementa, dentro dos limites da lei.
+> - **Qualificada:** a Constituição exige, além da lei, conteúdo ou finalidade específicos.
+> - Ligação com o Novelino acima: tudo isso é **dentro** da reserva legal, que já é o recorte (lei em sentido estrito); a legalidade continua sendo o gênero.
+> - Exemplo ilustrativo (sem lastro): lei que cria tributo e fixa todos os elementos = reserva absoluta; lei que fixa parâmetros e deixa o detalhe técnico para regulamento = reserva relativa.
 
 > [!quote]- Texto literal: art. 5º, II (CF/88 EC 139, p. 13)
 > II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
@@ -871,7 +882,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 - STF adota a posição concretista: julgada a omissão, a Corte determina prazo para elaboração da norma e a forma de exercício do direito até a regulamentação, com efeito inter partes ou erga omnes.
 
 > [!quote]- Texto literal: art. 5º, LXXI (CF/88 EC 139, p. 16)
-> LXXI – conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+> LXXI – conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes <mark style="background:#fff88f">à nacionalidade, à soberania e à cidadania</mark>;
     
 ### -Habeas Data
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1186,7 +1197,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 
 **Competência legislativa privativa da União (art. 22)** *(p. 26–27)*
 - É o rol do **legislar**: "Compete privativamente à União legislar sobre".
-- (I) <mark>direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho</mark>; (II) desapropriação; (IV) águas, energia, informática, telecomunicações e radiodifusão; (VI) sistema monetário; (XI) <mark>**trânsito e transporte**</mark>; (XIII) nacionalidade, cidadania e naturalização; (XXIII) **seguridade social**; (XXIV) **diretrizes e bases da educação nacional**; (XXV) registros públicos; (XXVII) <mark>normas gerais de licitação e contratação</mark>; (XXX) proteção e tratamento de dados pessoais.
+- (I) <mark>direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho</mark>; (II) desapropriação; (IV) águas, energia, informática, telecomunicações e radiodifusão; (VI) sistema monetário; (XI) <mark>**trânsito e transporte**</mark>; (XIII) nacionalidade, cidadania e naturalização; (XXIII) **seguridade social**; (XXIV) **diretrizes e bases da educação nacional**; (XXV) registros públicos; (XXVII) <mark>normas gerais de licitação e contratação</mark>; <mark style="background:#fff88f">(XXX) proteção e tratamento de dados pessoais</mark>.
 - **Parágrafo único:** <mark>lei complementar poderá autorizar os Estados a legislar sobre questões específicas</mark> das matérias do art. 22.
 - ⚠️ "Normas gerais" de licitação (XXVII) e de organização das polícias militares e corpos de bombeiros (XXI) estão no art. 22, que é **privativo**, e não no art. 24.
 

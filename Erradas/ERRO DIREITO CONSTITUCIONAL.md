@@ -76,6 +76,85 @@ _[...]_
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/10
+
+> [!calendar]- 📅 06/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Guarda Civil Municipal, Pref São Vicente 2023) — Mandado de injunção protege nacionalidade, soberania e cidadania (CF, art. 5º, LXXI)
+> > Responda as questões 30 a 32 tendo em vista o que a Constituição Federal prevê quanto aos Direitos e Garantias Fundamentais.
+> >
+> > Em relação aos chamados remédios constitucionais, é incorreto afirmar que:
+> >
+> > (A) conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) são gratuitas as ações de habeas corpus habeas data.</mark>
+> > <mark style="background:#affad1">(C) conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à vida, à segurança e à igualdade.</mark>
+> > (D) qualquer cidadão é parte legitima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O comando pede a **incorreta**. O art. 5º, LXXI, concede o mandado de injunção quando a falta de norma inviabiliza direitos e liberdades constitucionais e as prerrogativas inerentes à <mark style="background:#fff88f">nacionalidade, à soberania e à cidadania</mark>. A C troca essa lista por "vida, segurança e igualdade", que não aparece no inciso.
+> > >
+> > > **(A)** repete o art. 5º, LXIX (mandado de segurança: direito líquido e certo, não amparado por HC ou HD, contra autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público).
+> > > **(B)** repete o art. 5º, LXXVII: <span class="g-cond">são gratuitas</span> as ações de habeas corpus e habeas data. Era verdadeira, então não era a resposta.
+> > > **(D)** é a ação popular: qualquer cidadão, autor isento de custas e do ônus da sucumbência, <span class="g-cond">salvo comprovada má-fé</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas camadas: o comando "incorreto" vira o gabarito de ponta-cabeça (a certa não é a resposta), e a alternativa errada troca a lista do inciso LXXI ("nacionalidade, soberania e cidadania") por outros valores.
+> >
+> > > [!tip] 💡 Macete
+> > > Mandado de injunção protege **NaSoCi**: **Na**cionalidade, **So**berania, **Ci**dadania.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, LXXI e LXXVII, CF (cofre)
+> > > LXXI – conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+> > >
+> > > LXXVII – são gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#-Mandado de Injunção]] — **grifado agora**: "nacionalidade, soberania e cidadania" no art. 5º, LXXI. Também: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Habeas Data]] (art. 5º, LXXVII) e [[P1 - Direito Constitucional#-Ação Popular]].
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:885` (LXXI), `:905` (LXXVII), `:860` (LXIX) · TEC #2842051, que veio sem comentário do TEC; gabarito e alternativas conferidos contra o texto do cofre
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auditor Fiscal Municipal, Pref Caruaru 2023) — Competência privativa da União: dados pessoais (CF, art. 22, XXX)
+> > Compete privativamente à União legislar sobre:
+> >
+> > <mark style="background:#affad1">(A) Proteção e tratamento de dados pessoais</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) Produção e consumo</mark>
+> > (C) Direito tributário, financeiro e econômico.
+> > (D) Previdência social, proteção e defesa da saúde.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">Proteção e tratamento de dados pessoais</mark> é <span class="g-comp">competência privativa da União</span> (art. 22, XXX, incluído pela EC 115/2022). As outras três são do art. 24, <span class="g-comp">competência concorrente</span>:
+> > >
+> > > **(B)** produção e consumo: art. 24, V.
+> > > **(C)** direito tributário, financeiro, penitenciário, econômico e urbanístico: art. 24, I.
+> > > **(D)** previdência social, proteção e defesa da saúde: art. 24, XII (e proteção à infância e à juventude, XV).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Matéria | Artigo | Competência |
+> > > | --- | --- | --- | --- |
+> > > | A | proteção e tratamento de dados pessoais | 22, XXX | **privativa** |
+> > > | B | produção e consumo | 24, V | concorrente |
+> > > | C | direito tributário, financeiro e econômico | 24, I | concorrente |
+> > > | D | previdência social, proteção e defesa da saúde | 24, XII | concorrente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três das quatro alternativas são do rol concorrente do art. 24; a única privativa é a de dados pessoais, que é a mais recente (EC 115/2022) e a menos decorada.
+> >
+> > > [!quote]- 📜 Texto literal — art. 22, XXX, e art. 24, I, V e XII, CF (comentário do TEC)
+> > > Art. 22. Compete privativamente à União legislar sobre:
+> > > XXX - proteção e tratamento de dados pessoais.
+> > >
+> > > Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+> > > I - direito tributário, financeiro, penitenciário, econômico e urbanístico;
+> > > V - produção e consumo;
+> > > XII - previdência social, proteção e defesa da saúde;
+> > > XV - proteção à infância e à juventude;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora**: art. 22, XXX. A lupa do heading já traz o par "organizar e fiscalizar dados pessoais (21, XXVI) × legislar sobre dados pessoais (22, XXX)". Os incisos V (produção e consumo) e XV do art. 24 **não estão** na lista do cofre, que pula do IV ao VI e do XIII ao XVI.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1200` · TEC #3058433 (comentário da questão), CF art. 22, XXX, e art. 24
+
 ### 25/09
 
 > [!calendar]- 📅 25/09/2026 (6 dúvidas · clique para expandir)

@@ -16,6 +16,8 @@ status: atribuição automática por similaridade (TF-IDF) ao heading, revisar
 
 | Heading | Cards |
 | --- | --- |
+| [[#Gerados pelo Claude - ITBI e Taxas]] (não importados) | 12 |
+| [[#Gerados pelo Claude - ITBI e Taxas (provas antigas)]] (não importados) | 6 |
 | [[P2 - Direito Tributário#Conceito de Tributo;]] | 7 |
 | [[P2 - Direito Tributário#Classificação dos Tributos;]] | 36 |
 | [[P2 - Direito Tributário#Natureza Jurídica dos Tributos;]] | 3 |
@@ -36,6 +38,146 @@ status: atribuição automática por similaridade (TF-IDF) ao heading, revisar
 | [[P2 - Direito Tributário#Lançamento]] | 37 |
 | [[P2 - Direito Tributário#Suspensão do Crédito tributário]] | 13 |
 | [[P2 - Direito Tributário#Extinção do Crédito tributário]] | 46 |
+
+## Gerados pelo Claude - ITBI e Taxas
+
+> [!abstract] Cards do /treino, feitos a partir dos seus erros do TEC (05/10/2026)
+> Estes 12 cards **não vieram do Anki**: o Claude os gerou dos erros de ITBI e taxas em [[ERRO DIREITO TRIBUTÁRIO]]. Os cards de todas as seções abaixo são os importados. Cada card traz a origem no rodapé (`Gerado pelo Claude`, o erro e o heading da nota). Lastro dos números e das súmulas: o texto de [[P2 - Direito Tributário]]; três cards (Tema 796, Súmula 656, alienação fiduciária) têm lastro só no caderno de erros e estão marcados.
+
+### ITBI
+
+> [!question]- ITBI: qual Município é competente para cobrar o imposto?
+>
+> > [!success] ✅ Resposta
+> > O Município da **situação do bem** (CF, art. 156, § 2º, II; CTN, art. 41), e não o do domicílio de quem transmite ou adquire.
+>
+> *Gerado pelo Claude · erro 02/10 (#4189317, marquei "domicílio") · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
+
+> [!question]- ITBI e integralização de capital com imóvel: incide? Quando a ressalva faz o imposto voltar?
+>
+> > [!success] ✅ Resposta
+> > **Não incide** (CF, art. 156, § 2º, I). <mark style="background:#fff88f">Salvo</mark> se a atividade preponderante do adquirente for compra e venda de imóveis, locação ou arrendamento mercantil: **> 50%** da receita operacional nos **2 anos anteriores + 2 seguintes** à aquisição (CTN, art. 37, § 1º). Se a empresa começou há menos de 2 anos ou depois da aquisição, contam os **3 primeiros anos** (§ 2º).
+>
+> *Gerado pelo Claude · erro 02/10 (#4189317) · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
+
+> [!question]- Imunidade do ITBI na integralização de capital com imóvel: cobre o valor que excede o capital subscrito?
+>
+> > [!success] ✅ Resposta
+> > **Não.** A imunidade cobre só o valor correspondente ao **capital subscrito**; o <mark style="background:#fff88f">excedente</mark> paga ITBI (Tema 796/STF, RE 796.376).
+>
+> *Gerado pelo Claude · erro 02/10 (OAB/FGV) · lastro só no caderno de erros (tese transcrita do comentário do TEC): [[ERRO DIREITO TRIBUTÁRIO]] · não está na nota de estudo*
+
+> [!question]- ITBI pode ter alíquota progressiva pelo valor venal do imóvel? E o IPTU?
+>
+> > [!success] ✅ Resposta
+> > **ITBI: não** (Súmula 656/STF: inconstitucional a progressividade pelo valor venal). **IPTU: pode** pelo valor, porque a EC 29/2000 autorizou. Diferenciar alíquota por uso sempre pôde.
+>
+> *Gerado pelo Claude · erro 02/10 (CEBRASPE/Porto Velho) · lastro só no caderno de erros (Súmula 656 literal): [[ERRO DIREITO TRIBUTÁRIO]] · não está na nota de estudo*
+
+> [!question]- Alienação fiduciária: em quais dos três momentos incide ITBI (compra e venda, garantia, consolidação no credor)?
+>
+> > [!success] ✅ Resposta
+> > Compra e venda: **incide**. Constituição da garantia fiduciária: <mark style="background:#fff88f">não incide</mark> (direito real de garantia, excetuado: CTN, art. 35, II). **Consolidação** no credor inadimplido: **incide**, é novo fato gerador, porque ele vira proprietário pleno (STJ, REsp 1.837.704/DF).
+>
+> *Gerado pelo Claude · erro 22/09 (#2635884, VUNESP/ISS SP) · lastro só no caderno de erros (acórdão colado na captura): [[ERRO DIREITO TRIBUTÁRIO]] · não está na nota de estudo*
+
+> [!question]- ITBI: a base de cálculo fica presa à base do IPTU? Pode o Município arbitrar previamente um valor de referência?
+>
+> > [!success] ✅ Resposta
+> > **Não** às duas. A base é o valor do imóvel em **condições normais de mercado**; a base do IPTU nem serve de piso. O valor declarado tem presunção de veracidade, afastada só por **processo administrativo próprio** (STJ, Tema 1.113).
+>
+> *Gerado pelo Claude · erro 05/10 (#4172053, IBAM/Bragança, marquei a B) · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
+
+### Taxas
+
+> [!question]- Taxa: quando o serviço é utilizado **potencialmente** pelo contribuinte (CTN, art. 79, I, "b")?
+>
+> > [!success] ✅ Resposta
+> > Quando, <mark style="background:#fff88f">sendo de utilização compulsória</mark>, é posto à sua disposição mediante **atividade administrativa em efetivo funcionamento**. Utilização **efetiva** é outra coisa: serviço "por ele usufruído a qualquer título" (art. 79, I, "a").
+>
+> *Gerado pelo Claude · erro 22/09 (#3210119, marquei a D) · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Taxa: o que é serviço **específico** e o que é serviço **divisível** (CTN, art. 79, II e III)?
+>
+> > [!success] ✅ Resposta
+> > **Específico:** pode ser <mark style="background:#fff88f">destacado em unidades autônomas</mark> de intervenção, de utilidade ou de necessidade públicas. **Divisível:** suscetível de **utilização, separadamente, por parte de cada um** dos usuários.
+>
+> *Gerado pelo Claude · erro 22/09 (#3210119) · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Súmula Vinculante 29: taxa pode usar elemento da base de cálculo de imposto?
+>
+> > [!success] ✅ Resposta
+> > **Pode**, <mark style="background:#fff88f">desde que não haja integral identidade</mark> entre as bases. A banca vira isso em proibição total ("vedada a mesma base"); a palavra que decide é **integral**.
+>
+> *Gerado pelo Claude · erros 27/09 (IBAM/São Vicente) e 05/10 (IBAM/Bragança, Q20) · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- As custas judiciais são taxa ou preço público? Qual o limite delas?
+>
+> > [!success] ✅ Resposta
+> > **Taxa** (serviço jurisdicional específico e divisível), não preço público. Deve ser **proporcional ao custo** da atividade do Estado e ter **um limite**, para não inviabilizar o acesso à Justiça (ADI 948/GO).
+>
+> *Gerado pelo Claude · erro 05/10 (#2173344, VUNESP/Piracicaba) · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Taxa de pavimentação cobrada pela testada: cabe como taxa? Que espécie cabe se a obra valoriza o imóvel?
+>
+> > [!success] ✅ Resposta
+> > **Não cabe**: pavimentação de vias é serviço **geral e indivisível** (arts. 77 e 79). Obra que valoriza o imóvel se custeia por <mark style="background:#fff88f">contribuição de melhoria</mark>, não por taxa.
+>
+> *Gerado pelo Claude · prova IBAM/Guarulhos Q86 · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Preço público × taxa: o que define o preço público? A Súmula 356 do STJ cobre telefonia fixa ou móvel?
+>
+> > [!success] ✅ Resposta
+> > Preço público é o uso <mark style="background:#fff88f">facultativo</mark> de bem público, mediante autorização, sem compulsoriedade, sem serviço específico e divisível e sem poder de polícia (não tributário). A Súmula 356/STJ (tarifa básica) é só da telefonia **fixa**; para a **móvel** não há súmula.
+>
+> *Gerado pelo Claude · erro 05/10 (#2173344, marquei a móvel) · [[P2 - Direito Tributário#Espécies de Tributos;]]*
+
+## Gerados pelo Claude - ITBI e Taxas (provas antigas)
+
+> [!abstract] Cards do /treino, feitos a partir das provas resolvidas em `Questoes/Provas/` (05/10/2026)
+> Mesma regra do heading anterior: **não vieram do Anki**. Cada card nasce de uma questão que o cofre já resolveu, e o rodapé aponta a prova e a questão. Os gabaritos de Guarulhos, São Vicente e FCC/CE são **preliminares**; o de Bragança é oficial. Dispositivo e súmula conferidos no texto de [[P2 - Direito Tributário]] quando a nota traz; o que só está na resolução da prova vem marcado.
+
+> [!question]- ITBI: venda inter vivos, integralização de capital, incorporação e transmissão causa mortis onerosa. Sobre qual delas ele incide?
+>
+> > [!success] ✅ Resposta
+> > Só na **transmissão inter vivos onerosa** de imóvel, como a venda. Integralização de capital e incorporação são hipóteses de <mark style="background:#fff88f">não incidência</mark> (CF, art. 156, § 2º, I), salvo atividade imobiliária preponderante. Transmissão **causa mortis** é do ITCMD, não do ITBI.
+>
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Tarde) Q104, gab. A preliminar · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q104]] · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]*
+
+> [!question]- Taxa de prevenção e combate a incêndio: a estadual, dos bombeiros militares, é constitucional? E a municipal?
+>
+> > [!success] ✅ Resposta
+> > A **estadual** (bombeiros militares, utilização efetiva ou potencial) é <mark style="background:#fff88f">constitucional</mark> (STF, Tema 1.282, RE 1.417.155). A **municipal** pelo mesmo serviço é inconstitucional.
+>
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, gab. A preliminar · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]] · [[P2 - Direito Tributário#Espécies de Tributos;]]*
+
+> [!question]- Taxa municipal pela ocupação do solo e do espaço aéreo por postes de energia elétrica: pode?
+>
+> > [!success] ✅ Resposta
+> > **Não.** O STF (Tema 261) a considera inconstitucional. Lastro só na resolução da prova (a nota de estudo não traz o Tema 261).
+>
+> *Gerado pelo Claude · prova IBAM 2026 Guarulhos (Manhã) Q61, alternativa B · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q61]]*
+
+> [!question]- Como a taxa se distingue do imposto? Quem pode cobrar taxas?
+>
+> > [!success] ✅ Resposta
+> > Taxa é <mark style="background:#fff88f">contraprestação</mark> por **serviço público específico e divisível** ou por **poder de polícia**; imposto não tem contraprestação direta. A competência é **comum** (União, Estados/DF e Municípios), não só federal.
+>
+> *Gerado pelo Claude · prova FCC 2026 SEFAZ-CE Q77, gab. D preliminar · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q77]] · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Taxa de manutenção de vias (pavimentação, recapeamento e limpeza) pela testada: o que é constitucional e o que não é?
+>
+> > [!success] ✅ Resposta
+> > **Pavimentação e recapeamento:** despesa geral do município, não serviço específico e divisível, então taxa é inconstitucional (se a obra valoriza o imóvel, o instrumento é a contribuição de melhoria). **Limpeza:** constitucional se o serviço for efetivo e individualizável. **Testada:** só é problema se houver **integral** identidade com a base do IPTU (SV 29).
+>
+> *Gerado pelo Claude · prova IBAM 2026 Bragança Q32, gab. A oficial (soma 26 = 2 + 8 + 16); o item da limpeza vem da resolução da prova · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q32]] · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]*
+
+> [!question]- Pode haver taxa para certidão pedida para defesa de direitos ou esclarecimento de interesse pessoal? Em que prazo ela sai?
+>
+> > [!success] ✅ Resposta
+> > **Não pode cobrar taxa** nesses casos (CF, art. 5º, XXXIV; a Lei Orgânica de Bragança repete a vedação). Prazo: **15 dias** do protocolo, sob pena de responsabilidade (Lei Orgânica de Bragança; a resolução da prova cita também a Lei 9.051/1995). Lastro na resolução da prova; o prazo de 15 dias não está na nota de estudo.
+>
+> *Gerado pelo Claude · prova IBAM 2026 Bragança Q23, gab. D oficial · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q23]] · [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]*
 
 ## Conceito de Tributo
 

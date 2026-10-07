@@ -77,7 +77,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 *(CTN comentado, Guruja, p. 7)*
 
 > [!quote]- Texto literal: Art. 3º e Art. 4º (CTN Guruja, p. 7)
-> Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em LEI e cobrada mediante atividade administrativa plenamente vinculada.
+> Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, <mark style="background:#fff88f">que <span class="g-cond">não</span> constitua sanção de ato ilícito</mark>, instituída em LEI e cobrada mediante atividade administrativa plenamente vinculada.
 >
 > Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
 > I - a denominação e demais características formais adotadas pela lei;
@@ -774,7 +774,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 ## Legislação Tributária;   
 ### Fontes da legislação tributária (arts. 96 a 100 do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 4] [peso:: 3] [prova:: 2] ✅ 2026-10-06
 
 *(CTN comentado, Guruja, p. 40–42)*
 
@@ -806,7 +806,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > III - as práticas, reiteradamente observadas pelas autoridades administrativas;
 > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
 >
-> Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+> Parágrafo único. A observância das normas referidas neste artigo <mark style="background:#fff88f">exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo</mark>.
 >
 > Art. 103 Salvo disposição em contrário, entram em vigor:
 > I - os atos administrativos a que se refere o inciso I do artigo 100, na data da sua publicação;
@@ -1067,7 +1067,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 >
 > § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interesse da arrecadação ou da fiscalização dos tributos.
 >
-> § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente a penalidade pecuniária.
+> § 3º A obrigação acessória, pelo simples fato da sua inobservância, <mark style="background:#fff88f">converte-se em obrigação principal</mark> relativamente a penalidade pecuniária.
 >
 > Art. 115 Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a abstenção de ato que não configure obrigação principal.
 >
@@ -1441,7 +1441,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vigência, logo acima.
 
 > [!quote]- Texto literal: Art. 142, Art. 145, Art. 148 e Art. 150 (CTN Guruja, p. 56–61)
-> Art. 142 Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e sendo caso, propor a aplicação da penalidade cabível.
+> Art. 142 Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
 >
 > Parágrafo único. A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional.
 >
@@ -2012,7 +2012,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > I - requisição de autoridade judiciária no interesse da justiça;
 > II - solicitações de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respectiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de infração administrativa.
 >
-> § 3º Não é vedada a divulgação de informações relativas a:
+> § 3º <span class="g-cond">Não é vedada</span> a divulgação de informações relativas a:
 > I - representações fiscais para fins penais;
 > II - inscrições na Dívida Ativa da Fazenda Pública;
 > III - parcelamento ou moratória; e IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica.
@@ -5319,7 +5319,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 
 ### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-10-05
 
 *(CTN comentado, Guruja, p. 20–22)*
 | Elemento | Descrição |
@@ -5328,6 +5328,19 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 | Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
 | Base de cálculo | valor venal do bem ou direito; critérios técnicos (pelo menos 1): preços do mercado imobiliário, dados de cartórios/bancos, características do imóvel, outros parâmetros técnicos |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
+
+> [!tip]- Lupa: por que "exceto os de garantia"?
+> **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** (hipoteca, anticrese) só assegura o pagamento de uma dívida: o credor não ganha uso, gozo nem propriedade do imóvel.
+> - **Uso e gozo** (usufruto, uso, habitação, servidão, superfície): o titular passa a fruir do bem, então o ITBI incide.
+> - **Garantia:** é acessória do contrato de crédito. A riqueza que circula é o empréstimo, não o imóvel.
+> - **Execução da garantia:** se o credor adjudica ou arremata o imóvel, aí há transmissão de verdade e o ITBI incide sobre ela.
+> - **Penhor:** recai sobre bem móvel, então já ficaria fora do ITBI de qualquer forma.
+>
+> **Pegadinha:** a banca troca por "inclusive os de garantia" para tornar a assertiva falsa.
+>
+> *Exemplo ilustrativo (sem lastro):* hipotecar o apartamento ao banco não gera ITBI; se o banco adjudicar o imóvel por falta de pagamento, gera.
+>
+> **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
 
 ```flashcard
 front: ITBI (CTN, art. 35): quais as hipóteses do fato gerador e qual a exclusão expressa?

@@ -24,6 +24,7 @@ tags:
 - **Padrão de comportamento — o acréscimo ou restritor no fim da frase (caderno C11, 02/10/2026; repete o padrão de 30/09):** em 2 dos 5 erros aceitei a parte que conhecia e deixei passar o que a frase acrescentava ou restringia: #4056948 ("**somente** são legítimas após a EC 29/2000") e #4163873 (5% e 2% certos, mas "admitidas isenções em casos sociais"). Ler até o ponto final e perguntar o que a frase **acrescenta** ao que o artigo diz.
 - **Simples Nacional (LC 123/2006) — caderno C09 DTRIB Ninja ISS/Santos (04/10/2026):** os 7 erros do caderno são da LC 123, e **4 dos 7 caíram em dispositivo que o cofre não tem**: o art. 2º (CGSN, Fórum Permanente e CGSIM: #2865868 e #2311321, dois erros no mesmo assunto), o art. 70 (ME/EPP deliberam por mais da metade do capital, #2266206) e os §§ 13, 15-B e 16-A do art. 18-A (MEI: Rais, cancelamento em **12 meses**, baixa pelo portal, #2270033). Os outros 3 (#2336241 retenção de ISS, #2590850 MEI, #2590863 impedimentos do art. 17) já tinham lastro grifado no cofre: ali o erro foi de memória da regra. **Conteúdo, não comportamento:** 4 dos 7 foram um dado trocado que eu não tinha fixado — 4 representantes dos Municípios no CGSN em vez de 2 (#2311321), 180 dias em vez de 12 meses (#2270033), opção do MEI "alterável" em vez de irretratável (#2590850) e 3/5 tomado como quórum em vez de "mais da metade" (#2266206). Reler o art. 2º, o art. 18-A (§§ 5º, 13, 15-B, 16-A) e o art. 70 antes da próxima bateria; os dois primeiros ainda precisam entrar no cofre. Ver as entradas de 04/10.
 - **Taxa × preço público e SV 29 — caderno C10 DTRIB Ninja ISS/Santos (05/10/2026):** 2 erros. (1) Preço público (VUNESP/Piracicaba, #2173344): marquei a assinatura da telefonia **móvel**; a Súmula 356 do STJ é da telefonia **fixa**, e o preço público é o uso **facultativo** de bem público (espaço da rua). Alvará (poder de polícia) e custas judiciais são taxa. (2) IBAM/Bragança Q20 (#4172053): marquei a (B), do ITBI, como incorreta; a incorreta era a (C), que transforma a SV 29 em proibição total. É a **segunda vez** na SV 29 (27/09, São Vicente): decorar "não há integral identidade" e desconfiar de "vedada" e "sempre".
+- **Direito Tributário, caderno C02 DTRIB Revisão ISS/Santos (06/10/2026):** 3 dos 4 erros são **conteúdo do CTN**: multa não é tributo mas é lançada e é obrigação principal (arts. 3º, 113 e 142; #3552030), sigilo fiscal e a lista do art. 198, § 3º (#3093999; **segunda vez** em Fiscalização Tributária depois de 30/09), e parcelamento (art. 155-A, que o cofre ainda não tem; #3178350). O 4º (#2311321, 4 em vez de 2 representantes dos Municípios no CGSN) é o **mesmo erro já registrado em 04/10**. Em #3093999 houve também inversão do comando: a pergunta pedia o que **tem** sigilo e marquei um inciso do § 3º, que lista o que **não tem**.
 - 
 
 ---
@@ -105,6 +106,146 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 06/10
+
+> [!calendar]- 📅 06/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 06/10 · Direito Tributário · Dúvida solta — Normas complementares (art. 100) × integração (art. 108)
+> > Confundi normas complementares com os dispositivos de integração da legislação tributária (analogia e demais). O que as normas complementares podem e não podem fazer?
+> >
+> > > [!success] ✅ Resposta — fonte secundária × método de integração
+> > > As <mark style="background:#fff88f">normas complementares (art. 100 CTN)</mark> são **fontes secundárias** que detalham leis, tratados e decretos; a **integração (art. 108)** é o método que a autoridade usa <span class="g-cond">na ausência de disposição expressa</span>, <span class="g-cond">sucessivamente</span>: analogia, princípios gerais de direito tributário, princípios gerais de direito público, equidade.
+> > >
+> > > **Podem:** detalhar e operacionalizar a lei (obrigações acessórias, prazos, interpretação administrativa); proteger quem as observou (**art. 100, par. único**: exclui <span class="g-cond">penalidades, juros de mora e atualização monetária</span>); vigência própria (**art. 103**: atos administrativos na publicação; decisões com eficácia normativa <span class="g-prazo">30 dias</span> após; convênios na data prevista).
+> > > **Não podem:** instituir ou majorar tributo, definir fato gerador, sujeito passivo, alíquota, base ou penalidade (**art. 97**, reserva de lei); contrariar a lei. O parágrafo único não afasta o tributo em si (dedução a partir do texto, não está expressa no cofre).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Normas complementares (art. 100) | Integração (art. 108) |
+> > > | --- | --- | --- |
+> > > | Natureza | Fonte formal secundária | Método para suprir omissão |
+> > > | Quando entra | Sempre que existirem | Só sem disposição expressa |
+> > > | Ordem | Sem ordem | 1. analogia · 2. princípios de dir. tributário · 3. de dir. público · 4. equidade |
+> > > | Limites | Não inovam em matéria de reserva de lei | Analogia não exige tributo não previsto (§1º); equidade não dispensa tributo devido (§2º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Apresentar analogia/equidade como "normas complementares" (ou o contrário); dizer que a observância exclui o **tributo** (exclui só multa, juros e correção); inverter a ordem do art. 108; tratar decisões do CARF como "práticas reiteradamente observadas" do inciso III (não são: STJ, AREsp 2.554.882/SP).
+> >
+> > > [!tip] 💡 Macete
+> > > Complementar é o que a administração **edita**; integração é o que a autoridade **faz** quando a lei cala.
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, CTN
+> > > Art. 100 São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
+> > > I - os atos normativos expedidos pelas autoridades administrativas;
+> > > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
+> > > III - as práticas, reiteradamente observadas pelas autoridades administrativas;
+> > > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
+> > > Parágrafo único. A observância das normas referidas neste artigo <mark style="background:#fff88f">exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)|Fontes da legislação tributária (arts. 96 a 100)]] — parágrafo único do art. 100 grifado agora. Integração: art. 108 (lupa no heading de interpretação, mesma nota).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:803-809`, `:957-965`
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (SEFAZ-PI, 2025) — Multa por obrigação acessória: não é tributo, mas é lançada
+> > De acordo com a disciplina do Código Tributário Nacional, a sanção de natureza pecuniária (penalidade pecuniária), aplicável ao sujeito passivo em decorrência da inobservância de obrigação acessória,
+> >
+> > (A) <mark style="background:#affad1">não é tributo, mas é objeto de lançamento tributário.</mark>
+> > (B) tem a mesma natureza das taxas e, portanto, é tributo.
+> > (C) é tributo, mas não é objeto de lançamento tributário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não é tributo, nem é objeto de lançamento tributário.</mark> — a metade errada é <span class="g-cond">nem é objeto de lançamento</span>
+> > (E) é tributo e é objeto de lançamento tributário.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A multa <mark style="background:#fff88f">não é tributo</mark>, porque o **art. 3º** exclui do conceito a prestação que <span class="g-cond">constitua sanção de ato ilícito</span>; mas <mark style="background:#fff88f">é objeto de lançamento</mark>: o **art. 142** manda a autoridade, ao lançar, <span class="g-comp">propor a aplicação da penalidade cabível</span>.
+> > >
+> > > Por isso a obrigação acessória descumprida se converte em **obrigação principal** quanto à penalidade (**art. 113, § 3º**), e a principal tem por objeto <span class="g-cond">tributo ou penalidade pecuniária</span> (§ 1º).
+> > >
+> > > **(B)** e **(E)** chamam a multa de tributo; **(C)** diz que é tributo; **(D)** acerta que não é tributo e erra ao negar o lançamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca junta duas perguntas: "é tributo?" (não) e "é lançada?" (sim). Quem sabe que multa não é tributo marca "nem tributo nem lançamento" por simetria. Principal ≠ tributo: **principal** é o que tem por objeto pagar tributo **ou** penalidade pecuniária.
+> >
+> > > [!tip] 💡 Macete
+> > > Multa: **fora do conceito** de tributo (art. 3º), **dentro do lançamento** (art. 142) e **dentro da obrigação principal** (art. 113, §§ 1º e 3º).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 3º, 113 (§§ 1º e 3º) e 142, CTN
+> > > Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que <mark style="background:#fff88f"><span class="g-cond">não</span> constitua sanção de ato ilícito</mark>, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.
+> > >
+> > > Art. 113 § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de <mark style="background:#fff88f">tributo ou penalidade pecuniária</mark> e extingue-se juntamente com o crédito dela decorrente.
+> > >
+> > > § 3º A obrigação acessória, pelo simples fato da sua inobservância, <mark style="background:#fff88f">converte-se em obrigação principal</mark> relativamente à penalidade pecuniária.
+> > >
+> > > Art. 142 Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Conceito de Tributo;]] — art. 3º **grifado agora** (literal, linha 80). [[P2 - Direito Tributário#Obrigação Tributária.]] — art. 113, § 3º **grifado agora**; o §1º já estava grifado. [[P2 - Direito Tributário#Lançamento]] — art. 142 **grifado agora** no texto literal; o resumo VDCIP já trazia "Propor a penalidade cabível".
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:80`, `:1070`, `:1389`, `:1444` · TEC #3552030 (comentário, com base em Hugo de Brito Machado, Curso de Direito Tributário)
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Parcelamento do crédito tributário (art. 155-A)
+> > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
+> >
+> > (A) pode ser parcelado de forma compulsória se não quitado até a data de seu vencimento
+> > (B) não pode ser objeto de parcelamento o crédito tributário e fiscal que tenha sido denunciado espontaneamente pelo contribuinte
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o parcelamento de crédito tributário e fiscal, quando ajuizado, deverá ser isento do pagamento das custas e honorários advocatícios</mark> — o termo trocado é <span class="g-cond">isento</span>
+> > (D) <mark style="background:#affad1">o pedido de parcelamento do crédito tributário deve ser formulado pelo sujeito passivo da obrigação tributária ou fiscal, somente após a assinatura do Termo de Reconhecimento de Dívida</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O parcelamento é **requerido pelo sujeito passivo** e concedido <mark style="background:#fff88f">na forma e condição estabelecidas em <span class="g-comp">lei específica</span></mark> (**art. 155-A, caput**, CTN). A exigência do **Termo de Reconhecimento de Dívida** não está no CTN: o comentário do TEC a trata como condição lógica ("só se parcela o que foi reconhecido como devido") e como prática comum, então ela vem da lei local do programa. Não confirmei essa lei (sem fonte confirmada).
+> > >
+> > > **(A)** não existe parcelamento **compulsório**: depende de lei específica e de pedido do contribuinte.
+> > > **(B)** a denúncia espontânea (art. 138) exige pagamento do tributo e juros; o comentário do TEC dá essa alternativa como errada por impropriedade conceitual, argumento fraco.
+> > > **(C)** o parcelamento **suspende a exigibilidade** (art. 151, VI), mas não isenta custas e honorários; só a lei do programa pode dispensá-los.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa que marquei troca a regra geral ("depende do que a lei do programa disser") por uma isenção automática. Note também que o gabarito **D** se apoia numa exigência de procedimento (Termo de Reconhecimento de Dívida) que o CTN não traz: a IBAM pode cobrar rotina de lei local dentro de questão de CTN. Um caso só, fica o registro para ver se repete.
+> >
+> > > [!quote]- 📜 Texto literal — art. 155-A, caput e §§ 1º e 2º, CTN
+> > > Art. 155-A. O parcelamento será concedido <mark style="background:#fff88f">na forma e condição estabelecidas em <span class="g-comp">lei específica</span></mark>.
+> > >
+> > > § 1º <span class="g-cond">Salvo disposição de lei em contrário</span>, o parcelamento do crédito tributário não exclui a incidência de juros e multas.
+> > >
+> > > § 2º Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, relativas à moratória.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 151, VI (parcelamento suspende a exigibilidade) já está grifado e tem lupa de prova; o **art. 155-A não está no cofre** (falta absorver; não acrescentei).
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1494` e `:1553` · TEC #3178350 (comentário), CTN art. 155-A
+>
+> > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Técnico Fazendário, Pref. Caruaru, 2023) — Sigilo fiscal: o que o fiscal deve guardar (art. 198)
+> > Como agente fiscalizador, o técnico fazendário terá que guardar sigilo das informações de que tenha ciência relativas a:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">representações fiscais para fins penais</mark> — está no <span class="g-cond">§ 3º, I</span>: divulgação **não é vedada**
+> > (B) inscrições no Registro da Dívida Ativa da Fazenda Pública
+> > (C) parcelamento ou moratória
+> > (D) <mark style="background:#affad1">processo administrativo fiscal</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O **art. 198, caput** <mark style="background:#fff88f">veda a divulgação</mark> de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros. O **§ 3º** lista o que <span class="g-cond">não é vedado</span> divulgar: **I** representações fiscais para fins penais; **II** inscrições na Dívida Ativa; **III** parcelamento ou moratória; **IV** incentivo, renúncia, benefício ou imunidade cujo beneficiário seja pessoa jurídica.
+> > >
+> > > O **processo administrativo fiscal** não está nessa lista, então continua coberto pelo sigilo. **(A)**, **(B)** e **(C)** são os incisos I, II e III do § 3º.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A pergunta é "**guardar sigilo**", e as três alternativas erradas são, nessa ordem, os incisos I a III do § 3º, que dizem o oposto (divulgação permitida). Quem decorou a lista do § 3º como "o que é sigiloso" cai em qualquer uma. Ler o comando antes: sigilo é a regra (caput), a lista é a exceção.
+> >
+> > > [!tip] 💡 Macete
+> > > Mnemônico meu (sem lastro): **R-I-P-I**: **R**epresentação penal, **I**nscrição em dívida ativa, **P**arcelamento/moratória, **I**ncentivo/benefício de PJ. Esses quatro **podem** ser divulgados.
+> >
+> > > [!quote]- 📜 Texto literal — art. 198, caput e § 3º, CTN
+> > > Art. 198 Sem prejuízo do disposto na legislação criminal, é <mark style="background:#fff88f">vedada a divulgação</mark>, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades.
+> > >
+> > > § 3º <span class="g-cond">Não é vedada</span> a divulgação de informações relativas a:
+> > > I - representações fiscais para fins penais;
+> > > II - inscrições na Dívida Ativa da Fazenda Pública;
+> > > III - parcelamento ou moratória; e
+> > > IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — o resumo (linha 2006) já trazia o caput e o § 3º com "não é vedada" grifado; no texto literal o **§ 3º, caput** ficou **grifado agora**.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2006` e `:2015-2018` · TEC #3093999 (comentário), CTN art. 198, caput e § 3º
 
 ### 05/10
 

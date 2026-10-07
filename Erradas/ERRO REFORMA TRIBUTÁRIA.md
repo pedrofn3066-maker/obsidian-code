@@ -77,6 +77,27 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/10
+
+> [!calendar]- 📅 07/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 07/10 · Reforma Tributária · Treino de Competências do CGIBS (item ilustrativo, sem lastro de prova) — marco inicial do prazo da cobrança administrativa (art. 2º, § 4º)
+> > Complete: o regulamento único do IBS definirá o prazo máximo para as atividades de cobrança administrativa, desde que não superior a ______ meses, contado da ______________________.
+> >
+> > **Marquei:** 12; "decisão final" · **Gabarito:** 12; constituição definitiva do crédito tributário
+> >
+> > > [!success] ✅ Resposta — 12 meses, contados da constituição definitiva do crédito tributário
+> > > O número estava certo (<span class="g-num">12 meses</span>). O marco inicial é a **constituição definitiva do crédito**, e não "decisão final", que é só parecido na ideia.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O número 12 aparece em outros artigos da LC 227 (distribuição da receita nos "12 meses anteriores"). A banca troca o **marco inicial**, não o número.
+> >
+> > > [!quote]- 📜 Texto literal — art. 2º, § 4º, LC nº 227/2026
+> > > "§ 4º O regulamento único do IBS definirá o prazo máximo para a realização das atividades de cobrança administrativa, desde que não superior a <span class="g-num">12 (doze) meses</span>, <span class="g-prazo">contado da constituição definitiva do crédito tributário</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1885` · PDF LC 227/2026 (`.vault-meta/pdf-md/LC_227-2026_1col_6a83c7.md:243`).
+
 ### 05/10
 
 > [!calendar]- 📅 05/10/2026 (6 dúvidas · clique para expandir)

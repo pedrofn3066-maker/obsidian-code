@@ -280,6 +280,21 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - Quanto **maior o risco avaliado** de distorção relevante, **maior a probabilidade** de o auditor executar procedimentos substantivos **próximo ou no final do período**, em vez de em data intermediária.
 - Se testes de controle ou procedimentos substantivos forem executados em **data intermediária**, o auditor deve cobrir o **período remanescente** mediante: (a) procedimentos substantivos combinados com testes de controle; ou (b), se suficiente, apenas **procedimentos substantivos adicionais** — que forneçam base razoável para estender as conclusões da data intermediária até o final do período.
 
+**Procedimentos substantivos no encerramento das demonstrações** (NBC TA 330; captura 06/10, comentário do TEC na #3952163) — os procedimentos substantivos <span class="g-cond">devem incluir</span> os relacionados ao processo de encerramento: (a) <mark style="background:#fff88f">confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam</mark>; (b) examinar lançamentos relevantes de diário e outros ajustes feitos na elaboração das demonstrações. Vale <span class="g-cond">independentemente</span> do nível de risco avaliado (ver item 18, acima).
+
+⚠️ A conciliação com os registros é procedimento **substantivo** (teste de detalhes), e não procedimento analítico, recálculo ou circularização. Marquei "revisão analítica" em 29/09 e "procedimentos analíticos" em 06/10 (#3952163).
+
+> [!quote]- Texto literal: NBC TA 330, procedimentos relacionados ao encerramento (comentário do TEC, #3952163)
+> […] os procedimentos substantivos do auditor devem incluir obrigatoriamente a etapa de "confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam", bem como o exame de lançamentos relevantes de diário e outros ajustes efetuados durante a elaboração das demonstrações.
+
+> [!warning]- Pendência: número do item
+> O comentário do TEC não diz o item da NBC TA 330. Conferir no texto do CFC.
+
+> [!tip]- Lupa: conciliar com os registros é procedimento substantivo
+> **A ideia em uma frase:** no fechamento, o auditor volta dos números das demonstrações para a escrituração que os originou, e essa volta é procedimento substantivo.
+> **Passo a passo:** (1) pegue uma cifra das demonstrações; (2) siga até os registros contábeis que a suportam; (3) confira se batem. Isso é "confrontar ou conciliar". Já o procedimento analítico, como a revisão analítica da NBC T 11 (alínea e, acima), olha o comportamento de valores para achar situações ou tendências atípicas.
+> **O erro clássico:** a banca oferece "revisão analítica" e "procedimentos analíticos" ao lado de "recálculo" e "circularização". Nas duas tentativas marquei o analítico.
+
 > [!tip]- Lupa: abordagem substantiva × combinada — quando o teste de detalhes é obrigatório?
 > **A ideia em uma frase:** testar o controle é sempre uma **escolha estratégica** do auditor, nunca uma obrigação isolada — mas se o risco for **significativo** e o auditor optar por não confiar nos controles, a norma fecha a porta do "só analítico": exige teste de detalhes.
 > **O erro clássico:** a banca troca, no risco significativo, "deve incluir testes de detalhes" por "deve incluir apenas procedimentos analíticos"; ou afirma que a abordagem combinada é **sempre** obrigatória (não é — é opção do auditor, pesando custo-benefício e confiança nos controles); ou esquece que o item 18 exige procedimentos substantivos **mesmo** quando os controles são efetivos.
@@ -287,6 +302,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;|Materialidade, Relevância e Risco]] — é ali (NBC TA 315) que um risco é classificado como "significativo"; aqui, vemos o efeito prático dessa classificação.
 > - [[P1 - Auditoria#- Evidência em Auditoria;|Evidência em Auditoria]] — os testes e procedimentos acima são o **meio**; a evidência apropriada e suficiente (NBC TA 500) é o **fim**.
+> - [[ERRO AUDITORIA]]: a #3952163 está na entrada de 29/09 e foi errada de novo em 06/10 (ponto cego "Listas de norma que a banca cobra ao pé da letra").
 
 
 ## - Evidência em Auditoria;
@@ -1043,9 +1059,9 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 
 
 ## - Transações com Partes Relacionadas;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ## - Transações e Eventos Subsequentes.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-10-06
 Resumo Tec:
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2741). 
 
@@ -1065,6 +1081,129 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 <mark style="background:rgba(240, 107, 5, 0.2)">Após 22/03/2015 - PODE executar procedimentos de auditoria (EXCEÇÃO 2)</mark>
 
 ![[Pasted image 20260819232719.png]]
+
+**Quatro datas da norma (item 5; A2 e A3)** *(Resumo TEC, NBC TA 560(R1), p. 1)*
+- **Data das demonstrações contábeis:** encerramento do último período coberto.
+- **Data de aprovação:** aquela em que todos os quadros que compõem as demonstrações foram elaborados e as pessoas com autoridade reconhecida **assumem a responsabilidade** por elas.
+- **Data do relatório do auditor:** a do relatório sobre as demonstrações, nos termos da NBC TA 700. <mark style="background:#fff88f">Não pode ser anterior à data de aprovação</mark> (A3).
+- **Data de divulgação:** aquela em que o relatório e as demonstrações auditadas ficam <mark style="background:#fff88f">disponíveis para terceiros</mark>.
+
+> [!quote]- Texto literal: item 5, definições das quatro datas (Resumo TEC, p. 1)
+> Data das demonstrações contábeis é a data de encerramento do último período coberto pelas demonstrações contábeis.
+>
+> Data de aprovação das demonstrações contábeis é a data em que <mark style="background:#fff88f">todos os quadros que compõem as demonstrações contábeis foram elaborados</mark> e que aqueles com autoridade reconhecida afirmam que assumem a responsabilidade por essas demonstrações contábeis.
+>
+> Data do relatório do auditor independente é a data do relatório do auditor independente sobre as demonstrações contábeis de acordo com a NBC TA 700.
+>
+> Data de divulgação das demonstrações contábeis é a data em que o relatório do auditor independente e as demonstrações contábeis auditadas são <mark style="background:#fff88f">disponibilizados para terceiros</mark>.
+
+> [!quote]- Texto literal: A1 e A3 (Resumo TEC, p. 1)
+> A1. Quando as demonstrações contábeis auditadas são incluídas em outros documentos após a emissão das demonstrações contábeis, (que não relatórios anuais, que estejam dentro do alcance da NBC TA 720), é possível que o auditor tenha responsabilidades adicionais em relação a eventos subsequentes que o auditor pode ter que considerar, como exigências legais ou regulatórias envolvendo a oferta pública de títulos, em jurisdições onde os títulos estão sendo oferecidos. Por exemplo, o auditor pode precisar realizar procedimentos adicionais de auditoria até a data do documento da oferta final. Esses procedimentos podem incluir aqueles mencionados nos itens 6 e 7 até a data de vigência do documento da oferta final ou data próxima a ela, e a leitura do documento de oferta para avaliar se as outras informações no documento de oferta são condizentes com as informações contábeis e financeiras com as quais o auditor esteja associado (NBC TA 200, item 2). [Alterado pela NBC TA 560 (R1)]
+>
+> A3. O relatório do auditor independente <mark style="background:#fff88f">não pode ter data anterior</mark> à data em que o auditor independente obteve evidência de auditoria apropriada e suficiente para servir de base para sua opinião sobre as demonstrações contábeis, incluindo evidência de que todos os quadros que compõem as demonstrações contábeis, inclusive as notas explicativas, foram elaboradas e que as pessoas com autoridade reconhecida afirmaram que assumiram responsabilidade por essas demonstrações contábeis (NBC TA 700, item 41). Consequentemente, a data do relatório do auditor independente não pode ser anterior à data de aprovação das demonstrações contábeis conforme definido no item 5(b). Um período de tempo pode decorrer, devido a questões administrativas, entre a data do relatório do auditor independente conforme definida no item 5(c) e a data em que o relatório do auditor independente é fornecido à entidade.
+
+> [!warning]- A2 (data de aprovação): texto do PDF truncado ou contraditório (Resumo TEC, p. 1)
+> O PDF traz: "Em qualquer caso, é necessária a aprovação final das demonstrações contábeis pelos acionistas. Nesses casos, a aprovação final pelos acionistas não é necessária para o auditor independente concluir...". As duas frases se contradizem ("em qualquer caso" × "nesses casos"), e parece faltar uma ressalva de contexto. **Não completei.** Confirmar a redação na NBC TA 560(R1), item A2, no site do CFC. O trecho seguro, que não depende dessa frase: <mark style="background:#fff88f">a data de aprovação, para as normas de auditoria, é a primeira data em que as pessoas com autoridade reconhecida determinam que todos os quadros foram elaborados e assumem a responsabilidade</mark> (A2, última frase).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o item 49 do resumo de relatórios (linha 469: data do relatório não anterior à evidência suficiente) é a mesma regra do A3. O PDF cita o item 41 da NBC TA 700 e o cofre, o 49; a diferença de numeração não foi conferida na norma.
+
+**Até a data do relatório (itens 6 a 9)** *(Resumo TEC, p. 1)*
+- **Objetivo (item 6):** obter evidência apropriada e suficiente de que **todos os eventos** entre a data das demonstrações e a data do relatório que exigem ajuste ou divulgação foram identificados. <span class="g-cond">Não se espera</span> procedimento adicional onde os anteriores já deram conclusão satisfatória.
+- **Cobertura e mínimos (item 7):** até a data do relatório ou o mais próximo possível, conforme a avaliação de risco. Incluem: (a) entender os procedimentos da administração para identificar eventos subsequentes; (b) indagar a administração e, se apropriado, a governança; (c) ler as atas das reuniões de proprietários, administração e governança posteriores à data das demonstrações e indagar sobre o que foi discutido onde a ata ainda não existe; (d) ler as últimas demonstrações intermediárias, se houver.
+- **Identificado o evento (item 8):** determinar se ele está refletido de maneira apropriada nas demonstrações, conforme a estrutura conceitual aplicável.
+- **Representação formal (item 9):** solicitar à administração <mark style="background:#fff88f">(NBC TA 580)</mark> a representação de que todos os eventos subsequentes que exigem ajuste ou divulgação foram ajustados ou divulgados.
+
+> [!quote]- Texto literal: itens 6 a 8 (Resumo TEC, p. 1)
+> 6. O auditor independente deve executar procedimentos de auditoria desenhados para obter evidência de auditoria apropriada e suficiente de que todos os eventos ocorridos entre a data das demonstrações contábeis e a data do relatório do auditor independente que precisam ser ajustados ou divulgados nas demonstrações contábeis foram identificados. <span class="g-cond">Não se espera, contudo,</span> que o auditor execute procedimentos adicionais de auditoria para assuntos para os quais os procedimentos de auditoria anteriormente aplicados forneceram conclusões satisfatórias (ver item A6).
+>
+> 7. O auditor independente deve executar os procedimentos exigidos pelo item 6 de forma a cobrir o período entre a data das demonstrações contábeis e a data do seu relatório, <mark style="background:#fff88f">ou o mais próximo possível dessa data</mark>. O auditor independente deve levar em consideração a avaliação de risco pelo auditor para determinar a natureza e extensão desses procedimentos de auditoria, que devem incluir o seguinte (ver itens A7 e A8): (a) obtenção de entendimento dos procedimentos estabelecidos pela administração para assegurar que os eventos subsequentes são identificados; (b) indagação à administração e, quando apropriado, aos responsáveis pela governança sobre a ocorrência de eventos subsequentes que poderiam afetar as demonstrações contábeis (ver item A9); (c) leitura das atas, se houver, das reuniões dos proprietários (dos acionistas em sociedade anônima), da administração e dos responsáveis pela governança da entidade, realizadas após a data das demonstrações contábeis, e indagação sobre assuntos discutidos nas reuniões para as quais as atas ainda não estão disponíveis (ver item A10); (d) leitura das últimas demonstrações contábeis intermediárias da entidade, se houver.
+>
+> 8. Se, em decorrência dos procedimentos aplicados conforme exigido pelos itens 6 e 7, o auditor identificar eventos que requerem ajuste ou divulgação nas demonstrações contábeis, o auditor independente deve determinar se cada um desses eventos está refletido de maneira apropriada nas referidas demonstrações contábeis de acordo com a estrutura conceitual aplicável.
+
+> [!quote]- Texto literal: item 9 (Resumo TEC, p. 1)
+> 9. O auditor independente deve solicitar à administração e, quando apropriado, aos responsáveis pela governança, <mark style="background:#fff88f">uma representação formal</mark> de acordo com a NBC TA 580 – Representações Formais, de que todos os eventos subsequentes à data das demonstrações contábeis e que, segundo a estrutura de relatório financeiro aplicável, requerem ajuste ou divulgação, foram ajustados ou divulgados.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Evidência em Auditoria;]]: os procedimentos do item 7 (indagação, leitura de atas) são o mesmo vocabulário de evidência; o heading está sem conteúdo próprio ainda.
+> - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: o item 9 é a aplicação da NBC TA 580 aos eventos subsequentes; o heading ainda está vazio.
+
+**Entre o relatório e a divulgação (itens 10 a 13; A3, A13, A16, A17)** *(Resumo TEC, p. 1)*
+- **Sem obrigação (item 10):** o auditor <span class="g-cond">não tem obrigação</span> de executar procedimento após a data do relatório. Mas, se tomar conhecimento de fato que, conhecido na data do relatório, **poderia ter levado a alterar o relatório**, deve: (a) discutir com a administração e, se apropriado, com a governança; (b) determinar se as demonstrações precisam ser alteradas; (c) indagar como a administração pretende tratar o assunto.
+- **Administração altera (item 11):** o auditor aplica os procedimentos necessários, **estende os procedimentos dos itens 6 e 7 até a data do novo relatório** e fornece **novo relatório**, que <mark style="background:#fff88f">não pode ter data anterior à data de aprovação</mark> das demonstrações alteradas.
+- **Exceção, dupla data (item 12; A13):** se a lei não proíbe a administração de restringir a alteração aos efeitos do evento (e quem aprova pode restringir a aprovação), o auditor pode limitar os procedimentos a essa alteração e **altera o relatório** incluindo <mark style="background:#fff88f">data adicional restrita</mark> à alteração, com referência à nota explicativa. A data original **permanece inalterada**, porque diz quando o trabalho foi concluído.
+- **Administração não altera (item 13):** (a) se o relatório **ainda não foi fornecido** à entidade, o auditor o **modifica** conforme a NBC TA 705 e depois o fornece; (b) se **já foi fornecido**, notifica a administração e, <span class="g-cond">a menos que</span> todos os responsáveis pela governança façam parte dela, também a governança, para **não divulgarem** as demonstrações antes das alterações. Se forem divulgadas mesmo assim, o auditor toma medidas para procurar evitar o uso do relatório por terceiros.
+- **Cuidado jurídico (A16, A17):** o auditor pode ter obrigações legais adicionais mesmo após a notificação (no Brasil, é o caso das empresas de segmentos regulados). Se a administração divulgar apesar da notificação, ele avalia as medidas cabíveis conforme seus direitos e obrigações legais e pode buscar assessoria legal.
+
+> [!quote]- Texto literal: itens 10 a 13 (Resumo TEC, p. 1)
+> 10. O auditor independente <span class="g-cond">não tem obrigação</span> de executar nenhum procedimento de auditoria em relação às demonstrações contábeis após a data do seu relatório. Entretanto, se, após a data do seu relatório, mas antes da data de divulgação das demonstrações contábeis, o auditor tomar conhecimento de fato que, se fosse do seu conhecimento na data do relatório, <mark style="background:#fff88f">poderia ter levado o auditor a alterar seu relatório</mark>, ele deve (ver item A11): (a) discutir o assunto com a administração e, quando apropriado, com os responsáveis pela governança; (b) determinar se as demonstrações contábeis precisam ser alteradas e, caso afirmativo; (c) indagar como a administração pretende tratar o assunto nas demonstrações contábeis.
+>
+> 11. Caso a administração altere as demonstrações contábeis, o auditor independente deve: (a) aplicar os procedimentos de auditoria necessários nas circunstâncias da alteração; (b) exceto se as circunstâncias no item12 forem aplicáveis: (i) estender os procedimentos de auditoria mencionados nos itens 6 e 7 até a data do novo relatório do auditor independente; e (ii) fornecer novo relatório de auditoria sobre as demonstrações contábeis alteradas. O novo relatório do auditor independente <mark style="background:#fff88f">não deve ter data anterior à data de aprovação</mark> das demonstrações contábeis alteradas.
+>
+> 12. Se a legislação não proíbe a administração de restringir a alteração das demonstrações contábeis aos efeitos do evento ou eventos subsequentes que causaram essa alteração e em que os responsáveis pela aprovação das demonstrações contábeis não estão proibidos de restringir a aprovação a essa alteração, o auditor pode limitar os procedimentos de auditoria aos eventos subsequentes exigidos no item 11(b)(i) a essa alteração. Nesses casos, o auditor independente deve alterar o relatório para incluir <mark style="background:#fff88f">data adicional restrita a essa alteração</mark> que indique que os procedimentos do auditor independente sobre os eventos subsequentes estão restritos unicamente às alterações das demonstrações contábeis descritas na respectiva nota explicativa (ver item A12).
+>
+> 13. Pode ser que não haja exigência da legislação ou, regulamentação para que a administração reapresente demonstrações contábeis e, portanto, o auditor não precisa fornecer novo relatório de auditoria ou alterar o relatório. Entretanto, se a administração não alterar as demonstrações contábeis nas circunstâncias em que o auditor considerar necessário (ver itens A13 e A14): (a) se o relatório do auditor independente ainda não tiver sido fornecido à entidade, o auditor independente deve modificá-lo conforme exigido pela NBC TA 705 – Modificações na Opinião do Auditor Independente, e depois fornecê-lo; ou (b) se o relatório do auditor independente já tiver sido fornecido à entidade, o auditor independente deve notificar a administração e, <span class="g-cond">a menos que</span> todos os responsáveis pela governança façam parte da administração da entidade, os responsáveis pela governança, para que não divulguem as demonstrações contábeis para terceiros antes de serem feitas as alterações necessárias. Se mesmo assim, as demonstrações contábeis forem divulgadas posteriormente sem as modificações necessárias, o auditor independente deve tomar medidas para procurar evitar o uso por terceiros daquele relatório de auditoria (ver itens A15 e A16).
+
+> [!quote]- Texto literal: A13 e A16–A17 (Resumo TEC, p. 1)
+> A13. Quando, nas circunstâncias descritas no item 12, o auditor independente alterar seu relatório para incluir data adicional restrita a essa alteração, a data do relatório do auditor independente sobre as demonstrações contábeis anterior à alteração subsequente feita pela administração <mark style="background:#fff88f">permanece inalterada</mark>, pois essa data informa ao leitor quando o trabalho de auditoria para essas demonstrações contábeis foi concluído. Entretanto, é incluída data adicional no relatório do auditor independente para informar os usuários que os procedimentos do auditor independente posteriores àquela data restringiram-se à alteração subsequente das demonstrações contábeis. Abaixo, segue exemplo desse tipo de data adicional: (Data do relatório do auditor independente), exceto para a Nota Y, que é de (data da conclusão dos procedimentos de auditoria restritos à alteração descrita na Nota Y).
+>
+> A16. O auditor independente pode ter que cumprir com obrigações legais adicionais mesmo no caso de o auditor independente ter notificado a administração para não divulgar as demonstrações contábeis e de a administração ter concordado com essa solicitação. No Brasil, este é o caso para empresas com atuação em segmentos regulados.
+>
+> A17. Caso a administração tenha divulgado as demonstrações contábeis apesar da notificação do auditor independente para não divulgar as demonstrações contábeis para terceiros, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
+
+> [!tip]- Lupa: dupla data e os dois caminhos entre o relatório e a divulgação
+> **A ideia em uma frase:** a data do relatório diz até quando o auditor trabalhou; quando só uma nota é alterada depois, a dupla data mantém a data original e acrescenta uma segunda, restrita àquela alteração, para o leitor saber até onde foi o trabalho novo.
+>
+> **Passo a passo:**
+> 1. O auditor toma conhecimento, depois da data do relatório, de um fato que poderia ter mudado o relatório (item 10). Ele discute, determina e indaga; **não** sai refazendo toda a auditoria.
+> 2. **A administração altera as demonstrações?** Se **sim**: o auditor aplica procedimentos para a alteração e emite novo relatório, com procedimentos estendidos até a data dele e data não anterior à aprovação (item 11), ou, na hipótese do item 12, altera o relatório com dupla data.
+> 3. Se **não** altera e o auditor entende que deveria: relatório ainda não entregue → modifica a opinião (NBC TA 705); já entregue → notifica para não divulgarem e, se divulgarem, age para evitar o uso por terceiros (item 13).
+> 4. *Exemplo ilustrativo (sem lastro):* relatório datado de 9 de março; em 15 de março a administração altera só a Nota 12 e o auditor limita os procedimentos a ela. O relatório passa a ter a forma que o A13 indica: "9 de março, exceto para a Nota 12, que é de 15 de março".
+>
+> **O erro clássico:** (i) achar que, se a administração altera, o auditor fica **dispensado** de procedimentos (a questão do `ERRO AUDITORIA` dava isso como errado: ele aplica os procedimentos necessários); (ii) substituir a data original pela nova na dupla data (a original **permanece**); (iii) confundir "não tem obrigação de executar procedimentos" com "não precisa fazer nada" (item 10: discutir, determinar e indagar continuam).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a NBC TA 705 (linha 507) é a norma do relatório "modificado" a que o item 13(a) manda recorrer; o parágrafo de ênfase (NBC TA 706, linha 642) aparece de novo no item 16, adiante.
+> - [[ERRO AUDITORIA]]: a entrada do bloco CEBRASPE que dá como **incorreto** o item "a empresa altera as demonstrações, então o auditor não precisa mais aplicar procedimentos".
+
+**Após a divulgação (itens 14 a 17; A18, A20)** *(Resumo TEC, p. 1)*
+- **Sem obrigação (item 14):** depois da divulgação o auditor <span class="g-cond">não tem obrigação</span> de executar procedimento nas demonstrações. Se tomar conhecimento de fato que poderia ter levado a alterar o relatório, faz o mesmo que antes da divulgação: discute com a administração (e governança), determina se as demonstrações precisam ser alteradas e indaga como serão tratadas.
+- **Administração altera (item 15):** (a) aplica os procedimentos necessários; (b) **revisa as providências** da administração para informar todos os que receberam as demonstrações com o relatório; (c) estende os procedimentos dos itens 6 e 7 até a data do novo relatório e <mark style="background:#fff88f">data o novo relatório depois da aprovação das demonstrações reapresentadas</mark>, fornecendo novo relatório; (d) no caso do item 12, apenas altera o relatório.
+- **Parágrafo de Ênfase (item 16):** o relatório novo ou reemitido inclui <mark style="background:#fff88f">Parágrafo de Ênfase</mark> com referência à nota explicativa que esclarece a razão da alteração das demonstrações e do relatório anteriores.
+- **Administração não age (item 17):** o auditor **notifica** a administração (e a governança, salvo se todos fazem parte da administração) de que procurará **evitar o uso** do relatório por terceiros no futuro; se mesmo assim nada for feito, toma as medidas apropriadas para tentar evitar o uso (A20: avalia as medidas conforme seus direitos e obrigações legais e pode buscar assessoria legal).
+- **Outras informações (A11, A18):** nas duas janelas posteriores ao relatório, <span class="g-cond">embora não haja</span> obrigação de procedimentos sobre as demonstrações, a **NBC TA 720** traz requisitos sobre outras informações obtidas após a data do relatório.
+
+> [!quote]- Texto literal: itens 14 a 17 (Resumo TEC, p. 1)
+> 14. Após a divulgação das demonstrações contábeis, o auditor independente <span class="g-cond">não tem obrigação</span> de executar nenhum procedimento de auditoria em relação às demonstrações contábeis. Entretanto, se, após a divulgação das demonstrações contábeis, o auditor independente tomar conhecimento de fato que, se fosse do seu conhecimento na data do relatório do auditor independente, poderia tê-lo levado a alterar seu relatório, o auditor independente deve: (a) discutir o assunto com a administração e, quando apropriado, com os responsáveis pela governança; (b) determinar se as demonstrações contábeis precisam ser alteradas e, caso afirmativo; (c) indagar como a administração pretende tratar do assunto nas demonstrações contábeis.
+>
+> 15. Caso a administração altere as demonstrações contábeis, o auditor independente deve (ver item A17): (a) aplicar os procedimentos de auditoria necessários nas circunstâncias das alterações; (b) revisar as providências tomadas pela administração para garantir que todos os que receberam as demonstrações contábeis juntamente com o respectivo relatório do auditor independente sejam informados da situação; (c) exceto se as circunstâncias no item 12 forem aplicáveis: (i) estender os procedimentos de auditoria mencionados nos itens 6 e 7 até a data do novo relatório do auditor independente e <mark style="background:#fff88f">datar o novo relatório com data posterior à data de aprovação</mark> das demonstrações contábeis reapresentadas; e (ii) fornecer novo relatório do auditor independente sobre as demonstrações contábeis reapresentadas; (d) no caso em que as circunstâncias no item 12 se aplicam, alterar o relatório do auditor independente.
+>
+> 16. O auditor independente deve incluir no seu relatório, novo ou reemitido, <mark style="background:#fff88f">Parágrafo de Ênfase</mark> com referência à nota explicativa que esclarece mais detalhadamente a razão da alteração das demonstrações contábeis emitidas anteriormente e do relatório anterior fornecido pelo auditor independente.
+>
+> 17. Caso a administração não tome as providências necessárias para garantir que todos os que receberam as demonstrações contábeis emitidas anteriormente sejam informados da situação e não altere as demonstrações contábeis nas circunstâncias em que o auditor considere necessário, o auditor independente <mark style="background:#fff88f">deve notificar a administração</mark> e, a menos que todos os responsáveis pela governança façam parte da administração da entidade, os responsáveis pela governança (NBC TA 260, item 13), de que o auditor independente procurará evitar o uso por terceiros daquele relatório no futuro. Se, apesar dessa notificação, a administração ou os responsáveis pela governança não tomarem as referidas providências necessárias, o auditor independente deve tomar as medidas apropriadas para tentar evitar o uso por terceiros daquele relatório de auditoria (ver item A18).
+
+> [!quote]- Texto literal: A11, A18 e A20 (Resumo TEC, p. 1)
+> A11. Embora o auditor não tenha nenhuma obrigação de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis após a data do seu relatório, mas antes da data de divulgação das demonstrações contábeis, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do seu relatório, que podem incluir outras informações obtidas após a data do relatório do auditor, mas antes da data de divulgação das demonstrações contábeis. [Incluído pela NBC TA 560 (R1)]
+>
+> A18. As obrigações do auditor em relação a outras informações recebidas após a data do relatório do auditor são tratadas pela NBC TA 720. Embora o auditor não tenha nenhuma obrigação de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis após a divulgação das demonstrações contábeis, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do relatório do auditor. [Incluído pela NBC TA 560 (R1)]
+>
+> A20. Caso o auditor independente acredite que a administração, ou os responsáveis pela governança, não tomaram as medidas necessárias para evitar o uso indevido do relatório do auditor independente sobre as demonstrações contábeis divulgadas anteriormente pela entidade apesar da notificação prévia do auditor independente de que ele tomará medidas para tentar evitar esse uso indevido, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
+
+> [!tip]- Lupa: as três janelas e o que o auditor faz em cada uma
+> **A ideia em uma frase:** a banca descreve um caso concreto e pergunta a atitude do auditor; a resposta depende só de **quando** o fato surgiu em relação a duas datas, a do relatório e a de divulgação.
+>
+> | Janela | Procedimentos | Se o fato mudaria o relatório | Se a administração altera | Se não altera |
+> | --- | --- | --- | --- | --- |
+> | Entre a data das demonstrações e a data do relatório | **Deve** executar (itens 6 e 7) e pedir **representação formal** (item 9) | Eventos que exigem ajuste ou divulgação: verificar se estão refletidos (item 8) | n/a (o relatório ainda não saiu) | n/a |
+> | Entre o relatório e a divulgação | **Sem obrigação** (item 10) | Discutir, determinar, indagar (item 10) | Procedimentos + novo relatório (data não anterior à aprovação) ou dupla data (itens 11 e 12) | Relatório não entregue: modifica (NBC TA 705). Já entregue: notifica para não divulgarem (item 13) |
+> | Após a divulgação | **Sem obrigação** (item 14) | Discutir, determinar, indagar (item 14) | Procedimentos, revisar a comunicação aos destinatários, novo relatório datado depois da aprovação, **Parágrafo de Ênfase** (itens 15 e 16) | Notificar que procurará evitar o uso e, se nada for feito, tomar medidas (item 17) |
+>
+> **O erro clássico:** (i) dar como definição de evento subsequente "o que ocorre após o encerramento **e a publicação**" (o item do `ERRO AUDITORIA` dado como errado): a definição vai da data das demonstrações até a data do relatório **e** inclui fatos que chegam ao conhecimento do auditor depois dela; (ii) trocar as janelas: a obrigação de executar procedimentos existe **só até a data do relatório**; (iii) esquecer que, depois da divulgação, o novo relatório também leva **Parágrafo de Ênfase** (item 16).
+
+> [!info]- Ponte
+> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q151]]: a IBAM cobrou a janela entre a data-base e a conclusão (avaliar a natureza do evento, ver se revela condição já existente e se exige ajuste ou divulgação).
+> - [[ERRO AUDITORIA]]: o item do bloco CEBRASPE sobre a definição de evento subsequente (marcado errado).
+> - [[P2 - Contabilidade Avançada e de Custos#- Eventos Subsequentes (CPC 24)]]: o lado contábil do mesmo assunto (CPC 24: eventos subsequentes); o heading ainda está sem conteúdo.
 
 # Bloco D:
 
@@ -1475,6 +1614,37 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - [ ] status [dom:: 0] [peso:: 2]
 ## - Controle Interno da Entidade Auditada;
 - [ ] status [dom:: 0] [peso:: 2]
+
+**Deficiência significativa de controle interno** (NBC TA 265; captura 06/10, comentário do TEC na #2893655) — é a deficiência, ou combinação de deficiências, que, no julgamento profissional do auditor, é de importância suficiente para <mark style="background:#fff88f">merecer a atenção dos responsáveis pela governança</mark>. A importância depende da probabilidade e da possível magnitude da distorção, e não só de ela ter ocorrido (A5): <span class="g-cond">mesmo que</span> o auditor não tenha identificado distorções na auditoria, pode haver deficiência significativa.
+
+**Indicadores (A7)**, entre os que o comentário traz: <mark style="background:#fff88f">incapacidade da administração de supervisionar a elaboração das demonstrações</mark>; distorção detectada pelos procedimentos do auditor que o controle interno não preveniu, ou não detectou e corrigiu; reapresentação de demonstrações emitidas anteriormente para corrigir distorção relevante devido a erro ou fraude.
+
+⚠️ Na #2893655 (FGV, ALEP 2024) os três itens eram indicadores (gabarito E). Marquei "I e II" nas duas vezes (29/09 e 06/10), deixando de fora a reapresentação.
+
+> [!quote]- Texto literal: NBC TA 265, definição, A5 e A7 (comentário do TEC, #2893655)
+> Deficiência significativa de controle interno é a deficiência ou a combinação de deficiências de controle interno que, no julgamento profissional do auditor, é de importância suficiente para merecer a atenção dos responsáveis pela governança (ver item A5).
+>
+> A5. A importância de uma deficiência ou de uma combinação de deficiências de controle interno não depende somente se a distorção realmente ocorreu, mas, também, da probabilidade de que a distorção poderia ocorrer e a possível magnitude da distorção. Portanto, podem existir deficiências significativas mesmo que o auditor não tenha identificado distorções durante a auditoria.
+>
+> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
+> (...)
+> - evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis;
+> - distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
+> - reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> (...)
+
+> [!warning]- Pendência: lista do A7 incompleta
+> O comentário do TEC reproduz só 3 dos indicadores do A7 (os "(...)" marcam o corte). Conferir a lista completa no texto do CFC.
+
+> [!tip]- Lupa: o que torna uma deficiência "significativa"
+> **A ideia em uma frase:** o critério é o risco de distorção (probabilidade e magnitude), por isso os indicadores do A7 misturam falha de supervisão, distorção que o controle deixou passar e reapresentação de demonstrações, e não só erros já encontrados.
+> **Passo a passo (da #2893655):** (I) administração incapaz de supervisionar a elaboração das demonstrações → indicador; (II) distorção que os procedimentos do auditor acharam e o controle não preveniu nem corrigiu → indicador; (III) reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude → indicador. Os três valem, gabarito E.
+> **O erro clássico:** deixar de fora o item III por parecer consequência de um erro passado, e não sintoma de controle fraco. Foi o item que cortei duas vezes.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
+> - [[ERRO AUDITORIA]]: a #2893655 está na entrada de 29/09 e foi errada de novo em 06/10.
+
 ## - Contingências e Estimativas Contábeis;
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1512,6 +1682,44 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 ## - Continuidade Normal das Atividades da Entidade;
 - [ ] status [dom:: 0] [peso:: 2]
+
+**Eventos ou condições que levantam dúvida significativa sobre a continuidade** (NBC TA 570; captura 06/10, comentário do TEC na #1806342) — nos procedimentos de avaliação de risco, o auditor verifica se existem eventos ou condições que, <span class="g-cond">individual ou coletivamente</span>, possam levantar <mark style="background:#fff88f">dúvida significativa quanto à capacidade de continuidade operacional</mark>. A lista tem dois grupos: **financeiros** e **operacionais**.
+
+⚠️ A FGV (#1806342) pediu a condição **operacional**: a única operacional entre as alternativas era "intenções da administração de liquidar a entidade". "Retirada de suporte financeiro por credores", "fluxos de caixa operacionais negativos", "mudança nas condições de pagamento a fornecedores, de a prazo para à vista" e "incapacidade de obter financiamento para novos produtos essenciais" são todos **financeiros**, ainda que alguns tenham "operacional" ou "fornecedores" na frase.
+
+> [!quote]- Texto literal: NBC TA 570, eventos ou condições (comentário do TEC, #1806342)
+> **Financeiro**
+> - patrimônio líquido negativo ou capital circulante líquido negativo;
+> - empréstimos com prazo fixo, próximos do vencimento, sem previsões realistas de renovação ou liquidação; ou utilização excessiva de empréstimos de curto prazo para financiar ativos de longo prazo;
+> - indicativos de retirada de suporte financeiro por credores;
+> - fluxos de caixa operacionais negativos indicados por demonstrações contábeis históricas ou prospectivas;
+> - principais índices financeiros adversos;
+> - prejuízos operacionais significativos ou deterioração significativa do valor dos ativos usados para gerar fluxos de caixa;
+> - atraso ou suspensão de dividendos;
+> - incapacidade de pagar credores nas datas de vencimento;
+> - incapacidade de cumprir com os termos contratuais de empréstimo;
+> - mudança nas condições de pagamento a fornecedores, de a prazo para pagamento à vista;
+> - incapacidade de obter financiamento para o desenvolvimento de novos produtos essenciais ou outros investimentos essenciais.
+>
+> **Operacional**
+> - intenções da administração de liquidar a entidade ou cessar as operações;
+> - perda de pessoal-chave da administração sem reposição;
+> - perda de mercado importante, clientes importantes, franquia, licença, ou principais fornecedores;
+> - dificuldades trabalhistas;
+> - escassez de suprimentos importantes;
+> - surgimento de concorrente altamente competitivo
+
+> [!warning]- Pendência: lista possivelmente incompleta
+> O comentário do TEC não traz o número do item da NBC TA 570 e termina a lista operacional sem indicar se há mais itens. Conferir no texto do CFC antes de tratar a lista como fechada.
+
+> [!tip]- Lupa: financeiro × operacional na NBC TA 570
+> **A ideia em uma frase:** a norma separa as condições pelo que elas descrevem, dinheiro e crédito de um lado, o negócio em si do outro, e a banca pergunta a que grupo um item pertence.
+> **Passo a passo:** (1) leia o item e pergunte se ele fala de caixa, dívida, credor, índice ou financiamento (financeiro) ou de decisão da administração, pessoas-chave, mercado, fornecedor, suprimento, mão de obra e concorrente (operacional); (2) o item que mistura os dois vocabulários vai pelo assunto principal: "mudança nas condições de pagamento a fornecedores" fala de pagamento, logo financeiro, apesar de citar fornecedor. Esse critério de leitura é meu, a norma só traz as listas.
+> **O erro clássico:** caiu a mesma questão em 29/09 (marquei "incapacidade de obter financiamento") e em 06/10 (marquei "retirada de suporte financeiro por credores"): nas duas vezes escolhi um item financeiro numa pergunta que pedia o operacional.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório do auditor traz a seção de continuidade operacional "quando aplicável" (NBC TA 570, itens 21 a 23, citados no item 29 da NBC TA 700).
+> - [[ERRO AUDITORIA]]: a #1806342 está na entrada de 29/09 e foi errada de novo em 06/10 (ponto cego "Listas de norma que a banca cobra ao pé da letra").
 ## - Utilização do Trabalho de Outros Profissionais.
 - [ ] status [dom:: 0] [peso:: 2]
 

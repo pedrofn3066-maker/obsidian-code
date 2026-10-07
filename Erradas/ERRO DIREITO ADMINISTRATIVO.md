@@ -322,7 +322,7 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > >
 > > > Por que as outras erram:
 > > > **(B)** não há vedação à aplicação conjunta de princípios — eles se combinam e, havendo tensão, ponderam-se no caso concreto; também não existe uma ordem axiológica "universal, exclusiva e singular" no Direito Administrativo.
-> > > **(C)** não há precedência abstrata de um princípio sobre outro; legalidade (reserva legal) e igualdade convivem, sem que um "se sobreponha" ao outro.
+> > > **(C)** não há precedência abstrata de um princípio sobre outro; legalidade e igualdade convivem, sem que um "se sobreponha" ao outro. E reserva legal não é sinônimo de legalidade: é o recorte dela (lei em sentido estrito, em matéria reservada pela CF), enquanto a legalidade abrange a lei em sentido amplo (Novelino; [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]).
 > > > **(D)** "vulnerabilidade" é princípio do direito do consumidor (CDC, art. 4º, I), não faz parte da moralidade; e o Estado não é "sempre a parte mais fraca" — a Administração atua com prerrogativas (supremacia do interesse público).
 > > > **(E)** eficiência é desempenho e melhor resultado no uso dos recursos (EC 19/1998); agir conforme a lei e as normas de conduta é legalidade/integridade, e eficiência não serve para "hierarquizar" atos.
 > >
