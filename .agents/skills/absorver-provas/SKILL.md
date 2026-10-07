@@ -1,8 +1,7 @@
 ---
-description: Absorve uma prova antiga: resolve cada questão (cofre primeiro, fonte oficial se preciso), grava a prova resolvida em Questoes/Provas com link para os headings e, por último, marca as matérias e cruza as erradas
-argument-hint: <prova.pdf> [gabarito.pdf] | --erradas [matéria] | --recorrencia
+name: absorver-provas
+description: "Absorve uma prova antiga: resolve cada questão (cofre primeiro, fonte oficial se preciso), grava a prova resolvida em Questoes/Provas com link para os headings e, por último, marca as matérias e cruza as erradas"
 ---
-
 Absorva a prova `$ARGUMENTS`: extraia as questões, **resolva cada uma**, cruze com o que o cofre já ensina e **proponha** o que gravar. **Nada é escrito em `Questoes/Provas/`, `MATERIAS/`, `Erradas/` nem `LTM ISS SANTOS/` antes do Pedro aprovar a tabela do Passo 4.**
 
 Os modos, pelo argumento:

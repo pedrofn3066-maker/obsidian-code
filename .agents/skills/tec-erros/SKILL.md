@@ -1,7 +1,7 @@
 ---
+name: tec-erros
 description: Lê o JSON de questões erradas do TEC (extraído pelo bookmarklet ou por PY/tec-erradas.py) e registra cada erro em Erradas/ERRO <matéria>.md, no mesmo formato rico que o /tirar-duvida usa em "💭 Dúvidas respondidas"
 ---
-
 Transforma o JSON de questões erradas (enunciado, alternativas, gabarito, comentário) em entradas na seção `## 💭 Dúvidas respondidas` de `Erradas/ERRO <matéria>.md` — **mesmo layout, formatação e regras do `/tirar-duvida`** (veja `.claude/skills/tirar-duvida/SKILL.md`, seção "Layout"). Não é um formato novo: é o mesmo, alimentado por um JSON em vez de dúvida colada.
 
 ## Passo 0 — achar o JSON

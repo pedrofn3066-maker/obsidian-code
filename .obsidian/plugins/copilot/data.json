@@ -31,7 +31,7 @@
   "defaultConversationTag": "copilot-conversation",
   "autosaveChat": true,
   "autoAddActiveContentToContext": true,
-  "defaultOpenArea": "view",
+  "defaultOpenArea": "editor",
   "defaultSendShortcut": "enter",
   "customPromptsFolder": "copilot/copilot-custom-prompts",
   "qaExclusions": "copilot",

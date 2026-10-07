@@ -1,7 +1,7 @@
 ---
+name: importar-tec
 description: Importa um export .xlsx de Desempenho do TecConcursos e cria as notas de caderno do dia em Questoes/Diario
 ---
-
 Transforme um export "Desempenho" do TecConcursos numa nota por matéria em `Questoes/Diario/`.
 
 ## Passo 0 — ler a planilha pelo script, nunca a olho

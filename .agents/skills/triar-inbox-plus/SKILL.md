@@ -1,6 +1,8 @@
 ---
-description: Lê Questoes/Capturas.md, distribui cada captura para a nota certa (complementando o que a nota já tem, sem duplicar), com pontes pro resto do cofre, texto literal onde a banca cobra literalidade e lupa didática nos tópicos difíceis, e limpa a nota
+name: triar-inbox-plus
+description: Versão plus do triar-inbox para capturas de texto maiores (lei seca extensa) — distribui complementando o que a nota já tem, com pontes, texto literal e lupa nos tópicos difíceis, limpa e aplica grifos semânticos (prazos/condições/competências/números)
 ---
+Use este comando (e não o `/triar-inbox` normal) quando a captura for um texto maior — trechos longos de lei seca, artigos com muitos incisos/parágrafos — onde vale a pena marcar semanticamente o que a banca costuma trocar. Pra capturas curtas, use `/triar-inbox`.
 
 Trie as capturas rápidas acumuladas em `Questoes/Capturas.md` e mova cada uma para onde ela pertence.
 
@@ -68,6 +70,28 @@ Cada grupo entra na nota nesta ordem, e só com os recursos que a etapa anterior
 3. **Lupa:** callout recolhido `> [!tip]- Lupa: <tema>` com três partes, nesta ordem: **a ideia em uma frase** (o que a regra protege ou resolve) → **o passo a passo** com um exemplo (da captura; se for seu, `exemplo ilustrativo (sem lastro)`) → **o erro clássico** (como a banca troca o termo ou inverte a regra). Linguagem de quem explica a um colega: direta, sem "Galera, atenção...".
 4. **Ponte:** uma linha `> [!info]- Ponte` com os `[[links]]` e o que cada um acrescenta ("mesma regra no CPC 27 privado", "a Súm. X da nota testa isto", "errou em 17/09"). Confira cada link com `achar-heading.py` antes de gravar.
 
+## Grifos semânticos (análise obrigatória antes de salvar)
+
+Com o texto já no registro da nota (depois do `voz-autoral`), releia o trecho que vai entrar e marque quatro tipos de dado com `<span class="g-…">`. É o que a banca troca na alternativa errada. As cores vêm de `.obsidian/snippets/grifos.css`: fundo pastel + traço próprio por categoria, diferente do `<mark>` manual. O Pedro esconde cada categoria em *Style Settings → Grifos da triagem*.
+
+| Classe | Categoria | Traço | O que grifar | Exemplo (LC 227/26, art. 16) |
+| --- | --- | --- | --- | --- |
+| `g-prazo` | prazos | contínuo | a duração ou o termo, com a unidade | `<span class="g-prazo">2 (dois) anos</span>`, `<span class="g-prazo">12 (doze) meses</span>` |
+| `g-cond` | condições/ressalvas | tracejado | só a palavra-gatilho que proíbe, excepciona, restringe ou condiciona (vedado, ressalvado, somente, salvo, exceto, desde que) | `<span class="g-cond">É vedada</span>`, `<span class="g-cond">ressalvada</span>`, `<span class="g-cond">somente</span>` |
+| `g-comp` | competências | pontilhado | ente, órgão ou colegiado, toda vez que aparece | `<span class="g-comp">Conselho Superior do CGIBS</span>`, `<span class="g-comp">Distrito Federal</span>` |
+| `g-num` | números | duplo | valor que a banca pode trocar: alíquota, percentual, limite, valor, fração, quórum | `<span class="g-num">maioria absoluta</span>`, `<span class="g-num">18%</span>` |
+
+- **Um trecho, uma categoria; nunca grifo dentro de grifo.** Número que mede tempo é `g-prazo` ("2 (dois) anos"), não `g-num`.
+- **Grife a expressão mínima**: `ressalvada`, não "ressalvada a hipótese de a eleição anterior…". O olho bate no gatilho e lê o resto da frase.
+- **Não é número:** numeração de artigo, inciso, parágrafo ou lei (`art. 9º`, `incisos I e II do § 2º`, `Lei 7.014/96`).
+- **Não é competência:** remissão a norma (`desta Lei Complementar`) nem cargo interno do órgão (`o Presidente e os Vice-Presidentes`). Espécie normativa só entra quando é reserva: `mediante <span class="g-comp">lei complementar</span>`.
+- **Nunca atravesse linha** (o `grifos.py` recusa) e nunca grife heading, tracker `- [ ] status`, frontmatter, wikilink `[[…]]` ou bloco de código.
+- **Dentro de `<mark>` e de negrito pode**: o span vai por dentro, `**<span class="g-num">18%</span>**`. Dentro do `<mark>` o grifo perde o fundo e fica só com o sublinhado.
+- **Grifo não mexe no lastro**: só envolve texto que já está lá, sem reescrever nem acrescentar.
+- **Grifo só no lastro e no texto literal.** Lupa e ponte são suas, não têm o que a banca troque: sem span.
+- **Escopo: só o texto que esta triagem está colando.** Não grife conteúdo antigo da nota. Isso altera linhas existentes, e a checagem do `comm` abaixo vai acusar.
+- Se metade do parágrafo ficou colorida, o grifo parou de apontar. Corte até sobrar o que distingue a alternativa certa da errada.
+
 ## Depois de mover
 
 1. Apague de `Capturas.md` as linhas movidas. Deixe a seção `## Capturas` vazia se tudo saiu — não apague o cabeçalho nem o texto explicativo da nota.
@@ -79,8 +103,19 @@ Cada grupo entra na nota nesta ordem, e só com os recursos que a etapa anterior
    comm -23 /tmp/r.txt /tmp/a.txt
    ```
    Isso deve mostrar só linha vazia, ou só o que você removeu de propósito (ex.: uma linha normalizada por NBSP). Qualquer outra coisa ali é conteúdo perdido — pare e investigue antes de seguir.
-4. **Auditoria de lastro e pontes.** Releia o que você escreveu: todo fato fora de lupa e ponte tem de estar na captura; o que falhar sai ou vira `> [!warning]-`. Todo `[[link]]` de ponte tem de resolver (`achar-heading.py`).
-5. Relate em tabela: o que era a captura, nota e heading, peso VINTEUM · `dom`, **ação (novo / complementa / já existe)**, **recurso (texto literal / lupa / —)** e **ponte** (heading real). As lupas ficam em coluna própria para o Pedro poder vetar.
-6. **Plano do dia atualizado.** Rode `python3 PY/plano-dia.py --texto` e mostre ao Pedro só os slots de hoje, apontando os tópicos que esta triagem mudou de seção (ex.: saiu de Ler e foi para Fazer questões). Se a matéria tocada não está na grade de hoje, rode `python3 PY/plano-dia.py --diag "<matéria>"` e diga em uma linha em que seção os tópicos triados caíram. Critérios em `Questoes/Paineis/Plano do dia.md`.
+4. **Valide os grifos** de cada nota tocada:
+   ```
+   python3 PY/grifos.py "MATERIAS/<nota>.md"
+   ```
+   Tem que sair sem nenhuma linha `!` (código 0). Os `!` apontam classe errada (`g-prazos`), span não fechado na mesma linha, grifo dentro de grifo ou grifo vazio. Pra reler o texto que entrou sem os spans e conferir que é palavra por palavra o da captura:
+   ```
+   git show HEAD:"MATERIAS/<nota>.md" | python3 PY/grifos.py --limpo - > "$TMPDIR/antes.md"
+   python3 PY/grifos.py --limpo "MATERIAS/<nota>.md" > "$TMPDIR/depois.md"
+   diff "$TMPDIR/antes.md" "$TMPDIR/depois.md"
+   ```
+   O `diff` só pode ter linhas `>` (o que entrou). Linha `<` é texto antigo alterado.
+5. **Auditoria de lastro e pontes.** Releia o que você escreveu: todo fato fora de lupa e ponte tem de estar na captura; o que falhar sai ou vira `> [!warning]-`. Todo `[[link]]` de ponte tem de resolver (`achar-heading.py`).
+6. Relate em tabela: o que era a captura, nota e heading, peso VINTEUM · `dom`, **ação (novo / complementa / já existe)**, **recurso (texto literal / lupa / —)**, **ponte** (heading real) e a contagem de grifos por categoria que o `grifos.py` mostrou. As lupas ficam em coluna própria para o Pedro poder vetar.
+7. **Plano do dia atualizado.** Rode `python3 PY/plano-dia.py --texto` e mostre ao Pedro só os slots de hoje, apontando os tópicos que esta triagem mudou de seção (ex.: saiu de Ler e foi para Fazer questões). Se a matéria tocada não está na grade de hoje, rode `python3 PY/plano-dia.py --diag "<matéria>"` e diga em uma linha em que seção os tópicos triados caíram. Critérios em `Questoes/Paineis/Plano do dia.md`.
 
 Não commite sem o Pedro pedir.

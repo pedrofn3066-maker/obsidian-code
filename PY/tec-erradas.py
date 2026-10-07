@@ -20,6 +20,7 @@ começar a devolver 401/403, repita os passos acima.
 
 Uso:
     python3 PY/tec-erradas.py <idCaderno> [<idCaderno> ...]
+    python3 PY/tec-erradas.py --todas [--de N] [--ate M] <idCaderno>   # caderno inteiro (ou faixa), não só as erradas
 
 O que o script NÃO faz de propósito: não escreve nota nenhuma no vault, não
 decide matéria/bloco, e não manda atualizarCronometro=true (pra não sujar
@@ -201,15 +202,91 @@ def processar_caderno(s, id_caderno):
     }
 
 
+def processar_caderno_completo(s, id_caderno, de=1, ate=None):
+    """Modo --todas: devolve TODAS as questões do caderno (certas, erradas,
+    em branco, anuladas), com todas as alternativas e o comentário dividido
+    por alternativa. `tem_gabarito`/`tem_comentario` dizem se a API entregou
+    esses campos — útil pra saber se um caderno ainda não resolvido já expõe
+    o gabarito."""
+    resumo = buscar_resumo(s, id_caderno)
+    total = resumo["numeroTotalQuestoes"]
+    questoes = []
+    for n in range(max(1, de), min(total, ate or total) + 1):
+        q = buscar_questao(s, id_caderno, n)
+        time.sleep(PAUSA)
+        marcada_n = q.get("alternativaSelecionada")
+        correta_n = q.get("numeroAlternativaCorreta")
+        if q.get("anulada"):
+            status = "anulada"
+        elif not marcada_n:
+            status = "sem_resposta"
+        elif q.get("correcaoQuestao"):
+            status = "acertou"
+        else:
+            status = "errou"
+
+        item = {
+            "numero": n,
+            "idQuestao": q.get("idQuestao"),
+            "status": status,
+            "materia": q.get("nomeMateria"),
+            "assunto": q.get("nomeAssunto"),
+            "banca": q.get("bancaSigla"),
+            "orgao": q.get("orgaoNome"),
+            "ano": q.get("concursoAno"),
+            "enunciado": limpar_html(q.get("enunciado")),
+            "alternativas": {
+                LETRAS[i].upper(): limpar_html(a)
+                for i, a in enumerate(q.get("alternativas", [])[:len(LETRAS)])
+            },
+            "marcada": LETRAS[marcada_n - 1].upper()
+            if marcada_n and marcada_n <= len(LETRAS) else None,
+            "correta": LETRAS[correta_n - 1].upper()
+            if correta_n and correta_n <= len(LETRAS) else None,
+            "tem_gabarito": bool(correta_n),
+        }
+        html_comentario = buscar_comentario(s, q["idQuestao"]) if q.get("idQuestao") else None
+        time.sleep(PAUSA)
+        item["tem_comentario"] = bool(html_comentario)
+        if html_comentario:
+            item["comentario_por_alternativa"] = {
+                k.upper(): v
+                for k, v in dividir_comentario_por_alternativa(html_comentario).items()
+            }
+            item["comentario"] = limpar_html(html_comentario)
+        questoes.append(item)
+
+    return {
+        "idCaderno": id_caderno,
+        "nome": resumo.get("nomeCaderno"),
+        "data": resumo.get("dataCaderno"),
+        "total": total,
+        "acertos": resumo.get("numeroAcertos"),
+        "erros": resumo.get("numeroErros"),
+        "questoes": questoes,
+    }
+
+
 def main():
-    if len(sys.argv) < 2:
-        sys.exit("uso: python3 PY/tec-erradas.py <idCaderno> [<idCaderno> ...]")
+    args = sys.argv[1:]
+    todas = "--todas" in args
+    args = [a for a in args if a != "--todas"]
+    faixa = {"--de": 1, "--ate": None}
+    for flag in faixa:
+        if flag in args:
+            i = args.index(flag)
+            faixa[flag] = int(args[i + 1])
+            del args[i:i + 2]
+    if not args:
+        sys.exit("uso: python3 PY/tec-erradas.py [--todas] <idCaderno> [<idCaderno> ...]")
     cookie = carregar_cookie()
     s = sessao(cookie)
     resultado = []
-    for cid in sys.argv[1:]:
+    for cid in args:
         try:
-            resultado.append(processar_caderno(s, cid))
+            resultado.append(
+                processar_caderno_completo(s, cid, faixa["--de"], faixa["--ate"]) if todas else processar_caderno(s, cid)
+            )
         except requests.HTTPError as e:
             sys.exit(f"caderno {cid}: {e} — cookie expirado? renove PY/.tec-cookie")
     print(json.dumps(resultado, ensure_ascii=False, indent=2))

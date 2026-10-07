@@ -1,8 +1,7 @@
 ---
+name: absorver-pdf
 description: Extrai um PDF pra Markdown de trabalho, lê por blocos e propõe (sem escrever) a distribuição nas notas de MATERIAS, com pontes pro resto do cofre, texto literal recolhido sempre que houver dispositivo por trás do resumo (não só quando a banca já cobrou por literalidade) e lupa didática nos tópicos difíceis
-argument-hint: <caminho do PDF> [matéria de destino]
 ---
-
 Absorva o PDF `$ARGUMENTS`: extraia o texto, leia por blocos, cruze com o que o cofre já tem e **proponha** onde cada insight entra. **Não escreva em `MATERIAS/` antes do Pedro aprovar a tabela de distribuição.**
 
 Tudo o que entra na nota é de um de três tipos. Cada um tem sua regra de origem, e o tipo decide o que pode ser escrito:

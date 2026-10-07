@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>TEC Caderno completo — bookmarklet</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; line-height: 1.6; color: #1e293b; }
+  a.bookmarklet { display: inline-block; padding: 12px 22px; background: #059669; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px; cursor: grab; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  ol { padding-left: 20px; }
+  .aviso { background: #fef3c7; border-radius: 8px; padding: 12px 16px; margin-top: 24px; font-size: 0.95em; }
+</style>
+</head>
+<body>
+  <h1>📚 TEC Caderno completo</h1>
+  <p>Um clique: baixa o caderno que está aberto, <strong>inteiro</strong> — questões feitas e não feitas, certas e erradas —
+  com enunciado, alternativas, a sua resposta, o gabarito e o comentário. Arraste o botão para a barra de favoritos do Safari.</p>
+
+  <p><a class="bookmarklet" id="bk" href="#">📚 TEC Caderno</a></p>
+
+  <h2>Uso</h2>
+  <ol>
+    <li>Abra o caderno no TecConcursos, logado, e <strong>deixe a aba na frente</strong> (aba em segundo plano pausa o relógio).</li>
+    <li>Clique no favorito <strong>📚 TEC Caderno</strong>. Não pergunta nada.</li>
+    <li>Um quadro no canto da página mostra o progresso. Caderno grande leva uns 15 minutos.</li>
+    <li>Ao terminar baixa <code>tec-caderno-&lt;ID&gt;.json</code> em Downloads. Avise o Claude.</li>
+  </ol>
+
+  <div class="aviso">
+    Se o TEC mandar "muitas requisições" (HTTP 429), o favorito espera e tenta de novo sozinho; o quadro mostra a espera.
+    Se algo quebrar no meio, ele baixa o que já tinha como <code>tec-caderno-&lt;ID&gt;-parcial.json</code>.
+    Só lê (GET): não grava resposta nem cronômetro. O arquivo se chama <code>tec-caderno-*</code> para o
+    <code>/tec-erros</code> não confundir com o JSON de erradas.
+  </div>
+
+  <script type="text/plain" id="src">
+void (async () => {
+  if (window.__tecCadernoRodando) { alert('O TEC Caderno já está rodando nesta aba.'); return; }
+  window.__tecCadernoRodando = true;
+  const tituloOriginal = document.title;
+  const painel = document.createElement('div');
+  painel.style.cssText = 'position:fixed;top:12px;right:12px;z-index:2147483647;background:#064e3b;color:#fff;padding:10px 14px;border-radius:10px;font:14px/1.4 -apple-system,sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.3);max-width:280px';
+  document.body.appendChild(painel);
+  const msg = (t) => { painel.textContent = t; };
+
+  const BASE = '/api';
+  const LETRAS = 'abcde';
+  const PAUSA = 300;
+  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+  let esperas429 = 0;
+  const questoes = [];
+  const avisos = [];
+  let id = null, resumo = null, total = 0;
+
+  const limparHtml = (t) => {
+    if (!t) return '';
+    const div = document.createElement('div');
+    div.innerHTML = t
+      .replace(/<strong>/g, '**').replace(/<\/strong>/g, '**')
+      .replace(/<s>/g, '~~').replace(/<\/s>/g, '~~')
+      .replace(/<\/p>|<br\s*\/?>/g, '\n');
+    return (div.textContent || '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+  };
+
+  // 429/5xx: espera (Retry-After, ou 1,5s, 3s, 6s... até 60s) e tenta de novo
+  const pegar = async (url) => {
+    for (let tent = 0; tent < 8; tent++) {
+      const r = await fetch(url, { credentials: 'include' });
+      if (r.status !== 429 && r.status < 500) return r;
+      esperas429++;
+      const ra = parseInt(r.headers.get('Retry-After') || '', 10);
+      const espera = isNaN(ra) ? Math.min(60000, 1500 * 2 ** tent) : ra * 1000;
+      msg(`TEC pediu calma (HTTP ${r.status}). Esperando ${Math.round(espera / 1000)}s... (${questoes.length}/${total})`);
+      await sleep(espera);
+    }
+    return fetch(url, { credentials: 'include' });
+  };
+
+  const baixar = (parcial) => {
+    const saida = {
+      idCaderno: id, caderno: resumo && resumo.nomeCaderno, data: resumo && resumo.dataCaderno,
+      total, baixadas: questoes.length, parcial, questoes, avisos,
+    };
+    const blob = new Blob([JSON.stringify(saida, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `tec-caderno-${id}${parcial ? '-parcial' : ''}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    return a.download;
+  };
+
+  try {
+    id = (window.jsonCaderno && window.jsonCaderno.idCaderno)
+      || ((location.pathname.match(/cadernos\/(\d+)/) || [])[1]);
+    if (!id) id = (prompt('Não achei o ID do caderno nesta página. Digite o ID:', localStorage.getItem('tecCadernoCompleto') || '') || '').trim();
+    if (!/^\d+$/.test(String(id))) { alert('ID de caderno inválido.'); return; }
+    id = String(id);
+    try { localStorage.setItem('tecCadernoCompleto', id); } catch (e) {}
+
+    const rr = await pegar(`${BASE}/cadernos/${id}/resumo`);
+    const rj = await rr.json();
+    resumo = rj && rj.caderno;
+    if (!resumo) { alert('Resumo falhou (HTTP ' + rr.status + '). Está logado e no caderno certo?'); return; }
+    total = resumo.numeroTotalQuestoes;
+
+    for (let n = 1; n <= total; n++) {
+      msg(`TEC Caderno ${id}: ${n}/${total}` + (esperas429 ? ` · ${esperas429} espera(s)` : ''));
+      document.title = `TEC ${n}/${total}`;
+      let q;
+      try {
+        const r = await pegar(`${BASE}/cadernos/${id}/questoes/${n}`);
+        const j = await r.json();
+        q = j && j.questao;
+        if (!q) throw new Error('sem questao (HTTP ' + r.status + ')');
+      } catch (e) {
+        avisos.push('questao ' + n + ': ' + e.message + ' - pulada');
+        await sleep(PAUSA);
+        continue;
+      }
+      await sleep(PAUSA);
+
+      const mN = q.alternativaSelecionada || null;
+      const cN = q.numeroAlternativaCorreta || null;
+      const alts = q.alternativas || [];
+      const item = {
+        numero: n,
+        idQuestao: q.idQuestao,
+        status: q.anulada ? 'anulada' : !mN ? 'sem_resposta' : 'respondida',
+        materia: q.nomeMateria,
+        assunto: q.nomeAssunto,
+        banca: q.bancaSigla,
+        concurso: { orgao: q.orgaoNome, cargo: q.cargoSigla, ano: q.concursoAno },
+        enunciado: limparHtml(q.enunciado),
+        alternativas: alts.slice(0, LETRAS.length).map((texto, i) => ({
+          letra: LETRAS[i].toUpperCase(),
+          texto: limparHtml(texto),
+          marcada: (i + 1) === mN,
+          correta: (i + 1) === cN,
+        })),
+        tem_gabarito: !!cN,
+        // diagnóstico: campos crus do TEC sobre resposta/correção
+        _raw: Object.fromEntries(Object.entries(q).filter(([k, v]) =>
+          /corre|gabar|acert|erro|resp|selec/i.test(k) && (v === null || ['string', 'number', 'boolean'].includes(typeof v)))),
+      };
+      try {
+        const cRes = await pegar(`${BASE}/questoes/${q.idQuestao}/comentario?tokenPreVisualizacao=`);
+        item.comentario_status = cRes.status;
+        if (cRes.status === 200) {
+          const cj = await cRes.json();
+          const hc = cj && cj.comentario && cj.comentario.textoComentario;
+          if (hc) item.comentario = limparHtml(hc);
+        }
+      } catch (e) {
+        item.comentario_status = 0;
+        avisos.push('questao ' + n + ': comentario falhou (' + e.message + ')');
+      }
+      item.tem_comentario = !!item.comentario;
+      const g = (item.comentario || '').match(/Gabarito:\s*(?:Letra\s*)?([A-E]|Certo|Errado)/i);
+      item.gabarito_comentario = g ? g[1].toUpperCase() : null;
+
+      // acerto/erro de quem respondeu: gabarito estruturado > correcaoQuestao > gabarito do comentário
+      if (item.status === 'respondida') {
+        if (cN) item.status = (mN === cN) ? 'acertou' : 'errou';
+        else if (q.correcaoQuestao !== undefined && q.correcaoQuestao !== null) item.status = q.correcaoQuestao ? 'acertou' : 'errou';
+        else {
+          const gl = item.gabarito_comentario;
+          item.status_inferido = true;
+          item.status = /^[A-E]$/.test(gl || '') ? (gl === (LETRAS[mN - 1] || '').toUpperCase() ? 'acertou' : 'errou') : 'respondida_sem_gabarito';
+        }
+      }
+      questoes.push(item);
+      await sleep(PAUSA);
+    }
+
+    const arq = baixar(false);
+    const cont = (s) => questoes.filter(q => q.status === s).length;
+    const semCom = questoes.filter(q => !q.tem_comentario).length;
+    alert('Pronto: ' + arq + '\n' + questoes.length + ' de ' + total + ' questões'
+      + '\nacertou ' + cont('acertou') + ' · errou ' + cont('errou') + ' · sem resposta ' + cont('sem_resposta')
+      + (cont('respondida_sem_gabarito') ? ' · sem gabarito ' + cont('respondida_sem_gabarito') : '')
+      + '\nsem comentário: ' + semCom
+      + (esperas429 ? '\nesperas por limite do TEC: ' + esperas429 : '')
+      + (avisos.length ? '\n' + avisos.length + ' aviso(s) no campo avisos do JSON' : ''));
+  } catch (e) {
+    let arq = '';
+    try { if (id && questoes.length) arq = '\nBaixei o que já tinha: ' + baixar(true); } catch (e2) {}
+    alert('Erro: ' + e.message + arq);
+  } finally {
+    window.__tecCadernoRodando = false;
+    document.title = tituloOriginal;
+    painel.remove();
+  }
+})();
+  </script>
+  <script>
+    const src = document.getElementById('src').textContent;
+    document.getElementById('bk').href = 'javascript:' + encodeURIComponent(src);
+  </script>
+</body>
+</html>
