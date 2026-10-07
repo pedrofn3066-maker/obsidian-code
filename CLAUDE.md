@@ -25,19 +25,20 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 | `TEMPLATE/` | Modelos de nota. |
 | `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis e wiki gerada (esquema em `WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
 
-## Skills e comandos
+## Skills
 
-Em `.claude/skills/` e `.claude/commands/`:
+Tudo mora em `.claude/skills/<nome>/SKILL.md`; `.claude/commands/` não é mais usada (os comandos viraram skills). As compartilhadas com o Copilot e o Claudian (`aula`, `tutor`, `tirar-duvida`, `treino` e as `copilot-*`) são **links** para `copilot/skills/<nome>/`, que é a **fonte única**: edite lá, não pelo link. As demais (`tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`) são pastas reais em `.claude/skills/`.
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
 - `/tutor` — aula didática (humor, Palácio da Memória, `==termo crucial==`, que é cloze do plugin de flashcards e não os blocos ```` ```flashcard ```` do `/treino`) sempre costurada ao cofre: heading exato, peso VINTEUM, erros do Pedro, provas que cobraram e diagnóstico da nota. Nasceu para o Gemini e agora é compartilhado: os agentes usam o mesmo arquivo. Detalhes de gravação em `copilot/skills/tutor/salvar.md`; `PY/checar-pontes.py` confere os wikilinks da nota salva. Ao final pergunta se deve salvar em `Claude/Claude - <Matéria>.md` (callouts colapsáveis, agrupados por heading `### DD/MM` como nos `ERRO *.md`) e registrar em `Claude/Claude - Controle de Estudos Diários.md`. Só grava depois do "sim" do Pedro.
+- `/aula` — aula interativa num heading: explica, treina em lotes curtos no chat, corrige e registra os erros. Escolhe o que treinar primeiro com `PY/risco-heading.py` (provas que cobraram × erros do Pedro).
 - `/tec-erros` — JSON de erradas do TEC → entradas em `Erradas/ERRO <matéria>.md`.
 - `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
 - `/absorver-pdf` e `/absorver-provas` — absorvem PDF ou prova antiga, **propondo antes de escrever**.
 
-Antes de executar um desses, leia o arquivo do comando: as regras estão lá.
+Antes de executar um desses, leia o `SKILL.md` dele: as regras estão lá.
 
 ## Regras que valem sempre
 
