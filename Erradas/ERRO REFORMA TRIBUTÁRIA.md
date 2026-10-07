@@ -26,6 +26,7 @@ tags:
 - **Padrão comportamental confirmado (C06, 29/09/2026):** 3 dos 7 erros foram marcar Errado em item que era cópia literal (art. 335, § 1º; art. 340, § 2º; art. 420, § 1º) — a mesma desconfiança de item longo e específico já registrada acima. Nos outros 4 (art. 324, art. 330, saldo devedor, valor recuperável) havia troca real de termo.
 - **Padrão comportamental confirmado (C07, 03/10/2026):** 3 dos 9 erros (art. 138, insumos agropecuários; art. 192, § 7º, derivativos; art. 200, II, "a", garantia) foram marcar Errado em item que era cópia literal do dispositivo, de novo. Os outros 6 foram o inverso: marcar Certo em item com **um único termo trocado** (prazo de 2 para 4 anos; ato conjunto a cada 120 dias para ato isolado semestral; pagamento para ato; locador para locatário; mensal para anual, com negativo trocado por positivo; vedada para permitida). Nos dois sentidos, o que decidia o item estava em uma palavra só.
 - **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
+- **Sujeição passiva: contribuinte × não contribuinte × responsável (arts. 21 a 26 e 164 a 165 da LC nº 214/2025) — 2/3 erros do caderno C08 RETRI Ninja ISS/Santos Guruja (07/10/2026):** ponto cego de **conteúdo**, nos dois casos por **estender a condição de contribuinte** a quem a lei trata de outro jeito: o nanoempreendedor (#3846967) é **não contribuinte** por regra e só entra se optar (art. 26, IV e § 1º, II), e o adquirente sem documento fiscal (#4122710) é **responsável solidário** (art. 24, I), não contribuinte (art. 21, II só tem licitação pública e leilão judicial). O #4122710 (FCC SEFAZ-CE Q17) já estava absorvido no cofre como prova anterior com lupa. O terceiro erro do lote foi **local da operação** (#4122708, art. 11): critério da entrega (bem material, inciso I) colado no bem imaterial, que cai no inciso X (domicílio do adquirente). Os arts. 164 e 165 (produtor rural, R$ 3,6 mi) **não estão no cofre**.
 
 ---
 
@@ -79,7 +80,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 ### 07/10
 
-> [!calendar]- 📅 07/10/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 07/10/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 07/10 · Reforma Tributária · Treino de Competências do CGIBS (item ilustrativo, sem lastro de prova) — marco inicial do prazo da cobrança administrativa (art. 2º, § 4º)
 > > Complete: o regulamento único do IBS definirá o prazo máximo para as atividades de cobrança administrativa, desde que não superior a ______ meses, contado da ______________________.
 > >
@@ -97,6 +98,133 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1885` · PDF LC 227/2026 (`.vault-meta/pdf-md/LC_227-2026_1col_6a83c7.md:243`).
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFR SEFAZ-CE, 2026, #4122708) — Local da operação: bem material × bem imaterial (art. 11, I e X)
+> > Atenção: a questão a seguir se refere à Lei Complementar nº 214, de 16 de janeiro de 2025, que trata do IBS e de outros temas.
+> >
+> > Considera-se local da operação com
+> >
+> > (A) serviço prestado fisicamente sobre a pessoa física, o local do domicílio principal do prestador.
+> > (B) <mark style="background:#affad1">bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">bem imaterial, em operação onerosa e presencial, o local da entrega ou disponibilização do bem ao destinatário.</mark> — o critério do bem **material** foi colado no bem **imaterial**
+> > (D) serviço de transporte de passageiros, o local do desembarque constante no documento fiscal.
+> > (E) serviço de telefonia móvel, de voz e dados, prestados por meio de rádios, satélites e meios similares, o local do domicílio principal do prestador.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Bem móvel **material**: o local da operação é <mark style="background:#fff88f">o local da entrega ou disponibilização do bem ao destinatário</mark> (**art. 11, I**, LC 214/2025). A (C) cola esse critério no bem **imaterial**, que não segue a regra da entrega.
+> > >
+> > > **(A)** troca o local da prestação (art. 11, III) pelo <span class="g-comp">domicílio do prestador</span>.
+> > > **(C)** bem imaterial sem relação com imóvel cai na regra residual do **inciso X**: domicílio principal do <span class="g-comp">adquirente</span>, não o local da entrega. O comentário do TEC cita o inciso II nesta alternativa, mas o II só cobre bem imaterial **relacionado a imóvel** (local do imóvel).
+> > > **(D)** transporte de passageiros: local de <span class="g-cond">início</span> do transporte (art. 11, VI), não o desembarque.
+> > > **(E)** telefonia móvel (rádio, satélite) também cai no inciso X: domicílio do <span class="g-comp">adquirente</span>, não do prestador.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Local da operação | Art. 11 |
+> > > | --- | --- | --- |
+> > > | Bem móvel material | entrega ou disponibilização ao destinatário | I |
+> > > | Serviço físico sobre pessoa física | local da prestação | III |
+> > > | Transporte de passageiros | local de <span class="g-cond">início</span> do transporte | VI |
+> > > | Bem imaterial (sem relação com imóvel) e telefonia móvel | domicílio principal do <span class="g-comp">adquirente</span> (operação onerosa) | X |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca pega o critério de uma operação e cola em outra: entrega (bem material) vira critério do bem imaterial; prestador no lugar de adquirente; desembarque no lugar de início do transporte.
+> >
+> > > [!tip] 💡 Macete
+> > > Material **chega**, imaterial **mora**: o bem físico vale onde chega; o que cai na regra X vale onde mora o comprador.
+> >
+> > > [!quote]- 📜 Texto literal — art. 11, I, III, VI e X, LC nº 214/2025
+> > > Art. 11. Considera-se local da operação com:
+> > > I - bem móvel material, o <mark style="background:#fff88f">local da entrega ou disponibilização do bem ao destinatário</mark>;
+> > > III - serviço prestado fisicamente sobre a pessoa física ou fruído presencialmente por pessoa física, o local da prestação do serviço;
+> > > VI - serviço de transporte de passageiros, o local de <span class="g-cond">início</span> do transporte;
+> > > X - bem ou serviço não abrangido pelos demais incisos deste artigo: a) se a operação for onerosa: 1. o local do domicílio principal do <span class="g-comp">adquirente</span> residente ou domiciliado no País; ou 2. o local do domicílio principal do destinatário residente ou domiciliado no País, caso o adquirente não seja residente ou domiciliado no País.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Local da operação (art. 11)]] — a tabela já traz os incisos I, III, VI e X, e esta mesma questão (FCC 2026 SEFAZ-CE Q16) já está lá como "Prova anterior", com lupa. Não grifei a tabela.
+> > > **Fonte:** comentário do TEC (#4122708) · cofre `MATERIAS/P2 - Reforma Tributária.md:1080-1089`.
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFRE SEFAZ-SP, 2026, #3846967) — Sujeição passiva: não contribuinte que pode optar (arts. 26, 164 e 165)
+> > A definição de contribuinte de um tributo é um dos fatores relevantes tanto para determinar quem deve pagar o tributo, como para determinar se o tributo é devido quando alguém pratica determinado ato. A LC 214, de 2025, estabelece quem é, e quem não é contribuinte do IBS. Nesse contexto, segundo a referida lei,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o nanoempreendedor, assim entendida a pessoa física que tenha auferido receita bruta inferior a 50% (cinquenta por cento) do limite estabelecido para adesão ao regime do MEI, previsto na LC 123, de 2006, é contribuinte do IBS, mas poderá optar por ser não contribuinte, hipótese em que não poderá apropriar créditos de IBS referente às suas compras.</mark> — regra e opção invertidas
+> > (B) <mark style="background:#affad1">o produtor rural, pessoa física ou jurídica, que auferir receita inferior a R$ 3.600.000,00 no ano-calendário, não será considerado contribuinte do IBS, mas ele poderá optar, a qualquer tempo, por se inscrever como contribuinte do IBS no regime regular.</mark>
+> > (C) o adquirente, ainda que não enquadrado como fornecedor, é contribuinte do IBS na operação de aquisição de bem apreendido ou abandonado, em leilão de seguradora ou judicial, ou em bingo ou sorteio sem fim lucrativo.
+> > (D) as plataformas digitais, ainda que domiciliadas no exterior, são contribuintes do IBS relativo às operações internas e importações realizadas por seu intermédio, e o fornecedor será responsável solidário pelo imposto devido.
+> > (E) o fornecedor residente ou domiciliado no exterior é contribuinte do IBS e obrigado a se cadastrar como contribuinte, caso realize operações de exportação de bens, direitos ou serviços para destinatário no Brasil, não contribuinte regular do IBS.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O produtor rural com receita <span class="g-num">inferior a R$ 3.600.000,00</span> no ano-calendário <mark style="background:#fff88f">não é contribuinte (art. 164), mas pode optar, a qualquer tempo, pelo regime regular</mark> (art. 165). A (A) erra por inverter o que é regra e o que é opção.
+> > >
+> > > **(A)** o nanoempreendedor é <span class="g-cond">não contribuinte</span> por regra (art. 26, IV) e pode <span class="g-cond">optar</span> pelo regime regular (art. 26, § 1º, II). O item diz "é contribuinte, mas pode optar por ser não contribuinte".
+> > > **(C)** o rol do art. 21, II é só <span class="g-cond">licitação pública</span> (bem apreendido ou abandonado) e <span class="g-cond">leilão judicial</span>; "leilão de seguradora" e "bingo ou sorteio" não estão na lei.
+> > > **(D)** a plataforma digital é <span class="g-cond">responsável</span> pelo pagamento (art. 22), não contribuinte.
+> > > **(E)** o fornecedor no exterior deve se cadastrar (art. 21, § 2º), mas fica <span class="g-cond">dispensado</span> se opera exclusivamente por plataforma digital inscrita no regime regular (art. 22, § 3º); a obrigatoriedade absoluta do item ignora isso.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Figura | Condição | Pode optar? |
+> > > | --- | --- | --- |
+> > > | Nanoempreendedor | não contribuinte (art. 26, IV) | sim, regime regular (art. 26, § 1º, II) |
+> > > | Produtor rural com receita < R$ 3,6 mi | não contribuinte (arts. 26, VI e 164) | sim, a qualquer tempo (art. 165) |
+> > > | Plataforma digital | responsável, não contribuinte (art. 22) | — |
+> > > | Adquirente | contribuinte só em licitação pública (bem apreendido ou abandonado) e leilão judicial (art. 21, II) | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inversão de regra e exceção na (A): a lei diz "não contribuinte, pode optar por entrar no regime regular", e o item diz "contribuinte, pode optar por sair". Na (C), a banca acrescenta hipóteses ("seguradora", "bingo") a um rol fechado.
+> >
+> > > [!tip] 💡 Macete
+> > > Nano e rural ficam de fora por padrão; só entram se **optarem** pelo regime regular.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 164 e 165; art. 26, IV e § 1º, II; art. 21, II
+> > > Art. 164. O produtor rural pessoa física ou jurídica que auferir <span class="g-num">receita inferior a R$ 3.600.000,00</span> (três milhões e seiscentos mil reais) no ano-calendário e o produtor rural integrado <mark style="background:#fff88f">não serão considerados contribuintes do IBS</mark> e da CBS.
+> > > Art. 165. O produtor rural ou o produtor rural integrado poderão optar, <span class="g-prazo">a qualquer tempo</span>, por se inscrever como contribuinte do IBS e da CBS no regime regular.
+> > > Art. 26. Não são contribuintes do IBS e da CBS: [...] IV - nanoempreendedor, assim entendido a pessoa física que tenha auferido receita bruta inferior a 50% (cinquenta por cento) do limite estabelecido para adesão ao regime do MEI [...] e não tenha aderido a esse regime; [...] § 1º Poderão optar pelo regime regular do IBS e da CBS: [...] II - a pessoa física de que trata o inciso IV do caput deste artigo; [...]
+> > > Art. 21, II - o adquirente, ainda que não enquadrado no inciso I deste caput, na aquisição de bem: a) apreendido ou abandonado, em licitação promovida pelo poder público; ou b) em leilão judicial;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — grifado agora: "não são contribuintes" do art. 26, caput (o § 1º, "podem optar pelo regime regular", já estava grifado).
+> > > [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] — grifado agora: o rol do art. 21, II.
+> > > Os arts. 164 e 165 da LC 214 **não estão no cofre**: a nota só tem o art. 26 citando "produtor rural (art. 164)" e "(art. 165)", sem o limite de R$ 3,6 mi, e o equivalente constitucional na linha 1680.
+> > > **Fonte:** comentário do TEC (#3846967) · cofre `MATERIAS/P2 - Reforma Tributária.md:1193`, `:1233-1234`, `:1680`.
+>
+> > [!question]- 07/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFR SEFAZ-CE, 2026, #4122710) — Quem é contribuinte do IBS (art. 21)
+> > Atenção: a questão a seguir se refere à Lei Complementar nº 214, de 16 de janeiro de 2025, que trata do IBS e de outros temas.
+> >
+> > É contribuinte do IBS, entre outros,
+> >
+> > (A) <mark style="background:#affad1">o fornecedor que realizar operações, de forma profissional, ainda que a profissão não seja regulamentada.</mark>
+> > (B) o importador, pessoa jurídica, apenas no caso de promover a importação em nome próprio, com intuito de revenda do bem importado.
+> > (C) a pessoa ou entidade prevista, expressa ou implicitamente, no Regulamento do imposto.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o adquirente de bem ou serviço desacobertado de documento fiscal hábil.</mark>
+> > (E) as pessoas inscritas no Cadastro relativo ao IBS, responsáveis pelo cumprimento de obrigações principais ou acessórias do IBS, ICMS ou ISS.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O **art. 21, I, "c"** inclui entre os contribuintes <mark style="background:#fff88f">o fornecedor que realiza operações de forma profissional, ainda que a profissão não seja regulamentada</mark>. As demais restringem, inventam ou invertem.
+> > >
+> > > **(B)** o <span class="g-cond">importador</span> é contribuinte sem as limitações de "apenas", "pessoa jurídica" e "revenda" (art. 21, III; art. 72).
+> > > **(C)** só a **lei** define sujeito passivo (CTN, art. 97, III); o Regulamento não cria contribuinte.
+> > > **(D)** o adquirente só é contribuinte nas hipóteses do <span class="g-cond">art. 21, II</span>; quem adquire sem documento fiscal idôneo é <span class="g-cond">solidariamente responsável</span> (art. 24, I, cofre), não contribuinte.
+> > > **(E)** a inscrição cadastral é <span class="g-cond">consequência</span> de ser contribuinte (art. 21, § 1º), não o critério que define quem é.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todos os distratores parecem "ampliar" ou "restringir" a lista do art. 21: "apenas" (B), delegação ao Regulamento (C), adquirente sem documento (D, confusão com responsabilidade solidária do art. 24) e inscrição como causa (E).
+> >
+> > > [!quote]- 📜 Texto literal — art. 21, caput e § 1º, LC nº 214/2025
+> > > Art. 21. É contribuinte do IBS e da CBS:
+> > > I - o fornecedor que realizar operações: a) no desenvolvimento de atividade econômica; b) de modo habitual ou em volume que caracterize atividade econômica; ou c) <mark style="background:#fff88f">de forma profissional, ainda que a profissão não seja regulamentada</mark>;
+> > > II - o adquirente, ainda que não enquadrado no inciso I deste caput, na aquisição de bem: a) apreendido ou abandonado, em licitação promovida pelo poder público; ou b) em leilão judicial;
+> > > III - o importador;
+> > > IV - aquele previsto expressamente em outras hipóteses nesta Lei Complementar.
+> > > § 1º O contribuinte de que trata o caput deste artigo é obrigado a se inscrever nos cadastros relativos ao IBS e à CBS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] — já estava grifado (art. 21, I, "c"); esta mesma questão (FCC 2026 SEFAZ-CE Q17) já está lá como "Prova anterior", com lupa. A ponte do item (D) é [[P2 - Reforma Tributária#Responsabilidade solidária (arts. 24 e 25)]] (art. 24, I).
+> > > **Fonte:** comentário do TEC (#4122710) · cofre `MATERIAS/P2 - Reforma Tributária.md:1193`, `:1225`.
 
 ### 05/10
 

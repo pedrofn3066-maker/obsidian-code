@@ -107,6 +107,27 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/10
+
+> [!calendar]- 📅 07/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 07/10 · Direito Tributário · Treino de Lançamento por homologação (item ilustrativo, sem lastro de prova) — cópia fiel do art. 150, caput, marcada Errado
+> > (C/E) O lançamento por homologação, que ocorre quanto aos <mark style="background:rgba(163, 67, 31, 0.2)">tributos</mark> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > O item é <mark style="background:#fff88f">cópia fiel do art. 150, caput, do CTN</mark>; nada foi trocado. O lançamento por homologação vale para <span class="g-comp">tributos</span> (não só impostos) cuja legislação atribua ao sujeito passivo <span class="g-cond">o dever de antecipar o pagamento sem prévio exame</span> da autoridade, e se opera pelo ato em que a autoridade <span class="g-cond">expressamente a homologa</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Texto longo e detalhado parece armadilha, mas aqui era a lei seca. No mesmo treino, o item gêmeo trocava **tributos** por "apenas impostos" (Errado, e foi acertado). Regra: comparar palavra por palavra e só marcar Errado quando achar a diferença. É o desvio do perfil de LTM: cópia fiel marcada Errado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, caput, CTN
+> > > Art. 150. O lançamento por homologação, que ocorre quanto aos <mark style="background:#fff88f"><span class="g-comp">tributos</span> cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Lançamento]] — art. 150 já está no heading, com o texto literal recolhido.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1455`, `:1463` · PDF (CTN comentado, p. 59, pdf-md:1464). Item do /aula: o lastro é o dispositivo, não uma questão de prova.
+
 ### 06/10
 
 > [!calendar]- 📅 06/10/2026 (4 dúvidas · clique para expandir)
