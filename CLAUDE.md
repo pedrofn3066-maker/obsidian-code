@@ -27,7 +27,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 
 ## Skills
 
-Tudo mora em `.claude/skills/<nome>/SKILL.md`; `.claude/commands/` não é mais usada (os comandos viraram skills). As compartilhadas com o Copilot e o Claudian (`aula`, `tutor`, `tirar-duvida`, `treino` e as `copilot-*`) são **links** para `copilot/skills/<nome>/`, que é a **fonte única**: edite lá, não pelo link. As demais (`tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`) são pastas reais em `.claude/skills/`.
+O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skills` é um **link** para `../.agents/skills`, então os dois caminhos funcionam e aparecem as mesmas skills. `.claude/commands/` não é mais usada (os comandos viraram skills). As compartilhadas com o Copilot e o Claudian (`aula`, `tutor`, `tirar-duvida`, `treino`, `json-canvas`, `obsidian-*`, `openartifacts-publish` e as `copilot-*`) são **links** dentro de `.agents/skills/` para `copilot/skills/<nome>/`, que é a **fonte única**: edite lá, não pelo link. As demais (`tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`) são pastas reais em `.agents/skills/`.
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
