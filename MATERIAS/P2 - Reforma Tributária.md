@@ -132,6 +132,48 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **A armadilha:** Q21: "apenas… sujeito passivo habitual, excluindo-se os residentes ou domiciliados no exterior" (o §3º alcança o residente no exterior); Q56: "autonomia municipal para definir as alíquotas… em seu território" (alíquota única por ente); Q57: "integrará a base… do IPI" (o rol do inciso IX não tem o IPI).
 > **Como resolver:** releia o inciso ou o parágrafo: o sujeito passivo vai além do habitual (§3º); a alíquota do ente é a mesma para todas as operações (§1º, VI); o IBS não integra a própria base nem a do IS, COFINS, PIS/COFINS-Importação, CBS e PIS (§1º, IX).
 
+
+> [!quote]- Texto literal: Art. 156-A, caput e §§ 1º a 4º (EC 132/2023, art. 1º, PDF pp. 12-15)
+> Art. 156-A. Lei complementar instituirá imposto sobre bens e serviços de competência compartilhada entre Estados, Distrito Federal e Municípios.
+>
+> § 1º O imposto previsto no caput será informado pelo princípio da neutralidade e atenderá ao seguinte:
+>
+> I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;
+>
+> II - incidirá também sobre a importação de bens materiais ou imateriais, inclusive direitos, ou de serviços realizada por pessoa física ou jurídica, ainda que não seja sujeito passivo habitual do imposto, qualquer que seja a sua finalidade;
+>
+> III - não incidirá sobre as exportações, assegurados ao exportador a manutenção e o aproveitamento dos créditos relativos às operações nas quais seja adquirente de bem material ou imaterial, inclusive direitos, ou serviço, observado o disposto no § 5º, III;
+>
+> IV - terá legislação única e uniforme em todo o território nacional, ressalvado o disposto no inciso V;
+>
+> V - cada ente federativo fixará sua alíquota própria por lei específica;
+>
+> VI - a alíquota fixada pelo ente federativo na forma do inciso V será a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços, ressalvadas as hipóteses previstas nesta Constituição;
+>
+> VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;
+>
+> VIII - será não cumulativo, compensando-se o imposto devido pelo contribuinte com o montante cobrado sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição;
+>
+> IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, "b", IV e V, e da contribuição para o Programa de Integração Social de que trata o art. 239;
+>
+> X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação, excetuadas as hipóteses previstas nesta Constituição;
+>
+> XI - não incidirá nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita;
+>
+> XII - resolução do Senado Federal fixará alíquota de referência do imposto para cada esfera federativa, nos termos de lei complementar, que será aplicada se outra não houver sido estabelecida pelo próprio ente federativo;
+>
+> XIII - SEMPRE QUE POSSÍVEL, terá seu valor informado, de forma específica, no respectivo documento fiscal.
+>
+> § 2º Para fins do disposto no § 1º, V, o Distrito Federal exercerá as competências estadual e municipal na fixação de suas alíquotas.
+>
+> § 3º Lei complementar poderá definir como sujeito passivo do imposto a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior.
+>
+> § 4º Para fins de distribuição do produto da arrecadação do imposto, o Comitê Gestor do Imposto sobre Bens e Serviços:
+>
+> I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII;
+>
+> II - distribuirá o produto da arrecadação do imposto, deduzida a retenção de que trata o inciso I deste parágrafo, ao ente federativo de destino das operações que não tenham gerado creditamento.
+
 ### Art. 156-A, § 5º: reservas de lei complementar
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -151,6 +193,44 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 | VIII | <mark style="background:#fff88f">Devolução do imposto a pessoas físicas</mark> (cashback), com limites e beneficiários, para reduzir desigualdades de renda |
 | IX | Critérios das obrigações acessórias, visando à simplificação |
 
+
+> [!quote]- Texto literal: Art. 156-A, § 5º (EC 132/2023, art. 1º, PDF pp. 15-16)
+> § 5º Lei complementar disporá sobre:
+>
+> I - as regras para a distribuição do produto da arrecadação do imposto, disciplinando, entre outros aspectos:
+>
+> a) a sua forma de cálculo;
+>
+> b) o tratamento em relação às operações em que o imposto não seja recolhido tempestivamente;
+>
+> c) as regras de distribuição aplicáveis aos regimes favorecidos, específicos e diferenciados de tributação previstos nesta Constituição;
+>
+> II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação com bens materiais ou imateriais, inclusive direitos, ou com serviços, desde que:
+>
+> a) o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços; ou
+>
+> b) o recolhimento do imposto ocorra na liquidação financeira da operação;
+>
+> III - a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte;
+>
+> IV - os critérios para a definição do destino da operação, que poderá ser, inclusive, o local da entrega, da disponibilização ou da localização do bem, o da prestação ou da disponibilização do serviço ou o do domicílio ou da localização do adquirente ou destinatário do bem ou serviço, admitidas diferenciações em razão das características da operação;
+>
+> V - a forma de desoneração da aquisição de bens de capital pelos contribuintes, que poderá ser implementada por meio de:
+>
+> a) crédito integral e imediato do imposto;
+>
+> b) diferimento; ou
+>
+> c) redução em 100% (cem por cento) das alíquotas do imposto;
+>
+> VI - as hipóteses de diferimento e desoneração do imposto aplicáveis aos regimes aduaneiros especiais e às zonas de processamento de exportação;
+>
+> VII - o processo administrativo fiscal do imposto;
+>
+> VIII - as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda;
+>
+> IX - os critérios para as obrigações tributárias acessórias, visando à sua simplificação.
+
 ### Art. 156-A, § 6º: regimes específicos de tributação
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -169,6 +249,36 @@ LC disporá sobre regimes específicos para:
 
 ⚠️ Nos incisos IV e VI o resumo alerta: é possível não aplicar a fixação de alíquota por cada ente e/ou a não cumulatividade.
 
+
+> [!quote]- Texto literal: Art. 156-A, § 6º (EC 132/2023, art. 1º, PDF pp. 16-18)
+> § 6º Lei complementar disporá sobre regimes específicos de tributação para:
+>
+> I - combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez , qualquer que seja a sua finalidade, hipótese em que:
+>
+> a) serão as alíquotas uniformes em todo o território nacional, específicas por unidade de medida e diferenciadas por produto, admitida a não aplicação do disposto no § 1º, V a VII;
+>
+> b) será vedada a apropriação de créditos em relação às aquisições dos produtos de que trata este inciso destinados a distribuição, comercialização ou revenda;
+>
+> c) será concedido crédito nas aquisições dos produtos de que trata este inciso por sujeito passivo do imposto, observado o disposto na alínea "b" e no § 1º, VIII;
+>
+> II - serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos, podendo prever:
+>
+> a) alterações nas alíquotas, nas regras de creditamento e na base de cálculo, admitida, em relação aos adquirentes dos bens e serviços de que trata este inciso, a não aplicação do disposto no § 1º, VIII;
+>
+> b) hipóteses em que o imposto incidirá sobre a receita ou o faturamento, com alíquota uniforme em todo o território nacional, admitida a não aplicação do disposto no § 1º, V a VII, e, em relação aos adquirentes dos bens e serviços de que trata este inciso, também do disposto no § 1º, VIII;
+>
+> III - sociedades cooperativas, que será optativo, com vistas a assegurar sua competitividade, observados os princípios da livre concorrência e da isonomia tributária, definindo, inclusive:
+>
+> a) as hipóteses em que o imposto não incidirá sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si quando associadas para a consecução dos objetivos sociais;
+>
+> b) o regime de aproveitamento do crédito das etapas anteriores;
+>
+> IV - serviços de hotelaria, parques de diversão e parques temáticos, agências de viagens e de turismo, bares e restaurantes, atividade esportiva desenvolvida por Sociedade Anônima do Futebol e aviação regional, podendo prever hipóteses de alterações nas alíquotas, nas bases de cálculo e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII;
+>
+> V - operações alcançadas por tratado ou convenção internacional, inclusive referentes a missões diplomáticas, repartições consulares, representações de organismos internacionais e respectivos funcionários acreditados;
+>
+> VI - serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
+
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -181,6 +291,30 @@ LC disporá sobre regimes específicos para:
 - § 11 Projeto de LC que reduza ou aumente a arrecadação só é apreciado se acompanhado de <mark style="background:#fff88f">estimativa de impacto</mark> nas alíquotas de referência.
 - § 12 A devolução do § 5º, VIII não conta nas bases de cálculo dos arts. 29-A, 198 § 2º, 204 parágrafo único, 212, 212-A II e 216 § 6º, e a ela não se aplica o art. 158, IV, "b".
 - § 13 <mark style="background:#fff88f">Devolução obrigatória</mark> nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda; a LC pode determinar que seja calculada e concedida no momento da cobrança da operação.
+
+
+> [!quote]- Texto literal: Art. 156-A, §§ 7º a 13 (EC 132/2023, art. 1º, PDF pp. 18-20)
+> § 7º A isenção e a imunidade:
+>
+> I - não implicarão crédito para compensação com o montante devido nas operações seguintes;
+>
+> II - acarretarão a anulação do crédito relativo às operações anteriores, salvo, na hipótese da imunidade, inclusive em relação ao inciso XI do § 1º, quando determinado em contrário em lei complementar.
+>
+> § 8º Para fins do disposto neste artigo, a lei complementar de que trata o caput poderá estabelecer o conceito de operações com serviços, seu conteúdo e alcance, admitida essa definição para qualquer operação que não seja classificada como operação com bens materiais ou imateriais, inclusive direitos.
+>
+> § 9º Qualquer alteração na legislação federal que reduza ou eleve a arrecadação do imposto:
+>
+> I - deverá ser compensada pela elevação ou redução, pelo Senado Federal, das alíquotas de referência de que trata o § 1º, XII, de modo a preservar a arrecadação das esferas federativas, nos termos de lei complementar;
+>
+> II - somente entrará em vigor com o início da produção de efeitos do ajuste das alíquotas de referência de que trata o inciso I deste parágrafo.
+>
+> § 10. Os Estados, o Distrito Federal e os Municípios poderão optar por vincular suas alíquotas à alíquota de referência de que trata o § 1º, XII.
+>
+> § 11. Projeto de lei complementar em tramitação no Congresso Nacional que reduza ou aumente a arrecadação do imposto SOMENTE será apreciado se acompanhado de estimativa de impacto no valor das alíquotas de referência de que trata o § 1º, XII.
+>
+> § 12. A devolução de que trata o § 5º, VIII, não será considerada nas bases de cálculo de que tratam os arts. 29-A, 198, § 2º, 204, parágrafo único, 212, 212-A, II, e 216, § 6º, não se aplicando a ela, ainda, o disposto no art. 158, IV, "b".
+>
+> § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
 ### Art. 156-B: Comitê Gestor do IBS
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
@@ -356,6 +490,16 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - Art. 150, VI, "b": entidades religiosas e templos de qualquer culto, <mark style="background:#fff88f">inclusive suas organizações assistenciais e beneficentes</mark> (nova redação da EC 132). A imunidade compreende somente patrimônio, renda e serviços relacionados às <mark style="background:#fff88f">finalidades essenciais</mark> das entidades.
 - Art. 150, § 2º: a imunidade recíproca (VI, "a") vale para autarquias e fundações instituídas e mantidas pelo poder público e para a <mark style="background:#fff88f">empresa pública prestadora de serviço postal</mark>, no que se refere a patrimônio, renda e serviços vinculados às suas finalidades essenciais ou delas decorrentes (nova redação da EC 132).
 
+
+> [!quote]- Texto literal: Art. 150, VI, "b" e § 2º (EC 132/2023, art. 1º, PDF pp. 8-9)
+> "Art. 150. […]
+>
+> VI - […]
+>
+> b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;
+>
+> § 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes . […]”
+
 ### Imposto Seletivo (art. 153, VIII e § 6º)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
@@ -380,6 +524,28 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 | V | <mark style="background:#fff88f">Pode ter o mesmo fato gerador e base de cálculo</mark> de outros tributos |
 | VI | Alíquotas fixadas em <mark style="background:#fff88f">lei ordinária</mark>, específicas (por unidade de medida) ou ad valorem |
 | VII | Na <mark style="background:#fff88f">extração</mark>, cobrado independentemente da destinação; alíquota máxima de <mark style="background:#fff88f">1%</mark> do valor de mercado do produto |
+
+
+> [!quote]- Texto literal: Art. 153, VIII e § 6º (EC 132/2023, art. 1º, PDF pp. 9-10)
+> "Art. 153. […]
+>
+> VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar;
+>
+> § 6º O imposto previsto no inciso VIII do caput deste artigo:
+>
+> I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações;
+>
+> II - incidirá uma única vez sobre o bem ou serviço;
+>
+> III - não integrará sua própria base de cálculo;
+>
+> IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V;
+>
+> V - PODERÁ ter o mesmo fato gerador e base de cálculo de outros tributos;
+>
+> VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, OU ad valorem;
+>
+> VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota MÁXIMA corresponderá a 1% (um por cento) do valor de mercado do produto."
 
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -543,6 +709,127 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > [!quote]- Texto literal: Art. 195, V (IMPORTANTE no resumo) (Resumo EC 132, p. 28)
 >
 > V – Sobre bens e serviços, nos termos de lei complementar (CBS).
+
+
+
+### Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Art. 43, § 4º:** sempre que possível, a concessão dos incentivos regionais do § 2º, III, considerará critérios de <mark style="background:#fff88f">sustentabilidade ambiental e redução das emissões de carbono</mark> (EC 132/2023, PDF p. 3).
+- **Art. 50:** a Câmara, o Senado ou qualquer de suas Comissões podem convocar Ministro de Estado, titulares de órgãos subordinados à Presidência da República <mark style="background:#fff88f">ou o Presidente do Comitê Gestor do IBS</mark> para prestarem informações sobre assunto previamente determinado; a **ausência sem justificação adequada** é **crime de responsabilidade** (p. 3).
+- **Art. 105, I, j:** compete ao **STJ**, **originariamente**, julgar os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do IBS, relacionados aos tributos dos **arts. 156-A e 195, V** (p. 3). O PDF anota (p. 4) que a EC 132 criou o IBS e a CBS, e por isso o STJ é o foro desses conflitos. Ainda na p. 3, o PDF marca uma questão da FGV 2024 (#3195369) junto ao art. 43.
+
+> [!quote]- Texto literal: arts. 43, § 4º, 50 e 105, I, j (EC 132/2023, art. 1º, PDF p. 3)
+> "Art. 43. […]
+>
+> § 4º Sempre que possível, a concessão dos incentivos regionais a que se refere o § 2º, III, considerará critérios de sustentabilidade ambiental e redução das emissões de carbono." (NR) "Art. 50. A Câmara dos Deputados e o Senado Federal, ou qualquer de suas Comissões, poderão convocar Ministro de Estado, quaisquer titulares de órgãos diretamente subordinados à Presidência da República ou o Presidente do Comitê Gestor do Imposto sobre Bens e Serviços para prestarem, pessoalmente, informações sobre assunto previamente determinado, importando crime de responsabilidade a ausência sem justificação adequada. […]
+>
+> "Art. 105. […]
+>
+> I - […]
+>
+> j) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V;
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] — o Comitê Gestor, que o art. 50 e o art. 105 mencionam.
+
+### EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239
+- [ ] status [dom:: 0] [peso:: 3]
+
+O art. 3º da EC 132 traz um segundo conjunto de alterações na CF, com efeitos a partir de 2027 (a tabela de vigência está no heading das disposições finais). O que ainda não estava no cofre (EC 132/2023, PDF pp. 64-70):
+
+- **Art. 37, § 17:** <mark style="background:#fff88f">lei complementar</mark> estabelecerá **normas gerais** para as administrações tributárias da União, dos Estados, do DF e dos Municípios, sobre **deveres, direitos e garantias** dos servidores das carreiras do inciso XXII.
+- **Art. 37, § 18:** para o teto do inciso XI, os servidores de carreira das administrações tributárias **estaduais, distrital e municipais** sujeitam-se ao **limite aplicável aos servidores da União**.
+- **Art. 195, § 9º:** as contribuições do inciso I podem ter **alíquotas diferenciadas** por atividade econômica, uso intensivo de mão de obra, porte da empresa ou condição estrutural do mercado de trabalho; **bases de cálculo diferenciadas** só no caso da alínea *c* do inciso I.
+- **Art. 195, § 19:** a devolução do § 18 **não** é computada na receita corrente líquida da União (arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º) e **não** integra a base de cálculo do art. 239.
+- **Art. 239:** <mark style="background:#fff88f">18%</mark> da arrecadação da contribuição do art. 195, V (CBS) e a da contribuição ao PFPSP financiam o **seguro-desemprego**, outras ações da previdência social e o **abono**; o § 3º assegura **1 salário mínimo anual** aos empregados que ganhem até **2 salários mínimos** de empregadores que recolhem essas contribuições.
+
+O mesmo artigo repete, na redação de 2027, os arts. 146, III, *d*, 153, V, 156-A, § 1º, IX, e 225, § 1º, VIII (no literal abaixo).
+
+> [!quote]- Texto literal: EC 132/2023, art. 3º (PDF pp. 64-70)
+> Art. 3º A Constituição Federal passa a vigorar com as seguintes alterações:
+>
+> "Art. 37. […]
+>
+> § 17. Lei complementar estabelecerá normas gerais aplicáveis às administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, dispondo sobre deveres, direitos e garantias dos servidores das carreiras de que trata o inciso XXII do caput.
+>
+> § 18. Para os fins do disposto no inciso XI do caput deste artigo, os servidores de carreira das administrações tributárias dos Estados, do Distrito Federal e dos Municípios sujeitam-se ao limite aplicável aos servidores da União."
+>
+> "Art. 146. […]
+>
+> III – […]
+>
+> d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A e das contribuições previstas no art. 195, I e V. […]"
+>
+> "Art. 153. […]
+>
+> V - operações de crédito e câmbio ou relativas a títulos ou valores mobiliários; […]"
+>
+> "Art. 156-A. […]
+>
+> § 1º […]
+>
+> IX - não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, V; […]”
+>
+> "Art. 195. […]
+>
+> § 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso da alínea "c" do inciso I do caput.
+>
+> § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos impostos previstos nos arts. 153, VIII, e 156-A.
+>
+> § 19. A devolução de que trata o § 18:
+>
+> I - não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º;
+>
+> II - não integrará a base de cálculo para fins do disposto no art. 239."
+>
+> "Art. 225. […]
+>
+> § 1º […]
+>
+> VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação à contribuição de que trata o art. 195, V, e aos impostos a que se referem os arts. 155, II, e 156-A. […]"
+>
+> "Art. 239. A arrecadação correspondente a 18% (dezoito por cento) da contribuição prevista no art. 195, V, e a decorrente da contribuição para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, financiarão, nos termos em que a lei dispuser, o programa do seguro-desemprego , outras ações da previdência social e o abono de que trata o § 3º deste artigo.
+>
+> § 3º Aos empregados que percebam de empregadores que recolhem a contribuição prevista no art. 195, V, ou a contribuição para o Programa de Formação do Patrimônio do Servidor Público até 2 (dois) salários mínimos de remuneração mensal é assegurado o pagamento de 1 (um) salário mínimo anual , computado neste valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos programas, até a data de promulgação desta Constituição. […]"
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]] — os §§ 15 a 18 do art. 195; aqui entram os §§ 9º e 19.
+> - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]] — a tabela de vigência (art. 23), que situa as versões dos arts. 3º, 4º e 5º.
+
+### Fundeb e IBS (CF art. 212-A, II)
+- [ ] status [dom:: 0] [peso:: 3]
+
+Os fundos do inciso I do art. 212-A serão constituídos por <mark style="background:#fff88f">20%</mark> (EC 132/2023, PDF pp. 36-37): (a) das **parcelas dos Estados** no IBS; (b) da **parcela do DF** no IBS relativa à sua competência estadual; e (c) dos recursos dos arts. 155, I a III, 157, II, 158, II a IV, e 159, I, *a* e *b*, e II.
+
+> [!quote]- Texto literal: art. 212-A, II (EC 132/2023, art. 1º, PDF pp. 36-37)
+> "Art. 212-A. […]
+>
+> II - os fundos referidos no inciso I do caput deste artigo serão constituídos por 20% (vinte por cento):
+>
+> a) das parcelas dos Estados no imposto de que trata o art. 156-A;
+>
+> b) da parcela do Distrito Federal no imposto de que trata o art. 156-A, relativa ao exercício de sua competência estadual, nos termos do art. 156-A, § 2º; e
+>
+> c) dos recursos a que se referem os incisos I, II e III do caput do art. 155, o inciso II do caput do art. 157, os incisos II, III e IV do caput do art. 158 e as alíneas "a" e "b" do inciso I e o inciso II do caput do art. 159 desta Constituição; […]"
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — a repartição das receitas tributárias que alimenta o Fundeb.
+
+### Biocombustíveis e hidrogênio de baixa emissão (CF art. 225, § 1º, VIII)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">manter regime fiscal favorecido</mark> para **biocombustíveis** e **hidrogênio de baixa emissão de carbono**, na forma de **lei complementar**, para assegurar-lhes **tributação inferior** à dos combustíveis fósseis e **diferencial competitivo**, especialmente em relação às contribuições do art. 195 (I, *b*, IV e V) e do art. 239 e aos impostos dos arts. 155, II, e 156-A (EC 132/2023, art. 1º, PDF pp. 37-38). ⚠️ Na redação do **art. 3º** da EC (p. 69), a referência passa a ser **só à contribuição do art. 195, V**, e aos impostos dos arts. 155, II, e 156-A.
+
+> [!quote]- Texto literal: art. 225, § 1º, VIII (EC 132/2023, art. 1º, PDF pp. 37-38)
+> "Art. 225. […]
+>
+> § 1º […]
+>
+> VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A. […]"
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — a tributação de bens prejudiciais ao meio ambiente, no outro extremo.
 
 
 ## Disposições Preliminares. IBS/CBS sobre Operações I
@@ -1432,6 +1719,34 @@ Definições para o art. 156-A, § 6º, II:
 - II: os demais serviços financeiros seguem o regime específico, com alíquotas e bases definidas para <mark style="background:#fff88f">manter, até o final do quinto ano</mark> da entrada em vigor do regime, a carga dos tributos extintos incidente sobre as operações de crédito na data da promulgação; em caráter específico, mantém-se a carga sobre operações do <mark style="background:#fff88f">FGTS</mark>, com alíquota e base diferenciadas e sem o prazo do inciso.
 - § 2º: o tratamento do FGTS pode, nos termos de LC, ser estendido a outros fundos garantidores ou executores de políticas públicas previstos em lei.
 
+
+> [!quote]- Texto literal: EC 132/2023, art. 10 (PDF pp. 85-87)
+> Art. 10 Para fins do disposto no inciso II do § 6º do art. 156-A da Constituição Federal, consideram-se:
+>
+> I - serviços financeiros:
+>
+> a) operações de crédito, câmbio, seguro, resseguro, consórcio, arrendamento mercantil, faturização, securitização, previdência privada, capitalização, arranjos de pagamento, operações com títulos e valores mobiliários, inclusive negociação e corretagem, e outras que impliquem captação, repasse, intermediação, gestão ou administração de recursos;
+>
+> b) outros serviços prestados por entidades administradoras de mercados organizados, infraestruturas de mercado e depositárias centrais e por instituições autorizadas a funcionar pelo Banco Central do Brasil, na forma de lei complementar;
+>
+> II - operações com bens imóveis:
+>
+> a) construção e incorporação imobiliária;
+>
+> b) parcelamento do solo e alienação de bem imóvel;
+>
+> c) locação e arrendamento de bem imóvel;
+>
+> d) administração e intermediação de bem imóvel.
+>
+> § 1º Em relação às instituições financeiras bancárias:
+>
+> I - não se aplica o regime específico de que trata o art. 156-A, § 6º, II, da Constituição Federal aos serviços remunerados por tarifas e comissões, observado o disposto nas normas expedidas pelas entidades reguladoras;
+>
+> II - os demais serviços financeiros sujeitam- se ao regime específico de que trata o art. 156-A, § 6º, II, da Constituição Federal, devendo as alíquotas e as bases de cálculo ser definidas de modo a manter, em caráter geral, até o final do quinto ano da entrada em vigor do regime, a carga tributária decorrente dos tributos extintos por esta Emenda Constitucional incidente sobre as operações de crédito na data de sua promulgação, e a manter, em caráter específico, aquela incidente sobre as operações relacionadas ao fundo de garantia por tempo de serviço, podendo, neste caso, definir alíquota e base de cálculo diferenciadas e abranger os serviços de que trata o inciso I deste parágrafo, não se lhes aplicando o prazo previsto neste inciso.
+>
+> § 2º O disposto no § 1º, II, em relação ao fundo de garantia do tempo de serviço, poderá, nos termos da lei complementar, ser estendido para outros fundos garantidores ou executores de políticas públicas previstos em lei.
+
 ## Compensações e fundos (EC 132, arts. 7º, 12 a 15)
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -1541,6 +1856,77 @@ As leis instituidoras de IBS e CBS estabelecem mecanismos, <mark style="backgrou
 - § 4º: a União, mediante acordo com o Amazonas, pode reduzir o alcance dos instrumentos do § 1º, condicionado a aportes adicionais ao fundo, assegurada a diversificação econômica e <mark style="background:#fff88f">antecedência mínima de 3 anos</mark>.
 - § 5º: aos mecanismos do caput não se aplicam os incisos III e IV do art. 149-B.
 - § 6º: LC institui o <mark style="background:#fff88f">Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá</mark>, com recursos da União e por ela gerido. § 7º: integrado pelos Estados onde ficam as áreas de livre comércio, observando no que couber o § 3º, I e II e o § 4º.
+
+
+> [!quote]- Texto literal: ADCT, art. 92-B (EC 132/2023, art. 2º, PDF pp. 39-41)
+> "Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, com ou sem contrapartidas, para manter, em caráter geral, o diferencial competitivo assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em 31 de maio de 2023, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias.
+>
+> § 1º Para assegurar o disposto no caput, serão utilizados, isolada ou cumulativamente, instrumentos fiscais, econômicos ou financeiros.
+>
+> § 2º Lei complementar instituirá Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas, que será constituído com recursos da União e por ela gerido, com a efetiva participação do Estado do Amazonas na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação das atividades econômicas no Estado.
+>
+> § 3º A lei complementar de que trata o § 2º:
+>
+> I - estabelecerá o montante mínimo de aporte anual de recursos ao Fundo, bem como os critérios para sua correção;
+>
+> II - preverá a possibilidade de utilização dos recursos do Fundo para compensar eventual perda de receita do Estado do Amazonas em função das alterações no sistema tributário decorrentes da instituição dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal.
+>
+> § 4º A União, mediante acordo com o Estado do Amazonas, poderá reduzir o alcance dos instrumentos previstos no § 1º, condicionado ao aporte de recursos adicionais ao Fundo de que trata o § 2º, asseguradas a diversificação das atividades econômicas e a antecedência mínima de 3 (três) anos .
+>
+> § 5º Não se aplica aos mecanismos previstos no caput o disposto nos incisos III e IV do caput do art. 149-B da Constituição Federal.
+>
+> § 6º Lei complementar instituirá Fundo de Desenvolvimento Sustentável dos Estados da Amazônia Ocidental e do Amapá, que será constituído com recursos da União e por ela gerido, com a efetiva participação desses Estados na definição das políticas, com o objetivo de fomentar o desenvolvimento e a diversificação de suas atividades econômicas.
+>
+> § 7º O Fundo de que trata o § 6º será integrado pelos Estados onde estão localizadas as áreas de livre comércio de que trata o caput observará, no que couber, o disposto no § 3º, I e II, sendo, quanto a este inciso, considerados os respectivos Estados, e no § 4º."
+
+> [!warning]- Conferir: § 7º do art. 92-B tal como aparece no PDF
+> No PDF, o § 7º lê "[…] as áreas de livre comércio de que trata o caput observará, no que couber […]", sem a vírgula e a conjunção que o sentido pede entre "caput" e "observará". O literal acima copia o PDF sem alterar. Confira a redação no texto oficial antes de decorar esse parágrafo.
+
+## ADCT: desvinculação de receitas (arts. 76-A e 76-B)
+- [ ] status [dom:: 0] [peso:: 3]
+
+São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f">até 31 de dezembro de 2032</mark>, <mark style="background:#fff88f">30%</mark> das receitas relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até essa data, seus adicionais e acréscimos legais, e outras receitas correntes (EC 132/2023, art. 2º, PDF pp. 38-39):
+
+- **Art. 76-A:** dos **Estados e do Distrito Federal**.
+- **Art. 76-B:** dos **Municípios**.
+
+> [!quote]- Texto literal: ADCT, arts. 76-A e 76-B (EC 132/2023, art. 2º, PDF pp. 38-39)
+> "Art. 76-A. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Estados e do Distrito Federal relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. […]"
+>
+> "Art. 76-B. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) das receitas dos Municípios relativas a impostos, taxas e multas, já instituídos ou que vierem a ser criados até a referida data, seus adicionais e respectivos acréscimos legais, e outras receitas correntes. […]"
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] — o outro dispositivo do ADCT, no mesmo artigo da EC, com data-limite própria.
+
+## ADCT: conta especial e Fundos de Combate à Pobreza (arts. 82 e 104, IV)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Art. 104, IV** (redação do art. 2º da EC, p. 41): os **Estados e o Comitê Gestor do IBS** reterão os repasses dos §§ 1º e 2º do art. 158 da CF e os depositarão na **conta especial do art. 101** do ADCT, para uso como ali previsto.
+- **Art. 104, IV** (redação do art. 5º da EC, pp. 75-76): só o **Comitê Gestor** retém os repasses do § 2º do art. 158 e os deposita na conta especial do art. 101.
+- **Art. 82, § 1º** (art. 5º da EC, p. 75): Estados, DF e Municípios devem instituir **Fundos de Combate à Pobreza**, geridos com participação da sociedade civil; para financiá-los pode ser destinado **percentual do IBS** e dos recursos dos **arts. 131 e 132** do ADCT, nos limites da lei complementar, **sem** aplicar a esses valores o art. 158, IV. O § 2º foi **revogado**.
+
+> [!quote]- Texto literal: ADCT, art. 104, IV (EC 132/2023, art. 2º, PDF p. 41)
+> "Art. 104. […]
+>
+> IV - os Estados e o Comitê Gestor do Imposto sobre Bens e Serviços reterão os repasses previstos, respectivamente, nos §§ 1º e 2º do art. 158 da Constituição Federal e os depositarão na conta especial referida no art. 101 deste Ato das Disposições Constitucionais Transitórias, para utilização como nele previsto. […]"
+
+> [!quote]- Texto literal: ADCT, arts. 82 e 104, IV, na redação do art. 5º da EC (PDF pp. 75-76)
+> Art. 5º O Ato das Disposições Constitucionais Transitórias passa a vigorar com as seguintes alterações:
+>
+> "Art. 82. Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza , devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil.
+>
+> § 1º Para o financiamento dos Fundos Estaduais, Distrital e Municipais, poderá ser destinado percentual do imposto previsto no art. 156-A da Constituição Federal e dos recursos distribuídos nos termos dos arts. 131 e 132 deste Ato das Disposições Constitucionais Transitórias, nos limites definidos em lei complementar, não se aplicando, sobre estes valores, o disposto no art. 158, IV, da Constituição Federal.
+>
+> § 2º (Revogado)."
+>
+> "Art. 104. […]
+>
+> IV - o Comitê Gestor do Imposto sobre Bens e Serviços reterá os repasses previstos no § 2º do art. 158 da Constituição Federal e os depositará na conta especial referida no art. 101 deste Ato das Disposições Constitucionais Transitórias, para utilização como nele previsto. […]"
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — o Fundo de Combate à Pobreza na lei complementar.
+> - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]] — tabela de vigência das versões do art. 2º e do art. 5º da EC.
+
 
 ## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
@@ -2903,3 +3289,463 @@ Art. 145: essa compensação <mark>não se aplica ao optante do Simples Nacional
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)]] — mesma pegadinha em espelho: 240 parcelas (saldo credor geral) × 12 parcelas (estoque de ICMS-ST).
+
+## ITCMD: conceitos do Livro II (arts. 146 e 147)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark style="background:#fff88f">Estados e do Distrito Federal</mark> (art. 155, I, da CF) (LC 227/2026, PDF p. 169). O art. 147 fixa os conceitos que o resto do Livro usa:
+
+- **Excesso de meação ou de quinhão:** na partilha ou adjudicação do patrimônio comum, o que for atribuído a um cônjuge, companheiro ou herdeiro **acima da fração ideal** a que tem direito pela lei civil. Incide só o **excesso**, não a meação em si (anotação do PDF, p. 169).
+- **Pessoas vinculadas:** cônjuge, companheiro ou parente (consanguíneo ou afim) **até o 3º grau**; pessoa jurídica cujo diretor ou administrador seja um deles em relação ao sucessor ou donatário; e a pessoa jurídica em relação à pessoa física sócia, titular ou cotista (p. 170).
+- **Causa mortis:** a transmissão aos sucessores **na data do óbito, ainda que presumido**, incluída a reversão gratuita dos bens de **trust no exterior** ao beneficiário por força do falecimento do instituidor (p. 170).
+- **Sucessor:** herdeiro, legatário, beneficiário, fiduciário, fideicomissário ou qualquer outro destinatário dos bens (p. 170).
+- **Doação:** qualquer ato jurídico **gratuito** pelo qual o doador transfere bens ou direitos, incluídos, entre outros, a transferência gratuita de bens incorpóreos (quotas e ações), a remissão de obrigação entre pessoas vinculadas, o excesso de meação ou quinhão, a transferência de frutos não usufruídos ao nu-proprietário, a reversão de trust sem relação com o falecimento e a transmissão onerosa **declarada em simulação** a ato gratuito (p. 171).
+- <mark style="background:#fff88f">**Não é doação**</mark> a transmissão gratuita que decorre de: **dever jurídico** (alimentos familiares ou compensatórios, gastos ordinários com educação, saúde, sustento, defesa em processo, enxoval); **remuneração** de serviço prestado gratuitamente (doação remuneratória); **indenização**, repetição de indébito ou restituição de lucro indevido (alínea *g*, p. 171). Nada disso é fato gerador.
+- **Instituição sem fins lucrativos (relevância pública e social):** a que **não efetua distribuição de lucro a qualquer título** e se dedica à promoção dos direitos fundamentais e das políticas sociais e ambientais dos arts. 5º, 6º e Título VIII da CF (p. 171).
+- **Trust:** a figura contratual do art. 12 da Lei 14.754/2023 (p. 172).
+
+⚠️ **Simulação presumida** (parágrafo único): presume-se onerosa em simulação a ato gratuito a transmissão a pessoa **que não comprove capacidade financeira** ou **vinculada ao real destinatário** da liberalidade (p. 173).
+
+> [!quote]- Texto literal: arts. 146 e 147 (LC 227/2026, PDF pp. 169-173)
+> Art. 146 Este Livro dispõe sobre o Imposto sobre Transmissão Causa mortis e Doação de Quaisquer Bens ou Direitos (ITCMD), de competência dos Estados e do Distrito Federal, de que trata o inciso I do caput do art. 155 da Constituição Federal.
+>
+> Art. 147. Para os fins deste Livro, considera-se:
+>
+> I - excesso de meação ou de quinhão: a divisão de patrimônio comum, na partilha ou na adjudicação, em que for atribuído a um dos cônjuges, a um dos companheiros ou a qualquer herdeiro, patrimônio superior à fração ideal a que faça jus, conforme determinado pela lei civil;
+>
+> II - pessoas vinculadas:
+>
+> a) cônjuge, companheiro ou parente, consanguíneo ou afim, até o terceiro grau;
+>
+> b) pessoa jurídica que tenha como diretor ou administrador cônjuge, companheiro ou parente, consanguíneo ou afim, até o terceiro grau, de sucessor ou donatário; ou
+>
+> c) pessoa jurídica com relação à pessoa física sócia, titular ou cotista;
+>
+> III - bem ou direito: qualquer bem móvel ou imóvel, na definição da legislação civil, com expressão econômica, tais como os semoventes, os títulos de crédito, as aplicações financeiras, as quotas ou ações de sociedades, as quotas de fundos de investimento, os direitos autorais, os direitos oriundos de propriedade industrial e os direitos da personalidade na sua dimensão patrimonial;
+>
+> IV - transmissão causa mortis: a realizada aos sucessores do de cujus na data de seu óbito, ainda que presumido, inclusive a reversão gratuita da titularidade dos bens e direitos objeto de trust no exterior em favor do beneficiário por força do falecimento do instituidor;
+>
+> V - sucessor: o herdeiro, o legatário, o beneficiário, o fiduciário e o fideicomissário ou qualquer outra pessoa física ou jurídica que seja destinatária dos bens e direitos;
+>
+> VI - doação: qualquer ato jurídico gratuito em razão do qual o doador transfira bens ou direitos a outrem, com inclusão, entre outros, de:
+>
+> a) transferência gratuita de bens incorpóreos, inclusive quotas ou ações de sociedade;
+>
+> b) remissão de obrigação oriunda de atos onerosos entre pessoas vinculadas;
+>
+> c) excessos de meação ou quinhão em partilha ou adjudicação de patrimônio comum, como as oriundas de inventário, divórcio e dissolução de condomínio;
+>
+> d) transferência gratuita de frutos não usufruídos pelo usufrutuário para o nu-proprietário;
+>
+> e) a reversão gratuita da titularidade dos bens e direitos objeto de trust no exterior em favor do beneficiário em razão de fato não relacionado diretamente ao falecimento do instituidor, independentemente de a transferência ocorrer antes ou depois desse falecimento;
+>
+> f) a transmissão declarada como onerosa em simulação a ato gratuito;
+>
+> g) transmissões gratuitas de bens e direitos, exceto as provenientes de:
+>
+> 1. dever jurídico, como as oriundas de direito de família, a exemplo da prestação de alimentos familiares ou compensatórios e dos gastos ordinários na educação, no tratamento de saúde, no sustento, na defesa em processo judicial ou administrativo, no enxoval ou no sustento de familiar;
+>
+> 2. remuneração a serviços prestados gratuitamente, como as doações remuneratórias;
+>
+> 3. indenização, repetição de indébito ou restituição de lucro indevido;
+>
+> VII - instituições sem fins lucrativos com finalidade de relevância pública e social: aquelas que não efetuam distribuição de lucro a qualquer título e que se dedicam à promoção dos direitos fundamentais e das políticas sociais e ambientais previstos, respectivamente, nos arts. 5º e 6º e no Título VIII da Constituição Federal;
+>
+> VIII - trust: figura contratual definida no art. 12 da Lei nº 14.754, de 12 de dezembro de 2023.
+>
+> Parágrafo único. Presume-se declarada como onerosa em simulação a ato gratuito, nos termos da alínea "f" do inciso VI deste artigo, a transmissão a pessoa:
+>
+> I - que não comprove capacidade financeira; ou
+>
+> II - vinculada ao real destinatário da liberalidade.
+
+> [!tip]- Lupa: o que é (e o que não é) doação para o ITCMD
+> **A ideia em uma frase:** o ITCMD alcança a transferência **gratuita** que enriquece o donatário sem que exista dever, pagamento ou reparação por trás; o que tem causa obrigatória fica fora do conceito.
+> **O passo a passo:** (1) a transferência é gratuita? Se não, nem entra. (2) Decorre de **dever jurídico** (alimentos, gastos ordinários com educação, saúde, sustento)? Não é doação. (3) **Remunera** um serviço prestado de graça (doação remuneratória)? Não é doação. (4) É **indenização**, repetição de indébito ou restituição de lucro indevido? Não é doação. (5) Passou por todos os filtros? É doação e é fato gerador. Exemplo do próprio art. 147: gastos ordinários com a saúde de um familiar ficam fora; o excesso de meação em divórcio entra (VI, *c*).
+> **O erro clássico:** tratar como doação tudo o que é gratuito, esquecendo as três exceções da alínea *g*; e, na instituição sem fins lucrativos, aceitar "distribuição parcial" de lucro: o texto fala em **qualquer título**, sem exceção (inciso VII).
+
+> [!info]- Ponte
+> - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: vedação de distribuição de lucro da instituição sem fins lucrativos (art. 147, VII); o Livro todo foi 6 de 6 erros no caderno C04.
+> - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — a competência constitucional (art. 155, I) de que o art. 146 parte.
+
+## ITCMD: fato gerador (art. 148)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor econômico**, havidos por <mark style="background:#fff88f">sucessão causa mortis</mark> ou por <mark style="background:#fff88f">doação</mark> (art. 148, caput, p. 173).
+
+- **Trust e fidúcia (§ 1º):** incide nas transmissões causa mortis e doações decorrentes de contratos no exterior com características similares às do trust, e nos contratos de fidúcia no País com características similares, **salvo** se o domicílio do adquirente for no exterior.
+- **Um fato gerador por adquirente (§ 2º):** ocorrem **tantos fatos geradores distintos quantos forem os sucessores ou donatários**, em relação a cada ente competente, ainda que os bens sejam indivisíveis, respeitada a fração ideal de cada um.
+- **Sem depender de inventário (§ 3º):** o fato gerador da transmissão causa mortis **independe** da instauração de inventário ou arrolamento, judicial ou extrajudicial.
+
+> [!quote]- Texto literal: art. 148 (LC 227/2026, PDF p. 173)
+> Art. 148 O ITCMD incide sobre a transmissão de quaisquer bens ou direitos para os quais se possa atribuir valor econômico, havidos por:
+>
+> I - sucessão causa mortis; ou
+>
+> II - doação.
+>
+> § 1º O imposto incide nas transmissões causa mortis e doações decorrentes de contratos no exterior com características similares às do trust, bem como aos contratos de fidúcia no País que vierem a ser instituídos com características similares às do trust, salvo se o domicílio do adquirente for no exterior, conforme definido nesta Lei Complementar.
+>
+> § 2º Ocorrem tantos fatos geradores distintos quantos sejam os sucessores ou donatários, em relação a cada ente federativo competente para exigir o ITCMD, ainda que os bens ou direitos sejam indivisíveis, respeitada a fração ideal de cada adquirente.
+>
+> § 3º A ocorrência do fato gerador na transmissão causa mortis independe da instauração de inventário ou arrolamento, judicial ou extrajudicial.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Estadual (BA)#Fato Gerador, Doação e Não Incidência (arts. 1º-3º)]] — a lei baiana do ITD, para comparar com a norma geral.
+> - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]] — as definições de doação, sucessor e trust que este artigo usa.
+
+## ITCMD: imunidades e não incidência (arts. 149 e 150)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da condição de quem recebe ou do objeto) e a **não incidência** (art. 150, situações em que o fato gerador não se configura). Quadro-resumo montado a partir do texto (LC 227/2026, PDF pp. 174-179):
+
+| | Imunidade (art. 149) | Não incidência (art. 150) |
+| --- | --- | --- |
+| **Natureza** | Quem recebe (inciso I), o objeto (inciso II) ou a doação (inciso III) | Situações fora do fato gerador (incisos I a VII) |
+| **Sucessor ou donatário imune** | Entes federativos; autarquias e fundações do poder público e a empresa pública de serviço postal; templos e entidades religiosas (e suas organizações assistenciais e beneficentes); partidos e suas fundações; entidades sindicais de trabalhadores; instituições sem fins lucrativos de relevância pública e social (inclusive institutos científicos e tecnológicos) | — |
+| **Objeto** | Livros, jornais, periódicos e papel de impressão; fonogramas e videofonogramas musicais produzidos no Brasil com obras de autores brasileiros ou interpretadas por artistas brasileiros, e os suportes | — |
+| **Doação** | Destinada, no Executivo da União, a projetos socioambientais ou de mudanças climáticas e a instituições federais de ensino; feita pelas instituições das alíneas *c*, *d*, *e* e *f* na consecução das finalidades essenciais; de imóveis desapropriados para reforma agrária, ao beneficiário | — |
+| **Outras situações** | — | Renúncia sem ressalva ou condição em benefício do monte; extinção de usufruto ou outro direito real que consolida a propriedade plena no instituidor; previdência privada complementar, seguro, pecúlio e similares onerosos aleatórios; extinção do fideicomisso; transmissão ao trustee (presunção de onerosidade); transmissão do trustee ao beneficiário (instituidor ou negócio oneroso); falecimento de funcionário diplomático ou consular estrangeiro |
+
+**Condições do gozo da imunidade (§§ 1º a 4º do art. 149):**
+- A imunidade vale **exclusivamente** para bens e direitos ligados às **finalidades essenciais** (autarquias e fundações, e entidades das alíneas *c* a *f*).
+- Partidos, sindicatos e instituições sem fins lucrativos (e a doação da alínea *b* do inciso III) exigem, **cumulativamente**, os requisitos do **art. 14 do CTN**: não distribuir patrimônio ou rendas, aplicar integralmente no País os recursos e manter escrituração.
+- Para as instituições sem fins lucrativos de relevância pública e social e a doação da alínea *b*, a imunidade vale **a partir da data do protocolo** da declaração de cumprimento dos requisitos na administração tributária estadual ou distrital.
+- A legislação do ente pode criar **mecanismos simplificados** de verificação e **sobrestar** os efeitos da imunidade se houver fundados indícios de fraude; a imunidade é **anulada ou cassada de ofício**, a qualquer tempo, com contraditório e ampla defesa, quando o beneficiário não cumpria ou deixou de cumprir as condições; e a imunidade **não dispensa** as obrigações acessórias.
+
+⚠️ **Pegadinhas do bizu e do PDF:** a **extinção do fideicomisso** não incide, **independentemente** de a propriedade se consolidar no fiduciário ou no fideicomissário (art. 150, IV). A anotação do PDF (p. 170) lembra que, na **instituição** do fideicomisso, o contribuinte é o **fiduciário** e, na **substituição**, o **fideicomissário**, mas isso é anotação, não texto da lei. Em previdência privada, o PDF registra o **STF, Tema 1.214**: é inconstitucional o ITCMD sobre o repasse de VGBL e PGBL aos beneficiários na morte do titular (p. 178, anotação).
+
+> [!quote]- Texto literal: art. 149 (LC 227/2026, PDF pp. 174-176)
+> Art. 149. É imune ao ITCMD:
+>
+> I - a transmissão causa mortis ou por doação em que figure como sucessor ou donatário:
+>
+> a) a União, os Estados, o Distrito Federal e os Municípios;
+>
+> b) as autarquias, as fundações instituídas e mantidas pelo poder público e a empresa pública prestadora de serviço postal;
+>
+> c) as entidades religiosas e os templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes;
+>
+> d) os partidos políticos, inclusive as suas fundações;
+>
+> e) as entidades sindicais de trabalhadores; e
+>
+> f) as instituições sem fins lucrativos com finalidade de relevância pública e social, incluídos os institutos científicos e tecnológicos;
+>
+> II - a transmissão causa mortis ou por doação:
+>
+> a) de livros, jornais e periódicos e do papel destinado a sua impressão; e
+>
+> b) de fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros, bem como os suportes materiais ou arquivos digitais que os contenham;
+>
+> III - a doação:
+>
+> a) destinada, no âmbito do Poder Executivo da União:
+>
+> 1. a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas; e
+>
+> 2. às instituições federais de ensino;
+>
+> b) feita pelas instituições a que se referem as alíneas "c", "d", "e" e "f" do inciso I deste artigo, na consecução das suas finalidades essenciais;
+>
+> c) de imóveis desapropriados para fins de reforma agrária, para o beneficiário do programa.
+>
+> § 1º O gozo das imunidades de que trata este artigo aplica-se:
+>
+> I - exclusivamente às transmissões de bens ou direitos relacionados às suas finalidades essenciais, ou às delas decorrentes, na hipótese da alínea "b" do inciso I do caput deste artigo;
+>
+> II - exclusivamente às transmissões de bens ou direitos relacionados às suas finalidades essenciais, ou às delas decorrentes, na hipótese das alíneas "c" a "f" do inciso I e da alínea "b" do inciso III do caput deste artigo;
+>
+> III - exclusivamente às pessoas jurídicas sem fins lucrativos que atendam, de forma cumulativa, aos requisitos previstos no art. 14 da Lei nº 5.172, de 25 de outubro de 1966, nas hipóteses previstas nas alíneas "d", "e" e "f" do inciso I e na alínea "b" do inciso III do caput deste artigo;
+>
+> IV - a partir da data do protocolo de declaração que ateste o cumprimento dos requisitos legais, pela instituição, à administração tributária do Estado ou do Distrito Federal, conforme estabelecido na legislação estadual ou distrital, nas hipóteses previstas na alínea "f" do inciso I e na alínea "b" do inciso III do caput deste artigo.
+>
+> § 2º A legislação do ente federativo competente poderá estabelecer mecanismos simplificados para verificação da idoneidade das instituições sem fins lucrativos com finalidade pública e social, podendo ser sobrestados os efeitos da imunidade, quando houver fundados indícios de fraude.
+>
+> § 3º Observado o contraditório e a ampla defesa, o reconhecimento da imunidade pelo ente federativo será anulado ou cassado de ofício, a qualquer tempo, sempre que se apure que o beneficiário não satisfazia ou deixou de satisfazer as condições, ou não cumpria ou deixou de cumprir os requisitos, para o gozo do benefício.
+>
+> § 4º O disposto neste artigo não dispensa a prática de atos assecuratórios do cumprimento das obrigações acessórias previstas na legislação de regência do imposto.
+
+> [!quote]- Texto literal: art. 150 (LC 227/2026, PDF pp. 177-178)
+> Art. 150. O ITCMD não incide:
+>
+> I - sobre a renúncia à herança ou ao legado, desde que:
+>
+> a) seja feita sem ressalva ou condição, em benefício do monte; e
+>
+> b) não tenha o renunciante praticado qualquer ato que demonstre aceitação da herança ou do legado;
+>
+> II - na extinção de usufruto ou de qualquer outro direito real que resulte na consolidação da propriedade plena sob titularidade do instituidor do direito;
+>
+> III - sobre benefício devido em razão de contrato de previdência privada complementar, aberta ou fechada, de seguro, de pecúlio ou de similares negócios jurídicos onerosos com elementos de aleatoriedade, ainda que o beneficiário seja um terceiro;
+>
+> IV - sobre a extinção do fideicomisso, independentemente de a consolidação da propriedade reverter-se em proveito do fiduciário ou do fideicomissário;
+>
+> V - sobre a transmissão do bem ou do direito ao trustee diante da presunção da sua onerosidade, salvo se a transmissão for gratuita;
+>
+> VI - sobre a transmissão de bens e direitos do trustee ao beneficiário, nos casos de:
+>
+> a) o beneficiário ser o próprio instituidor; ou
+>
+> b) a instituição do trust tiver decorrido de um negócio oneroso entre o instituidor e o beneficiário;
+>
+> VII - sobre a transmissão causa mortis em decorrência do falecimento de funcionário de missão diplomática ou de repartição consular de carreira, e de seus respectivos dependentes que com ele vivam, desde que o funcionário falecido não seja brasileiro ou estrangeiro com residência permanente no Brasil, nos termos do item 4 do art. 39 do Decreto nº 56.435, de 8 de junho de 1965, que promulga a Convenção de Viena sobre Relações Diplomáticas, e da alínea "b" do art. 51 e do item 4 do art. 70 do Decreto nº 61.078, de 26 de julho de 1967, que promulga a Convenção de Viena sobre Relações Consulares.
+
+> [!tip]- Lupa: imunidade × não incidência
+> **A ideia em uma frase:** na imunidade o imposto existiria, mas a Constituição ou a lei protege **quem recebe** ou **o que se transmite**; na não incidência, o fato gerador **nem se configura**, e por isso o art. 150 lista situações, e não pessoas.
+> **O passo a passo:** (1) olhe **quem recebe**: é ente federativo, autarquia, templo, partido, sindicato ou instituição sem fins lucrativos? Então confira o art. 149 e **o que o beneficiário exige** (finalidade essencial; requisitos do art. 14 do CTN; protocolo da declaração). (2) Olhe **o objeto**: livros, jornais e papel, fonogramas brasileiros. (3) Nenhum dos dois? Veja se a situação está no art. 150 (renúncia pura, usufruto que se extingue, previdência complementar e seguro, fideicomisso, trust, diplomata). Exemplo do texto: extinção de **fideicomisso** é sempre **não incidência**, mesmo que a propriedade passe ao fiduciário ou ao fideicomissário.
+> **O erro clássico:** dar à instituição sem fins lucrativos uma imunidade **automática**: ela vale só para o que se liga à finalidade essencial, só a partir do **protocolo da declaração** e pode ser **cassada de ofício** a qualquer tempo; e marcar "incide" para a extinção do fideicomisso porque a propriedade foi parar em alguém.
+
+> [!info]- Ponte
+> - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: fideicomisso (art. 150, IV) e instituição sem fins lucrativos (art. 147, VII), dentro do bloco de 6 erros em 6 questões.
+> - [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — o regime das imunidades na Constituição, para comparar com o rol do art. 149.
+
+## ITCMD: momento do fato gerador (art. 151)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O art. 151 diz **em que data** nasce o fato gerador. A regra muda conforme a transmissão e, na doação, conforme o ato que a formaliza (LC 227/2026, PDF pp. 179-181):
+
+- **Causa mortis:** a data do **óbito**; a data **provável do óbito** indicada na sentença de morte presumida **sem** declaração de ausência; a data em que a lei **autorizaria a abertura da sucessão definitiva**, na morte presumida **com** declaração de ausência; e a data do **óbito** na **substituição fideicomissária**.
+- **Doação:** a data da celebração do **contrato** (ainda que adiantamento da legítima); da formalização do **título translativo** (escritura pública de doação de imóveis ou documento equivalente registrável); da instituição de **usufruto** convencional ou outro direito real; da **renúncia à herança em favor de pessoa determinada**; da **homologação da partilha ou adjudicação** (inventário, divórcio, dissolução de união estável) quanto ao **excesso** de meação ou quinhão; da **escritura pública** de partilha ou adjudicação extrajudicial; do **registro** na junta comercial (quotas de empresas e empresário individual), no cartório de pessoas jurídicas (sociedades não mercantis), no órgão competente (demais participações) ou em órgão público (demais transmissões sujeitas a registro).
+- **Trust no exterior (§§ 1º a 3º):** o fato gerador ocorre no momento da **mudança de titularidade** ou do **falecimento do instituidor**, o **que ocorrer primeiro**; é causa mortis se decorrente do falecimento e doação se ocorrida em vida. Pode ser reputado ocorrido **antes** se o instituidor abdicar, de forma **irrevogável**, de direito sobre parcela do patrimônio do trust. Vale também para contratos similares no exterior e fidúcia no País.
+
+> [!quote]- Texto literal: art. 151 (LC 227/2026, PDF pp. 179-181)
+> Art. 151 Considera-se ocorrido o fato gerador:
+>
+> I - da transmissão causa mortis, na data:
+>
+> a) do óbito do titular dos bens e direitos;
+>
+> b) provável do óbito indicada na sentença de declaração da morte presumida sem decretação de ausência;
+>
+> c) em que a lei autorizaria a abertura da sucessão definitiva, no caso de morte presumida com declaração de ausência;
+>
+> d) do óbito, no caso de transmissão decorrente de substituição fideicomissária;
+>
+> II - da transmissão por doação, na data:
+>
+> a) da celebração do contrato, ainda que a título de adiantamento da legítima;
+>
+> b) da formalização do respectivo título translativo, assim considerada a escritura pública de doação de imóveis ou o documento equivalente passível de ser levado a registro no Cartório de Registro de Imóveis;
+>
+> c) da instituição de usufruto convencional ou de qualquer outro direito real;
+>
+> d) da renúncia à herança ou ao legado em favor de pessoa determinada;
+>
+> e) da homologação da partilha ou adjudicação, decorrente de inventário, divórcio ou dissolução de união estável, em relação ao excedente de meação ou de quinhão que beneficiar uma das partes;
+>
+> f) da lavratura da escritura pública de partilha ou adjudicação extrajudicial, decorrente de inventário, divórcio ou dissolução de união estável, em relação ao excedente de meação ou de quinhão que beneficiar uma das partes;
+>
+> g) do registro na junta comercial do ato de transmissão de quotas de participação em empresas ou do patrimônio de empresário individual;
+>
+> h) do registro no cartório de registro das pessoas jurídicas do ato de transmissão de quotas de participação em sociedades não mercantis;
+>
+> i) do registro no órgão de registro competente do ato de transmissão de participação nas sociedades não enquadradas nas alíneas "g" e "h" deste inciso;
+>
+> j) do registro em órgão público, nas demais transmissões sujeitas a registro.
+>
+> § 1º Nas transmissões dos bens e direitos para o beneficiário de trust no exterior, considera-se ocorrido o fato gerador do imposto no momento da mudança de titularidade dos bens e direitos para o beneficiário ou no momento do falecimento do instituidor, o que ocorrer primeiro, hipótese em que será considerada:
+>
+> I - transmissão causa mortis, se decorrente do falecimento do instituidor; ou
+>
+> II - doação, se ocorrida durante a vida do instituidor.
+>
+> § 2º A transmissão a que se refere o § 1º deste artigo poderá ser reputada ocorrida em momento anterior caso o instituidor abdique, em caráter irrevogável, a direito sobre parcela do patrimônio do trust.
+>
+> § 3º O disposto nos §§ 1º e 2º deste artigo aplica-se aos demais contratos no exterior com características similares às do trust, bem como aos contratos de fidúcia no País que vierem a ser instituídos com características similares às do trust.
+
+> [!tip]- Lupa: qual é a data do fato gerador
+> **A ideia em uma frase:** o fato gerador não é "a transmissão" em abstrato, é um **marco documental** escolhido pela lei: o óbito, no causa mortis, e o ato que formaliza a doação, que muda de documento para documento.
+> **O passo a passo:** (1) é causa mortis? Em regra, o **óbito**; se a morte é só presumida, vale a data da **sentença** (sem ausência) ou a da **sucessão definitiva** (com ausência). (2) É doação? Pergunte **como foi formalizada**: contrato; escritura pública de imóvel; usufruto; renúncia em favor de alguém; partilha (homologação) ou escritura extrajudicial; registro da quota na junta, no cartório de pessoas jurídicas ou em órgão público. (3) É trust no exterior? O que ocorrer **primeiro**: mudança de titularidade ou morte do instituidor. Exemplo do texto: no divórcio, o **excedente** de meação vira doação na **homologação** da partilha (ou na escritura pública, se for extrajudicial).
+> **O erro clássico:** usar a data do **contrato** ou a do **óbito** para tudo; e esquecer que, nas quotas de sociedade, o marco é o **registro** (junta comercial para as mercantis, cartório de pessoas jurídicas para as não mercantis).
+
+> [!info]- Ponte
+> - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, momento do fato gerador (art. 151) entre os 6 erros do caderno C04.
+> - [[P2 - Reforma Tributária#ITCMD: fato gerador (art. 148)]] — o que gera o imposto; aqui, quando.
+
+## ITCMD: base de cálculo e doações sucessivas (arts. 152 a 155)
+- [ ] status [dom:: 0] [peso:: 3]
+
+A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark> do bem ou direito transmitido (art. 152, caput, LC 227/2026, PDF p. 181). O resto do capítulo trata dos casos especiais:
+
+- **Dívidas do de cujus (art. 152, § 1º):** são deduzidas da base se **origem, autenticidade e preexistência** à morte forem comprovadas, conforme a legislação do ente.
+- **Aplicações financeiras (art. 152, § 2º):** o valor de mercado da aplicação **na data do fato gerador**.
+- **Bens financiados ou de consórcio (art. 153):** (I) o valor do bem acobertado por **seguro prestamista**; ou (II) nos demais casos, o valor de mercado **subtraído do valor presente do saldo devedor**.
+- **Quotas, ações e empresário individual (art. 154):** (I) com **mercado ativo nos 90 dias anteriores**, a **cotação de fechamento do dia anterior** à avaliação; (II) nos demais casos, metodologia tecnicamente idônea, que **contemple** eventual perspectiva de geração de caixa e corresponda, **no mínimo**, ao patrimônio líquido ajustado a valor de mercado, acrescido do fundo de comércio (pp. 181-182).
+- **Doações sucessivas (art. 155):** entre o mesmo doador e o mesmo donatário, somam-se todas as transmissões **no prazo da legislação estadual ou distrital**; o imposto é recalculado a cada doação com os bens anteriores adicionados à base, e se recolhe a diferença, **observada a progressividade** sobre o total no período. Objetivo, segundo anotação do PDF: evitar fragmentar doações para fugir da progressividade (p. 182).
+
+> [!quote]- Texto literal: arts. 152 a 155 (LC 227/2026, PDF pp. 181-182)
+> Art. 152. A base de cálculo do ITCMD é o valor de mercado do bem ou do direito transmitido.
+>
+> § 1º Serão deduzidas da base de cálculo do ITCMD as dívidas do de cujus cuja origem, autenticidade e preexistência à morte sejam comprovadas, conforme estabelecido na legislação do ente tributante.
+>
+> § 2º Quando se tratar de aplicações financeiras de qualquer natureza, a base de cálculo do ITCMD corresponderá ao valor de mercado da aplicação na data do fato gerador.
+>
+> Art. 153. Na transmissão de bens móveis ou imóveis financiados ou adquiridos na modalidade de consórcios, considera-se como base de cálculo:
+>
+> I - o valor do bem acobertado por seguro prestamista; ou
+>
+> II - o valor de mercado do bem, subtraído o valor presente do saldo devedor do financiamento ou consórcio, nas hipóteses distintas da prevista no inciso I do caput deste artigo.
+>
+> Art. 154. No caso de quotas ou ações de emissão de pessoas jurídicas ou no caso de empresário individual, a base de cálculo do ITCMD será determinada de acordo com as seguintes regras:
+>
+> I - quando as quotas ou ações forem negociadas em mercados organizados de valores mobiliários, incluídos os mercados de bolsa e de balcão organizado, com mercado ativo nos 90 (noventa) dias anteriores à data da avaliação, a base de cálculo corresponderá à cotação de fechamento do dia anterior da avaliação, conforme definido na legislação estadual ou distrital; e
+>
+> II - nos demais casos, a base de cálculo deverá ser calculada com metodologia tecnicamente idônea e adequada às quotas ou ações, inclusive o método técnico que contemple eventual perspectiva de geração de caixa do empreendimento, e deverá o valor corresponder, no mínimo, ao patrimônio líquido ajustado pela avaliação de ativos e passivos a valor de mercado, acrescido do valor de mercado do fundo de comércio, conforme estabelecido na legislação do ente tributante.
+>
+> Art. 155 Na hipótese de sucessivas doações entre o mesmo doador e o mesmo donatário:
+>
+> I - serão consideradas todas as transmissões realizadas a esse título, no prazo definido na legislação tributária estadual ou distrital;
+>
+> II - o valor do ITCMD devido será recalculado a cada nova doação, mediante a adição à base de cálculo dos valores dos bens anteriormente transmitidos; e
+>
+> III - o valor a recolher será o valor do ITCMD devido, nos termos do inciso II deste artigo, deduzidos os valores de ITCMD anteriormente recolhidos, observada a progressividade da alíquota prevista na legislação estadual ou distrital com base no valor total das doações no período.
+
+> [!tip]- Lupa: base de cálculo de bem financiado ou de consórcio
+> **A ideia em uma frase:** o herdeiro ou donatário só recebe de verdade o que **sobra depois da dívida**, a menos que um seguro prestamista quite o saldo; por isso a base muda conforme exista ou não esse seguro.
+> **O passo a passo:** (1) o bem é financiado ou de consórcio? (2) Há **seguro prestamista** cobrindo o bem? Então a base é o **valor do bem acobertado**. (3) Não há? Base = **valor de mercado − valor presente do saldo devedor**. Exemplo ilustrativo (sem lastro): bem avaliado a R$ 500 mil, saldo devedor a valor presente de R$ 200 mil. Com seguro prestamista, a base é R$ 500 mil; sem ele, R$ 300 mil.
+> **O erro clássico:** inverter os dois casos (deduzir a dívida quando há seguro, ou ignorar a dívida quando não há), e esquecer o **valor presente** do saldo (não o saldo nominal).
+
+> [!info]- Ponte
+> - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, base de cálculo em bem financiado ou de consórcio, com e sem seguro prestamista (art. 153).
+> - [[P2 - Legislação Tributária Estadual (BA)#Base de Cálculo (art. 10)]] — a base de cálculo na lei baiana, para comparar.
+
+## ITCMD: alíquota e contribuintes (arts. 156 e 157)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Alíquotas progressivas** em razão do valor do **quinhão, do legado ou da doação**, que observam a **alíquota máxima fixada pelo Senado Federal** (art. 156, I e II, LC 227/2026, PDF p. 182). O PDF anota que o teto é de **8%**, estabelecido pela Resolução 9/1992 (anotação, não texto da lei).
+- **Alíquota aplicável (§ 1º):** na causa mortis, a vigente na **abertura da sucessão**; na doação, a vigente **no momento da doação**.
+- **Faixas (§ 2º):** o valor da base se enquadra na **faixa inicial** e, **naquilo que a exceder**, na faixa seguinte, e assim sucessivamente (pp. 182-183).
+- **Contribuintes (art. 157):** na causa mortis, o **sucessor**; na doação, o **donatário** (p. 183).
+
+> [!quote]- Texto literal: arts. 156 e 157 (LC 227/2026, PDF pp. 182-183)
+> Art. 156. As alíquotas do ITCMD:
+>
+> I - serão progressivas em razão do valor do quinhão, do legado ou da doação; e
+>
+> II - observarão a alíquota máxima fixada pelo Senado Federal.
+>
+> § 1º A alíquota do imposto, relativamente à transmissão:
+>
+> I - causa mortis, é a vigente no momento da abertura da sucessão;
+>
+> II - por doação, é a vigente no momento da doação.
+>
+> § 2º Para a aplicação das alíquotas, deverá ser considerado o enquadramento do valor da base de cálculo na faixa inicial e, naquilo que a exceder, na faixa subsequente, e assim sucessivamente.
+>
+> Art. 157 São contribuintes do ITCMD:
+>
+> I - na transmissão causa mortis, o sucessor; e
+>
+> II - na transmissão por doação, o donatário.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]] — as alíquotas do ITD baiano.
+> - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — contribuinte e responsáveis na lei baiana.
+
+## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
+- [ ] status [dom:: 0] [peso:: 3]
+
+Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde ele está ou de onde se domicilia quem transmite (LC 227/2026, PDF pp. 183-185):
+
+| Bem | Situação | Estado ou DF competente |
+| --- | --- | --- |
+| **Imóvel** (e direitos) | Situado **no Brasil** | Estado ou DF **da situação do bem**, ainda que o de cujus ou o doador seja domiciliado ou residente no exterior |
+| **Imóvel** | Situado **no exterior** | Domicílio do de cujus ou do doador, se domiciliado no Brasil; ou domicílio ou residência do sucessor ou donatário, se o de cujus ou doador for domiciliado ou residente no exterior |
+| **Móvel, títulos, créditos, direitos e bens incorpóreos**, causa mortis | Qualquer localização | Domicílio do de cujus, se domiciliado no Brasil; domicílio do sucessor, se o de cujus for domiciliado no exterior |
+| **Móvel etc.**, doação | Qualquer localização | Domicílio do doador, se domiciliado no Brasil; domicílio do donatário, se o doador for domiciliado no exterior |
+| **Móvel etc.**, causa mortis ou doação | Transmitente **e** recebedor domiciliados no exterior | Estado ou DF onde se localizarem os bens, no Brasil |
+
+- **Imóvel em mais de um Estado (art. 158, § 1º):** o imposto é devido a cada ente segundo o **valor de mercado da área** situada em seu território.
+- **Excesso de meação ou quinhão (art. 159, § 1º):** devido aos Estados e ao DF conforme as regras do Livro, em **percentual proporcional ao valor de cada bem** no total do patrimônio partilhado, aplicado ao valor do excesso.
+- **Domicílio presumido (art. 158, § 2º e art. 159, § 2º):** havendo mais de um, presume-se o **informado na declaração de rendimentos** do art. 7º da Lei 9.250/1995 (IRPF).
+
+> [!quote]- Texto literal: arts. 158 e 159 (LC 227/2026, PDF pp. 183-184)
+> Art. 158. É competente para instituir o imposto, relativamente a bens imóveis e respectivos direitos:
+>
+> I - situados no Brasil, o Estado, ou o Distrito Federal, da situação do bem, ainda que o de cujus ou o doador tenha domicílio ou residência no exterior; e
+>
+> II - situados no exterior, o Estado, ou Distrito Federal:
+>
+> a) do domicílio do de cujus ou do doador, se domiciliado no Brasil; ou
+>
+> b) do domicílio ou residência do sucessor ou donatário, se o de cujus ou o doador for domiciliado ou residente no exterior.
+>
+> § 1º Em caso de bem imóvel situado em mais de um Estado, ou em um Estado e no Distrito Federal, o ITCMD será devido a cada ente federativo segundo o valor de mercado da área do imóvel situado em seu território.
+>
+> § 2º Presumir-se-á como domicílio o informado na declaração de rendimentos de que trata o caput do art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, no caso de as pessoas mencionadas no inciso II do caput deste artigo possuírem mais de um domicílio.
+>
+> Art. 159. É competente para instituir o imposto, relativamente a bens móveis, incluindo títulos, créditos e outros direitos e bens incorpóreos:
+>
+> I - na transmissão causa mortis, independentemente da localização dos bens:
+>
+> a) se o de cujus for domiciliado no Brasil, o Estado ou Distrito Federal onde era domiciliado o de cujus; ou
+>
+> b) se o de cujus for domiciliado no exterior, o Estado ou Distrito Federal de domicílio do sucessor;
+>
+> II - na transmissão por doação, independentemente da localização dos bens:
+>
+> a) em caso de doador com domicílio no Brasil, o Estado ou Distrito Federal de domicílio do doador; ou
+>
+> b) em caso de doador domiciliado no exterior, o Estado ou Distrito Federal de domicílio do donatário; e
+>
+> III - na transmissão causa mortis ou doação, em caso de transmitente e recebedor domiciliados no exterior, o Estado ou Distrito Federal onde se localizarem os bens, no Brasil.
+>
+> § 1º Em caso de fato gerador caracterizado como excesso de meação ou quinhão, o ITCMD será devido aos Estados e ao Distrito Federal, conforme as regras de competência previstas neste Livro, em percentual proporcional ao valor de cada bem ou direito no total do patrimônio partilhado, aplicado ao valor do respectivo excesso de meação ou quinhão.
+>
+> § 2º Presumir-se-á como domicílio o informado na declaração de rendimentos de que trata o caput do art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, no caso de as pessoas mencionadas nos incisos do caput deste artigo possuírem mais de um domicílio.
+
+> [!tip]- Lupa: de quem é o imposto, imóvel ou móvel
+> **A ideia em uma frase:** o **imóvel** pertence ao território onde está (por isso o Estado da situação), e o **móvel** acompanha a pessoa (por isso o Estado do domicílio); o exterior só desloca a regra quando a ligação com o Brasil some.
+> **O passo a passo:** (1) é **imóvel** ou **móvel**? (2) Imóvel no Brasil: **Estado da situação**, sem exceção, mesmo com o de cujus no exterior. (3) Imóvel no exterior ou bem móvel: veja **onde mora quem transmite**: se no Brasil, o Estado do **seu** domicílio; se no exterior, o Estado do domicílio de **quem recebe**. (4) Os dois no exterior e bem móvel? O Estado **onde os bens estão**, no Brasil. Exemplo ilustrativo (sem lastro): quotas de uma sociedade, transmitidas por doação, por doador domiciliado no exterior, a donatário que mora em um Estado brasileiro: ITCMD ao Estado do **donatário**.
+> **O erro clássico:** usar o domicílio do de cujus para um **imóvel no Brasil** (o certo é a situação do bem) e trocar doador por donatário quando um deles mora fora (o domicílio que vale é o da parte domiciliada **no Brasil**).
+
+> [!info]- Ponte
+> - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, competência sobre bens móveis por domicílio, inclusive com pluralidade de domicílios (art. 159).
+> - [[P2 - Legislação Tributária Estadual (BA)#Local da Transmissão ou Doação (art. 8º)]] — onde a lei baiana trata a mesma competência.
+> - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — o fundamento constitucional da competência por domicílio e situação.
+
+## ITCMD: fiscalização e padronização (arts. 160 a 164)
+- [ ] status [dom:: 0] [peso:: 3]
+
+- **Homologação do cálculo (art. 160):** compete **privativamente** à administração tributária dos Estados e do DF, por meio de **servidores efetivos** competentes para o lançamento de ofício (LC 227/2026, PDF p. 185).
+- **Convênio com o Judiciário (art. 161):** o CNJ, os Tribunais de Justiça e as administrações estaduais e do DF **podem** celebrar convênio para compartilhar informações sobre a instauração e a conclusão de arrolamento, inventário, divórcio, dissolução de união estável e outros processos de transmissão causa mortis ou doação em que o ente tributante seja diverso do convenente; essas informações ficam sob **sigilo fiscal** (pp. 185-186).
+- **Acesso às informações da RFB (art. 162):** mediante **convênio**, acesso **controlado e rastreável** pelos fiscos estaduais; os custos são **dos Estados e do DF**; após a disponibilização, fica **vedado exigir do contribuinte cópias de declarações** entregues à RFB (p. 186).
+- **Deveres de informação (art. 163):** órgãos ou entidades de direito público ou privado onde se processa o registro de transmissão sujeita ao ITCMD devem prestar informações aos fiscos estaduais, em especial: **juntas comerciais; serviços notariais e de registro; Senatran; órgãos de trânsito; Capitania dos Portos; CVM; Anac; Incra** (p. 186).
+- **Padronização (art. 164):** os Estados e o DF **podem**, por **convênio**, padronizar obrigações acessórias e metodologias de apuração da base de cálculo (p. 187).
+
+> [!quote]- Texto literal: arts. 160 a 164 (LC 227/2026, PDF pp. 185-187)
+> Art. 160 A homologação do cálculo do ITCMD compete privativamente à administração tributária dos Estados e do Distrito Federal, por meio de seus servidores efetivos competentes para efetuar o lançamento de ofício.
+>
+> Art. 161 O Conselho Nacional de Justiça, os Tribunais de Justiça e as administrações tributárias dos Estados e do Distrito Federal poderão celebrar convênio para compartilhar informações sobre a instauração e a conclusão de processos, como arrolamento, inventário, divórcio, dissolução de união estável e qualquer outro processo, inclusive aqueles nos quais ocorra substituição processual, que envolvam transmissão causa mortis ou doação, em que o ente tributante seja diverso do convenente.
+>
+> Parágrafo único. As informações obtidas nos termos do caput deste artigo permanecerão protegidas pelo sigilo fiscal, nos termos da lei.
+>
+> Art. 162 A RFB deverá disponibilizar, mediante convênio, acesso controlado e rastreável aos servidores das administrações tributárias dos Estados e do Distrito Federal referente a informações econômico-fiscais de pessoas físicas e jurídicas que estejam sob sua posse relacionadas a transmissões causa mortis e a doações.
+>
+> § 1º Os custos para a disponibilização do acesso serão suportados pelas administrações tributárias dos Estados e do Distrito Federal.
+>
+> § 2º Após a disponibilização de que trata o caput deste artigo, fica vedado aos Estados e ao Distrito Federal a exigência ao contribuinte de cópias de declarações entregues à RFB.
+>
+> Art. 163 Os órgãos ou entidades de direito público ou privado perante os quais se processe o registro de transmissão sujeita à incidência do ITCMD são obrigados a prestar às administrações tributárias dos Estados e do Distrito Federal as informações relacionadas aos referidos atos, especialmente:
+>
+> I - as juntas comerciais;
+>
+> II - os serviços notariais e de registro, por meio de seus titulares;
+>
+> III - a Secretaria Nacional de Trânsito (Senatran);
+>
+> IV - os órgãos e as entidades executivos de trânsito da União, dos Estados, do Distrito Federal e dos Municípios;
+>
+> V - a Capitania dos Portos do Comando da Marinha do Ministério da Defesa;
+>
+> VI - a Comissão de Valores Mobiliários (CVM);
+>
+> VII - a Agência Nacional de Aviação Civil (Anac); e
+>
+> VIII - o Instituto Nacional de Colonização e Reforma Agrária (Incra).
+>
+> Art. 164 Os Estados e o Distrito Federal poderão, mediante convênio, promover a padronização de obrigações acessórias e de metodologias para apuração da base de cálculo do ITCMD.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]] — o cálculo e o lançamento do ITD na lei baiana.
