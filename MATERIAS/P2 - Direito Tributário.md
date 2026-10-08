@@ -113,11 +113,41 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 - **§ 2º:** as taxas <mark style="background:#fff88f">não poderão ter base de cálculo própria de impostos</mark>.
 - **§§ 3º e 4º:** princípios do Sistema Tributário Nacional e atenuação de efeitos regressivos (texto no bloco de EC 132, ver Ponte).
 
+> [!tip]- Lupa: vale para qual tributo?
+> **A ideia em uma frase:** a palavra que o artigo usa ("tributos", "impostos", "taxas", "contribuições") diz a quem a regra vale; leia essa palavra antes de decidir.
+> **Só reorganiza o que o cofre já tem**; nada aqui é fato novo.
+>
+> | Conceito | Vale para | Dispositivo | Onde na nota |
+> | --- | --- | --- | --- |
+> | Conceito de tributo; natureza pelo fato gerador | **Todos os tributos** | CTN, arts. 3º e 4º | [[P2 - Direito Tributário#Conceito de Tributo;]] |
+> | Lançamento por **homologação** | **Todos os tributos** cuja lei dê ao sujeito passivo o dever de antecipar o pagamento | CTN, art. 150 | [[P2 - Direito Tributário#Lançamento]] |
+> | Lei específica para subsídio, isenção, crédito presumido, anistia | **Impostos, taxas e contribuições** | CF, art. 150, §6º | [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
+> | Responsável por fato gerador futuro | **Imposto ou contribuição** (não taxa) | CF, art. 150, §7º | [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
+> | Caráter pessoal e graduação pela capacidade econômica | **Impostos** | CF, art. 145, §1º | esta seção e [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+> | Imunidades recíproca, subjetiva e cultural | **Impostos** | CF, art. 150, VI | [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+> | Executivo altera a alíquota (só a alíquota, não a base) | **II, IE, IPI e IOF** | CF, art. 153, §1º | [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]] |
+> | **Seletivo** (obrigatório, "será") e **não cumulativo** | **IPI** | CF, art. 153, §3º | [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]] |
+> | **Não cumulativo** (§2º, I) e seletividade **facultativa** ("poderá", §2º, III) | **ICMS** | CF, art. 155, §2º | [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]; LC 87/96, art. 19, em [[P2 - Legislação Tributária Estadual (BA)]] |
+> | Não cumulatividade pelos setores que a lei definir | **Contribuições** do art. 195, I, "b" e IV (PIS/COFINS) | CF, art. 195, §12 | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Serviço específico e divisível; poder de polícia | **Taxa** | CF, art. 145, II | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
+> | Base de cálculo própria de imposto proibida | **Taxa** | CF, art. 145, §2º; SV 29 | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
+> | Valorização imobiliária; limites total e individual | **Contribuição de melhoria** | CTN, arts. 81 e 82 | [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]] |
+> | Competência exclusiva da União | **Contribuições especiais** | CF, art. 149 | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Exigível só após 90 dias da lei | **Contribuições sociais da seguridade** | CF, art. 195, §6º | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Só a União, por lei complementar; receita vinculada à despesa que o motivou | **Empréstimo compulsório** | CF, art. 148 | [[P2 - Direito Tributário#Espécies de Tributos;]] |
+>
+> **Quatro avisos:**
+> 1. **Imunidade nem sempre é só de imposto:** a do art. 195, II (aposentadoria e pensão) é de contribuição.
+> 2. **Destinação da receita:** o art. 4º do CTN a declara irrelevante para qualificar o tributo, mas contribuições e empréstimos compulsórios são tributos "finalísticos", em que a destinação importa. São regras de contextos diferentes.
+> 3. **IPI × ICMS na seletividade:** o IPI "**será** seletivo" (obrigatório); o ICMS "**poderá** ser seletivo" (facultativo). A não cumulatividade, ao contrário, é obrigatória nos dois.
+> 4. **Repartição de receitas:** é de **impostos** (IR, IPI, ICMS, IPVA, ITR etc.), mas **não só**: o art. 159, III, reparte 29% da **CIDE** (art. 177, §4º) com os Estados e o DF. Veja [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]].
+
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: texto literal do art. 145 (caput e §§ 1º a 4º) e a lupa da teoria pentapartite (por que são cinco espécies, e não três).
 > - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: o CTN (art. 77, parágrafo único) fala em base de cálculo "idêntica" à de imposto, e a CF (art. 145, § 2º), em base "própria"; a SV 29, anotada ali, admite elementos da base do imposto desde que não haja integral identidade.
 > - [[P2 - Reforma Tributária#Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)]]: os §§ 3º e 4º (EC 132).
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 (IBAM, São Vicente) a questão dos §§ 3º e 4º; a alternativa "C" testava o § 2º com a SV 29.
+> - [[ERRO DIREITO TRIBUTÁRIO#07/10]]: o erro do art. 150 (lançamento por homologação) veio de ler "tributos" como "impostos"; este quadro mostra para quem cada regra vale.
 
 ## Natureza Jurídica dos Tributos;   
 - [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-14

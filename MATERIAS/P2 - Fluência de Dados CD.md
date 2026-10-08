@@ -149,6 +149,10 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 |**MAR** _(Missing at Random)_|Dados ausentes podem ser explicados por <mark style="background:#fff88f">outras variáveis observadas</mark>; a ausência não é completamente aleatória, mas pode ser prevista com base em outras informações disponíveis.|Imputação múltipla, modelagem estatística que aproveita as relações observadas.|Em um estudo médico, dados ausentes sobre a pressão arterial podem ser **previstos** com base em outras variáveis, como idade ou peso do paciente.|
 |**MNAR** _(Missing Not at Random)_|Dados ausentes dependem da própria variável ausente ou de outras variáveis não observadas; as ausências têm um padrão específico.|Modelagem de equações estruturais, métodos bayesianos, modelagem direta do padrão de ausência.|Em um estudo de renda, pessoas com rendas muito altas ou muito baixas podem optar por não reportar seus rendimentos, e essa ausência está **relacionada diretamente ao valor da própria renda**.|
 
+> [!example]- Lupa visual: MCAR × MAR × MNAR na mesma pesquisa de renda
+> Exemplo ilustrativo (sem lastro). A pergunta que decide: **outra coluna que eu tenho prevê a falta?** Sim → MAR. Só sorte → MCAR. Só o próprio valor explica → MNAR.
+> ![[dados-ausentes.svg]]
+
 **1.6 Atributos dos Dados**
 
 - **Relevância, Cobertura, Profundidade, Custo, História (duração), Frequência, Processamento, Custo de aquisição**: Estes atributos ajudam a avaliar a utilidade, aplicabilidade, custo e qualidade dos dados. São essenciais para entender o valor e as limitações dos dados em diferentes contextos.
@@ -421,6 +425,30 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 ⚠️ <mark style="background:#fff88f">OUTLIER ≠ ERRO obrigatoriamente.</mark> Primeiro identifique a causa; depois decida se deve **tratar, transformar, manter ou excluir** (p. 3).
 
+> [!tip]- Lupa: o que cada técnica quer dizer na prática
+> **Mahalanobis.** Mede "quão longe do normal" um ponto está quando há **várias variáveis juntas** que se relacionam.
+> - *Variância* = quanto cada variável se espalha sozinha. *Covariância* = como as variáveis se movem juntas.
+> - Exemplo ilustrativo (sem lastro): média do grupo 1,70 m e 70 kg, e altura e peso andam juntos.
+>
+> | Pessoa | Altura | Peso | Estranho? |
+> | --- | --- | --- | --- |
+> | A | 1,90 m | 90 kg | **Não**: alto e pesado combina. |
+> | B | 1,50 m | 90 kg | **Sim**: baixo e pesado foge do padrão conjunto. |
+>
+> - Distância euclidiana: A e B ficam quase à mesma distância da média, porque olha cada variável separada.
+> - Mahalanobis: A fica perto e B longe, porque desconta a relação entre as variáveis.
+> - **Para a prova:** serve para outliers **multivariados**, que só aparecem olhando as variáveis em conjunto; cada valor isolado pode parecer normal.
+>
+> **Modelos probabilísticos.** Ajusta-se um modelo (ex.: distribuição normal) e marca-se como suspeito o que ele considera muito improvável.
+>
+> **Transformações.** Aplicar uma função (ex.: logaritmo) para reduzir a influência de valores gigantes. Exemplo ilustrativo (sem lastro): rendas de 2 mil, 3 mil e 5 milhões; com o log, os 5 milhões deixam de dominar a escala. O outlier **continua nos dados**. Pegadinha: dizer que transformar é "remover definitivamente" o outlier está errado.
+>
+> **Mahalanobis, em figura:**
+> ![[mahalanobis.svg]]
+>
+> **GMM (mistura de gaussianas), em figura:** modelo probabilístico que ajusta vários "sinos"; o que cai onde a densidade é quase zero é suspeito. O item da FGV (TCE-PI 2025) que diz "GMM só considera gaussianas" foi dado como verdadeiro pelo TEC, **sem fonte confirmada no cofre**.
+> ![[gmm-outliers.svg]]
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
 
@@ -459,6 +487,10 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > **O passo a passo:** (1) Os exemplos têm rótulo? Sim: **supervisionado**. Se a saída é uma classe (regular, médio risco, alto risco), é **classificação**; se é um número (arrecadação futura), é **regressão**. (2) Não têm rótulo e o objetivo é formar grupos de contribuintes? **Não supervisionado**, na forma de **clusterização**. (3) O agente aprende tentando e recebendo recompensa ou penalidade? **Reforço**.
 > **O erro clássico:** chamar de regressão qualquer previsão (se a saída é uma categoria, é classificação) e dizer que a clusterização usa rótulos prévios.
 
+> [!example]- Lupa visual: regressão linear × logística × multinomial × ordinal
+> Exemplo ilustrativo (sem lastro). **Regressão logística, multinomial e ordinal classificam**; só a linear devolve número. "Sem ordenação" no enunciado é multinomial; "ordem natural" é ordinal.
+> ![[regressao-logistica.svg]]
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — a base de IA, com cadernos marcados como erro em 06/09, 11/09, 19/09 e 02/10.
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o tema vizinho: outliers e anomalias.
@@ -483,6 +515,20 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > **A ideia em uma frase:** KNN, SVM e Naive Bayes respondem à mesma pergunta, "a que classe pertence esta observação?", por caminhos diferentes: vizinhança, fronteira e probabilidade.
 > **O passo a passo:** (1) KNN: olha quem está **perto** da nova observação. (2) SVM: traça um **hiperplano** entre as classes, com a maior margem possível. (3) Naive Bayes: **treina** estimando as probabilidades das classes e dos atributos, e **prediz** calculando a probabilidade de cada classe e escolhendo a maior.
 > **O erro clássico:** trocar o nome pela ideia (KNN com hiperplano, SVM com vizinhos) e entender a independência do Naive Bayes como entre as classes: ela é entre os **atributos**, dada a classe.
+
+> [!example]- Lupa visual: Naive Bayes × Random Forest
+> Exemplo ilustrativo (sem lastro): números inventados. Random Forest não estava no cofre; entrou pelo comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> ![[naive-bayes-vs-random-forest.svg]]
+
+> [!example]- Lupa visual: SVM, rede densa × CNN e árvore de decisão
+> **SVM:** escolhe a linha com a **maior margem**. Só os vetores de suporte (contorno preto) seguram a fronteira.
+> ![[svm-hiperplano.svg]]
+>
+> **Rede multicamadas:** "conectada a todos da camada anterior" vale só para a MLP densa (*fully connected*). CNN e outras não.
+> ![[mlp-vs-cnn.svg]]
+>
+> **Árvore de decisão:** acíclica, com raiz, nós internos (testes) e folhas (decisão). Só os internos dividem. Exemplo ilustrativo (sem lastro): os testes da figura são inventados.
+> ![[arvore-decisao.svg]]
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
@@ -543,6 +589,10 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > **O passo a passo:** (1) Treino ótimo e teste ruim: o modelo decorou, então **baixo viés + alta variância** (overfitting). (2) Ruim nos dois: ele nem aprendeu, então **alto viés + baixa variância** (underfitting). (3) Bom nos dois: viés e variância baixos, o **modelo ideal**. Exemplo ilustrativo (sem lastro): acurácia de 99% no treino e 70% no teste aponta overfitting; 60% no treino e 58% no teste aponta underfitting.
 > **O erro clássico:** marcar "baixa variância" para o overfitting, ou juntar alto viés com alta variância; a banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
 
+> [!example]- Lupa visual: viés × variância nos mesmos pontos
+> Mesmos dados, três modelos. O contexto (prever arrecadação mês a mês) é **exemplo ilustrativo (sem lastro)**.
+> ![[vies-variancia.svg]]
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]] — lá, "viés" é o **viés algorítmico** (preconceito reproduzido pelo sistema); aqui é **viés estatístico** (erro por modelo simples demais). Mesma palavra, assuntos diferentes.
 > - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — a comparação **treino × teste** que revela o overfitting.
@@ -581,6 +631,14 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, em dados que ele não usou para aprender.
 > **O passo a passo:** (1) Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas). (2) Classificação: monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total. Exemplo ilustrativo (sem lastro): uma diagonal de 40 + 30 + 20 = 90 acertos em 100 previsões dá acurácia de 90%. (3) Regressão: eleve cada erro ao quadrado e tire a média. Exemplo ilustrativo (sem lastro): erros de 2, −1 e 3 dão (4 + 1 + 9) ÷ 3 ≈ 4,67, bem acima de 1.
 > **O erro clássico:** achar que acurácia alta basta em dados muito desbalanceados, que o MSE vai de 0 a 1, ou que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
+
+> [!example]- Lupa visual: o que o MSE mede e por que não comparar entre problemas
+> Exemplo ilustrativo (sem lastro), salvo temperatura × preço de carros, que veio do comentário do TEC (FGV Cuiabá 2024, #3195655).
+> ![[mse.svg]]
+
+> [!example]- Lupa visual: resubstituição, holdout, K-Fold, leave-one-out e bootstrap
+> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. No cofre só entram holdout e K-Fold; os outros três vieram do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> ![[validacao-modelos.svg]]
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
