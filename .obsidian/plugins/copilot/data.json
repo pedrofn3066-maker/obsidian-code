@@ -363,7 +363,7 @@
   "convertedDocOutputFolder": "",
   "agentMode": {
     "byok": {},
-    "activeBackend": "claude",
+    "activeBackend": "opencode",
     "backends": {
       "opencode": {
         "defaultModel": {
@@ -387,6 +387,14 @@
           "binaryVersion": "2.0.22",
           "binarySource": "managed",
           "probeSessionId": "ses_ef80987c5ffetm8IaITPtNoREf"
+        }
+      },
+      "86b5e587-159e-418b-a9cd-291219ea2598": {
+        "opencode": {
+          "binaryPath": "/Users/pedrohenriquedavila/.obsidian-copilot/opencode/2.0.22/bin/opencode",
+          "binaryVersion": "2.0.22",
+          "binarySource": "managed",
+          "probeSessionId": "ses_ee3d0f431ffeMldzpc6XLwazsd"
         }
       }
     }
@@ -429,6 +437,20 @@
       "providerId": "380a9302-5c84-4c87-92d9-0e832c4fe52c",
       "addedAt": 1791134955685,
       "apiKeyKeychainId": null
+    },
+    "edf7b7a4-7c02-4b36-bc82-9772fce5a024": {
+      "providerType": "google",
+      "displayName": "Google",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "enableCors": false,
+      "requiresApiKey": true,
+      "origin": {
+        "kind": "byok",
+        "catalogProviderId": "google"
+      },
+      "providerId": "edf7b7a4-7c02-4b36-bc82-9772fce5a024",
+      "addedAt": 1791474178959,
+      "apiKeyKeychainId": "copilot-v2f680f9b-provider-edf7b7a4-7c02-4b36-bc82-9772fce5a024"
     }
   },
   "configuredModels": [
@@ -546,15 +568,6 @@
       },
       "configuredModelId": "f29ed3c9-fb4d-4f07-86a3-286526248b5b",
       "configuredAt": 1791134955690
-    },
-    {
-      "providerId": "380a9302-5c84-4c87-92d9-0e832c4fe52c",
-      "info": {
-        "id": "opencode/fledge-alpha-free",
-        "displayName": "opencode/Fledge Alpha Free"
-      },
-      "configuredModelId": "33816854-2692-426e-9133-2a90e65ab75d",
-      "configuredAt": 1791134955691
     },
     {
       "providerId": "380a9302-5c84-4c87-92d9-0e832c4fe52c",
@@ -877,6 +890,147 @@
       },
       "configuredModelId": "67a01f0d-c036-4b7a-9ad9-3aa26137866b",
       "configuredAt": 1791391156120
+    },
+    {
+      "configuredModelId": "3227f1d2-245c-4295-adbc-6b5ceef79c66",
+      "providerId": "edf7b7a4-7c02-4b36-bc82-9772fce5a024",
+      "info": {
+        "id": "gemini-3.6-flash",
+        "displayName": "Gemini 3.6 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-07-21",
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredAt": 1791474178974
+    },
+    {
+      "configuredModelId": "4c0ba75d-cd3c-45e7-a49c-b01e9821c1c2",
+      "providerId": "edf7b7a4-7c02-4b36-bc82-9772fce5a024",
+      "info": {
+        "id": "gemini-3.7-flash",
+        "displayName": "Gemini 3.7 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-08-13",
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredAt": 1791474178974
+    },
+    {
+      "configuredModelId": "3691a2c9-5804-4098-bd80-e9fd8c2ca18b",
+      "providerId": "edf7b7a4-7c02-4b36-bc82-9772fce5a024",
+      "info": {
+        "id": "gemini-3.8-flash",
+        "displayName": "Gemini 3.8 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-09-02",
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredAt": 1791474178974
+    },
+    {
+      "configuredModelId": "e362cab2-4e79-4ec3-9d23-76531d49d64a",
+      "providerId": "edf7b7a4-7c02-4b36-bc82-9772fce5a024",
+      "info": {
+        "id": "gemini-3.5-flash",
+        "displayName": "Gemini 3.5 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-05-19",
+        "cost": {
+          "input": 1.5,
+          "output": 9,
+          "cacheRead": 0.15
+        }
+      },
+      "configuredAt": 1791474178974
+    },
+    {
+      "providerId": "380a9302-5c84-4c87-92d9-0e832c4fe52c",
+      "info": {
+        "id": "opencode/step-5-preview-free",
+        "displayName": "opencode/Step 5 Preview Free"
+      },
+      "configuredModelId": "81938e64-a3ae-4978-94ed-61311bb3e476",
+      "configuredAt": 1791474208032
     }
   ],
   "backends": {
@@ -891,7 +1045,11 @@
     "chat": {
       "enabledModels": [
         "2dba67be-ebcb-4a45-b502-4dbc17589fac",
-        "09d7ab21-cc08-40e0-9c1f-87520fde1525"
+        "09d7ab21-cc08-40e0-9c1f-87520fde1525",
+        "3227f1d2-245c-4295-adbc-6b5ceef79c66",
+        "4c0ba75d-cd3c-45e7-a49c-b01e9821c1c2",
+        "3691a2c9-5804-4098-bd80-e9fd8c2ca18b",
+        "e362cab2-4e79-4ec3-9d23-76531d49d64a"
       ]
     },
     "opencode": {
@@ -899,8 +1057,11 @@
         "2dba67be-ebcb-4a45-b502-4dbc17589fac",
         "09d7ab21-cc08-40e0-9c1f-87520fde1525",
         "f29ed3c9-fb4d-4f07-86a3-286526248b5b",
-        "33816854-2692-426e-9133-2a90e65ab75d",
-        "c2b8d728-af91-414f-80d6-0662bd8e3bdc"
+        "c2b8d728-af91-414f-80d6-0662bd8e3bdc",
+        "3227f1d2-245c-4295-adbc-6b5ceef79c66",
+        "4c0ba75d-cd3c-45e7-a49c-b01e9821c1c2",
+        "3691a2c9-5804-4098-bd80-e9fd8c2ca18b",
+        "e362cab2-4e79-4ec3-9d23-76531d49d64a"
       ]
     }
   },
