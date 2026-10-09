@@ -323,6 +323,10 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 >
 > Art. 80 Para efeito de instituição e cobrança de taxas, consideram-se compreendidas no âmbito das atribuições da União, dos Estados, do Distrito Federal ou dos Municípios aquelas que, segundo a Constituição Federal, as Constituições dos Estados, as Leis Orgânicas do Distrito Federal e dos Municípios e a legislação com elas compatível, competem a cada uma dessas pessoas de direito público.
 
+> [!example]- Lupa visual: art. 79 (efetivo × potencial, específico × divisível)
+> A banca (VUNESP) mantém o texto do CTN e **troca só os rótulos**. Erro de 22/09: [[ERRO DIREITO TRIBUTÁRIO#22/09]]. Os blocos e as casas são ilustração (sem lastro).
+> ![[taxa-art79.svg]]
+
 > [!tip]- Lupa: taxa × imposto na base de cálculo
 > **A ideia em uma frase:** a taxa remunera uma atuação específica do Estado (poder de polícia ou serviço específico e divisível); por isso o CTN a impede de ter fato gerador e base de cálculo idênticos aos de um imposto.
 >
@@ -811,7 +815,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 - **Art. 97, II:** <mark class="prova" style="background:rgba(0,170,170,0.28)">a atualização monetária da base de cálculo **não** é majoração de tributo</mark>; ressalvados os arts. 21, 26, 39, 57 e 65 (o art. 52 foi inteiramente revogado; art. 39, revogado em 2026; art. 57, em 1968).
 - **Art. 98 — tratados:** integram a "legislação tributária" (art. 96); podem **revogar ou modificar** a legislação interna contrária, e as leis futuras devem respeitá-los.
 - **Art. 99 — decreto:** em regra serve para regulamentar a lei e explicar sua aplicação prática.
-- **Art. 100 — normas complementares** (incisos I, II e V transcritos no PDF): atos normativos das autoridades administrativas; decisões administrativas a que a lei atribua eficácia normativa; convênios entre os entes.
+- **Art. 100 — normas complementares** (incisos I, II e V transcritos no PDF): <mark style="background:#fff88f">atos normativos das autoridades administrativas</mark>; decisões administrativas a que a lei atribua eficácia normativa; convênios entre os entes.
 - **Art. 102 — extraterritorialidade** da legislação de Estados, DF e Municípios: só por **convênio** entre entes ou por previsão em **normas gerais** da União.
 - **Art. 103 — vigência (salvo disposição em contrário):** atos administrativos, na **data da publicação**; decisões administrativas com eficácia normativa, **30 dias** após a publicação; convênios, na data neles prevista.
 
@@ -830,7 +834,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 >
 > Art. 98 Os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna, e serão observados pela que lhes sobrevenha.
 >
-> Art. 100 São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
+> Art. 100 São normas complementares das <mark style="background:#fff88f">leis, dos tratados e das convenções internacionais e dos decretos</mark>:
 > I - os atos normativos expedidos pelas autoridades administrativas;
 > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
 > III - as práticas, reiteradamente observadas pelas autoridades administrativas;
@@ -1279,7 +1283,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 **Art. 128 — duas formas:** **exclusiva** (a lei transfere todo o débito ao terceiro, excluindo o contribuinte) e **supletiva** (o terceiro responde só se o contribuinte não pagar — subsidiária).
 
-**Art. 129 — sucessão** alcança créditos já lançados e definitivos; em fase de lançamento; e os constituídos após o ato sucessório, **desde que a obrigação tenha ocorrido antes**.
+**Art. 129 — sucessão** alcança créditos já lançados e definitivos; <mark style="background:#fff88f">em fase de lançamento</mark>; e os constituídos após o ato sucessório, <span class="g-cond">**desde que a obrigação tenha ocorrido antes**</span>.
 
 **Art. 131 — responsabilidade pessoal:**
 

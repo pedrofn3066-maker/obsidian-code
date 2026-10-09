@@ -270,7 +270,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Como cobrou:** troca de termo — as alternativas trocam as finalidades de cada procedimento; a certa é "(C) os testes de controle e os testes substantivos são procedimentos complementares de auditoria, não excludentes entre si, uma vez que os testes de controle influenciam a extensão dos testes substantivos"
 > **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q15]]
 
-> ⚠️ **Risco significativo** (NBC TA 330, item 21) — se o auditor optar por **não** testar a efetividade operacional dos controles relativos a um risco avaliado como **significativo**, os procedimentos substantivos executados em resposta a esse risco **devem incluir testes de detalhes**. Um procedimento analítico substantivo, isoladamente, **não é suficiente** diante de risco significativo.
+> ⚠️ **Risco significativo** (NBC TA 330, item 21) — se o auditor optar por **não** testar a efetividade operacional dos controles relativos a um risco avaliado como **significativo**, os procedimentos substantivos executados em resposta a esse risco **<mark style="background:#fff88f">devem incluir testes de detalhes</mark>**. Um procedimento analítico substantivo, isoladamente, **não é suficiente** diante de risco significativo.
 
 **Procedimentos analíticos substantivos × testes de detalhes:**
 - **Procedimentos analíticos substantivos** costumam ser mais aplicáveis a **grandes volumes de transações que tendem a ser previsíveis** ao longo do tempo.
@@ -369,7 +369,7 @@ _Representação_:
 Resumo tec:
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2737)  
 
-> A7. <mark class="prova" style="background:rgba(0,170,170,0.28)">Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio</mark> com base no entendimento do auditor dos controles relevantes ou no exame de pequena quantidade de itens da população. Essa avaliação é feita para estabelecer a amostra de auditoria e determinar o tamanho dessa amostra. Por exemplo, se a taxa esperada de desvio for inaceitavelmente alta, o auditor geralmente decide por não executar os testes de controles. Da mesma forma, para os testes de detalhes, o auditor faz uma avaliação da distorção esperada na população. Se a distorção esperada for alta, o exame completo ou o uso de amostra maior pode ser apropriado ao executar os testes de detalhes.
+> A7. <mark class="prova" style="background:rgba(0,170,170,0.28)">Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio</mark> com base no entendimento do auditor dos controles relevantes ou no exame de pequena quantidade de itens da população. Essa avaliação é feita para estabelecer a amostra de auditoria e determinar o tamanho dessa amostra. Por exemplo, se a taxa esperada de desvio for inaceitavelmente alta, o auditor geralmente decide por <mark style="background:#fff88f">não executar os testes de controles</mark>. Da mesma forma, para os testes de detalhes, o auditor faz uma avaliação da distorção esperada na população. Se a distorção esperada for alta, <mark style="background:#fff88f">o exame completo ou o uso de amostra maior</mark> pode ser apropriado ao executar os testes de detalhes.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q154 (gab. C · preliminar)
 > **Trecho usado:** "Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio"
@@ -1592,9 +1592,9 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     - Optantes pelo **Simples Nacional**.
     - <mark style="background:#fff88f">**Órgãos públicos.**</mark>
     - Pessoas jurídicas **inativas**.
-    - Entidades **imunes/isentas** com receita total anual inferior a **R$ 4.800.000,00**.
+    - Entidades **imunes/isentas** com receita total anual inferior a <mark style="background:#fff88f">**R$ 4.800.000,00**</mark>.
     - **Lucro presumido** com escrituração contábil simplificada (Livro Caixa), nas condições da lei.
-    - **Itaipu Binacional.**
+    - <mark style="background:#fff88f">**Itaipu Binacional.**</mark>
 - **Prazo** (art. 5º, redação da IN RFB 2.142/2023): até o **último dia útil do mês de junho** do ano subsequente ao ano-calendário.
 - **Efeitos jurídicos** (arts. 6º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** a autenticação dos livros contábeis por outros órgãos (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.); a escrituração digital **supre** a exigência de escrituração em papel.
 

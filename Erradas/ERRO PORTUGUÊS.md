@@ -13,6 +13,7 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Comando invertido (provável, 03/10):** em 2 dos 5 erros do caderno C05 (IBAM Guarujá 2023: acentuação #2833003 e "não pode ser inferência" #2833006) a alternativa marcada é a que responderia ao comando *ao contrário* — (D) "desagradável" está certa, e (A) "I, apenas" é o único item que **é** inferência. Antes de marcar, reescrever o comando com as próprias palavras ("quero a ERRADA", "quero o que NÃO se infere").
+- **Caderno C06 PORT Ninja ISS/Santos (08/10/2026), 5/5 de IBAM (3 de Santos 2016, mesma banca e cargo do alvo; 2 de Mauá 2023):** cinco tópicos diferentes (acentuação, colocação pronominal, regência verbal, concordância/ortografia e relação de sentido entre trechos) e **todos fora do cofre**: Colocação pronominal e Interpretação estão com a seção vazia, e a nota só tem acento diferencial de vem/vêm, "cada um" e crase antes de infinitivo. Ponto cego de **conteúdo**: regras de acentuação (proparoxítona sempre; oxítona só em a/e/o/em; paroxítona só nas terminações do rol), próclise/mesóclise/ênclise com palavra atrativa, transitividade verbal (retornar a, servir a) e relações lógicas entre trechos. **Padrão de comportamento repetido:** (1) comando negativo errado de novo (#1105149, "o mesmo não pode se dizer": marquei a mesóclise correta; ver 03/10); (2) **categoria do desvio errada** em #1105160 (chamei concordância de regência e ortografia de acentuação); (3) direção da relação lógica invertida em #2575549 (consequência lida como justificativa, apesar do "portanto" no texto). **Estilo IBAM (Santos 2016):** texto-base com um fragmento destacado e pergunta sobre o rótulo gramatical (regência, concordância, colocação); a banca altera uma palavra por parágrafo e pede para classificar o desvio.
 - 
 
 ---
@@ -58,6 +59,174 @@ Correção: **É** de rigor haver nos moldes clássicos de uma fábula passag
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 08/10
+
+> [!calendar]- 📅 08/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor Fiscal, Pref. Mauá, 2023, #2575731) — Acentuação: proparoxítona sempre leva acento
+> > *(texto-base "Uso de melatonina para dormir está aumentando, mas oferece riscos" omitido: o item só olha os fragmentos.)* Analise, nos trechos retirados do texto, os termos grifados.
+> >
+> > I. "Tomar **soníferos** tem sido associado em ( ... )".
+> > II. "No entanto, as **pílulas** à venda podem conter ( ... )".
+> > III. "( ... ) localizada nas profundezas do **cérebro** ( ... )".
+> >
+> > Todos os termos grifados nesses trechos recebem acento gráfico, segundo as novas normas ortográficas brasileiras. Qual é a regra de acentuação gráfica que justifica a acentuação de tais termos?
+> >
+> > (A) <mark style="background:#affad1">Toda a proparoxítona é acentuada.</mark>
+> > (B) Acentua-se paroxítonas terminadas em vogais (com ou sem "s" - marca de plural).
+> > (C) Toda oxítona é acentuada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Todo polissílabo tônico terminado em "a", "e", "o" é acentuado (com ou sem "s" - marca de plural).</mark> — "polissílabo" é contagem de sílabas, não regra de acento
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As três palavras têm a <mark style="background:#fff88f">antepenúltima sílaba tônica</mark>: so-**ní**-fe-ros, **pí**-lu-las, **cé**-re-bro. Toda <span class="g-cond">proparoxítona</span> é acentuada, sem exceção.
+> > >
+> > > **(B)** não existe regra para paroxítonas terminadas em qualquer vogal; as paroxítonas terminadas em "a", "e", "o" (lata, parede) **não** levam acento.
+> > > **(C)** nem toda oxítona leva acento: só as terminadas em <span class="g-cond">a(s), e(s), o(s), em, ens</span>.
+> > > **(D)** "polissílabo" é a palavra com 4 sílabas ou mais, classificação por **número de sílabas**; não há regra de acentuação para polissílabos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tonicidade | Sílaba forte | Quando leva acento |
+> > > | --- | --- | --- |
+> > > | Oxítona | última | terminadas em <span class="g-cond">a(s), e(s), o(s), em, ens</span> (sofá, refém, troféu) |
+> > > | Paroxítona | penúltima | terminadas em l, r, n, x, ps, ã(s)/ão(s), i(s), um/uns/us, om/ons, ditongo (réptil, açúcar, órfão, lápis, fórum, água) |
+> > > | Proparoxítona | antepenúltima | <mark style="background:#fff88f">sempre</mark> (árvore, médica, último) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (D) mistura duas classificações: o rótulo "polissílabo" (quantas sílabas) com "tônico" (qual sílaba é forte), e traz a terminação a/e/o, que é a das oxítonas. Soa como regra, mas não existe.
+> >
+> > > [!tip] 💡 Macete
+> > > Antes de olhar a terminação, conte as sílabas até a forte: antepenúltima = acento garantido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa]] não tem seção de acentuação; só o acento diferencial de "vem/vêm", em [[P1 - Língua Portuguesa#Concordância nominal e verbal]]. As regras de proparoxítona, paroxítona e oxítona **não estão no cofre** (vieram do comentário do TEC). É o segundo erro de acentuação em 5 dias: ver [[ERRO PORTUGUÊS#03/10]] (ditongo aberto "ei", #2833003).
+> > > **Fonte:** comentário do TEC (#2575731).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (AFTM, Pref. Santos, 2016, #1105149) — Colocação pronominal: advérbio "também" atrai o pronome (comando negativo)
+> > *(texto-base "São Paulo, de tão obscura, nasceu até escondida..." omitido: o item só olha o fragmento e as alternativas.)* " ... como a querer esconder algum outro mundo, protegê-lo".
+> >
+> > O pronome oblíquo do excerto foi empregado em consonância com o que prescreve a norma culta da língua portuguesa. O mesmo não pode se dizer daquele utilizado na sentença apresentada em qual alternativa?
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Dir-se-ia que São Paulo estava fadada ao obscurantismo, o que, de fato, não sucedeu.</mark> — mesóclise correta
+> > (B) Jamais se imaginaria, à época de Anchieta, que a Serra do Mar, um obstáculo que parecia intransponível, seria, no futuro, uma paisagem com a qual os paulistas estariam tão habituados.
+> > (C) Em se tratando de persistência e obstinação, não restam dúvidas, os homens que primeiro galgaram os degraus da Serra do Mar em direção a um planalto desconhecido, são exemplos.
+> > (D) <mark style="background:#affad1">Também referiam-se à Serra do Mar como "muralha", dada a grande dificuldade de sua travessia e ao fato de que ela tornava invisível , aos olhos dos que chegavam do mar, o interior do novo continente.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O comando pede a frase **errada**. Em "Também referiam-se", o advérbio <span class="g-cond">também</span> é palavra atrativa e exige **próclise**: <mark style="background:#fff88f">"Também se referiam"</mark>. A ênclise do item é o desvio.
+> > >
+> > > **(A)** "Dir-se-ia" é mesóclise correta: verbo no futuro do pretérito e **sem** palavra atrativa antes (o comentário do TEC escreve "futuro do presente", mas "diria" é futuro do pretérito; a conclusão não muda).
+> > > **(B)** "Jamais se imaginaria": "jamais" é negação e atrai a próclise.
+> > > **(C)** "Em se tratando": próclise correta entre a preposição "em" e o verbo no gerúndio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Colocação | Quando | Item |
+> > > | --- | --- | --- |
+> > > | Próclise | há palavra atrativa antes do verbo (advérbio, negação, relativo, conjunção subordinativa etc.); e "em" + gerúndio | B, C e a forma certa de D ("Também se referiam") |
+> > > | Mesóclise | só no **futuro do presente** e no **futuro do pretérito**, e sem palavra atrativa | A ("Dir-se-ia") |
+> > > | Ênclise | pronome depois do verbo (o verbo em r perde o r: proteger + o = protegê-lo) | o excerto do enunciado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas camadas: o comando é **negativo** ("o mesmo não pode se dizer") e a alternativa que parece estranha é a mesóclise (A), que está certa. A errada é uma frase comum, com advérbio de uma palavra só antes do verbo.
+> >
+> > > [!tip] 💡 Macete
+> > > Palavra atrativa (advérbio, negação, relativo, indefinido, conjunção subordinativa, "ambos") puxa o pronome para antes do verbo; mesóclise só sem atrativo e só no futuro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Colocação pronominal]] — a seção está vazia (só o status, dom 0): **não está no cofre**. A regra da negação que atrai o pronome já está registrada em [[ERRO PORTUGUÊS#03/10]] (#2833005, "não os ter"). Comando negativo errado de novo: ver Pontos Cegos.
+> > > **Fonte:** comentário do TEC (#1105149).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (AFTM, Pref. Santos, 2016, #1104993) — Regência verbal: "retornar a" e "servir a" são transitivos indiretos
+> > *(texto-base "São Paulo, de tão obscura, nasceu até escondida..." omitido.)* " ... retornar a São Paulo resulta nos maiores congestionamentos do Brasil".
+> >
+> > A regência do verbo sublinhado repete-se naquele presente no excerto de qual alternativa?
+> >
+> > (A) <mark style="background:#affad1">"Servem a esse propósito duas das melhores estradas brasileiras".</mark>
+> > (B) " ... sustentando as formações sedimentárias do interior".
+> > (C) " ... transformou a região num aglomerado de gente".
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">" ... mantinha-se não só invisível, aos olhos".</mark> — "mantinha-se" é verbo de ligação
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > "Retornar" pede complemento com preposição (retornar <span class="g-cond">a</span> São Paulo): <mark style="background:#fff88f">verbo transitivo indireto</mark>. "Servem **a** esse propósito" também: servir a algo, com a preposição "a" antes do complemento.
+> > >
+> > > **(B)** "sustentando as formações": transitivo **direto**, sem preposição.
+> > > **(C)** "transformou a região": transitivo direto; o "a" é **artigo** de "região", não preposição.
+> > > **(D)** "mantinha-se invisível": verbo de **ligação** (estado do sujeito, "invisível" é predicativo), nem é transitivo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O "a" de "transformou a região" parece preposição (e o de "retornar a" também é "a"), mas ali é artigo. E a (D) tem a preposição "aos olhos" depois, que é adjunto, não complemento do verbo.
+> >
+> > > [!tip] 💡 Macete
+> > > Teste: o complemento exige preposição para existir ("retornar **a** São Paulo", "servir **a** esse propósito")? Então é transitivo indireto. Se o "a" é artigo (a região), o verbo é direto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Regência e crase]] — a seção só tem o quadro de crase (proibida antes de infinitivo) e [[P1 - Língua Portuguesa#Forma nominal não perde transitividade]]. A regência de "retornar" e "servir" e a distinção direto × indireto × ligação **não estão no cofre**.
+> > > **Fonte:** comentário do TEC (#1104993).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (AFTM, Pref. Santos, 2016, #1105160) — Classificar o desvio: concordância nominal e ortografia (ç)
+> > Em cada um dos parágrafos do texto foi realizada uma alteração, de modo que, em cada um deles passou a constar um desajustamento no que tange ao padrão culto de nossa língua. Tais desvios foram corretamente apontados em qual alternativa?
+> >
+> > I. "Mais um trecho da Avenida Siqueira Campos (Canal 4), em Santos, foi <span class="g-cond">interditada</span> nesta segunda-feira (7) para obras de pavimentação."
+> > II. "[...] operários começam a retirar o asfalto antigo e <span class="g-cond">dos</span> paralelepípedos que estão por baixo."
+> > III. "Por conta da <span class="g-cond">intervensão</span>, o trânsito fica bloqueado pela Companhia de Engenharia de Tráfego (CET) [...]"
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I - regência; II - concordância; III - acentuação.</mark>
+> > (B) I- ortografia; II - regência verbal; III - concordância.
+> > (C) <mark style="background:#affad1">I - concordância; II - concordância; III - ortografia.</mark>
+> > (D) I - ausência de crase; II - ortografia; III - concordância.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > **I:** "Mais um trecho ... foi **interditada**" deveria ser <span class="g-cond">interditado</span>: <mark style="background:#fff88f">concordância nominal</mark> (o núcleo é "trecho", masculino singular). **II:** "e **dos** paralelepípedos" deveria ser "e <span class="g-cond">os</span> paralelepípedos"; o TEC classifica como concordância nominal. **III:** "intervensão" deveria ser "intervenção": <span class="g-cond">ortografia</span> (ç nas palavras derivadas de "t" latino: interventio → intervenção).
+> > >
+> > > Acertei o II e errei o rótulo de dois: I não é regência (o erro é de gênero do particípio) e III não é acentuação (não falta nem sobra acento, é s no lugar de ç).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca altera uma palavra por parágrafo e o candidato tem de **escolher a categoria** do desvio. Em I, o feminino de "interditada" soa natural por causa de "Avenida" logo antes (provável atração pelo termo mais próximo). Em III, o erro de ortografia se disfarça de acentuação.
+> >
+> > > [!tip] 💡 Macete
+> > > Particípio e adjetivo concordam com o **núcleo** do sujeito ("trecho"), não com o termo mais próximo ("Avenida"). Palavra em -ção que foi trocada por s/ss/c = ortografia, não acentuação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] — a nota cobre só "cada um" e o acento diferencial de vem/vêm. A concordância nominal do particípio e o emprego de ç/s **não estão no cofre**.
+> > > **Fonte:** comentário do TEC (#1105160).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Português · IBAM (Auditor Fiscal, Pref. Mauá, 2023, #2575549) — Relação de sentido entre trechos: consequência ("portanto") não é justificativa
+> > *(texto-base "Uso de melatonina para dormir está aumentando, mas oferece riscos" omitido: o item só olha os trechos do terceiro parágrafo.)* Analise os trechos a seguir, extraídos do terceiro parágrafo:
+> >
+> > I. "Ao contrário de medicamentos e alimentos, a melatonina não é totalmente regulamentada pela agência reguladora Food and Drug Administration (FDA) dos EUA".
+> > II. " ( ... ) não há requisitos federais para que as empresas testem pílulas para ter certeza de que contêm a quantidade de melatonina anunciada".
+> >
+> > A relação de sentido estabelecida entre os dois trechos é que:
+> >
+> > (A) "I" e "II" são afirmações distintas, apesar de versarem sobre o mesmo assunto.
+> > (B) <mark style="background:#affad1">"II" apresenta uma conclusão para o que foi afirmado em "I".</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">"II" é argumento que justifica o que foi afirmado em "I".</mark> — a direção está invertida
+> > (D) "II" fornece um exemplo (ilustração) do que foi afirmado em "I".
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O trecho I apresenta uma **situação** (a melatonina não é totalmente regulada pela FDA) e o II traz a <mark style="background:#fff88f">consequência direta</mark>: sem regulação completa, não há exigência federal de testar a quantidade nas pílulas. No texto original os dois estão ligados por "<span class="g-cond">portanto</span>".
+> > >
+> > > **(C)** inverte a direção: trata o II como causa/justificativa de I, quando o II é o que **decorre** de I.
+> > > **(A)** ignora o vínculo lógico entre os dois. **(D)** o II não ilustra I com um caso; é efeito dele.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca a **direção** da relação lógica (causa → consequência vira consequência → causa) e usa o rótulo "conclusão" para o que o texto marca com "portanto".
+> >
+> > > [!tip] 💡 Macete
+> > > Conectivo conclusivo (portanto, logo, por isso) marca **conclusão** no trecho que o segue; o trecho anterior é a premissa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Coesão, coerência]] — a nota cobre pronome ("cujo", "este/esse") e anáfora, não as relações lógicas entre trechos (causa, conclusão, exemplo): **não estão no cofre**. Interpretação de Textos pesa 32,8% da prova (dom 4 no VINTEUM), mas a seção [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] está vazia.
+> > > **Fonte:** comentário do TEC (#2575549).
 
 ### 03/10
 

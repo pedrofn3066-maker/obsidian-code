@@ -189,7 +189,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 
 
 >**imperatividade****:** Alguns atos são **impostos unilateralmente pela Administração**, independentemente da concordância do particular (ex: multa).
-  **Autoexecutoriedade:** Permite que a Administração **execute diretamente** o ato, **sem necessidade de autorização judicial prévia**, quando a lei o permite ou em casos de urgência.
+  **Autoexecutoriedade:** Permite que a Administração **execute diretamente** o ato, **sem necessidade de autorização judicial prévia**, <mark style="background:#fff88f">quando a lei o permite ou em casos de urgência</mark>.
 
 A questão versa sobre a conceituação dos **atos administrativos ordinatórios**. A doutrina administrativista classifica os atos administrativos em **cinco categorias** distintas, considerando o conteúdo e a finalidade de cada manifestação administrativa. Essa classificação pode ser memorizada através do acrônimo **_NONEP_**, que representa:
 
@@ -262,6 +262,76 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 ⚠️ A Lei nº 9.784/1999, art. 54, limita esse poder: a Administração **decai** do direito de anular atos administrativos favoráveis a destinatários, de que não decorram efeitos patrimoniais contínuos, em **5 anos**, contados da prática, salvo comprovada **má-fé**.
 
+**Prazos no controle administrativo** (Guruja Bizu, p. 4): o poder de anular atos não é ilimitado no tempo; a **segurança jurídica** impõe limites.
+
+- Atos com efeitos **favoráveis** aos administrados: prazo <mark style="background:#fff88f">decadencial de 5 anos</mark>, <span class="g-cond">salvo comprovada má-fé</span>.
+- Demais atos: aplica-se, por analogia, o prazo prescricional de <mark style="background:#fff88f">10 anos</mark> previsto no Código Civil.
+- **Estabilização de efeitos:** consumada a decadência, o ato ilegal se consolida; a Administração não pode mais desfazê-lo, e todos os efeitos gerados se mantêm.
+- **Flagrante inconstitucionalidade:** a jurisprudência afasta a decadência, e a estabilização pelo decurso do tempo não se aplica. Exemplo do bizu: investidura em cargo público sem concurso.
+
+> [!tip]- Lupa: prazo para a Administração desfazer o próprio ato
+> **A ideia em uma frase:** a autotutela tem relógio: passado o prazo, o ato ilegal que beneficia o administrado se estabiliza, salvo má-fé ou inconstitucionalidade grave.
+>
+> **O passo a passo:**
+> 1. O ato é **favorável** ao administrado? Prazo **decadencial de 5 anos**, e a má-fé comprovada afasta a proteção.
+> 2. É outro tipo de ato? O bizu manda aplicar, por analogia, o prazo prescricional de **10 anos** do Código Civil.
+> 3. Consumada a decadência, o ato se **estabiliza** e seus efeitos se mantêm.
+> 4. Mas se a ilegalidade é **flagrante inconstitucionalidade**, a decadência não opera. Exemplo do bizu: investidura sem concurso. *(exemplo ilustrativo, sem lastro: servidor nomeado sem concurso e mantido por muitos anos; o tempo não legitima a investidura.)*
+>
+> **O erro clássico:** estender o prazo de 5 anos a quem agiu de má-fé, ou dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora). Atenção ao par 5 anos (atos favoráveis) × 10 anos (demais atos, Código Civil).
+
+> [!info]- Ponte
+> - Acima, neste heading: o art. 54 da Lei 9.784/1999 (5 anos, salvo má-fé) e a jurisprudência do STF sobre prazo decadencial estadual (em [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]).
+
+**Instrumentos de controle administrativo** (Guruja Bizu, p. 3-4):
+
+| Instrumento | Descrição |
+| --- | --- |
+| **Fiscalização hierárquica** | exercida pelos órgãos superiores sobre os inferiores |
+| **Direito de petição** (CF, art. 5º, XXXIV, "a") | qualquer pessoa pode peticionar aos Poderes Públicos em defesa de direitos ou contra ilegalidades |
+| **Processo administrativo** | sucessão de atos que fundamenta e legitima a decisão administrativa; em sentido estrito, verifica a validade e a eficácia de atos específicos |
+| **Recursos administrativos** | mecanismos de reexame de decisões internas |
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o texto literal do art. 5º, XXXIV, "a" (linhas 617-622 da nota). O PDF cita o dispositivo sem a redação.
+
+**Recursos administrativos em sentido amplo** (Guruja Bizu, p. 4):
+
+| Modalidade | Descrição |
+| --- | --- |
+| **Reclamação administrativa** | manifestação do administrado contra ato que afeta **diretamente** seu direito ou interesse |
+| **Representação** | denúncia de irregularidades por qualquer pessoa, **sem** necessidade de ser afetada diretamente |
+| **Pedido de reconsideração** | pedido à **mesma autoridade** que editou o ato para que o reavalie |
+| **Recurso hierárquico próprio** | dirigido à autoridade **hierarquicamente superior** à que editou o ato |
+| **Recurso hierárquico impróprio** | dirigido a órgão especializado **sem hierarquia** com a autoridade que decidiu; depende de **previsão legal** (ex.: recurso ao CARF) |
+| **Revisão** | pedido de reexame de sanção em razão de **fatos novos** surgidos após a decisão |
+
+> [!tip]- Lupa: qual recurso administrativo é este?
+> **A ideia em uma frase:** cada recurso se distingue por duas perguntas: quem pode pedir e a quem o pedido se dirige.
+>
+> **O passo a passo:**
+> 1. **Quem pede?** O administrado afetado diretamente: reclamação. Qualquer pessoa, sem ser afetada: representação (denúncia).
+> 2. **A quem se dirige?** À própria autoridade que editou o ato: pedido de reconsideração. À autoridade hierarquicamente superior: recurso hierárquico próprio. A órgão especializado, sem hierarquia, só se a lei previr: recurso hierárquico impróprio (ex.: CARF).
+> 3. **Há fato novo depois da decisão sobre sanção?** Revisão.
+> 4. *(exemplo ilustrativo, sem lastro: o morador cuja loja foi autuada reclama; o vizinho que apenas denuncia a irregularidade faz representação.)*
+>
+> **O erro clássico:** trocar "próprio" por "impróprio" (o próprio vai ao superior; o impróprio vai a órgão sem hierarquia e exige lei), trocar reclamação por representação (quem é afetado) e confundir revisão (fatos novos) com reconsideração (mesma autoridade).
+
+> [!quote]- Texto literal: Súmula Vinculante 21, STF (Guruja Bizu, p. 4)
+> É inconstitucional exigir depósito ou arrolamento prévio de bens para admissibilidade de recurso administrativo.
+
+> [!warning]- Pendência: redação da Súmula Vinculante 21
+> O PDF resume o enunciado (fala só em depósito ou arrolamento prévio "de bens"). Conferir a redação oficial no site do STF antes de decorar. Não completei por fora do PDF.
+
+> [!quote]- Texto literal: Súmula 430, STF (Guruja Bizu, p. 5)
+> Pedido de reconsideração na via administrativa não interrompe o prazo para o mandado de segurança.
+
+> [!warning]- Não confundir: Súmula 430 do STF × Súmula 430 do STJ
+> Esta é do **STF** (prazo do mandado de segurança). A Súmula 430 do **STJ** trata do sócio-gerente e do inadimplemento da sociedade, e está em [[P2 - Direito Tributário#Responsabilidade Tributária]].
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)]]: os recursos e o pedido de reconsideração da Lei 14.133, com prazos próprios (tabela de recursos e prazos).
+
 **Controle externo pelo Legislativo, com auxílio do Tribunal de Contas** (CF, arts. 70 a 75)
 - O controle externo cabe ao **Congresso Nacional** (ou Assembleia/Câmara, nos demais entes), com o **auxílio** do Tribunal de Contas — o TCU **não é órgão do Judiciário nem subordinado ao Legislativo**: é **órgão auxiliar**, de natureza **administrativa**, com autonomia funcional própria.
 - **Competências do TCU** (CF, art. 71) — as mais cobradas: apreciar as **contas do Presidente da República**, mediante **parecer prévio** (quem **julga** essas contas é o **Congresso Nacional**, não o TCU); **julgar** as contas dos **administradores e demais responsáveis** por dinheiros, bens e valores públicos (aqui o TCU **julga diretamente**, decisão definitiva na esfera administrativa); apreciar a **legalidade dos atos de admissão de pessoal** e de concessão de aposentadorias, reformas e pensões, **para registro**; realizar **inspeções e auditorias**; fiscalizar as contas nacionais das empresas supranacionais; fiscalizar a aplicação de recursos repassados a Estados/DF/Municípios; <mark style="background:#fff88f">**sustar**, se não atendido, a **execução do ato impugnado**</mark> (comunicando à Câmara e ao Senado) e, no caso de **contrato**, comunicar ao Congresso, que **solicita** ao Executivo as medidas — se o Congresso ou o Executivo não agirem em 90 dias, **o próprio TCU decide** a respeito (art. 71, § 1º e § 2º).
@@ -282,9 +352,39 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 - **Teoria dos motivos determinantes**: quando a Administração declara os motivos que fundamentam o ato, ainda que a lei não os exija, fica **vinculada a eles** — a invalidade dos motivos declarados invalida o ato, mesmo que fosse dispensável motivá-lo.
 - Instrumentos processuais de controle judicial: **mandado de segurança**, **ação popular**, **ação civil pública**, **mandado de injunção**, **habeas data**, **habeas corpus**, ações ordinárias e a própria via da anulação de atos administrativos.
 
+**Instrumentos de controle judicial** (Guruja Bizu, p. 4):
+
+| Instrumento | Finalidade |
+| --- | --- |
+| **Ação popular** | qualquer cidadão pode anular ato lesivo ao patrimônio público, à moralidade ou ao meio ambiente; o autor é isento de custas, salvo comprovada má-fé |
+| **Ação civil pública** | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc. |
+| **Mandado de injunção** | garantir o exercício de direitos constitucionais prejudicados pela ausência de norma regulamentadora |
+| **Habeas data** | acesso a informações pessoais em bancos de dados públicos ou retificação de dados |
+| **Ação de improbidade administrativa** | punição de agentes por enriquecimento ilícito, lesão ao erário ou violação de princípios |
+| **Mandado de segurança** | proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público |
+
+> [!info]- Ponte
+> - Remédios na nota de Constitucional: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Mandado de Injunção]], [[P1 - Direito Constitucional#-Habeas Data]] e [[P1 - Direito Constitucional#-Ação Popular]].
+
 - #jurisprudencia 
-- <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados.
+- <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados. *(RE 684.612, STF; o Guruja Bizu, p. 5, chama o julgado de Tema 220: conferir o número do tema.)*
 - Ex.: déficit de profissionais em serviços de saúde pode ser suprido por concurso público, remanejamento de recursos humanos ou contratação de OS/OSCIP.
+- **STJ, Súmula 665** (Guruja Bizu, p. 5): o controle judicial do processo administrativo disciplinar se restringe à <mark style="background:#fff88f">regularidade do procedimento e à legalidade do ato</mark>, vedada a incursão no mérito administrativo, salvo flagrante ilegalidade, teratologia ou desproporcionalidade manifesta da sanção.
+
+> [!quote]- Texto literal: Súmula 665, STJ (Guruja Bizu, p. 5)
+> O controle judicial do processo administrativo disciplinar se restringe à regularidade do procedimento e à legalidade do ato, vedada a incursão no mérito administrativo, salvo flagrante ilegalidade, teratologia ou desproporcionalidade manifesta da sanção.
+
+**Acesso à Justiça e prévio requerimento administrativo** (Guruja Bizu, p. 5):
+
+- **Regra:** o ingresso na via judicial <mark style="background:#fff88f">não depende de requerimento administrativo prévio</mark>.
+- **Exceções:** justiça desportiva (esgotamento da via); reclamação por descumprimento de súmula vinculante pela Administração; *habeas data* (recusa ao acesso ou à retificação); benefícios previdenciários (STF, RE 631.240).
+
+> [!warning]- Pendência: lista de exceções
+> No PDF a lista termina em ponto e vírgula depois de "benefícios previdenciários (STF, RE 631.240);". Pode haver mais itens cortados; conferir o PDF original.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: onde o PAD é tratado (a Súmula 665 limita o controle judicial desse processo).
+> - [[P1 - Direito Constitucional#-Habeas Data]]: o *habeas data* é uma das exceções ao prévio requerimento.
 
 **Controle social**: mecanismos de participação direta da sociedade — **audiências e consultas públicas**, **ouvidorias**, **conselhos de política pública**, o direito de petição e de certidão (CF, art. 5º, XXXIV), a **Lei de Acesso à Informação** (já tratada em heading próprio) e a **ação popular** (CF, art. 5º, LXXIII — qualquer cidadão pode propor ação para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, isento de custas e do ônus da sucumbência, salvo má-fé).
 
@@ -345,6 +445,8 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 
 **Requisitos da responsabilidade objetiva (risco administrativo)**: (i) conduta **comissiva** de agente público; (ii) o agente atuando **nessa qualidade** (não é necessário que esteja em serviço, basta que se valha da condição de agente); (iii) dano (patrimonial ou moral); (iv) **nexo de causalidade** entre a conduta e o dano. ⚠️ Note que **não se exige dolo ou culpa** do agente para responsabilizar o Estado — o elemento subjetivo só importa depois, na ação de regresso.
 
+- **Dano** (Guruja Bizu, p. 1): pode decorrer de ação estatal **lícita ou ilícita**. A vítima comprova o dano, a conduta de um agente público agindo nessa qualidade e o nexo de causalidade entre a conduta estatal e o dano.
+
 **Sujeitos que respondem objetivamente**: pessoas jurídicas de **direito público** (União, Estados, DF, Municípios, autarquias, fundações públicas de direito público) e pessoas jurídicas de **direito privado prestadoras de serviço público** (empresas públicas, sociedades de economia mista, concessionárias e permissionárias), **quanto aos danos ligados à prestação do serviço público**.
 
 - #jurisprudencia
@@ -355,15 +457,38 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - **Corrente objetiva** (minoritária): aplica a regra geral do art. 37, § 6º, também para a omissão, dispensando a prova de culpa.
 - Caso que o STF trata sob regime **objetivo mesmo sendo omissivo**: **morte ou lesão de detento sob custódia do Estado** — dever específico de guarda e integridade física, decorrente da posição de garante, <mark style="background:rgba(240, 167, 216, 0.55)">RE 841.526 (Tema 592, repercussão geral)</mark>.
 
+- **Nomenclatura do bizu** (Guruja Bizu, p. 2; o PDF indica questão do IBAM, #1735849): omissão **própria** (específica) → responsabilidade <mark style="background:#fff88f">objetiva</mark> (risco administrativo); omissão **imprópria** (genérica) → responsabilidade <mark style="background:#fff88f">subjetiva</mark> (culpa administrativa). A omissão **genérica** ocorre quando o Estado tem dever genérico de prestar serviços (ex.: fiscalização de vias de trânsito, segurança pública) e exige comprovar a culpa ou falha do serviço. A omissão **específica** ocorre quando o Estado tem o dever jurídico de uma conduta específica, concreta e individualizada (ex.: detento sob custódia que morre por falta de assistência médica; aluno de escola pública que se machuca por falta de supervisão).
+
+> [!tip]- Lupa: omissão específica × genérica
+> **A ideia em uma frase:** o Estado só responde sem prova de culpa pela omissão quando tinha o dever jurídico de agir sobre aquela pessoa ou situação; quando o dever é amplo, a vítima precisa mostrar que o serviço falhou.
+>
+> **O passo a passo:**
+> 1. O dever do Estado era **específico, concreto, individualizado** (detento sob custódia, aluno de escola pública)? É omissão **própria/específica**: risco administrativo, responsabilidade objetiva.
+> 2. O dever era **genérico** de prestar um serviço (fiscalização de vias, segurança pública)? É omissão **imprópria/genérica**: culpa administrativa, e é preciso comprovar a culpa ou falha do serviço (não existiu, funcionou mal ou atrasou).
+> 3. Não há dois pares diferentes: própria = específica = objetiva; imprópria = genérica = subjetiva.
+>
+> **O erro clássico:** tratar toda omissão como objetiva (ou toda como subjetiva), ou cruzar os nomes ("omissão genérica é própria"). Os exemplos do bizu ajudam a fixar: segurança pública e fiscalização de trânsito ficam do lado genérico; detento e aluno, do lado específico.
+
+> [!info]- Ponte
+> - Neste heading: o caso do detento (Tema 592, acima) e a [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.|Lupa risco administrativo × risco integral]] (passo 3 trata a omissão genérica).
+
 **Excludentes e atenuantes da responsabilidade**
 - **Caso fortuito e força maior**: em regra excluem o nexo causal (salvo risco integral); se o dano decorreu de obra ou omissão estatal **conjugada** ao evento natural, a responsabilidade pode subsistir (ex.: enchente agravada por falta de manutenção do sistema de drenagem).
 - **Culpa exclusiva da vítima**: exclui a responsabilidade estatal — rompe o nexo causal.
 - **Culpa concorrente**: apenas **atenua** (reduz proporcionalmente) a indenização, não exclui.
 - **Fato exclusivo de terceiro**: em regra exclui, salvo se o Estado tinha o dever específico de evitar (ex.: falha de segurança em presídio que permite agressão de um detento por outro).
 
+**Fortuito interno × fortuito externo** (Guruja Bizu, p. 2):
+
+| | Relação com a atividade | Responsabilidade civil |
+| --- | --- | --- |
+| **Fortuito interno** | relacionado ao próprio risco da atividade | <mark style="background:#fff88f">não exclui</mark> |
+| **Fortuito externo** | imprevisível e inevitável; sem relação direta com a atividade | <mark style="background:#fff88f">exclui</mark> |
+
 **Ação de reparação e ação de regresso**
-- A vítima aciona **diretamente o Estado** (responsabilidade objetiva, sem precisar provar dolo/culpa do agente). O STF consagrou a **tese da dupla garantia**: o particular **não pode acionar diretamente o agente público** — só o Estado; e o agente só responde perante o Estado, em ação de regresso (<mark style="background:rgba(240, 167, 216, 0.55)">RE 327.904</mark>, Rel. Min. Carlos Britto). A dupla garantia protege a vítima (Estado sempre solvente) e o agente (que só responde internamente, mediante prova de dolo ou culpa).
+- A vítima aciona **diretamente o Estado** (responsabilidade objetiva, sem precisar provar dolo/culpa do agente). O STF consagrou a **tese da dupla garantia**: o particular **<mark style="background:#fff88f">não pode acionar diretamente o agente público</mark>** — só o Estado; e o agente só responde perante o Estado, em ação de regresso (<mark style="background:rgba(240, 167, 216, 0.55)">RE 327.904</mark>, Rel. Min. Carlos Britto). A dupla garantia protege a vítima (Estado sempre solvente) e o agente (que só responde internamente, mediante prova de dolo ou culpa).
 - **Ação de regresso** (Estado contra o agente): <mark class="prova" style="background:rgba(0,170,170,0.28)">natureza **subjetiva** — exige prova de **dolo ou culpa** do agente</mark> (CF, art. 37, § 6º, parte final).
+- **Pressupostos do regresso** (Guruja Bizu, p. 2): (i) a Administração ter sido <mark style="background:#fff88f">condenada a indenizar</mark> a vítima; (ii) ter havido **culpa ou dolo** do agente. Se comprovados, o Estado tem o direito de regresso.
 - #jurisprudencia
 - <mark style="background:rgba(240, 167, 216, 0.55)">São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato **doloso** tipificado na Lei de Improbidade Administrativa</mark> — STF, RE 852.475 (Tema 897, repercussão geral). ⚠️ O próprio julgamento distinguiu dolo de culpa para esse efeito: se o ato for **culposo**, aplica-se a prescrição comum — atenção a esse recorte em prova.
 
@@ -372,9 +497,25 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **Como cobrou:** conceito — a certa é "(C) O direito de regresso do Município contra o agente público fiscal que, com dolo ou culpa, causou danos a terceiros, é uma ação autônoma e prescinde da prévia condenação do agente em processo administrativo disciplinar". A nota cobre "dolo ou culpa"; "prescinde de processo administrativo disciplinar" e a responsabilidade de concessionária (D) não estão na nota.
 > **Lastro:** Caderno tipo 3, p. 13 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q26]]
 
+> [!quote]- Texto literal: tese da dupla garantia, RE 327.904 (STF, Rel. Min. Carlos Britto; Guruja Bizu, p. 2)
+> O § 6º do artigo 37 da Magna Carta autoriza a proposição de que somente as pessoas jurídicas de direito público, ou as pessoas jurídicas de direito privado que prestem serviços públicos, é que poderão responder, objetivamente, pela reparação de danos a terceiros. Isto por ato ou omissão dos respectivos agentes, agindo estes na qualidade de agentes públicos, e não como pessoas comuns. Esse mesmo dispositivo constitucional consagra, ainda, dupla garantia: uma, em favor do particular, possibilitando-lhe ação indenizatória contra a pessoa jurídica de direito público, ou de direito privado que preste serviço público, dado que bem maior, praticamente certa, a possibilidade de pagamento do dano objetivamente sofrido. Outra garantia, no entanto, em prol do servidor estatal, que somente responde administrativa e civilmente perante a pessoa jurídica a cujo quadro funcional se vincular. Recurso extraordinário a que se nega provimento. (RE 327904, CARLOS BRITTO, STF.)
+
+**Prescrição na responsabilidade civil** (Guruja Bizu, p. 3):
+
+| Ação | Regra | Imprescritível |
+| --- | --- | --- |
+| Terceiro lesado contra o Estado | <mark style="background:#fff88f">5 anos</mark> | dano moral e patrimonial por atos de tortura durante o regime militar |
+| Ação regressiva contra o agente | <mark style="background:#fff88f">5 anos</mark> | ação dolosa de improbidade administrativa |
+
+> [!info]- Ponte
+> - Neste heading: a prova Bragança Q26 (acima), que cobrou o regresso como ação autônoma, e o Tema 897 (imprescritibilidade do ressarcimento ao erário por ato doloso de improbidade). O bizu resume esse ponto como "ação regressiva"; o precedente, como o cofre o registra, fala em ressarcimento ao erário.
+> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: onde a imprescritibilidade da ação dolosa se encaixa.
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3359033 errou a dupla garantia e o regime do agente (08/10).
+
 **Responsabilidade por atos legislativos e judiciais** (regra: **irresponsabilidade**, por exceção)
 - **Atos legislativos**: em regra o Estado não responde por lei geral e abstrata (risco inerente à vida em sociedade). Exceções: **lei declarada inconstitucional** pelo STF (após o reconhecimento da inconstitucionalidade, cabe responsabilização pelos danos); **leis de efeitos concretos** (que, embora com forma de lei, têm destinatário determinado — equiparam-se a ato administrativo).
 - **Atos judiciais**: em regra o Estado não responde pelo exercício regular da função jurisdicional (independência dos magistrados). Exceção expressa: **erro judiciário e prisão além do tempo fixado na sentença**, em matéria penal (CF, art. 5º, LXXV) — responsabilidade **objetiva** do Estado nesses casos.
+- **Prisão cautelar e absolvição** (Guruja Bizu, p. 3): segundo o STF, **não** cabe indenização por prisões temporárias ou preventivas determinadas em regular processo criminal pelo simples fato de o réu ser absolvido ao final (o PDF não traz o número do julgado).
 
 > [!tip]- Lupa: risco administrativo x risco integral, na prática
 > **A ideia em uma frase:** o risco administrativo (a regra) admite defesa do Estado provando excludente; o risco integral (a exceção) não admite defesa nenhuma.
@@ -703,7 +844,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - [x] status [dom:: 0] [peso:: 2] ✅ 2026-09-22
 
 **Controlador e operador (arts. 37 a 40)** (LGPD, p. 27):
-- **Art. 37:** controlador e operador **mantêm registro** das operações de tratamento, especialmente quando baseado no **legítimo interesse**.
+- **Art. 37:** <mark style="background:#fff88f">controlador e operador **mantêm registro**</mark> das operações de tratamento, especialmente quando baseado no **legítimo interesse**.
 - **Art. 38:** a ANPD pode determinar ao controlador o **RIPD**, inclusive de dados sensíveis, observados os segredos comercial e industrial. O relatório contém, **no mínimo**: descrição dos tipos de dados coletados; metodologia da coleta e da garantia de segurança; análise do controlador sobre medidas, salvaguardas e mecanismos de mitigação de risco.
 - **Art. 39:** o **operador** trata segundo as **instruções do controlador**, que verifica a observância. 
 - **Art. 40:** a ANPD pode dispor sobre padrões de **interoperabilidade** (portabilidade, livre acesso, segurança) e sobre o **tempo de guarda dos registros**.

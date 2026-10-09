@@ -12,13 +12,15 @@ tags:
 
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
-- **Controle da Administração (TCU/Tribunais de Contas)** — 24/09: 2 de 5 erros do caderno "DADM Ninja" foram nesse tema (sustar ato/contrato, julgar x apreciar contas, Súmula 347, competência STF x STJ p/ crime de responsabilidade de Ministro de Tribunal de Contas). Coincide com o heading que estava **vazio** no cofre até hoje — gargalo de conteúdo confirmado, não falha de leitura.
+- **Controle da Administração (TCU/Tribunais de Contas)** — 24/09: 2 de 5 erros do caderno "DADM Ninja" foram nesse tema (sustar ato/contrato, julgar x apreciar contas, Súmula 347, competência STF x STJ p/ crime de responsabilidade de Ministro de Tribunal de Contas). Coincide com o heading que estava **vazio** no cofre até hoje — gargalo de conteúdo confirmado, não falha de leitura. **Atualização 08/10:** o bizu Guruja de Controle foi absorvido em `P1 - Direito Administrativo` (recursos administrativos, prazos de decadência e prescrição, instrumentos de controle judicial, SV 21, Súmula 430 do STF, Súmula 665 do STJ, RE 684.612 e prévio requerimento administrativo), então o heading não está mais vazio nesses pontos. A parte do TCU (art. 71) já estava no cofre.
 - **Bens Públicos (domínio eminente x patrimonial, formas de uso por particular)** — 24/09: outros 2 de 5 erros foram aqui. Mesmo padrão: heading também estava vazio até hoje.
 - **Lei 9.784/1999 (processo administrativo federal)** — 29/09: 3 dos 7 erros do caderno C03 DADM vieram daqui — direitos do administrado no art. 3º (#4099196 e #2502984, IBAM) e prazo/prioridade nos arts. 49 e 69-A (#2926827). O heading do cofre só tem a jurisprudência do art. 54 (sem os arts. 2º a 9º): gargalo de conteúdo confirmado, não falha de leitura.
 - **Número de lei seca trocado (prazos e anos)** — 29/09: #2926827 (art. 49 da Lei 9.784: marquei 40 dias, é 30) e #3829769 (LAI, art. 24: marquei 35 anos para ultrassecreta, é 25). Mesmo padrão: alternativa com número que difere do texto legal. Grifar os números (25-15-5; 30 dias) ao absorver essas leis.
 - **Lei 14.133/2021 — fase contratual e controle (arts. 124 a 150 e 169)** — 01/10: 4 dos 7 erros do caderno C04 DADM (ISS/Santos) vieram daqui: alteração unilateral (#3897573), extinção a pedido do contratado (#3335972), nulidade (#3360892) e linhas de defesa (#3360901). A seção da Lei 14.133 no cofre ia só até o art. 77 antes de 01/10; os arts. 78 a 175 foram absorvidos do PDF em 01/10 (gargalo de conteúdo confirmado, não falha de leitura).
 - **Número e prazo trocados na Lei 14.133** — 01/10: 25% × 20% (art. 125, #3897573), 2 × 3 meses e 90 × 60 dias úteis (art. 137, § 2º, #3335972) e R$ 50.000 × R$ 20.000 (art. 75, II, #3182477). Mesmo padrão do bloco acima: grifar os números ao absorver os arts. 124 a 139. Feito em 01/10: os números e prazos dos arts. 75, I e II, 125, 137, § 2º, 149 e 169 estão grifados no texto literal de `P1 - Direito Administrativo`, assim como a ordem do art. 60 e os arts. 76, I e § 1º, e 77.
 - **Comando "incorreto" (padrão de leitura, não de conteúdo)** — 01/10: #3360892 pedia a alternativa **incorreta** e marquei uma que repete o art. 150 quase literal. Antes de ler as alternativas, sublinhar o comando.
+- **Caderno C05 DADM Ninja ISS/Santos (08/10/2026), 8 erros em 8 tópicos (7 de IBAM):** (1) **conteúdo fora do cofre ou heading vazio:** princípios da CF/88 e art. 37, § 1º (#1550762, heading vazio), improbidade (#3829476 e #3182473: o cofre só traz o art. 9º, X, e o art. 11 sem o inciso III; arts. 10, 20 e 21 não estão), LINDB arts. 20 a 22 e 28 (#3054083) e o art. 13 da Lei 9.784 (#3337899, delegação). (2) **cofre já tinha e errei:** administração direta (#4099363, questão já absorvida como prova anterior, IBAM Guarulhos Q33), responsabilidade civil do Estado (#3359033, risco administrativo e dupla garantia) e LGPD operador × encarregado (#2926851, art. 37 e art. 41, § 2º). (3) **Padrão de comportamento repetido:** comando "incorreta" lido ao contrário em #1550762 (marquei o art. 37, § 1º, que estava certo; 2ª vez, a 1ª foi em 01/10); e alternativa que **nega ou restringe uma palavra** do texto legal em #3182473 ("independem", "apenas", "não deverão") e #3054083 ("desconsiderada(s)", "independentemente"): nos dois a certa era a única sem restritor. **Estilo IBAM:** conceitos de manual (Mazza, Di Pietro) e incisos de lei seca em alternativas longas; a certa costuma ser a mais longa e detalhada.
+- **Responsabilidade civil do Estado e Controle: tópicos do bizu de 08/10 ainda sem questão registrada neste caderno:** fortuito interno × externo, omissão própria (específica) × imprópria (genérica), pressupostos do regresso, prescrição (5 anos e os casos imprescritíveis), recursos administrativos (reclamação × representação, hierárquico próprio × impróprio, revisão), prazos de decadência e prescrição do controle, SV 21 e Súmula 430 do STF (não confundir com a 430 do STJ). Erro de hoje ligado: #3359033 (dupla garantia e regime do agente), agora com a ementa do RE 327.904 e os pressupostos do regresso no cofre. Ao errar um desses, registrar aqui e ligar ao heading de `P1 - Direito Administrativo`.
 
 ---
 
@@ -70,6 +72,286 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 08/10
+
+> [!calendar]- 📅 08/10/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (AFTM, Pref. Santos, 2020, #1550762) — Princípios: impessoalidade e art. 37, § 1º (comando "incorreta")
+> > A respeito dos princípios básicos da administração pública, assinale a alternativa **incorreta**.
+> >
+> > (A) O princípio da moralidade administrativa - enquanto valor constitucional revestido de caráter ético-jurídico - condiciona a legitimidade e a validade dos atos estatais.
+> > (B) A administração pública submete-se ao princípio da legalidade, sobrepondo-se ao regulamento a lei em sentido formal e material.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O princípio da impessoalidade vincula a publicidade ao caráter educativo, informativo ou de orientação social e incompatível com a menção de nomes, símbolos ou imagens que caracterizem promoção pessoal ou de servidores públicos.</mark> — é o texto do art. 37, § 1º, e estava **certa**
+> > (D) <mark style="background:#affad1">A mera publicação do ato administrativo no diário oficial não garante, por si só, a autenticidade e a integridade da informação, necessárias para dar eficácia ao princípio da publicidade.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (a incorreta)
+> > > O comentário do TEC dá A, B e C como certas e D como errada: a publicidade <mark style="background:#fff88f">exige a publicação em meio oficial de imprensa</mark> (salvo o sigilo por interesse público), e a alternativa diz que essa publicação não basta.
+> > >
+> > > **(A)** os princípios condicionam a validade dos atos, principalmente os expressos.
+> > > **(B)** a lei se sobrepõe a qualquer ato normativo infralegal.
+> > > **(C)** cópia do <span class="g-comp">art. 37, § 1º</span>, da CF: publicidade com caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens de promoção pessoal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comando é **negativo** e a alternativa que escolhi é a cópia quase literal da CF. Em "assinale a incorreta", a lei seca é a resposta que se descarta. Já aconteceu em 01/10 (#3360892).
+> >
+> > > [!quote]- 📜 Texto literal — art. 37, § 1º, CF/88
+> > > § 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter <mark style="background:#fff88f">caráter educativo, informativo ou de orientação social</mark>, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]] — o heading está **vazio** (só o status); o art. 37, § 1º **não está no cofre**. Comando negativo errado de novo: ver Pontos Cegos.
+> > > **Fonte:** comentário do TEC (#1550762).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Controlador Interno, CM Bebedouro, 2025, #3337899) — Atributos do ato: autoexecutoriedade só com lei ou urgência; delegação (Lei 9.784, art. 13)
+> > Acerca das diversas classificações, atributos e elementos do ato administrativo, comumente consagrados pela doutrina administrativa, assinale a alternativa correta.
+> >
+> > (A) A imperatividade é um atributo presente em todos os atos administrativos, independentemente de sua natureza.
+> > (B) A finalidade específica do ato administrativo pode ser alterada pelo agente público, desde que atenda ao interesse público geral.
+> > (C) <mark style="background:#affad1">A autoexecutoriedade dos atos administrativos depende de previsão legal ou situação de urgência.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A delegação de competência pode ser realizada mesmo em atos normativos, desde que não haja vedação legal.</mark> — a vedação é a própria lei
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A autoexecutoriedade só existe <mark style="background:#fff88f">quando prevista em lei ou em medida urgente</mark> que, se não adotada de imediato, causaria prejuízo maior ao interesse público (Di Pietro). Exemplos: retenção da caução e apreensão de mercadorias (por lei); demolição de prédio que ameaça ruir (urgência).
+> > >
+> > > **(A)** a imperatividade é atributo da <span class="g-cond">maioria</span> dos atos, não de todos: falta nos atos <span class="g-cond">enunciativos</span> (certidões, atestados) e nos <span class="g-cond">negociais</span> (permissões, autorizações).
+> > > **(B)** a finalidade específica é sempre **vinculada** e definida em lei, e o agente não a altera; a finalidade geral é o interesse público.
+> > > **(D)** o art. 13 da Lei 9.784/1999 **veda** a delegação da edição de atos normativos, da decisão de recursos administrativos e das matérias de competência exclusiva.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tema | Regra |
+> > > | --- | --- |
+> > > | Imperatividade | maioria dos atos; **não** nos enunciativos nem nos negociais |
+> > > | Autoexecutoriedade | só com previsão legal **ou** urgência |
+> > > | Finalidade específica | vinculada, definida em lei; o agente não altera |
+> > > | Não podem ser delegados (Lei 9.784, art. 13) | atos normativos; decisão de recursos administrativos; competência exclusiva |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (D) coloca a condição ("desde que não haja vedação legal") no lugar de uma vedação que **já existe** na lei. A (A) generaliza com "todos"; a (B) dá ao agente um poder que a lei não dá.
+> >
+> > > [!quote]- 📜 Texto literal — art. 13, Lei 9.784/1999
+> > > Art. 13. Não podem ser objeto de delegação: I - <mark style="background:#fff88f">a edição de atos de caráter normativo</mark>; II - a decisão de recursos administrativos; III - as matérias de competência exclusiva do órgão ou autoridade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]] — o cofre traz a imperatividade e a autoexecutoriedade (linhas 191-192); grifado agora: "quando a lei o permite ou em casos de urgência". A ressalva de que a imperatividade falta nos atos enunciativos e negociais, e o art. 13 da Lei 9.784 (a seção do Processo Administrativo Federal só tem jurisprudência), **não estão no cofre**.
+> > > **Fonte:** comentário do TEC (#3337899) · cofre `MATERIAS/P1 - Direito Administrativo.md:191-192`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Agente de Fiscalização, Pref. Guarulhos, 2026, #4099363) — Administração direta: órgãos sem personalidade jurídica
+> > A administração direta dos municípios organiza-se em órgãos integrados à estrutura do ente federado, conforme a legislação local de organização administrativa.
+> >
+> > Considerando a noção de administração direta, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A administração direta compõe-se de entidades dotadas de personalidade jurídica própria e patrimônio autônomo.</mark> — é a definição da administração **indireta**
+> > (B) A administração direta compõe-se de organizações sociais que celebram contratos de gestão com entidades privadas.
+> > (C) A administração direta compõe-se de empresas privadas contratadas para a execução de serviços públicos delegados.
+> > (D) <mark style="background:#affad1">A administração direta compõe-se de órgãos integrados à estrutura do ente, sem personalidade jurídica própria.</mark>
+> > (E) A administração direta compõe-se de fundações de direito privado instituídas mediante autorização legislativa do Município.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A administração direta é o conjunto de <mark style="background:#fff88f">órgãos integrados à estrutura do ente federativo</mark>, e o órgão público é um núcleo de competências <span class="g-cond">sem personalidade jurídica própria</span> (Mazza). Pertencem a ela os próprios entes (União, Estados, DF, Territórios, Municípios) e seus órgãos (ministérios, secretarias, tribunais, casas legislativas, prefeituras, MP, tribunais de contas).
+> > >
+> > > **(A)** entidades com personalidade e patrimônio próprios são da administração **indireta**.
+> > > **(B)** organizações sociais ficam no terceiro setor, fora da administração direta e da indireta.
+> > > **(C)** empresas privadas delegatárias não integram a administração.
+> > > **(E)** fundações, de direito público ou privado, têm personalidade própria: administração indireta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Administração direta | Administração indireta |
+> > > | --- | --- | --- |
+> > > | Quem é | entes federativos e seus órgãos | autarquias, fundações públicas, empresas públicas e sociedades de economia mista |
+> > > | Personalidade jurídica | os órgãos **não** têm (a têm os entes) | **têm**, própria, com patrimônio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) descreve com precisão a administração **indireta** e usa o verbo certo ("compõe-se de entidades"). As outras três apontam para o terceiro setor ou para particulares.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]] — esta mesma questão (IBAM 2026 Guarulhos, Agente de Fiscalização G, Q33) já está lá como "Prova anterior", e "sem personalidade jurídica própria" já estava grifado (linha 108). Você errou uma questão já absorvida.
+> > > **Fonte:** comentário do TEC (#4099363) · cofre `MATERIAS/P1 - Direito Administrativo.md:101`, `:108-113`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · VUNESP (Fiscal Tributário, Pref. Sertãozinho, 2025, #3359033) — Responsabilidade civil: Estado objetivo, agente subjetivo (art. 37, § 6º)
+> > José é Fiscal Tributário de um determinado município e, durante deslocamento com automóvel da Prefeitura a fim de cumprir diligência na sede de empresa objeto de fiscalização tributária, envolve-se em acidente de trânsito que resulta em danos aos demais veículos privados envolvidos.
+> >
+> > Com base nessa situação hipotética, é correto afirmar que
+> >
+> > (A) José cometeu ato de improbidade administrativa ao se valer de automóvel da Prefeitura para fins de cumprimento de diligência de fiscalização, levando à ocorrência de um acidente de trânsito.
+> > (B) caso José demonstre a culpa exclusiva dos demais envolvidos pelos danos causados, a sua responsabilidade restará afastada, mas não a responsabilidade do Município.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a responsabilidade individual de José depende apenas da demonstração de nexo de causalidade entre a sua conduta e o resultado danoso, sendo desnecessária a demonstração de elemento subjetivo na sua conduta.</mark> — essa é a regra do **Estado**, não a do agente
+> > (D) a responsabilização do Município nessa situação é residual e eventual, ocorrendo apenas na hipótese de José não deter meios suficientes para a compensação de eventuais prejuízos causados.
+> > (E) <mark style="background:#affad1">o Município responderá pelos danos causados a terceiros, sem necessidade de comprovação de dolo ou culpa, mas terá direito a ação de regresso contra José, se demonstrado dolo ou culpa de sua parte.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O Município responde <mark style="background:#fff88f">objetivamente</mark> (risco administrativo, **art. 37, § 6º**, CF): basta conduta, dano e nexo, sem dolo ou culpa. Depois de pagar, tem **ação de regresso** contra o agente, em que terá de provar <span class="g-cond">dolo ou culpa</span>.
+> > >
+> > > **(A)** improbidade do art. 9º, IV, é usar bem móvel em obra ou serviço **particular**; aqui o carro servia a uma diligência da Prefeitura.
+> > > **(B)** culpa exclusiva de terceiros rompe o nexo e afasta a responsabilidade de José **e também a do Município**.
+> > > **(C)** a responsabilidade do agente é **subjetiva** (culpa comum): ele só responde se o Estado provar dolo ou culpa.
+> > > **(D)** a responsabilidade do Município é <span class="g-cond">primária e obrigatória</span>, não residual (dupla garantia, STF, RE 327.904).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Estado | Agente público |
+> > > | --- | --- | --- |
+> > > | Natureza | objetiva (risco administrativo) | subjetiva (dolo ou culpa) |
+> > > | Quem aciona quem | a vítima aciona o **Estado** (não o agente diretamente) | o Estado cobra do agente na **ação regressiva** |
+> > > | Excludentes | culpa exclusiva da vítima, fato de terceiro, caso fortuito ou força maior | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (C) pega o requisito do **Estado** (nexo, sem elemento subjetivo) e o aplica ao **agente**. A (D) faz do Estado um devedor subsidiário, quando a vítima aciona o Estado diretamente.
+> >
+> > > [!tip] 💡 Macete
+> > > O Estado paga **sem** culpa; o agente paga **com** culpa, no regresso.
+> >
+> > > [!quote]- 📜 Texto literal — art. 37, § 6º, CF/88
+> > > § 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, <mark style="background:#fff88f">assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]] — o cofre cobre tudo: requisitos do risco administrativo (linha 446), excludentes (475-479), dupla garantia e regresso subjetivo (489-490). A ação regressiva subjetiva já estava grifada; grifado agora: "não pode acionar diretamente o agente público". Errei algo que o cofre já tinha, com dom 0 no heading.
+> > > **Fonte:** comentário do TEC (#3359033) · cofre `MATERIAS/P1 - Direito Administrativo.md:446`, `:475-490`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Professor, Pref. Arapiraca, 2025, #3829476) — Improbidade: o que atenta contra os princípios (art. 11)
+> > À luz da Lei de Improbidade Administrativa, constitui um ato de improbidade administrativa que atenta contra os princípios da Administração Pública:
+> >
+> > (A) receber vantagem econômica de qualquer natureza para tolerar a exploração ou a prática de jogos de azar.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento.</mark>
+> > (C) <mark style="background:#affad1">revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado.</mark>
+> > (D) utilizar para fins de serviço particular o trabalho de servidores, de empregados ou terceirizados das entidades públicas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > **TEC não publicou comentário nesta questão.** A classificação abaixo vem do gabarito e, onde indicado, da estrutura da Lei 8.429/1992; o cofre só traz parte do art. 11.
+> >
+> > > [!success] ✅ Resposta — C
+> > > A (C) é o **art. 11, III**, da Lei 8.429/1992: <mark style="background:#fff88f">revelar fato ou circunstância sigilosa</mark> é ato que atenta contra os princípios. As outras três pertencem a outros grupos:
+> > >
+> > > **(D)** é o **art. 9º, IV** (enriquecimento ilícito): usar o trabalho de servidores em serviço **particular** (a redação aparece no comentário do TEC da #3359033).
+> > > **(A)** e **(B)**: pela estrutura da lei, são dos grupos do art. 9º (vantagem econômica, jogos de azar) e do art. 10 (despesa não autorizada, dano ao erário). Esses dois incisos **não vieram do TEC nem do cofre**; conferir no texto da lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] — o cofre traz o art. 9º, X, e o art. 11 só com os incisos IV, V, VI e VIII; o **inciso III não está lá**, e o art. 10 também não. O heading [[P1 - Direito Administrativo#Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)]] está vazio. Não acrescentei.
+> > > **Fonte:** gabarito do TEC (#3829476) · cofre `MATERIAS/P1 - Direito Administrativo.md:4228-4230` · comentário do TEC da #3359033 (art. 9º, IV).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Municipal, Pref. Franca, 2023, #3182473) — Improbidade: trânsito em julgado, afastamento e compensação (arts. 20 e 21)
+> > Considerando as sanções aplicáveis em virtude da prática de atos de improbidade administrativa, assinale a alternativa correta.
+> >
+> > (A) A perda da função pública e a suspensão dos direitos políticos independem do trânsito em julgado da sentença condenatória.
+> > (B) <mark style="background:#affad1">A autoridade judicial competente poderá determinar o afastamento do agente público do exercício do cargo, do emprego ou da função, sem prejuízo da remuneração, quando a medida for necessária à instrução processual ou para evitar a iminente prática de novos ilícitos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Apenas as sentenças penais produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria.</mark> — a lei diz sentenças **civis e penais**
+> > (D) Sanções eventualmente aplicadas em outras esferas não deverão ser compensadas com as sanções aplicadas nos termos da Lei n° 8.429/1992.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > É a cópia do **art. 20, § 1º**: o juiz <mark style="background:#fff88f">pode afastar o agente, sem prejuízo da remuneração</mark>, quando necessário à instrução ou para evitar nova prática do ilícito.
+> > >
+> > > **(A)** art. 20, caput: perda da função e suspensão dos direitos políticos <span class="g-cond">só se efetivam com o trânsito em julgado</span>.
+> > > **(C)** art. 21, § 3º: as sentenças <span class="g-cond">civis e penais</span> produzem efeitos na ação de improbidade (inexistência da conduta ou negativa de autoria); o "apenas" corta as civis.
+> > > **(D)** art. 21, § 5º: as sanções de outras esferas <span class="g-cond">deverão</span> ser compensadas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dispositivo | Regra | Palavra que a banca troca |
+> > > | --- | --- | --- |
+> > > | Art. 20, caput | perda da função e suspensão dos direitos políticos só com trânsito em julgado | "independem" |
+> > > | Art. 20, § 1º | afastamento sem prejuízo da remuneração | (é o certo) |
+> > > | Art. 21, § 3º | sentenças civis **e** penais | "apenas as penais" |
+> > > | Art. 21, § 5º | sanções de outras esferas são compensadas | "não deverão" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três alternativas negam ou restringem **uma** palavra do texto legal ("independem", "apenas", "não"). A certa é a única sem restritor nem negação, e é longa e detalhada.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.429/1992, arts. 20 e 21 (cópia do comentário do TEC)
+> > > Art. 20. A perda da função pública e a suspensão dos direitos políticos <span class="g-cond">só se efetivam com o trânsito em julgado</span> da sentença condenatória.
+> > > Art. 20, § 1º A autoridade judicial competente poderá determinar o afastamento do agente público do exercício do cargo, do emprego ou da função, sem prejuízo da remuneração, quando a medida for necessária à instrução processual ou para evitar a iminente prática de novos ilícitos.
+> > > Art. 21, § 3º As sentenças <span class="g-cond">civis e penais</span> produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria.
+> > > Art. 21, § 5º Sanções eventualmente aplicadas em outras esferas <span class="g-cond">deverão</span> ser compensadas com as sanções aplicadas nos termos desta Lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] — os arts. 20 e 21 **não estão no cofre** (a seção traz só o art. 9º, X, e parte do art. 11). Não acrescentei.
+> > > **Fonte:** comentário do TEC (#3182473).
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · IBAM (Procurador Previdenciário, GUARUJÁPREV, 2023, #2926851) — LGPD: o que é do operador e o que é do encarregado
+> > De acordo com a sistemática constante da Lei Geral de Proteção de Dados, indique, dentre as alternativas abaixo, atividade que se insere no âmbito das atribuições do operador de dados.
+> >
+> > (A) Adotar providências em face de reclamações e comunicações dos titulares.
+> > (B) Orientar os funcionários e os contratados da entidade a respeito das práticas a serem tomadas em relação à proteção de dados pessoais.
+> > (C) <mark style="background:#affad1">Manter registro das operações de tratamento de dados pessoais que realizar, especialmente quando baseado no legítimo interesse.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Adotar providências para atender as recomendações da autoridade nacional.</mark> — atribuição do encarregado
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O **art. 37** da LGPD manda <mark style="background:#fff88f">o controlador **e o operador** manterem registro das operações de tratamento</mark> que realizarem, especialmente quando baseado no legítimo interesse. As outras três são atividades do **encarregado** (art. 41, § 2º).
+> > >
+> > > **(A)** inciso I: aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências.
+> > > **(B)** inciso III: orientar os funcionários e os contratados sobre as práticas de proteção de dados.
+> > > **(D)** inciso II: receber comunicações da autoridade nacional e adotar providências.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Agente | Atribuição (exemplos) | Dispositivo |
+> > > | --- | --- | --- |
+> > > | Controlador e operador | manter registro das operações de tratamento | art. 37 |
+> > > | Operador | tratar segundo as instruções do controlador | art. 39 |
+> > > | Encarregado | reclamações dos titulares; comunicações e providências da ANPD; orientar funcionários | art. 41, § 2º, I, II e III |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comando pede o **operador** e três alternativas são do **encarregado**; o verbo "adotar providências" aparece em duas delas. A certa é a que a lei atribui aos dois (controlador e operador).
+> >
+> > > [!quote]- 📜 Texto literal — LGPD, art. 37 e art. 41, § 2º, I a III (cópia do comentário do TEC)
+> > > Art. 37. O controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse.
+> > > Art. 41, § 2º As atividades do encarregado consistem em: I - aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências; II - receber comunicações da autoridade nacional e adotar providências; III - orientar os funcionários e os contratados da entidade a respeito das práticas a serem tomadas em relação à proteção de dados pessoais;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)]] — o cofre traz o art. 37, o art. 39 e as atividades do encarregado (linhas 846-852); grifado agora: "controlador e operador" no art. 37.
+> > > **Fonte:** comentário do TEC (#2926851) · cofre `MATERIAS/P1 - Direito Administrativo.md:846-852`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Administrativo · VUNESP (Agente Fiscal, Pref. Piracicaba, 2024, #3054083) — LINDB: responsabilidade do agente e dosimetria (arts. 20 a 28)
+> > De acordo com as normas do Direito brasileiro, em especial de Direito Administrativo, o agente público
+> >
+> > (A) <mark style="background:#affad1">responde pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.</mark>
+> > (B) decidirá processos administrativos de forma isonômica, com base em valores jurídicos abstratos, sem que sejam consideradas as consequências práticas da decisão.
+> > (C) indicará, ao decretar a invalidade de atos administrativos, as medidas que devem ser adotadas pelo contribuinte para regularização, de modo equânime, independentemente das peculiaridades do caso concreto.
+> > (D) desconsiderará, na interpretação de normas sobre gestão pública, os obstáculos e dificuldades enfrentados pelo contribuinte, que tenham imposto, limitado ou condicionado a sua ação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">levará em conta, na dosimetria da penalidade em processos administrativos sancionadores, a natureza e a gravidade da infração cometida, desconsideradas as demais sanções de mesma natureza e relativas ao mesmo fato.</mark> — o art. 22, § 3º manda **considerar** as demais sanções
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > É o **art. 28** do Decreto-Lei 4.657/1942 (LINDB): o agente <mark style="background:#fff88f">responde pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro</mark>.
+> > >
+> > > **(B)** art. 20: não se decide com base em valores jurídicos abstratos <span class="g-cond">sem considerar as consequências práticas</span>.
+> > > **(C)** art. 21, parágrafo único: a regularização é proporcional e equânime, **conforme as peculiaridades do caso**, sem ônus ou perdas anormais ou excessivos.
+> > > **(D)** art. 22, caput: **serão considerados** os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo.
+> > > **(E)** art. 22, § 3º: as sanções aplicadas ao agente <span class="g-cond">serão levadas em conta</span> na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato; o item diz o contrário ("desconsideradas").
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Artigo (LINDB) | Regra | Alternativa que a troca |
+> > > | --- | --- | --- |
+> > > | 20 | consequências práticas da decisão | B ("sem que sejam consideradas") |
+> > > | 21, parágrafo único | peculiaridades do caso | C ("independentemente") |
+> > > | 22, caput | obstáculos e dificuldades reais do gestor | D ("desconsiderará") |
+> > > | 22, § 3º | sanções anteriores entram na dosimetria | E ("desconsideradas") |
+> > > | 28 | dolo ou erro grosseiro | A (é o certo) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quatro alternativas trocam um verbo por seu **contrário**: "sem que sejam consideradas", "independentemente", "desconsiderará", "desconsideradas". Nos arts. 20 a 22 da LINDB o ponto é **considerar** (consequências, peculiaridades, obstáculos, sanções já aplicadas).
+> >
+> > > [!tip] 💡 Macete
+> > > LINDB 20 a 22: "considerar" (consequências, caso concreto, obstáculos reais, sanções anteriores). Se a alternativa manda **desconsiderar**, está errada.
+> >
+> > > [!quote]- 📜 Texto literal — LINDB, arts. 20, 21, p. único, 22 e § 3º, 28 (cópia do comentário do TEC)
+> > > Art. 20. Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos <span class="g-cond">sem que sejam consideradas as consequências práticas</span> da decisão.
+> > > Art. 21, parágrafo único. A decisão a que se refere o caput deste artigo deverá, quando for o caso, indicar as condições para que a regularização ocorra de modo proporcional e equânime e sem prejuízo aos interesses gerais, não se podendo impor aos sujeitos atingidos ônus ou perdas que, em função das <span class="g-cond">peculiaridades do caso</span>, sejam anormais ou excessivos.
+> > > Art. 22. Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.
+> > > Art. 22, § 3º As sanções aplicadas ao agente serão <span class="g-cond">levadas em conta</span> na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.
+> > > Art. 28. O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — a seção traz só a correção de uma questão sobre o art. 12 do Decreto 9.830/2019 (erro grosseiro e dolo, § 3º: o mero nexo de causalidade não basta), a ponte natural com o art. 28. Os arts. 20 a 22 e 28 da LINDB **não estão no cofre**. Não acrescentei.
+> > > **Fonte:** comentário do TEC (#3054083) · cofre `MATERIAS/P1 - Direito Administrativo.md:421-425`.
 
 ### 01/10
 

@@ -25,6 +25,7 @@ tags:
 - **Simples Nacional (LC 123/2006) — caderno C09 DTRIB Ninja ISS/Santos (04/10/2026):** os 7 erros do caderno são da LC 123, e **4 dos 7 caíram em dispositivo que o cofre não tem**: o art. 2º (CGSN, Fórum Permanente e CGSIM: #2865868 e #2311321, dois erros no mesmo assunto), o art. 70 (ME/EPP deliberam por mais da metade do capital, #2266206) e os §§ 13, 15-B e 16-A do art. 18-A (MEI: Rais, cancelamento em **12 meses**, baixa pelo portal, #2270033). Os outros 3 (#2336241 retenção de ISS, #2590850 MEI, #2590863 impedimentos do art. 17) já tinham lastro grifado no cofre: ali o erro foi de memória da regra. **Conteúdo, não comportamento:** 4 dos 7 foram um dado trocado que eu não tinha fixado — 4 representantes dos Municípios no CGSN em vez de 2 (#2311321), 180 dias em vez de 12 meses (#2270033), opção do MEI "alterável" em vez de irretratável (#2590850) e 3/5 tomado como quórum em vez de "mais da metade" (#2266206). Reler o art. 2º, o art. 18-A (§§ 5º, 13, 15-B, 16-A) e o art. 70 antes da próxima bateria; os dois primeiros ainda precisam entrar no cofre. Ver as entradas de 04/10.
 - **Taxa × preço público e SV 29 — caderno C10 DTRIB Ninja ISS/Santos (05/10/2026):** 2 erros. (1) Preço público (VUNESP/Piracicaba, #2173344): marquei a assinatura da telefonia **móvel**; a Súmula 356 do STJ é da telefonia **fixa**, e o preço público é o uso **facultativo** de bem público (espaço da rua). Alvará (poder de polícia) e custas judiciais são taxa. (2) IBAM/Bragança Q20 (#4172053): marquei a (B), do ITBI, como incorreta; a incorreta era a (C), que transforma a SV 29 em proibição total. É a **segunda vez** na SV 29 (27/09, São Vicente): decorar "não há integral identidade" e desconfiar de "vedada" e "sempre".
 - **Direito Tributário, caderno C02 DTRIB Revisão ISS/Santos (06/10/2026):** 3 dos 4 erros são **conteúdo do CTN**: multa não é tributo mas é lançada e é obrigação principal (arts. 3º, 113 e 142; #3552030), sigilo fiscal e a lista do art. 198, § 3º (#3093999; **segunda vez** em Fiscalização Tributária depois de 30/09), e parcelamento (art. 155-A, que o cofre ainda não tem; #3178350). O 4º (#2311321, 4 em vez de 2 representantes dos Municípios no CGSN) é o **mesmo erro já registrado em 04/10**. Em #3093999 houve também inversão do comando: a pergunta pedia o que **tem** sigilo e marquei um inciso do § 3º, que lista o que **não tem**.
+- **Direito Tributário, caderno C11 DTRIB Ninja ISS/Santos (08/10/2026), 5 erros em 5 tópicos:** o cluster é **lei complementar × lei ordinária** (#3140798 e #3401169): marquei "em regra, tributo se institui por LC" (a regra é ordinária; a CF só exige LC no empréstimo compulsório, IGF, imposto residual e IBS) e excluí o item III da FGV, que era certo (LC que institui contribuição sem exigência da CF é LC na forma e ordinária na matéria). Esse tema **não está no cofre** (art. 146, III, "a", e a tese do STF). Os outros três: #3359113 (art. 100: o decreto regulamentador não é norma complementar, é o que ela complementa), #3962558 (art. 118, IBAM São Vicente Q27, **já absorvida** no cofre como prova anterior; errei o item IV, que inverte "validade dos atos é irrelevante para o fato gerador"; o gabarito da banca é C, mas o professor do TEC dá anulada) e #4147343 (art. 131: espólio até a abertura da sucessão, meeiro até a partilha; marquei a alternativa B, que restringe o art. 132 com "apenas" e deixa de fora os créditos em curso de constituição do art. 129). **Padrão de comportamento repetido:** em #4147343 caí de novo na alternativa que **restringe** o que o artigo amplia (registrado em 30/09 e 02/10).
 - 
 
 ---
@@ -106,6 +107,215 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 08/10
+
+> [!calendar]- 📅 08/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Fiscal de Tributos Pref. Lins, 2024, #3140798) — Legalidade: IGF por lei complementar e alíquota do II, IE, IPI e IOF pelo Executivo
+> > Acerca do princípio da legalidade, assinale a alternativa correta.
+> >
+> > (A) <mark style="background:#affad1">O Imposto sobre grandes fortunas obedece ao princípio da legalidade, porém deve ser criado por lei complementar.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Em regra, a lei apta a instituir um tributo é a Lei Complementar.</mark> — a regra é a lei **ordinária**
+> > (C) Apenas a redução do Imposto de Importação pode se dar por meio de Decreto Presidencial, a sua majoração deve obedecer ao princípio da legalidade.
+> > (D) Os impostos que têm caráter extrafiscal não podem ter suas alíquotas majoradas ou reduzidas por portaria do Ministro da Fazenda.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O IGF segue a legalidade (CF, **art. 150, I**), mas a Constituição manda instituí-lo <mark style="background:#fff88f">por lei complementar</mark> (**art. 153, VII**). A (B) generaliza essa exceção: a regra é a lei **ordinária**; a LC só vale onde a CF a exige.
+> > >
+> > > **(B)** troca <span class="g-comp">lei ordinária</span> (regra) por lei complementar.
+> > > **(C)** o Executivo pode <span class="g-cond">aumentar e reduzir</span> as alíquotas do II, IE, IPI e IOF (art. 153, § 1º), dentro dos limites da lei; não é "apenas a redução".
+> > > **(D)** os impostos extrafiscais (II, IE, IPI, IOF) podem ter alíquota alterada por **ato do Executivo**, inclusive do Ministério da Fazenda, desde que atendidas as condições e os limites da lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quando a CF exige lei complementar para instituir | Dispositivo |
+> > > | --- | --- |
+> > > | Empréstimo compulsório | art. 148 |
+> > > | Imposto sobre grandes fortunas | art. 153, VII |
+> > > | Imposto residual (não cumulativo, sem fato gerador ou base de cálculo próprios) | art. 154, I |
+> > > | IBS | art. 156-A |
+> > >
+> > > Fora da lista, tributo se institui por **lei ordinária**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na (B), a exceção (LC do IGF) vira regra. Na (C), "apenas a redução" tira do Executivo o poder de **majorar** a alíquota do II. A banca ainda mistura o princípio (precisa de lei) com a espécie de lei (ordinária ou complementar).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 150, I; 153, VII e § 1º, CF/88
+> > > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios: I - exigir ou aumentar tributo sem lei que o estabeleça;
+> > > Art. 153. Compete à União instituir impostos sobre: [...] VII - grandes fortunas, <mark style="background:#fff88f">nos termos de lei complementar</mark>.
+> > > § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, <span class="g-comp">alterar as alíquotas</span> dos impostos enumerados nos incisos I, II, IV e V.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]] — o art. 153, § 1º já estava grifado (tabela do art. 153, linha 5488). [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] — a tabela traz o IGF, o residual e o IBS por lei complementar.
+> > > Não está no cofre: a regra geral de que o tributo se institui por lei **ordinária**.
+> > > **Fonte:** comentário do TEC (#3140798) · cofre `MATERIAS/P2 - Direito Tributário.md:594`, `:766-773`, `:5488`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · VUNESP (Fiscal Tributário Pref. Sertãozinho, 2025, #3359113) — Normas complementares (art. 100, CTN)
+> > Com base no que dispõe a Lei nº 5.172/1966 acerca das normas gerais de direito tributário, assinale a alternativa da qual consta corretamente uma norma complementar.
+> >
+> > (A) Lei ordinária.
+> > (B) Lei complementar.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Decreto regulamentador.</mark>
+> > (D) <mark style="background:#affad1">Ato normativo expedido por autoridade administrativa.</mark>
+> > (E) Tratado internacional que verse no todo ou em parte sobre tributos e relações jurídicas a eles pertinentes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O **art. 100, I** do CTN lista como norma complementar <mark style="background:#fff88f">os atos normativos expedidos pelas autoridades administrativas</mark>. Leis, tratados, convenções internacionais e decretos são o que as normas complementares **complementam** (caput), não normas complementares.
+> > >
+> > > **(A), (B)** a lei é complementada, não complementar.
+> > > **(C)** o decreto regulamentador também é complementado (art. 99: regulamenta a lei); é a mais tentadora.
+> > > **(E)** o tratado também está no caput como norma que recebe complementação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "complementar" aparece nas duas pontas: "lei complementar" (B) e "norma complementar" (art. 100). A banca coloca no lugar certo só o ato administrativo e deixa os diplomas principais como distratores.
+> >
+> > > [!tip] 💡 Macete
+> > > Norma complementar **complementa**: lei, tratado e decreto são os complementados; os complementares são atos de baixo da lei (atos administrativos, decisões, práticas, convênios).
+> >
+> > > [!quote]- 📜 Texto literal — art. 100, CTN
+> > > Art. 100 São normas complementares das <mark style="background:#fff88f">leis, dos tratados e das convenções internacionais e dos decretos</mark>:
+> > > I - os atos normativos expedidos pelas autoridades administrativas;
+> > > II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
+> > > III - as práticas, reiteradamente observadas pelas autoridades administrativas;
+> > > IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — grifado agora: o caput do art. 100 (linha 837) e o resumo do inciso I (linha 818).
+> > > **Fonte:** comentário do TEC (#3359113) · cofre `MATERIAS/P2 - Direito Tributário.md:817-818`, `:837-841`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal SEFAZ-PR, 2025, #3401169) — Lei complementar em matéria tributária: forma × matéria (arts. 146 e 154, I)
+> > Em relação à competência tributária e ao papel da lei complementar no Sistema Tributário Nacional, avalie as afirmativas a seguir.
+> >
+> > I. A lei complementar desempenha papel relevante no direito tributário, sendo necessária para definir elementos essenciais dos impostos (fato gerador, base de cálculo e contribuintes), para instituir tributos no exercício da competência residual da União e para dispor sobre conflitos de competência, em matéria tributária, entre os entes federados.
+> > II. Com fundamento no princípio federativo, os Estados e o Distrito Federal podem, por meio de lei ordinária estadual, dispor sobre matérias como a base de cálculo do ICMS, desde que não ultrapassem os limites previstos pela Constituição Federal.
+> > III. Segundo o STF, a lei complementar que instituiu certa contribuição, cuja matriz jurídica consta expressamente na Constituição, tem natureza materialmente ordinária no que tange aos dispositivos que tratam da contribuição, mantendo apenas a forma de lei complementar.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, apenas.</mark> — faltou o item III, também certo
+> > (C) I e III, apenas.
+> > (D) II e III, apenas.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os três itens estão certos. O que faltou foi o **III**: a lei complementar que institui contribuição sem que a Constituição exija LC é <mark style="background:#fff88f">LC só na forma e ordinária na matéria</mark> (STF). Só a CBS e a contribuição residual exigem lei complementar; as demais contribuições da CF vão por lei ordinária.
+> > >
+> > > **I** certo: LC define fato gerador, base de cálculo e contribuintes dos impostos (art. 146, III, "a"), institui o imposto residual (art. 154, I) e dispõe sobre conflitos de competência (art. 146, I). A **alíquota** não é matéria de LC de normas gerais.
+> > > **II** certo: a base de cálculo do ICMS vem da LC 87/96 (Lei Kandir) e cada Estado a trata na sua lei ordinária, dentro dos limites das normas gerais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Forma | Matéria |
+> > > | --- | --- | --- |
+> > > | CTN (1966) | lei ordinária | lei complementar (recepcionado com status de LC, porque a CF/88 exige LC para normas gerais) |
+> > > | LC que institui contribuição sem exigência da CF | lei complementar | lei ordinária |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item III é longo e técnico e parece armadilha, mas é a tese do STF. A banca costuma cobrar a distinção entre forma e matéria da lei. Aqui, as três afirmativas eram verdadeiras e o erro era excluir uma.
+> >
+> > > [!tip] 💡 Macete
+> > > Forma × matéria: CTN é **ordinário na forma e LC na matéria**; LC de contribuição sem exigência da CF é **LC na forma e ordinária na matéria**.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 146, I e III, "a"; 154, I, CF/88
+> > > Art. 146. Cabe à lei complementar: I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios; [...] III - estabelecer <mark style="background:#fff88f">normas gerais</mark> em matéria de legislação tributária, especialmente sobre: a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+> > > Art. 154. A União poderá instituir: I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não-cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] — o art. 146, I e II, e o imposto residual (linhas 770 e 779) estão lá.
+> > > Não estão no cofre: o art. 146, III, "a" (normas gerais sobre fato gerador, base de cálculo e contribuintes), a tese do STF da LC materialmente ordinária e a distinção forma × matéria.
+> > > **Fonte:** comentário do TEC (#3401169) · cofre `MATERIAS/P2 - Direito Tributário.md:770`, `:779`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFTM Pref. São Vicente, 2026, #3962558) — Fato gerador: art. 118 e a validade dos atos (gabarito da banca C; professor: anulada)
+> > Assinale com (V) as sentenças verdadeiras e com (F) as sentenças falsas.
+> >
+> > I. Para a definição do fato gerador, a lei tributária pode alterar a qualificação jurídica dos atos e negócios jurídicos de direito privado, bem como a forma dos títulos ou dos direitos, a fim de adequá-los à finalidade arrecadatória do tributo. ( )
+> > II. O fato gerador da obrigação tributária acessória é a situação definida em lei como necessária e suficiente à sua ocorrência, e sua inobservância converte-a em obrigação principal relativamente à penalidade pecuária aplicável. ( )
+> > III. A obrigação tributária principal surge com a ocorrência do fato gerador e tem por objeto o pagamento de tributo ou penalidade pecuária, sendo que a penalidade pecuária, por sua natureza sancionatória, não se confunde com a obrigação principal de pagar tributo. ( )
+> > IV. A definição legal do fato gerador é irrelevante para a validade dos atos ou negócios jurídicos, bastando que a lei tributária identifique a situação de fato que, por si só, configure a hipótese de incidência do tributo, independentemente de sua licitude. ( )
+> >
+> > (A) V, F, V, F
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">F, V, F, V</mark> — o item IV foi dado como verdadeiro
+> > (C) <mark style="background:#affad1">F, V, F, F</mark>
+> > (D) V, F, V, V
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C (gabarito da banca; o professor do TEC dá **anulada**)
+> >
+> > > [!success] ✅ Resposta — C (F, V, F, F)
+> > > B e C só diferem no **item IV**, e ele é <span class="g-cond">falso</span>: o **art. 118** manda interpretar o fato gerador <mark style="background:#fff88f">abstraindo-se da validade jurídica dos atos</mark>; o item inverte o sentido e diz que a definição do fato gerador é irrelevante para a validade dos atos.
+> > >
+> > > **I** falso: a lei tributária não pode alterar institutos de direito privado usados pela Constituição para definir competências (art. 110).
+> > > **II** e **III**: o gabarito dá II como verdadeiro e III como falso, mas os dois trazem "penalidade **pecuária**" (o CTN diz **pecuniária**) e o II usa a definição do fato gerador da obrigação **principal** (art. 114) para a acessória (art. 115). Por isso o professor do TEC sugere anulação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Veredito do gabarito | Por quê |
+> > > | --- | --- | --- |
+> > > | I | F | art. 110: a lei não redefine instituto de direito privado usado pela CF |
+> > > | II | V (contestado) | art. 114 é da obrigação principal; art. 115, da acessória; "pecuária" |
+> > > | III | F (contestado) | "pecuária" no lugar de "pecuniária" (art. 113, § 1º) |
+> > > | IV | F | art. 118: a validade do ato é que se abstrai |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > No IV, a banca inverte o sentido do art. 118: a **validade jurídica dos atos** é irrelevante para interpretar o fato gerador, e não o contrário. No II, troca a definição do fato gerador da obrigação principal pela da acessória.
+> >
+> > > [!tip] 💡 Macete
+> > > Non olet: a validade (ou a licitude) do ato não entra na conta do fato gerador.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 113, §§ 1º a 3º; 114; 115; 118, CTN
+> > > Art. 113. § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou <span class="g-cond">penalidade pecuniária</span> e extingue-se juntamente com o crédito dela decorrente. § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interesse da arrecadação ou da fiscalização dos tributos. § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária.
+> > > Art. 114. Fato gerador da obrigação principal é a situação definida em <span class="g-comp">lei</span> como necessária e suficiente à sua ocorrência.
+> > > Art. 115. Fato gerador da obrigação acessória é qualquer situação que, na forma da <span class="g-comp">legislação aplicável</span>, impõe a prática ou a abstenção de ato que não configure obrigação principal.
+> > > Art. 118. A definição legal do fato gerador é interpretada abstraindo-se: I - <mark style="background:#fff88f">da validade jurídica dos atos efetivamente praticados</mark> pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos; II - dos efeitos dos fatos efetivamente ocorridos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]] — o art. 118 já estava grifado, e esta mesma questão (IBAM 2026 São Vicente Q27) já está lá como "Prova anterior", com o aviso "Gabarito × nota" sobre o item II (linha 1059-1067).
+> > > **Fonte:** comentário do TEC (#3962558) · cofre `MATERIAS/P2 - Direito Tributário.md:1053-1067`, `:1083`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · CEBRASPE (AFRM Pref. Porto Velho, 2026, #4147343) — Responsabilidade dos sucessores: espólio, meeiro, arrematante e fusão (arts. 129 a 132)
+> > Assinale a opção correta acerca da responsabilidade tributária dos sucessores, conforme o disposto no Código Tributário Nacional.
+> >
+> > (A) Na arrematação de bem imóvel em hasta pública, os créditos tributários relativos ao bem sub-rogam-se na pessoa do arrematante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A pessoa jurídica resultante de fusão, transformação ou incorporação responde apenas pelos tributos lançados até a data do ato societário, excluídos os créditos ainda em curso de constituição.</mark>
+> > (C) O espólio responde pelos tributos devidos pelo de cujus, ainda que tais créditos tributários sejam relativos a obrigações surgidas após a partilha ou adjudicação.
+> > (D) <mark style="background:#affad1">O cônjuge meeiro responde pessoalmente pelos tributos devidos pelo de cujus após a data da abertura da sucessão, limitada a responsabilidade ao montante da meação.</mark>
+> > (E) O adquirente de bem imóvel responde pessoalmente pelos créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse do bem, ainda que conste do título a prova de quitação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O **art. 131** divide no tempo: o <span class="g-comp">espólio</span> responde pelos tributos do de cujus <span class="g-prazo">até a abertura da sucessão</span> (III) e o <span class="g-comp">cônjuge meeiro</span> pelos devidos <mark style="background:#fff88f"><span class="g-prazo">até a partilha ou adjudicação</span>, limitado ao montante da meação</mark> (II). O período entre a abertura e a partilha é, portanto, do meeiro (e do sucessor).
+> > >
+> > > **(A)** a sub-rogação na arrematação recai sobre o <span class="g-cond">preço</span>, não sobre o arrematante (art. 130, parágrafo único).
+> > > **(B)** o art. 132, combinado com o art. 129, alcança créditos <span class="g-cond">definitivamente constituídos, em curso de constituição</span> e os constituídos depois, se a obrigação surgiu antes do ato; "apenas os lançados" restringe o que a lei amplia.
+> > > **(C)** o espólio responde só <span class="g-prazo">até a abertura da sucessão</span>, não por obrigações posteriores à partilha.
+> > > **(E)** a sub-rogação do art. 130 vale <span class="g-cond">salvo quando conste do título a prova de quitação</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Responde por | Marco |
+> > > | --- | --- | --- |
+> > > | Espólio | tributos do de cujus | até a **abertura da sucessão** (art. 131, III) |
+> > > | Sucessor a qualquer título e cônjuge meeiro | tributos do de cujus | até a **partilha ou adjudicação**, limitado ao quinhão, legado ou meação (art. 131, II) |
+> > > | PJ resultante de fusão, transformação ou incorporação | tributos devidos até a data do ato | inclui créditos em curso de constituição (arts. 132 e 129) |
+> > > | Adquirente de imóvel | impostos, taxas e contribuições de melhoria do bem | sub-rogam-se no adquirente, salvo prova de quitação no título (art. 130) |
+> > > | Arrematante em hasta pública | — | sub-rogação sobre o **preço** (art. 130, parágrafo único) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Restritor na (B): "apenas os lançados, excluídos os em curso de constituição" tira o que o art. 129 inclui. Marco trocado na (C) (espólio depois da partilha). Exceção cortada na (E) ("ainda que conste prova de quitação"). Na (A), o arrematante no lugar do preço.
+> > > Nuance do cofre: pela jurisprudência do STJ (Info 767), o arrematante responde pelos débitos do imóvel se o edital da hasta pública os mencionar; isso não muda o gabarito, que cobra o CTN.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 129 a 132, CTN
+> > > Art. 129. O disposto nesta Seção aplica-se por igual aos créditos tributários definitivamente constituídos ou <mark style="background:#fff88f">em curso de constituição</mark> à data dos atos nela referidos, e aos constituídos posteriormente aos mesmos atos, desde que relativos a obrigações tributárias surgidas até a referida data.
+> > > Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub-rogam-se na pessoa dos respectivos adquirentes, <span class="g-cond">salvo quando conste do título a prova de sua quitação</span>. Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sobre o respectivo preço.
+> > > Art. 131. São pessoalmente responsáveis: II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus <span class="g-prazo">até a data da partilha ou adjudicação</span>, limitada esta responsabilidade ao montante do quinhão do legado ou da meação; III - o espólio, pelos tributos devidos pelo de cujus <span class="g-prazo">até a data da abertura da sucessão</span>.
+> > > Art. 132. A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]] — grifado agora: o art. 129 (créditos "em fase de lançamento" e "desde que a obrigação tenha ocorrido antes", linha 1286). Os arts. 130, 131 e 133 já têm o texto literal recolhido (linhas 1313-1323). O art. 132 (fusão, transformação, incorporação) **não está no cofre**.
+> > > **Fonte:** comentário do TEC (#4147343) · cofre `MATERIAS/P2 - Direito Tributário.md:1268`, `:1286-1294`, `:1313-1321`.
 
 ### 07/10
 

@@ -18,6 +18,7 @@ tags:
 - **Listas de norma que a banca cobra ao pé da letra, ainda fora do cofre (29/09/2026):** conciliar demonstrações com registros no encerramento (NBC TA 330), risco de amostragem × não amostragem (NBC TA 530), indicadores financeiros × operacionais de continuidade (NBC TA 570), indicadores de deficiência significativa (NBC TA 265, A7). Os headings dessas partes estão vazios em `MATERIAS/P1 - Auditoria.md`; vale passar por `/absorver-pdf` ou `/triar-inbox`. **Reincidência (06/10/2026):** refiz as mesmas 4 questões (#3952163, #1806342, #3976540, #2893655) e errei as 4 de novo, 3 delas com alternativa diferente da primeira vez (e a #2893655 com a mesma B). Marcar outra letra indica que não é decoreba da alternativa: o conteúdo ainda não fixou. Reler o comentário não bastou; falta a regra na nota da matéria.
 - **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`.
 - **Conceitos em par trocados — caderno C07 AUD Ninja ISS/Santos (06/10/2026):** 3 dos 4 erros foram a banca trocando a definição de um conceito pela do vizinho: risco inerente × de controle × de detecção (#3604614: pus "medidas mitigadoras" no inerente), extensão × natureza do procedimento (#3736939: dei "finalidade e tipo" à extensão) e rastreamento × vouching (#3734564: marquei rastreamento onde era vouching). Regra de bolso: RI e RC são da entidade e RD é do auditor; **natureza** = tipo/finalidade e **extensão** = quantidade; **vouching** parte do registro e confere o documento (existência), **rastreamento** parte do documento e confere o registro (integridade). Só o último estava no cofre; o literal dos riscos (NBC TA 200 (R1), 13) e a definição de natureza × extensão ainda não estão. O 4º erro (#3195445) é a **NBC TA 530** (itens 9, 10, 11 e 14), de novo fora do cofre, já listada em 29/09.
+- **Caderno C08 AUD Ninja ISS/Santos (08/10/2026), 6 erros (5 de Auditoria e 1 de ECD):** (1) **procedimento analítico escolhido sozinho** em #3683744 (risco elevado pede testes de detalhes, NBC TA 330 item 21): é a **terceira vez** (29/09, 06/10 #3952163 e hoje), e o cofre já tinha a regra (linha 273). (2) **NBC TA 530 fora do cofre**, 3 dos 6 erros: fatores do tamanho da amostra (risco de amostragem, desvio esperado e tolerável; anomalia não entra, #3604822), distorção esperada alta × amostra maior (#3684034, A7 já no cofre) e o item 8, "mesma chance de seleção" (#3157523). Amostragem pesa 9,9% do VINTEUM e o heading está com a seção quase vazia. (3) **Nome técnico × nome comum:** "cruzamento de dados" no lugar de revisão analítica (#3736946). (4) **ECD, dispensadas (IN RFB 2.003/2021, art. 3º, § 1º):** marquei Itaipu (dispensada, inciso VI) em vez do sindicato (imune/isenta com receita acima de R$ 4,8 milhões, #2590871); o cofre já tinha o rol, e a ECD já tinha caído em 04/10. **Padrão de comportamento repetido:** em #3157523 excluí um item que era cópia literal da norma (item 8), o mesmo padrão de "listas de norma ao pé da letra".
 - 
 
 ---
@@ -77,6 +78,238 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 08/10
+
+> [!calendar]- 📅 08/10/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (Auditor Estadual, TCE-MS, 2025, #3683744) — Risco elevado: testes de detalhes, não só procedimento analítico (NBC TA 330, item 21)
+> > Em uma indústria com risco elevado de corte de vendas e de aumento de despesas, o plano de trabalho adequado para a obtenção da evidência apropriada e suficiente da materialização desse risco consiste em
+> >
+> > (A) realizar planilhas de custos com base em metas internas, independentemente do exame de documentos fiscais e contratos de serviços.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">aplicar procedimentos analíticos gerais e concluir pela razoabilidade se não houver variações relevantes no período.</mark> — analítico sozinho não basta
+> > (C) somar faturas emitidas e reconhecer a receita, facultada a transferência de controle ou confirmação com clientes.
+> > (D) revisar apenas políticas internas, com a aceitação de assinaturas gerenciais como evidência de ocorrência e de completude das operações.
+> > (E) <mark style="background:#affad1">executar teste de corte de vendas, revisar cancelamentos, confirmar clientes, rastrear pagamentos e conciliar notas fiscais.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Com risco **elevado**, o plano combina <mark style="background:#fff88f">testes de detalhes com fontes externas</mark>: teste de corte (competência), cancelamentos e confirmação com clientes (ocorrência), rastreio de pagamentos e conciliação de notas fiscais (integridade). É a lógica da **NBC TA 330, item 21**: diante de risco significativo, o procedimento analítico, isoladamente, <span class="g-cond">não é suficiente</span>.
+> > >
+> > > **(A)** metas internas sem confrontar documentos fiscais e contratos: evidência interna, manipulável.
+> > > **(B)** procedimentos analíticos gerais e "razoabilidade" por ausência de variações: ponto de partida, mas insuficiente para risco elevado.
+> > > **(C)** a transferência de controle é o <span class="g-cond">critério determinante</span> do reconhecimento da receita, não é facultativa; e o item descarta a confirmação externa.
+> > > **(D)** só políticas internas e assinaturas gerenciais: evidência interna, vulnerável justamente onde o risco é maior.
+> > >
+> > > O comentário do TEC lê "corte de vendas" como queda de vendas; na alternativa E, "teste de corte" é o **cut-off**, que verifica o princípio da competência (cofre, linha 841).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Resposta do auditor |
+> > > | --- | --- |
+> > > | Risco significativo, sem confiar nos controles | procedimentos substantivos com **testes de detalhes**; analítico isolado não basta (item 21) |
+> > > | Grande volume de transações previsíveis | procedimentos analíticos substantivos costumam ser mais aplicáveis |
+> > > | Saldos contábeis (existência, avaliação) | testes de detalhes costumam ser mais apropriados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O procedimento analítico aparece como alternativa "técnica e sensata" ("concluir pela razoabilidade se não houver variações"). A palavra que o derruba é **elevado**: risco alto pede teste de detalhes. É a terceira vez que o analítico isolado é a minha resposta errada (29/09, 06/10 e hoje).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — o item 21 e o quadro analítico × detalhes já estão lá (linhas 273-277); grifado agora: "devem incluir testes de detalhes". O teste de corte está em [[P1 - Auditoria#Testes de corte (cut-off)]].
+> > > **Fonte:** comentário do TEC (#3683744) · cofre `MATERIAS/P1 - Auditoria.md:273-277`, `:285`, `:841`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Estadual de Controle, CGE-SP, 2025, #3736946) — Revisão analítica: comparar saldos com dados não financeiros
+> > A equipe de auditoria realizou um tipo de procedimento substantivo com a finalidade de utilizar comparações dos saldos de contas examinadas com dados não financeiros a ela relacionados.
+> >
+> > O procedimento utilizado pela equipe de auditoria é denominado
+> >
+> > (A) inspeção.
+> > (B) observação.
+> > (C) circularização.
+> > (D) <mark style="background:#affad1">revisão analítica.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">cruzamento de dados.</mark> — não é nome técnico de procedimento
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A <mark style="background:#fff88f">revisão analítica</mark> (os "procedimentos analíticos" da NBC TA 500/520) é o estudo das <span class="g-cond">relações plausíveis entre dados financeiros e não financeiros</span>, com investigação de flutuações que fujam do esperado. O enunciado descreve exatamente isso.
+> > >
+> > > **(A)** inspeção: exame físico de documentos, registros ou ativos tangíveis.
+> > > **(B)** observação: acompanhar processo ou procedimento executado por terceiros.
+> > > **(C)** circularização: confirmação externa, por comunicação direta com terceiros.
+> > > **(E)** "cruzamento de dados" não é denominação técnica de procedimento substantivo; é mais específico do que o enunciado traz.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Procedimento | O que é |
+> > > | --- | --- |
+> > > | Inspeção | exame de registros, documentos e ativos tangíveis |
+> > > | Observação | acompanhamento de um processo quando ele é executado |
+> > > | Circularização (confirmação externa) | informação obtida direto de terceiros |
+> > > | Revisão analítica (procedimento analítico) | comparar valores contábeis com dados não financeiros e investigar variações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve o conceito e oferece, ao lado do nome técnico, um nome de uso comum ("cruzamento de dados") que soa moderno e parece cobrir a mesma coisa. Em questão de nomenclatura de procedimento, fica o termo da norma.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 500, A25 (cópia do comentário do TEC)
+> > > A25. Os procedimentos analíticos consistem em avaliação das informações feitas por meio de estudo das <mark style="background:#fff88f">relações plausíveis entre dados financeiros e não financeiros</mark>. Os procedimentos analíticos incluem também a investigação de flutuações e relações identificadas que sejam inconsistentes com outras informações relevantes ou que se desviem significativamente dos valores previstos. Ver NBC TA 520 para orientação adicional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — a nota traz a revisão analítica pela NBC T 11, alínea e (linha 258: comportamento de valores por índices, quocientes, quantidades absolutas), sem a comparação com dados **não financeiros**. A inspeção e a observação aparecem só na seção de Auditoria Interna (linhas 100-101, NBC T 12), e a terminologia clássica × NBC TA 500 está no heading de Evidência (linha 336). O A25 **não está no cofre**; não acrescentei.
+> > > **Fonte:** comentário do TEC (#3736946) · cofre `MATERIAS/P1 - Auditoria.md:100-101`, `:258`, `:336-339`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · CEBRASPE (Auditor Estadual, TCE-MS, 2025, #3684034) — Amostragem: distorção esperada alta pede amostra maior (NBC TA 530, A7)
+> > Ao planejar os testes de controle e de detalhes em uma auditoria de demonstrações contábeis, o auditor deve
+> >
+> > (A) deixar de usar amostragem e executar testes de detalhes em toda a população, se a distorção esperada for baixa.
+> > (B) <mark style="background:#affad1">considerar a possibilidade de usar amostra maior para os testes de detalhes se a distorção esperada for alta.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">estabelecer o tamanho da amostra para testes de controle a partir da avaliação da taxa esperada de desvio com base no resultado dos testes de detalhes executados no planejamento da auditoria.</mark> — a taxa de desvio vem dos controles, não dos testes de detalhes
+> > (D) reduzir o tamanho da amostra para aplicação dos testes de controle se a taxa esperada de desvio for inaceitavelmente alta.
+> > (E) deixar de executar testes de controle se a taxa esperada de desvio for muito baixa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Nos testes de detalhes, <mark style="background:#fff88f">se a distorção esperada for alta, o exame completo ou uma amostra maior pode ser apropriado</mark> (NBC TA 530, A7). Distorção esperada e tamanho da amostra andam no mesmo sentido.
+> > >
+> > > **(A)** inverte: exame de toda a população cabe com distorção esperada <span class="g-cond">alta</span>; com distorção baixa a amostragem funciona.
+> > > **(C)** a taxa esperada de desvio vem do **entendimento dos controles** ou do exame de pequena quantidade de itens da população (A7), e da experiência do auditor, não dos testes de detalhes.
+> > > **(D)** se a taxa esperada de desvio é <span class="g-cond">inaceitavelmente alta</span>, o auditor geralmente decide **não executar** os testes de controle, e não reduzir a amostra.
+> > > **(E)** taxa esperada **baixa** é o cenário que estimula os testes de controle (o controle provavelmente opera bem e permite reduzir os testes substantivos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Teste | Cenário | Consequência |
+> > > | --- | --- | --- |
+> > > | Detalhes | distorção esperada **alta** | exame completo ou amostra maior |
+> > > | Detalhes | distorção esperada **baixa** | amostragem funciona |
+> > > | Controle | taxa esperada de desvio **inaceitavelmente alta** | geralmente não executar o teste de controle |
+> > > | Controle | taxa esperada de desvio **baixa** | estimula o teste de controle |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca montou as erradas **invertendo** as duas relações (distorção × amostra nos testes de detalhes; taxa de desvio × confiança no controle). A (C) mistura as duas famílias: pega a taxa de desvio, que é de teste de **controle**, e ancora no resultado de teste **substantivo**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;]] — o A7 já estava no cofre (linha 372), com a primeira frase grifada; grifado agora: "não executar os testes de controles" e "o exame completo ou o uso de amostra maior".
+> > > **Fonte:** comentário do TEC (#3684034) · cofre `MATERIAS/P1 - Auditoria.md:372`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista de Controle Externo, TCE-PE, 2025, #3604822) — Fatores do tamanho da amostra: risco de amostragem, desvios esperado e tolerável; anomalia não entra
+> > Na realização de uma auditoria governamental, os testes de controle têm por objetivo fornecer evidências quanto à efetividade dos controles internos na prevenção ou detecção de erro, distorções relevantes e irregularidades. Os testes de controle podem ser realizados mediante amostragem por atributos.
+> >
+> > A respeito dos fatores que afetam o tamanho da amostra para testes, considere os itens a seguir.
+> >
+> > I. Taxa de desvio esperada
+> > II. Riscos de Amostragem
+> > III. Anomalias representativas
+> > IV. Taxa de desvio tolerável
+> >
+> > O tamanho da amostra para testes é afetado em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, III e IV, apenas.</mark> — entrou a anomalia e saiu o risco de amostragem
+> > (B) II, III e IV, apenas.
+> > (C) I, II e III, apenas.
+> > (D) <mark style="background:#affad1">I, II e IV, apenas.</mark>
+> > (E) I, II, III e IV.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (I, II e IV)
+> > > Afetam o tamanho da amostra: a <span class="g-cond">taxa de desvio esperada</span> (maior, amostra maior), o <span class="g-cond">risco de amostragem</span> (quanto menor o risco aceito, maior a amostra) e a <span class="g-cond">taxa de desvio tolerável</span> (quanto menor, maior a amostra). <mark style="background:#fff88f">As anomalias não entram</mark>: são desvios isolados, comprovadamente não representativos da população.
+> > >
+> > > **II** certo e **III** errado foram os dois que errei: tirei o risco de amostragem e pus a anomalia.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fator | Efeito no tamanho da amostra |
+> > > | --- | --- |
+> > > | Taxa de desvio esperada | maior taxa, **maior** amostra |
+> > > | Risco de amostragem aceito | menor risco aceito, **maior** amostra |
+> > > | Taxa de desvio tolerável | menor taxa tolerável, **maior** amostra |
+> > > | Anomalia | **não afeta**: pode ser excluída da projeção das distorções |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Anomalias representativas" soa como fator de variabilidade da população, mas "anomalia" é, por definição, o que **não** é representativo; a palavra "representativas" contradiz o conceito. E "riscos de amostragem" parece genérico demais para ser fator, mas é um dos principais.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 530, anomalia e A19 (cópia do comentário do TEC)
+> > > Anomalia é a distorção ou o desvio que é comprovadamente <span class="g-cond">não representativo</span> de distorção ou desvio em uma população.
+> > > A19. Quando a distorção tiver sido estabelecida como uma anomalia, ela pode ser <mark style="background:#fff88f">excluída da projeção das distorções</mark> para a população. Entretanto, o efeito de tal distorção, se não for corrigido, ainda precisa ser considerado, além da projeção das distorções não anômalas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;]] — o cofre só tem o A7 (taxa esperada de desvio e distorção esperada); risco de amostragem, taxa de desvio tolerável e anomalia **não estão no cofre** (já listados em Pontos Cegos, 29/09, como "NBC TA 530 fora do cofre"). Não acrescentei.
+> > > **Fonte:** comentário do TEC (#3604822) · cofre `MATERIAS/P1 - Auditoria.md:372`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Fiscal Tributário, Pref. Macaé, 2024, #3157523) — Amostragem: requisitos da NBC TA 530 (itens 8, 9 e 11)
+> > A amostragem em auditoria é a aplicação de procedimentos de auditoria em menos de 100% dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a mesma chance de ser selecionadas, para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população.
+> >
+> > Sobre os requisitos que o auditor deve observar ao utilizar-se da amostragem, analise as afirmativas a seguir.
+> >
+> > I. O auditor deve executar os procedimentos de auditoria, apropriados à finalidade, para cada item selecionado.
+> > II. Se o auditor não puder aplicar os procedimentos de auditoria definidos ou procedimentos alternativos adequados em um item selecionado, o auditor deve tratar esse item como um desvio do controle previsto, no caso de testes de controles ou uma distorção, no caso de testes de detalhes.
+> > III. O auditor deve selecionar itens para a amostragem de forma que cada unidade de amostragem da população tenha a mesma chance de ser selecionada.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, somente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, somente.</mark> — o item III também é cópia da norma
+> > (C) I e III, somente.
+> > (D) II e III somente.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os três itens são <mark style="background:#fff88f">cópia literal da NBC TA 530</mark>: o I é o item 9, o II é o item 11 e o III é o **item 8** (cada unidade de amostragem com a <span class="g-cond">mesma chance</span> de ser selecionada). Só o III eu tratei como falso.
+> > >
+> > > Provável causa (hipótese minha, sem confirmação): confundir "mesma chance de seleção" (exigência da norma) com "seleção obrigatoriamente aleatória", afirmação que o IBAM Guarulhos Q154 deu como falsa (cofre, linha 376).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Nada foi trocado: as três afirmativas eram lei seca. O erro foi **excluir** um item literal e correto por desconfiança, o mesmo comportamento já registrado nas listas de norma que a banca cobra ao pé da letra.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 530, itens 8, 9 e 11 (cópia do comentário do TEC)
+> > > 8. O auditor deve selecionar itens para a amostragem de forma que cada unidade de amostragem da população tenha a <mark style="background:#fff88f">mesma chance de ser selecionada</mark> (ver itens A12 e A13).
+> > > 9. O auditor deve executar os procedimentos de auditoria, apropriados à finalidade, para cada item selecionado.
+> > > 11. Se o auditor não puder aplicar os procedimentos de auditoria definidos ou procedimentos alternativos adequados em um item selecionado, o auditor deve tratar esse item como um desvio do controle previsto, no caso de testes de controles ou uma distorção, no caso de testes de detalhes (ver itens A15 e A16).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;]] — os itens 8, 9 e 11 **não estão no cofre** (o cofre só tem o A7 e a Q154). Os itens 9 e 11 já tinham caído em 06/10 (FGV, Pref. Cuiabá), e o 8 é novo. Não acrescentei.
+> > > **Fonte:** comentário do TEC (#3157523) · cofre `MATERIAS/P1 - Auditoria.md:372`, `:376`.
+>
+> > [!question]- 08/10 (mesma captura, sem hora registrada) · Auditoria · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023, #2590871) — ECD: quem é dispensado (IN RFB 2.003/2021, art. 3º, § 1º)
+> > A Instrução Normativa nº 2.003/2021, da Secretaria Especial da Receita Federal do Brasil, dispõe sobre a Escrituração Contábil Digital (ECD). Nos termos dessa Instrução, deverão apresentar a ECD as pessoas jurídicas obrigadas a manter escrituração contábil nos termos da legislação comercial. Contudo, excepcionalmente, essa obrigação não se aplica a certas pessoas jurídicas.
+> >
+> > Dentre as pessoas jurídicas abaixo listadas, a única que está obrigada a apresentar a ECD é o(a):
+> >
+> > (A) Zoológico do Município Alfa, fundação pública de direito público;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">entidade binacional "Itaipu Binacional";</mark> — dispensada (art. 3º, § 1º, VI)
+> > (C) <mark style="background:#affad1">Sindicato dos Trabalhadores da Construção Civil do Município Alfa, que auferiu, no ano-calendário, receitas no valor de cinco milhões;</mark>
+> > (D) ABC Máquinas Ltda., pessoa jurídica inativa, por não ter efetuado qualquer atividade operacional, não operacional, patrimonial ou financeira, inclusive aplicação no mercado financeiro ou de capitais, durante todo o ano-calendário;
+> > (E) ABC Clínica Ltda. ME, pessoa jurídica optante pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) e que não recebeu aporte de capital.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O sindicato é entidade **imune/isenta** e o caput do art. 3º inclui as entidades imunes e isentas entre as obrigadas. A dispensa do inciso IV só vale para receita <span class="g-num">inferior a R$ 4.800.000,00</span>; com <span class="g-num">cinco milhões</span>, <mark style="background:#fff88f">fica obrigado</mark>. Todas as outras quatro estão no rol de dispensas do § 1º.
+> > >
+> > > **(A)** inciso II: órgãos públicos, autarquias e fundações públicas.
+> > > **(B)** inciso VI: a <span class="g-comp">Itaipu Binacional</span> (art. XII do Decreto nº 72.707/1973).
+> > > **(D)** inciso III: pessoa jurídica inativa durante todo o ano-calendário.
+> > > **(E)** inciso I: optante pelo Simples Nacional.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inciso (§ 1º) | Dispensada da ECD |
+> > > | --- | --- |
+> > > | I | optantes pelo Simples Nacional |
+> > > | II | órgãos públicos, autarquias e fundações públicas |
+> > > | III | pessoas jurídicas inativas (todo o ano-calendário) |
+> > > | IV | imunes e isentas com receitas, doações, subvenções etc. **inferiores a R$ 4,8 milhões** |
+> > > | VI | Itaipu Binacional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A questão pede a **única obrigada** entre quatro dispensadas. A que parece "especial" e entra no rol (Itaipu) é a mais tentadora, e a que parece comum (o sindicato) é a obrigada, porque passa do teto de R$ 4,8 milhões das entidades imunes e isentas.
+> >
+> > > [!quote]- 📜 Texto literal — IN RFB 2.003/2021, art. 3º, caput e § 1º, I a IV e VI (cópia do comentário do TEC)
+> > > Art. 3º Deverão apresentar a ECD as pessoas jurídicas, inclusive as equiparadas e as <mark style="background:#fff88f">entidades imunes e isentas</mark>, obrigadas a manter escrituração contábil nos termos da legislação comercial.
+> > > § 1º A obrigação a que se refere o caput não se aplica: I - às pessoas jurídicas optantes pelo [...] Simples Nacional [...]; II - aos órgãos públicos, às autarquias e às fundações públicas; III - às pessoas jurídicas inativas, assim consideradas aquelas que não tenham efetuado qualquer atividade operacional, não operacional, patrimonial ou financeira, inclusive aplicação no mercado financeiro ou de capitais, durante todo o ano-calendário [...]; IV - às pessoas jurídicas imunes e isentas que auferiram, no ano-calendário, receitas, doações, incentivos, subvenções, contribuições, auxílios, convênios e ingressos assemelhados cuja soma seja <span class="g-num">inferior a R$ 4.800.000,00</span> (quatro milhões e oitocentos mil reais) ou ao valor proporcional ao período a que se refere a escrituração contábil; [...] VI - à entidade Itaipu Binacional, tendo em vista o disposto no art. XII do Decreto nº 72.707, de 28 de agosto de 1973.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)]] — o rol de dispensadas e o teto de R$ 4,8 milhões já estavam lá (linhas 1590-1597); grifado agora: "R$ 4.800.000,00" e "Itaipu Binacional". A nota lista só "Órgãos públicos" no inciso II; pelo comentário do TEC o inciso inclui também autarquias e fundações públicas (a ECF, na linha 1606, traz as três). Não alterei. A ECD já tinha caído em 04/10 (ver [[ERRO AUDITORIA#04/10]]).
+> > > **Fonte:** comentário do TEC (#2590871) · cofre `MATERIAS/P1 - Auditoria.md:1590-1597`, `:1606`.
 
 ### 06/10
 
