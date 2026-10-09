@@ -1675,6 +1675,156 @@ Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir al
 ## - Ativo Não Circulante Mantido para Venda
 - [ ] status [dom:: 0] [peso:: 3]
 
+**CPC 31, visão geral** (Cap. TEC CPC 31, p. 1-2): o pronunciamento trata de dois temas, os **ativos não circulantes mantidos para venda (ANCMV)** e a apresentação das **operações descontinuadas**. Um ativo não circulante é classificado como mantido para venda quando a entidade espera recuperar seu valor contábil <mark style="background:#fff88f">principalmente por transação de venda, e não pelo uso contínuo</mark>. Não basta a intenção de vender: o ativo precisa estar pronto para venda imediata, a venda deve ser altamente provável e os demais requisitos devem ser atendidos.
+
+- **Três efeitos da classificação** (p. 1, 23): (1) mensuração pelo **menor** entre o valor contábil e o valor justo menos despesas de venda; (2) **cessação** da depreciação ou amortização; (3) **apresentação separada** dos demais ativos no balanço. O PDF avisa que os três são muito cobrados.
+- **ANCMV não é estoque** (p. 2): estoque é adquirido ou produzido para venda no curso normal dos negócios. ANCMV é ativo que antes pertencia a uma classe normalmente não circulante (ou integrava grupo colocado à venda). Exemplo do PDF: numa loja de calçados, os pares destinados aos clientes são estoque; as máquinas, estantes e imóveis usados na operação não são, e podem virar ANCMV se a entidade decidir vendê-los e cumprir os requisitos.
+
+> [!quote]- Texto literal: CPC 31, item 1 (objetivo) (Cap. TEC CPC 31, p. 3)
+> 1. O objetivo deste Pronunciamento Técnico é estabelecer a contabilização de ativos não circulantes mantidos para venda (colocados à venda) e a apresentação e a divulgação de operações descontinuadas. Em particular, o Pronunciamento exige que os ativos que satisfazem aos critérios de classificação como mantidos para venda sejam: (a) <mark style="background:#fff88f">mensurados pelo menor entre o valor contábil até então registrado e o valor justo menos as despesas de venda</mark>, e que a depreciação ou a amortização desses ativos cesse; (b) apresentados separadamente no balanço patrimonial e que os resultados das operações descontinuadas sejam apresentados separadamente na demonstração do resultado.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]]: o conceito de estoque (mantido para venda no curso normal dos negócios), que o PDF opõe ao ANCMV.
+> - [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]]: a depreciação cessa por transferência para ANCMV (a nota já registra isso na regra da ociosidade).
+
+**Alcance** (Cap. TEC CPC 31, p. 2-5): as regras de classificação e apresentação valem para todos os ativos não circulantes reconhecidos e para os **grupos de ativos mantidos para venda**; as de **mensuração** têm exceções (item 5). A venda pode envolver um ativo isolado ou um **grupo** de ativos e passivos diretamente associados, transferidos em uma única transação: o grupo pode ter ativos circulantes, não circulantes e passivos, e é considerado como um todo na comparação entre valor contábil e valor justo menos despesas de venda. As mesmas exigências valem, em regra, para o ativo **mantido para distribuição aos proprietários** (itens 5A e 12A), com as **despesas de distribuição** no lugar das despesas de venda.
+
+> [!quote]- Texto literal: CPC 31, itens 2 e 5A (Cap. TEC CPC 31, p. 3 e 5)
+> 2. Os requisitos de classificação e de apresentação deste Pronunciamento Técnico aplicam-se a todos os ativos não circulantes reconhecidos e a todos os grupos de ativos mantidos para venda da entidade. Os requisitos de mensuração deste Pronunciamento aplicam-se a todos os ativos não circulantes reconhecidos e aos grupos de ativos mantidos para venda (tal como definido no item 4), <mark style="background:#fff88f">com exceção dos ativos listados no item 5</mark>, que devem continuar a ser mensurados de acordo com os pronunciamentos específicos aplicáveis.
+>
+> 5A. A classificação, a apresentação e a mensuração requeridas neste Pronunciamento Técnico aplicáveis a ativo não circulante (ou grupo de ativos) classificado como mantido para venda também se aplicam a ativo não circulante (ou grupo de ativos) que seja classificado como destinado a ser distribuído aos sócios na sua condição de proprietários (mantido para distribuição aos proprietários).
+
+**Exceções de mensuração (item 5)** (Cap. TEC CPC 31, p. 4): as regras de **mensuração** do CPC 31 não se aplicam, nem como ativo individual nem como parte de grupo mantido para venda, a:
+
+| Ativo | Pronunciamento aplicável |
+| --- | --- |
+| Imposto de renda diferido ativo | CPC 32 |
+| Ativos provenientes de benefícios a empregados | CPC 33 |
+| Ativos financeiros no alcance do CPC 48 | CPC 48 |
+| Ativos não circulantes contabilizados pelo valor justo (propriedade para investimento) | CPC 28 |
+| Ativos mensurados pelo valor justo menos despesas estimadas no ponto de venda (ativo biológico e produto agrícola) | CPC 29 |
+| Grupos de contratos no alcance de contratos de seguro | CPC 50 |
+
+⚠️ <mark style="background:#fff88f">A exceção alcança as regras de mensuração</mark>, e não, automaticamente, toda exigência de classificação, apresentação ou divulgação (p. 4).
+
+> [!quote]- Texto literal: CPC 31, item 5 (Cap. TEC CPC 31, p. 4)
+> 5. As regras de mensuração deste pronunciamento(*) não se aplicam aos ativos listados a seguir, os quais são abrangidos pelos pronunciamentos indicados, seja como ativos individuais, seja como parte de grupo de ativos mantido para venda: (a) imposto de renda diferido ativo (CPC 32 – Tributos sobre o Lucro); (b) ativos provenientes de benefícios a empregados (CPC 33 – Benefícios a Empregados); (c) ativos financeiros no alcance do CPC 48 – Instrumentos Financeiros; (Alterada pela Revisão CPC 12) (d) ativos não circulantes que sejam contabilizados de acordo com o valor justo nos termos do CPC 28 – Propriedade para Investimento; (e) ativos não circulantes que sejam mensurados pelo valor justo menos as despesas estimadas no ponto de venda, de acordo com o Pronunciamento Técnico CPC 29 – Ativo Biológico e Produto Agrícola; (f) grupos de contratos dentro do alcance do CPC 50 – Contratos de Seguro (Alterado pela Revisão de Pronunciamentos Técnicos n.º 21)
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]] e [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento]]: dois dos ativos que ficam fora das regras de mensuração do CPC 31.
+
+**Classificação como mantido para venda (itens 6 a 8)** (Cap. TEC CPC 31, p. 6-8): os critérios são **cumulativos**, examinados em conjunto, e a simples intenção de vender não basta:
+
+1. o ativo deve estar **disponível para venda imediata** em suas condições atuais;
+2. a venda deve ser **altamente provável**;
+3. o nível de gestão apropriado deve estar **comprometido** com o plano;
+4. deve ter sido iniciado **programa firme** para localizar comprador e concluir o plano;
+5. o ativo deve ser oferecido por **preço razoável** em relação ao valor justo corrente;
+6. a conclusão deve ser esperada em <mark style="background:#fff88f">até um ano</mark>, ressalvadas as exceções do item 9;
+7. as ações adotadas devem indicar ser improvável uma mudança significativa ou o abandono do plano.
+
+- **Disponibilidade imediata** (p. 7): o ativo precisa poder ser vendido nas condições em que está, sujeito só aos termos habituais. Exemplos do PDF: a máquina com defeito que será consertada antes de ser oferecida, ou o imóvel em construção que só será colocado à venda depois de pronto, ainda não estão disponíveis. Condições normais da transação (prazo ordinário de registro, procedimentos usuais de transferência) não afastam a disponibilidade.
+- **Altamente provável** (p. 8): grau de certeza maior que a mera probabilidade, sustentado por fatos observáveis (aprovação do nível de gestão competente, contratação de intermediário, colocação efetiva no mercado). Exemplo do PDF: ativo de valor justo R$ 1,5 milhão anunciado por R$ 5 milhões, sem justificativa de mercado, dificilmente tem venda altamente provável. Se a mudança de estratégia já for provável na data da avaliação, o ativo não atende aos critérios.
+
+> [!quote]- Texto literal: CPC 31, itens 6, 7 e 8 (Cap. TEC CPC 31, p. 6-7)
+> 6. A entidade deve classificar um ativo não circulante como mantido para venda se o seu valor contábil vai ser recuperado, principalmente, por meio de transação de venda em vez do uso contínuo.
+>
+> 7. Para que esse seja o caso, o ativo ou o grupo de ativos mantido para venda deve estar disponível para venda imediata em suas condições atuais, sujeito apenas aos termos que sejam habituais e costumeiros para venda de tais ativos mantidos para venda. Com isso, a sua venda deve ser altamente provável.
+>
+> 8. Para que a venda seja altamente provável, o nível hierárquico de gestão apropriado deve estar comprometido com o plano de venda do ativo, e deve ter sido iniciado um programa firme para localizar um comprador e concluir o plano. Além disso, o ativo mantido para venda deve ser efetivamente colocado à venda por preço que seja razoável em relação ao seu valor justo corrente. Ainda, deve-se esperar que a venda se qualifique como concluída <mark style="background:#fff88f">em até um ano</mark> a partir da data da classificação, com exceção do que é permitido pelo item 9, e as ações necessárias para concluir o plano devem indicar que é improvável que possa haver alterações significativas no plano ou que o plano possa ser abandonado.
+
+**Prazo de um ano e sua exceção (item 9)** (Cap. TEC CPC 31, p. 8-9): como regra, a venda deve se concluir em até um ano da classificação. O prazo pode ser ultrapassado **somente** quando o atraso decorre de acontecimentos ou circunstâncias **fora do controle da entidade** e há evidência suficiente de que ela continua comprometida com o plano. Exemplo do PDF: operação que depende de autorização de órgão regulador, com a entidade tendo tomado tempestivamente todas as providências sob seu controle. A exceção não autoriza prorrogação automática por inércia, preço inadequado ou falta de esforço para localizar comprador.
+
+> [!quote]- Texto literal: CPC 31, item 9 (Cap. TEC CPC 31, p. 9)
+> 9. Acontecimentos ou circunstâncias podem estender o período de conclusão da venda para além de um ano. A extensão do período durante o qual se exige que a venda seja concluída não impede que o ativo seja classificado como mantido para venda se o atraso for causado por acontecimentos ou circunstâncias fora do controle da entidade e se houver evidência suficiente de que a entidade continua comprometida com o seu plano de venda do ativo. Esse é o caso quando os critérios do Apêndice B forem satisfeitos. [...]
+
+> [!warning]- Pendência: item 9 cortado
+> O PDF reproduz o item 9 com `[...]` no fim, e o Apêndice B (citado no texto) não está no PDF. Conferir o texto completo do CPC 31. Não completei.
+
+**Ativo adquirido para posterior alienação (item 11)** (Cap. TEC CPC 31, p. 9-10): quando a entidade adquire um ativo não circulante (ou grupo) **exclusivamente** para alienar, inclusive por troca ou dação em pagamento, só o classifica como mantido para venda **na data da aquisição** se o requisito de **um ano** for satisfeito e se for altamente provável que qualquer outro critério ainda não satisfeito o seja em curto prazo, normalmente em **três meses**. A finalidade de revenda não dispensa os requisitos: se eles não forem atendidos, a classificação só ocorre depois.
+
+> [!quote]- Texto literal: CPC 31, item 11 (Cap. TEC CPC 31, p. 9)
+> 11. Quando a entidade adquire um ativo não circulante ou um grupo de ativos exclusivamente com vistas à sua posterior alienação (inclusive no caso de ativo recebido em troca de outro, como na dação em pagamento), só deve classificá-lo como mantido para venda na data de aquisição se o requisito de um ano previsto no item 8 for satisfeito (com exceção do que é permitido pelo item 9) e se for altamente provável que qualquer outro critério dos itens 7 e 8, o qual não esteja satisfeito nessa data, estará satisfeito em curto prazo após a aquisição (<mark style="background:#fff88f">normalmente, no prazo de três meses</mark>).
+
+**Critérios satisfeitos depois da data do balanço** (Cap. TEC CPC 31, p. 10): a classificação reflete as condições existentes na **data do balanço**. Se os critérios só forem satisfeitos depois dela, o ativo **não** é apresentado como mantido para venda naquele balanço. Se forem satisfeitos após a data do balanço e antes da autorização para emissão das demonstrações, a entidade divulga as informações exigidas em **notas explicativas**.
+
+**Mantido para distribuição aos proprietários (item 12A)** (Cap. TEC CPC 31, p. 11-12): classifica-se assim quando a entidade está comprometida com a transferência aos sócios e o ativo está disponível para distribuição imediata na condição atual, a distribuição é altamente provável (ações já iniciadas e conclusão esperada em até um ano) e mudanças relevantes ou abandono são improváveis. Se a aprovação dos sócios for exigida por lei ou estatuto, a probabilidade dessa aprovação entra na avaliação.
+
+> [!quote]- Texto literal: CPC 31, item 12A (Cap. TEC CPC 31, p. 12)
+> 12A. O ativo não circulante (ou grupo de ativos) é classificado como mantido para distribuição aos sócios quando a entidade está comprometida para distribuir esse ativo (ou grupo de ativos) aos proprietários. Para isso é necessário que os ativos estejam disponíveis para imediata distribuição na sua condição atual e que a distribuição seja altamente provável. Para essa distribuição ser altamente provável, ações para completar a distribuição devem já ter sido iniciadas e deve estar presente a expectativa de serem completadas dentro de um ano a partir da classificação. Ações requeridas para completar a distribuição devem indicar não ser provável que mudanças significativas na distribuição sejam feitas ou que a distribuição virá a não ser feita. A probabilidade da aprovação dos sócios (se requerida legal ou estatutariamente) deve ser considerada como fator na verificação de ser a distribuição classificável como altamente provável.
+
+**Mensuração (itens 15 e 15A)** (Cap. TEC CPC 31, p. 12-14): o ANCMV (ou grupo) é mensurado pelo <mark style="background:#fff88f">menor</mark> entre o **valor contábil** e o **valor justo menos as despesas de venda**; o ativo mantido para distribuição, pelo menor entre o valor contábil e o valor justo diminuído das **despesas de distribuição**. **Antes da classificação inicial**, o ativo é mensurado pelo pronunciamento que normalmente lhe é aplicável, e só depois se faz a comparação (isso evita ignorar depreciações, amortizações ou perdas devidas antes da mudança de destinação).
+
+```
+ANCMV                  = menor (Valor Contábil ; Valor Justo − Despesas de Venda)
+Ativo p/ distribuição  = menor (Valor Contábil ; Valor Justo − Despesas de Distribuição)
+```
+
+- **Exemplo do PDF (p. 13):** valor contábil R$ 100.000, valor justo R$ 94.000 e despesas de venda R$ 4.000 → valor justo líquido R$ 90.000, inferior ao contábil: mensura-se por **R$ 90.000**, com reconhecimento da redução. Com valor contábil de R$ 80.000 e valor justo líquido de R$ 90.000, o ativo **permanece em R$ 80.000**: a classificação não autoriza elevá-lo de imediato ao valor justo líquido.
+- **Perda e reversão limitada** (p. 13-14): a redução ao valor justo menos despesas de venda é perda por redução ao valor recuperável, reconhecida no resultado (CPC 01). Se o valor justo líquido aumentar depois, o **ganho** é reconhecido, mas <mark style="background:#fff88f">limitado à perda acumulada</mark> anteriormente reconhecida, pelo CPC 31 ou antes pelo CPC 01. Exemplo do PDF: ativo reduzido de R$ 100.000 para R$ 90.000 (perda de R$ 10.000); o valor justo líquido sobe para R$ 96.000 → ganho de R$ 6.000; se subisse para R$ 105.000, o ganho não passaria da perda acumulada.
+
+> [!quote]- Texto literal: CPC 31, itens 15, 15A, 20 e 21 (Cap. TEC CPC 31, p. 12 e 14)
+> 15. A entidade deve mensurar o ativo ou o grupo de ativos não circulantes classificado como mantido para venda pelo menor entre o seu valor contábil e o valor justo menos as despesas de venda.
+>
+> 15A. A entidade deve mensurar o ativo não circulante (ou grupo de ativos) mantido para distribuição aos sócios pelo menor entre seu valor contábil e seu valor justo diminuído das despesas de distribuição.
+>
+> 20. A entidade deve reconhecer, nos termos do Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos, a perda por redução ao valor recuperável relativamente a qualquer redução inicial ou posterior do ativo ou do grupo de ativo mantido para venda ao valor justo menos as despesas de venda, além de qualquer outra perda que tenha sido reconhecida de acordo com o item 19.
+>
+> 21. A entidade deve reconhecer o ganho para qualquer aumento posterior no valor justo menos as despesas de venda de um ativo, limitado à perda por redução ao valor recuperável acumulada que tenha sido reconhecida, seja de acordo com este Pronunciamento, seja anteriormente, de acordo com o Pronunciamento Técnico CPC 01 - Redução ao Valor Recuperável de Ativos.
+
+> [!tip]- Lupa: mensuração do ANCMV e a reversão limitada
+> **A ideia em uma frase:** o ANCMV só pode ser **rebaixado** de imediato (compara-se valor contábil com valor justo líquido e fica o menor), e só pode **voltar a subir** até o ponto em que já caiu.
+>
+> **O passo a passo:**
+> 1. Atualize o ativo pelo pronunciamento normal (depreciação, impairment) **antes** da classificação.
+> 2. Calcule o valor justo líquido: valor justo − despesas de venda.
+> 3. Compare com o valor contábil e fique com o **menor**. Se o líquido for menor, reconheça a perda (CPC 01); se for maior, **não** reconheça ganho: o valor contábil permanece.
+> 4. Depois da classificação, o ativo não é mais depreciado. Se o valor justo líquido sobe, reconhece-se ganho só até a perda acumulada.
+> Exemplo do PDF: 100.000 → 90.000 (perda de 10.000) → valor justo líquido de 96.000: ganho de 6.000, e o ativo vai a 96.000; com 105.000, o ganho não passaria da perda acumulada de 10.000.
+>
+> **O erro clássico:** elevar o ativo ao valor justo líquido quando ele é maior que o contábil; reconhecer ganho acima da perda acumulada; esquecer de mensurar antes pelo pronunciamento normal; usar valor justo sem deduzir as despesas de venda.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);]]: a perda por redução ao valor recuperável que o item 20 manda reconhecer, e o valor justo menos despesas de venda (VJLV) da nota.
+
+**Sem depreciação (item 25)** (Cap. TEC CPC 31, p. 14-15): enquanto o ativo estiver classificado como mantido para venda, ou fizer parte de grupo assim classificado, ele **não é depreciado nem amortizado**: o valor passa a ser recuperado principalmente pela venda, e a mensuração já é controlada pela comparação com o valor justo líquido. ⚠️ <mark style="background:#fff88f">Os juros e outros gastos atribuíveis aos passivos do grupo continuam a ser reconhecidos</mark>. A prova pode opor as duas regras: depreciação e amortização do ativo cessam; juros e gastos dos passivos associados continuam.
+
+> [!quote]- Texto literal: CPC 31, item 25 (Cap. TEC CPC 31, p. 14)
+> 25. A entidade não deve depreciar (ou amortizar) o ativo não circulante enquanto estiver classificado como mantido para venda ou enquanto fizer parte de grupo de ativos classificado como mantido para venda. Os juros e os outros gastos atribuíveis aos passivos de grupo de ativos classificado como mantido para venda devem continuar a ser reconhecidos.
+
+> [!warning]- Nota sobre a cópia do item 25
+> O PDF traz um marcador de página solto ("CPC_31 7") no meio da frase do item 25. Tirei o marcador e copiei o resto sem alterar.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]]: a ociosidade não cessa a depreciação, mas a transferência para ANCMV cessa (linha 886).
+> - [[ERRO CONTABILIDADE GERAL#04/10]]: a #2131203 cobrou o início e o fim da depreciação (itens 52 e 55 do CPC 27), inclusive o término por classificação como mantido para venda.
+
+**Apresentação no balanço (item 38)** (Cap. TEC CPC 31, p. 15-16): o ANCMV é apresentado **separadamente dos outros ativos** no balanço patrimonial, e os passivos relacionados a um grupo mantido para venda também são apresentados separadamente dos outros passivos. Ativos e passivos do grupo **não** são compensados nem apresentados em um único valor líquido. As principais classes são divulgadas no balanço ou em notas.
+
+⚠️ **Balanço × DRE** (p. 16): no balanço, o ativo mantido para venda aparece separado dos demais; na DRE, a separação específica dos resultados depende de existir **operação descontinuada**. A venda de uma máquina isolada exige apresentação patrimonial separada enquanto o bem estiver mantido para venda, mas <mark style="background:#fff88f">não transforma, por si só, o resultado em resultado de operação descontinuada</mark>.
+
+> [!quote]- Texto literal: CPC 31, item 38 (Cap. TEC CPC 31, p. 15)
+> 38. A entidade deve apresentar o ativo não circulante classificado como mantido para venda separadamente dos outros ativos no balanço patrimonial. [...]
+
+> [!warning]- Pendência: item 38 cortado
+> O PDF reproduz o item 38 com `[...]` no fim. Conferir o texto completo do CPC 31 (inclusive o que diz sobre os passivos). Não completei.
+
+**Alteração do plano de venda (itens 26 e 27)** (Cap. TEC CPC 31, p. 16-18): se os critérios deixam de ser satisfeitos, a entidade **deixa de classificar** o ativo como mantido para venda (ou para distribuição). Exemplo do PDF: terreno colocado à venda cujo plano é abandonado para instalar uma unidade; o valor voltará a ser recuperado pelo uso. Após a retirada, o ativo é mensurado pelo **menor** entre (a) o valor contábil que teria se **nunca** tivesse sido classificado como mantido para venda, ajustado por depreciação, amortização ou reavaliação, e (b) o **montante recuperável** na data da decisão de não vender.
+
+```
+Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
+```
+
+- **Exemplo do PDF (p. 18):** valor contábil antes da classificação R$ 200.000; depreciação que teria sido reconhecida no período, R$ 20.000 (valor hipotético R$ 180.000); montante recuperável na data da decisão, R$ 175.000 → mensura-se por **R$ 175.000**, o menor.
+
+> [!quote]- Texto literal: CPC 31, itens 26 e 27 (Cap. TEC CPC 31, p. 16-17)
+> 26. Se a entidade tiver classificado um ativo como mantido para venda ou como mantido para distribuição aos proprietários, mas os critérios dos itens 7 a 9 (para mantido para venda) ou do item 12A (para mantido para distribuição aos proprietários) já não estiverem mais satisfeitos, a entidade deve deixar de classificar o ativo (ou grupo de ativos) como mantido para venda ou como mantido para distribuição aos proprietários (respectivamente). Nesses casos, a entidade deve seguir a orientação dos itens 27 a 29 para contabilizar essa mudança, exceto quando se aplica o item 26A.
+>
+> 27. A entidade deve mensurar o ativo não circulante (ou grupo de ativos) que deixar de ser classificado como mantido para venda ou como mantido para distribuição aos proprietários [...] pelo valor mais baixo entre: (a) o seu valor contábil antes de o ativo ou o grupo de ativos ser classificado como mantido para venda (ou como mantido para distribuição aos proprietários), ajustado por qualquer depreciação, amortização ou reavaliação (se permitida legalmente) que teria sido reconhecida se o ativo ou o grupo de ativos não estivesse classificado como mantido para venda (ou como mantido para distribuição aos proprietários); e (b) o seu montante recuperável à data da decisão posterior de não vender ou distribuir aos proprietários.
+
+> [!warning]- Pendência: item 27 com trecho omitido
+> O PDF reproduz o item 27 com `[...]` no meio do primeiro período, e o item 26A (citado no item 26) não está no PDF. Conferir o texto completo do CPC 31. Não completei.
+
 **Operação descontinuada (CPC 31, item 32)** (texto colado pelo Pedro em 09/10): é um componente da entidade que foi **baixado** ou está classificado como **mantido para venda** e (a) representa uma importante linha separada de negócios ou área geográfica de operações; (b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>.
 
 > [!quote]- Texto literal: CPC 31, item 32 (colado pelo Pedro em 09/10)
@@ -1682,9 +1832,6 @@ Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir al
 > (a) representa uma importante linha separada de negócios ou área geográfica de operações;
 > (b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou
 > (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>.
-
-> [!warning]- Pendência: o resto do heading
-> Só o item 32 foi colado. Os critérios de classificação como **mantido para venda** (e a mensuração do ativo) ainda não estão aqui. O resultado das operações descontinuadas na DRE está em [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]].
 
 > [!example]- Prova anterior: FGV 2026 · ALERO (Analista Legislativo) · #3869497 (gab. C · TEC, sem comentário)
 > **Trecho usado:** "(c) é uma controlada adquirida exclusivamente com o objetivo da revenda"
@@ -1705,6 +1852,44 @@ Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir al
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);]]: de onde vêm os termos de deságio e compra vantajosa das alternativas (A) e (E).
 > - [[ERRO CONTABILIDADE GERAL#09/10]]: a entrada da #3869497, que marcou a alternativa (A).
+
+**Operação descontinuada: relevância e separabilidade** (Cap. TEC CPC 31, p. 18-20): componente da entidade corresponde a operações e fluxos de caixa que podem ser claramente distinguidos, operacionalmente e para fins de divulgação, do restante da entidade. Nem todo encerramento de atividade ou venda de ativo gera operação descontinuada: o componente precisa ser **distinguível** e **relevante**. Exemplos do PDF: encerrar uma linha importante de produtos, ou vender toda a operação de uma área geográfica importante, pode caracterizar operação descontinuada; vender uma máquina isolada ou retirar um produto pouco relevante do catálogo não o faz automaticamente.
+
+- **Controlada adquirida para revenda** (p. 19): é uma das hipóteses expressas do item 32. A intenção de revenda existe desde a aquisição. <mark style="background:#fff88f">Não se deve generalizar</mark> a hipótese para qualquer investimento vendido: a norma menciona especificamente a controlada adquirida **exclusivamente** para revenda.
+- **Apresentação do resultado** (p. 19-20): os efeitos são apresentados separadamente dos resultados das operações em continuidade. Na DRE, a entidade evidencia um montante único que compreende o resultado após tributos das operações descontinuadas e os ganhos ou perdas após tributos ligados à mensuração ou baixa dos ativos que compõem a operação; a análise exigida pode aparecer na DRE, em seção própria, ou nas notas. O motivo econômico do encerramento (prejuízo, mudança estratégica, perda de autorização) não altera a necessidade de separação.
+- **Ganho ou perda que não é de operação descontinuada** (p. 20): qualquer ganho ou perda de remensuração de ativo mantido para venda que não satisfaça a definição de operação descontinuada integra o resultado das **operações em continuidade**. Exemplo do PDF: máquina isolada colocada à venda aparece separada no balanço, e o ganho ou a perda da remensuração fica entre as operações em continuidade.
+
+| Situação | Balanço patrimonial | Demonstração do resultado |
+| --- | --- | --- |
+| Ativo mantido para venda **sem** operação descontinuada | ativo separado dos demais | ganho ou perda nas operações em continuidade |
+| Componente que atende à definição de operação descontinuada (CPC 31) | ativos e passivos apresentados separadamente | resultado separado das operações em continuidade |
+
+> [!warning]- Nota sobre o quadro acima
+> É a síntese do quadro das p. 20-21 do PDF, que a extração de texto cortou entre as duas páginas. A célula do balanço da segunda linha ficou incompleta no texto extraído; a redação acima segue a lógica do próprio PDF (ativos e passivos apresentados separadamente) e deve ser conferida contra o PDF original.
+
+**Divulgações em notas explicativas (item 41)** (Cap. TEC CPC 31, p. 21-22): no período em que o ativo é classificado como mantido para venda ou vendido, a entidade divulga: (a) **descrição** do ativo ou grupo; (b) **fatos e circunstâncias** da venda ou da alienação esperada, e a **forma e o cronograma** esperados; (c) **ganho ou perda** reconhecido e, se não for apresentado separadamente na DRE, a linha que o contém; (d) se aplicável, o **segmento** em que o ativo ou grupo está apresentado (CPC 22). Se o plano de venda é alterado, divulgam-se os fatos e circunstâncias da decisão e seu efeito nos resultados do período e, quando aplicável, de períodos anteriores apresentados.
+
+> [!quote]- Texto literal: CPC 31, item 41 (Cap. TEC CPC 31, p. 21)
+> 41. A entidade deve divulgar a seguinte informação nas notas explicativas do período em que o ativo não circulante tenha sido classificado como mantido para venda ou vendido: (a) descrição do ativo (ou grupo de ativos) não circulante; (b) descrição dos fatos e das circunstâncias da venda, ou que conduziram à alienação esperada, forma e cronograma esperados para essa alienação; (c) ganho ou perda reconhecido(a) de acordo com os itens 20 a 22 e, se não for apresentado(a) separadamente na demonstração do resultado, a linha na demonstração do resultado que inclui esse ganho ou perda; (d) se aplicável, segmento em que o ativo não circulante ou o grupo de ativos mantido para venda está apresentado de acordo com o Pronunciamento Técnico CPC 22 – Informações por Segmento.
+
+**Como resolver questão de CPC 31, em sequência** (Cap. TEC CPC 31, p. 22-23):
+
+1. verificar se é estoque ou ativo de classe normalmente não circulante;
+2. identificar se o valor será recuperado principalmente pela venda;
+3. testar disponibilidade imediata e alta probabilidade da venda;
+4. conferir compromisso da gestão, programa para localizar comprador, preço razoável e prazo;
+5. aplicar o menor entre valor contábil e valor justo menos despesas de venda;
+6. cessar depreciação ou amortização, sem interromper juros e gastos dos passivos relacionados;
+7. apresentar o ativo separadamente no balanço;
+8. verificar, em análise autônoma, se o componente atende à definição de operação descontinuada;
+9. somente então decidir se o resultado será separado das operações em continuidade.
+
+⚠️ **Distinção essencial** (p. 23, 28): <mark style="background:#fff88f">ativo mantido para venda e operação descontinuada não são sinônimos</mark>. Um ativo isolado pode estar mantido para venda sem representar operação descontinuada; o resultado só é separado das operações em continuidade quando o componente satisfaz a definição do item 32.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]]: a linha do "Resultado das Operações Descontinuadas (CPC 31), em linha única" e o exemplo didático.
+> - [[ERRO CONTABILIDADE GERAL#09/10]]: a #3869497 (controlada adquirida exclusivamente para revenda), que marcou a alternativa (A).
+
 ## - Ajustes de Conversão de Câmbio (CPC 02);
 - [ ] status [dom:: 0] [peso:: 3]
 
