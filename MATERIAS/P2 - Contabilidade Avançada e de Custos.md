@@ -1674,6 +1674,37 @@ Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir al
 
 ## - Ativo Não Circulante Mantido para Venda
 - [ ] status [dom:: 0] [peso:: 3]
+
+**Operação descontinuada (CPC 31, item 32)** (texto colado pelo Pedro em 09/10): é um componente da entidade que foi **baixado** ou está classificado como **mantido para venda** e (a) representa uma importante linha separada de negócios ou área geográfica de operações; (b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>.
+
+> [!quote]- Texto literal: CPC 31, item 32 (colado pelo Pedro em 09/10)
+> 32. Uma operação descontinuada é um componente da entidade que foi baixado ou está classificado como mantido para venda e
+> (a) representa uma importante linha separada de negócios ou área geográfica de operações;
+> (b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou
+> (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>.
+
+> [!warning]- Pendência: o resto do heading
+> Só o item 32 foi colado. Os critérios de classificação como **mantido para venda** (e a mensuração do ativo) ainda não estão aqui. O resultado das operações descontinuadas na DRE está em [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]].
+
+> [!example]- Prova anterior: FGV 2026 · ALERO (Analista Legislativo) · #3869497 (gab. C · TEC, sem comentário)
+> **Trecho usado:** "(c) é uma controlada adquirida exclusivamente com o objetivo da revenda"
+> **Como cobrou:** conceito — a Cia Amarela é controlada da Cia Laranja, que a trata como operação descontinuada; a certa é "(C) exclusivamente com o objetivo de revenda". As erradas: "(A) com reconhecimento de deságio" (a que foi marcada), "(B) para garantir vantagem competitiva", "(D) por meio de transação sem contraprestação" e "(E) em transação classificada como compra vantajosa".
+> **Lastro:** TEC #3869497 · [[ERRO CONTABILIDADE GERAL#09/10]]
+
+> [!tip]- Lupa: o que faz uma controlada ser operação descontinuada
+> **A ideia em uma frase:** o item 32 lista três portas para uma operação descontinuada, e a terceira é a única que olha para a **intenção de quem comprou**: controlada adquirida só para revender.
+>
+> **O passo a passo:**
+> 1. O componente já foi baixado ou está classificado como mantido para venda? Sem isso, não há operação descontinuada.
+> 2. Se sim, ele se encaixa em uma das três portas: (a) importante linha de negócios ou área geográfica; (b) parte de plano único para vender (a); (c) controlada comprada exclusivamente para revenda.
+> 3. Na questão #3869497, a premissa é "controlada tratada como operação descontinuada", e a pergunta pede como ela foi adquirida: só cabe a (c).
+> *(exemplo ilustrativo, sem lastro: a Cia Laranja compra uma controlada já com um comprador em vista e a classifica como mantida para venda; é a porta (c).)*
+>
+> **O erro clássico:** responder com termos de combinação de negócios (deságio, compra vantajosa), que apareceram como distratores (A) e (E). Eles não estão no item 32. A porta (c) exige o objetivo **exclusivo** de revenda.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);]]: de onde vêm os termos de deságio e compra vantajosa das alternativas (A) e (E).
+> - [[ERRO CONTABILIDADE GERAL#09/10]]: a entrada da #3869497, que marcou a alternativa (A).
 ## - Ajustes de Conversão de Câmbio (CPC 02);
 - [ ] status [dom:: 0] [peso:: 3]
 

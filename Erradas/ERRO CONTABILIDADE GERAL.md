@@ -21,6 +21,7 @@ tags:
 - **Natureza do saldo e variação do CCL (C07 CTBG, 04/10/2026):** 2 erros de cálculo. Balancete (#400604): classificar cada conta como devedora ou credora, errei por R$ 7.500, o valor da EPCLD (credora). CCL (#1117772): o enunciado dá o **aumento** do CCL, não o CCL; o caminho é CCL do ano-base + aumento e só então AC = CCL + PC. Nenhum dos dois exercícios está no cofre.
 - **CPC 26, divulgar × destacar (C07 CTBG, 04/10/2026):** 1 erro (#3692333). Período diferente de um ano (item 36) e continuidade (item 25) são divulgações; o que vai "de forma destacada" é a lista do item 51 (começa pelo nome da entidade). O item 51 não está no cofre.
 - **Lei 6.404/76, direito societário (C07 CTBG, 04/10/2026):** 2 erros de conteúdo. Constituição da companhia por subscrição pública × particular (arts. 82 e 88) e recesso (art. 109, V) × outras proteções do minoritário (art. 15, § 2º; art. 141; art. 254-A). Não há nota de Direito Empresarial em `MATERIAS/`; a questão de recesso é da prova de Santos (IBAM, 2020).
+- **Caderno C08 CTBG Ninja ISS/Santos (09/10/2026), 5 erros em 5 tópicos:** (1) **ORA nas contas** (2 erros de cálculo, FCC): na VJORA (#3847013) os juros vão à DRE pela taxa efetiva e o ORA acumulado é reclassificado para o resultado na baixa (marquei 100/30/160, que parece usar as variações do valor justo; gabarito 100/110/80); no MEP (#4122772) o ORA da investida entra na equivalência (marquei 282, que é 300 − 18, sem os +9 do ORA; gabarito 291), e mais-valia de terreno e goodwill não se amortizam. O cofre tem as categorias do CPC 48 e o MEP, mas não a reclassificação do ORA na baixa nem exemplo com mais-valia e goodwill. (2) **Fora do cofre:** art. 179, II da Lei 6.404 (empréstimo a sócio, diretor ou controlada vai para o RLP independentemente do prazo, #2890238), critério de operação descontinuada do CPC 31, item 32 (#3869497, sem comentário no TEC; o item 32 foi colado no heading de ANC mantido para venda em 09/10, e os critérios de classificação como mantido para venda ainda faltam) e Capital Permanente Líquido (CPL = PL + PNC − ANC, mesmo valor do CCL, #776103). (3) **Padrão de comportamento (provável):** em #2890238 e #776103 escolhi a alternativa que parece certa pelo prazo ou pela intuição (prazo de 6 meses → circulante; imobilizado financiado a longo prazo → aumenta o capital permanente) em vez de classificar a conta pela natureza do devedor ou pelo efeito conta a conta. Em contabilidade, montar o lançamento antes de escolher.
 
 ---
 
@@ -53,6 +54,209 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 09/10
+
+> [!calendar]- 📅 09/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista Legislativo, ALEP, 2024, #2890238) — Realizável a longo prazo: empréstimo a sócio (Lei 6.404/76, art. 179, II)
+> > Em 10/01/2023, uma sociedade empresária emprestou R$25.000 a seu sócio, para pagamento em 6 meses. Em 10/06/2023, o sócio comunicou à sociedade empresária que pagaria o empréstimo em novembro de 2024.
+> >
+> > Assinale a opção que indica a classificação do empréstimo no balanço patrimonial da sociedade empresária antes e depois do anúncio de atraso no pagamento.
+> >
+> > (A) Ativo Circulante e Ativo Circulante.
+> > (B) Passivo Circulante e Passivo Circulante.
+> > (C) Passivo não Circulante e Passivo não Circulante.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Ativo Circulante e Ativo Realizável a Longo Prazo.</mark> — seguiu o prazo, e a regra olha o devedor
+> > (E) <mark style="background:#affad1">Ativo Realizável a Longo Prazo e Ativo Realizável a Longo Prazo.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O **art. 179, II**, da Lei 6.404/76 manda para o <mark style="background:#fff88f">ativo realizável a longo prazo</mark> os empréstimos a <span class="g-comp">sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro</span> da companhia, <span class="g-cond">que não constituírem negócios usuais</span> na exploração do objeto. O sócio é acionista/participante: o empréstimo é realizável a longo prazo **desde o início**, e o adiamento do pagamento não muda a classificação.
+> > >
+> > > **(D)** olhou o prazo de 6 meses (circulante) e depois o novo prazo (longo prazo); a regra do art. 179, II não depende do prazo.
+> > > **(B)** e **(C)** são grupos do passivo, e o empréstimo é um direito da empresa, portanto ativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Classificação |
+> > > | --- | --- |
+> > > | Direito realizável **após o término do exercício seguinte** | Realizável a longo prazo |
+> > > | Empréstimo a coligada, controlada, diretor, acionista ou participante no lucro, fora do objeto da companhia | Realizável a longo prazo, **qualquer que seja o prazo** |
+> > > | Direito realizável até o fim do exercício seguinte, sem vínculo com os devedores acima | Circulante |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado dá datas (6 meses, depois novembro de 2024) para levar a escolher pelo **prazo**. A regra especial do art. 179, II classifica pela **natureza do devedor**.
+> >
+> > > [!tip] 💡 Macete
+> > > Devedor "da casa" (sócio, diretor, coligada, controlada): realizável a longo prazo, seja qual for o prazo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 179, II, Lei 6.404/1976 (cópia do comentário do TEC)
+> > > Art. 179. As contas serão classificadas do seguinte modo: [...] II - no <mark style="background:#fff88f">ativo realizável a longo prazo</mark>: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou <span class="g-comp">empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia</span>, que não constituírem negócios usuais na exploração do objeto da companhia;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] — o heading só tem um fragmento sobre classificação (intenção de negociar → AC ou RLP; intenção de permanência → Investimentos); o **art. 179, II não está no cofre**. A ponte de nível P1 é [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]]. Não acrescentei.
+> > > **Fonte:** comentário do TEC (#2890238) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2364-2375`.
+>
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE SEFAZ-SP, 2026, #3847013) — VJORA: juros na DRE pela taxa efetiva e reclassificação do ORA na baixa (CPC 48)
+> > No dia 31/12/2022, uma empresa realizou uma aplicação financeira no valor de R$ 1.000.000 remunerados à taxa de juros compostos de 10% ao ano e com vencimento para 31/12/2026. Os títulos foram classificados como mensurados ao valor justo por meio de outros resultados abrangentes e os valores justos de mercado desses títulos em 31 de dezembro de cada ano são apresentados a seguir:
+> >
+> > | Datas | 31/12/2023 | 31/12/2024 | 31/12/2025 |
+> > | --- | --- | --- | --- |
+> > | Valor Justo (em R$) | 1.140.000 | 1.130.000 | 1.290.000 |
+> >
+> > Sabendo que esses títulos foram resgatados pela empresa em 31/12/2025 pelo valor justo na data, os impactos reconhecidos nas Demonstrações dos Resultados dos anos de 2023, 2024 e 2025, decorrentes exclusivamente dessa aplicação financeira, foram, respectivamente, em reais,
+> >
+> > (A) 140.000 positivos, 10.000 negativos e 160.000 positivos.
+> > (B) 140.000 positivos, 100.000 positivos e 50.000 positivos.
+> > (C) <mark style="background:#affad1">100.000 positivos, 110.000 positivos e 80.000 positivos.</mark>
+> > (D) 100.000 positivos, 110.000 positivos e 121.000 positivos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">100.000 positivos, 30.000 positivos e 160.000 positivos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na VJORA há duas camadas: os <mark style="background:#fff88f">juros vão à DRE pela taxa efetiva</mark> (como no custo amortizado) e a diferença entre o valor justo e o custo amortizado fica no **PL**, em ORA. Na **baixa**, o saldo acumulado em ORA é <span class="g-cond">reclassificado para o resultado</span>.
+> > >
+> > > **Juros na DRE:** 2023: 1.000.000 × 10% = <span class="g-num">100.000</span> (saldo 1.100.000); 2024: 1.100.000 × 10% = <span class="g-num">110.000</span> (saldo 1.210.000); 2025: 1.210.000 × 10% = <span class="g-num">121.000</span> (saldo 1.331.000).
+> > > **ORA (PL):** 2023: 1.140.000 − 1.100.000 = +40.000; 2024: 1.130.000 − 1.210.000 = −80.000; 2025: 1.290.000 − 1.331.000 = −41.000.
+> > > **DRE:** 2023 = 100.000; 2024 = 110.000; 2025 = 121.000 − 41.000 (ORA reclassificado na baixa) = **80.000**. Conferência: 1.290.000 − 1.000.000 = 290.000 = 100.000 + 110.000 + 80.000.
+> > >
+> > > **(E)** a minha resposta parece usar as variações do valor justo (160.000 = 1.290.000 − 1.130.000) em vez de juros pela taxa efetiva mais a reclassificação do ORA (dedução pelos números).
+> > > **(D)** esqueceu a reclassificação do ORA em 2025.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | Juros (DRE) | Ajuste ao valor justo (ORA, PL) | Impacto na DRE |
+> > > | --- | --- | --- | --- |
+> > > | 2023 | 100.000 | +40.000 | 100.000 |
+> > > | 2024 | 110.000 | −80.000 | 110.000 |
+> > > | 2025 (resgate) | 121.000 | −41.000, reclassificado na baixa | 121.000 − 41.000 = **80.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas armadilhas na mesma conta: os juros são sobre o **custo amortizado** (1.100.000 e 1.210.000), não sobre o valor justo; e o ORA acumulado **volta para a DRE** no ano do resgate. A (D) cai na segunda e a (E) na primeira.
+> >
+> > > [!tip] 💡 Macete
+> > > Soma dos três anos da DRE = ganho total da operação (aqui 290.000). Se a conta não fecha com resgate menos aplicação, falta a reclassificação do ORA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]] — o heading já traz as três categorias, que a variação do VJORA vai para o PL e a "armadilha clássica da FCC" de mandar o ajuste à DRE (linhas 737-761). A **reclassificação do ORA para o resultado na baixa** e o cálculo dos juros pela taxa efetiva ao longo de três anos **não estão no cofre**. Não acrescentei.
+> > > **Fonte:** comentário do TEC (#3847013) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:737-761`.
+>
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFFE SEFAZ-CE, 2026, #4122772) — MEP: mais-valia, goodwill e ORA da controlada (CPC 18 e CPC 15)
+> > O Balanço Patrimonial de 31/12/2023 da empresa Todos na Copa S.A. apresentava o Patrimônio Líquido registrado pelo valor de R$ 200.000.000. O valor justo líquido dos ativos e passivos identificáveis da empresa era, nessa data, R$ 250.000.000 e foi obtido por laudo de avaliação de empresa externa, sendo que a diferença entre o valor contabilizado e o valor justo se refere a um terreno que havia sido adquirido pela empresa em 2018.
+> >
+> > A empresa Copa do Mundo S.A. adquiriu, nessa data, 90% das ações da empresa Todos na Copa S.A., pagando o valor de R$ 300.000.000 à vista e passando a deter seu controle.
+> >
+> > Durante o ano de 2024, a empresa Todos na Copa S.A. reconheceu as seguintes mutações em seu Patrimônio Líquido: Prejuízo do ano de 2024: R$ 20.000.000; Ganhos em ativos financeiros mensurados ao valor justo por meio de outros resultados abrangentes: R$ 10.000.000.
+> >
+> > Com base nas informações apresentadas, o valor reconhecido na conta Investimentos em Controladas, no Balanço Patrimonial individual da empresa Copa do Mundo S.A. em 31/12/2024, foi, em reais,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">282.000.000</mark> — é 300 − 18, sem o ORA
+> > (B) 171.000.000
+> > (C) <mark style="background:#affad1">291.000.000</mark>
+> > (D) 216.000.000
+> > (E) 207.000.000
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O investimento nasce com **300.000.000** (valor patrimonial + mais-valia + goodwill) e, em 2024, <mark style="background:#fff88f">acompanha todas as variações do PL da controlada</mark>, na proporção de 90%: o prejuízo **e** os ganhos em ORA. Mais-valia (terreno) e goodwill não se amortizam.
+> > >
+> > > **31/12/2023:** valor patrimonial 90% × 200.000.000 = 180.000.000; mais-valia 90% × 50.000.000 (terreno) = 45.000.000; goodwill 300.000.000 − 225.000.000 = <span class="g-num">75.000.000</span>; total **300.000.000**.
+> > > **2024:** prejuízo 90% × 20.000.000 = (18.000.000); ORA 90% × 10.000.000 = +9.000.000; variação líquida (9.000.000).
+> > > **Saldo:** 300.000.000 − 9.000.000 = **291.000.000**. A mais-valia é de um **terreno** (sem depreciação) e o goodwill só cai por *impairment*, que o enunciado não menciona.
+> > >
+> > > **(A)** 282.000.000 = 300.000.000 − 18.000.000: considerou só o prejuízo e deixou de fora os 9.000.000 de ORA (dedução pelos números).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Componente (31/12/2023) | Cálculo | Valor |
+> > > | --- | --- | --- |
+> > > | Valor patrimonial | 90% × 200.000.000 | 180.000.000 |
+> > > | Mais-valia (terreno) | 90% × (250.000.000 − 200.000.000) | 45.000.000 |
+> > > | Goodwill | 300.000.000 − 225.000.000 | 75.000.000 |
+> > > | **Investimento inicial** | | **300.000.000** |
+> > > | (−) Prejuízo 2024 | 90% × 20.000.000 | (18.000.000) |
+> > > | (+) ORA 2024 | 90% × 10.000.000 | 9.000.000 |
+> > > | **Saldo em 31/12/2024** | | **291.000.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca lista duas mutações do PL da investida: uma na DRE (prejuízo) e uma direto no PL (ganho em ORA). A equivalência patrimonial pega as **duas**. A mais-valia e o goodwill, em seguida, parecem pedir baixa, mas o terreno não deprecia e o goodwill não amortiza.
+> >
+> > > [!tip] 💡 Macete
+> > > MEP: investimento = % de **todo** o PL da investida. Lucro, prejuízo, ORA e dividendos movem a conta; mais-valia de terreno e goodwill ficam parados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] — o heading traz a classificação, o REP com lucro não realizado, um exemplo **sem** mais-valia nem goodwill (item 5.3) e o ORA de variação cambial como evento que altera o investimento. Não traz o ORA em geral entrando na equivalência nem a composição do investimento com mais-valia e goodwill. A definição de goodwill está em [[P2 - Contabilidade Avançada e de Custos#- Goodwill]] e a combinação de negócios em [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);]]. Não acrescentei.
+> > > **Fonte:** comentário do TEC (#4122772) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2108-2200`.
+>
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista Legislativo, ALERO, 2026, #3869497) — Operação descontinuada: controlada adquirida exclusivamente para revenda (CPC 31)
+> > A Cia Amarela é controlada da Cia Laranja.
+> >
+> > A Cia Laranja considera o investimento na Cia Amarela como uma Operação Descontinuada.
+> >
+> > Pode-se constatar que a Cia Amarela foi adquirida
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">com reconhecimento de deságio.</mark>
+> > (B) para garantir vantagem competitiva.
+> > (C) <mark style="background:#affad1">exclusivamente com o objetivo de revenda.</mark>
+> > (D) por meio de transação sem contraprestação.
+> > (E) em transação classificada como compra vantajosa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > **TEC não publicou comentário nesta questão.** A resposta vem do gabarito e do texto do CPC 31, item 32, que o Pedro colou em 09/10; o cofre não traz o critério.
+> >
+> > > [!success] ✅ Resposta — C
+> > > O **CPC 31, item 32**, define operação descontinuada como um componente da entidade baixado ou classificado como mantido para venda que (a) representa uma importante linha separada de negócios ou área geográfica, (b) é parte de um único plano coordenado para vendê-la, ou (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>. Como a Cia Amarela é **controlada** e é tratada como operação descontinuada, a hipótese que cabe é a **(c)**: foi adquirida <span class="g-cond">exclusivamente</span> para revenda.
+> > >
+> > > **(A)**, **(D)** e **(E)** (deságio, transação sem contraprestação, compra vantajosa) não estão entre as hipóteses do item 32. **(B)** vantagem competitiva também não é critério.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item 32, (c), exige **exclusividade** do objetivo de revenda. A (B) (vantagem competitiva) é o oposto da intenção de revender, e as (A), (D) e (E) trazem termos de combinação de negócios (deságio, compra vantajosa) que não definem operação descontinuada.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 31, item 32 (colado pelo Pedro em 09/10)
+> > > 32. Uma operação descontinuada é um componente da entidade que foi baixado ou está classificado como mantido para venda e
+> > > (a) representa uma importante linha separada de negócios ou área geográfica de operações;
+> > > (b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou
+> > > (c) <mark style="background:#fff88f">é uma controlada adquirida exclusivamente com o objetivo da revenda</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Ativo Não Circulante Mantido para Venda]] — o heading está **vazio** (só o status). A DRE traz apenas a linha do "Resultado das Operações Descontinuadas (CPC 31), em linha única" e um exemplo didático (`:2417`). O **item 32 do CPC 31 entrou no heading em 09/10** (texto literal, lupa e esta questão como prova anterior), a pedido do Pedro. Os critérios de classificação como mantido para venda ainda não estão lá.
+> > > **Fonte:** gabarito do TEC (#3869497, sem comentário) · CPC 31, item 32 (texto colado pelo Pedro) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1675`, `:2417`.
+>
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · CEBRASPE (AFRE SEFAZ-RS, 2019, #776103) — Capital permanente líquido: o que o aumenta
+> > Os eventos que provocam aumento no capital permanente líquido de uma empresa incluem o(a)
+> >
+> > (A) aumento de capital com incorporação de reservas de lucros.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">aquisição de ativo imobilizado com financiamento de longo prazo.</mark> — aumenta ANC e PNC: neutro
+> > (C) venda de estoques para recebimento no longo prazo.
+> > (D) <mark style="background:#affad1">conversão de dívidas de curto prazo em dívidas de longo prazo.</mark>
+> > (E) obtenção de empréstimos com vencimento anterior ao término do exercício social seguinte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D (gabarito da banca)
+> >
+> > > [!success] ✅ Resposta — D
+> > > **CPL = PL + PNC − ANC**, o mesmo valor do capital circulante líquido (AC − PC), visto pelo lado não circulante. Para aumentar, o evento precisa subir o PL ou o PNC, ou baixar o ANC. A conversão de dívida de curto prazo em longo prazo <mark style="background:#fff88f">reduz o PC e aumenta o PNC</mark>: o CPL sobe.
+> > >
+> > > **(A)** permutativo dentro do PL (`D Capital Social / C Reserva de Lucros`): CPL inalterado.
+> > > **(B)** `D Imobilizado (ANC) / C Financiamentos LP (PNC)`: o ANC e o PNC sobem juntos, efeito neutro.
+> > > **(C)** `D Clientes LP (ANC)`: o ANC aumenta, então o CPL **diminui** (pelo comentário do TEC).
+> > > **(E)** `D Caixa (AC) / C Empréstimos (PC)`: empréstimo de curto prazo, sem efeito no CPL.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Lançamento | Efeito no CPL |
+> > > | --- | --- | --- |
+> > > | A | `D Capital Social / C Reserva de Lucros` (ambos PL) | nenhum |
+> > > | B | `D Imobilizado (ANC) / C Financiamentos LP (PNC)` | nenhum (ANC e PNC sobem) |
+> > > | C | `D Clientes LP (ANC) / C Receita` | diminui (ANC sobe) |
+> > > | D | `D Contas a pagar (PC) / C Contas a pagar (PNC)` | **aumenta** |
+> > > | E | `D Caixa (AC) / C Empréstimos (PC)` | nenhum |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Aquisição de imobilizado com financiamento de longo prazo" soa como reforço do capital permanente, mas o imobilizado entra do outro lado da fórmula (ANC) e anula o financiamento (PNC).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Capital de Giro e Necessidade de Capital de Giro (NCG)]] — traz o CCL = AC − PC (`:392`). O **capital permanente líquido** e seus eventos **não estão no cofre**; a ponte é o CCL, que tem o mesmo valor. A variação do CCL já tinha dado erro em [[ERRO CONTABILIDADE GERAL#04/10]] (#1117772). Não acrescentei.
+> > > **Fonte:** comentário do TEC (#776103, gabarito da banca D) · cofre `MATERIAS/P1 - Contabilidade Geral.md:321`, `:392`.
 
 ### 04/10
 
