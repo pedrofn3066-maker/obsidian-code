@@ -1202,7 +1202,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 - ⚠️ "Normas gerais" de licitação (XXVII) e de organização das polícias militares e corpos de bombeiros (XXI) estão no art. 22, que é **privativo**, e não no art. 24.
 
 **Competência comum (art. 23)** *(p. 27)*
-- **União, Estados, DF e Municípios**, em tarefas materiais: zelar pela Constituição e conservar o patrimônio público (I); saúde e assistência pública (II); proteger documentos, obras e bens de valor histórico, artístico e cultural (III–IV); acesso à cultura, educação, ciência, tecnologia, pesquisa e inovação (V); **proteger o meio ambiente e combater a poluição** (VI); preservar florestas, fauna e flora (VII); moradia e saneamento (IX); combater as causas da pobreza (X); fiscalizar concessões de pesquisa e exploração de recursos hídricos e minerais (XI); **política de educação para a segurança do trânsito** (XII).
+- **União, Estados, DF e Municípios**, em tarefas materiais: zelar pela Constituição e conservar o patrimônio público (I); saúde e assistência pública (II); proteger documentos, obras e bens de valor histórico, artístico e cultural (III–IV); acesso à cultura, educação, ciência, tecnologia, pesquisa e inovação (V); **proteger o meio ambiente e combater a poluição** (VI); preservar florestas, fauna e flora (VII); moradia e saneamento (IX); combater as causas da pobreza (X); <mark style="background:#fff88f">fiscalizar concessões de pesquisa e exploração de recursos hídricos e minerais (XI)</mark>; **política de educação para a segurança do trânsito** (XII).
 - **Parágrafo único:** <mark>leis complementares</mark> fixam normas de cooperação entre os entes.
 
 **Competência legislativa concorrente (art. 24)** *(p. 27–28)*
@@ -1890,7 +1890,7 @@ Resumo tec:
 >
 > § 2º A União, os Estados e o Distrito Federal manterão escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados.
 >
-> § 3º Aplica-se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+> § 3º Aplica-se aos servidores ocupantes de cargo público o disposto no <mark style="background:#fff88f">art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX</mark>, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 >
 > § 4º O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 37, X e XI.
 >

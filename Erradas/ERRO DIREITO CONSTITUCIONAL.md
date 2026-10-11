@@ -13,6 +13,7 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Bloco Fiscalização/Controle Externo + Finanças Públicas (arts. 70 a 169, CF) — 3 dos 6 erros do caderno C03 (25/09/2026):** competências do TCU (apreciar × julgar contas do Presidente), competência dos Tribunais de Contas estaduais/municipais (por extensão do art. 75), e emenda parlamentar a projeto orçamentário (art. 63/166). Confirmado pelo próprio Pedro como gap de conteúdo, não é padrão comportamental — vale revisar o bloco inteiro (arts. 70-91 e 163-169), não só os pontos específicos errados.
+- **Competências federativas (arts. 20 a 24 e 30, CF) — 2 erros em 4 dias:** art. 22, XXX (06/10, dados pessoais) e art. 23, XI (09/10, IBAM Caruaru: concessões de recursos hídricos e minerais como competência **comum** do Município, marcando o plano diretor). É gap de conteúdo, não de comportamento: vale rever a lupa "arts. 21 × 22 × 23 × 24" do cofre e separar a lista **comum** da **privativa** do Município. No mesmo caderno (C06, 09/10) ainda errei o art. 39, § 3º (a jornada de 6h em turnos fica fora dos direitos estendidos ao servidor).
 - 
 
 ---
@@ -75,6 +76,71 @@ _[...]_
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 09/10
+
+> [!calendar]- 📅 09/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Procurador Previdenciário, GuarujáPrev 2023) — Direito social não estendido ao servidor: jornada de 6h em turnos (CF, art. 39, § 3º)
+> > Indique, dentre as alternativas abaixo, direito social que não foi estendido aos servidores Públicos pela Constituição.
+> >
+> > <mark style="background:#affad1">(A) Jornada de Seis horas para o trabalho realizado em turnos ininterruptos de revezamento.</mark>
+> > (B) Licença-paternidade, Nos termos fixados em lei.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) Salário-família pago em razão do dependente do trabalhador de baixa renda nos termos da lei.</mark>
+> > (D) Redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 39, § 3º, estende ao servidor ocupante de cargo público só os incisos do art. 7º que enumera. A <mark style="background:#fff88f">jornada de seis horas em turnos ininterruptos de revezamento</mark> é o <span class="g-num">inciso XIV</span>, que <span class="g-cond">não consta</span> da lista.
+> > >
+> > > **(B)** licença-paternidade é o inciso XIX e consta do § 3º.
+> > > **(C)** salário-família é o inciso XII e consta do § 3º. Foi a que marquei, mas ela **foi** estendida.
+> > > **(D)** redução dos riscos inerentes ao trabalho é o inciso XXII e consta do § 3º.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Direito | Art. 7º | Consta do § 3º do art. 39? |
+> > > | --- | --- | --- | --- |
+> > > | A | jornada de 6h em turnos ininterruptos de revezamento | XIV | **não** |
+> > > | B | licença-paternidade | XIX | sim |
+> > > | C | salário-família | XII | sim |
+> > > | D | redução dos riscos do trabalho (saúde, higiene e segurança) | XXII | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comando negativo ("não foi estendido"): três alternativas são direitos que **foram** estendidos e a resposta é a única que fica fora da lista do § 3º, que enumera 14 incisos do art. 7º.
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, § 3º, CF (cofre)
+> > > § 3º Aplica-se aos servidores ocupantes de cargo público o disposto no <mark style="background:#fff88f">art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX</mark>, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]] — **grifado agora**: a lista de incisos do § 3º. Em Direitos Sociais (arts. 6º e 7º), o cofre também registra que a jornada de 6h em turnos ininterruptos fica fora dos direitos estendidos aos **domésticos** (`:934`).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1893` (§ 3º) e `:934` · TEC #2926847, que veio sem comentário do TEC; gabarito conferido contra o § 3º do cofre (a correspondência dos incisos com as alternativas vem da redação do art. 7º, que o cofre não traz inciso a inciso)
+>
+> > [!question]- 09/10 (mesma captura, sem hora registrada) · Direito Constitucional · IBAM (Auxiliar de Serviços Administrativos, Pref Caruaru 2025) — Competência comum do Município: concessões de recursos hídricos e minerais (CF, art. 23, XI)
+> > Na condição de ente da Federação Brasileira, o Município tem competências que são classificadas como comuns e privativas. Uma  competência comum do Município é:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) elaborar seu Plano Diretor.</mark>
+> > (B) promover e criar mecanismo de participação popular na gestão pública do Município.
+> > <mark style="background:#affad1">(C) registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais em seu território.</mark>
+> > (D) instituir regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias, fundações e empresas públicas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">Registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais</mark> é <span class="g-comp">competência comum</span> (art. 23, XI, CF), dividida com a União, os Estados e o DF.
+> > >
+> > > **(A)** o plano diretor é tarefa própria do Município e não consta do art. 23; na LOM de Santos está na lista **privativa** (art. 6º, XI). Foi a que marquei.
+> > > **(B)** e **(D)** não constam do rol do art. 23 do cofre (tarefas materiais comuns).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe um item da lista privativa (plano diretor) ao lado de um da comum. O cofre já avisa dessa armadilha na lupa da LOM: esquecer que o registro e a fiscalização das concessões de pesquisa e exploração de recursos hídricos e minerais está na **comum**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 7º, caput e XI, LOM de Santos (cofre; o resumo do art. 23, XI, CF está em `P1:1205`)
+> > > Art. 7º É da competência do Município, concorrentemente com a União e o Estado:
+> > > XI – <mark style="background:#fff88f">registrar, acompanhar e fiscalizar as concessões de direitos de pesquisa e exploração de recursos hídricos e minerais</mark>, em seu território;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — **grifado agora**: art. 23, XI. Par na LOM: [[Direito Constitucional de Santos#Organização político-administrativa e competências (LOM, arts. 1º a 9º)]] (art. 7º, XI, já grifado; plano diretor no art. 6º, XI).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1205` (art. 23, XI) · `LTM ISS SANTOS/Direito Constitucional de Santos.md:55` e `:88` · TEC #3601026, que veio sem comentário do TEC; gabarito e alternativas conferidos contra o texto do cofre
 
 ### 06/10
 
