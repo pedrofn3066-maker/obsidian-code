@@ -20,7 +20,7 @@
   "baseFontSize": 18,
   "translucency": true,
   "baseFontSizeAction": true,
-  "showRibbon": false,
+  "showRibbon": true,
   "showViewHeader": true,
   "nativeMenus": true
 }

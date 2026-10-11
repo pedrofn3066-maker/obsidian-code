@@ -108,6 +108,23 @@ Quando ele responder, corrija **item por item**, curto:
 - **Errou:** o que mudou (`X → Y`), o texto literal do dispositivo com os grifos (`g-prazo`, `g-cond`, `g-comp`, `g-num`, regras em `copilot/skills/tirar-duvida/SKILL.md`), e a pegadinha em uma linha.
 - Feche com **o padrão** do lote (ex.: "você foi bem no conceito, errou o detalhe fino"), sem elogio vazio.
 
+**Relatório parcial (ao final de toda correção).** Depois da correção item por item, e antes da pergunta do Passo 6, escreva um relatório curto **só das questões do lote do momento**:
+
+| Item | Você marcou | Gabarito | Resultado |
+| --- | --- | --- | --- |
+
+- **Resultado:** `acertou`, `errou` ou `acertou com motivo errado`. Em lacuna com duas partes, diga qual parte errou.
+- Abaixo da tabela, uma linha com o placar do lote (`2 de 3`). **Sem acumulado e sem lotes anteriores** no parcial.
+- Uma a duas linhas de **diagnóstico** do lote: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número).
+
+**Relatório geral (só no fim do estudo).** Só sai quando o Pedro avisar que terminou ("terminei", "pode fechar") ou quando **você** perceber que o estudo acabou (esgotou o heading, ou ele disse que vai parar) e **perguntar** se pode fechar; nesse caso, só escreva depois do "sim". Ele cobre **toda a sessão**:
+- Tabela por lote (lote, tópico, placar) e **placar total**.
+- Erros agrupados por **padrão** (termo trocado, contaminação, desconfiança de literal, número), com o que repete do caderno.
+- O que ficou **registrado** no caderno e o que **ainda não** foi coberto no heading.
+- Uma ação recomendada para a próxima sessão.
+
+Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei tudo?"), responda com a tabela parcial daquele lote, sem virar relatório geral.
+
 ## Passo 6 — próximo passo (uma ação recomendada)
 
 Depois da correção, ofereça em uma pergunta curta, com a recomendação primeiro e como opção clicável (`AskUserQuestion`) quando disponível, para ele só confirmar:

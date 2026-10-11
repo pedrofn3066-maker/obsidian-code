@@ -276,9 +276,18 @@ Onde: 
 |D=A.i.nD=A.i.n|D=N.i.nD=N.i.n|
 |N=A.(1+i.n)N=A.(1+i.n)|A=N.(1−i.n)A=N.(1−i.n)|
 
+- ⚠️ Taxa e prazo na <mark>mesma unidade</mark>. O desconto comercial é a modalidade <mark>adotada pelos bancos</mark>. Isolando N no racional simples: $A = \frac{N}{1 + i \times t}$. (Guruja Bizu Mat. Fin., p. 3-4)
+
 **5.2 RELAÇÃO ENTRE DESCONTOS SIMPLES**
 
 - Dc=Dr.(1+i.n)Dc=Dr.(1+i.n)
+
+**5.3 COMERCIAL × RACIONAL (MESMO TÍTULO, MESMA TAXA E PRAZO)**
+
+- <mark>Desconto comercial maior que o racional e valor atual comercial menor que o racional</mark>: $D_C > D_R$ e $A_C < A_R$. (Guruja Bizu Mat. Fin., p. 7)
+
+> [!warning]- Conflito com "Desconto composto (racional > comercial)"
+> O PDF (p. 7) não restringe o regime. No início desta seção (item 2 de 1.3 Descontos) a nota diz "Desconto composto (racional > comercial)". Para a mesma taxa e prazo isso não confere: exemplo ilustrativo (sem lastro), $N = 1.000$, $i = 10\%$, $t = 2$: racional composto $A = 826{,}45$ ($D = 173{,}55$); comercial composto $A = 810{,}00$ ($D = 190{,}00$), ou seja $D_C > D_R$ também no composto. Conferir com o TEC ou uma questão FCC antes de confiar na linha antiga; ela não foi alterada.
 
 **6. DESCONTO RACIONAL COMPOSTO (POR DENTRO OU REAL)**
 
@@ -309,6 +318,20 @@ Onde: 
 **7.2 FÓRMULAS**
 
 - A=N.(1−i)nA=N.(1−i)n
+
+**8. TAXA EFETIVA EM DESCONTOS**
+
+- Falou em <mark>taxa efetiva</mark>, aplica-se o conceito de <mark>desconto racional</mark>. Se vem a taxa nominal pelo desconto comercial e pedem a efetiva: (1) a taxa nominal (desconto comercial) é dada; (2) usa-se a fórmula do desconto comercial para achar o valor presente; (3) esse valor presente entra na fórmula do desconto racional, para achar a taxa efetiva; (4) sem valores: $i_{ef} = \frac{i_{CS}}{1 - i_{CS} \times t}$. (Guruja Bizu Mat. Fin., p. 6)
+
+> [!tip]- Lupa: taxa efetiva em desconto comercial
+> **A ideia:** o banco anuncia a taxa "por fora" (sobre o nominal), mas o dinheiro que sai é menor que o nominal; a taxa efetiva é a que se obtém medindo o mesmo desconto "por dentro", sobre o que foi de fato recebido. Por isso sai maior que a anunciada.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): título de $N = 1.000$, desconto comercial simples de 10% ao mês por 3 meses. (1) $A = 1.000 \times (1 - 0{,}10 \times 3) = 700$. (2) Racional simples: $1.000 = 700 \times (1 + i \times 3)$, logo $i \approx 14{,}29\%$ ao mês. (3) Atalho: $0{,}10 / (1 - 0{,}30) \approx 14{,}29\%$. O PDF não diz o regime do atalho; ele confere com o comercial simples, porque sai de $N = A(1 + i_{ef} t)$ com $A = N(1 - i_{CS} t)$.
+>
+> **Erro clássico:** responder com a taxa nominal do desconto comercial quando o enunciado pede a efetiva, ou aplicar o desconto racional direto sobre o nominal sem passar antes pelo valor atual "por fora".
+
+> [!info]- Ponte
+> Mesma lógica de nominal × efetiva de [[P2 - Matemática Financeira#- Taxas Efetivas, Nominais e Equivalentes;]]: a anunciada não é a que vale nas contas. O desconto racional simples está no item 3 desta seção.
 
 **EQUIVALÊNCIA DE CAPITAIS**
 
@@ -394,6 +417,12 @@ Onde, 
 - i1,i2i1​,i2​: taxas de juros.
 - n1,n2n1​,n2​: períodos.
 
+- <mark>Conversão direta:</mark> $i_{quero} = (1+i_{enunciado})^{n_{quero}/n_{enunciado}} - 1$. Forma equivalente: $(1+i_1) = (1+i_2)^t$, com $i_1$ = taxa equivalente, $i_2$ = taxa efetiva e $t$ = período de capitalização. (Guruja Bizu Mat. Fin., p. 1)
+- ⚠️ A taxa do enunciado <mark>deve ser a efetiva</mark>. A banca gosta de dar a nominal; nesse caso converte-se nominal para efetiva antes. (Guruja Bizu Mat. Fin., p. 1)
+
+> [!info]- Ponte
+> Nominal e efetiva estão logo abaixo (itens 3 e 4). Nos descontos, o mesmo cuidado aparece em [[P2 - Matemática Financeira#- Descontos Simples e Compostos (racional e comercial);]] (item 8, taxa efetiva em descontos). Fisher em [[P2 - Matemática Financeira#- Inflação;]].
+
 **3. TAXA NOMINAL**
 
 - Quando o período da taxa não coincide com o período da capitalização. 
@@ -450,6 +479,15 @@ Onde: 
 
 ❗Veja a cobrança da banca na **⚡Questão [#2275921](https://www.tecconcursos.com.br/questoes/2275921)** 
 
+- <mark>Taxa real não sai por subtração</mark> (aparente menos inflação); sai de Fisher. (Guruja Bizu Mat. Fin., p. 2)
+- Versão com montante: $\frac{M}{C} = (1+i_r) \times (1+i_i)$, com $M$ = montante nominal e $C$ = capital. A forma a usar depende do enunciado. (Guruja Bizu Mat. Fin., p. 2)
+- Exemplo do PDF: R$ 100.000,00 emprestados, R$ 110.000,00 a pagar em 1 ano, inflação de 5% no período. Aparente: $110.000 = 100.000 \times (1+N)^1$, ou seja <mark>10%</mark>. Real: $(1+0{,}10) = (1+R) \times (1+0{,}05)$, ou seja <mark>≈ 4,76%</mark>. Converter os percentuais (÷ 100) antes. (Guruja Bizu Mat. Fin., p. 2)
+- Em concursos fiscais e de controle a banca costuma cobrar a diferença entre os conceitos e a aplicação da fórmula; segundo o PDF, a grande maioria das questões cobra a fórmula. (Guruja Bizu Mat. Fin., p. 1-2)
+
+> [!info]- Ponte
+> A pegadinha "real = aparente − inflação" é a mesma da prova IBAM acima: [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q11]] (a certa vem de Fisher, não da diferença simples).
+
+
 **5.2 INFLAÇÃO ACUMULADA** 
 
 - (1+I)=(1+i1).(1+i2).(1+i3)...(1+in)(1+I)=(1+i1​).(1+i2​).(1+i3​)...(1+in​)
@@ -460,6 +498,15 @@ Onde:
 - i1,i2,i3,...ini1​,i2​,i3​,...in​: taxas de inflação dos períodos.
 
 ❗Veja a cobrança da banca nas **⚡Questões** **[#1896855](https://www.tecconcursos.com.br/questoes/1896855)** e **[#1817796](https://www.tecconcursos.com.br/questoes/1817796)**      
+
+**5.3 FISHER EXPANDIDO (VÁRIOS PERÍODOS)**
+
+- Com mais de um período, os fatores de cada período se multiplicam: $(1+i_a) = (1+i_{r1})(1+i_{r2})\cdots(1+i_{rn})(1+i_{i1})(1+i_{i2})\cdots(1+i_{in})$ e, em função do montante, $\frac{M}{C} = (1+i_{r1})\cdots(1+i_{rn})(1+i_{i1})\cdots(1+i_{in})$. (Guruja Bizu Mat. Fin., p. 3)
+- ⚠️ Qual forma usar depende dos períodos que a banca dá no enunciado. (Guruja Bizu Mat. Fin., p. 3)
+
+> [!info]- Ponte
+> A inflação acumulada do item 5.2 é o caso em que só entram os fatores de inflação.
+
 ## - Juros Reais x Aparentes;
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Equivalência de Capitais;
@@ -506,6 +553,9 @@ Como regra geral nas questões de Matemática Financeira, as séries de rendas s
 - Fantecipado=Fpostecipado.(1+i)Fantecipado​=Fpostecipado​.(1+i)
 - Aantecipado=Apostecipado.(1+i)Aantecipado​=Apostecipado​.(1+i)
 
+> [!warning]- Guruja Bizu Mat. Fin., p. 10-11: VF antecipado
+> O PDF mostra, na p. 11, a mesma fórmula do VF para série antecipada e postecipada, $P \times [((1+i)^n - 1)/i]$, e diz que são iguais. Isso conflita com a regra desta nota: $F_{antecipado} = F_{postecipado} \cdot (1+i)$. Vale a regra da nota; o PDF parece ter omitido o fator $(1+i)$ (conferido por derivação: cada pagamento antecipado rende um período a mais que o postecipado).
+
 ❗Veja como a banca cobrou esse tópico em uma prova de área fiscal recentemente na**⚡Questã****o** **[#877516](https://www.tecconcursos.com.br/questoes/877516)**
 
 ❗Veja como a banca cobrou esse tópico em uma prova de área fiscal recentemente na⚡**Questão** **[#253356](https://www.tecconcursos.com.br/questoes/253356)**
@@ -519,6 +569,24 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 
 - O número [(1+i)n−1]i.(1+i)ni.(1+i)n[(1+i)n−1]​ é denominado fator de valor atual, e é representado por an¬ian¬i​ ou a(n,i)a(n,i). 
 - O número 1an¬ian¬i​1​ é denominado fator de recuperação de capital.
+
+**7 RENDAS VARIÁVEIS EM PROGRESSÃO GEOMÉTRICA**
+
+- <mark>Valor futuro:</mark> $VF = P \times \left[\frac{(1+q)^n - (1+i)^n}{q - i}\right]$, com $P$ = valor do primeiro depósito, $q$ = taxa de progressão dos depósitos, $i$ = taxa de juros e $n$ = quantidade de depósitos. (Guruja Bizu Mat. Fin., p. 11)
+- <mark>Valor presente:</mark> $VP = \frac{VF}{(1+i)^n}$. (Guruja Bizu Mat. Fin., p. 11)
+
+> [!warning]- Pendência
+> O PDF (Guruja Bizu Mat. Fin., p. 11) não diz em que data cai o primeiro depósito (fim ou início do período) e não traz exemplo numérico. Conferir esse ponto numa questão resolvida antes de depender da fórmula em prova.
+
+> [!tip]- Lupa: renda em progressão geométrica
+> **A ideia:** os depósitos não são iguais; cada um é maior que o anterior numa taxa fixa $q$. A fórmula leva a série inteira ao valor futuro de uma vez, e o valor presente é só trazer esse VF $n$ períodos para trás.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): 1º depósito $P = 100$, $q = 10\%$, $i = 20\%$, $n = 2$, supondo que o 1º depósito cai no fim do 1º período (premissa que o PDF não confirma). Depósitos: 100 e 110. Pela fórmula: $100 \times \frac{1{,}1^2 - 1{,}2^2}{0{,}1 - 0{,}2} = 100 \times \frac{1{,}21 - 1{,}44}{-0{,}1} = 230$. Na unha: $100 \times 1{,}2 + 110 = 230$. Valor presente: $230 / 1{,}2^2 \approx 159{,}72$.
+>
+> **Erro provável** (sem lastro, não vem do PDF): usar $q$ e $i$ como fator (1,10 e 1,20) em vez de taxa (0,10 e 0,20), já que o PDF define os dois como taxas; ou esquecer que o VP é o VF dividido por $(1+i)^n$.
+
+> [!info]- Ponte
+> Renda uniforme postecipada, para comparar com a progressiva: seção 3 acima, [[P2 - Matemática Financeira#- Série de Pagamentos - Rendas.]]. Série sem aviso de data: ver a regra "postecipada salvo disposição" na seção 5.
 
 **RENDAS PERPÉTUAS E DIFERIDAS**
 
@@ -538,6 +606,14 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 - Se a primeira prestação é de P, as seguintes serão P.(1+g)P.(1+g), P.(1+g)2P.(1+g)2, e assim por diante.
 
 ❗Veja como a banca cobrou esse tópico em uma prova de área fiscal recentemente na**⚡Questão** [#150783](https://www.tecconcursos.com.br/questoes/150783)
+
+**1.3 RENDA PERPÉTUA ANTECIPADA**
+
+- <mark>Perpétua antecipada:</mark> $VA = \frac{P}{i} \times (1+i)$. (Guruja Bizu Mat. Fin., p. 12)
+- ⚠️ Questão que fala só em "rendas perpétuas", sem dizer quando se paga, <mark>usa a fórmula da postecipada</mark> ($VA = P/i$). (Guruja Bizu Mat. Fin., p. 12)
+
+> [!info]- Ponte
+> Mesma regra da seção 5 acima (série sem aviso é postecipada; antecipada é a postecipada vezes $(1+i)$), em [[P2 - Matemática Financeira#- Série de Pagamentos - Rendas.]]. As fórmulas sem crescimento e com crescimento estão em 1.1 e 1.2.
 
 **2 RENDAS DIFERIDAS** 
 
