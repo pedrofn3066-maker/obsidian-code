@@ -26,6 +26,7 @@ tags:
 - **Taxa × preço público e SV 29 — caderno C10 DTRIB Ninja ISS/Santos (05/10/2026):** 2 erros. (1) Preço público (VUNESP/Piracicaba, #2173344): marquei a assinatura da telefonia **móvel**; a Súmula 356 do STJ é da telefonia **fixa**, e o preço público é o uso **facultativo** de bem público (espaço da rua). Alvará (poder de polícia) e custas judiciais são taxa. (2) IBAM/Bragança Q20 (#4172053): marquei a (B), do ITBI, como incorreta; a incorreta era a (C), que transforma a SV 29 em proibição total. É a **segunda vez** na SV 29 (27/09, São Vicente): decorar "não há integral identidade" e desconfiar de "vedada" e "sempre".
 - **Direito Tributário, caderno C02 DTRIB Revisão ISS/Santos (06/10/2026):** 3 dos 4 erros são **conteúdo do CTN**: multa não é tributo mas é lançada e é obrigação principal (arts. 3º, 113 e 142; #3552030), sigilo fiscal e a lista do art. 198, § 3º (#3093999; **segunda vez** em Fiscalização Tributária depois de 30/09), e parcelamento (art. 155-A, que o cofre ainda não tem; #3178350). O 4º (#2311321, 4 em vez de 2 representantes dos Municípios no CGSN) é o **mesmo erro já registrado em 04/10**. Em #3093999 houve também inversão do comando: a pergunta pedia o que **tem** sigilo e marquei um inciso do § 3º, que lista o que **não tem**.
 - **Direito Tributário, caderno C11 DTRIB Ninja ISS/Santos (08/10/2026), 5 erros em 5 tópicos:** o cluster é **lei complementar × lei ordinária** (#3140798 e #3401169): marquei "em regra, tributo se institui por LC" (a regra é ordinária; a CF só exige LC no empréstimo compulsório, IGF, imposto residual e IBS) e excluí o item III da FGV, que era certo (LC que institui contribuição sem exigência da CF é LC na forma e ordinária na matéria). Esse tema **não está no cofre** (art. 146, III, "a", e a tese do STF). Os outros três: #3359113 (art. 100: o decreto regulamentador não é norma complementar, é o que ela complementa), #3962558 (art. 118, IBAM São Vicente Q27, **já absorvida** no cofre como prova anterior; errei o item IV, que inverte "validade dos atos é irrelevante para o fato gerador"; o gabarito da banca é C, mas o professor do TEC dá anulada) e #4147343 (art. 131: espólio até a abertura da sucessão, meeiro até a partilha; marquei a alternativa B, que restringe o art. 132 com "apenas" e deixa de fora os créditos em curso de constituição do art. 129). **Padrão de comportamento repetido:** em #4147343 caí de novo na alternativa que **restringe** o que o artigo amplia (registrado em 30/09 e 02/10).
+- **Simples Nacional (LC 123/2006) — caderno C12 DTRIB Ninja ISS/Santos (11/10/2026):** 2 erros, os dois em dispositivo que o cofre **já tinha grifado** (art. 14, art. 7º, art. 16). Em ambos a alternativa errada **inverte a ressalva da lei**: "deverão" emitir alvará mesmo em risco alto (#2278843, o art. 7º diz *exceto* risco alto) e "**inclusive**" pró-labore, aluguéis e serviços (#1910702, o art. 14 diz *salvo*). É o terceiro caderno seguido com erro na LC 123 (21/09, 04/10, 11/10); a questão #1910702 e a alternativa C de #2278843 cobram o mesmo art. 14. Antes de marcar, compare palavra a palavra com o texto do artigo: *exceto/salvo/inclusive*, *mensal/anual*, *optante/não optante*.
 - 
 
 ---
@@ -107,6 +108,72 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 11/10
+
+> [!calendar]- 📅 11/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Tributário · CONSULPLAN (Auditor de Tributos Pref. Macaíba, 2022, #2278843) — Estatuto da ME/EPP (LC 123): alvará provisório, opção irretratável, isenção de IR e DAS mensal
+> > Considerando as disposições constantes do Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Nos casos em que o grau de risco da atividade seja considerado alto, os municípios deverão emitir Alvará de Funcionamento Provisório.</mark> — a regra é para o risco que **não** é alto
+> > (B) A opção pelo Simples Nacional por pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, sendo retratável desde o mesmo ano-calendário.
+> > (C) <mark style="background:#affad1">Estão isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.</mark>
+> > (D) O Simples Nacional implica o recolhimento anual, por meio de Guia Única de Arrecadação, dos seguintes tributos municipais: Imposto sobre a Renda da Pessoa Jurídica (IRPJ); Imposto sobre Produtos Industrializados (IPI); Contribuição Social sobre o Lucro Líquido (CSLL); e, Contribuição para o Financiamento da Seguridade Social (COFINS).
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A (C) copia o **art. 14 da LC 123**: são <mark style="background:#fff88f">isentos do IR os valores pagos ou distribuídos ao titular ou sócio da ME/EPP optante pelo Simples</mark>, <span class="g-cond">salvo</span> pró-labore, aluguéis e serviços prestados. As outras três trocam um dado da lei:
+> > >
+> > > **(A)** inverte a ressalva do **art. 7º**: o alvará provisório sai <span class="g-cond">exceto</span> quando o risco é alto.
+> > > **(B)** a opção é <span class="g-cond">irretratável</span> para todo o ano-calendário (**art. 16**), não "retratável".
+> > > **(D)** o recolhimento é <span class="g-prazo">mensal</span> (não anual), por documento único, e os tributos listados (IRPJ, IPI, CSLL, COFINS) são <span class="g-comp">federais</span>, não municipais (**art. 13**).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três alternativas viram uma palavra da lei: "deverão ... risco alto" (era **exceto** risco alto), "retratável" (era irretratável), "anual" e "municipais" (era mensal e federais). A certa é a única cópia literal.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 7º, 13 (caput) e 16, LC 123/2006 (comentário do TEC)
+> > > Art. 7º <span class="g-cond">Exceto</span> nos casos em que o grau de risco da atividade seja considerado alto, os Municípios emitirão Alvará de Funcionamento Provisório, que permitirá o início de operação do estabelecimento imediatamente após o ato de registro.
+> > > Art. 13. O Simples Nacional implica o recolhimento <span class="g-prazo">mensal</span>, mediante documento único de arrecadação, dos seguintes impostos e contribuições: I - IRPJ; II - IPI; III - CSLL; IV - COFINS; V - PIS/Pasep; VI - CPP; VII - ICMS; VIII - ISS.
+> > > Art. 14. Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, <span class="g-cond">salvo</span> os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> > > Art. 16. A opção pelo Simples Nacional da pessoa jurídica enquadrada na condição de microempresa e empresa de pequeno porte dar-se-á na forma a ser estabelecida em ato do Comitê Gestor, sendo <span class="g-cond">irretratável</span> para todo o ano-calendário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] — o alvará provisório (art. 7º) e a opção irretratável (art. 6º) **já estavam grifados**. [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]] — o caput e a ressalva do pró-labore **já estavam grifados**. [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — traz o recolhimento mensal por documento único (art. 13).
+> > > **Fonte:** comentário do TEC (#2278843) · cofre `MATERIAS/P2 - Direito Tributário.md:2920` (art. 7º), `:2855` (art. 16), `:3890` (art. 14), `:3023` (art. 13).
+> >
+> > - Revisar arts. 7º, 13, 14 e 16 da LC 123 (ressalvas: exceto, salvo, irretratável, mensal) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Tributário · RBO (Auditor Fiscal Pref. Navegantes, 2022, #1910702) — Isenção do IR sobre lucros distribuídos no Simples (art. 14, LC 123)
+> > De acordo com a Lei Complementar nº 123/2006 e alterações, consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário:
+> >
+> > (A) os valores efetivamente pagos, mas não distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> > (B) os valores efetivamente pagos ou distribuídos ao titular ou sócio apenas da microempresa optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, inclusive os que corresponderem a pró-labore, aluguéis ou serviços prestados.</mark> — a lei diz **salvo**, não "inclusive"
+> > (D) os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte não optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> > (E) <mark style="background:#affad1">os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A (E) é o **art. 14 da LC 123** palavra por palavra: <mark style="background:#fff88f">isentos os valores pagos ou distribuídos ao titular ou sócio da ME/EPP optante</mark>, <span class="g-cond">salvo</span> pró-labore, aluguéis ou serviços prestados. Cada outra alternativa muda uma palavra:
+> > >
+> > > **(A)** "mas <span class="g-cond">não distribuídos</span>": a lei diz pagos **ou** distribuídos.
+> > > **(B)** "<span class="g-comp">apenas</span> da microempresa": alcança também a EPP.
+> > > **(C)** "<span class="g-cond">inclusive</span>" pró-labore, aluguéis e serviços: é o oposto de **salvo**. Foi a que marquei.
+> > > **(D)** "<span class="g-cond">não</span> optante": só vale para quem **optou** pelo Simples.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cinco alternativas quase idênticas, cada uma com uma palavra trocada (**ou/mas não**, **apenas**, **inclusive/salvo**, **não optante**). A (E) é a cópia literal. Aqui a pegadinha era a ressalva do pró-labore virar "inclusive".
+> >
+> > > [!quote]- 📜 Texto literal — art. 14, caput, LC 123/2006
+> > > Art. 14. Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos <span class="g-cond">ou distribuídos</span> ao titular ou sócio da microempresa ou empresa de pequeno porte <span class="g-cond">optante</span> pelo Simples Nacional, <span class="g-cond">salvo</span> os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]] — o caput e a ressalva (pró-labore, aluguéis, serviços) **já estavam grifados**, com a lupa "o que fica isento e o que não fica". É o mesmo artigo da questão anterior (#2278843): dois erros em um dia no art. 14.
+> > > **Fonte:** comentário do TEC (#1910702) · cofre `MATERIAS/P2 - Direito Tributário.md:3890`.
+> >
+> > - Revisar art. 14 da LC 123 (isenção de IR: pagos ou distribuídos, ME ou EPP optante, salvo pró-labore, aluguéis e serviços) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 
 ### 08/10
 
