@@ -125,6 +125,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — a classificação em atividade, projeto e operação especial **não está no cofre** (busquei "Operações Especiais" e "Atividade"; só achei a Atividade Financeira do Estado).
 > > > **Fonte:** comentário do TEC (#2841992), que cita o MCASP 10ª edição.
+> >
+> > - Revisar classificação programática: atividade, projeto e operação especial (MCASP) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador IPC Arraial do Cabo, 2025, #3692299) — Liquidação da despesa (art. 63, Lei 4.320)
 > > O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos e documentos comprobatórios do respectivo crédito. Essa verificação tem por fim apurar:
@@ -153,6 +155,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Estágios da despesa]] — a liquidação (arts. 62 e 63) já está no cofre, com origem e objeto, importância exata e credor (linha 841). Os comprovantes do § 2º estão no mesmo trecho.
 > > > **Fonte:** comentário do TEC (#3692299) · cofre `MATERIAS/P1 - Direito Financeiro.md:841`.
+> >
+> > - Revisar liquidação da despesa: o que apura (art. 63, § 1º) × em que se baseia (§ 2º) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Procurador Pref. Itatiaia, 2019, #1735976) — Despesa com pessoal: limite, exclusões e vedações aos 95% (LRF, arts. 19 a 22)
 > > A despesa com pessoal ativo e inativo das entidades da Administração Pública Direta não poderá exceder os limites estabelecidos em lei complementar. Sobre os orçamentos e as finanças públicas definidos na Constituição Federal e na LC 101/2000, a seguinte alternativa apresenta uma afirmativa verdadeira:
@@ -182,6 +186,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — o limite de 60%/50%, as exclusões do art. 19, § 1º, o art. 21 e os 95% do art. 22 já estão no cofre (linhas 1217 a 1240). Reincidência: em 26/09 (C03) já errei os 95% do art. 22, no ponto cego "Despesas com Pessoal".
 > > > **Fonte:** comentário do TEC (#1735976) · cofre `MATERIAS/P1 - Direito Financeiro.md:1217-1240`.
+> >
+> > - Revisar despesa com pessoal: exclusões do art. 19, § 1º e vedações aos 95% (art. 22, parágrafo único) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador CM Cabo Frio, 2024, #2840130) — RREO × RGF: o que não faz parte do RREO
 > > O balanço que não faz parte do Relatório Resumido da Execução Orçamentária denomina-se:
@@ -217,6 +223,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — a tabela RREO × RGF e o art. 53 estão no cofre (linhas 1407 a 1416).
 > > > **Fonte:** comentário do TEC (#2840130) · cofre `MATERIAS/P1 - Direito Financeiro.md:1407-1416`.
+> >
+> > - Revisar RREO × RGF: dívida consolidada é do RGF (art. 55), resultados nominal e primário são do RREO (art. 53) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador IPC Arraial do Cabo, 2025, #3692336) — PLOA: reserva de contingência e demonstrativo regionalizado
 > > Os instrumentos de planejamento do nosso sistema orçamentário (PPA, LDO e LOA) juntos funcionam como engrenagens de uma máquina. Eles não podem ser elaborados de forma independente. A Lei de Responsabilidade Fiscal (LRF) exige que o Projeto de Lei Orçamentária Anual (PLOA) seja elaborado de forma compatível com o Plano Plurianual, com a Lei de Diretrizes Orçamentárias e com a própria LRF. Dessa forma, podemos afirmar que:
@@ -245,6 +253,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — o art. 5º está no cofre (linha 1068). Reincidência: em 16/09 (C01) o ponto cego "PPA x LDO x LOA" já tinha 4 erros por trocar de instrumento.
 > > > **Fonte:** comentário do TEC (#3692336) · cofre `MATERIAS/P1 - Direito Financeiro.md:1068`.
+> >
+> > - Revisar PLOA: reserva de contingência (LRF art. 5º, III) e demonstrativo regionalizado (CF art. 165, § 6º) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Analista Previdenciário GUARUJÁPREV, 2023, #2926816) — LRF: transferência voluntária e receita de alienação de bens
 > > Conforme previsão da Lei Complementar n° 101/2000 (Lei de Responsabilidade Fiscal), é correto afirmar que:
@@ -275,6 +285,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — o art. 25 (transferências voluntárias, linhas 1284 a 1287) e o art. 44 (linha 1392) já estão no cofre.
 > > > **Fonte:** comentário do TEC (#2926816) · cofre `MATERIAS/P1 - Direito Financeiro.md:1284-1287`, `:1392`.
+> >
+> > - Revisar LRF: transferência voluntária (art. 25), dívida consolidada (art. 29, § 3º) e alienação de bens (art. 44) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Analista Legislativo CM Paracatu, 2024, #3160736) — LOA na CF: vedação de iniciar programas ou projetos fora da LOA
 > > Acerca da Lei Orçamentária Anual (LOA), a Constituição da República estabelece o seguinte:
@@ -292,6 +304,8 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] — o art. 167, I, está no cofre (linha 482).
 > > > **Fonte:** gabarito do TEC (#3160736), sem comentário · cofre `MATERIAS/P1 - Direito Financeiro.md:482`.
+> >
+> > - Revisar CF art. 167, I: vedado iniciar programa ou projeto fora da LOA #tec/erro [cad:: 3d] [prox:: 2026-10-14]
 
 ### 01/10
 
