@@ -2,7 +2,7 @@
 name: tutor
 description: Tutor — aula didática de um tópico (mnemônica, Palácio da Memória, quadro de confronto), costurada ao cofre inteiro. Use quando o Pedro quer entender ou memorizar um assunto, pede "me ensina X" ou "explica com detalhes". Questão com enunciado e gabarito é do /tirar-duvida.
 metadata:
-  copilot-enabled-agents: opencode,gemini,claude
+  copilot-enabled-agents: opencode,gemini,claude,codex
 ---
 
 # Tutor

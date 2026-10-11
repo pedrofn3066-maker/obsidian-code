@@ -7,7 +7,7 @@ description: Tira dúvidas sobre matérias e tópicos de estudo (Direito
   fonte oficial. Use quando o Pedro perguntar "o que é X", "explica Y", "qual a
   diferença entre A e B", "como a banca cobra Z", "tira uma dúvida".
 metadata:
-  copilot-enabled-agents: claude,opencode
+  copilot-enabled-agents: claude,codex,opencode
 ---
 
 # Tirar dúvida (cofre primeiro, internet depois)

@@ -6,7 +6,7 @@ description: Treino a partir dos erros do TEC — gera questões (Artifact) e
   "reforçar [matéria]", "flashcards de X", "revisar rápido Y", ou falar dos
   gargalos (LTM, Direito Financeiro).
 metadata:
-  copilot-enabled-agents: claude,opencode
+  copilot-enabled-agents: claude,codex,opencode
 ---
 
 # Treino (do erro ao item)
