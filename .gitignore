@@ -20,3 +20,6 @@ copilot/copilot-conversations/
 
 # sessões do Claudian (mudam a cada conversa)
 .claudian/sessions/
+
+# Temporário: revisão de véspera do ISS Santos, gerada por PY/revisao-vespera.py (apagar depois da prova).
+REVISAO DE VESPERA/
