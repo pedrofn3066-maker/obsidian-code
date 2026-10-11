@@ -17,3 +17,6 @@ LTM ISS SANTOS/
 
 # conversas do plugin Copilot (mudam a cada mensagem)
 copilot/copilot-conversations/
+
+# sessões do Claudian (mudam a cada conversa)
+.claudian/sessions/
