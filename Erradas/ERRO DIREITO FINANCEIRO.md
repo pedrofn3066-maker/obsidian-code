@@ -17,6 +17,7 @@ tags:
 - Despesas com Pessoal (arts. 18 a 24 da LRF) — 3 erros no caderno C03 (26/09/2026): revisão geral anual como exceção à vedação de aumento acima de 95% do limite (art. 22, §ún., I) (#3728849), repartição do limite municipal de 60% da RCL — 6% Legislativo/54% Executivo — confundida com a repartição estadual (#2840119), e classificação da terceirização que substitui servidor como "Outras Despesas de Pessoal" (art. 18, §1º) (#1937057). Padrão: sabe o teto geral (60% para Municípios) mas erra o detalhe fino do capítulo — exceções ao limite, repartição por Poder/esfera e classificação contábil — revisar arts. 18 a 22 em [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] antes da próxima bateria de AFO.
 - Classificação por Natureza da Receita — 2 erros no caderno C04 AFO (01/10/2026): confundi dois eixos de classificação. Em #1803832 marquei "resultado financeiro do contribuinte" (imposto de renda, só uma espécie) quando a origem comum do tributo é o patrimônio particular; em #1109268 o enunciado fixava "categorias econômicas" e marquei "derivadas", que classifica pela origem. Regra: origem (originária × derivada) é um eixo; categoria econômica (corrente × de capital) é outro. Ver [[P1 - Direito Financeiro#Classificação por Natureza da Receita]].
 - Classificação da Despesa Orçamentária — 2 erros no caderno C04 AFO (01/10/2026): marquei "programa" para a ação com operações limitadas no tempo, que é o projeto (#2841918), e "investimento" para aquisição de imóveis, que na Lei 4.320 é inversão financeira (#2926854). A classificação programática (programa, atividade, projeto, operação especial) não está no cofre; a econômica está em [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]].
+- AFO / LRF — caderno C05 AFO Ninja ISS/Santos (11/10/2026), 7 erros, todos IBAM, e **três são reincidência** de pontos cegos acima: classificação da despesa orçamentária (#2841992, operação especial; marquei atividade), despesas com pessoal e os 95% do art. 22 (#1735976; marquei o art. 19, § 1º, I) e PPA × LDO × LOA (#3692336; marquei PPA onde era o projeto da LOA). O padrão comum é **o conteúdo certo no instrumento ou relatório errado**: dívida consolidada é do RGF, não do RREO (#2840130); reserva de contingência é do PLOA, com forma e montante na LDO; demonstrativo regionalizado acompanha o PLOA (art. 165, § 6º), não o PPA; transferência *voluntária*, não *compensatória* (#2926816). Os outros dois: liquidação, em que escolhi a **base** (§ 2º do art. 63) no lugar do que ela **apura** (§ 1º) (#3692299), e art. 167, I, da CF (#3160736). Pelo VINTEUM, LRF Bloco VII (16,0%) e Bloco VIII (13,5%) estão com domínio 0, os dois maiores pesos da matéria. Sobre a banca: o IBAM copia dispositivo da LRF e troca **uma palavra** (voluntária/compensatória, não computadas/computadas, 50%/95%); compare palavra a palavra antes de marcar.
 - 
 
 ---
@@ -90,6 +91,207 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 11/10
+
+> [!calendar]- 📅 11/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Analista de Controle Interno Pref. Cubatão, 2023, #2841992) — Classificação programática: operação especial
+> > A estrutura programática legalmente adotada no setor público brasileiro exige que todas as verbas orçamentárias, conhecidas como dotações orçamentárias, dispostas na Lei Orçamentária Anual, tenham uma função e subfunção de governo identificadas, bem como o programa de governo e respectivas ações governamentais. No caso das ações governamentais, aquelas em que as despesas não contribuem para a manutenção, expansão ou aperfeiçoamento das ações de governo, das quais não resulta um produto, e não geram contraprestação direta sob a forma de bens ou serviços, são classificados(as) como:
+> >
+> > (A) Despesas de capital.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Atividades.</mark> — atividade gera produto ou serviço de forma contínua
+> > (C) Projetos.
+> > (D) <mark style="background:#affad1">Operações Especiais.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A ação sem produto e sem contraprestação direta é a <mark style="background:#fff88f">operação especial</mark> (MCASP). A pista do enunciado é "não resulta um produto": atividade e projeto resultam.
+> > >
+> > > **(A)** despesa de capital é categoria econômica, não tipo de ação.
+> > > **(B)** <span class="g-cond">atividade</span>: operações <span class="g-prazo">contínuas e permanentes</span>, das quais resulta produto ou serviço.
+> > > **(C)** <span class="g-cond">projeto</span>: operações <span class="g-prazo">limitadas no tempo</span>, das quais resulta produto que expande ou aperfeiçoa a ação de governo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ação | Duração | Resulta produto ou serviço? | Exemplo (MCASP) |
+> > > | --- | --- | --- | --- |
+> > > | Atividade | contínua e permanente | sim | Fiscalização e Monitoramento das Operadoras de Planos e Seguros Privados de Assistência à Saúde |
+> > > | Projeto | limitada no tempo | sim | Implantação da rede nacional de bancos de leite humano |
+> > > | Operação especial | — | **não**, e sem contraprestação direta | (despesa que não mantém nem expande a ação de governo) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado descreve a operação especial pela negativa ("não resulta um produto", "não gera contraprestação"). Quem procura o "tipo comum de ação" cai em atividade. Reincidência: em 01/10 (C04 AFO) o erro foi trocar projeto por programa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]] — a classificação em atividade, projeto e operação especial **não está no cofre** (busquei "Operações Especiais" e "Atividade"; só achei a Atividade Financeira do Estado).
+> > > **Fonte:** comentário do TEC (#2841992), que cita o MCASP 10ª edição.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador IPC Arraial do Cabo, 2025, #3692299) — Liquidação da despesa (art. 63, Lei 4.320)
+> > O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos e documentos comprobatórios do respectivo crédito. Essa verificação tem por fim apurar:
+> >
+> > (A) a importância a ser calculada pelo fornecedor
+> > (B) a quem se deve pagar a importância, para extinguir o direito da Administração Pública
+> > (C) <mark style="background:#affad1">a origem e o objeto do que se deve pagar</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a entrega dos comprovantes do contrato para a substituição do material ou prestação efetiva do serviço</mark> — isso é a **base** da liquidação, não o que ela apura
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O **art. 63, § 1º** da Lei 4.320/1964 diz que a verificação tem por fim apurar <mark style="background:#fff88f">I – a origem e o objeto do que se deve pagar; II – a importância exata a pagar; III – a quem se deve pagar, para extinguir a obrigação</mark>. Os comprovantes de entrega do material ou de prestação do serviço aparecem no **§ 2º**, como a base da liquidação.
+> > >
+> > > **(A)** a importância é <span class="g-cond">exata</span> (apurada na liquidação), não "calculada pelo fornecedor".
+> > > **(B)** a lei fala em extinguir a <span class="g-comp">obrigação</span>, não "o direito da Administração".
+> > > **(D)** os comprovantes são o <span class="g-cond">fundamento</span> da liquidação (§ 2º, III), não o que ela apura (§ 1º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca mistura os dois parágrafos do art. 63: o **§ 1º** (o que se apura) e o **§ 2º** (em que se baseia). A alternativa errada (D) é verdadeira como base, mas não responde "tem por fim apurar".
+> >
+> > > [!quote]- 📜 Texto literal — art. 63, §§ 1º e 2º, Lei 4.320/1964 (comentário do TEC, MCASP 11ª ed.)
+> > > § 1º Essa verificação tem por fim apurar: I – a origem e o objeto do que se deve pagar; II – a importância exata a pagar; III – a quem se deve pagar a importância, para extinguir a obrigação.
+> > > § 2º A liquidação da despesa por fornecimentos feitos ou serviços prestados terá por base: I – o contrato, ajuste ou acordo respectivo; II – a nota de empenho; III – os comprovantes da entrega de material ou da prestação efetiva do serviço.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]] — a liquidação (arts. 62 e 63) já está no cofre, com origem e objeto, importância exata e credor (linha 841). Os comprovantes do § 2º estão no mesmo trecho.
+> > > **Fonte:** comentário do TEC (#3692299) · cofre `MATERIAS/P1 - Direito Financeiro.md:841`.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Procurador Pref. Itatiaia, 2019, #1735976) — Despesa com pessoal: limite, exclusões e vedações aos 95% (LRF, arts. 19 a 22)
+> > A despesa com pessoal ativo e inativo das entidades da Administração Pública Direta não poderá exceder os limites estabelecidos em lei complementar. Sobre os orçamentos e as finanças públicas definidos na Constituição Federal e na LC 101/2000, a seguinte alternativa apresenta uma afirmativa verdadeira:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a despesa total com pessoal, em cada período de apuração e em cada ente da Federação, não poderá exceder os percentuais da receita corrente líquida definidos na LC 101/2000, para os quais devem ser computadas as despesas de indenização por demissão</mark> — a indenização por demissão **não** é computada
+> > (B) <mark style="background:#affad1">se a despesa total com pessoal exceder a 95% do limite legal, é vedado ao Poder Público dar provimento de cargo público, realizar admissão ou contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança</mark>
+> > (C) o limite prudencial a que se refere a LC 101/2000 impõe a vedação de contratação de pessoal caso haja excedido em 50% do limite dessa despesa total
+> > (D) não se pode falar em nulidade do ato de que resulte aumento de despesa com pessoal expedido no prazo de 180 dias anteriores ao final do mandato do titular do respectivo Poder Público, se tal despesa tiver dotação orçamentária prévia e for suficiente para atender às projeções de despesa de pessoal e aos acréscimos dela decorrentes
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O **art. 22, parágrafo único**, da LRF veda ao Poder que passou de <span class="g-num">95%</span> do limite, entre outras coisas, o <mark style="background:#fff88f">provimento de cargo, admissão ou contratação de pessoal</mark>, ressalvada a reposição por aposentadoria ou falecimento nas áreas de educação, saúde e segurança (inciso IV).
+> > >
+> > > **(A)** o **art. 19, § 1º, I** manda <span class="g-cond">não computar</span> a indenização por demissão no limite. Foi a que marquei.
+> > > **(C)** o limite prudencial é de <span class="g-num">95%</span>, não 50%.
+> > > **(D)** o ato que aumenta a despesa com pessoal nos <span class="g-prazo">180 dias</span> finais do mandato é <span class="g-cond">nulo de pleno direito</span> (art. 21, II); a dotação prévia não salva.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada alternativa troca um dado da LRF: "devem ser computadas" (era **não** computadas), "50%" (era 95%) e "não se pode falar em nulidade" (era nulo). A certa (B) é a cópia do art. 22, parágrafo único, IV.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 19, § 1º, I; 21, II; 22, parágrafo único, I a V, LRF (comentário do TEC)
+> > > Art. 19, § 1º Na verificação do atendimento dos limites definidos neste artigo, não serão computadas as despesas: I - de indenização por demissão de servidores ou empregados;
+> > > Art. 21. É nulo de pleno direito: II - o ato de que resulte aumento da despesa com pessoal nos 180 (cento e oitenta) dias anteriores ao final do mandato do titular de Poder ou órgão referido no art. 20;
+> > > Art. 22, parágrafo único. Se a despesa total com pessoal exceder a 95% do limite, são vedados ao Poder ou órgão que houver incorrido no excesso: I - concessão de vantagem, aumento, reajuste ou adequação de remuneração a qualquer título [...]; II - criação de cargo, emprego ou função; III - alteração de estrutura de carreira que implique aumento de despesa; IV - provimento de cargo público, admissão ou contratação de pessoal a qualquer título, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança; V - contratação de hora extra [...].
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — o limite de 60%/50%, as exclusões do art. 19, § 1º, o art. 21 e os 95% do art. 22 já estão no cofre (linhas 1217 a 1240). Reincidência: em 26/09 (C03) já errei os 95% do art. 22, no ponto cego "Despesas com Pessoal".
+> > > **Fonte:** comentário do TEC (#1735976) · cofre `MATERIAS/P1 - Direito Financeiro.md:1217-1240`.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador CM Cabo Frio, 2024, #2840130) — RREO × RGF: o que não faz parte do RREO
+> > O balanço que não faz parte do Relatório Resumido da Execução Orçamentária denomina-se:
+> >
+> > (A) Despesas por Função e Subfunção
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Resultado Primário e Nominal</mark> — faz parte do RREO (art. 53, III)
+> > (C) <mark style="background:#affad1">Dívida Consolidada</mark>
+> > (D) Receita Corrente Líquida
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A <mark style="background:#fff88f">dívida consolidada</mark> é conteúdo do **RGF** (art. 55, I, b), não do RREO. Todas as outras são do RREO: despesas por função e subfunção (art. 52, II, c), resultados nominal e primário (art. 53, III) e apuração da RCL (art. 53, I).
+> > >
+> > > **(A)** <span class="g-comp">RREO</span>, art. 52, II, c.
+> > > **(B)** <span class="g-comp">RREO</span>, art. 53, III. Foi a que marquei.
+> > > **(D)** <span class="g-comp">RREO</span>, art. 53, I.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | RREO (arts. 52 e 53) | RGF (arts. 54 e 55) |
+> > > | --- | --- | --- |
+> > > | Periodicidade | bimestral | quadrimestral |
+> > > | Traz | receitas e despesas por categoria e função/subfunção; RCL; resultados nominal e primário | despesa total com pessoal; **dívidas consolidada e mobiliária** (art. 55, I) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comando é negativo ("não faz parte"). Quatro itens parecem de relatório fiscal; só um é do outro relatório. O erro foi marcar um item do RREO que soa como "resultado" e não lembrar que a dívida é do RGF.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 52, II; 53, I e III; 55, I, LRF (comentário do TEC)
+> > > Art. 52. O relatório [...] será publicado até trinta dias após o encerramento de cada bimestre e composto de: II - demonstrativos da execução das: a) receitas, por categoria econômica e fonte [...]; b) despesas, por categoria econômica e grupo de natureza da despesa [...]; c) despesas, por função e subfunção.
+> > > Art. 53. Acompanharão o Relatório Resumido demonstrativos relativos a: I - apuração da receita corrente líquida [...]; III - resultados nominal e primário;
+> > > Art. 55. O relatório conterá: I - comparativo com os limites de que trata esta Lei Complementar, dos seguintes montantes: a) despesa total com pessoal [...]; b) dívidas consolidada e mobiliária;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — a tabela RREO × RGF e o art. 53 estão no cofre (linhas 1407 a 1416).
+> > > **Fonte:** comentário do TEC (#2840130) · cofre `MATERIAS/P1 - Direito Financeiro.md:1407-1416`.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Contador IPC Arraial do Cabo, 2025, #3692336) — PLOA: reserva de contingência e demonstrativo regionalizado
+> > Os instrumentos de planejamento do nosso sistema orçamentário (PPA, LDO e LOA) juntos funcionam como engrenagens de uma máquina. Eles não podem ser elaborados de forma independente. A Lei de Responsabilidade Fiscal (LRF) exige que o Projeto de Lei Orçamentária Anual (PLOA) seja elaborado de forma compatível com o Plano Plurianual, com a Lei de Diretrizes Orçamentárias e com a própria LRF. Dessa forma, podemos afirmar que:
+> >
+> > (A) o projeto de Lei de Diretrizes Orçamentárias conterá reserva de contingência, cuja forma de utilização e montante serão definidos com base na receita corrente líquida
+> > (B) <mark style="background:#affad1">o Projeto de Lei Orçamentária conterá reserva de contingência, cuja forma de utilização e montante, definido com base na receita corrente líquida, serão estabelecidos na Lei de Diretrizes Orçamentárias</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o Plano Plurianual será acompanhado de demonstrativo regionalizado do efeito sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia</mark> — quem leva o demonstrativo é o **projeto de lei orçamentária**
+> > (D) o projeto de Lei de Diretrizes Orçamentárias deverá ser elaborado de forma compatível com o Plano Plurianual, com a Lei Orçamentária Anual e normas
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O **art. 5º, III**, da LRF diz que o projeto da LOA <mark style="background:#fff88f">conterá reserva de contingência</mark>, com forma de utilização e montante (base: RCL) <span class="g-comp">estabelecidos na LDO</span>, para passivos contingentes e outros riscos e eventos fiscais imprevistos.
+> > >
+> > > **(A)** troca o PLOA pela <span class="g-comp">LDO</span>: a LDO define a forma e o montante, mas a reserva consta do projeto da LOA.
+> > > **(C)** o demonstrativo regionalizado acompanha o <span class="g-comp">projeto de lei orçamentária</span> (CF, art. 165, § 6º), não o PPA.
+> > > **(D)** quem deve ser compatível com o PPA, a LDO e a LRF é o <span class="g-comp">PLOA</span>, não a LDO.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Três alternativas trocam o instrumento (LDO ou PPA no lugar do PLOA). A banca usa o mesmo conteúdo certo no instrumento errado, e a ordem PPA → LDO → LOA do enunciado induz a puxar o conteúdo para o primeiro.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, III, b, LRF; art. 165, § 6º, CF (comentário do TEC)
+> > > Art. 5º O projeto de lei orçamentária anual, elaborado de forma compatível com o plano plurianual, com a lei de diretrizes orçamentárias e com as normas desta Lei Complementar: III - conterá reserva de contingência, cuja forma de utilização e montante, definido com base na receita corrente líquida, serão estabelecidos na lei de diretrizes orçamentárias, destinada ao: b) atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.
+> > > Art. 165, § 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] — o art. 5º está no cofre (linha 1068). Reincidência: em 16/09 (C01) o ponto cego "PPA x LDO x LOA" já tinha 4 erros por trocar de instrumento.
+> > > **Fonte:** comentário do TEC (#3692336) · cofre `MATERIAS/P1 - Direito Financeiro.md:1068`.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Analista Previdenciário GUARUJÁPREV, 2023, #2926816) — LRF: transferência voluntária e receita de alienação de bens
+> > Conforme previsão da Lei Complementar n° 101/2000 (Lei de Responsabilidade Fiscal), é correto afirmar que:
+> >
+> > (A) o projeto da lei de diretrizes orçamentárias virá acompanhado do Anexo de Metas Fiscais que, dentre outros, trará as restrições orçamentárias necessárias aos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">transferência compensatória consiste na entrega de recursos correntes ou de capital a outro ente da Federação, a título de cooperação, auxílio ou assistência financeira.</mark> — o conceito é de transferência **voluntária**
+> > (C) as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento não integram a dívida pública consolidada.
+> > (D) <mark style="background:#affad1">é vedada a aplicação da receita de capital derivada da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A (D) copia o **art. 44** da LRF: <mark style="background:#fff88f">é vedada a aplicação da receita de capital da alienação de bens e direitos do patrimônio público em despesa corrente</mark>, <span class="g-cond">salvo</span> se destinada por lei aos regimes de previdência social, geral e próprio dos servidores. As outras trocam um dado:
+> > >
+> > > **(A)** o Anexo de Metas Fiscais traz a <span class="g-cond">avaliação da situação financeira e atuarial</span> dos regimes de previdência (art. 4º, § 2º, IV, a), não "as restrições orçamentárias".
+> > > **(B)** o conceito do art. 25 é de transferência <span class="g-cond">voluntária</span>, não "compensatória".
+> > > **(C)** as operações de crédito com prazo inferior a doze meses e receita no orçamento <span class="g-cond">também integram</span> a dívida consolidada (art. 29, § 3º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas são cópias de dispositivos da LRF com **uma palavra** trocada (compensatória por voluntária, "não integram" por "também integram", "restrições" por "avaliação"). Aqui a troca na (B) foi só o adjetivo; o resto do texto é literal do art. 25.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 25; 29, § 3º; 44; 4º, § 2º, IV, a, LRF (comentário do TEC)
+> > > Art. 25. Para efeito desta Lei Complementar, entende-se por transferência voluntária a entrega de recursos correntes ou de capital a outro ente da Federação, a título de cooperação, auxílio ou assistência financeira, que não decorra de determinação constitucional, legal ou os destinados ao Sistema Único de Saúde.
+> > > Art. 29, § 3º Também integram a dívida pública consolidada as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento.
+> > > Art. 44. É vedada a aplicação da receita de capital derivada da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos.
+> > > Art. 4º, § 2º O Anexo conterá, ainda: IV - avaliação da situação financeira e atuarial: a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — o art. 25 (transferências voluntárias, linhas 1284 a 1287) e o art. 44 (linha 1392) já estão no cofre.
+> > > **Fonte:** comentário do TEC (#2926816) · cofre `MATERIAS/P1 - Direito Financeiro.md:1284-1287`, `:1392`.
+>
+> > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Financeiro · IBAM (Analista Legislativo CM Paracatu, 2024, #3160736) — LOA na CF: vedação de iniciar programas ou projetos fora da LOA
+> > Acerca da Lei Orçamentária Anual (LOA), a Constituição da República estabelece o seguinte:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não poderá conter previsões de despesas para exercícios seguintes.</mark>
+> > (B) os recursos que, em decorrência de veto, emenda ou rejeição do projeto de LOA, ficarem sem despesas correspondentes não poderão ser utilizados.
+> > (C) as emendas individuais impositivas apresentadas ao projeto de LOA da União não poderão alocar recursos a municípios.
+> > (D) <mark style="background:#affad1">é vedado o início de programas ou projetos não incluídos na LOA.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A (D) é o **art. 167, I, da CF**: são vedados <mark style="background:#fff88f">o início de programas ou projetos não incluídos na lei orçamentária anual</mark>. O TEC não publicou comentário nesta questão; o gabarito vem do próprio gabarito do TEC e do texto do art. 167 que o cofre traz. Não confirmei por que a (A) está errada, porque não tenho fonte para isso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Vedações orçamentárias na CF 88]] — o art. 167, I, está no cofre (linha 482).
+> > > **Fonte:** gabarito do TEC (#3160736), sem comentário · cofre `MATERIAS/P1 - Direito Financeiro.md:482`.
 
 ### 01/10
 
