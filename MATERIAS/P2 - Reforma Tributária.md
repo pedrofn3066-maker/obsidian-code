@@ -1253,7 +1253,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 # BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)
 
 ## Modalidades de extinção dos débitos (arts. 27 e 28)
-- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.

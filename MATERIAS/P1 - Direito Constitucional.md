@@ -3104,6 +3104,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou com contraprestação/tarifa (§ 3º) — nem exonera o promitente comprador do imposto sobre o imóvel.
 - **Templos (b):** alcança as organizações assistenciais e beneficentes das próprias entidades religiosas desde a EC 132/2023.
 - **Subjetiva (c):** partidos políticos e suas fundações, entidades sindicais **dos trabalhadores** (não dos empregadores), instituições de educação e assistência social sem fins lucrativos — condicionada aos requisitos de lei (hoje, art. 14 do CTN: não distribuir patrimônio/renda, aplicar integralmente os recursos no País, manter escrituração regular).
+- **Só a finalidade essencial (§ 4º):** as imunidades das alíneas **"b" e "c"** (templos; partidos, sindicatos de trabalhadores, educação e assistência social) compreendem **somente** o patrimônio, a renda e os serviços **relacionados com as finalidades essenciais** da entidade. ⚠️ A alínea "a" (recíproca) tem regra própria nos §§ 2º e 3º; a banca troca "b" por "a" no § 4º.
 - **Objetiva/cultural (d/e):** livros, jornais, periódicos e o papel — o STF estendeu por interpretação ao **livro eletrônico e e-readers** (Súmula Vinculante 57) e a filmes/papéis fotográficos para publicação de jornais (Súmula 657); fonogramas/videofonogramas nacionais desde a EC 75/2013, exceto na etapa industrial de replicação de mídia óptica.
 
 > [!quote]- Texto literal: art. 151 e art. 152 (Planalto)
@@ -3137,10 +3138,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Mnemônico:** **II · IE · IR · IPI · IOF · ITR · IGF** (+ Imposto Seletivo, VIII). ⚠️ **IGF** (grandes fortunas) é o único imposto da União que a CF prevê mas que, até hoje, **nunca foi instituído** — depende de lei complementar que jamais foi editada.
 
 **Regime de cada um (§§ 1º a 4º):**
-- **§ 1º — exceção à legalidade estrita:** o Poder Executivo pode alterar **alíquotas** (nunca a base de cálculo) do **II, IE, IPI e IOF**, nos limites de lei — daí decorre também a exceção desses quatro à anterioridade.
+- **§ 1º — exceção à legalidade estrita:** o Poder Executivo pode alterar **alíquotas** (nunca a base de cálculo) do **II, IE, IPI e IOF**, nos limites de lei. ⚠️ A exceção à anterioridade é regra à parte (art. 150, § 1º) e não é igual para os quatro: II, IE e IOF fogem das duas anterioridades; o IPI foge só da anual e respeita os 90 dias.
 - **§ 2º — IR:** informado pelos critérios da **generalidade** (todos os contribuintes), **universalidade** (todas as rendas) e **progressividade** (alíquotas maiores para rendas maiores).
-- **§ 3º — IPI:** **seletivo** (obrigatoriamente, "será" — diferente do ICMS, que é facultativo), **não cumulativo** e imune nas exportações.
+- **§ 3º — IPI:** **seletivo** (obrigatoriamente, "será" — diferente do ICMS, que é facultativo), **não cumulativo**, não incide sobre produtos industrializados destinados ao exterior e tem **impacto reduzido sobre a aquisição de bens de capital** pelo contribuinte, na forma da lei (§ 3º, IV).
 - **§ 4º — ITR:** progressivo para desestimular propriedade improdutiva; imune a pequena gleba rural explorada pelo proprietário que não possua outro imóvel; pode ser fiscalizado e cobrado pelos Municípios que optarem (na forma da lei), sem redução do imposto — hipótese em que a **totalidade** da arrecadação fica com o Município (art. 158, II).
+- **§ 5º — Ouro:** quando definido em lei como **ativo financeiro ou instrumento cambial**, sujeita-se **exclusivamente ao IOF** (inciso V), devido na operação de origem; alíquota mínima de **1%**; a arrecadação é repartida 30% para o Estado/DF/Território de origem e 70% para o Município de origem.
 - **§ 6º — Imposto Seletivo (EC 132/2023):** não incide sobre exportações, energia elétrica nem telecomunicações; incide uma única vez; não integra a própria base, mas integra a de outros tributos (ICMS, ISS, IBS, CBS); alíquota máxima de 1% do valor de mercado na extração.
 
 > [!quote]- Texto literal: art. 154 (Planalto)
@@ -3217,7 +3219,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 **ITBI (II):** fato gerador é a transmissão **inter vivos**, **onerosa**, de bem imóvel ou direito real sobre imóvel (exceto os de garantia, como hipoteca); **não incide** sobre a transmissão de bens incorporados ao patrimônio de PJ em realização de capital, nem sobre fusão/incorporação/cisão/extinção — **salvo** se a atividade preponderante do adquirente for compra e venda desses bens, locação ou arrendamento mercantil (§ 2º, I — a chamada imunidade condicionada à atividade). Sujeito ativo: **Município da situação do bem** (§ 2º, II) — mesmo que o negócio jurídico tenha sido celebrado em outro lugar.
 
-**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
+**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I), **exclui da incidência as exportações de serviços para o exterior** (§ 3º, II — ⚠️ aqui a exclusão não é imunidade direta da CF, como no ICMS e no IPI: a CF delega à LC) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - IPTU (§ 1º, III): a base de cálculo pode ser atualizada pelo Poder Executivo, conforme critérios de lei municipal.
@@ -3255,7 +3257,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > | **União** | IR retido na fonte pago por Estados/Municípios (art. 157, I / 158, I) | Estado ou Município que pagou | 100% (não é bem "repartição", é receita própria de quem retém) |
 > | **União** | ITR (art. 158, II) | Município da situação do imóvel | 50% (ou 100% se o Município fiscalizar e cobrar por opção, art. 153, § 4º, III) |
 > | **União** | IR + IPI + Imposto Seletivo (art. 159, I) | FPE (Fundo de Participação dos Estados/DF) + FPM (Fundo de Participação dos Municípios) + Regiões N/NE/CO | 50% do total: 21,5% FPE · 22,5% FPM · 3% programas regionais · 1% FPM (dezembro) · 1% FPM (julho) · 1% FPM (setembro) |
-> | **União** | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10% |
+> | **União** | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10% — ⚠️ **limite de 20%** do montante por unidade federada; o excedente é distribuído entre os demais, mantido o critério de partilha (art. 159, § 2º) |
 > | **União** | CIDE-combustíveis (art. 159, III) | Estados/DF | 29% |
 > | **União** | Fundo Nacional de Desenvolvimento Regional — FNDR (art. 159-A, EC 132/2023) | Estados/DF | por coeficiente: 30% população + 70% coeficiente do FPE (calculado pelo **TCU**) |
 > | **Estado** | ICMS (art. 158, IV, "a") | Municípios do Estado | 25% — desses, no mínimo 65% por valor adicionado fiscal (VAF) e até 35% por lei estadual (com piso de 10 p.p. para indicadores de aprendizagem) |

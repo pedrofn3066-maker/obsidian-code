@@ -55,6 +55,162 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Contabilidade Geral · Treino de livros contábeis (item ilustrativo, sem lastro de prova) — Razão × Diário: atributos trocados
+> > (C/E) O Livro Razão tem como unidade de registro o lançamento, é principal e cronológico, e requer registro e autenticação, ao passo que o Diário os dispensa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado. O Razão registra por **conta**, é **sistemático** e **dispensa** registro e autenticação. O Diário registra por **lançamento**, é **cronológico** e **requer** registro e autenticação.
+> >
+> > > [!warning] Pegadinha
+> > > O item pôs todos os atributos do Diário no Razão e inverteu a autenticação. A troca entre Razão e Diário é a pegadinha clássica do tópico.
+> >
+> > > [!quote]- Texto literal
+> > > Nota P2: Razão — unidade de registro **conta** contábil; registro e autenticação **DISPENSA**; principal, **sistemático**. Diário — unidade **lançamento**; registro e autenticação **REQUER**; principal, **cronológico**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Escrituração, partidas dobradas, fatos contábeis]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]]). Fonte: nota P2:226–234; só a nota, não conferi o PDF-fonte desta tabela. Item do /aula, inventado: o lastro é o quadro, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de escrituração (item ilustrativo, sem lastro de prova) — Lei 6.404, art. 177, §2º: lei tributária só em livros auxiliares
+> > (C/E) Segundo a Lei 6.404, a companhia deve observar, na própria escrituração mercantil, as disposições da lei tributária que prescrevam métodos contábeis diferentes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado. As disposições da lei tributária ou de legislação especial que prescrevam métodos contábeis diferentes são observadas **exclusivamente em livros ou registros auxiliares**, sem modificar a escrituração mercantil nem as demonstrações da Lei 6.404.
+> >
+> > > [!warning] Pegadinha
+> > > Troca de "exclusivamente em livros ou registros auxiliares" por "na própria escrituração mercantil". A nota do cofre **omite** esse parágrafo.
+> >
+> > > [!quote]- Texto literal
+> > > "Art. 177, § 2º A companhia observará exclusivamente em livros ou registros auxiliares, sem qualquer modificação da escrituração mercantil e das demonstrações reguladas nesta Lei, as disposições da lei tributária, ou de legislação especial sobre a atividade que constitui seu objeto, que prescrevam, conduzam ou incentivem a utilização de métodos ou critérios contábeis diferentes [...]" (redação da Lei 11.941/2009)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Escrituração, partidas dobradas, fatos contábeis]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]]). O §2º não está na nota. Fonte: `pdf-md/Lei 6.404compilada.md`, linhas 1928–1934. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de livros contábeis (item ilustrativo, sem lastro de prova) — Razão × Diário: unidade de registro (lacuna)
+> > (Lacuna) O Livro ______ tem como unidade de registro a **conta** contábil, enquanto o Livro ______ tem como unidade de registro o **lançamento**.
+> >
+> > **Marquei:** 🟥 Diário / Razão · **Gabarito:** 🟩 Razão / Diário
+> >
+> > > [!success] Resposta
+> > > Razão = **conta** (sistemático, dispensa registro e autenticação, traz o saldo). Diário = **lançamento** (cronológico, requer registro e autenticação).
+> >
+> > > [!warning] Pegadinha
+> > > Segunda vez no mesmo dia que as colunas Razão × Diário saem trocadas (ver a entrada anterior). Gancho: o Diário conta o dia a dia, lançamento por lançamento; o Razão junta tudo por conta e mostra o saldo.
+> >
+> > > [!quote]- Texto literal
+> > > Nota P2: "Unidade de registro: Razão — **conta** contábil; Diário — **lançamento**."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Escrituração, partidas dobradas, fatos contábeis]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]]). Fonte: nota P2:230; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é o quadro, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de balancete (item ilustrativo, sem lastro de prova) — o que o balancete não detecta (lacuna)
+> > (Lacuna) O balancete não detecta omissão de registro, erro de ______ e registros em ______.
+> >
+> > **Marquei:** 🟥 lançamento / conta errada · **Gabarito:** 🟩 título / duplicidade
+> >
+> > > [!success] Resposta
+> > > Erro de **título** (conta errada, valor certo) e registros em **duplicidade**. Os três preservam débito = crédito, a única coisa que o balancete testa.
+> >
+> > > [!warning] Pegadinha
+> > > "Conta errada" é a explicação de erro de título, não um termo separado, e a duplicidade ficou de fora. Em lacuna vale o termo exato.
+> >
+> > > [!quote]- Texto literal
+> > > Nota P2: "omissão de registro; erro de título (conta errada, valor certo — os totais continuam batendo); registros em duplicidade."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Balancete de verificação]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]]). Fonte: nota P2:247–252 (cobrado em IBAM Guarulhos Q133). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DVA × DRE: riqueza gerada e sua distribuição
+> > (Múltipla escolha) A demonstração que evidencia, de forma direta, a riqueza gerada pela entidade e a sua distribuição entre pessoal, governo, financiadores e sócios é: (A) Balanço Patrimonial; (B) DRE; (C) DMPL; (D) DFC; (E) DVA.
+> >
+> > **Marquei:** 🟥 B (DRE) · **Gabarito:** 🟩 E (DVA)
+> >
+> > > [!success] Resposta
+> > > DVA: mostra a **riqueza gerada** e como é distribuída (pessoal, governo, terceiros, sócios). A DRE mostra o resultado do período (receitas, despesas, lucro).
+> >
+> > > [!warning] Pegadinha
+> > > Pergunta de **distribuição de riqueza** é DVA, não DRE. Perto da troca DVA × DMPL do erro de 30/09 ("distribuição" aparece nas duas), agora com a DRE como isca.
+> >
+> > > [!quote]- Texto da nota
+> > > P1: "DVA — **riqueza gerada** e como é distribuída (pessoal, governo, terceiros, sócios). Não confundir com DMPL." "DMPL — todas as movimentações das contas do PL; é onde se vê o destino do lucro."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Qual demonstração responde a pergunta]]. Fonte: nota P1:150–157; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DRA somente na DMPL é vedado
+> > (C/E) A DRA pode estar contida na DMPL, sendo permitido apresentá-la somente na DMPL.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado. A DRA pode estar contida na DMPL, mas apresentá-la **somente** na DMPL é **vedado**: precisa aparecer separada também.
+> >
+> > > [!warning] Pegadinha
+> > > Primeira metade certa ("pode estar contida"), segunda trocada ("permitido"). O advérbio **somente** decide.
+> >
+> > > [!quote]- Texto da nota
+> > > P1:198: "DRE e DRA são apresentadas **separadamente**. A DRA pode estar contida na DMPL, mas apresentá-la **somente** na DMPL é vedado." P2:2782: igual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DRA]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]). Fonte: nota P1:198 e P2:2782; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DVA × DMPL: item literal marcado como Errado
+> > (C/E) A DVA mostra como a riqueza gerada é repartida entre pessoal, governo, terceiros e sócios, enquanto a DMPL mostra a destinação do lucro.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Certo. DVA = riqueza gerada e sua distribuição (pessoal, governo, terceiros, sócios). DMPL = movimentações do PL, onde se vê o destino do lucro. O item é cópia fiel da nota.
+> >
+> > > [!warning] Pegadinha
+> > > Aqui não havia troca. Depois de errar itens com detalhe trocado, desconfiei de uma frase limpa. Item que separa DVA de DMPL com as definições certas é Certo.
+> >
+> > > [!quote]- Texto da nota
+> > > P1:157 e 159: "DVA — riqueza gerada e como é distribuída (pessoal, governo, terceiros, sócios)." "DVA distribui valor adicionado entre quem contribuiu para gerá-lo; DMPL mostra a destinação do lucro."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Qual demonstração responde a pergunta]]. Fonte: nota P1:150–159; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de DFC (item ilustrativo, sem lastro de prova) — equivalente de caixa: prazo conta da aquisição, não do balanço
+> > (Múltipla escolha, assinale a INCORRETA) Sobre equivalentes de caixa: (B) Um investimento normalmente se qualifica como equivalente de caixa quando tem vencimento de curto prazo, por exemplo, três meses ou menos a contar da data do balanço. [...] (D) Ações preferenciais resgatáveis com prazo curto definido de resgate podem se qualificar como equivalentes de caixa.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > A B está incorreta: o prazo de três meses ou menos conta **a partir da data de aquisição**, não da data do balanço. A D está certa: é a exceção à regra de que instrumentos patrimoniais não se qualificam.
+> >
+> > > [!warning] Pegadinha
+> > > O prazo (três meses) estava certo; o que foi trocado foi o **marco da contagem**. Marquei a alternativa que parecia estranha (a exceção das preferenciais) em vez de conferir o marco do prazo.
+> >
+> > > [!quote]- Texto da nota
+> > > P2:2845: "um investimento normalmente se qualifica como equivalente de caixa somente quando tem vencimento de curto prazo, por exemplo, três meses ou menos, a contar da data de aquisição." P2:2847: "Instrumentos patrimoniais em regra NÃO se qualificam como equivalentes de caixa — exceto quando substancialmente equivalentes a caixa, como ações preferenciais resgatáveis com prazo curto definido de resgate."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]]. Fonte: nota P2:2845–2847 (cobrado em IBAM São Vicente Q28); não achei o CPC 03 original. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Contabilidade Geral · Treino de DFC (item ilustrativo, sem lastro de prova) — FCF: dividendo pago, não declarado
+> > (Lacuna) Aumento de capital em dinheiro de R$ 30.000; aumento de capital por incorporação de reservas de R$ 10.000; empréstimos obtidos de R$ 80.000; dividendos declarados de R$ 50.000, dos quais R$ 20.000 foram pagos no ano. Classificação principal da DFC. O caixa das atividades de financiamento é de R$ ______.
+> >
+> > **Marquei:** 🟥 R$ 60.000 · **Gabarito:** 🟩 R$ 90.000
+> >
+> > > [!success] Resposta
+> > > 30.000 (capital em dinheiro) + 80.000 (empréstimos) − 20.000 (dividendos **pagos**) = **90.000**. A incorporação de reservas não é caixa e o dividendo declarado e não pago não entra.
+> >
+> > > [!warning] Pegadinha
+> > > Usei o dividendo declarado (50.000) no lugar do pago (20.000): 30.000 + 80.000 − 50.000 = 60.000. O enunciado traz "declarados" e "pagos"; decide a palavra **pagos**. Mesma armadilha da FCC SEFAZ-CE Q47.
+> >
+> > > [!quote]- Texto da nota
+> > > P2:2892: "Só entra no FCF o dividendo/JCP efetivamente pago — é fluxo de caixa. Dividendo apenas provisionado para pagamento futuro não aparece na DFC do período." P2:2887: "(+) integralização de Capital Social em dinheiro".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] ([[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q47]]). Fonte: nota P2:2885–2892. Item do /aula, inventado: números ilustrativos, o lastro é a nota.
+
 ### 09/10
 
 > [!calendar]- 📅 09/10/2026 (5 dúvidas · clique para expandir)

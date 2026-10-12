@@ -79,6 +79,128 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — Decreto 6.022/2007: usuários × quem entrega os livros
+> > (Múltipla escolha, assinale a INCORRETA) Sobre os usuários do SPED: (D) Os microempresários e as empresas de pequeno porte, que apresentam seus livros ao sistema. [...] (E) Todos os usuários estabelecem, no âmbito de suas competências, a obrigatoriedade, a periodicidade e os prazos de apresentação dos livros e documentos.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta
+> > > A D é a incorreta: microempresários e empresas de pequeno porte **entregam** os livros, mas não são usuários do SPED. A lista de usuários é fechada: Receita Federal; administrações tributárias de Estados, DF e Municípios (mediante convênio); órgãos federais com atribuição de regulação, normatização, controle e fiscalização. A E é cópia fiel da nota.
+> >
+> > > [!warning] Pegadinha
+> > > Troca de **quem usa** por **quem entrega**. Desconfiei da alternativa literal (E) e deixei passar a trocada (D), o mesmo ponto do erro de 27/09 (microempresário como usuário).
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1238: "Usuários do SPED: (deverão estabelecer, no âmbito de suas competências, a obrigatoriedade, periodicidade e prazos de apresentação dos livros e documentos)". 1239–1241: Secretaria da Receita Federal; administrações tributárias de Estados, DF e Municípios, mediante convênio; órgãos e entidades da administração pública federal direta e indireta com atribuição legal de regulação, normatização, controle e fiscalização.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]]. Fonte: nota P1 Auditoria:1236–1244; não achei o texto original do Decreto. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — Decreto 6.022/2007: órgãos usuários são da administração federal (lacuna)
+> > (Lacuna) Os órgãos e entidades da administração pública ______ direta e indireta que são usuários do SPED são os que têm atribuição legal de regulação, normatização, controle e ______ dos empresários e das pessoas jurídicas.
+> >
+> > **Marquei:** 🟥 da administração / fiscalização (1ª lacuna errada) · **Gabarito:** 🟩 federal / fiscalização
+> >
+> > > [!success] Resposta
+> > > Órgãos e entidades da administração pública **federal** direta e indireta, com atribuição legal de regulação, normatização, controle e fiscalização. Estados, DF e Municípios entram como usuários só pelas administrações tributárias, mediante convênio com a Receita Federal.
+> >
+> > > [!warning] Pegadinha
+> > > O adjetivo que delimita os órgãos usuários é **federal**. A banca pode trocar por "estadual" ou "municipal". Em lacuna vale o termo exato.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1241: "Órgãos e entidades da administração pública federal direta e indireta que tenham atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas, inclusive imunes ou isentas."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]]. Fonte: nota P1 Auditoria:1239–1241; não achei o texto original do Decreto. Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — ECD × ECF: IRPJ/CSLL e DIPJ (lacuna)
+> > (Lacuna) A ______ tem por objetivo a apuração do IRPJ e da CSLL e substituiu a antiga DIPJ; já a ______ substitui os livros contábeis em papel, como o Diário e o Razão.
+> >
+> > **Marquei:** 🟥 EFD-Contribuições / EFD-Reinf · **Gabarito:** 🟩 ECF / ECD
+> >
+> > > [!success] Resposta
+> > > ECF = apuração do IRPJ e da CSLL (substituiu a DIPJ). ECD = livros contábeis digitais (Diário, Razão).
+> >
+> > > [!warning] Pegadinha
+> > > As siglas "E__" se parecem; a letra do meio diz o assunto: C de contábil (ECD), F de fiscal sobre o lucro (ECF). Troquei por EFD, que é de mercadoria e contribuições.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1265–1269: ECD = "Livro Diário, Livro Razão e auxiliares, Balancetes/Balanços — substitui os livros contábeis em papel". ECF = "Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ". EFD-Contribuições = PIS/PASEP e COFINS. EFD-Reinf = retenções na fonte e informações não previstas no eSocial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1265–1269 (cobrado em IBAM Guarulhos Q33); não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — CT-e × MDF-e
+> > (Múltipla escolha, assinale a INCORRETA) [...] (D) A NFC-e (modelo 65) substitui o cupom fiscal no varejo. (E) O MDF-e documenta a prestação de serviço de transporte.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > A E é a incorreta: o MDF-e vincula os documentos fiscais transportados em um mesmo veículo; quem documenta a prestação de serviço de transporte é o CT-e. A D está certa.
+> >
+> > > [!warning] Pegadinha
+> > > Troca entre dois documentos do transporte (CT-e × MDF-e). Marquei a alternativa certa.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1271–1273: CT-e = "Documenta a prestação de serviço de transporte". MDF-e = "Vincula os documentos fiscais transportados em um mesmo veículo". NFC-e (modelo 65) = "Substitui o cupom fiscal no varejo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1271–1273; não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — dispensas da ECD: item literal marcado como Errado
+> > (C/E) Segundo a IN RFB nº 2.003/2021, as optantes pelo Simples Nacional e os órgãos públicos estão dispensados da ECD.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Certo. O art. 3º, §1º dispensa, entre outras, as optantes pelo Simples Nacional e os órgãos públicos.
+> >
+> > > [!warning] Pegadinha
+> > > Não havia troca: item limpo e correto. Desconfiei de cópia fiel pela segunda vez na sessão.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1591–1593: Dispensadas (art. 3º, §1º): "Optantes pelo Simples Nacional"; "Órgãos públicos".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1588–1597 (heading 4, ECD e ECF); não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — ECD × ECF (C/E)
+> > (C/E) A ECD corresponde à apuração do IRPJ e da CSLL e substituiu a antiga DIPJ.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado. É a ECF que apura o IRPJ e a CSLL e substituiu a DIPJ. A ECD é o livro contábil digital (Diário, Razão, balancetes e balanços).
+> >
+> > > [!warning] Pegadinha
+> > > Segunda vez no mesmo dia que troquei ECD por ECF. Macete: ECD = livros do contador; ECF = imposto sobre o lucro.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1265–1269: ECD = "Livro Diário, Livro Razão e auxiliares, Balancetes/Balanços — substitui os livros contábeis em papel". ECF = "Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ". EFD-Contribuições = PIS/PASEP e COFINS. EFD-Reinf = retenções na fonte e informações não previstas no eSocial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1265–1266; não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — EFD-Contribuições × EFD-Reinf (lacuna)
+> > (Lacuna) A ______ escritura a apuração do PIS/PASEP e da COFINS, enquanto a EFD-______ trata das retenções na fonte e de informações fiscais não previstas no eSocial.
+> >
+> > **Marquei:** 🟥 ECD / não sei · **Gabarito:** 🟩 EFD-Contribuições / Reinf
+> >
+> > > [!success] Resposta
+> > > EFD-Contribuições escritura PIS/PASEP e COFINS. EFD-Reinf trata das retenções na fonte e de informações não previstas no eSocial.
+> >
+> > > [!warning] Pegadinha
+> > > Não ligo ainda a sigla ao assunto nas duas EFD. Colocar ECD aqui mistura de novo a família.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1265–1269: ECD = "Livro Diário, Livro Razão e auxiliares, Balancetes/Balanços — substitui os livros contábeis em papel". ECF = "Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ". EFD-Contribuições = PIS/PASEP e COFINS. EFD-Reinf = retenções na fonte e informações não previstas no eSocial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1268–1269; não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+
 ### 08/10
 
 > [!calendar]- 📅 08/10/2026 (6 dúvidas · clique para expandir)

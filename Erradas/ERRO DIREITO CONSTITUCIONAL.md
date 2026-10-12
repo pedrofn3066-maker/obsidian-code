@@ -77,6 +77,119 @@ _[...]_
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Direito Constitucional · Treino de Impostos dos Estados (item ilustrativo, sem lastro de prova) — ICMS: quórum do Senado para alíquota máxima × mínima (art. 155, § 2º, V)
+> > Julgue (C/E): O Senado Federal pode fixar alíquotas máximas do ICMS nas operações internas para resolver conflito específico entre Estados, por resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > É faculdade do Senado fixar alíquotas <span class="g-comp">máximas</span> nas operações internas "para resolver conflito específico que envolva interesse de Estados", mediante resolução de iniciativa da <span class="g-num">maioria absoluta</span> e aprovada por <span class="g-num">dois terços</span>. As alíquotas <span class="g-comp">mínimas</span> têm quórum menor: iniciativa de <span class="g-num">um terço</span>, aprovação por maioria absoluta.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o quórum da máxima pelo da mínima (ou o inverso). Regra de bolso: a **máxima** limita o Estado e é mais difícil (maioria absoluta + 2/3); a **mínima** é mais fácil (1/3 + maioria absoluta). Para as alíquotas interestaduais e de exportação, a resolução é obrigatória, de iniciativa do Presidente ou de 1/3 dos Senadores, aprovada por maioria absoluta.
+> >
+> > > [!quote]- 📜 Texto literal — art. 155, § 2º, V, CF (PDF)
+> > > V – é facultado ao Senado Federal: a) estabelecer alíquotas <mark style="background:#fff88f">mínimas</mark> nas operações internas, mediante resolução de iniciativa de <mark style="background:#fff88f">um terço</mark> e aprovada pela <mark style="background:#fff88f">maioria absoluta</mark> de seus membros; b) fixar alíquotas <mark style="background:#fff88f">máximas</mark> nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da <mark style="background:#fff88f">maioria absoluta</mark> e aprovada por <mark style="background:#fff88f">dois terços</mark> de seus membros;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]] — a nota traz os dois quóruns no tópico "Resolução do Senado" do ICMS; o erro foi de memória, não de lacuna.
+> > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3812` e `:3814`.
+>
+> > [!question]- 12/10 · Direito Constitucional · Treino de Impostos dos Municípios (item ilustrativo, sem lastro de prova) — ISS: exportação de serviços é excluída por lei complementar (art. 156, § 3º, II)
+> > Julgue (C/E): A lei complementar pode excluir da incidência do ISS as exportações de serviços para o exterior.
+> >
+> > **Marquei:** 🟥 E (achei que exportação era imunidade direta da CF) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O art. 156, § 3º, II, diz que <span class="g-comp">cabe à lei complementar</span> <span class="g-cond">excluir da incidência do ISS as exportações de serviços para o exterior</span>. A CF imuniza a exportação diretamente no ICMS, IPI e contribuições, mas no ISS ela delega à LC.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar "exportação é imune" de ICMS/IPI para o ISS. Aqui a exclusão não é imunidade direta da CF: depende de lei complementar. A nota do heading traz só os incisos I e III do § 3º e omite o II.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156, § 3º, CF (PDF)
+> > > § 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: I – fixar as suas alíquotas máximas e mínimas; II – <mark style="background:#fff88f">excluir da sua incidência exportações de serviços para o exterior</mark>; III – regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]] — a nota cita o § 3º, I e III e, desde 12/10, também o inciso II (omissão da nota corrigida a pedido do Pedro).
+> > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3948`.
+>
+> > [!question]- 12/10 · Direito Constitucional · Treino de Repartição das Receitas (item ilustrativo, sem lastro de prova) — limite de 20% por unidade no repasse do IPI por exportações (art. 159, § 2º)
+> > Julgue (C/E): No repasse aos Estados do IPI proporcional às exportações de produtos industrializados, nenhum Estado pode receber mais de vinte por cento do total; o excedente é distribuído entre os demais.
+> >
+> > **Marquei:** 🟥 E (não lembrava dessa limitação) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O § 2º do art. 159 limita a <span class="g-num">vinte por cento</span> a parcela destinada a uma unidade federada do montante do inciso II (IPI e Imposto Seletivo, proporcional às exportações). O <span class="g-comp">excedente</span> é distribuído entre os demais, mantido o critério de partilha.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O limite é **por unidade** (20% do montante), e o excedente não volta para a União: vai para os outros participantes. A nota do cofre não traz esse parágrafo, então a lacuna era do material, não só de memória.
+> >
+> > > [!quote]- 📜 Texto literal — art. 159, II e § 2º, CF (PDF)
+> > > II – do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, <mark style="background:#fff88f">10% (dez por cento)</mark> aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados;
+> > > § 2º A nenhuma unidade federada poderá ser destinada parcela superior a <mark style="background:#fff88f">vinte por cento</mark> do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] — a tabela traz os 10% do art. 159, II e, desde 12/10, também o limite de 20% do § 2º (omissão da nota corrigida a pedido do Pedro).
+> > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:4216` (inciso II) e `:4222` (§ 2º).
+>
+> > [!question]- 12/10 · Direito Constitucional · Treino de Princípios Gerais (item ilustrativo, sem lastro de prova) — capacidade contributiva alcança todos os impostos, não só os pessoais
+> > Julgue (C/E): Para o STF, o princípio da capacidade contributiva só se aplica aos impostos de caráter pessoal. Nos impostos reais, como o ITCMD, ele não vale.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O RE 562.045 fixou que <span class="g-comp">todos os impostos</span>, e não só os pessoais, se sujeitam à capacidade contributiva, inclusive os reais (ex.: ITCMD progressivo), ainda que de forma mitigada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O § 1º diz "<span class="g-cond">sempre que possível</span>, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica". A leitura literal sugere limitar o princípio aos pessoais, mas o STF o estendeu a todos. A IBAM São Vicente Q35 cobrou exatamente isso (a certa fala em capacidade contributiva "mesmo que mitigada em impostos reais"; a errada restringe aos "impostos de caráter real").
+> >
+> > > [!quote]- 📜 Texto literal — art. 145, § 1º, CF (PDF)
+> > > § 1º <mark style="background:#fff88f">Sempre que possível</mark>, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]] — o RE 562.045 está no parágrafo "Capacidade contributiva (§ 1º)" do heading.
+> > > **Fonte:** o dispositivo é o art. 145, § 1º (PDF-md `CF88_EC139_livro.atualizada.md:3512`); a extensão a todos os impostos é jurisprudência do STF, lastro na nota `MATERIAS/P1 - Direito Constitucional.md:3008`. Item inventado pelo /aula.
+>
+> > [!question]- 12/10 · Direito Constitucional · Treino de Limitações do Poder de Tributar (item ilustrativo, sem lastro de prova) — imunidade recíproca de autarquia que cobra tarifa
+> > Julgue (C/E): Uma autarquia federal presta um serviço público e cobra preço (tarifa) dos usuários. Como autarquia, ela tem imunidade recíproca sobre a renda dessa cobrança.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A imunidade recíproca se estende às autarquias só quanto a patrimônio, renda e serviços <span class="g-cond">vinculados às finalidades essenciais</span> (§ 2º). Mas ela <span class="g-cond">não se aplica</span> ao que tiver <span class="g-cond">contraprestação ou pagamento de preços ou tarifas pelo usuário</span>, nem à atividade econômica regida por normas de empreendimentos privados (§ 3º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Regra geral sem a exceção: "autarquia = imune". Ser autarquia não basta; cobrar tarifa do usuário tira a imunidade sobre essa renda. O § 3º também diz que a imunidade não exonera o promitente comprador do imposto sobre o imóvel.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, §§ 2º e 3º, CF (PDF)
+> > > § 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
+> > > § 3º As vedações do inciso VI, "a", e do parágrafo anterior <mark style="background:#fff88f">não se aplicam</mark> ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja <mark style="background:#fff88f">contraprestação ou pagamento de preços ou tarifas pelo usuário</mark>, nem exoneram o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — a nota já traz a exceção na lista "Recíproca (a)". Atenção ao § 3º ao ler item com "autarquia".
+> > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3661` e `:3663` (p. 90).
+>
+> > [!question]- 12/10 · Direito Constitucional · Treino de Limitações do Poder de Tributar (item ilustrativo, sem lastro de prova) — art. 150, § 4º: alíneas "b" e "c" (não "a")
+> > Julgue (C/E): As vedações do art. 150, VI, alíneas "a" e "c", compreendem somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O § 4º fala das alíneas <span class="g-comp">"b" e "c"</span> (templos e entidades religiosas; partidos, sindicatos de trabalhadores, educação e assistência social). A alínea "a" (imunidade recíproca) tem regra própria nos §§ 2º e 3º.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item com cara de cópia da lei, com **uma letra trocada** ("b" por "a"). O valor trocado existe em outro dispositivo do mesmo artigo, e por isso passa por verdadeiro. A nota do cofre não traz o § 4º.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, § 4º, CF (PDF)
+> > > § 4º As vedações expressas no inciso VI, <mark style="background:#fff88f">alíneas "b" e "c"</mark>, compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — o § 4º entrou neste heading em 12/10 (omissão da nota corrigida a pedido do Pedro).
+> > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3665` (p. 90).
+
 ### 09/10
 
 > [!calendar]- 📅 09/10/2026 (2 dúvidas · clique para expandir)

@@ -92,6 +92,131 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — empresa estatal dependente: aumento de participação acionária fica de fora
+> > (C/E) Empresa estatal dependente é a empresa controlada que receba do ente controlador recursos financeiros para pagamento de despesas com pessoal, de custeio em geral ou de capital, incluídos, no último caso, os provenientes de aumento de participação acionária.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E (no lote seguinte, com outra redação, acertei)
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O art. 2º, III **exclui** do requisito de capital os recursos vindos de aumento de participação acionária. Aporte de sócio não é repasse para gasto, então não torna a controlada dependente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocam <span class="g-cond">excluídos</span> por <span class="g-cond">incluídos</span> num texto que soa natural. Mesmo tema do erro de 26/09 (controlada × dependente).
+> >
+> > > [!quote]- Texto literal: LC 101, art. 2º, III
+> > > III - empresa estatal dependente: empresa controlada que receba do ente controlador recursos financeiros para pagamento de despesas com pessoal ou de custeio em geral ou de capital, <span class="g-cond">excluídos, no último caso, aqueles provenientes de aumento de participação acionária</span>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 1 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar estatal dependente × controlada (LRF, art. 2º, II e III) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — Anexo de Metas Fiscais: +2 exercícios, mas +3 só para a União
+> > (1) (C/E) O Anexo de Metas Fiscais estabelece metas para o exercício a que se referirem e para os três seguintes. (2) (C/E) No caso da União, o Anexo conterá também as metas anuais para o exercício e para os 3 seguintes.
+> >
+> > **Marquei:** 🟥 C no primeiro (gab. E) e 🟥 E no segundo (gab. C), em lotes diferentes
+> >
+> > > [!success] ✅ Resposta
+> > > Regra geral (art. 4º, §1º): exercício + <span class="g-num">dois</span> seguintes. Só no caso da **União** (art. 4º, §5º, I, redação de 2023): exercício + <span class="g-num">3</span> seguintes, mais marco fiscal de médio prazo e efeito em 10 anos sobre a dívida. Estados, DF e Municípios **podem** adotar o §5º (§6º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois números existem na lei. Errei nas duas direções: aceitei o +3 no item trocado e desconfiei dele no literal. Conferir sempre o sujeito (União ou ente em geral). Reincide o erro de 01/10 (metas do Anexo).
+> >
+> > > [!quote]- Texto literal: LC 101, art. 4º, §1º e §5º, I
+> > > § 1.º Integrará o projeto de lei de diretrizes orçamentárias Anexo de Metas Fiscais, em que serão estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, resultados nominal e primário e montante da dívida pública, <span class="g-num">para o exercício a que se referirem e para os dois seguintes</span>.
+> > > § 5º <span class="g-comp">No caso da União</span>, o Anexo de Metas Fiscais do projeto de lei de diretrizes orçamentárias conterá também: I - as metas anuais para o exercício a que se referir e <span class="g-num">para os 3 (três) seguintes</span>, com o objetivo de garantir sustentabilidade à trajetória da dívida pública;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 3–4 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar Anexo de Metas Fiscais: +2 geral × +3 União (LRF, art. 4º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — refinanciamento da dívida consta separadamente na LOA
+> > (A–E, assinale a INCORRETA) e (lacuna) O refinanciamento da dívida pública constará ______ na lei orçamentária e nas de crédito adicional.
+> >
+> > **Marquei:** 🟥 B (gab. C) no lote 1; 🟥 "Anexo de metas fiscais" (gab. "separadamente") no lote 2
+> >
+> > > [!success] ✅ Resposta
+> > > Art. 5º, §2º: o refinanciamento da dívida pública consta <span class="g-comp">separadamente</span> na LOA e nos créditos adicionais. Não vai misturado às demais despesas da dívida (§1º).
+> > >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa errada dizia "sem discriminação em separado". Em "assinale a INCORRETA" conferi cada item como se fosse verdadeiro e dei como errada a que já era literal do art. 5º, II (demonstrativo regionalizado).
+> > >
+> > > [!quote]- Texto literal: LC 101, art. 5º, §2º
+> > > § 2.º O refinanciamento da dívida pública constará <span class="g-comp">separadamente</span> na lei orçamentária e nas de crédito adicional.
+> > >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 4–5 (o lastro é o dispositivo, não a questão).
+> > >
+> > > - Revisar LOA: refinanciamento em separado (LRF, art. 5º, §2º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — janela da RCL: mês de referência e os 11 ANTERIORES
+> > (C/E) A receita corrente líquida será apurada somando-se as receitas arrecadadas no mês em referência e nos onze meses seguintes, excluídas as duplicidades.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > Art. 2º, §3º: a RCL soma o mês em referência e os <span class="g-num">onze anteriores</span>, sem duplicidades. Olha para trás (arrecadado), nunca para frente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Número certo (11) com a direção trocada (seguintes). Reincide o erro de 26/09 (terceirização): somar o mês de referência com os 11 meses anteriores, não os seguintes.
+> >
+> > > [!quote]- Texto literal: LC 101, art. 2º, §3º
+> > > § 3.º A receita corrente líquida será apurada somando-se as receitas arrecadadas <span class="g-prazo">no mês em referência e nos onze anteriores</span>, excluídas as duplicidades.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 3 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar janela da RCL: mês de referência + 11 anteriores (LRF, art. 2º, §3º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — despesa com pessoal: regime de COMPETÊNCIA, não de caixa
+> > (C/E) A despesa total com pessoal será apurada somando-se a realizada no mês em referência com as dos 11 meses imediatamente anteriores, adotando-se o regime de caixa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > Art. 18, §2º: mês em referência + 11 imediatamente anteriores, pelo <span class="g-comp">regime de competência, independentemente de empenho</span>. A despesa conta no período a que pertence, mesmo sem empenho ou pagamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A janela (11 anteriores) vinha certa e escondeu o termo trocado ao lado. Mesmo padrão da RCL (direção) no lote 3 da Parte 1.
+> >
+> > > [!quote]- Texto literal: LC 101, art. 18, §2º
+> > > § 2.º A despesa total com pessoal será apurada somando-se a realizada no mês em referência com as dos 11 (onze) imediatamente anteriores, adotando-se o <span class="g-comp">regime de competência, independentemente de empenho</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 9 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar despesa com pessoal: mês + 11 anteriores, regime de competência (LRF, art. 18, §2º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — nulidade de atos de pessoal: 180 dias finais do mandato (art. 21, IV)
+> > (A–E, assinale a INCORRETA) A alternativa incorreta dizia que a aprovação, edição ou sanção, pelo Chefe do Executivo, de norma de reestruturação de carreiras com aumento de despesa nos **90 dias** anteriores ao fim do mandato seria nula.
+> >
+> > **Marquei:** 🟥 C (alternativa correta, art. 21, III) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Art. 21, IV: a norma de plano de carreiras, ou nomeação de aprovados em concurso, é nula se resultar em aumento da despesa nos <span class="g-num">180 dias</span> anteriores ao fim do mandato do titular do Executivo, ou se previr parcelas para depois do mandato. A C reproduzia o inciso III (parcelas para depois do mandato), que é verdadeiro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em "assinale a INCORRETA", conferi pela impressão e não alternativa por alternativa. O 180 já aparecia certo na B, e a D trocou para 90.
+> >
+> > > [!quote]- Texto literal: LC 101, art. 21, III e IV, a)
+> > > III - o ato de que resulte aumento da despesa com pessoal que preveja parcelas a serem implementadas em períodos posteriores ao final do mandato do titular de Poder ou órgão referido no art. 20;
+> > > IV - a aprovação, a edição ou a sanção … de norma legal contendo plano de alteração, reajuste e reestruturação de carreiras do setor público, ou a edição de ato … para nomeação de aprovados em concurso público, quando: a) resultar em aumento da despesa com pessoal nos <span class="g-num">180 (cento e oitenta) dias</span> anteriores ao final do mandato do titular do Poder Executivo; ou b) …
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 11–12 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar art. 21 LRF: nulidade, 180 dias finais do mandato, parcelas após o mandato #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+
 ### 11/10
 
 > [!calendar]- 📅 11/10/2026 (7 dúvidas · clique para expandir)

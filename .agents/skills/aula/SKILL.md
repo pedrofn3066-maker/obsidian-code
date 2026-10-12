@@ -98,6 +98,8 @@ Formatos:
 
 Todo item é rotulado `item ilustrativo (sem lastro de prova)` no primeiro lote da conversa (basta uma vez, avisando que vale para todos), e carrega a Fonte **só na correção**, nunca no enunciado: `nota:linha` e `PDF (arquivo, p. N)` ou `pdf-md:linha`. O item de redação literal sai do **PDF** (não do resumo da nota); o texto da nota só serve de apoio. Se você não consegue apontar a linha, não escreva o item. Inclua pelo menos **um item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. Nunca invente artigo, número, prazo ou exceção.
 
+**Sem item que dependa só de numeração (pedido do Pedro, 12/10/2026).** Não escreva item cujo erro seja só decorar o número de um artigo, inciso, alínea ou parágrafo, sem que o enunciado diga o conteúdo da norma (ex.: "aplica-se o artigo 41 da CF" sem dizer que o art. 41 trata de estabilidade). Quando o item citar uma numeração, o enunciado traz **também o texto ou o tema** dela, e o detalhe trocado é o conteúdo (prazo, sujeito, condição, instituto), nunca só o número. Trocar o número de um artigo de outra norma como único "detalhe errado" não vale. Isso vale para os distratores de múltipla escolha e para as lacunas. O número do dispositivo continua aparecendo na **Fonte da correção**, não como o que se cobra.
+
 **Concluído** quando cada item aponta para uma linha lida, cobre um ponto diferente, o lote mistura tipos e termina com a linha de formato de resposta.
 
 ## Passo 5 — corrigir
@@ -147,9 +149,20 @@ Só escreve depois de ele confirmar. O que vai e onde:
 - Item do `/aula` é inventado: o título e a Fonte deixam claro que o **lastro é o dispositivo**, não a questão.
 - Banca IBAM: se o trecho for de matéria comum aos dois concursos e ele tiver trazido estilo de cobrança, registre (regra 8 do `CLAUDE.md`).
 
+## Passo 8 — atualizar a Agenda (ao fechar a sessão, só com o "sim")
+
+A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedro treina, para ele ver o que fazer na próxima sessão. Quando sair o **relatório geral** (Passo 5), pergunte em uma linha se pode atualizar a Agenda e só escreva depois do "sim". Não há pergunta separada se ele já pediu a atualização.
+
+- **Heading da matéria:** use o mesmo nome do caderno (ex.: `Direito Constitucional de Santos`, `Reforma Tributária`). Se não existe, crie no fim da nota, com o link `[[Nota#Heading]]` treinado e o link do caderno de erros. Se existe, atualize só o que mudou.
+- **Callout `[!todo] Próxima sessão`:** a "ação recomendada para a próxima sessão" do relatório geral, mais o que **ainda não foi treinado** no heading. Substitui o anterior, não acumula.
+- **Callout `[!info]- Desempenho`:** placar da sessão (total e por lote), os padrões de erro com a contagem e o que funcionou. Em poucas linhas. Sessões antigas não ficam acumuladas: a data do desempenho vai no título e a sessão nova substitui a anterior, a menos que o Pedro peça histórico.
+- **Frontmatter:** atualize `atualizado:` com a data de hoje (`date`).
+- **Só dados da sessão e dos cadernos.** Não invente placar de matéria que não passou pela `/aula`: nesses casos escreva só a contagem de erros registrados no caderno, como a Agenda já faz.
+- Não grave a Agenda sem o relatório geral feito e sem o registro dos erros no caderno (Passo 7) concluído.
+
 ## Regras
 
-- **Só lê o cofre.** Escreve apenas em `Erradas/` / `LTM ISS SANTOS/ERRO *`, e só com o "sim". Nunca edita `MATERIAS/`, nunca grifa a matéria por conta própria, nunca mexe em `Questoes/Diario/` (isso é `/tec-erros` e `/importar-tec`). Cadência não substitui TEC: não conta para o `dom`.
+- **Só lê o cofre.** Escreve apenas em `Erradas/` / `LTM ISS SANTOS/ERRO *` e na `Agenda.md` (Passo 8), e só com o "sim". Nunca edita `MATERIAS/`, nunca grifa a matéria por conta própria, nunca mexe em `Questoes/Diario/` (isso é `/tec-erros` e `/importar-tec`). Cadência não substitui TEC: não conta para o `dom`.
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × PDF:** a nota é resumo e pode errar ou omitir. Em caso de conflito, o PDF (ou a lei oficial) manda; avise e não corrija a nota por conta própria.
 - Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`) × Bahia (`MATERIAS/P2 - Legislação Tributária Estadual (BA).md`). Em dúvida, pergunte.

@@ -16,6 +16,12 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 12/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Demonstrações contábeis: o que cada uma mostra, quem é obrigado, Lei das S.A. × CPC 26 (DLPA × DMPL/DRA, DFC com PL de R$ 2 mi, DVA só da aberta)
+>   * **Mnemônica:** Palácio da padaria do Seu Valdo, sete cômodos (BP, DRE, DLPA, DMPL, DRA, DFC, DVA).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos, com diagnóstico parcial do cofre (divergência ">" × "inferior" na seção de DFC).
+
 > [!calendar]- 📅 05/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Precatórios, art. 100 da CF (ordem cronológica, preferências, RPV, 1º de fevereiro, teto do § 23) e a ligação com o IBS (ADCT 104, IV).

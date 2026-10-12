@@ -73,6 +73,183 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Direito Administrativo · Treino de licitações, julgamento (item ilustrativo, sem lastro de prova) — inexequível 75% × garantia adicional 85%
+> > Em obras e serviços de engenharia, são consideradas inexequíveis as propostas com valores inferiores a ___% do valor orçado. Será exigida garantia adicional do vencedor cuja proposta for inferior a ___% desse valor.
+> >
+> > **Marquei:** 🟥 50% e 40% · **Gabarito:** 🟩 75% e 85%
+> >
+> > > [!success] ✅ Resposta — 75% e 85%
+> > > Abaixo de <span class="g-num">75%</span> do valor orçado a proposta é <mark style="background:#fff88f">inexequível</mark> (art. 59, § 4º). Abaixo de <span class="g-num">85%</span> o vencedor dá <mark style="background:#fff88f">garantia adicional</mark>, equivalente à diferença entre o orçado e a proposta (art. 59, § 5º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois números são do mesmo artigo e a banca troca um pelo outro. Entre 75% e 85% a proposta é aceita, mas paga garantia extra; abaixo de 75% é desclassificada. No lote 2 do mesmo dia acertei com a proposta de 80%.
+> >
+> > > [!quote]- 📜 Texto literal — art. 59, §§ 4º e 5º, Lei 14.133/2021
+> > > § 4º No caso de obras e serviços de engenharia, serão consideradas inexequíveis as propostas cujos valores forem inferiores a <span class="g-num">75%</span> do valor orçado pela Administração.
+> > > § 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for inferior a <span class="g-num">85%</span> do valor orçado pela Administração, equivalente à diferença entre este último e o valor da proposta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2256` · lei `L14133.md` (art. 59). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de licitações, julgamento (item ilustrativo, sem lastro de prova) — garantia de proposta: teto de 1% (errei 2x)
+> > (Lote 1, C/E, item literal) A garantia de proposta não poderá ser superior a 1% do valor estimado e será devolvida em 10 dias úteis, contados da assinatura do contrato ou da declaração de licitação fracassada.
+> > (Lote 2, C/E, item trocado) A garantia de proposta não poderá ser superior a <span class="g-num">5%</span> do valor estimado.
+> >
+> > **Marquei:** 🟥 lote 1: Errado; lote 2: Certo · **Gabarito:** 🟩 lote 1: Certo; lote 2: Errado
+> >
+> > > [!success] ✅ Resposta — teto de 1%, devolução em 10 dias úteis
+> > > A garantia de proposta é requisito de <mark style="background:#fff88f">pré-habilitação</mark> e <span class="g-cond">não pode superar</span> <span class="g-num">1%</span> do valor estimado (art. 58, § 1º). É devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação (§ 2º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > No lote 1 desconfiei de uma cópia fiel e marquei Errado; no lote 2 aceitei um número trocado. O 5% existe na mesma nota (art. 56, § 4º: diferença mínima de 5% para reiniciar a disputa aberta), então a banca tem de onde tirar o valor trocado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 58, §§ 1º e 2º, Lei 14.133/2021
+> > > § 1º A garantia de proposta não poderá ser superior a <span class="g-num">1% (um por cento)</span> do valor estimado para a contratação.
+> > > § 2º A garantia de proposta será devolvida aos licitantes no prazo de <span class="g-prazo">10 (dez) dias úteis</span>, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2255` · lei `L14133.md` (art. 58). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de licitações, julgamento (item ilustrativo, sem lastro de prova) — prazos mínimos do art. 55 (8, 10, 15, 25, 35, 60)
+> > (Múltipla escolha) Qual alternativa traz o prazo mínimo correto de propostas? (A) bens, menor preço: 10 · (B) serviços especiais, menor preço: 35 · (C) <mark style="background:#affad1">contratação integrada: 60</mark> · (D) <mark style="background:rgba(163, 67, 31, 0.2)">maior lance: 8</mark> · (E) técnica e preço: 15.
+> > (Lacuna) Serviços comuns e obras e serviços comuns de engenharia, por menor preço ou maior desconto: ___ dias úteis; serviços especiais e obras e serviços especiais de engenharia: ___ dias úteis.
+> >
+> > **Marquei:** 🟥 D; lacuna 15 e 35 · **Gabarito:** 🟩 C; lacuna 10 e 25
+> >
+> > > [!success] ✅ Resposta — C; 10 e 25
+> > > Todos em dias úteis, contados da divulgação do edital. Bens: <span class="g-prazo">8</span> (menor preço ou maior desconto) e <span class="g-prazo">15</span> (demais). Serviços e obras em menor preço ou maior desconto: <span class="g-prazo">10</span> (comuns) e <span class="g-prazo">25</span> (especiais). <mark style="background:#fff88f">Contratação integrada</mark>: <span class="g-prazo">60</span>. Semi-integrada ou demais hipóteses: <span class="g-prazo">35</span>. Maior lance: <span class="g-prazo">15</span>. Técnica e preço ou melhor técnica ou conteúdo artístico: <span class="g-prazo">35</span>.
+> > > **(A)** bens por menor preço são 8, não 10. **(B)** serviços especiais são 25, não 35. **(D)** maior lance é 15, não 8. **(E)** técnica e preço é 35, não 15.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todos os números do art. 55 aparecem juntos e cada alternativa usa um valor real no lugar errado. Na lacuna dei 15 e 35, que são faixas vizinhas (bens nas demais hipóteses; semi-integrada e técnica e preço). Acertei no mesmo lote a ressalva do § 1º (mudança no edital que não compromete as propostas não reabre o prazo).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Objeto ou critério | Dias úteis | Inciso |
+> > > | --- | --- | --- |
+> > > | Bens, menor preço ou maior desconto | 8 | I, a |
+> > > | Bens, demais hipóteses | 15 | I, b |
+> > > | Serviços comuns e obras e serviços comuns de engenharia, menor preço ou maior desconto | 10 | II, a |
+> > > | Serviços especiais e obras e serviços especiais de engenharia, menor preço ou maior desconto | 25 | II, b |
+> > > | Contratação integrada | 60 | II, c |
+> > > | Semi-integrada ou demais hipóteses de serviços e obras | 35 | II, d |
+> > > | Maior lance | 15 | III |
+> > > | Técnica e preço ou melhor técnica ou conteúdo artístico | 35 | IV |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2253` e quadro em 2268–2277 · lei `L14133.md` 1123–1146 (art. 55). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de licitações, julgamento (item ilustrativo, sem lastro de prova) — modo de disputa: fechado isolado × aberto (art. 56, §§ 1º e 2º)
+> > (C/E, item literal) A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de menor preço ou de maior desconto.
+> > (C/E, item trocado) A utilização do modo de disputa <span class="g-cond">fechado</span> será vedada quando adotado o critério de técnica e preço.
+> >
+> > **Marquei:** 🟥 primeiro: Errado; segundo: Certo · **Gabarito:** 🟩 primeiro: Certo; segundo: Errado
+> >
+> > > [!success] ✅ Resposta — fechado isolado vedado em menor preço; aberto vedado em técnica e preço
+> > > <span class="g-cond">Fechado isolado</span> é vedado em <mark style="background:#fff88f">menor preço ou maior desconto</mark> (§ 1º). <span class="g-cond">Aberto</span> é vedado em <mark style="background:#fff88f">técnica e preço</mark> (§ 2º). No segundo item eu troquei "aberto" por "fechado".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As duas regras são espelhadas e a banca troca o modo de uma pela outra. No mesmo lote acertei o 5% do reinício da disputa (§ 4º) e o maior lance (§ 3º). Desconfiei de uma cópia fiel pela terceira vez no dia.
+> >
+> > > [!quote]- 📜 Texto literal — art. 56, §§ 1º e 2º, Lei 14.133/2021
+> > > § 1º A utilização isolada do modo de disputa <span class="g-cond">fechado</span> será vedada quando adotados os critérios de julgamento de <mark style="background:#fff88f">menor preço</mark> ou de <mark style="background:#fff88f">maior desconto</mark>.
+> > > § 2º A utilização do modo de disputa <span class="g-cond">aberto</span> será vedada quando adotado o critério de julgamento de <mark style="background:#fff88f">técnica e preço</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2254` · lei `L14133.md` 1157–1160 (art. 56). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — emergência (art. 75, VIII): vedada a recontratação
+> > (C/E, item trocado) Na dispensa por emergência ou calamidade pública (art. 75, VIII), a contratação vale só para os bens necessários e para as parcelas de obras e serviços concluíveis em 1 ano da ocorrência, sendo <span class="g-cond">admitida a recontratação</span> da empresa já contratada com base no inciso.
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O inciso VIII <span class="g-cond">veda a prorrogação dos respectivos contratos e a recontratação</span> da empresa já contratada com base no inciso, e limita a contratação às parcelas concluíveis em <span class="g-prazo">1 ano</span>, contado da ocorrência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item longo, quase todo fiel, com **uma** palavra de condição trocada ("vedadas" por "admitida"). Aqui a vedação virou permissão sem eu perceber; no item de inexigibilidade do mesmo lote fiz o mesmo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2527` · lei `L14133.md` (art. 75, VIII). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — dispensa por valor: R$ 100.000 (inciso I) × R$ 50.000 (inciso II)
+> > (Lacuna) Nos valores originais da lei, é dispensável a licitação para obras e serviços de engenharia ou manutenção de veículos com valores inferiores a R$ ___, e para outros serviços e compras com valores inferiores a R$ ___.
+> >
+> > **Marquei:** 🟥 140.000 e 100.000 · **Gabarito:** 🟩 100.000 e 50.000
+> >
+> > > [!success] ✅ Resposta — R$ 100.000,00 e R$ 50.000,00
+> > > Inciso I: <span class="g-num">R$ 100.000,00</span> (engenharia e manutenção de veículos). Inciso II: <span class="g-num">R$ 50.000,00</span> (outros serviços e compras). O limite é do somatório do exercício da unidade gestora com objetos de mesma natureza (§ 1º), dobrado para consórcio público e agência executiva (§ 2º). O valor atualizado por decreto é outra coisa (nota 2532, fonte secundária).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 140.000 não existe na lei. Cuidado para não misturar o valor da lei com o valor atualizado por decreto. A prova diz qual pede.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2526` · lei `L14133.md` 1449–1455 (art. 75, I e II). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — inexigibilidade: subcontratação vedada no inciso III (art. 74, § 4º)
+> > Assinale a **incorreta** sobre a inexigibilidade (art. 74).
+> > (C) <mark style="background:#affad1">Nas contratações com fundamento no inciso III, é admitida a subcontratação de empresas, desde que autorizada pela Administração.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Os objetos que devam ou possam ser contratados por meio de credenciamento são hipótese de inexigibilidade.</mark> — é o art. 74, IV, e estava **certa**
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C (a incorreta)
+> >
+> > > [!success] ✅ Resposta — C (a incorreta)
+> > > No inciso III (serviços técnicos especializados de notória especialização) é <span class="g-cond">vedada a subcontratação</span> de empresas ou a atuação de profissionais distintos dos que justificaram a inexigibilidade (§ 4º). A alternativa inventa uma permissão "desde que autorizada".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em "assinale a incorreta", a lei seca é a que se descarta e a vedação trocada por permissão é a resposta. A nota já avisa: "admitir subcontratação na inexigibilidade do inciso III" é o erro clássico.
+> >
+> > > [!quote]- 📜 Texto literal — art. 74, § 4º, Lei 14.133/2021
+> > > § 4º Nas contratações com fundamento no inciso III do *caput* deste artigo, <span class="g-cond">é vedada a subcontratação</span> de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2525` · lei `L14133.md` (art. 74, § 4º). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — dispensa do art. 75, IV, "f": complexidade tecnológica E defesa nacional (cumulativos)
+> > (C/E, item trocado) É dispensável a licitação para bens ou serviços produzidos ou prestados no País que envolvam, <span class="g-cond">alternativamente</span>, alta complexidade tecnológica ou defesa nacional.
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > Os dois requisitos são <span class="g-cond">cumulativos</span>: <mark style="background:#fff88f">alta complexidade tecnológica e defesa nacional</mark>. O item trocou o "e" por "ou".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conectivo trocado ("cumulativamente" virou "alternativamente... ou"). A nota já grifa em negrito "e" e "cumulativos" na linha do art. 75, IV.
+> >
+> > > [!quote]- 📜 Texto literal — art. 75, IV, "f", Lei 14.133/2021
+> > > f) bens ou serviços produzidos ou prestados no País que envolvam, <span class="g-cond">cumulativamente</span>, alta complexidade tecnológica e defesa nacional;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2528` · lei `L14133.md` (art. 75, IV, "f"). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 12/10 · Direito Administrativo · Treino de contratação direta (item ilustrativo, sem lastro de prova) — responsabilidade solidária na contratação direta indevida (art. 73)
+> > (C/E, item literal) Na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis.
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > Cópia fiel do art. 73. Com <span class="g-cond">dolo, fraude ou erro grosseiro</span>, <mark style="background:#fff88f">contratado e agente público respondem solidariamente</mark> pelo dano ao erário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não havia nada trocado. Terceira vez no dia que marquei Errado numa cópia fiel (garantia de proposta, art. 56, § 1º e este). Regra: antes de marcar Errado, apontar **qual palavra** foi trocada; se não achar, marcar Certo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 73, Lei 14.133/2021
+> > > Art. 73. Na hipótese de contratação direta indevida ocorrida com <span class="g-cond">dolo, fraude ou erro grosseiro</span>, o contratado e o agente público responsável responderão <mark style="background:#fff88f">solidariamente</mark> pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2523` · lei `L14133.md` 1403 (art. 73). O lastro é o dispositivo, não o item.
+
 ### 08/10
 
 > [!calendar]- 📅 08/10/2026 (8 dúvidas · clique para expandir)

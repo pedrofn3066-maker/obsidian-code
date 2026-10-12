@@ -78,6 +78,301 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 12/10 · Reforma Tributária · Treino de Regimes de apuração: opção pelo regime regular (item ilustrativo, sem lastro de prova) — a opção do Simples pelo regime regular é exercida nos termos da LC 123/2006 (art. 41, § 4º)
+> > Julgue: a opção dos optantes pelo Simples Nacional de apurar e recolher o IBS e a CBS pelo regime regular será exercida nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (sentido literal; a abertura do enunciado foi paráfrase do /aula, o núcleo é cópia)
+> >
+> > > [!success] ✅ Resposta — Certo: a opção é exercida <span class="g-comp">nos termos da Lei Complementar nº 123/2006</span>
+> > > Literal "seco", sem número nem restritiva. Marcou Errado por não ter o que checar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiança de item literal. A banca troca o diploma (outra lei) ou o órgão. Se o item bate com o que você lembra, é Certo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 41, § 4º, LC nº 214/2025
+> > > "§ 4º A opção a que se refere o § 3º será exercida <span class="g-comp">nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1407` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:880`, p. 55).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Regimes de apuração (item ilustrativo, sem lastro de prova) — o regime regular INCLUI os regimes diferenciados e específicos (art. 41, caput)
+> > Julgue (item 1): o regime regular do IBS e da CBS compreende todas as regras de incidência e de apuração previstas na Lei Complementar, incluindo aquelas aplicáveis aos regimes diferenciados e aos regimes específicos.
+> > Julgue (item 3): os regimes diferenciados e os regimes específicos ficam fora do regime regular do IBS e da CBS, com regras próprias de incidência e de apuração.
+> >
+> > **Marquei:** item 1 Errado; item 3 Certo · **Gabarito:** item 1 Certo (cópia literal); item 3 Errado
+> >
+> > > [!success] ✅ Resposta — os diferenciados e específicos ficam <span class="g-comp">dentro</span> do regime regular
+> > > Os dois itens se contradizem e foram errados no mesmo sentido: acreditar que o regime diferenciado fica fora do regular. "Regime diferenciado" é uma forma específica de apurar dentro do regime regular. Só Simples e MEI ficam de fora, por opção.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca escreve "fora do regime regular" para os diferenciados. Mesmo erro de 24/09 (art. 41 e crédito na aquisição de optante do Simples), agora repetido. Desenho: regime regular = círculo grande; diferenciados e específicos = círculos dentro dele.
+> >
+> > > [!quote]- 📜 Texto literal — art. 41, caput, LC nº 214/2025
+> > > "Art. 41. O regime regular do IBS e da CBS compreende todas as regras de incidência e de apuração previstas nesta Lei Complementar, <span class="g-comp">incluindo aquelas aplicáveis aos regimes diferenciados e aos regimes específicos</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Regimes de apuração (arts. 41 a 46)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1401` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:870`, p. 55).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de literais (item ilustrativo, sem lastro de prova) — correção do saldo credor: Selic mensal + 1% no mês do pagamento (art. 39, § 9º)
+> > Julgue: o valor dos saldos credores cujo ressarcimento tenha sido solicitado será corrigido, caso o pagamento ocorra a partir do primeiro dia do segundo mês seguinte ao do pedido, pela taxa Selic acumulada mensalmente a partir desta data até o mês anterior ao pagamento, acrescido de 1% no mês de pagamento.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal)
+> >
+> > > [!success] ✅ Resposta — Certo: Selic acumulada mensalmente + <span class="g-num">1%</span> no mês do pagamento
+> > > Desconfiança de item literal com detalhe específico (o 1% e o "segundo mês"). Se o descumprimento dos prazos acontecer, a correção passa a ser diária pela Selic (§ 11).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "mensalmente" por "diariamente" (a diária é só no descumprimento dos prazos), ou o 1%. Se o item bate com o que você lembra, é Certo.
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, § 9º, LC nº 214/2025
+> > > "§ 9º O valor dos saldos credores cujo ressarcimento tenha sido solicitado nos termos deste artigo será corrigido, caso o pagamento ocorra <span class="g-prazo">a partir do primeiro dia do segundo mês seguinte ao do pedido</span>, pela taxa Selic acumulada mensalmente a partir desta data até o mês anterior ao pagamento, <span class="g-num">acrescido de 1% no mês de pagamento</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1394` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:841`, p. 54).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de literais (item ilustrativo, sem lastro de prova) — split simplificado: pagamento em ordem cronológica do documento fiscal (art. 33, § 3º, I)
+> > Julgue: os valores do IBS e da CBS recolhidos por meio do procedimento simplificado serão utilizados para pagamento, em ordem cronológica do documento fiscal, de débitos não extintos do contribuinte decorrentes de operações ocorridas no período de apuração em que o adquirente não seja contribuinte do IBS e da CBS no regime regular.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal)
+> >
+> > > [!success] ✅ Resposta — Certo: ordem cronológica do documento fiscal
+> > > Primeiro os débitos do período em que o adquirente não é do regime regular; o que sobrar paga outros débitos no fim do período de apuração; o que ainda restar volta ao fornecedor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "ordem cronológica do documento fiscal" por outro critério ou inverte a ordem dos dois grupos de débitos.
+> >
+> > > [!quote]- 📜 Texto literal — art. 33, § 3º, I, LC nº 214/2025
+> > > "§ 3º Os valores do IBS e da CBS recolhidos por meio do procedimento simplificado de que trata este artigo serão utilizados para pagamento, <span class="g-comp">em ordem cronológica do documento fiscal</span>: I - de débitos não extintos do contribuinte decorrentes de operações ocorridas no período de apuração em que o adquirente não seja contribuinte do IBS e da CBS no regime regular; [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1309` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:766`, p. 49).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de literais (item ilustrativo, sem lastro de prova) — o valor recolhido pelo adquirente só paga débitos ainda não extintos das respectivas operações (art. 36, § 3º, I)
+> > Julgue: o valor recolhido pelo adquirente que pagar o IBS e a CBS por não ser possível a segregação no pagamento será utilizado exclusivamente para pagamento dos valores dos débitos ainda não extintos do IBS e da CBS relativos às respectivas operações.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (sentido literal; a abertura do enunciado foi reescrita pelo /aula, o núcleo é cópia)
+> >
+> > > [!success] ✅ Resposta — Certo: <span class="g-cond">exclusivamente</span> para débitos ainda não extintos das respectivas operações
+> > > A restrição "exclusivamente" está no texto. O excedente é transferido ao contribuinte em até 3 dias úteis.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Detalhe fino (restritiva "exclusivamente"), mesmo padrão dos itens do ressarcimento. Atenção: a abertura do enunciado foi paráfrase minha, não cópia exata de "na forma deste artigo".
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, § 3º, I, LC nº 214/2025
+> > > "§ 3º O valor recolhido na forma deste artigo: I - será utilizado <span class="g-cond">exclusivamente</span> para pagamento dos valores dos débitos ainda não extintos do IBS e da CBS relativos às respectivas operações; [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1345` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:802`, p. 52).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Ressarcimento: prazos curtos (item ilustrativo, sem lastro de prova) — os prazos de 30 e 60 dias valem para créditos de ativo imobilizado
+> > Julgue: os prazos de apreciação mais curtos do pedido de ressarcimento (30 e 60 dias) aplicam-se aos créditos apropriados relativos à aquisição de bens e serviços incorporados ao ativo imobilizado do contribuinte.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal)
+> >
+> > > [!success] ✅ Resposta — Certo: é o texto do art. 40, I
+> > > Os prazos "previstos nos incisos I ou II" do dispositivo anterior são exatamente os de 30 e 60 dias. Desconfiança de item literal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os critérios dos prazos curtos são dois: (I) créditos de ativo imobilizado e (II) pedidos de valor igual ou inferior a 150% do valor médio mensal da diferença entre créditos e débitos, calculado sobre os 24 meses anteriores (excluídos os créditos do ativo imobilizado). A banca troca o 150% ou o 24.
+> >
+> > > [!quote]- 📜 Texto literal — art. 40, caput e I, LC nº 214/2025
+> > > "Art. 40. Aplicam-se os prazos de ressarcimento previstos nos incisos I ou II do § 3º do art. 39 desta Lei Complementar para: I - os <span class="g-comp">créditos apropriados de IBS e de CBS relativos à aquisição de bens e serviços incorporados ao ativo imobilizado do contribuinte</span>; II - os pedidos de ressarcimento cujo valor seja <span class="g-num">igual ou inferior a 150%</span> do valor médio mensal da diferença entre: a) os créditos [...] e b) os débitos [...]."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1396` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:849-851`, p. 54).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Ressarcimento: prazos (item ilustrativo, sem lastro de prova) — a fiscalização do pedido não pode passar de 360 dias
+> > Julgue: o procedimento de fiscalização relativo ao pedido de ressarcimento não poderá estender-se por mais de 360 dias.
+> >
+> > **Marquei:** Errado ("acho que é 300") · **Gabarito:** Certo (cópia literal)
+> >
+> > > [!success] ✅ Resposta — Certo: o limite é de <span class="g-prazo">360 dias</span>
+> > > Marcou Errado por lembrança incerta do número, sem nada no item que contradissesse o texto. Se estourar o limite, o crédito é ressarcido nos 15 dias seguintes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Números do bloco: 30, 60, 180 (apreciação), 15 (ressarcimento após prazo ou fiscalização), 360 (limite da fiscalização). Cada um é de uma etapa; a banca embaralha.
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, § 6º, LC nº 214/2025
+> > > "§ 6º O procedimento de fiscalização de que trata o § 5º deste artigo não poderá estender-se por mais de <span class="g-prazo">360 dias</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1393` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:832`, p. 53).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Ressarcimento: prazos (item ilustrativo, sem lastro de prova) — prazo de apreciação nos demais casos é 180 dias (não 60)
+> > Complete: o prazo para apreciação do pedido de ressarcimento de contribuintes enquadrados em programas de conformidade será de até ______ dias contados da data da solicitação, e nos demais casos será de até ______ dias.
+> >
+> > **Marquei:** 30; 60 · **Gabarito:** 30; 180
+> >
+> > > [!success] ✅ Resposta — 30 dias (conformidade); 180 dias (demais casos)
+> > > O 30 estava certo. O 60 é o prazo intermediário, para os pedidos que atendem aos critérios de prazo curto, ressalvada a hipótese dos programas de conformidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 60 e 180 são as armadilhas um do outro na lacuna. Associação: 30 = conformidade, 60 = atende aos critérios, 180 = nos demais casos.
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, § 3º, LC nº 214/2025
+> > > "§ 3º O prazo para apreciação do pedido de ressarcimento será de: I - <span class="g-prazo">até 30 dias</span> [...] para pedidos de [...] contribuintes enquadrados em programas de conformidade [...]; II - <span class="g-prazo">até 60 dias</span> [...] para pedidos que atendam ao disposto no art. 40 [...], ressalvada a hipótese prevista no inciso I; ou III - <span class="g-prazo">até 180 dias</span> [...] nos demais casos."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1386-1390` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:821-826`, p. 52-53).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Ressarcimento (item ilustrativo, sem lastro de prova) — o remanescente vira crédito para compensação OU ressarcimento posterior, não "apenas compensação"
+> > Julgue: caso o ressarcimento não seja solicitado ou a solicitação seja parcial, o valor remanescente do saldo a recuperar constituirá crédito do contribuinte, o qual poderá ser utilizado apenas para compensação em períodos posteriores.
+> >
+> > **Marquei:** Certo · **Gabarito:** Errado
+> >
+> > > [!success] ✅ Resposta — Errado: o crédito pode ser usado <span class="g-comp">para compensação ou ressarcido</span> em períodos posteriores
+> > > A palavra "apenas" fecha uma possibilidade que a lei deixa aberta. Segundo erro neste ponto (já errou em 24/09).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Palavra restritiva no fim de uma frase certa ("apenas", "somente", "exclusivamente"). Pergunte: o artigo realmente fecha as outras possibilidades? Aqui, não.
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, § 1º, LC nº 214/2025
+> > > "§ 1º Caso o ressarcimento não seja solicitado ou a solicitação seja parcial, o valor remanescente do saldo a recuperar constituirá crédito do contribuinte, o qual poderá ser utilizado <span class="g-comp">para compensação ou ressarcido em períodos posteriores</span>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento (arts. 39 e 40)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1375` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:817`, p. 52).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Split payment simplificado (item ilustrativo, sem lastro de prova) — o percentual é fixado pelo CGIBS (IBS) e pela RFB (CBS), vedado aplicar o simplificado a apenas um dos tributos
+> > Julgue: o percentual do procedimento simplificado será estabelecido pelo CGIBS, para o IBS, e pela RFB, para a CBS, vedada a aplicação do procedimento simplificado para apenas um desses tributos.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal, sem troca de palavra)
+> >
+> > > [!success] ✅ Resposta — Certo: é o texto do art. 33, § 2º, I
+> > > Desconfiança de item literal, sem apontar palavra trocada. O percentual do IBS é do <span class="g-comp">CGIBS</span>, o da CBS é da <span class="g-comp">RFB</span>, e o simplificado não pode valer para só um dos dois.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quando o item for longo e específico, procure a palavra diferente do artigo. Se não achar, é Certo. Aqui não havia.
+> >
+> > > [!quote]- 📜 Texto literal — art. 33, § 2º, I, LC nº 214/2025 (redação da LC 227/2026)
+> > > "§ 2º O percentual de que trata o § 1º deste artigo: I - será estabelecido pelo Comitê Gestor do IBS, para o IBS, e pela RFB, para a CBS, <span class="g-cond">vedada a aplicação de procedimento simplificado para apenas um desses tributos</span>;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1308` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:762`, p. 49).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Split payment simplificado (item ilustrativo, sem lastro de prova) — o procedimento simplificado é opcional, não obrigatório (art. 33, caput)
+> > Julgue: o procedimento simplificado do split payment será obrigatório e obedecerá ao disposto no art. 33.
+> >
+> > **Marquei:** Certo · **Gabarito:** Errado
+> >
+> > > [!success] ✅ Resposta — Errado: o simplificado é <span class="g-comp">opcional</span>
+> > > A regra geral é a opção. Existe uma exceção pontual: o ato conjunto do CGIBS e da RFB pode determinar o simplificado quando o adquirente não é contribuinte do regime regular e o padrão ainda não funciona em nível adequado (§ 6º). Isso não torna o procedimento obrigatório em geral.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A IBAM (São Vicente, Q52) já usou a troca para "compulsória" como alternativa errada. A exceção do § 6º pode contaminar a leitura do caput.
+> >
+> > > [!quote]- 📜 Texto literal — art. 33, caput, LC nº 214/2025
+> > > "Art. 33. O procedimento simplificado do split payment será <span class="g-comp">opcional</span> e obedecerá ao disposto neste artigo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1308` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:753`, p. 48).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Pagamento indevido ou a maior (item ilustrativo, sem lastro de prova) — restituição somente se a operação não gerou crédito e observado o art. 166 do CTN (art. 38)
+> > Julgue: em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao contribuinte na hipótese em que a operação não tenha gerado crédito para o adquirente dos bens ou serviços e tenha sido observado o disposto no art. 166 do CTN.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal, sem troca de palavra)
+> >
+> > > [!success] ✅ Resposta — Certo: é o texto do art. 38
+> > > Desconfiança de item literal. Os dois requisitos são cumulativos ("e"): <span class="g-cond">a operação não gerou crédito ao adquirente</span> e <span class="g-cond">observado o art. 166 do CTN</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A versão trocada inverte o requisito I ("tenha gerado crédito") ou tira o "somente". Você acertou essa versão no mesmo lote, então a regra está firme: o erro é só desconfiar da versão certa. Padrão repetido na sessão (art. 32 § 2º-A, art. 33 § 6º, art. 38).
+> >
+> > > [!quote]- 📜 Texto literal — art. 38, LC nº 214/2025
+> > > "Art. 38. Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS <span class="g-cond">somente será devida ao contribuinte</span> na hipótese em que: I - a operação <span class="g-cond">não tenha gerado crédito</span> para o adquirente dos bens ou serviços; e II - tenha sido observado o disposto no art. 166 da Lei nº 5.172, de 25 de outubro de 1966 (CTN)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Pagamento indevido ou a maior (art. 38)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1357-1361` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:809-813`, p. 52).
+>
+> > [!question]- 12/10 · Reforma Tributária · Treino de Recolhimento pelo adquirente (item ilustrativo, sem lastro de prova) — só o adquirente contribuinte do regime regular pode recolher (art. 36, caput)
+> > Julgue: o adquirente de bens ou de serviços, ainda que não seja contribuinte do IBS e da CBS pelo regime regular, poderá pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado por instrumento de pagamento que não permita a segregação e o recolhimento.
+> >
+> > **Marquei:** Certo · **Gabarito:** Errado
+> >
+> > > [!success] ✅ Resposta — Errado: a faculdade é do adquirente que <span class="g-cond">seja contribuinte pelo regime regular</span>
+> > > A frase era quase toda do artigo; a oração "ainda que não seja contribuinte do regime regular" inverteu a condição. Foi o mesmo ponto do erro de 24/09 no art. 36.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca insere uma oração no meio de um texto fiel e inverte o sujeito ou a condição. Leia o item procurando o que foi acrescentado, não só o que foi trocado. Nota: o caput fala em instrumento que não permita a segregação "nos termos dos arts. 32 e 33", ou seja, nem o padrão nem o simplificado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, caput, LC nº 214/2025
+> > > "Art. 36. O adquirente de bens ou de serviços <span class="g-cond">que seja contribuinte do IBS e da CBS pelo regime regular</span> poderá pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado mediante a utilização de instrumento de pagamento que não permita a segregação e o recolhimento nos termos dos arts. 32 e 33 desta Lei Complementar."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1345` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:796`, p. 51).
+
+### 11/10
+
+> [!calendar]- 📅 11/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 11/10 · Reforma Tributária · Treino de Split payment simplificado (item ilustrativo, sem lastro de prova) — o percentual NÃO guarda relação com o débito efetivo (art. 33, § 2º, III)
+> > Assinale a **INCORRETA** sobre o split payment: (A) liquidação antecipada de recebíveis não altera a obrigação (art. 34, III); (B) prestadores segregam e recolhem, mas não são responsáveis tributários (art. 34, V); (C) o split não afasta a responsabilidade do sujeito passivo pelo saldo a recolher (art. 34, IV); (D) ato conjunto CGIBS/RFB pode impor o simplificado quando o adquirente não é do regime regular, enquanto o padrão não funcionar (art. 33, § 6º); (E) o percentual do simplificado deve guardar relação com o valor dos débitos efetivamente incidentes.
+> >
+> > **Marquei:** D · **Gabarito:** E
+> >
+> > > [!success] ✅ Resposta — E é a incorreta: o percentual <span class="g-comp">não guarda relação</span> com o débito efetivo
+> > > A D é cópia literal do § 6º (e a longa e específica demais para o seu gosto, mas certa). A E inverteu uma negação: "não guardará relação" → "deve guardar relação". Mesmo padrão de desconfiar de literal e não achar o detalhe trocado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em "assinale a incorreta", a errada costuma ser a curta com uma palavra invertida (negação, verbo, destinatário), e não a mais complexa. Compare cada alternativa ao dispositivo, palavra por palavra.
+> >
+> > > [!quote]- 📜 Texto literal — art. 33, § 2º, III, LC nº 214/2025 (redação da LC 227/2026)
+> > > "§ 2º O percentual de que trata o § 1º deste artigo: [...] III - <span class="g-comp">não guardará relação</span> com o valor dos débitos do IBS e da CBS efetivamente incidentes sobre a operação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1308` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:762`, p. 49).
+>
+> > [!question]- 11/10 · Reforma Tributária · Treino de Split payment (item ilustrativo, sem lastro de prova) — recebedor pode omitir a vinculação das operações (art. 32, § 2º-A)
+> > Julgue: nas transações de pagamento iniciadas pelo recebedor, ele poderá optar por não transmitir ao prestador a informação que vincula as operações à transação de pagamento; nesse caso, o fornecedor ou a plataforma digital deverá incluir no documento fiscal eletrônico informações que permitam essa vinculação.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia literal, sem troca de palavra)
+> >
+> > > [!success] ✅ Resposta — Certo: é o texto do § 2º-A
+> > > Desconfiança de item literal. O que o recebedor pode omitir é a <span class="g-comp">vinculação das operações com a transação</span> (art. 32, § 1º, I), e o DF-e passa a carregar essa vinculação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não confundir com o § 2º-A do **art. 33**: lá, originar a transação **sem identificar os valores** de IBS e CBS (art. 32, § 1º, II) implica opção pelo simplificado. No art. 32 o que se omite é a vinculação (inciso I), não os valores (inciso II).
+> >
+> > > [!quote]- 📜 Texto literal — art. 32, § 2º-A, LC nº 214/2025 (redação da LC 227/2026)
+> > > "§ 2º-A. Nas transações de pagamento iniciadas pelo recebedor, esse poderá optar por não transmitir ao prestador de serviço de pagamento a informação a que se refere o inciso I do § 1º deste artigo, hipótese em que o fornecedor ou a plataforma digital deverá incluir no documento fiscal eletrônico informações que permitam a vinculação da operação com a transação de pagamento."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1297` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:743`, p. 48).
+>
+> > [!question]- 11/10 · Reforma Tributária · Treino de Split payment (item ilustrativo, sem lastro de prova) — excedente volta ao fornecedor, não ao adquirente (art. 32, § 4º, II, "b")
+> > Julgue: se a consulta ao sistema do CGIBS e da RFB não puder ser feita, o prestador segrega e recolhe o valor dos débitos com base nas informações recebidas, e o CGIBS e a RFB transferem **ao adquirente**, em até 3 dias úteis, os valores que excederem o montante devido.
+> >
+> > **Marquei:** Certo · **Gabarito:** Errado
+> >
+> > > [!success] ✅ Resposta — Errado: o excedente é transferido **ao fornecedor**
+> > > O prazo (<span class="g-prazo">até 3 dias úteis</span>) e o procedimento estavam certos. Só o destinatário foi trocado: quem recebe o pagamento (e teve o dinheiro segregado a mais) é o fornecedor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Adquirente" existe no art. 36, § 3º, II (recolhimento feito pelo adquirente, excedente volta ao contribuinte). Na consulta que falha (art. 32, § 4º) quem recebe de volta é o **fornecedor**. Segundo erro neste ponto (já errou em 24/09).
+> >
+> > > [!quote]- 📜 Texto literal — art. 32, § 4º, II, "b", LC nº 214/2025 (redação da LC 227/2026)
+> > > "II - o Comitê Gestor do IBS e a RFB: [...] b) transferirão <span class="g-comp">ao fornecedor</span>, em <span class="g-prazo">até 3 dias úteis</span>, os valores recebidos que excederem ao montante de que trata a alínea “a” deste inciso."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1297` · PDF Resumo LC 214 (`.vault-meta/pdf-md/Resumo-LC-214-2025-Titulo-I-Reforma-Tributaria-Fiscal-4.0-V1.1.md:747-751`, p. 48).
+
 ### 07/10
 
 > [!calendar]- 📅 07/10/2026 (4 dúvidas · clique para expandir)
