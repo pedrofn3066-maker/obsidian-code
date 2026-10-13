@@ -80,7 +80,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
 > > Julgue: para a suspensão do pagamento do IBS, a certificação da exportadora no Programa OEA fica condicionada à anuência apenas da RFB.
 > >
@@ -97,6 +97,23 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · Fonte: Resumo LC 214 Tít. I (pdf-md linha 1416; a nota não traz o § 2º). Lastro: o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — responsabilidade do adquirente de produto agropecuário in natura em 180 dias (art. 82, § 12)
+> > Julgue: no fornecimento de produto agropecuário in natura com suspensão, o adquirente responde pelo tributo suspenso se, em 180 dias da nota do fornecedor, o produto não for industrializado, ou o industrializado não for exportado nem comercializado no mercado interno com a tributação.
+> >
+> > **Marquei:** Errado · **Gabarito:** Certo (cópia fiel; nada trocado)
+> >
+> > > [!success] ✅ Resposta — Certo: o adquirente responde se em <span class="g-prazo">180 dias</span> da nota o produto <span class="g-cond">não for industrializado</span>, ou o industrializado <span class="g-cond">não for exportado nem comercializado no mercado doméstico com tributação</span>
+> > > Desconfiança de item literal: o item inteiro batia com a lei.
+> >
+> > > [!warning] Pegadinha
+> > > Item longo e técnico não é item trocado. Confira prazo, sujeito e condição antes de marcar Errado.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 82, § 12: "O adquirente a que se refere o § 11 fica responsável pelo pagamento do IBS e CBS suspensos, com os acréscimos previstos no § 2º do art. 29 desta Lei Complementar, caso, no prazo de 180 dias contados da data da emissão da nota fiscal pelo fornecedor: I - o produto agropecuário in natura adquirido com suspensão não seja utilizado para industrialização; ou II - o produto industrializado resultante [...] a) não seja exportado para o exterior; ou b) não seja comercializado no mercado doméstico, com a respectiva tributação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · Fonte: nota linha 1542; Resumo LC 214 Tít. I (pdf-md, p. 83). Lastro: o dispositivo, não a questão.
 
 ### 12/10
 

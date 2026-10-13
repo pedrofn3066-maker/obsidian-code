@@ -13,6 +13,8 @@ Lê Questoes/Aula/*.md (uma linha por item treinado) e os cadernos Erradas/ERRO 
 Conceito = a linha "Conceito" do log, agrupada por heading (textos parecidos contam como o mesmo conceito).
   - Volta: o último resultado foi errado → volta 1 dia depois; 1 certa depois do erro → volta em 2 dias.
     O intervalo é limitado a um terço dos dias que faltam para a prova.
+  - Só acertos: conceito que nunca foi errado e tem 1 certa não entra em "Voltam hoje"; vai para "Só acertos"
+    (só a contagem, ou a lista com --tudo) e a revisão dele é confirmar com outro ângulo.
   - Dominado: as 2 últimas respostas foram certas, em lotes diferentes e com ângulos diferentes
     (ângulo em branco não impede). Dominado sai da fila; no modo véspera volta como "manutenção".
   - Ângulo sugerido: o primeiro de definição · caso prático · exceção · comparação · sequência que ainda não saiu
@@ -92,6 +94,7 @@ def avaliar(c, hoje):
     if faltam > 0:
         intervalo = max(1, min(intervalo, faltam // 3))
     c["streak"] = streak
+    c["errou_antes"] = any(r["res"] != "certa" for r in h)
     c["dominado"] = dominado
     c["venc"] = dia_ult + timedelta(days=intervalo)
     usados = [norm(r["angulo"]) for r in h if r["angulo"]]
@@ -159,7 +162,9 @@ def fila(args, hoje):
     conceitos = [avaliar(c, hoje) for c in agrupar(linhas)]
     fn, fh = norm(args.nota or ""), norm(args.heading or "")
     sel = [c for c in conceitos if passa(c["nota"], c["head"], fn, fh)]
-    voltam = sorted([c for c in sel if not c["dominado"] and c["venc"] <= hoje], key=lambda c: (c["streak"], c["venc"]))
+    venc = [c for c in sel if not c["dominado"] and c["venc"] <= hoje]
+    voltam = sorted([c for c in venc if c["errou_antes"]], key=lambda c: (c["streak"], c["venc"]))
+    so_acertos = [c for c in venc if not c["errou_antes"]]
     depois = sorted([c for c in sel if not c["dominado"] and c["venc"] > hoje], key=lambda c: c["venc"])
     dom = [c for c in sel if c["dominado"]]
 
@@ -173,9 +178,15 @@ def fila(args, hoje):
     faltam = dias_ate_prova(hoje)
     print(f"FILA /aula — {hoje.strftime('%d/%m/%Y')} · prova em {faltam} dia(s) · "
           f"{len(conceitos)} conceito(s) no log, {len(linhas)} item(ns)")
-    print(f"\n== Voltam hoje ({len(voltam)}) ==")
-    for c in voltam:
+    print(f"\n== Voltam hoje ({len(voltam)}) — conceitos que você já errou ==")
+    for c in voltam[:args.max_fila]:
         print("\n".join(linha_conceito(c, hoje)))
+    if len(voltam) > args.max_fila:
+        print(f"  (+{len(voltam) - args.max_fila} conceito(s); use --max-fila N para ver mais)")
+    print(f"\n== Só acertos até agora ({len(so_acertos)}) — confirmar com outro ângulo ==")
+    if args.tudo:
+        for c in so_acertos:
+            print(f"- [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} ({historico(c)})")
     print(f"\n== Reincidentes do caderno, ainda sem treino na /aula ({len(reinc)}) ==")
     for n, ult, g in reinc[:args.max_reinc]:
         nota, head = g["txt"]
@@ -240,7 +251,12 @@ def vespera(args, hoje):
         if not cs:
             print("    conceitos: nenhum registrado na /aula" + (" — use os erros abaixo" if u.erros else " — cobrir antes com /aula, não cobrar a frio"))
         for c in sorted(cs, key=lambda c: (c["dominado"], c["venc"])):
-            tag = "manutenção (dominado)" if c["dominado"] else ("volta hoje" if c["venc"] <= hoje else f"volta {c['venc'].strftime('%d/%m')}")
+            if c["dominado"]:
+                tag = "manutenção (dominado)"
+            elif c["venc"] <= hoje:
+                tag = "volta hoje" if c["errou_antes"] else "só acertos, confirmar"
+            else:
+                tag = f"volta {c['venc'].strftime('%d/%m')}"
             print(f"    conceito [{tag}]: {c['texto']} — {historico(c)} · ângulo: {c['angulo_sug']}")
         for e in u.erros[:3]:
             marc = f" (marquei {e['marquei']}, gab {e['gab']})" if e["gab"] else ""
@@ -254,6 +270,8 @@ def main():
     ap.add_argument("--vespera", action="store_true", help="baralho misto dos 🔴 para a skill /vespera")
     ap.add_argument("--n", type=int, default=12, help="cartas do baralho (padrão 12)")
     ap.add_argument("--max-reinc", type=int, default=8, help="quantos reincidentes do caderno listar (padrão 8)")
+    ap.add_argument("--max-fila", type=int, default=25, help="quantos conceitos de 'voltam hoje' listar (padrão 25)")
+    ap.add_argument("--tudo", action="store_true", help="lista também os conceitos só com acertos")
     ap.add_argument("--hoje", help="AAAA-MM-DD (padrão: hoje)")
     ap.add_argument("--aula-dir", help="outra pasta de logs, para teste")
     args = ap.parse_args()

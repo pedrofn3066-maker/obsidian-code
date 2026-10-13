@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-12
+atualizado: 2026-10-13
 ---
 
 # Agenda
@@ -26,13 +26,13 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 ## Reforma Tributária
 
-**Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (bloco `12/10`, 13 entradas) · Temas: regimes de apuração, split payment, ressarcimento, restituição, recolhimento pelo adquirente.
+**Treinado:** [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (bloco `13/10`, 2 entradas; `12/10`, 13 entradas)
 
 > [!todo] Próxima sessão
-> Lote só de **cópias fiéis** (art. 33, 36, 38, 39, 41) para treinar confiar no literal, com 1 ou 2 itens de inversão ("opcional × obrigatório", "só apenas compensação"). Revisar os prazos de ressarcimento: 30, 60 e 180 dias; fiscalização até 360 dias.
+> Começar por **Importação de bens materiais (arts. 65 a 78)**: responsabilidade em substituição (art. 73) × solidária (art. 74) e pagamento (art. 76, caput e §3º). Depois Operacionalização (arts. 58 a 62) e Importações (arts. 63 e 64). Ainda sem treino: art. 81 de Exportações. **Cashback e Cesta Básica Nacional** não estão na nota; precisam de outra fonte. Manter 1 ou 2 cópias fiéis por lote para treinar confiar no literal.
 
-> [!info]- Desempenho
-> **9 das 13 entradas** são cópia fiel marcada como Errado. As outras 4 são inversão aceita como Certa (opcional × obrigatório, "apenas compensação") e prazo errado (60 no lugar de 180).
+> [!info]- Desempenho (13/10, /aula em Exportações)
+> **9 de 11** em 3 lotes (2/3, 4/4, 3/4). Erros: sujeito da anuência do art. 82, §2º (RFB no lugar de Estados e Municípios; acertou na nova redação) e cópia fiel do §12 marcada como Errado. Funcionou: trocas de número, imunes × isentas e alíquota zero.
 
 ## Direito Financeiro (LRF, Bloco VII)
 
@@ -109,3 +109,16 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 > - **Sequência invertida (1):** captação → cruzamento → seleção.
 > - **Leitura da lacuna (1):** respondi o módulo errado dentro da mesma frase. Não registrado no caderno.
 > - **Funcionou:** todos os pontos errados voltaram certos no lote seguinte, com outra redação.
+
+## Direito Tributário (CTN: Fiscalização Tributária)
+
+**Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 3 entradas)
+
+> [!todo] Próxima sessão
+> Passar para **Extinção do Crédito Tributário** (3 erros no caderno: extinção × suspensão, compensação e Súmulas 460 e 461 do STJ, art. 161, §2º). No heading de Fiscalização, ainda sem treino: art. 194 (competência e poderes da fiscalização), art. 198, §3º, incisos I e IV (representação fiscal e benefício de pessoa jurídica) e art. 199, parágrafo único (permuta com Estados estrangeiros).
+
+> [!info]- Desempenho na `/aula` de 13/10 (17 de 20, 85%)
+> Lotes: 3/3, 3/5, 3/4, 5/5, 3/3 (o último no estilo IBAM, A–D).
+> - **Requisitar × compartilhar, art. 198 §4º × §5º (2):** o §5º compartilha as bases *independentemente de requisição* e sem convênio. Voltou certo em dois ângulos e a fila marca como dominado.
+> - **Desconfiar de item literal (1):** Errado no art. 196, parágrafo único (termo no livro fiscal exibido, senão cópia autenticada). Voltou certo no lote 5.
+> - **Funcionou:** identificar o acréscimo inventado no fim da frase ("pedido prévio", "só privadas", "cópia simples", "ordem judicial").
