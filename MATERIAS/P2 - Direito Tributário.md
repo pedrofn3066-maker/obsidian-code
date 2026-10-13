@@ -2005,7 +2005,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 ## Administração Tributária;  
 
 ### Fiscalização Tributária (arts. 194 a 200 do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 3.5] [peso:: 3] [prova:: 2] ✅ 2026-10-13
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/603?indice=1&materia=602)
 
 _Art. 197. Mediante intimação escrita, são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros

@@ -15,6 +15,11 @@ questões das provas IBAM que o cobraram. A ordem vem de uma prioridade calculad
             × (1 + 0,4 × erros registrados, máx. 5)
             × (1 + 0,2 × provas que cobraram, máx. 5)
 
+Os itens que o Pedro treinou com a skill /aula (certos e errados) ficam em Questoes/Aula/AAAA-MM-DD.md,
+uma linha por item, e entram aqui: coluna "Aula" nos painéis, linha "Treino /aula" em cada tópico e, com 3 ou
+mais itens no heading, o acerto da aula conta como mais um caderno no "seu acerto". Formato da tabela em
+.agents/skills/aula/registro.md.
+
 O que o Pedro escreve em "## ✍️ Minhas anotações", no fim de cada nota, é preservado a cada geração.
 Só lê o cofre; escreve apenas dentro de REVISAO DE VESPERA/.
 """
@@ -27,6 +32,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "REVISAO DE VESPERA"
+AULA = RAIZ / "Questoes" / "Aula"
+RESULTADOS_AULA = ("certa", "errada", "certa-motivo-errado")
 MARCA_MANUAL = "## ✍️ Minhas anotações"
 DIA_PROVA = date(2026, 10, 18)
 
@@ -99,7 +106,7 @@ def indexar_erros():
                     partes = [p.strip() for p in tit.split("·")]
                     fonte = re.split(r"\s+—\s+", partes[-1])[0] if len(partes) > 1 else ""
                     atual = {"arq": f.stem, "dia": m.group(1), "mes": m.group(2), "tema": limpa(tema, 160),
-                             "fonte": limpa(fonte, 120), "marquei": "", "gab": "", "resposta": "", "links": set()}
+                             "fonte": limpa(fonte, 120), "marquei": "", "gab": "", "resposta": "", "links": set(), "links_txt": {}}
                     saida.append(atual)
                     espera_resp = False
                     continue
@@ -117,6 +124,45 @@ def indexar_erros():
                     espera_resp = False
                 for nota, head in re.findall(r"\[\[([^\]#|]+)#([^\]|]+)", sem):
                     atual["links"].add((norm(nota), norm(head)))
+                    atual["links_txt"][(norm(nota), norm(head))] = (nota.strip(), head.strip())
+    return saida
+
+
+def indexar_aula():
+    """Uma por linha da tabela de Questoes/Aula/*.md, em ordem cronológica (arquivo = AAAA-MM-DD).
+    {'arq','nota','head','nota_txt','head_txt','res','conceito','lote','estilo','angulo'}.
+    Colunas lidas pelo cabeçalho (Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno);
+    sem cabeçalho, vale a ordem antiga de 8 colunas sem Ângulo."""
+    saida = []
+    if not AULA.is_dir():
+        return saida
+    padrao = {"lote": 0, "heading": 1, "conceito": 2, "estilo": 3, "resultado": 6}
+    for f in sorted(AULA.glob("*.md")):
+        col = dict(padrao)
+        for l in f.read_text(encoding="utf-8").split("\n"):
+            if not l.lstrip().startswith("|"):
+                continue
+            cel = [c.strip() for c in l.strip().strip("|").split("|")]
+            nomes = [norm(c) for c in cel]
+            if "resultado" in nomes and "heading" in nomes:
+                col = {n: i for i, n in enumerate(nomes)}
+                col["angulo"] = col.get("angulo", col.get("ângulo", -1))
+                continue
+            i_res = col.get("resultado", 6)
+            if len(cel) <= i_res or cel[i_res].lower() not in RESULTADOS_AULA:
+                continue
+            m = re.search(r"\[\[([^\]#|]+)#([^\]|]+)", cel[col.get("heading", 1)])
+            if not m:
+                continue
+
+            def cell(nome, i=None):
+                j = col.get(nome, i if i is not None else -1)
+                return cel[j] if 0 <= j < len(cel) else ""
+            saida.append({"arq": f.stem, "nota": norm(m.group(1)), "head": norm(m.group(2)),
+                          "nota_txt": m.group(1).strip(), "head_txt": m.group(2).strip(),
+                          "res": cel[i_res].lower(), "conceito": limpa(cell("conceito", 2), 120),
+                          "lote": cell("lote", 0), "estilo": cell("estilo", 3),
+                          "angulo": cell("angulo").strip().lower()})
     return saida
 
 
@@ -237,7 +283,7 @@ def descendentes(u):
     return alvos
 
 
-def enriquecer(mantidos, erros, provas):
+def enriquecer(mantidos, erros, provas, aula=()):
     prov_rows = list(pr.linhas_registro(pr.PASTA))
     for _b, u in mantidos:
         stem = u.nota_exibida().stem
@@ -248,6 +294,11 @@ def enriquecer(mantidos, erros, provas):
         u.provas_q = [r for r in prov_rows if norm(r["nota"]) == stem_n and norm(r["heading"]) in alvos]
         u.provas_n = len({r["prova"] for r in u.provas_q if pr.valida(r)})
         a, ncad = acerto_unidade(u)
+        u.aula = [x for x in aula if x["nota"] == stem_n and x["head"] in alvos]
+        u.aula_ok = sum(1 for x in u.aula if x["res"] == "certa")
+        if len(u.aula) >= 3:
+            ap = u.aula_ok / len(u.aula)
+            a = ap if a is None else (a * ncad + ap) / (ncad + 1)
         u.acerto, u.ncad = a, ncad
         fd = 1 + 1.5 * (1 - a) if a is not None else 1.25
         fe = 1 + 0.4 * min(len(u.erros), 5)
@@ -270,7 +321,13 @@ def motivos(u):
     p.append(f"acerto {u.acerto * 100:.0f}% em {u.ncad} caderno(s)" if u.acerto is not None else "sem caderno ainda")
     p.append(f"{len(u.erros)} erro(s)")
     p.append(f"{u.provas_n} prova(s) IBAM")
+    if u.aula:
+        p.append(f"aula {u.aula_ok}/{len(u.aula)} certas")
     return " · ".join(p)
+
+
+def aula_txt(u):
+    return f"{u.aula_ok}/{len(u.aula)}" if u.aula else "—"
 
 
 def nome_h(u):
@@ -291,6 +348,14 @@ def bloco_topico(u):
     if extra:
         L += ["", f"> Também cobre no edital: {'; '.join(extra[:8])}"]
     L += ["", f"![[{link}]]", ""]
+    if u.aula:
+        L.append(f"> [!abstract]- 🎓 Treino /aula neste tópico ({u.aula_ok} de {len(u.aula)} certas)")
+        for x in u.aula[:12]:
+            marca = "✅" if x["res"] == "certa" else ("⚠️ acertou com motivo errado" if x["res"] == "certa-motivo-errado" else "❌")
+            L.append(f"> - {marca} {x['conceito']} ({x['arq']})")
+        if len(u.aula) > 12:
+            L.append(f"> - (+{len(u.aula) - 12} item(ns))")
+        L.append("")
     if u.erros:
         L.append(f"> [!failure]- 🟥 Meus erros anteriores neste tópico ({len(u.erros)})")
         for e in u.erros[:12]:
@@ -357,7 +422,8 @@ def main():
     mantidos, sem_heading = consolidar(todas)
     erros = indexar_erros()
     RESPOSTAS.update(indexar_resposta_provas())
-    enriquecer(mantidos, erros, RESPOSTAS)
+    aula_todas = indexar_aula()
+    enriquecer(mantidos, erros, RESPOSTAS, aula_todas)
     unidades = [u for _b, u in mantidos]
     faixas(unidades)
 
@@ -388,12 +454,12 @@ def main():
         cont = {f: sum(1 for u in us if u.faixa == f) for f, _ in FAIXAS}
         L.append("## Visão geral")
         L.append("")
-        L.append("| Faixa | Heading do cofre | Tópico do edital | Acerto | Erros | Provas IBAM |")
-        L.append("| --- | --- | --- | --- | --- | --- |")
+        L.append("| Faixa | Heading do cofre | Tópico do edital | Acerto | Aula | Erros | Provas IBAM |")
+        L.append("| --- | --- | --- | --- | --- | --- | --- |")
         simb = {"alta": "🔴", "media": "🟡", "baixa": "⚪"}
         for u in us:
             ac_u = f"{u.acerto * 100:.0f}%" if u.acerto is not None else "—"
-            L.append(f"| {simb[u.faixa]} | {nome_h(u)} | {u.santos or u.topico} | {ac_u} | {len(u.erros)} | {u.provas_n} |")
+            L.append(f"| {simb[u.faixa]} | {nome_h(u)} | {u.santos or u.topico} | {ac_u} | {aula_txt(u)} | {len(u.erros)} | {u.provas_n} |")
         L.append("")
         for faixa, rotulo in FAIXAS:
             sel = [u for u in us if u.faixa == faixa]
@@ -420,15 +486,27 @@ def main():
          f"> [!warning] Temporário\n> Pasta de revisão até a prova de **18/10/2026** (faltam {dias_p} dia(s)). Gerada por `PY/revisao-vespera.py`; "
          f"fora do git. Apague a pasta depois da prova.", "",
          "## Matérias, da mais urgente para a menos", "",
-         "| # | Matéria | Peso do bloco | Acerto (Diario) | 🔴 | 🟡 | ⚪ | Erros | Provas IBAM |",
-         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+         "| # | Matéria | Peso do bloco | Acerto (Diario) | Aula (certas/feitas) | 🔴 | 🟡 | ⚪ | Erros | Provas IBAM |",
+         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     ordem = sorted(resumo, key=lambda r: -sum(u.score for u in r[3] if u.faixa == "alta"))
     for n, (k, arq, titulo, us, cont, ac, tq) in enumerate(ordem, 1):
         pesos = {u.bloco_peso for u in us}
         peso = f"{max(pesos):g}" if pesos else "—"
         ac_t = f"{ac * 100:.0f}% ({tq})" if ac is not None else "—"
-        L.append(f"| {n} | [[{arq}]] | {peso} | {ac_t} | {cont['alta']} | {cont['media']} | {cont['baixa']} | "
+        feitas = sum(len(u.aula) for u in us)
+        aula_t = f"{sum(u.aula_ok for u in us)}/{feitas}" if feitas else "—"
+        L.append(f"| {n} | [[{arq}]] | {peso} | {ac_t} | {aula_t} | {cont['alta']} | {cont['media']} | {cont['baixa']} | "
                  f"{sum(len(u.erros) for u in us)} | {sum(u.provas_n for u in us)} |")
+    if aula_todas:
+        por_dia = {}
+        for x in aula_todas:
+            ok, tot = por_dia.get(x["arq"], (0, 0))
+            por_dia[x["arq"]] = (ok + (x["res"] == "certa"), tot + 1)
+        L += ["", "## Treino /aula (todas as matérias)", "", "| Dia | Certas / feitas |", "| --- | --- |"]
+        for dia, (ok, tot) in sorted(por_dia.items(), reverse=True):
+            L.append(f"| [[{dia}]] | {ok}/{tot} |")
+        L.append("")
+        L.append("> Itens que acertou com motivo errado contam como não certos. Os errados também entram no caderno de erros e aparecem em \"Meus erros anteriores\" de cada tópico.")
     L += ["", "## Sequência sugerida", "",
           "Divide as matérias pelos dias em que ainda dá tempo, equilibrando a carga (🔴 pesa 1, 🟡 pesa 0,5, ⚪ pesa 0,2). "
           "O último dia antes da prova fica livre para reler só os 🔴 e os seus erros.", ""]

@@ -78,6 +78,26 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/10
+
+> [!calendar]- 📅 13/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
+> > Julgue: para a suspensão do pagamento do IBS, a certificação da exportadora no Programa OEA fica condicionada à anuência apenas da RFB.
+> >
+> > **Marquei:** Certo · **Gabarito:** Errado
+> >
+> > > [!success] ✅ Resposta — Errado: a anuência é das <span class="g-comp">administrações tributárias estadual e municipal</span> de domicílio da empresa, e só vale para o <span class="g-num">IBS</span>
+> > > A habilitação (§ 1º) é ato conjunto do CGIBS e da RFB; a anuência do § 2º é outra coisa.
+> >
+> > > [!warning] Pegadinha
+> > > Trocar o sujeito da anuência (RFB no lugar de Estados e Municípios). A nota resume o art. 82 e omite o § 2º.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 82, § 2º: "Para fins da suspensão do pagamento do IBS, a certificação a que se refere o inciso I do caput deste artigo será condicionada à anuência das administrações tributárias estadual e municipal de domicílio da empresa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · Fonte: Resumo LC 214 Tít. I (pdf-md linha 1416; a nota não traz o § 2º). Lastro: o dispositivo, não a questão.
+
 ### 12/10
 
 > [!calendar]- 📅 12/10/2026 (13 dúvidas · clique para expandir)

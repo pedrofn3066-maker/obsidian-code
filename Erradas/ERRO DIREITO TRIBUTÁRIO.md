@@ -109,6 +109,60 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/10
+
+> [!calendar]- 📅 13/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 196, p.ú.: onde se lavram os termos de início
+> > (Certo/Errado) Os termos de início de fiscalização (art. 196) serão lavrados, sempre que possível, em um dos livros fiscais exibidos. Quando lavrados em separado, entrega-se à pessoa fiscalizada cópia autenticada pela autoridade.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Certo, cópia fiel do parágrafo único: <span class="g-cond">sempre que possível</span>, no livro fiscal exibido; se em separado, <span class="g-comp">cópia autenticada</span> à pessoa fiscalizada.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiei de item literal sem pegadinha. Mesmo padrão da entrada de 12/10 (compartilhamento independe de requisição). A nota não traz o art. 196.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 196. A autoridade administrativa que proceder ou presidir a quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o início do procedimento, na forma da legislação aplicável, que fixará prazo máximo para a conclusão daquelas. Parágrafo único. Os termos a que se refere este artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado deles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere este artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2062 a 2068). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 198, §4º × §5º: requisitar × compartilhar
+> > (Certo/Errado) A administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo a órgãos ou entidades, públicos ou privados, que operem cadastros e registros. Para o compartilhamento de bases de dados cadastrais e patrimoniais pela administração pública, exige-se requisição prévia.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado. O §4º é a **requisição**; o §5º manda a administração pública colaborar com o compartilhamento de bases <span class="g-cond">independentemente da requisição</span> do §4º.
+> >
+> > > [!warning] Pegadinha
+> > > Misturei os dois mecanismos, o mesmo erro de 12/10. A primeira frase do item estava certa e escondia a segunda, trocada.
+> >
+> > > [!quote]- Texto literal
+> > > § 4º Sem prejuízo do disposto no art. 197, a administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, inclusive por obrigação legal, operem cadastros e registros ou controlem operações de bens e direitos. § 5º Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2103 a 2118, p.85); nota P2 Direito Tributário:2053 e 2063. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 198, §4º e §5º: múltipla escolha, requisito inventado
+> > (A–E) Sobre os §§4º e 5º do art. 198 do CTN, assinale a **correta**. (A) O §4º alcança só órgãos públicos. (B) O §5º depende de convênio prévio. (C) O §4º é "sem prejuízo do disposto no art. 197". (D) O §5º trata de sigilo divulgável a terceiros. (E) O §4º dispensa que a informação seja de sujeito passivo de crédito tributário.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > O §4º abre com <span class="g-cond">sem prejuízo do disposto no art. 197</span>: a requisição convive com o dever de informar mediante intimação escrita. O §5º vale <span class="g-cond">independentemente da requisição</span>, sem convênio ou outra condição.
+> >
+> > > [!warning] Pegadinha
+> > > Aceitei um requisito que o artigo não cita (convênio prévio). A banca cria condição nova para tornar o §5º mais restrito. A: o §4º diz "públicos ou privados". E: a informação é de "sujeito passivo de crédito tributário".
+> >
+> > > [!quote]- Texto literal
+> > > § 4º Sem prejuízo do disposto no art. 197, a administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, inclusive por obrigação legal, operem cadastros e registros ou controlem operações de bens e direitos. § 5º Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2103 a 2118, p.85). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+
 ### 12/10
 
 > [!calendar]- 📅 12/10/2026 (1 dúvida · clique para expandir)
