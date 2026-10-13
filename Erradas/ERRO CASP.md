@@ -57,6 +57,128 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — RP não processados: o saldo a pagar desconta pagos e cancelados, não liquidados
+> > No Quadro de Restos a Pagar Não Processados, o saldo a pagar é: inscritos em exercícios anteriores + inscritos em 31/12 do exercício anterior − pagos − ______. (lacuna, sem opções)
+> >
+> > **Marquei:** 🟥 liquidados · **Gabarito:** 🟩 cancelados
+> >
+> > > [!success] ✅ Resposta — cancelados
+> > > Saldo a pagar (f) = (a + b − d − e): inscritos em exercícios anteriores + inscritos em 31/12 − pagos − cancelados. Liquidados (c) não entra na fórmula: liquidar não tira o resto a pagar do saldo, só o pagamento ou o cancelamento tiram.
+> >
+> > > [!warning] Pegadinha
+> > > "Liquidados" é a coluna vizinha entre inscritos e pagos. Mesmo padrão do Saldo da Dotação (inicial × atualizada): coluna trocada.
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, item 2.5.2 (via nota)
+> > > "Saldo a Pagar: Compreende o saldo, em 31 de dezembro, dos valores inscritos e ainda não pagos. Corresponde aos valores inscritos nos exercícios anteriores deduzidos dos valores pagos ou cancelados ao longo do exercício de referência."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Restos a pagar — os dois quadros]] · Fonte: nota:1427 e 1437. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — RP não processados "inscritos em 31/12" (item literal tratado como falso)
+> > (C/E) Os restos a pagar não processados "inscritos em 31 de dezembro do exercício anterior" são os relativos ao exercício imediatamente anterior que não foram cancelados porque tiveram seu prazo de validade prorrogado.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > Cópia fiel do MCASP. A coluna "inscritos em exercícios anteriores" exclui o exercício imediatamente anterior; a de "31 de dezembro do exercício anterior" é só ele.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiança de item literal (2ª vez no dia, depois do Superávit/Déficit com traço). Quando o enunciado é cópia fiel, não existe detalhe trocado: confira se cada parte bate com o que você estudou antes de procurar erro.
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, item 2.5.2
+> > > "Inscritos em 31 de Dezembro do Exercício Anterior: Compreende o valor de restos a pagar não processados relativos ao exercício imediatamente anterior que não foram cancelados porque tiveram seu prazo de validade prorrogado."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Restos a pagar — os dois quadros]] · Fonte: nota:1427; pdf-md `MCASP 11a Edicao.md`:5762. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — despesa por grupo de natureza, não por função
+> > A despesa é detalhada por categoria econômica e ______ de natureza da despesa, e a receita por categoria econômica e ______. (lacuna, sem opções)
+> >
+> > **Marquei:** 🟥 função / origem · **Gabarito:** 🟩 grupo / origem
+> >
+> > > [!success] ✅ Resposta — grupo / origem
+> > > Despesa: categoria econômica e **grupo de natureza da despesa**. A classificação **funcional** é apenas complementar à por natureza, não é o critério de detalhamento do Quadro Principal.
+> >
+> > > [!warning] Pegadinha
+> > > Segunda vez no dia errando o eixo de classificação (antes: "fonte"/"empenho"; agora: "função"). O enunciado já trazia "de natureza da despesa": a palavra que falta é "grupo".
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, itens 2.1 e 2.2.1
+> > > "[...] as despesas por categoria econômica e grupo de natureza da despesa [...]" / "No caso da despesa, a classificação funcional também será utilizada complementarmente à classificação por natureza."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] · Fonte: nota:1304; pdf-md `MCASP 11a Edicao.md`:5687 e 5692. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — Superávit lançado, Déficit com traço (item literal tratado como falso)
+> > (C/E) Se as receitas realizadas forem superiores às despesas empenhadas, a diferença é lançada na linha Superávit, e a linha Déficit, junto às receitas, é preenchida com um traço (−).
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > Texto fiel ao MCASP: receita > despesa gera Superávit (XIII), e a linha Déficit (VI) leva um traço, indicando valor inexistente ou nulo.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiança de item literal: o item estava todo correto e foi tratado como trocado. Quando o item junta duas verdades já estudadas (regra + posição da linha), confira cada parte antes de procurar erro.
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, item 2.5.1
+> > > "Se as receitas realizadas forem superiores às despesas empenhadas, essa diferença será lançada na linha Superávit (XIII). Nesse caso, a linha Déficit (VI) deverá ser preenchida com um traço (-), indicando valor inexistente ou nulo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] · Fonte: nota:1387; pdf-md `MCASP 11a Edicao.md`:5741. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — Déficit junto às receitas, Superávit junto às despesas
+> > No Balanço Orçamentário, o Déficit é apresentado junto às ______ e o Superávit junto às ______. (lacuna, sem opções)
+> >
+> > **Marquei:** 🟥 despesas / receitas · **Gabarito:** 🟩 receitas / despesas
+> >
+> > > [!success] ✅ Resposta — Déficit junto às receitas; Superávit junto às despesas
+> > > O Déficit (diferença negativa entre receita realizada e despesa empenhada) fica na parte das receitas; o Superávit, na parte das despesas. O outro lado leva um traço (−).
+> >
+> > > [!warning] Pegadinha
+> > > Os dois lados invertidos. Truque: o lado "mais baixo" recebe a linha para fechar a balança. Déficit → receita (precisa de reforço para empatar); Superávit → despesa.
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, item 2.5.1
+> > > "O déficit é apresentado junto às receitas a fim de demonstrar o equilíbrio do Balanço Orçamentário." / "O superávit é apresentado junto às despesas a fim de demonstrar o equilíbrio do Balanço Orçamentário."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] · Fonte: nota:1387; pdf-md `MCASP 11a Edicao.md`:5741 e 5762. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — Saldo da Dotação = Dotação Atualizada − Despesas Empenhadas
+> > O Saldo da Dotação (coluna j) é calculado como Dotação ______ menos Despesas ______. (lacuna, sem opções)
+> >
+> > **Marquei:** 🟥 inicial / empenhadas · **Gabarito:** 🟩 atualizada / empenhadas
+> >
+> > > [!success] ✅ Resposta — Dotação Atualizada − Despesas Empenhadas (f − g)
+> > > O saldo é a dotação ainda não empenhada, calculada sobre a dotação já atualizada pelos créditos adicionais, não sobre a inicial.
+> >
+> > > [!warning] Pegadinha
+> > > Trocar a coluna (inicial × atualizada), como na questão de disponibilidade orçamentária de 02/10 (IBAM Jundiaí). Acertou "empenhadas".
+> >
+> > > [!quote]- Texto literal: nota, colunas do Quadro Principal
+> > > "Dotação Atualizada: inicial + créditos adicionais abertos ou reabertos + atualizações monetárias após a LOA, menos anulações e cancelamentos." / "Saldo da Dotação: dotação não empenhada (f − g)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] · Fonte: nota:1350 e 1363; pdf-md `MCASP 11a Edicao.md`:5687. O lastro é o dispositivo, não a questão.
+>
+> > [!question]- 12/10 · CASP · Treino de Balanço Orçamentário (item ilustrativo, sem lastro de prova) — receita por origem, despesa por grupo de natureza
+> > No Quadro Principal do Balanço Orçamentário, a receita é detalhada por categoria econômica e ______, e a despesa por categoria econômica e ______. (lacuna, sem opções)
+> >
+> > **Marquei:** 🟥 "Fonte" / "empenho" · **Gabarito:** 🟩 origem / grupo de natureza da despesa
+> >
+> > > [!success] ✅ Resposta — origem / grupo de natureza da despesa
+> > > Receita se detalha por categoria econômica e **origem**; despesa, por categoria econômica e **grupo de natureza da despesa**. "Fonte" (de recursos / no PCASP) e "empenho" (coluna da despesa) não são critérios de detalhamento do Quadro Principal.
+> >
+> > > [!warning] Pegadinha
+> > > Mesmo erro de 23/09 (IBAM Cubatão): trocar os critérios. Em lacuna, sem opções, a lembrança falhou. Em item pronto (C/E) você acertou. Truque: receita nasce de uma ORIGEM; despesa se agrupa em GRUPO de natureza.
+> >
+> > > [!quote]- Texto literal: MCASP 11ª ed., Parte V, item 2.1
+> > > "O Balanço Orçamentário demonstrará as receitas detalhadas por categoria econômica e origem [...]. Demonstrará, também, as despesas por categoria econômica e grupo de natureza da despesa, discriminando a dotação inicial, a dotação atualizada para o exercício, as despesas empenhadas, as despesas liquidadas, as despesas pagas e o saldo da dotação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] · Fonte: nota:1304; pdf-md `MCASP 11a Edicao.md`:5687. O lastro é o dispositivo, não a questão.
+
 ### 06/10
 
 > [!calendar]- 📅 06/10/2026 (6 dúvidas · clique para expandir)

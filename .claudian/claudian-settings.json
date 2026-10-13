@@ -2,7 +2,7 @@
   "userName": "pedro",
   "permissionMode": "yolo",
   "model": "opus",
-  "effortLevel": "medium",
+  "effortLevel": "low",
   "serviceTier": "default",
   "enableAutoTitleGeneration": true,
   "titleGenerationLocale": "pt",
@@ -150,7 +150,7 @@
     "claude": "opus"
   },
   "savedProviderEffort": {
-    "claude": "medium"
+    "claude": "low"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {

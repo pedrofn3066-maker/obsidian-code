@@ -929,7 +929,7 @@ Quadro: exemplos do item 17.
 ## - Procedimentos contábeis específicos
 - [ ] status [dom:: 0] [peso:: 3]
 ## - PCASP e escrituração contábil pública
-- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-19
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-10-12
 
 **Fonte:** MCASP 11ª edição (STN), Parte IV — Plano de Contas Aplicado ao Setor Público. **Base normativa da edição vigente:** Portaria Conjunta STN/SOF nº 26/2024, Portaria Conjunta STN/SRPC nº 25/2024 e Portaria STN/MF nº 2.016/2024 (todas de 18/12/2024) — é daí que vem a obrigatoriedade e a competência da STN para criar/alterar/codificar as contas.
 

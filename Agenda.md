@@ -5,7 +5,7 @@ atualizado: 2026-10-12
 
 # Agenda
 
-Um heading por matéria em que treinei questões. Cada um traz **o que fazer na próxima sessão** e um resumo curto do desempenho. Os números de 12/10 vêm das entradas gravadas hoje nos cadernos de erros. Só o heading de Constitucional de Santos tem placar (21/34), porque foi o único feito com a `/aula` nesta conversa. Nos outros há só a contagem de erros registrados.
+Um heading por matéria em que treinei questões. Cada um traz **o que fazer na próxima sessão** e um resumo curto do desempenho. Os números de 12/10 vêm das entradas gravadas hoje nos cadernos de erros. Só os headings de Constitucional de Santos (21/34) e de Fiscalização e Tecnologia (22/31) têm placar, porque foram os feitos com a `/aula`. Nos outros há só a contagem de erros registrados.
 
 > [!tip] Regra de ouro dos erros de hoje
 > Em quase todos os cadernos o erro foi **de leitura, não de conteúdo**: marcar Errado em cópia fiel da lei, ou aceitar uma palavra, número ou instituto vizinho. Antes de marcar, nomeio o que o item **garante** e o que ele **nega**. Item que só **corta** texto não está errado. Só marco Errado quando uma palavra for **trocada**.
@@ -66,7 +66,7 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 ## Auditoria (SPED)
 
-**Caderno:** [[ERRO AUDITORIA]] (bloco `12/10`, 7 entradas)
+**Caderno:** [[ERRO AUDITORIA]] (bloco `12/10`, 9 entradas)
 
 > [!todo] Próxima sessão
 > Lote só de **pares vizinhos** em lacuna: ECD × ECF, EFD-Contribuições × EFD-Reinf, CT-e × MDF-e, e "usuários × quem entrega" no Decreto 6.022/2007 (órgãos usuários são da administração federal).
@@ -86,10 +86,26 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 ## Legislação Tributária Municipal de Santos (CTM, art. 105)
 
-**Caderno:** [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]] (bloco `12/10`, 6 entradas)
+**Caderno:** [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]] (bloco `12/10`, 7 entradas)
 
 > [!todo] Próxima sessão
 > Quadro das **Notas 1 a 5 do art. 105** (minimercado, supermercado, superloja, loja de departamentos) e lote de lacunas: "3; 24" itens, 50% no lugar de 30% nas subagências, isenção no sábado de **Carnaval**.
 
 > [!info]- Desempenho
 > Troca de nota (Nota 3 × Nota 4), percentual (50% × 30%) e termo (Carnaval × feriado). Classificação dos estabelecimentos é lista longa e pede tabela.
+
+## Fiscalização e Tecnologia (Santos): LGPD, sistemas eletrônicos e bases de dados
+
+**Headings:** [[P2 - Legislação Tributária Municipal de Santos#Proteção de Dados Pessoais na Administração Tributária (LGPD × Sigilo Fiscal)]] · [[P2 - Legislação Tributária Municipal de Santos#Sistemas Eletrônicos de Fiscalização]] · [[P2 - Legislação Tributária Municipal de Santos#Bases de Dados Fiscais]] · [[P2 - Legislação Tributária Municipal de Santos#Cadastro de imóveis rurais: cartório × INCRA (Lei 4.947/1966, art. 22, §§ 7º e 8º)|Cadastro de imóveis rurais]] · **Cadernos:** [[ERRO AUDITORIA]], [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]], [[ERRO DIREITO TRIBUTÁRIO]] (blocos `12/10`)
+
+> [!todo] Próxima sessão
+> Reler a **volta do cadastro de imóveis rurais** (INCRA → **código** → **de ofício** → **todo mês**) e treinar um lote só dela, com um item de cópia fiel misturado. Ainda sem treino na LGPD: vedação de compartilhar dados de saúde e prazos do titular. DTE e NFS-e de Santos têm pouco conteúdo literal no cofre (só a NFS-e tem PDF, o Decreto 10.324/2024).
+
+> [!info]- Desempenho na `/aula` de 12/10 (22 de 31, 71%)
+> Lotes: 3/3, 4/4 (LGPD); 2/4, 4/4 (sistemas eletrônicos); 2/4, 3/4 (bases de dados); 2/4, 2/4 (cadastro de imóveis rurais). Os reforços de ECF × EFD-ICMS/IPI ficaram fora do placar.
+> - **Contaminação de nome ou sigla (2):** NFS-e dentro do SPED; IPI na ECF (é da EFD-ICMS/IPI).
+> - **Desconfiar de item literal (2):** "independentemente de requisição" e a ida do cartório ao INCRA, ambos marcados Errado.
+> - **Detalhes da volta do cadastro rural (3):** "anualmente" no lugar de mensal, "dados" no lugar de códigos, "a pedido" no lugar de de ofício. Registrado no caderno.
+> - **Sequência invertida (1):** captação → cruzamento → seleção.
+> - **Leitura da lacuna (1):** respondi o módulo errado dentro da mesma frase. Não registrado no caderno.
+> - **Funcionou:** todos os pontos errados voltaram certos no lote seguinte, com outra redação.

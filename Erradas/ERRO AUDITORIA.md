@@ -81,7 +81,7 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 ### 12/10
 
-> [!calendar]- 📅 12/10/2026 (7 dúvidas · clique para expandir)
+> [!calendar]- 📅 12/10/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — Decreto 6.022/2007: usuários × quem entrega os livros
 > > (Múltipla escolha, assinale a INCORRETA) Sobre os usuários do SPED: (D) Os microempresários e as empresas de pequeno porte, que apresentam seus livros ao sistema. [...] (E) Todos os usuários estabelecem, no âmbito de suas competências, a obrigatoriedade, a periodicidade e os prazos de apresentação dos livros e documentos.
 > >
@@ -200,6 +200,40 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1268–1269; não achei o texto original (Portal SPED / IN RFB). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — NFS-e não é módulo do SPED
+> > (Certo/Errado) A NFS-e, nota fiscal de serviço do ISSQN, é um dos módulos do SPED, ao lado da NF-e e do CT-e.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Errado: a <span class="g-comp">NFS-e</span> é nota de **serviço** do imposto **municipal** e **não** é módulo do SPED. Os módulos são ECD, ECF, EFD-ICMS/IPI, EFD-Contribuições, EFD-Reinf, NF-e, CT-e, MDF-e e NFC-e.
+> >
+> > > [!warning] Pegadinha
+> > > Contaminação por nome: "NFS-e" parece da família da NF-e e da NFC-e, mas a NF-e (modelo 55) é de mercadoria. Voltou a acertar com outra redação no mesmo dia.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1281: "**NFS-e** (nota de serviço, imposto municipal) não é módulo do SPED e não está no mapa; não confundir."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1256–1281; não achei o texto original (Portal SPED). Item do /aula, inventado: o lastro é a nota, não a questão.
+>
+> > [!question]- 12/10 · Auditoria · Treino de SPED (item ilustrativo, sem lastro de prova) — ECF apura IRPJ e CSLL, não IPI
+> > (Lacuna) No SPED, a ECF escritura a apuração do ______ e da ______ (dois tributos sobre o lucro), e substituiu a antiga DIPJ.
+> >
+> > **Marquei:** 🟥 IR / IPI · **Gabarito:** 🟩 IRPJ / CSLL
+> >
+> > > [!success] Resposta
+> > > A ECF escritura a apuração do <span class="g-comp">IRPJ e da CSLL</span>. Acertei a primeira parte (IR); errei a segunda.
+> >
+> > > [!warning] Pegadinha
+> > > Contaminação de sigla: o IPI aparece na **EFD-ICMS/IPI**, outro módulo do SPED (livros fiscais de ICMS e IPI). A ECF é do imposto de renda e da contribuição sobre o lucro.
+> >
+> > > [!quote]- Texto da nota
+> > > P1 Auditoria:1268: ECF = "Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ". EFD-ICMS/IPI = "Livros fiscais de ICMS e IPI (entradas, saídas, apuração, inventário, CIAP, produção e estoque)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]. Fonte: nota P1 Auditoria:1256–1281; não achei o texto original (Portal SPED). Item do /aula, inventado: o lastro é a nota, não a questão.
 
 ### 08/10
 

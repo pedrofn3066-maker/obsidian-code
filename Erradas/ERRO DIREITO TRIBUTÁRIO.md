@@ -109,6 +109,26 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 12/10
+
+> [!calendar]- 📅 12/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 12/10 · Direito Tributário · Treino de bases de dados fiscais (item ilustrativo, sem lastro de prova) — compartilhamento independe de requisição
+> > (Certo/Errado) Os órgãos e entidades da administração pública direta e indireta, de qualquer dos Poderes, devem colaborar com a administração tributária compartilhando suas bases de dados de natureza cadastral e patrimonial, mesmo que ela não faça uma requisição.
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Certo, cópia fiel: o dever de colaborar com o compartilhamento existe <span class="g-cond">independentemente de requisição</span>. A requisição (cadastros e registros públicos ou privados) é outro mecanismo, vizinho.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiei de item literal: a expressão "mesmo que não faça requisição" parece exagero, mas é o texto da lei. Mesmo padrão da entrada de 12/10 sobre usuários do SPED.
+> >
+> > > [!quote]- Texto da nota
+> > > P2 Direito Tributário:2063: "Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: nota P2 Direito Tributário:2053 e 2063 (art. 198, § 5º, LC 208/2024); a nota de Santos (Bases de Dados Fiscais, linha 6100) repete a regra. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+
 ### 11/10
 
 > [!calendar]- 📅 11/10/2026 (2 dúvidas · clique para expandir)

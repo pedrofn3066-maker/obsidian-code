@@ -1272,6 +1272,15 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 | Manifesto Eletrônico de Documentos Fiscais | **MDF-e** | Vincula os documentos fiscais transportados em um mesmo veículo |
 | Nota Fiscal de Consumidor Eletrônica | **NFC-e** (modelo 65) | Substitui o cupom fiscal no varejo |
 
+> [!tip]- Lupa: mapa visual (livros × notas)
+> ![[SPED - mapa visual (Gemini).jpg|600]]
+>
+> - **Livros = a empresa CONTA** (escritura): ECD, ECF, EFD-ICMS/IPI, EFD-Contribuições, EFD-Reinf.
+> - **Notas = a empresa EMITE**: NF-e (55), NFC-e (65), CT-e, MDF-e.
+> - ⚠️ A imagem escreve "NFC-e modelo" sem o número; o **modelo 65** está na tabela acima, e a NF-e é a **55**.
+> - **NFS-e** (nota de serviço, imposto municipal) não é módulo do SPED e não está no mapa; não confundir.
+> - Fonte: imagem gerada no Gemini como mnemônico, sem lastro próprio. Os fatos foram conferidos contra a tabela acima e o Decreto 6.022/2007.
+
 > [!info]- Ponte
 > - O Decreto 6.022/2007, logo acima, é a **norma-mãe**: cria o SPED como sistema único; cada módulo desta tabela tem sua **própria norma regulamentadora** (Convênios/Ajustes SINIEF, Instruções Normativas da RFB).
 > - **ECD e ECF** são detalhados em [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]], adiante nesta nota.

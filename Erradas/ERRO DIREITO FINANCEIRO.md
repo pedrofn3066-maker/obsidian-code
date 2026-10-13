@@ -94,7 +94,7 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 
 ### 12/10
 
-> [!calendar]- 📅 12/10/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 12/10/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — empresa estatal dependente: aumento de participação acionária fica de fora
 > > (C/E) Empresa estatal dependente é a empresa controlada que receba do ente controlador recursos financeiros para pagamento de despesas com pessoal, de custeio em geral ou de capital, incluídos, no último caso, os provenientes de aumento de participação acionária.
 > >
@@ -216,6 +216,47 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > **Fonte:** LC 101 Guruja, p. 11–12 (o lastro é o dispositivo, não a questão).
 > >
 > > - Revisar art. 21 LRF: nulidade, 180 dias finais do mandato, parcelas após o mandato #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — terceirização que substitui servidor continua sendo despesa de pessoal
+> > (C/E) Uma prefeitura contrata empresa para fornecer mão de obra no lugar de servidores que se aposentaram. Pela LRF, o valor do contrato continua contando como despesa de pessoal, ainda que o pagamento seja feito à empresa e não aos trabalhadores. *(exemplo ilustrativo, sem lastro)*
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > O contrato de terceirização de mão de obra que **substitui servidores e empregados públicos** é contabilizado como "Outras Despesas de Pessoal". A regra existe para o gestor não esconder a folha terceirizando: quem paga é a empresa, mas o gasto conta como pessoal para o limite.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A regra vem disfarçada de caso concreto ("o pagamento é à empresa") e induz a achar que já não é pessoal. Reincide o erro de 26/09 (terceirização). Em item literal acertei, no caso concreto desconfiei.
+> >
+> > > [!quote]- Texto literal: LC 101, art. 18, §1º
+> > > § 1.º Os valores dos contratos de terceirização de mão-de-obra <span class="g-cond">que se referem à substituição de servidores e empregados públicos</span> serão contabilizados como "Outras Despesas de Pessoal".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 9 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar terceirização que substitui servidor = Outras Despesas de Pessoal (LRF, art. 18, §1º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
+>
+> > [!question]- 12/10 · Direito Financeiro · Treino de LRF, Bloco VII (item ilustrativo, sem lastro de prova) — seguridade social: dispensa de compensação só quando nada de novo é criado
+> > (A–E, assinale a INCORRETA) A incorreta dizia que a dispensa de compensação alcança qualquer majoração de benefício aprovada por lei nova, mesmo sem expansão do atendimento nem preservação do valor real.
+> >
+> > **Marquei:** 🟥 C (alternativa correta: dispensa na concessão a quem já preenche as condições legais) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Benefício ou serviço da seguridade não pode ser criado, majorado ou estendido sem fonte de custeio total. A dispensa de compensação vale só para: (1) concessão a quem **já satisfaz** as condições legais, (2) **expansão quantitativa** do atendimento e dos serviços, (3) **reajuste** para preservar o valor real. Majoração nova por lei não está na lista.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em "assinale a INCORRETA" li a verdadeira como falsa. Teste útil: "isso cria algo novo sem custeio?". Se não cria (só aplica regra existente, amplia o atendimento ou repõe a inflação), a dispensa vale.
+> >
+> > > [!quote]- Texto literal: LC 101, art. 24, caput e §1º
+> > > Art. 24. Nenhum benefício ou serviço relativo à seguridade social poderá ser criado, majorado ou estendido sem a indicação da fonte de custeio total, … atendidas ainda as exigências do art. 17.
+> > > § 1.º É dispensada da compensação referida no art. 17 o aumento de despesa decorrente de: I - concessão de benefício a quem satisfaça as condições de habilitação prevista na legislação pertinente; II - expansão quantitativa do atendimento e dos serviços prestados; III - reajuste de valor do benefício ou serviço, a fim de preservar o seu valor real.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+> > > **Fonte:** LC 101 Guruja, p. 13 (o lastro é o dispositivo, não a questão).
+> >
+> > - Revisar seguridade: dispensa de compensação (LRF, art. 24, §1º) #tec/erro [cad:: 3d] [prox:: 2026-10-15]
 
 ### 11/10
 

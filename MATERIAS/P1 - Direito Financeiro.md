@@ -993,7 +993,7 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 # Bloco D:
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [x] status [dom:: 2] [peso:: 2] [prova:: 3] ✅ 2026-10-12
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
