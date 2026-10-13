@@ -38,6 +38,7 @@ Entra **todo item errado** e todo `certa-motivo-errado`. Acerto limpo só vai no
 - **Dia:** `### dd/mm` antes da primeira entrada do dia; se o dia já tem bloco `[!calendar]-`, acrescente dentro dele. Depois de gravar o lote: `python3 PY/erros-dias.py "<caderno>"` (uma vez) e `grep -n '\[!.*\]-\]' "<caderno>"`, que tem de sair vazio.
 - **Padrão comportamental** repetido na sessão (ex.: marcar Errado em item literal por desconfiança) vai **uma vez** em "🎯 Mapeamento de Pontos Cegos", como no `/tec-erros` (Passo 4).
 - Caderno novo sem link em `Questoes/Duvidas.md`: acrescente como o `/tec-erros` faz.
+- **Análise tutor enxuta (pedido do Pedro, 13/10/2026):** cada erro também ganha uma entrada em `Claude/Claude - <Matéria>.md` (formato de `.agents/skills/tutor/salvar.md`, nota criada se faltar, heading `### DD/MM`, registro no `Claude - Controle de Estudos Diários.md`), **só com três blocos**: **Explicação do Tutor** (3 a 4 linhas, `==termo==` e grifos), **📊 Quadro de Confronto** e **🔗 Na matéria**. Sem Palácio, mapa conceitual, dica de comportamento nem texto literal (esse fica no caderno `ERRO`, que o painel lê). Sem pedir "sim".
 - **Concluído** quando cada linha `errada` ou `certa-motivo-errado` do log tem a entrada no caderno e o link dela na coluna Caderno.
 
 ## 3. Painel de véspera

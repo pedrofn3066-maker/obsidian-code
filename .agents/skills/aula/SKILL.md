@@ -142,7 +142,7 @@ Corrija **item por item**, curto:
 - Abaixo da tabela, o placar do lote (`2 de 3`). **Sem acumulado e sem lotes anteriores** no parcial.
 - Uma a duas linhas de **diagnóstico** do lote: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número).
 
-**Ordem fixa da vez:** (1) texto: correção, tabela e diagnóstico; (2) registro do Passo 7; (3) pergunta do Passo 6. Se você já chamou uma ferramenta antes de escrever a correção, escreva-a agora, antes de seguir.
+**Causa e regra de 13/10 (a correção sumiu 3 vezes, mesmo escrita antes das ferramentas):** o texto escrito numa vez que tem chamada de ferramenta ou termina em `AskUserQuestion` não aparece para o Pedro. Só aparece o **texto final da vez, quando a vez termina sem ferramenta**. Por isso, **ordem fixa**: (1) rode o registro do Passo 7 primeiro, sem escrever nada; (2) termine a vez com **uma mensagem de texto puro** (sem ferramenta depois) com a correção item por item, a tabela, o placar, o diagnóstico, o relato de 3 linhas do registro e, no fim, a pergunta do Passo 6 **em texto**, com a opção recomendada primeiro. **Nunca use `AskUserQuestion` na vez da correção.** Se você já chamou uma ferramenta antes de escrever a correção, escreva-a agora, antes de seguir.
 
 **Concluído** quando o texto da correção (item por item, tabela, placar e diagnóstico) foi escrito **antes** de qualquer ferramenta nesta vez. Sem isso, não passe ao Passo 7 nem ao Passo 6: o erro que o Pedro relatou em 13/10 foi justamente ir da resposta dele direto para o registro e para a pergunta de "próximo tópico", sem mostrar o que ele acertou e errou.
 
@@ -158,7 +158,7 @@ Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei 
 
 ## Passo 6 — próximo passo (uma ação recomendada)
 
-**Só depois** da correção escrita (Passo 5) e do registro (Passo 7), ofereça em uma pergunta curta, com a recomendação primeiro e como opção clicável (`AskUserQuestion`) quando disponível, para ele só confirmar. O campo `question` abre com o placar do lote (`Lote 3: 2 de 3.`) como lembrete; ele **não** substitui a correção:
+**Só depois** da correção escrita (Passo 5) e do registro (Passo 7), ofereça em uma pergunta curta, **em texto no fim da mensagem da correção** (não clicável: o `AskUserQuestion` faz a correção sumir), com a recomendação primeiro, para ele só responder "sim" ou o número. O campo `question` abre com o placar do lote (`Lote 3: 2 de 3.`) como lembrete; ele **não** substitui a correção:
 
 1. **Novo lote:** só o que errou com outra redação, se houve erro; mais difícil, se acertou tudo.
 2. **Passar para o próximo trecho/heading.**

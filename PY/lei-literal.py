@@ -291,13 +291,13 @@ def render(art, fonte, avisos, com_grifos):
             if not primeiro:
                 L.append(">")
             primeiro = False
-            L.append("> > " + (grifa(p["text"]) if com_grifos else p["text"]))
+            L.append("> " + (grifa(p["text"]) if com_grifos else p["text"]))
         else:
             tl = tabela_md(p["rows"])
             if tl:
                 L.append(">")
                 primeiro = False
-                L += ["> > " + x for x in tl]
+                L += ["> " + x for x in tl]
     if art["num"] in avisos:
         L += ["", "> [!warning]- Pendência de fonte", "> " + avisos[art["num"]]]
     return L

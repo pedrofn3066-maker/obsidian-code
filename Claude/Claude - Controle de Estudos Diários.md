@@ -21,6 +21,9 @@ tags:
 >   * **Assunto:** Os 3 pontos que mais erro: Súmula 524 (ISS no trabalho temporário), art. 198 §4º × §5º e art. 196 (resumo curto)
 >   * **Mnemônica:** Ponte × time alugado (intermediação × fornecimento) e porteiro que pede × caixa que entrega (requisitar × compartilhar).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário, com diagnóstico parcial do cofre; lupa gravada no fim dos headings de Fiscalização e ISS.
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Municipal de Santos|P2 - Legislação Tributária Municipal de Santos]]
+>   * **Assunto:** ITBI parte 1: retrovenda sem restituição, mais de 50% na atividade preponderante, SFH 1% + 2%
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Municipal de Santos (análise enxuta, com quadro, dos 3 erros do lote 13 da `/aula`).
 
 > [!calendar]- 📅 12/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]

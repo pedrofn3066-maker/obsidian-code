@@ -80,7 +80,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (9 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
 > > Julgue: para a suspensão do pagamento do IBS, a certificação da exportadora no Programa OEA fica condicionada à anuência apenas da RFB.
 > >
@@ -261,6 +261,27 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] · Fonte: apostila-9 (pdf-md, p. 7 e 9). Lastro: o dispositivo, não a questão. A nota não traz cashback; conferir no texto da lei (arts. 112 a 125).
+>
+> > [!question]- 13/10 06:23 · Reforma Tributária · Treino de Cashback (estilo IBAM, item ilustrativo, sem lastro de prova) — prazos somam: 15 dias do órgão + 10 dias do agente financeiro (reincidência; art. 116)
+> > A RFB encerra a apuração do cashback de uma família em 31 de janeiro. Respeitados os prazos máximos, o último dia para o agente financeiro transferir o valor à família é:
+> > - A) 15 de fevereiro.
+> > - B) 25 de fevereiro.
+> > - C) 10 de fevereiro.
+> > - D) fevereiro do ano seguinte.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta — B: os prazos somam; o órgão tem <span class="g-prazo">15 dias</span> e, depois, o agente financeiro tem <span class="g-prazo">10 dias</span>
+> > > 31/01 + 15 dias = 15/02 (o órgão libera ao agente). 15/02 + 10 dias = 25/02 (o agente transfere à família). A A é só o prazo do órgão; a D mistura os 24 meses, que são o prazo de uso pela família.
+> >
+> > > [!warning] Pegadinha
+> > > Contar só os 10 dias do agente desde a apuração e esquecer os 15 dias do órgão. Reincidência do lote anterior (prazos invertidos).
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 9 do BAT (resumo): valores disponibilizados pela RFB ou CGIBS ao agente financeiro em no máximo 15 dias após a apuração; o agente financeiro tem até 10 dias para transferir; uso em até 24 meses (art. 116, §3º e §4º). Exemplo da apostila: apuração em janeiro, 15 de fevereiro, 25 de fevereiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] · Fonte: apostila-9 (pdf-md, p. 7). Lastro: o dispositivo, não a questão. A nota não traz cashback; conferir no texto da lei.
 
 ### 12/10
 
