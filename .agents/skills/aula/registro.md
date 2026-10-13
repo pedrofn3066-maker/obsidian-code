@@ -1,6 +1,6 @@
 # Registro da /aula (Passo 7)
 
-Roda **sozinho depois de cada lote corrigido**, sem pedir "sim" (pedido do Pedro, 13/10/2026): todo item feito, certo ou errado, fica registrado. Paths relativos à raiz do cofre.
+Roda **sozinho, depois de a correção do lote já ter sido escrita no chat** (Passo 5: correção primeiro, ferramentas depois), sem pedir "sim" (pedido do Pedro, 13/10/2026): todo item feito, certo ou errado, fica registrado. Paths relativos à raiz do cofre.
 
 ## 1. Log do dia: `Questoes/Aula/AAAA-MM-DD.md`
 

@@ -27,7 +27,8 @@ tags:
 - **Direito Tributário, caderno C02 DTRIB Revisão ISS/Santos (06/10/2026):** 3 dos 4 erros são **conteúdo do CTN**: multa não é tributo mas é lançada e é obrigação principal (arts. 3º, 113 e 142; #3552030), sigilo fiscal e a lista do art. 198, § 3º (#3093999; **segunda vez** em Fiscalização Tributária depois de 30/09), e parcelamento (art. 155-A, que o cofre ainda não tem; #3178350). O 4º (#2311321, 4 em vez de 2 representantes dos Municípios no CGSN) é o **mesmo erro já registrado em 04/10**. Em #3093999 houve também inversão do comando: a pergunta pedia o que **tem** sigilo e marquei um inciso do § 3º, que lista o que **não tem**.
 - **Direito Tributário, caderno C11 DTRIB Ninja ISS/Santos (08/10/2026), 5 erros em 5 tópicos:** o cluster é **lei complementar × lei ordinária** (#3140798 e #3401169): marquei "em regra, tributo se institui por LC" (a regra é ordinária; a CF só exige LC no empréstimo compulsório, IGF, imposto residual e IBS) e excluí o item III da FGV, que era certo (LC que institui contribuição sem exigência da CF é LC na forma e ordinária na matéria). Esse tema **não está no cofre** (art. 146, III, "a", e a tese do STF). Os outros três: #3359113 (art. 100: o decreto regulamentador não é norma complementar, é o que ela complementa), #3962558 (art. 118, IBAM São Vicente Q27, **já absorvida** no cofre como prova anterior; errei o item IV, que inverte "validade dos atos é irrelevante para o fato gerador"; o gabarito da banca é C, mas o professor do TEC dá anulada) e #4147343 (art. 131: espólio até a abertura da sucessão, meeiro até a partilha; marquei a alternativa B, que restringe o art. 132 com "apenas" e deixa de fora os créditos em curso de constituição do art. 129). **Padrão de comportamento repetido:** em #4147343 caí de novo na alternativa que **restringe** o que o artigo amplia (registrado em 30/09 e 02/10).
 - **Simples Nacional (LC 123/2006) — caderno C12 DTRIB Ninja ISS/Santos (11/10/2026):** 2 erros, os dois em dispositivo que o cofre **já tinha grifado** (art. 14, art. 7º, art. 16). Em ambos a alternativa errada **inverte a ressalva da lei**: "deverão" emitir alvará mesmo em risco alto (#2278843, o art. 7º diz *exceto* risco alto) e "**inclusive**" pró-labore, aluguéis e serviços (#1910702, o art. 14 diz *salvo*). É o terceiro caderno seguido com erro na LC 123 (21/09, 04/10, 11/10); a questão #1910702 e a alternativa C de #2278843 cobram o mesmo art. 14. Antes de marcar, compare palavra a palavra com o texto do artigo: *exceto/salvo/inclusive*, *mensal/anual*, *optante/não optante*.
-- **Fiscalização Tributária (arts. 194 a 200) — treino /aula (12/10 e 13/10/2026):** 3 erros em dois dias, todos no art. 198 §4º × §5º ou no art. 196. (1) **Requisitar × compartilhar:** o §4º é a requisição de dados cadastrais e patrimoniais; o §5º manda compartilhar as bases de dados *independentemente da requisição* e sem convênio ou outra condição. (2) **Desconfiança de item literal:** marquei Errado em cópia fiel do art. 196, p.ú. (termo no livro fiscal exibido, senão cópia autenticada), mesmo padrão de 12/10. Regra: texto sem exagero e sem palavra absoluta pode ser só a lei.
+- **Fiscalização Tributária (arts. 194 a 200) — treino /aula (12/10 e 13/10/2026):** 3 erros em dois dias, todos no art. 198 §4º × §5º ou no art. 196. (1) **Requisitar × compartilhar:** o §4º é a requisição de dados cadastrais e patrimoniais; o §5º manda compartilhar as bases de dados *independentemente da requisição* e sem convênio ou outra condição. (2) **Desconfiança de item literal:** marquei Errado em cópia fiel do art. 196, p.ú. (termo no livro fiscal exibido, senão cópia autenticada), mesmo padrão de 12/10. Regra: texto sem exagero e sem palavra absoluta pode ser só a lei. Aula: [[Claude - P2 - Direito Tributário#13/10]].
+- **ISS — trabalho temporário (Súmula 524 do STJ), 3 erros no mesmo ponto (22/09 duas vezes e 13/10):** na **intermediação** o ISS incide só sobre a taxa de agenciamento; no **fornecimento de mão de obra** a base inclui salários e encargos. Troco os dois casos; no mini-lote de 13/10 acertei os dois de múltipla escolha, mas marquei Errado na cópia fiel do fornecimento. Truque: agenciamento = ponte (comissão); fornecimento = trabalhadores dela (tudo). Aula: [[Claude - P2 - Direito Tributário#13/10]].
 
 ---
 
@@ -111,7 +112,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 196, p.ú.: onde se lavram os termos de início
 > > (Certo/Errado) Os termos de início de fiscalização (art. 196) serão lavrados, sempre que possível, em um dos livros fiscais exibidos. Quando lavrados em separado, entrega-se à pessoa fiscalizada cópia autenticada pela autoridade.
 > >
@@ -162,6 +163,39 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]. Fonte: CTN (pdf-md, linhas 2103 a 2118, p.85). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de ISS (estilo IBAM, item ilustrativo, sem lastro de prova) — trabalho temporário: intermediação × fornecimento de mão de obra (base de cálculo)
+> > Assinale a alternativa **incorreta**.
+> >
+> > (A) Segundo o STF, o ISS incide sobre o leasing financeiro e o lease-back, mas não sobre o leasing operacional.
+> > (B) O fornecimento de concreto por empreitada, preparado em betoneiras a caminho da obra, é serviço sujeito apenas ao ISS.
+> > (C) O ISS incide sobre assistência médica, incluindo as refeições, os medicamentos e as diárias hospitalares.
+> > (D) <mark style="background:#affad1">Quando a sociedade de trabalho temporário presta serviço de intermediação, o ISS incide sobre a taxa de agenciamento e também sobre os salários e encargos sociais dos trabalhadores.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta
+> > > Na **intermediação** a empresa só faz a ponte, então o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>. No **fornecimento de mão de obra** os trabalhadores são dela, e a base <span class="g-comp">inclui salários e encargos</span>. A D troca os dois casos. A A está certa (leasing: nota 5027).
+> >
+> > > [!warning] Pegadinha
+> > > **Reincidência:** é o mesmo ponto que errei duas vezes em 22/09 (Súmula 524 do STJ). Lembrar: intermediação → só a comissão; fornecimento → tudo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]. Fonte: caderno de erros (entrada de 22/09, ISS nas súmulas do STF e do STJ) e nota 5027. Sem PDF da súmula no cofre. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de ISS (drill, item ilustrativo, sem lastro de prova) — fornecimento de mão de obra: salários e encargos entram na base
+> > (Certo/Errado) Quando a sociedade de trabalho temporário fornece mão de obra, a base de cálculo do ISS inclui os salários e encargos sociais dos trabalhadores por ela contratados.
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] Resposta
+> > > Certo, cópia fiel da Súmula 524 do STJ. No **fornecimento** os trabalhadores são da empresa, então a base <span class="g-comp">inclui salários e encargos</span>. Só na **intermediação** a base é apenas a taxa de agenciamento.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiei de item literal, logo depois de acertar as duas de múltipla escolha do mesmo ponto. Padrão de 12/10 e do art. 196 de hoje: texto sem exagero pode ser só a lei. Quarta vez neste ponto da súmula.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]. Fonte: caderno de erros (entrada de 22/09, ISS nas súmulas do STF e do STJ, linha 1946). Sem PDF da súmula no cofre. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 
 ### 12/10
 

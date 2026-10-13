@@ -16,6 +16,12 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 13/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Os 3 pontos que mais erro: Súmula 524 (ISS no trabalho temporário), art. 198 §4º × §5º e art. 196 (resumo curto)
+>   * **Mnemônica:** Ponte × time alugado (intermediação × fornecimento) e porteiro que pede × caixa que entrega (requisitar × compartilhar).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário, com diagnóstico parcial do cofre; lupa gravada no fim dos headings de Fiscalização e ISS.
+
 > [!calendar]- 📅 12/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** Demonstrações contábeis: o que cada uma mostra, quem é obrigado, Lei das S.A. × CPC 26 (DLPA × DMPL/DRA, DFC com PL de R$ 2 mi, DVA só da aberta)

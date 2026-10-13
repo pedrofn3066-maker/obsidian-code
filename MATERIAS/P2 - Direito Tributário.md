@@ -2062,6 +2062,13 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > § 5º Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados.
 
+> [!tip]- Lupa (aula 13/10): termo de início (art. 196) e requisitar × compartilhar (art. 198, §§4º-5º)
+> **Art. 196:** o fiscal que preside a diligência <span class="g-cond">lavra o termo de início</span>, <span class="g-cond">sempre que possível</span> no livro fiscal exibido; se for em separado, entrega <span class="g-comp">cópia autenticada</span> ao fiscalizado. A legislação aplicável fixa o <span class="g-prazo">prazo máximo</span> para concluir a fiscalização. *(CTN, PDF p. 84)*
+> **§4º requisita, §5º compartilha:** o §4º é o fisco **pedindo** dados cadastrais e patrimoniais a órgãos ou entidades, <span class="g-comp">públicos ou privados</span> ("sem prejuízo do art. 197"). O §5º manda a administração pública **entregar** as bases de dados <span class="g-cond">independentemente de requisição</span>, sem convênio nem pedido prévio.
+> **A banca troca:** inventa condição no §5º ("pedido prévio", "convênio"), restringe o §4º ("só privadas") ou põe "cópia simples" no art. 196. Item sem "sempre", "apenas" ou "qualquer" costuma ser cópia fiel da lei.
+> Erros do Pedro: [[ERRO DIREITO TRIBUTÁRIO#13/10]] e [[ERRO DIREITO TRIBUTÁRIO#12/10]] · aula: [[Claude - P2 - Direito Tributário#13/10]]
+
+
 
 ### Dívida Ativa Tributária (arts. 201 a 204 do CTN)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -5282,6 +5289,13 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 > - Acima, nesta seção: a nota já registra a alíquota máxima de 5% e a mínima de 2% da LC 116, e a vedação de isenções que reduzam a alíquota mínima; o ADCT 88 é a regra constitucional provisória sobre o mesmo piso.
 > - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: resumo do ISS e das funções da lei complementar (§ 3º), sem o texto literal.
 > - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]]: o percentual do IBS para o Fundo de Combate à Pobreza do art. 82 do ADCT.
+
+> [!tip]- Lupa (aula 13/10): trabalho temporário e a base do ISS (Súmula 524 do STJ)
+> **Ponte × time.** Na ==intermediação== a empresa só faz a ponte (o vínculo do trabalhador é com o tomador): o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>. No ==fornecimento de mão de obra== os trabalhadores são dela: a base <span class="g-comp">inclui salários e encargos sociais</span>.
+> **A banca troca:** põe "e também os salários" na intermediação, ou "apenas a taxa" no fornecimento. O Pedro errou os dois lados (22/09 duas vezes e 13/10 duas vezes).
+> `exemplo ilustrativo (sem lastro)`: a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500. A Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
+> **Fonte:** enunciado da Súmula 524/STJ na alternativa E da questão TEC #2635915 (VUNESP, ISS São Paulo 2023), resolvida em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]. Sem o PDF da súmula no cofre.
+
 
 
 ### 3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)

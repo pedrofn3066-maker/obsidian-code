@@ -21,6 +21,6 @@
   "translucency": true,
   "baseFontSizeAction": true,
   "showRibbon": false,
-  "showViewHeader": true,
+  "showViewHeader": false,
   "nativeMenus": true
 }

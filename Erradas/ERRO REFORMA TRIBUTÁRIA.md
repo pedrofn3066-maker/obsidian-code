@@ -80,7 +80,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
 > > Julgue: para a suspensão do pagamento do IBS, a certificação da exportadora no Programa OEA fica condicionada à anuência apenas da RFB.
 > >
@@ -114,6 +114,153 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · Fonte: nota linha 1542; Resumo LC 214 Tít. I (pdf-md, p. 83). Lastro: o dispositivo, não a questão.
+>
+> > [!question]- 13/10 05:05 · Reforma Tributária · Treino de Omissão de receita (estilo IBAM, item ilustrativo, sem lastro de prova) — guarda de comprovantes até o fim do prazo decadencial, não da prescrição (arts. 336 e 337)
+> > Sobre a guarda dos comprovantes da escrituração contábil e fiscal de fatos que impactem exercícios futuros, a pessoa jurídica deve mantê-los:
+> > - A) até o fim do prazo decadencial para o lançamento do crédito tributário.
+> > - B) até que ocorra a prescrição dos créditos decorrentes das operações a que se refiram.
+> > - C) somente em meio físico, sendo vedado o armazenamento digital.
+> > - D) por 5 anos contados da data do fato gerador.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] Resposta — A: a empresa guarda os comprovantes <span class="g-prazo">até o fim do prazo decadencial</span> para o Fisco lançar o crédito
+> > > Decadência (prazo do Fisco para lançar) é diferente de prescrição (prazo para cobrar). A B é a regra do CTN, art. 195, parágrafo único, e contaminou a resposta. Na Reforma, o prazo é, em regra, de 5 anos <span class="g-num">contados do primeiro dia do exercício seguinte</span> ao fato gerador (a D troca o marco inicial). O armazenamento digital é permitido, mas a versão impressa deve ser fornecida se solicitada (a C inverte).
+> >
+> > > [!warning] Pegadinha
+> > > Regra vizinha do CTN (prescrição) no lugar da regra da LC 214 (decadência). A nota não traz esse ponto.
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 10 do BAT (resumo, não o texto da lei), seção Guarda de Documentos (LC 214, arts. 336 e 337): manter os comprovantes "ATÉ o fim do prazo decadencial para lançamento do Crédito Tributário", em regra 5 anos do primeiro dia do exercício seguinte ao fato gerador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] · Fonte: apostila-10 (pdf-md, p. 21); a nota não traz os arts. 336 e 337. Lastro: o dispositivo, não a questão. Conferir no texto da lei.
+>
+> > [!question]- 13/10 05:12 · Reforma Tributária · Treino de Omissão de receita (estilo IBAM, item ilustrativo, sem lastro de prova) — presunção quando o valor informado por terceiros supera o declarado (art. 335, XII)
+> > Assinale a alternativa que NÃO caracteriza omissão de receita:
+> > - A) receita líquida inferior ao custo dos produtos ou serviços vendidos no período analisado.
+> > - B) diferença apurada no controle quantitativo de entradas e saídas de bens em determinado período, considerados os saldos inicial e final.
+> > - C) estoque avaliado em desacordo com a legislação tributária, para fins de inventário.
+> > - D) valores recebidos pelo contribuinte, informados por administradoras de cartão, inferiores ao valor das operações declaradas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta — D: a omissão existe quando o valor informado por terceiros é <span class="g-comp">superior</span> ao declarado
+> > > Se banco, administradora de cartão ou plataforma informam mais do que a empresa declarou, a diferença é presumida receita omitida. Informado a menos não é omissão. As alternativas A (inciso XIII), B (IX) e C (X) são casos reais do art. 335.
+> >
+> > > [!warning] Pegadinha
+> > > Inverter o sentido da divergência (superior × inferior). Você marcou a A, que é o inciso XIII, texto real da lei.
+> >
+> > > [!quote]- Texto de apoio
+> > > Art. 335, XII: valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, arranjos de pagamento, intermediação comercial virtual e outras, superiores ao valor das operações declaradas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] · Fonte: nota linhas 1596 a 1602 e 1617 a 1618; apostila-10 (pdf-md, p. 20 e 21). Lastro: o dispositivo, não a questão.
+>
+> > [!question]- 13/10 05:12 · Reforma Tributária · Treino de Omissão de receita (estilo IBAM, item ilustrativo, sem lastro de prova) — guarda dos comprovantes até o fim do prazo decadencial, não da prescrição (reincidência; arts. 336 e 337)
+> > Uma construtora comprou em 2025 uma máquina depreciada até 2030. Quanto à guarda dos documentos dessa compra, a empresa deve mantê-los:
+> > - A) até 2030, quando termina a depreciação do bem.
+> > - B) até o fim do prazo decadencial para o Fisco questionar a depreciação nos exercícios futuros.
+> > - C) até a prescrição da ação de cobrança do crédito tributário.
+> > - D) por 5 anos contados da compra, ainda que a depreciação continue depois disso.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta — B: guarda <span class="g-prazo">até o fim do prazo decadencial</span> para o Fisco lançar
+> > > Reincidência do lote anterior: prescrição (CTN, art. 195) no lugar de decadência. Decadência é o prazo do Fisco para lançar. Os documentos precisam existir até o Fisco perder o direito de questionar o ano em que a depreciação foi lançada.
+> >
+> > > [!warning] Pegadinha
+> > > Repetiu o mesmo erro do item anterior (CTN contaminando a LC 214). Regra: Reforma = decadência; CTN = prescrição.
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 10 do BAT (resumo, não o texto da lei), Guarda de Documentos: manter os comprovantes "ATÉ o fim do prazo decadencial para lançamento do Crédito Tributário"; no exemplo, máquina comprada em 2025 e depreciada até 2030, documentos guardados até 2035.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] · Fonte: nota linhas 1596 a 1602 e 1617 a 1618; apostila-10 (pdf-md, p. 20 e 21). Lastro: o dispositivo, não a questão.
+>
+> > [!question]- 13/10 05:20 · Reforma Tributária · Treino de Imposto Seletivo (estilo IBAM, item ilustrativo, sem lastro de prova) — base de cálculo na incorporação ao ativo imobilizado é o valor contábil (reincidência de 29/09; art. 414, IV)
+> > Uma montadora incorpora ao seu ativo imobilizado, para uso próprio, uma picape recém-fabricada, cujo custo de produção registrado na contabilidade foi de R$ 80 mil. Nessa operação, a base de cálculo do Imposto Seletivo corresponde:
+> > - A) ao valor de referência fixado pelo Poder Executivo.
+> > - B) ao valor de venda do bem.
+> > - C) ao valor contábil do bem.
+> > - D) ao valor de arremate do bem.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta — C: sem venda, a base é o <span class="g-num">valor contábil</span> do bem
+> > > A base do IS muda conforme a operação: venda → valor da venda; arremate (leilão) → valor do arremate; doação, consumo e extração → valor de referência; incorporação ao ativo imobilizado → valor contábil; apostas → receita própria. Aqui não há operação com preço, por isso "valor da operação" não serve.
+> >
+> > > [!warning] Pegadinha
+> > > Aplicar "valor da operação" a tudo. A nota só lista a incorporação no fato gerador e omite a tabela de bases por operação.
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 16 do BAT (resumo, não o texto da lei), Base de Cálculo: "Incorporação ao Ativo Imobilizado: a BC corresponde ao Valor CONTÁBIL" (exemplo: custo de produção de R$ 80 mil).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] · Fonte: apostila-16 (pdf-md, linha 120, p. 9); a nota não traz a tabela de bases. Lastro: o dispositivo, não a questão. Conferir no texto da lei (art. 414).
+>
+> > [!question]- 13/10 05:29 · Reforma Tributária · Treino de Imposto Seletivo (estilo IBAM, item ilustrativo, sem lastro de prova) — valor de referência do tabaco usa o preço de varejo
+> > Na comercialização de produtos fumígenos, o valor de referência usado para a base de cálculo do Imposto Seletivo:
+> > - A) considera o preço de saída da fábrica, no atacado.
+> > - B) considera obrigatoriamente o preço de venda no varejo.
+> > - C) é fixado livremente pelo fabricante, conforme sua tabela de preços.
+> > - D) aplica-se apenas à importação, e não à comercialização.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta — B: o valor de referência leva em conta, <span class="g-cond">obrigatoriamente</span>, o <span class="g-comp">preço de venda no varejo</span>
+> > > O valor de referência é fixado pelo Poder Executivo (decreto), não pelo fabricante. No tabaco, o parâmetro é o preço final no varejo, e não a saída da fábrica, para evitar subfaturamento na indústria.
+> >
+> > > [!warning] Pegadinha
+> > > Achar que o fabricante define a base. O valor de referência é do Executivo, com base em cotações, índices ou preços pesquisados. A nota não traz esse ponto.
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 16 do BAT (resumo, não o texto da lei): "Na Comercialização de Produtos Fumígenos, o Valor de Referência levará em consideração, obrigatoriamente, o PREÇO DE VENDA NO VAREJO." Ato do chefe do Poder Executivo define como o valor de referência é calculado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] · Fonte: apostila-16 (pdf-md, p. 10); a nota não traz o valor de referência. Lastro: o dispositivo, não a questão. Conferir no texto da lei.
+>
+> > [!question]- 13/10 06:03 · Reforma Tributária · Treino de Cashback (estilo IBAM, item ilustrativo, sem lastro de prova) — prazos: 15 dias para disponibilizar, 10 dias para o agente financeiro transferir (art. 116)
+> > Apurado o valor da devolução do cashback, a RFB (CBS) ou o CGIBS (IBS) disponibiliza os valores ao agente financeiro, que os transfere às famílias. Os prazos máximos são de:
+> > - A) 10 dias para disponibilizar ao agente financeiro e 15 dias para este transferir às famílias.
+> > - B) 15 dias para disponibilizar ao agente financeiro e 10 dias para este transferir às famílias.
+> > - C) 15 dias para disponibilizar ao agente financeiro e 24 meses para este transferir às famílias.
+> > - D) 24 meses para disponibilizar ao agente financeiro e 10 dias para este transferir às famílias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta — B: o órgão tem <span class="g-prazo">15 dias</span> para disponibilizar e o agente financeiro <span class="g-prazo">10 dias</span> para transferir
+> > > Ordem da fila: quem tem mais trabalho (apurar e liberar o dinheiro) tem o prazo maior, 15 dias. O agente financeiro só repassa, então tem 10. Os 24 meses são outro prazo: o tempo que a família tem para usar o valor recebido.
+> >
+> > > [!warning] Pegadinha
+> > > Inverter os dois prazos (10 e 15). Os 24 meses são o prazo de uso pela família, não de repasse.
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 9 do BAT (resumo): valores disponibilizados pela RFB ou CGIBS ao agente financeiro no prazo máximo de 15 dias após a apuração; o agente financeiro tem até 10 dias para transferir; o prazo para utilização das devoluções não pode ser superior a 24 meses (art. 116, §3º e §4º).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] · Fonte: apostila-9 (pdf-md, p. 7). Lastro: o dispositivo, não a questão. A nota não traz cashback; conferir no texto da lei (arts. 112 a 125).
+>
+> > [!question]- 13/10 06:03 · Reforma Tributária · Treino de Cashback (estilo IBAM, item ilustrativo, sem lastro de prova) — momento da devolução: automática na cobrança só para energia, água, esgoto, gás canalizado e telecom; GLP não está nessa lista (art. 116, §1º)
+> > Assinale a alternativa INCORRETA sobre o momento da devolução do cashback:
+> > - A) para energia elétrica domiciliar, a devolução é aplicada diretamente no momento da cobrança da fatura.
+> > - B) para serviços de telecomunicação, a devolução é aplicada diretamente no momento da cobrança.
+> > - C) para gás canalizado, a devolução é aplicada diretamente no momento da cobrança.
+> > - D) o botijão de gás GLP de até 13 kg está entre as hipóteses em que a LC 214 já determina a devolução automática e imediata na cobrança.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta — D está incorreta: a lei já prevê devolução <span class="g-cond">automática e imediata na cobrança</span> só para energia, água, esgoto, gás canalizado e telecom
+> > > O GLP tem percentual de 100% de CBS (art. 118), mas isso é outro assunto: o momento. Botijão não está na lista de devolução imediata; em cobrança periódica fixa, a devolução é só preferencialmente na cobrança. Você eliminou a D com convicção e ela era a incorreta: confundiu o percentual (GLP é essencial) com o momento (GLP não é automático).
+> >
+> > > [!warning] Pegadinha
+> > > Misturar duas listas: a dos bens essenciais com 100% de CBS (inclui GLP) e a da devolução imediata na cobrança (não inclui GLP).
+> >
+> > > [!quote]- Texto de apoio
+> > > Apostila 9 do BAT (resumo): devolução direta no momento da cobrança, sem regulamentação adicional, para energia elétrica domiciliar, água, esgotamento sanitário, gás canalizado e telecomunicações (art. 116, §1º). Percentuais-padrão: GLP até 13 kg entre os essenciais com 100% de CBS e 20% de IBS (art. 118, I).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] · Fonte: apostila-9 (pdf-md, p. 7 e 9). Lastro: o dispositivo, não a questão. A nota não traz cashback; conferir no texto da lei (arts. 112 a 125).
 
 ### 12/10
 

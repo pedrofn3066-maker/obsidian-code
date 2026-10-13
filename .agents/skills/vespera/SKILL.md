@@ -41,9 +41,9 @@ O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo 
 
 ## Passo 3 — corrigir e registrar
 
-Correção curta, no formato do Passo 5 da `/aula`: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Sem relatório parcial longo: só o placar da rodada (`3 de 5`) e quais matérias falharam.
+**Correção primeiro, ferramentas depois** (Passo 5 da `/aula`): a primeira saída depois da resposta é o texto da correção, antes de qualquer Read, Bash, Edit ou pergunta clicável. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Sem relatório parcial longo: só o placar da rodada (`3 de 5`) e quais matérias falharam.
 
-Depois, **sem pedir**, o registro do `registro.md`: log (`Lote` = `V1`…), errados no caderno e `python3 PY/revisao-vespera.py`. Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
+Só depois, **sem pedir**, o registro do `registro.md`: log (`Lote` = `V1`…), errados no caderno e `python3 PY/revisao-vespera.py`. Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
 
 **Concluído** quando o log tem uma linha por item da rodada e cada errado tem entrada no caderno.
 

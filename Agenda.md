@@ -110,15 +110,16 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 > - **Leitura da lacuna (1):** respondi o módulo errado dentro da mesma frase. Não registrado no caderno.
 > - **Funcionou:** todos os pontos errados voltaram certos no lote seguinte, com outra redação.
 
-## Direito Tributário (CTN: Fiscalização Tributária)
+## Direito Tributário (CTN: Fiscalização e ISS)
 
-**Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 3 entradas)
+**Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] e [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 5 entradas) · **Aula:** [[Claude - P2 - Direito Tributário#13/10]]
 
 > [!todo] Próxima sessão
-> Passar para **Extinção do Crédito Tributário** (3 erros no caderno: extinção × suspensão, compensação e Súmulas 460 e 461 do STJ, art. 161, §2º). No heading de Fiscalização, ainda sem treino: art. 194 (competência e poderes da fiscalização), art. 198, §3º, incisos I e IV (representação fiscal e benefício de pessoa jurídica) e art. 199, parágrafo único (permuta com Estados estrangeiros).
+> Voltar pela fila na **Súmula 524 do STJ** (intermediação × fornecimento de mão de obra; 4 erros) e passar ao **ITBI** (3 erros: imunidade na integralização e consolidação fiduciária). Ainda sem treino: no ISS, exportação e substituição tributária; em Fiscalização, o art. 194 e o art. 198, §3º, incisos I e IV. Pendente: conferir a Súmula 588 do STF (bancos), que diverge da nota.
 
-> [!info]- Desempenho na `/aula` de 13/10 (17 de 20, 85%)
-> Lotes: 3/3, 3/5, 3/4, 5/5, 3/3 (o último no estilo IBAM, A–D).
-> - **Requisitar × compartilhar, art. 198 §4º × §5º (2):** o §5º compartilha as bases *independentemente de requisição* e sem convênio. Voltou certo em dois ângulos e a fila marca como dominado.
-> - **Desconfiar de item literal (1):** Errado no art. 196, parágrafo único (termo no livro fiscal exibido, senão cópia autenticada). Voltou certo no lote 5.
-> - **Funcionou:** identificar o acréscimo inventado no fim da frase ("pedido prévio", "só privadas", "cópia simples", "ordem judicial").
+> [!info]- Desempenho na `/aula` de 13/10 (27 de 32, 84%)
+> Lotes: Fiscalização 3/3, 3/5, 3/4, 5/5, 3/3; ISS 3/3, 3/3, 2/3, 2/3.
+> - **Súmula 524 do STJ, intermediação × fornecimento (2 hoje, 4 no total com 22/09):** troco os dois casos.
+> - **Desconfiar de item literal (2):** art. 196, parágrafo único, e o drill do fornecimento.
+> - **Requisitar × compartilhar (2):** dominado ao fim do dia.
+> - **Funcionou:** achar o acréscimo inventado no fim da frase ("pedido prévio", "só privadas", "cópia simples").

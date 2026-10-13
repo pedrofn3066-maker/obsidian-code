@@ -123,9 +123,11 @@ Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem 
 
 **Concluído** quando cada item aponta para uma linha lida, cobre um conceito (e os reincidentes estão no lote), copia o estilo da banca rotulada, passa no teste do endereço, e o lote termina com a linha de formato de resposta.
 
-## Passo 5 — corrigir
+## Passo 5 — corrigir (a primeira coisa depois da resposta)
 
-Quando ele responder, corrija **item por item**, curto:
+**Correção primeiro, ferramentas depois.** Assim que o Pedro mandar a resposta, a sua **primeira saída é o texto da correção**, antes de qualquer chamada de ferramenta (Read, Bash, Edit, `AskUserQuestion`). Gabarito e Fonte de cada item já estão no lote que você escreveu (Passo 4): corrija com o que tem; se faltar um dado, diga e confira depois. Registro (Passo 7) e pergunta (Passo 6) vêm **depois** da correção e **nunca no lugar dela**; a pergunta clicável não substitui a análise.
+
+Corrija **item por item**, curto:
 
 - **Acertou:** diga em uma linha por que está certo (se acertou pelo motivo errado, diga isso: `acerto com motivo errado`).
 - **Errou:** primeiro o **conceito** em uma frase simples; depois o que mudou (`X → Y`), o texto literal do dispositivo com os grifos (`g-prazo`, `g-cond`, `g-comp`, `g-num`, regras em `.agents/skills/tirar-duvida/SKILL.md`), e a pegadinha em uma linha. Se o erro foi o de um reincidente, diga que é reincidência.
@@ -140,7 +142,11 @@ Quando ele responder, corrija **item por item**, curto:
 - Abaixo da tabela, o placar do lote (`2 de 3`). **Sem acumulado e sem lotes anteriores** no parcial.
 - Uma a duas linhas de **diagnóstico** do lote: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número).
 
-Em seguida, o **registro** (Passo 7) roda sem pedir. O Pedro vê a pergunta do Passo 6 já com o registro feito.
+**Ordem fixa da vez:** (1) texto: correção, tabela e diagnóstico; (2) registro do Passo 7; (3) pergunta do Passo 6. Se você já chamou uma ferramenta antes de escrever a correção, escreva-a agora, antes de seguir.
+
+**Concluído** quando o texto da correção (item por item, tabela, placar e diagnóstico) foi escrito **antes** de qualquer ferramenta nesta vez. Sem isso, não passe ao Passo 7 nem ao Passo 6: o erro que o Pedro relatou em 13/10 foi justamente ir da resposta dele direto para o registro e para a pergunta de "próximo tópico", sem mostrar o que ele acertou e errou.
+
+Se o Pedro disser que a correção não veio, **repita-a na hora**, completa, em texto, sem chamar ferramenta nem pergunta clicável, e só então siga.
 
 **Relatório geral (só no fim do estudo).** Só sai quando o Pedro avisar que terminou ("terminei", "pode fechar") ou quando **você** perceber que o estudo acabou (esgotou o heading, ou ele disse que vai parar) e **perguntar** se pode fechar; nesse caso, só escreva depois do "sim". Cobre **toda a sessão**:
 - Tabela por lote (lote, tópico, placar) e **placar total**.
@@ -152,7 +158,7 @@ Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei 
 
 ## Passo 6 — próximo passo (uma ação recomendada)
 
-Depois da correção e do registro, ofereça em uma pergunta curta, com a recomendação primeiro e como opção clicável (`AskUserQuestion`) quando disponível, para ele só confirmar:
+**Só depois** da correção escrita (Passo 5) e do registro (Passo 7), ofereça em uma pergunta curta, com a recomendação primeiro e como opção clicável (`AskUserQuestion`) quando disponível, para ele só confirmar. O campo `question` abre com o placar do lote (`Lote 3: 2 de 3.`) como lembrete; ele **não** substitui a correção:
 
 1. **Novo lote:** só o que errou com outra redação, se houve erro; mais difícil, se acertou tudo.
 2. **Passar para o próximo trecho/heading.**
@@ -160,9 +166,9 @@ Depois da correção e do registro, ofereça em uma pergunta curta, com a recome
 
 Subir de dificuldade só quando ele acerta o lote; se errou, repita os mesmos pontos com outra redação antes de avançar. Flashcards só se ele pedir (regra 4 do `CLAUDE.md`).
 
-## Passo 7 — registrar (automático, depois de cada correção)
+## Passo 7 — registrar (automático, depois de escrever a correção)
 
-Sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; e o **painel de véspera** é regenerado. Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
+Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; e o **painel de véspera** é regenerado. Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
 
 **Concluído** quando o log tem uma linha por item do lote, cada errado tem a entrada no caderno (com o link no log), as validações do `registro.md` passaram e o painel foi regenerado (ou não existe).
 
