@@ -100,8 +100,14 @@ Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem 
 
 **O que entra no lote.** Siga o **alvo** (Passo 2): pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há (senão, os pontos de maior evidência). Um reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência; o sugerido pela fila) e outra redação, nunca o mesmo enunciado; cada item leva o ângulo no registro; o erro dele vira o distrator mais tentador e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Sem alvo ou com o alvo esgotado, siga a ordem de tipos: conceitos, números e prazos, listas e sujeitos, exceções, comparações e sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver.
 
-**Estilo da banca (IBAM e FCC).** O formato vem das provas do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) e copie a estrutura: tamanho do enunciado, número de alternativas, comando. O que as provas do cofre mostram hoje (confira e atualize se mudar):
-- **IBAM:** 4 alternativas (A–D) na maioria das provas (Guarulhos tem 5); comando "assinale a correta/incorreta", associação de colunas (resposta tipo "4, 1, 2, 3") e alternativas que são afirmações longas, com o conceito e um detalhe trocado.
+**Padrão das questões: "inéditas" do TEC (pedido do Pedro, 16/10/2026).** A `/aula` existe para aprender conceito específico, do básico ao avançado, no formato das questões inéditas do TecConcursos: **curtas e sem complexidade de prova inteira**. Vale para todo item, em qualquer banca:
+- **Enunciado curto:** 1 a 3 linhas (uns 40 palavras). Sem texto-base, caso longo, tabela, cálculo encadeado ou duas regras misturadas no mesmo item.
+- **Alternativas curtas:** uma linha cada, uma afirmação só.
+- **Um conceito por item**, e um detalhe trocado por distrator (a regra do endereço continua valendo).
+- **Escada de dificuldade por heading:** o 1º lote é **básico** (definição, o que é e o que não é); o 2º traz exceção e comparação; o **avançado** (caso prático curto, combinação de duas regras vizinhas) só depois de ele acertar o lote anterior. Errou: volta ao degrau anterior com outra redação. Nunca passe do avançado curto: a complexidade de prova de verdade é do TEC e dos simulados.
+
+**Estilo da banca (IBAM e FCC).** O formato vem das provas do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) e copie **o número de alternativas e o comando**; o tamanho do enunciado e a complexidade seguem o padrão TEC inédita acima (curto), e não o da prova. O que as provas do cofre mostram hoje (confira e atualize se mudar):
+- **IBAM:** 4 alternativas (A–D) na maioria das provas (Guarulhos tem 5); comando "assinale a correta/incorreta", associação de colunas (resposta tipo "4, 1, 2, 3") e alternativas que são afirmações, com o conceito e um detalhe trocado (aqui, curtas).
 - **FCC:** 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade (ex.: "anual" onde é mensal).
 - **Banca do lote:** a que mais cobrou o heading no `risco-heading.py`; empate ou sem sinal: IBAM se a matéria é de Santos, FCC se é só da Bahia. Matéria comum: pela evidência. Rotule cada item `(estilo IBAM)` ou `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado.
 - IBAM tem poucas entradas: se você notar um jeito novo de cobrar (estilo, pegadinha recorrente), registre (regra 8 do `CLAUDE.md`).
@@ -168,7 +174,7 @@ Subir de dificuldade só quando ele acerta o lote; se errou, repita os mesmos po
 
 ## Passo 7 — registrar (automático, depois de escrever a correção)
 
-Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; e o **painel de véspera** é regenerado. Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
+Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; o **Diario** é atualizado (`python3 PY/aula-diario.py`), para que os itens contem como questões feitas no Plano do dia, no Ganho potencial e na Fila de reforço; e o **painel de véspera** é regenerado (se existir). Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
 
 **Concluído** quando o log tem uma linha por item do lote, cada errado tem a entrada no caderno (com o link no log), as validações do `registro.md` passaram e o painel foi regenerado (ou não existe).
 
@@ -187,7 +193,7 @@ A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedr
 
 ## Regras
 
-- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/`, nunca grifa a matéria por conta própria, nunca mexe em `Questoes/Diario/` (isso é `/tec-erros` e `/importar-tec`). Cadência não substitui TEC: não conta para o `dom`.
+- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/`, nunca grifa a matéria por conta própria, e em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × PDF:** a nota é resumo e pode errar ou omitir. Em caso de conflito, o PDF (ou a lei oficial) manda; avise e não corrija a nota por conta própria.
 - Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`) × Bahia (`MATERIAS/P2 - Legislação Tributária Estadual (BA).md`). Em dúvida, pergunte.

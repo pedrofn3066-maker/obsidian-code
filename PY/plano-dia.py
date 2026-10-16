@@ -242,6 +242,8 @@ RODIZIOS["rodizio: empresarial, civil, penal"] = (
 # `materia` do Diario (normalizada) -> notas, quando o nome não casa sozinho.
 DIARIO_PARA_NOTAS = {
     "contabilidade publica": [("P2 - CASP", None)],
+    "legislacao tributaria municipal de santos": LEGISLACAO_MUNICIPAL_SANTOS,
+    "direito constitucional de santos": [("Direito Constitucional de Santos", None)],
     "contabilidade geral": [("P1 - Contabilidade Geral", None), ("P2 - Contabilidade Avançada e de Custos", None)],
     "contabilidade avancada": [("P2 - Contabilidade Avançada e de Custos", None)],
     "contabilidade de custos": [("P2 - Contabilidade Avançada e de Custos", CUSTOS)],
@@ -1167,6 +1169,10 @@ def dicas(acao, u, razoes, hoje):
         como += f" {u.ibam}" if u.ibam.startswith("Guruja") else f" IBAM: {u.ibam}"
     if cartao and acao in ("revisar", "questoes"):
         como += f" Antes ou depois: {cartao['n']} flashcards deste heading (chip 🃏)."
+    if acao in ("questoes", "revisar") and u.heading_txt():
+        # a /aula faz as questões inéditas curtas e grava no Diario (PY/aula-diario.py): contam como feitas
+        como += (f" Pela /aula: “/aula {u.nota_exibida().stem} › {u.heading_txt()}” "
+                 "(itens curtos, do básico ao avançado; entram no Diario).")
     return {"onde": onde, "como": como, "tec": no}
 
 

@@ -49,8 +49,12 @@ Depois da prova a pasta é apagada pelo Pedro; sem a pasta, pule este item.
 
 A fila de revisão (`python3 PY/aula-fila.py`) lê o mesmo log e não precisa de passo extra: usa o que foi gravado no item 1.
 
-## 4. Relato (3 linhas)
+## 4. Diario (itens contam como questões feitas)
 
-`Registrei N itens (x certos, y errados) em Questoes/Aula/…` · `y entrada(s) em <caderno>` · `painel de véspera atualizado` (ou "sem painel").
+Depois do log, rode `python3 PY/aula-diario.py` (só o dia de hoje; `--dry` mostra sem gravar). Ele regera `Questoes/Diario/AAAA-MM-DD <Matéria> (aula).md`, uma nota por matéria do dia: `total` = itens, `acertos` = só `certa` (`certa-motivo-errado` conta como erro), `origem: aula`, e em `## Erros a revisar` cada heading com erro como `- Heading — acertos/total`. É idempotente (regera do log, sem duplicar) e preserva `slot`, `tempo_min`, `erro_tipo` e `tec` se o Pedro os preencheu. Confira com `python3 PY/validar-cadernos.py "Questoes/Diario/<nota>.md"`.
 
-`Questoes/Paineis/` não lê `Questoes/Aula/` e `Diario` não muda: isto não conta para o `dom` (regra 6 do `CLAUDE.md`).
+## 5. Relato (3 linhas)
+
+`Registrei N itens (x certos, y errados) em Questoes/Aula/…` · `y entrada(s) em <caderno>` · `Diario: <nota>(s) (aula) atualizada(s)` · `painel de véspera atualizado` (ou "sem painel").
+
+Desde 16/10/2026 a `/aula` alimenta o `Diario` (pedido do Pedro), então os itens contam para Plano do dia, Ganho potencial e Fila de reforço. As notas `(aula)` ficam distinguíveis por `origem: aula`; `Questoes/Paineis/` ainda não lê `Questoes/Aula/` diretamente.
