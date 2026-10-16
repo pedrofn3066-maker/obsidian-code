@@ -21,6 +21,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 | `Questoes/Provas/` | Provas antigas resolvidas. |
 | `LTM ISS SANTOS/` | Tudo do ISS Santos (LOM, tributário municipal, erros próprios). |
 | `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
+| `Antigravity/` | Documentação, diretrizes e histórico do agente Antigravity (Google DeepMind). |
 | `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |
 | `TEMPLATE/` | Modelos de nota. |
 | `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis e wiki gerada (esquema em `WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
@@ -51,6 +52,13 @@ Antes de executar um desses, leia o `SKILL.md` dele: as regras estão lá.
 6. **Timing do TEC:** o Pedro roda `/tec-erros` ao longo do dia e `/importar-tec` só no fechamento. `Questoes/Diario/` sem o caderno do dia pela manhã **não é falha**. Não crie mecanismo paralelo.
 7. **Contabilidade pública:** confira o número da NBC TSP contra a lista vigente do CFC antes de tratar fonte de 2018–2021 como atual. A NBC TSP 07 continua valendo até 1º/1/2027, quando entra a NBC TSP 37. `P2 - CASP.md` tem a tabela de vigência.
 8. **IBAM ainda tem poucas entradas.** Ao notar como a banca cobra (estilo, pegadinha recorrente), registre.
+
+## Coexistência de Agentes (Claude Code & Antigravity)
+
+O Pedro utiliza concorrentemente o **Claude Code** (via terminal ou Claudian) e o **Antigravity** (Google DeepMind) como agentes parceiros de estudo e automação neste mesmo cofre:
+- **Modificações recentes:** Arquivos como `Agenda.md`, `Questoes/Aula/`, `Erradas/ERRO *.md`, `Claude/`, `Antigravity/`, `REVISAO DE VESPERA/` e `MATERIAS/` podem receber alterações que não foram geradas na sessão atual do Claude Code. Trate essas modificações como **legítimas e atuais**, realizadas pelo Antigravity ou por scripts em `PY/`.
+- **Sem conflitos ou reversões:** Nunca faça rollback nem considere corrompidas edições recentes só porque não foram feitas pelo Claude Code. Sempre leia a versão mais recente do disco antes de editar para absorver o estado atual.
+- **Padrões idênticos:** Ambos os agentes operam sob as mesmas regras deste `CLAUDE.md`, usam as mesmas skills em `.agents/skills/` e rodam os mesmos scripts em `PY/`. Detalhes em `[[Antigravity/Prompt-Coexistencia-Claude.md]]`.
 
 ## Como trabalhar com o Pedro
 
