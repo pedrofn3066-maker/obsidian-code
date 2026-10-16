@@ -11,6 +11,8 @@ slot do dia, por subtópico da matéria que a Grade Semanal marca para o slot.
 
 Até SANTOS_ATE (18/10/2026), os slots de Santos só sugerem tópicos do edital de Santos (modo Santos),
 com o roteiro da reta final (ROTEIRO_RETA_FINAL) dando ×1,5 ao assunto da fase do dia.
+A partir de RS_DESDE (19/10/2026), vale o foco SEFAZ-RS (FCC): ciclo, fases e a tabela "SEFAZ-RS" da
+Grade Semanal (Questoes/Slots (Grade Semanal).md). Modo normal, sem checklist de edital, até o edital sair.
 
 Cada item com heading mostra o chip 🃏 dos flashcards desse heading (Anki/ … - cards por heading.md, via
 Anki/Cards por heading - índice.md) e cada slot fecha com a seção Flashcards.
@@ -39,6 +41,7 @@ from urllib.parse import quote
 VAULT = Path(__file__).resolve().parent.parent
 MATERIAS = VAULT / "MATERIAS"
 LTM_SANTOS = VAULT / "LTM ISS SANTOS"  # notas específicas do ISS Santos, fora de MATERIAS/ (ver seu MOC)
+SEFAZ_RS = VAULT / "SEFAZ RS"  # notas específicas do SEFAZ-RS (ex.: LTE do RS), fora de MATERIAS/
 DIARIO = VAULT / "Questoes" / "Diario"
 GRADE = VAULT / "Questoes" / "Slots (Grade Semanal).md"
 FECHAMENTO = VAULT / "Questoes" / "Paineis" / "Fechamento da semana.md"
@@ -50,8 +53,29 @@ FECHAMENTO = VAULT / "Questoes" / "Paineis" / "Fechamento da semana.md"
 # PIVÔ TEMPORÁRIO PARA O ISS SANTOS (2026-09-27 a 2026-10-18): ciclo e fases recalibrados para a
 # prova de Santos (edital nº 74/2026), não mais para o cronograma do SEFAZ-BA (que volta a
 # INICIO_CICLO = date(2026, 9, 7) / FASES de 13-18-∞ semanas quando o Pedro voltar a focar nele).
-INICIO_CICLO = date(2026, 9, 28)
-FASES = [(1, "construção"), (2, "consolidação"), (10**6, "reta final")]
+INICIO_CICLO_SANTOS = date(2026, 9, 28)
+FASES_SANTOS = [(1, "construção"), (2, "consolidação"), (10**6, "reta final")]
+
+# FOCO SEFAZ-RS (FCC), a partir de RS_DESDE, logo depois da prova do ISS Santos. Edital ainda fora:
+# núcleo (semanas 1-3), amplitude (4-6) e contínuo (leitura nova segue liberada até o edital sair).
+# Ver SEFAZ RS/Plano de ação SEFAZ RS.md.
+# A Bahia fica em espera (notas e cadernos de erros intactos).
+RS_DESDE = date(2026, 10, 19)
+INICIO_CICLO_RS = RS_DESDE
+FASES_RS = [(3, "núcleo"), (6, "amplitude"), (10**6, "contínuo")]
+
+
+def inicio_ciclo(hoje):
+    return INICIO_CICLO_RS if hoje >= RS_DESDE else INICIO_CICLO_SANTOS
+
+
+def fases(hoje):
+    return FASES_RS if hoje >= RS_DESDE else FASES_SANTOS
+
+
+# Compatibilidade com quem importa as constantes antigas (o valor vale para o ciclo de Santos).
+INICIO_CICLO = INICIO_CICLO_SANTOS
+FASES = FASES_SANTOS
 
 FUNCAO_SLOT = {
     "S2": "leitura nova / matéria pesada",
@@ -120,6 +144,7 @@ MATERIAL_POR_NOTA = {
     "P2 - Direito Tributário": ["DIREITO TRIBUTÁRIO", "JURISPRUDENCIAS"],
     "P2 - Reforma Tributária": ["Reforma Tributária", "BAT RESUMOS"],
     "P2 - Legislação Tributária Estadual (BA)": ["LTE"],
+    "P2 - Legislação Tributária Estadual (RS)": ["LTE"],
     "P1 - Direito Administrativo": ["JURISPRUDENCIAS"],
     "P1 - Direito Constitucional": ["JURISPRUDENCIAS"],
 }
@@ -162,6 +187,25 @@ GRADE_PARA_NOTAS = {
     "lingua portuguesa": [("P1 - Língua Portuguesa", None)],
     "ciencias de dados": FLUENCIA,
     "legislacao tributaria estadual": [("P2 - Legislação Tributária Estadual (BA)", None)],
+    # SEFAZ-RS (FCC), a partir de 19/10/2026. "LTE nacional" usa a nota da Bahia (Kandir, Simples, CONFAZ,
+    # sigilo servem a qualquer estado); a gaúcha mora em SEFAZ RS/.
+    "lte nacional": [("P2 - Legislação Tributária Estadual (BA)", None)],
+    "lte gaucha (rs)": [("P2 - Legislação Tributária Estadual (RS)", None)],
+    "lte (rs): itcd, ipva, pat": [("P2 - Legislação Tributária Estadual (RS)", None)],
+    "lte: questoes fcc": [("P2 - Legislação Tributária Estadual (BA)", None),
+                          ("P2 - Legislação Tributária Estadual (RS)", None)],
+    "contabilidade avancada e custos": [("P2 - Contabilidade Avançada e de Custos", None)],
+    "constitucional e administrativo": [("P1 - Direito Constitucional", None), ("P1 - Direito Administrativo", None)],
+    "reforma tributaria": [("P2 - Reforma Tributária", None)],
+    "fluencia de dados": FLUENCIA,
+    "fluencia de dados e ti": FLUENCIA + TI,
+    "economia e financas publicas": [("P2 - Finanças Públicas", None), ("P1 - Micro e Finanças Públicas", None),
+                                     ("P1 - Macro Economia", None)],
+    "auditoria fiscal (efd/nf-e)": [("P1 - Auditoria", None)],
+    "portugues, ingles e administracao": [("P1 - Língua Portuguesa", None),
+                                         ("P1 - Administração e Governança Pública", None),
+                                         ("P1 - Administração Geral", None)],
+    "direito financeiro e casp": [("P1 - Direito Financeiro", None), ("P2 - CASP", None)],
     "auditoria": [("P1 - Auditoria", None)],
     "financas publicas": [("P2 - Finanças Públicas", None)],
     "mat. financeira/estatistica/rlm": RLM_ESTAT_MATFIN,
@@ -191,6 +235,10 @@ RODIZIOS = {
     "rodizio santos (rlm/estatistica/mat. financeira, portugues)": [
         RLM_ESTAT_MATFIN, [("P1 - Língua Portuguesa", None)]],
 }
+# SEFAZ-RS: rodízio Empresarial (quando a nota existir), Civil e Penal.
+RODIZIOS["rodizio: empresarial, civil, penal"] = (
+    [[("P1 - Direito Empresarial", None)]] if (MATERIAS / "P1 - Direito Empresarial.md").exists() else []) + [
+    [("P1 - Direito Civil", None)], [("P1 - Penal", None)]]
 # `materia` do Diario (normalizada) -> notas, quando o nome não casa sozinho.
 DIARIO_PARA_NOTAS = {
     "contabilidade publica": [("P2 - CASP", None)],
@@ -411,12 +459,17 @@ def pct_txt(p):
 # ---------------------------------------------------------------------------
 
 def pasta_nota(stem):
-    """MATERIAS/ por padrão; cai para LTM_SANTOS/ (notas exclusivas do ISS Santos) se só existir lá."""
-    return LTM_SANTOS if not (MATERIAS / f"{stem}.md").exists() and (LTM_SANTOS / f"{stem}.md").exists() else MATERIAS
+    """MATERIAS/ por padrão; cai para LTM_SANTOS/ ou SEFAZ_RS/ (notas exclusivas de cada concurso) se só existir lá."""
+    if (MATERIAS / f"{stem}.md").exists():
+        return MATERIAS
+    for pasta in (LTM_SANTOS, SEFAZ_RS):
+        if (pasta / f"{stem}.md").exists():
+            return pasta
+    return MATERIAS
 
 
 def existe_nota(stem):
-    return (MATERIAS / f"{stem}.md").exists() or (LTM_SANTOS / f"{stem}.md").exists()
+    return any((p / f"{stem}.md").exists() for p in (MATERIAS, LTM_SANTOS, SEFAZ_RS))
 
 
 class Nota:
@@ -1165,9 +1218,16 @@ def celulas(l):
     return [c.strip() for c in s.strip("|").split("|")]
 
 
-def ler_grade():
+def ler_grade(hoje=None):
+    """Grade do dia. O arquivo guarda uma tabela por concurso; a do SEFAZ-RS é a que tem 'SEFAZ-RS' no
+    título da seção e vale a partir de RS_DESDE. Antes disso (e se não houver tabela RS), vale a primeira
+    tabela que não é do RS, como sempre foi."""
     linhas = nfc(GRADE.read_text(encoding="utf-8")).split("\n")
+    quer_rs = hoje is not None and hoje >= RS_DESDE
+    tabelas, titulo = [], ""
     for i, l in enumerate(linhas):
+        if l.startswith("#"):
+            titulo = l
         cab = celulas(l)
         if not cab or chave(cab[0]) != "dia":
             continue
@@ -1182,8 +1242,11 @@ def ler_grade():
                 break
             grade[chave(c2[0])] = [(colunas[k][0], colunas[k][1], c2[k])
                                    for k in range(1, min(len(c2), len(colunas))) if colunas[k][0]]
-        return grade
-    return {}
+        tabelas.append(("SEFAZ-RS" in titulo, grade))
+    for eh_rs, grade in tabelas:
+        if eh_rs == quer_rs:
+            return grade
+    return tabelas[0][1] if tabelas else {}
 
 
 def resolver(rotulo, semana):
@@ -1405,11 +1468,11 @@ def ganho_do_slot(fech, pares):
 
 def plano(hoje):
     fech, fech_msg = carregar_fechamento(hoje)
-    semana = (hoje - INICIO_CICLO).days // 7 + 1
-    fase = "pré-ciclo" if semana < 1 else next(nome for lim, nome in FASES if semana <= lim)
+    semana = (hoje - inicio_ciclo(hoje)).days // 7 + 1
+    fase = "pré-ciclo" if semana < 1 else next(nome for lim, nome in fases(hoje) if semana <= lim)
     cadernos = ler_cadernos()
     dia = DIAS[hoje.weekday()]
-    grade = ler_grade()
+    grade = ler_grade(hoje)
 
     fase_rf = fase_reta_final(hoje)
     slots = []

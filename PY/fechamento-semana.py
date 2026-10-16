@@ -192,7 +192,7 @@ def texto_ausencia(h, stem):
 
 def escolher_rodizios(seg, notas, antigo):
     """Um rodízio por rótulo de S5. Score = ordem da nota × (1 + FOME × semanas sem aparecer)."""
-    semana = (seg - pd.INICIO_CICLO).days // 7 + 1
+    semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
     hist_antigo = (antigo or {}).get("historico_rodizios", {})
     mesma = (antigo or {}).get("semana_inicio") == seg.isoformat()
     rodizios, historico = {}, {}
@@ -246,7 +246,7 @@ def md(s):
 
 
 def tabela_slots(seg, rodizios, por_bloco, notas):
-    semana = (seg - pd.INICIO_CICLO).days // 7 + 1
+    semana = (seg - pd.inicio_ciclo(seg)).days // 7 + 1
     grade = pd.ler_grade()
     linhas = ["| Dia | S2 | S3 | S4 | S5 |", "| --- | --- | --- | --- | --- |"]
     for k, dia in enumerate(pd.DIAS[:6]):
