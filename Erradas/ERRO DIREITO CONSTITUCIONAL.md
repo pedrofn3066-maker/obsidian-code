@@ -77,6 +77,35 @@ _[...]_
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/10
+
+> [!calendar]- 📅 14/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/10 05:55 · Direito Constitucional · Treino de Limitações do Poder de Tributar (estilo IBAM, item ilustrativo, sem lastro de prova) — Isenção heterônoma × Tratados internacionais (art. 151, III vs RE 543.943)
+> > O Presidente da República, na condição de Chefe de Estado, firmou e promulgou tratado internacional multilateral de integração econômica, aprovado pelo Congresso Nacional, contendo cláusula que estabelece isenção tributária geral sobre a circulação de determinados bens e insumos, desonerando expressamente o ICMS (imposto estadual) e o ISS (imposto municipal).
+> > Determinado Município ajuizou ação sustentando a inconstitucionalidade da norma isentiva com base no art. 151, inciso III, da Constituição Federal, o qual expressamente veda à União "instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios".
+> > Diante da jurisprudência consolidada do Supremo Tribunal Federal sobre o tema:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A cláusula do tratado é inconstitucional, pois a vedação à isenção heterônoma é absoluta no federalismo brasileiro e não admite qualquer mitigação, mesmo decorrente de tratados internacionais.</mark>
+> > <mark style="background:#affad1">(B) A isenção do ICMS e do ISS mediante tratado é válida, porquanto a República Federativa do Brasil, dotada de soberania externa, não se confunde com a pessoa jurídica de direito público interno União, não incidindo, na hipótese, a vedação do art. 151, III, da CF/88.</mark>
+> > (C) A isenção só produzirá efeitos após cada Assembleia Legislativa e Câmara Municipal editar lei local ratificando individualmente a desoneração do tratado.
+> > (D) O tratado só pode desonerar impostos municipais se a União transferir compensação financeira mensal equivalente à perda de arrecadação do ISS.
+> >
+> > **Marquei:** 🟥 A (não lembrava dessa distinção) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: a República Federativa do Brasil (soberana) não se confunde com a União (ente interno)
+> > > A vedação do art. 151, III, proíbe que a <span class="g-comp">União</span>, enquanto pessoa jurídica de direito público interno e ente federado autônomo, conceda isenção de tributos estaduais ou municipais (isenção heterônoma). Contudo, quando o Presidente celebra tratados internacionais ratificados pelo Congresso Nacional, quem se manifesta é a <span class="g-comp">República Federativa do Brasil</span> como **Estado soberano** no plano externo. Por isso, tratados internacionais podem conceder isenções de ICMS e ISS validamente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca tenta te induzir a achar que qualquer isenção de imposto estadual/municipal decorrente de tratado internacional viola o art. 151, III. A distinção clássica do STF: **União interna** (vedada a isenção heterônoma) × **República Federativa do Brasil externa** (plenamente válida).
+> >
+> > > [!quote]- 📜 Texto literal — art. 151, III, CF e Jurisprudência do STF
+> > > Art. 151. É vedado à União: [...] III – instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+> > > **STF (RE 543.943 AgR e RE 229.096):** "A vedação do art. 151, III, da CF diz respeito à União, entidade federativa interna, e não à República Federativa do Brasil, Estado soberano que celebra tratados e convenções internacionais."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — tópico de isenções heterônomas.
+> > > **Fonte:** lastro é o dispositivo e o Tema do STF (RE 543.943), não a questão (item ilustrativo da /aula).
+
 ### 12/10
 
 > [!calendar]- 📅 12/10/2026 (6 dúvidas · clique para expandir)

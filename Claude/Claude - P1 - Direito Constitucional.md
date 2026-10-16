@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/10
+
+> [!question]- 14/10/2026 · P1 - Direito Constitucional · Isenção heterônoma em tratados internacionais (art. 151, III vs RE 543.943)
+> **Treino /aula:** Tratado internacional multilateral de integração pode conceder isenção de ICMS ou ISS?
+>
+> **Explicação do Tutor:**
+> A vedação à ==isenção heterônoma== (art. 151, III, CF) impede que a <span class="g-comp">União</span>, na condição de ente federativo interno autônomo, conceda isenções sobre tributos estaduais ou municipais. No entanto, quando celebra tratados internacionais, quem atua no cenário internacional é a ==República Federativa do Brasil== dotada de **soberania externa**, representando toda a federação. Por isso, segundo o STF, a concessão de isenção de ICMS ou ISS por tratado internacional <span class="g-cond">é plenamente válida e não viola o pacto federativo</span>.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | União (Pessoa Jurídica de Direito Público Interno) | República Federativa do Brasil (Estado Soberano) |
+> > | --- | --- | --- |
+> > | **Atuação** | Âmbito interno, nas relações federativas | Âmbito externo, no plano internacional |
+> > | **Capacidade** | Autonomia política e administrativa | Soberania internacional |
+> > | **Isenção de tributo estadual/municipal** | ❌ Vedada expressamente (art. 151, III, CF) | ✅ Válida por meio de tratados (STF, RE 543.943) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — tópico de isenções heterônomas e tratados.
+> > **Fonte:** CF, art. 151, III; STF, RE 543.943 AgR e RE 229.096.
+
 ### 05/10
 
 > [!question]- 05/10/2026 · P1 - Direito Constitucional · Precatórios (art. 100 CF) e a ligação com o IBS (ADCT 104, IV)

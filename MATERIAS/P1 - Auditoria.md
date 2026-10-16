@@ -1254,7 +1254,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
 
 #### 1.1 Conceitos de SPED e seus Módulos
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-10-13
 
 - O SPED **não é uma obrigação única**: é um **ecossistema** de escriturações e documentos fiscais eletrônicos que compartilham a mesma infraestrutura de recepção, validação, armazenamento e autenticação criada pelo Decreto 6.022/2007 acima.
 
@@ -1590,7 +1590,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - ✏️ **Carta de Correção Eletrônica (CC-e):** depois da Autorização de Uso, corrige erros em campos específicos — mas **NÃO pode alterar**: (I) variáveis que determinam o valor do imposto (base de cálculo, alíquota, quantidade, valor da operação); (II) dados cadastrais que impliquem mudança do remetente/destinatário; (III) data de emissão ou de saída. Havendo mais de uma CC-e pra mesma NF-e, a última consolida todas as retificações anteriores.
 
 ### 4. ECD e ECF (outros módulos do SPED)
-- [ ] status [dom:: 0] [peso:: 2]
+- [x] status [dom:: 0] [peso:: 2] ✅ 2026-10-13
 
 - **ECD — Escrituração Contábil Digital:** parte integrante do projeto SPED, tem por objetivo a substituição da escrituração em papel pela escrituração transmitida via arquivo — corresponde à obrigação de transmitir, em versão digital: I - Livro Diário e seus auxiliares, se houver; II - Livro Razão e seus auxiliares, se houver; III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos assentamentos neles transcritos. (Fonte: [SPED — Perguntas Frequentes](http://sped.rfb.gov.br/pagina/show/499))
 

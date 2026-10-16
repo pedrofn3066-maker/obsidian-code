@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-13
+atualizado: 2026-10-14
 ---
 
 # Agenda
@@ -26,13 +26,13 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 ## Reforma Tributária
 
-**Treinado:** [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (bloco `13/10`, 2 entradas; `12/10`, 13 entradas)
+**Treinado:** [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (bloco `13/10`, 11 entradas)
 
 > [!todo] Próxima sessão
-> Começar por **Importação de bens materiais (arts. 65 a 78)**: responsabilidade em substituição (art. 73) × solidária (art. 74) e pagamento (art. 76, caput e §3º). Depois Operacionalização (arts. 58 a 62) e Importações (arts. 63 e 64). Ainda sem treino: art. 81 de Exportações. **Cashback e Cesta Básica Nacional** não estão na nota; precisam de outra fonte. Manter 1 ou 2 cópias fiéis por lote para treinar confiar no literal.
+> Começar pelo que a fila traz de volta em 14/10 (Operacionalização). Depois atacar os dois reincidentes em aberto com outro ângulo: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81. Conferir no texto da lei o que veio só de apostila (cashback, cesta, guarda de documentos e IS).
 
-> [!info]- Desempenho (13/10, /aula em Exportações)
-> **9 de 11** em 3 lotes (2/3, 4/4, 3/4). Erros: sujeito da anuência do art. 82, §2º (RFB no lugar de Estados e Municípios; acertou na nova redação) e cópia fiel do §12 marcada como Errado. Funcionou: trocas de número, imunes × isentas e alíquota zero.
+> [!info]- Desempenho (13/10, /aula)
+> **30 de 41** (73%): Exportações 9/11, omissão de receita 3/6, IS 4/6, cashback 6/9, importação 3/3, operacionalização 5/6. Padrões: contaminação de regra vizinha (4), detalhe que a nota omite (4), prazos em sequência (2), desconfiança de literal (1). Reincidentes em aberto: guarda de documentos e prazos do cashback. Funcionou: separar substituição de solidariedade e Municípios/DF de todos os entes.
 
 ## Direito Financeiro (LRF, Bloco VII)
 
@@ -94,32 +94,90 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 > [!info]- Desempenho
 > Troca de nota (Nota 3 × Nota 4), percentual (50% × 30%) e termo (Carnaval × feriado). Classificação dos estabelecimentos é lista longa e pede tabela.
 
-## Fiscalização e Tecnologia (Santos): LGPD, sistemas eletrônicos e bases de dados
+## Fiscalização e Tecnologia (Santos): LGPD, governo digital, sistemas eletrônicos e bases de dados
 
-**Headings:** [[P2 - Legislação Tributária Municipal de Santos#Proteção de Dados Pessoais na Administração Tributária (LGPD × Sigilo Fiscal)]] · [[P2 - Legislação Tributária Municipal de Santos#Sistemas Eletrônicos de Fiscalização]] · [[P2 - Legislação Tributária Municipal de Santos#Bases de Dados Fiscais]] · [[P2 - Legislação Tributária Municipal de Santos#Cadastro de imóveis rurais: cartório × INCRA (Lei 4.947/1966, art. 22, §§ 7º e 8º)|Cadastro de imóveis rurais]] · **Cadernos:** [[ERRO AUDITORIA]], [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]], [[ERRO DIREITO TRIBUTÁRIO]] (blocos `12/10`)
+**Headings:** [[P2 - Legislação Tributária Municipal de Santos#Proteção de Dados Pessoais na Administração Tributária (LGPD × Sigilo Fiscal)]] · [[P2 - Legislação Tributária Municipal de Santos#Governo Digital — Lei Federal nº 14.129/2021 e Decreto Municipal nº 11.105/2025|Governo Digital]] · [[P2 - Legislação Tributária Municipal de Santos#Sistemas Eletrônicos de Fiscalização]] · [[P2 - Legislação Tributária Municipal de Santos#Bases de Dados Fiscais]] · [[P2 - Legislação Tributária Municipal de Santos#Cadastro de imóveis rurais: cartório × INCRA (Lei 4.947/1966, art. 22, §§ 7º e 8º)|Cadastro de imóveis rurais]] · **Cadernos:** [[ERRO AUDITORIA]], [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]], [[ERRO DIREITO TRIBUTÁRIO]]
 
 > [!todo] Próxima sessão
-> Reler a **volta do cadastro de imóveis rurais** (INCRA → **código** → **de ofício** → **todo mês**) e treinar um lote só dela, com um item de cópia fiel misturado. Ainda sem treino na LGPD: vedação de compartilhar dados de saúde e prazos do titular. DTE e NFS-e de Santos têm pouco conteúdo literal no cofre (só a NFS-e tem PDF, o Decreto 10.324/2024).
+> Abrir pela **fila de 15/10** do heading de Sistemas Eletrônicos: a **ordem do funil** (captação → cruzamento → seleção) e **NFS-e fora do SPED** ainda precisam de confirmação em outro dia e ângulo. Depois, no cadastro de imóveis rurais, a **volta** (INCRA → **código** → **de ofício** → **todo mês**). Não treinado: **assinatura eletrônica (art. 7º)** do Governo Digital, só com resumo na nota, e o texto do Decreto 11.105/2025, que não está no cofre. O texto literal da Lei 4.947/1966 segue pendente.
 
-> [!info]- Desempenho na `/aula` de 12/10 (22 de 31, 71%)
-> Lotes: 3/3, 4/4 (LGPD); 2/4, 4/4 (sistemas eletrônicos); 2/4, 3/4 (bases de dados); 2/4, 2/4 (cadastro de imóveis rurais). Os reforços de ECF × EFD-ICMS/IPI ficaram fora do placar.
-> - **Contaminação de nome ou sigla (2):** NFS-e dentro do SPED; IPI na ECF (é da EFD-ICMS/IPI).
-> - **Desconfiar de item literal (2):** "independentemente de requisição" e a ida do cartório ao INCRA, ambos marcados Errado.
-> - **Detalhes da volta do cadastro rural (3):** "anualmente" no lugar de mensal, "dados" no lugar de códigos, "a pedido" no lugar de de ofício. Registrado no caderno.
-> - **Sequência invertida (1):** captação → cruzamento → seleção.
-> - **Leitura da lacuna (1):** respondi o módulo errado dentro da mesma frase. Não registrado no caderno.
-> - **Funcionou:** todos os pontos errados voltaram certos no lote seguinte, com outra redação.
+> [!info]- Desempenho na `/aula` de 13 e 14/10 (lotes 23 a 27, 29 e 14/10 lote 8: 20 de 21)
+> Lotes: 3/3, 3/3, 3/3 (Governo Digital; o primeiro com gabarito vazado por mim, sem valor de medição); 3/3 (bases de dados); 3/3 (cadastro rural); 2/3 e 3/3 (sistemas eletrônicos).
+> - **Contaminação (1):** tirou NF-e e CT-e do SPED e o reduziu a ECD e ECF; é o oposto do erro de 12/10. Voltou certo no lote seguinte, em três ângulos.
+> - **Funcionou:** os 5 pontos que errou em 12/10 (compartilhar sem requisição, ECF, EFD-ICMS/IPI, volta do cadastro rural, NFS-e fora do SPED) saíram certos. As quatro definições do art. 4º da Lei 14.129 estão dominadas.
+> - **Quadro de revisão** do Governo Digital gravado na nota de Santos.
 
 ## Direito Tributário (CTN: Fiscalização e ISS)
 
 **Treinado:** [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] e [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 5 entradas) · **Aula:** [[Claude - P2 - Direito Tributário#13/10]]
 
 > [!todo] Próxima sessão
-> Voltar pela fila na **Súmula 524 do STJ** (intermediação × fornecimento de mão de obra; 4 erros) e passar ao **ITBI** (3 erros: imunidade na integralização e consolidação fiduciária). Ainda sem treino: no ISS, exportação e substituição tributária; em Fiscalização, o art. 194 e o art. 198, §3º, incisos I e IV. Pendente: conferir a Súmula 588 do STF (bancos), que diverge da nota.
+> **Súmula 524 do STJ** (intermediação × fornecimento): 4 erros até a manhã de 13/10, depois 3 de 3 num lote à tarde; volta pela fila em 14/10 para confirmar com outro ângulo. Passar ao **ITBI do CTN** (3 erros: imunidade na integralização e consolidação fiduciária). Ainda sem treino: no ISS, exportação e substituição tributária; em Fiscalização, o art. 194 e o art. 198, §3º, incisos I e IV. Pendente: conferir a Súmula 588 do STF (bancos), que diverge da nota.
 
 > [!info]- Desempenho na `/aula` de 13/10 (27 de 32, 84%)
 > Lotes: Fiscalização 3/3, 3/5, 3/4, 5/5, 3/3; ISS 3/3, 3/3, 2/3, 2/3.
+> - **Súmula 524, à tarde:** lote 12, 3 de 3 (caso prático, exceção e drill), sem desconfiar do item literal.
 > - **Súmula 524 do STJ, intermediação × fornecimento (2 hoje, 4 no total com 22/09):** troco os dois casos.
 > - **Desconfiar de item literal (2):** art. 196, parágrafo único, e o drill do fornecimento.
 > - **Requisitar × compartilhar (2):** dominado ao fim do dia.
 > - **Funcionou:** achar o acréscimo inventado no fim da frase ("pedido prévio", "só privadas", "cópia simples").
+
+## Simples Nacional (LC 123/2006)
+
+**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] e [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (parte 1: retenção de ISS, opção e vedações) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 3 entradas do Simples) · **Aula:** [[Claude - P2 - Direito Tributário]]
+
+> [!todo] Próxima sessão
+> Voltar pela fila (14/10) nos 7 conceitos que ficaram em andamento: **alíquota informada menor não exime o prestador** (errou por último), ISS por valor fixo, débito com exigibilidade suspensa, repartição CGSN × Fórum × CGSIM, composição do CGSN, "inexigível" e prazo da opção. Depois seguir para a **parte 2 de Tributos e Contribuições**, ainda sem treino: sublimites de ICMS e ISS, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e prazo do DAS, ICMS-ST e MEI. Também falta a CF/EC 132 do início de Disposições Preliminares (regime único de arrecadação, IBAM São Vicente Q25).
+
+> [!info]- Desempenho na `/aula` de 13/10 (8 de 12, 67%)
+> Lotes: Disposições Preliminares 2/3 e 3/3; Tributos e Contribuições 1/3 e 2/3.
+> - **Frase literal verdadeira marcada como incorreta (2):** em "assinale a incorreta", deixei passar a condição trocada ("só se inscrito em dívida ativa", "fica eximido").
+> - **Associação de assuntos (1):** CGSIM × Fórum Permanente; saiu certo nos dois itens seguintes.
+> - **Regra aplicada sem checar a condição (1):** retenção a 5% com ISS por valor fixo; saiu certo no lote seguinte.
+> - **Funcionou:** os números (composição do CGSN, quórum, prazo da opção) e o caso prático para fixar a repartição.
+
+## ITBI de Santos (Lei nº 634/1989)
+
+**Heading:** [[P2 - Legislação Tributária Municipal de Santos#ITBI (Lei nº 634/1989)]] · **Caderno:** [[ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS]] (bloco `13/10`, 10 entradas) · **Aula:** [[Claude - P2 - Legislação Tributária Municipal de Santos#13/10]]
+
+> [!todo] Próxima sessão
+> Abrir pela **fila de 14/10** (14 conceitos do ITBI), com atenção ao **marco de contagem dos prazos** (arrematação com embargos: trânsito em julgado; art. 11: termo, trânsito em julgado e celebração) e à **soma das multas dos cartórios** (R$ 11.579,68 por guia + R$ 4.631,91 por item). Ainda sem treino: isenções do Alegra Centro e do art. 4º-A, incisos I a III do art. 4º, reserva de direito real limitado (art. 8º), arts. 16 e 23 e o **Decreto 1.070/1990** (guia, vias, arbitramento, Sefird).
+
+> [!info]- Desempenho na `/aula` de 13/10 (lotes 13 a 20, 12 de 22 válidos)
+> Lotes: 0/3, 2/2, 1/2, 3/3, 2/3, 1/3, 1/3, 2/3. Um item anulado por erro meu (lote 14) e um sem resposta (lote 15).
+> - **Troca de efeito, limite ou base (4):** retrovenda devolvendo imposto, "mais de 50%" lido como "50% ou mais", 1% do SFH sobre o preço todo, restituição sem atualização.
+> - **Marco de contagem (2):** a carta no lugar do trânsito em julgado; a publicação da sentença.
+> - **Regra inventada (1):** tributar só a diferença na permuta.
+> - **Correta marcada como incorreta (2):** em "assinale a incorreta", julgar todas as alternativas antes de marcar.
+> - **Conta de unidades (1):** 1 item descumprido em vez de 2 nas multas dos cartórios.
+> - **Funcionou:** atividade preponderante, permuta, SFH, direitos reais (1/3, 4/5, 2/3), juros sobre principal mais multas e arbitramento, depois do erro inicial.
+> - **Material novo na nota:** quadro-resumo do ITBI, revisão dos prazos (arts. 9º a 11) e revisão das multas e penalidades, todos recolhidos no heading.
+
+
+
+## Estatística
+
+**Headings:** [[P1 - Estatística#Medidas de Dispersão]] e [[P1 - Estatística#Probabilidade]] (Intersecção, Total, União) · **Caderno:** [[ERRO ESTATÍSTICA]] (bloco `13/10`, 3 entradas) · **Aula:** [[Claude - P1 - Estatística#13/10]]
+
+> [!todo] Próxima sessão
+> Abrir pela **fila de 14/10** (10 conceitos de Medidas de Dispersão e Probabilidade) para confirmar com outro ângulo, em especial **independentes × excludentes** e o **CV quando se soma uma constante**. Depois, **Juros Simples e Compostos** (5 provas IBAM, sem treino). Ainda sem treino: desvio médio e amplitude, probabilidade condicional, complementar, Bayes (a nota só tem o link do TEC), análise combinatória e áreas, e toda a Matemática Financeira (Descontos, SAC, Price, taxas, equivalência).
+
+> [!info]- Desempenho na `/aula` de 13/10 (lotes 21 a 25, 12 de 15)
+> Lotes: 2/3, 3/3, 2/3, 2/3, 3/3.
+> - **Regra das medidas absolutas aplicada ao CV (1, reincidência do caderno de 25/09):** soma de constante não altera variância nem desvio padrão, mas altera o CV. Voltou certo depois.
+> - **Independentes × excludentes (2):** trocou a conta de um caso pela do outro nas duas direções (1 − P(A) − P(B) em independentes; o produto em excludentes). Resolvido no lote 25 com o quadro de revisão.
+> - **Marcação (1):** no item 2 do lote 21 a conta estava certa e a letra marcada foi outra.
+> - **Funcionou:** transformação linear `Y = aX + b`, variância populacional, probabilidade sem reposição com dois caminhos, probabilidade total, interseção encadeada e união de três eventos.
+> - **Quadro útil:** independentes multiplicam (∩ = P(A)·P(B)); excludentes somam (∩ = 0); P(nenhum) = 1 − P(A∪B).
+
+## Tecnologia da Informação (Segurança da informação)
+
+**Heading:** [[P2 - Tecnologia da Informação#Segurança da informação; malwares; backup]] · **Caderno:** [[ERRO TECNOLOGIA DA INFORMAÇÃO]] (bloco `13/10`, 1 entrada) · **Aula:** [[Claude - P2 - Tecnologia da Informação]]
+
+> [!todo] Próxima sessão
+> Treinar **"Certificação digital e assinatura eletrônica"** (criptografia simétrica, assimétrica e híbrida), que a IBAM Guarulhos Q31 cobrou. Confirmar com outro ângulo **controle físico × lógico** (biometria depende do recurso protegido). Lacuna: **malware** quase não tem regra na nota; se cair, ficou fora.
+
+> [!info]- Desempenho na `/aula` de 13 e 14/10 (3 lotes: 8 de 9)
+> Lotes: 3/3 (pilares e mecanismos), 2/3 (controles e autenticação), 3/3 (backup e ransomware).
+> - **Classificação fixa por tecnologia (1):** aceitou que o controle é físico ou lógico pela tecnologia; depende do recurso protegido e do uso. Registrado no caderno e voltou certo.
+> - **Funcionou:** tríade CID, definição de disponibilidade trocada na integridade, fatores de MFA (senha + PIN é o mesmo fator), antivírus não dispensa outras medidas, tipos de backup e ransomware.

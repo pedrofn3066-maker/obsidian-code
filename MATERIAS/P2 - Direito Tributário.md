@@ -1633,6 +1633,17 @@ Art. 161. O crédito não integralmente pago no vencimento **é acrescido de ju
 § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
 <mark style="background:rgba(240, 200, 0, 0.2)"> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</mark>
 
+> [!tip]- Quadro dos meus erros: consulta pendente (art. 161, §2º)
+> | Efeito do caput do art. 161 | Na consulta pendente |
+> | --- | --- |
+> | Juros de mora | **afastados** |
+> | Penalidades cabíveis | **afastadas** |
+> | Medidas de garantia | **afastadas** |
+> 
+> **Condição:** consulta formulada **dentro do prazo legal para pagamento** do crédito. Não existe marco "antes do fato gerador" nem "antes do auto de infração".
+> 
+> *Erros meus: 20/09, 27/09 e 13/10, sempre marcando só os juros. Este quadro completa o resumo da linha de Juros de mora, na tabela de Pagamento.*
+
 Pagamento indevido: 
 Art. 168 O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos , contados: I - nas hipóteses dos incisos I e II do artigo 165, da data da extinção do crédito tributário; [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279.pdf#page=70|Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279, p.70]]
 
@@ -1745,6 +1756,16 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | **Compensação** | precisa de **lei autorizativa**; créditos do contribuinte **líquidos e certos**, vencidos ou vincendos; crédito **vincendo**: a redução não pode exceder **1% ao mês** de juros; **vedação:** exige-se **trânsito em julgado** quando o crédito é objeto de ação judicial (art. 170-A) |
 | **Transação** | acordo entre Fisco e contribuinte, com **concessões mútuas** e previsão legal; a lei indica a autoridade competente |
 | **Remissão** | "perdão" da dívida após fato gerador e lançamento; **lei + despacho fundamentado**; hipóteses: situação econômica; erro ou ignorância escusável quanto à matéria de fato; diminuta importância; equidade; condições específicas de uma região; **não gera direito adquirido** |
+
+> [!tip]- Quadro dos meus erros: compensação (arts. 170 e 170-A)
+> | Ponto | Regra do CTN | A banca troca por |
+> | --- | --- | --- |
+> | Quem autoriza | **lei**, que pode delegar à autoridade administrativa | compensar sem lei |
+> | Crédito do contribuinte | **líquido e certo**, vencido ou vincendo | só vencido |
+> | Crédito vincendo | desconto de **no máximo 1% ao mês**, do dia da compensação ao vencimento | confundir com o 1% de juros de mora do art. 161 |
+> | Tributo em discussão judicial | **só após o trânsito em julgado** (art. 170-A) | "desde o ajuizamento" |
+> 
+> *Erros meus: 29/09 (Súmulas 460 e 461) e 13/10 (marquei como errada a frase literal do 1% ao mês).*
 
 *(CTN comentado, Guruja, p. 65–66)*
 

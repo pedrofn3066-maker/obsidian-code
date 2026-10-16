@@ -47,6 +47,83 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 13/10
+
+> [!calendar]- 📅 13/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 13/10 · Estatística · Treino de Probabilidade (estilo IBAM, item ilustrativo, sem lastro de prova) — independentes × mutuamente excludentes: interseção e união
+> > Os eventos A e B têm P(A) = 0,3 e P(B) = 0,5. Assinale a alternativa **correta**:
+> >
+> > (A) Se A e B são mutuamente excludentes, então P(A∪B) = 0,65.
+> > <mark style="background:#affad1">(B) Se A e B são independentes, então P(A∪B) = 0,65.</mark>
+> > (C) Se A e B são independentes, então P(A∪B) = 0,80.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(D) Se A e B são mutuamente excludentes, então P(A∩B) = 0,15.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Independentes se **multiplicam**: P(A∩B) = 0,3 × 0,5 = 0,15, e P(A∪B) = 0,3 + 0,5 − 0,15 = <mark style="background:#fff88f">0,65</mark>. Mutuamente excludentes **não ocorrem juntos**: P(A∩B) = 0 e P(A∪B) = 0,3 + 0,5 = 0,80. A letra D usou o 0,15 (produto, que é de independentes) numa situação de excludentes; as letras A e C trocaram os dois valores de união.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Relação | P(A∩B) | P(A∪B) com 0,3 e 0,5 |
+> > > | --- | --- | --- |
+> > > | Independentes | P(A)·P(B) = 0,15 | 0,3 + 0,5 − 0,15 = <mark style="background:#fff88f">0,65</mark> |
+> > > | Mutuamente excludentes | 0 | 0,3 + 0,5 = <mark style="background:#fff88f">0,80</mark> |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade da União]] — a nota traz os dois casos (linhas 274-276). **Reincidência** do erro do lote 23: de novo trocou a regra de independentes pela de excludentes.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:274-276`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 13/10 · Estatística · Treino de Probabilidade (estilo IBAM, item ilustrativo, sem lastro de prova) — eventos independentes: probabilidade de não ocorrer nenhum
+> > Os eventos A e B são **independentes**, com P(A) = 0,5 e P(B) = 0,4. A probabilidade de **não ocorrer nenhum dos dois** é:
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) 0,10</mark>
+> > (B) 0,20
+> > <mark style="background:#affad1">(C) 0,30</mark>
+> > (D) 0,50
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C (0,30)
+> > > Independentes: "não A" e "não B" também são independentes, então P(nenhum) = (1 − 0,5) × (1 − 0,4) = 0,5 × 0,6 = <mark style="background:#fff88f">0,30</mark>. Conferindo pela união: P(A∪B) = 0,5 + 0,4 − 0,5×0,4 = 0,7, e 1 − 0,7 = 0,3. A letra A (0,10) sai de 1 − 0,5 − 0,4, que só vale para eventos **mutuamente excludentes** (sem interseção).
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Relação entre A e B | P(A∩B) | P(A∪B) | P(nenhum) |
+> > > | --- | --- | --- | --- |
+> > > | Independentes | P(A)·P(B) | P(A) + P(B) − P(A)·P(B) | (1−P(A))·(1−P(B)) |
+> > > | Mutuamente excludentes | 0 | P(A) + P(B) | 1 − P(A) − P(B) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade da União]] — a nota traz os dois casos particulares (linhas 274-276) e o atalho "complementar de A ou B é nem A nem B" (linha 288).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:274-288`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 13/10 · Estatística · Treino de Medidas de Dispersão (estilo IBAM, item ilustrativo, sem lastro de prova) — coeficiente de variação quando se soma uma constante
+> > Considere dois conjuntos de dados. O conjunto X tem média 40 e desvio-padrão 8. O conjunto Y tem média 200 e desvio-padrão 30. Analise as assertivas:
+> >
+> > I. Y tem maior desvio-padrão, logo apresenta maior dispersão relativa.
+> > II. O coeficiente de variação de X é 20%.
+> > III. X apresenta maior dispersão relativa que Y.
+> > IV. Somando 10 a todos os valores de X, o coeficiente de variação de X continua 20%.
+> >
+> > <mark style="background:#affad1">(A) II e III, apenas.</mark>
+> > (B) I e II, apenas.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) II, III e IV, apenas.</mark>
+> > (D) I, III e IV, apenas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A (II e III)
+> > > O CV é o desvio padrão dividido pela média: mede a dispersão **relativa**. Somar uma constante muda a média e não muda o desvio padrão, então o CV <mark style="background:#fff88f">muda</mark>: X + 10 tem média 50 e desvio padrão 8, CV = 16%, não 20%. CV de X = 8/40 = 20%; CV de Y = 30/200 = 15%; X é mais disperso em termos relativos, mesmo com desvio padrão menor.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Operação em todos os valores | Variância / desvio padrão (absolutas) | CV (relativa) |
+> > > | --- | --- | --- |
+> > > | Soma ou subtrai k | não muda | <mark style="background:#fff88f">muda</mark> (a média muda) |
+> > > | Multiplica por k | × k² / × \|k\| | <mark style="background:#fff88f">não muda</mark> (k cancela) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Medidas de Dispersão]] — reincidência: já trocou a regra das medidas absolutas pela das relativas.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:81-84` e `:121`; PDF-fonte (Estratégia, "Resumo das Medidas de Dispersão") não localizado, baseado só na nota.
+
 ### 25/09
 
 > [!calendar]- 📅 25/09/2026 (6 dúvidas · clique para expandir)

@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 14/10
+
+> [!question]- 14/10/2026 · P2 - Reforma Tributária · Ressarcimento: Selic mensal + 1% × Selic diária no atraso (lote 7 da `/aula`)
+> **Explicação do Tutor:**
+> Duas camadas de correção. No caso normal (Fisco pagou no prazo, mas depois do 1º dia do 2º mês), vale ==Selic mensal + 1% no mês do pagamento== (§ 9º). Se o ==Fisco estourou== os prazos de apreciação, a Selic corre ==diariamente desde o início do prazo==, não só depois dele (§ 11). Pense no atraso como multa retroativa contra o Fisco. Ressalva do § 10: suspensão de até 5 anos para Simples/MEI, ==exceto== opção pelo regime regular.
+>
+> > [!example]- 📊 Quadro de Confronto — correção do saldo credor
+> > | Situação | Correção | Marco inicial |
+> > | --- | --- | --- |
+> > | Pagamento do 1º dia do 2º mês seguinte ao pedido em diante (§ 9º) | Selic acumulada mensal + 1% no mês do pagamento | Data do pedido |
+> > | Fisco descumpre os prazos dos §§ 3º a 5º (§ 11) | Selic diária | Início do prazo de apreciação |
+> > | Simples/MEI ou não contribuinte (§ 10) | Sem correção do § 9º; prazos suspensos até 5 anos | Exceto opção pelo regime regular |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
 ### 05/10
 
 > [!question]- 05/10/2026 · P2 - Reforma Tributária · Órgãos do CGIBS: subordinações, quem preside e competências que confundem

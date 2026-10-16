@@ -10,6 +10,52 @@ tags:
 
 ### 13/10
 
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Retenção de ISS: alíquota informada menor não exime (análise enxuta do lote 20)
+> **Explicação do Tutor:**
+> Se a nota diz uma alíquota ==inferior à devida==, o prestador **não** se livra: paga a diferença em guia própria do Município. Já o valor retido e recolhido é ==definitivo== e não é partilhado, e a receita retida não paga ISS outra vez no Simples.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação na nota | Alíquota na retenção | Quem paga a diferença |
+> > | --- | --- | --- |
+> > | Início de atividade | 2% | prestadora, no mês seguinte, em guia do Município |
+> > | Não informada | 5% | não há diferença a pagar |
+> > | Informada menor que a devida | a informada | prestador, em guia do Município (não é eximido) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
+
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Simples Nacional: retenção de ISS e vedações à opção (análise enxuta do lote 19)
+> **Explicação do Tutor:**
+> Com ISS por ==valor fixo== não há retenção, salvo ISS de **outro Município**: o 5% só vale quando a alíquota não foi informada, e o 2%, no mês de início. Nas vedações, o débito impede a opção quando a ==exigibilidade não está suspensa==; "só se inscrito em dívida ativa" é condição inventada, e a participação de entidade pública no capital **veda**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Regra | Pegadinha |
+> > | --- | --- | --- |
+> > | ISS fixo | sem retenção, salvo outro Município | "retém a 5%" |
+> > | Início de atividade | 2% | usar 5% |
+> > | Alíquota não informada | 5% | usar o efetivo |
+> > | Débito | veda se a exigibilidade não está suspensa | "só se inscrito" |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
+
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Simples Nacional: CGSN × Fórum × CGSIM (análise enxuta do lote 17)
+> **Explicação do Tutor:**
+> O art. 2º da LC 123 reparte a gestão por **assunto**. ==CGSN== cuida do que é **tributário** do Simples (opção, exclusão, cobrança, dívida ativa); o ==Fórum Permanente== cuida dos **demais aspectos**; o ==CGSIM== cuida do **cadastro, registro e legalização**. CGSN e CGSIM são os dois vinculados à Fazenda e presididos pela União, e é por isso que se confundem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | CGSN | Fórum Permanente | CGSIM |
+> > | --- | --- | --- | --- |
+> > | Assunto | Aspectos tributários | Demais aspectos | Atos cadastrais e registro/legalização |
+> > | Vínculo | Min. da Fazenda | Órgãos federais e entidades do setor | Min. da Fazenda |
+> > | Presidência | União | Secretaria da Micro e Pequena Empresa | União |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]]
+
+
 > [!question]- 13/10/2026 · P2 - Direito Tributário · Os 3 pontos que mais erro: Súmula 524, requisitar × compartilhar e art. 196
 > **Pergunta:** entender de forma definitiva os pontos que errei de novo nas `/aula` de Fiscalização e ISS.
 >
@@ -49,3 +95,115 @@ tags:
 > > **Vizinhas:** [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]], [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]
 > > **Diagnóstico do cofre:** parcial. §4º e §5º estavam na nota (`:2053`); o art. 196 e a Súmula 524 não estavam.
 > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2053`; CTN (PDF, p. 84-85); Súmula 524/STJ pela questão TEC #2635915, sem o PDF da súmula no cofre.
+
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Compensação: só após o trânsito em julgado (análise enxuta do lote 2 de extinção)
+> **Explicação do Tutor:**
+> Ajuizar a ação **não libera** a compensação: o art. 170-A exige ==trânsito em julgado== da decisão. O ==1% ao mês== é só o teto do desconto sobre crédito ==vincendo== (art. 170, p.ú.), não o juro de mora.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra | Armadilha |
+> > | --- | --- | --- |
+> > | Autorização | lei (pode delegar a autoridade) | compensar sem lei |
+> > | Crédito | líquido e certo, vencido ou vincendo | só vencido |
+> > | Vincendo | desconto de no máximo 1% ao mês | juros de mora (art. 161) |
+> > | Tributo em juízo | só após trânsito em julgado | desde o ajuizamento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]] (`MATERIAS/P2 - Direito Tributário.md:1745`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (29/09 e 13/10)
+
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Consulta pendente (art. 161, §2º): o que se afasta (análise enxuta do lote 2 de extinção)
+> **Explicação do Tutor:**
+> Consulta feita ==dentro do prazo de pagamento== afasta o que o caput impõe a quem atrasa: ==juros de mora, penalidades e medidas de garantia==. Não é só juros. Marcos como "antes do auto" ou "antes do fato gerador" não existem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Elemento | Na consulta tempestiva | Armadilha |
+> > | --- | --- | --- |
+> > | Juros de mora | afastados | único afastado |
+> > | Penalidades | afastadas | continuam |
+> > | Medidas de garantia | afastadas | continuam |
+> > | Marco | prazo legal de pagamento | auto de infração; fato gerador |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Extinção do Crédito tributário]] (`MATERIAS/P2 - Direito Tributário.md:1632` e `:1655`, que resumem só os juros) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (20/09, 27/09 e 13/10)
+
+> [!question]- 13/10/2026 · P2 - Direito Tributário · Consulta pendente (art. 161, §2º): 4ª vez (análise enxuta do lote 3 de extinção)
+> **Explicação do Tutor:**
+> Pense num ==pacote de três==: juros de mora, penalidades e medidas de garantia. A consulta feita ==dentro do prazo de pagamento== tira o pacote inteiro, não só o primeiro item. Consulta depois do vencimento não vale.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmativa | Vale? |
+> > | --- | --- |
+> > | Afasta juros de mora | sim |
+> > | Afasta penalidades | sim |
+> > | Afasta medidas de garantia | sim |
+> > | Vale se a consulta vier após o vencimento | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Extinção do Crédito tributário]] (`MATERIAS/P2 - Direito Tributário.md:1636`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (20/09, 27/09 e 13/10)
+
+### 14/10
+
+> [!question]- 14/10/2026 · P2 - Direito Tributário · Decadência: contar do exercício seguinte (análise enxuta do lote de decadência)
+> **Explicação do Tutor:**
+> Sem pagamento antecipado, a decadência conta do ==1º dia do exercício seguinte== ao que o lançamento podia ser feito, e não do fato gerador (esse é o prazo da homologação, art. 150 §4º). Fato de 15/08/2019 vence em ==31/12/2024==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Marco inicial |
+> > | --- | --- |
+> > | Sem pagamento ou com dolo | 1º/jan do ano seguinte (art. 173, I) |
+> > | Pagamento antecipado sem dolo | fato gerador (art. 150, §4º) |
+> > | Anulação por vício formal | decisão definitiva (art. 173, II) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
+
+> [!question]- 14/10/2026 · P2 - Direito Tributário · Prescrição: constituição definitiva (análise enxuta do lote de decadência)
+> **Explicação do Tutor:**
+> A prescrição começa na ==constituição definitiva==; o ajuizamento da execução é o que a ==interrompe== (via despacho de citação), não o que a inicia. Leia o verbo do comando antes das alternativas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instituto | Começa | Interrompe |
+> > | --- | --- | --- |
+> > | Decadência | exercício seguinte | não se interrompe |
+> > | Prescrição | constituição definitiva | citação, protesto, mora, reconhecimento do débito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
+
+> [!question]- 14/10/2026 · P2 - Direito Tributário · Decadência: nova contagem só para vício formal (análise enxuta do lote de decadência)
+> **Explicação do Tutor:**
+> O art. 173, II só reabre o prazo de 5 anos quando a anulação foi por ==vício formal==. Vício material não reabre. A banca troca uma palavra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Anulação por | Efeito |
+> > | --- | --- |
+> > | Vício formal | novo prazo de 5 anos da decisão definitiva |
+> > | Vício material | não reabre |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
+
+> [!question]- 14/10/2026 · P2 - Direito Tributário · Decadência: último dia do prazo (análise enxuta do lote 5 de decadência)
+> **Explicação do Tutor:**
+> O prazo de 5 anos começa em ==1º/jan do ano seguinte== e termina em ==31/dez== do 5º ano. Fato de 2018: começa 01/01/2019, termina 31/12/2023.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fato gerador | Começa | Termina |
+> > | --- | --- | --- |
+> > | 10/11/2018 | 01/01/2019 | 31/12/2023 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
+
+> [!question]- 14/10/2026 · P2 - Direito Tributário · Interrupção: só a prescrição (análise enxuta do lote 5 de decadência)
+> **Explicação do Tutor:**
+> ==Prescrição== se interrompe (citação, protesto, mora, reconhecimento do débito). ==Decadência== não se interrompe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Instituto | Interrompe? |
+> > | --- | --- |
+> > | Decadência | não |
+> > | Prescrição | sim (art. 174, p.ú.) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)

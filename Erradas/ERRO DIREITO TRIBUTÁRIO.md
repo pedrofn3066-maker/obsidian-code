@@ -110,9 +110,173 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/10
+
+> [!calendar]- 📅 14/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (estilo IBAM, item ilustrativo, sem lastro de prova) — a decadência não se interrompe; a prescrição sim
+> > (Assinale a correta) Sobre decadência e prescrição no CTN:
+> > A) A decadência extingue o direito da Fazenda de cobrar judicialmente o crédito já constituído.
+> > B) A prescrição tem prazo de cinco anos, contados do primeiro dia do exercício seguinte ao do lançamento.
+> > <mark style="background:rgba(0,200,0,0.25)">C) A prescrição se interrompe pelo despacho do juiz que ordena a citação em execução fiscal, e a decadência, por sua natureza, não se interrompe.</mark>
+> > <mark style="background:rgba(255,0,0,0.25)">D) O protesto judicial ou extrajudicial interrompe o prazo decadencial.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Só a **prescrição** se interrompe (citação, protesto, ato que constitua em mora, reconhecimento do débito). A decadência corre sem interrupção. A D passa a lista de interrupções da prescrição para a decadência.
+> >
+> > > [!warning] Pegadinha
+> > > A banca copia as hipóteses do parágrafo único do art. 174 e as aplica ao instituto errado. Lembre: interrupção só existe no art. 174.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 174, parágrafo único. A prescrição se interrompe: I - pelo despacho do juiz que ordenar a citação em execução fiscal; II - pelo protesto judicial ou extrajudicial; III - por qualquer ato judicial que constitua em mora o devedor; IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1812 e 1862; CTN (PDF, p. 73-74). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (estilo IBAM, item ilustrativo, sem lastro de prova) — data final da decadência: 31/12, não 1º/01
+> > (Assinale a correta) ISS de serviços prestados em 10/11/2018, nunca declarado nem pago, sem dolo. Em que data se completou o prazo decadencial?
+> > A) 10/11/2023.
+> > <mark style="background:rgba(0,200,0,0.25)">B) 31/12/2023.</mark>
+> > C) 31/12/2024.
+> > <mark style="background:rgba(255,0,0,0.25)">D) 01/01/2024.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > A contagem começa no <span class="g-prazo">1º dia do exercício seguinte</span> (01/01/2019) e o prazo de 5 anos termina em <span class="g-num">31/12/2023</span>. Você acertou o marco desta vez; errou o último dia, e 01/01/2024 já é o primeiro dia em que a Fazenda está fora do prazo.
+> >
+> > > [!warning] Pegadinha
+> > > O marco inicial agora está certo, mas o prazo de 5 anos acaba no **último dia** do 5º ano, não no primeiro do seguinte. Conte: 2019, 2020, 2021, 2022, 2023.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 173, I: do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: contar do exercício seguinte, não do fato gerador
+> > (Assinale a correta) Fato gerador em 15/08/2019; sem declaração, sem pagamento e sem dolo; lançamento notificado em 20/03/2025.
+> > A) O crédito não decaiu, pois a contagem só se inicia com a notificação do lançamento.
+> > <mark style="background:rgba(0,200,0,0.25)">B) O direito de lançar decaiu, pois o prazo de cinco anos, contado do primeiro dia do exercício seguinte, terminou em 31/12/2024.</mark>
+> > <mark style="background:rgba(255,0,0,0.25)">C) O direito de lançar decaiu, pois o prazo de cinco anos, contado do fato gerador, terminou em 15/08/2024.</mark>
+> > D) O crédito não decaiu, pois o prazo decadencial se interrompe com a lavratura do auto de infração.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > Sem pagamento antecipado, a decadência conta do <span class="g-prazo">1º dia do exercício seguinte</span> àquele em que o lançamento podia ser feito: 01/01/2020 a 31/12/2024. Lançar em 20/03/2025 é tarde. Você acertou a conclusão (decaiu) com a regra errada.
+> >
+> > > [!warning] Pegadinha
+> > > A C chega no mesmo resultado contando do fato gerador (regra do art. 150, §4º, só para pagamento antecipado sem dolo). Acertar o resultado com o marco errado é o erro que a banca premia.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado; II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — prescrição: conta da constituição definitiva, não do ajuizamento
+> > (Assinale a incorreta) Sobre a prescrição do crédito tributário:
+> > <mark style="background:rgba(255,0,0,0.25)">A) O prazo é de cinco anos, contados da data da constituição definitiva do crédito.</mark>
+> > B) Interrompe-se pelo despacho do juiz que ordenar a citação em execução fiscal.
+> > C) Interrompe-se por qualquer ato inequívoco, ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+> > <mark style="background:rgba(0,200,0,0.25)">D) Inicia-se com o ajuizamento da execução fiscal, pois só então a Fazenda passa a poder cobrar o crédito.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta
+> > > A prescrição começa na <span class="g-prazo">constituição definitiva</span> do crédito, não no ajuizamento. A D inverte isso e é a incorreta. A A era cópia fiel do art. 174.
+> >
+> > > [!warning] Pegadinha
+> > > Pedia a incorreta e você marcou a literal: leitura invertida do comando ou desconfiança de texto copiado. Cuidado com o verbo do enunciado antes de ler as alternativas. Mesmo trocadilho da prova Bragança Q25 (IV).
+> >
+> > > [!quote]- Texto literal
+> > > Art. 174. A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva. Parágrafo único. A prescrição se interrompe: I - pelo despacho do juiz que ordenar a citação em execução fiscal; II - pelo protesto judicial ou extrajudicial; III - por qualquer ato judicial que constitua em mora o devedor; IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1809 a 1812 e 1844 a 1850; CTN (PDF, p. 73-74, pdf-md linha 1822). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: nova contagem só para vício formal
+> > (Certo/Errado) Anulado o lançamento anterior por vício material, a Fazenda dispõe de novo prazo de cinco anos, contado da data em que se tornar definitiva a decisão que o anulou.
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] Resposta
+> > > O reinício do art. 173, II vale só para <span class="g-cond">vício formal</span>. Vício material (erro no próprio mérito do lançamento) não reabre prazo. Respondi "C", que entendi como Certo.
+> >
+> > > [!warning] Pegadinha
+> > > A banca troca "formal" por "material" ou por "indistintamente" (Guarulhos Q66, alternativa E). Troque uma palavra e o item muda.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 173, II: da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1817; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (12 dúvidas · clique para expandir)
+> > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — consulta pendente (art. 161, §2º), 4ª vez: o que se afasta
+> > Sobre a consulta formal pendente, formulada dentro do prazo legal de pagamento, considere: I. afasta juros de mora; II. afasta as penalidades cabíveis; III. afasta medidas de garantia previstas em lei tributária; IV. produz os mesmos efeitos se apresentada depois do vencimento, enquanto pendente. Estão corretos:
+> > <mark style="background:rgba(255,0,0,0.25)">A) Somente I e II.</mark>
+> > <mark style="background:rgba(0,200,0,0.25)">B) Somente I, II e III.</mark>
+> > C) Somente II, III e IV.
+> > D) I, II, III e IV.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > A consulta tempestiva afasta os **três** encargos do caput: <span class="g-comp">juros, penalidades e garantias</span>. O IV é falso: o marco é <span class="g-prazo">dentro do prazo legal de pagamento</span>. Você parou no II e deixou a garantia de fora.
+> >
+> > > [!warning] Pegadinha
+> > > 4ª vez no tema (20/09, 27/09, 13/10 duas vezes). Dica prática: sempre que o caput do art. 161 listar três coisas, o §2º tira as três. Conte "juros + multa + garantia" como um pacote só.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário]]. Fonte: nota P2 Direito Tributário:1632 a 1634 e quadro da linha 1636; CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — consulta pendente (art. 161, §2º): juros, penalidades e garantias
+> > Um contribuinte protocola consulta formal sobre a incidência de um tributo dentro do prazo legal de pagamento. Enquanto ela estiver pendente, assinale a correta:
+> > A) Ficam afastados apenas os juros de mora; as penalidades e as medidas de garantia continuam aplicáveis.
+> > B) Ficam afastados os juros de mora, as penalidades cabíveis e as medidas de garantia, desde que a consulta tenha sido formulada dentro do prazo legal de pagamento.
+> > C) Os mesmos efeitos valem se a consulta for apresentada depois do vencimento, desde que antes da lavratura do auto de infração.
+> > D) Os mesmos efeitos valem se a consulta for apresentada antes do fato gerador, qualquer que seja a data do pagamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > A consulta pendente afasta **tudo o que o caput do art. 161 impõe a quem atrasa**: <span class="g-comp">juros de mora, penalidades e medidas de garantia</span>, e só se feita <span class="g-prazo">dentro do prazo legal de pagamento</span>. Não são só os juros.
+> >
+> > > [!warning] Pegadinha
+> > > Terceira vez neste tema (20/09, 27/09 e agora): a nota resume só "juros não incidem" e isso induz a A. Os marcos C (auto de infração) e D (fato gerador) são inventados pela banca.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária. [...] § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] (e a tabela de Pagamento em [[P2 - Direito Tributário#Pagamento (arts. 158 a 164)]]). Fonte: nota P2 Direito Tributário:1632 a 1634 e 1655 (a nota resume só os juros); CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — compensação: só depois do trânsito em julgado
+> > (Assinale a incorreta) Sobre a compensação tributária:
+> > A) Depende de lei que a autorize, podendo a lei atribuir à autoridade administrativa a competência para autorizá-la.
+> > B) Os créditos do sujeito passivo contra a Fazenda devem ser líquidos e certos, vencidos ou vincendos.
+> > <mark style="background:rgba(255,0,0,0.25)">C) Sendo vincendo o crédito do sujeito passivo, a lei não pode cominar redução maior que o juro de 1% ao mês, pelo tempo entre a data da compensação e a do vencimento.</mark>
+> > <mark style="background:rgba(0,200,0,0.25)">D) Quando o tributo é objeto de contestação judicial, a compensação pode ser feita assim que a ação é ajuizada, sem aguardar o trânsito em julgado.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta
+> > > A compensação com tributo em discussão na Justiça fica **travada até o trânsito em julgado**; ajuizar a ação não basta. A alternativa D inverte isso e é a incorreta. A C era cópia fiel do parágrafo único do art. 170: o <span class="g-num">1% ao mês</span> é o teto do desconto sobre crédito <span class="g-cond">vincendo</span>.
+> >
+> > > [!warning] Pegadinha
+> > > Marquei como errada uma frase literal da lei, provavelmente por confundir com o 1% de juros de mora do art. 161. Mesmo padrão de desconfiar do texto copiado (07/10). Súmula 461 (precatório ou compensação) é outro ponto da nota, não entrou aqui.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 170. A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação atribuir à autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda Pública. Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos deste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento. Art. 170-A. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]. Fonte: nota P2 Direito Tributário:1745; CTN (PDF Codigo_Tributario_Nacional…, p. 72, pdf-md linhas 1795 a 1810). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
 > > [!question]- 13/10 · Direito Tributário · Treino de fiscalização (item ilustrativo, sem lastro de prova) — art. 196, p.ú.: onde se lavram os termos de início
 > > (Certo/Errado) Os termos de início de fiscalização (art. 196) serão lavrados, sempre que possível, em um dos livros fiscais exibidos. Quando lavrados em separado, entrega-se à pessoa fiscalizada cópia autenticada pela autoridade.
 > >
@@ -196,6 +360,74 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]. Fonte: caderno de erros (entrada de 22/09, ISS nas súmulas do STF e do STJ, linha 1946). Sem PDF da súmula no cofre. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 07:45 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — CGSN, Fórum Permanente e CGSIM: quem trata de qual assunto
+> > Associe cada instância de gestão do tratamento favorecido às ME e EPP ao assunto: (1) CGSN; (2) Fórum Permanente das ME e EPP; (3) CGSIM. ( ) demais aspectos do tratamento favorecido, que não são tributários nem cadastrais; ( ) atos cadastrais tributários e processo de registro e legalização de empresas; ( ) aspectos tributários, como opção, exclusão, cobrança e dívida ativa do Simples. A) 1, 2, 3 · B) 2, 3, 1 · C) 3, 1, 2 · D) 2, 1, 3
+> >
+> > **Marquei:** 🟥 C (3, 1, 2) · **Gabarito:** 🟩 B (2, 3, 1)
+> >
+> > > [!success] Resposta
+> > > A gestão é repartida por assunto: tributos do Simples ficam com o <span class="g-comp">CGSN</span>; os <span class="g-comp">demais aspectos</span>, com o Fórum Permanente; o <span class="g-comp">cadastro, registro e legalização</span>, com o CGSIM. Sequência: 2, 3, 1.
+> >
+> > > [!warning] Pegadinha
+> > > Reincidência: em 04/10 errei a mesma repartição (art. 2º). Aqui pus o CGSIM nos "demais aspectos" e o Fórum nos atos cadastrais; o CGSIM e o CGSN são os dois "comitês do Ministério da Fazenda", o que confunde. Regra: "tributário" → CGSN, "cadastro/registro" → CGSIM, o que sobra → Fórum.
+> >
+> > > [!quote]- Texto literal
+> > > II - Fórum Permanente das Microempresas e Empresas de Pequeno Porte, [...] para tratar dos <span class="g-comp">demais aspectos</span>, ressalvado o disposto no inciso III; III - [...] CGSIM [...] para tratar dos <span class="g-comp">atos cadastrais tributários</span> e do processo de registro e de legalização de empresários e de pessoas jurídicas. (CGSN, inciso I: aspectos tributários)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]]. Fonte: nota linhas 2596 a 2600 e 2621 a 2627; PDF (Lcp 123.md, art. 2º, incisos I a III). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 08:10 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — ISS por valor fixo não tem retenção na fonte
+> > Uma microempresa optante do Simples Nacional paga o ISS por valores fixos mensais e presta serviço a um tomador sujeito à retenção na fonte do ISS. Assinale a **correta**: A) Haverá retenção à alíquota de 5%, pois não informou a alíquota efetiva · B) Não cabe a retenção, salvo quando o ISS for devido a outro Município · C) Retenção à alíquota de 2%, pois valor fixo é tratado como início de atividade · D) Retenção pelo percentual efetivo do mês anterior, com valor retido partilhado com os Municípios
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > Quem paga o ISS por **valor fixo** não sofre retenção: o valor já é um boleto certo. A única exceção é o ISS devido a **outro Município**. Os 5% só valem quando a empresa sujeita à retenção deixa de informar a alíquota; os 2% são do mês de início de atividade.
+> >
+> > > [!warning] Pegadinha
+> > > Reincidência: é o mesmo erro de 04/10 (VUNESP/TCM-SP), em que marquei que cabe retenção com ISS fixo. Apliquei a regra dos 5% sem checar antes se o regime era de valor fixo. Perguntar primeiro: o ISS é fixo?
+> >
+> > > [!quote]- Texto literal
+> > > IV - na hipótese de a ME ou a EPP estar sujeita à tributação do ISS pelo Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput, <span class="g-cond">salvo quando o ISS for devido a outro Município</span>; V - [...] não informar no documento fiscal a alíquota [...], aplicar-se-á a alíquota de <span class="g-num">5%</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3564 a 3589; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, inciso IV). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 08:10 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — vedações: débito com exigibilidade não suspensa e capital com entidade pública
+> > Sobre as vedações ao recolhimento pelo Simples Nacional, assinale a **incorreta**: A) O débito com INSS ou Fazendas só impede quando a exigibilidade não estiver suspensa · B) Transporte intermunicipal e interestadual de passageiros é vedado, salvo fluvial, entre outras exceções · C) Não pode recolher pelo regime a empresa de cujo capital participe entidade da administração pública, direta ou indireta · D) O débito com a Fazenda Municipal só impede quando já inscrito em dívida ativa
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta
+> > > O débito impede a opção quando a exigibilidade **não está suspensa**, esteja ou não inscrito em dívida ativa; o item D inventou a condição da inscrição. A C estava certa: a participação de entidade da administração pública no capital é vedação expressa.
+> >
+> > > [!warning] Pegadinha
+> > > A banca acrescenta uma condição que o artigo não tem ("só se inscrito em dívida ativa"), padrão que já aparece nos meus erros. Marquei como errada uma vedação verdadeira e deixei passar a condição inventada.
+> >
+> > > [!quote]- Texto literal
+> > > III - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal; V - que possua débito com o INSS, ou com as Fazendas Públicas Federal, Estadual ou Municipal, <span class="g-cond">cuja exigibilidade não esteja suspensa</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3827 a 3848; PDF (Lcp 123.md, art. 17, incisos III e V). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 13/10 08:40 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — retenção de ISS: alíquota informada menor não exime o prestador
+> > Sobre a retenção na fonte do ISS das ME e EPP optantes pelo Simples Nacional, assinale a **incorreta**: A) No mês de início de atividade a alíquota é de 2%, e a diferença é recolhida pela prestadora no mês subsequente, em guia própria do Município · B) Alíquota não informada no documento fiscal: 5% · C) Se a alíquota informada for inferior à devida, o prestador fica eximido de recolher a diferença · D) O valor retido e recolhido é definitivo e não é partilhado com os Municípios
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Informar alíquota menor não livra o prestador: ele continua responsável e paga a **diferença** em guia própria do Município. A D estava certa: o valor retido e recolhido é definitivo, sem partilha, e a receita retida não paga ISS de novo pelo Simples.
+> >
+> > > [!warning] Pegadinha
+> > > Desconfiei de uma frase literal verdadeira (D) e deixei passar o "fica eximido", que inverte o inciso VI. Mesmo padrão do lote 19: o erro está na condição trocada, não no número.
+> >
+> > > [!quote]- Texto literal
+> > > VI - <span class="g-cond">não será eximida</span> a responsabilidade do prestador de serviços quando a alíquota do ISS informada no documento fiscal for inferior à devida, hipótese em que o recolhimento da diferença será realizado em guia própria do Município; VII - o valor retido, devidamente recolhido, será definitivo, não sendo objeto de partilha com os Municípios.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3568 e 3570; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, incisos VI e VII). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 
 ### 12/10
 

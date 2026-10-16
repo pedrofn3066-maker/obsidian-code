@@ -78,9 +78,35 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 14/10
+
+> [!calendar]- 📅 14/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 14/10 12:54 · Reforma Tributária · Treino de Ressarcimento (estilo IBAM, item ilustrativo, sem lastro de prova) — correção do saldo credor: Selic mensal + 1% (§ 9º) e Selic diária desde o início do prazo se o Fisco estoura (§ 11)
+> > Sobre a atualização do saldo credor cujo ressarcimento foi solicitado e sobre a suspensão dos prazos, assinale a alternativa **correta**.
+> > - A) Se o pagamento ocorrer a partir do primeiro dia do segundo mês seguinte ao do pedido, o saldo é corrigido pela Selic acumulada mensalmente, acrescida de 1% no mês do pagamento.
+> > - B) Descumpridos os prazos de apreciação, a Selic só passa a incidir a partir do dia seguinte ao fim do prazo, e não desde o início dele.
+> > - C) Os prazos ficam suspensos por até 5 anos, sem correção, para o contribuinte que opta pelo Simples Nacional ou pelo MEI, em qualquer hipótese, inclusive quando ele opta por apurar IBS e CBS pelo regime regular.
+> > - D) A correção do saldo credor é feita apenas pela Selic mensal, sem acréscimo no mês do pagamento.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] Resposta — A: o saldo credor é corrigido pela <span class="g-comp">Selic acumulada mensalmente</span> <span class="g-num">mais 1% no mês do pagamento</span>, se o pagamento sair do <span class="g-prazo">1º dia do 2º mês</span> seguinte ao pedido
+> > > A B inverte a regra de quando o Fisco estoura o prazo: aí a Selic corre <span class="g-prazo">diariamente desde o início do prazo de apreciação</span> (§ 11), não só depois dele. A C esquece a ressalva: a suspensão por até 5 anos vale para Simples/MEI, <span class="g-cond">exceto</span> na opção pelo regime regular. A D tira o 1% do mês do pagamento.
+> >
+> > > [!warning] Pegadinha
+> > > Trocar o marco inicial da Selic (fim do prazo no lugar de início do prazo). É o 3º erro seu neste mesmo parágrafo de correção (12/10 já errou o "Selic mensal + 1%"): vale decorar as duas camadas, mensal+1% no caso normal, diária desde o início no atraso.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 39, § 9º: "O valor dos saldos credores cujo ressarcimento tenha sido solicitado nos termos deste artigo será corrigido, caso o pagamento ocorra a partir do primeiro dia do segundo mês seguinte ao do pedido, pela taxa Selic acumulada mensalmente a partir desta data até o mês anterior ao pagamento, acrescido de 1% no mês de pagamento."
+> > > Art. 39, § 11: "Na hipótese de descumprimento dos prazos previstos nos §§ 3º a 5º deste artigo, o valor do saldo credor será corrigido diariamente pela taxa Selic a partir do primeiro dia do início do prazo para apreciação do pedido até o dia anterior ao do ressarcimento."
+> > > Art. 39, § 10: "Os prazos de que trata o § 3º serão suspensos, por até 5 anos, não aplicado o disposto no § 9º deste artigo, caso o contribuinte realize a opção: I - pelo Simples Nacional ou pelo MEI, exceto na hipótese de que trata o § 3º do art. 41 desta Lei Complementar; ou II - por não ser contribuinte de IBS e de CBS [...]."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] · Fonte: nota linha 1394 (a nota resume o § 10 sem a ressalva do art. 41, § 3º); Resumo LC 214 Tít. I (pdf-md linhas 841 a 847, p. 54). Lastro: o dispositivo, não a questão.
+
 ### 13/10
 
-> [!calendar]- 📅 13/10/2026 (10 dúvidas · clique para expandir)
+> [!calendar]- 📅 13/10/2026 (11 dúvidas · clique para expandir)
 > > [!question]- 13/10 · Reforma Tributária · Treino de Exportações (item ilustrativo, sem lastro de prova) — anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
 > > Julgue: para a suspensão do pagamento do IBS, a certificação da exportadora no Programa OEA fica condicionada à anuência apenas da RFB.
 > >
@@ -282,6 +308,27 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] · Fonte: apostila-9 (pdf-md, p. 7). Lastro: o dispositivo, não a questão. A nota não traz cashback; conferir no texto da lei.
+>
+> > [!question]- 13/10 07:18 · Reforma Tributária · Treino de Operacionalização (estilo IBAM, item ilustrativo, sem lastro de prova) — NFS-e padrão nacional é obrigação dos Municípios e do DF, de 2026 a 2032 (reincidência de 26/09; art. 62, §§ 1º e 2º)
+> > A partir de 1º de janeiro de 2026 e até 31 de dezembro de 2032, ficam obrigados a autorizar a emissão da NFS-e de padrão nacional no ambiente nacional (ou, se tiverem emissor próprio, a compartilhar os documentos gerados):
+> > - A) os Estados e o Distrito Federal.
+> > - B) os Municípios e o Distrito Federal.
+> > - C) a União, os Estados, o Distrito Federal e os Municípios.
+> > - D) os Municípios, o Distrito Federal e os Estados, a partir de 2027.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta — B: a NFS-e é nota de serviço, e a obrigação é dos <span class="g-comp">Municípios e do Distrito Federal</span>, de <span class="g-prazo">1º/1/2026 a 31/12/2032</span>
+> > > A adaptação dos sistemas ao leiaute padronizado e o compartilhamento dos documentos são obrigações de todos os entes (caput do art. 62). A autorização da NFS-e nacional, ou o compartilhamento do emissor próprio, é obrigação só dos Municípios e do DF (§ 1º). Você misturou as duas.
+> >
+> > > [!warning] Pegadinha
+> > > Estender a todos os entes a obrigação específica da NFS-e, que o caput do art. 62 impõe a todos só para adaptar sistemas e compartilhar documentos. Reincidência de 26/09 (marcou C, gab A).
+> >
+> > > [!quote]- Texto literal
+> > > Art. 62, § 1º: "[...] os Municípios e o Distrito Federal ficam obrigados, a partir de 1º de janeiro de 2026, a: I - autorizar seus contribuintes a emitir a Nota Fiscal de Serviços Eletrônica de padrão nacional (NFS-e) no ambiente nacional ou, na hipótese de possuir emissor próprio, compartilhar os documentos fiscais eletrônicos gerados [...]." § 2º: "O disposto no § 1º deste artigo aplica-se até 31 de dezembro de 2032."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · Fonte: nota linha 1499; Resumo LC 214 Tít. I (pdf-md, linhas 1163 a 1170). Lastro: o dispositivo, não a questão.
 
 ### 12/10
 

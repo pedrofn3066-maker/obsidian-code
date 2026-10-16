@@ -23,6 +23,7 @@ Dúvidas respondidas, por matéria:
 - [[ERRO ESTATÍSTICA#💭 Dúvidas respondidas|Estatística]]
 - [[ERRO RACIOCÍNIO LÓGICO#💭 Dúvidas respondidas|Raciocínio Lógico]]
 - [[ERRO PORTUGUÊS#💭 Dúvidas respondidas|Português]]
+- [[ERRO TECNOLOGIA DA INFORMAÇÃO#💭 Dúvidas respondidas|Tecnologia da Informação]]
 
 ## Dúvida
 - 24 de set. de 2026, 15:23 — nao sei porque mas em direito tributario sempre me enrolo para saber se a substituicao tributária é regressiva ou progressiva
