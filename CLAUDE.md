@@ -4,10 +4,11 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 
 ## Objetivo
 
-- **Foco original:** SEFAZ-BA (auditor fiscal). Bancas: FCC, CESPE/CEBRASPE, VUNESP, FGV.
-- **Também:** ISS Santos (AFTM, edital nº 74/2026), banca **IBAM**. Desde 22/09/2026, as matérias comuns aos dois concursos (Constitucional, Administrativo geral, Auditoria, Contabilidade etc.) aceitam questões IBAM.
-- Legislação **específica** de um concurso não se mistura: a de Santos mora em `LTM ISS SANTOS/` (gitignorado, temporário até a prova); a da Bahia, em `MATERIAS/P2 - Legislação Tributária Estadual (BA).md`. Em dúvida sobre onde algo entra, pergunte antes.
-- Até 18/10/2026, tudo do ISS Santos fica só neste vault.
+- **Foco atual (desde 19/10/2026): SEFAZ-RS** (Auditor Fiscal da Receita Estadual), banca **FCC**, edital ainda não publicado. Painel e plano em `SEFAZ RS/SEFAZ RS.md` e `SEFAZ RS/Plano de ação SEFAZ RS.md`; a grade ativa é a tabela "SEFAZ-RS" de `Questoes/Slots (Grade Semanal).md`.
+- **Em espera:** SEFAZ-BA (foi o foco original; notas e cadernos de erros ficam). Bancas do vault: FCC, CESPE/CEBRASPE, VUNESP, FGV.
+- **Até a prova de 18/10/2026:** ISS Santos (AFTM, edital nº 74/2026), banca **IBAM**; depois dela, encerrado e tudo de Santos fica só neste vault até ser removido. Desde 22/09/2026, as matérias comuns (Constitucional, Administrativo geral, Auditoria, Contabilidade etc.) aceitam questões IBAM.
+- Legislação **específica** de um concurso não se mistura: a de Santos mora em `LTM ISS SANTOS/` (gitignorado, temporário até a prova); a do RS, em `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md` (versionada, permanente); a da Bahia, em `MATERIAS/P2 - Legislação Tributária Estadual (BA).md`. A parte **nacional** da LTE (Kandir, Simples, CONFAZ, sigilo) mora na nota da Bahia e serve aos dois estados. Em dúvida sobre onde algo entra, pergunte antes.
+- Lei gaúcha só entra no cofre pelo texto consolidado oficial, via `/absorver-pdf` (proposta antes de escrever). Constituição do RS, administrativo gaúcho e "realidade do estado" **só depois de o edital confirmar**.
 
 ## Mapa de pastas
 
@@ -20,6 +21,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 | `Questoes/Capturas.md` | Caixa de entrada de anotações rápidas, esvaziada pelo `/triar-inbox`. |
 | `Questoes/Provas/` | Provas antigas resolvidas. |
 | `LTM ISS SANTOS/` | Tudo do ISS Santos (LOM, tributário municipal, erros próprios). |
+| `SEFAZ RS/` | Tudo do SEFAZ-RS: painel de transição, plano de ação, nota da LTE do RS e `Referências/` (régua da FCC no edital de SP, lista de leis do RS de 2018). |
 | `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
 | `Antigravity/` | Documentação, diretrizes e histórico do agente Antigravity (Google DeepMind). |
 | `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |

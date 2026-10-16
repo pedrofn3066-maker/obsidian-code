@@ -79,6 +79,25 @@ isso, o `PY/fechamento-semana.py` de domingo vai gerar uma nota desatualizada pa
 `PY/plano-dia.py` já trata isso sozinho (cai no aviso "sem fechamento da semana" e usa só grade + edital,
 sem quebrar). Se quiser o Ganho Potencial certo para Santos também, é um trabalho à parte — avise.
 
+## Grade semanal (matéria por dia × slot) — SEFAZ-RS (FCC), a partir de 19/10/2026
+
+> [!info] Foco novo, grade nova
+> Depois da prova do ISS Santos (18/10), o foco é o **SEFAZ-RS (FCC)**, edital ainda fora. `PY/plano-dia.py` troca sozinho para esta tabela em 19/10/2026 (`RS_DESDE`); até 18/10 vale a de Santos, acima. A Bahia fica **em espera**: notas e cadernos de erros ficam, a grade deixa de servi-la.
+> Razões, matriz de cobertura e ordem de ataque: [[SEFAZ RS]] e [[Plano de ação SEFAZ RS]]. A LTE leva 6 dos 24 blocos porque é a maior perda ponderada nas três provas FCC já prestadas ([[Leitura de provas anteriores]]).
+> Sem edital, o plano roda no modo normal (sem checklist de edital). Quando o edital sair, revisar esta grade e criar o checklist por bloco, no molde do de Santos.
+
+| Dia     | S2 · 90min             | S3 · 90min             | S4 · 60min                          | S5 · 90min                  |
+| ------- | ---------------------- | ---------------------- | ----------------------------------- | --------------------------- |
+| Segunda | LTE gaúcha (RS)        | Contabilidade Avançada | Constitucional e Administrativo     | Direito Tributário          |
+| Terça   | LTE nacional           | Contabilidade Avançada e Custos | Rodízio: Empresarial, Civil, Penal | Fluência de Dados |
+| Quarta  | LTE gaúcha (RS)        | Direito Tributário     | Economia e Finanças Públicas        | Reforma Tributária          |
+| Quinta  | Contabilidade Avançada | LTE (RS): ITCD, IPVA, PAT | Mat. Financeira/Estatística/RLM  | Auditoria fiscal (EFD/NF-e) |
+| Sexta   | LTE gaúcha (RS)        | Direito Tributário     | Português, Inglês e Administração   | Fluência de Dados e TI      |
+| Sábado  | Contabilidade de Custos | LTE: questões FCC     | Direito Financeiro e CASP           | Discursiva                  |
+| Domingo | Simulado FCC           | Simulado FCC           | Correção com caderno de erros — 2h  | Fechamento da semana — 1h   |
+
+Domingo: S1+S2+S3 viram um simulado de 80 questões em prova FCC já absorvida (CE, GO; SP e MT quando entrarem), alternando bloco específico e geral.
+
 ## Datas do protocolo
 
 - **Início do ciclo formal**: 07/09/2026 (segunda-feira).
