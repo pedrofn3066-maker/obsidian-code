@@ -8,10 +8,6 @@ inbox/*.pdf
 __pycache__/
 PY/.tec-cookie
 
-# Temporário: matéria extra do ISS Santos, integrada só até a prova (ver LTM ISS SANTOS/MOC - AFTM Santos.md).
-# Remover esta linha (e a pasta) depois da prova.
-LTM ISS SANTOS/
-
 # cache de modelos do plugin Copilot (recriado sozinho)
 .copilot/
 
@@ -20,6 +16,3 @@ copilot/copilot-conversations/
 
 # sessões do Claudian (mudam a cada conversa)
 .claudian/sessions/
-
-# Temporário: revisão de véspera do ISS Santos, gerada por PY/revisao-vespera.py (apagar depois da prova).
-REVISAO DE VESPERA/
