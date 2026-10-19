@@ -126,6 +126,8 @@ _[...]_
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]] — a nota traz os dois quóruns no tópico "Resolução do Senado" do ICMS; o erro foi de memória, não de lacuna.
 > > > **Fonte:** lastro é o dispositivo, não a questão (item inventado pelo /aula). PDF-md `CF88_EC139_livro.atualizada.md:3812` e `:3814`.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (impostos dos Estados), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q9 (gab. A, oficial) cobrou a incidência do IPVA sobre veículos terrestres, aquáticos e aéreos com as exceções constitucionais, e FCC 2025 SEFAZ-SP (Específicos) Q18 (gab. E, oficial) cobrou a diferenciação das alíquotas do IPVA (EC 132); nenhuma cobrou o quórum do Senado para as alíquotas do ICMS · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q9]] · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q18]]
 >
 > > [!question]- 12/10 · Direito Constitucional · Treino de Impostos dos Municípios (item ilustrativo, sem lastro de prova) — ISS: exportação de serviços é excluída por lei complementar (art. 156, § 3º, II)
 > > Julgue (C/E): A lei complementar pode excluir da incidência do ISS as exportações de serviços para o exterior.

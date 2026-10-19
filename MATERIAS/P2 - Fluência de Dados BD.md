@@ -462,7 +462,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 
 ## NoSQL
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 |Tipo de banco NoSQL|Estrutura|Melhor uso|
 |---|---|---|
@@ -490,6 +490,12 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 > A afirmativa está **CORRETA**, pois o armazenamentos **key–value** (pares chave-valor) são extremamente rápidos e escaláveis, mas oferecem apenas acesso simples, através da **recuperação direta pela chave**.
 Isso significa que não oferecem consultas complexas. Essas consultas simples não permitem junções complexas em diferentes locais de armazenamento contendo referências, como nos modelos relacionais, por exemplo. Além disso, não há filtragens por atributos internos (além da chave) e não há padronização entre diferentes bancos key–value.
 **Os armazenamentos de pares chave-valor são os menos adequados para uso em sistemas que precisam consultar dados em diferentes armazenamentos de pares chave-valor.**
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q75 (Específicos)
+> **Q75 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Chave/Valor|Chave → Valor|Cache, sessões, alta velocidade|"
+> **Como cobrou:** conceito — a certa diz: "Suporte para recuperação de valores por chave com latência muito baixa, adequado a leituras repetitivas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q75]]
 
 
 ## Python

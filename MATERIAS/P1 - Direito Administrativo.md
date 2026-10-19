@@ -155,6 +155,12 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 >
 > **O erro clássico:** achar que toda empresa pública é S.A. (pode ser qualquer forma, a SEM que é sempre S.A.); dizer que empresa pública federal litiga na Justiça Federal (é a **exceção expressa** do art. 109, I); confundir a **imunidade tributária** (existe se presta serviço público, não existe se explora atividade econômica em concorrência) com **isenção** (que é benefício legal, revogável, e não constitucional).
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q9 (Básicos)
+> **Q9 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Falência | Não se sujeita (bens impenhoráveis, execução por precatório) | Não se sujeita | Em regra não se sujeita à Lei 11.101/2005 (art. 2º,"
+> **Como cobrou:** conceito — a certa diz: "autarquias são instituídas por lei e possuem as mesmas prerrogativas do ente instituidor no que concerne ao regime de seus bens e forma de execução …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q9]]
+
 ### Agências reguladoras e agências executivas
 
 **Agência reguladora**: <mark class="prova" style="background:rgba(0,170,170,0.28)">natureza jurídica de **autarquia de regime especial**</mark> (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia), criada para regular e fiscalizar um setor específico (ANEEL, ANATEL, ANP, ANS, ANVISA etc.). O "regime especial" se traduz em: **mandato fixo** dos dirigentes (só perdem o cargo por renúncia, condenação judicial transitada em julgado ou PAD), **quarentena** após o fim do mandato (impedimento temporário de atuar no setor regulado ou para empresas reguladas), maior autonomia financeira e decisória (poder normativo técnico).
@@ -2736,7 +2742,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 77. Para a venda de bens imóveis, será concedido <span class="g-cond">direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação</span>.
 
 ### Instrumentos auxiliares (arts. 78 a 88)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Art. 78 — os 5 procedimentos auxiliares:** (I) **credenciamento**; (II) **pré-qualificação**; (III) **procedimento de manifestação de interesse**; (IV) **sistema de registro de preços**; (V) **registro cadastral**. § 1º: obedecem a critérios claros e objetivos definidos em regulamento. § 2º: o julgamento da pré-qualificação (II) e da manifestação de interesse (III) segue o <mark style="background:#fff88f">mesmo procedimento das licitações</mark>. *(Lei 14.133/2021, PDF p.2)*
 - **Art. 79 — credenciamento:** pode ser usado em (I) contratação **paralela e não excludente** (contratações simultâneas, em condições padronizadas); (II) **seleção a critério de terceiros** (a escolha do contratado cabe ao beneficiário direto da prestação); (III) **mercados fluidos** (a flutuação constante do valor e das condições inviabiliza a licitação); (IV) **comércio eletrônico** (bens e serviços comuns padronizados no Sicx, Lei 15.266/2025). § 1º, regras (em regulamento): (I) edital de chamamento em sítio oficial, com <mark style="background:#fff88f">cadastramento permanente de novos interessados</mark>; (II) no inciso I, se o objeto não permitir contratar todos de uma vez, critérios objetivos de distribuição da demanda; (III) o edital prevê as condições padronizadas e, nos incisos I e II, define o valor da contratação; (IV) no inciso III, registro das cotações de mercado vigentes na contratação; (V) <span class="g-cond">vedado o cometimento a terceiros do objeto sem autorização expressa</span>; (VI) denúncia por qualquer das partes nos prazos do edital; (VII) no inciso IV, regulamento federal dispõe sobre admissão e permanência dos fornecedores (art. 87), formação de preços, prazos de entrega e recebimento, uso da plataforma, pagamento em prazo <span class="g-prazo">não superior a 30 dias</span> do recebimento e sanções (arts. 155 a 163). § 2º: o Sicx pode ser disponibilizado aos órgãos e entidades do art. 1º, empresas públicas, sociedades de economia mista, subsidiárias e entidades privadas sem fins lucrativos. *(PDF p.2–3; redação vigente do § 1º dada pela Lei 15.266/2025)*
@@ -2931,6 +2937,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4º A anotação do cumprimento de obrigações pelo contratado, de que trata o § 3º deste artigo, será condicionada à implantação e à regulamentação do cadastro de atesto de cumprimento de obrigações, apto à realização do registro de forma objetiva, em atendimento aos princípios da impessoalidade, da igualdade, da isonomia, da publicidade e da transparência, de modo a possibilitar a implementação de medidas de incentivo aos licitantes que possuírem ótimo desempenho anotado em seu registro cadastral.
 > § 5º A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro de inscrito que deixar de satisfazer exigências determinadas por esta Lei ou por regulamento.
 > § 6º O interessado que requerer o cadastro na forma do caput deste artigo poderá participar de processo licitatório até a decisão da Administração, e a celebração do contrato ficará condicionada à emissão do certificado referido no § 2º deste artigo.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q6 (Básicos)
+> **Q6 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Art. 78 — os 5 procedimentos auxiliares: (I) credenciamento; (II) pré-qualificação; (III) procedimento de manifestação de interesse; (IV) sistema de registro de preços; (V) registro"
+> **Como cobrou:** conceito — a certa diz: "procedimento auxiliar das contratações e licitações, utilizado, entre outras hipóteses, quando viável e vantajosa para a Administração a realização de contratações simultâneas em condições padronizadas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q6]]
 
 ### Formalização dos contratos (arts. 89 a 95)
 - [ ] status [dom:: 0] [peso:: 2]

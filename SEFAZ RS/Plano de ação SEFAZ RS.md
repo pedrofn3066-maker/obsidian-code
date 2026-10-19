@@ -42,8 +42,9 @@ Objetivo: no dia 21 o cofre já aponta para o RS e o plano do dia funciona.
 - [x] Reapontar o motor: `PY/plano-dia.py` ganhou `RS_DESDE` (ciclo, fases e grade trocam sozinhos em 19/10; Santos intacto até 18/10), `PY/fechamento-semana.py` passou a usar `inicio_ciclo()`, e a tabela "SEFAZ-RS" entrou em `Questoes/Slots (Grade Semanal).md` ✅ 2026-10-16
 - [ ] Criar o "Checklist RS por bloco" no molde do de Santos: **só quando o edital sair**, porque sem edital não há blocos oficiais; até lá o plano roda no modo normal 📅 2026-12-31
 - [x] Atualizar o `CLAUDE.md` (Objetivo e Mapa de pastas) e a memória do projeto: foco RS/FCC, Bahia em espera ✅ 2026-10-16
-- [ ] Rodar `python3 PY/aula-fila.py` e `python3 PY/risco-heading.py` para listar reincidentes e headings de maior risco; eles alimentam a Fase 2 📅 2026-10-20
-- [ ] Absorver **SP 2025** (P1, P2, P3) e **MT 2025** em `Questoes/Provas/` com `/absorver-provas` (precisa dos PDFs das provas e gabaritos; a FCC publica em [concursosfcc.com.br](https://www.concursosfcc.com.br/)) 📅 2026-10-20
+- [ ] Rodar `python3 PY/aula-fila.py` e `python3 PY/risco-heading.py` para listar reincidentes e headings de maior risco; eles alimentam a Fase 2 ✅ 2026-10-19
+- [x] Absorver **SP 2025** (P1, P2, P3) em `Questoes/Provas/` com `/absorver-provas` ✅ 2026-10-19 (223 questões, sem a legislação específica de SP; ver as três notas `FCC 2025 - SEFAZ-SP - ...`)
+- [ ] Absorver **MT 2025** em `Questoes/Provas/` com `/absorver-provas` (precisa do PDF da prova e do gabarito; a FCC publica em [concursosfcc.com.br](https://www.concursosfcc.com.br/)) 📅 2026-10-20
 - [ ] Juntar os textos consolidados das leis gaúchas em `inbox/` (você coloca os PDFs ou me autoriza a baixar; ver fontes no painel, seção 4)
 
 **Pronto quando:** `python3 PY/plano-dia.py --texto --data 2026-10-19` devolve tópicos de LTE e Contabilidade Avançada, e não de Santos. *(Conferido em 16/10: as sete datas de 19 a 25/10 geram plano sem rótulo sem mapeamento. Ressalva: os itens da LTE gaúcha ainda são os títulos do esqueleto, sem texto de lei, então o plano pede "Ler" e, para o PAT, até "Fazer questões" antes de a lei ser absorvida.)*

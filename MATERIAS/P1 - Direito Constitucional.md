@@ -3164,7 +3164,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3218?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 155, caput (Planalto)
@@ -3189,6 +3189,16 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - § 3º: energia elétrica e telecomunicações só sofrem ICMS, II, IE e IBS; derivados de petróleo, combustíveis e minerais, esses mesmos mais o Imposto Seletivo.
 > - IPVA (§ 6º): alíquotas mínimas fixadas pelo Senado; podem variar por tipo, valor, utilização e impacto ambiental; incide sobre veículos terrestres, aquáticos e aéreos, exceto aeronaves agrícolas, embarcações de transporte aquaviário ou de pesca, plataformas e tratores e máquinas agrícolas.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q9 (Específicos), Q18 (Específicos)
+> **Q9 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "IPVA (III) — regras da EC 132/2023 e EC 137/2025: alíquotas mínimas fixadas pelo Senado; pode variar por tipo, valor, utilização e impacto ambiental (redação"
+> **Como cobrou:** rol/lista fechada — a certa diz: "I, II e III."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q9]]
+> **Q18 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "IPVA (III) — regras da EC 132/2023 e EC 137/2025: alíquotas mínimas fixadas pelo Senado; pode variar por tipo, valor, utilização e impacto ambiental (redação"
+> **Como cobrou:** conceito — a certa diz: "não há norma constitucional que impeça o legislador estadual de fixar alíquotas maiores para a referida motocicleta do que para o mencionado iate."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q18]]
 
     
 ### Dos Impostos dos Municípios (art. 156 da CF/1988)
@@ -3518,7 +3528,7 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]] — os julgados sobre criação de municípios e regiões metropolitanas.
 
 ### Jurisprudência: direitos e garantias fundamentais
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
@@ -3599,6 +3609,12 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]] — SV 5, 11, 14, 21 e 25 e os julgados sobre liberdade de expressão, reunião e domicílio; você errou esse tópico em 06/09 (0%).
 > - Direitos Sociais e dos Trabalhadores (arts. 6º e 7º), na mesma nota — Súm. STF 675 e os julgados sobre gestantes, licença-maternidade e as ADO 73 e 74.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q3 (Básicos)
+> **Q3 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "SV 21: é inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo."
+> **Como cobrou:** jurisprudência — a certa diz: "inadmissível, ensejando o cabimento de reclamação, por contrariedade a súmula vinculante, após esgotamento das vias administrativas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q3]]
+
 ### Jurisprudência: remédios constitucionais
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -3660,7 +3676,7 @@ Quadro: mandado de segurança, o que cabe e o que não cabe (súmulas acima e S�
 > - [[P1 - Direito Constitucional#-Ação Popular]] — Súm. STF 365 (pessoa jurídica não tem legitimidade).
 
 ### Jurisprudência: Legislativo e processo legislativo
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 9–13 (súmulas) e p. 26–31 (julgados). Esta nota não tem heading de "Processo Legislativo" (tópico de 6,4% no VINTEUM); os julgados desse bloco ficam aqui até haver um.
 
@@ -3717,6 +3733,12 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]] — imunidades e prerrogativa de foro (SV 45 e Súm. STF 245 e 451, e os julgados sobre imunidade).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q1 (Básicos)
+> **Q1 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Passo a passo: (1) iniciativa parlamentar: lei que cria despesa, mas não trata da estrutura da Administração, da atribuição dos órgãos nem do regime dos"
+> **Como cobrou:** jurisprudência — a certa diz: "procedente, em relação a ambas as previsões vetadas, diante das limitações constitucionais ao poder de emenda parlamentar em matérias de iniciativa legislativa privativa do chefe …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q1]]
 
 ### Jurisprudência: Tribunais de Contas
 - [ ] status [dom:: 0] [peso:: 2]

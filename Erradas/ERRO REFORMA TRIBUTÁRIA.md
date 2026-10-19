@@ -691,6 +691,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Local da operação (art. 11)]] — a tabela já traz os incisos I, III, VI e X, e esta mesma questão (FCC 2026 SEFAZ-CE Q16) já está lá como "Prova anterior", com lupa. Não grifei a tabela.
 > > > **Fonte:** comentário do TEC (#4122708) · cofre `MATERIAS/P2 - Reforma Tributária.md:1080-1089`.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (local da operação), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q38 (gab. A, oficial) cobrou que, na venda presencial de bem móvel material no estabelecimento do fornecedor, o local é o do estabelecimento; os demais itens trocam o local para serviços e operações de consumo · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q38]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFRE SEFAZ-SP, 2026, #3846967) — Sujeição passiva: não contribuinte que pode optar (arts. 26, 164 e 165)
 > > A definição de contribuinte de um tributo é um dos fatores relevantes tanto para determinar quem deve pagar o tributo, como para determinar se o tributo é devido quando alguém pratica determinado ato. A LC 214, de 2025, estabelece quem é, e quem não é contribuinte do IBS. Nesse contexto, segundo a referida lei,
@@ -736,6 +738,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] — grifado agora: o rol do art. 21, II.
 > > > Os arts. 164 e 165 da LC 214 **não estão no cofre**: a nota só tem o art. 26 citando "produtor rural (art. 164)" e "(art. 165)", sem o limite de R$ 3,6 mi, e o equivalente constitucional na linha 1680.
 > > > **Fonte:** comentário do TEC (#3846967) · cofre `MATERIAS/P2 - Reforma Tributária.md:1193`, `:1233-1234`, `:1680`.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q25 (gab. B, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q25]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFR SEFAZ-CE, 2026, #4122710) — Quem é contribuinte do IBS (art. 21)
 > > Atenção: a questão a seguir se refere à Lei Complementar nº 214, de 16 de janeiro de 2025, que trata do IBS e de outros temas.
@@ -1179,6 +1183,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — o cofre traz o art. 159, I e II (IR, IPI e Imposto Seletivo repartidos com FPE, FPM e os 10% das exportações) em `:481-483`; a compensação dos arts. 477 a 479 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
 > > > **Fonte:** comentário do TEC (LC 214/2025, arts. 477 e 478; CF, art. 159) · cofre `MATERIAS/P2 - Reforma Tributária.md:481-483` · (não conferi se a LC 227/2026 alterou os dispositivos)
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (repartição de receitas), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q11 (gab. A, oficial) cobrou a repartição do IBS estadual aos Municípios (25%, com 80% pelo valor adicionado, 10% pela população, 5% por indicadores ambientais e 5% por indicadores de educação), não a compensação pela troca do IPI pelo IS · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q11]]
 >
 > > [!question]- 03/10 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (Auditor Fiscal SEFAZ PR 2025, #3470271) — Recursos da compensação do IS: vedada qualquer restrição à entrega (art. 479, § 2º)
 > > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
@@ -1206,6 +1212,8 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — o cofre traz o art. 159 e a repartição; o art. 479 da LC 214 **não está no cofre** (entrou pelo comentário do TEC). Nada foi grifado.
 > > > **Fonte:** comentário do TEC (LC 214/2025, art. 479, §§ 1º e 2º; CF, art. 160) · cofre `MATERIAS/P2 - Reforma Tributária.md:481-483` · (não conferi se a LC 227/2026 alterou os dispositivos)
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (repartição de receitas), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q11 (gab. A, oficial) cobrou a repartição do IBS estadual aos Municípios (25%, com 80% pelo valor adicionado, 10% pela população, 5% por indicadores ambientais e 5% por indicadores de educação), não a entrega dos recursos da compensação do IS · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q11]]
 
 ### 01/10
 
@@ -1943,7 +1951,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] — os dois rols já estão resumidos na nota (linha `:891`), separados em "Responsável em substituição (art. 73)" e "Solidários (art. 74)", sem `<mark>`.
 > > > **Fonte:** comentário do TEC (LC 214/2025, arts. 73 e 74) · cofre `MATERIAS/P2 - Reforma Tributária.md:891`
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a responsabilidade na importação de bens materiais (arts. 73 e 74) só aparece como distrator: a alternativa (E) da FCC 2026 SEFAZ-GO (Específicos) Q56 (gab. C, preliminar) fala só do sujeito passivo (art. 72) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q56]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ⚪ Não é regra decisiva nas 14 provas absorvidas; a responsabilidade na importação de bens materiais (arts. 73 e 74) só aparece como distrator: a alternativa (E) da FCC 2026 SEFAZ-GO (Específicos) Q56 (gab. C, preliminar) fala só do sujeito passivo (art. 72); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q56]]
 >
 > > [!question]- 26/09 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFFE SEFAZ CE 2026, #4083917) — Exportação de serviços/bens imateriais: consumo no exterior exige adquirente E destinatário lá (art. 80, § 1º-A)
 > > De acordo com a Lei Complementar nº 214/2025, com as alterações promovidas pela Lei Complementar nº 227/2026, no que diz respeito ao tratamento do IBS e da CBS nas exportações de serviços e de bens imateriais, inclusive direitos, assinale a alternativa INCORRETA:
@@ -2271,7 +2279,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:538` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a São Vicente Q34 só usa "partes relacionadas" como gatilho do valor de mercado (art. 12, §4º), sem cobrar o piso de 25% (art. 5º, §3º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ⚪ Não é regra decisiva nas 14 provas absorvidas; a São Vicente Q34 só usa "partes relacionadas" como gatilho do valor de mercado (art. 12, §4º), sem cobrar o piso de 25% (art. 5º, §3º); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 >
 > > [!question]- 21/09 08:35 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) — Relação de controle
 > > Julgue o item a seguir com base na Lei Complementar nº 214/2025.
@@ -2290,7 +2298,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:539` · (sem conferência no Planalto, que estava fora do ar; o cofre usa o resumo VINTEUM da LC 214)
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não aparece nas 11 provas absorvidas; a São Vicente Q34 só toca "partes relacionadas" como gatilho do valor de mercado, sem cobrar o conceito de controle (art. 5º, §5º) · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ⚪ Não aparece nas 14 provas absorvidas; a São Vicente Q34 só toca "partes relacionadas" como gatilho do valor de mercado, sem cobrar o conceito de controle (art. 5º, §5º); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q34]]
 >
 > > [!question]- 21/09 08:36 · Reforma Tributária · SEFAZ PR 2025 (Inéditas Literais) #3258362 — Imunidade nos fornecimentos do poder público
 > > Julgue o item a seguir com base na Lei Complementar nº 214/2025.

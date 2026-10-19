@@ -159,6 +159,8 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#DRA]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]). Fonte: nota P1:198 e P2:2782; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo tópico (Demonstração do Resultado Abrangente), outro ângulo — FCC 2025 SEFAZ-SP (Básicos) Q68 (gab. C, oficial) cobrou o cálculo do resultado abrangente total (lucro mais perdas na conversão, perdas atuariais e ganhos de VJORA; dividendos, aumento de capital e ágio na emissão ficam de fora), não a vedação de apresentar a DRA só na DMPL · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
 >
 > > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DVA × DMPL: item literal marcado como Errado
 > > (C/E) A DVA mostra como a riqueza gerada é repartida entre pessoal, governo, terceiros e sócios, enquanto a DMPL mostra a destinação do lucro.
@@ -296,6 +298,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]] — o heading já traz as três categorias, que a variação do VJORA vai para o PL e a "armadilha clássica da FCC" de mandar o ajuste à DRE (linhas 737-761). A **reclassificação do ORA para o resultado na baixa** e o cálculo dos juros pela taxa efetiva ao longo de três anos **não estão no cofre**. Não acrescentei.
 > > > **Fonte:** comentário do TEC (#3847013) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:737-761`.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q51 (gab. C, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFFE SEFAZ-CE, 2026, #4122772) — MEP: mais-valia, goodwill e ORA da controlada (CPC 18 e CPC 15)
 > > O Balanço Patrimonial de 31/12/2023 da empresa Todos na Copa S.A. apresentava o Patrimônio Líquido registrado pelo valor de R$ 200.000.000. O valor justo líquido dos ativos e passivos identificáveis da empresa era, nessa data, R$ 250.000.000 e foi obtido por laudo de avaliação de empresa externa, sendo que a diferença entre o valor contabilizado e o valor justo se refere a um terreno que havia sido adquirido pela empresa em 2018.

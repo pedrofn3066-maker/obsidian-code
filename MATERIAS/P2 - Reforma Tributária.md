@@ -68,7 +68,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 ## EC nº 132/2023 (IBS)
 
 ### Art. 156-A: princípios e características do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
 
@@ -174,8 +174,18 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 >
 > II - distribuirá o produto da arrecadação do imposto, deduzida a retenção de que trata o inciso I deste parágrafo, ao ente federativo de destino das operações que não tenham gerado creditamento.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q37 (Básicos), Q16 (Específicos)
+> **Q37 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;"
+> **Como cobrou:** literalidade — a certa diz: "operações com bens materiais ou imateriais, inclusive direitos, ou com serviços."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q37]]
+> **Q16 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;"
+> **Como cobrou:** rol/lista fechada — a certa diz: "será informado pelo princípio da neutralidade, terá legislação única e uniforme em todo o território nacional, ressalvada a competência de cada ente federativo, terá sua …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q16]]
+
 ### Art. 156-A, § 5º: reservas de lei complementar
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 14–16.*
 
@@ -230,6 +240,12 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > VIII - as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda;
 >
 > IX - os critérios para as obrigações tributárias acessórias, visando à sua simplificação.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q34 (Básicos)
+> **Q34 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do efetivo recolhimento do imposto incidente"
+> **Como cobrou:** literalidade — a certa diz: "ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação de aquisição, desde que o adquirente possa efetuar o recolhimento do imposto …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q34]]
 
 ### Art. 156-A, § 6º: regimes específicos de tributação
 - [ ] status [dom:: 0] [peso:: 3]
@@ -317,7 +333,7 @@ LC disporá sobre regimes específicos para:
 > § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
 ### Art. 156-B: Comitê Gestor do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
 
@@ -373,6 +389,12 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > [!quote]- Texto literal: Art. 156-B, § 1º (IMPORTANTE no resumo) (Resumo EC 132, p. 21)
 >
 > §1º O Comitê Gestor do Imposto sobre Bens e Serviços, entidade pública sob regime especial, terá independência técnica, administrativa, orçamentária e financeira.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q40 (Básicos)
+> **Q40 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;"
+> **Como cobrou:** rol/lista fechada — a certa diz: "do Comitê Gestor do IBS editar regulamento único, uniformizar a interpretação da legislação do imposto e decidir o contencioso administrativo."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q40]]
 
 
 ## EC nº 132/2023 (geral)
@@ -435,7 +457,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
@@ -481,6 +503,12 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > [!quote]- Texto literal: Art. 149-B, parágrafo único (ATENÇÃO no resumo) (Resumo EC 132, p. 7)
 >
 > Parágrafo único. Os tributos de que trata o caput (IBS e CBS) observarão as imunidades previstas no art. 150, VI (relativa a impostos), não se aplicando a ambos os tributos o disposto no art. 195, §7º (regras de imunidade para contribuições). art. 195, §7º: São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q39 (Básicos)
+> **Q39 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III)"
+> **Como cobrou:** rol/lista fechada — a certa diz: "fatos geradores, bases de cálculo, hipóteses de não incidência, sujeitos passivos e não cumulatividade."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q39]]
 
 ### Imunidades (art. 150, VI, "b" e § 2º)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -605,7 +633,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > II – Ter alíquotas diferentes de acordo com a localização e o uso do imóvel; (Incluído por Emenda Constitucional nº 29 de 13/09/2000) III – Ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído por Emenda Constitucional nº 132 de 20/12/2023)
 
 ### Repartição das receitas tributárias (arts. 158 a 162)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
 
@@ -694,6 +722,12 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > [!quote]- Texto literal: Art. 159, II (ATENÇÃO no resumo) (Resumo EC 132, p. 25)
 >
 > II – Do produto da arrecadação do imposto sobre produtos industrializados (IPI) e do imposto previsto no art. 153, VIII (Imposto Seletivo), 10% aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados;
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q11 (Específicos)
+> **Q11 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "III – 5% com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual;"
+> **Como cobrou:** prazo/número — a certa diz: "5%, 80%, 5%, 10%"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q11]]
 
 ### CBS (art. 195, V e §§ 15 a 18)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -845,7 +879,7 @@ CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 | **CBS** — Contribuição Social sobre Bens e Serviços | <mark style="background:#fff88f">exclusiva</mark> da União |
 
 ## Comitê Gestor do IBS: distribuição do produto da arrecadação (**GURUJA**)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 **Papel da lei complementar (LC nº 214/2025)** — para o IBS, cabe à LC dispor sobre:
 1. distribuição do produto da arrecadação: forma de cálculo, tratamento de operações com imposto não recolhido, distribuição em regimes favorecidos/específicos/diferenciados;
@@ -864,6 +898,12 @@ Uma única lei complementar institui IBS e CBS — LC nº 214/2025, promulgada e
 > **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q53]]
 
 Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva para saldo credor/ressarcimento das empresas (-) reserva para cashback da população (=) saldo distribuído a Estados e Municípios.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q21 (Específicos)
+> **Q21 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de"
+> **Como cobrou:** conceito — a certa diz: "reterá, antes de fazer a distribuição do produto da arrecadação do IBS, o montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q21]]
 
 ## Neutralidade e definições (LC 214, arts. 2º e 3º)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -1036,7 +1076,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Momento de ocorrência do fato gerador (art. 10)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regra (IMPORTANTE):** o fato gerador ocorre no momento do **fornecimento**</mark>, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*
 - **§1º — considera-se ocorrido o fornecimento** no momento: <mark class="prova" style="background:rgba(0,170,170,0.28)">(I) do **início do transporte**, no serviço de transporte iniciado no País</mark>; (II) do **término do transporte**, no transporte de carga iniciado no exterior; (III) do **término do fornecimento**, nos demais serviços; (IV) em que o bem for **encontrado** desacobertado de documentação fiscal idônea; (V) da **aquisição do bem** em licitação pública de bem apreendido ou abandonado ou em leilão judicial. *(Resumo LC 214 Tít. I, p. 19)*
@@ -1069,9 +1109,15 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** "no término do transporte" para o serviço de transporte iniciado no País.
 > **Como resolver:** início: transporte iniciado no País; término: transporte de carga iniciado no exterior (§1º, I e II).
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q22 (Específicos)
+> **Q22 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento. §3º: na execução"
+> **Como cobrou:** exceção — a certa diz: "no momento em que se realizar o pagamento da compra, quando se tratar de aquisições de bens e serviços pela administração pública direta, por autarquias …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q22]]
+
 
 ## Local da operação (art. 11)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 > O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
@@ -1103,6 +1149,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **§1º:** (I) operação **não presencial**: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro responsável pelo transporte (se é do adquirente); (II) **veículo automotor** terrestre, aquático ou aéreo: domicílio principal do destinatário; (III) local onde se encontra o bem móvel material: aquisição em licitação de bem apreendido ou abandonado, leilão judicial, ou irregularidade por falta de documentação ou documentação inidônea. *(Resumo LC 214 Tít. I, p. 23)*
 - §2º: imóvel em mais de um Município: o **Município onde está a maior parte da área**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
 - **§7º — água, gás canalizado e energia elétrica:** para consumo, o local da entrega ou disponibilização; sem efetivo consumo (transmissão; geração, distribuição ou comercialização), o **estabelecimento principal do adquirente** (§4º). §9º: aquisição multilateral de energia: estabelecimento do agente na posição devedora da liquidação financeira apurada pela **CCEE**. §10: **transporte dutoviário de gás natural**: estabelecimento principal do fornecedor (contratação de capacidade de entrada) e do adquirente (capacidade de saída). §11: cessão de espaço para serviços publicitários segue o inciso X. *(Resumo LC 214 Tít. I, p. 25)*
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q38 (Básicos)
+> **Q38 (Básicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "§1º: (I) operação não presencial: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro"
+> **Como cobrou:** conceito — a certa diz: "local do estabelecimento do fornecedor; quando se tratar de venda de bem móvel material, ocorrida dentro do estabelecimento do fornecedor, estando presentes, no ato da …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q38]]
 
 
 ## Base de cálculo: complementos (arts. 12 e 13)
@@ -1143,7 +1195,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Alíquotas padrão (arts. 14 a 17)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 - **Art. 14:** <mark class="prova" style="background:rgba(0,170,170,0.28)">as alíquotas são fixadas por **lei específica de cada ente**: a União fixa a da **CBS**; cada Estado e cada Município fixam a do **IBS**</mark>; o **DF** exerce as competências estadual e municipal. §1º: **Pernambuco** exerce a competência municipal em **Fernando de Noronha** (ADCT, art. 15). *(Resumo LC 214 Tít. I, p. 28)*
 - §2º: ao fixar a alíquota, o ente pode (I) **vinculá-la** à alíquota de referência da sua esfera, com acréscimo ou decréscimo de pontos percentuais; ou (II) defini-la <mark>sem vinculação</mark>. §3º: sem lei específica, aplica-se a **alíquota de referência** da esfera federativa. *(Resumo LC 214 Tít. I, p. 28)*
@@ -1162,6 +1214,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!warning]- Pendência
 > O PDF, na p. 29, traz duas redações do parágrafo único do art. 16 (uma delas fora do quadro verde, citando só o Título IV). Registrei a do quadro verde; conferir na lei.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q19 (Específicos)
+> **Q19 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Art. 15: a alíquota do IBS de cada operação é a soma da alíquota do Estado de destino e da do Município de destino, ou"
+> **Como cobrou:** conceito — a certa diz: "cada Município fixará sua alíquota do IBS, por lei municipal específica, podendo vinculá-la, por meio de acréscimo ou decréscimo de pontos percentuais, à alíquota de …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q19]]
 
 
 ## Alíquotas de referência (arts. 18 a 20)
@@ -1253,7 +1311,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 # BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)
 
 ## Modalidades de extinção dos débitos (arts. 27 e 28)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1271,6 +1329,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A ideia em uma frase:** o split payment (art. 27, III) não cria mais uma hipótese de responsabilidade tributária de terceiro, como a substituição tributária do ICMS ou a retenção na fonte do ISS/IRRF — ele segrega, em tempo real, o valor do imposto já embutido no preço, no exato instante em que o dinheiro troca de mãos.
 > **O passo a passo:** (1) nas modalidades tradicionais — ICMS-ST, IRRF, ISS retido — a lei atribui a um terceiro (substituto/fonte pagadora) o dever de recolher tributo de outrem, tornando esse terceiro **responsável tributário**, com patrimônio próprio em risco; (2) no split payment, o prestador de serviço de pagamento eletrônico apenas **segrega e recolhe** o valor destacado no documento fiscal, mas o art. 34, V, afasta expressamente sua responsabilidade tributária — ele é um duto de arrecadação, não sujeito passivo; (3) quem continua respondendo pelo eventual saldo a recolher é o próprio contribuinte (art. 34, IV), o split apenas antecipa a extinção de parte da dívida; (4) tecnicamente, isso só é possível porque o valor do IBS/CBS é sempre "por fora" e destacado no DF-e — o sistema de pagamentos consegue isolar esse valor operação a operação, algo que a infraestrutura de meios de pagamento brasileira não permitia fazer em tempo real antes da Reforma.
 > **O erro clássico:** confundir "quem segrega e recolhe o valor" com "quem responde pelo tributo" — a lei separa as duas coisas de propósito (art. 34, V), justamente para não sobrecarregar o sistema financeiro com responsabilidade tributária.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (Específicos)
+> **Q24 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Imputação (parágrafo único): nos incisos I e II, aos débitos não extintos do período, em ordem cronológica do documento fiscal; nos III e IV, vinculada"
+> **Como cobrou:** rol/lista fechada — a certa diz: "serão extintos por compensação com créditos, respectivamente, de IBS e de CBS, apropriados pelo contribuinte, sendo imputados os valores dos créditos aos valores dos débitos …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q24]]
 
 ## Energia elétrica: recolhimento e exclusão da base (art. 28, §§ 1º a 4º)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -1748,7 +1812,7 @@ Definições para o art. 156-A, § 6º, II:
 > § 2º O disposto no § 1º, II, em relação ao fundo de garantia do tempo de serviço, poderá, nos termos da lei complementar, ser estendido para outros fundos garantidores ou executores de políticas públicas previstos em lei.
 
 ## Compensações e fundos (EC 132, arts. 7º, 12 a 15)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30, 35–38.*
 
@@ -1790,6 +1854,12 @@ Definições para o art. 156-A, § 6º, II:
 > OBS: apesar de pouco provável a cobrança de números exatos dos valores repassados aos Fundos, é importante evitar a confusão – Enquanto o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais é uma iniciativa temporária, o Fundo Nacional de Desenvolvimento Regional é uma inciativa constitucional permanente.
 >
 > Art. 15. Os recursos entregues na forma do art. 159-A da Constituição Federal (Fundo Nacional de Desenvolvimento Regional), com a redação dada pelo art. 1º desta Emenda Constitucional, os recursos de que trata o art. 12 (Fundo de Compensação de Benefícios Fiscais) e as compensações de que trata o art. 7º não se incluem em bases de cálculo ou em limites de despesas estabelecidos pela lei complementar de que trata o art. 6º da Emenda Constitucional nº 126, de 21 de dezembro de 2022.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q29 (Básicos)
+> **Q29 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Art. 15. Os recursos entregues na forma do art. 159-A da Constituição Federal (Fundo Nacional de Desenvolvimento Regional), com a redação dada pelo art. 1º"
+> **Como cobrou:** conceito — a certa diz: "Nacional de Desenvolvimento Regional, que promoverá a entrega de recursos da União aos Estados e ao Distrito Federal para que, dentre outras ações, promovam ações …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q29]]
 
 ## Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -3644,7 +3714,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — contribuinte e responsáveis na lei baiana.
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde ele está ou de onde se domicilia quem transmite (LC 227/2026, PDF pp. 183-185):
 
@@ -3704,6 +3774,16 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, competência sobre bens móveis por domicílio, inclusive com pluralidade de domicílios (art. 159).
 > - [[P2 - Legislação Tributária Estadual (BA)#Local da Transmissão ou Doação (art. 8º)]] — onde a lei baiana trata a mesma competência.
 > - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — o fundamento constitucional da competência por domicílio e situação.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q8 (Específicos), Q14 (Específicos)
+> **Q8 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "I - situados no Brasil, o Estado, ou o Distrito Federal, da situação do bem, ainda que o de cujus ou o doador tenha domicílio"
+> **Como cobrou:** competência — a certa diz: "ocorrerá a favor do Estado da Bahia, quanto ao imóvel localizado na Itália."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q8]]
+> **Q14 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "O passo a passo: (1) é imóvel ou móvel? (2) Imóvel no Brasil: Estado da situação, sem exceção, mesmo com o de cujus no exterior."
+> **Como cobrou:** competência — a certa diz: "o ITCMD referente à doação feita a Martha competirá ao Estado do Paraná."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q14]]
 
 ## ITCMD: fiscalização e padronização (arts. 160 a 164)
 - [ ] status [dom:: 0] [peso:: 3]

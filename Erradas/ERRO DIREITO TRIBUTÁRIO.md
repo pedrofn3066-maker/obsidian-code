@@ -133,6 +133,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1812 e 1862; CTN (PDF, p. 73-74). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou que o parcelamento com confissão do débito interrompe a prescrição, e as alternativas (A) e (D) aplicam à decadência a interrupção ou o início de prazo da prescrição, o mesmo tipo de troca do seu erro · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
 >
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (estilo IBAM, item ilustrativo, sem lastro de prova) — data final da decadência: 31/12, não 1º/01
 > > (Assinale a correta) ISS de serviços prestados em 10/11/2018, nunca declarado nem pago, sem dolo. Em que data se completou o prazo decadencial?
@@ -154,6 +156,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
 >
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: contar do exercício seguinte, não do fato gerador
 > > (Assinale a correta) Fato gerador em 15/08/2019; sem declaração, sem pagamento e sem dolo; lançamento notificado em 20/03/2025.
@@ -176,6 +180,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1860; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a contagem do prazo decadencial do lançamento de ofício em caso de dolo, fraude ou simulação: a regra especial do primeiro dia do exercício seguinte, sem a contagem do fato gerador; as alternativas trocam a data-limite · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — prescrição: conta da constituição definitiva, não do ajuizamento
 > > (Assinale a incorreta) Sobre a prescrição do crédito tributário:
 > > <mark style="background:rgba(255,0,0,0.25)">A) O prazo é de cinco anos, contados da data da constituição definitiva do crédito.</mark>
@@ -197,6 +203,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1809 a 1812 e 1844 a 1850; CTN (PDF, p. 73-74, pdf-md linha 1822). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
 > >
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (decadência e prescrição), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q7 (gab. E, oficial) cobrou a interrupção da prescrição pelo reconhecimento do débito; a regra de que a prescrição só começa com a constituição definitiva aparece apenas nos distratores (B) e (C), que fazem o prazo correr do pedido de parcelamento ou da lavratura do auto de infração · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (item ilustrativo, sem lastro de prova) — decadência: nova contagem só para vício formal
 > > (Certo/Errado) Anulado o lançamento anterior por vício material, a Fazenda dispõe de novo prazo de cinco anos, contado da data em que se tornar definitiva a decisão que o anulou.
 > >
@@ -213,6 +221,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1811 e 1817; CTN (PDF, p. 73, pdf-md linha 1834). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (decadência), outro dispositivo — FCC 2025 SEFAZ-SP (Específicos) Q3 (gab. D, oficial) cobrou a regra especial do primeiro dia do exercício seguinte com dolo, fraude ou simulação; não cobrou a nova contagem do prazo por vício formal · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
 
 ### 13/10
 
@@ -234,6 +244,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]]. Fonte: nota P2 Direito Tributário:1632 a 1634 e quadro da linha 1636; CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — consulta pendente (art. 161, §2º): juros, penalidades e garantias
 > > Um contribuinte protocola consulta formal sobre a incidência de um tributo dentro do prazo legal de pagamento. Enquanto ela estiver pendente, assinale a correta:
@@ -255,6 +267,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] (e a tabela de Pagamento em [[P2 - Direito Tributário#Pagamento (arts. 158 a 164)]]). Fonte: nota P2 Direito Tributário:1632 a 1634 e 1655 (a nota resume só os juros); CTN (PDF, pdf-md linha 1684). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial) cobrou exatamente esta regra: na pendência de consulta formulada dentro do prazo de pagamento, não incidem juros de mora nem penalidade, nem medidas de garantia; os distratores mantêm a atualização monetária ou as garantias, ou deslocam o marco da consulta para antes do auto de infração ou do fato gerador · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 13/10 · Direito Tributário · Treino de extinção do crédito (estilo IBAM, item ilustrativo, sem lastro de prova) — compensação: só depois do trânsito em julgado
 > > (Assinale a incorreta) Sobre a compensação tributária:
@@ -394,6 +408,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3564 a 3589; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, inciso IV). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 13/10 08:10 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — vedações: débito com exigibilidade não suspensa e capital com entidade pública
 > > Sobre as vedações ao recolhimento pelo Simples Nacional, assinale a **incorreta**: A) O débito com INSS ou Fazendas só impede quando a exigibilidade não estiver suspensa · B) Transporte intermunicipal e interestadual de passageiros é vedado, salvo fluvial, entre outras exceções · C) Não pode recolher pelo regime a empresa de cujo capital participe entidade da administração pública, direta ou indireta · D) O débito com a Fazenda Municipal só impede quando já inscrito em dívida ativa
@@ -411,6 +427,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3827 a 3848; PDF (Lcp 123.md, art. 17, incisos III e V). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 13/10 08:40 · Direito Tributário · Treino de Simples Nacional (estilo IBAM, item ilustrativo, sem lastro de prova) — retenção de ISS: alíquota informada menor não exime o prestador
 > > Sobre a retenção na fonte do ISS das ME e EPP optantes pelo Simples Nacional, assinale a **incorreta**: A) No mês de início de atividade a alíquota é de 2%, e a diferença é recolhida pela prestadora no mês subsequente, em guia própria do Município · B) Alíquota não informada no documento fiscal: 5% · C) Se a alíquota informada for inferior à devida, o prestador fica eximido de recolher a diferença · D) O valor retido e recolhido é definitivo e não é partilhado com os Municípios
@@ -428,6 +446,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]. Fonte: nota linhas 3568 e 3570; PDF (Resolucao_CGSN_1col.docx_588c13.md, art. 27, incisos VI e VII). Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
 ### 12/10
 
@@ -483,6 +503,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > **Fonte:** comentário do TEC (#2278843) · cofre `MATERIAS/P2 - Direito Tributário.md:2920` (art. 7º), `:2855` (art. 16), `:3890` (art. 14), `:3023` (art. 13).
 > >
 > > - Revisar arts. 7º, 13, 14 e 16 da LC 123 (ressalvas: exceto, salvo, irretratável, mensal) #tec/erro [cad:: 3d] [prox:: 2026-10-14]
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 11/10 (mesma captura, sem hora registrada) · Direito Tributário · RBO (Auditor Fiscal Pref. Navegantes, 2022, #1910702) — Isenção do IR sobre lucros distribuídos no Simples (art. 14, LC 123)
 > > De acordo com a Lei Complementar nº 123/2006 e alterações, consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário:
@@ -592,6 +614,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — grifado agora: o caput do art. 100 (linha 837) e o resumo do inciso I (linha 818).
 > > > **Fonte:** comentário do TEC (#3359113) · cofre `MATERIAS/P2 - Direito Tributário.md:817-818`, `:837-841`.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Básicos) Q36 (gab. A, oficial) cobrou que os convênios são normas complementares das leis, dos tratados e dos decretos e, salvo disposição em contrário, entram em vigor na data neles prevista; os distratores atribuem aos convênios efeitos que a norma complementar não tem, como limitar o poder de tributar ou alterar decadência e prescrição · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q36]]
 >
 > > [!question]- 08/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal SEFAZ-PR, 2025, #3401169) — Lei complementar em matéria tributária: forma × matéria (arts. 146 e 154, I)
 > > Em relação à competência tributária e ao papel da lei complementar no Sistema Tributário Nacional, avalie as afirmativas a seguir.
@@ -745,6 +769,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 150 já está no heading, com o texto literal recolhido.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1455`, `:1463` · PDF (CTN comentado, p. 59, pdf-md:1464). Item do /aula: o lastro é o dispositivo, não uma questão de prova.
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
 
 ### 06/10
 
@@ -820,6 +846,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Conceito de Tributo;]] — art. 3º **grifado agora** (literal, linha 80). [[P2 - Direito Tributário#Obrigação Tributária.]] — art. 113, § 3º **grifado agora**; o §1º já estava grifado. [[P2 - Direito Tributário#Lançamento]] — art. 142 **grifado agora** no texto literal; o resumo VDCIP já trazia "Propor a penalidade cabível".
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:80`, `:1070`, `:1389`, `:1444` · TEC #3552030 (comentário, com base em Hugo de Brito Machado, Curso de Direito Tributário)
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
 >
 > > [!question]- 06/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (Fiscal de Tributos, Pref. Cachoeiras de Macacu, 2024) — Parcelamento do crédito tributário (art. 155-A)
 > > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
@@ -961,6 +989,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Espécies de Tributos;]] — o cofre já trazia a regra "o regime jurídico é o parâmetro que diferencia taxa de tarifa" (direito público × direito privado), **grifada agora**; entraram agora, pela internet, o parágrafo **Preço público (tarifa) × taxa** (uso facultativo de bem público) e a **Súmula 356 do STJ** (telefonia fixa), com fonte. Em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] entrou a **ADI 948/GO** (custas judiciais são taxa), com a ressalva de que o portal do STF não abriu (a ementa veio do comentário do TEC). Em [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]], a Súmula STF 545 e "preço público/tarifa é facultativo; taxa é compulsória" já estavam e foram **grifadas agora**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:140`, `:142` (preço público e Súm. 356), `:259` (ADI 948), `:523`, `:527` · TEC (comentário da questão), [STJ, Súmula 356](https://arquivocidadao.stj.jus.br/index.php/sumula-355-3), CTN, art. 78
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
 >
 > > [!question]- 05/10 (mesma captura, sem hora registrada) · Direito Tributário · IBAM (AFT Pref Bragança Paulista, 2026, #4172053) — 🔁 já resolvida em [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20|Q20 da prova (Taxas, ITBI, COSIP e imunidade: a sentença incorreta)]]
 > > **Marquei:** 🟥 B · **Gabarito:** 🟩 C (a incorreta é a taxa de lixo com "vedada a mesma base do IPTU"; a SV 29 só veda a **integral identidade**)
@@ -968,6 +998,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > **Por que a (B) estava certa:** o ITBI incide sobre a transmissão *inter vivos* onerosa, e sua base é o valor do imóvel em condições normais de mercado, sem vínculo com a base do IPTU, que nem serve de piso (STJ, Tema 1.113, REsp 1.937.821, via comentário do TEC). O Tema 1.113 entrou no cofre em 05/10, pela internet: [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]], com as três teses e a fonte do STJ.
 > >
 > > **Repetição:** a SV 29 e a base de cálculo da taxa já pegaram em 27/09 (IBAM, São Vicente). Resolução completa e Lupa da prova: [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]].
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (taxas), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q35 (gab. C, oficial) cobrou as três afirmações sobre taxas: vedada a cobrança fora das atribuições, base de cálculo que pode repetir elemento de imposto sem identidade integral (Súmula Vinculante) e fato gerador em poder de polícia regular; preço público não aparece · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
 
 ### 04/10
 
@@ -1140,6 +1172,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — a retenção está pela Resolução CGSN 140, art. 27 (linhas 3219-3222 e literal em 3226-3236), com o mesmo conteúdo do art. 21, § 4º da LC; o item "definitivo" (linha 3223) já estava grifado. **Grifado agora:** "mês anterior", "não há retenção" (valor fixo) e "não se exime", mais "não caberá a retenção" e "não será eximida" no literal.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3219-3236` · comentário do TEC (LC 123/2006, art. 21, § 4º) · TEC #2336241
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Fiscal de Rendas, Pref. Rio de Janeiro, 2023) — MEI: IPTU favorecido, empregado, startup e irretratabilidade
 > > Acerca do microempreendedor individual (MEI) e sua sistemática prevista na Lei Complementar nº 123/2006, é **correto** afirmar que:
@@ -1219,6 +1253,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o rol aparece pela Resolução CGSN 140, art. 15 (a LC é art. 17, a numeração dos incisos muda): XV (débito, linha 2900) e XVI (transporte e fluvial, linhas 2921 e 2941-2942) **já estavam grifados**; munição e cervejas sem álcool no literal (linhas 2950-2951).
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:2900`, `:2921` e `:2950` · comentário do TEC (LC 123/2006, art. 17) · TEC #2590863
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (Simples Nacional: tributos e contribuições), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q43 (gab. E, oficial) cobrou que o optante continua pagando o ICMS pelas regras próprias do imposto na importação e quando atua como substituto tributário; não cobrou ISS, retenção na fonte nem as vedações à opção · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Fiscal da Receita Estadual, SEF MG, 2023) — LC 123, art. 70: quórum nas sociedades ME/EPP
 > > A sociedade empresária Santa Luzia Antiguidades Ltda., enquadrada como empresa de pequeno porte, é composta pelos sócios Fabriciano, Lafaiete, Timóteo e Carmelo.
@@ -1310,6 +1346,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 142 (VDCIP), art. 150 e o ISS por homologação (Q34 IBAM) já estavam, com art. 150 grifado desde 30/09; o art. 113, §1º está no cofre (linha 1043) e **foi grifado agora**. Ponte: [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]] e [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]].
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1043` e `:1397` · comentário do TEC, com CTN arts. 113, 142, 144 e 150 · TEC #3912061
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (lançamento), outro dispositivo — FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o lançamento de ofício do valor integral quando o pagamento antecipado foi feito com alíquota menor que a devida, computando o que já foi recolhido; não cobrou o que você registrou aqui · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
 >
 > > [!question]- 02/10 (mesma captura, sem hora registrada) · Direito Tributário · FGV (OAB Exame Nacional Unificado, 2026) — ITBI: imunidade na integralização de capital com imóvel
 > > Marcelo foi convidado a integrar os quadros sociais da sociedade empresária XYZ S.A., uma sociedade anônima brasileira de capital fechado, que atua no ramo de comércio de roupas e tem como atuais sócios, Eduardo e Marcos. O capital social foi aumentado, gerando novas ações que serão subscritas por Marcelo, para que assuma a condição de sócio.
@@ -1514,7 +1552,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [[P2 - Direito Tributário#Lançamento]] — art. 150 na linha 1397, grifado agora ("tributos cuja legislação atribua… o dever de antecipar o pagamento").
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1397` · comentário do TEC, com CTN arts. 3º e 150 · TEC #3846262
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (lançamento por homologação), outro dispositivo — FCC 2026 SEFAZ-GO (Específicos) Q40 (gab. D, preliminar) cobrou o art. 150, §4º (cinco anos do fato gerador, com ressalva de dolo, fraude ou simulação) × art. 173, I · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · E a FCC 2025 SEFAZ-SP (Básicos) Q33 (gab. B, oficial) cobrou o mesmo heading por outro dispositivo: o lançamento de ofício quando o pagamento antecipado, feito por homologação, saiu com alíquota menor que a devida (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Fiscal e Tributário, Pref. Barueri, 2026) — Extinção × suspensão do crédito: parcelamento, depósito, dação em pagamento
 > > De acordo com o Código Tributário Nacional, o pagamento é uma das formas de extinção do crédito tributário, mas não a única. Conforme o disposto no referido Código, também extingue o crédito tributário:
@@ -1562,6 +1600,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário]] e [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — art. 156 (linhas 1645–1656: VI, IX, X e XI) e art. 151 (II e VI, linhas 1476 e 1480), grifados agora. A Súmula 653/STJ (pedido de parcelamento interrompe a prescrição) e a ADI 2.405/STF (dação em bens móveis por lei local) **não estão no cofre**.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1645` e `:1475` · comentário do TEC, com CTN arts. 151 e 156, Súmula 653/STJ e ADI 2.405/STF · TEC #3906968
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ✅ Condiz — FCC 2025 SEFAZ-SP (Específicos) Q17 (gab. C, oficial) cobrou a mesma distinção entre suspender e extinguir: defesa administrativa, depósito parcial, liminar em ação judicial e parcelamento não extinguem o crédito tributário · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q17]]
 >
 > > [!question]- 30/09 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Tributário Municipal, Pref. São José dos Campos, 2024) — Intimação à administradora de imóveis: dever de informar (art. 197, III)
 > > A Administradora de imóveis PDQA foi intimada pela Receita Federal a prestar informações dos imóveis e valor dos aluguéis em nome do seu cliente, Sr. Alexandre Batista, para apuração de possível sonegação de Imposto de Renda nos últimos anos. Em relação a tal intimação, a Administradora deve
@@ -2135,7 +2175,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [[P2 - Direito Tributário#Espécies de Tributos;|Direito Tributário › Espécies de Tributos]] — o cofre só tem o caput do art. 149; o §2º e o §3º **não estão no cofre** (nada a grifar).
 > > > **Fonte:** internet CF, art. 149, §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm · resposta do professor colada na captura
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ⚪ Não é regra decisiva nas 14 provas absorvidas; o art. 149, §2º, I (exportação) só aparece como distrator: a alternativa (E) da IBAM 2026 Guarulhos Q93 (gab. C, preliminar) inverte o inciso ("incidem sobre as receitas decorrentes de exportação"), o mesmo erro da sua (A); as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q93]]
 >
 > > [!question]- 22/09 13:51 · Direito Tributário · IBAM (Pref. Mogi Mirim 2026) — IPTU: zona urbana, base de cálculo e progressividade
 > > TEC #4163857. O IPTU incide sobre a propriedade, o domínio útil ou a posse de bem imóvel localizado na zona urbana do município. Analise as afirmativas a seguir.
@@ -2558,7 +2598,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:190` e `:252` (COSIP) · cofre `MATERIAS/P2 - Reforma Tributária.md:240` (art. 149-A) · cofre `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:42` (SV 41). O RE 573.675 vem do comentário do professor, sem trecho no cofre (conferir em stf.jus.br).
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** ⚪ Não é regra decisiva nas 11 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** ⚪ Não é regra decisiva nas 14 provas absorvidas; a COSIP só aparece como alternativa (A) da Q20, com natureza tributária e cobrança na fatura de energia; as 3 provas de SP 2025 (FCC) também não cobram esta regra · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q20]]
 
 ### 20/09
 
@@ -2657,7 +2697,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:961-966`, `:322`
 > >
-> > **Prova anterior (02/10 · 11 provas absorvidas):** 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Básicos) Q30 (gab. E, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q30]] · E nas outras provas: 🔶 Mesmo heading (exclusão do crédito), outro ângulo — a IBAM 2025 Arraial do Cabo Q8 (gab. B) cobrou a isenção como causa de exclusão do crédito, entre suspensão e extinção; a IBAM 2026 Guarulhos Q70 (gab. C, preliminar) cobrou o conceito de isenção e de anistia (arts. 175 e 180), a Q88 (gab. B) a moratória individual (arts. 152 e 155: sem direito adquirido e revogável de ofício) e a Q110 (gab. D) a isenção como exclusão e a moratória como suspensão; este cobra a heteronomia da isenção e da moratória, que nenhuma das 9 provas cobrou · [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q8]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q88]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · E a FCC 2026 SEFAZ-GO (Específicos) Q38 (gab. E, preliminar) cobrou outro dispositivo da moratória: o art. 154 (créditos abrangidos e vedação em caso de dolo, fraude ou simulação) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q38]]
 >
 > > [!question]- 20/09 20:48 · Direito Tributário · IBAM (Fiscal de Tributos, Pref. C. de Macacu 2024) — Parcelamento
 > > No que se refere ao parcelamento do crédito tributário é correto afirmar que:
@@ -2732,6 +2772,8 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Extinção do Crédito tributário|Extinção do Crédito Tributário › Pagamento (arts. 158 a 164)]] — já estava grifado (o §2º já vinha em amarelo em `MATERIAS/P2 - Direito Tributário.md:1020`, e a tabela de Pagamento na linha 1041 já resume "não incidem enquanto pendente consulta formal feita dentro do prazo de pagamento"). **Correção:** a fonte anterior (`:997-1000`) apontava para o trecho errado (moratória, art. 155) por engano — a referência certa é `:1016-1020`.
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1016-1020` e `:1041` · CTN, art. 161, §2º
+> >
+> > **Prova anterior (19/10 · 14 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q1 (gab. B, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 >
 > > [!question]- 20/09 20:51 · Direito Tributário · IBAM (Técnico Fazendário Pref. Caruaru 2023, #3093908) — Interrupção da prescrição
 > > A prescrição se interrompe pelo:

@@ -343,6 +343,12 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Conceito de Tributo;]]: o art. 4º (fato gerador define a natureza) é a regra que a banca usa para confundir taxa com outra espécie.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q35 (Básicos)
+> **Q35 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Art. 77 As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador"
+> **Como cobrou:** literalidade — a certa diz: "I,II e III."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q35]]
+
 
 #### Contribuição de melhoria (arts. 81 e 82)
 
@@ -366,6 +372,12 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **O padrão:** três questões de Guarulhos (Q85, Q86 e Q105, todas da Tarde) levam ao mesmo ponto: sem valorização do imóvel não há contribuição de melhoria. (3 questões da mesma prova; padrão de 1 prova, não confirmado)
 > **A armadilha:** Q85 (B) "arrecade montante superior ao custo total da obra"; Q85 (C) "mera execução física da obra pública"; Q85 (E) o custo total como "única base de cálculo"; Q105 (E) "mesmo que implique desvalorização do imóvel".
 > **Como resolver:** fato gerador: valorização imobiliária; limite total: o custo da obra; limite individual: a valorização do imóvel (tabela). Antes do lançamento, publicação prévia de memorial descritivo, orçamento, parcela do custo a financiar, zona beneficiada e fator de absorção.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q2 (Específicos)
+> **Q2 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Limites | total: custo da obra; individual: valorização do imóvel |"
+> **Como cobrou:** cálculo — a certa diz: "por cada um dos proprietários dos imóveis que se valorizaram em R$ 7.000,00 é de R$ 7.000,00."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q2]]
 
 #### COSIP (art. 82-A)
 
@@ -808,7 +820,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 ## Legislação Tributária;   
 ### Fontes da legislação tributária (arts. 96 a 100 do CTN)
-- [x] status [dom:: 4] [peso:: 3] [prova:: 2] ✅ 2026-10-06
+- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-10-06
 
 *(CTN comentado, Guruja, p. 40–42)*
 
@@ -875,6 +887,12 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: a nota já registra que as decisões do CARF não são "práticas reiteradamente observadas" do art. 100, III.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q36 (Básicos)
+> **Q36 (Básicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Art. 103 — vigência (salvo disposição em contrário): atos administrativos, na data da publicação; decisões administrativas com eficácia normativa, 30 dias após a publicação; convênios,"
+> **Como cobrou:** literalidade — a certa diz: "que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios são normas complementares das leis, dos tratados e das convenções internacionais …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q36]]
 
 
 ### VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);
@@ -1151,7 +1169,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 **Art. 120 — desmembramento territorial:** o ente novo "herda" o direito de cobrar sobre fatos geradores ocorridos em seu território antes da separação e continua aplicando a legislação do ente original até entrar em vigor a sua própria.
 
 ## Sujeito Passivo 
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 **Convenções particulares não vinculam a Fazenda Pública** — contrato de locação que atribui ao locatário a responsabilidade pelo IPTU não produz efeito perante o Fisco; o contribuinte continua sendo o proprietário (locador).
 > Art. 123, CTN. Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda Pública, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes.
@@ -1205,6 +1223,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#Responsável, solidariedade e sucessão]]: o mesmo tema (responsável, solidariedade) no ICMS da Bahia.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q27 (Básicos)
+> **Q27 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Art. 125 Salvo disposição de lei em contrário, são os seguintes os efeitos da solidariedade:"
+> **Como cobrou:** rol/lista fechada — a certa diz: "II e III, apenas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q27]]
+
 
 #### Domicílio tributário (art. 127)
 
@@ -1244,7 +1268,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 
 ## Responsabilidade Tributária
-- [x] status [dom:: 0] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 4] ✅ 2026-09-14
 
 >Art. 97. **Somente a lei pode estabelecer:** 
   III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu **sujeito passivo;**
@@ -1379,11 +1403,25 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **A armadilha:** (C) "respondem pelo pagamento dos tributos não adimplidos tempestivamente em decorrência de falta de caixa", no lugar do excesso de poderes ou da infração de lei, contrato social ou estatutos.
 > **Como resolver:** art. 135: a responsabilidade pessoal do diretor, gerente ou representante exige ato com excesso de poderes ou infração de lei, contrato social ou estatutos; o não pagamento por falta de caixa não está no rol (ver a Súmula STJ 430 no início do heading).
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q32 (Básicos), Q4 (Específicos), Q10 (Específicos)
+> **Q32 (Básicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "2. Terceiros (art. 134): respondem solidariamente com o contribuinte, só quando é impossível exigir o cumprimento dele, nos atos em que intervierem ou nas omissões"
+> **Como cobrou:** rol/lista fechada — a certa diz: "devido, tio Antenor e o Tabelião, apenas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q32]]
+> **Q4 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Sucessor a qualquer título e cônjuge meeiro | tributos do de cujus até a partilha ou adjudicação; limite: montante do quinhão, do legado ou da"
+> **Como cobrou:** conceito — a certa diz: "Leonilda pode ser responsabilizada, mas até o limite de R$ 20.000,00."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q4]]
+> **Q10 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao"
+> **Como cobrou:** literalidade — a certa diz: "lei ordinária pode atribuir, de modo expresso, a terceira pessoa, desde que vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q10]]
+
 
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 0] [peso:: 3] [prova:: 6] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 7] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
@@ -1514,6 +1552,12 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **A armadilha:** o "recurso voluntário" (A e D), o "adquirente do bem ou serviço" (C e D) e o "substituto tributário" (E), que não estão no rol do art. 145.
 > **Como resolver:** o lançamento notificado só se altera por impugnação do sujeito passivo, recurso de ofício ou iniciativa de ofício da autoridade nos casos do art. 149; quem não está nos três incisos está fora.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q33 (Básicos)
+> **Q33 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Art. 150 O lançamento por homologação, que ocorre quanto aos tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento sem prévio"
+> **Como cobrou:** conceito — a certa diz: "deverá proceder ao lançamento de ofício do valor integral do ICMS devido na operação, pois o pagamento antecipado não extinguiu definitivamente o crédito tributário, computando …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]]
+
 
 ### Suspensão do Crédito tributário 
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
@@ -1625,10 +1669,20 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#Dívida ativa, certidões, parcelamento e denúncia espontânea]]: o parcelamento (inciso VI do art. 151) e a denúncia espontânea no ICMS da Bahia.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q30 (Básicos), Q17 (Específicos)
+> **Q30 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Art. 152 A moratória somente pode ser concedida:"
+> **Como cobrou:** exceção — a certa diz: "não pode conceder isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios, mesmo quando concedê-la aos tributos de competência federal, mas …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q30]]
+> **Q17 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "V - a concessão de medida liminar ou de tutela antecipada, em outras espécies de ação judicial;"
+> **Como cobrou:** rol/lista fechada — a certa diz: "não extinguiu o crédito tributário em relação a nenhum dos quatro itens do AIIM."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q17]]
+
 
 
 ### Extinção do Crédito tributário
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 Art. 161. O crédito não integralmente pago no vencimento **é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis** e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
 § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
 <mark style="background:rgba(240, 200, 0, 0.2)"> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</mark>
@@ -1655,6 +1709,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 
 *(CTN comentado, Guruja, p. 65–75)*
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q1 (Específicos)
+> **Q1 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Condição: consulta formulada dentro do prazo legal para pagamento do crédito. Não existe marco "antes do fato gerador" nem "antes do auto de infração"."
+> **Como cobrou:** literalidade — a certa diz: "incidirão juros de mora ou penalidade pecuniária, nem se aplicará qualquer medida de garantia prevista no CTN, ou em leis tributárias, desde que a consulta …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q1]]
 
 #### Pagamento (arts. 158 a 164)
 
@@ -1707,6 +1767,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 >
 > **O erro clássico:** inverter a ordem do inciso II (imposto antes de taxa), ou trocar crescente por decrescente no inciso III (prazos) e IV (montantes).
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q20 (Específicos)
+> **Q20 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "§ 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo"
+> **Como cobrou:** literalidade — a certa diz: "cobrado desse contribuinte, acrescido de juros de mora e das penalidades cabíveis, apenas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q20]]
+
 
 #### Restituição (arts. 165 a 169)
 
@@ -1747,6 +1813,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]]: restituição no ICMS da Bahia.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q13 (Específicos)
+> **Q13 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Art. 168 O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:"
+> **Como cobrou:** prazo/número — a certa diz: "da data em que tiver sido extinto o crédito tributário."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q13]]
 
 
 #### Outras modalidades (arts. 156, 170 a 172)
@@ -1864,6 +1936,16 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > [!info]- Ponte
 > - [[P1 - Direito Civil#- Prescrição e decadência;]]: os mesmos institutos no direito privado; o CTN tem prazos e termos próprios.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q3 (Específicos), Q7 (Específicos)
+> **Q3 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "2. Decadência (art. 173): 5 anos do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, ou da data em"
+> **Como cobrou:** prazo/número — a certa diz: "na própria data em que o Auditor Fiscal concluiu seus trabalhos."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q3]]
+> **Q7 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor."
+> **Como cobrou:** conceito — a certa diz: "prescricional foi interrompido com a confissão feita pelo contribuinte."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q7]]
+
 
 
 ### Exclusão do Crédito tributário
@@ -1957,6 +2039,12 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **Trecho usado:** "Natureza | exclusão do crédito referente a penalidades; abrange só infrações anteriores à vigência da lei"
 > **Como cobrou:** troca de termo — a certa é "(C) A isenção consiste em dispensa legal do pagamento do tributo devido, enquanto a anistia corresponde ao perdão legal de infrações, impedindo o lançamento das respectivas penalidades pecuniárias"; a "(A)" troca os conceitos e a "(E)" diz que a anistia "pode alcançar infrações futuras".
 > **Lastro:** PDF p. 23 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q70]]
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q5 (Específicos)
+> **Q5 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "3. Anistia: só infrações anteriores à lei (art. 180). Não vale para crimes e contravenções, nem para dolo, fraude ou simulação (vedação absoluta); nem, salvo"
+> **Como cobrou:** exceção — a certa diz: "ficarão fora do alcance da anistia as infrações descritas em I, II e III."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q5]]
 
 
 ### Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)
@@ -2679,7 +2767,7 @@ Quadro: as três instâncias do art. 2º e o que cada uma faz
 > - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: a dispensa de Rais do MEI (art. 108) é a versão da Resolução do que o §11 diz da declaração única.
 
 ### Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)
-- [ ] status [dom:: 1] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/12730?indice=1&materia=1978)
 
@@ -2817,6 +2905,12 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)]]: o art. 3º-B manda aplicar a LC (menos o Capítulo IV) a quem está fora do Simples por vedação ou por opção, e o rol de vedações é justamente o do §4º tratado nesse heading.
 > - [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]]: o art. 2º, §10 da Res. CGSN 140 ("fracionar não adianta") é a versão da Resolução do art. 3º, §19 da LC.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q31 (Específicos)
+> **Q31 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Receita bruta é o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados, o resultado nas operações"
+> **Como cobrou:** literalidade — a certa diz: "a receita bruta, para fins de definição e enquadramento de microempresa, será o produto da venda de bens e serviços nas operações de conta própria, …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q31]]
 
 ### Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -3025,7 +3119,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
@@ -3914,6 +4008,12 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]: o optante do Simples pode apurar e recolher IBS e CBS pelo regime regular (art. 41, §3º); o art. 22 da LC 123 trata do repasse do IBS recolhido no regime do Simples.
 > - [[P2 - Direito Tributário#Do Processo Administrativo Fiscal e Judicial do Simples (arts. 39 a 41 da LC nº 123/2006)]]: o CGIBS do art. 22, IV é o mesmo colegiado que julga o contencioso do Simples quando o tributo é IBS (art. 39, II).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q43 (Básicos)
+> **Q43 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "II - devidos a título de ICMS retido por substituição tributária, pelo contribuinte que se encontra na condição de substituto tributário."
+> **Como cobrou:** exceção — a certa diz: "continuará tendo o dever de pagar ICMS, pelas regras próprias deste imposto, caso importe mercadoria do exterior ou realize operação com determinados produtos, em que …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
 ### Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 3]

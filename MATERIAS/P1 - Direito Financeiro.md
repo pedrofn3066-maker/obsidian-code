@@ -394,7 +394,7 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 
 
 ### LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)
-- [ ] status [dom:: 2.7] [peso:: 2]
+- [ ] status [dom:: 2.7] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1468?indice=1&materia=4226)
 
 Art. 166. Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pelas duas Casas do Congresso Nacional, na forma do regimento comum.
@@ -415,6 +415,12 @@ Art. 165 (...)
 CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal e de investimento terão entre suas funções a de reduzir desigualdades inter-regionais, segundo critério populacional.</mark>
 
 *(A consonância dos planos e programas setoriais/regionais/nacionais é com o **PPA**, não com a LOA — ver mnemônico "SeReNa" na seção de PPA acima.)*
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q19 (Básicos)
+> **Q19 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "CF/88, Art. 165 §7º — os orçamentos fiscal e de investimento terão entre suas funções a de reduzir desigualdades inter-regionais, segundo critério populacional."
+> **Como cobrou:** conceito — a certa diz: "programação estabelece que os planos e programas nacionais, regionais e setoriais previstos na Constituição serão elaborados em consonância com o plano plurianual e, exceto pelo …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q19]]
 
 
 ## - Emendas

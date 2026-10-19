@@ -190,7 +190,7 @@ Onde: 
 | 0<n<1                  | O montante simples é maior do que o montante composto. |
 | n>1                    | O montante simples é menor do que o montante composto. |
 ## - Descontos Simples e Compostos (racional e comercial);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 **1.3 Descontos**
 
@@ -385,6 +385,12 @@ onde:
 - Em operações de desconto, use o desconto composto racional;
     
 - Em alguns problemas, é indicado trocar (1+i)(1+i) por X e resolver a equação do segundo grau para encontrar o valor da taxa de juros. 
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q35 (Gerais)
+> **Q35 (Gerais, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Desconto RACIONAL simples (por dentro)|Desconto COMERCIAL simples (por fora)|"
+> **Como cobrou:** cálculo — a certa diz: "R$ 4.400,00"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q35]]
 ## - Taxas Efetivas, Nominais e Equivalentes;
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -721,8 +727,14 @@ Veja a⚡**questão** **[#1896862](https://www.tecconcursos.com.br/questoes/189
 - A prestação do SAM é obtida pela média aritmética entre as prestações do SAC e do sistema francês (tabela price). 
 - PSAM=(PSAC+PSF)/2PSAM​=(PSAC​+PSF​)/2
 - Há autores que chamam o SAM de SACRE - Sistema de Amortização Crescente. 
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q31 (Gerais)
+> **Q31 (Gerais, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Pn=An+JnPn​=An​+Jn​, ou seja, em um mesmo período nn, temos que: prestação = amortização + juros"
+> **Como cobrou:** cálculo — a certa diz: "R$ 168.259,55"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q31]]
 ### Sistema de Amortização Constante (SAC)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
 
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/714?indice=1&materia=713)
 
@@ -759,6 +771,12 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 > **O padrão:** o exemplo resolvido acima é o molde das duas provas: São Vicente Q18 usa juros sobre o saldo inicial e Guarulhos Q18 pede a 3ª prestação, com o saldo já reduzido por duas amortizações.
 > **A armadilha:** em Guarulhos Q18 as alternativas erradas são prestações de outro mês: "(A) R$ 21.200,00." é a 4ª e "(D) R$ 22.000,00." é a 2ª; quem conta o período errado cai nelas (padrão de 1 prova, não confirmado).
 > **Como resolver:** como no exemplo acima: amortização = dívida / nº de prestações; o saldo devedor cai a cada amortização paga; os juros do mês incidem sobre esse saldo e a prestação soma amortização + juros (3ª prestação: 20.000 + 2% × 80.000 = 21.600).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q37 (Gerais)
+> **Q37 (Gerais, gab. E · oficial, definitivo)**
+> **Trecho usado:** "(Esaf) Um financiamento no valor de R$ 360.000,00 deve ser pago em 180 prestações mensais, pelo Sistema de Amortizações Constantes - SAC, a uma taxa"
+> **Como cobrou:** cálculo — a certa diz: "R$ 27.200,00"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q37]]
 
 ### Sistema de Amortização Francês (Price)
 - [ ] status [dom:: 0] [peso:: 3]

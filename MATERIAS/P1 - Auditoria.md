@@ -771,6 +771,12 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 > **Leitura a partir do próprio Bizu** (confira antes de usar em prova): o caminho do SUB (documento → razão) é o mesmo do **rastreamento** (integridade), e o do SUPER (razão → documento) é o do **vouching** (existência), definidos logo abaixo.
 > **Onde costuma escorregar:** inverter a direção (super partindo do documento) ou o grupo de contas (Passivo no teste de super). Foi o que aconteceu nas três questões seguidas de 24/09, em que o efeito saiu invertido.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q73 (Básicos)
+> **Q73 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Passo a passo: (1) veja se a conta é devedora (Ativo, Despesa) ou credora (Passivo, Receita); (2) devedora → teste principal é de superavaliação, razão"
+> **Como cobrou:** conceito — a certa diz: "II – V – IV – I – III."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q73]]
+
 ### Que teste vai com qual conta
 
 O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entram no teste de superavaliação enquanto as do **Passivo** entram no de subavaliação *(TEC, pp. 23 e 26–27)*.
@@ -1258,19 +1264,26 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 - O SPED **não é uma obrigação única**: é um **ecossistema** de escriturações e documentos fiscais eletrônicos que compartilham a mesma infraestrutura de recepção, validação, armazenamento e autenticação criada pelo Decreto 6.022/2007 acima.
 
-**Principais módulos** (fonte: Portal SPED — Receita Federal):
+**Principais módulos** (fonte: Portal SPED — Receita Federal). Dois grupos: **escriturações** (a empresa **conta**: livros) e **documentos fiscais eletrônicos** (a empresa **emite**: notas).
 
-| Módulo | Sigla | O que escritura |
+**1) Escriturações digitais (livros)**
+
+| Escrituração | Sigla | O que escritura |
 | --- | --- | --- |
 | Escrituração Contábil Digital | **ECD** | Livro Diário, Livro Razão e auxiliares, Balancetes/Balanços — substitui os livros contábeis em papel |
 | Escrituração Contábil Fiscal | **ECF** | Apuração do IRPJ e da CSLL; substituiu a antiga DIPJ |
 | Escrituração Fiscal Digital do ICMS/IPI | **EFD-ICMS/IPI** | Livros fiscais de ICMS e IPI (entradas, saídas, apuração, inventário, CIAP, produção e estoque) |
-| EFD-Contribuições | — | Apuração do PIS/PASEP e da COFINS |
-| EFD-Reinf | — | Retenções na fonte e outras informações fiscais não previstas no eSocial |
-| Nota Fiscal Eletrônica | **NF-e** (modelo 55) | Documenta operações com mercadorias, com validade jurídica garantida por assinatura digital e autorização de uso |
-| Conhecimento de Transporte Eletrônico | **CT-e** | Documenta a prestação de serviço de transporte |
+| Escrituração Fiscal Digital das Contribuições | **EFD-Contribuições** | Apuração do PIS/PASEP e da COFINS |
+| Escrituração Fiscal Digital de Retenções e Outras Informações Fiscais | **EFD-Reinf** | Retenções na fonte e outras informações fiscais não previstas no eSocial |
+
+**2) Documentos fiscais eletrônicos (DF-e)** — documentam a operação; quem os lança nos livros é a EFD.
+
+| Documento | Sigla | O que documenta |
+| --- | --- | --- |
+| Nota Fiscal Eletrônica | **NF-e** (modelo 55) | Operações com mercadorias, com validade jurídica garantida por assinatura digital e autorização de uso |
+| Nota Fiscal de Consumidor Eletrônica | **NFC-e** (modelo 65) | Venda ao consumidor final no varejo; substitui o cupom fiscal |
+| Conhecimento de Transporte Eletrônico | **CT-e** | Prestação de serviço de transporte |
 | Manifesto Eletrônico de Documentos Fiscais | **MDF-e** | Vincula os documentos fiscais transportados em um mesmo veículo |
-| Nota Fiscal de Consumidor Eletrônica | **NFC-e** (modelo 65) | Substitui o cupom fiscal no varejo |
 
 > [!tip]- Lupa: mapa visual (livros × notas)
 > ![[SPED - mapa visual (Gemini).jpg|600]]
@@ -1279,10 +1292,19 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > - **Notas = a empresa EMITE**: NF-e (55), NFC-e (65), CT-e, MDF-e.
 > - ⚠️ A imagem escreve "NFC-e modelo" sem o número; o **modelo 65** está na tabela acima, e a NF-e é a **55**.
 > - **NFS-e** (nota de serviço, imposto municipal) não é módulo do SPED e não está no mapa; não confundir.
-> - Fonte: imagem gerada no Gemini como mnemônico, sem lastro próprio. Os fatos foram conferidos contra a tabela acima e o Decreto 6.022/2007.
+> - Fonte: imagem gerada no Gemini como mnemônico, sem lastro próprio. Os fatos foram conferidos contra as tabelas acima e o Decreto 6.022/2007.
+
+> [!question]- Lupa: SPED × Ajuste SINIEF × Guia Prático — são sistemas diferentes?
+> **Não: é um sistema só, em camadas.**
+> 1. **Decreto 6.022/2007** cria o **SPED**: a infraestrutura comum (recepção, validação, armazenamento e autenticação). Não manda escriturar nada em particular.
+> 2. **Ajuste SINIEF 02/2009** institui e regula a **EFD-ICMS/IPI**, um módulo dentro do SPED: quem é obrigado, prazos, conteúdo e retificação.
+> 3. **Guia Prático da EFD-ICMS/IPI** (Ato COTEPE) dá o leiaute: blocos e registros do arquivo.
+>
+> Cada módulo segue o mesmo padrão, com norma própria (NF-e: Ajuste SINIEF 07/2005; ECD e ECF: Instruções Normativas da RFB). Por isso a seção 2 se chama "EFD": o Ajuste só trata desse módulo.
+> *Esquema didático derivado das pontes desta nota (sem fato novo).*
 
 > [!info]- Ponte
-> - O Decreto 6.022/2007, logo acima, é a **norma-mãe**: cria o SPED como sistema único; cada módulo desta tabela tem sua **própria norma regulamentadora** (Convênios/Ajustes SINIEF, Instruções Normativas da RFB).
+> - O Decreto 6.022/2007, logo acima, é a **norma-mãe**: cria o SPED como sistema único; cada módulo destas tabelas tem sua **própria norma regulamentadora** (Convênios/Ajustes SINIEF, Instruções Normativas da RFB).
 > - **ECD e ECF** são detalhados em [[P1 - Auditoria#4. ECD e ECF (outros módulos do SPED)|ECD e ECF]], adiante nesta nota.
 > - **EFD-ICMS/IPI** é detalhada no Ajuste SINIEF 02/2009 e no Guia Prático, logo abaixo; a **NF-e**, no Ajuste SINIEF 07/2005.
 > - Estes são os módulos "estaduais/federais" cobrados também em Legislação Tributária Estadual, mas o conteúdo mora aqui — ver [[MOC - Legislação Tributária Estadual]].
@@ -1482,7 +1504,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P2 - Legislação Tributária Estadual (BA)#Escrituração fiscal digital, SPED e arquivos eletrônicos]]: o heading de LTE está vazio (`dom 0`); o conteúdo da EFD mora aqui em Auditoria, como indica o MOC.
 
 #### 2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O **Guia Prático da EFD-ICMS/IPI** é o ato infralegal (aprovado por **Ato COTEPE**, na forma da cl. 8ª do Ajuste SINIEF 02/2009 acima) que detalha o **leiaute** do arquivo digital: a divisão em **blocos**, cada um com registro de **abertura**, registros de **dados** e registro de **encerramento**.
 
@@ -1509,6 +1531,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - O escalonamento do **Bloco K** por faturamento e CNAE já está detalhado acima, no Ajuste SINIEF 02/2009.
 > - Os Registros **K200 e K280** (saldos de estoque) e o **Bloco H** citados no escalonamento correspondem, respectivamente, aos blocos **K** e **H** desta tabela.
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Conceitos de SPED e seus Módulos]] — a EFD-ICMS/IPI é um dos módulos do SPED; este Guia Prático é o detalhamento técnico dela.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q80 (Básicos)
+> **Q80 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "C | Documentos fiscais I — mercadorias (ICMS/IPI): notas fiscais de entrada e saída — bloco mais volumoso (registros C100/C170: cabeçalho e itens da NF-e)"
+> **Como cobrou:** conceito — a certa diz: "II e III."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q80]]
 
 ### 3. AJUSTE SINIEF Nº 07/2005 — NF-e
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

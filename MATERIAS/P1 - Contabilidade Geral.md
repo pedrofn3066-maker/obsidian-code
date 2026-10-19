@@ -170,7 +170,7 @@ Nível P1: saber o que a DMPL mostra e **o que muda o saldo total do PL**.
 - **Constituir reserva de lucros não altera o total do PL** (só move de conta); **constituir reserva de capital altera**. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total.
 
 ### DRA
-- [ ] status [dom:: 1] [peso:: 2.4]
+- [ ] status [dom:: 1] [peso:: 2.4] [prova:: 1]
 
 Nível P1: **resultado abrangente = lucro líquido + outros resultados abrangentes (ORA)**, e saber o que é ORA.
 
@@ -197,6 +197,12 @@ ORA que a banca cita (todos vão para o PL, em Ajustes de Avaliação Patrimonia
 
 ⚠️ DRE e DRA são apresentadas **separadamente**. A DRA pode estar contida na DMPL, mas apresentá-la **somente** na DMPL é vedado.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q68 (Básicos)
+> **Q68 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Exemplo: PL inicial 1.000; lucro líquido 200; ORA de hedge de fluxo de caixa +50; dividendos pagos 80; aumento de capital com recursos dos sócios"
+> **Como cobrou:** cálculo — a certa diz: "990.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
+
 
 ## Ativo, passivo e patrimônio líquido
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -215,7 +221,7 @@ Nível P1: definição e classificação dos três elementos; circulante × não
 
 
 ### Dividendos
-- [ ] status [dom:: 4] [peso:: 1.2] [prova:: 2]
+- [ ] status [dom:: 4] [peso:: 1.2] [prova:: 3]
 
 Nível P1: calcular o dividendo obrigatório e saber como cada tipo de distribuição mexe no PL.
 
@@ -242,6 +248,12 @@ Como cada coisa mexe no PL:
 - **Dividendos recebidos** de investida: pelo **MEP**, reduzem o saldo do investimento (`D Dividendos a Receber / C Investimentos`) e não são receita; pelo **método de custo**, são receita. Ver [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|MEP]].
 
 <mark style="background:#fff88f">Lacuna:</mark> o título da seção na Avançada inclui **juros sobre capital próprio**, mas ela só trata de dividendos. Hoje o cofre só diz que o JCP é tratado como dividendo e **não entra na DRE** (seção da DRE, na Avançada). Limite, retenção e efeito tributário do JCP ficaram sem nota e dependem de fonte oficial antes de entrarem.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64 (Básicos)
+> **Q64 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Conta que a banca cobra: dividendo obrigatório = percentual × lucro líquido ajustado, e a base desconta a reserva legal e as outras reservas constituídas"
+> **Como cobrou:** cálculo — a certa diz: "distribuído como Dividendos Mínimos Obrigatórios foi R$ 70.500."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q64]]
 
 
 ## Estoques e custo das mercadorias vendidas

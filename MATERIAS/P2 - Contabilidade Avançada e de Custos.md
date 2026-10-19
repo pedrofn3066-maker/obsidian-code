@@ -308,7 +308,7 @@ A distinção **insubsistência × superveniência** existe no guia como figura,
 
 
 ### - Ajuste a Valor Presente (CPC 12); e
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-09-14
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações</mark> — o fluxo pode ser de entrada ou de saída.
 
@@ -384,6 +384,16 @@ Compra em 01/12, balanço em 31/12 → 1 mês de juros já incorrido sobre o sal
 
 <mark style="background:#fff88f">Resultado: Estoques (Ativo Circulante) R$ 2.520.000 · Fornecedores (Passivo Não Circulante) R$ 2.641.140.</mark>
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Básicos), Q57 (Específicos)
+> **Q63 (Básicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "D Clientes Longo Prazo (ANC) 100.000C Receita Financeira a Apropriar / AVP (10.000) — retificadora de ClientesC Vendas 90.000 | D Estoques 90.000C Fornecedores (PNC)"
+> **Como cobrou:** cálculo — a certa diz: "Receita de vendas no valor de R$ 850.000 e Custo dos produtos vendidos no valor de R$ 320.000, na data da venda."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q63]]
+> **Q57 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "AVP de venda a longo prazo reduz a receita bruta de vendas na DRE."
+> **Como cobrou:** cálculo — a certa diz: "R$ 10.800.000 e receita financeira no valor de R$ 105.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q57]]
+
 ### - Mensuração a Valor Justo (CPC 46)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-14
 
@@ -418,7 +428,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 0] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 3] ✅ 2026-09-14
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -458,6 +468,12 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 > **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]]
 
 Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64 (Específicos)
+> **Q64 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Mudança de estimativa contábil | Prospectiva |"
+> **Como cobrou:** rol/lista fechada — a certa diz: "I, II, III e IV."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q64]]
 
 ### - Receita com Contrato com Cliente (CPC 47)
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -697,7 +713,7 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
 **Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
 #### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 Sequência que evita comparar grandezas incompatíveis:
 1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
@@ -734,8 +750,14 @@ Sequência que evita comparar grandezas incompatíveis:
 
 **Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#Reavaliação|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q62 (Básicos)
+> **Q62 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "3. Comparação → contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e"
+> **Como cobrou:** cálculo — a certa diz: "reverteu a perda por impairment no valor de R$ 80.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q62]]
+
 ### - Instrumentos Financeiros (CPC 48);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 Três categorias, e o que muda entre elas é **onde a variação do valor justo vai parar**:
 
@@ -759,6 +781,12 @@ Exemplo do guia — título de $400 rendendo 5% ao mês, valor justo de $435 no 
 - **Custo amortizado:** permanece em $420. DRE só com os $20.
 
 ⚠️ Só a primeira categoria leva a variação de valor justo ao resultado. Mandar variação de VJORA para a DRE é a armadilha clássica da FCC.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q51 (Específicos)
+> **Q51 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Valor justo por meio de ORA | manter para fluxo de caixa ou vender | valor justo | PL — Ajuste de Avaliação Patrimonial |"
+> **Como cobrou:** cálculo — a certa diz: "100.000 positivos, 110.000 positivos e 80.000 positivos."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
 
 ### - Imobilizado (CPC 27);
 - [ ] status [dom:: 0] [peso:: 3]
@@ -922,7 +950,7 @@ Prazos fiscais, aplicáveis **só quando a questão omitir a vida útil contábi
 ## - Fornecedores;
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Empréstimos; 
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-21
+- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-21
 
 **1) Valor de Captação Líquido (VCL)**
 = <mark style="background:#fff88f">Vlr. Empréstimo - Custo de Transação</mark>  
@@ -941,6 +969,12 @@ Prazos fiscais, aplicáveis **só quando a questão omitir a vida útil contábi
 A entidade só deve reconhecer um passivo de empréstimo quando do recebimento dos recursos. No caso de liberações parciais, como é o da questão, o reconhecimento deve ser feito à medida do recebimento de cada uma das parcelas. Veja o que diz o **Manual Prático de Contabilidade Societária**¹ (grifamos):
 
 > "O passivo deve ser contabilizado quando do recebimento dos recursos pela empresa, o que, na maioria das vezes, coincide com a data do contrato. **No caso dos contratos com liberação do total em diversas parcelas, o registro do passivo correspondente deve ser feito à medida do recebimento das parcelas, ou seja, não se deve reconhecer um passivo cuja contrapartida ainda não se tenha recebido**. Pode-se, todavia, controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados. Essa informação é útil para ser divulgada em notas explicativas."
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Específicos)
+> **Q66 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "= VCL x Taxa Efetiva"
+> **Como cobrou:** cálculo — a certa diz: "apresentou, no Balanço Patrimonial de 31/12/2025, um passivo de R$ 9.522.353,73."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q66]]
 
 
 
@@ -1406,6 +1440,12 @@ Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenç
 > Art. 195-A. A assembléia geral poderá, por proposta dos órgãos de administração, destinar para a reserva de incentivos fiscais a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, que poderá ser <mark style="background:#fff88f">excluída da base de cálculo do dividendo obrigatório</mark> (inciso I do caput do art. 202 desta Lei). (Incluído pela Lei nº 11.638,de 2007)
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4729?indice=1&materia=4726)
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q75 (Básicos)
+> **Q75 (Básicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Art. 195-A. A assembléia geral poderá, por proposta dos órgãos de administração, destinar para a reserva de incentivos fiscais a parcela do lucro líquido decorrente"
+> **Como cobrou:** conceito — a certa diz: "A subvenção governamental deve ser reconhecida como receita no resultado ao longo do período e confrontada com as despesas que pretende compensar, observado o regime …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q75]]
     
 ### - Reservas de Capital
 - [ ] status [dom:: 0] [peso:: 3]
@@ -1615,6 +1655,12 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 > **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente; a certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz), e o item errado troca o que se faz com o passivo contingente. (padrão de 1 prova, não confirmado)
 > **A armadilha:** item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." — troca "divulgar" por "reconhecer" e põe "todo" e "valor máximo" onde a regra depende da probabilidade.
 > **Como resolver:** use a tabela de probabilidade da nota: só o provável tem registro contábil; o possível não se registra e é divulgado em notas explicativas; o remoto nem isso. Passivo contingente possível nunca entra no balanço.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q69 (Básicos)
+> **Q69 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas"
+> **Como cobrou:** cálculo — a certa diz: "490.000 negativos e 1.790.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q69]]
 
 #### Lançamentos
 
@@ -1916,7 +1962,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 
 
 ### Ágio de controlada no exterior — conversão cambial
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, não da investidora — por isso é expresso na **moeda funcional** de lá, não em Reais.
 
@@ -1925,6 +1971,12 @@ Na conversão para o Balanço Patrimonial consolidado, usa-se a **taxa de câmbi
 ⚠️ **Pegadinha FCC:** a variação cambial resultante da conversão do ágio **não vai para a DRE** — é ganho/perda teórico, sem entrada de caixa. Vai para **Outros Resultados Abrangentes (ORA)**, dentro do PL, na conta *Ajuste Acumulado de Conversão*.
 
 Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial → ORA/PL, nunca DRE.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q53 (Específicos)
+> **Q53 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial →"
+> **Como cobrou:** conceito — a certa diz: "o ágio por expectativa de rentabilidade futura (goodwill) originado da aquisição de entidade no exterior deve ser tratado como ativo da entidade no exterior. Assim, …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q53]]
 
 ### 5. Resultado da Equivalência Patrimonial (REP)
 - [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-27
@@ -2013,7 +2065,7 @@ O CPC 15 é **Aplicável** às operações ou a outros eventos que **atendam à 
     - **Sem a transferência de nenhuma contraprestação,** inclusive por meio de acordos puramente **contratuais.**
 
 ### 4. Método de Aquisição
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 A entidade deve **contabilizar cada combinação de negócios** pela aplicação do **Método de Aquisição.** A Aplicação do método **Exige:**
 
@@ -2114,6 +2166,12 @@ Goodwill=Valor Pago−Valor Justo x (% Participaca~o)Goodwill=Valor Pago−Valor
 **4.3. Combinação de Negócios Realizada em Estágios**
 
 Em combinação de negócios realizada em estágios, o adquirente deve **mensurar novamente sua participação anterior** na adquirida **pelo valor justo** na data da aquisição e deve **reconhecer no resultado** do período **o ganho ou a perda** resultante, se houver, **ou em outros resultantes abrangentes,** conforme apropriado.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q54 (Específicos)
+> **Q54 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "Em cada combinação de negócios, o adquirente deve mensurar, na data da aquisição, os Componentes da Participação de Não controladores na adquirida que representem nessa"
+> **Como cobrou:** cálculo — a certa diz: "15.000.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q54]]
 
 ### 5. Aquisição Reversa
 - [ ] status [dom:: 0] [peso:: 3]
@@ -2910,6 +2968,16 @@ FC = FCO + FCI + FCF
 | Dividendos/JCP pagos | Financiamento | Operacionais |
 | Dividendos/JCP recebidos | Operacionais | Investimento |
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q60 (Específicos), Q61 (Específicos)
+> **Q60 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "Dividendos/JCP pagos | Financiamento | Operacionais |"
+> **Como cobrou:** cálculo — a certa diz: "46.000 (positivo)."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q60]]
+> **Q61 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "(±) recebimento/pagamento na compra e venda de imobilizado, intangível e outros ativos de longo prazo"
+> **Como cobrou:** cálculo — a certa diz: "113.000 (negativo)."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q61]]
+
 ### Método direto × indireto
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">O **resultado final é sempre o mesmo**</mark> — só o **FCO** muda de apresentação entre os dois métodos.
@@ -2960,7 +3028,7 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 ## - Partes Relacionadas (CPC 05);
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Subvenções (CPC 07);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
 
@@ -2989,9 +3057,15 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 
 ![[Captura de Tela 2026-08-30 às 11.29.49.png|472]]
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Específicos)
+> **Q63 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Condicionada | Enquanto os requisitos não são atendidos, a contrapartida vai para Receita Diferida no passivo |"
+> **Como cobrou:** rol/lista fechada — a certa diz: "II, III e IV."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q63]]
+
 
 ## - Estoques (CPC 16)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 **Conceito.** Estoques são ativos mantidos para **venda** no curso normal (acabados), **em produção** para venda, ou **insumos** a serem consumidos ou transformados (matéria-prima).
 
@@ -3055,6 +3129,12 @@ O CPC 16 admite exceções quando o *armazenamento for uma etapa necessária do 
 
 Um exemplo ocorre quando materiais adquiridos para revenda são utilizados na construção ou ampliação de ativos da própria empresa. Imagine uma loja de materiais de construção que possua em estoque: tijolos, cimento, areia e outros materiais destinados à venda. Se esses materiais forem utilizados para ampliar o prédio da própria empresa, eles deixam de ser estoques e passam a compor o valor do ativo imobilizado construído.
 <mark style="background:rgba(240, 200, 0, 0.2)">Nessa situação, o reconhecimento como despesa ocorrerá gradualmente ao longo da vida útil do ativo, por meio dos mecanismos normais de apropriação contábil, como a depreciação.</mark>
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Básicos)
+> **Q66 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "(+) preço de compra · (+) imposto de importação e outros tributos não recuperáveis · (+) fretes, seguros e manuseio · (+) outros custos diretamente"
+> **Como cobrou:** cálculo — a certa diz: "2.192.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q66]]
 
 ## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
 - [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-15
@@ -3335,7 +3415,7 @@ Conforme o exemplo do autor Eliseu Martins: “_o que não é controlável pelo 
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1804?indice=1&materia=1952)
         
 ### Equivalente de Produção. Custo por Ordem e por Processo.
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-16
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-16
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1955?indice=1&materia=1952)
 
 --**CERTO**:  Aqui estamos diante da definição usada por Elisei Martins: _**Critério da Proporcionalidade do Custo Total**_: "A empresa verifica quanto foi incorrido em cada período como parte do custo total previsto para o contrato, apropriando também a mesma porcentagem da receita total."
@@ -3378,6 +3458,12 @@ Os R$ 19.600,00 são distribuídos entre tudo o que está em amarelo e em azul.
 ![[Pasted image 20260916204327.png]]
 
 Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600,00 são distribuídos só entre o que está em azul.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q65 (Específicos)
+> **Q65 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Dessa forma, sabendo que: Custo de conversão ou de transformação = MOD + CIF (Custos indiretos de fabricação). Podemos fazer as seguintes observações:"
+> **Como cobrou:** cálculo — a certa diz: "118.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q65]]
  
 ### Departamentalização
 - [ ] status [dom:: 0] [peso:: 3]

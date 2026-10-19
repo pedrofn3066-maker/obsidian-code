@@ -96,7 +96,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 
 ## -  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-12
 
  **ILM (Information Lifecycle Management)**, ou **Gestão do Ciclo de Vida da Informação**, é um conjunto de políticas, processos e tecnologias usados para gerenciar as informações (dados) ao longo de todo o seu ciclo de vida – desde a criação até a destruição. O ILM busca garantir que os dados sejam armazenados, acessados e descartados de forma eficiente, segura e em conformidade com regulamentos e políticas organizacionais.
 
@@ -168,6 +168,16 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 | **Processamento**      | <font color="#de7802">Quantidade de correção de erros e rotulagem antes da distribuição</font>. |
 | **Custo de aquisição** | Custo de aquisição e verificação dos dados em sua forma original.                               |
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q72 (Específicos), Q76 (Específicos)
+> **Q72 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "Anonimização | Remoção ou substituição de informações identificáveis para proteger a privacidade. | Usar ao trabalhar com dados sensíveis para cumprir regulamentos de privacidade. |"
+> **Como cobrou:** conceito — a certa diz: "Definir prazo de retenção alinhado à legislação tributária e, ao final, aplicar anonimização irreversível aos identificadores pessoais, preservando apenas dados anonimizados para análises estatísticas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q72]]
+> **Q76 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Remoção de Outliers | Identificação e eliminação de valores anômalos que distorcem a análise. | Usar quando outliers prejudicam a precisão do modelo ou análise."
+> **Como cobrou:** conceito — a certa diz: "padronizar formatos mediante expressões regulares para unificar CNPJ, valores monetários e datas em padrões consistentes, tratamento de dados faltantes através de análise contextual para decidir …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
+
 ##  4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-21
 
@@ -183,6 +193,12 @@ Veja os erros das outras opções:
 <mark style="background:#fff88f">Governança colegiada</mark>: composta por membros de **várias áreas distintas**, internas e externas à organização, que definem o processo de organização e gerenciamento de dados. Há definição de **diretrizes gerais**, e cada setor cuida das suas particularidades a partir do contexto geral.
 
 Caso da questão: representantes da Coordenadoria de Fiscalização, da Subsecretaria de Arrecadação e da Diretoria de Tecnologia da Informação → governança colegiada.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q80 (Específicos)
+> **Q80 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Governança colegiada: composta por membros de várias áreas distintas, internas e externas à organização, que definem o processo de organização e gerenciamento de dados. Há"
+> **Como cobrou:** conceito — a certa diz: "colegiada, pois as decisões são tomadas por um comitê com representantes de múltiplas áreas através de consenso e participação coletiva nas definições."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q80]]
 
 #### Gestor de Dados (Data Steward)
 
@@ -316,7 +332,7 @@ As quatro primeiras fases compõem o pré-processamento.
 
 
 ## CRISP-DM: as seis fases
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 O **CRISP-DM** é um modelo de referência para projetos de mineração de dados. O ciclo é <mark style="background:#fff88f">iterativo</mark>: o resultado de uma fase pode exigir voltar às anteriores. O trabalho não se resume a escolher um algoritmo: envolve entender o problema, coletar e entender os dados, preparar, modelar, avaliar e implantar (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 1-2).
 
@@ -345,6 +361,12 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] — o KDD também tem seis fases, mas começa na seleção de dados e termina no relatório; o CRISP-DM começa no negócio e termina na implantação.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q74 (Específicos)
+> **Q74 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "O passo a passo: (1) Qual é o objetivo do negócio? Business Understanding. (2) Que dados existem e com que qualidade? Data Understanding. (3) Como"
+> **Como cobrou:** conceito — a certa diz: "Business Understanding."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q74]]
 
 ## XML
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
@@ -464,7 +486,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
@@ -494,6 +516,12 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — a base de IA, com cadernos marcados como erro em 06/09, 11/09, 19/09 e 02/10.
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o tema vizinho: outliers e anomalias.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q79 (Específicos)
+> **Q79 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "Não supervisionado | Busca estruturas e agrupamentos sem rótulos prévios. |"
+> **Como cobrou:** conceito — a certa diz: "K-means clustering, pois agrupa empresas por similaridade sem necessidade de rótulos prévios, identificando padrões naturais nos dados declarados pelos contribuintes."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
 - [ ] status [dom:: 0] [peso:: 3]
@@ -686,6 +714,12 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 - A imparcialidade em auditoria exige **julgamento humano crítico**, sobretudo em contextos sensíveis como políticas sociais.
 
 O erro veio de tomar o enunciado por genérico demais e supor que a banca o aceitaria. O item é categórico ("não reproduzem").
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q78 (Específicos)
+> **Q78 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Viés (Algorithmic Bias): o sistema reflete, reproduz ou amplifica preconceitos históricos ou sociais, tratando indivíduos de forma injusta com base em características inerentes a eles."
+> **Como cobrou:** conceito — a certa diz: "Viés algorítmico, pois o modelo reproduz desproporções presentes nos dados de treinamento, gerando discriminação sistemática contra determinados grupos sem justificativa técnica objetiva."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q78]]
 
 #### Agentes de IA
 

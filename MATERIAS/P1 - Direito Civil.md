@@ -86,7 +86,7 @@ No silêncio da lei, é de 45 dias a Vacatio Legis, **mas nada impede que a lei
 - **Contagem**: inclui-se o dia do começo (dia da publicação) e também o último dia do prazo, entrando a lei em vigor no dia subsequente à sua consumação integral, ainda que este seja domingo ou feriado (art. 8°, §1°, LC n° 95/98, alterado pela LC n° 107/01).
 
 ### 1.2. EFICÁCIA DA LEI
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Regra:** a lei é permanente (eficácia contínua).
 - **Princípio da Continuidade -** conceito do art. 2º da LINDB
@@ -127,6 +127,12 @@ Para ajudar a entender... vamos de exemplo!
 |**Fique de 👀na diferença!**<br><br>**Repristinação x** **Efeito Repristinatório**<br><br>- Na repristinação há **03 leis**: a **Lei A** é revogada pela **Lei B**, daí a **Lei C** revoga a **Lei B** e, expressamente, restaura a **Lei A**.<br>- No efeito repristinatório há **02 leis** e **01 decisão judicial**: Imagine novamente a **Lei A**, em seguida vem a **Lei B** e a revoga. No entanto, imagine que o STF decida que a **Lei B** é Inconstitucional (é como se nunca tivesse sido elaborada), nesse caso a **Lei A** é restaurada, porque é como se nunca tivesse sido revogada.|
 
 - **Obrigatoriedade da Lei -** _**Art. 3°, LINDB**. Ninguém se escusa de cumprir a lei, alegando que não a conhece._
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q11 (Básicos)
+> **Q11 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Contudo, grave isso: Nosso ordenamento NÃO admite a repristinação tácita! No caso acima, a simples revogação da Lei B não restaura automaticamente a Lei A."
+> **Como cobrou:** literalidade — a certa diz: "Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q11]]
 
 ### 1.3. ANTINOMIA E CONFLITO DE NORMAS**
 - [ ] status [dom:: 0] [peso:: 2]

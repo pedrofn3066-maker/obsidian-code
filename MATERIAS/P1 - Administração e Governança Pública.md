@@ -314,13 +314,19 @@ Resposta correta: A **) estratégico**.
 ## - Transparência e _Accountability;_ 
 - [x] status [dom:: 0] [peso:: 2] ✅ 2026-09-10
 ## - Lei de Acesso à Informação (Lei n° 12.527/2011);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 _Art. 10. Qualquer interessado poderá apresentar pedido de acesso a informações aos órgãos e entidades referidos no art. 1º desta Lei, **por qualquer meio legítimo**, **devendo o pedido conter a identificação do requerente** e a **especificação da informação requerida**._
 - #acao/pesquisar 
 _Art. 16. **Não** serão atendidos pedidos de acesso à informação:_
 _[...]_
 III - que exijam **trabalhos adicionais de análise, interpretação ou consolidação de dados e informações**, ou serviço de produção ou tratamento de dados que não seja de competência do órgão ou entidade.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q82 (Gerais)
+> **Q82 (Gerais, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Art. 10. Qualquer interessado poderá apresentar pedido de acesso a informações aos órgãos e entidades referidos no art. 1º desta Lei, por qualquer meio legítimo,"
+> **Como cobrou:** literalidade — a certa diz: "a decisão não encontra amparo na LAI no que tange à negativa fundada no fato de se tratar de documento produzido por terceiros, eis que …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q82]]
 
 
 ## - Governo eletrônico;
