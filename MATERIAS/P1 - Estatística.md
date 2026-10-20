@@ -71,6 +71,103 @@ Vale notar duas outras importantes relações:
 **Média = (5 + 6 + 6 + 7 + 7 + 8 + 8 + 9 + 9 + 10)/10 = 7,5**
 **DAM = |5-7,5| + |6-7,5|+ |6-7,5|+ |7-7,5|+ |7-7,5|+ |8-7,5|+ |8-7,5|+ |9-7,5| + |9-7,5| + |10-7,5| / 10 = 0,5 + 1,5 + 1,5 + 0,5 + 0,5 + 0,5 + 0,5 + 1,5 + 2,5 / 10 = 1,3**
 
+## Conceitos iniciais, variáveis e séries
+
+> [!tip]- Bizu do Guruja: população, amostra, amostragem e censo
+> - **População:** é tudo. **Amostra:** parte da população. **Amostragem:** análise da amostra para saber o comportamento da população. **Censo:** considera todos os elementos da população.
+> - ⚠️ Amostra não é amostragem. (Ponte: a distinção estatística × parâmetro, no início do Bloco A, é o mesmo par população × amostra.)
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: variáveis estatísticas
+> - **Quantitativa** (tem valor numérico): **discreta** (há saltos entre os valores, em geral inteiros; ex.: idades) ou **contínua** (sem saltos, infinitos valores; ex.: temperaturas).
+> - **Qualitativa** (sem valor numérico): **ordinal** (há ordem ou hierarquia; ex.: patentes militares) ou **nominal** (sem ordem).
+> - O bizu avisa que as bancas gostam de cobrar a diferença entre discreta e contínua.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: séries estatísticas
+> - **Série simples** (só um fator varia): **temporal** (varia o tempo), **geográfica** (varia o local) ou **específica** (varia o fato).
+> - **Série mista:** vários fatores variam ao mesmo tempo.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+## Distribuição de frequências
+
+> [!tip]- Bizu do Guruja: tipos de frequência
+> - **Absoluta:** contagem de quantas vezes a variável assume o valor.
+> - **Relativa:** proporção (percentual): frequência absoluta ÷ tamanho total do conjunto.
+> - **Acumulada:** proporção de vezes que a variável assume valor **igual ou menor** que o de referência; soma-se em ordem crescente ou decrescente.
+> - **Densidade de frequência:** compara classes de amplitudes diferentes: `DF = FRc / Hc` (FRc = frequência da classe; Hc = amplitude da classe).
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: ramos e folhas e intervalo `⊢`
+> - **Diagrama de ramos e folhas:** o número da esquerda é a dezena (o "ramo") e os da direita são as unidades (as "folhas").
+>
+> | Representação | Números |
+> | --- | --- |
+> | 1 \| 0 1 2 | 10, 11, 12 |
+> | 1 \| 5 6 7 | 15, 16, 17 |
+> | 2 \| 0 1 2 | 20, 21, 22 |
+> | 2 \| 5 6 7 | 25, 26, 27 |
+> | 3 \| 0 1 2 | 30, 31, 32 |
+> | 3 \| 5 6 7 | 35, 36, 37 |
+>
+> - **Intervalo de classe com `⊢`:** fechado à esquerda e aberto à direita (inclui o limite inferior e exclui o superior). Ex.: 154 ≤ x < 158 inclui o 154 e deixa o 158 de fora. O bizu diz que a distribuição de frequências "precisa estar no sangue".
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: gráfico de barras × histograma (já cobrado)
+> - **Barras:** dados discretos ou categóricos; cada barra é uma categoria e a altura é a frequência. Serve para comparar quantidades entre categorias.
+> - **Histograma:** dados contínuos; as barras são intervalos (classes) e a altura é a frequência naquele intervalo. Serve para ver a forma da distribuição e os picos.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+## Medidas de Posição
+
+> [!tip]- Bizu do Guruja: tendência central × separatrizes
+> - **Tendência central:** buscam o centro ou valor típico: médias, mediana e moda.
+> - **Separatrizes:** separam a série em partes com a mesma quantidade de elementos: mediana, quartis, decis e percentis.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: média aritmética e suas propriedades
+> Acostume-se com a notação de somatório. Propriedades:
+> 1. Somar ou subtrair `a` de todos os valores soma ou subtrai `a` da média.
+> 2. Multiplicar ou dividir todos os valores por `a` multiplica ou divide a média por `a`.
+> 3. A soma algébrica dos desvios em relação à média é nula.
+> 4. A soma dos quadrados dos desvios em relação a `a` é **mínima** quando `a` é a média aritmética. (Ponte: é a regra que o início do Bloco A já aplica, com a soma dos desvios absolutos mínima na mediana.)
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: ponderada e dados agrupados
+> - **Ponderada:** soma do produto de cada valor pelo seu peso, dividida pela soma dos pesos.
+> - **Dados agrupados (variável contínua em classes):** usa-se o **ponto médio** da classe (média dos extremos; da classe 1 a 3, o ponto médio é 2). O cálculo fica parecido com o da ponderada, dividindo pela soma das frequências.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: desigualdade das médias
+> A média aritmética ≥ a geométrica ≥ a harmônica. Bizu: elas seguem a **ordem alfabética** (A, G, H). O bizu diz que isso foi cobrado em provas recentes de alto nível: a banca dá o valor de uma das médias e pede para avaliar outra, e muitas vezes nem precisa calcular.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!warning]- Pendente: fórmulas em imagem (bizu ESTAT.3749.107576)
+> Não vieram na captura as fórmulas da média aritmética, ponderada, para dados agrupados, geométrica e harmônica, e as de **Czuber** e **King** (a moda de Pearson e a bruta vieram em texto). Gerar o PDF do bizu #20 (favorito 📄) e transcrever.
+
+### Moda
+
+> [!tip]- Bizu do Guruja: definição e cuidados
+> - **Moda** é o valor de maior frequência. Cuidado: a moda é o valor mais observado, **não** a quantidade de vezes que ele aparece.
+> - Dica do bizu: ponha os números em ordem crescente antes de contar.
+> - Diferente da média, a moda pode **não existir** ou existir **mais de uma** (multimodal): não vale existência nem unicidade.
+> - Dados não agrupados: o valor que mais aparece. Ex. (do bizu): {2, 4, 4, 6, 6, 6, 8, 10} → moda 6.
+> - Dados agrupados em intervalos discretos: a moda é o intervalo de maior frequência (no exemplo do bizu, 30–40, com 12); a moda é o ponto médio desse intervalo.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: moda em classes (bruta, Pearson, Czuber, King)
+> - **Moda bruta:** `Mo = (Li + Ls) / 2` (Li e Ls = limites inferior e superior da classe modal).
+> - **Pearson:** `Mo = 3·Md − 2·Me` (Md = mediana; Me = média). O bizu diz que é "pouco explorada nas provas".
+> - **Czuber:** o método **mais utilizado**. Usa `li` (limite inferior da classe modal), `Δ1` (frequência da modal menos a da anterior), `Δ2` (frequência da modal menos a da posterior) e `h` (amplitude da classe). Fórmula pendente (imagem).
+> - **King:** "historicamente menos cobrado". Usa `li`, a frequência posterior, a anterior e `h`. Fórmula pendente (imagem).
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: propriedades da moda
+> - **Robustez:** não é influenciada por valores extremos. Ex. (do bizu): {1, 2, 3, 3, 3, 987.631} e {1, 2, 3, 3, 3, 4} têm a mesma moda, 3.
+> - **Soma:** somar ou subtrair uma constante `C` de cada elemento soma ou subtrai `C` da moda.
+> - **Multiplicação:** multiplicar ou dividir cada elemento por `C` multiplica ou divide a moda por `C`.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
 ## Medidas de Dispersão
 - [x] status [dom:: 3] [peso:: 0] [prova:: 1] ✅ 2026-09-26
 

@@ -100,6 +100,12 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
     - Mês Comercial = 30 dias 
     - Ano comercial = 360 dias 
 
+> [!tip]- Bizu do Guruja: juro exato, comercial e bancário
+> - **Exato:** considera o ano civil (365 dias, ou 366 se for bissexto).
+> - **Comercial ou ordinário:** considera o ano comercial (360 dias). Se o enunciado for omisso, considera-se o comercial.
+> - **Bancário:** mistura dos dois anteriores.
+> **Lastro:** bizu Guruja, atividade MATFI.3750.107610 (Bloco A: Juros e Descontos Simples) · `inbox/guruja-meta-20261020-1648.md`
+
 **2. REGIMES DE CAPITALIZAÇÃO:**
 
 **2.1 JUROS SIMPLES:**
@@ -281,6 +287,11 @@ Onde: 
 **5.2 RELAÇÃO ENTRE DESCONTOS SIMPLES**
 
 - Dc=Dr.(1+i.n)Dc=Dr.(1+i.n)
+
+> [!tip]- Bizu do Guruja: relação entre as taxas dos descontos simples
+> Para o mesmo título e o mesmo desconto, a taxa do desconto comercial e a do racional se relacionam por `1/i_CS − 1/i_RS = t`, ou seja, `i_CS = i_RS / (1 + i_RS·t)`.
+> A captura veio com a segunda fórmula embaralhada; conferi a álgebra a partir de `D_CS = D_RS·(1 + i·t)` (item 5.2) e as duas formas batem.
+> **Lastro:** bizu Guruja, atividade MATFI.3750.107610 (Bloco A: Juros e Descontos Simples) · `inbox/guruja-meta-20261020-1648.md`
 
 **5.3 COMERCIAL × RACIONAL (MESMO TÍTULO, MESMA TAXA E PRAZO)**
 

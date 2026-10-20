@@ -58,6 +58,22 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 ### - Lógica de Proposição e Lógica de Argumentação.
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 
+**Proposição simples × composta: contar os verbos**
+
+> [!tip]- Bizu do Guruja: quantos verbos tem a frase?
+> - Um verbo: proposição **simples**. Dois ou mais: proposição **composta**. Segundo o bizu, na maioria das vezes isso resolve a questão.
+> - **Cuidado com sujeito composto**, como "Neymar e Pedro fizeram gols contra a Croácia". Segundo o bizu, **a maioria das bancas** trata como composta (equivale a "Neymar fez gol… e Pedro fez gol…"), mas **a CESPE** a trata como proposição simples. O bizu não cita prova nem norma: é orientação do curso, não regra confirmada para a FCC.
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108813 · `inbox/guruja-meta-20261020-1648.md`
+
+**Leis do pensamento**
+
+- **Identidade:** uma proposição verdadeira é sempre verdadeira, e uma falsa é sempre falsa.
+- **Não contradição:** uma proposição não pode ser verdadeira e falsa ao mesmo tempo.
+- **Terceiro excluído:** uma proposição ou é verdadeira ou é falsa; não existe um terceiro valor ("talvez").
+
+> [!info]- Lastro
+> Bizu Guruja, atividade RLOG.3849.108813 (1.3 Leis do Pensamento) · `inbox/guruja-meta-20261020-1648.md`
+
 **1.4 Sentenças Abertas e Fechadas**
 
 - **Sentença fechada** — já pode ser classificada como verdadeira ou falsa (ex.: 3 + 8 = 11 → falsa).
@@ -100,6 +116,10 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 - **q** é condição **necessária** para **p.**
 **⚠️ Quando houver o "Se...então..." fica fácil identificar a proposição suficiente:**
 **S**uficiente: **S**e eu for à festa...
+
+> [!tip]- Bizu do Guruja: o condicional nem sempre vem com "se… então"
+> Identifique o **sentido** condicional da frase, não o operador. O bizu dá dois exemplos: "Quando eu for à festa, ficarei solteiro" equivale a "Se eu for à festa, então ficarei solteiro", e "Penso, logo existo" equivale a "Se penso, então existo".
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108813 · `inbox/guruja-meta-20261020-1648.md`
 
 >O quantificador **TODOS** se relaciona a uma condição suficiente e o quantificador **NENHUM** se relaciona a uma condição suficiente para a negação
 - Todo A é B : _A → B_
@@ -146,20 +166,58 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 - _~(p ↔ q)_ _≡_ _p v q_ (Negação da bicondicional)
 - _~(p v q)_ _≡_ _p ↔ q_ (Negação da disjunção exclusiva)
 
+> [!tip]- Bizu do Guruja: propriedade comutativa
+> Todos os conectivos, **exceto o condicional** "se… então", têm propriedade comutativa.
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108813 (1.11.1) · `inbox/guruja-meta-20261020-1648.md`
+
 
 
 **Bloco B**
 
 ### - Sequência de Números, Figuras, Letras;
 - [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Bizu do Guruja: sequências lógicas
+> Podem envolver letras, números e outros elementos. Segundo o bizu, **não existe regra específica**: as técnicas e os macetes vêm da resolução de questões. Muitas questões pedem conceitos de PA (ver o heading de PA e PG, abaixo). O bizu indica o vídeo do prof. Fellipe Loreira: https://www.youtube.com/watch?v=RM4Sv5jZ9B4
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 ### - Orientação no Plano/Espaço/Tempo;
 - [ ] status [dom:: 0] [peso:: 2]
 ### - Datas e Calendários;
 - [ ] status [dom:: 0] [peso:: 2]
 ### - Problemas diversos de lógica;
 - [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Bizu do Guruja: associações lógicas (correlação de elementos)
+> Não há forma específica de resolver, mas um passo a passo cobre a esmagadora maioria:
+> 1. identificar os grupos que contêm as informações;
+> 2. construir uma tabela para relacionar os dados do enunciado;
+> 3. preencher a tabela com o que o enunciado dá;
+> 4. identificar os resultados alcançados a partir da relação dos dados;
+> 5. completar automaticamente o que faltar na tabela (daí saem as afirmações que respondem a questão).
+>
+> O bizu cita a questão #1643045 do TEC como modelo ("de banca menor, mas o raciocínio se repete em muitas outras"); o quadro dela era imagem e não veio.
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: verdades e mentiras
+> 1. Procure **afirmações que não podem ser verdadeiras ao mesmo tempo**.
+> 2. **Se achou:** suponha que um dos dois mente e veja as implicações; se elas contrariam o enunciado, a suposição está errada e quem mentia na verdade diz a verdade; se batem, a suposição está certa. Sabendo quem mentiu e quem falou a verdade, conclua.
+> 3. **Se não achou:** escolha qualquer pessoa como mentirosa e verifique as implicações da mesma forma; se ainda não der para marcar alternativa, faça nova suposição e repita.
+>
+> O bizu cita a questão #1658689 do TEC como exemplo.
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 ### - Progressão Aritmética e Progressão Geométrica.
 - [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Bizu do Guruja: progressão aritmética (PA)
+> - **PA** é a sequência cujos termos diferem entre si por um valor constante, a **razão** `r` (diferença entre termos consecutivos, `a2 − a1`).
+> - **Termo geral:** `an = a1 + (n − 1)·r`.
+> - **Casos particulares:** PA de 3 termos = `(x − r, x, x + r)`; PA de 5 termos = `(x − 2r, x − r, x, x + r, x + 2r)`.
+> - **Termo médio:** em PA com número **ímpar** de termos, o termo central é a média aritmética de `a1` e `an`. Entre três termos consecutivos, o do meio é a média do antecessor e do sucessor.
+> - **Soma dos termos:** o bizu traz duas fórmulas (com `a1` e `an`; e com `a1` e a razão), mas elas eram imagem e **não vieram na captura**.
+> **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!warning]- Pendente: fórmula da soma da PA
+> Gerar o PDF do bizu RLOG.3849.108815 (favorito 📄) e transcrever as duas fórmulas da soma. O bizu avisa que PG e os demais assuntos virão na próxima atividade do bloco B (#12 é a primeira parte).
 
 **Bloco C**
 

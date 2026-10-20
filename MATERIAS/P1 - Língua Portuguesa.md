@@ -53,6 +53,28 @@ Manutenção, não construção. Só questões. É também critério de desempat
 ## Interpretação e compreensão de texto
 - [ ] status [dom:: 0] [peso:: 2]
 
+> [!tip]- Bizu do Guruja: como ler para interpretar
+> A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: compreensão global e estrutura argumentativa
+> - **Compreensão global:** captar a ideia central (tema ou tese) e ver como as partes se conectam para formar uma argumentação coesa. Identifique o objetivo já na introdução; cada parágrafo acrescenta informação, exemplo ou desenvolvimento da ideia principal.
+> - **Estrutura argumentativa** (textos dissertativos): tese (opinião defendida), argumentos que a sustentam e conclusão que amarra. Divida o texto em introdução, desenvolvimento e conclusão: a introdução costuma apresentar a tese, o desenvolvimento traz os argumentos e a conclusão resume ou reforça o ponto de vista.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: inferências e subentendidos
+> Inferir é deduzir o que não está explícito, atento às pistas linguísticas (conectivos, mudanças de tom ou foco, palavras específicas).
+> - Atenção às relações de **causa e efeito** e às conjunções e advérbios que mudam a direção ("no entanto", "porém", "portanto").
+> - **Bizu 3C:** **C**ontexto (leia as frases antes e depois), **C**onhecimento prévio (relacione com o que já sabe), **C**oerência (a conclusão precisa fazer sentido no texto).
+> - Dicas: analise o vocabulário (emoções ou intenções implícitas), considere o contexto e identifique a intenção do autor.
+> - **Tipos:** literal (extraída diretamente do texto), contextual (significados ou sentimentos pelo contexto geral) e emocional (sentimentos não declarados, deduzidos das ações dos personagens).
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: vocabulário em contexto
+> O significado de palavras e expressões nem sempre é o literal ou o de dicionário. Diante de palavra desconhecida, deduza pelo contexto, observando as palavras ao redor e as ideias em discussão.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+
 ## Coesão, coerência
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -92,6 +114,36 @@ Pedro e Lucas foram aprovados; este em Direito, aquele em Engenharia.
 **Ex.:**  
 Português e Informática são disciplinas importantes; esta exige prática constante, aquela exige muita interpretação.
 
+
+> [!tip]- Bizu do Guruja: coesão e seus fatores
+> Coesão é a conexão entre as partes do texto: "amarra" palavras, frases e ideias, dando ligação e continuidade. Vem de pronomes, conectivos, conjunções, advérbios, repetições estratégicas e substituições de palavras. **Fatores coesivos:** referência, substituição, elipse, conjunção e coesão lexical. (Ponte: os demonstrativos *este/esse/aquele*, acima, são mecanismos de referência.)
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: mecanismos de coesão
+> - **Referência** (pessoal, demonstrativa, comparativa): termos que não se interpretam sozinhos e remetem a outros itens do discurso. **Exofórica** (situacional): o referente está fora do texto. **Endofórica** (textual): está no texto; se o referente **precede** o item coesivo, é **anáfora**; se vem **depois**, é **catáfora**. Ex. (anáfora): "O homenzinho subiu correndo os três lances de escada. Lá em cima, ele parou diante de uma porta". Ex. (catáfora): "Ele era tão bom, o meu marido!".
+> - **Substituição** (nominal, verbal, frasal): coloca um termo, ou uma oração inteira, no lugar de outro. Ex.: "Pedro comprou um carro novo e José também."
+> - **Elipse** (nominal, verbal, frasal): omissão de um termo, oração ou enunciado, recuperável pelo contexto. Ex.: "Você vai estudar muito para esta prova?" / "Sim!".
+> - **Conjunção** (aditiva, adversativa, causal, temporal): conecta e estabelece relações. Ex.: "Houve um grande tumulto. Depois/Logo após, seguiu-se uma grande paz."
+> - **Coesão lexical** (repetição, sinonímia, hiperonímia, termos genéricos): por **reiteração** (mesmo item ou sinônimo: "O Presidente… O Presidente…", "A menina… A garota…") e por **colocação ou contiguidade** (termos do mesmo campo semântico: acidente, ambulâncias, feridos, hospitais).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: coesão sequencial e formas remissivas
+> - **Coesão sequencial:** procedimentos que estabelecem relações semânticas à medida que o texto progride. Inclui a recorrência de termos ("E o trem corria, corria, corria…"), de estruturas (versos que repetem a mesma construção) e de conteúdos semânticos, as **paráfrases** (mesmo conteúdo em formas estruturais distintas).
+> - **Formas remissivas não referenciais:** só dão instruções de contexto (concordância de gênero e número). Podem ser **presas** (acompanham um nome e o antecedem: artigos, pronomes adjetivos, numerais, pronomes pessoais de 1ª e 2ª pessoas) ou **livres** (pronomes pessoais de 3ª pessoa, pronomes substantivos e advérbios pronominais como lá, aí, ali, acima).
+> - **Formas remissivas referenciais:** além da concordância, transmitem noções de sentido (informação extralinguística): sinônimos, hiperônimos, nomes genéricos. Ex.: "O avô da criança atropelada… O velho chorava desesperado".
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: perífrase (questão TEC #3365852, alternativa D)
+> **Perífrase** é retomar ou substituir um termo por uma **expressão descritiva**, em vez de pronome simples ou repetição. Na questão, "A Mona Lisa de Da Vinci" é retomada por "o mais belo quadro do pintor italiano": não há pronome, há expressão descritiva que caracteriza o referente. Nas outras alternativas: "o estado do veículo" é retomada direta, "isso" é pronome demonstrativo, "o trajeto" é sinônimo e "o outro contentamento" é substituição lexical simples. Exemplos clássicos: "o país do futebol" (Brasil), "a cidade maravilhosa" (Rio de Janeiro), "o rei do futebol" (Pelé).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: coerência (lógica e progressão das ideias)
+> Coerência é o sentido lógico do texto: as ideias fazem sentido entre si, seguem uma linha de raciocínio e não se contradizem.
+> - **Lógica das ideias:** o texto segue uma lógica interna clara, sem contradições ou rupturas. O bizu avisa, citando a **FGV**, que a banca pode pedir para corrigir quebras de lógica; a atribuição é do bizu, não confirmei para a FCC.
+> - **Progressão de ideias:** as ideias avançam sem retroceder nem se repetir desnecessariamente; cada parágrafo traz algo novo. Exemplo de boa progressão: apresentação do tema → explicação → exemplificação → conclusão.
+> - Os três assuntos (reescrita, coesão e coerência) costumam aparecer juntos, porque pequenas alterações de palavra, ordem ou conectivo mudam ou preservam o sentido.
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
 ## Tipologia e gênero textual
 - [ ] status [dom:: 0] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
@@ -103,8 +155,72 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 - Vamos agora explorar o **tipo injuntivo**, que tem como principal finalidade **orientar, instruir ou comandar o leitor sobre como realizar algo.** O texto injuntivo é caracterizado por **trazer comandos, direcionamentos e até ordenamentos de forma coercitiva**, como ocorre em leis e regulamentos. Ele é essencialmente um texto que **ensina ou indica como proceder em determinadas situações.**
 
 
+
+> [!tip]- Bizu do Guruja: tipos textuais
+> Tipologia textual é a forma como o texto se organiza linguisticamente, segundo propósitos comunicativos gerais; é universal e limitada a poucos tipos básicos, definidos pelo propósito (informar, narrar, argumentar, descrever) e **não** pelo contexto de uso.
+>
+> | Tipo | Objetivo | Características | Exemplos |
+> | --- | --- | --- | --- |
+> | Dissertativo-informativo | Informar de forma clara e objetiva | Expõe fatos, dados ou explicações; sem opinião nem tentativa de convencer; linguagem formal e direta | Textos jornalísticos, relatórios |
+> | Dissertativo-argumentativo | Defender uma ideia, persuadir | Argumentos e opiniões do autor; introdução (tese), desenvolvimento (argumentos) e conclusão | Redação do ENEM, editoriais |
+> | Narrativo | Contar uma história ou fato | Personagens, enredo, tempo e espaço; predominam verbos no pretérito | Contos, romances, crônicas |
+> | Descritivo | Descrever pessoas, objetos, lugares, situações | Adjetivos e detalhes sensoriais; pode aparecer dentro de outros tipos | Trechos de romances, descrições em reportagens |
+> | Expositivo | Explicar um tema ou conceito | Linguagem clara e objetiva; exemplos, definições e comparações | Textos didáticos, enciclopédias |
+> | Injuntivo | Dar instruções ou orientações | Comandos ao leitor | Manuais, receitas |
+>
+> Ressalva: o bizu lista "expositivo" e "dissertativo-informativo" com descrições quase iguais (explicar sem opinar); deixo como ele traz.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: tipo × gênero textual
+> - **Tipo** é a estrutura interna do texto. **Gênero** é um conceito mais amplo e prático, ligado à função social e ao uso no dia a dia, levando em conta contexto, público e objetivo. Saber diferenciá-los facilita a interpretação.
+> - Gêneros: e-mail, bilhete, reportagem, conto, crônica, dissertação escolar, carta formal, edital, propaganda, receita culinária, manual de instruções.
+> - Cada gênero tem uma estrutura padrão que varia conforme a situação. Uma **reportagem** pode misturar trechos narrativos, descritivos e dissertativo-informativos; uma **propaganda** pode combinar descrição com injunção.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
 ## Semântica; sentido próprio e figurado
 - [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Bizu do Guruja: significado × sentido e o contexto
+> Semântica é o estudo do significado das palavras, isoladas ou em contexto. **Sentido** dá a noção do que a palavra quer dizer; **significado** traz a ideia de representação da palavra. Ex. do bizu: "Comprei um lindo cachorro" (sentido literal, o animal) × "Ele é chato pra cachorro" (sentido figurado). O contexto é o que decide.
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: o que muda o sentido de uma palavra
+> Fonte citada no bizu: *A Gramática para Concursos*, Fernando Pestana.
+> - **Acentuação gráfica/prosódia:** sábia (mulher culta) × sabiá (ave).
+> - **Posição da sílaba tônica:** fabrica (paroxítona; verbo fabricar) × fábrica (proparoxítona).
+> - **Timbre:** molho /ô/ (caldo) × molho /ó/ (conjunto de objetos unidos).
+> - **Número:** a letra (símbolo gráfico) × as letras (literatura).
+> - **Gênero:** a rádio (emissora) × o rádio (aparelho).
+> - **Crase:** "Chegou a noite" (a noite chegou) × "Chegou à noite" (alguém chegou à noite).
+> - **Posição da palavra:** qualquer mulher (alguma) × mulher qualquer (sem valor); "aprender a ser só, e não a só ser" (sozinho × somente).
+> - **Contexto da conjunção:** "Nós estudamos, mas não passamos" (oposição) × "Não só jogo vôlei, mas faço natação" (adição).
+> - **Contexto da preposição:** "Para mim, ele é um canalha" (opinião) × "Não dá para sair hoje" (possibilidade).
+> - **Contexto do advérbio:** "Fale mais!" (intensidade) × "Não fale mais!" (tempo).
+> - **Pontuação:** "Ele voltou logo, fiquei feliz" (tempo) × "Ele voltou, logo fiquei feliz" (conclusão).
+> - **Regência:** "João sempre implica com ela" (zombar) × "Ela implicou em um assalto o namorado" (envolver).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: denotação × conotação
+> - **Denotação:** significado literal e objetivo, o do dicionário. Ex.: "rosa" denota uma flor da família das rosáceas.
+> - **Conotação:** significados subjetivos ou associados, que dependem do contexto cultural, emocional ou individual. Ex.: "rosa" pode conotar romantismo, delicadeza ou paixão.
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: semântica lexical (sinônimos, hiperônimos, homônimos, polissemia)
+> - **Sinônimo:** palavras diferentes de sentidos aproximados. **Antônimo:** sentidos opostos ou contraditórios.
+> - **Hipônimo:** sentido mais restrito ("gato" é hipônimo de animal). **Hiperônimo:** sentido mais amplo ("animal" é hiperônimo de gato).
+> - **Homônimos** (duas palavras diferentes): **homógrafos** (mesma grafia; ex.: colher verbo × colher substantivo), **homófonos** (mesmo som; ex.: censo × senso), **perfeitos** (mesma grafia e mesmo som; ex.: cedo verbo × cedo advérbio). Podem ser de classes gramaticais diferentes.
+> - **Parônimos:** palavras parecidas com sentidos diferentes (comprimento × cumprimento).
+> - **Polissemia:** uma mesma palavra com vários sentidos, **sem mudar de classe gramatical** (ex.: "vela" de barco, de parafina, de motor; "peça" de carro, de teatro, de bronze, de carne).
+> - Observação: o par colher/colher que o bizu usa como homógrafo também é homófono, o que o enquadra em homônimos perfeitos.
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: ambiguidade
+> Enunciado com mais de um sentido; é vício de linguagem e prejudica a clareza.
+> - **Estrutural:** vem da posição das palavras. "Maria foi atrás do táxi correndo" (quem corre, Maria ou o táxi?) → "Maria foi correndo atrás do táxi" desfaz a ambiguidade.
+> - **Polissêmica:** vem da própria palavra. "Maria pediu um prato ao garçom" (o objeto ou a refeição?).
+> - **Homonímia × polissemia × ambiguidade:** homonímia = iguais na pronúncia ou na grafia, significados diferentes, possivelmente de classes diferentes; polissemia = vários sentidos para o mesmo vocábulo, sem mudar de classe; ambiguidade = o **enunciado** tem mais de um sentido (ex. do bizu: "O cliente falou com a advogada que mora perto daqui", quem mora perto?).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
 
 ## Morfologia e classes de palavras
 - [ ] status [dom:: 0] [peso:: 2]
@@ -196,4 +312,41 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   **d)**  e <span style="color:rgb(101, 0, 148)">estruturou</span>.
   **Correta**. Esta alternativa corrige o problema de concordância da alternativa "C". O verbo está no singular para concordar com o substantivo "parceria", núcleo do sujeito. Além disso, a flexão no pretérito perfeito do indicativo acompanha a forma verbal "identificou", também no pretérito.
 
+
+
+> [!tip]- Bizu do Guruja: o que a prova quer na reescrita e na substituição
+> A questão pede reescrever ou trocar um trecho **preservando o sentido original**, mas há muitas formas de reescrever: além do sentido, confira os aspectos gramaticais. A banca quer saber se você entende o que o trecho comunica, se troca palavras sem mudar o sentido e se domina a norma culta (sentido, correção gramatical e estilo do texto).
+>
+> | Tipo de tarefa | O que fazer |
+> | --- | --- |
+> | Reescrita de frases | Reformular mantendo o sentido e a correção |
+> | Substituição de palavras | Trocar por outra equivalente em sentido **e classe gramatical** |
+> | Transformações sintáticas | Mudar voz ativa ↔ passiva, forma verbal, sem alterar o conteúdo |
+> | Equivalência semântica | Garantir que as frases reformuladas digam a mesma coisa |
+>
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: três exemplos clássicos
+> 1. **Sinônimo e contexto.** "O aluno demonstrou interesse pelo conteúdo." → "revelou" ✅ (mesmo sentido); "ensinou" ❌ (muda o sujeito da ação). Sinônimos nem sempre são 100% equivalentes: pense no efeito da palavra no contexto da frase.
+> 2. **Conjunção e valor semântico.** "Ele estudou muito, porque queria ser aprovado." → "pois" ✅ (causa/explicação); "embora" ❌ (oposição/concessão, não causa). Repare no tipo de relação entre as ideias: adição, causa, oposição, consequência.
+> 3. **Voz ativa × passiva.** "O professor corrigiu as provas." → "As provas foram corrigidas pelo professor." ✅. A ordem muda e o sentido fica; veja se o agente da ação continua o mesmo (professor = agente na ativa e agente da passiva).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: dicas de ouro e expressões da banca
+> | Situação na prova | O que observar |
+> | --- | --- |
+> | Mudança de palavra | O sentido no contexto e a classe gramatical |
+> | Mudança de estrutura (ordem dos termos) | Se muda o foco da frase ou o agente da ação |
+> | Troca de conjunções | A função lógica (adição? causa? oposição?) |
+> | Transformação da voz verbal | Se o agente da ação continua o mesmo |
+> | Expressão idiomática ou figurada | Se a figura de linguagem é mantida |
+>
+> | Expressão usada pela banca | Significado |
+> | --- | --- |
+> | "Sem prejuízo para o sentido" | O significado continua o mesmo |
+> | "Mantendo-se a correção gramatical" | Respeita as regras de gramática e pontuação |
+> | "Equivalência de sentido" | As frases dizem a mesma coisa com outras palavras |
+> | "Substituição que altera o sentido original" | A mudança muda a mensagem, e está errada |
+>
+> **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
 

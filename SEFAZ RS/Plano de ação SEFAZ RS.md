@@ -3,7 +3,7 @@ tipo: plano
 concurso: SEFAZ-RS
 banca: FCC
 inicio: 2026-10-19
-atualizado: 2026-10-16
+atualizado: 2026-10-20
 ---
 
 # Plano de ação — transição para o SEFAZ-RS
@@ -103,6 +103,29 @@ A proposta da banca inclui discursiva de 3 questões, e no CE você não chegou 
 | Dom | **Simulado FCC** (80 q, alternando específico e geral) | Simulado | Correção com o caderno de erros (2 h) | Fechamento da semana (1 h) |
 
 Os simulados rodam nas provas FCC já absorvidas: CE (gerais e específicos), GO (básicos e específicos) e, quando entrarem, SP e MT. O fechamento alimenta o [[Ganho potencial]] e o [[Fechamento da semana]]; a cada domingo, olhe o ganho potencial e ajuste a semana seguinte em favor do bloco que estiver no topo.
+
+## Meta 1 do Guruja (20/10 a 27/10)
+
+Captura em `inbox/guruja-meta-20261020-1648.md`: 25 atividades, 544 questões em cadernos do TEC, **18,7 h** de tempo ideal. Tudo pendente em 20/10; a Meta 2 entra em 27/10 (o Guruja tem "Adiar meta"). Os cadernos são FCC, exceto TI, Reforma e LTE ("Geral"). Método do Guruja: marcar todas as respostas e só então resolver o caderno inteiro.
+
+A meta cobre pouco do que mais pesa: **não tem LTE gaúcha** (só o #25, ICMS na CF) e os blocos de Contabilidade parecem ser de Geral. Pelo painel, o buraco nº 1 (Contabilidade Avançada e Custos) e a LTE gaúcha continuam nos slots da grade, sem meta. Os números entre `#` são a ordem da lista do Guruja.
+
+| Dia | Atividades da meta nos slots da grade |
+| --- | --- |
+| Ter 20 | S2 #25 ICMS na CF (40) · S3 #2 CTBGA A (40) · se der: S4 #19 Civil (45), S5 #8 TI [BD] (55) |
+| Qua 21 | S3 #3 e #5 Direito Tributário A e B (80) · S4 #23 AFO e DF (40) · S5 #24 Reforma e #11 DTrib C (80) · S2 é LTE gaúcha, sem meta |
+| Qui 22 | S2 #4 e #9 CTBGA B e C (80) · S4 #16 Mat. Financeira (45) · S5 #7 Auditoria A (50) · S3 é LTE gaúcha, sem meta |
+| Sex 23 | S4 #1 Português (50) · S5 #17 TI [CD] (45) · S2 é LTE gaúcha |
+| Sáb 24 | S2 #21 Custos (40) · S4 #14 Auditoria B (50) · S5 Discursiva |
+| Dom 25 | Simulado FCC, como na grade (3 h) |
+| Seg 26 | S4 #13 Constitucional (40) · S5 #15 Administrativo e #22 Penal (90) |
+
+- [ ] **Não cabem** (~250 min): #6 e #12 (RL), #10 e #18 (Português) e #20 (Estatística). *Sugestão, decidir até 26/10:* fazer só o #1 de Português (a matéria é a nº 13 de 13 no ganho potencial, 85,8%) e adiar esses cinco para a Meta 2 ou "Adiar meta". 📅 2026-10-26
+- [x] Bizus de RL (#6 e #12) absorvidos em [[P1 - Raciocínio Lógico]] ✅ 2026-10-20. Falta a soma da PA, que veio como imagem: gerar o PDF do bizu #12 (favorito 📄).
+- [x] Bizus de Estatística (#20) e Matemática Financeira (#16) absorvidos em [[P1 - Estatística]] e [[P2 - Matemática Financeira]] ✅ 2026-10-20. Falta transcrever do PDF do bizu #20 as fórmulas em imagem (médias, Czuber, King).
+- [x] Bizus de Português (#1, #10, #18) absorvidos em [[P1 - Língua Portuguesa]] ✅ 2026-10-20. Os outros 18 bizus já têm cobertura de 80% ou mais no cofre (estimativa por palavras, otimista).
+
+Os cadernos entram no `Diario` pelo `/importar-tec` no fechamento do dia, como sempre.
 
 ## Cuidados de fonte
 
