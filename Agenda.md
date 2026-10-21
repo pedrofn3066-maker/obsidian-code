@@ -181,3 +181,13 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 > Lotes: 3/3 (pilares e mecanismos), 2/3 (controles e autenticação), 3/3 (backup e ransomware).
 > - **Classificação fixa por tecnologia (1):** aceitou que o controle é físico ou lógico pela tecnologia; depende do recurso protegido e do uso. Registrado no caderno e voltou certo.
 > - **Funcionou:** tríade CID, definição de disponibilidade trocada na integridade, fatores de MFA (senha + PIN é o mesmo fator), antivírus não dispensa outras medidas, tipos de backup e ransomware.
+
+## Legislação Tributária Estadual do RS (ICMS: Lei 8.820/89 e RICMS, estrutura)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (21/10, Lei arts. 1º, 2º e 53; RICMS, Livro I, art. 1º) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)]] (bloco `21/10`)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **22/10**: interdependência por **locação de veículo** (erro do lote 1) e **NOTA 01 do mostruário** (peças idênticas com numeração diferente não formam mostruário; erro do lote 6). Em 23/10 voltam os 10 conceitos restantes, com outro ângulo. Treinar também **ler o comando** ("assinale o que **não**"). Ainda sem treino no heading: definições de transporte (remetente, tomador, subcontratação, redespacho), CONAB, garimpeiro, pescador, microprodutor rural, produtor que não perde a condição e controladora. Depois, passar para "Obrigação principal: incidência e não incidência".
+
+> [!info]- Desempenho (21/10, /aula)
+> **11 de 18** (61%) em 6 lotes, estilo FCC. Padrão dos 7 erros: **classe trocada** (considera × equipara, demonstração × mostruário, estado natural da carne), **detalhe fino** (filhos maiores, 360.00 no lugar de 3,6 milhões, par completo de calçado) e **leitura do comando** (1). Energia elétrica errada duas vezes. Funcionou: casos práticos curtos, art. 53 e a interdependência do RICMS, que a nota não detalha. Vários erros estavam em trechos que a nota traz só no texto literal. Nenhum conceito dominado ainda. Grifos vermelhos na nota (linhas 259 a 446).

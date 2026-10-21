@@ -84,3 +84,23 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:440`) · grifado em vermelho
 > > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Mostruário de produto com várias unidades (RICMS, Livro I, art. 1º, XXI, NOTA 02)
+> **Pergunta:** erro da `/aula` (lote 5): marquei o par completo de calçado como mostruário.
+>
+> **Explicação do Tutor:**
+> ==Mostruário== é amostra para mostrar, não para vender. De produto com várias partes (meias, calçados, luvas, brincos) vai <span class="g-num">só uma unidade</span> de cada parte; o par completo não é mostruário. A NOTA 01 acrescenta: peças idênticas com numeração diferente também não.
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:446`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Peças idênticas não formam mostruário (RICMS, Livro I, art. 1º, XXI, NOTA 01)
+> **Pergunta:** erro da `/aula` (lote 6): no "assinale o que não é mostruário" marquei a unidade de cada parte, que é mostruário.
+>
+> **Explicação do Tutor:**
+> Duas NOTAS, dois sentidos: a NOTA 02 **aceita** uma unidade de cada parte; a NOTA 01 **recusa** <span class="g-cond">várias peças idênticas</span> (só a numeração muda). Mostruário é para mostrar, não para estocar. E leia o comando: "não se considera" inverte a resposta.
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]

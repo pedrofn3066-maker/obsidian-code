@@ -6,8 +6,8 @@ bloco: "Legislação Tributária"
 assuntos:
   - "- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura"
 slot:
-total: 12
-acertos: 7
+total: 18
+acertos: 11
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-10-21.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- - Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura — 7/12
+- - Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura — 11/18
 
 Log completo: [[2026-10-21]] (`Questoes/Aula/`).

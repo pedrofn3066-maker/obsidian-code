@@ -441,9 +441,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > XXI - considera-se operação com mostruário a remessa de amostra de mercadoria, com valor comercial, <mark style="background:rgba(255,0,0,0.25)">a empregado ou representante</mark>, com o objetivo de estes apresentarem o produto aos seus potenciais clientes. (Acrescentado Dec. 55.306/20)
 >
-> NOTA 01 - Não se considera mostruário aquele formado por mais de uma peça com características idênticas, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente. (Acrescentado Dec. 55.306/20)
+> NOTA 01 - Não se considera mostruário aquele formado por <mark style="background:rgba(255,0,0,0.25)">mais de uma peça com características idênticas</mark>, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente. (Acrescentado Dec. 55.306/20)
 >
-> NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, somente é considerado como mostruário se composto apenas por uma unidade das partes que o compõem. (Acrescentado Dec. 55.306/20)
+> NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, <mark style="background:rgba(255,0,0,0.25)">somente é considerado como mostruário se composto apenas por uma unidade das partes que o compõem</mark>. (Acrescentado Dec. 55.306/20)
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Estadual (BA)#ICMS - Lei 7.014/96]]: a lei do ICMS da Bahia, para comparar a mesma estrutura (instituição, incidência, sujeito passivo, base, crédito) com a gaúcha.

@@ -25,7 +25,7 @@ tags:
 
 ### 21/10
 
-> [!calendar]- 📅 21/10/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 21/10/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 21/10 10:20 · Legislação Tributária Estadual (RS) · Treino de Lei 8.820/89 e RICMS: estrutura (estilo FCC, item ilustrativo, sem lastro de prova) — interdependência de empresas
 > > (Assinale a correta) Sobre empresas interdependentes na Lei 8.820/89:
 > > A) Basta uma ser titular de 10% do capital da outra.
@@ -171,3 +171,65 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:440`)
 > > > **Fonte:** nota linhas 323, 440–442; RICMS, Livro I, art. 1º, XX e XXI (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:141-143)
+>
+> > [!question]- 21/10 10:44 · Legislação Tributária Estadual (RS) · Treino de Lei 8.820/89 e RICMS: estrutura (estilo FCC, item ilustrativo, sem lastro de prova) — mostruário de produto com várias unidades
+> > (Exceção) Para ser considerado mostruário no RICMS, um produto formado por mais de uma unidade, como o calçado, deve ser remetido:
+> > <mark style="background:rgba(255,0,0,0.25)">A) o par completo.</mark>
+> > <mark style="background:rgba(0,200,0,0.25)">B) apenas uma unidade das partes que o compõem.</mark>
+> > C) em duas cores iguais.
+> > D) em qualquer quantidade, bastando ter valor comercial.
+> > E) em peças idênticas, só com a numeração diferente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O mostruário é só uma **amostra para mostrar**: de produto com várias partes (meias, calçados, luvas, brincos), vai <span class="g-num">apenas uma unidade</span> de cada parte. O par completo já é mercadoria para venda, não amostra.
+> > > **(E)** contradiz a NOTA 01: peças idênticas com numeração diferente também não formam mostruário. **(C), (D)** inventam condições.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Mostruário? |
+> > > | --- | --- |
+> > > | uma unidade de cada parte (um pé do calçado) | sim |
+> > > | par completo | não |
+> > > | várias peças idênticas, só numeração diferente | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parece natural mandar o par. A nota só traz isso no texto literal, e a banca cobra a exceção da NOTA, não a definição geral.
+> >
+> > > [!quote]- 📜 Texto literal — RICMS, Livro I, art. 1º, XXI, NOTAS 01 e 02
+> > > NOTA 01 - Não se considera mostruário aquele formado por mais de uma peça com características idênticas, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente. NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, somente é considerado como mostruário se composto <span class="g-cond">apenas por uma unidade das partes que o compõem</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:446`)
+> > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTAS 01 e 02 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+>
+> > [!question]- 21/10 10:47 · Legislação Tributária Estadual (RS) · Treino de Lei 8.820/89 e RICMS: estrutura (estilo FCC, item ilustrativo, sem lastro de prova) — peças idênticas não formam mostruário
+> > (Assinale o que **não** é mostruário) Segundo o RICMS, não se considera mostruário aquele formado por:
+> > A) uma única peça, com valor comercial.
+> > <mark style="background:rgba(0,200,0,0.25)">B) mais de uma peça com características idênticas, como mesma cor, modelo, espessura e acabamento, ainda que com numeração diferente.</mark>
+> > <mark style="background:rgba(255,0,0,0.25)">C) uma unidade de cada parte de um produto formado por várias.</mark>
+> > D) amostra remetida a empregado.
+> > E) amostra remetida a representante.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mostruário é amostra para **mostrar**, não estoque para vender. Se a remessa tem <span class="g-cond">mais de uma peça com características idênticas</span> (mesma cor, modelo, espessura, acabamento, mudando só a numeração), deixa de ser mostruário (NOTA 01).
+> > > **(C)** é justamente o caso que a NOTA 02 **aceita**: uma unidade de cada parte de produto com várias. **(A), (D), (E)** são o conceito normal (amostra com valor comercial a empregado ou representante).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Mostruário? |
+> > > | --- | --- |
+> > > | uma unidade de cada parte do produto | sim |
+> > > | amostra a empregado ou representante | sim |
+> > > | várias peças idênticas, só numeração diferente | **não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comando é "não se considera". Você marcou a exceção da NOTA 02 (que é mostruário) no lugar da NOTA 01 (que não é). Leia o comando antes das alternativas.
+> >
+> > > [!quote]- 📜 Texto literal — RICMS, Livro I, art. 1º, XXI, NOTA 01
+> > > NOTA 01 - Não se considera mostruário aquele formado por <span class="g-cond">mais de uma peça com características idênticas</span>, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
+> > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
