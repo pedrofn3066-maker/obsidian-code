@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/10
+
+> [!question]- 21/10/2026 · P2 - Reforma Tributária · Split payment simplificado: opcional, percentual fixo e sem relação com o débito real (lote 4 da `/aula`)
+> **Explicação do Tutor:**
+> O simplificado é um ==atalho opcional==: em vez de consultar o débito exato (como faz o padrão), o prestador separa um ==percentual fixo== do valor da venda, fixado pelo CGIBS (IBS) e pela RFB (CBS), que ==não guarda relação== com o débito real. "Opcional" tem duas pontas que confundem: ==não identificar== os valores de IBS e CBS na transação já ==implica opção== pelo simplificado (§ 2º-A), e ato conjunto pode ==impor== o simplificado quando o adquirente não é do regime regular (§ 6º). Por isso "obrigatório" e "vedado" são as duas trocas típicas.
+>
+> > [!example]- 📊 Quadro de Confronto — padrão × simplificado
+> > | Ponto | Padrão | Simplificado |
+> > | --- | --- | --- |
+> > | Base do valor separado | Diferença positiva entre débitos destacados no DF-e e parcelas já extintas | Percentual preestabelecido do valor da operação |
+> > | Consulta ao sistema do fisco | Sim, antes de liberar os recursos | Não |
+> > | Adoção | Regra geral | ==Opcional==; vira opção se a transação sai sem identificar os valores; ato conjunto pode impor |
+> > | Quem fixa o percentual | — | CGIBS (IBS) e RFB (CBS), vedado aplicar a só um dos dois |
+> > | Sobra | Excedente transferido ao fornecedor | Transferida ao fornecedor em até 3 dias úteis da conclusão da apuração |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+
+> [!question]- 21/10/2026 · P2 - Reforma Tributária · Split payment simplificado: em que ordem o valor paga os débitos (lote 4 da `/aula`)
+> **Explicação do Tutor:**
+> O valor que o simplificado separa não vai direto para "o fisco" sem destino: ele ==quita débitos do fornecedor em ordem cronológica do documento fiscal==, e o primeiro grupo são os débitos das operações do período em que o ==adquirente não é contribuinte do regime regular== (§ 3º, I). Só depois entram ==outros débitos== não extintos, no fim do período (II). O que ainda sobrar ==volta ao fornecedor== em até 3 dias úteis da conclusão da apuração (§ 4º). O erro é inventar filtro ("qualquer período", "maior valor") ou esquecer que a sobra não fica retida.
+>
+> > [!example]- 📊 Quadro de Confronto — para onde vai o valor do simplificado
+> > | Ordem | Destino | Detalhe que a banca troca |
+> > | --- | --- | --- |
+> > | 1º | Débitos das operações do período de apuração com adquirente não contribuinte do regime regular | "só regime regular", "qualquer período" |
+> > | 2º | Outros débitos não extintos, no fim do período | "por valor, do maior ao menor" |
+> > | 3º | Sobra devolvida ao fornecedor, em até 3 dias úteis da conclusão da apuração | "retida como crédito do contribuinte" |
+> > | Sempre | Ordem cronológica do documento fiscal | — |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+
 ### 14/10
 
 > [!question]- 14/10/2026 · P2 - Reforma Tributária · Ressarcimento: Selic mensal + 1% × Selic diária no atraso (lote 7 da `/aula`)

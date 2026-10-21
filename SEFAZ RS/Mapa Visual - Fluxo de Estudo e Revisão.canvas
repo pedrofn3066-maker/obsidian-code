@@ -1,238 +1,30 @@
 {
-  "nodes": [
-    {
-      "id": "a000000000000001",
-      "type": "group",
-      "x": 0,
-      "y": 0,
-      "width": 1340,
-      "height": 420,
-      "label": "1. NATUREZA COGNITIVA DAS MATÉRIAS (COMO ESTUDAR CADA GRUPO)",
-      "color": "5"
-    },
-    {
-      "id": "a000000000000002",
-      "type": "text",
-      "x": 30,
-      "y": 50,
-      "width": 300,
-      "height": 340,
-      "color": "1",
-      "text": "### 📜 1. Legislação e Reforma\n**LTE-RS · LTE Nacional · Reforma**\n\n- **Memória:** Declarativa Literal (Alta volatilidade)\n- **Avanço:** `/absorver-pdf` (1 lei por vez) + Letra da lei recolhida\n- **Leitura:** Contraste com a LC 87 + Grifo em prazos/alíquotas\n- **Prova:** Nomear *o que garante e o que nega* antes de marcar"
-    },
-    {
-      "id": "a000000000000003",
-      "type": "text",
-      "x": 360,
-      "y": 50,
-      "width": 300,
-      "height": 340,
-      "color": "2",
-      "text": "### 📐 2. Cont. Avançada, Custos e Exatas\n**Avançada · Custos · Estatística · MF**\n\n- **Memória:** Procedural (aprende-se fazendo)\n- **Avanço:** 1 exemplo curto, depois **papel e caneta**\n- **Proibido:** Ler resolução passivamente\n- **Revisão:** Baterias Intercaladas (*Interleaving*) misturando CPCs/tópicos"
-    },
-    {
-      "id": "a000000000000004",
-      "type": "text",
-      "x": 690,
-      "y": 50,
-      "width": 300,
-      "height": 340,
-      "color": "4",
-      "text": "### ⚖️ 3. Direitos e Auditoria\n**Tributário · Const · Adm · Emp · Aud**\n\n- **Memória:** Semântica e Contrastiva\n- **Avanço:** Zero releitura linear; guiado por `risco-heading.py`\n- **Foco:** Quadros de Confronto para **Pares Vizinhos** (ECD × ECF, Súmula 524)\n- **Revisão:** Caça à palavra trocada + Jurisprudência"
-    },
-    {
-      "id": "a000000000000005",
-      "type": "text",
-      "x": 1020,
-      "y": 50,
-      "width": 290,
-      "height": 340,
-      "color": "6",
-      "text": "### 💻 4. Fluência de Dados, TI e Economia\n**BD/CD · TI · Finanças Públicas**\n\n- **Memória:** Sistêmica + Conceitual\n- **Avanço:** Fechar lacunas pela **Régua SEFAZ-SP** (Ramsey, Laffer, Tiebout, IA)\n- **Leitura:** Fluxogramas de entrada/saída e esquemas visuais\n- **Revisão:** Questões FCC (CE, GO, SP)"
-    },
-    {
-      "id": "b000000000000001",
-      "type": "group",
-      "x": 0,
-      "y": 490,
-      "width": 1340,
-      "height": 320,
-      "label": "FASE 1 — AVANÇO E CODIFICAÇÃO INICIAL (SLOT S2 · 90 MIN · PICO DO CÓRTEX PRÉ-FRONTAL)",
-      "color": "4"
-    },
-    {
-      "id": "b000000000000002",
-      "type": "text",
-      "x": 40,
-      "y": 550,
-      "width": 360,
-      "height": 220,
-      "color": "5",
-      "text": "### 1️⃣ Pré-Teste (5 min)\n*Pre-testing Effect*\n\n- Ler a árvore de headings (`indice-materia.py`) ou passar o olho em **2 questões** do assunto antes de ler a teoria.\n- **Efeito:** você já sabe o que procurar ao ler (*pre-testing effect*)."
-    },
-    {
-      "id": "b000000000000003",
-      "type": "text",
-      "x": 490,
-      "y": 550,
-      "width": 360,
-      "height": 220,
-      "color": "4",
-      "text": "### 2️⃣ Leitura Ativa Fatiada (50 min)\n*Controle de Carga Cognitiva (Sweller)*\n\n- Ler bloco enxuto (ou resolver no papel em Exatas/Cont. Avançada).\n- **Regra dos 15 min:** Fechar os olhos por 30s e explicar mentalmente a regra recém-lida.\n- Conseguiu explicar sem olhar? **Avance.**"
-    },
-    {
-      "id": "b000000000000004",
-      "type": "text",
-      "x": 940,
-      "y": 550,
-      "width": 360,
-      "height": 220,
-      "color": "4",
-      "text": "### 3️⃣ Choque de Fixação (35 min)\n*Codificação Ativa Imediata*\n\n- Fazer **10 a 15 questões** imediatas ou rodar `/aula` no heading recém-estudado.\n- Transforma leitura passiva em traço sináptico inicial."
-    },
-    {
-      "id": "c000000000000001",
-      "type": "group",
-      "x": 0,
-      "y": 880,
-      "width": 1340,
-      "height": 280,
-      "label": "FASE 2 — CONSOLIDAÇÃO SINÁPTICA DE 24H (SONO + SLOT S1 MATINAL · 30 MIN)",
-      "color": "6"
-    },
-    {
-      "id": "c000000000000002",
-      "type": "text",
-      "x": 180,
-      "y": 940,
-      "width": 420,
-      "height": 190,
-      "color": "6",
-      "text": "### 4️⃣ Sono (Noite)\n*Consolidação*\n\n- Dormir logo depois de estudar ajuda a consolidar o que foi visto. Passe o olho nas vacinas de 1 linha antes de encerrar o dia."
-    },
-    {
-      "id": "c000000000000003",
-      "type": "text",
-      "x": 740,
-      "y": 940,
-      "width": 440,
-      "height": 190,
-      "color": "3",
-      "text": "### 5️⃣ Slot S1 Matinal (30 min)\n*Recuperação Cega (`PY/aula-fila.py` + `/aula`)*\n\n- **Proibido reler teoria.**\n- Puxar da memória o que a fila marca como \"volta hoje\" e os reincidentes de `Erradas/`."
-    },
-    {
-      "id": "d000000000000001",
-      "type": "group",
-      "x": 0,
-      "y": 1230,
-      "width": 1340,
-      "height": 620,
-      "label": "FASE 3 E 4 — REVISÃO ESPAÇADA (ESCADAS DO COFRE), SINAL DE 80% E LOOP DE HIPERCORREÇÃO",
-      "color": "2"
-    },
-    {
-      "id": "d000000000000002",
-      "type": "text",
-      "x": 460,
-      "y": 1290,
-      "width": 420,
-      "height": 190,
-      "color": "5",
-      "text": "### 6️⃣ Bateria Intercalada no TEC (Slots S3 e S4)\n*Testing Effect + Interleaving*\n\n- Caderno de **20 a 30 questões FCC** misturando subtópicos.\n- O próprio teste já é a revisão ativa."
-    },
-    {
-      "id": "d000000000000003",
-      "type": "text",
-      "x": 80,
-      "y": 1560,
-      "width": 420,
-      "height": 240,
-      "color": "4",
-      "text": "### ✅ 7A. Acerto >= 80% (sinal verde)\n*Filtro Anti-Acúmulo*\n\n- **ZERO RELEITURA DA NOTA.**\n- Acertar já foi o ato de revisar.\n- A **próxima volta** vem das escadas do cofre (`aula-fila`, `plano-dia`, Agenda de releitura), não de uma data fixa.\n- Economiza tempo para avançar na LTE-RS."
-    },
-    {
-      "id": "d000000000000004",
-      "type": "text",
-      "x": 840,
-      "y": 1560,
-      "width": 420,
-      "height": 270,
-      "color": "1",
-      "text": "### 🚨 7B. Erro ou Dúvida (< 80%)\n*Gatilho de Hipercorreção (`/tec-erros`)*\n\n1. Registra no caderno `Erradas/ERRO <MATÉRIA>.md`.\n2. Abre a nota de `MATERIAS/` **só no parágrafo do erro**.\n3. Cria vacina / quadro de pares vizinhos.\n4. Volta pelo **Plano do dia** (janela de 30 dias) e, se treinado na `/aula`, pela **fila do S1**, até zerar."
-    }
-  ],
-  "edges": [
-    {
-      "id": "e000000000000001",
-      "fromNode": "b000000000000002",
-      "fromSide": "right",
-      "toNode": "b000000000000003",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "label": "Foco ativado"
-    },
-    {
-      "id": "e000000000000002",
-      "fromNode": "b000000000000003",
-      "fromSide": "right",
-      "toNode": "b000000000000004",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "label": "75-80% compreendido"
-    },
-    {
-      "id": "e000000000000003",
-      "fromNode": "b000000000000004",
-      "fromSide": "bottom",
-      "toNode": "c000000000000002",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "label": "Fim do dia"
-    },
-    {
-      "id": "e000000000000004",
-      "fromNode": "c000000000000002",
-      "fromSide": "right",
-      "toNode": "c000000000000003",
-      "toSide": "left",
-      "toEnd": "arrow",
-      "label": "Manhã seguinte (24h)"
-    },
-    {
-      "id": "e000000000000005",
-      "fromNode": "c000000000000003",
-      "fromSide": "bottom",
-      "toNode": "d000000000000002",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "label": "Espaçamento (+7d / +15d)"
-    },
-    {
-      "id": "e000000000000006",
-      "fromNode": "d000000000000002",
-      "fromSide": "bottom",
-      "toNode": "d000000000000003",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "label": "Acerto >= 80%"
-    },
-    {
-      "id": "e000000000000007",
-      "fromNode": "d000000000000002",
-      "fromSide": "bottom",
-      "toNode": "d000000000000004",
-      "toSide": "top",
-      "toEnd": "arrow",
-      "label": "Errou ou chutou"
-    },
-    {
-      "id": "e000000000000008",
-      "fromNode": "d000000000000004",
-      "fromSide": "right",
-      "toNode": "c000000000000003",
-      "toSide": "right",
-      "toEnd": "arrow",
-      "label": "Re-teste em S1 (aula-fila.py)"
-    }
-  ]
+	"nodes":[
+		{"id":"d000000000000001","type":"group","x":0,"y":1230,"width":1420,"height":400,"color":"2","label":"FASE 3 E 4 — REVISÃO ESPAÇADA (ESCADAS DO COFRE), SINAL DE 80% E LOOP DE HIPERCORREÇÃO"},
+		{"id":"a000000000000001","type":"group","x":0,"y":0,"width":1420,"height":410,"color":"5","label":"1. NATUREZA COGNITIVA DAS MATÉRIAS (COMO ESTUDAR CADA GRUPO)"},
+		{"id":"b000000000000001","type":"group","x":0,"y":480,"width":1420,"height":360,"color":"4","label":"FASE 1 — AVANÇO E CODIFICAÇÃO INICIAL (SLOT S2 · 90 MIN · PICO DO CÓRTEX PRÉ-FRONTAL)"},
+		{"id":"c000000000000001","type":"group","x":0,"y":900,"width":1420,"height":270,"color":"6","label":"FASE 2 — CONSOLIDAÇÃO SINÁPTICA DE 24H (SONO + SLOT S1 MATINAL · 30 MIN)"},
+		{"id":"a000000000000002","type":"text","text":"### 📜 1. Legislação e Reforma\n**LTE-RS · LTE Nacional · Reforma**\n\n- **Memória:** Declarativa Literal (Alta volatilidade)\n- **Avanço:** `/absorver-pdf` (1 lei por vez) + Letra da lei recolhida\n- **Leitura:** Contraste com a LC 87 + Grifo em prazos/alíquotas\n- **Prova:** Nomear *o que garante e o que nega* antes de marcar","x":30,"y":30,"width":315,"height":350,"color":"1"},
+		{"id":"a000000000000003","type":"text","text":"### 📐 2. Cont. Avançada, Custos e Exatas\n**Avançada · Custos · Estatística · MF**\n\n- **Memória:** Procedural (aprende-se fazendo)\n- **Avanço:** 1 exemplo curto, depois **papel e caneta**\n- **Proibido:** Ler resolução passivamente\n- **Revisão:** Baterias Intercaladas (*Interleaving*) misturando CPCs/tópicos","x":378,"y":30,"width":315,"height":350,"color":"2"},
+		{"id":"a000000000000004","type":"text","text":"### ⚖️ 3. Direitos e Auditoria\n**Tributário · Const · Adm · Emp · Aud**\n\n- **Memória:** Semântica e Contrastiva\n- **Avanço:** Zero releitura linear; guiado por `risco-heading.py`\n- **Foco:** Quadros de Confronto para **Pares Vizinhos** (ECD × ECF, Súmula 524)\n- **Revisão:** Caça à palavra trocada + Jurisprudência","x":726,"y":30,"width":315,"height":350,"color":"4"},
+		{"id":"a000000000000005","type":"text","text":"### 💻 4. Fluência de Dados, TI e Economia\n**BD/CD · TI · Finanças Públicas**\n\n- **Memória:** Sistêmica + Conceitual\n- **Avanço:** Fechar lacunas pela **Régua SEFAZ-SP** (Ramsey, Laffer, Tiebout, IA)\n- **Leitura:** Fluxogramas de entrada/saída e esquemas visuais\n- **Revisão:** Questões FCC (CE, GO, SP)","x":1074,"y":30,"width":315,"height":350,"color":"6"},
+		{"id":"b000000000000002","type":"text","text":"### 1️⃣ Pré-Teste (5 min)\n*Pre-testing Effect*\n\n- Ler a árvore de headings (`indice-materia.py`) ou passar o olho em **2 questões** do assunto antes de ler a teoria.\n- **Efeito:** você já sabe o que procurar ao ler (*pre-testing effect*).","x":30,"y":510,"width":360,"height":300,"color":"5"},
+		{"id":"b000000000000003","type":"text","text":"### 2️⃣ Leitura Ativa Fatiada (50 min)\n*Controle de Carga Cognitiva (Sweller)*\n\n- Ler bloco enxuto (ou resolver no papel em Exatas/Cont. Avançada).\n- **Regra dos 15 min:** Fechar os olhos por 30s e explicar mentalmente a regra recém-lida.\n- Conseguiu explicar sem olhar? **Avance.**","x":530,"y":510,"width":360,"height":300,"color":"4"},
+		{"id":"b000000000000004","type":"text","text":"### 3️⃣ Choque de Fixação (35 min)\n*Codificação Ativa Imediata*\n\n- Fazer **10 a 15 questões** imediatas ou rodar `/aula` no heading recém-estudado.\n- Transforma leitura passiva em traço sináptico inicial.","x":1030,"y":510,"width":360,"height":300,"color":"4"},
+		{"id":"c000000000000002","type":"text","text":"### 4️⃣ Sono (Noite)\n*Consolidação*\n\n- Dormir logo depois de estudar ajuda a consolidar o que foi visto. Passe o olho nas vacinas de 1 linha antes de encerrar o dia.","x":1030,"y":930,"width":360,"height":210,"color":"6"},
+		{"id":"c000000000000003","type":"text","text":"### 5️⃣ Slot S1 Matinal (30 min)\n*Recuperação Cega (`PY/aula-fila.py` + `/aula`)*\n\n- **Proibido reler teoria.**\n- Puxar da memória o que a fila marca como \"volta hoje\" e os reincidentes de `Erradas/`.","x":530,"y":930,"width":360,"height":210,"color":"3"},
+		{"id":"d000000000000002","type":"text","text":"### 6️⃣ Bateria Intercalada no TEC (Slots S3 e S4)\n*Testing Effect + Interleaving*\n\n- Caderno de **20 a 30 questões FCC** misturando subtópicos.\n- O próprio teste já é a revisão ativa.","x":530,"y":1260,"width":360,"height":340,"color":"5"},
+		{"id":"d000000000000003","type":"text","text":"### ✅ 7A. Acerto >= 80% (sinal verde)\n*Filtro Anti-Acúmulo*\n\n- **ZERO RELEITURA DA NOTA.**\n- Acertar já foi o ato de revisar.\n- A **próxima volta** vem das escadas do cofre (`aula-fila`, `plano-dia`, Agenda de releitura), não de uma data fixa.\n- Economiza tempo para avançar na LTE-RS.","x":1030,"y":1260,"width":360,"height":340,"color":"4"},
+		{"id":"d000000000000004","type":"text","text":"### 🚨 7B. Erro ou Dúvida (< 80%)\n*Gatilho de Hipercorreção (`/tec-erros`)*\n\n1. Registra no caderno `Erradas/ERRO <MATÉRIA>.md`.\n2. Abre a nota de `MATERIAS/` **só no parágrafo do erro**.\n3. Cria vacina / quadro de pares vizinhos.\n4. Volta pelo **Plano do dia** (janela de 30 dias) e, se treinado na `/aula`, pela **fila do S1**, até zerar.","x":30,"y":1260,"width":360,"height":340,"color":"1"}
+	],
+	"edges":[
+		{"id":"e000000000000001","fromNode":"b000000000000002","fromSide":"right","toNode":"b000000000000003","toSide":"left","label":"Foco ativado"},
+		{"id":"e000000000000002","fromNode":"b000000000000003","fromSide":"right","toNode":"b000000000000004","toSide":"left","label":"75-80% compreendido"},
+		{"id":"e000000000000003","fromNode":"b000000000000004","fromSide":"bottom","toNode":"c000000000000002","toSide":"top","label":"Fim do dia"},
+		{"id":"e000000000000004","fromNode":"c000000000000002","fromSide":"left","toNode":"c000000000000003","toSide":"right","label":"Manhã seguinte (24h)"},
+		{"id":"e000000000000005","fromNode":"c000000000000003","fromSide":"bottom","toNode":"d000000000000002","toSide":"top","label":"Espaçamento (+7d / +15d)"},
+		{"id":"e000000000000006","fromNode":"d000000000000002","fromSide":"right","toNode":"d000000000000003","toSide":"left","label":"Acerto >= 80%"},
+		{"id":"e000000000000007","fromNode":"d000000000000002","fromSide":"left","toNode":"d000000000000004","toSide":"right","label":"Errou ou chutou"},
+		{"id":"e000000000000008","fromNode":"d000000000000004","fromSide":"top","toNode":"c000000000000003","toSide":"left","label":"Re-teste em S1 (aula-fila.py)"}
+	]
 }

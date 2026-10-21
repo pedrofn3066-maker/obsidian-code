@@ -7,6 +7,7 @@
   body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 640px; margin: 60px auto; padding: 0 20px; line-height: 1.6; color: #1e293b; }
   a.bookmarklet { display: inline-block; padding: 12px 22px; background: #7c3aed; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 16px; cursor: grab; margin-right: 8px; }
   a.pdf { background: #0f766e; }
+  a.meta { background: #b45309; }
   code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
   ol { padding-left: 20px; }
   .aviso { background: #fef3c7; border-radius: 8px; padding: 12px 16px; margin-top: 24px; font-size: 0.95em; }
@@ -18,6 +19,7 @@
   (menu <strong>Visualizar → Mostrar Barra de Favoritos</strong>, se ela estiver escondida).</p>
 
   <p><a class="bookmarklet" id="bk" href="#">🎯 Guruja Bizu</a> <a class="bookmarklet pdf" id="bkpdf" href="#">📄 Guruja Bizu PDF</a></p>
+  <p><a class="bookmarklet meta" id="bkmeta" href="#">🗓️ Guruja Meta</a></p>
 
   <h2>Uso</h2>
   <ol>
@@ -25,6 +27,14 @@
     <li><strong>🎯 Guruja Bizu</strong>: baixa o texto em <code>guruja-bizu-AAAAMMDD-HHMM.md</code> e cada imagem do bizu como arquivo <code>guruja-bizu-…-img-N.png</code>. No texto, cada imagem aparece no lugar certo como <code>![imagem N](…)</code>. O Safari pode perguntar uma vez se permite baixar vários arquivos: permita.</li>
     <li><strong>📄 Guruja Bizu PDF</strong>: abre o bizu numa janela nova, só com o conteúdo, e chama a impressão. Na janela de impressão, use o menu <strong>PDF → Salvar como PDF</strong> (canto inferior esquerdo). Se o Safari bloquear a janela, permita pop-ups para o portal.guruja.com.br.</li>
     <li>Avise o Claude que já pode ler.</li>
+  </ol>
+
+  <h2>🗓️ Guruja Meta (todas as atividades da semana em um arquivo)</h2>
+  <ol>
+    <li>No Guruja, abra a <strong>Visão Geral</strong>, aba <strong>Meta atual</strong>, em <strong>Lista</strong>. Pode estar com a atividade fechada.</li>
+    <li>Clique em <strong>🗓️ Guruja Meta</strong>. O botão clica em <strong>Mostrar todas</strong>, abre uma atividade por vez, lê as abas <em>Assuntos abordados, Ementa, Material, Comandos, Questões e Bizu</em> e fecha. Um aviso roxo no canto mostra o andamento (uns 4 s por atividade; não mexa na página até acabar).</li>
+    <li>Baixa <code>guruja-meta-AAAAMMDD-HHMM.md</code> com a lista da meta, os reforços e o texto de cada atividade. Só texto: imagens não são baixadas (para elas, use o bizu).</li>
+    <li>Coloque o arquivo em <code>inbox/</code> e avise o Claude.</li>
   </ol>
 
   <div class="aviso">
@@ -152,10 +162,195 @@
 })();
   </script>
 
+  <script type="text/plain" id="codigometa">
+(async () => {
+  let aviso = null;
+  try {
+    const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+    const limpar = (t) => String(t || '').replace(/document\.addEventListener\('copy'[\s\S]*$/, '').replace(/[ \t ]+\n/g, '\n').replace(/\n[ \t ]+\n/g, '\n\n').replace(/\n{3,}/g, '\n\n').trim();
+    const norm = (t) => String(t || '').replace(/\s+/g, ' ').trim();
+    const limite = window.__gmLimite || 9999;
+    const clk = (el) => { for (const ev of ['pointerdown', 'mousedown', 'pointerup', 'mouseup', 'click']) el.dispatchEvent(new MouseEvent(ev, { bubbles: true, cancelable: true, button: 0, view: window })); };
+    const porTexto = (re, sel) => [...document.querySelectorAll(sel || 'button,[role="tab"]')].find(e => re.test(norm(e.innerText)));
+    const diag = () => 'url=' + location.pathname + location.search + ' · largura=' + innerWidth + ' · tabelas=' + document.querySelectorAll('table').length + ' · abas/botões=' + [...document.querySelectorAll('button,[role="tab"]')].map(b => norm(b.innerText)).filter(t => t && t.length < 28).slice(0, 22).join(' | ');
+    aviso = document.createElement('div');
+    aviso.style.cssText = 'position:fixed;z-index:2147483647;right:12px;bottom:12px;background:#7c3aed;color:#fff;padding:10px 14px;border-radius:8px;font:600 14px sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.4)';
+    document.body.appendChild(aviso);
+    const say = (t) => { aviso.textContent = 'Guruja Meta: ' + t; };
+    if (!/visao-geral/.test(location.pathname)) { aviso.remove(); alert('Abra a Visão Geral do Guruja (menu lateral), aba Meta atual, em Lista, e clique de novo.\n\n' + diag()); return; }
+    const fechar = async () => { const f = document.querySelector('[aria-label="Fechar atividade"]'); if (f) { f.click(); await sleep(700); } };
+    await fechar();
+    const bMeta = porTexto(/^Meta atual$/);
+    if (bMeta && bMeta.getAttribute('data-state') === 'inactive') { clk(bMeta); await sleep(1000); }
+    const bLista = porTexto(/^Lista$/);
+    if (bLista) { clk(bLista); await sleep(800); }
+    const bAt0 = porTexto(/^Atividades\s*\|/);
+    if (bAt0) { clk(bAt0); await sleep(1200); }
+    const mostrar = porTexto(/^Mostrar todas$/, 'button');
+    if (mostrar) { clk(mostrar); await sleep(1500); }
+
+    const ehAtiv = (tb) => /T[íi]tulo/.test(tb.innerText) && /Disciplina/.test(tb.innerText);
+    const lerLinhas = () => {
+      const out = [];
+      const nomes = [...document.querySelectorAll('button')].map(b => norm(b.innerText)).filter(t => /^(Principais|SOS)$/.test(t));
+      const tabelas = [...document.querySelectorAll('table')].filter(ehAtiv);
+      tabelas.forEach((tb, k) => {
+        const cab = [...tb.querySelectorAll('tr')][0];
+        const heads = cab ? [...cab.querySelectorAll('th,td')].map(c => norm(c.innerText)) : [];
+        const idx = (re, def) => { const j = heads.findIndex(h => re.test(h)); return j >= 0 ? j : def; };
+        const iN = idx(/^#$/, 1), iD = idx(/^Disciplina/, 2), iT = idx(/^T[íi]tulo/, 3), iP = /Prioridade/.test(tb.innerText) ? idx(/^Prioridade/, 4) : -1;
+        [...tb.querySelectorAll('tbody tr')].forEach((tr) => {
+          const tds = [...tr.querySelectorAll('td')];
+          if (tds.length <= iT) return;
+          out.push({ tr, iT, secao: (tabelas.length > 1 && nomes[k]) || 'Atividades', n: norm(tds[iN].innerText), disc: norm(tds[iD].innerText), titulo: norm(tds[iT].innerText), prio: iP >= 0 && tds[iP] ? norm(tds[iP].innerText) : '' });
+        });
+      });
+      return out;
+    };
+    const ativ = lerLinhas();
+    if (!ativ.length) { aviso.remove(); alert('Não achei a lista de atividades. Deixe a Visão Geral aberta em Meta atual > Lista e clique de novo.\n\n' + diag()); return; }
+
+    const reforcos = [];
+    const bRef = porTexto(/^Refor[cç]os\s*\|/);
+    if (bRef) {
+      clk(bRef); await sleep(1500);
+      for (const tb of document.querySelectorAll('table')) {
+        if (ehAtiv(tb) || !/Disciplina/.test(tb.innerText)) continue;
+        for (const tr of tb.querySelectorAll('tbody tr')) { const c = [...tr.querySelectorAll('td')].map(td => norm(td.innerText)).filter(Boolean); if (c.length) reforcos.push(c.join(' · ')); }
+      }
+      if (!reforcos.length) { const el = document.querySelector('[id$="content-reinforcement"]'); if (el) for (const l of limpar(el.innerText).split('\n').map(norm).filter(Boolean).slice(0, 40)) reforcos.push(l); }
+      const bAt = porTexto(/^Atividades\s*\|/);
+      if (bAt) { clk(bAt); await sleep(1200); }
+    }
+    const painel = document.querySelector('[id*="content-current_target"]') || document.querySelector('main') || document.body;
+    const cab = limpar((painel.innerText || '').split(/\nLista\n/)[0]).replace(/\n/g, ' · ');
+    const tituloMeta = (cab.match(/Meta\s+\d+[^·]*·\s*[^·]+/) || [cab.slice(0, 80)])[0].trim();
+    const todas = ativ;
+    say('lista com ' + todas.length + ' atividades e ' + reforcos.length + ' reforços');
+    await sleep(600);
+
+    const mdNo = (n, w) => {
+      if (n.nodeType === 3) return n.textContent;
+      if (n.nodeType !== 1) return '';
+      const tag = n.tagName.toLowerCase();
+      if (tag === 'script' || tag === 'style') return '';
+      let inner = [...n.childNodes].map(c => mdNo(c, w)).join('');
+      if (tag === 'br') return '\n';
+      const cs = w.getComputedStyle(n);
+      const tachado = /line-through/.test(cs.textDecorationLine || cs.textDecoration || '');
+      const negrito = parseInt(cs.fontWeight, 10) >= 600 || tag === 'b' || tag === 'strong';
+      const miolo = inner.trim();
+      if (miolo && tachado) inner = inner.replace(miolo, '~~' + miolo + '~~');
+      else if (miolo && negrito && !/^(h\d|th|button)$/.test(tag)) inner = inner.replace(miolo, '**' + miolo + '**');
+      return /^(p|div|li|tr|h\d|ul|ol|table)$/.test(tag) ? '\n' + inner + '\n' : inner;
+    };
+    const urlDe = (raw) => { try { return new URL(raw, location.href).href; } catch (e) { return ''; } };
+    const coletarLinks = (raiz, aba, saida) => {
+      const add = (a) => { const raw = a.getAttribute('href') || a.getAttribute('data-href') || ''; if (!raw || /^(javascript:|#)/i.test(raw)) return; const h = urlDe(raw); if (h && !saida.some(x => x.h === h)) saida.push({ aba, h, t: norm(a.innerText) || norm(a.getAttribute('aria-label')) || h }); };
+      raiz.querySelectorAll('a[href]').forEach(add);
+      for (const f of raiz.querySelectorAll('iframe')) { try { f.contentDocument.querySelectorAll('a[href]').forEach(add); } catch (e) {} }
+    };
+    const resumirQuestoes = (txt) => {
+      const flat = norm(txt);
+      const re = /ID:\s*(\d+)\s*T[íi]tulo:\s*(.+?)\s*Banca:\s*(.+?)\s*Quest[õo]es:\s*(\d+)\s*Tempo ideal:\s*(\S+)\s*Tempo m[áa]ximo:\s*(\S+)/g;
+      const out = [];
+      let m;
+      while ((m = re.exec(flat))) out.push('- caderno TEC #' + m[1] + ' — ' + m[2] + ' · banca ' + m[3] + ' · ' + m[4] + ' questões · tempo ideal ' + m[5] + ' · máximo ' + m[6]);
+      return out.length ? out.join('\n') : txt;
+    };
+    const ABAS = ['Assuntos abordados', 'Ementa', 'Material', 'Comandos', 'Questões', 'Bizu'];
+    const gatilho = (nome) => [...document.querySelectorAll('button[aria-controls]')].find(e => norm(e.innerText) === nome && !(e.getAttribute('aria-controls') || '').includes('-content-'));
+    const blocos = [];
+    const total = Math.min(todas.length, limite);
+
+    for (let i = 0; i < total; i++) {
+      const item = todas[i];
+      say((i + 1) + '/' + total + ' · ' + item.disc + ' ' + item.titulo.slice(0, 28));
+      const linhas = lerLinhas();
+      const alvo = linhas.find(l => l.n === item.n && l.titulo === item.titulo && l.secao === item.secao) || linhas[i];
+      const bloco = { item, secoes: [], codigo: '', status: '', erro: '' };
+      if (!alvo) { bloco.erro = 'linha não achada'; blocos.push(bloco); continue; }
+      alvo.tr.querySelectorAll('td')[alvo.iT].click();
+      let ok = false;
+      for (let t = 0; t < 20 && !ok; t++) { await sleep(400); ok = !!gatilho('Comandos'); }
+      if (!ok) { bloco.erro = 'painel da atividade não abriu'; blocos.push(bloco); await fechar(); continue; }
+      await sleep(500);
+      for (const nome of ABAS) {
+        const g = gatilho(nome);
+        if (g && g.getAttribute('data-state') !== 'open') { g.click(); await sleep(450); }
+      }
+      await sleep(1100);
+      const corpo = document.body.innerText;
+      bloco.codigo = (corpo.match(/Código:\s*([^\s]+)/) || [])[1] || '';
+      bloco.status = (corpo.match(/Status:\s*([^\n]+)/) || [])[1] || '';
+      bloco.url = location.href;
+      bloco.links = [];
+      for (const nome of ABAS) {
+        const g = gatilho(nome);
+        const p = g && document.getElementById(g.getAttribute('aria-controls'));
+        if (!p) continue;
+        const partes = [];
+        const proprio = norm(p.innerText);
+        const semLegenda = limpar(p.innerText).replace(/Convenção visual[\s\S]*?Fora do programa\s*/, '').trim();
+        if (proprio && semLegenda) partes.push(nome === 'Questões' ? resumirQuestoes(semLegenda) : semLegenda);
+        for (const f of p.querySelectorAll('iframe')) {
+          try {
+            const d = f.contentDocument;
+            let tx = nome === 'Ementa' ? limpar(mdNo(d.body, f.contentWindow)).replace(/Convenção visual[\s\S]*?Fora do programa\s*/, '') : limpar(d.body.innerText);
+            if (nome === 'Ementa' && tx) tx = '(**negrito** = nesta atividade · ~~tachado~~ = já abordado · normal = pendente)\n\n' + tx;
+            if (tx.length > 0) partes.push(tx);
+          } catch (e) {}
+        }
+        if (nome === 'Questões') {
+          for (const bt of p.querySelectorAll('button,a,[role="button"]')) {
+            if (!/Resolver/i.test(bt.innerText || '') || p.querySelector('a[href]')) continue;
+            const a = bt.closest('a[href]') || bt.querySelector('a[href]');
+            const raw = (a && a.getAttribute('href')) || bt.getAttribute('href') || bt.getAttribute('data-href') || '';
+            partes.push(raw ? '- Resolver questões: ' + urlDe(raw) : '- Resolver questões: sem URL no DOM. Botão: ' + bt.outerHTML.slice(0, 300).replace(/\s+/g, ' '));
+          }
+        }
+        coletarLinks(p, nome, bloco.links);
+        const unico = partes.filter((x, k) => partes.indexOf(x) === k);
+        if (unico.length) bloco.secoes.push({ nome, texto: unico.join('\n\n') });
+      }
+      blocos.push(bloco);
+      await fechar();
+    }
+
+    const agora = new Date();
+    const pd = (n) => String(n).padStart(2, '0');
+    const stamp = agora.getFullYear() + pd(agora.getMonth() + 1) + pd(agora.getDate()) + '-' + pd(agora.getHours()) + pd(agora.getMinutes());
+    let md = '# Guruja — ' + tituloMeta + '\n\n- capturado em: ' + agora.toLocaleString('pt-BR') + '\n- resumo da meta: ' + cab + '\n- atividades lidas: ' + blocos.length + ' de ' + todas.length + '\n- reforços: ' + reforcos.length + '\n\n---\n\n## Lista da meta\n\n| # | Disciplina | Título | Prioridade | Seção |\n| --- | --- | --- | --- | --- |\n';
+    for (const b of blocos) { const x = b.item; md += '| ' + x.n + ' | ' + x.disc + ' | ' + x.titulo.replace(/\|/g, '/') + ' | ' + x.prio + ' | ' + x.secao + ' |\n'; }
+    if (reforcos.length) md += '\n## Reforços (disciplina · grau · relevância)\n\n' + reforcos.map(r => '- ' + r).join('\n') + '\n';
+    md += '\n---\n\n## Atividades\n';
+    for (const b of blocos) {
+      const x = b.item;
+      md += '\n### [' + x.secao + ' ' + x.n + '] ' + x.disc + ' — ' + x.titulo + '\n\n- prioridade: ' + (x.prio || '—') + (b.codigo ? ' · código: ' + b.codigo : '') + (b.status ? ' · status: ' + b.status : '') + (b.url ? '\n- link da atividade: ' + b.url : '') + '\n';
+      if (b.erro) md += '- ERRO ao ler: ' + b.erro + '\n';
+      for (const s of b.secoes) md += '\n#### ' + s.nome + '\n\n' + s.texto + '\n';
+      if (b.links && b.links.length) md += '\n#### Links\n\n' + b.links.map(l => '- [' + l.t.replace(/[\[\]]/g, '') + '](' + l.h + ') (' + l.aba + ')').join('\n') + '\n';
+    }
+    window.__gmMd = md;
+    aviso.remove();
+    if (window.__gmDry) return md;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([md], { type: 'text/markdown;charset=utf-8' }));
+    a.download = 'guruja-meta-' + stamp + '.md';
+    document.body.appendChild(a); a.click(); a.remove();
+    alert('Pronto! guruja-meta-' + stamp + '.md\n' + blocos.length + ' atividades · ' + md.length + ' caracteres' + (blocos.some(b => b.erro) ? '\nCom erro em: ' + blocos.filter(b => b.erro).map(b => b.item.n).join(', ') : ''));
+  } catch (e) {
+    if (aviso) aviso.remove();
+    alert('Erro: ' + e.message + '\n' + location.pathname);
+  }
+})();
+  </script>
+
   <script>
     const linha = (id) => document.getElementById(id).textContent.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).join(' ');
     document.getElementById('bk').href = 'javascript:' + encodeURIComponent(linha('codigo'));
     document.getElementById('bkpdf').href = 'javascript:' + encodeURIComponent(linha('codigopdf'));
+    document.getElementById('bkmeta').href = 'javascript:' + encodeURIComponent(linha('codigometa'));
   </script>
 </body>
 </html>

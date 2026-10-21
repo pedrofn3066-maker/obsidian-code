@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-14
+atualizado: 2026-10-21
 ---
 
 # Agenda
@@ -26,13 +26,13 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 ## Reforma Tributária
 
-**Treinado:** [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (bloco `13/10`, 11 entradas)
+**Treinado:** [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] (21/10, art. 33), [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (blocos `21/10` e `13/10`)
 
 > [!todo] Próxima sessão
-> Começar pelo que a fila traz de volta em 14/10 (Operacionalização). Depois atacar os dois reincidentes em aberto com outro ângulo: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81. Conferir no texto da lei o que veio só de apostila (cashback, cesta, guarda de documentos e IS).
+> No S1 de 22/10, refazer com outra redação os dois erros do simplificado do split (**é opcional**; **ordem de pagamento**: cronológica do documento fiscal, 1º o período com adquirente não contribuinte do regime regular, sobra ao fornecedor em até 3 dias úteis) e confirmar com outro ângulo **quem fixa o percentual**. Depois, ainda no heading do split: **art. 34** (liquidação, parcelas proporcionais, recebíveis, prestadores sem responsabilidade tributária) e **art. 35** (implementação gradual, adoção facultativa por ato conjunto). Reincidentes em aberto de 13/10: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81.
 
-> [!info]- Desempenho (13/10, /aula)
-> **30 de 41** (73%): Exportações 9/11, omissão de receita 3/6, IS 4/6, cashback 6/9, importação 3/3, operacionalização 5/6. Padrões: contaminação de regra vizinha (4), detalhe que a nota omite (4), prazos em sequência (2), desconfiança de literal (1). Reincidentes em aberto: guarda de documentos e prazos do cashback. Funcionou: separar substituição de solidariedade e Municípios/DF de todos os entes.
+> [!info]- Desempenho (21/10, /aula)
+> **1 de 3** (33%), todos no art. 33 do split, estilo FCC: simplificado é opcional (errou), quem fixa o percentual, com vedação a um só tributo (acertou), ordem de pagamento dos débitos (errou). Padrão: **regra trocada ou filtro inventado** ("obrigatório" no lugar de "opcional"; "qualquer período" no lugar do período com adquirente não contribuinte), e os dois erros eram reincidentes de 12/10. A desconfiança de item literal não apareceu. Funcionou: reconhecer a cópia da lei no item sobre quem fixa o percentual.
 
 ## Direito Financeiro (LRF, Bloco VII)
 

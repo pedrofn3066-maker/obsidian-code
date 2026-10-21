@@ -178,6 +178,8 @@ Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errad
 
 **Concluído** quando o log tem uma linha por item do lote, cada errado tem a entrada no caderno (com o link no log), as validações do `registro.md` passaram e o painel foi regenerado (ou não existe).
 
+**Grifo do erro na nota (pedido do Pedro, 21/10/2026):** todo item errado (e `certa-motivo-errado`) também **grifa em vermelho, na própria nota de `MATERIAS/` (ou `SEFAZ RS/`, `LTM ISS SANTOS/`), o trecho que o item testou**, para a revisão ver o ponto fraco no texto. Regras e validação em [registro.md](registro.md), item 2b. É a única escrita permitida na nota, e só envolve texto que já existe.
+
 Banca IBAM: se o trecho for de matéria comum aos dois concursos e ele tiver trazido estilo de cobrança, registre também (regra 8 do `CLAUDE.md`).
 
 ## Passo 8 — atualizar a Agenda (ao fechar a sessão, só com o "sim")
@@ -193,7 +195,7 @@ A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedr
 
 ## Regras
 
-- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/`, nunca grifa a matéria por conta própria, e em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
+- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/` além do **grifo vermelho de erro** (registro.md, item 2b: só envolve texto existente, sem pedir "sim"); não grifa o resto por conta própria. Em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × PDF:** a nota é resumo e pode errar ou omitir. Em caso de conflito, o PDF (ou a lei oficial) manda; avise e não corrija a nota por conta própria.
 - Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`) × Bahia (`MATERIAS/P2 - Legislação Tributária Estadual (BA).md`). Em dúvida, pergunte.

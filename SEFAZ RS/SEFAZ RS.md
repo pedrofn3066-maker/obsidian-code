@@ -12,7 +12,7 @@ atualizado: 2026-10-16
 
 Painel de entrada para o concurso de **AFRE da SEFAZ-RS (banca FCC)**, que o edital ainda não definiu. A ideia: preparar já tudo o que não depende do edital, no nível de detalhe que a FCC usa, e deixar a parte gaúcha pronta para encaixar quando ele sair.
 
-**Como usar:** leia a [[#1. O que se sabe]] uma vez, consulte a [[#3. Matriz de cobertura]] para decidir o que estudar, e siga o [[Plano de ação SEFAZ RS]] na ordem. Este painel é revisado quando o edital sair (ver [[#7. Quando o edital sair]]).
+**Como usar:** leia a [[#1. O que se sabe]] uma vez, consulte a [[#3. Matriz de cobertura]] para decidir o que estudar, siga o [[Plano de ação SEFAZ RS]] na ordem e aplique o [[Protocolo Neurocientífico de Estudo e Revisão]] na execução de cada slot e matéria. Este painel é revisado quando o edital sair (ver [[#7. Quando o edital sair]]).
 
 > [!todo] Próximas ações do plano
 > ```tasks

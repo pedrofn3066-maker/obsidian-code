@@ -1,0 +1,86 @@
+---
+materia: P2 - Legislação Tributária Estadual (RS)
+tipo: gemini-resumos
+tags:
+---
+
+# 🤖 Resumos Claude: [[P2 - Legislação Tributária Estadual (RS)]]
+
+## 💭 Dúvidas respondidas
+
+### 21/10
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Interdependência de empresas (Lei 8.820, art. 2º, III)
+> **Pergunta:** erro da `/aula`: marquei "cônjuges e filhos maiores" somam no capital.
+>
+> **Explicação do Tutor:**
+> Duas empresas são ==interdependentes== por três caminhos: <span class="g-num">mais de 50%</span> do capital (somando o sócio, **cônjuges** e **filhos menores**), mesma pessoa na gerência (<span class="g-cond">sob qualquer denominação</span>) ou locação/transferência de **veículo** de carga. Filho maior não soma: quem tem 18 anos já é adulto e dono do próprio patrimônio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Caminho | Entra | Fica de fora |
+> > | --- | --- | --- |
+> > | Capital | sócio, acionistas, cônjuges, filhos menores | filhos maiores; 50% exatos |
+> > | Gerência | diretor ou sócio-gerente, qualquer título | exigir o título "diretor" |
+> > | Veículo | locar ou transferir, a qualquer título | — |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:261`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Considera-se × equipara-se à mercadoria (Lei 8.820, art. 2º, I e II)
+> **Pergunta:** erro da `/aula` (lote 2): marquei a energia elétrica como bem que se equipara à mercadoria. Reincidência.
+>
+> **Explicação do Tutor:**
+> ==Mercadoria== direta: bem móvel (novo, usado, semovente) e energia elétrica. ==Equipara-se== só o <span class="g-cond">importado</span>: para pessoa física, para PJ em uso, consumo ou ativo permanente, ou apreendido/abandonado. Truque: o que "equipara" vem de fora (importação).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Classe | Entra |
+> > | --- | --- |
+> > | Considera-se | móvel novo/usado, semoventes, energia elétrica |
+> > | Equipara-se | importado (PF; PJ uso/consumo/ativo; apreendido/abandonado) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:260`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Carne e produtos do abate: perda do estado natural (Lei 8.820, art. 2º, VI e parágrafo único)
+> **Pergunta:** erro da `/aula` (lote 2): marquei "reacondicionados" como o que tira o estado natural.
+>
+> **Explicação do Tutor:**
+> Carne ==resfriada ou congelada== continua em estado natural. Só <span class="g-cond">salga, secagem ou desidratação</span> tira. Acondicionar ou reacondicionar não industrializa e não tira. Ponto que a nota só traz no texto literal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Processo | Estado natural |
+> > | --- | --- |
+> > | Resfriar, congelar, (re)acondicionar | mantém |
+> > | Salga, secagem, desidratação | perde |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:263`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Limite de receita do optante pelo Simples (RICMS, Livro I, art. 1º, XIX)
+> **Pergunta:** erro da `/aula` (lote 4): no drill do teto de receita escrevi 360.00.
+>
+> **Explicação do Tutor:**
+> Para o RICMS, ==optante pelo Simples== é a ME ou EPP com receita bruta anual <span class="g-comp">igual ou inferior a</span> <span class="g-num">R$3.600.000,00</span>. Número sempre com o que ele regula: **teto anual de receita do optante**. Guarde "3,6 milhões".
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:438`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+> [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Mostruário × demonstração (RICMS, Livro I, art. 1º, XX e XXI)
+> **Pergunta:** erro da `/aula` (lote 4): chamei de demonstração a amostra enviada ao representante.
+>
+> **Explicação do Tutor:**
+> ==Mostruário== = amostra com valor comercial a <span class="g-comp">empregado ou representante</span> para apresentar a clientes. ==Demonstração== = remessa a **terceiros** em quantidade para **conhecer** o produto. Quem recebe decide.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Para quem | Finalidade |
+> > | --- | --- | --- |
+> > | Demonstração | terceiros | conhecer o produto |
+> > | Mostruário | empregado ou representante | apresentar a clientes |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:440`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]

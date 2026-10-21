@@ -59,7 +59,17 @@ except Exception:
     RS_DESDE = date(2026, 10, 19)
 
 PROVA = None   # data da prova que limita os intervalos; definida em main()
-NOTAS_SANTOS = {norm(p.stem) for p in (RAIZ / "LTM ISS SANTOS").rglob("*.md")}
+# LTM ISS SANTOS/ saiu do cofre em 18/10/2026 (fica no git, tag arquivo-iss-santos); o log da /aula e os
+# cadernos ainda citam estas notas, então a lista é fixa em vez de lida da pasta.
+NOTAS_SANTOS = {norm(n) for n in (
+    "P2 - Legislação Tributária Municipal de Santos",
+    "Direito Constitucional de Santos",
+    "ERRO DIREITO CONSTITUCIONAL DE SANTOS",
+    "ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS",
+    "Checklist Santos por bloco",
+    "MOC - AFTM Santos",
+    "LTM ISS SANTOS",
+)}
 
 
 # --------------------------------------------------------------------------- dados

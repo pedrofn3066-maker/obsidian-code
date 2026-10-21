@@ -78,6 +78,57 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/10
+
+> [!calendar]- 📅 21/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 21/10 10:33 · Reforma Tributária · Treino de Split payment (estilo FCC, item ilustrativo, sem lastro de prova) — o procedimento simplificado é opcional, não obrigatório
+> > Sobre o procedimento simplificado do split payment, é correto afirmar:
+> > - A) É obrigatório, e o procedimento padrão só vale quando o simplificado falha.
+> > - B) É obrigatório apenas para os prestadores de pagamento não regulados pelo Banco Central.
+> > - C) É vedado nas operações em que o adquirente não é contribuinte do regime regular.
+> > - D) É opcional e calcula os valores por percentual preestabelecido do valor das operações.
+> > - E) É opcional e calcula os valores pelo débito efetivamente incidente em cada operação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] Resposta — D: o simplificado é <span class="g-cond">opcional</span> e calcula os valores por <span class="g-num">percentual preestabelecido</span> do valor das operações
+> > > A e B trocam a regra: não há obrigatoriedade, o padrão e o simplificado convivem. A C inverte o sentido: quando o adquirente não é contribuinte do regime regular, o ato conjunto do CGIBS e da RFB pode até <span class="g-cond">impor</span> o simplificado enquanto o padrão não funcionar bem (§ 6º). A E mistura certo com errado: é opcional, mas o percentual <span class="g-cond">não guarda relação</span> com o débito efetivamente incidente (§ 2º, III).
+> >
+> > > [!warning] Pegadinha
+> > > Reincidência: em 12/10 você marcou Certo no item que dizia "obrigatório". Hoje caiu a mesma troca de novo. Guarde: o simplificado é um atalho opcional; o que a lei veda é aplicá-lo a só um dos dois tributos, não adotá-lo. Ressalva que confunde: falta de identificação dos valores de IBS e CBS pelo originador (§ 2º-A) <span class="g-cond">implica opção</span> pelo simplificado.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 33, caput: "O procedimento simplificado do split payment será opcional e obedecerá ao disposto neste artigo."
+> > > Art. 33, § 1º: "[...] os valores do IBS e da CBS a serem segregados e recolhidos pelo prestador de serviço de pagamento ou pela instituição operadora do sistema de pagamentos serão calculados com base em percentual preestabelecido do valor das operações."
+> > > Art. 33, § 2º, III: "não guardará relação com o valor dos débitos do IBS e da CBS efetivamente incidentes sobre a operação."
+> > > Art. 33, § 6º: "Ato conjunto do CGIBS e da RFB poderá determinar a utilização do procedimento simplificado [...] para as operações em que o adquirente não seja contribuinte do IBS e da CBS no regime regular, enquanto o procedimento padrão descrito no art. 32 não estiver em funcionamento em nível adequado [...]."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] · Fonte: nota linha 1372; Resumo LC 214 Tít. I (pdf-md linhas 753 a 767, p. 48–50). Lastro: o dispositivo, não a questão. Grifei em vermelho na nota: "opcional" (nota:1372).
+>
+> > [!question]- 21/10 10:33 · Reforma Tributária · Treino de Split payment (estilo FCC, item ilustrativo, sem lastro de prova) — ordem em que o valor do simplificado paga os débitos
+> > O valor recolhido pelo procedimento simplificado do split payment é utilizado para pagar os débitos do contribuinte:
+> > - A) em ordem de valor, do maior para o menor débito.
+> > - B) apenas nas operações em que o adquirente é contribuinte do regime regular.
+> > - C) em ordem cronológica do documento fiscal, começando pelos débitos mais antigos de qualquer período.
+> > - D) em ordem cronológica do documento fiscal, ficando o que sobrar retido como crédito do contribuinte.
+> > - E) em ordem cronológica do documento fiscal, começando pelos débitos do período em que o adquirente não é contribuinte do regime regular.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta — E: paga em <span class="g-comp">ordem cronológica do documento fiscal</span>, primeiro os débitos do período em que o adquirente <span class="g-cond">não é contribuinte do regime regular</span>; o que sobrar quita outros débitos no fim do período
+> > > A inventa uma ordem por valor que a lei não prevê. A B inverte o filtro: o primeiro grupo a ser pago é justamente o das operações com adquirente <span class="g-cond">não</span> contribuinte do regime regular. A C acerta "cronológica" mas erra o filtro: não são os mais antigos "de qualquer período", e sim os débitos do <span class="g-prazo">período de apuração</span> das operações com esse adquirente. A D erra o destino da sobra: ela não fica retida como crédito, volta ao fornecedor em <span class="g-prazo">até 3 dias úteis</span> da conclusão da apuração (§ 4º).
+> >
+> > > [!warning] Pegadinha
+> > > Você acertou metade ("cronológica") e errou o filtro. É o 2º registro seu neste ponto: em 12/10 o log já tinha erro em "ordem cronológica do documento fiscal". Sequência para decorar: 1º débitos do período com adquirente não regular; 2º outros débitos no fim do período; 3º sobra volta ao fornecedor.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 33, § 3º: "Os valores do IBS e da CBS recolhidos por meio do procedimento simplificado [...] serão utilizados para pagamento, em ordem cronológica do documento fiscal: I - de débitos não extintos do contribuinte decorrentes de operações ocorridas no período de apuração em que o adquirente não seja contribuinte do IBS e da CBS no regime regular; e II - de outros débitos não extintos do contribuinte, no final do período de apuração, caso remanesçam valores não utilizados nos termos do inciso I [...]."
+> > > Art. 33, § 4º: "O CGIBS e a RFB transferirão ao fornecedor, em até 3 (três) dias úteis contados da conclusão da apuração, os valores [...] recolhidos por meio do procedimento simplificado no período de apuração e não utilizados nos termos do § 3º [...]."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] · Fonte: nota linha 1373; Resumo LC 214 Tít. I (pdf-md linhas 765 a 771, p. 49). Lastro: o dispositivo, não a questão. Grifei em vermelho na nota: "(I) débitos do período das operações em que o adquirente não é contribuinte do regime regular" (nota:1373).
+
 ### 14/10
 
 > [!calendar]- 📅 14/10/2026 (1 dúvida · clique para expandir)

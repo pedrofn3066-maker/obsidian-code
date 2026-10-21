@@ -16,6 +16,14 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 21/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Interdependência de empresas: quem soma no capital (lote 1 da `/aula`); equipara × considera e perda do estado natural da carne (lote 2); teto do Simples e mostruário × demonstração do RICMS (lote 4)
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (5 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Split payment simplificado: opcional, percentual fixo e ordem de pagamento dos débitos (lote 4 da `/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (2 análises enxutas, com quadro).
+
 > [!calendar]- 📅 14/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
 >   * **Assunto:** Criptografia simétrica × assimétrica × híbrida e assinatura digital (3 erros da `/aula`)

@@ -41,6 +41,25 @@ Entra **todo item errado** e todo `certa-motivo-errado`. Acerto limpo só vai no
 - **Análise tutor enxuta (pedido do Pedro, 13/10/2026):** cada erro também ganha uma entrada em `Claude/Claude - <Matéria>.md` (formato de `.agents/skills/tutor/salvar.md`, nota criada se faltar, heading `### DD/MM`, registro no `Claude - Controle de Estudos Diários.md`), **só com três blocos**: **Explicação do Tutor** (3 a 4 linhas, `==termo==` e grifos), **📊 Quadro de Confronto** e **🔗 Na matéria**. Sem Palácio, mapa conceitual, dica de comportamento nem texto literal (esse fica no caderno `ERRO`, que o painel lê). Sem pedir "sim".
 - **Concluído** quando cada linha `errada` ou `certa-motivo-errado` do log tem a entrada no caderno e o link dela na coluna Caderno.
 
+## 2b. Grifo vermelho do erro na nota (pedido do Pedro, 21/10/2026)
+
+Para cada item `errada` ou `certa-motivo-errado`, grife **na nota** o trecho que o item testou, para ele ver o ponto fraco quando reler a matéria. Roda junto do item 2, sem pedir "sim".
+
+- **Marcação:** `<mark style="background:rgba(255,0,0,0.25)">trecho</mark>` (vermelho; o amarelo `#fff88f` continua sendo o grifo do `/tirar-duvida`). Pode ficar dentro ou fora de `g-prazo`/`g-cond`/`g-comp`/`g-num`; não aninhe dois vermelhos.
+- **Onde:** o **dado exato que o Pedro trocou** (ex.: `filhos menores`, `salga, secagem ou desidratação`), no resumo da nota **e** no `Texto literal` recolhido do mesmo dispositivo, quando houver. Trecho curto, nunca a linha toda. Já tem vermelho ali (erro anterior): não duplique, só acrescente se o dado for outro.
+- **Nunca:** lupa, ponte, heading, tracker, frontmatter, wikilink, bloco de código, callout de resposta. Nada de acrescentar ou reescrever texto: o texto sem os spans tem de ser o mesmo.
+- **Dispositivo que a nota não traz:** não acrescente (isso é `/triar-inbox` ou `/absorver-pdf`); diga no relato "não está na nota".
+- **Edição:** por índice de linha em Python (NBSP escondido), nunca `old_string` exato. Valide:
+  ```bash
+  python3 PY/grifos.py "<nota>"
+  git show HEAD:"<nota>" | python3 PY/grifos.py --limpo - > "$TMPDIR/antes.md"
+  python3 PY/grifos.py --limpo "<nota>" > "$TMPDIR/depois.md"
+  diff "$TMPDIR/antes.md" "$TMPDIR/depois.md" | grep -v '<mark' | head   # só pode mudar <mark>
+  ```
+  Se a nota tinha alteração não commitada antes, compare com a cópia que você leu antes de editar.
+- **Reincidência:** o vermelho fica. Quando o Pedro dominar o ponto (fila `Dominados`), ele mesmo remove ou pede para remover.
+- No relato (item 5) acrescente: `grifei em vermelho: <trechos> (nota:linha)`.
+
 ## 3. Painel de véspera
 
 Se `REVISAO DE VESPERA/` existir (até a prova de 18/10/2026), rode `python3 PY/revisao-vespera.py`. Ele regenera o painel e as notas por matéria e preserva "✍️ Minhas anotações". Lê `Questoes/Aula/*.md` e mostra: a coluna **Aula** (certas/feitas) no painel e na tabela de cada nota, o callout `🎓 Treino /aula` em cada tópico e, com 3+ itens no heading, o acerto da aula como mais um caderno no cálculo de prioridade. Os errados aparecem também em "Meus erros anteriores" pelo wikilink do caderno.
