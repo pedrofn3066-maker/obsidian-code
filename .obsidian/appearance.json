@@ -19,5 +19,6 @@
     "floating-status-bar",
     "painel",
     "radialStatusButAwesome"
-  ]
+  ],
+  "showViewHeader": true
 }
