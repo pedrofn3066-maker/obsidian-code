@@ -65,6 +65,100 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 ## - Conceitos Iniciais de Banco de Dados
 - [ ] status [dom:: 0] [peso:: 3]
+
+**SGBD e sistema de banco de dados** *(TEC · SGBD, p. 1–2)*
+
+<mark>SGBD</mark> = conjunto de programas que **cria e mantém** um banco de dados (dá suporte à criação, consulta e manutenção dos dados). Ex.: Oracle, MySQL, PostgreSQL, SQL Server. <mark>Sistema de banco de dados</mark> = banco de dados **+** SGBD.
+
+⚠️ Banco de dados (os dados) ≠ SGBD (o software) ≠ sistema de banco de dados (os dois juntos).
+
+Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualizam, excluem) os dados; o comando SQL é recebido pelo SGBD, que acessa o banco e devolve o resultado. No exemplo do PDF, o caixa da loja física e o site de compras são duas aplicações que acessam o mesmo banco de produtos e estoque (p. 2).
+
+**Processamento de arquivos × SGBD** *(p. 2–3)*: no processamento tradicional de arquivos, cada usuário tinha o seu arquivo (várias cópias da mesma planilha). Com banco de dados, as informações ficam <mark>reunidas em um único local</mark> e cada usuário ou programa acessa o que lhe interessa, sempre atualizado.
+
+**Características principais** *(p. 3–4; resumo p. 7)*
+
+| Característica | O que significa |
+| --- | --- |
+| <mark>Natureza autodescritiva</mark> | O SGBD contém a descrição detalhada da própria estrutura (estrutura de cada arquivo, tipos, restrições), guardada no **catálogo de dados**. No processamento tradicional, cada aplicação precisa conhecer a estrutura do arquivo. |
+| <mark>Isolamento entre programas e dados + abstração de dados</mark> | Os programas **não precisam ser alterados** quando a estrutura do banco muda: é a **independência de dados do programa**. A **abstração de dados** é a característica que a permite: o SGBD dá uma representação abstrata, sem detalhes de implementação. |
+| <mark>Múltiplas visões</mark> | Para cada grupo de usuários são exibidas **apenas as informações de seu interesse**. |
+| <mark>Compartilhamento de dados e transação multiusuário</mark> | Vários usuários e aplicações acessam os mesmos dados; o SGBD precisa **garantir o controle de concorrência**. As transações são unidades lógicas de trabalho que auxiliam o controle de concorrência e a consistência, com as quatro propriedades atomicidade, consistência, isolamento e durabilidade. |
+
+> [!tip]- Lupa: abstração × independência de dados do programa
+> **A ideia em uma frase:** a independência de dados do programa é o **resultado** (a aplicação não muda quando a estrutura muda) e a abstração de dados é o **meio** que a viabiliza (a aplicação enxerga o dado sem os detalhes de como ele é guardado).
+>
+> **O passo a passo:**
+> 1. Abstração: o SGBD sabe quantos bytes o campo `data` ocupa e onde ele está no disco, mas só informa à aplicação que o campo devolve uma data no formato dd/mm/aaaa (TEC · SGBD, p. 3–4).
+> 2. Independência: se um campo novo é incluído na tabela, nada muda para os programas que acessavam os outros dados da mesma tabela (p. 3).
+> 3. Contraste: no processamento de arquivos a estrutura está **embutida nos programas**; incluir um campo no arquivo obriga a alterar a aplicação (p. 3).
+>
+> **O erro clássico:** a banca inverte a comparação e diz que, no processamento tradicional de arquivos, as aplicações "não precisam conhecer" a estrutura dos dados (é o contrário), ou troca causa e efeito entre abstração e independência.
+
+**Características adicionais** *(p. 4–5)*
+
+- **Controle de redundância:** redundância é a duplicação desnecessária dos dados e pode levar à inconsistência; o SGBD deve controlá-la.
+- **Restrição de acesso não autorizado:** vale para quem é de fora (nenhum acesso) e para usuários do banco que só podem ver parte das informações.
+- **Processamento eficiente de consulta:** acesso eficiente e mecanismos de monitoramento e melhoria de desempenho.
+- **Backup e recuperação:** técnicas de recuperação em caso de falha ou erro (ex.: queda de energia no meio de uma compra) e ferramentas de backup contra falha de disco.
+- **Relacionamentos complexos:** o SGBD permite especificar relacionamentos entre os dados.
+- **Restrições de integridade:** regras que os dados devem obedecer (ex.: produto vencido não pode ser vendido; salário não pode ficar abaixo do mínimo).
+
+**Vantagens** *(p. 5–6)*
+
+- **Potencial para garantir padrões:** repositório único, com nome e formato dos dados padronizados.
+- **Tempo reduzido para desenvolver aplicações:** as aplicações podem ser desenvolvidas em paralelo à construção do banco, sem dependência.
+- **Flexibilidade:** criar campos ou alterar a estrutura é fácil.
+- **Disponibilidade de informações atualizadas:** o dado atualizado por um programa já aparece atualizado para todos.
+- **Economias de escala:** o custo médio cai quando novos projetos usam o mesmo banco, ao mesmo custo de manutenção.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: o catálogo é o objeto que materializa a natureza autodescritiva.
+> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)|Transações (Locks, ACID, etc.)]]: ACID e controle de concorrência estão desenvolvidos lá.
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: "múltiplas visões" liga a esse heading, ainda sem corpo.
+> - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: no projeto físico se escolhe o SGBD.
+> - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)|Arquitetura ANSI/SPARC]]: a separação entre aplicação e banco que dá a independência de dados.
+
+## - Arquitetura ANSI/SPARC (três esquemas)
+- [ ] status [dom:: 0] [peso:: 3]
+
+<mark>Arquitetura ANSI/SPARC</mark> (ou **arquitetura de três esquemas**), proposta em 1975 pelo ANSI: o objetivo é <mark>separar a aplicação do banco de dados físico</mark>, sem dependência desnecessária entre eles, e alcançar a **independência de dados** *(TEC · ANSI, p. 1–2)*.
+
+⚠️ **Não é a mesma coisa que as fases de projeto** (conceitual → lógico → físico): as fases são etapas percorridas para **construir** o banco; os três esquemas são um design abstrato de banco de dados (p. 2).
+
+| Nível | Esquema | O que descreve | Quantidade |
+| --- | --- | --- | --- |
+| **Interno** | esquema interno | estrutura **física**: como os dados são guardados no hardware, estruturas, índices, caminhos de acesso; é o nível de menor abstração | **um único** por banco |
+| **Conceitual** | esquema conceitual | estrutura do banco para uma **comunidade de usuários**: quais dados são guardados, como se relacionam, restrições; oculta detalhes de implementação | **um único** por banco |
+| **Externo (visão)** | esquemas externos ou visões do usuário | a parte do banco que interessa a um usuário ou grupo; oculta o resto e o que o usuário não está autorizado a acessar | **vários**, um por usuário (ou grupo) |
+
+**Mapeamento:** toda solicitação do usuário é feita no esquema externo, convertida para o conceitual e depois para o interno; essa conversão entre níveis é o <mark>mapeamento</mark> (p. 3). Os três esquemas são só descrição dos dados: os <mark>registros são armazenados apenas no nível interno</mark> (p. 4).
+
+**Independência de dados** *(p. 4–5)*: capacidade de **alterar um esquema de um nível sem alterar um esquema do nível mais alto**.
+
+| Tipo | Capacidade | Exemplo do PDF |
+| --- | --- | --- |
+| <mark>Lógica</mark> | alterar o esquema **conceitual** sem alterar o esquema **externo** | incluir o campo validade na tabela produto não afeta a aplicação que consulta o valor do produto |
+| <mark>Física</mark> | alterar o esquema **interno** sem alterar o conceitual (e, por consequência, o externo) | criar um índice para acelerar consultas não altera o esquema conceitual nem o externo; a única consequência é o ganho de desempenho |
+
+**Na prática, nos SGBDs atuais** *(p. 5–6)*: a maioria **não implementa por completo** a arquitetura. A <mark>independência física é alcançada na maioria dos SGBDs</mark>; a <mark>independência lógica é muito difícil</mark>, porque as aplicações dependem muito da estrutura lógica dos dados que acessam.
+
+> [!tip]- Lupa: mapeamento e independência lógica × física
+> **A ideia em uma frase:** cada nível esconde do de cima os detalhes do de baixo, então dá para mexer num nível sem quebrar quem está acima.
+>
+> **O passo a passo:**
+> 1. O usuário pede um dado no esquema **externo** (a visão dele).
+> 2. O pedido é convertido para o **conceitual** e depois para o **interno**: cada conversão é um mapeamento (TEC · ANSI, p. 3).
+> 3. Mudou o **interno** (ex.: índice novo)? Independência **física**: conceitual e externo seguem iguais.
+> 4. Mudou o **conceitual** (ex.: campo validade em produto)? Independência **lógica**: o externo da aplicação que só lê o valor segue igual (p. 4–5).
+>
+> **O erro clássico:** a banca troca os pares ("independência lógica é alterar o esquema interno"), diz que os registros ficam no nível conceitual ou externo (ficam só no interno), ou diz que a independência lógica é a fácil de obter nos SGBDs atuais (é a difícil).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fases de Projeto e Modelagem de Dados|Conceitos e Fases de Projeto]] e [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: as fases conceitual, lógica e física **não** são os três esquemas.
+> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #8 (independência de dados físicos) e a #9 (independência lógica de dados) cobrem o mesmo par.
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: índices (nível interno) e visões (nível externo), heading ainda sem corpo.
+
 ## - Conceitos e Fases de Projeto e Modelagem de Dados
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Organização de Arquivos e Métodos de Acesso
@@ -73,16 +167,129 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Transações (Locks, ACID, etc.)
 - [ ] status [dom:: 0] [peso:: 3]
+
+**Transação** *(TEC · Transações, p. 1)*: <mark>unidade lógica de trabalho</mark> que executa um ou mais comandos SQL (inserir, remover, modificar ou recuperar dados). Ao final, as alterações são **confirmadas ou descartadas**. Exemplo do PDF: a transação *transferência* debita a conta de origem e credita a de destino; só está completa quando as duas operações ocorrem.
+
+**Propriedades ACID** *(p. 1–3; resumo p. 8)*: devem ser garantidas pelo SGBD para assegurar a integridade e a validade das transações.
+
+| Propriedade | O que garante | Exemplo do PDF |
+| --- | --- | --- |
+| <mark>Atomicidade</mark> | a transação é **indivisível**: ou é executada por completo, ou não é executada | queda de energia depois de debitar a origem: a operação é desfeita e o valor volta para a conta de origem |
+| <mark>Consistência</mark> | leva o banco de um **estado consistente para outro estado consistente**; as restrições de integridade são sempre obedecidas | — |
+| <mark>Isolamento</mark> | cada transação é executada de forma isolada: uma transação não concluída não afeta outra em andamento | 1 unidade em estoque e 2 clientes comprando: só um consegue |
+| <mark>Durabilidade</mark> | os dados **permanecem registrados** independentemente de falha ou erro; garantida pelo sistema de recuperação (normalmente o **log**) | — |
+
+**Estados de uma transação** *(p. 3, conforme Navathe)*
+
+| Estado | Quando |
+| --- | --- |
+| **Ativo** | estado inicial; permanece nele enquanto executa |
+| **Parcialmente confirmada** | terminou a execução; as informações **ainda não foram gravadas** no disco |
+| **Confirmada** | após o commit; tudo é gravado **permanentemente** no disco |
+| **Falha** | uma verificação do estado parcialmente confirmada falha, ou a transação é abortada no estado ativo |
+| **Terminada** | sai do sistema; a que falhou ou abortou pode ser reiniciada depois pelo usuário |
+
+**Problemas de concorrência** *(p. 4–5)*: a concorrência ocorre quando duas ou mais transações acessam o mesmo dado ao mesmo tempo; se for **descontrolada**, surgem estes problemas.
+
+| Problema | Quando ocorre | Exemplo do PDF |
+| --- | --- | --- |
+| <mark>Leitura suja</mark> (*dirty read*) | a transação lê um dado alterado por outra que **ainda não foi confirmada** | estoque 10; A vende 2 (fica 8); B lê 8; A é abortada e o estoque volta a 10; B leu um dado sujo |
+| <mark>Leitura não repetitiva</mark> (*nonrepeatable read*) | a transação lê o **mesmo dado duas vezes** e obtém **valores diferentes** | A lê estoque 5; B atualiza para 3; A lê de novo e obtém 3 |
+| <mark>Leitura fantasma</mark> (*phantom read*) | a transação executa a **mesma consulta duas vezes** e obtém **número diferente de linhas** | outra transação inseriu ou excluiu linhas nesse intervalo |
+
+**Controle de concorrência** *(p. 5–7)*: busca prevenir esses problemas e preservar o **isolamento** e a **consistência**. Um <mark>bloqueio</mark> é uma variável associada a cada item do banco que expressa o estado do item para as operações possíveis.
+
+| Bloqueio | Estados | Regra |
+| --- | --- | --- |
+| **Binário** | 2: bloqueado / desbloqueado | bloqueado: quem quer acessar (ler **ou** escrever) entra na fila; na prática não é usado porque limita muito |
+| **Compartilhado / exclusivo** (leitura / gravação) | 3: bloqueado para leitura (**compartilhado**), bloqueado para gravação (**exclusivo**), desbloqueado | compartilhado ativo: outras transações podem pegar compartilhado, mas **não exclusivo**; exclusivo ativo: **nem compartilhado nem outro exclusivo**; só uma transação modifica o dado. Limita menos que o binário porque várias transações podem ler o mesmo dado |
+
+- <mark>Deadlock</mark> (impasse): duas ou mais transações têm bloqueios em objetos distintos, **cada uma quer o objeto da outra** e nenhuma libera o seu. Ex. do PDF: T1 tem a tabela 2 e quer a 1; T2 tem a tabela 1 e quer a 2 (p. 6–7).
+- <mark>Starvation</mark> (inanição): a transação **espera indefinidamente** por um recurso, o que pode acontecer se o SGBD dá prioridade mais alta a outras sem considerar o tempo de espera. Solução: política justa, como fila **FIFO** (p. 7).
+- **Controle por timestamp** (rótulo de tempo): a execução é ordenada pelo carimbo de data e hora de chegada; quem chegou antes executa primeiro. Diferente dos bloqueios, <mark>deadlocks não podem ocorrer</mark> (p. 7).
+
+**Níveis de isolamento** *(p. 7 e 9)*: com bloqueios, os SGBDs geralmente oferecem quatro níveis, que diferem pelos problemas que permitem. "Sim" = o problema **pode ocorrer** naquele nível.
+
+| Nível | Leitura suja | Leitura não repetitiva | Leitura fantasma |
+| --- | --- | --- | --- |
+| READ UNCOMMITTED | Sim | Sim | Sim |
+| READ COMMITTED | Não | Sim | Sim |
+| REPEATABLE READ | Não | Não | Sim |
+| SERIALIZABLE | Não | Não | Não |
+
+*(Quadro refeito a partir da figura do PDF, p. 7 e 9.)*
+
+> [!tip]- Lupa: níveis de isolamento e bloqueios
+> **A ideia em uma frase:** quanto mais alto o nível de isolamento, menos problemas de concorrência o SGBD permite; cada degrau do quadro elimina mais uma leitura anômala.
+>
+> **O passo a passo** (com o exemplo do estoque do PDF):
+> 1. A vende 2 unidades (10 → 8) e ainda não confirmou. Se B lê 8, é **leitura suja**: só acontece em READ UNCOMMITTED.
+> 2. A partir de READ COMMITTED, B só enxerga dado confirmado. Mas se A lê 5, B confirma 3 e A relê, A vê valores diferentes: **leitura não repetitiva**, que só some em REPEATABLE READ.
+> 3. Se a consulta de A devolve um número diferente de linhas porque B inseriu ou excluiu, é **leitura fantasma**: só SERIALIZABLE a evita.
+> 4. Nos bloqueios: o **exclusivo** barra qualquer outro bloqueio (nem leitura compartilhada nem outra escrita) enquanto durar, então ninguém lê o dado enquanto ele está sendo alterado; o **compartilhado** admite várias leituras ao mesmo tempo, mas barra o exclusivo (TEC · Transações, p. 5–6).
+>
+> **O erro clássico:** a banca inverte um "Sim/Não" do quadro (ex.: dizer que REPEATABLE READ ainda admite leitura não repetitiva), troca **deadlock** (espera circular por objetos) por **starvation** (espera indefinida por prioridade; a fila FIFO resolve), diz que timestamp também gera deadlock, ou atribui ao bloqueio compartilhado o que é do exclusivo.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Banco de dados relacional; modelo entidade-relacionamento; normalização|Banco de dados relacional; modelo ER; normalização]] (linhas 452–456 da nota): a questão FGV com as alternativas A–E (trigger, shared lock, exclusive lock, 2PC, 3PC) sobre o que evita *dirty read*. A regra do exclusive lock está aqui, na tabela de bloqueios.
+> - [[ERRO Fluência de Dados BD]]: entrada de 22/10 ("Transações: o que evita dirty read"), onde o caderno registra: Isolamento (o "I" do ACID) = locks; atomicidade em vários bancos = 2PC/3PC. O quadro de níveis de isolamento só existia lá como comentário do TEC.
+> - [[P2 - Fluência de Dados BD#RECUPERAÇÃO DE DADOS|Recuperação de dados]]: a durabilidade depende do sistema de recuperação e do log.
+> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 inclui, entre os itens da sublinguagem de dados, os limites da transação (início, confirmação e reversão).
+> - [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados|Conceitos Iniciais de Banco de Dados]]: compartilhamento de dados e transação multiusuário.
+
 ## - Visão (View), Triggers, Índices
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)
 - [ ] status [dom:: 0] [peso:: 3]
+
+Dois profissionais cuidam dos dados da organização, com nomes parecidos e papéis diferentes *(TEC · DBA, p. 1–3)*.
+
+| | **DBA** (Administrador de Banco de Dados) | **DA** (Administrador de Dados) |
+| --- | --- | --- |
+| **Foco** | o <mark>banco de dados propriamente dito</mark>: conhece a fundo o SGBD e cuida de tarefas práticas, ligadas a como os dados são guardados fisicamente | os <mark>dados em si</mark>: identifica os dados de interesse da organização; cuida do planejamento, da modelagem e da padronização |
+| **Tarefas (exemplos do PDF)** | definir o esquema do banco; melhorar a performance das consultas; gerenciar o controle de acesso; fazer backups; garantir a segurança; comprar software e hardware; dar suporte aos usuários | falar com os usuários para entender as necessidades; especificar os dados de interesse; escolher um modelo de dados; criar o dicionário de dados; documentar e padronizar os dados de uso comum |
+
+As tarefas do DA ocorrem principalmente **antes da construção** do banco, porque depois as mudanças são em menor escala (p. 1).
+
+⚠️ As questões tentam confundir misturando as funções: o DBA responde pelo banco em si; o DA pela modelagem e padronização dos dados, não pelo banco físico (p. 2).
+
+*Questão do PDF (p. 2):* CEBRASPE, Analista de Controle Externo (TCE-MG), 2018. Pergunta qual é atribuição da **administração de dados**. Gabarito **E**, "identificar, documentar e modelar os dados que serão armazenados e gerenciados". As outras alternativas (definir e criar tabelas e índices, monitorar e ajustar a performance, manter o tempo de resposta do SGBD, conhecer o funcionamento do SGBD) são do DBA.
+
+> [!tip]- Lupa: DBA × DA, como separar
+> **A ideia em uma frase:** DBA mexe no **banco físico**; DA cuida do **significado e da padronização dos dados**.
+>
+> **O passo a passo:**
+> 1. Pergunte: a tarefa mexe no banco e no SGBD (tabelas, índices, backup, performance, acesso, hardware)? É do **DBA**.
+> 2. Ou é sobre quais dados importam e como padronizá-los (necessidades dos usuários, modelo de dados, dicionário de dados)? É do **DA**.
+> 3. A pegadinha está nas listas do próprio PDF: "definir o **esquema do banco**" é do DBA, mas "escolher um **modelo de dados**" é do DA (p. 1–2).
+>
+> **O erro clássico:** a banca coloca uma tarefa de DBA (criar tabelas, ajustar performance) na lista do DA, como na alternativa A–D da questão CEBRASPE acima, ou atribui ao DBA a criação do dicionário de dados.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: o DA cria o dicionário de dados; o catálogo é a estrutura do SGBD que guarda os metadados.
+> - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados|Segurança em Banco de Dados]]: controle de acesso e segurança são tarefas do DBA; heading ainda sem corpo.
+> - [[ERRO Fluência de Dados BD]]: a entrada de 22/10 sobre SGBD federado cita "esquema, armazenamento e DBA próprios" em cada sistema membro.
+
 ## - Segurança em Banco de Dados
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Outros Tipos e Modelos de Bancos de Dados
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Catálogo e Dicionário de Dados
 - [ ] status [dom:: 0] [peso:: 3]
+
+O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD que <mark>armazena a descrição de todos os objetos do banco</mark> *(TEC · Catálogo, p. 1–2)*: nomes de tabelas e colunas, tipos de cada coluna, restrições, visões, índices, papéis dos usuários, funções, stored procedures, triggers e outras informações. Ou seja, guarda os <mark>metadados</mark> (dados sobre outros dados).
+
+- É o objeto que torna o banco <mark>autodescritivo</mark>: o banco conhece a própria estrutura.
+- Pode ser acessado pelos **usuários** e pelo **próprio SGBD**; por isso as aplicações não precisam guardar a estrutura dos dados (p. 1).
+- No SGBD relacional, costuma ficar em **tabelas especiais**, e o usuário acessa **views** criadas a partir delas. Exemplo do PDF: consultar o catálogo para saber se uma coluna é chave estrangeira de alguma outra tabela (p. 1–2).
+- ⚠️ Os usuários só têm permissão para **visualizar** o catálogo. Quem registra as alterações é o próprio SGBD: o usuário executa comandos DDL (ex.: CREATE TABLE, DROP INDEX) e o SGBD atualiza o catálogo (p. 2).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #4 (catálogo online dinâmico, consultável com a mesma linguagem dos dados) e a #10 (restrições de integridade guardadas no catálogo, não nos programas).
+> - [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados|Conceitos Iniciais de Banco de Dados]]: a natureza autodescritiva é uma das características do SGBD.
+> - [[P2 - Fluência de Dados BD#- Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)|DBA e DA]]: o DA cria o dicionário de dados.
+> - [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL|Consultas e Comandos em SQL]]: CREATE TABLE e DROP são os comandos que o SGBD registra no catálogo.
+
 
 # Bloco B:
 
@@ -160,6 +367,102 @@ Foram criadas para definir o que é necessário para que um SGBD seja considerad
 (https://www.tecconcursos.com.br/aulas/materias/141/assuntos/4953). 
 
 ![[Pasted image 20260820150332.png|724]]
+
+O **MER** é um dos modelos conceituais mais usados em projeto de banco de dados: representação **abstrata**, sem detalhes de implementação, de fácil entendimento mesmo por quem não é da área. Baseia-se em entidades, atributos e relacionamentos *(TEC · MER, p. 1)*.
+
+**Notação** *(p. 1–11; legendas p. 16–17)*
+
+| Componente | Representação | Núcleo |
+| --- | --- | --- |
+| **Entidade** | retângulo | "objeto" do mundo real, físico (cliente, veículo) ou abstrato (venda, conta bancária) |
+| **Atributo** | elipse | informação que caracteriza a entidade |
+| Atributo **composto** | estrutura de árvore, ligando o atributo aos subatributos | pode ser dividido em partes (Endereço → rua, número, bairro...) |
+| Atributo **multivalorado** | elipse de **borda dupla** | pode conter vários valores (telefone) |
+| Atributo **derivado** | elipse de **bordas pontilhadas** | obtido de outros atributos armazenados (idade, a partir da data de nascimento) |
+| Atributo-**chave** | nome **sublinhado** | único para cada registro da entidade (CPF) |
+| **Relacionamento** | losango | como as entidades se associam |
+| Entidade **fraca** | retângulo dentro de retângulo | não tem atributo-chave |
+| Relacionamento de **identificação** | losango de borda dupla | liga a entidade fraca à forte |
+| **Chave parcial** | sublinhado **pontilhado** | identifica a fraca entre as ligadas à mesma entidade forte |
+| Participação **total** | linha **dupla** | a entidade precisa estar no relacionamento para existir |
+| Participação **parcial** | linha **simples** | não é necessário estar no relacionamento |
+
+Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF); de **valor único** = um só valor (data de nascimento); **armazenado** = salvo no banco; **domínio** = conjunto de valores válidos do atributo.
+
+⚠️ **Composto × multivalorado** (p. 4): o composto se divide em vários atributos simples e **não contém mais de um valor**; o multivalorado **pode** assumir vários valores (não é obrigatório ter mais de um: a pessoa pode ter nenhum, um ou vários cursos de graduação).
+
+> [!tip]- Lupa: composto × multivalorado
+> **A ideia em uma frase:** composto é sobre **partes** de um valor; multivalorado é sobre **quantidade** de valores.
+>
+> **O passo a passo:** o PDF dá o teste: *uma pessoa pode ter mais de um nome?* Não, então `nome` é **composto** (prenome + sobrenome). *Uma pessoa pode ter mais de um curso superior?* Pode, então `curso de graduação` é **multivalorado**, mesmo que algumas pessoas tenham zero ou um (TEC · MER, p. 4).
+>
+> **O erro clássico:** a banca chama de multivalorado um atributo que só se divide em partes (endereço) ou de composto um que admite vários valores (telefone), ou exige que o multivalorado tenha sempre mais de um valor (o termo é *pode*).
+
+**Relacionamentos** *(p. 5–10)*
+
+- **Grau** = quantas entidades participam: 1 (unário), 2 (binário, o mais comum), 3 (ternário).
+- **Papel** = função da entidade no relacionamento; pode ser omitido nos binários, mas é essencial nos **recursivos**.
+- **Recursivo** (unário, auto-relacionamento): a entidade se relaciona com ela mesma. Ex.: Empregado *supervisiona* Empregado, com papéis de supervisor e supervisionado.
+- **Cardinalidade** = número **mínimo e máximo** de instâncias de uma entidade que podem estar associadas a outra, na notação **(x, y)**. Mínimo **1** = associação **obrigatória**; mínimo **0** = **opcional**. Na prática é comum representar só os máximos: **1:1**, **1:N** (e N:1) e **N:N**.
+- **Restrição de participação** = forma alternativa de representar a cardinalidade mínima: *total* (dependência de existência, linha dupla) × *parcial* (linha simples). Ex.: Departamento tem participação total (precisa ser gerenciado por um empregado); Empregado, parcial.
+- **Atributo de relacionamento**: propriedade do relacionamento, não de uma entidade. Ex.: a data de matrícula do aluno na disciplina vai no relacionamento, porque o aluno cursa várias disciplinas e a disciplina tem vários alunos.
+
+**Notação pé de galinha** *(p. 9; legenda refeita da figura)*: notação alternativa para a cardinalidade, que as bancas gostam de explorar.
+
+| Símbolo junto à entidade | Significado |
+| --- | --- |
+| traço + círculo | zero ou um |
+| um traço | um |
+| dois traços | um e apenas um |
+| "garra" + círculo | zero ou vários |
+| "garra" + traço | um ou vários |
+| "garra" | vários |
+
+> [!tip]- Lupa: ler a cardinalidade do lado oposto
+> **A ideia em uma frase:** a cardinalidade escrita junto de uma entidade diz **quantas ocorrências dela** se associam a **uma** ocorrência da outra entidade, então se lê olhando o lado oposto.
+>
+> **O passo a passo** (exemplo do PDF, p. 8–9): no desenho Aluno–Disciplina, junto de **Disciplina** está "um ou vários" e junto de **Aluno** está "zero ou vários". Leitura: um **aluno** cursa uma ou várias **disciplinas**; uma **disciplina** é cursada por nenhum ou vários **alunos**. Com só os máximos, fica N:N.
+>
+> **O erro clássico:** ler o símbolo do mesmo lado da entidade analisada (e inverter "zero ou vários" com "um ou vários"), ou confundir cardinalidade mínima (0 ou 1) com participação total/parcial.
+
+**Entidade fraca** *(p. 10–11)*: a entidade **forte** (proprietária) tem atributo-chave. A **fraca** não tem atributo capaz de identificar uma ocorrência sozinha, então **precisa estar associada a uma entidade forte para existir**, por um relacionamento de identificação. A **chave parcial** identifica a fraca entre as ligadas à mesma forte. Exemplo do PDF: Autor (CPF, nome) escreve Livro (só título). Livros diferentes podem ter o mesmo título, mas um autor não repete título; logo o par **(CPF, Título)** identifica o livro.
+
+> [!tip]- Lupa: forte × fraca e a chave parcial
+> **A ideia em uma frase:** a fraca só se identifica **pelo par** (chave da forte + chave parcial), e por isso não existe sem a forte.
+>
+> **O passo a passo:** Livro não tem chave própria (títulos repetem entre autores); dentro de **um** autor, o título não repete, então é chave **parcial** (sublinhado pontilhado). Identificar um livro = olhar (CPF do autor, Título) (TEC · MER, p. 11).
+>
+> **O erro clássico:** a banca diz que a entidade fraca "tem atributo-chave próprio", ou chama a chave parcial de chave primária da entidade fraca isoladamente.
+
+**MER estendido** *(p. 12–15)*: o MER básico descreve a maioria dos bancos e, segundo o professor, representa 95% do que as bancas cobram; o estendido agrega conceitos para modelagens mais complexas.
+
+- **Herança**: entidades com atributos em comum e características particulares. As **subclasses** (subtipos) herdam **todos os atributos e relacionamentos** da **superclasse** (supertipo). Ex.: Cliente → Cliente PF (CPF, data de nascimento) e Cliente PJ (CNPJ).
+- **Especialização** = definir subclasses a partir de uma entidade. **Generalização** = o caminho inverso, definir a superclasse a partir das subclasses.
+- Não há padrão de representação (também se usa um triângulo ligando a superclasse às subclasses).
+
+| Restrição | Pergunta que responde | Tipos |
+| --- | --- | --- |
+| <mark>Disjunção</mark> | a entidade pode pertencer a **mais de uma** subclasse? | **disjunta** ("d"): no máximo uma (veículo é carro **ou** moto); **sobreposição** ("o", *overlapping*): pode pertencer a mais de uma (pessoa pode ser trabalhador **e** estudante) |
+| <mark>Completude</mark> | a entidade da superclasse **tem que** pertencer a alguma subclasse? | **total**: tem que pertencer a uma (cliente é PF ou PJ, não só "cliente"); **parcial**: pode não pertencer a nenhuma (funcionário pode ser gerente, revisor ou só funcionário) |
+
+Uma restrição **não substitui** a outra; as combinações são disjunção total, disjunção parcial, sobreposição total e sobreposição parcial (p. 15).
+
+> [!warning]- Erro de digitação no PDF
+> Na p. 14, o exemplo de completude total diz "Cliente PJ (pessoa física)". Pelo contexto do próprio PDF (PF = pessoa física, PJ = jurídica), é erro de digitação; a nota segue o sentido do texto.
+
+> [!tip]- Lupa: disjunção × completude
+> **A ideia em uma frase:** são duas perguntas independentes sobre a mesma especialização: *quantas* subclasses por vez (disjunção) e *se é obrigatório* ter subclasse (completude).
+>
+> **O passo a passo:** (1) Pode estar em duas subclasses ao mesmo tempo? Não = disjunta; sim = sobreposição. (2) Pode ficar só na superclasse? Não = total; sim = parcial. Responda as duas e tem-se uma das quatro combinações. Ex. do PDF: cliente é PF **ou** PJ (nunca os dois, nunca nenhum) = disjunção total (TEC · MER, p. 13–15).
+>
+> **O erro clássico:** usar "total/parcial" para responder se pode pertencer a duas subclasses, ou "disjunta/sobreposição" para responder se é obrigatório pertencer a uma.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: o MER é a ferramenta da fase de modelagem conceitual (a questão IBAM Guarulhos Q39 cobrou a ordem das fases).
+> - [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional|Modelagem e Mapeamento ER-relacional]]: próximo passo, do MER para tabelas; heading ainda sem corpo.
+> - [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL|Consultas e Comandos em SQL]]: a chave primária composta da tabela LIVRO usa o mesmo par (CPF_AUTOR, TITULO) da entidade fraca.
+> - [[P2 - Fluência de Dados BD#NoSQL|NoSQL]]: atributo composto também aparece como atributo aninhado em documentos.
+
 
 
 
@@ -405,6 +708,156 @@ Insere os dados extraídos e transformados no destino final — geralmente um Da
 
 ## - Consultas e Comandos em SQL
 - [ ] status [dom:: 3] [peso:: 3]
+
+**SQL** *(TEC · SQL, p. 1)*: linguagem de consulta <mark>declarativa</mark>. Permite definir a estrutura do banco (criar tabelas e visões) e manipular os dados (inserir, remover, atualizar, consultar). Na consulta se especifica **qual resultado** se quer, **não como chegar nele**, o que dá liberdade ao SGBD para otimizar. É a linguagem de consulta **padrão dos SGBDs relacionais**; os SGBDs não seguem o padrão à risca, mas as diferenças são pequenas, o que facilita migrar de um para outro.
+
+### CREATE TABLE, tipos e restrições
+
+```sql
+CREATE TABLE ALUNO (
+  CPF CHAR(11) PRIMARY KEY,
+  Nome VARCHAR(50) NOT NULL,
+  Data_Nascimento DATE NOT NULL
+);
+```
+
+**Tipos de dados** *(p. 2–4)*: o tipo especifica o **domínio** do atributo.
+
+| Tipo | Regra |
+| --- | --- |
+| Inteiro | `INTEGER` ou `INT`; também `BIGINT` e `SMALLINT` (mudam o valor máximo e mínimo) |
+| Decimal | `DECIMAL(precisão, escala)` ou `NUMERIC(precisão, escala)`: precisão = total de dígitos; escala = dígitos à direita da vírgula |
+| Tamanho fixo | `CHAR(n)` ou `CHARACTER(n)`: cadeia menor é completada com brancos, ignorados na comparação |
+| Tamanho variável | `VARCHAR(n)` ou `CHARACTER VARYING(n)`: n é o máximo de caracteres |
+| Booleano | `BOOLEAN`: TRUE ou FALSE |
+| Data | `DATE`: só aceita datas válidas (mês não passa de 12) |
+| Hora | `TIME`: HH:MM:SS; admite precisão em segundos fracionários e fuso |
+
+Cadeias de caracteres: entre **aspas simples**, **diferenciam maiúsculas de minúsculas**, comparam com `>`, `>=`, `<`, `<=` (ordem alfabética: 'Casa' é menor que 'Piscina') e concatenam com <mark>`||`</mark> (`'abc' || '999'` resulta em `'abc999'`).
+
+> [!warning]- Formato de DATE no PDF
+> O PDF (p. 3) informa o formato DD-MM-YYYY para `DATE`, mas os exemplos das consultas usam `22/10/1958` e literais de data sem aspas (p. 12–13). Não tratar o formato como regra de prova sem conferir no SGBD.
+
+**CREATE DOMAIN** *(p. 4)*: cria um domínio personalizado.
+
+```sql
+CREATE DOMAIN TIPO_PLACA AS CHAR(7);
+```
+
+**Restrições** *(p. 4–8)*: mecanismos que garantem a integridade e a consistência dos dados.
+
+| Restrição | O que faz |
+| --- | --- |
+| `NOT NULL` | o atributo não aceita nulo; sem ela, o campo pode receber nulo |
+| `DEFAULT` | valor padrão usado quando o INSERT não informa o atributo |
+| `CHECK` | restrição de **regra de negócio**; o INSERT que a viola falha com erro. Ex. do PDF: `SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO >= 1045.00)` |
+| `UNIQUE` | o atributo não aceita valores repetidos |
+| `PRIMARY KEY` | equivale a `UNIQUE` **e** `NOT NULL` ao mesmo tempo. Chave simples: na coluna ou como `PRIMARY KEY (CPF)`; chave **composta**: obrigatoriamente na forma `PRIMARY KEY (a, b)` |
+| `FOREIGN KEY` | indica o atributo e a tabela referenciados (`REFERENCES tabela(atributo)`). Chave simples: na coluna ou como cláusula `FOREIGN KEY (...) REFERENCES ...`; chave **composta**: obrigatoriamente como cláusula. A tabela pode ter qualquer número de chaves estrangeiras |
+
+```sql
+PRIMARY KEY (CPF_AUTOR, TITULO)
+CPF_DONO CHAR(11) NOT NULL REFERENCES PESSOA(CPF)
+FOREIGN KEY (CPF_AUTOR, TITULO) REFERENCES LIVRO(CPF_AUTOR, TITULO)
+```
+
+> [!warning]- Erros de digitação nos exemplos do PDF
+> No exemplo de `VENDA_LIVRO` (p. 8) falta a vírgula depois de `CODIGO INT PRIMARY KEY`; e no `INSERT` com colunas fora de ordem (p. 10) faltam aspas em `'joaquim@dominio.com'`. Acima ficam só os trechos que ilustram a regra.
+
+**Integridade referencial** *(p. 8–9)*: o que fazer ao excluir ou atualizar uma linha **referenciada** por chave estrangeira (ex.: apagar a PESSOA cujo CPF está em CACHORRO). Ações, declaradas com `ON DELETE` e `ON UPDATE`:
+
+| Ação | Efeito |
+| --- | --- |
+| <mark>RESTRICT</mark> | **rejeita** a exclusão/atualização; é o padrão se nenhuma outra for especificada (segundo o PDF) |
+| <mark>SET NULL</mark> | permite e coloca **NULL** na chave estrangeira |
+| <mark>SET DEFAULT</mark> | permite e coloca o **valor padrão** definido na chave estrangeira |
+| <mark>CASCADE</mark> | permite e **propaga**: exclui/atualiza também a linha que referencia |
+
+```sql
+CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
+```
+
+> [!warning]- Conferir: RESTRICT como ação padrão
+> O PDF (p. 8) afirma que RESTRICT é a opção padrão do banco. Uma busca rápida (fontes não oficiais) indica que, no PostgreSQL, o padrão é NO ACTION, que se comporta como RESTRICT quando a restrição não é adiável. Conferir na documentação do SGBD antes de tratar como regra de prova.
+
+> [!tip]- Lupa: as quatro ações referenciais
+> **A ideia em uma frase:** a ação diz o que acontece com as linhas **filhas** (as que têm a chave estrangeira) quando a linha **pai** referenciada é excluída ou atualizada.
+>
+> **O passo a passo** (exemplo do PDF, p. 8–9): PESSOA tem Joaquim (CPF 09809485910) e CACHORRO tem Belinha com `CPF_DONO` = 09809485910. Excluir Joaquim:
+> 1. `RESTRICT`: a exclusão é **rejeitada**.
+> 2. `SET NULL`: Joaquim sai e a chave de Belinha vira **NULL**.
+> 3. `SET DEFAULT`: Joaquim sai e a chave de Belinha recebe o **valor padrão**.
+> 4. `CASCADE`: Joaquim sai e **Belinha também é excluída**. Em `ON UPDATE CASCADE`, mudar o CPF de Joaquim muda também o `CPF_DONO` de Belinha.
+>
+> **O erro clássico:** a banca troca o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes"), diz que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`), ou que sem cláusula a ação é CASCADE (o PDF diz RESTRICT).
+
+### Remover, limpar, inserir e atualizar
+
+| Comando | Efeito | A tabela continua? |
+| --- | --- | --- |
+| `DROP TABLE nome;` | remove **completamente** a tabela do banco | **não** |
+| `TRUNCATE TABLE nome;` | elimina **todas** as linhas; desempenho melhor que o DELETE; internamente é como um DROP seguido de recriar a tabela | **sim** |
+| `DELETE FROM nome;` | remove **todas** as linhas | **sim** (vazia) |
+| `DELETE FROM nome WHERE condição;` | remove só as linhas em que a condição é verdadeira (nenhuma, uma ou várias) | **sim** |
+
+> [!tip]- Lupa: DROP × TRUNCATE × DELETE
+> **A ideia em uma frase:** só o `DROP` leva a **tabela** embora; `TRUNCATE` e `DELETE` mexem só nas **linhas**.
+>
+> **O passo a passo:** o objetivo é esvaziar a tabela mantendo a estrutura: `TRUNCATE` (mais rápido) ou `DELETE` sem `WHERE`. O objetivo é tirar só algumas linhas: `DELETE ... WHERE`. O objetivo é apagar a própria tabela: `DROP TABLE` (TEC · SQL, p. 9, 11).
+>
+> **O erro clássico:** a banca diz que o `TRUNCATE` "remove a tabela do banco" ou que o `DROP` "mantém a estrutura"; ou troca o desempenho (o PDF diz que o `TRUNCATE` tem desempenho melhor que o `DELETE`).
+
+**INSERT** *(p. 10–11)*: insere novas linhas. Sem lista de colunas, os valores seguem **a ordem da tabela**; com lista, qualquer ordem. É possível **omitir** colunas que aceitam nulo (recebem NULL) e as com `DEFAULT` (recebem o padrão). Todas as restrições valem: valor do domínio; chave primária sem nulo e sem repetir; chave estrangeira apontando para valor que existe; `NOT NULL` sem nulo; `UNIQUE` sem repetir.
+
+```sql
+INSERT INTO ALUNO VALUES ('12345678912', 'Joaquim', TRUE, 'joaquim@dominio.com');
+INSERT INTO ALUNO (CASADO, EMAIL, NOME, CPF) VALUES (TRUE, 'joaquim@dominio.com', 'Joaquim', '12345678912');
+```
+
+**UPDATE** *(p. 11–12)*: o `WHERE` é **opcional**; sem ele, o atributo é atualizado em **todas** as linhas. O `SET` aceita vários atributos e operações aritméticas.
+
+```sql
+UPDATE ALUNO SET Nome = 'Joaquim Silva' WHERE CPF = '09409894910';
+UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17;
+```
+
+> [!warning]- Vírgula decimal no exemplo do PDF
+> O PDF escreve `valor * 1,2` (p. 12). Em SQL o separador decimal costuma ser o ponto (`1.2`); conferir antes de reproduzir em prova ou prática.
+
+### Consultas (SELECT)
+
+`SELECT atributos FROM tabelas WHERE condição;` *(p. 12–13)*. `*` devolve todos os atributos; o `WHERE` é **opcional**; operadores `=`, `>`, `>=`, `<`, `<=`, `<>` (diferente); lógicos `AND`, `OR`, `NOT`.
+
+- **Junção** *(p. 13–14)*: tabelas relacionadas por chave estrangeira; a **condição de junção** vai no `WHERE`: `SELECT Nome, Titulo FROM Autor, Livro WHERE CPF = CPF_Autor AND VALOR < 100;`
+- **Nomes iguais em relações diferentes** *(p. 15)*: qualificar com `RELACAO.atributo`. Apelidos: `FROM FUNCIONARIO F, DEPARTAMENTO D` ou `FUNCIONARIO AS F`; renomear coluna: `NOME AS 'Aniversariante'`.
+
+| Operador | Função |
+| --- | --- |
+| `DISTINCT` | logo após o `SELECT`; devolve só valores **distintos** (sem repetição) |
+| `BETWEEN` | valor **pertence a um intervalo**; <mark>inclui os extremos</mark> (`IDADE BETWEEN 20 AND 60` traz 20 e 60); vale também para datas |
+| `LIKE` | **casamento de padrão** em cadeia. Curingas: <mark>`%`</mark> = qualquer cadeia, inclusive vazia (zero, um ou vários caracteres); <mark>`_`</mark> = **um único** caractere. `'A%'` começa com A; `'_b%'` tem b na 2ª posição |
+| `IS NULL` / `IS NOT NULL` | testa se o valor é (ou não é) nulo |
+| `IN` | atributo **pertence a um conjunto** de valores; equivale a vários `OR` (`CATEGORIA IN ('Higiene', 'Comida')`) |
+
+**Funções de agregação** *(p. 18)*: recebem várias linhas e devolvem **um único valor**: `COUNT` (quantidade de linhas), `MAX`, `MIN`, `AVG` (média aritmética), `SUM` (soma). Ex.: `SELECT COUNT(nome) FROM FUNCIONARIOS WHERE SALARIO > 5000.00;`
+
+**ORDER BY** *(p. 18–19)*: vem **depois do `WHERE`**. `ASC` é **opcional** (crescente é o padrão); o decrescente **exige `DESC`**. Funciona com números, datas e qualquer tipo comparável.
+
+> [!tip]- Lupa: LIKE (% × _) e BETWEEN
+> **A ideia em uma frase:** no `LIKE`, `%` cobre **qualquer quantidade** de caracteres e `_` cobre **exatamente um**; o `BETWEEN` é um intervalo **fechado**.
+>
+> **O passo a passo:** `NOME LIKE 'A%'` traz quem começa com A (o `%` aceita zero ou mais caracteres, inclusive nenhum). `NOME LIKE '_b%'` exige **um** caractere qualquer e depois "b": o b fica na 2ª posição. `IDADE BETWEEN 20 AND 60` traz as idades 20, 21, ..., 60 (TEC · SQL, p. 16–17).
+>
+> **O erro clássico:** a banca troca `%` por `_` (dizer que `_` aceita vários caracteres, ou que `%` exige pelo menos um), ou diz que o `BETWEEN` **exclui** os extremos.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;|Conceitos e Fundamentos de Modelo Relacional]]: a diferença `PRIMARY KEY` × `UNIQUE` (a primária não aceita NULL) foi cobrada pela IBAM Guarulhos Q37; o PDF diz o mesmo (a primária equivale a UNIQUE + NOT NULL).
+> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 (sublinguagem de dados abrangente: definição de dados, visões, manipulação, restrições de integridade) e a #10 (integridade definida na linguagem relacional, não nos programas).
+> - [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)|Sublinguagens SQL]]: heading ainda vazio (o PDF desse tema veio em branco). O PDF de Catálogo chama `CREATE TABLE` e `DROP INDEX` de comandos DDL.
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: heading sem corpo; as consultas ficaram neste heading.
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)|Modelo Entidade-Relacionamento]]: a tabela LIVRO, com chave primária composta, é a entidade fraca Livro do MER.
+> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: os comandos DDL (CREATE, DROP) são registrados no catálogo pelo SGBD.
+
 
 
 ## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)

@@ -172,6 +172,119 @@ Diferença Competência − Caixa = R$80.000.
 
 <mark style="background:#fff88f">No regime de caixa, a compra tem como contrapartida uma conta de resultado — D Compra de Mercadorias (despesa) / C Caixa — regime que não é usado na prática contábil (usa-se Competência), mas é cobrado em prova.</mark> O pagamento de materiais é despesa no regime de caixa mesmo que o material fique em estoque; no regime de competência, vira custo só na venda.
 
+**Convergência e finalidade** *(TEC · CPC 00, p. 1–5)*
+
+- O **CPC 00** (Estrutura Conceitual para Relatório Financeiro) é a base conceitual dos demais pronunciamentos; a numeração "00" indica essa natureza introdutória. Faz parte da convergência às normas internacionais (IFRS, emitidas pelo IASB); no Brasil o processo ganhou força a partir de 2011, pelo CPC, e os pronunciamentos se tornam obrigatórios após aprovação do CFC (p. 1–2).
+- Serve de apoio quando não existe pronunciamento específico sobre o assunto, na interpretação das normas e na dúvida sobre políticas contábeis (p. 2, 5). Em conflito com um CPC específico, prevalece o específico (já acima).
+- Versão: **CPC 00 (R2)**, revisão nº 2; as revisões são identificadas pela letra "R" seguida do número (p. 5).
+- <mark>Finalidade</mark> (três itens): (a) auxiliar o desenvolvimento das IFRS, com base em conceitos consistentes; (b) auxiliar os **preparadores** a desenvolver políticas contábeis consistentes quando nenhum pronunciamento se aplica ou quando ele permite escolha; (c) auxiliar todas as partes a entender e interpretar os pronunciamentos (p. 3–4).
+- ⚠️ **Relatórios financeiros para fins gerais** são feitos para usuários em geral e **não** atendem necessidades particulares de um único usuário (p. 3–4).
+
+> [!quote]- Texto literal: CPC 00 (R2), item SP1.1 (TEC · CPC 00, p. 3)
+> SP1.1 A Estrutura Conceitual para Relatório Financeiro (Estrutura Conceitual) descreve o objetivo do, e os conceitos para, relatório financeiro para fins gerais. A finalidade desta Estrutura Conceitual é: (a) auxiliar o desenvolvimento das Normas Internacionais de Contabilidade (IFRS) para que tenham base em conceitos consistentes; (b) auxiliar os responsáveis pela elaboração (preparadores) dos relatórios financeiros a desenvolver políticas contábeis consistentes quando nenhum pronunciamento se aplica à determinada transação ou outro evento, ou quando o pronunciamento permite uma escolha de política contábil; e (c) auxiliar todas as partes a entender e interpretar os Pronunciamentos.
+
+**Objetivo, usuários e limites** *(p. 6–14)*
+
+- <mark>Objetivo:</mark> fornecer informações financeiras sobre a entidade que reporta, úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, nas decisões sobre oferta de recursos à entidade (comprar, vender ou manter instrumentos; conceder ou liquidar crédito; votar ou influenciar a administração).
+- A **administração** não depende só dos relatórios para fins gerais, porque tem acesso interno às informações (p. 12).
+- **Órgãos reguladores** (ex.: Banco Central, ANS, ANATEL, ANTT, ANAC) e a **administração tributária** têm poder legal para exigir informações direto da entidade, então os relatórios não são elaborados especificamente para eles (p. 13). ⚠️ Os principais destinatários continuam sendo investidores e credores, existentes e potenciais.
+- As **demonstrações contábeis** (BP, DRE, DFC, DMPL) são a principal classe de relatórios financeiros para fins gerais e devem ser elaboradas ao final de cada exercício social (p. 14).
+
+> [!quote]- Texto literal: CPC 00 (R2), item 1.2 (TEC · CPC 00, p. 6)
+> 1.2 O objetivo do relatório financeiro para fins gerais1 é fornecer informações financeiras sobre a entidade que reporta que sejam úteis para investidores, credores por empréstimos e outros credores, existentes e potenciais, na tomada de decisões referente à oferta de recursos à entidade. Essas decisões envolvem decisões sobre: (a) comprar, vender ou manter instrumento de patrimônio e de dívida; (b) conceder ou liquidar empréstimos ou outras formas de crédito; ou (c) exercer direitos de votar ou de outro modo influenciar os atos da administração que afetam o uso dos recursos econômicos da entidade.
+
+**Características qualitativas da informação útil** *(p. 14–45)*
+
+| Grupo | Características | Papel |
+| --- | --- | --- |
+| **Fundamentais** ("RE RE") | <mark>Relevância</mark> e <mark>representação fidedigna</mark> | determinam **se** a informação será divulgada; sem elas a informação perde a utilidade |
+| **De melhoria** ("COCO TV") | <mark>Comparabilidade</mark>, <mark>compreensibilidade</mark>, <mark>tempestividade</mark> e <mark>verificabilidade</mark> | tornam a informação **mais útil**; complementam, mas não substituem as fundamentais |
+
+> [!quote]- Texto literal: CPC 00 (R2), item 2.1 (TEC · CPC 00, p. 14–15)
+> 2.1 As características qualitativas de informações financeiras úteis discutidas neste Capítulo identificam os tipos de informações que tendem a ser mais úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, para que tomem decisões sobre a entidade que reporta com base nas informações contidas em seu relatório financeiro (informações financeiras).
+
+**Relevância** *(p. 16–18)*: a informação é relevante quando <mark>faz diferença nas decisões</mark> dos usuários, mesmo que alguns optem por não usá-la ou já a conheçam por outras fontes. Para ser relevante basta ter **valor preditivo**, **valor confirmatório** ou ambos. Exemplos do PDF: lucros crescentes, boa geração de caixa e dividendos frequentes ajudam o investidor a prever o desempenho futuro (preditivo); o investidor esperava aumento do lucro e as demonstrações mostram que ele aumentou (confirmatório).
+
+> [!quote]- Texto literal: CPC 00 (R2), itens 2.6 a 2.9 (TEC · CPC 00, p. 16–18)
+> 2.6 Informações financeiras relevantes são capazes de fazer diferença nas decisões tomadas pelos usuários. Informações podem ser capazes de fazer diferença em uma decisão ainda que alguns usuários optem por não tirar vantagem delas ou já tenham conhecimento delas a partir de outras fontes.
+>
+> 2.7 Informações financeiras são capazes de fazer diferença em decisões se tiverem valor preditivo ou valor confirmatório, ou ambos.
+>
+> 2.8 Informações financeiras têm valor preditivo se podem ser utilizadas como informações em processos empregados pelos usuários para prever resultados futuros. Informações financeiras não precisam ser previsões ou prognósticos para ter valor preditivo. Informações financeiras com valor preditivo são empregadas por usuários ao fazer suas próprias previsões.
+>
+> 2.9 Informações financeiras têm valor confirmatório se fornecem feedback sobre (confirmam ou alteram) avaliações anteriores.
+
+**Representação fidedigna** *(p. 19–24)*: representar de forma fidedigna a **essência** dos fenômenos econômicos; a informação deve ser confiável, verdadeira e adequada à realidade econômica. <mark>A essência econômica prevalece sobre a forma jurídica</mark> quando divergem. Exemplo do PDF: a empresa usa o terreno de um sócio sob contrato de comodato (empréstimo gratuito), mas paga R$ 5.000 por mês; juridicamente é comodato, economicamente se comporta como aluguel. Para ser perfeitamente fidedigna a representação é **completa, neutra e isenta de erros**; a perfeição raramente é atingida e o objetivo é maximizar essas qualidades (p. 20–22). A neutralidade pesa nas estimativas (provisões, perdas esperadas, vida útil, valor recuperável, contingências); a isenção de erros **não** significa perfeição absoluta (p. 21–22). A informação precisa ser **relevante e** fidedigna para ser útil (p. 23).
+
+> [!quote]- Texto literal: CPC 00 (R2), itens 2.12 e 2.20 (TEC · CPC 00, p. 19 e 23)
+> 2.12 Relatórios financeiros representam fenômenos econômicos em palavras e números. Para serem úteis, informações financeiras não devem apenas representar fenômenos relevantes, mas também representar de forma fidedigna a essência dos fenômenos que pretendem representar. Em muitas circunstâncias, a essência de fenômeno econômico e sua forma legal são as mesmas. Se não forem as mesmas, fornecer informações apenas sobre a forma legal não representaria fidedignamente o fenômeno econômico (ver itens de 4.59 a 4.62).
+>
+> 2.20 As informações devem tanto ser relevantes como fornecer representação fidedigna do que pretendem representar para serem úteis. Nem a representação fidedigna de fenômeno irrelevante nem a representação não fidedigna de fenômeno relevante auxiliam os usuários a tomar boas decisões.
+
+> [!tip]- Lupa: fundamentais × de melhoria
+> **A ideia em uma frase:** as fundamentais (relevância e representação fidedigna) decidem **se** a informação entra no relatório; as de melhoria decidem **o quanto** ela fica mais útil.
+>
+> **O passo a passo:**
+> 1. Pergunta-se se a informação é relevante e se tem representação fidedigna. Se faltar uma das duas, **não deve ser divulgada** (TEC · CPC 00, p. 25, 39).
+> 2. Só depois se maximizam comparabilidade, compreensibilidade, tempestividade e verificabilidade (p. 39).
+> 3. Exemplo do PDF: o balanço informa estoque de R$ 1.000.000, mas o estoque verdadeiro é R$ 100.000. A informação pode ser relevante, mas não é fidedigna, então perde a utilidade (p. 19–20, 23).
+>
+> **O erro clássico:** a banca troca as listas: põe compreensibilidade entre as fundamentais, ou troca um dos quatro nomes de melhoria por outro termo (ex.: "materialidade" no lugar de compreensibilidade), ou diz que as de melhoria "tornam útil" uma informação irrelevante ou não fidedigna (não tornam: p. 39). O mnemônico do PDF é "RE RE" para as fundamentais e "COCO TV" para as de melhoria (p. 43–44).
+
+**Características de melhoria** *(p. 25–38)*
+
+- **Comparabilidade:** permite identificar e compreender similaridades e diferenças entre itens; exige **no mínimo dois itens** (entre empresas ou entre períodos da mesma empresa).
+- **Consistência** (p. 28–29): uso dos mesmos métodos para os mesmos itens, de período a período na mesma entidade ou, num período, entre entidades. <mark>Comparabilidade é a meta; consistência ajuda a atingir essa meta.</mark>
+- **Comparabilidade não é uniformidade** (p. 30): coisas similares devem parecer similares e coisas diferentes devem parecer diferentes.
+- **Verificabilidade** (p. 31–34): diferentes observadores bem informados e independentes chegam ao **consenso**, não necessariamente a acordo completo, de que a representação é fidedigna. Não exige valor único: uma faixa de valores e suas probabilidades também podem ser verificadas. A auditoria independente é o exemplo prático; todo lançamento deve ter documentação comprobatória.
+- **Tempestividade** (p. 34–36): informação disponível a tempo de influenciar as decisões; em geral, quanto mais antiga, menos útil, mas algumas continuam úteis (tendências). O PDF liga o conceito ao antigo princípio da **oportunidade**, da Resolução CFC nº 750/1993, **revogada**.
+- **Compreensibilidade** (p. 36–38): classificar, caracterizar e apresentar de modo claro e conciso. <mark>A dificuldade de compreensão não justifica omitir informação relevante</mark> e fidedigna. Presume-se usuário com conhecimento razoável de negócios e atividades econômicas e que analisa a informação com diligência.
+
+> [!quote]- Texto literal: CPC 00 (R2), itens 2.23 e 2.25 a 2.27 (TEC · CPC 00, p. 25 e 26–30)
+> 2.23 Comparabilidade, capacidade de verificação, tempestividade e compreensibilidade são características qualitativas que melhoram a utilidade de informações que sejam tanto relevantes como forneçam representação fidedigna do que pretendem representar. As características qualitativas de melhoria podem também ajudar a determinar qual de duas formas deve ser utilizada para representar o fenômeno caso se considere que ambas fornecem informações igualmente relevantes e representação igualmente fidedigna desse fenômeno.
+>
+> 2.25 Comparabilidade é a característica qualitativa que permite aos usuários identificar e compreender similaridades e diferenças entre itens. Diferentemente das outras características qualitativas, a comparabilidade não se refere a um único item. A comparação exige, no mínimo, dois itens.
+>
+> 2.26 Consistência, embora relacionada à comparabilidade, não é a mesma coisa. Consistência refere-se ao uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade que reporta ou em um único período para diferentes entidades. Comparabilidade é a meta; a consistência ajuda a atingir essa meta.
+>
+> 2.27 Comparabilidade não é uniformidade. Para que informações sejam comparáveis, coisas similares devem parecer similares e coisas diferentes devem parecer diferentes. A comparabilidade de informações financeiras não é aumentada fazendo-se que coisas diferentes pareçam similares, tanto quanto se fazendo que coisas similares pareçam diferentes.
+
+> [!quote]- Texto literal: CPC 00 (R2), itens 2.30, 2.33 e 2.34 (TEC · CPC 00, p. 31, 34 e 36)
+> 2.30 A capacidade de verificação ajuda a garantir aos usuários que as informações representem de forma fidedigna os fenômenos econômicos que pretendem representar. Capacidade de verificação significa que diferentes observadores bem informados e independentes podem chegar ao consenso, embora não a acordo necessariamente completo, de que a representação específica é representação fidedigna. Informações quantificadas não precisam ser uma estimativa de valor único para que sejam verificáveis. Uma faixa de valores possíveis e as respectivas probabilidades também podem ser verificadas.
+>
+> 2.33 Tempestividade significa disponibilizar informações aos tomadores de decisões a tempo para que sejam capazes de influenciar suas decisões. De modo geral, quanto mais antiga a informação, menos útil ela é. Contudo, algumas informações podem continuar a ser tempestivas por muito tempo após o final do período de relatório porque, por exemplo, alguns usuários podem precisar identificar e avaliar tendências.
+>
+> 2.34 Classificar, caracterizar e apresentar informações de modo claro e conciso as torna compreensíveis.
+
+> [!tip]- Lupa: comparabilidade × consistência × uniformidade
+> **A ideia em uma frase:** comparabilidade é o **objetivo** (poder comparar itens); consistência é um **meio** (usar os mesmos métodos para os mesmos itens); uniformidade **não** é o objetivo.
+>
+> **O passo a passo:**
+> 1. Se a questão descreve "os mesmos métodos para os mesmos itens", de período a período ou entre entidades, a característica é **consistência**, não comparabilidade (TEC · CPC 00, p. 28–29).
+> 2. Se a questão fala em "identificar e compreender similaridades e diferenças entre itens", é **comparabilidade** (p. 26).
+> 3. Exemplo do PDF: se a empresa muda toda hora o critério de avaliação dos estoques, fica difícil comparar os resultados entre exercícios (p. 29). Já tratar coisas diferentes como iguais, só para parecer padronizado, **não** aumenta a comparabilidade (p. 30).
+>
+> **O erro clássico:** a banca troca "consistência" por "comparabilidade" na definição dos mesmos métodos para os mesmos itens, diz que as duas são a mesma coisa, ou que comparabilidade exige uniformidade. O PDF registra que os conceitos são cobrados quase na redação literal do pronunciamento (p. 31).
+
+**Aplicação e restrição de custo** *(p. 39–41, 45)*
+
+- As características de melhoria devem ser **maximizadas tanto quanto possível**, mas **não tornam útil** uma informação irrelevante ou não fidedigna (p. 39).
+- Em alguns casos, uma característica pode ser parcialmente reduzida para melhorar outra (p. 45).
+- <mark>O custo é uma restrição generalizada</mark> sobre o que o relatório pode fornecer: os custos precisam ser justificados pelos benefícios. A avaliação combina informações quantitativas e qualitativas (p. 40–41). Nem toda informação possível de ser produzida precisa ser divulgada (p. 40, 45).
+
+> [!quote]- Texto literal: CPC 00 (R2), itens 2.37, 2.39 e 2.42 (TEC · CPC 00, p. 39–41)
+> 2.37 As características qualitativas de melhoria devem ser maximizadas tanto quanto possível. Contudo, as características qualitativas de melhoria, seja individualmente ou como grupo, não podem tornar informações úteis se essas informações forem irrelevantes ou não fornecerem representação fidedigna do que pretendem representar.
+>
+> 2.39 O custo é uma restrição generalizada sobre as informações que podem ser fornecidas pelo relatório financeiro. O relatório de informações financeiras impõe custos, e é importante que esses custos sejam justificados pelos benefícios de apresentar essas informações. Há vários tipos de custos e benefícios a serem considerados.
+>
+> 2.42 Ao aplicar a restrição de custo, deve-se avaliar se é provável que os benefícios do relatório de informações específicas justificam os custos incorridos para fornecer e utilizar essas informações. Ao aplicar a restrição de custo no desenvolvimento de pronunciamento proposto, buscam-se informações de fornecedores de informações financeiras, usuários, auditores, acadêmicos e outros sobre a natureza e a quantidade esperada dos benefícios e custos desse pronunciamento. Na maior parte das situações, as avaliações se baseiam na combinação de informações quantitativas e qualitativas.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis|Princípios Contábeis]]: o PDF diz que a ideia do antigo princípio da **Oportunidade** (tabela abaixo) permanece na tempestividade da Estrutura Conceitual atual.
+> - [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: bases de mensuração depois do registro inicial.
+> - [[ERRO CONTABILIDADE GERAL]]: a entrada de 21/10 "CPC 00 por literalidade e troca de termo" registra erros em consistência × comparabilidade e nas quatro características de melhoria; no PDF, os itens 2.23, 2.26 e 2.30 trazem o mesmo conteúdo que ela cita como QC19, QC22 e QC26. Os itens 1.19 e 5.20, também errados nessa entrada, **não** aparecem neste PDF.
+
+
 #### Princípios Contábeis
 
 <mark style="background:#fff88f">A observância dos princípios é obrigatória e condição de legitimidade</mark> — não é escolha da entidade.
@@ -236,6 +349,187 @@ Requisitos formais que a lei impõe à escrituração — cada um já foi enunci
 Escrituração resumida do Diário: admitida desde que os totais **não excedam 30 dias**.
 
 Formalidades **extrínsecas** dos livros: encadernação, **numeração sequencial das folhas** e termos de abertura e encerramento assinados pelo titular/representante legal e pelo contabilista habilitado no CRC.
+
+**Escrituração e tipos de livro** *(TEC · Escrituração, p. 1–11)*
+
+<mark>Escrituração</mark> é o processo de registro dos **fatos contábeis** da entidade em livros próprios, e o principal é o **Livro Diário**. Fato contábil é todo evento que altera o patrimônio; a escrituração registra só fatos contábeis. Finalidades: controle do patrimônio, registro histórico, produção de informação contábil, exigências legais e fiscais, suporte à fiscalização e apoio à decisão (p. 1–2).
+
+| Categoria de livro | Para que serve | Exemplos do PDF |
+| --- | --- | --- |
+| **Fiscais** | controle, apuração e fiscalização de tributos | Apuração do ICMS; Apuração do IPI; LALUR (ajustes para IRPJ e CSLL, lucro real); Entradas e Saídas de Mercadorias |
+| **Sociais** | participação societária, propriedade das ações, deliberações | Registro de Ações Nominativas; Atas da Diretoria; Atas da Assembleia Geral |
+| **Trabalhistas** | exigidos pela legislação trabalhista (CLT) | Registro de Empregados; Registro de Acidentes de Trabalho |
+| **Contábeis** | registro dos fatos contábeis | Diário, Razão, Caixa, Contas-Correntes, Registro de Duplicatas |
+
+**Classificação dos livros contábeis** *(p. 7–11)*: três critérios independentes.
+
+| Critério | Classe | Núcleo |
+| --- | --- | --- |
+| **Obrigatoriedade** | obrigatório comum | exigido de **todas** as empresas; hoje, só o **Diário** |
+| | obrigatório específico | depende da atividade ou da operação; ex.: Registro de Duplicatas, só de quem vende a prazo com duplicata |
+| | facultativo | uso opcional; a ausência não gera penalidade |
+| **Fatos registrados** | principal | registra **todos** os fatos contábeis: Diário e Razão |
+| | auxiliar | registra só fatos **específicos**: Caixa, Registro de Duplicatas |
+| **Ordem interna** | sistemático | tem organização interna (por contas); ex.: Razão |
+| | cronológico | sem critério interno, só a ordem do tempo; ex.: Diário |
+
+**Os cinco livros mais cobrados** *(p. 12–24, 56–57)*
+
+| Livro | Obrigatoriedade | Fatos | Ordem | O que registra |
+| --- | --- | --- | --- | --- |
+| **Diário** | **obrigatório** (comum) | principal | cronológico | todos os fatos, dia a dia |
+| **Razão** | facultativo | principal | sistemático | saldo individualizado de cada conta (razonetes) |
+| **Caixa** | facultativo | auxiliar | sistemático | só fatos com movimentação financeira; venda e compra a prazo **não** entram |
+| **Contas-Correntes** (antigo Haveres e Deveres) | facultativo | auxiliar | sistemático | direitos e obrigações (clientes, fornecedores, bancos) |
+| **Registro de Duplicatas** | obrigatório **específico** | auxiliar | sistemático | duplicatas emitidas em vendas a prazo |
+
+Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na legislação fiscal para certas empresas do lucro real, e que "para fins de prova" ele é classificado como facultativo (p. 21).
+
+> [!tip]- Lupa: os rótulos dos livros (obrigatório, principal, sistemático)
+> **A ideia em uma frase:** cada livro tem **três rótulos independentes**: obrigatoriedade, quais fatos registra e como se organiza por dentro.
+>
+> **O passo a passo:** exemplo do PDF, uma venda a prazo. O **Diário** registra (registra todos os fatos). O **Caixa** não registra (não houve entrada de dinheiro). O **Registro de Duplicatas** registra só se a empresa emitiu duplicata (p. 9, 22–23). Uma compra à vista sem duplicata não aparece no Registro de Duplicatas (p. 9).
+>
+> **O erro clássico:** a banca mistura os eixos: chama o Razão de "auxiliar" (ele é facultativo **e principal**), diz que o Diário é sistemático (é cronológico), que o Caixa é principal, ou que o Razão é obrigatório para todas as empresas.
+
+**Livro Diário** *(p. 12–20)*: único livro contábil obrigatório para todas as empresas; é obrigatório, principal e cronológico. Registra **todos** os fatos, em ordem cronológica.
+
+> [!quote]- Texto literal: Código Civil, art. 1.184 (TEC · Escrituração, p. 13)
+> Art. 1.184. No Diário serão lançadas, com individuação, clareza e caracterização do documento respectivo, dia a dia, por escrita direta ou reprodução, todas as operações relativas ao exercício da empresa.
+
+| Tipo de formalidade | Diz respeito a | O que exige |
+| --- | --- | --- |
+| **Intrínsecas** | cada lançamento dentro do livro | idioma e moeda **nacionais** (histórico em português; moeda estrangeira convertida pela taxa oficial); códigos padronizados no histórico **desde que** haja controle do significado; normas contábeis (competência, partidas dobradas); **ordem cronológica**; sem espaços em branco, entrelinhas, borrões, rasuras ou transportes para as margens |
+| **Extrínsecas** | o livro como documento | **autenticação** pela Junta Comercial (hoje eletrônica, com o SPED); **termo de abertura** e **termo de encerramento**, assinados por representante legal e por contabilista habilitado |
+
+- Erro de lançamento se corrige por **novo lançamento**, e não por rasura, corretivo ou alteração manual (p. 18).
+- Nenhum registro pode existir antes do termo de abertura; o que vier antes é desconsiderado. O termo de encerramento ocorre ao fim do livro ou do exercício social (p. 20).
+- ⚠️ Sem todas as formalidades, o Diário **perde a validade como prova em favor da empresa** (p. 20).
+
+> [!tip]- Lupa: formalidades intrínsecas × extrínsecas
+> **A ideia em uma frase:** intrínseca é o que vale **dentro** de cada lançamento; extrínseca é o que torna o **livro** regular como documento.
+>
+> **O passo a passo:** pergunte onde está a exigência. "Sem rasuras", "em português", "ordem cronológica" e "sem espaços em branco" estão **dentro** do lançamento: intrínsecas. "Autenticação na Junta Comercial" e "termos de abertura e de encerramento" são do **livro**: extrínsecas (TEC · Escrituração, p. 14, 18–20, 57–58).
+>
+> **O erro clássico:** a banca troca as listas entre os dois grupos, diz que o erro se corrige com rasura ou corretivo (é por novo lançamento), ou que o Diário vale como prova mesmo sem cumprir as formalidades (perde o valor probatório).
+
+#### Lançamento contábil, fórmulas e notação
+
+**Lançamento e partidas dobradas** *(p. 24–27)*: lançamento é o procedimento de registro dos **fatos contábeis**, por contas patrimoniais e de resultado, e dos **atos administrativos**, por contas de compensação. A escrituração é feita por lançamentos, sempre com débitos e créditos.
+
+| Método | Como é | Situação |
+| --- | --- | --- |
+| **Partidas simples** (unigrafia) | uma conta por lançamento | foi o primeiro método; **não é mais usado** |
+| **Partidas dobradas** (digrafia) | pelo menos **um débito e um crédito**, e a soma dos débitos é igual à soma dos créditos | método atual; popularizado no século XV por Luca Pacioli |
+
+No método das partidas dobradas podem existir várias contas debitadas e/ou creditadas; o que nunca pode ocorrer é o desequilíbrio entre os valores. Vantagens: menos erros, mais conferência, melhor controle patrimonial e mais confiabilidade (p. 26–27).
+
+**Elementos do lançamento** *(p. 27–32)*: local e data; conta(s) debitada(s); conta(s) creditada(s); valores; histórico. O PDF diz que os mais cobrados são contas debitadas, contas creditadas e valores. O **histórico** descreve a operação, o motivo e os documentos; todo lançamento tem **documento probante** (nota fiscal, contrato, recibo, memorando, comprovante bancário, duplicata, folha de pagamento). O local costumava constar no termo de abertura do livro (p. 28). Ordem padrão: **débitos primeiro, créditos depois** (p. 47).
+
+```
+São João do Mato Alto, 14 de julho de 2020
+D – Mercadorias … 20.000
+C – Caixa … 20.000
+Histórico: compra de mercadorias à vista do fornecedor Tem de Tudo, conforme NF 1234.
+```
+
+**Fórmulas de lançamento** *(p. 32–36, 59)*: classificam o lançamento pela **quantidade de contas** debitadas e creditadas (não pelos valores).
+
+| Fórmula | Contas debitadas | Contas creditadas | Macete | Exemplo do PDF |
+| --- | --- | --- | --- | --- |
+| **1ª** | uma | uma | 11 | D Mercadorias / C Caixa |
+| **2ª** | uma | duas ou mais | 12 | D Caixa / C Receita de Vendas / C Juros Ativos |
+| **3ª** | duas ou mais | uma | 21 | D Mercadorias / D ICMS a Recuperar / C Caixa |
+| **4ª** (complexo) | duas ou mais | duas ou mais | 22 | D Bancos / D Depreciação Acumulada / C Veículos / C Ganho de Capital |
+
+No macete, o **primeiro número é de débitos** e o **segundo de créditos**; o "2" significa **duas ou mais** contas, e o maior risco de erro é entre a 2ª e a 3ª (p. 35–36).
+
+> [!tip]- Lupa: 2ª × 3ª fórmula
+> **A ideia em uma frase:** a fórmula só conta **quantas contas** há em cada lado: débito primeiro, crédito depois.
+>
+> **O passo a passo:** exemplos do PDF. Aquisição de veículo: D Veículos 120.000 / C Caixa 24.000 / C Financiamentos 96.000. Há **1** conta no débito e **2** no crédito: macete **12**, segunda fórmula (p. 49–50). Quitação de fornecedor com juros: D Fornecedores 10.000 / D Juros Passivos 1.000 / C Caixa 11.000. Há **2** no débito e **1** no crédito: macete **21**, terceira fórmula (p. 39).
+>
+> **O erro clássico:** inverter 2ª e 3ª (lembrar o macete na ordem errada: o primeiro número é de **débitos**), ou ler o "2" como "exatamente duas contas" (é "duas ou mais").
+
+**Notação alternativa** *(p. 36–41, 59–60)*: mais antiga, mas pode aparecer em prova.
+
+| Regra | Leitura |
+| --- | --- |
+| conta **sem** "a" | **debitada** |
+| conta com a preposição "**a**" antes | **creditada** |
+| "**Diversos**" | há várias contas do mesmo lado: o primeiro "Diversos" indica vários débitos; "a Diversos" indica vários créditos |
+| valor | com uma conta de cada lado, o valor aparece uma só vez (o equilíbrio é implícito) |
+
+```
+Mercadorias a Caixa … R$ 10.000
+
+Mercadorias a Diversos
+  a Fornecedores … R$ 8.000
+  a Caixa … R$ 2.000
+
+Diversos a Caixa
+  Fornecedores … R$ 10.000
+  Juros Passivos … R$ 1.000
+
+Diversos a Diversos
+  Bancos … R$ 80.000
+  Depreciação Acumulada … R$ 40.000
+  a Veículos … R$ 100.000
+  a Ganho de Capital … R$ 20.000
+```
+
+> [!tip]- Lupa: ler a notação com "a" e "Diversos"
+> **A ideia em uma frase:** a preposição "a" marca o **crédito**; tudo o que vem sem "a" é **débito**.
+>
+> **O passo a passo:** em `Mercadorias a Diversos / a Fornecedores 8.000 / a Caixa 2.000`, Mercadorias não tem "a" (débito) e as duas contas com "a" são crédito; como o total dos créditos é 10.000, o débito em Mercadorias também é 10.000 (TEC · Escrituração, p. 38–39). Em `Diversos a Caixa`, o "Diversos" vem antes do "a": são **vários débitos** (Fornecedores e Juros Passivos) e Caixa é a única conta creditada (p. 40).
+>
+> **O erro clássico:** ler "Diversos" como sempre do lado do crédito (depende da posição em relação ao "a"), ou esquecer que a regra do equilíbrio continua valendo na notação alternativa (p. 39).
+
+**Natureza das contas** *(p. 42–43, 58)*
+
+| Natureza | Contas | Aumentam por | Diminuem por |
+| --- | --- | --- | --- |
+| **Devedoras** | despesas; ativo; retificadoras do passivo; retificadoras do patrimônio líquido | **débito** | crédito |
+| **Credoras** | receitas; passivo; patrimônio líquido; retificadoras do ativo | **crédito** | débito |
+
+Roteiro do PDF (p. 46, 61): identificar o fato; identificar as contas; verificar a natureza de cada uma; ver se o saldo aumenta ou diminui; definir débito ou crédito. O PDF avisa para não decorar lançamentos mecanicamente.
+
+> [!tip]- Lupa: natureza da conta e lado do lançamento
+> **A ideia em uma frase:** o lado do lançamento sai de duas perguntas: a conta é devedora ou credora, e o saldo sobe ou desce?
+>
+> **O passo a passo:** exemplo do PDF, recebimento de cliente com juros: o Banco (ativo, devedora) aumenta, então **débito**; Clientes (ativo, devedora) diminui, então **crédito**; Juros Ativos (receita, credora) aumenta, então **crédito** (TEC · Escrituração, p. 50–51). Na PECLD, que é retificadora do ativo e, portanto, **credora**, um aumento do saldo é **crédito** (TEC · PCLD, p. 16).
+>
+> **O erro clássico:** tratar a retificadora como da mesma natureza do grupo que ela corrige (retificadora do **ativo** é credora; retificadora do **passivo** e do **PL** é devedora), ou classificar saldo credor como devedor num balancete.
+
+**Operações com financiamento, juros e desconto** *(p. 48–56)*
+
+- **Aquisição de bem financiado:** o bem entra no ativo e a dívida no passivo; o veículo é registrado pelo valor da transação (**Registro pelo Valor Original**). Veículo de R$ 120.000, 20% à vista: D Veículos 120.000 / C Caixa 24.000 / C Financiamentos 96.000 (p. 48–50).
+- **Subscrição e integralização de capital** (p. 43–48): o PDF traz exemplos com Capital a Integralizar; o cofre já tem o assunto em `Capital Social (Subscrito, a Realizar, Realizado)`.
+
+| Operação (exemplo do PDF) | Lançamento | Fórmula |
+| --- | --- | --- |
+| Recebimento de cliente em atraso, R$ 1.000 + 10% de juros | D Bancos 1.100 / C Clientes 1.000 / C Juros Ativos 100 | 2ª |
+| Recebimento com desconto condicional, título de R$ 2.000 e desconto de R$ 100 | D Caixa 1.900 / D Descontos Condicionais Concedidos 100 / C Clientes 2.000 | 3ª |
+| Pagamento a fornecedor com juros, R$ 12.500 (R$ 12.000 + R$ 500) | D Fornecedores 12.000 / D Juros Passivos 500 / C Caixa/Bancos 12.500 | 3ª |
+| Pagamento a fornecedor com desconto, dívida de R$ 10.000 e desconto de 10% | D Fornecedores 10.000 / C Bancos 9.000 / C Descontos Condicionais Obtidos 1.000 | 2ª |
+
+<mark>Juros Ativos</mark> = juros recebidos, **receita** financeira, credora. <mark>Juros Passivos</mark> = juros pagos, **despesa** financeira, devedora (p. 51, 54). <mark>Desconto condicional concedido</mark> = despesa financeira (a empresa recebe menos); <mark>obtido</mark> = receita financeira (a empresa paga menos); é o desconto dado em razão do prazo, normalmente pagamento antecipado (p. 52–55, 60–61).
+
+> [!tip]- Lupa: juros e descontos condicionais, receita ou despesa
+> **A ideia em uma frase:** juros e descontos seguem o sentido do dinheiro: o que a empresa **ganha** é receita financeira; o que **perde** ou **paga a mais** é despesa financeira.
+>
+> **O passo a passo:** cliente paga R$ 1.100 de uma dívida de R$ 1.000: o que sobra (R$ 100) é **Juros Ativos**, receita. Cliente paga R$ 1.900 de um título de R$ 2.000: o que a empresa abre mão (R$ 100) é **Descontos Condicionais Concedidos**, despesa. Do lado do fornecedor se inverte: desconto de R$ 1.000 sobre uma dívida de R$ 10.000 é **Descontos Condicionais Obtidos**, receita; juros de R$ 500 sobre R$ 12.000 é **Juros Passivos**, despesa (TEC · Escrituração, p. 50–55).
+>
+> **O erro clássico:** trocar "concedidos" por "obtidos", ou "ativos" por "passivos", ou classificar o desconto concedido como receita (é despesa). A banca costuma pôr essas contas como distratores.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
+> - [[P2 - Contabilidade Avançada e de Custos#Atos e fatos — lacuna de lastro|Atos e fatos]]: o PDF só diz que os atos administrativos entram por contas de compensação (p. 24); **não** traz a classificação permutativo, modificativo e misto, então a lacuna continua.
+> - [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)|Escrituração (Lei 6.404/76)]]: as formalidades intrínsecas aqui detalham a tabela de exigências.
+> - [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]]: o Registro de Duplicatas e os Juros Ativos como distrator.
+> - [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]]: subscrição e integralização já estão lá.
+> - [[ERRO CONTABILIDADE GERAL]]: erros de 04/10 (balancete, natureza da conta) e de 21/10 (lado do lançamento da PECLD).
+
 
 #### Balancete de verificação
 
@@ -645,6 +939,30 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 > [!warning]- Possível tensão com CPC 26
 > O bizu Guruja traz uma regra geral do CPC 26 dizendo que **impostos diferidos, ativos ou passivos, são sempre classificados no Não Circulante** (ver heading de Apresentação das DC's, abaixo) — sem exceção pela expectativa de realização. Isso parece **conflitar** com a classificação por prazo (12 meses) descrita acima para o crédito tributário diferido. Não resolvi essa tensão sozinho — os dois textos ficam registrados como estão; vale conferir com fonte oficial (CPC 26 e CPC 32) antes de decidir qual regra vale numa questão que cobrar isso.
 
+### - Contas a Receber (Clientes)
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Contas a receber** são os valores dos quais a entidade é credora e que têm data estimada de recebimento: <mark>direitos contra terceiros, registrados no Ativo</mark>. Cada direito tem **valor definido** e **data prevista de recebimento**; essa data decide a classificação: **Ativo Circulante** (curto prazo) ou **Ativo Realizável a Longo Prazo** (depois) *(TEC · PCLD, p. 1)*.
+
+- O antigo **Livro de Haveres e Deveres**, também chamado **Livro de Contas Correntes**, controlava valores a receber e a pagar; hoje o controle é por sistemas, mas o nome ainda pode aparecer em prova (p. 2).
+- A conta principal é **Clientes**: direitos de vendas a prazo de mercadorias ou de produtos fabricados e de prestação de serviços a prazo. ⚠️ **Nem todo valor a receber vai em Clientes**: a venda de um terreno a prazo, por exemplo, não decorre da atividade operacional e pode ir para outra conta (p. 2–3).
+- **Clientes × Duplicatas a Receber:** tecnicamente, Duplicatas a Receber é uma subdivisão de Clientes (o cliente pode assumir a obrigação por duplicatas, cheques ou outros instrumentos); **para fins de prova, trate como sinônimas** (p. 4).
+
+| Operação | Débito | Crédito |
+| --- | --- | --- |
+| Venda a prazo | Clientes | Receita Bruta de Vendas |
+| Recebimento do cliente | Caixa ou Bancos | Clientes |
+
+- Clientes é conta do **Ativo**, de natureza **devedora**: aumenta na venda a prazo e diminui no recebimento (p. 5, 8).
+- A **receita é reconhecida na venda**, pelo regime de competência, mesmo sem entrada de dinheiro; o **recebimento não gera nova receita**, só troca o direito por outro ativo (p. 5–7).
+- Na venda de mercadorias há ainda a baixa do estoque (D CMV / C Estoque) e os tributos incidentes, mas o foco aqui é o lançamento em Clientes (p. 5–6).
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;|Ativo Realizável a Longo Prazo]]: a classificação por data prevista de recebimento.
+> - [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]]: a duplicata continua no ativo (Duplicatas a Receber) quando descontada no banco.
+> - [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis|Princípios Contábeis]]: o princípio da Competência (receita no fato gerador) sustenta o lançamento da venda a prazo.
+> - [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);|PECLD]]: a retificadora de Clientes, logo abaixo.
+
 ### - Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);
 - [ ] status [dom:: 0] [peso:: 3]
 
@@ -658,6 +976,81 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
 ```
 
 ⚠️ Na **baixa** de um título considerado incobrável, quem sai é a **PECLD** (a provisão já reconhecida), não uma despesa nova — a despesa já tinha sido reconhecida no momento da **constituição**.
+
+**Conceito, natureza e nomenclatura** *(TEC · PCLD, p. 8–10, 23)*
+
+- <mark>PECLD</mark> = conta **retificadora do Ativo** que reconhece a parcela de Clientes com recuperação improvável; é a **estimativa do valor que provavelmente não será recebido**. Decorre do regime de competência: a perda é reconhecida no período das receitas, e não só quando a inadimplência se confirma.
+- <mark>Clientes líquido = Clientes − PECLD</mark>. A PECLD **não elimina** o crédito: só evidencia o risco de não realização. Exemplo do PDF: Clientes R$ 100.000, (−) PECLD R$ 4.000, Clientes líquido R$ 96.000. No balanço, a PECLD aparece logo abaixo de Clientes, com sinal negativo (p. 10, 16).
+- **Nomenclatura:** antes, "Provisão para Devedores Duvidosos" (**PDD**) e "Provisão para Créditos de Liquidação Duvidosa" (**PCLD**). Com o **CPC 25**, "provisão" passou a ser só para obrigações do **Passivo** com incerteza de valor ou prazo; a antiga PCLD, que era do Ativo, virou **PECLD**. As três siglas podem aparecer em prova, mas a atual é PECLD. <mark>Não existem mais provisões no Ativo.</mark>
+
+> [!tip]- Lupa: provisão × PECLD
+> **A ideia em uma frase:** "provisão" hoje é **passivo**; a perda estimada com clientes é **retificadora do ativo**, por isso mudou de nome.
+>
+> **O passo a passo:** a PDD/PCLD era lançada no Ativo; depois do CPC 25, o termo "provisão" ficou reservado ao passivo com incerteza de valor ou prazo, então a conta do ativo passou a se chamar PECLD (TEC · PCLD, p. 9, 23). Ela **reduz** o saldo líquido de Clientes (R$ 100.000 − R$ 4.000 = R$ 96.000) sem eliminar o crédito (p. 10).
+>
+> **O erro clássico:** a banca trata a PECLD como obrigação do passivo ("aumenta o passivo exigível"), ou diz que ela elimina o crédito de Clientes, ou usa PDD/PCLD como se fossem a nomenclatura atual. A alternativa A da questão FUNDATEC 2025 do PDF é exatamente "aumento do passivo" (p. 21).
+
+**Critérios para determinar a PECLD** *(p. 10–15, 24)*
+
+| Critério | Como funciona | Imposto de Renda (lucro real) |
+| --- | --- | --- |
+| <mark>Perdas esperadas</mark> (históricas) | estima **antecipadamente**, com base no histórico de inadimplência, no saldo de Clientes/Duplicatas e no nível de risco dos clientes; a empresa **não espera** a inadimplência | **não aceito** para a dedução fiscal, mas **não é proibido**; é o critério que a maioria das empresas usa |
+| <mark>Perdas efetivas</mark> | só entram créditos que cumprem os requisitos legais: vencidos e não pagos, em cobrança pelo tempo exigido, ou de devedor falido ou enquadrado em outras hipóteses legais | **único aceito** para deduzir a despesa da PECLD do lucro para IRPJ e CSLL |
+
+Exemplo das perdas esperadas, com clientes por nível de risco (p. 13): **PECLD = saldo × percentual de inadimplência**, somando os grupos.
+
+| Categoria | Valor a receber | Inadimplência | PECLD |
+| --- | --- | --- | --- |
+| Risco A | 100.000 | 1% | 1.000 |
+| Risco B | 200.000 | 2% | 4.000 |
+| Risco C | 100.000 | 5% | 5.000 |
+| **Total** | **400.000** | | **10.000** |
+
+A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras legais de cobrança (administrativa ou judicial, conforme o valor) pertencem à legislação tributária e, segundo o PDF, em geral não são o foco das provas de Contabilidade (p. 14–15).
+
+> [!tip]- Lupa: perdas esperadas × perdas efetivas
+> **A ideia em uma frase:** o critério das esperadas é o **contábil** (reconhece antes, pelo histórico); o das efetivas é o **fiscal** (só deduz o que a lei reconhece como perda).
+>
+> **O passo a passo:** (1) a empresa classifica os clientes por risco e aplica o percentual de cada grupo: 1.000 + 4.000 + 5.000 = R$ 10.000 (TEC · PCLD, p. 13). (2) Para deduzir a despesa da PECLD no IRPJ e na CSLL, só o critério das efetivas vale; créditos vencidos e não pagos, em cobrança pelo período exigido ou de falidos (p. 14).
+>
+> **O erro clássico:** a banca diz que o critério das perdas esperadas é **proibido** (é só não aceito para o IR do lucro real), troca os dois critérios entre contábil e fiscal, ou diz que a simples expectativa de inadimplência basta para a dedução fiscal (p. 15).
+
+**Lançamentos da PECLD** *(p. 15–20, 24–25)*
+
+| Evento | Lançamento | Efeito |
+| --- | --- | --- |
+| <mark>Constituição</mark> (4% × R$ 100.000 = R$ 4.000) | D Despesa com PECLD / C PECLD (retificadora do Ativo) | aumenta a despesa (de vendas) e reduz o valor líquido de Clientes |
+| <mark>Realização</mark> (duplicata de R$ 1.000 considerada incobrável) | D PECLD / C Clientes | **sem nova despesa**; a PECLD vai de R$ 4.000 para R$ 3.000 |
+| Baixa sem PECLD, ou com saldo insuficiente | a parte não coberta vai **direto à despesa** de perdas com inadimplência | despesa reconhecida só nesse momento |
+| <mark>Reforço</mark> (saldo R$ 3.000, nova estimativa R$ 5.000) | D Despesa com PECLD / C PECLD, R$ 2.000 (estimativa − saldo) | nova despesa |
+| <mark>Reversão</mark> (saldo R$ 3.000, nova estimativa R$ 2.000) | D PECLD / C Receita com Reversão de Perdas, R$ 1.000 (saldo − estimativa) | gera **receita**, e não estorno da despesa |
+
+- A baixa não ocorre logo depois do vencimento: antes vêm as cobranças (administrativa, negociação, empresa de cobrança, ação judicial quando o valor justifica); só depois de esgotadas as possibilidades razoáveis, ou quando o crédito é irrecuperável, ocorre a baixa contábil com a PECLD já constituída (p. 17).
+- **Constituição ≠ Realização:** a constituição reconhece a perda **antes**; a realização usa a PECLD para baixar um crédito específico (p. 17). Ao fim de cada exercício a PECLD é reavaliada: reforço se a estimativa supera o saldo; reversão se o saldo supera a estimativa (p. 19–20).
+- ⚠️ Pegadinha: dizer que a reversão **estorna a despesa** originalmente registrada está **errado**; a reversão gera **receita** (p. 20, 25).
+
+> [!warning]- Tensão com o bloco acima: conta de crédito na reversão
+> O PDF (p. 20, 25) lança a reversão em **Receita com Reversão de Perdas**. O bloco de lançamentos que já estava neste heading usa **Outras Receitas Operacionais (Resultado)** para a reversão do saldo remanescente. Os dois estão registrados; confirmar na fonte da prova antes de tratar um deles como o único nome aceito.
+
+*Questão do PDF (p. 21–22):* FUNDATEC, 2025. Clientes de R$ 2.500.000 e 4% estimados de risco de inadimplência com base em análises históricas: PECLD = R$ 100.000, com **D Despesa com PECLD / C PECLD**. Efeito: **redução do Ativo Circulante** e **aumento da despesa operacional** de R$ 100.000. Gabarito **E**. As erradas falam em aumento do passivo, redução de receitas financeiras, despesas financeiras ou ausência de impacto até a inadimplência se confirmar.
+
+> [!tip]- Lupa: constituição × realização × reforço × reversão
+> **A ideia em uma frase:** só a **constituição** (e o reforço) mexem na despesa; a **realização** usa a PECLD para baixar o cliente; a **reversão** devolve o excesso como receita.
+>
+> **O passo a passo** (números do PDF):
+> 1. Clientes R$ 100.000, risco de 4%: **D Despesa com PECLD 4.000 / C PECLD 4.000** (líquido R$ 96.000).
+> 2. Uma duplicata de R$ 1.000 vira incobrável: **D PECLD 1.000 / C Clientes 1.000**; a PECLD cai para R$ 3.000 e não há nova despesa (TEC · PCLD, p. 15–18).
+> 3. No fim do exercício, a nova estimativa é R$ 5.000: **reforço de R$ 2.000** (D Despesa / C PECLD). Se fosse R$ 2.000: **reversão de R$ 1.000** (D PECLD / C Receita com Reversão de Perdas) (p. 19–20).
+>
+> **O erro clássico:** creditar **Clientes** ao constituir a PECLD (o crédito vai na própria PECLD; só a **baixa** credita Clientes), lançar despesa nova na baixa quando há PECLD com saldo, ou dizer que a reversão estorna a despesa. O PDF reforça que a constituição não é a mesma coisa que a realização (p. 17).
+
+> [!info]- Ponte
+> - [[ERRO CONTABILIDADE GERAL]]: a entrada de 21/10 (FCC, CGM-SP, #3365979) errou o lado da constituição da PECLD, e a de 04/10 (#400604) errou um balancete por não ver a EPCLD como credora.
+> - [[P2 - Contabilidade Avançada e de Custos#Lançamento contábil, fórmulas e notação|Lançamento contábil, fórmulas e notação]]: a natureza credora das retificadoras do ativo, e a fórmula do lançamento de constituição.
+> - [[P2 - Contabilidade Avançada e de Custos#- Contas a Receber (Clientes)|Contas a Receber (Clientes)]]: a conta que a PECLD retifica.
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]]: "provisão" é só passivo com incerteza de valor ou prazo.
+> - [[P1 - Contabilidade Geral#Balanço patrimonial e DRE|Balanço patrimonial e DRE]]: onde a PECLD aparece abaixo de Clientes.
+
 
 ### - Redução ao Valor Recuperável (CPC 01);
 - [ ] status [dom:: 0] [peso:: 3]
