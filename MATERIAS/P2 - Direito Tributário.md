@@ -1273,15 +1273,15 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 >Art. 97. **Somente a lei pode estabelecer:** 
   III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu **sujeito passivo;**
 
-> Art. 128. Sem prejuízo do disposto neste capítulo, a **lei** pode atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, **vinculada ao fato gerador da respectiva obrigação**, **excluindo** a responsabilidade do contribuinte ou atribuindo-a a este em **caráter supletivo** do cumprimento total ou parcial da referida obrigação.
+> Art. 128. Sem prejuízo do disposto neste capítulo, a **lei** pode atribuir <span class="g-cond">de modo expresso</span> a responsabilidade pelo crédito tributário a terceira pessoa, **vinculada ao fato gerador da respectiva obrigação**, **excluindo** a responsabilidade do contribuinte ou atribuindo-a a este em **caráter supletivo** do cumprimento total ou parcial da referida obrigação.
 
 Art. 134. **Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis:**
 I - os pais, pelos tributos devidos por seus filhos menores;
 II - **os tutores e curadores, pelos tributos devidos por seus tutelados ou curatelados;**
 III - os administradores de bens de terceiros, pelos tributos devidos por estes;
-IV - o inventariante, pelos tributos devidos pelo espólio
+IV - <mark style="background:#fff88f">o inventariante, pelos tributos devidos pelo espólio</mark>
 V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário;
-VI - **os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sobre os atos praticados por eles, ou perante eles, em razão do seu ofício;**   
+VI - **os tabeliães, escrivães e demais serventuários de ofício, <mark style="background:#fff88f">pelos tributos</mark> devidos sobre os atos praticados por eles, ou perante eles, em razão do seu ofício;**   
 VII - os sócios, no caso de liquidação de sociedade de pessoas.
 ***<span style="color:rgb(101, 0, 148)">A responsabilização dos pais no CTN - pressupõe uma relação típica de poder familiar e lógica representativa - . No entanto, foi atribuída tutela ao tio de José, o sr. Antenor. Logo, não há previsão para a inclusão dos pais de José no fato descrito.</span>***
 

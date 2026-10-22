@@ -29,6 +29,7 @@ tags:
 - **Simples Nacional (LC 123/2006) — caderno C12 DTRIB Ninja ISS/Santos (11/10/2026):** 2 erros, os dois em dispositivo que o cofre **já tinha grifado** (art. 14, art. 7º, art. 16). Em ambos a alternativa errada **inverte a ressalva da lei**: "deverão" emitir alvará mesmo em risco alto (#2278843, o art. 7º diz *exceto* risco alto) e "**inclusive**" pró-labore, aluguéis e serviços (#1910702, o art. 14 diz *salvo*). É o terceiro caderno seguido com erro na LC 123 (21/09, 04/10, 11/10); a questão #1910702 e a alternativa C de #2278843 cobram o mesmo art. 14. Antes de marcar, compare palavra a palavra com o texto do artigo: *exceto/salvo/inclusive*, *mensal/anual*, *optante/não optante*.
 - **Fiscalização Tributária (arts. 194 a 200) — treino /aula (12/10 e 13/10/2026):** 3 erros em dois dias, todos no art. 198 §4º × §5º ou no art. 196. (1) **Requisitar × compartilhar:** o §4º é a requisição de dados cadastrais e patrimoniais; o §5º manda compartilhar as bases de dados *independentemente da requisição* e sem convênio ou outra condição. (2) **Desconfiança de item literal:** marquei Errado em cópia fiel do art. 196, p.ú. (termo no livro fiscal exibido, senão cópia autenticada), mesmo padrão de 12/10. Regra: texto sem exagero e sem palavra absoluta pode ser só a lei. Aula: [[Claude - P2 - Direito Tributário#13/10]].
 - **ISS — trabalho temporário (Súmula 524 do STJ), 3 erros no mesmo ponto (22/09 duas vezes e 13/10):** na **intermediação** o ISS incide só sobre a taxa de agenciamento; no **fornecimento de mão de obra** a base inclui salários e encargos. Troco os dois casos; no mini-lote de 13/10 acertei os dois de múltipla escolha, mas marquei Errado na cópia fiel do fornecimento. Truque: agenciamento = ponte (comissão); fornecimento = trabalhadores dela (tudo). Aula: [[Claude - P2 - Direito Tributário#13/10]].
+- **Responsabilidade tributária, de novo (arts. 128 e 134) — caderno C02 DTRIB Ninja, 22/10/2026:** 2 erros, ambos FCC/SEFAZ-SP 2026, que somam 5 no assunto com os 3 de 29/09. #3846943: marquei "somente lei complementar" e dispensei o vínculo com o fato gerador; o art. 128 pede **lei** (ordinária basta), de modo **expresso**, terceiro **vinculado ao fato gerador**, e admite excluir o contribuinte **ou** deixá-lo supletivo. #3846281: no art. 134 acreditei em dois acréscimos que o CTN não traz (inventariante "desde que herdeiro"; tabeliães "exclusivamente pelos impostos", quando o inciso VI diz **tributos**). Padrão: item de rol legal com palavra somada ao inciso. Reler arts. 128 e 134 em [[P2 - Direito Tributário#Responsabilidade Tributária]].
 
 ---
 
@@ -110,9 +111,81 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/10
+
+> [!calendar]- 📅 22/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-SP, 2026) — CTN, art. 128: lei, vínculo com o fato gerador, exclusiva × supletiva
+> > De acordo com a disciplina do Código Tributário Nacional acerca da responsabilidade de terceiros,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">somente lei complementar pode atribuir a terceira pessoa, mesmo não vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, atribuindo a responsabilidade ao contribuinte apenas em caráter supletivo do cumprimento total ou parcial da referida obrigação.</mark>
+> > (B) <mark style="background:#affad1">lei ordinária pode atribuir, de modo expresso, a terceira pessoa, desde que vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo a responsabilidade do contribuinte pelo cumprimento da referida obrigação.</mark>
+> > (C) lei ordinária pode atribuir, de modo tácito ou não, a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, atribuindo a responsabilidade ao contribuinte apenas em caráter supletivo do cumprimento total ou parcial da referida obrigação.
+> > (D) somente lei complementar pode atribuir, de modo tácito, a terceira pessoa que esteja vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo a responsabilidade do contribuinte pelo cumprimento da referida obrigação.
+> > (E) lei ordinária pode atribuir, de modo tácito ou não, a terceira pessoa, mesmo não vinculada ao fato gerador da respectiva obrigação, a responsabilidade pelo crédito tributário, excluindo a responsabilidade do contribuinte pelo cumprimento da referida obrigação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **CTN, art. 128:** a <span class="g-comp">lei</span> (ordinária basta, sem reserva de LC) pode atribuir <span class="g-cond">de modo expresso</span> a responsabilidade a terceira pessoa <mark style="background:#fff88f">vinculada ao fato gerador</mark>, <span class="g-cond">excluindo</span> a responsabilidade do contribuinte **ou** atribuindo-a a ele em caráter <span class="g-cond">supletivo</span>.
+> > >
+> > > **(A)** inventa reserva de lei complementar e dispensa o vínculo com o fato gerador; ainda fecha só a forma supletiva. **(C)** "de modo tácito ou não" (tem de ser **expresso**) e "apenas" supletivo (o art. 128 admite exclusão **ou** supletividade). **(D)** repete "tácito" e "somente LC". **(E)** "tácito" e "mesmo não vinculada" (o vínculo é requisito).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada alternativa erra em dois ou três pontos de uma lista fixa: **LC × lei**, **expresso × tácito**, **vinculada × não vinculada**, **exclui × só supletivo ("apenas")**. Aqui B é a única sem nenhuma troca. "Apenas" fecha uma regra que a lei deixa aberta.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 128 e art. 97, III
+> > > "Art. 128. Sem prejuízo do disposto neste capítulo, a <span class="g-comp">lei</span> pode atribuir <span class="g-cond">de modo expresso</span> a responsabilidade pelo crédito tributário a terceira pessoa, <mark style="background:#fff88f">vinculada ao fato gerador da respectiva obrigação</mark>, <span class="g-cond">excluindo</span> a responsabilidade do contribuinte ou atribuindo-a a este em <span class="g-cond">caráter supletivo</span> do cumprimento total ou parcial da referida obrigação."
+> > > "Art. 97. Somente a lei pode estabelecer: [...] III - a definição do fato gerador da obrigação tributária principal [...] e do seu sujeito passivo;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — art. 128 e art. 97, III nas linhas 1274–1276; **grifei agora** "de modo expresso" (`g-cond`) no art. 128. Os demais destaques (lei, vinculada ao fato gerador, excluindo, supletivo) **já estavam em negrito**.
+> > > **Fonte:** TEC #3846943 · comentário do TEC (cita CTN, arts. 97, III e 128) · cofre `MATERIAS/P2 - Direito Tributário.md:1276`
+>
+> > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-SP, 2026) — CTN, art. 134: responsabilidade de terceiros (inventariante, síndico, tabeliães)
+> > De acordo com o Código Tributário Nacional, nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com ele, nos atos em que intervierem ou pelas omissões de que forem responsáveis,
+> >
+> > I. o inventariante, pelos tributos devidos pelo espólio, desde que seja herdeiro legítimo ou testamentário.
+> > II. o administrador judicial (síndico da falência), pelos tributos devidos pela massa falida.
+> > III. os administradores de bens de terceiros, pelos tributos devidos por estes.
+> > IV. os tabeliães, exclusivamente pelos impostos devidos sobre os atos praticados por eles, ou perante eles, em razão do seu ofício.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I e II, apenas.
+> > (B) I, II, III e IV.
+> > (C) <mark style="background:#affad1">II e III, apenas.</mark>
+> > (D) I e IV, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">III e IV, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > **II** e **III** certas (art. 134, V e III). **I** errada: o inventariante responde <mark style="background:#fff88f">pelos tributos devidos pelo espólio</mark>, <span class="g-cond">sem exigir</span> que seja herdeiro. **IV** errada: tabeliães, escrivães e serventuários respondem pelos <mark style="background:#fff88f">tributos</mark> (não só impostos) sobre os atos praticados por eles ou perante eles (art. 134, VI). O "**exclusivamente**" e o "impostos" são a troca.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Art. 134 | Veredito |
+> > > | --- | --- | --- |
+> > > | I | IV — o inventariante, pelos tributos devidos pelo espólio | **E** (inventou "desde que herdeiro") |
+> > > | II | V — o síndico e o comissário, pela massa falida ou concordatário | **C** |
+> > > | III | III — os administradores de bens de terceiros | **C** |
+> > > | IV | VI — tabeliães, escrivães e serventuários, pelos **tributos** | **E** (troca "tributos" por "exclusivamente impostos") |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois acréscimos que o CTN não traz: uma **condição** que não existe (inventariante "desde que herdeiro") e uma **restrição** (impostos, "exclusivamente", no lugar de tributos). Em item de rol legal, procure o que foi **somado** ao inciso.
+> >
+> > > [!tip] 💡 Macete
+> > > Rol do art. 134 (I a VII): **pais, tutores/curadores, administradores de bens de terceiros, inventariante, síndico/comissário, tabeliães, sócios** (na liquidação de sociedade de pessoas). Todos entram sem condição extra no inciso.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 134, III a VI
+> > > "Art. 134. <span class="g-cond">Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte</span>, respondem <span class="g-cond">solidariamente</span> com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: [...] III - os administradores de bens de terceiros, pelos tributos devidos por estes; IV - o inventariante, pelos tributos devidos pelo espólio; V - o síndico e o comissário, pelos tributos devidos pela massa falida ou pelo concordatário; VI - os tabeliães, escrivães e demais serventuários de ofício, pelos tributos devidos sobre os atos praticados por eles, ou perante eles, em razão do seu ofício;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — art. 134 nas linhas 1278–1285; **grifei agora** o inciso IV (inventariante) e "pelos tributos" no inciso VI (`<mark>` amarelo). Os incisos III e V já estavam no texto, sem grifo próprio. A questão troca o nome para "administrador judicial (síndico da falência)"; o CTN e o cofre dizem "síndico e comissário".
+> > > **Fonte:** TEC #3846281 · comentário do TEC (cita CTN, art. 134, III a VI) · cofre `MATERIAS/P2 - Direito Tributário.md:1282`
+
 ### 14/10
 
-> [!calendar]- 📅 14/10/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 14/10/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 14/10 · Direito Tributário · Treino de decadência e prescrição (estilo IBAM, item ilustrativo, sem lastro de prova) — a decadência não se interrompe; a prescrição sim
 > > (Assinale a correta) Sobre decadência e prescrição no CTN:
 > > A) A decadência extingue o direito da Fazenda de cobrar judicialmente o crédito já constituído.

@@ -22,6 +22,8 @@ tags:
 - **CPC 26, divulgar × destacar (C07 CTBG, 04/10/2026):** 1 erro (#3692333). Período diferente de um ano (item 36) e continuidade (item 25) são divulgações; o que vai "de forma destacada" é a lista do item 51 (começa pelo nome da entidade). O item 51 não está no cofre.
 - **Lei 6.404/76, direito societário (C07 CTBG, 04/10/2026):** 2 erros de conteúdo. Constituição da companhia por subscrição pública × particular (arts. 82 e 88) e recesso (art. 109, V) × outras proteções do minoritário (art. 15, § 2º; art. 141; art. 254-A). Não há nota de Direito Empresarial em `MATERIAS/`; a questão de recesso é da prova de Santos (IBAM, 2020).
 - **Caderno C08 CTBG Ninja ISS/Santos (09/10/2026), 5 erros em 5 tópicos:** (1) **ORA nas contas** (2 erros de cálculo, FCC): na VJORA (#3847013) os juros vão à DRE pela taxa efetiva e o ORA acumulado é reclassificado para o resultado na baixa (marquei 100/30/160, que parece usar as variações do valor justo; gabarito 100/110/80); no MEP (#4122772) o ORA da investida entra na equivalência (marquei 282, que é 300 − 18, sem os +9 do ORA; gabarito 291), e mais-valia de terreno e goodwill não se amortizam. O cofre tem as categorias do CPC 48 e o MEP, mas não a reclassificação do ORA na baixa nem exemplo com mais-valia e goodwill. (2) **Fora do cofre:** art. 179, II da Lei 6.404 (empréstimo a sócio, diretor ou controlada vai para o RLP independentemente do prazo, #2890238), critério de operação descontinuada do CPC 31, item 32 (#3869497, sem comentário no TEC; o capítulo do TEC sobre o CPC 31 foi absorvido no heading de ANC mantido para venda em 09/10, com o item 32, os critérios, a mensuração, a apresentação e as notas) e Capital Permanente Líquido (CPL = PL + PNC − ANC, mesmo valor do CCL, #776103). (3) **Padrão de comportamento (provável):** em #2890238 e #776103 escolhi a alternativa que parece certa pelo prazo ou pela intuição (prazo de 6 meses → circulante; imobilizado financiado a longo prazo → aumenta o capital permanente) em vez de classificar a conta pela natureza do devedor ou pelo efeito conta a conta. Em contabilidade, montar o lançamento antes de escolher.
+- **CPC 00 por literalidade e troca de termo (caderno C01 CTBGA Ninja, 21/10/2026):** 3 dos 5 erros vieram da Estrutura Conceitual. Desempenho financeiro por competência (#3609237, item 1.19: afeta a capacidade de **gerar entradas de caixa líquidas**), incerteza de mensuração por **fluxo de caixa** (#3585804, item 5.20) e características qualitativas (#272917): as 4 de melhoria são comparabilidade, verificabilidade, tempestividade e **compreensibilidade** (QC19), e a definição de "mesmos métodos para os mesmos itens" é de **consistência**, não de comparabilidade (QC22). Os itens 1.19 e 5.20 não estão no cofre. Revisar [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]].
+- **Escrituração: conta e lado do lançamento; fatos permutativos × modificativos (C01 CTBGA, 21/10/2026):** 2 erros. #3365979 (FCC): marquei crédito em Clientes para constituir a PECLD, mas o crédito vai na **PECLD (retificadora)**; só a baixa credita Clientes. #3204706 (FCC): classifiquei aumento de capital como permutativo, mas ele sobe o PL (modificativo aumentativo). Teste único: o PL mudou?
 
 ---
 
@@ -54,6 +56,179 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 21/10
+
+> [!calendar]- 📅 21/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · VUNESP (Contador, Pref. Guararapes, 2025) — CPC 00: desempenho financeiro pelo regime de competência
+> > Sobre o desempenho financeiro refletido pela contabilização pelo regime de competência, a estrutura conceitual básica da contabilidade prescreve que as informações acerca do desempenho financeiro que a entidade durante o período podem indicar em que medida eventos como alterações nos preços de mercado ou nas taxas de juros aumentaram ou diminuíram os recursos econômicos e reivindicações da entidade, afetando, assim, a capacidade da entidade de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">prever os retornos futuros sobre seus métodos econômicos.</mark>
+> > (B) avaliar as perspectivas de fluxos de saída de caixa futuros.
+> > (C) proteger os recursos contra efeitos desfavoráveis de fatores orçamentários.
+> > (D) <mark style="background:#affad1">gerar fluxos de entrada de caixa líquidos.</mark>
+> > (E) analisar o fluxo de recursos da administração sobre os instrumentos financeiros.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Mudança de preço de mercado ou de juros que aumenta ou diminui os recursos econômicos da entidade afeta a <mark style="background:#fff88f">capacidade de gerar fluxos de entrada de caixa líquidos</mark> (**CPC 00 (R2), item 1.19**). O regime de competência mostra esse efeito antes de ele virar movimento de caixa.
+> > >
+> > > **(A)** "retornos futuros sobre seus métodos econômicos" não existe na norma; a ideia é gerar entradas de caixa, não "prever retornos". **(B)** troca entrada por <span class="g-cond">saída</span>. **(C)** e **(E)** falam de proteger recursos e de analisar a administração, que não é o assunto do item.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A VUNESP copia o item 1.19 e troca só o final da frase: <span class="g-cond">entrada</span> vira saída, "gerar" vira "prever", "recursos econômicos" vira "métodos econômicos". Leia o verbo e o complemento, não só o tema.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00 (R2), item 1.19 (como citado no comentário do TEC)
+> > > "Informações sobre o desempenho financeiro da entidade que reporta durante o período podem indicar também em que medida eventos como alterações nos preços de mercado ou nas taxas de juros aumentaram ou diminuíram os recursos econômicos e reivindicações da entidade, <mark style="background:#fff88f">afetando assim a capacidade da entidade de gerar fluxos de entrada de caixa líquidos</mark>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — o item 1.19 (desempenho financeiro por competência) **não está no cofre**; entrou pelo comentário do TEC.
+> > > **Fonte:** TEC #3609237 · comentário do TEC (cita CPC 00 (R2), item 1.19)
+>
+> > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · VUNESP (Controlador Geral, Pref. Itatiba, 2025) — CPC 00: incerteza de mensuração
+> > A Estrutura Conceitual para Elaboração do Relatório Contábil-Financeiro explicita que, em alguns casos, o nível de incerteza envolvido ao estimar a mensuração de ativo ou passivo pode ser tão alto que pode ser questionável se a estimativa forneceria representação suficientemente fidedigna desse ativo ou passivo e de quaisquer receitas, despesas ou mutações do patrimônio líquido resultantes. O nível de incerteza na mensuração pode ser muito alto se, por exemplo, a única forma de estimar essa mensuração do ativo ou passivo for utilizando técnicas de mensuração baseadas em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">valor justo.</mark>
+> > (B) <mark style="background:#affad1">fluxo de caixa.</mark>
+> > (C) preço de saída.
+> > (D) custo de aquisição.
+> > (E) propriedades para investimento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A incerteza de mensuração pode ser tão alta que põe em dúvida a representação fidedigna quando a única forma de estimar é por <mark style="background:#fff88f">técnicas baseadas em fluxo de caixa</mark> (**CPC 00 (R2), item 5.20**).
+> > >
+> > > **(A)** valor justo é uma base de mensuração, não a técnica citada no item. **(C)** preço de saída é a definição de valor justo (CPC 46). **(D)** custo de aquisição é o custo histórico, observável. **(E)** propriedade para investimento é um tipo de ativo, não técnica de mensuração.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item de literalidade em que a resposta é uma **técnica** (fluxo de caixa) e três alternativas são **bases** ou **ativos** que parecem do mesmo tema. Valor justo atrai por ser a base "incerta" por excelência, mas o item 5.20 fala da técnica.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00 (R2), item 5.20 (como citado no comentário do TEC)
+> > > "Em alguns casos, o nível de incerteza envolvido ao estimar a mensuração de ativo ou passivo pode ser tão alto que pode ser questionável se a estimativa forneceria representação suficientemente fidedigna [...]. O nível de incerteza na mensuração pode ser muito alto se, por exemplo, a única forma de estimar essa mensuração do ativo ou passivo seja utilizando técnicas de mensuração <mark style="background:#fff88f">baseadas em fluxo de caixa</mark> (...)"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — o item 5.20 **não está no cofre**. Ponte: [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)]] (valor justo = preço de saída).
+> > > **Fonte:** TEC #3585804 · comentário do TEC (cita CPC 00 (R2), item 5.20)
+>
+> > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista Previdenciário, MANAUSPREV, 2015) — CPC 00: características qualitativas (consistência × comparabilidade)
+> > Sobre as características qualitativas fundamentais da informação contábil-financeira, considere:
+> >
+> > I. Informação contábil-financeira relevante é aquela capaz de fazer diferença nas decisões que possam ser tomadas pelos usuários.
+> > II. Comparabilidade, verificabilidade, tempestividade e materialidade são características qualitativas que melhoram a utilidade da informação que é relevante e que é representada com fidedignidade.
+> > III. Comparabilidade refere-se ao uso dos mesmos métodos para os mesmos itens, tanto de um período para outro considerando a mesma entidade que reporta a informação, quanto para um único período entre entidades.
+> > IV. Verificabilidade significa que diferentes observadores, cônscios e independentes, podem chegar a um consenso, embora não cheguem necessariamente a um completo acordo, quanto ao retrato de uma realidade econômica em particular ser uma representação fidedigna.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) I, III e IV.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (C) II e III.
+> > (D) <mark style="background:#affad1">I e IV.</mark>
+> > (E) III e IV.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **I** certa (QC6). **IV** certa (QC26: verificabilidade = consenso, não necessariamente <span class="g-cond">acordo completo</span>).
+> > > **II** errada: a quarta característica de melhoria é <mark style="background:#fff88f">compreensibilidade</mark>, não materialidade (QC19).
+> > > **III** errada: a definição dada (mesmos métodos, mesmos itens, entre períodos ou entre entidades) é de <mark style="background:#fff88f">consistência</mark>, não de comparabilidade (QC22): comparabilidade é o objetivo, a consistência ajuda a alcançá-lo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Característica | O que é | Onde aparece |
+> > > | --- | --- | --- |
+> > > | **Fundamentais** | Relevância e representação fidedigna | Determinam **se** a informação será divulgada |
+> > > | **De melhoria** | Comparabilidade, verificabilidade, tempestividade, **compreensibilidade** | Tornam a informação **mais útil** (QC19) |
+> > > | Consistência | Mesmos métodos para os mesmos itens | **Meio** para chegar à comparabilidade (QC22) |
+> > > | Verificabilidade | Observadores independentes chegam a consenso | Não exige acordo completo (QC26) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois tipos de troca no mesmo item: **um termo** da lista (compreensibilidade → materialidade) e **uma definição** colada no termo vizinho (consistência descrita como comparabilidade). Comparabilidade é o objetivo, consistência é o instrumento.
+> >
+> > > [!tip] 💡 Macete
+> > > Quatro de melhoria = **C**omparabilidade, **V**erificabilidade, **T**empestividade, **C**ompreensibilidade ("CVTC"). Materialidade nunca entra na lista.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 00, QC19, QC22 e QC26 (como citados no comentário do TEC)
+> > > QC19: "Comparabilidade, verificabilidade, tempestividade e <mark style="background:#fff88f">compreensibilidade</mark> são características qualitativas que melhoram a utilidade da informação que é relevante e que é representada com fidedignidade."
+> > > QC22: "<span class="g-cond">Consistência</span>, embora esteja relacionada com a comparabilidade, não significa o mesmo. Consistência refere-se ao uso dos mesmos métodos para os mesmos itens, tanto de um período para outro considerando a mesma entidade que reporta a informação, quanto para um único período entre entidades. Comparabilidade é o objetivo; a consistência auxilia a alcançar esse objetivo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — **já estava grifado**: "comparabilidade é o objetivo, já a consistência é um instrumento" e a verificabilidade (auditoria, documentação comprobatória). Não conferi se a lista QC19 (as 4 de melhoria) está grifada.
+> > > **Fonte:** TEC #272917 · comentário do TEC (QC6, QC19, QC22, QC26) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:141`
+>
+> > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Auditor Municipal de Controle Interno, CGM-SP, 2025) — Escrituração: PECLD, equivalência, pesquisa, adiantamento e juros
+> > Uma empresa, ao realizar o encerramento de seu exercício social, observou que as seguintes transações não haviam sido registradas:
+> >
+> > 1. Reconhecimento de Receita de Equivalência Patrimonial no valor de R$ 120.000,00;
+> > 2. Reconhecimento de Perdas Estimadas com Crédito de Liquidação Duvidosa no valor de R$ 56.000,00;
+> > 3. Pagamento de gastos com pesquisa para desenvolvimento interno de ativo intangível no valor de R$ 300.000,00;
+> > 4. Reconhecimento de adiantamento de clientes no valor de R$ 150.000,00;
+> > 5. Reconhecimento de juros sobre empréstimos no valor de R$ 3.000,00.
+> >
+> > A transação e sua respectiva e adequada escrituração contábil estão em:
+> >
+> > (A) <mark style="background:#affad1">4. Crédito em conta de Adiantamento de Clientes no valor de R$ 150.000,00; Débito em conta de Caixa e Equivalentes de Caixa em igual valor.</mark>
+> > (B) 5. Débito em conta de Juros a Pagar no valor de R$ 3.000,00; Crédito em conta de Despesas Financeiras em igual valor.
+> > (C) 1. Crédito em conta de Resultado de Equivalência Patrimonial no valor de R$ 120.000,00; Débito em conta de Caixa e Equivalentes de Caixa de igual valor.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">2. Crédito em conta de Clientes no valor de R$ 56.000,00; Débito em conta de Despesa com Perdas Estimadas com Crédito de Liquidação Duvidosa de igual valor.</mark>
+> > (E) 3. Débito em conta de Ativo Intangível no valor de R$ 300.000,00; Crédito em conta de Caixa e Equivalentes de Caixa em igual valor.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Adiantamento de cliente: **D Caixa / C Adiantamento de Clientes** (ativo e passivo sobem). Nas outras quatro, o lançamento está trocado:
+> > >
+> > > **(D)** a constituição da PECLD credita a <mark style="background:#fff88f">PECLD (retificadora do Ativo)</mark>, não a conta Clientes; só a **baixa** do incobrável credita Clientes. **(B)** inverte os lados: o certo é D Despesas Financeiras / C Juros a Pagar. **(C)** equivalência não mexe em caixa: D Investimentos / C Resultado de Equivalência Patrimonial. **(E)** gasto com <span class="g-cond">pesquisa</span> é despesa do período (CPC 04), não vai para o intangível.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | # | Fato | Lançamento correto |
+> > > | --- | --- | --- |
+> > > | 1 | Receita de equivalência | D Investimentos / C Resultado de Equivalência Patrimonial |
+> > > | 2 | Constituição da PECLD | D Despesa com PECLD / C PECLD (retificadora do Ativo) |
+> > > | 3 | Gastos com pesquisa | D Despesa com Pesquisa / C Caixa |
+> > > | 4 | Adiantamento de clientes | D Caixa / C Adiantamento de Clientes (**alternativa A**) |
+> > > | 5 | Juros sobre empréstimos | D Despesas Financeiras / C Juros a Pagar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas descrevem um fato real, e as erradas trocam a **conta** ou o **lado** do lançamento. A D escolhe a conta natural (Clientes) no lugar da retificadora. Antes de olhar o valor, pergunte: a conta é do mesmo grupo do fato e o débito/crédito está do lado certo?
+> >
+> > > [!tip] 💡 Macete
+> > > Estimar perda **não baixa o cliente**: constituição → crédito na PECLD; baixa do incobrável → débito na PECLD e crédito em Clientes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] (constituição × baixa; as linhas do cofre batem com o item 2) · [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] · [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)]] · [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]]. Não conferi se o cofre trata a fase de pesquisa como despesa; a regra veio do comentário do TEC.
+> > > **Fonte:** TEC #3365979 · comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:654`
+>
+> > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Técnico de Processos Organizacionais, BAHIAGÁS, 2024) — Atos e fatos contábeis: permutativo × modificativo
+> > A contabilidade envolve um processo de coleta de dados e informações, seu processamento e a elaboração de relatórios contábeis. Portanto,
+> >
+> > (A) o recebimento de contas a receber de clientes é um fato contábil modificativo.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o aumento de capital da empresa é considerado um fato contábil permutativo.</mark>
+> > (C) os fatos contábeis modificativos se dão entre o Ativo Circulante e o Passivo Circulante.
+> > (D) <mark style="background:#affad1">no registro contábil, em qualquer transação, ao menos duas contas serão afetadas.</mark>
+> > (E) a distribuição de lucros aos acionistas é considerada um fato contábil permutativo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > <mark style="background:#fff88f">Partidas dobradas</mark>: todo débito tem um crédito de igual valor, então toda transação afeta <span class="g-num">no mínimo duas</span> contas.
+> > >
+> > > **(A)** recebimento de cliente é **permutativo** (D Caixa / C Contas a Receber; PL não muda). **(B)** aumento de capital com ativo (D Caixa / C Capital Social) sobe Ativo **e** PL: modificativo aumentativo, não permutativo. **(C)** modificativo é o que altera o **PL**, não o que liga Ativo Circulante a Passivo Circulante. **(E)** distribuição de lucros reduz o PL: não é permutativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Fato | Efeito no PL | Classificação |
+> > > | --- | --- | --- | --- |
+> > > | A | Recebimento de clientes | Não muda | Permutativo |
+> > > | B | Aumento de capital em dinheiro | Aumenta | Modificativo aumentativo |
+> > > | E | Distribuição de lucros | Diminui | Modificativo (não permutativo) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe a classificação **trocada** em fatos de PL (capital, lucros) e em fato de contas a receber. O teste é um só: o PL mudou? Mudou = modificativo (ou misto); não mudou = permutativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] — a nota traz a definição de modificativo (altera o PL), permutativo (não altera) e misto, e a tabela com "recebimento de clientes a prazo" como permutativo. Aumento de capital e distribuição de lucros **não aparecem** como exemplos lá; a classificação é a do comentário do TEC ("de acordo com entendimento da banca").
+> > > **Fonte:** TEC #3204706 · comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (seção Atos e fatos)
 
 ### 12/10
 
