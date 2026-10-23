@@ -30,6 +30,7 @@ tags:
 - **Fiscalização Tributária (arts. 194 a 200) — treino /aula (12/10 e 13/10/2026):** 3 erros em dois dias, todos no art. 198 §4º × §5º ou no art. 196. (1) **Requisitar × compartilhar:** o §4º é a requisição de dados cadastrais e patrimoniais; o §5º manda compartilhar as bases de dados *independentemente da requisição* e sem convênio ou outra condição. (2) **Desconfiança de item literal:** marquei Errado em cópia fiel do art. 196, p.ú. (termo no livro fiscal exibido, senão cópia autenticada), mesmo padrão de 12/10. Regra: texto sem exagero e sem palavra absoluta pode ser só a lei. Aula: [[Claude - P2 - Direito Tributário#13/10]].
 - **ISS — trabalho temporário (Súmula 524 do STJ), 3 erros no mesmo ponto (22/09 duas vezes e 13/10):** na **intermediação** o ISS incide só sobre a taxa de agenciamento; no **fornecimento de mão de obra** a base inclui salários e encargos. Troco os dois casos; no mini-lote de 13/10 acertei os dois de múltipla escolha, mas marquei Errado na cópia fiel do fornecimento. Truque: agenciamento = ponte (comissão); fornecimento = trabalhadores dela (tudo). Aula: [[Claude - P2 - Direito Tributário#13/10]].
 - **Responsabilidade tributária, de novo (arts. 128 e 134) — caderno C02 DTRIB Ninja, 22/10/2026:** 2 erros, ambos FCC/SEFAZ-SP 2026, que somam 5 no assunto com os 3 de 29/09. #3846943: marquei "somente lei complementar" e dispensei o vínculo com o fato gerador; o art. 128 pede **lei** (ordinária basta), de modo **expresso**, terceiro **vinculado ao fato gerador**, e admite excluir o contribuinte **ou** deixá-lo supletivo. #3846281: no art. 134 acreditei em dois acréscimos que o CTN não traz (inventariante "desde que herdeiro"; tabeliães "exclusivamente pelos impostos", quando o inciso VI diz **tributos**). Padrão: item de rol legal com palavra somada ao inciso. Reler arts. 128 e 134 em [[P2 - Direito Tributário#Responsabilidade Tributária]].
+- **Lançamento por declaração — retificação da declaração (art. 147, §§ 1º e 2º do CTN), caderno C03 DTRIB (Ninja - FCC) - Guruja (22/10/2026):** errei a mesma questão duas vezes (#3565373, FCC/CGE-PI, e #3561388, FCC/SEFAZ-PI, as duas de 2025), as duas marcando só o item II. O erro é aplicar a um caso de **aumento** de tributo (o erro levaria a pagar a menos) as condições do § 1º, que valem só quando a retificação **visa a reduzir ou excluir** tributo: comprovar o erro (item II) e agir antes da notificação (item III). Só o item I, correção de ofício (§ 2º), é certo. O cofre já tinha "(para reduzir/excluir tributo)" na tabela de Lançamento (agora grifado); o texto literal do art. 147 não está no cofre.
 
 ---
 
@@ -113,7 +114,7 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 ### 22/10
 
-> [!calendar]- 📅 22/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 22/10/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-SP, 2026) — CTN, art. 128: lei, vínculo com o fato gerador, exclusiva × supletiva
 > > De acordo com a disciplina do Código Tributário Nacional acerca da responsabilidade de terceiros,
 > >
@@ -182,6 +183,87 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — art. 134 nas linhas 1278–1285; **grifei agora** o inciso IV (inventariante) e "pelos tributos" no inciso VI (`<mark>` amarelo). Os incisos III e V já estavam no texto, sem grifo próprio. A questão troca o nome para "administrador judicial (síndico da falência)"; o CTN e o cofre dizem "síndico e comissário".
 > > > **Fonte:** TEC #3846281 · comentário do TEC (cita CTN, art. 134, III a VI) · cofre `MATERIAS/P2 - Direito Tributário.md:1282`
+>
+> > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Auditor Governamental, CGE-PI, 2025) — CTN, art. 147: retificação da declaração (reduzir × aumentar tributo)
+> > Em conformidade com o que estabelecia a legislação de determinado imposto, o contribuinte, na época devida, prestou à autoridade administrativa informações sobre matéria de fato, indispensáveis à efetivação do lançamento pela referida autoridade.
+> >
+> > Depois de algumas semanas, porém, o contribuinte deu-se conta de que algumas das informações prestadas continham erro, e esse erro acarretaria o pagamento do imposto em montante inferior ao efetivamente devido. Em razão disso, seria necessário efetuar a retificação das informações prestadas.
+> >
+> > Tendo como base a situação descrita acima e a disciplina do Código Tributário Nacional acerca dessa questão,
+> >
+> > I. os erros contidos nas informações prestadas e apuráveis pelo seu exame devem ser retificados de ofício pela autoridade administrativa a que competir a revisão daquela.
+> > II. a retificação das informações prestadas, por iniciativa do próprio declarante, só é admissível, neste caso, mediante comprovação do erro em que se funde.
+> > III. a retificação das informações prestadas, por iniciativa do próprio declarante, neste caso, não é admissível depois de notificado o lançamento.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (B) II e III, apenas.
+> > (C) <mark style="background:#affad1">I, apenas.</mark>
+> > (D) I, II e III.
+> > (E) III, apenas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > **CTN, art. 147, §§ 1º e 2º:** só o item **I** está certo: os erros apuráveis pelo exame da declaração são <mark style="background:#fff88f">retificados de ofício</mark> pela autoridade que revisa (§ 2º). As condições dos itens II e III (<span class="g-cond">comprovação do erro</span> e <span class="g-prazo">antes de notificado o lançamento</span>) valem só quando a retificação do declarante <mark style="background:#fff88f">visa a reduzir ou a excluir tributo</mark> (§ 1º). Aqui o erro levaria a pagar **menos**; retificar para pagar mais aumenta o tributo e não tem essas exigências.
+> > >
+> > > **(II)** leva ao caso de aumento a exigência de prova do erro, que é do § 1º (redução). **(III)** leva ao caso de aumento a vedação depois da notificação, que também é do § 1º. Com II e III erradas, só o item I fica.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Retificação por iniciativa do declarante | Para **reduzir ou excluir** tributo (§ 1º) | Para **aumentar** tributo (caso da questão) |
+> > > | --- | --- | --- |
+> > > | Comprovação do erro | exigida | sem a condição do § 1º |
+> > > | Antes de notificado o lançamento | exigido | sem a condição do § 1º; o Fisco pode revisar ou lançar a diferença |
+> > > | Erro apurável pelo exame da declaração | retificado **de ofício** (§ 2º) | retificado **de ofício** (§ 2º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca copia as condições do § 1º (prova do erro e antes da notificação) e as aplica a um caso que o § 1º **não cobre**: a retificação que **aumenta** o tributo. O enunciado entrega a pista ("pagamento do imposto em montante **inferior**"): leia primeiro o sentido da retificação, depois a condição.
+> >
+> > > [!tip] 💡 Macete
+> > > O § 1º é uma salvaguarda do Fisco: as condições só valem quando o contribuinte quer pagar **menos**. Quem retifica para pagar mais não precisa provar nem correr contra a notificação.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 147, caput, § 1º e § 2º
+> > > "Art. 147. O lançamento é efetuado com base na declaração do sujeito passivo ou de terceiro, quando um ou outro, na forma da legislação tributária, presta à autoridade administrativa informações sobre matéria de fato, indispensáveis à sua efetivação."
+> > > "§ 1º A retificação da declaração por iniciativa do próprio declarante, <mark style="background:#fff88f">quando vise a reduzir ou a excluir tributo</mark>, só é admissível mediante <span class="g-cond">comprovação do erro em que se funde</span>, e <span class="g-prazo">antes de notificado o lançamento</span>."
+> > > "§ 2º Os erros contidos na declaração e apuráveis pelo seu exame serão <mark style="background:#fff88f">retificados de ofício</mark> pela autoridade administrativa a que competir a revisão daquela."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Lançamento]] — a tabela de modalidades (linha 1488) já diz "retificação pelo contribuinte (para reduzir/excluir tributo): antes da notificação e com prova do erro; ou de ofício"; **grifei agora** "(para reduzir/excluir tributo)" (`g-cond`). O texto literal do art. 147 (caput e §§ 1º e 2º) **não está no cofre**, só o resumo da tabela.
+> > > **Fonte:** TEC #3565373 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
+>
+> > [!question]- 22/10 (mesma captura, sem hora registrada) · Direito Tributário · FCC (AFRE, SEFAZ-PI, 2025) — CTN, art. 147: retificação da declaração (mesma questão, alternativas embaralhadas)
+> > Em conformidade com o que estabelecia a legislação de determinado imposto, o contribuinte, na época devida, prestou à autoridade administrativa informações sobre matéria de fato, indispensáveis à efetivação do lançamento pela referida autoridade.
+> >
+> > Depois de algumas semanas, porém, o contribuinte deu-se conta de que algumas das informações prestadas continham erro, e esse erro acarretaria o pagamento do imposto em montante inferior ao efetivamente devido. Em razão disso, seria necessário efetuar a retificação das informações prestadas.
+> >
+> > Tendo como base a situação descrita acima e a disciplina do Código Tributário Nacional acerca dessa questão,
+> >
+> > I. os erros contidos nas informações prestadas e apuráveis pelo seu exame devem ser retificados de ofício pela autoridade administrativa a que competir a revisão daquela.
+> > II. a retificação das informações prestadas, por iniciativa do próprio declarante, só é admissível, neste caso, mediante comprovação do erro em que se funde.
+> > III. a retificação das informações prestadas, por iniciativa do próprio declarante, neste caso, não é admissível depois de notificado o lançamento.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, II e III.
+> > (B) III, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:#affad1">I, apenas.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Mesma questão da entrada anterior (#3565373), com as alternativas embaralhadas: só o item **I** está certo, art. 147, § 2º (<mark style="background:#fff88f">retificação de ofício</mark> dos erros apuráveis pelo exame). II e III aplicam ao caso de **aumento** de tributo as condições do § 1º (<span class="g-cond">comprovação do erro</span> e <span class="g-prazo">antes de notificado o lançamento</span>), que valem só quando a retificação <mark style="background:#fff88f">visa a reduzir ou a excluir tributo</mark>.
+> > >
+> > > **(C)** marcada: só II, que erra pelo mesmo motivo da entrada anterior. **(A)**, **(B)** e **(D)** incluem o II ou o III.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma da entrada anterior: condição do § 1º (redução) aplicada à retificação que aumenta o tributo. Repetida em duas provas da FCC de 2025 (CGE-PI e SEFAZ-PI).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Lançamento]] — tabela "Por declaração" na linha 1488; ver a entrada anterior (#3565373) para o grifo e a lacuna do texto literal do art. 147.
+> > > **Fonte:** TEC #3561388 · comentário do TEC (cita CTN, art. 147, §§ 1º e 2º) · caderno C03 DTRIB (Ninja - FCC) - Guruja · cofre `MATERIAS/P2 - Direito Tributário.md:1488`
 
 ### 14/10
 

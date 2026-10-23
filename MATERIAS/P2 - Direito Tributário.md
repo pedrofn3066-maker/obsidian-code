@@ -1485,7 +1485,7 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 | Modalidade | Detalhamento |
 | --- | --- |
-| **Por declaração** | com base na declaração do sujeito passivo ou de terceiro; **retificação** pelo contribuinte (para reduzir/excluir tributo): antes da notificação e com prova do erro; ou de ofício |
+| **Por declaração** | com base na declaração do sujeito passivo ou de terceiro; **retificação** pelo contribuinte <span class="g-cond">(para reduzir/excluir tributo)</span>: antes da notificação e com prova do erro; ou de ofício |
 | **De ofício** | determinação legal; falta de declaração; falta ou deficiência em esclarecimentos; falsidade, erro ou omissão; omissão ou inexatidão (tributos por homologação); ação ou omissão que enseje penalidade; dolo, fraude ou simulação; fato não conhecido; fraude ou falta funcional da autoridade |
 | **Por homologação** | contribuinte calcula e **antecipa o pagamento** sem exame prévio; depois a autoridade homologa. Pagamento extingue o crédito sob **condição resolutória**; prazo de homologação: **5 anos** do fato gerador; silêncio = **homologação tácita** e extinção do crédito (salvo dolo, fraude ou simulação) |
 
