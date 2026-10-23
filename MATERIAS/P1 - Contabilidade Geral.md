@@ -363,6 +363,11 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 | Imobilização do Patrimônio Líquido (IPL) | (Investimentos + Imobilizado + Intangível) / PL | quanto do capital próprio está aplicado no ativo permanente — quanto menor, melhor (sobra PL para financiar o giro) |
 | Imobilização de Recursos Não Correntes (IRNC) | (Investimentos + Imobilizado + Intangível) / (PL + PNC) | idem, mas contra todo o capital de longo prazo (próprio + terceiros) — quanto menor, melhor |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q63 (gab. C · preliminar)
+> **Trecho usado:** "Participação de Capital de Terceiros (PCT) (PC + PNC) / PL"
+> **Como cobrou:** cálculo — capital próprio sobre capital total (PL de R$ 10 mil sobre ativo de R$ 250 mil); a certa é «(C) 4%»
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q63]]
+
 ⚠️ Pegadinha de banca (CEBRASPE cobra a fórmula literal): o numerador da IPL e da IRNC é só o **ativo permanente** (Investimentos + Imobilizado + Intangível) — **não** o ANC inteiro. O Realizável a Longo Prazo (ANC ≠ ativo permanente) fica de fora, porque é um direito/crédito de longo prazo, não uma aplicação fixa de capital. Se IPL > 1, o PL não cobre nem o ativo permanente — parte dele foi financiada com capital de terceiros, e o CCL tende a ficar negativo (ver adiante).
 
 ### Índices de Rentabilidade e Lucratividade (margens)

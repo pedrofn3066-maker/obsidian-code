@@ -54,18 +54,19 @@ Concentre na metade **aplicada** — é o que o cargo faz e o que alimenta a dis
 # Bloco A:
 
 ## Normas Profissionais do Auditor Independente;
-- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-09-15
+- [x] status [dom:: 0] [peso:: 2] [prova:: 2] ✅ 2026-09-15
 
 
 > NBC TA 200 (R1), item 11 — <mark style="background:rgba(240, 200, 0, 0.2)">objetivos gerais do auditor independente</mark>: <mark class="prova" style="background:rgba(0,170,170,0.28)">(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante</mark>, independentemente de causada por fraude ou erro; (ii) emitir e apresentar relatório com base nas evidências, comunicando-se com a administração e o mercado conforme as normas exigirem.
   ⚠️ "Aumentar a confiança da sociedade e dos usuários da informação" é o objetivo da auditoria em si — banca costuma confundir isso com os objetivos gerais do auditor do item 11, que são só os dois acima.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q75 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q75 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q51 (gab. E · preliminar)
 > **Trecho usado:** "(i) obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente de causada por fraude ou erro"
 > **Como cobrou:** exceção — a certa é "(D) I e III, apenas": o item III diz que a auditoria independente "busca obter segurança razoável para fundamentar sua conclusão acerca das demonstrações contábeis". O item II é o falso: "A auditoria independente tem como finalidade exclusiva identificar todas as fraudes praticadas pela administração da entidade".
+> **Como cobrou:** conceito — a certa é «(E) I, II e IV»; o item III («presumir que os registros são autênticos e dispensar procedimentos adicionais») inverte o ceticismo profissional
 > **Lastro:** PDF p. 21 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q155]]
 > **Como cobrou (FCC 2026 · SEFAZ-CE · Q75):** conceito — a certa é "(D) a responsabilidade primária pela prevenção e detecção de fraudes é da administração e dos responsáveis pela governança, cabendo ao auditor independente obter segurança razoável de que as demonstrações contábeis estão livres de distorções relevantes decorrentes de fraude ou erro"; (A) e (B) trocam o responsável primário
-> **Lastro (Q75):** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]]
+> **Lastro (Q75):** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · PDF p. 14 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q51]]
 
 > [!tip]- Lupa de prova: NBC TA 240 — quem responde pela fraude
 > **O padrão:** a banca troca o responsável primário pela prevenção e detecção de fraudes (heading em 2 provas e erro recente em AUD:127).
@@ -308,7 +309,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ## - Evidência em Auditoria;
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 ## Tipos de evidências 
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 ![[Pasted image 20260817090428.png|751]]
 
 - Questão cobrou a literalidade da NBC TA 500 que trata da Evidência de auditoria:
@@ -338,10 +339,11 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 - Averiguação (Inquérito) → <mark style="background:rgba(240, 200, 0, 0.2)">Indagação</mark>
 - Exame e contagem física + Inspeção de documentos → <mark style="background:rgba(240, 200, 0, 0.2)">Inspeção</mark> (conceito único: exame de registros/documentos em papel ou mídia eletrônica e exame físico de ativo tangível)
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q23 (gab. C · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q23 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q60 (gab. D · preliminar)
 > **Trecho usado:** "Circularização (Confirmação) → Confirmação Externa"
 > **Como cobrou:** conceito — auditoria do ativo circulante; a certa é "(C) é mais confiável quando é obtida de fontes independentes externas à entidade; assim, para confirmação de saldos bancários, os extratos bancários apresentados pela empresa devem ser confirmados junto às instituições financeiras, utilizando-se o procedimento chamado circularização bancária"
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]]
+> **Como cobrou:** relacione — a certa é «(D) 2 – 3 – 1 – 6 – 5 – 4»: confirmação, conferência de cálculos, exame físico, correlação, averiguação e inspeção
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q23]] · PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q60]]
 
 
 ## - Fraude e Erro;
@@ -365,7 +367,7 @@ _Representação_:
 # Bloco C:
 
 ## - Amostragem em Auditoria;
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 Resumo tec:
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2737)  
 
@@ -377,6 +379,11 @@ Resumo tec:
 > **Lastro:** PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q154]]
 
 > O emprego de amostragem estatística é recomendável quando os itens da população apresentam características homogêneas. [Auditoria Contábil: teoria e prática. 10ª ed. São Paulo: Atlas, 2016, p.110]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q56 (gab. C · preliminar)
+> **Trecho usado:** "O emprego de amostragem estatística é recomendável quando os itens da população apresentam características homogêneas"
+> **Como cobrou:** conceito — a certa é «(C) I, III e IV» (definições da NBC TA 530); o item II inverte a relação entre distorção tolerável e tamanho da amostra
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]]
 
 ## - Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;
 - [ ] status [dom:: 4] [peso:: 2]
@@ -750,6 +757,11 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 
 Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são testadas para superavaliação e para subavaliação</mark>. Ao testar as contas devedoras para superavaliação, as credoras são testadas junto, na mesma direção (consequência do método das partidas dobradas).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q55 (gab. A · preliminar)
+> **Trecho usado:** "todas as contas são testadas para superavaliação e para subavaliação"
+> **Como cobrou:** conceito — a certa é «(A) o registro tardio de vendas e a omissão de registro de notas fiscais de saída tendem a subavaliar receitas e tributos a recolher»; (D) e (E) trocam o sentido do erro
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q55]]
+
 | | Teste principal | Contas | De onde o auditor parte |
 | --- | --- | --- | --- |
 | **SUPER**avaliação | contas **devedoras** | Ativo, Despesa | do **razão geral** para o documento da transação (do MAIOR para o menor) |
@@ -883,6 +895,11 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 
 **Saldo credor de Caixa.** A escrituração que indica saldo credor de Caixa constitui <mark style="background:rgba(240, 200, 0, 0.2)">presunção legal de omissão de receitas</mark> *(p. 5)*. Na reconstituição do saldo, excluem-se valores de cheques que, embora destinados a suprir a conta, foram compensados por depósitos bancários; se ainda resultar saldo credor, presume-se receita omitida e não tributada.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q53 (gab. E · preliminar)
+> **Trecho usado:** "A escrituração que indica saldo credor de Caixa constitui presunção legal de omissão de receitas"
+> **Como cobrou:** conceito — a certa é «(E) a situação pode caracterizar suprimento de caixa não comprovado, gerando presunção de omissão de operações tributáveis»
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q53]]
+
 > [!quote]- Texto literal: reconstituição do Caixa (Acórdão 107-04.318, conforme o PDF, p. 5)
 > "Se a reconstituição do saldo da conta Caixa, mediante a exclusão de valores representados por cheques que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
 
@@ -894,11 +911,16 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > "A prova da origem e efetiva entrega dos recursos, tanto para suprimento de caixa, como para integralização de capital, deve ser comprovada por documentação hábil, idônea e coincidente, em datas e valores, por administradores, sócios da sociedade não anônima, titular da empresa individual ou pelo acionista controlador da companhia." [Acórdão 1025, DF/Fortaleza/3ª Turma – de 04/04/2002]
 
 **Levantamento quantitativo por espécie** *(p. 6)*. Compara, por espécie, as quantidades de matérias-primas e produtos intermediários usados no processo produtivo:
-- **lado A:** estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período;
+- **lado A:** <mark class="prova" style="background:rgba(0,170,170,0.28)">estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período</mark>;
 - **lado B:** produtos vendidos escriturados no Diário + estoque final (Registro de Inventário);
 - <mark style="background:rgba(240, 200, 0, 0.2)">A maior que B</mark> (diferença positiva): presume-se venda de produtos sem emissão ou sem registro de notas fiscais;
 - <mark style="background:rgba(240, 200, 0, 0.2)">A menor que B</mark> (diferença negativa): presume-se compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados;
 - receita omitida = diferença de quantidades × **preços médios de venda ou de compra, conforme o caso**, em cada período de apuração. Aplica-se também às empresas comerciais, quanto às mercadorias adquiridas para revenda.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q57 (gab. D · preliminar)
+> **Trecho usado:** "estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período"
+> **Como cobrou:** conceito — a certa é «(D) a ausência de documentação para comprovação de baixa do estoque … pode caracterizar presunção de saída de mercadorias não registrada»
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q57]]
 
 > [!quote]- Texto literal: levantamento quantitativo por espécie (conforme o PDF, p. 6; a lei não é citada)
 > A legislação vigente estabelece outra hipótese de presunção legal de omissão de receitas, que consiste na identificação de receitas omitidas através de levantamento, por espécie, das quantidades de matérias primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica. Para efeito de determinação da receita omitida será apurada a diferença, positiva ou negativa, entre as somas das seguintes quantidades: A = Estoques de produtos, no início do período, constantes no Registro de Inventário + produtos fabricados + matérias primas e produtos intermediários utilizados no período. B = Produtos vendidos escriturados no Diário + estoques, no final do período, constantes no Registro de Inventário.
@@ -1315,7 +1337,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q33]]
 
 ### 2. AJUSTE SINIEF Nº 02/2009 — EFD
-- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-15
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-15
 
 - Poderão utilizar a **EFD** os contribuintes do **ICMS** e/ou do **IPI**.
     
@@ -1378,6 +1400,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     > § 14 A critério de cada unidade federada, a partir de 1° de janeiro de 2023, poderão ser dispensados de informar os saldos de estoques escriturados nos Registros K200 e K280 os estabelecimentos atacadistas classificados nos grupos 462 a 469 da CNAE pertencentes a empresa com faturamento anual inferior a R$ 10.000.000,00 (dez milhões de reais). (Ajuste SINIEF 02/2009, p. 4)
 
 - **CIAP:** a escrituração do documento CIAP é obrigatória a partir de **1º/1/2011** (cl. 3ª, § 5º, p. 2). **Distrito Federal:** obrigatoriedade a partir de **1º/7/2019**, facultada a adesão voluntária antes dessa data (cl. 3ª, § 11, p. 4). Para os contribuintes do **DF e de Pernambuco**, o ingresso fica condicionado à implementação, no sistema, dos documentos e livros fiscais, guias de informação e declarações em meio digital (cl. 18ª, § 2º, p. 7).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q59 (gab. B · preliminar)
+> **Trecho usado:** "a escrituração do documento CIAP é obrigatória a partir de 1º/1/2011"
+> **Como cobrou:** conceito — a certa é «(B) o inventário de mercadorias é elemento relevante para a auditoria do ICMS … informado na EFD no Livro Registro de Inventário»; (A) limita o CIAP a estoques de revenda
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q59]]
 
 > [!tip]- Lupa: escalonamento do Bloco K
 > **A ideia em uma frase:** o Bloco K (produção e estoque) foi imposto por etapas, do maior faturamento para o menor e de um setor da CNAE para outro, e cada etapa diz se o contribuinte informa **só os saldos** ou o Bloco **completo**.
@@ -1504,7 +1531,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P2 - Legislação Tributária Estadual (BA)#Escrituração fiscal digital, SPED e arquivos eletrônicos]]: o heading de LTE está vazio (`dom 0`); o conteúdo da EFD mora aqui em Auditoria, como indica o MOC.
 
 #### 2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
 
 - O **Guia Prático da EFD-ICMS/IPI** é o ato infralegal (aprovado por **Ato COTEPE**, na forma da cl. 8ª do Ajuste SINIEF 02/2009 acima) que detalha o **leiaute** do arquivo digital: a divisão em **blocos**, cada um com registro de **abertura**, registros de **dados** e registro de **encerramento**.
 
@@ -1523,6 +1550,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 | **1** | Outras informações (ajustes de apuração, informações complementares por UF) |
 | **9** | Controle e **encerramento** do arquivo: totalização dos registros de cada bloco |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q52 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q34 (gab. C · preliminar)
+> **Trecho usado:** "Abertura, identificação do declarante e tabelas de referência (ex.: cadastro de produtos, clientes, fornecedores)"
+> **Q52 (SEFAZ-MT, Gerais) — como cobrou:** rol — a certa é «(E) I, IV e V» (registro 0000, C405 e Bloco H); II e III trocam o alcance do 0150 e a regra do código do 0200
+> **Q34 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(C)»: o XML da NF-e se organiza em ide, emit, dest, det e total, e a EFD em blocos (C documentos, E apuração, 0 cadastro)
+> **Lastro:** Q52: PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q52]] · Q34: PDF p. 8 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q34]]
+
 > [!tip]- Lupa: como não confundir os blocos
 > **A ideia em uma frase:** os blocos seguem o fluxo do negócio — **entra mercadoria (C)**, **presta serviço (D)**, **apura o imposto (E)**, **controla crédito de ativo (G)**, **confere estoque (H)**, **controla produção (K)** — com o **0** abrindo e o **9** fechando o arquivo.
 > **O erro clássico:** a banca troca o conteúdo do Bloco **G** (CIAP, crédito de ativo permanente) pelo do Bloco **K** (produção e estoque); ou diz que o Bloco **H** (inventário) é obrigatório mensalmente — em regra é **anual**, na data do inventário.
@@ -1539,7 +1572,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q80]]
 
 ### 3. AJUSTE SINIEF Nº 07/2005 — NF-e
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - ⭐ **NF-e:** Documento emitido e armazenado **eletronicamente**, de existência **apenas digital**, com o intuito de **documentar operações e prestações**, cuja **validade jurídica** é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da UF do contribuinte, **ANTES da ocorrência do fato gerador**.
 - - A **NF-e**, **modelo 55**, poderá ser utilizada pelos contribuintes do **IPI ou ICMS** em substituição à:
@@ -1573,6 +1606,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     1. Ser **transmitido** eletronicamente à administração tributária.
         
     2. <mark style="background:#fff88f">Ter seu uso autorizado por meio de **Autorização de Uso da NF-e**</mark>. _**(a Autorização de Uso identifica a NF-e de forma ÚNICA!)**_
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q58 (gab. A · preliminar)
+> **Trecho usado:** "Ter seu uso autorizado por meio de Autorização de Uso da NF-e"
+> **Como cobrou:** literalidade — a certa é «(A) O arquivo digital da NF-e somente pode ser considerado documento fiscal após a concessão de autorização de uso pela administração tributária»; (D) diz que a autorização valida o conteúdo tributário
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q58]]
         
         🔎 **PREVIAMENTE à concessão da Autorização de Uso da NF-e, a administração tributária da UF do contribuinte analisará, no mínimo, os seguintes elementos:**
         

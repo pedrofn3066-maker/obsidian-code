@@ -486,7 +486,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
@@ -503,6 +503,12 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 | **Clusterização** | Grupos formados por similaridade, sem rótulos prévios | Segmentar contribuintes (p. 4) |
 
 Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço</mark> (p. 4).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q66 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q23 (gab. D · preliminar)
+> **Trecho usado:** "TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado."
+> **Q66 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(C) k-means»; k-NN, SVM, Random Forest e regressão logística são supervisionados
+> **Q23 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(D) não supervisionado, com identificação de estruturas e agrupamentos sem variável-alvo definida»; (B), (C) e (E) falam em supervisionado
+> **Lastro:** Q66: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q66]] · Q23: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q23]]
 
 > [!tip]- Lupa: o dado decide o tipo
 > **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
@@ -562,13 +568,18 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
 
 ## Clusterização: K-Means, DBSCAN e SOM
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 | Algoritmo | Características |
 | --- | --- |
 | **K-Means** | Particiona os dados em **K** grupos e busca reduzir a dispersão intracluster; é **sensível a outliers** e exige definir **K previamente**. |
 | **DBSCAN** | Agrupa por **densidade**, identifica **ruídos/outliers** e pode encontrar grupos de **formatos arbitrários**. |
 | **SOM** | **Mapa auto-organizável**: rede neural não supervisionada, útil para organização e visualização, preservando relações topológicas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 5). |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q21 (gab. C · preliminar)
+> **Trecho usado:** "K-Means Particiona os dados em K grupos e busca reduzir a dispersão intracluster"
+> **Como cobrou:** conceito — a certa é «(C) usar k-means++ e múltiplas inicializações, selecionando a solução com menor inércia»
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q21]]
 
 Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K · DBSCAN → densidade + ruído + formatos arbitrários · SOM → mapa auto-organizável</mark> (pp. 5-6).
 
@@ -581,12 +592,18 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
 
 ## Overfitting e underfitting
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 | Fenômeno | Comportamento | Treinamento | Dados novos |
 | --- | --- | --- | --- |
 | **Overfitting** | O modelo se ajusta **excessivamente** ao treinamento e perde capacidade de **generalização** | Muito bom | Piora significativamente |
 | **Underfitting** | O modelo é simples ou insuficientemente ajustado e tem desempenho ruim **até no treinamento** | Ruim ou insuficiente | Também ruim (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 6, 12) |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q67 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q24 (gab. A · preliminar)
+> **Trecho usado:** "Overfitting O modelo se ajusta excessivamente ao treinamento e perde capacidade de generalização Muito bom Piora significativamente"
+> **Q67 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(D) overfitting, pois o modelo capturou ruído específico da base de treino»
+> **Q24 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(A) overfitting, por adaptação excessiva ao conjunto de treinamento e baixa generalização»; (B), (C) e (D) trocam por underfitting
+> **Lastro:** Q67: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q67]] · Q24: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
 
 ⚠️ <mark style="background:#fff88f">Treino muito bom + teste significativamente pior → forte indício de OVERFITTING.</mark> Não olhe só o desempenho absoluto: compare **treino × dados novos** (p. 13).
 
@@ -935,10 +952,11 @@ Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → 
 
 O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**schema-on-read**: os dados entram brutos e só são estruturados quando alguém precisa usá-los</mark>. O Data Warehouse, ao contrário, exige **schema-on-write**: a modelagem vem antes do armazenamento.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q6 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q6 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q14 (gab. E · preliminar)
 > **Trecho usado:** "schema-on-read: os dados entram brutos e só são estruturados quando alguém precisa usá-los. O Data Warehouse, ao contrário, exige schema-on-write: a modelagem vem antes do…"
 > **Como cobrou:** conceito — NF-e, EFD, logs e convênios guardados no formato original; a certa é "(E) o armazenamento de dados brutos em múltiplos formatos, aplicando o conceito de schema-on-read no momento da análise"; as erradas descrevem data warehouse e data marts
-> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q6]]
+> **Como cobrou:** conceito — a certa é «(E) Data Lake com schema-on-read para ingestão e retenção de dados brutos multiformato»; o Data Warehouse é schema-on-write
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q6]] · PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q14]]
 
 ⚠️ Sem governança, catalogação, controle de acesso e versionamento, o Data Lake vira um **Data Swamp** (pântano de dados): arquivos duplicados, dados desatualizados, sem metadados e sem utilidade prática.
 
@@ -981,7 +999,7 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 > O detalhamento dos tipos de armazenamento OLAP (MOLAP/ROLAP/HOLAP), das variações de acesso (DOLAP/WOLAP) e das operações sobre o cubo (slice, dice, pivot, drill down/up/across/through) está em [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP|P2 - Fluência de Dados BD]] — não repito aqui para não duplicar.
 
 ## - ETL (Extração, Transformação e Carga)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 O ETL é considerado uma das etapas mais críticas e demoradas de um projeto de Data Warehouse: estima-se que **70% a 80%** do esforço total do projeto esteja no ETL, e que cerca de **60%** do esforço do próprio ETL esteja só na **extração** — os dados vêm espalhados em sistemas, planilhas, APIs e bancos legados, cada um exigindo captura e conversão diferentes.
 
@@ -995,6 +1013,11 @@ Depois da carga inicial (todo o histórico disponível), o mais comum é a **car
 > **O passo a passo:** no **ETL**, a ordem é Extrair → **Transformar** → Carregar: os dados só entram no destino (DW) depois de tratados. No **ELT**, a ordem é Extrair → Carregar → **Transformar**: os dados brutos vão primeiro para o repositório (DW, Data Lake ou Lakehouse) e são transformados **dentro** dele, sob demanda, geralmente com processamento paralelo em nuvem (MPP). O ELT virou tendência porque armazenamento e processamento em nuvem ficaram baratos e rápidos, permitindo guardar tudo bruto (schema-on-read) e deixar analistas transformarem via SQL/BI, sem depender só de engenheiros de dados.
 > 
 > **O erro clássico:** achar que ELT substitui ETL — na prática convivem em arquiteturas híbridas (ETL para dados críticos/legados, ELT para Big Data em nuvem); e esquecer que o ELT também tem risco, o de virar Data Swamp se faltar governança.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q20 (gab. A · preliminar)
+> **Trecho usado:** "No ELT, a ordem é Extrair → Carregar → Transformar"
+> **Como cobrou:** conceito — a certa é «(A) ELT, pois a carga ocorre primeiro e a transformação é posterior conforme necessidade»
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q20]]
 
 > [!info]- Ponte
 > A distinção **ETL × API** (fluxo de dados × interface de comunicação entre sistemas) está em [[#- Integração de Sistemas|Integração de Sistemas]] (linha 459) — é outro corte, não confundir com ETL × ELT acima.

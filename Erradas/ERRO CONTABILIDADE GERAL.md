@@ -24,6 +24,7 @@ tags:
 - **Caderno C08 CTBG Ninja ISS/Santos (09/10/2026), 5 erros em 5 tópicos:** (1) **ORA nas contas** (2 erros de cálculo, FCC): na VJORA (#3847013) os juros vão à DRE pela taxa efetiva e o ORA acumulado é reclassificado para o resultado na baixa (marquei 100/30/160, que parece usar as variações do valor justo; gabarito 100/110/80); no MEP (#4122772) o ORA da investida entra na equivalência (marquei 282, que é 300 − 18, sem os +9 do ORA; gabarito 291), e mais-valia de terreno e goodwill não se amortizam. O cofre tem as categorias do CPC 48 e o MEP, mas não a reclassificação do ORA na baixa nem exemplo com mais-valia e goodwill. (2) **Fora do cofre:** art. 179, II da Lei 6.404 (empréstimo a sócio, diretor ou controlada vai para o RLP independentemente do prazo, #2890238), critério de operação descontinuada do CPC 31, item 32 (#3869497, sem comentário no TEC; o capítulo do TEC sobre o CPC 31 foi absorvido no heading de ANC mantido para venda em 09/10, com o item 32, os critérios, a mensuração, a apresentação e as notas) e Capital Permanente Líquido (CPL = PL + PNC − ANC, mesmo valor do CCL, #776103). (3) **Padrão de comportamento (provável):** em #2890238 e #776103 escolhi a alternativa que parece certa pelo prazo ou pela intuição (prazo de 6 meses → circulante; imobilizado financiado a longo prazo → aumenta o capital permanente) em vez de classificar a conta pela natureza do devedor ou pelo efeito conta a conta. Em contabilidade, montar o lançamento antes de escolher.
 - **CPC 00 por literalidade e troca de termo (caderno C01 CTBGA Ninja, 21/10/2026):** 3 dos 5 erros vieram da Estrutura Conceitual. Desempenho financeiro por competência (#3609237, item 1.19: afeta a capacidade de **gerar entradas de caixa líquidas**), incerteza de mensuração por **fluxo de caixa** (#3585804, item 5.20) e características qualitativas (#272917): as 4 de melhoria são comparabilidade, verificabilidade, tempestividade e **compreensibilidade** (QC19), e a definição de "mesmos métodos para os mesmos itens" é de **consistência**, não de comparabilidade (QC22). Os itens 1.19 e 5.20 não estão no cofre. Revisar [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]].
 - **Escrituração: conta e lado do lançamento; fatos permutativos × modificativos (C01 CTBGA, 21/10/2026):** 2 erros. #3365979 (FCC): marquei crédito em Clientes para constituir a PECLD, mas o crédito vai na **PECLD (retificadora)**; só a baixa credita Clientes. #3204706 (FCC): classifiquei aumento de capital como permutativo, mas ele sobe o PL (modificativo aumentativo). Teste único: o PL mudou?
+- **Impairment de intangível: responder a pergunta pela metade (caderno C02 CTBGA Ninja, 23/10/2026):** 1 erro (#3557771, FCC). Pedia o total no resultado relacionado ao ativo; calculei só a perda (125.000) e esqueci a amortização do ano (250.000), total 375.000. Antes de calcular, sublinhe o que o enunciado quer: "perda" é uma linha, "total no resultado" são todas. Ordem: amortiza, depois testa. Conta já coberta em [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]].
 
 ---
 
@@ -56,6 +57,44 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 23/10
+
+> [!calendar]- 📅 23/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista do Tesouro Estadual, SEFAZ-PI, 2025) — Impairment de intangível: amortização do ano + perda
+> > Um ativo intangível, com vida útil definida em 20 anos, estava apresentado no Balanço Patrimonial de 31/12/2021 da empresa Só Aparência S.A. com os seguintes valores: custo de aquisição 5.000.000,00; (–) amortização acumulada (1.125.000,00); (=) valor contábil 3.875.000,00. Para o teste de redução ao valor recuperável (impairment) em 31/12/2022, a empresa obteve: valor em uso 3.500.000,00; valor justo líquido das despesas de venda 3.300.000,00. O valor total registrado pela empresa no resultado de 2022 relacionado com o ativo intangível foi
+> >
+> > (A) R$ 250.000,00
+> > (B) R$ 575.000,00
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 125.000,00</mark>
+> > (D) <mark style="background:#affad1">R$ 375.000,00</mark>
+> > (E) R$ 1.125.000,00
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O resultado de 2022 leva <mark style="background:#fff88f">duas despesas: a amortização do ano e a perda por impairment</mark>. Amortização: 5.000.000 ÷ <span class="g-num">20 anos</span> = **250.000**. Valor contábil após amortizar: 3.875.000 − 250.000 = **3.625.000**. Valor recuperável = o **maior** entre valor em uso (3.500.000) e valor justo líquido (3.300.000) = **3.500.000**. Perda = 3.625.000 − 3.500.000 = **125.000**. Total: 250.000 + 125.000 = **375.000** (**CPC 04 (R1)** + **CPC 01 (R1)**).
+> > >
+> > > **(A)** é só a amortização. **(B)** compara o saldo de 2021 (3.875.000) com o **menor** dos dois valores (3.300.000). **(C)** é só a perda; foi a que marquei, e esqueci a amortização. **(E)** é a amortização acumulada de 2021, que já estava no balanço.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Valor |
+> > > | --- | --- | --- |
+> > > | 1. Amortização de 2022 | 5.000.000 ÷ 20 (sobre o custo, vida definida) | 250.000 |
+> > > | 2. Valor contábil antes do teste | 3.875.000 − 250.000 | 3.625.000 |
+> > > | 3. Valor recuperável | maior entre VUSO 3.500.000 e VJLV 3.300.000 | 3.500.000 |
+> > > | 4. Perda por impairment | 3.625.000 − 3.500.000 | 125.000 |
+> > > | 5. Efeito no resultado de 2022 | 250.000 + 125.000 | **375.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede o **total no resultado relacionado ao ativo**, não "a perda por impairment". Cada alternativa é um degrau da conta: (A) amortização, (C) perda, (E) amortização acumulada, (B) diferença contra o valor errado. Parar no impairment e esquecer a amortização do ano cai direto em (C). A FCC já cobrou essa conta de dois degraus em prova (SEFAZ-GO, SEFAZ-CE e SEFAZ-SP, que estão na nota).
+> >
+> > > [!tip] 💡 Macete
+> > > Amortiza primeiro, testa depois: o impairment compara o recuperável com o saldo **já amortizado**, e o resultado do ano leva **as duas** linhas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]] — o roteiro (valor contábil → recuperável → comparação → amortização futura) e a lupa "Impairment — duas etapas" já cobrem esta conta; já estava grifado (item 3 e item 4 marcados como prova), nada novo a grifar. A amortização do intangível de vida útil definida está em [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);]] (item 97, CPC 04 R1).
+> > > **Fonte:** TEC #3557771 · comentário do TEC (cita CPC 04 (R1) e CPC 01 (R1)) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1112-1115` e `:1293`
 
 ### 21/10
 
@@ -156,6 +195,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — **já estava grifado**: "comparabilidade é o objetivo, já a consistência é um instrumento" e a verificabilidade (auditoria, documentação comprobatória). Não conferi se a lista QC19 (as 4 de melhoria) está grifada.
 > > > **Fonte:** TEC #272917 · comentário do TEC (QC6, QC19, QC22, QC26) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:141`
+> >
+> > **Prova anterior (23/10 · 16 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q67 (gab. D, preliminar) cobrou a mesma regra: relevância e representação fidedigna são as fundamentais; comparabilidade, verificabilidade, tempestividade e compreensibilidade melhoram a utilidade · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
 >
 > > [!question]- 21/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Auditor Municipal de Controle Interno, CGM-SP, 2025) — Escrituração: PECLD, equivalência, pesquisa, adiantamento e juros
 > > Uma empresa, ao realizar o encerramento de seu exercício social, observou que as seguintes transações não haviam sido registradas:
@@ -335,7 +376,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#DRA]] (ponte para [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]]). Fonte: nota P1:198 e P2:2782; só a nota, não conferi o PDF-fonte. Item do /aula, inventado: o lastro é a nota, não a questão.
 > >
-> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo tópico (Demonstração do Resultado Abrangente), outro ângulo — FCC 2025 SEFAZ-SP (Básicos) Q68 (gab. C, oficial) cobrou o cálculo do resultado abrangente total (lucro mais perdas na conversão, perdas atuariais e ganhos de VJORA; dividendos, aumento de capital e ágio na emissão ficam de fora), não a vedação de apresentar a DRA só na DMPL · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🔶 Mesmo tópico (Demonstração do Resultado Abrangente), outro ângulo — FCC 2025 SEFAZ-SP (Básicos) Q68 (gab. C, oficial) cobrou o cálculo do resultado abrangente total (lucro mais perdas na conversão, perdas atuariais e ganhos de VJORA; dividendos, aumento de capital e ágio na emissão ficam de fora), não a vedação de apresentar a DRA só na DMPL · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q68]]
 >
 > > [!question]- 12/10 · Contabilidade Geral · Treino de demonstrações (item ilustrativo, sem lastro de prova) — DVA × DMPL: item literal marcado como Errado
 > > (C/E) A DVA mostra como a riqueza gerada é repartida entre pessoal, governo, terceiros e sócios, enquanto a DMPL mostra a destinação do lucro.
@@ -474,7 +515,7 @@ tags:
 > > > [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);]] — o heading já traz as três categorias, que a variação do VJORA vai para o PL e a "armadilha clássica da FCC" de mandar o ajuste à DRE (linhas 737-761). A **reclassificação do ORA para o resultado na baixa** e o cálculo dos juros pela taxa efetiva ao longo de três anos **não estão no cofre**. Não acrescentei.
 > > > **Fonte:** comentário do TEC (#3847013) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:737-761`.
 > >
-> > **Prova anterior (19/10 · 14 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q51 (gab. C, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🟰 É a própria questão da prova FCC 2025 SEFAZ-SP (Específicos) Q51 (gab. C, oficial): registro e gabarito batem com o que você anotou; esta não conta como recorrência · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
 >
 > > [!question]- 09/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFFE SEFAZ-CE, 2026, #4122772) — MEP: mais-valia, goodwill e ORA da controlada (CPC 18 e CPC 15)
 > > O Balanço Patrimonial de 31/12/2023 da empresa Todos na Copa S.A. apresentava o Patrimônio Líquido registrado pelo valor de R$ 200.000.000. O valor justo líquido dos ativos e passivos identificáveis da empresa era, nessa data, R$ 250.000.000 e foi obtido por laudo de avaliação de empresa externa, sendo que a diferença entre o valor contabilizado e o valor justo se refere a um terreno que havia sido adquirido pela empresa em 2018.
@@ -722,6 +763,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;|Depreciação, Amortização e Exaustão]] — já traz o início (disponível para uso), o término (mantido para venda) e que a ociosidade não cessa a depreciação (itens 52 e 55, em `:886`). O item 53 (residual "não significativo, imaterial") e a revisão do item 51 **não aparecem** na busca; nada foi grifado.
 > > > **Fonte:** comentário do TEC (CPC 27, itens 51 a 53 e 55) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:874`, `:886` · TEC #2131203
+> >
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q66 (gab. A, preliminar) cobrou a depreciação do CPC 27 com revisão de vida útil (mudança de estimativa, prospectiva) e a perda na venda, não o valor residual · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
 >
 > > [!question]- 04/10 (mesma captura, sem hora registrada) · Contabilidade Geral · IBAM (Contador, IPC Arraial do Cabo, 2025) — CPC 26: informação que deve ser divulgada de forma destacada (item 51)
 > > As demonstrações contábeis devem ser identificadas claramente e distinguidas de qualquer outra informação que porventura conste no mesmo documento divulgado. Cada componente das demonstrações contábeis também deverá ser identificado claramente. Algumas informações devem ser divulgadas de forma destacada para a devida compreensão da informação apresentada. Um exemplo está apresentado na seguinte alternativa:

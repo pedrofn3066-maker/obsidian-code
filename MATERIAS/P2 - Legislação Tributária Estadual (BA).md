@@ -95,7 +95,7 @@ Método de leitura em três colunas para cada instituto — nacional, estadual, 
 > i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço.
 
 ## - Lei Complementar nº 87/96  
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-15
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-15
 parei no artigo 7, antes de substituicao tributaria
 
 As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelos headings de instituto dentro de `# - ICMS` (Incidência, Não incidência, Contribuinte, Responsável, Substituição tributária, Diferimento, Local da operação, Fato gerador, Base de cálculo, Arbitramento, Alíquotas, Não cumulatividade, Vedações/estorno, Crédito acumulado, Apuração, Regimes especiais, Benefícios fiscais, Obrigações acessórias) — ver o `dom::` de cada um. Abaixo, a **leitura corrida da lei**, artigo por artigo, sem os comentários: só o texto (arts. VETADO e o Anexo transitório de partilha de recursos 2003-2006 foram omitidos, por não terem conteúdo normativo vigente testável).
@@ -229,6 +229,11 @@ As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelo
 > Art. 23. O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidos na legislação. Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
 
 > Art. 24. A legislação tributária estadual disporá sobre o período de apuração do imposto. As obrigações consideram-se vencidas na data em que termina o período de apuração e são liquidadas por compensação ou mediante pagamento em dinheiro como disposto neste artigo: I - as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de período ou períodos anteriores, se for o caso; II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Estado; III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q42 (gab. A · preliminar)
+> **Trecho usado:** "As obrigações consideram-se vencidas na data em que termina o período de apuração e são liquidadas por compensação ou mediante pagamento em dinheiro"
+> **Como cobrou:** literalidade — a certa é «(A) são consideradas vencidas no último dia de cada mês, caso o regime de apuração seja mensal»
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q42]]
 
 > Art. 24-A. Os Estados e o Distrito Federal divulgarão, em portal próprio, as informações necessárias ao cumprimento das obrigações tributárias, principais e acessórias, nas operações e prestações interestaduais, conforme o tipo.
 > § 1º O portal de que trata o caput deste artigo deverá conter, inclusive: I - a legislação aplicável à operação ou prestação específica, incluídas soluções de consulta e decisões em processo administrativo fiscal de caráter vinculante; II - as alíquotas interestadual e interna aplicáveis à operação ou prestação; III - as informações sobre benefícios fiscais ou financeiros e regimes especiais que possam alterar o valor a ser recolhido do imposto; e IV - as obrigações acessórias a serem cumpridas em razão da operação ou prestação realizada.
@@ -511,7 +516,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 > - Transição do ICMS para o IBS (callout "EC 132/2023" já na nota): mesma data de 2033 da revogação pela LC 214/2025.
 
 ## - Lei Complementar nº 105/2001
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
 
 Art. 1º — as instituições financeiras conservam sigilo em suas operações ativas e passivas e serviços prestados. § 1º considera instituição financeira, para os efeitos desta Lei: bancos de qualquer espécie; distribuidoras e corretoras de valores mobiliários e de câmbio; sociedades de crédito, financiamento e investimento; sociedades de crédito imobiliário; administradoras de cartão de crédito; sociedades de arrendamento mercantil; administradoras de mercado de balcão organizado; cooperativas de crédito; associações de poupança e empréstimo; bolsas de valores e de mercadorias e futuros; entidades de liquidação e compensação; e outras que o CMN assim considerar. § 2º as empresas de <mark>factoring</mark> se equiparam às instituições financeiras para os efeitos desta Lei. *(LC 105/2001, art. 1º, caput e §§ 1º-2º, p. 1)*
 
@@ -519,6 +524,11 @@ Art. 1º — as instituições financeiras conservam sigilo em suas operações 
 > Art. 1º As instituições financeiras conservarão sigilo em suas operações ativas e passivas e serviços prestados.
 
 **§ 3º — hipóteses que <mark>não constituem violação</mark> do dever de sigilo:** troca de informações cadastrais entre instituições financeiras (I); fornecimento a entidades de proteção ao crédito de dados de cheque sem fundos e inadimplentes (II); comunicação às autoridades competentes da prática de ilícito penal ou administrativo (IV); revelação com consentimento expresso dos interessados (V); prestação de informações nos termos dos arts. 2º a 7º e 9º desta Lei (VI); e, por inclusão legislativa posterior, o fornecimento de dados de crédito a gestores de banco de dados para histórico de crédito (VII, LC 166/2019) e a publicação de dados de beneficiários pessoas jurídicas de incentivo ou benefício tributário, financeiro ou creditício (VIII, LC 224/2025). *(LC 105/2001, art. 1º, § 3º, p. 1)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q45 (gab. B · preliminar)
+> **Trecho usado:** "§ 3º — hipóteses que não constituem violação do dever de sigilo"
+> **Como cobrou:** rol — a certa é «(B) I, III e IV»; o item II troca o cadastro de emitentes de cheques sem fundos por «patrimônio de pessoas físicas» e «grandes conglomerados varejistas»
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q45]]
 
 > [!quote]- Texto literal: Art. 1º, § 3º, incisos VII e VIII (LC 105/2001)
 > VII - o fornecimento de dados financeiros e de pagamentos, relativos a operações de crédito e obrigações de pagamento adimplidas ou em andamento de pessoas naturais ou jurídicas, a gestores de bancos de dados, para formação de histórico de crédito, nos termos de lei específica. (Incluído pela Lei Complementar nº 166, de 2019)
@@ -541,7 +551,12 @@ Art. 1º — as instituições financeiras conservam sigilo em suas operações 
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o rol de instituições financeiras obrigadas a prestar informação ao Fisco (art. 197, II, CTN) é o mesmo universo de instituições financeiras do art. 1º, § 1º desta Lei; e o art. 198, § 3º do CTN lista hipóteses que tampouco violam o sigilo fiscal, em paralelo ao art. 1º, § 3º desta Lei.
 > - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: bullet já lastreado ali sobre quem pode quebrar sigilo bancário (Judiciário, CPIs federais/estaduais, autoridades fiscais, Ministério Público) resume os arts. 3º, 4º e 6º desta Lei.
 
-Art. 2º — o dever de sigilo é extensivo ao **Banco Central do Brasil**, quanto às operações que realizar e às informações que obtiver no exercício de suas atribuições; o sigilo não pode ser oposto ao BACEN no desempenho de sua fiscalização, nem à **CVM** quando fiscaliza operações e serviços do mercado de valores mobiliários (§ 3º). BACEN e CVM podem firmar convênios com outros órgãos fiscalizadores e com bancos centrais ou entidades estrangeiras, para fiscalização conjunta e intercâmbio de informações (§ 4º); o dever de sigilo se estende a esses órgãos conveniados e a seus agentes (§ 5º). *(LC 105/2001, art. 2º, p. 1)*
+<mark class="prova" style="background:rgba(0,170,170,0.28)">Art. 2º — o dever de sigilo é extensivo ao **Banco Central do Brasil**, quanto às operações que realizar e às informações que obtiver no exercício de suas atribuições</mark>; o sigilo não pode ser oposto ao BACEN no desempenho de sua fiscalização, nem à **CVM** quando fiscaliza operações e serviços do mercado de valores mobiliários (§ 3º). BACEN e CVM podem firmar convênios com outros órgãos fiscalizadores e com bancos centrais ou entidades estrangeiras, para fiscalização conjunta e intercâmbio de informações (§ 4º); o dever de sigilo se estende a esses órgãos conveniados e a seus agentes (§ 5º). *(LC 105/2001, art. 2º, p. 1)*
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q45 (gab. B · preliminar)
+> **Trecho usado:** "Art. 2º — o dever de sigilo é extensivo ao Banco Central do Brasil, quanto às operações que realizar e às informações que obtiver no exercício de suas atribuições"
+> **Como cobrou:** rol — o item IV, correto, repete o art. 2º: o sigilo não pode ser oposto ao Banco Central na fiscalização
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q45]]
 
 Art. 3º — as informações ordenadas pelo Poder Judiciário são prestadas pelo BACEN, pela CVM e pelas instituições financeiras, preservado o caráter sigiloso mediante **acesso restrito às partes**, que não podem se servir delas para fins estranhos à lide. *(LC 105/2001, art. 3º, caput, p. 1)*
 

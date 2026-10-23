@@ -63,6 +63,11 @@ Vale notar duas outras importantes relações:
 - a soma dos desvios **absolutos** é minimizada na **<font color="#f79646"><mark style="background:#fdbfff">mediana</mark></font>**: ∑ni=1|xi−md|
 - a soma dos desvios com relação à **<mark style="background:#fff88f">média</mark>** é, por construção, sempre zero: ∑ni=1(xi−x¯)=0.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q63 (gab. E · preliminar)
+> **Trecho usado:** "a soma dos desvios quadrados é mínima quando feita com relação à média aritmética da amostra"
+> **Como cobrou:** conceito — a certa é «(E) a média aritmética da amostra»; a condição moda < mediana < média é isca
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q63]]
+
 <center><p align="left"></p>BOX PLOT</center>
 
 ![[Pasted image 20260813151710.png|567]]![[Pasted image 20260813151730.png|605]]
@@ -442,7 +447,7 @@ Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as d
 ---
 
 # Distribuições Discretas
-- [ ] status [dom:: 0] [peso:: 9.3]
+- [ ] status [dom:: 0] [peso:: 9.3] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
 
@@ -457,14 +462,20 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
 | **Uniforme discreta** | todos os valores de a a b **igualmente prováveis** | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
 > **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
 > **Como cobrou:** cálculo — Poisson com média de 10 processos por turno e filtro de 20% de urgentes (exatamente três processos, dois urgentes); a certa é "(C) 16 × e^−10" (P(N=3) × C(3,2)·0,2²·0,8)
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]]
+> **Como cobrou:** cálculo — Poisson com média de 2 fraudes por mês; a certa é «(D) 1 − e⁻²»
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q65]]
 
 (q = 1-p em todas as linhas que usam q.)
 
 **Poisson como limite da Binomial:** quando n é muito grande e p é muito pequeno (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q29 (gab. C · preliminar)
+> **Trecho usado:** "Poisson como limite da Binomial: quando n é muito grande e p é muito pequeno"
+> **Como cobrou:** conceito — a certa é «(C) … Distribuição Binomial, com parâmetros n = 500 e p = 0,02, … aproximado pela Distribuição de Poisson, com parâmetro λ = n·p = 10»; (E) usa a binomial para o tempo até o primeiro sucesso
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q29]]
 
 > [!tip]- Lupa: qual distribuição usar — o teste da "reposição" e do "intervalo"
 > **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição".
@@ -514,7 +525,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Amostragem e Intervalos de Confiança
-- [ ] status [dom:: 0] [peso:: 7.6] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 7.6] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -530,10 +541,11 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Margem de erro** = a metade do intervalo</mark> = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q30 (gab. D · preliminar)
 > **Trecho usado:** "Margem de erro = a metade do intervalo = z_(α/2)·(σ/√n) (ou o termo equivalente com t)."
 > **Como cobrou:** cálculo — menor tamanho de amostra para estimar uma proporção com erro menor que 2% e confiança de 90% (Z = 1,64); a certa é "(D) 1681" (n = z²·p(1−p)/e² com p = 0,5). A nota traz a margem de erro, não o isolamento do n
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q12]]
+> **Como cobrou:** conceito — a certa é «(D) aumentar o tamanho da amostra … sem precisar abrir mão de um nível de confiança elevado»; (C) reduz a confiança de 99% para 90%
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q12]] · PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q30]]
 
 **IC para proporção:** p̂ ± z_(α/2) · √[p̂(1-p̂)/n]
 
@@ -553,7 +565,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Testes de Hipóteses
-- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 3]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Teste de Hipóteses" (ISS-BH) — seção nova, era o principal ponto de dificuldade relatado.*
 
@@ -582,6 +594,11 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 | **Rejeitar H0** | Erro Tipo I (α) | decisão correta |
 | **Não rejeitar H0** | decisão correta | Erro Tipo II (β) |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q61 (gab. A · preliminar)
+> **Trecho usado:** "Rejeitar H0 Erro Tipo I (α) decisão correta"
+> **Como cobrou:** conceito — a certa é «(A) concluir que a política reduziu a inadimplência, quando na verdade ela não produziu efeito algum»; (C) e (E) descrevem o erro tipo II
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q61]]
+
 **α (nível de significância)** = P(erro tipo I) = probabilidade de rejeitar H0 sendo ela verdadeira. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
 **β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. **Potência do teste = 1-β** = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
 
@@ -599,6 +616,11 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 **Estatística de teste para proporção:** Z = (p̂ - p) / √[p(1-p)/n]
 
 **p-valor:** probabilidade de obter uma estatística de teste **igual ou mais extrema** que a observada, assumindo H0 verdadeira. Regra de decisão equivalente à comparação com o valor crítico: **p-valor < α → rejeita H0**; **p-valor ≥ α → não rejeita H0**.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q27 (gab. E · preliminar)
+> **Trecho usado:** "p-valor: probabilidade de obter uma estatística de teste igual ou mais extrema que a observada, assumindo H0 verdadeira"
+> **Como cobrou:** conceito — a certa é «(E) a hipótese nula (H₀) é a afirmação de "não irregularidade" … o Erro Tipo I ocorre ao acusar indevidamente um contribuinte»; (C) inverte H₀ e H₁ e (D) diz que o p-valor é a probabilidade de inocência
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q27]]
 
 **Passo a passo padrão de resolução:**
 1. Escrever H0 e H1 a partir do enunciado (a palavra-chave — "igual", "maior", "diferente" — define o tipo de teste).

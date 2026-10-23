@@ -56,7 +56,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 **Bloco A**
 
 ### - Lógica de Proposição e Lógica de Argumentação.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 4]
 
 **Proposição simples × composta: contar os verbos**
 
@@ -141,7 +141,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">_p → q_ _≡_ _~q →_ _~__p_ (Contrapositiva)</mark>
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">_p → q_ _≡_ _~__p ∨ q_ (Transformação da condicional em disjunção inclusiva)</mark>
 - _p ∨ q_ _≡_ _~__p → q_ (Transformação da disjunção inclusiva em condicional)
-- _p ↔ q_ _≡_ _(p → q) ∧ (q → p)_ (Transformação da bicondicional em condicional/conjunção)
+- _<mark class="prova" style="background:rgba(0,170,170,0.28)">p ↔ q_ _≡_ _(p → q) ∧ (q → p</mark>)_ (Transformação da bicondicional em condicional/conjunção)
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q20 (gab. C · preliminar)
 > **Trecho usado:** "p → q ≡ ~q → ~p (Contrapositiva); p → q ≡ ~p ∨ q (Transformação da condicional em disjunção inclusiva)"
@@ -152,6 +152,11 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes: valem a disjunção (¬P v Q), a contrapositiva (¬Q → ¬P) e a negação (P ^ ¬Q). (padrão de 1 prova, não confirmado)
 > **A armadilha:** "¬P → ¬Q é equivalente a P → Q" (inversa) e "P → Q é equivalente a Q → P" (recíproca) trocam a contrapositiva por formas que só negam ou só invertem a ordem.
 > **Como resolver:** confira cada afirmação com a lista de 1.6: só valem ~q → ~p (nega e inverte os dois lados) e ~p ∨ q; ¬P → ¬Q mantém a ordem e Q → P não nega nada, então nenhuma das duas aparece ali. A nota ainda não diz em palavras que inversa e recíproca não são equivalentes à condicional (lacuna registrada na prova resolvida).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q13 (gab. D · preliminar)
+> **Trecho usado:** "p ↔ q ≡ (p → q) ∧ (q → p)"
+> **Como cobrou:** condicionais e bicondicional — cinco anotações com exatamente uma falsa; a certa é «(D) Carla e Denise estavam de folga»
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q13]]
 
 **Aplicação:** "Se todas as bancas estão no lugar correto, então não há motivo para reclamação" (todo B → ¬M) ≡ M → algum B ≡ algum ¬B ∨ ¬M → "Pelo menos uma banca não está no lugar correto ou não há motivo para reclamação."
 
@@ -185,7 +190,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 ### - Datas e Calendários;
 - [ ] status [dom:: 0] [peso:: 2]
 ### - Problemas diversos de lógica;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 > [!tip]- Bizu do Guruja: associações lógicas (correlação de elementos)
 > Não há forma específica de resolver, mas um passo a passo cobre a esmagadora maioria:
@@ -198,6 +203,12 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > O bizu cita a questão #1643045 do TEC como modelo ("de banca menor, mas o raciocínio se repete em muitas outras"); o quadro dela era imagem e não veio.
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q11 e Q18 (gab. C e E · preliminar)
+> **Trecho usado:** "construir uma tabela para relacionar os dados do enunciado"
+> **Q11 (SEFAZ-MT, Gerais) — como cobrou:** cálculo — cursos em turmas com restrições; a certa é «(C) 3»: T4 só pode ter C3 e C4, T2 tem C1 e C3 e o resto fecha por eliminação
+> **Q18 (SEFAZ-MT, Gerais) — como cobrou:** associação — região, nº de funcionários e pares de pessoas; a certa é «(E) Caio, Ivo e Nina»
+> **Lastro:** Q11: PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q11]] · Q18: PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q18]]
+
 > [!tip]- Bizu do Guruja: verdades e mentiras
 > 1. Procure **afirmações que não podem ser verdadeiras ao mesmo tempo**.
 > 2. **Se achou:** suponha que um dos dois mente e veja as implicações; se elas contrariam o enunciado, a suposição está errada e quem mentia na verdade diz a verdade; se batem, a suposição está certa. Sabendo quem mentiu e quem falou a verdade, conclua.
@@ -205,8 +216,13 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 >
 > O bizu cita a questão #1658689 do TEC como exemplo.
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "suponha que um dos dois mente e veja as implicações"
+> **Como cobrou:** verdades e mentiras — os dois maiores mentem e os outros três falam a verdade; a certa é «(D) Aldo e Elvis»
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q19]]
 ### - Progressão Aritmética e Progressão Geométrica.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 > [!tip]- Bizu do Guruja: progressão aritmética (PA)
 > - **PA** é a sequência cujos termos diferem entre si por um valor constante, a **razão** `r` (diferença entre termos consecutivos, `a2 − a1`).
@@ -215,6 +231,12 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > - **Termo médio:** em PA com número **ímpar** de termos, o termo central é a média aritmética de `a1` e `an`. Entre três termos consecutivos, o do meio é a média do antecessor e do sucessor.
 > - **Soma dos termos:** o bizu traz duas fórmulas (com `a1` e `an`; e com `a1` e a razão), mas elas eram imagem e **não vieram na captura**.
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q17 e Q20 (gab. B e A · preliminar)
+> **Trecho usado:** "Termo geral: an = a1 + (n − 1)·r"
+> **Q17 (SEFAZ-MT, Gerais) — como cobrou:** cálculo — três PAs intercaladas (razões +4, −9 e +6), n = 751; a certa é «(B) 7»
+> **Q20 (SEFAZ-MT, Gerais) — como cobrou:** sequência — algarismos de duas PAs intercaladas; a certa é «(A) 1 ou 3» (300º algarismo)
+> **Lastro:** Q17: PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q17]] · Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q20]]
 
 > [!warning]- Pendente: fórmula da soma da PA
 > Gerar o PDF do bizu RLOG.3849.108815 (favorito 📄) e transcrever as duas fórmulas da soma. O bizu avisa que PG e os demais assuntos virão na próxima atividade do bloco B (#12 é a primeira parte).

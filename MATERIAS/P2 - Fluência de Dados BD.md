@@ -294,14 +294,15 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 # Bloco B:
 
 ## - Conceitos e Fundamentos de Modelo Relacional;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 - A principal diferença entre as restrições **PRIMARY KEY** e **UNIQUE** está no tratamento de valores NULL. Ambas impõem unicidade aos valores armazenados, impedindo a ocorrência de duplicidades. Entretanto, <mark class="prova" style="background:rgba(0,170,170,0.28)">a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL</mark>.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q37 (gab. A · preliminar)
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q37 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q31 (gab. D · preliminar)
 > **Trecho usado:** "a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL"
 > **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira não está na nota).
-> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q37]]
+> **Como cobrou:** conceito — a certa é «(D) … estabelecer a Chave Primária para identificar cada registro de forma única, enquanto a Chave Estrangeira … garantir a Integridade Referencial»; (A) admite chave primária nula
+> **Lastro:** PDF p. 13 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q37]] · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
 
 -- A Forma Normal Boyce-Codd **(FNBC)** é uma forma de normalização em bancos relacionais que busca eliminar problemas de atualização e garantir a integridade dos dados. É mais rigorosa do que a 3NF e se baseia nas dependências não triviais. Conforme a regra, uma tabela está na **FNBC** se, e somente se, para cada uma de suas dependências não triviais X → Y, X é uma superchave. **Segundo Silberschatz, Korth e Sudarshan:**
 
@@ -561,7 +562,7 @@ Portanto, a afirmação de que uma zona de disponibilidade é composta por um co
 # Bloco D:
 
 ## - Big Data
-- [x] status [dom:: 4] [peso:: 3] [prova:: 2] ✅ 2026-09-21
+- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-09-21
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais</mark>, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal.
 
@@ -589,6 +590,11 @@ Portanto, a afirmação de que uma zona de disponibilidade é composta por um co
 > **Trecho usado:** "Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal."
 > **Como cobrou:** conceito — a certa é "(B) corresponde às tecnologias e abordagens voltadas ao processamento e armazenamento de grandes volumes de dados, enquanto o Data Warehouse consiste em um repositório destinado à consolidação de dados para a tomada de decisão"; as erradas igualam os conceitos (A e E) ou trocam Big Data por OLTP (C) e por modelagem dimensional (D)
 > **Lastro:** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q69]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q33 (gab. B · preliminar)
+> **Trecho usado:** "Variedade estruturados, semiestruturados, não estruturados"
+> **Como cobrou:** conceito — a certa é «(B) os dados estruturados possuem esquema rígido e organização tabular; os semiestruturados possuem metadados e organização hierárquica…»
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q33]]
 
 <mark style="background:#fff88f">Distinguir de conceitos vizinhos que a banca gosta de confundir:</mark>
 
@@ -687,6 +693,11 @@ Pode impactar negativamente o desempenho do sistema de origem quando mal planeja
 | **Derretimento** | inverso do pivotamento — colunas em linhas |
 | **Junção** | combina tabelas por chaves (JOIN) |
 | **Normalização** | ajusta a escala dos dados (ex.: 0 a 1) ou a estrutura em bancos |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q19 (gab. B · preliminar)
+> **Trecho usado:** "Agregação (GROUP BY) agrupa dados por variável(is); funções: soma, média, contagem, máximo, mínimo"
+> **Como cobrou:** conceito — a certa é «(B) padronizar tipos, corrigir chaves de referência e agregar por contribuinte antes da carga final»
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q19]]
 
 <mark style="background:#fff88f">Junção, Transformação e Derivação não são sinônimos:</mark>
 
@@ -799,6 +810,11 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 | `TRUNCATE TABLE nome;` | elimina **todas** as linhas; desempenho melhor que o DELETE; internamente é como um DROP seguido de recriar a tabela | **sim** |
 | `DELETE FROM nome;` | remove **todas** as linhas | **sim** (vazia) |
 | `DELETE FROM nome WHERE condição;` | remove só as linhas em que a condição é verdadeira (nenhuma, uma ou várias) | **sim** |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q9 (gab. D · preliminar)
+> **Trecho usado:** "DROP TABLE nome; remove completamente a tabela do banco"
+> **Como cobrou:** conceito — a certa é «(D) executar DROP TABLE para remover a tabela e seus dados do banco»; (A) e (E) usam TRUNCATE e DELETE
+> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q9]]
 
 > [!tip]- Lupa: DROP × TRUNCATE × DELETE
 > **A ideia em uma frase:** só o `DROP` leva a **tabela** embora; `TRUNCATE` e `DELETE` mexem só nas **linhas**.

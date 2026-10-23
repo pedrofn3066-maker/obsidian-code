@@ -773,7 +773,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 21:** os dados referentes ao **exercício regular de direitos** pelo titular **não podem ser usados em seu prejuízo**. **Art. 22:** a defesa dos titulares pode ser exercida **em juízo**, individual ou coletivamente. (LGPD, p. 21)
 
 ## LGPD — Poder Público (arts. 23 a 32)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 **Regras (arts. 23 a 30)** (LGPD, p. 21-24):
 - **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **<mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade pública</mark>**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
@@ -788,6 +788,11 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > **Trecho usado:** "o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
 > **Como cobrou:** conceito — três afirmativas (gab. A: I, II e III). A I cobra o art. 23, caput (tratamento pelo poder público observa princípios e finalidade pública); a II (consentimento como hipótese legal, art. 7º) e a III (encarregado, art. 41) estão em outros headings.
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q30]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q43 (gab. A · preliminar)
+> **Trecho usado:** "Art. 23, caput: o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
+> **Como cobrou:** conceito — a certa é «(A) o Poder Público pode tratar dados pessoais sem consentimento quando necessário para o cumprimento de obrigação legal ou para a execução de políticas públicas previstas em leis e regulamentos»
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q43]]
 
 > § 1º É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, exceto:  
 > I - em casos de execução descentralizada de atividade pública que exija a transferência, exclusivamente para esse fim específico e determinado, observado o disposto na Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação);  
@@ -847,7 +852,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 35:** a **ANPD** define o conteúdo das **cláusulas-padrão** e verifica as cláusulas específicas, as normas corporativas globais e os selos, certificados e códigos de conduta. Pode designar **organismos de certificação**, que permanecem sob sua fiscalização (§ 3º), e rever ou anular os atos em desconformidade (§ 4º). **Art. 36:** as alterações nas garantias apresentadas devem ser **comunicadas à ANPD**. (LGPD, p. 26-27)
 
 ## LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)
-- [x] status [dom:: 0] [peso:: 2] ✅ 2026-09-22
+- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-09-22
 
 **Controlador e operador (arts. 37 a 40)** (LGPD, p. 27):
 - **Art. 37:** <mark style="background:#fff88f">controlador e operador **mantêm registro**</mark> das operações de tratamento, especialmente quando baseado no **legítimo interesse**.
@@ -863,6 +868,11 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **§ 2º:** o juiz, no processo civil, **pode inverter o ônus da prova** a favor do titular quando a alegação for **verossímil**, houver **hipossuficiência** para a prova ou a prova for **excessivamente onerosa**. **§ 3º:** ações coletivas de reparação. **§ 4º:** quem repara tem **direito de regresso** contra os demais, na medida da participação no evento danoso.
 - **Art. 43 (excludentes):** os agentes só não respondem quando **provarem**: (I) que **não realizaram** o tratamento atribuído; (II) que, embora tenham realizado, **não houve violação** à legislação; (III) que o dano decorre de **culpa exclusiva do titular ou de terceiro**.
 - **Art. 44:** o tratamento é **irregular** quando deixa de observar a legislação ou não fornece a **segurança que o titular pode esperar**, considerados o modo de realização, o resultado e os riscos razoavelmente esperados e as técnicas disponíveis à época. **Parágrafo único:** responde pelos danos da violação da segurança quem, ao deixar de adotar as medidas do **art. 46**, der causa ao dano. **Art. 45:** violações do direito do titular em **relações de consumo** permanecem sujeitas à legislação de consumo.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q69 (gab. D · preliminar)
+> **Trecho usado:** "§ 1º, I: o operador responde solidariamente quando descumprir as obrigações da legislação ou não seguir as instruções lícitas do controlador"
+> **Como cobrou:** literalidade — a certa é «(D) solidária do controlador que estiver diretamente envolvido no tratamento do qual decorreram danos ao titular dos dados»; (C) troca «instruções lícitas» por «lícitas ou ilícitas»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
 
 **Jurisprudência do STJ trazida na fonte**
 - #jurisprudencia
@@ -889,13 +899,18 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - A regra do art. 44, parágrafo único, liga a responsabilidade ao dever de segurança do **art. 46**, tratado no heading "LGPD — Segurança e governança".
 
 ## LGPD — Segurança e governança (arts. 46 a 51)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Art. 46:** os agentes de tratamento adotam medidas de segurança, técnicas e administrativas, aptas a proteger os dados de **acessos não autorizados** e de situações **acidentais ou ilícitas** de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado ou ilícito. A ANPD pode dispor sobre **padrões técnicos mínimos**, em especial para dados sensíveis (§ 1º). As medidas são observadas **desde a fase de concepção** do produto ou serviço **até a sua execução** (§ 2º). (LGPD, p. 30)
 - **Art. 47:** os agentes e qualquer pessoa que intervenha em uma das fases do tratamento garantem a segurança da informação **mesmo após o término** do tratamento. **Art. 49:** os sistemas são estruturados para atender aos requisitos de segurança, aos padrões de boas práticas e de governança e aos princípios da Lei. (LGPD, p. 30-31)
-- **Incidente de segurança (art. 48):** o **controlador** comunica à **ANPD e ao titular** o incidente que possa acarretar **risco ou dano relevante**. A comunicação é feita em **prazo razoável, conforme definido pela ANPD** e menciona, no mínimo: natureza dos dados afetados; informações sobre os titulares; medidas técnicas e de segurança usadas (com ressalva dos segredos); riscos; motivos da demora, se não imediata; medidas adotadas ou a adotar para reverter ou mitigar (§ 1º). A ANPD pode determinar **ampla divulgação** do fato e medidas para reverter ou mitigar (§ 2º). No juízo de gravidade avalia-se se os dados foram tornados **ininteligíveis** para terceiros (§ 3º). (LGPD, p. 30-31)
+- **<mark class="prova" style="background:rgba(0,170,170,0.28)">Incidente de segurança (art. 48):** o **controlador** comunica à **ANPD e ao titular** o incidente que possa acarretar **risco ou dano relevante</mark>**. A comunicação é feita em **prazo razoável, conforme definido pela ANPD** e menciona, no mínimo: natureza dos dados afetados; informações sobre os titulares; medidas técnicas e de segurança usadas (com ressalva dos segredos); riscos; motivos da demora, se não imediata; medidas adotadas ou a adotar para reverter ou mitigar (§ 1º). A ANPD pode determinar **ampla divulgação** do fato e medidas para reverter ou mitigar (§ 2º). No juízo de gravidade avalia-se se os dados foram tornados **ininteligíveis** para terceiros (§ 3º). (LGPD, p. 30-31)
 - **Boas práticas e governança (art. 50):** controladores e operadores **poderão** formular regras de boas práticas e de governança (condições de organização, funcionamento, procedimentos, reclamações, segurança, padrões técnicos, obrigações, ações educativas, supervisão interna, mitigação de riscos). **§ 2º, I:** o controlador pode implementar **programa de governança em privacidade** que, no mínimo: demonstre comprometimento; seja aplicável a **todo o conjunto** de dados sob seu controle, independentemente do modo de coleta; seja adaptado à estrutura, escala e volume das operações e à sensibilidade dos dados; estabeleça políticas com base em **avaliação sistemática de impactos e riscos**; busque relação de confiança com o titular, com atuação transparente e participação do titular; esteja integrado à governança geral, com supervisão interna e externa; tenha **planos de resposta a incidentes e remediação**; e seja atualizado com **monitoramento contínuo** e avaliações periódicas. **§ 2º, II:** demonstrar a efetividade do programa quando apropriado, em especial a pedido da ANPD. **§ 3º:** as regras são publicadas e atualizadas periodicamente e podem ser reconhecidas pela ANPD. (LGPD, p. 31-32)
 - **Art. 51:** a ANPD estimula padrões técnicos que facilitem o controle pelos titulares. (LGPD, p. 32)
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q45 (gab. E · preliminar)
+> **Trecho usado:** "Incidente de segurança (art. 48): o controlador comunica à ANPD e ao titular o incidente que possa acarretar risco ou dano relevante"
+> **Como cobrou:** conceito — a certa é «(E) identificar a engenharia social … e o phishing como vetor do ataque … avaliar a necessidade de comunicação à ANPD e aos titulares, conforme o risco e o impacto»
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q45]]
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: a governança de dados de Fluência de Dados (papéis, políticas, *accountability*) é o pano de fundo do programa de governança em privacidade do art. 50.
@@ -3340,7 +3355,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. Salvo disposição legal ou cláusula contratual que estabeleça prazo específico, concluída a instrução do requerimento, a Administração terá o prazo de 1 (um) mês para decidir, admitida a prorrogação motivada por igual período.
 
 ### Alteração dos contratos e dos preços (arts. 124 a 136)
-- [x] status [dom:: 2.5] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 2.5] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
 - **Art. 124 — hipóteses de alteração (com justificativas):** (I) <mark style="background:#fff88f">unilateralmente</mark> pela Administração: (a) modificação do projeto ou das especificações, para melhor adequação técnica; (b) modificação do valor contratual por acréscimo ou diminuição quantitativa do objeto, nos limites da lei; (II) <mark style="background:#fff88f">por acordo entre as partes</mark>: (a) substituição da garantia de execução; (b) modificação do regime de execução ou do modo de fornecimento, por verificação técnica da inaplicabilidade dos termos originários; (c) modificação da forma de pagamento por circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a antecipação sem a contraprestação; (d) restabelecimento do equilíbrio econômico-financeiro inicial em caso de força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, que inviabilizem a execução, <span class="g-cond">respeitada a repartição objetiva de risco do contrato</span>. § 1º: se as alterações em obras e serviços de engenharia decorrerem de falhas de projeto, ensejam apuração de responsabilidade do responsável técnico e o ressarcimento dos danos. § 2º: a alínea "d" vale para engenharia quando a execução for obstada pelo atraso em desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado. *(Lei 14.133/2021, PDF p.3)*
 - **Arts. 125 e 126 — limites:** nas alterações unilaterais do art. 124, I, o contratado é obrigado a aceitar, nas mesmas condições, acréscimos ou supressões de até <span class="g-num">25%</span> do valor inicial atualizado do contrato; na reforma de edifício ou de equipamento, o limite para os <mark style="background:#fff88f">acréscimos</mark> é de <span class="g-num">50%</span>. Art. 126: as alterações unilaterais <span class="g-cond">não podem transfigurar o objeto</span> da contratação. *(PDF p.3)*
@@ -3389,6 +3404,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição objetiva de risco estabelecida no contrato.
 > § 1º Se forem decorrentes de falhas de projeto, as alterações de contratos de obras e serviços de engenharia ensejarão apuração de responsabilidade do responsável técnico e adoção das providências necessárias para o ressarcimento dos danos causados à Administração.
 > § 2º Será aplicado o disposto na alínea “d” do inciso II do caput deste artigo às contratações de obras e serviços de engenharia, quando a execução for obstada pelo atraso na conclusão de procedimentos de desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q68 (gab. D · preliminar)
+> **Trecho usado:** "d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe"
+> **Como cobrou:** conceito — a certa é «(D) admissível, pois o aumento de tributo pode caracterizar fato do príncipe, uma espécie de álea extraordinária»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q68]]
 
 > [!quote]- Texto literal: Art. 125 (Lei 14.133/2021, PDF p.3)
 > Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até <span class="g-num">25% (vinte e cinco por cento)</span> do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, <span class="g-cond">no caso de reforma de edifício ou de equipamento</span>, o limite para os acréscimos será de <span class="g-num">50% (cinquenta por cento)</span>.

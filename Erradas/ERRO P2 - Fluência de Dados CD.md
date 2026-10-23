@@ -206,7 +206,7 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] — o quadro define **regressão = valor numérico contínuo** (linha 452) e classificação = categoria; **regressão logística e a multinomial não estão no cofre** (entraram pelo comentário do TEC). Nada grifado.
 > > > **Fonte:** comentário do TEC (Hastie et al., 2009; Fávero & Belfiore, 2017) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:446-453`
 > >
-> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo heading (aprendizado de máquina), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q79 (gab. D, oficial) cobrou o aprendizado não supervisionado: agrupar contribuintes sem exemplos rotulados é K-means; a regressão logística aparece só como distrator (C), técnica de classificação com histórico de autuações · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🔶 Mesmo heading (aprendizado de máquina), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q79 (gab. D, oficial) cobrou o aprendizado não supervisionado: agrupar contribuintes sem exemplos rotulados é K-means; a regressão logística aparece só como distrator (C), técnica de classificação com histórico de autuações · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Qualidade e preparação de dados) · FGV (Auditor Fiscal, SEFAZ-PR, 2025) — Dados ausentes: MAR
 > > #3401316 FGV - 2025 - Auditor Fiscal (SEFAZ PR)
@@ -241,7 +241,7 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > > [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]] — tabela "1.5 Tipos de Dados Ausentes" (linhas 147-150): MAR ("outras variáveis observadas") **já estava grifado**.
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados CD.md:148-150`
 > >
-> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo tópico (preparação de dados), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q76 (gab. E, oficial) cobrou o tratamento de dados faltantes por análise contextual (imputar por média, mediana ou KNN, ou excluir conforme a criticidade), sem tratar do mecanismo de ausência (MAR) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🔶 Mesmo tópico (preparação de dados), outro ângulo — FCC 2025 SEFAZ-SP (Específicos) Q76 (gab. E, oficial) cobrou o tratamento de dados faltantes por análise contextual (imputar por média, mediana ou KNN, ou excluir conforme a criticidade), sem tratar do mecanismo de ausência (MAR) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal Tributário da Receita Municipal, Pref Cuiabá, 2024) — Erro médio quadrático
 > > #3195655 FGV - 2024 - Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá)
@@ -305,6 +305,8 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados CD#Overfitting e underfitting]] — a nota traz o comportamento **treino × dados novos**, mas **não traz viés × variância** (entrou pelo comentário do TEC e pelo material 3.8).
 > > > **Fonte:** comentário do TEC (Hastie et al., 2009; Faceli et al., 2021) · material de estudo do Pedro (seção 3.8, imagem) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:509-519`
+> >
+> > **Prova anterior (23/10 · 16 provas absorvidas):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Específicos) Q24 (gab. A, preliminar) cobrou o mesmo conceito: desempenho alto no treino e queda em dados novos é overfitting (baixa generalização); a Q67 de Gerais (gab. D) também · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
 >
 > > [!question]- 07/10 (mesma captura, sem hora registrada) · Fluência de Dados (Machine Learning) · FGV (Auditor Fiscal da Receita Federal, RFB, 2023) — Algoritmo dos passos: Naive Bayes
 > > #2346889 FGV - 2023 - Auditor Fiscal da Receita Federal do Brasil
@@ -488,7 +490,7 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > > [[P2 - Fluência de Dados CD#Governança colegiada]] — a colegiada está no cofre; **centralizada e compartilhada não estão** (entraram pelo comentário do TEC), nada foi grifado.
 > > > **Fonte:** comentário do TEC (DAMA-DMBOK 2) · cofre `MATERIAS/P2 - Fluência de Dados CD.md:172`
 > >
-> > **Prova anterior (19/10 · 14 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]] · E a FCC 2025 SEFAZ-SP (Específicos) Q80 (gab. B, oficial) cobrou outro ângulo da governança: comitê com representantes de várias áreas é governança colegiada; a centralizada aparece só como distrator (C) (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q80]]
+> > **Prova anterior (23/10 · 16 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-CE Q67 (gab. E, preliminar) cobrou a rastreabilidade na governança de IA e trouxe a governança centralizada só como distrator, na alternativa (A) · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q67]] · E a FCC 2025 SEFAZ-SP (Específicos) Q80 (gab. B, oficial) cobrou outro ângulo da governança: comitê com representantes de várias áreas é governança colegiada; a centralizada aparece só como distrator (C) (🔶) · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q80]]
 >
 > > [!question]- 29/09 (mesma captura, sem hora registrada) · Fluência de Dados (Governança e Qualidade de Dados) · FGV (Analista Administrativo, TCE-RR, 2025) — Dimensão de qualidade: tempo de resposta e acesso
 > > #3251573 FGV - 2025 - Analista Administrativo (TCE-RR)

@@ -67,7 +67,7 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 - [ ] status [dom:: 0] [peso:: 3]
 
 ### Segurança da informação; malwares; backup
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-18
 
 #### 1. Resumo Teórico 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -99,6 +99,12 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 > **Trecho usado:** "acessível somente por pessoas, entidades ou processos autorizados … usuários autorizados tenham acesso à informação e aos ativos associados sempre que necessário"
 > **Como cobrou:** troca de termo — sequência de quatro itens V/F (gab. B: V, V, F, F). O item 1 (V) é a confidencialidade: "restringir o acesso à informação às pessoas devidamente autorizadas a conhecê-la". O item 3 (F) põe na integridade a definição da disponibilidade: "A integridade tem por objetivo garantir que a informação esteja disponível aos usuários no exato momento em que for requisitada". O item 2 (rastreabilidade) cai em Outros Atributos Essenciais; o item 4 (controle de acesso × criptografia) a nota não trata.
 > **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q26]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q40 e Q44 (gab. C e C · preliminar)
+> **Trecho usado:** "Integridade: Garante a exatidão, completeza e a não modificação não autorizada da informação e dos métodos de processamento"
+> **Q40 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(C) o uso de criptografia no tráfego protege a confidencialidade, a validação por hash assegura a integridade dos dados…»
+> **Q44 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(C) emprega criptografia em repouso e em trânsito…, hash e controle de versões…, certificados digitais… e assinaturas digitais vinculadas a logs imutáveis»
+> **Lastro:** Q40: PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q40]] · Q44: PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q44]]
 
 ##### Outros Atributos Essenciais
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
@@ -397,6 +403,23 @@ Tem o propósito de para **medir, monitorar, controlar** atividades e administra
 
 ![[Captura de Tela 2026-08-19 às 12.17.49.png|950]]
 
+**1.4 O que o BPM é e o que não é** *(Estratégia, BPM, p. 24-28, 88)*
+
+Conceitos fundamentais do BPM segundo o CBOK:
+
+- é uma **disciplina gerencial** e uma **capacidade básica interna**; <mark>não é prescrição de estrutura de trabalho, metodologia ou conjunto de ferramentas</mark>;
+- visa entregar valor ao cliente e trata o trabalho **ponta a ponta**, orquestrando as atividades ao longo das funções de negócio;
+- trata **o quê, onde, quando, por quê, como e por quem** o trabalho é realizado;
+- os processos devem ser gerenciados em **ciclo contínuo**, para manter a integridade e permitir a transformação;
+- requer investimento em capacidades, desenvolvidas ao longo de uma **curva de maturidade**, e exige **novos papéis e responsabilidades**;
+- <mark>a tecnologia tem papel de apoio, não de liderança</mark>;
+- a implementação é **decisão estratégica** e requer **patrocínio da liderança executiva**;
+- processos intensivos em conhecimento devem ser identificados e tratados de forma adequada.
+
+Os **quatro pilares** do BPM são valores, crenças, liderança e cultura. *(p. 88)*
+
+⚠️ A FUNDATEC (AFRE-RS 2014) deu a definição "conjunto de atividades ou comportamentos executados por humanos ou máquinas para alcançar uma ou mais metas" e pediu o termo do BPM: **processo** (não negócio, projeto ou disciplina). *(p. 113-114)*
+
 ##### 2. Modelagem de processos de negócio
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
 
@@ -417,6 +440,26 @@ O propósito da modelagem é **criar uma representação do processo** de maneir
 Das notações de modelagem de processos, a mais cobrada em prova é a BPMN, que será estudada em mais detalhes em outro momento.
 
 O BPM**N** é a **N**otação da modelagem de processo.
+
+**2.3 Notações e abordagens de modelagem** *(Estratégia, BPM, p. 33-49, 89-90)*
+
+| Notação | Característica |
+| --- | --- |
+| **BPMN** | padrão com conjunto próprio de notações e ícones, útil para apresentar o modelo a públicos-alvo diferentes |
+| **Fluxograma** | conjunto simples e limitado de símbolos <mark>não padronizados</mark>; entendimento rápido do fluxo |
+| **EPC** (*Event-driven Process Chain*) | eventos como gatilhos ou resultados de uma etapa; útil para conjuntos complexos de processos |
+| **UML** | notações técnicas de diagramação orientadas à descrição de requisitos de sistemas de informação |
+| **IDEF** | destaca entradas, saídas, mecanismos, controles e a relação entre níveis de detalhe superior e inferior |
+| **VSM** (*Value Stream Mapping*) | símbolos intuitivos que mostram a eficiência do processo pelo uso de recursos e pelo tempo |
+| **Cadeia de valor** | captura as atividades que agregam valor ao cliente; dá visão geral, não detalhada |
+| **SIPOC** | *Supplier, Input, Process, Output, Customer*: enfatiza as fontes das entradas e o alvo das saídas |
+| **Dinâmica de sistemas** | visão dinâmica do desempenho dos sistemas de negócio |
+
+| Abordagem | Quando usar |
+| --- | --- |
+| **Bottom-up** | centrada em fluxo de trabalho e tarefas; melhor para modelar o funcionamento de áreas funcionais |
+| **Top-down** | esforços de transformação que começam pelo modelo de estado futuro e depois definem o que fazer para implementá-lo |
+| **Middle-out** | une as duas anteriores |
 
 **Referência Biliográfica:**
 
@@ -445,7 +488,126 @@ ou FOFA ( **F**orças, **O**portunidades, **F**raquezas e **A**meaças)
 ![[Captura de Tela 2026-08-19 às 12.19.36.png|767]]
 
 
+**3.1 Métodos e técnicas da análise** *(Estratégia, BPM, p. 50-60, 91-92)*
+
+- **Levantamento de informações**: pesquisa; entrevista; workshop estruturado; conferência via web; observação direta; fazer em vez de observar; análise de vídeo; situação de atividades.
+- **Atividades comuns** a qualquer metodologia de análise: handoff, regras de negócio, análise de capacidade, gargalo, variação, custo, envolvimento humano, controle de processos e sistemas de informação.
+
+| Técnica | Descrição |
+| --- | --- |
+| **Benchmarking** | compara o desempenho do processo com processos semelhantes de organizações do mesmo segmento e aprende com as melhores práticas delas |
+| **Análise SWOT** | compara a organização com concorrentes diretos: <mark>visão interna</mark> (forças e fraquezas) e <mark>visão externa</mark> (oportunidades e ameaças) |
+| **Melhores práticas em outros segmentos** | estuda processos semelhantes fora do próprio segmento (ou modelos de referência), para escapar do "pensamento de grupo" |
+
+⚠️ Na SWOT, forças e fraquezas são a visão **interna**; oportunidades e ameaças, a **externa**. A QUADRIX (SERPRO 2013) montou alternativas que invertem esses lados. *(p. 92, 114)*
+
 Responsabilidades de alguns papéis
+
+
+##### 4. Desenho de Processos
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Desenho de processos** é a definição formal de objetivos e entregáveis e a organização das atividades e regras necessárias para produzir um resultado desejado. Inclui ordenar as atividades num fluxo e associar competências, equipamentos e suporte. Representa o estado futuro, o **TO-BE** ("como será"). *(Estratégia, BPM, p. 61-63, 93)*
+
+- <mark>A mudança começa pelo entendimento do estado atual (AS-IS)</mark>; não se começa do zero, como se a organização não tivesse passado.
+- A cultura organizacional influencia os processos e pode gerar consequências não intencionais quando o novo processo é implantado.
+- Escopo interfuncional e ponta a ponta leva a mudança mais estratégica e a compromisso de longo prazo; um problema específico leva a escopo reduzido, centrado no fluxo de trabalho.
+
+| Nível do modelo | O que mostra |
+| --- | --- |
+| 1 | visão do processo interfuncional ou ponta a ponta |
+| 2 | subprocessos que decompõem o processo por afinidade, objetivo ou resultado desejado |
+| 3 | inter-relacionamento com as áreas funcionais onde o trabalho é realizado |
+| 4 | subprocessos conectados às atividades executadas |
+| 5 | atividades decompostas nas tarefas que geram a saída |
+
+**Simulação de processos** (incidência média) é um teste de hipótese ou prova de conceito sobre a dinâmica do processo. Exige dados para simular o processo matematicamente sob vários cenários e ferramentas que permitam criar cenários dinamicamente, definindo recursos, tempo e custo estimados, distribuição de ocorrências e prioridade de processamento (CESPE, MEC 2011). *(p. 66)*
+
+##### 5. Gerenciamento de Desempenho de Processos
+- [ ] status [dom:: 0] [peso:: 3]
+
+O **desempenho de um processo** é o seu rendimento em termos de tempo, custo, capacidade e qualidade. O gerenciamento ocorre no nível do fluxo de processo (interfuncional) e no do fluxo de trabalho (intrafuncional). *(Estratégia, BPM, p. 69-70, 95)*
+
+| Dimensão | O que mede |
+| --- | --- |
+| Tempo | duração do processo, do início ao término |
+| Custo | valor, normalmente monetário, associado ao processo |
+| Capacidade | montante ou volume de saídas viáveis do processo |
+| Qualidade | percentual do real em relação ao ótimo ou máximo |
+
+| Termo | Definição | Exemplo do PDF |
+| --- | --- | --- |
+| **Medida** | quantificação de dados num padrão de qualidade aceitável (exatidão, completude, consistência, temporalidade); <mark>representa um dado</mark> | 10 cm |
+| **Métrica** | extrapolação de medidas, conclusão com base em dados finitos; <mark>representa uma informação</mark> | número de defeitos ÷ produção total |
+| **Indicador** | representação simples ou intuitiva de uma métrica ou medida para facilitar a interpretação <mark>quando comparada a uma referência ou alvo</mark> | — |
+
+⚠️ O CESPE (STJ 2015) deu a definição de indicador e a atribuiu à métrica: errado. *(p. 70-71)*
+
+**Maturidade** (escala de 1 a 5): no nível 1 só se espera "fazer o trabalho e entregar o que o cliente quer"; no 2 há alguns indicadores de tempo, custo, capacidade e qualidade; no 3 eles passam a ser ponta a ponta e ligados ao foco do cliente; no 4 derivam dos objetivos estratégicos; no 5 gerenciamento e medição se fundem num só elemento. Segundo o CBOK, os modelos de maturidade se baseiam no **CMMI** (IBFC, INEP 2012). *(p. 71-72)*
+
+O CBOK lista **doze características** dos indicadores de desempenho de processos (PPI): alinhamento, responsabilidade, tendência, acionável, poucos em número, fácil de entender, equilibrados e vinculados, transformador, padronizado, orientado a contexto, reforçado e relevante. *(p. 73)*
+
+> [!tip]- Lupa: medida × métrica × indicador
+> **A ideia:** é uma escada: dado, depois informação, depois informação comparada a uma meta.
+> **Passo a passo:** "10 cm" é medida. "Defeitos ÷ produção total" é métrica, porque já é uma conta feita sobre medidas. Quando essa razão aparece num painel ao lado da meta, vira indicador. Exemplo ilustrativo (sem lastro): taxa de 2% de defeitos num velocímetro cuja faixa verde vai até 3%.
+> **Erro clássico:** dar a definição de indicador ("de forma simples e intuitiva", "comparada a uma referência ou alvo") e chamar de métrica (CESPE, STJ 2015, p. 70-71).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Indicadores de TI: KPI]]: o mesmo vocabulário de indicadores aparece aplicado à TI.
+> - [[P2 - Tecnologia da Informação#3. Análise de Processos]]: o AS-IS fornece a linha de base que os indicadores comparam.
+
+
+##### 6. Transformação de Processos
+- [ ] status [dom:: 0] [peso:: 3]
+
+A transformação de processos vai da melhoria contínua ao redesenho, à reengenharia e à mudança de paradigma. Automatizar processos desorganizados pode ter consequências desastrosas, e <mark>o fim de uma transformação radical dá início a um ciclo de melhoria contínua</mark>. *(Estratégia, BPM, p. 73-81, 96)*
+
+| Tipo | Natureza | Ideia-chave |
+| --- | --- | --- |
+| **Melhoria** (BPI) | incremental | ajustes específicos; usar abordagens de melhoria <mark>não implica</mark> que a organização pratique BPM |
+| **Redesenho** | holística, a partir do processo existente | "repensar ponta a ponta o que o processo faz hoje"; <mark>meio-termo entre melhoria e reengenharia</mark> |
+| **Reengenharia** | radical | repensar fundamental e desenho radical para melhorias dramáticas; começa do zero ("jogue tudo fora", Hammer e Champy); foco nos resultados, não nas tarefas |
+| **Mudança de paradigma** | ruptura | inovar para tornar a organização única: estratégia do **oceano azul** (criar novas demandas) em vez do oceano vermelho (competir em mercados existentes) |
+
+Abordagens de melhoria *(p. 75-77)*:
+
+- **Lean** (Sistema Toyota de Produção): reduz perdas. Os **sete desperdícios** do mapeamento da cadeia de valor são <mark>defeitos, movimentação, excesso de produção, transporte, estoque, processamento e espera</mark> (IBFC, INEP 2012).
+- **Six Sigma**: elimina defeitos com base em fatos e dados estatísticos; seis desvios-padrão entre a média e o limite de especificação mais próximo; <mark>no máximo 3,4 defeitos por milhão de oportunidades</mark>.
+- **TQM** (*Total Quality Management*): práticas para satisfazer ou exceder os requisitos do cliente, com ênfase em medição e controle de processo; é precursor do Six Sigma.
+
+⚠️ A reengenharia **não** é orientada à melhoria contínua (CESPE, TRE-ES 2010); modelagem e redesenho não são técnicas equivalentes (CESPE, SEEDF 2016). *(p. 78-80)*
+
+> [!tip]- Lupa: melhoria × redesenho × reengenharia
+> **A ideia:** a régua é quanto do processo atual sobrevive.
+> **Passo a passo:** pequenos ajustes no que existe: melhoria (Lean, Six Sigma, TQM). Repensar o processo inteiro, mas partindo do atual: redesenho. Descartar o atual e começar do zero, com mudança radical: reengenharia. Criar um mercado novo em vez de competir: mudança de paradigma.
+> **Erro clássico:** ligar a reengenharia à melhoria contínua ou à inclusão gradual de controles (CESPE, TRE-ES 2010, p. 79-80).
+
+##### 7. Organização e Tecnologias de BPM
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Organização do gerenciamento de processos** (incidência baixíssima) *(Estratégia, BPM, p. 81-83, 97)*
+
+- Com a maturidade, a estrutura passa a incorporar uma dimensão horizontal de processos ponta a ponta, ao lado do comando e controle de cima para baixo.
+- Papéis mais comuns: **dono**, **gerente**, **analista**, **designer** e **arquiteto** de processos; uma pessoa pode acumular papéis.
+- **Conselho de BPM** (líderes executivos, gestores funcionais e donos de processos): alinha processos à estratégia e pode resolver conflitos entre processos e alocar recursos. Outros organismos: **escritório de processos** e **centros de excelência**.
+- **Gerenciamento corporativo de processos (EPM)**: alinha o portfólio de processos à estratégia; tem três requisitos (estrutura de medição centrada no cliente, diagrama esquemático de processo em nível corporativo, plano de gerenciamento e transformação).
+
+**Tecnologias de BPM** *(p. 83-85)*
+
+| Tecnologia | Função |
+| --- | --- |
+| **BPA** (*Business Process Analysis*) | modelagem em múltiplas dimensões: diagrama fluxos com informações sobre operações, problemas e volume |
+| **EA** (*Enterprise Architecture*) | modela o negócio por fluxos de trabalho e de dados, ligando hardware e software ao negócio; visão de alto nível, sem simulação nem decomposição detalhada |
+| **BRMS** (*Business Rules Management Systems*) | estabelece, formaliza e organiza as regras de negócio |
+| **BPMS** (*Business Process Management Suite*) | reúne um pouco de cada ferramenta: modelagem, regras, <mark>simulação</mark>, automação e acompanhamento de desempenho |
+| **BAM** (*Business Activity Monitoring*) | monitora o desempenho em tempo real e emite alertas de não conformidade |
+| **SOA** e **EAI** | princípios de infraestrutura que dão suporte ao BPMS; o EAI cria adaptadores para acessar sistemas legados |
+| **Repository** | repositório corporativo com informações sobre o funcionamento da organização (dono do processo, ligações, métricas, regras) |
+
+⚠️ BPA, EA e *repository* são as tecnologias de **modelagem** de processos (CESPE, TRE-PE 2016). *(p. 85-86)*
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]: o conselho de BPM é uma estrutura de governança, e o quadro de papéis dessa seção separa dono de processo e gestor de processo.
 
 
 #### - Business Process Model and Notation — BPMN
@@ -493,6 +655,23 @@ De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos difere
 ![[Pasted image 20260821153917.png]]
 
 
+**1.3 Submodelos do BPMN 2.0** *(Estratégia, BPMN, p. 11-17)*
+
+| Submodelo | O que representa |
+| --- | --- |
+| **Orquestração: processo privado** | Também chamado de *workflow*: processo interno que <mark>não atravessa pools nem limites organizacionais</mark>. Pode ser **executável** (modelado para rodar segundo a semântica do BPMN) ou **não executável** (só documenta o comportamento). |
+| **Orquestração: processo público** | Interação entre um processo privado e outro participante. Mostra **só as atividades que se comunicam com o outro participante**, ou seja, os fluxos de mensagem e a ordem deles. |
+| **Coreografia** | Interações entre dois ou mais participantes, <mark>sem processo mestre que controle e coordene os demais</mark>. Cada processo sabe que faz parte de uma composição. |
+| **Colaboração** | Chamada de **Processo Global** em versões anteriores. Interação entre duas ou mais entidades de negócio (B2B), com o fluxo especificado em todas: dois processos públicos se comunicando. |
+| **Conversação** | Uso particular da colaboração: as piscinas em geral não contêm processo; é uma relação lógica de trocas de mensagens. |
+
+⚠️ A coreografia **não tem controlador central**: o CESPE (MPOG 2015) errou ao dizer que ela o tem "assim como os processos privados". Coreografia e conversação são **diagramas de interação** (FCC, Infraero 2011). A conversação representa a relação das trocas de informação, e a coreografia, o fluxo das mensagens (CESPE, FUB 2013). *(p. 14, 17)*
+
+> [!tip]- Lupa: orquestração × coreografia × colaboração
+> **A ideia:** a pergunta é "quem dirige o fluxo?". Na orquestração, um processo dirige as próprias atividades. Na coreografia ninguém dirige: há só a ordem das mensagens entre participantes. Na colaboração aparecem os pools de cada participante e as mensagens entre eles.
+> **Passo a passo:** (1) um só pool, nada sai dele: processo privado. (2) Aparecem só as atividades que conversam com o exterior: processo público. (3) A atividade traz faixas com o nome de dois participantes: tarefa de coreografia. Foi esse o símbolo do AFRE-RS 2018 (CESPE), cujo gabarito é "tarefa de coreografia que representa uma interação entre dois participantes" (p. 15). (4) Dois pools com processo detalhado e fluxos de mensagem entre eles: colaboração.
+> **Erro clássico:** dar à coreografia um controlador central (CESPE, MPOG 2015) ou chamar coreografia e conversação de conectores, artefatos ou subprocessos, quando são diagramas de interação (FCC, Infraero 2011). *(p. 14-15)*
+
 ###### Materiais Complementares de Consulta
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -514,6 +693,112 @@ De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos difere
 - [https://blog.iprocess.com.br/2014/06/novos-diagramas-e-elementos-introducao-a-conversacao/](https://blog.iprocess.com.br/2014/06/novos-diagramas-e-elementos-introducao-a-conversacao/)
 - [Poster-Resumo “BPMN 2.0 - Notação e Modelo de Processo de Negócio”](http://www.bpmb.de/images/BPMN2_0_Poster_PT.pdf)
 
+
+##### 2. Elementos do BPMN: eventos, atividades e gateways
+- [ ] status [dom:: 0] [peso:: 3]
+
+Os elementos do BPMN se dividem em **cinco categorias** *(Estratégia, BPMN, p. 15-16, 37-46)*:
+
+| Categoria | Elementos |
+| --- | --- |
+| **Objetos de fluxo** | eventos, atividades, gateways |
+| **Dados** | objeto de dados, dado de entrada, dado de saída, armazenamento de dados |
+| **Objetos de conexão** | fluxo de sequência, fluxo de mensagem, associação, associação de dados |
+| **Partições** | piscinas (*pools*) e raias (*lanes*) |
+| **Artefatos** | grupo e anotação de texto |
+
+⚠️ Eventos e gateways pertencem à mesma categoria (objetos de fluxo); **grupos** são artefatos (QUADRIX, Dataprev 2012). *(p. 16)*
+
+**Eventos**: representam o que acontece ao longo de um processo ou de uma coreografia. Afetam o fluxo e em geral têm uma causa (*trigger*) ou um impacto (*result*). *(p. 17-19)*
+
+| Evento | Forma | Uso |
+| --- | --- | --- |
+| **Inicial** (*start event*) | círculo de <mark>linha simples</mark> | ponto onde o processo começa; é recomendável que todo processo tenha um |
+| **Intermediário** (*intermediate event*) | círculo de <mark>borda dupla</mark> | ocorrência prevista durante o processo, ligada por fluxo de sequência |
+| **Final** (*end event*) | círculo de <mark>linha grossa</mark> | ponto onde o processo termina; pode haver mais de um, para términos diferentes |
+
+O PDF não detalha os gatilhos (mensagem, timer, link, múltiplo etc.) por julgar o custo-benefício ruim. Mesmo assim, a FCC já cobrou que **não existe evento de fim do tipo Timer** (SEFAZ-SP 2009, Agente Fiscal de Rendas). *(p. 19-20)*
+
+**Atividades**: trabalho realizado numa etapa do processo; são de dois tipos, **tarefa** e **subprocesso**. *(p. 20-27)*
+
+A **tarefa** é atômica (o menor nível de granularidade) e é desenhada como retângulo de bordas arredondadas, com a descrição dentro.
+
+| Tarefa | Característica |
+| --- | --- |
+| Abstrata | a mais usada nos estágios iniciais do desenho do processo |
+| De serviço | ocorre automaticamente, <mark>sem intervenção humana</mark>; o ícone são **duas engrenagens sobrepostas** (FCC, Infraero 2011) |
+| De recebimento | recebe mensagem; parecida com o evento intermediário de recebimento |
+| De envio | envia mensagem; parecida com o evento intermediário de envio |
+| De usuário | uma pessoa executa **com auxílio de um sistema** |
+| De execução de script | há um roteiro a seguir (*checklist*) |
+| Manual | uma pessoa executa **sem** qualquer intervenção de sistema |
+| De regra de negócio | envia informações a um motor de regras (*Business Rules Engine*) e recebe o resultado do cálculo |
+
+O **subprocesso** abstrai um conjunto lógico de atividades com propósito específico. Aparece **contraído** (símbolo [+] na base) ou **expandido** (mostra as atividades internas).
+
+| Subprocesso | Característica |
+| --- | --- |
+| Incorporado | herda as características do processo em que está; <mark>não pode conter pools nem lanes</mark> |
+| Reutilizável | referência ao diagrama de outro processo, reutilizado no fluxo |
+| Eventual | pode ou não acontecer; o início depende de um **evento**, não da sequência do fluxo |
+| Transacional | atividades que devem ocorrer numa **única transação** (ex.: operação bancária) |
+
+**Gateways (desvios)**: losangos que controlam o fluxo, criando caminhos alternativos ou paralelos e unificando fluxos. Permitem modelar, além do "caminho feliz", as exceções conhecidas do negócio. *(p. 28-36)*
+
+| Gateway | Marca | Comportamento |
+| --- | --- | --- |
+| **Exclusivo** | losango vazio ou com **X** | avalia condições e ativa <mark>apenas um caminho</mark> (funciona como "ou"); na junção, segue quando um dos caminhos chega |
+| **Inclusivo** | **círculo** no centro | ativa <mark>um ou mais caminhos</mark>, em combinações diferentes ("e/ou"); só segue depois de concluir os fluxos que chegam |
+| **Paralelo** | sinal de **+** | não avalia condição: <mark>todos os caminhos</mark> que saem dele são executados ao mesmo tempo; também sincroniza os fluxos paralelos que chegam |
+| **Complexo** | figura na p. 30 | comportamento específico de ramificação ou convergência definido por expressão (ex.: seguir quando 3 de 5 fluxos chegarem) |
+| **Baseado em eventos** | figura na p. 30 | a continuação depende de um evento; segue só o caminho do evento que ocorrer **primeiro**; nas saídas, apenas eventos ou tarefas de recebimento |
+
+> [!tip]- Lupa: qual gateway?
+> **A ideia:** o gateway responde a "quantos caminhos seguem daqui, e quem decide?".
+> **Passo a passo:** (1) O enunciado diz "apenas um", "ou isso ou aquilo": exclusivo (X ou vazio). (2) Diz "um ou mais", "todas as combinações possíveis": inclusivo (círculo). Foi o caso das linhas de investigação que podem seguir em paralelo ou não (FCC, MP-PE 2018, p. 31-32). (3) Diz "todos, sem avaliar condição", "simultaneamente": paralelo (+). (4) Diz "aguardar uma mensagem, um prazo ou outra condição": baseado em eventos (FCC, SEPLAG-Recife 2019, p. 36). No exemplo do PDF, a empresa envia uma cotação e, ou o pedido é confirmado, ou o prazo de 15 dias vence e o pedido é cancelado (p. 35). (5) Regra numérica de sincronização: complexo.
+> **Erro clássico:** trocar marca e comportamento. No FCC SEPLAG-Recife 2019 as alternativas erradas diziam que o paralelo executa só uma das tarefas seguintes e que o exclusivo permite tarefas simultâneas (p. 36).
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#1. Business Process Model and Notation (BPMN)]]: a imagem de fork e join no fim desse heading é um gateway paralelo dividindo e depois juntando o fluxo.
+> - [[P2 - Tecnologia da Informação#2. Modelagem de processos de negócio]]: o BPMN é uma das notações do BPM CBOK; as outras estão no quadro de notações.
+
+##### 3. Conexões, Partições e Artefatos
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Objetos de conexão** *(Estratégia, BPMN, p. 37-42)*
+
+| Conector | Traço | Uso |
+| --- | --- | --- |
+| **Fluxo de sequência** | linha <mark>sólida</mark>, seta <mark>preenchida</mark> | ordem em que as atividades são executadas; cada fluxo tem uma só origem e um só destino; há o fluxo condicional e o fluxo padrão |
+| **Fluxo de mensagem** | linha <mark>tracejada</mark>, ponta vazada e pequeno círculo na origem | comunicação entre **dois participantes (pools)**; mostra quem envia e quem recebe, não a sequência |
+| **Associação** | linha <mark>pontilhada</mark>, com ou sem seta em "v" | liga informações e artefatos a objetos de fluxo |
+| **Associação de dados** | — | move dados entre objetos de dados, propriedades, entradas e saídas de atividades ou processos |
+
+**Dados** (incidência baixa) *(p. 37)*
+
+| Elemento | Característica |
+| --- | --- |
+| Objeto de dados (*data object*) | conjunto de informações no contexto de um processo, atividade ou troca de mãos (*handoff*); página com a ponta dobrada |
+| Dado de entrada (*data input*) | evento externo ao processo que pode ser lido por uma atividade |
+| Dado de saída (*data output*) | variável disponível como resultado da execução de um processo completo |
+| Armazenamento (*data store*) | local onde o processo lê e escreve dados, como uma base de dados ou um sistema de arquivos |
+
+**Partições** *(p. 42-44)*
+
+- **Piscina (*pool*)**: representação gráfica de um participante do processo. Usada quando o diagrama envolve duas entidades de negócio separadas; especifica "quem faz o quê".
+- **Raia (*lane*)**: subpartição de uma piscina, que define o escopo e o responsável por cada parte do processo. Se a piscina é a organização, cada raia pode ser um departamento.
+
+⚠️ Para mostrar, dentro do pool da organização, quem executa cada atividade departamental (vendas, contabilidade), o símbolo é a **lane** (FCC, TRT-8 2010). *(p. 44)*
+
+**Artefatos** (incidência baixa) *(p. 44-46)*
+
+- **Grupo**: retângulo de bordas arredondadas e linha tracejada que destaca atividades para documentação ou análise. <mark>Não influencia o fluxo</mark> e pode cruzar lanes e pools (FCC, TRT-MG, item adaptado).
+- **Anotação de texto**: área de texto marcada por uma borda lateral, conectada ou não a um elemento.
+
+> [!tip]- Lupa: sequência × mensagem × associação
+> **A ideia:** a sequência trata da ordem dentro do processo; a mensagem, da comunicação entre participantes; a associação só pendura uma informação num elemento.
+> **Passo a passo:** olhe o traço. Sólido com seta cheia: sequência. Tracejado com ponta vazada e bolinha na cauda: mensagem, que sempre cruza a fronteira entre pools. Pontilhado: associação (anotação, objeto de dados).
+> **Erro clássico:** a FCC (ALE-SP 2010) descreveu "seta inteira com ponta preenchida" e "seta tracejada com ponta vazada e círculo na cauda" para que se respondesse fluxo de sequência e fluxo de mensagem. O CESPE (STJ 2018) mostrou um fluxo de mensagem e o chamou de fluxo de sequência. *(p. 41)*
 
 ### Conceitos de Governança de TI
 - [ ] status [dom:: 0] [peso:: 3]

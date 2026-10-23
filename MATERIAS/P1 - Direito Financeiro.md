@@ -999,7 +999,7 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 # Bloco D:
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 3] ✅ 2026-10-12
+- [x] status [dom:: 2] [peso:: 2] [prova:: 4] ✅ 2026-10-12
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
@@ -1200,6 +1200,11 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 > § 3.º Para efeito do § 2.º, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição.
 >
 > § 7.º Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q49 (gab. B · preliminar)
+> **Trecho usado:** "considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição"
+> **Como cobrou:** literalidade — a certa é «(B) considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição»; (C) troca «dois exercícios» por «três»
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q49]]
 
 > [!tip]- Lupa: DOCC e os dois "encaixes" do art. 16
 > **A ideia em uma frase:** despesa que vai pesar por mais de dois exercícios tem de nascer com a fonte de custeio comprovada, para não estourar o orçamento dos anos seguintes.

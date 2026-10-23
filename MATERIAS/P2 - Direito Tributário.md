@@ -896,7 +896,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 
 ### VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-18
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-18
 tec resumo:
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 ![[Pasted image 20260821145018.png|832]]
@@ -948,6 +948,16 @@ tec resumo:
 > § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os poderes de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
 >
 > § 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q33 (gab. E · preliminar)
+> **Trecho usado:** "Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização"
+> **Como cobrou:** rol — a certa é «(E) I, III e V»; o item III (responsabilidade a terceiros) é a exceção do art. 144, § 1º, e I e V não retroagem
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q33]]
+
+> [!tip]- Lupa de prova: art. 144, § 1º: o «exceto» do fim
+> **O padrão:** a banca lista cinco mudanças de uma lei de ITCD e pede as que NÃO alcançam fatos de 2022–2025.
+> **A armadilha:** a exceção do fim do § 1º (responsabilidade tributária a terceiros) tira o item III do rol que retroage, junto com alíquota menor (I) e penalidade maior (V).
+> **Como resolver:** aplique o art. 144 (fato gerador) e só então as exceções: processos de fiscalização (II) e penalidade menor (IV, art. 106) retroagem (padrão de 1 prova, não confirmado).
 
 > [!tip]- Lupa: qual lei se aplica: art. 144 × art. 106
 > **A ideia em uma frase:** o lançamento congela a lei do momento do fato gerador; só a retroatividade **benigna** do art. 106 afasta essa regra, e apenas para penalidades e para lei interpretativa.
@@ -1421,15 +1431,20 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 0] [peso:: 3] [prova:: 7] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 8] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
 II - quando a declaração não seja prestada, por quem de direito, no prazo e na forma da legislação tributária;  
-IV - quando se comprove **falsidade, erro ou omissão** quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória;  
+<mark class="prova" style="background:rgba(0,170,170,0.28)">IV - quando se comprove **falsidade, erro ou omissão** quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória</mark>;  
 V - quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, no exercício da atividade a que se refere o artigo seguinte;  
 VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro legalmente obrigado, que dê lugar à aplicação de penalidade pecuniária;  
 VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquele, agiu com dolo, fraude ou simulação; [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279.pdf#page=59|Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279, p.59]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q34 (gab. B · preliminar)
+> **Trecho usado:** "IV - quando se comprove falsidade, erro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória"
+> **Como cobrou:** literalidade — a certa é «(B) se comprove falsidade, erro ou omissão … o lançamento tributário deverá ser efetuado ou revisto de ofício pela autoridade administrativa»
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q34]]
 
 <mark style="background:rgba(3, 135, 102, 0.2)">Note que não há vedação pelo CTN para realização de denúncia espontânea no caso de cometimento de dolo, fraude ou simulação pelo sujeito passivo.</mark>
 
@@ -1829,6 +1844,11 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | **Transação** | acordo entre Fisco e contribuinte, com **concessões mútuas** e previsão legal; a lei indica a autoridade competente |
 | **Remissão** | "perdão" da dívida após fato gerador e lançamento; **lei + despacho fundamentado**; hipóteses: situação econômica; erro ou ignorância escusável quanto à matéria de fato; diminuta importância; equidade; condições específicas de uma região; **não gera direito adquirido** |
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q40 (gab. D · preliminar)
+> **Trecho usado:** "Remissão perdão da dívida após fato gerador e lançamento; lei + despacho fundamentado; hipóteses: situação econômica; erro ou ignorância escusável quanto à matéria de fato"
+> **Como cobrou:** conceito — a certa é «(D) remissão total do crédito tributário» (lei + despacho fundamentado, erro ou ignorância escusável quanto à matéria de fato); anistia perdoa infração
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q40]]
+
 > [!tip]- Quadro dos meus erros: compensação (arts. 170 e 170-A)
 > | Ponto | Regra do CTN | A banca troca por |
 > | --- | --- | --- |
@@ -1883,13 +1903,14 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito; ou data em que se tornar definitiva a decisão que anulou o lançamento anterior por **vício formal**; antecipação da contagem: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
 | Interrupção | — | despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q43 (gab. A · preliminar)
 > **Trecho usado:** "Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito | constituição definitiva"
 > **Q40 (SEFAZ-GO, 2026) — como cobrou:** cálculo — três infrações do mesmo dia (06/02/2020) com fiscalização em maio de 2025; a certa é "(D) I e II" (sem pagamento e com simulação vale o art. 173, I; o pagamento a menor sem dolo já decaiu pelo art. 150, §4º)
 > **Q66 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(C) A Fazenda Pública dispõe de novo prazo de cinco anos para efetuar o lançamento, contado da data em que se tornar definitiva a decisão que anulou o lançamento anterior por vício formal"; a "(B)" usa o termo do inciso I ("primeiro dia do exercício seguinte") e a "(E)" estende a regra "indistintamente aos vícios formais e materiais".
 > **Q25 — como cobrou:** troca de termo — o item IV diz que "a prescrição se inicia a partir do ajuizamento da execução" (falso). Gab. C: "A sentença I é verdadeira e a sentença IV é falsa".
 > **Q35 — como cobrou:** cálculo — ISSQN de janeiro de 2019, AIIM lavrado em março de 2024. O item (2) afirma decadência "pois o lançamento do AIIM ocorreu após o prazo legal de cinco anos"; a soma do gabarito (12 = 4 + 8) o deixa fora.
-> **Lastro:** Q40: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · Q66: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q66]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+> **Como cobrou:** cálculo — crédito indevido de 16/05/2023; a certa é «(A) 02 de janeiro de 2024, e o prazo … é de 05 anos»; (B) e (D) criam «5 anos mais um ano»
+> **Lastro:** Q40: PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]] · Q66: PDF p. 22 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q66]] · Q25: Caderno tipo 3, p. 12 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q25]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]] · PDF p. 12 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q43]]
 
 > [!tip]- Lupa de prova: Decadência e prescrição
 > **O padrão:** os três itens têm a mesma data do fato gerador e mudam o pagamento antecipado e o dolo. (4 provas já absorvidas no mesmo heading)

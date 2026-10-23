@@ -68,7 +68,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 ## EC nº 132/2023 (IBS)
 
 ### Art. 156-A: princípios e características do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
 
@@ -183,6 +183,11 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Trecho usado:** "VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;"
 > **Como cobrou:** rol/lista fechada — a certa diz: "será informado pelo princípio da neutralidade, terá legislação única e uniforme em todo o território nacional, ressalvada a competência de cada ente federativo, terá sua …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q16]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q31 (gab. C · preliminar)
+> **Trecho usado:** "X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação"
+> **Como cobrou:** literalidade — a certa repete o art. 156-A, § 1º, X; as erradas trocam a compensação «em cada Estado» (D) e a «alíquota única» (E)
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q31]]
 
 ### Art. 156-A, § 5º: reservas de lei complementar
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
@@ -333,7 +338,7 @@ LC disporá sobre regimes específicos para:
 > § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
 ### Art. 156-B: Comitê Gestor do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
 
@@ -360,12 +365,13 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - VI: as competências exclusivas das carreiras de administração tributária e procuradoria são exercidas, no Comitê e na representação dele, por servidores dessas carreiras;
 - VII: estrutura e gestão fixadas em LC, com o regimento interno dispondo sobre organização e funcionamento.
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q40, Q56 e Q58 (gab. C, A e D · preliminar)
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q40, Q56 e Q58 (gab. C, A e D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q32 (gab. E · preliminar)
 > **Trecho usado:** "V: fiscalização, lançamento, cobrança, representação administrativa e judicial feitos pelas administrações tributárias e procuradorias dos entes, que podem definir delegação ou compartilhamento de competências, cabendo ao Comitê a coordenação"
 > **Q40 — como cobrou:** conceito — soma 24 (8 + 16): o item (16) diz que a gestão centralizada resulta na "perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto"; a nota mantém a fiscalização e a cobrança com os entes. Ver o aviso abaixo.
 > **Q56 — como cobrou:** conceito — o item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B, que concentra as competências administrativas do IBS no Comitê Gestor.
 > **Q58 — como cobrou:** literalidade — a certa é "(D) A fiscalização, o lançamento, a cobrança e a representação judicial do IBS serão realizadas pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, cabendo ao Comitê Gestor a coordenação dessas atividades". As erradas trocam a competência exclusiva do CG (A), o controle externo pelo TCU (B) e a paridade "entre a União, os Estados e os Municípios" (C).
-> **Lastro:** Q40: PDF p. 21 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q40]] · Q56: PDF p. 29 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q56]] · Q58: PDF p. 30 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q58]]
+> **Como cobrou:** literalidade — a certa é «(E) será fiscalizado, lançado e cobrado, no âmbito de suas respectivas competências, pelas Administrações Tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios»; (D) diz «exclusivamente por meio do Comitê Gestor»
+> **Lastro:** Q40: PDF p. 21 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q40]] · Q56: PDF p. 29 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q56]] · Q58: PDF p. 30 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q58]] · PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q32]]
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q40, alternativa C (24 = 8 + 16), dá como verdadeiro o item 16 ("perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto").
@@ -576,7 +582,7 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota MÁXIMA corresponderá a 1% (um por cento) do valor de mercado do produto."
 
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
 
@@ -600,10 +606,11 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 - II: pode ter alíquotas <mark style="background:#fff88f">diferenciadas</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">em função do tipo, do valor, da utilização e do impacto ambiental</mark>;
 - III: incide sobre a propriedade de veículos automotores <mark style="background:#fff88f">terrestres, aquáticos e aéreos</mark>, **excetuados**: a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; b) embarcações de PJ com outorga para transporte aquaviário **ou** de PF/PJ que pratique pesca industrial, artesanal, científica ou de subsistência; c) plataformas que se locomovem na água por meios próprios (inclusive as de exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva) e embarcações com essa mesma finalidade principal; d) tratores e máquinas agrícolas.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q13 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q13 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q57 (gab. B · preliminar)
 > **Trecho usado:** "II: pode ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental"
 > **Como cobrou:** rol/lista fechada — soma de cinco afirmativas (gab. E: I e V); a II diz "exceto aéreos", a III põe as alíquotas mínimas no Congresso (são do Senado) e a IV faz da diferenciação um dever ("deverá")
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q13]]
+> **Como cobrou:** conceito — a certa é «(B) esse imposto poderá ter alíquotas diferenciadas em função do impacto ambiental, mas não incidirá sobre plataformas … suscetíveis de se locomoverem na água, por meios próprios»; (D) põe a fixação das alíquotas máxima e mínima no Senado
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q13]] · PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q57]]
 
 > [!tip]- Lupa de prova: IPVA na CF: três trocas clássicas
 > **O padrão:** cinco afirmativas sobre o §6º do art. 155, com três trocas no texto constitucional. (padrão de 1 prova, não confirmado)
@@ -906,7 +913,7 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q21]]
 
 ## Neutralidade e definições (LC 214, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -921,6 +928,11 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 > **Trecho usado:** "Fornecimento: (a) entrega ou disponibilização de bem material; (b) instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; (c) prestação ou disponibilização…"
 > **Como cobrou:** literalidade — a certa é "(C) a entrega ou disponibilização de bem material; a instituição, transferência, cessão, concessão, licenciamento ou disponibilização de bem imaterial, inclusive direito; e a prestação ou disponibilização de serviço"; as erradas criam conceitos (fornecimento indireto, só entrega de imóvel)
 > **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q50]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q35 (gab. B · preliminar)
+> **Trecho usado:** "Operações com bens: todas as que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos"
+> **Como cobrou:** literalidade — a certa é «(B) são consideradas operações com bens: todas e quaisquer que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos»; (D) põe bens imateriais e direitos em serviços
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q35]]
 
 
 # BLOCO 2.  LC 214: Regra-Matriz de Incidência Tributária (RMIT) (IBS/CBS sobre Operações II)
@@ -961,6 +973,11 @@ O IBS e a CBS **não incidem** sobre:
 > **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
 > **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
 > **Lastro:** PDF p. 12 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q24]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
+> **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
+> **Como cobrou:** rol — a certa é «(C) sobre o fornecimento de serviços, realizado por pessoa física, em decorrência de sua atuação como administrador ou membro de conselhos de administração e fiscal»; (B), (D) e (E) tratam como não incidência o que é operação onerosa
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q36]]
 
 		Art. 11. Considera-se local da operação com:
 (...)
@@ -1286,7 +1303,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não contribuintes (art. 26)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 - **Art. 26 (IMPORTANTE) — <mark style="background:#fff88f">não são contribuintes</mark>**, ressalvado o art. 156-A, §1º, II, da CF: condomínio edilício; consórcio (Lei 6.404/76, art. 278); sociedade em conta de participação; **nanoempreendedor** (PF com receita bruta **inferior a 50% do limite do MEI**, R$ 40.500,00, que não aderiu ao MEI); **fundos de investimento**; produtor rural (art. 164); transportador autônomo de carga (art. 169); entidades de autogestão em saúde sem fins lucrativos; entidades fechadas de previdência complementar. O inciso X foi vetado. *(Resumo LC 214 Tít. I, p. 39)*
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**§1º — podem optar pelo regime regular:**</mark> as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o transportador autônomo de carga. *(Resumo LC 214 Tít. I, p. 39–40)*
@@ -1304,6 +1321,11 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **O padrão:** a pergunta lista cinco figuras que "parecem" não contribuintes e só uma pode optar. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (E) "consórcio de venda de veículos, com ou sem sorteio" e (B) "transportador autônomo de pessoas, na modalidade táxi ou aplicativo".
 > **Como resolver:** art. 26, §1º: condomínio edilício, consórcio (Lei 6.404, art. 278), SCP, nanoempreendedor, produtor rural e transportador autônomo de carga.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q37 (gab. D · preliminar)
+> **Trecho usado:** "Art. 26 (IMPORTANTE) — não são contribuintes, ressalvado o art. 156-A, §1º, II, da CF"
+> **Como cobrou:** rol — a certa é «(D) a entidade … de autogestão» em saúde; as erradas trocam os limites do nanoempreendedor (R$ 240 mil), do transportador (R$ 120 mil) e do produtor rural (R$ 7,2 milhões)
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q37]]
 
 
 
@@ -3714,7 +3736,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — contribuinte e responsáveis na lei baiana.
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde ele está ou de onde se domicilia quem transmite (LC 227/2026, PDF pp. 183-185):
 
@@ -3725,6 +3747,11 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 | **Móvel, títulos, créditos, direitos e bens incorpóreos**, causa mortis | Qualquer localização | Domicílio do de cujus, se domiciliado no Brasil; domicílio do sucessor, se o de cujus for domiciliado no exterior |
 | **Móvel etc.**, doação | Qualquer localização | Domicílio do doador, se domiciliado no Brasil; domicílio do donatário, se o doador for domiciliado no exterior |
 | **Móvel etc.**, causa mortis ou doação | Transmitente **e** recebedor domiciliados no exterior | Estado ou DF onde se localizarem os bens, no Brasil |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q39 (gab. D · preliminar)
+> **Trecho usado:** "Móvel etc., causa mortis ou doação Transmitente e recebedor domiciliados no exterior Estado ou DF onde se localizarem os bens, no Brasil"
+> **Como cobrou:** competência — doador e donatária no exterior; a certa é «(D) Afrodite compete ao Estado de Goiás»; (A), (B), (C) e (E) usam a garagem, a casa, o licenciamento e o último domicílio
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q39]]
 
 - **Imóvel em mais de um Estado (art. 158, § 1º):** o imposto é devido a cada ente segundo o **valor de mercado da área** situada em seu território.
 - **Excesso de meação ou quinhão (art. 159, § 1º):** devido aos Estados e ao DF conforme as regras do Livro, em **percentual proporcional ao valor de cada bem** no total do patrimônio partilhado, aplicado ao valor do excesso.

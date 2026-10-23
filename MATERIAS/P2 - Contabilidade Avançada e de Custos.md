@@ -81,7 +81,7 @@ Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahi
 ## - Contabilidade Básica;
 
 ### Estrutura conceitual, princípios e regimes (CPC 00);
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3855)
 
 ![](https://www.techconcursos.com.br/img/teoria/importante.png)
@@ -121,6 +121,16 @@ Além de investidores e credores, outros grupos também podem utilizar os relat�
 - analistas econômicos.
 
 Sem as **características qualitativas fundamentais**, a informação contábil perde sua <mark style="background:rgba(240, 200, 0, 0.2)">utilidade</mark>. As **características de melhoria complementam a qualidade da informação**, mas não substituem as fundamentais.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q67 (gab. D · preliminar)
+> **Trecho usado:** "Sem as características qualitativas fundamentais, a informação contábil perde sua utilidade. As características de melhoria complementam a qualidade da informação"
+> **Como cobrou:** rol — a certa é «(D) relevante e representar fidedignamente…, e sua utilidade pode ser aumentada se for comparável, verificável, tempestiva e compreensível»; as erradas trocam fundamental por melhoria
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
+
+> [!tip]- Lupa de prova: fundamentais × de melhoria
+> **O padrão:** a banca embaralha as seis características entre «fundamentais» e «de melhoria».
+> **A armadilha:** (A), (B), (C) e (E) põem compreensível, verificável ou tempestiva entre as fundamentais, ou a fidedignidade entre as de melhoria.
+> **Como resolver:** fundamentais: relevância e representação fidedigna; de melhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade (padrão de 2 provas absorvidas, não confirmado).
 
 -- 2.9 Informações financeiras têm **valor confirmatório se fornecem feedback sobre** <mark style="background:rgba(240, 200, 0, 0.2)">(confirmam ou alteram) avaliações anteriores.</mark>
 
@@ -722,7 +732,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 0] [peso:: 3] [prova:: 3] ✅ 2026-09-14
+- [x] status [dom:: 0] [peso:: 3] [prova:: 4] ✅ 2026-09-14
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -755,11 +765,12 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 | Erro imaterial **intencional** | Retrospectiva |
 | Erro imaterial **não intencional** | Sem aplicação (não corrige) |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q66 (gab. A · preliminar)
 > **Trecho usado:** "Mudança de estimativa contábil → Prospectiva"
 > **Q66 (SEFAZ-GO, 2026) — como cobrou:** cálculo — vida útil e valor residual redefinidos no fim de 2023; o efeito é prospectivo, e a certa é "(B) 2.130.000"
 > **Q64 (SEFAZ-CE (Gerais), 2026) — como cobrou:** cálculo — máquina de R$ 15.300.000, vida útil de 20 anos revista para 15 e residual de R$ 1.080.000; a certa é "(E) 12.780.000" (14.580.000 − 2 × 900.000)
-> **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]]
+> **Como cobrou:** cálculo — prensa de R$ 1,1 mi, vida útil revista para 4 anos (prospectiva) e venda por R$ 420.000; a certa é «(A) a perda de R$ 61.250,00 … no resultado do exercício»
+> **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]] · PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
 
 Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
 
@@ -1278,12 +1289,17 @@ V reavaliado = Valor justo − depreciações subsequentes − PRVR subsequentes
 | Queda, **com** AAP suficiente | `C Imobilizado 10 / D AAP (PL) 10` |
 | Queda **maior** que a AAP | `C Imobilizado 20 / D AAP 10 / D Despesa de Reavaliação 10` |
 
-O texto do CPC e provas antigas ainda falam em **"Reserva de Reavaliação"** — tratar como sinônimo de AAP. No Brasil a reavaliação de ativos próprios está [[#- Reserva de Reavaliação (Extinta)\|vedada desde a Lei 11.638/2007]]; o modelo acima é o do CPC, cobrado como teoria.
+<mark class="prova" style="background:rgba(0,170,170,0.28)">O texto do CPC e provas antigas ainda falam em **"Reserva de Reavaliação"** — tratar como sinônimo de AAP</mark>. No Brasil a reavaliação de ativos próprios está [[#- Reserva de Reavaliação (Extinta)\|vedada desde a Lei 11.638/2007]]; o modelo acima é o do CPC, cobrado como teoria.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q62 (gab. B · preliminar)
+> **Trecho usado:** "O texto do CPC e provas antigas ainda falam em Reserva de Reavaliação — tratar como sinônimo de AAP"
+> **Como cobrou:** troca de termo — a certa é «(B) pode ser mantido até sua efetiva realização ou deveria ter sido estornado até o final do exercício social em que a Lei nº 11.638/2007 entrou em vigor»; (E) fala em reclassificar para Ajustes de Avaliação Patrimonial
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q62]]
 
 Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;\|seção própria]]. Impairment: [[#- Redução ao Valor Recuperável (CPC 01);\|CPC 01]].
 
 ### - Intangível (CPC 04);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4715)
 
 **Art. 179.** _As contas serão classificadas do seguinte modo:_
@@ -1291,6 +1307,11 @@ _(...)_
 _**VI – no intangível:**_ _os direitos que tenham por objeto **bens incorpóreos** destinados à manutenção da companhia ou exercidos com essa finalidade,_ _**inclusive o fundo de comércio adquirido**__._
 
 **Amortização (item 97, CPC 04 R1)** — intangível com vida útil **definida** é amortizado de forma sistemática ao longo da vida útil estimada. A amortização começa quando o ativo está **disponível para uso**, isto é, no local e nas condições necessárias para funcionar do modo pretendido pela administração.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q64 (gab. A · preliminar)
+> **Trecho usado:** "Amortização (item 97, CPC 04 R1) — intangível com vida útil definida é amortizado de forma sistemática ao longo da vida útil estimada"
+> **Como cobrou:** literalidade — a certa é «(A) um ativo intangível com vida útil definida deve ser amortizado ao longo de sua vida útil estimada, iniciando-se a amortização quando o ativo estiver disponível para uso»
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q64]]
 
 ### - Depreciação, Amortização e Exaustão;
 - [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
@@ -2019,10 +2040,11 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">A única variável que muda entre as três é a **probabilidade**</mark>:
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q72 (gab. B · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q72 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q69 (gab. C · preliminar)
 > **Trecho usado:** "A única variável que muda entre as três é a probabilidade:"
 > **Como cobrou:** conceito — a certa é "(B) III e IV" (provisão se reconhece com perda provável; ativo contingente não se reconhece); a I manda reconhecer todo ativo contingente e a II, todo passivo contingente
-> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q72]]
+> **Como cobrou:** conceito — provável, mas sem estimativa confiável; a certa é «(C) não deve reconhecer uma provisão … mas deve divulgar … como passivo contingente»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q72]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q69]]
 
 | Probabilidade | Registro contábil | Notas explicativas |
 | --- | --- | --- |
@@ -3870,14 +3892,15 @@ Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 
 ### Margem de Contribuição
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 **MCu (Margem de Contribuição Unitária)** = <mark class="prova" style="background:rgba(0,170,170,0.28)">Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária</mark>
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q57 (gab. A · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q57 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q68 (gab. B · preliminar)
 > **Trecho usado:** "MCu (Margem de Contribuição Unitária) = Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária"
 > **Como cobrou:** cálculo — ponto de equilíbrio contábil = custos e despesas fixos / MCu: 576.000 / 64 = 9.000 (gab. A); na MCu saem também os impostos (15%) e a comissão (5%) do preço
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]]
+> **Como cobrou:** cálculo — margem de contribuição por hora-máquina (Delta 50; Sigma 90); a certa é «(B) priorizar a fabricação de GB-Sigma»
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q68]]
 
 ### Alavancagem Operacional (GAO)
 - [ ] status [dom:: 0] [peso:: 3]

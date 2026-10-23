@@ -56,7 +56,7 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 # Bloco A
 ## - Juros Simples e Compostos;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 6]
 
 **1. ANÁLISE DOS TÓPICOS**
 
@@ -128,6 +128,11 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 > **Q11 (SEFAZ-CE (Gerais), 2026) — como cobrou:** cálculo — capital a partir do montante em juros simples: "juros simples de 1,0% ao mês, que gerou um montante de R$ 11.842,00 após 24 meses"; a certa é "(A) 9.550,00" (11.842 ÷ 1,24)
 > **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q11: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q11]]
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q73 (gab. D · preliminar)
+> **Trecho usado:** "M=C.(1+i.n)"
+> **Como cobrou:** cálculo — juros simples e montante de R$ 11.250 a 9,6%; a certa é «(D) R$ 12.330,00»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q73]]
+
 ❗Veja a aplicação das fórmulas de juros simples na cobrança recente da FCC na **⚡Q**uestão** [#793932](https://www.tecconcursos.com.br/questoes/793932)**  
 
 **Obs:** Uma característica importante dos juros simples é que eles são calculados apenas sobre o valor principal, sem considerar os juros acumulados em períodos anteriores. Isso significa que a taxa de juros permanece constante ao longo do tempo.
@@ -158,12 +163,14 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 - M=C+JM=C+J
 - J=C.[(1+i)n−1]J=C.[(1+i)n−1]
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q19 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q12 (gab. C · preliminar) e IBAM 2025 · Mauá · Q14 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q19 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q12 (gab. C · preliminar) e IBAM 2025 · Mauá · Q14 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q71 e Q74 (gab. B e A · preliminar)
 > **Trecho usado:** "M=C.(1+i)n - Fórmula do montante no regime de capitalização composta"
 > **Q19 (SEFAZ-GO, 2026) — como cobrou:** cálculo — o montante composto de 1% ao mês em dois meses é 10.000 × 1,01² = 10.201, base da diferença para o simples (certa: "(B) R$ 199,00")
 > **Q12 (São Vicente, 2026) — como cobrou:** cálculo — "Um município aplicou R$ 150.000,00 em um fundo financeiro de curto prazo que remunera 1,2% ao mês, em regime de capitalização composta… por 10 meses… (considere (1,012)10 = 1,1267)". A certa é "(C) R$ 169.005,00" (150.000 × 1,1267).
 > **Q14 (Mauá, 2025) — como cobrou:** cálculo — "R$ 25.000,00 em um fundo que rende juros compostos à taxa de 1,6% ao ano, com capitalização anual… valor futuro desse investimento ao final [de 2 anos]". A certa é "(D) R$ 25.806,40" (25.000 × 1,016²).
-> **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q12: PDF p. 7 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q12]] · Q14: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q14]]
+> **Q71 (SEFAZ-MT, Específicos) — como cobrou:** cálculo — pagamento único no ano 3 a 10% ao ano (R$ 55.902); a certa é «(B) 55.500 ≤ P < 56.000»
+> **Q74 (SEFAZ-MT, Específicos) — como cobrou:** cálculo — 2º capital de R$ 25.000 a 6% ao semestre por 2 semestres; a certa é «(A) R$ 3.090,00»
+> **Lastro:** Q19: PDF p. 6 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q19]] · Q12: PDF p. 7 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q12]] · Q14: PDF p. 3 · [[IBAM 2025 - Mauá - AFTM#Q14]] · Q71: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q71]] · Q74: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q74]]
 
 Onde: 
 
@@ -196,16 +203,17 @@ Onde: 
 | 0<n<1                  | O montante simples é maior do que o montante composto. |
 | n>1                    | O montante simples é menor do que o montante composto. |
 ## - Descontos Simples e Compostos (racional e comercial);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
 
 **1.3 Descontos**
 
 **1 - <mark class="prova" style="background:rgba(0,170,170,0.28)">Desconto simples (comercial > racional )</mark>:** A FCC possui um histórico consideravelmente maior de descontos simples do que de descontos compostos. A maioria das questões cobra a aplicação das fórmulas (o que torna essencial saber todas elas), entretanto cuidado com alguns raciocínios peculiares para a aplicação dessas fórmulas.  
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q12 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q12 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q78 (gab. E · preliminar)
 > **Trecho usado:** "Desconto simples (comercial > racional )"
 > **Como cobrou:** cálculo — quitar R$ 5.000,00 (em 3 meses) e R$ 12.000,00 (em 6 meses) no mês 4, a 2% ao mês de juros simples; a certa é "(D) R$ 16.550,00 e R$ 16.850,00" (≈ 16.638)
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q12]]
+> **Como cobrou:** cálculo — D₂ − D₁ = R$ 90 (desconto comercial × racional simples); a certa é «(E) R$ 24.910,00»
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q12]] · PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q78]]
 
 **2 - Desconto composto (racional > comercial):** Mesma observação do tópico anterior, precisaremos das fórmulas para resolver a imensa maioria dos enunciados. 
 
@@ -315,8 +323,13 @@ Onde: 
 
 **6.2 FÓRMULAS**
 
-- N=A.(1+i)nN=A.(1+i)n
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">N=A.(1+i)nN=A.(1+i)n</mark>
 - D=A.[(1+i)n−1]D=A.[(1+i)n−1]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q79 (gab. D · preliminar)
+> **Trecho usado:** "N=A.(1+i)nN=A.(1+i)n"
+> **Como cobrou:** cálculo — desconto racional composto (N = R$ 60.500) × comercial composto; a certa é «(D) R$ 49.005,00»
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q79]]
 
 ❗Veja como a banca cobrou o cálculo do desconto racional composto na**⚡questão** **[#1240026](https://www.tecconcursos.com.br/questoes/1240026)** 
 
@@ -454,7 +467,7 @@ Onde, 
 ## - Convenção Linear e Exponencial;
 - [ ] status [dom:: 0] [peso:: 3]
 ## - Capitalização Contínua.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
 
 **4. CAPITALIZAÇÃO CONTÍNUA**
 
@@ -464,7 +477,12 @@ Onde, 
 
 **4.2 FÓRMULAS**
 
-- M=C.ei.nM=C.ei.n
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">M=C.ei.n</mark>M=C.ei.n
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q72 (gab. A · preliminar)
+> **Trecho usado:** "M=C.ei.n"
+> **Como cobrou:** conceito — taxa instantânea equivalente à efetiva de 10%; a certa é «(A) ln(1,10)»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q72]]
 
 **5. PERÍODO**
 
@@ -475,7 +493,7 @@ Onde, 
 Obs.: atentar para o comando da questão. Se nada for mencionado, considerar o ano como sendo comercial.
 # Bloco B
 ## - Inflação;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
 
 1. **INFLAÇÃO, TAXA REAL E TAXA APARENTE**
 
@@ -483,10 +501,11 @@ Obs.: atentar para o comando da questão. Se nada for mencionado, considerar o a
 
 - (1+A)=(1+R).(1+I)(1+A)=(1+R).(1+I)
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q11 (gab. A · preliminar)
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q11 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q75 (gab. C · preliminar)
 > **Trecho usado:** "(1+A)=(1+R).(1+I)"
 > **Como cobrou:** cálculo — "rendimento nominal anual de 12%, enquanto o índice de inflação do mesmo período foi de 6%". A certa é "(A) I, III e IV, apenas": a taxa real vem de Fisher, (1 + 0,12) / (1 + 0,06) − 1 ≈ 5,66%, e não da diferença simples (6%).
-> **Lastro:** PDF p. 6 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q11]]
+> **Como cobrou:** cálculo — taxa real de 12,5% e aparente de 19,25%; a certa é «(C) 6,00%»
+> **Lastro:** PDF p. 6 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q11]] · PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q75]]
 
 Onde: 
 
@@ -652,10 +671,11 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior.</mark> 
 - Os juros e as prestações formam progressões aritméticas decrescentes de razão (−i.A)(−i.A).
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q18 (gab. B · preliminar)
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q18 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q76 (gab. B · preliminar)
 > **Trecho usado:** "O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior."
 > **Como cobrou:** cálculo — "financiamento de R$ 120.000,00 para pagamento em 6 prestações mensais pelo Sistema de Amortização Constante (SAC), com taxa de juros de 2% ao mês incidente sobre o saldo devedor antes de cada amortização… qual será o valor da terceira prestação?". A certa é "(B) R$ 21.600,00": amortização de 20.000 (120.000 / 6) + juros de 2% sobre o saldo de 80.000 (1.600).
-> **Lastro:** PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q18]]
+> **Como cobrou:** cálculo — SAC, 60 prestações a 3% ao mês e 1ª prestação de R$ 5.600; a certa é «(B) R$ 5.060,00»
+> **Lastro:** PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q18]] · PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q76]]
 
 > [!tip]- Lupa de prova: SAC, prestação de um mês específico
 > **O padrão:** a questão pede uma prestação intermediária (a 3ª de 6), não a primeira; o SAC já tinha caído em São Vicente Q18 e volta em Guarulhos Q18 (o distrator de contar o período errado é padrão de 1 prova, não confirmado).
@@ -686,9 +706,14 @@ A⚡**questão [#881562](https://www.tecconcursos.com.br/questoes/881562)** ab
 **2.2 SISTEMA FRANCÊS**
 
 - Prestações constantes (mas a composição das prestações não é). 
-- As quotas de amortização são crescentes e formam uma P.G. de razão (1+i)(1+i).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">As quotas de amortização são crescentes e formam uma P.G. de razão (1+i</mark>)(1+i).
 - As quotas de juros são decrescentes .
 - Esse sistema corresponde à sequência de anuidades periódicas postecipadas. 
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q80 (gab. C · preliminar)
+> **Trecho usado:** "As quotas de amortização são crescentes e formam uma P.G. de razão (1+i)"
+> **Como cobrou:** cálculo — Price com 20 prestações a 2,5% ao mês; a certa é «(C) R$ 19.608,50»
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q80]]
 
 **2.3 FÓRMULAS**
 
@@ -858,7 +883,12 @@ Este investimento rendeu 20% num ano, ou seja, rentabilidade de 20% ao ano. É s
 Note que são duas taxas diferentes:
 
 - TMA: é a taxa que indica o mínimo que Alberto aceita ganhar para entrar num projeto. No nosso exemplo, foi 10% ao ano
-- TIR: é a taxa inerente a determinado projeto. No nosso exemplo, foi de 20% ao ano
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">TIR: é a taxa inerente a determinado projeto</mark>. No nosso exemplo, foi de 20% ao ano
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q77 (gab. E · preliminar)
+> **Trecho usado:** "TIR: é a taxa inerente a determinado projeto"
+> **Como cobrou:** cálculo — dois fluxos com a mesma TIR de 8%; a certa é «(E) 11.664,00»
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q77]]
 
 
 - Taxa de juros que anula o VPL do fluxo de caixa do investimento (VPL=0)

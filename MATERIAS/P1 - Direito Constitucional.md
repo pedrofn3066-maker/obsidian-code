@@ -1162,7 +1162,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > - [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]: a autonomia do art. 18, caput, é o que a intervenção limita temporariamente, e em Município de Estado quem intervém é o Estado.
 
 ### União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-23
+- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
 **Bens da União (art. 20)** *(p. 24–25)*
 - (I) os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; (V) recursos naturais da **plataforma continental e da zona econômica exclusiva**; (VI) **mar territorial**; (VII) **terrenos de marinha** e acrescidos; (VIII) **potenciais de energia hidráulica**; (IX) **recursos minerais, inclusive os do subsolo**; (X) cavidades naturais subterrâneas e sítios arqueológicos e pré-históricos; (XI) **terras tradicionalmente ocupadas pelos índios**.
@@ -1218,6 +1218,11 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
 >
 > § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q74 (gab. E · preliminar)
+> **Trecho usado:** "§ 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário"
+> **Como cobrou:** literalidade — a certa é «(E) suspensa somente nas disposições que conflitarem com as normas gerais estabelecidas pela União»; (D) fala em «competência legislativa plena, que se estabilizam como normas definitivas»
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q74]]
 
 > [!tip]- Lupa: arts. 21 × 22 × 23 × 24, qual é qual
 > **A ideia em uma frase:** dois eixos separam os quatro artigos: **fazer × legislar** e **só a União × vários entes**.
@@ -2949,9 +2954,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Duas modalidades:** ADPF **autônoma** (ataca diretamente o ato lesivo) e ADPF **incidental** (por equivalência — discute controvérsia constitucional relevante gerada em processos concretos, funcionando como uma "avocatória" que centraliza no STF uma questão que estaria pulverizada em múltiplos processos difusos).
 
 ### Efeitos das Decisões e Modulação Temporal
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-**Regra geral do controle concentrado (Lei 9.868/99 e 9.882/99):** efeito **erga omnes** (vale para todos, não só as partes) e **vinculante** — vincula os **demais órgãos do Judiciário** e a **Administração Pública direta e indireta**, em todas as esferas (federal, estadual, municipal). ⚠️ **Não vincula:** o **próprio STF** (que pode revisar seu entendimento, respeitada a segurança jurídica) nem o **Poder Legislativo** no exercício de sua função **típica** de legislar — do contrário, o Legislativo ficaria proibido para sempre de editar lei de conteúdo igual ao já declarado inconstitucional, o que "fossilizaria" a Constituição.
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">Regra geral do controle concentrado (Lei 9.868/99 e 9.882/99):** efeito **erga omnes** (vale para todos, não só as partes) e **vinculante</mark>** — vincula os **demais órgãos do Judiciário** e a **Administração Pública direta e indireta**, em todas as esferas (federal, estadual, municipal). ⚠️ **Não vincula:** o **próprio STF** (que pode revisar seu entendimento, respeitada a segurança jurídica) nem o **Poder Legislativo** no exercício de sua função **típica** de legislar — do contrário, o Legislativo ficaria proibido para sempre de editar lei de conteúdo igual ao já declarado inconstitucional, o que "fossilizaria" a Constituição.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q73 (gab. B · preliminar)
+> **Trecho usado:** "Regra geral do controle concentrado (Lei 9.868/99 e 9.882/99): efeito erga omnes (vale para todos, não só as partes) e vinculante"
+> **Como cobrou:** conceito — a certa é «(B) edição de súmula vinculante pelo Supremo Tribunal Federal»; (C) e (E) trocam o órgão que suspende a lei
+> **Lastro:** PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q73]]
 
 **Efeito temporal — regra e exceção:** regra é **ex tunc** (retroage — norma inconstitucional é nula desde o nascimento, nunca produziu efeito válido). **Modulação de efeitos** (art. 27, Lei 9.868/99): por **razões de segurança jurídica ou de excepcional interesse social**, o STF pode, por **maioria de 2/3** dos seus membros, restringir os efeitos da declaração ou decidir que ela só valerá a partir do **trânsito em julgado** (ex nunc) ou de outro momento que fixar (efeito **pro futuro**) — instrumento pensado para evitar que a retroatividade cause um caos maior do que a própria inconstitucionalidade (ex.: anular todos os atos de uma autarquia criada por lei depois declarada inconstitucional).
 
