@@ -56,7 +56,7 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 **Bloco A**
 
 ### - Lógica de Proposição e Lógica de Argumentação.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 4]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 4]
 
 **Proposição simples × composta: contar os verbos**
 
@@ -180,17 +180,17 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Bloco B**
 
 ### - Sequência de Números, Figuras, Letras;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 > [!tip]- Bizu do Guruja: sequências lógicas
 > Podem envolver letras, números e outros elementos. Segundo o bizu, **não existe regra específica**: as técnicas e os macetes vêm da resolução de questões. Muitas questões pedem conceitos de PA (ver o heading de PA e PG, abaixo). O bizu indica o vídeo do prof. Fellipe Loreira: https://www.youtube.com/watch?v=RM4Sv5jZ9B4
 > **Lastro:** bizu Guruja, atividade RLOG.3849.108815 (Bloco B) · `inbox/guruja-meta-20261020-1648.md`
 ### - Orientação no Plano/Espaço/Tempo;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Datas e Calendários;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Problemas diversos de lógica;
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
 > [!tip]- Bizu do Guruja: associações lógicas (correlação de elementos)
 > Não há forma específica de resolver, mas um passo a passo cobre a esmagadora maioria:
@@ -222,7 +222,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 > **Como cobrou:** verdades e mentiras — os dois maiores mentem e os outros três falam a verdade; a certa é «(D) Aldo e Elvis»
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q19]]
 ### - Progressão Aritmética e Progressão Geométrica.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
 > [!tip]- Bizu do Guruja: progressão aritmética (PA)
 > - **PA** é a sequência cujos termos diferem entre si por um valor constante, a **razão** `r` (diferença entre termos consecutivos, `a2 − a1`).
@@ -244,11 +244,11 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Bloco C**
 
 ### - Problemas Aritméticos;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Teoria dos Conjuntos;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
 Primeiro passo em toda questão: perguntar **a ordem importa?** (trocar a ordem gera outro resultado?) e **pode repetir?**. Os dois erros do caderno de 01/10 foram decidir isso errado.
 
@@ -290,19 +290,19 @@ Dois recursos que aparecem junto:
 
 Probabilidade com contagem: P = casos favoráveis / casos possíveis, e os dois se contam por combinação. Ver [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]].
 ### - Porcentagem;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Regra de 3;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Proporcionalidade.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 **Bloco D**
 
 ### - Equações e Sistemas Lineares;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Geometria Plana e Espacial;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Matrizes;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 ### - Plano Cartesiano.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]

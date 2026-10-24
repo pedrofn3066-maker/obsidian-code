@@ -19,6 +19,7 @@ tags:
 - **Documentação de auditoria (NBC TA 230): prazos de montagem e retenção (04/10/2026):** errei a #3930472 marcando que a montagem do arquivo final, depois do relatório, envolve novos procedimentos e conclusões. Regra do comentário do TEC: a montagem é processo administrativo, em prazo que geralmente não ultrapassa 60 dias do relatório; a retenção geralmente não é inferior a 5 anos; depois de montado o arquivo, nada se descarta. O heading `Documentação de Auditoria/Papéis de Trabalho` do cofre não tem esses prazos; vale passar por `/triar-inbox` ou `/absorver-pdf`.
 - **Conceitos em par trocados — caderno C07 AUD Ninja ISS/Santos (06/10/2026):** 3 dos 4 erros foram a banca trocando a definição de um conceito pela do vizinho: risco inerente × de controle × de detecção (#3604614: pus "medidas mitigadoras" no inerente), extensão × natureza do procedimento (#3736939: dei "finalidade e tipo" à extensão) e rastreamento × vouching (#3734564: marquei rastreamento onde era vouching). Regra de bolso: RI e RC são da entidade e RD é do auditor; **natureza** = tipo/finalidade e **extensão** = quantidade; **vouching** parte do registro e confere o documento (existência), **rastreamento** parte do documento e confere o registro (integridade). Só o último estava no cofre; o literal dos riscos (NBC TA 200 (R1), 13) e a definição de natureza × extensão ainda não estão. O 4º erro (#3195445) é a **NBC TA 530** (itens 9, 10, 11 e 14), de novo fora do cofre, já listada em 29/09.
 - **Caderno C08 AUD Ninja ISS/Santos (08/10/2026), 6 erros (5 de Auditoria e 1 de ECD):** (1) **procedimento analítico escolhido sozinho** em #3683744 (risco elevado pede testes de detalhes, NBC TA 330 item 21): é a **terceira vez** (29/09, 06/10 #3952163 e hoje), e o cofre já tinha a regra (linha 273). (2) **NBC TA 530 fora do cofre**, 3 dos 6 erros: fatores do tamanho da amostra (risco de amostragem, desvio esperado e tolerável; anomalia não entra, #3604822), distorção esperada alta × amostra maior (#3684034, A7 já no cofre) e o item 8, "mesma chance de seleção" (#3157523). Amostragem pesa 9,9% do VINTEUM e o heading está com a seção quase vazia. (3) **Nome técnico × nome comum:** "cruzamento de dados" no lugar de revisão analítica (#3736946). (4) **ECD, dispensadas (IN RFB 2.003/2021, art. 3º, § 1º):** marquei Itaipu (dispensada, inciso VI) em vez do sindicato (imune/isenta com receita acima de R$ 4,8 milhões, #2590871); o cofre já tinha o rol, e a ECD já tinha caído em 04/10. **Padrão de comportamento repetido:** em #3157523 excluí um item que era cópia literal da norma (item 8), o mesmo padrão de "listas de norma ao pé da letra".
+- **Risco de distorção relevante: componentes e níveis (NBC TA 200) — 2 erros no caderno C02 AUD Ninja (24/10/2026):** (1) #2235999 marquei "risco de controle" para o exemplo de obsolescência/estoque, que é risco **inerente** (A40; capital de giro e setor em declínio também), e (2) #397151 troquei o nível geral da demonstração por "controle interno" (os dois níveis são o **geral** e o da **afirmação**, A34). Reincidente: é o embaralhamento inerente × controle × detecção do caderno de 06/10 (#3604614). Gap de conteúdo; a nota de Auditoria (heading "2. RISCO DE AUDITORIA") não traz os exemplos do A40 nem o nível geral.
 - 
 
 ---
@@ -78,6 +79,76 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 24/10
+
+> [!calendar]- 📅 24/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Auditoria · FCC (AFTE SEFAZ PE, 2022, #2235999) — Fatores que elevam o risco inerente (NBC TA 200, A40)
+> > Um auditor sempre deve estar ciente de que o resultado de seu trabalho pode ser influenciado pelos riscos de auditoria. A avaliação dos riscos baseia-se em procedimentos de auditoria para a obtenção de informações necessárias para essa finalidade, e nas evidências obtidas ao longo de toda a auditoria, podendo envolver, por exemplo, classes de transações, saldos contábeis ou divulgações significativas que não de saldos contábeis. Nesse sentido, nos termos da NBC TA 200 (R1),
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">desenvolvimentos tecnológicos que tornaram obsoleto um produto específico, e, consequentemente, o estoque mais suscetível de distorção em relação à superavaliação, podem influenciar o risco de controle.</mark>
+> > (B) <mark style="background:#affad1">falta de capital de giro suficiente para a continuidade das operações pode influenciar o risco inerente.</mark>
+> > (C) o declínio de um setor caracterizado por um grande número de falências pode influenciar o risco de detecção.
+> > (D) afirmações e classes relacionadas a determinadas transações, saldos contábeis e divulgações podem influenciar o risco de governança.
+> > (E) circunstâncias externas que dão origem a riscos de negócios podem influenciar o risco de premissa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Falta de <mark style="background:#fff88f">capital de giro</mark> para a continuidade (e setor em declínio com muitas falências) são fatores da entidade e do seu ambiente que elevam o <span class="g-comp">risco inerente</span>.
+> > >
+> > > **(A)** o exemplo de produto obsoleto e estoque superavaliado também é de risco **inerente**, não de controle. **(C)** setor em declínio é risco inerente, não de detecção. **(D)** e **(E)** inventam o "risco de governança" e o "risco de premissa", que a norma não traz.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De quem é | Exemplos da NBC TA 200 (A40) |
+> > > | --- | --- | --- |
+> > > | **Inerente** | da entidade | cálculos complexos, estimativas incertas, obsolescência tecnológica, falta de capital de giro, setor em declínio |
+> > > | **De controle** | da entidade | falha do controle interno em prevenir ou detectar |
+> > > | **De detecção** | do auditor | procedimentos que não detectam a distorção |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca só o **nome** do risco e mantém o exemplo do A40: o mesmo exemplo (obsolescência) aparece ora em inerente, ora em controle. Inventa também "risco de governança" e "de premissa". Reincidência: é o mesmo embaralhamento inerente × controle × detecção do caderno de 06/10 (#3604614).
+> >
+> > > [!tip] 💡 Macete
+> > > Inerente = o que o negócio e o ambiente trazem de casa, **antes** de qualquer controle.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 200 (R1), A40 (via comentário do TEC)
+> > > O risco <span class="g-comp">inerente</span> é mais alto para algumas afirmações e classes relacionadas de transações, saldos contábeis e divulgações do que para outras. [...] Circunstâncias externas que dão origem a riscos de negócios também podem influenciar o risco inerente. Por exemplo, desenvolvimentos tecnológicos podem tornar obsoleto um produto específico, tornando assim o estoque mais suscetível de distorção em relação à superavaliação. [...] Fatores na entidade e no seu ambiente [...] podem incluir, por exemplo, falta de capital de giro suficiente para a continuidade das operações ou um setor em declínio caracterizado por um grande número de falências.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — a nota traz que o risco inerente é mais alto em cálculos complexos e que circunstâncias externas o influenciam (linhas 225 a 228), mas **não traz** os exemplos de capital de giro, setor em declínio nem obsolescência tecnológica. Não grifei (o ponto está em negrito, sem o exemplo).
+> > > **Fonte:** comentário do TEC (NBC TA 200 (R1), A40) · cofre `MATERIAS/P1 - Auditoria.md:225-228`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Auditoria · FCC (Auditor Fiscal, Pref. Teresina, 2016, #397151) — Níveis do risco de distorção relevante (NBC TA 200, A34)
+> > O risco de distorção relevante é o risco de que as demonstrações contábeis contenham distorção relevante antes da auditoria.
+> >
+> > Segundo a NBC TA 200, podem ocorrer no nível
+> >
+> > (A) <mark style="background:#affad1">geral da demonstração contábil e no nível da afirmação para classes de transações, saldos contábeis e divulgações.</mark>
+> > (B) de controle das normas e registros contábeis e no nível dos processos operacionais e administrativos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">da implementação e manutenção do controle interno e no nível da afirmação para classes de transações, saldos contábeis e divulgações.</mark>
+> > (D) de controle das normas e registros contábeis e no nível da afirmação para classes de transações, saldos contábeis e divulgações.
+> > (E) geral da demonstração contábil e no nível dos processos operacionais e administrativos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O risco de distorção relevante existe em <span class="g-num">dois</span> níveis: <mark style="background:#fff88f">o nível geral da demonstração contábil e o nível da afirmação</mark> para classes de transações, saldos contábeis e divulgações. No nível geral, o risco se relaciona de forma disseminada com as demonstrações como um todo.
+> > >
+> > > **(C)** põe "implementação e manutenção do controle interno" no lugar do nível geral: isso é responsabilidade da administração, não um nível do risco. **(B)**, **(D)** e **(E)** trazem "controle das normas e registros contábeis" e "processos operacionais e administrativos", que não são níveis da norma.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Substitui um dos dois níveis por algo que soa de auditoria (controle interno, processos). O gabarito é cópia literal do item A34, então basta saber os dois níveis. Os componentes (inerente + controle) são outra pergunta: não os misture com os níveis.
+> >
+> > > [!tip] 💡 Macete
+> > > Dois níveis: o **todo** (geral) e a **parte** (afirmação).
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 200 (R1), A34 (via comentário do TEC)
+> > > Os riscos de distorção relevante podem existir em <span class="g-num">dois</span> níveis: • no <span class="g-comp">nível geral da demonstração contábil</span>; e • no <span class="g-comp">nível da afirmação</span> para classes de transações, saldos contábeis e divulgações.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — a nota traz o nível da afirmação (linha 218, ligado aos procedimentos adicionais) e a composição inerente + controle (linha 215), mas **não traz o nível geral** da demonstração contábil. Já estava grifado o nível da afirmação.
+> > > **Fonte:** comentário do TEC (NBC TA 200 (R1), A34) · cofre `MATERIAS/P1 - Auditoria.md:215-218`
 
 ### 12/10
 

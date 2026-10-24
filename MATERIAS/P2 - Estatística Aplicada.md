@@ -117,20 +117,20 @@ Some com os 14 pontos de Estatística na Prova I: **29 pontos** para o mesmo cor
 
 
 ### Estatística descritiva aplicada a dados fiscais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Amostragem aplicada à seleção de contribuintes
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Estimação e intervalos de confiança
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Testes de hipóteses
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
 ### Correlação e regressão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Números-índice e séries temporais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 

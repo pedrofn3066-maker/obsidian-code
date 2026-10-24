@@ -66,7 +66,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 # Bloco A:  Teoria da Informação. Dados Abertos. Ciclo de Vida. Governança. Qualidade de Dados, DMBOK
 
 ## - 1 Teoria da Informação: entropia, redundância, ruído, comunicação e valor da informação.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ## - 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-12
@@ -96,7 +96,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 
 ## -  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-12
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-12
 
  **ILM (Information Lifecycle Management)**, ou **Gestão do Ciclo de Vida da Informação**, é um conjunto de políticas, processos e tecnologias usados para gerenciar as informações (dados) ao longo de todo o seu ciclo de vida – desde a criação até a destruição. O ILM busca garantir que os dados sejam armazenados, acessados e descartados de forma eficiente, segura e em conformidade com regulamentos e políticas organizacionais.
 
@@ -179,7 +179,7 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q76]]
 
 ##  4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-21
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-21
 
 **De acordo com o DAMA DMBOK, a governança de dados tem como objetivo central habilitar a organização a gerenciar seus dados como ativos valiosos, exigindo _accountability_ (responsabilização), controle e regras bem definidas, de forma alinhada aos objetivos do negócio.**
 Veja os erros das outras opções:
@@ -244,7 +244,7 @@ Erro que cometi: não percebi o reducionismo do enunciado.
 
 
 ## - 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 #### Dimensões de qualidade de dados
 
@@ -274,7 +274,7 @@ Item CORRETO: a qualidade de dados é tratada como <mark style="background:#fff8
 <mark style="background:#fff88f">Data profiling</mark> é o processo de criação de perfis de dados para descobrir, entender e classificar os dados, identificando suas características e avaliando a qualidade. Revela se os dados são completos ou exclusivos, detecta erros e padrões atípicos e determina a usabilidade. Com isso, a empresa obtém análises precisas, decisões mais eficazes e economia de recursos.
 
 ## - 6 DMBOK: áreas de conhecimento, governança, arquitetura de dados, metadados, qualidade, segurança e master data.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 As **áreas de conhecimento** descrevem o escopo e o contexto de conjuntos de atividades de gerenciamento de dados; nelas estão embutidos os objetivos e princípios fundamentais do gerenciamento de dados. Como os dados se movem horizontalmente nas organizações, as atividades das áreas **se cruzam entre si** e com outras funções organizacionais.
 
@@ -304,7 +304,7 @@ As **áreas de conhecimento** descrevem o escopo e o contexto de conjuntos de at
 **Redução -** Tenta reduzir o volume de dados sem provocar grandes alterações no resultado. Compressão de atributos e redução do número de dados.
 <mark style="background:rgba(240, 200, 0, 0.2)">Discretização</mark> – Faz parte do processo de redução, mas tem papel importante, especialmente com dados numéricos. <font color="#ff0000">Visa estabelecer valores discretos para variáveis contínuas.</font>
 ## Data Mining: fases do KDD (Knowledge Discovery in Databases)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 Processo de descoberta de conhecimento em bancos de dados (Navathe), em seis fases:
 
@@ -331,8 +331,35 @@ As quatro primeiras fases compõem o pré-processamento.
 > **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
 
 
+**Complementos do Estratégia** *(Estratégia, Mineração de Dados – Básico, p. 4-25, 79-84)*
+
+| Tipo de dado | Característica |
+| --- | --- |
+| **Estruturado** | campos fixos (tabela, planilha, banco); depende de um modelo de dados |
+| **Semiestruturado** | sem estrutura completa; usa marcadores (*tags*), mas sem rigidez |
+| **Não estruturado** | sem modelo de dados; difícil de indexar (imagens, vídeos, sons, textos livres) |
+
+O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pré-processamento → transformação → mineração de dados → interpretação/avaliação</mark>. A lista de seis fases acima (Navathe: seleção, limpeza, enriquecimento, transformação ou codificação, mineração, relatório e exibição) aparece no mesmo PDF. *(p. 83-84)*
+
+| Pré-processamento | Descrição |
+| --- | --- |
+| Valores ausentes | excluir registros ou imputar valores estimados |
+| Dados inconsistentes | corrigir tipo, formato ou domínio (datas inválidas, texto misturado a números) |
+| Anomalias (*outliers*) | analisar antes de remover: podem ser erro ou comportamento real raro |
+| Classes desbalanceadas | *oversampling*, *undersampling* ou ajuste de pesos |
+| Desidentificação | anonimização, pseudonimização e mascaramento (LGPD) |
+
+| Transformação | Descrição |
+| --- | --- |
+| Redução de dimensionalidade | menos atributos, preservando os relevantes |
+| Normalização numérica | escala comum (Min-Max, Z-Score) |
+| Discretização | atributos contínuos viram categorias ou faixas |
+| Agregação | soma, média, contagem; muda a granularidade |
+
+*(p. 81-82)*
+
 ## CRISP-DM: as seis fases
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 O **CRISP-DM** é um modelo de referência para projetos de mineração de dados. O ciclo é <mark style="background:#fff88f">iterativo</mark>: o resultado de uma fase pode exigir voltar às anteriores. O trabalho não se resume a escolher um algoritmo: envolve entender o problema, coletar e entender os dados, preparar, modelar, avaliar e implantar (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 1-2).
 
@@ -367,6 +394,31 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 > **Trecho usado:** "O passo a passo: (1) Qual é o objetivo do negócio? Business Understanding. (2) Que dados existem e com que qualidade? Data Understanding. (3) Como"
 > **Como cobrou:** conceito — a certa diz: "Business Understanding."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q74]]
+
+## Mineração de Texto (Text Mining)
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Mineração de texto** é a extração automática de informações, padrões ou conhecimento de grandes volumes de **texto não estruturado** (notícias, e-mails, redes sociais, documentos). Usa PLN, aprendizado de máquina e estatística para converter texto bruto em dados estruturados e permitir classificação de documentos, análise de sentimentos, extração de tópicos, resumo automático e reconhecimento de entidades. *(Estratégia, Mineração de Dados – Básico, p. 26-30, 85)*
+
+| Técnica | O que faz |
+| --- | --- |
+| **Tokenização** | divide o texto em unidades menores (*tokens*), como palavras |
+| **Remoção de stopwords** | elimina palavras muito frequentes e de baixo valor semântico (artigos, preposições, pronomes) |
+| **Stemming** | reduz a palavra ao **radical** por regras heurísticas (corta sufixos e prefixos), sem garantir forma linguística correta |
+| **Lematização** | converte a palavra à forma canônica (**lema**), considerando contexto e classe gramatical; resultado semanticamente mais correto |
+| **Lowercasing** | tudo em minúsculas |
+| Remoção de pontuação, caracteres especiais e números | reduz ruído e dimensionalidade |
+| Correção ortográfica | evita que grafias erradas virem termos distintos |
+
+*(p. 87)*
+
+> [!tip]- Lupa: stemming × lematização
+> **A ideia:** os dois reduzem variações de uma palavra a uma forma comum; o stemming corta, a lematização consulta a gramática.
+> **Passo a passo:** o stemming aplica regras de corte e pode gerar um radical que não é palavra; a lematização devolve a forma de dicionário, levando em conta a classe gramatical. Exemplo ilustrativo (sem lastro): "estudando", "estudou" e "estudos" viram algo como "estud" no stemming e "estudar" ou "estudo" na lematização.
+> **Erro clássico:** dizer que o stemming considera o contexto linguístico. É a lematização que considera.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: o PLN é a base técnica da mineração de texto.
 
 ## XML
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
@@ -424,7 +476,7 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
 
 
 ## Detecção de Anomalias: tipos e classificação
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-12
 
 Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não intencionais</mark> (desvio da norma por erro ou ruído na coleta — sensor defeituoso, erro humano) e <mark style="background:#fff88f">intencionais</mark> (desvio por ação ou evento real, ex.: pico de vendas em época festiva).
 
@@ -435,7 +487,7 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 
 ### Outliers: identificação e tratamento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Outliers** são observações com comportamento significativamente diferente do padrão predominante; podem representar **erro, evento raro ou informação legítima e relevante** (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 2).
 
@@ -486,7 +538,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
@@ -530,7 +582,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 | Algoritmo | Ideia |
 | --- | --- |
@@ -567,8 +619,21 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
 
+**Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
+
+- **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (*ensemble* de várias árvores para melhorar a classificação).
+- **Regressão (estimação)**: prevê **valores numéricos contínuos** (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
+
+| Aprendizado | Entrada | Saída | Exemplos |
+| --- | --- | --- | --- |
+| Supervisionado | dados rotulados | previsões ou classificações | spam, preço, diagnóstico |
+| Não supervisionado | dados não rotulados | padrões, clusters, regras | segmentação de clientes, cesta de mercado |
+| Por reforço | feedback e recompensas | ações que maximizam a recompensa | jogos, robôs, recomendação |
+
+*(p. 89)*
+
 ## Clusterização: K-Means, DBSCAN e SOM
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 | Algoritmo | Características |
 | --- | --- |
@@ -591,8 +656,65 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
 
+**Complementos do Estratégia: classificações e outros algoritmos** *(Estratégia, Mineração de Dados – Básico, p. 94-97; Algoritmos de Mineração de Dados, p. 5-34, 51-64)*
+
+| Classificação | Descrição |
+| --- | --- |
+| Determinístico × estocástico | o determinístico sempre gera o mesmo agrupamento com os mesmos dados e parâmetros; o estocástico pode variar com a condição inicial |
+| **Hierárquico** × **particional** | o hierárquico decompõe os dados em hierarquia (**aglomerativo**: cada objeto começa como grupo e os grupos se unem; **divisivo**: todos começam juntos e se separam); o particional cria **k** partições e realoca objetos iterativamente (k-médias, k-medoides) |
+| **Rígido** (*hard*) × **suave** (*soft/fuzzy*) | no rígido, cada ponto pertence a um único cluster; no suave, pertence a vários, com grau de pertinência |
+
+| Algoritmo | Características |
+| --- | --- |
+| **Agrupamento hierárquico** | resultado num **dendrograma**; <mark>não exige definir o número de clusters</mark>; depende da métrica de distância e do critério de ligação (simples = menor distância, completa = maior, média); custo alto em bases grandes; sensível a ruído |
+| **K-médias** | centroide = **média** dos pontos; exige **k** prévio; minimiza a soma das distâncias quadráticas; sensível à inicialização e a outliers; escalável |
+| **K-medoides** | o centro é um **ponto real** do conjunto (medoide); <mark>mais robusto a outliers</mark>; aceita várias métricas e dados não numéricos; custo maior que o k-médias |
+| **Fuzzy k-médias** | cada ponto pertence a vários clusters com graus diferentes |
+| **Árvore geradora mínima** (MST) | conecta todos os vértices com o menor custo, sem ciclos, com n−1 arestas; remover as arestas longas revela clusters; Kruskal e Prim |
+| **DBSCAN** | densidade, com os parâmetros **ε** (raio) e **MinPts**; pontos de núcleo, borda e ruído; não exige k; clusters de formato arbitrário; dificuldade com densidades muito diferentes |
+| **Misturas gaussianas** (GMM) | probabilístico: os dados vêm de várias normais (média, covariância, coeficiente); pertencimento **probabilístico**; treinamento por **Expectation-Maximization**; clusters elípticos; exige definir o número de componentes |
+
+*(Mineração, p. 94-97; Algoritmos, p. 51-64)*
+
+> [!tip]- Lupa: k-médias × k-medoides × DBSCAN × hierárquico
+> **A ideia:** cada algoritmo responde de um jeito a duas perguntas: "preciso dizer quantos grupos quero?" e "o que acontece com um ponto muito fora da curva?".
+> **Passo a passo:** k-médias e k-medoides exigem **k**; o hierárquico e o DBSCAN não. Diante de um outlier, a média do k-médias se desloca; o medoide, que é um ponto real, resiste; o DBSCAN marca o ponto como ruído. Se o enunciado fala em dendrograma, é hierárquico; em ε e MinPts, DBSCAN; em probabilidade de pertencer a cada grupo, GMM ou fuzzy.
+> **Erro clássico:** dizer que o k-médias é robusto a outliers ou que o DBSCAN exige definir o número de clusters.
+
+## Regras de Associação: Apriori e FP-Growth
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Regras de associação** identificam relações frequentes entre itens em grandes bases (ex.: análise de cesta de compras, "fraldas e cerveja"); é tarefa não supervisionada. A relevância das regras se avalia por **suporte** e **confiança**. *(Estratégia, Mineração de Dados – Básico, p. 98-100)*
+
+| Medida | Definição | Exemplo do PDF |
+| --- | --- | --- |
+| **Suporte** (prevalência) | frequência com que o conjunto de itens aparece nas transações: <mark>percentual de transações que contêm X e Y</mark> | 70% das compras contêm arroz e refrigerante |
+| **Confiança** (força) | frequência de Y ser comprado <mark>dado que X foi comprado</mark> | 70% de probabilidade de quem compra fraldas comprar cerveja |
+
+**Apriori**: gera os conjuntos de 1 item, mantém os que atingem o **suporte mínimo** e os combina iterativamente em conjuntos maiores, eliminando os infrequentes. Baseia-se no **princípio Apriori**: <mark>se um conjunto de itens não é frequente, nenhum superconjunto dele será</mark> (todo subconjunto de um conjunto frequente é frequente). Faz múltiplas varreduras da base e tem custo alto em bases densas. *(Algoritmos de Mineração de Dados, p. 35-46, 65-67)*
+
+| Critério | Apriori | FP-Growth |
+| --- | --- | --- |
+| Busca | em largura (nível a nível) | em profundidade |
+| Candidatos | gera explicitamente a cada nível | <mark>não gera candidatos</mark> |
+| Estrutura | listas de transações e candidatos | **FP-Tree** (árvore de padrões frequentes) |
+| Leituras da base | múltiplas (uma por nível) | normalmente **duas** |
+| Memória e eficiência | alto consumo; baixa eficiência em bases densas | estrutura compacta; adequado a bases grandes e densas |
+| Concursos | muito frequente | frequente, em geral em comparação com o Apriori |
+
+*(Algoritmos, p. 46-51, 69)*
+
+> [!tip]- Lupa: calcular suporte e confiança
+> **A ideia:** o suporte mede quão comum é o par; a confiança mede quão forte é a implicação "quem leva X leva Y".
+> **Passo a passo:** exemplo ilustrativo (sem lastro): 100 transações; 20 têm fralda; 10 têm fralda e cerveja. Suporte(fralda → cerveja) = 10/100 = 10%. Confiança(fralda → cerveja) = 10/20 = 50%, porque o denominador é só quem levou fralda. Para a regra inversa (cerveja → fralda), o suporte é o mesmo, mas a confiança muda: o denominador passa a ser quem levou cerveja.
+> **Erro clássico:** usar o total de transações como denominador da confiança, ou achar que o FP-Growth gera candidatos como o Apriori.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]]: associação é uma das tarefas da fase de mineração.
+> - [[ERRO P2 - Fluência de Dados CD]]: os erros de 07/10 (técnicas de mineração, árvore, bootstrap) são da mesma família de tarefas.
+
 ## Overfitting e underfitting
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 | Fenômeno | Comportamento | Treinamento | Dados novos |
 | --- | --- | --- | --- |
@@ -657,7 +779,7 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
 
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, para evitar estimativas excessivamente otimistas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 7).
 
@@ -689,7 +811,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
 
 ## Transfer learning
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Transfer learning** reutiliza o conhecimento de um modelo previamente treinado em uma **nova tarefa relacionada**. É comum partir de modelos pré-treinados em grandes bases e adaptá-los ao problema específico. A adaptação pode envolver **congelamento de parte das camadas**, **substituição das camadas finais** e **fine-tuning** de pesos selecionados (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 8).
 
@@ -762,7 +884,7 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 
 
 ## Índice de Jaccard (similaridade entre conjuntos)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O **Índice de Jaccard** mede a similaridade entre dois conjuntos: **J(A,B) = |A ∩ B| ÷ |A ∪ B|**, ou seja, <mark style="background:#fff88f">INTERSEÇÃO ÷ UNIÃO</mark>. Quanto **maior** o índice, maior a proporção de elementos compartilhados entre os conjuntos (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 8-9, em Processamento de Linguagem Natural).
 
@@ -782,7 +904,7 @@ Na classificação de variáveis em AED, os valores não numéricos são **quali
 ⚠️ **Discreta não é subtipo de qualitativa** — é classificação de variável **quantitativa** (valores inteiros e contáveis). O erro clássico de banca troca "nominal" por "discreta" dentro da árvore de variáveis qualitativas.
 
 ## - Integração de Sistemas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Integração de sistemas permite que aplicações distintas troquem dados e utilizem funcionalidades de maneira coordenada. Na administração tributária é fundamental porque as informações fiscais normalmente estão distribuídas entre diferentes sistemas internos, órgãos públicos e fontes externas.
 
@@ -813,7 +935,7 @@ Uma <mark style="background:#fff88f">API (Application Programming Interface)</ma
 | Foco no fluxo e na preparação dos dados. | Foco na interação entre sistemas. |
 
 ## - Inteligência Fiscal
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Inteligência fiscal** é o uso organizado de dados, técnicas analíticas e conhecimento especializado para produzir informação útil à gestão do risco tributário, à seleção de casos, à fiscalização e à promoção da conformidade.
 
@@ -851,7 +973,7 @@ DECISÃO / AÇÃO
 ⭐ Pense como um ciclo: coletar → integrar → analisar → identificar riscos → priorizar → agir → avaliar resultados.
 
 ## - Business Intelligence e Analytics
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **Business Intelligence (BI)** é o conjunto de tecnologias, processos e práticas que transforma dados brutos em informações organizadas e visualmente compreensíveis, para apoiar a tomada de decisão. Segundo Turban, a arquitetura de BI tem quatro componentes:
 
@@ -880,9 +1002,65 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 > **Como cobrou:** troca de termo — a errada E inverte os conceitos: "A informação corresponde ao registro bruto captado da realidade, ao passo que o dado é o produto de sua interpretação"; a A põe o conhecimento antes da informação. A certa (B) diz que o dado é registro bruto, e a informação resulta de significado e contexto.
 > **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q27]]
 
+**Tipos de análise** (apresentados no capítulo de BI do Estratégia) *(Estratégia, BI e DW, p. 11-19, 97)*
+
+| Análise | Pergunta | Técnicas típicas |
+| --- | --- | --- |
+| **Descritiva** | "O que aconteceu / está acontecendo?" | BI tradicional, gráficos de pizza e barras |
+| **Diagnóstica** | "Por que aconteceu?" | detalhamento, descoberta de dados, mineração, correlações; investigação de causa-raiz |
+| **Preditiva** | "O que vai acontecer?" | estatística, mineração e *machine learning*, probabilidades |
+| **Prescritiva** | "O que deve ser feito?" | simulação, redes neurais, mecanismos de recomendação, heurísticas |
+| **Exploratória** | padrões, tendências e relações ocultas; formular hipóteses | histogramas, *scatter plots* |
+| **Explanatória** | relações de causa e efeito entre variáveis | modelos estatísticos, como regressão |
+
+⚠️ O PDF lista as seis no capítulo de BI. Isso convive com a ressalva acima: no rigor, preditiva e prescritiva são de *analytics* avançado.
+
+**Do dado ao DW** *(p. 28-35, 100)*: fontes (CRM/ERP, sistemas legados, bancos de dados, dados web em XML/JSON, planilhas, dados externos) → **seleção** (o que trazer e sob quais critérios de negócio e privacidade) → **extração** (completa, incremental, CDC, em lote ou quase em tempo real) → **transformação** (limpeza, padronização, deduplicação, enriquecimento, conformidade de chaves) → **integração** (modelo comum: dimensões, códigos, calendários) → **carga** (no DW ou no ODS). A *staging area* é a zona técnica temporária durante a extração e a transformação.
+
+
+
+## - Sistemas de Suporte à Decisão (SSD)
+- [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia, "TI para SEFAZ-RS", aula 5 (Sistemas de Suporte à Decisão), atualizada em 22/10/2026. Incidência em prova: baixa a baixíssima.*
+
+**SSD** é o sistema de informação que auxilia gestores e analistas a decidir, sobretudo em situações complexas, **semiestruturadas ou não estruturadas**. Integra dados de várias fontes, modelos analíticos e ferramentas de interação (simulações, análises comparativas, consultas, visualizações). Tem foco analítico, diferente dos sistemas operacionais que registram transações. <mark>Apoia a decisão sem tirar do gestor o protagonismo</mark>. *(Estratégia, SSD, p. 4-8)*
+
+- **DW × BI × SSD**: o DW fornece os dados, o BI os transforma em conhecimento analítico e o SSD usa esse conhecimento para apoiar decisões. <mark>Um DW sozinho não é SSD</mark>: são precisos modelos analíticos ou de simulação e uma interface com o usuário. *(p. 7)*
+- **Tempo real × consolidado**: o tempo real privilegia velocidade e atualidade, mas os dados podem estar incompletos ou inconsistentes; os consolidados (integrados e validados, como no DW) dão mais consistência para decisões de longo prazo. *(p. 8-9)*
+
+| Decisão | Característica | Sistema de apoio | Exemplo |
+| --- | --- | --- | --- |
+| **Estruturada** | procedimentos definidos de antemão; rotineira e repetitiva | SIG e SPT (sistemas de processamento de transações) | reposição automática de estoque, folha de pagamento |
+| **Semiestruturada** | parte sistemática, parte julgamento humano | SSD | investimento em novos projetos, planejamento de RH |
+| **Não estruturada** | sem regras predefinidas; alta incerteza; intuição e experiência | SSD baseado em conhecimento e SIE (sistemas de informações executivas) | entrar em novo mercado, fusões e aquisições |
+
+*(p. 9-11)*
+
+| Classificação de Hättenschwiller (relação com o usuário) | |
+| --- | --- |
+| **Passivo** | repositório de informações e análises; <mark>não recomenda</mark> nada; a decisão fica toda com o usuário |
+| **Ativo** | recomenda ações específicas a partir de algoritmos e modelos |
+| **Cooperativo** | diálogo de mão dupla: adapta as recomendações ao feedback do usuário e aprende com decisões passadas |
+
+| Classificação de Daniel J. Power (modo de assistência) | Exemplo |
+| --- | --- |
+| **Orientado a modelos** (estatísticos, financeiros, de otimização, de simulação) | otimização da cadeia de suprimentos por programação linear |
+| **Orientado a comunicação** (colaboração de grupos) | videoconferência, brainstorming online |
+| **Orientado a dados** (grandes conjuntos históricos e atuais) | SIG geográfico para localizar nova loja |
+| **Orientado a conhecimento** (especialização do domínio) | diagnóstico médico |
+| **Orientado a documentos** (informação não estruturada) | localizar expertise em relatórios de projetos |
+
+*(p. 12-14)*
+
+**Arquitetura (subsistemas)** *(p. 15-17)*: gerenciamento de **dados** (base, catálogo, SGBD); de **modelos** (modelos matemáticos e estatísticos, simulação, otimização; aqui entra a **análise de sensibilidade**, que varia as entradas para ver o efeito nas saídas); de **conhecimento** (regras e conhecimento especializado); de **diálogo** (a interface com o usuário); e, às vezes, de **comunicação**. Não existe modelo único de SSD.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#- Business Intelligence e Analytics]]: o BI é a camada que transforma os dados do DW no conhecimento que o SSD usa.
+> - [[P2 - Fluência de Dados CD#- Data Warehouse e Data Mart]]: o DW é a base de dados consolidada, mas sozinho não é SSD.
 
 ## Indicadores de TI: KPI
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **KPI** (Key Performance Indicator) é um indicador-chave para acompanhar o desempenho em relação a **objetivos relevantes**. Deve estar associado a uma **finalidade clara** e permitir acompanhamento e tomada de decisão (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 9).
 
@@ -899,7 +1077,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">PRODUTIVIDADE → relação
 > - [[P2 - Fluência de Dados CD#- Inteligência Fiscal]] — indicadores fiscais.
 
 ## SLA, OLA e contrato de apoio
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 | Instrumento | Função |
 | --- | --- |
@@ -920,7 +1098,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → 
 > - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]] — a governança de TI, tema vizinho dos instrumentos de serviço.
 
 ## - Data Warehouse e Data Mart
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Definições formais** — palavras-chave mais cobradas em prova:
 
@@ -947,6 +1125,30 @@ Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → 
 > **O passo a passo:** no modelo **dependente** (Top-Down, Bill Inmon), o Data Mart nasce **depois** do EDW — puxa dados já integrados e limpos dele, o que dá mais governança mas exige que o EDW já exista. No modelo **independente** (Bottom-Up, Ralph Kimball), o Data Mart é construído **direto dos sistemas transacionais**, sem depender de um DW central — implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos). O modelo **híbrido** combina os dois: recebe dados do DW e de fontes operacionais.
 > 
 > **O erro clássico:** trocar a autoria (dizer que Kimball defende o Top-Down ou Inmon o Bottom-Up) ou afirmar que o modelo independente sempre é pior — ele só troca governança por velocidade de implantação.
+
+**Evolução dos repositórios** *(Estratégia, BI e DW, p. 105-106)*
+
+| Período | Repositório | Característica |
+| --- | --- | --- |
+| 1960-1980 | arquivos planos | sem padronização, metadados ou governança; redundância |
+| 1970-1990 | SGBD relacional | SQL e ACID; processamento transacional (OLTP) |
+| 1990-2005 | Data Warehouse | dados integrados, limpos e historizados, via ETL |
+| 1995-2005 | Data Marts | subconjuntos temáticos, em geral dimensionais |
+| 2000-2010 | ODS | integração quase em tempo real, pouca história |
+| 2010-2018 | Data Lake | dados brutos de todos os tipos; Hadoop/HDFS; *schema-on-read* |
+| 2018+ | Data Lakehouse | governança do DW com a flexibilidade do lake; tabelas ACID |
+| 2019+ | Data Mesh | descentralizado: domínios tratam dados como produtos |
+
+**Data mart híbrido** *(p. 110)*: além do dependente (Inmon) e do independente (Kimball), há o **híbrido**, que recebe dados tanto do DW quanto das fontes transacionais; é mais consistente que o independente, permite evolução gradual para um EDW e exige governança forte (risco de duplicidade).
+
+| Característica | Kimball (bottom-up, data marts) | Inmon (top-down, EDW) |
+| --- | --- | --- |
+| Foco | processos de negócio e áreas | assuntos corporativos |
+| Modelagem | <mark>dimensional (desnormalizada)</mark> | <mark>relacional corporativa (normalizada até a 3FN)</mark> |
+| Investimento inicial e entrega | menor, resultados mais rápidos | maior, mais lento, com visão integrada desde o início |
+| Consultas | principalmente nos data marts | no EDW ou em data marts dependentes |
+
+*(p. 112)*
 
 #### Data Lake
 
@@ -981,8 +1183,35 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 > **A armadilha:** "por conter dados já tratados e agregados, dispensa processos de governança" — troca "brutos" por "tratados e agregados".
 > **Como resolver:** Data Lake = schema-on-read, dados brutos; Data Warehouse = schema-on-write; sem governança, catalogação, controle de acesso e versionamento o Data Lake vira Data Swamp.
 
+#### Data Lakehouse e Data Mesh
+
+**Data Lakehouse**: arquitetura que combina Data Lake e Data Warehouse num só ambiente: armazena dados brutos a baixo custo e oferece consultas eficientes e governança. Benefícios: menos redundância (o dado não é copiado do lake para o DW), custo menor, governança e segurança de DW, SQL de alto desempenho mesmo sobre dados brutos, BI e IA/ML no mesmo lugar, flexibilidade de formatos (Parquet, JSON, CSV, Avro, imagens, logs). *(Estratégia, BI e DW, p. 83-88, 118)*
+
+| Característica | Data Warehouse | Data Lake | Data Lakehouse |
+| --- | --- | --- | --- |
+| Tipos de dados | estruturados | todos | todos |
+| Esquema | antes (*schema-on-write*) | na leitura (*schema-on-read*) | na leitura ou na escrita |
+| Transações ACID | sim | não | <mark>sim</mark> |
+| Governança | alta | baixa sem controle | alta |
+| Suporte a ML/IA | limitado | excelente | excelente |
+| Uso por BI | excelente | limitado | excelente |
+| Custo | alto | baixo | médio |
+
+*(p. 120)*
+
+**Data Mesh**: abordagem **descentralizada**: a responsabilidade pelo tratamento, qualidade e disponibilização dos dados fica com os **domínios de negócio**, que mantêm seus conjuntos como **produtos de dados** (*data products*), com padrões de acesso, qualidade e documentação. A governança é **federada**: diretrizes comuns com autonomia por domínio. *(p. 89-92, 121-122)*
+
+| | Data Warehouse | Data Mart | Data Lake | Data Mesh |
+| --- | --- | --- | --- | --- |
+| Arquitetura | centralizada e estruturada | subconjunto especializado do DW | centralizada, dados brutos | <mark>descentralizada por domínios</mark> |
+| Governança | centralizada e rígida | local, sob as diretrizes do DW | inicialmente flexível | federada |
+| Responsabilidade | TI central | equipe departamental | central ou em silos | equipes de domínio |
+| Uso ideal | relatórios corporativos e compliance | KPIs por setor | ciência de dados, ML | organizações com muitas áreas produtoras e consumidoras |
+
+*(p. 122-123)*
+
 ## - OLAP × OLTP
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 | Característica | OLTP (dados operacionais) | OLAP (dados informacionais) |
 | --- | --- | --- |
@@ -999,7 +1228,7 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 > O detalhamento dos tipos de armazenamento OLAP (MOLAP/ROLAP/HOLAP), das variações de acesso (DOLAP/WOLAP) e das operações sobre o cubo (slice, dice, pivot, drill down/up/across/through) está em [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP|P2 - Fluência de Dados BD]] — não repito aqui para não duplicar.
 
 ## - ETL (Extração, Transformação e Carga)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 O ETL é considerado uma das etapas mais críticas e demoradas de um projeto de Data Warehouse: estima-se que **70% a 80%** do esforço total do projeto esteja no ETL, e que cerca de **60%** do esforço do próprio ETL esteja só na **extração** — os dados vêm espalhados em sistemas, planilhas, APIs e bancos legados, cada um exigindo captura e conversão diferentes.
 
@@ -1023,7 +1252,7 @@ Depois da carga inicial (todo o histórico disponível), o mais comum é a **car
 > A distinção **ETL × API** (fluxo de dados × interface de comunicação entre sistemas) está em [[#- Integração de Sistemas|Integração de Sistemas]] (linha 459) — é outro corte, não confundir com ETL × ELT acima.
 
 ## - Ferramentas de BI e Visualização de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Ferramentas de mercado citadas como exemplo de BI: **Power BI**, **Tableau**, **Qlik Sense** e **Excel avançado**.
 
@@ -1034,7 +1263,7 @@ Ferramentas de mercado citadas como exemplo de BI: **Power BI**, **Tableau**, **
 > A dúvida #3116008, em `Erradas/ERRO P2 - Fluência de Dados CD.md` (heading Dúvidas respondidas), erra justamente ao confundir OLAP (componente técnico) com QlikView (ferramenta) — a pegadinha central deste heading. Ver também [[#- Business Intelligence e Analytics|Business Intelligence e Analytics]], que já cita as mesmas ferramentas.
 
 ## - Mapa de Fixação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 | Se a questão falar em... | Pense em... |
 | --- | --- |

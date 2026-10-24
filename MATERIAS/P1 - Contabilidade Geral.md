@@ -95,7 +95,7 @@ Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahi
 # Contabilidade Basica
 
 ## Escrituração, partidas dobradas, fatos contábeis
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Nível P1: reconhecer as formalidades da Lei 6.404 e não trocar **Razão** por **Diário**.
 
@@ -105,7 +105,7 @@ Nível P1: reconhecer as formalidades da Lei 6.404 e não trocar **Razão** por 
 
 
 ## Balancete de verificação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Nível P1: saber que é **auxiliar e não obrigatório**, e que provar partidas dobradas **não** prova escrituração correta.
 
@@ -115,7 +115,7 @@ Os três erros que o balancete **não** detecta — omissão de registro, erro d
 
 
 ## Balanço patrimonial e DRE
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líquido.
 
@@ -129,7 +129,7 @@ A DRE foi preenchida em 2026-09-10 — estrutura completa e o cálculo em cascat
 
 
 ## DFC, DMPL e DVA
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Nível P1: identificar em qual demonstração cada evento aparece, e as três atividades da DFC.
 
@@ -143,7 +143,7 @@ Nível P1: identificar em qual demonstração cada evento aparece, e as três at
 Relacionado e já escrito: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA]] — a diferença entre ORA e resultado é o que separa DRA de DRE.
 
 ### Qual demonstração responde a pergunta
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 A questão costuma descrever a pergunta e pedir a demonstração. Troca típica: DVA × DMPL em "distribuição do lucro", DRE × Balanço em "capacidade de pagar o curto prazo".
 
@@ -159,7 +159,7 @@ A questão costuma descrever a pergunta e pedir a demonstração. Troca típica:
 ⚠️ A palavra "distribuição" aparece em DVA e em DMPL. DVA distribui **valor adicionado** entre quem contribuiu para gerá-lo; DMPL mostra a **destinação do lucro** (reservas, dividendos, retido). Foi a troca do caderno C06 (30/09), que está em Erradas/ERRO CONTABILIDADE GERAL.
 
 ### DMPL
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: saber o que a DMPL mostra e **o que muda o saldo total do PL**.
 
@@ -205,7 +205,7 @@ ORA que a banca cita (todos vão para o PL, em Ajustes de Avaliação Patrimonia
 
 
 ## Ativo, passivo e patrimônio líquido
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 Nível P1: definição e classificação dos três elementos; circulante × não circulante pelo ciclo operacional.
 
@@ -257,7 +257,7 @@ Como cada coisa mexe no PL:
 
 
 ## Estoques e custo das mercadorias vendidas
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: montar o CMV e escolher entre custo e VRL.
 
@@ -268,7 +268,7 @@ Dica do guia para questão de resultado com mercadorias: **resolver por razonete
 
 
 ## Imobilizado, depreciação e intangível
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: classificar o bem no grupo certo e calcular depreciação linear. Os três tópicos estão escritos:
 
@@ -282,7 +282,7 @@ As trocas que a banca explora: terreno sem destinação vai para **Investimentos
 
 
 ## Provisões e reservas
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: separar **provisão** (passivo de prazo ou valor incertos) de **reserva** (conta do PL) — a troca é o erro clássico.
 
@@ -445,7 +445,7 @@ Exemplo: LL 120; PL 400; Ativo Total 1.000.
 
 
 ## Noções de contabilidade aplicada ao setor público (CASP) — cobertura preventiva
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Nível P1: a P1 cobra CASP em **noções**, junto com a Geral — daí o bloco `Cont. Geral e Pública`. A profundidade é [[P2 - CASP]], que tem checklist próprio de 12 tópicos.
 

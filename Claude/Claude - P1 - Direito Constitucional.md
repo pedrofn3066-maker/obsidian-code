@@ -8,6 +8,79 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/10
+
+> [!question]- 24/10/2026 · P1 - Direito Constitucional · Tema 624: Judiciário não ordena projeto de revisão geral (erro da /aula, lote 4)
+> **Pergunta:** erro do item 1 do lote 4 da /aula (marquei C, gabarito D).
+>
+> **Explicação do Tutor:**
+> No ==Tema 624== o STF disse que o Judiciário <span class="g-cond">não</span> manda o Executivo enviar o projeto de revisão geral anual **nem** escolhe o índice. As duas coisas são do Executivo. Não confunda com o MI, onde o STF costuma dar prazo e forma de exercício: nesse tema da revisão geral ele recuou.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pedido ao Judiciário | Pode? |
+> > | --- | --- |
+> > | ordenar o envio do projeto de revisão geral | **não** |
+> > | fixar o índice de correção | **não** |
+> > | revisar por MS | **não** (precisa de lei) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** não está no cofre (só o RE 905.357 na linha 1667) · [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]]
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] · 24/10 (treino) e 23/10 (PGE GO 2024, mesmo tema)
+> > **Fonte:** [portal do STF, Tema 624](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4650869&numeroProcesso=843112&classeProcesso=RE&numeroTema=624)
+
+> [!question]- 24/10/2026 · P1 - Direito Constitucional · Ressalva da reeleição na inelegibilidade reflexa (erro da /aula, lote 2)
+> **Pergunta:** erro do item 1 do lote 2 da /aula (marquei A, gabarito B).
+>
+> **Explicação do Tutor:**
+> A ==ressalva da reeleição== protege o **parente que já é titular** de mandato e disputa a reeleição: ele não é barrado pela inelegibilidade reflexa, mesmo casado com o chefe do Executivo do mesmo território. Não depende de o chefe do Executivo estar ou não disputando, nem de renúncia.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regra | Quem se beneficia | Cuidado |
+> > | --- | --- | --- |
+> > | Ressalva da reeleição (§ 7º) | parente que já é titular e disputa a reeleição | não é do chefe do Executivo |
+> > | Desincompatibilização (§ 6º) | chefe do Executivo que concorre a **outro** cargo | renúncia até 6 meses antes |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] (`MATERIAS/P1 - Direito Constitucional.md:1065`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] · 24/10 (treino) e 23/10 (SAD PE 2026)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`
+
+> [!question]- 24/10/2026 · P1 - Direito Constitucional · Inelegibilidade reflexa: quem e até que grau (erro da /aula, lote 1)
+> **Pergunta:** erro do item 1 do lote 1 da /aula (marquei B, gabarito C).
+>
+> **Explicação do Tutor:**
+> ==Inelegibilidade reflexa== é a trava para o parente do chefe do Executivo disputar **onde o titular manda**. São três coisas: **quem** (cônjuge e parentes consanguíneos ou afins até o <span class="g-num">2º grau</span>, ou por adoção), **onde** (<span class="g-comp">território de jurisdição do titular</span>) e **de quem** (Presidente, Governador, Prefeito ou quem os substituiu nos <span class="g-prazo">6 meses</span> antes do pleito). A ressalva: não vale para quem já é titular e disputa a <span class="g-cond">reeleição</span>.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Trava | Regra | Como a banca troca |
+> > | --- | --- | --- |
+> > | Quem | cônjuge e parentes até o 2º grau, consanguíneos ou afins | 3º grau; só cônjuge; só consanguíneos |
+> > | Onde | território do titular | todo o país |
+> > | Ressalva | titular candidato à reeleição não é atingido | tirar a ressalva |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] (`MATERIAS/P1 - Direito Constitucional.md:1065`) · grifado em vermelho "até 2º grau"
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] · 24/10 (treino) e 23/10 (SAD PE 2026)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`
+
+> [!question]- 24/10/2026 · P1 - Direito Constitucional · SV 18: divórcio no curso do mandato (erro da /aula, lote 1)
+> **Pergunta:** erro do item 2 do lote 1 da /aula (marquei A, gabarito E).
+>
+> **Explicação do Tutor:**
+> A ==SV 18== diz que a dissolução do vínculo conjugal <span class="g-cond">no curso do mandato</span> **não afasta** a inelegibilidade reflexa: o divórcio depois da posse do titular não libera o ex-cônjuge. Foi feita para barrar divórcio de fachada, mas o texto não pede prova de fraude. A **morte** do titular é o caso em que a súmula não vale.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Como o vínculo acaba | Inelegível? |
+> > | --- | --- |
+> > | segue casado | sim |
+> > | divórcio no curso do mandato | **sim** (SV 18) |
+> > | morte do titular | **não** (RE 758.461, via comentário do TEC) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] (`MATERIAS/P1 - Direito Constitucional.md:1059`) · grifado em vermelho "não afasta"
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] · 24/10 (treino) e 23/10 (SEFAZ PE 2022, item I)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1059` e `:1065`
+
 ### 14/10
 
 > [!question]- 14/10/2026 · P1 - Direito Constitucional · Isenção heterônoma em tratados internacionais (art. 151, III vs RE 543.943)

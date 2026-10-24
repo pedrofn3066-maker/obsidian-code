@@ -8,6 +8,58 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/10
+
+> [!question]- 24/10/2026 · Contabilidade de Custos · Gasto × desembolso (treino /aula)
+> **Pergunta:** O que é gasto e o que é desembolso na compra a prazo.
+>
+> **Explicação do Tutor:**
+> Gasto é <mark style="background:#fff88f">a aquisição</mark>, mesmo a prazo: na compra de 01/01 já há gasto. O pagamento de 01/02 é o <mark style="background:#fff88f">desembolso</mark>. Você marcou despesa em 01/01, mas despesa só nasce na venda.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Termo | Quando ocorre |
+> > | --- | --- |
+> > | **Gasto** | na aquisição (01/01), com ou sem pagamento |
+> > | **Desembolso** | no pagamento (01/02) |
+> > | **Despesa** | na venda do produto |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3761`) · grifado agora
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#💭 Dúvidas respondidas]] · gasto × despesa, 24/10
+
+> [!question]- 24/10/2026 · Contabilidade de Custos · Custo no uso, despesa na venda (treino /aula)
+> **Pergunta:** Em que momento a matéria-prima vira custo e em que momento vira despesa.
+>
+> **Explicação do Tutor:**
+> O bem muda de nome ao longo do caminho: <mark style="background:#fff88f">usou na fabricação = custo; vendeu o produto = despesa</mark>. Você marcou custo na venda: o nome "Custo dos Produtos Vendidos" confunde, mas ali o que se reconhece é despesa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Classificação |
+> > | --- | --- |
+> > | Matéria-prima no estoque | investimento |
+> > | Uso na fabricação | **custo** |
+> > | Venda do produto | **despesa** (CPV) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3786`) · grifado agora
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#💭 Dúvidas respondidas]] · CPV é despesa, 24/10
+
+> [!question]- 24/10/2026 · Contabilidade de Custos · Rateio dos indiretos proporcional aos diretos (treino /aula)
+> **Pergunta:** Como se ratearam os custos indiretos entre os produtos no custeio por absorção.
+>
+> **Explicação do Tutor:**
+> O rateio do exemplo é <mark style="background:#fff88f">proporcional aos custos diretos</mark>: cada produto recebe o percentual que ele tem nos diretos. X tem 60% dos diretos, então fica com 60% de R$ 20.000 = R$ 12.000. Você marcou R$ 10.000, que é a divisão em partes iguais.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | X (diretos 60.000) | Y (diretos 40.000) |
+> > | --- | --- | --- |
+> > | Partes iguais (errado) | 10.000 | 10.000 |
+> > | Proporcional aos diretos (certo) | **12.000** (60%) | **8.000** (40%) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4011`) · grifado agora
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#💭 Dúvidas respondidas]] · rateio igual × proporcional, 24/10
+
 ### 12/10
 
 > [!question]- 12/10/2026 · P2 - Contabilidade Avançada e de Custos · Demonstrações contábeis: o que cada uma mostra, quem é obrigado, Lei das S.A. × CPC 26

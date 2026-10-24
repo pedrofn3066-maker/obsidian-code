@@ -14,6 +14,10 @@ tags:
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Bloco Fiscalização/Controle Externo + Finanças Públicas (arts. 70 a 169, CF) — 3 dos 6 erros do caderno C03 (25/09/2026):** competências do TCU (apreciar × julgar contas do Presidente), competência dos Tribunais de Contas estaduais/municipais (por extensão do art. 75), e emenda parlamentar a projeto orçamentário (art. 63/166). Confirmado pelo próprio Pedro como gap de conteúdo, não é padrão comportamental — vale revisar o bloco inteiro (arts. 70-91 e 163-169), não só os pontos específicos errados.
 - **Competências federativas (arts. 20 a 24 e 30, CF) — 2 erros em 4 dias:** art. 22, XXX (06/10, dados pessoais) e art. 23, XI (09/10, IBAM Caruaru: concessões de recursos hídricos e minerais como competência **comum** do Município, marcando o plano diretor). É gap de conteúdo, não de comportamento: vale rever a lupa "arts. 21 × 22 × 23 × 24" do cofre e separar a lista **comum** da **privativa** do Município. No mesmo caderno (C06, 09/10) ainda errei o art. 39, § 3º (a jornada de 6h em turnos fica fora dos direitos estendidos ao servidor).
+- **Direitos políticos: reeleição e inelegibilidade reflexa (art. 14, §§ 5º a 7º) — 2 erros em 23/10 (caderno DCON Guruja):** SEFAZ PE 2022 (SV 18, morte do titular, Vice que sucede) e SAD PE 2026 (cônjuge de Prefeito × Governador; ressalva "candidato à reeleição"). Gap de conteúdo: refazer a tabela sucessão × substituição e o território do titular, e ligar o Tema 1.229 à tabela do Vice.
+- **Remédios constitucionais: quem legitima e até onde o juiz vai — 2 erros em 23/10:** ação popular (só cidadão; "1 ano" é de associação nos remédios **coletivos**; Súmula 365) e MI coletivo sobre revisão geral anual (Tema 624: declara a mora, não ordena o projeto nem fixa índice). Gap de conteúdo.
+- **Jurisprudência recente do STF cobrada pela FCC — 4 dos 11 erros de 23/10** (ADI 5.668, ARE 1.309.642/ADI 5.543, SV 56, Tema 624). O cofre já tinha parte (ADI 5.668, SV 56) e eu ainda errei: vale revisar o bloco "Jurisprudência" (20,3% do VINTEUM, domínio 0).
+- **Padrão de comportamento (23/10):** comando invertido ("VETA-SE" no TJ SC: marquei um direito em vez da vedação) e alternativa plausível que "já está contida no geral" (ADI 5.668). Antes de marcar, reler o verbo do comando e conferir o que o STF **de fato** decidiu.
 - 
 
 ---
@@ -76,6 +80,459 @@ _[...]_
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 24/10
+
+> [!calendar]- 📅 24/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 24/10 07:36 · Direito Constitucional · Treino de Jurisprudência de remédios constitucionais (estilo FCC, item ilustrativo, sem lastro de prova) — Tema 624: Judiciário não ordena projeto de revisão geral
+> > Segundo a tese fixada pelo STF sobre a revisão geral anual da remuneração dos servidores (art. 37, X), o Poder Judiciário
+> >
+> > (A) pode determinar ao Executivo o envio do projeto de lei e fixar o índice de correção.
+> > (B) pode fixar o índice de correção, mas não determinar o envio do projeto.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode determinar o envio do projeto de lei, mas não fixar o índice de correção.</mark>
+> > (D) <mark style="background:#affad1">não tem competência para determinar ao Executivo o envio do projeto de lei nem para fixar o índice de correção.</mark>
+> > (E) pode conceder a revisão diretamente, por mandado de segurança.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na revisão geral anual, o Judiciário <mark style="background:#fff88f">não pode nem <span class="g-cond">determinar o envio do projeto de lei</span> nem <span class="g-cond">fixar o índice</span></mark>. A decisão sobre enviar e sobre quanto é do Executivo (separação de Poderes).
+> > >
+> > > **(C)** é a metade certa: o Judiciário não fixa o índice, mas também não manda enviar o projeto. **(A)** e **(B)** dão o poder de fixar índice. **(E)** MS não supre a revisão por lei.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tese em duas metades (projeto + índice), e a alternativa C acerta uma e erra a outra. Quem vem do mandado de injunção pensa na posição concretista (o STF dá prazo e forma de exercício) e aplica ao caso. Aqui a tese nega as duas coisas.
+> >
+> > > [!quote]- 📜 Texto literal — tese do Tema 624 (portal do STF, lido em 24/10)
+> > > "O Poder Judiciário <span class="g-cond">não</span> possui competência para determinar ao Poder Executivo a apresentação de projeto de lei que vise a promover a revisão geral anual da remuneração dos servidores públicos, tampouco para fixar o respectivo índice de correção." (RE 843.112, Rel. Min. Luiz Fux, 2020)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] e [[P1 - Direito Constitucional#-Mandado de Injunção]] — o **Tema 624 não está na nota** (só o RE 905.357, outra questão, na linha 1667); por isso não grifei. Candidato a `/triar-inbox`.
+> > > **Fonte:** [portal do STF, Tema 624](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4650869&numeroProcesso=843112&classeProcesso=RE&numeroTema=624)
+>
+> > [!question]- 24/10 07:03 · Direito Constitucional · Treino de Inelegibilidades (estilo FCC, item ilustrativo, sem lastro de prova) — Ressalva da reeleição na inelegibilidade reflexa
+> > Clara é casada com o Prefeito Jonas e já exerce o mandato de Vereadora no mesmo Município. Ela pretende concorrer à **reeleição** como Vereadora. Nessa situação, Clara
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é inelegível, pois é cônjuge de Prefeito dentro do território dele.</mark>
+> > (B) <mark style="background:#affad1">é elegível, pois a inelegibilidade reflexa não alcança quem já é titular de mandato eletivo e candidato à reeleição.</mark>
+> > (C) é elegível apenas se Jonas renunciar até seis meses antes do pleito.
+> > (D) é inelegível, porque a ressalva da reeleição só vale para o titular do Executivo.
+> > (E) é elegível apenas se Jonas não for candidato.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A inelegibilidade reflexa tem uma saída: o parente que <mark style="background:#fff88f">já é titular de mandato eletivo e é candidato à reeleição</mark> não é atingido. Clara já é Vereadora e quer se reeleger, então fica elegível, mesmo casada com o Prefeito do mesmo Município.
+> > >
+> > > **(A)** esquece a ressalva e aplica só a regra-base. **(D)** inventa que a ressalva é do titular do Executivo; ela é do **parente** que já tem mandato. **(C)** confunde com a desincompatibilização (renúncia 6 meses antes, regra do § 6º). **(E)** a candidatura de Jonas não é condição.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe o casal no mesmo Município para você aplicar a regra-base sem ler a ressalva. É o mesmo erro da SAD PE (23/10): a ressalva da reeleição vale para quem **já tem** mandato e disputa a reeleição.
+> >
+> > > [!quote]- 📜 Texto literal — art. 14, § 7º, CF (PDF)
+> > > § 7º São inelegíveis, <span class="g-comp">no território de jurisdição do titular</span>, o cônjuge e os parentes consanguíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, <span class="g-cond">salvo se já titular de mandato eletivo e candidato à reeleição</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] — a nota traz a ressalva no § 7º (linha 1065); grifei em vermelho.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`
+>
+> > [!question]- 24/10 06:59 · Direito Constitucional · Treino de Inelegibilidades (estilo FCC, item ilustrativo, sem lastro de prova) — Inelegibilidade reflexa: quem e até que grau
+> > Sobre a inelegibilidade reflexa prevista na CF para o cônjuge e os parentes de chefes do Poder Executivo, é correto afirmar que
+> >
+> > (A) alcança somente o cônjuge, em todo o território nacional.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">alcança cônjuge e parentes até o terceiro grau, no território de jurisdição do titular.</mark>
+> > (C) <mark style="background:#affad1">alcança cônjuge e parentes consanguíneos ou afins até o segundo grau, no território de jurisdição do titular.</mark>
+> > (D) alcança cônjuge e parentes até o segundo grau, mesmo que o titular seja candidato à reeleição.
+> > (E) alcança somente os parentes consanguíneos, e não os afins.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A inelegibilidade reflexa impede que a família do chefe do Executivo fique com o poder em casa: vale para <mark style="background:#fff88f">cônjuge e parentes consanguíneos ou afins até o <span class="g-num">segundo grau</span> (ou por adoção)</mark>, só <span class="g-comp">no território de jurisdição do titular</span>.
+> > >
+> > > **(B)** troca o grau (terceiro no lugar de segundo). **(A)** limita ao cônjuge e estende ao país todo. **(D)** esquece a ressalva: não vale quando o titular disputa a **reeleição**. **(E)** tira os afins.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca mexe em um dado por alternativa: grau (2º × 3º), território (do titular × nacional) e a ressalva da reeleição. É o mesmo § 7º que você errou ontem no caderno da SAD PE, de ângulo diferente.
+> >
+> > > [!quote]- 📜 Texto literal — art. 14, § 7º, CF (PDF)
+> > > § 7º São inelegíveis, <span class="g-comp">no território de jurisdição do titular</span>, o cônjuge e os parentes consanguíneos ou afins, até o <span class="g-num">segundo grau</span> ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos <span class="g-prazo">seis meses</span> anteriores ao pleito, <span class="g-cond">salvo se já titular de mandato eletivo e candidato à reeleição</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] — a nota traz o § 7º (linha 1065); grifei em vermelho "até 2º grau".
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1065` · PDF `CF88_EC139_livro.atualizada.md:600`
+>
+> > [!question]- 24/10 06:59 · Direito Constitucional · Treino de Inelegibilidades (estilo FCC, item ilustrativo, sem lastro de prova) — SV 18: divórcio no curso do mandato não salva
+> > Rita se divorciou do Prefeito Caio no curso do mandato dele. Na eleição seguinte, Rita pretende ser candidata a Prefeita do mesmo Município, e Caio não disputa. Segundo a Súmula Vinculante 18 do STF, Rita
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é elegível, pois o divórcio extinguiu o vínculo conjugal.</mark>
+> > (B) é elegível, salvo prova de que o divórcio foi simulado.
+> > (C) é inelegível apenas se o divórcio ocorreu nos seis meses anteriores ao pleito.
+> > (D) é elegível, desde que Caio não seja candidato.
+> > (E) <mark style="background:#affad1">é inelegível, pois a dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Mudar o estado civil **depois** de o titular assumir não limpa a família: <mark style="background:#fff88f">a dissolução do vínculo conjugal <span class="g-cond">no curso do mandato</span> não afasta a inelegibilidade reflexa</mark>. A súmula nasceu para barrar o divórcio de fachada, mas o texto dela não pede prova de fraude.
+> > >
+> > > **(A)** é o raciocínio que a súmula derruba. **(B)** exige prova de simulação, que a súmula não exige. **(C)** inventa a janela de seis meses (ela é da substituição do titular). **(D)** a ressalva da reeleição é do **parente titular que disputa**, e Caio sequer entra aí.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação do vínculo | Inelegível? | Base |
+> > > | --- | --- | --- |
+> > > | Casados durante o mandato | Sim | art. 14, § 7º |
+> > > | Divórcio no curso do mandato | **Sim** | SV 18 |
+> > > | Morte do titular no curso do mandato | **Não** | RE 758.461 (Tema 678), via comentário do TEC |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quem lê "divorciou" pensa em vínculo extinto e conclui elegível. A banca joga com isso. Foi o que você deixou passar ontem no item I da SEFAZ PE 2022.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula Vinculante 18 (via comentário do TEC, sem fonte oficial lida)
+> > > A dissolução da sociedade ou do vínculo conjugal, <span class="g-cond">no curso do mandato</span>, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] — a SV 18 já está na nota (linhas 1059 e 1065); grifei em vermelho "não afasta".
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1059` e `:1065`
+
+### 23/10
+
+> [!calendar]- 📅 23/10/2026 (11 dúvidas · clique para expandir)
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Defensor PB, 2022, #1981491) — Mutação constitucional
+> > A mutação constitucional pressupõe que
+> >
+> > (A) deverá haver emenda constitucional ao texto.
+> > (B) há nova constituição vigente.
+> > (C) <mark style="background:#affad1">há nova interpretação sem alteração do texto.</mark>
+> > (D) o que antes era legal, passou a ser ilegal.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">houve alteração formal da Constituição, por qualquer meio de revisão.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">Mutação constitucional é mudança informal do significado da norma, sem alterar o texto</mark> (novo <span class="g-comp">costume constitucional</span> ou <span class="g-comp">via interpretativa</span>). É a interpretação evolutiva (Novelino).
+> > >
+> > > **(A)** emenda é o processo **formal** (art. 60) e muda a letra. **(B)** nova Constituição é obra do poder constituinte originário. **(D)** legal × ilegal não define mutação. **(E)** é o inverso: alteração formal é reforma (emenda/revisão), não mutação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Coloca o mecanismo **formal** (emenda, revisão) como se fosse mutação. Gilmar Mendes: a nova interpretação tem de encontrar apoio no texto e respeitar os princípios estruturantes, senão é só interpretação inconstitucional.
+> >
+> > > [!tip] 💡 Macete
+> > > Mutação muda o **sentido**, emenda muda a **letra**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Poder Constituinte;]] — a nota traz a mutação em "Interpretação" (linha 434), sem o exemplo do STF; **já estava no cofre**, o erro foi de confusão entre formal e informal.
+> > > **Fonte:** comentário do TEC (Novelino, Gilmar Mendes, Lenza) · cofre `MATERIAS/P1 - Direito Constitucional.md:434`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Analista de Suporte à Gestão, Pref. Jaboatão dos Guararapes, 2024, #3112290) — Dignidade da pessoa humana como fundamento (art. 1º, III)
+> > Ao apreciar a constitucionalidade da previsão legal relativa à separação obrigatória de bens nos casamentos e uniões estáveis com pessoa maior de setenta anos, o Supremo Tribunal Federal assentou que sua aplicação absoluta implica violação de determinado princípio, consagrado como norma constitucional, "em duas de suas vertentes: I. da autonomia individual, porque impede que pessoas capazes para praticar atos da vida civil façam suas escolhas existenciais livremente; e II. do valor intrínseco de toda pessoa, por tratar idosos como instrumento para a satisfação do interesse patrimonial dos herdeiros". A mesma norma constitucional havia sido invocada como razão de decidir pela Corte, ao concluir pela inconstitucionalidade de regulamento técnico que restringia a doação de sangue por homossexuais, com base no estabelecimento de grupos, e não de condutas de risco na ocasião; na ocasião, consignou que a aludida normal constitucional "busca proteger de forma integral o sujeito na qualidade de pessoa vivente em sua existência concreta", e que estaria sendo violada por afrontar a autonomia privada das pessoas, ao impedir "que elas exerçam plenamente suas escolhas de vida, com quem relacionar, com que frequência, ainda que de maneira sexualmente segura e saudável; e a sua autonomia pública, pois se veda a possibilidade de auxiliarem àqueles que necessitam, por qualquer razão, de transfusão de sangue".
+> >
+> > O princípio referido nos julgados em questão, consagrado como fundamento da República Federal do Brasil, é o da
+> >
+> > (A) <mark style="background:#affad1">dignidade da pessoa humana.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">igualdade.</mark>
+> > (C) prevalência dos direitos humanos.
+> > (D) promoção do bem de todas, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de descriminação.
+> > (E) cidadania.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O comando pede **fundamento** da República (<span class="g-comp">art. 1º, caput</span>). Os cinco são **SO CI DI VA PLU**: soberania, cidadania, <mark style="background:#fff88f">dignidade da pessoa humana</mark>, valores sociais do trabalho e da livre iniciativa, pluralismo político. Os julgados são o ARE 1.309.642 (separação de bens, com repercussão geral) e a ADI 5.543 (doação de sangue).
+> > >
+> > > **(B)** igualdade não é fundamento do art. 1º. **(C)** prevalência dos direitos humanos é princípio das relações internacionais (art. 4º, II). **(D)** é objetivo (art. 3º, IV). **(E)** cidadania é fundamento, mas é participação política/direitos, não a autonomia e o valor intrínseco da pessoa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Onde está | Natureza |
+> > > | --- | --- | --- |
+> > > | Dignidade da pessoa humana, cidadania | art. 1º, II e III | fundamento |
+> > > | Promoção do bem de todos, sem preconceitos | art. 3º, IV | objetivo |
+> > > | Prevalência dos direitos humanos | art. 4º, II | princípio das relações internacionais |
+> > > | Igualdade | art. 5º, caput | direito fundamental (não é fundamento do art. 1º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "fundamento" já elimina B, C e D (objetivo, princípio internacional e direito do art. 5º). Sem conhecer o julgado, ainda dá para tirar a E: cidadania é participação política e direitos, não a "autonomia" nem o "valor intrínseco" da pessoa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]] — o art. 1º e o mnemônico SO CI DI VA PLU já estão (linha 443 e tabela da linha 154). Os dois julgados (ARE 1.309.642 e ADI 5.543) **não estão no cofre**.
+> > > **Fonte:** comentário do TEC (cita STF, ARE 1309642/SP, Barroso, 01/02/2024; ADI 5543/DF, Fachin, 11/05/2020) · cofre `MATERIAS/P1 - Direito Constitucional.md:443`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Defensor Público BA, 2021, #1685040) — Acesso à justiça: três ondas renovatórias (Cappelletti e Garth)
+> > Considerando o aspecto plurissignificativo da expressão “acesso à justiça” e o estudo realizado pelo Projeto Florentino de Acesso à Justiça, publicado em 1979, com especial atenção às ondas renovatórias relatadas por Cappelletti e Garth, a preocupação com a facilitação e simplificação dos procedimentos dispostos aos jurisdicionados e também com a criação de vias alternativas de Justiça identificam
+> >
+> > (A) a primeira onda, garantindo o acesso à justiça ou outro modelo de efetivação de direitos, inclusive, pelas pessoas economicamente hipossuficientes.
+> > (B) a segunda onda, que propõe abordagem diferenciada, eficiente e alternativa do ponto de vista da efetivação do direito.
+> > (C) as segunda e terceira ondas, haja vista a identificação de objeto e finalidade, buscando-se abordagem diferenciada e acessível à resolução da situação concreta de determinado indivíduo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">as primeira e segunda ondas, haja vista a identificação de objeto e finalidade, buscando-se o acesso sem necessidade de enfrentar-se pagamento de custas judiciais, com a criação de juizados de pequenas causas.</mark>
+> > (E) <mark style="background:#affad1">a terceira onda, já que o simples acesso à Justiça não é suficiente à garantia dos direitos e, ainda, não se deve promover toda solução de conflito por meio do Poder Judiciário.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Simplificar procedimentos e criar **vias alternativas** (mediação, conciliação, autocomposição) é a <mark style="background:#fff88f">terceira onda</mark>: o simples acesso ao Judiciário não basta e nem todo conflito deve passar por ele.
+> > >
+> > > **(A)** descreve a primeira onda corretamente, mas não é o que o enunciado pede. **(B)** e **(C)** puxam a segunda onda (ações coletivas). **(D)** junta primeira e segunda e põe os juizados de pequenas causas como se fossem delas; segundo o comentário, os juizados especiais (art. 98, I, CF) são exemplo típico da terceira onda. A isenção de custas é só em **1º grau** (Lei 9.099/1995, art. 54).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Onda | Foco | Exemplo |
+> > > | --- | --- | --- |
+> > > | 1ª | assistência judiciária gratuita (hipossuficientes) | defensoria, justiça gratuita |
+> > > | 2ª | representação dos interesses difusos e coletivos | ações coletivas |
+> > > | 3ª | novo enfoque: procedimentos simples e meios alternativos | juizados, mediação, conciliação |
+> >
+> > > [!tip] 💡 Macete
+> > > 1ª = **pobre** (gratuidade), 2ª = **grupo** (coletivo), 3ª = **jeito** (alternativo e simples).
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não está no cofre (nenhuma ocorrência de Cappelletti/ondas renovatórias em `P1 - Direito Constitucional`); entrou pelo comentário do TEC. Tema de Defensoria, fora do foco fiscal; registrado só pelo gancho das três ondas.
+> > > **Fonte:** comentário do TEC (Cappelletti e Garth, *Acesso à justiça*, 1988; CF art. 98, I; Lei 9.099/1995, art. 54)
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Auditor Municipal de Controle Interno, CGM SP, 2025, #3365750) — ADI 5.668: discriminação por gênero e orientação sexual nas escolas
+> > Um determinado município convocou audiência pública para debater o plano de educação local, tendo como uma das diretrizes a superação das desigualdades educacionais, com ênfase na promoção da cidadania e na erradicação de todas as formas de discriminação. Uma pessoa presente à audiência, representando um grupo denominado "orgulho LGBTQIA+", propôs que se fizesse constar do referido plano a obrigação de as escolas municipais coibirem as discriminações por gênero, por identidade de gênero e por orientação sexual, de sorte a se coibir o bullying e as discriminações em geral de cunho machista (contra meninas cisgêneras e transgêneras) e homotransfóbicas (contra gays, lésbicas, bissexuais, travestis e transexuais), determinando-se, assim, o respeito às identidades das crianças e adolescentes LGBTI nas escolas públicas municipais. Em vista disso e à luz dos princípios da Constituição Federal, tal proposta
+> >
+> > (A) deverá ser contemplada em parte pela política pública educacional em relação às discriminações de cunho machista, já que a ordem constitucional brasileira reconhece direitos iguais entre homens e mulheres.
+> > (B) <mark style="background:#affad1">deverá ser contemplada pela política pública educacional, pois a realidade atual exige um reforço normativo que vá além das formulações genéricas de erradicação de todas as formas de discriminação e proteja especificamente a população LGBTI.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não deverá ser contemplada pela política pública educacional, uma vez que se encontra contida na diretriz geral que demanda a erradicação de todas as formas de discriminação, ainda que não expressamente.</mark>
+> > (D) não deverá ser contemplada pela política educacional, pois, apesar de figurar entre os objetivos da República Federativa do Brasil o combate às desigualdades, neles não se insere a construção social do gênero, noção que sequer existia quando da promulgação da Constituição.
+> > (E) não deverá ser contemplada pela política pública educacional, pois elementos culturais do povo brasileiro, especialmente de cunho religioso, exigem que se reconheça os gêneros masculino e feminino, sendo os demais objeto de construção teórica ideológica.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No julgamento da **ADI 5.668** (Fachin, Pleno, 01/07/2024) o STF entendeu que <mark style="background:#fff88f">é preciso explicitar que a erradicação de todas as formas de discriminação abrange gênero e orientação sexual</mark>: é dever do Estado agir positivamente, e as escolas <span class="g-comp">públicas e particulares</span> têm a obrigação de coibir essas discriminações (art. 3º, CF).
+> > >
+> > > **(A)** "em parte" erra: a proposta é acolhida **por inteiro**. **(C)** é a armadilha: o STF disse que a diretriz genérica **não basta**, a explicitação torna a norma mais protetiva. **(D)** gênero cabe nos objetivos do art. 3º. **(E)** religião e cultura não afastam o dever.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa C soa lógica ("já está contido no geral"), por isso atrai. A resposta do STF vai no sentido contrário: o genérico foi considerado insuficiente. Quando a FCC cobra decisão recente, vale o resultado do julgado, não o raciocínio plausível.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]] — a ADI 5.668 **já estava** no cofre (linha 3598), sem grifo; ver também a ADPF 462/SC (linha 3516).
+> > > **Fonte:** comentário do TEC (ADI 5668, Rel. Edson Fachin, DJe 21/08/2024) · cofre `MATERIAS/P1 - Direito Constitucional.md:3598`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Analista Judiciário, TRF 4ª Região, 2025, #3543793) — Extradição: brasileiro nato × naturalizado (art. 5º, LI)
+> > Bautista é brasileiro naturalizado; Juan é brasileiro naturalizado e Frederico é brasileiro nato. Todos têm mais de 35 anos de idade e comprovadamente se envolveram em tráfico ilícito de entorpecentes e drogas afins, na forma da lei. Sabendo-se que Bautista se naturalizou antes do referido envolvimento e Juan se naturalizou após o referido envolvimento, com base apenas nas informações fornecidas, será concedida extradição de
+> >
+> > (A) Bautista, pois se naturalizou antes do envolvimento em tráfico ilícito de entorpecentes e drogas afins, e também Juan, desde que sua naturalização tenha ocorrido até um ano após o referido envolvimento, sendo que Frederico não pode ser extraditado por ser brasileiro nato.
+> > (B) Bautista, além de Juan e de Frederico, pois podem ser extraditados, nesse caso, tanto brasileiros natos quanto naturalizados, independentemente de o comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins ter ocorrido antes ou depois da naturalização.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Juan, apenas, pois se naturalizou após o referido envolvimento em tráfico ilícito de entorpecentes e drogas afins, sendo que Frederico não pode ser extraditado por ser brasileiro nato.</mark>
+> > (D) Bautista, apenas, pois se naturalizou antes do referido envolvimento em tráfico ilícito de entorpecentes e drogas afins, sendo que Frederico não pode ser extraditado por ser brasileiro nato.
+> > (E) <mark style="background:#affad1">Bautista e também de Juan, independentemente do comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins ter ocorrido antes ou depois da naturalização, sendo que Frederico não pode ser extraditado por ser brasileiro nato.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > **Nato nunca** é extraditado. **Naturalizado** só em dois casos: <span class="g-cond">crime comum praticado antes da naturalização</span> ou <mark style="background:#fff88f">comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins</mark>, e no tráfico <span class="g-prazo">tanto faz se antes ou depois</span> da naturalização. Logo Bautista e Juan podem; Frederico não.
+> > >
+> > > **(C)** e **(D)** aplicam a regra do "antes" ao tráfico, que só vale para crime **comum**. **(A)** inventa prazo de um ano. **(B)** inclui o nato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Condição | Regra | Exceção |
+> > > | --- | --- | --- |
+> > > | Brasileiro **nato** | nunca é extraditado | não há |
+> > > | Naturalizado, **crime comum** | só se praticado **antes** da naturalização | — |
+> > > | Naturalizado, **tráfico** de entorpecentes | pode, **antes ou depois** | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transportar o "antes da naturalização" do crime comum para o tráfico. O enunciado fornece justamente o momento da naturalização de cada um para induzir isso.
+> >
+> > > [!tip] 💡 Macete
+> > > Crime **comum** tem relógio (só antes); **tráfico** não tem relógio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, LI, CF
+> > > LI – nenhum brasileiro será extraditado, <mark style="background:#fff88f">salvo o naturalizado</mark>, em caso de <span class="g-cond">crime comum, praticado antes da naturalização</span>, ou de <span class="g-cond">comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins</span>, na forma da lei;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)]] e o art. 5º, LI e LII, no heading dos direitos individuais (linha 725) — **já estava grifado** (crime comum "antes da naturalização" e tráfico).
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Direito Constitucional.md:725`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Analista Judiciário, TRF 4ª Região, 2025, #3543789) — Ação popular: legitimidade, custas e sucumbência
+> > Para responder à questão abaixo, considere a Constituição Federal de 1988.
+> >
+> > Firmino é Vereador em exercício em determinado Município localizado na Região Sul do País e, inconformado com a notícia de que o Prefeito da cidade havia praticado ato lesivo ao meio ambiente, Firmino, de boa-fé, buscou uma conhecida associação. denominada "Associação Natureza Viva - ANV", para que ela tomasse as medidas judiciais cabíveis para anular referido ato. Firmino, então, lá foi informado que, para tal fim, seria possível propor ação popular. Com base apenas nas informações fornecidas, nessa situação, poderá propor referida ação
+> >
+> > (A) Firmino e também a "Associação Natureza Viva - ANV", que ficarão isentos de custas judiciais e do ônus da sucumbência.
+> > (B) apenas Firmino, que ficará isento do ônus da sucumbência, mas deverá arcar com as custas judiciais, não possuindo legitimidade para propô-la a Associação referida.
+> > (C) <mark style="background:#affad1">apenas Firmino, que ficará isento de custas judiciais e do ônus da sucumbência, não possuindo legitimidade para propô-la a Associação referida.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">apenas a "Associação Natureza Viva - ANV", desde que tenha pelo menos um ano de funcionamento, que ficará isenta de custas judiciais e do ônus da sucumbência.</mark>
+> > (E) apenas a "Associação Natureza Viva - ANV', Independentemente do seu tempo de funcionamento, que deverá arcar com as custas judiciais e com o ónus da sucumbência.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A legitimidade é <mark style="background:#fff88f">exclusiva do cidadão</mark> (nato ou naturalizado com capacidade eleitoral ativa; prova: título de eleitor, Lei 4.717/1965, art. 3º). <span class="g-comp">Pessoa jurídica não tem legitimidade</span> (Súmula 365/STF), pouco importa o tempo de funcionamento. O autor de boa-fé fica <span class="g-cond">isento de custas e de sucumbência, salvo comprovada má-fé</span> (art. 5º, LXXIII).
+> > >
+> > > **(D)** traz o "um ano de funcionamento", que é requisito de **associação** no mandado de segurança coletivo (art. 5º, LXX, b) e no mandado de injunção coletivo, não na ação popular. **(A)**, **(E)**: dão legitimidade à associação. **(B)**: cobra custas, mas o autor de boa-fé não paga.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Importar para a ação popular o requisito de **1 ano** da associação (remédios coletivos). Também joga "vereador" para distrair: ser vereador não muda nada, basta ser cidadão.
+> >
+> > > [!tip] 💡 Macete
+> > > Ação **popular** = **pessoa** (cidadão). Associação com 1 ano só nos remédios **coletivos**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, LXXIII, CF
+> > > LXXIII – <span class="g-comp">qualquer cidadão</span> é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, <mark style="background:#fff88f">ao meio ambiente</mark> e ao patrimônio histórico e cultural, ficando o autor, <span class="g-cond">salvo comprovada má-fé</span>, isento de custas judiciais e do ônus da sucumbência;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#-Ação Popular]] — a nota traz cidadão, objeto, isenção e a lista de legitimados passivos (linhas 912 a 919), e a **Súmula 365/STF** (pessoa jurídica não propõe) está no heading de jurisprudência: [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] (linhas 3642 e 3660), fora deste tópico. Grifado agora o art. 5º, LXXIII no texto literal.
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Direito Constitucional.md:918` · cofre `:3642` (Súmula 365/STF)
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Assistente Social, TJ SC, 2021, #1817896) — Direitos coletivos dos trabalhadores: unicidade sindical (art. 8º)
+> > De acordo com a Constituição Federal de 1988, “todos são iguais perante a lei [...]”. No segundo capítulo da Constituição estão dispostos os direitos sociais que versam pela garantia de proteção e garantias dadas pelo estado de direito. Nesse sentido, VETA-SE:
+> >
+> > (A) Voto do trabalhador filiado aposentado e votação nas organizações sindicais nas três esferas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Fixação, em assembleia, da contribuição a ser descontada em folha para o custeio do sistema confederativo sindical.</mark>
+> > (C) Participação dos sindicatos nas negociações coletivas de trabalho nas três esferas de governo.
+> > (D) <mark style="background:#affad1">Criação de mais de uma organização sindical em qualquer grau de representatividade.</mark>
+> > (E) Criação de mais de uma associação sindical em qualquer categoria profissional ou econômica.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O comando é de **vedação** ("veta-se"). A CF veda <mark style="background:#fff88f">mais de uma organização sindical, em qualquer grau, da mesma categoria na mesma base territorial</mark>, que não pode ser inferior a um Município (art. 8º, II): é a **unicidade sindical**. As demais alternativas são direitos assegurados.
+> > >
+> > > **(B)** é o art. 8º, IV (a assembleia geral fixa a contribuição descontada em folha). **(A)** é o art. 8º, VII. **(C)** é o art. 8º, VI. **(E)** a vedação só vale para a **mesma base territorial**, então "em qualquer categoria" não é vedado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Verbo invertido no comando: "VETA-SE" pede o que a CF **proíbe**, e quatro alternativas descrevem direitos. Marquei B, que descreve um direito (art. 8º, IV): como afirmação está certa, mas não era o que o comando pediu.
+> >
+> > > [!quote]- 📜 Texto literal — art. 8º, II, IV, VI e VII, CF
+> > > II – é vedada a criação de <span class="g-num">mais de uma</span> organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, <span class="g-comp">na mesma base territorial</span>, que será definida pelos trabalhadores ou empregadores interessados, <span class="g-cond">não podendo ser inferior à área de um Município</span>;
+> > > IV – a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei;
+> > > VI – é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho;
+> > > VII – o aposentado filiado tem direito a votar e ser votado nas organizações sindicais;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Direitos Coletivos dos Trabalhadores (arts. 8º a 11 da CF/1988)]] — a unicidade está resumida (linha 943), sem o texto literal dos incisos e sem a **base territorial mínima de um Município**. Não grifei: o trecho é resumo, não texto literal. Ver também SV 40 (contribuição confederativa só dos filiados) na linha 3553.
+> > > **Fonte:** comentário do TEC (cita Convenção 87 da OIT, não ratificada pelo Brasil por causa da unicidade) · cofre `MATERIAS/P1 - Direito Constitucional.md:943`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Gestor Governamental, SAD PE, 2026, #3822941) — Reeleição e inelegibilidade reflexa (art. 14, §§ 5º e 7º)
+> > Manuela está em seu primeiro mandato de Prefeita no Município em que reside com seu marido, Gustavo, e deseja se candidatar à reeleição nas eleições de 2028. Gustavo, por sua vez, quer entrar para o mundo da política e concorrer, nas próximas eleições de 2026, ao cargo de Governador do seu Estado, que abrange o Município onde reside. Considerando apenas as informações fornecidas, nessa situação, Manuela será
+> >
+> > (A) inelegível para o cargo que deseja ser reeleita, tenha o seu marido sido ou não eleito Governador do Estado em 2026, e Gustavo será inelegível se Manuela não se afastar do cargo 6 meses antes do pleito de 2026.
+> > (B) <mark style="background:#affad1">elegível para o cargo que deseja ser reeleita, ainda que seu marido seja eleito Governador do Estado em 2026, e Gustavo também será elegível para o cargo que pretende, mesmo estando Manuela no exercício de seu mandato como Prefeita em 2026.</mark>
+> > (C) inelegível para o cargo que deseja ser reeleita, tenha o seu marido sido ou não eleito Governador do Estado em 2026, e Gustavo será inelegível se Manuela não renunciar ao seu mandato até 4 meses antes do pleito de 2026.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">inelegível para o cargo que deseja ser reeleita no caso de Gustavo ser eleito Governador do Estado em 2026.</mark>
+> > (E) elegível para o cargo que deseja ser reeleita, e Gustavo será inelegível para o cargo que pretende.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O cônjuge de Prefeito é inelegível <span class="g-comp">no território de jurisdição do titular</span>. Gustavo concorre a **Governador**: a circunscrição dessa eleição é o Estado, e a reflexa de Prefeito fica restrita ao território do Município dele (leitura do comentário do TEC), então o § 7º não o alcança. E a Manuela, titular em **primeiro mandato**, pode se reeleger para <span class="g-num">um único</span> período subsequente (§ 5º); o § 7º ainda ressalva o <mark style="background:#fff88f">"titular de mandato eletivo e candidato à reeleição"</mark>, de modo que a eleição do marido a Governador não a impede.
+> > >
+> > > **(D)** ignora essa ressalva. **(A)**, **(C)** inventam desincompatibilização de 6 meses ou 4 meses; reeleição para o mesmo cargo dispensa afastamento. **(E)** faz Gustavo inelegível, mas o território é do Município.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mistura três regras: reeleição (§ 5º), desincompatibilização (§ 6º, só para **outro** cargo) e reflexa (§ 7º, só no território do titular e com a ressalva do candidato à reeleição). A banca põe o marido num cargo de nível acima (Governador) para parecer que o § 7º o atinge, e põe prazos de 6 e 4 meses para simular desincompatibilização.
+> >
+> > > [!quote]- 📜 Texto literal — art. 14, §§ 5º e 7º, CF
+> > > § 5º O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para <span class="g-num">um único</span> período subsequente.
+> > > § 7º São inelegíveis, <span class="g-comp">no território de jurisdição do titular</span>, o cônjuge e os parentes consanguíneos ou afins, até o <span class="g-num">segundo grau</span> ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos <span class="g-prazo">seis meses</span> anteriores ao pleito, <span class="g-cond">salvo se já titular de mandato eletivo e candidato à reeleição</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] — § 5º e § 7º estão na nota (linhas 1017 e 1065), a reflexa já grifada. A nota traz o território de jurisdição do titular, mas não o exemplo "Prefeito (Município) × cônjuge a Governador (Estado)". Ponto cego recorrente (ver Mapeamento).
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P1 - Direito Constitucional.md:1065`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Procurador do Estado, PGE GO, 2021, #1768924) — Reclamação por contrariedade à Súmula Vinculante 56
+> > Tendo obtido judicialmente o direito à progressão do regime de cumprimento de pena a que está submetido, de fechado para semiaberto, pelo preenchimento das condições para tanto, determinado condenado requer a transferência para estabelecimento penal diverso daquele em que se encontra recluso, dado inexistirem no local condições para cumprimento do regime menos gravoso. No entanto, em função das restrições sanitárias impostas pela pandemia, tais como determinadas pela autoridade governamental competente, o órgão de administração penitenciária do Estado informa ao juízo de execução penal que não haveria vagas disponíveis em estabelecimento penal adequado para o cumprimento do regime semiaberto, restando por motivo de força maior impossibilitada a transferência. Diante das informações prestadas, o juízo da execução penal determina que o apenado permaneça no estabelecimento ao qual foi recolhido, enquanto não houver vagas para local de custódia diverso, em que pese a incompatibilidade das condições do local com o regime de cumprimento de pena mais benéfico a que faz jus. Diante da negativa, o condenado pretende ajuizar reclamação perante o Supremo Tribunal Federal (STF) para fazer valer seu direito.
+> >
+> > Nessa hipótese, à luz da disciplina normativa pertinente e da jurisprudência do STF, a reclamação é
+> >
+> > (A) incabível, uma vez que há, em sede de decisão judicial, reconhecimento do direito a um regime prisional menos gravoso do que aquele a que atualmente está submetido o apenado, não havendo, portanto, contrariedade à súmula vinculante do STF sobre a matéria.
+> > (B) incabível, por não se prestar a reclamação constitucional ao reexame de provas ou à dilação probatória, necessárias, no caso, para que se proceda à cassação da decisão reclamada, determinando que outra seja proferida em seu lugar.
+> > (C) <mark style="background:#affad1">cabível, uma vez que a decisão do juízo de execução penal violou o quanto estabelecido em súmula vinculante do STF sobre a matéria, devendo ser adotadas a esse propósito as medidas alternativas preconizadas por aquela Corte.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">inadmissível, por não terem sido esgotadas previamente as instâncias ordinárias, condição necessária para que se possa instar o STF a garantir a observância da súmula vinculante editada acerca da matéria.</mark>
+> > (E) incabível, uma vez que somente o Ministério Público teria, na qualidade de custos legis, legitimidade para o ajuizamento de reclamação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A <mark style="background:#fff88f">falta de estabelecimento penal adequado não autoriza manter o condenado em regime mais gravoso</mark> (**SV 56**, com os parâmetros do RE 641.320/RS). Manter o apenado no fechado contraria a súmula, então cabe reclamação (art. 103-A, § 3º, CF e art. 7º da Lei 11.417/2006), e o STF aponta medidas alternativas: saída antecipada, liberdade eletronicamente monitorada, penas restritivas e estudo.
+> > >
+> > > **(D)** confunde reclamação com recurso: a decisão judicial que contraria súmula vinculante é reclamável **sem** esgotar instâncias ordinárias, segundo o comentário. **(A)** a decisão não cumpre a SV. **(B)** o caso não exige dilação probatória. **(E)** legitimado é a "parte interessada" ou o MP (CPC, art. 988).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir "esgotamento das instâncias" é pré-requisito de recurso extraordinário, não de reclamação por violação de súmula vinculante. A justificativa da pandemia (força maior) é distração: o gabarito segue a SV 56.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula Vinculante 56 e art. 7º da Lei 11.417/2006
+> > > **SV 56:** A falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso, devendo-se observar, nessa hipótese, os parâmetros fixados no RE 641.320/RS.
+> > > **Lei 11.417/2006, art. 7º:** Da decisão judicial ou do ato administrativo que contrariar enunciado de súmula vinculante, negar-lhe vigência ou aplicá-lo indevidamente caberá reclamação ao Supremo Tribunal Federal, sem prejuízo dos recursos ou outros meios admissíveis de impugnação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]] — **SV 56 já estava** (linha 3554), sem as medidas alternativas. A reclamação do art. 103-A, § 3º **não está** no cofre.
+> > > **Fonte:** comentário do TEC (CF arts. 102, I, l, e 103-A, § 3º; Lei 11.417/2006, art. 7º; CPC art. 988) · cofre `MATERIAS/P1 - Direito Constitucional.md:3554`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Procurador do Estado, PGE GO, 2024, #3045595) — Mandado de injunção coletivo e revisão geral anual (Tema 624)
+> > O Prefeito de determinado Município, já em exercício de segundo mandato, deixou de promover, de maneira reiterada, nos últimos anos, a revisão geral anual da remuneração dos servidores públicos municipais. Sob o fundamento de que a omissão do chefe do Executivo resultou em grave redução remuneratória com o passar do tempo, o sindicato dos servidores públicos municipais impetrou mandado de injunção coletivo, pleiteando o reconhecimento da mora e o deferimento da injunção para determinar ao chefe do Executivo municipal que apresente projeto de lei para dar eficácia plena à garantia da revisão geral anual referente aos anos em questão, de acordo com a aplicação de índice oficial medidor de inflação. Nos termos das disposições constitucionais e legais pertinentes e da jurisprudência do Supremo Tribunal Federal, referido mandado de injunção coletivo é, em tese:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inadmissível, tratando-se de hipótese de cabimento de mandado de segurança coletivo, embora, no mérito, seja improcedente a demanda, não cabendo ao Poder Judiciário, que não tem função legislativa, aumentar vencimentos de servidores públicos.</mark>
+> > (B) inadmissível, inexistindo ação mandamental para a qual esteja legitimado o sindicato, no caso, embora, no mérito, o não encaminhamento de projeto de lei de revisão geral anual gere direito subjetivo à indenização dos servidores municipais prejudicados.
+> > (C) admissível, cabendo ao Judiciário, no mérito, declarar a mora e determinar o índice de correção a ser aplicado, para fins de revisão geral anual da remuneração dos servidores públicos, enquanto não aprovada a respectiva lei, de iniciativa do Poder Executivo.
+> > (D) admissível, cabendo ao Judiciário, no mérito, declarar a mora e determinar ao Poder Executivo a apresentação de projeto de lei que vise a promover a revisão a geral anual da remuneração dos servidores públicos.
+> > (E) <mark style="background:#affad1">admissível, embora, no mérito, caiba ao Judiciário tão somente declarar a mora e determinar ao Poder Executivo que se manifeste de forma fundamentada sobre a conveniência e possibilidade de recomposição salarial ao funcionalismo.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O MI coletivo é <span class="g-comp">admissível</span>, porque a CF assegura a revisão geral anual (art. 37, X) e a omissão em enviar o projeto é mora. Mas, segundo o STF (RE 843.112, **Tema 624**, Fux, 22/09/2020), o Judiciário <mark style="background:#fff88f">não pode determinar o envio do projeto de lei nem fixar o índice</mark>: só declara a mora e manda o Executivo **se manifestar de forma fundamentada** sobre a recomposição.
+> > >
+> > > **(A)** e **(B)** negam o cabimento (o comentário as marca como erradas; o cofre lista a organização sindical entre os legitimados do MI coletivo). **(C)** e **(D)** dão ao Judiciário o que o STF negou (fixar o índice; ordenar o projeto).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O STF nega os dois pedidos do sindicato (projeto e índice), mas **não nega** o remédio: o MI é cabível e a mora é declarada. Quem erra costuma ir para a inadmissibilidade (A, B) ou para o concretismo pleno (C, D).
+> >
+> > > [!quote]- 📜 Texto literal — tese do Tema 624 (portal do STF, lido em 24/10)
+> > > "O Poder Judiciário <span class="g-cond">não</span> possui competência para determinar ao Poder Executivo a apresentação de projeto de lei que vise a promover a revisão geral anual da remuneração dos servidores públicos, tampouco para fixar o respectivo índice de correção."
+> > > Obs.: a parte "declarar a mora e determinar que o Executivo se manifeste de forma fundamentada" vem do comentário do TEC (citando o mesmo julgado); **não consta** da tese oficial no portal do STF, onde a mora só aparece no título do tema. Tratar essa parte como não confirmada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#-Mandado de Injunção]] cobre o MI coletivo (legitimados) e a posição concretista; **Tema 624 não está** no cofre. A revisão geral anual aparece na Administração Pública (linha 1658, art. 37, X) com a tese do RE 905.357, outro assunto (LOA + LDO).
+> > > **Fonte:** comentário do TEC (cita RE 843112, Tema 624, e Márcio André Lopes Cavalcante) · cofre `MATERIAS/P1 - Direito Constitucional.md:873`
+>
+> > [!question]- 23/10 (mesma captura, sem hora registrada) · Direito Constitucional · FCC (Auditor Fiscal do Tesouro Estadual, SEFAZ PE, 2022, #2235632) — Inelegibilidade reflexa: SV 18, morte do titular e Tema 1.229
+> > Considere as seguintes situações hipotéticas, à luz da disciplina sobre os direitos políticos na Constituição Federal e da jurisprudência respectiva do Supremo Tribunal Federal:
+> >
+> > I. Rose era casada com Ricardo, Prefeito do Município X, e no curso do mandato de Ricardo há a dissolução do vínculo conjugal, por meio do divórcio. Rose, que não é titular de qualquer mandato eletivo, pretende candidatar-se a Vereadora no mesmo Município, no pleito imediatamente subsequente.
+> >
+> > II. Maurício, Prefeito de um Município cumprindo primeiro mandato, é afastado do cargo por decisão judicial, e o seu Vice- Prefeito, Jorge, passa a ocupar o cargo pelo restante do mandato. Jorge, então, se candidata a Prefeito e se elege para o mandato subsequente, ao término do qual pretende se candidatar à reeleição.
+> >
+> > III. Maria, Prefeita de um determinado Município, falece faltando dois anos para o término do seu mandato, assumindo o Vice-Prefeito Ananias. Ricardo, viúvo de Maria, pretende se candidatar ao cargo de Prefeito do mesmo Município nas próximas eleições.
+> >
+> > Dentre as pretensões referidas, tem-se situação de inelegibilidade APENAS em
+> >
+> > (A) <mark style="background:#affad1">I e II.</mark>
+> > (B) II e III.
+> > (C) I.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II.</mark>
+> > (E) I e III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A (oficial; ver a atualização abaixo)
+> >
+> > > [!success] ✅ Resposta — A (gabarito oficial)
+> > > **I.** Inelegível: o divórcio no curso do mandato **não afasta** a inelegibilidade reflexa (<mark style="background:#fff88f">SV 18</mark>, art. 14, § 7º). **II.** O Vice que sucedeu ou substituiu o titular **no curso do mandato** já exerceu um mandato para fins de reeleição; eleito Prefeito, a reeleição seria um terceiro período (art. 14, § 5º), então inelegível pela premissa original. **III.** Elegível: a SV 18 <span class="g-cond">não se aplica quando o vínculo se extingue pela morte</span> (RE 758.461, Tema 678; Rcl 45.437).
+> > >
+> > > Marquei só o II e deixei passar o I: divórcio no curso do mandato não salva o ex-cônjuge (SV 18).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A questão envelhece no item II. O comentário traz **atualização de 12/10/2026**: no Tema 1.229 (RE 1.355.228, 26/11/2025, trânsito em 27/03/2026) o STF fixou que o exercício da chefia do Executivo nos seis meses anteriores ao pleito, **por decisão judicial não transitada em julgado**, não conta como mandato para reeleição. Como o enunciado só diz "decisão judicial", o gabarito A não é seguro pela jurisprudência atual; sob o novo precedente só o item I é inelegível (alternativa C). Para prova futura: se a banca trouxer afastamento por decisão não definitiva, o II **não** gera inelegibilidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Situação | Inelegível? | Base |
+> > > | --- | --- | --- | --- |
+> > > | I | divórcio no curso do mandato do Prefeito | **Sim** | SV 18 |
+> > > | II | Vice sucede por afastamento judicial e busca reeleição | **Sim** pela premissa original; **não**, se a decisão era não definitiva (Tema 1.229) | art. 14, § 5º |
+> > > | III | viúvo(a) do titular que morreu no mandato | **Não** | RE 758.461 (Tema 678); Rcl 45.437 |
+> >
+> > > [!tip] 💡 Macete
+> > > Separação não salva (SV 18), **morte salva** (não é fraude).
+> >
+> > > [!quote]- 📜 Texto literal — SV 18 e tese do Tema 678
+> > > **SV 18:** A dissolução da sociedade ou do vínculo conjugal, <span class="g-cond">no curso do mandato</span>, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal.
+> > > **Tema 678 (RE 758.461):** A Súmula Vinculante 18 não se aplica aos casos de extinção do vínculo conjugal pela <span class="g-cond">morte de um dos cônjuges</span>. (via comentário do TEC, sem fonte oficial lida)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]] — SV 18 com a exceção da morte **já estava grifada** (linha 1059); sucessão × substituição na tabela (linhas 1047 e 1079). O Tema 1.229 está em [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]] (linha 3812), mas **sem ponte** com a tabela de reeleição do Vice.
+> > > **Fonte:** comentário do TEC (incl. atualização da Coordenação de 12/10/2026) · cofre `MATERIAS/P1 - Direito Constitucional.md:1059` e `:3812`
 
 ### 14/10
 

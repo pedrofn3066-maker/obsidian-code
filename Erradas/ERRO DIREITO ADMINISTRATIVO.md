@@ -21,6 +21,10 @@ tags:
 - **Comando "incorreto" (padrão de leitura, não de conteúdo)** — 01/10: #3360892 pedia a alternativa **incorreta** e marquei uma que repete o art. 150 quase literal. Antes de ler as alternativas, sublinhar o comando.
 - **Caderno C05 DADM Ninja ISS/Santos (08/10/2026), 8 erros em 8 tópicos (7 de IBAM):** (1) **conteúdo fora do cofre ou heading vazio:** princípios da CF/88 e art. 37, § 1º (#1550762, heading vazio), improbidade (#3829476 e #3182473: o cofre só traz o art. 9º, X, e o art. 11 sem o inciso III; arts. 10, 20 e 21 não estão), LINDB arts. 20 a 22 e 28 (#3054083) e o art. 13 da Lei 9.784 (#3337899, delegação). (2) **cofre já tinha e errei:** administração direta (#4099363, questão já absorvida como prova anterior, IBAM Guarulhos Q33), responsabilidade civil do Estado (#3359033, risco administrativo e dupla garantia) e LGPD operador × encarregado (#2926851, art. 37 e art. 41, § 2º). (3) **Padrão de comportamento repetido:** comando "incorreta" lido ao contrário em #1550762 (marquei o art. 37, § 1º, que estava certo; 2ª vez, a 1ª foi em 01/10); e alternativa que **nega ou restringe uma palavra** do texto legal em #3182473 ("independem", "apenas", "não deverão") e #3054083 ("desconsiderada(s)", "independentemente"): nos dois a certa era a única sem restritor. **Estilo IBAM:** conceitos de manual (Mazza, Di Pietro) e incisos de lei seca em alternativas longas; a certa costuma ser a mais longa e detalhada.
 - **Responsabilidade civil do Estado e Controle: tópicos do bizu de 08/10 ainda sem questão registrada neste caderno:** fortuito interno × externo, omissão própria (específica) × imprópria (genérica), pressupostos do regresso, prescrição (5 anos e os casos imprescritíveis), recursos administrativos (reclamação × representação, hierárquico próprio × impróprio, revisão), prazos de decadência e prescrição do controle, SV 21 e Súmula 430 do STF (não confundir com a 430 do STJ). Erro de hoje ligado: #3359033 (dupla garantia e regime do agente), agora com a ementa do RE 327.904 e os pressupostos do regresso no cofre. Ao errar um desses, registrar aqui e ligar ao heading de `P1 - Direito Administrativo`.
+- **Garantia de proposta: 1% × 5% (reincidente)** — 24/10: terceira troca do teto de 1% pelo 5% (12/10 lotes 1 e 2; 24/10 lote 6, estilo FCC). O 5% é o do reinício da disputa aberta (art. 56, § 4º). Também troquei o par modo × critério (aberto vedado em técnica e preço, fechado isolado vedado em menor preço ou maior desconto).
+- **Controle e invalidação: quem pode revogar, anular e sustar (24/10/2026, caderno C01 DADM Ninja):** 2 erros no mesmo eixo: marquei "revogação judicial" (#3454542; revogação é mérito e só da Administração, e ato vinculado não se revoga) e marquei que o Tribunal de Contas "susta e anula contrato" (#3556048; o TC susta **ato**, e o contrato é sustado pelo Congresso, art. 71, X e § 1º). Reincidente do ponto de 24/09 (Tribunais de Contas). Gap de conteúdo; vale refazer o quadro anulação × revogação × quem controla.
+- **Lei 9.784 — decisão coordenada (art. 49-B), 24/10/2026:** #3544438, errei só o "recorrível" (a decisão que defere o ouvinte é **irrecorrível**). Decisão coordenada não está no cofre.
+- **LINDB, arts. 20 a 30 (24/10/2026):** 2 erros (art. 24, revisão leva em conta as orientações da época, #3295352; art. 29, consulta pública é facultativa, #3364447). O cofre só traz o Decreto 9.830/2019 nesse heading, então a lacuna é também do material: absorver os arts. 20 a 30 da LINDB.
 
 ---
 
@@ -73,9 +77,480 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/10
+
+> [!calendar]- 📅 24/10/2026 (10 dúvidas · clique para expandir)
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Técnico Judiciário, TRT 1ª Região, 2025, #3454542) — Ato vinculado não se revoga
+> > A edição de um ato administrativo que reconhece a presença de requisitos legais concessivas de direito a um particular, deferindo o pleito apresentado,
+> >
+> > (A) tem natureza de ato discricionário, por promover a análise da presença dos requisitos legais, não podendo, portanto, ser objeto de revogação posterior.
+> > (B) <mark style="background:#affad1">tem natureza de ato vinculado, considerando a constatação da presença dos requisitos previstos em lei, não havendo margem de apreciação de conveniência e oportunidade por parte do subscritor.</mark>
+> > (C) pode ser objeto de anulação ou revogação, nos casos de vícios de legalidade, ou seja, demonstração superveniente de ausência de requisitos legais.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser objeto de revogação judicial, ante a demonstração de não preenchimento dos requisitos legais necessários para a outorga do direito.</mark>
+> > (E) pode ser objeto de revisão pela própria Administração Pública, por se tratar de ato vinculado, passível de revogação diante de vício de legalidade demonstrado.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ato que reconhece que o particular preencheu os requisitos legais é <mark style="background:#fff88f">vinculado</mark>: cumpridos os requisitos há direito subjetivo e a Administração não tem margem de conveniência e oportunidade. A <span class="g-comp">revogação</span> é discricionária (mérito), então <span class="g-cond">não alcança ato vinculado</span>; se houver vício de legalidade, o caminho é a anulação.
+> > >
+> > > **(A)** chama de discricionário o ato que só confere requisitos. **(C)** vinculado só se anula, não se revoga. **(D)** não existe revogação judicial: o Judiciário não controla mérito. **(E)** revogação por vício de legalidade é anulação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Anulação | Revogação |
+> > > | --- | --- | --- |
+> > > | Motivo | ilegalidade | conveniência e oportunidade |
+> > > | Efeitos | ex tunc | ex nunc |
+> > > | Quem faz | Administração e Judiciário | só a Administração |
+> > > | Ato vinculado | pode | **não pode** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar anulação e revogação: a D põe "revogação judicial" e a E põe "revogação" por vício de legalidade. Revogação só existe para ato válido, por mérito.
+> >
+> > > [!tip] 💡 Macete
+> > > Vício de legalidade = **anula**; conveniência = **revoga**; vinculado nunca revoga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]] — a nota traz a autotutela e a Súmula 473/STF (linhas 249 a 255), mas **não traz** a regra "ato vinculado não se revoga" nem "não existe revogação judicial".
+> > > **Fonte:** comentário do TEC (Di Pietro, 36. ed., p. 261 e 272; Súm. 473/STF) · cofre `MATERIAS/P1 - Direito Administrativo.md:249-255`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Técnico Judiciário, TRT 1ª Região, 2025, #3454544) — Poder regulamentar × decreto autônomo
+> > Editada uma lei estabelecendo direitos dos administrados de acesso a processos administrativos e atendimento em órgãos públicos, o Chefe do Poder Executivo da mesma esfera federativa editou decreto disciplinando as solicitações de vista aos processos, assim como previsões quanto ao controle de entrada e saída de pessoas dos prédios públicos onde funcionam as unidades administrativas de atendimento ao público. O decreto editado
+> >
+> > (A) <mark style="background:#affad1">é manifestação do poder regulamentar da Administração Pública, que se presta a explicitar e detalhar a forma de dar cumprimento às disposições legais regulamentadas.</mark>
+> > (B) constitui expressão do poder disciplinar, decorrente da hierarquia estabelecida entre a Administração Pública e os administrados.
+> > (C) é manifestação do poder de polícia da Administração Pública, que abrange a possibilidade de instituir restrições de direitos em face de leis autorizativas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">decorre do poder normativo da Administração Pública, pois constitui a edição de decreto autônomo do Executivo, instituindo direitos e obrigações aos administrados em geral.</mark>
+> > (E) foi regularmente editado, considerando que as disposições legais sejam constitucionais, pois cabe aos decretos regulamentares suprir as lacunas da lei, mediante exercício de competência legislativa concorrente.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Decreto que detalha lei já existente (vistas ao processo, controle de entrada) é exercício do <mark style="background:#fff88f">poder regulamentar</mark>: explica como cumprir a lei, <span class="g-cond">sem inovar</span> (age <i>secundum legem</i>).
+> > >
+> > > **(D)** erra ao chamar de decreto autônomo e de instituir direitos e obrigações: isso exige lei. O decreto autônomo só trata de <span class="g-comp">organização e funcionamento da administração federal</span> (sem aumento de despesa) e <span class="g-comp">extinção de cargos vagos</span>. **(B)** disciplinar é punir quem tem vínculo especial. **(C)** polícia é restringir liberdade e propriedade. **(E)** poder regulamentar não é competência legislativa concorrente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Rotular de "autônomo" o decreto que regulamenta lei e atribuir a ele o poder de criar direitos e obrigações. Se há lei antes, o decreto é regulamentar.
+> >
+> > > [!tip] 💡 Macete
+> > > Regulamento **explica** a lei, não **cria** direito.
+> >
+> > > [!quote]- 📜 Texto literal — art. 84, VI, CF (via comentário do TEC)
+> > > Decreto autônomo do Presidente: <span class="g-comp">organização e funcionamento da administração federal</span>, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; e <span class="g-comp">extinção de funções ou cargos públicos, quando vagos</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Poderes da Administração.]] — o heading não traz o poder regulamentar nem o decreto autônomo (só uma menção a "atos normativos → poder regulamentar" na linha 215). Candidato a `/triar-inbox`.
+> > > **Fonte:** comentário do TEC (Hely Lopes Meirelles, 42. ed., p. 145 e 149; Mazza, 9. ed., p. 296 e 324) · cofre `MATERIAS/P1 - Direito Administrativo.md:72, 215`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Analista Judiciário, TRF 4ª Região, 2025, #3543838) — Fundação estatal e delegação do poder de polícia (RE 633.782)
+> > Lei do Estado X autoriza a instituição de fundação voltada à proteção e defesa do consumidor, com poderes para exercício do poder de polícia relativo ao tema. O Governador do Estado, por meio de Decreto, aprova o Estatuto da referida fundação, que é instituída por meio de escritura pública, registrada no cartório competente. Na situação narrada.
+> >
+> > (A) trata-se de pessoa jurídica de direito público interno, razão pela qual era desnecessário o registro dos atos constitutivos.
+> > (B) o Governador extrapolou o poder regulamentar, pois o Estatuto deveria ser aprovado por Decreto legislativo.
+> > (C) <mark style="background:#affad1">embora seja pessoa jurídica de direito privado, é licita a delegação legal do exercício de poder de polícia.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">somente a União poderia ter tomado tal iniciativa, visto de que se trata de matéria de sua competência exclusiva.</mark>
+> > (E) era desnecessária a lei autorizativa, pois se trata de matéria que pode ser regulada por decreto autônomo.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O STF admite a <mark style="background:#fff88f">delegação do poder de polícia, por lei,</mark> a pessoa jurídica de <span class="g-comp">direito privado</span> da administração indireta, de <span class="g-cond">capital majoritariamente público</span>, que preste <span class="g-cond">exclusivamente serviço público próprio do Estado em regime não concorrencial</span> (RE 633.782, Tema 532). Fundação estatal pode ser de direito privado: depende do estatuto de criação e das atividades (RE 716.378).
+> > >
+> > > **(A)** fundação não é necessariamente de direito público, e o registro é exigido para a de direito privado. **(B)** não há decreto legislativo para estatuto. **(D)** defesa do consumidor é competência legislativa **concorrente** (art. 24, VIII), não exclusiva da União. **(E)** a lei autorizativa é necessária; decreto autônomo só nos casos do art. 84, VI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fase do ciclo de polícia | Delegável a entidade privada estatal? |
+> > > | --- | --- |
+> > > | Ordem (norma, lei formal) | **não** |
+> > > | Consentimento | sim, nos requisitos do Tema 532 |
+> > > | Fiscalização | sim |
+> > > | Sanção | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Pessoa de direito privado não exerce poder de polícia" e "matéria de competência exclusiva da União" são os atalhos que a banca oferece. A tese libera a delegação, com requisitos.
+> >
+> > > [!quote]- 📜 Texto literal — tese do Tema 532 (via comentário do TEC, sem fonte oficial lida)
+> > > "É constitucional a delegação do poder de polícia, <span class="g-cond">por meio de lei</span>, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial." (RE 633.782, Fux, 2020)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#As quatro entidades — características comparadas]] — a nota traz a fundação de direito público ou privado (linha 132), mas **não traz** a delegação do poder de polícia (Tema 532) nem o ciclo de polícia.
+> > > **Fonte:** comentário do TEC (RE 633.782/MG; RE 716.378; CF art. 24, VIII) · cofre `MATERIAS/P1 - Direito Administrativo.md:132`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Analista Judiciário, TRT 2ª Região, 2025, #3570010) — Precatório: quem se submete (associação pública)
+> > Dada a natureza pública dos seus bens, aplica-se o regime de precatório à generalidade
+> >
+> > (A) das organizações sociais.
+> > (B) <mark style="background:#affad1">das associações públicas.</mark>
+> > (C) das sociedades de economia mista.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">das empresas públicas.</mark>
+> > (E) dos conselhos profissionais.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O precatório (art. 100, CF) é o regime de pagamento da <mark style="background:#fff88f">Fazenda Pública</mark>: entes, autarquias e fundações públicas de direito público. A <span class="g-comp">associação pública</span> é o consórcio com personalidade de direito público, com natureza de autarquia ("autarquia interfederativa", Lei 11.107/2005, art. 6º, I), então a generalidade delas paga por precatório.
+> > >
+> > > **(A)** organizações sociais são entidades privadas. **(C)** e **(D)** empresas públicas e sociedades de economia mista são de direito privado e, em regra, têm execução comum; a exceção do STF (serviço público em regime não concorrencial) não vale para a "generalidade". **(E)** conselhos profissionais são autarquias, mas o STF afastou o precatório (RE 938.837).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Entidade | Direito | Precatório? |
+> > > | --- | --- | --- |
+> > > | Associação pública | público (autarquia) | **sim** |
+> > > | Conselho profissional | público (autarquia) | **não** (RE 938.837) |
+> > > | Empresa pública, sociedade de economia mista | privado | em regra não |
+> > > | Organização social | privado, fora da Administração | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O conselho profissional é a alternativa que parece certa por ser autarquia, mas o STF o tirou do precatório. A palavra "generalidade" também derruba as estatais, que só têm exceção pontual.
+> >
+> > > [!quote]- 📜 Texto literal — art. 6º, I, Lei 11.107/2005 (via comentário do TEC)
+> > > O consórcio público adquirirá personalidade jurídica: I – <span class="g-comp">de direito público</span>, no caso de constituir associação pública, mediante a vigência das leis de ratificação do protocolo de intenções;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]] — a nota define o consórcio e o contrato de rateio (linhas 182 a 190), mas **não diz** que a associação pública é autarquia nem que paga por precatório. A tabela das entidades (linha 139) cita "execução por precatório" só no contexto da falência. O RE 938.837 (conselhos) **não está** no cofre.
+> > > **Fonte:** comentário do TEC (CF art. 100; Lei 11.107/2005, art. 6º; RE 938.837, Info 861) · cofre `MATERIAS/P1 - Direito Administrativo.md:139, 182-190`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Analista do Tesouro, SEFAZ PI, 2025, #3556048) — Controle externo: o que o Tribunal de Contas pode (art. 71, X e § 1º)
+> > Pode ser exemplo de manifestação do exercício do controle externo dos atos da Administração Pública a:
+> >
+> > (A) revogação de autorização de uso de imóvel público, cuja finalidade era a realização de evento de comemoração de entidade privada sem fins lucrativos.
+> > (B) <mark style="background:#affad1">anulação de contrato administrativo celebrado com fundamento em inexigibilidade de licitação, em razão da não configuração da correspondente hipótese legal.</mark>
+> > (C) anulação pelo superior hierárquico da autoridade emissora do ato de licença de edificação.
+> > (D) revogação de contrato de locação em razão da comprovação de inexistência de substrato fático para fundamentar a dispensa de licitação realizada.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">decisão do Tribunal de Contas que susta e anula contrato administrativo celebrado por autarquia.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Controle <span class="g-comp">externo</span> é o feito por Poder ou órgão **estranho** à Administração que praticou o ato. Anular contrato ilegal por decisão judicial é controle externo. O Tribunal de Contas <mark style="background:#fff88f">susta ato impugnado, mas não anula ato e não susta contrato</mark>: a sustação do contrato é do Congresso, que pede as medidas ao Executivo.
+> > >
+> > > **(E)** erra o poder do Tribunal de Contas ("susta e anula contrato"). **(A)** e **(D)** revogação é controle de mérito, interno. **(C)** anulação pelo superior hierárquico é controle hierárquico, interno.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Pode | Não pode |
+> > > | --- | --- | --- |
+> > > | Tribunal de Contas | sustar **ato** impugnado (art. 71, X) | anular ato; sustar **contrato** |
+> > > | Congresso Nacional | sustar contrato (§ 1º), com pedido ao Executivo | — |
+> > > | Judiciário | anular ato ilegal | revogar (mérito) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa E soa certa porque o Tribunal de Contas é órgão externo. O erro está no verbo: "susta e anula contrato". Troca "ato" por "contrato" e acrescenta "anula".
+> >
+> > > [!quote]- 📜 Texto literal — art. 71, X e § 1º, CF
+> > > X – <span class="g-comp">sustar</span>, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+> > > § 1º <span class="g-cond">No caso de contrato</span>, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — **já estava**: a nota traz que o Tribunal de Contas não susta contrato diretamente (linha 351), com os 90 dias. Falta só o "não anula" explícito.
+> > > **Fonte:** comentário do TEC (Meirelles, p. 798; Mazza, p. 901; CF art. 71) · cofre `MATERIAS/P1 - Direito Administrativo.md:341-353`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Técnico Judiciário, TRF 4ª Região, 2025, #3544438) — Decisão coordenada: ouvintes (Lei 9.784, art. 49-B)
+> > Sao legitimadas como interessadas no processo administrativo, dentre outros, as organizações e associações representativas, no tocante a direitos e interesses coletivos. Nos termos da Lei nº 9.784/1999, tais entidades interessadas poderão habilitar-se a participar da decisão coordenada, na qualidade de ouvintes. A participação na reunião, que
+> >
+> > (A) nao poderá incluir direito a voz, será deferida por decisão recorrível da autoridade de maior grau hierárquico presente na reunião.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">poderá incluir direito a voz, será deferida por decisão recorrível da autoridade responsável pela convocação da decisão coordenada.</mark>
+> > (C) nao poderá incluir direito a voz, será deferida por decisão recorrível da autoridade responsável pela convocação da decisão coordenada.
+> > (D) <mark style="background:#affad1">poderá incluir direito a voz, será deferida por decisão irrecorrível da autoridade responsável pela convocação da decisão coordenada.</mark>
+> > (E) nao poderá incluir direito a voz, será deferida por decisão irrecorrível da autoridade responsável pela convocaçao da decisão coordenada.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > As entidades interessadas podem se habilitar como <span class="g-comp">ouvintes</span> da decisão coordenada. A participação na reunião <mark style="background:#fff88f">poderá incluir direito a voz</mark> e é deferida por <span class="g-cond">decisão irrecorrível</span> da <span class="g-comp">autoridade responsável pela convocação</span> da decisão coordenada.
+> > >
+> > > **(B)** acerta a voz e a autoridade, mas diz "recorrível". **(C)** nega a voz e diz "recorrível". **(E)** nega a voz. **(A)** nega a voz, põe "recorrível" e troca a autoridade pela "de maior grau hierárquico presente".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada alternativa mexe em um de três dados: voz (poderá × não poderá), recurso (irrecorrível × recorrível) e autoridade (a que convocou × a de maior grau presente). A B errou só o "recorrível".
+> >
+> > > [!tip] 💡 Macete
+> > > Ouvinte **pode falar** se a autoridade que convocou deixar, e dessa decisão **não se recorre**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 49-B, Lei 9.784/1999 (via comentário do TEC)
+> > > Poderão habilitar-se a participar da decisão coordenada, na qualidade de ouvintes, os interessados de que trata o art. 9º desta Lei.
+> > > Parágrafo único. A participação na reunião, que <span class="g-cond">poderá incluir direito a voz</span>, será deferida por <span class="g-cond">decisão irrecorrível</span> da autoridade responsável pela convocação da decisão coordenada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]] — a decisão coordenada (arts. 49-A a 49-G) **não está no cofre**. Candidato a `/triar-inbox` ou `/absorver-pdf`.
+> > > **Fonte:** comentário do TEC (Lei 9.784/1999, art. 49-B) · cofre `MATERIAS/P1 - Direito Administrativo.md:419`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Analista Judiciário, TRT 6ª Região, 2025, #3295352) — LINDB, art. 24: revisão e orientações da época
+> > De acordo com o disposto na Lei de Introdução às normas do Direito Brasileiro, a revisão, na esfera administrativa, quanto à validade de ato cuja produção já se houver completado
+> >
+> > (A) é obrigatória sempre que se verificar alteração de jurisprudência administrativa ou de orientação vinculante do órgão jurídico, vedada a manutenção de situações concretas que discrepem da orientação vigente no momento da revisão.
+> > (B) <mark style="background:#affad1">deve levar em conta as orientações gerais da época da edição do ato, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.</mark>
+> > (C) é facultativa, devendo o administrador considerar a existência de vantajosidade para a Administração Pública como condição necessária para a revisão de orientação jurídica de caráter geral.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">somente é admissível se comprovada fraude, ou evidenciada má-fé dos envolvidos, prestigiando-se os atos que já tenham produzido efeitos quando apresentem vícios de outra natureza.</mark>
+> > (E) deve ocorrer sempre que entendimento mais benéfico para a Administração Pública possa ser alcançado a partir da jurisprudência dos Tribunais Superiores ou a partir de entendimento do órgão de consultoria e assessoria jurídica do ente.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na revisão (administrativa, controladora ou judicial) da validade de ato já completado, vale <mark style="background:#fff88f">a orientação geral da época</mark>: é <span class="g-cond">vedado</span> declarar inválidas situações plenamente constituídas por mudança <span class="g-comp">posterior</span> de orientação geral. Orientação geral inclui atos gerais, jurisprudência majoritária e prática reiterada de amplo conhecimento.
+> > >
+> > > **(A)** transforma a mudança de orientação em revisão obrigatória. **(C)** inventa o critério de vantajosidade. **(D)** exige fraude ou má-fé, que a norma não pede. **(E)** põe o benefício à Administração como gatilho, o contrário da segurança jurídica.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inventa uma condição (fraude, vantajosidade, benefício à Administração) ou inverte o tempo (orientação de agora, em vez de a da época).
+> >
+> > > [!tip] 💡 Macete
+> > > Lei nova de orientação **não desfaz** o passado: vale a regra do dia em que o ato foi feito.
+> >
+> > > [!quote]- 📜 Texto literal — art. 24, LINDB (via comentário do TEC)
+> > > A revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em conta as <span class="g-comp">orientações gerais da época</span>, sendo vedado que, com base em <span class="g-cond">mudança posterior</span> de orientação geral, se declarem inválidas situações plenamente constituídas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — a nota traz o Decreto 9.830 (erro grosseiro), **não traz** os arts. 24 e 29 da LINDB. Candidato a `/triar-inbox` ou `/absorver-pdf`.
+> > > **Fonte:** comentário do TEC (LINDB, art. 24) · cofre `MATERIAS/P1 - Direito Administrativo.md:423`
+>
+> > [!question]- 24/10 (mesma captura, sem hora registrada) · Direito Administrativo · FCC (Auditor Municipal de Controle Interno, CGM SP, 2025, #3364447) — LINDB, art. 29: consulta pública é facultativa
+> > Dentre as alterações introduzidas na Lei de Introdução às Normas do Direito brasileiro pela Lei nº 13.655/2018, identifica-se a
+> >
+> > (A) possibilidade de alteração de texto legal por meio de decreto do Chefe do Executivo, quando se tratar de introdução de direito ou vantagem ao destinatário da norma.
+> > (B) <mark style="background:#affad1">possibilidade de realização de consulta pública formal para edição de um decreto do Chefe do Executivo, para alterar a disciplina de horários de funcionamento de estabelecimentos comerciais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">faculdade de edição de atos normativos pelos agentes públicos que exerçam função de chefia, desde que precedidos de consulta pública dirigida ao universo de destinatários de norma, servidores ou administrados.</mark>
+> > (D) necessidade de realização de prévia consulta pública para edição de atos normativos de natureza constitutiva ou que se prestem a alterar disciplina vigente.
+> > (E) obrigatoriedade de realização de audiência pública para aprovação do conteúdo de atos normativos que impactem a esfera de direitos dos administrados.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A Lei 13.655/2018 prevê que a edição de atos normativos por autoridade administrativa, exceto os de mera organização interna, <mark style="background:#fff88f">poderá ser precedida de consulta pública</mark>. É <span class="g-cond">faculdade</span>, não obrigação.
+> > >
+> > > **(C)** põe a consulta como condição ("desde que"). **(D)** diz "necessidade". **(E)** diz "obrigatoriedade" de audiência pública. **(A)** inventa alteração de lei por decreto. Na B a consulta é uma possibilidade, e a competência do Município para o horário do comércio vem da Súmula Vinculante 38.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca "poderá" por "deve", "necessidade", "obrigatoriedade" ou "desde que". O verbo do art. 29 é facultativo.
+> >
+> > > [!tip] 💡 Macete
+> > > LINDB, art. 29: a consulta **pode** acontecer, não **tem de** acontecer.
+> >
+> > > [!quote]- 📜 Texto literal — art. 29, caput, LINDB (via comentário do TEC)
+> > > Em qualquer órgão ou Poder, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, <span class="g-cond">poderá</span> ser precedida de consulta pública para manifestação de interessados, preferencialmente por meio eletrônico, a qual será considerada na decisão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — o art. 29 da LINDB **não está no cofre**.
+> > > **Fonte:** comentário do TEC (LINDB, art. 29; SV 38) · cofre `MATERIAS/P1 - Direito Administrativo.md:423`
+>
+> > [!question]- 24/10 07:43 · Direito Administrativo · Treino de licitações, julgamento (estilo FCC, item ilustrativo, sem lastro de prova) — garantia de proposta: teto de 1%
+> > Quanto à garantia de proposta na Lei nº 14.133/2021, é correto afirmar que
+> > A) 🟩 pode ser exigida como requisito de pré-habilitação e não pode superar 1% do valor estimado para a contratação.
+> > B) 🟥 não pode superar 5% do valor estimado para a contratação.
+> > C) é devolvida aos licitantes em 10 dias corridos, contados da abertura das propostas.
+> > D) a recusa em assinar o contrato implica a execução de metade do valor da garantia.
+> > E) é devolvida somente após o término da execução do contrato.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — teto de 1%, devolução em 10 dias úteis
+> > > A garantia de proposta é requisito de <mark style="background:#fff88f">pré-habilitação</mark> e <span class="g-cond">não pode superar</span> <span class="g-num">1%</span> do valor estimado (art. 58, § 1º). É devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação (§ 2º); quem recusa assinar perde <mark style="background:#fff88f">o valor integral</mark> (§ 3º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez que troco o 1% pelo 5% (reincidência de 12/10). O 5% existe na mesma nota, mas é a diferença mínima para reiniciar a disputa aberta (art. 56, § 4º). Alternativas C, D e E trocam prazo, percentual de execução e momento da devolução.
+> >
+> > > [!quote]- 📜 Texto literal — art. 58, §§ 1º a 3º, Lei 14.133/2021
+> > > § 1º A garantia de proposta não poderá ser superior a <span class="g-num">1%</span> (um por cento) do valor estimado para a contratação.
+> > > § 2º A garantia de proposta será devolvida aos licitantes no prazo de <span class="g-prazo">10 (dez) dias úteis</span>, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
+> > > § 3º Implicará execução do <mark style="background:#fff88f">valor integral</mark> da garantia de proposta a recusa em assinar o contrato ou a não apresentação dos documentos para a contratação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2276` · lei `L14133.md:1171` (art. 58). O lastro é o dispositivo, não o item.
+>
+> > [!question]- 24/10 07:43 · Direito Administrativo · Treino de licitações, julgamento (estilo FCC, item ilustrativo, sem lastro de prova) — modo de disputa: aberto vedado em técnica e preço
+> > Sobre o modo de disputa na Lei nº 14.133/2021,
+> > A) o modo fechado é vedado quando adotado o critério de técnica e preço.
+> > B) 🟥 o modo aberto é vedado quando adotado o critério de menor preço.
+> > C) 🟩 o modo aberto é vedado quando adotado o critério de técnica e preço.
+> > D) o modo fechado, utilizado isoladamente, é permitido no critério de maior desconto.
+> > E) os modos aberto e fechado só podem ser utilizados isoladamente, nunca em conjunto.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — técnica e preço veda o aberto; menor preço e maior desconto vedam o fechado isolado
+> > > Os dois modos podem ser usados <mark style="background:#fff88f">isolada ou conjuntamente</mark> (art. 56). O que a lei veda: <span class="g-cond">o fechado isolado</span> em <mark style="background:#fff88f">menor preço ou maior desconto</mark> (§ 1º) e <span class="g-cond">o aberto</span> em <mark style="background:#fff88f">técnica e preço</mark> (§ 2º). Em menor preço o aberto é justamente o modo mais comum.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte o par modo × critério. Macete: no menor preço o sigilo sozinho não serve (o fechado isolado cai); na técnica e preço os lances públicos de preço não servem (o aberto cai). Na B, o aberto está vedado no critério onde ele é o modo natural. Na D, o fechado isolado é permitido onde a lei o veda. Item trocado, mesmo erro do lote 2 de 12/10 (fechado × aberto).
+> >
+> > > [!quote]- 📜 Texto literal — art. 56, §§ 1º e 2º, Lei 14.133/2021
+> > > § 1º A utilização isolada do modo de disputa fechado será <span class="g-cond">vedada</span> quando adotados os critérios de julgamento de <mark style="background:#fff88f">menor preço ou de maior desconto</mark>.
+> > > § 2º A utilização do modo de disputa aberto será <span class="g-cond">vedada</span> quando adotado o critério de julgamento de <mark style="background:#fff88f">técnica e preço</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2275` · lei `L14133.md` (art. 56). O lastro é o dispositivo, não o item.
+
 ### 12/10
 
 > [!calendar]- 📅 12/10/2026 (9 dúvidas · clique para expandir)
+>
+> >
+>
+> > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
+>
+> > > Em auditoria, o Tribunal de Contas da União identifica ilegalidade em contrato de uma autarquia federal, e o prazo que ele assinou para a correção não é cumprido. Nessa situação:
+>
+> > > A) 🟥 o Tribunal susta o contrato diretamente e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> > > B) 🟩 o Congresso Nacional adota a sustação do contrato e solicita ao Poder Executivo as medidas cabíveis.
+>
+> > > C) o Poder Executivo susta o contrato por determinação do Tribunal.
+>
+> > > D) o Tribunal só pode representar ao Poder competente, sem decidir em nenhuma hipótese.
+>
+> > > E) o Poder Judiciário deve ser acionado antes de qualquer medida do Congresso Nacional.
+>
+> > >
+>
+> > > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+>
+> > >
+>
+> > > > [!success] ✅ Resposta — contrato: a sustação é do Congresso, não do TCU
+>
+> > > > Com **contrato**, o TCU <span class="g-cond">não susta</span>: a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso Nacional</mark>, que pede de imediato as medidas ao Executivo. Só se em <span class="g-prazo">90 dias</span> ninguém agir é que o Tribunal decide. O "susta e comunica a Câmara e o Senado" da A é a regra do **ato**.
+>
+> > > >
+>
+> > > > **(C)** o Executivo recebe o pedido do Congresso, não susta por ordem do Tribunal. **(D)** o Tribunal decide depois dos 90 dias. **(E)** não há etapa judicial prévia.
+>
+> > >
+>
+> > > > [!warning] ⚠️ Pegadinha da banca
+>
+> > > > Quarta vez no mesmo ponto (24/09, TEC de hoje, lote 11 e agora). A A copia a frase do ato ("susta e comunica a Câmara e o Senado") e a aplica ao contrato. Pergunte sempre primeiro: é **ato** ou **contrato**?
+>
+> > >
+>
+> > > > [!quote]- 📜 Texto literal — art. 71, X, §§ 1º e 2º, CF (via nota de Constitucional)
+>
+> > > > X - sustar, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+>
+> > > > § 1º <span class="g-cond">No caso de contrato</span>, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> > >
+>
+> > > > [!info] 🔗 Na matéria
+>
+> > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz a regra (linhas 343 e 351), mas não diz que o Congresso é quem adota a sustação do contrato.
+>
+> > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365`. O lastro é o dispositivo, não o item.
+>
+> >
+>
+> >
+>
+> >
+>
+> > > [!question]- 24/10 19:14 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — TCU susta ato direto; contrato é do Congresso
+>
+> >
+>
+> > > Sobre a atuação do Tribunal de Contas da União diante de uma ilegalidade apurada, é correto afirmar:
+>
+> >
+>
+> > > A) 🟥 para sustar a execução de qualquer ato impugnado, o Tribunal precisa de autorização prévia do Congresso Nacional.
+>
+> >
+>
+> > > B) se a ilegalidade estiver em contrato, o Tribunal susta a execução diretamente, do mesmo modo que faz com os atos.
+>
+> >
+>
+> > > C) a sustação de contrato é adotada pelo Poder Executivo, a pedido do Tribunal.
+>
+> >
+>
+> > > D) 🟩 não atendido o prazo assinado para corrigir a ilegalidade, o Tribunal susta a execução do ato impugnado e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> > > E) se o Congresso e o Executivo não adotarem as medidas sobre o contrato em noventa dias, o Tribunal arquiva o caso.
+>
+> >
+>
+> > >
+>
+> >
+>
+> > > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+>
+> >
+>
+> > >
+>
+> >
+>
+> > > > [!success] ✅ Resposta — o TCU susta o ato sozinho; só o contrato passa pelo Congresso
+>
+> >
+>
+> > > > O Tribunal de Contas primeiro <span class="g-prazo">assina prazo</span> para corrigir; <mark style="background:#fff88f">não atendido, susta o ato impugnado por conta própria</mark> e só <span class="g-comp">comunica</span> a Câmara e o Senado. O contrato é a exceção: a sustação é adotada <span class="g-comp">pelo Congresso</span>, que pede as medidas ao Executivo; se em <span class="g-prazo">90 dias</span> ninguém agir, <mark style="background:#fff88f">o Tribunal decide</mark>.
+>
+> >
+>
+> > > >
+>
+> >
+>
+> > > > **(A)** inventa uma autorização prévia que a Constituição não exige para sustar ato. **(B)** trata contrato como ato. **(C)** quem adota a sustação do contrato é o Congresso, não o Executivo. **(E)** passados os 90 dias, o Tribunal decide; não arquiva.
+>
+> >
+>
+> > >
+>
+> >
+>
+> > > > [!warning] ⚠️ Pegadinha da banca
+>
+> >
+>
+> > > > Terceira vez no mesmo ponto (24/09, hoje no TEC e agora): em vez de errar o contrato, desta vez você pôs o Congresso como pré-requisito do ato. A regra é a mesma: **ato** = TCU sozinho; **contrato** = Congresso, depois Executivo, e só aí o TCU.
+>
+> >
+>
+> > >
+>
+> >
+>
+> > > > [!quote]- 📜 Texto literal — art. 71, IX, X, §§ 1º e 2º, CF (via nota de Constitucional)
+>
+> >
+>
+> > > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+>
+> >
+>
+> > > > X - <span class="g-comp">sustar</span>, se não atendido, a execução do ato impugnado, <span class="g-comp">comunicando a decisão</span> à Câmara dos Deputados e ao Senado Federal;
+>
+> >
+>
+> > > > § 1º No caso de contrato, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> >
+>
+> > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> >
+>
+> > >
+>
+> >
+>
+> > > > [!info] 🔗 Na matéria
+>
+> >
+>
+> > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
+>
+> >
+>
+> > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365` (texto literal do art. 71). O lastro é o dispositivo, não o item.
 > > [!question]- 12/10 · Direito Administrativo · Treino de licitações, julgamento (item ilustrativo, sem lastro de prova) — inexequível 75% × garantia adicional 85%
 > > Em obras e serviços de engenharia, são consideradas inexequíveis as propostas com valores inferiores a ___% do valor orçado. Será exigida garantia adicional do vencedor cuja proposta for inferior a ___% desse valor.
 > >

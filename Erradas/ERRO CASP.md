@@ -57,6 +57,45 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/10
+
+> [!calendar]- 📅 24/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/10 · CASP · Treino de Provisões e contingentes (estilo FCC, item ilustrativo, sem lastro de prova) — contrato oneroso: o contrato a executar só entra se for oneroso, e o impairment vem antes da provisão
+> > Sobre a provisão para contrato oneroso, a NBC TSP 03 (R1) estabelece que:
+> >
+> > (A) a provisão é todo o custo de cumprir o contrato, sem considerar penalidades de rescisão.
+> > (B) <mark style="background:#affad1">antes de estabelecer a provisão, reconhece-se a perda por redução ao valor recuperável dos ativos inerentes ao contrato.</mark>
+> > (C) a provisão inclui também as perdas operacionais futuras da atividade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">os contratos a executar, mesmo não onerosos, entram no alcance da norma.</mark>
+> > (E) os custos inevitáveis refletem o maior entre o custo de cumprir o contrato e a penalidade pelo não cumprimento.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Contrato a executar é aquele em que nenhuma parte cumpriu ou ambas cumpriram na mesma proporção, e <mark style="background:#fff88f">só entra na norma se for oneroso</mark>: <span class="g-cond">contratos a executar não onerosos ficam fora</span>. Para o oneroso, <span class="g-cond">antes</span> da provisão, reconhece-se o impairment dos ativos do contrato.
+> > >
+> > > **(A)** troca o critério: os custos inevitáveis são o <span class="g-cond">menor</span> entre cumprir e pagar a penalidade. **(C)** perdas operacionais futuras não geram provisão. **(D)** corta a exceção: a regra é "não se aplica a contratos a executar, a menos que sejam onerosos". **(E)** troca "menor" por "maior".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Entra na norma? | Tratamento |
+> > > | --- | --- | --- |
+> > > | Contrato a executar **não oneroso** | Não | fora do alcance (itens 12 e 78) |
+> > > | Contrato **oneroso** | Sim | provisão pela obrigação líquida; **menor** custo de encerramento (itens 76 e 79); impairment dos ativos antes (item 80) |
+> > > | Perda operacional **futura** | Não | sem provisão; testa-se a recuperabilidade do ativo (itens 73 e 75) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Contrato a executar" e "contrato oneroso" parecem a mesma coisa, mas o primeiro é só o contrato em que ninguém (ou ambos na mesma proporção) cumpriu; só quando é oneroso a norma o alcança. O distrator corta a exceção do item 1(c)/12.
+> >
+> > > [!quote]- 📜 Texto literal — itens 12, 78 e 80, NBC TSP 03 (R1)
+> > > 12. Esta Norma não se aplica a contratos a executar, a menos que sejam onerosos.
+> > >
+> > > 78. Muitos contratos relacionados a transações com contraprestação (por exemplo, algumas ordens de compra rotineiras) podem ser cancelados sem que seja paga compensação a um terceiro, de modo a inexistir obrigação. Já outros estabelecem tanto direitos quanto obrigações para cada uma das partes do contrato. Quando o contrato ficar caracterizado como oneroso, ele entra no alcance desta Norma, e o passivo existe e deve ser reconhecido. Contratos a executar não onerosos não se encaixam no alcance desta Norma.
+> > >
+> > > 80. Antes da provisão para contrato oneroso ser estabelecida separadamente, a entidade deve reconhecer qualquer perda por redução ao valor recuperável que tenha ocorrido nos ativos inerentes a esse contrato (ver NBC TSP 09 e NBC TSP 10).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Perda futura e contrato oneroso]] · Fonte: nota:1046; PDF `NBCTSP03(R1).pdf`, p. 3 e 17. O lastro é o dispositivo, não a questão. Grifado em vermelho na nota: contratos a executar não onerosos ficam fora.
+
 ### 12/10
 
 > [!calendar]- 📅 12/10/2026 (7 dúvidas · clique para expandir)

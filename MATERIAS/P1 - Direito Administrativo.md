@@ -63,14 +63,14 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 # Bloco A:
 
 ## - Conceito de administração pública sob os aspectos orgânico, formal e material.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Fontes do direito administrativo: doutrina e jurisprudência na formação do direito administrativo. Lei formal. Regulamentos administrativos, estatutos e regimentos; instruções; princípios gerais; tratados internacionais; costume.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ## - Ausência de Competência: agente de fato.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Poderes da Administração.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 A avocação é o ato discricionário mediante o qual **o superior hierárquico traz para si o exercício temporário de determinada competência** atribuída por lei a um subordinado. De um modo geral, a doutrina enfatiza que a avocação de competência deve ser medida excepcional e devidamente fundamentada. Ainda, prelecionam os principais autores que a avocação não é possível quando se tratar de **competência exclusiva do subordinado**, o que nos parece irrefutavelmente lógico.
 
@@ -78,7 +78,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 
 ## - Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 **Centralização x Descentralização x Desconcentração**
 
@@ -190,7 +190,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: aqui está o detalhamento distintivo entre consórcio público (personalidade jurídica própria) e convênio (sem personalidade jurídica, mera cooperação).
 ## - Ato administrativo e fatos da administração pública.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 
 
@@ -229,7 +229,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 ![[Pasted image 20260823125124.png]]
 
 ## - Controle da administração pública no direito brasileiro.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 **Conceito**: conjunto de mecanismos jurídicos e administrativos de fiscalização e correção da atuação estatal, para assegurar que a Administração observe a **legalidade** (e a juridicidade, em sentido amplo — princípios) e persiga o **interesse público** (mérito).
 
@@ -348,7 +348,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > **O passo a passo:**
 > 1. **Contas do Presidente/Governador/Prefeito**: TCU emite **parecer prévio** (opinativo, mas só pode ser afastado por decisão de **2/3** dos membros da Casa Legislativa) — quem **julga** é o **Legislativo**.
 > 2. **Contas de administradores e demais responsáveis** (ordenadores de despesa, gestores de autarquias etc.): o TCU **julga diretamente**, sem passar pelo Legislativo — a decisão, se imputar débito ou multa, tem **eficácia de título executivo extrajudicial** (CF, art. 71, § 3º).
-> 3. **Sustar ato**: o TCU pode sustar diretamente, comunicando ao Legislativo. **Sustar contrato**: o TCU **não pode sustar diretamente** — comunica ao Legislativo, que aciona o Executivo; só se ninguém agir em 90 dias o TCU decide.
+> 3. **Sustar ato**: <mark style="background:rgba(255,0,0,0.25)">o TCU pode sustar diretamente</mark>, comunicando ao Legislativo. **Sustar contrato**: o TCU <mark style="background:rgba(255,0,0,0.25)">**não pode sustar diretamente**</mark> — comunica ao Legislativo, que aciona o Executivo; só se ninguém agir em 90 dias o TCU decide.
 >
 > **O erro clássico:** dizer que o TCU "julga as contas do Presidente" (ele só aprecia/emite parecer — quem julga é o Congresso); achar que o TCU pode sustar contrato do mesmo jeito que sustar um ato administrativo comum (o rito para contrato é mais longo, passando pelo Legislativo e pelo Executivo antes).
 
@@ -410,18 +410,573 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 
 ## - Terceiro Setor (OS, OSCIP, OSC, ...)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ![[Pasted image 20260815133107.png|489]]
 
 
 
 ## - Processo Administrativo Federal (Lei nº 9.784/1999).
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 - #jurisprudencia 
 - STF: embora os entes federativos tenham competência para legislar sobre processo administrativo, <mark style="background:rgba(240, 167, 216, 0.55)">não podem fixar prazo decadencial diverso do previsto na Lei nº 9.784/1999 (art. 54, prazo geral de 5 anos)</mark>, sob pena de ofensa à isonomia entre entes federativos. ⚠️ Declarou inconstitucional o art. 10, I, da Lei paulista nº 10.177/1998, que previa prazo de 10 anos para a Administração anular atos administrativos favoráveis ao administrado.
-## - Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.
+
+**Como a banca cobra a lei (PDF, p. 4 e 5, levantamento do professor sobre 2017 e 2018; amostra pequena):** a cobrança é de "letra fria da lei". Na FCC (21 questões), os recursos (arts. 56, 59, 61, 63 e 65) somam 23,8%, o art. 2º 14,3% e o art. 13, II, 9,5%. No CESPE (48 questões), os arts. 56 a 65 somam 33,3%, o art. 2º 8,3% e os arts. 11 e 50, 6,3% cada.
+
+### Âmbito e princípios (arts. 1º e 2º)
 - [ ] status [dom:: 0] [peso:: 2]
+
+- A lei traz <mark style="background:#fff88f">normas básicas sobre o processo administrativo na Administração Federal direta e indireta</mark>, para proteger os direitos dos administrados e cumprir melhor os fins da Administração (art. 1º, PDF p. 6).
+- Aplica-se <span class="g-comp">também aos Poderes Legislativo e Judiciário da União</span>, <span class="g-cond">quando no desempenho de função administrativa</span> (art. 1º, § 1º).
+- **Órgão** é a unidade de atuação que integra a estrutura da Administração (direta ou indireta); **entidade** é a unidade de atuação **dotada de personalidade jurídica**; **autoridade** é o servidor ou agente com **poder de decisão** (art. 1º, § 2º, I a III).
+- O art. 2º lista 11 princípios (legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência). O parágrafo único traz 13 critérios do processo. Destaques do parágrafo único: <span class="g-cond">vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei</span> (II); <span class="g-cond">vedada a promoção pessoal</span> de agentes ou autoridades (III); <span class="g-cond">vedadas obrigações, restrições e sanções além do estritamente necessário</span> (VI); <span class="g-cond">proibição de cobrança de despesas processuais, ressalvadas as previstas em lei</span> (XI); <mark style="background:#fff88f">impulsão de ofício</mark> (XII); <span class="g-cond">vedada a aplicação retroativa de nova interpretação</span> (XIII).
+
+Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a classificação do professor, não texto de lei.
+
+| Expressos no art. 2º | Implícitos (segundo o esquema) |
+| --- | --- |
+| legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público, eficiência | boa-fé, publicidade, imparcialidade, formalismo moderado (informalismo), impessoalidade, gratuidade, oficialidade |
+
+> [!quote]- Texto literal: arts. 1º e 2º (Lei 9.784/1999, PDF p. 6 a 9)
+> Art. 1º Esta Lei estabelece normas básicas sobre o processo administrativo no âmbito da Administração Federal direta e indireta, visando, em especial, à proteção dos direitos dos administrados e ao melhor cumprimento dos fins da Administração.
+>
+> § 1º Os preceitos desta Lei também se aplicam aos órgãos dos Poderes Legislativo e Judiciário da União, quando no desempenho de função administrativa.
+>
+> § 2º Para os fins desta Lei, consideram-se:
+> I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;
+> II - entidade - a unidade de atuação dotada de personalidade jurídica;
+> III - autoridade - o servidor ou agente público dotado de poder de decisão.
+>
+> Art. 2º A Administração Pública obedecerá, dentre outros, aos princípios da legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.
+>
+> Parágrafo único. Nos processos administrativos serão observados, entre outros, os critérios de:
+> I - atuação conforme a lei e o Direito;
+> II - atendimento a fins de interesse geral, vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei;
+> III - objetividade no atendimento do interesse público, vedada a promoção pessoal de agentes ou autoridades;
+> IV - atuação segundo padrões éticos de probidade, decoro e boa-fé;
+> V - divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição;
+> VI - adequação entre meios e fins, vedada a imposição de obrigações, restrições e sanções em medida superior àquelas estritamente necessárias ao atendimento do interesse público;
+> VII - indicação dos pressupostos de fato e de direito que determinarem a decisão;
+> VIII - observância das formalidades essenciais à garantia dos direitos dos administrados;
+> IX - adoção de formas simples, suficientes para propiciar adequado grau de certeza, segurança e respeito aos direitos dos administrados;
+> X - garantia dos direitos à comunicação, à apresentação de alegações finais, à produção de provas e à interposição de recursos, nos processos de que possam resultar sanções e nas situações de litígio;
+> XI - proibição de cobrança de despesas processuais, ressalvadas as previstas em lei;
+> XII - impulsão, de ofício, do processo administrativo, sem prejuízo da atuação dos interessados;
+> XIII - interpretação da norma administrativa da forma que melhor garanta o atendimento do fim público a que se dirige, vedada aplicação retroativa de nova interpretação.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Princípios Fundamentais (art. 1º a 4º);]]: os princípios da CF; a lei federal repete e detalha os do processo.
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #4099196 (IBAM) foi nos arts. 2º e 3º desta lei.
+
+### Direitos, deveres, início e interessados (arts. 3º a 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark style="background:#fff88f">O processo pode iniciar-se de ofício ou a pedido do interessado</mark> (art. 5º, PDF p. 13). O requerimento é <span class="g-cond">por escrito, salvo os casos em que se admite solicitação oral</span>, com cinco dados: órgão ou autoridade, identificação do interessado ou de quem o represente, domicílio ou local de comunicações, pedido com fatos e fundamentos, data e assinatura (art. 6º).
+- <span class="g-cond">É vedada a recusa imotivada de recebimento de documentos</span>; o servidor deve **orientar** o interessado a suprir falhas (art. 6º, p.u.). Os órgãos devem ter **modelos padronizados** para pretensões equivalentes (art. 7º). Pedidos de vários interessados com conteúdo e fundamentos idênticos podem ir em **um só requerimento**, salvo preceito legal em contrário (art. 8º).
+- São **interessados** (art. 9º, p. 15): quem inicia o processo como titular de direitos ou interesses individuais, ou por representação; quem não o iniciou mas pode ser **afetado** pela decisão; as organizações e associações representativas (direitos e interesses **coletivos**); as pessoas ou associações legalmente constituídas (direitos ou interesses **difusos**).
+- São **capazes** os maiores de <span class="g-num">dezoito anos</span>, salvo previsão especial em ato normativo próprio (art. 10).
+
+Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
+
+| Direitos perante a Administração (art. 3º) | Deveres do administrado (art. 4º) |
+| --- | --- |
+| ser tratado com respeito; as autoridades facilitam o exercício de direitos e o cumprimento de obrigações | expor os fatos conforme a verdade |
+| ter ciência da tramitação, vista dos autos, cópias e conhecer as decisões | proceder com lealdade, urbanidade e boa-fé |
+| formular alegações e apresentar documentos **antes da decisão**, que serão considerados | não agir de modo temerário |
+| fazer-se assistir, **facultativamente**, por advogado, salvo quando obrigatória a representação por lei | prestar as informações solicitadas e colaborar para esclarecer os fatos |
+
+> [!quote]- Texto literal: arts. 3º a 10 (Lei 9.784/1999, PDF p. 10 a 16)
+> Art. 3º O administrado tem os seguintes direitos perante a Administração, sem prejuízo de outros que lhe sejam assegurados:
+> I - ser tratado com respeito pelas autoridades e servidores, que deverão facilitar o exercício de seus direitos e o cumprimento de suas obrigações;
+> II - ter ciência da tramitação dos processos administrativos em que tenha a condição de interessado, ter vista dos autos, obter cópias de documentos neles contidos e conhecer as decisões proferidas;
+> III - formular alegações e apresentar documentos antes da decisão, os quais serão objeto de consideração pelo órgão competente;
+> IV - fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força de lei.
+>
+> Art. 4º São deveres do administrado perante a Administração, sem prejuízo de outros previstos em ato normativo:
+> I - expor os fatos conforme a verdade;
+> II - proceder com lealdade, urbanidade e boa-fé;
+> III - não agir de modo temerário;
+> IV - prestar as informações que lhe forem solicitadas e colaborar para o esclarecimento dos fatos.
+>
+> Art. 5º O processo administrativo pode iniciar-se de ofício ou a pedido de interessado.
+>
+> Art. 6º O requerimento inicial do interessado, salvo casos em que for admitida solicitação oral, deve ser formulado por escrito e conter os seguintes dados:
+> I - órgão ou autoridade administrativa a que se dirige;
+> II - identificação do interessado ou de quem o represente;
+> III - domicílio do requerente ou local para recebimento de comunicações;
+> IV - formulação do pedido, com exposição dos fatos e de seus fundamentos;
+> V - data e assinatura do requerente ou de seu representante.
+> Parágrafo único. É vedada à Administração a recusa imotivada de recebimento de documentos, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.
+>
+> Art. 7º Os órgãos e entidades administrativas deverão elaborar modelos ou formulários padronizados para assuntos que importem pretensões equivalentes.
+>
+> Art. 8º Quando os pedidos de uma pluralidade de interessados tiverem conteúdo e fundamentos idênticos, poderão ser formulados em um único requerimento, salvo preceito legal em contrário.
+>
+> Art. 9º São legitimados como interessados no processo administrativo:
+> I - pessoas físicas ou jurídicas que o iniciem como titulares de direitos ou interesses individuais ou no exercício do direito de representação;
+> II - aqueles que, sem terem iniciado o processo, têm direitos ou interesses que possam ser afetados pela decisão a ser adotada;
+> III - as organizações e associações representativas, no tocante a direitos e interesses coletivos;
+> IV - as pessoas ou as associações legalmente constituídas quanto a direitos ou interesses difusos.
+>
+> Art. 10. São capazes, para fins de processo administrativo, os maiores de dezoito anos, ressalvada previsão especial em ato normativo próprio.
+
+> [!tip]- Lupa: direitos do administrado e quem é interessado
+> **A ideia em uma frase:** a lei garante ao administrado ser ouvido **antes** de a Administração decidir, e define quem tem o direito de participar do processo.
+>
+> **O passo a passo:**
+> 1. Quem **inicia** o processo (por escrito, ou oral nos casos admitidos) é interessado, e a Administração não pode recusar o documento sem motivo: orienta e deixa suprir a falha.
+> 2. Quem **não iniciou**, mas pode ser afetado pela decisão, também é interessado, assim como as associações (interesses coletivos ou difusos).
+> 3. Todo interessado pode ver os autos, pedir cópias e apresentar alegações e documentos **antes** da decisão.
+> 4. O advogado é **facultativo**, a não ser que a lei exija representação. *(exemplo ilustrativo, sem lastro: um morador cujo imóvel será afetado por uma decisão e que não pediu o processo ainda é interessado pelo inciso II.)*
+>
+> **O erro clássico:** trocar "facultativamente" por "obrigatoriamente" para o advogado, ou dizer que as alegações podem ser feitas "antes **e depois**" da decisão; e esquecer que a recusa imotivada de documento é vedada. As provas do PDF (p. 11 e 12) trocam exatamente esses termos.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 5 (falta de defesa técnica por advogado no PAD não ofende a Constituição) combina com o advogado facultativo do art. 3º, IV.
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erros #4099196 e #2502984 (IBAM), nos arts. 3º, 6º p.u. e 9º.
+
+### Competência, delegação e avocação (arts. 11 a 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A competência é <mark style="background:#fff88f">irrenunciável</mark> e se exerce pelos órgãos a que foi atribuída como própria, <span class="g-cond">salvo delegação e avocação legalmente admitidas</span> (art. 11, PDF p. 16).
+- **Delegação** (art. 12): um órgão ou seu titular pode delegar **parte** da competência, se não houver impedimento legal, **mesmo a quem não lhe é subordinado**, quando conveniente por razões de índole **técnica, social, econômica, jurídica ou territorial**. Vale também de colegiado para seu presidente.
+- <span class="g-cond">Não podem ser delegados</span> (art. 13): a edição de **atos normativos**, a **decisão de recursos administrativos** e as matérias de **competência exclusiva** do órgão ou autoridade.
+- O ato de delegação e sua revogação são **publicados no meio oficial**. Deve especificar matérias e poderes, limites, duração, objetivos e recurso cabível, podendo ressalvar o exercício da atribuição. É <mark style="background:#fff88f">revogável a qualquer tempo</mark>. A decisão por delegação diz que é delegada e <span class="g-comp">considera-se editada pelo delegado</span> (art. 14).
+- **Avocação** (art. 15): <span class="g-cond">excepcional</span>, por motivos relevantes justificados, **temporária**, de competência de órgão **hierarquicamente inferior**.
+- Os órgãos divulgam publicamente a localização das sedes (art. 16). Sem competência legal específica, o processo começa perante a autoridade de **menor grau hierárquico** com competência para decidir (art. 17).
+
+Quadro: delegação × avocação.
+
+| | Delegação (arts. 12 a 14) | Avocação (art. 15) |
+| --- | --- | --- |
+| Sentido | para outro órgão ou titular, **mesmo não subordinado** | para si, de órgão **hierarquicamente inferior** |
+| Condição | conveniência (técnica, social, econômica, jurídica ou territorial) e ausência de impedimento legal | caráter **excepcional**, motivos relevantes e justificados |
+| Duração | pela duração fixada no ato; revogável a qualquer tempo | temporária |
+| Publicação | ato de delegação e revogação no meio oficial (o PDF, p. 19, destaca que a avocação não tem essa exigência) | — |
+| De quem é a decisão | do delegado (art. 14, § 3º) | — |
+
+> [!quote]- Texto literal: arts. 11 a 17 (Lei 9.784/1999, PDF p. 16 a 22)
+> Art. 11. A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
+>
+> Art. 12. Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.
+> Parágrafo único. O disposto no caput deste artigo aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes.
+>
+> Art. 13. Não podem ser objeto de delegação:
+> I - a edição de atos de caráter normativo;
+> II - a decisão de recursos administrativos;
+> III - as matérias de competência exclusiva do órgão ou autoridade.
+>
+> Art. 14. O ato de delegação e sua revogação deverão ser publicados no meio oficial.
+> § 1º O ato de delegação especificará as matérias e poderes transferidos, os limites da atuação do delegado, a duração e os objetivos da delegação e o recurso cabível, podendo conter ressalva de exercício da atribuição delegada.
+> § 2º O ato de delegação é revogável a qualquer tempo pela autoridade delegante.
+> § 3º As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado.
+>
+> Art. 15. Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.
+>
+> Art. 16. Os órgãos e entidades administrativas divulgarão publicamente os locais das respectivas sedes e, quando conveniente, a unidade fundacional competente em matéria de interesse especial.
+>
+> Art. 17. Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.
+
+> [!tip]- Lupa: o que se pode delegar e como se avoca
+> **A ideia em uma frase:** a competência é de quem a lei indicou e não se abre mão dela, mas a lei admite dois desvios controlados: a delegação (passar uma parte adiante) e a avocação (puxar para si).
+>
+> **O passo a passo:**
+> 1. Pergunte primeiro **o que** se quer delegar: atos normativos, decisão de recursos e competência exclusiva **nunca** (art. 13). Fora disso, sim.
+> 2. Se pode, o ato de delegação precisa ser **publicado**, dizer o que vai, os limites, a duração e o recurso cabível.
+> 3. A decisão tomada por delegação **diz que é delegada** e vale como decisão do **delegado**; a delegação pode ser retirada **a qualquer tempo**.
+> 4. Já a avocação só é cabível sobre órgão **inferior**, em caso **excepcional**, **justificada** e **temporária**.
+> *(exemplo ilustrativo, sem lastro: um diretor delega a assinatura de certidões a um chefe de outro setor, que não é seu subordinado, mas não pode delegar a decisão de um recurso.)*
+>
+> **O erro clássico:** dizer que a delegação exige **subordinação** (o art. 12 diz "ainda que não subordinados"), que a decisão de **recurso** pode ser delegada, que a avocação é a regra, ou que a decisão por delegação é do **delegante**. O art. 13 apareceu no erro de 08/10 (#3337899).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Poderes da Administração.]]: delegação e avocação decorrem da hierarquia administrativa.
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: o erro #3337899 (IBAM) envolveu o art. 13 desta lei, que veda a delegação de atos normativos, decisão de recursos e competência exclusiva.
+
+### Impedimento e suspeição (arts. 18 a 21)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark style="background:#fff88f">Impedimento</mark> (art. 18, PDF p. 23): o servidor ou autoridade que tem **interesse direto ou indireto** na matéria; que participou ou vá participar como **perito, testemunha ou representante** (ou se isso ocorre com cônjuge, companheiro ou parente e afins até o <span class="g-num">terceiro grau</span>); ou que **litiga**, judicial ou administrativamente, com o interessado ou com seu cônjuge ou companheiro.
+- Quem incorre em impedimento <span class="g-cond">deve comunicar o fato e abster-se de atuar</span>; a **omissão** do dever de comunicar é <mark style="background:#fff88f">falta grave</mark> para fins disciplinares (art. 19).
+- <mark style="background:#fff88f">Suspeição</mark> (art. 20): **amizade íntima** ou **inimizade notória** com algum dos interessados ou com seus cônjuges, companheiros, parentes e afins até o terceiro grau. É **arguida** (não é automática).
+- O **indeferimento** da alegação de suspeição cabe recurso, **sem efeito suspensivo** (art. 21).
+
+Quadro: impedimento × suspeição.
+
+| | Impedimento (arts. 18 e 19) | Suspeição (arts. 20 e 21) |
+| --- | --- | --- |
+| Gatilho | interesse na matéria; perito, testemunha ou representante; litígio com o interessado | amizade íntima ou inimizade notória |
+| Parentes alcançados | cônjuge, companheiro, parentes e afins até o 3º grau (no inciso II) | cônjuges, companheiros, parentes e afins até o 3º grau |
+| Dever | comunicar a autoridade e abster-se; omissão é falta grave | pode ser argüida |
+| Recurso | — | cabe contra o indeferimento, sem efeito suspensivo |
+
+> [!quote]- Texto literal: arts. 18 a 21 (Lei 9.784/1999, PDF p. 23 e 24)
+> Art. 18. É impedido de atuar em processo administrativo o servidor ou autoridade que:
+> I - tenha interesse direto ou indireto na matéria;
+> II - tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau;
+> III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.
+>
+> Art. 19. A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar.
+> Parágrafo único. A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares.
+>
+> Art. 20. Pode ser argüida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau.
+>
+> Art. 21. O indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo.
+
+> [!tip]- Lupa: impedimento e suspeição
+> **A ideia em uma frase:** impedimento é uma situação **objetiva** que tira o servidor do processo (interesse, atuação anterior, litígio); suspeição é uma relação **pessoal** (amizade ou inimizade) que precisa ser alegada.
+>
+> **O passo a passo:**
+> 1. Há interesse na matéria, atuação como perito, testemunha ou representante, ou litígio com o interessado? É **impedimento**: ele comunica e se afasta.
+> 2. Se é amizade íntima ou inimizade notória, é **suspeição**: alguém a argúi.
+> 3. Se a suspeição for **indeferida**, cabe recurso, mas ele **não suspende** o processo.
+>
+> **O erro clássico:** estender os parentes para o **quarto** grau (a lei diz terceiro), trocar "impedimento" por "suspeição" no mesmo enunciado, ou dar efeito **suspensivo** ao recurso contra o indeferimento. As provas do PDF (p. 23 e 30) usam essas trocas.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #2926827 (IBAM) incluía o art. 18, I.
+
+### Atos, intimação e instrução (arts. 22 a 47)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Forma, tempo, lugar e prazo dos atos (arts. 22 a 25, PDF p. 25 a 28)**
+- Os atos <mark style="background:#fff88f">não dependem de forma determinada</mark>, salvo se a lei exigir. Devem ser **escritos**, em vernáculo, com data, local e assinatura da autoridade (§ 1º). <span class="g-cond">O reconhecimento de firma só é exigido se houver dúvida de autenticidade</span> e a autenticação de cópias pode ser feita pelo órgão (§§ 2º e 3º). As páginas são numeradas e rubricadas (§ 4º).
+- Os atos se realizam em **dias úteis**, no horário normal; os já iniciados, cujo adiamento cause prejuízo, são concluídos depois (art. 23). Ocorrem, de preferência, na sede do órgão, e o interessado é cientificado se outro for o local (art. 25).
+
+**Intimação (arts. 26 a 28, p. 28 a 32)**
+- A intimação traz seis itens: identificação do intimado e do órgão; finalidade; data, hora e local; se deve comparecer pessoalmente ou por representante; <span class="g-cond">informação de que o processo continua independentemente do comparecimento</span>; fatos e fundamentos legais (§ 1º).
+- Antecedência mínima de <span class="g-prazo">três dias úteis</span> (§ 2º). Pode ser por ciência no processo, via postal com aviso de recebimento, telegrama ou outro meio que dê certeza da ciência; para interessados **indeterminados, desconhecidos ou de domicílio indefinido**, <span class="g-cond">publicação oficial</span> (§§ 3º e 4º).
+- A intimação feita sem observar a lei é **nula**, mas <mark style="background:#fff88f">o comparecimento do administrado supre a falta ou irregularidade</mark> (§ 5º). O desatendimento **não** importa reconhecimento da verdade dos fatos, **nem** renúncia a direito (art. 27). São objeto de intimação os atos que imponham deveres, ônus, sanções ou restrição a direitos e atividades (art. 28).
+
+**Instrução (arts. 29 a 47, p. 32 a 43)**
+- A instrução ocorre de ofício ou por impulsão do órgão, sem prejuízo de o interessado propor provas (art. 29). Os atos que exijam a atuação dos interessados fazem-se do modo **menos oneroso** para eles (§ 2º). São <span class="g-cond">inadmissíveis as provas obtidas por meios ilícitos</span> (art. 30).
+- **Ônus da prova:** cabe ao interessado provar os fatos que alegou (art. 36). Se os dados estão em documentos da própria Administração ou de outro órgão, o órgão **providencia de ofício** (art. 37).
+- O interessado pode, na instrução e **antes da decisão**, juntar documentos e pareceres, requerer diligências e perícias e alegar; as provas são consideradas na motivação (art. 38). Só se recusam, **por decisão fundamentada**, provas <span class="g-cond">ilícitas, impertinentes, desnecessárias ou protelatórias</span> (§ 2º).
+- Se os dados pedidos ao interessado são necessários e ele **não atende no prazo**, o processo é **arquivado** (art. 40); se a intimação para prova não for atendida, o órgão pode, se a matéria for relevante, suprir de ofício, sem se eximir de decidir (art. 39, p.u.). Intimação de prova ou diligência: antecedência mínima de <span class="g-prazo">três dias úteis</span> (art. 41).
+- **Parecer obrigatório de órgão consultivo:** emitido em até <span class="g-prazo">15 dias</span> (art. 42). Se é **vinculante** e atrasa, o processo **não tem seguimento**; se é **não vinculante**, o processo prossegue e pode ser decidido **sem ele**, sem prejuízo da responsabilidade de quem se omitiu. Atraso em **laudo técnico** de órgão: pede-se laudo a outro órgão de capacidade equivalente (art. 43).
+- Encerrada a instrução, o interessado tem **até dez dias** para se manifestar, salvo prazo legal diverso (art. 44). Em **risco iminente**, a Administração pode adotar providências acauteladoras, motivadamente, **sem** prévia manifestação do interessado (art. 45). O interessado tem direito a vista, certidões e cópias, ressalvados dados de terceiros protegidos por sigilo ou pelo direito à privacidade, honra e imagem (art. 46). O órgão de instrução **que não decide** elabora **relatório** com proposta de decisão (art. 47).
+
+Quadro: consulta pública × audiência pública (arts. 31 a 34).
+
+| | Consulta pública (art. 31) | Audiência pública (art. 32) |
+| --- | --- | --- |
+| Quem decide abrir | o órgão competente, por **despacho motivado** | a **autoridade**, a seu juízo |
+| Quando | assunto de **interesse geral**, **antes da decisão**, se não houver prejuízo para a parte interessada | diante da **relevância** da questão, antes da decisão |
+| Forma | divulgação por meios oficiais; prazo para alegações escritas; qualquer pessoa pode examinar os autos | debates sobre a matéria do processo |
+| Efeito | comparecer **não** confere a condição de interessado, mas garante **resposta fundamentada** (que pode ser comum às alegações iguais) | — |
+
+Os resultados da consulta, da audiência e de outros meios de participação (art. 33) são apresentados **com a indicação do procedimento adotado** (art. 34). Reunião conjunta com outros órgãos lavra-se ata, juntada aos autos (art. 35).
+
+Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositivo na linha do tempo).
+
+| Prazo | Dispositivo | Para quê |
+| --- | --- | --- |
+| 5 dias (até o dobro, se justificado) | art. 24 | atos do órgão e dos administrados, sem disposição específica, salvo força maior |
+| 3 dias úteis (mínimo) | arts. 26, § 2º, e 41 | antecedência da intimação e da intimação de prova ou diligência |
+| 15 dias | art. 42 | parecer obrigatório de órgão consultivo (salvo norma especial ou necessidade comprovada) |
+| 10 dias (máximo) | art. 44 | manifestação do interessado, encerrada a instrução |
+| 30 dias (prorrogável por igual período, motivadamente) | art. 49 | decisão, concluída a instrução |
+| 10 dias | art. 59 | interposição do recurso, da ciência ou divulgação oficial da decisão |
+| 5 dias | art. 56, § 1º | reconsideração pela autoridade que decidiu, antes de subir o recurso |
+| 5 dias úteis | art. 62 | alegações dos demais interessados no recurso |
+| 30 dias (prorrogável por igual período, com justificativa explícita) | art. 59, §§ 1º e 2º | decisão do recurso, do recebimento dos autos |
+
+> [!quote]- Texto literal: arts. 22 a 47 (Lei 9.784/1999, PDF p. 25 a 43)
+> Art. 22. Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir.
+> § 1º Os atos do processo devem ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável.
+> § 2º Salvo imposição legal, o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade.
+> § 3º A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.
+> § 4º O processo deverá ter suas páginas numeradas seqüencialmente e rubricadas.
+>
+> Art. 23. Os atos do processo devem realizar-se em dias úteis, no horário normal de funcionamento da repartição na qual tramitar o processo.
+> Parágrafo único. Serão concluídos depois do horário normal os atos já iniciados, cujo adiamento prejudique o curso regular do procedimento ou cause dano ao interessado ou à Administração.
+>
+> Art. 24. Inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de cinco dias, salvo motivo de força maior.
+> Parágrafo único. O prazo previsto neste artigo pode ser dilatado até o dobro, mediante comprovada justificação.
+>
+> Art. 25. Os atos do processo devem realizar-se preferencialmente na sede do órgão, cientificando-se o interessado se outro for o local de realização.
+>
+> Art. 26. O órgão competente perante o qual tramita o processo administrativo determinará a intimação do interessado para ciência de decisão ou a efetivação de diligências.
+> § 1º A intimação deverá conter:
+> I - identificação do intimado e nome do órgão ou entidade administrativa;
+> II - finalidade da intimação;
+> III - data, hora e local em que deve comparecer;
+> IV - se o intimado deve comparecer pessoalmente, ou fazer-se representar;
+> V - informação da continuidade do processo independentemente do seu comparecimento;
+> VI - indicação dos fatos e fundamentos legais pertinentes.
+> § 2º A intimação observará a antecedência mínima de três dias úteis quanto à data de comparecimento.
+> § 3º A intimação pode ser efetuada por ciência no processo, por via postal com aviso de recebimento, por telegrama ou outro meio que assegure a certeza da ciência do interessado.
+> § 4º No caso de interessados indeterminados, desconhecidos ou com domicílio indefinido, a intimação deve ser efetuada por meio de publicação oficial.
+> § 5º As intimações serão nulas quando feitas sem observância das prescrições legais, mas o comparecimento do administrado supre sua falta ou irregularidade.
+>
+> Art. 27. O desatendimento da intimação não importa o reconhecimento da verdade dos fatos, nem a renúncia a direito pelo administrado.
+> Parágrafo único. No prosseguimento do processo, será garantido direito de ampla defesa ao interessado.
+>
+> Art. 28. Devem ser objeto de intimação os atos do processo que resultem para o interessado em imposição de deveres, ônus, sanções ou restrição ao exercício de direitos e atividades e os atos de outra natureza, de seu interesse.
+>
+> Art. 29. As atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizam-se de ofício ou mediante impulsão do órgão responsável pelo processo, sem prejuízo do direito dos interessados de propor atuações probatórias.
+> § 1º O órgão competente para a instrução fará constar dos autos os dados necessários à decisão do processo.
+> § 2º Os atos de instrução que exijam a atuação dos interessados devem realizar-se do modo menos oneroso para estes.
+>
+> Art. 30. São inadmissíveis no processo administrativo as provas obtidas por meios ilícitos.
+>
+> Art. 31. Quando a matéria do processo envolver assunto de interesse geral, o órgão competente poderá, mediante despacho motivado, abrir período de consulta pública para manifestação de terceiros, antes da decisão do pedido, se não houver prejuízo para a parte interessada.
+> § 1º A abertura da consulta pública será objeto de divulgação pelos meios oficiais, a fim de que pessoas físicas ou jurídicas possam examinar os autos, fixando-se prazo para oferecimento de alegações escritas.
+> § 2º O comparecimento à consulta pública não confere, por si, a condição de interessado do processo, mas confere o direito de obter da Administração resposta fundamentada, que poderá ser comum a todas as alegações substancialmente iguais.
+>
+> Art. 32. Antes da tomada de decisão, a juízo da autoridade, diante da relevância da questão, poderá ser realizada audiência pública para debates sobre a matéria do processo.
+>
+> Art. 33. Os órgãos e entidades administrativas, em matéria relevante, poderão estabelecer outros meios de participação de administrados, diretamente ou por meio de organizações e associações legalmente reconhecidas.
+>
+> Art. 34. Os resultados da consulta e audiência pública e de outros meios de participação de administrados deverão ser apresentados com a indicação do procedimento adotado.
+>
+> Art. 35. Quando necessária à instrução do processo, a audiência de outros órgãos ou entidades administrativas poderá ser realizada em reunião conjunta, com a participação de titulares ou representantes dos órgãos competentes, lavrando-se a respectiva ata, a ser juntada aos autos.
+>
+> Art. 36. Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever atribuído ao órgão competente para a instrução e do disposto no art. 37 desta Lei.
+>
+> Art. 37. Quando o interessado declarar que fatos e dados estão registrados em documentos existentes na própria Administração responsável pelo processo ou em outro órgão administrativo, o órgão competente para a instrução proverá, de ofício, à obtenção dos documentos ou das respectivas cópias.
+>
+> Art. 38. O interessado poderá, na fase instrutória e antes da tomada da decisão, juntar documentos e pareceres, requerer diligências e perícias, bem como aduzir alegações referentes à matéria objeto do processo.
+> § 1º Os elementos probatórios deverão ser considerados na motivação do relatório e da decisão.
+> § 2º Somente poderão ser recusadas, mediante decisão fundamentada, as provas propostas pelos interessados quando sejam ilícitas, impertinentes, desnecessárias ou protelatórias.
+>
+> Art. 39. Quando for necessária a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, serão expedidas intimações para esse fim, mencionando-se data, prazo, forma e condições de atendimento.
+> Parágrafo único. Não sendo atendida a intimação, poderá o órgão competente, se entender relevante a matéria, suprir de ofício a omissão, não se eximindo de proferir a decisão.
+>
+> Art. 40. Quando dados, atuações ou documentos solicitados ao interessado forem necessários à apreciação de pedido formulado, o não atendimento no prazo fixado pela Administração para a respectiva apresentação implicará arquivamento do processo.
+>
+> Art. 41. Os interessados serão intimados de prova ou diligência ordenada, com antecedência mínima de três dias úteis, mencionando-se data, hora e local de realização.
+>
+> Art. 42. Quando deva ser obrigatoriamente ouvido um órgão consultivo, o parecer deverá ser emitido no prazo máximo de quinze dias, salvo norma especial ou comprovada necessidade de maior prazo.
+> § 1º Se um parecer obrigatório e vinculante deixar de ser emitido no prazo fixado, o processo não terá seguimento até a respectiva apresentação, responsabilizando-se quem der causa ao atraso.
+> § 2º Se um parecer obrigatório e não vinculante deixar de ser emitido no prazo fixado, o processo poderá ter prosseguimento e ser decidido com sua dispensa, sem prejuízo da responsabilidade de quem se omitiu no atendimento.
+>
+> Art. 43. Quando por disposição de ato normativo devam ser previamente obtidos laudos técnicos de órgãos administrativos e estes não cumprirem o encargo no prazo assinalado, o órgão responsável pela instrução deverá solicitar laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.
+>
+> Art. 44. Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo máximo de dez dias, salvo se outro prazo for legalmente fixado.
+>
+> Art. 45. Em caso de risco iminente, a Administração Pública poderá motivadamente adotar providências acauteladoras sem a prévia manifestação do interessado.
+>
+> Art. 46. Os interessados têm direito à vista do processo e a obter certidões ou cópias reprográficas dos dados e documentos que o integram, ressalvados os dados e documentos de terceiros protegidos por sigilo ou pelo direito à privacidade, à honra e à imagem.
+>
+> Art. 47. O órgão de instrução que não for competente para emitir a decisão final elaborará relatório indicando o pedido inicial, o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente.
+
+> [!tip]- Lupa: os prazos da lei e a linha do tempo do processo
+> **A ideia em uma frase:** a lei tem muitos números parecidos (3, 5, 10, 15, 30), e a banca troca um pelo outro; o jeito de não errar é seguir a **linha do tempo** do processo.
+>
+> **O passo a passo:**
+> 1. **Intimação:** pelo menos 3 dias úteis de antecedência (arts. 26 e 41).
+> 2. **Instrução:** se precisa de parecer obrigatório, 15 dias (art. 42); sem prazo específico, os atos saem em 5 dias, que podem dobrar com justificativa (art. 24).
+> 3. **Encerrada a instrução:** o interessado tem até 10 dias para se manifestar (art. 44).
+> 4. **Decisão:** 30 dias, prorrogáveis por igual período, com motivação (art. 49).
+> 5. **Recurso:** 10 dias para recorrer (art. 59); a autoridade tem 5 dias para reconsiderar (art. 56, § 1º); os demais interessados têm 5 dias úteis para alegar (art. 62); decisão do recurso em 30 dias, prorrogáveis (art. 59, §§ 1º e 2º).
+>
+> **O erro clássico:** colocar 40, 45 ou 20 dias onde a lei diz 30 (art. 49) ou 10 (art. 44). O erro de 29/09 (#2926827) foi marcar 40 dias para o art. 49. Cuidado também com "dias úteis": a intimação e a intimação de prova (3) e as alegações no recurso (5) são em **dias úteis**; os demais prazos em dias contam-se de modo contínuo (art. 66, § 2º).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a Lei 14.133 também prevê audiência e consulta públicas (art. 21), com regime próprio.
+> - [[ERRO DIREITO ADMINISTRATIVO#24/10]]: o erro #3364447 (art. 29 da LINDB, consulta pública facultativa para atos normativos) é outra norma, mas o mesmo tema de participação.
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: erro #2926827 (art. 49: 30 dias, e não 40).
+
+### Decisão e motivação (arts. 48 a 50)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A Administração tem o <mark style="background:#fff88f">dever de explicitamente emitir decisão</mark> nos processos e sobre solicitações ou reclamações, em matéria de sua competência (art. 48, PDF p. 43). Concluída a instrução, decide em até <span class="g-prazo">30 dias</span>, prorrogáveis por **igual período**, expressamente motivados (art. 49).
+- Devem ser **motivados**, com os fatos e fundamentos jurídicos (art. 50, p. 44), os atos que: neguem, limitem ou afetem direitos ou interesses; imponham ou agravem deveres, encargos ou sanções; decidam concurso ou seleção pública; dispensem ou declarem a inexigibilidade de licitação; decidam recursos; decorram de reexame de ofício; deixem de aplicar jurisprudência firmada ou discrepem de pareceres, laudos, propostas e relatórios oficiais; ou importem anulação, revogação, suspensão ou convalidação de ato.
+- A motivação deve ser <span class="g-cond">explícita, clara e congruente</span> e **pode consistir em declaração de concordância com fundamentos de pareceres anteriores**, que passam a integrar o ato (§ 1º). Em assuntos da mesma natureza, pode-se usar meio mecânico que reproduza os fundamentos, se não prejudicar direito ou garantia (§ 2º). Decisões de órgãos colegiados, comissões ou orais têm a motivação em **ata** ou termo escrito (§ 3º).
+
+> [!quote]- Texto literal: arts. 48 a 50 (Lei 9.784/1999, PDF p. 43 e 44)
+> Art. 48. A Administração tem o dever de explicitamente emitir decisão nos processos administrativos e sobre solicitações ou reclamações, em matéria de sua competência.
+>
+> Art. 49. Concluída a instrução de processo administrativo, a Administração tem o prazo de até trinta dias para decidir, salvo prorrogação por igual período expressamente motivada.
+>
+> Art. 50. Os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando:
+> I - neguem, limitem ou afetem direitos ou interesses;
+> II - imponham ou agravem deveres, encargos ou sanções;
+> III - decidam processos administrativos de concurso ou seleção pública;
+> IV - dispensem ou declarem a inexigibilidade de processo licitatório;
+> V - decidam recursos administrativos;
+> VI - decorram de reexame de ofício;
+> VII - deixem de aplicar jurisprudência firmada sobre a questão ou discrepem de pareceres, laudos, propostas e relatórios oficiais;
+> VIII - importem anulação, revogação, suspensão ou convalidação de ato administrativo.
+> § 1º A motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.
+> § 2º Na solução de vários assuntos da mesma natureza, pode ser utilizado meio mecânico que reproduza os fundamentos das decisões, desde que não prejudique direito ou garantia dos interessados.
+> § 3º A motivação das decisões de órgãos colegiados e comissões ou de decisões orais constará da respectiva ata ou de termo escrito.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o art. 49 foi o erro de prazo de 29/09 (#2926827).
+
+### Desistência e extinção (arts. 51 e 52)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O interessado pode, **por manifestação escrita**, <mark style="background:#fff88f">desistir total ou parcialmente do pedido</mark> ou **renunciar a direitos disponíveis** (art. 51, PDF p. 45).
+- Havendo vários interessados, a desistência ou a renúncia <span class="g-cond">atinge somente quem a formulou</span> (§ 1º).
+- Ela <span class="g-cond">não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige</span> (§ 2º).
+- O órgão pode **declarar extinto** o processo quando **exaurida sua finalidade** ou o objeto da decisão se tornar **impossível, inútil ou prejudicado** por fato superveniente (art. 52).
+
+> [!quote]- Texto literal: arts. 51 e 52 (Lei 9.784/1999, PDF p. 45 e 47)
+> Art. 51. O interessado poderá, mediante manifestação escrita, desistir total ou parcialmente do pedido formulado ou, ainda, renunciar a direitos disponíveis.
+> § 1º Havendo vários interessados, a desistência ou renúncia atinge somente quem a tenha formulado.
+> § 2º A desistência ou renúncia do interessado, conforme o caso, não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige.
+>
+> Art. 52. O órgão competente poderá declarar extinto o processo quando exaurida sua finalidade ou o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente.
+
+### Anulação, revogação e convalidação (arts. 53 a 55)
+- [ ] status [dom:: 0] [peso:: 2]
+
+O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]. Aqui fica o texto literal dos três artigos, para consulta.
+
+> [!quote]- Texto literal: arts. 53 a 55 (Lei 9.784/1999, PDF p. 49 a 51)
+> Art. 53. A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.
+>
+> Art. 54. O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.
+> § 1º No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.
+> § 2º Considera-se exercício do direito de anular qualquer medida de autoridade administrativa que importe impugnação à validade do ato.
+>
+> Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: art. 54 (5 anos, salvo má-fé), autotutela e Súmula 473 do STF.
+> - [[P1 - Direito Administrativo#- Ato administrativo e fatos da administração pública.]]: a anulação e a revogação como formas de extinção do ato.
+
+### Recurso administrativo e revisão (arts. 56 a 65)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Das decisões cabe recurso, por razões de **legalidade e de mérito** (art. 56, PDF p. 52). O recurso é dirigido à **autoridade que decidiu**, que, se não reconsiderar em <span class="g-prazo">cinco dias</span>, o encaminha à **autoridade superior** (§ 1º). <span class="g-cond">Salvo exigência legal, não depende de caução</span> (§ 2º). Se o recorrente alega violação de **súmula vinculante**, a autoridade explicita as razões da aplicabilidade ou não, antes de subir o recurso (§ 3º; art. 64-A).
+- Tramita no máximo por <span class="g-num">três instâncias</span> administrativas, salvo disposição legal diversa (art. 57). **Têm legitimidade** (art. 58): os titulares de direitos e interesses que forem parte; quem tem direitos ou interesses **indiretamente afetados**; as organizações e associações representativas (coletivos); os cidadãos ou associações (difusos).
+- **Prazo:** <span class="g-prazo">dez dias</span> para recorrer, da ciência ou divulgação oficial da decisão; sem prazo legal diverso, o recurso é decidido em <span class="g-prazo">trinta dias</span> do recebimento dos autos, prorrogáveis por igual período, com justificativa explícita (art. 59). O recurso é por requerimento com os fundamentos do pedido (art. 60).
+- **Efeito:** <mark style="background:#fff88f">o recurso não tem efeito suspensivo</mark>, salvo disposição legal em contrário. Havendo justo receio de prejuízo de difícil ou incerta reparação, a autoridade recorrida ou a imediatamente superior pode dar efeito suspensivo, de ofício ou a pedido (art. 61). Os demais interessados são intimados para alegar em <span class="g-prazo">cinco dias úteis</span> (art. 62).
+- **Não conhecimento** (art. 63): recurso interposto fora do prazo, perante órgão incompetente, por quem não é legitimado, ou após exaurida a esfera administrativa. Se o órgão é incompetente, <span class="g-cond">indica-se a autoridade competente e devolve-se o prazo</span> (§ 1º). O não conhecimento <span class="g-cond">não impede a revisão de ofício do ato ilegal, desde que não ocorrida preclusão administrativa</span> (§ 2º).
+- **Decisão do recurso** (art. 64): o órgão pode confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão, se a matéria for de sua competência. Se puder decorrer **gravame** para o recorrente, ele é **cientificado** para alegar antes da decisão.
+- Se o STF **acolhe reclamação por violação de súmula vinculante**, a autoridade prolatora e o órgão do recurso são cientificados e devem **adequar as futuras decisões** em casos semelhantes, sob pena de responsabilização pessoal cível, administrativa e penal (art. 64-B).
+- **Revisão do processo com sanção** (art. 65): a qualquer tempo, a pedido ou de ofício, com **fatos novos ou circunstâncias relevantes** que justifiquem a inadequação da sanção. <mark style="background:#fff88f">Da revisão não pode resultar agravamento da sanção</mark> (p.u.).
+
+Esquema do PDF (p. 67): no recurso (art. 64) admite-se a *reformatio in pejus*, ou seja, a decisão que **piora** a situação do recorrente, desde que ele seja cientificado para alegar; na revisão da sanção (art. 65, p.u.) **não** se admite agravamento.
+
+Quadro: recurso administrativo, o que a banca troca.
+
+| Ponto | Regra da lei | Troca vista nas questões do PDF |
+| --- | --- | --- |
+| Para quem se dirige | à autoridade que decidiu, que reconsidera em 5 dias ou sobe o recurso (art. 56, § 1º) | dirigir direto à autoridade superior |
+| Prazo para recorrer | 10 dias (art. 59) | 5, 15 ou 30 dias |
+| Prazo para decidir | 30 dias, prorrogável por igual período (art. 59, § 1º) | 10 dias |
+| Efeito suspensivo | não, em regra (art. 61); pode ser dado em caso de justo receio de prejuízo de difícil ou incerta reparação | "sempre tem" |
+| Instâncias | até 3, salvo lei diversa (art. 57) | 2 instâncias, ou única |
+| Caução | independe, salvo exigência legal (art. 56, § 2º) | "depende de depósito" |
+| Cabimento | legalidade e mérito (art. 56) | só legalidade |
+| Órgão incompetente | indica-se a autoridade competente e devolve-se o prazo (art. 63, § 1º) | "o recurso é arquivado" |
+| Agravamento | na decisão do recurso, com ciência do recorrente (art. 64); na revisão da sanção, vedado (art. 65, p.u.) | inverter os dois |
+
+> [!quote]- Texto literal: arts. 56 a 65 (Lei 9.784/1999, PDF p. 52 a 66)
+> Art. 56. Das decisões administrativas cabe recurso, em face de razões de legalidade e de mérito.
+> § 1º O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior.
+> § 2º Salvo exigência legal, a interposição de recurso administrativo independe de caução.
+> § 3º Se o recorrente alegar que a decisão administrativa contraria enunciado da súmula vinculante, caberá à autoridade prolatora da decisão impugnada, se não a reconsiderar, explicitar, antes de encaminhar o recurso à autoridade superior, as razões da aplicabilidade ou inaplicabilidade da súmula, conforme o caso. (Incluído pela Lei nº 11.417, de 2006).
+>
+> Art. 57. O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.
+>
+> Art. 58. Têm legitimidade para interpor recurso administrativo:
+> I - os titulares de direitos e interesses que forem parte no processo;
+> II - aqueles cujos direitos ou interesses forem indiretamente afetados pela decisão recorrida;
+> III - as organizações e associações representativas, no tocante a direitos e interesses coletivos;
+> IV - os cidadãos ou associações, quanto a direitos ou interesses difusos.
+>
+> Art. 59. Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida.
+> § 1º Quando a lei não fixar prazo diferente, o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente.
+> § 2º O prazo mencionado no parágrafo anterior poderá ser prorrogado por igual período, ante justificativa explícita.
+>
+> Art. 60. O recurso interpõe-se por meio de requerimento no qual o recorrente deverá expor os fundamentos do pedido de reexame, podendo juntar os documentos que julgar convenientes.
+>
+> Art. 61. Salvo disposição legal em contrário, o recurso não tem efeito suspensivo.
+> Parágrafo único. Havendo justo receio de prejuízo de difícil ou incerta reparação decorrente da execução, a autoridade recorrida ou a imediatamente superior poderá, de ofício ou a pedido, dar efeito suspensivo ao recurso.
+>
+> Art. 62. Interposto o recurso, o órgão competente para dele conhecer deverá intimar os demais interessados para que, no prazo de cinco dias úteis, apresentem alegações.
+>
+> Art. 63. O recurso não será conhecido quando interposto:
+> I - fora do prazo;
+> II - perante órgão incompetente;
+> III - por quem não seja legitimado;
+> IV - após exaurida a esfera administrativa.
+> § 1º Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.
+> § 2º O não conhecimento do recurso não impede a Administração de rever de ofício o ato ilegal, desde que não ocorrida preclusão administrativa.
+>
+> Art. 64. O órgão competente para decidir o recurso poderá confirmar, modificar, anular ou revogar, total ou parcialmente, a decisão recorrida, se a matéria for de sua competência.
+> Parágrafo único. Se da aplicação do disposto neste artigo puder decorrer gravame à situação do recorrente, este deverá ser cientificado para que formule suas alegações antes da decisão.
+>
+> Art. 64-A. Se o recorrente alegar violação de enunciado da súmula vinculante, o órgão competente para decidir o recurso explicitará as razões da aplicabilidade ou inaplicabilidade da súmula, conforme o caso. (Incluído pela Lei nº 11.417, de 2006).
+>
+> Art. 64-B. Acolhida pelo Supremo Tribunal Federal a reclamação fundada em violação de enunciado da súmula vinculante, dar-se-á ciência à autoridade prolatora e ao órgão competente para o julgamento do recurso, que deverão adequar as futuras decisões administrativas em casos semelhantes, sob pena de responsabilização pessoal nas esferas cível, administrativa e penal. (Incluído pela Lei nº 11.417, de 2006).
+>
+> Art. 65. Os processos administrativos de que resultem sanções poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes suscetíveis de justificar a inadequação da sanção aplicada.
+> Parágrafo único. Da revisão do processo não poderá resultar agravamento da sanção.
+
+> [!tip]- Lupa: o caminho do recurso administrativo
+> **A ideia em uma frase:** o recurso sobe por etapas curtas, com prazos curtos, e em regra **não paralisa** a decisão.
+>
+> **O passo a passo:**
+> 1. A decisão é comunicada. Em **10 dias** o interessado recorre, **à autoridade que decidiu**, com os fundamentos (legalidade e mérito).
+> 2. Essa autoridade tem **5 dias** para reconsiderar; se não o faz, envia à autoridade superior.
+> 3. Os demais interessados são intimados e têm **5 dias úteis** para alegar.
+> 4. O órgão superior decide em **30 dias** (prorrogáveis por igual período, com justificativa) e pode confirmar, modificar, anular ou revogar. Se for piorar a situação do recorrente, ele é **cientificado** antes para alegar.
+> 5. Durante tudo isso a decisão **continua valendo**, salvo efeito suspensivo concedido por justo receio de prejuízo de difícil reparação.
+> *(exemplo ilustrativo, sem lastro: um servidor multado recorre; o recurso não paralisa a multa, a menos que a autoridade conceda efeito suspensivo.)*
+>
+> **O erro clássico:** dar efeito suspensivo como regra, trocar os números (5, 10, 30), limitar o recurso à legalidade, exigir caução ou ter duas instâncias como teto. Note os dois "agravamentos": no recurso (art. 64) é admitido com ciência do recorrente; na revisão da sanção (art. 65) é vedado. Na FCC (2017 e 2018) o conjunto dos arts. 56, 59, 61, 63 e 65 é o grupo mais cobrado.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 21 (inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo) combina com o art. 56, § 2º (independe de caução, salvo exigência legal).
+> - [[ERRO DIREITO CONSTITUCIONAL#23/10]]: o erro #1768924 (PGE GO 2021) foi a reclamação ao STF contra decisão que viola a SV 56; o art. 64-B trata do efeito dessa reclamação sobre a decisão administrativa.
+
+### Prazos, sanções e prioridade (arts. 66 a 70)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contagem** (art. 66, PDF p. 68): os prazos começam da **cientificação oficial**, <span class="g-cond">excluindo o dia do começo e incluindo o do vencimento</span>. Prorrogam-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente ou com expediente encerrado antes da hora normal (§ 1º). Prazos em **dias** contam-se de modo **contínuo** (§ 2º). Em **meses ou anos**, de data a data; se no mês do vencimento não houver o dia equivalente, o termo é o **último dia do mês** (§ 3º).
+- <span class="g-cond">Salvo motivo de força maior devidamente comprovado, os prazos processuais não se suspendem</span> (art. 67).
+- As **sanções** terão natureza **pecuniária** ou consistirão em obrigação de **fazer ou de não fazer**, sempre com direito de defesa (art. 68).
+- Os processos administrativos **específicos** continuam a reger-se por lei própria, e a Lei 9.784 se aplica a eles **apenas subsidiariamente** (art. 69).
+- **Prioridade na tramitação** (art. 69-A, incluído pela Lei 12.008/2009): quem tem <span class="g-num">60 anos ou mais</span>, pessoa com **deficiência** física ou mental, e pessoa com doença grave (rol do inciso IV, ou outra doença grave, com conclusão da medicina especializada, ainda que adquirida após o início do processo). O interessado **requer**, com **prova** da condição, à autoridade competente; deferida a prioridade, os autos recebem **identificação própria**.
+
+Quadro: art. 69-A, quem tem prioridade.
+
+| Beneficiário | Observação |
+| --- | --- |
+| idade igual ou superior a **60 anos** | inciso I |
+| pessoa com **deficiência**, física ou mental | inciso II |
+| inciso III | **vetado** |
+| doença grave (tuberculose ativa, esclerose múltipla, neoplasia maligna, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget, contaminação por radiação, AIDS, ou outra doença grave) | inciso IV, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após o início do processo |
+
+> [!quote]- Texto literal: arts. 66 a 70 (Lei 9.784/1999, PDF p. 68 a 74)
+> Art. 66. Os prazos começam a correr a partir da data da cientificação oficial, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento.
+> § 1º Considera-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente ou este for encerrado antes da hora normal.
+> § 2º Os prazos expressos em dias contam-se de modo contínuo.
+> § 3º Os prazos fixados em meses ou anos contam-se de data a data. Se no mês do vencimento não houver o dia equivalente àquele do início do prazo, tem-se como termo o último dia do mês.
+>
+> Art. 67. Salvo motivo de força maior devidamente comprovado, os prazos processuais não se suspendem.
+>
+> Art. 68. As sanções, a serem aplicadas por autoridade competente, terão natureza pecuniária ou consistirão em obrigação de fazer ou de não fazer, assegurado sempre o direito de defesa.
+>
+> Art. 69. Os processos administrativos específicos continuarão a reger-se por lei própria, aplicando-se-lhes apenas subsidiariamente os preceitos desta Lei.
+>
+> Art. 69-A. Terão prioridade na tramitação, em qualquer órgão ou instância, os procedimentos administrativos em que figure como parte ou interessado: (Incluído pela Lei nº 12.008, de 2009).
+> I - pessoa com idade igual ou superior a 60 (sessenta) anos; (Incluído pela Lei nº 12.008, de 2009).
+> II - pessoa portadora de deficiência, física ou mental; (Incluído pela Lei nº 12.008, de 2009).
+> III - (VETADO) (Incluído pela Lei nº 12.008, de 2009).
+> IV - pessoa portadora de tuberculose ativa, esclerose múltipla, neoplasia maligna, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, hepatopatia grave, estados avançados da doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeficiência adquirida, ou outra doença grave, com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída após o início do processo. (Incluído pela Lei nº 12.008, de 2009).
+> § 1º A pessoa interessada na obtenção do benefício, juntando prova de sua condição, deverá requerê-lo à autoridade administrativa competente, que determinará as providências a serem cumpridas. (Incluído pela Lei nº 12.008, de 2009).
+> § 2º Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária. (Incluído pela Lei nº 12.008, de 2009).
+> § 3º (VETADO) (Incluído pela Lei nº 12.008, de 2009).
+> § 4º (VETADO) (Incluído pela Lei nº 12.008, de 2009).
+>
+> Art. 70. Esta Lei entra em vigor na data de sua publicação.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #2926827 também envolvia o art. 69-A, I (60 anos).
+
+> [!warning]- Pendência: decisão coordenada (arts. 49-A a 49-G)
+> O PDF não traz os arts. 49-A a 49-G, incluídos pela Lei 14.210/2021 (decisão coordenada, ligada ao erro #3544438 de 24/10). Falta o texto consolidado oficial; não complete por fora do PDF. Ver [[ERRO DIREITO ADMINISTRATIVO#24/10]].
+
+## - Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.
+- [ ] status [dom:: 1] [peso:: 2]
 - #status/1-leitura 
 
 Comprovação fática de tais situações no bojo dos autos do processo de responsabilização. Fundamentação: **Art. 12, § 2º, do Decreto nº 9.830/2019**.
@@ -437,7 +992,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 # Bloco B:
 
 ## - Responsabilidade Civil do Estado.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 **Evolução histórica** — da irresponsabilidade à responsabilidade objetiva:
 1. **Teoria da irresponsabilidade** (Estado absolutista — "The King can do no wrong"): superada, incompatível com o Estado de Direito.
@@ -543,7 +1098,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
 
 ## - Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Qualquer interessado** poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, devendo o pedido conter a **<mark class="prova" style="background:rgba(0,170,170,0.28)">identificação do requerente e a especificação da informação requerida.</mark>**
 
@@ -581,7 +1136,7 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
     
 ⚠️ _Os órgãos do Poder Judiciário e do Ministério Público informarão ao Conselho Nacional de Justiça e ao Conselho Nacional do Ministério Público, respectivamente, as decisões que, em grau de recurso, negarem acesso a informações de interesse público._
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
-- [x] status [dom:: 3] [peso:: 2] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-22
 
 **Alcance (art. 1º):** aplica-se ao tratamento de dados por pessoa natural ou jurídica, de direito público ou privado, inclusive nos meios digitais. Parágrafo único (EC 115/2022 + Lei nº 13.853): as normas gerais são de interesse nacional e devem ser observadas pela União, Estados, DF e Municípios.
 
@@ -745,7 +1300,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Eliminação (art. 16):** os dados são **eliminados** após o término, no âmbito e nos limites técnicos das atividades, **autorizada a conservação** para: (I) obrigação legal ou regulatória do controlador; (II) estudo por órgão de pesquisa, com anonimização sempre que possível; (III) transferência a terceiro, respeitados os requisitos da Lei; (IV) uso **exclusivo** do controlador, sem acesso de terceiro e com dados **anonimizados**.
 
 ## LGPD — Direitos do titular (arts. 17 a 22)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Titularidade (art. 17):** toda pessoa natural tem assegurada a titularidade de seus dados pessoais e garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade. (LGPD, p. 18)
 - **Rol do art. 18:** o titular obtém do controlador, a qualquer momento e mediante requisição, os direitos abaixo. (LGPD, p. 18-19)
@@ -773,7 +1328,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 21:** os dados referentes ao **exercício regular de direitos** pelo titular **não podem ser usados em seu prejuízo**. **Art. 22:** a defesa dos titulares pode ser exercida **em juízo**, individual ou coletivamente. (LGPD, p. 21)
 
 ## LGPD — Poder Público (arts. 23 a 32)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 **Regras (arts. 23 a 30)** (LGPD, p. 21-24):
 - **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **<mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade pública</mark>**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
@@ -852,7 +1407,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 35:** a **ANPD** define o conteúdo das **cláusulas-padrão** e verifica as cláusulas específicas, as normas corporativas globais e os selos, certificados e códigos de conduta. Pode designar **organismos de certificação**, que permanecem sob sua fiscalização (§ 3º), e rever ou anular os atos em desconformidade (§ 4º). **Art. 36:** as alterações nas garantias apresentadas devem ser **comunicadas à ANPD**. (LGPD, p. 26-27)
 
 ## LGPD — Agentes de tratamento e responsabilidade (arts. 37 a 45)
-- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-22
 
 **Controlador e operador (arts. 37 a 40)** (LGPD, p. 27):
 - **Art. 37:** <mark style="background:#fff88f">controlador e operador **mantêm registro**</mark> das operações de tratamento, especialmente quando baseado no **legítimo interesse**.
@@ -899,7 +1454,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - A regra do art. 44, parágrafo único, liga a responsabilidade ao dever de segurança do **art. 46**, tratado no heading "LGPD — Segurança e governança".
 
 ## LGPD — Segurança e governança (arts. 46 a 51)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 46:** os agentes de tratamento adotam medidas de segurança, técnicas e administrativas, aptas a proteger os dados de **acessos não autorizados** e de situações **acidentais ou ilícitas** de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado ou ilícito. A ANPD pode dispor sobre **padrões técnicos mínimos**, em especial para dados sensíveis (§ 1º). As medidas são observadas **desde a fase de concepção** do produto ou serviço **até a sua execução** (§ 2º). (LGPD, p. 30)
 - **Art. 47:** os agentes e qualquer pessoa que intervenha em uma das fases do tratamento garantem a segurança da informação **mesmo após o término** do tratamento. **Art. 49:** os sistemas são estruturados para atender aos requisitos de segurança, aos padrões de boas práticas e de governança e aos princípios da Lei. (LGPD, p. 30-31)
@@ -918,7 +1473,7 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados]]: o dever de segurança do art. 46 aplicado a bancos de dados.
 
 ## LGPD — Sanções administrativas (arts. 52 a 54)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os incisos VII a IX foram vetados. (LGPD, p. 33-35)
 
@@ -964,7 +1519,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: e a **LAI**, também ressalvada.
 
 ## LGPD — ANPD e CNPD (arts. 55-A a 59, 61 e 65)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **ANPD (arts. 55-A a 55-K)** (LGPD, p. 37-43):
 
@@ -1018,7 +1573,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 
 ## - Bens Públicos.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 **Conceito e classificação quanto à titularidade**: bens públicos são os que integram o patrimônio das pessoas jurídicas de direito público (União, Estados, DF, Municípios, autarquias e fundações públicas de direito público) — classificam-se, quanto à titularidade, em **federais, estaduais, distritais ou municipais**.
 
@@ -1061,9 +1616,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os requisitos de alienação de bens públicos (art. 76 da Lei 14.133/2021) estão detalhados nessa nota.
 
 ## - Intervenção do Estado na propriedade. 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Serviço Público.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **Conceito**: atividade material que a lei atribui ao Estado para que a exerça diretamente ou por meio de seus delegatários, com o objetivo de satisfazer necessidades coletivas, sob regime predominantemente de **direito público**. Três elementos compõem o conceito clássico (Celso Antônio Bandeira de Mello): (i) elemento **material** (a própria atividade prestada); (ii) elemento **subjetivo** (o Estado, por si ou por delegação); (iii) elemento **formal** (regime jurídico de direito público, ainda que parcialmente derrogado por normas de direito privado).
 
@@ -1120,7 +1675,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: a responsabilidade objetiva da concessionária, inclusive frente a terceiros não usuários (RE 591874, Tema 130), está detalhada nessa nota.
 
 ## - Convênios, Consórcios e Instrumentos Congêneres.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 # Bloco C:
 
@@ -1142,7 +1697,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
   ⚠️ Credenciamento e notória especialização (ex.: consultoria técnica de profissional renomado) são hipóteses de **inexigibilidade**, não de dispensa.
 
 ### Âmbito de aplicação (arts. 1º a 4º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 1º, caput e incisos — quem a lei alcança:** estabelece <mark style="background:#fff88f">normas gerais</mark> de licitação e contratação para as Administrações públicas <mark style="background:#fff88f">diretas, autárquicas e fundacionais</mark> da União, dos Estados, do DF e dos Municípios, e abrange (I) os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do DF e os do Legislativo dos Municípios, <span class="g-cond">quando no desempenho de função administrativa</span>; (II) os fundos especiais e as demais entidades controladas, direta ou indiretamente, pela Administração Pública. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 1º, §§ 1º a 5º — exceções e regimes especiais:** § 1º: <mark style="background:#fff88f">não são abrangidas</mark> as empresas públicas, as sociedades de economia mista e suas subsidiárias, regidas pela Lei 13.303/2016, <span class="g-cond">ressalvado o art. 178</span> (crimes em licitações). § 2º: as contratações das repartições sediadas no exterior obedecem às peculiaridades locais e aos princípios da lei, na forma de regulamentação específica de ministro de Estado. § 3º: nas licitações com recursos de empréstimo ou doação de agência oficial de cooperação estrangeira ou organismo financeiro de que o Brasil seja parte, podem ser admitidas (I) condições de acordos internacionais aprovados pelo Congresso e ratificados pelo Presidente e (II) condições peculiares das agências ou organismos, desde que (a) exigidas para obter o empréstimo ou doação, (b) não conflitem com os princípios constitucionais, (c) indicadas no contrato de empréstimo ou doação e com parecer favorável do órgão jurídico do contratante do financiamento antes da celebração (a alínea d foi vetada). § 4º: a documentação enviada ao Senado para autorizar o empréstimo faz referência a essas condições. § 5º: as contratações da gestão das reservas internacionais do País, inclusive serviços conexos, seguem ato normativo próprio do Banco Central, observado o art. 37, caput, da CF. *(PDF p.1)*
@@ -1214,7 +1769,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 3º Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato na aplicação dos limites previstos nos §§ 1º e 2º deste artigo.
 
 ### Definições (art. 6º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 6º, I–IX — sujeitos:** (I) **órgão**: unidade de atuação integrante da estrutura da Administração Pública; (II) **entidade**: <mark style="background:#fff88f">unidade de atuação dotada de personalidade jurídica</mark>; (III) **Administração Pública**: administração direta e indireta de todos os entes, inclusive as entidades de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas; (IV) **Administração**: <mark style="background:#fff88f">órgão ou entidade por meio do qual a Administração Pública atua</mark>; (V) **agente público**: quem, por eleição, nomeação, designação, contratação ou outra forma de vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica da Administração Pública; (VI) **autoridade**: agente público com poder de decisão; (VII) **contratante**: pessoa jurídica da Administração Pública responsável pela contratação; (VIII) **contratado**: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração; (IX) **licitante**: quem participa ou manifesta a intenção de participar da licitação (equiparado o fornecedor que, a pedido da Administração, oferece proposta). *(Lei 14.133/2021, PDF p.1)*
 - **Art. 6º, X–XII:** (X) **compra**: aquisição remunerada de bens, de uma só vez ou parcelada; <mark style="background:#fff88f">imediata é a de entrega em até 30 dias</mark> da ordem de fornecimento; (XI) **serviço**: atividade para obter utilidade, intelectual ou material, de interesse da Administração; (XII) **obra**: atividade <mark style="background:#fff88f">privativa, por lei, das profissões de arquiteto e engenheiro</mark> que implica intervenção no meio ambiente, inova o espaço físico ou altera substancialmente as características originais de bem imóvel. *(PDF p.1)*
@@ -1442,7 +1997,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > LX - agente de contratação: pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
 
 ### Objetivos, fases e formalidades (arts. 11 a 17)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 11 — objetivos:** (I) selecionar a proposta apta a gerar o <mark style="background:#fff88f">resultado de contratação mais vantajoso</mark>, inclusive quanto ao ciclo de vida do objeto; (II) tratamento isonômico e justa competição; (III) evitar contratações com sobrepreço, preços manifestamente inexequíveis e superfaturamento; (IV) incentivar a inovação e o desenvolvimento nacional sustentável. Parágrafo único: a **alta administração** é responsável pela governança das contratações e implementa processos e estruturas, inclusive de gestão de riscos e controles internos. *(PDF p.1)*
 - **Art. 12 — formalidades:** (I) documentos por escrito, com data, local e assinatura; (II) valores em moeda corrente nacional (ressalvado o art. 52); (III) <mark style="background:#fff88f">exigências meramente formais que não comprometam a qualificação ou a compreensão da proposta não afastam o licitante nem invalidam o processo</mark>; (IV) autenticidade de cópia perante agente da Administração, com original ou declaração de autenticidade por advogado; (V) reconhecimento de firma só em caso de dúvida, salvo imposição legal; (VI) atos preferencialmente digitais; (VII) <mark style="background:#fff88f">plano de contratações anual</mark>, na forma de regulamento. § 1º: o plano é divulgado em sítio eletrônico oficial. § 2º: permitida a assinatura digital com certificado ICP-Brasil. *(PDF p.1)*
@@ -1567,7 +2122,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > III - material e corpo técnico apresentados por empresa para fins de habilitação.
 
 ### Agentes da contratação (arts. 7º a 10)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 - **Art. 7º — quem pode ser designado:** a autoridade máxima do órgão ou da entidade (ou quem as normas de organização indicarem) promove <mark style="background:#fff88f">gestão por competências</mark> e designa agentes públicos para as funções essenciais à lei, que: (I) sejam, <span class="g-cond">preferencialmente</span>, servidor efetivo ou empregado público dos quadros permanentes; (II) tenham atribuições relacionadas a licitações e contratos ou formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo; (III) <span class="g-cond">não sejam cônjuge ou companheiro</span> de licitantes ou contratados habituais da Administração, nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o 3º grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 7º, §§ 1º e 2º — segregação de funções:** a autoridade observa o princípio da <mark style="background:#fff88f">segregação de funções</mark>, vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, para reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na contratação. § 2º: o caput e o § 1º, inclusive os requisitos, aplicam-se também aos órgãos de assessoramento jurídico e de controle interno. *(PDF p.1)*
@@ -1649,7 +2204,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Aplica-se o disposto no caput deste artigo inclusive na hipótese de o agente público não mais ocupar o cargo, emprego ou função em que foi praticado o ato questionado.
 
 ### Instrução do processo licitatório (arts. 18 a 27)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 18, caput — o que a fase preparatória abrange:** é caracterizada pelo **planejamento**; compatibiliza-se com o plano de contratações anual (art. 12, VII), sempre que elaborado, e com as leis orçamentárias; abrange: (I) descrição da necessidade fundamentada em **ETP**; (II) definição do objeto por termo de referência, anteprojeto, projeto básico ou executivo; (III) condições de execução e pagamento, garantias e condições de recebimento; (IV) <mark style="background:#fff88f">orçamento estimado, com as composições dos preços</mark>; (V) elaboração do edital; (VI) <mark style="background:#fff88f">minuta de contrato, quando necessária, anexo obrigatório do edital</mark>; (VII) regime de fornecimento, prestação ou execução, observada a economia de escala; (VIII) modalidade, critério de julgamento, modo de disputa e a adequação da combinação desses parâmetros, com o ciclo de vida do objeto; (IX) motivação circunstanciada das condições do edital (qualificação técnica por parcelas de maior relevância ou valor significativo, qualificação econômico-financeira, critérios de pontuação em melhor técnica ou técnica e preço, regras de consórcio); (X) análise dos riscos; (XI) motivação sobre o momento da divulgação do orçamento, observado o art. 24. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 18, §§ 1º a 3º — ETP:** § 1º: evidencia o problema e a melhor solução, para avaliar a viabilidade técnica e econômica, e conterá os 13 elementos (listados no bullet do art. 18 acima). § 2º: <mark style="background:#fff88f">deve conter ao menos os incisos I, IV, VI, VIII e XIII</mark> (necessidade, estimativas de quantidades, estimativa do valor, parcelamento ou não, posicionamento conclusivo) e, quando não contemplar os demais, <span class="g-cond">apresentar as devidas justificativas</span>. § 3º: no ETP para obras e serviços **comuns** de engenharia, se não houver prejuízo para aferir desempenho e qualidade, a especificação pode ser feita só em termo de referência ou projeto básico, dispensada a elaboração de projetos. *(PDF p.1)*
@@ -1843,7 +2398,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 27. Será divulgada, em sítio eletrônico oficial, a cada exercício financeiro, a relação de empresas favorecidas em decorrência do disposto no art. 26 desta Lei, com indicação do volume de recursos destinados a cada uma delas.
 
 ### Modalidades de licitação (arts. 28 a 32)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 28 — rol fechado:** <mark style="background:#fff88f">cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo</mark>. § 1º: além delas, a Administração pode usar os procedimentos auxiliares do art. 78. § 2º: <span class="g-cond">vedada</span> a criação de outras modalidades e a combinação das existentes. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 29 — pregão × concorrência:** os dois seguem o rito comum do art. 17; <mark style="background:#fff88f">adota-se o pregão sempre que o objeto tiver padrões de desempenho e qualidade que possam ser objetivamente definidos no edital, por especificações usuais de mercado</mark>. Parágrafo único: o pregão <span class="g-cond">não se aplica</span> a serviços técnicos especializados de natureza predominantemente intelectual e a obras e serviços de engenharia, <span class="g-cond">exceto</span> os serviços de engenharia do art. 6º, XXI, "a". *(PDF p.1)*
@@ -1943,7 +2498,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Os profissionais contratados para os fins do inciso XI do § 1º deste artigo assinarão termo de confidencialidade e abster-se-ão de atividades que possam configurar conflito de interesses.
 
 ### Critérios de julgamento (arts. 33 a 39)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 33 — os 6 critérios:** (I) menor preço; (II) maior desconto; (III) melhor técnica ou conteúdo artístico; (IV) técnica e preço; (V) <mark style="background:#fff88f">maior lance, no caso de leilão</mark>; (VI) maior retorno econômico. *(Lei 14.133/2021, PDF p.1)*
 - **Art. 34 — menor preço e maior desconto:** consideram o <mark style="background:#fff88f">menor dispêndio para a Administração</mark>, atendidos os parâmetros mínimos de qualidade do edital (vale também para técnica e preço, quando couber). § 1º: os custos indiretos (manutenção, utilização, reposição, depreciação, impacto ambiental e outros fatores do ciclo de vida) podem entrar no menor dispêndio, <span class="g-cond">sempre que objetivamente mensuráveis</span>, conforme regulamento. § 2º: o maior desconto tem como referência o <mark style="background:#fff88f">preço global fixado no edital</mark>, e o desconto é estendido aos eventuais termos aditivos. *(PDF p.1)*
@@ -2046,7 +2601,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - se a diferença entre a economia contratada e a efetivamente obtida for superior ao limite máximo estabelecido no contrato, o contratado sujeitar-se-á, ainda, a outras sanções cabíveis.
 
 ### Disposições setoriais (arts. 40 a 52)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 40, caput — planejamento de compras:** considera a expectativa de consumo anual e observa: (I) condições de aquisição e pagamento semelhantes às do setor privado; (II) <mark style="background:#fff88f">registro de preços</mark>, quando pertinente; (III) unidades e quantidades por consumo e utilização prováveis, com técnicas quantitativas adequadas, admitido o fornecimento contínuo; (IV) guarda e armazenamento que não deixem o material se deteriorar; (V) os princípios (a) da **padronização** (compatibilidade de especificações estéticas, técnicas ou de desempenho), (b) do **parcelamento**, quando for <span class="g-cond">tecnicamente viável e economicamente vantajoso</span>, e (c) da **responsabilidade fiscal** (despesa estimada comparada à prevista no orçamento). *(Lei 14.133/2021, PDF p.2)*
 - **Art. 40, §§ 1º a 4º:** § 1º: o termo de referência traz os elementos do art. 6º, XXIII, mais (I) especificação do produto, preferencialmente conforme catálogo eletrônico, (II) locais de entrega e regras de recebimento provisório e definitivo, (III) garantia, manutenção e assistência técnica. § 2º: no parcelamento, consideram-se a viabilidade de dividir em **lotes**, o aproveitamento do mercado local (economicidade, atendidos os parâmetros de qualidade) e o dever de ampliar a competição e evitar a concentração de mercado. § 3º: <mark style="background:#fff88f">o parcelamento não é adotado</mark> quando (I) a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar comprar o item do mesmo fornecedor; (II) o objeto for sistema único e integrado, com risco ao conjunto; (III) a padronização ou a escolha de marca levar a fornecedor exclusivo. § 4º: fundamentada no ETP, a Administração pode exigir que a manutenção e a assistência técnica sejam prestadas com deslocamento de técnico ou em unidade a distância compatível. *(PDF p.2)*
@@ -2240,7 +2795,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 6º Observados os termos desta Lei, o edital não poderá prever condições de habilitação, classificação e julgamento que constituam barreiras de acesso ao licitante estrangeiro, admitida a previsão de margem de preferência para bens produzidos no País e serviços nacionais que atendam às normas técnicas brasileiras, na forma definida no art. 26 desta Lei.
 
 ### Divulgação do edital (arts. 53 e 54)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 53 — controle prévio de legalidade:** ao final da fase preparatória, o processo segue ao <mark style="background:#fff88f">órgão de assessoramento jurídico</mark>, que faz o controle prévio de legalidade por análise jurídica da contratação. § 1º: no parecer, o órgão (I) aprecia o processo por critérios objetivos prévios de atribuição de prioridade e (II) redige em linguagem simples, clara e objetiva, apreciando todos os elementos indispensáveis à contratação e expondo os pressupostos de fato e de direito (o inciso III foi vetado). § 3º: encerrada a instrução técnica e jurídica, a autoridade determina a divulgação do edital (art. 54). § 4º: o órgão jurídico também faz o controle prévio das <mark style="background:#fff88f">contratações diretas, acordos, termos de cooperação, convênios, ajustes, adesões a atas de registro de preços</mark>, outros instrumentos congêneres e seus aditivos. § 5º: a análise jurídica é <span class="g-cond">dispensável</span> nas hipóteses definidas em ato da autoridade jurídica máxima, considerados o baixo valor, a baixa complexidade, a entrega imediata do bem ou o uso de minutas padronizadas pelo órgão jurídico. *(Lei 14.133/2021, PDF p.2)*
 - **Art. 54 — publicidade do edital:** o inteiro teor do edital e seus anexos são divulgados e mantidos no <mark style="background:#fff88f">Portal Nacional de Contratações Públicas (PNCP)</mark>. § 1º: é obrigatória, sem prejuízo, a publicação de <span class="g-cond">extrato</span> no Diário Oficial do ente (ou, no consórcio público, do ente de maior nível) e em <span class="g-cond">jornal diário de grande circulação</span>. § 2º: é facultada a divulgação adicional em sítio eletrônico oficial do ente, admitida a divulgação direta a interessados cadastrados. § 3º: após a homologação, os documentos da fase preparatória que não integraram o edital e seus anexos são disponibilizados no PNCP (e, se o órgão entender cabível, no sítio do § 2º). *(PDF p.2)*
@@ -2269,11 +2824,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 3º Após a homologação do processo licitatório, serão disponibilizados no Portal Nacional de Contratações Públicas (PNCP) e, se o órgão ou entidade responsável pela licitação entender cabível, também no sítio referido no § 2º deste artigo, os documentos elaborados na fase preparatória que porventura não tenham integrado o edital e seus anexos.
 
 ### Julgamento, habilitação e encerramento (arts. 55 a 71)
-- [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
 - **Art. 55 — prazos mínimos de propostas e lances** (contados da divulgação do edital): bens, <span class="g-prazo">8 dias úteis</span> em menor preço ou maior desconto e <span class="g-prazo">15</span> nas demais hipóteses; serviços e obras, <span class="g-prazo">10</span> em menor preço ou maior desconto para serviços comuns e obras e serviços comuns de engenharia, <span class="g-prazo">25</span> para serviços especiais e obras e serviços especiais de engenharia, <span class="g-prazo">60</span> na contratação integrada e <span class="g-prazo">35</span> na semi-integrada ou nas demais hipóteses; maior lance, <span class="g-prazo">15</span>; técnica e preço ou melhor técnica ou conteúdo artístico, <span class="g-prazo">35</span>. § 1º: modificações no edital implicam nova divulgação na mesma forma e os mesmos prazos, <span class="g-cond">exceto</span> quando a alteração não comprometer a formulação das propostas. § 2º: no SUS (Ministério da Saúde), os prazos podem, por decisão fundamentada, ser reduzidos até a metade. *(PDF p.2)*
-- **Arts. 56 e 57 — modo de disputa:** pode ser, isolada ou conjuntamente, (I) **aberto** (lances públicos e sucessivos, crescentes ou decrescentes) ou (II) **fechado** (propostas em sigilo até a data e hora de divulgação). § 1º: <span class="g-cond">o fechado isolado é vedado</span> em menor preço ou maior desconto. § 2º: <span class="g-cond">o aberto é vedado</span> em técnica e preço. § 3º: são intermediários os lances iguais ou inferiores ao maior já ofertado (maior lance) ou iguais ou superiores ao menor já ofertado (demais critérios). § 4º: se a diferença para o segundo colocado for de <span class="g-num">pelo menos 5%</span>, a Administração pode admitir o reinício da disputa aberta para as demais colocações. § 5º: em obras e serviços de engenharia, o vencedor reelabora e apresenta as planilhas de quantitativos, custos unitários, BDI e encargos sociais, adequadas ao valor final. Art. 57: o edital pode fixar intervalo mínimo de diferença entre os lances. *(PDF p.2)*
-- **Art. 58 — garantia de proposta:** pode ser exigida, na apresentação da proposta, como requisito de pré-habilitação. § 1º: não pode superar <span class="g-num">1%</span> do valor estimado. § 2º: é devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação. § 3º: a recusa em assinar o contrato ou em apresentar os documentos implica a <mark style="background:#fff88f">execução do valor integral</mark>. § 4º: pode ser prestada nas modalidades do art. 96, § 1º. *(PDF p.2)*
+- **Arts. 56 e 57 — modo de disputa:** pode ser, isolada ou conjuntamente, (I) **aberto** (lances públicos e sucessivos, crescentes ou decrescentes) ou (II) **fechado** (propostas em sigilo até a data e hora de divulgação). § 1º: <span class="g-cond">o fechado isolado é vedado</span> em menor preço ou maior desconto. § 2º: <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">o aberto é vedado</span> em técnica e preço</mark>. § 3º: são intermediários os lances iguais ou inferiores ao maior já ofertado (maior lance) ou iguais ou superiores ao menor já ofertado (demais critérios). § 4º: se a diferença para o segundo colocado for de <span class="g-num">pelo menos 5%</span>, a Administração pode admitir o reinício da disputa aberta para as demais colocações. § 5º: em obras e serviços de engenharia, o vencedor reelabora e apresenta as planilhas de quantitativos, custos unitários, BDI e encargos sociais, adequadas ao valor final. Art. 57: o edital pode fixar intervalo mínimo de diferença entre os lances. *(PDF p.2)*
+- **Art. 58 — garantia de proposta:** pode ser exigida, na apresentação da proposta, como requisito de pré-habilitação. § 1º: não pode superar <mark style="background:rgba(255,0,0,0.25)"><span class="g-num">1%</span></mark> do valor estimado. § 2º: é devolvida em <span class="g-prazo">10 dias úteis</span> da assinatura do contrato ou do fracasso da licitação. § 3º: a recusa em assinar o contrato ou em apresentar os documentos implica a <mark style="background:#fff88f">execução do valor integral</mark>. § 4º: pode ser prestada nas modalidades do art. 96, § 1º. *(PDF p.2)*
 - **Art. 59 — desclassificação:** são desclassificadas as propostas que (I) tenham <mark style="background:#fff88f">vícios insanáveis</mark>; (II) desobedeçam às especificações técnicas pormenorizadas do edital; (III) tenham preços inexequíveis ou <span class="g-cond">acima do orçamento estimado</span>; (IV) não demonstrem a exequibilidade, quando exigida; (V) desconformes com outras exigências insanáveis. § 1º: a conformidade pode ser verificada só na proposta mais bem classificada. § 2º: diligências para aferir a exequibilidade. § 3º: em engenharia e arquitetura, consideram-se o preço global, os quantitativos e os preços unitários relevantes, conforme o critério do edital. § 4º: em obras e serviços de engenharia, são inexequíveis as propostas <span class="g-num">inferiores a 75%</span> do valor orçado. § 5º: nas obras e serviços de engenharia, exige-se <mark style="background:#fff88f">garantia adicional</mark> do vencedor cuja proposta for <span class="g-num">inferior a 85%</span> do valor orçado, equivalente à diferença entre o orçado e a proposta. *(PDF p.2)*
 - **Art. 60 — desempate, nesta ordem:** (I) <mark style="background:#fff88f">disputa final</mark> (nova proposta em ato contínuo); (II) <mark style="background:#fff88f">avaliação do desempenho contratual prévio</mark>, preferencialmente por registros cadastrais; (III) ações de <mark style="background:#fff88f">equidade entre homens e mulheres</mark> no ambiente de trabalho, conforme regulamento; (IV) programa de <mark style="background:#fff88f">integridade</mark>, conforme orientações dos órgãos de controle. § 1º: persistindo a igualdade, preferência sucessiva a bens e serviços de (I) empresas estabelecidas no território do Estado ou DF do órgão licitante (ou, se for Município, do Estado em que se localiza), (II) empresas brasileiras, (III) empresas que invistam em pesquisa e desenvolvimento de tecnologia no País, (IV) empresas que comprovem a prática de mitigação (Lei 12.187/2009). § 2º: não prejudica o art. 44 da LC 123/2006. *(PDF p.2)*
 - **Art. 61 — negociação:** definido o resultado, a Administração <span class="g-cond">pode</span> negociar condições mais vantajosas com o primeiro colocado. § 1º: pode negociar com os demais, na ordem de classificação, quando o primeiro, mesmo após a negociação, for desclassificado por permanecer acima do preço máximo. § 2º: é conduzida por agente de contratação ou comissão de contratação e, concluída, tem o resultado <mark style="background:#fff88f">divulgado a todos os licitantes e anexado aos autos</mark>. *(PDF p.2)*
@@ -2393,7 +2948,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > I - aberto, hipótese em que os licitantes apresentarão suas propostas por meio de lances públicos e sucessivos, crescentes ou decrescentes;
 > II - fechado, hipótese em que as propostas permanecerão em sigilo até a data e hora designadas para sua divulgação.
 > § 1º A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto.
-> § 2º A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço.
+> § 2º A utilização do modo de disputa <mark style="background:rgba(255,0,0,0.25)">aberto será vedada quando adotado o critério de julgamento de técnica e preço</mark>.
 > § 3º Serão considerados intermediários os lances:
 > I - iguais ou inferiores ao maior já ofertado, quando adotado o critério de julgamento de maior lance;
 > II - iguais ou superiores ao menor já ofertado, quando adotados os demais critérios de julgamento.
@@ -2405,7 +2960,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: Art. 58 (Lei 14.133/2021, PDF p.2)
 > Art. 58. Poderá ser exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia a título de garantia de proposta, como requisito de pré-habilitação.
-> § 1º A garantia de proposta não poderá ser superior a 1% (um por cento) do valor estimado para a contratação.
+> § 1º A garantia de proposta não poderá ser superior a <mark style="background:rgba(255,0,0,0.25)">1% (um por cento)</mark> do valor estimado para a contratação.
 > § 2º A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.
 > § 3º Implicará execução do valor integral da garantia de proposta a recusa em assinar o contrato ou a não apresentação dos documentos para a contratação.
 > § 4º A garantia de proposta poderá ser prestada nas modalidades de que trata o § 1º do art. 96 desta Lei.
@@ -2538,7 +3093,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 4º O disposto neste artigo será aplicado, no que couber, à contratação direta e aos procedimentos auxiliares da licitação.
 
 ### Contratação direta (arts. 72 a 75)
-- [x] status [dom:: 3] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 
 - **Art. 72 — instrução do processo:** a contratação direta (inexigibilidade e dispensa) é instruída com: (I) documento de formalização de demanda e, se for o caso, ETP, análise de riscos, termo de referência, projeto básico ou executivo; (II) estimativa de despesa (art. 23); (III) parecer jurídico e pareceres técnicos, se for o caso; (IV) compatibilidade com a previsão orçamentária; (V) comprovação de que o contratado atende à habilitação e à qualificação mínima; (VI) <mark style="background:#fff88f">razão da escolha do contratado</mark>; (VII) <mark style="background:#fff88f">justificativa de preço</mark>; (VIII) autorização da autoridade competente. Parágrafo único: o ato que autoriza a contratação ou o extrato do contrato é divulgado e mantido em sítio eletrônico oficial. *(PDF p.2)*
 - **Art. 73:** na contratação direta indevida com <span class="g-cond">dolo, fraude ou erro grosseiro</span>, <mark style="background:#fff88f">o contratado e o agente público respondem solidariamente pelo dano ao erário</mark>, sem prejuízo de outras sanções. *(PDF p.2)*
@@ -2661,7 +3216,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 7º Não se aplica o disposto no § 1º deste artigo às contratações de até R$ 8.000,00 (oito mil reais) de serviços de manutenção de veículos automotores de propriedade do órgão ou entidade contratante, incluído o fornecimento de peças.
 
 ### Princípios (art. 5º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 5º:** na aplicação da lei serão observados <mark style="background:#fff88f">22 princípios</mark>: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, **segregação de funções**, **motivação**, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável, assim como as disposições da <span class="g-cond">LINDB (Decreto-Lei 4.657/1942)</span>. *(PDF p.1)*
 
@@ -2686,7 +3241,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
 
 ### Alienação de bens (arts. 76 e 77)
-- [x] status [dom:: 3] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
 
 - **Art. 76, caput e I — imóveis:** a alienação, subordinada a <mark style="background:#fff88f">interesse público devidamente justificado</mark> e precedida de **avaliação**, exige <mark style="background:#fff88f">autorização legislativa e licitação na modalidade leilão</mark>, inclusive para os imóveis de autarquias e fundações. Licitação dispensada em: (a) dação em pagamento; (b) doação, só para outro órgão ou entidade da Administração de qualquer esfera (ressalvadas as alíneas f, g e h); (c) permuta por outros imóveis que atendam às finalidades da Administração, com a diferença apurada de no máximo a metade do valor do imóvel ofertado e torna de valores; (d) investidura; (e) venda a outro órgão ou entidade da Administração; (f) a (j) habitação e regularização fundiária de interesse social (imóveis residenciais; comerciais locais de até <span class="g-num">250 m²</span>; terras rurais da União e do Incra; legitimação de posse e legitimação fundiária). *(PDF p.2)*
 - **Art. 76, II — móveis:** exigem <mark style="background:#fff88f">licitação na modalidade leilão</mark>, dispensada em: (a) doação, só para fins e uso de interesse social, após avaliação de oportunidade e conveniência; (b) permuta, só entre órgãos ou entidades da Administração; (c) venda de ações (em bolsa); (d) venda de títulos; (e) venda de bens produzidos ou comercializados por entidades da Administração em razão de suas finalidades; (f) venda de materiais e equipamentos sem utilização previsível para outros órgãos. *(PDF p.2)*
@@ -2757,7 +3312,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 77. Para a venda de bens imóveis, será concedido <span class="g-cond">direito de preferência ao licitante que, submetendo-se a todas as regras do edital, comprove a ocupação do imóvel objeto da licitação</span>.
 
 ### Instrumentos auxiliares (arts. 78 a 88)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 78 — os 5 procedimentos auxiliares:** (I) **credenciamento**; (II) **pré-qualificação**; (III) **procedimento de manifestação de interesse**; (IV) **sistema de registro de preços**; (V) **registro cadastral**. § 1º: obedecem a critérios claros e objetivos definidos em regulamento. § 2º: o julgamento da pré-qualificação (II) e da manifestação de interesse (III) segue o <mark style="background:#fff88f">mesmo procedimento das licitações</mark>. *(Lei 14.133/2021, PDF p.2)*
 - **Art. 79 — credenciamento:** pode ser usado em (I) contratação **paralela e não excludente** (contratações simultâneas, em condições padronizadas); (II) **seleção a critério de terceiros** (a escolha do contratado cabe ao beneficiário direto da prestação); (III) **mercados fluidos** (a flutuação constante do valor e das condições inviabiliza a licitação); (IV) **comércio eletrônico** (bens e serviços comuns padronizados no Sicx, Lei 15.266/2025). § 1º, regras (em regulamento): (I) edital de chamamento em sítio oficial, com <mark style="background:#fff88f">cadastramento permanente de novos interessados</mark>; (II) no inciso I, se o objeto não permitir contratar todos de uma vez, critérios objetivos de distribuição da demanda; (III) o edital prevê as condições padronizadas e, nos incisos I e II, define o valor da contratação; (IV) no inciso III, registro das cotações de mercado vigentes na contratação; (V) <span class="g-cond">vedado o cometimento a terceiros do objeto sem autorização expressa</span>; (VI) denúncia por qualquer das partes nos prazos do edital; (VII) no inciso IV, regulamento federal dispõe sobre admissão e permanência dos fornecedores (art. 87), formação de preços, prazos de entrega e recebimento, uso da plataforma, pagamento em prazo <span class="g-prazo">não superior a 30 dias</span> do recebimento e sanções (arts. 155 a 163). § 2º: o Sicx pode ser disponibilizado aos órgãos e entidades do art. 1º, empresas públicas, sociedades de economia mista, subsidiárias e entidades privadas sem fins lucrativos. *(PDF p.2–3; redação vigente do § 1º dada pela Lei 15.266/2025)*
@@ -2960,7 +3515,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q6]]
 
 ### Formalização dos contratos (arts. 89 a 95)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 89 — regime e conteúdo:** os contratos regem-se pelas suas cláusulas e pelos <mark style="background:#fff88f">preceitos de direito público</mark>, aplicando-se <span class="g-cond">supletivamente</span> os princípios da teoria geral dos contratos e as disposições de direito privado. § 1º: todo contrato menciona os nomes das partes e de seus representantes, a finalidade, o ato que autorizou a lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes à lei e às cláusulas. § 2º: as cláusulas estabelecem com clareza e precisão as condições de execução, os direitos, as obrigações e as responsabilidades, conforme o edital e a proposta vencedora ou o ato da contratação direta e a proposta. *(Lei 14.133/2021, PDF p.3)*
 - **Art. 90, caput e §§ 1º a 3º — convocação:** a Administração convoca regularmente o vencedor para assinar o termo de contrato (ou aceitar ou retirar o instrumento equivalente) no prazo e nas condições do edital, <span class="g-cond">sob pena de decair o direito à contratação</span>, sem prejuízo das sanções. § 1º: o prazo pode ser prorrogado <span class="g-prazo">1 vez, por igual período</span>, a pedido da parte durante o prazo, justificado e aceito pela Administração. § 2º: é <span class="g-cond">facultado</span> convocar os licitantes remanescentes, na ordem de classificação, para contratar nas condições propostas pelo vencedor. § 3º: vencido o prazo de validade da proposta sem convocação, os licitantes ficam liberados. *(PDF p.3)*
@@ -3098,7 +3653,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais).
 
 ### Garantias (arts. 96 a 102)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 96 — garantia:** a critério da autoridade competente, em cada caso, pode ser exigida, mediante previsão no edital, em obras, serviços e fornecimentos. § 1º: cabe ao <mark style="background:#fff88f">contratado</mark> optar por (I) caução em dinheiro ou em títulos da dívida pública escriturais (registro em sistema centralizado do Banco Central, avaliados por valor econômico); (II) seguro-garantia; (III) fiança bancária; (IV) título de capitalização de pagamento único, com resgate pelo valor total (Lei 14.770/2023). § 2º: na suspensão do contrato por ordem ou inadimplemento da Administração, o contratado fica desobrigado de renovar a garantia ou endossar a apólice até a ordem de reinício ou o adimplemento. § 3º: o edital fixa prazo mínimo de <span class="g-prazo">1 mês</span>, contado da homologação e anterior à assinatura, para prestar a garantia na modalidade seguro-garantia. *(Lei 14.133/2021, PDF p.3)*
 - **Arts. 97 e 98 — seguro-garantia e percentuais:** art. 97: o seguro-garantia garante o fiel cumprimento das obrigações, inclusive multas, prejuízos e indenizações; (I) a vigência da apólice é igual ou superior à do contrato e acompanha as modificações por endosso; (II) o seguro <mark style="background:#fff88f">continua em vigor mesmo sem o pagamento do prêmio</mark>; parágrafo único: nos contratos de execução continuada ou fornecimento contínuo, a apólice pode ser substituída na renovação ou no aniversário, mantidas as condições e as coberturas e sem período descoberto (ressalvado o art. 96, § 2º). Art. 98: a garantia pode ser de <span class="g-num">até 5%</span> do valor inicial do contrato, com majoração até <span class="g-num">10%</span>, justificada por análise da complexidade técnica e dos riscos; nos serviços e fornecimentos contínuos com vigência superior a 1 ano e nas prorrogações, usa-se o valor anual. *(PDF p.3)*
@@ -3159,7 +3714,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - caso a seguradora não assuma a execução do contrato, pagará a integralidade da importância segurada indicada na apólice.
 
 ### Alocação de riscos e prerrogativas (arts. 103 e 104)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 103 — matriz de alocação de riscos:** o contrato <span class="g-cond">pode</span> identificar os riscos previstos e presumíveis e prever matriz que os aloque entre contratante e contratado (assumidos pelo setor público, pelo privado ou compartilhados). § 1º: a alocação considera a natureza do risco, o beneficiário das prestações e a capacidade de cada setor para melhor gerenciá-lo. § 2º: os riscos com cobertura de seguradoras são <mark style="background:#fff88f">preferencialmente transferidos ao contratado</mark>. § 3º: a alocação é quantificada para projetar os custos no valor estimado. § 4º: a matriz define o <mark style="background:#fff88f">equilíbrio econômico-financeiro inicial</mark> diante de eventos supervenientes e é observada na solução de pleitos. § 5º: atendidas as condições do contrato e da matriz, o equilíbrio é mantido e as partes renunciam aos pedidos de restabelecimento ligados aos riscos assumidos, <span class="g-cond">exceto</span> (I) alterações unilaterais da Administração (art. 124, I) e (II) aumento ou redução, por lei superveniente, dos tributos diretamente pagos pelo contratado em razão do contrato. § 6º: podem ser usados métodos e padrões de entidades públicas e privadas, e os ministérios e secretarias supervisores podem definir parâmetros. *(PDF p.3)*
 - **Art. 104 — prerrogativas da Administração:** (I) <mark style="background:#fff88f">modificar unilateralmente</mark> o contrato, para adequá-lo ao interesse público, respeitados os direitos do contratado; (II) <mark style="background:#fff88f">extingui-lo unilateralmente</mark>, nos casos da lei; (III) fiscalizar a execução; (IV) aplicar sanções motivadas pela inexecução total ou parcial; (V) ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto, em (a) risco à prestação de serviços essenciais e (b) necessidade de acautelar apuração administrativa de faltas contratuais, inclusive após a extinção. § 1º: <span class="g-cond">as cláusulas econômico-financeiras e monetárias não podem ser alteradas sem prévia concordância do contratado</span>. § 2º: na modificação unilateral do inciso I, as cláusulas econômico-financeiras são revistas para manter o equilíbrio. *(PDF p.3)*
@@ -3208,7 +3763,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
 
 ### Duração e execução dos contratos (arts. 105 a 123)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Arts. 105 a 107 — duração dos contratos contínuos:** art. 105: a duração é a prevista no edital, observadas, na contratação e a cada exercício, a disponibilidade de créditos orçamentários e, se passar de 1 exercício, a previsão no plano plurianual; parágrafo único: os restos a pagar de contratos plurianuais não são cancelados automaticamente antes de encerrada a vigência, nem os de contratos rescindidos (art. 90, §§ 8º e 9º). Art. 106: contratos de até <span class="g-prazo">5 anos</span> para serviços e fornecimentos contínuos, com (I) atesto da autoridade da maior vantagem econômica da contratação plurianual, (II) atesto, no início e a cada exercício, de créditos orçamentários e da vantagem da manutenção e (III) opção da Administração de extinguir o contrato, sem ônus, sem créditos ou se não houver mais vantagem. § 1º: a extinção só ocorre na próxima data de aniversário e não em prazo inferior a <span class="g-prazo">2 meses</span> dela. § 2º: vale para aluguel de equipamentos e uso de programas de informática. Art. 107: os contratos contínuos podem ser prorrogados sucessivamente, respeitada a vigência máxima de <span class="g-prazo">10 anos</span>, com previsão em edital e atesto de que condições e preços permanecem vantajosos, permitidas a negociação e a extinção sem ônus. *(PDF p.3)*
 - **Arts. 108 a 114 — outras durações:** art. 108: até <span class="g-prazo">10 anos</span> nas hipóteses do art. 75, IV, "f" e "g", V, VI, XII e XVI. Art. 109: prazo <mark style="background:#fff88f">indeterminado</mark> quando a Administração for usuária de serviço público em regime de monopólio, com créditos comprovados a cada exercício. Art. 110: na contratação que gera receita e no contrato de eficiência: até <span class="g-prazo">10 anos</span> sem investimento e até <span class="g-prazo">35 anos</span> com investimento (benfeitorias permanentes a expensas do contratado, revertidas ao patrimônio público). Art. 111: no escopo predefinido, a vigência é <mark style="background:#fff88f">prorrogada automaticamente</mark> se o objeto não for concluído; se por culpa do contratado, há mora e sanções, ou a Administração opta pela extinção e pela continuidade da execução. Art. 112: os prazos desta lei não excluem os de lei especial. Art. 113: no fornecimento com serviço associado, a vigência máxima soma o fornecimento inicial ou a entrega da obra ao serviço de operação e manutenção, este limitado a <span class="g-prazo">5 anos</span> do recebimento (prorrogação pelo art. 107). Art. 114: operação continuada de sistemas estruturantes de TI, até <span class="g-prazo">15 anos</span>. *(PDF p.3)*
@@ -3542,7 +4097,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Na hipótese do inciso II do caput deste artigo, o ato deverá ser precedido de autorização expressa do ministro de Estado, do secretário estadual ou do secretário municipal competente, conforme o caso.
 
 ### Recebimento do objeto do contrato (art. 140)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 140 — recebimento:** (I) em obras e serviços: (a) <mark style="background:#fff88f">provisoriamente</mark>, pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado, verificado o cumprimento das exigências técnicas; (b) <mark style="background:#fff88f">definitivamente</mark>, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais; (II) em compras: (a) provisoriamente, de forma sumária, pelo responsável pela fiscalização, com verificação posterior da conformidade; (b) definitivamente, por servidor ou comissão designada, mediante termo detalhado. § 1º: o objeto pode ser rejeitado, no todo ou em parte, se estiver em desacordo com o contrato. § 2º: o recebimento não exclui a responsabilidade civil pela solidez e segurança da obra ou serviço nem a ético-profissional pela perfeita execução. § 3º: os prazos e métodos de recebimento são definidos em regulamento ou no contrato. § 4º: salvo disposição em contrário, os ensaios, testes e provas exigidos por normas técnicas oficiais correm por conta do contratado. § 5º: no projeto de obra, o recebimento definitivo não exime o projetista ou consultor da responsabilidade objetiva por falha de projeto. § 6º: na obra, o recebimento definitivo não exime o contratado, pelo prazo mínimo de <span class="g-prazo">5 anos</span> (admitido prazo maior no edital e no contrato), da responsabilidade objetiva pela solidez e segurança dos materiais e serviços e pela funcionalidade, com dever de reparar, corrigir, reconstruir ou substituir em caso de vício, defeito ou incorreção. *(PDF p.3)*
 
@@ -3574,7 +4129,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 6º Em se tratando de obra, o recebimento definitivo pela Administração não eximirá o contratado, pelo prazo mínimo de 5 (cinco) anos, admitida a previsão de prazo de garantia superior no edital e no contrato, da responsabilidade objetiva pela solidez e pela segurança dos materiais e dos serviços executados e pela funcionalidade da construção, da reforma, da recuperação ou da ampliação do bem imóvel, e, em caso de vício, defeito ou incorreção identificados, o contratado ficará responsável pela reparação, pela correção, pela reconstrução ou pela substituição necessárias.
 
 ### Pagamentos (arts. 141 a 146)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 141 — ordem cronológica:** o pagamento observa a ordem cronológica <mark style="background:#fff88f">para cada fonte diferenciada de recursos</mark>, subdividida em (I) fornecimento de bens, (II) locações, (III) prestação de serviços e (IV) realização de obras. § 1º: pode ser alterada, mediante <span class="g-cond">prévia justificativa da autoridade competente e posterior comunicação</span> ao controle interno e ao tribunal de contas, exclusivamente em (I) grave perturbação da ordem, emergência ou calamidade; (II) pagamento a microempresa, empresa de pequeno porte, agricultor familiar, produtor rural pessoa física, MEI e cooperativa, com risco de descontinuidade; (III) serviços dos sistemas estruturantes, com risco de descontinuidade; (IV) direitos de contratos em falência, recuperação judicial ou dissolução; (V) contrato imprescindível à integridade do patrimônio público ou ao funcionamento das atividades finalísticas, com risco de descontinuidade. § 2º: a inobservância imotivada enseja apuração de responsabilidade do agente. § 3º: o órgão divulga mensalmente, em seção de acesso à informação, a ordem cronológica e as justificativas de alteração. *(PDF p.3)*
 - **Arts. 142 a 146:** art. 142: o edital ou o contrato pode prever pagamento em <mark style="background:#fff88f">conta vinculada</mark> ou pela efetiva comprovação do fato gerador. Art. 143: em controvérsia sobre dimensão, qualidade ou quantidade, a <mark style="background:#fff88f">parcela incontroversa</mark> é liberada no prazo de pagamento. Art. 144: nas obras, fornecimentos e serviços, pode haver <mark style="background:#fff88f">remuneração variável</mark> vinculada ao desempenho (metas, padrões de qualidade, sustentabilidade, prazos de entrega); § 1º: pagamento em percentual sobre a economia, quando o objeto visar à racionalização de processo; § 2º: motivada e dentro do limite orçamentário. Art. 145: <span class="g-cond">não é permitido o pagamento antecipado</span>, parcial ou total, de parcelas de bens, obras ou serviços; § 1º: só se propiciar sensível economia de recursos ou for condição indispensável para o bem ou serviço, justificado no processo e previsto no edital ou no instrumento da contratação direta; § 2º: a Administração pode exigir garantia adicional; § 3º: se o objeto não for executado no prazo, o valor antecipado é devolvido. Art. 146: na liquidação da despesa, a contabilidade comunica à administração tributária as características da despesa e os valores pagos (art. 63 da Lei 4.320/1964). *(PDF p.3)*
@@ -3629,7 +4184,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 146. No ato de liquidação da despesa, os serviços de contabilidade comunicarão aos órgãos da administração tributária as características da despesa e os valores pagos, conforme o disposto no art. 63 da Lei nº 4.320, de 17 de março de 1964.
 
 ### Nulidade dos contratos (arts. 147 a 150)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 - **Art. 147 — suspensão e nulidade só por interesse público:** constatada irregularidade na licitação ou na execução sem possibilidade de saneamento, a suspensão ou a declaração de nulidade <span class="g-cond">só será adotada se for medida de interesse público</span>, avaliados, entre outros: (I) impactos econômicos e financeiros do atraso na fruição do objeto; (II) riscos sociais, ambientais e à segurança da população; (III) motivação social e ambiental do contrato; (IV) custo da deterioração ou perda das parcelas executadas; (V) despesa de preservação das instalações e serviços já executados; (VI) despesa de desmobilização e retorno; (VII) medidas do titular do órgão para sanear os indícios; (VIII) custo total e estágio de execução; (IX) fechamento de postos de trabalho; (X) custo de nova licitação ou contrato; (XI) custo de oportunidade do capital durante a paralisação. Parágrafo único: se a paralisação ou anulação não for medida de interesse público, o poder público opta pela <mark style="background:#fff88f">continuidade do contrato</mark> e pela solução da irregularidade por <mark style="background:#fff88f">indenização por perdas e danos</mark>, sem prejuízo da responsabilidade e das penalidades. *(PDF p.3)*
 - **Arts. 148 a 150 — efeitos da nulidade:** art. 148: a declaração de nulidade exige análise prévia do interesse público (art. 147) e <mark style="background:#fff88f">opera retroativamente</mark>, impedindo os efeitos que o contrato deveria produzir e desconstituindo os já produzidos; § 1º: se não for possível o retorno à situação anterior, resolve-se por indenização por perdas e danos, sem prejuízo da responsabilidade; § 2º: para a continuidade da atividade administrativa, a autoridade pode decidir que a nulidade só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até <span class="g-prazo">6 meses</span>, <span class="g-cond">prorrogável uma única vez</span>. Art. 149: a nulidade <mark style="background:#fff88f">não exonera</mark> a Administração do dever de indenizar o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem deu causa. Art. 150: nenhuma contratação é feita sem a caracterização adequada do objeto e sem a indicação dos créditos orçamentários para as parcelas vincendas no exercício, sob pena de nulidade do ato e de responsabilização. *(PDF p.3)*
@@ -3674,7 +4229,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 150. Nenhuma contratação será feita sem a caracterização adequada de seu objeto e sem a indicação dos créditos orçamentários para pagamento das parcelas contratuais vincendas no exercício em que for realizada a contratação, sob pena de nulidade do ato e de responsabilização de quem lhe tiver dado causa.
 
 ### Meios alternativos de resolução de controvérsias (arts. 151 a 154)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Arts. 151 a 154:** nas contratações da lei podem ser usados meios alternativos de prevenção e resolução de controvérsias, <mark style="background:#fff88f">notadamente a conciliação, a mediação, o comitê de resolução de disputas e a arbitragem</mark>. Parágrafo único do art. 151: valem para controvérsias sobre <span class="g-cond">direitos patrimoniais disponíveis</span>, como o restabelecimento do equilíbrio econômico-financeiro, o inadimplemento de obrigações contratuais por qualquer das partes e o cálculo de indenizações. Art. 152: a arbitragem é <mark style="background:#fff88f">sempre de direito</mark> e observa o princípio da <mark style="background:#fff88f">publicidade</mark>. Art. 153: os contratos podem ser aditados para permitir a adoção desses meios. Art. 154: a escolha dos árbitros, dos colegiados arbitrais e dos comitês de resolução de disputas segue critérios isonômicos, técnicos e transparentes. *(Lei 14.133/2021, PDF p.4)*
 
@@ -3696,7 +4251,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 154. O processo de escolha dos árbitros, dos colegiados arbitrais e dos comitês de resolução de disputas observará critérios isonômicos, técnicos e transparentes.
 
 ### Infrações e sanções administrativas (arts. 155 a 163)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 155 — as 12 infrações:** o licitante ou o contratado responde por (I) inexecução parcial; (II) inexecução parcial com grave dano à Administração, aos serviços públicos ou ao interesse coletivo; (III) inexecução total; (IV) não entregar a documentação exigida no certame; (V) não manter a proposta, salvo fato superveniente justificado; (VI) não celebrar o contrato ou não entregar a documentação da contratação, quando convocado dentro da validade da proposta; (VII) retardar a execução ou a entrega sem justificativa; (VIII) <mark style="background:#fff88f">declaração ou documentação falsa</mark>; (IX) <mark style="background:#fff88f">fraudar a licitação</mark> ou o contrato; (X) comportar-se de modo inidôneo ou cometer fraude; (XI) praticar atos ilícitos para frustrar a licitação; (XII) praticar ato lesivo do art. 5º da Lei 12.846/2013. *(PDF p.4)*
 - **Art. 156 — as 4 sanções:** (I) advertência; (II) multa; (III) impedimento de licitar e contratar; (IV) declaração de inidoneidade. § 1º: na aplicação, consideram-se a natureza e a gravidade, as peculiaridades do caso, as agravantes e atenuantes, os danos à Administração e a implantação ou o aperfeiçoamento de programa de integridade. § 2º: a advertência só é aplicada pela infração do art. 155, I, quando não se justificar penalidade mais grave. § 3º: a multa, calculada na forma do edital ou do contrato, não pode ser inferior a <span class="g-num">0,5%</span> nem superior a <span class="g-num">30%</span> do valor do contrato (licitado ou de contratação direta) e vale para qualquer infração do art. 155. § 4º: o impedimento vale para as infrações II, III, IV, V, VI e VII, quando não se justificar penalidade mais grave, e impede de licitar e contratar na Administração direta e indireta <span class="g-cond">do ente que aplicou</span>, pelo prazo máximo de <span class="g-prazo">3 anos</span>. § 5º: a inidoneidade vale para as infrações VIII, IX, X, XI e XII, e para as II a VII que justifiquem sanção mais grave que o impedimento, e impede de licitar e contratar na Administração direta e indireta de <span class="g-cond">todos os entes federativos</span>, por no mínimo <span class="g-prazo">3 anos</span> e no máximo <span class="g-prazo">6 anos</span>. § 6º: a inidoneidade é precedida de análise jurídica e, no Poder Executivo, é de <mark style="background:#fff88f">competência exclusiva</mark> de ministro de Estado, secretário estadual ou secretário municipal (e, em autarquia ou fundação, da autoridade máxima da entidade); nos demais Poderes, MP e Defensoria, de autoridade de nível equivalente. § 7º: advertência, impedimento e inidoneidade podem ser cumulados com a multa. § 8º: se a multa e as indenizações superarem o pagamento devido ao contratado, a diferença é descontada da garantia ou cobrada judicialmente. § 9º: as sanções não excluem, em hipótese alguma, a reparação integral do dano. *(PDF p.4)*
@@ -3817,7 +4372,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. A sanção pelas infrações previstas nos incisos VIII e XII do caput do art. 155 desta Lei exigirá, como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável.
 
 ### Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Arts. 164 e 165 — impugnação, recurso e reconsideração:** art. 164: qualquer pessoa pode impugnar o edital ou pedir esclarecimento, protocolando até <span class="g-prazo">3 dias úteis antes</span> da abertura; a resposta é divulgada em até <span class="g-prazo">3 dias úteis</span>, limitada ao último dia útil anterior à abertura. Art. 165: cabem (I) <mark style="background:#fff88f">recurso em 3 dias úteis</mark>, da intimação ou da ata, contra (a) deferimento ou indeferimento de pré-qualificação ou de inscrição em registro cadastral, alteração ou cancelamento; (b) julgamento das propostas; (c) habilitação ou inabilitação; (d) anulação ou revogação da licitação; (e) extinção do contrato por ato unilateral e escrito da Administração; e (II) pedido de reconsideração em <span class="g-prazo">3 dias úteis</span>, contra ato de que não caiba recurso hierárquico. § 1º (nas alíneas b e c): a <span class="g-cond">intenção de recorrer é manifestada imediatamente, sob pena de preclusão</span>; o prazo das razões conta da ata de habilitação ou inabilitação (ou da ata de julgamento, se houve inversão de fases, art. 17, § 1º); a apreciação é em <mark style="background:#fff88f">fase única</mark>. § 2º: o recurso vai à autoridade que editou o ato, que reconsidera em <span class="g-prazo">3 dias úteis</span> ou o encaminha à autoridade superior, que decide em até <span class="g-prazo">10 dias úteis</span>. § 3º: o acolhimento invalida apenas ato insuscetível de aproveitamento. § 4º: contrarrazões no mesmo prazo. § 5º: assegurada vista dos elementos indispensáveis à defesa. *(PDF p.4)*
 - **Arts. 166 a 168 — recursos contra sanções e efeito suspensivo:** art. 166: da advertência, da multa e do impedimento cabe recurso em <span class="g-prazo">15 dias úteis</span> da intimação, dirigido à autoridade que decidiu, que reconsidera em <span class="g-prazo">5 dias úteis</span> ou o encaminha à autoridade superior, que decide em até <span class="g-prazo">20 dias úteis</span>. Art. 167: da <mark style="background:#fff88f">declaração de inidoneidade</mark> cabe <span class="g-cond">apenas pedido de reconsideração</span>, em <span class="g-prazo">15 dias úteis</span>, decidido em até <span class="g-prazo">20 dias úteis</span>. Art. 168: o recurso e o pedido de reconsideração têm <mark style="background:#fff88f">efeito suspensivo</mark> até a decisão final; a autoridade é auxiliada pelo assessoramento jurídico. *(PDF p.4)*
@@ -3879,7 +4434,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. Na elaboração de suas decisões, a autoridade competente será auxiliada pelo órgão de assessoramento jurídico, que deverá dirimir dúvidas e subsidiá-la com as informações necessárias.
 
 ### Controle das contratações (arts. 169 a 173)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 - **Art. 169 — linhas de defesa:** as contratações se submetem a práticas contínuas e permanentes de gestão de riscos e controle preventivo (inclusive por tecnologia da informação), ao controle social e às linhas de defesa: (I) <mark style="background:#fff88f">1ª linha</mark>: servidores e empregados públicos, agentes de licitação e autoridades da estrutura de governança do órgão; (II) <mark style="background:#fff88f">2ª linha</mark>: unidades de assessoramento jurídico e de controle interno <span class="g-cond">do próprio órgão</span>; (III) <mark style="background:#fff88f">3ª linha</mark>: o <mark style="background:#fff88f">órgão central de controle interno da Administração e o tribunal de contas</mark>. § 1º: a implementação é responsabilidade da alta administração, considerados custos e benefícios, com medidas que promovam relações íntegras e confiáveis e o resultado mais vantajoso. § 2º: os órgãos de controle têm <span class="g-cond">acesso irrestrito</span> a documentos e informações, inclusive os classificados pela LAI, e o órgão com quem se compartilhou informação sigilosa passa a ser corresponsável pelo sigilo. § 3º: os integrantes das linhas de defesa, ao constatarem (I) simples impropriedade formal, adotam medidas de saneamento e de mitigação de riscos (aperfeiçoar controles, capacitar); (II) irregularidade que configure dano à Administração, apuram as infrações (com segregação de funções e individualização das condutas) e remetem cópias ao Ministério Público. *(PDF p.4)*
 - **Arts. 170 a 173:** art. 170: os órgãos de controle adotam critérios de <mark style="background:#fff88f">oportunidade, materialidade, relevância e risco</mark> e consideram as razões dos órgãos e os resultados obtidos; § 1º: as razões são encaminhadas até a conclusão da instrução e não são desentranhadas; § 2º: a omissão de informações não impede as deliberações nem retarda os prazos; § 3º: desconsideram-se documentos impertinentes ou protelatórios; § 4º: qualquer licitante, contratado ou pessoa pode representar aos órgãos de controle. Art. 171: na fiscalização, (I) oportunidade de manifestação dos gestores sobre propostas de impacto significativo; (II) procedimentos objetivos e imparciais e relatórios fundamentados nas evidências; (III) definição de objetivos nos regimes de preço global, integral, semi-integrada e integrada, com conformidade do preço global ao mercado. § 1º: ao <mark style="background:#fff88f">suspender cautelarmente</mark> a licitação, o tribunal de contas se pronuncia sobre o mérito em <span class="g-prazo">25 dias úteis</span>, do recebimento das informações, prorrogáveis <span class="g-cond">uma única vez</span>, definindo as causas e como o interesse público (objetos essenciais ou emergência) será atendido. § 2º: intimado, o órgão informa as medidas, presta informações e apura responsabilidade em <span class="g-prazo">10 dias úteis</span>, admitida prorrogação. § 3º: a decisão define as medidas de saneamento ou determina a anulação. § 4º: o descumprimento enseja responsabilidade e reparação ao erário. Art. 172: vetado. Art. 173: os tribunais de contas promovem, por suas escolas de contas, capacitação dos servidores e empregados das funções essenciais. *(PDF p.4)*
@@ -3955,7 +4510,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 173. Os tribunais de contas deverão, por meio de suas escolas de contas, promover eventos de capacitação para os servidores efetivos e empregados públicos designados para o desempenho das funções essenciais à execução desta Lei, incluídos cursos presenciais e a distância, redes de aprendizagem, seminários e congressos sobre contratações públicas.
 
 ### Portal Nacional de Contratações Públicas (arts. 174 e 175)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 174 — PNCP:** sítio eletrônico oficial para (I) <mark style="background:#fff88f">divulgação centralizada e obrigatória</mark> dos atos exigidos pela lei e (II) <mark style="background:#fff88f">realização facultativa</mark> das contratações por órgãos e entidades dos três Poderes de todos os entes. § 1º: é gerido pelo **Comitê Gestor da Rede Nacional de Contratações Públicas**, presidido por representante indicado pelo Presidente da República e composto de <span class="g-num">3 representantes da União</span>, <span class="g-num">2 dos Estados e do DF</span> (indicados pelo Conselho Nacional de Secretários de Estado da Administração) e <span class="g-num">2 dos Municípios</span> (indicados pela Confederação Nacional de Municípios). § 2º: conterá, entre outras, (I) planos de contratação anuais; (II) catálogos eletrônicos de padronização; (III) editais de credenciamento e de pré-qualificação, avisos de contratação direta, editais de licitação e anexos; (IV) atas de registro de preços; (V) contratos e aditivos; (VI) notas fiscais eletrônicas. § 3º: oferece, entre outras, (I) registro cadastral unificado; (II) painel de preços, banco de preços em saúde e base nacional de notas fiscais; (III) planejamento e gerenciamento de contratações, com o cadastro de atesto de cumprimento de obrigações (art. 88, § 4º); (IV) sessões públicas eletrônicas; (V) acesso ao Ceis e ao Cnep; (VI) gestão compartilhada com a sociedade da execução do contrato (mensagens, acompanhamento de obras, comunicação com a população e relatório final); (VII) o Sicx. § 3º-A: as funcionalidades são os sistemas do Poder Executivo federal. § 4º: o PNCP adota dados abertos e observa a LAI. *(PDF p.4; § 3º, VII, e § 3º-A pela Lei 15.266/2025)*
 - **Art. 175:** os entes podem instituir sítio eletrônico oficial para divulgação complementar e realização das contratações. § 1º (redação da Lei 15.266/2025): desde que mantida a integração com o PNCP, as contratações podem ser realizadas por sistema eletrônico fornecido por <mark style="background:#fff88f">pessoa jurídica de direito público ou privado</mark>, na forma de regulamento do Poder Executivo federal. § 2º: até 31/12/2023, os Municípios deveriam fazer a divulgação complementar por extrato do edital em jornal diário de grande circulação local (prazo já vencido). *(PDF p.4)*
@@ -4009,7 +4564,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > § 2º Até 31 de dezembro de 2023, os Municípios deverão realizar divulgação complementar de suas contratações mediante publicação de extrato de edital de licitação em jornal diário de grande circulação local.
 
 ### Municípios de pequeno porte (art. 176)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 176 — Municípios com até 20.000 habitantes:** têm <span class="g-prazo">6 anos</span>, contados da data de publicação da lei (1º/04/2021, conforme o PDF), para cumprir (I) os requisitos do art. 7º e do art. 8º, caput; (II) a licitação sob a forma eletrônica (art. 17, § 2º); (III) as regras de divulgação em sítio eletrônico oficial. Parágrafo único: enquanto não adotarem o PNCP, esses Municípios <mark style="background:#fff88f">publicam em diário oficial</mark> as informações que a lei exige em sítio eletrônico (admitido o extrato) e <mark style="background:#fff88f">disponibilizam a versão física</mark> dos documentos em suas repartições, vedada a cobrança, salvo o custo de reprodução gráfica do edital ou da cópia. Contagem própria (sem lastro): 6 anos a partir de 1º/04/2021 chegam a 1º/04/2027. *(Lei 14.133/2021, PDF p.4)*
 
@@ -4028,7 +4583,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - disponibilizar a versão física dos documentos em suas repartições, vedada a cobrança de qualquer valor, salvo o referente ao fornecimento de edital ou de cópia de documento, que não será superior ao custo de sua reprodução gráfica.
 
 ### Alterações legislativas e crimes em licitações (arts. 177 a 180)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Arts. 177, 179 e 180 — CPC, concessões e PPP:** art. 177: acrescenta o inciso IV ao art. 1.048 do CPC, com <mark style="background:#fff88f">prioridade de tramitação</mark> nos processos em que se discuta a aplicação das normas gerais de licitação e contratação (art. 22, XXVII, da CF). Art. 179: dá nova redação ao art. 2º, II e III, da Lei 8.987/1995: a concessão de serviço público (e a precedida de obra pública) é delegada mediante licitação na modalidade <mark style="background:#fff88f">concorrência ou diálogo competitivo</mark>. Art. 180: dá nova redação ao art. 10, caput, da Lei 11.079/2004: a parceria público-privada é precedida de licitação na modalidade <mark style="background:#fff88f">concorrência ou diálogo competitivo</mark>. *(PDF p.4)*
 - **Art. 178 — crimes em licitações e contratos (Código Penal, Capítulo II-B do Título XI, arts. 337-E a 337-P):** (337-E) **contratação direta ilegal**, admitir, possibilitar ou dar causa à contratação direta fora das hipóteses legais; (337-F) **frustração do caráter competitivo**; (337-G) **patrocínio de contratação indevida**; (337-H) **modificação ou pagamento irregular em contrato**, inclusive <mark style="background:#fff88f">pagar fatura com preterição da ordem cronológica</mark>; (337-I) **perturbação de processo licitatório**; (337-J) **violação de sigilo** de proposta; (337-K) **afastamento de licitante** por violência, grave ameaça, fraude ou vantagem (o parágrafo único alcança quem desiste de licitar por vantagem); (337-L) **fraude em licitação ou contrato**, por qualquer dos meios dos incisos I a V; (337-M) **contratação inidônea**, admitir à licitação (caput) ou celebrar contrato (§ 1º) com empresa ou profissional declarado inidôneo; (337-N) **impedimento indevido** de inscrição nos registros cadastrais; (337-O) **omissão grave de dado ou informação por projetista**, com pena em dobro se visar benefício (§ 2º); (337-P) a multa segue a metodologia do Código Penal e <span class="g-num">não pode ser inferior a 2%</span> do valor do contrato licitado ou da contratação direta. As penas estão no quadro abaixo. *(PDF p.4)*
@@ -4104,7 +4659,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 180. O caput do art. 10 da Lei nº 11.079, de 30 de dezembro de 2004, passa a vigorar com a seguinte redação: “Art. 10. A contratação de parceria público-privada será precedida de licitação na modalidade concorrência ou diálogo competitivo, estando a abertura do processo licitatório condicionada a: … ” (NR) DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
 ### Disposições transitórias e finais (arts. 181 a 194)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - **Arts. 181 e 182:** art. 181: os entes instituem <mark style="background:#fff88f">centrais de compras</mark>, para compras em grande escala para vários órgãos e entidades; nos Municípios com até <span class="g-num">10.000 habitantes</span>, constituem-se preferencialmente consórcios públicos (Lei 11.107/2005). Art. 182: o Poder Executivo federal atualiza, a cada <span class="g-prazo">1º de janeiro</span>, pelo <mark style="background:#fff88f">IPCA-E</mark> (ou índice substituto), os valores fixados pela lei, que são divulgados no PNCP. *(PDF p.4)*
 - **Art. 183 — contagem de prazos:** exclui-se o dia do começo e inclui-se o do vencimento; (I) prazos em <mark style="background:#fff88f">dias corridos</mark> são contínuos; (II) em meses ou anos, <mark style="background:#fff88f">de data a data</mark> (§ 3º: se o mês do vencimento não tiver o dia equivalente, vale o último dia do mês); (III) em <mark style="background:#fff88f">dias úteis</mark>, só os dias de expediente administrativo no órgão competente. § 1º: o dia do começo é o <span class="g-cond">primeiro dia útil seguinte</span> à disponibilização da informação na internet ou a data de juntada do aviso de recebimento, se a notificação for pelos Correios. § 2º: prorroga-se até o primeiro dia útil seguinte se o vencimento cair em dia sem expediente, se o expediente encerrar antes da hora normal ou se houver indisponibilidade da comunicação eletrônica. *(PDF p.4)*
@@ -4218,20 +4773,20 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Art. 194. Esta Lei entra em vigor na data de sua publicação.
 
 ## - Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 ## - Parcerias Público-Privadas (Lei nº 11.079/2004).
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 # Bloco D:
 
 ## - Agentes públicos.
 
 ### Conceito para Agentes Públicos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/2220?indice=1&materia=537)
     
 ### Classificação dos Agentes Públicos
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - <mark style="background:rgba(240, 200, 0, 0.2)">Agentes políticos</mark> integram a categoria dos agentes públicos, exercendo funções de direção e orientação estatal.
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1165?indice=1&materia=537)
 
@@ -4241,32 +4796,441 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q31]]
     
 ### Funções, Cargos e Empregos Públicos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - Art. 37, XVI, CF — <mark style="background:rgba(240, 200, 0, 0.2)">é vedada a acumulação remunerada de cargos públicos</mark>, exceto, havendo compatibilidade de horários e observado o teto do inciso XI: (a) dois cargos de professor; (b) um cargo de professor com outro de qualquer natureza; (c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
   ⚠️ Caso TEC: enfermeira, servidora pública, também trabalhando em hospital particular — cai na exceção da alínea (c).
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/2221?indice=1&materia=537)
     
 ### Criação, Transformação e Extinção de Cargos Públicos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1967?indice=1&materia=537)
 
 
 
 ## - Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Improbidade administrativa (Lei nº 8.429/1992).
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
+
+> [!example]- Como a FCC cobra improbidade (Estratégia, Improbidade, p. 125–197)
+> - **Dolo é o tema mais repetido:** a alternativa certa costuma reproduzir o art. 1º, § 2º ("vontade livre e consciente de alcançar o resultado ilícito"); as erradas falam em culpa grave, dolo genérico ou mera voluntariedade.
+> - **Terceiro e sócios:** o particular responde se induzir ou concorrer **dolosamente** com o agente público, nunca sozinho; sócios, cotistas e diretores da PJ só respondem com participação comprovada, nos limites dela.
+> - **Números de lei seca:** prescrição de 8 anos do fato (ou do fim da permanência); afastamento de até 90 dias, prorrogável uma única vez; aprovação do ANPC em até 60 dias pelo órgão do MP; interrupção do prazo da contestação por até 90 dias; 40 salários mínimos fora da indisponibilidade; suspensão dos direitos políticos de até 12 anos na lesão ao erário; declaração de bens anual e na saída.
+> - **Quadro de sanções:** o art. 11 não tem perda da função nem suspensão dos direitos políticos; perda da função e suspensão só se efetivam com o trânsito em julgado.
+> - **ANPC e art. 17-D:** os três momentos do acordo (investigação, curso da ação, execução da sentença) e a vedação de usar a ação de improbidade para o controle de legalidade de políticas públicas.
+> - ⚠️ **Gabarito desatualizado no próprio bloco:** uma questão (p. 173–174) dá como certa a nulidade da condenação "por tipo diverso daquele definido na petição inicial" (art. 17, § 10-F, I), mas o PDF registra que as ADIs 7156 e 7236 declararam esse inciso inconstitucional (p. 92). Item com essa redação hoje tende a estar errado.
+
+### Conceito, natureza e dolo (art. 1º)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Base constitucional:** o art. 37, § 4º, da CF liga a improbidade à suspensão dos direitos políticos, à perda da função pública, à indisponibilidade dos bens e ao ressarcimento ao erário, "na forma e gradação previstas em lei, sem prejuízo da ação penal cabível". A Lei 8.429/1992 é <mark style="background:#fff88f">lei nacional</mark>: alcança União, estados, DF e municípios (Estratégia, Improbidade, p. 3–5).
+- **Conceito legal (art. 1º):** são atos de improbidade as <mark style="background:#fff88f">condutas dolosas tipificadas nos arts. 9º, 10 e 11</mark>, ressalvados tipos de leis especiais; violam a probidade na organização do Estado e no exercício de suas funções e a integridade do patrimônio público e social (Estratégia, Improbidade, p. 6).
+- **Natureza:** ilícito **civil e político**. ⚠️ Não é crime por si só, mas a mesma conduta pode estar também no CP: a dispensa de licitação fora das hipóteses legais é art. 10, VIII, da LIA, art. 337-E do CP e, para o servidor federal, art. 132, I e IV, da Lei 8.112, com ações independentes (Estratégia, Improbidade, p. 6–7, 15). As sanções são aplicadas **só pelo Judiciário**, em ação própria (Estratégia, Improbidade, p. 7).
+- **Dolo específico (art. 1º, § 2º):** desde a Lei 14.230/2021, todas as espécies exigem dolo (antes, o art. 10 admitia culpa). Dolo é a <mark style="background:#fff88f">vontade livre e consciente de alcançar o resultado ilícito</mark>, não bastando a voluntariedade; o dolo genérico, que o STJ aceitava, não basta mais. Por isso o art. 10, X, trocou "agir negligentemente" por "agir ilicitamente" (mudança equivalente nos incisos XIX e XX) (Estratégia, Improbidade, p. 10–11).
+- **Mero exercício da função (art. 1º, § 3º):** sem ato doloso com fim ilícito, afasta a responsabilidade (Estratégia, Improbidade, p. 11). O STF julgou constitucionais os §§ 1º a 3º do art. 1º e o fim da modalidade culposa (ADI 7236, julgada em 28/5/2026) (Estratégia, Improbidade, p. 12); o Tema 309 (RE 610.523 e RE 656.558, 28/10/2024) já declarara inconstitucional a modalidade culposa da redação originária (Estratégia, Improbidade, p. 119).
+- **Divergência interpretativa (art. 1º, § 8º):** não é improbidade a conduta baseada em jurisprudência, ainda que não pacificada, que depois não prevaleça. Interpretação conforme (ADIs 7156 e 7236): ⚠️ só sem dolo ou erro grosseiro, e a jurisprudência tem de ser a dos Tribunais Superiores ou do STF ou, na falta delas, decisão de mérito transitada em julgado de órgão colegiado de segundo grau; decisão singular de um juiz não serve (Estratégia, Improbidade, p. 12–13).
+- **Direito administrativo sancionador (art. 1º, § 4º):** aplicam-se ao sistema da LIA os princípios constitucionais do direito administrativo sancionador (devido processo, contraditório, legalidade, proporcionalidade, individualização da pena) (Estratégia, Improbidade, p. 15).
+
+**Retroatividade da Lei 14.230/2021: o que alcança os processos antigos**
+
+| Mudança benéfica | Com trânsito em julgado | Sem trânsito em julgado | Fonte |
+| --- | --- | --- | --- |
+| Fim da modalidade culposa | não retroage (nem na execução das penas) | retroage; o juiz verifica se houve dolo | Tema 1.199 (ARE 843.989, 18/8/2022), teses 2 e 3 |
+| Novos prazos de prescrição | não retroagem | não retroagem; contam de 26/10/2021 | Tema 1.199, tese 4 |
+| Fim do dolo genérico | — | retroage | REsp 2.107.601-MG (23/4/2024) |
+| Revogação do art. 11, I (e II) | — | retroage | ARE 1.484.966/PR-AgR (STF); AgInt no AREsp 2.380.545-SP |
+| Fim do enquadramento genérico no caput do art. 11 | — | retroage | PDF, p. 19 |
+| Prejuízo efetivo no art. 10 | — | aplica-se aos processos em curso | REsp 1.929.685-TO (27/8/2024) |
+
+*Fonte do quadro: Estratégia, Improbidade, p. 15–19, 121.*
+
+- **Continuidade típico-normativa:** a conduta que saiu do caput genérico do art. 11 e entrou num inciso novo não foi abolida. Nepotismo e promoção pessoal seguem nos incisos XI e XII (STJ, AgInt no AREsp 1.206.630-SP, Inf. 802; REsp 2.061.719-TO), e as condutas de lei extravagante, como o art. 73 da Lei 9.504/1997, também (AgInt no AgInt no AREsp 1.479.463-SP) (Estratégia, Improbidade, p. 19, 121).
+
+> [!quote]- Texto literal: art. 1º, §§ 1º (trecho), 2º e 8º (Lei 8.429/1992; Estratégia, Improbidade, p. 6, 10 e 12)
+> (§ 1º) "consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais"
+> § 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.
+> § 8º Não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada, mesmo que não venha a ser posteriormente prevalecente nas decisões dos órgãos de controle ou dos tribunais do Poder Judiciário.
+
+> [!quote]- Texto literal: teses do Tema 1.199 (STF, ARE 843.989; Estratégia, Improbidade, p. 16)
+> 1) É necessária a comprovação de responsabilidade subjetiva para a tipificação dos atos de improbidade administrativa, exigindo-se nos artigos 9º, 10 e 11 da LIA a presença do elemento subjetivo dolo;
+> 2) A norma benéfica da Lei 14.230/2021 revogação da modalidade culposa do ato de improbidade administrativa, é irretroativa, em virtude do artigo 5º, inciso XXXVI, da Constituição Federal, não tendo incidência em relação à eficácia da coisa julgada; nem tampouco durante o processo de execução das penas e seus incidentes;
+> 3) A nova Lei 14.230/2021 aplica-se aos atos de improbidade administrativa culposos praticados na vigência do texto anterior, porém sem condenação transitada em julgado, em virtude da revogação expressa do tipo culposo, devendo o juízo competente analisar eventual dolo por parte do agente.
+> 4) O novo regime prescricional previsto na Lei 14.230/2021 é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei. [ARE 843.989 (Tema 1.199). Rel. Min. Alexandre de Moraes. Julg. em 18/8/2022]
+
+> [!tip]- Lupa: a reforma de 2021 retroage ou não?
+> **A ideia em uma frase:** a mudança benéfica alcança o processo que ainda está em curso, mas não desfaz coisa julgada nem antecipa prescrição.
+>
+> **O passo a passo:** (1) Há condenação transitada em julgado? Então nada retroage, nem na execução das penas. Exemplo do PDF: o prefeito Jorge, condenado com trânsito por dano culposo a cinco anos de suspensão dos direitos políticos, não consegue rescindir a condenação alegando a lei nova (p. 16–17). (2) Sem trânsito, a mudança benéfica de tipo se aplica: culpa revogada, dolo genérico, caput genérico do art. 11, incisos I e II revogados, prejuízo presumido. O processo não se extingue sozinho: o juiz examina o elemento subjetivo; se houve só culpa, não prossegue; se houve dolo, segue (p. 17–19). (3) A conduta migrou para um inciso novo, como o nepotismo para o XI? Não houve abolição: continuidade típico-normativa, a ação segue (p. 19). (4) Prescrição: os marcos novos só começaram a contar em 26/10/2021 (p. 17).
+>
+> **O erro clássico:** aplicar à improbidade a retroatividade da lei penal benéfica (CF, art. 5º, XL) como regra; o STF a recusou porque a ação é civil (tempus regit actum). Também é erro dizer que a revogação da culpa extinguiu automaticamente os processos em curso.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o texto literal do art. 37, § 4º, que é a base da LIA, já está lá.
+> - [[P1 - Direito Administrativo#Alterações legislativas e crimes em licitações (arts. 177 a 180)]]: o quadro do art. 337-E (contratação direta ilegal), a face penal da mesma dispensa indevida do art. 10, VIII.
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: a FCC cobrou exatamente a definição de dolo do § 2º.
+
+### Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Sujeitos passivos (art. 1º, §§ 5º a 7º):** (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade econômica; (b) entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; (c) entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, ⚠️ com o ressarcimento <mark style="background:#fff88f">limitado à repercussão do ilícito sobre a contribuição dos cofres públicos</mark>. Exemplo do PDF: a entidade recebeu R$ 10 milhões públicos e R$ 15 milhões privados e os dirigentes desviaram R$ 20 milhões; o ressarcimento pela LIA para em R$ 10 milhões. Entram aí Sistema S, OS e Oscip (Estratégia, Improbidade, p. 20–21). O sujeito passivo pode propor a ação como "pessoa jurídica interessada" (Estratégia, Improbidade, p. 20).
+- **Agente público (art. 2º):** conceito amplo: agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades do art. 1º (exemplos do PDF: mesário, estagiário, temporário, dirigente de paraestatal) (Estratégia, Improbidade, p. 23–25).
+- **Presidente da República:** ⚠️ única exceção ao duplo regime sancionatório (STF, Pet 3240): responde só por crime de responsabilidade (CF, art. 85, V). Governadores e prefeitos respondem pela LIA **e** por crime de responsabilidade. Pelo art. 2º, agentes políticos estão na LIA; só use a exceção se a questão abrir o debate (Estratégia, Improbidade, p. 24). Prefeito processado pelo DL 201/1967 também responde por improbidade (RE 976.566, Tema 576; AREsp 2.031.414-MG) (Estratégia, Improbidade, p. 123).
+- **Particular parceiro (art. 2º, parágrafo único):** a pessoa física ou jurídica que celebra convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste equivalente sujeita-se às sanções no que se refere a <mark style="background:#fff88f">recursos de origem pública</mark>; o rol de instrumentos é exemplificativo e "recursos" inclui bens e pessoal (Estratégia, Improbidade, p. 26–28).
+- **Terceiro (art. 3º):** quem, não sendo agente público, <mark style="background:#fff88f">induza ou concorra dolosamente</mark>; a reforma tirou o verbo "se beneficia" e exigiu dolo. ⚠️ Não atua isoladamente (precisa de relação com um agente público) e sofre as sanções "no que couber" (não perde função pública). Pessoa jurídica pode ser terceiro (Estratégia, Improbidade, p. 28–29).
+- **Sócios, cotistas, diretores e colaboradores (art. 3º, § 1º):** em regra <mark style="background:#fff88f">não respondem</mark> pelo ato imputado à PJ, salvo participação comprovada, nos limites dela. O requisito adicional de "benefícios diretos" foi declarado inconstitucional (ADIs 7156 e 7236) (Estratégia, Improbidade, p. 29–30).
+- **PJ e Lei Anticorrupção (art. 3º, § 2º):** as sanções da LIA não se aplicam à PJ se o ato também for sancionado como ato lesivo da Lei 12.846/2013 (non bis in idem, art. 12, § 7º) (Estratégia, Improbidade, p. 30).
+- **Sucessores (art. 8º):** o herdeiro ou sucessor só repara o dano <mark style="background:#fff88f">até o limite da herança ou do patrimônio transferido</mark> (CF, art. 5º, XLV); perda da função e suspensão dos direitos políticos não passam. Exemplo do PDF: dano de R$ 200 mil e herança de R$ 150 mil; os herdeiros respondem por R$ 150 mil (Estratégia, Improbidade, p. 32). **Art. 8º-A:** vale também em alteração contratual, transformação, incorporação, fusão ou cisão; na fusão e na incorporação, a sucessora só repara o dano até o patrimônio transferido, sem as demais sanções, salvo simulação ou fraude comprovadas (Estratégia, Improbidade, p. 33).
+
+> [!quote]- Texto literal: arts. 2º, caput e parágrafo único, e 3º, caput (Lei 8.429/1992; Estratégia, Improbidade, p. 23, 26 e 28)
+> Art. 2º Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei.
+> Parágrafo único. No que se refere a recursos de origem pública, sujeita-se às sanções previstas nesta Lei o particular, pessoa física ou jurídica, que celebra com a administração pública convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste administrativo equivalente.
+> Art. 3º As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade.
+
+> [!quote]- Texto literal: STF, Pet 3240, item 1 (Estratégia, Improbidade, p. 24)
+> 1. Os agentes políticos, com exceção do Presidente da República, encontram-se sujeitos a um duplo regime sancionatório, de modo que se submetem tanto à responsabilização civil pelos atos de improbidade administrativa, quanto à responsabilização político-administrativa por crimes de responsabilidade. Não há qualquer impedimento à concorrência de esferas de responsabilização distintas, de modo que carece de fundamento constitucional a tentativa de imunizar os agentes políticos das sanções da ação de improbidade administrativa, a pretexto de que estas seriam absorvidas pelo crime de responsabilidade. A única exceção ao duplo regime sancionatório em matéria de improbidade se refere aos atos praticados pelo Presidente da República, conforme previsão do art. 85, V, da Constituição.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Conceito para Agentes Públicos]]: o conceito geral de agente público, que o art. 2º da LIA amplia.
+> - [[P1 - Direito Administrativo#- Terceiro Setor (OS, OSCIP, OSC, ...)]]: OS, Oscip e OSC são as entidades dos §§ 6º e 7º e os parceiros do parágrafo único do art. 2º.
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: heading ainda vazio; é a lei que prevalece sobre a LIA para a PJ (art. 3º, § 2º).
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: agente e particular na mesma contratação; a certa exigia dolo dos dois.
+
+### Enriquecimento ilícito (art. 9º)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Escala das espécies:** enriquecimento ilícito (art. 9º, sanções mais rígidas) > lesão ao erário (art. 10) > princípios (art. 11). Se a conduta cabe em mais de uma, o agente responde só pela mais grave: a lesão ao erário fica absorvida pelo enriquecimento (Estratégia, Improbidade, p. 36, 39).
+- **Rol:** os arts. 9º e 10 mantêm "e notadamente" e são <mark style="background:#fff88f">exemplificativos</mark>; o art. 11 passou a "caracterizada por uma das seguintes condutas" e é ⚠️ <mark style="background:#fff88f">taxativo</mark> (Estratégia, Improbidade, p. 37–38).
+- **Núcleo:** auferir, com dolo, vantagem patrimonial indevida em razão do cargo, mandato, função, emprego ou atividade. A vantagem pode vir de recurso privado: o suborno para "agilizar" um processo é enriquecimento ilícito sem dano ao erário. Sem dolo não há improbidade (servidor que recebe a maior sem saber pode ter de devolver, mas não comete o ato) (Estratégia, Improbidade, p. 38–39).
+- **Macete do PDF:** quase todos os incisos têm "perceber" ou "receber vantagem econômica". ⚠️ Os cinco que não têm, e que as bancas preferem: **IV** (usar bem móvel ou trabalho de servidor ou terceirizado em obra ou serviço particular), **VII** (patrimônio desproporcional à renda, com direito de o agente provar a origem lícita), **VIII** (emprego, comissão, consultoria ou assessoramento para quem tem interesse nas suas atribuições), **XI** (incorporar ao patrimônio bens da entidade) e **XII** (usar em proveito próprio bens da entidade) (Estratégia, Improbidade, p. 44–45).
+- **Detalhes:** no inciso V basta **aceitar a promessa** da vantagem (Estratégia, Improbidade, p. 41); no VII, o acréscimo tem de ser em razão do cargo e decorrer de ato do caput (presunção relativa) (Estratégia, Improbidade, p. 42).
+
+> [!quote]- Texto literal: art. 9º, caput e incisos I a XII (Lei 8.429/1992; Estratégia, Improbidade, p. 38–44)
+> Art. 9º Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no art. 1º desta Lei, e notadamente: [...].
+> I - receber, para si ou para outrem, dinheiro, bem móvel ou imóvel, ou qualquer outra vantagem econômica, direta ou indireta, a título de comissão, percentagem, gratificação ou presente de quem tenha interesse, direto ou indireto, que possa ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público;
+> II - perceber vantagem econômica, direta ou indireta, para facilitar a aquisição, permuta ou locação de bem móvel ou imóvel, ou a contratação de serviços pelas entidades referidas no art. 1° por preço superior ao valor de mercado;
+> III - perceber vantagem econômica, direta ou indireta, para facilitar a alienação, permuta ou locação de bem público ou o fornecimento de serviço por ente estatal por preço inferior ao valor de mercado;
+> IV - utilizar, em obra ou serviço particular, qualquer bem móvel, de propriedade ou à disposição de qualquer das entidades referidas no art. 1º desta Lei, bem como o trabalho de servidores, de empregados ou de terceiros contratados por essas entidades;
+> V - receber vantagem econômica de qualquer natureza, direta ou indireta, para tolerar a exploração ou a prática de jogos de azar, de lenocínio, de narcotráfico, de contrabando, de usura ou de qualquer outra atividade ilícita, ou aceitar promessa de tal vantagem;
+> VI - receber vantagem econômica de qualquer natureza, direta ou indireta, para fazer declaração falsa sobre qualquer dado técnico que envolva obras públicas ou qualquer outro serviço ou sobre quantidade, peso, medida, qualidade ou característica de mercadorias ou bens fornecidos a qualquer das entidades referidas no art. 1º desta Lei;
+> VII - adquirir, para si ou para outrem, no exercício de mandato, de cargo, de emprego ou de função pública, e em razão deles, bens de qualquer natureza, decorrentes dos atos descritos no caput deste artigo, cujo valor seja desproporcional à evolução do patrimônio ou à renda do agente público, assegurada a demonstração pelo agente da licitude da origem dessa evolução;
+> VIII - aceitar emprego, comissão ou exercer atividade de consultoria ou assessoramento para pessoa física ou jurídica que tenha interesse suscetível de ser atingido ou amparado por ação ou omissão decorrente das atribuições do agente público, durante a atividade;
+> IX - perceber vantagem econômica para intermediar a liberação ou aplicação de verba pública de qualquer natureza;
+> X - receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, providência ou declaração a que esteja obrigado;
+> XI - incorporar, por qualquer forma, ao seu patrimônio bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1° desta lei;
+> XII - usar, em proveito próprio, bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1° desta lei.
 
 > Art. 9º, X (Lei nº 8.429/1992) — constitui ato de improbidade administrativa que importa <mark style="background:rgba(240, 200, 0, 0.2)">enriquecimento ilícito</mark>: receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, providência ou declaração a que esteja obrigado.
 
+> [!tip]- Lupa: art. 9º × art. 10, quem ficou com a vantagem?
+> **A ideia em uma frase:** quem define a espécie é o agente público: se ele recebe a vantagem, para si ou para outrem, é enriquecimento ilícito; se não recebe nada e deixa o patrimônio público ir para um terceiro, é lesão ao erário.
+>
+> **O passo a passo:** (1) O agente recebeu algo? "Receber para outrem" continua sendo art. 9º: no exemplo do PDF, a passagem aérea para a esposa é art. 9º, I (p. 40). (2) Não recebeu, mas permitiu, facilitou ou concorreu para que terceiro se enriquecesse: art. 10, XII; e o terceiro responde junto pela lesão ao erário, porque a espécie segue o agente (p. 50). (3) Pares espelhados: compra acima do mercado (art. 9º, II × art. 10, V), venda abaixo do mercado (art. 9º, III × art. 10, IV), bem ou servidor em obra particular (art. 9º, IV, o próprio agente usa × art. 10, XIII, permite que se utilize) (p. 40–41, 49–50). (4) Sem vantagem e sem dano, só violação de dever: procure no rol taxativo do art. 11.
+>
+> **O erro clássico:** classificar como enriquecimento ilícito o caso em que o agente só favoreceu um amigo (é art. 10, XII); ou ver o art. 9º, IV, em qualquer uso de bem público, quando o inciso exige obra ou serviço **particular**.
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: na #3829476 a certa era do art. 11 e as outras três eram de outros grupos; na #3359033 (responsabilidade civil), a alternativa do carro da Prefeitura usado em diligência não era art. 9º, IV, porque o serviço não era particular.
+
+### Lesão ao erário (art. 10)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Núcleo (caput):** ação ou omissão **dolosa** que enseje, <mark style="background:#fff88f">efetiva e comprovadamente</mark>, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades do art. 1º. "Prejuízo" e "lesão" ao erário são a mesma coisa (Estratégia, Improbidade, p. 47–49).
+- ⚠️ **Culpa ainda gera ressarcimento, não improbidade:** o agente continua respondendo civilmente por dano doloso ou culposo (CF, art. 37, § 6º; Lei 8.112). Exemplo do PDF: a dispensa indevida por imperícia dá ação de ressarcimento, não ação de improbidade (Estratégia, Improbidade, p. 48).
+- **Fim do dano presumido (in re ipsa):** a dispensa indevida do inciso VIII agora exige "perda patrimonial efetiva"; pelo § 1º, a formalidade descumprida sem perda efetiva não gera ressarcimento (vedado o enriquecimento sem causa da Administração). Licitação frustrada para beneficiar alguém, mas sem dano, vai para o art. 11 (Estratégia, Improbidade, p. 48, 52).
+- **§ 2º:** a perda patrimonial decorrente da atividade econômica (riscos ordinários; exemplo do PDF: calote numa operação do Banco do Brasil feita com as cautelas devidas) não é improbidade, salvo ato doloso com essa finalidade (Estratégia, Improbidade, p. 55–56).
+- **Incisos que a reforma mexeu:** X ("negligentemente" virou "ilicitamente", na arrecadação de tributo ou renda e na conservação do patrimônio) e XIX (parcerias); **XXII**: conceder, aplicar ou manter benefício financeiro ou tributário contrário ao art. 8º-A, caput e § 1º, da LC 116/2003, isto é, ISS abaixo da <mark style="background:#fff88f">alíquota mínima de 2%</mark>; era o antigo art. 10-A, revogado (Estratégia, Improbidade, p. 52–54).
+- **Pegadinhas de redação:** III, doação sem as formalidades ⚠️ ainda que para fins educativos ou assistenciais (Estratégia, Improbidade, p. 50); XIV e XV, gestão associada e contrato de rateio de consórcio sem dotação prévia (Estratégia, Improbidade, p. 53); XVI a XX, parcerias com entidades privadas, vindas da Lei 13.019/2014 (Estratégia, Improbidade, p. 53–54).
+- **Jurisprudência:** a mera intermediação na contratação de show artístico por inexigibilidade (art. 25, III, da Lei 8.666) não é improbidade sem prova de superfaturamento ou benefício indevido (STJ, REsp 2.029.719-RJ, 5/8/2025) (Estratégia, Improbidade, p. 119).
+
+> [!quote]- Texto literal: art. 10, caput, incisos I a XX e XXII e § 2º (Lei 8.429/1992; Estratégia, Improbidade, p. 47–55; o inciso XXI não está no PDF; ordem numérica, o PDF os apresenta fora de ordem)
+> Art. 10. Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei, e notadamente: [...].
+> I - facilitar ou concorrer, por qualquer forma, para a indevida incorporação ao patrimônio particular, de pessoa física ou jurídica, de bens, de rendas, de verbas ou de valores integrantes do acervo patrimonial das entidades referidas no art. 1º desta Lei;
+> II - permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores integrantes do acervo patrimonial das entidades mencionadas no art. 1º desta lei, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+> III - doar à pessoa física ou jurídica bem como ao ente despersonalizado, ainda que de fins educativos ou assistências, bens, rendas, verbas ou valores do patrimônio de qualquer das entidades mencionadas no art. 1º desta lei, sem observância das formalidades legais e regulamentares aplicáveis à espécie;
+> IV - permitir ou facilitar a alienação, permuta ou locação de bem integrante do patrimônio de qualquer das entidades referidas no art. 1º desta lei, ou ainda a prestação de serviço por parte delas, por preço inferior ao de mercado;
+> V - permitir ou facilitar a aquisição, permuta ou locação de bem ou serviço por preço superior ao de mercado;
+> VI - realizar operação financeira sem observância das normas legais e regulamentares ou aceitar garantia insuficiente ou inidônea;
+> VII - conceder benefício administrativo ou fiscal sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+> VIII - frustrar a licitude de processo licitatório ou de processo seletivo para celebração de parcerias com entidades sem fins lucrativos, ou dispensá-los indevidamente, acarretando perda patrimonial efetiva;
+> IX - ordenar ou permitir a realização de despesas não autorizadas em lei ou regulamento;
+> X - agir ilicitamente na arrecadação de tributo ou de renda, bem como no que diz respeito à conservação do patrimônio público;
+> XI - liberar verba pública sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular;
+> XII - permitir, facilitar ou concorrer para que terceiro se enriqueça ilicitamente;
+> XIII - permitir que se utilize, em obra ou serviço particular, veículos, máquinas, equipamentos ou material de qualquer natureza, de propriedade ou à disposição de qualquer das entidades mencionadas no art. 1° desta lei, bem como o trabalho de servidor público, empregados ou terceiros contratados por essas entidades.
+> XIV – celebrar contrato ou outro instrumento que tenha por objeto a prestação de serviços públicos por meio da gestão associada sem observar as formalidades previstas na lei;
+> XV – celebrar contrato de rateio de consórcio público sem suficiente e prévia dotação orçamentária, ou sem observar as formalidades previstas na lei.
+> XVI - facilitar ou concorrer, por qualquer forma, para a incorporação, ao patrimônio particular de pessoa física ou jurídica, de bens, rendas, verbas ou valores públicos transferidos pela administração pública a entidades privadas mediante celebração de parcerias, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+> XVII - permitir ou concorrer para que pessoa física ou jurídica privada utilize bens, rendas, verbas ou valores públicos transferidos pela administração pública a entidade privada mediante celebração de parcerias, sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+> XVIII - celebrar parcerias da administração pública com entidades privadas sem a observância das formalidades legais ou regulamentares aplicáveis à espécie;
+> XIX - agir para a configuração de ilícito na celebração, na fiscalização e na análise das prestações de contas de parcerias firmadas pela administração pública com entidades privadas;
+> XX - liberar recursos de parcerias firmadas pela administração pública com entidades privadas sem a estrita observância das normas pertinentes ou influir de qualquer forma para a sua aplicação irregular.
+> XXII - conceder, aplicar ou manter benefício financeiro ou tributário contrário ao que dispõem o caput e o § 1º do art. 8º-A da Lei Complementar nº 116, de 31 de julho de 2003.
+> § 2º A mera perda patrimonial decorrente da atividade econômica não acarretará improbidade administrativa, salvo se comprovado ato doloso praticado com essa finalidade.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: as hipóteses lícitas de dispensa; o inciso VIII só pune a dispensa indevida com perda efetiva.
+> - [[P1 - Direito Administrativo#Alterações legislativas e crimes em licitações (arts. 177 a 180)]]: o art. 337-E do CP, a mesma dispensa na esfera penal.
+> - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o contrato de rateio do inciso XV.
+
+### Atentado aos princípios (art. 11)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Núcleo (caput):** ação ou omissão dolosa que viole os deveres de **honestidade, imparcialidade e legalidade**, caracterizada por uma das condutas do rol, que agora é taxativo. A reforma tirou a "lealdade às instituições", revogou os incisos I, II, IX e X e criou o XI (nepotismo) e o XII (promoção pessoal) (Estratégia, Improbidade, p. 56).
+- **Fim especial (§ 1º):** só há improbidade se comprovado na conduta funcional o <mark style="background:#fff88f">fim de obter proveito ou benefício indevido para si ou para outra pessoa ou entidade</mark>; o § 2º estende a regra a todo ato de improbidade, da LIA ou de lei especial (Estratégia, Improbidade, p. 57).
+- **Ilegalidade objetiva e lesividade:** o enquadramento exige demonstrar objetivamente a ilegalidade, com as normas violadas (§ 3º); e a lei exige <mark style="background:#fff88f">lesividade relevante</mark> ao bem jurídico, ⚠️ sem depender de dano ao erário nem de enriquecimento (o PDF lê aí a adoção da insignificância) (Estratégia, Improbidade, p. 56–57).
+- **Incisos:** III (revelar segredo conhecido em razão das atribuições, ⚠️ propiciando benefício por informação privilegiada ou pondo em risco a segurança da sociedade e do Estado); IV (negar publicidade); V (frustrar o caráter concorrencial de concurso, chamamento ou licitação, visando benefício; para o PDF, a conduta mais cobrada do artigo); VI (não prestar contas, podendo, para ocultar irregularidades); VII (vazar medida política ou econômica antes da divulgação oficial); VIII (normas de parcerias); XI (nepotismo); XII (promoção pessoal com recursos do erário, contra o art. 37, § 1º, da CF) (Estratégia, Improbidade, p. 58–66).
+- **Nepotismo (XI):** mesma redação da SV 13: cônjuge, companheiro ou parente até o <mark style="background:#fff88f">3º grau, inclusive</mark> (tio sim; primo, de 4º grau, não), da autoridade nomeante ou de servidor da mesma PJ em cargo de direção, chefia ou assessoramento, para cargo em comissão, de confiança ou função gratificada, incluído o nepotismo cruzado (designações recíprocas). § 5º: a mera nomeação ou indicação política por detentor de mandato não é improbidade sem dolo com finalidade ilícita; o PDF liga isso à posição do STF de que a SV 13 não alcança cargos políticos, como secretário estadual (Estratégia, Improbidade, p. 61–64).
+- **Tema 1108 (STJ):** contratar temporários sem concurso com base em lei local, por si só, não é improbidade do art. 11, porque falta o dolo (Estratégia, Improbidade, p. 68).
+
+> [!quote]- Texto literal: art. 11, caput e incisos III a VIII, XI e XII (Lei 8.429/1992; Estratégia, Improbidade, p. 56–65)
+> Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas: [...].
+> III - revelar fato ou circunstância de que tem ciência em razão das atribuições e que deva permanecer em segredo, propiciando beneficiamento por informação privilegiada ou colocando em risco a segurança da sociedade e do Estado;
+> IV - negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei;
+> V - frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, de chamamento ou de procedimento licitatório, com vistas à obtenção de benefício próprio, direto ou indireto, ou de terceiros;
+> VI - deixar de prestar contas quando esteja obrigado a fazê-lo, desde que disponha das condições para isso, com vistas a ocultar irregularidades;
+> VII - revelar ou permitir que chegue ao conhecimento de terceiro, antes da respectiva divulgação oficial, teor de medida política ou econômica capaz de afetar o preço de mercadoria, bem ou serviço.
+> VIII - descumprir as normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas.
+> XI - nomear cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas;
+> XII - praticar, no âmbito da administração pública e com recursos do erário, ato de publicidade que contrarie o disposto no § 1º do art. 37 da Constituição Federal, de forma a promover inequívoco enaltecimento do agente público e personalização de atos, de programas, de obras, de serviços ou de campanhas dos órgãos públicos.
+
+> [!quote]- Texto literal: STJ, Tema 1108 (REsp 1.913.638-MA; Estratégia, Improbidade, p. 68)
+> A contratação de servidores públicos temporários sem concurso público, mas baseada em legislação local, por si só, não configura a improbidade administrativa prevista no art. 11 da Lei n. 8.429/1992, por estar ausente o elemento subjetivo (dolo) necessário para a configuração do ato de improbidade violador dos princípios da administração pública. [REsp 1.913.638-MA, Rel. Min. Gurgel de Faria, Primeira Seção, por unanimidade, julgado em 11/05/2022. (Tema 1108)]
+
 > Art. 11 (Lei nº 8.429/1992, redação da Lei nº 14.230/2021) — constitui ato de improbidade que atenta contra os <mark style="background:rgba(240, 200, 0, 0.2)">princípios da administração pública</mark> a ação ou omissão dolosa que viole os deveres de honestidade, imparcialidade e legalidade: (IV) negar publicidade aos atos oficiais, exceto por imprescindibilidade à segurança da sociedade/Estado ou outras hipóteses legais; (V) frustrar, em ofensa à imparcialidade, o caráter concorrencial de concurso público, chamamento ou procedimento licitatório, visando benefício próprio, direto ou indireto, ou de terceiros; (VI) deixar de prestar contas quando obrigado e com condições para isso, visando ocultar irregularidades; (VIII) descumprir normas relativas à celebração, fiscalização e aprovação de contas de parcerias firmadas pela administração pública com entidades privadas.
 
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3829476 tinha como certa o inciso III (revelar fato sigiloso), que o cofre não trazia.
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o art. 37, § 1º, que o inciso XII toma como parâmetro da promoção pessoal.
+> - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: a LAI regulamenta a publicidade que o inciso IV protege.
+
+### Sanções (arts. 12, 20 e 21)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Art. 12, caput:** as sanções independem do ressarcimento integral do dano (se efetivo) e das sanções penais, civis e administrativas, e são aplicadas <mark style="background:#fff88f">isolada ou cumulativamente</mark>, conforme a gravidade; a dosimetria é do juiz (constitucional, ADIs 7156 e 7236). ⚠️ O ressarcimento saiu da lista de penas: é obrigação civil, devida sempre que houver dano efetivo (Estratégia, Improbidade, p. 69–70).
+- **Art. 21:** a aplicação das sanções independe (I) de dano efetivo, salvo para o ressarcimento e para as condutas do art. 10; (II) da aprovação ou rejeição das contas pelo controle interno ou pelo Tribunal ou Conselho de Contas. Os atos dos órgãos de controle serão considerados quando tiverem fundamentado a conduta do agente, e as provas produzidas lá entram na convicção do juiz (§§ 1º e 2º) (Estratégia, Improbidade, p. 70).
+
+**Quadro: sanções por espécie (art. 12; Estratégia, Improbidade, p. 71–73)**
+
+| Sanção | Enriquecimento ilícito (art. 9º) | Lesão ao erário (art. 10) | Princípios (art. 11) |
+| --- | --- | --- | --- |
+| Perda dos bens ou valores acrescidos ilicitamente | sim | só se concorrer esta circunstância | — |
+| Perda da função pública | sim | sim | — |
+| Suspensão dos direitos políticos | até 14 anos | até 12 anos | — |
+| Multa civil | equivalente ao acréscimo patrimonial | equivalente ao dano | até 24 vezes a remuneração do agente |
+| Proibição de contratar com o poder público ou de receber benefícios ou incentivos fiscais ou creditícios, ainda que por PJ de que seja sócio majoritário | até 14 anos | até 12 anos | até 4 anos |
+| Ressarcimento | se houver dano efetivo | se houver dano efetivo | se houver dano efetivo |
+
+- **Mnemônico do PDF:** EI 14, LE 12, AP 24; o "2 4" do art. 11 lembra 2 sanções, multa de até 24 vezes e proibição de até 4 anos (Estratégia, Improbidade, p. 73).
+- **Perda da função (§ 1º):** o STF declarou trechos inconstitucionais e deu interpretação conforme ao restante. ⚠️ <mark style="background:#fff88f">A regra é estender a perda a todos os cargos e vínculos</mark>, no enriquecimento ilícito e na lesão ao erário; o "podendo" virou poder-dever, e o juiz só a limita ao vínculo da época em caso excepcional e motivado (exemplo do STF: vereador condenado que também é excelente médico ou professor efetivo). Nunca se aplica ao art. 11 (Estratégia, Improbidade, p. 74–75).
+- **Multa (§ 2º):** pode ir ao dobro se, pela situação econômica do réu, o valor calculado for ineficaz (Estratégia, Improbidade, p. 76); correção monetária e juros desde a data do ato ímprobo (Tema 1128, Súmulas 43 e 54 do STJ) (Estratégia, Improbidade, p. 124).
+- **PJ (§ 3º):** consideram-se os efeitos econômicos e sociais das sanções, para manter as atividades (função social da empresa) (Estratégia, Improbidade, p. 76).
+- **Proibição de contratar:** a regra que a restringia ao ente lesado foi declarada inconstitucional; vale para todos os entes, com registro no CEIS (§ 8º) (Estratégia, Improbidade, p. 77).
+- **Menor ofensa (§ 5º):** só multa, sem prejuízo do ressarcimento e da perda dos valores obtidos (Estratégia, Improbidade, p. 77).
+- **Execução (§ 9º e art. 20, caput):** <mark style="background:#fff88f">todas as sanções só após o trânsito em julgado</mark>; o § 10, que descontava da suspensão dos direitos políticos o tempo entre a decisão colegiada e o trânsito, foi declarado inconstitucional (Estratégia, Improbidade, p. 77–78).
+- **Afastamento preventivo (art. 20, § 1º):** medida cautelar, não sanção; só o juiz decreta; <span class="g-cond">sem prejuízo da remuneração</span>; quando necessário à instrução ou para evitar a iminente prática de novos ilícitos; até <span class="g-prazo">90 dias, prorrogáveis uma única vez por igual prazo</span>, em decisão motivada (Estratégia, Improbidade, p. 78–79).
+- **Cassação de aposentadoria:** é admissível como consequência da perda da função por improbidade, mesmo sem previsão expressa na LIA, e não é confisco (STJ, MS 26.106-DF, 5/6/2025) (Estratégia, Improbidade, p. 115–116).
+
+> [!quote]- Texto literal: art. 12, caput e § 1º, e art. 20, caput (Lei 8.429/1992; Estratégia, Improbidade, p. 69, 74–75 e 78; riscado = trecho declarado inconstitucional, como o PDF marca na p. 75)
+> Art. 12. Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato: [...].
+> § 1º A sanção de perda da função pública, nas hipóteses dos incisos I e II do caput deste artigo, atinge apenas o vínculo de mesma qualidade e natureza que o agente público ou político detinha com o poder público na época do cometimento da infração, podendo o magistrado~~, na hipótese do inciso I do caput deste artigo, e em caráter excepcional,~~ estendê-la aos demais vínculos, consideradas as circunstâncias do caso e a gravidade da infração.
+> (art. 20, caput) "a perda da função pública e a suspensão dos direitos políticos só se efetivam com o trânsito em julgado da sentença condenatória"
+
+> [!tip]- Lupa: montar o quadro de sanções sem decorar tudo
+> **A ideia em uma frase:** as sanções descem em escada com a gravidade da espécie, e a multa espelha o que aconteceu.
+>
+> **O passo a passo:** (1) Classifique a espécie (art. 9º, 10 ou 11). (2) Se for art. 11, só existem duas sanções: multa de até 24 vezes a remuneração e proibição de contratar ou receber benefícios por até 4 anos. (3) Se for art. 9º ou 10, as sanções são as mesmas cinco, com três diferenças: perda dos bens só "se concorrer esta circunstância" na lesão ao erário; multa igual ao acréscimo (9º) ou ao dano (10); prazos de até 14 (9º) ou 12 anos (10). (4) O ressarcimento fica fora da escada: aparece sempre que houver dano efetivo, em qualquer espécie (p. 71–73).
+>
+> **O erro clássico:** dar perda da função ou suspensão dos direitos políticos a ato do art. 11; trocar 14 por 12; dizer que a multa do art. 11 é "equivalente ao dano"; tratar o ressarcimento como pena exclusiva da lesão ao erário.
+
+> [!tip]- Lupa: até onde vai a perda da função pública
+> **A ideia em uma frase:** o STF inverteu a redação da Lei 14.230: a perda da função, no art. 9º e no art. 10, alcança em regra todos os vínculos que o condenado tiver, e a limitação é a exceção.
+>
+> **O passo a passo:** (1) A condenação é por art. 11? Então não há perda da função. (2) Art. 9º ou 10: a regra é atingir todos os cargos e vínculos, não só o da época da infração. O texto literal dizia o contrário (só o vínculo de mesma qualidade e natureza, com extensão apenas no art. 9º e em caráter excepcional); o PDF mostra o absurdo que o STF quis evitar: o prefeito condenado que já virou deputado perderia só o mandato que não tem mais (p. 74). (3) O juiz pode, motivadamente e em caso excepcional, preservar outro vínculo: o vereador que é bom professor perde o mandato e fica com o cargo efetivo (p. 75). (4) A perda só se efetiva com o trânsito em julgado.
+>
+> **O erro clássico:** responder pela literalidade do § 1º ("atinge apenas o vínculo de mesma qualidade e natureza" e "só no enriquecimento ilícito"), ignorando a decisão do STF.
+
+> [!info]- Ponte
+> - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q36]]: o delegado afastado para ser prefeito (lesão ao erário); a perda da função pode ser estendida ao cargo de delegado (gabarito E). A primeira resolução do cofre marcou A pela redação literal do § 1º e foi revisada em 23/10 com base neste PDF.
+> - [[P1 - Direito Constitucional#Perda e Suspensão dos Direitos Políticos]]: a improbidade (art. 37, § 4º) como causa de suspensão dos direitos políticos.
+
+### Independência das instâncias e declaração de bens
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Regra:** as instâncias penal, civil e administrativa são independentes (art. 12, caput), com exceções na própria LIA (Estratégia, Improbidade, p. 80).
+- **PJ (art. 12, § 7º):** LIA e Lei Anticorrupção observam o non bis in idem; se o ato é punível pelas duas, aplica-se a Lei Anticorrupção à PJ (Estratégia, Improbidade, p. 80). Uma só ação fundada nas duas leis não viola o non bis in idem: a vedação é na condenação (Estratégia, Improbidade, p. 117).
+- **Art. 21, § 3º:** as sentenças <span class="g-cond">civis e penais</span> produzem efeitos na ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria; a reforma somou as civis (Estratégia, Improbidade, p. 80).
+- **Art. 21, § 4º, com o STF (ADI 7236):** a absolvição criminal só trava a ação de improbidade se ⚠️ <mark style="background:#fff88f">transitada em julgado</mark> (não basta a decisão colegiada do texto) e fundada no art. 65 do CPP (estado de necessidade, legítima defesa, estrito cumprimento de dever legal, exercício regular de direito) ou no art. 386, I (inexistência do fato) ou IV (réu não concorreu). Vale também para a rejeição da denúncia e a preclusão do arquivamento, ressalvado o art. 18 do CPP (novas provas) (Estratégia, Improbidade, p. 80–81).
+- **Compensação:** o ressarcimento já feito em outra instância pelos mesmos fatos é deduzido (art. 12, § 6º), e as sanções de outras esferas são compensadas com as da LIA (art. 21, § 5º) (Estratégia, Improbidade, p. 82).
+- **Perda da função × demissão:** a perda é sanção judicial e só vale com o trânsito em julgado; a demissão é pena administrativa aplicada em PAD (Lei 8.112, art. 132, IV) e produz efeitos mesmo pendente recurso. Súmula 651 do STJ: a autoridade administrativa demite por improbidade <mark style="background:#fff88f">independentemente de prévia condenação judicial</mark> (Estratégia, Improbidade, p. 82–83).
+- **Caixa dois (Tema 1260, 9/2/2026):** cabe dupla responsabilização (crime eleitoral do art. 350 do Código Eleitoral e LIA); a inexistência do fato ou a negativa de autoria reconhecidas na esfera eleitoral repercutem; a ação de improbidade é da Justiça Comum (Estratégia, Improbidade, p. 115).
+- **Partidos políticos (art. 23-C):** o STF deu interpretação conforme: a Lei 9.096/1995 não afasta a LIA dos recursos públicos dos partidos (Estratégia, Improbidade, p. 83).
+- **Declaração de bens (art. 13):** posse e exercício dependem da declaração de imposto de renda entregue à Receita Federal, arquivada no serviço de pessoal; atualização <mark style="background:#fff88f">anual e na data em que o agente deixar</mark> o mandato, cargo, emprego ou função; a recusa no prazo ou a declaração falsa dão demissão (Estratégia, Improbidade, p. 84). A ADI 4.295 julgou constitucionais essas obrigações, o conceito amplo de agente público e o acompanhamento dos procedimentos pelo MP e pelo Tribunal de Contas (Estratégia, Improbidade, p. 124).
+
+> [!quote]- Texto literal: art. 21, §§ 3º e 4º (Lei 8.429/1992), Súmula 651 do STJ e Tema 1260 do STF (Estratégia, Improbidade, p. 80–81, 83 e 115)
+> (§ 3º) "as sentenças civis e penais produzirão efeitos em relação à ação de improbidade quando concluírem pela inexistência da conduta ou pela negativa da autoria"
+> § 4º A absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal).
+> Súmula 651 – Compete à autoridade administrativa aplicar a servidor público a pena de demissão em razão da prática de improbidade administrativa, independentemente de prévia condenação, por autoridade judiciária, à perda da função pública.
+> (I) É possível a dupla responsabilização por crime eleitoral caixa dois (art. 350 do Código Eleitoral) e ato de improbidade administrativa (Lei 8.429/1992), pois a independência de instâncias exige tratamentos sancionatórios diferenciados entre os atos ilícitos em geral (civis, penais e político-administrativos) e os atos de improbidade administrativa; (II) Reconhecida, na instância eleitoral, a inexistência do fato ou negativa de autoria do réu, a decisão repercute na seara administrativa; (III) Compete à Justiça Comum processar e julgar ação de improbidade administrativa por ato que também configure crime eleitoral. ARE 1428742, Tema 1260 (j. 9/2/2026)
+
+> [!tip]- Lupa: quando outra esfera trava a ação de improbidade
+> **A ideia em uma frase:** a LIA corre ao lado das outras esferas; só a decisão que nega o fato, a autoria ou a ilicitude, e já transitada, impede a ação.
+>
+> **O passo a passo:** (1) Absolvição penal: veja o fundamento. Art. 386, I ou IV, ou art. 65 do CPP, com trânsito em julgado: trava. Qualquer outro fundamento, ou decisão ainda recorrível: não trava. (2) Sentença civil ou penal que conclui pela inexistência da conduta ou negativa da autoria: produz efeitos (§ 3º). Exemplo do PDF: João prova na ação penal que os recursos foram aplicados na finalidade pública (negativa do fato) ou que quem desviou foi Maria (negativa de autoria) (p. 80). (3) PJ punível pela LIA e pela Lei Anticorrupção: a Lei Anticorrupção prevalece. (4) Valor já devolvido em outra via é deduzido, e as sanções de outras esferas são compensadas.
+>
+> **O erro clássico:** "apenas as sentenças penais" (o § 3º diz civis e penais); "a absolvição confirmada por órgão colegiado impede o trâmite" (o STF exige trânsito e fundamento específico); "as sanções de outras esferas não serão compensadas" (o § 5º manda compensar).
+
+> [!info]- Ponte
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3182473 errou o art. 21, § 3º ("apenas as sentenças penais") e a compensação do § 5º; o caderno registra o texto literal dos arts. 20 e 21.
+> - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: heading ainda vazio; é onde fica o PAD e a demissão por improbidade (art. 132, IV) da Súmula 651.
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o julgamento de contas pelo Tribunal de Contas, que o art. 21, II, declara irrelevante para a sanção.
+
+### Apuração e ação de improbidade (arts. 14 a 18-A)
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Apuração administrativa e pelo MP**
+
+- **Representação (art. 14):** qualquer pessoa pode representar à autoridade administrativa, por escrito ou reduzida a termo e assinada, com a qualificação do representante, as informações sobre o fato e a autoria e a indicação das provas. ⚠️ A anônima é rejeitada, mas a Administração pode usar o conteúdo numa apuração preliminar reservada e agir de ofício. A rejeição fundamentada não impede representar ao MP (art. 22). Atendidos os requisitos, a apuração é obrigatória, pelo rito disciplinar aplicável ao agente (Estratégia, Improbidade, p. 86–87).
+- **Arts. 15 e 7º:** a comissão processante dá conhecimento ao MP e ao Tribunal ou Conselho de Contas, que podem designar representante para acompanhar; havendo indícios, a autoridade representa ao MP (Estratégia, Improbidade, p. 87).
+- **Art. 19:** é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia, Improbidade, p. 88).
+- **Art. 22:** o MP pode instaurar inquérito civil ou procedimento assemelhado e requisitar inquérito policial, de ofício, a requerimento de autoridade administrativa ou por representação; o investigado pode se manifestar por escrito e juntar documentos (Estratégia, Improbidade, p. 88).
+
+**A ação**
+
+- **Legitimidade:** o texto do art. 17 diz MP; o STF (ADIs 7042 e 7043, 31/8/2022) reconheceu legitimidade <mark style="background:#fff88f">concorrente e disjuntiva</mark> do MP e da pessoa jurídica interessada (a lesada), também para o acordo de não persecução civil. ⚠️ Questão literal pode cobrar "o MP"; em caso concreto ou na posição do STF, marque a legitimidade concorrente (Estratégia, Improbidade, p. 89–90). A Defensoria Pública não tem legitimidade (STJ, 19/8/2025) (Estratégia, Improbidade, p. 116). Se o MP propõe, a PJ interessada é intimada para intervir, se quiser (§ 14) (Estratégia, Improbidade, p. 92).
+- **Defesa pela advocacia pública (§ 20):** não é obrigatória; a assessoria que emitiu o parecer pode defender o agente se autorizada por lei específica do ente (ADIs 7042 e 7043) (Estratégia, Improbidade, p. 97).
+- **Rito:** procedimento comum do CPC, salvo o que a LIA dispõe; foro do local do dano ou da PJ prejudicada (§ 4º-A); a inicial individualiza a conduta e traz indícios do dolo (§ 6º); contestação em prazo comum de <span class="g-prazo">30 dias</span>; agravo de instrumento das interlocutórias, inclusive da que rejeita preliminares; antes da fase de provas, o juiz indica com precisão a tipificação (Estratégia, Improbidade, p. 90–91, 94).
+- **Capitulação:** os §§ 10-C e 10-D e o § 10-F, I, que vedavam indicar mais de um dispositivo e condenar por tipo diverso do da inicial, foram declarados inconstitucionais: o réu se defende dos fatos. Continua nula a condenação sem a produção das provas que o réu especificou a tempo (§ 10-F, II); verificada a inexistência do ato, o juiz julga improcedente a qualquer momento (§ 11) (Estratégia, Improbidade, p. 92–93).
+- **§ 19 (não se aplicam):** presunção de veracidade na revelia, inversão do ônus da prova, mais de uma ação pelo mesmo fato (o CNMP resolve conflito entre MPs) e reexame obrigatório da improcedência (também art. 17-C, § 3º). O silêncio no interrogatório não é confissão (§ 18); a ação previne o juízo (§ 5º) (Estratégia, Improbidade, p. 93–94). Tema 1284 (STJ): a vedação ao reexame não alcança sentença anterior à Lei 14.230 (Estratégia, Improbidade, p. 119).
+- **Recebimento da inicial:** vale o in dubio pro societate, mas o autor tem de indicar elementos do dolo e, se for o caso, do dano, não bastando apontar a ilegalidade (REsp 2.175.480-SP; AREsp 2.080.146-SP) (Estratégia, Improbidade, p. 124).
+- **Art. 17-D:** a ação é repressiva e sancionatória, ⚠️ <mark style="background:#fff88f">não é ação civil</mark> e não serve ao controle de legalidade de políticas públicas nem à tutela de interesses difusos e coletivos, que vão para a ação civil pública (Lei 7.347/1985). O trecho "agentes públicos, inclusive políticos" do parágrafo único foi declarado inconstitucional (Estratégia, Improbidade, p. 95).
+- **Conversão (§ 16):** sem requisitos para sancionar, mas com ilegalidade a sanar, o juiz converte a ação em ação civil pública, em decisão motivada e agravável (§ 17), no primeiro grau e antes da sentença (STJ, REsp 2.139.458-SC) (Estratégia, Improbidade, p. 95–96, 117).
+- **Desconsideração da PJ (§ 15):** segue os arts. 133 a 137 do CPC (Estratégia, Improbidade, p. 94–95).
+- **Competência:** juiz de primeiro grau do local do dano; Justiça Federal se União, autarquia ou empresa pública federal estiver no processo, e não pela origem federal da verba (CC 174.764-MA); ⚠️ <mark style="background:#fff88f">sem foro por prerrogativa de função</mark> (ADI 2797; Pet 3240) (Estratégia, Improbidade, p. 101–102, 123).
+
+**Quadro: acordo de não persecução civil (art. 17-B; Estratégia, Improbidade, p. 97–98)**
+
+| Ponto | Regra |
+| --- | --- |
+| Quem celebra | MP ou pessoa jurídica interessada (STF), com o investigado ou demandado e seu defensor |
+| Resultados mínimos | integral ressarcimento do dano e reversão à PJ lesada da vantagem indevida, ainda que oriunda de agentes privados |
+| Requisitos cumulativos | oitiva do ente lesado; aprovação em até 60 dias pelo órgão do MP que aprecia arquivamentos, se antes da ação; homologação judicial, antes ou depois da ação |
+| Momento (§ 4º) | no curso da investigação, no curso da ação ou na execução da sentença condenatória |
+| Prazo para negociar (art. 17, § 10-A) | interrupção do prazo da contestação por até 90 dias |
+| Conteúdo possível | mecanismos de integridade, auditoria, incentivo à denúncia e códigos de ética |
+| Descumprimento | impedimento de novo acordo por 5 anos, contados do conhecimento do descumprimento pelo MP |
+
+**Sentença**
+
+- **Art. 17-C:** fundamentos que não podem ser presumidos, consequências práticas da decisão, obstáculos reais do gestor, critérios de dosimetria, sanções já aplicadas pelo mesmo fato, terceiro só pelo que concorreu ou de que obteve vantagem e critérios objetivos na ofensa a princípios (Estratégia, Improbidade, p. 99–100).
+- **Solidariedade:** a condenação é no limite da participação, vedada a solidariedade (§ 2º; o trecho "e dos benefícios diretos" caiu). O STF: vedada para a sanção, possível para o ressarcimento (ADIs 7156 e 7236, 1º/7/2026). O STJ: com unidade de desígnios, todos ressarcem integralmente (CC, art. 942) (Estratégia, Improbidade, p. 100, 118–119).
+- **Art. 18:** procedente por enriquecimento ilícito ou lesão ao erário, condena ao ressarcimento e à perda ou reversão dos bens em favor da PJ prejudicada, descontados os serviços efetivamente prestados; parcelamento em até <span class="g-prazo">48 parcelas</span> mensais se o réu demonstrar incapacidade financeira (§ 4º) (Estratégia, Improbidade, p. 100).
+- **Art. 18-A (unificação, a pedido do réu, no cumprimento):** continuidade do ilícito, maior sanção aumentada de 1/3 ou soma, o que for mais benéfico; novos ilícitos, soma; teto de <span class="g-prazo">20 anos</span> para suspensão dos direitos políticos e proibição de contratar. Exemplo do PDF: 10 e 5 anos em continuidade dão 13,33 anos (10 + 1/3); 10 e 2 dão 12 (a soma é melhor) (Estratégia, Improbidade, p. 100–101).
+
+**Indisponibilidade de bens (art. 16)**
+
+- **Finalidade:** pedido antecedente ou incidente para garantir a recomposição do erário ou do acréscimo ilícito; pode incluir bens e contas no exterior (§ 2º) (Estratégia, Improbidade, p. 102, 105).
+- **§§ 3º, 4º e 10 com o STF (ADIs 7156 e 7236, 24/6/2026):** o texto exigia perigo de dano demonstrado e oitiva do réu em 5 dias, vedava presumir urgência e limitava a medida ao ressarcimento. O STF admitiu, em caráter excepcional e por decisão fundamentada, a tutela de evidência e a presunção de urgência; e, como regra, a medida garante o ressarcimento num montante que pode abranger a multa civil e o enriquecimento ilícito, sobre bens de qualquer origem, respeitadas as impenhorabilidades (Estratégia, Improbidade, p. 103–104).
+- **Limites:** pode ser decretada sem oitiva prévia quando o contraditório puder frustrá-la (§ 4º); agravo de instrumento; bem de família só se fruto de vantagem indevida; ⚠️ vedada sobre até <span class="g-prazo">40 salários mínimos</span> em poupança, aplicações ou conta-corrente; com vários réus, a soma não passa do valor da inicial (§ 5º); substituição por caução, fiança ou seguro-garantia e readequação (§ 6º); terceiro só com efetiva concorrência ou, se PJ, desconsideração (§ 7º); contas bancárias por último na ordem de bloqueio (§ 11); vedado prejudicar serviço público (§ 12) (Estratégia, Improbidade, p. 104–107).
+- **Tema 1213 (STJ):** há solidariedade entre os corréus para a indisponibilidade, sem quota-parte, limitada ao total fixado pelo juiz (Estratégia, Improbidade, p. 105, 119–120). **Tema 1257:** as regras da Lei 14.230 sobre indisponibilidade aplicam-se aos processos em curso, e medidas já deferidas podem ser reapreciadas (Estratégia, Improbidade, p. 116).
+
+> [!warning]- Pendência: o PDF se contradiz sobre a indisponibilidade
+> Na p. 116–117, o comentário ao Tema 1257 diz que a reforma "veda a presunção de urgência" e "proíbe a indisponibilidade para cobrança de multa"; nas p. 103–104, o próprio PDF registra que o STF (ADIs 7156 e 7236) admitiu, em caráter excepcional, a presunção de urgência e a inclusão da multa civil. O comentário do Tema 1257 parece anterior à decisão do STF. Não resolvi por fora: na prova, a posição do STF é a mais recente que o PDF traz.
+
+> [!quote]- Texto literal: art. 17, § 6º, I e II, § 16 e § 19 (Lei 8.429/1992; Estratégia, Improbidade, p. 90, 93 e 96)
+> I - deverá individualizar a conduta do réu e apontar os elementos probatórios mínimos que demonstrem a ocorrência das hipóteses dos arts. 9º, 10 e 11 desta Lei e de sua autoria, salvo impossibilidade devidamente fundamentada;
+> II - será instruída com documentos ou justificação que contenham indícios suficientes da veracidade dos fatos e do dolo imputado ou com razões fundamentadas da impossibilidade de apresentação de qualquer dessas provas, observada a legislação vigente, inclusive as disposições constantes dos arts. 77 e 80 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+> § 16. A qualquer momento, se o magistrado identificar a existência de ilegalidades ou de irregularidades administrativas a serem sanadas sem que estejam presentes todos os requisitos para a imposição das sanções aos agentes incluídos no polo passivo da demanda, poderá, em decisão motivada, converter a ação de improbidade administrativa em ação civil pública, regulada pela Lei nº 7.347, de 24 de julho de 1985.
+> § 19. Não se aplicam na ação de improbidade administrativa:
+> I - a presunção de veracidade dos fatos alegados pelo autor em caso de revelia;
+> II - a imposição de ônus da prova ao réu, na forma dos §§ 1º e 2º do art. 373 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+> III - o ajuizamento de mais de uma ação de improbidade administrativa pelo mesmo fato, competindo ao Conselho Nacional do Ministério Público dirimir conflitos de atribuições entre membros de Ministérios Públicos distintos;
+> IV - o reexame obrigatório da sentença de improcedência ou de extinção sem resolução de mérito.
+
+> [!quote]- Texto literal: arts. 17-C, 17-D e 18-A (Lei 8.429/1992; Estratégia, Improbidade, p. 95 e 99–101)
+> Art. 17-C. A sentença proferida nos processos a que se refere esta Lei deverá, além de observar o disposto no art. 489 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil):
+> I - indicar de modo preciso os fundamentos que demonstram os elementos a que se referem os arts. 9º, 10 e 11 desta Lei, que não podem ser presumidos;
+> II - considerar as consequências práticas da decisão, sempre que decidir com base em valores jurídicos abstratos;
+> III - considerar os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados e das circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente;
+> IV - considerar, para a aplicação das sanções, de forma isolada ou cumulativa:
+> a) os princípios da proporcionalidade e da razoabilidade;
+> b) a natureza, a gravidade e o impacto da infração cometida;
+> c) a extensão do dano causado;
+> d) o proveito patrimonial obtido pelo agente;
+> e) as circunstâncias agravantes ou atenuantes;
+> f) a atuação do agente em minorar os prejuízos e as consequências advindas de sua conduta omissiva ou comissiva;
+> g) os antecedentes do agente;
+> V - considerar na aplicação das sanções a dosimetria das sanções relativas ao mesmo fato já aplicadas ao agente;
+> VI - considerar, na fixação das penas relativamente ao terceiro, quando for o caso, a sua atuação específica, não admitida a sua responsabilização por ações ou omissões para as quais não tiver concorrido ou das quais não tiver obtido vantagens patrimoniais indevidas;
+> VII - indicar, na apuração da ofensa a princípios, critérios objetivos que justifiquem a imposição da sanção.
+> Art. 17-D. A ação por improbidade administrativa é repressiva, de caráter sancionatório, destinada à aplicação de sanções de caráter pessoal previstas nesta Lei, e não constitui ação civil, vedado seu ajuizamento para o controle de legalidade de políticas públicas e para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos, coletivos e individuais homogêneos.
+> Parágrafo único. Ressalvado o disposto nesta Lei, o controle de legalidade de políticas públicas e a responsabilidade de agentes públicos, inclusive políticos, entes públicos e governamentais, por danos ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, a qualquer outro interesse difuso ou coletivo, à ordem econômica, à ordem urbanística, à honra e à dignidade de grupos raciais, étnicos ou religiosos e ao patrimônio público e social submetem-se aos termos da Lei nº 7.347, de 24 de julho de 1985.
+> Art. 18-A. A requerimento do réu, na fase de cumprimento da sentença, o juiz unificará eventuais sanções aplicadas com outras já impostas em outros processos, tendo em vista a eventual continuidade de ilícito ou a prática de diversas ilicitudes, observado o seguinte:
+> I - no caso de continuidade de ilícito, o juiz promoverá a maior sanção aplicada, aumentada de 1/3 (um terço), ou a soma das penas, o que for mais benéfico ao réu;
+> II - no caso de prática de novos atos ilícitos pelo mesmo sujeito, o juiz somará as sanções.
+> Parágrafo único. As sanções de suspensão de direitos políticos e de proibição de contratar ou de receber incentivos fiscais ou creditícios do poder público observarão o limite máximo de 20 (vinte) anos.
+
+> [!quote]- Texto literal: art. 16, §§ 3º, 4º e 10 (redação da Lei 14.230, antes da interpretação do STF), art. 19 e Tema 1213 (Estratégia, Improbidade, p. 88, 103 e 105)
+> § 3º O pedido de indisponibilidade de bens a que se refere o caput deste artigo apenas será deferido mediante a demonstração no caso concreto de perigo de dano irreparável ou de risco ao resultado útil do processo, desde que o juiz se convença da probabilidade da ocorrência dos atos descritos na petição inicial com fundamento nos respectivos elementos de instrução, após a oitiva do réu em 5 (cinco) dias.
+> § 4º A indisponibilidade de bens poderá ser decretada sem a oitiva prévia do réu, sempre que o contraditório prévio puder comprovadamente frustrar a efetividade da medida ou houver outras circunstâncias que recomendem a proteção liminar, não podendo a urgência ser presumida.
+> § 10. A indisponibilidade recairá sobre bens que assegurem exclusivamente o integral ressarcimento do dano ao erário, sem incidir sobre os valores a serem eventualmente aplicados a título de multa civil ou sobre acréscimo patrimonial decorrente de atividade lícita.
+> Art. 19. Constitui crime a representação por ato de improbidade contra agente público ou terceiro beneficiário, quando o autor da denúncia o sabe inocente. Pena: detenção de seis a dez meses e multa.
+> Parágrafo único. Além da sanção penal, o denunciante está sujeito a indenizar o denunciado pelos danos materiais, morais ou à imagem que houver provocado.
+> Para fins de indisponibilidade de bens, há solidariedade entre os corréus da Ação de Improbidade Administrativa, de modo que a constrição deve recair sobre os bens de todos eles, sem divisão em quota-parte, limitando-se o somatório da medida ao quantum determinado pelo juiz, sendo defeso que o bloqueio corresponda ao débito total em relação a cada um. REsp 1.955.116-AM, REsp 1.955.957-MG, REsp 1.955.300-DF e REsp 1.955.440-DF, julgados em 22/5/2024. (Tema 1213).
+
+> [!tip]- Lupa: solidariedade na indisponibilidade × na condenação
+> **A ideia em uma frase:** no bloqueio cautelar os corréus são solidários, mas o total bloqueado não passa do dano; na condenação, cada um responde no limite da sua participação, e só o ressarcimento admite solidariedade.
+>
+> **O passo a passo:** exemplo do PDF: o MP pede R$ 600 mil de ressarcimento contra João, Ana e Maria (p. 105–106). (1) Pode bloquear tudo de Ana, ou R$ 200 mil de cada, ou R$ 400 mil de um, R$ 200 mil de outro e nada do terceiro. (2) Não pode bloquear R$ 600 mil de cada um, nem somar mais de R$ 600 mil. (3) Na condenação, as sanções (suspensão dos direitos políticos, multa) são individuais, conforme a participação; o ressarcimento pode ser cobrado em solidariedade (STF) e, havendo unidade de desígnios, de todos integralmente (STJ).
+>
+> **O erro clássico:** dizer que a LIA veda a solidariedade na indisponibilidade (veda só na condenação); bloquear o valor total de cada réu; exigir divisão em partes iguais.
+
+> [!warning]- Pendência: gabarito antigo do § 10-F, I
+> Uma questão FCC do PDF (p. 173–174) dá como certa a nulidade da condenação "por tipo diverso daquele definido na petição inicial". Pelo próprio PDF (p. 92), esse inciso foi declarado inconstitucional nas ADIs 7156 e 7236. O gabarito reflete a redação anterior à decisão.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 17-C, II e III (consequências práticas, obstáculos reais do gestor) segue a mesma lógica dos arts. 20 e 22 da LINDB; o caderno de 08/10 errou esses artigos (#3054083).
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: a ação civil pública e o controle judicial, para onde vai o que o art. 17-D tira da ação de improbidade.
+> - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o processo administrativo de apuração do art. 14, § 3º.
+
+### Prescrição e ressarcimento (art. 23)
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Prazo (caput):** <span class="g-prazo">8 anos</span>, contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência; prazo único (Estratégia, Improbidade, p. 107).
+- **Suspensão (§ 1º):** a instauração de inquérito civil ou de processo administrativo suspende o prazo por no máximo <span class="g-prazo">180 dias corridos</span>; volta a correr após a conclusão ou, se não concluído, ao fim desse prazo (Estratégia, Improbidade, p. 108).
+- **Inquérito civil (§§ 2º e 3º):** concluído em <span class="g-prazo">365 dias corridos</span>, prorrogável uma única vez por igual período, por ato fundamentado revisto pela instância do MP; encerrado o prazo, a ação vem em <span class="g-prazo">30 dias</span>, se não for caso de arquivamento (Estratégia, Improbidade, p. 108).
+- **Interrupção (escada):** ajuizamento da ação; publicação da sentença condenatória; decisão ou acórdão de TJ ou TRF que confirma a condenação ou reforma a improcedência; o mesmo do STJ; o mesmo do STF. ⚠️ Decisão favorável ao réu não interrompe (Estratégia, Improbidade, p. 109).
+- **Intercorrente (§ 5º):** interrompida, a prescrição recomeça do dia da interrupção; o STF derrubou a "metade do prazo", de modo que o prazo intercorrente é de 8 anos, com <mark style="background:#fff88f">teto de 20 anos</mark> de tramitação (Estratégia, Improbidade, p. 109).
+- **Extensão (§§ 6º e 7º):** suspensão e interrupção valem para todos os que concorreram para o ato e se estendem aos atos conexos do mesmo processo (Estratégia, Improbidade, p. 110). Os marcos novos contam de 26/10/2021 (Tema 1.199) (Estratégia, Improbidade, p. 110).
+- **Particular:** Súmula 634 do STJ, mesmo regime prescricional do agente público (hoje redundante, porque o prazo é único) (Estratégia, Improbidade, p. 110–111).
+- **Ressarcimento:** a ação de improbidade (sanções) é sempre prescritível; a ação de ressarcimento fundada em ato doloso tipificado na LIA é ⚠️ <mark style="background:#fff88f">imprescritível</mark> (RE 852.475), e como hoje só existe ato doloso, o dano decorrente de improbidade é imprescritível. Já o ressarcimento fundado em decisão de Tribunal de Contas prescreve (Tema 899) (Estratégia, Improbidade, p. 111, 113). Tema 1089 (STJ): a ação prossegue para o ressarcimento mesmo com as demais sanções prescritas (Estratégia, Improbidade, p. 124).
+
+> [!warning]- Pendência: 4 ou 8 anos entre os marcos?
+> Na p. 109, o PDF diz que o STF declarou inconstitucional a "metade do prazo" do § 5º, ficando 8 anos com teto de 20. Mas na p. 110 o mesmo PDF ainda manda o juiz reconhecer de ofício a prescrição intercorrente se, entre os marcos, "transcorra o prazo de quatro anos", e o exemplo da p. 17 também usa 4 anos. É contradição interna do PDF; não completei por fora. Para a prova, a leitura mais recente do PDF é a da p. 109.
+
+> [!quote]- Texto literal: § 5º (prescrição intercorrente; o PDF, p. 109, cita "art. 24, § 5º"; o trecho da metade foi declarado inconstitucional), Súmula 634 do STJ, RE 852.475 e Tema 1089 (Estratégia, Improbidade, p. 109–111 e 124)
+> § 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo.
+> 634 – Ao particular aplica-se o mesmo regime prescricional previsto na Lei de Improbidade Administrativa para o agente público.
+> São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa.
+> Na ação civil pública por ato de improbidade administrativa é possível o prosseguimento da demanda para pleitear o ressarcimento do dano ao erário, ainda que sejam declaradas prescritas as demais sanções previstas no art. 12 da Lei nº 8.429/92. (STJ - REsp 1.899.455-AC - Recurso Repetitivo – Tema 1089 - Info 710).
+
+> [!tip]- Lupa: os dois relógios da prescrição
+> **A ideia em uma frase:** a suspensão congela o prazo (e tem limite de 180 dias); a interrupção zera o prazo.
+>
+> **O passo a passo:** (1) Conte 8 anos do fato (ou do fim da permanência). (2) Inquérito civil ou processo administrativo instaurado: o relógio para por até 180 dias e depois volta de onde estava; exemplo do PDF: suspenso aos 4 anos, retoma dos 4 (p. 107–108). (3) Ajuizada a ação, o prazo zera e começa a intercorrente; cada decisão desfavorável ao réu na escada (sentença condenatória, TJ/TRF, STJ, STF) zera de novo; a absolvição não zera (p. 109). (4) Tudo vale para todos os coautores e para os atos conexos do mesmo processo (p. 110).
+>
+> **O erro clássico:** trocar os 180 dias da suspensão pelos 365 do inquérito civil; achar que a absolvição interrompe; dizer que "a ação de improbidade é imprescritível" (imprescritível é só o ressarcimento por ato doloso).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: o cofre já registra lá a tese do RE 852.475 como Tema 897 (imprescritibilidade do ressarcimento por ato doloso), ligada ao regresso contra o agente.
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o Tribunal de Contas, cujo título de ressarcimento prescreve (Tema 899).
+
+
 ## - Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 
 # Jurisprudência em Matéria Administrativa
-- [ ] status [dom:: 0] [peso:: 10.9]
+- [ ] status [dom:: 1] [peso:: 10.9]
 
 [[MATERIAL/JURISPRUDENCIAS/Resumo-Jurisprudencia-D.-Administrativo-Fiscal-4.0-V1.0.pdf|Resumo-Jurisprudencia-D.-Administrativo-Fiscal-4.0-V1.0]]
 parei na pag 12
@@ -4278,23 +5242,50 @@ parei na pag 12
 ___
 
 ### Administração pública na CF/88 e princípios
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 ### Poderes e deveres administrativos; poder de polícia
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Atos administrativos: atributos, espécies, invalidação
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Processo administrativo; contraditório e ampla defesa
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Responsabilidade civil do Estado
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Agentes públicos; Lei estadual 6.677/1994
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Improbidade administrativa (Lei 8.429/92 com as alterações de 2021)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
+
+*Índice dos julgados de improbidade do compilado da Estratégia (Improbidade, p. 114–124) e da teoria; a tese completa e o texto literal ficam no subtópico da regra.*
+
+| Julgado | Tese em uma linha | Onde está |
+| --- | --- | --- |
+| STF, Tema 1.199 (ARE 843.989) | fim da culpa retroage sem trânsito; não retroage com trânsito nem na prescrição | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
+| STF, Tema 309 (RE 610.523 e 656.558) | inconstitucional a modalidade culposa da redação originária | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
+| STF, ADIs 7156 e 7236 | dolo e dosimetria constitucionais; interpretação conforme do art. 1º, § 8º, do art. 21, § 4º, do art. 23-C e da indisponibilidade; caem "benefícios diretos" e os §§ 10-C, 10-D e 10-F, I; solidariedade só no ressarcimento | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ, Inf. 802 e REsp 2.061.719-TO | continuidade típico-normativa (nepotismo e promoção pessoal nos incisos XI e XII) | [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] |
+| STF, Pet 3240 | duplo regime sancionatório, salvo o Presidente; sem foro por prerrogativa | [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]] |
+| STF, RE 976.566 (Tema 576) | prefeito responde pelo DL 201/1967 e pela LIA | [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]] |
+| STJ, Tema 1108 | temporário sem concurso com base em lei local não é, por si só, art. 11 | [[P1 - Direito Administrativo#Atentado aos princípios (art. 11)]] |
+| STJ, REsp 2.029.719-RJ | intermediação de show por inexigibilidade, sem superfaturamento, não é improbidade | [[P1 - Direito Administrativo#Lesão ao erário (art. 10)]] |
+| STJ, MS 26.106-DF | cassação de aposentadoria como consequência da perda da função | [[P1 - Direito Administrativo#Sanções (arts. 12, 20 e 21)]] |
+| STJ, Tema 1128 | multa civil corrigida desde o ato ímprobo | [[P1 - Direito Administrativo#Sanções (arts. 12, 20 e 21)]] |
+| STJ, Súmula 651 | demissão por improbidade sem prévia condenação judicial | [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]] |
+| STF, Tema 1260 | caixa dois: dupla responsabilização; Justiça Comum | [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]] |
+| STF, ADI 4.295 | declaração de bens, conceito amplo de agente e acompanhamento por MP e TC são constitucionais | [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]] |
+| STF, ADIs 7042 e 7043 | legitimidade concorrente do MP e da PJ interessada; defesa pela advocacia pública não obrigatória | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ (19/8/2025) | Defensoria Pública não propõe ação de improbidade | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ, REsp 2.139.458-SC | conversão em ação civil pública no 1º grau, antes da sentença | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ, Tema 1284 | vedação ao reexame não alcança sentença anterior à Lei 14.230 | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ, Temas 1213 e 1257 | solidariedade na indisponibilidade; regras novas nos processos em curso | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STJ, CC 174.764-MA | Justiça Federal pela parte federal no processo, não pela verba | [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] |
+| STF, RE 852.475 e Tema 899 | ressarcimento por ato doloso é imprescritível; o fundado em decisão de TC prescreve | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
+| STJ, Tema 1089 | ação prossegue pelo ressarcimento com as sanções prescritas | [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] |
+
 

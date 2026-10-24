@@ -56,7 +56,7 @@ Retorno alto por hora se você já tem base: lógica proposicional e argumentaç
 
 # Bloco A
 ## - Juros Simples e Compostos;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 6]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 6]
 
 **1. ANÁLISE DOS TÓPICOS**
 
@@ -203,7 +203,7 @@ Onde: 
 | 0<n<1                  | O montante simples é maior do que o montante composto. |
 | n>1                    | O montante simples é menor do que o montante composto. |
 ## - Descontos Simples e Compostos (racional e comercial);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 **1.3 Descontos**
 
@@ -416,7 +416,7 @@ onde:
 > **Como cobrou:** cálculo — a certa diz: "R$ 4.400,00"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q35]]
 ## - Taxas Efetivas, Nominais e Equivalentes;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **TAXAS**
 
@@ -465,9 +465,9 @@ Onde, 
 - Exemplo: 2% ao mês com capitalização mensal. 
 
 ## - Convenção Linear e Exponencial;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Capitalização Contínua.
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **4. CAPITALIZAÇÃO CONTÍNUA**
 
@@ -493,7 +493,7 @@ Onde, 
 Obs.: atentar para o comando da questão. Se nada for mencionado, considerar o ano como sendo comercial.
 # Bloco B
 ## - Inflação;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 1. **INFLAÇÃO, TAXA REAL E TAXA APARENTE**
 
@@ -544,11 +544,11 @@ Onde:
 > A inflação acumulada do item 5.2 é o caso em que só entram os fatores de inflação.
 
 ## - Juros Reais x Aparentes;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Equivalência de Capitais;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Série de Pagamentos - Rendas.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **SÉRIES UNIFORMES**
 
@@ -815,7 +815,7 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q37]]
 
 ### Sistema de Amortização Francês (Price)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/715?indice=1&materia=713)
 
 
@@ -825,15 +825,15 @@ Além disso, teremos o pagamento da amortização de 2.000,00. Somando tudo, a p
 ![[Captura de Tela 2026-09-03 às 10.15.16.png|708]]
 
 ### Sistema de Amortização Americano
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/716?indice=1&materia=713)
     
 ### Sistema de Amortização Alemão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/717?indice=1&materia=713)
     
 ### Sistemas Mistos de Amortização
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/20/assuntos/718?indice=1&materia=713)
 
 ## Fluxo de caixa, VPL e TIR
@@ -962,5 +962,5 @@ e) C é melhor que A, que é melhor que B.
 - Diferente da TIR simples, a TIR incremental compara dois projetos mutuamente exclusivos, avaliando o retorno gerado pelo investimento adicional entre eles.
 
 ## Problemas aplicados a cálculo tributário
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 

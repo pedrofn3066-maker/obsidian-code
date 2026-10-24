@@ -766,17 +766,17 @@
 > (D) condenado terá a obrigação de ressarcimento, aos cofres públicos, de valor equivalente à remuneração total recebida desde a investidura no cargo eletivo, além de lhe ser imputada a pena de suspensão, por até 24 meses, do exercício da função pública de delegado, caso comprovado dolo específico para tipificação do ato de improbidade.
 > (E) <mark style="background:#affad1">condenado poderá ter a penalidade de perda da função pública estendida ao vínculo funcional de delegado de polícia, considerado o contexto, circunstâncias e a gravidade da conduta.</mark>
 >
-> **Gabarito:** 🟩 E (preliminar) · **Minha resolução:** 🟥 A (diverge)
+> **Gabarito:** 🟩 E (preliminar) · **Minha resolução:** 🟩 E (concorda; revisada em 23/10)
 >
-> > [!success] ✅ Resposta — A
-> > **(A)** O caso é de **lesão ao erário** (art. 10): preço acima do mercado e dispensa indevida de chamamento. <mark style="background:#fff88f">A perda da função pública atinge só o vínculo de mesma qualidade e natureza que o agente tinha ao tempo da infração (art. 12, §1º)</mark>, isto é, o de prefeito; o ressarcimento integral é sanção do art. 12, II. **(E)** é a alternativa do gabarito, mas a extensão a outro vínculo (delegado) só cabe, em caráter excepcional, na hipótese do inciso I (enriquecimento ilícito). **(B)** culpa grave não basta (exige dolo); **(C)** o enriquecimento ilícito não é elemento do caso; **(D)** a suspensão de função não é a sanção prevista e o ressarcimento não é a remuneração total.
+> > [!success] ✅ Resposta — E
+> > **(E)** O caso é de **lesão ao erário** (art. 10): preço acima do mercado e dispensa indevida de chamamento. A letra do art. 12, § 1º, limitava a perda da função ao vínculo da época e só permitia estendê-la no enriquecimento ilícito, mas o STF declarou trechos inconstitucionais e deu interpretação conforme ao restante: <mark style="background:#fff88f">no enriquecimento ilícito e na lesão ao erário, a perda da função se estende, como regra, a todos os cargos e vínculos</mark>, e o juiz só a limita em caso excepcional e motivado (Estratégia, Improbidade, p. 74–75). Por isso a perda pode alcançar o cargo de delegado, "considerado o contexto, circunstâncias e a gravidade da conduta". **(A)** limita a perda ao mandato de prefeito, leitura literal superada pelo STF. **(B)** culpa grave não basta (exige dolo). **(C)** o enriquecimento ilícito não é elemento do caso. **(D)** a suspensão de função não é a sanção prevista e o ressarcimento não é a remuneração total.
 >
-> > [!warning] ⚠️ Gabarito × resolução
-> > **Gabarito preliminar E; minha resolução A.** O art. 12, §1º da Lei 8.429/92 (redação da Lei 14.230/2021) limita a perda da função ao vínculo de mesma qualidade e natureza e só permite estender "na hipótese do inciso I", que não é a deste caso. Há recurso público pedindo a anulação (Estratégia). Falta conferir no gabarito definitivo da FCC. Fonte externa: https://planalto.gov.br/ccivil_03/leis/l8429.htm (via busca; a página não abriu para leitura direta).
+> > [!note]- Histórico: a divergência anterior
+> > A primeira resolução marcou A pela redação literal do art. 12, § 1º (Lei 14.230/2021: "atinge apenas o vínculo de mesma qualidade e natureza", com extensão só "na hipótese do inciso I"), lida no Planalto, e citava um recurso público pedindo a anulação. Em 23/10, a absorção do PDF de Improbidade da Estratégia (p. 74–75) mostrou que esse trecho foi declarado inconstitucional e que o "podendo" virou poder-dever, o que confirma o gabarito E. Falta conferir o gabarito definitivo da FCC.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: Improbidade administrativa (Lei 8.429): a nota só traz os arts. 9º, X e 11
-> > **Fonte:** internet https://planalto.gov.br/ccivil_03/leis/l8429.htm (art. 12, §1º); recurso público https://concursos.estrategia.com/portal/concurso-sefaz-go-2026-recursos-gabarito-prova-objetiva/
+> > [[P1 - Direito Administrativo#Sanções (arts. 12, 20 e 21)]] — a regra da perda da função depois do STF, com a lupa "até onde vai a perda da função pública" e o texto literal do § 1º com o trecho riscado.
+> > **Fonte:** Estratégia, Improbidade Administrativa (pacote SEFAZ-RS), p. 74–75; antes, internet https://planalto.gov.br/ccivil_03/leis/l8429.htm (art. 12, §1º) e recurso público https://concursos.estrategia.com/portal/concurso-sefaz-go-2026-recursos-gabarito-prova-objetiva/
 
 ### Q37
 

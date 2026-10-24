@@ -16,6 +16,20 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 24/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Inelegibilidade reflexa (§ 7º): grau e território; SV 18 e divórcio no curso do mandato (lotes 1 e 2 da `/aula`, estilo FCC); ressalva da reeleição; Tema 624 (lote 4)
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (4 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Garantia de proposta (teto de 1%) e modo de disputa × critério de julgamento (lote 6 da `/aula`, estilo FCC); TCU sustar ato × contrato (lotes 11 e 12)
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (4 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Gasto × desembolso e custo no uso × despesa na venda (lote 7 da `/aula`, estilo FCC; heading novo de Definições); rateio dos indiretos proporcional aos diretos no custeio por absorção (lote 12)
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (3 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Contrato oneroso × contrato a executar: o a executar só entra se oneroso, e o impairment vem antes da provisão (lote 11 da `/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P2 - CASP (1 análise enxuta, com quadro).
+
 > [!calendar]- 📅 21/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Interdependência de empresas: quem soma no capital (lote 1 da `/aula`); equipara × considera e perda do estado natural da carne (lote 2); teto do Simples e mostruário × demonstração do RICMS (lote 4); mostruário de produto com várias unidades (lote 5); peças idênticas não formam mostruário (lote 6)

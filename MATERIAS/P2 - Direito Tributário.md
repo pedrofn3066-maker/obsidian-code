@@ -69,7 +69,7 @@ De qualquer forma, não é matéria separada de LTE: é a mesma matéria em outr
 
 # Bloco A:  
 ## Conceito de Tributo;   
-- [x] status [dom:: 0] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?indice=1&materia=3680)
 
 **O poder público tem o dever de lançar e cobrar o tributo devido, não há análise de conveniência e de oportunidade, não há discricionariedade.**
@@ -94,7 +94,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 
 
 ## Classificação dos Tributos;   
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
 
 *(CTN comentado, Guruja, p. 7)*
 
@@ -150,7 +150,7 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 > - [[ERRO DIREITO TRIBUTÁRIO#07/10]]: o erro do art. 150 (lançamento por homologação) veio de ler "tributos" como "impostos"; este quadro mostra para quem cada regra vale.
 
 ## Natureza Jurídica dos Tributos;   
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/3679?indice=1&materia=3680)
 ![[Pasted image 20260823173037.png]]
 Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a integrar o sistema tributários brasileiro, quais sejam: <mark style="background:rgba(163, 67, 31, 0.2)">as contribuições especiais e os empréstimos compulsórios.</mark> **Para esses dois novos tributos, torna-se relevante a destinação legal do produto da sua arrecadação, pois tratam-se de tributos finalísticos.** Tributos finalísticos são aqueles onde a destinação do produto da arrecadação é relevante para identificar a natureza jurídica da espécie tributária, uma vez que a Constituição afetou a arrecadação da exação a determinados fins.
@@ -160,7 +160,7 @@ Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a
 
 
 ## Espécies de Tributos;   
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 ![[Pasted image 20260823173612.png]]
 
 	taxa:
@@ -413,7 +413,7 @@ back: **Sistemas de monitoramento para segurança e preservação de logradouros
 
 
 #### Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CF/88, ed. Senado 2026, pp. 18–19, 88–89 e 120–121)*
 
@@ -558,7 +558,7 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 (CEBRASPE, SEFAZ-AC) a questão da contribuição confederativa.
 
 ## Limitações ao Poder de Tributar; 
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
 **Capacidade contributiva** — art. 145 §1º, CF: sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte.
 ⚠️ STF (RE 562.045): <mark style="background:#fff88f">todos os impostos estão sujeitos ao princípio da capacidade contributiva</mark>, especialmente os diretos — independentemente de serem classificados como de caráter real ou pessoal.
@@ -671,7 +671,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > - [[P2 - Reforma Tributária#Imunidades (arts. 8º e 9º)]]: a LC 214 trata das imunidades do IBS e da CBS; o art. 9º, IV, do CTN é o modelo dos impostos tradicionais.
 
 #### Art. 150, §§ 1º a 7º (CF/88)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 *(CF/88, ed. Senado 2026, p. 90)*
 
@@ -719,7 +719,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 # Bloco B:  
 ## Competência Tributária;   
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - O Congresso Nacional está em **mora** na edição da lei complementar do imposto sobre grandes fortunas (art. 153, VII) (STF, Plenário, ADO 55/DF, 06/11/2025, Info 1198). — *Resumo Jurisp. Trib., p. 40*
@@ -766,7 +766,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q10]]
 
 #### Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *(CF/88, ed. Senado 2026, pp. 27–28, 87–96)*
 
@@ -820,7 +820,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 ## Legislação Tributária;   
 ### Fontes da legislação tributária (arts. 96 a 100 do CTN)
-- [x] status [dom:: 4] [peso:: 3] [prova:: 3] ✅ 2026-10-06
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-10-06
 
 *(CTN comentado, Guruja, p. 40–42)*
 
@@ -979,7 +979,7 @@ tec resumo:
 
 
 ### Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);
-- [x] status [dom:: 0] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?indice=1&materia=589).
 
 > Art. 110. A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas <mark style="background:rgba(18, 123, 223, 0.55)">Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios</mark>, para definir ou limitar competências tributárias.
@@ -1051,7 +1051,7 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 ## Obrigação Tributária.
 
 ### Fato Gerador (arts. 114 a 118 do CTN)
-- [x] status [dom:: 0] [peso:: 3] [prova:: 5] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-09-14
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?indice=1&materia=592)
 
 > Art. 114. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.
@@ -1164,13 +1164,13 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 
 
 ### Responsabilidade Tributária (arts. 128 a 138 do CTN);
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-10-01
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-10-01
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 ![[Pasted image 20260821150618.png]]
 
 ## Sujeito Ativo 
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 48)*
 
@@ -1179,7 +1179,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 **Art. 120 — desmembramento territorial:** o ente novo "herda" o direito de cobrar sobre fatos geradores ocorridos em seu território antes da separação e continua aplicando a legislação do ente original até entrar em vigor a sua própria.
 
 ## Sujeito Passivo 
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 **Convenções particulares não vinculam a Fazenda Pública** — contrato de locação que atribui ao locatário a responsabilidade pelo IPTU não produz efeito perante o Fisco; o contribuinte continua sendo o proprietário (locador).
 > Art. 123, CTN. Salvo disposições de lei em contrário, as convenções particulares, relativas à responsabilidade pelo pagamento de tributos, não podem ser opostas à Fazenda Pública, para modificar a definição legal do sujeito passivo das obrigações tributárias correspondentes.
@@ -1278,7 +1278,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 
 
 ## Responsabilidade Tributária
-- [x] status [dom:: 0] [peso:: 3] [prova:: 4] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-14
 
 >Art. 97. **Somente a lei pode estabelecer:** 
   III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu **sujeito passivo;**
@@ -1431,7 +1431,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 0] [peso:: 3] [prova:: 8] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 8] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
@@ -1575,7 +1575,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 
 ### Suspensão do Crédito tributário 
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 112:** o depósito só suspende a exigibilidade se for <mark>integral e em dinheiro</mark>. — *Resumo Jurisp. Trib., p. 21*
@@ -1697,7 +1697,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 
 ### Extinção do Crédito tributário
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 Art. 161. O crédito não integralmente pago no vencimento **é acrescido de juros de mora, seja qual for o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis** e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
 § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
 <mark style="background:rgba(240, 200, 0, 0.2)"> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.</mark>
@@ -1970,7 +1970,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 
 ### Exclusão do Crédito tributário
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STF 544:** isenções concedidas sob condição onerosa <mark>não podem ser livremente suprimidas</mark>. — *Resumo Jurisp. Trib., p. 22*
@@ -2069,7 +2069,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 
 ### Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 79–82)*
 
@@ -2201,7 +2201,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Dívida Ativa Tributária (arts. 201 a 204 do CTN)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/604?indice=1&materia=602)
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
@@ -2306,7 +2306,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 *Capítulo IV do CTN, entre a Certidão Negativa e as Disposições Finais — inteiramente novo, incluído pela Lei Complementar nº 236/2026. Estabelece normas gerais do processo administrativo fiscal (PAF) para todos os entes federativos, e não só para o IBS.*
 
@@ -2371,7 +2371,7 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 208-C, I remete expressamente ao art. 151, III, do próprio CTN (impugnação suspende a exigibilidade).
 
 ### Disposições Finais e Transitórias (arts. 209 a 218 do CTN)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 *(CTN comentado, Guruja, p. 88–90; captura 20/09)*
 
@@ -2437,7 +2437,7 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > **Como resolver:** o art. 210 vale para os dois: prazos contínuos, exclui-se o dia de início e inclui-se o de vencimento (a lupa "art. 210" deste heading traz o passo a passo).
 
 ### Art. 37, XXII (CF/88): as administrações tributárias
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CF/88, ed. Senado 2026, pp. 35 e 108)*
 
@@ -2460,7 +2460,7 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 
 ## Repartição Constitucional de Receitas Tributárias.
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - Os créditos extintos por **compensação ou transação** integram o cálculo do percentual de transferência da quota dos Municípios sobre o ICMS, sendo desnecessário o efetivo recolhimento para esse cômputo (STF, Plenário, ADI 3.837/DF, 20/09/2024, Info 1151). — *Resumo Jurisp. Trib., p. 31*
@@ -2623,7 +2623,7 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 # Bloco D:   
 ## Simples Nacional;
 ### Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
 (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/12729).
 
@@ -2934,7 +2934,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q31]]
 
 ### Das Vedações da LC 123: quem fica fora do tratamento diferenciado (art. 3º, §§4º a 6º da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 - O rol do §4º vale <mark>para nenhum efeito legal</mark>: a PJ enquadrada em qualquer inciso fica fora do tratamento jurídico diferenciado da LC, **inclusive do Simples Nacional** (regime do art. 12). Não sobra "benefício não tributário" para quem está no rol.
 - **Forma jurídica** (o que mais cai): <mark>VI, cooperativa, salvo as de consumo</mark>; <mark>X, sociedade por ações</mark>. Cooperativa de consumo é a **única** exceção que pode entrar, e a banca inverte isso.
@@ -2989,7 +2989,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **Como resolver:** o rol do § 4º vale para nenhum efeito legal e não abre exceção por tratado: o inciso II veda a filial, sucursal, agência ou representação no País de PJ com sede no exterior, e o inciso X, a sociedade por ações.
 
 ### Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/12731?indice=1&materia=1978)
 
@@ -3140,7 +3140,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
 
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
@@ -4037,7 +4037,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]]
 
 ### Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Regra geral** *(caput, p. 1)*: são <mark>isentos do imposto de renda</mark>, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da ME/EPP optante pelo Simples Nacional. ⚠️ A isenção **não** alcança o que corresponder a <mark>pró-labore, aluguéis ou serviços prestados</mark>.
 - **Limite da isenção** *(§1º)*: fica limitada ao valor resultante da aplicação dos percentuais de presunção do <mark>art. 15 da Lei nº 9.249/1995</mark> sobre a receita bruta mensal (antecipação de fonte) ou a receita bruta total anual (declaração de ajuste), subtraído o valor já devido no Simples Nacional no período.
@@ -4061,7 +4061,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **O erro clássico:** achar que todo valor recebido pelo sócio de uma empresa do Simples é isento — pró-labore e aluguel pagam IR normalmente, só a distribuição de lucro (dentro do limite) é que é isenta.
 
 ### Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Regime:** o MEI recolhe os tributos do Simples em <mark>valores fixos mensais, independentemente da receita bruta do mês</mark> (art. 18-A, caput).
 - **Quem é MEI** *(§1º)*: o empresário individual (art. 966 do Código Civil) ou o empreendedor rural que auferiu receita bruta, no ano-calendário anterior, de até <mark>R$ 81.000,00</mark>, seja optante do Simples Nacional e não esteja impedido. O PDF do Planalto traz o texto antigo (R$ 60 mil) e o novo lado a lado: vale <mark>R$ 81 mil</mark>.
@@ -4234,7 +4234,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: a Res. CGSN 140, art. 108 (dispensas do MEI sem empregado) repete a dispensa de Rais.
 
 ### Da Presunção de Omissão de Receita (art. 34 da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Regra** *(caput)*: aplicam-se à ME e à EPP optantes <mark>todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional</mark>, e não só as do Imposto de Renda.
 - **Assistência mútua** *(§1º)*: é permitida a <mark>prestação de assistência mútua e a permuta de informações</mark> entre a Fazenda da União e as dos Estados, DF e Municípios, para planejamento ou execução de procedimentos fiscais ou preparatórios. A lei <mark>não exige convênio específico</mark> (LC 155/2016).
@@ -4263,7 +4263,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > **O erro clássico:** marcar a alternativa que exige "convênio específico" (FCC Pref J Guararapes 2024) ou que diz que a notificação "constituirá início de procedimento".
 
 ### Do Processo Administrativo Fiscal e Judicial do Simples (arts. 39 a 41 da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Competência do contencioso administrativo** *(art. 39, caput, redação da LC 227/2026)*: cabe ao órgão julgador do ente federativo que fez o <mark>lançamento</mark>, o <mark>indeferimento da opção</mark> ou a <mark>exclusão de ofício</mark>, dividida em três hipóteses: (I) órgãos da estrutura da União, quando a Receita Federal lançou/indeferiu/excluiu; (II) <mark>CGIBS</mark>, quando o lançamento/indeferimento/exclusão de ofício decorrer do **IBS**; (III) órgãos do próprio Estado, DF ou Município, nos demais casos.
 - ⚠️ O Município pode transferir por convênio o julgamento ao Estado onde se localiza (§1º).
@@ -4377,7 +4377,7 @@ Quadro: art. 17 da LC × art. 15 da Res. CGSN 140
 > - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: este heading trata da compra e venda para os mercados nacional e internacional por meio de SPE, tema vizinho do regime de exportação simplificado do art. 49-A.
 
 ### Das Obrigações Trabalhistas e da Fiscalização Orientadora (arts. 50 a 55 da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Consórcio para segurança e medicina do trabalho** *(art. 50, p. 3)*: as ME/EPP são estimuladas pelo poder público e pelos Serviços Sociais Autônomos a formar consórcios para acesso a serviços especializados em segurança e medicina do trabalho.
 - **Dispensas trabalhistas** *(art. 51)*: as ME/EPP são dispensadas (I) da afixação de Quadro de Trabalho, (II) da anotação das férias nos livros ou fichas de registro, (III) de empregar e matricular aprendizes nos cursos dos Serviços Nacionais de Aprendizagem, (IV) da posse do livro "Inspeção do Trabalho" e (V) de comunicar ao Ministério do Trabalho e Emprego a concessão de férias coletivas.
@@ -4480,7 +4480,7 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > **O erro clássico:** trocar o regime de apuração (lucro presumido, cumulativo) ou dizer que "ao menos uma" sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
 
 ### Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Pequeno empresário** *(art. 68, p. 3)*: para aplicar os arts. 970 e 1.179 do Código Civil, é o empresário individual caracterizado como <mark style="background:#fff88f">microempresa</mark> que aufira receita bruta anual até o limite do §1º do art. 18-A (o do MEI).
 - **Sem reunião nem assembleia** *(art. 70, caput)*: as ME/EPP são <span class="g-cond">desobrigadas</span> de reuniões e assembleias em qualquer das situações da legislação civil, que são substituídas por <mark style="background:#fff88f">deliberação representativa do primeiro número inteiro superior à metade do capital social</mark>.
@@ -4530,7 +4530,7 @@ Quadro: art. 70, o quórum da ME/EPP contra o do Código Civil
 > - [[P2 - Direito Tributário#Da Sociedade de Propósito Específico (art. 56 da LC nº 123/2006)]]: a SPE é outra regra de natureza societária da LC 123, dentro do mesmo Estatuto, com consequência tributária própria.
 
 ### Do Parcelamento (Res. CGSN 140, arts. 46 a 57)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Condições gerais *(art. 46, p. 55–56)*:
 
@@ -4592,7 +4592,7 @@ Condições gerais *(art. 46, p. 55–56)*:
 
 
 ### Das Obrigações Acessórias (Res. CGSN 140, arts. 59 a 80)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Documentos fiscais** *(art. 59, p. 61–64)*: os autorizados pelos entes federados onde há estabelecimento ou os emitidos por sistema nacional informatizado, sem custo, quando disponível no Portal. Serviços sujeitos a ISS: Nota Fiscal de Serviços do Município/DF (§1º). A utilização exige a <mark>inutilização dos campos de base de cálculo e imposto destacado</mark> e as expressões "DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL" e "NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI" (§4º). Se o estabelecimento está <mark>impedido</mark> de recolher ICMS/ISS pelo Simples (sublimite, art. 12), <mark>não se inutilizam</mark> os campos e a expressão é outra (§5º).
 - **Vedação de exigências adicionais** *(art. 64, p. 67)*: RFB, Estados, DF e Municípios <mark>não podem</mark> instituir obrigações acessórias ou exigências adicionais e unilaterais além das previstas na Resolução e atendidas pelo Portal. Exceções do §1º: programas de cidadania fiscal, norma publicada até 31/3/2014, procedimento administrativo fiscal, SCANC e informações do Fundo de Combate à Pobreza.
@@ -4643,7 +4643,7 @@ Defis *(art. 72, p. 70–71)*:
 
 
 ### Da Exclusão (Res. CGSN 140, arts. 81 a 84)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 **Exclusão por comunicação** *(art. 81, p. 75–77)*:
 
@@ -4756,7 +4756,7 @@ Efeitos da exclusão de ofício *(art. 84)*:
 
 
 ### Da Fiscalização e das Penalidades (Res. CGSN 140, arts. 85 a 99)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 **Fiscalização** *(art. 85, p. 85–86)*
 
@@ -4852,7 +4852,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 
 
 ### Do MEI (Res. CGSN 140, arts. 100 a 120)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Definição e limites** *(arts. 100 e 101, p. 95–100)*
 
@@ -5003,7 +5003,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 
 
 ### Do Processo (Res. CGSN 140, arts. 121 a 141-G)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 **Contencioso, DTE-SN e consulta** *(arts. 121 a 127, p. 117–120)*
 
@@ -5077,7 +5077,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 ## Impostos Federais, Estaduais, Municipais
 
 ### 1. Introdução ao Imposto Predial e Territorial Urbano - IPTU
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5897)
@@ -5172,7 +5172,7 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 
 
 ### 2. Imposto sobre Serviços - ISS
-- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
 Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas não sobre leasing operacional.
 > RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
@@ -5441,7 +5441,7 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 
 
 ### 3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 15–17)*
 | Elemento | II | IE |
@@ -5454,7 +5454,7 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 ⚠️ Só a flexibilidade das **alíquotas** (arts. 21 e 26) foi recepcionada. ⚠️ O art. 28 (destinação da receita líquida) **não foi recepcionado**, segundo a doutrina majoritária, pela vedação de vinculação de receita de impostos (CF 167, IV).
 
 ### 4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 24–26)*
 | Elemento | Descrição |
@@ -5467,7 +5467,7 @@ Supondo que uma empresa sediada em Teresina preste serviços para uma empresa lo
 Seletivo em função da essencialidade e não cumulativo (arts. 48 e 49). Arts. 52 a 62: **revogados** (1966/1968); o art. 52 tratava do imposto estadual e o art. 60 do municipal sobre circulação de mercadorias.
 
 ### 5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 27–28)*
 | Operação | Fato gerador | Base de cálculo |
@@ -5480,7 +5480,7 @@ Seletivo em função da essencialidade e não cumulativo (arts. 48 e 49). Arts. 
 **Contribuinte:** qualquer das partes, conforme a lei definir. ⚠️ O art. 67 (destinação da receita líquida) também **não foi recepcionado** (CF 167, IV). ⚠️ **Exclusão recíproca:** operação de crédito documentada por título (ex.: debênture) sofre o IOF **uma só vez** — como crédito (inciso I) **ou** como operação com título (inciso IV), nunca ambos.
 
 ### 6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 18 e 23–24)*
 **IR** — competência da União. Fato gerador: **aquisição da disponibilidade econômica ou jurídica** de renda ou de proventos.
@@ -5509,7 +5509,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 
 ### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-10-05
 
 *(CTN comentado, Guruja, p. 20–22)*
 | Elemento | Descrição |
@@ -5613,7 +5613,7 @@ back: **Não.** A administração tributária deve **divulgar os critérios** de
 
 
 ### 8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CTN comentado, Guruja, p. 29–31)*
 ⚠️ **Não recepcionados pela CF/88:** arts. 68 a 70 (imposto da União sobre serviços de transporte e comunicações) e arts. 74 e 75 (imposto da União sobre operações relativas a combustíveis, lubrificantes, energia elétrica e minerais). Hoje: transporte interestadual e intermunicipal e comunicação → **ICMS** (CF 155, II; LC 87/96); transporte municipal → **ISS** (CF 156, III; LC 116/03, item 16 da lista).
@@ -5635,7 +5635,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > III - (Revogado pela Lei Complementar nº 201, de 2023)
 
 ### 9. Impostos da União na CF (art. 153, §§ 1º a 5º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 *(CF/88, ed. Senado 2026, p. 91)*
 
@@ -5697,7 +5697,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 "Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, **observados os procedimentos a serem estabelecidos em lei %%ordinária%%**."
 - O **Supremo Tribunal Federal (STF)**, ao julgar a **ADI 2.446**, confirmou a constitucionalidade do dispositivo, mas fixou o entendimento de que se trata de uma **norma de eficácia limitada**. Isso significa que o parágrafo único **não é autoaplicável**: cada ente federativo (União, Estados, Distrito Federal e Municípios) deve obrigatoriamente editar uma **lei ordinária específica** para regulamentar o procedimento de desconsideração antes que a fiscalização possa aplicá-lo.
 ## Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 # Imersão Temática: Processo Tributário I
  Ações Judiciais de Iniciativa do Fisco
@@ -5726,12 +5726,12 @@ A **constituição definitiva do crédito tributário** é condição essencial 
 ✏️Lembre-se: durante o **processo administrativo**, ocorre o **controle interno de legalidade** pela Administração Tributária.
 
 ### 1.2. Inscrição em Dívida Ativa e CDA
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-14
 
 O objetivo da inscrição em dívida ativa é extrair a **Certidão de Dívida Ativa (CDA)**, que é um **título executivo extrajudicial** que viabiliza a **propositura da ação de execução fiscal.**
 
 #### 1.2.1. Presunção de Certeza e Liquidez
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
 
 A dívida regularmente inscrita goza de <mark class="prova" style="background:rgba(0,170,170,0.28)">**presunção relativa** (_juris tantum_) de **certeza** e **liquidez**</mark>, conforme estabelece o art. 204 do CTN:
 
@@ -5820,7 +5820,7 @@ Base legal: <mark class="prova" style="background:rgba(0,170,170,0.28)">CTN art.
 > **Lastro:** PDF p. 26 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q49]]
 
 ### 1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida Ativa **suspende a prescrição** pelo prazo de **180 dias**, ou **até a distribuição da execução fiscal**, se esta ocorrer antes.
 
@@ -5832,17 +5832,17 @@ O art. 2º, § 3º, da LEF estabelece que a inscrição do crédito em Dívida A
 > **Lastro:** PDF p. 31 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]]
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > “A norma contida no art. 2º, § 3º da Lei 6.830/80, segundo a qual a inscrição em dívida ativa suspende a prescrição por 180 (cento e oitenta) dias ou até a distribuição da execução fiscal, se anterior àquele prazo, aplica-se tão-somente às dívidas de natureza não-tributárias, porque a prescrição das dívidas tributárias regula-se por lei complementar, no caso o art. 174 do CTN.” (STJ, REsp 881.607/MG, Segunda Turma, Rel Min. Eliana Calmon, Julgamento em 10/06/2008)
 
 ## 2. Noções Gerais Sobre Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariamente**, pelo **Código de Processo Civil (CPC).**
 
 ### 2.1. Legitimidade Ativa
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 São **legitimados ativamente para promover a execução fiscal:**
 
@@ -5859,7 +5859,7 @@ São **legitimados ativamente para promover a execução fiscal:**
 
 
 #### 2.1.1. Legitimidade Passiva
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **execução fiscal pode ser promovida contra** (art. 4º, caput, LEF):
 
@@ -5881,7 +5881,7 @@ A **execução fiscal pode ser promovida contra** (art. 4º, caput, LEF):
 ⚠️ Ressalvado o art. 31 da LEF, o síndico, o comissário, o liquidante, o inventariante e o administrador — nos casos de falência, concordata, liquidação, inventário, insolvência ou concurso de credores — respondem **solidariamente** pelo valor dos bens administrados se, **antes de garantidos os créditos da Fazenda Pública**, os alienarem ou derem em garantia (art. 4º, § 1º, LEF).
 
 ### 2.2. Características da Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A execução fiscal é ação ajuizada pela Fazenda Pública para satisfazer seu direito de receber o crédito tributário.
 
@@ -5893,7 +5893,7 @@ A execução fiscal é ação ajuizada pela Fazenda Pública para satisfazer seu
 |**Inscrição em dívida ativa**|Crédito se torna **exequível** (judicialmente)|
 
 ### 2.3. Competência para Julgamento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **competência para julgar a execução fiscal** depende da Fazenda Pública autora da ação:
 
@@ -5905,17 +5905,17 @@ A **competência para julgar a execução fiscal** depende da Fazenda Pública a
 🚨 O art. 5º da LEF estabelece que a competência para processar e julgar a execução da Dívida Ativa **exclui a de qualquer outro Juízo**, **inclusive o da falência, concordata, liquidação, insolvência ou inventário.**
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > Proposta a execução fiscal, a posterior mudança de domicílio do executado não desloca a competência já fixada. (Súmula 58 do STJ)
 
 ### 2.4. Título Executivo
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **Certidão de Dívida Ativa (CDA)** é o título executivo extrajudicial que fundamenta a execução fiscal (art. 784, IX, do CPC). Ela é elaborada **unilateralmente pelo credor** (Fazenda Pública).
 
 #### 2.4.1. Requisitos para a Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Para **promover a ação de execução fiscal**, são necessários **dois requisitos**:
 
@@ -5928,7 +5928,7 @@ Para **promover a ação de execução fiscal**, são necessários **dois requis
 🚨 O **interesse de agir não se presume ausente** só pelo valor diminuto da execução — a arrecadação tributária sustenta o financiamento do Estado, e lei que autoriza a não inscrição ou o não ajuizamento de débitos de pequeno valor não pode ser aplicada a Município, sob pena de violar sua competência tributária. (STF, RE 591033, Rel. Min. Ellen Gracie, Repercussão Geral)
 
 ### 2.5. Procedimento da Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 O **processo de execução fiscal** se distingue do processo de conhecimento, pois nele **não há dúvidas sobre a existência da dívida**, já que a Fazenda Pública possui um título executivo (CDA).
 
@@ -5942,14 +5942,14 @@ O **processo de execução fiscal** se distingue do processo de conhecimento, po
     
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > Em ações de execução fiscal, a **petição inicial não pode ser indeferida sob o argumento da falta de indicação do CPF e/ou RG ou CNPJ da parte executada**. (Súmula 558 do STJ)
 
 > Em ações de execução fiscal, é **desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito**, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980. (Súmula 559 do STJ)
 
 #### 2.5.1. Despacho Inicial e Citação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Admitindo a ação proposta pela Fazenda Pública, **o despacho do juiz importa em ordem para** (art. 7º, LEF):
 
@@ -5967,7 +5967,7 @@ Admitindo a ação proposta pela Fazenda Pública, **o despacho do juiz importa 
 🚨 O despacho do juiz que **ordena a citação** em execução fiscal **interrompe o curso do prazo prescricional** (art. 174, I, do CTN e art. 8º, § 2º, da LEF).
 
 #### 2.5.2. Modalidades de Citação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **citação** do devedor deverá ocorrer nas seguintes **modalidades** (art. 8º, LEF):
 
@@ -5984,12 +5984,12 @@ A **citação** do devedor deverá ocorrer nas seguintes **modalidades** (art. 8
 5. **Edital**: afixado na sede do Juízo e publicado **uma única vez** no órgão oficial, com prazo de **30 dias**
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > A citação por **edital** na execução fiscal é cabível **quando frustradas as demais modalidades.** (STJ - Súmula 414)
 
 #### 2.5.3. Garantia da Execução
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 O **devedor pode garantir a execução** das seguintes maneiras (art. 9º da LEF):
 
@@ -6012,7 +6012,7 @@ O **devedor pode garantir a execução** das seguintes maneiras (art. 9º da LEF
 ⚠️ Somente o **depósito em dinheiro** suspende a exigibilidade do crédito tributário (art. 151, II, do CTN).
 
 #### 2.5.4. Penhora de Bens
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recair em qualquer bem do executado, exceto os absolutamente impenhoráveis (como o bem de família - Lei 8.009/90).
 
@@ -6038,7 +6038,7 @@ Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recai
 ⚠️ Excepcionalmente, a penhora poderá recair sobre estabelecimento comercial, industrial ou agrícola, bem como em plantações ou edifícios em construção.
 
 #### 2.5.5. Suspensão da Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Se o executado não possuir bens penhoráveis ou não for localizado, a execução fiscal deverá ser **suspensa** (art. 40 da LEF). Nesse caso, **não correrá o prazo de prescrição**.
 
@@ -6047,12 +6047,12 @@ Se o executado não possuir bens penhoráveis ou não for localizado, a execuç�
 Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o Juiz poderá reconhecer a **prescrição intercorrente**.
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > Em execução fiscal, não localizados bens penhoráveis, suspende-se o processo por um ano, findo o qual se inicia o prazo da prescrição quinquenal intercorrente. (Súmula 314 do STJ)
 
 #### 2.5.6. Adjudicação de Bens
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **Fazenda Pública pode adjudicar os bens penhorados** (art. 24 da LEF):
 
@@ -6064,7 +6064,7 @@ A **Fazenda Pública pode adjudicar os bens penhorados** (art. 24 da LEF):
 ⚠️ Se o preço da avaliação ou o valor da melhor oferta for **superior** ao crédito da Fazenda Pública, a adjudicação só será deferida se a **diferença for depositada** pela exequente, à ordem do Juízo, em até 30 dias.
 
 ### 2.6. Penhora Online na Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A penhora online está prevista no art. 185-A do CTN, acrescentado pela LC 118/2005:
 
@@ -6073,24 +6073,24 @@ A penhora online está prevista no art. 185-A do CTN, acrescentado pela LC 118/2
 🚨 A penhora online só pode ser utilizada após o esgotamento de todas as diligências na tentativa de encontrar bens suficientes à garantia da execução.
 
 ### 2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Em junho de 2021, o STF decidiu pela **não recepção** do art. 29 da LEF e do art. 187 do CTN pela Constituição Federal de 1988, que estabeleciam a preferência da União sobre os demais entes federativos.
 
 ❗ O Supremo também cancelou a Súmula 563 que tratava do concurso de preferência entre os entes federados.
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > A definição de hierarquia na cobrança judicial dos créditos da dívida pública da União aos Estados e Distrito Federal e esses aos Municípios descumpre o princípio federativo e contraria o inc. III do art. 19 da Constituição da República de 1988. (STF, ADPF 357, julgada em 24/06/2021)
 
 ## 3. Embargos à Execução Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Os **embargos à execução fiscal** constituem a principal modalidade de **defesa do contribuinte** na execução fiscal.
 
 ### 3.1. Características Gerais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - São distribuídos por **dependência** ao **juízo da execução fiscal**
     
@@ -6100,7 +6100,7 @@ Os **embargos à execução fiscal** constituem a principal modalidade de **defe
     
 
 ### 3.2. Prazo e Requisitos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 O **prazo para oposição** dos embargos é de **30 dias**, contados:
 
@@ -6116,12 +6116,12 @@ O **prazo para oposição** dos embargos é de **30 dias**, contados:
 💡 O STJ entende que, se o executado não possui condições de efetuar a penhora no valor integral, não tem seu direito aos embargos restringido.
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > Circunstância de o bem penhorado ser insuficiente para garantir a satisfação integral do crédito, não retira do devedor a faculdade de embargar a execução. (STJ, Primeira Turma, REsp 79.097/SP, Rel. Min. Humberto Gomes de Barros, Julgamento em 18/03/1996)
 
 ### 3.3. Efeitos dos Embargos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Como regra, os embargos à execução fiscal **não têm efeito suspensivo**, conforme o art. 919 do CPC, aplicado subsidiariamente.
 
@@ -6137,12 +6137,12 @@ O juiz **poderá atribuir efeito suspensivo** aos embargos quando:
         
 
 ## 4. Exceção de Pré-Executividade
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **exceção de pré-executividade** é um mecanismo de defesa utilizado pelo executado nos próprios autos da execução, nos casos em que a matéria alegada **possa ser conhecida de ofício** e **não demande dilação probatória**.
 
 ### 4.1. Características Gerais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - Não possui previsão legal, sendo fruto de **construção doutrinária e jurisprudencial**
     
@@ -6156,14 +6156,14 @@ A **exceção de pré-executividade** é um mecanismo de defesa utilizado pelo e
     
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > A exceção de pré-executividade é admissível na execução fiscal relativamente às matérias conhecíveis de ofício que não demandem dilação probatória. (Súmula 393 do STJ)
 
 > Não cabe exceção de pré-executividade em execução fiscal promovida contra sócio que figura como responsável na Certidão de Dívida Ativa (CDA). (STJ, Tema 108 dos Recursos Repetitivos)
 
 ### 4.2. Processamento e Recursos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 O processamento da exceção de pré-executividade segue o seguinte rito:
 
@@ -6182,17 +6182,17 @@ Quanto aos recursos cabíveis:
     
 
 #### Jurisprudência ⚖️
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 > A simples manifestação da exceção de pré-executividade não tem o poder de suspender o processo de execução. (STJ, REsp 450.852/RS, Rel. Ministro Carlos Alberto Menezes Direito, Data de Julgamento: 28/06/2005)
 
 ## 5. Medida Cautelar Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **medida cautelar fiscal** está prevista na **Lei 8.397/92** como ação judicial a ser interposta pela Fazenda Pública para **tornar indisponíveis os bens do devedor para garantia do crédito tributário**, quando há **risco no sucesso da cobrança.**
 
 ### 5.1. Hipóteses de Cabimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 O art. 2º da Lei 8.397/92 apresenta um rol exemplificativo de situações que justificam o requerimento da cautelar fiscal, quando o devedor:
 
@@ -6216,7 +6216,7 @@ O art. 2º da Lei 8.397/92 apresenta um rol exemplificativo de situações que j
     
 
 ### 5.2. Requisitos para Concessão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos** (art. 3º):
 
@@ -6226,7 +6226,7 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
     
 
 ### 5.3. Momento de Requerimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - **Regra**: **após a constituição do crédito**, inclusive no curso da execução judicial
     
@@ -6238,7 +6238,7 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
         
 
 ### 5.4. Efeitos da Medida Cautelar Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A decretação da medida cautelar fiscal produz a **indisponibilidade imediata** dos bens do requerido, até o limite da satisfação da obrigação (art. 4º).
 
@@ -6252,7 +6252,7 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **somente sob
 ⚠️ O STJ entende que, nos casos de fraude, a indisponibilidade não se limita ao ativo permanente, podendo atingir quaisquer bens da pessoa jurídica.
 
 ### 5.5. Procedimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 - A medida deve ser requerida ao juiz competente para a execução judicial da Dívida Ativa
     
@@ -6264,7 +6264,7 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **somente sob
     
 
 ### 5.6. Eficácia da Medida Cautelar Fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A medida cautelar fiscal **conserva sua eficácia**:
 
@@ -6274,7 +6274,7 @@ A medida cautelar fiscal **conserva sua eficácia**:
     
 
 ### 5.7. Cessação da Eficácia
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 
@@ -6289,7 +6289,7 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 
 
 ## Ricardo Alexandre
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 
 A questão não está perguntando quem pode criar tributo, mas para que serve a repartição constitucional das receitas já arrecadadas. O tema mora nos arts. 157 a 162 da Constituição. A lógica é federativa: **a Constituição distribui parcelas de receita entre União, estados, DF e municípios para dar sustentação financeira à autonomia desses entes e reduzir desequilíbrios regionais.** O próprio art. 161, II, fala em critérios de rateio “**objetivando promover o equilíbrio socioeconômico**” entre estados e entre municípios.

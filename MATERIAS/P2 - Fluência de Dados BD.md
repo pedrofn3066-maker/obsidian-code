@@ -64,7 +64,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 # Bloco A:
 
 ## - Conceitos Iniciais de Banco de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **SGBD e sistema de banco de dados** *(TEC · SGBD, p. 1–2)*
 
@@ -119,8 +119,24 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 > - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: no projeto físico se escolhe o SGBD.
 > - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)|Arquitetura ANSI/SPARC]]: a separação entre aplicação e banco que dá a independência de dados.
 
+**Vantagens da abordagem de banco de dados (C. J. Date)** *(Estratégia, Bancos de Dados, p. 18-21)*
+
+Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com duplicação de dados, inconsistência (um setor corrigia o dado e o outro não) e falta de padronização. Na abordagem de banco de dados, os dados são definidos uma vez e ficam num repositório central. Princípios destacados por Date:
+
+| Princípio | Ideia |
+| --- | --- |
+| Dados compartilháveis | acessados por diversas aplicações e usuários |
+| Redução de redundância | minimiza a duplicação desnecessária |
+| Minimização da inconsistência | menos informação conflitante ou desatualizada |
+| Melhoria na segurança | controle de acesso e permissões pelo SGBD |
+| Garantia de integridade | chaves primárias e estrangeiras e restrições de domínio |
+| Suporte a transações | propriedades ACID |
+| Padronização | estruturas, formatos e linguagens padronizadas (SQL) |
+| Conciliação de conflitos | harmoniza necessidades de acesso de vários usuários e departamentos |
+
+
 ## - Arquitetura ANSI/SPARC (três esquemas)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 <mark>Arquitetura ANSI/SPARC</mark> (ou **arquitetura de três esquemas**), proposta em 1975 pelo ANSI: o objetivo é <mark>separar a aplicação do banco de dados físico</mark>, sem dependência desnecessária entre eles, e alcançar a **independência de dados** *(TEC · ANSI, p. 1–2)*.
 
@@ -160,13 +176,35 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 > - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: índices (nível interno) e visões (nível externo), heading ainda sem corpo.
 
 ## - Conceitos e Fases de Projeto e Modelagem de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
+
+O projeto de banco de dados representa a estrutura em três níveis de abstração, que são **progressivos** (incidência alta). *(Estratégia, Bancos de Dados, p. 61-67, 91)*
+
+| Modelo | O que faz | Dependência | Compreensão pelo usuário |
+| --- | --- | --- | --- |
+| **Conceitual** (alto nível) | o que é importante para o negócio: entidades, atributos e relacionamentos (DER); responde a "o que armazenar" | não depende de tecnologia | fácil |
+| **Lógico** (de implementação ou representativo) | traduz o conceitual para um tipo de modelo de dados (ex.: relacional): tabelas, campos, tipos, chaves; trata relacionamentos, atributos compostos, multivalorados e derivados, e a normalização | <mark>depende do tipo de SGBD</mark> (relacional, hierárquico, rede, OO), não de um produto específico | média |
+| **Físico** (baixo nível) | como os dados são armazenados no SGBD escolhido: tipos exatos, índices, particionamento, estrutura de arquivos, tuning | depende do SGBD específico | difícil |
+
+⚠️ A maioria das questões adota que o modelo lógico **depende do SGBD**. Na FIOCRUZ 2024, a afirmativa "o modelo lógico é independente do tipo de SGBD" estava falsa (gabarito V, F, V); o modelo físico inclui os detalhes de desempenho. *(p. 66-67)*
+
+**Projeto × arquitetura ANSI/SPARC**: se a questão não menciona a arquitetura, trata do projeto. A correspondência é aproximada: o modelo físico corresponde ao nível interno, o lógico ao nível conceitual, e <mark>não há correspondência direta entre o modelo conceitual do projeto e o nível externo</mark> da arquitetura. *(p. 67)*
+
+> [!tip]- Lupa: os "conceituais" diferentes
+> **A ideia:** a palavra "conceitual" aparece nas duas classificações com sentidos diferentes. No projeto, é o rascunho de negócio (DER). Na ANSI/SPARC, é o nível do meio, a estrutura lógica completa do banco.
+> **Passo a passo:** pergunte qual classificação a questão usa. "Projeto, modelagem, DER, entidades": conceitual, lógico, físico. "Três esquemas, ANSI/SPARC, visões de usuário, independência de dados": externo, conceitual, interno. Na tradução entre elas, físico ↔ interno e lógico ↔ conceitual; o conceitual do projeto não tem par.
+> **Erro clássico:** igualar o modelo conceitual do projeto ao nível externo, ou dizer que o modelo lógico independe do tipo de SGBD (FIOCRUZ 2024).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)]]: os três esquemas e a independência física e lógica.
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: o DER é a ferramenta do modelo conceitual.
+
 ## - Organização de Arquivos e Métodos de Acesso
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Recuperação de Dados em SGBDs
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Transações (Locks, ACID, etc.)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Transação** *(TEC · Transações, p. 1)*: <mark>unidade lógica de trabalho</mark> que executa um ou mais comandos SQL (inserir, remover, modificar ou recuperar dados). Ao final, as alterações são **confirmadas ou descartadas**. Exemplo do PDF: a transação *transferência* debita a conta de origem e credita a de destino; só está completa quando as duas operações ocorrem.
 
@@ -238,9 +276,25 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 > - [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados|Conceitos Iniciais de Banco de Dados]]: compartilhamento de dados e transação multiusuário.
 
 ## - Visão (View), Triggers, Índices
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Visões e índices** *(Estratégia, Modelagem Relacional, p. 80-89, 112-113)*
+
+- **View (visão)**: tabela **virtual** definida por uma consulta SQL sobre uma ou mais tabelas reais. <mark>Não armazena dados fisicamente</mark> (salvo se materializada) e exibe o resultado da consulta a cada acesso. Simplifica o acesso, esconde colunas sensíveis, padroniza consultas e mostra a cada usuário só a parte relevante.
+- **View materializada**: o resultado é <mark>gravado em disco</mark>, como tabela pré-calculada; consultas muito mais rápidas, sobretudo em agregações e junções sobre grandes volumes.
+- **Índice**: estrutura auxiliar que acelera busca e recuperação, como o índice de um livro; em geral é uma **B-Tree** ou uma estrutura **hash**. Melhora consultas, filtros e junções, mas <mark>tem custo nas inserções, atualizações e exclusões</mark>, porque precisa ser mantido sincronizado.
+
+| Índice | Característica |
+| --- | --- |
+| **Primário (clusterizado)** | organiza **fisicamente** os dados da tabela, em geral pela chave primária: os dados ficam ordenados pelo índice |
+| **Secundário (não clusterizado)** | criado em outras colunas muito usadas em buscas; <mark>não muda a ordem física</mark>, mantém um mapa dos valores para as posições |
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]]: tipos de índice (B-tree, hash, bitmap, full-text) por tipo de consulta.
+> - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)]]: visões são do nível externo; índices, do interno.
+
 ## - Administração de Banco de Dados (DBA) e do Administrador de Dados (DA)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Dois profissionais cuidam dos dados da organização, com nomes parecidos e papéis diferentes *(TEC · DBA, p. 1–3)*.
 
@@ -271,11 +325,28 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 > - [[ERRO Fluência de Dados BD]]: a entrada de 22/10 sobre SGBD federado cita "esquema, armazenamento e DBA próprios" em cada sistema membro.
 
 ## - Segurança em Banco de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Outros Tipos e Modelos de Bancos de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
+
+**Classificação de SGBDs quanto ao modelo de dados** (incidência baixa) *(Estratégia, Bancos de Dados, p. 68-80)*
+
+| Modelo | Organização | Uso típico |
+| --- | --- | --- |
+| **Relacional** | tabelas (linhas e colunas) ligadas por chaves primárias e estrangeiras; base na álgebra relacional; SQL | bancos, ERPs, regras de negócio rígidas |
+| **Hierárquico** | <mark>árvore</mark>: cada filho tem um só pai; o pai pode ter vários filhos; irmãos em ordem definida | legados e mainframes; rápido quando os dados são realmente hierárquicos |
+| **Em rede** | evolução do hierárquico: <mark>um registro pode ter vários pais</mark>; grafos | redes de transporte, telecomunicações, manufatura |
+| **Orientado a objetos** | objetos completos, com atributos e métodos; classes, herança, encapsulamento | CAD, simulações, sistemas científicos |
+| **Objeto-relacional** | tabelas e SQL, mais tipos personalizados, coleções, herança, métodos, JSON, XML | relacional robusto com mais liberdade de modelagem |
+| **NoSQL** | modelos não tabulares para grandes volumes | ver o heading NoSQL |
+
+⚠️ Na SELECON (CM Várzea Grande 2022), a estrutura em árvore com um só pai e irmãos ordenados era o modelo **hierárquico**. No CESPE (CAU-BR 2024), ocultar a implementação interna da classe e expor interfaces públicas é **encapsulamento**. *(p. 70-72)*
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#NoSQL]]: os modelos não relacionais em detalhe.
+
 ## - Catálogo e Dicionário de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD que <mark>armazena a descrição de todos os objetos do banco</mark> *(TEC · Catálogo, p. 1–2)*: nomes de tabelas e colunas, tipos de cada coluna, restrições, visões, índices, papéis dos usuários, funções, stored procedures, triggers e outras informações. Ou seja, guarda os <mark>metadados</mark> (dados sobre outros dados).
 
@@ -294,7 +365,7 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 # Bloco B:
 
 ## - Conceitos e Fundamentos de Modelo Relacional;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 - A principal diferença entre as restrições **PRIMARY KEY** e **UNIQUE** está no tratamento de valores NULL. Ambas impõem unicidade aos valores armazenados, impedindo a ocorrência de duplicidades. Entretanto, <mark class="prova" style="background:rgba(0,170,170,0.28)">a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL</mark>.
 
@@ -328,8 +399,34 @@ Onde,
 **B → C**  (C é determinado por B)
 Assim, cada uma dessas dependências é "não trivial" pois não é uma repetição da mesma informação. Além disso, tanto **A** quanto **B** são superchaves, porque são únicos e não nulos. Logo, todas as quatro dependências atendem à condição da **FNBC**.
 
+**Chaves e restrições de integridade** *(Estratégia, Modelagem Relacional, p. 5-57, 106-110)*
+
+O modelo relacional representa os dados por linguagem matemática (teoria dos conjuntos e lógica de predicados de primeira ordem), como uma coleção de relações (tabelas). A quantidade de colunas de uma relação é o seu **grau** ou **aridade**. *(p. 105, 107)*
+
+| Chave | Descrição |
+| --- | --- |
+| **Superchave** | uma ou mais colunas que, juntas, identificam uma linha de forma unívoca |
+| **Candidata** | superchave de tamanho <mark>mínimo</mark>; candidata a primária |
+| **Primária** | candidata escolhida para identificar as linhas (em geral, sublinhada) |
+| **Alternativa** | candidata não escolhida como primária |
+| **Composta** | formada por dois ou mais atributos |
+| **Natural** | já existe no mundo real |
+| **Artificial / substituta** (*surrogate*) | criada pelo banco quando não há identificador natural adequado |
+| **Estrangeira** | referencia a chave candidata de outra tabela ou da própria (autorreferência) |
+
+⚠️ A definição genérica diz que a chave estrangeira referencia a chave **candidata**; o **Cebraspe** adota que referencia a chave **primária**. A chave estrangeira **pode ser nula** quando o relacionamento é opcional (cardinalidade mínima zero); a primária nunca. *(p. 64-65, 109)*
+
+| Restrição | Garante | Implementação |
+| --- | --- | --- |
+| **Domínio** | tipo, formato e valores válidos do atributo | CHECK |
+| **Integridade de entidade** | cada linha é única e o identificador não é nulo | PRIMARY KEY |
+| **Integridade referencial** | a chave estrangeira não aponta para registro inexistente | FOREIGN KEY |
+| **Definida pelo usuário** | regras de negócio não cobertas pelas anteriores | — |
+
+Ao excluir um registro referenciado, o SGBD pode ser configurado para **proibir** a exclusão, **excluir em cascata** os dependentes, **pôr nulo** ou **pôr um valor padrão** na chave estrangeira. *(p. 65)*
+
 ### 1.6 AS REGRAS DE CODD
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 Foram criadas para definir o que é necessário para que um SGBD seja considerado relacional:
 
 - #1: as regras para informações
@@ -362,8 +459,15 @@ Foram criadas para definir o que é necessário para que um SGBD seja considerad
     - "Um SGBD relacional tem independência de distribuição"
 - #12: A regra de não subversão
 
+**Complementos às regras de Codd** *(Estratégia, Modelagem Relacional, p. 90-102, 114)*
+
+O PDF numera as regras de **0 a 12**. A **regra 0** (fundamental ou base) diz que um sistema só é relacional se gerenciar os dados exclusivamente pelas suas capacidades relacionais. A **regra 11** (independência de distribuição) exige que a distribuição dos dados entre servidores seja transparente para o usuário. A **regra 12** (não subversão) diz que nenhuma operação de baixo nível pode violar as regras de integridade do modelo.
+
+⚠️ **AFRE-RS 2018 (CESPE)**: perguntou em que consiste uma das regras de Codd, e o gabarito foi a **independência de distribuição**. Os distratores falavam em linguagem de programação no SGBD, em subversão das regras por linguagem de baixo nível e em não tratar as atualizações de visões. *(p. 96)*
+
+
 ## - Modelo Entidade-Relacionamento (MER)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/141/assuntos/4953). 
 
@@ -468,11 +572,31 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 
 
 ## - Modelagem e Mapeamento ER-relacional
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
+
+A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem associar-se a outra e define a estrutura física. A solução ideal de mapeamento depende do tipo de relacionamento (incidência média). *(Estratégia, Modelagem Relacional, p. 58-79, 111)*
+
+| Relacionamento | Solução ideal |
+| --- | --- |
+| **1:1** | depende da cardinalidade mínima, com três possibilidades (nova tabela, chave estrangeira ou fusão de tabelas); cai pouco em prova |
+| **1:N** | <mark>chave estrangeira do lado N</mark> (ex.: o cartão recebe a chave da pessoa) |
+| **N:N** | <mark>nova tabela</mark> (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento |
+
+⚠️ **SEFAZ-RS 2018 (CESPE, Assistente Administrativo Fazendário)**: o relacionamento que implica criar uma terceira tabela, para onde vão as chaves primárias e os atributos das duas originais, é o **N:N**. Os distratores eram 1:1, 1:N, autorrelacionamento 1:N e ternário. *(p. 63)*
+
+> [!tip]- Lupa: onde vai a chave?
+> **A ideia:** a chave estrangeira mora onde há "um só" do outro lado.
+> **Passo a passo:** (1) Pergunte, de cada lado, "quantos do outro lado, no máximo?". (2) Se um lado tem "muitos" e o outro "um" (1:N), a chave do lado 1 vai para a tabela do lado N: cada cartão tem uma pessoa, então o cartão guarda a chave da pessoa. (3) Se os dois lados têm "muitos" (N:N), nenhum dos dois consegue guardar uma lista de chaves: cria-se a tabela associativa. (4) 1:1: olhe a cardinalidade mínima.
+> **Erro clássico:** pôr a chave estrangeira no lado 1, ou achar que a chave estrangeira não pode ser nula. Pode, quando a participação é opcional (o aluno ainda não matriculado, p. 64).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: as cardinalidades vêm do diagrama ER.
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: chaves estrangeiras e integridade referencial.
+
 ## - Álgebra Relacional
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Normalização
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/141/assuntos/2380).
 
@@ -485,14 +609,96 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 # Bloco C:
 
 ## - Modelagem Dimensional
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **A tabela de fatos armazena os fatos ocorridos e as chave para as características correspondentes, nas tabelas dimensionais**.
 As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> são **chaves estrangeiras** na tabela <font color="#9bbb59">Fato</font>.
 
+**Modelagem dimensional** organiza os dados para análise em torno de um **fato** (evento mensurável do negócio) descrito por **dimensões** (contexto: tempo, produto, cliente, região). Privilegia consultas rápidas e intuitivas e usa os esquemas estrela, floco de neve e constelação de fatos. *(Estratégia, Modelagem Multidimensional, p. 4-14, 105-107)*
+
+- **Hipercubo denso**: a maioria das células tem valor (ex.: vendas diárias de milhares de produtos em centenas de lojas). **Esparso**: muitas células vazias (muitas dimensões ou eventos raros). *(p. 106)*
+
+| | Modelo dimensional | Modelo relacional |
+| --- | --- | --- |
+| Objetivo | consultas analíticas e relatórios em DW | dados transacionais e CRUD |
+| Estrutura | <mark>desnormalizado</mark>, fato + dimensões | normalizado (3ª/4ª FN) |
+| Redundância | alta nas dimensões | baixa |
+| Consultas | leitura rápida, menos joins | operações transacionais; consultas analíticas com muitos joins |
+
+**Tabela fato × tabela dimensão** *(p. 15-23, 108-113)*
+
+| | Fato | Dimensão |
+| --- | --- | --- |
+| Conteúdo | medidas quantitativas de eventos do negócio ("o que está sendo medido?") | atributos descritivos ("quem, o quê, onde, quando, como?") |
+| Volume | a <mark>maior tabela</mark>; cresce em linhas | menos registros; pode ter muitas colunas |
+| Chave | em geral **composta pelas chaves estrangeiras** das dimensões (ou *surrogate*) | chave própria, em geral **surrogate key** |
+| Cardinalidade | N:1 com cada dimensão | 1:N com a fato |
+| Normalização | não é foco de normalização; <mark>não é correto chamá-la de desnormalizada</mark> | desnormalizada na estrela; normalizada só no floco de neve |
+| Hierarquias | não tem | tem (dia → mês → ano; produto → categoria → departamento) |
+| Ordem de criação | depois das dimensões | antes |
+
+**Estrela × floco de neve × constelação** *(p. 24-37, 114-118)*
+
+| Critério | Estrela (*star*) | Floco de neve (*snowflake*) |
+| --- | --- | --- |
+| Dimensões | <mark>desnormalizadas</mark>, ligadas direto à fato | <mark>normalizadas</mark>, ramificadas em subdimensões |
+| Tabelas e joins | menos | mais |
+| Desempenho | melhor | em geral inferior |
+| Redundância | maior | menor |
+| Entendimento | intuitivo para o negócio | exige mais conhecimento técnico |
+| Kimball | recomendado como padrão | só quando necessário (dimensões muito grandes ou hierárquicas) |
+
+- **Constelação de fatos**: duas ou mais tabelas fato que <mark>compartilham dimensões</mark> (conformes); não há relacionamento direto entre as fatos; cada fato tem a sua granularidade. O CESPE (TCE-RJ 2021) errou ao dizer que as tabelas de fatos é que são compartilhadas. *(p. 38, 117-118)*
+- **FUNDATEC, SEFAZ-RS 2014**: a figura com a fato no centro e as dimensões em volta era o **esquema estrela**, e as três afirmativas (uso em DW, uso facilitado em OLAP, uso em BI) estavam certas. *(p. 188-190)*
+
+**Tipos de medidas** (incidência baixa) *(p. 39-42)*
+
+| Medida | Soma no tempo? | Soma nas outras dimensões? | Exemplo |
+| --- | --- | --- | --- |
+| **Aditiva** | sim | sim | valor de venda, quantidade |
+| **Semiaditiva** | <mark>não</mark> | sim | estoque, saldo (snapshots) |
+| **Não aditiva** | não | não | percentual, média, margem |
+
+**Tipos de tabela fato** *(p. 43-55, 119)*
+
+| Tipo | O que registra | Observação |
+| --- | --- | --- |
+| **Transacional** | eventos individuais (linha por evento ou transação) | o mais comum; granularidade mais fina |
+| **Agregada** | dados resumidos de uma área (ex.: dia + loja) | derivada da fato original via ETL; não confundir com a consolidada |
+| **Consolidada** | dados integrados de duas ou mais áreas, com a mesma granularidade | ex.: vendas × metas; não é JOIN em tempo de consulta |
+| **Snapshot periódico** | estado do negócio em intervalos regulares | pode ter linha mesmo sem evento |
+| **Snapshot acumulado** | evolução de um processo com início, meio e fim | uma linha por processo, atualizada a cada marco; os marcos viram colunas |
+| **Fato sem fato** (*factless*) | ocorrência de eventos ou associações entre dimensões | não tem medida numérica; analisa-se por COUNT |
+
+**Tipos de dimensão** *(p. 56-63, 120)*
+
+| Tipo | O que é |
+| --- | --- |
+| **Conforme** | padronizada e compartilhada por várias fatos ou data marts; garante consistência entre áreas |
+| **Degenerada** | atributo dimensional guardado <mark>na própria tabela fato</mark>, sem tabela dimensão (ex.: número do pedido) |
+| **Lixo** (*junk*) | agrupa atributos de baixa cardinalidade (flags, status) numa dimensão separada |
+| **Miniatura** | subdimensão com atributos que mudam com frequência (ex.: faixa de renda) |
+| **Lentamente mutável (SCD)** | atributos mudam ao longo do tempo: **Tipo 1** sobrescreve; **Tipo 2** historiza (nova linha, exige *surrogate key*); **Tipo 3** guarda histórico parcial |
+| **Role-playing** | a mesma dimensão (ex.: data) assume vários papéis na fato |
+
+**Projeto dimensional em 4 passos** *(p. 91-95, 128)*: (1) selecionar o **processo de negócio**; (2) declarar a **granularidade** (o que é uma linha da fato); (3) identificar as **dimensões**; (4) identificar os **fatos**. O projeto começa pelo processo, não pelas tabelas.
+
+**As 10 regras de Kimball** *(p. 96-98, 130-131)*: (1) carregar dados detalhados; (2) modelar por processo de negócio; (3) toda fato tem dimensão de data; (4) mesma granularidade numa fato; (5) resolver N:M com fatos ou tabelas ponte; (6) resolver M:1 nas dimensões, por desnormalização; (7) descrições ficam nas dimensões (a fato só tem chaves e métricas); (8) usar chaves artificiais (*surrogate*), indispensáveis no SCD Tipo 2; (9) criar dimensões padronizadas (conformes); (10) balancear requisitos e realidade dos dados.
+
+> [!tip]- Lupa: estrela × floco de neve
+> **A ideia:** a diferença está só nas **dimensões**. A fato fica no centro, desnormalizada nos dois esquemas. Na estrela, cada dimensão é uma tabela larga; no floco de neve, a dimensão se ramifica em subtabelas normalizadas (produto → categoria → departamento).
+> **Passo a passo:** (1) Olhe se alguma dimensão aponta para outra tabela além da fato. Se sim, é floco de neve. (2) Se há mais de uma fato compartilhando dimensões, é constelação. (3) Para desempenho e simplicidade, a resposta da banca é a estrela.
+> **Erro clássico:** dizer que no floco de neve a fato é normalizada, chamar a fato de "desnormalizada" (o PDF diz que não é correto, p. 109) ou afirmar que na constelação as fatos é que são compartilhadas (CESPE, TCE-RJ 2021).
+
+> [!tip]- Lupa: aditiva × semiaditiva × não aditiva
+> **A ideia:** a pergunta é "somar isso faz sentido?", dimensão por dimensão.
+> **Passo a passo:** some o valor de venda de dois dias: faz sentido, logo é aditiva. Some o estoque de dois produtos no mesmo dia (50 + 30 = 80): faz sentido; some o estoque do mesmo produto em dois dias (50 + 47): não faz, logo é semiaditiva, porque falha no tempo. Some a margem de dois produtos (30% + 25%): não faz em dimensão nenhuma, logo é não aditiva. *(p. 39-40)*
+> **Erro clássico:** somar percentuais ou médias, ou tratar saldo como aditivo no tempo.
+
+
 
 ## - OLAP e suas diferenças com OLTP
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 _O OLAP (On-Line Analytical Processing) é uma ferramenta de análise de dados usada para examinar grandes volumes de informações armazenadas em Data Warehouses → seu foco é permitir análises multidimensionais baseadas em **cubos de dados** → cada cubo contém **dimensões** (como tempo, produto, região) e **medidas** (como vendas ou lucro)._
 
@@ -526,16 +732,41 @@ Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco ge
 
 A pergunta pede que se identifique, entre as opções, o tipo de aplicação que geralmente opera de forma predominante em _lote_ (batch). Em linhas gerais, processamento em lote se caracteriza por executar grandes quantidades de dados de forma programada, <mark style="background:#fff88f">sem a necessidade de interação imediata do usuário e sem exigir respostas em tempo real.</mark>
 
+**Complementos do PDF do Estratégia** *(Estratégia, Modelagem Multidimensional, p. 64-90, 122-127)*
+
+| Arquitetura | Como funciona | Vantagem | Desvantagem |
+| --- | --- | --- | --- |
+| **ROLAP** | SQL dinâmico direto no banco relacional | flexível, acessa dados detalhados | mais lento (cálculos dinâmicos e joins) |
+| **MOLAP** | cubos pré-calculados em banco multidimensional | consultas muito rápidas | não fornece dados detalhados, só agregados |
+| **HOLAP** | combina cubos (agregações) e dados detalhados no relacional | equilibra desempenho e flexibilidade | mais espaço e implementação complexa |
+
+⚠️ **Drill-across e drill-through têm dois sentidos** *(p. 85-89)*:
+
+| Operação | Sentido clássico (Kimball) | Sentido cobrado em prova |
+| --- | --- | --- |
+| **Drill-across** | comparar ou combinar medidas de **fatos diferentes** que compartilham dimensões conformes (ex.: vendas × metas pela dimensão tempo) | <mark>pular um nível intermediário</mark> dentro da mesma dimensão (ex.: de bairro direto para país; de mês direto para ano) |
+| **Drill-through** | sair do cubo agregado e ir aos **dados detalhados de origem** (as transações que formam o total) | passar <mark>de uma dimensão para outra</mark> (ex.: de mês para cidade) |
+
+- **FCC, DPE-SP 2009**: "um usuário pode pular um nível intermediário dentro de uma mesma dimensão" por meio do **drill across**. *(p. 86-87)*
+- **CESPE, TCE-MG 2018**: navegação em que os detalhes são recuperados de **outra estrutura** é o **drill-through**. *(p. 88)*
+- **Pivot (rotação)**: reorganiza as dimensões nos eixos, sem agregar, filtrar ou detalhar. Passar de produtos × municípios para estados × produtos é **roll-up + pivot** (CESGRANRIO, BASA 2021). *(p. 89-90)*
+
+> [!tip]- Lupa: qual sentido de drill-across e drill-through usar?
+> **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de "navegação".
+> **Passo a passo:** (1) O enunciado fala em pular um nível da mesma hierarquia? Drill-across (sentido de prova; FCC, DPE-SP 2009). (2) Fala em comparar fatos ou data marts diferentes por uma dimensão comum? Drill-across no sentido de Kimball. (3) Fala em sair do resumo para ver os registros de origem, ou recuperar detalhe de outra estrutura? Drill-through (CESPE, TCE-MG 2018). (4) Fala em ir de uma dimensão a outra? Drill-through, no sentido usado em prova. A nota acima já traz esse sentido.
+> **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia passo a passo.
+
+
 
 ## - Otimização (Tuning) em Banco de Dados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Resumo para concurso:** B-tree = consultas gerais e `LIKE 'prefixo%'`; Full-text = busca textual por palavras; Hash = igualdade exata; Bitmap = baixa cardinalidade e BI/Data Warehouse; Espacial = dados geográficos.
 
 
 
 ## - Cloud Computing (Computação em Nuvem)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 O termo **computação em nuvem** _**(cloud computing)**_ define um tipo de serviço disponibilizado por organizações a fim de entregar tipos específicos de recursos de computação conforme demanda do cliente através da internet, podendo haver definição de preço, tempo de uso, quantidade de dados trafegados, capacidade computacional, armazenamento de dados, limitação de tipos ou características em determinados serviços, etc. conforme contratado pelo cliente. Ou seja, é possível comprar a disponibilização de serviços como _datacenters_, servidores, máquinas virtuais, etc., de forma remota, aumentando e diminuindo os recursos disponíveis rapidamente, conforme acordo entre as partes ou conforme disponibilizado pelo locador do serviço.
 
 De forma geral, existem muitas formas de classificar os modelos de abordagens em nuvem, embora as mais comuns são as que se referem ao modelo de serviços e são classificadas em 3 tipos:
@@ -634,7 +865,7 @@ Um **broker** Kafka é o servidor que gerencia armazenamento e recuperação de 
 ⚠️ **Cada broker gerencia múltiplas partições**, não uma só. Garante replicação para tolerância a falhas, atende leitura e escrita, e distribui a carga pelo cluster — é essa distribuição que mantém alta taxa de transferência e baixa latência.
 
 ## - Business Intelligence e Analytics
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de ferramentas, processos e aplicações que, a partir de um repositório de dados, extrai e apresenta informações úteis para suporte à análise e à tomada de decisão em ambientes organizacionais.</mark>
 
@@ -666,7 +897,7 @@ Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e an�
 O Gartner define Data and Analytics (D&A) como a forma como as organizações gerenciam e analisam dados para melhorar a tomada de decisão, otimizar processos e identificar novos desafios e oportunidades de negócio. Ferramentas como Qlik e Alteryx transformam dados brutos em informação estratégica para essa tomada de decisão.
 
 ## - Definições e Funções de Data Warehouse e Data Mart
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > [!warning]- Pendência de autoria
 > As capturas trazem Data Lake — conceito vizinho e frequentemente contrastado com Data Warehouse — mas não descrevem Data Warehouse nem Data Mart diretamente. O núcleo do heading (definição e função de DW/DM propriamente ditos) ainda precisa de captura própria.
@@ -676,7 +907,7 @@ O Gartner define Data and Analytics (D&A) como a forma como as organizações ge
 ⚠️ Não é necessário usar plataformas diferentes para cada tipo de dado — um dos principais benefícios do Data Lake é justamente centralizar volumes variados (logs de servidor, vídeos, CSV, dados de sensores) para processamento e análise posteriores. Tecnologias típicas: Hadoop, Amazon S3, Azure Data Lake.
 
 ## - ETL (Extração, Transformação e Carga)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 #### Extração
 
@@ -877,20 +1108,20 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 
 
 ## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Procedimentos Armazenados (Stored Procedures)
 
 ### SGBD
 
 
 #### RECUPERAÇÃO DE DADOS 
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 A **paginação de sombra** é uma técnica utilizada em sistemas de banco de dados para recuperação de transações, que evita a necessidade de logs complexos, garantindo a integridade e consistência dos dados em caso de falhas. Essa técnica é baseada na manutenção de uma cópia "sombra" da página de dados antes de qualquer modificação, permitindo uma recuperação confiável caso a transação não seja concluída com sucesso.
 
 
 ## modelagem de um banco de dados
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 1. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Levantamento de requisitos:**</mark> Essa etapa é fundamental para compreender as necessidades e expectativas dos usuários e stakeholders em relação ao sistema de banco de dados que será desenvolvido. Durante essa fase, são coletadas informações essenciais que guiarão o restante do projeto.
     
@@ -910,7 +1141,7 @@ A **paginação de sombra** é uma técnica utilizada em sistemas de banco de 
 
 
 ## Banco de dados relacional; modelo entidade-relacionamento; normalização
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 
 >O **modelo relacional** representa um banco de dados como uma **coleção de tabelas** **bidimensionais**(linhas x colunas), onde cada tabela pode ser armazenada como um arquivo separado. As tabelas (relações) representam tanto os dados como os relacionamentos entre esses dados.
@@ -927,11 +1158,11 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 
 ## SQL: consulta, agregação, junção
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 
 ## NoSQL
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 |Tipo de banco NoSQL|Estrutura|Melhor uso|
 |---|---|---|

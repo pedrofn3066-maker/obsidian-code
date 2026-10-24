@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-21
+atualizado: 2026-10-24
 ---
 
 # Agenda
@@ -53,6 +53,18 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 > [!info]- Desempenho
 > Quase tudo foi **valor ou percentual trocado**. A garantia de proposta de 1% foi errada duas vezes, uma em cada sentido. Também errei requisito cumulativo lido como alternativo.
+
+## Direito Administrativo (Bloco A: Controle da Administração, TCU)
+
+**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (bloco `24/10`) · **Trecho:** [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] · **Meta Guruja:** atividade #15 (Bloco A), já feita no Guruja
+
+> [!todo] Próxima sessão
+> 1. **TCU: ato × contrato** volta pela fila em **25/10**, com um caso prático novo. Antes de ler as alternativas, pergunte: é ato (o TCU susta sozinho) ou contrato (Congresso, depois Executivo, 90 dias e só então o TCU)?
+> 2. Seguir para a **Parte 2: Lei 9.784 e LINDB** (5 erros seus, reincidentes). A Lei 9.784 não está no cofre; trazer o texto oficial antes.
+> 3. Ainda não treinado no Controle: controle judicial (jurisdição una, motivos determinantes, Súmula 665 do STJ) e controle social. Partes 3 (Organização, Poderes e Atos) e 4 (conceito, fontes, Terceiro Setor) do Bloco A também.
+
+> [!info]- Desempenho (24/10)
+> Sessão de `/aula` com 2 lotes (11 e 12): **4 de 6**. Acertou Súmula 347, apreciar × julgar contas, decadência de 5 anos e recursos administrativos (próprio × impróprio). Errou duas vezes o rito do TCU: exigiu autorização do Congresso para sustar ato e depois aplicou ao contrato a regra do ato. É o 4º erro no mesmo ponto (24/09, TEC de hoje, lotes 11 e 12). Funcionou: escolher a alternativa pela regra do ato e do contrato em separado, e não pela frase mais familiar.
 
 ## Contabilidade Geral
 
@@ -191,3 +203,33 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 > [!info]- Desempenho (21/10, /aula)
 > **11 de 18** (61%) em 6 lotes, estilo FCC. Padrão dos 7 erros: **classe trocada** (considera × equipara, demonstração × mostruário, estado natural da carne), **detalhe fino** (filhos maiores, 360.00 no lugar de 3,6 milhões, par completo de calçado) e **leitura do comando** (1). Energia elétrica errada duas vezes. Funcionou: casos práticos curtos, art. 53 e a interdependência do RICMS, que a nota não detalha. Vários erros estavam em trechos que a nota traz só no texto literal. Nenhum conceito dominado ainda. Grifos vermelhos na nota (linhas 259 a 446).
+
+## Direito Constitucional (Direitos Políticos e Jurisprudência)
+
+**Treinado:** [[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]], [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] e [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]] (24/10) · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] (bloco `24/10`, 4 entradas)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **25/10**: ressalva da reeleição (parente que já é titular e disputa a reeleição), quem e onde da inelegibilidade reflexa (2º grau, território do titular), ADI 5.668 e SV 21. Em 26/10 voltam SV 18, sucessão × substituição do Vice, Tema 1.229, reclamação contra decisão que viola súmula vinculante e SV 40. Depois, lote do **art. 5º** (extradição do naturalizado, tráfico antes ou depois da naturalização) e dos fundamentos do art. 1º (SO CI DI VA PLU). Ainda sem treino: unicidade sindical (art. 8º, II), mutação constitucional e a desincompatibilização do § 6º. Trazer o **Tema 624** para a nota com `/triar-inbox`.
+
+> [!info]- Desempenho (24/10, /aula)
+> **12 de 16** (75%) em 5 lotes, estilo FCC. Padrão dos 4 erros: acertar a ideia geral e errar o **detalhe fino** (grau 3º no lugar do 2º, efeito do divórcio na SV 18, ressalva da reeleição, metade da tese do Tema 624). Os pontos de inelegibilidade melhoraram ao longo do dia (lote 3 fechou 4 de 4). A SV 56 ficou **dominada** (volta em 31/10). Hábito que funcionou: ler a lista inteira da tese antes de marcar.
+
+## Contabilidade de Custos (Definições e Custeio por Absorção)
+
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] (24/10, parte 1) e [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] (24/10, parte 1: conceito, 3 etapas, rateio, custo unitário e CPV) · **Caderno:** [[ERRO CONTABILIDADE AVANÇADA#24/10]] (3 entradas)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **26/10**: os 11 conceitos (4 de Definições, 7 de Absorção) em ângulos novos, principalmente definição e comparação, porque os acertos de hoje foram quase todos em caso prático. Depois, lote 1 de **Departamentalização** (já escrita na nota, nunca treinada: departamento = centro de custos, produção × serviços, primário × secundário). Ainda sem treino: parte 2 de Absorção (custos fixos indiretos e capacidade normal) e as partes 2 e 3 de Definições (exemplos, fronteira do produto pronto, perda normal × anormal, efeito no resultado).
+
+> [!info]- Desempenho (24/10, /aula)
+> **12 de 15** (80%) em 5 lotes, estilo FCC. Definições: 4 de 6; Absorção: 8 de 9. Padrão dos 3 erros: **ordem** (despesa na compra, custo na venda) e **base do rateio** (partes iguais em vez de proporcional aos custos diretos). Os três pontos voltaram certos em outro ângulo. Funcionou: comparar os termos pelo momento em que ocorrem e fazer a conta com o percentual do produto nos custos diretos. Nenhum conceito dominado ainda.
+
+## CASP (Provisões, passivos e ativos contingentes: NBC TSP 03 R1)
+
+**Treinado:** [[P2 - CASP#Passivo contingente × Ativo contingente]], [[P2 - CASP#Mensuração da provisão (itens 44 a 60)]], [[P2 - CASP#Reembolso, mudança e uso]], [[P2 - CASP#Reconhecimento da provisão (itens 22 a 34)]] e [[P2 - CASP#Perda futura e contrato oneroso]] (24/10) · **Caderno:** [[ERRO CASP#24/10]] (1 entrada)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **25/10**: contrato oneroso e alcance (contrato a executar só entra se for oneroso; impairment dos ativos antes da provisão; custo inevitável é o **menor** entre cumprir e a penalidade), com outra redação e atenção ao "a menos que". Em **26/10** voltam os 8 conceitos acertados, em ângulos novos (só a provisão é reconhecida, ativo contingente provável só divulga, obrigação solidária, melhor estimativa, valor esperado, reembolso, valor esperado com números, caso sem estimativa confiável). Ainda sem treino: obrigação presente duvidosa e evento passado (itens 23 a 30), valor presente e eventos futuros (53 a 60), perda operacional futura, reestruturação, divulgação e a árvore de decisão. Não passe a outro heading do CASP antes de confirmar os reincidentes de 25/09 em outro ângulo.
+
+> [!info]- Desempenho (24/10, /aula)
+> **8 de 9** (89%) em 3 lotes, estilo FCC. Os três reincidentes do caderno de 25/09 (só a provisão é reconhecida, ativo contingente provável só divulga, melhor estimativa) saíram certos, mas ainda não dominados (1 acerto cada). O único erro foi de **alcance**: cortar a ressalva "a menos que sejam onerosos" e achar que o contrato a executar entra na norma; é o mesmo padrão dos "exceto" e "salvo". Funcionou: seguir a ordem das três perguntas da árvore (obrigação presente, saída provável, estimativa confiável). A R1 só vale a partir de 1º/1/2027: confira a tabela de vigência do CASP antes de usar o texto de 2016.

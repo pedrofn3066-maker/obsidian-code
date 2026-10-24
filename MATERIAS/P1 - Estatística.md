@@ -174,7 +174,7 @@ Vale notar duas outras importantes relações:
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
 
 ## Medidas de Dispersão
-- [x] status [dom:: 3] [peso:: 0] [prova:: 1] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 0] [prova:: 1] ✅ 2026-09-26
 
 *Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) — complementa o Bloco A acima, que já tinha desvio em relação à média e desvio médio, mas não tinha variância, desvio padrão nem coeficiente de variação.*
 
@@ -225,11 +225,11 @@ Fórmula alternativa (evita calcular cada desvio um a um): Var = [Σ(xᵢ²)/n] 
 # - Análise Bidimensional
     
 ### Análise Bidimensional: Introdução, Tabelas de Dupla Entrada, Diagrama de Dispersão
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5957?indice=1&materia=982)
         
 ### Coeficiente de Correlação Linear entre Dois Conjuntos de Dados
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/870?indice=1&materia=982)
 
 *Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH).*
@@ -247,11 +247,11 @@ O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da re
 **Propriedades:** somar/subtrair uma constante de X ou Y **não muda** r (desloca a nuvem de pontos, não a forma dela). Multiplicar X ou Y por uma constante positiva **não muda** r; por uma constante **negativa**, r **inverte o sinal** (a força continua a mesma, só o sentido troca).
 
 ### Coeficiente de Correlação Ordinal de Spearman
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
 
 ### Regressão Linear Simples
-- [ ] status [dom:: 0] [peso:: 14.0] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
 
@@ -284,15 +284,15 @@ A regressão linear simples estima **como Y varia em função de X**, <mark clas
 > **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
 
 ### Análise Bidimensional: Outros Temas
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5956?indice=1&materia=982)
         
 ## Medidas de Desigualdade e Concentração
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/3337?indice=1&materia=982)
     
 ## Números Índices
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/871?indice=1&materia=982)
 
 
@@ -337,7 +337,7 @@ O índice de **preços** de Fischer fica:
 
 
 # Probabilidade
-- [ ] status [dom:: 4] [peso:: 20.1]
+- [ ] status [dom:: 2] [peso:: 20.1]
 ## Eventos e Espaço Amostral
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/883?indice=1&materia=882)
     
@@ -447,7 +447,7 @@ Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as d
 ---
 
 # Distribuições Discretas
-- [ ] status [dom:: 0] [peso:: 9.3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 9.3] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
 
@@ -491,7 +491,7 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 ---
 
 # Distribuições Contínuas
-- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 9.9] [prova:: 1]
 
 *Fonte: Estratégia Concursos, "Resumo das Variáveis Aleatórias Contínuas" (ISS-BH).*
 
@@ -525,7 +525,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Amostragem e Intervalos de Confiança
-- [ ] status [dom:: 0] [peso:: 7.6] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 7.6] [prova:: 2]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -565,7 +565,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Testes de Hipóteses
-- [ ] status [dom:: 0] [peso:: 9.9] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 9.9] [prova:: 3]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Teste de Hipóteses" (ISS-BH) — seção nova, era o principal ponto de dificuldade relatado.*
 

@@ -58,21 +58,29 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
 ### Hardware, software e sistemas operacionais
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Pacote de escritório; planilhas e fórmulas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Internet, navegadores e correio eletrônico
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Segurança da informação; malwares; backup
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-18
+- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-18
 
 #### 1. Resumo Teórico 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
 A Segurança da Informação (SI) é um conjunto de práticas, políticas, procedimentos e controles que visam proteger os ativos de informação de uma organização contra diversas ameaças. O objetivo é garantir a continuidade dos negócios, minimizar os riscos e maximizar o retorno sobre os investimentos e as oportunidades.
+
+A literatura fala na "trindade" **CID** (confidencialidade, integridade, disponibilidade). Se um dos princípios é desrespeitado, houve incidente de segurança. <mark>Não existe hierarquia entre os princípios</mark>, embora a figura usual seja uma pirâmide. *(Estratégia, Segurança da Informação, p. 5)*
+
+> [!quote]- Texto literal: Decreto 9.637/2018, Política Nacional de Segurança da Informação, como citado no PDF (Estratégia, Segurança da Informação, p. 5)
+> "Assegurar a disponibilidade, integridade, a confidencialidade e a autenticidade da informação a nível nacional. Para os fins do disposto neste Decreto, a segurança da informação abrange: I – a segurança cibernética; II – a defesa cibernética; III – a segurança física e a proteção de dados organizacionais; e IV – as ações destinadas a assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação".
+
+> [!warning]- Pendência do texto literal
+> O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, sem indicar os artigos. Antes de citar número de artigo, conferir no texto oficial do Decreto 9.637/2018.
 
 ##### Conceitos Fundamentais
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -82,6 +90,29 @@ A Segurança da Informação (SI) é um conjunto de práticas, políticas, proce
 - Vulnerabilidade: Uma fraqueza em um ativo ou controle que pode ser explorada por uma ou mais ameaças.
 - Risco: A probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto resultante para a organização.
 - Impacto: O prejuízo ou consequência resultante da materialização de um risco.
+
+**Terminologia completa** *(Estratégia, Segurança da Informação, p. 8-10)*
+
+| Termo | Definição |
+| --- | --- |
+| **Ativo** | qualquer coisa de valor para a instituição: informações, pessoas, serviços, software, hardware, documentos físicos |
+| **Agente** | fonte produtora de um evento que pode ter efeito adverso sobre um ativo (funcionário, meio ambiente, hacker) |
+| **Vulnerabilidade** | fragilidade presente ou associada a ativos que, explorada por ameaças, leva a incidentes |
+| **Ameaça** | agente externo que, aproveitando vulnerabilidades, pode quebrar a confidencialidade, a integridade ou a disponibilidade |
+| **Ataque** | evento decorrente da exploração de uma vulnerabilidade por uma ameaça, para obter, alterar, destruir ou revelar informações sem autorização |
+| **Evento** | ocorrência identificada que indica possível violação da política de segurança, falha de controles ou situação desconhecida relevante |
+| **Incidente** | fato decorrente de um ataque bem-sucedido, com consequências negativas |
+| **Impacto** | abrangência dos danos causados por um incidente sobre processos de negócio |
+| **Risco** | probabilidade potencial de concretização de um evento que possa causar danos a ativos |
+
+⚠️ Ameaça é **dano potencial** (ocorrendo o incidente, pode haver dano ou não); risco trata da **concretização** de ameaças. *(p. 9-10)*
+
+⚠️ Na SEFAZ-RS (FUNDATEC 2014, Técnico Tributário), "a possibilidade de uma ameaça explorar vulnerabilidades de um ativo, prejudicando a organização" era **risco**, contra os distratores impacto, incidente, evento e criticidade. *(p. 110)*
+
+> [!tip]- Lupa: ameaça × vulnerabilidade × risco × incidente
+> **A ideia:** a vulnerabilidade é a porta mal trancada; a ameaça é quem pode entrar por ela; o risco é a chance de isso acontecer e causar dano; o ataque é a tentativa; o incidente é o ataque que deu certo; o impacto é o tamanho do estrago.
+> **Passo a passo:** pelo exemplo do PDF (p. 10): o carro novo é o ativo; estacionar longe sem alarme é a vulnerabilidade; os assaltantes da região são os agentes; a chance de furto é a ameaça; o assalto anunciado é o ataque; ficar sem o carro é o impacto.
+> **Erro clássico:** chamar de "impacto" ou de "incidente" a **possibilidade** de a ameaça explorar a vulnerabilidade. Possibilidade é risco (FUNDATEC, SEFAZ-RS 2014).
 
 ##### Princípios Básicos (Pilares da Segurança da Informação)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
@@ -120,6 +151,15 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 > **Trecho usado:** "Responsabilização (Accountability): Garante que as ações de uma entidade possam ser rastreadas unicamente até essa entidade. Permite auditoria e identificação de responsáveis."
 > **Como cobrou:** troca de termo — o item 2 (V) chama de rastreabilidade o que a nota chama de Responsabilização: "A rastreabilidade permite reconstituir a sequência de eventos e identificar os responsáveis pelas ações realizadas sobre a informação". Gab. B: V, V, F, F. A nota traz o nome Responsabilização, mas não o termo "rastreabilidade".
 > **Lastro:** PDF p. 11 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q26]]
+
+**Complementos** *(Estratégia, Segurança da Informação, p. 11, 15-17)*
+
+- **Confidencialidade ≠ confiabilidade**: confiabilidade é a resistência do sistema a falhas e a capacidade de funcionar corretamente ao longo do tempo. A confidencialidade vale em toda a jornada da informação, inclusive no descarte seguro. *(p. 11)*
+- **Confidencialidade e integridade são independentes**: o carteiro que lê a carta contra a luz quebra a confidencialidade, mas não a integridade. *(p. 12)*
+- **Hexagrama Parkeriano** (Donn B. Parker): além de C, I, D e autenticidade, inclui **posse ou controle** (quem detém a informação; ex.: celular roubado com dados intactos) e **utilidade** (a informação precisa ser útil, em formato legível). *(p. 15)*
+- **Dois tipos de autenticação**: de **origem dos dados** (pode ocorrer sem conexão) e de **entidade par** (com conexão, garante a identidade das entidades conectadas). *(p. 17)*
+
+⚠️ Na FCC TRF-4 2014, a garantia de que os remetentes ou autores identificados numa comunicação são exatamente os mencionados era **autenticidade**. Na FCC TCE-RS 2014, criptografar para proteger contra acesso não autorizado garante **confidencialidade**, não confiabilidade nem irretratabilidade. *(p. 11-12, 17)*
 
 #### 2. Principais Temas Cobrados em Concursos
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -228,6 +268,40 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 *(Guruja, aba Bizu — Segurança da Informação)*
 
 
+**Identificação × autenticação × autorização** *(Estratégia, Segurança da Informação, p. 63-65, 90)*
+
+| Aspecto | Identificação | Autenticação | Autorização |
+| --- | --- | --- | --- |
+| Pergunta | "Quem é você?" | "Prove que é você." | "O que você pode fazer?" |
+| Exemplo | usuário, matrícula, e-mail | senha, biometria, 2FA | permissão para alterar configurações ou acessar arquivos |
+| Momento | primeira etapa | segunda etapa, logo após a identificação | depois da autenticação bem-sucedida |
+| Fator de segurança | baixo (só declara a identidade) | médio | alto (limita ações mesmo após autenticar) |
+
+⚠️ Na FCC MP-MA 2013, autorização é "determinar as ações que a entidade pode executar". Os distratores davam à autorização definições de confidencialidade, integridade, irretratabilidade e disponibilidade. *(p. 65)*
+
+**Biometria: taxas de erro** *(p. 93)*: **FPIR** (*false positive identification rate*) mede quantas vezes o sistema identifica um impostor como usuário legítimo; **FNIR** (*false negative identification rate*) mede quantas vezes deixa de identificar corretamente um usuário legítimo.
+
+> [!tip]- Lupa: identificação × autenticação × autorização
+> **A ideia:** são três portas em sequência: dizer quem é, provar que é, e só então saber até onde pode ir.
+> **Passo a passo:** digitar o CPF no site do banco é identificação; digitar a senha ou o código do celular é autenticação; poder consultar o saldo, mas não aprovar empréstimo, é autorização. Exemplo ilustrativo (sem lastro).
+> **Erro clássico:** tratar autorização como sinônimo de autenticação, ou dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
+
+##### Classificação de Dados
+- [ ] status [dom:: 2] [peso:: 3]
+
+A **classificação de dados** identifica, categoriza e rotula informações conforme a sensibilidade, a criticidade e o impacto para a organização, para aplicar controles proporcionais ao risco. Considera critérios de confidencialidade, integridade e disponibilidade e tem dimensão normativa (LGPD, ISO/IEC 27001). *(Estratégia, Segurança da Informação, p. 65-66)*
+
+| Nível | O que é | Exemplos | Controles típicos |
+| --- | --- | --- | --- |
+| **Público** | destinado à divulgação externa; acesso irrestrito não causa prejuízo | conteúdo institucional, comunicados oficiais | acesso livre, integridade básica, controle de versão, backup simples |
+| **Interno** | uso exclusivo da organização; vazamento causa impacto operacional moderado | procedimentos internos, organogramas, manuais | controle de acesso interno, autenticação, política de uso aceitável |
+| **Confidencial** | sensível; divulgação causa prejuízo financeiro, legal ou de imagem | dados pessoais, contratos, relatórios financeiros | acesso restrito, criptografia, logs, monitoramento, classificação explícita |
+| **Restrito** | altamente sensível; acesso indevido causa dano grave ou irreversível | segredos industriais, chaves criptográficas, dados estratégicos | acesso mínimo necessário, criptografia forte, segregação, auditoria contínua |
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.|CD: Governança de Dados]]: a classificação é instrumento de governança da informação, com os papéis de dono e de custodiante.
+> - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]: o "proprietário do ativo" define a classificação e a criticidade dos ativos.
+
 #### 4. Estratégias de Resolução de Questões
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
@@ -279,7 +353,7 @@ Fazer _backups_ regularmente também é essencial para proteger os seus dados po
 
 
 ### Certificação digital e assinatura eletrônica
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
 
 **Criptografia Simétrica, Assimétrica e Híbrida**
 
@@ -348,6 +422,159 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > AC → emite | AR → identifica e encaminha
 
 *(Guruja, aba Bizu — Segurança da Informação, bloco C)*
+
+#### Criptografia: algoritmos, garantias e sentido das chaves
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Garantias por tipo de algoritmo** *(Estratégia, Segurança da Informação, p. 29, 32, 92)*
+
+- A criptografia, **por si só**, garante apenas <mark>confidencialidade</mark>.
+- Algoritmos **simétricos** podem garantir confidencialidade, integridade e autenticidade, mas <mark>não o não repúdio</mark>: como as duas partes conhecem a chave, uma sempre pode atribuir o envio à outra.
+- Algoritmos **assimétricos** podem garantir confidencialidade, integridade, autenticidade **e não repúdio** (nem todos ao mesmo tempo). Quem garante não repúdio garante autenticidade, mas não o contrário.
+
+**Sentido das chaves na criptografia assimétrica** *(p. 30-32, 83)*
+
+| Objetivo | Emissor cifra com | Receptor decifra com |
+| --- | --- | --- |
+| **Confidencialidade** | chave <mark>pública do receptor</mark> | a própria chave privada (só ele consegue) |
+| **Autenticidade** | a própria chave <mark>privada</mark> | a chave pública do emissor (qualquer um consegue, logo não há sigilo) |
+
+**Comparação** *(p. 33-34, 83)*
+
+| | Simétrica | Assimétrica | Híbrida |
+| --- | --- | --- | --- |
+| Chaves | uma só, para cifrar e decifrar | par pública + privada | assimétrica para trocar a **chave de sessão** simétrica; o resto da comunicação é simétrico |
+| Vantagem | mais rápida, menor custo computacional, chaves menores | compartilhamento seguro da chave pública | desempenho da simétrica com a segurança da assimétrica |
+| Desvantagem | distribuição insegura da chave; difícil com muitos usuários | mais lenta (até cem vezes) e exige chaves maiores | implementação mais complexa |
+| Chaves num grupo de n pessoas | **n(n−1)/2** | **2n** | — |
+| Usos | arquivos, backups, VPNs | certificados digitais, assinatura | SSL/TLS, e-mail seguro (PGP), transações online |
+
+⚠️ Na FCC TJ-PA 2009, o SSL usa sistemas **simétricos de chaves de sessão**. Na FCC SEAD-PB 2006 (Auditor Fiscal), a simétrica usa uma só chave para encriptar e decodificar. Na FCC TRT-19 2011, a regra fundamental é presumir que o criptoanalista conhece os métodos de criptografia (é o princípio de Kerckhoff, acima). *(p. 29, 34, 36)*
+
+**Algoritmos** *(p. 37-38, 84-85)*
+
+| Algoritmo | Tipo | Chave | Observação |
+| --- | --- | --- | --- |
+| **DES** | simétrico | 56 bits | década de 1970; fraco pelos padrões atuais |
+| **3DES** | simétrico | 112 ou 168 bits | aplica o DES três vezes; legado |
+| **AES** | simétrico | 128, 192 ou 256 bits | <mark>substituiu o DES como padrão em 2001</mark>; forte e rápido |
+| **IDEA** | simétrico | 128 bits | década de 1990; alternativa ao DES, legado |
+| **RC4** | simétrico | 40 a 2048 bits | redes sem fio e SSL/TLS; legado |
+| **Blowfish** | simétrico | 32 a 448 bits | rápido; legado |
+| **RSA** | assimétrico | 2048 a 4096 bits (tabela) | criptografia e assinatura digital; dos mais usados |
+| **Diffie-Hellman** | assimétrico | variável | <mark>troca de chaves</mark> em canal inseguro |
+
+> [!tip]- Lupa: qual chave usar?
+> **A ideia:** quem quer **sigilo** tranca com o cadeado do destinatário; quem quer **provar autoria** tranca com a própria chave.
+> **Passo a passo:** (1) "só o destinatário pode ler": cifre com a chave **pública do destinatário**, e ele abre com a privada dele. (2) "o destinatário tem de ter certeza de que fui eu": cifre com a sua **privada**, e qualquer um abre com a sua pública; não há sigilo, há autenticidade (e não repúdio). (3) Troca de chave em canal inseguro: Diffie-Hellman, ou a criptografia híbrida, que usa a assimétrica só para a chave de sessão.
+> **Erro clássico:** dizer que a criptografia simétrica garante não repúdio, que usa par de chaves, ou que a assinatura (cifrar com a própria privada) dá confidencialidade. Os dois últimos caíram nos treinos de 14/10 do caderno de erros.
+
+> [!info]- Ponte
+> - [[ERRO TECNOLOGIA DA INFORMAÇÃO#14/10]]: os três itens de 14/10 (simétrica com a mesma chave; simétrica × assimétrica × híbrida; assinatura sem confidencialidade) são resolvidos por este quadro.
+> - [[P2 - Tecnologia da Informação#Outros Atributos Essenciais]]: autenticidade e não repúdio, as garantias que separam a simétrica da assimétrica.
+
+#### Hash, certificado digital e ICP-Brasil: complementos
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Hash** *(Estratégia, Segurança da Informação, p. 59-62)*
+
+| Algoritmo | Saída | Situação |
+| --- | --- | --- |
+| **MD5** (1991) | 128 bits (16 bytes) | colisões descobertas; não recomendado para certificação, autenticação e senhas; ainda usado em checagens sem exigência de segurança |
+| **SHA-1** (NSA, 1995) | 160 bits (20 bytes) | o Google produziu a <mark>primeira colisão real em 2017</mark>; obsoleto |
+| **SHA-256** (família SHA-2) | 256 bits (32 bytes) | sem colisão prática conhecida; usado em blockchain, SSL/TLS, assinaturas e senhas (com *salting* e *stretching*) |
+
+Propriedades de uma boa função hash: unidirecional, determinística e resistente a colisões. Na **computação forense**, o hash garante a **cadeia de custódia**: calcula-se o hash do dispositivo original, faz-se a imagem forense (cópia bit a bit) e confere-se o hash da imagem; os dois devem ser idênticos (FEPESE, SEFAZ-SC 2010). *(p. 60-62)*
+
+**Certificado digital: complementos** *(p. 67-81, 91-92)*
+
+- Contém nome, registro civil e **chave pública do titular**, validade, versão, número de série, nome e assinatura da AC e algoritmo. <mark>Não contém a chave pública da AC emissora</mark> nem a chave privada de ninguém (FAURGS, TJ-RS 2013). *(p. 68, 72)*
+- A **chave privada** fica no computador do usuário (menos seguro), num token USB ou num smartcard; o token guarda o certificado e a chave privada, protegidos por senha. Ninguém decora a chave privada, só a senha do dispositivo. *(p. 71-72)*
+- No **HTTPS**, o certificado garante a autenticidade do **servidor**, não do cliente. *(p. 68)*
+- **LCR** (Lista de Certificados Revogados): publicada periodicamente pela AC, com o número de série e a data de revogação dos certificados que deixaram de ser confiáveis. **EV-SSL**: certificado X.509 com exigências extras de validação. *(p. 69-70)*
+- **AC-Raiz**: primeira autoridade da cadeia; executa as políticas do Comitê Gestor da ICP-Brasil; emite, expede, distribui, revoga e gerencia os certificados das ACs **de nível imediatamente subsequente**; emite a LCR; fiscaliza e audita ACs, ARs e prestadores. <mark>No Brasil, a AC-Raiz é o ITI</mark> (Consulplan, TRF-2 2016). O certificado da AC-Raiz é **autoassinado**. *(p. 74, 76, 79-80)*
+- **AC**: emite, distribui, renova, revoga e gerencia certificados; verifica se o titular possui a chave privada correspondente; segue a Declaração de Práticas de Certificação (DPC). **AR**: interface entre usuário e AC; recebe, valida e encaminha pedidos e identifica presencialmente; <mark>não emite certificado</mark>. *(p. 74-75)*
+- **Web of Trust**: confiança transitiva e descentralizada (se A confia em B e B confia em C, A confia em C); qualquer entidade pode assinar e atestar certificados de outras. *(p. 77-78)*
+
+| Tipo | Geração do par | Chave | Armazenamento | Validade máxima |
+| --- | --- | --- | --- | --- |
+| A1/S1 | software | RSA 1024 ou 2048 | disco rígido ou pendrive | <mark>1 ano</mark> |
+| A2/S2 | software | RSA 1024 ou 2048 | smartcard ou token USB | 2 anos |
+| A3/S3 | hardware | RSA 1024 ou 2048 | smartcard ou token USB | 5 anos |
+| A4/S4 | hardware | RSA 2048 ou 4096 | smartcard ou token USB | 6 anos |
+
+Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs e documentos, com verificação de integridade. Série **S** (sigilo): codificação de documentos, bases de dados e mensagens sigilosas. Cobrado pela FCC na SEFAZ-PE 2014 (Auditor Fiscal do Tesouro Estadual): as séries I e II eram **A e S**. *(p. 80-81)*
+
+| Aspecto | Assinatura digital | Certificado digital |
+| --- | --- | --- |
+| O que é | método matemático de autenticação que garante integridade e autenticidade | documento eletrônico assinado digitalmente que vincula uma chave pública a uma entidade |
+| Objetivo | validar a autoria e garantir que o documento não mudou | identificar e autenticar um usuário ou entidade |
+| Dependência | precisa de certificado digital para ser gerada | emitido por uma AC |
+
+*(p. 71, 92)*
+
+> [!tip]- Lupa: quem emite o quê na ICP-Brasil
+> **A ideia:** a cadeia é hierárquica. Cada nível assina o certificado do nível de baixo, e a raiz assina o próprio.
+> **Passo a passo:** ITI (AC-Raiz) → certifica as ACs de primeiro nível → as ACs certificam pessoas, empresas e equipamentos. A AR só atende o usuário: confere documentos, valida o pedido e o encaminha à AC.
+> **Erro clássico:** dizer que a AC-Raiz emite certificado para o usuário final ou que a AR emite certificado (Consulplan, TRF-2 2016, p. 79-80), além da pegadinha já registrada acima, de pôr a AR no topo.
+
+### Gestão de Continuidade de Negócio (PCN)
+- [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia, "TI para SEFAZ-RS", aula 2 (Plano de Continuidade de Negócio e Contingência), atualizada em 22/10/2026.*
+
+O tema gira em torno de dois princípios: **manter a disponibilidade** e **não perder a informação**. O **PCN** é o desenvolvimento **preventivo** de estratégias e planos de ação para que os serviços essenciais sejam identificados e preservados após um desastre, até o retorno à situação normal. *(Estratégia, PCN, p. 3-4)*
+
+- A forma mais básica de evitar perda é **duplicar** a informação: em discos diferentes, em servidores diferentes, em datacenters diferentes e distantes entre si, para suportar catástrofes regionais. *(p. 4-5)*
+- **Hot site**: os dois datacenters funcionam ativamente e compartilham recursos; se um falha, não há prejuízo de dados nem de disponibilidade.
+- **Cold site**: ambiente preparado, mas inativo; em caso de falha há um <mark>pequeno intervalo de indisponibilidade</mark>, o tempo de "ligar" o novo datacenter.
+- ⚠️ O uso de ambientes temporários alternativos **não é obrigatório**: depende da criticidade e do custo. O CESPE (TJDFT 2015) trocou "pode" por "deve", e o item estava errado. *(p. 4, 19)*
+- Os planos precisam ser **testados periodicamente** (ex.: subir o cold site de vez em quando). Uma auditoria do PCN verifica se ele é exequível e se o pessoal está treinado (CESPE, EBSERH 2018). *(p. 5, 17)*
+- ⚠️ Manter os recursos em duplicidade **não é condição necessária**: há técnicas por paridade (RAID 5 e 6), e a criticidade decide (CESPE, EBSERH 2018). *(p. 17)*
+
+**Os quatro subplanos do PCN** *(p. 5)*
+
+| Subplano | Função |
+| --- | --- |
+| **Plano de Contingência (emergência)** | usado em <mark>último caso</mark>, quando todas as prevenções falharam; define as necessidades e ações mais imediatas |
+| **Plano de Administração de Crises** | define <mark>funções e responsabilidades</mark> das equipes envolvidas no acionamento da contingência, antes, durante e depois da ocorrência |
+| **Plano de Recuperação de Desastres** | planeja a volta da empresa aos <mark>níveis originais de operação</mark>, depois de controlada a contingência e passada a crise |
+| **Plano de Continuidade Operacional** | restabelece o funcionamento dos <mark>principais ativos</mark> que suportam as operações, reduzindo o tempo de queda; exemplo: queda da conexão com a internet |
+
+O plano de ações do PCN deve prever, entre outros: como o PCN é ativado; quem o ativa e por qual procedimento; quem é consultado antes e informado depois; quem vai para onde e quando; quais serviços ficam disponíveis, onde e quando; e como a informação será comunicada. *(p. 5-6)*
+
+> [!tip]- Lupa: os quatro subplanos
+> **A ideia:** cada subplano cuida de um momento diferente da crise.
+> **Passo a passo:** "quem faz o quê na crise": Administração de Crises. "Deu tudo errado, ação imediata": Contingência. "Voltar a operar os ativos principais o quanto antes" (o exemplo é a internet que caiu): Continuidade Operacional. "Passada a crise, voltar ao nível original de operação": Recuperação de Desastres.
+> **Erro clássico:** a FCC (DPE-AM 2017) descreveu os quatro planos e embaralhou os nomes nas alternativas; a única correta associava o "retome seus níveis originais de operação" à Recuperação de Desastres. Também é errado tratar o PCN como sinônimo do Plano de Recuperação de Desastres, que é subplano dele (FCC, DPE-RS 2017). *(p. 24-26)*
+
+**NBR 15999: Gestão de Continuidade de Negócio (GCN)** *(p. 6-16)*
+
+As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a **gestão do programa de GCN** no centro, quatro etapas ao redor e, na camada externa, a **inclusão da GCN na cultura da organização**:
+
+1. **Entendimento da organização** (requisitos de continuidade): análise de impacto nos negócios (AIN); identificação das **atividades críticas**, cuja perda teria o maior impacto no menor tempo; requisitos de recursos; avaliação de ameaças às atividades críticas; escolhas de mitigação (reduzir a chance e o período de interrupção, limitar o impacto); aprovação pela alta direção. *(p. 8-10)*
+2. **Determinação das estratégias de GCN**: dependem do período máximo de interrupção tolerável, dos custos e das consequências de não agir. Cobrem os recursos <mark>pessoas, instalações, tecnologia, informação, suprimentos e partes interessadas</mark>. *(p. 10-11)*
+3. **Desenvolvimento e implementação da resposta**: estrutura simples para confirmar a natureza e a extensão do incidente, tomar e manter o controle e comunicar-se com as partes interessadas; é aqui que o PCN é criado. O PCN pode ser executado <mark>integral ou parcialmente</mark>, em qualquer etapa da resposta. *(p. 11-14)*
+4. **Exercício, teste, manutenção e análise crítica**: testes realistas, planejados e acordados, que minimizem o risco de interrupção. *(p. 15)*
+
+- **Gestão do programa**: participação da alta direção; designação de responsabilidades (governança); <mark>criação e manutenção da documentação</mark> (política, escopo, AIN, avaliação de riscos, estratégias, programas de conscientização e de treinamento, planos de incidentes, de continuidade e de recuperação, agenda de testes, contratos e acordos de nível de serviço). *(p. 7-8)*
+- **Cultura**: **conscientização** (consulta à equipe, discussão em informativos e reuniões, intranet, aprendizado com incidentes, testes e visitas a locais alternativos) e **treinamento**. *(p. 15-16)*
+
+⚠️ Como as bancas cobram:
+- A documentação de continuidade pertence à **gestão do programa** (CESPE, TRE-BA 2017).
+- Discutir a GCN em informativos e comunicados diários é **conscientização** (CESPE, TRE-BA 2017).
+- Os recursos da estratégia incluem **instalações e informações** (FCC, Pref. Teresina 2016).
+- O PCN pode ser testado na totalidade, parcialmente ou por **simulações**, e os testes são periódicos, não únicos (FCC, TRT-14 2015).
+- Regras de confidencialidade, integridade e disponibilidade são da ISO 27001/27002, não do PCN (FCC, TRT-24 2016).
+- Quantificar e priorizar riscos é gestão de riscos (ISO 27005), embora a GCN faça a identificação e a avaliação das ameaças às atividades críticas (CESPE, TJDFT 2015).
+
+*(p. 17-29)*
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#BACKUP]]: backup completo, incremental e diferencial é a primeira linha para não perder a informação.
+> - [[P2 - Tecnologia da Informação#Princípios Básicos (Pilares da Segurança da Informação)]]: o PCN serve à disponibilidade.
+> - [[P2 - Tecnologia da Informação#- ISO/IEC 27002 — Controles de Segurança da Informação]]: as regras de C, I e D ficam na família 27000, não no PCN.
+> - [[P2 - Tecnologia da Informação#ITIL 4]] e [[P2 - Tecnologia da Informação#COBIT 2019]]: a continuidade reaparece como prática de gerenciamento de continuidade de serviço (ITIL) e como objetivo DSS04, continuidade gerenciada (COBIT).
 
 ### Banco de dados e noções de SQL
 - [ ] status [dom:: 2.5] [peso:: 3]
@@ -505,7 +732,7 @@ Responsabilidades de alguns papéis
 
 
 ##### 4. Desenho de Processos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Desenho de processos** é a definição formal de objetivos e entregáveis e a organização das atividades e regras necessárias para produzir um resultado desejado. Inclui ordenar as atividades num fluxo e associar competências, equipamentos e suporte. Representa o estado futuro, o **TO-BE** ("como será"). *(Estratégia, BPM, p. 61-63, 93)*
 
@@ -524,7 +751,7 @@ Responsabilidades de alguns papéis
 **Simulação de processos** (incidência média) é um teste de hipótese ou prova de conceito sobre a dinâmica do processo. Exige dados para simular o processo matematicamente sob vários cenários e ferramentas que permitam criar cenários dinamicamente, definindo recursos, tempo e custo estimados, distribuição de ocorrências e prioridade de processamento (CESPE, MEC 2011). *(p. 66)*
 
 ##### 5. Gerenciamento de Desempenho de Processos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O **desempenho de um processo** é o seu rendimento em termos de tempo, custo, capacidade e qualidade. O gerenciamento ocorre no nível do fluxo de processo (interfuncional) e no do fluxo de trabalho (intrafuncional). *(Estratégia, BPM, p. 69-70, 95)*
 
@@ -558,7 +785,7 @@ O CBOK lista **doze características** dos indicadores de desempenho de processo
 
 
 ##### 6. Transformação de Processos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 A transformação de processos vai da melhoria contínua ao redesenho, à reengenharia e à mudança de paradigma. Automatizar processos desorganizados pode ter consequências desastrosas, e <mark>o fim de uma transformação radical dá início a um ciclo de melhoria contínua</mark>. *(Estratégia, BPM, p. 73-81, 96)*
 
@@ -583,7 +810,7 @@ Abordagens de melhoria *(p. 75-77)*:
 > **Erro clássico:** ligar a reengenharia à melhoria contínua ou à inclusão gradual de controles (CESPE, TRE-ES 2010, p. 79-80).
 
 ##### 7. Organização e Tecnologias de BPM
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Organização do gerenciamento de processos** (incidência baixíssima) *(Estratégia, BPM, p. 81-83, 97)*
 
@@ -695,7 +922,7 @@ De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos difere
 
 
 ##### 2. Elementos do BPMN: eventos, atividades e gateways
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Os elementos do BPMN se dividem em **cinco categorias** *(Estratégia, BPMN, p. 15-16, 37-46)*:
 
@@ -763,7 +990,7 @@ O **subprocesso** abstrai um conjunto lógico de atividades com propósito espec
 > - [[P2 - Tecnologia da Informação#2. Modelagem de processos de negócio]]: o BPMN é uma das notações do BPM CBOK; as outras estão no quadro de notações.
 
 ##### 3. Conexões, Partições e Artefatos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Objetos de conexão** *(Estratégia, BPMN, p. 37-42)*
 
@@ -801,7 +1028,7 @@ O **subprocesso** abstrai um conjunto lógico de atividades com propósito espec
 > **Erro clássico:** a FCC (ALE-SP 2010) descreveu "seta inteira com ponta preenchida" e "seta tracejada com ponta vazada e círculo na cauda" para que se respondesse fluxo de sequência e fluxo de mensagem. O CESPE (STJ 2018) mostrou um fluxo de mensagem e o chamou de fluxo de sequência. *(p. 41)*
 
 ### Conceitos de Governança de TI
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 
 Os seguintes atores são comumente mencionados em frameworks de governança de TI e segurança da informação, como o COBIT ou a ISO/IEC 27001:
@@ -821,7 +1048,7 @@ Os seguintes atores são comumente mencionados em frameworks de governança de T
 |**Dono do Processo**|Responsável por garantir que os processos sob sua responsabilidade estejam alinhados com as políticas de segurança, incluindo o acesso lógico.|
 
 #### - ISO/IEC 27002 — Controles de Segurança da Informação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 -- Na verdade, são 4 tipos de controles apontados na Norma ISO 27002/2022. **São eles: 1. Controles Organizacionais, 2. Controles de Pessoal, 3. Controles Físicos e 4. Controles Tecnológicos. Vejamos abaixo uma descrição sobre isso:**
 > Os controles da ISO 27002 são referenciados no Anexo da ISO 27001, para apoio à implementação de um Sistema de Gestão de Segurança da Informação (SGSI).
@@ -857,4 +1084,473 @@ Responder
     Relaciona-se a falhas nos mecanismos de autenticação.
 
 #### - Open Worldwide Application Security Project — OWASP
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
+
+### Gestão de Projetos (PMBOK 7)
+- [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia, "TI para SEFAZ-RS", aula 12 (PMBOK 7), atualizada em 22/10/2026. Os nomes de princípios e domínios são do Guia PMBOK 7ª ed. (PMI, 2021).*
+
+#### O que mudou no PMBOK 7
+- [ ] status [dom:: 2] [peso:: 3]
+
+| Mudança | Descrição |
+| --- | --- |
+| **Padrão baseado em princípios** | os padrões baseados em processos são prescritivos; a 7ª edição passa a se basear em <mark>princípios</mark>, com foco nos resultados pretendidos e menos nos entregáveis, e se adapta a abordagens preditivas, adaptativas e híbridas |
+| **Visão sistêmica** | projetos existem para agregar valor à organização e às partes interessadas, não só para gerar entregas; as <mark>áreas de conhecimento da edição anterior foram reorganizadas em oito domínios de desempenho</mark> |
+| **Tailoring** | ganha capítulo próprio (antes eram considerações dentro de cada área) |
+| **Modelos, métodos e artefatos** | agrupamento de alto nível, sem prescrever quando, como ou quais ferramentas usar |
+| **PMIstandards+** | plataforma digital que complementa a versão impressa |
+
+*(p. 4-10, 151-153)*
+
+**Conceitos-chave** *(p. 155-156)*
+
+| Termo | Definição |
+| --- | --- |
+| **Projeto** | esforço <mark>temporário</mark> empreendido para criar um produto, serviço ou resultado <mark>único</mark>; tem início e fim |
+| **Programa** | grupo de projetos, subprogramas e atividades gerenciados de forma coordenada para obter benefícios que não viriam se fossem gerenciados individualmente |
+| **Portfólio** | projetos, programas, subportfólios e operações gerenciados em grupo para alcançar objetivos estratégicos |
+| **Resultado** | consequência final de um processo ou projeto; foca nos benefícios e no valor |
+| **Sistema de entrega de valor** | atividades estratégicas para construir, sustentar ou promover a organização; portfólios, programas, projetos, produtos e operações podem fazer parte dele |
+| **Valor** | benefício, importância ou utilidade de algo |
+
+Projetos produzem valor ao criar um novo produto, serviço ou resultado; ao gerar contribuições sociais ou ambientais positivas; ao aprimorar eficiência, produtividade, eficácia ou capacidade de resposta; e ao viabilizar a transição para o estado futuro desejado. *(p. 12, 156)*
+
+**Funções associadas a projetos**: supervisão e coordenação; objetivos e feedback claros (cliente ≠ usuário final); facilitação e apoio; realização do trabalho; aplicação de especialização; orientação e insight comerciais; recursos e orientações (ex.: patrocinador); manutenção da governança. *(p. 19-23, 157-159)*
+
+**Ambiente do projeto**: fatores **internos** (ativos de processo, documentação de governança, ativos de dados e de conhecimento, cultura, infraestrutura, capacidade dos funcionários) e **externos** (mercado, influências sociais e culturais, ambiente regulatório, bancos de dados comerciais, pesquisa acadêmica, padrões do setor, considerações financeiras, ambiente físico). *(p. 24-25, 160)*
+
+#### Valores e os 12 princípios
+- [ ] status [dom:: 2] [peso:: 3]
+
+Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsabilidade, respeito e honestidade</mark> (mnemônico do PDF: ERRHO). *(p. 31, 162)*
+
+| # | Princípio | Palavra-chave |
+| --- | --- | --- |
+| 1 | Seja um administrador diligente, respeitoso e atencioso | administração (integridade, cuidado, confiabilidade, conformidade) |
+| 2 | Crie um ambiente colaborativo para a equipe do projeto | equipe |
+| 3 | Envolva-se de fato com as partes interessadas | partes interessadas |
+| 4 | Concentre-se no valor | valor (necessidade, justificativa e estratégia do negócio) |
+| 5 | Reconheça, avalie e reaja às interações do sistema | pensamento sistêmico |
+| 6 | Demonstre comportamentos de liderança | liderança |
+| 7 | Faça a adaptação de acordo com o contexto | tailoring |
+| 8 | Crie qualidade nos processos e nas entregas | qualidade |
+| 9 | Navegue pela complexidade | complexidade |
+| 10 | Otimize as respostas aos riscos | risco |
+| 11 | Adote a capacidade de adaptação e resiliência | adaptabilidade e resiliência |
+| 12 | Aceite a mudança para alcançar o futuro estado previsto | mudança |
+
+*(p. 34, 163)*
+
+- **Qualidade** (princípio 8) se mede por: desempenho, conformidade, satisfação, uniformidade, eficiência e sustentabilidade. *(p. 171)*
+- **Fontes de complexidade** (princípio 9): comportamento humano, comportamento do sistema, incerteza e ambiguidade, inovação tecnológica. *(p. 172-173)*
+
+> [!tip]- Lupa: princípio × domínio
+> **A ideia:** princípio diz **como se comportar** (é uma frase de conduta, no imperativo); domínio diz **onde se concentra o trabalho** (é uma área de foco, um substantivo).
+> **Passo a passo:** se o item vier no imperativo ("navegue", "otimize", "aceite", "faça a adaptação"), é princípio. Se vier como área ("Partes Interessadas", "Planejamento", "Incerteza"), é domínio. Partes interessadas, equipe e valor aparecem nos dois lados: confira a forma da frase.
+> **Erro clássico:** tratar os domínios como as antigas áreas de conhecimento. O FCC CGM-SP 2025 cobrou que os domínios **substituem** as dez áreas e são oito, entre eles a incerteza; o FCC TRT-7 2024, que se relacionam de forma diferente em cada projeto, mas estão presentes em todos. *(p. 186, 196)*
+
+#### Os 8 domínios de desempenho
+- [ ] status [dom:: 2] [peso:: 3]
+
+Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas para a entrega eficaz dos resultados do projeto</mark>. Os oito domínios são interativos, inter-relacionados e interdependentes, executados simultaneamente do início ao encerramento. Mnemônico do PDF: "A **PEPA** trabalhou, mas **ENTREGOU** uma **MEDIDA INCERTA**" (Partes interessadas, Equipe, Planejamento, Abordagem de desenvolvimento e ciclo de vida, Trabalho do projeto, Entrega, Medição, Incerteza). *(p. 82-83, 93, 175)*
+
+| Domínio | Do que trata | Destaques |
+| --- | --- | --- |
+| **Partes interessadas** | relação de trabalho produtiva e acordo com os objetivos | parte interessada afeta, é afetada ou se sente afetada; <mark>não se trata de amizade</mark>; as partes interessadas mudam durante o projeto *(p. 84-85, 94)* |
+| **Equipe** | cultura e ambiente para uma equipe de alto desempenho | propriedade compartilhada; liderança centralizada (gerente) × distribuída (equipes auto-organizadas, com facilitador) *(p. 86-90)* |
+| **Abordagem de desenvolvimento e ciclo de vida** | abordagem, cadência e fases | preditiva (escopo, prazo e custo definidos no início; cascata), adaptativa (requisitos incertos e voláteis; iterativa e incremental), híbrida; cadência: entrega única, múltiplas, periódicas, contínua *(p. 90-100)* |
+| **Planejamento** | organização e coordenação iniciais e contínuas | estimativas; cronograma preditivo × adaptativo; orçamento com reservas; comunicação, recursos físicos, aquisições e mudanças *(p. 101-109)* |
+| **Trabalho do projeto** | processos, recursos físicos, aquisições e aprendizado | lean, retrospectivas e lições aprendidas; balanceamento de restrições; licitação, reunião com licitantes; conhecimento explícito × tácito *(p. 109-115)* |
+| **Entrega** | escopo e qualidade esperados | requisito, EAP, definição de pronto (DoD), custo da qualidade *(p. 115-121)* |
+| **Medição** | avaliar o desempenho e agir para mantê-lo | métrica, linha de base, painel de controle (dashboard); KPIs *leading* e *lagging*; o valor está nas conversas sobre os dados *(p. 121-124)* |
+| **Incerteza** | riscos e incertezas | volatilidade, incerteza, complexidade, ambiguidade; risco pode ser positivo (oportunidade) ou negativo (ameaça); <mark>incerteza não é sempre negativa</mark> *(p. 124-128)* |
+
+**Planejamento: estimativas e cronograma** *(p. 102-108)*
+
+| Conceito | Definição |
+| --- | --- |
+| **Intervalo** | amplo no início (o PDF mostra -25% a +75%) e menor no fim (-5% a +10%) |
+| **Exatidão** | assertividade da estimativa; quanto menor a exatidão, maior o intervalo |
+| **Precisão** | grau de detalhe da estimativa: "dois dias" é mais preciso que "em algum momento desta semana" |
+| **Confiança** | cresce com a experiência em projetos semelhantes |
+| Determinística × probabilística | um único valor × série de valores com probabilidades |
+| Absoluta × relativa | números reais (120 horas) × comparação com outras estimativas |
+| Baseada em fluxo | tempo de ciclo e produtividade |
+| **Compressão** (*crashing*) | reduz a duração ao menor custo incremental **adicionando recursos** |
+| **Paralelismo** (*fast tracking*) | atividades normalmente sequenciais passam a correr em paralelo |
+| Reserva de contingência × de gerenciamento | resposta a riscos identificados × atividades inesperadas dentro do escopo |
+
+**Entrega: custo da qualidade (CDQ)** *(p. 118-121)*
+
+| Categoria | Natureza | Exemplos |
+| --- | --- | --- |
+| **Prevenção** | custo da <mark>conformidade</mark>; evita defeitos | requisitos, planejamento e garantia da qualidade, treinamento |
+| **Avaliação** | custo da <mark>conformidade</mark>; mede e monitora | verificação, auditorias da qualidade, avaliação de fornecedores |
+| **Falha interna** | custo da <mark>não conformidade</mark>; antes de o cliente receber | desperdício, sucata, retrabalho, análise de falhas |
+| **Falha externa** | custo da <mark>não conformidade</mark>; depois da entrega | devoluções, prejuízo à reputação |
+
+⚠️ Como a FCC cobrou (CGM-SP 2025): trocou falha interna com falha externa e pôs prevenção no custo da não conformidade; o gabarito foi a avaliação (medir e monitorar a conformidade). *(p. 120-121)*
+
+> [!tip]- Lupa: exatidão × precisão; compressão × paralelismo
+> **A ideia:** exatidão é acertar o alvo; precisão é o tamanho do detalhe. Compressão compra tempo com dinheiro; paralelismo compra tempo com risco.
+> **Passo a passo:** "o projeto custará entre 80 e 120 mil" é pouco preciso; se o custo final for 100 mil, foi exato. Para recuperar atraso: pôs mais gente ou horas extras na atividade, é compressão (*crashing*); começou a atividade B antes de terminar a A, é paralelismo (*fast tracking*). Exemplo ilustrativo (sem lastro) nos valores.
+> **Erro clássico:** inverter as definições de exatidão e precisão, ou dizer que o paralelismo adiciona recursos.
+
+#### Tailoring, modelos, métodos e artefatos
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Tailoring** é a <mark>adaptação deliberada da abordagem, da governança e dos processos do gerenciamento de projetos</mark> para torná-los mais adequados a determinado ambiente e ao trabalho a realizar. É conduzido pelos princípios, pela cultura e pelos valores organizacionais. *(p. 128-133)*
+
+- **O que se adapta**: ciclo de vida e abordagem de desenvolvimento; processos (adicionar, modificar, remover); engajamento (pessoas, empoderamento, integração); ferramentas; métodos e artefatos.
+- **Benefícios**: mais comprometimento da equipe, foco no cliente e uso mais eficiente dos recursos (entre outros).
+- **Quatro etapas**: selecionar a abordagem inicial; tailoring da organização; tailoring do projeto; implementar melhorias contínuas.
+
+⚠️ Como a FCC cobra: em 2024 a FCC (BAHIAGÁS; Pref. Jaboatão, Auditor Fiscal Tributário) pediu a definição de tailoring. O gabarito foi a "adaptação deliberada da abordagem, da governança e dos processos…", e os distratores falavam em execução idêntica em todos os projetos ou em artefato sempre sincronizado com os demais. *(p. 62-63, 191, 193)*
+
+**Modelo** é a estratégia de pensamento para explicar um processo ou experiência; **método** é o meio de alcançar um resultado; **artefato** é um modelo, documento, saída ou entrega. *(p. 134)*
+
+| Grupo | Exemplos do PDF |
+| --- | --- |
+| **Modelos** | OSCAR (resultado, situação, escolhas, ações, revisão); motivacionais (Drive: autonomia, maestria, propósito); mudança; Cynefin (simples, complicado, complexo, caótico) |
+| **Métodos** | coleta e análise de dados (benchmarking, árvore de decisão, valor agregado, VME, fazer ou comprar, matriz probabilidade × impacto, causa-raiz, sensibilidade, Monte Carlo, SWOT); estimativas (análoga, paramétrica, ponto de função, relativa/planning poker, pontos de história, Wideband Delphi); reuniões e eventos (refinamento de backlog, planejamento de iteração, daily, revisão, retrospectiva, encerramento) |
+| **Artefatos** | estratégia (business case, canvas, termo de abertura, roadmap); históricos e registros (backlog, premissas, riscos, partes interessadas); planos; gráficos de hierarquia (EAP e estruturas analíticas); dados e informações visuais (burndown/burnup…) |
+
+*(p. 136-141)*
+
+⚠️ A FCC cobrou a **estimativa análoga** (com dados históricos de projetos semelhantes) na Pref. Jaboatão 2024 e o **benchmarking** como comparação com práticas de outras prefeituras. *(p. 192, 194)*
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#6. Transformação de Processos]]: lean e lições aprendidas reaparecem no domínio Trabalho do projeto.
+> - [[P2 - Tecnologia da Informação#3. Análise de Processos]]: benchmarking e SWOT, métodos de coleta e análise de dados do PMBOK, são técnicas de análise no BPM.
+
+### ITIL 4
+- [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia, "TI para SEFAZ-RS", aula 13 (ITIL 4), atualizada em 22/10/2026, com base em AXELOS, ITIL Foundation, ITIL 4 Edition (2019).*
+
+#### Conceitos-chave de gerenciamento de serviços
+- [ ] status [dom:: 2] [peso:: 3]
+
+A ITIL é um guia de **melhores práticas** para gerenciamento de serviços de TI; <mark>não é uma metodologia</mark>. Baseia-se em quatro elementos: Sistema de Valor de Serviço (SVS), modelo de quatro dimensões, princípios orientadores e 34 práticas de gerenciamento. *(Estratégia, ITIL 4, p. 3, 54)*
+
+- **Serviço**: <mark>meio que permite a cocriação de valor</mark> ao facilitar os resultados que os clientes desejam, **sem que eles precisem gerenciar custos e riscos específicos**.
+- **Gerenciamento de serviço**: conjunto de recursos organizacionais especializados para gerar valor aos clientes na forma de serviços.
+- **Valor**: benefícios, utilidade ou importância percebidos; é subjetivo e definido pelo consumidor. **Produto**: configuração de recursos que pode gerar valor.
+- ⚠️ A ITIL 4 **retirou o ciclo de vida do serviço** da v3 (estratégia, desenho, transição, operação e melhoria contínua). *(p. 4)*
+
+| Consumidor | Papel |
+| --- | --- |
+| **Cliente** | define os requisitos do serviço e assume a responsabilidade pelos resultados do consumo |
+| **Usuário** | utiliza o serviço |
+| **Patrocinador** | autoriza o orçamento para o consumo do serviço |
+
+| | Utilidade | Garantia |
+| --- | --- | --- |
+| Em uma frase | <mark>o que o serviço faz</mark> | <mark>como o serviço funciona</mark> |
+| Adequação | ao **propósito** (finalidade) | ao **uso** |
+| Conteúdo | dar suporte ao desempenho do consumidor ou remover restrições dele | atender aos requisitos acordados: disponibilidade, capacidade, segurança e continuidade |
+
+*(p. 5-7)*
+
+O consumidor contribui para mitigar riscos ao participar da definição dos requisitos e dos resultados esperados (CESPE, APEX-Brasil 2021). *(p. 7)*
+
+> [!tip]- Lupa: utilidade × garantia
+> **A ideia:** um serviço só gera valor se fizer a coisa certa (utilidade) e se fizer bem e de forma estável (garantia).
+> **Passo a passo:** se a frase fala de **funcionalidade**, de para que o serviço serve ou de remover uma restrição, é utilidade. Se fala de **disponibilidade, capacidade, segurança, continuidade** ou de nível de serviço acordado, é garantia. Exemplo ilustrativo (sem lastro): o sistema de emissão de nota fiscal emite a nota (utilidade) e fica no ar 99,9% do mês (garantia).
+> **Erro clássico:** colar "adequado ao uso" na utilidade e "adequado ao propósito" na garantia; é o inverso.
+
+#### Modelo de quatro dimensões
+- [ ] status [dom:: 2] [peso:: 3]
+
+O modelo de quatro dimensões existe para sustentar uma abordagem **holística** (relevância alta). *(Estratégia, ITIL 4, p. 8-13)*
+
+| Dimensão | Abrange |
+| --- | --- |
+| **Organizações e pessoas** | papéis, responsabilidades, estruturas, cultura, equipes e competências; foco na criação de valor e não em "ilhas organizacionais" |
+| **Informação e tecnologia** | informação e conhecimento necessários ao gerenciamento de serviços; tecnologias como blockchain, IA, aprendizado de máquina e nuvem |
+| **Parceiros e fornecedores** | relacionamentos com outras organizações que ajudam a projetar, entregar e melhorar os serviços; contratos e acordos |
+| **Fluxos de valor e processos** | <mark>como as partes da organização trabalham de forma coordenada e integrada</mark> para gerar valor; fluxo de valor = passos para criar e entregar; processo = atividades inter-relacionadas que transformam entradas em saídas |
+
+As dimensões influenciam e são influenciadas por fatores externos: político, econômico, social, tecnológico, legal e ambiental. *(p. 9)*
+
+| Relacionamento | Responsabilidade pelas saídas | Formalidade |
+| --- | --- | --- |
+| Suprimento de bens | fornecedor | contrato formal de suprimento |
+| Entrega de serviço | provedor | acordos formais (ex.: SLA), às vezes flexíveis |
+| Parceria de serviço | compartilhada entre provedor e cliente | metas compartilhadas, acordos flexíveis |
+
+*(p. 11)*
+
+⚠️ "Como as várias partes da organização trabalham de forma integrada e coordenada" é a dimensão **fluxos de valor e processos** (FGV, CGU 2021). A estrutura da ITIL 4 é o modelo de quatro dimensões mais o SVS, e governança e práticas ficam dentro do SVS (CESPE, TCE-RJ 2020). *(p. 12-13)*
+
+#### Sistema de Valor de Serviço (SVS)
+- [ ] status [dom:: 2] [peso:: 3]
+
+O SVS (relevância altíssima) é o modelo que representa como todos os componentes e atividades da organização funcionam em conjunto para criar valor. *(Estratégia, ITIL 4, p. 13-15)*
+
+- **Entradas**: <mark>oportunidade</mark> (possibilidade de gerar valor ou melhorar a organização) e <mark>demanda</mark> (necessidade ou desejo por produtos e serviços). Nem toda oportunidade é explorada e nem toda demanda é atendida.
+- **Componentes**: princípios orientadores, governança, cadeia de valor de serviço, práticas e melhoria contínua.
+- **Saída**: valor.
+
+| Componente | Definição |
+| --- | --- |
+| Princípios orientadores | recomendações que orientam a organização <mark>em todas as circunstâncias</mark>; universais e duradouras |
+| Governança | meio pelo qual a organização é dirigida e controlada |
+| Cadeia de valor de serviço | modelo operacional com as principais atividades para gerenciar produtos e serviços |
+| Práticas | recursos organizacionais destinados a executar um trabalho ou atingir um objetivo |
+| Melhoria contínua | alinha práticas e serviços às necessidades de negócio em mudança |
+
+**Os 7 princípios orientadores** *(p. 15-19)*
+
+| Princípio | Ideia |
+| --- | --- |
+| **Foque no valor** | quem define o valor é o **consumidor** |
+| **Comece onde você está** | não comece do zero sem ver o que pode ser aproveitado; entenda o estado atual |
+| **Progrida iterativamente com feedback** | trabalho em partes menores, com feedback a cada etapa |
+| **Colabore e promova a visibilidade** | parceria, transparência, informação visível |
+| **Pense e trabalhe de forma holística** | o serviço como um todo: tecnologia, informação, pessoas, parceiros, acordos |
+| **Mantenha a simplicidade e a praticidade** | elimine o que não gera valor; use o menor número de passos |
+| **Otimize e automatize** | elimine desperdício e use tecnologia, mas com limites (não automatize tudo) |
+
+**Governança** tem três atividades: **avaliar** ("onde estamos?"), **dirigir** ("para onde queremos ir?") e **monitorar** ("chegamos lá?"). *(p. 19-20)*
+
+**Cadeia de valor de serviço (CVS)**: elemento central do SVS, flexível, com **6 atividades** que se combinam em fluxos de valor diferentes. *(p. 20-21)*
+
+| Atividade | Propósito |
+| --- | --- |
+| Engajar | entender as necessidades das partes interessadas e manter bom relacionamento |
+| Planejar | entendimento compartilhado da visão, do estado atual e da direção |
+| Projeto e transição | garantir que produtos e serviços atendam às expectativas de qualidade, custo e prazo |
+| Obter/construir | produzir os componentes (software, infraestrutura, rede) |
+| Entregar e suportar | entregar os serviços nos níveis acordados |
+| Melhorar | melhoria contínua, por meio de medições |
+
+⚠️ O SVS contém a CVS e as práticas, e não o inverso: o CESPE (SEFAZ-CE 2021, Auditor Fiscal de TI) disse que a CVS é composta por práticas e pelo SVS, e o item estava errado. A FCC (COPERGAS 2023) comparou ITIL e COBIT; o gabarito destacou as 6 atividades da cadeia de valor, e o distrator dava à ITIL "5 princípios orientadores". *(p. 22, 145)*
+
+> [!tip]- Lupa: SVS, CVS e práticas
+> **A ideia:** são caixas uma dentro da outra. O SVS é a caixa grande (o sistema inteiro); dentro dele estão a CVS (as 6 atividades), as práticas (os 34 conjuntos de recursos), os princípios, a governança e a melhoria contínua.
+> **Passo a passo:** pergunte "isto é o sistema todo ou uma peça?". Entradas e saídas (oportunidade/demanda → valor) são do SVS. Engajar, planejar, projeto e transição, obter/construir, entregar e suportar, melhorar são da CVS. Gerenciamento de incidentes, mudanças etc. são práticas.
+> **Erro clássico:** inverter a relação de continência (CESPE, SEFAZ-CE 2021) ou trocar o número de princípios (7) e de atividades da CVS (6).
+
+#### As 34 práticas de gerenciamento
+- [ ] status [dom:: 2] [peso:: 3]
+
+São 34 práticas em três grupos (relevância altíssima): **14 de gerenciamento geral**, **17 de gerenciamento de serviços** e **3 de gerenciamento técnico**. *(Estratégia, ITIL 4, p. 22-25)*
+
+| Geral (14) | Serviços (17) | Técnico (3) |
+| --- | --- | --- |
+| arquitetura; melhoria contínua; segurança da informação; conhecimento; medição e relatórios; mudança organizacional; portfólio; projetos; relacionamento; riscos; financeiro de serviços; estratégia; fornecedor; talento e força de trabalho | análise de negócios; catálogo de serviços; desenho de serviço; nível de serviço; disponibilidade; capacidade e desempenho; continuidade de serviço; monitoramento e eventos; central de serviço; incidentes; requisições de serviço; problemas; liberação; controle de mudanças; ativos de TI; configuração de serviço; teste e validação de serviço | implantação; infraestrutura e plataforma; desenvolvimento e gerenciamento de software |
+
+> [!warning]- Conferir a tabela de grupos no PDF (p. 24-25)
+> A extração do PDF embaralhou as três colunas da tabela original. A divisão acima segue a contagem 14/17/3 e as listas descritas nas p. 26-27 (gerais), 36-37 (serviços) e 51 (técnicas). Antes de decorar, confira a tabela da p. 24-25 no PDF.
+
+**Destaques das práticas gerais** *(p. 26-34)*
+
+- **Fornecedores**: quatro tipos, que são insourcing, outsourcing, *single source* (um só fornecedor; confiabilidade e cooperação) e *multi-sourcing* (vários fornecedores; especialização).
+- **Mudança organizacional ≠ controle de mudanças**: a primeira trata dos aspectos humanos das mudanças na organização (criar senso de urgência, gerenciar partes interessadas, gerenciar patrocinadores, comunicação); o controle de mudanças, prática de serviços, trata das mudanças em produtos e serviços.
+- **Projetos**: cascata (requisitos conhecidos, estabilidade importa mais que velocidade) × ágil (requisitos incertos, velocidade importa mais).
+- **Financeiro**: orçamentação (estimativas), contabilização (monitoramento) e cobrança (opcional, para quem visa lucro).
+- **Medição e relatórios**: **CSF** (fator crítico de sucesso, precondição para o resultado) × **KPI** (métrica para avaliar a probabilidade de atingir o resultado).
+- **Riscos**: identificar, avaliar e tratar. **Portfólio**: de produtos/serviços, de projetos e de clientes (este mantido pelo relacionamento).
+- **Arquitetura**: de negócio, de serviço, de sistemas de informação e dados, de tecnologia e de ambiente.
+- **Segurança da informação**: equilíbrio entre prevenção, detecção e correção.
+
+**Destaques das práticas de serviços** *(p. 35-50)*
+
+| Prática | Propósito (palavras-chave) |
+| --- | --- |
+| **Gerenciamento de incidentes** | minimizar o impacto negativo, <mark>restaurando a operação normal o mais rápido possível</mark>; incidente = interrupção não planejada ou redução na qualidade de um serviço |
+| **Gerenciamento de problemas** | reduzir a probabilidade e o impacto de incidentes <mark>identificando causas</mark> e gerenciando soluções de contorno e erros conhecidos; fases: identificação, controle do problema, controle do erro |
+| **Requisições de serviço** | atender pedidos predefinidos que são parte normal do serviço (relatório, cartucho, acesso a pasta, equipamento) |
+| **Central de serviço** | <mark>ponto único de contato com os usuários</mark>; captura incidentes e requisições; era função na v3 e é prática na v4 |
+| **Controle de mudanças** | avaliar riscos, autorizar mudanças e gerenciar o calendário, para maximizar mudanças bem-sucedidas |
+| **Ativos de TI** | ciclo de vida completo dos ativos (valor financeiro, contratos, da requisição à aposentadoria) |
+| **Configuração de serviço** | informação confiável sobre itens de configuração e seus relacionamentos (BDGC) |
+| **Monitoramento e eventos** | registrar mudanças de estado relevantes; eventos de informação, de alerta e de exceção |
+| **Liberação** | disponibilizar para uso serviços e funcionalidades novos ou alterados |
+| **Nível de serviço** | metas de desempenho baseadas no negócio |
+| **Disponibilidade** × **continuidade** | níveis de disponibilidade acordados × disponibilidade e desempenho suficientes em caso de desastre |
+| **Catálogo de serviços** | fonte única de informação sobre os serviços; o catálogo é **parte do portfólio** |
+
+- Problema = causa (em potencial) de um ou mais incidentes; **erro conhecido** = problema analisado e ainda não resolvido; **solução de contorno** = solução para problema ainda não totalmente resolvido. *(p. 44-45)*
+- Na ITIL 4 incidentes e problemas **continuam** como práticas distintas (CESPE, ME 2020); não se espera achar a causa-raiz para resolver o incidente (PG-DF 2021, adaptada). *(p. 46-48)*
+- Ativos de TI ≠ configuração: na v3 eram um processo só; na v4 são práticas separadas (FGV, SEFAZ-AM 2022). *(p. 40-42)*
+- "Gerenciamento de acidente" não existe na ITIL. *(p. 53)*
+
+**Práticas técnicas e tipos de implantação** *(p. 50-52)*
+
+| Implantação | Como ocorre |
+| --- | --- |
+| **Faseada** (*phased*) | por fases, em parte do ambiente de produção |
+| **Big Bang** | em todos os alvos de uma vez |
+| **Contínua** (*continuous*) | componentes integrados, testados e implantados sempre que necessário |
+| **Pull** | componentes num repositório; o usuário baixa quando quiser |
+
+⚠️ Como a FCC cobra a ITIL: definição literal da prática e do tipo. COPERGAS 2023 pediu a implantação **Big Bang** (todos os destinos ao mesmo tempo); TRT-18 2022 classificou mudanças como **normal** (agendada, avaliada e autorizada), **emergencial** (fora do cronograma, autorização acelerada) e **padrão** (pré-autorizada, baixo risco, documentada). *(p. 143-145)*
+
+> [!tip]- Lupa: incidente × problema × requisição
+> **A ideia:** o incidente apaga o incêndio; o problema descobre por que ele começou; a requisição é um pedido normal, sem incêndio nenhum.
+> **Passo a passo:** o serviço caiu ou piorou sem aviso: incidente, e a meta é restaurar rápido. A mesma falha se repete e alguém investiga a causa: problema (erro conhecido, solução de contorno). O usuário pede acesso, cartucho ou relatório: requisição de serviço. Todos entram pela central de serviço. No exemplo da FGV (DPE-RJ 2018), o segmento de rede que falhou sem aviso é incidente; a manutenção avisada e a senha bloqueada após cinco tentativas, não. *(p. 46-47)*
+> **Erro clássico:** exigir a causa-raiz para fechar o incidente, ou dizer que a ITIL 4 fundiu incidente e problema numa só prática (CESPE, ME 2020).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#SLA, OLA e contrato de apoio]]: os acordos que sustentam a prática de nível de serviço e a dimensão parceiros e fornecedores.
+> - [[P2 - Fluência de Dados CD#Indicadores de TI: KPI]]: o KPI da prática de medição e relatórios.
+> - [[P2 - Tecnologia da Informação#Gestão de Projetos (PMBOK 7)]]: a prática de gerenciamento de projetos (cascata × ágil) remete ao PMBOK 7.
+
+### COBIT 2019
+- [ ] status [dom:: 2] [peso:: 3]
+
+*Fonte: Estratégia, "TI para SEFAZ-RS", aula 14 (COBIT 2019), atualizada em 22/10/2026, com base em ISACA, COBIT 2019 Framework: Introduction and Methodology.*
+
+#### Conceito, públicos e benefícios
+- [ ] status [dom:: 2] [peso:: 3]
+
+O COBIT é um framework para a **governança e a gestão** empresarial de **Informação e Tecnologia (I&T)**. O termo I&T indica que o COBIT não se limita ao departamento de TI: abrange a informação e a tecnologia de toda a organização. É um framework "guarda-chuva", que abarca outros (ITIL, CMMI), e é alinhado a grandes padrões. *(Estratégia, COBIT 2019, p. 3)*
+
+**O que o COBIT não é** *(p. 4, 56)*: não é descrição completa do ambiente de TI; <mark>não é framework de processos de negócio</mark>; não é framework técnico de tecnologias; <mark>não prescreve decisões tecnológicas</mark>.
+
+**Públicos** *(p. 4-5)*: internos (diretoria, gerência executiva, gerentes de negócio, gerentes de TI, provedores de garantia, gestão de riscos) e externos (reguladores, parceiros de negócio, fornecedores de TI).
+
+**Benefícios da governança de I&T: o tripé** *(p. 6-7)*
+
+| Objetivo | Ideia |
+| --- | --- |
+| **Realização de benefícios** | criar valor por meio da I&T e eliminar iniciativas e ativos que não geram valor suficiente |
+| **Otimização de riscos** | tratar o risco de negócio associado à I&T; a entrega de valor cria valor e a gestão de riscos o <mark>preserva</mark> |
+| **Otimização de recursos** | recursos apropriados, suficientes e eficazes (inclusive pessoas, dados e informações) para executar o plano estratégico |
+
+**Melhorias do COBIT 2019** em relação ao COBIT 5 *(p. 7-8)*: flexibilidade e abertura (fatores de projeto e áreas de foco), atualidade e relevância, aplicação prescritiva (instanciação sob medida) e gerenciamento de desempenho alinhado ao CMMI.
+
+#### Princípios: estrutura × sistema de governança
+- [ ] status [dom:: 2] [peso:: 3]
+
+Os princípios se dividem em dois grupos (relevância alta, "o tópico mais cobrado"). *(Estratégia, COBIT 2019, p. 8-12, 60-61)*
+
+| Princípios da **estrutura (framework)** de governança, 3 | Princípios do **sistema** de governança, 6 |
+| --- | --- |
+| baseado em um modelo conceitual | fornecer valor para as partes interessadas |
+| aberto e flexível | abordagem holística |
+| alinhado a grandes padrões | sistema de governança dinâmico |
+| | distinção entre governança e gestão |
+| | adaptado às necessidades da empresa |
+| | sistema de governança de ponta a ponta |
+
+- **Governança**: avalia as necessidades, condições e opções das partes interessadas para definir objetivos equilibrados; <mark>define a direção</mark> por priorização e tomada de decisão; monitora desempenho e conformidade.
+- **Gestão**: <mark>planeja, desenvolve, executa e monitora</mark> as atividades conforme a direção definida pela governança.
+- **Sistema dinâmico**: quando um ou mais fatores de projeto mudam (estratégia, tecnologia), o impacto no sistema deve ser considerado.
+- **Ponta a ponta**: o sistema cobre toda a empresa, não só a função de TI.
+
+⚠️ Como as bancas cobram: a FGV (TJDFT 2022) usou como distratores "unificar governança e gestão", "concentrar-se apenas nas funções de TI" e "ser estático e imutável"; o gabarito foi satisfazer as partes interessadas e gerar valor a partir da I&T. A FCC (TRT-18 2022) inventou o princípio "*Static and Stable Governance System*"; o certo era *Tailored to Enterprise Needs*. *(p. 12-13, 130)*
+
+> [!tip]- Lupa: os 3 princípios da estrutura × os 6 do sistema
+> **A ideia:** a **estrutura** (framework) é o "manual" que serve para construir sistemas de governança, e por isso seus princípios falam do próprio modelo (conceitual, aberto, alinhado a padrões). O **sistema** é a governança funcionando dentro da empresa, e por isso seus princípios falam da empresa (valor, holística, dinâmico, governança ≠ gestão, sob medida, ponta a ponta).
+> **Passo a passo:** se o princípio fala de "padrões", "modelo conceitual" ou "aberto e flexível", é da estrutura. Se fala de partes interessadas, componentes, fatores de projeto, governança × gestão ou da empresa inteira, é do sistema.
+> **Erro clássico:** trocar um princípio do sistema por um antônimo ("estático", "unificar governança e gestão", "só a TI") ou contar 5 ou 9 em vez de 3 + 6. A novidade de 2019 foi justamente dividir os princípios nesses dois grupos (p. 54).
+
+#### Componentes, áreas de foco e fatores de projeto
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Componentes do sistema de governança** (7): fatores que, interagindo, formam a visão holística da I&T. *(Estratégia, COBIT 2019, p. 13-15, 62)*
+
+| Componente | Descrição |
+| --- | --- |
+| Processos | práticas e atividades para atingir um objetivo |
+| Estruturas organizacionais | entidades-chave na tomada de decisão |
+| Princípios, políticas e frameworks | traduzem o comportamento desejado em orientação prática |
+| Informação | a informação necessária ao funcionamento do sistema de governança |
+| Cultura, ética e comportamento | fatores frequentemente subestimados |
+| Pessoas, habilidades e competências | necessárias para decidir e executar |
+| Serviços, infraestrutura e aplicações | tecnologias que processam a informação |
+
+Componentes **genéricos** aplicam-se a qualquer situação e precisam ser personalizados; os **variantes** derivam dos genéricos e são feitos sob medida para uma área de foco. *(p. 15)*
+
+**Áreas de foco**: temas de governança tratáveis por um conjunto de objetivos e componentes. Exemplos: pequenas e médias organizações, segurança cibernética, transformação digital, computação em nuvem, privacidade e DevOps. O número é <mark>virtualmente ilimitado</mark>, o que torna o COBIT aberto (CESPE, SEFAZ-AL 2021). *(p. 15-16)*
+
+**Os 11 fatores de projeto** (*design factors*): influenciam o sistema de governança e o posicionam para o sucesso. *(p. 17-27, 63-71)*
+
+| Fator | Opções |
+| --- | --- |
+| Estratégia organizacional | arquétipos: crescimento/aquisição, inovação/diferenciação, liderança em custo, serviço ao cliente/estabilidade (importância de 1 a 5) |
+| Objetivos organizacionais | 13 objetivos corporativos (EG01-EG13) nas 4 dimensões do BSC |
+| Perfil de risco | categorias de cenários de risco (probabilidade × impacto) |
+| Problemas relacionados à I&T | pontos de dor (severidade de 1 a 3) |
+| Cenário de ameaças | normal × alto |
+| Requisitos de conformidade | baixo, normal, alto |
+| Papel da TI | suporte, fábrica, inovação (*turnaround*), estratégica |
+| Modelo de provimento | terceirização (*outsourcing*), nuvem, interno (*insourced*), híbrido |
+| Métodos de implementação | ágil, DevOps, tradicional (cascata), híbrido (TI bimodal) |
+| Estratégia de adoção de tecnologia | primeiro a mover, seguidor, adoção lenta |
+| Tamanho da organização | grande (mais de 250 empregados em tempo integral) × pequena/média (50 a 250) |
+
+| Papel da TI | Falha da TI afeta o negócio? | TI impulsiona inovação? |
+| --- | --- | --- |
+| Suporte | não | não |
+| Fábrica | <mark>sim, impacto imediato</mark> | não |
+| Inovação (*turnaround*) | não há dependência crítica | <mark>sim</mark> |
+| Estratégica | sim | sim |
+
+*(p. 26, 70)*
+
+⚠️ A FCC cobra os fatores de projeto pelo nome em inglês. No TRT-18 2022, o gabarito foi *Turnaround*: a TI impulsiona processos inovadores, mas sem dependência crítica. Os distratores usavam nomes de outros fatores (*Risk Profile*, *Threat Landscape*) e *Outsourcing* com a definição de "fábrica". *(p. 127-128)*
+
+**Cascata de objetivos** (relevância altíssima): desdobra as necessidades das partes interessadas em prioridades, em quatro níveis: <mark>necessidades das partes interessadas → objetivos corporativos → objetivos de alinhamento → objetivos de governança e gestão</mark>. O termo "objetivos de alinhamento" busca evitar a leitura de que se trata de metas internas do departamento de TI. *(p. 27-29)*
+
+| Dimensão do BSC | Objetivos corporativos |
+| --- | --- |
+| Financeira | EG01 portfólio competitivo; EG02 risco de negócio gerenciado; EG03 conformidade com leis e regulamentos; EG04 qualidade da informação financeira |
+| Cliente | EG05 cultura de serviço orientada ao cliente; EG06 disponibilidade e continuidade do negócio; EG07 qualidade da informação de gerenciamento |
+| Interna | EG08 funcionalidade dos processos internos; EG09 custos dos processos; EG10 habilidades, motivação e produtividade; EG11 conformidade com políticas internas |
+| Crescimento | EG12 programas de transformação digital; EG13 inovação de produtos e negócios |
+
+*(p. 20, 66)*
+
+#### Os 5 domínios e os 40 objetivos
+- [ ] status [dom:: 2] [peso:: 3]
+
+São 40 objetivos de governança e gestão em 5 domínios (relevância altíssima). Cada objetivo se relaciona a um processo de nome idêntico ou parecido e a componentes de outros tipos. <mark>Só o EDM é de governança</mark>, a cargo da diretoria; os outros quatro são de gestão. O PDF usa as siglas em português (ADM, APO, CAI, ESS, MAA) ao lado das originais. *(Estratégia, COBIT 2019, p. 29-33, 73)*
+
+| Domínio | Foco | Objetivos |
+| --- | --- | --- |
+| **EDM/ADM**: Avaliar, Dirigir e Monitorar (governança) | avaliar opções estratégicas e direcionar | **5**: EDM01 modelo de governança; EDM02 realização de benefícios; EDM03 otimização de riscos; EDM04 otimização de recursos; EDM05 transparência (engajamento) das partes interessadas |
+| **APO**: Alinhar, Planejar e Organizar | visão abrangente, portfólio, arquitetura, RH | **14**: 01 estrutura de gestão de TI; 02 estratégia; 03 arquitetura; 04 inovação; 05 portfólio; 06 orçamento e custos; 07 recursos humanos; 08 relacionamentos; 09 contratos de serviço; 10 fornecedores; 11 qualidade; 12 riscos; 13 segurança; 14 dados |
+| **BAI/CAI**: Construir, Adquirir e Implementar | definição, aquisição e implementação de soluções | **11**: 01 programas; 02 requisitos; 03 identificação e construção de soluções; 04 disponibilidade e capacidade; 05 mudança organizacional; 06 mudanças de TI; 07 aceitação e transição de mudanças; 08 conhecimento; 09 ativos; 10 configuração; 11 projetos |
+| **DSS/ESS**: Entregar, Servir e Suportar | entrega e suporte operacional | **6**: 01 operações; 02 solicitações de serviço e incidentes; 03 problemas; 04 continuidade; 05 serviços de segurança; 06 controles de processos de negócio |
+| **MEA/MAA**: Monitorar, Avaliar e Analisar | desempenho, controle interno, conformidade | **4**: 01 desempenho e conformidade; 02 sistema de controle interno; 03 conformidade com requisitos externos; 04 garantia (*assurance*) |
+
+*(p. 31-43, 75-82)*
+
+**Novidades de 2019 nos domínios** (relevância alta): o antigo BAI01 foi desmembrado em **CAI01 (programas)** e **CAI11 (projetos)**; o APO ganhou o **APO14 (dados)**; o MAA ganhou o **MAA04 (garantia)**; EDM e ESS não mudaram. *(p. 54)*
+
+⚠️ A FCC cobra o propósito do objetivo pelo código. No TRT-20 2024, o propósito do APO01 é "implementar uma abordagem de gestão consistente…"; na Pref. Jaboatão 2024, a falta de avaliação de desempenho e conformidade das atividades de TI levou ao APO11 (*Managed Quality*); na BAHIAGÁS 2024, a pergunta foi sobre o tripé do EDM (realização de benefícios). *(p. 124-126)*
+
+> [!tip]- Lupa: governança (EDM) × gestão (APO, BAI, DSS, MEA)
+> **A ideia:** governança decide para onde ir e confere se chegou; gestão faz a viagem.
+> **Passo a passo:** se o objetivo começa com "Garantir/Assegurar…" (benefícios, riscos, recursos, transparência, modelo de governança), é EDM. Se é planejar e organizar (estratégia, arquitetura, portfólio, orçamento, RH, riscos, segurança, dados), é APO. Construir ou adquirir (requisitos, soluções, mudanças, projetos, ativos), é BAI. Operar (operações, incidentes, problemas, continuidade), é DSS. Monitorar e garantir (desempenho, controle interno, conformidade externa, *assurance*), é MEA.
+> **Erro clássico:** chamar o MEA de domínio de governança porque "monitora". O monitorar da governança está no EDM; o MEA é gestão. O gerenciamento de riscos aparece nos dois lados: EDM03 (garantir a otimização) e APO12 (gerenciar).
+
+#### Desempenho (CPM), implementação e novidades
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Gerenciamento de desempenho do COBIT (CPM)** *(Estratégia, COBIT 2019, p. 44-51)*
+
+- Inclui os conceitos de **capacidade** e **maturidade**, alinhados ao CMMI (estende o CMMI Development V2.0; FGV, CGE-SC 2023).
+- **Nível de capacidade**: medido <mark>por processo</mark>, de **0 a 5** (seis níveis); mede quão bem o processo está implementado e atinge o propósito.
+- **Nível de maturidade**: associado às <mark>áreas de foco</mark>; uma área atinge certo nível quando **todos** os seus processos atingem aquele nível de capacidade (FCC, TRT-12 2023).
+- Estruturas organizacionais não têm padrão aceito de avaliação; o COBIT sugere critérios (princípios operacionais, composição, autoridade, escalonamento).
+- **Qualidade da informação**: intrínseca (acurácia, objetividade, credibilidade, reputação); contextual (relevância, completude, atualidade, quantidade, representação concisa, interpretabilidade, compreensibilidade, facilidade de manipulação); segurança, privacidade e acessibilidade (disponibilidade, acesso restrito).
+- **Cultura e comportamento** também têm desempenho medido, por um conjunto de comportamentos desejáveis.
+
+⚠️ Como a FCC cobra os níveis de maturidade: pelo nome em inglês e por cenário. Na Pref. Jaboatão 2024 (Auditor Fiscal Tributário), padrões aplicados de forma consistente em toda a empresa = **3 (Defined)**, e melhoria medida em termos numéricos = **4 (Quantitative)**. No TJ-BA 2023, chegar ao nível 4 exigia ser "orientado a dados com melhoria de desempenho quantitativa". *(p. 122, 127)*
+
+**Guia de implementação**, em quatro etapas *(p. 52-54)*: (1) entender o contexto e a estratégia (estratégia, objetivos, perfil de risco, problemas de I&T); (2) determinar o escopo inicial (com a cascata de objetivos); (3) refinar o escopo (cenário de ameaças, conformidade, papel da TI, terceirização, métodos, adoção, tamanho); (4) concluir o desenho (resolver conflitos e fechar o sistema).
+
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]]: o quadro de papéis dessa seção cita o COBIT entre os frameworks de governança.
+> - [[P2 - Tecnologia da Informação#ITIL 4]]: governança no SVS também é avaliar, dirigir e monitorar; a ITIL fica no nível da gestão de serviços, e o COBIT, no da governança (CESPE, SEFAZ-AL 2021: disponibilidade pela prática da ITIL e continuidade gerenciada pelo COBIT).
+> - [[P2 - Fluência de Dados CD#- 5 Qualidade de Dados: completude, consistência, acurácia, unicidade, atualidade e integridade.|CD: Qualidade de Dados]]: os critérios de qualidade da informação do CPM conversam com as dimensões de qualidade de dados.
+> - [[P2 - Tecnologia da Informação#Gestão de Projetos (PMBOK 7)]]: o BAI11 (projetos) e o BAI01 (programas) se ligam aos conceitos do PMBOK.
+
+

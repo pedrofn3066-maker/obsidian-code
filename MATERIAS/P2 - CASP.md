@@ -52,7 +52,7 @@ prioridade: crítico
 | Estrutura Conceitual (R1) | Conceitos gerais | 07/04/2026 | vigente — conferida contra a nota |
 | NBC TSP 01 | Receita sem contraprestação | 28/10/2016 | vigente, não revisada |
 | NBC TSP 02 | Receita com contraprestação | 28/10/2016 | vigente, não revisada |
-| NBC TSP 03 (R1) | Provisões, Passivos e Ativos Contingentes | 17/03/2026 | vigente — conferida, sem divergência de mecânica |
+| NBC TSP 03 (R1) | Provisões, Passivos e Ativos Contingentes | 13/11/2025 (data da norma; lista do CFC: 17/03/2026) | **aplica-se a exercícios iniciados a partir de 1º/1/2027** e revoga a NBC TSP 03 de 28/10/2016, salvo normativo nacional com prazo específico; conferida contra o PDF do CFC (blocos novos da nota seguem a R1; o restante veio de Possati 2018 e confere nos itens 22, 47, 53, 69, 83, 90, 94, 100 e 105) |
 | NBC TSP 04 (R1) | Estoques | 17/03/2026 | vigente, não conferida em profundidade |
 | NBC TSP 05 (R1) | Concessão de Serviços Públicos: Concedente | 17/03/2026 | vigente, não conferida em profundidade |
 | NBC TSP 06 (R1) | Propriedade para Investimento | 17/03/2026 | vigente, não conferida em profundidade |
@@ -74,7 +74,7 @@ prioridade: crítico
 # Bloco A:
 
 ## - NBC TSP - Estrutura Conceitual
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Estrutura Conceitual + [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Gilmar Possati, Estratégia Concursos, 2018). ⚠️ **Revisada (R1)** em DOU 07/04/2026 — a seção "Elementos das demonstrações contábeis" abaixo já incorpora os conceitos novos da R1 (Direitos, Unidade Contábil, Acordos Vinculantes); o restante do capítulo (RCPG, características qualitativas, usuários) ainda reflete só o Possati 2018, não conferido contra o texto revisado.
 
@@ -197,7 +197,7 @@ Leitura: no **ativo**, valor de entrada = custo da compra; valor de saída = ben
 ## - Regimes orçamentário e patrimonial
 
 ### 1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL 
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 resumo tec :(https://www.tecconcursos.com.br/aulas/materias/69/assuntos/4494)
 
 
@@ -265,7 +265,7 @@ II - empresa controlada: sociedade cuja maioria do capital social com direito a 
 | V. Recebimento de garantia de R$ 20 mil, passível de devolução | Ingresso extraorçamentário de R$ 20.000 | Variação patrimonial qualitativa (não é receita) |
 
 ## - Variação patrimonial
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **2.VARIAÇÃO PATRIMONIAL**
 
@@ -373,9 +373,9 @@ Vejamos quatro conceitos importantes que devemos diferenciá-los:
 
 
 ## - Base de mensuração
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Patrimônio público
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-24
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-24
 
 **Fonte:** Lei 4.320/1964 + MCASP 11ª edição (STN), Parte I.
 
@@ -417,13 +417,13 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 ⚠️ A Resolução CFC 1.111/2007 foi **revogada** pela NBC TSP Estrutura Conceitual.
 
 ## - Bens, inventário
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Avaliação patrimonial
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Aspectos de CASP
 
 ### 3. ASPECTOS DE CASP 
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 |   |   |   |   |
 |---|---|---|---|
@@ -435,11 +435,11 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 # Bloco B:
 
 ## - Disponibilidade
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Crédito
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Estoque
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 04 (p. 34–37).
 
@@ -463,9 +463,9 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 **Critérios de saída:** itens **não intercambiáveis** e bens/serviços de projetos específicos → **identificação específica**. Regra geral: **PEPS** ou **custo médio ponderado** (base periódica ou a cada lote recebido). ⚠️ **UEPS não é aceito.** Custo-padrão e método de varejo podem ser usados por conveniência **se o resultado se aproximar do custo**. Estoque recebido sem contraprestação (ex.: medicamentos doados após desastre) = **valor justo** na data do recebimento.
 
 ## - Investimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Imobilizado
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 07 — Ativo Imobilizado, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018). ⚠️ **NBC TSP 07 é a norma vigente até 31/12/2026** — a partir de **1º/1/2027** ela é revogada pela **NBC TSP 37** (DOU 11/12/2025, elaborada com base na IPSAS 45, mais recente que a IPSAS 17 que embasava a 07). Se a prova for até o fim de 2026, cobrar "NBC TSP 07" ainda é correto; para provas de 2027 em diante, checar a 37.
 
@@ -523,7 +523,7 @@ Depreciação: seção própria em [[#- Depreciação\|Depreciação]], logo aba
 Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econômico futuro ou potencial de serviços com uso ou alienação.
 
 ## - Intangível
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 08 (p. 49–56).
 
@@ -547,7 +547,7 @@ Quando: (a) alienado; ou (b) **não há mais expectativa** de benefício econôm
 **Baixa:** na **alienação** (inclusive sem contraprestação) ou quando não há expectativa de benefício econômico/potencial de serviços. Ganho ou perda = **valor líquido da alienação − valor contábil**, no resultado do período do desreconhecimento.
 
 ## - Depreciação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 07 (vigente até 31/12/2026; revogada pela **NBC TSP 37** a partir de 1º/1/2027) + MCASP 11ª edição (STN), item 11.5.
 
@@ -596,7 +596,7 @@ C 1.2.3.8.x (−) Dep. Acumuladas        100
 **Ativos de contrato de concessão** também se sujeitam normalmente a depreciação, reavaliação e redução ao valor recuperável — sem regra especial que os isente.
 
 ## - Redução ao valor recuperável
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 09 (ativo não gerador de caixa) e NBC TSP 10 (ativo gerador de caixa), via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 
@@ -638,11 +638,130 @@ Na unidade geradora de caixa, a reversão se **aloca proporcionalmente** ao valo
 **Reclassificação** entre gerador × não gerador de caixa: só com **clara evidência** de que é adequada. A reclassificação em si **não** obriga a refazer o teste de impairment.
 
 ## - Provisões, passivos e ativos contingentes
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-24
 
 **Fonte:** NBC TSP 03 — Provisões, Passivos Contingentes e Ativos Contingentes, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 
 <mark style="background:#fff88f">Estrutura quase idêntica ao [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|CPC 25 privado]] — mesmo tripé de condições, mesma tabela de probabilidade. A diferença real é o **PCASP**: contas de controle específicas para contingências, que o CPC não tem.</mark>
+
+**Vigência da R1** (NBC TSP 03 (R1), p. 23). ⚠️ <mark style="background:#fff88f">A NBC TSP 03 (R1), de 13/11/2025, aplica-se aos exercícios iniciados a partir de 1º/1/2027</mark> e **revoga a NBC TSP 03 de 28/10/2016**, salvo normativo nacional que estabeleça prazos específicos. Os blocos `####` novos abaixo seguem o texto da R1 (origem `(NBC TSP 03 (R1), p. N)`); os três blocos anteriores (Provisão, Passivo contingente × Ativo contingente, Situações específicas — Reestruturação) vieram de Possati (2018). Conferidos contra a R1, não divergem nos pontos que ela também trata (itens 22, 47, 53, 69, 83, 90, 94, 100 e 105); as contas do PCASP não vêm da norma.
+
+> [!quote]- Texto literal: Vigência (NBC TSP 03 (R1), p. 23)
+> Esta Norma entra em vigor na data de sua publicação, aplicando-se aos exercícios iniciados a partir de 1º de janeiro de 2027, e revoga a NBC TSP 03, publicada no DOU, Seção 1, de 28/10/2016, salvo na existência de algum normativo em âmbito nacional que estabeleça prazos específicos – casos em que estes prevalecem.
+
+> [!info]- Ponte
+> - [[#Tabela de vigência — NBC TSP citadas nesta nota]]: a linha da NBC TSP 03 (R1) agora segue a mesma lógica das linhas da NBC TSP 24 (R1) e da NBC TSP 37.
+> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 privado]]: o tripé de condições e a tabela de probabilidade são os mesmos; aqui o texto é o da norma pública.
+
+#### Alcance e definições
+
+**Objetivo** (NBC TSP 03 (R1), p. 2). Definir provisões, passivos contingentes e ativos contingentes; identificar quando a provisão é reconhecida e como se mensura e evidencia; e exigir divulgação em notas explicativas de certas informações sobre ativos e passivos contingentes (natureza, valores e vencimento).
+
+**Alcance** (p. 2–4). Aplica-se à entidade que elabora e apresenta as demonstrações contábeis no **regime de competência**. Ficam fora (item 1):
+
+- benefícios sociais, conforme a NBC TSP 29;
+- <mark style="background:rgba(255,0,0,0.25)">contratos a executar, **exceto os onerosos**</mark>;
+- contratos de seguro;
+- o que for tratado em outra NBC TSP (item 13: a norma específica prevalece sobre esta);
+- tributos sobre a renda e congêneres;
+- benefícios a empregados, exceto os de rescisão contratual que resultem de reestruturação;
+- instrumentos financeiros, inclusive garantias (NBC TSP 31, item 4), e a contraprestação contingente em combinação do setor público (NBC TSP 21, item 4A).
+
+A norma **se aplica** às provisões de reestruturação, inclusive operações descontinuadas (item 6; divulgações adicionais pela NBC TSP 36). Pelo item 13, também se aplica ao arrendamento que se torne oneroso antes da data de início (NBC TSP 35) e aos acordos vinculativos de receita que sejam ou se tornem onerosos (NBC TSP 39).
+
+⚠️ <mark style="background:#fff88f">Provisão é passivo de prazo ou valor incerto</mark>; o termo não deve remeter a elementos do ativo, como o ajuste para perdas de recebíveis (item 16). A norma não proíbe nem exige capitalizar os custos reconhecidos quando a provisão é feita (item 17).
+
+> [!quote]- Texto literal: itens 1, 4, 4A, 6, 6A, 12, 13 e 16 (NBC TSP 03 (R1), p. 2–4)
+> 1. A entidade que elabora e apresenta as suas demonstrações contábeis no regime de competência deve aplicar esta Norma ao contabilizar provisões, ativos e passivos contingentes, exceto se:
+>
+> (a) forem benefícios sociais conforme o alcance da NBC TSP 29. (b) (eliminado); (c) decorrerem de <mark style="background:rgba(255,0,0,0.25)">contratos a executar, com exceção de contratos onerosos</mark>, sujeitos a outras provisões deste item; (d) decorrerem de contratos de seguro dentro do alcance de normas contábeis nacionais ou internacionais relacionadas a seguros; (e) forem tratados em outra NBC TSP; (f) forem relacionados a tributos sobre a renda e congêneres; e (g) decorrerem de benefícios a empregados, exceto se os benefícios de rescisão contratual resultarem de processo de reestruturação, conforme tratado nesta Norma.
+>
+> 4. Esta Norma não se aplica aos instrumentos financeiros (incluindo garantias) que estão dentro do escopo da NBC TSP 31 – Instrumentos Financeiros. 4A. Esta Norma não se aplica à contraprestação contingente de um adquirente em uma combinação do setor público que esteja dentro do escopo da NBC TSP 21 – Combinações do Setor Público.
+>
+> 6. Esta Norma se aplica a provisões para reestruturação (incluindo operações descontinuadas). Quando uma reestruturação atende à definição de uma operação descontinuada, divulgações adicionais podem ser exigidas pela NBC TSP 36 – Ativos Imobilizados Mantidos para Venda e Operações Descontinuadas. 6A. Esta Norma fornece orientação sobre como determinar se, e em caso afirmativo, quando, uma provisão surge de serviços coletivos e individuais.
+>
+> 12. Esta Norma não se aplica a <mark style="background:rgba(255,0,0,0.25)">contratos a executar, a menos que sejam onerosos</mark>.
+>
+> 13. Quando outra NBC TSP tratar de um tipo específico de provisão, passivo contingente ou ativo contingente, a entidade deve aplicar aquela norma no lugar desta. Por exemplo, certos tipos de provisões são também tratados em normas sobre: (a) (Eliminado). (b) Arrendamentos, NBC TSP 35. Entretanto, esta Norma se aplica a qualquer arrendamento que se torne oneroso antes da data de início do arrendamento, conforme definido na NBC TSP 35. Esta Norma também se aplica a arrendamentos de curto prazo e arrendamentos cujo ativo subjacente seja de baixo valor contabilizado de acordo com o item 7 da NBC TSP 35 e que se tenham tornado onerosos. (c) Receitas provenientes de acordos vinculativos conforme a NBC TSP 39 – Receitas. No entanto, como a norma que trata de Receitas não contém requisitos específicos para tratar de acordos vinculativos que sejam, ou tenham se tornado, onerosos, esta Norma se aplica a esses casos.
+>
+> 16. Esta Norma define provisões como passivos de prazo ou valor incerto. O termo provisão não deve remeter a elementos do ativo, como ajuste para perdas de recebíveis, por exemplo.
+
+**Definições** (item 18, p. 4–6), em síntese:
+
+| Termo | Em uma frase |
+| --- | --- |
+| **Obrigação legal** | deriva de contrato (explícito ou implícito), legislação ou outra ação legal |
+| **Obrigação não legalmente vinculada** | deriva das ações da entidade: ela indica a terceiros (práticas passadas, políticas publicadas, declaração específica) que aceitará certas responsabilidades e cria **expectativa válida** de que as cumprirá |
+| **Evento que cria obrigação** | cria obrigação legal ou não formalizada, sem alternativa realista senão liquidá-la |
+| **Provisão** | passivo de prazo ou valor incerto |
+| **Passivo contingente** | (a) obrigação **possível**, cuja existência depende de evento futuro incerto não totalmente sob o controle da entidade; ou (b) obrigação **presente** não reconhecida porque a saída é **improvável** ou o valor **não pode ser mensurado** com confiabilidade |
+| **Ativo contingente** | ativo **possível**, cuja existência depende de evento futuro incerto não totalmente sob o controle da entidade |
+| **Contrato a executar** | nenhuma parte cumpriu suas obrigações, ou ambas cumpriram parcialmente na mesma proporção |
+| **Contrato oneroso** | os custos **inevitáveis** para cumprir as obrigações excedem os benefícios econômicos ou o potencial de serviços esperados |
+| **Reestruturação** | programa planejado e controlado pela administração que altera materialmente o alcance das atividades ou a maneira como são conduzidas |
+| **Serviços coletivos / individuais** | coletivos: fornecidos simultaneamente a todos os membros da comunidade; individuais: bens e serviços fornecidos a indivíduos e/ou famílias |
+
+⚠️ O item 18 define "obrigação **não legalmente vinculada**", e os itens 22 e 25 falam em obrigação "**não formalizada**". Os dois termos aparecem no texto; o PDF não os equipara expressamente, então reconheça ambos.
+
+> [!quote]- Texto literal: item 18, Definições (NBC TSP 03 (R1), p. 4–6)
+> 18. Esta Norma utiliza os seguintes termos com os significados especificados:
+>
+> Serviços coletivos são serviços fornecidos por uma entidade do setor público simultaneamente a todos os membros da comunidade e que se destinam a atender às necessidades da sociedade como um todo.
+>
+> Obrigação não legalmente vinculada é a obrigação que deriva das ações da entidade, em que: (a) a entidade indica a terceiros, por meio de padrão estabelecido de práticas passadas, políticas publicadas ou de declaração específica, que aceitará certas responsabilidades; e (b) como resultado de tal indicação, a entidade cria uma expectativa válida da parte de terceiros de que cumprirá com essas responsabilidades.
+>
+> Ativo contingente é um ativo possível que resulta de eventos passados, e cuja existência será confirmada apenas pela ocorrência ou não ocorrência de um ou mais eventos futuros incertos não completamente sob o controle da entidade.
+>
+> Passivo contingente é: (a) uma obrigação possível que resulta de eventos passados, e cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos, não completamente sob o controle da entidade; ou (b) uma obrigação presente que decorre de eventos passados, mas não é reconhecida, porque: (i) é improvável que a saída de recursos que incorporam benefícios econômicos ou potencial de serviços seja exigida para liquidar a obrigação; ou (ii) o valor da obrigação não pode ser mensurado com suficiente confiabilidade.
+>
+> Contrato a executar é aquele em que nenhuma das partes cumpriu quaisquer de suas obrigações ou ambas as partes executaram parcialmente suas obrigações na mesma proporção.
+>
+> Serviços individuais são bens e serviços fornecidos a indivíduos e/ou famílias por uma entidade do setor público que se destinam a atender às necessidades da sociedade como um todo.
+>
+> Obrigação legal é a obrigação que deriva de: (a) contrato (tanto em termos implícitos quanto explícitos); (b) legislação; ou (c) outra ação legal.
+>
+> Evento que cria obrigação é o evento que cria uma obrigação legal ou não formalizada que faça com que a entidade não possua alternativa realista senão a de liquidar essa obrigação.
+>
+> Contrato oneroso é o contrato de troca de ativos ou serviços para o qual os custos inevitáveis para cumprir a suas obrigações excedem os benefícios econômicos ou potencial de serviços que se espera receber.
+>
+> Provisão é um passivo de prazo ou valor incerto.
+>
+> Reestruturação é um programa planejado e controlado pela administração da entidade e que, materialmente, altera: (a) o alcance das atividades da entidade; ou (b) a maneira com que essas atividades são conduzidas.
+>
+> Termos definidos em outras NBCs TSP são usados nesta Norma com o mesmo significado que naquelas normas, e são reproduzidos no Glossário de Termos Definidos, publicado separadamente.
+
+**Provisão × conta a pagar × obrigação por competência** (itens 19–21, p. 6–7). A provisão se distingue de outros passivos pela **incerteza sobre o prazo ou o valor** do desembolso:
+
+- **contas a pagar:** bens ou serviços entregues ou prestados e **faturados ou formalmente acordados** com o fornecedor;
+- **obrigações por competência** (*accruals*): bens ou serviços **recebidos ou prestados**, mas **não pagos, faturados nem formalmente acordados**, inclusive valores devidos a empregados (ex. do PDF: férias). A incerteza é bem menor que na provisão; costumam ser reportadas como parte das contas a pagar, e as provisões são reportadas **separadamente**.
+
+Item 20: em geral todas as provisões são contingentes (têm incerteza de prazo ou valor), mas, **para fins da norma**, "contingente" é usado só para ativos e passivos **não reconhecidos**. Item 21: provisões são **reconhecidas** (obrigações presentes com saída provável, havendo estimativa confiável); passivos contingentes **não** (obrigações possíveis ainda não confirmadas, ou obrigações presentes que não atendem aos critérios: saída não provável ou sem estimativa confiável).
+
+> [!quote]- Texto literal: itens 19, 20 e 21 (NBC TSP 03 (R1), p. 6–7)
+> 19. As provisões podem ser diferenciadas de outros passivos, como contas a pagar e passivos derivados de apropriações por competência (accruals), devido à incerteza acerca do prazo ou do valor do desembolso futuro necessário para a sua liquidação. Por distinção: (a) contas a pagar são passivos relacionados a bens ou serviços que foram entregues ou prestados e que tenham sido faturados ou formalmente acordados com o fornecedor; e (b) obrigações por competência são passivos relacionados a bens ou serviços que foram recebidos ou prestados, mas que não foram pagos, faturados ou formalmente acordados com o fornecedor, incluindo os valores devidos aos empregados (por exemplo, valores relacionados ao pagamento de férias). Embora às vezes seja necessário estimar o valor ou o prazo das obrigações de acordo com o regime de competência, a incerteza geralmente é muito menor do que para as provisões. As obrigações por competência são geralmente reportadas como parte das contas a pagar, enquanto as provisões são reportadas separadamente.
+>
+> 20. De modo geral, todas as provisões são contingentes, porque guardam incertezas quanto ao seu prazo ou valor. Contudo, para fins desta Norma, o termo contingente é usado para ativos e passivos que não são reconhecidos, porque sua existência será confirmada somente pela ocorrência, ou não, de um ou mais eventos futuros incertos e não totalmente sob o controle da entidade. Ademais, o termo passivo contingente é utilizado para passivos que não atendam aos critérios de reconhecimento.
+>
+> 21. Esta Norma faz distinção entre:
+>
+> (a) provisões – que são reconhecidas como passivo (presumindo-se que possa ser feita uma estimativa confiável), porque são obrigações presentes e é provável que a saída de recursos que incorporam benefícios econômicos ou potencial de serviços seja necessária para liquidar a obrigação; e (b) passivos contingentes – que não são reconhecidos como passivos, porque são: (i) obrigações possíveis, mas que necessitam de confirmação se a entidade tem a obrigação presente que pode levar à saída de recursos que incorporam benefícios econômicos ou potencial de serviços; ou (ii) obrigações presentes que não satisfazem aos critérios de reconhecimento desta Norma (ou porque não é provável que seja necessária a saída de recursos que incorporam benefícios econômicos ou potencial de serviços para liquidar a obrigação, ou porque uma estimativa suficientemente confiável acerca do valor da obrigação não pode ser realizada).
+
+> [!tip]- Lupa: provisão, conta a pagar, accrual e passivo contingente
+> **A ideia em uma frase:** o que separa esses passivos é o **quanto de certeza** existe sobre a obrigação (ela existe? já foi acertada?) e sobre o **valor e o prazo**.
+>
+> **Passo a passo (itens 19 e 21):**
+> 1. Bem ou serviço entregue e **faturado ou acordado** com o fornecedor: **conta a pagar**.
+> 2. Recebido ou prestado, mas **sem fatura nem acordo formal** (ex. do PDF: férias a pagar a empregados): **obrigação por competência**. Incerteza pequena, reportada junto das contas a pagar.
+> 3. Obrigação **presente** com prazo ou valor incerto e saída **provável**, havendo estimativa confiável: **provisão**, reportada separadamente.
+> 4. Obrigação só **possível**, ou presente mas com saída improvável ou valor não mensurável: **passivo contingente** (não se reconhece; divulga, salvo saída remota).
+>
+> **O erro clássico:** (a) chamar "provisão" de qualquer passivo com valor estimado (a estimativa não basta: tem de ser prazo ou valor **incerto** e obrigação presente); (b) dizer que toda provisão é "passivo contingente" só porque o item 20 admite que as provisões têm incerteza: na norma, "contingente" é só o **não reconhecido**; (c) tratar "provisão para perdas de recebíveis" como provisão (é ajuste do ativo, item 16). Seus dois erros de 25/09 estão neste tema: marcou D numa questão da FGV (TCE-PA) cuja certa era a E, a **melhor estimativa** do desembolso para a provisão; e lançou o ativo contingente provável (R$ 433.000) no ativo, na FCC SEFAZ-CE.
+
+> [!info]- Ponte
+> - [[#Provisão]]: as três condições do item 22 e a mensuração já resumidas ali.
+> - [[#Passivo contingente × Ativo contingente]]: a tabela provável × possível × remota aplica os itens 35, 36, 39 e 100.
+> - [[#- Redução ao valor recuperável]]: os itens 75 e 80 mandam testar o impairment pelas NBC TSP 09 e 10.
+> - [[ERRO CASP]]: o caderno de 25/09 registra os dois erros do tópico (melhor estimativa da provisão; ativo contingente lançado no ativo).
 
 #### Provisão
 
@@ -662,6 +781,140 @@ D VPD Financeiras (3.4.x) / C Provisões (2.x.7.x)
 ```
 
 Reavaliada em toda data de apresentação das DCs.
+
+#### Reconhecimento da provisão (itens 22 a 34)
+
+As três condições do item 22 (obrigação presente, saída provável, estimativa confiável) estão em [[#Provisão]]; se não forem atendidas, **nenhuma provisão** é reconhecida. Os itens abaixo detalham cada uma.
+
+**Obrigação presente duvidosa** (itens 23–24, NBC TSP 03 (R1), p. 7). Quando não é claro se existe obrigação presente, presume-se que o evento passado a originou se, com todas as evidências disponíveis, <mark style="background:#fff88f">for **mais provável** que a obrigação exista</mark> na data das demonstrações. Exemplo do PDF: ação judicial, em que se consideram as evidências disponíveis, inclusive a opinião de peritos e a evidência adicional de eventos posteriores à data das DCs.
+
+- **Mais provável que exista** → reconhece a provisão (se os demais critérios forem atendidos).
+- **Mais provável que não exista** → evidencia o **passivo contingente**, a menos que a saída seja remota (item 100).
+
+**Evento passado** (itens 25–30, p. 8–9).
+
+- O **evento que cria a obrigação** é o que deixa a entidade **sem alternativa realista** a liquidá-la: só quando (a) a lei puder exigir a liquidação, ou (b) na obrigação não formalizada, o evento (que pode ser ação da entidade) cria expectativas válidas em terceiros.
+- ⚠️ <mark style="background:#fff88f">Não se provisionam despesas necessárias para operar no futuro</mark> (item 26): só existem no balanço os passivos existentes na data das DCs.
+- Só são provisões as obrigações que **existem independentemente de ações futuras** da entidade (item 27). Exemplos do PDF **com** provisão: multas ou custos de reparação por dano ambiental imposto por lei, desativação de instalação de defesa ou usina nuclear (na medida em que há dano já causado). **Sem** provisão: adequar-se a controles de emissão de gases veiculares ou instalar filtros em laboratório, porque a entidade pode evitar o gasto mudando a forma de operar.
+- A obrigação sempre envolve **terceiro** (pode ser o público em geral). A decisão da gestão **não** origina obrigação não formalizada, a menos que tenha sido **comunicada** a terceiros antes da divulgação das DCs, criando expectativa válida (item 28).
+- Um evento pode originar obrigação depois, por **nova lei** ou ato da entidade (29). Em lei ainda em minuta, a obrigação só surge quando for <mark style="background:#fff88f">praticamente certo</mark> que será promulgada como divulgada, e na prática a decisão deve **aguardar a promulgação** (30).
+
+**Saída provável e estimativa confiável** (itens 31–34, p. 9–10).
+
+- <mark style="background:#fff88f">**Provável** = a probabilidade de ocorrer é **maior** que a de não ocorrer</mark> (31). Se não é provável que a obrigação presente exista, evidencia-se o passivo contingente, salvo saída remota.
+- **Várias obrigações semelhantes** (ex. do PDF: indenização a pessoas que receberam sangue contaminado de hospital público): a probabilidade é avaliada para o **tipo de obrigação como um todo**; se é provável alguma saída para o tipo, há provisão, mesmo que a probabilidade do caso individual seja pequena (32).
+- Estimativas são parte essencial das DCs e não prejudicam a confiabilidade; salvo casos extremamente raros, a entidade determina um intervalo de resultados e estima de forma suficientemente confiável (33). Nos casos **extremamente raros** sem estimativa confiável, o passivo existe mas não é reconhecido: divulga-se como passivo contingente (34).
+
+> [!quote]- Texto literal: itens 22 a 26 (NBC TSP 03 (R1), p. 7–8)
+> 22. A provisão deve ser reconhecida quando: (a) a entidade tem obrigação presente (formalizada ou não) decorrente de evento passado; (b) for provável que seja necessária a saída de recursos que incorporam benefícios econômicos ou potencial de serviços para que a obrigação seja liquidada; e (c) uma estimativa confiável possa ser realizada acerca do valor da obrigação. Se essas condições não forem atendidas, nenhuma provisão deve ser reconhecida.
+>
+> 23. Em alguns casos, não é claro se existe ou não obrigação presente. Nesses casos, presume-se que evento passado dá origem à obrigação se, levando-se em consideração todas as evidências disponíveis, for mais provável que a obrigação exista na data das demonstrações contábeis.
+>
+> 24. Na maior parte dos casos, é claro se um evento passado originou uma obrigação presente. Contudo, em alguns casos, como, por exemplo, em ação judicial, pode ser questionável se certos eventos ocorreram ou se resultaram em obrigação presente. Nesses casos, a entidade determina se a obrigação presente existe na data das demonstrações contábeis, ao considerar todas as evidências disponíveis, incluindo, por exemplo, a opinião de peritos. A evidência considerada deve incluir qualquer evidência adicional fornecida por eventos após a data das demonstrações contábeis. Com base em tal evidência: (a) se for mais provável que a obrigação presente exista na data das demonstrações contábeis, a entidade deve reconhecer a provisão (se os critérios de reconhecimento forem atendidos); e (b) se for mais provável que nenhuma obrigação exista na data das demonstrações contábeis, a entidade deve evidenciar o passivo contingente, a menos que a possibilidade de saída de recursos que incorporem benefícios econômicos ou potencial de serviços seja remota (ver item 100).
+>
+> 25. O evento passado que leva a uma obrigação presente é denominado evento que cria obrigação. Para o evento ser caracterizado como evento que cria obrigação, é necessário que a entidade não possua alternativa realista a liquidar a obrigação criada pelo evento. Esse é o caso apenas: (a) quando a liquidação da obrigação puder ser exigida por lei; ou (b) no caso de obrigação não formalizada, quando o evento (que pode ser uma ação da entidade) cria expectativas válidas em terceiros acerca do cumprimento da obrigação pela entidade.
+>
+> 26. As demonstrações contábeis envolvem a situação patrimonial da entidade ao fim do exercício contábil, e não de sua possível posição no futuro. Assim, nenhuma provisão deve ser reconhecida para despesas que ainda necessitam ser incorridas para operar no futuro. Os únicos passivos reconhecidos no balanço patrimonial da entidade são aqueles existentes na data das demonstrações contábeis.
+
+> [!quote]- Texto literal: itens 27 a 34 (NBC TSP 03 (R1), p. 8–10)
+> 27. São reconhecidas como provisões apenas as obrigações decorrentes de eventos passados que existam independentemente das ações futuras da entidade (ou seja, a gestão futura da entidade). Exemplos de tais obrigações são multas ou custos de reparação provenientes de danos ambientais, conforme imposto pela legislação à entidade do setor público. Quando da liquidação, ambas as obrigações levam à saída de recursos que incorporam benefícios econômicos ou potencial de serviços, independentemente das ações futuras da entidade do setor público. Do mesmo modo, a entidade do setor público deve reconhecer a provisão referente às despesas de desativação de instalação de defesa ou de usina nuclear de propriedade do governo, à medida que estiver obrigada a restaurar danos já causados. Por outro lado, devido a requisitos legais, à pressão de eleitores ou ao desejo de demonstrar liderança na comunidade, a entidade pode precisar levar adiante gastos para operar de modo particular no futuro. Um exemplo corresponde à decisão por parte de entidade do setor público em se enquadrar em controles de emissão de gases poluentes veiculares. Outro corresponde a laboratório governamental que decide instalar filtros para proteger os empregados dos gases de certos produtos químicos. Pelo fato de as entidades poderem evitar o gasto futuro decorrente de suas ações futuras – por exemplo, por meio da mudança na forma de operação –, elas não possuem obrigação presente relacionada ao gasto futuro e nenhuma provisão deve ser reconhecida.
+>
+> 28. A obrigação sempre envolve outra parte a quem a obrigação é devida (terceiros). Contudo, não é necessário identificar a parte a quem a obrigação é devida – de fato, a obrigação pode ser devida ao público em geral. Como a obrigação sempre envolve o compromisso para com terceiro, a decisão da entidade (por meio de seus gestores, corpo diretivo ou entidade controladora) não origina a obrigação não formalizada na data das demonstrações contábeis, a menos que a decisão tenha sido comunicada a terceiros antes da divulgação das demonstrações contábeis, criando uma expectativa válida de que a entidade cumprirá com suas responsabilidades.
+>
+> 29. O evento que não dá origem imediata a uma obrigação pode fazê-lo posteriormente, devido a mudanças na legislação ou a ato da entidade. Por exemplo, quando o dano ambiental é causado por órgão de governo, pode inexistir obrigação de reparação. Contudo, a causa do dano se tornará o fato gerador de obrigação a partir do momento em que nova lei exigir que o dano seja reparado, ou quando o governo aceitar a responsabilidade pela reparação, de modo a criar uma obrigação não formalizada.
+>
+> 30. Quando os detalhes da nova lei proposta ainda estiverem por ser finalizados, a obrigação somente surgirá quando for praticamente certo que tal legislação será promulgada conforme a minuta divulgada. Para fins desta Norma, esse tipo de obrigação é tratado como obrigação legal. No entanto, diferenças nas circunstâncias relacionadas a essa promulgação frequentemente impossibilitam especificar um único evento que faria a promulgação da lei praticamente certa. Em muitos casos, é impossível estar praticamente certo da promulgação de legislação até que o fato ocorra. Desse modo, qualquer decisão sobre a existência de obrigação deve aguardar a promulgação da lei proposta.
+>
+> 31. Para que o passivo se qualifique para reconhecimento, é necessário haver não apenas a obrigação presente, mas também a possibilidade de saída de recursos que incorporam benefícios econômicos ou potencial de serviços para liquidar essa obrigação. Para fins desta Norma, a saída de recursos ou outro evento é considerado como provável se a probabilidade de o evento ocorrer for maior que a de não ocorrer. Quando não for provável que a obrigação presente exista, a entidade deve evidenciar o passivo contingente, a menos que a possibilidade de saída de recursos que incorporam benefícios econômicos ou potencial de serviços seja remota (ver item 100).
+>
+> 32. Existindo várias obrigações semelhantes (por exemplo, a obrigação do governo para compensar indivíduos que receberam sangue contaminado de hospital público), a probabilidade de que a saída de recursos seja necessária para liquidar a obrigação deve ser determinada ao se considerar o tipo de obrigação como um todo. Embora a probabilidade de saída de recursos para o caso específico seja pequena, é provável que alguma saída de recursos seja necessária para liquidar o tipo de obrigação como um todo. Nesse caso, a provisão deve ser reconhecida (se os demais critérios de reconhecimento forem atendidos).
+>
+> 33. O uso de estimativas é uma parte essencial da elaboração das demonstrações contábeis e não prejudica a sua confiabilidade. Isso é especialmente válido no caso das provisões, que, por natureza, têm mais incerteza que a maior parte dos demais ativos e passivos. Com exceção de casos extremamente raros, a entidade é capaz de determinar um intervalo de possíveis resultados e, desse modo, pode realizar a estimativa da obrigação que seja suficientemente confiável para uso no reconhecimento da provisão.
+>
+> 34. Nos casos extremamente raros em que nenhuma estimativa confiável possa ser realizada, há a existência de passivo que não pode ser reconhecido. Esse passivo deve ser divulgado como passivo contingente (ver item 100).
+
+> [!tip]- Lupa: obrigação presente, evento passado e gasto futuro
+> **A ideia em uma frase:** só vira provisão a obrigação que **já existe** no fim do exercício, por um fato passado, e que a entidade **não consegue evitar** só mudando a forma de agir.
+>
+> **Passo a passo (exemplos do PDF):**
+> 1. Há obrigação **presente**? Se for duvidoso, conte as evidências (inclusive peritos e fatos posteriores à data das DCs): se for **mais provável que exista**, siga; se for mais provável que não exista, é contingente.
+> 2. O fato passado deixou a entidade **sem alternativa realista**? Lei que exija a liquidação, ou expectativa válida criada em terceiros (decisão **comunicada** antes da divulgação das DCs).
+> 3. A obrigação independe de ações futuras? Dano ambiental já causado e imposto por lei: provisão. Filtros ou adequação a controle de emissões, por decisão da própria entidade: **sem provisão** (evitável).
+> 4. Saída **provável** (maior que 50%) e valor estimável? Então a provisão é reconhecida.
+>
+> **O erro clássico:** (a) provisionar o custo de **operar no futuro** (item 26); (b) tratar decisão interna da gestão, não comunicada, como obrigação não formalizada (item 28); (c) reconhecer obrigação por lei ainda em minuta (só com promulgação praticamente certa, e na prática depois de promulgada); (d) confundir "provável" com "possível": provável é >50%, e o possível fica no contingente.
+
+#### Mensuração da provisão (itens 44 a 60)
+
+**Melhor estimativa** (itens 44–49, NBC TSP 03 (R1), p. 11–13). <mark style="background:#fff88f">O valor da provisão é a **melhor estimativa** do desembolso necessário para liquidar a obrigação presente na data das DCs</mark> (44): o valor que a entidade racionalmente pagaria para liquidar a obrigação ou transferi-la a terceiro (45). Vem do julgamento da administração, da experiência com casos similares e, às vezes, de peritos independentes, considerando também eventos posteriores à divulgação (46).
+
+- **Grande população de itens:** pondera-se todos os resultados possíveis, o **valor esperado**. Intervalo contínuo em que cada ponto é tão provável quanto outro: usa-se o **ponto médio** (47).
+- **Obrigação única:** o resultado individual **mais provável** pode ser a melhor estimativa, mas se consideram os outros resultados; sendo outros mais ou menos prováveis, a estimativa fica **maior ou menor** (48). Ex. do PDF: reparo de defeito grave em navio construído para outro governo; o mais provável é $100.000, mas pode-se provisionar mais se houver chance significativa de novas tentativas.
+- A provisão é mensurada **antes dos impostos** ou equivalentes (49).
+
+Exemplo do PDF (item 46, p. 12): laboratório do governo fornece equipamentos de ultrassom com garantia de seis meses. Defeitos pequenos em todos os equipamentos custariam $1 milhão; grandes, $4 milhões. Pela experiência: 75% sem defeito, 20% pequenos defeitos, 5% grandes. Avalia-se a probabilidade para a operação **como um todo** (item 32).
+
+| Cenário | Probabilidade | Custo de reparo | Parcela do valor esperado |
+| --- | --- | --- | --- |
+| Sem defeitos | 75% | 0 | 0 |
+| Pequenos defeitos | 20% | $1.000.000 | $200.000 |
+| Grandes defeitos | 5% | $4.000.000 | $200.000 |
+| **Valor esperado** | | | **$400.000** |
+
+O PDF dá a conta (75% de 0%) + (20% de $1 milhão) + (5% de $4 milhões) = **$400.000**; as parcelas por linha foram calculadas a partir desses dados.
+
+**Riscos e incertezas** (50–52, p. 13). Devem ser considerados na melhor estimativa. Há cuidado para não **superavaliar** ativos e receitas nem **subestimar** passivos e despesas, mas ⚠️ <mark style="background:#fff88f">a incerteza não justifica provisões em excesso nem superavaliação deliberada</mark> do passivo; também se evita **duplicar** ajustes para riscos. As incertezas sobre o valor devem ser divulgadas (item 98(b)).
+
+**Valor presente** (53–57, p. 13–14). Quando o efeito do tempo é material, a provisão é o **valor presente** dos desembolsos esperados. Quanto mais próxima a liquidação, mais onerosa a provisão comparada a outra de igual valor e prazo mais longo; a provisão descontada cresce a cada ano (o aumento é divulgado, item 97(e), e reconhecido como despesa financeira, já visto em [[#Provisão]]). A **taxa de desconto** reflete as avaliações atuais de mercado do valor do dinheiro no tempo e os **riscos específicos do passivo**, e <mark style="background:#fff88f">não pode espelhar riscos já ajustados no fluxo de caixa</mark> (56). Se há tributos sobre o excedente, a taxa é **antes dos tributos** (57).
+
+**Eventos futuros** (58–60, p. 14). Refletem-se no valor da provisão os eventos futuros que afetem o desembolso **se houver evidência suficientemente objetiva** de que ocorrerão. Exemplos do PDF: indexação à inflação (se as taxas estimadas forem prováveis) e redução de custos por experiência com tecnologia **existente**; não se antecipa tecnologia completamente nova sem evidência objetiva. **Nova regulamentação** só entra se houver evidência objetiva do que ela exige **e** de que sua entrada em vigor é praticamente certa; em muitos casos, só com a lei promulgada.
+
+> [!quote]- Texto literal: itens 44 a 52 (NBC TSP 03 (R1), p. 11–13)
+> 44. O valor reconhecido como provisão deve corresponder à melhor estimativa de desembolso necessário para liquidar a obrigação presente na data das demonstrações contábeis.
+>
+> 45. A melhor estimativa do desembolso necessário para a liquidação da obrigação presente corresponde ao valor que a entidade racionalmente pagaria para, na data do balanço, liquidar a obrigação ou para transferi-la para um terceiro. Frequentemente é impossível, ou proibitivamente dispendioso, liquidar ou transferir a obrigação na data das demonstrações contábeis. Entretanto, a estimativa do valor que a entidade racionalmente pagaria para liquidar ou transferir a obrigação produz a melhor estimativa do desembolso necessário à liquidação da obrigação presente na data das demonstrações contábeis.
+>
+> 46. As estimativas dos resultados e efeitos financeiros são determinadas pelo julgamento da administração da entidade, complementados pela experiência de casos similares e, em alguns casos, por relatórios de peritos independentes. A evidência considerada deve incluir qualquer evidência adicional fornecida por eventos subsequentes à divulgação das demonstrações contábeis. Exemplo: Um laboratório médico do governo fornece equipamentos de ultrassom para centros médicos e hospitais, públicos e privados, com base na recuperação total dos custos. O equipamento é fornecido com a garantia segundo a qual os centros médicos e hospitais são cobertos pelos custos dos reparos de quaisquer defeitos que surjam nos primeiros seis meses após a aquisição dos aparelhos. Se pequenos defeitos forem identificados em todos os equipamentos fornecidos, os custos de reparo seriam de $1 milhão. Se grandes defeitos forem identificados em todos os equipamentos fornecidos, os custos de reparos seriam de $4 milhões. A experiência passada do laboratório e as expectativas futuras indicam que, para o próximo ano, 75% dos equipamentos não apresentarão defeitos, 20% apresentarão pequenos defeitos e 5% dos equipamentos apresentarão grandes defeitos. Conforme o item 32, o laboratório avalia a probabilidade de desembolso para as operações como um todo. O valor esperado para o custo de reparos é de: (75% de 0%) + (20% de $1 milhão) + (5% de $4 milhões) = $400.000
+>
+> 47. Incertezas acerca dos montantes a serem reconhecidos como provisões são tratadas de várias formas conforme as circunstâncias. Quando a provisão mensurada envolve grande população de itens, a obrigação deve ser estimada ponderando-se todos os possíveis resultados. Esse método estatístico corresponde ao "valor esperado". A provisão, portanto, será diferente se a probabilidade de perda em certa quantidade for, por exemplo, de 60% ou 90%. Quando houver um intervalo contínuo de resultados possíveis, e cada ponto naquele intervalo for tão provável quanto qualquer outro, deve ser usado o ponto médio da escala.
+>
+> 48. Quando uma única obrigação estiver sendo mensurada, o resultado individual mais provável pode ser a melhor estimativa do passivo. Entretanto, mesmo nesse caso, a entidade deve considerar outros resultados possíveis. Quando outros resultados possíveis forem mais ou menos prováveis que o resultado esperado, a estimativa deve ser um valor maior ou menor. Por exemplo, se o governo tiver que corrigir um defeito grave em navio que foi construído para outro governo, o resultado individual mais provável, considerando-se que o reparo seja bem-sucedido de primeira, corresponderia ao custo de $100.000. Contudo, a provisão para o valor maior pode ser feita se houver uma chance significativa de que tentativas futuras sejam necessárias.
+>
+> 49. A provisão deve ser mensurada antes dos impostos ou equivalentes. Orientação sobre como lidar com os efeitos dos tributos da provisão não é apresentada nesta Norma.
+>
+> 50. Os riscos e as incertezas que inevitavelmente estejam relacionados a eventos e circunstâncias devem ser levados em consideração ao procurar obter a melhor estimativa da provisão.
+>
+> 51. Riscos descrevem a variabilidade dos resultados. Uma nova avaliação dos riscos pode aumentar o valor com que o passivo é mensurado. Cuidados são necessários ao se realizar julgamentos em condições de incertezas, de modo que as receitas ou os ativos não sejam superavaliados, e que as despesas ou passivos não sejam subestimados. Entretanto, a incerteza não justifica a criação de provisões em excesso ou de deliberada superavaliação dos passivos. Por exemplo, se os custos projetados de resultado particular adverso forem estimados em base prudente, o resultado não é deliberadamente tratado como mais provável que o caso real. É necessário cuidado para evitar duplicidades em ajustes para riscos e incertezas que consequentemente superavaliem a provisão.
+>
+> 52. A evidenciação das incertezas que cercam o valor dos desembolsos deve ser feita em conformidade com o item 98(b).
+
+> [!quote]- Texto literal: itens 53 a 60 (NBC TSP 03 (R1), p. 13–14)
+> 53. Quando o efeito do tempo no dinheiro for material, o valor da provisão deve corresponder ao valor presente dos desembolsos que se espera que sejam exigidos para liquidar a obrigação.
+>
+> 54. Quando o efeito do tempo no dinheiro for material, o valor da provisão deve corresponder ao valor presente dos desembolsos que se espera que sejam exigidos para liquidar a obrigação. Em virtude do valor do dinheiro no tempo, provisões cuja estimativa de liquidação seja próxima na data do balanço são mais onerosas que provisões de igual valor, porém com expectativa de vencimento mais longo. Em função disso, as provisões devem ser descontadas quando o efeito for material. Quando a provisão for descontada por um período, seu valor presente aumentará a cada ano, conforme se aproxime da data de liquidação esperada.
+>
+> 55. O item 97(e) desta Norma exige a evidenciação do aumento, durante o período, no montante descontado que surge com o passar do tempo.
+>
+> 56. A taxa de desconto deve corresponder à taxa que reflita as atuais avaliações de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos para o passivo. A taxa de desconto não deve espelhar os riscos para estimativas de fluxo de caixa futuros que tenham sido ajustadas.
+>
+> 57. Em algumas jurisdições, tributos sobre a renda ou equivalentes são cobrados sobre os excedentes da entidade do setor público para o período. Quando tais tributos são cobrados de entidades do setor público, a taxa de desconto selecionada deve ser uma taxa antes dos tributos.
+>
+> 58. Eventos futuros que possam afetar o valor necessário para a liquidação de obrigação devem estar refletidos no montante da provisão, sempre que existir evidência suficientemente objetiva de que eles irão ocorrer.
+>
+> 59. Eventos futuros esperados podem ser particularmente importantes na mensuração de provisões. Por exemplo, certas obrigações poder ser indexadas para compensar credores pelos efeitos da inflação ou de outras alterações específicas de preços. Se houver evidência suficiente de que as taxas de inflação estimadas sejam prováveis, isso deve ser refletido no valor da provisão. Outro exemplo de eventos futuros que afetam o montante da provisão é quando o governo acredita que o custo da limpeza de alcatrão, cinzas e outros agentes poluentes associados à fábrica de gás, no fim de sua vida útil, será reduzido por futuras mudanças tecnológicas. Nesse caso, o montante reconhecido reflete o custo tecnicamente qualificado que analistas e técnicos razoavelmente estimam que serão incorridos, levando-se em conta toda evidência como a tecnologia disponível no momento da limpeza. Assim, é apropriado incluir, por exemplo, reduções esperadas de custos associados com o aumento de experiência em aplicar a tecnologia existente ou o custo estimado de aplicar tecnologia existente para uma operação maior ou mais complexa que a realizada anteriormente. No entanto, a entidade não deve antecipar o desenvolvimento de tecnologia completamente nova para limpeza, a menos que seja respaldada por evidência suficientemente objetiva.
+>
+> 60. Os efeitos de eventual nova regulamentação que possa afetar o valor de uma obrigação existente do governo ou de entidade específica do setor público devem ser levados em consideração, quando da mensuração, sempre que houver suficiente evidência objetiva de que a regulamentação entrará em vigor. A variedade de circunstâncias que surgem torna praticamente impossível determinar um único evento que proporcionará evidência objetiva suficiente em todos os casos. Evidência é necessária tanto para (a) o que é demandado pela regulamentação quanto para (b) que a sua implementação seja praticamente certa. Em muitos casos, evidência objetiva suficiente não existirá até que a nova legislação seja promulgada.
+
+> [!tip]- Lupa: valor esperado × resultado mais provável
+> **A ideia em uma frase:** em população grande de casos iguais se pondera tudo (valor esperado); em obrigação única se parte do resultado mais provável e se ajusta para mais ou para menos.
+>
+> **Passo a passo (exemplo do ultrassom, PDF p. 12):**
+> 1. Liste os cenários e as probabilidades: 75% sem defeito, 20% pequenos defeitos ($1 milhão), 5% grandes ($4 milhões).
+> 2. Multiplique cada custo pela probabilidade e some: 0 + $200.000 + $200.000 = **$400.000**.
+> 3. Esse é o valor da provisão (operação como um todo, item 32). Se o desconto for material, leve-o a valor presente, com taxa de mercado que **não** repita o risco já posto no fluxo.
+> 4. Antes dos tributos (item 49).
+>
+> **O erro clássico:** (a) usar o cenário mais provável (75% sem defeito) numa população grande e provisionar **zero**; (b) aplicar o valor esperado a uma obrigação **única** sem olhar os outros resultados (o item 48 manda ajustar para mais ou menos); (c) descontar com taxa que já embute o risco do fluxo (duplicidade); (d) incluir ganho esperado de alienação de ativo na provisão (ver [[#Reembolso, mudança e uso]]). Foi a mensuração pela **melhor estimativa** que você errou em 25/09 (FGV TCE-PA).
 
 #### Passivo contingente × Ativo contingente
 
@@ -692,6 +945,148 @@ Ativo contingente     D Atos Potenciais Ativos (7.1.1) / C Execução de Atos Po
 
 Se um passivo contingente antes possível/remoto se tornar **provável**, vira **provisão** no período da mudança de probabilidade.
 
+**Passivo contingente: regras complementares** (itens 35–38 e 68, NBC TSP 03 (R1), p. 10 e 16). O passivo contingente **não é reconhecido** (35) e é evidenciado, a menos que a saída seja remota (36).
+
+- **Obrigação conjunta e solidária** (37 e 68): a parcela que se espera seja liquidada pelos **demais responsáveis** é passivo contingente. A entidade reconhece **provisão** apenas para a parte em que é provável a saída de recursos (salvo as raras situações sem estimativa confiável). Ex. do PDF: dívida de empreendimento conjunto (*joint venture*).
+- **Reavaliação contínua** (38): se a saída ficar provável para item antes tratado como contingente, a **provisão** é reconhecida nas demonstrações do período em que a probabilidade mudou. Ex. do PDF: governo local que descumpriu lei ambiental, sem certeza de dano; quando o dano e a necessidade de reparação ficam claros, reconhece-se a provisão.
+
+**Ativo contingente** (itens 39–43, p. 11). Não se reconhece (39). Costuma decorrer de eventos não planejados ou inesperados, fora do controle total da entidade, que dão origem à possibilidade de entrada de recursos; ex. do PDF: reivindicação por processo legal de resultado incerto (40). Não se reconhece porque poderia gerar receita que **nunca será realizada**; quando a realização da receita é <mark style="background:#fff88f">virtualmente certa</mark>, o ativo deixa de ser contingente e o reconhecimento é adequado (41). Evidencia-se quando a entrada for **provável** (42). É reavaliado continuamente: se a entrada for **praticamente certa** e o valor mensurável, ativo e receita são reconhecidos no período da mudança; se ficar provável, evidencia-se (43). O Apêndice 2 (p. 25–26) resume em [[#Árvore de decisão e quadros do apêndice]].
+
+⚠️ O PDF usa "virtualmente certa" (item 41) e "praticamente certo" (item 43) para o mesmo degrau, acima de "provável".
+
+> [!quote]- Texto literal: itens 35 a 43 (NBC TSP 03 (R1), p. 10–11)
+> 35. A entidade não deve reconhecer passivos contingentes.
+>
+> 36. O passivo contingente deve ser evidenciado, conforme exigido pelo item 100, a menos que seja remota a possibilidade de saída de recursos que incorporam benefícios econômicos ou potencial de serviços.
+>
+> 37. Quando a entidade é conjunta e solidariamente responsável pela obrigação, a parcela da obrigação que se espera ser liquidada pelos demais responsáveis é tratada como passivo contingente. Por exemplo, no caso de dívida relacionada a empreendimento conjunto (joint venture), a parcela da obrigação que se espera ser cumprida pelas demais participantes do empreendimento é tratada como passivo contingente. A entidade deve reconhecer a provisão para a parte da obrigação para a qual é provável a saída de recursos que incorporam benefícios econômicos ou potencial de serviços, com exceção das raras circunstâncias em que nenhuma estimativa confiável possa ser realizada.
+>
+> 38. Passivos contingentes podem desenvolver-se de modo distinto do inicialmente esperado. Portanto, são continuamente avaliados para determinar se a saída de recursos que incorporam benefícios econômicos ou potencial de serviço se tornou provável. Se ficar provável que a saída de benefícios econômicos ou de potencial de serviços será exigida para um item previamente tratado como passivo contingente, a provisão deve ser reconhecida nas demonstrações contábeis do período em que ocorreu a mudança na probabilidade (com exceção dos casos extremamente raros em que nenhuma estimativa confiável puder ser feita). Por exemplo, a entidade do governo local pode ter desobedecido a uma lei ambiental, mas ainda não é certo se houve algum dano ambiental. Quando posteriormente ficar clara a ocorrência de danos e a necessidade de reparação, a entidade deve reconhecer a provisão, porque a saída de benefícios econômicos passou a ser provável.
+>
+> 39. A entidade não deve reconhecer ativos contingentes.
+>
+> 40. Ativos contingentes usualmente decorrem de eventos não planejados ou inesperados que: (a) não estejam totalmente sob controle da entidade; e (b) dão origem à possibilidade da entrada de recursos econômicos ou potencial de serviços para a entidade. Um exemplo corresponde a uma reivindicação da entidade por meio de processos legais, em que o resultado é incerto.
+>
+> 41. Ativos contingentes não devem ser reconhecidos nas demonstrações contábeis, uma vez que podem resultar no reconhecimento de receitas que nunca virão a ser realizadas. Entretanto, quando a realização da receita é virtualmente certa, o ativo não é mais ativo contingente e seu reconhecimento é adequado.
+>
+> 42. O ativo contingente deve ser evidenciado, conforme exigido pelo item 105, quando a entrada de recursos que incorporam benefícios econômicos ou potencial de serviços for provável.
+>
+> 43. Ativos contingentes são reavaliados continuamente para assegurar que os reflexos de sua evolução sejam adequadamente apresentados nas demonstrações contábeis. Se for praticamente certo que a entrada de benefícios econômicos ou potencial de serviços surgirá e que o valor do ativo pode ser mensurado corretamente, o ativo e a receita relacionada devem ser reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança. Se a entrada de benefícios econômicos ou potencial de serviços se torna provável, a entidade deve evidenciar o ativo contingente (verificar o item 105).
+>
+> 68. Como referido no item 37, a obrigação pela qual a entidade esteja conjunta e solidariamente responsável é um passivo contingente, uma vez que se espera que a obrigação seja liquidada pelas outras partes.
+
+> [!tip]- Lupa: obrigação solidária, só a sua parte vira provisão
+> **A ideia em uma frase:** na obrigação conjunta e solidária, a entidade provisiona **a parte que ela mesma vai pagar**; o que se espera que os outros paguem fica como passivo contingente.
+>
+> **Passo a passo (números do exemplo são `exemplo ilustrativo (sem lastro)`):**
+> 1. Dívida conjunta e solidária de R$ 1.000, em que se espera que os demais responsáveis paguem R$ 600 e a entidade R$ 400.
+> 2. A parte da entidade (R$ 400), com saída **provável** e estimativa confiável, vira **provisão** de R$ 400.
+> 3. Os R$ 600 esperados dos outros são **passivo contingente**: não entram no balanço; divulgam-se, salvo saída remota.
+> 4. Se mais tarde ficar provável que os outros não pagarão e a saída da entidade aumentar, a reavaliação contínua (item 38) leva a parcela adicional a provisão no período da mudança.
+>
+> **O erro clássico:** provisionar o total da dívida solidária, ou ignorar a parcela contingente (que ainda exige divulgação). Foi o que a FCC cobrou em SEFAZ-CE na "parcela própria do Estado" (R$ 450.000), que você errou em 25/09 ao pôr o ativo contingente provável (R$ 433.000) no ativo: lembre que o ativo contingente provável **só se divulga**.
+
+#### Reembolso, mudança e uso
+
+**Alienação esperada de ativo** (itens 61–62, NBC TSP 03 (R1), p. 15). <mark style="background:#fff88f">Ganhos decorrentes de alienações esperadas de ativos **não** entram na mensuração da provisão</mark>, mesmo que a alienação esteja ligada ao evento que cria a obrigação; reconhecem-se nos momentos que a NBC TSP do ativo especificar.
+
+**Reembolso** (63–68, p. 15–16). Quando se espera que um terceiro (seguro, cláusula de indenização, garantia de fornecedor) reembolse parte ou todo o desembolso:
+
+- o reembolso só é reconhecido quando for <mark style="background:#fff88f">virtualmente certo</mark> que será recebido se a entidade liquidar a obrigação;
+- é tratado como **ativo à parte** (não se abate do passivo), e o valor reconhecido **não pode exceder** a provisão (63);
+- na demonstração de desempenho, a despesa da provisão é apresentada **líquida** do reembolso (64);
+- na maior parte dos casos a entidade continua responsável pela totalidade: a provisão é reconhecida no **valor total** e o ativo do reembolso à parte quando o recebimento for praticamente certo (66);
+- se a entidade **não responde** pelos custos caso o terceiro deixe de pagar, não há passivo sobre eles e **não entram** na provisão (67).
+
+Quadro do Apêndice 2 (p. 26, "acompanha, mas não faz parte" da Norma):
+
+| Situação | Tratamento |
+| --- | --- |
+| A entidade **não tem obrigação** pela parcela a ser reembolsada | não há passivo sobre ela (item 67); nenhuma divulgação é exigida |
+| A obrigação permanece com a entidade e é **certo** que o reembolso será recebido se ela liquidar a provisão | reembolso é **ativo separado** na demonstração da situação patrimonial, compensável contra a despesa na demonstração do desempenho, sem exceder o passivo (63 e 64); divulga-se o reembolso e o valor reconhecido (98(c)) |
+| A obrigação permanece com a entidade e o reembolso **não é certo** | o reembolso **não** é reconhecido como ativo (63); o reembolso previsto é divulgado (98(c)) |
+
+**Mudança na provisão** (69–70, p. 16). Revisa-se **em cada data das DCs** e ajusta-se à melhor estimativa do momento; se **deixar de ser provável** a saída de recursos, a provisão é **revertida** (69). Com desconto a valor presente, o valor contábil aumenta a cada período e esse aumento é **despesa financeira** (70).
+
+**Uso da provisão** (71–72). Só se usa para os desembolsos para os quais foi **originalmente reconhecida**; ajustar contra ela gastos de outro propósito esconderia o impacto de eventos diferentes.
+
+> [!quote]- Texto literal: itens 61, 63, 64, 66, 67, 69, 70 e 71 (NBC TSP 03 (R1), p. 15–16)
+> 61. Ganhos decorrentes de alienações esperadas de ativos não devem ser levados em consideração ao se mensurar a provisão.
+>
+> 63. Quando se espera que o desembolso efetuado para se liquidar a obrigação, parte ou todo o valor seja reembolsado por um terceiro, tal reembolso deve ser reconhecido quando, e apenas quando, for virtualmente certo que será recebido se a entidade liquidar a obrigação. O reembolso deve ser tratado como ativo à parte. O valor reconhecido para o reembolso não pode exceder o montante da provisão.
+>
+> 64. Na demonstração de desempenho do exercício, as despesas relacionadas a provisões devem ser apresentadas líquidas dos valores reconhecidos como reembolsos.
+>
+> 66. Na maior parte dos casos, a entidade permanecerá responsável pela totalidade do valor em questão, devendo liquidar a obrigação em sua totalidade, caso o terceiro deixe de efetuar o pagamento por qualquer razão. Nesse caso, a provisão deve ser reconhecida no valor total da obrigação e o ativo separado para o reembolso esperado deve ser reconhecido quando seu recebimento for praticamente certo se a entidade liquidar o passivo.
+>
+> 67. Em alguns casos, a entidade não é responsável pelos custos em questão caso o terceiro deixe de efetuar o pagamento. Nesse caso, a entidade não tem nenhum passivo referente a esses custos – que, por isso, não serão incluídos na provisão.
+>
+> 69. Provisões devem ser revisadas na data das demonstrações contábeis e ajustadas para refletir a melhor estimativa no momento. Se não for mais provável que a saída de recursos que incorporam benefícios econômicos ou potencial de serviços seja exigida para liquidar a obrigação, a provisão deve ser revertida.
+>
+> 70. Quando o desconto a valor presente for utilizado, o valor contábil da provisão aumenta a cada período para refletir o transcurso do tempo. Esse aumento deve ser reconhecido como despesa financeira.
+>
+> 71. A provisão deve ser usada somente para os desembolsos para os quais a provisão foi originalmente reconhecida.
+
+> [!tip]- Lupa: reembolso, ativo à parte e despesa líquida
+> **A ideia em uma frase:** a provisão fica pelo valor **inteiro** da obrigação; o reembolso entra à parte, como ativo, só quando for virtualmente certo, e só a **despesa** aparece líquida.
+>
+> **Passo a passo (números do exemplo são `exemplo ilustrativo (sem lastro)`):**
+> 1. Obrigação de R$ 100, e a seguradora reembolsará R$ 80 (recebimento virtualmente certo, se a entidade liquidar).
+> 2. Balanço: **provisão de R$ 100** (passivo) e **ativo de R$ 80** (reembolso), separados, sem compensar.
+> 3. Demonstração de desempenho: despesa de provisão R$ 100 apresentada **líquida** do reembolso R$ 80, ou seja, R$ 20.
+> 4. Se o reembolso fosse apenas provável, **não** haveria ativo: só se divulgaria o reembolso previsto. Se a entidade não respondesse pela parcela, ela nem entraria na provisão.
+>
+> **O erro clássico:** (a) reduzir o passivo pelo reembolso (compensar no balanço); (b) reconhecer o reembolso só porque é **provável** (exige virtualmente certo); (c) reconhecer reembolso maior que a provisão; (d) contar o ganho de uma venda esperada de ativo na mensuração da provisão.
+
+> [!info]- Ponte
+> - [[#- Variação patrimonial]]: a reversão de provisão reduz o passivo e é variação patrimonial **aumentativa** (já registrado no caderno de erros do CASP, em [[ERRO CASP]]).
+> - [[#Provisão]]: a despesa financeira do AVP (item 70) já está em "D VPD Financeiras / C Provisões".
+> - [[#Passivo contingente × Ativo contingente]]: o item 38 (contingente que fica provável vira provisão) completa a regra.
+
+#### Perda futura e contrato oneroso
+
+**Perda operacional futura** (itens 73–75, NBC TSP 03 (R1), p. 16–17). <mark style="background:#fff88f">Não se reconhece provisão para perdas decorrentes de atividades operacionais futuras</mark> (73): elas não atendem à definição de passivo (item 18) nem ao critério geral do item 22 (74). A expectativa de perdas líquidas é indício de que ativos usados podem ter perdido valor: a entidade **testa a recuperabilidade** pelas NBC TSP 09 (não gerador de caixa) ou 10 (gerador de caixa) (75).
+
+**Contrato oneroso** (itens 76–80 e 79A, p. 17).
+
+- Se o contrato é oneroso, a **obrigação presente líquida de recuperações/reembolsos** é reconhecida e mensurada como **provisão** (76); isso vale **só** para contratos onerosos (77).
+- Muitos contratos podem ser cancelados sem compensação (ex. ordens de compra rotineiras): não há obrigação. Quando o contrato é oneroso, entra no alcance da norma e o passivo existe; <mark style="background:rgba(255,0,0,0.25)">contratos a executar **não onerosos** ficam fora</mark> (78).
+- <mark style="background:#fff88f">Contrato oneroso</mark>: custos **inevitáveis** excedem os benefícios econômicos ou o potencial de serviços a receber. Os custos inevitáveis refletem o **menor custo líquido de encerramento**: o **menor** entre o custo de cumprir o contrato e o custo de qualquer compensação ou penalidade pelo não cumprimento (79).
+- **Custo de cumprimento** (79A): custos que se relacionam **diretamente** com o contrato: (a) custos incrementais (ex.: mão de obra direta e materiais); e (b) alocação de outros custos diretamente relacionados (ex.: depreciação de item do imobilizado usado no contrato).
+- ⚠️ **Antes** de constituir a provisão do contrato oneroso, reconhece-se qualquer **perda por redução ao valor recuperável** dos ativos inerentes a esse contrato (NBC TSP 09 e 10) (80).
+
+> [!quote]- Texto literal: itens 73 a 80 (NBC TSP 03 (R1), p. 16–17)
+> 73. Provisões não devem ser reconhecidas para perdas decorrentes de atividades operacionais futuras.
+>
+> 74. Perdas decorrentes de operações futuras não atendem à definição de passivos, conforme o item 18, e ao critério geral para reconhecimento de provisões, conforme o item 22.
+>
+> 75. A expectativa de perdas líquidas das atividades operacionais futuras é uma indicação de que certos ativos utilizados nessas atividades podem ter sofrido redução de valor ou não ser recuperáveis. A entidade deve testar a recuperabilidade desses ativos, de acordo com a NBC TSP 09 – Redução ao Valor Recuperável de Ativo Não Gerador de Caixa ou a NBC TSP 10 – Redução ao Valor Recuperável de Ativo Gerador de Caixa, conforme o caso.
+>
+> 76. Se a entidade possui contrato que é oneroso, a obrigação presente (líquida de recuperações/reembolsos) desse contrato deve ser reconhecida e mensurada como provisão.
+>
+> 77. O item 76 aplica-se somente aos contratos onerosos.
+>
+> 78. Muitos contratos relacionados a transações com contraprestação (por exemplo, algumas ordens de compra rotineiras) podem ser cancelados sem que seja paga compensação a um terceiro, de modo a inexistir obrigação. Já outros estabelecem tanto direitos quanto obrigações para cada uma das partes do contrato. Quando o contrato ficar caracterizado como oneroso, ele entra no alcance desta Norma, e o passivo existe e deve ser reconhecido. <mark style="background:rgba(255,0,0,0.25)">Contratos a executar não onerosos não se encaixam no alcance desta Norma.</mark>
+>
+> 79. Contrato oneroso é definido por esta Norma como aquele em que existem custos inevitáveis para o cumprimento de obrigações, excedendo os benefícios econômicos ou potencial de serviços a serem recebidos no curso da execução do contrato. Desse modo, a obrigação atual líquida de recuperações deve ser reconhecida como provisão, conforme estabelece o item 76. Os custos inevitáveis do contrato refletem o menor custo líquido de encerramento do contrato, e este é determinado com base no custo de cumprir o contrato ou no custo de qualquer compensação/penalidades decorrentes do seu não cumprimento, dos dois o menor. 79A O custo de cumprimento de um contrato compreende os custos que se relacionam diretamente com o contrato. Os custos que se relacionam diretamente com um contrato consistem em: (a) custos incrementais de cumprimento desse contrato (por exemplo, mão de obra direta e materiais); e (b) alocação de outros custos que se relacionam diretamente com o cumprimento de contratos (por exemplo, uma alocação do encargo de depreciação para um item de propriedade, planta e equipamento usado no cumprimento desse contrato, entre outros).
+>
+> 80. Antes da provisão para contrato oneroso ser estabelecida separadamente, a entidade deve reconhecer qualquer perda por redução ao valor recuperável que tenha ocorrido nos ativos inerentes a esse contrato (ver NBC TSP 09 e NBC TSP 10).
+
+> [!tip]- Lupa: contrato oneroso e o "menor custo de encerramento"
+> **A ideia em uma frase:** se cumprir o contrato custa mais do que ele traz, a perda já é inevitável e entra como provisão agora, mas só pelo **menor** caminho de sair dele (cumprir ou pagar a penalidade).
+>
+> **Passo a passo (números são `exemplo ilustrativo (sem lastro)`, escolhidos para o mesmo resultado em qualquer leitura de "líquido"):**
+> 1. Contrato em que cumprir custa R$ 120 e os benefícios esperados são R$ 80: é **oneroso** (custos inevitáveis acima dos benefícios).
+> 2. Rescindir custaria R$ 30 de penalidade.
+> 3. Custos inevitáveis = o **menor** entre cumprir e a compensação/penalidade: **R$ 30**. A provisão é de R$ 30.
+> 4. Antes disso, se os ativos usados no contrato perderam valor, reconhece-se o **impairment** primeiro (item 80). Para o custo de cumprir contam apenas custos **diretamente relacionados** ao contrato (mão de obra direta, materiais, depreciação de ativo usado nele).
+>
+> **O erro clássico:** (a) provisionar a perda de uma operação **futura** que apenas dará prejuízo (item 73): sem contrato oneroso, não há provisão, só o teste de recuperabilidade (item 75); (b) provisionar o custo total do contrato, em vez do **menor** custo líquido de encerramento; (c) esquecer o impairment dos ativos do contrato antes da provisão; (d) aplicar a regra a contrato a executar **não oneroso** (fora do alcance, item 78).
+
+> [!info]- Ponte
+> - [[#- Redução ao valor recuperável]]: as NBC TSP 09 e 10 dos itens 75 e 80; o teste vem **antes** da provisão do contrato oneroso.
+> - [[#Alcance e definições]]: contrato a executar × contrato oneroso e a exceção do item 1(c).
+
 #### Situações específicas — Reestruturação
 
 Registra provisão quando for provável a saída de recursos. Obrigação **não formalizada** só surge com **plano formal** e expectativa válida criada — ao começar a implantação ou anunciar as características principais.
@@ -700,8 +1095,94 @@ Registra provisão quando for provável a saída de recursos. Obrigação **não
 
 **Não entram** na provisão de reestruturação: novo treinamento/realocação, marketing, investimento em novos sistemas — são custos da condução **futura** da atividade, não passivos na data das DCs.
 
+**Reestruturação: complementos da R1** (itens 81–96, NBC TSP 03 (R1), p. 18–20). Complementa o resumo acima, sem repeti-lo.
+
+- **Exemplos** (81): fim de uma atividade ou serviço; fechamento de sucursal ou de agência governamental em local específico, ou realocação de atividades; mudanças na estrutura de gestão (ex.: eliminar um nível gerencial); reorganizações fundamentais com efeito material na natureza e no foco das operações. A provisão só é reconhecida se os critérios gerais do item 22 forem atendidos (82).
+- **Plano formal** (83): a obrigação não formalizada exige plano formal que identifique pelo menos: (i) o negócio ou parte dele; (ii) os principais locais afetados; (iii) local, função e número aproximado de empregados a compensar pelo desligamento; (iv) os desembolsos; (v) quando o plano será executado; **e** expectativa válida nos afetados, ao começar a implantar ou ao anunciar as principais características.
+- **Setor público** (84–85): a reestruturação pode ocorrer no governo como um todo, em pasta ou ministério, ou em nível de agência. Evidências de início: declaração pública das principais características, venda ou transferência de ativos, notificação de interesse em cancelar arrendamentos, acordos alternativos para clientes de serviços.
+- **Anúncio e prazo** (85–86): o anúncio público só gera obrigação se criar expectativas válidas em usuários, fornecedores e empregados. O plano deve ter início tão logo possível e conclusão em prazo em que mudanças significativas provavelmente não ocorram; muita demora enfraquece a expectativa válida.
+- **Decisão da gestão** (87–88): decisão tomada antes da data das DCs **não** cria obrigação, a menos que a entidade antes tenha iniciado o plano ou anunciado suas principais características de forma específica. Se isso acontecer só **depois** da data, aplica-se a NBC TSP 25 (Eventos Subsequentes), se material. A aprovação, obtida e comunicada, de negociações já concluídas cria a obrigação, se atendido o item 83.
+- **Venda ou transferência de operação** (90–92): nenhuma obrigação surge antes do **acordo obrigatório**; mesmo com a decisão anunciada, ainda falta o comprador identificado e o acordo. No setor público, transferências sob diretivas do governo, pelo valor nominal ou sem custo, em geral **não** envolvem acordo obrigatório: só há obrigação com o acordo de transferência obrigatório; mesmo sem provisão, pode haver divulgação por outras NBC TSP.
+- **O que entra na provisão** (93–96): só desembolsos **diretos** da reestruturação, que sejam ao mesmo tempo (a) relacionados à reestruturação e (b) **não associados às atividades em curso** (93). Não entram treinamento ou realocação, marketing, investimento em novos sistemas e redes (94), perdas operacionais futuras, salvo contrato oneroso (95), nem ganhos esperados na alienação de ativos (96).
+
+> [!quote]- Texto literal: itens 83, 90, 93 e 94 (NBC TSP 03 (R1), p. 18–20)
+> 83. A obrigação não formalizada para reestruturação surge apenas quando a entidade: (a) tiver um plano formal para reestruturação que identifique pelo menos: (i) o negócio ou parte do negócio em questão; (ii) os principais locais afetados; (iii) o local, a função e o número aproximado de empregados que serão compensados financeiramente por seu desligamento; (iv) os desembolsos que serão realizados; e (v) quando o plano será executado. (b) tiver criado a expectativa válida naqueles afetados pela reestruturação, seja ao começar a implantação desse plano ou ao anunciar as suas principais características para aqueles afetados pela reestruturação.
+>
+> 90. Nenhuma obrigação surge como consequência da venda ou da transferência de operação até que a entidade esteja comprometida com isso, ou seja, até que haja o acordo obrigatório de venda ou transferência.
+>
+> 93. A provisão de reestruturação deve incluir apenas os desembolsos diretos decorrentes da reestruturação, que são aqueles que se encontram simultaneamente: (a) relacionados com a reestruturação; e (b) não associados com as atividades em curso na entidade.
+>
+> 94. A provisão de reestruturação não inclui custos como: (a) novo treinamento ou realocação de funcionários; (b) marketing; ou (c) investimento em novos sistemas e redes de distribuição. Esses custos relacionam-se à condução futura da atividade e não são passivos de reestruturação na data das demonstrações contábeis. Tais custos devem ser reconhecidos nas mesmas bases daqueles que não decorrem de reestruturação.
+
+> [!info]- Ponte
+> - [[#Reembolso, mudança e uso]]: o item 96 repete a regra do item 61 (ganho esperado de alienação fora da provisão).
+> - [[#Perda futura e contrato oneroso]]: o item 95 remete aos contratos onerosos, a única exceção para perdas operacionais futuras.
+
+#### Divulgação de provisões e contingentes (itens 97 a 109)
+
+**Por classe de provisão** (itens 97–98, NBC TSP 03 (R1), p. 21). Para cada tipo/classe, divulga-se:
+
+| Item | O que divulgar |
+| --- | --- |
+| **97** (movimentação) | (a) valor contábil no início e no fim do período; (b) provisões adicionais, inclusive aumentos das existentes; (c) valores **utilizados** (incorridos e baixados contra a provisão); (d) valores **não utilizados revertidos**; (e) aumento do valor descontado pelo transcurso do tempo e efeito de mudança na taxa de desconto. **Informação comparativa não é necessária.** |
+| **98** (natureza) | (a) breve descrição da natureza da obrigação e do prazo esperado das saídas; (b) indicativo das incertezas sobre valor ou prazo (e as principais premissas sobre eventos futuros, item 58); (c) valores de **reembolso previsto**, com o valor do ativo reconhecido. |
+
+**Passivo contingente** (100): salvo saída **remota**, divulga-se, por classe, breve descrição da natureza e, quando aplicável, (a) estimativa dos efeitos financeiros (mensurada pelos itens 44 a 62), (b) indicação das incertezas de valor ou prazo e (c) possibilidade de reembolso. **Ativo contingente** (105): quando a entrada for **provável**, breve descrição da natureza e, quando aplicável, estimativa do efeito financeiro (106: só para os com expectativa razoável de benefícios, sem indicações enganosas sobre receita; 107: abrange transações com e sem contraprestação).
+
+**Demais regras** (101–103, 108–109, p. 21–23). Agrupa-se em uma classe o que for de natureza suficientemente similar (101); quando provisão e passivo contingente nascem do mesmo conjunto de circunstâncias, a divulgação mostra a **ligação** entre eles (102); pode-se usar avaliação externa e divulgar informação sobre ela (103). Se alguma informação exigida nos itens 100 e 105 **não puder** ser divulgada, a entidade declara o fato (108). Em casos **extremamente raros**, a divulgação pode prejudicar seriamente a entidade numa disputa; então **não** divulga a informação, mas evidencia a **natureza geral da disputa**, o fato e a razão da omissão (109).
+
+> [!quote]- Texto literal: itens 97, 98, 100, 105, 108 e 109 (NBC TSP 03 (R1), p. 21–23)
+> 97. Para cada tipo/classe de provisão, a entidade deve divulgar: (a) o valor contábil no início e no fim do período; (b) provisões adicionais realizadas no período, incluindo aumentos nas provisões existentes; (c) valores utilizados (ou seja, incorridos e baixados contra a provisão) durante o período; (d) valores não utilizados revertidos durante o período; e (e) o aumento no período do valor descontado decorrente do transcurso do tempo e os efeitos de qualquer alteração na taxa de desconto. Informação comparativa não é necessária.
+>
+> 98. A entidade deve divulgar os seguintes pontos para cada tipo/classe de provisão: (a) breve descrição da natureza da obrigação e do prazo esperado para qualquer saída resultante de benefícios econômicos ou potencial de serviços; (b) indicativo das incertezas relacionadas ao valor ou prazo dessas saídas. Quando for necessário fornecer informação adequada, a entidade deve divulgar as principais premissas realizadas acerca dos futuros eventos, conforme apresentado no item 58; e (c) valores de algum reembolso previsto, apresentando o valor de qualquer ativo que tenha sido reconhecido na forma do reembolso.
+>
+> 100. A menos que a possibilidade de qualquer saída para a liquidação seja remota, a entidade deve divulgar, para cada tipo/classe de passivo contingente na data das demonstrações contábeis, uma breve descrição da natureza do passivo contingente e, quando aplicável: (a) uma estimativa de seus efeitos financeiros, mensurados em conformidade com os itens 44 a 62; (b) uma indicação das incertezas em relação ao valor ou à periodicidade de saída; e (c) a possibilidade de algum reembolso.
+>
+> 105. Quando a entrada de benefícios econômicos ou potencial de serviços for provável, a entidade deve evidenciar breve descrição da natureza dos ativos contingentes na data das demonstrações contábeis e, quando aplicável, uma estimativa de seu efeito financeiro, mensurada em conformidade com os princípios utilizados nas provisões nos itens 44 a 62.
+>
+> 108. A entidade deve declarar o fato sempre que alguma informação exigida pelos itens 100 e 105 não for evidenciada por não ser possível.
+>
+> 109. Em casos extremamente raros, a evidenciação de parte ou de toda a informação exigida pelos itens 97 a 107 pode prejudicar seriamente a posição da entidade em disputa com outras partes em matéria relacionada a provisão, ativo ou passivo contingente. Nesses casos, a entidade não precisa evidenciar a informação, mas deve evidenciar a natureza geral da disputa, junto com o fato e a razão pela qual a informação não foi divulgada.
+
+> [!info]- Ponte
+> - [[#Passivo contingente × Ativo contingente]]: a tabela provável × possível × remota da nota aplica os itens 36, 42 e 100.
+
+#### Árvore de decisão e quadros do apêndice
+
+**Apêndice 1, árvore de decisão ilustrativa** (NBC TSP 03 (R1), p. 24; esquema em imagem, transcrito em passos). Os três desfechos são **provisão**, **evidenciar passivo contingente** e **não registrar**:
+
+| Pergunta (em ordem) | Se **sim** | Se **não** |
+| --- | --- | --- |
+| 1. Há obrigação **presente** decorrente de eventos passados? | vai à pergunta 2 | vai à pergunta 5 |
+| 2. É **provável** o fluxo de saída? | vai à pergunta 3 | vai à pergunta 4 |
+| 3. Há **estimativa confiável**? | **provisão** | **evidenciar passivo contingente** |
+| 4. A saída é **remota**? | **não registrar** | **evidenciar passivo contingente** |
+| 5. Há obrigação **possível**? | vai à pergunta 4 | **não registrar** |
+
+**Apêndice 2, ativos contingentes** (p. 25–26; "acompanha, mas não faz parte" da Norma). Os quadros de provisões e passivos contingentes e de reembolsos estão em [[#Passivo contingente × Ativo contingente]] e [[#Reembolso, mudança e uso]]:
+
+| A entrada de benefícios econômicos ou potencial de serviços é... | Reconhecimento | Divulgação |
+| --- | --- | --- |
+| **certa** | o ativo **não é contingente** (item 41) | (o quadro não traz) |
+| **provável**, mas não certa | **nenhum ativo** reconhecido (item 39) | **necessária** (item 105) |
+| **não provável** | **nenhum ativo** reconhecido (item 39) | **não necessária** (item 105) |
+
+> [!tip]- Lupa: a árvore de decisão em três perguntas
+> **A ideia em uma frase:** a ordem das perguntas decide o destino: primeiro **existe** obrigação, depois **vai sair** dinheiro, depois dá para **medir**; o que falha em algum degrau cai em "evidenciar" ou em "não registrar".
+>
+> **Passo a passo (casos são `exemplo ilustrativo (sem lastro)`):**
+> 1. Multa ambiental já imposta por lei, saída provável e valor estimável: obrigação presente, provável, estimável: **provisão**.
+> 2. Ação judicial em que é mais provável que a obrigação **não** exista e a saída é apenas possível: **evidenciar passivo contingente** (item 24(b)).
+> 3. Obrigação possível com saída **remota**: **não registrar**, e a divulgação não é necessária (item 100).
+> 4. Obrigação presente, saída provável, mas sem estimativa confiável (caso extremamente raro): **evidenciar passivo contingente**, não "não registrar" (item 34).
+>
+> **O erro clássico:** (a) reconhecer como provisão o que só é **possível**; (b) tratar a falta de estimativa confiável como "nada a fazer" (cai em divulgação); (c) lançar o **ativo contingente provável** no ativo (ele só se **divulga**; é o que você errou na FCC SEFAZ-CE em 25/09); (d) esquecer que passivo com saída **remota**, ou ativo com entrada **não provável**, nem se divulgam.
+
+> [!info]- Ponte
+> - [[#Passivo contingente × Ativo contingente]]: a tabela provável/possível/remota e as contas de controle do PCASP; a lupa de prova FCC SEFAZ-CE Q70 usa o mesmo degrau do ativo contingente.
+
 ## - NBC TSP 34
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 34, de 18/11/2021 (texto oficial do CFC) + Manual de Informações do Sistema de Custos (MIC, 2ª edição, STN).
 
@@ -773,7 +1254,7 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 # Bloco C:
 
 ## - Receita de Transações
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018).
 
@@ -813,9 +1294,9 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 **Mensuração:** valor justo da contraprestação recebida ou a receber, considerando descontos comerciais e bonificações. **Permuta** de bens/serviços de **natureza e valor similar** **não** gera VPA; por bens/serviços **não similares**, gera (Possati, p. 28).
 
 ## - Custos de empréstimos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Propriedade para investimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 06 (p. 40–44).
 
@@ -840,11 +1321,11 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 **Alienação/desreconhecimento:** na alienação ou quando permanentemente retirada de uso sem benefício esperado. Ganho/perda = **receita líquida de venda − valor contábil**, no resultado (salvo *leaseback*, se outra NBC TSP dispuser).
 
 ## - Transação subsequente
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Outras NBC TSPs
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - Efeitos das mudanças nas taxas de câmbio (NBC TSP 24)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 24 (R1) – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis, CFC, 11/12/2025 (`MATERIAL/NBCTSP24(R1).pdf`). A R1 só se aplica a exercícios iniciados a partir de 1º/1/2027 e revoga a NBC TSP 24 de 26/11/2019: ver [[P2 - CASP#Tabela de vigência — NBC TSP citadas nesta nota]]. Os itens 10, 17, 24, 25, 26 e 27 abaixo são os da R1 e conferem com o que a FGV cobrou em 2025 (#3735545).
 
@@ -910,7 +1391,7 @@ Quadro: exemplos do item 17.
 > - [[ERRO CASP]]: a #3735545 (título em dólar, errada em 06/10) é a questão deste item 27; a #3799022 (aluguel pago antecipadamente) usa o grupo de "valores pagos antecipadamente por bens e serviços" que o item 17 lista como não monetário.
 
 ## - Concessão de serviços públicos (NBC TSP 05)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 05 (p. 37–40).
 
@@ -927,7 +1408,7 @@ Quadro: exemplos do item 17.
 **Formas de compensação da concessionária:** (a) pagamentos a ela — **financiamento de passivos**; (b) outros meios — **concessão de direitos à concessionária**; (c) parte por assunção de passivo financeiro e parte por concessão de direito — **modelo bifurcado**. O **encargo financeiro e a tarifa** pelos serviços prestados pela concessionária são contabilizados como **despesa**.
 
 ## - Procedimentos contábeis específicos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 ## - PCASP e escrituração contábil pública
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-10-12
 
@@ -1147,7 +1628,7 @@ Segundo o MCASP 11ª ed., transcrito no bizu (Bizu Guruja CASP.4701.128372, §1.
 Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;\|comparar com a Lei 6.404 privada]] — aqui não se trata de livros comerciais, mas do mesmo princípio de registro padronizado e sistemático.
 
 ## NBC TSP 17 — Demonstrações Contábeis Consolidadas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 17 — Demonstrações Contábeis Consolidadas (Resolução CFC, 18/10/2018, elaborada a partir da Ipsas 35). ⚠️ **Revisada (R1)** em DOU 17/03/2026, alinhada ao IPSASB Handbook — a norma abaixo ainda reflete o texto de 2018; conferir o texto revisado antes de tratar como vigente na íntegra (inclusive a data de vigência do item abaixo).
 
@@ -1221,7 +1702,7 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 **Vigência:** esta norma se aplica a partir de **1º de janeiro de 2021** (salvo normativo nacional com prazo específico), e revoga, na mesma data, a **NBC T 16.7** (Resolução CFC 1.134/2008). (NBC TSP 17, item Vigência, p. 12)
 
 ## NBC TSP 16 — Demonstrações Contábeis Separadas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 16 — Demonstrações Contábeis Separadas (Resolução CFC, 18/10/2018, elaborada a partir da Ipsas 34). ⚠️ **Revisada (R1)** em DOU 17/03/2026, alinhada ao IPSASB Handbook — a norma abaixo ainda reflete o texto de 2018; conferir o texto revisado antes de tratar como vigente na íntegra.
 
@@ -1262,7 +1743,7 @@ Escrituração: [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Bal
 # Bloco D:
 
 ## - Introdução às DCs
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 11 (p. 62–66).
 
@@ -1466,7 +1947,7 @@ Regime orçamentário e critério de classificação; período do orçamento; en
 **Exemplo 2:** receitas arrecadadas de R$ 300 mil (impostos R$ 180 mil + operação de crédito R$ 120 mil) e despesas empenhadas de R$ 300 mil (imóvel R$ 200 mil, metade à vista e metade em restos a pagar + pessoal R$ 100 mil) → 300 − 300 = **resultado nulo**.
 
 ## - Balanço Financeiro
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Base legal:** Lei 4.320/1964, art. 103 (caput e parágrafo único) — única demonstração do bloco que não decorre da NBC TSP 11 (ver [[#- Patrimônio público|aviso de que o BF não integra o conjunto completo da NBC TSP 11]]).
 
@@ -1556,7 +2037,7 @@ Imobilizado · propriedade para investimento · intangível · ativos financeiro
 ⚠️ A norma **não determina ordem nem formato** de apresentação das contas — só o conteúdo mínimo.
 
 ## - DVP
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 11 (p. 68–69).
 
@@ -1565,7 +2046,7 @@ Todos os itens de receita e despesa reconhecidos no período entram no resultado
 Como alocação do resultado, divulga-se o resultado atribuível a **não controladores** e a **controladores**. ⚠️ "Receitas" e "despesas" da norma equivalem a **VPA** e **VPD** — a nomenclatura brasileira não existe nas normas internacionais.
 
 ## - DFC
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP 12 — Demonstração dos Fluxos de Caixa, via [NBC TSP Resumidas e Esquematizadas](https://www.estrategiaconcursos.com.br) (Possati, 2018).
 
@@ -1631,7 +2112,7 @@ Ganhos e perdas não realizados de variação cambial **não são fluxos de caix
 **Saldo final** = geração líquida + saldo inicial = 48.772.320 + 12.000.000 = **R$ 60.772.320**
 
 ## - DMPL
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-24
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-24
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 11 (p. 69–70).
 
@@ -1640,7 +2121,7 @@ Ganhos e perdas não realizados de variação cambial **não são fluxos de caix
 **Na DMPL ou nas notas:** transações com proprietários (distribuições em separado); saldo de resultados acumulados no início e no fim do período e as alterações; conciliação do valor contábil de cada componente do PL no início e no fim, com cada alteração à parte.
 
 ## - Notas explicativas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Fonte:** NBC TSP Resumidas e Esquematizadas (Possati, Estratégia Concursos, 2018), NBC TSP 11 (p. 70–71).
 

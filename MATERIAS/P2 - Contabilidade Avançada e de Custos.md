@@ -81,7 +81,7 @@ Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahi
 ## - Contabilidade Básica;
 
 ### Estrutura conceitual, princípios e regimes (CPC 00);
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3855)
 
 ![](https://www.techconcursos.com.br/img/teoria/importante.png)
@@ -321,7 +321,7 @@ Relacionado: as demais bases de mensuração **após** o registro inicial (custo
 
 
 ### - Escrituração, Balancete, Atos e Fatos;
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-15
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-15
 
 #### Escrituração (Lei 6.404/76)
 
@@ -699,7 +699,7 @@ Compra em 01/12, balanço em 31/12 → 1 mês de juros já incorrido sobre o sal
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q57]]
 
 ### - Mensuração a Valor Justo (CPC 46)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-14
 
 Valor justo é o valor de **mercado**: o preço de uma transação **ordenada** entre participantes do mercado, **sem favorecimentos**, na **data de mensuração**. Não é o valor pago no passado nem uma estimativa interna da entidade.
 
@@ -732,7 +732,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 0] [peso:: 3] [prova:: 4] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-14
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -781,7 +781,7 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q64]]
 
 ### - Receita com Contrato com Cliente (CPC 47)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 SEM AULA TEC. PEGAR NO ESTRATÉGIA 
 **➡️** **CPC 47 - Receita de Contrato com Cliente**
 
@@ -941,9 +941,9 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 ## CONTAS DO ATIVO
 
 ### - Disponibilidades;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ### - Ativo Realizável a Longo Prazo - ARLP;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Crédito tributário diferido (IR/CSLL sobre prejuízo fiscal)** — ativo fiscal diferido originado de prejuízo fiscal (IRPJ) e base negativa (CSLL) compensáveis com lucros tributáveis futuros. Classificação pela expectativa de realização: até 12 meses → Ativo Circulante; acima de 12 meses → ARLP. Como a compensação normalmente depende de lucros futuros, a classificação típica é ARLP.
 
@@ -951,7 +951,7 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 > O bizu Guruja traz uma regra geral do CPC 26 dizendo que **impostos diferidos, ativos ou passivos, são sempre classificados no Não Circulante** (ver heading de Apresentação das DC's, abaixo) — sem exceção pela expectativa de realização. Isso parece **conflitar** com a classificação por prazo (12 meses) descrita acima para o crédito tributário diferido. Não resolvi essa tensão sozinho — os dois textos ficam registrados como estão; vale conferir com fonte oficial (CPC 26 e CPC 32) antes de decidir qual regra vale numa questão que cobrar isso.
 
 ### - Contas a Receber (Clientes)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Contas a receber** são os valores dos quais a entidade é credora e que têm data estimada de recebimento: <mark>direitos contra terceiros, registrados no Ativo</mark>. Cada direito tem **valor definido** e **data prevista de recebimento**; essa data decide a classificação: **Ativo Circulante** (curto prazo) ou **Ativo Realizável a Longo Prazo** (depois) *(TEC · PCLD, p. 1)*.
 
@@ -975,7 +975,7 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 > - [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);|PECLD]]: a retificadora de Clientes, logo abaixo.
 
 ### - Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 Ajuste de Contas a Receber pela expectativa de perdas de crédito — conta retificadora do Ativo.
 
@@ -1064,7 +1064,7 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 
 
 ### - Redução ao Valor Recuperável (CPC 01);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 **1. Definições** :: ?
 📌 **Unidade Geradora de Caixa (UGCX)** ⇒ É o <font color="#c0504d">Menor</font> **Grupo Identificável de Ativos que Gera Entradas de Caixa,** entradas essas que são em **grande parte independentes** das entradas de caixa de outros ativos ou outros grupos de ativos.
 
@@ -1083,7 +1083,7 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 📌 **Perda por Desvalorização** ⇒ ? É o Montante pelo qual o **Valor Contábil** de um ativo ou de unidade geradora de caixa **Excede** seu **Valor Recuperável.** #flashcard 
 
 #### 2.1. Indicadores de Desvalorização do Ativo  
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Fontes Externas de Informação:**
     - Indicações observáveis de que o **valor do ativo diminuiu significativamente** durante o período, mais do que seria de se esperar como resultado da passagem do tempo ou do uso normal (ex.: cotação de um veículo caindo muito além da desvalorização comum).
@@ -1107,7 +1107,7 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 - do Valor Residual
 
 #### 2.2. Teste Anual Obrigatório (independente de indicação)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 <mark style="background:#fff88f">Três casos exigem o teste ao menos anualmente, mesmo sem qualquer indicação de desvalorização:</mark>
 - ativo intangível com vida útil **indefinida**;
@@ -1117,7 +1117,7 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 **Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
 #### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
 Sequência que evita comparar grandezas incompatíveis:
 1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
@@ -1161,7 +1161,7 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q62]]
 
 ### - Instrumentos Financeiros (CPC 48);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 Três categorias, e o que muda entre elas é **onde a variação do valor justo vai parar**:
 
@@ -1193,7 +1193,7 @@ Exemplo do guia — título de $400 rendendo 5% ao mês, valor justo de $435 no 
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
 
 ### - Imobilizado (CPC 27);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 179, IV da LSA c/c CPC 27** — imobilizado são os direitos que tenham por objeto **bens corpóreos (tangíveis)** destinados a:
 
@@ -1299,7 +1299,7 @@ V reavaliado = Valor justo − depreciações subsequentes − PRVR subsequentes
 Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;\|seção própria]]. Impairment: [[#- Redução ao Valor Recuperável (CPC 01);\|CPC 01]].
 
 ### - Intangível (CPC 04);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4715)
 
 **Art. 179.** _As contas serão classificadas do seguinte modo:_
@@ -1314,7 +1314,7 @@ _**VI – no intangível:**_ _os direitos que tenham por objeto **bens incorpór
 > **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q64]]
 
 ### - Depreciação, Amortização e Exaustão;
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 **Componentes separados.** Cada componente de um item do imobilizado com custo significativo em relação ao total **deve** ser depreciado separadamente — a turbina de um avião, por exemplo.
 
@@ -1362,9 +1362,9 @@ Prazos fiscais, aplicáveis **só quando a questão omitir a vida útil contábi
 # Bloco C:
 
 ## - Fornecedores;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Empréstimos; 
-- [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-21
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-21
 
 **1) Valor de Captação Líquido (VCL)**
 = <mark style="background:#fff88f">Vlr. Empréstimo - Custo de Transação</mark>  
@@ -1393,7 +1393,7 @@ A entidade só deve reconhecer um passivo de empréstimo quando do recebimento d
 
 
 ## - Duplicatas Descontadas;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Duplicatas descontadas junto ao banco são **obrigação da entidade**, classificada no **Passivo Circulante ou Não Circulante** conforme o prazo de exigibilidade — não é conta redutora do ativo.
 
@@ -1410,7 +1410,7 @@ O desconto antecipa o recebimento, mas o risco de crédito permanece com a empre
 O ativo (duplicata a receber) permanece intacto; o passivo nasce pelo valor de face (50.000), e os encargos entram como conta retificadora do próprio passivo, não do ativo.
 
 ## - Debêntures
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 Debêntures são títulos de crédito emitidos por S/A para captar recursos, dando ao detentor direito a participação nos lucros, juros, correção monetária e, em alguns casos, conversão em ações.
 
@@ -1443,10 +1443,10 @@ D – Custos de transação       3    (retificadora do passivo)
 O prêmio na emissão é reconhecido como **receita ao longo do tempo**, conforme as debêntures vão sendo amortizadas, pelo regime de competência: `D PED a apropriar / C Receita`.
 
 ## - Provisões (CPC 25);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ## - Tributos sobre Lucro (CPC 32); e
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4723)
 
@@ -1504,7 +1504,7 @@ CPC 32, item 56:
 **Presunção de omissão de receita** — art. 293 do RIR (Decreto nº 9.580/2018) caracteriza omissão no registro de receita, ressalvada a prova de improcedência pelo contribuinte, quando há: saldo credor de caixa; falta de escrituração de pagamentos efetuados; ou manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada. A lógica: se um passivo já foi liquidado (ou não pode ser comprovado), presume-se que houve entrada de recursos correspondente — e se essa entrada não está registrada, a receita pode não ter sido declarada.
 
 ## - Folha de Pagamento (CPC 33).
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/671)
 
 **Exemplo de provisionamento** — salário bruto 3.000, adiantamento 1.500, contribuição sindical 100, INSS 250, IRRF 70 (líquido a pagar: 1.080):
@@ -1514,7 +1514,7 @@ CPC 32, item 56:
 ⚠️ O adiantamento **não** gera passivo — é conta do ativo sendo baixada. O incremento efetivo no passivo é só a soma das obrigações a recolher/pagar (100 + 250 + 70 + 1.080 = 1.500), não o salário bruto.
 
 ## - Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **O que são <mark style="background:#fff88f">Reservas de Lucros</mark>?** São **parte do patrimônio líquido que representa lucros retidos** pela empresa, **podendo ser destinados a**:
 - **Reinvestimento** (expansão, capital de giro);
@@ -1527,7 +1527,7 @@ Exemplos: Reserva Legal, Reserva para Expansão, Reserva de Lucros a Realizar.
 - Lucros/Prejuízos Acumulados.
     
 ### - Capital Social (Subscrito, a Realizar, Realizado)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Nível P2: o que a conta guarda, como ela é apresentada no PL e o que a movimenta.
 
@@ -1655,7 +1655,7 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
     
 
 ### - Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 Preferenciais e capitalização (Lei 6.404/1976, art. 17, p. 1):
 - **§ 5º:** salvo no caso de ações com dividendo fixo, o estatuto <mark style="background:#fff88f">não pode excluir ou restringir</mark> o direito das preferenciais de participar dos aumentos de capital decorrentes da capitalização de reservas ou lucros (art. 169). Ver [[#- Capital Social (Subscrito, a Realizar, Realizado)]].
 - **§ 6º:** o estatuto pode dar às preferenciais com prioridade em dividendo **cumulativo** o direito de recebê-lo, no exercício em que o lucro for insuficiente, <mark style="background:#fff88f">à conta das reservas de capital</mark> do art. 182, § 1º. Ver [[#- Reservas de Capital]].
@@ -1671,7 +1671,7 @@ Preferenciais e capitalização (Lei 6.404/1976, art. 17, p. 1):
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4728?indice=1&materia=4726)
     
 ### - Reservas de Lucros
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 São **parte do PL** que representa lucro retido, **não distribuído** como dividendo. O guia organiza as sete pelo mnemônico **LECORE + I e D**, e o saldo das reservas de lucros, **exceto** contingências, incentivos fiscais e lucros a realizar, não pode ultrapassar o **Capital Social** (art. 199) — atingido o limite, a assembleia delibera entre integralizar/aumentar o CS ou distribuir dividendos.
 
@@ -1862,7 +1862,7 @@ Ambas seguem o mesmo mecanismo: a parcela do lucro vinda de **doações/subvenç
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q75]]
     
 ### - Reservas de Capital
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Ao contrário das [[#- Reservas de Lucros\|Reservas de Lucros]], **não vêm do resultado** — são formadas por valores que **não transitam pela DRE**. As quatro espécies:
 
@@ -1939,19 +1939,19 @@ Venda com prejuízo     D Caixa / C (−) Ações em Tesouraria / D Reserva LVAT
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4730?indice=1&materia=4726)
     
 ### - Reserva de Reavaliação (Extinta)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4731?indice=1&materia=4726)
     
 ### - Ajuste de Avaliação Patrimonial
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3860?indice=1&materia=4726)
     
 ### - Ações em Tesouraria
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4733?indice=1&materia=4726)
     
 ### - Lucros e Prejuízos Acumulados
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem absorve o prejuízo.
 
 **Do resultado ao lucro líquido** (Lei 6.404/1976, p. 4):
@@ -1992,23 +1992,23 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4734?indice=1&materia=4726)
     
 ### - Opções Outorgadas Reconhecidas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4735?indice=1&materia=4726)
     
 ### - Ajustes Acumulados de Conversão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4736?indice=1&materia=4726)
     
 ### - Outras Contas do PL
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4737?indice=1&materia=4726)
 
 ## - Operações com Receitas e Despesas Antecipadas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
     
 ## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 **<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivo de prazo ou valor incertos</mark>.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
 
@@ -2120,7 +2120,7 @@ As provisões **devem ser reavaliadas em toda data de balanço**.
 # Bloco D:
 
 ## - Propriedades para Investimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir aluguel ou valorização de capital**, não para uso próprio nem para venda no curso ordinário do negócio.
 
@@ -2134,7 +2134,7 @@ Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir al
 ⚠️ **A chave do quadro é quem arrenda o quê:** se a entidade é a **arrendadora** e o contrato é **operacional** (na essência, um aluguel), o imóvel é PPI para ela. Se o contrato é **arrendamento financeiro** (na essência, uma venda), o imóvel **não** é PPI para a arrendadora — o ativo já "saiu", na prática, para o arrendatário.
 
 ## - Ativo Não Circulante Mantido para Venda
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **CPC 31, visão geral** (Cap. TEC CPC 31, p. 1-2): o pronunciamento trata de dois temas, os **ativos não circulantes mantidos para venda (ANCMV)** e a apresentação das **operações descontinuadas**. Um ativo não circulante é classificado como mantido para venda quando a entidade espera recuperar seu valor contábil <mark style="background:#fff88f">principalmente por transação de venda, e não pelo uso contínuo</mark>. Não basta a intenção de vender: o ativo precisa estar pronto para venda imediata, a venda deve ser altamente provável e os demais requisitos devem ser atendidos.
 
@@ -2352,7 +2352,7 @@ Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
 > - [[ERRO CONTABILIDADE GERAL#09/10]]: a #3869497 (controlada adquirida exclusivamente para revenda), que marcou a alternativa (A).
 
 ## - Ajustes de Conversão de Câmbio (CPC 02);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 Uma entidade mantém atividades em moeda estrangeira de duas formas: **transações** em moeda estrangeira (empréstimos, importações, exportações) ou **operações** no exterior (matriz, filial, sucursal).
 
@@ -2377,7 +2377,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 
 
 ### Ágio de controlada no exterior — conversão cambial
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, não da investidora — por isso é expresso na **moeda funcional** de lá, não em Reais.
 
@@ -2394,7 +2394,7 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q53]]
 
 ### 5. Resultado da Equivalência Patrimonial (REP)
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-27
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-27
 **No Cálculo da Equivalência Patrimonial:**
 
 - **Coligada** → **Eliminação do LÑR é Proporcional** à participação
@@ -2434,7 +2434,7 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
 
 
 ## - Combinação de Negócios (CPC 15);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 
 📌 **Combinação de Negócios** ⇒ uma operação ou outro evento por meio do qual um **Adquirente obtém o Controle** de um ou mais negócios, independentemente da forma jurídica da operação.
@@ -2443,7 +2443,7 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
 - **Exemplos** de uma Combinação de Negócios → Obtenção de controle de uma Companhia, Incorporação, Fusão, Cisão.
 
 ### 1. Alcance
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O CPC 15 é **Aplicável** às operações ou a outros eventos que **atendam à definição de Combinação de Negócios.**
 
@@ -2458,7 +2458,7 @@ O CPC 15 é **Aplicável** às operações ou a outros eventos que **atendam à 
         - **Não Geram** ágio por expectativa de rentabilidade futura _**(Goodwill).**_
 
 ### 2. Definições
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 📌 **Negócio** ⇒ É um **conjunto integrado de atividades e ativos** capaz de ser conduzido e gerenciado com o objetivo de **fornecer bens ou serviços** a clientes, **gerando receita** de investimento (como dividendos ou juros) ou gerando outras receitas de atividades ordinárias.
 
@@ -2480,7 +2480,7 @@ O CPC 15 é **Aplicável** às operações ou a outros eventos que **atendam à 
     - **Sem a transferência de nenhuma contraprestação,** inclusive por meio de acordos puramente **contratuais.**
 
 ### 4. Método de Aquisição
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 A entidade deve **contabilizar cada combinação de negócios** pela aplicação do **Método de Aquisição.** A Aplicação do método **Exige:**
 
@@ -2589,7 +2589,7 @@ Em combinação de negócios realizada em estágios, o adquirente deve **mensura
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q54]]
 
 ### 5. Aquisição Reversa
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **O A****dquirente** contábil **normalmente** **não transfere ações nem outra forma de contraprestação para a adquirida contábil****.**
 
@@ -2600,7 +2600,7 @@ Em combinação de negócios realizada em estágios, o adquirente deve **mensura
     - Aquisição **Reversa** => **Adquirida** emite instrumentos de participação societária
 
 ### ➡️ Reorganização Societária
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **1. Transformação**
 
@@ -2640,11 +2640,11 @@ Em combinação de negócios realizada em estágios, o adquirente deve **mensura
 
 
 ## CPC 36 - Demonstrações Consolidadas;
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 📌 Demonstrações Consolidadas ⇒ são as **DC's de grupo econômico,** em que os ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da **controladora e de suas controladas são apresentados como se fossem uma única entidade econômica.**
 
 ### 1. Alcance
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Se a Entidade for **Controladora** ⇒ Deve apresentar **Demonstrações Consolidadas. Exceto:**
 
@@ -2671,7 +2671,7 @@ O **Grupo de Sociedades** publicará → Demonstrações Consolidadas (compreend
 |🚨 Nas **Demonstrações Consolidadas** serão **Excluídas:**<br><br>- **Participações** de uma **sociedade em outra.**<br>- **Saldos** de quaisquer contas **entre as sociedades.**<br>- Parcelas dos resultados do exercício, dos lucros ou prejuízos acumulados e do custo de estoques ou do ativo não circulante que corresponderem a **resultados, ainda não realizados, de negócios entre as sociedades.**|
 
 ### 2. Definições
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 📌 **Demonstrações Consolidadas** ⇒ são as **DC's de grupo econômico,** em que os ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da controladora e de suas controladas são apresentados **como se fossem uma única entidade** econômica.
 
@@ -2742,7 +2742,7 @@ Lucros e Dividendos da investida **Não Alteram** o **valor dos investimentos da
 > **Lastro:** Q127: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q127]] · Q136: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q136]]
 
 ### 3. Controle
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">O Investidor **Controla** a investida **se possuir todos os atributos:**</mark>
 
@@ -2775,7 +2775,7 @@ A controladora deve elaborar demonstrações consolidadas utilizando **Política
 |⚠️ A Participação dos Acionistas **Não Controladores:**<br><br>- De forma **Destacada no PL** (no Balanço Consolidado).|
 
 ### 5. Data das Demonstrações
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 As **DC's da Controladora e de suas Controladas** utilizadas na elaboração das Demonstrações Consolidadas:
 
@@ -2785,7 +2785,7 @@ As **DC's da Controladora e de suas Controladas** utilizadas na elaboração das
     - A **Diferença** entre a data das DC's da Controlada e a das Demonstrações Consolidadas **não** deve ser **superior a 2 meses,**
 
 ### 6. Equivalência Patrimonial
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 |                                                                                                                                          |                                                                                          |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -2795,7 +2795,7 @@ As **DC's da Controladora e de suas Controladas** utilizadas na elaboração das
 | LN~R=(Lucro da Operaca~o Intragrupo) x (% de Mercadorias em Estoque)LN~R=(Lucro da Operaca~o Intragrupo) x (% de Mercadorias em Estoque) |                                                                                          |
 
 ## - Investimentos MEP (CPC 18);
-- [x] status [dom:: 4] [peso:: 3] ✅ 2026-09-17
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-17
 - Resumo Tec
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/674). 
 
@@ -2885,7 +2885,7 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 ![[Captura de Tela 2026-08-20 às 10.37.50.png|1182]]
 
 ## - Goodwill
-- [ ] status [dom:: 4] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3]
 
 <mark style="background:#fff88f">Goodwill × fundo de comércio × capital humano — a banca mistura as três definições numa questão de alternativas:</mark>
 - Localização estratégica do estabelecimento + carteira de clientes → **fundo de comércio** (valor do estabelecimento, capacidade de atrair freguesia), não goodwill.
@@ -2896,7 +2896,7 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 ⚠️ O traço distintivo do goodwill não é "ter reputação" — é a expectativa de rentabilidade **superior** à explicada pelos ativos identificáveis.
 
 ## - Dividendos e Juros sobre Capital Próprio; e
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **De onde podem sair** (art. 201, LSA): lucro líquido do exercício, lucros acumulados, reserva de lucros e — só no caso das **ações preferenciais** — reserva de capital.
 
@@ -2987,12 +2987,12 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 > § 6o Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como dividendos. (Incluído pela Lei nº 10.303, de 2001)
 
 ## - Lei 6.404 e suas alterações
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 # Bloco E:
 
 ## - Apresentação das Demonstrações Contábeis (CPC 26);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 
 **DEMONSTRATIVOS CONTÁBEIS OBRIGATÓRIOS:**
@@ -3139,7 +3139,7 @@ Relacionado: [[#- Demonstração do Resultado Abrangente (DRA); e\|DRA]], que ca
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/998)
 
 ## - Demonstração do Valor Adicionado (CPC 09);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 Demonstra a **riqueza gerada** pela entidade e como ela é **distribuída** entre quem contribuiu para gerá-la — empregados, financiadores, acionistas, governo — e a parcela **não distribuída**.
 
@@ -3207,7 +3207,7 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 resumo tec: ()
 
 ## - Demonstração de Mudança do Patrimônio Líquido (DMPL);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 Pega **todas as contas** que alteram o PL de forma **quantitativa** — é a demonstração mais abrangente do PL, superconjunto da [[#- Demonstração de Lucro e Prejuízo Acumulado (DLPA);\|DLPA]].
 
@@ -3257,9 +3257,9 @@ Saldos finais
 Obrigatoriedade por demonstração, do CPC 26: [[#- Apresentação das Demonstrações Contábeis (CPC 26);\|tabela]].
 
 ## - Demonstração de Lucro e Prejuízo Acumulado (DLPA);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Demonstração do Resultado Abrangente (DRA); e
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 **Outros Resultados Abrangentes (ORA)** são itens de receita e despesa — incluindo ajustes de reclassificação — que **não** são reconhecidos na DRE, conforme exigido ou permitido pelos CPCs. Podem ser apresentados líquidos dos efeitos tributários, ou antes deles com o efeito tributário em montante único ou em nota explicativa.
 
@@ -3308,12 +3308,12 @@ Os componentes dos outros resultados abrangentes incluem:
 
 ![[Pasted image 20260827164840.png|941]]
 ## - Demonstrações Consolidadas
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 # Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-14
 
 Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e não para investimento ou outros fins. Para que um investimento se qualifique como equivalente de caixa, ele precisa ter conversibilidade imediata em um montante conhecido de caixa e estar sujeito a um insignificante risco de mudança de valor. **Portanto, um investimento normalmente se qualifica como equivalente de caixa somente quando tem vencimento de curto prazo, por exemplo, três meses ou menos, a contar da data de aquisição.**
 
@@ -3439,11 +3439,11 @@ FC = FCO + FCI + FCF
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
 
 ## - Arrendamento (CPC 06);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Partes Relacionadas (CPC 05);
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ## - Subvenções (CPC 07);
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
 
@@ -3480,7 +3480,7 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 
 
 ## - Estoques (CPC 16)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 **Conceito.** Estoques são ativos mantidos para **venda** no curso normal (acabados), **em produção** para venda, ou **insumos** a serem consumidos ou transformados (matéria-prima).
 
@@ -3504,6 +3504,9 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 ⚠️ **Pegadinha do volume anormal:** <mark style="background:#fff88f">o custo fixo por unidade **não** pode subir por baixo volume ou ociosidade — o excedente vira **despesa**, não custo do estoque</mark>. Em volume anormalmente **alto**, o custo fixo unitário deve **diminuir**. Exemplo do guia: produção normal 100 un a $1,00/un; produzindo 20 un, mantém-se $1,00/un e os $80 restantes viram despesa; produzindo 200 un, cai para $0,50/un.
 
 Outro formato de cobrança: quando a capacidade ociosa é dada em percentual de um custo fixo (ex.: 50% do aluguel da fábrica correspondendo a capacidade ociosa), essa parcela ociosa vai a resultado como despesa, e só o restante (os outros 50%) é ativado ao custo do estoque.
+
+> [!info]- Ponte
+> - [[#Custeio por Absorção: Caso Geral sem Departamentalização|Custeio por Absorção]]: o item 13 do CPC 16 (R1) em texto literal, o exemplo por unidade (queda e alta de produção) e a lupa da capacidade normal.
 
 **Critérios de valoração (inventário permanente):** usar o mesmo critério para estoques de natureza e uso semelhantes.
 - **PEPS** e **preço médio ponderado** — permitidos. O médio pode ser **móvel** (atualiza a cada aquisição) ou **fixo** (atualiza só no fim do período).
@@ -3643,7 +3646,7 @@ Suas principais características são:.
 *$* Continua em tópico consignação
 
 ## - Eventos Subsequentes (CPC 24)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 
 
@@ -3681,7 +3684,7 @@ ___
 
 ## - Bloco A: Funções, Terminologia e Classificação de Custos. NBC TSP 34.
 ### 1. Introdução à Contabilidade de Custos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 **1.1 Contabilidade Financeira x Contabilidade Gerencial**
 
 - Diferenciação Basilar:
@@ -3717,7 +3720,7 @@ ___
 
 
 ### 2. Terminologia Aplicada à Contabilidade de Custos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 📌 **DESEMBOLSO** ⇒ **Pagamento** que resulta da aquisição de um bem ou de um serviço (representa a **saída de caixa**).
 
@@ -3747,6 +3750,138 @@ ___
 
 - - ⚠️ Se o produto estiver **Acabado**, **a Perda** (independente de normal ou anormal) irá para o **Resultado (Despesa).**
 
+### Definições — diferença entre gastos, despesas, custos e perdas
+- [ ] status [dom:: 3] [peso:: 3]
+
+*Fonte: TEC Concursos, "Definições - Diferença entre Gastos, Despesas, Custos e Perdas" (Prof. Fabiano Henrique Cruz Fernandes, 9 págs). As definições-base já estão em [[P2 - Contabilidade Avançada e de Custos#2. Terminologia Aplicada à Contabilidade de Custos]]; aqui entra o que o PDF acrescenta: o fluxo gasto → investimento → custo → despesa, os exemplos, a fronteira "produto pronto" e a perda normal × anormal.*
+
+**1. Gasto × desembolso** (p.1–2)
+
+- <mark>Gasto</mark> = **aquisição** de produto ou serviço que gera sacrifício financeiro (entrega ou promessa de entrega de ativos, normalmente dinheiro).
+- ⚠️ Para ser gasto <mark style="background:rgba(255,0,0,0.25)">**não precisa ter havido pagamento**</mark>: à vista, a prazo ou parcelado, tanto faz. O que caracteriza o gasto é o bem passar para a propriedade da empresa, com o reconhecimento da dívida (se parcelado) ou da redução do ativo (se à vista).
+- <mark>Desembolso</mark> = **pagamento**, decréscimo financeiro. Se a compra é à vista, o desembolso ocorre junto com o gasto.
+- Exemplo do PDF: 100 un. de matéria-prima a R$ 1,00 (total R$ 100,00), comprada a prazo em 01/01 e paga em 01/02. Em 01/01 há o **gasto**; em 01/02, 30 dias depois, o **desembolso**.
+
+**2. Investimento** (p.2–3)
+
+- A matéria-prima recebida vai para o estoque, e tudo que é estocado é <mark>investimento</mark> (gasto ativado em função da vida útil ou de benefícios de períodos futuros). Investimento é um tipo de gasto, e a conversão é "instantânea".
+- ⚠️ O conceito de investimento **não é o mesmo** na Contabilidade de Custos e na Geral (Financeira). Na de Custos, o **estoque** e o **ativo imobilizado**, por exemplo, são tratados como investimento.
+
+> [!quote]- Texto literal: Gasto, Desembolso e Investimento (TEC / Eliseu Martins, p.1–3)
+> **Gasto:** <mark style="background:rgba(255,0,0,0.25)">compra de um produto ou serviço qualquer</mark>, que gera sacrifício financeiro para a entidade (desembolso), sacrifício esse representado pela entrega ou promessa de entrega de ativos (normalmente dinheiro).
+>
+> **Desembolso**: Pagamento, decréscimo financeiro da empresa. *(PDF, p.2)*
+>
+> **Investimento:** gasto ativado em função de sua vida útil ou de benefícios atribuíveis a futuros períodos.
+
+**3. Custo e despesa: o caminho da matéria-prima** (p.4–6)
+
+- <mark>Custo</mark> = gasto relativo a bem ou serviço **utilizado na produção** de outros bens ou serviços. É outro tipo de gasto: o que entra na atividade produtiva.
+- <mark>Despesa</mark> = bem ou serviço consumido, direta ou indiretamente, **para obter receitas**. <mark style="background:rgba(255,0,0,0.25)">Nasce na **venda**</mark>.
+
+| Momento (exemplo do PDF) | O que acontece | Classificação |
+| --- | --- | --- |
+| 01/01 | Compra a prazo de 100 un. de matéria-prima (R$ 100,00) | <mark style="background:rgba(255,0,0,0.25)">**Gasto**</mark>, que vira **investimento** (estoque) |
+| 01/02 | Pagamento | **Desembolso** |
+| Dias depois | Uso de 30 un. na fabricação (R$ 30,00) | <mark style="background:rgba(255,0,0,0.25)">**Custo** de R$ 30,00</mark>; os R$ 70,00 restantes seguem como investimento |
+| Produto pronto | Vai para o estoque até ser vendido | Volta a ser **investimento** |
+| Venda do produto | Os R$ 30,00 de matéria-prima saem do estoque | <mark style="background:rgba(255,0,0,0.25)">**Despesa**</mark> |
+
+- ⚠️ **CPV é nome ruim.** Na DRE da Contabilidade Geral aparece "Custo dos Produtos Vendidos", mas o que se reconhece na venda é **despesa** (o somatório dos itens que compuseram o custo de fabricação do produto vendido). O PDF mantém o nome pela "fama", com o alerta de que se trata de despesa.
+
+> [!quote]- Texto literal: Custo, Despesa e a nota sobre o CPV (TEC / Eliseu Martins, p.4–6)
+> **Custo:** <mark style="background:rgba(255,0,0,0.25)">gasto relativo a bem ou serviço utilizado na produção</mark> de outros bens ou serviços.
+>
+> **Despesa**: bem ou serviço <mark style="background:rgba(255,0,0,0.25)">consumido direta ou indiretamente para a obtenção de receitas</mark>.
+>
+> Todo produto vendido e todo serviço ou utilidade transferidos provocam despesa. Costumamos chamá-lo Custo do Produto Vendido e assim fazemo-lo aparecer na Demonstração de Resultados; o significado mais correto seria: Despesa que é o somatório dos itens que compuseram o custo de fabricação do produto ora vendido.
+
+> [!tip]- Lupa: o fluxo gasto → investimento → custo → despesa
+> **A ideia em uma frase:** o mesmo dinheiro muda de nome conforme o que acontece com o bem: comprou = gasto; guardou no ativo = investimento; usou para fabricar = custo; vendeu o produto = despesa.
+>
+> **Passo a passo (exemplo do PDF, p.1–5):** compra de 100 un. a R$ 1,00 → gasto de R$ 100 (e só há desembolso quando paga). Entra no estoque → investimento. Usa 30 un. → R$ 30 viram custo e R$ 70 continuam investimento. O produto acabado volta ao estoque → investimento. Vende → os R$ 30 viram despesa.
+>
+> **O erro clássico:** (1) achar que sem pagamento não há gasto (a prazo também é gasto; o pagamento é o desembolso); (2) tratar "Custo dos Produtos Vendidos" como custo, quando na venda é despesa.
+
+**4. Exemplos de classificação** (p.6)
+
+| Exemplo do PDF | Classificação | Por quê |
+| --- | --- | --- |
+| Máquina da linha de produção comprada à vista (R$ 1.000,00) | Gasto + desembolso; **investimento** | Fica ativada e gera benefícios futuros. A depreciação de R$ 100,00 por período é **custo** (um "pedacinho" da máquina compõe o produto); os R$ 900,00 restantes seguem como investimento |
+| Energia elétrica que alimenta as máquinas da linha | Gasto que vira **custo** imediatamente | Não há como estocar energia como investimento |
+| Aquisição de móveis | **Investimento** | Fica ativado |
+| Salário do pessoal de vendas | **Despesa** | Não fica ativado (não é investimento) e não foi empregado na produção, pois o pessoal vende o produto já pronto. Por exclusão, só pode ser despesa |
+
+**5. Custo × despesa: a fronteira é o produto pronto** (p.7)
+
+- Regra de Silvério das Neves e Paulo Viceconti: <mark>todos os gastos feitos no produto até ele estar pronto são custos; a partir daí, despesas</mark>.
+- ⚠️ **Embalagem:** se o produto só é considerado pronto embalado (a embalagem faz parte do processo produtivo), é **custo**. Exemplo: leite longa vida (não se vende sem a caixa). Se o produto pode ser vendido com ou sem embalagem, a embalagem vem depois do processo produtivo e é **despesa**. Exemplo: embalagem para presente em loja de roupa.
+- Na indústria (fábrica, escritório administrativo e equipe de vendas):
+
+| Custo (relacionado à fabricação) | Despesa (administração) |
+| --- | --- |
+| Salário do pessoal da fábrica | Salário do pessoal do escritório administrativo |
+| Energia elétrica gasta na produção | Energia elétrica do prédio administrativo / gasta na administração |
+| Combustível empregado na produção | |
+| Aluguel do prédio da fábrica | |
+| Depreciação dos equipamentos da fábrica | |
+
+O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
+
+> [!tip]- Lupa: como decidir entre custo e despesa
+> **A ideia em uma frase:** a linha divisória é o produto estar **pronto**: o que se gasta antes é custo, o que se gasta depois é despesa.
+>
+> **Passo a passo:** pergunte "sem esse gasto o produto estaria pronto para ser vendido?". Leite longa vida sem a caixa não é vendido → embalagem é custo. Embalagem de presente é opcional, vem depois → despesa. O mesmo vale para a indústria: tudo da fábrica é custo; escritório administrativo é despesa.
+>
+> **O erro clássico:** tratar toda embalagem como despesa (ou toda como custo) sem olhar se o produto só é considerado pronto embalado; e esquecer que aluguel, energia e depreciação **da fábrica** são custo, não despesa.
+
+**6. Perda** (p.7–8)
+
+- <mark>Perda</mark> = gasto **anormal e involuntário**.
+- **Enchente** invade a fábrica e deteriora matéria-prima: anormal e involuntário → **perda**, contabilizada como **DESPESA**.
+- **Sobras de chapa metálica** após fabricar o produto: costumam ser chamadas de "perda", mas **não** são, pois são normais e esperadas (é impossível aproveitar toda a chapa). São contabilizadas como **CUSTO** do produto.
+- ⚠️ **Estrito × lato sensu:** em sentido estrito, perda é só a anormal; em sentido amplo, pode ser normal ou anormal. Se a banca falar em "perda normal", lembre:
+
+| Tipo | Característica | Contabilização |
+| --- | --- | --- |
+| Perda **anormal** | Não esperada | **Despesa** |
+| Perda **normal** | Esperada, rotineira | **Custo** |
+
+> [!quote]- Texto literal: Perda (TEC / Eliseu Martins, p.7)
+> **Perda**: gasto anormal e involuntário.
+
+> [!tip]- Lupa: perda normal × anormal
+> **A ideia em uma frase:** o que decide é se a perda era esperada (faz parte do processo → custo) ou não (surpresa → despesa).
+>
+> **Passo a passo (exemplos do PDF):** enchente que estraga a matéria-prima: ninguém esperava → perda anormal → despesa. Sobra de chapa: sempre sobra um pouco → perda normal (no sentido amplo) → custo do produto.
+>
+> **O erro clássico:** deixar o nome enganar. A sobra de chapa é chamada de "perda" no dia a dia, mas no sentido estrito não é perda, e vai para custo; já a enchente é a perda de verdade e vai para despesa. A banca embaralha os dois destinos.
+
+**7. Efeito no resultado** (p.8)
+
+- <mark>Despesa</mark> afeta **diretamente** o resultado do exercício: entra na DRE e reduz o lucro (ex.: despesa de R$ 100,00).
+- <mark>Custo</mark> **não** afeta diretamente o resultado: R$ 200,00 de matéria-prima usada na fabricação não reduzem o lucro do período, porque o produto fabricado vai ao estoque (investimento). Só na **venda** esse gasto vira despesa e impacta o resultado (princípio da competência).
+- <mark>Perda</mark>, assim como a despesa, tem impacto **direto** no resultado.
+
+**8. Quadro-resumo** (p.9)
+
+| Termo | Definição | Conceito popular |
+| --- | --- | --- |
+| **Gasto** | Gênero: engloba custo, despesa, investimento e perda | — |
+| **Desembolso** | Pagamento | — |
+| **Custo** | Gasto usado na atividade produtiva (Eliseu Martins: gasto relativo a bem ou serviço utilizado na produção de outros bens ou serviços) | Gastos relacionados à **Indústria** |
+| **Despesa** | Gasto não usado na atividade produtiva e realizado com a finalidade de obtenção de receita (Eliseu Martins: bem ou serviço consumido direta ou indiretamente para a obtenção de receitas) | Gastos relacionados à **Administração** |
+| **Investimento** | Gasto ativado | — |
+| **Perda** | Gasto anormal e involuntário | — |
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#2. Terminologia Aplicada à Contabilidade de Custos]] — as definições-base e a perda normal × anormal (já registradas lá); este heading acrescenta o fluxo, os exemplos e a fronteira "produto pronto". Errou 5/8 neste assunto em 16/09 ([[2026-09-16 Contabilidade de Custos]]).
+> - [[P2 - Contabilidade Avançada e de Custos#3. Classificação dos Custos]] — o passo seguinte: custo direto × indireto, fixo × variável.
+> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] — onde o estoque (investimento) é medido.
+> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] — onde o CPV (despesa) aparece.
+> - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] e [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]] — a máquina é investimento e a depreciação da fábrica é custo.
+> - [[P2 - Contabilidade Avançada e de Custos#Subprodutos, Sucatas e Coprodutos]] — as sobras do processo produtivo.
+
 ### 3. Classificação dos Custos
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-16
 
@@ -3758,7 +3893,7 @@ ___
 - **INDIRETOS** **⇒** Custos que não são facilmente atribuídos a cada produto, necessitando de critérios para serem **rateados entre os produtos fabricados (critérios de rateio).**
     - **Ex.:** energia elétrica da fábrica, depreciação* de máquinas de produção, salários dos chefes de departamentos etc.
 
-⚠️ Se uma fábrica produz um **ÚNICO** **P****roduto → Todos os Custos serão DIRETOS**.
+⚠️ Se uma fábrica produz um **ÚNICO** **Produto → Todos os Custos serão DIRETOS**.
 
 ⚠️ Em alguns casos, custos essencialmente diretos podem ser classificados como indiretos, dependendo de alguns critérios, como, por exemplo, o baixo custo de alguns itens (seria muito difícil e custoso controlar diretamente tais custos). Ex.: Material de Embalagem de baixíssimo valor, apesar de ser na essência um custo direto; pode ser tratado como Custo Indireto.
 
@@ -3820,17 +3955,240 @@ Conforme o exemplo do autor Eliseu Martins: “_o que não é controlável pelo 
 
 ## - Bloco B: Custeio por Absorção; Subprodutos, Sucatas e Coprodutos
 ### Subprodutos, Sucatas e Coprodutos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 ![[Pasted image 20260825154413.png|917]]
 
 
 
 ### Custeio por Absorção: Caso Geral sem Departamentalização
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1804?indice=1&materia=1952)
+
+**Conceito** (Cap. TEC Custeio, p. 1). No <mark style="background:#fff88f">custeio por absorção, todos os custos são alocados aos produtos</mark>, sejam fixos ou variáveis, diretos ou indiretos. Esses gastos só viram despesa **quando o produto é vendido**; as despesas (do período) impactam direto o resultado. É o método aceito pelas normas contábeis, porque respeita:
+
+- **Princípio da competência:** receitas e despesas são reconhecidas no período do fato gerador, e a despesa acompanha a receita correspondente;
+- **Princípio do Registro pelo Valor Original:** o estoque é avaliado inicialmente pelo valor da transação.
+
+Exemplo do PDF (p. 1): em março compra-se matéria-prima por R$ 2,00 e fabrica-se o produto; em abril vende-se por R$ 5,00. A receita ocorre em abril, e pela confrontação a despesa de R$ 2,00 também só em abril. Em março o valor ficou ativado no produto.
+
+**Etapas do custeio por absorção** (p. 3 e 24): **1ª)** separar custos de despesas; **2ª)** apropriar os custos diretos; **3ª)** apropriar os custos indiretos.
+
+**Caso do PDF** (p. 2–3): fábrica de móveis (produtos A, B e C) com os dados de fevereiro:
+
+| Dado | Valor |
+| --- | --- |
+| Faturamento | R$ 150.000,00 |
+| Salário do pessoal de vendas | R$ 10.000,00 |
+| Depreciação | R$ 15.000,00 |
+| Energia elétrica | R$ 2.000,00 |
+| MP + MDO | R$ 100.000,00 |
+| Material de consumo (escritório) | R$ 300,00 |
+| Aluguel | R$ 1.600,00 |
+| Produzido (estoque inicial zero) | 100 A · 70 B · 30 C |
+| Vendido | 80 A · 40 B · 30 C |
+
+**1º passo: separar custos de despesas** (p. 3–4). São custos o pessoal da fábrica, a MP e a MDO. Dois itens exigem decisão:
+
+- **Energia elétrica:** não há relógios separados e o consumo do escritório é irrelevante perto do da fábrica, então **toda a energia é custo**.
+- **Aluguel:** contrato único, sem discriminação. Rateia-se **pela área** (fábrica 90%, escritório 10%): R$ 1.440 de custo e R$ 160 de despesa.
+
+⚠️ Já nesta etapa há **subjetividade**: não existe saída única e cada critério dá um resultado diferente (o PDF cita estimar a energia pela potência dos aparelhos e pelo uso diário).
+
+| Classificação | Item | R$ |
+| --- | --- | --- |
+| Despesa | Salário do pessoal de vendas | 10.000,00 |
+| Despesa | Material de consumo (escritório) | 300,00 |
+| Despesa | Aluguel do escritório (10%) | 160,00 |
+| **Despesas** | **Total** | **10.460,00** |
+| Custo | Depreciação | 15.000,00 |
+| Custo | Energia elétrica | 2.000,00 |
+| Custo | MP + MDO | 100.000,00 |
+| Custo | Aluguel da fábrica (90%) | 1.440,00 |
+| **Custos** | **Total** | **118.440,00** |
+
+**2º passo: apropriar os custos diretos** (p. 4–5). MP e MDO são **diretos**: a MP por controle de retirada do estoque (cada saída registra o produto beneficiado) e a MDO por apontamento diário. Entram nos produtos sem rateio: A R$ 55.000 (55%), B R$ 30.000 (30%) e C R$ 15.000 (15%). A **depreciação é indireta**: as máquinas servem a todos os produtos e dependem de critério de rateio.
+
+**3º passo: apropriar os custos indiretos** (p. 5–6). Restam energia, aluguel e depreciação, rateados <mark style="background:rgba(255,0,0,0.25)">**proporcionalmente aos custos diretos**</mark> (55% / 30% / 15%). Custo unitário = total ÷ quantidade produzida.
+
+| Item | Produto A | Produto B | Produto C |
+| --- | --- | --- | --- |
+| MP + MDO | 55.000,00 | 30.000,00 | 15.000,00 |
+| Depreciação | 8.250,00 | 4.500,00 | 2.250,00 |
+| Energia | 1.100,00 | 600,00 | 300,00 |
+| Aluguel | 792,00 | 432,00 | 216,00 |
+| **Total** | **65.142,00** | **35.532,00** | **17.766,00** |
+| Quantidade produzida | 100 | 70 | 30 |
+| **Custo unitário** | **651,42** | **507,60** | **592,20** |
+
+⚠️ **Desvantagem do método** (p. 6): o **grau de arbitrariedade** na alocação dos indiretos. O PDF pergunta o que o aluguel tem a ver com a matéria-prima consumida, para que o produto que mais consumiu MP pague mais aluguel.
+
+> [!tip]- Lupa: os três passos e o que cada um responde
+> **A ideia em uma frase:** só o que é custo vai para o produto, e o que não dá para medir produto a produto (indireto) precisa de um critério de rateio escolhido caso a caso.
+>
+> **Passo a passo (exemplo do PDF, fevereiro):**
+> 1. Passo 1 pergunta "isto é custo ou despesa?". Aluguel e energia são mistos; o enunciado (ou o contexto) dá o critério: área (90/10) ou "consumo do escritório irrelevante".
+> 2. Passo 2 pergunta "dá para medir quanto cada produto consumiu?". MP e MDO sim (apontamento): entram direto, e isso gera as **porcentagens 55/30/15**.
+> 3. Passo 3 pergunta "como divido o resto?". Aqui, aplicando 55/30/15 a cada indireto. Soma tudo por produto e divide pela quantidade **produzida** para achar o custo unitário.
+> 4. Só então vem o resultado: **CPV = unidades vendidas × custo unitário**, e o estoque final = unidades que sobraram × custo unitário.
+>
+> **O erro clássico:** (a) usar a quantidade **vendida** para achar o custo unitário (é a **produzida**); (b) lançar no CPV o total de custos (R$ 118.440) em vez de só as unidades vendidas: o PDF chega a R$ 90.183,60 de CPV e deixa R$ 28.256,40 no estoque; (c) tratar o critério de rateio como regra fixa. O PDF avisa que não existe regra única (poderia ser só a MDO, ou horas-máquina se a depreciação predomina).
+
+**Resultado do período** (p. 7–8). CPV = (80 × 651,42) + (40 × 507,60) + (30 × 592,20) = **R$ 90.183,60**.
+
+| DRE de fevereiro | R$ |
+| --- | --- |
+| Faturamento | 150.000,00 |
+| (−) Custo dos Produtos Vendidos | (90.183,60) |
+| (−) Despesas | (10.460,00) |
+| **Lucro** | **49.356,40** |
+
+Estoque final em unidades = estoque inicial − unidades vendidas (não houve compras): A 100 − 80 = 20; B 70 − 40 = 30; C 30 − 30 = 0.
+
+| Produto | Custo unitário | Estoque final (un.) | Custo total |
+| --- | --- | --- | --- |
+| A | 651,42 | 20 | 13.028,40 |
+| B | 507,60 | 30 | 15.228,00 |
+| C | 592,20 | 0 | 0,00 |
+| **Total** | | | **28.256,40** |
+
+A contabilidade de custos serve, portanto, para apurar o lucro (DRE) e valorar o estoque (p. 8).
+
+**Custos fixos indiretos e capacidade normal** (p. 8–11). O PDF marca este tópico como menos cobrado. Custos fixos indiretos são **fixos** (não dependem do volume) e **indiretos** (precisam de rateio). Se a produção cai muito, o custo fixo não muda e, rateado entre poucas unidades, faria o custo unitário disparar. O CPC 16 (R1) manda reconhecer **perda (despesa)**, não aumento de custo.
+
+> [!quote]- Texto literal: CPC 16 (R1), item 13 (Cap. TEC Custeio, p. 9)
+> A alocação de custos fixos indiretos de fabricação às unidades produzidas deve ser baseada na capacidade normal de produção. A capacidade normal é a produção média que se espera atingir ao longo de vários períodos em circunstâncias normais; com isso, leva-se em consideração, para a determinação dessa capacidade normal, a parcela da capacidade total não utilizada por causa de manutenção preventiva, de férias coletivas e de outros eventos semelhantes considerados normais para a entidade. O nível real de produção pode ser usado se aproximar-se da capacidade normal. Como consequência, **o valor do custo fixo alocado a cada unidade produzida não pode ser aumentado por causa de um baixo volume de produção ou ociosidade. Os custos fixos não alocados aos produtos devem ser reconhecidos diretamente como despesa no período em que são incorridos**. Em períodos de anormal alto volume de produção, o montante de custo fixo alocado a cada unidade produzida deve ser diminuído, de maneira que os estoques não são mensurados acima do custo. Os custos indiretos de produção variáveis devem ser alocados a cada unidade produzida com base no uso real dos insumos variáveis de produção, ou seja, na capacidade real utilizada. (Alterado pela Revisão CPC 03)
+>
+> *(O negrito é o grifo do PDF; a observação "destacou-se" do professor foi omitida.)*
+
+Exemplo do PDF (p. 9–11): custo fixo indireto de R$ 1.000, capacidade normal de 200 un. de A e 200 de B; A recebe 60% (R$ 600 ÷ 200 = **R$ 3,00/un.**) e B recebe 40% (R$ 400 ÷ 200 = **R$ 2,00/un.**).
+
+| Situação | Produção | Custo fixo por unidade (A / B) | Tratamento |
+| --- | --- | --- | --- |
+| Normal | 200 A + 200 B | 3,00 / 2,00 | rateio pela capacidade normal |
+| **Queda expressiva** | 10 A + 10 B | **continua** 3,00 / 2,00 (e não 60,00 / 40,00) | a parte não alocada (57,00 por A e 38,00 por B) é **despesa** |
+| **Aumento expressivo** | 400 A + 400 B | **cai** para 1,50 / 1,00 (R$ 600 ÷ 400 e R$ 400 ÷ 400) | usa-se o **volume real**; a capacidade normal geraria estoque de R$ 2.000 (1.200 + 800) para R$ 1.000 rateados |
+
+> [!tip]- Lupa: capacidade normal, para cima e para baixo
+> **A ideia em uma frase:** a fábrica ociosa não pode encarecer o estoque, e, quando a produção sobe muito, o estoque não pode somar mais do que o custo fixo realmente gasto.
+>
+> **Passo a passo (exemplo do PDF):**
+> 1. Calcule o custo fixo por unidade **na capacidade normal**: R$ 3,00 (A) e R$ 2,00 (B).
+> 2. Produção **bem abaixo** do normal (10 + 10): o produto continua recebendo R$ 3,00 e R$ 2,00. O que sobra do custo fixo vira **despesa do período**.
+> 3. Produção **bem acima** do normal (400 + 400): rateia-se o custo fixo real pelo volume real (R$ 1,50 e R$ 1,00). Se usasse R$ 3,00 e R$ 2,00, os estoques somariam R$ 2.000, mais do que o R$ 1.000 gasto.
+> 4. Conta a partir dos dados do PDF, `exemplo ilustrativo (sem lastro)`: na queda, a despesa total seria (600 − 10 × 3) + (400 − 10 × 2) = 570 + 380 = R$ 950. O R$ 50 restante (10 × 3 + 10 × 2) fica no estoque.
+>
+> **O erro clássico:** aplicar a mesma regra nos dois sentidos. Na **queda**, o custo unitário **não sobe** (excedente = despesa). Na **alta**, o custo unitário **desce**. Quem usa o volume real na queda infla o estoque e subestima o resultado do período.
+
+> [!info]- Ponte
+> - [[#- Estoques (CPC 16)|Estoques (CPC 16)]]: a nota já traz a pegadinha do volume anormal e o formato de cobrança pelo percentual de capacidade ociosa; aqui está o texto literal do item 13 e a conta por unidade. Você errou o tópico em 15/09 (80%).
+> - [[#2. Terminologia Aplicada à Contabilidade de Custos|Terminologia]]: custos viram despesa (CPV) só na venda, que é o que a absorção faz com o estoque; perdas anormais vão direto ao resultado.
+> - [[#3. Classificação dos Custos|Classificação dos Custos]]: define custo direto × indireto e fixo × variável, base dos passos 2 e 3.
+> - [[#Departamentalização]]: mesmo rateio, mas passando por departamentos (o PDF aqui é o caso sem departamentalização).
+> - [[#Produtos em Elaboração e Acabados: CPP, CPA e CPV|CPP, CPA e CPV]]: o que acontece com o custo depois de apropriado, até chegar ao CPV.
+
+### Produtos em Elaboração e Acabados: CPP, CPA e CPV
+- [ ] status [dom:: 3.5] [peso:: 3]
+
+**O que o capítulo faz** (Cap. TEC Custeio, p. 11). Define o Custo dos Produtos Vendidos (CPV), o Custo da Produção do Período (CPP) e o Custo da Produção Acabada (CPA), e depois mostra como trabalhar as contas de produtos em elaboração e produção acabada. O PDF o classifica como matéria de nível médio a avançado.
+
+**Exemplo-base de março** (p. 11–13): cada unidade 100% acabada custa R$ 2,00. Início do mês:
+
+| Tipo | Quantidade | Custo |
+| --- | --- | --- |
+| Produtos 50% acabados | 10 | R$ 10,00 (R$ 1,00 cada) |
+| Produtos 100% acabados | 6 | R$ 12,00 (R$ 2,00 cada) |
+
+Durante março: (i) terminaram-se os 10 em elaboração (custo adicional de R$ 10,00); (ii) produziram-se e concluíram-se 8 unidades (8 × 2 = R$ 16,00); (iii) iniciaram-se 4 unidades, deixadas 50% prontas (50% × 4 × 2 = R$ 4,00); (iv) venderam-se 22 unidades.
+
+| | **CPV** (Custo dos Produtos Vendidos) | **CPA** (Custo da Produção Acabada no período) | **CPP** (Custo da Produção do Período) |
+| --- | --- | --- | --- |
+| O que abarca | custos de **todos os produtos vendidos** no mês | custos de **todos os produtos concluídos** no mês | todos os custos **incorridos** no mês |
+| O que importa | o produto ter sido **vendido** no mês | o produto ter sido **concluído** no mês | a **época em que o custo foi incorrido** |
+| Data de produção/início | irrelevante: pode incluir custos de períodos anteriores | irrelevante: pode ter sido iniciado em fevereiro | nenhum custo incorrido em fevereiro entra |
+| No exemplo | 22 × 2,00 = **R$ 44,00** | (10 + 8) × 2,00 = **R$ 36,00** | 10 + 16 + 4 = **R$ 30,00** |
+
+⚠️ O CPV é **despesa**, apesar do nome (p. 18): o custo estava ativado no produto e só vira despesa na venda.
+
+> [!tip]- Lupa: CPP, CPA e CPV como três perguntas de data
+> **A ideia em uma frase:** as três siglas medem o mesmo custo por três "fotos" diferentes: o que foi **gasto** no mês (CPP), o que foi **terminado** no mês (CPA) e o que foi **vendido** no mês (CPV).
+>
+> **Passo a passo (exemplo de março do PDF):**
+> 1. CPP: some só o que se gastou em março: R$ 10 (terminar os 10) + R$ 16 (8 completas) + R$ 4 (4 pela metade) = **R$ 30**.
+> 2. CPA: conte as unidades **concluídas** em março: 10 (iniciadas em fevereiro) + 8 = 18 × R$ 2,00 = **R$ 36**. Os R$ 10 de fevereiro entram, porque a unidade terminou em março.
+> 3. CPV: conte as unidades **vendidas**: 22 × R$ 2,00 = **R$ 44**, misturando estoque de fevereiro e produção de março.
+>
+> **O erro clássico:** o PDF avisa (p. 23, "Fique ligado") que muita gente confunde CPV com CPP. Na questão da CEPERJ abaixo, a resposta de CPP (R$ 62.800) é exatamente a alternativa a, enquanto o CPV certo é R$ 62.000.
+
+**Princípio de todo o capítulo** (p. 14): *inicial + entradas − saídas = final*. Logo, *saídas = inicial + entradas − final*.
+
+**Investimentos × custos** (p. 15–16). Material direto, produtos em elaboração e produção acabada são ativos (investimento): têm estoque inicial, entradas, saídas e estoque final, e aumentam por débito e diminuem por crédito. Contas de custo (energia da fábrica, MDO, MOI, seguro da fábrica) **não são estocadas**: não têm saldo inicial nem final e tudo o que recebem é transferido para "produtos em elaboração". CIF = Custo Indireto de Fabricação.
+
+| Investimentos | Custos |
+| --- | --- |
+| Admitem estoque inicial, entradas, saídas e estoque final | Todo o valor é transferido para "produtos em elaboração" |
+| Ex.: material direto, produtos em elaboração, produção acabada | Ex.: energia elétrica, MDO, MOI, seguros da fábrica |
+
+**Exemplo dos razonetes** (p. 15–18). Estoques iniciais: material direto R$ 250, produtos em elaboração R$ 300, produção acabada R$ 200.
+
+1. Compra de matéria-prima R$ 50: D Material direto / C Caixa, Bancos ou Contas a pagar.
+2. A produção requisita R$ 100 de materiais: D Produtos em elaboração / C Material direto.
+3. Energia: R$ 80 da fábrica (CIF) e R$ 23 administrativa e comercial (despesa): D CIF 80 e D Despesa 23 / C Contas a pagar 103.
+4. Mão de obra: R$ 500 de MDO, R$ 200 de MOI (CIF) e R$ 300 administrativa (despesa): D MDO 500, D CIF 200 e D Despesa 300 / C Contas a pagar 1.000. Até aqui: MDO R$ 500 e CIF 80 + 200 = R$ 280.
+5. Transferência dos custos: D Produtos em elaboração 780 / C MDO 500 e C CIF 280.
+6. Conclui-se produção: D Produção acabada 400 / C Produtos em elaboração 400.
+7. Venda de produtos que custaram R$ 200: D Despesa (= CPV) 200 / C Produção acabada 200.
+8. Venda por R$ 1.000: D Caixa, Bancos ou Contas a receber / C Receita de vendas.
+
+DRE: Receitas 1.000,00; (−) CPV (200,00); (−) Despesas (323,00); (=) **Lucro 477,00**.
+
+O PDF destaca nos razonetes (p. 17–18): as entradas em "produtos em elaboração" são o **CPP**; as saídas de "produtos em elaboração" (= entradas da produção acabada) são o **CPA**; as saídas da "produção acabada" são o **CPV**.
+
+**Mesmo exemplo só com saldos** (p. 18–20): CIF R$ 280, MDO R$ 500, compra de material direto R$ 50, despesas R$ 323; estoques inicial → final: material direto 250 → 200; produtos em elaboração 300 → 780; produção acabada 200 → 400.
+
+- Material direto: 250 + 50 − saídas = 200, logo saídas = **100** (entra em produtos em elaboração).
+- Produtos em elaboração: entradas = 100 (MD) + 280 (CIF) + 500 (MDO) = **880 = CPP**. Então 300 + 880 − saídas = 780, logo saídas = **400 = CPA**.
+- Produção acabada: 200 + 400 − saídas = 400, logo saídas = **200 = CPV**.
+
+**Fórmulas** (p. 20):
+
+- MD consumido no período = Estoque inicial + Compras de MD − Estoque final
+- **CPP** = MD consumido + MDO direta + CIF
+- **CPA** = Estoque inicial de produtos em elaboração + CPP − Estoque final de produtos em elaboração
+- **CPV** = Estoque inicial de produção acabada + CPA − Estoque final de produção acabada
+
+> [!tip]- Lupa: o fluxo MD → produtos em elaboração → produção acabada
+> **A ideia em uma frase:** as três contas de ativo funcionam como três caixas em fila: a **saída** de uma é a **entrada** da seguinte, e o custo só vira despesa quando sai da última (venda).
+>
+> **Passo a passo (exemplo do PDF, p. 15–20):**
+> 1. Material direto: 250 + 50 (compra) − 100 (saída para a produção) = 200.
+> 2. Produtos em elaboração: recebe a saída do MD (100) mais MDO (500) mais CIF (280) = **CPP 880**. Saem 400 (**CPA**) para a produção acabada. Fecha em 780.
+> 3. Produção acabada: recebe 400, e sai 200 (**CPV**). Fecha em 400.
+> 4. O CPV (200) é a despesa que vai à DRE junto com as despesas do período (323).
+>
+> **O erro clássico:** (a) dar saldo inicial/final a CIF ou MDO: são custos, **não estocam**; (b) esquecer que a **saída** do material direto é a **entrada** de produtos em elaboração (por isso se calcula o MD consumido antes do CPP); (c) usar CPP onde a questão pede CPV.
+
+**Questão do PDF** (p. 21–24). O PDF recomenda montar o fluxo (as três "caixas") com as fórmulas e achar um método de que se goste (fluxo, tabela, fórmula).
+
+> [!example]- Questão: CEPERJ 2012 · SEFAZ-RJ (Analista de Controle Interno)
+> **Enunciado (dados):** compra de matéria-prima R$ 20.000 (10% devolvidos por estarem fora das especificações); mão de obra direta R$ 24.000; custos indiretos de produção R$ 16.000. Estoques: inicial de matéria-prima R$ 4.800; inicial de produtos em elaboração R$ 7.200; final de produtos acabados R$ 8.000; "outros estoques": xxx. **Pergunta:** o CPV correspondeu a: a) R$ 62.800; b) R$ 64.000; c) R$ 60.800; d) R$ 62.000; e) R$ 64.800.
+>
+> **Resolução do PDF:** (OBS 1) Compras líquidas = Compras − Perdas = 20.000 − (10% × 20.000) = **18.000**. (OBS 2) Quando a banca não informa o saldo do estoque e não há como calculá-lo, considere **zero**.
+>
+> - MD = EIMP + Compras − EFMP = 4.800 + 18.000 − 0 = **22.800**
+> - CPA = EIPE + (MD + MOD + CIF) − EFPE = 7.200 + (22.800 + 24.000 + 16.000) − 0 = **70.000**
+> - CPV = EIPA + CPA − EFPA = 0 + 70.000 − 8.000 = **62.000** → **alternativa d**
+>
+> **Armadilha (p. 23):** o CPP seria MD + MOD + CIF = 22.800 + 24.000 + 16.000 = **R$ 62.800**, a alternativa **a**.
+
+> [!info]- Ponte
+> - [[#Equivalente de Produção. Custo por Ordem e por Processo.|Equivalente de Produção]]: o raciocínio dos produtos "50% acabados" (cada um custa metade) é o mesmo que ali vira "10 em elaboração 50% = 5 acabados".
+> - [[#2. Terminologia Aplicada à Contabilidade de Custos|Terminologia]]: investimento (matéria-prima estocada) × custo × despesa, e o CPV como despesa na venda.
+> - [[#- Estoques (CPC 16)|Estoques (CPC 16)]]: PEPS e preço médio ponderado, critérios de valoração que alimentam os estoques usados nas fórmulas.
+> - [[#Custeio por Absorção: Caso Geral sem Departamentalização|Custeio por Absorção]]: o CPP é o que o custeio por absorção apropria nos três passos; o CPV é o que ele leva ao resultado.
+
         
 ### Equivalente de Produção. Custo por Ordem e por Processo.
-- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-16
+- [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-10-24
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1955?indice=1&materia=1952)
 
 --**CERTO**:  Aqui estamos diante da definição usada por Elisei Martins: _**Critério da Proporcionalidade do Custo Total**_: "A empresa verifica quanto foi incorrido em cada período como parte do custo total previsto para o contrato, apropriando também a mesma porcentagem da receita total."
@@ -3881,8 +4239,85 @@ Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q65]]
  
 ### Departamentalização
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-24
 (https://www.tecconcursos.com.br/aulas/materias/38/assuntos/1805?indice=1&materia=1952)
+
+**Ideia** (TEC Departamentalização, p. 1). Por enquanto, <mark>departamento = centro de custos</mark>: acumula custos que depois são distribuídos a outros departamentos ou aos produtos. Em cada setor as atividades são homogêneas (mesmos funcionários, mesmas máquinas), então o rateio dos indiretos fica melhor se feito <mark>primeiro entre departamentos e só depois entre produtos</mark>.
+
+O PDF refaz o exemplo do heading [[#Custeio por Absorção: Caso Geral sem Departamentalização]] (aluguel R$ 1.440, depreciação R$ 15.000, energia R$ 2.000, produtos A, B e C), agora com 4 setores: montagem, corte, acabamento e manutenção.
+
+**1ª etapa: indiretos → departamentos** (p. 1–3). Cada custo ganha o critério que combina com o setor:
+
+| Item | Critério de rateio | Manutenção | Corte | Acabamento | Montagem |
+| --- | --- | --- | --- | --- | --- |
+| Aluguel (R$ 1.440,00) | área ocupada: 15% / 40% / 20% / 25% | 216,00 | 576,00 | 288,00 | 360,00 |
+| Depreciação (R$ 15.000,00) | valor contábil das máquinas de cada setor | 2.000,00 | 2.500,00 | 5.500,00 | 5.000,00 |
+| Energia (R$ 2.000,00) | potência nominal × tempo ligado: 10% / 50% / 20% / 20% | 200,00 | 1.000,00 | 400,00 | 400,00 |
+| **Total (custo primário)** | | **2.416,00** | **4.076,00** | **6.188,00** | **5.760,00** |
+
+- <mark>Custo primário</mark> = custo originário do próprio setor (a linha do total acima).
+- <mark>Departamentos de produção</mark>: corte, acabamento e montagem, que lidam diretamente com os produtos. <mark>Departamento de serviços</mark>: manutenção, que presta serviço aos demais (resolve problemas de equipamentos e ferramentas).
+- ⚠️ Como a manutenção **não atua diretamente nos produtos**, o trabalho não termina aqui: o custo dela precisa ser redistribuído.
+
+**2ª etapa: serviços → produção** (p. 3–4). O custo da manutenção (R$ 2.416,00) vai para os departamentos de produção por uma unidade que meça o esforço empregado (homens-hora, homens-dia, horas-máquina). Na manutenção: 2 funcionários × 8 h × 21 dias = 336 hh disponíveis, usadas historicamente 40% no corte, 30% no acabamento e 30% na montagem.
+
+| Item | Corte | Acabamento | Montagem |
+| --- | --- | --- | --- |
+| Custo primário | 4.076,00 | 6.188,00 | 5.760,00 |
+| Transferido da manutenção (40% / 30% / 30% de R$ 2.416) | 966,40 | 724,80 | 724,80 |
+| **Total** | **5.042,40** | **6.912,80** | **6.484,80** |
+
+- ⚠️ Os custos <mark>transferidos de outro departamento</mark> são os <mark>custos secundários</mark>. Primário = nasceu no setor; secundário = veio de outro setor.
+
+**3ª etapa: produção → produtos** (p. 4–5). Com as horas-homem (hh) que cada produto usa em cada setor, calcula-se o custo do hh de cada departamento (custo total ÷ total de hh):
+
+| Item | Corte | Acabamento | Montagem |
+| --- | --- | --- | --- |
+| Produto A (hh) | 100 | 120 | 180 |
+| Produto B (hh) | 70 | 80 | 140 |
+| Produto C (hh) | 30 | 120 | 80 |
+| Total de hh | 200 | 320 | 400 |
+| Custo total do departamento | 5.042,40 | 6.912,80 | 6.484,80 |
+| **Custo do hh** | **25,212** | **21,6025** | **16,212** |
+
+Cada produto recebe, em cada setor, hh × custo do hh. Somando os custos diretos, sai o custo unitário:
+
+| Item | Produto A | Produto B | Produto C |
+| --- | --- | --- | --- |
+| Corte | 2.521,20 | 1.764,84 | 756,36 |
+| Acabamento | 2.592,30 | 1.728,20 | 2.592,30 |
+| Montagem | 2.918,16 | 2.269,68 | 1.296,96 |
+| **Custos indiretos** | **8.031,66** | **5.762,72** | **4.645,62** |
+| Custos diretos | 55.000,00 | 30.000,00 | 15.000,00 |
+| **Custo total** | **63.031,66** | **35.762,72** | **19.645,62** |
+| Quantidade produzida | 100 | 70 | 30 |
+| **Custo unitário** | **630,3166** | **510,896** | **654,854** |
+
+> [!warning]- Divergência no PDF (p. 5): célula do corte do produto B
+> A célula do corte do produto B vem impressa como R$ 1.764,80, mas 70 hh × R$ 25,212 = R$ 1.764,84, e só com esse valor o total de B fecha em R$ 5.762,72 (também impresso no PDF). Usei R$ 1.764,84.
+
+**Vantagem e limite** (p. 5–6).
+
+- <mark>Vantagem:</mark> permite critérios de rateio **mais adequados**, porque vários tipos de custo têm relação com as características dos departamentos.
+- ⚠️ <mark>Limite:</mark> a **arbitrariedade continua**. A energia foi alocada pelo consumo estimado de cada setor (manutenção ficou com R$ 200,00), mas o custo da manutenção foi para os produtores pelos homens-hora, que não têm relação direta com a energia. Exemplo do PDF: a manutenção faz *troca de peças* (manual, muitos hh, sem energia) e *calibragem* (aparelho eletrônico, menos hh, gasta energia). Se o produto B exige mais calibragem e o A mais troca de peças, é o B quem causa o maior gasto de energia, mas, por usar poucos hh, arca com uma fração pequena dela.
+- A departamentalização sozinha **não elimina** os critérios arbitrários; o <mark>custeio ABC</mark> existe para reduzir ainda mais essa arbitrariedade (estudado em outra aula do TEC).
+
+**Resumo do PDF** (p. 6): a departamentalização busca tornar mais preciso o critério de rateio dos custos; cada departamento é dividido em 1 ou mais centros de custos; os custos indiretos são acumulados no departamento e depois distribuídos aos produtos.
+
+> [!tip]- Lupa: as três etapas do rateio por departamento
+> **A ideia em uma frase:** em vez de ratear o custo indireto direto para o produto, ele passa por duas escalas: primeiro o setor onde nasceu, depois os produtos que passaram por ele, e isso permite um critério diferente para cada tipo de custo.
+>
+> **Passo a passo (exemplo do PDF):**
+> 1. Cada indireto vai para o setor pelo critério que combina com ele (aluguel por área, depreciação pelo valor das máquinas, energia por potência e tempo). A soma de cada coluna é o **custo primário** (manutenção R$ 2.416,00; corte R$ 4.076,00; acabamento R$ 6.188,00; montagem R$ 5.760,00).
+> 2. A manutenção não mexe nos produtos, então seus R$ 2.416,00 são transferidos aos setores de produção por hh (40/30/30). Cada setor passa a ter custo primário + **secundário**: R$ 5.042,40, R$ 6.912,80, R$ 6.484,80.
+> 3. Em cada setor de produção, divide-se o custo total pelo total de hh (R$ 25,212; R$ 21,6025; R$ 16,212) e multiplica-se pelas hh de cada produto. Somados aos diretos, dão o custo total e o unitário.
+>
+> **O erro clássico:** (a) parar na etapa 1 e tentar ratear aos produtos também o custo da manutenção, que não atua neles, ou deixá-lo fora; (b) tratar o custo transferido como primário (o primário é só o que nasceu no setor); (c) dividir o custo do hh pelo total de hh de **todos** os setores, em vez do total do próprio departamento.
+
+> [!info]- Ponte
+> - [[#Custeio por Absorção: Caso Geral sem Departamentalização]]: o mesmo exemplo rateado sem departamentos, proporcional aos custos diretos (55/30/15%), com custo unitário de 651,42 / 507,60 / 592,20; aqui, com departamentos e hh, sai 630,3166 / 510,896 / 654,854. O total dos indiretos é o mesmo (R$ 18.440,00); muda a distribuição entre os produtos.
+> - [[#3. Classificação dos Custos]]: custo **indireto** é o que precisa de critério de rateio; a departamentalização é uma forma de escolher esse critério.
+> - [[#Custeio Baseado em Atividades (ABC)]]: o PDF fecha dizendo que o ABC reduz a arbitrariedade que sobra aqui; a nota do ABC traz a prova da FCC 2026 SEFAZ-GO (Q35 e Q36) que cobrou isso.
 
 ## - Bloco C: Custos para Decisão. Custo Padrão
 
@@ -3892,7 +4327,7 @@ Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 
 ### Margem de Contribuição
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-24
 
 **MCu (Margem de Contribuição Unitária)** = <mark class="prova" style="background:rgba(0,170,170,0.28)">Preço de Venda Unitário − Custo Variável Unitário − Despesa Variável Unitária</mark>
 
@@ -3903,7 +4338,7 @@ Os R$ 18.000,00 são distribuídos só entre o que está em amarelo. Os R$ 1.600
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q57]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q68]]
 
 ### Alavancagem Operacional (GAO)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O **Grau de Alavancagem Operacional (GAO)** mede o efeito de um aumento no volume de vendas sobre o lucro do período. Contraparte: a Alavancagem Financeira (GAF), em [[P1 - Contabilidade Geral#Análise das demonstrações|P1 — Análise das demonstrações]].
 

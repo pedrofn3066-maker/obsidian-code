@@ -24,11 +24,11 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 
 # - Bloco A:
 ## - Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Curva de Possibilidades de Produção;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Demanda e Oferta;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 >**Em uma batéria de de questões o caio girão (AMIGO DO TEC) disse o seguinte:**    
  VARIAVEIS ENDÒGENAS : SAO AS VARIAVEIS DO GRAFICO  = PREÇO E QUANTIDADE DO BEM   
@@ -40,7 +40,7 @@ OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ D
 ## - Elasticidades;
 
 ### Elasticidade Preço da Demanda
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1612?indice=1&materia=1605)
 
 Matematicamente, a elasticidade da demanda é definida como a razão entre **a variação percentual** na **quantidade** e a variação percentual no **preço**. Essa equação nos mostra o quanto uma variável é sensível com relação à outra variável.
@@ -55,57 +55,57 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 
 
 ### Elasticidade Renda da Demanda
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1613?indice=1&materia=1605)
     
 ### Elasticidade Preço Cruzada
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1614?indice=1&materia=1605)
     
 ### Elasticidade Preço da Oferta
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1615?indice=1&materia=1605)
 
 # - Bloco B:
 ## - Teoria do Consumidor;
 ### -Restrição Orçamentária
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1617?indice=1&materia=1605)
     
 ### Preferências e Curvas de Indiferença
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1618?indice=1&materia=1605)
     
 ### Equilíbrio do Consumidor
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1619?indice=1&materia=1605)
     
 ### Efeitos Renda e Substituição
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1620?indice=1&materia=1605)
     
 ### Escolha Envolvendo Risco (Incerteza)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1621?indice=1&materia=1605)
     
 ### Economia Comportamental
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/12350?indice=1&materia=1605)
 
 ## - Teoria da Produção e dos Custos;
 
 ### Produção
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1622?indice=1&materia=1605)
     
 ### Custos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1623?indice=1&materia=1605)
 # - Bloco C:
 ## - Estruturas de mercado; 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Eficiência econômica;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Falhas de Mercado.
 
 
@@ -132,29 +132,29 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 
 
 ### Oferta, demanda e elasticidades
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Estruturas de mercado
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Falhas de mercado e intervenção estatal
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Contas nacionais e PIB
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Moeda, inflação e política monetária
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Política fiscal e multiplicadores
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Setor externo e câmbio
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Crescimento e desenvolvimento econômico
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Efeitos econômicos da tributação sobre o consumo
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 

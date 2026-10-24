@@ -177,7 +177,7 @@ O orçamento público pode ser analisado sob múltiplos ângulos simultâneos:
 
 
 ## - Evolução Conceitual do Orçamento
-- [ ] status [dom:: 3] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 |                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                               |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -236,7 +236,7 @@ D- **D**espesa.
 
 
 ## - Créditos Adicionais
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1740)
 
 *Fonte: Lei nº 4.320/1964, arts. 40-46. Origem: `(Lei 4.320, p. 20-22)`.*
@@ -452,7 +452,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q44]]
 
 ## - Ciclo orçamentário
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
 > [!tip]- Lupa: as 4 fases e por que elas se sobrepõem
 > **A ideia em uma frase:** o ciclo orçamentário é a sequência de etapas pelas quais passa o orçamento, do planejamento ao controle — mas, na prática, **vários ciclos correm ao mesmo tempo**: enquanto se **executa** o orçamento do ano corrente, já se **elabora** o do ano seguinte e ainda se **controla/avalia** o do ano anterior. Não é uma linha reta que termina em dezembro; é um processo contínuo e superposto.
@@ -482,7 +482,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: a fase de controle, pelo ângulo constitucional (TCU e controle interno).
 
 ## - Vedações orçamentárias na CF 88
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 > [!quote]- Texto literal: art. 167, caput, incisos I a IX (Planalto)
 > Art. 167. São vedados: I - o início de programas ou projetos não incluídos na lei orçamentária anual; II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais; III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta; IV - a vinculação de receita de impostos a órgão, fundo ou despesa, <mark style="background:#fff88f">ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159</mark>, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para atividades da administração tributária (arts. 198, § 2º, 212 e 37, XXII), e a prestação de garantias às operações de crédito por antecipação de receita (art. 165, § 8º); V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes; VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa; VII - a concessão ou utilização de créditos ilimitados; VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos; IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
@@ -561,7 +561,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 *Fonte destes tópicos (Receita e Despesa, Bloco C): Lei nº 4.320/1964, arts. 2º a 98 (PDF didático, ed. 2 colunas). Origem por página: `(Lei 4.320, p. N)`.*
 
 ### Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1524?indice=1&materia=1486)
 
 <mark>Receita orçamentária</mark> é a que integra o total da Lei de Orçamento e se sujeita aos estágios de previsão, lançamento, arrecadação e recolhimento. Pelo art. 57, ressalvada a exceção do art. 3º, parágrafo único, classificam-se como receita orçamentária **todas as receitas arrecadadas**, sob as rubricas próprias, inclusive as provenientes de operações de crédito, **ainda que não previstas no Orçamento** (Lei 4.320, p. 22-23).
@@ -601,7 +601,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > - [[P1 - Direito Financeiro#- Restos a pagar]]: o mesmo Restos a Pagar aparece ali como despesa empenhada não paga; aqui, como contrapartida na receita extraorçamentária.
     
 ### Classificação por Natureza da Receita
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1487?indice=1&materia=1486)
 
 A receita se classifica em duas <mark>categorias econômicas</mark>: **Receitas Correntes** e **Receitas de Capital** (art. 11). Tributo é <mark style="background:#fff88f">receita derivada</mark>, instituída pelas entidades de direito público (impostos, taxas e contribuições) — art. 9º (Lei 4.320, p. 8).
@@ -738,7 +738,7 @@ A <mark>Classificação da Receita para Apuração do Resultado Primário</mark>
 > **Lastro:** Q74: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q74]] · Q78: PDF p. 22 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q78]]
     
 ### Estágios da Receita Pública
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1503?indice=1&materia=1486)
 
 A receita percorre quatro estágios: <mark>previsão</mark> → <mark>lançamento</mark> → <mark>arrecadação</mark> → <mark>recolhimento</mark>.
@@ -779,7 +779,7 @@ A receita percorre quatro estágios: <mark>previsão</mark> → <mark>lançament
 > - [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]]: no enfoque orçamentário a receita usa regime de **caixa** (reconhecida na arrecadação); no patrimonial, regime de **competência** (reconhecida no lançamento) — mesma dualidade que a nota de CASP já detalha.
     
 ### Dívida Ativa
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-26
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1491?indice=1&materia=1486)
 
 *Fonte: Lei nº 4.320/1964, arts. 39 e 39-A. Origem: `(Lei 4.320, p. 15-18)`.*
@@ -820,7 +820,7 @@ A Dívida Ativa da **União** é apurada e inscrita na **Procuradoria da Fazenda
 
 
 ## - Despesa: Conceitos, classificações e estágio
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-26
 
 *Fonte: Lei nº 4.320/1964, arts. 12-13 (classificação) e 47-65 (estágios). Origem por página: `(Lei 4.320, p. N)`.*
 
@@ -847,6 +847,149 @@ A despesa percorre: <mark>fixação</mark> (na LOA) → <mark>empenho</mark> →
 **Liquidação** (arts. 62-63) — verificação do **direito adquirido pelo credor**, com base nos títulos e documentos comprobatórios do crédito; apura a origem e o objeto do que se deve pagar, a importância exata e o credor. Para fornecimentos/serviços, tem por base o contrato, a nota de empenho e os comprovantes de entrega/prestação (Lei 4.320, p. 24).
 
 **Pagamento** (arts. 64-65) — só se efetua **após a regular liquidação**, mediante **ordem de pagamento** exarada por autoridade competente; é feito por tesouraria/pagadoria de estabelecimento bancário credenciado ou, excepcionalmente, por **adiantamento** (Lei 4.320, p. 24-25) — ver [[P1 - Direito Financeiro#- Suprimento de fundos]].
+
+**Etapas × estágios** (TEC Estágios, p. 1–2). As **etapas** são a visão macro do caminho da despesa: planejamento, execução, controle e avaliação (o PDF foca em planejamento e execução, as mais cobradas). Os **estágios** são a visão micro: fixação (programação), empenho, liquidação e pagamento. <mark>Etapa é o gênero; estágio, a espécie.</mark>
+
+- **Planejamento:** fixação da despesa, descentralização de créditos orçamentários, programação orçamentária e financeira, licitação e contratação (tudo o que antecede a execução).
+- **Execução:** empenho, liquidação e pagamento.
+
+⚠️ A fixação é tratada ora como etapa, ora como estágio (divergência doutrinária; o PDF diz que as bancas não entram nesse mérito). O que é certo: <mark>a fixação pertence ao planejamento, não à execução</mark>. Empenho, liquidação e pagamento são, sem dúvida, **estágios de execução**.
+
+⚠️ Diferente da receita (nem todo ingresso passa por todos os estágios), <mark>a despesa passa necessariamente por todos os estágios, em ordem predeterminada</mark>, o que reforça o controle do gasto (a ressalva da despesa extraorçamentária está no art. 60, mais abaixo).
+
+> [!tip]- Lupa: etapa, estágio e onde a fixação cai
+> **A ideia em uma frase:** "etapa" é o trecho grande do caminho (planejar, executar, controlar, avaliar) e "estágio" é cada degrau do gasto em si (fixar, empenhar, liquidar, pagar).
+>
+> **Passo a passo:**
+> 1. Tudo o que vem **antes** de gastar (LOA fixando, licitação, programação financeira) é **planejamento**.
+> 2. Os três atos que **consomem** a dotação e o caixa (empenho, liquidação, pagamento) são **execução**.
+> 3. Se a assertiva diz "a fixação é estágio da execução", está errada: a fixação refere-se ao planejamento.
+>
+> **O erro clássico:** trocar gênero por espécie (assertiva ilustrativa, sem lastro: "os estágios da despesa são planejamento, execução, controle e avaliação") ou incluir a fixação na execução. Outro clássico, do seu caderno de 01/10: chamar de "execução orçamentária" o simples ato de reservar dotação, que é só o **empenho**, primeiro estágio da execução da despesa.
+
+**Fixação** (TEC Estágios, p. 2). São as dotações inseridas na lei orçamentária anual: o limite inicial de gasto, que passou pela autorização legislativa. As despesas fixadas devem ser **iguais às receitas previstas**, para alcançar o princípio do equilíbrio (sentido formal).
+
+**Empenho: compromisso orçamentário, não financeiro** (TEC Estágios, p. 3–4). O empenho é o primeiro estágio da execução e **compromete a dotação**: garante ao fornecedor que, se cumprir o contratado, o orçamento já reservou o recurso. Só é feito por autoridade competente (em geral o ordenador de despesas, ou por delegação).
+
+O art. 58 fala em obrigação "pendente ou não de implemento de condição". O implemento de condição é o estágio da **liquidação** (o credor cumpriu). Por isso <mark>o empenho não gera, por si só, obrigação financeira de pagamento</mark>: "obrigação de pagamento" é o **compromisso orçamentário**. Se o credor não cumpre, o empenho é anulado e o saldo pode ser usado depois, sem prejuízo ao poder público.
+
+O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas fundadas e outros pagamentos que independam de autorização orçamentária), usado no cálculo do superávit financeiro. É obrigação **orçamentária**, não obrigação financeira (passivo patrimonial).
+
+> [!quote]- Texto literal: Decreto 93.872/86, art. 25 (TEC Estágios, p. 3)
+> Art. 25. O empenho importa deduzir seu valor de dotação adequada à despesa a realizar, por força do compromisso assumido.
+
+> [!warning]- Art. 105, § 3º, da Lei 4.320: sem texto literal no PDF
+> O PDF (p. 4) só parafraseia o dispositivo ("o passivo financeiro compreende as dívidas fundadas e outros pagamentos que independam de autorização orçamentária"). A redação literal precisa ser conferida na Lei 4.320; ela não foi absorvida nesta nota.
+
+> [!tip]- Lupa: o empenho obriga o orçamento, não o caixa
+> **A ideia em uma frase:** o empenho reserva dinheiro do orçamento para um credor, mas só a liquidação (o credor entregou) faz nascer a obrigação financeira de pagar.
+>
+> **Passo a passo (exemplo do PDF, p. 3):**
+> 1. O órgão contrata um prestador e empenha: a dotação fica reservada.
+> 2. Se o prestador **não presta o serviço**, o empenho é **anulado** e nada se paga ("a administração pública não pode pagar por aquilo que não recebeu").
+> 3. Se presta e a liquidação confirma, aí sim existe obrigação financeira de pagamento.
+>
+> **O erro clássico:** dizer que o empenho assegura "direito líquido e certo" de receber (Cebraspe/MJ, gabarito **errado**, p. 14), ou que cria "obrigação inequívoca de pagamento" (FGV/TJ-RO, p. 21). No seu caderno: 01/10 (reservar dotação é o empenho, não a execução orçamentária inteira) e 11/10 (liquidação: o que apura × em que se baseia).
+
+**Limites do empenho** (TEC Estágios, p. 4–5). O empenho não pode exceder o limite dos créditos concedidos (art. 59), nem o saldo disponível de dotação, nem o cronograma de pagamento o limite de saques (Decreto 93.872, art. 26). Emitir empenho reduz o crédito disponível da unidade.
+
+**Crédito × dotação** (p. 5): <mark>crédito orçamentário</mark> é a autorização de gasto contida na LOA ou nas leis de crédito adicional; <mark>dotação orçamentária</mark> é o que se pode gastar de um crédito (o "limite do limite"). ⚠️ O PDF registra que há quem defenda os conceitos opostos (dotação = autorização na LOA; crédito = limite da dotação) e que a FGV, na questão do TJ-RO, não foi rigorosa e tratou "comprometimento de crédito orçamentário" como definição correta de empenho (p. 22).
+
+> [!quote]- Texto literal: Lei 4.320, art. 59, e Decreto 93.872/86, art. 26 (TEC Estágios, p. 4)
+> Art. 59. O empenho da despesa não poderá exceder o limite dos créditos concedidos.
+>
+> Decreto 93.872/86, art. 26. O empenho não poderá exceder o saldo disponível de dotação orçamentária, nem o cronograma de pagamento o limite de saques fixado, evidenciados pela contabilidade, cujos registros serão acessíveis às respectivas unidades gestoras em tempo oportuno.
+
+**Prévio empenho, nota de empenho e despesa extraorçamentária** (TEC Estágios, p. 5–8).
+
+- **Regra (art. 60, caput):** vedada despesa sem prévio empenho. A **nota de empenho** (art. 61) é o documento que indica o credor, a representação e a importância da despesa, com a dedução do saldo da dotação própria; no âmbito federal, é o registro no Siafi, com assinatura do ordenador de despesas e do gestor financeiro.
+- **O que se dispensa é a nota, não o empenho** (art. 60, § 1º): em casos especiais previstos em legislação específica (ex. do PDF: a folha de pagamento, que usa saldos de vários empenhos e os documentos que os originaram, com o Siafi como consulta).
+- **Urgência** (Decreto 93.872, art. 24, parágrafo único): o empenho pode ser **contemporâneo** à realização da despesa. Exemplo: suprimento de fundos tradicional (adiantamento para pronto pagamento): empenha, liquida e paga de uma vez. Ainda assim, **o empenho é obrigatório**.
+- ⚠️ **Despesa extraorçamentária** (visão doutrinária do PDF): não passa pelo empenho (ex.: depósitos de terceiros, devolução de cauções em dinheiro, quitação de retenções e consignações, por serem recursos que não pertencem à entidade). Nessa leitura, o art. 60 diz "despesa **orçamentária**", e é possível despesa pública sem empenho prévio.
+- ⚠️ **Como o PDF manda estudar:** em regra, adote a **literalidade** da Lei 4.320 (não há ponto de vista com força de lei num recurso), mas saiba que o Cebraspe já cobrou a versão aprofundada: TCDF/Auditor ("pode ocorrer despesa pública sem empenho prévio": **certo**) e ANAC ("o empenho é etapa obrigatória da realização de despesas públicas": **errado**) (p. 8).
+
+> [!quote]- Texto literal: Lei 4.320, arts. 60 (§ 1º) e 61, e Decreto 93.872/86, art. 24 (TEC Estágios, p. 5)
+> Art. 60. É vedada a realização de despesa sem prévio empenho.
+>
+> § 1º Em casos especiais previstos na legislação específica será dispensada a emissão da nota de empenho.
+>
+> Art. 61. Para cada empenho será extraído um documento denominado "nota de empenho" que indicará o nome do credor, a representação e a importância da despesa bem como a dedução desta do saldo da dotação própria.
+>
+> Decreto 93.872/86, Art. 24. É vedada a realização de despesa sem prévio empenho.
+>
+> Parágrafo único. Em caso de urgência caracterizada na legislação em vigor, admitir-se-á que o ato do empenho seja contemporâneo à realização da despesa.
+
+> [!tip]- Lupa: três coisas que parecem "dispensa de empenho" e não são
+> **A ideia em uma frase:** a regra de ouro é "sem empenho prévio não há despesa orçamentária", e as exceções que a banca explora mexem em outra coisa (a nota, o momento ou a natureza da despesa).
+>
+> **Passo a passo:**
+> 1. **Nota de empenho dispensada** (§ 1º): o empenho existe e é registrado; só o documento "nota" é dispensável.
+> 2. **Empenho contemporâneo** (Decreto 24, parágrafo único): o empenho sai junto com a despesa em caso de urgência; continua obrigatório.
+> 3. **Despesa extraorçamentária** (devolução de caução, quitação de retenção): aqui, sim, não há empenho, porque nem é despesa orçamentária.
+>
+> **O erro clássico:** (a) "dispensa-se o empenho nos casos especiais" (dispensa-se a **nota**); (b) afirmar, em prova de nível mais alto (Tribunal de Contas, agência), que todo gasto exige empenho, quando o Cebraspe já deu como certo "pode haver despesa sem empenho prévio".
+
+**Modalidades, reforço e anulação do empenho** (TEC Estágios, p. 9–10).
+
+| Modalidade | Quando | Exemplo do PDF |
+| --- | --- | --- |
+| **Estimativo** (art. 60, § 2º) | valor que **não se pode determinar** | água, energia e telefone |
+| **Global** (art. 60, § 3º) | valor conhecido, despesa **sujeita a parcelamento** | suporte técnico de informática, pago conforme as manutenções ao longo do contrato |
+| **Ordinário** | valor conhecido, **pago de uma só vez** | compra de material de consumo |
+
+- **Reforço:** se o empenho for **insuficiente**, reforça-se pela diferença; não é preciso anular e empenhar de novo.
+- **Anulação da diferença:** se o empenho for **maior** que o necessário, anula-se a diferença.
+- **Anulação total:** quando o fornecedor não presta o serviço ou o empenho foi emitido a **credor indevido**.
+- A anulação no exercício reverte à dotação; após o encerramento, o saldo vira receita do exercício em que se efetivar (art. 38; Decreto 28): já tratado em [[#- Restos a pagar]].
+- **Contratos plurianuais** (Decreto 27): empenha-se em cada exercício **só a parte nele a ser executada** (anualidade). Exemplo do PDF: contrato de R$ 400 mil em 4 anos, com ¼ executado no primeiro ano: empenham-se **R$ 100 mil**, e nos demais exercícios, novos empenhos.
+
+> [!quote]- Texto literal: Lei 4.320, art. 60 (§§ 2º e 3º), e Decreto 93.872/86, art. 27 (TEC Estágios, p. 9–10)
+> § 2º Será feito por estimativa o empenho da despesa cujo montante não se possa determinar.
+>
+> § 3º É permitido o empenho global de despesas contratuais e outras, sujeitas a parcelamento.
+>
+> Decreto 93.872/86, Art. 27. As despesas relativas a contratos, convênios, acordos ou ajustes de vigência plurianual, serão empenhadas em cada exercício financeiro pela parte nele a ser executada.
+
+> [!tip]- Lupa: reforçar, anular e empenhar por ano
+> **A ideia em uma frase:** o empenho tem que acompanhar o valor real e o exercício; quando o valor errou ou o contrato dura mais de um ano, ajusta-se o empenho, sem refazer tudo.
+>
+> **Passo a passo:**
+> 1. Empenhou de menos (`exemplo ilustrativo (sem lastro)`: a conta de energia veio mais cara que a estimativa)? **Reforço** pela diferença.
+> 2. Empenhou de mais? **Anula só a diferença**.
+> 3. O credor nada prestou, ou o empenho saiu para a pessoa errada? **Anulação total**.
+> 4. Contrato de 4 anos de R$ 400 mil? Empenha só o executável **neste** ano (exemplo do PDF: R$ 100 mil) e emite novos empenhos nos anos seguintes.
+>
+> **O erro clássico:** Cebraspe/SE-DF (p. 16): "empenho insuficiente exige anular tudo e fazer outro": **errado**, basta reforçar. E empenhar o contrato plurianual inteiro no primeiro ano (o PDF o chama de "pedalada às avessas").
+
+**Pré-empenho** (TEC Estágios, p. 11). Artifício gerencial **facultativo** para reservar recurso orçamentário na abertura da licitação, dada a demora do processo. ⚠️ <mark>O pré-empenho não é estágio da despesa.</mark>
+
+**Liquidação: onde nasce a obrigação financeira** (TEC Estágios, p. 11–12). Complementa o que a nota já traz do art. 63. É a **certificação documental** (notas fiscais, faturas, comprovantes, contratos, notas de empenho): confirma que o serviço foi prestado ou o bem entregue nas condições acordadas. Com a liquidação surge de fato a obrigação financeira de pagamento. Apura (art. 63, § 1º): a origem e o objeto do que se deve pagar; a **importância exata** a pagar; e a quem se deve pagar.
+
+> [!quote]- Texto literal: Lei 4.320, art. 62 e art. 63, § 1º (TEC Estágios, p. 12 e 22)
+> Art. 62. O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação.
+>
+> Art. 63. A liquidação da despesa consiste na verificação do direito adquirido pelo credor tendo por base os títulos e documentos comprobatórios do respectivo crédito.
+>
+> § 1° Essa verificação tem por fim apurar:
+>
+> I - a origem e o objeto do que se deve pagar;
+>
+> II - a importância exata a pagar;
+>
+> III - a quem se deve pagar a importância, para extinguir a obrigação.
+
+**Pagamento e ordem de pagamento** (TEC Estágios, p. 13–14 e 19). O pagamento é o **terceiro e último** estágio: a entrega do numerário ao fornecedor, depois do empenho e da liquidação. A **ordem de pagamento** (art. 64) é só o despacho formal da autoridade competente que determina o pagamento; quem processa o pagamento são os serviços de contabilidade. Na ordem dos atos, a ordem de pagamento vem **entre** a liquidação e o pagamento. O art. 65 trata do meio de pagamento.
+
+⚠️ **Pagamento antecipado** (Decreto 93.872, art. 38): não é a regra. Admite-se, com as indispensáveis cautelas ou garantias, o pagamento de **parcela contratual** na vigência do contrato, na forma nele prevista.
+
+⚠️ O Cebraspe já trocou os conceitos: atribuiu ao **pagamento** a "averiguação do direito adquirido pelo credor" (que é a liquidação) (TCU, **errado**, p. 14), e chamou a **liquidação** de "último estágio" (TCE-ES, **errado**, p. 15).
+
+> [!quote]- Texto literal: Lei 4.320, arts. 64 e 65, e Decreto 93.872/86, art. 38 (TEC Estágios, p. 13 e 19)
+> Art. 64. A ordem de pagamento é o despacho exarado por autoridade competente, determinando que a despesa seja paga.
+>
+> Art. 65. O pagamento da despesa será efetuado por tesouraria ou pagadoria regularmente instituídos por estabelecimentos bancários credenciados e, em casos excepcionais, por meio de adiantamento.
+>
+> Decreto 93.872/86, Art. 38. Não será permitido o pagamento antecipado de fornecimento de materiais, execução de obra, ou prestação de serviço, inclusive de utilidade pública, admitindo-se, todavia, mediante as indispensáveis cautelas ou garantias, o pagamento de parcela contratual na vigência do respectivo contrato, convênio, acordo ou ajuste, segundo a forma de pagamento nele estabelecida, prevista no edital de licitação ou nos instrumentos formais de adjudicação direta.
 
 > [!quote]- Texto literal: Arts. 58, 60 e 63 (Lei 4.320, p. 23-24)
 > Art. 58 O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição.
@@ -876,11 +1019,28 @@ A despesa percorre: <mark>fixação</mark> (na LOA) → <mark>empenho</mark> →
 >
 > **O erro clássico:** achar que o empenho já é o pagamento (ele só reserva e obriga); ou que a liquidação precisa de ordem de pagamento prévia (é o contrário: a ordem de pagamento só existe depois da liquidação).
 
+> [!example]- Questões FCC do PDF (TEC Estágios, p. 16–20; o PDF não informa o ano)
+> **Q43 (FCC/TRT-5, Analista Judiciário, Contabilidade), gab. A.** Pede os eventos cuja legalidade **não** foi observada: I) empresa de limpeza começou a atuar antes do empenho; II) suprimento de fundos a servidor já responsável por dois suprimentos; III) empenho de despesa não liquidada, destinada a transferências a instituições públicas e privadas, não considerado anulado em 31/12; IV) metas físicas de uma ação governamental não atingidas.
+> **Resolução do PDF:** I é **ilegal** (art. 60, caput); II é **ilegal** (Decreto 93.872, art. 45, § 3º: não se concede suprimento a responsável por dois); III é **legal** (Decreto, art. 35: as transferências escapam da anulação em 31/12 e vão a restos a pagar não processados); IV é **legal** (não atingir meta não é infração à norma). Resposta: **I e II**.
+>
+> **Q44 (FCC/PGE-BA, Analista de Procuradoria), gab. E.** Ordem dos atos da execução: III) o empenho (art. 58), I) a liquidação (art. 63), II) a ordem de pagamento (art. 64), que é procedimento formal anterior ao pagamento. Resposta: **III, I e II**.
+>
+> **Q45 (FCC/TRT-12, Analista Judiciário, Contabilidade), gab. B.** A) errada: existem os empenhos ordinário, global **e** estimativo. **B) certa: cópia do art. 59** (o empenho não pode exceder o limite dos créditos concedidos). C) errada: a verificação do direito adquirido é a **liquidação**, não a ordem de pagamento. D) errada: art. 69 veda adiantamento a servidor em alcance e a responsável por dois adiantamentos. E) errada: o art. 62 não exige garantia contratual para o pagamento, apenas liquidação regular.
+>
+> **Lastro:** TEC Estágios, p. 16–20. Itens Cebraspe, FGV, VUNESP e Idecan do mesmo PDF não entram como bloco (só alimentam os "erros clássicos" das lupas acima).
+
 > [!info]- Ponte
 > - [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]]: no enfoque orçamentário a despesa usa regime de **competência** (reconhecida no empenho); no patrimonial, a VPD é reconhecida, via de regra, na **liquidação**.
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: os arts. 15-17 da LRF (geração de despesa e DOCC) exigem estimativa de impacto **antes** do empenho.
+> - [[#Estágios da Receita Pública]]: na receita, nem todo ingresso passa por todos os estágios; na despesa, todos os estágios são obrigatórios e em ordem (a ressalva é a despesa extraorçamentária).
+> - [[#- Princípios Orçamentários]]: o equilíbrio formal da fixação (despesa fixada igual à receita prevista).
+> - [[#- Créditos Adicionais]]: o crédito orçamentário, que o empenho não pode exceder (art. 59), inclui as leis de crédito adicional.
+> - [[#- Restos a pagar]]: a anulação do empenho não liquidado em 31/12 (Decreto 93.872, art. 35) e a reversão do saldo anulado (art. 38).
+> - [[#- Suprimento de fundos]]: o empenho contemporâneo à despesa (Decreto 93.872, art. 24, parágrafo único) e a vedação a quem está em alcance ou tem dois adiantamentos (art. 69).
+> - [[#Conceitos Gerais (Orçamentária e Extraorçamentária, Afetação Patrimonial, Regularidade, Coercitividade)|Conceitos Gerais]]: o lado da receita da distinção orçamentária × extraorçamentária, que no art. 60 decide se há empenho.
+> - [[P2 - CASP#- Variação patrimonial]]: o PDF (p. 12–13) apresenta a fase "em liquidação" do MCASP para evitar a dupla contagem do passivo financeiro; a nota de CASP já traz a conta "crédito empenhado em liquidação".
 ## - Despesa de exercícios anteriores
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 *Fonte: Lei nº 4.320/1964, art. 37. Origem: `(Lei 4.320, p. 15-16)`.*
 
@@ -912,7 +1072,7 @@ As <mark>Despesas de Exercícios Encerrados (DEA)</mark> são as despesas para a
 > - [[P1 - Direito Financeiro#- Restos a pagar]]: o lado "já empenhado" dessa mesma distinção.
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: o art. 42 da LRF (vedação de deixar obrigação sem caixa no fim do mandato) trata do mesmo risco que gera DEA.
 ## - Restos a pagar
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-26
 
 *Fonte: Lei nº 4.320/1964, arts. 36, 38 e 92 (dívida flutuante) e 98 (dívida fundada). Origem: `(Lei 4.320, p. N)`.*
 
@@ -929,6 +1089,14 @@ Consideram-se <mark>Restos a Pagar</mark> as despesas **empenhadas mas não paga
 > **Como resolver:** restos a pagar são as despesas empenhadas e não pagas até 31/12; processadas já foram liquidadas, não processadas ainda não foram (art. 36 da Lei 4.320). Em dúvida, pergunte se o bem ou serviço já foi conferido.
 
 Se a despesa empenhada for **anulada no próprio exercício**, o valor reverte à dotação; se a anulação ocorrer **após o encerramento** do exercício, o valor vira **receita** do exercício em que a anulação se efetivar (art. 38) — ⚠️ mas o MCASP frisa que os recursos de **cancelamento de Restos a Pagar não devem ser reconhecidos como receita orçamentária** (nota do próprio PDF, p. 16).
+
+**Anulação em 31/12 (Decreto 93.872/86, art. 35)** (TEC Estágios, p. 17). O empenho de despesa **não liquidada** é considerado **anulado em 31 de dezembro**, para todos os fins, **salvo** quando: (i) vigente o prazo para cumprimento da obrigação assumida pelo credor, nele estabelecido; (ii) vencido esse prazo, mas esteja em curso a liquidação da despesa, ou seja de interesse da Administração exigir o cumprimento da obrigação assumida pelo credor; (iii) se destinar a atender <mark>transferências a instituições públicas ou privadas</mark>; (iv) corresponder a compromissos assumidos no exterior. Nas hipóteses que escapam da anulação, o empenho não liquidado pode ser inscrito em **restos a pagar não processados** (o PDF aplica isso ao caso das transferências).
+
+> [!warning]- Art. 35 do Decreto 93.872/86: texto parafraseado pelo PDF
+> O PDF (p. 17) só descreve o dispositivo ("o art. 35, caput, [...] aduz que o empenho de despesa não liquidada será considerado anulado em 31 de dezembro, para todos os fins, salvo quando..."). A redação literal não está no PDF nem foi absorvida nesta nota: conferir no Decreto 93.872/86.
+
+> [!info]- Ponte
+> - [[#Estágios da despesa]]: a questão FCC do TRT-5 (item III) usa exatamente a exceção das transferências; ali também está o empenho que precede tudo isso.
 
 ### Dívida fundada e dívida flutuante (Lei 4.320)
 
@@ -968,7 +1136,7 @@ A <mark>dívida flutuante</mark> compreende (art. 92): <mark class="prova" style
 > - [[P2 - CASP#- Balanço Financeiro]]: os quadros de RAP processados/não processados que o RGF (LRF) e o RREO pedem, na seção "Restos a pagar — os dois quadros".
 > - [[P1 - Direito Financeiro#- Despesa de exercícios anteriores]]: o lado "nunca empenhado" da mesma distinção.
 ## - Suprimento de fundos
-- [ ] status [dom:: 2] [peso:: 2]
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-24
 
 *Fonte: Lei nº 4.320/1964, arts. 68-69. Origem: `(Lei 4.320, p. 24-25)`.*
 
@@ -999,7 +1167,7 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 # Bloco D:
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 4] ✅ 2026-10-12
+- [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-12
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
@@ -1288,7 +1456,7 @@ Repartição do limite global (art. 20), em % da RCL:
 - §1º: <mark>dispensa-se</mark> a compensação do art. 17 no aumento decorrente de (I) concessão a quem preencha as condições legais, (II) expansão quantitativa do atendimento e dos serviços, (III) reajuste para preservar o valor real. §2º: vale para saúde, previdência e assistência social, inclusive de servidores e militares, ativos e inativos, e pensionistas.
 
 ## Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 *Fonte deste bloco: LC 101/2000 comentada (Guruja), arts. 25 a 75, texto atualizado até as LC 212 e 224/2025. Origem por página: `(LC 101 Guruja, p. N)`.*
 
@@ -1600,7 +1768,7 @@ Os pagamentos devidos pela Fazenda Pública em virtude de **sentença judiciári
 > A seção **Novo Arcabouço Fiscal (LC 200/2023)** já foi refeita a partir do texto oficial da lei (`/absorver-pdf`, `leicomplementar-200-30-agosto-2023-794631-normaatualizada-pl.pdf`), com página citada em cada trecho. As outras três seções (Lei 10.028/2000, LC 178/2021, LC 159/2017) **seguem sem PDF/texto oficial conferido no cofre** — conteúdo do conhecimento geral da legislação, com boa confiança na arquitetura, mas números exatos (percentuais, prazos, penas, incisos) ainda precisam de checagem no texto oficial ou de importação via `/absorver-pdf`. Trate os quadros dessas três como estrutura de estudo, não como citação literal.
 
 ## - Novo Arcabouço Fiscal (LC 200/2023)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 *Fonte: LC nº 200/2023 (texto oficial, Câmara dos Deputados, norma atualizada até a LC 223/2025). Substitui o teto de gastos da EC 95/2016 como regra fiscal de médio prazo da União. Origem por página: `(LC 200/2023, p. N)`.*
 
@@ -1724,7 +1892,7 @@ Diferente da LRF (que segrega só o limite de **pessoal** por Poder — art. 20)
 > Não entraram nesta seção o art. 12 (transição para o exercício de 2023) e o art. 14 (crédito suplementar específico de 2024, LC 207/2024) — são regras transitórias de exercícios já encerrados, sem valor de prova hoje. O art. 15 (vigência) também ficou de fora por não ter conteúdo substantivo.
 
 ## - Lei de Crimes Fiscais (Lei nº 10.028/2000)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 *Fonte: Lei nº 10.028/2000 (texto oficial, Presidência da República/Casa Civil). É o "braço penal e administrativo" da LRF. Origem: `(Lei 10.028/2000, p. 1)` — a lei inteira cabe numa única página corrida.*
 
@@ -1800,7 +1968,7 @@ A Lei 10.028/2000 fez quatro coisas: (1) alterou o art. 339 do Código Penal (de
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)|RREO e RGF (arts. 48 a 55)]]: o inciso I do art. 5º (deixar de enviar o RGF) e o inciso III (limitação de empenho) são o espelho administrativo dos arts. 9º e 54-55 da LRF.
 
 ## - Programa de Acompanhamento e Transparência Fiscal e Plano de Promoção do Equilíbrio Fiscal (LC 178/2021)
-- [ ] status [dom:: 0] [peso:: 1.5]
+- [ ] status [dom:: 2] [peso:: 1.5]
 
 *Fonte: LC nº 178/2021 (texto da lei, sem PDF comentado no cofre) — conteúdo em nível conceitual, prioridade menor para IBAM/prova municipal, mais comum em provas estaduais (TCE).*
 
@@ -1816,7 +1984,7 @@ A LC 178/2021 reorganizou os **mecanismos de acompanhamento e ajuda federal a Es
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)|Transferências voluntárias (arts. 25 a 28)]] e [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)|Dívida pública (arts. 29 a 31)]]: é justamente o descumprimento desses limites da LRF que aciona a adesão compulsória ao PAF.
 
 ## - Regime de Recuperação Fiscal (LC 159/2017)
-- [ ] status [dom:: 0] [peso:: 1]
+- [ ] status [dom:: 2] [peso:: 1]
 
 *Fonte: LC nº 159/2017 (texto da lei, sem PDF comentado no cofre) — conteúdo em nível conceitual, prioridade baixa pra IBAM/prova municipal (o regime é só para Estados).*
 

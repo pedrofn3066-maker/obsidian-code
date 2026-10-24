@@ -68,7 +68,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 
 ## - Teoria Geral do Direito Constitucional;
 ### Direito Constitucional: Conceito e Fontes. Estado, Povo, Território, etc.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/6052?indice=1&materia=15225)
 
 ![[Pasted image 20260901165228.png]]
@@ -85,7 +85,7 @@ Este conceito busca o equilíbrio. Para o autor, a Constituição ideal é uma s
 
 
 ### Formas de Estado e Governo, Sistemas de Governo, Separação de Poderes. Freio e Contrapesos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/356?indice=1&materia=15225)
 
 ![](https://www.techconcursos.com.br/img/teoria/importante.png)
@@ -143,7 +143,7 @@ d. **Regime de Governo**: _Democracia Participativa_.
 >
 > **O erro clássico:** trocar 1934 (social, promulgada) com 1937 (autoritária, outorgada) — ambas vieram de contextos de crise, mas uma é democrática e a outra é ditatorial; e esquecer que 1946 e 1988 são as duas Constituições **promulgadas por Assembleia Constituinte** genuinamente democrática do rol inteiro (1891 também foi promulgada, mas por Congresso Constituinte de legitimidade mais restrita que as de 1946/1988).
 ### 2. Princípios Fundamentais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 - - **Fundamentos da república**
 
@@ -172,7 +172,7 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
  Caso não possa mudar nunca, torna-se obsoleta ou perde eficácia prática.
 
 ## - Constituição - Conceito, Estrutura e Classificação;
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **1. Conceitos da Constituição Federal de 1988**
 
@@ -371,7 +371,7 @@ QUANTO À EXTENSÃO:
 |**Extensão**|**Analítica (Prolixa, Longa)**|Texto **detalhado e abrangente**, trata de diversos temas além da organização estatal.|
 |**Finalidade**|**Dirigente (Programática)**|Traça **objetivos e diretrizes para a ação do Estado** com **normas programáticas**.|
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **3. Eficácia e Aplicabilidade das Normas Constitucionais** 🔥🔥
 
@@ -416,7 +416,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **4ª Normas infralegais:** instruções normativas, decretos regulamentares (não geram direitos ou deveres).
 
 ## - Poder Constituinte; 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 - #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
 
 **- Poder Constituinte Originário:** cria uma nova ordem constitucional. Segundo Pedro Lenza, também pode ser chamado de inicial, inaugural, genuíno ou de 1º grau; não se destina a alterações do texto constitucional já vigente, mas sim à criação de uma nova Constituição.
@@ -435,7 +435,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **Controle Concentrado de Constitucionalidade**: a análise da constitucionalidade das normas é atribuída a um órgão específico, geralmente um tribunal ou uma corte constitucional. Nesse sistema, o i**ntérprete último da Constituição é responsável por garantir a compatibilidade das normas com os princípios e valores constitucionais**. O controle concentrado de constitucionalidade pode ser aplicado em conjunto com diferentes métodos de interpretação, dependendo das características do sistema jurídico em questão.
  
 ## - Princípios Fundamentais (art. 1º a 4º);
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 *Os fundamentos (art. 1º), objetivos (art. 3º) e princípios das relações internacionais (art. 4º) já estão detalhados em tabela/mnemônico no heading [[P1 - Direito Constitucional#2. Princípios Fundamentais]], logo no início da nota. Aqui vai o texto literal completo, incluindo o que faltava lá (art. 2º e o inciso II do art. 4º).*
 
@@ -455,7 +455,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-05
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -833,7 +833,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 ## Remédios Constitucionais (art. 5º, LXVIII a LXXIII e LXXVII da CF/1988)
 
 ### - Habeas Corpus
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/377?indice=1&materia=370)
 
 - Finalidade: proteger a liberdade de locomoção contra ilegalidade ou abuso de poder; formas repressiva (violência/coação em curso) ou preventiva (ameaça). Natureza penal.
@@ -845,7 +845,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > LXVIII – conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
     
 ### -Mandado de Segurança
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indice=1&materia=370)
 - O mandado de segurança é um instrumento jurídico que visa proteger direitos líquidos e certos **que não podem ser amparados por habeas corpus ou habeas data**, quando o responsável pela ilegalidade ou pelo abuso de poder for autoridade pública ou **_agente de pessoa jurídica no exercício de atribuições do poder público_**. Ou seja, **não é qualquer direito líquido e certo**.
 • A) Correta: A CFl, no seu art. 7º, inciso XXI, estabelece como direito dos trabalhadores urbanos e rurais o "aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei".
@@ -871,7 +871,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Lastro:** PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q49]]
     
 ### -Mandado de Injunção
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/379?indice=1&materia=370)
 - <mark style="background:rgba(240, 167, 216, 0.55)">Pressuposto indeclinável do MI (art. 5º, LXXI, CF)</mark>: a efetiva inviabilidade do exercício do direito fundamental por falta de regulamentação.
 - ⚠️ O direito à licença-paternidade (art. 7º, XIX, CF, complementado pelo art. 10, § 1º, ADCT, que fixa 5 dias até lei regulamentadora) já é **exercitável diretamente via ADCT** — logo, falta interesse processual para impetrar MI individual sobre ele.
@@ -885,7 +885,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > LXXI – conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes <mark style="background:#fff88f">à nacionalidade, à soberania e à cidadania</mark>;
     
 ### -Habeas Data
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/380?indice=1&materia=370)
 
 - Finalidade: conhecimento de informações relativas ao próprio impetrante em bancos de dados de entidades governamentais ou de caráter público, ou retificação desses dados quando não se prefira via sigilosa (judicial ou administrativa). Natureza civil; gratuito.
@@ -905,7 +905,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > LXXVII – são gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania;
     
 ### -Ação Popular
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2080?indice=1&materia=370)
 
 - Qualquer cidadão é parte legítima para anular ato lesivo ao patrimônio público (ou de entidade de que o Estado participe), à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; autor isento de custas e do ônus da sucumbência, salvo má-fé comprovada.
@@ -915,14 +915,14 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 - STF: não exige dano pecuniário — basta o dano decorrente do ato lesivo.
 
 > [!quote]- Texto literal: art. 5º, LXXIII (CF/88 EC 139, p. 16)
-> LXXIII – qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+> LXXIII – <span class="g-comp">qualquer cidadão</span> é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, <mark style="background:#fff88f">ao meio ambiente</mark> e ao patrimônio histórico e cultural, ficando o autor, <span class="g-cond">salvo comprovada má-fé</span>, isento de custas judiciais e do ônus da sucumbência;
 
 
 ## - Direitos e Garantias Fundamentais (art. 6º a 17);
 
 
 ### - Direitos Sociais e dos Trabalhadores (arts. 6º e 7º da CF/1988)]
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indice=1&materia=370)
 
 - Direitos sociais são de 2ª geração e exigem prestação positiva do Estado. Reserva do possível: alegável pela Administração para justificar a falta de prestação, mediante demonstração objetiva de inexistência de recursos ou ausência de previsão orçamentária — tem como limite o mínimo existencial. STF: "a teoria da reserva do possível não é oponível ao mínimo existencial."
@@ -934,7 +934,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
   - Não estendidos aos domésticos: piso salarial proporcional à extensão e complexidade; participação nos lucros/resultados e na gestão da empresa; jornada de 6h em turnos ininterruptos de revezamento; proteção do mercado de trabalho da mulher; adicional para atividades penosas/insalubres/perigosas; proteção em face da automação; prescrição de 5 anos (2 após extinção do contrato); vedação de distinção entre trabalho manual/técnico/intelectual; igualdade entre vínculo permanente e trabalho avulso.
 
 ### Direitos Coletivos dos Trabalhadores (arts. 8º a 11 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indice=1&materia=370)
 - #jurisprudencia 
@@ -947,7 +947,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 ### - Da Nacionalidade (arts. 12 e 13 da CF/1988)
     
 #### Espécies de Nacionalidade (Brasileiros Natos e Naturalizados
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3247?indice=1&materia=370)
 
 Brasileiro nato:
@@ -966,13 +966,13 @@ Brasileiro naturalizado (nacionalidade secundária/derivada):
 - STF: cumpridos os requisitos, há direito subjetivo à nacionalidade; o reconhecimento tem efeito declaratório, não constitutivo.
         
 #### Distinções Constitucionais entre Brasileiros Natos e Naturalizados
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3248?indice=1&materia=370)
 
 Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Ministro do STF; carreira diplomática; oficial das Forças Armadas; Ministro de Estado da Defesa — além do Presidente do CNJ e do TSE (por serem, respectivamente, o Presidente do STF e um ministro do STF). A CF veda que lei infraconstitucional crie outras distinções entre natos e naturalizados.
         
 #### Perda da Nacionalidade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3260?indice=1&materia=370)
 
 Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalização cancelada por sentença judicial, por fraude no processo ou atentado contra a ordem constitucional/Estado Democrático (EC 131/23); (ii) fizer pedido expresso de perda da nacionalidade perante autoridade competente, ressalvada situação de apatridia (EC 131/23). A perda não ocorre por ato do Presidente da República, só por sentença judicial (na hipótese de naturalização) ou pelo próprio pedido.
@@ -980,7 +980,7 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 - Reaquisição da nacionalidade por brasileiro nato que a perdeu: doutrina majoritária diz que volta como naturalizado; STF (desde 1986) entende que volta como nato.
         
 #### Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1949?indice=1&materia=370)
 - #jurisprudencia 
 - STF, HC 101.269/DF: <mark style="background:rgba(240, 167, 216, 0.55)">não implica disposição de competência legal a delegação, pelo Presidente da República, do ato de expulsão de estrangeiro</mark> ao Ministro de Estado da Justiça — o STF sempre reputou válido o decreto de expulsão firmado por delegação. Cabe ao Judiciário apenas controlar a **legalidade** do ato, não sua oportunidade e conveniência.
@@ -1005,7 +1005,7 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 ### Direitos Políticos (arts. 14 a 16 da CF/1988)
     
 #### Soberania Popular (Voto, Plebiscito, Referendo, Iniciativa Popular), Alistamento e Elegibilidade
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indice=1&materia=370)
         
 > As idades mínimas para se candidatar a cargos eletivos no Brasil são:  
@@ -1037,7 +1037,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q56]]
 
 #### Inelegibilidades (Direitos Políticos)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1881?indice=1&materia=370)
 
 
@@ -1056,13 +1056,13 @@ Neste cenário, é importante destacar o que entende o TSE a respeito da possibi
 - **Substituição**: se ocorrer nos seis meses anteriores ao pleito, o vice, caso eleito para o cargo do titular, não poderá concorrer à reeleição;
 - **Sucessão**: se ocorrer em qualquer tempo do mandato, o vice não poderá concorrer à reeleição
 Em resumo, considerando a substituição ou sucessão para o cargo de titular do Executivo, temos:
-- <mark style="background:rgba(240, 167, 216, 0.55)">Súmula Vinculante 18</mark>: a dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade reflexa (art. 14, § 7º, CF), **exceto** no caso de falecimento do chefe do Executivo.
+- <mark style="background:rgba(240, 167, 216, 0.55)">Súmula Vinculante 18</mark>: a dissolução do vínculo conjugal no curso do mandato <mark style="background:rgba(255,0,0,0.25)">não afasta</mark> a inelegibilidade reflexa (art. 14, § 7º, CF), **exceto** no caso de falecimento do chefe do Executivo.
 - ⚠️ Vedação à segunda reeleição de Prefeito mesmo que para **Município diverso** ("Prefeito itinerante") — a jurisprudência do STF veda a itinerância para impedir uma terceira eleição consecutiva ao mesmo tipo de cargo.
 
 - Inelegibilidade absoluta: para todos os cargos (ex.: inalistáveis, analfabetos). Relativa: para alguns cargos.
 - Reeleição (§ 5º): Presidente, Governadores, Prefeitos e quem os houver sucedido/substituído no curso do mandato podem se reeleger para um único período subsequente. STF veda o "prefeito itinerante" — impossibilidade de terceiro mandato consecutivo mesmo em Município diferente; quem exerceu dois mandatos consecutivos de chefe do Executivo não pode se candidatar a vice; vices que assumiram o mandato em curso podem se candidatar a mais um mandato.
 - Desincompatibilização (§ 6º): Presidente, Governadores e Prefeitos devem renunciar ao mandato até 6 meses antes do pleito para concorrer a outros cargos (não precisa se for para o mesmo cargo; vices não precisam se desincompatibilizar). Em desmembramento de municípios, exige-se desincompatibilização do município de origem para concorrer no derivado.
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">Inelegibilidade reflexa (§ 7º)</mark>: cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, salvo se já titulares de mandato eletivo e candidatos à reeleição. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal no curso do mandato não afasta a inelegibilidade reflexa.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Inelegibilidade reflexa (§ 7º)</mark>: cônjuge e parentes consanguíneos/afins <mark style="background:rgba(255,0,0,0.25)">até 2º grau</mark> (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, <mark style="background:rgba(255,0,0,0.25)">salvo se já titulares de mandato eletivo e candidatos à reeleição</mark>. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal <mark style="background:rgba(255,0,0,0.25)">no curso do mandato não afasta</mark> a inelegibilidade reflexa.
 - Inelegibilidade do militar (§ 8º): com menos de 10 anos de serviço, deve se afastar da atividade; com mais de 10 anos, é agregado e, se eleito, passa à inatividade na diplomação.
 - Só lei complementar nacional cria novas hipóteses de inelegibilidade (condições de elegibilidade podem vir de lei ordinária federal).
 - Mandato impugnado: Justiça Eleitoral, 15 dias da diplomação, em segredo de justiça.
@@ -1080,7 +1080,7 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 | Substituição (temporária) | menos de 6 meses | Sim (ficção jurídica) | 1 (pleito imediato) |
 
 #### Perda e Suspensão dos Direitos Políticos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indice=1&materia=370)
 
 > **Sumula 9 do TSE**: **A suspensão de direitos políticos decorrente de condenação criminal transitada em julgado cessa com o cumprimento ou a extinção da pena, independente de reabilitação ou de prova de reparação dos danos**. 
@@ -1095,7 +1095,7 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 - Art. 16 (anterioridade eleitoral): lei que altera o processo eleitoral entra em vigor na publicação, mas não se aplica a eleição ocorrida até um ano da data de sua vigência.
         
 #### Partidos Políticos (art. 17 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indice=1&materia=370)
 - A formação de **coligação** é faculdade dos partidos políticos para a disputa do pleito (art. 6º, caput, Lei nº 9.504/97), com existência **temporária**, restrita ao processo eleitoral.
 
@@ -1114,7 +1114,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 
 # Bloco B:
 ## - Organização do Estado (arts. 18 a 33);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 ### Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1162,7 +1162,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > - [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]: a autonomia do art. 18, caput, é o que a intervenção limita temporariamente, e em Município de Estado quem intervém é o Estado.
 
 ### União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
 **Bens da União (art. 20)** *(p. 24–25)*
 - (I) os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; (V) recursos naturais da **plataforma continental e da zona econômica exclusiva**; (VI) **mar territorial**; (VII) **terrenos de marinha** e acrescidos; (VIII) **potenciais de energia hidráulica**; (IX) **recursos minerais, inclusive os do subsolo**; (X) cavidades naturais subterrâneas e sítios arqueológicos e pré-históricos; (XI) **terras tradicionalmente ocupadas pelos índios**.
@@ -1267,7 +1267,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o Município não está no art. 24, mas suplementa a legislação federal e estadual pelo art. 30, II.
 
 ### Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)
-- [x] status [dom:: 0] [peso:: 2] ✅ 2026-09-23
+- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-23
 
 - **Art. 25, caput:** os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da CF. **§ 1º:** <mark>são reservadas aos Estados as competências que não lhes sejam vedadas</mark> pela CF (competência remanescente). *(p. 28)*
 - **§ 2º:** cabe aos Estados explorar diretamente, ou mediante concessão, os **serviços locais de gás canalizado**, na forma da lei, <mark>vedada a edição de medida provisória</mark> para a sua regulamentação. *(p. 28)*
@@ -1300,7 +1300,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
 
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-09-23
+- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-23
 
 - **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
 - (I) Prefeito, Vice e Vereadores: mandato de **4 anos**, pleito direto e **simultâneo em todo o País**. (II) Eleição de Prefeito e Vice no **1º domingo de outubro** do ano anterior ao término do mandato; regras do art. 77 (2º turno) nos <mark>Municípios com mais de 200 mil eleitores</mark>. (III) <mark>Posse de Prefeito e Vice em 1º de janeiro</mark> do ano subsequente ao da eleição. *(p. 29)*
@@ -1579,7 +1579,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > - [[P2 - Direito Tributário#Competência Tributária;]]: o art. 30, III (instituir e arrecadar os tributos do Município) pelo lado tributário.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a base do teto do art. 29-A (receita tributária e transferências dos arts. 153, § 5º, 158 e 159) pelo lado da repartição.
 ## - Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/443).
@@ -1644,7 +1644,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 
 
 ## - Administração Pública (arts. 37 a 43);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 ### Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
@@ -1825,7 +1825,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o inciso XXII (administrações tributárias) convive com o sigilo do art. 198 do CTN.
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 Resumo tec:
 - #tec/resumo 
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
@@ -1951,7 +1951,7 @@ Resumo tec:
 > **Lastro:** PDF p. 15 · [[IBAM 2026 - Guarulhos - Agente de Fiscalização G#Q24]]
 
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 *(CF/88 EC 139, p. 38–40)*
 
@@ -2057,12 +2057,12 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 
 
 ### Organização da Administração Pública (Direta e Indireta)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - Administração Direta: órgãos públicos, sem personalidade jurídica, atuando junto aos entes políticos — centralização.
 - Administração Indireta: entidades administrativas, com personalidade jurídica — descentralização. Autarquias e fundações públicas de direito público, criadas por lei, pessoas jurídicas de direito público; fundações públicas também podem ter personalidade de direito privado, quando autorizadas por lei. Empresas públicas: pessoas jurídicas de direito privado, autorizadas por lei, capital 100% público, exercem atividade econômica (algumas prestam serviço público). Sociedades de economia mista: pessoas jurídicas de direito privado, autorizadas por lei, capital majoritariamente público, exercem atividade econômica.
 
 ### Agentes Públicos e Concurso Público (art. 37)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - Art. 37, I: cargos, empregos e funções públicas acessíveis a brasileiros que preencham os requisitos legais, e a estrangeiros na forma da lei.
 - Súmula Vinculante 44/STF: só por lei pode-se sujeitar a exame psicotécnico a habilitação de candidato a cargo público. Súmula 14/STF: inadmissível restringir por idade, via ato administrativo, inscrição em concurso.
 - Requisitos para o cargo verificam-se na data da posse; limite de idade, na data da inscrição.
@@ -2075,7 +2075,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - STJ: candidato nomeado após longo período não tem direito a indenização pelo tempo em que não trabalhou.
 
 ### Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - A vedação de acumulação remunerada estende-se a toda a Administração Direta e Indireta (autarquias, fundações, empresas públicas, sociedades de economia mista), abrangendo cargos, empregos e funções.
 - Acumulação na ativa é vedada, exceto: 2 cargos de professor; 1 cargo de professor com outro de qualquer natureza (EC 138/2025); 2 cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas — exigidos compatibilidade de horários e respeito ao teto remuneratório para cada cargo separadamente.
 - Aposentadoria pelo RGPS (INSS): vedada a acumulação de duas aposentadorias desse regime, mas isso não impede que o aposentado pelo RGPS ocupe um cargo público. Nos RPPS (servidores públicos), a acumulação de proventos é possível quando os cargos na ativa também seriam acumuláveis (ex.: dois cargos de professor). Pode-se acumular aposentadoria do RGPS com aposentadoria do RPPS.
@@ -2084,7 +2084,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - Perda do cargo do servidor estável: sentença judicial transitada em julgado; processo administrativo com ampla defesa; avaliação periódica de desempenho (lei complementar, com ampla defesa); redução de despesa com pessoal, respeitada a ordem — primeiro reduzir em ao menos 20% cargos em comissão e funções de confiança, depois exonerar não estáveis, só então exonerar estável (motivado em ato normativo).
 
 ### Responsabilidade Civil do Estado (art. 37, § 6º)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - Responsabilidade objetiva, pela Teoria do Risco Administrativo: basta comprovar conduta, dano e nexo causal. Abrange pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público.
 - Direito de regresso contra o agente público, nos casos de dolo ou culpa.
 - Excludentes: culpa exclusiva da vítima, fato de terceiro, caso fortuito ou força maior.
@@ -2094,7 +2094,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 # Bloco C:
 
 ## - Poder Legislativo (arts. 44 a 75);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Complementando o comentário do amigo: **Como será externalizada essa competência privativa do Senado Federal? Será por meio de RESOLUÇÃO.**
 **Sobre as competências exclusivas das Casas:**
@@ -2127,7 +2127,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q55]]
 
 ### - Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/397?indice=1&materia=1951)
 
 
@@ -2135,7 +2135,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 ![[Pasted image 20260822170658.png]]
 
 #### Resumo do capítulo
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **📘 Funcionamento Geral do Congresso Nacional**
 
@@ -2222,7 +2222,7 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q45]]
 
 ### - Do Senado Federal (art. 52 da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/398?indice=1&materia=1951)
 
 Bloco 3: Função Econômica e Federativa
@@ -2319,7 +2319,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
 
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
 > [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
 > Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
@@ -2345,7 +2345,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 <mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
 
 ### - Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
@@ -2403,7 +2403,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
 
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
-- [x] status [dom:: 2] [peso:: 2] ✅ 2026-10-02
+- [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/404?indice=1&materia=1951)
 
 > [!quote]- Texto literal: art. 75, caput e parágrafo único (redação dada pela EC nº 139/2026, Planalto)
@@ -2420,11 +2420,11 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o TCU calcula os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mesma lógica de controle técnico do TCU sobre repasses, aqui aplicada à fiscalização de convênios (art. 71, VI).
 
 ## - Poder Executivo (arts. 76 a 91);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - #jurisprudencia 
 - STF, ADI 4728/DF: <mark style="background:rgba(240, 167, 216, 0.55)">ofende os arts. 2º e 84, II, CF, norma de legislação estadual que estabelece prazo para o chefe do Poder Executivo apresentar a regulamentação de disposições legais</mark> — viola a separação dos poderes e a competência privativa do Executivo para regulamentar e administrar. O chefe do Executivo tem discricionariedade quanto ao momento oportuno para editar regulamentos.
 ## - Poder Judiciário (arts. 92 a 126);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 ### Dos Precatórios (art. 100 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-27
@@ -2627,7 +2627,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: Súm. 461 STJ, o contribuinte escolhe entre precatório e compensação para o indébito reconhecido em sentença. O § 1º inclui a repetição de indébito sobre remuneração ou proventos entre os alimentares.
 
 #### ADCT, arts. 101 a 105 (regime especial de precatórios)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 *(CF/88 EC 139, p. 174–177)*
 
@@ -2988,7 +2988,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 ## Sistema Tributário Nacional (arts. 145 a 162 da CF/1988)
 
 ### Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3216?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 145, caput e §§ 1º a 4º (Planalto)
@@ -3054,7 +3054,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1963?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
@@ -3174,7 +3174,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3218?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 155, caput (Planalto)
@@ -3212,7 +3212,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Dos Impostos dos Municípios (art. 156 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3219?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 156, caput e § 1º (Planalto)
@@ -3251,7 +3251,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Do Imposto de Competência Compartilhada entre Estados, Distrito Federal e Municípios (arts. 156-A e 156-B da CF/1988)
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/16299?indice=1&materia=457)
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
@@ -3266,7 +3266,7 @@ Art. 156-A. [...]
 III - **a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte**;
 
 ### Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2078?indice=1&materia=457)
 
 > [!tip]- Lupa: mapa da repartição — quem repassa o quê, pra quem
@@ -3327,7 +3327,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > **Regra do caixa único (§ 3º):** a caixa da **União** vai para o próprio Banco Central; a de **Estados, DF, Municípios** (e suas empresas controladas) vai para **instituições financeiras oficiais** — não é livre escolha de banco privado, salvo exceção legal.
 
 ### Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3221?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 165, caput e §§ 1º, 2º, 5º e 8º (Planalto)
@@ -3374,11 +3374,11 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 # Bloco E:
 
 ## - Defesa do Estado (art. 136 a 144); 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Ordem Econômica e Financeira (art. 170 a 192); 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Ordem Social (art. 193 a 232);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 
 # Jurisprudência 
@@ -3408,7 +3408,7 @@ Tese de julgamento: **O regime de subsídio não afasta a percepção de gratif
 
 
 ### Jurisprudência: servidores públicos e concurso
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15. As SV 4, 13, 43 e 44, que tratam do mesmo assunto, já estão registradas nesta nota.
 
@@ -3451,7 +3451,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]] — as Súmulas 683 e 684 completam as SV 43 e 44 já registradas sobre concurso.
 
 ### Jurisprudência: federalismo e competências
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–14 (súmulas) e p. 21–25 (julgados).
 
@@ -3538,7 +3538,7 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]] — os julgados sobre criação de municípios e regiões metropolitanas.
 
 ### Jurisprudência: direitos e garantias fundamentais
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
@@ -3626,7 +3626,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q3]]
 
 ### Jurisprudência: remédios constitucionais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–14. A Súmula STF 629 (MS coletivo por entidade de classe independe de autorização dos associados) já está registrada nesta nota.
 
@@ -3686,7 +3686,7 @@ Quadro: mandado de segurança, o que cabe e o que não cabe (súmulas acima e S�
 > - [[P1 - Direito Constitucional#-Ação Popular]] — Súm. STF 365 (pessoa jurídica não tem legitimidade).
 
 ### Jurisprudência: Legislativo e processo legislativo
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 9–13 (súmulas) e p. 26–31 (julgados). Esta nota não tem heading de "Processo Legislativo" (tópico de 6,4% no VINTEUM); os julgados desse bloco ficam aqui até haver um.
 
@@ -3751,7 +3751,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q1]]
 
 ### Jurisprudência: Tribunais de Contas
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–14 (súmulas) e p. 32–34 (julgados). A SV 3 (contraditório e ampla defesa perante o TCU) está registrada em `P1 - Direito Administrativo`, e o julgado ADI 825/AP, que consta do resumo, já está nesta nota.
 
@@ -3787,7 +3787,7 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > - [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]] — Súm. STF 6 e 347 e os julgados sobre competências de julgamento e prazo.
 
 ### Jurisprudência: Executivo, Judiciário e Funções Essenciais
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 11–13 (súmulas) e p. 35–40 (julgados).
 

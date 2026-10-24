@@ -49,7 +49,7 @@ prioridade: crítico
 Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (VINTEUM)]] · [[Resumo LC 214-2025 Titulo I Reforma Tributaria (VINTEUM)]] · [[Pontos de Atencao - Reforma Tributaria (VINTEUM)]]
 
 ## 📚Os Blocos são:
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 | BLOCO | CONTEÚDO                                                                                                                                                                           |
 | :---: | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -68,7 +68,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 ## EC nº 132/2023 (IBS)
 
 ### Art. 156-A: princípios e características do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 5]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
 
@@ -190,7 +190,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q31]]
 
 ### Art. 156-A, § 5º: reservas de lei complementar
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 14–16.*
 
@@ -253,7 +253,7 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q34]]
 
 ### Art. 156-A, § 6º: regimes específicos de tributação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 17–19.*
 
@@ -301,7 +301,7 @@ LC disporá sobre regimes específicos para:
 > VI - serviços de transporte coletivo de passageiros rodoviário intermunicipal e interestadual, ferroviário e hidroviário, podendo prever hipóteses de alterações nas alíquotas e nas regras de creditamento, admitida a não aplicação do disposto no § 1º, V a VIII.
 
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 20.*
 
@@ -338,7 +338,7 @@ LC disporá sobre regimes específicos para:
 > § 13. A devolução de que trata o § 5º, VIII, será obrigatória nas operações de fornecimento de energia elétrica e de gás liquefeito de petróleo ao consumidor de baixa renda, podendo a lei complementar determinar que seja calculada e concedida no momento da cobrança da operação.
 
 ### Art. 156-B: Comitê Gestor do IBS
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 4]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
 
@@ -406,7 +406,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 ## EC nº 132/2023 (geral)
 
 ### Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
 
@@ -463,7 +463,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
@@ -517,7 +517,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q39]]
 
 ### Imunidades (art. 150, VI, "b" e § 2º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8.*
 
@@ -535,7 +535,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > § 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes . […]”
 
 ### Imposto Seletivo (art. 153, VIII e § 6º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8–9.*
 
@@ -582,7 +582,7 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota MÁXIMA corresponderá a 1% (um por cento) do valor de mercado do produto."
 
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
 
@@ -626,7 +626,7 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > §3º À exceção dos impostos ICMS, II, IE, e IBS, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII (Imposto Seletivo), nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. - À exceção dos impostos ICMS, II, IE e IBS, nenhum outro imposto poderá incidir sobre operações relativas à energia elétrica e serviços de telecomunicações. - À exceção dos impostos ICMS, II, IE, IBS e Imposto Seletivo, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País.
 
 ### Impostos dos Municípios: IPTU (art. 156, § 1º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 11.*
 
@@ -640,7 +640,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > II – Ter alíquotas diferentes de acordo com a localização e o uso do imóvel; (Incluído por Emenda Constitucional nº 29 de 13/09/2000) III – Ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal. (Incluído por Emenda Constitucional nº 132 de 20/12/2023)
 
 ### Repartição das receitas tributárias (arts. 158 a 162)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 5]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
 
@@ -737,7 +737,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q11]]
 
 ### CBS (art. 195, V e §§ 15 a 18)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 28.*
 
@@ -754,7 +754,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 
 
 ### Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Art. 43, § 4º:** sempre que possível, a concessão dos incentivos regionais do § 2º, III, considerará critérios de <mark style="background:#fff88f">sustentabilidade ambiental e redução das emissões de carbono</mark> (EC 132/2023, PDF p. 3).
 - **Art. 50:** a Câmara, o Senado ou qualquer de suas Comissões podem convocar Ministro de Estado, titulares de órgãos subordinados à Presidência da República <mark style="background:#fff88f">ou o Presidente do Comitê Gestor do IBS</mark> para prestarem informações sobre assunto previamente determinado; a **ausência sem justificação adequada** é **crime de responsabilidade** (p. 3).
@@ -775,7 +775,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > - [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] — o Comitê Gestor, que o art. 50 e o art. 105 mencionam.
 
 ### EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O art. 3º da EC 132 traz um segundo conjunto de alterações na CF, com efeitos a partir de 2027 (a tabela de vigência está no heading das disposições finais). O que ainda não estava no cofre (EC 132/2023, PDF pp. 64-70):
 
@@ -839,7 +839,7 @@ O mesmo artigo repete, na redação de 2027, os arts. 146, III, *d*, 153, V, 156
 > - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]] — a tabela de vigência (art. 23), que situa as versões dos arts. 3º, 4º e 5º.
 
 ### Fundeb e IBS (CF art. 212-A, II)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 Os fundos do inciso I do art. 212-A serão constituídos por <mark style="background:#fff88f">20%</mark> (EC 132/2023, PDF pp. 36-37): (a) das **parcelas dos Estados** no IBS; (b) da **parcela do DF** no IBS relativa à sua competência estadual; e (c) dos recursos dos arts. 155, I a III, 157, II, 158, II a IV, e 159, I, *a* e *b*, e II.
 
@@ -858,7 +858,7 @@ Os fundos do inciso I do art. 212-A serão constituídos por <mark style="backgr
 > - [[P2 - Reforma Tributária#Repartição das receitas tributárias (arts. 158 a 162)]] — a repartição das receitas tributárias que alimenta o Fundeb.
 
 ### Biocombustíveis e hidrogênio de baixa emissão (CF art. 225, § 1º, VIII)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">manter regime fiscal favorecido</mark> para **biocombustíveis** e **hidrogênio de baixa emissão de carbono**, na forma de **lei complementar**, para assegurar-lhes **tributação inferior** à dos combustíveis fósseis e **diferencial competitivo**, especialmente em relação às contribuições do art. 195 (I, *b*, IV e V) e do art. 239 e aos impostos dos arts. 155, II, e 156-A (EC 132/2023, art. 1º, PDF pp. 37-38). ⚠️ Na redação do **art. 3º** da EC (p. 69), a referência passa a ser **só à contribuição do art. 195, V**, e aos impostos dos arts. 155, II, e 156-A.
 
@@ -876,7 +876,7 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 ## Disposições Preliminares. IBS/CBS sobre Operações I
 
 ## Competências do IBS e da CBS (**GURUJA**)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 
@@ -886,7 +886,7 @@ CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 | **CBS** — Contribuição Social sobre Bens e Serviços | <mark style="background:#fff88f">exclusiva</mark> da União |
 
 ## Comitê Gestor do IBS: distribuição do produto da arrecadação (**GURUJA**)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 **Papel da lei complementar (LC nº 214/2025)** — para o IBS, cabe à LC dispor sobre:
 1. distribuição do produto da arrecadação: forma de cálculo, tratamento de operações com imposto não recolhido, distribuição em regimes favorecidos/específicos/diferenciados;
@@ -913,7 +913,7 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q21]]
 
 ## Neutralidade e definições (LC 214, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1015,7 +1015,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 **d) entrega.**  #flashcard 
 
 ## Hipóteses de incidência: operação onerosa (art. 4º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1043,7 +1043,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Fornecimento não oneroso e partes relacionadas (art. 5º)
-- [x] status [dom:: 0] [peso:: 3] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
 
 > O inciso II (**brindes e bonificações**) e o §1º já estão acima, no texto colado do BLOCO 2. Aqui, o restante.
 
@@ -1055,7 +1055,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não incidência: complementos (art. 6º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > O rol dos incisos I a XI já está no texto colado acima. Complementos:
 
@@ -1064,7 +1064,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Fornecimentos diversos na mesma operação e ordem dos institutos (arts. 7º e 7º-A)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Art. 7º:** no fornecimento de bens e serviços diferentes na mesma operação, é <mark>obrigatória a especificação</mark> de cada fornecimento e do seu valor, **exceto** se: (I) todos tiverem o mesmo tratamento tributário; ou (II) algum for o **principal** e os demais **acessórios**, caso em que há fornecimento único, com o tratamento do principal. *(Resumo LC 214 Tít. I, p. 16)*
 - §1º: há tratamento distinto quando as regras diferem quanto a incidência, regimes de tributação, isenção, momento do fato gerador, local da operação, alíquota, sujeição passiva e não cumulatividade. §2º: **acessórios** são os que sejam condição ou meio para o fornecimento principal. §3º: cobrança unificada em desacordo: cada fornecimento é independente e a base de cada um é **arbitrada** (art. 13). *(Resumo LC 214 Tít. I, p. 16–17)*
@@ -1134,7 +1134,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Local da operação (art. 11)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 > O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
@@ -1212,7 +1212,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Alíquotas padrão (arts. 14 a 17)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 - **Art. 14:** <mark class="prova" style="background:rgba(0,170,170,0.28)">as alíquotas são fixadas por **lei específica de cada ente**: a União fixa a da **CBS**; cada Estado e cada Município fixam a do **IBS**</mark>; o **DF** exerce as competências estadual e municipal. §1º: **Pernambuco** exerce a competência municipal em **Fernando de Noronha** (ADCT, art. 15). *(Resumo LC 214 Tít. I, p. 28)*
 - §2º: ao fixar a alíquota, o ente pode (I) **vinculá-la** à alíquota de referência da sua esfera, com acréscimo ou decréscimo de pontos percentuais; ou (II) defini-la <mark>sem vinculação</mark>. §3º: sem lei específica, aplica-se a **alíquota de referência** da esfera federativa. *(Resumo LC 214 Tít. I, p. 28)*
@@ -1240,7 +1240,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Alíquotas de referência (arts. 18 a 20)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 - **Art. 18:** <mark class="prova" style="background:rgba(0,170,170,0.28)">fixadas por **resolução do Senado Federal**</mark>: para a **CBS**, de <mark>2027 a 2035</mark>; para o **IBS**, de <mark>2029 a 2035</mark>; para ambos, **após 2035**, as vigentes no ano anterior. *(Resumo LC 214 Tít. I, p. 29)*
 - **Art. 19:** qualquer alteração na legislação federal que reduza ou eleve a arrecadação do IBS ou da CBS (I) deve ser **compensada** pela elevação ou redução, pelo Senado, das alíquotas de referência, para preservar a arrecadação das esferas; (II) só entra em vigor com o início da produção de efeitos do ajuste. *(Resumo LC 214 Tít. I, p. 29–30)*
@@ -1261,7 +1261,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 > O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
 
@@ -1295,7 +1295,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Responsabilidade solidária (arts. 24 e 25)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 24 — são solidariamente responsáveis**, sem prejuízo do CTN e da legislação civil: (I) quem adquire, importa, recebe, dá entrada ou saída, mantém em depósito ou toma serviço **sem documento fiscal idôneo**; (II) o **transportador** (inclusive serviço postal ou entrega expressa) com bem desacobertado ou entregue em local distinto do documento; (III) o **leiloeiro**; (IV) **desenvolvedores de programas** com funções para descumprir a legislação; (V) quem concorra para o descumprimento por **ocultação** da operação ou do valor ou por **abuso da personalidade jurídica** (desvio de finalidade ou confusão patrimonial); (VI) entreposto aduaneiro, recinto alfandegado, depositário ou despachante em relação a bem enviado ao exterior sem documentação, recebido para exportação e não exportado, entregue a pessoa diversa da que importou ou arrematou, ou entregue sem autorização. *(Resumo LC 214 Tít. I, p. 37)*
 - §1º: a imunidade do art. 9º, §1º **não exime** a empresa pública prestadora de serviço postal da responsabilidade solidária do inciso II. §2º: a responsabilidade do inciso V, "a", **restringe-se ao valor ocultado** da operação. §3º: a **mera existência de grupo econômico**, sem ação ou omissão do inciso V, não gera responsabilidade solidária. §4º e §5º: **rerrefinadores ou coletores autorizados pela ANP** respondem pelo IBS e CBS na aquisição de óleo lubrificante usado ou contaminado de contribuinte do regime regular e emitem o DF-e da operação. *(Resumo LC 214 Tít. I, p. 38–39)*
@@ -1303,7 +1303,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não contribuintes (art. 26)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 - **Art. 26 (IMPORTANTE) — <mark style="background:#fff88f">não são contribuintes</mark>**, ressalvado o art. 156-A, §1º, II, da CF: condomínio edilício; consórcio (Lei 6.404/76, art. 278); sociedade em conta de participação; **nanoempreendedor** (PF com receita bruta **inferior a 50% do limite do MEI**, R$ 40.500,00, que não aderiu ao MEI); **fundos de investimento**; produtor rural (art. 164); transportador autônomo de carga (art. 169); entidades de autogestão em saúde sem fins lucrativos; entidades fechadas de previdência complementar. O inciso X foi vetado. *(Resumo LC 214 Tít. I, p. 39)*
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**§1º — podem optar pelo regime regular:**</mark> as entidades sem personalidade dos incisos I a III; a PF nanoempreendedora; o produtor rural (art. 165); o transportador autônomo de carga. *(Resumo LC 214 Tít. I, p. 39–40)*
@@ -1333,7 +1333,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 # BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)
 
 ## Modalidades de extinção dos débitos (arts. 27 e 28)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1359,7 +1359,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q24]]
 
 ## Energia elétrica: recolhimento e exclusão da base (art. 28, §§ 1º a 4º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - §1º: o recolhimento ocorre **somente** no fornecimento (I) para **consumo** ou (II) para contribuinte **não sujeito ao regime regular**. §2º: na transmissão e conexão, o fornecimento ocorre no momento do art. 10, §3º. *(Resumo LC 214 Tít. I, p. 44–45)*
 - §3º: **exclui-se da base** a energia fornecida pela distribuidora à unidade consumidora na quantidade correspondente à energia **injetada** na rede pela mesma unidade, mais os créditos de energia originados na própria unidade (no mês, meses anteriores ou outra unidade do mesmo titular). *(Resumo LC 214 Tít. I, p. 45)*
@@ -1375,7 +1375,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Split payment (arts. 31 a 35)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
 
 - **Art. 31:** nas transações de pagamento de operações com bens ou serviços, <mark class="prova" style="background:rgba(0,170,170,0.28)">os **prestadores de serviço de pagamento eletrônico** e as **instituições operadoras de sistemas de pagamento** devem **segregar e recolher** ao CGIBS e à RFB o IBS e a CBS **no momento da liquidação financeira**</mark>. §1º: há o procedimento **padrão** (art. 32) e o **simplificado** (art. 33). §3º: vale para **todos** os prestadores, arranjos abertos e fechados, públicos e privados, inclusive os não regulados pelo Banco Central. *(Resumo LC 214 Tít. I, p. 46–47)*
 - §1º-A: **originador** é quem inicia a transação (pagador ou recebedor); transação **iniciada pelo recebedor** é a originada por instrução ou instrumento dele que define o valor, cabendo ao pagador só efetivar; **iniciada pelo pagador** é a que ele origina, definindo o valor, sem intervenção prévia do recebedor. *(Resumo LC 214 Tít. I, p. 47)*
@@ -1389,7 +1389,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
 
 - **Art. 33 — simplificado (<mark style="background:rgba(255,0,0,0.25)">opcional</mark>):** os valores são calculados com base em <mark>percentual preestabelecido</mark> do valor das operações. §2º: o percentual é fixado pelo **CGIBS** (IBS) e pela **RFB** (CBS), <mark>vedado aplicar o procedimento a apenas um dos tributos</mark>; pode variar por setor ou contribuinte, a partir de metodologia uniforme divulgada; **não guarda relação** com o débito efetivamente incidente. <mark class="prova" style="background:rgba(0,170,170,0.28)">§2º-A: originar a transação **sem identificar** os valores de IBS e CBS **implica opção** pelo simplificado.</mark> *(Resumo LC 214 Tít. I, p. 48–49)*
 - §3º: o valor recolhido paga, **em ordem cronológica do documento fiscal**: <mark style="background:rgba(255,0,0,0.25)">(I) débitos do período das operações em que o adquirente **não** é contribuinte do regime regular</mark>; (II) outros débitos não extintos, ao final do período. §4º: o não utilizado é transferido ao fornecedor em até <mark>3 dias úteis</mark> da conclusão da apuração. §6º: ato conjunto pode impor o simplificado, quando o adquirente não é contribuinte do regime regular, enquanto o padrão não funcionar adequadamente. **§7º:** o simplificado (I) extingue débitos **só** nos termos do §3º; (II) <mark>não gera crédito</mark> ao adquirente contribuinte do regime regular. *(Resumo LC 214 Tít. I, p. 49–50)*
@@ -1426,7 +1426,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 - **Art. 36:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o adquirente contribuinte do **regime regular** </mark><mark class="prova" style="background:rgba(0,170,170,0.28)">pode pagar o IBS e a CBS da operação se o pagamento ao fornecedor for feito por instrumento **que não permita a segregação** do split</mark>. §1º: a opção se exerce **exclusivamente** pelo recolhimento. §3º: o valor recolhido (I) só paga débitos ainda não extintos das respectivas operações; (II) o excedente é transferido ao contribuinte em até <mark>3 dias úteis</mark>. §4º: CGIBS e RFB criam mecanismo para o fornecedor **acompanhar** o recolhimento. *(Resumo LC 214 Tít. I, p. 51–52)*
 - **Art. 37:** o art. 29 (pagamento pelo contribuinte) aplica-se, no que couber, ao pagamento por aquele a quem a LC atribuir a condição de **responsável**. *(Resumo LC 214 Tít. I, p. 52)*
@@ -1439,7 +1439,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Pagamento indevido ou a maior (art. 38)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 - A **restituição** só é devida ao contribuinte se (I) a operação <mark>não tiver gerado crédito</mark> para o adquirente; e (II) observado o **art. 166 do CTN** (prova de que assumiu o encargo ou, se o transferiu a terceiro, de estar por este autorizado a recebê-la). *(Resumo LC 214 Tít. I, p. 52)*
 
@@ -1456,7 +1456,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Ressarcimento (arts. 39 e 40)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 - **Art. 39:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o contribuinte com **saldo a recuperar** ao fim do período pode pedir ressarcimento integral ou parcial</mark>. §1º: o remanescente constitui **crédito**, utilizável em compensação ou ressarcimento posterior. §2º: o pedido é apreciado pelo **CGIBS** (IBS) e pela **RFB** (CBS). *(Resumo LC 214 Tít. I, p. 52)*
 
@@ -1467,7 +1467,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Ressarcimento: prazos (art. 39, §§ 3º a 11)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 | Prazo para apreciar o pedido | Quando |
 | --- | --- |
@@ -1482,20 +1482,20 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Regimes de apuração (arts. 41 a 46)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 41:** o **regime regular** compreende todas as regras de incidência e apuração da LC, inclusive dos regimes diferenciados e específicos. §1º: fica no regular quem **não optar** pelo Simples ou MEI. §2º: os optantes seguem as regras desses regimes. *(Resumo LC 214 Tít. I, p. 55)*
 
 
 ## Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - ⚠️ **§3º (IMPORTANTE):** os optantes pelo **Simples Nacional podem apurar e recolher IBS e CBS pelo regime regular**, na forma da LC 123/2006 (§4º). *(Resumo LC 214 Tít. I, p. 55)*
 - **§5º:** é <mark>vedado</mark> ao contribuinte do Simples (ou que venha a optar por ele) **retirar-se do regime regular** se recebeu **ressarcimento** de créditos no ano-calendário corrente ou no anterior. §6º: a mesma vedação vale para as demais hipóteses de **opção facultativa** pelo regime regular. *(Resumo LC 214 Tít. I, p. 55–56)*
 
 
 ## Apuração e confissão de dívida (arts. 42 a 46)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Art. 42:** a apuração **consolida** as operações de **todos os estabelecimentos**; **pagamento** e **pedido de ressarcimento** são centralizados em um único estabelecimento. §2º: consolida todos os débitos e créditos do regime regular, inclusive dos regimes diferenciados e específicos. **Art. 43:** período de apuração <mark>mensal</mark>. **Art. 44:** o regulamento fixa o prazo de conclusão da apuração e a data de vencimento. *(Resumo LC 214 Tít. I, p. 56)*
 - **Art. 45:** apura-se, **separadamente**, o saldo do IBS e da CBS: **débitos** dos fatos geradores do período menos **créditos** apropriados (incluindo presumidos, mais o saldo a recuperar de períodos anteriores). §1º: ajustes positivos ou negativos, inclusive **estorno** de crédito com os acréscimos do art. 29, §§2º a 4º, desde a apropriação indevida. §3º: do saldo deduzem-se os valores extintos por **split, adquirente e responsável**: positivo = **saldo a recolher**; negativo = **saldo a recuperar** (ressarcimento ou compensação). *(Resumo LC 214 Tít. I, p. 56–57)*
@@ -1515,7 +1515,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não cumulatividade: apropriação de créditos (arts. 47 e 48)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 47:** o contribuinte do regime regular pode **apropriar créditos** quando ocorrer a **extinção** dos débitos das operações em que seja adquirente, por qualquer modalidade do art. 27, exceto as de **uso ou consumo pessoal** (art. 57) e as demais previstas na LC. *(Resumo LC 214 Tít. I, p. 58)*
 
@@ -1531,7 +1531,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **§9º — pagamento via Simples sem opção pelo regime regular:** (I) o optante **não** se apropria de créditos; (II) o contribuinte do regime regular **credita** os valores pagos na aquisição de optante do Simples, <mark>em montante equivalente ao devido</mark> por meio desse regime. §10: operar com **alíquota reduzida** <mark>não gera estorno</mark> de créditos, salvo previsão expressa. *(Resumo LC 214 Tít. I, p. 59)*
 - §11: **falência do adquirente:** o contribuinte pode se creditar dos débitos extintos de fornecimentos não pagos, se (I) a aquisição não permitiu crédito ao adquirente; (II) a operação está registrada na contabilidade desde o período do fato gerador; (III) o pagamento dos credores do falido foi **encerrado de forma definitiva**. *(Resumo LC 214 Tít. I, p. 59–60)*
@@ -1539,7 +1539,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 48 (IMPORTANTE):** dispensa-se a **extinção** dos débitos para apropriar crédito **exclusivamente** se não houver sido implementado **nem o split nem o recolhimento pelo adquirente**. Parágrafo único: nesse caso, o crédito fica condicionado ao **destaque correto** dos valores no DF-e da aquisição. *(Resumo LC 214 Tít. I, p. 60)*
 
@@ -1550,7 +1550,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 - **Art. 53 — ordem de utilização dos créditos:** (I) compensação com o **saldo a recolher vencido**, não extinto e não inscrito em dívida ativa, de períodos anteriores, com acréscimos legais; (II) com os débitos do **mesmo período**; (III) com os débitos de **períodos subsequentes** (em ordem cronológica). §1º: alternativamente ao inciso III, pode pedir **ressarcimento**. *(Resumo LC 214 Tít. I, p. 61–62)*
 - **§2º (IMPORTANTE):** os créditos são apropriados e compensados ou ressarcidos pelo **valor nominal**, <mark>vedadas correção ou atualização monetária</mark>, sem prejuízo dos juros de ressarcimento previstos na LC. *(Resumo LC 214 Tít. I, p. 62)*
@@ -1558,7 +1558,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Bens e serviços de uso ou consumo pessoal (art. 57)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Consideram-se de uso ou consumo pessoal (inciso I):** joias, pedras e metais preciosos; obras de arte e antiguidades de valor histórico ou arqueológico; bebidas alcoólicas; derivados do tabaco; armas e munições; bens e serviços **recreativos, esportivos e estéticos**. **Inciso II:** bens e serviços adquiridos pelo contribuinte e fornecidos **de forma não onerosa ou a valor inferior ao de mercado** ao próprio contribuinte PF, a PFs sócias, acionistas, administradoras e conselheiras, a **empregados** e a cônjuges, companheiros ou parentes até o 3º grau. *(Resumo LC 214 Tít. I, p. 62–63)*
 - **§1º (entre outros):** imóvel residencial e bens e serviços ligados à sua aquisição e manutenção; **veículo** e bens e serviços ligados à sua aquisição e manutenção, inclusive seguro e combustível. **§2º:** na sociedade cuja atividade principal é a gestão de bens e ativos financeiros das PFs do inciso II (***family office***), os bens e serviços da gestão são de uso ou consumo pessoal. *(Resumo LC 214 Tít. I, p. 63–64)*
@@ -1566,14 +1566,14 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - ⚠️ **§5º:** nos bens e serviços de uso ou consumo pessoal <mark>fica vedada a apropriação de créditos</mark>. §9º: na **alienação** de bem que não permitiu crédito na aquisição, o contribuinte pode **excluir da base** o valor de aquisição, até o limite do valor da alienação, se o bem for identificável de forma inequívoca. §8º: o regulamento disporá sobre a identificação da PF destinatária. *(Resumo LC 214 Tít. I, p. 65)*
 
 # BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações
-- [x] status [dom:: 2] [peso:: 1] ✅ 2026-09-18
+- [x] status [dom:: 1] [peso:: 1] ✅ 2026-09-18
 **Drawback**: as modalidades de isenção e restituição do drawback não se aplicam ao IBS e à CBS.
 
 > [!note] Nota
 > Os Blocos 6 a 9 (Regimes Diferenciados/Específicos, transição, etc. — ver tabela "📚Os Blocos são" no topo da nota) ainda não têm conteúdo próprio nesta nota, só a linha da tabela de blocos. Esse ponto do drawback ficou aqui em Bloco 4 por afinidade temática (importações/exportações), mas rigorosamente pertenceria a um Bloco 6/9 ainda não criado.
 
 ## Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
 > [!info]- Sinalização do PDF
 > No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
@@ -1586,7 +1586,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Importações: incidência e bens imateriais e serviços (arts. 63 e 64)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
 
 - **Art. 63:** IBS e CBS **incidem sobre a importação** de bens ou serviços do exterior por PF, PJ ou entidade sem personalidade, ainda que **não inscrita** no regime regular, <mark>qualquer que seja a finalidade</mark>. *(Resumo LC 214 Tít. I, p. 69)*
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 64:** é **importação** de serviço ou bem imaterial</mark> o fornecimento por residente ou domiciliado no exterior <mark>cujo consumo ocorra no País</mark>, ainda que realizado no exterior. §1º: há consumo no País se o local da operação for no País (art. 11, II a IX) ou, nos demais casos, se o adquirente ou destinatário tiver residência ou domicílio no País. §2º: também é importação de serviço a prestação por residente no exterior (I) **executada no País**; (II) relacionada a **bem imóvel ou móvel localizado no País**; (III) relacionada a bem móvel remetido ao exterior para execução do serviço que retorne ao País. §3º: consumo **simultâneo** no País e no exterior: só a parcela consumida no País é importação. *(Resumo LC 214 Tít. I, p. 69–70)*
@@ -1604,7 +1604,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Importação de bens materiais (arts. 65 a 78)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
 - **Fato gerador (art. 65):** a **entrada de bens de procedência estrangeira** no território nacional; presumem-se entrados os bens que constem como importados e cujo extravio seja apurado pela autoridade aduaneira, **exceto malas e remessas postais internacionais**. *(Resumo LC 214 Tít. I, p. 71)*
 - **Art. 66 — não são fato gerador** os bens materiais: que retornem ao País (enviados em consignação e não vendidos; devolvidos por defeito técnico para reparo ou substituição; por modificação na sistemática de importação do país importador; por guerra ou calamidade pública; por outros fatores alheios à vontade do exportador); que cheguem por **erro inequívoco de expedição** e sejam redestinados ou devolvidos; **idênticos** enviados para **reposição** de bens defeituosos; objeto de **perdimento** antes da liberação; **devolvidos** antes do registro da declaração de importação; **pescado** capturado fora das águas territoriais por empresa nacional; sob **exportação temporária**; em **trânsito aduaneiro** de passagem acidentalmente destruídos; **destruídos** sob controle aduaneiro antes da liberação. *(Resumo LC 214 Tít. I, p. 72)*
@@ -1616,7 +1616,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Exportações (arts. 79 a 83)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-27
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-09-27
 
 - **Art. 79:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são **imunes** as exportações de bens e serviços</mark>, assegurados ao exportador a apropriação e utilização dos **créditos** das suas aquisições, observadas as vedações dos arts. 49 e 51. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 80 (IMPORTANTE):** é exportação de serviço ou bem imaterial</mark> o fornecimento **para residente ou domiciliado no exterior e consumo no exterior**. *(Resumo LC 214 Tít. I, p. 78)*
 - **§1º — também é exportação:** (I) o serviço para residente no exterior relacionado a **imóvel no exterior** ou a **bem móvel que ingresse no País para o serviço e retorne** ao exterior; (II) os bens e serviços **vinculados direta e exclusivamente** à exportação de bens materiais (comissão de agente, seguro de cargas, despacho aduaneiro, armazenagem, transporte de cargas, manuseio de cargas e de contêineres, unitização, consolidação documental, agenciamento, remessas expressas, pesagem e medição, refrigeração, arrendamento ou locação de contêineres, instalação e montagem e treinamento para uso de mercadorias exportadas). §1º-A: há **consumo no exterior** se o local da operação não for no País ou, nos demais casos, se adquirente e destinatário forem residentes no exterior. *(Resumo LC 214 Tít. I, p. 78–79)*
@@ -1662,13 +1662,13 @@ Convênio de delegação recíproca do julgamento do contencioso administrativo 
 ⚠️ Banca troca os polos do convênio — não é entre RFB e administrações tributárias estaduais/municipais.
 
 ## Representação administrativa e judicial do IBS (art. 156-B, § 2º, V, CF)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 Fiscalização, lançamento, cobrança, representação administrativa e representação judicial relativos ao IBS são exercidos, no âmbito de suas competências, <mark style="background:#fff88f">pelas administrações tributárias e procuradorias dos Estados, DF e Municípios</mark> — não por órgão federal ou pelo próprio Comitê Gestor.
 > Art. 156-B, § 2º, V, CF. [...] a fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos.
 
 ## Fiscalização: omissão de receita e presunções (art. 335)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 LC nº 214/2025, art. 335.
 
@@ -1706,7 +1706,7 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 § 4º Local da operação não identificável → domicílio principal do sujeito passivo.
 
 ## Imposto Seletivo: incidência única, fato gerador e base de cálculo
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 
@@ -1731,7 +1731,7 @@ IS <mark style="background:#fff88f">não integra sua própria BC</mark>, mas int
 Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais que constem do documento fiscal e não dependam de evento posterior (exceto bonificação sujeita a alíquota específica); ICMS e ISS — até 31/12/2032.
 
 ## Imposto Seletivo: tabaco em folhas tratadas (regime específico)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 214/2025, art. 429.
 
@@ -1741,7 +1741,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 # BLOCO 9 . EC 132: Demais Disposições (regime de transição, ITCMD, IPVA, contribuições, etc.)
 
 ## Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
 
@@ -1791,7 +1791,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 > §10. Os regimes diferenciados de que trata este artigo serão submetidos a avaliação quinquenal de custo-benefício, podendo a lei fixar regime de transição para a alíquota padrão, não observado o disposto no § 2º, garantidos os respectivos ajustes nas alíquotas de referência.
 
 ## Serviços financeiros e operações com bens imóveis (EC 132, art. 10)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 34–35.*
 
@@ -1834,7 +1834,7 @@ Definições para o art. 156-A, § 6º, II:
 > § 2º O disposto no § 1º, II, em relação ao fundo de garantia do tempo de serviço, poderá, nos termos da lei complementar, ser estendido para outros fundos garantidores ou executores de políticas públicas previstos em lei.
 
 ## Compensações e fundos (EC 132, arts. 7º, 12 a 15)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30, 35–38.*
 
@@ -1884,7 +1884,7 @@ Definições para o art. 156-A, § 6º, II:
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q29]]
 
 ## Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 29, 35, 39–41.*
 
@@ -1937,7 +1937,7 @@ Definições para o art. 156-A, § 6º, II:
 > III - na data de sua publicação, em relação aos demais dispositivos.
 
 ## ADCT: Zona Franca de Manaus (art. 92-B)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42.*
 
@@ -1975,7 +1975,7 @@ As leis instituidoras de IBS e CBS estabelecem mecanismos, <mark style="backgrou
 > No PDF, o § 7º lê "[…] as áreas de livre comércio de que trata o caput observará, no que couber […]", sem a vírgula e a conjunção que o sentido pede entre "caput" e "observará". O literal acima copia o PDF sem alterar. Confira a redação no texto oficial antes de decorar esse parágrafo.
 
 ## ADCT: desvinculação de receitas (arts. 76-A e 76-B)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f">até 31 de dezembro de 2032</mark>, <mark style="background:#fff88f">30%</mark> das receitas relativas a impostos, taxas e multas já instituídos ou que vierem a ser criados até essa data, seus adicionais e acréscimos legais, e outras receitas correntes (EC 132/2023, art. 2º, PDF pp. 38-39):
 
@@ -1991,7 +1991,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] — o outro dispositivo do ADCT, no mesmo artigo da EC, com data-limite própria.
 
 ## ADCT: conta especial e Fundos de Combate à Pobreza (arts. 82 e 104, IV)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Art. 104, IV** (redação do art. 2º da EC, p. 41): os **Estados e o Comitê Gestor do IBS** reterão os repasses dos §§ 1º e 2º do art. 158 da CF e os depositarão na **conta especial do art. 101** do ADCT, para uso como ali previsto.
 - **Art. 104, IV** (redação do art. 5º da EC, pp. 75-76): só o **Comitê Gestor** retém os repasses do § 2º do art. 158 e os deposita na conta especial do art. 101.
@@ -2021,7 +2021,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 
 
 ## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
 
@@ -2103,7 +2103,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > Art. 129. Ficam extintos, a partir de 2033, o ICMS e ISS.
 
 ## ADCT: alíquotas de referência e Teto de Referência (art. 130)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 45–47.*
 
@@ -2177,7 +2177,7 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 > I - definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência;
 
 ## ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 47–49.*
 
@@ -2217,7 +2217,7 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 > § 3º Lei complementar estabelecerá os critérios para a redução gradativa, entre 2078 e 2097, do percentual de que trata o caput, até a sua extinção.
 
 ## ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 50–51.*
 
@@ -2308,7 +2308,7 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
 
@@ -2375,7 +2375,7 @@ Entre os demais parágrafos: § 3º — controle centralizado das inscrições e
 ---
 
 ## Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fiscalização e a Cobrança Compartilhadas e Coordenadas do IBS), arts. 3º a 6º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.19-24.
 
@@ -2468,7 +2468,7 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 ---
 
 ## Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
 
@@ -2501,7 +2501,7 @@ Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório c
 ---
 
 ## Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.36-38.
 
@@ -2545,7 +2545,7 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 ---
 
 ## Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
 LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
 
@@ -2598,7 +2598,7 @@ Art. 24 lista as competências: fiscalizar os atos dos administradores e o cumpr
 ---
 
 ## Diretoria Executiva do CGIBS: estrutura e Diretor-Executivo (arts. 25, 26, 28 e 29)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseções I e III (Disposições Gerais e Do Diretor-Executivo), arts. 25, 26, 28 e 29. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.46-51.
 
@@ -2614,7 +2614,7 @@ Art. 29: incumbências do Diretor-Executivo — convocar/presidir as reuniões d
 ---
 
 ## Diretoria Executiva do CGIBS: competências (art. 27)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção II (Das Competências da Diretoria Executiva), art. 27. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.47-49.
 
@@ -2631,7 +2631,7 @@ Art. 27 lista <mark>27 competências</mark> da Diretoria Executiva, todas "confo
 ---
 
 ## As diretorias do CGIBS (arts. 30 a 39)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção IV (Das Diretorias), arts. 30 a 39. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.52-58.
 
@@ -2659,7 +2659,7 @@ Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. �
 ---
 
 ## Controle Externo do CGIBS (art. 40)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo IV (Do Controle Externo do CGIBS), art. 40. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.59-60.
 
@@ -2678,7 +2678,7 @@ Art. 40: a fiscalização contábil, financeira, orçamentária, operacional e p
 ---
 
 ## Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo V (Dos Instrumentos de Transparência do CGIBS), arts. 41 a 44. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.61-67.
 
@@ -2701,7 +2701,7 @@ Art. 44: <mark>demonstrativos anuais</mark> — balanço patrimonial, demonstra�
 ---
 
 ## Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulo VI (Do Orçamento do CGIBS), arts. 45 a 48. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.67-70.
 
@@ -2724,7 +2724,7 @@ Art. 48: financiamento — retenção do percentual do art. 47, I, sobre a arrec
 ---
 
 ## Contratações, publicidade e disposições transitórias do CGIBS (arts. 49 a 53)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título I, Capítulos VII e VIII (Das Contratações e da Publicidade dos Atos Normativos do CGIBS; Disposições Transitórias), arts. 49 a 53. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.70-74.
 
@@ -2895,7 +2895,7 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 > - [[ERRO REFORMA TRIBUTÁRIA]] — errou em 20/09 (marcou D; gabarito E).
 
 ## Princípios do processo administrativo tributário (art. 55)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), art. 55. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
 
@@ -2932,7 +2932,7 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 ---
 
 ## Forma dos atos, escopo do Título e intimação — complementos (arts. 54, 56, 59, 62 e 64)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
 
@@ -2957,7 +2957,7 @@ Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tribu
 ---
 
 ## Nulidades e impedimento do julgador (arts. 65 e 66)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo I, Seção II, Subseção IV (Dos Vícios e das Nulidades), arts. 65 e 66. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.79-84.
 
@@ -2982,7 +2982,7 @@ Regras gerais de nulidade: § 2º o comparecimento do interessado supre falta/ir
 ---
 
 ## Provas, diligências e classificação de vícios processuais (art. 67, §§ 2º a 7º; art. 68, §§ 1º e 2º; e art. 69)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo II, Seção I (Disposições Gerais) e Seção II (Das Diligências), arts. 67, 68 e 69. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.85-87.
 
@@ -3000,7 +3000,7 @@ Art. 69: no exame do litígio, a autoridade julgadora <mark>não fica presa</mar
 ---
 
 ## Desistência e revelia (arts. 72 e 73)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo II, Seção III (Da Desistência e da Revelia), arts. 72 e 73. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.87-88.
 
@@ -3016,7 +3016,7 @@ Art. 73: não cumprida a exigência nem apresentada defesa no prazo, o sujeito p
 ---
 
 ## Recursos — complementos: voluntário, ofício e uniformização (art. 77, §§ 1º, 2º, 4º e 5º; art. 78; e art. 79, §§ 1º a 5º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo II, Seção V (Das Espécies Recursais), Subseções II, III e IV, arts. 77, 78 e 79. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.94-96.
 
@@ -3037,7 +3037,7 @@ Art. 79 (complementa o § 6º já registrado lá): § 1º pode interpor o recurs
 ---
 
 ## Incidente de uniformização (arts. 81 a 87)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo II, Seção VII (Do Incidente de Uniformização Relativo à Legislação Específica do IBS), arts. 81 a 87. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.100-102.
 
@@ -3064,7 +3064,7 @@ Duas subespécies, com requisitos e efeitos distintos:
 ---
 
 ## Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo III (Dos Órgãos de Julgamento), Seções I a IV, arts. 88, 89 (§ 1º) e 91 a 96. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.103-111.
 
@@ -3097,7 +3097,7 @@ Competências: 1ª instância julga o lançamento impugnado e o pedido de retifi
 ---
 
 ## Disposições finais do PAT: publicidade, imunidade dos julgadores e casos omissos (arts. 98, 99 e 102)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título II, Capítulo V (Disposições Finais), arts. 98, 99 e 102. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.112-114.
 
@@ -3129,7 +3129,7 @@ Art. 104 A distribuição geral do produto da arrecadação pelo CGIBS observa "
 ---
 
 ## Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título III, Capítulo II (Da Receita-Base dos Entes Federativos), arts. 105 a 113. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.115-137.
 
@@ -3239,7 +3239,7 @@ Art. 117: de 2029 a 2096, o valor retido pelo art. 110 é distribuído **mensalm
 ---
 
 ## Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 1] [peso:: 3]
 
 LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita dos Entes Federativos), Seções I a IV, arts. 118 a 131. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.146-160.
 
@@ -3306,7 +3306,7 @@ Art. 131 — o CGIBS envia aos entes as informações de classificação dos cr�
 > - [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]] — o saldo credor de ICMS deduzido no art. 118, II, "a".
 
 ## Saldo credor do ICMS: caracterização e homologação (arts. 132 a 134)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título IV, Capítulo I (Da Caracterização, da Homologação e da Utilização do Saldo Credor do ICMS), Seções I e II (Dos Saldos Credores; Do Pedido de Homologação), arts. 132 a 134. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.160-163.
 
@@ -3332,7 +3332,7 @@ Art. 134: regime de homologação — regra geral: o contribuinte protocola o pe
 ---
 
 ## Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título IV, Capítulo I, Seções III a VII (Da Compensação do Saldo Credor do ICMS com o ICMS; com o IBS; Da Transferência; Do Ressarcimento; Disposições Finais), arts. 135 a 141. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.163-167.
 
@@ -3362,7 +3362,7 @@ Art. 141: o CGIBS deduz da arrecadação do IBS do Estado/DF o valor compensado/
 ---
 
 ## Aproveitamento do ICMS-ST sobre estoque em 31/12/2032 (arts. 142 a 145)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 LC nº 227/2026, Título IV, Capítulo II (Do Aproveitamento do ICMS Incidente por Substituição Tributária Relativo às Mercadorias em Estoque em 31 de Dezembro de 2032), arts. 142 a 145. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.167-169.
 
@@ -3383,7 +3383,7 @@ Art. 145: essa compensação <mark>não se aplica ao optante do Simples Nacional
 > - [[P2 - Reforma Tributária#Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)]] — mesma pegadinha em espelho: 240 parcelas (saldo credor geral) × 12 parcelas (estoque de ICMS-ST).
 
 ## ITCMD: conceitos do Livro II (arts. 146 e 147)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark style="background:#fff88f">Estados e do Distrito Federal</mark> (art. 155, I, da CF) (LC 227/2026, PDF p. 169). O art. 147 fixa os conceitos que o resto do Livro usa:
 
@@ -3461,7 +3461,7 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 > - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — a competência constitucional (art. 155, I) de que o art. 146 parte.
 
 ## ITCMD: fato gerador (art. 148)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor econômico**, havidos por <mark style="background:#fff88f">sucessão causa mortis</mark> ou por <mark style="background:#fff88f">doação</mark> (art. 148, caput, p. 173).
 
@@ -3487,7 +3487,7 @@ O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor ec
 > - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]] — as definições de doação, sucessor e trust que este artigo usa.
 
 ## ITCMD: imunidades e não incidência (arts. 149 e 150)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da condição de quem recebe ou do objeto) e a **não incidência** (art. 150, situações em que o fato gerador não se configura). Quadro-resumo montado a partir do texto (LC 227/2026, PDF pp. 174-179):
 
@@ -3593,7 +3593,7 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 > - [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]] — o regime das imunidades na Constituição, para comparar com o rol do art. 149.
 
 ## ITCMD: momento do fato gerador (art. 151)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 O art. 151 diz **em que data** nasce o fato gerador. A regra muda conforme a transmissão e, na doação, conforme o ato que a formaliza (LC 227/2026, PDF pp. 179-181):
 
@@ -3656,7 +3656,7 @@ O art. 151 diz **em que data** nasce o fato gerador. A regra muda conforme a tra
 > - [[P2 - Reforma Tributária#ITCMD: fato gerador (art. 148)]] — o que gera o imposto; aqui, quando.
 
 ## ITCMD: base de cálculo e doações sucessivas (arts. 152 a 155)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark> do bem ou direito transmitido (art. 152, caput, LC 227/2026, PDF p. 181). O resto do capítulo trata dos casos especiais:
 
@@ -3703,7 +3703,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - [[P2 - Legislação Tributária Estadual (BA)#Base de Cálculo (art. 10)]] — a base de cálculo na lei baiana, para comparar.
 
 ## ITCMD: alíquota e contribuintes (arts. 156 e 157)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Alíquotas progressivas** em razão do valor do **quinhão, do legado ou da doação**, que observam a **alíquota máxima fixada pelo Senado Federal** (art. 156, I e II, LC 227/2026, PDF p. 182). O PDF anota que o teto é de **8%**, estabelecido pela Resolução 9/1992 (anotação, não texto da lei).
 - **Alíquota aplicável (§ 1º):** na causa mortis, a vigente na **abertura da sucessão**; na doação, a vigente **no momento da doação**.
@@ -3736,7 +3736,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — contribuinte e responsáveis na lei baiana.
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
 Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde ele está ou de onde se domicilia quem transmite (LC 227/2026, PDF pp. 183-185):
 
@@ -3813,7 +3813,7 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q14]]
 
 ## ITCMD: fiscalização e padronização (arts. 160 a 164)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 - **Homologação do cálculo (art. 160):** compete **privativamente** à administração tributária dos Estados e do DF, por meio de **servidores efetivos** competentes para o lançamento de ofício (LC 227/2026, PDF p. 185).
 - **Convênio com o Judiciário (art. 161):** o CNJ, os Tribunais de Justiça e as administrações estaduais e do DF **podem** celebrar convênio para compartilhar informações sobre a instauração e a conclusão de arrolamento, inventário, divórcio, dissolução de união estável e outros processos de transmissão causa mortis ou doação em que o ente tributante seja diverso do convenente; essas informações ficam sob **sigilo fiscal** (pp. 185-186).

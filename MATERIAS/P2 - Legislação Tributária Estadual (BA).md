@@ -348,7 +348,7 @@ b) em caso de sucessão "inter vivos", tais como venda de estabelecimento ou fun
 - § 7º Operações e prestações interestaduais a **consumidor final localizado na BA** (contribuinte ou não): o Estado tem direito à <mark style="background:#fff88f">diferença entre a alíquota interna e a interestadual</mark>.
 
 ## - Lei Complementar nº 24/75  
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/2321)
 
 ![[Captura de Tela 2026-09-01 às 11.24.48.png|748]]
@@ -516,7 +516,7 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 > - Transição do ICMS para o IBS (callout "EC 132/2023" já na nota): mesma data de 2033 da revogação pela LC 214/2025.
 
 ## - Lei Complementar nº 105/2001
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 Art. 1º — as instituições financeiras conservam sigilo em suas operações ativas e passivas e serviços prestados. § 1º considera instituição financeira, para os efeitos desta Lei: bancos de qualquer espécie; distribuidoras e corretoras de valores mobiliários e de câmbio; sociedades de crédito, financiamento e investimento; sociedades de crédito imobiliário; administradoras de cartão de crédito; sociedades de arrendamento mercantil; administradoras de mercado de balcão organizado; cooperativas de crédito; associações de poupança e empréstimo; bolsas de valores e de mercadorias e futuros; entidades de liquidação e compensação; e outras que o CMN assim considerar. § 2º as empresas de <mark>factoring</mark> se equiparam às instituições financeiras para os efeitos desta Lei. *(LC 105/2001, art. 1º, caput e §§ 1º-2º, p. 1)*
 
@@ -740,10 +740,10 @@ Art. 11 — o servidor público que utilizar ou viabilizar a utilização de inf
 
 
 ## - Lei Complementar nº 192/22  
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
         
 ## - Lei Complementar nº 194/22)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
         
 
 # - ITCMD (Constituição Federal)
@@ -786,7 +786,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 - É inconstitucional a incidência do ITCMD sobre o repasse aos beneficiários de valores e direitos de **VGBL ou PGBL** na hipótese de morte do titular (STF, Plenário, RE 1.363.013/RJ, 13/12/2024, Info 1163). — *Resumo Jurisp. Trib., p. 36*
 
 ## Isenções (art. 4º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 4º Ficam isentas do imposto:
 >
@@ -801,7 +801,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 <mark style="background:#fff88f">Dois números de isenção que a banca adora trocar: **R$ 100.000** é o teto do quinhão em qualquer transmissão causa mortis (inciso V, regra geral); **R$ 170.000** é só para o imóvel residencial único do espólio, e exige cônjuge/filhos como únicos sucessores e ausência de outro imóvel (inciso II, regra específica e mais restrita).</mark> Doação não tem isenção por piso de valor — só os incisos I a IV, todos por natureza do beneficiário ou destinação do bem, nunca por valor da doação.
 
 ## Contribuinte e Responsáveis (arts. 5º-7º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 5º São contribuintes do Imposto:
 >
@@ -815,7 +815,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 ⚠️ **Solidária (art. 6º)** = doador e inventariante, que estavam dentro do próprio negócio jurídico. **Subsidiária (art. 7º)** = quem só formalizou o ato (oficial de cartório, serventuário, servidor público) — responde depois, não no mesmo patamar do contribuinte. Trocar solidário por subsidiário é a pegadinha central do bloco.
 
 ## Local da Transmissão ou Doação (art. 8º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 8º Considera-se local da transmissão "CAUSA MORTIS" ou doação:
 >
@@ -850,7 +850,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 - É vedado aos estados e ao DF instituir o ITCMD nas hipóteses do art. 155, § 1º, III, <mark>sem a lei complementar federal</mark> exigida (STF, Plenário, ADI 6.828/AL, 28/10/2022, Info 1074; RE 851.108/SP, 27/2/2021, Info 1007). — *Resumo Jurisp. Trib., p. 36*
 
 ## Alíquotas (art. 9º)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 9º As alíquotas do ITD são as seguintes:
 >
@@ -874,7 +874,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 - A **progressividade** vale para impostos pessoais e também para os reais (art. 145, § 1º, da CF não a proíbe). O ITCMD, imposto real, <mark>pode ser progressivo</mark> mesmo sem previsão expressa na CF. Ao contrário do IPTU (Súmula STF 668), <mark>não é necessária EC</mark> (STF, Plenário, RE 562.045/RS, 6/2/2013, Info 694). — *Resumo Jurisp. Trib., p. 37*
 
 ## Base de Cálculo (art. 10)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 10. A base de cálculo do imposto é o valor venal dos bens ou direitos à época da ocorrência do fato gerador, apurado mediante avaliação de iniciativa da Secretaria da Fazenda, com base nos valores de mercado correspondente ao bem, ressalvado ao contribuinte o direito de requerer avaliação contraditória administrativa ou judicial.
 
@@ -884,7 +884,7 @@ Lei nº 4.826, de 27 de janeiro de 1989 — consolidada até a Lei nº 14.971/20
 - **Súmula STF 113:** o imposto causa mortis é calculado sobre o valor dos bens <mark>na data da avaliação</mark>. **Súmula STF 590:** calcula-se sobre o **saldo credor da promessa de compra e venda** de imóveis, no momento da abertura da sucessão do promitente vendedor. — *Resumo Jurisp. Trib., p. 35*
 
 ## Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 11. O imposto será calculado aplicando-se a alíquota cabível à base de cálculo prevista no art. 10 desta Lei, obtendo-se o valor que será pago na forma prevista em regulamento.
 >
@@ -897,7 +897,7 @@ Arts. 11-12 são normas de **remissão ao regulamento** — a lei não detalha p
 - **Doação não declarada:** o prazo decadencial inicia no primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, conforme os arts. 144 e 173, I, do CTN (STJ, 1ª Seção, REsp 1.841.798/MG, 20/04/2021, Info 694). — *Resumo Jurisp. Trib., p. 36*
 
 ## Infrações, Penalidades e Disposições Finais (arts. 13-16)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 13. O descumprimento de obrigações principais e acessórias previstas nesta Lei e em normas regulamentares sujeitará o infrator, sem prejuízo do pagamento do imposto e dos acréscimos tributários cabíveis, às seguintes penalidades:
 >
@@ -1022,10 +1022,10 @@ A EC 132/2023 manteve o IPVA fora da anterioridade nonagesimal quanto à fixaç�
 ___
 
 ### Estrutura normativa: CF art. 155, LC 87/96, LC 24/75, Lei 7.014/96, RICMS/BA (Dec. 13.780/2012), COTEB
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Incidência do ICMS — hipóteses
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Definição de mercadoria** (§2º, Lei estadual de ICMS): considera-se mercadoria, para efeitos de aplicação da legislação do ICMS, qualquer bem móvel, novo ou usado, suscetível de circulação econômica, inclusive semoventes, energia elétrica, mesmo quando importado do exterior para uso ou consumo do importador ou para incorporação ao ativo permanente do estabelecimento.
 
@@ -1057,7 +1057,7 @@ ___
 > - `## ICMS - Lei 7.014/96` (acima, nesta mesma nota): a Súmula 334 (provedores de acesso à internet) já está registrada lá — não repetir aqui.
 
 ### Não incidência, isenções e imunidades
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 649:** não incide ICMS sobre o serviço de **transporte interestadual de mercadorias destinadas ao exterior**. — *Resumo Jurisp. Trib., p. 30*
@@ -1097,7 +1097,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 > O erro clássico: achar que todo leasing internacional é livre de ICMS — a exceção das aeronaves inverte a regra geral. (p. 3)
 
 ### Fato gerador — momento da ocorrência
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 166:** não constitui fato gerador o simples <mark>deslocamento de mercadoria entre estabelecimentos do mesmo contribuinte</mark>. **Súmula STF 661:** na entrada de mercadoria importada, é legítima a cobrança por ocasião do <mark>desembaraço aduaneiro</mark>. — *Resumo Jurisp. Trib., p. 28 e 30*
@@ -1124,7 +1124,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 > - Local da operação e da prestação (acima): o art. 11 §3º II (autonomia de cada estabelecimento do mesmo titular) e a ADC 49 são a base desta regra.
 
 ### Local da operação e da prestação
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 11, I (a-i) — local da operação para mercadorias**
 
@@ -1166,7 +1166,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 > - Fato gerador — momento da ocorrência (acima): art. 12 §4º-5º é a resposta legislativa à ADC 49 citada aqui.
 
 ### Contribuinte
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 4º, caput e §1º — contribuinte**
 
@@ -1188,7 +1188,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 > - Alíquotas interestaduais e DIFAL (abaixo): mesma mecânica destinatário × remetente aparece no art. 11 V e no art. 13 §3º/§6º-7º.
 
 ### Responsável, solidariedade e sucessão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - O **adquirente de boa-fé** não responde pelo tributo não recolhido pela vendedora que fez a operação mediante indevida emissão de nota fiscal (STJ, 1ª T., AREsp 1.198.146/SP, 04/12/2018, Info 640). — *Resumo Jurisp. Trib., p. 33*
@@ -1199,7 +1199,7 @@ Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso nã
 (LC 87/96, art. 5º, p. 3-4)
 
 ### Substituição tributária — regras gerais e modalidades
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark>lei ordinária estadual</mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark>lei complementar federal</mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
@@ -1231,7 +1231,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Fato gerador — momento da ocorrência (acima): o art. 7º é exceção à regra geral do art. 12 I.
 
 ### ST — base presumida, MVA, ressarcimento e restituição
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É devida a **restituição** da diferença do ICMS pago a mais na ST para frente se a base de cálculo efetiva for <mark>inferior à presumida</mark> (STF, Plenário, RE 593.849/MG, 19/10/2016, Info 844). — *Resumo Jurisp. Trib., p. 33*
@@ -1265,13 +1265,13 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Jurisprudência já registrada acima (RE 593.849, restituição quando a base efetiva é menor que a presumida): mesma lógica do art. 10 deste artigo.
 
 ### Antecipação tributária parcial e total
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - O regime de **antecipação de pagamento** do ICMS <mark>não é benefício fiscal próprio</mark> e não atrai a exigência de regulamentação por lei complementar (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
 
 ### Diferimento e suspensão
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > [!tip]- Lupa: diferimento × operação concomitante × operação subsequente
 > Os três termos aparecem juntos no resumo comentado da LC 87/96 sobre substituição tributária, e a banca gosta de trocar um pelo outro.
@@ -1282,7 +1282,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - `## - Lei Complementar nº 24/75` (acima, nesta mesma nota): STF (ADI 2056) — diferimento não é isenção nem imunidade, dispensa convênio prévio.
 
 ### Base de cálculo — composição, inclusões e exclusões
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 237:** nas operações com cartão de crédito, os encargos do financiamento não entram no cálculo do ICMS. **Súmula STJ 395:** o ICMS incide sobre o valor da **venda a prazo** constante da nota fiscal. **Súmula STJ 431:** é ilegal a cobrança com base no valor da mercadoria submetido ao regime de **pauta fiscal**. **Súmula STJ 457:** os **descontos incondicionais** nas operações mercantis não se incluem na base de cálculo. — *Resumo Jurisp. Trib., p. 29–30*
@@ -1339,16 +1339,16 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Alíquotas interestaduais e DIFAL (abaixo): o art. 13 §3º/§6º-7º detalha o cálculo do DIFAL cuja base está definida aqui no art. 13 IX-X.
 
 ### Reduções de base de cálculo
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Arbitramento da base de cálculo
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > Art. 18. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
 (LC 87/96, art. 18, p. 13)
 
 ### Alíquotas internas por mercadoria e serviço
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 95:** a redução da alíquota do IPI ou do Imposto de Importação <mark>não implica redução do ICMS</mark>. — *Resumo Jurisp. Trib., p. 28*
@@ -1367,7 +1367,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > O erro clássico: achar que a lei obriga a reduzir a alíquota — ela só proíbe que seja maior; reduzir é facultativo.
 
 ### Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - São constitucionais as leis estaduais e distritais editadas <mark>após a EC 87/2015 e antes da LC 190/2022</mark> que instituíram o **DIFAL** nas operações a consumidor final não contribuinte, mas essas leis produzem efeitos <mark>somente a partir da vigência da LC 190/2022</mark> e naquilo que for compatível (STF, Plenário, RE 1.426.271/CE, 21/10/2025, Info 1196). — *Resumo Jurisp. Trib., p. 30–31*
@@ -1389,7 +1389,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Não cumulatividade — direito ao crédito (abaixo): art. 20-A limita o crédito do DIFAL ao débito da UF de origem.
 
 ### Não cumulatividade — direito ao crédito
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 509:** é lícito ao comerciante de boa-fé aproveitar os créditos de ICMS de nota fiscal posteriormente declarada **inidônea**, quando demonstrada a veracidade da compra e venda. — *Resumo Jurisp. Trib., p. 30*
@@ -1431,7 +1431,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Alíquotas interestaduais e DIFAL (acima): art. 20-A complementa o cálculo do crédito do DIFAL.
 
 ### Vedações ao crédito, estorno e manutenção de crédito
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 21 — estorno**
 
@@ -1446,7 +1446,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 (LC 87/96, art. 23, p. 15-16)
 
 ### Crédito acumulado: formação, utilização e transferência
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 25, §1º-2º — saldo credor acumulado de exportadores**
 
@@ -1455,7 +1455,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 (LC 87/96, art. 25 §1º-2º, p. 16-17)
 
 ### Apuração, período, compensação e prazos de recolhimento
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 24 — período de apuração**
 
@@ -1473,7 +1473,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 (LC 87/96, art. 26 I-II, p. 17)
 
 ### Regimes especiais e regime simplificado
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 26, III + §1º-2º — regime por estimativa**
 
@@ -1483,7 +1483,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 (LC 87/96, art. 26 III, §1º-2º, p. 17)
 
 ### Simples Nacional na ótica estadual (LC 123/2006)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É constitucional a incidência de **ST e do DIFAL** para ME e EPP optantes do Simples Nacional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única (STF, Plenário, ADI 6.030/DF, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
@@ -1493,7 +1493,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: sublimites de ICMS e ISS, ST, valores fixos, crédito de ICMS na compra de optante e escrituração digital, segundo a Res. CGSN 140/2018, estão nesse heading do Direito Tributário.
 
 ### Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - É inconstitucional norma estadual que concede benefício de ICMS em operações com **produtos originados do próprio território**, por violar o art. 152 da CF (proíbe discriminação por procedência ou destino) (STF, Plenário, ADI 5.363/MG, 12/9/2023, Info 1107). — *Resumo Jurisp. Trib., p. 32*
@@ -1517,10 +1517,10 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 > - Transição do ICMS para o IBS (abaixo, callout "EC 132/2023"): mesmo cronograma de redução, calculado sobre a alíquota já líquida da redução deste artigo.
 
 ### Cadastro de contribuintes: inscrição, alteração, suspensão, baixa
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 **Art. 24-A — portal de transparência interestadual**
 
@@ -1530,31 +1530,31 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 (LC 87/96, art. 24-A, p. 16-17, LC 190/2022)
 
 ### Escrituração fiscal digital, SPED e arquivos eletrônicos
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Infrações e multas — tabela de penalidades
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Fiscalização: termo de início, apreensão de mercadorias, poderes e deveres
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Processo administrativo fiscal — RPAF/BA e CONSEF
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Dívida ativa, certidões, parcelamento e denúncia espontânea
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### IPVA (COTEB)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### ITD — transmissão causa mortis e doação (COTEB)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Taxas estaduais (COTEB)
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 ### Transição do ICMS para o IBS
-- [ ] status [dom:: 0] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3]
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - **2026:** IBS 0,1% e CBS 0,9%. **2027 e 2028:** IBS 0,05% estadual + 0,05% municipal.

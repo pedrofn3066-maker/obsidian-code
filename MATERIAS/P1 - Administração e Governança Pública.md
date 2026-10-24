@@ -23,7 +23,7 @@ Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova o
 - [ ] status [dom:: 4] [peso:: 2]
 ## - Evolução da administração pública no Brasil;
 ### 1. REFORMAS ADMINISTRATIVAS
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 - - **Disfunções:**
 -  - 💣💥Não caia na pegadinha clássica! **As disfunções não são características da burocracia, mas sim consequências indesejadas**.A Burocracia é o modelo constituído por Weber para garantir a **EFICIÊNCIA** nas organizações. Em resumo: burocracia é um **modelo positivo e que representou um grande avanço em relação ao patrimonialismo**
 - **Disfunções da burocracia** correspondem aos problemas que surgiram: apego exagerado às normas, excesso de papel, descaso pelo cidadão, etc
@@ -261,7 +261,7 @@ Algumas informações cobradas com frequências nas provas:
 ## - Governabilidade e governança: Intermediação de interesses (clientelismo, corporativismo e neocorporativismo); Princípios de governança pública. 
 
 ### 3. INTERMEDIAÇÃO DE INTERESSES
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **3.1. CLIENTELISMO**
 
@@ -310,11 +310,11 @@ Resposta correta: A **) estratégico**.
 
 
 ## - Governo Aberto
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Transparência e _Accountability;_ 
-- [x] status [dom:: 0] [peso:: 2] ✅ 2026-09-10
+- [x] status [dom:: 2] [peso:: 2] ✅ 2026-09-10
 ## - Lei de Acesso à Informação (Lei n° 12.527/2011);
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 _Art. 10. Qualquer interessado poderá apresentar pedido de acesso a informações aos órgãos e entidades referidos no art. 1º desta Lei, **por qualquer meio legítimo**, **devendo o pedido conter a identificação do requerente** e a **especificação da informação requerida**._
 - #acao/pesquisar 
@@ -330,7 +330,7 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 
 
 ## - Governo eletrônico;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 **<font color="#000000">Princípios da EFGD:</font>**
 **1. Governo Centrado no Cidadão e Inclusivo:** Foco em **oferecer serviços públicos simples, acessíveis e de qualidade** para todos, garantindo inclusão e atendimento às necessidades da população.
@@ -341,30 +341,30 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 **6. Governo Eficiente e Sustentável:** **Otimiza recursos e processos com tecnologia, reduz custos e impactos ambientais** e assegura serviços públicos modernos e duradouros.
 
 ## - Convergências e divergências na ADPU
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 # - Bloco B:
 
 ## - Políticas públicas no Estado brasileiro contemporâneo:
     
 ### - O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ### - Papel das instituições nas políticas públicas; Indicadores de políticas públicas;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ### - Avaliação de Políticas públicas;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ### - Governança de Políticas Públicas;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ### - Descentralização e democracia; Participação, atores sociais e controle social; Gestão local, cidadania e equidade social.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ### - Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas. 
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 # - Bloco C:
 ## - Mudanças institucionais e da administração gerencial: Conselhos, Organizações Sociais, OSCIPs, agência reguladora, agência executiva, consórcios públicos.
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Empreendedorismo Governamental;
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 ## - Gestão por resultado.
 
 
@@ -385,20 +385,20 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Planejamento estratégico e indicadores de desempenho
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Gestão de processos e de projetos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Gestão de riscos e controles internos
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Accountability, transparência e controle social
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Governo digital e inovação no setor público
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ### Ética e integridade pública
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 

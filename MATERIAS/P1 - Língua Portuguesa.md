@@ -51,7 +51,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
 ## Interpretação e compreensão de texto
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2]
 
 > [!tip]- Bizu do Guruja: como ler para interpretar
 > A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
@@ -76,7 +76,7 @@ Manutenção, não construção. Só questões. É também critério de desempat
 
 
 ## Coesão, coerência
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **a)**  Comprei um casaco de veludo em São Paulo cujo preço foi alto.
 
@@ -145,7 +145,7 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
 
 ## Tipologia e gênero textual
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 
 
@@ -178,7 +178,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
 ## Semântica; sentido próprio e figurado
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 > [!tip]- Bizu do Guruja: significado × sentido e o contexto
 > Semântica é o estudo do significado das palavras, isoladas ou em contexto. **Sentido** dá a noção do que a palavra quer dizer; **significado** traz a ideia de representação da palavra. Ex. do bizu: "Comprei um lindo cachorro" (sentido literal, o animal) × "Ele é chato pra cachorro" (sentido figurado). O contexto é o que decide.
@@ -223,12 +223,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 
 
 ## Morfologia e classes de palavras
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 
 
 ## Concordância nominal e verbal
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **a)**  o verbo “prevê” recebe ~~acento diferencial para marcar o plural~~, concordando com o sujeito.
 **Incorreta**. A forma verbal <mark style="background:#fff88f">"prevê" está na 3ª pessoa do singular</mark>, portanto o acento circunflexo não marca plural, mas sim a sílaba tônica em uma palavra oxítona terminada em -E. <mark class="prova" style="background:rgba(0,170,170,0.28)">O acento diferencial que indica plural ocorre com os verbos "ter", "vir" e respectivos derivados.</mark> Exemplos: eles vêm, eles têm, elas contêm, elas provêm etc.
@@ -246,7 +246,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Como resolver:** a nota diz que o acento diferencial que indica plural ocorre com "ter", "vir" e derivados (eles vêm, eles têm), então o singular "vem" fica sem acento. As regras de proparoxítona e oxítona não estão na nota; esta lupa não as cobre.
 
 ### Bastante — advérbio vs adjetivo
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 | <center>**  Bastante**<br>**advérbio**</center><br>                                                                                                                                                                                                                                            | **Bastante** <br><br>**adjetivo ou pronome indefinido**                                                                                                                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -254,7 +254,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 | **Dica 1:** substitua "bastante" por "muito" e observe se você precisará empregar o plural. Se sim, o "bastante" também deverá ser flexionado. <br><br>**Dica 2:** se o termo “bastante” puder ser substituído por “suficiente”, será adjetivo e deverá concordar com o termo a que se refere. |                                                                                                                                                                                                                                            |
 
 ## Regência e crase
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 ![[Pasted image 20260823122647.png]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
@@ -268,7 +268,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > **Como resolver:** pelo quadro 6 da nota, é proibida a crase antes de verbo no infinitivo, então o item I é falso. Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
 
 ### Forma nominal não perde transitividade
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 Infinitivo, gerúndio e particípio chamam-se **formas nominais** porque podem exercer papel de substantivo, adjetivo ou advérbio. <mark style="background:#fff88f">Isso não retira do verbo a natureza verbal nem a transitividade</mark> — ele continua exigindo complemento verbal, objeto direto ou indireto.
 
@@ -283,17 +283,17 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 ⚠️ **Pegadinha CEBRASPE:** sugerir que o verbo, por estar em forma nominal, deixaria de ter complementos verbais. A subordinação entre verbo e objeto permanece.
 
 ## Sintaxe
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 ![[Pasted image 20260907104824.png|809]]
 
 
 
 ## Colocação pronominal
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2]
 
 ## Pontuação
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 _"Os volumes consumidos são (...) devolvidos à natureza, mas muitas vezes [são] **tão** modificados **que** seu reúso depende de grandes esforços de recuperação."_  
 Inserimos entre colchetes a forma verbal "são", que foi omitida no original. Fizemos isso apenas para que você perceba que existe uma oração aí. Pois bem, a banca propõe esta redação, com a vírgula logo após "modificados":  
@@ -303,7 +303,7 @@ I) "Começava a cair uma aragenzinha leve, **tão** leve **que** apenas aten
 II) "A segunda é que varria com os olhos uma linha **tão** vasta de cousas**, que** mal poderia fixar-se em qualquer delas." (MACHADO DE ASSIS) [com vírgula separando a oração subordinada adverbial consecutiva "que mal poderia fixar-se em qualquer delas"]  
 Em resumo: a inserção da vírgula após "modificados" é absolutamente correta e coerente, ficando ao gosto do escritor fazê-lo ou não.
 ## Reescrita de frases e equivalência de sentido
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 3] [peso:: 2]
 
 ****Para transformar uma oração desenvolvida em reduzida, devemos:
 - passar o verbo flexionado para uma das formas nominais (infinitivo, gerúndio ou particípio);
