@@ -110,17 +110,24 @@ Captura em `inbox/guruja-meta-20261020-1648.md`: 25 atividades, 544 questões em
 
 A meta cobre pouco do que mais pesa: **não tem LTE gaúcha** (só o #25, ICMS na CF) e os blocos de Contabilidade parecem ser de Geral. Pelo painel, o buraco nº 1 (Contabilidade Avançada e Custos) e a LTE gaúcha continuam nos slots da grade, sem meta. Os números entre `#` são a ordem da lista do Guruja.
 
-| Dia | Atividades da meta nos slots da grade |
-| --- | --- |
-| Ter 20 | S2 #25 ICMS na CF (40) · S3 #2 CTBGA A (40) · se der: S4 #19 Civil (45), S5 #8 TI [BD] (55) |
-| Qua 21 | S3 #3 e #5 Direito Tributário A e B (80) · S4 #23 AFO e DF (40) · S5 #24 Reforma e #11 DTrib C (80) · S2 é LTE gaúcha, sem meta |
-| Qui 22 | S2 #4 e #9 CTBGA B e C (80) · S4 #16 Mat. Financeira (45) · S5 #7 Auditoria A (50) · S3 é LTE gaúcha, sem meta |
-| Sex 23 | S4 #1 Português (50) · S5 #17 TI [CD] (45) · S2 é LTE gaúcha |
-| Sáb 24 | S2 #21 Custos (40) · S4 #14 Auditoria B (50) · S5 Discursiva |
-| Dom 25 | Simulado FCC, como na grade (3 h) |
-| Seg 26 | S4 #13 Constitucional (40) · S5 #15 Administrativo e #22 Penal (90) |
+**Situação em 24/10** (print do Guruja): 17 de 25 feitas. Faltam 8 (#9, #19, #20, #21, #22, #23, #24, #25): 158 questões, 345 min de tempo ideal. A semana fecha em **26/10**; a Meta 2 entra em 27/10. Para caber, sábado S5 troca a Discursiva por Penal e Civil, e segunda S4 troca Constitucional/Administrativo (já fechados no Guruja, #13 e #15) por Estatística. Em cada slot, primeiro o caderno do Guruja, depois o que o cofre pede (peso VINTEUM e seus resultados).
 
-- [ ] **Não cabem** (~250 min): #6 e #12 (RL), #10 e #18 (Português) e #20 (Estatística). *Sugestão, decidir até 26/10:* fazer só o #1 de Português (a matéria é a nº 13 de 13 no ganho potencial, 85,8%) e adiar esses cinco para a Meta 2 ou "Adiar meta". 📅 2026-10-26
+| Dia | Slot | Meta Guruja (primeiro) | Cofre (depois) |
+| --- | --- | --- | --- |
+| Sáb 24 | S1 · 30 | — | Lote 1 da `/aula` de Controle (TCU, reincidente) + [[S1 - Revisão de ontem]] |
+| Sáb 24 | S2 · 90 Custos | #21 [caderno 93014](https://www.tecconcursos.com.br/s/Q6NtkT) · 20 q · 40 min | Ler Ponto de equilíbrio (peso 20,1%, heading vazio); Custos é o nº 1 no ganho potencial |
+| Sáb 24 | S3 · 90 LTE | #25 ICMS na CF [caderno 99529](https://www.tecconcursos.com.br/s/Q6grT4) · 20 q · 40 min · banca Geral | `/aula` ICMS RS (Lei 8.820 e RICMS): 61% em 21/10 |
+| Sáb 24 | S4 · 60 DFin/CASP | #23 AFO [caderno 91557](https://www.tecconcursos.com.br/s/Q6VDu0) · 25 q · 40 min | Revisar Estágios da despesa (0% em 01/10) |
+| Sáb 24 | S5 · 90 | #22 Penal [caderno 91644](https://www.tecconcursos.com.br/s/Q6Kv7s) · 18 q · 50 min + #19 Civil [caderno 92249](https://www.tecconcursos.com.br/s/Q6QGxL) · 25 q · 45 min | Discursiva vai para a semana seguinte |
+| Dom 25 | — | Simulado FCC (80 q), correção e fechamento, como na grade | — |
+| Seg 26 | S2 · 90 LTE gaúcha | — | Questões de ITCD e ICMS RS (o plano do dia já manda) |
+| Seg 26 | S3 · 90 Cont. Avançada | #9 CTBGA C (Passivo e PL) [caderno 91607](https://www.tecconcursos.com.br/s/Q6JwEH) · 18 q · 40 min | Provisões CPC 25 (passivo; conteúdo novo de 23/10) |
+| Seg 26 | S4 · 60 | #20 Estatística [caderno 90919](https://www.tecconcursos.com.br/s/Q6IIUI) · 15 q · 50 min | — |
+| Seg 26 | S5 · 90 D. Tributário | #24 Reforma (EC 132) [caderno 91663](https://www.tecconcursos.com.br/s/Q6KvC3) · 22 q · 40 min · banca Geral | Legislação Tributária do CTN (conteúdo novo de 23/10) |
+
+Desde 24/10 o [[Plano do dia]] lê esta agenda de [[Meta Guruja]] e mostra cada caderno no topo do slot; ao fechar uma atividade, acrescente o número em `feitas` lá. Se o sábado não couber, o que sobrar vai para o S1 de segunda ou toma a parte "cofre" de um slot, nunca o simulado de domingo. Cadernos de banca Geral (#24, #25) contam para a meta, mas não servem de amostra de estilo FCC.
+
+- [x] **Não cabem** (~250 min, decidido em 24/10): RL (#6, #12) e Português (#10, #18) foram feitos; Estatística (#20) entrou na segunda, S4. ✅ 2026-10-24
 - [x] Bizus de RL (#6 e #12) absorvidos em [[P1 - Raciocínio Lógico]] ✅ 2026-10-20. Falta a soma da PA, que veio como imagem: gerar o PDF do bizu #12 (favorito 📄).
 - [x] Bizus de Estatística (#20) e Matemática Financeira (#16) absorvidos em [[P1 - Estatística]] e [[P2 - Matemática Financeira]] ✅ 2026-10-20. Falta transcrever do PDF do bizu #20 as fórmulas em imagem (médias, Czuber, King).
 - [x] Bizus de Português (#1, #10, #18) absorvidos em [[P1 - Língua Portuguesa]] ✅ 2026-10-20. Os outros 18 bizus já têm cobertura de 80% ou mais no cofre (estimativa por palavras, otimista).

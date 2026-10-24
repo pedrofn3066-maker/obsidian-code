@@ -14,6 +14,9 @@ com o roteiro da reta final (ROTEIRO_RETA_FINAL) dando ×1,5 ao assunto da fase 
 A partir de RS_DESDE (19/10/2026), vale o foco SEFAZ-RS (FCC): ciclo, fases e a tabela "SEFAZ-RS" da
 Grade Semanal (Questoes/Slots (Grade Semanal).md). Modo normal, sem checklist de edital, até o edital sair.
 
+Meta do Guruja: SEFAZ RS/Meta Guruja.md (captura, janela, feitas, agenda) põe cada atividade pendente no topo
+do slot (bloco "Meta Guruja", com caderno e link do TEC); o roteiro do cofre usa o tempo que sobra.
+
 Cada item com heading mostra o chip 🃏 dos flashcards desse heading (Anki/ … - cards por heading.md, via
 Anki/Cards por heading - índice.md) e cada slot fecha com a seção Flashcards.
 
@@ -179,6 +182,16 @@ CONST_ADMIN_SANTOS = [("P1 - Direito Constitucional", None), ("P1 - Direito Admi
 CONTAB_GERAL_AUDITORIA_SANTOS = [("P1 - Contabilidade Geral", None), ("P1 - Auditoria", None)]
 CONTAB_FINPUB_SANTOS = [("P2 - CASP", None), ("P1 - Direito Financeiro", None)]
 
+# Tópicos da nota LTE da Bahia que são só do estado (lei e imposto baianos): a partir de RS_DESDE
+# saem do plano; a LTE gaúcha cobre os equivalentes. O resto da nota (Kandir, Simples, CONFAZ,
+# LC 105, LC 160, LC 192) é nacional e continua valendo para o RS.
+NOTA_LTE_BA = "P2 - Legislação Tributária Estadual (BA)"
+TOPICOS_SO_BAHIA = {
+    "icms — imposto sobre circulacao de mercadorias e servicos",
+    "itcmd — imposto sobre transmissao causa mortis e doacao",
+    "ipva — imposto sobre veiculos automotores",
+}
+
 # Rótulo da Grade Semanal (normalizado) -> notas [(arquivo sem .md, segmento)].
 GRADE_PARA_NOTAS = {
     "contabilidade avancada": [("P2 - Contabilidade Avançada e de Custos", None)],
@@ -192,8 +205,9 @@ GRADE_PARA_NOTAS = {
     "lte nacional": [("P2 - Legislação Tributária Estadual (BA)", None)],
     "lte gaucha (rs)": [("P2 - Legislação Tributária Estadual (RS)", None)],
     "lte (rs): itcd, ipva, pat": [("P2 - Legislação Tributária Estadual (RS)", None)],
-    "lte: questoes fcc": [("P2 - Legislação Tributária Estadual (BA)", None),
-                          ("P2 - Legislação Tributária Estadual (RS)", None)],
+    # (da nota da Bahia só passa o nacional: ver TOPICOS_SO_BAHIA)
+    "lte: questoes fcc": [("P2 - Legislação Tributária Estadual (RS)", None),
+                          ("P2 - Legislação Tributária Estadual (BA)", None)],
     "contabilidade avancada e custos": [("P2 - Contabilidade Avançada e de Custos", None)],
     "constitucional e administrativo": [("P1 - Direito Constitucional", None), ("P1 - Direito Administrativo", None)],
     "reforma tributaria": [("P2 - Reforma Tributária", None)],
@@ -220,6 +234,30 @@ GRADE_PARA_NOTAS = {
     "contabilidade geral e auditoria santos": CONTAB_GERAL_AUDITORIA_SANTOS,
     "contabilidade e financas publicas santos": CONTAB_FINPUB_SANTOS,
 }
+# Meta semanal do Guruja (desde 24/10/2026). SEFAZ RS/Meta Guruja.md diz qual captura vale, a janela,
+# as atividades feitas e a agenda; a captura (inbox/guruja-meta-*.md) dá caderno, link, questões e tempo.
+# Cada pendente vai para o topo do slot da agenda (ou, fora dela, do 1º slot da janela cuja matéria
+# bate com a disciplina) e o roteiro do cofre fica com o tempo que sobra.
+META_GURUJA = SEFAZ_RS / "Meta Guruja.md"
+DISCIPLINA_GURUJA = {
+    "portugues": ["P1 - Língua Portuguesa"],
+    "contabilidade geral e avancada": ["P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos"],
+    "contabilidade de custos": ["P2 - Contabilidade Avançada e de Custos"],
+    "direito tributario": ["P2 - Direito Tributário"],
+    "raciocinio logico": ["P1 - Raciocínio Lógico"],
+    "auditoria privada": ["P1 - Auditoria"],
+    "tecnologia da informacao": [s for s, _ in FLUENCIA + TI],
+    "direito constitucional": ["P1 - Direito Constitucional"],
+    "direito administrativo": ["P1 - Direito Administrativo"],
+    "matematica financeira": ["P2 - Matemática Financeira"],
+    "direito civil": ["P1 - Direito Civil"],
+    "estatistica": ["P1 - Estatística", "P2 - Estatística Aplicada"],
+    "direito penal": ["P1 - Penal"],
+    "afo e direito financeiro": ["P1 - Direito Financeiro", "P2 - Finanças Públicas"],
+    "reforma tributaria": ["P2 - Reforma Tributária"],
+    "legislacao tributaria estadual": ["P2 - Legislação Tributária Estadual (RS)", NOTA_LTE_BA],
+}
+
 # Rótulos que alternam por semana do ciclo: opção = (semana - 1) % len(opções).
 # Com duas opções isso dá ímpares -> primeira, pares -> segunda.
 RODIZIOS = {
@@ -1277,6 +1315,10 @@ def especial(rotulo):
 
 def analisar(pares, cadernos, hoje):
     unidades = montar_unidades(pares)
+    if hoje >= RS_DESDE:
+        # Foco RS: da nota da Bahia só entra o que é nacional (Kandir, Simples, CONFAZ, sigilo...).
+        unidades = [u for u in unidades
+                    if not (u.nota.stem == NOTA_LTE_BA and chave(u.topico) in TOPICOS_SO_BAHIA)]
     associar(unidades, pares, cadernos, hoje)
     for u in unidades:
         u.medir(hoje)
@@ -1472,8 +1514,141 @@ def ganho_do_slot(fech, pares):
     return " / ".join(textos), topo
 
 
+# ---------------------------------------------------------------------------
+# Meta Guruja
+# ---------------------------------------------------------------------------
+
+def ler_estado_guruja():
+    """Frontmatter e agenda de SEFAZ RS/Meta Guruja.md, ou None se a nota não existe."""
+    if not META_GURUJA.exists():
+        return None
+    texto = nfc(META_GURUJA.read_text(encoding="utf-8"))
+    m = re.match(r"---\n(.*?)\n---\n", texto, re.S)
+    if not m:
+        return None
+    fm = dict(re.findall(r"^(\w+):[ \t]*(.*)$", m.group(1), re.M))
+    try:
+        inicio, fim = date.fromisoformat(fm["inicio"].strip()), date.fromisoformat(fm["fim"].strip())
+    except (KeyError, ValueError):
+        return None
+    agenda = []
+    for l in texto[m.end():].split("\n"):
+        c = celulas(l)
+        if not c or len(c) < 3 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]):
+            continue
+        nums = [int(x) for x in re.findall(r"\d+", c[2])]
+        agenda.append((date.fromisoformat(c[0]), c[1].upper(), nums, c[3] if len(c) > 3 else ""))
+    return {"meta": fm.get("meta", "").strip() or "Meta", "captura": fm.get("captura", "").strip(),
+            "inicio": inicio, "fim": fim, "agenda": agenda,
+            "feitas": {int(x) for x in re.findall(r"\d+", fm.get("feitas", ""))}}
+
+
+def ler_captura_guruja(rel):
+    """Atividades da captura do favorito 🗓️ Guruja Meta: {nº: dict}."""
+    path = VAULT / rel
+    if not rel or not path.exists():
+        return {}
+    partes = re.split(r"^### \[Atividades (\d+)\] ", nfc(path.read_text(encoding="utf-8")), flags=re.M)
+    ativs = {}
+    for i in range(1, len(partes), 2):
+        n, b = int(partes[i]), partes[i + 1]
+        disc, _, titulo = b.split("\n", 1)[0].partition(" — ")
+        a = {"n": n, "disciplina": disc.strip(), "titulo": titulo.strip(), "caderno": None, "nome_caderno": "",
+             "banca": "", "q": None, "ideal": 40, "max": None, "link": None, "atividade": None, "assuntos": []}
+        c = re.search(r"caderno TEC #(\d+) — (.*?) · banca (\S+) · (\d+) questões · tempo ideal (\d+)min"
+                      r"(?: · máximo (\d+)min)?", b)
+        if c:
+            a.update(caderno=c.group(1), nome_caderno=c.group(2), banca=c.group(3), q=int(c.group(4)),
+                     ideal=int(c.group(5)), max=int(c.group(6)) if c.group(6) else None)
+        lk = re.search(r"\[Abrir caderno em nova aba\]\((\S+?)\)", b)
+        at = re.search(r"link da atividade: (\S+)", b)
+        a["link"], a["atividade"] = lk and lk.group(1), at and at.group(1)
+        sec = re.search(r"#### Assuntos abordados\n(.*?)(?=\n#### |\Z)", b, re.S)
+        if sec:
+            a["assuntos"] = [l.strip() for l in sec.group(1).split("\n") if l.strip()]
+        ativs[n] = a
+    return ativs
+
+
+def stems_do_slot(rotulo, d):
+    if especial(rotulo):
+        return set()
+    pares, _ = resolver(rotulo, (d - inicio_ciclo(d)).days // 7 + 1)
+    return {s for s, _ in pares or []}
+
+
+def meta_guruja(hoje):
+    """Distribui as pendentes da meta pelos slots de hoje até o fim da janela. Devolve
+    {"slots": {slot: [ativ]}, "trocas": {slot: texto}, "resumo": str, "sem_slot": [ativ]} ou None."""
+    est = ler_estado_guruja()
+    if not est or not (est["inicio"] <= hoje <= est["fim"]):
+        return None
+    ativs = ler_captura_guruja(est["captura"])
+    if not ativs:
+        return {"slots": {}, "trocas": {}, "sem_slot": [], "resumo":
+                f"{est['meta']}: captura não encontrada ({est['captura'] or 'campo captura vazio'}) em SEFAZ RS/Meta Guruja.md"}
+    pend = [a for n, a in sorted(ativs.items()) if n not in est["feitas"]]
+    lugar, uso, trocas = {}, {}, {}
+    for d, slot, nums, troca in est["agenda"]:
+        if d < hoje:
+            continue  # agenda vencida: a pendente volta para a distribuição automática
+        for n in nums:
+            if n in ativs and n not in est["feitas"] and n not in lugar:
+                lugar[n] = (d, slot)
+                uso[(d, slot)] = uso.get((d, slot), 0) + ativs[n]["ideal"]
+        if troca:
+            trocas[(d, slot)] = troca
+    sem_slot = []
+    for a in pend:
+        if a["n"] in lugar:
+            continue
+        alvo = set(DISCIPLINA_GURUJA.get(chave(a["disciplina"]), []))
+        d, achou = hoje, None
+        while d <= est["fim"] and not achou:
+            for slot, minutos, rotulo in ler_grade(d).get(DIAS[d.weekday()], []):
+                livre = (minutos or 0) - MIN_REGISTRO - uso.get((d, slot), 0)
+                if alvo & stems_do_slot(rotulo, d) and a["ideal"] <= livre:
+                    achou = (d, slot)
+                    break
+            d += timedelta(days=1)
+        if achou:
+            lugar[a["n"]] = achou
+            uso[achou] = uso.get(achou, 0) + a["ideal"]
+        else:
+            sem_slot.append(a)
+    slots = {}
+    for n, (d, slot) in sorted(lugar.items()):
+        if d == hoje:
+            slots.setdefault(slot, []).append(ativs[n])
+    falta_min = sum(a["ideal"] for a in pend)
+    resumo = (f"{est['meta']} do Guruja · {len(ativs) - len(pend)}/{len(ativs)} feitas · faltam {len(pend)} "
+              f"({falta_min} min de tempo ideal) até {data_txt(est['fim'])}")
+    return {"slots": slots, "trocas": {s: t for (d, s), t in trocas.items() if d == hoje},
+            "sem_slot": sem_slot, "resumo": resumo}
+
+
+GURUJA_COMO = ("Método do Guruja: marque todas as respostas e só então confira o caderno inteiro. "
+               "Leia o bizu da atividade antes. Erro vai pelo /tec-erros; o caderno entra no Diario pelo /importar-tec.")
+
+
+def titulo_guruja(a):
+    return f"#{a['n']} {a['disciplina']} — {a['titulo']}"
+
+
+def detalhe_guruja(a):
+    partes = [f"caderno TEC {a['caderno']}" if a["caderno"] else "sem caderno na captura"]
+    if a["q"]:
+        partes.append(f"{a['q']} q")
+    partes.append(f"{a['ideal']} min" + (f" (máx {a['max']})" if a["max"] else ""))
+    if a["banca"]:
+        partes.append(f"banca {a['banca']}" + (" (não é FCC: conta para a meta, não para o estilo)"
+                                               if chave(a["banca"]) != "fcc" else ""))
+    return " · ".join(partes)
+
+
 def plano(hoje):
     fech, fech_msg = carregar_fechamento(hoje)
+    guruja = meta_guruja(hoje)
     semana = (hoje - inicio_ciclo(hoje)).days // 7 + 1
     fase = "pré-ciclo" if semana < 1 else next(nome for lim, nome in fases(hoje) if semana <= lim)
     cadernos = ler_cadernos()
@@ -1485,7 +1660,11 @@ def plano(hoje):
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
              "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
-             "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower()}
+             "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None}
+        if guruja:
+            s["guruja"] = guruja["slots"].get(slot, [])
+            s["troca"] = guruja["trocas"].get(slot)
+        meta_min = sum(a["ideal"] for a in s["guruja"])
         tipo = especial(rotulo)
         if tipo == "correcao":
             for c in cadernos:
@@ -1516,6 +1695,8 @@ def plano(hoje):
                      f"{dica} Tópicos: " + "; ".join(its[:6]) + ("…" if len(its) > 6 else ""), [])
                     for m, its in sorted(por_materia.items(), key=lambda kv: -len(kv[1]))]
                 s["erros"] = []
+            if s["guruja"] and s["troca"]:
+                s["tarefas"], s["especial"] = [], None  # a meta toma o slot nesta semana
         if not tipo:
             blocos, rod_santos = blocos_santos(rotulo, semana, hoje)
             if blocos:
@@ -1566,11 +1747,11 @@ def plano(hoje):
                     itens = sorted(por_acao[acao], key=lambda x: -x[0])[:n]
                     s["secoes"].append((acao, [(u, razoes, dicas(acao, u, razoes, hoje))
                                                for _, u, razoes in itens]))
-                alocar(minutos, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
+                alocar(minutos - meta_min, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
                 flash = secao_flash(s["secoes"], unidades, hoje)
                 if flash:
                     s["secoes"].append(("flash", flash))
-                s["usado"], s["orcamento"] = alocar(minutos, s["secoes"])
+                s["usado"], s["orcamento"] = alocar(minutos - meta_min, s["secoes"])
         slots.append(s)
 
     s1 = ("S1 · ocupado pelo simulado" if dia == "domingo"
@@ -1579,7 +1760,7 @@ def plano(hoje):
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
-            "fechamento_ok": fech is not None}
+            "fechamento_ok": fech is not None, "guruja": guruja}
 
 
 # ---------------------------------------------------------------------------
@@ -1631,6 +1812,12 @@ def render_texto(p):
         rf = p["reta_final"]
         out.append(f"RETA FINAL ISS SANTOS — dia {rf['dia']} de 14 · faltam {rf['faltam']} dias para a prova · "
                    f"fase: {rf['desc']} (×{BOOST_FASE:g} no assunto da fase)")
+    g = p.get("guruja")
+    if g:
+        out.append(f"META GURUJA: {g['resumo']}")
+        if g["sem_slot"]:
+            out.append("  sem slot na janela (decida: adiar no Guruja ou trocar um slot na agenda de SEFAZ RS/Meta Guruja.md): "
+                       + "; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"]))
     if not p["tem_grade"]:
         out.append("\n(tabela da Grade Semanal não encontrada)")
     for s in p["slots"]:
@@ -1643,6 +1830,18 @@ def render_texto(p):
             out.append(f"  {s['ganho']}")
         for aviso in filter(None, [s["aviso"], s["especial"]]):
             out.append(f"  {aviso}")
+        if s["troca"]:
+            out.append(f"  nesta semana: {s['troca']}")
+        if s["guruja"]:
+            out.append("  Meta Guruja (primeiro)")
+            for a in s["guruja"]:
+                out.append(f"    [ ] {titulo_guruja(a)}")
+                out.append(f"        {detalhe_guruja(a)}")
+                if a["link"]:
+                    out.append(f"        caderno: {a['link']}")
+                if a["assuntos"]:
+                    out.append("        assuntos: " + "; ".join(a["assuntos"][:6]) + (" …" if len(a["assuntos"]) > 6 else ""))
+                out.append(f"        como: {GURUJA_COMO}")
         for cat, titulo, mi, como, onde in s["tarefas"]:
             out.append(f"    [ ] {ROTULO_CAT[cat]} · {titulo} ({mi} min)")
             out.append(f"        como: {como}")
@@ -1710,6 +1909,8 @@ li.item.ler { border-color: #3a7ebf; } li.item.questoes { border-color: #2f9e58;
 .dica { margin: 1rem 0; padding: .6rem .9rem; border-radius: .5rem; font-size: .88rem;
   background: rgba(74,125,187,.12); border: 1px solid rgba(74,125,187,.3); }
 .dica strong { display: block; margin-bottom: .2rem; }
+h3.guruja { color: #6aa84f; } li.item.guruja { border-left: 3px solid #6aa84f; padding-left: .6rem; }
+.dica.guruja { background: rgba(106,168,79,.12); border-color: rgba(106,168,79,.4); }
 h3.ler { color: #3a7ebf; } h3.questoes { color: #2f9e58; } h3.revisar { color: #c9822a; } h3.flash { color: #8e5ac8; }
 .dica.reta { background: rgba(201,130,42,.12); border-color: rgba(201,130,42,.4); }
 ul.itens { list-style: none; margin: 0; padding: 0; }
@@ -1798,8 +1999,16 @@ def render_html(p):
                  f'O assunto da fase sobe ×{BOOST_FASE:g} dentro de cada slot; a grade continua mandando na matéria.</div>')
     if not p["tem_grade"]:
         h.append('<div class="aviso">Tabela da Grade Semanal não encontrada.</div>')
+    g = p.get("guruja")
+    if g:
+        extra = ""
+        if g["sem_slot"]:
+            extra = ('<br><span class="aviso">Sem slot na janela (adie no Guruja ou troque um slot na agenda): '
+                     + escape("; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"])) + "</span>")
+        h.append(f'<div class="dica guruja"><strong>Meta Guruja</strong>{escape(g["resumo"])} · '
+                 f'<a href="{abrir("SEFAZ RS/Meta Guruja")}">atualizar feitas e agenda</a>{extra}</div>')
 
-    tem_itens = any(s["secoes"] or s["tarefas"] for s in p["slots"])
+    tem_itens = any(s["secoes"] or s["tarefas"] or s["guruja"] for s in p["slots"])
     if tem_itens:
         s1 = f"obsidian://shell-commands/?vault={quote(VAULT.name)}&execute=s1ontem01"
         h.append(
@@ -1830,6 +2039,24 @@ def render_html(p):
             h.append(f'<div class="aviso">{escape(s["aviso"])}</div>')
         if s["especial"]:
             h.append(f"<p>{escape(s['especial'])}</p>")
+        if s["troca"]:
+            h.append(f'<div class="rodizio">nesta semana: {escape(s["troca"])}</div>')
+        if s["guruja"]:
+            h.append('<h3 class="guruja">Meta Guruja (primeiro)</h3><ul class="itens">')
+            for a in s["guruja"]:
+                chips = "".join(f'<a class="chip" href="{escape(hr)}">{escape(r)}</a>'
+                                for r, hr in (("Abrir caderno no TEC", a["link"]),
+                                              ("Atividade e bizu no Guruja", a["atividade"])) if hr)
+                assuntos = ("; ".join(a["assuntos"][:6]) + (" …" if len(a["assuntos"]) > 6 else "")) if a["assuntos"] else ""
+                h.append(
+                    f'<li class="item guruja" data-k="{escape(s["slot"] + ":guruja:" + str(a["n"]))}">'
+                    f'<label class="chk"><input type="checkbox"><span class="tempo">{a["ideal"]} min</span></label>'
+                    f'<div class="corpo"><span class="topico">{escape(titulo_guruja(a))}</span>'
+                    f'<span class="meta">{escape(detalhe_guruja(a))}</span>'
+                    + (f'<span class="razao">assuntos: {escape(assuntos)}</span>' if assuntos else "")
+                    + f'<span class="onde">{chips}</span>'
+                    f'<span class="como">{escape(GURUJA_COMO)}</span></div></li>')
+            h.append("</ul>")
         if s["tarefas"]:
             h.append('<ul class="itens">')
             acum, orc = 0, s["min"] - MIN_REGISTRO

@@ -37,6 +37,16 @@ python3 "$HOME/Documents/nexus/PY/plano-dia.py" --diag Penal
 
 Nada é armazenado: cada execução lê o estado atual das notas, do Diario e da grade — **com uma exceção, o [[Fechamento da semana]]** (abaixo).
 
+## Meta do Guruja (desde 24/10/2026)
+
+O plano junta a meta semanal do Guruja ao roteiro do cofre, para fechar as duas na mesma semana. O estado fica em [[Meta Guruja]] (`SEFAZ RS/`): qual captura vale, a janela (`inicio`/`fim`), os números já feitos (`feitas`, as bolinhas verdes) e a agenda.
+
+- **Topo do plano:** quantas atividades foram feitas, quantas faltam e quantos minutos de tempo ideal restam até o fim da janela. Atividade sem slot na janela aparece em vermelho: adie no Guruja ou troque um slot na agenda.
+- **Em cada slot:** bloco **Meta Guruja (primeiro)** com o caderno do TEC (número, link, questões, tempo ideal e máximo, banca), os assuntos e o link da atividade no Guruja (bizu). O roteiro do cofre vem depois, no tempo que sobra (o tempo da meta sai do orçamento do slot).
+- **Onde cada atividade cai:** pela agenda da nota; sem agenda, no primeiro slot de hoje até o fim da janela cuja matéria bate com a disciplina e onde o tempo ideal cabe (`DISCIPLINA_GURUJA` no script). Agenda de dia que já passou não vale: a pendente volta para essa distribuição.
+- **Troca:** a coluna Troca da agenda tira o roteiro próprio do slot especial (ex.: Discursiva) naquele dia.
+- **Meta nova:** capture com o favorito 🗓️ Guruja Meta, salve em `inbox/` e, em [[Meta Guruja]], troque `captura`, `meta`, `inicio` e `fim`, zere `feitas` e limpe a agenda. Caderno de banca Geral conta para a meta, não como amostra do estilo FCC.
+
 ## Fechamento de domingo
 
 **[▶ Gerar o fechamento da semana](obsidian://shell-commands/?vault=nexus&execute=fechasemana01)** — ou `Cmd+P` → *Execute: Fechamento da semana*. Mostra uma notificação com a prioridade e os rodízios; se não for domingo, ela avisa.
