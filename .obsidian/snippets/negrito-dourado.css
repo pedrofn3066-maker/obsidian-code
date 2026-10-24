@@ -1,0 +1,26 @@
+/* Negrito dourado, o mesmo do topazio.css (usado nas matérias de LTM de Santos).
+   Sobrescreve o negrito azul (sky) do AnuPpuccin sem ligar o resto do topazio. */
+:root,
+.theme-light {
+  --nd-gold: #b8860b;
+  --nd-gold-glow: rgba(184, 134, 11, 0.25);
+}
+
+.theme-dark {
+  --nd-gold: #f0c14f;
+  --nd-gold-glow: rgba(240, 193, 79, 0.35);
+}
+
+body .markdown-rendered strong,
+body .markdown-rendered b,
+body .cm-strong,
+body .cm-s-obsidian .cm-strong,
+body .markdown-rendered strong em,
+body .markdown-rendered em strong,
+body .cm-strong.cm-em {
+  color: var(--nd-gold) !important;
+}
+
+body .markdown-rendered strong {
+  text-shadow: 0 0 6px var(--nd-gold-glow);
+}

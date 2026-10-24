@@ -14,11 +14,12 @@
     "copilot-conforto",
     "copilot-conforto-creme",
     "copilot-conforto-noturno",
-    "copilot-conforto-verde",
     "custom-background",
     "floating-status-bar",
     "painel",
-    "radialStatusButAwesome"
+    "radialStatusButAwesome",
+    "copilot-conforto-verde",
+    "negrito-dourado"
   ],
   "showViewHeader": true
 }
