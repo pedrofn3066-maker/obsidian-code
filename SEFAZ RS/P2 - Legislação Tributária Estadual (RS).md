@@ -5055,7 +5055,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 - <mark>Fato gerador</mark> (art. 2º, p. 1): a transmissão "causa mortis" e a doação, a qualquer título, de (I) propriedade ou domínio útil de bens imóveis e direitos a eles relativos; (II) bens móveis, títulos, créditos, ações, quotas e valores, de qualquer natureza, e direitos a eles relativos (Lei 14.741/15).
 - <mark>Doação</mark> é qualquer ato em que o doador, por liberalidade, transmite bens, vantagens ou direitos ao donatário que os aceita, expressa, tácita ou presumidamente, inclusive com encargos (§ 1º). Também é doação a transmissão a pessoa **sem capacidade financeira**, inclusive o incapaz (§ 5º, Lei 14.136/12). Ocorrem <mark>tantos fatos geradores quantos forem os herdeiros ou legatários</mark> (§ 2º) ou os donatários (§ 3º). Não se aplica aos direitos reais de garantia (§ 4º).
 - <mark>Devido ao RS</mark> (art. 3º, p. 1-2) quando: (I) os imóveis estiverem no território; (II) os bens móveis, títulos, ações etc. forem transmitidos em inventário ou arrolamento processado no Estado; (III) o herdeiro ou legatário for domiciliado no RS, na transmissão de bens móveis etc.; (IV) a doação tiver doador domiciliado no RS; (V) o doador não tiver residência ou domicílio no País e o donatário for domiciliado no RS. Aplica-se também à transmissão de direitos (parágrafo único). ⚠️ As alíneas "a" e "b" do inciso III (inventário processado no exterior; "de cujus" residente ou domiciliado no exterior) foram **declaradas inconstitucionais na ADI 6.825** (D.J.U. 29/03/22): constam do texto, mas não valem.
-- <mark>Momento do fato gerador</mark> (art. 4º, p. 2): <mark>causa mortis</mark>: abertura da sucessão legítima ou testamentária, mesmo na sucessão provisória e na instituição de fideicomisso e usufruto (a); morte do fiduciário, na substituição de fideicomisso (b); nos demais casos, a data do fato jurídico (c). <mark>Doação</mark>: instituição do usufruto convencional (a); fato ou ato que consolida a propriedade, como a extinção de usufruto, uso, habitação e servidões (b); partilha de bem por antecipação da legítima (c); morte de usufrutuário em usufruto simultâneo com direito de acrescer (d); transmissão da nua-propriedade (e); formalização do ato ou negócio nos demais casos (f).
+- <mark>Momento do fato gerador</mark> (art. 4º, p. 2): <mark>causa mortis</mark>: abertura da sucessão legítima ou testamentária, mesmo na sucessão provisória e na instituição de fideicomisso e usufruto (a); <mark style="background:rgba(255,0,0,0.25)">morte do fiduciário</mark>, na substituição de fideicomisso (b); nos demais casos, a data do fato jurídico (c). <mark>Doação</mark>: instituição do usufruto convencional (a); fato ou ato que consolida a propriedade, como a extinção de usufruto, uso, habitação e servidões (b); <mark style="background:rgba(255,0,0,0.25)">partilha de bem por antecipação da legítima</mark> (c); morte de usufrutuário em usufruto simultâneo com direito de acrescer (d); transmissão da nua-propriedade (e); <mark style="background:rgba(255,0,0,0.25)">formalização do ato ou negócio</mark> nos demais casos (f).
 
 > [!quote]- Texto literal: Arts. 1º a 4º (Lei 8.821/89, pp. 1–2)
 > Art. 1º - Fica instituído, nos termos desta Lei, o Imposto sobre a Transmissão "Causa Mortis" e Doação de Quaisquer Bens ou Direitos (ITCD).
@@ -5100,7 +5100,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > a) na data da abertura da sucessão legítima ou testamentária, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto;
 >
-> b) na data da morte do fiduciário, na substituição de fideicomisso;
+> b) na data da <mark style="background:rgba(255,0,0,0.25)">morte do fiduciário</mark>, na substituição de fideicomisso;
 >
 > c) na data da ocorrência do fato jurídico, nos casos não previstos nas alíneas "a" e "b"; (Acrescentado Lei 12.741/07)
 >
@@ -5110,13 +5110,13 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > b) na data em que ocorrer o fato ou ato jurídico determinante da consolidação da propriedade, tal como nas hipóteses de extinção dos direitos de usufruto, de uso, de habitação e de servidões; (Redação Lei 12.741/07)
 >
-> c) na data da partilha de bem por antecipação da legítima;
+> c) na data da <mark style="background:rgba(255,0,0,0.25)">partilha de bem por antecipação da legítima</mark>;
 >
 > d) na data da morte de um dos usufrutuários, no caso de usufruto simultâneo em que tenha sido estipulado o direito de acrescer ao usufrutuário sobrevivente; (Acrescentado Lei 12.741/07)
 >
 > e) na data da transmissão da nua-propriedade; (Redação Lei 13.337/09)
 >
-> f) na data da formalização do ato ou negócio jurídico, nos casos não previstos nas alíneas "a" a "e". (Acrescentado Lei 13.337/09)
+> f) na data da <mark style="background:rgba(255,0,0,0.25)">formalização do ato ou negócio jurídico</mark>, nos casos não previstos nas alíneas "a" a "e". (Acrescentado Lei 13.337/09)
 
 **Regulamento (Decreto 33.156/89), arts. 1º a 3º (p. 1-2)**
 

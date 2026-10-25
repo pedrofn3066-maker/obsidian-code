@@ -8,6 +8,59 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/10
+
+> [!question]- 24/10/2026 · Legislação Tributária Estadual (RS) · ITCD: antecipação de legítima na doação (Lei 8.821, art. 4º, II, "c")
+> **Pergunta:** erro da `/aula`: marquei Errado em "na antecipação de legítima, o fato gerador é a data da partilha".
+>
+> **Explicação do Tutor:**
+> Na ==doação== o momento do fato gerador depende do caso. Na ==antecipação de legítima== o pai reparte em vida o que os filhos herdariam, e o imposto nasce na <span class="g-cond">data da partilha</span>. Era cópia fiel da lei: desconfiar de item literal custou o ponto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Caso (doação) | Data do fato gerador |
+> > | --- | --- |
+> > | Usufruto convencional | instituição |
+> > | Extinção de usufruto/uso/habitação/servidões | consolidação da propriedade |
+> > | Antecipação de legítima | partilha do bem |
+> > | Nua-propriedade | transmissão |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/10]]
+
+> [!question]- 24/10/2026 · Legislação Tributária Estadual (RS) · ITCD: fato residual da doação (Lei 8.821, art. 4º, II, "f")
+> **Pergunta:** erro da `/aula`: marquei "registro do ato no cartório" para os casos não previstos na doação.
+>
+> **Explicação do Tutor:**
+> Na ==doação==, o que a lei não listou vale na <span class="g-cond">formalização do ato ou negócio jurídico</span>, não no registro. A lista tem uma data por caso: usufruto convencional na **instituição**, nua-propriedade na **transmissão**, antecipação de legítima na **partilha**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Caso | Data |
+> > | --- | --- |
+> > | Nua-propriedade | transmissão |
+> > | Antecipação de legítima | partilha |
+> > | Demais casos | formalização do ato ou negócio |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/10]]
+
+> [!question]- 24/10/2026 · Legislação Tributária Estadual (RS) · ITCD: morte do fiduciário é causa mortis (Lei 8.821, art. 4º, I, "b")
+> **Pergunta:** erro da `/aula`: marquei Certo em "na doação, o fato gerador é a morte do fiduciário".
+>
+> **Explicação do Tutor:**
+> A ==morte do fiduciário== (herança com fideicomisso) é momento da transmissão <span class="g-cond">causa mortis</span>. Na doação a lista é outra. Antes de aceitar uma data, pergunte: **doação ou herança?**
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Pertence a |
+> > | --- | --- |
+> > | Abertura da sucessão; morte do fiduciário | causa mortis |
+> > | Usufruto convencional; antecipação de legítima; nua-propriedade | doação |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`)
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/10]]
+
 ### 21/10
 
 > [!question]- 21/10/2026 · Legislação Tributária Estadual (RS) · Interdependência de empresas (Lei 8.820, art. 2º, III)

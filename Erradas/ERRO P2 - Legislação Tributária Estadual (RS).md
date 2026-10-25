@@ -12,6 +12,7 @@ tags:
 
 ## 🎯 Mapeamento de Pontos Cegos
 - **Interdependência de empresas (Lei 8.820, art. 2º, III):** na primeira `/aula` (21/10) troquei "cônjuges ou filhos **menores**" por "filhos maiores". O detalhe fino das listas é onde escorrego, não a estrutura.
+- **Momentos do fato gerador do ITCD (24/10):** troco o inciso (doação × causa mortis) e o fato residual ("formalização" por "registro"); também marquei Errado em item literal. Antes de responder, pergunte a qual tributo (doação ou causa mortis) pertence a data.
 
 ---
 
@@ -22,6 +23,97 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 24/10
+
+> [!calendar]- 📅 24/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 24/10 · Legislação Tributária Estadual (RS) · Treino de ITCD: incidência (estilo drill, item ilustrativo, sem lastro de prova) — antecipação de legítima
+> > (Certo ou errado) Na doação por antecipação de legítima, o fato gerador do ITCD ocorre na data da partilha do bem.
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > Quando o doador já reparte o patrimônio em vida, adiantando o que os herdeiros receberiam, o imposto nasce no **dia da partilha** feita em vida. Não espera a morte nem outra formalidade.
+> > > Na doação, o momento muda conforme o caso (usufruto, extinção do usufruto, nua-propriedade); a antecipação de legítima é um desses casos e tem data própria: a <span class="g-cond">partilha</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doação: caso | Quando ocorre o fato gerador |
+> > > | --- | --- |
+> > > | Usufruto convencional | instituição do usufruto |
+> > > | Extinção de usufruto, uso, habitação, servidões | fato que consolida a propriedade |
+> > > | Antecipação de legítima | <span class="g-cond">partilha do bem</span> |
+> > > | Nua-propriedade | transmissão da nua-propriedade |
+> > > | Demais casos | formalização do ato ou negócio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiar de item literal: era cópia fiel da lei e foi marcado Errado. Quem não lembra que a antecipação de legítima está na **doação** (e não só na causa mortis) tende a negar.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 4º, II, "c" (p. 2)
+> > > II - na transmissão por doação: [...] c) na data da partilha de bem por antecipação da legítima;
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`, `:5113`)
+> > > **Fonte:** nota linha 5058 e 5113; Lei 8.821, art. 4º, II, "c" (`.vault-meta/pdf-md/LEIN8821DE27DEJANEIRODE1989doc.md`, art. 4º)
+>
+> > [!question]- 24/10 · Legislação Tributária Estadual (RS) · Treino de ITCD: incidência (estilo FCC, item ilustrativo, sem lastro de prova) — momentos do fato gerador na doação
+> > (Assinale a correta) Sobre o momento do fato gerador do ITCD na doação:
+> > A) Na instituição do usufruto convencional, ocorre somente quando o usufruto se extingue.
+> > B) Na partilha de bem por antecipação da legítima, ocorre na data da morte do doador.
+> > <mark style="background:rgba(0,200,0,0.25)">C) Na transmissão da nua-propriedade, ocorre na data dessa transmissão.</mark>
+> > D) Na morte de um dos usufrutuários, em usufruto simultâneo com direito de acrescer, ocorre só quando morre o último.
+> > <mark style="background:rgba(255,0,0,0.25)">E) Nos casos não previstos expressamente, ocorre na data do registro do ato no cartório.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na doação, cada situação tem a sua data: a nua-propriedade vale no dia em que é transmitida, e o que a lei não listou vale no dia em que o ato ou negócio é **formalizado**. Cartório e registro não entram na regra.
+> > > **(E)** troca "<span class="g-cond">formalização do ato ou negócio jurídico</span>" por "registro". **(A)** o usufruto convencional conta na **instituição**, não na extinção. **(B)** a antecipação de legítima conta na **partilha**. **(D)** no usufruto simultâneo com acrescer, conta na morte de **um dos** usufrutuários.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doação: caso | Data |
+> > > | --- | --- |
+> > > | Usufruto convencional | instituição |
+> > > | Antecipação de legítima | partilha |
+> > > | Usufruto simultâneo com acrescer | morte de um dos usufrutuários |
+> > > | Nua-propriedade | transmissão |
+> > > | Demais casos | <span class="g-cond">formalização do ato ou negócio</span> |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca o fato residual ("formalização") por um evento parecido e mais comum no dia a dia (registro). Nenhum trecho da lei fala em cartório.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 4º, II, "e" e "f" (p. 2)
+> > > e) na data da transmissão da nua-propriedade; f) na data da formalização do ato ou negócio jurídico, nos casos não previstos nas alíneas "a" a "e".
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`, `:5117-5119`)
+> > > **Fonte:** nota linha 5058, 5117–5119; Lei 8.821, art. 4º, II, "e" e "f" (`.vault-meta/pdf-md/LEIN8821DE27DEJANEIRODE1989doc.md`, art. 4º)
+>
+> > [!question]- 24/10 · Legislação Tributária Estadual (RS) · Treino de ITCD: incidência (estilo drill, item ilustrativo, sem lastro de prova) — morte do fiduciário
+> > (Certo ou errado) Na doação, o fato gerador ocorre na data da morte do fiduciário, na substituição de fideicomisso.
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > A morte do fiduciário é um momento da transmissão **"causa mortis"** (herança por fideicomisso), não da doação. A doação tem a sua própria lista: usufruto, consolidação da propriedade, antecipação de legítima, nua-propriedade e formalização.
+> > > O valor foi trocado de lugar: <span class="g-cond">morte do fiduciário</span> mora no inciso da causa mortis.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Pertence a |
+> > > | --- | --- |
+> > > | Abertura da sucessão | causa mortis |
+> > > | Morte do fiduciário | causa mortis |
+> > > | Instituição de usufruto convencional | doação |
+> > > | Partilha por antecipação de legítima | doação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pega um momento literal da lei e o coloca no tributo ao lado (causa mortis × doação). A frase é verdadeira, mas está no inciso errado.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 4º, I, "b" (p. 2)
+> > > I - na transmissão "causa mortis": [...] b) na data da morte do fiduciário, na substituição de fideicomisso;
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`, `:5103`)
+> > > **Fonte:** nota linha 5058 e 5103; Lei 8.821, art. 4º, I, "b" (`.vault-meta/pdf-md/LEIN8821DE27DEJANEIRODE1989doc.md`, art. 4º)
 
 ### 21/10
 

@@ -29,6 +29,9 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** Contrato oneroso × contrato a executar: o a executar só entra se oneroso, e o impairment vem antes da provisão (lote 11 da `/aula`, estilo FCC)
 >   * **Ação:** Salvo em Claude - P2 - CASP (1 análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD, incidência: fato gerador na antecipação de legítima (lote 14 da `/aula`, drill); fato residual da doação e morte do fiduciário como causa mortis (lote 15)
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (3 análises enxutas, com quadro).
 
 > [!calendar]- 📅 21/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

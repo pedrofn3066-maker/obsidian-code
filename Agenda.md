@@ -233,3 +233,14 @@ Um heading por matéria em que treinei questões. Cada um traz **o que fazer na 
 
 > [!info]- Desempenho (24/10, /aula)
 > **8 de 9** (89%) em 3 lotes, estilo FCC. Os três reincidentes do caderno de 25/09 (só a provisão é reconhecida, ativo contingente provável só divulga, melhor estimativa) saíram certos, mas ainda não dominados (1 acerto cada). O único erro foi de **alcance**: cortar a ressalva "a menos que sejam onerosos" e achar que o contrato a executar entra na norma; é o mesmo padrão dos "exceto" e "salvo". Funcionou: seguir a ordem das três perguntas da árvore (obrigação presente, saída provável, estimativa confiável). A R1 só vale a partir de 1º/1/2027: confira a tabela de vigência do CASP antes de usar o texto de 2016.
+
+## Legislação Tributária Estadual do RS (ITCD: Lei 8.821/89 e Decreto 33.156/89, incidência)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (24/10, Lei arts. 2º a 4º: doação, devido ao RS e momento do fato gerador) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#24/10]] (3 entradas)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **25/10**: momentos do fato gerador na doação (antecipação de legítima na **partilha**, nua-propriedade na **transmissão**, casos residuais na **formalização**) e a morte do fiduciário como **causa mortis**, com a pergunta "doação ou herança?" antes de aceitar a data. Em **26/10** voltam os 3 conceitos acertados (doação sem capacidade financeira, abertura da sucessão, doador domiciliado no RS). Ainda sem treino válido: um fato gerador por herdeiro ou por donatário e direitos reais de garantia fora da incidência (só no lote descartado), usufruto simultâneo e extinção do usufruto, e o Decreto 33.156 em si. Depois, passar para "ITCD: imunidade, não incidência e isenção".
+
+> [!info]- Desempenho (24/10, /aula)
+> **3 de 6** (50%) em 2 lotes, estilo FCC e drill (um lote inicial foi descartado por eu ter vazado o gabarito). Padrão dos 3 erros: **lista de momentos do fato gerador** (trocou "formalização" por "registro" e pôs a morte do fiduciário na doação) e **desconfiança de item literal** (Errado em cópia fiel). Funcionou: conceito de doação e o domicílio do doador. Nenhum conceito dominado ainda. Grifos vermelhos na nota (linhas 5058, 5103 e 5119).
+
