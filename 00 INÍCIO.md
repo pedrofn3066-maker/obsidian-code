@@ -7,7 +7,7 @@ atualizado: 2026-10-26
 
 Foco: **SEFAZ-RS (FCC)**, edital pendente. Sentar, abrir esta nota e seguir a ordem. Nada além do que está aqui precisa ser aberto durante o estudo.
 
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a> <a class="botao" href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">📈 Progresso: leitura e tempo</a></div>
 
 ## Hoje
 
@@ -76,7 +76,6 @@ if (!dia) {
 > | O que já fiz hoje | [[Hoje]] |
 > | Concurso: o que se sabe e o plano | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] |
 > | Anotações rápidas | [[Capturas]] · [[Duvidas]] |
-> | Progresso do cofre, em gráfico (só no domingo) | [Progresso do Nexus](https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA) · para atualizar, peça "atualiza o painel" |
 
 > [!note]- Consultar (não é para estudar agora)
 > Abrir só para **procurar uma coisa específica**, nunca para "dar uma olhada".

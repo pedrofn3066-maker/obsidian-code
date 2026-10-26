@@ -25,6 +25,7 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `TEC - Árvore de assuntos.md` | `Questoes/` | 2.933 linhas geradas por `PY/tec-arvore.py`; só o Plano do dia a lê |
 | `SEFAZ RS/` | `SEFAZ RS/` | Protocolo Neurocientífico, Mapa Visual, `Referências/` (régua FCC de SP, leis do RS de 2018) e `TaskNotes/` vazia |
 | `Agenda - ISS Santos (encerrado).md` | `Agenda.md` | As 4 seções de Santos (prova encerrada em 18/10) |
+| `Slots - histórico (Santos e Bahia).md` | `Painel/Slots (Grade Semanal).md` | Grade do pivô Santos e as análises de setembro da Bahia; o Slots ficou só com o SEFAZ-RS |
 
 ## Pastas técnicas escondidas da barra lateral
 
