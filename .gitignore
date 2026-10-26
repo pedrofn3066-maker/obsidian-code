@@ -17,5 +17,5 @@ copilot/copilot-conversations/
 # sessões do Claudian (mudam a cada conversa)
 .claudian/sessions/
 
-# arquivo: conversas do Copilot (mudam a cada mensagem)
-Z ARQUIVO/copilot/copilot-conversations/
+# detalhes: conversas do Copilot (mudam a cada mensagem)
+Detalhes/copilot/copilot-conversations/

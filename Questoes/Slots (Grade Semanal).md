@@ -168,7 +168,7 @@ Leitura: CASP, RLM e Estatística são as disciplinas com pior domínio medido �
 
 ## Reconciliação com o Ciclo VINTEUM, 2026-09-07
 
-`Questoes/Ciclos de estudo (VINTEUM).md` tinha sua própria grade semanal ("Cronograma personalizado — Fase Avançada"), calculada a partir do Ganho Potencial em 2026-09-05, com estrutura de dia diferente desta aqui — ex.: segunda-feira lá incluía Direito Administrativo e Legislação Tributária Estadual, que não apareciam na Grade Semanal desta nota. Duas grades vivas para a mesma semana, sem se comunicar.
+`Detalhes/Ciclos de estudo (VINTEUM).md` tinha sua própria grade semanal ("Cronograma personalizado — Fase Avançada"), calculada a partir do Ganho Potencial em 2026-09-05, com estrutura de dia diferente desta aqui — ex.: segunda-feira lá incluía Direito Administrativo e Legislação Tributária Estadual, que não apareciam na Grade Semanal desta nota. Duas grades vivas para a mesma semana, sem se comunicar.
 
 Resolvi mantendo esta nota (que alimenta o `slot` real do `Diario` e a planilha) como única fonte, e usando a lógica de priorização por Ganho Potencial do Ciclo VINTEUM pra corrigir esta grade em vez de manter as duas. Ganho Potencial recalculado agora (nenhum caderno novo desde 04/09, os números batem com os de 05/09):
 

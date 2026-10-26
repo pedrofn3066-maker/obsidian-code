@@ -1,0 +1,27 @@
+---
+tipo: arquivo
+criado: 2026-10-26
+---
+
+# Detalhes
+
+Tudo o que **não é do estudo diário**. Nada foi apagado: só saiu do caminho para não gerar ruído. Para devolver algo, mova de volta (`git mv`) e me avise se um script apontar para o caminho antigo.
+
+Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específica**.
+
+| Aqui | Veio de | Motivo |
+| --- | --- | --- |
+| `Anki/` | raiz | Flashcards desativados desde 07/10. Sem a pasta na raiz, o Plano do dia não mostra os chips 🃏 (`CARDS_DIR` em `PY/plano-dia.py`) |
+| `Antigravity/` | raiz | Documentação do outro agente; o `CLAUDE.md` aponta para cá |
+| `TAGs/` | raiz | Lista de tags antiga; nenhum script depende dela |
+| `WIKI.md` | raiz | Esquema da wiki gerada (`wiki/`) |
+| `Ciclos de estudo (VINTEUM).md` | `Questoes/` | Última edição em 09/09; só a grade linkava |
+| `copilot/` | raiz | Plugin Copilot desativado desde 11/10 |
+| `README.md` | raiz | 2 linhas |
+| `Questoes/_template-caderno.md`, `_exemplo-caderno.md` | `Questoes/` | O modelo vivo é `TEMPLATE/Questões - Caderno.md` |
+| `Questoes/Treino/` | `Questoes/Treino/` | Nota vazia, HTML antigo e uma aula solta; `PY/tec-caderno-html.py` recria a pasta se precisar |
+| `Questoes/Paineis/` | `Questoes/Paineis/` | Evolucao, Mes por bloco, Semana por materia, Topicos pendentes: nenhuma nota ou script os usava |
+
+## Pastas técnicas escondidas da barra lateral
+
+`PY`, `TEMPLATE`, `MATERIAL`, `wiki` e `Z IMG` continuam no lugar, porque scripts, skills e plugins usam esses caminhos. Elas só ficam escondidas pelo snippet `foco-estudo` (Configurações → Aparência → Snippets de CSS). Para vê-las de novo, desligue esse snippet. Busca, links e scripts não são afetados.

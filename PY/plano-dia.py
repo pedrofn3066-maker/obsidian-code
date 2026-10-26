@@ -801,6 +801,8 @@ def boost_fase(u, fase):
     return BOOST_FASE if any(chave(p) in alvo for p in fase[2]) else 1.0
 
 
+# Anki/ foi para Detalhes/Anki em 26/10/2026 (flashcards desativados): sem a pasta aqui o plano não mostra chips 🃏.
+# Para reativar os chips, aponte para VAULT / "Detalhes" / "Anki".
 CARDS_DIR = VAULT / "Anki"
 INDICE_CARDS = CARDS_DIR / "Cards por heading - índice.md"
 _cards = None

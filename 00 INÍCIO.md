@@ -52,4 +52,4 @@ Foco: **SEFAZ-RS (FCC)**, edital pendente.
 > - Provas antigas: [[Leitura de provas anteriores]] · Cobertura: [[Cobertura VINTEUM]] · [[Diagnóstico de erro]] · [[Agenda de releitura]]
 > - Aulas já feitas: [[Questoes/Aula/Aula|Aula]] · [[Claude - Controle de Estudos Diários]]
 > - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
-> - Arquivo morto: [[Z ARQUIVO/Z ARQUIVO|Z ARQUIVO]]
+> - Tudo o que não é do estudo diário: [[Detalhes/Detalhes|Detalhes]] (nada foi apagado)
