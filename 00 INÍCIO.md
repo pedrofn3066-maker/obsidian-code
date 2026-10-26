@@ -5,55 +5,50 @@ atualizado: 2026-10-26
 
 # 00 INÍCIO
 
-Só o que entra no estudo do dia a dia. Foco atual: **SEFAZ-RS (FCC)**, edital pendente. O resto do cofre continua nas pastas de sempre; o que saiu de uso está em `Z ARQUIVO/`.
+Foco: **SEFAZ-RS (FCC)**, edital pendente.
 
-<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+> [!tip] Regra do dia
+> Faço **só o slot em curso**. Todas as matérias do cofre têm dia e horário na grade abaixo: nada está esquecido, só não é hoje. Peço ao Claude **"plano de hoje"** e vou um passo de cada vez.
 
-## 1. Começar o dia
+<div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
+
+## Agora
 
 | Passo | Nota |
 | --- | --- |
-| O que estudar em cada slot | [[Plano do dia]] · grade em [[Slots (Grade Semanal)]] |
-| Revisar o que errei ontem | [[S1 - Revisão de ontem]] |
-| Ver o que já fiz hoje | [[Hoje]] |
+| 1. Revisar o que errei ontem (30 min) | [[S1 - Revisão de ontem]] |
+| 2. Fazer os slots do dia, um por vez | [[Plano do dia]] |
+| 3. Ao fim de cada slot, registrar os erros | pelo `/tec-erros` e `/importar-tec` no fechamento |
+| 4. Fechar o dia | [[Dia]] (conferir se todos os cadernos entraram) |
+
+> [!abstract]- Onde cada matéria cai na semana (grade SEFAZ-RS)
+> Fonte: [[Slots (Grade Semanal)]]. Cada dia tem no máximo 4 matérias.
+>
+> | Dia | S2 · 90 min | S3 · 90 min | S4 · 60 min | S5 · 90 min |
+> | --- | --- | --- | --- | --- |
+> | Segunda | LTE gaúcha (RS) | Contabilidade Avançada | Constitucional e Administrativo | Direito Tributário |
+> | Terça | LTE nacional | Contabilidade Avançada e Custos | Rodízio: Empresarial, Civil, Penal | Fluência de Dados |
+> | Quarta | LTE gaúcha (RS) | Direito Tributário | Economia e Finanças Públicas | Reforma Tributária |
+> | Quinta | Contabilidade Avançada | LTE (RS): ITCD, IPVA, PAT | Mat. Financeira, Estatística, RLM | Auditoria fiscal (EFD/NF-e) |
+> | Sexta | LTE gaúcha (RS) | Direito Tributário | Português, Inglês e Administração | Fluência de Dados e TI |
+> | Sábado | Contabilidade de Custos | LTE: questões FCC | Direito Financeiro e CASP | Discursiva |
+> | Domingo | Simulado FCC | Simulado FCC | Correção com caderno de erros (2 h) | Fechamento da semana (1 h) |
+
+## Depois, quando o plano mandar
+
+| O quê | Nota |
+| --- | --- |
 | Meta do Guruja | [[Meta Guruja]] |
+| Fila do que revisar | [[Fila de revisão]] · [[Fila de reforço]] |
+| Onde está o ponto | [[Ganho potencial]] |
+| Concurso: o que se sabe e o plano | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] |
+| Anotações rápidas | [[Capturas]] · [[Duvidas]] |
 
-## 2. Estudar
-
-| O quê | Nota |
-| --- | --- |
-| Concurso em foco | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] · [[Protocolo Neurocientífico de Estudo e Revisão]] |
-| Matérias (uma nota por matéria) | [[MATERIAS]] |
-| Aula interativa (`/aula`) | [[Questoes/Aula/Aula\|Aula]] (logs por dia) |
-| Aulas do tutor salvas | [[Claude - Controle de Estudos Diários]] |
-
-## 3. Corrigir e reforçar
-
-| O quê | Nota |
-| --- | --- |
-| Cadernos de erros por matéria | [[Erradas]] |
-| Fila do que revisar | [[Fila de revisão]] · [[Fila de reforço]] · [[Agenda de releitura]] |
-| Onde o ponto está | [[Ganho potencial]] · [[Diagnóstico de erro]] · [[Cobertura VINTEUM]] |
-
-## 4. Fechar
-
-| O quê | Nota |
-| --- | --- |
-| Conferir cadernos do dia | [[Dia]] (consolidado dos últimos 14 dias) |
-| Balanço da semana | [[Fechamento da semana]] |
-| Registro de questões e cadernos | [[Questoes/LEIA-ME\|Questoes/LEIA-ME]] |
-
-## 5. Entrada e provas
-
-| O quê | Nota |
-| --- | --- |
-| Anotações rápidas (esvazia no `/triar-inbox`) | [[Capturas]] |
-| Dúvidas respondidas | [[Duvidas]] |
-| Provas antigas: como a banca cobra | [[Leitura de provas anteriores]] |
-| PDFs a absorver | pasta `inbox/` |
-
-## Fora do dia a dia
-
-- **Arquivo morto:** [[Z ARQUIVO/Z ARQUIVO|Z ARQUIVO]] (o que saiu de uso e de onde veio).
-- **Biblioteca:** `MATERIAL/` (PDFs de lei e aula), `wiki/concepts` (súmulas), `Z IMG/` (imagens das notas).
-- **Sistema:** `PY/` (scripts), `TEMPLATE/`, `Agenda.md`, `CLAUDE.md`.
+> [!note]- Consultar (não é para estudar agora)
+> Abrir só para **procurar uma coisa específica**, nunca para "dar uma olhada".
+>
+> - Matérias: [[MATERIAS]] · Cadernos de erros: [[Erradas]]
+> - Provas antigas: [[Leitura de provas anteriores]] · Cobertura: [[Cobertura VINTEUM]] · [[Diagnóstico de erro]] · [[Agenda de releitura]]
+> - Aulas já feitas: [[Questoes/Aula/Aula|Aula]] · [[Claude - Controle de Estudos Diários]]
+> - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
+> - Arquivo morto: [[Z ARQUIVO/Z ARQUIVO|Z ARQUIVO]]
