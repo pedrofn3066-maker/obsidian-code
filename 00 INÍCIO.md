@@ -41,6 +41,7 @@ Foco: **SEFAZ-RS (FCC)**, edital pendente.
 | Meta do Guruja | [[Meta Guruja]] |
 | Fila do que revisar | [[Fila de revisão]] · [[Fila de reforço]] |
 | Onde está o ponto | [[Ganho potencial]] |
+| Progresso do cofre, em gráfico (só no domingo, com o Fechamento da semana) | [Progresso do Nexus](https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA) · para atualizar, peça "atualiza o painel" ao Claude |
 | Concurso: o que se sabe e o plano | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] |
 | Anotações rápidas | [[Capturas]] · [[Duvidas]] |
 
