@@ -33,3 +33,19 @@ a.tag[href="#s/dominado"] { background: var(--gu-ok); color: #fff; border-radius
 .botoes-painel a.botao:hover { background: #1d4ed8; }
 .botoes-painel a.botao:active { transform: translateY(1px); }
 .botoes-painel a.botao::after { display: none !important; } /* sem o ícone de link externo */
+
+/* Índice de pasta — grade de 3 colunas de botões (MATERIAS/MATERIAS.md, Erradas/Erradas.md).
+   Mesmo visual dos botões dos painéis; os botões são gerados por dataviewjs lendo a pasta. */
+.indice-botoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0.6em 0 1.4em; }
+.indice-botoes a.botao {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 10px 14px; border-radius: 8px;
+  background: #2563eb; color: #fff !important; font-weight: 600; font-size: 0.92em;
+  text-decoration: none !important; background-image: none; line-height: 1.3;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.15); transition: background 0.15s, transform 0.05s;
+}
+.indice-botoes a.botao:hover { background: #1d4ed8; }
+.indice-botoes a.botao:active { transform: translateY(1px); }
+.indice-botoes a.botao::after { display: none !important; }
+@media (max-width: 700px) { .indice-botoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .indice-botoes { grid-template-columns: minmax(0, 1fr); } }
