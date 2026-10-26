@@ -76,4 +76,4 @@ Depois do log, rode `python3 PY/aula-diario.py` (só o dia de hoje; `--dry` most
 
 `Registrei N itens (x certos, y errados) em Questoes/Aula/…` · `y entrada(s) em <caderno>` · `Diario: <nota>(s) (aula) atualizada(s)` · `painel de véspera atualizado` (ou "sem painel").
 
-Desde 16/10/2026 a `/aula` alimenta o `Diario` (pedido do Pedro), então os itens contam para Plano do dia, Ganho potencial e Fila de reforço. As notas `(aula)` ficam distinguíveis por `origem: aula`; `Questoes/Paineis/` ainda não lê `Questoes/Aula/` diretamente.
+Desde 16/10/2026 a `/aula` alimenta o `Diario` (pedido do Pedro), então os itens contam para Plano do dia, Ganho potencial e Fila de reforço. As notas `(aula)` ficam distinguíveis por `origem: aula`; `Painel/` ainda não lê `Questoes/Aula/` diretamente.

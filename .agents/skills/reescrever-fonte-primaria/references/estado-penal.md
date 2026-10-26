@@ -1,6 +1,6 @@
 # Estado da reescrita da Penal (atualizado em 26/10/2026)
 
-Quem começou: Claude Code, em uma sessão longa com o Pedro. Quem continua: o Gemini (Antigravity), pela mesma skill. As edições do Claude em `MATERIAS/P1 - Penal.md`, nas provas e nesta skill são legítimas e atuais: não reverta (ver `Antigravity/Prompt-Coexistencia-Claude.md`). Leia a versão do disco antes de editar. Os números de linha abaixo mudam a cada gravação; ache o heading pelo texto com `python3 PY/achar-heading.py`.
+Quem começou: Claude Code, em uma sessão longa com o Pedro. Quem continua: o Gemini (Antigravity), pela mesma skill. As edições do Claude em `MATERIAS/P1 - Penal.md`, nas provas e nesta skill são legítimas e atuais: não reverta (ver `Detalhes/Antigravity/Prompt-Coexistencia-Claude.md`). Leia a versão do disco antes de editar. Os números de linha abaixo mudam a cada gravação; ache o heading pelo texto com `python3 PY/achar-heading.py`.
 
 ## Como retomar
 
