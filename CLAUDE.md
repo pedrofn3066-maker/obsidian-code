@@ -12,8 +12,12 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 
 ## Mapa de pastas
 
+Ponto de entrada do estudo: `00 INÍCIO.md` (só o que o Pedro usa no dia a dia). O que saiu de uso fica em `Z ARQUIVO/`, com o caminho de origem preservado (índice em `Z ARQUIVO/Z ARQUIVO.md`). **Pasta ou nota nova de rascunho, teste ou plugin morto vai para `Z ARQUIVO/`**, não para a raiz. Nada lá é lido por script ou skill.
+
 | Pasta | O que tem |
 | --- | --- |
+| `00 INÍCIO.md` | Painel inicial com os links do dia a dia (plano, revisão, erros, provas, entrada). |
+| `Z ARQUIVO/` | Arquivo morto (desde 26/10/2026): `copilot/`, `README.md`, modelos antigos de caderno, `Questoes/Treino/` e painéis sem uso. |
 | `MATERIAS/` | Uma nota por matéria (`P1 -` / `P2 -`) e os `MOC -`. O frontmatter traz `bloco`, `peso`, `pontos`, `prioridade`, e há uma tabela VINTEUM (peso × domínio). Notas chegam a 1400+ linhas: **não leia inteira**, use `python3 PY/indice-materia.py "MATERIAS/<nota>.md"` para ver a árvore de headings com a linha exata. |
 | `Erradas/` | `ERRO <MATÉRIA>.md`: caderno de erros por matéria. Entradas ficam em `## 💭 Dúvidas respondidas`, agrupadas por dia em blocos recolhíveis (`[!calendar]-`), dia mais novo no topo. Depois de gravar qualquer entrada, rode `python3 PY/erros-dias.py "<nota>"` (vale também para os `ERRO *` de `LTM ISS SANTOS/`). |
 | `Questoes/Diario/` | Uma nota por caderno do TEC (`AAAA-MM-DD Slot Matéria`) e, desde 16/10/2026, uma por matéria/dia da `/aula` (`AAAA-MM-DD Matéria (aula)`, `origem: aula`). Dados no frontmatter. Ver `Questoes/LEIA-ME.md`. |
@@ -30,7 +34,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 
 ## Skills
 
-O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skills` é um **link** para `../.agents/skills`, então os dois caminhos funcionam e aparecem as mesmas skills. `.claude/commands/` não é mais usada (os comandos viraram skills). Todas são **pastas reais** em `.agents/skills/` (`aula`, `tutor`, `tirar-duvida`, `treino`, `json-canvas`, `obsidian-*`, `openartifacts-publish`, `copilot-*`, `tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`), que é a **fonte única**; o Pedro usa só o Claudian. `copilot/skills/` é cópia antiga do plugin Copilot (desativado): não edite lá. Não use links para `copilot/skills`: o plugin Copilot os apagava ao abrir o Obsidian.
+O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skills` é um **link** para `../.agents/skills`, então os dois caminhos funcionam e aparecem as mesmas skills. `.claude/commands/` não é mais usada (os comandos viraram skills). Todas são **pastas reais** em `.agents/skills/` (`aula`, `tutor`, `tirar-duvida`, `treino`, `json-canvas`, `obsidian-*`, `openartifacts-publish`, `copilot-*`, `tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`), que é a **fonte única**; o Pedro usa só o Claudian. `Z ARQUIVO/copilot/skills/` é cópia antiga do plugin Copilot (desativado): não edite lá. Não use links para `copilot/skills`: o plugin Copilot os apagava ao abrir o Obsidian.
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
@@ -73,4 +77,4 @@ O Pedro utiliza concorrentemente o **Claude Code** (via terminal ou Claudian) e 
 
 - **PDF de prova escaneado** (FCC) não tem texto. Renderize as páginas, rode OCR com Apple Vision (`swift`, `VNRecognizeTextRequest`, pt-BR) e **leia a imagem** para tabelas, gráficos e frações, porque o OCR embaralha esses trechos. Guarde o OCR bruto em `.vault-meta/provas/`.
 - `PY/agendar_revisoes.py` (tags `#revisar/Nd`) é um mecanismo à parte e pouco usado. Não tente unificá-lo com o Plano do dia.
-- `.copilot/` e `copilot/copilot-conversations/` são gitignorados e mudam a cada mensagem.
+- `.copilot/` e `Z ARQUIVO/copilot/copilot-conversations/` são gitignorados e mudam a cada mensagem.
