@@ -16,6 +16,11 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 26/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Decadência e prescrição: só a prescrição se interrompe e marco da decadência sem pagamento antecipado (lote 1 da `/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (2 análises enxutas, com quadro).
+
 > [!calendar]- 📅 24/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Inelegibilidade reflexa (§ 7º): grau e território; SV 18 e divórcio no curso do mandato (lotes 1 e 2 da `/aula`, estilo FCC); ressalva da reeleição; Tema 624 (lote 4)

@@ -112,6 +112,59 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 26/10 · Direito Tributário · Treino de decadência e prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — só a prescrição se interrompe; a decadência não
+> > Sobre decadência e prescrição no crédito tributário, é correto afirmar:
+> > A) Ambas se interrompem pelo despacho do juiz que ordena a citação em execução fiscal.
+> > <mark style="background:rgba(0,200,0,0.25)">B) Apenas a prescrição se interrompe; a decadência corre sem interrupção.</mark>
+> > <mark style="background:rgba(255,0,0,0.25)">C) Apenas a decadência se interrompe, pela notificação de medida preparatória indispensável ao lançamento.</mark>
+> > D) Nenhuma das duas se interrompe, porque ambas contam do fato gerador.
+> > E) A decadência extingue o direito de cobrar em juízo, e a prescrição, o de constituir o crédito.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > Só a <mark style="background:#fff88f">prescrição</mark> se interrompe (citação, protesto, ato que constitua em mora, reconhecimento do débito). A decadência corre sem interrupção. A C confunde a <span class="g-cond">notificação de medida preparatória</span>, que só antecipa o início da contagem da decadência, com uma causa de interrupção.
+> >
+> > > [!warning] Pegadinha
+> > > A banca pega uma figura que mexe na contagem da decadência (a medida preparatória) e a veste de "interrupção". Antecipar o início não é interromper. Reincidência: em 14/10 você errou o mesmo conceito, marcando que o protesto interrompe a decadência.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 173, parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento. Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva. § 1º A prescrição se interrompe: I – pelo despacho do juiz que ordenar a citação em execução fiscal; (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1899-1904 e 1931-1943; PDF L5172COMPILADO (texto extraído, linhas 1575-1603), arts. 173 e 174. O PDF traz o art. 174 com redação da LC 236/2026, que a nota não registra. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+>
+> > [!question]- 26/10 · Direito Tributário · Treino de decadência e prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — sem pagamento antecipado, decadência conta do 1º dia do exercício seguinte, não do fato gerador
+> > Quando não houve pagamento antecipado do tributo, o prazo decadencial de 5 anos para a Fazenda lançar é contado:
+> > A) da data em que o sujeito passivo foi notificado do lançamento.
+> > <mark style="background:rgba(255,0,0,0.25)">B) da data do fato gerador.</mark>
+> > C) da data da constituição definitiva do crédito.
+> > D) do último dia do exercício em que o lançamento poderia ter sido efetuado.
+> > <mark style="background:rgba(0,200,0,0.25)">E) do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] Resposta
+> > > Sem pagamento antecipado, a decadência conta do <span class="g-prazo">1º dia do exercício seguinte</span> àquele em que o lançamento podia ser feito, e não do fato gerador. Exemplo ilustrativo (sem lastro): fato em 10/03/2020 começa a contar em 01/01/2021 e acaba em <span class="g-num">31/12/2025</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Marco da decadência |
+> > > | --- | --- |
+> > > | Pagamento antecipado, sem dolo, fraude ou simulação | fato gerador (art. 150, §4º) |
+> > > | Sem pagamento, ou com dolo, fraude ou simulação | 1º dia do exercício seguinte (art. 173, I) |
+> >
+> > > [!warning] Pegadinha
+> > > Reincidência: é o mesmo erro de 14/10, quando você contou do fato gerador. O fato gerador é o marco de outra regra, a do lançamento por homologação com pagamento antecipado. Pergunta de teste: houve pagamento antecipado? Sim, conta do fato gerador. Não, conta do exercício seguinte.
+> >
+> > > [!quote]- Texto literal
+> > > Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado; II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]. Fonte: nota P2 Direito Tributário:1899-1903, 1918 e 1931-1932; PDF L5172COMPILADO (texto extraído, linhas 1575-1577), art. 173, I. A ligação com "sem pagamento antecipado" vem da nota (linha 1918); o texto do art. 173 não menciona pagamento. Item do /aula, inventado: o lastro é o dispositivo, não a questão.
+
 ### 22/10
 
 > [!calendar]- 📅 22/10/2026 (4 dúvidas · clique para expandir)
