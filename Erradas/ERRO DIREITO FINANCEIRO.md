@@ -18,6 +18,9 @@ tags:
 - Classificação por Natureza da Receita — 2 erros no caderno C04 AFO (01/10/2026): confundi dois eixos de classificação. Em #1803832 marquei "resultado financeiro do contribuinte" (imposto de renda, só uma espécie) quando a origem comum do tributo é o patrimônio particular; em #1109268 o enunciado fixava "categorias econômicas" e marquei "derivadas", que classifica pela origem. Regra: origem (originária × derivada) é um eixo; categoria econômica (corrente × de capital) é outro. Ver [[P1 - Direito Financeiro#Classificação por Natureza da Receita]].
 - Classificação da Despesa Orçamentária — 2 erros no caderno C04 AFO (01/10/2026): marquei "programa" para a ação com operações limitadas no tempo, que é o projeto (#2841918), e "investimento" para aquisição de imóveis, que na Lei 4.320 é inversão financeira (#2926854). A classificação programática (programa, atividade, projeto, operação especial) não está no cofre; a econômica está em [[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]].
 - AFO / LRF — caderno C05 AFO Ninja ISS/Santos (11/10/2026), 7 erros, todos IBAM, e **três são reincidência** de pontos cegos acima: classificação da despesa orçamentária (#2841992, operação especial; marquei atividade), despesas com pessoal e os 95% do art. 22 (#1735976; marquei o art. 19, § 1º, I) e PPA × LDO × LOA (#3692336; marquei PPA onde era o projeto da LOA). O padrão comum é **o conteúdo certo no instrumento ou relatório errado**: dívida consolidada é do RGF, não do RREO (#2840130); reserva de contingência é do PLOA, com forma e montante na LDO; demonstrativo regionalizado acompanha o PLOA (art. 165, § 6º), não o PPA; transferência *voluntária*, não *compensatória* (#2926816). Os outros dois: liquidação, em que escolhi a **base** (§ 2º do art. 63) no lugar do que ela **apura** (§ 1º) (#3692299), e art. 167, I, da CF (#3160736). Pelo VINTEUM, LRF Bloco VII (16,0%) e Bloco VIII (13,5%) estão com domínio 0, os dois maiores pesos da matéria. Sobre a banca: o IBAM copia dispositivo da LRF e troca **uma palavra** (voluntária/compensatória, não computadas/computadas, 50%/95%); compare palavra a palavra antes de marcar.
+- **Princípios orçamentários — 3/7 erros do caderno C01 AFO Ninja FCC (26/10/2026):** ponto cego de **conteúdo** e de padrão: nas três questões (#758256 universalidade, #758736 discriminação, #618210 princípios trocados) marquei a alternativa que atribuía a um princípio a **regra de outro** (não afetação dentro da universalidade; exceção inventada na discriminação; vinculação receita→despesa chamada de discriminação). Fixar uma frase por princípio: universalidade = tudo na LOA; exclusividade = nada estranho (salvo créditos suplementares e operações de crédito, art. 165, § 8º); não afetação = não vincular **impostos** (iFOD); discriminação = sem dotações globais (exceções: reserva de contingência e programas especiais de trabalho). A **discriminação não está no cofre** (sugestão: `/triar-inbox`).
+- **Fundos e créditos adicionais — 2/7 erros do mesmo caderno (26/10/2026), os dois com o conteúdo no cofre:** fundo especial não dispensa crédito orçamentário e o saldo positivo fica no fundo (#3986853, art. 72 e 73 da Lei 4.320); superávit financeiro disponível desconta os créditos adicionais transferidos, i.e., a reabertura (#734648, art. 43, § 2º). Em ambos o cofre já trazia o erro e a fórmula; o que faltou foi aplicar.
+- **Normas gerais e CF (2/7, 26/10/2026):** distinção Ciência das Finanças (especulativa, pré-jurídica, não normativa) × Direito Financeiro (normativo) (#684163, fora do cofre) e art. 165, § 9º, II (lei complementar para gestão financeira e patrimonial) + RREO publicado pelo **Executivo** (#358790). Mesmo padrão de antes: conteúdo certo atribuído ao órgão ou instrumento errado.
 - 
 
 ---
@@ -91,6 +94,212 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Consultor Legislativo CL-DF, 2018, #684163) — Ciência das Finanças × Direito Financeiro
+> > No âmbito da doutrina relativa à gestão pública nacional, a Ciência das Finanças e o Direito Financeiro possuem o mesmo objeto, ou seja, a atividade financeira do Estado, havendo consenso doutrinário, no sentido de que a Ciência das Finanças
+> > - A) impõe normas de condutas, independentemente das regras do Direito, porque seus princípios não se sucumbem ante a existência de normas cogentes de comportamento, previstas na lei ou na Constituição.
+> > - B) tem por objeto a atividade financeira do Estado, abrangendo somente o estudo das receitas e das despesas, não se importando com o orçamento e com o crédito público, que são matérias exclusivas do Direito Financeiro.
+> > - C) <mark style="background:#affad1">é matéria pré-legislativa, porque é uma disciplina cujo objeto é a atividade financeira do Estado despida de regras cogentes, imperativas do Direito, não impondo obrigações ao contribuinte.</mark>
+> > - D) <mark style="background:rgba(163, 67, 31, 0.2)">é o conjunto das normas sobre todas as instituições financeiras, ou seja, receitas, despesas, orçamento, crédito e processo fiscal e é um sub-ramo do Direito Fiscal, que apresenta maior desenvolvimento doutrinário.</mark>
+> > - E) é um ramo do Direito Financeiro que tem por objeto o estudo da elaboração, aplicação e execução das normas jurídicas, sem se preocupar com o estudo de seus aspectos políticos, sociais, extrajurídicos ou extrafiscais.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: a Ciência das Finanças é <mark style="background:#fff88f">especulativa e pré-jurídica</mark>, <span class="g-cond">não normativa</span>: estuda a atividade financeira do Estado e fornece dados ao político, e só depois a decisão do legislador os transforma em normas de Direito Financeiro
+> > > O Direito Financeiro é que é <span class="g-comp">normativo</span> (conjunto de normas sobre receitas, despesas, orçamento, crédito); a Ciência das Finanças é o <span class="g-cond">estudo teórico</span> que o antecede.
+> > >
+> > > **(A)** inverte: ela <span class="g-cond">não</span> impõe condutas. **(B)** inventa uma divisão em que orçamento e crédito seriam só do Direito Financeiro; o objeto dela abrange tudo isso. **(D)** é a definição do **Direito Financeiro** (conjunto de normas), e ainda o chama de "sub-ramo do Direito Fiscal", ordem trocada. **(E)** descreve o oposto: a Ciência das Finanças se preocupa justamente com aspectos políticos, sociais, econômicos e extrajurídicos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve o **Direito Financeiro** e atribui à **Ciência das Finanças** (D e E), ou nega que ela seja pré-jurídica (A). Mesmo objeto (atividade financeira do Estado), abordagens diferentes: um **estuda e informa**, o outro **normatiza**.
+> >
+> > > [!tip] 💡 Macete
+> > > Ciência das Finanças = **informa** (antes da lei) · Direito Financeiro = **manda** (a lei).
+> >
+> > > [!quote]- 📜 Doutrina citada no comentário do TEC
+> > > Harada: "É fora de dúvida que se trata de uma ciência especulativa, não normativa. [...] É uma ciência informativa, pertencente ao ramo da Ciência Política, destinada a auxiliar o agente político na tomada de decisões" (Direito Financeiro e Tributário, 25ª ed., 2016, p. 56). Petter: "É uma ciência especulativa e pré-jurídica, portanto, não normativa" (Direito Financeiro, 2010, p. 30). Doutrina, não lei: serve de lastro só para esta questão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não está no cofre: [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] só define a atividade financeira (obter recursos, crédito, gestão do orçamento, gastos), sem distinguir Ciência das Finanças × Direito Financeiro. Sugestão: `/triar-inbox` com esta distinção.
+> > > **Fonte:** comentário do TEC (Harada; Petter; Regis Fernandes de Oliveira) · cofre `MATERIAS/P1 - Direito Financeiro.md:60` (só a atividade financeira)
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista Judiciário TRF 3ª Região, 2016, #358790) — Orçamento na CF: lei complementar de gestão financeira (art. 165, § 9º, II)
+> > A Constituição Federal de 1988, no que é pertinente ao orçamento público, estabelece que
+> > - A) o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais devem ser elaborados mediante lei de iniciativa dos Poderes Executivo e Legislativo.
+> > - B) <mark style="background:rgba(163, 67, 31, 0.2)">o relatório resumido da execução orçamentária será publicado pelo respectivo Poder trinta dias após o encerramento do bimestre.</mark>
+> > - C) <mark style="background:#affad1">normas de gestão financeira e patrimonial da Administração direta e indireta devem ser feitas mediante lei complementar.</mark>
+> > - D) emendas ao projeto de lei do orçamento anual devem ser apreciadas pela Câmara dos Deputados, cabendo ao Senado sua homologação.
+> > - E) emendas ao projeto de lei do orçamento anual que indiquem recursos provenientes de anulação de despesa que incida sobre o serviço da dívida podem ser aprovadas desde que compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: <span class="g-comp">lei complementar</span> <mark style="background:#fff88f">estabelece normas de gestão financeira e patrimonial da administração direta e indireta</mark>, mais as condições para instituição e funcionamento de fundos — **art. 165, § 9º, II, CF**
+> > > A B erra em dois pontos: quem publica o RREO é o <span class="g-comp">Poder Executivo</span> (art. 165, § 3º, CF), e o prazo é "até" <span class="g-prazo">30 dias</span> após o bimestre, não "o respectivo Poder... trinta dias após".
+> > >
+> > > **(A)** PPA, LDO e LOA são de iniciativa <span class="g-comp">exclusiva do Executivo</span> (art. 165, *caput*). **(D)** emenda é apresentada na Comissão mista e apreciada no <span class="g-comp">Plenário das duas Casas</span> do Congresso, não só na Câmara com "homologação" do Senado (art. 166, § 2º). **(E)** emenda não pode usar recursos de anulação de despesa com <span class="g-cond">serviço da dívida</span> (nem pessoal, nem transferências tributárias constitucionais): art. 166, § 3º, II, "b".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alt. | O que a CF diz | Dispositivo |
+> > > | --- | --- | --- |
+> > > | A | PPA, LDO, LOA: iniciativa do Executivo | art. 165, caput |
+> > > | B | RREO: o Executivo publica, até 30 dias após cada bimestre | art. 165, § 3º |
+> > > | **C** | **LC: normas de gestão financeira e patrimonial; fundos** | **art. 165, § 9º, II** |
+> > > | D | emendas: Comissão mista, Plenário das duas Casas | art. 166, § 2º |
+> > > | E | emendas: sem anulação de pessoal, serviço da dívida, transferências | art. 166, § 3º, II |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item B mistura duas coisas: o **RREO da CF** (§ 3º, só o Executivo) com a **LRF, art. 52**, que o estende a todos os Poderes e ao MP no conteúdo. Quando o enunciado diz "a CF estabelece", vale o § 3º: **Executivo**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > RREO (§ 3º): [[P1 - Direito Constitucional#Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)]] (nota linha 3397, "publicado pelo Executivo até 30 dias após o encerramento de cada bimestre") e, na LRF, art. 52 em `P1 - Direito Financeiro.md:1599`. Iniciativa do Executivo: `P1 - Direito Financeiro.md:460`. Emendas e anulação de despesa: [[P1 - Direito Financeiro#- Emendas]] (linha 405, art. 166, § 3º, II, já estava grifado). **Art. 165, § 9º, II (gestão financeira e patrimonial por LC) não está no cofre**: [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]] cobre os arts. 163, 164, 168 e 169, não o § 9º.
+> > > **Fonte:** comentário do TEC (art. 165, §§ 3º e 9º; art. 166, §§ 2º e 3º) · cofre nos arquivos e linhas acima
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista de Gestão Pref. Recife, 2019, #758256) — Princípio da universalidade
+> > Um dos princípios orçamentários consagrados pela ordem constitucional é o da universalidade, que, entre outros aspectos, determina
+> > - A) a impossibilidade de instituição de dotações sem finalidade predeterminada, vedada alocação de percentual da receita corrente líquida para cobertura de passivos contingentes.
+> > - B) <mark style="background:rgba(163, 67, 31, 0.2)">a vedação de instituição de fundos especiais de despesa, com inviabilidade de destinação de quaisquer tributos para destinação específica.</mark>
+> > - C) <mark style="background:#affad1">que todas as despesas e receitas devem integrar a lei orçamentária anual, o que não impede, contudo, a abertura de créditos adicionais mediante autorização legal específica.</mark>
+> > - D) a obrigatoriedade de previsão, na lei orçamentária anual, também das receitas resultantes de operação de crédito e do montante total de créditos extraordinários para o exercício correspondente.
+> > - E) a fixação, na lei orçamentária anual, também das receitas extraorçamentárias, assim entendidas aquelas que não decorrem da arrecadação ordinária, como, por exemplo, a securitização de recebíveis.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: a LOA contém <mark style="background:#fff88f">todas as receitas e despesas</mark> (**art. 2º, Lei 4.320/1964**; art. 165, § 5º, CF), e isso <span class="g-cond">não impede</span> créditos adicionais, abertos com autorização legal
+> > > B descreve a **não afetação** (vedação de vincular receita de **impostos** a órgão, fundo ou despesa), que nem é universalidade, e ainda exagera: fundos especiais existem (Lei 4.320, art. 71) e a vedação é de **impostos**, não de "quaisquer tributos".
+> > >
+> > > **(A)** é a **discriminação/especialização** (sem dotações globais). **(D)** o valor dos créditos extraordinários é <span class="g-cond">imprevisível</span>, então não dá para prever o total na LOA. **(E)** receita **extraorçamentária** fica <span class="g-cond">fora</span> do total (art. 3º, parágrafo único, Lei 4.320: ARO, papel-moeda e entradas compensatórias no ativo e passivo financeiros).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de método da banca: coloca no enunciado de um princípio a **regra de outro** (B = não afetação; A = discriminação). Também joga "quaisquer tributos" onde a regra é só de **impostos**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — universalidade (art. 2º, caput; já estava grifado, nota linha 210, com pegadinha dos créditos extraordinários), iFOD/não afetação (linha 198), receita extraorçamentária e art. 3º, parágrafo único (linhas 569 e 594), fundos: [[P1 - Direito Financeiro#- Fundos na Lei 4.320/54]].
+> > > **Fonte:** comentário do TEC (Lei 4.320, arts. 2º e 3º; MCASP 10ª ed., 2.2) · cofre `MATERIAS/P1 - Direito Financeiro.md:210`, `:198`, `:569`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista de Gestão Pref. Recife, 2019, #758736) — Princípio da discriminação e suas exceções
+> > Um dos princípios que informam a elaboração do orçamento público é o da discriminação, o qual
+> > - A) <mark style="background:#affad1">impede a inclusão de dotações globais ou inespecíficas, não afastando, contudo, a previsão de reserva de contingência em percentual da receita corrente líquida.</mark>
+> > - B) determina que as receitas devem estar discriminadas e fixadas na Lei Orçamentária Anual, impedindo o recolhimento em montantes superiores no curso do exercício.
+> > - C) predica que todas as despesas públicas devem estar previamente descritas na Lei Orçamentária Anual, embora não destinadas a órgãos específicos.
+> > - D) <mark style="background:rgba(163, 67, 31, 0.2)">determina que as despesas devem estar especificadas ao menos por categoria econômica, salvo aquelas destinadas a ações incluídas no Plano Plurianual.</mark>
+> > - E) predica que apenas as receitas e despesas expressamente discriminadas na Lei de Diretrizes Orçamentárias podem ser incluídas na Lei Orçamentária Anual.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: a LOA <span class="g-cond">não</span> consigna <mark style="background:#fff88f">dotações globais</mark> para atender indiferentemente despesas de pessoal, material, serviços de terceiros etc.; exceções: <span class="g-cond">reserva de contingência</span> e <span class="g-cond">programas especiais de trabalho</span> (investimentos em regime de execução especial)
+> > > A exceção da D é inventada: "ações do PPA" não são exceção ao princípio. As exceções são só duas: programas especiais de trabalho e reserva de contingência.
+> > >
+> > > **(B)** o que se discrimina na LOA são as **dotações de despesa**; nada impede arrecadar a mais que o previsto. **(C)** descreve a **universalidade** (todas as receitas e despesas), e ainda erra ao dizer que a despesa não é destinada a órgão específico. **(E)** nada tem a ver com a discriminação: é a LOA que traz a discriminação, e não há regra de limitar a LOA ao que a LDO discrimina.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca de exceção: a banca inventa "ações do PPA" no lugar de **reserva de contingência** e **programas especiais de trabalho**. Também chamado de **especialização** ou **especificação** (art. 5º, Lei 4.320; art. 5º, § 4º, LRF veda crédito com finalidade imprecisa ou dotação ilimitada).
+> >
+> > > [!tip] 💡 Macete
+> > > Discriminação = **sem "cheque em branco"**. Só dois "cheques" liberados: **contingência** e **programas especiais**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > Não está no cofre: [[P1 - Direito Financeiro#- Princípios Orçamentários]] cita o art. 2º, caput, mas não explica a discriminação nem suas exceções (a reserva de contingência só aparece na LDO/LOA, nota linha 1242). Sugestão: `/triar-inbox` com este conteúdo.
+> > > **Fonte:** comentário do TEC (Lei 4.320, art. 5º; LRF, art. 5º, § 4º; Harrison Leite, Manual de Direito Financeiro, 9ª ed., 2020, item 5.11) · cofre: não está
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista Judiciário TRT 6ª Região, 2018, #618210) — Princípios orçamentários trocados (universalidade, não afetação, equilíbrio, exclusividade, discriminação)
+> > Os princípios orçamentários, extraídos da Constituição Federal e da legislação infraconstitucional que disciplina a matéria, contemplam, entre outros, o
+> > - A) <mark style="background:#affad1">da universalidade, de acordo com o qual o orçamento deve compreender obrigatoriamente as despesas e receitas relativas a todos os Poderes, órgãos, fundos, tanto da administração direta quanto da indireta, excluídas apenas as entidades que não recebam subvenções ou transferências à conta do orçamento.</mark>
+> > - B) da não afetação, de acordo com o qual o orçamento não pode consignar destinação de tributos, incluídas taxas, a fundos de despesa, vedando também a vinculação de produto de imposto a garantias perante a União.
+> > - C) do equilíbrio, que proíbe a aprovação de orçamento com previsão de déficit, salvo em comprovada situação de constrição econômica, condicionada a realizações de operações de antecipação de receita orçamentária;
+> > - D) da exclusividade, que proíbe a inclusão no orçamento de matéria estranha à previsão de receita e fixação de despesas para o exercício, determinando, assim, que as operações de crédito e receitas extraordinárias estejam previstas em peça autônoma.
+> > - E) <mark style="background:rgba(163, 67, 31, 0.2)">da discriminação, que determina a alocação das receitas orçamentárias às despesas correspondentes, mediante empenho previsto na peça orçamentária, realizado de acordo com a categoria funcional correspondente.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: universalidade = a LOA contém <mark style="background:#fff88f">todas as receitas e despesas de todos os Poderes, órgãos, entidades, fundos e fundações</mark> mantidos pelo Poder Público (art. 2º, Lei 4.320; art. 165, § 5º, CF)
+> > > E erra porque a **discriminação** veda dotações globais e genéricas; não tem a ver com "alocar receitas às despesas correspondentes" (isso seria vinculação).
+> > >
+> > > **(B)** a não afetação veda vincular **impostos**, não todos os tributos (taxas ficam de fora), e há exceções (garantia às operações de crédito por ARO; contragarantias e garantias à União: art. 167, § 4º). **(C)** o equilíbrio proíbe despesa fixada acima da receita, e déficit primário passa porque receita de operação de crédito entra na conta; a "constrição econômica" não é regra. **(D)** operações de crédito (inclusive por ARO) <span class="g-cond">não</span> violam a exclusividade: o art. 165, § 8º as **exclui** da vedação, com a autorização para créditos suplementares.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Princípio | O que veda ou exige | Erro que a banca coloca |
+> > > | --- | --- | --- |
+> > > | Universalidade | LOA com **todas** as receitas e despesas | "excluídas as entidades..." (A real é correta como está) |
+> > > | Exclusividade | nada estranho à receita e à despesa, **salvo** créditos suplementares e operações de crédito (art. 165, § 8º) | "operações de crédito em peça autônoma" |
+> > > | Não afetação | não vincular **impostos** (iFOD) | "incluídas taxas" |
+> > > | Discriminação | sem dotações **globais** | "alocar receita à despesa" |
+> > > | Equilíbrio | despesa fixada ≤ receita prevista | "déficit com constrição econômica" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > É o 2º erro do lote que **empresta a definição de um princípio a outro** (#758256 e #758736). Aqui E apresenta a **vinculação** (receita → despesa) com o nome de discriminação.
+> >
+> > > [!quote]- 📜 Texto literal — art. 165, § 8º, CF
+> > > "A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, <span class="g-cond">não se incluindo na proibição</span> a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Princípios Orçamentários]] — universalidade (linha 210), exclusividade (linha 214, aponta para art. 165, § 8º), não afetação "iFOD"/GATES/CGU (linhas 198 a 208), equilíbrio só citado (linha 1036); discriminação não está no cofre.
+> > > **Fonte:** comentário do TEC (MTO 3.2.2; art. 165, § 8º, CF) · cofre `MATERIAS/P1 - Direito Financeiro.md:210`, `:214`, `:198`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista do MP-AL, 2026, #3986853) — Fundos especiais: destino do saldo positivo (Lei 4.320, art. 73)
+> > De acordo com a disciplina estabelecida pela Lei nº 4.320/1964 em relação aos fundos especiais, tem-se que, caso haja saldo positivo apurado em balanço do fundo ao final do exercício, referido saldo
+> > - A) <mark style="background:rgba(163, 67, 31, 0.2)">pertence ao fundo, como receita vinculada, não demandando abertura de novos créditos orçamentários ou adicionais para realização de despesas do fundo.</mark>
+> > - B) <mark style="background:#affad1">será transferido a crédito do mesmo fundo, salvo determinação em contrário da lei que o instituiu.</mark>
+> > - C) deverá ser cancelado, salvo se houver inscrição de despesas no mesmo montante como restos a pagar.
+> > - D) deverá retornar ao caixa do Tesouro, com desvinculação integral da receita correspondente, que passa a ser de livre aplicação.
+> > - E) não poderá ser transferido a crédito do mesmo fundo, sob pena de violação ao princípio da anualidade.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: <span class="g-cond">salvo determinação em contrário da lei que o instituiu</span>, o <mark style="background:#fff88f">saldo positivo do fundo especial apurado em balanço será transferido para o exercício seguinte, a crédito do mesmo fundo</mark> — **art. 73, Lei 4.320/1964**
+> > > A acerta que o saldo continua no fundo, mas erra ao dizer que ele dispensa crédito orçamentário: a aplicação das receitas vinculadas se faz por <span class="g-comp">dotação na LOA ou créditos adicionais</span> (art. 72), e o saldo financeiro do ano anterior entra como fonte (superávit financeiro) para abrir crédito adicional (art. 43, § 1º, I).
+> > >
+> > > **(C)** e **(D)** inventam cancelamento e devolução ao Tesouro; o saldo **não caduca**. **(E)** o princípio da anualidade não impede: o art. 73 é a exceção legal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A metade certa de A ("pertence ao fundo") esconde o erro: **fundo não é caixa paralela**, a despesa continua dependendo de autorização orçamentária (art. 72). O cofre já avisa: "O erro clássico: achar que fundo especial dispensa a LOA".
+> >
+> > > [!quote]- 📜 Texto literal — arts. 72 e 73, Lei 4.320/1964
+> > > Art. 72. A aplicação das receitas orçamentárias vinculadas a fundos especiais far-se-á através de <span class="g-comp">dotação consignada na Lei de Orçamento ou em créditos adicionais</span>.
+> > > Art. 73. <span class="g-cond">Salvo determinação em contrário da lei que o instituiu</span>, o saldo positivo do fundo especial apurado em balanço será transferido para o exercício seguinte, a crédito do mesmo fundo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Fundos na Lei 4.320/54]] — grifado agora o art. 73 (nota linha 313); o texto da lupa (linha 323) já trazia o erro clássico exato desta questão.
+> > > **Fonte:** comentário do TEC (Lei 4.320, arts. 71 a 74; art. 43, § 1º, I) · cofre `MATERIAS/P1 - Direito Financeiro.md:308`, `:313`, `:323`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Direito Financeiro · FCC (Analista de Planejamento e Orçamento SEAD-AP, 2018, #734648) — Superávit financeiro como fonte de créditos adicionais (cálculo)
+> > Dados: Ativo Financeiro em 31/12/2017: R$ 80.000.000; Ativo Financeiro em 30/04/2018: R$ 70.000.000; Passivo Financeiro em 31/12/2017: R$ 75.000.000; Passivo Financeiro em 30/04/2018: R$ 68.000.000; reabertura de créditos adicionais especiais em 2018: R$ 1.500.000. Não houve abertura de créditos adicionais até 30/04/2018 e não havia operações de crédito vinculadas aos créditos adicionais especiais reabertos em 2018. De acordo com a Lei nº 4.320/1964, em 30/04/2018, o valor do superávit financeiro que poderia ser utilizado como recurso de cobertura para a abertura de créditos
+> > - A) <mark style="background:rgba(163, 67, 31, 0.2)">suplementares e especiais, era R$ 5.000.000,00.</mark>
+> > - B) especiais e extraordinários, era R$ 2.000.000,00.
+> > - C) suplementares e extraordinários, era R$ 500.000,00.
+> > - D) <mark style="background:#affad1">suplementares e especiais, era R$ 3.500.000,00.</mark>
+> > - E) suplementares e extraordinários, era R$ 2.000.000,00.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: o superávit financeiro usado é o <span class="g-comp">do balanço do exercício anterior</span> (31/12/2017) e se **conjuga** com os <span class="g-cond">saldos dos créditos adicionais transferidos</span> (art. 43, § 1º, I, e § 2º): 80 − 75 = 5 milhões; 5 − 1,5 (reabertura) = <span class="g-num">R$ 3,5 milhões</span>
+> > > Você acertou a primeira conta (5 milhões) e esqueceu de **descontar a reabertura dos créditos especiais**, que são créditos adicionais transferidos para o ano e já consomem o superávit.
+> > >
+> > > **(B)(C)(E)** o art. 43 trata só de créditos **suplementares e especiais**; extraordinários (art. 41, III) são para despesa urgente e imprevista e não dependem dessa fonte. Os valores de 2,0 e 0,5 não saem de nenhuma conta da questão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta | Resultado |
+> > > | --- | --- | --- |
+> > > | Superávit do exercício anterior | AF 31/12/2017 − PF 31/12/2017 = 80 − 75 | 5,0 milhões |
+> > > | (−) créditos adicionais transferidos | reabertura de especiais em 2018 | 1,5 milhão |
+> > > | (+) operações de crédito vinculadas | informado: não havia | 0 |
+> > > | **Superávit disponível** | 5,0 − 1,5 + 0 | **3,5 milhões** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dados de **30/04/2018** (AF 70, PF 68; diferença de 2,0) são <span class="g-cond">distratores</span>: o balanço que vale é o do **exercício anterior**. E o dado "reabertura" é a pista para o desconto; sem ele a resposta seria o item A.
+> >
+> > > [!tip] 💡 Macete
+> > > Superávit disponível = (AF − PF do ano passado) **− reabertura de créditos** **+ operações de crédito vinculadas**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 43, § 1º, I, e § 2º, Lei 4.320/1964
+> > > Art. 43, § 1º, I: "o <span class="g-comp">superavit financeiro apurado em balanço patrimonial do exercício anterior</span>;"
+> > > § 2º: "Entende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, <mark style="background:#fff88f">conjugando-se, ainda, os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas</mark>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#- Créditos Adicionais]] — fórmula "Ativo Financeiro − Passivo Financeiro − Créditos Adicionais Transferidos + Operações de Crédito Vinculadas" (nota linha 263) e § 2º literal (linha 271, grifado agora). Está no cofre: faltou aplicar.
+> > > **Fonte:** comentário do TEC (Lei 4.320, art. 43, § 1º, I, e § 2º) · cofre `MATERIAS/P1 - Direito Financeiro.md:263`, `:271`
 
 ### 12/10
 

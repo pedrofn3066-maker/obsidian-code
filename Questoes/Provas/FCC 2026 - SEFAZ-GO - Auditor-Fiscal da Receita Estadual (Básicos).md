@@ -1105,7 +1105,8 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]] — marcado (callout `Prova anterior`)
-> > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1678` a `:1685`
+> > [[P1 - Penal#- Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:1678` a `:1685` e `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota)
 
 ### Q53
 
@@ -1164,8 +1165,9 @@
 > > **(A)** Quem recebe a vantagem indevida em razão da função comete **corrupção passiva** (art. 317, CP); quem a oferece ou promete para determinar o funcionário a omitir ato de ofício comete **corrupção ativa** (art. 333). <mark style="background:#fff88f">João é o funcionário (passiva); Maria, o particular que oferece (ativa)</mark>. **(B)** não houve exigência (concussão); **(C)**, **(D)** e **(E)** invertem ou duplicam os papéis.
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: Crimes contra a Administração Pública (Penal): heading sem conteúdo
-> > **Fonte:** resolução própria (CP, arts. 317 e 333)
+> > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]] — marcado (callout `Prova anterior`)
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (headings acima; o trecho está no callout `Prova anterior` de cada nota). O art. 317 está no primeiro heading, e o art. 333, no segundo
 
 ### Q56
 

@@ -16,6 +16,19 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 26/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Prescrição × decadência: o que cada uma extingue; decadência legal e juiz de ofício (lote 1); renúncia à prescrição só depois de consumada (lote 2); quem alega a prescrição e a prescrição que não corre contra incapazes (lote 3) (`/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+
+> [!calendar]- 📅 25/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** TCU: assinar prazo antes de sustar o ato (lote 2 da `/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: usufruto, instituição e extinção na doação (lote 2 da `/aula`, estilo FCC)
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (1 análise enxuta, com quadro).
+
 > [!calendar]- 📅 24/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Inelegibilidade reflexa (§ 7º): grau e território; SV 18 e divórcio no curso do mandato (lotes 1 e 2 da `/aula`, estilo FCC); ressalva da reeleição; Tema 624 (lote 4)

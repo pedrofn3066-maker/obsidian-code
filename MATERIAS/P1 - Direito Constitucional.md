@@ -1037,7 +1037,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > **Lastro:** PDF p. 19 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q56]]
 
 #### Inelegibilidades (Direitos Políticos)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-25
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1881?indice=1&materia=370)
 
 
@@ -1078,6 +1078,47 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 | Sucessão (definitiva) | qualquer período | Sim | 1 (pleito imediato) |
 | Substituição (temporária) | mais de 6 meses | Não | 2 (eleição + reeleição) |
 | Substituição (temporária) | menos de 6 meses | Sim (ficção jurídica) | 1 (pleito imediato) |
+
+**Inelegibilidade reflexa na jurisprudência do TSE** *(TSE, Coletânea de Entendimentos Jurisprudenciais, "Inelegibilidade reflexa › Generalidades", atualizada em 12/8/2025, p. 1)*
+
+- **Ratio e interpretação restrita:** o § 7º do art. 14 existe para <mark style="background:rgba(240, 200, 0, 0.2)">impedir grupos familiares hegemônicos</mark> nas instâncias políticas locais e, por limitar direito fundamental, é interpretado <mark style="background:rgba(240, 200, 0, 0.2)">de maneira restrita</mark>: a elegibilidade fica assegurada quando as causas do impedimento não incidem "de forma expressa e imediata". *(AgR-REspEl 060036382, 12/8/2025)*
+- **Morte do titular:** extingue o vínculo familiar para o § 7º, e a SV 18 não se aplica quando o vínculo conjugal acaba pela morte (STF, RE 758.461, repercussão geral). Nos casos do TSE, a morte ocorreu de mais de um ano e meio a cerca de três anos e meio antes do pleito, com <mark style="background:rgba(240, 200, 0, 0.2)">ruptura do continuísmo</mark> do grupo familiar (e, em parte dos casos, sem uso da máquina pública). *(CtaEl 060004946, 25/4/2024; AgR-REspEl 0600403-51/PR; AgR-REspe 177-20/MG; AgR-REspEl 060036382)*
+- **Mandato nunca exercido:** prefeito reeleito que <mark style="background:rgba(240, 200, 0, 0.2)">não assumiu o 2º mandato por nenhum dia</mark> (afastado por decisão judicial ainda no 1º) não incide na vedação do § 5º, e cônjuge e parentes dele não sofrem a inelegibilidade reflexa do § 7º. Contraste: o TSE entende que assumir a chefia <mark style="background:rgba(240, 200, 0, 0.2)">por qualquer fração de tempo</mark> já configura exercício de mandato. *(CtaEl 060044205, 31/5/2024)*
+- **Ressalva do fim do § 7º e suplente:** a candidata que, ao pedir o registro, já exercia a vereança <mark style="background:rgba(240, 200, 0, 0.2)">havia 3 anos e 2 meses</mark> (eleita como suplente) enquadrou-se na norma excepcional e permissiva (já titular e candidata à reeleição), ressalvada situação de fraude na assunção do suplente. *(AgR-REspEl 060044191, 10/8/2021)*
+- **Casamento posterior não retroage:** o casamento da filha do prefeito reeleito com o prefeito imediatamente anterior, no curso do 1º mandato dele, não atrai a inelegibilidade para o pai, <mark style="background:rgba(240, 200, 0, 0.2)">só para familiares em candidatura posterior</mark>; o contrário seria projetar os efeitos do casamento para o passado. *(AgR-REspEl 060008295, 22/4/2021)*
+- **Vice também conta:** os §§ 5º e 7º alcançam candidatos a vice-presidente, vice-governador e vice-prefeito; é impossível a <mark style="background:rgba(240, 200, 0, 0.2)">alternância de membros do mesmo grupo familiar por três mandatos consecutivos</mark>, mesmo sem suceder o titular. *(AgR-REspe 128, 7/11/2018)*
+- **Três situações do § 7º:** impossibilidade de reeleição dos parentes para o cargo do titular; inelegibilidade dos parentes para disputar outros cargos; e possibilidade de reeleição quando já detentor de mandato. *(AgR-RESPE 20143, 10/11/2016, citando a CTA 24546)*
+
+> [!quote]- Texto literal: trechos dos acórdãos do TSE (Coletânea, p. 1)
+> **Ratio e interpretação restrita** (AgR-REspEl 060036382): "3. A hipótese de inelegibilidade reflexa tem por objetivo impedir que se formem grupos familiares hegemônicos nas instâncias políticas locais, e as regras que estabelecem tal restrição devem ser interpretadas de maneira restrita, por estarem vinculadas ao exercício de direito fundamental." / "5. O falecimento do mandatário do Poder Executivo extingue os vínculos familiares para fins do disposto no art. 14, § 7º, da Constituição da República, na linha da jurisprudência do Supremo Tribunal Federal, bem como do Tribunal Superior Eleitoral [...]"
+>
+> **SV 18 e a morte** (CtaEl 060004946): o STF concluiu que a SV 18, segundo a qual "a dissolução da sociedade ou do vínculo conjugal, no curso do mandato, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal", "não é aplicável aos casos em que a extinção do vínculo conjugal tenha ocorrido pela morte de um dos cônjuges." O TSE assentou que "a morte de titular do poder executivo extingue o parentesco para fins de incidência da causa de inelegibilidade reflexa, descrita no art. 14, § 7º, da Constituição Federal, afastando, nesse caso, o entendimento da Súmula Vinculante 18 do STF" (AgR-REspEl 0600403-51/PR).
+>
+> **Mandato nunca exercido** (CtaEl 060044205): "Não incide a vedação do art. 14, § 5º, da Constituição do Brasil, em relação ao prefeito reeleito que não assume por nenhum dia o cargo no segundo mandato em razão de decisão judicial que o afastou ainda no curso do primeiro mandato. Nesse mesmo cenário, o cônjuge e parentes consanguíneos ou afins do referido prefeito não sofrem a inelegibilidade reflexa contida no art. 14, § 7º, da Constituição do Brasil." / "É certo que este Tribunal tem a compreensão de que a assunção da chefia do Poder Executivo, por qualquer fração de tempo ou circunstância, configura exercício de mandato eletivo."
+>
+> **Ressalva e suplente** (AgR-REspEl 060044191): "No caso concreto, portanto, não se cogita a incidência da norma geral e proibitiva contida no art. 14, §7º, da Constituição Federal, mas da norma excepcional e permissiva consagrada neste mesmo dispositivo, dada a situação peculiar da candidata, que já exercia o mandato por tão longo período de tempo [...]"
+>
+> **Casamento posterior** (AgR-REspEl 060008295): "o casamento ocorrido em 2018 entre a filha do agravado e o prefeito anterior, no curso do primeiro mandato daquele, não é capaz de atrair a inelegibilidade reflexa em face do agravado, mas somente em relação aos seus familiares por eventual candidatura posterior."
+>
+> **Vice** (AgR-REspe 128): "Ante a interpretação sistemática dos §§ 5º e 7º do art. 14 da Constituição Federal, verifica-se a impossibilidade de alternância de membros de um mesmo grupo familiar no exercício de cargo majoritário por três mandatos consecutivos. Tais postulados, a toda evidência, alcançam os candidatos aos cargos de vice-presidente, vice-governador e vice-prefeito [...]"
+>
+> **Três situações** (AgR-RESPE 20143): "A regra insculpida no aludido dispositivo constitucional tem aplicação em três situações distintas: 'impossibilidade de reeleição dos parentes para o cargo do titular; inelegibilidade dos parentes para disputar outros cargos; e possibilidade de reeleição quando já detentor de mandato'" (CTA nº 24546).
+
+> [!tip]- Lupa: quando a inelegibilidade reflexa não pega
+> **A ideia em uma frase:** a regra mira o continuísmo de um grupo familiar no comando do Executivo; por isso ela cede quando o vínculo acaba (morte), quando o mandato nunca foi exercido de fato, ou quando o parente já é titular e quer a reeleição.
+>
+> **O passo a passo** (três perguntas, na ordem):
+> 1. **O vínculo ainda existe e o titular exerceu o mandato?** Morte do titular rompe o vínculo (a SV 18 só vale para divórcio no curso do mandato). Mandato que o prefeito nunca assumiu, nem por um dia, não conta como exercido.
+> 2. **O parente concorre no território do titular a cargo que o § 7º alcança?** Cônjuge e parentes até 2º grau são inelegíveis no território do titular; vale para o cargo dele (sem reeleição) e para outros cargos, e o vice também entra na conta de três mandatos seguidos.
+> 3. **Ele já é titular de mandato e candidato à reeleição?** Então a ressalva final do § 7º o livra, inclusive o suplente que já exercia o mandato havia anos.
+>
+> *(exemplo ilustrativo, sem lastro: o prefeito de Vila Nova morre no 2º ano do 2º mandato e a filha quer sucedê-lo. A pergunta não é "houve divórcio?", e sim se a morte rompeu o vínculo e o continuísmo, o que os julgados avaliam pela distância até o pleito.)*
+>
+> **O erro clássico:** aplicar a SV 18 também à morte (ela cede justamente aí); tratar mandato nunca exercido como se fosse mandato cumprido; ou esquecer que a ressalva só protege quem já é titular e candidato à reeleição. Os julgados citados da morte trazem sempre o contexto de tempo e ausência de continuísmo.
+
+> [!info]- Ponte
+> - Neste mesmo heading: a SV 18 e o § 7º já estão nos bullets acima da tabela de sucessão × substituição ([[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]]) e a ressalva da reeleição, que você errou em 24/10 e 23/10 ([[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]]).
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: o Tema 1.229 (chefia por decisão judicial não transitada em julgado não conta como mandato para a reeleição) segue o mesmo fio do mandato exercido de fato, só que para o § 5º.
 
 #### Perda e Suspensão dos Direitos Políticos
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2358,8 +2399,8 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > VI - fiscalizar a aplicação de quaisquer recursos repassados pela União mediante convênio, acordo, ajuste ou outros instrumentos congêneres, a Estado, ao Distrito Federal ou a Município;
 > VII - prestar as informações solicitadas pelo Congresso Nacional, por qualquer de suas Casas, ou por qualquer das respectivas Comissões, sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de auditorias e inspeções realizadas;
 > VIII - aplicar aos responsáveis, em caso de ilegalidade de despesa ou irregularidade de contas, as sanções previstas em lei, que estabelecerá, entre outras cominações, multa proporcional ao dano causado ao erário;
-> IX - assinar prazo para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
-> X - sustar, se não atendido, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+> IX - <mark style="background:rgba(255,0,0,0.25)">assinar prazo</mark> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+> X - sustar, <mark style="background:rgba(255,0,0,0.25)">se não atendido</mark>, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
 > XI - representar ao Poder competente sobre irregularidades ou abusos apurados.
 > § 1º No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
 > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
@@ -2620,11 +2661,21 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 >
 > § 30. Os valores efetivamente aportados pelos entes federativos nas contas especiais do Poder Judiciário destinadas ao pagamento de precatórios deverão ser imediatamente excluídos do estoque da dívida para fins de apuração do saldo devedor, vedada a incidência de juros, de correção monetária ou de quaisquer acréscimos legais sobre esses valores após sua transferência.
 
+**SV 17: juros de mora no período do art. 100, §1º** *(STF, export de súmulas, p. 3)*
+
+- <mark style="background:#fff88f">Durante o período previsto no §1º do art. 100</mark>, <mark style="background:#fff88f">não incidem juros de mora</mark> sobre os precatórios pagos nesse período. *(SV 17, p. 3)*
+- O PDF aponta como referência o art. 100, §1º (redação original) e o art. 100, §5º (redação da EC 62/2009). *(p. 13)*
+
+> [!quote]- Texto literal: Súmula Vinculante 17 (STF, export de súmulas de 25/10/2026, p. 3)
+> Durante o período previsto no parágrafo 1º do artigo 100 da Constituição, não incidem juros de mora sobre os precatórios que nele sejam pagos.
+
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#- Precatórios]]: heading do Direito Financeiro que as pontes da LRF já apontam; o lastro do art. 100 está aqui.
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]]: pela LRF (art. 30, § 7º), o precatório não pago no exercício em que foi incluído integra a dívida consolidada, o que é o lado orçamentário do § 5º.
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: a indenização do art. 37, § 6º, é paga pelo regime do art. 100, e a reserva do possível não afasta o dever (STJ, já na nota). É também um dos alimentares do § 1º (morte ou invalidez).
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: Súm. 461 STJ, o contribuinte escolhe entre precatório e compensação para o indébito reconhecido em sentença. O § 1º inclui a repetição de indébito sobre remuneração ou proventos entre os alimentares.
+> - [[P1 - Direito Constitucional#ADCT, arts. 101 a 105 (regime especial de precatórios)]]: o regime especial que convive com o art. 100.
+> - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou precatórios em 22/09.
 
 #### ADCT, arts. 101 a 105 (regime especial de precatórios)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3542,8 +3593,9 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 
 Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Guia Fiscal 4.0, V1.0), p. 5–15 (súmulas) e p. 16–20 (julgados).
 
-**Súmulas** (13):
+**Súmulas** (16):
 
+- **SV 1:** ofende o **ato jurídico perfeito** a decisão que, **sem ponderar o caso concreto**, desconsidera a validade e a eficácia do acordo do **termo de adesão da LC 110/2001**. *(STF, export de súmulas, p. 5)*
 - **SV 5:** a falta de **defesa técnica por advogado** no processo administrativo disciplinar **não ofende** a Constituição.
 - **SV 11:** **algemas** só em caso de **resistência**, fundado receio de **fuga** ou perigo à integridade, com **justificativa por escrito**, sob pena de responsabilidade e de nulidade da prisão ou do ato.
 - **SV 12:** a cobrança de **taxa de matrícula** em universidades públicas viola o art. 206, IV.
@@ -3552,6 +3604,8 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 - **SV 25:** é ilícita a **prisão civil de depositário infiel**, qualquer que seja a modalidade do depósito.
 - **SV 40:** a **contribuição confederativa** (art. 8º, IV) só é exigível dos **filiados** ao sindicato.
 - **SV 56:** a falta de **estabelecimento penal adequado** não autoriza manter o condenado em regime mais gravoso (parâmetros do RE 641.320/RS).
+- **SV 60:** o pedido e a análise **administrativos** de fármacos na rede pública de saúde, a **judicialização** e os desdobramentos seguem os **3 acordos interfederativos** homologados pelo STF no **Tema 1.234** (RE 1.366.243). *(p. 1; enunciado cortado no PDF, ver aviso)*
+- **SV 61:** a concessão judicial de **medicamento registrado na ANVISA, mas fora das listas do SUS**, deve observar as **teses do Tema 6** da repercussão geral (RE 566.471). *(p. 1)*
 - **Súmula STF 654:** a garantia da **irretroatividade** (art. 5º, XXXVI) **não é invocável** pela entidade estatal que editou a lei.
 - **Súmula STF 667:** viola o acesso à jurisdição a **taxa judiciária** calculada **sem limite** sobre o valor da causa.
 - **Súmula STF 675:** os **intervalos** de descanso e alimentação na jornada de seis horas **não descaracterizam** os turnos ininterruptos de revezamento (art. 7º, XIV).
@@ -3584,6 +3638,16 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > > **Súmula STF 693** (p. 15) — Não cabe habeas corpus contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.
 > >
 > > **Súmula STJ 403** (p. 12) — Independe de prova do prejuízo a indenização pela publicação não autorizada de imagem de pessoa com fins econômicos ou comerciais.
+
+> [!quote]- Texto literal: SV 1, 60 e 61 (STF, export de súmulas de 25/10/2026, p. 1 e 5)
+> > **SV 1** (p. 5) — Ofende a garantia constitucional do ato jurídico perfeito a decisão que, sem ponderar as circunstâncias do caso concreto, desconsidera a validez e a eficácia de acordo constante de termo de adesão instituído pela Lei Complementar nº 110/2001.
+> >
+> > **SV 60** (p. 1) — O pedido e a análise administrativos de fármacos na rede pública de saúde, a judicialização do caso, bem ainda seus desdobramentos (administrativos e jurisdicionais), devem observar os termos dos 3 (três) acordos interfederativos (e seus fluxos) homologados pelo Supremo Tribunal Federal, em governança judicial colaborativa, no tema 1.234 da sistemática da
+> >
+> > **SV 61** (p. 1) — A concessão judicial de medicamento registrado na ANVISA, mas não incorporado às listas de dispensação do Sistema Único de Saúde, deve observar as teses firmadas no julgamento do Tema 6 da Repercussão Geral (RE 566.471).
+
+> [!warning]- SV 60: texto cortado no PDF
+> O export do STF corta o enunciado depois de “no tema 1.234 da sistemática da”. A continuação não está no PDF e não foi completada aqui; conferir no site do STF. O PDF registra o acórdão: RE 1366243, Tema 1234 da repercussão geral, DJE de 11/10/2024 (p. 11).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q21 (gab. C · preliminar)
 > **Trecho usado:** "SV 21: é inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo."
@@ -3618,6 +3682,8 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]] — SV 5, 11, 14, 21 e 25 e os julgados sobre liberdade de expressão, reunião e domicílio; você errou esse tópico em 06/09 (0%).
 > - Direitos Sociais e dos Trabalhadores (arts. 6º e 7º), na mesma nota — Súm. STF 675 e os julgados sobre gestantes, licença-maternidade e as ADO 73 e 74.
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, XXXVI (ato jurídico perfeito, linha 631), base da SV 1.
+> - Direitos Sociais e dos Trabalhadores (arts. 6º e 7º), na mesma nota: a saúde é direito social do art. 6º; a SV 60 e a SV 61 tratam do fornecimento de medicamento pelo SUS.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q3 (Básicos)
 > **Q3 (Básicos, gab. C · oficial, definitivo)**

@@ -183,6 +183,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 Consórcio público é a pessoa jurídica formada por **dois ou mais entes federativos**, mediante **contrato**, precedido de **protocolo de intenções** ratificado por lei em cada ente consorciado, para a **gestão associada** de serviços públicos e objetivos de interesse comum. Pode ter personalidade jurídica de **direito público** (associação pública, que integra a Administração Indireta de **todos** os entes consorciados) ou de **direito privado** (sem fins econômicos — mas neste caso sujeita-se, ainda assim, às normas de direito público quanto à licitação, prestação de contas e admissão de pessoal).
 
+- **Associação pública = autarquia** (a "autarquia interfederativa"). O art. 41, IV, do CC lista "as autarquias, inclusive as associações públicas" entre as pessoas de direito público interno. Por ser autarquia, paga por **precatório** (CF, art. 100). Só o consórcio de direito **público** é associação pública; o de direito privado não é autarquia. Lastro: CC, art. 41, IV; Lei 11.107/2005, art. 6º, I; comentário do TEC (24/10).
 - **Contrato de rateio**: formaliza as obrigações financeiras de cada ente consorciado; sua vigência não pode ser superior à das dotações que o suportam.
 - **Contrato de programa**: constitui e regula as obrigações entre um ente da Federação (ou entidade de sua Administração Indireta) e o consórcio público ou outro ente, no âmbito da gestão associada.
 - A retirada do consorciado só produz efeitos após a assembleia geral aprovar (protege a estabilidade do consórcio).
@@ -229,7 +230,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 ![[Pasted image 20260823125124.png]]
 
 ## - Controle da administração pública no direito brasileiro.
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
+- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-25
 
 **Conceito**: conjunto de mecanismos jurídicos e administrativos de fiscalização e correção da atuação estatal, para assegurar que a Administração observe a **legalidade** (e a juridicidade, em sentido amplo — princípios) e persiga o **interesse público** (mérito).
 
@@ -340,7 +341,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 **Controle externo pelo Legislativo, com auxílio do Tribunal de Contas** (CF, arts. 70 a 75)
 - O controle externo cabe ao **Congresso Nacional** (ou Assembleia/Câmara, nos demais entes), com o **auxílio** do Tribunal de Contas — o TCU **não é órgão do Judiciário nem subordinado ao Legislativo**: é **órgão auxiliar**, de natureza **administrativa**, com autonomia funcional própria.
-- **Competências do TCU** (CF, art. 71) — as mais cobradas: apreciar as **contas do Presidente da República**, mediante **parecer prévio** (quem **julga** essas contas é o **Congresso Nacional**, não o TCU); **julgar** as contas dos **administradores e demais responsáveis** por dinheiros, bens e valores públicos (aqui o TCU **julga diretamente**, decisão definitiva na esfera administrativa); apreciar a **legalidade dos atos de admissão de pessoal** e de concessão de aposentadorias, reformas e pensões, **para registro**; realizar **inspeções e auditorias**; fiscalizar as contas nacionais das empresas supranacionais; fiscalizar a aplicação de recursos repassados a Estados/DF/Municípios; <mark style="background:#fff88f">**sustar**, se não atendido, a **execução do ato impugnado**</mark> (comunicando à Câmara e ao Senado) e, no caso de **contrato**, comunicar ao Congresso, que **solicita** ao Executivo as medidas — se o Congresso ou o Executivo não agirem em 90 dias, **o próprio TCU decide** a respeito (art. 71, § 1º e § 2º).
+- **Competências do TCU** (CF, art. 71) — as mais cobradas: apreciar as **contas do Presidente da República**, mediante **parecer prévio** (quem **julga** essas contas é o **Congresso Nacional**, não o TCU); **julgar** as contas dos **administradores e demais responsáveis** por dinheiros, bens e valores públicos (aqui o TCU **julga diretamente**, decisão definitiva na esfera administrativa); apreciar a **legalidade dos atos de admissão de pessoal** e de concessão de aposentadorias, reformas e pensões, **para registro**; realizar **inspeções e auditorias**; fiscalizar as contas nacionais das empresas supranacionais; fiscalizar a aplicação de recursos repassados a Estados/DF/Municípios; <mark style="background:#fff88f">**sustar**, <mark style="background:rgba(255,0,0,0.25)">se não atendido</mark>, a **execução do ato impugnado**</mark> (comunicando à Câmara e ao Senado) e, no caso de **contrato**, comunicar ao Congresso, que **solicita** ao Executivo as medidas — se o Congresso ou o Executivo não agirem em 90 dias, **o próprio TCU decide** a respeito (art. 71, § 1º e § 2º).
 
 > [!tip]- Lupa: TCU julga ou só aprecia?
 > **A ideia em uma frase:** para as contas do **Chefe do Executivo**, o TCU só **opina** (quem julga é o Legislativo); para as contas de **todo o resto**, o TCU **julga** de forma definitiva.

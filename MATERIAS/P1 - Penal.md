@@ -52,224 +52,351 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 - [ ] status [dom:: 4] [peso:: 2]
 ## - Aplicação da lei penal
 ### Aplicação da Lei Penal no Tempo (arts. 1º a 4º e 10 a 12 do CP)
-    
+
 #### Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)
 - [ ] status [dom:: 4] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4231?indice=1&materia=4228)
 
-![](https://cdn.tecconcursos.com.br/img/teoria/fique-ligado.png)
-**_ABOLITIO CRIMINIS_ = ABOLIU O CRIME.**  
-**_NOVATIO LEGIS IN MELLIUS_ = NOVA LEI MELHOROU.**  
-**_NOVATIO LEGIS IN PREJUS_ = NOVA LEI PREJUDICOU.**  
-**_NOVATIO LEGIS INCRIMINADORA_ = NOVA LEI INCRIMINOU.**
+A sucessão de leis penais no tempo é regida pelos postulados fundamentais da **legalidade**, da **anterioridade** e da **reserva legal** (art. 1º do CP e art. 5º, XXXIX, da CF), dos quais decorre a garantia de que **a lei penal não retroagirá, salvo para beneficiar o réu** (art. 5º, XL, da CF).
 
-Art. 2º - **Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória**.
-Parágrafo único. A lei posterior, que de qualquer modo favorecer o agente, **aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado**.
-> Parágrafo único. **A lei posterior, que de qualquer modo <mark style="background:rgba(240, 200, 0, 0.2)">favorecer</mark> o agente,** **aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado**.
+| Hipótese | Conceito e fundamento legal | Efeitos práticos sobre o processo e a pena |
+| :--- | :--- | :--- |
+| ***Abolitio criminis*** | Lei posterior deixa de considerar o fato como infração penal (art. 2º, *caput*, do CP; causa extintiva da punibilidade pelo art. 107, III, do CP). | **Cessa a execução e todos os efeitos penais da sentença condenatória** (afasta reincidência e maus antecedentes).<br>⚠️ *Atenção:* **Os efeitos civis e extrapenais permanecem íntegros** (subsiste a obrigação de reparar o dano, art. 91, I, do CP). |
+| ***Novatio legis in mellius* (*lex mitior*)** | Lei posterior que, de qualquer modo, favorece o agente (comina sanção menor, cria minorante, abranda regime ou amplia causas extintivas) (art. 2º, parágrafo único, do CP). | **Retroage irrestritamente**, aplicando-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.<br>Competência: com a ação em curso, cabe ao juízo de conhecimento; após o trânsito em julgado, a aplicação compete ao **Juízo das Execuções Penais** (Súmula 611 do STF). |
+| ***Novatio legis in pejus* (*lex gravior*)** | Lei posterior que piora a situação jurídica do réu (aumento de pena, regime mais gravoso, supressão de benefício ou dilação de prazo prescricional). | **Irretroativa** (CF art. 5º, XL; CP art. 1º). Aplica-se exclusivamente aos fatos ocorridos a partir de sua vigência. A lei anterior, embora revogada, continua regendo a conduta anterior por força da **ultra-atividade**. |
+| ***Novatio legis* incriminadora** | Lei que descreve como crime conduta que era juridicamente atípica à época da prática. | **Absolutamente irretroativa**. Rege apenas os fatos perpetrados após o encerramento da *vacatio legis* e efetiva vigência legal. |
+| **Lei intermediária mais benigna** *(doutrina, sem lastro em lei)* | Lei editada após o cometimento do delito, mas revogada por lei superveniente mais gravosa antes da prolatação da decisão definitiva. | Se for a mais favorável de todas, possui **dupla eficácia**: retroage para alcançar a infração praticada sob a lei originária e projeta ultra-atividade perante a lei superveniente severa. |
+| **Continuidade típico-normativa** *(doutrina, sem lastro em lei)* | Revogação formal do tipo penal, havendo a transferência substancial da conduta delituosa para outro dispositivo da legislação criminal. | **Não configura *abolitio criminis***. O desvalor ético-social e a persecução penal persistem ininterruptos (o fato continua sendo punível). |
 
-![[Pasted image 20260830102452.png|553]]
+> [!tip]- Lupa: vacatio legis, competência e vedação de combinação de leis
+> - **Período de *vacatio legis*:** Durante o intervalo entre a publicação e a entrada em vigor, a nova lei não produz efeitos jurídicos materiais nem revoga o diploma preexistente. Fatos praticados na pendência da vacatio submetem-se à legislação anterior, ainda que a novel redação seja mais benéfica.
+> - **Vedação de combinação de leis (*lex tertia*):** É vedado ao julgador pinçar preceitos benéficos de leis sucessivas para constituir um terceiro diploma híbrido não concebido pelo legislador (doutrina da ponderação unitária; Súmula 501 do STJ). Cumpre ao julgador examinar, em concreto, qual das legislações, ponderada em sua inteireza, é mais vantajosa ao réu.
+> - **Juízo competente:** Conforme a Súmula 611 do STF, com o trânsito em julgado compete privativamente ao Juízo das Execuções aplicar a lei mais benigna, cabendo revisão criminal quando houver necessidade de reexame de matéria fática probatória controvertida.
 
-**Complemento (Estratégia · Aplicação, p. 5–15):**
+> [!quote]- Prova anterior
+> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78|IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã · Q78]]: Beltrano praticou conduta em 10/06/2025; a Lei 15.160/2025 revogou a atenuação prescricional do art. 115 para crimes sexuais contra mulher; como a prescrição constitui matéria penal material (art. 107, IV, do CP), a norma posterior mais gravosa (*lex gravior*) não retroage ao fato pretérito (CF art. 5º, XL; CP arts. 1º e 2º).
 
-- Art. 1º: o princípio da legalidade se desdobra em reserva legal (só lei em sentido estrito cria crime e pena) e anterioridade (a lei tem de estar em vigor no momento do fato). Anterioridade e irretroatividade são praticamente sinônimos; a lei penal só retroage para beneficiar o réu (art. 5º, XL, da CF) (Estratégia · Aplicação, p. 6–7).
-- ⚠️ Durante a *vacatio legis* a lei ainda não vigora nem produz efeitos (p. 5).
-- *Novatio legis* incriminadora: só alcança fatos posteriores (p. 7–8). *Lex gravior*: não retroage, e a lei anterior continua regendo os fatos da sua época (ultra-atividade). Conta como mais gravosa qualquer piora, não só o aumento da pena (regime, perda de benefício) (p. 8).
-- *Abolitio criminis*: retroage e faz cessar a pena e os efeitos penais da condenação (a reincidência, por exemplo). ⚠️ <mark>Os efeitos extrapenais, como a obrigação de reparar o dano, permanecem</mark> (p. 8–9).
-- ⚠️ Continuidade típico-normativa não é *abolitio*: a lei revoga o artigo, mas a conduta migra para outro tipo e continua crime (p. 9). Exemplo do pacote: o contrabando, que saiu do art. 334 para o art. 334-A (Estratégia · Particular, p. 20).
-- *Lex mitior*: retroage mesmo sobre fato já julgado com trânsito em julgado (art. 2º, parágrafo único) (p. 9).
-- Lei nova com pontos melhores e piores: o STF e o STJ vedam combinar as duas leis (teoria da ponderação unitária); a Súm. 501 do STJ aplicou isso à lei de drogas (p. 10).
-- Quem aplica a lei mais benéfica: com o processo em curso, o juízo da causa; depois do trânsito em julgado, o juízo da execução (Súm. 611 do STF), desde que baste um cálculo aritmético; se for preciso reexaminar fatos, cabe revisão criminal (p. 11).
-- Lei intermediária mais benéfica (a que revogou e foi revogada) é retroativa e ultra-ativa: rege o fato anterior a ela e continua sendo aplicada depois de revogada pela lei mais grave (p. 11–12).
-
-> [!quote]- Texto literal: Art. 1º do CP; Súmula 611 do STF; Súmula 501 do STJ (Estratégia · Aplicação, p. 14–15)
+> [!quote]- Texto literal: Arts. 1º e 2º do CP; CF art. 5º, XL; Súmula 611 do STF; Súmula 501 do STJ
 > Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
->
+> 
+> Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
+> Parágrafo único - A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.
+> 
+> Art. 5º, XL, da Constituição Federal: A lei penal não retroagirá, salvo para beneficiar o réu.
+> 
 > Súmula 611 do STF: Transitada em julgado a sentença condenatória, compete ao Juízo das execuções a aplicação da lei mais benigna.
->
+> 
 > Súmula 501 do STJ: É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
 
 > [!info]- Ponte
-> - [[ERRO DIREITO PENAL]]: o caderno de erros já tem o art. 2º ligado ao art. 107, III (extinção da punibilidade pela *abolitio criminis*).
-> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o caso de continuidade típico-normativa que mais aparece em prova fiscal.
+> - [[ERRO DIREITO PENAL]]: conexão entre a *abolitio criminis* (art. 2º) e a extinção da punibilidade disciplinada no art. 107, III, do CP.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: aplicação prática da continuidade típico-normativa operada quando a Lei 13.008/2014 individualizou o contrabando no art. 334-A sem descriminalizá-lo.
+> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78]]: irretroatividade de lei penal prejudicial sobre prazos prescricionais penais.
 
-
-        
 #### Lei Excepcional ou Temporária (art. 3º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4232?indice=1&materia=4228)
 
-- Leis intermitentes: a temporária tem data certa para acabar; a excepcional vigora enquanto durar a situação que a motivou, sem data conhecida (Estratégia · Aplicação, p. 12–13).
-- <mark>Art. 3º: aplicam-se ao fato praticado durante a vigência delas, mesmo depois de expirado o prazo ou cessada a situação</mark> (ultra-atividade); do contrário, bastaria ao réu atrasar o processo até a lei expirar (p. 13).
-- ⚠️ A expiração "natural" não beneficia o réu. Se depois sobrevier lei nova que expressamente abole o crime ou abranda a pena, ela retroage (*abolitio* ou *lex mitior*). O PDF avisa que já viu banca decidir dos dois jeitos (p. 13–14).
+O Código Penal disciplina no art. 3º as normas de vigência temporária ou transitória, conferindo-lhes expressa **ultra-atividade gravosa**:
 
-> [!quote]- Texto literal: Art. 3º do CP (Estratégia · Aplicação, p. 14)
+- **Espécies de leis intermitentes** *(doutrina, sem lastro em lei)*:
+  - **Lei temporária em sentido estrito:** Possui prazo de vigência prefixado no próprio texto normativo (termo final cronológico determinado).
+  - **Lei excepcional:** Vigora enquanto persistirem circunstâncias anormais que motivaram sua edição (como guerra, comoção intestina ou calamidade pública), perdendo a vigência quando cessada a situação fática, sem prazo prefixado em calendário.
+- **Ultra-atividade legal (art. 3º do CP):** Ambas as modalidades aplicam-se aos fatos praticados durante seu período de vigência, ainda que o processo ou o julgamento ocorram após o encerramento do prazo ou cessadas as circunstâncias determinantes. O dispositivo impede a frustração da tutela penal pelo mero retardamento da marcha processual.
+- **Autorrevogação vs *Abolitio criminis* superveniente** *(doutrina, sem lastro em lei)*: A expiração do prazo ou o restabelecimento da normalidade constitui termo resolutivo natural, subsistindo a punibilidade dos atos pretéritos. Contudo, se sobrevier ulterior lei ordinária que desaprove abstratamente a conduta (mudança de juízo de valor ético-social), ocorre autêntica *abolitio criminis*, impondo-se a retroatividade benéfica.
+
+> [!tip]- Lupa: ultra-atividade gravosa autorizada por lei vs abolitio superveniente
+> - A ultra-atividade da lei excepcional ou temporária é expressamente autorizada pelo art. 3º do CP como exceção legal à regra geral da retroatividade da norma revogadora.
+> - O término de vigência pelo implemento da condição temporal não equivale a descriminalização; os atos perpetrados sob sua vigência permanecem plenamente puníveis.
+
+> [!quote]- Texto literal: Art. 3º do CP
 > Art. 3º - A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.
-        
+
 #### Tempo do Crime (art. 4º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4234?indice=1&materia=4228)
 
-- Art. 4º: <mark>teoria da atividade</mark>, o crime se considera praticado no momento da ação ou omissão, ainda que o resultado venha depois (Estratégia · Aplicação, p. 4).
-- Crime permanente e crime continuado: aplica-se a lei vigente ao fim da permanência ou no último ato, ainda que mais grave (Súm. 711 do STF). Não há retroatividade, porque o crime ainda estava sendo praticado quando a lei entrou em vigor (p. 4–5, 15).
-- Mnemônico do PDF: "LUTA", Lugar = Ubiquidade, Tempo = Atividade (p. 16).
+Para a determinação do momento da consumação temporal da infração, o Código Penal adotou expressamente a **Teoria da Atividade**:
 
-> [!quote]- Texto literal: Art. 4º do CP; Súmula 711 do STF (Estratégia · Aplicação, p. 14–15)
+- **Teoria da Atividade (art. 4º do CP):** Considera-se praticado o crime no momento da ação ou omissão delitiva, ainda que em data ou momento diverso venha a produzir-se o resultado material consumativo.
+  - Fixa a aferição da imputabilidade penal do agente (art. 27 do CP) e a lei penal substancial aplicável no instante exato da conduta física ou omissiva.
+  - *Teorias do confronto (doutrina, sem lastro em lei):* Contrapõe-se à teoria do resultado (fixação no evento lesivo) e à teoria da ubiquidade ou mista (qualquer dos dois momentos). O direito brasileiro consagrou a **atividade para o tempo** (art. 4º) e a **ubiquidade para o lugar** (art. 6º).
+- **Crimes permanentes e crimes continuados (Súmula 711 do STF):**
+  - Nos crimes permanentes (cuja consumação se protrai no tempo por vontade do autor) e nos crimes continuados (série homogênea de delitos regida pelo art. 71 do CP), aplica-se a lei penal superveniente mais gravosa se a sua vigência for anterior à cessação da permanência ou da continuidade.
+  - Inexiste afronta ao princípio da irretroatividade da lei penal mais gravosa: o agente manteve a execução criminosa sob a égide do novo diploma legal já em pleno vigor.
+
+> [!tip]- Lupa: confronto Tempo (Atividade) x Lugar (Ubiquidade) e Súmula 711 do STF
+> - **Critério de fixação:** No tempo, adota-se a conduta (*ação ou omissão*); o resultado posterior não desloca o marco temporal de vigência da lei.
+> - **Crime continuado e permanente:** A incidência da norma penal mais severa sobre o crime que perdura não configura retroatividade vedada; a lei já estava em vigor enquanto a conduta subsistia (Súmula 711 do STF).
+
+> [!quote]- Texto literal: Art. 4º do CP; Súmula 711 do STF
 > Art. 4º - Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.
->
+> 
 > Súmula 711 do STF: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.
 
 > [!info]- Ponte
-> - [[P1 - Penal#Jurisprudência de Tribunais Superiores]]: o caso de Alfredo, que guardava droga antes e depois da lei nova, aplica a Súm. 711.
-        
+> - [[P1 - Penal#Lugar do Crime (art. 6º do CP)]]: confronto sistemático entre a Teoria da Atividade (tempo do crime, art. 4º) e a Teoria da Ubiquidade (lugar do crime, art. 6º).
+> - [[P1 - Penal#Jurisprudência de Tribunais Superiores]]: aplicação da Súmula 711 do STF na permanência delitiva e continuidade infracional.
+
 #### Da Contagem dos Prazos (arts. 10 e 11 do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3087?indice=1&materia=4228)
 
-- Art. 10: <mark>o dia do começo inclui-se no cômputo</mark>; dias, meses e anos contam-se pelo calendário comum, sem importar se o mês tem 28 ou 31 dias (Estratégia · Aplicação, p. 38). Prescrição e decadência são prazos penais e seguem essa regra (p. 38). Exemplo do PDF (p. 39): crime consumado em 10/05/2022, prescrição de 8 anos → o último dia é 09/05/2030.
-- Art. 11: desprezam-se as frações de dia nas penas privativas de liberdade e restritivas de direitos e, na multa, as frações de "cruzeiro" (hoje, os centavos) (p. 39).
+A disciplina dos prazos e frações no Código Penal possui regras próprias voltadas ao direito material:
 
-> [!quote]- Texto literal: Arts. 10 e 11 do CP (Estratégia · Aplicação, p. 49)
+- **Contagem de prazos penais materiais (art. 10 do CP):**
+  - **Inclusão do dia do começo:** O dia inicial inclui-se no cômputo do prazo penal substantivo, computando-se por inteiro ainda que fracionário.
+  - **Calendário comum (calendário gregoriano):** A contagem de dias, meses e anos observa as datas civis de calendário, sem conversão fixa em períodos padronizados de 30 ou 365 dias corridos. O mês finda no dia equivalente do mês subsequente (ou no último dia útil caso inexista dia idêntico, v.g., 28 ou 29 de fevereiro).
+  - **Imutabilidade em dias não úteis:** Os prazos de direito penal material não se prorrogam para o primeiro dia útil subsequente se o termo final recair em sábado, domingo ou feriado (diversamente dos prazos processuais penais).
+  - Aplica-se expressamente aos prazos de prescrição (arts. 109 a 119) e de decadência do direito de queixa ou representação (art. 103 do CP).
+- **Frações não computáveis (art. 11 do CP):**
+  - **Penas privativas de liberdade e restritivas de direitos:** Desprezam-se as frações de dia (horas e minutos não são cumpridos na dosimetria final).
+  - **Pena de multa:** Desprezam-se as frações da moeda corrente nacional (centavos).
+
+> [!tip]- Lupa: confronto do prazo penal material (art. 10 do CP) x prazo processual penal (art. 798 do CPP)
+> - **Prazo de direito penal (art. 10 do CP):** Inclui o dia do início e encerra-se com o término do último dia; não admite prorrogação por motivo de feriado ou recesso forense. Exemplo: prazos de prescrição, decadência e cumprimento de pena.
+> - **Prazo processual penal (art. 798, § 1º, do CPP):** Não se computa no prazo o dia do começo, incluindo-se o do vencimento; prorroga-se para o primeiro dia útil seguinte se o termo inicial ou final recair em domingo ou feriado.
+
+> [!quote]- Texto literal: Arts. 10 e 11 do CP
 > Art. 10 - O dia do começo inclui-se no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum.
->
+> 
 > Art. 11 - Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as frações de dia, e, na pena de multa, as frações de cruzeiro.
-        
+
+> [!info]- Ponte
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: cômputo dos prazos extintivos de prescrição penal e parcelamentos pelo calendário comum do art. 10.
+
 #### Conflito Aparente de Normas Penais (art. 12 do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4235?indice=1&materia=4228)
 
-- O art. 12 manda aplicar as regras gerais do CP às leis especiais quando estas não dispuserem de outro modo. Para o PDF, isso é aplicação subsidiária do CP, não o princípio da especialidade (Estratégia · Aplicação, p. 46).
-- O conflito é só "aparente": dois tipos parecem incidir, mas só um se aplica, e quatro critérios resolvem (p. 45–48):
+O Código Penal disciplina no art. 12 o postulado de **supletividade e subsidiariedade das regras gerais**:
 
-| Critério | Quando se usa | Exemplo do PDF |
-| --- | --- | --- |
-| Especialidade | A norma especial tem todos os elementos da geral e mais algum; vale mesmo se a pena for menor | Furto qualificado pela destreza × furto simples; infanticídio × homicídio (p. 45–46) |
-| Subsidiariedade | Uma norma é mais ampla e a outra fica de "soldado de reserva"; pode ser expressa ou tácita | Expressa: art. 314 ("se o fato não constitui crime mais grave"); tácita: constrangimento ilegal absorvido pelo roubo (p. 46–47) |
-| Consunção | Um fato absorve os outros: crime progressivo, progressão criminosa (no mesmo contexto), antefato e pós-fato impuníveis | Invadir a casa para furtar; quebrar depois o celular furtado (p. 47) |
-| Alternatividade | Tipo misto alternativo: várias condutas no mesmo contexto são um crime só | Art. 213, conjunção carnal e outro ato libidinoso na mesma empreitada (p. 48) |
+- **Alcance do art. 12 do CP:** As regras estabelecidas na Parte Geral do Código Penal (arts. 1º a 120) aplicam-se subsidiariamente aos fatos incriminados por legislações penais extravagantes especiais (v.g., Lei 8.137/1990, crimes de trânsito, crimes licitatórios), ressalvada disposição especial em sentido contrário no próprio diploma extravagante.
+- **Princípios de resolução do conflito aparente de normas** *(doutrina, sem lastro em lei)*: Ocorre conflito aparente quando uma única conduta parece enquadrar-se formalmente em mais de um preceito incriminador, solucionando-se pela incidência de um dos quatro postulados:
 
-> [!quote]- Texto literal: Art. 12 do CP (Estratégia · Aplicação, p. 49)
+| Critério de solução | Fundamento conceitual *(doutrina)* | Hipótese de aplicação |
+| :--- | :--- | :--- |
+| **Princípio da Especialidade** (*lex specialis derogat legi generali*) | A norma penal especial congrega todos os elementos estruturais da norma geral, acrescida de elemento específico especializante. | Prevalece a norma especial sobre a norma geral, ainda que a pena prevista para a figura especial seja mais branda (princípio orientador da relação entre a Lei 8.137/1990 e o estelionato do CP). |
+| **Princípio da Subsidiariedade** (*lex primaria derogat legi subsidiariae*) | A norma primária afasta a norma subsidiária, que opera como mero preceito de reserva (*soldado de reserva*). | - **Subsidiariedade expressa:** Cláusula expressa do próprio tipo (v.g., art. 132 do CP: "se o fato não constitui crime mais grave").<br>- **Subsidiariedade tácita:** Quando a conduta menos grave constitui estágio intermediário ou acessório de delito mais severo. |
+| **Princípio da Consunção / Absorção** (*lex consumens derogat legi consumptae*) | O delito mais amplo consome o fato que serviu exclusivamente de meio necessário ou etapa executória prévia ou posterior. | Compreende o crime progressivo, a progressão criminosa, o antefato impunível e o pós-fato impunível.<br>⚠️ **Súmula 17 do STJ:** Quando a falsidade se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvida. |
+| **Princípio da Alternatividade** | Aplica-se aos crimes de ação múltipla ou de conteúdo variado (tipos mistos alternativos com múltiplos núcleos verbais). | A prática de diversas condutas nucleares em um mesmo contexto fático contra idêntico objeto consubstancia crime único. |
+
+> [!tip]- Lupa: quadro esquemático dos critérios de solução do conflito aparente
+> - **Especialidade:** Confronto em abstrato entre tipos penais que tutelam a mesma conduta com requisitos adicionais.
+> - **Subsidiariedade:** Norma subsidiária funciona como elemento de garantia, incidindo quando o delito mais gravoso não se aperfeiçoar.
+> - **Consunção:** Nexo instrumental concreto de meio para fim (Súmula 17 do STJ: crime-meio que exaure sua potencialidade lesiva no crime-fim fica absorvido).
+> - **Alternatividade:** Multiplicidade de verbos no mesmo tipo penal executados na mesma empreitada fática.
+
+> [!quote]- Texto literal: Art. 12 do CP; Súmula 17 do STJ
 > Art. 12 - As regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, se esta não dispuser de modo diverso.
-        
+> 
+> Súmula 17 do STJ: Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.
+
+> [!info]- Ponte
+> - [[P1 - Penal#- Crimes contra a Ordem Tributária]]: aplicação supletiva das regras gerais da Parte Geral do CP (art. 12) aos tipos da Lei 8.137/1990.
+> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: aplicação do princípio da consunção entre crimes de falso e fraudes patrimoniais (Súmula 17 do STJ).
+
 ### Aplicação da Lei Penal no Espaço (arts. 6º a 9º do CP)
-    
+
 #### Lugar do Crime (art. 6º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4236?indice=1&materia=4228)
 
-- Art. 6º: <mark>teoria da ubiquidade</mark>, o lugar do crime é tanto onde ocorreu a ação ou omissão, no todo ou em parte, quanto onde se produziu ou deveria produzir-se o resultado (Estratégia · Aplicação, p. 16).
-- A regra só importa nos crimes à distância, que envolvem mais de um país. Se tudo ocorreu no Brasil, em comarcas diferentes, a questão é de competência, do processo penal (p. 16).
-- Exemplo do PDF (p. 16): de Madri, José manda uma carta-bomba a Maria, no Rio; ela sobrevive → o Brasil é lugar do crime, porque o resultado deveria ocorrer aqui.
+Para a delimitação da soberania penal em relação ao território internacional nos chamados crimes à distância ou de espaço máximo, o Código Penal adotou expressamente a **Teoria da Ubiquidade** (ou mista):
 
-> [!quote]- Texto literal: Art. 6º do CP (Estratégia · Aplicação, p. 29)
+- **Teoria da Ubiquidade (art. 6º do CP):** Considera-se praticado o crime tanto no local em que ocorreu a conduta física (ação ou omissão), no todo ou em parte, quanto no local em que se produziu ou deveria produzir-se o resultado lesivo consumativo.
+  - Fixa a competência internacional da Justiça brasileira frente a outras nações estrangeiras quando o iter delitivo transpassar fronteiras soberanas.
+  - *Distinção crucial (doutrina, sem lastro em lei):* A regra do art. 6º do CP restringe-se a infrações internacionais. Não se aplica para a definição da competência interna entre comarcas ou estados da federação brasileira (crimes plurilocais internos); a competência de direito processual penal rege-se pelo **lugar da consumação** (teoria do resultado, art. 70 do Código de Processo Penal: "A competência será, de regra, determinada pelo lugar em que se consumar a infração").
+
+> [!tip]- Lupa: confronto de teorias do lugar do crime e competência processual
+> - **Lugar do crime internacional (art. 6º do CP):** Adota a **Ubiquidade** (conduta ou resultado); basta que qualquer das etapas tenha ocorrido no território nacional para incidir a lei penal brasileira.
+> - **Tempo do crime (art. 4º do CP):** Adota a **Atividade** (momento da ação ou omissão, irrelevante a data do resultado).
+> - **Competência territorial interna (art. 70 do CPP):** Adota o **Resultado** (local onde se consumou a infração ou onde foi praticado o último ato de execução na tentativa).
+
+> [!quote]- Texto literal: Art. 6º do CP
 > Art. 6º - Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.
-        
+
+> [!info]- Ponte
+> - [[P1 - Penal#Tempo do Crime (art. 4º do CP)]]: confronto entre a Teoria da Atividade (tempo do crime, art. 4º) e a Teoria da Ubiquidade (lugar do crime, art. 6º).
+
 #### Princípio da Territorialidade (art. 5º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4237?indice=1&materia=4228)
 
-- Art. 5º: territorialidade como regra, mas "temperada", porque tratados e regras internacionais (como as imunidades diplomáticas) podem afastar a lei brasileira de um crime cometido aqui, a intraterritorialidade (Estratégia · Aplicação, p. 17).
-- Território: solo, rios, lagos, mares interiores, ilhas e subsolo; mar territorial de 12 milhas; espaço aéreo (p. 17–18).
-- § 1º, extensão do território: <mark>embarcações e aeronaves brasileiras públicas ou a serviço do governo, onde quer que estejam</mark>; as brasileiras mercantes ou privadas, só em alto-mar ou no espaço aéreo correspondente (p. 18). § 2º: crime a bordo de aeronave ou embarcação estrangeira privada em pouso, voo, porto ou mar territorial brasileiro → lei brasileira (p. 18).
-- Passagem inocente (Convenção de Montego Bay): não se aplica a lei brasileira ao crime a bordo de embarcação que só atravessa o mar territorial, sem afetar bem jurídico nacional; se o Brasil é o destino, o princípio não incide (p. 19).
-- ⚠️ Embaixada não é extensão do país que representa: a embaixada da França no Brasil é território brasileiro (p. 19).
+O Código Penal adota como postulado basilar o **Princípio da Territorialidade Temperada ou Mitigada**:
 
-> [!quote]- Texto literal: Art. 5º do CP (Estratégia · Aplicação, p. 29)
+- **Territorialidade mitigada (art. 5º, *caput*, do CP):** Aplica-se a lei brasileira a todas as infrações penais cometidas no território nacional, ressalvadas as disposições consagradas em convenções, tratados e regras de direito internacional (v.g., imunidades diplomáticas consagradas na Convenção de Viena).
+  - **Espaço geográfico material:** Compreende o solo continental, rios, lagos, mares interiores, ilhas, o mar territorial brasileiro com largura de 12 milhas marítimas (Lei 8.617/1993) e o respectivo espaço aéreo correspondente.
+- **Extensão do território nacional por ficção legal (art. 5º, § 1º, do CP):**
+  - **Embarcações e aeronaves públicas ou a serviço do governo brasileiro:** Equiparam-se ao território nacional de forma absoluta, **onde quer que se encontrem** (inclusive em águas territoriais, portos, aeroportos ou espaço aéreo de jurisdição estrangeira).
+  - **Embarcações e aeronaves brasileiras privadas ou mercantes:** Equiparam-se ao território nacional apenas e tão somente quando se achem em **alto-mar** ou no **espaço aéreo internacional correspondente**. Ingressando em águas ou espaço de soberania estrangeira, submetem-se à jurisdição penal do respectivo Estado costeiro/local.
+- **Embarcações e aeronaves privadas estrangeiras no Brasil (art. 5º, § 2º, do CP):** Sujeitam-se expressamente à lei penal brasileira as infrações a bordo de aeronaves ou embarcações privadas estrangeiras achando-se aquelas em pouso no território nacional ou em voo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil.
+  - *Direito de passagem inocente (Convenção de Montego Bay):* Afasta-se a jurisdição penal brasileira nos crimes a bordo de navio estrangeiro mercante em mera passagem inofensiva e contínua pelo mar territorial, desde que o delito não afete a paz, a ordem pública ou a segurança do Estado costeiro.
+- *Natureza jurídica das sedes diplomáticas (doutrina, sem lastro em lei):* Embaixadas e consulados de governos estrangeiros situados no Brasil **constituem território brasileiro**. O que lhes confere proteção não é ficção de extraterritorialidade física, mas sim prerrogativa de **inviolabilidade pessoal e predial** decorrente da Convenção de Viena.
+
+> [!tip]- Lupa: embarcações e aeronaves públicas x privadas e embaixadas
+> - **Nave pública brasileira:** Sempre território brasileiro por extensão, em qualquer quadrante geográfico do planeta.
+> - **Nave privada brasileira:** Só é extensão do território se estiver em alto-mar ou no espaço aéreo neutro; aportada em porto estrangeiro, rege-se pela soberania estrangeira local.
+> - **Embaixada estrangeira no Brasil:** É solo e território brasileiro; crimes ali praticados são julgados pela jurisdição penal brasileira, salvo se o autor ou vítima forem acobertados por imunidade diplomática pessoal.
+
+> [!quote]- Texto literal: Art. 5º do CP
 > Art. 5º - Aplica-se a lei brasileira, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido no território nacional.
 > § 1º - Para os efeitos penais, consideram-se como extensão do território nacional as embarcações e aeronaves brasileiras, de natureza pública ou a serviço do governo brasileiro onde quer que se encontrem, bem como as aeronaves e as embarcações brasileiras, mercantes ou de propriedade privada, que se achem, respectivamente, no espaço aéreo correspondente ou em alto-mar.
 > § 2º - É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações estrangeiras de propriedade privada, achando-se aquelas em pouso no território nacional ou em vôo no espaço aéreo correspondente, e estas em porto ou mar territorial do Brasil.
-        
+
 #### Princípio da Extraterritorialidade (art. 7º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/4238?indice=1&materia=4228)
 
-- Antes de pensar em extraterritorialidade, pergunte se o crime ocorreu no Brasil, inclusive por extensão. Se ocorreu, a regra é a territorialidade e a questão acaba aí (Estratégia · Aplicação, p. 20).
+A extraterritorialidade penal disciplina as situações em que a lei brasileira incide sobre delitos cometidos inteiramente fora do território nacional, desdobrando-se em três regimes jurídicos estritos:
 
-Hipóteses do art. 7º (Estratégia · Aplicação, p. 20–27):
+| Modalidade | Hipóteses legais (art. 7º do CP) | Princípio informador *(doutrina)* | Requisitos e condições de aplicação |
+| :--- | :--- | :--- | :--- |
+| **Extraterritorialidade Incondicionada** (art. 7º, I) | **a)** Crimes contra a vida ou a liberdade do Presidente da República.<br>**b)** Crimes contra o patrimônio ou a fé pública da União, DF, Estado, Território, Município, empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público.<br>**c)** Crimes contra a administração pública, por quem está a seu serviço.<br>**d)** Crimes de genocídio, quando o agente for brasileiro ou domiciliado no Brasil. | - Alíneas *a*, *b* e *c*: **Princípio da Defesa, Real ou de Proteção**.<br>- Alínea *d*: **Princípio da Personalidade Ativa ou do Domicílio**. | **Nenhum requisito ou condição.**<br>O agente é processado e punido segundo a lei brasileira **ainda que absolvido ou condenado no estrangeiro** (art. 7º, § 1º). Não se aplica o *ne bis in idem* quanto à deflagração da persecução penal. |
+| **Extraterritorialidade Condicionada** (art. 7º, II) | **a)** Crimes que, por tratado ou convenção, o Brasil se obrigou a reprimir.<br>**b)** Crimes praticados por brasileiro fora do país.<br>**c)** Crimes praticados em aeronaves ou embarcações brasileiras mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados. | - Alínea *a*: **Princípio da Justiça Universal ou Cosmopolita**.<br>- Alínea *b*: **Princípio da Personalidade Ativa**.<br>- Alínea *c*: **Princípio da Representação, Pavilhão ou Bandeira Subsidiária**. | Exige o concurso cumulativo de **todas as 5 condições** do art. 7º, § 2º:<br>1. Entrar o agente no território nacional;<br>2. Ser o fato punível também no país em que foi praticado (*dupla tipicidade*);<br>3. Estar o delito incluído entre aqueles que autorizam a extradição pela lei brasileira;<br>4. Não ter sido o agente absolvido no estrangeiro nem ter aí cumprido a pena;<br>5. Não ter sido o agente perdoado no exterior nem estar extinta a punibilidade, segundo a lei mais favorável. |
+| **Extraterritorialidade Hipercondicionada** (art. 7º, § 3º) | Crime cometido por cidadão **estrangeiro contra cidadão brasileiro**, fora do Brasil. | **Princípio da Personalidade Passiva** (tutela penal do nacional no estrangeiro). | Exige cumulativamente **as 5 condições do § 2º**, acrescidas de **duas condições específicas**:<br>1. Não ter sido pedida ou ter sido negada a extradição do agente;<br>2. Haver expressa requisição do Ministro da Justiça. |
 
-| Tipo | Crimes | Princípio | Condições |
-| --- | --- | --- | --- |
-| Incondicionada (I) | Contra a vida ou a liberdade do Presidente; contra o patrimônio ou a fé pública da União, DF, Estado, Território, Município, empresa pública, SEM, autarquia ou fundação pública; contra a administração pública por quem está a seu serviço | Defesa (proteção) | Nenhuma; pune ainda que absolvido ou condenado no estrangeiro (§ 1º) |
-| Incondicionada (I) | Genocídio, quando o agente é brasileiro ou domiciliado no Brasil | Personalidade ativa / domicílio | Nenhuma |
-| Condicionada (II) | Que o Brasil se obrigou por tratado a reprimir; praticados por brasileiro; em aeronave ou embarcação brasileira privada no estrangeiro, quando lá não julgados | Justiça universal; personalidade ativa; bandeira | As cinco do § 2º, todas |
-| Hipercondicionada (§ 3º) | Estrangeiro contra brasileiro, fora do Brasil | Personalidade passiva | As cinco do § 2º + extradição não pedida ou negada + requisição do Ministro da Justiça |
+> [!tip]- Lupa: escala e gradação das condições do art. 7º do CP
+> - **Incondicionada (inciso I):** Bem jurídico vital do Estado brasileiro (vida do Presidente, patrimônio público, administração em serviço). Aplica-se a lei nacional irrestritamente, mesmo que o agente já tenha sido julgado e absolvido no exterior.
+> - **Condicionada (inciso II):** Interesse mediato brasileiro ou compromisso multinacional. Exige a presença concomitante dos cinco requisitos do § 2º (se absolvido ou perdoado lá fora, não responde aqui).
+> - **Hipercondicionada (§ 3º):** Estrangeiro praticando delito contra brasileiro no estrangeiro. Exige todas as cinco condições do § 2º mais a ausência de extradição e requisição ministerial formal.
 
-- Condições do § 2º, cumulativas: entrar o agente no território nacional; ser o fato punível também onde foi praticado (dupla tipicidade); ser crime que admite extradição; não ter sido absolvido nem cumprido a pena lá fora; não ter sido perdoado nem estar extinta a punibilidade, pela lei mais favorável (p. 27).
-- No inciso I, a pena cumprida lá fora é abatida ou atenua a daqui (art. 8º), para evitar a dupla punição (p. 23).
-- ⚠️ Crime a bordo de aeronave pública brasileira no exterior, ou de aeronave privada brasileira em alto-mar, é caso de territorialidade (extensão do território), não de bandeira (p. 25).
-
-> [!quote]- Texto literal: Art. 7º do CP (Estratégia · Aplicação, p. 29–30)
-> Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro: I - os crimes: a) contra a vida ou a liberdade do Presidente da República; b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público; c) contra a administração pública, por quem está a seu serviço; d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil; II - os crimes: a) que, por tratado ou convenção, o Brasil se obrigou a reprimir; b) praticados por brasileiro; c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.
+> [!quote]- Texto literal: Art. 7º do CP
+> Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro:
+> I - os crimes:
+> a) contra a vida ou a liberdade do Presidente da República;
+> b) contra o patrimônio ou a fé pública da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;
+> c) contra a administração pública, por quem está a seu serviço;
+> d) de genocídio, quando o agente for brasileiro ou domiciliado no Brasil;
+> II - os crimes:
+> a) que, por tratado ou convenção, o Brasil se obrigou a reprimir;
+> b) praticados por brasileiro;
+> c) praticados em aeronaves ou embarcações brasileiras, mercantes ou de propriedade privada, quando em território estrangeiro e aí não sejam julgados.
 > § 1º - Nos casos do inciso I, o agente é punido segundo a lei brasileira, ainda que absolvido ou condenado no estrangeiro.
-> § 2º - Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições: a) entrar o agente no território nacional; b) ser o fato punível também no país em que foi praticado; c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição; d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena; e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável.
-> § 3º - A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior: a) não foi pedida ou foi negada a extradição; b) houve requisição do Ministro da Justiça.
+> § 2º - Nos casos do inciso II, a aplicação da lei brasileira depende do concurso das seguintes condições:
+> a) entrar o agente no território nacional;
+> b) ser o fato punível também no país em que foi praticado;
+> c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a extradição;
+> d) não ter sido o agente absolvido no estrangeiro ou não ter aí cumprido a pena;
+> e) não ter sido o agente perdoado no estrangeiro ou, por outro motivo, não estar extinta a punibilidade, segundo a lei mais favorável.
+> § 3º - A lei brasileira aplica-se também ao crime cometido por estrangeiro contra brasileiro fora do Brasil, se, reunidas as condições previstas no parágrafo anterior:
+> a) não foi pedida ou foi negada a extradição;
+> b) houve requisição do Ministro da Justiça.
 
-> [!tip]- Lupa: quantas condições o art. 7º exige
-> **A ideia em uma frase:** quanto mais distante o fato está do interesse brasileiro, mais condições a lei exige para alcançá-lo.
->
-> **O passo a passo:** (1) aconteceu no Brasil, inclusive por extensão? → art. 5º, e pare; (2) está no inciso I? → aplica-se a lei brasileira sem condição, mesmo que o agente tenha sido absolvido lá fora; (3) está no inciso II? → precisa das cinco condições do § 2º, todas; (4) é estrangeiro contra brasileiro lá fora? → as cinco, mais a extradição não pedida ou negada e a requisição do Ministro da Justiça. Exemplo do PDF (p. 27): Maria faz um aborto legal na Holanda → falta a dupla tipicidade, e a lei brasileira não se aplica.
->
-> **O erro clássico:** tratar como extraterritorialidade o crime em aeronave pública brasileira no exterior (é território por extensão) e esquecer que, no inciso I, a absolvição no estrangeiro não impede o processo aqui.
-        
 #### Pena Cumprida no Estrangeiro (art. 8º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/2239?indice=1&materia=4228)
 
-- Art. 8º: <mark>pena idêntica cumprida lá fora é computada (abatida); pena diversa atenua a imposta aqui</mark> (Estratégia · Aplicação, p. 37). Prevalece que o artigo existe para evitar o *bis in idem*; há quem o veja como exceção ao princípio (p. 38).
+A fim de evitar a dupla punição material pelo mesmo delito e homenagear o princípio do *ne bis in idem* na fase de dosimetria e execução da pena, o Código Penal estabelece no art. 8º regras vinculantes de detração internacional:
 
-> [!quote]- Texto literal: Art. 8º do CP (Estratégia · Aplicação, p. 49)
+- **Penas idênticas:** A pena privativa de liberdade ou de multa cumprida no estrangeiro **é computada** na pena imposta no Brasil (desconto e abatimento exato, dia a dia, da sanção já cumprida fora do país).
+- **Penas diversas:** A pena cumprida no exterior **atenua** a sanção penal imposta no Brasil (o magistrado reduz equitativamente o montante da penalidade fixada na condenação nacional).
+- *Aplicação na extraterritorialidade incondicionada:* Como o art. 7º, § 1º, autoriza o julgamento no Brasil mesmo havendo condenação no exterior, é o cômputo do art. 8º que impede o cumprimento cumulativo e desproporcional de duas penas integrais.
+
+> [!tip]- Lupa: compensação integral (penas idênticas) x atenuação judicial (penas diversas)
+> - Se o agente cumpriu 2 anos de reclusão no estrangeiro e foi condenado a 5 anos de reclusão no Brasil pelo mesmo crime: cumpre no Brasil apenas o saldo remanescente de 3 anos (cômputo de penas homogêneas).
+> - Se cumpriu pena de multa ou restritiva no estrangeiro e é condenado a reclusão no Brasil: o magistrado atenua a sanção corporal imposta na sentença.
+
+> [!quote]- Texto literal: Art. 8º do CP
 > Art. 8º - A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.
-        
+
 #### Eficácia de Sentença Penal Estrangeira (art. 9º do CP)
 - [ ] status [dom:: 4] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/2182?indice=1&materia=4228)
 
-- Art. 9º: a sentença estrangeira pode ser homologada no Brasil para (I) obrigar à reparação do dano, restituições e outros efeitos civis, a pedido da parte interessada; (II) sujeitar o condenado a medida de segurança, se houver tratado de extradição ou, na falta, requisição do Ministro da Justiça (Estratégia · Aplicação, p. 39–40). A homologação é do STJ (art. 105, I, "i", da CF) (p. 40).
-- ⚠️ Não se homologa sentença estrangeira para cumprir pena, ato de soberania do Estado (p. 41).
-- Súm. 420 do STF: exige prova do trânsito em julgado; cresce o entendimento de que estaria superada pelo art. 963, III, do CPC, que pede só que a decisão seja eficaz no país de origem (p. 40–41).
-- ⚠️ Para gerar reincidência (art. 63), impedir *sursis* ou pesar no livramento condicional, a sentença estrangeira não precisa de homologação; basta a prova do trânsito em julgado (p. 41).
+A validação de decisões judiciais proferidas por juízos estrangeiros para produção de efeitos diretos em território nacional submete-se ao instituto da **homologação judicial de sentença estrangeira**, cuja competência privativa pertence ao **Superior Tribunal de Justiça** (CF art. 105, I, "i"):
 
-> [!quote]- Texto literal: Art. 9º do CP; Súmula 420 do STF (Estratégia · Aplicação, p. 40, 49–50)
-> Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas consequências, pode ser homologada no Brasil para: I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis; II - sujeitá-lo a medida de segurança. Parágrafo único - A homologação depende: a) para os efeitos previstos no inciso I, de pedido da parte interessada; b) para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça.
->
+- **Hipóteses taxativas de homologação (art. 9º do CP):** A sentença criminal estrangeira pode ser homologada no Brasil exclusivamente para:
+  - **I - Efeitos civis:** Obrigar o condenado à reparação do dano patrimonial, às restituições e a outros efeitos secundários civis (art. 9º, I). Depende estritamente de requerimento formal da **parte interessada** (art. 9º, parágrafo único, "a").
+  - **II - Medida de segurança:** Submeter o inimputável ou semi-imputável a tratamento ou medida de segurança privativa ou restritiva (art. 9º, II). Depende da existência de **tratado de extradição** com o Estado de origem ou, na sua ausência, de **requisição do Ministro da Justiça** (art. 9º, parágrafo único, "b").
+- **Vedação de homologação para cumprimento de pena privativa de liberdade:** O ordenamento jurídico brasileiro veda a homologação de sentença alienígena para o mero cumprimento de pena de prisão no Brasil, em respeito à soberania estatal.
+- **Trânsito em julgado (Súmula 420 do STF):** A homologação exige comprovação cabal do trânsito em julgado formal da decisão no país em que foi proferida.
+- **Produção de efeitos penais secundários sem necessidade de homologação:** Para gerar **reincidência** (art. 63 do CP) ou impedir a concessão de suspensão condicional da pena (*sursis*), a condenação penal estrangeira **não necessita de homologação perante o STJ**; basta a prova documental válida do trânsito em julgado da condenação externa.
+
+> [!tip]- Lupa: rol taxativo do art. 9º x reincidência sem homologação
+> - **Homologação pelo STJ (art. 9º do CP):** Cabível apenas para efeitos civis (reparação do dano a pedido do interessado) e medidas de segurança (tratado ou requisição do MJ). Nunca para cumprimento direto de pena privativa de liberdade.
+> - **Reincidência (art. 63 do CP):** Independe de qualquer procedimento de homologação pelo STJ; comprova-se documentalmente no processo ordinário.
+
+> [!quote]- Texto literal: Art. 9º do CP; Súmula 420 do STF
+> Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as mesmas consequências, pode ser homologada no Brasil para:
+> I - obrigar o condenado à reparação do dano, a restituições e a outros efeitos civis;
+> II - sujeitá-lo a medida de segurança.
+> Parágrafo único - A homologação depende:
+> a) para os efeitos previstos no inciso I, de pedido da parte interessada;
+> b) para os outros efeitos, da existência de tratado de extradição com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de requisição do Ministro da Justiça.
+> 
 > Súmula 420 do STF: Não se homologa sentença proferida no estrangeiro sem prova do trânsito em julgado.
-
 
 ### Lei penal em relação às pessoas
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Sujeito ativo:** em regra, só o ser humano. A pessoa jurídica responde nos crimes ambientais (art. 225, § 3º, da CF; Lei 9.605/98); nos demais, por falta de regulamentação, não (Estratégia · Aplicação, p. 30–31). STF e STJ dispensaram a dupla imputação, mas o STJ exige que a denúncia identifique as pessoas físicas que agiram em nome e proveito da pessoa jurídica (Informativo 18/2024; REsp 610.114-RN) (p. 31–32, 37).
-- **Imunidades diplomáticas** (Convenção de Viena, Decreto 56.435/65): têm caráter funcional e são irrenunciáveis. Imunidade total para agentes diplomáticos e suas famílias e para o pessoal administrativo e técnico da missão, desde que não sejam nacionais nem residentes permanentes no Brasil; o agente consular só tem imunidade para os atos do ofício (o cônsul que agride o vendedor na praia responde) (p. 32–33).
-- **Imunidade parlamentar material** (art. 53 da CF): deputados e senadores são invioláveis, civil e penalmente, por opiniões, palavras e votos ligados ao mandato, ainda que fora do recinto; para o STF, o fato é atípico (p. 33). ⚠️ <mark>O vereador só tem a imunidade material, e só no exercício do mandato e na circunscrição do Município</mark> (art. 29, VIII; RE 600.063/SP) (p. 33–35).
-- **Imunidade formal** (art. 53, §§ 2º e 3º): desde a diplomação, o parlamentar só pode ser preso em flagrante de crime inafiançável, com os autos enviados em 24 horas à Casa, que decide pela maioria dos seus membros; o STF admite também a prisão por sentença condenatória transitada em julgado (p. 34). Recebida a denúncia por crime posterior à diplomação, a Casa pode sustar a ação, por iniciativa de partido nela representado, decidindo em 45 dias; a sustação suspende a prescrição, e os corréus não parlamentares seguem em processo desmembrado (p. 35).
-- Deputados estaduais têm as duas imunidades (art. 27, § 1º). As imunidades são irrenunciáveis e subsistem no estado de sítio, salvo suspensão por dois terços da Casa por ato fora do recinto (p. 35). A Súm. 4 do STF (o parlamentar nomeado ministro mantinha a imunidade) foi cancelada (p. 36).
-- **Sujeito passivo:** o mediato (formal) é sempre o Estado; o imediato é o titular do bem lesado, e o Estado também ocupa esse lugar nos crimes contra a administração. A pessoa jurídica pode ser vítima; mortos e animais não (no vilipêndio a cadáver a vítima é a família; nos crimes contra a fauna, a coletividade). Ninguém é sujeito ativo e passivo da mesma conduta. Quando a vítima é a coletividade, o crime é vago (p. 35–36).
+O princípio da igualdade perante a lei (art. 5º, *caput*, da CF) estabelece a incidência geral do preceito penal a todos os cidadãos, excepcionada unicamente por prerrogativas funcionais expressas de direito constitucional e internacional:
 
-> [!quote]- Texto literal: Art. 53, *caput* e §§ 2º e 3º, e art. 29, VIII, da CF (Estratégia · Aplicação, p. 33–35)
-> Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos. (...) § 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão. § 3º Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação.
->
+- **Sujeitos da relação jurídico-penal:**
+  - **Sujeito ativo:** Em regra, somente a pessoa física humana dotada de higidez mental e maioridade pode ser autora de infração penal.
+    - *Responsabilidade penal da pessoa jurídica:* Excepcionalmente admitida pela Constituição Federal (art. 225, § 3º) e disciplinada exclusivamente na legislação de crimes ambientais (Lei 9.605/1998). A jurisprudência consolidada do STF (RE 548.181/PR) e do STJ superou a exigência da chamada teoria da dupla imputação: a pessoa jurídica pode ser processada e condenada autonomamente em crimes ambientais, sem a obrigatoriedade da persecução simultânea da pessoa física.
+  - **Sujeito passivo:** O sujeito passivo mediato / formal é invariavelmente o Estado, titular do interesse na manutenção da ordem jurídica. O sujeito passivo imediato / material é o titular do bem jurídico lesionado ou ameaçado (pessoa física, pessoa jurídica ou a coletividade). Animais e coisas constituem objeto material da conduta delituosa, figurando a coletividade como sujeito passivo (crimes vagos).
+- **Imunidades Diplomáticas (Convenção de Viena, Decreto 56.435/1965):**
+  - Consubstanciam causa pessoal de exclusão da jurisdição penal nacional (isenção jurisdicional funcional irrenunciável).
+  - Agentes diplomáticos, chefes de missão e seus familiares gozam de **imunidade penal ampla e irrestrita**, abrangendo infrações praticadas no exercício do ofício e atos da vida privada (desde que não sejam nacionais brasileiros ou residentes permanentes).
+  - *Agentes consulares (Decreto 61.078/1967):* Gozam de imunidade funcional restrita aos atos praticados em razão das estritas atribuições oficiais do serviço consular.
+- **Imunidades Parlamentares:**
+  - **Imunidade Material / Real (CF art. 53, *caput*):** Deputados Federais e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
+    - Natureza jurídica: Operada a imunidade material, a conduta torna-se atípica (causa de exclusão da tipicidade penal), abrangendo declarações emitidas dentro do recinto parlamentar (presunção absoluta de nexo funcional) ou fora dele (exigido nexo com o exercício do mandato). Estende-se integralmente aos Deputados Estaduais (CF art. 27, § 1º).
+    - *Vereadores (CF art. 29, VIII; STF RE 600.063/SP):* Possuem inviolabilidade estritamente material, condicionada a dois requisitos cumulativos: (1) estar a manifestação vinculada ao exercício do mandato e (2) ocorrer na circunscrição do respectivo Município. Vereadores não possuem imunidade formal/processual.
+  - **Imunidade Formal / Processual (CF art. 53, §§ 2º a 5º):**
+    - *Prisão:* Desde a diplomação, membros do Congresso Nacional não podem ser presos, salvo em flagrante de crime inafiançável (com remessa dos autos em 24 horas à Casa respectiva para deliberação pela maioria de seus membros).
+    - *Sustação da ação penal:* Recebida a denúncia por crime praticado após a diplomação, o Plenário da Casa respectiva pode, por iniciativa de partido político com representação nela e voto da maioria absoluta, sustar a tramitação da ação penal, o que suspende o prazo prescricional pelo período da legislatura.
+
+> [!tip]- Lupa: imunidade material x imunidade formal de parlamentares e vereadores
+> - **Imunidade material (inviolabilidade):** Protege palavras, votos e opiniões vinculadas ao mandato; afasta o crime (atipicidade). Vereador só tem essa, restrita ao Município e ao mandato.
+> - **Imunidade formal (processual):** Protege contra prisão arbitrária (só flagrante de crime inafiançável) e autoriza a Casa a sustar o andamento da ação penal para crimes pós-diplomação. Exclusiva de deputados e senadores (federais e estaduais); vereador não possui imunidade formal.
+
+> [!quote]- Texto literal: Art. 53, caput e §§ 2º e 3º; Art. 29, VIII, da CF
+> Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
+> § 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão.
+> § 3º Recebida a denúncia contra o Senador ou Deputado, por crime ocorrido após a diplomação, o Supremo Tribunal Federal dará ciência à Casa respectiva, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, poderá, até a decisão final, sustar o andamento da ação.
+> 
 > Art. 29. (...) VIII - inviolabilidade dos Vereadores por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município;
 
 > [!info]- Ponte
-> - [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]]: as imunidades do art. 53 são o estatuto dos congressistas estudado no Poder Legislativo.
+> - [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]]: estatuto dos congressistas e regime constitucional das prerrogativas e imunidades do Poder Legislativo.
 
 ### Interpretação e integração da lei penal
 - [ ] status [dom:: 1] [peso:: 2]
 
-Classificações da interpretação (Estratégia · Aplicação, p. 41–44):
+A hermenêutica penal rege os métodos e limites jurídicos para a apreensão do sentido normativo da lei penal e a solução de lacunas do ordenamento:
 
-| Critério | Espécies | Exemplos do PDF |
-| --- | --- | --- |
-| Quanto ao sujeito | Autêntica (do legislador), doutrinária (dos estudiosos; inclui a exposição de motivos do CP), judicial | Art. 327 como interpretação autêntica (p. 42) |
-| Quanto ao método | Gramatical, lógica ou teleológica, sistemática, analógica, progressiva, histórica | Interpretação analógica: "paga ou promessa de recompensa, ou outro motivo torpe" (art. 121, § 2º, I) (p. 42–43) |
-| Quanto ao resultado | Declaratória, extensiva (a lei disse menos), restritiva (a lei disse mais) | Extensiva: extorsão mediante sequestro abrange cárcere privado; restritiva: arma de fogo inapta não aumenta a pena do roubo (p. 43–44) |
+- **Espécies de interpretação penal** *(doutrina, sem lastro em lei)*:
+  - **Quanto à origem / sujeito:**
+    - *Autêntica ou Legislativa:* Fornecida pelo próprio texto legal (v.g., art. 327 do CP ao conceituar funcionário público para fins penais; art. 150, § 4º, para conceito de casa). Possui força normativa vinculante obrigatória.
+    - *Judicial ou Jurisprudencial:* Construída pelos órgãos do Poder Judiciário na solução dos litígios concretos, enunciados sumulares e teses de repercussão geral.
+    - *Doutrinária:* Formulada pelos juristas e doutrinadores na exegese do direito.
+  - **Quanto aos meios / métodos:**
+    - *Gramatical, literal ou textual:* Apreensão do significado literal e semântico dos vocábulos.
+    - *Teleológica:* Busca da finalidade protetiva do bem jurídico visada pelo preceito legal.
+    - *Sistemática:* Confronto harmônico do preceito com o conjunto do ordenamento jurídico penal e constitucional.
+    - *Histórica:* Investigação da evolução legislativa e dos debates parlamentares de origem.
+    - *Progressiva:* Adequação do tipo penal à evolução moral, científica e tecnológica da sociedade.
+  - **Quanto ao resultado:**
+    - *Declaratória:* A dicção literal da norma coincide rigorosamente com a vontade e o alcance da lei (*mens legis*).
+    - *Extensiva:* A letra da lei disse menos do que seu conteúdo intencional (*lex minus dixit quam voluit*). É plenamente admitida no direito penal substantivo, mesmo contra o acusado, pois visa tão somente revelar o verdadeiro alcance da norma penal existente.
+    - *Restritiva:* A letra da lei disse mais do que pretendia (*lex plus dixit quam voluit*), impondo-se a contenção do seu alcance formal para afastar condutas não abarcadas pelo desvalor típico.
+- **Interpretação analógica vs Analogia (integração):**
+  - **Interpretação analógica (permitida):** Ocorre quando o próprio tipo legal traz uma enumeração casuística exemplificativa, encerrando-a com uma cláusula genérica residual de encerramento (v.g., art. 121, § 2º, I: *"mediante paga ou promessa de recompensa, ou por outro motivo torpe"*). O intérprete extrai o sentido da cláusula genérica a partir dos exemplos fornecidos pelo legislador. É técnica interpretativa regular e perfeitamente válida, inclusive contra o agente.
+  - **Analogia (técnica supletiva de integração):** Instrumento de colmatação de autênticas lacunas involuntárias da legislação penal, aplicando-se ao caso desprovido de disciplina legal a regra positivada para caso assemelhado (*analogia legis*) ou os princípios gerais do direito (*analogia juris*).
+    - ⚠️ **Vedação absoluta da analogia desfavorável (*in malam partem*):** Por força do princípio constitucional da estrita legalidade e da reserva legal absoluta (CF art. 5º, XXXIX; CP art. 1º), é categoricamente proibido empregar a analogia para criar figuras criminosas, agravar penas ou suprimir garantias em desfavor do réu.
+    - **Admissibilidade da analogia favorável (*in bonam partem*):** Admitida pelo ordenamento jurídico quando visa beneficiar o agente, estendendo causas excludentes de ilicitude, culpabilidade ou causas de extinção da punibilidade.
 
-- ⚠️ <mark>Analogia não é interpretação analógica</mark>. A analogia é técnica de integração, usada quando falta norma: aplica-se ao caso uma norma feita para caso semelhante (*analogia legis*) ou um princípio geral do Direito (*analogia juris*). Nunca pode prejudicar o réu (*in malam partem*); a favor dele (*in bonam partem*), pode (p. 44–45).
+> [!tip]- Lupa: interpretação analógica (permitida) x analogia in malam partem (vedada)
+> - **Interpretação analógica:** Há norma legal expressa com fórmula exemplificativa e cláusula genérica. Pode ser favorável ou desfavorável, pois é autêntica interpretação do texto legal.
+> - **Analogia:** Não há norma; existe lacuna legal involuntária. Nunca pode ser utilizada para prejudicar o acusado (*in malam partem*), sendo admitida exclusivamente para beneficiá-lo (*in bonam partem*).
 
+> [!quote]- Texto literal: Art. 1º do CP; CF art. 5º, XXXIX
+> Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
+> 
+> Art. 5º, XXXIX, da Constituição Federal: Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.
 
 ## - Teoria do crime
 
 ### 1 - CRIME 
 - [ ] status [dom:: 3] [peso:: 2]
+
+#### Conceito de crime
+- [ ] status [dom:: 3] [peso:: 2]
+
+> [!warning]- Pendência: conceito de crime ainda na redação antiga
+> O art. 1º do Decreto-Lei 3.914/1941 (Lei de Introdução ao Código Penal) não está no cofre. Reescrever o conceito legal quando o texto oficial entrar; até lá, o trecho abaixo é a versão anterior e não tem lastro em lei confirmado.
 
 Pode ser definido como um **evento de cunho social** cujo entendimento se **divide em três aspectos:**
 
@@ -281,59 +408,97 @@ Pode ser definido como um **evento de cunho social** cujo entendimento se **d
 - **Aspecto Analítico** - por fim, o crime pode ser entendido sob o prisma analítico, **que se divide em três partes**, conhecida como a **TEORIA TRIPARTITE (adotada majoritariamente no Brasil):**
     - <mark style="background:rgba(240, 167, 216, 0.55)">CRIME = FATO TÍPICO + ILÍCITO + CULPÁVEL</mark>
 
-Agora vamos repassar cada um dos **ELEMENTOS** da Teoria Tripartite:
+#### Fato típico: conduta
+- [ ] status [dom:: 3] [peso:: 2]
 
-**1.1 - FATO TÍPICO:** É um dos elementos da Teoria Tripartite e desmembra-se da seguinte forma:
+O Código Penal não define "fato típico"; a decomposição em **conduta + resultado + nexo causal + tipicidade** é doutrinária (doutrina, sem lastro em lei). O que o texto legal fixa é o ponto de partida: <mark style="background:#fff88f">o resultado só é imputável a quem lhe deu causa, e causa é ação ou omissão</mark> (art. 13, caput). Conduta, portanto, é comportamento humano voluntário que se manifesta por ação ou por omissão.
 
-- **Conduta, Resultado, Nexo Causal e Tipicidade.**  
-    - - _**Ou seja, o elemento "Fato Típico" é a junção da conduta + resultado + nexo causal + tipicidade.**_
+As teorias da conduta (doutrina, sem lastro em lei) divergem sobre onde ficam o dolo e a culpa:
 
-**1.1.1 CONDUTA** - pode ser conceituada com base em **3 teorias:**
+| Teoria | Conduta é... | Onde ficam dolo e culpa |
+| --- | --- | --- |
+| Causal-naturalística | Movimento corporal voluntário que produz modificação no mundo | Na culpabilidade |
+| Finalista (Welzel) | Comportamento voluntário dirigido a uma finalidade | No fato típico, dentro da própria conduta |
+| Social | Comportamento humano voluntário com relevância social | Varia conforme a versão adotada |
 
-- **Teoria** **Causal-naturalística:** definida como a sendo a ação humana. **Essa teoria foi superada, pois não levava em consideração o elemento da vontade,** bastando movimento humano para que se configure a conduta.
-    - _**Para essa teoria, o dolo ou a culpa são analisados apenas no elemento da CULPABILIDADE.**_
-- **Teoria Finalista:** teoria construída por **Hans Welzel**. Aqui, a **conduta** é a **ação humana voluntária, positiva ou negativa (omissão),** com vistas a uma determinada finalidade - **Teoria adotada no ordenamento brasileiro**.
-    - **CONDUTA** = soma dos componentes **objetivos (AÇÃO / OMISSÃO)** + componente **subjetivo (VONTADE)**
-- **Teoria Social** - teoria que define a conduta como a ação humana, voluntária e com alguma **significação social**. Essa teoria é criticada justamente por trazer o elemento de significação social, uma vez que esse elemento poderia não ter nenhum significado e a conduta ainda assim ser observada.
+⚠️ A doutrina majoritária associa o Código Penal de 1984 ao finalismo, e é essa a leitura que costuma aparecer nas provas. Isso é leitura doutrinária, não está escrito na lei.
 
-**1.1.2 RESULTADO NATURALÍSTICO** - é a **modificação** produzida **no mundo real** pela conduta praticada pelo agente.
+Quando falta conduta voluntária, não há fato típico (coação física irresistível, atos reflexos, sonambulismo): ver [[#Exclusão do fato típico]].
 
-- Aplica-se o resultado naturalístico **apenas aos crimes materiais**, **não cabendo nos chamados crimes formais e de mera conduta.**
-- Aqui, importa destacar a **classificação dos crimes:**
-    - São vários trazidos pela doutrina, então vamos ressaltar apenas **os mais importantes:**
-        
-        - Crimes Formais, Materiais, de Mera Conduta, Comuns, Próprios, de Mão Própria, Dano, Perigo, Instantâneos, Permanentes, Simples, Complexos, Unissubsistentes, Plurissubsistentes, Crime impossível.
-        - Ainda, definiremos **os mais cobrados:**
-            - Crime **Material**_**:** é aquele que se consuma apenas mediante um resultado naturalístico. Ex.: homicídio - resultado é a morte._
-            - Crime **Formal:** _**não necessita que o resultado naturalístico ocorra** (embora isso possa ocorrer) Ex.: ameaça - aqui, pouco importa se o resultado de ameaçar fez efeito. Restando consumado o crime **pelo simples ato de ameaçar.**_
-        - Crime de **Mera Conduta:** _por mera conduta, entende-se que_ _**não há sequer possibilidade de resultado naturalístico. Ex.: porte ilegal de arma de fogo - não é necessário que haja resultado algum, bastando que exista o porte ilegal para ser considerado crime.**_
+> [!quote]- Texto literal: Art. 13, caput, do CP (Planalto, compilado, inbox L149)
+> Art. 13 - O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
 
-**1.1.3 NEXO DE CAUSALIDADE** - é o **VÍNCULO** entre a **conduta e o resultado** naturalístico **(art. 13 do CP).**
 
-👉 Vejamos as **teorias mais cobradas** em provas acerca do nexo de causalidade:
+#### Resultado e classificação dos crimes
+- [ ] status [dom:: 3] [peso:: 2]
 
-**1.1.3.1 - TEORIA DA EQUIVALÊNCIA DOS ANTECEDENTES**: também conhecida como **_conditio sine qua non,_** ou seja, condição sem a qual. Essa teoria entende, como causa, **toda conduta sem a qual não haveria o resultado**. Desse modo, bastaria retirar a conduta para sabermos se seria possível ou não o resultado.
+**Resultado naturalístico** é a modificação do mundo exterior produzida pela conduta (doutrina, sem lastro em lei). Nem todo crime o exige, e é por isso que a classificação importa:
 
-- - Importa mencionar que as principais críticas recaem justamente em poder atribuir quaisquer causas que possam ter ligação com a conduta, até mesmo as mais absurdas. Ex.: o próprio nascimento do indivíduo.
-    - **Para delimitar um pouco essa teoria, criou-se a figura do dolo.** Então, entende-se, como causa, a conduta imprescindível ao resultado, **desde que praticada com dolo, ou seja, com a vontade de praticá-la.** **[Teoria adotada como regra pelo CP].**
+| Espécie | Resultado naturalístico | Consuma-se | Exemplo |
+| --- | --- | --- | --- |
+| Material | Exigido | Com a ocorrência do resultado | Homicídio, art. 121: "Matar alguem" (resultado: a morte) |
+| Formal | Possível, mas dispensável | Com a conduta, haja ou não o resultado | Ameaça, art. 147 (exemplo ilustrativo (sem lastro): a consumação não depende de a vítima se intimidar) |
+| De mera conduta | Inexistente | Com a própria conduta | Omissão de socorro, art. 135: "Deixar de prestar assistência…" |
 
-**1.1.3.2 - TEORIA DA CAUSALIDADE ADEQUADA**: como o próprio nome sugere, será aplicada, desde que adequada ao caso. **Também adotada pelo CP**, todavia, apenas em algumas situações. Tratam-se, portanto, das **concausas supervenientes relativamente independentes que por si só produzem o resultado.**
+⚠️ A troca clássica é entre formal e mera conduta. No formal, o tipo descreve um resultado que a lei não espera para consumar; na mera conduta, o tipo nem descreve resultado. Os crimes de dano e de perigo, instantâneos, permanentes, próprios e de mão própria são outras classificações doutrinárias e ficam fora desta nota por enquanto.
 
-- - **CONCAUSAS: eventualidades que se operam em paralelo ao ato** do agente em busca do resultado.
-        - absolutamente independentes - essas **não têm ligação** com a conduta do agente. Podem ser preexistentes (já existem antes da conduta); concomitantes (surgem durante a conduta); e supervenientes (surgem após a conduta).
-        - relativamente independentes - são **aquelas que não conseguem, por si só, atingir o resultado**, necessitando da conduta do agente para viabilizar o resultado. Podem também ser preexistentes, concomitantes e supervenientes.
+> [!quote]- Texto literal: tipos usados como exemplo (CP, Planalto, compilado, inbox L1128, L1488 e L1662)
+> Art. 121. Matar alguem:
+>
+> Art. 135 - Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública:
+>
+> Art. 147 - Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave:
 
-**ATENÇÃO!** **A conduta advém tanto de uma ação quanto de uma omissão**. Dessa forma, para que se entenda **o nexo de causalidade nos crimes omissivos,** é preciso dividi-los em dois grupos: **omissivos puros (próprios) e omissivos impuros (impróprios).**
 
-- **Omissivos próprios:** aqueles em que a omissão é a causa da tipicidade do crime. Ex.: deixar de prestar socorro (art. 135 do CP);
-    - **_Destaca-se que pouco importa se houve ou não dano à vítima._**
-- **Omissivos impróprios:** chamados também de crimes comissivos por omissão. **Estes não possuem um tipo penal que estabeleça como crime a omissão**.
-    - Aqui, reponde aquele que, **possuindo o dever de agir**, causar um dano a outrem em razão da sua omissão. Ou seja, tinha que fazer e não. fez. Ex.: mãe que deixa de alimentar o filho e o deixa morrer.
-    - Ao contrário dos casos omissivos próprios, **aqui a análise do resultado é imprescindível**, uma vez que ele será imputado a quem se omitiu. **Não havendo resultado, não há fato a ser imputado.**
-    - **Sobre o "DEVER DE AGIR", o CP estabelece o seguinte:**
-        - _a) tenha por lei obrigação de cuidado, proteção ou vigilância;_
-        - _b) de outra forma, assumiu a responsabilidade de impedir o resultado;_
-        - _c) com o seu comportamento anterior, criou o risco da ocorrência do resultado._
+#### Nexo causal e omissão
+- [ ] status [dom:: 3] [peso:: 2]
+
+O art. 13 resolve três perguntas: o que é causa, quando uma causa nova interrompe a imputação e quando a omissão vale como causa.
+
+- **O que é causa (caput):** <mark style="background:#fff88f">a ação ou omissão sem a qual o resultado não teria ocorrido</mark>. A doutrina chama isso de teoria da equivalência dos antecedentes (*conditio sine qua non*), e o teste usual é eliminar mentalmente a conduta: se o resultado desaparece, ela é causa (doutrina, sem lastro em lei). Como quase tudo é antecedente, o exame de dolo ou culpa contém o excesso (doutrina).
+- **Causa superveniente (§ 1º):** a superveniência de causa **relativamente independente** exclui a imputação do resultado quando **por si só** o produziu. Os fatos anteriores continuam imputados a quem os praticou. A doutrina vê aqui a causalidade adequada, aplicada só a esse caso.
+- **Omissão (§ 2º):** é penalmente relevante quando o omitente **devia e podia** agir para evitar o resultado. O dever de agir incumbe a quem tem por lei obrigação de cuidado, proteção ou vigilância (alínea a), a quem de outra forma assumiu a responsabilidade de impedir o resultado (alínea b) e a quem, com seu comportamento anterior, criou o risco (alínea c).
+
+**Omissão própria × imprópria** (nomes doutrinários):
+
+| | Omissivo próprio | Omissivo impróprio (comissivo por omissão) |
+| --- | --- | --- |
+| Previsão | O próprio tipo descreve a omissão | Não há tipo da omissão; a responsabilidade vem do art. 13, § 2º |
+| Resultado | Dispensável para consumar | Indispensável: sem resultado, não há o que imputar |
+| Quem responde | Qualquer pessoa na situação do tipo | Só o garantidor: quem tinha o dever de agir (alíneas a, b, c) |
+| Exemplo | Art. 135, omissão de socorro | Exemplo ilustrativo (sem lastro): quem tem o dever legal de vigilância sobre uma criança e deixa de impedir o resultado que podia evitar |
+
+> [!tip]- Lupa: concausas, quando o resultado ainda é do agente
+> **A ideia em uma frase:** concausa é a causa que corre ao lado da conduta; o que importa é se ela é independente da conduta e em que momento aparece.
+>
+> **O passo a passo:**
+> 1. A outra causa depende da conduta do agente para produzir o resultado? Se **não** depende, é absolutamente independente e rompe o nexo: o agente responde pelo que praticou, não pelo resultado.
+> 2. Se depende (relativamente independente), olhe o momento. **Preexistente** ou **concomitante**: não rompe, e o agente responde pelo resultado.
+> 3. **Superveniente**: só rompe se produziu o resultado **por si só** (art. 13, § 1º). Se foi desdobramento da própria conduta, não rompe.
+>
+> *Exemplo ilustrativo (sem lastro):* A fere B com faca e B morre. Se B morre de infecção do próprio ferimento, a causa é superveniente, mas não produziu o resultado por si só: A responde pela morte. Se B morre no incêndio da ambulância que o levava, a causa nova produziu a morte por si só: A responde pelos fatos anteriores (a lesão), não pela morte.
+>
+> **O erro clássico:** trocar "relativamente" por "absolutamente", ou afirmar que a causa preexistente sempre afasta a imputação. A lei só prevê a exclusão para a causa **superveniente** que **por si só** produz o resultado.
+
+> [!quote]- Texto literal: Art. 13 do CP, caput, § 1º e § 2º (Planalto, compilado, inbox L149-L163)
+> Art. 13 - O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
+>
+> § 1º - A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.
+>
+> § 2º - A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem:
+>
+> a) tenha por lei obrigação de cuidado, proteção ou vigilância;
+>
+> b) de outra forma, assumiu a responsabilidade de impedir o resultado;
+>
+> c) com seu comportamento anterior, criou o risco da ocorrência do resultado.
+
+
+#### Tipicidade
+- [ ] status [dom:: 3] [peso:: 2]
+
+> [!warning]- Pendência: tipicidade ainda na redação antiga
+> Falta o texto oficial da Súmula 599 do STJ (insignificância é inaplicável aos crimes contra a administração pública) e dos critérios do STF para a insignificância. A Súmula 599 já está registrada em [[P1 - Penal#- Crimes contra a Administração Pública]], e o limite do descaminho (Tema 157 do STJ) em [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]. Reescrever depois de confirmar nos sites do STF e do STJ.
 
 **1.1.4 TIPICIDADE** - Divide-se em formal e material.
 
@@ -345,916 +510,1989 @@ Agora vamos repassar cada um dos **ELEMENTOS** da Teoria Tripartite:
 
 _**Ex.: A aplicação do princípio da insignificância. Entende-se que, embora a conduta seja formalmente crime, por não gerar dano significativo, restaria afastada a tipicidade MATERIAL e, com isso, não haveria crime.**_
 
-**⚠️⚠️⚠️1.1.4.1 DOLO e CULPA**
-
-O Dolo e Culpa são **elementos subjetivos do tipo penal** (tipicidade).  Hans Welzel, com a teoria finalista, transporta esses dois elementos, outrora pertencentes à culpabilidade, **para a tipicidade**, mais especificadamente para a **CONDUTA.** Dessa forma, **a conduta deixa de ser apenas objetiva**, isto é, sinônimo do agir, e passa a se tornar uma **ação dirigida a um fim (lícito ou ilícito).**
-
-**CRIME DOLOSO:**
-
-- Entende-se como dolo a **vontade consciente** de praticar determinada conduta (**dolo direto**), ou a **aceitação do risco** que a conduta pode produzir (**dolo eventual**).
-- O art. 18 do CP traz redação que define o crime doloso, veja:
-    
-    _Art. 18 - Diz-se o crime:_
-    
-    _**Crime doloso**_
-    
-    _I - doloso, quando o **agente quis o resultado ou assumiu o risco de produzi-lo;**_
-    
-**CRIME CULPOSO:** 
-
-- Ao contrário do crime doloso, no crime culposo, embora a conduta do agente tenha uma finalidade (lícita ou ilícita), ela não é dirigida ao tipo penal. Aqui, o crime **existe em razão de uma violação quanto ao dever de cuidado por parte do agente.** Essa violação pode se manifestar de três maneiras:
-    - **Negligência:** ocorre quando se **deixa de fazer algo que deveria ser feito**, ou seja, **falta cautela.**
-    - **Imprudência:** nesse caso, o próprio agir em excesso pode ser causa da imprudência. Existe, portanto, a prática de **atos temerários.**
-    - **Imperícia**: verifica-se a **falta de destreza** na prática de determinada regra profissional.
-    - Dessa forma, veja como o CP define o crime culposo:
-
-_Art. 18 - Diz-se o crime:_
-
-_**Crime culposo**_
-
-_II - culposo, quando o agente deu causa ao resultado por **imprudência, negligência ou imperícia.**_
-
-- **Portanto, a composição do crime culposo se dá do seguinte modo:**
-    - **Conduta voluntária:** é destinada a um fim lícito. Se ilícito, não se deseja alcançar o resultado (senão seria doloso);
-    - **Violação de um dever de cuidado**: são as três hipóteses mencionadas (**negligência, imprudência e imperícia**);
-    - **Resultado involuntário:** não é o pretendido pelo agente. (salvo na **culpa imprópria**). A conduta é voluntária, mas o resultado não;
-    - **Nexo causal:** existe ligação entre a conduta e o resultado fático;
-    - **Tipicidade:** deve haver expressa disposição legal do fato típico. **Ou seja, se não tem previsão, somente pune a conduta DOLOSA. Para responder culposamente, deve estar previsto no tipo penal. _[ex: art. 121, §3º - Homicídio culposo]_**
-    - **Previsibilidade objetiva:** é o que se convencionou de **previsibilidade mediana**, ou seja, fato previsível por um esforço intelectual mediano. Caso esse resultado não seja previsível, o fato será considerado um indiferente penal.
-- **Em relação à culpa, esta pode-se dividir conceitualmente em:**
-    - **Quanto à previsão do resultado:**
-        - **Culpa consciente**: o agente **prevê o resultado**, todavia, **acredita ser impossível** de acontecer.
-            - **CUIDADO!** Embora a culpa consciente se assemelhe muito ao dolo eventual pelo fato de que, em ambos, o resultado é previsível, **não há o que se confundir.** **N****a culpa, o agente, embora preveja o resultado, acredita ser impossível** **de acontecer** (ou seja, no fundo, ele sabe que é possível, mas realmente acredita que não vai acontecer). **Já no** **dolo eventual, por sua vez, o resultado é previsível e o agente sequer se importa em cessá-lo** (o agente sabe que é possível e "não tá nem aí" caso aconteça)
-        - **Culpa inconsciente (_ex ignorantia_):** não há previsão do resultado por parte do agente (ele nem imaginou que poderia acontecer).
-    - **Quanto a intenção de provocar o resultado:**
-        - Culpa própria: não se busca o resultado criminoso. Pode se dividir em consciente e inconsciente.
-            
-        - Culpa imprópria: é aquela em que o agente quer o resultado, mas acredita que está resguardado por alguma excludente. Geralmente ocorre por erro inescusável, isto é, poderia ser evitado, caso houvesse um maior dever de cuidado.
-            
-**CRIME PRETERDOLOSO:**
-
-- - É definido conceitualmente como o crime em que a conduta **dolosa inicial** visa a um determinado tipo penal, todavia, **acaba por cometer ilícito penal ainda mais grave**, entretanto, este, de **maneira culposa.** **O clássico exemplo é o da lesão corporal seguida de morte** [_art. 129, §3º do CP - lesão corporal qualificada pelo resultado morte_]. Perceba que **o dolo inicial é de lesionar**, no entanto, como consequência da imprudência do agente, **ocorre a morte da vítima** [_que, apesar de não ser a sua intenção, aconteceu_].
-
-**⚠️1.1.5 CAUSAS DE EXCLUSÃO DO FATO TÍPICO**
-
-- #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
-O crime **será excluído** **sempre que lhe faltar algum de seus elementos.** As principais causas são as seguintes: 
-
-1. **Coações Física Irresistível (_Vis Absoluta_)** - **exclui a conduta**, uma vez que inexiste vontade por parte do agente;
-2. **Erro de Tipo:** é a representação errônea da realidade. O agente acredita que **um dos elementos essenciais** que compõem o tipo penal **não está presente.**
-    - O erro de tipo é dividido em: **Erro de tipo essencial e erro de tipo acidental. Todavia,**  
-        - **Erro de tipo ESSENCIAL:**
-            - **Inevitável:** afasta o fato típico (afasta o dolo/culpa).
-            - **Evitável:** afasta o dolo, porém é possível a punição a título culposo, se previsto.
-                - **[_No que diz respeito à exclusão do fato típico, apenas o erro de tipo ESSENCIAL e INEVITÁVEL se enquadra nesta hipótese_]**
-                - **⚠_️Ademais, esse estudo ainda será aprofundado mais lá na frente_ ⚠_️_**
-3. **Sonambulismo e atos reflexos** - afasta-se o fato típico, haja vista a **involuntariedade da conduta;**
-4. **Insignificância e adequação social da conduta** - no caso da **insignificância**, o bem protegido carece de ofensa significativa; quanto à **adequação social**, o fato tido como crime é tolerado socialmente, o que **afasta a tipicidade material em ambas as situações**;
-5. **Força da natureza e caso fortuito** - aqui, haverá exclusão do fato típico por **faltar conduta** relevante do ponto de vista penal.
-
-### 2 - CRIME CONSUMADO, TENTADO E IMPOSSÍVEL
+#### Dolo, culpa e preterdolo
 - [ ] status [dom:: 3] [peso:: 2]
 
-O **_Iter_ _Criminis,_** isto é, o “caminho do crime”, divide-se em quatro etapas:
+O art. 18 define as duas formas de elemento subjetivo, e o parágrafo único dá a regra de fechamento: <mark style="background:#fff88f">sem previsão expressa em lei, só se pune o fato praticado com dolo</mark>.
 
-- **Cogitação:** fase inicial, ou seja, o preparo mentalizado daquilo que se pretende realizar;
-- **Atos Preparatórios (conatus remotus)**: são os preparativos para a prática do ato, mas ainda sem cometê-lo;
-    - **Não se pode punir os atos preparatórios,** **salvo se, por si só, configurarem um delito (é o que ocorre no caso do crime de "petrechos de falsificação de moeda")**
-- **Atos Executórios:** são atos que visam à prática delituosa, ou seja, capazes de atingir o resultado pretendido.
-- **Consumação:** o crime atinge sua realização plena.
+- **Crime doloso (art. 18, I):** o agente **quis o resultado** ou **assumiu o risco** de produzi-lo. A doutrina chama a primeira hipótese de dolo direto e a segunda de dolo eventual (teoria da vontade e teoria do assentimento, doutrina sem lastro em lei).
+- **Crime culposo (art. 18, II):** o agente deu causa ao resultado por **imprudência**, **negligência** ou **imperícia**. Pela doutrina: imprudência é agir com excesso de risco; negligência é deixar de tomar a cautela devida; imperícia é faltar aptidão técnica no exercício de arte, ofício ou profissão.
+- **Excepcionalidade da culpa (art. 18, parágrafo único):** o crime culposo só existe quando o tipo o prevê. Exemplo na lei: art. 121, § 3º, "Se o homicídio é culposo".
 
-**2.1 - CONSUMAÇÃO**
+**Elementos do crime culposo** (doutrina, sem lastro em lei): conduta voluntária; violação de dever objetivo de cuidado; resultado involuntário; nexo causal; tipicidade; previsibilidade objetiva do resultado. Quanto à previsão do resultado, a culpa é **consciente** (o agente prevê o resultado, mas confia que não ocorrerá) ou **inconsciente** (nem prevê). Há ainda a chamada culpa imprópria (doutrina), ligada ao erro sobre situação de fato que justificaria a ação: o art. 20, § 1º, segunda parte, diz que não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo (ver [[P1 - Penal#Erros de tipo e de proibição]]).
 
-- Conforme demonstrado acima, é o momento em que todas as fases do crime foram percorridas. 
-- Exaurimento: é uma ocorrência **subsequente** ao crime, e em nada modifica a conduta anteriormente praticada.
+> [!tip]- Lupa: dolo eventual × culpa consciente
+> **A ideia em uma frase:** nos dois o agente previu o resultado; muda a atitude diante dele. No dolo eventual ele **assume o risco**; na culpa consciente ele **acredita que não vai acontecer**.
+>
+> **O passo a passo:**
+> 1. O agente chegou a prever o resultado? Se não previu, é culpa inconsciente (ou fato sem culpa, se não era previsível).
+> 2. Previu. Ele aceitou que o resultado ocorresse (art. 18, I, "assumiu o risco") ou contou, de boa-fé, que o evitaria?
+> 3. Aceitou: dolo eventual. Contou que evitaria: culpa consciente.
+>
+> *Exemplo ilustrativo (sem lastro):* o motorista que corta um semáforo fechado em via movimentada, ciente de que pode atropelar alguém e indiferente a isso, age com dolo eventual. O que cruza o mesmo cruzamento confiando na sua habilidade para frear a tempo, com a convicção de que ninguém será atingido, age com culpa consciente.
+>
+> **O erro clássico:** a banca descreve que o agente "previu o resultado" e pergunta qual a modalidade; quem para na previsão responde culpa consciente por reflexo. O critério que decide é a atitude (assumiu o risco ou confiou em evitá-lo).
 
-**2.2 - TENTATIVA**
+**Preterdolo (art. 19).** Pelo resultado que agrava especialmente a pena, só responde quem o causou **ao menos culposamente**. A lei afasta, assim, a responsabilidade objetiva pelo resultado mais grave. No crime preterdoloso (nome doutrinário) há dolo na conduta antecedente e culpa no resultado agravador. Exemplo na lei: art. 129, § 3º, lesão corporal seguida de morte, em que as circunstâncias "evidenciam que o agente não quis o resultado, nem assumiu o risco de produzi-lo".
 
-- Com redação no art. 14, II, do CP, pode-se dizer que haverá **CRIME TENTADO** sempre que **frustrada a execução por atos alheios à pretensão do autor**. Dessa forma, nesta modalidade, **excluem-se do fato típico, como regra, os elementos resultado e nexo causal.**
-- Pode haver, todavia, resultado como consequência da tentativa. Por exemplo, se a conduta era praticar o crime de homicídio, mas fora frustrada por vontade alheia, deixando apenas sequelas graves, o autor responderá por tentativa.
-    - Nesses casos, ocorre a **adequação típica mediata**, uma vez que a conduta tipificada no tipo penal não se efetivou. Ou seja, mesmo que o agente não tenha praticado o descrito no art. 121 do CP (homicídio), deverá responder pela **extensão subjetiva ou objetiva que amplia o tipo penal**.
-- É importante mencionar o que diz art. 14, parágrafo único, segue redação: _**Salvo disposição em contrário, pune-se a tentativa** com a pena correspondente ao crime consumado, **diminuída de um a dois terços.**_
-    - Dessa forma, observa-se que a haverá punição diferente para a tentativa, uma vez que, embora a conduta tenha o mesmo desprestígio, o resultado em si possui um desprestígio diferente.
-    - Para aplicar a variação de 1/3 a 2/3 da redução, deve o juiz observar o quão próximo foi o resultado.
-    - Veja que, **a regra é punir a tentativa.** Ou seja, só não responde pelo crime tentado se existir disposição em contrário ou se a própria conduta do tipo penal não puder ser fracionada. _[Ex: art. 140, injúria verbal. Se a ofensa é dita, o crime se consumou; se não é dita, não há infração]_
-- **Modalidades de Tentativa:**
-    - Branca ou Incruenta: não chega nem a atingir o objeto idealizado.
-    - Vermelha ou Cruenta: atinge o objeto, mas não há consumação por conta de fatos alheios à vontade do agente.
-    - Perfeita: esgotamento dos meios disponíveis com o fim de lesar o objeto. Ex.: disparo de todos os projéteis da arma.
-    - Imperfeita: antes de esgotar todos os meios, o agente é impedido por fatos alheios que o impedem de prosseguir sua conduta.
-        - _**É possível a mescla de espécies de tentativa entre as duas primeiras com as duas últimas (cruenta e imperfeita, incruenta e imperfeita, etc.), mas nunca entre elas mesmas (ao mesmo tempo cruenta e incruenta ou perfeita e imperfeita).**_
-- **CRIMES QUE NÃO ADMITEM TENTATIVA** **-** **CCHOUPE:**
-    - **C**ulposos, **C**ontravenções penais, **H**abituais, **O**missivos próprios, **U**nissubsistentes, **P**reterdolosos e **E**mpreendimento ou Atentado.
+⚠️ O art. 19 vale para qualquer resultado que agrave especialmente a pena, e não só para o preterdoloso: a expressão "ao menos culposamente" deixa claro que o dolo no resultado agravador também satisfaz a exigência.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Erros de tipo e de proibição]]: o erro sobre elemento do tipo exclui o dolo (art. 20) e a culpa imprópria nasce do erro evitável de que trata o § 1º.
+
+> [!quote]- Texto literal: Arts. 18 e 19 do CP (Planalto, compilado, inbox L191-L205)
+> Art. 18 - Diz-se o crime:
+>
+> I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;
+>
+> II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.
+>
+> Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
+>
+> Art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.
+
+> [!quote]- Texto literal: Art. 121, § 3º, e art. 129, § 3º, do CP (Planalto, compilado, inbox L1194 e L1355)
+> Art. 121 [...] § 3º Se o homicídio é culposo:
+>
+> Art. 129 [...] § 3° Se resulta morte e as circunstâncias evidenciam que o agente não quís o resultado, nem assumiu o risco de produzí-lo:
+
+
+#### Exclusão do fato típico
+- [ ] status [dom:: 3] [peso:: 2]
+
+- #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
+O fato deixa de ser típico sempre que falta um de seus elementos. As situações abaixo são as que a doutrina costuma listar (doutrina, sem lastro em lei, salvo onde houver artigo citado):
+
+| Situação | O que falta | Observação |
+| --- | --- | --- |
+| Coação física irresistível (*vis absoluta*) | Conduta voluntária | O coagido é instrumento; não age |
+| Atos reflexos e sonambulismo | Conduta voluntária | Ausência de vontade e de consciência |
+| Caso fortuito e força maior | Dolo ou culpa (ou a própria conduta) | Imprevisível e inevitável |
+| Erro de tipo inevitável | Dolo (e culpa) | Art. 20, caput: o erro sobre elemento do tipo exclui o dolo; se evitável, permite a punição culposa, se prevista em lei |
+| Insignificância e adequação social | Tipicidade material | Ver [[#Tipicidade]] |
+
+⚠️ A coação **moral** irresistível não está nesta lista: ela não elimina o fato típico, e sim a culpabilidade. O art. 22 manda punir só o autor da coação ou da ordem. A *vis absoluta* (física) elimina a conduta; a *vis compulsiva* (moral) deixa a conduta e retira a exigibilidade de outra.
+
+> [!quote]- Texto literal: Arts. 20, caput, e 22 do CP (Planalto, compilado, inbox L209 e L231)
+> Art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+>
+> Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.
+
+### 2 - Iter criminis, consumação e tentativa
+- [ ] status [dom:: 3] [peso:: 2]
+
+#### Iter criminis
+- [ ] status [dom:: 3] [peso:: 2]
+
+O *iter criminis* é o caminho que o crime percorre do pensamento à consumação (doutrina, sem lastro em lei). O ponto em que a lei entra é a execução: o art. 14, II, só fala em tentativa quando <mark style="background:#fff88f">iniciada a execução</mark>.
+
+| Fase | O que é | Punível? |
+| --- | --- | --- |
+| Cogitação | Pensar e decidir praticar o crime | Não |
+| Atos preparatórios | Providências para viabilizar a execução, sem iniciá-la | Em regra não; só se a lei tipifica a preparação como crime autônomo |
+| Execução | Início da realização do tipo | Sim: se não se consuma por causa alheia à vontade do agente, é tentativa (art. 14, II) |
+| Consumação | Reúnem-se todos os elementos da definição legal (art. 14, I) | Sim |
+
+> [!tip]- Lupa: onde termina a preparação e começa a execução
+> **A ideia em uma frase:** a tentativa só existe a partir do início da execução; antes disso, o fato é atípico, a menos que um tipo próprio puna a preparação.
+>
+> **O passo a passo:**
+> 1. O ato já ataca o bem jurídico protegido, isto é, já realiza o verbo do tipo ou algo que o liga de modo imediato? Então é execução.
+> 2. O ato só prepara o terreno (obter instrumento, estudar a vítima)? Então é preparação e, em regra, não é punível. A exceção é o tipo autônomo, como o art. 291 (petrechos para falsificação de moeda).
+> 3. Houve execução e o crime não se consumou? Pergunte por quê: se foi por causa alheia à vontade do agente, é tentativa; se foi ele quem desistiu ou impediu o resultado, aplica-se o art. 15 (ver [[P1 - Penal#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]]).
+>
+> *Exemplo ilustrativo (sem lastro):* comprar a ferramenta para arrombar uma porta é preparação. Forçar a fechadura da casa, com o objetivo de subtrair, já é início de execução do furto.
+>
+> **O erro clássico:** tratar a preparação como tentativa (quem comprou a arma não tentou o homicídio), ou chamar de tentativa o caso em que o próprio agente desistiu da execução.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Moeda falsa (arts. 289 a 292 do CP)]]: o art. 291 é, na própria nota, "ato preparatório que a lei pune como crime autônomo".
+
+#### Consumação e exaurimento
+- [ ] status [dom:: 3] [peso:: 2]
+
+**Consumação** (art. 14, I): o crime está consumado quando nele <mark style="background:#fff88f">se reúnem todos os elementos de sua definição legal</mark>. O momento depende do tipo: nos materiais, exige-se o resultado; nos formais e nos de mera conduta, basta a conduta (ver [[#Resultado e classificação dos crimes]]).
+
+**Exaurimento** (doutrina, sem lastro em lei) são os fatos posteriores à consumação, no desdobramento da vantagem que o agente buscava. Ele não muda o momento consumativo, mas pode pesar na pena. Quando a lei o transforma em causa de aumento, aparece no tipo: no art. 317, § 1º, a pena sobe um terço se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar ato de ofício, ou o pratica infringindo dever funcional. Ler esse parágrafo como exaurimento é leitura doutrinária.
+
+⚠️ Na concussão (art. 316), o verbo do tipo é *exigir*. Pela doutrina, o crime se consuma com a exigência e o recebimento posterior é exaurimento.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: a nota traz o art. 316 com o verbo "exigir" e registra o erro de 12/09 nesse artigo (0/1).
+
+> [!quote]- Texto literal: Art. 317, § 1º, do CP (Planalto, compilado, inbox L3937)
+> § 1º - A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
+
+#### Tentativa: requisitos e pena
+- [ ] status [dom:: 3] [peso:: 2]
+
+O art. 14, II, define o crime tentado com **três requisitos**:
+
+1. **iniciada a execução**;
+2. **o crime não se consuma**;
+3. por **circunstâncias alheias à vontade do agente**.
+
+Se falta o terceiro, isto é, se foi o próprio agente quem desistiu ou impediu o resultado, não há tentativa: o caso é do art. 15. A doutrina trata a tentativa como norma de extensão: o tipo da parte especial, somado ao art. 14, II, alcança fatos que ainda não o realizaram por inteiro (adequação típica mediata; doutrina, sem lastro em lei).
+
+**Pena (parágrafo único).** <mark style="background:#fff88f">Salvo disposição em contrário, pune-se a tentativa com a pena do crime consumado, diminuída de um a dois terços</mark>. A regra é, portanto, punir a tentativa. Não responde por ela quem pratica crime de conduta que não se fraciona (ver [[#Crimes que não admitem tentativa]]) ou aquele em que a lei dispõe de outro modo. Quanto à dosagem da redução, a jurisprudência a relaciona ao caminho percorrido: quanto mais perto da consumação, menor a redução (a confirmar nos julgados do STJ; sem lastro no cofre).
+
+*Exemplo ilustrativo (sem lastro):* A dispara para matar B e este sobrevive com sequelas graves. Se o dolo era de matar, A responde por tentativa de homicídio, e não por lesão corporal; o que decide é o dolo, não a gravidade do que ocorreu.
+
+> [!quote]- Texto literal: Art. 14 do CP (Planalto, compilado, inbox L165-L179)
+> Art. 14 - Diz-se o crime:
+>
+> I - consumado, quando nele se reúnem todos os elementos de sua definição legal;
+>
+> II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
+>
+> Parágrafo único - Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.
+
+#### Espécies de tentativa
+- [ ] status [dom:: 3] [peso:: 2]
+
+As espécies vêm da doutrina (sem lastro em lei) e respondem a duas perguntas independentes:
+
+| Pergunta | Espécie | Quando |
+| --- | --- | --- |
+| O agente esgotou os meios de que dispunha? | **Perfeita** (acabada) | Esgotou os meios e o crime não se consumou |
+| | **Imperfeita** (inacabada) | Foi interrompido antes de esgotá-los |
+| O objeto ou a vítima foi atingido? | **Branca** (incruenta) | Não foi atingido |
+| | **Vermelha** (cruenta) | Foi atingido, mas sem consumação |
+
+Cada resposta de uma pergunta combina com qualquer resposta da outra (perfeita e branca, imperfeita e vermelha, e assim por diante). Duas respostas da mesma pergunta nunca coexistem.
+
+> [!tip]- Lupa: duas classificações que a banca cruza
+> **A ideia em uma frase:** perfeita e imperfeita falam do que o agente fez com os meios; branca e vermelha falam do que aconteceu ao alvo.
+>
+> **O passo a passo:** (1) o agente usou tudo o que tinha ou foi barrado antes? (2) o alvo foi atingido? Cada resposta dá um rótulo, e o enunciado pede os dois.
+>
+> *Exemplo ilustrativo (sem lastro):* quem dispara todos os projéteis e erra todos pratica tentativa perfeita e branca. Quem dispara uma vez, atinge de raspão e é detido antes de continuar, pratica tentativa imperfeita e vermelha.
+>
+> **O erro clássico:** tratar "perfeita" como sinônimo de "vermelha" ou afirmar que a mesma tentativa pode ser, ao mesmo tempo, perfeita e imperfeita.
+
+#### Crimes que não admitem tentativa
+- [ ] status [dom:: 3] [peso:: 2]
+
+A regra é punir a tentativa (art. 14, parágrafo único). Algumas espécies, por doutrina, não a comportam. Agrupar pelo **motivo** ajuda mais do que decorar a lista (organização da doutrina, sem lastro em lei):
+
+| Motivo | Espécies | Por quê |
+| --- | --- | --- |
+| Falta o dolo de consumar | Culposos; preterdolosos | Não se tenta o que não se quis |
+| A conduta não se fraciona | Unissubsistentes; omissivos próprios | Ou se pratica o ato inteiro, ou nada |
+| Um ato isolado não é crime | Habituais | O tipo exige reiteração |
+| O tipo já pune a tentativa | De atentado ou de empreendimento | A tentativa é tratada como consumação |
+| A lei afasta | Contravenções penais | Regra da Lei das Contravenções Penais (ver pendência) |
+
+⚠️ O crime culposo comum não tem tentativa, mas a **culpa imprópria** (o agente quer o resultado por erro evitável sobre uma situação que justificaria a ação) é a exceção que a doutrina admite.
+
+*Exemplo ilustrativo (sem lastro):* a injúria praticada de viva voz é unissubsistente: ou a ofensa foi dita e o crime está consumado, ou não foi dita. A injúria escrita, em que há tempo entre o ato e a consumação, é plurissubsistente e admite tentativa.
+
+> [!warning]- Pendência: texto da Lei das Contravenções Penais
+> A vedação à tentativa de contravenção vem da Lei das Contravenções Penais (Decreto-Lei 3.688/1941), que não está no cofre. Confirmar o artigo no texto oficial antes de citar.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Títulos e papéis públicos (arts. 293 a 295 do CP)]]: a nota registra que no art. 294 (petrechos) prevalece que não se admite tentativa.
+> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: a nota marca figuras de consumação formal que admitem tentativa.
 
 ### 3 - CRIME IMPOSSÍVEL
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 
-- Nos moldes do art. 17 do CP, diz-se impossível o crime em duas circunstâncias: **<mark class="prova" style="background:rgba(0,170,170,0.28)">ineficiência absoluta do meio ou absoluta impropriedade do objeto</mark>**. Percebe-se, desse modo, que, mesmo o agente efetuando a tentativa, jamais haveria possibilidade de consumação do crime. **Nesses casos, portanto, não se pune a mera tentativa (tentativa inidônea - crime impossível).**
+O art. 17 afasta a punição da tentativa em dois casos, que se alternam: <mark style="background:#fff88f">ineficácia absoluta do meio</mark> ou <mark style="background:#fff88f">absoluta impropriedade do objeto</mark>. Em qualquer deles, é impossível consumar-se o crime, e a lei diz que **não se pune a tentativa**. A doutrina chama a figura de tentativa inidônea ou quase-crime.
+
+A lei exige impossibilidade **absoluta**. A doutrina sintetiza assim (teoria objetiva temperada, doutrina, sem lastro em lei): se a falha é relativa, isto é, o meio ou o objeto em outras circunstâncias permitiria a consumação, o fato é **tentativa**.
+
+| O que falhou | Absoluta (art. 17: crime impossível) | Relativa (art. 14, II: tentativa) |
+| --- | --- | --- |
+| Meio | O instrumento jamais produziria o resultado | O instrumento podia produzi-lo, mas não funcionou naquele caso |
+| Objeto | O alvo não existe ou não pode sofrer o resultado | O alvo existia e podia sofrê-lo, mas escapou |
+
+> [!tip]- Lupa: absoluta × relativa
+> **A ideia em uma frase:** só é crime impossível quando a falha está no meio ou no objeto em si, de modo que em nenhuma circunstância haveria consumação.
+>
+> **O passo a passo:** (1) o que falhou, o meio ou o objeto? (2) a falha seria a mesma em qualquer circunstância (absoluta) ou foi do caso concreto (relativa)? (3) absoluta: art. 17; relativa: tentativa, art. 14, II.
+>
+> *Exemplo ilustrativo (sem lastro):* usar como veneno uma substância inofensiva é ineficácia absoluta do meio. Atirar contra quem já estava morto é impropriedade absoluta do objeto. Já a arma que falha por um defeito eventual no disparo, ou a vítima que se desvia, são relativas: tentativa.
+>
+> **O erro clássico:** trocar o termo da lei ("ineficácia" por "ineficiência", ou "absoluta" por "relativa") ou escolher tentativa, desistência ou arrependimento quando o enunciado descreve um meio que nunca funcionaria.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q72 (gab. A · preliminar)
-> **Trecho usado:** "diz-se impossível o crime em duas circunstâncias: ineficiência absoluta do meio ou absoluta impropriedade do objeto"
-> **Como cobrou:** troca de termo — a certa é "(A) Fulano não responde pelo crime, pois se configura crime impossível pela absoluta ineficácia do meio" (substância inofensiva). A errada (C) troca o termo: "crime impossível pela absoluta impropriedade do objeto"; (B) e (E) trazem "arrependimento eficaz" e "desistência voluntária"; (D) diz que responde "na sua forma tentada".
-> **Lastro:** PDF p. 23 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q72]]
+> **Diagnóstico:** o enunciado descreve um meio que jamais produziria o resultado (uma substância inofensiva tomada por veneno). A questão testa se o candidato aponta o requisito certo do art. 17 (o meio, e não o objeto) e se evita as saídas por institutos que não cabem, como tentativa, desistência e arrependimento.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q72]]
 
-> [!tip]- Lupa de prova: crime impossível, qual dos dois requisitos o caso descreve
-> **O padrão:** o enunciado descreve um meio (substância inofensiva) e as alternativas oferecem os dois requisitos do art. 17 do CP em sequência, mais os institutos voluntários; padrão de 1 prova, não confirmado.
-> **A armadilha:** a alternativa (C) acerta o instituto e troca o termo: "crime impossível pela absoluta impropriedade do objeto". (B) e (E) falam em "arrependimento eficaz" e "desistência voluntária"; (D) fala em "forma tentada".
-> **Como resolver:** a nota diz que o crime impossível tem duas circunstâncias, ineficiência absoluta do meio ou absoluta impropriedade do objeto; identifique o que era inidôneo. Aqui, o meio (substância que jamais produziria efeito). E, no crime impossível, não se pune a mera tentativa.
+> [!info]- Ponte
+> - [[#Tentativa: requisitos e pena]]: o art. 17 é o limite do art. 14, II; a tentativa só é punível quando o meio e o objeto são idôneos.
+> - [[#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]], logo abaixo: são as outras saídas que a prova usa como alternativa errada.
+
+> [!warning]- Pendência: Súmulas 145 do STF e 567 do STJ
+> A doutrina costuma ligar o art. 17 ao flagrante preparado e ao furto em loja com vigilância eletrônica. Os textos oficiais das duas súmulas não estão no cofre; confirmar nos sites do STF e do STJ antes de citar.
+
+> [!quote]- Texto literal: Art. 17 do CP (Planalto, compilado, inbox L189)
+> Art. 17 - Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.
 
 ### 4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ
 - [ ] status [dom:: 3] [peso:: 2]
 
-Esses dois institutos são causas de **exclusão da tipicidade**, segundo entendimento da doutrina majoritária. Entende-se que, não ocorrendo o resultado, bem como a não existência da tentativa, **a conduta não será punida.**
+O art. 15 reúne duas figuras: o agente <mark style="background:#fff88f">desiste de prosseguir na execução</mark> (desistência voluntária) ou <mark style="background:#fff88f">impede que o resultado se produza</mark> (arrependimento eficaz). Em ambas, só responde pelos atos já praticados.
 
-- Na desistência, **o próprio agente, voluntariamente**, desiste da ação.
-- No arrependimento, o agente já praticou os atos que podia. Todavia, ele se **arrepende** da prática e **adota medidas** para que a consumação não ocorra.
-- **IMPORTANTE!** Em ambos os casos, **só responderá o agente pelos atos já praticados**, por força do que diz o art. 15 do CP.
+Os requisitos são os da tentativa, com uma troca (doutrina, sem lastro em lei): há início de execução e não há consumação, mas o motivo da não consumação é a **vontade do agente**, e não uma circunstância alheia a ela. É por isso que o caso sai do art. 14, II.
 
+| | Desistência voluntária | Arrependimento eficaz |
+| --- | --- | --- |
+| Momento | Durante a execução, enquanto ainda há meios a empregar | Depois de esgotados os meios, antes da consumação |
+| O que o agente faz | Para: uma omissão basta | Age para evitar o resultado: uma ação é necessária |
+| Condição | A execução não é concluída | O resultado efetivamente não ocorre |
+| Consequência (art. 15) | Responde só pelos atos já praticados | Responde só pelos atos já praticados |
 
-![[Captura de Tela 2026-08-17 às 15.37.49.png|699]]
+⚠️ O arrependimento só é *eficaz* se **impede** o resultado. Se o agente tenta socorrer a vítima e ela morre, o crime se consumou, e o art. 15 não o beneficia.
 
+**Voluntário × espontâneo** (doutrina): basta que a decisão de parar seja do agente, ainda que sugerida por terceiro ou provocada por súplica da vítima. O que afasta o benefício é a interrupção imposta por circunstância externa. A doutrina chama o art. 15 de "ponte de ouro" para o agente.
 
+**Natureza jurídica.** A doutrina diverge: ora se vê exclusão da tipicidade da tentativa, ora causa pessoal de isenção de punibilidade. O cofre não tem fonte que diga qual prevalece; a versão anterior da nota afirmava "doutrina majoritária" sem citação, e isso foi retirado até confirmar.
+
+> [!tip]- Lupa: desistência × arrependimento eficaz
+> **A ideia em uma frase:** a pergunta que separa os dois é se o agente já esgotou os meios.
+>
+> **O passo a passo:** (1) ainda tinha meios e parou: desistência. (2) esgotou os meios e agiu para evitar o resultado: arrependimento eficaz, se evitou. (3) esgotou os meios e nada fez, ou o resultado ocorreu mesmo assim: não é o art. 15.
+>
+> *Exemplo ilustrativo (sem lastro):* o ladrão que, já dentro da casa, desiste e vai embora sem levar nada pratica desistência voluntária. Quem coloca veneno na bebida e, antes que o efeito se instale, dá o antídoto à vítima pratica arrependimento eficaz.
+>
+> **O erro clássico:** a alternativa descreve a mesma conduta com o nome do outro instituto. Na Q72 do IBAM, a desistência e o arrependimento eficaz apareciam como distratores, e o certo era o crime impossível.
+
+> [!info]- Ponte
+> - [[#Tentativa: requisitos e pena]]: o terceiro requisito da tentativa (circunstância alheia à vontade do agente) é o contraste direto com o art. 15.
+> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q72]]: as alternativas B e E usam os dois institutos como distratores.
+
+> [!quote]- Texto literal: Art. 15 do CP (Planalto, compilado, inbox L181)
+> Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.
 
 ### 5 - ARREPENDIMENTO POSTERIOR
 - [ ] status [dom:: 3] [peso:: 2]
 
-No caso do arrependimento posterior, **o crime já se consumou**. Portanto, o agente responderá pela conduta, **mas obrigatoriamente com uma diminuição na pena.** Para isso, importante mencionar o disposto no art. 16 do CP. 
+No arrependimento posterior o crime **já se consumou**. O art. 16 não elimina a responsabilidade: reduz a pena de <mark style="background:#fff88f">um a dois terços</mark>, se estiverem presentes quatro requisitos:
 
-- Diz o referido art. que, **nos** **crimes sem violência ou grave ameaça, e reparado o dano ou restituída a coisa ATÉ o recebimento da DENÚNCIA ou da QUEIXA,** desde que por ato voluntário, **haverá redução de <mark style="background:rgba(240, 167, 216, 0.55)">um a dois terços da pena</mark>.**
+1. crime cometido **sem violência ou grave ameaça à pessoa**;
+2. **reparação do dano ou restituição da coisa**;
+3. até o **recebimento da denúncia ou da queixa**;
+4. por **ato voluntário** do agente.
+
+⚠️ A lei diz "à pessoa": pela redação do artigo, a violência dirigida à coisa não impede o benefício. A versão anterior da nota omitia essas duas palavras. A leitura de que a redução é obrigatória quando presentes os requisitos ("será reduzida") é doutrinária.
+
+| | Arrependimento eficaz (art. 15) | Arrependimento posterior (art. 16) |
+| --- | --- | --- |
+| Crime | Não consumado | Já consumado |
+| Efeito | Responde só pelos atos já praticados | Pena reduzida de 1/3 a 2/3 |
+| Limite no tempo | Antes da consumação | Até o recebimento da denúncia ou da queixa |
+| Violência | Sem restrição no texto | Só em crime sem violência ou grave ameaça à pessoa |
+
+> [!quote]- Texto literal: Art. 16 do CP (Planalto, compilado, inbox L185)
+> Art. 16 - Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.
+
+#### Quadro de decisão: tentativa, impossível, desistência e arrependimento
+- [ ] status [dom:: 3] [peso:: 2]
+
+| Figura | O crime se consumou? | Por que não houve a consumação, ou o que o agente fez | Efeito |
+| --- | --- | --- | --- |
+| Tentativa (art. 14, II) | Não | Circunstância alheia à vontade do agente | Pena do consumado, reduzida de 1/3 a 2/3 |
+| Crime impossível (art. 17) | Não | Meio ineficaz ou objeto impróprio, em termos absolutos | Não se pune a tentativa |
+| Desistência ou arrependimento eficaz (art. 15) | Não | A própria vontade do agente | Só responde pelos atos já praticados |
+| Arrependimento posterior (art. 16) | Sim | Reparação voluntária até o recebimento da denúncia ou da queixa | Pena reduzida de 1/3 a 2/3 |
+
+> [!tip]- Lupa: qual instituto o caso descreve
+> **A ideia em uma frase:** quatro perguntas, nesta ordem, resolvem os quatro institutos.
+>
+> **O passo a passo:** (1) o crime já se consumou? Se sim, só o art. 16 pode ajudar. (2) O meio ou o objeto jamais permitiria a consumação? Art. 17. (3) A não consumação veio da vontade do agente, que parou ou agiu para evitar? Art. 15. (4) Veio de circunstância alheia a ele? Tentativa.
+>
+> **O erro clássico:** chamar de "arrependimento posterior" o caso em que o agente impediu a consumação (é o eficaz), ou de tentativa o caso em que ele desistiu por conta própria.
+
+> [!info]- Ponte
+> - [[#Iter criminis]]: a fase em que o agente está (preparação, execução, consumação) define qual das quatro figuras ainda é possível.
 
 ### Erros de tipo e de proibição
 - [ ] status [dom:: 3] [peso:: 2]
 
-- Ambos os institutos jurídicos tratam de equívocos por parte do agente no momento da conduta delituosa, **mas incidem sobre elementos distintos do crime** e, por conseguinte, geram consequências diversas.
-- A base legal para esses erros encontra-se nos artigos 20 e 21 do Código Penal:
-    - Art. 20, CP: "O erro sobre **elemento constitutivo** do tipo legal de crime **exclui o dolo,** **mas permite a punição por crime culposo, se previsto em lei."** **(Erro de Tipo Essencial).** 
-    - Art. 21, CP: "O desconhecimento da lei é inescusável. **O erro** **sobre a ilicitude do fato, se inevitável, isenta de pena;** **se evitável,** **poderá diminuí-la de um sexto a um terço."** **(Erro de Proibição)**
+Os dois erros recaem em elementos diferentes do crime e produzem efeitos diferentes. O art. 20 trata do erro sobre o tipo legal; o art. 21, do erro sobre a ilicitude do fato.
 
-**1.1 - Erro de tipo:**
+| | Erro de tipo (art. 20) | Erro de proibição (art. 21) |
+| --- | --- | --- |
+| Sobre o que recai | Elemento constitutivo do tipo legal: o agente se engana sobre a realidade | A ilicitude do fato: o agente conhece a realidade, mas julga a conduta lícita |
+| Onde produz efeito | Fato típico: exclui o **dolo** | Culpabilidade: atinge a potencial consciência da ilicitude |
+| Erro inevitável | Exclui também a culpa; o fato é atípico (doutrina) | **Isenta de pena** |
+| Erro evitável | Exclui o dolo, mas permite a punição por crime culposo, se previsto em lei | A pena **poderá** ser diminuída de um sexto a um terço |
 
-**1.1.1 Erro de tipo ESSENCIAL:**
+⚠️ O art. 21 diz que **o desconhecimento da lei é inescusável**. Não confundir com o erro sobre a ilicitude do fato: ignorar que existe uma lei não é, por si só, erro de proibição que isente.
 
-Como já estudado, a teoria que define o conceito de crime está amparada nos seguintes elementos: **FATO TÍPICO (TIPICIDADE) + ILICITUDE (ANTIJURIDICIDADE) + CULPABILIDADE.**
-
-Desse modo, aquele que pratica uma conduta prevista para determinado tipo penal, estará abarcado pelo fato típico. Todavia, pode o agente cometer um fato típico de maneira equivocada. Ou seja, ele pratica uma conduta que se enquadra no tipo penal, apesar de não ser essa a sua vontade.
-
-Nesse sentido, **o** **erro de tipo essencial** ocorre quando o agente tem uma **falsa percepção da realidade sobre os elementos que compõem o crime descrito na lei** (tipo penal). **Ele não sabe exatamente o que está fazendo,** no sentido de não compreender que sua conduta se encaixa na descrição de um crime. Sendo assim, apesar dos **elementos objetivos do tipo se realizarem (TIPICIDADE OBJETIVA), a finalidade da conduta era diversa (TIPICIDADE SUBJETIVA). _Ex.: Quando o sujeito subtrai coisa alheia PENSANDO que é coisa própria, estamos diante de um erro sobre a elementar ALHEIA. Ele não teve a vontade de subtrair coisa alheia. Ou seja, mesmo ocorrendo todos os elementos objetivos do tipo penal (tipicidade objetiva), como NÃO HOUVE DOLO SOBRE A ELEMENTAR DO TIPO (a intenção de subtrair coisa alheia), não existe tipicidade penal._**
-
-**Em síntese:**
-
-- **Incidência:** Recai sobre as elementares, circunstâncias ou qualquer dado que integre a **descrição típica da conduta.**
-- **Consequência principal:** Afasta o **dolo.**
-
-Diante disso, podemos classificá-lo em:
-
-- **Invencível (ou Escusável):** É o erro que uma pessoa, com diligência mediana, nas mesmas circunstâncias do agente, também cometeria.
-    - **Consequência:** Exclui **o dolo e a culpa.** **O fato torna-se atípico.**
-    - **Exemplo prático:** Caçador que, em mata densa e ao entardecer, atira em um vulto pensando ser um animal selvagem, mas acaba atingindo um companheiro de caça que se perdera e usava vestimentas escuras. Se, nas circunstâncias, era impossível distinguir, **o erro é invencível**.
-- **Vencível (ou Inescusável):** É o erro que **poderia ter sido evitado** se o agente tivesse empregado a diligência comum.
-    - **Consequência:** Exclui o dolo, **mas permite a punição por crime culposo**, desde que haja previsão legal para a modalidade culposa do delito.
-    - **Exemplo prático:** No mesmo cenário do caçador, se ele tivesse ouvido um grito humano antes do disparo, mas mesmo assim atirou sem verificar, ou se as condições de visibilidade eram melhores e uma simples cautela adicional teria evitado o engano, o erro é vencível. **Ele responderá por homicídio culposo.**
-- _**Veja que, em ambos os casos, o caçador praticou uma conduta que teve como resultado a morte de alguém, configurando o crime de homicídio, art. 121 do CP. Todavia, a literalidade desse tipo penal é "matar alguém", só que a sua conduta não tinha esta intenção, houve um ERRO. A partir disso, temos que, se esse erro, de fato, era invencível/escusável ("não tinha mesmo como evitar, aconteceria com qualquer um"), afasta-se o fato típico por ausência de vontade (caso 1) e o agente é isento de pena. Mas se esse ERRO aconteceu por falta de um dever de cuidado, ainda que ele não tenha tido a intenção, responderá por culpa (se o tipo penal permitir a  tipificação por culpa)**_
-
-**1.1.2 Erro de tipo ACIDENTAL:**
-
-Aqui o agente tem a intenção de praticar uma infração penal (há dolo quanto aos elementos **essenciais** do tipo penal) e, efetivamente, a pratica. Entretanto, **ocorre um ERRO sobre dados SECUNDÁRIOS, ACESSÓRIOS ou CIRCUNSTANCIAIS da figura típica, ou um DESVIO na execução.** **A regra geral é que o agente responde pelo crime que pretendia praticar ou pelo resultado efetivamente produzido, não havendo efeitos práticos relevantes, diferentemente do erro de tipo essencial acima.**
-
-- **Vejamos isso em uma situação hipotética:** Fulano vai até um bar atrás de seu desafeto de longa data, o Beltrano. Chegando lá, ele identifica que Beltrano está em uma mesa ao lado da janela. Em seguida, saca a sua arma e efetua disparos de arma de fogo com a intenção de matar. Quando a vítima cai no chão, ele observa que era uma pessoa muito parecida, mas não era o Beltrano. Vendo a cena, ele diz que cometeu um "erro" e vai embora em fuga.
-    - _**Observe que, neste caso, não houve um erro sobre os elementos essenciais do art. 121. O tipo penal diz "matar alguém" e isso, de fato, era a intenção de Fulano. Então, aqui, não temos um erro de tipo ESSENCIAL, mas sim ACIDENTAL. Dessa forma, Fulano responde por homicídio doloso e, além disso, toda a análise do crime será como se ele tivesse matado Beltrano. Isso significa que, caso exista circunstâncias qualificadoras ou de aumento de pena relacionadas à pessoa de Beltrano, elas é que serão aplicadas. Por exemplo, se Beltrano for menor de 14 anos, Fulano terá cometido homicídio qualificado, previsto no art. 121, inciso IX, ainda que a vítima, que de fato morreu, tenha mais de 14 anos.**_
-- **Esses são os principais tipos de erro de tipo acidental:**
-    - **Erro sobre a pessoa (error in persona):** nesse caso, o agente pratica conduta em pessoa diversa da pretendida, por confundi-la. **Entretanto, responderá o agente como se houvesse praticado contra a pessoa desejada (art. 20, §3º, do CP).**
-    - **Erro sobre o nexo causal:** aqui, o resultado pretendido é alcançado, mas as razões que o levaram são diversas da pretendida. O equívoco é em relação **AO MEIO de execução** do crime.  
-        - **Sentido Estrito:** um só ato atinge o objetivo pretendido, mas o nexo causal difere do esperado (aqui existe apenas uma conduta).
-        - **Dolo GERAL ou aberratio causae:** aqui, há equívoco no meio de execução do delito, ou seja, o agente até pratica o ato e acredita que o resultado foi alcançado. Não contente, pratica ato diverso do inicial e constata que este foi a causa para o resultado (aqui existe mais de uma conduta).
-    - **Erro na execução (aberratio ictus):** nesse caso, não há que se falar que o agente confundiu a pessoa, ocorre é que há erro na execução do crime, isto é, o agente **ERRA O ALVO**.  
-        **Não confunda com o "erro sobre a pessoa" (que é quando o agente "ACERTA o alvo", mas o alvo não era quem ele achou que fosse).**
-        - **Acidental:** quando não há erro na execução, mas as circunstâncias fazem surgir imprevistos que acabam por atingir pessoa diversa da pretendida.
-        - **Erro sobre a execução com unidade simples:** atinge somente aquela pessoa diversa da que se pretendia. (**Responderá como se tivesse atingido a pessoa desejada**).
-        - **Erro sobre a execução com unidade complexa:** além de atingir a pessoa não desejada, também atinge a que se deseja. (**Responderá pelo CONCURSO FORMAL, ou seja, pelos dois crimes**).
-    - **Erro sobre o crime ou resultado diverso do pretendido(Aberratio Delicti ou Aberratio Criminis):** ocorre, nesse caso, que o agente desejava cometer um crime e, por acidente ou erro na execução, acaba cometendo outro.
-        - **Com unidade simples:** apenas o resultado não pretendido é alcançado.
-            - Pessoa visada, coisa atingida - responde de maneira dolosa em relação à pessoa.
-            - Coisa visada, pessoa atingida - reponde pelo dano em relação à pessoa.
-        - **Com unidade complexa:** nesse caso, tanto o alvo quanto a coisa não pretendida são atingidos (**Responderá pelos crimes praticados - CONCURSO FORMAL**).
-    - **Erro sobre o objeto (Error in Objecto):** O agente erra quanto à coisa pretendida. Embora não haja previsão legal, a doutrina acabou por estudar esse tema, haja vista a clara hipótese fática de sua ocorrência. Desse modo, o agente que erra em relação ao objeto responderá pela conduta concretamente praticada, independentemente da coisa.
-
-**1.1.3 Erro de tipo PERMISSIVO:  
-**
-
-É o erro sobre os pressupostos objetivos de uma causa de justificação (excludente de ilicitude). 
-
-Essa modalidade tem amparo no art. 20, §1º do CP, que assim determina: _**ficará isento de pena (caso seja ESCUSÁVEL)** aquele que, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação_ _legítima._ É uma das hipóteses de **Descriminante Putativa**
-
-**1.2 - Erro de proibição:**
-
-**O erro de proibição recai no terceiro elemento da teoria finalista, ou seja, na culpabilidade.** Mas, como já estudado, a culpabilidade também possui seus próprios elementos, dos quais faz parte o **potencial consciência da ilicitude.**
-
-Por potencial consciência da ilicitude, entende-se que o agente é capaz, conforme suas características, de reconhecer a ilicitude do fato. **Não se trata de conhecer ou não as leis penais,** **mas sim o que é certo ou errado segundo as normas do ordenamento jurídico.** **Desse modo, ao agir acreditando que tal ato não é ilícito, incorrerá em erro de proibição. Sendo assim, o erro de proibição ocorre quando o agente tem a noção exata do que está fazendo,** **mas desconhece que a sua conduta é ilícita**, ou seja, **ele não tem (ou tem de forma equivocada) a consciência da antijuridicidade do seu ato.**
-
-**Em síntese:**
-
-- **Incidência:** Recai sobre a **ilicitude** da conduta. O agente **compreende a realidade dos fatos,** mas erra quanto à sua proibição legal.
-- **Consequência principal:** Afeta a **culpabilidade** do agente.
-
-**O erro de proibição pode ser:**
-
-- **Escusável:** aquele em que o agente atua ou se omite sem ter consciência do caráter ilícito da conduta, bem como não seria exigível a ele tal consciência **(Causa de exclusão da culpabilidade).**
-
-- **Inescusável:** ao contrário do escusável, aqui, o agente, mesmo desconhecendo o caráter ilícito, seria capaz de empregar esforços para identificá-lo. **Portanto, responderá o agente pelo crime, uma vez que restará a culpabilidade da conduta, porém, com diminuição de pena de um sexto a um terço (1/6 a 1/3).**
-
-**Além disso, temos os seguintes conceitos:**
-
-- **ERRO DE PROIBIÇÃO DIREITO** - o agente sabe o que faz, mas, por simples desconhecimento da norma ou má interpretação, **desconhece o caráter ilícito.** **(é a hipótese acima estudada)**
-- **ERRO DE PROIBIÇÃO INDIRETO** - aqui, o agente atua acreditando que há uma causa de justificação, ou seja, acredita estar amparado por uma excludente de ilicitude (é umas das hipóteses de **DESCRIMINANTE PUTATIVA**). Pode ocorrer nas seguintes hipóteses:
-
-- - **Erro sobre a existência** de uma causa de exclusão da ilicitude não reconhecida juridicamente (_**ex.: Matou a esposa e o seu amante acreditando estar amparado pela "legítima defesa da honra" - que não existe**_);
-    - **Erro sobre os limites** de uma causa de exclusão da ilicitude (_**ex.: Em um naufrágio, o agente, apesar de estar com o seu colete salva-vidas, afogou uma pessoa para poder pegar o colete dela e salvar o seu querido cão que tanto ama. Fez isso tudo acreditando estar amparado pelo Estado de Necessidade - se fosse para se salvar, estava sim, mas o instituto não permite que ele faça isso para salvar um animal**_)
-
-Tanto o erro de proibição direto como o indireto podem ser escusáveis ou inescusáveis:
-
-**Sendo escusável, exclui-se a culpabilidade e o agente é ISENTO DE PENA.** 
-
-**Sendo inescusável, o agente responde pelo crime, mas a pena pode ser diminuída de 1/6 a 1/3.**
-
-**Complementos (Estratégia · Erro, p. 3–10):**
-
-- O erro de tipo também ocorre nos crimes omissivos impróprios, quando o agente não percebe que é garantidor (a mãe que presencia a violência contra a filha sem reconhecer que é a filha) (Estratégia · Erro, p. 3).
-- Erro sobre elemento normativo do tipo (o "sem justa causa" do art. 154): prevalece que é erro de tipo; parte da doutrina o trata como erro de proibição (p. 4).
-- <mark>Erro determinado por terceiro (art. 20, § 2º): responde pelo crime quem determina o erro</mark>, numa autoria mediata. Exemplo do PDF (p. 5): o médico entrega veneno à enfermeira dizendo ser sedativo; só ele responde pelo homicídio, e a enfermeira só se tiver agido com negligência.
-- Erro de proibição: a potencial consciência da ilicitude se avalia pela pessoa do agente, não pelo homem médio (p. 6).
-- STF (RHC 79.788): no estupro de vulnerável, o erro de tipo quanto à idade só se reconhece quando a vítima aparenta ter mais de 14 anos (p. 9–10).
-
-> [!quote]- Texto literal: Art. 20, § 2º, e art. 21, parágrafo único, do CP (Estratégia · Erro, p. 9)
-> Art. 20 (...) § 2º - Responde pelo crime o terceiro que determina o erro.
+> [!tip]- Lupa: erro de tipo × erro de proibição
+> **A ideia em uma frase:** no erro de tipo o agente se engana sobre o que está fazendo; no erro de proibição, ele sabe o que faz, mas acredita que pode.
 >
-> Art. 21 (...) Parágrafo único - Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.
+> **O passo a passo:** (1) o agente sabia que estava, por exemplo, subtraindo coisa alheia ou ferindo uma pessoa? Se não, é erro de tipo (art. 20). (2) Se sabia o que fazia, acreditava que a conduta era permitida? Então é erro de proibição (art. 21). (3) Só então pergunte se era inevitável ou evitável, porque a consequência de cada erro muda.
+>
+> *Exemplo ilustrativo (sem lastro):* quem leva do restaurante o guarda-chuva de outro, achando que é o seu, erra sobre o elemento "alheia": erro de tipo. Quem sabe que o objeto é alheio, mas acredita que algum costume o autoriza a levá-lo, erra sobre a ilicitude: erro de proibição.
+>
+> **O erro clássico:** a alternativa troca o efeito: diz que o erro de tipo evitável "diminui a pena de um sexto a um terço" (isso é do art. 21), ou que o erro de proibição "exclui o dolo" (isso é do art. 20).
+
+**Erro de tipo acidental** (doutrina, sem lastro em lei, salvo onde houver artigo):
+
+| Espécie | O que ocorre | Consequência | Base |
+| --- | --- | --- | --- |
+| Erro sobre a pessoa | O agente atinge a pessoa que queria, mas a confundiu com outra | Responde como se tivesse praticado o crime contra a pessoa pretendida; contam as condições e qualidades dela, não as da vítima | Art. 20, § 3º |
+| Erro na execução (*aberratio ictus*) | Por acidente ou erro no uso dos meios, atinge pessoa diversa da pretendida | Mesma regra do erro sobre a pessoa; se atinge também a pretendida, aplica-se a regra do art. 70 (concurso formal) | Art. 73 |
+| Resultado diverso do pretendido (*aberratio delicti*) | Por acidente ou erro na execução, sobrevém resultado diverso do pretendido | Responde por culpa, se o fato é previsto como crime culposo; se ocorre também o pretendido, regra do art. 70 | Art. 74 |
+
+A doutrina trata também do erro sobre o objeto e do erro sobre o nexo causal (*dolo geral*), sem artigo específico nos dispositivos consultados. ⚠️ No erro sobre a pessoa, o agente acerta o alvo e erra a identidade; na *aberratio ictus*, erra o alvo. A consequência, pelo art. 73, é a mesma.
+
+*Exemplo ilustrativo (sem lastro):* A atira em quem supõe ser B, mas era C: erro sobre a pessoa. Se a pessoa pretendida era menor de 14 anos, incide a qualificadora do art. 121, § 2º, IX, ainda que a vítima fosse adulta (art. 20, § 3º, manda considerar as qualidades da pessoa visada).
+
+**Erro determinado por terceiro (art. 20, § 2º):** responde pelo crime o terceiro que determina o erro. A doutrina vê aí autoria mediata.
+
+*Exemplo ilustrativo (sem lastro):* quem entrega a outro, como se fosse remédio, uma substância letal, e este a ministra a terceiro sem saber, responde pelo crime; o executor só responde se tiver agido com culpa (art. 20, caput, parte final).
+
+**Erro de proibição (art. 21).** O parágrafo único define **evitável**: o agente atua ou se omite sem a consciência da ilicitude, quando lhe era possível, **nas circunstâncias**, ter ou atingir essa consciência. A avaliação é, portanto, concreta, feita pelas circunstâncias do agente.
+
+- **Direto:** o erro recai sobre a existência ou o alcance da própria norma proibitiva.
+- **Indireto:** o erro recai sobre a existência ou os limites de uma justificante (ver [[#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]).
+
+*Exemplo ilustrativo (sem lastro):* quem acredita que a lei lhe autoriza a lesar o devedor para cobrar uma dívida erra sobre a existência de uma justificante que não existe.
+
+**Elemento normativo do tipo.** O art. 154 pune quem revela, **sem justa causa**, segredo de que tem ciência em razão de função, ministério, ofício ou profissão. A doutrina discute se o erro sobre um elemento normativo como esse é de tipo ou de proibição; o cofre não tem fonte que decida, e a versão anterior da nota registrava que prevalece o erro de tipo. Confirmar antes de afirmar em prova.
+
+> [!warning]- Pendência: RHC 79.788 do STF
+> A versão anterior citava o RHC 79.788 do STF sobre o erro de tipo quanto à idade da vítima no estupro de vulnerável. O acórdão não está no cofre; confirmar no site do STF antes de citar.
 
 > [!info]- Ponte
-> - [[P1 - Penal#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]: o erro de tipo permissivo e o erro de proibição indireto continuam lá.
+> - [[#Dolo, culpa e preterdolo]]: o art. 20 remete à culpa; o conceito de crime culposo está lá.
+> - [[#Exclusão do fato típico]]: o erro de tipo inevitável aparece como causa de exclusão do fato típico.
+> - [[#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]: o erro de tipo permissivo (art. 20, § 1º) e o erro de proibição indireto continuam lá.
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]: a alternativa C usa o erro de proibição inevitável como distrator.
+
+> [!quote]- Texto literal: Arts. 20 e 21 do CP (Planalto, compilado, inbox L209, L225)
+> Art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+>
+> § 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
+>
+> § 2º - Responde pelo crime o terceiro que determina o erro.
+>
+> § 3º - O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime.
+>
+> Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
+>
+> Parágrafo único - Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.
+
+> [!quote]- Texto literal: Arts. 70, 73 e 74 do CP (Planalto, compilado, inbox L660, L676, L680)
+> Art. 70 - Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.
+>
+> Parágrafo único - Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código.
+>
+> Art. 73 - Quando, por acidente ou erro no uso dos meios de execução, o agente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa, responde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser também atingida a pessoa que o agente pretendia ofender, aplica-se a regra do art. 70 deste Código.
+>
+> Art. 74 - Fora dos casos do artigo anterior, quando, por acidente ou erro na execução do crime, sobrevém resultado diverso do pretendido, o agente responde por culpa, se o fato é previsto como crime culposo; se ocorre também o resultado pretendido, aplica-se a regra do art. 70 deste Código.
+
+> [!quote]- Texto literal: Art. 154, caput, do CP (Planalto, compilado, inbox L1866)
+> Art. 154 - Revelar alguém, sem justa causa, segredo, de que tem ciência em razão de função, ministério, ofício ou profissão, e cuja revelação possa produzir dano a outrem:
 
 ### 2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO
 - [ ] status [dom:: 3] [peso:: 2]
 
-**2.1 Descriminante (exclusão da ilicitude) + Putativa ("imaginária") -** Podem ser por **ERRO DE TIPO PERMISSIVO** ou por **ERRO DE PROIBIÇÃO INDIRETO** 
+**Descriminante putativa** é a causa de justificação que existe só na cabeça do agente: ele acredita estar em estado de necessidade, em legítima defesa ou em outra excludente (doutrina, sem lastro em lei). O erro pode recair em dois pontos, e a consequência muda:
 
-**Erro de tipo permissivo** - essa modalidade tem amparo no art. 20, §1º do CP, que assim determina: **ficará isento de pena (caso seja ESCUSÁVEL)** aquele que, por erro plenamente justificado pelas circunstâncias, **supõe situação de fato que, se existisse, tornaria a ação legítima.** Sendo assim, temos o seguinte:
+| | Erro sobre a situação de fato (erro de tipo permissivo) | Erro sobre a existência ou os limites da justificante (erro de proibição indireto) |
+| --- | --- | --- |
+| O que o agente supõe | Que existe uma situação de fato que, se existisse, tornaria a ação legítima | Que a lei permite a reação, ou que a permissão vai além do que realmente vai |
+| Base | Art. 20, § 1º | Art. 21 |
+| Erro inevitável | Isento de pena | Isento de pena |
+| Erro evitável | Não há isenção quando o erro deriva de culpa e o fato é punível como crime culposo: responde por culpa (a chamada culpa imprópria) | A pena poderá ser reduzida de um sexto a um terço |
 
-- **Sendo escusável ou invencível (INEVITÁVEL):** Mesmo sendo diligente, o erro do agente **é plenamente justificável pelas circunstâncias.**
-- **Sendo inescusável ou vencível (EVITÁVEL):** Nesse caso, se o agente tivesse sido mais diligente, **o erro podia ter sido evitado.** **Seria, então, um caso de culpa imprópria.** 
+A distinção reflete a **teoria limitada da culpabilidade**, que a doutrina entende adotada pelo Código; a Exposição de Motivos da Lei 7.209/1984 não está no cofre, e essa atribuição fica a confirmar.
 
-**Erro de proibição indireto** - aqui, o agente atua acreditando que há uma causa de justificação, ou seja, acredita estar amparado por uma excludente de ilicitude. Pode ocorrer nas seguintes hipóteses:
+> [!tip]- Lupa: fato × existência ou limites da justificante
+> **A ideia em uma frase:** a pergunta é sobre o que o agente erra, a situação de fato ou o alcance da permissão legal.
+>
+> **O passo a passo:** (1) o agente viu uma situação que não existia, como uma agressão que não ia ocorrer? Art. 20, § 1º. (2) A situação existia, mas ele acreditava que a lei lhe permitia aquela reação, ou que ia além do que permite? Art. 21. (3) Em qualquer dos dois, o erro era inevitável (isenção) ou evitável (culpa, no § 1º; redução, no art. 21)?
+>
+> *Exemplo ilustrativo (sem lastro):* A vê B levar a mão ao bolso e reage, supondo que vai sacar uma arma; era um celular. É erro sobre a situação de fato. Já C que revida uma ofensa verbal com agressão, acreditando que a lei lhe permite revidar ofensas, erra sobre a existência da justificante.
+>
+> **O erro clássico:** tratar os dois como erro de proibição, ou afirmar que o erro de tipo permissivo evitável isenta de pena; no § 1º, a culpa afasta a isenção.
 
-- **Erro sobre a existência** de uma causa de exclusão da ilicitude não reconhecida juridicamente (_**ex.: Matou a esposa e o seu amante acreditando estar amparado pela "legítima defesa da honra" - que não existe**_);
-- **Erro sobre os limites** de uma causa de exclusão da ilicitude (_**ex.: Em um naufrágio, o agente, apesar de estar com o seu colete salva-vidas, afogou uma pessoa para poder pegar o colete dela e salvar o seu querido cão que tanto ama. Fez isso tudo acreditando estar amparado pelo Estado de Necessidade - se fosse para se salvar, estava sim, mas o instituto não permite que ele faça isso para salvar um animal**_).
+**Delito putativo** (doutrina, sem lastro em lei): o agente acredita praticar um crime, mas o fato não é típico. É o oposto das descriminantes: lá se imagina uma permissão que não existe; aqui, uma proibição que não existe. Não há crime, pois não há lei que o defina (ver [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]]).
 
-**ATENÇÃO!!!**
+*Exemplo ilustrativo (sem lastro):* quem pratica uma conduta que só viola uma obrigação civil, acreditando que comete crime, não pratica crime algum.
 
-**Diferença entre ERRO DE PROIBIÇÃO INDIRETO e ERRO DE TIPO PERMISSIVO**
+> [!info]- Ponte
+> - [[#Erros de tipo e de proibição]]: o erro de tipo permissivo é o § 1º do art. 20, estudado junto com o erro sobre elementos do tipo.
+> - [[#Estado de Necessidade (art. 24 do CP)]] e [[#Legítima Defesa (art. 25 do CP)]]: as justificantes cuja versão putativa mais aparece.
 
-No **ERRO DE TIPO PERMISSIVO,** o agente acredita que **os requisitos** necessários para caracterizar uma excludente de ilicitude **existem.** Já no **ERRO DE PROIBIÇÃO INDIRETO,**o agente acredita que **está em uma situação na qual existem os requisitos necessários de uma "SUPOSTA" descriminante. Todavia, em ambos, sendo ESCUSÁVEIS, o agente estará ISENTO da pena.**
-
-**2.2 O delito putativo,** por sua vez, diferencia-se do erro de tipo, do erro de proibição e das descriminantes putativas, uma vez que, neste caso, **o agente acredita que praticou um crime,** **mas, na verdade, foi um INDIFERENTE PENAL.**
+> [!quote]- Texto literal: Art. 20, § 1º, do CP (Planalto, compilado, inbox L209)
+> § 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
 
 
 ### 3 -  ILICITUDE OU ANTIJURIDICIDADE
 - [ ] status [dom:: 3] [peso:: 2]
 
-**1.1 - ESTADO DE NECESSIDADE - art. 24 do CP**
+A ilicitude (ou antijuridicidade) é a contrariedade do fato típico ao ordenamento jurídico (doutrina, sem lastro em lei). O art. 23 do CP lista as causas que a excluem: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. Cada uma tem o seu heading em [[#Ilicitude e suas Excludentes (arts. 23 a 25 do CP)]], e o excesso punível está em [[#Considerações Gerais sobre a Ilicitude e suas Excludentes (art. 23 do CP)]].
 
-- O art. 24 do CP traz o **conceito** **de estado de necessidade** e assim dispõe: _quem pratica fato para **salvar de perigo atual**, **não provocado por sua vontade, nem poderia de outro modo evitar**, **direito próprio ou alheio**, **cujo sacrifício**, nas circunstâncias, **não era razoável exigir-se**_.
-- Desse modo, adotou-se, no Brasil, a **teoria unitária do estado de necessidade**, o que significa dizer que o bem jurídico a ser protegido deve ser igual ou superior ao que fora sacrificado.
-- Ao agir em estado de necessidade, **afasta-se a ILICITUDE da conduta.**
-- Importa destacar que, ao se **sacrificar bem jurídico de maior valor**, responderá o agente, mas terá sua **pena diminuída de 1 a 2/3**, por força do que diz o art. 24, §2º.
-- Além disso, cabe mencionar que, **quanto à situação de perigo**, é preciso destacar o seguinte:
-    - O agente **não pode ter dado causa** à ação;
-    - O perigo **deve ser atual****,** **não sendo admitido** perigo futuro ou iminente;
-    - Deve haver **clara exposição de risco** ao bem jurídico;
-    - **Não deve recair sobre o agente** **o dever** **de enfrentar** o perigo e;
-    - **O estado de necessidade deve ser conhecido pelo agente.**
-- No mais, o estado de necessidade pode ser:
-    - **Agressivo:** utilização de um bem jurídico de terceiro;
-    - **Defensivo:** bem jurídico de quem provocou a situação;
-    - **Real:** situação realmente existe;
-    - **Putativo:** situação imaginária
-- Para finalizarmos o estudo do estado de necessidade, importante destacar os seguintes pontos:
-    - **Reciprocidade:** é admissível, desde que a situação não seja criada por nenhum deles.
-    - **Comunicabilidade:** é cabível, uma vez que, praticada a conduta em estado de necessidade, a todos aproveitará.
-    - **Erro na Execução:** é plenamente possível.
-    - **Miserabilidade:** o posicionamento do STJ é de que **a simples alegação de miséria** não constitui estado de necessidade, portanto, **não afasta** a responsabilidade pelo ato praticado.
-
-**1.2 - LEGÍTIMA DEFESA - art. 25 do CP**
-
-- O instituto da legítima defesa também é assunto muito importante, **possuindo alguns requisitos peculiares**, vejamos:
-    - Por força do art. 25 do CP, diz-se em **legítima defesa** aquele que **repele injusta agressão, atual ou iminente**, a direito seu o de outrem, desde que se valha de **meios moderados****.**
-        - **Injusta agressão:** a agressão não pode ser justa, uma vez que não configuraria legítima defesa.
-        - **Atual ou Iminente:** o fato deve estar **presente ou na iminência** de se concretizar.
-        - **Direito próprio ou alheio:** direito que pertence a si ou a outra pessoa.
-        - **Meios moderados:** a reação deve ser **proporcional** ao injusto, **sob pena de responder pelo excesso.**
-        - **Ciência da excludente:** isso significa que **o agente deve ter ciência de que está agindo em legítima defesa.**
-    - **ATENÇÃO!** Se uma pessoa é acometida pelo **ataque de um cão**, ela agirá em **ESTADO DE NECESSIDADE****.** Entretanto, **se o animal estiver sob mando de uma pessoa**, haverá **LEGÍTIMA DEFESA** em desfavor do dono do animal.
-    - A legítima defesa ainda se divide em:
-        - **Agressiva** - quando a conduta está tipificada, isto é, a prática do ato é um tipo penal.
-        - **Defensiva** - não existe, por parte do agente, ação.
-        - **Própria** - defesa do seu próprio bem jurídico.
-        - **De outrem** - defesa do bem jurídico alheio.
-        - **Real** - quando efetivamente está concretizada
-        - **Putativa** - legítima defesa imaginária.
-    - Cabe ressaltar que **não se presume legítima defesa**. **Desse modo, aquele que age deve provar que assim agiu.**
-    - Existe também o que se chama de **legítima defesa sucessiva**. O que significa dizer que **quem agir em excesso poderá ser repelido pela injusta agressão.**
-    - Vale dizer ainda que, no caso da **legítima defesa de terceiro**, duas hipóteses serão possíveis:
-        - **Lesão a bens disponíveis**: deve haver concordância do terceiro para que aja em seu favor.
-        - **Lesão a bens indisponíveis**: independe da vontade do terceiro.
-    - Existem alguns pontos que também são importantes e devem ser vistos. **Note que não pode haver legítima defesa real em face de legítima defesa real, dada a impossibilidade de injusta agressão.** **Todavia, é possível legítima defesa real diante de legítima defesa putativa** [quando o agressor "acha" que está abarcado por uma excludente, mas na verdade está praticando uma injusta agressão]**.** **Outrossim,** **sempre caberá legítima defesa em desfavor de condutas abrangidas pela culpabilidade** [ex: haverá legítima defesa, ainda que a injusta agressão repelida venha de um adolescente menor de 18 anos penalmente inimputável]**.** Por fim, vale lembrar que **jamais haverá legítima defesa real diante de qualquer exclusão de ilicitude real.**
-    - Importante trazer o que diz o dispositivo adicionado pela Lei 13.964/19 (Pacote anticrime) ao art. 25 do CP, veja: _“Parágrafo único. Observados os requisitos previstos no caput deste artigo, **considera-se também em legítima defesa** o agente de segurança pública que **repele agressão ou risco de agressão** a vítima mantida refém durante a prática de crimes.”_
-
-**1.3 - ESTRITO CUMPRIMENTO DO DEVER LEGAL**
-
-- O estrito cumprimento do dever legal é mais uma excludente da antijuridicidade, como bem traz o art. 23, III, do CP. Desse modo, aquele que praticar determinado tipo penal acobertado pelo estrito cumprimento de dever legal, **não cometerá crime.**
-- **ATENÇÃO!** caso um **policial efetue disparos em uma troca de tiros**, **ele não estará acobertado pelo estrito cumprimento do dever legal,** **mas pela legítima defesa**, uma vez que usou a arma para repelir injusta agressão.
-
-**1.4 - EXERCÍCIO REGULAR DE DIREITO**
-
-- Assim com o estrito cumprimento do dever legal, o exercício regular de direito encontra previsão no art. 23, III, do CP. Dessa forma, quem age amparado por essa excludente também **não praticará crime.**
-- Entretanto, entende a doutrina maior que **esses direitos derivam de lei,** **não abarcando costumes locais como invocação para excluir a ilicitude do fato.**
-
-**1.5 - CONSENTIMENTO DO OFENDIDO**
-
-- Por fim, embora **não previsto de maneira expressa na Lei penal em voga**, a doutrina entende que, em alguns casos, o consentimento do ofendido **pode ser causa de exclusão da ilicitude.** Seria então um **caso supralegal de exclusão da antijuridicidade.**
-- Para isso, os seguintes requisitos devem ser observados:
-    - **Consentimento válido** - pessoa deve ter **plena capacidade de consentir**;
-    - **Bem jurídico próprio e disponível** - nesse sentido, não poderá utilizar de bem jurídico alheio, nem mesmo dispor de próprio bem jurídico quando ele for indisponível, como no caso do direito à vida.
-    - **Consentimento prévio ou concomitante** - **não poderá ser após a conduta**, pois não configura como exclusão da ilicitude.
-
-**2 - EXCESSO PUNÍVEL**
-
-**Em quaisquer das excludentes de ilicitude, agindo em excesso, responderá o agente pelo excesso, seja doloso, seja culposo.**
-
----
-
-**CULPABILIDADE**
-
-Por culpabilidade, entende-se o **juízo de reprovabilidade da conduta do agente**, ou seja, um juízo de valor acerca da pessoa autora do delito.
-
-- **Teorias da Culpabilidade:**
-    - Teoria Psicológica - adota como premissas a **imputabilidade e a vontade**. Isso equivale dizer que **o agente só será culpado se, no momento do delito, for imputável e tiver agido com dolo ou culpa.**
-    - Teoria normativa ou psicológico-normativa - aqui, **além** dos elementos da **imputabilidade e da vontade**, existem também os chamados **elementos normativos da culpabilidade**, que são: **exigibilidade de conduta diversa**, isto é, agir em consonância com os ditames do Direito; e **potencial consciência da ilicitude**, ou seja, ser capaz de prever que a conduta se insere como tipo penal.
-    - Teoria extremada da culpabilidade (normativa pura) - para essa teoria, os elementos **dolo e culpa** **não fazem parte da culpabilidade**, **e sim do fato típico (teoria finalista).** Dessa forma, são considerados como **elementos da culpabilidade:**
-        - **imputabilidade;**
-        - **potencial consciência da ilicitude; e**
-        - **exigibilidade de conduta diversa**.
-            - **ATENÇÃO!** **Como dito, dolo e culpa, para essa teoria (extremada), passam para o fato típico. No entanto, esse dolo é o chamado de “NATURAL”. Quanto ao “NORMATIVO”, esse continua na culpabilidade.**
-                - **Dolo Natural x Dolo Normativo -** Em síntese, o Dolo natural diz respeito à vontade de praticar determinada conduta, enquanto o Dolo normativo diz respeito à vontade de praticar determinada conduta que sabe ser contrária ao Direito. Antes, tudo era analisado de uma vez só. Hoje, primeiro verifica-se o dolo natural (a conduta volitiva "crua") dentro do fato típico e, depois, na culpabilidade, o dolo normativo (se o agente tinha ou deveria ter condições de saber que a conduta praticada era contrária ao direito).
-    - Teoria limitada da culpabilidade - a grande diferença entre a teoria extremada acima citada e a limitada de agora **é quanto às causas de sua justificação,** **também chamadas de descriminantes putativas (ADOTADA PELO CP).**
-        - Se, de um lado, a teoria extremada atua no sentido de a justificação se equiparar ao erro de proibição, por seu turno, a teoria limitada fragmenta a justificação da seguinte maneira:
-            - Erro sobre o pressuposto **fático (erro de fato)** - aqui, valem as mesmas regras estipuladas para o **erro de tipo.**
-            - Erro sobre a **existência ou limites jurídicos** de uma causa (**erro sobre a ilicitude**) - por sua vez, estabelece essa teoria que as regras aqui aplicadas seriam as mesmas do **erro de proibição.**
-
-**1 - ELEMENTOS DA CULPABILIDADE**
-
-**1.1 - IMPUTABILIDADE PENAL:** embora esse seja o nome do Título III do CP, ele não traz a sua definição expressa, **mas sim as hipóteses em que a imputabilidade não se faz presente (INimputabilidade).**
-
-- **Antes de adentrarmos nos artigos do CP, vejamos abaixo quais são os tipos de critérios utilizados para decidir sobre a INimputabilidade:**
-    - **Biológico:** quanto ao critério biológico, basta que seja verificada a existência de doença mental ou certa idade para que se considere o agente inimputável. **É adotado no Brasil em relação aos menores de 18 anos.**
-    - **Psicológico:** somente se consegue averiguar a imputabilidade **diante do caso concreto.**
-    - **Biopsicológico**: determina essa premissa que haja junção dos critérios anteriores, isto é, **além de haver determinada doença, o juiz deve analisar a capacidade de o agente entender a ilicitude da conduta** **(ADOTADA NO CP)**.
-
-**⚠****️IMPORTANTE****-** a imputabilidade deve ser verificada **no momento da conduta** criminosa.
-
-**Hipóteses de INimputabilidade (previsão nos arts. 26, 27 e 28 do CP)**
-
-**Art. 26**
-
-- O art. 26 traz isenção de pena aos que, por doença mental ou desenvolvimento mental incompleto ou retardado, ao tempo da ação ou omissão, sejam **inteiramente incapazes** de entender o caráter ilícito, bem como de determinarem-se diante da conduta.
-- Por seu turno, o par. único diz que, se, em razão de desenvolvimento mental incompleto ou retardado o agente **não era inteiramente capaz**, a pena será aplicada, podendo esta ser **reduzida** de um a dois terços.
-- Dessa forma, para ser considerado **in**imputável, o art. 26 do CP adotou os seguintes critérios:
-    - Possuir algum tipo de doença mental, sendo, assim, **inteiramente incapaz** de entender o caráter ilícito- **critério biológico;**
-    - Possuir perturbação/falta de desenvolvimento/retardo mental, **não sendo inteiramente incapaz** de entender o caráter ilícito ou de determinar-se conforme este - **critério psicológico.**
-
-**Art. 27**
-
-- No caso do art. 27 do CP, foi adotado o critério **BIOLÓGICO.**
--  _Art. 27 - Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial_ 
-- Importante mencionar a **Súmula 74 do STJ** - o dispositivo traz que a **menoridade depende de prova documental hábil**. Se comprovada a menoridade, responderá o agente pelo ECA.
-
-**Art. 28**
-
-- O art. 28 do CP, ao contrário dos dispositivos acima, estabelece expressamente algumas hipóteses que **NÃO excluem a imputabilidade**;
-    - **_Art. 28 - Não excluem a imputabilidade penal:_**  
-        **_I - a emoção ou a paixão;_**  
-        _**II - a embriaguez, voluntária ou culposa,** **pelo álcool ou substância de efeito análogo;**_
-- 🚨🚨🚨**Todavia, sobre a EMBRIAGUEZ, a depender da situação, haverá consequências distintas, conforme abaixo:**
-    - O CP define, em seu art. 28, que **a** **embriaguez não exclui a imputabilidade,** ou seja, o agente responde pelo crime.
-        - _**Nesse caso, não importa se houve dolo ou culpa por parte do agente. Isso é resultado da teoria da actio libera in causa (ação livre para a causa) que determina que o agente será imputável, mesmo que não haja discernimento no momento do fato.**_ _Para essa teoria, **no momento da ingestão da bebida, havia o discernimento** que o condicionava livre para a causa, isto é, para decidir ingerir ou não._
-    - ⚠️ **Mas se liga!** Conforme os §§1º e 2º do art. 28, quando a embriaguez ocorrer de forma **acidental,** ou seja, em decorrência de caso fortuito ou força maior, teremos os seguintes tratamentos:
-        - Caso se dê **de forma COMPLETA e retire TOTALMENTE o discernimento** do agente - **Isenção de pena;**
-        - **Não sendo completa**, retirando apenas **parcialmente o discernimento** do agente - **A pena poderá ser reduzida de um a dois terços.**
-
-- - **Embriaguez Preordenada:** A embriaguez preordenada é aquela que o agente se embriaga para cometer o ilícito. Nesse caso, **não há o que se falar em imputabilidade**, muito pelo contrário, uma vez que, sendo preordenada, **a embriaguez torna-se uma agravante.** **Ou seja, o agente responderá pelo crime e ainda terá sua pena agravada por isso.**
-    - **Embriaguez Patológica:** Aqui, o agente **poderá** ser inimputável, **dependendo DO CASO CONCRETO.** Para tal, **será** **necessário comprovar a existência de uma quadro de embriaguez DOENTIA**, para aí sim, afastar a imputabilidade.
-
-E o  **SONAMBULISMO**? Não há unanimidade, mas o entendimento majoritário é no sentido de que, durante o período de sonambulismo, **não há dolo ou culpa na prática da conduta (não existe um processo mental volitivo, tampouco falta de observância ao dever de cuidado). Sendo assim, por definição, afasta-se a própria existência da conduta.** Desse modo,nesta hipótese, **não haverá crime,** em virtude da **ausência do FATO TÍPICO (não existe a conduta),e não de culpabilidade**
-
-**1.2 - POTENCIAL CONSCIÊNCIA DA ILICITUDE:** definida como a **possibilidade de o agente reconhecer o caráter ilícito do fato, de acordo com as SUAS circunstâncias.**Perceba que não é uma análise baseada em um "conhecimento médio", mas sim mediante as circunstâncias que envolvem o agente no caso concreto. Quando é comprovado o agente realmente acreditava que a conduta não era ilícita, é dito que ele cometeu um **ERRO DE PROIBIÇÃO.**
-
-**1.3 - EXIGIBILIDADE DE CONDUTA DIVERSA:** não basta que o agente seja considerado imputável, que ele seja capaz de identificar que a conduta é ilícita. Também é preciso que ele tenha tido **condições de agir de maneira diversa.** Portanto, a exigibilidade de conduta diversa é tida como um juízo acerca da conduta do agente. Ou seja, caso seja verificado a prática de um fato típico, ilícito e que, além disso, o agente era imputável, sabia do caráter ilícito da conduta, **ainda é necessário se verificar se havia alguma maneira diversa de agir diante do fato.** **Não sendo possível, estaremos diante da inexigibilidade da conduta diversa, uma causa de exclusão da culpabilidade.** **Em relação a esse aspecto, temos as seguintes situações:**
-
-- **Coação MORAL irresistível** (_vis compulsiva_)
-    - Ocorre quando alguém, **sob ameaça de outrem**, é obrigado a praticar determinado ilícito. Nesse caso, entende-se impossível agir de maneira diversa.
-    - Entende-se por irresistível uma coação mediante **ameaça real. O agente não pode alegar temor reverencial (medo de desagradar) ou uma "pressão" como uma coação moral irresistível para afastar sua culpa.**
-    - **CUIDADO!** **Coação** **FÍSICA** **não exclui a culpabilidade****.** No caso da **COAÇÃO FÍSICA,** o elemento a ser observado **é a ação**, ou seja, não há vontade de o agente em fazer aquilo, **excluindo, portanto,** **o fato típico****.**
-        - **Sendo assim, temos que:  
-            Coação MORAL irresistível - afasta a culpabilidade em razão da inexigibilidade de conduta diversa / Coação FÍSICA irresistível - afasta o fato típico, haja vista a ausência de vontade na prática da conduta.**
-- **Obediência hierárquica**
-    - Aqui, o agente pratica o fato ordenado por superior. **Vale destacar que A ORDEM NÃO PODE SER MANIFESTAMENTE ILEGAL.** Ou seja, o agente que pratica o fato não pode ter conhecimento da ilegalidade da ordem, sob pena de responder conjuntamente.
-    - Essa obediência SOMENTE se aplica aos FUNCIONÁRIOS PÚBLICOS, não se aplica às relações particulares.
-
-
-
+> [!info]- Ponte
+> - [[#Exclusão do fato típico]]: a coação **física** irresistível elimina a conduta e fica no fato típico; a coação **moral** do art. 22 elimina a culpabilidade, em [[#Exigibilidade de conduta diversa]] (heading [[#Culpabilidade]]).
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]: questão de obediência hierárquica, que depende do art. 22.
 
 ### Ilicitude e suas Excludentes (arts. 23 a 25 do CP)
 
 #### Considerações Gerais sobre a Ilicitude e suas Excludentes (art. 23 do CP)
 - [ ] status [dom:: 3] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3108?indice=1&materia=3089)
-    
+
+O art. 23 abre a exclusão de ilicitude com a consequência mais forte: <mark style="background:#fff88f">não há crime</mark> quando o agente pratica o fato em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito. Cada excludente tem um heading próprio logo abaixo.
+
+**Excesso punível (parágrafo único):** em qualquer das hipóteses do artigo, o agente responde pelo excesso, **doloso ou culposo**.
+
+**Consentimento do ofendido** (doutrina, sem lastro em lei): é tratado como causa supralegal de exclusão da ilicitude, isto é, não está no art. 23. A doutrina exige consentimento válido (de quem tem capacidade de consentir), bem jurídico próprio e disponível, e consentimento prévio ou concomitante à conduta, nunca posterior.
+
+> [!warning]- Pendência: ADPF 779
+> Ver a pendência registrada em [[#Legítima Defesa (art. 25 do CP)]]: o texto do Planalto anota "Vide ADPF 779" no inciso II deste artigo.
+
+> [!quote]- Texto literal: Art. 23 do CP (Planalto, compilado, inbox L235)
+> Art. 23 - Não há crime quando o agente pratica o fato:
+>
+> I - em estado de necessidade;
+>
+> II - em legítima defesa;
+>
+> III - em estrito cumprimento de dever legal ou no exercício regular de direito.
+>
+> Parágrafo único - O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo.
+
+
 #### Estado de Necessidade (art. 24 do CP)
 - [ ] status [dom:: 3] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3112?indice=1&materia=3089)
-    
+
+O art. 24 define o estado de necessidade: pratica o fato <mark style="background:#fff88f">para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se</mark>.
+
+| Requisito | O que exige |
+| --- | --- |
+| Perigo atual | Presente; o perigo apenas iminente ou futuro não basta |
+| Não provocado por vontade do agente | Quem criou o perigo voluntariamente não alega |
+| Inevitável de outro modo | Não havia outra saída menos lesiva |
+| Direito próprio ou alheio | Defesa de bem do agente ou de terceiro |
+| Sacrifício não razoável de exigir | Proporcionalidade entre o bem salvo e o sacrificado |
+
+O sentido de cada requisito é explicação doutrinária (sem lastro em lei); a redação legal está no callout de texto literal abaixo.
+
+- **§ 1º:** não pode alegar estado de necessidade quem tinha o **dever legal** de enfrentar o perigo.
+- **§ 2º:** se era razoável exigir o sacrifício do direito ameaçado, a pena **poderá** ser reduzida de um a dois terços. A versão anterior da nota dizia "terá"; a lei é facultativa.
+
+Espécies (doutrina, sem lastro em lei): **agressivo**, quando se sacrifica bem de terceiro inocente, e **defensivo**, quando se sacrifica bem de quem causou o perigo; **real**, quando a situação existe, e **putativo**, quando é imaginada (ver [[#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]). A doutrina admite a reciprocidade entre dois necessitados, desde que nenhum tenha criado o perigo. A doutrina entende adotada a teoria unitária: só o sacrifício de bem de valor igual ou menor exclui a ilicitude; sacrificar bem de valor maior cai no § 2º.
+
+> [!tip]- Lupa: estado de necessidade × legítima defesa
+> **A ideia em uma frase:** a legítima defesa reage a uma agressão humana injusta; o estado de necessidade salva um bem de um perigo, e para isso sacrifica outro.
+>
+> **O passo a passo:** (1) o mal vem de agressão humana injusta e a reação atinge o agressor? Legítima defesa (art. 25). (2) O mal vem de coisa, animal, fenômeno natural, ou a reação atinge terceiro inocente? Estado de necessidade (art. 24). (3) Confira o requisito de tempo: a legítima defesa aceita agressão **atual ou iminente**; o estado de necessidade exige perigo **atual**.
+>
+> *Exemplo ilustrativo (sem lastro):* quem fere o cão que o ataca sozinho age em estado de necessidade; se o cão foi açulado pelo dono, a reação contra o dono é legítima defesa (doutrina).
+>
+> **O erro clássico:** a banca troca "atual" por "iminente" no estado de necessidade, ou descreve perigo de origem natural e oferece legítima defesa como resposta.
+
+> [!warning]- Pendência: miserabilidade
+> A versão anterior da nota registrava uma posição do STJ sobre a alegação de miséria como estado de necessidade. Não há texto no cofre; confirmar no site do STJ antes de citar.
+
+> [!quote]- Texto literal: Art. 24 do CP (Planalto, compilado, inbox L249)
+> Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se.
+>
+> § 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.
+>
+> § 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.
+
+
 #### Legítima Defesa (art. 25 do CP)
 - [ ] status [dom:: 3] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3113?indice=1&materia=3089)
-    
+
+O art. 25 define a legítima defesa: <mark style="background:#fff88f">usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem</mark>.
+
+| Requisito | O que exige |
+| --- | --- |
+| Injusta agressão | Conduta humana contrária ao direito; contra agressão justa não há legítima defesa |
+| Atual ou iminente | Em curso ou prestes a começar (diferente do estado de necessidade, que fala só em perigo *atual*) |
+| Direito seu ou de outrem | Defesa própria ou de terceiro |
+| Meios necessários | Entre os meios de que dispõe, o menos lesivo que repele a agressão |
+| Uso moderado | Não ir além do preciso para repelir; o excesso é punível (art. 23, parágrafo único) |
+
+O sentido de cada requisito é explicação doutrinária (sem lastro em lei); a redação legal está no callout de texto literal abaixo.
+
+⚠️ A versão anterior da nota dizia "meios moderados". A lei fala em **meios necessários**, usados **moderadamente**: o primeiro exige escolha do meio; o segundo, medida no uso.
+
+**Parágrafo único (Lei 13.964/2019):** observados os requisitos do caput, também está em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante crimes.
+
+Pontos da doutrina (sem lastro em lei): a legítima defesa não se presume, quem a alega deve prová-la; é possível a legítima defesa **sucessiva** (contra o excesso do agente que se defendia); não cabe legítima defesa real contra legítima defesa real, pois falta injusta agressão; cabe legítima defesa contra a agressão de um inimputável; na defesa de terceiro, em bem disponível, é preciso o consentimento do titular.
+
+> [!warning]- Pendência: ADPF 779
+> O texto do Planalto anota "Vide ADPF 779" no art. 23, II, e no art. 25. O conteúdo da decisão do STF não está no cofre; confirmar no site do STF antes de citar. A versão anterior da nota usava, como exemplo de erro de proibição, a "legítima defesa da honra"; esse exemplo saiu até a confirmação.
+
+> [!quote]- Texto literal: Art. 25 do CP, caput e parágrafo único (Planalto, compilado, inbox L257)
+> Art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.
+>
+> Parágrafo único. Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.
+
+
 #### Estrito Cumprimento do Dever Legal (art. 23, inciso III, do CP)
 - [ ] status [dom:: 3] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3114?indice=1&materia=3089)
-    
+
+É a primeira parte do art. 23, III: quem pratica o fato em **estrito cumprimento de dever legal** não comete crime. O dever vem do direito (doutrina: lei em sentido amplo) e o cumprimento tem de ser *estrito*, sem exceder o que o dever impõe; o excesso responde (art. 23, parágrafo único).
+
+⚠️ O policial que atira durante uma troca de tiros age, em regra, em **legítima defesa** (repele agressão injusta), e não em estrito cumprimento do dever legal (doutrina, sem lastro em lei). O dever legal aparece na execução do ato funcional, como o cumprimento de um mandado.
+
+*Exemplo ilustrativo (sem lastro):* o agente que cumpre um mandado de prisão e usa a força estritamente necessária para vencer a resistência age em estrito cumprimento de dever legal.
+
+
 #### Exercício Regular de Direito (art. 23, inciso III, do CP)
 - [ ] status [dom:: 3] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3115?indice=1&materia=3089)
+
+É a segunda parte do art. 23, III: quem age no **exercício regular de direito** não pratica crime. O direito tem de estar reconhecido pelo ordenamento, e o exercício tem de ser regular, isto é, dentro dos limites desse direito.
+
+⚠️ Costumes locais não bastam por si só (doutrina, sem lastro em lei). O excesso continua punível, doloso ou culposo (art. 23, parágrafo único).
+
+*Exemplo ilustrativo (sem lastro):* o credor que retém o bem de um devedor, nos casos e nos limites que a lei lhe reconhece, exerce direito; quem ultrapassa esses limites responde pelo excesso.
+
+
+### Culpabilidade
+- [ ] status [dom:: 3] [peso:: 2]
+
+Culpabilidade é o juízo de reprovação sobre o agente que praticou um fato típico e ilícito (doutrina, sem lastro em lei). O Código não a define: trata da **imputabilidade** (Título III, arts. 26 a 28), do **erro sobre a ilicitude** (art. 21) e da **coação e obediência** (art. 22). Na concepção hoje dominante, os elementos são a imputabilidade, a potencial consciência da ilicitude e a exigibilidade de conduta diversa, um por heading abaixo.
+
+#### Conceito e teorias da culpabilidade
+- [ ] status [dom:: 3] [peso:: 2]
+
+As teorias (doutrina, sem lastro em lei) divergem sobre os elementos da culpabilidade e sobre onde ficam o dolo e a culpa:
+
+| Teoria | Elementos da culpabilidade | Dolo e culpa ficam |
+| --- | --- | --- |
+| Psicológica | Imputabilidade e vínculo psicológico com o fato (dolo ou culpa) | Na culpabilidade |
+| Psicológico-normativa | Imputabilidade, dolo ou culpa e exigibilidade de conduta diversa | Na culpabilidade |
+| Normativa pura (finalista) | Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa | No fato típico (dolo natural) |
+
+A teoria normativa pura se subdivide pelo tratamento das descriminantes putativas:
+
+| | Extremada | Limitada |
+| --- | --- | --- |
+| Erro sobre a situação de fato que justificaria a ação | Erro de proibição | Erro de tipo permissivo (art. 20, § 1º) |
+| Erro sobre a existência ou os limites da justificante | Erro de proibição | Erro de proibição (art. 21) |
+
+**Dolo natural × dolo normativo** (doutrina): o dolo natural é a vontade consciente de realizar os elementos do tipo; o normativo acrescenta a consciência da ilicitude. No finalismo, o dolo natural fica no fato típico e a consciência da ilicitude, como **potencial**, fica na culpabilidade.
+
+⚠️ A doutrina entende que o Código adotou a teoria normativa pura, na vertente **limitada**. A Exposição de Motivos da Lei 7.209/1984, que sustentaria isso, não está no cofre; confirmar antes de afirmar em prova.
+
+> [!info]- Ponte
+> - [[#Dolo, culpa e preterdolo]]: no finalismo, dolo e culpa estão no fato típico, tratados lá.
+> - [[#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]: a lupa de fato × existência ou limites da justificante é a consequência prática da teoria limitada.
+> - [[#Fato típico: conduta]]: as teorias da conduta (causalista, finalista) definem onde cada teoria da culpabilidade põe o dolo.
+
+#### Imputabilidade (arts. 26 a 28)
+- [ ] status [dom:: 3] [peso:: 2]
+
+**Imputabilidade** é a capacidade de entender o caráter ilícito do fato e de determinar-se de acordo com esse entendimento (doutrina, sem lastro em lei). O Código não a define: lista quem **não** é imputável e o que **não** exclui a imputabilidade. ⚠️ A aferição se faz **ao tempo da ação ou da omissão** (arts. 26 e 28, §§ 1º e 2º).
+
+Critérios para reconhecer a inimputabilidade (doutrina, sem lastro em lei): **biológico** (basta a causa, como a idade ou a doença), **psicológico** (basta a incapacidade concreta) e **biopsicológico** (causa mais incapacidade concreta).
+
+| Hipótese | Base | Critério (doutrina) | Efeito |
+| --- | --- | --- | --- |
+| Doença mental ou desenvolvimento mental incompleto ou retardado; **inteiramente incapaz** de entender o caráter ilícito **ou** de determinar-se | Art. 26, caput | Biopsicológico | Isento de pena |
+| Perturbação de saúde mental ou desenvolvimento incompleto ou retardado; **não inteiramente capaz** | Art. 26, parágrafo único | Biopsicológico | A pena pode ser reduzida de um a dois terços |
+| Menor de 18 anos | Art. 27 | Biológico | Inimputável; sujeito à legislação especial |
+| Embriaguez completa, por caso fortuito ou força maior | Art. 28, § 1º | Biopsicológico | Isento de pena |
+| Embriaguez por caso fortuito ou força maior, sem plena capacidade | Art. 28, § 2º | Biopsicológico | A pena pode ser reduzida de um a dois terços |
+
+⚠️ No art. 26 a lei diz **"ou"**: basta faltar a capacidade de entender o caráter ilícito *ou* a de determinar-se. A versão anterior da nota escrevia "bem como", e rotulava como "critério psicológico" o caso do parágrafo único; os dois, pela lei, exigem a causa mais a incapacidade.
+
+**Emoção e paixão** não excluem a imputabilidade (art. 28, I). **Sonambulismo:** a doutrina costuma tratá-lo como ausência de conduta, e não como inimputabilidade (ver [[#Exclusão do fato típico]]); não há unanimidade.
+
+**Embriaguez** (art. 28, II e §§):
+
+| Espécie | Origem | Efeito sobre a imputabilidade | Base |
+| --- | --- | --- | --- |
+| Voluntária ou culposa | O agente bebeu por vontade ou por imprudência | Não exclui | Art. 28, II |
+| Preordenada | O agente bebeu para cometer o crime (doutrina) | Não exclui e **agrava a pena** | Art. 28, II, e art. 61, II, "l" |
+| Acidental completa | Caso fortuito ou força maior; incapacidade inteira | Isenta de pena | Art. 28, § 1º |
+| Acidental incompleta | Caso fortuito ou força maior; sem plena capacidade | A pena pode ser reduzida de um a dois terços | Art. 28, § 2º |
+| Patológica | Doença do alcoolismo (doutrina) | Tratada como doença mental, pelo art. 26 | Art. 26 (doutrina) |
+
+Para a embriaguez voluntária ou culposa, a doutrina invoca a *actio libera in causa*: o agente responde porque era livre quando decidiu beber (doutrina, sem lastro em lei).
+
+> [!tip]- Lupa: embriaguez em dois passos
+> **A ideia em uma frase:** a embriaguez só afasta a imputabilidade quando é acidental e completa; qualquer outra não afasta, e a preordenada ainda agrava.
+>
+> **O passo a passo:** (1) a origem: se foi voluntária ou culposa, não exclui; se foi preordenada, não exclui e agrava a pena (art. 61, II, "l"). (2) Se foi acidental (caso fortuito ou força maior), olhe o grau: completa isenta; incompleta permite reduzir de um a dois terços. (3) Se é doença do alcoolismo, aplique o art. 26.
+>
+> *Exemplo ilustrativo (sem lastro):* quem bebe em uma festa por vontade própria e comete um crime responde por ele. Quem é forçado a ingerir bebida alcoólica por terceiros, fica completamente incapaz de entender o fato e comete o crime nesse estado, é isento de pena.
+>
+> **O erro clássico:** a alternativa diz que a embriaguez voluntária completa isenta, ou que a acidental incompleta isenta (ela só permite redução), ou troca "pode ser reduzida" por "deve ser reduzida".
+
+> [!warning]- Pendência: CF art. 228 e Súmula 74 do STJ
+> A versão anterior da nota citava a Súmula 74 do STJ (a menoridade exige prova por documento hábil) e, implicitamente, o art. 228 da CF. Nenhum dos dois textos está no cofre; confirmar nos sites oficiais antes de citar.
+
+> [!quote]- Texto literal: Art. 26 do CP (Planalto, compilado, inbox L266)
+> Art. 26 - É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+>
+> Parágrafo único - A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+
+> [!quote]- Texto literal: Art. 27 do CP (Planalto, compilado, inbox L274)
+> Art. 27 - Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.
+
+> [!quote]- Texto literal: Art. 28 do CP (Planalto, compilado, inbox L278)
+> Art. 28 - Não excluem a imputabilidade penal:
+>
+> I - a emoção ou a paixão;
+>
+> II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos.
+>
+> § 1º - É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+>
+> § 2º - A pena pode ser reduzida de um a dois terços, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+
+> [!quote]- Texto literal: Art. 61 do CP, caput, II e alínea l (Planalto, compilado, inbox L566)
+> Art. 61 - São circunstâncias que sempre agravam a pena, quando não constituem ou qualificam o crime:
+>
+> [...]
+>
+> II - ter o agente cometido o crime:
+>
+> [...]
+>
+> l) em estado de embriaguez preordenada.
+
+#### Potencial consciência da ilicitude
+- [ ] status [dom:: 3] [peso:: 2]
+
+Potencial consciência da ilicitude é a possibilidade de o agente saber que o fato é ilícito (doutrina, sem lastro em lei). Não exige conhecimento efetivo: basta que fosse possível, **nas circunstâncias**, ter ou atingir essa consciência, que é o critério legal da evitabilidade do erro (art. 21, parágrafo único). A avaliação é concreta, pelas características do agente, e não por um padrão médio (doutrina).
+
+Quando a consciência falta, há **erro de proibição**: inevitável, isenta de pena; evitável, permite reduzir de um sexto a um terço (art. 21). ⚠️ O **desconhecimento da lei é inescusável** (art. 21, caput): não saber que a norma existe não, por si só, afasta a potencial consciência.
+
+> [!info]- Ponte
+> - [[#Erros de tipo e de proibição]]: o art. 21 e seu parágrafo único, em texto literal.
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]: a alternativa C usa o erro de proibição inevitável como distrator.
+
+#### Exigibilidade de conduta diversa
+- [ ] status [dom:: 3] [peso:: 2]
+
+Exigibilidade de conduta diversa é a possibilidade de exigir do agente, nas circunstâncias, que agisse de outro modo (doutrina, sem lastro em lei). Quando falta, há **inexigibilidade**, que exclui a culpabilidade. O Código trata dela no art. 22, abaixo.
+
+- **Coação irresistível e obediência hierárquica (art. 22)**
+    - Pelo art. 22, se o fato é cometido sob **coação irresistível** ou em **estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico**, só é punível o autor da coação ou da ordem. A doutrina vê aí hipóteses de inexigibilidade de conduta diversa, que afastam a culpabilidade do coagido ou do subordinado.
+
+| | Coação irresistível | Obediência hierárquica |
+| --- | --- | --- |
+| Requisito | Coação a que o agente não podia resistir; a doutrina entende a **coação moral**, pois a coação física elimina a própria conduta (ver [[#Exclusão do fato típico]]) | Ordem de superior hierárquico, **não manifestamente ilegal**, cumprida em estrita obediência |
+| Quem responde | O autor da coação | O autor da ordem |
+| Ordem manifestamente ilegal | — | O subordinado não é amparado: a culpabilidade não se exclui |
+
+⚠️ A lei fala em "superior hierárquico" sem mais. A doutrina costuma restringir a hierarquia ao direito público e afastar as relações privadas; essa restrição é leitura doutrinária. O mero temor reverencial, o medo de desagradar, não equivale a coação irresistível (doutrina).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (gab. D · oficial)
+> **Diagnóstico:** o enunciado descreve um servidor que, por ordem do superior, insere informação falsa em documento fiscal, sabendo que é falsa. A questão testa se o candidato percebe que a ordem era manifestamente ilegal, caso em que o art. 22 não ampara o subordinado, e se resiste a três distratores: obediência hierárquica válida, culpa consciente e erro de proibição inevitável.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]
+
+> [!quote]- Texto literal: Art. 22 do CP (Planalto, compilado, inbox L231)
+> Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.
 
 # Bloco B
 
 ## - Concurso de pessoas
 - [ ] status [dom:: 1] [peso:: 2]
+
+O Código Penal disciplina nos arts. 29 a 31 a atuação conjunta de agentes na prática delitiva, adotando como preceito orientador a **Teoria Monista ou Unitária temperada**:
+
+- **Teoria Monista ou Unitária temperada (art. 29, *caput*, do CP):** Quem, de qualquer modo, concorre para a infração penal incide nas penas a esta cominadas, na medida de sua culpabilidade.
+  - Todos os comparsas que participam da conduta respondem pelo mesmo delito em unidade formal de crime, mas a reprimenda penal é individualizada conforme o grau de culpabilidade e a reprovabilidade pessoal de cada interveniente.
+- **Formas de concurso de agentes** *(doutrina, sem lastro em lei)*:
+  - **Coautoria:** Execução conjunta dos atos nucleares descritos no tipo penal, ou divisão funcional relevante de tarefas coordenadas previamente para o sucesso do plano delituoso comum.
+  - **Participação:** Conduta meramente acessória ou secundária de estímulo moral (**induzimento** ou **instigação**) ou de colaboração material (**auxílio** externo de meios materiais ou facilitação executória).
+- **Participação de menor importância (art. 29, § 1º, do CP):** Se a participação for secundária e dispensável na cadeia causal da infração, a pena **pode ser diminuída de um sexto a um terço** (causa legal obrigatória de diminuição na terceira fase da dosimetria penal).
+- **Cooperação dolosamente distinta / Desvio subjetivo (art. 29, § 2º, do CP):**
+  - Se algum dos concorrentes quis participar de crime menos grave, aplicar-se-lhe-á a pena deste;
+  - Essa sanção será exasperada **até a metade** caso tenha sido objetivamente previsível a produção do resultado delituoso mais grave praticado pelo coautor.
+- **Comunicabilidade das circunstâncias e condições pessoais (art. 30 do CP):**
+  - *Regra geral:* Não se comunicam aos corréus as circunstâncias (dados acessórios que agregam ao tipo, v.g., motivos individuais, antecedentes) e condições de caráter exclusivamente pessoal.
+  - *Exceção expressa:* **Salvo quando elementares do crime**. As qualidades essenciais que integram a estrutura típica penal comunicam-se a todos os concorrentes, desde que tenham ingressado na esfera de conhecimento e dolo destes (v.g., a qualidade de funcionário público no peculato do art. 312 comunica-se ao coautor particular que conhecia a função pública exercida pelo comparsa).
+- **Casos de impunibilidade da participação prévia (art. 31 do CP):** O ajuste preparatório, a determinação ou instigação e o auxílio material, ressalvada disposição legal expressa em contrário (como no delito autônomo de associação criminosa do art. 288), **não são puníveis se o crime não chega, pelo menos, a ser tentado**.
+
+> [!tip]- Lupa: coautoria x participação, desvio subjetivo e comunicabilidade de elementares
+> - **Autoria e Coautoria:** Realizam o verbo típico ou dominam funcionalmente o fato criminoso.
+> - **Participação:** Não realizam o núcleo verbal; prestam auxílio moral (instigação/induzimento) ou material. A participação inexpressiva autoriza redução de 1/6 a 1/3 (art. 29, § 1º).
+> - **Desvio subjetivo de conduta:** O partícipe responde pelo crime que anuiu; se o comparsa comete delito diverso imprevisto, o partícipe responde apenas pelo dolo inicial (acrescido de aumento até metade se o excesso era previsível).
+> - **Comunicabilidade (art. 30 do CP):** A qualidade de funcionário público é elementar nos crimes funcionais próprios; conhecendo o particular tal qualidade, ambos respondem como coautores pelo mesmo crime contra a administração pública.
+
+> [!quote]- Texto literal: Arts. 29, 30 e 31 do CP
+> Art. 29 - Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.
+> § 1º - Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.
+> § 2º - Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave.
+> 
+> Art. 30 - Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.
+> 
+> Art. 31 - O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis, se o crime não chega, pelo menos, a ser tentado.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]]: aplicação das regras gerais de concurso de agentes aos crimes contra a ordem tributária e exigência de dolo compartilhado (FCC SP 2025 Q25).
+> - [[P1 - Penal#Peculato (arts. 312 e 313 do CP)]]: aplicação prática da comunicabilidade do art. 30 da elementar funcional de servidor público ao particular coautor.
+
 ## - Concurso de crimes
 - [ ] status [dom:: 1] [peso:: 2]
-tec resumo:
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/1226)
-**Concurso material**
-Art. 69 - Quando o agente, mediante **mais de uma ação ou omissão**, **pratica dois ou mais crimes,**idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela. 
 
-**Concurso formal**
-Art. 70 - Quando o agente, mediante **uma só ação ou omissão, pratica dois ou mais crimes**, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.(Redação dada pela Lei nº 7.209, de 11.7.1984)
+O Código Penal disciplina nos arts. 69 a 72 três modelos normativos de fixação da sanção penal quando o agente perpetra múltiplos ilícitos penais:
 
-<font color="#c0504d">Parágrafo único</font> - Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código
+| Espécie de concurso | Requisitos estruturais | Sistema de aplicação da pena privativa de liberdade |
+| :--- | :--- | :--- |
+| **Concurso Material ou Real** (art. 69 do CP) | O agente, mediante **mais de uma ação ou omissão**, pratica dois ou mais crimes, idênticos ou não. | **Sistema do Cúmulo Material:** Somam-se aritmeticamente todas as penas privativas de liberdade cominadas aos crimes.<br>Ordem executória: no caso de cumulação de reclusão e detenção, **executa-se primeiro a pena de reclusão** (art. 69, *caput*). |
+| **Concurso Formal Próprio / Perfeito** (art. 70, 1ª parte) | O agente, mediante **uma só ação ou omissão**, pratica dois ou mais crimes, idênticos ou não, sem desígnios autônomos. | **Sistema da Exasperação:** Aplica-se a mais grave das penas cabíveis ou, se idênticas, somente uma delas, **aumentada de um sexto até metade** (art. 70, *caput*). |
+| **Concurso Formal Impróprio / Imperfeito** (art. 70, 2ª parte) | O agente, mediante **uma só ação ou omissão**, pratica dois ou mais crimes decorrentes de **desígnios autônomos** (dolo direto direcionado a cada resultado). | **Sistema do Cúmulo Material:** As penas aplicam-se cumulativamente (somam-se as penas de cada infração), afastando-se o benefício da exasperação. |
+| **Cúmulo Material Benéfico** (art. 70, parágrafo único) | Incidência de exasperação que resultaria em pena superior à soma das penas isoladas. | A pena exasperada **não poderá exceder** o montante que resultaria da aplicação da regra do art. 69 (cúmulo material). Em tal hipótese, opera-se a soma aritmética direta. |
+| **Crime Continuado Comum** (art. 71, *caput*, do CP) | O agente, mediante **mais de uma ação ou omissão**, pratica dois ou mais crimes da mesma espécie, nas mesmas condições de tempo, lugar, maneira de execução e semelhantes. | **Sistema da Exasperação:** Aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, **aumentada de um sexto a dois terços** (art. 71, *caput*). |
+| **Crime Continuado Qualificado** (art. 71, parágrafo único) | Crimes dolosos, praticados contra vítimas diferentes, perpetrados com violência ou grave ameaça à pessoa. | O magistrado pode exasperar a pena **até o triplo**, observados os limites do cúmulo benéfico e do teto máximo de cumprimento do art. 75 do CP. |
 
+- **Multas no concurso de crimes (art. 72 do CP):** No concurso de crimes, as penas de multa são aplicadas **distinta e integralmente** (somam-se todas as multas de maneira autônoma, inexistindo exasperação para a sanção pecuniária).
+
+> [!tip]- Lupa: quadro esquemático comparativo dos três concursos de crimes
+> - **Material (art. 69):** Várias condutas → vários crimes → **Cúmulo Material** (soma pura; reclusão antes da detenção).
+> - **Formal Próprio (art. 70):** Uma conduta → vários crimes sem desígnios autônomos → **Exasperação** (aumento de 1/6 a 1/2).
+> - **Formal Impróprio (art. 70):** Uma conduta → vários crimes com desígnios autônomos → **Cúmulo Material** (soma pura).
+> - **Crime Continuado (art. 71):** Várias condutas homogêneas → ficção jurídica de unidade → **Exasperação** (aumento de 1/6 a 2/3 no comum; até o triplo no específico).
+> - **Multas (art. 72):** Somam-se sempre (cúmulo material de multas).
+
+> [!quote]- Texto literal: Arts. 69, 70, 71 e 72 do CP
+> Art. 69 - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
+> § 1º - Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de liberdade, não suspensa, por um dos crimes, para os demais será incabível a substituição de que trata o art. 44 deste Código.
+> § 2º - Quando forem aplicadas penas restritivas de direitos, o condenado cumprirá simultaneamente as que forem compatíveis entre si e sucessivamente as demais.
+> 
+> Art. 70 - Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.
+> Parágrafo único - Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código.
+> 
+> Art. 71 - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.
+> Parágrafo único - Nos crimes dolosos, contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa, poderá o juiz, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo, observadas as regras do parágrafo único do art. 70 e do art. 75 deste Código.
+> 
+> Art. 72 - No concurso de crimes, as penas de multa são aplicadas distinta e integralmente.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Tempo do Crime (art. 4º do CP)]]: aplicação da Súmula 711 do STF na continuidade delitiva quando sobrevem lei penal mais grave durante os atos fracionados.
 
 ## - Extinção da punibilidade.
 - [ ] status [dom:: 1] [peso:: 2]
 
-tec resumo:
-(https://www.tecconcursos.com.br/aulas/materias/7/assuntos/3170)
-![[Pasted image 20260825133601.png]]
+A punibilidade consubstancia a consequência jurídica ordinária do fato típico, ilícito e culpável. As causas extintivas da punibilidade eliminam o direito de punir estatal (*jus puniendi*), encontrando-se catalogadas no art. 107 do Código Penal e em diplomas extravagantes:
 
-![[Pasted image 20260825134319.png]]
+### Causas do art. 107 do Código Penal
+
+| Causa extintiva (art. 107 do CP) | Natureza e alcance jurídico | Efeitos sobre a pretensão punitiva e executória |
+| :--- | :--- | :--- |
+| **I - Morte do agente** | Princípio da personalidade / pessoalidade da pena (art. 5º, XLV, da CF). Comprova-se exclusivamente pela certidão de óbito. | Extingue de plano a punibilidade corporal e pecuniária; a obrigação de reparar o dano e o perdimento de bens podem ser estendidos aos sucessores até o limite do patrimônio transferido. |
+| **II - Anistia, graça ou indulto** | Atos de clemência soberana estatal:<br>- **Anistia:** Ato privativo do Congresso Nacional mediante **lei ordinária federal** (CF art. 48, VIII);<br>- **Graça:** Clemência soberana individual concedida pelo Presidente da República por decreto;<br>- **Indulto:** Clemência coletiva deferida pelo Presidente da República por decreto (CF art. 84, XII). | - **Anistia:** Apaga o crime e todos os seus efeitos penais principais e secundários (afasta reincidência).<br>- **Graça e Indulto:** Extinguem exclusivamente a pena privativa de liberdade cominada/imposta; **permanecem íntegros os efeitos penais secundários** (o condenado permanece reincidente) e os efeitos civis indenizatórios. |
+| **III - *Abolitio criminis*** | Retroatividade de lei nova que deixa de considerar o fato como criminoso (art. 2º, *caput*, do CP). | Cessa a execução e todos os efeitos penais da sentença condenatória (apaga reincidência e antecedentes). Subsistem os efeitos civis (reparação do dano). |
+| **IV - Prescrição, decadência ou perempção** | - **Prescrição:** Perda da pretensão punitiva (PPP) ou da pretensão executória (PPE) pelo decurso do tempo legal;<br>- **Decadência:** Perda do direito de queixa ou de representação pelo transcurso do prazo decadencial ininterrupto de 6 meses (art. 103 do CP);<br>- **Perempção:** Sanção processual extintiva decorrente da inércia ou desídia do querelante na ação penal exclusivamente privada (art. 60 do CPP). | Extingue de forma irrevogável o poder punitivo estatal quanto à infração imputada. |
+| **V - Renúncia e Perdão aceito** | Aplicáveis exclusivamente aos crimes processados mediante **ação penal privada**:<br>- **Renúncia:** Ato unilateral prévio ao ajuizamento da queixa-crime;<br>- **Perdão aceito:** Ato bilateral posterior ao ajuizamento da queixa, que depende de expressa ou tácita aceitação pelo querelado. | Extingue a ação penal privada em relação a todos os querelados aos quais foi concedido. |
+| **VI - Retratação do agente** | Ato unilateral de desdizer-se cabível exclusivamente nas hipóteses em que a lei expressamente o autoriza (v.g., calúnia e difamação antes da sentença, art. 143 do CP; falso testemunho ou falsa perícia antes da sentença no processo originário, art. 342, § 2º, do CP). | Extingue a punibilidade no delito próprio expressamente previsto na legislação substantiva. |
+| **IX - Perdão judicial** | Instituto mediante o qual o magistrado deixa fundamentadamente de aplicar a pena nas hipóteses expressamente fixadas em lei (v.g., homicídio culposo e lesão culposa onde as consequências da infração atingiram o agente de forma tão grave que a sanção se torna desnecessária, art. 121, § 5º, e art. 129, § 8º, do CP). | A sentença que concede o perdão judicial é de natureza declaratória extintiva; **não subsiste para efeitos de reincidência nem antecedentes** (art. 120 do CP; Súmula 18 do STJ). |
+
+### Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)
+
+A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - antes do trânsito em julgado para a acusação) e prescrição da pretensão executória (PPE - após o trânsito em julgado).
+
+- **Tabela geral da PPP em abstrato (art. 109 do CP):** Regula-se pelo limite máximo da pena privativa de liberdade cominada em abstrato ao tipo penal:
+
+| Pena máxima cominada em abstrato | Prazo prescricional (art. 109 do CP) |
+| :--- | :--- |
+| Superior a 12 anos | **20 anos** (inciso I) |
+| Superior a 8 anos e até 12 anos | **16 anos** (inciso II) |
+| Superior a 4 anos e até 8 anos | **12 anos** (inciso III) |
+| Superior a 2 anos e até 4 anos | **8 anos** (inciso IV) |
+| Igual a 1 ano ou, sendo superior, não excede a 2 anos | **4 anos** (inciso V) |
+| Inferior a 1 ano | **3 anos** (inciso VI, redação dada pela Lei 12.234/2010) |
+
+- **Prescrição das penas restritivas de direito (art. 109, parágrafo único):** Aplicam-se às penas restritivas exatamente os mesmos prazos previstos para as privativas de liberdade.
+- **Vedação de retroatividade da PPP para marco anterior à denúncia (art. 110, § 1º, do CP):** Com o advento da Lei 12.234/2010, é vedada a prescrição retroativa computada entre a data do fato e o recebimento da denúncia ou queixa, ressalvados fatos praticados antes da referida lei.
+- **Redução etária do art. 115 do CP:**
+  - São **reduzidos de metade** os prazos prescricionais quando o criminoso era, ao tempo do crime, **menor de vinte e um anos**, ou, na data da sentença, **maior de setenta anos**.
+  - ⚠️ *Ressalva da Lei 15.160/2025:* A redução prescricional pela metade **não se aplica aos crimes que envolvam violência sexual contra a mulher** (art. 115, parágrafo único, incluído pela Lei 15.160/2025; norma penal material mais gravosa, irretroativa para fatos pretéritos — IBAM 2026 Guarulhos Q78).
+- **Marcos interruptivos da prescrição (art. 117 do CP):** A interrupção zera o cômputo prescricional e reinicia a contagem do prazo:
+  - I - Pelo recebimento da denúncia ou da queixa-crime;
+  - II - Pela pronúncia;
+  - III - Pela decisão confirmatória da pronúncia;
+  - IV - Pela publicação da sentença ou acórdão condenatórios recorríveis;
+  - V - Pelo início ou continuação do cumprimento da pena;
+  - VI - Pela reincidência.
+
+> [!tip]- Lupa: Anistia x Graça x Indulto, tabela do art. 109 e interrupções do art. 117
+> - **Anistia:** Competência do Congresso Nacional por lei; apaga a infração e todos os efeitos penais.
+> - **Graça (individual) e Indulto (coletivo):** Decreto presidencial; extinguem apenas o cumprimento da pena, permanecendo a reincidência.
+> - **Perdão Judicial:** Sentença declaratória; não gera reincidência (Súmula 18 do STJ e art. 120 do CP).
+> - **Prazos do art. 109 do CP:** Degraus de 20, 16, 12, 8, 4 e 3 anos balizados pelo teto da pena abstrata.
+> - **Interrupções do art. 117 do CP:** Recebimento da peça acusatória, pronúncia e publicação da sentença condenatória reiniciam a contagem do zero.
+
+> [!quote]- Prova anterior
+> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78|IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã · Q78]]: Beltrano praticou infração aos 20 anos em 10/06/2025; a Lei 15.160/2025 revogou a atenuação prescricional do art. 115 para crimes sexuais contra mulher; por ser norma penal substantiva mais gravosa (*lex gravior*), não retroage ao fato praticado antes de sua vigência (CF art. 5º, XL; CP arts. 1º, 2º e 115).
+
+> [!quote]- Texto literal: Arts. 107, 109, 115 e 117 do CP; Súmula 18 do STJ
+> Art. 107 - Extingue-se a punibilidade:
+> I - pela morte do agente;
+> II - pela anistia, graça ou indulto;
+> III - pela retroatividade de lei que não mais considera o fato como criminoso;
+> IV - pela prescrição, decadência ou perempção;
+> V - pela renúncia do direito de queixa ou pelo perdão aceito, nos crimes de ação privada;
+> VI - pela retratação do agente, nos casos em que a lei a admite;
+> IX - pelo perdão judicial, nos casos previstos em lei.
+> 
+> Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1o do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:
+> I - em vinte anos, se o máximo da pena é superior a doze;
+> II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze;
+> III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;
+> IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro;
+> V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
+> VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.
+> 
+> Art. 115 - São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
+> 
+> Art. 117 - O curso da prescrição interrompe-se:
+> I - pelo recebimento da denúncia ou da queixa;
+> II - pela pronúncia;
+> III - pela decisão confirmatória da pronúncia;
+> IV - pela publicação da sentença ou acórdão condenatórios recorríveis;
+> V - pelo início ou continuação do cumprimento da pena;
+> VI - pela reincidência.
+> 
+> Súmula 18 do STJ: A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]]: conexão estrutural entre a *abolitio criminis* (art. 107, III) e os postulados temporais do art. 2º do CP.
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: hipóteses específicas de extinção tributária pelo adimplemento integral sob as Leis 9.249/1995, 10.684/2003 e Lei Complementar 225/2026.
+> - [[Questoes/Provas/IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q78]]: aplicação da irretroatividade da alteração do art. 115 promovida pela Lei 15.160/2025.
 
 # Bloco C
 
-*Fonte do Bloco C: pacote Estratégia "Direito Penal para SEFAZ-RS (Auditor Fiscal da Receita Estadual)", PDFs 4 a 9, absorvidos em 23/10/2026. Origem citada como (Estratégia · caderno, p. N). Nos `[!quote]-` as notas de redação legislativa ("Incluído pela Lei...") foram omitidas.*
+*Fontes primárias do Bloco C: Código Penal (Decreto-Lei 2.848/1940 compilado pelo Planalto), Lei 8.137/1990, Leis 10.684/2003, 11.941/2009 e Lei Complementar 225/2026, jurisprudência vinculante e sumulada (STF e STJ) e cadernos de provas reais do cofre (FCC e IBAM).*
 
 ## - Crimes contra a fé pública
 - [ ] status [dom:: 1] [peso:: 2]
 
-- <mark>Falsidade material: o documento é estruturalmente falso, criado falso ou adulterado. Falsidade ideológica: a forma é verdadeira e o conteúdo é falso</mark> (Estratégia · Fé Pública, p. 3–4).
-- Exemplos do PDF (p. 3): Paulo declara no formulário uma renda que não tem → ideológica; o funcionário troca "R$ 8.000,00" por "R$ 800,00" no formulário de Mariana → material, porque o papel deixou de representar o que ela escreveu.
-- ⚠️ Falsificação grosseira, sem aptidão para enganar (*imitatio veri*), não é crime contra a fé pública: é crime impossível (art. 17) (p. 10, 264). Moeda grosseiramente falsificada que engana alguém → estelionato (Súm. 73 do STJ) (p. 253).
-- Súm. 17 do STJ: quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido (p. 10, 28).
-- **Como a FCC cobra (questões FCC do PDF, p. 160–198):** o rol de equiparados a documento público do art. 297, § 2º (cheque, testamento particular, livro mercantil sim; atestado médico particular e carta não), as formas previdenciárias do art. 297, § 3º, a distinção material × ideológica e o art. 296, § 1º, III (adesivos com emblema da PM no carro particular) (p. 169, 179).
+- <mark style="background:#fff88f">Falsidade **material**: o documento é estruturalmente falso, criado falso ou adulterado. Falsidade **ideológica**: a forma é verdadeira e o conteúdo é falso</mark> (doutrina, sem lastro em lei).
+- *Exemplo ilustrativo (sem lastro):* quem altera, depois de assinado, o valor de um formulário já preenchido comete falsidade material, porque o papel deixou de representar o que o autor escreveu. Quem declara, ao preenchê-lo, um dado que sabe falso comete falsidade ideológica, porque o papel é autêntico e a declaração é que mente.
+- ⚠️ A falsificação **grosseira**, sem aptidão para enganar (*imitatio veri*), não é crime contra a fé pública: cai no crime impossível do art. 17 (ver [[#3 - CRIME IMPOSSÍVEL]]). Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, a doutrina e a jurisprudência o dão por absorvido (ver a pendência da Súmula 17 do STJ no heading de falsidade documental).
+
+> [!example]- Como as bancas cobraram a fé pública (o que o cofre tem)
+> **FCC SEFAZ-SP 2025 · Q24:** o enunciado descreve o servidor que insere informações falsas em certidão fiscal por ordem do superior; a alternativa correta fala em ordem manifestamente ilegal e em crime de falsidade documental. A questão testa antes o art. 22, mas mostra o reconhecimento do crime documental. Lastro: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]
+> **FCC SEFAZ-MT 2026 · Q72:** cobra a falsificação de selo ou papel de arrecadação (art. 293), que se realiza tanto por fabricação quanto por alteração; entra no grupo de títulos e papéis públicos. Lastro: [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q72]]
+> **Seus erros:** no caderno de 12/09, "Moeda Falsa (art. 289)" e "Falsificação de Documento Público (art. 297)", ambos 0/1; no de 14/09, os dois temas constam entre os assuntos. Lastro: [[2026-09-12 Penal]] e [[2026-09-14 Penal]]
+> **Padrão provisório:** a banca descreve a conduta com o nome certo do documento e testa o eixo material × ideológica e a diferença entre falsificar e usar; amostra de 2 provas, não confirmado.
 
 ### Moeda falsa (arts. 289 a 292 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Art. 289: falsificar, fabricando ou alterando, moeda metálica ou papel-moeda <mark>de curso legal no país ou no estrangeiro</mark>: reclusão de 3 a 12 anos e multa. Crime comum, doloso, formal: consuma com a fabricação ou alteração, mesmo que a moeda não circule; admite tentativa (Estratégia · Fé Pública, p. 251–252). Moeda que já saiu de circulação (cruzeiro, cruzado) não entra no tipo (p. 252).
-- ⚠️ Falsificação grosseira → atípico quanto à moeda falsa; se mesmo assim enganou alguém → estelionato, da justiça estadual (Súm. 73 do STJ) (p. 252–253). Não se aplica o princípio da insignificância (HC 257.421/MG) (p. 253, 261).
-- § 1º, mesma pena: importar, exportar, adquirir, vender, trocar, ceder, emprestar, guardar ou introduzir na circulação moeda falsa. Tipo misto alternativo: várias condutas no mesmo contexto = crime único. Quem fabricou e depois usa → pós-fato impunível (p. 253–254).
-- § 2º, forma privilegiada: recebeu de boa-fé, descobriu a falsidade e restituiu à circulação → detenção de 6 meses a 2 anos e multa; é infração de menor potencial ofensivo (p. 254–255).
-- § 3º, qualificada e própria (funcionário público ou diretor, gerente ou fiscal de banco de emissão): fabricar, emitir ou autorizar moeda com título ou peso inferior ao legal, ou papel-moeda acima do autorizado → reclusão de 3 a 15 anos e multa. § 4º: desviar e fazer circular moeda ainda não autorizada (crime comum, mesma pena) (p. 255).
-- Art. 290: formar cédula com fragmentos de cédulas verdadeiras, suprimir o sinal de inutilização para devolvê-la à circulação ou restituir à circulação cédula recolhida → reclusão de 2 a 8 anos e multa; o máximo sobe a 12 anos se o autor é funcionário da repartição onde o dinheiro estava recolhido (p. 255–256).
-- Art. 291 (petrechos): fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de moeda → reclusão de 2 a 6 anos e multa. É ato preparatório que a lei pune como crime autônomo; equipamento de uso múltiplo não basta (p. 257–258).
-- Art. 292: emitir, sem permissão legal, título ao portador com promessa de pagamento em dinheiro → detenção de 1 a 6 meses ou multa; o parágrafo único pune quem recebe ou utiliza o título como dinheiro (p. 258–259).
+- **Art. 289, caput (moeda falsa):** falsificar, **fabricando-a ou alterando-a**, moeda metálica ou papel-moeda **de curso legal** no país ou no estrangeiro (reclusão de 3 a 12 anos e multa). O tipo exige "curso legal": a moeda que já saiu de circulação fica fora (leitura do próprio texto). Pela doutrina, é crime comum, doloso e formal, consuma-se com a fabricação ou alteração, ainda que a moeda não circule, e admite tentativa (doutrina, sem lastro em lei). A falsificação **grosseira**, sem aptidão para enganar, não configura o crime (art. 17; ver [[#3 - CRIME IMPOSSÍVEL]]); se engana alguém, a doutrina e a jurisprudência a tratam como estelionato (ver a pendência abaixo).
+- **§ 1º:** incorre nas mesmas penas quem, por conta própria ou alheia, **importa, exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação** moeda falsa. Pela doutrina, é tipo misto alternativo (várias condutas no mesmo contexto são crime único), e quem fabricou e depois usa responde só pelo caput, pois o uso é pós-fato impunível (doutrina, sem lastro em lei).
+- **§ 2º (forma privilegiada):** quem, tendo **recebido de boa-fé**, como verdadeira, moeda falsa ou alterada, a **restitui à circulação depois de conhecer a falsidade** é punido com detenção de 6 meses a 2 anos e multa. Quem recebeu já sabendo da falsidade não está no § 2º; a doutrina o enquadra no § 1º (doutrina, sem lastro em lei).
+- **§§ 3º e 4º:** o § 3º pune com reclusão de 3 a 15 anos e multa o **funcionário público ou diretor, gerente ou fiscal de banco de emissão** que fabrica, emite ou autoriza a fabricação ou emissão de moeda com título ou peso inferior ao determinado em lei, ou de papel-moeda em quantidade superior à autorizada; é crime próprio (doutrina). O § 4º aplica as mesmas penas a **quem** desvia e faz circular moeda cuja circulação não estava ainda autorizada.
+- **Art. 290 (crimes assimilados):** formar cédula, nota ou bilhete representativo de moeda com fragmentos de verdadeiros; suprimir, em cédula recolhida, o sinal de inutilização, para restituí-la à circulação; ou restituir à circulação cédula nessas condições, ou já recolhida para inutilização. A pena é de reclusão de 2 a 8 anos e multa, e o **máximo sobe a 12 anos** se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro estava recolhido, ou nela tem fácil ingresso, em razão do cargo.
+- **Art. 291 (petrechos para falsificação de moeda):** fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto **especialmente destinado** à falsificação de moeda (reclusão de 2 a 6 anos e multa). É ato preparatório que a lei pune como crime autônomo. A expressão "especialmente destinado" está no tipo; a doutrina conclui que equipamento de uso múltiplo não basta (doutrina, sem lastro em lei).
+- **Art. 292 (emissão de título ao portador sem permissão legal):** emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago (detenção de 1 a 6 meses, ou multa). O **parágrafo único** pune quem recebe ou utiliza como dinheiro qualquer desses documentos (detenção de 15 dias a 3 meses, ou multa).
 
-> [!quote]- Texto literal: Arts. 289 a 292 do CP (Estratégia · Fé Pública, p. 260–261)
-> Art. 289 - Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro: Pena - reclusão, de três a doze anos, e multa.
-> § 1º - Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.
-> § 2º - Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.
-> § 3º - É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão: I - de moeda com título ou peso inferior ao determinado em lei; II - de papel-moeda em quantidade superior à autorizada.
-> § 4º - Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.
+| Dispositivo | Conduta | Pena |
+| --- | --- | --- |
+| Art. 289, caput | Falsificar moeda, fabricando-a ou alterando-a | Reclusão de 3 a 12 anos e multa |
+| Art. 289, § 1º | Importar, exportar, adquirir, vender, trocar, ceder, emprestar, guardar ou introduzir moeda falsa na circulação | As mesmas do caput |
+| Art. 289, § 2º | Restituir à circulação, depois de conhecer a falsidade, a moeda recebida de boa-fé | Detenção de 6 meses a 2 anos e multa |
+| Art. 289, § 3º | Funcionário ou dirigente de banco de emissão que emite moeda ou papel-moeda irregularmente | Reclusão de 3 a 15 anos e multa |
+| Art. 289, § 4º | Desviar e fazer circular moeda cuja circulação não estava autorizada | As do § 3º |
+| Art. 290 | Formar cédula com fragmentos; suprimir sinal de inutilização; restituir à circulação cédula recolhida | Reclusão de 2 a 8 anos e multa (máximo de 12 anos se funcionário da repartição) |
+| Art. 291 | Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de moeda | Reclusão de 2 a 6 anos e multa |
+| Art. 292 | Emitir título ao portador sem permissão legal; parágrafo único: receber ou utilizar como dinheiro | Detenção de 1 a 6 meses, ou multa; parágrafo único: detenção de 15 dias a 3 meses, ou multa |
+
+> [!tip]- Lupa: qual crime de moeda é
+> **A ideia em uma frase:** o que o agente fez com a moeda, ou com o instrumento, define o dispositivo.
 >
-> Art. 290 - Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros; suprimir, em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização; restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização: Pena - reclusão, de dois a oito anos, e multa. Parágrafo único - O máximo da reclusão é elevado a doze anos e multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo.
+> **O passo a passo:** (1) fabricou ou alterou moeda de curso legal: art. 289, caput. (2) Não fabricou, mas importou, vendeu, guardou ou introduziu na circulação: § 1º. (3) Recebeu de boa-fé, como verdadeira, e repassou depois de saber da falsidade: § 2º, com pena bem menor. (4) É funcionário ou dirigente de banco de emissão e emitiu moeda irregular: § 3º. (5) Montou cédula com fragmentos, ou devolveu à circulação cédula recolhida: art. 290. (6) Só tinha o aparelho especialmente destinado à falsificação: art. 291. (7) Emitiu título ao portador sem permissão: art. 292.
 >
-> Art. 291 - Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda: Pena - reclusão, de dois a seis anos, e multa.
+> *Exemplo ilustrativo (sem lastro):* quem imprime cédulas falsas comete o art. 289, caput; quem as compra para revender comete o § 1º; quem recebe uma nota falsa de boa-fé e a usa no troco depois de perceber comete o § 2º; quem compra a máquina que só serve para esse fim, sem ainda imprimir nada, comete o art. 291.
 >
-> Art. 292 - Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago: Pena - detenção, de um a seis meses, ou multa. Parágrafo único - Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa.
->
-> Súmula 73 do STJ: A utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da justiça estadual.
+> **O erro clássico:** trocar o caput pelo § 1º (fabricar × circular), aplicar o § 2º a quem recebeu já sabendo da falsidade, ou esquecer que o art. 291 pune a preparação por ser tipo autônomo.
+
+> [!warning]- Pendência: súmula, jurisprudência e lei fora do cofre
+> - **Súmula 73 do STJ:** a versão anterior a registrava (papel-moeda grosseiramente falsificado configura, em tese, estelionato, de competência da justiça estadual). O texto oficial não está no cofre; confirmar no site do STJ.
+> - **HC 257.421/MG:** a versão anterior o citava para a inaplicabilidade do princípio da insignificância à moeda falsa. A decisão não está no cofre; confirmar antes de citar.
+> - **Lei 9.099/1995:** a versão anterior classificava o § 2º como infração de menor potencial ofensivo. O texto da lei não está no cofre; confirmar antes de citar.
 
 > [!info]- Ponte
 > - [[2026-09-12 Penal]]: errou "Moeda Falsa (art. 289 do CP)" (0/1).
+> - [[#Iter criminis]]: o art. 291 é o exemplo de preparação que a lei pune como crime autônomo.
+> - [[#3 - CRIME IMPOSSÍVEL]]: a falsificação grosseira, sem aptidão para enganar, cai no art. 17.
+
+> [!quote]- Texto literal: Arts. 289 a 292 do CP (Planalto, compilado, inbox L3574, L3592, L3600, L3606)
+> Art. 289 - Falsificar, fabricando-a ou alterando-a, moeda metálica ou papel-moeda de curso legal no país ou no estrangeiro:
+>
+> Pena - reclusão, de três a doze anos, e multa.
+>
+> § 1º - Nas mesmas penas incorre quem, por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa.
+>
+> § 2º - Quem, tendo recebido de boa-fé, como verdadeira, moeda falsa ou alterada, a restitui à circulação, depois de conhecer a falsidade, é punido com detenção, de seis meses a dois anos, e multa.
+>
+> § 3º - É punido com reclusão, de três a quinze anos, e multa, o funcionário público ou diretor, gerente, ou fiscal de banco de emissão que fabrica, emite ou autoriza a fabricação ou emissão:
+>
+> I - de moeda com título ou peso inferior ao determinado em lei;
+>
+> II - de papel-moeda em quantidade superior à autorizada.
+>
+> § 4º - Nas mesmas penas incorre quem desvia e faz circular moeda, cuja circulação não estava ainda autorizada.
+>
+> Art. 290 - Formar cédula, nota ou bilhete representativo de moeda com fragmentos de cédulas, notas ou bilhetes verdadeiros; suprimir, em nota, cédula ou bilhete recolhidos, para o fim de restituí-los à circulação, sinal indicativo de sua inutilização; restituir à circulação cédula, nota ou bilhete em tais condições, ou já recolhidos para o fim de inutilização:
+>
+> Pena - reclusão, de dois a oito anos, e multa.
+>
+> Parágrafo único - O máximo da reclusão é elevado a doze anos e multa, se o crime é cometido por funcionário que trabalha na repartição onde o dinheiro se achava recolhido, ou nela tem fácil ingresso, em razão do cargo.
+>
+> Art. 291 - Fabricar, adquirir, fornecer, a título oneroso ou gratuito, possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda:
+>
+> Pena - reclusão, de dois a seis anos, e multa.
+>
+> Art. 292 - Emitir, sem permissão legal, nota, bilhete, ficha, vale ou título que contenha promessa de pagamento em dinheiro ao portador ou a que falte indicação do nome da pessoa a quem deva ser pago:
+>
+> Pena - detenção, de um a seis meses, ou multa.
+>
+> Parágrafo único - Quem recebe ou utiliza como dinheiro qualquer dos documentos referidos neste artigo incorre na pena de detenção, de quinze dias a três meses, ou multa.
 
 ### Títulos e papéis públicos (arts. 293 a 295 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Art. 293: falsificar, fabricando ou alterando, I - <mark>selo destinado a controle tributário, papel selado ou papel de emissão legal destinado à arrecadação de tributo</mark>; II - papel de crédito público que não seja moeda (títulos da dívida); III - vale postal (prevalece que este inciso foi revogado pela lei dos serviços postais); IV - cautela de penhor ou caderneta de depósito de caixa econômica ou estabelecimento público; V - talão, recibo, guia, alvará ou outro documento de arrecadação de rendas públicas ou de depósito ou caução sob responsabilidade do poder público; VI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, Estado ou Município → reclusão de 2 a 8 anos e multa (Estratégia · Fé Pública, p. 262–263).
-- Exemplo do PDF (p. 263): falsificar um DARF com autenticação mecânica falsa, para simular recolhimento de tributo federal → art. 293, V. Bilhete de empresa de transporte privada → art. 298, não o 293 (p. 263).
-- Crime comum, doloso, formal; falsificação grosseira → crime impossível (p. 263–264).
-- § 1º, mesma pena: I - usar, guardar, possuir ou deter papel falsificado; II - importar, exportar, adquirir, vender, trocar, ceder, emprestar, guardar, fornecer ou restituir à circulação selo falsificado de controle tributário; III - no exercício de atividade comercial ou industrial, lidar com produto (a) com selo de controle tributário falsificado ou (b) sem selo oficial quando a legislação tributária o exige. O inciso III é crime próprio do comerciante; a alínea "b" é norma penal em branco homogênea; o § 5º equipara o comércio irregular, inclusive em vias públicas e residências (p. 264–265). Quem falsifica e depois usa responde só pelo *caput* (p. 264).
-- § 2º: suprimir, em papel legítimo, carimbo ou sinal de inutilização para reutilizá-lo → reclusão de 1 a 4 anos e multa (dolo específico); § 3º: quem usa o papel assim alterado (p. 266).
-- § 4º, privilegiada: recebeu de boa-fé, descobriu a falsidade e usou ou restituiu à circulação → detenção de 6 meses a 2 anos ou multa. ⚠️ Quem já recebeu sabendo da falsidade responde pelo § 1º (p. 266–267).
-- Art. 294 (petrechos): reclusão de 1 a 3 anos e multa; "possuir" e "guardar" são permanentes; prevalece que não admite tentativa (p. 267–268).
-- Art. 295: funcionário que comete o crime prevalecendo-se do cargo → pena aumentada de um sexto; prevalece que a majorante vale para os arts. 293 e 294 (p. 268).
+- **Art. 293, caput (falsificação de papéis públicos):** falsificar, **fabricando-os ou alterando-os**, um de seis objetos, listados no quadro abaixo. A pena é de reclusão de 2 a 8 anos e multa. Pela doutrina, é crime comum, doloso e formal; a falsificação grosseira, sem aptidão para enganar, cai no art. 17 (ver [[#3 - CRIME IMPOSSÍVEL]]) (doutrina, sem lastro em lei).
+- **Art. 293, § 1º:** incorre na mesma pena quem **I** usa, guarda, possui ou detém qualquer dos papéis falsificados; **II** importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação **selo falsificado** destinado a controle tributário; **III** no exercício de atividade comercial ou industrial, importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou utiliza em proveito próprio ou alheio produto ou mercadoria (a) em que tenha sido aplicado selo de controle tributário falsificado ou (b) **sem selo oficial**, nos casos em que a legislação tributária determina a obrigatoriedade de aplicá-lo. O inciso III exige atividade comercial ou industrial, e por isso a doutrina o vê como crime próprio; a alínea "b" depende de norma tributária que obrigue o selo (leitura do texto). O **§ 5º** equipara a atividade comercial qualquer forma de comércio irregular ou clandestino, inclusive em vias, praças, logradouros públicos e residências.
+- **Art. 293, §§ 2º a 4º:** o § 2º pune quem **suprime**, em papel legítimo, carimbo ou sinal indicativo de inutilização, com o fim de torná-lo novamente utilizável (reclusão de 1 a 4 anos e multa); o § 3º, quem usa o papel assim alterado; o § 4º, forma privilegiada, quem usa ou restitui à circulação, **embora recebido de boa-fé**, papel falsificado ou alterado, depois de conhecer a falsidade (detenção de 6 meses a 2 anos, ou multa). ⚠️ Quem recebeu já sabendo da falsidade não está no § 4º; a doutrina o enquadra no § 1º (doutrina, sem lastro em lei).
+- **Art. 294 (petrechos de falsificação):** fabricar, adquirir, fornecer, possuir ou guardar objeto **especialmente destinado** à falsificação de qualquer dos papéis do art. 293 (reclusão de 1 a 3 anos e multa). "Possuir" e "guardar" são condutas permanentes, e prevalece que não admite tentativa (doutrina, sem lastro em lei). É a versão deste capítulo do art. 291, dos petrechos de moeda.
+- **Art. 295 (aumento de pena):** se o agente é funcionário público e comete o crime **prevalecendo-se do cargo**, aumenta-se a pena de sexta parte. Pela posição do artigo no capítulo, a leitura é de que vale para os arts. 293 e 294.
 
-> [!quote]- Texto literal: Arts. 293 a 295 do CP (Estratégia · Fé Pública, p. 262–268)
-> Art. 293 - Falsificar, fabricando-os ou alterando-os: I - selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo; II - papel de crédito público que não seja moeda de curso legal; III - vale postal; IV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público; V - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável; VI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município: Pena - reclusão, de dois a oito anos, e multa.
-> § 1º Incorre na mesma pena quem: I - usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo; II - importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário; III - importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria: a) em que tenha sido aplicado selo que se destine a controle tributário, falsificado; b) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.
-> § 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização: Pena - reclusão, de um a quatro anos, e multa.
-> § 3º - Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.
-> § 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.
-> § 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.
+| Inciso do art. 293 | Objeto da falsificação |
+| --- | --- |
+| I | Selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo |
+| II | Papel de crédito público que não seja moeda de curso legal |
+| III | Vale postal (ver a pendência) |
+| IV | Cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público |
+| V | Talão, recibo, guia, alvará ou outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável |
+| VI | Bilhete, passe ou conhecimento de empresa de transporte **administrada** pela União, por Estado ou por Município |
+
+⚠️ O inciso VI fala em empresa de transporte administrada pelo poder público. O bilhete de empresa privada fica fora do art. 293; a doutrina o trata como documento particular (art. 298).
+
+| Dispositivo | Conduta | Pena |
+| --- | --- | --- |
+| Art. 293, caput | Falsificar, fabricando ou alterando, os papéis dos incisos I a VI | Reclusão de 2 a 8 anos e multa |
+| Art. 293, § 1º | Usar, guardar, possuir ou deter o papel falsificado; lidar com selo falso ou produto sem selo obrigatório | A mesma pena do caput |
+| Art. 293, § 2º | Suprimir carimbo ou sinal de inutilização em papel legítimo, para reutilizá-lo | Reclusão de 1 a 4 anos e multa |
+| Art. 293, § 3º | Usar o papel alterado na forma do § 2º | A mesma pena do § 2º |
+| Art. 293, § 4º | Usar ou restituir à circulação, depois de conhecer a falsidade, o papel recebido de boa-fé | Detenção de 6 meses a 2 anos, ou multa |
+| Art. 294 | Petrechos especialmente destinados à falsificação | Reclusão de 1 a 3 anos e multa |
+| Art. 295 | Funcionário que se prevalece do cargo | Aumento de sexta parte |
+
+> [!tip]- Lupa: a natureza do crime do art. 293
+> **A ideia em uma frase:** o tipo pune a falsificação do papel, por fabricação ou por alteração; as características que a banca acrescenta (culpa, mão própria, crime material, exigência de circulação) não estão no texto.
 >
-> Art. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior: Pena - reclusão, de um a três anos, e multa.
+> **O passo a passo:** (1) **conduta:** o caput diz "fabricando-os ou alterando-os", isto é, vale tanto criar o papel falso quanto modificar o autêntico. (2) **Elemento subjetivo:** só o fato doloso é punido, porque o tipo não prevê a forma culposa (art. 18, parágrafo único). (3) **Sujeito:** o tipo não exige atribuição funcional, logo não é crime de mão própria nem próprio (doutrina). (4) **Consumação:** com a falsificação, sem exigir circulação nem proveito (crime formal, doutrina), o que torna possível a tentativa (doutrina).
 >
-> Art. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+> *Exemplo ilustrativo (sem lastro):* quem imprime uma guia de recolhimento falsa fabrica o papel; quem altera o valor de uma guia autêntica o altera. As duas condutas são a mesma do caput, no inciso V.
+>
+> **O erro clássico:** a Q72 da FCC MT trocou a natureza do crime quatro vezes: culposo, "não admite tentativa", mão própria e material. Nenhuma está no tipo.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE) · Q72 (gab. D · preliminar)
+> **Diagnóstico:** a questão pede a natureza do crime de falsificação de selo ou papel de arrecadação (art. 293, I). A alternativa certa afirma que a falsificação pode ser por fabricação integral ou por alteração de papel autêntico, que é o que o caput diz. As quatro erradas atribuem ao tipo características que ele não traz: forma culposa, impossibilidade de tentativa, crime de mão própria e crime material.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q72]]
+
+> [!warning]- Pendência: inciso III (vale postal)
+> A versão anterior da nota afirmava que o inciso III foi revogado pela lei dos serviços postais (Lei 6.538/1978). O texto da lei não está no cofre, e o Planalto mantém o inciso III sem anotação de revogação. Confirmar antes de afirmar em prova.
 
 > [!info]- Ponte
 > - [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q72]]: a FCC cobrou a falsificação de selo ou papel de arrecadação (art. 293).
+> - [[#Moeda falsa (arts. 289 a 292 do CP)]]: o art. 291 (petrechos de moeda) é o gêmeo do art. 294.
+> - [[#Falsidade documental (arts. 296 a 305 do CP)]]: o art. 296 trata do selo ou sinal público; o art. 297, do documento público.
+
+> [!quote]- Texto literal: Art. 293 do CP (Planalto, compilado, inbox L3617)
+> Art. 293 - Falsificar, fabricando-os ou alterando-os:
+>
+> I – selo destinado a controle tributário, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo;
+>
+> II - papel de crédito público que não seja moeda de curso legal;
+>
+> III - vale postal;
+>
+> IV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público;
+>
+> V - talão, recibo, guia, alvará ou qualquer outro documento relativo a arrecadação de rendas públicas ou a depósito ou caução por que o poder público seja responsável;
+>
+> VI - bilhete, passe ou conhecimento de empresa de transporte administrada pela União, por Estado ou por Município:
+>
+> Pena - reclusão, de dois a oito anos, e multa.
+>
+> § 1º Incorre na mesma pena quem:
+>
+> I – usa, guarda, possui ou detém qualquer dos papéis falsificados a que se refere este artigo;
+>
+> II – importa, exporta, adquire, vende, troca, cede, empresta, guarda, fornece ou restitui à circulação selo falsificado destinado a controle tributário;
+>
+> III – importa, exporta, adquire, vende, expõe à venda, mantém em depósito, guarda, troca, cede, empresta, fornece, porta ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, produto ou mercadoria:
+>
+> a) em que tenha sido aplicado selo que se destine a controle tributário, falsificado;
+>
+> b) sem selo oficial, nos casos em que a legislação tributária determina a obrigatoriedade de sua aplicação.
+>
+> § 2º - Suprimir, em qualquer desses papéis, quando legítimos, com o fim de torná-los novamente utilizáveis, carimbo ou sinal indicativo de sua inutilização:
+>
+> Pena - reclusão, de um a quatro anos, e multa.
+>
+> § 3º - Incorre na mesma pena quem usa, depois de alterado, qualquer dos papéis a que se refere o parágrafo anterior.
+>
+> § 4º - Quem usa ou restitui à circulação, embora recebido de boa-fé, qualquer dos papéis falsificados ou alterados, a que se referem este artigo e o seu § 2º, depois de conhecer a falsidade ou alteração, incorre na pena de detenção, de seis meses a dois anos, ou multa.
+>
+> § 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de comércio irregular ou clandestino, inclusive o exercido em vias, praças ou outros logradouros públicos e em residências.
+
+> [!quote]- Texto literal: Arts. 294 e 295 do CP (Planalto, compilado, inbox L3657 e L3661)
+> Art. 294 - Fabricar, adquirir, fornecer, possuir ou guardar objeto especialmente destinado à falsificação de qualquer dos papéis referidos no artigo anterior:
+>
+> Pena - reclusão, de um a três anos, e multa.
+>
+> Art. 295 - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
 
 ### Falsidade documental (arts. 296 a 305 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 296 (selo ou sinal público):** I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município; II - selo ou sinal atribuído por lei a entidade de direito público, a autoridade, ou sinal público de tabelião → reclusão de 2 a 6 anos e multa. ⚠️ O inciso I não inclui o Distrito Federal nem selo estrangeiro (analogia *in malam partem* é vedada) (Estratégia · Fé Pública, p. 4). § 1º, mesma pena: I - usar o selo falsificado (quem falsificou e usa responde só pelo *caput*); II - usar indevidamente o selo verdadeiro; III - alterar, falsificar ou usar indevidamente marcas, logotipos, siglas ou símbolos de órgãos ou entidades da Administração (exemplo do PDF: a "PF Segurança Ltda." com o símbolo da Polícia Federal nos carros) (p. 5–6). § 2º: funcionário que se prevalece do cargo → mais um sexto (p. 4).
-- **Art. 297 (documento público):** falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro → reclusão de 2 a 6 anos e multa; § 1º: funcionário que se prevalece do cargo → mais um sexto (p. 6–7). Documento é escrito em coisa móvel, de autor determinado, com conteúdo juridicamente relevante; fotocópia sem autenticação não é documento (p. 7–8).
-- ⚠️ <mark>§ 2º, rol taxativo de equiparados a documento público: emanado de entidade paraestatal, título ao portador ou transmissível por endosso, ações de sociedade comercial, livros mercantis e testamento particular</mark> (p. 8–9). O telegrama comum dos Correios não é documento público (p. 10). Documento da OAB é particular (RHC 42.599/SP) (p. 30). Informação falsa no currículo Lattes é atípica (p. 30).
-- Consumação: formal, com a falsificação; admite tentativa (p. 10).
-- **§§ 3º e 4º (formas previdenciárias):** inserir na folha de pagamento ou em documento para a previdência pessoa que não é segurado obrigatório; inserir na CTPS ou documento previdenciário declaração falsa; inserir em documento contábil ligado às obrigações previdenciárias declaração falsa; omitir nesses documentos nome do segurado, remuneração ou vigência do contrato. A natureza é de falsidade ideológica, mas a lei pune como falsificação de documento público (p. 11). O § 3º é formal e admite tentativa; o § 4º é omissivo próprio e não admite (p. 12).
-- **Art. 298 (documento particular):** reclusão de 1 a 5 anos e multa; documento particular se define por exclusão. O parágrafo único equipara o cartão de crédito ou débito a documento particular (clonagem) (p. 12–13).
-- **Art. 299 (falsidade ideológica):** omitir declaração que devia constar, ou inserir ou fazer inserir declaração falsa ou diversa, <mark>com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante</mark> → reclusão de 1 a 5 anos (documento público) ou de 1 a 3 anos (particular), e multa; o parágrafo único aumenta de um sexto se o agente é funcionário que se prevalece do cargo ou se a falsidade é de assentamento de registro civil (p. 13–14). Exige dolo específico: a brincadeira (*animus jocandi*) afasta o crime (p. 14). ⚠️ Não há crime se a informação está sujeita a revisão por autoridade (p. 15). A modalidade "omitir" não admite tentativa (p. 15).
-- **Art. 300 (falso reconhecimento de firma ou letra):** crime próprio do funcionário no exercício da função; reclusão de 1 a 5 anos (documento público) ou de 1 a 3 anos (particular), e multa. O perito judicial que atesta falsamente a autoria de assinatura comete falsa perícia (art. 342) (p. 15–16).
-- **Art. 301 (certidão ou atestado ideologicamente falso):** atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço público, ou outra vantagem → detenção de 2 meses a 1 ano (crime próprio). § 1º, falsidade material de atestado ou certidão: crime comum, detenção de 3 meses a 2 anos. § 2º: fim de lucro → também multa (p. 16–18).
-- **Art. 302 (atestado médico falso):** só o médico, no exercício da profissão (o dentista que faz o mesmo responde pelo art. 299); consuma com a entrega do atestado; quem o usa responde pelo art. 304; detenção de 1 mês a 1 ano, mais multa se houver fim de lucro (p. 19).
-- **Art. 303 (selo ou peça filatélica):** tacitamente revogado pelo art. 39 da Lei 6.538/78 (p. 20).
-- **Art. 304 (uso de documento falso):** tipo penal remetido, com a pena da falsificação correspondente; crime comum; consuma com a apresentação do documento (p. 21). Quem falsifica e usa: prevalece responder só pela falsificação (o uso é pós-fato impunível); em 2024 o STJ decidiu o contrário, com o uso absorvendo a falsidade (AgRg no AgRg no AREsp 2.077.019/RJ) (p. 22, 28–29). Súm. 546 do STJ: a competência é fixada pela entidade ou órgão a que o documento foi apresentado (p. 22).
-- **Art. 305 (supressão de documento):** destruir, suprimir ou ocultar, em benefício próprio ou alheio ou em prejuízo de outrem, documento verdadeiro de que não podia dispor → reclusão de 2 a 6 anos (público) ou de 1 a 5 anos (particular), e multa. Documento falso ou do qual o agente podia dispor fica fora do tipo; exige dolo específico (p. 23–24).
-- Recibos médicos falsos usados só para reduzir o IRPF: o falso é absorvido pelo crime tributário (AgRg no AREsp 356.859/PE) (p. 29).
+- **Art. 296 (selo ou sinal público):** falsificar, fabricando-os ou alterando-os, **I** selo público destinado a autenticar atos oficiais da União, de Estado ou de Município, ou **II** selo ou sinal atribuído por lei a entidade de direito público ou a autoridade, ou sinal público de tabelião. O § 1º incorre nas mesmas penas quem usa o selo falsificado, quem usa indevidamente o selo verdadeiro e quem altera, falsifica ou usa indevidamente marcas, logotipos, siglas ou símbolos identificadores de órgãos ou entidades da Administração Pública. O § 2º aumenta a pena de sexta parte se o agente é funcionário e se prevalece do cargo. Pelo texto, o inciso I lista União, Estado e Município; o Distrito Federal e o selo estrangeiro não aparecem, e a analogia *in malam partem* é vedada. Quem falsifica e depois usa responde só pelo caput (doutrina, sem lastro em lei).
+- **Art. 297 (documento público):** falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro (reclusão de 2 a 6 anos e multa). O § 1º aumenta a pena de sexta parte se o agente é funcionário e se prevalece do cargo. **Consumação:** formal, com a falsificação; admite tentativa (doutrina, sem lastro em lei).
+- ⚠️ <mark style="background:#fff88f">§ 2º, rol de equiparados a documento público: o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular</mark>. A doutrina o lê como rol taxativo.
+- **Art. 297, §§ 3º e 4º (o falso previdenciário):** incorre nas mesmas penas quem insere ou faz inserir, na folha de pagamento ou em documento de informações destinado à previdência, pessoa que não seja segurado obrigatório; na CTPS ou em documento que deva produzir efeito perante a previdência, declaração falsa ou diversa da que deveria ter sido escrita; e em documento contábil ou outro relacionado às obrigações da empresa perante a previdência, declaração falsa ou diversa. O § 4º pune quem **omite** nesses documentos o nome do segurado, a remuneração ou a vigência do contrato. Pela doutrina, a natureza é de falsidade ideológica, mas a lei a pune com as penas da falsificação de documento público; o § 3º é formal e admite tentativa, e o § 4º é omissivo (doutrina, sem lastro em lei).
+- **Art. 298 (documento particular):** falsificar, no todo ou em parte, documento particular, ou alterar documento particular verdadeiro (reclusão de 1 a 5 anos e multa). O parágrafo único equipara a documento particular o **cartão de crédito ou débito**.
+- **Art. 299 (falsidade ideológica):** omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, <mark style="background:#fff88f">com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante</mark>. A pena é de reclusão de 1 a 5 anos e multa se o documento é público, e de 1 a 3 anos e multa se é particular. O parágrafo único aumenta de sexta parte se o agente é funcionário e se prevalece do cargo, ou se a falsificação ou alteração é de assentamento de registro civil. O fim específico está no próprio tipo; a doutrina exclui a brincadeira (*animus jocandi*).
+- **Art. 300 (falso reconhecimento de firma ou letra):** reconhecer como verdadeira, **no exercício de função pública**, firma ou letra que o não seja (reclusão de 1 a 5 anos e multa se o documento é público; de 1 a 3 anos e multa se particular).
+- **Art. 301 (certidão ou atestado ideologicamente falso):** atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou outra vantagem (detenção de 2 meses a 1 ano). O **§ 1º** pune a falsidade material do atestado ou certidão (detenção de 3 meses a 2 anos) e o **§ 2º** acrescenta a multa se há fim de lucro.
+- **Art. 302 (atestado médico falso):** dar o **médico**, no exercício da profissão, atestado falso (detenção de 1 mês a 1 ano; com fim de lucro, também multa). Se outro profissional o faz, a doutrina o enquadra no art. 299 (doutrina, sem lastro em lei).
+- **Art. 303 (selo ou peça filatélica):** reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou alteração está visivelmente anotada na face ou no verso (detenção de 1 a 3 anos e multa); o parágrafo único pune quem, para fins de comércio, usa o selo ou peça. A versão anterior da nota afirmava que o artigo foi **tacitamente revogado** pelo art. 39 da Lei 6.538/78. Isso é interpretação doutrinária (doutrina, sem lastro em lei): o texto do Planalto mantém o art. 303 sem anotação de revogação.
+- **Art. 304 (uso de documento falso):** fazer uso de qualquer dos papéis falsificados ou alterados a que se referem os **arts. 297 a 302**; a pena é a **cominada à falsificação ou à alteração**. A doutrina o trata como norma remetida e crime comum, consumado com a apresentação do documento. Quem falsifica e depois usa: prevalece responder só pela falsificação (o uso é pós-fato impunível); a jurisprudência recente tem decisão em sentido contrário (ver a pendência).
+- **Art. 305 (supressão de documento):** destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, **documento público ou particular verdadeiro, de que não podia dispor** (reclusão de 2 a 6 anos e multa se público; de 1 a 5 anos e multa se particular). O documento falso, ou aquele de que o agente podia dispor, fica fora do tipo (leitura do texto).
+- **Falso e crime-fim:** quando o falso é usado só para viabilizar um crime tributário, ele é absorvido por esse crime (consunção; doutrina, sem lastro em lei). O recibo médico falso usado só para reduzir o IRPF é o exemplo costumeiro; a decisão que a versão anterior citava sobre isso está na pendência.
 
-> [!quote]- Texto literal: Arts. 296 a 305 do CP e Súmulas 17 e 546 do STJ (Estratégia · Fé Pública, p. 25–28)
-> Art. 296 - Falsificar, fabricando-os ou alterando-os: I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município; II - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião: Pena - reclusão, de dois a seis anos, e multa. § 1º - Incorre nas mesmas penas: I - quem faz uso do selo ou sinal falsificado; II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio. III - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública. § 2º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
->
-> Art. 297 - Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro: Pena - reclusão, de dois a seis anos, e multa. § 1º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte. § 2º - Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular. § 3º Nas mesmas penas incorre quem insere ou faz inserir: I – na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório; II – na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita; III – em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado. § 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços.
->
-> Art. 298 - Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro: Pena - reclusão, de um a cinco anos, e multa. Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito.
->
-> Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante: Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, se o documento é particular. Parágrafo único - Se o agente é funcionário público, e comete o crime prevalecendo- se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte.
->
-> Art. 300 - Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja: Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
->
-> Art. 301 - Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem: Pena - detenção, de dois meses a um ano. § 1º - Falsificar, no todo ou em parte, atestado ou certidão, ou alterar o teor de certidão ou de atestado verdadeiro, para prova de fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem: Pena - detenção, de três meses a dois anos. § 2º - Se o crime é praticado com o fim de lucro, aplica-se, além da pena privativa de liberdade, a de multa.
->
-> Art. 302 - Dar o médico, no exercício da sua profissão, atestado falso: Pena - detenção, de um mês a um ano. Parágrafo único - Se o crime é cometido com o fim de lucro, aplica-se também multa.
->
-> Art. 303 - Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça: Pena - detenção, de um a três anos, e multa. Parágrafo único - Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica.
->
-> Art. 304 - Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302: Pena - a cominada à falsificação ou à alteração.
->
-> Art. 305 - Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro, de que não podia dispor: Pena - reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular.
->
-> Súmula 17 do STJ: Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.
-> Súmula 546 do STJ: A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.
+| Crime | Objeto | Conduta | Pena |
+| --- | --- | --- | --- |
+| Art. 296 | Selo público; selo ou sinal de entidade, autoridade ou tabelião | Falsificar, fabricando ou alterando | Reclusão de 2 a 6 anos e multa |
+| Art. 297 | Documento público (e equiparados do § 2º) | Falsificar no todo ou em parte; alterar documento verdadeiro | Reclusão de 2 a 6 anos e multa; +1/6 se funcionário |
+| Art. 298 | Documento particular (e cartão) | Falsificar no todo ou em parte; alterar documento verdadeiro | Reclusão de 1 a 5 anos e multa |
+| Art. 299 | Documento público ou particular | Omitir ou inserir declaração falsa ou diversa, **com o fim** de prejudicar direito, criar obrigação ou alterar a verdade | Reclusão de 1 a 5 anos e multa (público) ou de 1 a 3 anos e multa (particular) |
+| Art. 304 | Papéis falsificados dos arts. 297 a 302 | **Fazer uso** | A da falsificação ou alteração |
+| Art. 305 | Documento verdadeiro de que não podia dispor | Destruir, suprimir ou ocultar | Reclusão de 2 a 6 anos e multa (público); de 1 a 5 anos e multa (particular) |
 
 > [!tip]- Lupa: material, ideológica, uso e falsa identidade
 > **A ideia em uma frase:** pergunte primeiro se o papel é autêntico. Se foi feito ou mexido por quem não podia, a falsidade é material; se saiu de quem devia emiti-lo, mas mente ou omite, é ideológica.
 >
-> **O passo a passo:** (1) alguém fabricou ou adulterou o documento? → art. 297 (público ou equiparado do § 2º) ou art. 298 (particular, inclusive cartão); (2) o documento é autêntico, mas recebeu declaração falsa ou omitiu a devida, com o fim de prejudicar direito, criar obrigação ou alterar a verdade? → art. 299; (3) quem apresenta o papel falso feito por outro → art. 304, com a pena da falsificação usada; (4) quem só se diz outra pessoa, sem documento → art. 307; se usa documento falso para isso → art. 304 (p. 239). Exemplo do PDF (p. 3): o funcionário troca "R$ 8.000,00" por "R$ 800,00" no formulário de Mariana → material, porque o papel deixou de representar o que ela declarou.
+> **O passo a passo:** (1) alguém fabricou ou adulterou o documento? Art. 297 (público ou equiparado do § 2º) ou art. 298 (particular, inclusive cartão). (2) O documento é autêntico, mas recebeu declaração falsa ou omitiu a devida, com o fim de prejudicar direito, criar obrigação ou alterar a verdade? Art. 299. (3) Quem apresenta o papel falso feito por outro: art. 304, com a pena da falsificação usada. (4) Quem só se diz outra pessoa, sem documento: art. 307 (ver [[#Outras falsidades (arts. 306 a 311 do CP)]]); se usa documento falso para isso, art. 304.
 >
-> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (é o art. 307) e esquecer que os §§ 3º e 4º do art. 297, embora de natureza ideológica, são punidos como falsificação de documento público (p. 11).
+> *Exemplo ilustrativo (sem lastro):* o servidor que altera a data de um alvará já emitido comete falsidade material (art. 297). O que, ao emitir o alvará, insere dado que sabe falso comete falsidade ideológica (art. 299), com aumento de sexta parte por ser funcionário. O particular que apresenta um alvará falsificado por outro comete o art. 304.
+>
+> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (é o art. 307) e esquecer que os §§ 3º e 4º do art. 297, embora de natureza ideológica, são punidos como falsificação de documento público.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (gab. D · oficial)
+> **Diagnóstico:** a alternativa correta afirma que a ordem manifestamente ilegal não exclui a culpabilidade e que a conduta, a inserção de informações que o servidor sabe falsas em certidão fiscal, configura **crime de falsidade documental**. Para este heading, a lição é reconhecer a inserção de declaração falsa em documento da Administração como crime documental, e não como conduta amparada pela obediência hierárquica.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]
+
+> [!warning]- Pendência: súmulas e jurisprudência da versão anterior
+> - **Súmula 17 do STJ** (o falso exaurido no estelionato é por este absorvido) e **Súmula 546 do STJ** (a competência para o crime de uso de documento falso se fixa pela entidade ou órgão a que o documento público foi apresentado): textos oficiais fora do cofre.
+> - **RHC 42.599/SP** (documento da OAB seria particular), **AgRg no AgRg no AREsp 2.077.019/RJ** (decisão de 2024 em que o uso absorve a falsidade) e **AgRg no AREsp 356.859/PE** (recibos médicos falsos para reduzir o IRPF, absorvidos pelo crime tributário): decisões fora do cofre. Também ficam como pistas as afirmações sobre o currículo Lattes (atípico) e o telegrama comum (não é documento público).
+> - **Lei 6.538/1978, art. 39:** a versão anterior a citava como causa da revogação do art. 303. O texto da lei não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[2026-09-12 Penal]]: errou "Falsificação de Documento Público (art. 297 do CP)" (0/1).
 > - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: o recibo médico falso usado só para reduzir o IRPF é absorvido pelo crime tributário.
 > - [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]: os §§ 3º e 4º do art. 297 são o lado documental da sonegação previdenciária; o falso usado só para viabilizar o art. 337-A é absorvido por ele.
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q24]]: a alternativa correta fala em crime de falsidade documental.
+> - [[#Iter criminis]]: o art. 297 é um dos exemplos de crime de consumação formal que admite tentativa.
+
+> [!quote]- Texto literal: Arts. 296 e 297 do CP (Planalto, compilado, inbox L3668 e L3688)
+> Art. 296 - Falsificar, fabricando-os ou alterando-os:
+>
+> I - selo público destinado a autenticar atos oficiais da União, de Estado ou de Município;
+>
+> II - selo ou sinal atribuído por lei a entidade de direito público, ou a autoridade, ou sinal público de tabelião:
+>
+> Pena - reclusão, de dois a seis anos, e multa.
+>
+> § 1º - Incorre nas mesmas penas:
+>
+> I - quem faz uso do selo ou sinal falsificado;
+>
+> II - quem utiliza indevidamente o selo ou sinal verdadeiro em prejuízo de outrem ou em proveito próprio ou alheio.
+>
+> III - quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos utilizados ou identificadores de órgãos ou entidades da Administração Pública.
+>
+> § 2º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+>
+> Art. 297 - Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro:
+>
+> Pena - reclusão, de dois a seis anos, e multa.
+>
+> § 1º - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de sexta parte.
+>
+> § 2º - Para os efeitos penais, equiparam-se a documento público o emanado de entidade paraestatal, o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular.
+>
+> § 3º Nas mesmas penas incorre quem insere ou faz inserir:
+>
+> I – na folha de pagamento ou em documento de informações que seja destinado a fazer prova perante a previdência social, pessoa que não possua a qualidade de segurado obrigatório;
+>
+> II – na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa ou diversa da que deveria ter sido escrita;
+>
+> III – em documento contábil ou em qualquer outro documento relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado.
+>
+> § 4º Nas mesmas penas incorre quem omite, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a remuneração, a vigência do contrato de trabalho ou de prestação de serviços.
+
+> [!quote]- Texto literal: Arts. 298 a 302 do CP (Planalto, compilado, inbox L3708, L3718, L3726, L3732, L3746)
+> Art. 298 - Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro:
+>
+> Pena - reclusão, de um a cinco anos, e multa.
+>
+> Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o cartão de crédito ou débito.
+>
+> Art. 299 - Omitir, em documento público ou particular, declaração que dele devia constar, ou nele inserir ou fazer inserir declaração falsa ou diversa da que devia ser escrita, com o fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante:
+>
+> Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa, de quinhentos mil réis a cinco contos de réis, se o documento é particular.
+>
+> Parágrafo único - Se o agente é funcionário público, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de assentamento de registro civil, aumenta-se a pena de sexta parte.
+>
+> Art. 300 - Reconhecer, como verdadeira, no exercício de função pública, firma ou letra que o não seja:
+>
+> Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
+>
+> Art. 301 - Atestar ou certificar falsamente, em razão de função pública, fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:
+>
+> Pena - detenção, de dois meses a um ano.
+>
+> § 1º - Falsificar, no todo ou em parte, atestado ou certidão, ou alterar o teor de certidão ou de atestado verdadeiro, para prova de fato ou circunstância que habilite alguém a obter cargo público, isenção de ônus ou de serviço de caráter público, ou qualquer outra vantagem:
+>
+> Pena - detenção, de três meses a dois anos.
+>
+> § 2º - Se o crime é praticado com o fim de lucro, aplica-se, além da pena privativa de liberdade, a de multa.
+>
+> Art. 302 - Dar o médico, no exercício da sua profissão, atestado falso:
+>
+> Pena - detenção, de um mês a um ano.
+>
+> Parágrafo único - Se o crime é cometido com o fim de lucro, aplica-se também multa.
+
+> [!quote]- Texto literal: Art. 303 do CP (Planalto, compilado, inbox L3754), texto vigente sem anotação de revogação
+> Art. 303 - Reproduzir ou alterar selo ou peça filatélica que tenha valor para coleção, salvo quando a reprodução ou a alteração está visivelmente anotada na face ou no verso do selo ou peça:
+>
+> Pena - detenção, de um a três anos, e multa.
+>
+> Parágrafo único - Na mesma pena incorre quem, para fins de comércio, faz uso do selo ou peça filatélica.
+
+> [!quote]- Texto literal: Arts. 304 e 305 do CP (Planalto, compilado, inbox L3762 e L3768)
+> Art. 304 - Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302:
+>
+> Pena - a cominada à falsificação ou à alteração.
+>
+> Art. 305 - Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro, de que não podia dispor:
+>
+> Pena - reclusão, de dois a seis anos, e multa, se o documento é público, e reclusão, de um a cinco anos, e multa, se o documento é particular.
 
 ### Outras falsidades (arts. 306 a 311 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 306:** falsificar marca ou sinal usado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal falsificado por outrem → reclusão de 2 a 6 anos e multa. Parágrafo único (fiscalização sanitária, autenticar ou encerrar objetos, comprovar formalidade legal) → reclusão ou detenção, de 1 a 3 anos, e multa: só este crime e a bigamia têm reclusão **ou** detenção, à escolha do juiz (Estratégia · Fé Pública, p. 236–238).
-- **Art. 307 (falsa identidade):** atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem ou causar dano → detenção de 3 meses a 1 ano, ou multa, se o fato não é elemento de crime mais grave (subsidiariedade expressa). ⚠️ <mark>Sem documento é o art. 307; com documento falso é o art. 304</mark> (HC 216.751/MS) (p. 239–240). Súm. 522 do STJ: é típica a falsa identidade perante a autoridade policial, mesmo em alegada autodefesa (p. 240).
-- **Art. 308:** usar como próprio documento de identidade alheio, ou ceder o seu ou o de terceiro para que outro o use → detenção de 4 meses a 2 anos e multa, também subsidiário (p. 241–242).
-- **Art. 309:** estrangeiro que usa nome que não é o seu para entrar ou permanecer no território → detenção de 1 a 3 anos e multa. Parágrafo único: atribuir a estrangeiro falsa qualidade para promover a **entrada** dele → reclusão de 1 a 4 anos e multa; para assegurar a permanência, não é este crime (p. 242–243).
-- **Art. 310:** prestar-se a figurar como dono de ação, título ou valor de estrangeiro quando a lei veda a ele essa propriedade (o "testa de ferro") → detenção de 6 meses a 3 anos e multa (p. 243–244).
-- **Art. 311 (redação da Lei 14.562/2023):** adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização do órgão competente → reclusão de 3 a 6 anos e multa; § 1º: no exercício da função pública → mais um terço; § 2º, mesmas penas: I - funcionário que contribui para o licenciamento ou registro do veículo adulterado; II - petrechos; III - quem adquire, transporta, desmonta, vende ou usa veículo que devesse saber adulterado; § 3º: incisos II e III no exercício de atividade comercial ou industrial → reclusão de 4 a 8 anos e multa (sem acordo de não persecução penal, pois a pena mínima é 4 anos); § 4º equipara o comércio clandestino, inclusive em residência (p. 245–248). Fita adesiva na placa já configura o crime (AgRg no REsp 2.009.836/MG) (p. 246–247).
+- **Art. 306 (sinal empregado no contraste de metal precioso ou na fiscalização alfandegária):** falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público nesses fins, ou usar marca ou sinal dessa natureza falsificado por outrem (reclusão de 2 a 6 anos e multa). O **parágrafo único** trata da marca ou sinal usado pela autoridade para fiscalização sanitária, para autenticar ou encerrar determinados objetos, ou para comprovar o cumprimento de formalidade legal, com pena de **reclusão ou detenção**, de 1 a 3 anos, e multa. No texto do CP da inbox, a expressão "reclusão ou detenção" aparece apenas aqui (L3783) e no art. 235, § 1º, a bigamia (L3001).
+- **Art. 307 (falsa identidade):** atribuir-se ou atribuir a terceiro falsa identidade **para obter vantagem**, em proveito próprio ou alheio, **ou para causar dano a outrem** (detenção de 3 meses a 1 ano, ou multa). A pena vale "se o fato não constitui elemento de crime mais grave": a subsidiariedade é expressa. ⚠️ <mark style="background:#fff88f">Sem documento é o art. 307; com documento falso é o art. 304</mark>, pois o art. 304 pune quem faz uso dos papéis falsificados ou alterados a que se referem os arts. 297 a 302.
+- **Art. 308:** usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade **alheia**, ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro (detenção de 4 meses a 2 anos e multa). Também é subsidiário: "se o fato não constitui elemento de crime mais grave".
+- **Art. 309 (fraude de lei sobre estrangeiro):** o estrangeiro que usa, para entrar ou permanecer no território nacional, nome que não é o seu (detenção de 1 a 3 anos e multa). O **parágrafo único** pune quem atribui a estrangeiro falsa qualidade **para promover-lhe a entrada** em território nacional (reclusão de 1 a 4 anos e multa). Pelo texto, a permanência não está no parágrafo único.
+- **Art. 310:** prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a lei veda a este a propriedade ou a posse (detenção de 6 meses a 3 anos e multa). A doutrina chama o agente de "testa de ferro" (doutrina, sem lastro em lei).
+- **Art. 311 (adulteração de sinal identificador de veículo, redação da Lei 14.562/2023):** adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação ou qualquer sinal identificador de veículo, sem autorização do órgão competente (reclusão de 3 a 6 anos e multa). O **§ 1º** aumenta a pena de um terço se o crime é cometido no exercício da função pública ou em razão dela. O **§ 2º** equipara, nas mesmas penas, **I** o funcionário que contribui para o licenciamento ou registro do veículo adulterado, **II** quem lida com maquinismo, aparelho, instrumento ou objeto especialmente destinado à adulteração, e **III** quem adquire, recebe, transporta, desmonta, vende ou usa veículo ou partes com sinal que **devesse saber** adulterado. O **§ 3º** eleva a pena (reclusão de 4 a 8 anos e multa) quando as condutas dos incisos II ou III são praticadas no exercício de atividade comercial ou industrial, e o **§ 4º** equipara a atividade comercial o comércio irregular ou clandestino, inclusive o exercido em residência.
 
-> [!quote]- Texto literal: Arts. 306 a 311 do CP e Súmula 522 do STJ (Estratégia · Fé Pública, p. 249–251)
-> Art. 306 - Falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza, falsificado por outrem: Pena - reclusão, de dois a seis anos, e multa. Parágrafo único - Se a marca ou sinal falsificado é o que usa a autoridade pública para o fim de fiscalização sanitária, ou para autenticar ou encerrar determinados objetos, ou comprovar o cumprimento de formalidade legal: Pena - reclusão ou detenção, de um a três anos, e multa.
+| Crime | Objeto | Conduta | Subsidiário? | Pena |
+| --- | --- | --- | --- | --- |
+| Art. 307 | Identidade (sem documento) | Atribuir-se ou atribuir a terceiro falsa identidade, para vantagem ou dano | Sim, expresso | Detenção de 3 meses a 1 ano, ou multa |
+| Art. 308 | Documento de identidade **alheia** (doutrina: verdadeiro) | Usar como próprio, ou ceder | Sim, expresso | Detenção de 4 meses a 2 anos e multa |
+| Art. 304 | Papéis falsificados ou alterados (arts. 297 a 302) | Fazer uso | Não | A cominada à falsificação |
+| Arts. 297, 298, 299 | Documento | Falsificar ou alterar; inserir ou omitir declaração | Não | Ver [[#Falsidade documental (arts. 296 a 305 do CP)]] |
+
+> [!tip]- Lupa: falsa identidade
+> **A ideia em uma frase:** a falsa identidade é crime subsidiário; o que a separa dos crimes de documento é se o agente usou documento e de que tipo.
 >
-> Art. 307 - Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem: Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui elemento de crime mais grave.
+> **O passo a passo:** (1) só se atribuiu falsa identidade, sem documento, para obter vantagem ou causar dano: art. 307. (2) Usou como próprio documento de identidade **alheio**, ou cedeu o seu ou o de terceiro: art. 308. (3) Usou documento **falsificado ou alterado**: art. 304, com a pena da falsificação. (4) Fabricou ou alterou o documento, ou inseriu declaração falsa nele: arts. 297, 298 ou 299 (ver [[#Falsidade documental (arts. 296 a 305 do CP)]]).
 >
-> Art. 308 - Usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade alheia ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro: Pena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.
+> *Exemplo ilustrativo (sem lastro):* quem diz à autoridade, de viva voz, que é outra pessoa, para escapar de uma multa, comete o art. 307. Quem apresenta a carteira de identidade do irmão, verdadeira, como se fosse a sua, comete o art. 308. Quem apresenta uma carteira que ele mesmo adulterou comete o art. 304, com a pena da falsificação.
 >
-> Art. 309 - Usar o estrangeiro, para entrar ou permanecer no território nacional, nome que não é o seu: Pena - detenção, de um a três anos, e multa. Parágrafo único - Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional: Pena - reclusão, de um a quatro anos, e multa.
->
-> Art. 310 - Prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a este é vedada por lei a propriedade ou a posse de tais bens: Pena - detenção, de seis meses a três anos, e multa.
->
-> Art. 311. Adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação, ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, de reboque, de semirreboque ou de suas combinações, bem como de seus componentes ou equipamentos, sem autorização do órgão competente: Pena - reclusão, de três a seis anos, e multa. § 1º - Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço. § 2º Incorrem nas mesmas penas do caput deste artigo: I – o funcionário público que contribui para o licenciamento ou registro do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial; II – aquele que adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece, a título oneroso ou gratuito, possui ou guarda maquinismo, aparelho, instrumento ou objeto especialmente destinado à falsificação e/ou adulteração de que trata o caput deste artigo; ou III – aquele que adquire, recebe, transporta, conduz, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda, ou de qualquer forma utiliza, em proveito próprio ou alheio, veículo automotor, elétrico, híbrido, de reboque, semirreboque ou suas combinações ou partes, com número de chassi ou monobloco, placa de identificação ou qualquer sinal identificador veicular que devesse saber estar adulterado ou remarcado. § 3º Praticar as condutas de que tratam os incisos II ou III do § 2º deste artigo no exercício de atividade comercial ou industrial: Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa. § 4º Equipara-se a atividade comercial, para efeito do disposto no § 3º deste artigo, qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência.
->
-> Súmula 522 do STJ: A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
+> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (o art. 299 exige documento e declaração nele inserida) ou aplicar o art. 307 a quem usou documento falso, que é o art. 304.
+
+> [!warning]- Pendência: súmula, jurisprudência e lei fora do cofre
+> - **Súmula 522 do STJ:** a versão anterior a registrava (é típica a falsa identidade perante autoridade policial, ainda que em alegada autodefesa). O texto oficial não está no cofre; confirmar no site do STJ.
+> - **HC 216.751/MS** (sem documento é o art. 307, com documento falso é o art. 304) e **AgRg no REsp 2.009.836/MG** (fita adesiva na placa já configura o crime do art. 311): decisões fora do cofre.
+> - **CPP, art. 28-A** (acordo de não persecução penal): a versão anterior afirmava que, no § 3º do art. 311, a pena mínima de 4 anos impede o acordo. O texto do CPP não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: a linha entre falsa identidade (art. 307) e uso de documento falso (art. 304) está na lupa de lá.
 
+> [!quote]- Texto literal: Arts. 306 a 310 do CP (Planalto, compilado, inbox L3777, L3787, L3791, L3797, L3805)
+> Art. 306 - Falsificar, fabricando-o ou alterando-o, marca ou sinal empregado pelo poder público no contraste de metal precioso ou na fiscalização alfandegária, ou usar marca ou sinal dessa natureza, falsificado por outrem:
+>
+> Pena - reclusão, de dois a seis anos, e multa.
+>
+> Parágrafo único - Se a marca ou sinal falsificado é o que usa a autoridade pública para o fim de fiscalização sanitária, ou para autenticar ou encerrar determinados objetos, ou comprovar o cumprimento de formalidade legal:
+>
+> Pena - reclusão ou detenção, de um a três anos, e multa.
+>
+> Art. 307 - Atribuir-se ou atribuir a terceiro falsa identidade para obter vantagem, em proveito próprio ou alheio, ou para causar dano a outrem:
+>
+> Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui elemento de crime mais grave.
+>
+> Art. 308 - Usar, como próprio, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de identidade alheia ou ceder a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro:
+>
+> Pena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.
+>
+> Art. 309 - Usar o estrangeiro, para entrar ou permanecer no território nacional, nome que não é o seu:
+>
+> Pena - detenção, de um a três anos, e multa.
+>
+> Parágrafo único - Atribuir a estrangeiro falsa qualidade para promover-lhe a entrada em território nacional:
+>
+> Pena - reclusão, de um a quatro anos, e multa.
+>
+> Art. 310 - Prestar-se a figurar como proprietário ou possuidor de ação, título ou valor pertencente a estrangeiro, nos casos em que a este é vedada por lei a propriedade ou a posse de tais bens:
+>
+> Pena - detenção, de seis meses a três anos, e multa.
+
+> [!quote]- Texto literal: Art. 311 do CP (Planalto, compilado, inbox L3811), redação da Lei 14.562/2023
+> Art. 311. Adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa de identificação, ou qualquer sinal identificador de veículo automotor, elétrico, híbrido, de reboque, de semirreboque ou de suas combinações, bem como de seus componentes ou equipamentos, sem autorização do órgão competente:
+>
+> Pena - reclusão, de três a seis anos, e multa.
+>
+> § 1º - Se o agente comete o crime no exercício da função pública ou em razão dela, a pena é aumentada de um terço.
+>
+> § 2º Incorrem nas mesmas penas do caput deste artigo:
+>
+> I – o funcionário público que contribui para o licenciamento ou registro do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial;
+>
+> II – aquele que adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece, a título oneroso ou gratuito, possui ou guarda maquinismo, aparelho, instrumento ou objeto especialmente destinado à falsificação e/ou adulteração de que trata o caput deste artigo; ou
+>
+> III – aquele que adquire, recebe, transporta, conduz, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda, ou de qualquer forma utiliza, em proveito próprio ou alheio, veículo automotor, elétrico, híbrido, de reboque, semirreboque ou suas combinações ou partes, com número de chassi ou monobloco, placa de identificação ou qualquer sinal identificador veicular que devesse saber estar adulterado ou remarcado.
+>
+> § 3º Praticar as condutas de que tratam os incisos II ou III do § 2º deste artigo no exercício de atividade comercial ou industrial:
+>
+> Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.
+>
+> § 4º Equipara-se a atividade comercial, para efeito do disposto no § 3º deste artigo, qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência.
+
 ### Fraudes em certames de interesse público (art. 311-A do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Art. 311-A: utilizar ou divulgar indevidamente, com o fim de beneficiar a si ou a outrem ou de comprometer a credibilidade do certame, conteúdo sigiloso de concurso público, avaliação ou exame públicos, processo seletivo para o ensino superior ou exame previsto em lei → reclusão de 1 a 4 anos e multa. § 1º: permitir ou facilitar o acesso de pessoas não autorizadas (crime próprio de quem tinha o dever de impedir); § 2º: dano à administração → reclusão de 2 a 6 anos e multa; § 3º: funcionário público → mais um terço (Estratégia · Fé Pública, p. 268–270).
-- Dolo específico; consuma com a divulgação indevida, ainda que o beneficiado não tire proveito (o exemplo do PDF: Ana recebe a prova uma semana antes e mesmo assim vai mal) (p. 270). Alcança também ENEM e exame da OAB (p. 271).
+- **Art. 311-A, caput:** utilizar ou divulgar, **indevidamente**, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, **conteúdo sigiloso** de **I** concurso público, **II** avaliação ou exame públicos, **III** processo seletivo para ingresso no ensino superior, ou **IV** exame ou processo seletivo previstos em lei (reclusão de 1 a 4 anos e multa). O fim específico está no próprio tipo; a doutrina o trata como crime formal, que se consuma com a utilização ou divulgação, ainda que o beneficiado não tire proveito (doutrina, sem lastro em lei).
+- **§ 1º:** incorre nas mesmas penas **quem permite ou facilita**, por qualquer meio, o acesso de pessoas não autorizadas às informações do caput. O texto diz "quem", sem restringir o sujeito; a doutrina discute se o tipo exige o dever de impedir o acesso, e a versão anterior da nota afirmava que sim, sem fonte no cofre.
+- **§ 2º:** se da ação ou omissão resulta dano à administração pública, a pena é de reclusão de 2 a 6 anos e multa.
+- **§ 3º:** a pena aumenta de **um terço** se o fato é cometido por funcionário público.
 
-> [!quote]- Texto literal: Art. 311-A do CP (Estratégia · Fé Pública, p. 269)
-> Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de: I - concurso público; II - avaliação ou exame públicos; III - processo seletivo para ingresso no ensino superior; ou IV - exame ou processo seletivo previstos em lei: Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+| Dispositivo | Hipótese | Pena |
+| --- | --- | --- |
+| Art. 311-A, caput | Utilizar ou divulgar indevidamente conteúdo sigiloso de certame, com o fim de beneficiar ou de comprometer a credibilidade | Reclusão de 1 a 4 anos e multa |
+| § 1º | Permitir ou facilitar o acesso de não autorizados | As mesmas do caput |
+| § 2º | Dano à administração pública | Reclusão de 2 a 6 anos e multa |
+| § 3º | Fato cometido por funcionário público | Aumento de um terço |
+
+> [!quote]- Texto literal: Art. 311-A do CP (Planalto, compilado, inbox L3839)
+> Art. 311-A. Utilizar ou divulgar, indevidamente, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, conteúdo sigiloso de:
+>
+> I - concurso público;
+>
+> II - avaliação ou exame públicos;
+>
+> III - processo seletivo para ingresso no ensino superior; ou
+>
+> IV - exame ou processo seletivo previstos em lei:
+>
+> Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+>
 > § 1º Nas mesmas penas incorre quem permite ou facilita, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput.
-> § 2º Se da ação ou omissão resulta dano à administração pública: Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+>
+> § 2º Se da ação ou omissão resulta dano à administração pública:
+>
+> Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+>
 > § 3º Aumenta-se a pena de 1/3 (um terço) se o fato é cometido por funcionário público.
 
 ## - Crimes contra a Administração Pública
 - [ ] status [dom:: 1] [peso:: 2]
 
-- <mark>Art. 327: é funcionário público, para fins penais, quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração</mark>. O conceito é mais largo que o do Direito Administrativo: alcança empregados públicos, estagiários, mesários e jurados (Estratégia · Funcionário, p. 3–4).
-- ⚠️ Múnus público não é função pública: tutor, curador dativo e inventariante judicial não são funcionários. O STJ considera funcionário o defensor dativo nomeado por convênio OAB–Defensoria (EDcl no RHC 126.207/SP) (p. 4).
-- § 1º, equiparados: quem exerce cargo, emprego ou função em entidade paraestatal e quem trabalha em empresa contratada ou conveniada para atividade **típica** da Administração; a empresa contratada para atividade atípica (o coquetel para uma autoridade estrangeira) fica fora (p. 4). Dirigentes de Organização Social são equiparados (REsp 1.519.662/DF) (p. 49).
-- § 2º, majorante obrigatória de um terço: cargo em comissão ou função de direção ou assessoramento em órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. ⚠️ Não alcança dirigente de autarquia (APn 746/MT) (p. 5). O mero mandato parlamentar não basta; exige cargo de direção (Inq 3.997): o presidente da Assembleia Legislativa e o governador entram (p. 5–6, 46).
-- Crime próprio admite coautor ou partícipe particular, desde que ele saiba da condição de funcionário do outro (p. 6, 9). A FCC cobrou isso como "a condição de funcionário constitui elementar e se comunica ao coautor ou partícipe, desde que este a conheça" (p. 166).
-- Súm. 599 do STJ: o princípio da insignificância é inaplicável aos crimes contra a administração pública. Excepcionalmente, o STJ admite afastá-la quando a lesão é ínfima (Jurisprudência em Teses, ed. 220, tese 2) (p. 45).
-- Art. 92, I, "a": a perda do cargo, função ou mandato é efeito da condenação a pena privativa de liberdade igual ou superior a um ano nos crimes com abuso de poder ou violação de dever para com a Administração; não é automática e deve ser declarada motivadamente na sentença (p. 44–45).
-- **Como a FCC cobra (questões FCC do PDF, p. 124–176):** um caso narrado, com o servidor de nome latino ou mitológico, e alternativas que trazem os nomes dos crimes (peculato, corrupção passiva, advocacia administrativa). O que decide é o verbo (exigir × solicitar), a posse prévia do bem (art. 312, *caput* × § 1º) e, no peculato culposo, o momento da reparação do dano (p. 124–176).
+Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em regra, **crimes próprios**: exigem que o autor seja funcionário público. O art. 327 define quem é funcionário **para fins penais**, e o conceito é mais largo que o do Direito Administrativo.
 
-> [!quote]- Texto literal: Art. 327 e art. 92, I, "a", e parágrafo único, do CP; Súmula 599 do STJ (Estratégia · Funcionário, p. 44–45)
-> Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
-> § 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública.
-> § 2º - A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.
->
-> Art. 92 - São também efeitos da condenação: I - a perda de cargo, função pública ou mandato eletivo: a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública; (...) Parágrafo único - Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença.
->
-> Súmula 599 do STJ: O princípio da insignificância é inaplicável aos crimes contra a administração pública.
+- **Conceito (art. 327, caput):** <mark style="background:#fff88f">quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública</mark>.
+- **Equiparados (§ 1º):** quem exerce cargo, emprego ou função em entidade paraestatal e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade **típica** da Administração Pública.
+- **Majorante (§ 2º):** a pena **aumenta da terça parte** quando os autores forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público. ⚠️ A lista da lei não menciona autarquia; pela redação do texto, o dirigente de autarquia não é alcançado. Como a jurisprudência trata o ponto fica em pendência.
+- **Comunicabilidade (art. 30):** como a qualidade de funcionário é elementar do crime próprio, ela se comunica ao particular que participa do crime. A doutrina exige que o particular **conheça** a condição (doutrina, sem lastro em lei).
+- **Múnus público** (tutor, curador, inventariante) não é função pública, segundo a doutrina (sem lastro em lei).
+- **Perda do cargo (art. 92, I, "a"):** efeito da condenação a pena privativa de liberdade igual ou superior a um ano nos crimes praticados com abuso de poder ou violação de dever para com a Administração. ⚠️ O § 1º do art. 92 (antes, parágrafo único) diz que os efeitos **não são automáticos** e devem ser declarados motivadamente na sentença. O § 2º, III, torna automáticos certos efeitos, mas só para crimes específicos (contra a mulher por razões da condição do sexo feminino e certos crimes do ECA), e não para os crimes funcionais. A versão anterior da nota citava a regra como parágrafo único.
+
+> [!example]- Como as bancas cobraram os crimes funcionais (o que o cofre tem)
+> **IBAM 2026 · Q77:** a mesma questão traz três pegadinhas sobre este grupo: o peculato mediante erro (art. 313) descrito como se fosse o culposo, a reparação do dano do art. 312, § 3º, estendida à corrupção passiva, e o art. 313-B com o sujeito trocado. Lastro: [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+> **FCC SEFAZ-SP 2025 · Q23:** o peculato aparece como distrator em uma questão de excesso de exação (art. 316); entra no grupo da concussão e da corrupção passiva. Lastro: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]]
+> **Seus erros:** no caderno de 12/09, o art. 313 (0/1) e o art. 316 (0/1); no de 14/09, o art. 313 consta entre os assuntos. Lastro: [[2026-09-12 Penal]] e [[2026-09-14 Penal]]
+> **Padrão provisório:** a troca recai sobre a forma de peculato (posse, subtração, erro) e sobre quem é o sujeito do crime; amostra de 2 provas, não confirmado.
+
+> [!warning]- Pendência: jurisprudência e súmula da versão anterior
+> A versão anterior da nota se apoiava em decisões e em uma súmula cujo texto não está no cofre: Súmula 599 do STJ (insignificância inaplicável aos crimes contra a Administração Pública, com exceção a confirmar), EDcl no RHC 126.207/SP (defensor dativo), REsp 1.519.662/DF (dirigente de Organização Social), APn 746/MT (dirigente de autarquia), Inq 3.997 (parlamentar) e Jurisprudência em Teses, ed. 220. Confirmar nos sites do STF e do STJ antes de citar qualquer um; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Agentes públicos; Lei estadual 6.677/1994]]: lá está o conceito administrativo de agente público; o art. 327 é mais amplo e só vale para fins penais.
-> - [[2026-09-12 Penal]]: os erros do dia se espalharam pelos crimes contra a Administração (arts. 312 a 359-H), o bloco de maior peso da matéria.
+
+> [!quote]- Texto literal: Art. 327 do CP (Planalto, compilado, inbox L4025)
+> Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
+>
+> § 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública.
+>
+> § 2º - A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.
+
+> [!quote]- Texto literal: Art. 30 do CP (Planalto, compilado, inbox L301)
+> Art. 30 - Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.
+
+> [!quote]- Texto literal: Art. 92, caput, I, "a", e § 1º, do CP (Planalto, compilado, inbox L843)
+> Art. 92 - São também efeitos da condenação:
+>
+> [...]
+>
+> I - a perda de cargo, função pública ou mandato eletivo:
+>
+> a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública;
+>
+> [...]
+>
+> § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo.
 
 ### Peculato (arts. 312 e 313 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 312, *caput* (apropriação e desvio):** apropriar-se o funcionário de dinheiro, valor ou outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio → reclusão de 2 a 12 anos e multa. O bem pode ser particular, desde que entregue em razão da função (o veículo guardado no depósito público) (Estratégia · Funcionário, p. 6–7).
-- **Peculato de uso:** para o STJ (HC 94.168/MG) e a corrente majoritária, o mero uso, sem intenção de ficar com o bem, é atípico; o STF já decidiu nos dois sentidos (HC 108.433; RHC 103.559, o juiz que empresta armas apreendidas a um policial = peculato-desvio) (p. 7–8, 49). Só se fala em peculato de uso de bem infungível e não consumível: não há peculato de uso de dinheiro (p. 8). ⚠️ Prefeito: o uso indevido é crime pelo DL 201/67 (p. 8).
-- **§ 1º (peculato-furto, ou impróprio):** o funcionário não tem a posse, mas subtrai ou concorre para a subtração, valendo-se da facilidade do cargo; admite tentativa (p. 8–9).
-- **§ 2º (culposo):** o funcionário concorre culposamente para o crime de outrem → detenção de 3 meses a 1 ano. Se o crime de outrem foi praticado por um estranho, há divergência, mas as bancas tendem a aceitar o peculato culposo (p. 9–10).
-- ⚠️ **§ 3º:** <mark>só no peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; depois dela, reduz de metade a pena</mark>. É "de metade", não "até a metade", e não vale para as formas dolosas (p. 10–11).
-- **Art. 313 (peculato mediante erro de outrem, ou "peculato-estelionato"):** apropriar-se de dinheiro ou utilidade que recebeu, no exercício do cargo, por erro de outrem → reclusão de 1 a 4 anos e multa. Se foi o funcionário quem provocou o erro, é estelionato; o dolo pode surgir depois do recebimento (p. 11–12).
-- O servidor que recebe o salário sem trabalhar não comete peculato (AgRg no AREsp 2.073.825/RS; APn 475/MT). Não se confunde com a "rachadinha", em que quem nomeou se apropria do salário do nomeado (p. 47–48).
+- **Art. 312, caput (peculato-apropriação e peculato-desvio):** o funcionário público **apropria-se** (fica com o bem como seu) ou **desvia** (dá-lhe destino diverso) de dinheiro, valor ou qualquer outro bem móvel, público ou particular, **de que tem a posse em razão do cargo**, em proveito próprio ou alheio. O bem pode ser particular, desde que esteja sob a guarda do funcionário por causa da função.
+- **§ 1º (peculato-furto):** o funcionário que **não tem a posse** do bem, mas o **subtrai**, ou concorre para que seja subtraído, **valendo-se da facilidade** que a qualidade de funcionário lhe proporciona, incorre na mesma pena.
+- **§ 2º (peculato culposo):** o funcionário que concorre culposamente para o crime de outrem. Há divergência doutrinária sobre o caso em que o crime de outrem é praticado por quem não é funcionário; o cofre não tem fonte que decida.
+- ⚠️ **§ 3º:** <mark style="background:#fff88f">"no caso do parágrafo anterior", isto é, só no peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; depois dela, reduz de metade a pena imposta</mark>. É "de metade", não "até a metade", e não vale para as formas dolosas.
+- **Art. 313 (peculato mediante erro de outrem):** apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, **recebeu por erro de outrem**. A doutrina entende que o dolo pode surgir depois do recebimento; se foi o próprio funcionário quem provocou o erro, o fato é outro crime, o de estelionato (doutrina, sem lastro em lei). ⚠️ O art. 313 **não é** o peculato culposo: a banca já trocou os dois.
+- **Peculato de uso** (doutrina, sem lastro em lei): é o uso temporário de bem infungível e inconsumível, sem intenção de ficar com ele. A corrente majoritária o trata como fato atípico; a jurisprudência não é uniforme. Como o dinheiro é fungível, não se fala em peculato de uso de dinheiro.
 
-> [!quote]- Texto literal: Arts. 312 e 313 do CP (Estratégia · Funcionário, p. 40–41)
-> Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio: Pena - reclusão, de dois a doze anos, e multa.
-> § 1º - Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.
-> § 2º - Se o funcionário concorre culposamente para o crime de outrem: Pena - detenção, de três meses a um ano.
-> § 3º - No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.
->
-> Art. 313 - Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem: Pena - reclusão, de um a quatro anos, e multa.
+| Forma | Posse do bem em razão do cargo? | Verbo | Base |
+| --- | --- | --- | --- |
+| Apropriação ou desvio | Sim | Apropriar-se ou desviar | Art. 312, caput |
+| Furto | Não | Subtrair, ou concorrer para a subtração, valendo-se da facilidade do cargo | Art. 312, § 1º |
+| Culposo | — | Concorrer culposamente para o crime de outrem | Art. 312, § 2º |
+| Mediante erro de outrem | Recebeu por erro | Apropriar-se do que recebeu por erro | Art. 313 |
 
 > [!tip]- Lupa: qual peculato é
 > **A ideia em uma frase:** o peculato muda de forma conforme a relação que o servidor tinha com o bem antes do crime.
 >
-> **O passo a passo:** (1) já tinha a posse em razão do cargo e ficou com o bem ou lhe deu outro destino → art. 312, *caput*; (2) não tinha a posse, mas usou a facilidade do cargo para subtrair → § 1º; (3) não quis o crime, mas o descuido dele permitiu que outro o cometesse → § 2º, a única forma em que a reparação extingue a punibilidade (antes da sentença irrecorrível) ou reduz a pena de metade (depois); (4) recebeu por engano de quem entregou e resolveu ficar → art. 313. Exemplo do PDF (p. 10): José deixa o notebook do órgão sobre a mesa e a porta destrancada; Paulo, colega, leva o aparelho → Paulo comete peculato-furto e José, peculato culposo.
+> **O passo a passo:** (1) já tinha a posse em razão do cargo e ficou com o bem ou lhe deu outro destino: art. 312, caput. (2) Não tinha a posse, mas usou a facilidade do cargo para subtrair: § 1º. (3) Não quis o crime, mas o descuido dele permitiu que outro o cometesse: § 2º, a única forma em que a reparação extingue a punibilidade (antes da sentença irrecorrível) ou reduz a pena de metade (depois). (4) Recebeu o bem por engano de quem o entregou e resolveu ficar com ele: art. 313.
 >
-> **O erro clássico:** estender a extinção pela reparação ao peculato doloso, ou trocar "reduz de metade" por "até a metade".
+> *Exemplo ilustrativo (sem lastro):* o servidor do almoxarifado que passa a vender o material sob sua guarda comete o art. 312, caput. O servidor de outro setor que usa o crachá para retirar um equipamento do depósito, sem ter a posse, comete o § 1º. Se o do almoxarifado deixa a chave na porta por descuido e um colega leva o equipamento, o primeiro responde pelo § 2º e o colega, pelo § 1º.
+>
+> **O erro clássico:** estender a extinção pela reparação ao peculato doloso, trocar "de metade" por "até a metade" ou descrever o art. 313 como se fosse o peculato culposo.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
+> **Diagnóstico:** a questão reúne afirmativas sobre vários crimes contra a Administração. Duas atingem este heading: uma descreve o peculato mediante erro de outrem como se fosse o peculato culposo, e outra aplica à corrupção passiva a regra da reparação do dano, que o art. 312, § 3º, reserva ao peculato culposo. A alternativa correta trata de outro crime (a condescendência criminosa, art. 320).
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+
+> [!warning]- Pendência: jurisprudência sobre peculato
+> A versão anterior citava, sem texto no cofre: HC 94.168/MG (STJ), HC 108.433 e RHC 103.559 (STF) sobre o peculato de uso; AgRg no AREsp 2.073.825/RS e APn 475/MT sobre servidor que recebe sem trabalhar; e o DL 201/1967 para o prefeito. Confirmar nos sites oficiais antes de citar; aqui só ficam como pistas.
 
 > [!info]- Ponte
-> - [[2026-09-12 Penal]]: errou "Peculato Mediante Erro de Outrem (art. 313 do CP)" (0/1).
+> - [[2026-09-12 Penal]]: errou "Peculato Mediante Erro de Outrem (art. 313 do CP)" (0/1). A Q77 do IBAM ([[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]) cobra a mesma troca.
+
+> [!quote]- Texto literal: Arts. 312 e 313 do CP (Planalto, compilado, inbox L3869, L3885)
+> Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio:
+>
+> Pena - reclusão, de dois a doze anos, e multa.
+>
+> § 1º - Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.
+>
+> § 2º - Se o funcionário concorre culposamente para o crime de outrem:
+>
+> Pena - detenção, de três meses a um ano.
+>
+> § 3º - No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.
+>
+> Art. 313 - Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
+>
+> Pena - reclusão, de um a quatro anos, e multa.
 
 ### Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 313-A:** inserir ou facilitar, o funcionário **autorizado**, a inserção de dados falsos, ou alterar ou excluir indevidamente dados corretos nos sistemas ou bancos de dados da Administração, com o fim de obter vantagem ou causar dano → reclusão de 2 a 12 anos e multa. Só o funcionário autorizado a mexer no sistema pratica; exige dolo específico; é formal, consuma mesmo sem a vantagem (Estratégia · Funcionário, p. 12–15).
-- **Art. 313-B:** modificar ou alterar sistema ou programa sem autorização ou solicitação da autoridade competente → detenção de 3 meses a 2 anos e multa; aumenta de um terço até a metade se houver dano. Não exige dolo específico (p. 13–15).
-- **Art. 314:** extraviar livro oficial ou documento de que tem a guarda em razão do cargo, ou sonegá-lo ou inutilizá-lo, total ou parcialmente → reclusão de 1 a 4 anos, se o fato não constitui crime mais grave. ⚠️ Não há forma culposa: o servidor que joga o documento no lixo sem querer não comete crime (p. 15–16).
-- **Art. 315:** dar a verbas ou rendas públicas aplicação diversa da estabelecida em lei → detenção de 1 a 3 meses, ou multa. A finalidade nobre não afasta o crime (o diretor que usa a verba do material escolar para comprar bebedouros); não há proveito próprio. Prefeito responde pelo DL 201/67 (p. 16–17).
+- **Art. 313-A (inserção de dados falsos):** o funcionário **autorizado** que insere ou facilita a inserção de dados falsos, ou altera ou exclui indevidamente dados corretos, nos sistemas informatizados ou bancos de dados da Administração, **com o fim de** obter vantagem indevida ou causar dano. O fim específico está no tipo.
+- **Art. 313-B (modificação não autorizada de sistema):** o funcionário que modifica ou altera sistema de informações ou programa de informática **sem autorização ou solicitação** de autoridade competente. O tipo não traz fim especial. O parágrafo único aumenta a pena de um terço até a metade se da modificação resulta dano para a Administração ou para o administrado.
+- **Art. 314 (extravio, sonegação ou inutilização de livro ou documento):** extraviar livro oficial ou qualquer documento de que tem a guarda em razão do cargo, sonegá-lo ou inutilizá-lo, total ou parcialmente. A pena de um a quatro anos vale "se o fato não constitui crime mais grave", ou seja, a subsidiariedade é **expressa**. Como o tipo não prevê a forma culposa, só se pune o fato doloso (art. 18, parágrafo único).
+- **Art. 315 (emprego irregular de verbas ou rendas públicas):** dar às verbas ou rendas públicas **aplicação diversa da estabelecida em lei**. A pena é de detenção de um a três meses, ou multa. A doutrina observa que a finalidade pública da nova aplicação não afasta o crime e que não há proveito próprio, o que o distingue do peculato (doutrina, sem lastro em lei).
 
-> [!quote]- Texto literal: Arts. 313-A a 315 do CP (Estratégia · Funcionário, p. 41)
-> Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano: Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+| | Art. 313-A | Art. 313-B |
+| --- | --- | --- |
+| Sujeito ativo | Funcionário **autorizado** | O funcionário, **sem autorização** ou solicitação |
+| Conduta | Inserir ou facilitar inserção de dados falsos; alterar ou excluir dados corretos | Modificar ou alterar sistema de informações ou programa |
+| Elemento subjetivo | Dolo e **fim específico** (vantagem indevida ou dano) | Dolo, sem fim especial no tipo |
+| Pena | Reclusão de 2 a 12 anos e multa | Detenção de 3 meses a 2 anos e multa, aumentada de 1/3 até 1/2 se há dano |
+
+> [!tip]- Lupa: 313-A × 313-B
+> **A ideia em uma frase:** o art. 313-A pune quem, autorizado, mexe nos **dados** com um fim; o art. 313-B pune quem mexe no **sistema** sem autorização.
 >
-> Art. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente: Pena – detenção, de 3 (três) meses a 2 (dois) anos, e multa. Parágrafo único. As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado.
+> **O passo a passo:** (1) o funcionário tinha autorização para operar o sistema? Se sim, e inseriu dado falso ou alterou dado correto com o fim de vantagem ou dano, é o 313-A. (2) Mexeu no sistema ou no programa, sem autorização ou solicitação? É o 313-B. (3) Houve dano? No 313-B, a pena aumenta de um terço até a metade (parágrafo único).
 >
-> Art. 314 - Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente: Pena - reclusão, de um a quatro anos, se o fato não constitui crime mais grave.
+> *Exemplo ilustrativo (sem lastro):* o servidor com acesso ao cadastro que apaga um débito para beneficiar um contribuinte comete o 313-A. O servidor que altera o programa de cálculo sem pedido da autoridade competente comete o 313-B.
 >
-> Art. 315 - Dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei: Pena - detenção, de um a três meses, ou multa.
+> **O erro clássico:** exigir "funcionário autorizado" no 313-B (é o contrário: o 313-B pune a modificação **sem** autorização) ou exigir fim especial nele. É também confundir o sujeito do crime, o funcionário que age, com o sujeito passivo, que é o Estado.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
+> **Diagnóstico:** uma das alternativas descreve o art. 313-B exigindo funcionário "autorizado", o que inverte o tipo: a figura que exige autorização é a do art. 313-A, e o 313-B pune a alteração sem autorização. A questão testa, portanto, o sujeito ativo de cada artigo.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+
+> [!warning]- Pendência: DL 201/1967
+> A versão anterior mencionava que o prefeito responde pelo DL 201/1967 no uso indevido de verbas. O texto do decreto-lei não está no cofre; confirmar antes de citar.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Crimes funcionais (art. 3º da Lei 8.137 de 1990)]]: o art. 3º, I, é o art. 314 do fiscal, com um resultado a mais (pagamento indevido ou inexato de tributo).
 > - [[P1 - Penal#Concorrência, edital, selo e documento (arts. 335 a 337 do CP)]]: o art. 337 é a versão do particular que subtrai ou inutiliza documento confiado a funcionário.
+> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]: as alternativas B, C e D tocam este grupo; a C trata o art. 313-B.
+
+> [!quote]- Texto literal: Arts. 313-A e 313-B do CP (Planalto, compilado, inbox L3891, L3897)
+> Art. 313-A. Inserir ou facilitar, o funcionário autorizado, a inserção de dados falsos, alterar ou excluir indevidamente dados corretos nos sistemas informatizados ou bancos de dados da Administração Pública com o fim de obter vantagem indevida para si ou para outrem ou para causar dano:
+>
+> Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+>
+> Art. 313-B. Modificar ou alterar, o funcionário, sistema de informações ou programa de informática sem autorização ou solicitação de autoridade competente:
+>
+> Pena – detenção, de 3 (três) meses a 2 (dois) anos, e multa.
+>
+> Parágrafo único. As penas são aumentadas de um terço até a metade se da modificação ou alteração resulta dano para a Administração Pública ou para o administrado.
+
+> [!quote]- Texto literal: Arts. 314 e 315 do CP (Planalto, compilado, inbox L3905, L3911)
+> Art. 314 - Extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente:
+>
+> Pena - reclusão, de um a quatro anos, se o fato não constitui crime mais grave.
+>
+> Art. 315 - Dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei:
+>
+> Pena - detenção, de um a três meses, ou multa.
+
+> [!quote]- Texto literal: Art. 18, parágrafo único, do CP (Planalto, compilado, inbox L191)
+> Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
 
 ### Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 316, *caput* (concussão):** <mark>exigir</mark>, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida → reclusão de 2 a 12 anos e multa (Lei 13.964/19) (Estratégia · Funcionário, p. 18).
-- A ameaça é a de usar os poderes do cargo (o policial que exige dinheiro para não lavrar a multa). ⚠️ Violência ou grave ameaça estranha ao cargo (matar o filho da vítima) → extorsão (p. 19–20). Crime formal: consuma com a exigência, e o recebimento é exaurimento; admite tentativa por escrito (p. 20).
-- ⚠️ <mark>Funcionário da administração fazendária (o Auditor Fiscal) responde pelo art. 3º, II, da Lei 8.137, norma especial em relação ao CP</mark> (p. 19).
-- **§ 1º (excesso de exação):** exigir tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, empregar na cobrança meio vexatório ou gravoso que a lei não autoriza → reclusão de 3 a 8 anos e multa. Para a maioria, "deveria saber" indica dolo eventual, não culpa; é formal (p. 21). **§ 2º:** desviar, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos → reclusão de 2 a 12 anos e multa; aqui o crime é material (p. 21–22).
-- **Art. 317, *caput* (corrupção passiva):** <mark>solicitar ou receber</mark>, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou <mark>aceitar promessa</mark> de tal vantagem → reclusão de 2 a 12 anos e multa (p. 42). Pode ser praticada por quem foi nomeado e ainda não tomou posse (p. 23). Solicitar e aceitar promessa são formais; receber é material (p. 23). É própria quando o ato pretendido é ilícito e imprópria quando é lícito (agilizar uma certidão) (p. 23).
-- O STJ (REsp 1.745.410/SP) decidiu que a corrupção passiva não exige nexo com um "ato de ofício" das atribuições do servidor: a expressão aparece no *caput* do art. 333, não no do art. 317 (p. 46–47).
-- **§ 1º:** se, em consequência da vantagem ou promessa, o funcionário retarda, deixa de praticar ou pratica ato com infração de dever → mais um terço (p. 24). **§ 2º (privilegiada):** pratica, deixa de praticar ou retarda ato de ofício, com infração de dever, cedendo a pedido ou influência de outrem, sem vantagem → detenção de 3 meses a 1 ano, ou multa; é material (p. 24).
-- O particular que apenas cede à exigência da concussão não comete crime; a corrupção ativa pressupõe que ele ofereça ou prometa (Estratégia · Particular, p. 19).
+- **Art. 316, caput (concussão):** o funcionário **exige**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. A doutrina vê na exigência a imposição do peso do cargo (doutrina, sem lastro em lei). Crime formal: consuma-se com a exigência, e o recebimento é exaurimento (ver [[#Consumação e exaurimento]]).
+- **§ 1º (excesso de exação):** o funcionário exige **tributo ou contribuição social** que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso que a lei não autoriza. Pena de reclusão de 3 a 8 anos e multa, maior que a do caput.
+- **§ 2º:** o funcionário **desvia**, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos.
+- **Art. 317, caput (corrupção passiva):** o funcionário **solicita** ou **recebe**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou **aceita promessa** de tal vantagem. Pela doutrina, solicitar e aceitar promessa são condutas formais, e receber é material; e a corrupção é **própria** quando o ato visado é contrário ao dever e **imprópria** quando é lícito (doutrina, sem lastro em lei).
+- **§ 1º:** a pena é **aumentada de um terço** se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
+- **§ 2º (figura privilegiada):** o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, **cedendo a pedido ou influência de outrem**: detenção de 3 meses a 1 ano, ou multa.
+- **Particular:** quem apenas cede à exigência do funcionário não pratica corrupção ativa; essa pressupõe oferecer ou prometer vantagem (art. 333, tratado em [[#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]]).
 
-> [!quote]- Texto literal: Arts. 316 e 317 do CP (Estratégia · Funcionário, p. 41–42)
-> Art. 316 - Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida: Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
-> § 1º - Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza: Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
-> § 2º - Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos: Pena - reclusão, de dois a doze anos, e multa.
->
-> Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem: Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
-> § 1º - A pena é aumentada de um terço, se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
-> § 2º - Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem: Pena - detenção, de três meses a um ano, ou multa.
+| Crime | Verbo | O que o funcionário faz com a vantagem ou o tributo | Consumação (doutrina) | Pena |
+| --- | --- | --- | --- | --- |
+| Concussão (art. 316, caput) | Exigir | Vantagem indevida | Formal: com a exigência | Reclusão de 2 a 12 anos e multa |
+| Excesso de exação (art. 316, § 1º) | Exigir | Tributo ou contribuição social que sabe ou deveria saber indevido, ou meio vexatório na cobrança | Formal: com a exigência | Reclusão de 3 a 8 anos e multa |
+| Desvio (art. 316, § 2º) | Desviar | O que recebeu indevidamente para recolher | Material | Reclusão de 2 a 12 anos e multa |
+| Corrupção passiva (art. 317, caput) | Solicitar, receber, aceitar promessa | Vantagem indevida | Solicitar e aceitar: formal; receber: material | Reclusão de 2 a 12 anos e multa |
+| Privilegiada (art. 317, § 2º) | Praticar, deixar de praticar ou retardar ato de ofício | Cedendo a pedido ou influência de outrem | Material | Detenção de 3 meses a 1 ano, ou multa |
 
 > [!tip]- Lupa: o verbo e o objeto decidem o crime
-> **A ideia em uma frase:** quando o servidor quer vantagem, o verbo (exigir ou pedir) e o que ele pede (vantagem ou tributo) definem o tipo.
+> **A ideia em uma frase:** quando o servidor quer vantagem, o verbo (exigir ou pedir) e o que ele quer (vantagem qualquer ou tributo) definem o tipo.
 >
-> **O passo a passo:** (1) exigiu, impondo o peso do cargo, vantagem indevida → concussão, art. 316; (2) solicitou, recebeu ou aceitou promessa → corrupção passiva, art. 317; o particular que ofereceu responde por corrupção ativa (art. 333), e o que só cedeu à exigência não responde; (3) o que exigiu foi tributo ou contribuição que sabia ou devia saber indevido, ou o tributo devido por meio vexatório → excesso de exação, § 1º; se desviou o que recebeu → § 2º; (4) é fiscal e exigiu, solicitou ou recebeu vantagem para deixar de lançar ou cobrar tributo, ou cobrá-lo em parte → art. 3º, II, da Lei 8.137 (reclusão de 3 a 8 anos). Exemplo do PDF (p. 19): José exige R$ 5.000,00 do comerciante sob pena de interditar o estabelecimento → concussão.
+> **O passo a passo:** (1) exigiu a vantagem, impondo o peso do cargo: concussão, art. 316. (2) Solicitou, recebeu ou aceitou promessa: corrupção passiva, art. 317; o particular que ofereceu ou prometeu responde por corrupção ativa (art. 333), e o que só cedeu à exigência não responde. (3) O que exigiu foi **tributo ou contribuição social** que sabia ou deveria saber indevido, ou o tributo devido por meio vexatório ou gravoso: excesso de exação, § 1º, mesmo que haja ameaça, e não concussão. (4) Desviou o que recebeu para recolher aos cofres: § 2º.
 >
-> **O erro clássico:** olhar só o verbo "exigir" e marcar concussão quando o objeto exigido é tributo. A FCC (SP 2025, Q23) pôs lado a lado corrupção passiva, concussão e peculato para o caso da exigência de tributo que a agente sabia indevido, e a resposta era excesso de exação.
+> *Exemplo ilustrativo (sem lastro):* o servidor que exige dinheiro de um particular para deixar de fiscalizar comete concussão. O fiscal que cobra um imposto que sabe não ser devido comete excesso de exação, ainda que não fique com nenhum valor.
+>
+> **O erro clássico:** olhar só o verbo "exigir" e marcar concussão quando o objeto exigido é tributo. A FCC (SP 2025, Q23) pôs como distratores a corrupção passiva, a concussão, o abuso de autoridade e o peculato, e a resposta era o excesso de exação: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]].
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q23 (gab. C · oficial)
+> **Diagnóstico:** o enunciado mostra uma auditora que exige imposto que sabia indevido e liga a não lavratura do auto de infração à quitação. A questão testa se o candidato escolhe o tipo especial do art. 316, § 1º, em vez dos crimes gerais que a narrativa sugere: corrupção passiva, concussão, abuso de autoridade e peculato. O verbo "exigir" sozinho não decide: o objeto da exigência, um tributo indevido, é que decide.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE) · Q55 (gab. A · preliminar)
+> **Diagnóstico:** o enunciado traz um funcionário que recebe vantagem em razão da função e uma particular que a oferece. A questão testa o par corrupção passiva para quem recebe e corrupção ativa para quem oferece, e afasta a concussão porque não houve exigência.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q55]]
+
+> [!warning]- Pendência: jurisprudência e leis fora do cofre
+> - **REsp 1.745.410/SP (STJ):** a versão anterior registrava que a corrupção passiva não exige nexo com um "ato de ofício" das atribuições do servidor. O acórdão não está no cofre; confirmar no site do STJ antes de citar.
+> - **Lei 8.137/1990, art. 3º, II:** a versão anterior afirmava que o funcionário da administração fazendária responde por esse artigo, norma especial em relação ao CP. O texto da lei não está no cofre; confirmar quando a lei consolidada entrar.
+> - **Abuso de autoridade (Lei 13.869/2019):** é o distrator D da Q23. A lei não está no cofre.
 
 > [!info]- Ponte
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]]: excesso de exação, exigir tributo que sabe indevido.
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q55]]: corrupção passiva do agente que recebe e corrupção ativa de quem oferece.
 > - [[2026-09-12 Penal]]: errou "Concussão e Excesso de Exação (art. 316 do CP)" (0/1).
 > - [[P1 - Penal#Crimes funcionais (art. 3º da Lei 8.137 de 1990)]]: a versão fazendária, que afasta o CP quando o autor é fiscal.
+> - [[#Peculato (arts. 312 e 313 do CP)]]: o art. 316, § 2º, é desvio de valor recebido para recolher; o peculato tem a posse em razão do cargo. A Q23 usa o peculato como distrator.
+
+> [!quote]- Texto literal: Arts. 316 e 317 do CP (Planalto, compilado, inbox L3917, L3933)
+> Art. 316 - Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida:
+>
+> Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+>
+> § 1º - Se o funcionário exige tributo ou contribuição social que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso, que a lei não autoriza:
+>
+> Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
+>
+> § 2º - Se o funcionário desvia, em proveito próprio ou de outrem, o que recebeu indevidamente para recolher aos cofres públicos:
+>
+> Pena - reclusão, de dois a doze anos, e multa.
+>
+> Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem:
+>
+> Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+>
+> § 1º - A pena é aumentada de um terço, se, em conseqüência da vantagem ou promessa, o funcionário retarda ou deixa de praticar qualquer ato de ofício ou o pratica infringindo dever funcional.
+>
+> § 2º - Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:
+>
+> Pena - detenção, de três meses a um ano, ou multa.
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 318:** facilitar, com infração de dever funcional, a prática de contrabando ou descaminho → reclusão de 3 a 8 anos e multa. Só pratica o funcionário que tem o dever específico de evitar esses crimes (Estratégia · Funcionário, p. 25–26).
-- ⚠️ <mark>Exceção pluralista à teoria monista: o funcionário responde pelo art. 318 e o particular, pelo descaminho (art. 334) ou contrabando (art. 334-A)</mark>. O funcionário sem esse dever que ajuda o particular é partícipe do crime dele (p. 26). Consuma com a facilitação, mesmo que o contrabando não se consume (p. 26). A remissão ao "art. 334" ficou incompleta depois do art. 334-A, mas o tipo continua abrangendo o contrabando (p. 27). O policial rodoviário federal responde pelo art. 318 (AgRg no REsp 1.853.897/PR) (Estratégia · Particular, p. 21).
-- **Art. 319 (prevaricação):** retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, <mark>para satisfazer interesse ou sentimento pessoal</mark> → detenção de 3 meses a 1 ano e multa. Exige esse dolo específico (o servidor que segura a certidão do vizinho desafeto) (p. 27–28). Na forma omissiva não cabe tentativa (p. 29).
-- **Art. 319-A (prevaricação imprópria):** o diretor de penitenciária ou agente que deixa de vedar ao preso o acesso a celular ou rádio → detenção de 3 meses a 1 ano; sem dolo específico e sem tentativa (p. 29).
-- **Art. 320 (condescendência criminosa):** deixar, **por indulgência**, de responsabilizar subordinado que cometeu infração no cargo ou, sem competência para isso, de levar o fato à autoridade competente → detenção de 15 dias a 1 mês, ou multa. Exige que o agente seja superior hierárquico; omissivo puro, sem tentativa. Se o chefe se cala por medo ou interesse, é prevaricação (p. 30–31).
-- **Art. 321 (advocacia administrativa):** patrocinar, direta ou indiretamente, interesse privado perante a administração, valendo-se da qualidade de funcionário → detenção de 1 a 3 meses, ou multa; parágrafo único: interesse ilegítimo → detenção de 3 meses a 1 ano, além da multa (p. 31–33).
+- **Art. 318 (facilitação de contrabando ou descaminho):** facilitar, **com infração de dever funcional**, a prática de contrabando ou descaminho. A doutrina entende que só pratica o funcionário que tem o dever de prevenir ou reprimir esses crimes, e vê na regra uma exceção à teoria monista: o funcionário responde por este artigo e o particular, pelo descaminho (art. 334) ou pelo contrabando (art. 334-A) (doutrina, sem lastro em lei). A remissão do texto é só ao "art. 334", mas o art. 334-A existe; é leitura do próprio texto que o tipo abrange as duas figuras.
+- **Art. 319 (prevaricação):** o funcionário **retarda ou deixa de praticar**, indevidamente, ato de ofício, ou o **pratica contra disposição expressa de lei**, <mark style="background:#fff88f">para satisfazer interesse ou sentimento pessoal</mark>. O fim específico está no tipo. Na forma omissiva, a doutrina não admite tentativa.
+- **Art. 319-A (prevaricação imprópria):** o diretor de penitenciária ou agente público que **deixa de cumprir o dever** de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo. O tipo não traz fim especial.
+- **Art. 320 (condescendência criminosa):** o funcionário que, **por indulgência**, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não leva o fato ao conhecimento da autoridade competente. A pena é de detenção de 15 dias a 1 mês, ou multa. Se o chefe se cala por medo ou por interesse, e não por indulgência, o fato é outro: prevaricação (doutrina, sem lastro em lei).
+- **Art. 321 (advocacia administrativa):** patrocinar, **direta ou indiretamente**, interesse privado perante a administração pública, **valendo-se da qualidade de funcionário**. O parágrafo único tem pena maior **se o interesse é ilegítimo**.
 
-> [!quote]- Texto literal: Arts. 318 a 321 do CP (Estratégia · Funcionário, p. 42–43)
-> Art. 318 - Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334): Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
->
-> Art. 319 - Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal: Pena - detenção, de três meses a um ano, e multa.
->
-> Art. 319-A. Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo: Pena: detenção, de 3 (três) meses a 1 (um) ano.
->
-> Art. 320 - Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente: Pena - detenção, de quinze dias a um mês, ou multa.
->
-> Art. 321 - Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário: Pena - detenção, de um a três meses, ou multa. Parágrafo único - Se o interesse é ilegítimo: Pena - detenção, de três meses a um ano, além da multa.
+| Crime | O servidor... | Motivo ou condição que o define | Base |
+| --- | --- | --- | --- |
+| Corrupção passiva privilegiada | Pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional | **Cedendo a pedido ou influência de outrem** | Art. 317, § 2º |
+| Prevaricação | Retarda, deixa de praticar ou pratica contra disposição expressa de lei | **Para satisfazer interesse ou sentimento pessoal** | Art. 319 |
+| Condescendência criminosa | Deixa de responsabilizar subordinado ou de levar o fato à autoridade | **Por indulgência** | Art. 320 |
+
+| Crime | Quem pratica | O que faz | Base |
+| --- | --- | --- | --- |
+| Advocacia administrativa | Funcionário (crime próprio) | **Patrocina** interesse privado perante a administração, valendo-se da qualidade de funcionário | Art. 321 |
+| Tráfico de influência | Qualquer pessoa (doutrina) | **Solicita, exige, cobra ou obtém** vantagem ou promessa de vantagem **a pretexto de influir** em ato de funcionário público | Art. 332 |
 
 > [!tip]- Lupa: favor, interesse próprio ou indulgência
-> **A ideia em uma frase:** nos três casos o servidor falha no dever sem ganhar vantagem; o motivo da falha é que separa os crimes.
+> **A ideia em uma frase:** nos três primeiros casos o servidor falha no dever sem ganhar vantagem; o motivo da falha separa os crimes.
 >
-> **O passo a passo:** (1) cedeu a pedido ou influência de alguém → corrupção passiva privilegiada (art. 317, § 2º); (2) agiu por conta própria, para satisfazer interesse ou sentimento pessoal → prevaricação (art. 319); (3) é chefe e deixou de punir o subordinado por tolerância, por perdoá-lo → condescendência (art. 320); se deixou de punir por medo ou interesse → prevaricação. Exemplo do PDF (p. 30): o chefe não pune Pedro porque Pedro conhece situações constrangedoras dele → prevaricação, não condescendência.
+> **O passo a passo:** (1) cedeu a pedido ou influência de alguém: corrupção passiva privilegiada (art. 317, § 2º). (2) Agiu por conta própria, para satisfazer interesse ou sentimento pessoal: prevaricação (art. 319). (3) É chefe e deixou de punir o subordinado por indulgência: condescendência criminosa (art. 320); se foi por medo ou interesse, prevaricação. (4) Em vez de falhar, passou a atuar em favor de um particular perante a administração, valendo-se do cargo: advocacia administrativa (art. 321).
 >
-> **O erro clássico:** trocar a privilegiada pela prevaricação. O PDF resume assim (p. 29): favor gratuito é corrupção passiva privilegiada; satisfação de interesse próprio é prevaricação.
+> *Exemplo ilustrativo (sem lastro):* o servidor que segura o processo de um conhecido porque o chefe de outro setor pediu o favor comete o art. 317, § 2º. O que segura o processo de um desafeto, para prejudicá-lo, comete prevaricação. O chefe que deixa de apurar a falta do subordinado por pena dele comete condescendência criminosa.
+>
+> **O erro clássico:** trocar a privilegiada pela prevaricação, trocar a condescendência pela prevaricação, ou nomear o art. 321 como tráfico de influência (o art. 332 pune quem trafica influência, e não o servidor que patrocina o interesse alheio perante a administração).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
+> **Diagnóstico:** duas alternativas da questão tocam este heading. A correta descreve a condescendência criminosa com os dois verbos do art. 320 (deixar de responsabilizar o subordinado e, sem competência, não levar o fato à autoridade). A errada descreve o art. 321, advocacia administrativa, mas lhe dá o nome de tráfico de influência. A questão testa o nome de cada crime, e não o conceito.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+
+> [!warning]- Pendência: ADPF 881 e jurisprudência da versão anterior
+> - **ADPF 881:** o texto do Planalto anota "Vide ADPF 881" no art. 319. O conteúdo da decisão não está no cofre; confirmar no site do STF antes de citar.
+> - **AgRg no REsp 1.853.897/PR (STJ):** a versão anterior registrava que o policial rodoviário federal responde pelo art. 318. O acórdão não está no cofre; confirmar no site do STJ antes de citar.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o lado do particular na facilitação do art. 318.
 > - [[P1 - Penal#Crimes funcionais (art. 3º da Lei 8.137 de 1990)]]: o art. 3º, III, é a advocacia administrativa perante a administração fazendária.
+> - [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]: a alternativa correta é o art. 320, e a E descreve o art. 321 como se fosse o art. 332.
+
+> [!quote]- Texto literal: Arts. 318 a 321 do CP (Planalto, compilado, inbox L3945, L3951, L3955, L3961, L3967)
+> Art. 318 - Facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334):
+>
+> Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
+>
+> Art. 319 - Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal:
+>
+> Pena - detenção, de três meses a um ano, e multa.
+>
+> Art. 319-A. Deixar o Diretor de Penitenciária e/ou agente público, de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo:
+>
+> Pena: detenção, de 3 (três) meses a 1 (um) ano.
+>
+> Art. 320 - Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente:
+>
+> Pena - detenção, de quinze dias a um mês, ou multa.
+>
+> Art. 321 - Patrocinar, direta ou indiretamente, interesse privado perante a administração pública, valendo-se da qualidade de funcionário:
+>
+> Pena - detenção, de um a três meses, ou multa.
+>
+> Parágrafo único - Se o interesse é ilegítimo:
+>
+> Pena - detenção, de três meses a um ano, além da multa.
+
+> [!quote]- Texto literal: Art. 332, caput, do CP, só para contraste com o art. 321 (Planalto, compilado, inbox L4071)
+> Art. 332 - Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função:
 
 ### Violência arbitrária, abandono, exercício ilegal e violação de sigilo (arts. 322 a 326 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 322 (violência arbitrária):** praticar violência no exercício da função ou a pretexto de exercê-la → detenção de 6 meses a 3 anos, além da pena correspondente à violência (cúmulo material obrigatório). Parte da doutrina entende o artigo revogado pela lei de abuso de autoridade; STJ e STF já reconheceram sua vigência (Estratégia · Funcionário, p. 33–35).
-- **Art. 323 (abandono de função):** só o ocupante de **cargo** público pratica; abandonar o cargo fora dos casos permitidos em lei → detenção de 15 dias a 1 mês, ou multa; § 1º, se resulta prejuízo público → detenção de 3 meses a 1 ano e multa; § 2º, em faixa de fronteira (150 km, art. 20, § 2º, da CF) → detenção de 1 a 3 anos e multa. ⚠️ A forma simples tem multa alternativa ("ou"); as qualificadas, cumulativa ("e") (p. 35–37). Greve não configura o crime; não admite tentativa (p. 36).
-- **Art. 324:** entrar no exercício da função antes de satisfeitas as exigências legais, ou continuar a exercê-la depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso → detenção de 15 dias a 1 mês, ou multa (p. 37).
-- **Art. 325 (violação de sigilo funcional):** revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar a revelação → detenção de 6 meses a 2 anos, ou multa, se o fato não constitui crime mais grave. Não há forma culposa (p. 37–38). § 1º, mesmas penas: I - permitir ou facilitar, com senha ou de outra forma, o acesso de não autorizados a sistemas da Administração; II - usar indevidamente o acesso restrito (crime comum). § 2º, se resulta dano → reclusão de 2 a 6 anos e multa (p. 39). Segredo de instituição financeira → art. 18 da Lei 7.492/86 (p. 38).
-- **Art. 326:** a violação do sigilo de proposta de concorrência foi revogada tacitamente pelo art. 337-J, incluído pela Lei 14.133/21, com pena de detenção de 2 a 3 anos e multa (p. 39–40).
+- **Art. 322 (violência arbitrária):** praticar violência **no exercício de função ou a pretexto de exercê-la**. A pena é de detenção de 6 meses a 3 anos, **além da pena correspondente à violência**: a lei manda somar as duas. A doutrina discute se o artigo ainda vigora diante da lei de abuso de autoridade (ver a pendência abaixo).
+- **Art. 323 (abandono de função):** abandonar **cargo público**, fora dos casos permitidos em lei. O tipo fala em cargo, e não em emprego ou função. O § 1º prevê pena maior se do fato resulta prejuízo público, e o § 2º, se o fato ocorre em lugar compreendido na faixa de fronteira. ⚠️ O caput tem pena de detenção de 15 dias a 1 mês, **ou** multa; os dois parágrafos trazem a multa em acumulação, com **e**. Pela doutrina, a greve não configura o crime, e o crime omissivo não admite tentativa (doutrina, sem lastro em lei).
+- **Art. 324 (exercício funcional ilegalmente antecipado ou prolongado):** entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, **depois de saber oficialmente** que foi exonerado, removido, substituído ou suspenso. A pena é de detenção de 15 dias a 1 mês, ou multa. A doutrina o distingue da usurpação do art. 328: aqui o agente tem ou teve vínculo com a função (doutrina, sem lastro em lei).
+- **Art. 325, caput (violação de sigilo funcional):** revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação. A pena de detenção de 6 meses a 2 anos, ou multa, vale **"se o fato não constitui crime mais grave"**: a subsidiariedade é expressa. O tipo é doloso, pois não prevê a forma culposa (art. 18, parágrafo único).
+- **Art. 325, § 1º:** incorre nas mesmas penas quem **I** permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública, ou **II** se utiliza, indevidamente, do acesso restrito. O § 1º diz "quem", sem exigir a qualidade de funcionário; a doutrina entende que o inciso II pode ser praticado por qualquer pessoa (doutrina, sem lastro em lei). **§ 2º:** se da ação ou omissão resulta dano à Administração Pública ou a outrem, a pena é de reclusão de 2 a 6 anos e multa.
+- **Arts. 326 e 337-J (sigilo de proposta):** o art. 326 pune quem devassa o sigilo de **proposta de concorrência pública** ou proporciona a terceiro o ensejo de devassá-lo (detenção de 3 meses a 1 ano e multa). O art. 337-J, incluído pela Lei 14.133/2021, pune a mesma conduta em relação a **proposta apresentada em processo licitatório** (detenção de 2 a 3 anos e multa). A versão anterior da nota afirmava que o art. 326 foi **revogado tacitamente** pelo 337-J. Isso é interpretação doutrinária (doutrina, sem lastro em lei): o texto do Planalto mantém o art. 326, sem anotação de revogação, e os dois artigos aparecem separados abaixo.
 
-> [!quote]- Texto literal: Arts. 322 a 326 do CP (Estratégia · Funcionário, p. 43–44)
-> Art. 322 - Praticar violência, no exercício de função ou a pretexto de exercê-la: Pena - detenção, de seis meses a três anos, além da pena correspondente à violência.
+| Artigo | Sujeito | Conduta | Elemento subjetivo | Pena |
+| --- | --- | --- | --- | --- |
+| 313-A | Funcionário **autorizado** | Inserir ou facilitar a inserção de dados falsos; alterar ou excluir indevidamente dados corretos | **Fim** de obter vantagem indevida ou causar dano | Reclusão de 2 a 12 anos e multa |
+| 313-B | O funcionário, **sem autorização** | Modificar ou alterar sistema de informações ou programa | Sem fim especial no tipo | Detenção de 3 meses a 2 anos e multa, com aumento de 1/3 até 1/2 se há dano |
+| 325, § 1º | "Quem" (sem exigir qualidade de funcionário) | Permitir ou facilitar o **acesso** de não autorizados; usar indevidamente o acesso restrito | Sem fim especial no tipo | As do caput do art. 325 (detenção de 6 meses a 2 anos, ou multa); com dano, § 2º: reclusão de 2 a 6 anos e multa |
+
+> [!tip]- Lupa: dados e sistemas, 313-A × 313-B × 325, § 1º
+> **A ideia em uma frase:** o 313-A trata do **dado** com um fim; o 313-B, do **sistema** sem autorização; o 325, § 1º, do **acesso** que se dá ou se usa.
 >
-> Art. 323 - Abandonar cargo público, fora dos casos permitidos em lei: Pena - detenção, de quinze dias a um mês, ou multa. § 1º - Se do fato resulta prejuízo público: Pena - detenção, de três meses a um ano, e multa. § 2º - Se o fato ocorre em lugar compreendido na faixa de fronteira: Pena - detenção, de um a três anos, e multa.
+> **O passo a passo:** (1) o funcionário, autorizado, inseriu dado falso ou alterou dado correto para obter vantagem ou causar dano? Art. 313-A. (2) Alterou o sistema ou o programa em si, sem autorização ou solicitação da autoridade competente? Art. 313-B. (3) Deu a senha a quem não podia acessar, ou usou indevidamente o acesso restrito? Art. 325, § 1º; se houve dano, § 2º.
 >
-> Art. 324 - Entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso: Pena - detenção, de quinze dias a um mês, ou multa.
+> *Exemplo ilustrativo (sem lastro):* o servidor com acesso ao cadastro que apaga um débito para favorecer um contribuinte comete o art. 313-A. O servidor que altera o programa de cálculo sem pedido da autoridade comete o art. 313-B. O servidor que empresta a sua senha a um colega sem acesso ao sistema comete o art. 325, § 1º, I.
 >
-> Art. 325 - Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação: Pena - detenção, de seis meses a dois anos, ou multa, se o fato não constitui crime mais grave. § 1º Nas mesmas penas deste artigo incorre quem: I – permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública; II – se utiliza, indevidamente, do acesso restrito. § 2º Se da ação ou omissão resulta dano à Administração Pública ou a outrem: Pena – reclusão, de 2 (dois) a 6 (seis) anos, e multa.
->
-> Art. 326 - Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo: Pena - Detenção, de três meses a um ano, e multa.
+> **O erro clássico:** exigir "funcionário autorizado" no 313-B, como fez a Q77 do IBAM, ou aplicar o 313-A quando o agente apenas cedeu o acesso, sem inserir nem alterar dado.
+
+> [!warning]- Pendência: leis e jurisprudência fora do cofre
+> - **Lei 13.869/2019 (abuso de autoridade):** a versão anterior registrava que parte da doutrina vê o art. 322 como revogado por ela, e que o STJ e o STF teriam reconhecido sua vigência. Não há o texto da lei nem das decisões no cofre; confirmar nos sites oficiais antes de citar.
+> - **CF, art. 20, § 2º (faixa de fronteira):** a versão anterior a citava, com a extensão de 150 km, para o § 2º do art. 323. O texto da CF não está no cofre.
+> - **Lei 7.492/1986, art. 18:** a versão anterior remetia a ela o sigilo de instituição financeira. Confirmar o texto antes de citar.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o sigilo fiscal do CTN é o dever cuja quebra pelo fiscal cai no art. 325.
+> - [[#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: os arts. 313-A e 313-B, comparados no quadro acima, e a alternativa C da Q77 do IBAM.
+> - [[#Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)]]: o art. 328 (usurpação), distinto do art. 324.
+
+> [!quote]- Texto literal: Arts. 322 a 325 do CP (Planalto, compilado, inbox L3977, L3983, L3997, L4003)
+> Art. 322 - Praticar violência, no exercício de função ou a pretexto de exercê-la:
+>
+> Pena - detenção, de seis meses a três anos, além da pena correspondente à violência.
+>
+> Art. 323 - Abandonar cargo público, fora dos casos permitidos em lei:
+>
+> Pena - detenção, de quinze dias a um mês, ou multa.
+>
+> § 1º - Se do fato resulta prejuízo público:
+>
+> Pena - detenção, de três meses a um ano, e multa.
+>
+> § 2º - Se o fato ocorre em lugar compreendido na faixa de fronteira:
+>
+> Pena - detenção, de um a três anos, e multa.
+>
+> Art. 324 - Entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso:
+>
+> Pena - detenção, de quinze dias a um mês, ou multa.
+>
+> Art. 325 - Revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação:
+>
+> Pena - detenção, de seis meses a dois anos, ou multa, se o fato não constitui crime mais grave.
+>
+> § 1º Nas mesmas penas deste artigo incorre quem:
+>
+> I – permite ou facilita, mediante atribuição, fornecimento e empréstimo de senha ou qualquer outra forma, o acesso de pessoas não autorizadas a sistemas de informações ou banco de dados da Administração Pública;
+>
+> II – se utiliza, indevidamente, do acesso restrito.
+>
+> § 2º Se da ação ou omissão resulta dano à Administração Pública ou a outrem:
+>
+> Pena – reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+
+> [!quote]- Texto literal: Art. 326 do CP (Planalto, compilado, inbox L4019), texto vigente sem anotação de revogação
+> Art. 326 - Devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo:
+>
+> Pena - Detenção, de três meses a um ano, e multa.
+
+> [!quote]- Texto literal: Art. 337-J do CP (Planalto, compilado, inbox L4240), incluído pela Lei 14.133/2021
+> Art. 337-J. Devassar o sigilo de proposta apresentada em processo licitatório ou proporcionar a terceiro o ensejo de devassá-lo:
+>
+> Pena - detenção, de 2 (dois) anos a 3 (três) anos, e multa.
 
 ### Crimes de particular: usurpação, resistência, desobediência e desacato (arts. 328 a 331 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 328 (usurpação de função pública):** usurpar o exercício de função pública → detenção de 3 meses a 2 anos e multa; parágrafo único, se aufere vantagem (de qualquer natureza) → reclusão de 2 a 5 anos e multa. Exige praticar ato da função; só se dizer funcionário é a contravenção do art. 45 da LCP. Diferente do art. 324, aqui não há vínculo com a função usurpada; o funcionário que exerce função alheia à sua também comete o art. 328 (Estratégia · Particular, p. 3–5).
-- **Art. 329 (resistência):** opor-se à execução de ato **legal**, mediante violência ou ameaça a funcionário competente ou a quem o auxilia → detenção de 2 meses a 2 anos. A decisão judicial injusta continua legal; a busca domiciliar às 23h não é (p. 5). A violência tem de ser contra pessoa (chutar a viatura não basta) e ⚠️ basta "ameaça", não "grave ameaça" (p. 6). A resistência passiva (jogar-se no chão) não é resistência e pode ser desobediência (p. 6). Quem resiste à prisão em flagrante feita por particular não comete o crime (p. 6). § 1º, se o ato não se executa → reclusão de 1 a 3 anos; § 2º, as penas se somam às da violência (p. 7).
-- **Art. 330 (desobediência):** desobedecer a ordem legal de funcionário público → detenção de 15 dias a 6 meses e multa. Formal; na forma omissiva não cabe tentativa (p. 8). Não há crime quando obedecer levaria à autoincriminação (o bafômetro) (p. 8). Se lei especial tipifica a desobediência, aplica-se ela (p. 8). Ordem de parada: no trânsito, não é crime (há a sanção do art. 195 do CTB); no policiamento ostensivo, é (Tema 1060 do STJ) (p. 9). Descumprir medida protetiva é o art. 24-A da Lei 11.340/06 (p. 9); exercer direito de que foi suspenso por decisão judicial é o art. 359 (p. 10).
-- **Art. 331 (desacato):** desacatar funcionário público no exercício da função ou em razão dela → detenção de 6 meses a 2 anos, ou multa. Predomina que o funcionário também pode cometê-lo (p. 10). Basta que seja em razão da função, mesmo fora do expediente; exige a presença do funcionário; contra aposentado não há (p. 10–11). O crime continua em vigor: STJ (HC 379.269/MS) e STF (ADPF 496) (p. 11–12). Ofensas no mesmo contexto da resistência são absorvidas por ela (p. 12–13); vários funcionários desacatados no mesmo contexto: prevalece crime único (p. 13–14).
+- **Art. 328 (usurpação de função pública):** usurpar o exercício de função pública (detenção de 3 meses a 2 anos e multa). O **parágrafo único** eleva a pena (reclusão de 2 a 5 anos e multa) **se do fato o agente aufere vantagem**. Pela doutrina, exige-se a prática de ato da função usurpada; o que o separa do art. 324 é o vínculo: no 324 o agente exerce função pública que lhe cabe, antes de cumprir as exigências ou depois de saber da exoneração; no 328, usurpa função que não lhe cabe (doutrina, sem lastro em lei).
+- **Art. 329 (resistência):** opor-se à execução de **ato legal**, mediante **violência ou ameaça** a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio (detenção de 2 meses a 2 anos). O **§ 1º** eleva a pena (reclusão de 1 a 3 anos) se o ato, em razão da resistência, não se executa. O **§ 2º** manda aplicar as penas "sem prejuízo das correspondentes à violência", isto é, soma-se a pena da violência. ⚠️ O tipo diz **"ameaça"**, não "grave ameaça".
+- **Art. 330 (desobediência):** desobedecer a **ordem legal** de funcionário público (detenção de 15 dias a 6 meses e multa). A doutrina o trata como crime formal, e a forma omissiva não admite tentativa (doutrina, sem lastro em lei).
+- **Art. 331 (desacato):** desacatar funcionário público **no exercício da função ou em razão dela** (detenção de 6 meses a 2 anos, ou multa). Pela doutrina, basta que a ofensa seja em razão da função, ainda que fora do expediente, e exige-se a presença do funcionário; a ofensa feita no mesmo contexto da resistência é absorvida por ela; contra vários funcionários no mesmo contexto prevalece o crime único (doutrina, sem lastro em lei).
 
-> [!quote]- Texto literal: Arts. 328 a 331 do CP (Estratégia · Particular, p. 54)
-> Art. 328 - Usurpar o exercício de função pública: Pena - detenção, de três meses a dois anos, e multa. Parágrafo único - Se do fato o agente aufere vantagem: Pena - reclusão, de dois a cinco anos, e multa.
->
-> Art. 329 - Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio: Pena - detenção, de dois meses a dois anos. § 1º - Se o ato, em razão da resistência, não se executa: Pena - reclusão, de um a três anos. § 2º - As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
->
-> Art. 330 - Desobedecer a ordem legal de funcionário público: Pena - detenção, de quinze dias a seis meses, e multa.
->
-> Art. 331 - Desacatar funcionário público no exercício da função ou em razão dela: Pena - detenção, de seis meses a dois anos, ou multa.
+| Crime | O que o agente faz | Contra quê | Pena | Base |
+| --- | --- | --- | --- | --- |
+| Usurpação de função pública | Usurpa o exercício | A função pública | Detenção de 3 meses a 2 anos e multa; com vantagem, reclusão de 2 a 5 anos e multa | Art. 328 |
+| Resistência | Opõe-se, com **violência ou ameaça** | À execução de ato legal por funcionário competente ou por quem o auxilia | Detenção de 2 meses a 2 anos; se o ato não se executa, reclusão de 1 a 3 anos; soma-se a pena da violência | Art. 329 |
+| Desobediência | Desobedece, sem violência nem ameaça (doutrina) | A ordem legal de funcionário público | Detenção de 15 dias a 6 meses e multa | Art. 330 |
+| Desacato | Ofende ou humilha (doutrina) | Funcionário no exercício da função ou em razão dela | Detenção de 6 meses a 2 anos, ou multa | Art. 331 |
 
 > [!tip]- Lupa: resistência, desobediência ou desacato
-> **A ideia em uma frase:** os três atingem a autoridade do funcionário; o meio que o particular usa é o que separa os crimes.
+> **A ideia em uma frase:** os três atingem a autoridade do funcionário; o meio que o particular usa e o alvo da conduta separam os crimes.
 >
-> **O passo a passo:** (1) opôs-se ao ato legal com violência contra a pessoa ou com ameaça → resistência; se o ato acabou não se cumprindo, a forma é qualificada; (2) só não obedeceu à ordem legal, sem violência nem ameaça → desobediência; (3) ofendeu ou humilhou o funcionário, na presença dele e por causa da função → desacato. Exemplo do PDF (p. 6): o comerciante se joga no chão para impedir a interdição → não há resistência; pode haver desobediência.
+> **O passo a passo:** (1) o agente se **opôs à execução** de ato legal usando violência ou ameaça contra o funcionário ou contra quem o auxilia? Resistência (art. 329); se o ato acabou não se executando, § 1º. (2) Só **não cumpriu** a ordem legal, sem violência nem ameaça? Desobediência (art. 330). (3) **Ofendeu ou humilhou** o funcionário, no exercício da função ou em razão dela? Desacato (art. 331).
 >
-> **O erro clássico:** exigir "grave ameaça" na resistência (o tipo diz só "ameaça") e tratar violência contra a coisa (chute na viatura) como meio da resistência.
+> *Exemplo ilustrativo (sem lastro):* quem empurra o agente que vai cumprir uma ordem de interdição, para impedi-lo, comete resistência. Quem apenas ignora a ordem de apresentar um documento comete desobediência. Quem insulta o agente durante a diligência, sem se opor à execução, comete desacato.
+>
+> **O erro clássico:** exigir "grave ameaça" na resistência (o tipo diz só "ameaça"), tratar a violência contra a coisa, como danificar a viatura, como meio do crime (a doutrina a exige contra a pessoa) e chamar de resistência a mera recusa passiva, que é desobediência (doutrina).
+
+> [!warning]- Pendência: jurisprudência e leis fora do cofre
+> - **Tema 1060 do STJ** (ordem de parada no policiamento ostensivo e no trânsito), **HC 379.269/MS (STJ) e ADPF 496 (STF)** (vigência do desacato): a versão anterior se apoiava neles; o texto dessas decisões não está no cofre.
+> - **Lei 11.340/2006, art. 24-A** (descumprimento de medida protetiva), **Lei 9.503/1997 (CTB), art. 195** (desobediência no trânsito) e **art. 45 da Lei das Contravenções Penais** (fingir-se funcionário): leis fora do cofre.
+> - **Autoincriminação:** a versão anterior registrava que não há desobediência quando obedecer levaria à autoincriminação (o exemplo do bafômetro). A base é decisão fora do cofre; confirmar antes de afirmar.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[2026-09-12 Penal]]: errou "Resistência (art. 329 do CP)" e uma questão mesclada dos crimes de particular (arts. 328 a 337-A).
+> - [[#Violência arbitrária, abandono, exercício ilegal e violação de sigilo (arts. 322 a 326 do CP)]]: o art. 324 (exercício funcional ilegalmente antecipado ou prolongado), distinto da usurpação do art. 328.
+
+> [!quote]- Texto literal: Arts. 328 a 331 do CP (Planalto, compilado, inbox L4037, L4047, L4059, L4065)
+> Art. 328 - Usurpar o exercício de função pública:
+>
+> Pena - detenção, de três meses a dois anos, e multa.
+>
+> Parágrafo único - Se do fato o agente aufere vantagem:
+>
+> Pena - reclusão, de dois a cinco anos, e multa.
+>
+> Art. 329 - Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio:
+>
+> Pena - detenção, de dois meses a dois anos.
+>
+> § 1º - Se o ato, em razão da resistência, não se executa:
+>
+> Pena - reclusão, de um a três anos.
+>
+> § 2º - As penas deste artigo são aplicáveis sem prejuízo das correspondentes à violência.
+>
+> Art. 330 - Desobedecer a ordem legal de funcionário público:
+>
+> Pena - detenção, de quinze dias a seis meses, e multa.
+>
+> Art. 331 - Desacatar funcionário público no exercício da função ou em razão dela:
+>
+> Pena - detenção, de seis meses a dois anos, ou multa.
+
+> [!quote]- Texto literal: Art. 359, caput, do CP, só para contraste com a desobediência do art. 330 (Planalto, compilado, inbox L4475)
+> Art. 359 - Exercer função, atividade, direito, autoridade ou múnus, de que foi suspenso ou privado por decisão judicial:
 
 ### Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter vantagem ou promessa de vantagem, a pretexto de influir em ato de funcionário público → reclusão de 2 a 5 anos e multa. O agente "vende fumaça"; quem paga é vítima, um corruptor putativo (Estratégia · Particular, p. 14–15). Exige dolo específico; "obter" é material, os demais verbos são formais; tipo misto alternativo (p. 15). Parágrafo único: mais metade se o agente alega ou insinua que a vantagem também vai para o funcionário (p. 15).
-- Se a influência é real e o agente de fato tenta corromper o servidor, quem tenta e quem pagou respondem por corrupção ativa (p. 16). Se o suposto alvo é juiz, jurado, MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha → exploração de prestígio (art. 357) (p. 16).
-- **Art. 333 (corrupção ativa):** <mark>oferecer ou prometer</mark> vantagem indevida a funcionário público para determiná-lo a praticar, omitir ou retardar ato de ofício → reclusão de 2 a 12 anos e multa. Formal, consuma com a oferta ou promessa, mesmo que recusada; exige dolo específico; admite tentativa (o e-mail com a oferta que não chega) (p. 16–17). Oferta a vários funcionários no mesmo contexto = crime único (AgRg no Ag no REsp 1.705.197/RJ) (p. 17). Parágrafo único: mais um terço se o funcionário retarda, omite ou infringe o dever (p. 17).
-- ⚠️ O art. 333 não tem o verbo "dar" (o art. 343 tem) (p. 18). Não se pune a corrupção subsequente, o "agrado" depois do ato já praticado (p. 18–19). Ativa e passiva não são necessariamente bilaterais (p. 19). O pedido de favor sem oferta de vantagem (o "jeitinho") não é corrupção ativa (p. 19).
-- Formas especiais: art. 337-B (prometer, oferecer ou **dar** vantagem a funcionário público estrangeiro em transação comercial internacional → reclusão de 1 a 8 anos e multa; mais um terço se ele retarda, omite ou infringe) e art. 343 (dar, oferecer ou prometer a testemunha, perito, contador, tradutor ou intérprete → reclusão de 3 a 4 anos e multa; mais de um sexto a um terço se o processo envolve entidade da administração) (p. 18).
-- A FCC já cobrou que, na corrupção ativa, a vantagem "pode ser oferecida" ao funcionário, sem precisar ser recebida (p. 90).
+- **Art. 332 (tráfico de influência):** solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, <mark style="background:#fff88f">a pretexto de influir</mark> em ato praticado por funcionário público no exercício da função. O parágrafo único aumenta a pena **da metade** se o agente alega ou insinua que a vantagem também se destina ao funcionário. Pela doutrina, o agente vende uma influência que não tem ou não pretende usar, e quem paga é vítima; é crime comum (qualquer pessoa pratica), tipo misto alternativo, com "obter" material e os demais verbos formais (doutrina, sem lastro em lei).
+- ⚠️ Se o alvo da suposta influência é juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha, o crime é o do **art. 357** (exploração de prestígio). Se a influência é real e o agente de fato corrompe o servidor, a doutrina vê corrupção ativa (doutrina, sem lastro em lei).
+- **Art. 333 (corrupção ativa):** <mark style="background:#fff88f">oferecer ou prometer</mark> vantagem indevida a funcionário público, **para determiná-lo** a praticar, omitir ou retardar ato de ofício. O parágrafo único aumenta a pena **de um terço** se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
+- ⚠️ O art. 333 **não traz o verbo "dar"**: só "oferecer ou prometer". Os arts. 337-B e 343 trazem "dar", como se vê no texto literal de cada um.
+- **Doutrina sobre o art. 333** (sem lastro em lei): é crime formal e consuma-se com a oferta ou a promessa, ainda que o funcionário recuse; admite tentativa na forma escrita; não se pune a corrupção **subsequente**, o "agrado" depois do ato já praticado; a ativa e a passiva não são necessariamente bilaterais; o pedido de favor sem oferta de vantagem não é corrupção ativa.
+- **Formas especiais:** o **art. 337-B** pune quem promete, oferece ou **dá** vantagem indevida a funcionário público estrangeiro em transação comercial internacional (reclusão de 1 a 8 anos e multa); o **art. 343** pune quem **dá**, oferece ou promete vantagem a testemunha, perito, contador, tradutor ou intérprete, para falsa afirmação, negativa ou silêncio sobre a verdade (reclusão de 3 a 4 anos e multa).
 
-> [!quote]- Texto literal: Arts. 332, 333, 337-B e 343 do CP (Estratégia · Particular, p. 18, 54–55)
-> Art. 332 - Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função: Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa. Parágrafo único - A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada ao funcionário.
+| Crime | Quem pratica | Verbo | Base |
+| --- | --- | --- | --- |
+| Concussão | Funcionário | Exigir | Art. 316 |
+| Corrupção passiva | Funcionário | Solicitar, receber ou aceitar promessa | Art. 317 |
+| Corrupção ativa | Qualquer pessoa | Oferecer ou prometer vantagem ao funcionário, para determiná-lo a agir | Art. 333 |
+| Tráfico de influência | Qualquer pessoa (doutrina) | Solicitar, exigir, cobrar ou obter vantagem **a pretexto de influir** em ato de funcionário | Art. 332 |
+
+> [!tip]- Lupa: quem pede, quem oferece, quem vende influência
+> **A ideia em uma frase:** os quatro crimes diferem por quem age e por quem recebe a vantagem: o funcionário que pede ou recebe, o particular que oferece, ou o terceiro que cobra por uma influência.
 >
-> Art. 333 - Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício: Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa. Parágrafo único - A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
+> **O passo a passo:** (1) quem age é o **funcionário**? Se exigiu, concussão (art. 316); se solicitou, recebeu ou aceitou promessa, corrupção passiva (art. 317). (2) Quem age é o **particular** e oferece ou promete vantagem ao funcionário para determiná-lo a agir? Corrupção ativa (art. 333). (3) O particular **cobra ou recebe** vantagem de outra pessoa dizendo que vai influir no funcionário? Tráfico de influência (art. 332); se o alvo é juiz, perito ou testemunha, art. 357. (4) O servidor que, em vez disso, atua perante a administração em favor de interesse privado comete advocacia administrativa (art. 321).
 >
-> Art. 337-B. Prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a funcionário público estrangeiro, ou a terceira pessoa, para determiná-lo a praticar, omitir ou retardar ato de ofício relacionado à transação comercial internacional: Pena - reclusão, de 1 (um) a 8 (oito) anos, e multa. Parágrafo único. A pena é aumentada de 1/3 (um terço), se, em razão da vantagem ou promessa, o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional.
+> *Exemplo ilustrativo (sem lastro):* o particular que oferece dinheiro ao fiscal para que deixe de lavrar o auto comete o art. 333, e o fiscal que aceita comete o art. 317. Quem recebe dinheiro de um empresário dizendo que "conhece alguém no órgão" e que resolverá o processo, sem pagar a ninguém, comete o art. 332.
 >
-> Art. 343. Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação: Pena - reclusão, de três a quatro anos, e multa. Parágrafo único. As penas aumentam-se de um sexto a um terço, se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que for parte entidade da administração pública direta ou indireta.
+> **O erro clássico:** marcar concussão quando não houve exigência, trocar o par corrupção passiva e ativa, ou descrever a advocacia administrativa com o nome de tráfico de influência.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE) · Q55 (gab. A · preliminar)
+> **Diagnóstico:** o enunciado traz um funcionário que recebe vantagem em razão da função e uma particular que a oferece para induzi-lo a omitir ato de ofício. Para este heading, a questão testa a corrupção **ativa** do particular, que oferece, em par com a corrupção passiva de quem recebe.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q55]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
+> **Diagnóstico:** a alternativa E descreve o servidor que patrocina interesse privado perante a administração, valendo-se da qualidade de funcionário, mas lhe dá o nome de tráfico de influência. Essa conduta é do art. 321, advocacia administrativa; o tráfico de influência (art. 332) é de quem cobra vantagem a pretexto de influir em ato de funcionário. A questão testa a troca de nome entre os dois crimes.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]
+
+> [!warning]- Pendência: jurisprudência da versão anterior
+> A versão anterior registrava, sem texto no cofre, o AgRg no Ag no REsp 1.705.197/RJ (STJ): a oferta de vantagem a vários funcionários no mesmo contexto seria crime único. Confirmar no site do STJ antes de citar; aqui só fica como pista.
 
 > [!info]- Ponte
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q55]]: a FCC separou quem oferece (corrupção ativa) de quem recebe (corrupção passiva).
 > - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: o outro lado do art. 333.
+> - [[#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o quadro art. 321 × art. 332, e a alternativa E da Q77 ([[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q77]]).
+
+> [!quote]- Texto literal: Arts. 332 e 333 do CP (Planalto, compilado, inbox L4071 e L4079)
+> Art. 332 - Solicitar, exigir, cobrar ou obter, para si ou para outrem, vantagem ou promessa de vantagem, a pretexto de influir em ato praticado por funcionário público no exercício da função:
+>
+> Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> Parágrafo único - A pena é aumentada da metade, se o agente alega ou insinua que a vantagem é também destinada ao funcionário.
+>
+> Art. 333 - Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício:
+>
+> Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+>
+> Parágrafo único - A pena é aumentada de um terço, se, em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional.
+
+> [!quote]- Texto literal: Arts. 337-B e 343 do CP (Planalto, compilado, inbox L4182 e L4351)
+> Art. 337-B. Prometer, oferecer ou dar, direta ou indiretamente, vantagem indevida a funcionário público estrangeiro, ou a terceira pessoa, para determiná-lo a praticar, omitir ou retardar ato de ofício relacionado à transação comercial internacional:
+>
+> Pena – reclusão, de 1 (um) a 8 (oito) anos, e multa.
+>
+> Parágrafo único. A pena é aumentada de 1/3 (um terço), se, em razão da vantagem ou promessa, o funcionário público estrangeiro retarda ou omite o ato de ofício, ou o pratica infringindo dever funcional.
+>
+> Art. 343. Dar, oferecer ou prometer dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação:
+>
+> Pena - reclusão, de três a quatro anos, e multa.
+>
+> Parágrafo único. As penas aumentam-se de um sexto a um terço, se o crime é cometido com o fim de obter prova destinada a produzir efeito em processo penal ou em processo civil em que for parte entidade da administração pública direta ou indireta.
+
+> [!quote]- Texto literal: Art. 357, caput, do CP, só para contraste (Planalto, compilado, inbox L4461)
+> Art. 357 - Solicitar ou receber dinheiro ou qualquer outra utilidade, a pretexto de influir em juiz, jurado, órgão do Ministério Público, funcionário de justiça, perito, tradutor, intérprete ou testemunha:
 
 ### Descaminho e contrabando (arts. 334 e 334-A do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 334 (descaminho):** iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, saída ou consumo de mercadoria → reclusão de 1 a 4 anos (redação da Lei 13.008/14). Até 2014 contrabando e descaminho estavam juntos no art. 334; o contrabando foi para o art. 334-A, numa continuidade típico-normativa, não em *abolitio criminis* (Estratégia · Particular, p. 19–20). "Iludir" indica fraude contra o Fisco; crime comum, doloso, sem dolo específico (p. 20). Consuma com a liberação na alfândega ou a transposição da zona fiscal (AgRg no AREsp 2.197.959/SP) (p. 21–22).
-- ⚠️ <mark>O descaminho é crime formal: não se aplica a SV 24, a constituição definitiva do crédito é desnecessária e o pagamento ou parcelamento do tributo não extingue a punibilidade</mark> (AgRg no RHC 141.542/SP; REsp 1.964.529/CE; AgRg no AREsp 1.259.739/SP; Jurisprudência em Teses, ed. 81, teses 6 e 8) (p. 22–23, 29).
-- § 1º, mesma pena: I - navegação de cabotagem fora dos casos legais; II - fato assimilado em lei especial (a saída de mercadoria da Zona Franca de Manaus sem tributo, DL 288/67); III - no exercício de atividade comercial ou industrial, vender, expor, manter em depósito ou usar mercadoria estrangeira que o próprio agente introduziu clandestinamente ou importou fraudulentamente, ou que sabe ser produto disso por parte de outrem; IV - no exercício de atividade comercial ou industrial, adquirir, receber ou ocultar mercadoria estrangeira sem documentação legal ou com documentos que sabe falsos (p. 23–25). Os incisos III e IV são crimes próprios de quem exerce o comércio com habitualidade (não é crime habitual) (p. 25); § 2º: comércio irregular ou clandestino, inclusive em residências, conta como comercial (p. 25). Expor, manter em depósito e ocultar são permanentes (p. 25).
-- § 3º: pena em dobro se praticado em transporte aéreo, marítimo ou fluvial; para o STJ vale para voo regular ou clandestino (AgRg no REsp 1.810.491/SP) (p. 26).
-- **Insignificância no descaminho:** cabe até R$ 20.000,00 de tributo federal (Tema 157 do STJ) (p. 26–27, 29). ⚠️ <mark>Para tributo estadual, só se houver lei local no mesmo sentido</mark> (HC 480.916/SP; RHC 106.210/CE, Lei 16.381/2017 do Ceará) (p. 27; Jurisprudência em Teses, ed. 219, tese 6, p. 30). A reiteração afasta a insignificância, salvo se a medida for socialmente recomendável; a contumácia se prova com procedimentos penais e fiscais ainda pendentes, sem o período depurador do art. 64, I (Tema 1218) (p. 27–28, 30).
-- Tema 933: o falso que se exaure no descaminho é absorvido por ele (p. 29, 31). Súm. 151 do STJ: a competência é do juízo federal do lugar da apreensão dos bens, por prevenção (p. 29).
-- **Art. 334-A (contrabando):** importar ou exportar mercadoria proibida → reclusão de 2 a 5 anos. A pena subiu em relação ao antigo art. 334 (1 a 4): acabou a suspensão condicional do processo, passou a caber preventiva e a prescrição foi de 8 para 12 anos (p. 31–32). É residual: droga é tráfico (Lei 11.343) (p. 32). Formal, consuma ao passar a barreira alfandegária; admite tentativa (AgRg no AREsp 1.910.887/RS) (p. 32–33).
-- § 1º do art. 334-A, mesma pena: I - fato assimilado a contrabando (a saída da ZFM sem autorização, art. 39 do DL 288/67); II - importar ou exportar clandestinamente mercadoria que depende de registro, análise ou autorização; III - reinserir mercadoria brasileira destinada à exportação; IV e V - condutas comerciais com mercadoria proibida (p. 34–35). § 3º: em dobro no transporte aéreo, marítimo ou fluvial (p. 36).
-- **Insignificância no contrabando:** em regra não cabe (arma de pressão nunca) (p. 34, 38); cabe para cigarros até 1.000 maços, salvo reiteração (Tema 1143, com modulação para processos em curso) (p. 38) e para pequena quantidade de medicamento para uso próprio (p. 34, 37). A constituição definitiva do crédito é desnecessária (ed. 81, tese 6) (p. 34).
+- **Art. 334 (descaminho):** <mark style="background:#fff88f">**iludir**, no todo ou em parte, o pagamento de **direito ou imposto** devido pela entrada, pela saída ou pelo consumo de mercadoria</mark> → reclusão de 1 a 4 anos (redação da Lei 13.008/2014, anotada no Planalto). A mercadoria em si é lícita: o tipo pune a fraude contra o pagamento do tributo. O art. 18, parágrafo único, só pune a título de culpa o que a lei prevê, e o tipo não prevê forma culposa.
+- **Art. 334-A (contrabando):** **importar ou exportar mercadoria proibida** → reclusão de 2 a 5 anos. Aqui o problema é a própria mercadoria, não o imposto. O Planalto anota o art. 334-A como incluído pela Lei 13.008/2014, a mesma lei que deu a redação atual ao art. 334.
+- Caso de continuidade típico-normativa (doutrina, sem lastro em lei): os dois tipos nasceram da divisão de um mesmo tema. A doutrina entende que a conduta migrou de artigo e continua crime, o que afasta a *abolitio criminis*. A redação antiga do art. 334 não está no cofre, então a leitura vem da doutrina e a data da mudança vem do Planalto.
+- Classificação (doutrina, sem lastro em lei): crime comum e doloso. O verbo "iludir" aponta para fraude contra o Fisco, sem fim específico no tipo. Os acórdãos que a nota antiga citava para consumação e tentativa estão na pendência abaixo.
+- ⚠️ É o descaminho o ponto onde o pagamento não extingue: segundo a orientação que a nota registrava (acórdãos em pendência), pagar ou parcelar o tributo não extingue a punibilidade, ao contrário dos crimes tributários materiais. A comparação completa está na ponte para a extinção da punibilidade.
 
-> [!quote]- Texto literal: Arts. 334 e 334-A do CP; Tema 157 do STJ (Estratégia · Particular, p. 29, 55–56)
-> Art. 334. Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria. Pena - reclusão, de 1 (um) a 4 (quatro) anos.
-> § 1º Incorre na mesma pena quem: I - pratica navegação de cabotagem, fora dos casos permitidos em lei; II - pratica fato assimilado, em lei especial, a descaminho; III - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira que introduziu clandestinamente no País ou importou fraudulentamente ou que sabe ser produto de introdução clandestina no território nacional ou de importação fraudulenta por parte de outrem; IV - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira, desacompanhada de documentação legal ou acompanhada de documentos que sabe serem falsos.
-> § 2º Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
-> § 3º A pena aplica-se em dobro se o crime de descaminho é praticado em transporte aéreo, marítimo ou fluvial.
->
-> Art. 334-A. Importar ou exportar mercadoria proibida: Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
-> § 1º Incorre na mesma pena quem: I - pratica fato assimilado, em lei especial, a contrabando; II - importa ou exporta clandestinamente mercadoria que dependa de registro, análise ou autorização de órgão público competente; III - reinsere no território nacional mercadoria brasileira destinada à exportação; IV - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira; V - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira.
-> § 2º - Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
-> § 3º A pena aplica-se em dobro se o crime de contrabando é praticado em transporte aéreo, marítimo ou fluvial.
->
-> Tema Repetitivo 157 do STJ: Incide o princípio da insignificância aos crimes tributários federais e de descaminho quando o débito tributário verificado não ultrapassar o limite de R$ 20.000,00 (vinte mil reais), a teor do disposto no art. 20 da Lei n. 10.522/2002, com as atualizações efetivadas pelas Portarias 75 e 130, ambas do Ministério da Fazenda.
+| Ponto | Art. 334 (descaminho) | Art. 334-A (contrabando) |
+| --- | --- | --- |
+| Núcleo | **Iludir** o pagamento de direito ou imposto | **Importar ou exportar** mercadoria proibida |
+| Pena | Reclusão, de 1 a 4 anos | Reclusão, de 2 a 5 anos |
+| Prescrição em abstrato (art. 109) | 8 anos (inciso IV: máximo acima de 2 e até 4 anos) | 12 anos (inciso III: máximo acima de 4 e até 8 anos) |
+| § 1º, mesma pena | I cabotagem fora dos casos legais; II fato assimilado a descaminho em lei especial; III vender, expor à venda, manter em depósito ou usar mercadoria estrangeira introduzida clandestinamente ou importada fraudulentamente; IV adquirir, receber ou ocultar mercadoria estrangeira sem documentação legal ou com documentos que sabe falsos (III e IV, no exercício de atividade comercial ou industrial) | I fato assimilado a contrabando em lei especial; II importar ou exportar clandestinamente mercadoria que dependa de registro, análise ou autorização; III reinserir no território nacional mercadoria brasileira destinada à exportação; IV vender, expor à venda, manter em depósito ou usar mercadoria proibida; V adquirir, receber ou ocultar mercadoria proibida (IV e V, no exercício de atividade comercial ou industrial) |
+| § 2º | Comércio irregular ou clandestino de mercadorias estrangeiras, inclusive em residências, equipara-se a atividade comercial | Mesma redação |
+| § 3º | Pena **em dobro** se praticado em transporte aéreo, marítimo ou fluvial | Mesma regra |
+
+- <mark style="background:#fff88f">Nos incisos III e IV do art. 334 e IV e V do art. 334-A, o agente age "no exercício de atividade comercial ou industrial"</mark>: o § 2º amplia o conceito para o comércio irregular ou clandestino, inclusive em residências. Que esses incisos sejam crimes próprios de quem comercia é leitura da doutrina (doutrina, sem lastro em lei).
+- ⚠️ A prescrição de 8 e 12 anos acima é conta feita aqui a partir do art. 109 e do máximo de cada pena. Isso não decide sozinho a prescrição de um caso concreto (idade, reincidência e causas de interrupção ficam de fora).
 
 > [!tip]- Lupa: descaminho, contrabando e facilitação
-> **A ideia em uma frase:** no descaminho a mercadoria é lícita e o problema é o imposto; no contrabando é a própria mercadoria que não podia entrar ou sair.
+> **A ideia em uma frase:** no descaminho a mercadoria é lícita e a fraude é contra o imposto; no contrabando é a própria mercadoria que não podia entrar ou sair.
 >
-> **O passo a passo:** (1) a mercadoria podia entrar? Sim, mas sem pagar o imposto → art. 334. Não podia, ou dependia de autorização que não houve → art. 334-A; (2) o servidor que tinha o dever de barrar e facilitou → art. 318, e o viajante responde pelo 334 ou 334-A; (3) insignificância: no descaminho, olhe o valor do tributo (R$ 20 mil federal; estadual só com lei local) e a reiteração; no contrabando, em regra não cabe, salvo cigarros até 1.000 maços e medicamento para uso próprio; (4) pagou depois? No descaminho isso não extingue nada. Exemplo do PDF (p. 20): José traz celulares e relógios acima da cota e os esconde em fundo falso da mala para não pagar o imposto de importação → descaminho.
+> **O passo a passo:** (1) a mercadoria podia entrar ou sair, mas o imposto foi iludido? → art. 334. (2) A mercadoria era proibida, ou dependia de registro, análise ou autorização que não houve? → art. 334-A. (3) O servidor que tinha o dever funcional de prevenir ou reprimir facilitou? → art. 318 para ele, e o particular responde pelo 334 ou 334-A. (4) Conte a prescrição pelo máximo da pena: 8 anos no 334 e 12 no 334-A. (5) Antes de aplicar insignificância ou extinção pelo pagamento, veja o callout de pendência: os valores e as teses estão fora do cofre.
 >
-> **O erro clássico:** aplicar ao descaminho a lógica da Lei 8.137 (SV 24 e extinção pelo pagamento). O STJ diz o contrário porque o descaminho é formal.
+> *Exemplo ilustrativo (sem lastro):* um viajante desembarca com vários aparelhos eletrônicos acima da cota e os esconde na bagagem para não pagar o imposto de importação → descaminho. Se a carga fosse de um produto cuja entrada a lei proíbe, o enquadramento seria o art. 334-A.
+>
+> **O erro clássico:** aplicar ao descaminho a lógica dos crimes tributários materiais (lançamento definitivo antes da ação penal e extinção pelo pagamento). A nota registra que a orientação do STJ é a contrária, com acórdãos ainda em pendência.
+
+> [!warning]- Pendência: jurisprudência, súmulas e leis fora do cofre
+> - **Insignificância no descaminho:** a versão anterior registrava o Tema 157 do STJ com limite de R$ 20.000,00 para tributo federal (referindo o art. 20 da Lei 10.522/2002 e portarias do Ministério da Fazenda), o Tema 1218 (reiteração e contumácia) e a exigência de lei local para tributo estadual (HC 480.916/SP; RHC 106.210/CE; Lei 16.381/2017 do Ceará; Jurisprudência em Teses, ed. 219). Nenhum texto está no cofre.
+> - **Insignificância no contrabando:** a versão anterior registrava o Tema 1143 (cigarros, até 1.000 maços), a regra geral de não cabimento e casos de medicamento e arma de pressão. Sem texto no cofre.
+> - **Crime formal, SV 24 e pagamento:** a versão anterior registrava que o descaminho é formal, que a SV 24 não se aplica e que o pagamento não extingue a punibilidade (AgRg no RHC 141.542/SP; REsp 1.964.529/CE; AgRg no AREsp 1.259.739/SP; Jurisprudência em Teses, ed. 81, teses 6 e 8).
+> - **Consumação e tentativa:** AgRg no AREsp 2.197.959/SP (descaminho) e AgRg no AREsp 1.910.887/RS (contrabando). Sem texto no cofre.
+> - **Transporte (§ 3º):** AgRg no REsp 1.810.491/SP (voo regular ou clandestino). Sem texto no cofre.
+> - **Absorção do falso e competência:** Tema 933 do STJ e Súmula 151 do STJ. Sem texto no cofre.
+> - **Pena e processo:** a versão anterior dizia que o aumento de pena do contrabando afastou a suspensão condicional do processo e passou a permitir a prisão preventiva. Isso depende da Lei 9.099/1995 (art. 89) e do CPP, que não estão no cofre.
+> - **Leis especiais:** DL 288/1967 (Zona Franca de Manaus, arts. 39 e correlatos, que alimentam os §§ 1º, II, dos dois artigos) e Lei 11.343/2006 (a versão anterior dizia que droga é tráfico, não contrabando). Sem texto no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o art. 318, a exceção pluralista do funcionário.
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o contraste com os crimes tributários materiais, em que o pagamento extingue.
 > - [[P2 - Direito Tributário#Da Exclusão (Res. CGSN 140, arts. 81 a 84)]]: comercializar mercadoria objeto de contrabando ou descaminho é hipótese de exclusão do Simples Nacional.
 
+> [!quote]- Texto literal: Arts. 334 e 334-A do CP (Planalto, compilado, inbox L4087, L4107)
+> Art. 334. Iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada, pela saída ou pelo consumo de mercadoria
+>
+> Pena - reclusão, de 1 (um) a 4 (quatro) anos.
+>
+> § 1º Incorre na mesma pena quem:
+>
+> I - pratica navegação de cabotagem, fora dos casos permitidos em lei;
+>
+> II - pratica fato assimilado, em lei especial, a descaminho;
+>
+> III - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira que introduziu clandestinamente no País ou importou fraudulentamente ou que sabe ser produto de introdução clandestina no território nacional ou de importação fraudulenta por parte de outrem;
+>
+> IV - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria de procedência estrangeira, desacompanhada de documentação legal ou acompanhada de documentos que sabe serem falsos.
+>
+> § 2º Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
+>
+> § 3º A pena aplica-se em dobro se o crime de descaminho é praticado em transporte aéreo, marítimo ou fluvial.
+>
+> Art. 334-A. Importar ou exportar mercadoria proibida:
+>
+> Pena - reclusão, de 2 (dois) a 5 ( cinco) anos.
+>
+> § 1º Incorre na mesma pena quem:
+>
+> I - pratica fato assimilado, em lei especial, a contrabando;
+>
+> II - importa ou exporta clandestinamente mercadoria que dependa de registro, análise ou autorização de órgão público competente;
+>
+> III - reinsere no território nacional mercadoria brasileira destinada à exportação;
+>
+> IV - vende, expõe à venda, mantém em depósito ou, de qualquer forma, utiliza em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira;
+>
+> V - adquire, recebe ou oculta, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, mercadoria proibida pela lei brasileira.
+>
+> § 2º - Equipara-se às atividades comerciais, para os efeitos deste artigo, qualquer forma de comércio irregular ou clandestino de mercadorias estrangeiras, inclusive o exercido em residências.
+>
+> § 3º A pena aplica-se em dobro se o crime de contrabando é praticado em transporte aéreo, marítimo ou fluvial.
+
+> [!quote]- Texto literal: Art. 109, caput, III e IV, do CP, para a prescrição (Planalto, compilado, inbox L1011)
+> Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1º do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:
+>
+> III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;
+>
+> IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro;
+
+> [!quote]- Texto literal: Art. 18, parágrafo único, do CP (Planalto, compilado, inbox L191)
+> Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
+
 ### Concorrência, edital, selo e documento (arts. 335 a 337 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 335:** impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública; afastar ou procurar afastar concorrente ou licitante por violência, grave ameaça, fraude ou oferta de vantagem → detenção de 6 meses a 2 anos, ou multa, além da pena da violência; parágrafo único: quem se abstém de concorrer em razão da vantagem (Estratégia · Particular, p. 39, 41). Foi revogado tacitamente em parte pelos arts. 337-I (perturbação de processo licitatório) e 337-K (afastamento de licitante), incluídos pela Lei 14.133/21; resta a hasta pública, e há quem veja revogação integral (p. 39–40). Na arrematação judicial, o crime é o do art. 358 (p. 42).
-- **Art. 336:** rasgar, inutilizar ou conspurcar edital afixado por ordem de funcionário; violar ou inutilizar selo ou sinal empregado por ordem legal para identificar ou cerrar objeto (o lacre da interdição) → detenção de 1 mês a 1 ano, ou multa. Selo aplicado ilegalmente não gera o crime (p. 42–43).
-- **Art. 337:** subtrair ou inutilizar livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público → reclusão de 2 a 5 anos, se o fato não constitui crime mais grave. Crime comum, sem forma culposa (o café derramado sobre os papéis do oficial de justiça não é crime) (p. 43). O advogado que inutiliza ou não devolve autos responde pelo art. 356 (p. 44).
+- **Art. 335:** <mark style="background:#fff88f">**impedir, perturbar ou fraudar** concorrência pública ou venda em hasta pública</mark>, promovida pela administração federal, estadual ou municipal ou por entidade paraestatal; ou **afastar ou procurar afastar** concorrente ou licitante por violência, grave ameaça, fraude ou oferecimento de vantagem → detenção de 6 meses a 2 anos, ou multa, além da pena da violência. O parágrafo único alcança quem **se abstém** de concorrer ou licitar em razão da vantagem oferecida.
+- **Art. 337-I e art. 337-K:** o Planalto traz, no mesmo capítulo, tipos de licitação com verbos parecidos. O art. 337-I pune quem impede, perturba ou fraudar a realização de qualquer ato de processo licitatório (detenção de 6 meses a 3 anos, e multa). O art. 337-K pune quem afasta ou tenta afastar licitante com violência, grave ameaça, fraude ou vantagem de qualquer tipo (reclusão de 3 a 5 anos, e multa, além da pena da violência), com a mesma regra para quem se abstém ou desiste de licitar. O Planalto não anota revogação do art. 335.
+- Revogação do art. 335 (doutrina, sem lastro em lei): há leitura de que os arts. 337-I e 337-K absorveram o art. 335 em parte, restando a hasta pública, e há quem veja revogação integral. O texto do cofre não decide a controvérsia; use as duas leituras como hipótese de prova, não como regra.
+- **Art. 336:** <mark style="background:#fff88f">rasgar, inutilizar ou conspurcar edital afixado por ordem de funcionário público</mark>, ou **violar ou inutilizar selo ou sinal** empregado, por determinação legal ou por ordem de funcionário, para identificar ou cerrar qualquer objeto → detenção de 1 mês a 1 ano, ou multa. Que o selo aplicado ilegalmente não configura o crime é leitura da doutrina (doutrina, sem lastro em lei).
+- **Art. 337:** <mark style="background:#fff88f">**subtrair ou inutilizar**, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público</mark> → reclusão de 2 a 5 anos, **se o fato não constitui crime mais grave** (cláusula de subsidiariedade expressa no tipo). Não há forma culposa: o art. 18, parágrafo único, só pune o que a lei prevê.
+- **Contrastes:** quem inutiliza autos ou documento de valor probatório que recebeu como advogado ou procurador, ou deixa de restituí-los, responde pelo art. 356. A arrematação judicial é tratada pelo art. 358, não pelo art. 335.
 
-> [!quote]- Texto literal: Arts. 335 a 337, 337-I e 337-K do CP (Estratégia · Particular, p. 40, 56–57)
-> Art. 335 - Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública, promovida pela administração federal, estadual ou municipal, ou por entidade paraestatal; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: Pena - detenção, de seis meses a dois anos, ou multa, além da pena correspondente à violência. Parágrafo único - Incorre na mesma pena quem se abstém de concorrer ou licitar, em razão da vantagem oferecida.
+| Ponto | Art. 335 | Art. 337-I | Art. 337-K | Art. 358 |
+| --- | --- | --- | --- | --- |
+| Objeto | Concorrência pública ou venda em hasta pública | Ato de processo licitatório | Licitante | Arrematação judicial |
+| Verbos | Impedir, perturbar, fraudar; afastar ou procurar afastar concorrente ou licitante | Impedir, perturbar, fraudar a realização de ato | Afastar ou tentar afastar licitante | Impedir, perturbar, fraudar; afastar ou procurar afastar concorrente ou licitante |
+| Pena | Detenção, de 6 meses a 2 anos, ou multa, além da violência | Detenção, de 6 meses a 3 anos, e multa | Reclusão, de 3 a 5 anos, e multa, além da violência | Detenção, de 2 meses a 1 ano, ou multa, além da violência |
+| Quem se abstém | Mesma pena (parágrafo único) | Sem regra | Mesma pena (parágrafo único) | Sem regra |
+
+> [!tip]- Lupa: concorrência e licitação
+> **A ideia em uma frase:** o art. 335 nasceu para a concorrência e a hasta pública; os arts. 337-I e 337-K cobrem o processo licitatório, e o art. 358 cobre a arrematação judicial.
 >
-> Art. 336 - Rasgar ou, de qualquer forma, inutilizar ou conspurcar edital afixado por ordem de funcionário público; violar ou inutilizar selo ou sinal empregado, por determinação legal ou por ordem de funcionário público, para identificar ou cerrar qualquer objeto: Pena - detenção, de um mês a um ano, ou multa.
+> **O passo a passo:** (1) qual é o ambiente? Hasta pública, licitação ou arrematação em processo judicial. (2) Qual é a conduta? Atrapalhar o ato (impedir, perturbar, fraudar) ou afastar o licitante. (3) Houve violência ou grave ameaça? A pena da violência soma-se nos arts. 335, 337-K e 358. (4) Compare as penas: a do 337-K é reclusão de 3 a 5 anos, bem acima da do art. 335.
 >
-> Art. 337 - Subtrair, ou inutilizar, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público: Pena - reclusão, de dois a cinco anos, se o fato não constitui crime mais grave.
+> *Exemplo ilustrativo (sem lastro):* alguém oferece dinheiro a um concorrente para que ele não apresente proposta numa licitação → o afastamento de licitante por vantagem aponta para o art. 337-K, e a abstenção do concorrente é alcançada pelo parágrafo único.
 >
-> Art. 337-I. Impedir, perturbar ou fraudar a realização de qualquer ato de processo licitatório: Pena - detenção, de 6 (seis) meses a 3 (três) anos, e multa.
->
-> Art. 337-K. Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo: Pena - reclusão, de 3 (três) anos a 5 (cinco) anos, e multa, além da pena correspondente à violência. Parágrafo único. Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida.
+> **O erro clássico:** tratar o art. 335 e o art. 337-K como o mesmo tipo. As penas são diferentes e a doutrina discute até onde o art. 335 sobrevive; leia o ambiente descrito na questão antes de escolher o artigo.
+
+> [!warning]- Pendência: leis fora do cofre
+> - **Lei 14.133/2021 (licitações):** a versão anterior dizia que os arts. 337-I e 337-K foram incluídos no CP por essa lei. O texto da lei não está no cofre; só os dois artigos do CP estão. Confirmar no site do Planalto antes de citar.
+> - **Revogação parcial ou integral do art. 335:** vem da doutrina; o Planalto não anota revogação.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: o art. 314 é a versão do funcionário que tem a guarda do documento.
+
+> [!quote]- Texto literal: Arts. 335 a 337 do CP (Planalto, compilado, inbox L4129, L4137, L4143)
+> Art. 335 - Impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública, promovida pela administração federal, estadual ou municipal, ou por entidade paraestatal; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem:
+>
+> Pena - detenção, de seis meses a dois anos, ou multa, além da pena correspondente à violência.
+>
+> Parágrafo único - Incorre na mesma pena quem se abstém de concorrer ou licitar, em razão da vantagem oferecida.
+>
+> Art. 336 - Rasgar ou, de qualquer forma, inutilizar ou conspurcar edital afixado por ordem de funcionário público; violar ou inutilizar selo ou sinal empregado, por determinação legal ou por ordem de funcionário público, para identificar ou cerrar qualquer objeto:
+>
+> Pena - detenção, de um mês a um ano, ou multa.
+>
+> Art. 337 - Subtrair, ou inutilizar, total ou parcialmente, livro oficial, processo ou documento confiado à custódia de funcionário, em razão de ofício, ou de particular em serviço público:
+>
+> Pena - reclusão, de dois a cinco anos, se o fato não constitui crime mais grave.
+
+> [!quote]- Texto literal: Arts. 337-I e 337-K do CP (Planalto, compilado, inbox L4234, L4246)
+> Art. 337-I. Impedir, perturbar ou fraudar a realização de qualquer ato de processo licitatório:
+>
+> Pena - detenção, de 6 (seis) meses a 3 (três) anos, e multa.
+>
+> Art. 337-K. Afastar ou tentar afastar licitante por meio de violência, grave ameaça, fraude ou oferecimento de vantagem de qualquer tipo:
+>
+> Pena - reclusão, de 3 (três) anos a 5 (cinco) anos, e multa, além da pena correspondente à violência.
+>
+> Parágrafo único. Incorre na mesma pena quem se abstém ou desiste de licitar em razão de vantagem oferecida.
+
+> [!quote]- Texto literal: Arts. 358 e 356 do CP, para contraste (Planalto, compilado, inbox L4469, L4455)
+> Art. 358 - Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem:
+>
+> Pena - detenção, de dois meses a um ano, ou multa, além da pena correspondente à violência.
+>
+> Art. 356 - Inutilizar, total ou parcialmente, ou deixar de restituir autos, documento ou objeto de valor probatório, que recebeu na qualidade de advogado ou procurador:
+>
+> Pena - detenção, de seis meses a três anos, e multa.
 
 ## - Crimes contra a Ordem Tributária
 - [ ] status [dom:: 1] [peso:: 2]
@@ -1262,200 +2500,530 @@ tec resumo:
 ### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- O núcleo do art. 1º é suprimir ou reduzir tributo, contribuição social ou acessório por meio de uma das condutas dos incisos; o PDF o aponta como "um dos dispositivos mais cobrados em provas" (Estratégia · 8.137, p. 3).
-- ⚠️ <mark>Art. 1º, I a IV: crimes materiais, que só se tipificam com o lançamento definitivo do tributo (SV 24). Art. 1º, V, e todo o art. 2º: crimes formais, que se consumam sem lançamento</mark> (p. 4, 8).
-- O STJ (HC 399.109-SC) decidiu que não recolher o ICMS declarado, em operação própria ou na substituição tributária, enquadra-se no art. 2º, II (apropriação indébita tributária), desde que comprovado o dolo (p. 5, 17–18).
-- Causas de aumento de um terço à metade (art. 12), que só valem para os crimes de particulares: ocasionar grave dano à coletividade; ser o crime cometido por servidor público no exercício das funções (nos crimes do art. 3º essa condição já é elementar); envolver bens ou serviços essenciais à vida ou à saúde; envolver bens alcançados pelas imunidades do art. 150, VI, da CF (p. 6–7). O PDF chama essas circunstâncias de "agravantes" na teoria (p. 6), mas a questão FGV que ele comenta trata-as como causa de aumento (p. 19).
-- Questão comentada no PDF (FGV, MP-GO, 2024): o comerciante nega a nota fiscal na venda de bens essenciais à saúde → art. 1º, V, com o aumento do art. 12, III, e sem necessidade de lançamento definitivo (HC 96.200/PR) (p. 19).
+- **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
+- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e todos os incisos do art. 2º são crimes formais e independem de lançamento definitivo.
+- **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; II - deixar de recolher tributo descontado ou cobrado na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
+- **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
+- Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
 
-Quadro dos arts. 1º e 2º (Estratégia · 8.137, p. 6):
-
-| Inciso | Art. 1º — reclusão de 2 a 5 anos e multa | Art. 2º — detenção de 6 meses a 2 anos e multa |
+| Inciso | Art. 1º — reclusão de 2 a 5 anos, e multa (material, salvo V) | Art. 2º — detenção de 6 meses a 2 anos, e multa (formal) |
 | --- | --- | --- |
-| I | Omitir informação ou prestar declaração falsa às autoridades fazendárias | Declaração falsa ou omissão sobre rendas, bens ou fatos, ou outra fraude, para eximir-se do tributo |
-| II | Fraudar a fiscalização inserindo elementos inexatos ou omitindo operação em documento ou livro fiscal | Deixar de recolher, no prazo, tributo descontado ou cobrado, na qualidade de sujeito passivo |
-| III | Falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda ou documento da operação | Exigir, pagar ou receber percentagem sobre parcela dedutível como incentivo fiscal |
-| IV | Elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato | Deixar de aplicar, ou aplicar em desacordo, incentivo fiscal ou parcela liberada por órgão de desenvolvimento |
-| V | Negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo com a legislação (**formal**) | Utilizar ou divulgar programa que permita ter informação contábil diversa da fornecida à Fazenda ("caixa dois") |
+| I | Omitir informação ou prestar declaração falsa às autoridades fazendárias | Declaração falsa ou omissão sobre rendas, bens ou fatos, para eximir-se de tributo |
+| II | Fraudar fiscalização inserindo elementos inexatos ou omitindo operação em documento ou livro fiscal | Deixar de recolher, no prazo legal, tributo descontado ou cobrado na qualidade de sujeito passivo |
+| III | Falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda ou documento de operação | Exigir, pagar ou receber percentagem sobre parcela dedutível como incentivo fiscal |
+| IV | Elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato | Deixar de aplicar, ou aplicar em desacordo, incentivo fiscal liberado por órgão de desenvolvimento |
+| V | Negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo (**crime formal**) | Utilizar ou divulgar programa que permita ter informação contábil diversa da fornecida à Fazenda ("caixa dois") |
 
-> [!quote]- Texto literal: Arts. 1º e 2º da Lei 8.137/1990 e Súmula Vinculante 24 (Estratégia · 8.137, p. 3–4, 8)
-> Art. 1° Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: I - omitir informação, ou prestar declaração falsa às autoridades fazendárias; II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal; III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável; IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato; V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação. Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
+> [!tip]- Lupa: crime material × crime formal e o momento da consumação
+> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a efetiva supressão do tributo (art. 1º, I a IV); as condutas formais (art. 1º, V e todo o art. 2º) consumam-se com a prática do ato fraudulento.
 >
-> Art. 2° Constitui crime da mesma natureza: I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo; II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos; III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal; IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento; V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública. Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
+> **O passo a passo:** (1) examine o tipo: incisos I a IV do art. 1º exigem supressão/redução → crime material, aplicação estrita da SV 24; (2) o marco consumativo na SV 24 é a **decisão administrativa final definitiva**, e não a lavratura do auto de infração, a notificação ou a posterior inscrição em dívida ativa; (3) se a conduta for negar nota (art. 1º, V) ou qualquer conduta do art. 2º, o crime é formal e independe de qualquer lançamento; (4) verifique causas de aumento do art. 12 (1/3 a 1/2), inclusive a novel hipótese de bens imunes (LC 224/2025).
 >
-> Súmula Vinculante nº 24 do STF: Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+> *Exemplo ilustrativo (sem lastro):* fiscal lavra auto de infração em 10/03; contribuinte impugna administrativamente; processo administrativo se encerra definitivamente em 15/10 mantendo o crédito. A tipificação do crime material (art. 1º, I a IV) ocorre em 15/10 (SV 24), e não em 10/03.
+>
+> **O erro clássico:** achar que todo o art. 1º depende de lançamento (o inciso V é formal) ou confundir a data do auto de infração com a data da decisão administrativa definitiva.
 
-> [!warning]- Pendência: texto do art. 12
-> O PDF lista as quatro circunstâncias do art. 12 (p. 6–7), mas não transcreve o artigo, que fica sem texto literal aqui.
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE, Específicos) · Q44 (gab. A · preliminar)
+> **Diagnóstico:** a questão traz linha do tempo com lavratura do auto, notificação, impugnação, decisão administrativa definitiva e inscrição em dívida ativa, pedindo o momento da tipificação do crime material contra a ordem tributária. O gabarito aplica a SV 24 do STF: tipifica-se na data da **decisão administrativa definitiva** que encerra a discussão. As demais datas funcionam como distratores.
+> **Padrão:** visto em 1 prova; aplicação direta da SV 24.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]; Súmula Vinculante 24 do STF.
 
-> [!tip]- Lupa: material ou formal, com ou sem lançamento
-> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a supressão do tributo, e quem atesta essa supressão é o lançamento.
->
-> **O passo a passo:** (1) a conduta está no art. 1º, I a IV? → crime material: antes do lançamento definitivo não há crime (SV 24), e a representação fiscal só vai ao MP depois da decisão administrativa definitiva (p. 11–12); (2) é o art. 1º, V (negar nota), ou qualquer inciso do art. 2º? → formal: consuma com a conduta; (3) veja se incide algum aumento do art. 12. Exemplo do PDF (p. 19): o comerciante nega a nota de bens essenciais à saúde → art. 1º, V, formal, com o aumento do art. 12, III.
->
-> **O erro clássico:** estender a SV 24 ao inciso V ou ao art. 2º. A FCC cobrou o próprio enunciado da SV 24 em GO 2026.
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - **STJ HC 399.109/SC (ICMS declarado próprio / ST):** a versão anterior registrava que não recolher ICMS declarado próprio ou em substituição tributária tipifica o art. 2º, II, desde que comprovado o dolo. O acórdão não está no cofre; confirmar antes de citar.
+> - **Absorção do falso pelo crime tributário:** a tese de que o recibo médico ou documento falso usado unicamente para a fraude fiscal é absorvido pelo crime tributário depende de jurisprudência dos Tribunais Superiores fora do cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]: crime material tributário e lançamento definitivo (SV 24).
 > - [[P2 - Direito Tributário#Lançamento]]: o lançamento definitivo que a SV 24 exige é o do CTN.
 > - [[2026-09-12 Penal]] e [[2026-09-14 Penal]]: errou "Jurisprudência sobre a Lei nº 8.137/1990" nos dois dias.
-> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: o recibo falso usado só para sonegar é absorvido pelo crime tributário.
+> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: o recibo médico falso usado só para reduzir o IRPF é absorvido pelo crime tributário.
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do parcelamento e extinção pelo pagamento integral (Lei 10.684 e LC 225/2026).
+
+> [!quote]- Texto literal: Arts. 1º e 2º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 1º Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: (Vide Lei nº 9.964, de 10.4.2000)
+>
+> I - omitir informação, ou prestar declaração falsa às autoridades fazendárias;
+>
+> II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;
+>
+> III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;
+>
+> IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;
+>
+> V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação.
+>
+> Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo de 10 (dez) dias, que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência, caracteriza a infração prevista no inciso V.
+>
+> Art. 2º Constitui crime da mesma natureza: (Vide Lei nº 9.964, de 10.4.2000)
+>
+> I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;
+>
+> II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos;
+>
+> III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal;
+>
+> IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento;
+>
+> V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública.
+>
+> Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
+
+> [!quote]- Texto literal: Súmula Vinculante nº 24 do STF (Planalto / STF)
+> Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+
+> [!quote]- Texto literal: Art. 12 da Lei 8.137/1990 com alteração da LC 224/2025 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 12. São circunstâncias que podem agravar de 1/3 (um terço) até a metade as penas previstas nos arts. 1º, 2º e 4º a 7º:
+>
+> I - ocasionar grave dano à coletividade;
+>
+> II - ser o crime cometido por servidor público no exercício de suas funções;
+>
+> III - ser o crime praticado em relação à prestação de serviços ou ao comércio de bens essenciais à vida ou à saúde.
+>
+> IV - ser o crime relacionado a bens alcançados pelas imunidades tributárias dispostas no inciso VI do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 224, de 2025) Produção de efeitos
 
 ### Crimes funcionais (art. 3º da Lei 8.137 de 1990)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Art. 3º, I: extraviar livro oficial, processo fiscal ou documento de que tenha a guarda em razão da função, sonegá-lo ou inutilizá-lo, <mark>acarretando pagamento indevido ou inexato de tributo</mark>; II: exigir, solicitar ou receber vantagem indevida, ou aceitar promessa, <mark>para deixar de lançar ou cobrar tributo, ou cobrá-lo parcialmente</mark> → reclusão de 3 a 8 anos e multa. III: patrocinar interesse privado perante a **administração fazendária**, valendo-se da qualidade de funcionário → reclusão de 1 a 4 anos e multa (Estratégia · 8.137, p. 8–9).
-- Cada inciso tem um correspondente no CP, com um elemento a mais: I ↔ art. 314 (mais o resultado: pagamento indevido ou inexato); II ↔ arts. 316 e 317 (mais a finalidade de não lançar ou não cobrar); III ↔ art. 321 (a administração passa a ser a fazendária). O PDF resume: "não há crime funcional contra a ordem tributária que não mencione tributos ou a Administração Fazendária" (p. 9).
+- **Art. 3º (crimes funcionais contra a ordem tributária):** crimes praticados por funcionários públicos, além dos previstos no Código Penal (Título XI, Capítulo I):
+  - I - **extraviar** livro oficial, processo fiscal ou documento sob sua guarda funcional; **sonegá-lo ou inutilizá-lo**, total ou parcialmente, <mark style="background:#fff88f">acarretando pagamento indevido ou inexato de tributo ou contribuição social</mark> → reclusão de 3 a 8 anos, e multa.
+  - II - **exigir, solicitar ou receber**, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida; ou **aceitar promessa** de tal vantagem, <mark style="background:#fff88f">para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente</mark> → reclusão de 3 a 8 anos, e multa.
+  - III - **patrocinar**, direta ou indiretamente, interesse privado perante a **administração fazendária**, valendo-se da qualidade de funcionário público → reclusão de 1 a 4 anos, e multa.
+- **Paralelo com o Código Penal:** cada inciso do art. 3º é a versão fazendária de um crime funcional do CP, exigindo elemento funcional/tributário específico:
+  - Inciso I ↔ art. 314 do CP (extravio/sonegação de documento), com o resultado específico: acarretar pagamento indevido ou inexato de tributo.
+  - Inciso II ↔ arts. 316 (concussão) e 317 (corrupção passiva) do CP, com a finalidade específica: para deixar de lançar ou cobrar tributo.
+  - Inciso III ↔ art. 321 do CP (advocacia administrativa), especificando o patrocínio perante a administração fazendária.
+- Princípio da especialidade (doutrina, sem lastro em lei): quando o autor é servidor no exercício de funções fazendárias e o fato envolve a cobrança ou lançamento de tributo, o art. 3º da Lei 8.137 afasta os tipos funcionais genéricos do Código Penal.
 
-> [!quote]- Texto literal: Art. 3º da Lei 8.137/1990 (Estratégia · 8.137, p. 8–9)
-> Art. 3° Constitui crime funcional contra a ordem tributária, além dos previstos no Decreto-Lei n° 2.848, de 7 de dezembro de 1940 - Código Penal (Título XI, Capítulo I): I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social; II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa. III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+| Inciso na Lei 8.137 | Tipo genérico no CP | Elemento específico na Lei 8.137 | Pena na Lei 8.137 |
+| --- | --- | --- | --- |
+| Art. 3º, I | Art. 314 do CP | Exige o resultado: acarretar pagamento indevido ou inexato de tributo | Reclusão, de 3 a 8 anos, e multa |
+| Art. 3º, II | Arts. 316 e 317 do CP | Exige o fim de deixar de lançar ou cobrar tributo, ou cobrá-lo parcialmente | Reclusão, de 3 a 8 anos, e multa |
+| Art. 3º, III | Art. 321 do CP | Exige patrocínio perante a administração fazendária | Reclusão, de 1 a 4 anos, e multa |
 
 > [!info]- Ponte
-> - [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: o art. 314, base do inciso I.
-> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: os arts. 316 e 317, base do inciso II (a lupa de lá põe os quatro tipos lado a lado).
-> - [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o art. 321, base do inciso III.
+> - [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: o art. 3º, I, é o art. 314 do fiscal, com um resultado a mais (pagamento indevido ou inexato de tributo).
+> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: a versão fazendária, que afasta o CP quando o autor é fiscal (a lupa de lá põe os quatro tipos lado a lado).
+> - [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o art. 3º, III, é a advocacia administrativa perante a administração fazendária.
+
+> [!quote]- Texto literal: Art. 3º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 3º Constitui crime funcional contra a ordem tributária, além dos previstos no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal (Título XI, Capítulo I):
+>
+> I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social;
+>
+> II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
+>
+> III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
 
 ### Concurso de pessoas (art. 11 da Lei 8.137 de 1990)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Art. 11: quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes da lei incide nas penas, na medida de sua culpabilidade (Estratégia · 8.137, p. 9).
-- <mark>O critério é o dolo</mark>: responde quem tem consciência e vontade de fraudar o Fisco ou de colaborar com a supressão. Obter ou não vantagem econômica direta não define a autoria; o subordinado que cumpre rotina sem saber da fraude é mero instrumento e não responde (p. 9–10).
-- Exemplos do PDF (p. 10): o diretor decide sonegar e manda o contador montar o "caixa dois"; o contador sabe e cumpre → os dois respondem; o assistente que só guarda as pastas, sem saber do esquema, não responde. O consultor externo que fornece notas de empresas-fantasma, sem gerir a empresa, é partícipe.
+- **Art. 11:** quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos na lei incide nas penas a estes cominadas, <mark style="background:#fff88f">na medida de sua culpabilidade</mark>.
+- **Parágrafo único:** quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado **não alcança o distribuidor ou revendedor**.
+- <mark style="background:#fff88f">Imputação subjetiva e exigência de dolo</mark> (doutrina, sem lastro em lei): para a responsabilização em concurso de pessoas é indispensável a comprovação do **dolo** (consciência e vontade de fraudar o Fisco ou colaborar na supressão). Não responde quem atua como mero executor de ordens rotineiras sem conhecimento da fraude (ausência de dolo). A obtenção de vantagem econômica direta não é requisito de tipicidade para a coautoria ou participação.
 
-> [!quote]- Texto literal: Art. 11 da Lei 8.137/1990 (Estratégia · 8.137, p. 9)
-> Art. 11. Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade.
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q25 (gab. A · oficial)
+> **Diagnóstico:** auditor fiscal constata omissão fraudulenta determinada por administrador e executada por contador com contabilidade paralela, enquanto funcionário operacional apenas arquivava documentos sem conhecer o conteúdo. O gabarito fixa que respondem apenas o administrador e o contador que agiram dolosamente, excluindo o funcionário operacional por ausência de dolo.
+> **Padrão:** visto em 1 prova; cobra critério do dolo no concurso de agentes.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]; Art. 11 da Lei 8.137/1990.
 
 > [!info]- Ponte
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]: a FCC cobrou o concurso de agentes na Lei 8.137, em que responde quem age com dolo.
+> - [[P1 - Penal#- Concurso de crimes]]: as regras gerais de concurso de agentes (art. 29 do CP) complementadas pelo art. 11 da lei especial.
+
+> [!quote]- Texto literal: Art. 11 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 11. Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade.
+>
+> Parágrafo único. Quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado não alcança o distribuidor ou revendedor.
 
 ### Extinção da punibilidade, parcelamento e devedor contumaz
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Histórico: o art. 14 da Lei 8.137 (pagamento antes da denúncia) foi revogado pela Lei 8.383/91; a Lei 9.249/95 restabeleceu a extinção pelo pagamento antes do recebimento da denúncia (Estratégia · 8.137, p. 10). No Refis (Lei 9.964/2000), a pretensão punitiva fica suspensa se a pessoa jurídica entrou no programa antes do recebimento da denúncia, e o pagamento integral extingue a punibilidade (p. 7–8).
-- Lei 10.684/2003, art. 9º: <mark>o parcelamento suspende a pretensão punitiva</mark> dos crimes dos arts. 1º e 2º da Lei 8.137 e dos arts. 168-A e 337-A do CP; <mark>o pagamento integral extingue a punibilidade</mark> (Estratégia · Finanças, p. 27). No parcelamento, também fica suspensa a prescrição (p. 7).
-- ⚠️ **LC 225/2026 (devedor contumaz):** <mark>a extinção pelo pagamento do art. 9º da Lei 10.684 e as extinções do art. 168-A, § 2º, e do art. 337-A, § 1º, não se aplicam ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin</mark>; deixar de ser contumaz depois não afasta a vedação quanto aos atos do período em que o era (art. 9º, §§ 3º e 4º, da Lei 10.684; arts. 168-A, §§ 5º e 6º, e 337-A, §§ 5º e 6º, do CP). Devedor contumaz é aquele "cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos" (art. 11 da LC 225/26) (Estratégia · Finanças, p. 7–8, 26–27).
-- Ação penal pública incondicionada. A representação fiscal para fins penais é encaminhada ao MP quando houver a constituição definitiva do crédito: se o contribuinte discute o tributo na via administrativa, só depois da decisão definitiva (Estratégia · 8.137, p. 11–12).
-- ⚠️ No descaminho, crime formal, pagar ou parcelar não extingue a punibilidade (Estratégia · Particular, p. 23).
+- **Lei e fonte, em ordem:** (a) CP, art. 168-A, § 2º, e art. 337-A, § 1º (extinção antes da ação fiscal; texto na seção dos crimes previdenciários); (b) Lei 8.137/1990, art. 14 (revogado) e art. 15; (c) Lei 10.684/2003, art. 9º; (d) Lei Complementar 225/2026.
+- Histórico: o art. 14 da Lei 8.137 extinguia a punibilidade dos crimes dos arts. 1º a 3º pelo pagamento antes do recebimento da denúncia, e o Planalto o anota como **revogado pela Lei 8.383/1991**. O Planalto também anota "Vide Lei nº 9.249, de 1995" no cabeçalho da Lei 8.137 e "Vide Lei nº 9.964, de 10.4.2000" nos arts. 1º e 2º; o texto dessas leis não está no cofre (ver pendência).
+- Lei 10.684/2003, art. 9º: <mark style="background:#fff88f">o parcelamento suspende a pretensão punitiva</mark> dos crimes dos arts. 1º e 2º da Lei 8.137 e dos arts. 168-A e 337-A do CP, enquanto a pessoa jurídica relacionada com o agente estiver no parcelamento; a prescrição criminal não corre nesse período (§ 1º). <mark style="background:#fff88f">O pagamento integral dos débitos de tributos e contribuições sociais, inclusive acessórios, extingue a punibilidade</mark> (§ 2º). O texto do § 2º não fixa prazo-limite para o pagamento (ver pendência).
+- ⚠️ **LC 225/2026 (devedor contumaz):** <mark style="background:#fff88f">a suspensão e a extinção não se aplicam ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin</mark>; deixar de ser contumaz depois não afasta a vedação quanto aos atos do período em que o era. Vale para o art. 9º, §§ 3º e 4º, da Lei 10.684 e para os §§ 5º e 6º dos arts. 168-A e 337-A do CP (LC 225, arts. 53 e 49).
+- Conceito (art. 11 da LC 225): devedor contumaz é o sujeito passivo "cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos". **Substancial:** em âmbito federal, créditos em situação irregular de R$ 15.000.000,00 ou mais e mais de 100% do patrimônio conhecido; estados, DF e municípios podem fixar valores por lei própria. **Reiterada:** pelo menos 4 períodos de apuração consecutivos, ou 6 alternados, em 12 meses. **Injustificada:** ausência de motivos objetivos que afastem a contumácia. Para os efeitos penais, o texto das leis exige a **decisão administrativa definitiva** e a **inscrição no Cadin**, e não apenas preencher os critérios.
+- A LC 225 foi publicada em 8/01/2026 (DOU de 9/01/2026, conforme o rodapé do Planalto); os arts. 48 a 53 entram em vigor na publicação, e só os programas Confia, Sintonia e os selos têm 90 dias (art. 58).
+- Ação penal: os crimes da Lei 8.137 são de ação penal pública (art. 15 da lei, com remissão ao art. 100 do CP). A regra de quando a representação fiscal vai ao MP está na pendência.
 
-O que o pagamento faz em cada crime:
+**O que o pagamento faz em cada crime:**
 
-| Crime | Conduta do agente | Efeito | Fonte |
+| Crime | Conduta do agente | Efeito | Dispositivo |
 | --- | --- | --- | --- |
-| Lei 8.137, arts. 1º e 2º | Parcelamento | Suspende a pretensão punitiva e a prescrição | Finanças, p. 7, 27 |
-| Lei 8.137, arts. 1º e 2º | Pagamento integral | Extingue a punibilidade (sobre o prazo-limite, ver a divergência abaixo) | 8.137, p. 11; Finanças, p. 27 |
-| Art. 168-A | Declarar, confessar e pagar antes do início da ação fiscal | Extingue (§ 2º) | Finanças, p. 4, 7 |
-| Art. 168-A | Pagamento integral depois da denúncia e antes do trânsito em julgado | Extingue (Jurisprudência em Teses, ed. 87, tese 10) | Finanças, p. 7 |
-| Art. 337-A | Declarar e confessar, sem pagar, antes do início da ação fiscal | Extingue (§ 1º) | Finanças, p. 26 |
-| Todos acima | Agente declarado devedor contumaz e inscrito no Cadin | Não há extinção (LC 225/2026) | Finanças, p. 7–8, 26–27 |
-| Descaminho (art. 334) | Pagar ou parcelar | Não extingue (crime formal) | Particular, p. 23 |
+| Lei 8.137, arts. 1º e 2º | Parcelamento (da pessoa jurídica relacionada) | Suspende a pretensão punitiva e a prescrição | Lei 10.684, art. 9º, caput e § 1º |
+| Lei 8.137, arts. 1º e 2º | Pagamento integral | Extingue a punibilidade (prazo-limite: ver pendência) | Lei 10.684, art. 9º, § 2º |
+| Art. 168-A | Declarar, confessar e pagar, antes da ação fiscal | Extingue | CP, art. 168-A, § 2º |
+| Art. 168-A | Pagamento integral depois do início da ação | Extingue, pelo § 2º do art. 9º da Lei 10.684 (que lista o art. 168-A) | Lei 10.684, art. 9º, § 2º |
+| Art. 337-A | Declarar e confessar, sem pagar, antes da ação fiscal | Extingue | CP, art. 337-A, § 1º |
+| Todos acima | Agente declarado devedor contumaz e inscrito no Cadin | Não há extinção nem suspensão | CP 168-A §§ 5º e 6º e 337-A §§ 5º e 6º; Lei 10.684, art. 9º, §§ 3º e 4º |
+| Descaminho (art. 334) | Pagar ou parcelar | Nenhuma norma do quadro o alcança: o art. 9º só lista a Lei 8.137 (arts. 1º e 2º) e os arts. 168-A e 337-A. Que não extingue é orientação do STJ, em pendência | Ver [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]] |
 
-> [!warning]- Divergência entre os PDFs: até quando o pagamento extingue
-> O caderno da Lei 8.137 diz que, pela Lei 10.684/2003, "a punibilidade pode ser extinta com o pagamento integral mesmo após o TRÂNSITO EM JULGADO, tese aceita pelo STJ (HC 362478)" (Estratégia · 8.137, p. 11). O caderno de finanças públicas diz que o STJ admite o pagamento "a qualquer tempo, desde que antes do trânsito em julgado" (Estratégia · Finanças, p. 27) e cita a tese 10 da ed. 87 da Jurisprudência em Teses, que fala em pagamento "antes do trânsito em julgado da sentença condenatória" (p. 7). Os dois são do mesmo pacote; conferir na fonte oficial antes de levar para a prova.
+**Onde a LC 225 inseriu a vedação:**
 
-> [!quote]- Texto literal: Art. 9º da Lei 10.684/2003 e LC 225/2026 nos arts. 168-A e 337-A (Estratégia · Finanças, p. 7, 26–27)
-> Art. 9o É suspensa a pretensão punitiva do Estado, referente aos crimes previstos nos arts. 1o e 2o da Lei no 8.137, de 27 de dezembro de 1990, e nos arts. 168A e 337A do Decreto-Lei no 2.848, de 7 de dezembro de 1940 – Código Penal, durante o período em que a pessoa jurídica relacionada com o agente dos aludidos crimes estiver incluída no regime de parcelamento. (...) § 2o Extingue-se a punibilidade dos crimes referidos neste artigo quando a pessoa jurídica relacionada com o agente efetuar o pagamento integral dos débitos oriundos de tributos e contribuições sociais, inclusive acessórios. § 3º O disposto neste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. § 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado.
->
-> Art. 168-A (...) § 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
->
-> Art. 337-A (...) § 5º A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002. § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
+| Lei alterada | Dispositivo | O que a LC 225 fez |
+| --- | --- | --- |
+| Código Penal | Arts. 168-A (§§ 5º e 6º) e 337-A (§§ 5º e 6º); LC 225, art. 49 | Tira a extinção do § 2º e do § 1º do agente contumaz |
+| Lei 10.684/2003 | Art. 9º, §§ 3º e 4º; LC 225, art. 53 | Tira a suspensão e a extinção do agente contumaz |
+| Lei 9.249/1995 | Art. 34, §§ 3º e 4º; LC 225, art. 50 | Tira do agente contumaz a extinção "de que trata o caput" (texto do caput fora do cofre) |
+| Lei 9.430/1996 | Art. 83, §§ 5º e 7º; LC 225, art. 51 | Afasta os §§ 1º a 4º nas hipóteses de vedação legal de parcelamento e ao agente contumaz (os §§ 1º a 4º estão fora do cofre) |
+| Lei 10.522/2002 | Art. 2º, VI e § 10; LC 225, art. 48 | Prevê a inclusão no Cadin dos enquadrados como devedores contumazes (texto parcial; o caput está fora do cofre) |
 
 > [!tip]- Lupa: a linha do tempo da extinção
-> **A ideia em uma frase:** nos crimes tributários materiais o Estado prefere receber a punir, por isso pagar apaga o crime; no descaminho, que é formal, não.
+> **A ideia em uma frase:** nos crimes tributários e previdenciários materiais o Estado prefere receber a punir, por isso pagar apaga o crime; no descaminho nenhuma dessas normas se aplica.
 >
-> **O passo a passo:** (1) identifique o crime; (2) veja o momento: antes do início da ação fiscal, o art. 168-A exige declarar, confessar e pagar, e o art. 337-A se contenta em declarar e confessar; depois disso, vale a Lei 10.684 (parcelou → suspende; pagou tudo → extingue); (3) verifique se o agente foi declarado devedor contumaz e inscrito no Cadin: se foi, não há extinção, mesmo que depois deixe de sê-lo. Exemplo ilustrativo (sem lastro): a empresa parcela o ICMS sonegado depois da denúncia → o processo fica suspenso enquanto ela paga; quitado, extingue-se a punibilidade; se ela fosse devedora contumaz declarada, não haveria extinção.
+> **O passo a passo:** (1) identifique o crime; (2) veja o momento: antes do início da ação fiscal, o art. 168-A exige declarar, confessar e pagar, e o art. 337-A se contenta em declarar e confessar; depois disso, vale a Lei 10.684 (parcelou → suspende; pagou tudo → extingue); (3) verifique se o agente foi declarado devedor contumaz e inscrito no Cadin: se foi, não há extinção, mesmo que depois deixe de sê-lo. *Exemplo ilustrativo (sem lastro):* a empresa parcela o ICMS sonegado depois da denúncia → o processo fica suspenso enquanto ela paga; quitado, extingue-se a punibilidade; se ela fosse devedora contumaz declarada, não haveria extinção.
 >
 > **O erro clássico:** dizer que o art. 337-A, § 1º, exige pagamento (basta declarar e confessar antes da ação fiscal) e estender a extinção pelo pagamento ao descaminho.
+
+> [!warning]- Pendência: leis e jurisprudência fora do cofre
+> - **Prazo-limite do pagamento:** o § 2º do art. 9º da Lei 10.684 não fixa limite. A versão anterior registrava duas leituras do STJ: pagamento até o trânsito em julgado (tese 10 da ed. 87 da Jurisprudência em Teses) e pagamento até mesmo depois (HC 362.478). Os dois itens não estão no cofre; conferir antes de usar em prova.
+> - **Lei 9.249/1995 (art. 34) e Lei 9.964/2000 (Refis):** a versão anterior dizia que a Lei 9.249 restabeleceu a extinção pelo pagamento antes do recebimento da denúncia e que, no Refis, a pretensão fica suspensa se a pessoa jurídica entrou antes do recebimento da denúncia. Os textos não estão no cofre; só a anotação "Vide" do Planalto na Lei 8.137.
+> - **Lei 8.383/1991:** o Planalto anota que ela revogou o art. 14 da Lei 8.137; o texto da lei não está no cofre.
+> - **Lei 9.430/1996 (art. 83):** a versão anterior dizia que a representação fiscal para fins penais vai ao MP quando há constituição definitiva do crédito. O caput e os §§ 1º a 4º do art. 83 não estão no cofre; só os §§ 5º e 7º, na LC 225.
+> - **Descaminho:** a versão anterior dizia que, sendo crime formal, pagar ou parcelar não extingue a punibilidade; os acórdãos estão na pendência da seção sobre o descaminho.
+> - **Lei 10.522/2002 (Cadin):** o caput do art. 2º não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]: o texto dos §§ 2º do art. 168-A e 1º do art. 337-A.
 > - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: onde o pagamento não extingue.
 > - [[P1 - Penal#Extinção da punibilidade pelo pagamento do tributo]]: o placeholder antigo, que agora aponta para cá.
 
+> [!quote]- Texto literal: Art. 9º da Lei 10.684/2003 (Planalto, PDF da inbox: Lei 10.684-2003 (Planalto).pdf)
+> Art. 9º É suspensa a pretensão punitiva do Estado, referente aos crimes previstos nos arts. 1º e 2o da Lei nº 8.137, de 27 de dezembro de 1990, e nos arts. 168A e 337A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, durante o período em que a pessoa jurídica relacionada com o agente dos aludidos crimes estiver incluída no regime de parcelamento.
+>
+> § 1º A prescrição criminal não corre durante o período de suspensão da pretensão punitiva.
+>
+> § 2º Extingue-se a punibilidade dos crimes referidos neste artigo quando a pessoa jurídica relacionada com o agente efetuar o pagamento integral dos débitos oriundos de tributos e contribuições sociais, inclusive acessórios.
+>
+> § 3º O disposto neste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado.
+
+> [!quote]- Texto literal: Art. 11, caput e § 2º, da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
+>
+> § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
+>
+> I - substancial:
+>
+> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
+>
+> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
+>
+> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
+>
+> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+
+> [!quote]- Texto literal: Arts. 14 e 15 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 14. Extingue-se a punibilidade dos crimes definidos nos arts. 1º a 3º quando o agente promover o pagamento de tributo ou contribuição social, inclusive acessórios, antes do recebimento da denúncia. (Revogado pela Lei nº 8.383, de 30.12.1991)
+>
+> Art. 15. Os crimes previstos nesta lei são de ação penal pública, aplicando-se-lhes o disposto no art. 100 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
+
+> [!quote]- Texto literal: Art. 100 do CP (Planalto, compilado, inbox L936)
+> Art. 100 - A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.
+>
+> § 1º - A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça.
+>
+> § 2º - A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.
+>
+> § 3º - A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
+>
+> § 4º - No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
+
 ### Crimes previdenciários (arts. 168-A e 337-A do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 168-A (apropriação indébita previdenciária):** deixar de repassar à previdência as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional → reclusão de 2 a 5 anos e multa. § 1º, mesmas penas: deixar de recolher contribuição descontada de segurados ou terceiros ou arrecadada do público; de recolher contribuição que integrou despesa contábil ou custo de produtos ou serviços; de pagar benefício já reembolsado à empresa pela previdência (Estratégia · Finanças, p. 4, 6–7). Sujeito passivo: a União; norma penal em branco; basta o dolo genérico (Jurisprudência em Teses, ed. 87, tese 7) (p. 4–5).
-- ⚠️ <mark>É crime material: consuma com a constituição definitiva do crédito na via administrativa, aplicando-se a lógica da SV 24 (Tema 1166 do STJ)</mark>. Ao mesmo tempo é omissivo próprio e não admite tentativa: um delito "sui generis" (p. 5–6). Tese 8: instantâneo e unissubsistente (p. 11).
-- § 2º: extingue a punibilidade se o agente, espontaneamente, declara, confessa e paga antes do início da ação fiscal (p. 4, 7). § 3º: o juiz pode deixar de aplicar a pena ou aplicar só a multa ao primário de bons antecedentes que (I) pagou após o início da ação fiscal e antes da denúncia ou (II) deve valor igual ou inferior ao mínimo para ajuizar execução fiscal; o inciso I perdeu aplicação prática, porque o pagamento antes do trânsito já extingue; § 4º: o benefício não alcança parcelamento acima desse mínimo (p. 8–9).
-- Não se aplica o princípio da insignificância (AgRg no REsp 1.862.853/MG; ed. 220, tese 5) (p. 9).
-- **Art. 337-A (sonegação de contribuição previdenciária):** suprimir ou reduzir contribuição previdenciária e acessório mediante I - omitir segurados da folha de pagamento ou de documento previdenciário; II - deixar de lançar mensalmente na contabilidade as quantias descontadas dos segurados ou devidas pelo empregador ou tomador; III - omitir receitas, lucros, remunerações e demais fatos geradores → reclusão de 2 a 5 anos e multa (p. 23–24). Para o STJ é crime comum, que pode ser cometido inclusive por prefeito (ed. 81, tese 13) (p. 25). É material e exige a constituição definitiva do crédito (tese 11); é omissivo e mesmo assim admite tentativa (p. 25); não exige dolo específico (tese 10) (p. 26).
-- § 1º: <mark>extingue a punibilidade se o agente, espontaneamente, declara e confessa as contribuições e presta as informações antes do início da ação fiscal, sem precisar pagar</mark> (p. 26). § 2º: perdão judicial ou só multa para o primário de bons antecedentes cuja dívida não passe do mínimo das execuções fiscais (p. 27–28). § 3º: empregador pessoa física com folha mensal de até R$ 1.510,00 → o juiz pode reduzir a pena de um terço à metade **ou** aplicar só a multa, nunca os dois; § 4º: o valor é reajustado com os benefícios da previdência (p. 28–29).
-- Não se aplica o princípio da insignificância (p. 29). O falso cometido só para viabilizar o art. 337-A é absorvido por ele (ed. 81, tese 14) (Estratégia · Particular, p. 53).
-- Tema 1353 do STJ (REsp 2.094.362-SP, julgado em 10/06/2026): não há continuidade delitiva entre o art. 168-A e o art. 337-A, que são espécies diferentes do mesmo gênero; aplicam-se as regras comuns do concurso de crimes (Estratégia · Finanças, p. 10).
+- **Art. 168-A (apropriação indébita previdenciária):** <mark style="background:#fff88f">deixar de repassar à previdência social as contribuições recolhidas dos contribuintes</mark>, no prazo e forma legal ou convencional → reclusão de 2 a 5 anos, e multa (anotado no Planalto como incluído pela Lei 9.983/2000). O § 1º aplica as mesmas penas a quem deixa de: I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento a segurados ou a terceiros, ou arrecadada do público; II - recolher contribuições devidas que tenham integrado despesas contábeis ou custos de produtos ou serviços; III - pagar benefício devido a segurado cujas cotas ou valores já tenham sido reembolsados à empresa pela previdência social.
+- **Art. 337-A (sonegação de contribuição previdenciária):** <mark style="background:#fff88f">suprimir ou reduzir contribuição social previdenciária e qualquer acessório</mark>, mediante: I - omitir de folha de pagamento ou de documento de informações previsto na legislação previdenciária segurados que prestem serviços; II - deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou devidas pelo empregador ou tomador; III - omitir, total ou parcialmente, receitas ou lucros, remunerações pagas ou creditadas e demais fatos geradores de contribuições previdenciárias → reclusão de 2 a 5 anos, e multa (também anotado como incluído pela Lei 9.983/2000).
+- <mark style="background:#fff88f">Art. 168-A, § 2º: extingue a punibilidade quem, espontaneamente, declara, confessa **e paga** as contribuições e presta as informações devidas, antes do início da ação fiscal. Art. 337-A, § 1º: extingue quem, espontaneamente, declara e confessa e presta as informações, antes do início da ação fiscal, **sem exigência de pagamento**</mark>.
+- Perdão judicial ou só multa: o juiz pode deixar de aplicar a pena ou aplicar só a multa ao agente primário e de bons antecedentes (art. 168-A, § 3º; art. 337-A, § 2º). No art. 168-A, a condição é pagar depois do início da ação fiscal e antes da denúncia, **ou** dever valor igual ou inferior ao mínimo administrativo para ajuizar execução fiscal; o § 4º tira o benefício do parcelamento de valor acima desse mínimo. No art. 337-A, resta só a hipótese do valor mínimo, porque o inciso I do § 2º aparece no Planalto como "(VETADO)".
+- Art. 337-A, §§ 3º e 4º: se o empregador não é pessoa jurídica e a folha mensal não passa de R$ 1.510,00, o juiz **poderá** reduzir a pena de um terço até a metade **ou** aplicar apenas a multa (o texto diz "ou"). O valor é reajustado nas mesmas datas e índices dos benefícios da previdência social.
+- <mark style="background:#fff88f">Devedor contumaz</mark>: os §§ 5º e 6º de cada artigo (anotados como incluídos pela Lei Complementar 225/2026, art. 49) tiram a extinção do § 2º do art. 168-A e do § 1º do art. 337-A do agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin; deixar de ser contumaz depois não afasta a vedação para os atos do período em que o era. O quadro completo está em [[#Extinção da punibilidade, parcelamento e devedor contumaz]].
+- Classificação (doutrina, sem lastro em lei): o art. 168-A é omissivo próprio, de norma penal em branco quanto ao prazo e à forma, e o art. 337-A, de conduta fraudulenta. Que os dois sejam crimes materiais, que dependam do lançamento definitivo (lógica da SV 24, Tema 1166 do STJ) e que se admita ou não a tentativa é matéria de jurisprudência (ver pendência).
 
-> [!quote]- Texto literal: Arts. 168-A e 337-A do CP (Estratégia · Finanças, p. 4, 23; Estratégia · Particular, p. 57)
-> Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional: Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
-> § 1º Nas mesmas penas incorre quem deixar de: I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público; II - recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços; III - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.
-> § 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
-> § 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que: I - tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou II - o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
-> § 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+| Ponto | Art. 168-A | Art. 337-A |
+| --- | --- | --- |
+| Verbo | **Deixar de repassar** (ou recolher) o que já foi descontado ou recolhido | **Suprimir ou reduzir** contribuição mediante omissão de segurados, de lançamento ou de receitas |
+| Pena | Reclusão, de 2 a 5 anos, e multa | Reclusão, de 2 a 5 anos, e multa |
+| Extinção antes da ação fiscal | Declarar, confessar **e pagar**, mais as informações (§ 2º) | Declarar e confessar, mais as informações, **sem pagar** (§ 1º) |
+| Perdão ou só multa (§ 3º, no 168-A; § 2º, no 337-A) | Primário e bons antecedentes, e (I) pagou após a ação fiscal e antes da denúncia, ou (II) valor até o mínimo para execução; o § 4º exclui parcelamento acima do mínimo | Primário e bons antecedentes, e valor até o mínimo para execução (o inciso I foi vetado) |
+| Empregador pessoa física pequeno | — | §§ 3º e 4º: folha mensal de até R$ 1.510,00, reduzir de um terço até a metade **ou** só multa |
+| Devedor contumaz | §§ 5º e 6º | §§ 5º e 6º |
+
+> [!tip]- Lupa: 168-A × 337-A × extinção
+> **A ideia em uma frase:** no art. 168-A o dinheiro já foi descontado ou recolhido e não chegou à previdência; no art. 337-A a contribuição foi reduzida ou suprimida porque se omitiu segurado, lançamento ou receita.
 >
-> Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas: I – omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços; II – deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços; III – omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias: Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
-> § 1º É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
-> § 2º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que: I – (VETADO) II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
-> § 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
-> § 4º O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social.
+> **O passo a passo:** (1) o valor já tinha sido descontado dos segurados ou recolhido do público e não foi repassado? → art. 168-A. (2) A base da contribuição foi escondida (segurado fora da folha, lançamento não feito, receita omitida)? → art. 337-A. (3) Momento: antes da ação fiscal, o art. 168-A exige declarar, confessar e **pagar**, e o art. 337-A se contenta em declarar e confessar. (4) Perdão judicial ou só multa: primário, bons antecedentes e valor até o mínimo da execução fiscal. (5) Em qualquer extinção, veja antes se o agente foi declarado devedor contumaz e está no Cadin: se sim, não há extinção.
+>
+> *Exemplo ilustrativo (sem lastro):* uma empresa desconta a contribuição do salário dos empregados e não a repassa → art. 168-A. Outra deixa um empregado fora da folha de pagamento para não recolher sobre o salário dele → art. 337-A.
+>
+> **O erro clássico:** dizer que o § 1º do art. 337-A exige pagamento (basta declarar e confessar antes da ação fiscal) e misturar o perdão judicial do § 3º do art. 168-A (um benefício do juiz, sobre a pena) com a extinção da punibilidade do § 2º (que apaga o crime).
+
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - **Consumação e natureza:** a versão anterior registrava o Tema 1166 do STJ, que estende ao art. 168-A a lógica da SV 24 (crime material, com lançamento definitivo), e as teses 8 e 11 da Jurisprudência em Teses (ed. 87 e 81). Sem texto no cofre.
+> - **Tentativa, dolo e sujeito:** teses 7 e 10 da ed. 87 e 10 da ed. 81, e a tese de que o art. 337-A é crime comum que pode ser cometido por prefeito (ed. 81, tese 13). Sem texto no cofre.
+> - **Insignificância:** AgRg no REsp 1.862.853/MG e ed. 220, tese 5, citados para os dois artigos. Sem texto no cofre.
+> - **Falso e absorção:** a versão anterior registrava que o falso usado só para viabilizar o art. 337-A é absorvido por ele (ed. 81, tese 14). Sem texto no cofre.
+> - **Concurso entre os dois crimes:** Tema 1353 do STJ (REsp 2.094.362/SP, julgado em 10/06/2026), citado na versão anterior para negar a continuidade delitiva entre o art. 168-A e o art. 337-A. O acórdão não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do que o pagamento faz em cada crime e a LC 225/2026.
 > - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A.
 > - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: os §§ 3º e 4º do art. 297, o falso previdenciário.
 
+> [!quote]- Texto literal: Arts. 168-A e 337-A do CP (Planalto, compilado, inbox L2204, L4149)
+> Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:
+>
+> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> § 1º Nas mesmas penas incorre quem deixar de:
+>
+> I – recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;
+>
+> II – recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;
+>
+> III - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.
+>
+> § 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+>
+> § 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+>
+> I – tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou
+>
+> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
+>
+> Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:
+>
+> I – omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;
+>
+> II – deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços;
+>
+> III – omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias:
+>
+> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> § 1º É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+>
+> § 2º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+>
+> I – (VETADO)
+>
+> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
+>
+> § 4º O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social.
+>
+> § 5º A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
+
 ### Multa, delação, ordem econômica e relações de consumo (Lei 8.137 de 1990)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- Multa (art. 8º): de 10 a 360 dias-multa nos crimes dos arts. 1º a 3º; o dia-multa vai de 14 a 200 BTN. Art. 10: considerando o ganho ilícito e a situação econômica do réu, o juiz pode diminuir as penas pecuniárias até a décima parte ou elevá-las ao décuplo (Estratégia · 8.137, p. 11).
-- Art. 16: qualquer pessoa pode provocar o MP por escrito. Parágrafo único (delação premiada): o coautor ou partícipe que, por confissão espontânea, revela à autoridade policial ou judicial toda a trama tem a pena reduzida de um a dois terços (p. 11–12).
-- Ordem econômica (art. 4º): I - abusar do poder econômico, dominando o mercado ou eliminando a concorrência por ajuste ou acordo de empresas; II - formar acordo entre ofertantes para fixar artificialmente preços ou quantidades, controlar mercado regionalizado ou controlar rede de distribuição ou de fornecedores → reclusão de 2 a 5 anos e multa. O cartel (inciso II) é crime de mera conduta; o monopólio, por si só, não é crime; o *dumping* já foi crime específico e hoje não é, podendo cair no inciso I. Ação penal pública incondicionada (p. 12–14).
-- Relações de consumo (art. 7º, I a IX) → detenção de 2 a 5 anos, ou multa (p. 14–15). O inciso IX (mercadoria imprópria ao consumo) é formal, de perigo abstrato, mas o STJ exige perícia para provar a impropriedade, e o prazo vencido sozinho não basta (RHC 49.221/SC; RHC 69.692/SC) (p. 15–16). ⚠️ <mark>Parágrafo único: só os incisos II, III e IX admitem a forma culposa</mark> (detenção reduzida de um terço ou multa à quinta parte); o PDF diz que esse é o ponto da parte de consumo mais cobrado em provas (p. 16–17). Art. 11, parágrafo único: quando o preço ao consumidor é fixado ou sugerido pelo fabricante, o ato dele não alcança o distribuidor ou revendedor (p. 17).
+- **Pena de multa (art. 8º):** fixada entre **10 (dez) e 360 (trezentos e sessenta) dias-multa** nos crimes dos arts. 1º a 3º, e o dia-multa é fixado pelo juiz entre **14 e 200 BTN** (Bônus do Tesouro Nacional). Pelo **art. 10**, se o juiz verificar a insuficiência ou excessiva onerosidade das penas pecuniárias em razão do ganho ilícito e da situação econômica do réu, poderá **diminuí-las até a décima parte (1/10) ou elevá-las ao décuplo (10x)**.
+- **Iniciativa e delação premiada (art. 16):** qualquer pessoa pode provocar o Ministério Público por escrito. O parágrafo único prevê causa de diminuição por delação: o coautor ou partícipe que, por confissão espontânea, revelar à autoridade policial ou judicial toda a trama delituosa terá a pena reduzida de **1/3 (um terço) a 2/3 (dois terços)**.
+- **Crimes contra a ordem econômica (art. 4º):** punidos com reclusão de 2 a 5 anos, e multa. Condutas vigentes: I - abusar do poder econômico dominando mercado ou eliminando concorrência por ajuste ou acordo de empresas; II - formar acordo, convênio, ajuste ou aliança entre ofertantes (**cartel**) para fixação artificial de preços ou quantidades, controle regionalizado de mercado ou controle de rede de distribuição ou fornecedores. O Planalto anota que os incisos III a VII e os arts. 5º e 6º foram **revogados pela Lei 12.529/2011** (Lei do CADE). Ação penal pública incondicionada.
+- **Crimes contra as relações de consumo (art. 7º):** nove incisos punidos com detenção de 2 a 5 anos, ou multa (vender mercadoria em desacordo com especificações oficiais, misturar gêneros desiguais, induzir consumidor a erro, mercadoria imprópria ao consumo etc.).
+- ⚠️ <mark style="background:#fff88f">Modalidade culposa restrita (art. 7º, parágrafo único): só os incisos II, III e IX admitem a forma culposa</mark>, reduzindo-se a detenção de 1/3 (um terço) ou a de multa à quinta parte (1/5). Os demais seis incisos são exclusivamente dolosos.
+- Classificação (doutrina, sem lastro em lei): o cartel (art. 4º, II) é classificado pela doutrina como crime formal / de mera conduta; o monopólio por si só não é crime. A exigência de laudo pericial para atestar a impropriedade da mercadoria no art. 7º, IX (não bastando a mera expiração da data de validade) é orientação jurisprudencial (ver pendência).
 
-> [!quote]- Texto literal: Arts. 4º, 7º (incisos II, III e IX e parágrafo único), 8º, 10, 11 (parágrafo único) e 16 da Lei 8.137/1990 (Estratégia · 8.137, p. 11–17)
-> Art. 4° Constitui crime contra a ordem econômica: I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas; II – formar acordo, convênio, ajuste ou aliança entre ofertantes, visando: a) à fixação artificial de preços ou quantidades vendidas ou produzidas; b) ao controle regionalizado do mercado por empresa ou grupo de empresas; c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores. Pena - reclusão, de 2 (dois) a 5 (cinco) anos e multa.
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - **STJ RHC 49.221/SC e RHC 69.692/SC (art. 7º, IX):** a versão anterior registrava que a tipificação de mercadoria imprópria ao consumo exige laudo pericial atestando a impropriedade, não bastando a simples expiração da data de validade. Os acórdãos não estão no cofre; confirmar antes de citar.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: as regras gerais dos crimes tributários principais e o cálculo das causas de aumento do art. 12.
+> - [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]]: a delação premiada do art. 16, parágrafo único, aplicada à coautoria.
+
+> [!quote]- Texto literal: Art. 4º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 4º Constitui crime contra a ordem econômica:
 >
-> Art. 7° Constitui crime contra as relações de consumo: (...) II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais, ou que não corresponda à respectiva classificação oficial; III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros; misturar gêneros e mercadorias de qualidades desiguais para vendê-los ou expô-los à venda por preço estabelecido para os demais mais alto custo; (...) IX - vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo; Pena - detenção, de 2 (dois) a 5 (cinco) anos, ou multa. Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte.
+> I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas;
 >
-> Art. 8° Nos crimes definidos nos arts. 1° a 3° desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime. Parágrafo único. O dia-multa será fixado pelo juiz em valor não inferior a 14 (quatorze) nem superior a 200 (duzentos) Bônus do Tesouro Nacional BTN.
+> II - formar acordo, convênio, ajuste ou aliança entre ofertantes, visando:
 >
-> Art. 10 Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo.
+> a) à fixação artificial de preços ou quantidades vendidas ou produzidas;
 >
-> Art. 11 (...) Parágrafo único. Quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado não alcança o distribuidor ou revendedor.
+> b) ao controle regionalizado do mercado por empresa ou grupo de empresas;
 >
-> Art. 16. Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção. Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou coautoria, o coautor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços.
+> c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores.
+>
+> Pena - reclusão, de 2 (dois) a 5 (cinco) anos e multa.
+>
+> (Os incisos III a VII do art. 4º e os arts. 5º e 6º foram revogados pela Lei nº 12.529/2011).
+
+> [!quote]- Texto literal: Art. 7º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 7º Constitui crime contra as relações de consumo:
+>
+> I - favorecer ou preferir, sem justa causa, comprador ou freguês, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores;
+>
+> II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais, ou que não corresponda à respectiva classificação oficial;
+>
+> III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros; misturar gêneros e mercadorias de qualidades desiguais para vendê-los ou expô-los à venda por preço estabelecido para os demais mais alto custo;
+>
+> IV - fraudar preços por meio de:
+>
+> a) alteração, sem modificação essencial ou de qualidade, de elementos tais como denominação, sinal externo, marca, embalagem, especificação técnica, descrição, volume, peso, pintura ou acabamento de bem ou serviço;
+>
+> b) divisão em partes de bem ou serviço, habitualmente oferecido à venda em conjunto;
+>
+> c) junção de bens ou serviços, comumente oferecidos à venda em separado;
+>
+> d) aviso de inclusão de insumo não empregado na produção do bem ou na prestação dos serviços;
+>
+> V - elevar o valor cobrado nas vendas a prazo de bens ou serviços, mediante a exigência de comissão ou de taxa de juros ilegais;
+>
+> VI - sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-los nas condições publicamente ofertadas, ou retê-los para o fim de especulação;
+>
+> VII - induzir o consumidor ou usuário a erro, por via de indicação ou afirmação falsa ou enganosa sobre a natureza, qualidade do bem ou serviço, utilizando-se de qualquer meio, inclusive a veiculação ou divulgação publicitária;
+>
+> VIII - destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros;
+>
+> IX - vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo;
+>
+> Pena - detenção, de 2 (dois) a 5 (cinco) anos, ou multa.
+>
+> Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte.
+
+> [!quote]- Texto literal: Arts. 8º e 10 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 8º Nos crimes definidos nos arts. 1º a 3º desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime.
+>
+> Parágrafo único. O dia-multa será fixado pelo juiz em valor não inferior a 14 (quatorze) nem superior a 200 (duzentos) Bônus do Tesouro Nacional BTN.
+>
+> Art. 10. Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo.
+
+> [!quote]- Texto literal: Art. 16 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 16. Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção.
+>
+> Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços. (Parágrafo incluído pela Lei nº 9.080, de 19.7.1995)
+
 
 ## - Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- A tabela dos oito tipos com as penas, o texto literal dos arts. 359-A, 359-C, 359-G e 359-H e a lupa de memorização já estão em [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]]. Aqui fica só a camada penal do PDF e o texto literal dos quatro artigos que faltam lá.
-- Os crimes foram inseridos pela Lei 10.028/00 no Título XI do CP; o bem jurídico é a moralidade e a responsabilidade na gestão, além da saúde das finanças públicas; o sujeito passivo é o ente lesado (Estratégia · Finanças, p. 11, 20).
-- <mark>Todos são próprios, todos são dolosos (nenhum tem forma culposa) e nenhum prevê pena de multa</mark> (p. 20–21). Todos admitem suspensão condicional do processo (pena mínima de até um ano) e são de ação penal pública incondicionada (p. 21).
-- Só três têm detenção: os dois de restos a pagar (359-B e 359-F) e a garantia graciosa (359-E); os demais, reclusão (p. 21).
-- ⚠️ Não dependem de manifestação do Tribunal de Contas: o gestor pode responder mesmo que as contas ainda não tenham sido apreciadas ou tenham sido aprovadas (p. 21).
-- **359-A:** tipo misto alternativo (ordenar e realizar no mesmo contexto = crime único) (p. 12); prevalece que "ordenar" e "autorizar" são formais e "realizar" é material, e há quem admita tentativa só em "realizar" (p. 12–13); o parágrafo único é norma penal em branco (p. 13). Não se aplica a prefeitos, que têm tipo próprio (p. 12).
-- **359-B:** consuma com a ordem ou autorização, ainda que a inscrição não ocorra (maioria; Bitencourt exige a inscrição); formal (p. 14).
-- **359-C:** exige agente detentor de mandato, não necessariamente eletivo (procurador-geral de justiça, defensor público-geral) (p. 15); "dois últimos quadrimestres" são os últimos 8 meses (p. 15); formal, admite tentativa (p. 16). O STJ exige que a condenação especifique as despesas contraídas no período, não bastando apontar iliquidez global do caixa (HC 723.644/SP) (p. 16).
-- **359-D:** ⚠️ só pune quem **ordena** a despesa, não quem executa a ordem (diferente do 359-A) (p. 17).
-- **359-E:** exigir contragarantia de valor inferior ao da garantia também é crime (p. 17).
-- **359-F:** omissivo puro, sem tentativa; consuma quando se esgota o prazo para o cancelamento (p. 18).
-- **359-G:** ⚠️ são 180 dias, "não são seis meses"; exige detentor de mandato (p. 19).
-- **359-H:** os terceiros que compram os títulos também são sujeitos passivos (p. 20).
+- A tabela dos oito tipos com a LRF que cada um espelha, os literais dos arts. 359-A, 359-C, 359-G e 359-H e a lupa de memorização estão em [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]]. Aqui fica a camada penal, com o texto literal dos oito artigos tirado do Planalto.
+- O Planalto anota o Capítulo IV do Título XI ("Dos crimes contra as finanças públicas") como incluído pela Lei 10.028/2000. Bem jurídico (moralidade e responsabilidade na gestão das finanças) e sujeito passivo (o ente lesado) são leitura da doutrina (doutrina, sem lastro em lei).
+- <mark style="background:#fff88f">Nenhum dos oito tipos prevê multa</mark>, e todos têm pena privativa de liberdade. O texto dá detenção só ao art. 359-B, ao art. 359-E e ao art. 359-F; os outros cinco são de reclusão. A pena mínima de todos fica em até 1 ano (6 meses nos arts. 359-B e 359-F, 3 meses no art. 359-E, 1 ano nos demais).
+- Nenhum tem forma culposa: o art. 18, parágrafo único, só pune a título de culpa o que a lei prevê, e nenhum dos oito tipos prevê. Pelo art. 100, a ação penal é pública, salvo quando a lei declara privativa do ofendido, o que não ocorre aqui.
+- Que todos sejam crimes próprios (o autor ordena, autoriza ou tem mandato) e que o gestor possa responder sem manifestação do Tribunal de Contas são leituras da doutrina, sem texto de lei no cofre (doutrina, sem lastro em lei; ver pendência).
 
-> [!warning]- Conferir: tipo próprio do prefeito no art. 359-A
-> Ao tratar do 359-A, o PDF diz que o prefeito responde pelo "art. 1º, XX do Decreto-Lei 200/67" (Estratégia · Finanças, p. 12). Nas outras passagens sobre prefeito (peculato de uso e art. 315), o pacote remete ao DL 201/67 (Estratégia · Funcionário, p. 8, 17). Conferir a remissão na fonte oficial.
+| Art. | Núcleo do tipo | Pena |
+| --- | --- | --- |
+| 359-A | **Ordenar, autorizar ou realizar** operação de crédito, interno ou externo, sem prévia autorização legislativa (parágrafo único: sem observar limite, condição ou montante em lei ou em resolução do **Senado Federal**; ou dívida consolidada acima do limite máximo) | Reclusão, de 1 a 2 anos |
+| 359-B | **Ordenar ou autorizar** a inscrição em restos a pagar de despesa não empenhada previamente ou que exceda limite legal | Detenção, de 6 meses a 2 anos |
+| 359-C | **Ordenar ou autorizar** a assunção de obrigação, nos **dois últimos quadrimestres** do último ano do mandato ou legislatura, cuja despesa não possa ser paga no mesmo exercício, ou sem contrapartida suficiente de caixa | Reclusão, de 1 a 4 anos |
+| 359-D | **Ordenar** despesa não autorizada por lei (só aparece o verbo ordenar) | Reclusão, de 1 a 4 anos |
+| 359-E | **Prestar garantia** em operação de crédito sem contragarantia em valor **igual ou superior** | Detenção, de 3 meses a 1 ano |
+| 359-F | **Deixar de** ordenar, autorizar ou promover o cancelamento de restos a pagar inscrito em valor **superior** ao permitido | Detenção, de 6 meses a 2 anos |
+| 359-G | **Ordenar, autorizar ou executar** ato que aumente a despesa total com pessoal nos **cento e oitenta dias** anteriores ao fim do mandato ou legislatura | Reclusão, de 1 a 4 anos |
+| 359-H | **Ordenar, autorizar ou promover** oferta pública ou colocação de títulos da dívida pública não criados por lei ou sem registro em sistema centralizado de liquidação e custódia | Reclusão, de 1 a 4 anos |
 
-> [!quote]- Texto literal: Arts. 359-B, 359-D, 359-E e 359-F do CP (Estratégia · Finanças, p. 22–23)
-> Art. 359-B. Ordenar ou autorizar a inscrição em restos a pagar, de despesa que não tenha sido previamente empenhada ou que exceda limite estabelecido em lei: Pena – detenção, de 6 (seis) meses a 2 (dois) anos.
+- ⚠️ No art. 359-G o prazo é de **180 dias**, contado em dias no texto, e não em meses. No art. 359-C a contagem é em **quadrimestres** (dois), o que, contando quadrimestre como quatro meses, dá oito meses (conta feita aqui, sem lastro no CP).
+- Classificações da doutrina (doutrina, sem lastro em lei): o art. 359-A é tipo misto alternativo (ordenar e realizar no mesmo contexto seria crime único); o art. 359-F é omissivo (o verbo é "deixar de") e, por isso, não admitiria tentativa; os arts. 359-C e 359-G exigiriam agente detentor de mandato, não necessariamente eletivo.
+
+> [!tip]- Lupa: como a banca troca o termo nos arts. 359-A a 359-H
+> **A ideia em uma frase:** os oito tipos se parecem, e a questão costuma trocar só um elemento (o ente, o prazo, o sinal da comparação) para criar um tipo que não existe.
 >
-> Art. 359-D. Ordenar despesa não autorizada por lei: Pena – reclusão, de 1 (um) a 4 (quatro) anos.
+> **O passo a passo:** (1) ache o artigo pelo núcleo: operação de crédito (359-A), restos a pagar (359-B e 359-F), fim de mandato (359-C e 359-G), despesa sem lei (359-D), garantia (359-E), títulos (359-H); (2) confira o ente que fixa o limite (resolução do **Senado Federal**, no art. 359-A, parágrafo único, I); (3) confira o sinal: contragarantia **igual ou superior** (359-E); restos a pagar em valor **superior** ao permitido (359-F); (4) confira o prazo: **cento e oitenta dias** (359-G) e **dois** quadrimestres (359-C); (5) confira o verbo: o art. 359-D só traz "ordenar".
 >
-> Art. 359-E. Prestar garantia em operação de crédito sem que tenha sido constituída contragarantia em valor igual ou superior ao valor da garantia prestada, na forma da lei: Pena – detenção, de 3 (três) meses a 1 (um) ano.
+> *Exemplo ilustrativo (sem lastro):* o enunciado diz que o gestor autorizou a assunção de obrigação "nos três últimos quadrimestres" do último ano do mandato. O art. 359-C fala em dois, então a alternativa descreve um tipo que não existe.
 >
-> Art. 359-F. Deixar de ordenar, de autorizar ou de promover o cancelamento do montante de restos a pagar inscrito em valor superior ao permitido em lei: Pena – detenção, de 6 (seis) meses a 2 (dois) anos.
+> **O erro clássico:** reconhecer o tema e aceitar o número ou o ente que parece certo, sem reler o artigo.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q22 (gab. B · oficial)
+> **Diagnóstico:** o prefeito ordena inscrever em restos a pagar despesas sem empenho (art. 359-B), e depois uma lei municipal as declara regulares com efeito retroativo. A questão testa se essa convalidação administrativa faz o fato deixar de ser crime. O gabarito é que não: o art. 2º do CP só afasta a punição quando **lei posterior deixa de considerar crime** o fato, e uma regularização contábil não faz isso. Os distratores tratam a convalidação como se fosse *abolitio criminis*.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q22]]; art. 2º do CP (literal abaixo).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE, Básicos) · Q52 (gab. C · preliminar)
+> **Diagnóstico:** a questão pede a conduta que é crime contra as finanças públicas e traz um tipo verdadeiro (art. 359-E, garantia sem contragarantia suficiente) entre quatro que trocam um elemento (o ente que edita o limite, o sinal da comparação, o prazo em dias e o número de quadrimestres). É o padrão descrito na lupa.
+> **Padrão:** visto em 1 prova; não confirmado como recorrente.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q52]].
+
+> [!warning]- Pendência: leis, súmulas e jurisprudência fora do cofre
+> - **Suspensão condicional do processo:** a versão anterior dizia que todos os tipos a admitem. A pena mínima de cada tipo está no CP, mas o efeito depende da Lei 9.099/1995 (art. 89), que não está no cofre.
+> - **LRF (LC 101/2000) e Lei 10.028/2000:** a versão anterior dizia que cada tipo espelha um dispositivo da LRF. O texto da LRF não está no cofre; há literais parciais no Direito Financeiro.
+> - **Prefeito:** a versão anterior dizia que o prefeito responde por tipo próprio e remetia ao "art. 1º, XX do Decreto-Lei 200/67" em um trecho e ao DL 201/67 em outros. Conferir o DL 201/1967 no Planalto.
+> - **HC 723.644/SP (STJ):** a versão anterior registrava uma exigência para a condenação no art. 359-C. O acórdão não está no cofre.
+> - **Tribunal de Contas:** a versão anterior dizia que o crime independe de manifestação do TC. Sem fonte no cofre.
+> - **Consumação do art. 359-B:** a versão anterior registrava divergência doutrinária sobre exigir ou não a inscrição efetiva. Sem fonte no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
 
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#- Lei de Crimes Fiscais (Lei nº 10.028/2000)]]: tabela dos oito tipos, a LRF que cada um espelha, a lupa e a Q52 de GO.
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q22]]: art. 359-B, lei posterior convalidante não retroage.
 > - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q52]]: art. 359-E, garantia sem contragarantia.
 > - [[2026-09-12 Penal]]: errou "Dos Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)" (0/1).
+
+> [!quote]- Texto literal: Arts. 359-A a 359-H do CP (Planalto, compilado, inbox L4485, L4497, L4503, L4509, L4515, L4521, L4527, L4533)
+> Art. 359-A. Ordenar, autorizar ou realizar operação de crédito, interno ou externo, sem prévia autorização legislativa:
+>
+> Pena – reclusão, de 1 (um) a 2 (dois) anos.
+>
+> Parágrafo único. Incide na mesma pena quem ordena, autoriza ou realiza operação de crédito, interno ou externo:
+>
+> I – com inobservância de limite, condição ou montante estabelecido em lei ou em resolução do Senado Federal;
+>
+> II – quando o montante da dívida consolidada ultrapassa o limite máximo autorizado por lei.
+>
+> Art. 359-B. Ordenar ou autorizar a inscrição em restos a pagar, de despesa que não tenha sido previamente empenhada ou que exceda limite estabelecido em lei:
+>
+> Pena – detenção, de 6 (seis) meses a 2 (dois) anos.
+>
+> Art. 359-C. Ordenar ou autorizar a assunção de obrigação, nos dois últimos quadrimestres do último ano do mandato ou legislatura, cuja despesa não possa ser paga no mesmo exercício financeiro ou, caso reste parcela a ser paga no exercício seguinte, que não tenha contrapartida suficiente de disponibilidade de caixa:
+>
+> Pena - reclusão, de 1 (um) a 4 (quatro) anos.
+>
+> Art. 359-D. Ordenar despesa não autorizada por lei:
+>
+> Pena – reclusão, de 1 (um) a 4 (quatro) anos.
+>
+> Art. 359-E. Prestar garantia em operação de crédito sem que tenha sido constituída contragarantia em valor igual ou superior ao valor da garantia prestada, na forma da lei:
+>
+> Pena – detenção, de 3 (três) meses a 1 (um) ano.
+>
+> Art. 359-F. Deixar de ordenar, de autorizar ou de promover o cancelamento do montante de restos a pagar inscrito em valor superior ao permitido em lei:
+>
+> Pena – detenção, de 6 (seis) meses a 2 (dois) anos.
+>
+> Art. 359-G. Ordenar, autorizar ou executar ato que acarrete aumento de despesa total com pessoal, nos cento e oitenta dias anteriores ao final do mandato ou da legislatura:
+>
+> Pena – reclusão, de 1 (um) a 4 (quatro) anos.
+>
+> Art. 359-H. Ordenar, autorizar ou promover a oferta pública ou a colocação no mercado financeiro de títulos da dívida pública sem que tenham sido criados por lei ou sem que estejam registrados em sistema centralizado de liquidação e de custódia:
+>
+> Pena – reclusão, de 1 (um) a 4 (quatro) anos.
+
+> [!quote]- Texto literal: Art. 2º do CP, para a Q22 (Planalto, compilado, inbox L48)
+> Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
+>
+> Parágrafo único - A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.
+
+> [!quote]- Texto literal: Art. 18, parágrafo único, e art. 100 do CP (Planalto, compilado, inbox L191, L936)
+> Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
+>
+> Art. 100 - A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.
+>
+> § 1º - A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça.
+>
+> § 2º - A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.
+>
+> § 3º - A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
+>
+> § 4º - No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
 
 
 ## Jurisprudência de Tribunais Superiores

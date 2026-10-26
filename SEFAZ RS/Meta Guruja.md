@@ -4,8 +4,8 @@ meta: Meta 1
 captura: inbox/guruja-meta-20261020-1648.md
 inicio: 2026-10-20
 fim: 2026-10-26
-feitas: 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18
-atualizado: 2026-10-24
+feitas: 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
+atualizado: 2026-10-25
 ---
 
 # Meta Guruja

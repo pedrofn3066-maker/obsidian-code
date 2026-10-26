@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/10
+
+> [!question]- 25/10/2026 · Direito Administrativo · TCU: primeiro assina prazo, depois susta o ato (treino /aula)
+> **Pergunta:** Qual a ordem da atuação do TCU diante de ilegalidade em ato.
+>
+> **Explicação do Tutor:**
+> O TCU <span class="g-comp">manda corrigir antes de travar</span>: primeiro <mark style="background:#fff88f">assina prazo</mark> ao órgão; só <span class="g-cond">se não atendido</span> susta o ato e comunica a Câmara e o Senado. Você acertou quem susta (ato × contrato) e pulou o prazo, achando que ele só vale para contrato.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Ato | Contrato |
+> > | --- | --- | --- |
+> > | 1º | TCU assina prazo | TCU assina prazo |
+> > | 2º (não atendido) | <mark style="background:#fff88f">TCU susta</mark> e comunica Câmara e Senado | <span class="g-comp">Congresso</span> adota a sustação e pede medidas ao Executivo |
+> > | 3º | — | <span class="g-prazo">90 dias</span> parados: TCU decide |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] (`MATERIAS/P1 - Direito Administrativo.md:343`; o inciso IX só está no texto literal de [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]])
+> > **Seus erros:** [[ERRO DIREITO ADMINISTRATIVO#25/10]]
+
 ### 24/10
 
 > [!question]- 24/10/2026 · Direito Administrativo · Contrato ilegal: o Congresso susta, não o TCU (treino /aula)

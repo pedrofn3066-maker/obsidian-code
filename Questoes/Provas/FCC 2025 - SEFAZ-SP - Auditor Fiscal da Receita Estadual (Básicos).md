@@ -507,8 +507,8 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Penal#- Crimes contra a fé pública]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
-> > **Fonte:** resolução própria (o cofre não decide)
+> > [[P1 - Penal#- Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota, com o art. 359-B e o art. 2º do CP)
 
 ### Q23
 
@@ -530,8 +530,8 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Penal#- Crimes contra a fé pública]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
-> > **Fonte:** resolução própria (o cofre não decide)
+> > [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota)
 
 ### Q24
 
@@ -553,8 +553,9 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Penal#3 -  ILICITUDE OU ANTIJURIDICIDADE]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
-> > **Fonte:** resolução própria (o cofre não decide)
+> > [[P1 - Penal#Exigibilidade de conduta diversa]] — marcado (callout `Prova anterior`)
+> > [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (headings acima; o trecho está no callout `Prova anterior` de cada nota: o art. 22 no primeiro, o crime de falsidade documental no segundo)
 
 ### Q25
 
@@ -576,8 +577,8 @@
 > > conceito (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P1 - Penal#- Concurso de crimes]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
-> > **Fonte:** resolução própria (o cofre não decide)
+> > [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota, com o art. 11 da Lei 8.137/1990)
 
 ### Q26
 

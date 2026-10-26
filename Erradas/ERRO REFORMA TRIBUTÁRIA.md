@@ -78,6 +78,40 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Reforma Tributária · FCC (AFRE SEFAZ-SP, 2026, #3845759) — Crédito do IBS: condicionado ao efetivo recolhimento (art. 156-A, § 5º, II)
+> > Conforme a Constituição Federal, na redação dada pela Emenda Constitucional nº 132, de 20 de dezembro de 2023, lei complementar poderá dispor que o crédito do Imposto sobre Bens e Serviços
+> > - A) <mark style="background:rgba(163, 67, 31, 0.2)">deverá ser anulado no caso de qualquer venda isenta, imune, ou não tributada, referente a bens materiais ou imateriais, inclusive direitos, ou serviços; por meio do critério contábil de primeiro que entra, primeiro que sai (PEPS).</mark>
+> > - B) <mark style="background:#affad1">ficará condicionado à verificação do efetivo recolhimento do imposto incidente sobre a operação de aquisição, desde que o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços.</mark>
+> > - C) será condicionado ao efetivo pagamento da compra pelo adquirente, por meio de liquidação financeira realizada no Brasil.
+> > - D) será integral e imediato, no momento da celebração do contrato de aquisição de quaisquer bens materiais ou imateriais, inclusive direitos, ou serviços; ou alternativamente, limitado às aquisições feitas no mercado local, estadual ou municipal.
+> > - E) e o da Contribuição sobre Bens e Serviços serão lançados, conjuntamente, pelo sujeito passivo, e podem ser usados para pagamentos de quaisquer débitos tributários, federal, estadual ou municipal, exceto previdenciário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: a LC <span class="g-cond">poderá</span> <mark style="background:#fff88f">condicionar o crédito ao efetivo recolhimento do imposto</mark> da operação, <span class="g-cond">desde que</span> o adquirente possa recolher o imposto de suas aquisições (alínea "a") **ou** o recolhimento ocorra na liquidação financeira (alínea "b", split payment) — **art. 156-A, § 5º, II, CF**
+> > > A condição é **recolhimento do imposto**, não pagamento da compra. O crédito vira lastreado em tributo efetivamente pago, e é isso que o split payment garante.
+> > >
+> > > **(A)** a regra é anular o crédito nas saídas isentas/imunes, mas a CF e a lei preveem exceções (<span class="g-cond">exportação</span>, radiodifusão sonora e de sons e imagens de recepção livre e gratuita); e "PEPS" é critério de estoque, sem relação com o creditamento do IBS.
+> > > **(C)** confunde pagamento da compra com recolhimento do tributo; o texto constitucional não fala em liquidação financeira "realizada no Brasil".
+> > > **(D)** crédito não nasce na celebração do contrato (o contrato nem sempre coincide com o fato gerador), e o IBS tem <span class="g-comp">legislação nacional uniforme</span> (art. 156-A, § 1º, IV), então não cabe limitar o crédito ao mercado local, estadual ou municipal.
+> > > **(E)** crédito de IBS só compensa <span class="g-cond">débito de IBS</span> e crédito de CBS só compensa <span class="g-cond">débito de CBS</span>; não paga tributo de outro ente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado diz que a LC <span class="g-cond">poderá dispor</span> (faculdade). A alternativa A troca por <span class="g-cond">deverá</span> e ainda carrega um termo de contabilidade (PEPS) para parecer técnico. A C troca o objeto da condição: "pagamento da compra" no lugar de "recolhimento do imposto".
+> >
+> > > [!tip] 💡 Macete
+> > > Crédito condicionado ao **imposto recolhido** (por mim ou na liquidação), nunca à **compra paga**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 156-A, § 5º, II, CF (EC 132/2023)
+> > > "II - o regime de compensação, podendo estabelecer hipóteses em que o aproveitamento do crédito ficará condicionado à verificação do <mark style="background:#fff88f">efetivo recolhimento do imposto incidente</mark> sobre a operação com bens materiais ou imateriais, inclusive direitos, ou com serviços, <span class="g-cond">desde que</span>: a) o adquirente possa efetuar o recolhimento do imposto incidente nas suas aquisições de bens ou serviços; ou b) o recolhimento do imposto ocorra na liquidação financeira da operação;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — já estava grifado (inciso II, na tabela e no texto literal, nota linhas 202 e 223). A nota já traz a prova anterior FCC 2025 SEFAZ-SP Q34, que cobrou o mesmo trecho: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q34]]. **Reincidência de tema:** você já tinha a Q34 no caderno, ver [[ERRO REFORMA TRIBUTÁRIA#Q34]].
+> > > **Fonte:** comentário do TEC (Sabbag, Manual de Direito Tributário, 17ª ed., 2025) · cofre `MATERIAS/P2 - Reforma Tributária.md:202` e `:223` · exportação/radiodifusão e art. 156-A, § 1º, IV vêm do comentário do TEC, não conferidos no cofre
+
 ### 21/10
 
 > [!calendar]- 📅 21/10/2026 (2 dúvidas · clique para expandir)

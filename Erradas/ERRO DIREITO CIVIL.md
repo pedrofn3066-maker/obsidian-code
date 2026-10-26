@@ -12,8 +12,8 @@ tags:
 
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
-- 
-- 
+- **Padrão de comportamento (25/10, caderno C01 DCIV do Guruja, feito com pouca atenção):** 12 acertos em 25 (48%), abaixo do que o conteúdo explica. 5 dos 13 erros caíram em pontos que **já estão inteiros no cofre** (art. 179, arts. 171 e 178, art. 202, art. 1º e art. 26 da LINDB) e 2 em pontos que a nota **resumiu** (art. 166, III, "comum a ambas as partes"; arts. 192, 193 e 196). Nesses, o erro foi de **leitura**, não de conteúdo: refazer devagar, sublinhando "regra × exceção", "comum a ambas as partes" e "uma vez".
+- **Conteúdo de verdade (2+ erros no mesmo ponto):** (1) **Pessoas jurídicas** (arts. 41, 56 e 50, § 5º, três erros): os três headings (linhas 325 a 352) estão **vazios** no cofre, só com tracker; vale `/triar-inbox` ou `/absorver-pdf`. (2) **Prazos de decadência e prescrição** (arts. 178, 179, 202, 204: quatro erros): trocar 4 × 2 anos, "uma vez" e os efeitos do art. 204 para terceiros. (3) **LINDB arts. 20 a 30** (dosimetria, art. 22, § 3º, e compromisso, art. 26): reincidente do caderno de Administrativo (29/09 e 08/10).
 
 ---
 
@@ -64,3 +64,641 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 
 # OUTRAS BANCAS 
 - #banca/outras
+
+---
+
+## 💭 Dúvidas respondidas
+
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 26/10 09:47 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — alegar a prescrição em qualquer grau de jurisdição
+> > Em apelação, Marta alega pela primeira vez que a pretensão contra ela prescreveu. Segundo o Código Civil, essa alegação:
+> >
+> > (A) é inadmissível, porque a prescrição só pode ser alegada na contestação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só é admitida se o juiz a conhecer de ofício.</mark>
+> > (C) depende de o credor concordar.
+> > (D) <mark style="background:#affad1">é admitida, pois a prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita.</mark>
+> > (E) é admitida, mas somente se feita pelo Ministério Público.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A prescrição é uma defesa de <mark style="background:#fff88f">quem se beneficia dela</mark>: ele mesmo pode alegá-la <span class="g-cond">em qualquer grau de jurisdição</span> (primeira instância, apelação, tribunais). Não depende de o juiz conhecer de ofício, de o credor concordar nem de o Ministério Público. Você exigiu o juiz de ofício, que é o regime da decadência legal (art. 210), não da prescrição.
+> > >
+> > > **(A)** o CC permite alegar em qualquer grau, não só na contestação. **(B)** o juiz de ofício é regra da decadência legal, e aqui a parte alega por conta própria. **(C)** o credor não precisa concordar. **(E)** quem alega é a <span class="g-comp">parte a quem aproveita</span>, não o Ministério Público.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Quem alega / conhece | Quando |
+> > > | --- | --- | --- |
+> > > | Prescrição | a **parte a quem aproveita** (art. 193) | em **qualquer grau** de jurisdição |
+> > > | Decadência **legal** | o **juiz, de ofício** (art. 210) | quando estabelecida por lei |
+> > > | Decadência **convencional** | a **parte** a quem aproveita; o juiz **não** supre (art. 211) | em qualquer grau |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar para a prescrição o regime da decadência legal (juiz de ofício) ou limitar o momento da alegação à contestação. Em ambos, a banca troca o **quem** ou o **quando**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 193, CC (via comentário do TEC)
+> > > **Art. 193.** A prescrição pode ser alegada <span class="g-cond">em qualquer grau de jurisdição</span>, <span class="g-comp">pela parte a quem aproveita</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **não está na nota**: o art. 193 só aparece neste caderno (entrada de 25/10). Sem grifo vermelho na nota.
+> > > **Fonte:** comentário do TEC (art. 193, CC), cf. entrada de 25/10 neste caderno · cofre `MATERIAS/P1 - Direito Civil.md` (arts. 210 e 211, linhas 693 em diante)
+>
+> > [!question]- 26/10 09:26 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — renúncia à prescrição: só depois de consumada
+> > De acordo com o Código Civil, a renúncia à prescrição:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">só vale se feita antes de a prescrição se consumar.</mark>
+> > (B) só pode ser expressa.
+> > (C) <mark style="background:#affad1">pode ser expressa ou tácita, e só vale depois de a prescrição se consumar.</mark>
+> > (D) vale mesmo que prejudique terceiro.
+> > (E) é nula, porque os prazos de prescrição não podem ser alterados por acordo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Renunciar à prescrição é **abrir mão de se defender com ela**, e isso só faz sentido <mark style="background:#fff88f">depois que ela já se consumou</mark>. A renúncia pode ser <span class="g-cond">expressa ou tácita</span> e não pode <span class="g-cond">prejudicar terceiro</span>. Você inverteu o momento: antes da consumação, ninguém renuncia.
+> > >
+> > > **(A)** inverte o momento (é depois, não antes). **(B)** esquece a renúncia tácita, que se presume de fatos incompatíveis com a prescrição. **(D)** a renúncia vale só <span class="g-cond">sem prejuízo de terceiro</span>. **(E)** mistura duas regras: o **prazo** não se altera por acordo (art. 192), mas a **renúncia depois de consumada** é permitida (art. 191).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Pode? | Quando |
+> > > | --- | --- | --- |
+> > > | Alterar o prazo de prescrição por acordo | **não** (art. 192) | nunca |
+> > > | Renunciar à prescrição | **sim** (art. 191) | só **depois** de consumada |
+> > > | Renunciar à decadência legal | **não**, é nula (art. 209) | nunca |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o momento da renúncia (antes × depois) e confundir "prazo não se altera" (art. 192) com "renúncia é proibida" (E). São regras diferentes.
+> >
+> > > [!tip] 💡 Macete
+> > > Prescrição: o **prazo** é fixo, mas a **defesa** é renunciável, e só **depois** de nascida.
+> >
+> > > [!quote]- 📜 Texto literal — art. 191, CC
+> > > **Art. 191.** A renúncia da prescrição pode ser <span class="g-cond">expressa ou tácita</span>, e só valerá, sendo feita, <span class="g-cond">sem prejuízo de terceiro</span>, <mark style="background:#fff88f">depois que a prescrição se consumar</mark>; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava** (art. 191, linha 614 em diante); grifei em vermelho `depois que a prescrição se consumar`.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (art. 191 e bullet do art. 192) · reincidente: arts. 191, 192, 193 e 196 errados em 25/10
+>
+> > [!question]- 26/10 09:17 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência legal: o juiz conhece de ofício
+> > Segundo o Código Civil, a respeito da prescrição e da decadência, é correto afirmar:
+> >
+> > (A) A decadência legal pode ser renunciada pela parte depois de consumada.
+> > (B) Aplicam-se à decadência, em regra, as causas que suspendem e interrompem a prescrição.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A prescrição extingue o direito potestativo, e a decadência extingue a pretensão.</mark>
+> > (D) O prazo de prescrição pode ser alterado por acordo das partes.
+> > (E) <mark style="background:#affad1">A decadência estabelecida por lei deve ser conhecida de ofício pelo juiz.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A decadência que vem da lei é <span class="g-cond">de ordem pública</span>: <mark style="background:#fff88f">o juiz a conhece de ofício</mark> (art. 210). A **prescrição** extingue a <span class="g-comp">pretensão</span> (poder de cobrar); a **decadência** extingue o <span class="g-comp">direito potestativo</span> (poder de desfazer). Você trocou os dois objetos.
+> > >
+> > > **(A)** a renúncia à decadência fixada em lei é <span class="g-cond">nula</span> (art. 209). **(B)** à decadência <span class="g-cond">não se aplicam</span> as causas que impedem, suspendem ou interrompem a prescrição, salvo lei em contrário (art. 207). **(C)** inverte os objetos: a prescrição extingue a pretensão. **(D)** o prazo de prescrição <span class="g-cond">não pode ser alterado por acordo</span> (art. 192).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Prescrição | Decadência |
+> > > | --- | --- | --- |
+> > > | Extingue | a **pretensão** | o **direito potestativo** |
+> > > | Suspende/interrompe | sim | **não** (art. 207) |
+> > > | Renúncia | possível, depois de consumada (art. 191) | **nula** se legal (art. 209) |
+> > > | Prazo por acordo | **não** (art. 192) | pode ser **convencional** |
+> > > | Juiz de ofício | — | **sim**, se legal (art. 210) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar entre si o que cada instituto extingue (C), e dar à decadência as regras da prescrição (B) ou à prescrição a liberdade da decadência (D). Reincidente: é o mesmo eixo de 25/10 (arts. 178, 179, 202, 204).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 207, 209 e 210, CC (Planalto)
+> > > **Art. 207.** Salvo disposição legal em contrário, <span class="g-cond">não se aplicam à decadência</span> as normas que impedem, suspendem ou interrompem a prescrição.
+> > > **Art. 209.** É <span class="g-cond">nula</span> a renúncia à decadência fixada em lei.
+> > > **Art. 210.** Deve o juiz, <span class="g-cond">de ofício</span>, conhecer da decadência, quando estabelecida por lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — arts. 189, 207 a 211 e a lupa entraram na nota em 26/10; grifei em vermelho `pretensão` (art. 189) e `de ofício` (art. 210).
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (seção Prescrição e decadência, arts. 189, 205, 207 a 211) · Planalto, CC compilado
+>
+> > [!question]- 26/10 08:30 · Direito Civil · dúvida solta (a partir do art. 178, CC) — Prescrição × decadência: qual a lógica e onde está no CC
+> > **Pergunta:** "Sempre confundo onde é decadência ou prescrição. Tem alguma lógica? E em algum lugar se diz prescrição no Código Civil?" (trecho: *É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado…*)
+> >
+> > > [!success] ✅ Resposta — a lógica é: o que eu quero do outro?
+> > > <mark style="background:#fff88f">Cobrar algo de quem me deve é prescrição; desfazer ou anular algo é decadência.</mark> A **prescrição** extingue a <span class="g-comp">pretensão</span> (poder de exigir uma prestação do outro: pagar, indenizar, fazer). A **decadência** extingue o <span class="g-comp">direito potestativo</span> (poder de mudar a situação jurídica sozinho, em que o outro só se sujeita: anular, rescindir). A anulação do art. 178 é desfazer, então o prazo de <span class="g-num">4 anos</span> é de decadência.
+> > >
+> > > **Onde está no CC:** um só lugar, **Livro III (Dos Fatos Jurídicos), Título IV (Da Prescrição e da Decadência)**. Cap. I, Da Prescrição: <span class="g-num">arts. 189 a 206</span> (conceito no 189; prazo geral de 10 anos no 205; prazos menores na lista do 206). Cap. II, Da Decadência: <span class="g-num">arts. 207 a 211</span>.
+> > >
+> > > **Exemplos** (exemplo ilustrativo, sem lastro): aluguel não pago, quero cobrar → prescrição (3 anos). Assinei por erro ou dolo, quero anular → decadência (4 anos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | **Prescrição** | **Decadência** |
+> > > | --- | --- | --- |
+> > > | Extingue | a **pretensão** | o **direito potestativo** |
+> > > | Teste | o outro me deve algo? | quero desfazer/criar e o outro só se sujeita? |
+> > > | Ação típica | condenatória (cobrar, indenizar) | constitutiva (anular, rescindir) |
+> > > | Começa | com a **violação** do direito | com o **surgimento** do direito |
+> > > | Suspende/interrompe | **sim** | **não**, salvo lei em contrário (art. 207) |
+> > > | Prazo por acordo | **não** (art. 192) | pode ser **convencional** |
+> > > | Renúncia | possível, só depois de consumada (art. 191) | **nula** se a decadência for legal (art. 209) |
+> > > | Juiz de ofício | — | **sim**, se legal (art. 210); se convencional, não (art. 211) |
+> > > | Onde ficam os prazos | **lista fechada** nos arts. 205 e 206 | **espalhados** em cada instituto (ex.: art. 178) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o nome do instituto mantendo o prazo (ex.: "prazo prescricional de 4 anos para anular o negócio") e dizer que a decadência se suspende ou se interrompe como a prescrição. Lembrar também que a **prescrição nunca é convencional** (art. 192), mas a decadência pode ser.
+> >
+> > > [!tip] 💡 Macete
+> > > **Cobrar → prescrição. Desfazer → decadência.** E o truque de localização: prazo nos arts. 205 ou 206 é prescrição; prazo solto dentro do instituto, para anular ou desfazer, é decadência.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 189, 205, 207 a 211, CC
+> > > **Art. 189.** Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os <span class="g-num">arts. 205 e 206</span>.
+> > > **Art. 205.** A prescrição ocorre em <span class="g-prazo">dez anos</span>, quando a lei não lhe haja fixado prazo menor.
+> > > **Art. 207.** Salvo disposição legal em contrário, <span class="g-cond">não se aplicam à decadência</span> as normas que impedem, suspendem ou interrompem a prescrição.
+> > > **Art. 208.** Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I.
+> > > **Art. 209.** É nula a renúncia à decadência fixada em lei.
+> > > **Art. 210.** Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei.
+> > > **Art. 211.** Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava** a tabela dos prazos prescricionais, o início de cada prazo (violação × surgimento), a prescrição sempre legal (art. 192) e a renúncia (art. 191), linhas 584 a 609. **Não está** o critério pretensão × direito potestativo nem os arts. 207 a 211; o heading [[P1 - Direito Civil#Prescrição e decadência no direito civil]] (linha 983) só tem tracker.
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:584-609` · internet <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm> (arts. 189, 205, 207 a 211 e estrutura do Título IV); o critério pretensão × direito potestativo é doutrina, sem fonte oficial.
+>
+> > [!question]- 26/10 08:26 · Direito Civil · dúvida solta (a partir da questão FCC SEFAZ PE 2022, art. 41, IV) — O que é associação pública
+> > **Pergunta:** "Ainda não domino a ideia de associação pública. Não consigo visualizar bem sua definição." (trecho: *as autarquias, inclusive as associações públicas*)
+> >
+> > > [!success] ✅ Resposta — associação pública = consórcio público com personalidade de <span class="g-comp">direito público</span>
+> > > <mark style="background:#fff88f">Associação pública é o consórcio público que escolheu personalidade de direito público</mark>: vários entes federativos se unem por contrato (precedido de protocolo de intenções ratificado por lei em cada ente) e criam uma pessoa jurídica nova. Essa pessoa tem **natureza de autarquia** (a "autarquia interfederativa") e integra a Administração Indireta de <span class="g-comp">todos</span> os entes consorciados. Por ser autarquia, entra no rol do **art. 41, IV, CC**, e é por isso que "autarquias, inclusive as associações públicas" são de direito público interno.
+> > >
+> > > Não confundir com a **associação do Código Civil** (art. 53 e ss.), que é pessoa de direito **privado**, união de pessoas para fins não econômicos. O nome é igual, o instituto é outro.
+> > >
+> > > **Como visualizar** (exemplo ilustrativo, sem lastro): cinco municípios vizinhos não conseguem manter um aterro sanitário cada um. Assinam o protocolo de intenções, cada câmara o ratifica por lei e nasce o consórcio, pessoa distinta dos cinco. Se for de direito público, é a associação pública.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Consórcio com personalidade de… | Vira | Administração Indireta? | Regime |
+> > > | --- | --- | --- | --- |
+> > > | **Direito público** | **associação pública** (autarquia interfederativa) | Sim, de **todos** os consorciados | Direito público; paga por **precatório** |
+> > > | **Direito privado** (sem fins econômicos) | consórcio privado | Não | Segue regras públicas de licitação, contas e pessoal |
+> > > | (Outra coisa) associação do CC, art. 53 | associação privada | Não | Direito privado, fins não econômicos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas trocas recorrentes: (1) tratar "associação pública" como se fosse a associação privada do CC (ou excluí-la do rol do art. 41, como fez a alternativa E da questão do SEFAZ PE); (2) tratar todo consórcio como autarquia, quando só o de direito público é.
+> >
+> > > [!tip] 💡 Macete
+> > > Associação **pública** = consórcio **público** = **autarquia**. O nome já diz: é o consórcio que se veste de direito público.
+> >
+> > > [!quote]- 📜 Texto literal — art. 6º, I, Lei 11.107/2005 e art. 41, IV, CC
+> > > **Lei 11.107/2005, art. 6º:** O consórcio público adquirirá personalidade jurídica: I – <span class="g-comp">de direito público</span>, no caso de constituir associação pública, mediante a vigência das leis de ratificação do protocolo de intenções;
+> > > **CC, art. 41:** São pessoas jurídicas de direito público interno: [...] IV - as autarquias, <mark style="background:#fff88f">inclusive as associações públicas</mark>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]] — a nota define o consórcio e as duas personalidades (linhas 182 a 184), mas **não diz** que a associação pública é autarquia. [[P1 - Direito Civil#Disposições Gerais - Pessoas Jurídicas (arts. 40 a 52)]] — não está no cofre (só tracker). Ver também a questão do precatório em [[ERRO DIREITO ADMINISTRATIVO#24/10]].
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:182-184` · `Erradas/ERRO DIREITO ADMINISTRATIVO.md` (entrada TRT-2, 24/10) · `Erradas/ERRO DIREITO CIVIL.md` (art. 41, CC, entrada SEFAZ PE 25/10) · lei 11.107/2005, art. 6º, I (via comentário do TEC, não conferida no Planalto nesta sessão)
+
+### 25/10
+
+> [!calendar]- 📅 25/10/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TRT 1ª Região, 2025, #3451249) — Morte presumida sem declaração de ausência (art. 7º)
+> > Considere o Código Civil brasileiro para responder à questão.
+> > Pode ser declarada a morte presumida, sem decretação de ausência,
+> >
+> > (A) quando a pessoa era absolutamente incapaz.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">se alguém, desaparecido em campanha, não for encontrado até seis meses após o término da guerra.</mark>
+> > (C) se a pessoa estava em perigo de vida, independentemente do esgotamento das buscas e averiguações.
+> > (D) nos casos em que a pessoa era considerada relativamente incapaz.
+> > (E) <mark style="background:#affad1">se for extremamente provável a morte de quem estava em perigo de vida, desde que esgotadas as buscas e averiguações.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A **morte presumida sem ausência** tem duas hipóteses: <mark style="background:#fff88f">perigo de vida</mark> (extremamente provável a morte) e <span class="g-prazo">desaparecido em campanha ou prisioneiro</span> não encontrado em até <span class="g-prazo">dois anos</span> após o fim da guerra. Nos dois casos, a declaração só pode ser requerida <span class="g-cond">depois de esgotadas as buscas e averiguações</span>.
+> > >
+> > > **(A)** e **(D)** a capacidade civil da pessoa é irrelevante para essa declaração. **(B)** erra o prazo: são **dois anos**, não seis meses. **(C)** o esgotamento das buscas é condição obrigatória, não dispensável.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese (art. 7º) | Requisito | Condição comum |
+> > > | --- | --- | --- |
+> > > | I — perigo de vida | morte extremamente provável | buscas e averiguações esgotadas (parágrafo único) |
+> > > | II — campanha ou prisioneiro | não encontrado em até **dois anos** após o fim da guerra | buscas e averiguações esgotadas (parágrafo único) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o prazo: a alternativa B põe **seis meses** onde a lei diz **dois anos**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 7º, CC (via comentário do TEC)
+> > > **Art. 7º.** Pode ser declarada a morte presumida, sem decretação de ausência:
+> > > I - se for extremamente provável a morte de quem estava em perigo de vida;
+> > > II - se alguém, desaparecido em campanha ou feito prisioneiro, não for encontrado em até dois anos após o término da guerra.
+> > > **Parágrafo único.** A declaração da morte presumida, nesses casos, somente poderá ser requerida depois de esgotadas as buscas e averiguações, devendo a sentença fixar a data provável do falecimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Pessoas naturais;]] — **não está no cofre**: o heading (linha 325) só tem o tracker, sem o art. 7º.
+> > > **Fonte:** comentário do TEC (art. 7º, CC) · cofre `MATERIAS/P1 - Direito Civil.md:325`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Auditor Fiscal do Tesouro Estadual, SEFAZ PE, 2022, #2235661) — Pessoas jurídicas de direito público interno (art. 41)
+> > De acordo com o Código Civil, são pessoas jurídicas de direito público interno
+> >
+> > (A) as fundações, os partidos políticos e as associações públicas.
+> > (B) a União, os Estados, os Municípios, o Distrito Federal e os Estados estrangeiros.
+> > (C) os partidos políticos e as sociedades controladas pela União.
+> > (D) <mark style="background:#affad1">as autarquias, inclusive as associações públicas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">as fundações e as autarquias, com exceção das associações públicas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São de **direito público interno**: a União, os Estados, o DF e os Territórios, os Municípios, <mark style="background:#fff88f">as autarquias, inclusive as associações públicas</mark>, e as demais entidades de caráter público criadas por lei. **Fundações** e **partidos políticos** são de direito **privado**.
+> > >
+> > > **(A)** fundações e partidos são de direito privado (art. 44). **(B)** Estados estrangeiros são pessoas de direito público **externo** (art. 42). **(C)** partidos e sociedades controladas pela União são de direito privado. **(E)** as associações públicas **também** são de direito público interno, e as fundações são privadas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar o rol público interno com o privado e com o externo: a E soa certa por listar "autarquias", mas exclui as associações públicas e inclui as fundações.
+> >
+> > > [!quote]- 📜 Texto literal — art. 41, CC (via comentário do TEC)
+> > > **Art. 41.** São pessoas jurídicas de direito público interno:
+> > > I - a União;
+> > > II - os Estados, o Distrito Federal e os Territórios;
+> > > III - os Municípios;
+> > > IV - as autarquias, inclusive as associações públicas;
+> > > V - as demais entidades de caráter público criadas por lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Disposições Gerais - Pessoas Jurídicas (arts. 40 a 52)]] — **não está no cofre**: o heading (linha 328) só tem o tracker e o link do TEC.
+> > > **Fonte:** comentário do TEC (arts. 41, 42 e 44, CC) · cofre `MATERIAS/P1 - Direito Civil.md:328`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Auditor Municipal de Controle Interno, CGM SP, 2025, #2488252) — Associação: qualidade de associado é intransmissível (art. 56)
+> > Numa associação, a qualidade de associado, de acordo com o Código Civil,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser transmitida a qualquer pessoa desde não haja vedação estatutária expressa.</mark>
+> > (B) só pode ser transmitida se não houver vedação expressa no estatuto, nem oposição de mais de um terço dos demais associados.
+> > (C) <mark style="background:#affad1">é intransmissível, se o estatuto não dispuser o contrário.</mark>
+> > (D) pode ser transmitida a qualquer pessoa, reputando-se ineficaz previsão estatutária em sentido contrário.
+> > (E) é intransmissível, reputando-se ineficaz previsão estatutária em sentido contrário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A **qualidade de associado é intransmissível**, <span class="g-cond">se o estatuto não dispuser o contrário</span>. A regra é a intransmissibilidade; a exceção vem do estatuto. Ter quota ou fração do patrimônio não dá, por si só, a qualidade de associado ao adquirente ou herdeiro.
+> > >
+> > > **(A)** inverte regra e exceção: transmitir só vale quando o estatuto autoriza. **(B)** e **(D)** também tratam a transmissibilidade como regra. **(E)** o estatuto **pode** prever a transmissão; não é ineficaz.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter regra e exceção: a banca escreve "pode ser transmitida, salvo vedação", quando o texto legal é "é intransmissível, salvo disposição em contrário".
+> >
+> > > [!tip] 💡 Macete
+> > > Associação: **intransmissível por padrão**; só o estatuto abre a porta.
+> >
+> > > [!quote]- 📜 Texto literal — art. 56, CC (via comentário do TEC)
+> > > **Art. 56.** A qualidade de associado é intransmissível, se o estatuto não dispuser o contrário.
+> > > **Parágrafo único.** Se o associado for titular de quota ou fração ideal do patrimônio da associação, a transferência daquela não importará, de per si, na atribuição da qualidade de associado ao adquirente ou ao herdeiro, salvo disposição diversa do estatuto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Das Associações (arts. 53 a 61)]] — **não está no cofre**: o heading (linha 332) só tem o tracker e o link do TEC.
+> > > **Fonte:** comentário do TEC (art. 56, CC; Gonçalves, 15. ed.) · cofre `MATERIAS/P1 - Direito Civil.md:332`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TRT 9ª Região, 2022, #2155365) — Desconsideração: alteração da finalidade não é desvio (art. 50, § 5º)
+> > De acordo com o Código Civil, a alteração da finalidade original da atividade econômica específica da pessoa jurídica
+> >
+> > (A) constitui desvio de finalidade e caracteriza abuso da personalidade jurídica, permitindo ao juiz, inclusive de ofício, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica, independentemente de terem sido ou não beneficiados pelo abuso.
+> > (B) constitui desvio de finalidade e caracteriza abuso da personalidade jurídica, permitindo ao juiz, somente por requerimento da parte ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica, independentemente de terem sido ou não beneficiados pelo abuso.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">constitui desvio de finalidade e caracteriza abuso da personalidade jurídica, permitindo ao juiz, inclusive de ofício, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica, desde que beneficiados direta ou indiretamente pelo abuso.</mark>
+> > (D) constitui desvio de finalidade e caracteriza abuso da personalidade jurídica, permitindo ao juiz, somente por requerimento da parte ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica, desde que beneficiados direta ou indiretamente pelo abuso.
+> > (E) <mark style="background:#affad1">não constitui desvio de finalidade, nem autoriza, por si só, a desconsideração da personalidade da pessoa jurídica.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A <mark style="background:#fff88f">mera expansão ou alteração da finalidade original</mark> da atividade econômica específica **não constitui desvio de finalidade**, nem autoriza, por si só, a desconsideração (art. 50, § 5º, incluído pela Lei 13.874/2019).
+> > >
+> > > **(A)**, **(B)**, **(C)** e **(D)** partem de que a alteração da finalidade é desvio. Além disso, a desconsideração é **a requerimento** da parte ou do Ministério Público (não de ofício) e alcança só sócios ou administradores **beneficiados direta ou indiretamente** pelo abuso (art. 50, caput). Você acertou o "beneficiados" na C, mas perdeu o "de ofício" e o § 5º.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra (art. 50) |
+> > > | --- | --- |
+> > > | Abuso | desvio de finalidade **ou** confusão patrimonial |
+> > > | Quem pede | a **parte** ou o **MP** quando couber intervir (não de ofício) |
+> > > | Quem responde | administradores ou sócios **beneficiados** direta ou indiretamente |
+> > > | § 5º | mera **expansão** ou **alteração** da finalidade original **não é** desvio |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas armadilhas na mesma alternativa: o "inclusive de ofício" e a afirmação de que a alteração da finalidade é desvio. A E é a única que nega o desvio.
+> >
+> > > [!quote]- 📜 Texto literal — art. 50, caput e § 5º, CC (via comentário do TEC)
+> > > **Art. 50.** Em caso de abuso da personalidade jurídica, caracterizado pelo desvio de finalidade ou pela confusão patrimonial, pode o juiz, a requerimento da parte, ou do Ministério Público quando lhe couber intervir no processo, desconsiderá-la para que os efeitos de certas e determinadas relações de obrigações sejam estendidos aos bens particulares de administradores ou de sócios da pessoa jurídica beneficiados direta ou indiretamente pelo abuso.
+> > > [...]
+> > > **§ 5º** Não constitui desvio de finalidade a mera expansão ou a alteração da finalidade original da atividade econômica específica da pessoa jurídica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Desconsideração da Personalidade Jurídica]] — **não está no cofre**: o heading (linha 352) só tem o tracker e o link do TEC.
+> > > **Fonte:** comentário do TEC (art. 50, CC) · cofre `MATERIAS/P1 - Direito Civil.md:352`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TRT 7ª Região, 2024, #3678185) — Prazo geral para anular ato anulável: dois anos (art. 179)
+> > Pedro, 18 anos, está diante de situação em que hã disposição legal expressa no sentido de que determinado ato é anulável, sem que, no entanto, tal dispositivo estabeleça prazo específico para pleitear sua anulação. Nesse caso, de acordo com à Código Civil, para buscar a referida anulação, Pedro deverá observar o prazo de
+> >
+> > (A) 4 anos, a contar da conclusão do ato.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">4 anos, contados do início do ato.</mark>
+> > (C) <mark style="background:#affad1">2 anos, a contar da conclusão do ato.</mark>
+> > (D) 3 anos, a partir da conclusão do ato.
+> > (E) 5 anos, contados do início do ato.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Se a lei diz que o ato é **anulável** mas **não fixa prazo**, o prazo é <span class="g-prazo">dois anos</span>, <span class="g-cond">a contar da conclusão do ato</span> (art. 179). Os **quatro anos** são só para os casos do art. 178 (coação, erro, dolo, fraude contra credores, estado de perigo, lesão, atos de incapazes).
+> > >
+> > > **(A)** e **(B)** usam o prazo de 4 anos, que é do art. 178, caso específico. **(D)** não existe prazo de 3 anos. **(E)** não existe prazo de 5 anos nesse caso, e o termo inicial é a **conclusão** do ato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo (decadência) | Quando | Contado de |
+> > > | --- | --- | --- |
+> > > | **4 anos** (art. 178) | coação; erro, dolo, fraude contra credores, estado de perigo, lesão; atos de incapazes | coação: dia em que cessar · vícios: dia em que se realizou o negócio · incapazes: dia em que cessar a incapacidade |
+> > > | **2 anos** (art. 179) | anulável **sem** prazo previsto na lei | data da **conclusão** do ato |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pegar o prazo do caso específico (4 anos) para o caso geral (2 anos).
+> >
+> > > [!quote]- 📜 Texto literal — arts. 178 e 179, CC (via comentário do TEC)
+> > > **Art. 178.** É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+> > > I - no caso de coação, do dia em que ela cessar;
+> > > II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
+> > > III - no de atos de incapazes, do dia em que cessar a incapacidade.
+> > > **Art. 179.** Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Fatos e Negócios Jurídicos;]] — **já estava**: a nota traz o prazo de 4 anos (DoEr PeLe Co Frau Incapaz) e "OUTROS anuláveis, sem previsão específica = 2 anos" (linhas 578 a 581).
+> > > **Fonte:** comentário do TEC (arts. 178 e 179, CC; Tartuce, 14. ed.) · cofre `MATERIAS/P1 - Direito Civil.md:578-581`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Fiscal da Receita Estadual, SEFAZ AP, 2022, #2163598) — Vícios do negócio jurídico geram anulabilidade, com prazo decadencial (arts. 171, II e 178)
+> > De acordo com o Código Civil, os vícios resultantes de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores ensejam a
+> >
+> > (A) nulidade do negócio jurídico, que se sujeita a prazo prescricional.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">nulidade do negócio jurídico, que se sujeita a prazo decadencial.</mark>
+> > (C) anulabilidade do negócio jurídico, que se sujeita a prazo prescricional.
+> > (D) <mark style="background:#affad1">anulabilidade do negócio jurídico, que se sujeita a prazo decadencial.</mark>
+> > (E) inexistência do negócio jurídico, que se sujeita a prazo prescricional.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Erro, dolo, coação, estado de perigo, lesão e fraude contra credores são **vícios que tornam o negócio anulável** (art. 171, II), e o prazo para anular é de <mark style="background:#fff88f">decadência</mark> (art. 178). **Nulidade** é outra coisa (art. 166), e prescrição não se aplica à anulação.
+> > >
+> > > **(A)** e **(B)** chamam de nulidade o que é anulabilidade. **(C)** acerta a anulabilidade, mas o prazo é decadencial, não prescricional. **(E)** são vícios de **validade**, não de existência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você acertou o prazo decadencial e errou o nome do vício: marcou **nulidade** para o que a lei chama de **anulabilidade**.
+> >
+> > > [!tip] 💡 Macete
+> > > Vício de vontade (os do enunciado) → **anulável** → **decadência**. Nulo é o que a lei lista no art. 166.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 171, II e 178, I e II, CC (via comentário do TEC)
+> > > **Art. 171.** Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:
+> > > I - por incapacidade relativa do agente;
+> > > II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.
+> > > **Art. 178.** É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado: I - no caso de coação, do dia em que ela cessar; II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico; III - no de atos de incapazes, do dia em que cessar a incapacidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Fatos e Negócios Jurídicos;]] — **já estava**: a nota traz o bizu "Anuláveis = DoEr PeLe Co Frau Incapaz" e o prazo decadencial de 4 anos (linhas 575 a 581).
+> > > **Fonte:** comentário do TEC (arts. 171, II e 178, CC) · cofre `MATERIAS/P1 - Direito Civil.md:575-581`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TRT 23ª Região, 2022, #2168582) — Motivo determinante ilícito: nulidade, só se comum às partes (art. 166, III)
+> > De acordo com o Código Civil, a ilicitude do motivo determinante do negócio jurídico
+> >
+> > (A) enseja a sua anulabilidade mesmo que não seja comum a ambas as partes.
+> > (B) enseja a sua anulabilidade somente quando for comum a ambas as partes.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">enseja a sua nulidade mesmo que não seja comum a ambas as partes.</mark>
+> > (D) <mark style="background:#affad1">enseja a sua nulidade somente quando for comum a ambas as partes.</mark>
+> > (E) não enseja a sua invalidade, mesmo que comum a ambas as partes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > É **nulo** o negócio jurídico quando o <mark style="background:#fff88f">motivo determinante, comum a ambas as partes, for ilícito</mark> (art. 166, III). A **nulidade** (não a anulabilidade) só ocorre quando o motivo ilícito é **comum** às duas partes.
+> > >
+> > > **(A)** e **(B)** chamam de anulabilidade o que é nulidade. **(C)** tira a exigência de o motivo ser comum às partes. **(E)** a ilicitude comum do motivo **gera** invalidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas trocas possíveis na mesma regra: o **tipo** (nulo × anulável) e a **condição** ("comum a ambas as partes"). Você acertou o tipo e perdeu a condição.
+> >
+> > > [!tip] 💡 Macete
+> > > Motivo ilícito só anula o negócio (torna nulo) se **os dois** o conheciam e compartilhavam.
+> >
+> > > [!quote]- 📜 Texto literal — art. 166, CC (via comentário do TEC)
+> > > **Art. 166.** É nulo o negócio jurídico quando:
+> > > I - celebrado por pessoa absolutamente incapaz;
+> > > II - for ilícito, impossível ou indeterminável o seu objeto;
+> > > III - o motivo determinante, comum a ambas as partes, for ilícito;
+> > > IV - não revestir a forma prescrita em lei;
+> > > V - for preterida alguma solenidade que a lei considere essencial para a sua validade;
+> > > VI - tiver por objetivo fraudar lei imperativa;
+> > > VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Fatos e Negócios Jurídicos;]] — **resumiu**: o bizu "Sim InForMo Ob Pro" traz "Motivo e Objeto" como causas de nulidade (linha 575), mas **não** diz que o motivo tem de ser **comum a ambas as partes**.
+> > > **Fonte:** comentário do TEC (art. 166, III, CC) · cofre `MATERIAS/P1 - Direito Civil.md:575`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Auditor Fiscal da Receita Estadual, SEFAZ GO, 2026, #3975721) — Interrupção da prescrição contra o devedor principal prejudica o fiador (art. 204)
+> > De acordo com o Código Civil, a interrupção da prescrição
+> >
+> > (A) <mark style="background:#affad1">prejudica o fiador, quando produzida contra o devedor principal.</mark>
+> > (B) poderá ocorrer tantas vezes quantas se verificarem as causas de interrupção.
+> > (C) ocorre apenas judicialmente, por despacho do juiz que ordena a citação, desde que competente.
+> > (D) operada contra um dos herdeiros do devedor solidário prejudica os outros herdeiros ou devedores, independentemente da natureza da obrigação ou do direito, se divisível ou indivisível.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">por um dos credores solidários não aproveita aos demais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A **interrupção contra o devedor principal prejudica o fiador**: a fiança é obrigação acessória e segue a sorte da principal. O inverso não vale: interromper contra o fiador **não** prejudica o devedor principal.
+> > >
+> > > **(B)** a interrupção só pode ocorrer **uma vez** (art. 202, caput). **(C)** o despacho que ordena a citação interrompe **mesmo se o juiz for incompetente**, e há causas extrajudiciais (protesto cambial, ato de reconhecimento do devedor). **(D)** contra herdeiro de devedor solidário só prejudica os outros se a obrigação for **indivisível**. **(E)** a interrupção por um credor solidário **aproveita** aos demais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem sofre / pratica a interrupção | Efeito (art. 204) |
+> > > | --- | --- |
+> > > | Um dos **credores solidários** | **aproveita** aos outros (§ 1º) |
+> > > | Um dos **devedores solidários** | **envolve** os demais e seus herdeiros (§ 1º) |
+> > > | Um dos **herdeiros** do devedor solidário | **não** prejudica os outros, salvo se obrigação **indivisível** (§ 2º) |
+> > > | O **devedor principal** | **prejudica o fiador** (§ 3º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você marcou a E: a banca escreve "não aproveita aos demais", invertendo o § 1º. Em todo o art. 204 a pergunta é a mesma: o efeito **atravessa** para o outro ou fica **pessoal**?
+> >
+> > > [!quote]- 📜 Texto literal — art. 204, §§ 1º a 3º, CC (via comentário do TEC)
+> > > **§ 1º** A interrupção por um dos credores solidários aproveita aos outros; assim como a interrupção efetuada contra o devedor solidário envolve os demais e seus herdeiros.
+> > > **§ 2º** A interrupção operada contra um dos herdeiros do devedor solidário não prejudica os outros herdeiros ou devedores, senão quando se trate de obrigações e direitos indivisíveis.
+> > > **§ 3º** A interrupção produzida contra o principal devedor prejudica o fiador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **não está no cofre**: o art. 204 não aparece; o art. 202 sim (linhas 657 a 660), mas sem os efeitos para terceiros.
+> > > **Fonte:** comentário do TEC (arts. 202 e 204, CC) · cofre `MATERIAS/P1 - Direito Civil.md:657`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Auditor da Receita Estadual, SEFAZ AP, 2022, #2163326) — Interrupção da prescrição só ocorre uma vez (art. 202)
+> > Interrompida pelo protesto, a prescrição
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">somente poderá ser novamente interrompida pelo despacho do juiz que ordenar a citação.</mark>
+> > (B) somente poderá ser novamente interrompida pela efetiva citação.
+> > (C) poderá ser novamente interrompida por qualquer ato judicial que constitua em mora o devedor.
+> > (D) poderá ser novamente interrompida por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.
+> > (E) <mark style="background:#affad1">não poderá ser interrompida por uma segunda vez.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A interrupção da prescrição <mark style="background:#fff88f">somente poderá ocorrer uma vez</mark>, qualquer que seja a causa. Interrompida pelo protesto, a prescrição **não pode ser interrompida de novo**.
+> > >
+> > > **(A)**, **(B)**, **(C)** e **(D)** dizem que ela "poderá" ser interrompida outra vez por alguma causa. A A parece certa por citar o despacho de citação, que também é causa de interrupção, mas depois do protesto não cabe segunda interrupção.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Escolher a alternativa que cita uma causa **válida** de interrupção (despacho que ordena a citação) sem notar que a pergunta é se cabe **outra** interrupção.
+> >
+> > > [!tip] 💡 Macete
+> > > Interrompeu uma vez, **acabou**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 202, caput, I e II, CC (via comentário do TEC)
+> > > **Art. 202.** A interrupção da prescrição, que somente poderá ocorrer uma vez, dar-se-á:
+> > > I - por despacho do juiz, mesmo incompetente, que ordenar a citação, se o interessado a promover no prazo e na forma da lei processual;
+> > > II - por protesto, nas condições do inciso antecedente;
+> > > III - por protesto cambial;
+> > > IV - pela apresentação do título de crédito em juízo de inventário ou em concurso de credores;
+> > > V - por qualquer ato judicial que constitua em mora o devedor;
+> > > VI - por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.
+> > > **Parágrafo único.** A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava**: a nota traz o art. 202 com "somente poderá ocorrer uma vez" (linha 657).
+> > > **Fonte:** comentário do TEC (art. 202, CC) · cofre `MATERIAS/P1 - Direito Civil.md:657`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TJ MA, 2019, #1009176) — Prescrição: renúncia tácita, alegação e sucessão (arts. 191, 192, 193 e 196)
+> > Em relação à prescrição, considere:
+> > I. Por implicar perda de direito, a renúncia da prescrição só pode ser expressa, vedada a renúncia tácita.
+> > II. A prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita.
+> > III. Os prazos da prescrição, por se tratar de direitos disponíveis, podem ser alterados por acordo das partes.
+> > IV. A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.
+> > Está correto o que consta APENAS em
+> >
+> > (A) ** III** e** IV.**
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">** I, II **e** IV.**</mark>
+> > (C) ** I, II** e** III.**
+> > (D) ** I** e **III.**
+> > (E) <mark style="background:#affad1">** II **e** IV.**</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > São corretos **II** e **IV**. Item **I** erra: a renúncia da prescrição pode ser **expressa ou tácita** (art. 191). Item **III** erra: os prazos de prescrição **não podem ser alterados por acordo** das partes (art. 192).
+> > >
+> > > **II** a prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita (art. 193). **IV** a prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor (art. 196). Você incluiu o item I (acreditou que só se renuncia expressamente) e acertou II e IV.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item I escrito como se a renúncia só pudesse ser expressa "por implicar perda de direito": a lei admite a tácita, que é a que se presume de fatos incompatíveis com a prescrição.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 191, 192, 193 e 196, CC (via comentário do TEC)
+> > > **Art. 191.** A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
+> > > **Art. 192.** Os prazos de prescrição não podem ser alterados por acordo das partes.
+> > > **Art. 193.** A prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita.
+> > > **Art. 196.** A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava, em parte**: o art. 191 está com "pode ser expressa ou tácita" grifado (linha 614); os arts. 192, 193 e 196 não aparecem como texto de lei.
+> > > **Fonte:** comentário do TEC (arts. 191, 192, 193 e 196, CC; Gonçalves, 15. ed.) · cofre `MATERIAS/P1 - Direito Civil.md:614`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista de Gestão em Metrologia e Qualidade Industrial, IPEM PE, 2026, #3821642) — LINDB: vigência, correção antes da vigência e Estados estrangeiros (art. 1º)
+> > Antes de entrar em vigor, ocorreu nova publicação do texto de determinada lei, destinada à correção. Nessa situação, sabendo-se que essa lei não previu o início de sua vigência, em conformidade com a Lei de Introdução às Normas do Direito Brasileiro, para que a referida lei comece a vigorar em todo pais, o prazo de
+> >
+> > (A) quarenta e cinco dias depois de oficialmente publicada começará a correr da nova publicação, ressaltando-se que, nos estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, inicia-se seis meses depois de oficialmente publicada, começando esse prazo, na hipótese de nova publicação do texto destinada à correção, a correr da primeira publicação.
+> > (B) sessenta dias depois de oficialmente publicada começará a correr da primeira publicação, tendo em vista a nova publicação ser destinada apenas à correção, ressaltando-se que, nos estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, inicia-se seis meses depois de oficialmente publicada, começando esse prazo, na hipótese de nova publicação do texto destinada à correção, a correr da primeira publicação.
+> > (C) sessenta dias depois de oficialmente publicada começará a correr da nova publicação, ressaltando-se que, nos estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, inicia-se seis meses depois de oficialmente publicada, começando esse prazo, na hipótese de nova publicação do texto destinada à correção, a correr da nova publicação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">quarenta e cinco dias depois de oficialmente publicada começará a correr da primeira publicação, tendo em vista que a nova publicação é destinada apenas à correção, ressaltando-se que, nos estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, inicia-se três meses depois de oficialmente publicada, começando esse prazo, na hipótese de nova publicação do texto destinada à correção, a correr da primeira publicação.</mark>
+> > (E) <mark style="background:#affad1">quarenta e cinco dias depois de oficialmente publicada começará a correr da nova publicação, ressaltando-se que, nos estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, inicia-se três meses depois de oficialmente publicada, começando esse prazo, na hipótese de nova publicação do texto destinada à correção, a correr da nova publicação.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Sem prazo na lei, ela vigora em todo o país <span class="g-prazo">45 dias</span> depois de publicada; nos **Estados estrangeiros**, a obrigatoriedade (quando admitida) começa <span class="g-prazo">três meses</span> depois. Se, **antes de a lei entrar em vigor**, há nova publicação **destinada à correção**, os prazos <mark style="background:#fff88f">começam a correr da nova publicação</mark>.
+> > >
+> > > **(A)** troca três meses por seis. **(B)** e **(C)** trocam 45 por sessenta dias (e B ainda faz o prazo correr da primeira publicação). **(D)** acerta 45 dias e três meses, mas faz o prazo correr da **primeira** publicação: a correção reinicia a contagem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quatro eixos misturados nas alternativas: 45 × 60 dias, 3 × 6 meses, primeira × nova publicação. Você acertou os números e errou o termo inicial.
+> >
+> > > [!tip] 💡 Macete
+> > > Corrigiu antes de vigorar? **Zera e conta de novo** da nova publicação. Corrigiu depois de vigorar? É **lei nova**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 1º, caput e §§ 1º, 3º e 4º, LINDB (via comentário do TEC)
+> > > **Art. 1º** Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
+> > > **§ 1º** Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada.
+> > > **§ 3º** Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
+> > > **§ 4º** As correções a texto de lei já em vigor consideram-se lei nova.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#1. LINDB - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO]] — **já estava**: 45 dias, três meses para Estados estrangeiros e "correção durante a vacatio: prazo recomeça da nova publicação" (linhas 65, 73 e 74), com a prova FCC SEFAZ-CE Q49 marcada.
+> > > **Fonte:** comentário do TEC (art. 1º, LINDB) · cofre `MATERIAS/P1 - Direito Civil.md:65-74`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Técnico Judiciário, TRT 11ª Região, 2024, #1646963) — LINDB: sanções aplicadas ao agente entram na dosimetria (art. 22, § 3º)
+> > A Lei de Introdução às Normas do Direito Brasileiro também previu situações que envolvem a Administração Pública, sendo que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a decisão administrativa poderá ser adotada para a garantia da ordem pública e da ordem econômica, independentemente das consequências práticas da decisão.</mark>
+> > (B) <mark style="background:#affad1">as sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.</mark>
+> > (C) orientações gerais são as interpretações e especificações contidas em atos públicos de caráter específico ou em jurisprudência judicial ou administrativa unânime.
+> > (D) o agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou culpa.
+> > (E) a edição de atos normativos por autoridade administrativa deverá ser precedida de consulta pública por meio presencial e virtual.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As **sanções já aplicadas ao agente** devem ser <mark style="background:#fff88f">levadas em conta na dosimetria</mark> das demais sanções de **mesma natureza** e relativas ao **mesmo fato** (art. 22, § 3º): evita punir duas vezes pelo mesmo fato.
+> > >
+> > > **(A)** o art. 20 manda considerar as **consequências práticas** da decisão baseada em valores abstratos (ordem pública, ordem econômica). **(C)** orientações gerais são atos de caráter **geral** e jurisprudência **majoritária** (art. 24). **(D)** o agente responde por **dolo ou erro grosseiro**, não por culpa (art. 28). **(E)** a consulta pública é **facultativa** ("poderá"), preferencialmente eletrônica, e não vale para atos de mera organização interna (art. 29).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Artigo | Regra | Troca da banca |
+> > > | --- | --- | --- |
+> > > | 20 | decisão com valores abstratos exige **consequências práticas** | "independentemente" das consequências |
+> > > | 22, § 3º | sanção aplicada entra na **dosimetria** das demais | — |
+> > > | 24, parágrafo único | orientações gerais: atos de caráter **geral**, jurisprudência **majoritária** | "específico" e "unânime" |
+> > > | 28 | responde por **dolo ou erro grosseiro** | "dolo ou culpa" |
+> > > | 29 | consulta pública **poderá** preceder, preferencialmente eletrônica, salvo mera organização interna | "deverá", presencial e virtual |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > **Reincidência:** em 08/10 você errou a mesma ideia ("LINDB: responsabilidade do agente e dosimetria, arts. 20 a 28"). A A, que você marcou, copia o art. 20 e tira o "consequências práticas".
+> >
+> > > [!tip] 💡 Macete
+> > > Dosimetria = **somar o que já foi punido**; valores abstratos = **olhar as consequências**.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 20, 22, § 3º, 24, parágrafo único, 28 e 29, LINDB (via comentário do TEC)
+> > > **Art. 20.** Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.
+> > > **Art. 22, § 3º** As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.
+> > > **Art. 24, parágrafo único.** Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos de caráter geral ou em jurisprudência judicial ou administrativa majoritária, e ainda as adotadas por prática administrativa reiterada e de amplo conhecimento público.
+> > > **Art. 28.** O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.
+> > > **Art. 29.** Em qualquer órgão ou Poder, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, poderá ser precedida de consulta pública para manifestação de interessados, preferencialmente por meio eletrônico, a qual será considerada na decisão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#1.8. DIREITO PÚBLICO E SEGURANÇA JURÍDICA**]] — **resumiu**: o heading traz os arts. 20, 21, 23, 26 e 27, mas **não** os arts. 22, 24, 28 e 29 (linhas 312 a 323). Ponte: o mesmo tema foi errado em 08/10 em [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]].
+> > > **Fonte:** comentário do TEC (arts. 20, 22, 24, 28 e 29, LINDB) · cofre `MATERIAS/P1 - Direito Civil.md:312-323`
+>
+> > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TRT 14ª Região, 2022, #2238123) — LINDB: compromisso só produz efeitos a partir da publicação oficial (art. 26)
+> > Nos termos do Decreto-lei nº 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro), para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, a autoridade administrativa poderá, após oitiva do órgão jurídico e, quando for o caso, após realização de consulta pública, e presentes razões de relevante interesse geral, celebrar compromisso com os interessados, observada a legislação aplicável. Referido compromisso
+> >
+> > (A) <mark style="background:#affad1">só produzirá efeitos a partir de sua publicação oficial.</mark>
+> > (B) buscará solução jurídica compatível com interesses individuais.
+> > (C) poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">deverá prever com clareza as obrigações das partes e o prazo para seu cumprimento, exceto sanções aplicáveis em caso de descumprimento, vez que estas últimas decorrem de norma legal específica.</mark>
+> > (E) não será possível para eliminar irregularidade, incerteza jurídica ou situação contenciosa no caso de expedição de licença.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O **compromisso** com os interessados <mark style="background:#fff88f">só produzirá efeitos a partir de sua publicação oficial</mark> (art. 26, caput). Ele busca solução compatível com os **interesses gerais** e **deve prever com clareza** as obrigações, o prazo **e as sanções** em caso de descumprimento.
+> > >
+> > > **(B)** a solução é compatível com os interesses **gerais**, não individuais. **(C)** o compromisso **não pode** conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral. **(D)** as **sanções também** têm de estar previstas com clareza (você marcou a que as exclui). **(E)** cabe compromisso **inclusive** no caso de expedição de licença.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > **Reincidência:** em 29/09 você também errou o compromisso (art. 26) em LINDB. A D soa razoável ("sanção vem da lei"), mas o inciso IV do § 1º inclui as sanções entre o que o compromisso deve prever.
+> >
+> > > [!quote]- 📜 Texto literal — art. 26, caput e § 1º, LINDB (via comentário do TEC)
+> > > **Art. 26.** Para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, inclusive no caso de expedição de licença, a autoridade administrativa poderá, após oitiva do órgão jurídico e, quando for o caso, após realização de consulta pública, e presentes razões de relevante interesse geral, celebrar compromisso com os interessados, observada a legislação aplicável, o qual só produzirá efeitos a partir de sua publicação oficial.
+> > > **§ 1º** O compromisso referido no caput deste artigo:
+> > > I - buscará solução jurídica proporcional, equânime, eficiente e compatível com os interesses gerais;
+> > > III - não poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral;
+> > > IV - deverá prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#1.8. DIREITO PÚBLICO E SEGURANÇA JURÍDICA**]] — **já estava**: o art. 26, com "só produzirá efeitos a partir de sua publicação oficial" e os três pontos do compromisso, inclusive as sanções (linhas 318 a 322). Ponte: o art. 26 foi errado em 29/09 em [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]].
+> > > **Fonte:** comentário do TEC (art. 26, LINDB) · cofre `MATERIAS/P1 - Direito Civil.md:318-322`

@@ -1835,8 +1835,11 @@
 > > A descreve corretamente a condescendência criminosa (CP art. 320). B descreve o peculato mediante erro de outrem (art. 313), não o culposo; C erra ao exigir o funcionário 'autorizado' como sujeito passivo (o art. 313-B pune o funcionário que altera sem autorização; o sujeito passivo é o Estado); D erra porque a reparação antes da sentença extingue a punibilidade só no peculato culposo (art. 312, §3º); E descreve a advocacia administrativa (art. 321), não o tráfico de influência (art. 332).
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: P1 - Penal l.644 ('Crimes contra a Administração Pública') e l.699 estão vazios (VINTEUM: 23,1% do peso de Penal, dom 0): sugerir /absorver-pdf de CP arts. 312 a 327 e 332 (peculato, condescendência, advocacia administrativa x tráfico de influência). Nada é marcado.
-> > **Fonte:** CP arts. 320, 332 e 313-B confirmados por busca em planalto.gov.br/senado (Decreto-Lei 2.848/1940); arts. 312, 313 e 321 conhecimento próprio, texto não aberto nesta sessão (planalto fora do ar)
+> > [[P1 - Penal#Peculato (arts. 312 e 313 do CP)]] — marcado (callout `Prova anterior`)
+> > [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]] — marcado (callout `Prova anterior`)
+> > [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]] — marcado (callout `Prova anterior`)
+> > [[P1 - Penal#Tráfico de influência e corrupção ativa (arts. 332 e 333 do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (headings acima; o trecho está no callout `Prova anterior` de cada nota). Arts. 312, 313, 313-A, 313-B, 320, 321 e 332 conferidos no texto do Planalto salvo na inbox. Todas as alternativas da questão estão agora cobertas na Penal
 
 ### Q78
 
@@ -1859,8 +1862,7 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] — marcado (callout `Prova anterior`)
 > > [[P1 - Penal#- Extinção da punibilidade.]] — vizinho
-> > — parcial: Nota Penal não trata a irretroatividade da lei mais gravosa nem o art. 115 (heading 'Extinção da punibilidade' l.631 é só imagem): sugerir /absorver-pdf de CP arts. 107 a 120 (prescrição) incluindo a Lei 15.160/2025 (art. 115 e art. 65, I).
-> > **Fonte:** MATERIAS/P1 - Penal.md:56-63 (rótulo novatio legis in prejus, sem dizer que não retroage); Lei 15.160/2025 e art. 115: https://www2.camara.leg.br/legin/fed/lei/2025/lei-15160-3-julho-2025-797687-publicacaooriginal-175804-pl.html e https://www.gov.br/mulheres/pt-br/central-de-conteudos/noticias/2025/julho/crimes-sexuais-contra-mulheres-nao-terao-mais-prescricao-reduzida-e-nem-atenuantes-de-idade
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading `Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)`; quadro de sucessão de leis penais, irretroatividade da *lex gravior* e callout `Prova anterior` com remissão direta à Q78). CF art. 5º, XL; CP arts. 1º e 2º; Lei 15.160/2025 (art. 115 do CP).
 
 ### Q79
 

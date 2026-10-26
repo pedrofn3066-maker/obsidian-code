@@ -521,6 +521,15 @@ back: **Sistemas de monitoramento para segurança e preservação de logradouros
 >
 > § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, “b”; e IV do caput, serão não cumulativas.
 
+**SV 62: LC 70/1991 é complementar só na forma** *(STF, export de súmulas, p. 1)*
+
+- <mark style="background:#fff88f">É legítima a revogação</mark> da isenção do art. 6º, II, da LC 70/1991 pelo art. 56 da Lei 9.430/1996, porque a LC 70/1991 é <mark style="background:#fff88f">apenas formalmente complementar, mas materialmente ordinária</mark> quanto aos dispositivos da contribuição social que ela instituiu. *(SV 62, p. 1)*
+- ⚠️ A tese vale para os dispositivos da LC 70/1991 sobre a contribuição social por ela instituída, não para toda lei complementar.
+- Acórdão: PSV 27, DJE de 06/02/2025 *(p. 11)*.
+
+> [!quote]- Texto literal: Súmula Vinculante 62 (STF, export de súmulas de 25/10/2026, p. 1)
+> É legítima a revogação da isenção estabelecida no art. 6º, II, da Lei Complementar 70/1991 pelo art. 56 da Lei 9.430/1996, dado que a LC 70/1991 é apenas formalmente complementar, mas materialmente ordinária com relação aos dispositivos concernentes à contribuição social por ela instituída.
+
 **Art. 8º, IV: contribuição do sistema confederativo**
 
 A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição que, para a categoria profissional, é descontada em folha para custear o sistema confederativo da representação sindical, <mark style="background:#fff88f">independentemente da contribuição prevista em lei</mark>. *(CF/88, ed. Senado 2026, p. 19)*
@@ -556,6 +565,8 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 > - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: certidões de regularidade fiscal, assunto vizinho ao § 3º do art. 195.
 > - [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]]: o inciso V e os §§ 15 a 18.
 > - [[ERRO DIREITO TRIBUTÁRIO#27/09]]: errou em 27/09 (CEBRASPE, SEFAZ-AC) a questão da contribuição confederativa.
+> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: as funções da lei complementar no art. 146; a SV 62 trata de uma LC que só é complementar na forma.
+> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: onde ficam as demais SV tributárias do cofre; a SV 62 (de 2024) não estava na lista do resumo.
 
 ## Limitações ao Poder de Tributar; 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -1942,6 +1953,27 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > III - por qualquer ato judicial que constitua em mora o devedor;
 > IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
 
+**SV 8: DL 1.569/1977 e Lei 8.212/1991 não podem tratar de prescrição e decadência** *(STF, export de súmulas, p. 4)*
+
+- <mark style="background:#fff88f">São inconstitucionais</mark> o parágrafo único do art. 5º do Decreto-Lei 1.569/1977 e os arts. 45 e 46 da Lei 8.212/1991, que tratam de <mark style="background:#fff88f">prescrição e decadência de crédito tributário</mark>. *(SV 8, p. 4)*
+- ⚠️ A SV declara a inconstitucionalidade desses dispositivos; os prazos de 5 anos desta tabela vêm dos arts. 173 e 174 do CTN, não da súmula.
+- Debate de aprovação: DJe nº 172, de 12/09/2008 *(p. 14)*.
+
+> [!quote]- Texto literal: Súmula Vinculante 8 (STF, export de súmulas de 25/10/2026, p. 4)
+> São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário.
+
+> [!tip]- Lupa: SV 8, quem pode mexer em prescrição e decadência
+> **A ideia em uma frase:** prescrição e decadência tributárias são normas gerais que a Constituição reserva à lei complementar, e por isso um decreto-lei e uma lei ordinária não podiam disciplinar esses temas.
+>
+> **Passo a passo:**
+> 1. Identifique o assunto: a norma mexe em prescrição ou decadência de crédito tributário?
+> 2. Identifique o veículo: DL 1.569/1977 e Lei 8.212/1991 não são lei complementar. O art. 146, III, “b”, da CF (ver Ponte) põe “prescrição e decadência tributários” entre as normas gerais da lei complementar.
+> 3. Conclua: assunto reservado + veículo errado = inconstitucional, que é o que a SV 8 declara para os dispositivos citados.
+>
+> *Exemplo ilustrativo (sem lastro):* um decreto estadual que fixasse para o ICMS um prazo de decadência diferente do do CTN seria barrado pelo mesmo raciocínio: o prazo é matéria de lei complementar, não de decreto.
+>
+> **O erro clássico:** trocar “lei complementar” por “lei ordinária” como veículo adequado; ou ler a SV como se ela fixasse os prazos (ela só derruba os dispositivos listados).
+
 > [!tip]- Lupa: decadência, prescrição e o prazo de homologação
 > **A ideia em uma frase:** os três prazos usam "5 anos", mas contam de pontos diferentes e cobrem etapas diferentes: constituir o crédito (decadência) e cobrá-lo (prescrição).
 >
@@ -1956,6 +1988,8 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 > [!info]- Ponte
 > - [[P1 - Direito Civil#- Prescrição e decadência;]]: os mesmos institutos no direito privado; o CTN tem prazos e termos próprios.
+> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: texto literal do art. 146, III, “b”, que reserva à lei complementar as normas gerais sobre prescrição e decadência tributárias; é o dispositivo por trás da SV 8.
+> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: lista das SV tributárias do resumo VINTEUM; a SV 8 não estava nela.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q3 (Específicos), Q7 (Específicos)
 > **Q3 (Específicos, gab. D · oficial, definitivo)**

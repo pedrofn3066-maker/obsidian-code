@@ -77,6 +77,37 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/10
+
+> [!calendar]- 📅 25/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/10 12:21 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — antes de sustar o ato, o TCU assina prazo
+> > Verificada ilegalidade em ato de órgão fiscalizado, a ordem de atuação do TCU prevista na Constituição Federal é:
+> >
+> > (A) <mark style="background:#affad1">assinar prazo para o órgão adotar as providências; se não atendido, sustar a execução do ato impugnado.</mark>
+> > (B) sustar a execução do ato; se o órgão recorrer, assinar prazo para a correção.
+> > (C) assinar prazo; se não atendido, solicitar ao Congresso que susta o ato.
+> > (D) comunicar ao Congresso, que fixa o prazo; depois, o TCU susta o ato.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">sustar o ato de imediato, pois a fixação de prazo só se aplica a contratos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O TCU primeiro <span class="g-prazo">dá um prazo</span> para o órgão corrigir; só <mark style="background:#fff88f">se não for atendido</mark> ele susta o ato, e depois comunica a Câmara e o Senado. A fixação de prazo vale para **qualquer** ilegalidade, não só para contrato.
+> > >
+> > > **(B)** inverte a ordem. **(C)** no ato, o TCU susta sozinho; o Congresso só entra no contrato. **(D)** o prazo é fixado pelo próprio TCU. **(E)** o prazo é o passo 1 também no ato; "se não atendido" é condição para sustar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você acertou quem susta (ato × contrato, itens 1 e 2 do lote) e errou a **ordem**: pulou o prazo. A banca cobra o "se não atendido" como condição, então o item que manda sustar "de imediato" é falso. A nota de Administrativo só traz o "se não atendido" e não traz o inciso IX.
+> >
+> > > [!quote]- 📜 Texto literal — art. 71, IX e X, CF (`.vault-meta/pdf-md/CF88_EC139_livro.atualizada.md`, linhas 2031 a 2033)
+> > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+> > > X - sustar, <span class="g-cond">se não atendido</span>, a execução do ato impugnado, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz "sustar, se não atendido" (linha 343), mas **não traz o inciso IX** (assinar prazo). Texto literal em [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]].
+> > >
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343` · `MATERIAS/P1 - Direito Constitucional.md:2402-2403` · CF (pdf-md, linhas 2031 a 2033). O lastro é o dispositivo, não o item.
+
 ### 24/10
 
 > [!calendar]- 📅 24/10/2026 (10 dúvidas · clique para expandir)
@@ -388,57 +419,119 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
+>
+> >
 >
 > > > Em auditoria, o Tribunal de Contas da União identifica ilegalidade em contrato de uma autarquia federal, e o prazo que ele assinou para a correção não é cumprido. Nessa situação:
 >
+> >
+>
 > > > A) 🟥 o Tribunal susta o contrato diretamente e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
 >
 > > > B) 🟩 o Congresso Nacional adota a sustação do contrato e solicita ao Poder Executivo as medidas cabíveis.
 >
+> >
+>
 > > > C) o Poder Executivo susta o contrato por determinação do Tribunal.
+>
+> >
 >
 > > > D) o Tribunal só pode representar ao Poder competente, sem decidir em nenhuma hipótese.
 >
+> >
+>
 > > > E) o Poder Judiciário deve ser acionado antes de qualquer medida do Congresso Nacional.
 >
+> >
+>
 > > >
+>
+> >
 >
 > > > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
 >
+> >
+>
 > > >
+>
+> >
 >
 > > > > [!success] ✅ Resposta — contrato: a sustação é do Congresso, não do TCU
 >
+> >
+>
 > > > > Com **contrato**, o TCU <span class="g-cond">não susta</span>: a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso Nacional</mark>, que pede de imediato as medidas ao Executivo. Só se em <span class="g-prazo">90 dias</span> ninguém agir é que o Tribunal decide. O "susta e comunica a Câmara e o Senado" da A é a regra do **ato**.
+>
+> >
 >
 > > > >
 >
+> >
+>
 > > > > **(C)** o Executivo recebe o pedido do Congresso, não susta por ordem do Tribunal. **(D)** o Tribunal decide depois dos 90 dias. **(E)** não há etapa judicial prévia.
 >
+> >
+>
 > > >
+>
+> >
 >
 > > > > [!warning] ⚠️ Pegadinha da banca
 >
+> >
+>
 > > > > Quarta vez no mesmo ponto (24/09, TEC de hoje, lote 11 e agora). A A copia a frase do ato ("susta e comunica a Câmara e o Senado") e a aplica ao contrato. Pergunte sempre primeiro: é **ato** ou **contrato**?
 >
+> >
+>
 > > >
+>
+> >
 >
 > > > > [!quote]- 📜 Texto literal — art. 71, X, §§ 1º e 2º, CF (via nota de Constitucional)
 >
+> >
+>
 > > > > X - sustar, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+>
+> >
 >
 > > > > § 1º <span class="g-cond">No caso de contrato</span>, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
 >
+> >
+>
 > > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> >
 >
 > > >
 >
+> >
+>
 > > > > [!info] 🔗 Na matéria
+>
+> >
 >
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz a regra (linhas 343 e 351), mas não diz que o Congresso é quem adota a sustação do contrato.
 >
+> >
+>
 > > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365`. O lastro é o dispositivo, não o item.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -450,7 +543,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > Sobre a atuação do Tribunal de Contas da União diante de uma ilegalidade apurada, é correto afirmar:
+>
+> >
+>
+> >
 >
 > >
 >
@@ -458,7 +559,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > B) se a ilegalidade estiver em contrato, o Tribunal susta a execução diretamente, do mesmo modo que faz com os atos.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -466,7 +575,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > D) 🟩 não atendido o prazo assinado para corrigir a ilegalidade, o Tribunal susta a execução do ato impugnado e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -474,7 +591,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -482,7 +607,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -490,7 +623,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > O Tribunal de Contas primeiro <span class="g-prazo">assina prazo</span> para corrigir; <mark style="background:#fff88f">não atendido, susta o ato impugnado por conta própria</mark> e só <span class="g-comp">comunica</span> a Câmara e o Senado. O contrato é a exceção: a sustação é adotada <span class="g-comp">pelo Congresso</span>, que pede as medidas ao Executivo; se em <span class="g-prazo">90 dias</span> ninguém agir, <mark style="background:#fff88f">o Tribunal decide</mark>.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -498,11 +639,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > **(A)** inventa uma autorização prévia que a Constituição não exige para sustar ato. **(B)** trata contrato como ato. **(C)** quem adota a sustação do contrato é o Congresso, não o Executivo. **(E)** passados os 90 dias, o Tribunal decide; não arquiva.
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -510,11 +663,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > Terceira vez no mesmo ponto (24/09, hoje no TEC e agora): em vez de errar o contrato, desta vez você pôs o Congresso como pré-requisito do ato. A regra é a mesma: **ato** = TCU sozinho; **contrato** = Congresso, depois Executivo, e só aí o TCU.
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -522,7 +687,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+>
+> >
+>
+> >
 >
 > >
 >
@@ -530,7 +703,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > § 1º No caso de contrato, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -538,7 +719,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -546,7 +735,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
+>
+> >
+>
+> >
 >
 > >
 >

@@ -1647,11 +1647,11 @@
 > **Gabarito:** 🟩 D (preliminar) · **Minha resolução:** — (só gabarito aceito; sem fonte independente)
 >
 > > [!success] ✅ Resposta — D
-> > Gabarito: <mark style="background:#fff88f">a falsificação pode ser por fabricação ou por alteração</mark>. As demais criam culpa, mão própria, crime material ou exigência de uso, que o tipo (art. 293, CP) não traz. Não conferi o texto do artigo; sem nota de Direito Penal sobre o tema.
+> > Gabarito: <mark style="background:#fff88f">a falsificação pode ser por fabricação ou por alteração</mark>. As demais criam culpa, mão própria, crime material ou exigência de uso, que o tipo (art. 293, CP) não traz. O texto do art. 293 foi conferido no CP do Planalto salvo na inbox: o caput fala em falsificar, "fabricando-os ou alterando-os".
 >
 > > [!info] 🔗 Na matéria
-> > — lacuna: art. 293 do CP não está no cofre.
-> > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
+> > [[P1 - Penal#Títulos e papéis públicos (arts. 293 a 295 do CP)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** gabarito preliminar da FCC; art. 293 conferido no texto do Planalto salvo na inbox (cofre `MATERIAS/P1 - Penal.md`, heading acima; o trecho está no callout `Prova anterior` da nota)
 
 ### Q73
 

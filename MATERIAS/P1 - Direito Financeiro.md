@@ -268,7 +268,7 @@ Os créditos adicionais têm vigência **restrita ao exercício** em que forem a
 > [!quote]- Texto literal: Art. 41 e Art. 43, §§2º-3º (Lei 4.320, p. 20-21)
 > Art. 41 Os créditos adicionais classificam-se em: I - suplementares, os destinados a reforço de dotação orçamentária; II - especiais, os destinados a despesas para as quais não haja dotação orçamentária específica; III - extraordinários, os destinados a despesas urgentes e imprevistas, em caso de guerra, comoção intestina ou calamidade pública.
 >
-> § 2º Entende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, conjugando-se, ainda, os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas.
+> § 2º Entende-se por superavit financeiro a diferença positiva entre o ativo financeiro e o passivo financeiro, <mark style="background:#fff88f">conjugando-se, ainda, os saldos dos créditos adicionais transferidos e as operações de crédito a eles vinculadas</mark>.
 >
 > § 3º Entende-se por excesso de arrecadação, para os fins deste artigo, o saldo positivo das diferenças acumuladas mês a mês, entre a arrecadação prevista e a realizada, considerando-se, ainda, a tendência do exercício.
 
@@ -310,7 +310,7 @@ Salvo determinação em contrário da lei instituidora, o **saldo positivo** do 
 > [!quote]- Texto literal: Arts. 71 e 73 (Lei 4.320, p. 25)
 > Artigo 71. Constitui fundo especial o produto de receitas especificadas que, por lei, se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
 >
-> Artigo 73. Salvo determinação em contrário da lei que o instituiu, o saldo positivo do fundo especial apurado em balanço será transferido para o exercício seguinte, a crédito do mesmo fundo.
+> Artigo 73. <span class="g-cond">Salvo determinação em contrário da lei que o instituiu</span>, o <mark style="background:#fff88f">saldo positivo do fundo especial apurado em balanço será transferido para o exercício seguinte, a crédito do mesmo fundo</mark>.
 
 > [!tip]- Lupa: fundo especial x princípio da não afetação de receitas
 > **A ideia em uma frase:** o fundo especial é uma das exceções legítimas à vedação de vincular receita de imposto a órgão, fundo ou despesa.

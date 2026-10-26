@@ -990,9 +990,10 @@
 > > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/90, antes do lançamento definitivo do tributo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — vizinho · o § 4º da LC 105 (inquérito e processo); a regra decisiva é a SV 24 (wiki)
+> > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — marcado (callout `Prova anterior`)
 > > [[Sumulas Vinculantes - Direito Tributario]] — vizinho · SV 24
-> > **Fonte:** wiki `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:30`; cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:498`
+> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — vizinho · o § 4º da LC 105 (inquérito e processo); a regra decisiva é a SV 24 (wiki)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota, com a SV 24 do STF); wiki `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:30`; `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:498`
 
 ### Q45
 

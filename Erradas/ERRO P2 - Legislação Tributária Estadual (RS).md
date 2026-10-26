@@ -13,6 +13,7 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 - **Interdependência de empresas (Lei 8.820, art. 2º, III):** na primeira `/aula` (21/10) troquei "cônjuges ou filhos **menores**" por "filhos maiores". O detalhe fino das listas é onde escorrego, não a estrutura.
 - **Momentos do fato gerador do ITCD (24/10):** troco o inciso (doação × causa mortis) e o fato residual ("formalização" por "registro"); também marquei Errado em item literal. Antes de responder, pergunte a qual tributo (doação ou causa mortis) pertence a data.
+- **Usufruto no ITCD (25/10):** na doação, marquei que só a instituição do usufruto gera fato gerador e esqueci que a **extinção** (consolidação da propriedade) também gera. Quando a regra vier "só um ou só outro", confira se a lei tem os dois pares.
 
 ---
 
@@ -23,6 +24,40 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 25/10
+
+> [!calendar]- 📅 25/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/10 · Legislação Tributária Estadual (RS) · Treino de ITCD: incidência (estilo FCC, item ilustrativo, sem lastro de prova) — usufruto: instituição e extinção
+> > (Assinale a correta) Segundo a Lei 8.821/89, na transmissão por doação, sobre o usufruto:
+> > <mark style="background:rgba(0,200,0,0.25)">A) A instituição do usufruto convencional e a consolidação da propriedade com a extinção do usufruto são fatos geradores distintos, cada um na sua data.</mark>
+> > B) Só a extinção do usufruto gera fato gerador; a instituição do usufruto convencional não é tributada.
+> > <mark style="background:rgba(255,0,0,0.25)">C) Só a instituição do usufruto convencional gera fato gerador; a extinção do usufruto não.</mark>
+> > D) A extinção do usufruto gera fato gerador na data do registro da baixa do usufruto no cartório.
+> > E) A extinção do usufruto é transmissão causa mortis, com fato gerador na data da abertura da sucessão.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Usufruto tem **dois momentos tributáveis** na doação: quando nasce (a instituição) e quando acaba e o dono pleno volta a ter tudo (a consolidação da propriedade). Quem se despede do usufruto também paga, na data em que a propriedade se consolida. Nenhum dos dois momentos exclui o outro.
+> > > **(C)** esquece o segundo momento: a <span class="g-cond">extinção do usufruto</span> também é fato gerador. **(B)** faz o inverso e nega a instituição. **(D)** troca a consolidação por "registro". **(E)** joga a extinção na causa mortis, mas é momento da doação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doação: usufruto | Data do fato gerador |
+> > > | --- | --- |
+> > > | Usufruto convencional | instituição do usufruto |
+> > > | Extinção de usufruto, uso, habitação, servidões | <span class="g-cond">fato ou ato que consolida a propriedade</span> |
+> > > | Usufruto simultâneo com acrescer | morte de um dos usufrutuários |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferece uma regra "do tipo ou um ou outro" (só a instituição, ou só a extinção) para quem lembra de um momento e esquece o par. Na lei os dois existem, em alíneas separadas.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 4º, II, "a" e "b" (p. 2)
+> > > a) na data da instituição do usufruto convencional; b) na data em que ocorrer o fato ou ato jurídico determinante da consolidação da propriedade, tal como nas hipóteses de extinção dos direitos de usufruto, de uso, de habitação e de servidões;
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`, `:5109-5111`)
+> > > **Fonte:** nota linha 5058, 5109–5111; Lei 8.821, art. 4º, II, "a" e "b" (`.vault-meta/pdf-md/LEIN8821DE27DEJANEIRODE1989doc.md`, art. 4º)
 
 ### 24/10
 

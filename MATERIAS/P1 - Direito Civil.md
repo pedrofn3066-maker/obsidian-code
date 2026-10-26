@@ -611,7 +611,20 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 ![](https://cdn.tecconcursos.com.br/img/teoria/importante.png)
 <font color="#ff0000">Pela prescrição se perde o direito de resolver a pendência judicialmente. </font>Todavia, <font color="#245bdb">o direito material em si permanece existindo</font>, só que sem proteção jurídica para solucioná-lo. Para exemplificar, temos aquele que paga uma dívida prescrita. Pelo fato da dívida ainda existir, aquele que pagou não pode pedir a restituição do valor.
 
-Art. 191 do CC - A renúncia da <font color="#ff0000">prescrição</font> <mark style="background:rgba(240, 200, 0, 0.2)">pode ser expressa ou tácita</mark>, <mark style="background:#fdbfff">e só valerá, sendo feita, sem prejuízo de terceiro</mark>, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
+Art. 189 do CC - Violado o direito, nasce para o titular a <mark style="background:rgba(255,0,0,0.25)"><mark style="background:#fff88f">pretensão</mark></mark>, a qual se extingue, pela prescrição, nos prazos a que aludem os <span class="g-num">arts. 205 e 206</span>.
+
+Art. 205 do CC - A prescrição ocorre em <span class="g-prazo">dez anos</span>, quando a lei não lhe haja fixado prazo menor.
+
+> [!tip]- Lupa: como separar prescrição de decadência
+> A prescrição extingue a **pretensão** (poder de exigir uma prestação do outro: pagar, indenizar). A decadência extingue o **direito potestativo** (poder de mudar a situação jurídica sozinho, em que o outro só se sujeita: anular, rescindir).
+> **Macete:** cobrar → prescrição; desfazer → decadência. Os prazos de prescrição ficam numa lista fechada (arts. 205 e 206); os de decadência ficam soltos dentro de cada instituto (ex.: art. 178, anulação do negócio, 4 anos).
+> Exemplo ilustrativo (sem lastro): aluguel não pago, quero cobrar → prescrição; assinei por dolo, quero anular → decadência.
+> Critério pretensão × direito potestativo: doutrina, não está no CC.
+
+> [!info]- Ponte
+> [[ERRO DIREITO CIVIL#26/10]] — dúvida respondida com o quadro completo prescrição × decadência.
+
+Art. 191 do CC - A renúncia da <font color="#ff0000">prescrição</font> <mark style="background:rgba(240, 200, 0, 0.2)">pode ser expressa ou tácita</mark>, <mark style="background:#fdbfff">e só valerá, sendo feita, sem prejuízo de terceiro</mark>, <mark style="background:rgba(255,0,0,0.25)">depois que a prescrição se consumar</mark>; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.
 
 ![[Captura de Tela 2026-08-28 às 07.51.12.png]]
 
@@ -667,6 +680,19 @@ Vejamos o art. 202 do CC.
 | **CAUSAS SUSPENSIVAS / IMPEDITIVAS**                                                                                                        | **CAUSAS INTERRUPTIVAS**        |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
 | 1) situações pessoais;<br><br>2) pendendo condição suspensiva;<br><br>3) não estando vencido o prazo; e<br><br>4) pendendo ação de evicção. | 1) atos praticados pelo credor. |
+
+
+**DECADÊNCIA (arts. 207 a 211 do CC)**
+
+Art. 207 do CC - Salvo disposição legal em contrário, <span class="g-cond">não se aplicam à decadência</span> as normas que impedem, suspendem ou interrompem a prescrição.
+
+Art. 208 do CC - Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I.
+
+Art. 209 do CC - É <span class="g-cond">nula</span> a renúncia à decadência fixada em lei.
+
+Art. 210 do CC - Deve o juiz, <span class="g-cond"><mark style="background:rgba(255,0,0,0.25)">de ofício</mark></span>, conhecer da decadência, quando estabelecida por lei.
+
+Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação.
 
 
 # Bloco B:

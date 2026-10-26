@@ -41,6 +41,7 @@ O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skill
 - `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
 - `/absorver-pdf` e `/absorver-provas` — absorvem PDF ou prova antiga, **propondo antes de escrever**.
+- `/reescrever-fonte-primaria` — reescreve notas de `MATERIAS/` a partir da lei e da norma oficial para tirar a derivação de cursos (Estratégia, Guruja, TEC), **propondo a tabela antes de gravar**. Estado e fila da Penal em `.agents/skills/reescrever-fonte-primaria/references/estado-penal.md`.
 
 Antes de executar um desses, leia o `SKILL.md` dele: as regras estão lá.
 

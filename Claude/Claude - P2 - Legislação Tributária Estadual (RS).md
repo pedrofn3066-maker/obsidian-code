@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/10
+
+> [!question]- 25/10/2026 · Legislação Tributária Estadual (RS) · ITCD: usufruto, instituição e extinção na doação (Lei 8.821, art. 4º, II, "a" e "b")
+> **Pergunta:** erro da `/aula`: marquei "só a instituição do usufruto convencional gera fato gerador; a extinção não".
+>
+> **Explicação do Tutor:**
+> O ==usufruto== tem dois momentos tributáveis na doação: a <span class="g-cond">instituição</span> (quando nasce) e a <span class="g-cond">consolidação da propriedade</span> (quando se extingue e o dono volta a ter tudo). São alíneas separadas e um não exclui o outro. Se a regra vier "só um ou só outro", desconfie.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação (doação) | Data |
+> > | --- | --- |
+> > | Usufruto convencional | instituição |
+> > | Extinção de usufruto, uso, habitação, servidões | consolidação da propriedade |
+> > | Usufruto simultâneo com acrescer | morte de um dos usufrutuários |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5058`) · grifado em vermelho agora
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#25/10]]
+
 ### 24/10
 
 > [!question]- 24/10/2026 · Legislação Tributária Estadual (RS) · ITCD: antecipação de legítima na doação (Lei 8.821, art. 4º, II, "c")
