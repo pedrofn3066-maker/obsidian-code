@@ -2,7 +2,7 @@
 """
 Fechamento de domingo: congela, para a semana que começa na segunda, o que o
 Ganho potencial, a Fila de reforço e o edital dizem — e grava em
-Questoes/Paineis/Fechamento da semana.md. O PY/plano-dia.py lê essa nota.
+Painel/Fechamento da semana.md. O PY/plano-dia.py lê essa nota.
 
 O que o fechamento decide (a grade NÃO é reescrita — ela continua sendo o piso):
   1. Ranking de blocos por ganho potencial (pontos × quanto falta até 85%).
@@ -27,7 +27,7 @@ _spec = importlib.util.spec_from_file_location("plano_dia", AQUI / "plano-dia.py
 pd = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(pd)
 
-SAIDA = pd.VAULT / "Questoes" / "Paineis" / "Fechamento da semana.md"
+SAIDA = pd.VAULT / "Painel" / "Fechamento da semana.md"
 
 # ---------------------------------------------------------------------------
 # CONFIGURAÇÃO — mesmos números do painel Ganho potencial.md (Dataview). Se mudar

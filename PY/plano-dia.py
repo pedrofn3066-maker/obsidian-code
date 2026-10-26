@@ -12,7 +12,7 @@ slot do dia, por subtópico da matéria que a Grade Semanal marca para o slot.
 Até SANTOS_ATE (18/10/2026), os slots de Santos só sugerem tópicos do edital de Santos (modo Santos),
 com o roteiro da reta final (ROTEIRO_RETA_FINAL) dando ×1,5 ao assunto da fase do dia.
 A partir de RS_DESDE (19/10/2026), vale o foco SEFAZ-RS (FCC): ciclo, fases e a tabela "SEFAZ-RS" da
-Grade Semanal (Questoes/Slots (Grade Semanal).md). Modo normal, sem checklist de edital, até o edital sair.
+Grade Semanal (Painel/Slots (Grade Semanal).md). Modo normal, sem checklist de edital, até o edital sair.
 
 Meta do Guruja: SEFAZ RS/Meta Guruja.md (captura, janela, feitas, agenda) põe cada atividade pendente no topo
 do slot (bloco "Meta Guruja", com caderno e link do TEC); o roteiro do cofre usa o tempo que sobra.
@@ -21,12 +21,12 @@ Cada item com heading mostra o chip 🃏 dos flashcards desse heading (Anki/ …
 Anki/Cards por heading - índice.md) e cada slot fecha com a seção Flashcards.
 
 Cada item traz também o ASSUNTO no TEC (código, nome, nº de questões e link, lidos de
-Questoes/TEC - Árvore de assuntos.md, gerada por PY/tec-arvore.py) e ONDE achar (link do
+Detalhes/TEC - Árvore de assuntos.md, gerada por PY/tec-arvore.py) e ONDE achar (link do
 TEC do assunto, material de apoio, caderno do
 erro), COMO estudar (método que depende da ação e do tipo de erro) e um TEMPO sugerido; o
 slot fecha com 5 min de registro. A página HTML tem checklist do dia (salvo no navegador).
 
-Critérios, limitações e como ler: Questoes/Paineis/Plano do dia.md
+Critérios, limitações e como ler: Painel/Plano do dia.md
 """
 import argparse
 import json
@@ -46,8 +46,8 @@ MATERIAS = VAULT / "MATERIAS"
 LTM_SANTOS = VAULT / "LTM ISS SANTOS"  # notas específicas do ISS Santos, fora de MATERIAS/ (ver seu MOC)
 SEFAZ_RS = VAULT / "SEFAZ RS"  # notas específicas do SEFAZ-RS (ex.: LTE do RS), fora de MATERIAS/
 DIARIO = VAULT / "Questoes" / "Diario"
-GRADE = VAULT / "Questoes" / "Slots (Grade Semanal).md"
-FECHAMENTO = VAULT / "Questoes" / "Paineis" / "Fechamento da semana.md"
+GRADE = VAULT / "Painel" / "Slots (Grade Semanal).md"
+FECHAMENTO = VAULT / "Painel" / "Fechamento da semana.md"
 
 # ---------------------------------------------------------------------------
 # CONFIGURAÇÃO
@@ -123,12 +123,12 @@ TAREFAS_ESPECIAIS = {
         ("fechar", "Fechamento da semana", 25,
          "Rode `python3 PY/fechamento-semana.py` (só depois de registrar o simulado e a correção). Abra a nota, "
          "confira o ranking do Ganho potencial, os rodízios de S5 e a Fila de reforço; o plano da semana lê dali.",
-         [("Fechamento da semana", "Questoes/Paineis/Fechamento da semana"),
-          ("Ganho potencial", "Questoes/Paineis/Ganho potencial"),
-          ("Fila de reforço", "Questoes/Paineis/Fila de reforço")]),
+         [("Fechamento da semana", "Painel/Fechamento da semana"),
+          ("Ganho potencial", "Painel/Ganho potencial"),
+          ("Fila de reforço", "Painel/Fila de reforço")]),
         ("fechar", "Diagnóstico de erro", 15,
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",
-         [("Diagnóstico", "Questoes/Paineis/Diagnóstico de erro")]),
+         [("Diagnóstico", "Painel/Diagnóstico de erro")]),
     ],
     ("discursiva", None): [
         ("escrever", "Escolher tema e escrever, cronometrado", 50,
@@ -152,7 +152,7 @@ MATERIAL_POR_NOTA = {
     "P1 - Direito Constitucional": ["JURISPRUDENCIAS"],
 }
 
-ARVORE_TEC = VAULT / "Questoes" / "TEC - Árvore de assuntos.md"  # gerada por PY/tec-arvore.py
+ARVORE_TEC = VAULT / "Detalhes" / "TEC - Árvore de assuntos.md"  # gerada por PY/tec-arvore.py
 SCORE_NO_TEC = 0.45       # Dice ponderado mínimo entre o tópico e o nome do assunto no TEC
 
 MIN_CONTEUDO = 3          # linhas de conteúdo real sob o heading para contar como "lido"
@@ -176,7 +176,7 @@ RLM_ESTAT_MATFIN = [("P2 - Matemática Financeira", None), ("P1 - Estatística",
 
 # Blocos do edital nº 74/2026 (IBAM, AFTM Santos, prova 18/10/2026) que reaproveitam notas do
 # nexus (compartilhadas com o SEFAZ-BA) — só "Legislação Municipal" é exclusivo de Santos
-# (nota em LTM_SANTOS). Ver Questoes/Slots (Grade Semanal).md, seção "ISS Santos".
+# (nota em LTM_SANTOS). Ver Painel/Slots (Grade Semanal).md, seção "ISS Santos".
 LEGISLACAO_MUNICIPAL_SANTOS = [("P2 - Legislação Tributária Municipal de Santos", None)]
 CONST_ADMIN_SANTOS = [("P1 - Direito Constitucional", None), ("P1 - Direito Administrativo", None)]
 CONTAB_GERAL_AUDITORIA_SANTOS = [("P1 - Contabilidade Geral", None), ("P1 - Auditoria", None)]
@@ -1070,7 +1070,7 @@ _arvore = None
 
 
 def arvore_tec():
-    """{stem da nota: [{materia, url, nos, idf}]} lido de Questoes/TEC - Árvore de assuntos.md
+    """{stem da nota: [{materia, url, nos, idf}]} lido de Detalhes/TEC - Árvore de assuntos.md
     (gerada por PY/tec-arvore.py). Cada nó: hier, nome, url, n (questões), caminho (pais)."""
     global _arvore
     if _arvore is not None:
@@ -2108,7 +2108,7 @@ def render_html(p):
             h.append(f'<div class="registro">{escape(REGISTRO)}</div>')
         h.append("</div>")
     h.append('<div class="rodape">gerado por PY/plano-dia.py com o estado atual do vault · '
-             'critérios em Questoes/Paineis/Plano do dia.md · tempos são estimativas (MIN_ACAO)</div>')
+             'critérios em Painel/Plano do dia.md · tempos são estimativas (MIN_ACAO)</div>')
     if tem_itens:
         h.append(f"<script>{JS.replace('__DIA__', dia)}</script>")
     return "\n".join(h)

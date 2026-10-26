@@ -18,10 +18,9 @@ cd "$(dirname "$0")/.." || exit 1
 ONTEM=$(date -v-1d +%Y-%m-%d)
 HOJE=$(date +%Y-%m-%d)
 
-# -newermt é por instante: >= ontem 00:00 e não >= hoje 00:00. Exclui Questoes/Paineis,
-# espelhando o -"Questoes/Paineis" do bloco 1.
+# -newermt é por instante: >= ontem 00:00 e não >= hoje 00:00. Os painéis (Painel/) ficam fora
+# porque a varredura não inclui essa pasta, espelhando o -"Painel" do bloco 1.
 LISTA=$(find MATERIAS Questoes Erradas -type f -name '*.md' \
-  -not -path 'Questoes/Paineis/*' \
   -newermt "$ONTEM 00:00:00" ! -newermt "$HOJE 00:00:00" \
   -exec stat -f '%m %N' {} + 2>/dev/null | sort -n | cut -d' ' -f2-)
 
@@ -50,7 +49,7 @@ so_acrescentado() {
 # Triagens: um cartão por commit "Triagem…" de ontem, ou feito depois mas com "(dd/mm)" de
 # ontem no assunto (o /triar-inbox nem sempre commita no mesmo dia). Com -p mostra o texto.
 DDMM=$(date -v-1d +%d/%m)
-PATHSPEC="MATERIAS Questoes Erradas :!Questoes/Paineis"
+PATHSPEC="MATERIAS Questoes Erradas"
 echo "Triagens de ontem (commits 'Triagem…' de $ONTEM ou com ($DDMM) no assunto):"
 echo
 # --reverse: ordem cronológica. read com IFS='|': o assunto fica com o resto da linha.

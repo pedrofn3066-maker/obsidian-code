@@ -23,7 +23,7 @@ TABLE WITHOUT ID
   bloco AS "Bloco",
   prioridade AS "Prioridade",
   dateformat(file.mtime, "HH:mm") AS "Última edição"
-FROM ("MATERIAS" OR "Questoes" OR "Erradas" OR "LTM ISS SANTOS") AND -"Questoes/Paineis"
+FROM ("MATERIAS" OR "Questoes" OR "Erradas" OR "LTM ISS SANTOS") AND -"Painel"
 WHERE file.mtime >= date(today) - dur(1 day) AND file.mtime < date(today)
 SORT file.mtime ASC
 ```

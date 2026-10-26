@@ -4,7 +4,7 @@ Cofre Obsidian do Pedro para estudo de concursos fiscais. Fale em português do 
 
 ## Objetivo
 
-- **Foco atual (desde 19/10/2026): SEFAZ-RS** (Auditor Fiscal da Receita Estadual), banca **FCC**, edital ainda não publicado. Painel e plano em `SEFAZ RS/SEFAZ RS.md` e `SEFAZ RS/Plano de ação SEFAZ RS.md`; a grade ativa é a tabela "SEFAZ-RS" de `Questoes/Slots (Grade Semanal).md`.
+- **Foco atual (desde 19/10/2026): SEFAZ-RS** (Auditor Fiscal da Receita Estadual), banca **FCC**, edital ainda não publicado. Painel e plano em `SEFAZ RS/SEFAZ RS.md` e `SEFAZ RS/Plano de ação SEFAZ RS.md`; a grade ativa é a tabela "SEFAZ-RS" de `Painel/Slots (Grade Semanal).md`.
 - **Em espera:** SEFAZ-BA (foi o foco original; notas e cadernos de erros ficam). Bancas do vault: FCC, CESPE/CEBRASPE, VUNESP, FGV.
 - **ISS Santos (AFTM, edital nº 74/2026, banca IBAM): encerrado.** A prova foi feita em 18/10/2026; `LTM ISS SANTOS/` e `REVISAO DE VESPERA/` foram removidos do cofre em 18/10/2026 e estão só no histórico do git (tag `arquivo-iss-santos`; para ver, `git show arquivo-iss-santos:"LTM ISS SANTOS/<arquivo>"`). Não recrie essas pastas. Desde 21/10/2026 o treino é **só FCC**: não se treina mais o estilo IBAM (provas IBAM já absorvidas no cofre ficam, só como fonte de conteúdo).
 - Legislação **específica** de um concurso não se mistura: a de Santos ficou só no histórico do git (tag `arquivo-iss-santos`); a do RS, em `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md` (versionada, permanente); a da Bahia, em `MATERIAS/P2 - Legislação Tributária Estadual (BA).md`. A parte **nacional** da LTE (Kandir, Simples, CONFAZ, sigilo) mora na nota da Bahia e serve aos dois estados. Em dúvida sobre onde algo entra, pergunte antes.
@@ -16,16 +16,17 @@ Ponto de entrada do estudo: `00 INÍCIO.md` (só o que o Pedro usa no dia a dia)
 
 | Pasta | O que tem |
 | --- | --- |
-| `00 INÍCIO.md` | Painel inicial com os links do dia a dia (plano, revisão, erros, provas, entrada). |
-| `Detalhes/` | Tudo que não é do estudo diário, sem apagar nada (desde 26/10/2026): `Anki/` (flashcards desativados; o `plano-dia.py` só mostra os chips 🃏 se `CARDS_DIR` apontar para cá), `Antigravity/`, `TAGs/`, `WIKI.md` (esquema da wiki), `Ciclos de estudo (VINTEUM).md`, `copilot/`, `README.md`, modelos antigos de caderno, `Questoes/Treino/` e painéis sem uso. |
+| `00 INÍCIO.md` | Roteiro do dia: mostra os slots de hoje (lidos de `Painel/Slots`), a ordem do dia e os links. Edite com cuidado: tem um bloco `dataviewjs` que lê a tabela SEFAZ-RS de `Painel/Slots (Grade Semanal).md`. |
+| `Painel/` | Painéis de uso diário (desde 26/10/2026): `Plano do dia`, `S1 - Revisão de ontem`, `Hoje`, `Dia`, `Fechamento da semana`, `Fila de revisão`, `Fila de reforço`, `Ganho potencial`, `Diagnóstico de erro`, `Agenda de releitura` e a grade `Slots (Grade Semanal)`. Leem o `Diario`, não os `ERRO *.md`. O `Fechamento da semana` é gravado por `PY/fechamento-semana.py`. Painéis de consulta (Cobertura VINTEUM, Leitura de provas anteriores, Por slot) estão em `Detalhes/Painel/`. |
+| `Agenda.md` | Fica na raiz porque a `/aula` e a `/vespera` gravam nela. Tem uma tabela viva no topo (`dataviewjs`) que lê o callout `Próxima sessão` de cada seção `##`; mantenha esse formato. Seções do ISS Santos: `Detalhes/Agenda - ISS Santos (encerrado).md`. |
+| `Detalhes/` | Tudo que não é do estudo diário, sem apagar nada (desde 26/10/2026): `Anki/` (flashcards desativados; o `plano-dia.py` só mostra os chips 🃏 se `CARDS_DIR` apontar para cá), `Antigravity/`, `TAGs/`, `WIKI.md` (esquema da wiki), `Ciclos de estudo (VINTEUM).md`, `copilot/`, `README.md`, `TEC - Árvore de assuntos.md` (gerada por `PY/tec-arvore.py`), modelos antigos de caderno, `Questoes/Treino/` e painéis sem uso. |
 | `MATERIAS/` | Uma nota por matéria (`P1 -` / `P2 -`) e os `MOC -`. O frontmatter traz `bloco`, `peso`, `pontos`, `prioridade`, e há uma tabela VINTEUM (peso × domínio). Notas chegam a 1400+ linhas: **não leia inteira**, use `python3 PY/indice-materia.py "MATERIAS/<nota>.md"` para ver a árvore de headings com a linha exata. |
 | `Erradas/` | `ERRO <MATÉRIA>.md`: caderno de erros por matéria. Entradas ficam em `## 💭 Dúvidas respondidas`, agrupadas por dia em blocos recolhíveis (`[!calendar]-`), dia mais novo no topo. Depois de gravar qualquer entrada, rode `python3 PY/erros-dias.py "<nota>"` (vale também para os `ERRO *` de `LTM ISS SANTOS/`). |
 | `Questoes/Diario/` | Uma nota por caderno do TEC (`AAAA-MM-DD Slot Matéria`) e, desde 16/10/2026, uma por matéria/dia da `/aula` (`AAAA-MM-DD Matéria (aula)`, `origem: aula`). Dados no frontmatter. Ver `Questoes/LEIA-ME.md`. |
-| `Questoes/Paineis/` | Painéis Dataview (Plano do dia, Fila de revisão, Ganho potencial etc.). Leem o `Diario`, não os `ERRO *.md`. |
-| `Questoes/Capturas.md` | Caixa de entrada de anotações rápidas, esvaziada pelo `/triar-inbox`. |
+| `Questoes/Capturas.md`, `Questoes/Duvidas.md` | Caixa de entrada de anotações rápidas (esvaziada pelo `/triar-inbox`) e dúvidas respondidas. |
 | `Questoes/Provas/` | Provas antigas resolvidas. |
 | `LTM ISS SANTOS/` | Tudo do ISS Santos (LOM, tributário municipal, erros próprios). |
-| `SEFAZ RS/` | Tudo do SEFAZ-RS: painel de transição, plano de ação, nota da LTE do RS e `Referências/` (régua da FCC no edital de SP, lista de leis do RS de 2018). |
+| `SEFAZ RS/` | Tudo do SEFAZ-RS: painel de transição, plano de ação, `Meta Guruja` e a nota da LTE do RS. A régua da FCC no edital de SP, a lista de leis do RS de 2018, o `Protocolo Neurocientífico` e o mapa visual ficam em `Detalhes/SEFAZ RS/`. |
 | `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
 | `Detalhes/Antigravity/` | Documentação, diretrizes e histórico do agente Antigravity (Google DeepMind). |
 | `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |

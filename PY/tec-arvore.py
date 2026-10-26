@@ -8,7 +8,7 @@ sem exigir login. Serve para escolher o nó certo em Filtros → Assunto ao
 montar caderno.
 
     python3 PY/tec-arvore.py                imprime a nota no stdout
-    python3 PY/tec-arvore.py --gravar       grava em "Questoes/TEC - Árvore de assuntos.md"
+    python3 PY/tec-arvore.py --gravar       grava em "Detalhes/TEC - Árvore de assuntos.md"
     python3 PY/tec-arvore.py --so direito-tributario   só essa matéria (stdout)
 
 O PY/plano-dia.py lê a nota gravada para mostrar, em cada item, o assunto exato
@@ -27,7 +27,7 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-DESTINO = RAIZ / "Questoes" / "TEC - Árvore de assuntos.md"
+DESTINO = RAIZ / "Detalhes" / "TEC - Árvore de assuntos.md"
 URL = "https://www.tecconcursos.com.br/materias/{}"
 
 MAPA = [  # (slug no TEC, notas do cofre)

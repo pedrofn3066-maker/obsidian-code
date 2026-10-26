@@ -34,7 +34,7 @@ a regra ou pegadinha que causou o erro.
 
 Já feita neste cofre:
 
-1. Pasta `Questoes` na raiz, com `Diario/` (uma nota por caderno) e `Paineis/`.
+1. Pasta `Questoes` na raiz, com `Diario/` (uma nota por caderno); os painéis ficam em `Painel/`.
 2. Plugin **Dataview** ativo, com **Enable JavaScript Queries** ligado (usado
    pelo painel Ganho potencial).
 3. Plugin interno **Modelos** apontando para a pasta `TEMPLATE`, onde está
@@ -115,7 +115,7 @@ Os nomes abaixo são os mesmos das colunas B e C da aba Tópicos da planilha
 
 ## Painéis
 
-Em `Questoes/Paineis`:
+Em `Painel/`:
 
 **Visão de desempenho** — Hoje, Dia consolidado, Semana por matéria,
 Mês por bloco, Evolução, Por slot.

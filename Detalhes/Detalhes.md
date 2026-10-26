@@ -20,7 +20,11 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `README.md` | raiz | 2 linhas |
 | `Questoes/_template-caderno.md`, `_exemplo-caderno.md` | `Questoes/` | O modelo vivo é `TEMPLATE/Questões - Caderno.md` |
 | `Questoes/Treino/` | `Questoes/Treino/` | Nota vazia, HTML antigo e uma aula solta; `PY/tec-caderno-html.py` recria a pasta se precisar |
-| `Questoes/Paineis/` | `Questoes/Paineis/` | Evolucao, Mes por bloco, Semana por materia, Topicos pendentes: nenhuma nota ou script os usava |
+| `Questoes/Paineis/` (4 painéis) | `Questoes/Paineis/` | Evolucao, Mes por bloco, Semana por materia, Topicos pendentes: nenhuma nota ou script os usava |
+| `Painel/` (3 painéis) | `Questoes/Paineis/` | Cobertura VINTEUM, Leitura de provas anteriores e Por slot: consulta, não uso diário. Os painéis diários foram para `Painel/` na raiz |
+| `TEC - Árvore de assuntos.md` | `Questoes/` | 2.933 linhas geradas por `PY/tec-arvore.py`; só o Plano do dia a lê |
+| `SEFAZ RS/` | `SEFAZ RS/` | Protocolo Neurocientífico, Mapa Visual, `Referências/` (régua FCC de SP, leis do RS de 2018) e `TaskNotes/` vazia |
+| `Agenda - ISS Santos (encerrado).md` | `Agenda.md` | As 4 seções de Santos (prova encerrada em 18/10) |
 
 ## Pastas técnicas escondidas da barra lateral
 

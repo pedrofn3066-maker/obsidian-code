@@ -40,7 +40,7 @@ from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
 PASTAS = ["MATERIAS", "Questoes", "Erradas"]
-IGNORAR = "Questoes/Paineis"  # espelha o -"Questoes/Paineis" do bloco 1
+IGNORAR = "Painel"  # espelha o -"Painel" do bloco 1
 RS, FS = "\x1e", "\x1f"  # separadores que não aparecem em texto normal
 
 
