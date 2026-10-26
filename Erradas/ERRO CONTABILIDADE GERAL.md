@@ -25,6 +25,10 @@ tags:
 - **CPC 00 por literalidade e troca de termo (caderno C01 CTBGA Ninja, 21/10/2026):** 3 dos 5 erros vieram da Estrutura Conceitual. Desempenho financeiro por competência (#3609237, item 1.19: afeta a capacidade de **gerar entradas de caixa líquidas**), incerteza de mensuração por **fluxo de caixa** (#3585804, item 5.20) e características qualitativas (#272917): as 4 de melhoria são comparabilidade, verificabilidade, tempestividade e **compreensibilidade** (QC19), e a definição de "mesmos métodos para os mesmos itens" é de **consistência**, não de comparabilidade (QC22). Os itens 1.19 e 5.20 não estão no cofre. Revisar [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]].
 - **Escrituração: conta e lado do lançamento; fatos permutativos × modificativos (C01 CTBGA, 21/10/2026):** 2 erros. #3365979 (FCC): marquei crédito em Clientes para constituir a PECLD, mas o crédito vai na **PECLD (retificadora)**; só a baixa credita Clientes. #3204706 (FCC): classifiquei aumento de capital como permutativo, mas ele sobe o PL (modificativo aumentativo). Teste único: o PL mudou?
 - **Impairment de intangível: responder a pergunta pela metade (caderno C02 CTBGA Ninja, 23/10/2026):** 1 erro (#3557771, FCC). Pedia o total no resultado relacionado ao ativo; calculei só a perda (125.000) e esqueci a amortização do ano (250.000), total 375.000. Antes de calcular, sublinhe o que o enunciado quer: "perda" é uma linha, "total no resultado" são todas. Ordem: amortiza, depois testa. Conta já coberta em [[P2 - Contabilidade Avançada e de Custos#2.3. Roteiro de Cálculo e Reconhecimento da Perda]].
+- **Dinâmica do PL, custos de transação e reservas (caderno C03 CTBGA Ninja - Guruja, 26/10/2026):** 5 erros no bloco de Passivo e Patrimônio Líquido (FCC).
+  - **Dinâmica do PL e fato permutativo (2 erros de cálculo, #3975805 e #3553917):** Errei o cálculo do PL final deduzindo reservas ou me perdendo na movimentação interna. **Padrão comportamental e regra de ouro da FCC:** a constituição de reservas de lucros (Legal, Estatutária, Expansão) é fato **permutativo** interno ao PL — não altera o PL total! A **única** destinação que reduz o PL é o **dividendo obrigatório** (migra do PL para o Passivo Circulante). Atalho blindado: `PL final = PL inicial + Lucro Líquido − Dividendos`. A Reserva Legal só precisa ser calculada quando reduzir a base dos dividendos.
+  - **Custos de transação em empréstimos (CPC 08, #3847031):** Marquei custos de transação como despesa financeira imediata na DRE no ato da captação. Custo de transação **nunca** é despesa direta na captação: é deduzido do passivo inicial (conta retificadora do passivo) e apropriado ao resultado pela **taxa efetiva** ao longo do contrato.
+  - **Histórico e cálculo das reservas de lucros (#3365913 e #3846744):** Em #3365913 achei que a reversão de contingência era inovação da Lei 11.638/2007 (já constava desde 1976 no art. 195, § 2º; a Lei 11.638 introduziu o **art. 195-A**, criando a Reserva de Incentivos Fiscais). Em #3846744 calculei os dividendos sem excluir a parcela retida na Reserva de Incentivos Fiscais, contrariando o art. 195-A c/c art. 202, I.
 
 ---
 
@@ -57,6 +61,222 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE, SEFAZ-SP, 2026) — Custos de transação em empréstimos (CPC 08): reconhecimento inicial e saldo do passivo
+> > TEC #3847031. Em 01/12/2025, a empresa Sonhos & Cia. obteve um empréstimo no valor de R$ 10.000.000 com as seguintes características:
+> > • Prazo total: 8 anos.
+> > • Taxa de juros compostos: 11% ao ano.
+> > • Pagamentos: parcelas iguais e anuais de R$ 1.943.210,54, com vencimento em 01 de dezembro.
+> > Para a obtenção do empréstimo, a empresa incorreu em custos de transação no valor total de R$ 571.927,00, pagos no ato da assinatura.
+> > Sabendo que a taxa de custo efetivo da emissão foi de 1% ao mês (equivalente a 12,68% ao ano), a empresa Sonhos & Cia
+> >
+> > (A) reconheceu, no momento da captação, um passivo de R$ 10.000.000,00.
+> > (B) apresentou, no Balanço Patrimonial de 31/12/2025, um passivo de R$ 9.428.073,00.
+> > (C) <mark style="background:#affad1">apresentou, no Balanço Patrimonial de 31/12/2025, um passivo de R$ 9.522.353,73.</mark>
+> > (D) reconheceu, na Demonstração do Resultado de 2025, despesa financeira de R$ 100.000,00.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">reconheceu, na Demonstração do Resultado de 2025, despesa financeira de R$ 571.927,00.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Os custos de transação incorridos na obtenção de empréstimo <mark style="background:#fff88f">não viram despesa imediata: são deduzidos do passivo no reconhecimento inicial</mark> (**CPC 08 (R1)**), sendo apropriados ao resultado pela **taxa efetiva**. Em <span class="g-prazo">01/12/2025</span>: Passivo Líquido Inicial = 10.000.000 − 571.927 = **9.428.073,00**. Em <span class="g-prazo">31/12/2025</span> (1 mês): encargos = 9.428.073 × <span class="g-num">1%</span> = **94.280,73**. Saldo do passivo no BP = 9.428.073 + 94.280,73 = **9.522.353,73**.
+> > >
+> > > - **(A)** reconhece o passivo pelo valor nominal bruto, sem deduzir os custos de transação.
+> > > - **(B)** é o saldo em 01/12/2025 (na captação), esquecendo a apropriação dos juros de dezembro.
+> > > - **(D)** usa cálculo distorcido ou taxa nominal; a despesa de dezembro pela taxa efetiva é de R$ 94.280,73.
+> > > - **(E)** foi a que marquei: tratou custos de transação como despesa integral imediata na DRE, ignorando a amortização pela taxa efetiva via conta retificadora do passivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Base de Cálculo | Valor contábil / Efeito |
+> > > | --- | --- | --- |
+> > > | **1. Captação Líquida (01/12/2025)** | 10.000.000 (nominal) − 571.927 (custos) | R$ 9.428.073,00 (Passivo Inicial) |
+> > > | **2. Juros de dezembro (DRE 2025)** | 9.428.073,00 × 1% (taxa efetiva mensal) | R$ 94.280,73 (Despesa Financeira) |
+> > > | **3. Saldo no BP em 31/12/2025** | 9.428.073,00 + 94.280,73 (sem pagamentos) | **R$ 9.522.353,73** (Passivo no BP) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC coloca como distratores o passivo bruto (A), o passivo inicial antes dos juros (B) e o custo de transação lançado integralmente como despesa (E). Custos de transação **nunca** transitam diretamente pela DRE na captação; eles retificam o passivo e elevam o custo efetivo do financiamento.
+> >
+> > > [!tip] 💡 Macete
+> > > Custo de transação "emagrece" o passivo no primeiro dia (`D Banco 9,4M / D Custos a transcorrer [ret. P] 0,57M / C Empréstimo [P] 10M`) e os juros mensais sempre rodam sobre o saldo **líquido** pela taxa **efetiva**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] — o roteiro de cálculo completo com estes exatos números já estava no cofre. Ver também [[P2 - Contabilidade Avançada e de Custos#- Debêntures]] para o lançamento contábil com conta retificadora.
+> > > **Fonte:** TEC #3847031 · CPC 08 (R1) · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1366-1380` e `:1419-1431`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE, SEFAZ-SP, 2026) — Destinação do resultado: Reserva Legal, Reserva de Incentivos Fiscais e Dividendo Obrigatório
+> > TEC #3846744. O Patrimônio Líquido de uma empresa, em 31/12/2024, era composto das contas a seguir, com os valores expressos em reais:
+> > • Capital Social .......................................................................... 1.000.000
+> > • Reserva Legal .........................................................................    150.000
+> > • Reserva de Incentivos Fiscais ................................................      50.000
+> > • Reserva Estatutária ................................................................      30.000
+> > No ano de 2025, esta empresa apurou um lucro líquido de R$ 300.000 e o seu estatuto estabelece a seguinte destinação:
+> > • Reserva Legal: constituída nos termos da Lei nº 6.404/1976.
+> > • Dividendos Mínimos Obrigatórios: 30% do Lucro Líquido ajustado nos termos da Lei nº 6.404/1976.
+> > • Retenção de Lucros: saldo remanescente.
+> > Sabe-se que, do lucro líquido apurado, R$ 50.000 foram decorrentes de incentivos fiscais recebidos pela empresa que, para não tributar este ganho, reteve-o na forma de Reserva de Incentivos Fiscais, utilizando a possibilidade estabelecida na Lei referente aos dividendos.
+> > Com base nessas informações,
+> >
+> > (A) retido na forma de Retenção de Lucros foi R$ 149.500.
+> > (B) <mark style="background:#affad1">distribuído como Dividendos Mínimos Obrigatórios foi R$ 70.500.</mark>
+> > (C) retido na forma de Reserva Legal foi R$ 12.500.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">retido na forma de Retenção de Lucros foi R$ 166.250.</mark>
+> > (E) distribuído como Dividendos Mínimos Obrigatórios foi R$ 85.500.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A parcela destinada à Reserva de Incentivos Fiscais <mark style="background:#fff88f">pode ser excluída da base de cálculo do dividendo obrigatório</mark> (**Lei 6.404/76, art. 195-A c/c art. 202, I**). Reserva Legal: <span class="g-num">5%</span> × 300.000 = **15.000** (abaixo do teto de <span class="g-num">20%</span> do Capital de 1.000.000, que seria 200.000). Base dos dividendos = 300.000 − 15.000 (RL) − 50.000 (RIF) = **235.000**. Dividendos mínimos = <span class="g-num">30%</span> × 235.000 = **70.500**. Retenção de lucros (saldo remanescente) = 300.000 − 15.000 − 50.000 − 70.500 = **164.500**.
+> > >
+> > > - **(A)** e **(D)** trazem valores incorretos para a Retenção de Lucros (o saldo real remanescente é R$ 164.500; na D errei o valor ao calcular a retenção residual).
+> > > - **(C)** calcula a Reserva Legal como 5% sobre 250.000 (12.500), mas a RL incide sobre o lucro líquido total do exercício (5% × 300.000 = 15.000).
+> > > - **(E)** aplica 30% sobre 285.000 (300.000 − 15.000), esquecendo de abater os R$ 50.000 da Reserva de Incentivos Fiscais da base de cálculo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Destinação | Base de Cálculo / Regra | Valor (R$) |
+> > > | --- | --- | --- |
+> > > | **Lucro Líquido do Exercício** | Resultado apurado | 300.000 |
+> > > | **(−) Reserva Legal** | 5% × 300.000 (teto 200.000; saldo vira 165.000) | (15.000) |
+> > > | **(−) Reserva de Incentivos Fiscais** | Art. 195-A (excluída da base do dividendo) | (50.000) |
+> > > | **(=) Base do Dividendo Obrigatório** | Lucro Líquido Ajustado (art. 202, I) | **235.000** |
+> > > | **Dividendos Obrigatórios (30%)** | 30% × 235.000 | **70.500** |
+> > > | **Retenção de Lucros (Remanescente)** | 300.000 − 15.000 − 50.000 − 70.500 | **164.500** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A pegadinha está na base dos dividendos: a banca avisa expressamente que a empresa reteve os R$ 50.000 na RIF "utilizando a possibilidade estabelecida na Lei referente aos dividendos". Quem ignora o art. 195-A calcula dividendo de 30% × 285.000 = 85.500 e erra em cadeia tanto o dividendo (E) quanto a retenção (A/D).
+> >
+> > > [!quote]- 📜 Texto literal — art. 195-A, Lei 6.404/1976
+> > > Art. 195-A. A assembléia geral poderá, por proposta dos órgãos de administração, destinar para a <mark style="background:#fff88f">reserva de incentivos fiscais</mark> a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, <span class="g-cond">que poderá ser excluída da base de cálculo do dividendo obrigatório</span> (inciso I do caput do art. 202 desta Lei).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Dividendos]] — callout "Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64" já cita este caso. Ver também [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] (art. 195-A).
+> > > **Fonte:** TEC #3846744 · Lei 6.404/1976 (arts. 193, 195-A e 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:252-256` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1845-1855`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE, SEFAZ-GO, 2026) — Destinação do lucro e impacto no Patrimônio Líquido total
+> > TEC #3975805. O Patrimônio Líquido da empresa Perfumes Cheirosos S.A. totalizava R$ 14.400.000 em 31/12/2024, composto pelas seguintes contas, com os valores expressos em reais:
+> > Capital Social ................................................................................................................. 12.000.000
+> > Reserva Legal ................................................................................................................. 2.100.000
+> > Reserva Estatutária ........................................................................................................ 300.000
+> > No ano de 2025, a empresa apurou o lucro líquido de R$ 2.400.000, cuja destinação foi a seguinte:
+> > • Reserva Legal: constituída de acordo com o que estabelece a Lei nº 6.404/1976.
+> > • Reserva Estatutária: 10% do lucro líquido após a dedução do valor da Reserva Legal.
+> > • Dividendo obrigatório: 25% do lucro líquido após a dedução do valor da Reserva Legal.
+> > • Reserva para Expansão: saldo remanescente.
+> > O valor total do Patrimônio Líquido da Perfumes Cheirosos S.A., no Balanço Patrimonial de 31/12/2025, era, em reais,
+> >
+> > (A) 16.200.000
+> > (B) 15.882.000
+> > (C) <mark style="background:#affad1">16.230.000</mark>
+> > (D) 16.800.000
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">16.680.000</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As reservas de lucros são meras transferências internas entre contas do PL (fatos permutativos); <mark style="background:#fff88f">a única destinação do lucro que diminui o Patrimônio Líquido é o dividendo obrigatório</mark> (que vira passivo). Reserva Legal: <span class="g-num">5%</span> × 2.400.000 = **120.000** (limite de <span class="g-num">20%</span> do CS é 2.400.000; 2.100.000 + 120.000 = 2.220.000, cabe inteiro). Base para estatutária e dividendo = 2.400.000 − 120.000 = **2.280.000**. Dividendo obrigatório = <span class="g-num">25%</span> × 2.280.000 = **570.000**. Como todas as reservas ficam no PL, PL final = PL inicial (14.400.000) + Lucro Líquido (2.400.000) − Dividendos (570.000) = **16.230.000**.
+> > >
+> > > - **(A)** deduz dividendo de 25% sobre o lucro total sem abater a RL (25% × 2.400.000 = 600.000 → PL = 16.200.000).
+> > > - **(B)** deduz indevidamente outras reservas do PL como se fossem despesa.
+> > > - **(D)** soma o lucro cheio (14.400.000 + 2.400.000 = 16.800.000), esquecendo de deduzir os dividendos obrigatórios.
+> > > - **(E)** foi a que marquei (16.680.000 = 14.400.000 + 2.400.000 − 120.000): deduzi a Reserva Legal do PL e deixei os dividendos dentro do PL — inverti completamente quem sai e quem fica!
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não precisa calcular a Reserva Estatutária (228.000) nem a de Expansão (1.482.000) para achar o saldo do PL. Elas são contas de reserva dentro do PL. O atalho é: **PL final = PL inicial + Lucro Líquido − Dividendos**. A Reserva Legal só precisou ser calculada porque reduzia a base de cálculo dos dividendos.
+> >
+> > > [!tip] 💡 Macete
+> > > **Reserva FICA no PL, Dividendo SAI do PL.** Se a questão pede o saldo do PL total, só desconte o dividendo!
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Dividendos]] — já registra exatamente a questão Q67 (SEFAZ-GO 2026). Ver também [[P2 - Contabilidade Avançada e de Custos#Reserva Legal]] (teto de 20% do capital).
+> > > **Fonte:** TEC #3975805 · Lei 6.404/1976 (arts. 193 e 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:232-234`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Auditor de Controle Interno, CGM-SP, 2025) — Alterações da Lei 11.638/2007 nas Reservas: criação da Reserva de Incentivos Fiscais
+> > TEC #3365913. A Lei nº 11.638/2007 alterou diversos aspectos relevantes da Lei nº 6.404/1976, sendo esta popularmente conhecida como a Lei das S/A. No que diz respeito às reservas e à retenção de lucros, a Lei nº 11.638/2007 se destaca da sua antecessora porque
+> >
+> > (A) <mark style="background:#affad1">criou as reservas de incentivos fiscais, às quais se pode destinar a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos.</mark>
+> > (B) alterou o critério de constituição das reservas estatutárias. que passou a requerer que o estatuto estabeleça sua finalidade e seu limite máximo.
+> > (C) alterou o critério de constituição da reserva legal, que passou a ser calculado como 5% do lucro líquido do exercício.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">criou a obrigatoriedade de se reverterem as reservas para contingências no exercício em que deixarem de existir as razões que justificam sua constituição.</mark>
+> > (E) estabeleceu que o montante do dividendo obrigatório que ultrapassar a parcela realizada do lucro líquido do exercício pode ser destinado à constituição de reserva de lucros a realizar.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A Lei nº 11.638/2007 acrescentou o **art. 195-A** à Lei 6.404/1976, <mark style="background:#fff88f">criando a Reserva de Incentivos Fiscais</mark>. Antes dela, doações e subvenções para investimento entravam direto como Reserva de Capital no PL; a partir da 11.638/2007 (alinhamento ao CPC 07 / IFRS), passam pela DRE como receita e podem ser destinadas a essa reserva de lucros específica, permitindo sua exclusão da base do dividendo obrigatório.
+> > >
+> > > - **(B)** os requisitos da reserva estatutária (finalidade precisa, critério anual e limite máximo) constavam no **art. 194** desde a redação original de 1976.
+> > > - **(C)** a alíquota de <span class="g-num">5%</span> do lucro líquido para a Reserva Legal já constava no **art. 193** em 1976.
+> > > - **(D)** foi a que marquei: a reversão da reserva de contingência quando cessadas as razões ou ocorrida a perda já estava no **art. 195, § 2º** da lei original de 1976.
+> > > - **(E)** a Reserva de Lucros a Realizar pelo excesso sobre a parcela realizada foi incluída pela **Lei nº 10.303/2001** (art. 197), e não pela 11.638/2007.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Reserva | Norma / Histórico na Lei 6.404/76 | O que mudou com a Lei 11.638/2007? |
+> > > | --- | --- | --- |
+> > > | **Reserva Legal (art. 193)** | Original de 1976 (5% do LL, teto 20% do CS) | Inalterada |
+> > > | **Reserva Estatutária (art. 194)** | Original de 1976 (finalidade, critério e teto) | Inalterada |
+> > > | **Reserva de Contingência (art. 195)** | Original de 1976 (reversão no § 2º) | Inalterada |
+> > > | **Reserva de Lucros a Realizar (art. 197)** | Redação dada pela Lei 10.303/2001 | Ajuste apenas no § 1º, II (valor de mercado) |
+> > > | **Reserva de Incentivos Fiscais (art. 195-A)** | **Criada pela Lei 11.638/2007** | **Inovação total** (subvenção transita na DRE) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca cobrou o histórico legislativo da Lei das S/A: confundir qual alteração veio em 2007 (Lei 11.638) versus o que já era a redação clássica de 1976 ou o que veio na reforma societária de 2001 (Lei 10.303). O art. 195-A é a única reserva nova inteira criada pela 11.638.
+> >
+> > > [!quote]- 📜 Texto literal — art. 195-A, Lei 6.404/1976
+> > > Art. 195-A. A assembléia geral poderá, por proposta dos órgãos de administração, destinar para a <mark style="background:#fff88f">reserva de incentivos fiscais</mark> a parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos, que poderá ser excluída da base de cálculo do dividendo obrigatório (inciso I do caput do art. 202 desta Lei). <span class="g-cond">(Incluído pela Lei nº 11.638, de 2007)</span>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] — cita o art. 195-A com o marcador `(Incluído pela Lei nº 11.638, de 2007)`.
+> > > **Fonte:** TEC #3365913 · Lei 11.638/2007 · Lei 6.404/1976, art. 195-A · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1853-1855`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Agente de Tributos Estaduais, SEFAZ-PI, 2025) — Destinação do resultado e cálculo do Patrimônio Líquido final
+> > TEC #3553917. Para responder à questão abaixo, utilize as informações a seguir:
+> > O Patrimônio Líquido da empresa Importadora de Tecidos S.A., apresentado no Balanço Patrimonial de 31/12/2022, era composto das seguintes contas com os saldos expressos em reais:
+> > Capital ............................................................................ 48.000.000,00
+> > Reserva Legal ................................................................... 1.200.000,00
+> > Reserva Estatutária ........................................................... 4.800.000,00
+> > Patrimônio Líquido .............................................................. 54.000.000,00
+> > As seguintes informações sobre a empresa Importadora de Tecidos S.A. são conhecidas:
+> > • O lucro líquido apurado em 2023 foi R$ 28.800.000,00.
+> > • A Reserva Legal foi constituída de acordo com o estabelecido na Lei das Sociedades por Ações.
+> > • A Reserva Estatutária é constituída pelo valor correspondente a 10% do Lucro Líquido, sem qualquer ajuste.
+> > • O dividendo mínimo obrigatório, definido no estatuto da empresa, corresponde a 30% do Lucro Líquido deduzido do valor da Reserva Legal constituída no período.
+> > • Não houve, em 2023, aumento de Capital nem distribuição de dividendos dos resultados de períodos anteriores.
+> > O valor total do Patrimônio Líquido que deveria ser apresentado no Balanço Patrimonial de 31/12/2023 da empresa Importadora de Tecidos S.A. era
+> >
+> > (A) R$ 73.512.000,00
+> > (B) R$ 74.456.000,00
+> > (C) R$ 74.160.000,00
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 73.584.000,00</mark>
+> > (E) <mark style="background:#affad1">R$ 74.592.000,00</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Para apurar o PL final, basta lembrar que <mark style="background:#fff88f">as reservas de lucros são permutações internas do PL e a única saída de valor do PL é o dividendo obrigatório</mark>. Reserva Legal: <span class="g-num">5%</span> × 28.800.000 = **1.440.000** (abaixo do teto de <span class="g-num">20%</span> de 48.000.000 = 9.600.000). Base do dividendo = 28.800.000 − 1.440.000 = **27.360.000**. Dividendo obrigatório = <span class="g-num">30%</span> × 27.360.000 = **8.208.000**. PL Final = PL Inicial (54.000.000) + Lucro Líquido (28.800.000) − Dividendos (8.208.000) = **74.592.000,00**.
+> > >
+> > > - **(A)**, **(B)**, **(C)** e **(D)** decorrem de erros na dinâmica das reservas ou na base de cálculo dos dividendos. Na (D), que marquei, o valor decorre de deduzir parcelas de reservas do PL final ou aplicar dedução equivocada de retenções.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | Conta / Origem | Saldo Inicial / Movimento | Permanece no PL? |
+> > > | --- | --- | --- | --- |
+> > > | **PL Inicial (31/12/2022)** | Capital + Reservas anteriores | R$ 54.000.000,00 | Sim (base inicial) |
+> > > | **(+) Lucro Líquido 2023** | Resultado apurado | + R$ 28.800.000,00 | Sim (entra no PL) |
+> > > | **Reserva Legal (5%)** | 1.440.000,00 (`D Lucros / C RL`) | R$ 0,00 no total | Sim (fato permutativo) |
+> > > | **Reserva Estatutária (10%)** | 2.880.000,00 (`D Lucros / C RE`) | R$ 0,00 no total | Sim (fato permutativo) |
+> > > | **(−) Dividendos (30%)** | 30% × 27.360.000,00 (`C Div a Pagar`) | **− R$ 8.208.000,00** | **Não (vira Passivo Circulante)** |
+> > > | **(=) PL Final (31/12/2023)** | 54.000.000 + 28.800.000 − 8.208.000 | **R$ 74.592.000,00** | **Total do PL** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca detalha a Reserva Estatutária (10% do Lucro Líquido = 2.880.000) de propósito para fazer o candidato perder tempo calculando razonete de cada reserva ou, pior, subtrair os 2.880.000 do PL. Não deduza reservas do PL total!
+> >
+> > > [!tip] 💡 Macete
+> > > Repita o mantra da FCC: **"PL final = PL inicial + Lucro − Dividendo"**. As reservas só trocam de bolso dentro do mesmo casaco.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#Dividendos]] — a regra "o dividendo obrigatório é a única destinação do resultado que reduz o PL" já estava gravada na nota.
+> > > **Fonte:** TEC #3553917 · Lei 6.404/1976 (art. 193 e art. 202) · cofre `MATERIAS/P1 - Contabilidade Geral.md:245-246`
 
 ### 23/10
 

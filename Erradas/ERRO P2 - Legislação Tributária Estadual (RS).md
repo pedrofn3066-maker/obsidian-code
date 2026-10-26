@@ -14,6 +14,7 @@ tags:
 - **Interdependência de empresas (Lei 8.820, art. 2º, III):** na primeira `/aula` (21/10) troquei "cônjuges ou filhos **menores**" por "filhos maiores". O detalhe fino das listas é onde escorrego, não a estrutura.
 - **Momentos do fato gerador do ITCD (24/10):** troco o inciso (doação × causa mortis) e o fato residual ("formalização" por "registro"); também marquei Errado em item literal. Antes de responder, pergunte a qual tributo (doação ou causa mortis) pertence a data.
 - **Usufruto no ITCD (25/10):** na doação, marquei que só a instituição do usufruto gera fato gerador e esqueci que a **extinção** (consolidação da propriedade) também gera. Quando a regra vier "só um ou só outro", confira se a lei tem os dois pares.
+- **Quem decide e quem paga no ICMS da CF (26/10, caderno Guruja):** 4 erros seguidos no mesmo assunto. Misturei o instrumento (alíquotas **mínimas** só nas operações **internas**; interestadual e exportação são do Senado; o resto é lei complementar), o sujeito passivo do DIFAL (remetente quando o destinatário não é contribuinte; prestadora de serviço **não** é contribuinte do ICMS), a repartição do gás natural (como nas demais mercadorias, não meio a meio) e tratei "extrafiscal" como característica do ICMS. Antes de marcar, pergunte: qual **instrumento** (LC, resolução do Senado, convênio) e qual **sujeito** (origem, destino, remetente)?
 
 ---
 
@@ -24,6 +25,139 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 26/10
+
+> [!calendar]- 📅 26/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · FCC (Analista Ministerial, MPE-PI 2025, #3764380) — ICMS: base de cálculo
+> > Sobre o Imposto sobre Circulação de Mercadorias — ICMS:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Possui função arrecadatória e extrafiscal</mark>
+> > (B) Da receita de arrecadação dos Estados com o ICMS, 100% pertencem aos municípios.
+> > (C) É de competência exclusiva da União.
+> > (D) <mark style="background:#affad1">Sua base de cálculo é o valor da operação nos casos de circulação de mercadoria e na prestação de serviço de transporte interestadual e intermunicipal e de comunicação, a base de cálculo é o preço do serviço.</mark>
+> > (E) Por força da Constituição Federal, é cumulativo, ou seja, o imposto debitado na etapa anterior serve como crédito para abater o débito incidente na operação subsequente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Base de cálculo do ICMS: <mark style="background:#fff88f"><span class="g-num">valor da operação</span> na saída de mercadoria</mark>; <span class="g-num">preço do serviço</span> no transporte interestadual e intermunicipal e na comunicação (**LC 87/96, art. 13, I e III**).
+> > >
+> > > **(A)** a função <span class="g-cond">predominante</span> é fiscal (arrecadação); a extrafiscalidade é só reflexo da seletividade. **(B)** aos Municípios pertencem <span class="g-num">25%</span> (CF, art. 158, IV), não 100%. **(C)** competência dos <span class="g-comp">Estados e do DF</span> (art. 155, II). **(E)** é <span class="g-cond">não cumulativo</span> (art. 155, §2º, I): a alternativa usa a palavra "cumulativo" e descreve a não cumulatividade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Base de cálculo |
+> > > | --- | --- |
+> > > | Saída de mercadoria | valor da operação |
+> > > | Transporte interestadual e intermunicipal | preço do serviço |
+> > > | Comunicação | preço do serviço |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > (A) enfileira "arrecadatória **e** extrafiscal" como se tivessem o mesmo peso; (E) troca "não cumulativo" por "cumulativo" mantendo a descrição certa do mecanismo.
+> >
+> > > [!quote]- 📜 Texto literal — LC 87/96, art. 13, I e III
+> > > Art. 13. A base de cálculo do imposto é: I - na saída de mercadoria prevista nos incisos I, III e IV do art. 12, <span class="g-num">o valor da operação</span>; (...) III - na prestação de serviço de transporte interestadual e intermunicipal e de comunicação, <span class="g-num">o preço do serviço</span>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (BA)#Base de cálculo — composição, inclusões e exclusões]] — art. 13 já está lá; não grifado agora. A cota de 25% dos Municípios (CF, art. 158, IV) vem do comentário do TEC: [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] traz o art. 158, caput e §1º, mas o percentual não aparece literal.
+> > > **Fonte:** comentário do TEC (Q3764380); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1284-1292`, `MATERIAS/P2 - Direito Tributário.md:2530`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · FCC (AFTE SEFAZ-PE 2022, #2235831) — DIFAL: quem é o sujeito passivo
+> > A Empresa A (Recife/PE), prestadora de serviços, contribuinte do ISSQN e não contribuinte do ICMS, compra da Empresa B (São Paulo/SP) computadores para o ativo imobilizado, usados exclusivamente na atividade-fim. Nessa operação interestadual há duas exigências de ICMS: uma pela saída, à alíquota interestadual (AI) da Empresa B paulista; outra pela entrada, com diferencial de alíquota (DIFAL) = alíquota interna do Estado destinatário − alíquota interestadual. Pela CF/88, sem substituição tributária ou antecipação e sem Simples Nacional, os sujeitos passivos e as alíquotas são, em cada Estado (sujeito passivo · alíquota):
+> >
+> > (A) SP: A · DIFAL — PE: B · AI
+> > (B) SP: A · DIFAL — PE: A · AI
+> > (C) <mark style="background:#affad1">SP: B · AI — PE: B · DIFAL</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">SP: A · AI — PE: B · DIFAL</mark>
+> > (E) SP: B · DIFAL — PE: B · AI
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> > **Obs.:** o JSON do TEC traz as alternativas em tabela quebrada; a leitura acima (SP sujeito · alíquota, PE sujeito · alíquota) segue o quadro do comentário.
+> >
+> > > [!success] ✅ Resposta — C
+> > > A Empresa A **não é contribuinte** do ICMS (presta serviço sujeito ao ISS), então é consumidora final não contribuinte. Aplica-se a <mark style="background:#fff88f">alíquota interestadual na saída e o DIFAL ao Estado de destino</mark>, e a responsabilidade pelo recolhimento do DIFAL é do <span class="g-comp">remetente</span> quando o <span class="g-cond">destinatário não é contribuinte</span> (CF, art. 155, §2º, VII e VIII, "b"). Logo a Empresa B paga a AI a SP **e** o DIFAL a PE.
+> > >
+> > > **(D)** põe a compradora A como sujeito passivo em SP: quem vende e recolhe em SP é B. **(A), (B), (E)** misturam alíquota e sujeito (DIFAL em SP, A em PE, AI em PE).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Destinatário em outro Estado | Quem recolhe o DIFAL (art. 155, §2º, VIII) |
+> > > | --- | --- |
+> > > | <span class="g-cond">Contribuinte</span> do ICMS | o próprio <span class="g-comp">destinatário</span> (alínea "a") |
+> > > | <span class="g-cond">Não contribuinte</span> | o <span class="g-comp">remetente</span> (alínea "b") |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ser pessoa jurídica não basta para ser contribuinte do ICMS: conta a atividade. O comentário do TEC dá três casos: empresa que compra para **revender** e mercado que compra material de **uso e consumo** são contribuintes; a prestadora de **serviços** que compra maquinário não é.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 155, §2º, VII e VIII
+> > > VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a <span class="g-num">alíquota interestadual</span> e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual;
+> > > VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: a) ao destinatário, quando este for <span class="g-cond">contribuinte</span> do imposto; b) ao remetente, quando o destinatário <span class="g-cond">não for contribuinte</span> do imposto;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — tem o cálculo do DIFAL (LC 87/96, art. 13, §3º, §6º-7º) e o contribuinte do §2º do art. 4º; o texto do art. 155, §2º, VII e VIII da CF não está na nota, então entrou só pelo comentário do TEC (não grifado agora).
+> > > **Fonte:** comentário do TEC (Q2235831); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1369-1384`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · CEBRASPE (Subprocurador de Contas, TCM-PA 2022, #2083145) — ICMS: Senado × lei complementar
+> > No ordenamento jurídico brasileiro, constitui competência exclusiva do Poder Legislativo, relativamente ao ICMS, estabelecer
+> >
+> > (A) os fatos geradores relativos a petróleo e derivados.
+> > (B) as bases de cálculo nas importações.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">as alíquotas mínimas aplicáveis a operações interestaduais.</mark>
+> > (D) os contribuintes.
+> > (E) <mark style="background:#affad1">as alíquotas aplicáveis às operações internacionais.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem fixa as alíquotas das operações **interestaduais e de exportação** é o <mark style="background:#fff88f">Senado Federal, por resolução</mark> (CF, art. 155, §2º, IV). A banca leu "operações internacionais" como exportação.
+> > >
+> > > **(C)** o Senado pode (**facultado**) fixar alíquotas **mínimas** só nas operações <span class="g-cond">internas</span> (§2º, V, "a"), não nas interestaduais. **(A)** combustíveis com incidência única: <span class="g-comp">lei complementar</span> (XII, "h"). **(B)** base de cálculo, inclusive na importação: lei complementar (XII, "i"). **(D)** contribuintes: lei complementar (XII, "a").
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | O que define no ICMS |
+> > > | --- | --- |
+> > > | <span class="g-comp">Resolução do Senado</span> (IV) | alíquotas **interestaduais e de exportação** |
+> > > | Resolução do Senado (V, "a") — facultativo | alíquotas **mínimas** nas operações **internas** |
+> > > | <span class="g-comp">Lei complementar</span> (XII) | contribuintes, substituição tributária, compensação, local da operação, combustíveis monofásicos, base de cálculo (inclusive importação) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa (C) troca "internas" por "interestaduais" na regra do Senado sobre alíquotas mínimas. As alternativas (A), (B) e (D) são todas matérias de lei complementar, mas descritas como se fossem do Legislativo em geral.
+> >
+> > > [!tip] 💡 Macete
+> > > Senado: **interestadual e exportação** (obrigatório); **mínima só interna** (facultado). Todo o resto "define/fixa/dispõe" é lei complementar.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 155, §2º, IV e V, "a"
+> > > IV - resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as <span class="g-comp">alíquotas aplicáveis às operações e prestações, interestaduais e de exportação</span>;
+> > > V - é facultado ao Senado Federal: a) estabelecer <span class="g-num">alíquotas mínimas</span> nas operações <span class="g-cond">internas</span>, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (BA)#- Constituição Federal]] — o inciso XII (a, h, i) está lá; os incisos IV e V, "a" (Senado) **não estão no cofre** (só a menção a "Resolução do Senado prevalece" no art. 15, §4º da Lei 7.014). Entraram pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
+> > > **Fonte:** comentário do TEC (Q2083145); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:73-95`, `:338`
+>
+> > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · CEBRASPE (Defensor Público, DPE-TO 2022, #1994160) — ICMS: gás natural nas operações interestaduais
+> > Em uma operação interestadual de fornecimento de gás natural entre contribuintes do ICMS, a receita desse imposto
+> >
+> > (A) caberá exclusivamente ao estado de destino.
+> > (B) caberá exclusivamente ao estado de origem.
+> > (C) não será devida, devido à imunidade tributária atribuída ao gás natural.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">será repartida, em iguais parcelas, entre o estado de origem e o de destino.</mark>
+> > (E) <mark style="background:#affad1">será repartida entre o estado de origem e o de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Nas operações interestaduais, **entre contribuintes**, com gás natural e seus derivados, o imposto é <mark style="background:#fff88f">repartido entre origem e destino, mantida a mesma proporcionalidade das demais mercadorias</mark> (CF, art. 155, §4º, II).
+> > >
+> > > **(D)** inventa "iguais parcelas": a CF não manda dividir meio a meio, manda manter a proporcionalidade normal. **(A)** e **(B)** dão tudo a um Estado só. **(C)** o gás natural é tributado, não imune: o §4º, II existe para dizer como dividir.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O §4º só vale na hipótese do inciso XII, "h" (combustíveis e lubrificantes com incidência **única**). A banca oferece duas respostas "exclusivas" (A e B), uma "imunidade" (C) e uma divisão em "iguais parcelas" (D) para quem não lembra que a regra é repartir como nas demais mercadorias.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 155, §4º, II
+> > > II - nas operações interestaduais, <span class="g-cond">entre contribuintes</span>, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será <span class="g-comp">repartido entre os Estados de origem e de destino</span>, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (BA)#- Constituição Federal]] — a alínea "h" do inciso XII está lá; o §4º do art. 155 **não está no cofre** (só o gás natural importado como exceção à alíquota de 4%, art. 15, §5º, III da Lei 7.014). Entrou pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
+> > > **Fonte:** comentário do TEC (Q1994160); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:93`, `:345`
 
 ### 25/10
 
