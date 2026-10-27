@@ -25,6 +25,17 @@ Três ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
 - **Heading grande** (mais de ~80 linhas): proponha dividir em partes e comece pela primeira, em vez de despejar tudo.
 - Nunca leia a nota inteira (têm 100 a 1400+ linhas): `Read` com `offset`/`limit` no trecho.
 
+## Passo 0b — aquecimento: revisitar antes de abrir assunto novo (desde 27/10/2026)
+
+Pedido do Pedro, a partir do cruzamento com *Make It Stick* (Brown, Roediger, McDaniel): em 27/10 só 25 de 484 conceitos do log tinham voltado em mais de um dia, e o espaçamento é o que mais fixa. Por isso a **primeira coisa da sessão** é revisitar, não ler:
+
+1. Rode `python3 PY/aula-fila.py` **sem filtro** (todas as matérias do RS).
+2. Pegue até **3 conceitos**, de **headings diferentes** (intercalação), nesta ordem: histórico com 🎯certeza (ilusão de saber) → "Voltam hoje" → "Dominados que vencem hoje". Cada um volta em **ângulo novo** (o sugerido pela fila) e redação nova.
+3. Faça deles o **lote 1 da sessão**, no padrão do Passo 4 (5 alternativas A–E, enunciado curto, regra do endereço, lastro enxuto: só a linha da nota e o dispositivo no PDF). Sem aula antes. Corrige e registra como qualquer lote (Passos 5 e 7).
+4. Só depois vá para o trecho que o Pedro pediu. Se a fila não trouxe nada vencido, diga em uma linha e siga. Se ele disser "direto no trecho", respeite e pule.
+
+Exceção: se o Pedro já fez este aquecimento hoje (o log do dia tem lote de outro heading no começo), não repita.
+
 ## Passo 1 — ler o lastro (nota + PDF-fonte) e levantar os pontos treináveis
 
 **A nota é um resumo.** Ela serve de **guia** (heading, peso, pegadinhas, o que o Pedro já grifou), mas não cobre tudo o que o texto-fonte diz. O **lastro dos itens** é a nota **mais** o PDF (ou lei) que a formou; os itens cobrem o que o PDF traz, mesmo que a nota tenha omitido ou resumido.
@@ -33,7 +44,7 @@ Três ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
 
 **2. Achar o PDF-fonte.** A nota cita a origem no texto (ex.: "CTM Santos - Parte Geral, p. 7", "Art. 221"). Procure nesta ordem:
 1. Texto já extraído em `.vault-meta/pdf-md/` (nome parecido com o da citação; confira também as variantes por hash no nome): `ls .vault-meta/pdf-md | grep -i "<palavra>"`, depois localize o dispositivo com `grep -n "Art. 221" "<arquivo>.md"` e leia ~30 linhas. Os marcadores `<!-- p.N -->` dão a página.
-2. PDF original: `LTM ISS SANTOS/MATERIAL/LTM/` (Santos) ou `MATERIAL/` (Bahia e demais). Sem texto extraído, rode `python3 PY/pdf-md.py "<pdf>"` (grava em `.vault-meta/pdf-md/`, ignorado pelo git).
+2. PDF original: `LTM ISS SANTOS/MATERIAL/LTM/` (Santos) ou `MATERIAL/` (demais). Sem texto extraído, rode `python3 PY/pdf-md.py "<pdf>"` (grava em `.vault-meta/pdf-md/`, ignorado pelo git).
 3. **Nota sem citação de fonte:** procure por uma frase característica do trecho em todo o texto interno: `grep -rl "<frase>" .vault-meta/pdf-md "LTM ISS SANTOS/MATERIAL" MATERIAL`.
 4. PDF escaneado, tabela, gráfico ou fração: renderize a página e **leia a imagem** (o OCR embaralha; ver "Armadilhas técnicas" do `CLAUDE.md`).
 5. Mais de uma edição do mesmo PDF (hashes diferentes): leia as duas e use a que a nota cita; se divergirem, avise o Pedro.
@@ -74,7 +85,7 @@ Três levantamentos, que se cruzam com a lista do Passo 1:
 2. **Provas.** Rode `python3 PY/risco-heading.py "<nota>" "<heading>"`. Ele só imprime **evidência**: as provas que marcaram o heading (por banca, com o tema de cada questão), os erros do Pedro ali (com a direção LITERAL × TROCADO) e, se o heading tem filhos, uma tabela por sub-heading. Limites no docstring: `dom:: 0` é neutro de partida, não avaliação; erro sem o wikilink não aparece (~80% das entradas têm), então o número é piso.
 
 Ordem do alvo:
-0. **Voltam hoje** (da fila), com o ângulo sugerido; dominados ficam de fora.
+0. **Voltam hoje** (da fila), com o ângulo sugerido; os marcados 🎯certeza (errou com certeza) vêm primeiro; dominados ficam de fora.
 1. **Heading grande:** comece pelo sub-heading com mais provas e erros, não pelo primeiro da nota.
 2. **Reincidentes** primeiro; depois o ponto com mais provas (IBAM e FCC); por último o ponto sem nenhuma evidência.
 3. **Mostre o alvo** ao Pedro: 3 a 5 pontos, cada um com o conceito em uma linha e o motivo ("5 provas, 4 delas IBAM; você errou 2x, sempre trocando o sujeito"). Diga quantas provas são de cada banca. A amostra é pequena e a IBAM ainda tem poucas entradas: é sinal, não regra.
@@ -93,6 +104,12 @@ A regra é **simples antes de técnico**. Em ordem:
 5. **O erro que quero evitar:** a confusão mais provável, tirada do trecho ou dos erros dele. Em reincidente, diga com todas as letras que é o que ele já errou.
 
 Curto: o ponto é ele conseguir responder, não ler uma aula. Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
+
+**Pré-teste antes da explicação (desde 27/10/2026).** Se o heading **nunca foi treinado** (nenhum conceito dele no log; a fila e o `risco-heading.py` já dizem), faça **1 pergunta básica** (definição, o que é e o que não é, A–E, enunciado curto) **antes** de explicar. Tentar e errar antes da explicação faz a explicação grudar mais, e mostra o que ele já sabe. Regras:
+- Avise em uma linha: "pré-teste: errar aqui é esperado, ainda não expliquei".
+- Ele responde (com `!`/`?` se quiser), você diz o gabarito **junto** com a explicação do Passo 3, sem relatório parcial.
+- **Não entra no log, no caderno nem no Diario** (exceção à regra de registrar todo item, porque o conteúdo ainda não foi ensinado; o lote do Passo 4 que vem logo depois cobre o mesmo conceito e esse sim é registrado).
+- Pule o pré-teste se o heading já tem histórico, se ele pediu "só me explica" ou se o aquecimento do Passo 0b já esgotou o tempo dele.
 
 ## Passo 4 — lote de questões no chat
 
@@ -117,7 +134,9 @@ Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem 
 - **Drill** (rotule `drill`, no máximo 1 por lote): Certo/Errado em **par gêmeo** do `/treino` (um item literal, Certo, e um trocado, Errado, separados por pelo menos um item; o valor trocado existe em outro dispositivo da mesma nota), ou **complete a lacuna** para número e prazo. Serve para fixar literalidade, não é o formato da prova.
 - **Ordene** para sequência.
 
-**Resposta compacta.** Termine o lote com uma linha de instrução, por exemplo: `Responda numa linha: 1 B, 2 D, 3 certo`. Aceite essa forma e variações (`1b 2d 3 errado`). Drill Certo/Errado responde-se `certo`/`errado` (para não confundir com as letras C e E). Lacuna e "ordene" levam uma resposta por linha. Justificativa só se o Pedro quiser dar.
+**Resposta compacta, com confiança (desde 27/10/2026).** Termine o lote com uma linha de instrução, por exemplo: `Responda numa linha, com ! se tiver certeza e ? se for chute: 1 B!, 2 D, 3 A?`. Aceite essa forma e variações (`1b! 2d 3 errado?`). Sem marca = confiança média. A marca é opcional: se ele responder sem, não cobre. Drill Certo/Errado responde-se `certo`/`errado` (para não confundir com as letras C e E; a marca vai depois: `certo!`). Lacuna e "ordene" levam uma resposta por linha, com a marca no fim. Justificativa só se o Pedro quiser dar.
+
+Por que a marca: *Make It Stick* chama de **ilusão de saber** o erro com certeza, o mais caro da prova (ele "sabe" errado e não revisa). A marca mede isso sem custo extra e vai para a coluna `Conf` do log (registro.md).
 
 **Rótulo e fonte.** Todo item é rotulado `item ilustrativo (sem lastro de prova)` no primeiro lote da conversa (basta uma vez, avisando que vale para todos). A Fonte vem **só na correção**, nunca no enunciado: `nota:linha` e `PDF (arquivo, p. N)` ou `pdf-md:linha`. O item de redação literal sai do **PDF** (não do resumo da nota); a nota só apoia. Se você não consegue apontar a linha, não escreva o item. Nunca invente artigo, número, prazo ou exceção.
 
@@ -141,12 +160,15 @@ Corrija **item por item**, curto:
 
 **Relatório parcial (ao final de toda correção).** Depois da correção item por item, escreva um relatório curto **só das questões do lote do momento**:
 
-| Item | Você marcou | Gabarito | Resultado |
-| --- | --- | --- | --- |
+| Item | Você marcou | Confiança | Gabarito | Resultado |
+| --- | --- | --- | --- | --- |
 
 - **Resultado:** `acertou`, `errou` ou `acertou com motivo errado`. Em lacuna com duas partes, diga qual parte errou.
+- **Confiança:** `certeza` (`!`), `média` (sem marca) ou `chute` (`?`). Dois casos merecem destaque no texto da correção:
+  - **Certeza e errou = ilusão de saber.** Diga com todas as letras ("você tinha certeza e a regra é outra"), traga o conceito em uma frase e marque como prioridade de revisão. Esse conceito volta antes dos outros (a fila mostra 🎯certeza).
+  - **Chute e acertou = acerto frágil.** Não conta como confirmado: o conceito volta em outro ângulo, mesmo que a fila já o desse como certo.
 - Abaixo da tabela, o placar do lote (`2 de 3`). **Sem acumulado e sem lotes anteriores** no parcial.
-- Uma a duas linhas de **diagnóstico** do lote: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número).
+- Uma a duas linhas de **diagnóstico** do lote: o que os erros têm em comum (termo trocado, contaminação de outra regra, desconfiança de item literal, confusão de número) e, se houve marcas, quantas ilusões de saber e quantos chutes certos.
 
 **Causa e regra de 13/10 (a correção sumiu 3 vezes, mesmo escrita antes das ferramentas):** o texto escrito numa vez que tem chamada de ferramenta ou termina em `AskUserQuestion` não aparece para o Pedro. Só aparece o **texto final da vez, quando a vez termina sem ferramenta**. Por isso, **ordem fixa**: (1) rode o registro do Passo 7 primeiro, sem escrever nada; (2) termine a vez com **uma mensagem de texto puro** (sem ferramenta depois) com a correção item por item, a tabela, o placar, o diagnóstico, o relato de 3 linhas do registro e, no fim, a pergunta do Passo 6 **em texto**, com a opção recomendada primeiro. **Nunca use `AskUserQuestion` na vez da correção.** Se você já chamou uma ferramenta antes de escrever a correção, escreva-a agora, antes de seguir.
 
@@ -157,6 +179,7 @@ Se o Pedro disser que a correção não veio, **repita-a na hora**, completa, em
 **Relatório geral (só no fim do estudo).** Só sai quando o Pedro avisar que terminou ("terminei", "pode fechar") ou quando **você** perceber que o estudo acabou (esgotou o heading, ou ele disse que vai parar) e **perguntar** se pode fechar; nesse caso, só escreva depois do "sim". Cobre **toda a sessão**:
 - Tabela por lote (lote, tópico, placar) e **placar total**.
 - Erros agrupados por **padrão** (termo trocado, contaminação, desconfiança de literal, número), com o que repete do caderno, e quais **reincidentes** melhoraram, continuam ou ficaram **dominados** (rode a fila de novo para ver).
+- **Calibração:** rode `python3 PY/aula-fila.py --calibracao` e mostre o acerto por nível de confiança (certeza, sem marca, chute) e as ilusões de saber da sessão. Se a certeza acerta bem menos que 90%, diga: ele está confiante demais nesses temas.
 - O que ficou **registrado** (log, caderno, painel) e o que **ainda não** foi coberto no heading.
 - Uma ação recomendada para a próxima sessão.
 
@@ -166,7 +189,7 @@ Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei 
 
 **Só depois** da correção escrita (Passo 5) e do registro (Passo 7), ofereça em uma pergunta curta, **em texto no fim da mensagem da correção** (não clicável: o `AskUserQuestion` faz a correção sumir), com a recomendação primeiro, para ele só responder "sim" ou o número. O campo `question` abre com o placar do lote (`Lote 3: 2 de 3.`) como lembrete; ele **não** substitui a correção:
 
-1. **Novo lote:** só o que errou com outra redação, se houve erro; mais difícil, se acertou tudo.
+1. **Novo lote:** só o que errou com outra redação (as ilusões de saber primeiro), se houve erro; mais difícil, se acertou tudo.
 2. **Passar para o próximo trecho/heading.**
 3. **Fechar a sessão** (relatório geral).
 
@@ -198,7 +221,7 @@ A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedr
 - **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/` além do **grifo vermelho de erro** (registro.md, item 2b: só envolve texto existente, sem pedir "sim"); não grifa o resto por conta própria. Em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × PDF:** a nota é resumo e pode errar ou omitir. Em caso de conflito, o PDF (ou a lei oficial) manda; avise e não corrija a nota por conta própria.
-- Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`) × Bahia (`MATERIAS/P2 - Legislação Tributária Estadual (BA).md`). Em dúvida, pergunte.
+- Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`, arquivado) × RS (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que desde 27/10/2026 guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
 - Contabilidade pública: confira a NBC TSP contra a vigência da tabela em `MATERIAS/P2 - CASP.md` antes de transformar em item (regra 7).
 - Português do Brasil, direto, sem enrolação; o Pedro pediu **menos jargão**: se ele disser "não entendi", refaça a explicação mais simples antes de seguir.
 - Nunca commita nem apaga arquivo.

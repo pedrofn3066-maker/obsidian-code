@@ -1,6 +1,6 @@
 ---
 name: vespera
-description: 'Modo véspera: rodadas curtas e mistas, de todas as matérias, só com conceitos já vistos na /aula; registra tudo no log, no caderno de erros e no painel de véspera. Digite /vespera quando for revisar para a prova.'
+description: 'Modo véspera: rodadas curtas e mistas, de todas as matérias, só com conceitos já vistos na /aula; registra tudo no log, no caderno de erros e no Diario. Digite /vespera quando for revisar para a prova.'
 disable-model-invocation: true
 ---
 
@@ -12,14 +12,14 @@ Reaproveita a `/aula` em vez de repetir: **estilo da banca, regra do endereço, 
 
 ## Passo 0 — situar
 
-1. Rode `python3 PY/revisao-vespera.py` (atualiza o painel com o log mais recente) e leia `REVISAO DE VESPERA/00 Painel de revisão.md`: quantos dias faltam, qual a matéria do dia na "Sequência sugerida" e quais pesam mais.
-2. Pergunte, em uma linha e com opção clicável, quanto tempo ele tem (padrão: **30 min = 3 rodadas de 5 itens**) e se quer o dia inteiro misturado ou só a matéria do dia do painel.
+1. Rode `python3 PY/aula-fila.py --vespera --n 12`. Desde 27/10/2026 o baralho vem **só do log da `/aula` e dos cadernos de erros** (RS); a pasta `REVISAO DE VESPERA/` e o checklist de Santos saíram do cofre em 18/10 e o `revisao-vespera.py` não roda mais sozinho, então **não o chame**. O cabeçalho do baralho diz os dias até a prova ("sem data de prova (edital pendente)" enquanto o edital do RS não sair).
+2. Pergunte, em uma linha e com opção clicável, quanto tempo ele tem (padrão: **30 min = 3 rodadas de 5 itens**) e se quer o dia inteiro misturado ou só uma matéria (`python3 PY/aula-fila.py --vespera "<parte do nome da nota>"`).
 
-**Concluído** quando você sabe os dias que faltam, o tempo e o recorte (misturado ou matéria do dia).
+**Concluído** quando você sabe os dias que faltam (ou que não há data), o tempo e o recorte (misturado ou uma matéria).
 
 ## Passo 1 — o baralho
 
-Rode `python3 PY/aula-fila.py --vespera --n 12` (e acrescente a nota como argumento se ele quis só uma matéria). Cada **carta** é um heading, em rodízio entre matérias, os 🔴 primeiro, com os conceitos da `/aula` (voltam hoje, voltam depois, dominados) e os erros do caderno.
+Use a saída do comando do Passo 0 (rode de novo com `--n` maior se precisar de mais cartas). Cada **carta** é um heading, em rodízio entre notas, as 🔴 primeiro (conceito que volta hoje, ilusão de saber 🎯certeza ou 2+ erros no caderno), com até 4 conceitos da `/aula` por carta (os mais urgentes; "+N" indica o resto) e os erros do caderno. Para ver os demais conceitos de um heading: `python3 PY/aula-fila.py "<nota>" "<heading>"`.
 
 Escolha o conceito de cada carta nesta ordem:
 1. conceito que **volta hoje** ou que errou na última vez;
@@ -33,9 +33,9 @@ Carta sem conceito e sem erro ("nenhum registrado na /aula"): **não cobre a fri
 
 ## Passo 2 — a rodada
 
-**5 itens por rodada, de matérias diferentes**, no chat, numerados, sem gabarito. Siga o Passo 4 da `/aula`: múltipla escolha no estilo da banca (IBAM A–D, FCC A–E), distrator real, **ângulo diferente do último** daquele conceito (a fila sugere), `drill` Certo/Errado no máximo 1 por rodada, regra do endereço e teste dos números.
+**5 itens por rodada, de matérias diferentes**, no chat, numerados, sem gabarito. Siga o Passo 4 da `/aula`: múltipla escolha no estilo FCC (A–E; desde 21/10/2026 não se treina IBAM), distrator real, **ângulo diferente do último** daquele conceito (a fila sugere), `drill` Certo/Errado no máximo 1 por rodada, regra do endereço e teste dos números.
 
-O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo exato no PDF (Passo 1 da `/aula`, sem o levantamento completo). Fonte só na correção; sem fonte lida, sem item. Nada de explicação antes. Termine com a linha de resposta compacta (`1 B, 2 D, 3 A, 4 certo, 5 C`) e lembre que ele pode medir uns ~90 s por item.
+O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo exato no PDF (Passo 1 da `/aula`, sem o levantamento completo). Fonte só na correção; sem fonte lida, sem item. Nada de explicação antes. Termine com a linha de resposta compacta com confiança (`1 B!, 2 D, 3 A?, 4 certo, 5 C`; `!` certeza, `?` chute, como no Passo 4 da `/aula`) e lembre que ele pode medir uns ~90 s por item. Registre a marca na coluna `Conf`. Na correção, destaque **certeza e errou** (ilusão de saber) e **chute e acertou**; na ficha de véspera (Passo 5), liste as ilusões de saber primeiro.
 
 **Concluído** quando os 5 itens são de 5 matérias (ou menos, se faltarem cartas), cada um com linha lida e ângulo, e a linha de resposta está no fim.
 
@@ -43,7 +43,7 @@ O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo 
 
 **Correção primeiro, ferramentas depois** (Passo 5 da `/aula`): a primeira saída depois da resposta é o texto da correção, antes de qualquer Read, Bash, Edit ou pergunta clicável. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Sem relatório parcial longo: só o placar da rodada (`3 de 5`) e quais matérias falharam.
 
-Só depois, **sem pedir**, o registro do `registro.md`: log (`Lote` = `V1`…), errados no caderno e `python3 PY/revisao-vespera.py`. Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
+Só depois, **sem pedir**, o registro do `registro.md`: log (`Lote` = `V1`…, com `Conf`), errados no caderno e `python3 PY/aula-diario.py`. Não rode `revisao-vespera.py` (sem a pasta de véspera ele não tem o que atualizar). Se ele disser "não lembro desse conceito", dê 3 linhas no máximo, marque o item como `errada` e indique `/aula` para depois: véspera não é lugar de aula longa.
 
 **Concluído** quando o log tem uma linha por item da rodada e cada errado tem entrada no caderno.
 
@@ -59,11 +59,11 @@ No chat, curta:
 - o que **ficou dominado** hoje;
 - uma ação para amanhã (ex.: reler os 🔴 de tal matéria, ou fazer `/aula` nos pontos nunca cobertos).
 
-Pergunte se quer gravar a ficha em `REVISAO DE VESPERA/Ficha de véspera AAAA-MM-DD.md` e só grave com o "sim".
+Pergunte se quer gravar a ficha em `Questoes/Aula/Fichas/Ficha de véspera AAAA-MM-DD.md` (subpasta de propósito: os scripts só leem os logs da raiz de `Questoes/Aula/`; a ficha não pode ter tabela com cabeçalho `Heading`/`Resultado`) e só grave com o "sim".
 
 ## Regras
 
 - Só lê o cofre; escreve apenas o registro (como na `/aula`) e a ficha, esta só com o "sim". Nunca edita `MATERIAS/`, `Questoes/Diario/` nem `Agenda.md`.
 - Sem conteúdo novo, sem matéria sem lastro: "está no cofre" só depois de ler. Nunca invente artigo, número, prazo ou exceção.
-- Legislação específica não se mistura (Santos × Bahia): em dúvida, pergunte.
+- Legislação específica não se mistura (RS × Bahia; Santos só no histórico do git): em dúvida, pergunte.
 - Português do Brasil, direto. Nunca commita nem apaga arquivo.

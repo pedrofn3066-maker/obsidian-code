@@ -5,7 +5,8 @@ aula-fila.py — o que o Pedro deve revisar hoje, a partir do log da /aula e dos
     python3 PY/aula-fila.py                              # fila de todas as matérias
     python3 PY/aula-fila.py "P2 - Direito Tributário"    # só uma nota
     python3 PY/aula-fila.py "P2 - Direito Tributário" "Lançamento"   # só headings que contêm o termo
-    python3 PY/aula-fila.py --vespera [--n 12]           # baralho misto dos 🔴 (skill /vespera, só Santos)
+    python3 PY/aula-fila.py --vespera [--n 12]           # baralho misto dos 🔴 (skill /vespera), só do log da /aula e dos cadernos
+    python3 PY/aula-fila.py --calibracao                 # certeza (!) e chute (?) × resultado; lista as ilusões de saber
     python3 PY/aula-fila.py --concurso todos             # inclui as notas de LTM ISS SANTOS (padrão até 18/10)
     python3 PY/aula-fila.py --prova 2027-03-14           # data de prova conhecida (limita os intervalos)
     python3 PY/aula-fila.py --hoje 2026-10-14 --aula-dir <pasta>     # teste com outra data/pasta
@@ -47,6 +48,7 @@ norm = rv.norm
 ANGULOS = ["definição", "caso prático", "exceção", "comparação", "sequência"]
 SIM_MIN = 0.72
 DIAS_ERRO = 60
+MAX_CONCEITOS_CARTA = 4             # conceitos mostrados por carta do baralho de véspera
 INTERVALOS_DOMINADO = (7, 21, 45)   # dias até a próxima revisão de um conceito dominado, por rodada
 
 # Mesma data de virada que PY/plano-dia.py (fonte única); o recuo é só para o script não quebrar sem ele.
@@ -161,8 +163,34 @@ def historico(c):
         d = r["arq"][5:10].replace("-", "/")
         d = "/".join(reversed(d.split("/"))) if re.match(r"\d\d/\d\d$", d) else d
         extra = ", ".join(x for x in (r["estilo"], r["angulo"]) if x)
-        partes.append(f"{marca.get(r['res'], '?')} {d}" + (f" ({extra})" if extra else ""))
+        ilusao = " 🎯certeza" if r.get("conf") == "!" and r["res"] != "certa" else ""
+        partes.append(f"{marca.get(r['res'], '?')} {d}" + (f" ({extra})" if extra else "") + ilusao)
     return " → ".join(partes)
+
+
+def calibracao(args, hoje):
+    """Confiança declarada (! certeza, ? chute) × resultado, por conceito-item do log (coluna Conf)."""
+    linhas = [r for r in rv.indexar_aula() if r.get("conf") in ("!", "?", "")]
+    if args.concurso == "rs":
+        linhas = [r for r in linhas if r["nota"] not in NOTAS_SANTOS]
+    com = [r for r in linhas if r.get("conf")]
+    print(f"CALIBRAÇÃO — {hoje.strftime('%d/%m/%Y')} · {len(com)} de {len(linhas)} item(ns) com marca de confiança")
+    if not com:
+        print("  (ainda sem marcas: responda os lotes com ! para certeza e ? para chute, ex.: 1 B!, 2 D?, 3 A)")
+        return
+    for sim, nome in (("!", "certeza"), ("", "sem marca"), ("?", "chute")):
+        g = [r for r in linhas if r.get("conf", "") == sim]
+        if g:
+            ok = sum(r["res"] == "certa" for r in g)
+            print(f"  {nome:<10} {ok}/{len(g)} certas ({ok * 100 // len(g)}%)")
+    ilusoes = [r for r in com if r["conf"] == "!" and r["res"] != "certa"]
+    frageis = [r for r in com if r["conf"] == "?" and r["res"] == "certa"]
+    print(f"\n== Certeza errada = ilusão de saber ({len(ilusoes)}) — estes voltam primeiro ==")
+    for r in ilusoes[-15:]:
+        print(f"- {r['arq']} · [[{r['nota_txt']}#{r['head_txt']}]] — {r['conceito']}")
+    print(f"\n== Chute certo = acerto frágil ({len(frageis)}) — confirmar com outro ângulo ==")
+    for r in frageis[-15:]:
+        print(f"- {r['arq']} · [[{r['nota_txt']}#{r['head_txt']}]] — {r['conceito']}")
 
 
 def erros_do_caderno(hoje, dias=DIAS_ERRO):
@@ -271,52 +299,74 @@ def fila(args, hoje):
 
 
 def vespera(args, hoje):
-    """Baralho misto: um heading por matéria em rodízio, os 🔴 antes, com conceitos e erros de cada um."""
-    dados, cadernos, todas, _lac = rv.montar(hoje)
-    mantidos, _sem = rv.consolidar(todas)
-    erros = rv.indexar_erros()
-    rv.RESPOSTAS.update(rv.indexar_resposta_provas())
+    """Baralho misto do modo véspera, montado só com o log da /aula e os cadernos de erros (RS, sem o
+    checklist nem as provas de Santos, que saíram do cofre em 18/10/2026). Uma carta por heading,
+    em rodízio entre notas, as 🔴 primeiro. Conceito nunca visto na /aula não vira carta a frio."""
     linhas = rv.indexar_aula()
-    rv.enriquecer(mantidos, erros, rv.RESPOSTAS, linhas)
-    unidades = [u for _b, u in mantidos]
-    rv.faixas(unidades)
+    if args.concurso == "rs":
+        linhas = [r for r in linhas if r["nota"] not in NOTAS_SANTOS]
     conceitos = [avaliar(c, hoje) for c in agrupar(linhas)]
-
-    por = {}
-    for b, u in mantidos:
-        por.setdefault(rv.destino_nota(b, u), []).append(u)
-    ordem_mat = sorted(por, key=lambda k: -sum(u.score for u in por[k] if u.faixa == "alta"))
-    for k in por:
-        por[k].sort(key=lambda u: (u.faixa != "alta", -u.score))
     fn = norm(args.nota or "")
-    baralho, i = [], 0
-    while len(baralho) < args.n and any(por.values()):
-        k = ordem_mat[i % len(ordem_mat)]
-        i += 1
-        if por[k]:
-            baralho.append((k, por[k].pop(0)))
-    simb = {"alta": "🔴", "media": "🟡", "baixa": "⚪"}
-    print(f"BARALHO DE VÉSPERA — {hoje.strftime('%d/%m/%Y')} · {prova_txt(hoje)} · {len(baralho)} carta(s)")
-    print("(uma carta por heading, em rodízio entre matérias; 🔴 primeiro)\n")
-    for n, (k, u) in enumerate(baralho, 1):
-        stem = u.nota_exibida().stem
-        alvos = rv.descendentes(u)
-        cs = [c for c in conceitos if c["nota"] == norm(stem) and c["head"] in alvos]
-        if fn and fn not in norm(stem):
+    erros = {k: g for k, g in erros_do_caderno(hoje).items()
+             if not (args.concurso == "rs" and k[0] in NOTAS_SANTOS)}
+
+    por_head = {}
+    for c in conceitos:
+        por_head.setdefault((c["nota"], c["head"]), []).append(c)
+    for k in erros:
+        if len(erros[k]["erros"]) >= 2:
+            por_head.setdefault(k, [])
+
+    cartas = []
+    for chave, cs in por_head.items():
+        if not passa(chave[0], chave[1], fn, ""):
             continue
-        print(f"#{n} {simb[u.faixa]} {rv.NOTAS[k][1]} — [[{stem}#{rv.alvo_link(u.heading[3])}]] (score {u.score:.0f})")
-        print(f"    edital: {u.santos or u.topico}")
-        desemp = []
-        if u.acerto is not None:
-            desemp.append(f"acerto {u.acerto * 100:.0f}%")
-        if u.aula:
-            desemp.append(f"aula {u.aula_ok}/{len(u.aula)}")
-        desemp.append(f"{len(u.erros)} erro(s) no caderno")
-        desemp.append(f"{u.provas_n} prova(s) IBAM")
-        print(f"    {' · '.join(desemp)}")
+        g = erros.get(chave)
+        n_err = len(g["erros"]) if g else 0
+        volta = [c for c in cs if not c["dominado"] and c["errou_antes"] and c["venc"] <= hoje]
+        ilusao = [c for c in cs if any(r.get("conf") == "!" and r["res"] != "certa" for r in c["hist"])]
+        confirmar = [c for c in cs if not c["dominado"] and not c["errou_antes"] and c["venc"] <= hoje]
+        manut = [c for c in cs if c["dominado"]]
+        reincidente = n_err >= 2
+        if not (volta or ilusao or confirmar or manut or reincidente):
+            continue
+        score = 4 * len(volta) + 5 * len(ilusao) + 1.5 * min(n_err, 5) + len(confirmar) + 0.3 * len(manut)
+        faixa = "alta" if (volta or ilusao or reincidente) else ("media" if confirmar else "baixa")
+        nota_txt, head_txt = (cs[0]["nota_txt"], cs[0]["head_txt"]) if cs else g["txt"]
+        cartas.append({"chave": chave, "nota_txt": nota_txt, "head_txt": head_txt, "cs": cs, "g": g,
+                       "n_err": n_err, "score": score, "faixa": faixa})
+
+    por_nota = {}
+    for ca in cartas:
+        por_nota.setdefault(ca["chave"][0], []).append(ca)
+    ordem_faixa = {"alta": 0, "media": 1, "baixa": 2}
+    for k in por_nota:
+        por_nota[k].sort(key=lambda ca: (ordem_faixa[ca["faixa"]], -ca["score"]))
+    ordem_notas = sorted(por_nota, key=lambda k: (ordem_faixa[por_nota[k][0]["faixa"]], -por_nota[k][0]["score"]))
+    baralho, i = [], 0
+    while len(baralho) < args.n and any(por_nota.values()):
+        k = ordem_notas[i % len(ordem_notas)]
+        i += 1
+        if por_nota[k]:
+            baralho.append(por_nota[k].pop(0))
+
+    simb = {"alta": "🔴", "media": "🟡", "baixa": "⚪"}
+    print(f"BARALHO DE VÉSPERA — {hoje.strftime('%d/%m/%Y')} · {prova_txt(hoje)} · {len(baralho)} carta(s) "
+          f"de {len(cartas)} possível(is)")
+    print("(uma carta por heading, em rodízio entre notas; 🔴 primeiro; só o que já passou pela /aula ou pelo caderno)\n")
+    for n, ca in enumerate(baralho, 1):
+        cs = ca["cs"]
+        feitas = sum(len(c["hist"]) for c in cs)
+        certas = sum(r["res"] == "certa" for c in cs for r in c["hist"])
+        print(f"#{n} {simb[ca['faixa']]} {ca['nota_txt']} — [[{ca['nota_txt']}#{ca['head_txt']}]] (score {ca['score']:.0f})")
+        print(f"    aula {certas}/{feitas} · {ca['n_err']} erro(s) no caderno (60 dias)")
         if not cs:
-            print("    conceitos: nenhum registrado na /aula" + (" — use os erros abaixo" if u.erros else " — cobrir antes com /aula, não cobrar a frio"))
-        for c in sorted(cs, key=lambda c: (c["dominado"], c["venc"])):
+            print("    conceitos: nenhum registrado na /aula — use os erros abaixo, ou cubra antes com a /aula; não cobrar a frio")
+        def urgencia(c):
+            ilus = any(r.get("conf") == "!" and r["res"] != "certa" for r in c["hist"])
+            return (not ilus, c["dominado"], not (c["errou_antes"] and c["venc"] <= hoje), c["venc"])
+        ordenados = sorted(cs, key=urgencia)
+        for c in ordenados[:MAX_CONCEITOS_CARTA]:
             if c["dominado"]:
                 tag = "manutenção (dominado)"
             elif c["venc"] <= hoje:
@@ -324,9 +374,12 @@ def vespera(args, hoje):
             else:
                 tag = f"volta {c['venc'].strftime('%d/%m')}"
             print(f"    conceito [{tag}]: {c['texto']} — {historico(c)} · ângulo: {c['angulo_sug']}")
-        for e in u.erros[:3]:
-            marc = f" (marquei {e['marquei']}, gab {e['gab']})" if e["gab"] else ""
-            print(f"    erro {e['dia']}/{e['mes']}: {e['tema']}{marc}")
+        if len(ordenados) > MAX_CONCEITOS_CARTA:
+            print(f"    (+{len(ordenados) - MAX_CONCEITOS_CARTA} conceito(s) neste heading)")
+        if ca["g"]:
+            for e in sorted(ca["g"]["erros"], key=lambda e: e["data"], reverse=True)[:3]:
+                marc = f" (marquei {e['marquei']}, gab {e['gab']})" if e["gab"] else ""
+                print(f"    erro {e['data'].strftime('%d/%m')}: {e['tema']}{marc}")
 
 
 def main():
@@ -338,6 +391,8 @@ def main():
     ap.add_argument("--max-reinc", type=int, default=8, help="quantos reincidentes do caderno listar (padrão 8)")
     ap.add_argument("--max-fila", type=int, default=25, help="quantos conceitos de 'voltam hoje' listar (padrão 25)")
     ap.add_argument("--tudo", action="store_true", help="lista também os conceitos só com acertos")
+    ap.add_argument("--calibracao", action="store_true",
+                    help="confiança declarada (! certeza, ? chute) × resultado, com as ilusões de saber")
     ap.add_argument("--concurso", choices=["rs", "todos"],
                     help="rs oculta as notas de LTM ISS SANTOS; todos traz tudo (padrão: rs desde 19/10, todos antes)")
     ap.add_argument("--prova", help="AAAA-MM-DD da prova, para limitar os intervalos (padrão: 18/10 até a prova de "
@@ -351,10 +406,10 @@ def main():
     global PROVA
     if args.prova:
         PROVA = date.fromisoformat(args.prova)
-    elif args.vespera or hoje < RS_DESDE:
+    elif hoje < RS_DESDE:
         PROVA = rv.DIA_PROVA
     args.concurso = args.concurso or ("rs" if hoje >= RS_DESDE else "todos")
-    (vespera if args.vespera else fila)(args, hoje)
+    (vespera if args.vespera else calibracao if args.calibracao else fila)(args, hoje)
 
 
 if __name__ == "__main__":

@@ -13,9 +13,9 @@ data: 2026-10-13
 ---
 # Treino /aula — 13/10/2026
 
-| Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | IBAM | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] |
+| Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno | Conf |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | IBAM | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] | ! |
 ```
 
 - **Heading:** wikilink `[[Nota#Heading exato]]` da nota de `MATERIAS/` (ou `LTM ISS SANTOS/`), o mesmo que o item treinou. Sem wikilink válido a linha não conta no painel. Sem `|` dentro das células (nada de alias no wikilink).
@@ -24,6 +24,8 @@ data: 2026-10-13
 - **Ângulo:** `definição`, `caso prático`, `exceção`, `comparação` ou `sequência`. Conta para o critério de dominado (2 certas seguidas, em lotes e ângulos diferentes).
 - **Resultado:** `certa`, `errada` ou `certa-motivo-errado`. Lacuna com duas partes: `errada` se uma falhou.
 - **Caderno:** o wikilink da entrada gravada (item 2), ou `—` se o item foi certo limpo.
+- **Conf (desde 27/10/2026):** a confiança que o Pedro declarou na resposta: `!` (certeza), `?` (chute) ou vazio (sem marca). Última coluna, de propósito: os scripts leem pelo cabeçalho (`revisao-vespera.py`, `aula-fila.py`, `aula-diario.py`), então logs antigos sem ela continuam válidos. **Arquivo do dia que já existe sem a coluna:** acrescente `Conf` ao cabeçalho, `---` ao separador e uma célula vazia ao fim das linhas já gravadas, antes de acrescentar as novas. `python3 PY/aula-fila.py --calibracao` lê essa coluna: `!` com `errada` vira "ilusão de saber" (🎯 no histórico da fila) e `?` com `certa` vira "acerto frágil".
+- O **pré-teste** do Passo 3 da `/aula` e o aquecimento não mudam o formato: o pré-teste não é registrado; o aquecimento é um lote comum.
 - **Concluído** quando o lote tem uma linha por item e nenhuma linha repetida (confira o número do lote antes de acrescentar).
 
 ## 2. Errados → caderno de erros, no padrão do `/tec-erros`

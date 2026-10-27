@@ -162,7 +162,8 @@ def indexar_aula():
                           "nota_txt": m.group(1).strip(), "head_txt": m.group(2).strip(),
                           "res": cel[i_res].lower(), "conceito": limpa(cell("conceito", 2), 120),
                           "lote": cell("lote", 0), "estilo": cell("estilo", 3),
-                          "angulo": cell("angulo").strip().lower()})
+                          "angulo": cell("angulo").strip().lower(),
+                          "conf": cell("conf").strip()})
     return saida
 
 
