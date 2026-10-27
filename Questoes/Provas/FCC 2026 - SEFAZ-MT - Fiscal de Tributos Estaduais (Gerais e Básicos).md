@@ -918,7 +918,7 @@
 > > Gabarito: <mark style="background:#fff88f">fato gerador na saída do produtor (etanol anidro, diesel, GLP)</mark>. A nota do cofre não tem a LC 192 (heading vazio); não conferi o texto na fonte oficial.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 192/22]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
 > > — lacuna: LC 192/2022 (ICMS monofásico sobre combustíveis) não está no cofre.
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -939,8 +939,8 @@
 > > Art. 24 da LC 87: as obrigações <mark style="background:#fff88f">consideram-se vencidas na data em que termina o período de apuração</mark> (aqui, o último dia do mês, se a apuração é mensal) e são liquidadas por compensação ou em dinheiro. As demais criam restrições que o art. 24 não traz (NAI, estimativa semestral, presunção por falta de GIA, limite de períodos).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`) · art. 24 (l.231)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:231`
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`) · art. 24 (l.231)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:231`
 
 ### Q43
 
@@ -1019,8 +1019,8 @@
 > > O item II mistura a hipótese do art. 1º, § 3º, II (cadastro de emitentes de cheques sem fundos e devedores inadimplentes, a entidades de proteção ao crédito) com termos inventados: «patrimônio de pessoas físicas» e «conglomerados varejistas».
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — marcado (callout `Prova anterior`) · art. 1º, § 3º (l.521) e art. 2º (l.544)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:521` e `:544`
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — marcado (callout `Prova anterior`) · art. 1º, § 3º (l.521) e art. 2º (l.544)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:521` e `:544`
 
 ### Q46
 

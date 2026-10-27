@@ -47,7 +47,7 @@ MAPA = [  # (slug no TEC, notas do cofre)
     ("matematica-financeira", ["P2 - Matemática Financeira"]),
     ("economia-e-financas-publicas", ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas", "P2 - Finanças Públicas"]),
     ("direito-tributario", ["P2 - Direito Tributário", "P2 - Reforma Tributária"]),
-    ("legislacao-tributaria-dos-estados-e-do-distrito-federal", ["P2 - Legislação Tributária Estadual (BA)"]),
+    ("legislacao-tributaria-dos-estados-e-do-distrito-federal", ["P2 - Legislação Tributária Estadual (RS)"]),
     ("ti-banco-de-dados", ["P2 - Fluência de Dados BD"]),
     ("ti-ciencia-de-dados-e-inteligencia-artificial", ["P2 - Fluência de Dados CD"]),
     ("ti-gestao-e-governanca-de-ti", ["P2 - Tecnologia da Informação"]),

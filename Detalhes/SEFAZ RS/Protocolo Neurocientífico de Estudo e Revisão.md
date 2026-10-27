@@ -91,7 +91,7 @@ Este guia traduz resultados consolidados da **psicologia cognitiva da aprendizag
 > ```
 
 ### 📜 Grupo 1: Legislação Tributária (LTE Nacional + LTE Gaúcha + Reforma Tributária)
-* **Notas-alvo:** [[P2 - Legislação Tributária Estadual (RS)]], [[P2 - Legislação Tributária Estadual (BA)]] (parte nacional: LC 87, LC 24/160, LC 123), [[P2 - Reforma Tributária]].
+* **Notas-alvo:** [[P2 - Legislação Tributária Estadual (RS)]] (inclui o `# LTE nacional`: LC 87, LC 24/160, LC 123), [[P2 - Reforma Tributária]].
 * **Diagnóstico:** é onde está sua **maior perda ponderada nas provas FCC (40%–60%)**. A legislação estadual tem regras arbitrárias (alíquotas, prazos, hipóteses de diferimento, substituição tributária, vedação ao crédito) que se esquecem rápido e se **confundem entre si** (regra da LC 87 com a da Lei 8.820/89, ou com a Reforma).
 * **Como estudar (Slots S2 de Seg/Ter/Qua/Sex e S3 de Qui/Sáb):**
   1. **Ingestão em fatias (`/absorver-pdf`):** uma lei por vez (começando pela Lei 8.820/89 e RICMS-RS), sempre com o **texto literal recolhido** (`PY/lei-literal.py`).

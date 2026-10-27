@@ -15,6 +15,7 @@ tags:
 - **Momentos do fato gerador do ITCD (24/10):** troco o inciso (doação × causa mortis) e o fato residual ("formalização" por "registro"); também marquei Errado em item literal. Antes de responder, pergunte a qual tributo (doação ou causa mortis) pertence a data.
 - **Usufruto no ITCD (25/10):** na doação, marquei que só a instituição do usufruto gera fato gerador e esqueci que a **extinção** (consolidação da propriedade) também gera. Quando a regra vier "só um ou só outro", confira se a lei tem os dois pares.
 - **Quem decide e quem paga no ICMS da CF (26/10, caderno Guruja):** 4 erros seguidos no mesmo assunto. Misturei o instrumento (alíquotas **mínimas** só nas operações **internas**; interestadual e exportação são do Senado; o resto é lei complementar), o sujeito passivo do DIFAL (remetente quando o destinatário não é contribuinte; prestadora de serviço **não** é contribuinte do ICMS), a repartição do gás natural (como nas demais mercadorias, não meio a meio) e tratei "extrafiscal" como característica do ICMS. Antes de marcar, pergunte: qual **instrumento** (LC, resolução do Senado, convênio) e qual **sujeito** (origem, destino, remetente)?
+- **Quóruns da LC 24/75 (27/10, caderno C02 LTE Expert do Guruja):** 2 erros no mesmo assunto. Na questão do CONFAZ, neguei a revogação com 16 votos de 20 presentes (4/5 de 20 é exatamente 16); na FGV, aceitei "vigência por decreto das UFs presentes" (a vigência corre da publicação no DOU). Antes de calcular um quórum, pergunte: **conto sobre quem?** Reunir = maioria do total; conceder = unanimidade dos representados; revogar = 4/5 dos **presentes**.
 
 ---
 
@@ -25,6 +26,111 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 27/10
+
+> [!calendar]- 📅 27/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 27/10 16:28 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Alíquotas: específicas (ad rem), uniformes, fixadas pelos Estados em conjunto
+> > Sobre as alíquotas do ICMS que incide uma única vez sobre os combustíveis definidos na LC 192/2022, assinale a correta.
+> >
+> > (A) São específicas (*ad rem*), mas cada Estado as fixa por lei ordinária própria.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">São *ad valorem* e definidas por deliberação dos Estados e do DF.</mark>
+> > (C) São específicas, definidas por deliberação dos Estados e do DF, e podem variar de um Estado para outro.
+> > (D) <mark style="background:#affad1">São específicas (*ad rem*), uniformes em todo o território nacional e definidas por deliberação dos Estados e do DF.</mark>
+> > (E) São uniformes e específicas, mas fixadas por resolução do Senado Federal.
+> >
+> > **Marquei:** 🟥 B (chute `??`) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Nos combustíveis de incidência única a alíquota **não é um percentual do preço**: é um <mark style="background:#fff88f">valor fixo por unidade de medida</mark> (por exemplo, reais por litro), a chamada alíquota <mark style="background:#fff88f">específica (<span class="g-comp">ad rem</span>)</mark>. E é a **mesma no país inteiro** (<mark style="background:#fff88f"><span class="g-comp">uniforme</span></mark>), porque quem decide são os Estados e o DF **em conjunto**, por deliberação, e não cada Estado por lei nem o Senado.
+> > >
+> > > **(A)** lei ordinária de cada Estado quebraria a uniformidade (a FCC já cobrou isso na SEFAZ-GO). **(B)** troca específica por *ad valorem*. **(C)** nega a uniformidade. **(E)** o Senado não fixa essas alíquotas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O hábito do ICMS comum é pensar em percentual, e a própria **CF** (art. 155, § 4º, IV, "b") diz que as alíquotas dos combustíveis "poderão ser específicas ou *ad valorem*". Só que a **LC 192/2022** usou a permissão e decidiu: "serão específicas (*ad rem*)". A questão perguntou sobre a LC 192, não sobre o que a CF permite. Foi chute (`??`): é lacuna de conteúdo, não ilusão de saber.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, V, "a" e "b" (Planalto, transcrito na nota, conferido em 27/10)
+> > > V - as alíquotas do imposto serão definidas mediante <mark style="background:#fff88f">deliberação dos Estados e do Distrito Federal</mark>, nos termos da alínea g do inciso XII do § 2º do art. 155 da Constituição Federal, observado o seguinte: a) serão <mark style="background:#fff88f">uniformes em todo o território nacional</mark> e poderão ser diferenciadas por produto; b) serão <mark style="background:#fff88f">específicas (ad rem)</mark>, por unidade de medida adotada, nos termos do § 4º do art. 155 da Constituição Federal;
+> > >
+> > > Contraste, CF/88, art. 155, § 4º, IV, "b": "poderão ser específicas, por unidade de medida adotada, ou ad valorem, incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:408-412`) — o **§ 4º do art. 155 da CF não está na nota** (candidato a `/triar-inbox`). Grifei em vermelho "específicas (ad rem)" nas linhas do resumo e do literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`); CF: `.vault-meta/pdf-md/CF88_EC139_livro.atualizada.md:3885-3889`.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (LC 24/75 e CONFAZ) · FCC (Agente de Tributos, SEFAZ-PI, 2025, #3551881) — Quórum do CONFAZ: reunir, conceder e revogar
+> > Determinada reunião do CONFAZ, agendada para deliberar sobre a criação de algumas isenções do ICMS e sobre a revogação de outras, contou com a presença de apenas 20 Unidades da Federação, embora todas as unidades tenham sido regularmente convocadas. Relativamente às concessões de isenções, todas as unidades presentes votaram a favor, mas, em relação às revogações, somente 16 delas votaram favoravelmente. Diante desses fatos e da disciplina estabelecida pela Lei Complementar nº 24/1975,
+> >
+> > (A) não houve aprovação das deliberações concedendo isenções, nem as revogando.
+> > (B) as deliberações dessa sessão são nulas, pois não poderia ter havido reunião, em razão da falta de quórum, visto que várias unidades federadas não se fizerem presentes à reunião.
+> > (C) houve aprovação das deliberações revogando isenções, mas não houve aprovação das deliberações que aprovavam isenções.
+> > (D) <mark style="background:#affad1">houve aprovação das deliberações concedendo e revogando isenções.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">houve aprovação das deliberações concedendo isenções, mas não houve aprovação das deliberações que revogavam isenções.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Os três quóruns da LC 24/75, art. 2º, são contados sobre bases diferentes: <mark style="background:#fff88f">reunir = maioria das UFs (14 de 27); conceder = unanimidade dos representados; revogar = 4/5 dos **presentes**</mark>. Aqui: 20 presentes ≥ 14, reunião válida; concessão com 20/20, aprovada; revogação precisa de 4/5 × 20 = <span class="g-num">16</span>, e 16 votaram a favor, aprovada.
+> > >
+> > > **(A)** e **(E)** negam a revogação, mas 16 é exatamente o mínimo. **(B)** 20 presentes superam a <span class="g-comp">maioria</span> de 14. **(C)** nega a concessão, que teve unanimidade dos presentes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Deliberação | Quórum (LC 24/75, art. 2º) | Base de contagem |
+> > > | --- | --- | --- |
+> > > | Realizar a reunião | <span class="g-cond">maioria</span> das UFs (§ 1º) | total das 27 UFs (mín. <span class="g-num">14</span>) |
+> > > | <span class="g-comp">Conceder</span> benefício | decisão <span class="g-cond">unânime</span> (§ 2º) | Estados **representados** |
+> > > | <span class="g-comp">Revogar</span>, total ou parcial | <span class="g-num">4/5</span>, pelo menos (§ 2º) | representantes **presentes** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca dá o número de presentes (20) e o de votos na revogação (16) para você calcular 4/5 sobre o **total** de 27 (21,6, logo 22) e concluir que a revogação falhou. A base certa é a dos **presentes**.
+> >
+> > > [!tip] 💡 Macete
+> > > Reunir é fácil (maioria do total), conceder é difícil (unanimidade dos presentes), tirar é meio-termo (4/5 dos presentes). Antes de calcular, pergunte: sobre quem eu conto?
+> >
+> > > [!quote]- 📜 Texto literal — LC 24/75, art. 2º, §§ 1º e 2º
+> > > § 1º - As reuniões se realizarão com a <span class="g-cond">presença de representantes da maioria</span> das Unidades da Federação.
+> > > § 2º - A concessão de benefícios dependerá sempre de <span class="g-cond">decisão unânime dos Estados representados</span>; a sua revogação total ou parcial dependerá de aprovação de <span class="g-num">quatro quintos</span>, pelo menos, dos representantes presentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — art. 2º, §§ 1º e 2º e a tabela de quóruns **já estão lá** (linhas 403-417, com o passo a passo); não regrifei.
+> > > **Fonte:** comentário do TEC (Q3551881); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:403-417`
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (LC 24/75 e CONFAZ) · FGV (Analista Legislativo, Câmara dos Deputados, 2024, #2850683) — LC 24/75: reunião, benefícios, revogação, convênios ratificados e vigência
+> > Avalie as afirmativas sobre a LC 24/75 e o CONFAZ.
+> >
+> > **I.** Os convênios serão celebrados em reuniões [...] com a presença de representantes de **quatro quintos**, pelo menos, das UFs. A concessão de benefícios dependerá sempre de decisão unânime dos Estados representados.
+> > **II.** Haverá necessidade de convênio para isenções, reduções da base de cálculo e créditos presumidos, **mas não** para benefícios financeiro-fiscais com base no ICMS que reduzam ou eliminem o ônus.
+> > **III.** A revogação total ou parcial dos convênios dependerá de aprovação de quatro quintos, pelo menos, dos representantes presentes na reunião.
+> > **IV.** Mesmo as UFs que não se tenham feito representar na reunião, embora regularmente convocadas, estão obrigadas pelos convênios ratificados.
+> > **V.** Os convênios entrarão em vigor no trigésimo dia após a publicação **pelo Poder Executivo das UFs presentes** de decreto ratificando ou não os convênios [...], considerando-se ratificação tácita a falta de manifestação no prazo.
+> >
+> > Está correto apenas o que se afirma em
+> > (A) I e II. (B) I e IV. (C) II e V. (D) <mark style="background:#affad1">III e IV.</mark> (E) <mark style="background:rgba(163, 67, 31, 0.2)">III e V.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D (III e IV certas)
+> > > <mark style="background:#fff88f">III</mark> é cópia do art. 2º, § 2º (revogação: <span class="g-num">4/5</span> dos presentes). <mark style="background:#fff88f">IV</mark> é o art. 7º: <span class="g-cond">convênios ratificados</span> obrigam todas as UFs, inclusive as ausentes que foram convocadas.
+> > >
+> > > **(I)** troca a presença exigida: é a **maioria** (art. 2º, § 1º), não 4/5. **(II)** o parágrafo único do art. 1º **inclui** "quaisquer outros incentivos ou favores fiscais ou financeiro-fiscais" com base no ICMS. **(V)** a vigência é no <span class="g-prazo">30º dia</span> após a publicação **no DOU** da ratificação ou rejeição (arts. 5º e 6º), não de decreto das UFs presentes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Texto trocado | Regra da LC 24/75 |
+> > > | --- | --- | --- |
+> > > | I | presença de 4/5 | <span class="g-cond">maioria</span> das UFs (art. 2º, § 1º) |
+> > > | II | "mas não" os financeiro-fiscais | também exigem convênio (art. 1º, parágrafo único, IV) |
+> > > | V | publicação de decreto pelas UFs presentes | publicação no <span class="g-comp">DOU</span>; vigência no <span class="g-prazo">30º dia</span> (arts. 5º e 6º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item V: o texto mistura a ratificação (decreto de cada Executivo, art. 4º) com a publicação que gera vigência (DOU, art. 5º). O prazo de <span class="g-prazo">30 dias</span> está certo; o que muda é **quem publica**.
+> >
+> > > [!quote]- 📜 Texto literal — LC 24/75, arts. 5º a 7º
+> > > Art. 6º - Os convênios entrarão em vigor no <span class="g-prazo">trigésimo dia</span> após a publicação a que se refere o art. 5º, salvo disposição em contrário.
+> > > Art. 7º - Os convênios ratificados <span class="g-cond">obrigam todas as Unidades da Federação</span>, inclusive as que, regularmente convocadas, não se tenham feito representar na reunião.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — arts. 2º, 6º e 7º **já estão lá** (linhas 403-448); o art. 5º (publicação no DOU) conferi no comentário do TEC. Sem regrifar.
+> > > **Fonte:** comentário do TEC (Q2850683); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:403-448`
 
 ### 26/10
 
@@ -59,8 +165,8 @@ tags:
 > > > Art. 13. A base de cálculo do imposto é: I - na saída de mercadoria prevista nos incisos I, III e IV do art. 12, <span class="g-num">o valor da operação</span>; (...) III - na prestação de serviço de transporte interestadual e intermunicipal e de comunicação, <span class="g-num">o preço do serviço</span>;
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Legislação Tributária Estadual (BA)#Base de cálculo — composição, inclusões e exclusões]] — art. 13 já está lá; não grifado agora. A cota de 25% dos Municípios (CF, art. 158, IV) vem do comentário do TEC: [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] traz o art. 158, caput e §1º, mas o percentual não aparece literal.
-> > > **Fonte:** comentário do TEC (Q3764380); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1284-1292`, `MATERIAS/P2 - Direito Tributário.md:2530`
+> > > [[#Base de cálculo — composição, inclusões e exclusões]] — art. 13 já está lá; não grifado agora. A cota de 25% dos Municípios (CF, art. 158, IV) vem do comentário do TEC: [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]] traz o art. 158, caput e §1º, mas o percentual não aparece literal.
+> > > **Fonte:** comentário do TEC (Q3764380); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1284-1292`, `MATERIAS/P2 - Direito Tributário.md:2530`
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · FCC (AFTE SEFAZ-PE 2022, #2235831) — DIFAL: quem é o sujeito passivo
 > > A Empresa A (Recife/PE), prestadora de serviços, contribuinte do ISSQN e não contribuinte do ICMS, compra da Empresa B (São Paulo/SP) computadores para o ativo imobilizado, usados exclusivamente na atividade-fim. Nessa operação interestadual há duas exigências de ICMS: uma pela saída, à alíquota interestadual (AI) da Empresa B paulista; outra pela entrada, com diferencial de alíquota (DIFAL) = alíquota interna do Estado destinatário − alíquota interestadual. Pela CF/88, sem substituição tributária ou antecipação e sem Simples Nacional, os sujeitos passivos e as alíquotas são, em cada Estado (sujeito passivo · alíquota):
@@ -93,8 +199,8 @@ tags:
 > > > VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: a) ao destinatário, quando este for <span class="g-cond">contribuinte</span> do imposto; b) ao remetente, quando o destinatário <span class="g-cond">não for contribuinte</span> do imposto;
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — tem o cálculo do DIFAL (LC 87/96, art. 13, §3º, §6º-7º) e o contribuinte do §2º do art. 4º; o texto do art. 155, §2º, VII e VIII da CF não está na nota, então entrou só pelo comentário do TEC (não grifado agora).
-> > > **Fonte:** comentário do TEC (Q2235831); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1369-1384`
+> > > [[#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — tem o cálculo do DIFAL (LC 87/96, art. 13, §3º, §6º-7º) e o contribuinte do §2º do art. 4º; o texto do art. 155, §2º, VII e VIII da CF não está na nota, então entrou só pelo comentário do TEC (não grifado agora).
+> > > **Fonte:** comentário do TEC (Q2235831); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1369-1384`
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · CEBRASPE (Subprocurador de Contas, TCM-PA 2022, #2083145) — ICMS: Senado × lei complementar
 > > No ordenamento jurídico brasileiro, constitui competência exclusiva do Poder Legislativo, relativamente ao ICMS, estabelecer
@@ -130,8 +236,8 @@ tags:
 > > > V - é facultado ao Senado Federal: a) estabelecer <span class="g-num">alíquotas mínimas</span> nas operações <span class="g-cond">internas</span>, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Legislação Tributária Estadual (BA)#- Constituição Federal]] — o inciso XII (a, h, i) está lá; os incisos IV e V, "a" (Senado) **não estão no cofre** (só a menção a "Resolução do Senado prevalece" no art. 15, §4º da Lei 7.014). Entraram pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
-> > > **Fonte:** comentário do TEC (Q2083145); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:73-95`, `:338`
+> > > - Constituição Federal (nota da Bahia, arquivada) — o inciso XII (a, h, i) está lá; os incisos IV e V, "a" (Senado) **não estão no cofre** (só a menção a "Resolução do Senado prevalece" no art. 15, §4º da Lei 7.014). Entraram pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
+> > > **Fonte:** comentário do TEC (Q2083145); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:73-95`, `:338`
 >
 > > [!question]- 26/10 (mesma captura, sem hora registrada) · Legislação Tributária Estadual (ICMS na CF) · CEBRASPE (Defensor Público, DPE-TO 2022, #1994160) — ICMS: gás natural nas operações interestaduais
 > > Em uma operação interestadual de fornecimento de gás natural entre contribuintes do ICMS, a receita desse imposto
@@ -156,8 +262,8 @@ tags:
 > > > II - nas operações interestaduais, <span class="g-cond">entre contribuintes</span>, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será <span class="g-comp">repartido entre os Estados de origem e de destino</span>, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Legislação Tributária Estadual (BA)#- Constituição Federal]] — a alínea "h" do inciso XII está lá; o §4º do art. 155 **não está no cofre** (só o gás natural importado como exceção à alíquota de 4%, art. 15, §5º, III da Lei 7.014). Entrou pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
-> > > **Fonte:** comentário do TEC (Q1994160); cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:93`, `:345`
+> > > - Constituição Federal (nota da Bahia, arquivada) — a alínea "h" do inciso XII está lá; o §4º do art. 155 **não está no cofre** (só o gás natural importado como exceção à alíquota de 4%, art. 15, §5º, III da Lei 7.014). Entrou pelo comentário do TEC; incluir na nota é trabalho do `/triar-inbox`.
+> > > **Fonte:** comentário do TEC (Q1994160); cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:93`, `:345`
 
 ### 25/10
 
@@ -494,3 +600,41 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+>
+> ---
+
+## 📎 Anotações soltas (herdadas do caderno da Bahia)
+
+> [!note]- Anotações de 09/2026 por banca, copiadas sem edição do caderno da antiga nota da Bahia (ADI 2805, alíquota interna mínima, rejeição de convênio por Estado ausente)
+> # CEBRASPE
+> - #banca/cebraspe 
+>
+> -(ADI 2805, 14-08-2024) O regime de <mark style="background:rgba(240, 200, 0, 0.2)">antecipação</mark> de pagamento do ICMS   
+> - <font color="#ff0000">NÃO constitui benefício fiscal próprio</font>
+> - capaz de atrair a exigência de sua regulamentação por lei complementar
+> - da mudança, por ficção, do momento de recolhimento do tributo,
+>
+>
+> # FCC
+> - #banca/fcc 
+>
+> --**d) redução de alíquota, de 17% para 3%.**
+> **ERRADO.**
+> De acordo com a Constituição Federal, as alíquotas internas de ICMS não podem ser inferiores à alíquota interestadual (12%). 
+> - **ATENÇÃO!** As alíquotas interestaduais podem ser de 12%, 7% ou 4%. De acordo com o STF, as alíquotas internas do ICMS não podem ser inferiores a 12%, a qual é a “alíquota geral” das operações interestaduais, sendo as outras alíquotas utilizadas em situações específicas.
+>
+>
+> # FGV
+> - #banca/fgv 
+>
+> - O Estado de Goiás, embora ausente da reunião, publicou decreto, no décimo dia subsequente ao da publicação do convênio no Diário Oficial da União, por meio do qual rejeitou o convênio firmado em Boa Vista. 
+> <mark style="background:rgba(240, 107, 5, 0.2)">	MESMO NÃO PRESENTE PODE REJEITAR E TER VALIDADE NA HORA DE DECIDIR APROVADO OU NÃO</mark>
+>
+> - § 3º Compete ao **Tribunal de Contas da União** verificar a aplicação, pela União, da sanção prevista no caput deste artigo.
+>
+> - **Uma vez adotada a seletividade no ICMS**  (quando a tributação é diferenciada de acordo com a essencialidade dos produtos e mercadorias), **o estado não pode estabelecer alíquotas sobre as operações de energia elétrica e os serviços de comunicação mais elevadas que a alíquota das operações em geral**.
+>
+> # OUTRAS BANCAS 
+> - #banca/outras
+>
+> - Art. 34 ADCT, § 8º  Se, no prazo de sessenta dias contados da promulgação da Constituição, não for editada a lei complementar necessária à instituição do imposto de que trata o art. 155, I, "b", os Estados e o Distrito Federal, mediante convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975 , fixarão normas para regular provisoriamente a matéria.

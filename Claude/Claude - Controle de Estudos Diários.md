@@ -16,6 +16,17 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 27/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Sigilo bancário (LC 105/2001): informe do art. 5º × exame direto do art. 6º; o informe exclui o poder público e o resultado do exame fica em sigilo (lote 2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** IPI-exportações (art. 159, II e § 2º): 10% é a fatia dos Estados exportadores, 20% é o teto por unidade; excedente repartido entre os demais (reincidência de 12/10, lote 4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 192/2022, art. 3º, V: alíquotas específicas (ad rem), uniformes e fixadas por deliberação dos Estados e DF; a CF permite específica ou ad valorem, a LC escolheu a específica (lote 5).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+
 > [!calendar]- 📅 26/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
 >   * **Assunto:** Prescrição × decadência: o que cada uma extingue; decadência legal e juiz de ofício (lote 1); renúncia à prescrição só depois de consumada (lote 2); quem alega a prescrição e a prescrição que não corre contra incapazes (lote 3) (`/aula`, estilo FCC)

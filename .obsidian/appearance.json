@@ -10,17 +10,22 @@
     "notion-cards",
     "outline-heading-colors",
     "vault-colors",
-    "branco",
     "copilot-conforto",
-    "copilot-conforto-creme",
-    "copilot-conforto-noturno",
     "custom-background",
     "floating-status-bar",
     "painel",
     "radialStatusButAwesome",
-    "copilot-conforto-verde",
     "negrito-dourado",
-    "foco-estudo"
+    "foco-estudo",
+    "copilot-conforto-creme",
+    "branco"
   ],
-  "showViewHeader": true
+  "showViewHeader": true,
+  "nativeMenus": true,
+  "baseFontSizeAction": true,
+  "translucency": false,
+  "accentColor": "#c0b430",
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "monospaceFontFamily": "Arial"
 }

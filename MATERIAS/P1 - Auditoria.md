@@ -1528,7 +1528,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]]: o SPED compartilha o acesso entre os usuários "no limite de suas respectivas competências". A cl. 16ª aplica isso à EFD entre UFs.
 > - Mesma regra em duas normas: o Decreto diz que o SPED **não dispensa a guarda** dos livros e documentos; a cl. 7ª, parágrafo único, diz o mesmo da EFD.
-> - [[P2 - Legislação Tributária Estadual (BA)#Escrituração fiscal digital, SPED e arquivos eletrônicos]]: o heading de LTE está vazio (`dom 0`); o conteúdo da EFD mora aqui em Auditoria, como indica o MOC.
+> - Escrituração fiscal digital, SPED e arquivos eletrônicos (nota da Bahia, arquivada): o heading de LTE está vazio (`dom 0`); o conteúdo da EFD mora aqui em Auditoria, como indica o MOC.
 
 #### 2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]

@@ -2399,7 +2399,7 @@ Como usar: no TEC, em Filtros → Assunto, marque o nó exato da árvore abaixo.
 
 ## Legislação Tributária dos Estados e do Distrito Federal
 
-19.988 questões no TEC, 44 assuntos (só Normas Gerais e Bahia). Notas do cofre: [[P2 - Legislação Tributária Estadual (BA)]]. Página: https://www.tecconcursos.com.br/materias/legislacao-tributaria-dos-estados-e-do-distrito-federal
+19.988 questões no TEC, 44 assuntos (só Normas Gerais e Bahia). Notas do cofre: nota da Bahia (arquivada). Página: https://www.tecconcursos.com.br/materias/legislacao-tributaria-dos-estados-e-do-distrito-federal
 
 - 01 [Normas Tributárias de Interesse Geral dos Estados e do Distrito Federal](https://www.tecconcursos.com.br/materias/legislacao-tributaria-dos-estados-e-do-distrito-federal/normas-tributarias-de-interesse-geral-dos-estados-e-do-distrito-federal) (540)
   - 01.01 [Ajustes SINIEF](https://www.tecconcursos.com.br/materias/legislacao-tributaria-dos-estados-e-do-distrito-federal/ajustes-sinief) (369)

@@ -146,7 +146,6 @@ MATERIAL_POR_NOTA = {
     "P2 - CASP": ["DIREITO FINANCEIRO"],  # MCASP/MIC/NBC TSP moram nessa pasta
     "P2 - Direito Tributário": ["DIREITO TRIBUTÁRIO", "JURISPRUDENCIAS"],
     "P2 - Reforma Tributária": ["Reforma Tributária", "BAT RESUMOS"],
-    "P2 - Legislação Tributária Estadual (BA)": ["LTE"],
     "P2 - Legislação Tributária Estadual (RS)": ["LTE"],
     "P1 - Direito Administrativo": ["JURISPRUDENCIAS"],
     "P1 - Direito Constitucional": ["JURISPRUDENCIAS"],
@@ -182,16 +181,6 @@ CONST_ADMIN_SANTOS = [("P1 - Direito Constitucional", None), ("P1 - Direito Admi
 CONTAB_GERAL_AUDITORIA_SANTOS = [("P1 - Contabilidade Geral", None), ("P1 - Auditoria", None)]
 CONTAB_FINPUB_SANTOS = [("P2 - CASP", None), ("P1 - Direito Financeiro", None)]
 
-# Tópicos da nota LTE da Bahia que são só do estado (lei e imposto baianos): a partir de RS_DESDE
-# saem do plano; a LTE gaúcha cobre os equivalentes. O resto da nota (Kandir, Simples, CONFAZ,
-# LC 105, LC 160, LC 192) é nacional e continua valendo para o RS.
-NOTA_LTE_BA = "P2 - Legislação Tributária Estadual (BA)"
-TOPICOS_SO_BAHIA = {
-    "icms — imposto sobre circulacao de mercadorias e servicos",
-    "itcmd — imposto sobre transmissao causa mortis e doacao",
-    "ipva — imposto sobre veiculos automotores",
-}
-
 # Rótulo da Grade Semanal (normalizado) -> notas [(arquivo sem .md, segmento)].
 GRADE_PARA_NOTAS = {
     "contabilidade avancada": [("P2 - Contabilidade Avançada e de Custos", None)],
@@ -199,15 +188,15 @@ GRADE_PARA_NOTAS = {
     "direito tributario": [("P2 - Direito Tributário", None), ("P2 - Reforma Tributária", None)],
     "lingua portuguesa": [("P1 - Língua Portuguesa", None)],
     "ciencias de dados": FLUENCIA,
-    "legislacao tributaria estadual": [("P2 - Legislação Tributária Estadual (BA)", None)],
-    # SEFAZ-RS (FCC), a partir de 19/10/2026. "LTE nacional" usa a nota da Bahia (Kandir, Simples, CONFAZ,
+    "legislacao tributaria estadual": [("P2 - Legislação Tributária Estadual (RS)", None),
+                                       ("P2 - Legislação Tributária Estadual (RS)", "lte nacional")],
+    # SEFAZ-RS (FCC), a partir de 19/10/2026. "LTE nacional" usa o segmento "LTE nacional" da nota do RS (Kandir, CONFAZ, LC 160,
     # sigilo servem a qualquer estado); a gaúcha mora em SEFAZ RS/.
-    "lte nacional": [("P2 - Legislação Tributária Estadual (BA)", None)],
+    "lte nacional": [("P2 - Legislação Tributária Estadual (RS)", "lte nacional")],
     "lte gaucha (rs)": [("P2 - Legislação Tributária Estadual (RS)", None)],
     "lte (rs): itcd, ipva, pat": [("P2 - Legislação Tributária Estadual (RS)", None)],
-    # (da nota da Bahia só passa o nacional: ver TOPICOS_SO_BAHIA)
     "lte: questoes fcc": [("P2 - Legislação Tributária Estadual (RS)", None),
-                          ("P2 - Legislação Tributária Estadual (BA)", None)],
+                          ("P2 - Legislação Tributária Estadual (RS)", "lte nacional")],
     "contabilidade avancada e custos": [("P2 - Contabilidade Avançada e de Custos", None)],
     "constitucional e administrativo": [("P1 - Direito Constitucional", None), ("P1 - Direito Administrativo", None)],
     "reforma tributaria": [("P2 - Reforma Tributária", None)],
@@ -255,7 +244,9 @@ DISCIPLINA_GURUJA = {
     "direito penal": ["P1 - Penal"],
     "afo e direito financeiro": ["P1 - Direito Financeiro", "P2 - Finanças Públicas"],
     "reforma tributaria": ["P2 - Reforma Tributária"],
-    "legislacao tributaria estadual": ["P2 - Legislação Tributária Estadual (RS)", NOTA_LTE_BA],
+    "legislacao tributaria estadual": ["P2 - Legislação Tributária Estadual (RS)"],
+    "direito empresarial (comercial)": ["P1 - Direito Empresarial"],
+    "economia e financas publicas": ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas"],
 }
 
 # Rótulos que alternam por semana do ciclo: opção = (semana - 1) % len(opções).
@@ -1317,10 +1308,6 @@ def especial(rotulo):
 
 def analisar(pares, cadernos, hoje):
     unidades = montar_unidades(pares)
-    if hoje >= RS_DESDE:
-        # Foco RS: da nota da Bahia só entra o que é nacional (Kandir, Simples, CONFAZ, sigilo...).
-        unidades = [u for u in unidades
-                    if not (u.nota.stem == NOTA_LTE_BA and chave(u.topico) in TOPICOS_SO_BAHIA)]
     associar(unidades, pares, cadernos, hoje)
     for u in unidades:
         u.medir(hoje)

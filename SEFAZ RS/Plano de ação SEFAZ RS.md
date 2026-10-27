@@ -104,6 +104,15 @@ A proposta da banca inclui discursiva de 3 questões, e no CE você não chegou 
 
 Os simulados rodam nas provas FCC já absorvidas: CE (gerais e específicos), GO (básicos e específicos) e, quando entrarem, SP e MT. O fechamento alimenta o [[Ganho potencial]] e o [[Fechamento da semana]]; a cada domingo, olhe o ganho potencial e ajuste a semana seguinte em favor do bloco que estiver no topo.
 
+## Meta 2 do Guruja (27/10 a 02/11)
+
+Captura em `inbox/guruja-meta-20261026-2244.md` (26/10, 22:44): 25 atividades, **1205 min (~20 h)** de tempo ideal. O Guruja marca início em 26/10 e a Meta 3 em 02/11; a janela no cofre vai de 27/10 a 02/11 (segunda 02/11 é folga, como foi 26/10 na Meta 1). A agenda está em [[Meta Guruja]] e o [[Plano do dia]] põe cada caderno no topo do slot.
+
+- Encaixe pela grade: cada atividade foi para o slot da mesma matéria. Não couberam sem troca ~460 min; as trocas estão na coluna **Troca** da agenda (Empresarial #9 toma o S5 de terça, Auditoria e TI dobram na quinta e sexta, Discursiva sai no sábado pela 2ª semana, segunda 02/11 S4 e S5 viram Guruja).
+- Slots sem meta ficam com o cofre: LTE gaúcha (S2 de quarta e sexta, S3 de quinta e sábado) e o domingo de simulado.
+- A meta de novo **não tem LTE gaúcha** (só o #21, LC 24/75, nacional). Empresarial #9 (140 min) é a maior atividade e não tem nota no cofre.
+- Sobras da Meta 1: em 25/10 faltavam #9, #20, #21, #22, #23, #24, #25 (os de 26/10 não foram marcados). Não voltam para a agenda.
+
 ## Meta 1 do Guruja (20/10 a 27/10)
 
 Captura em `inbox/guruja-meta-20261020-1648.md`: 25 atividades, 544 questões em cadernos do TEC, **18,7 h** de tempo ideal. Tudo pendente em 20/10; a Meta 2 entra em 27/10 (o Guruja tem "Adiar meta"). Os cadernos são FCC, exceto TI, Reforma e LTE ("Geral"). Método do Guruja: marcar todas as respostas e só então resolver o caderno inteiro.

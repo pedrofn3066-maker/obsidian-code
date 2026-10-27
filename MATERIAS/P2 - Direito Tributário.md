@@ -127,7 +127,7 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 > | Imunidades recíproca, subjetiva e cultural | **Impostos** | CF, art. 150, VI | [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
 > | Executivo altera a alíquota (só a alíquota, não a base) | **II, IE, IPI e IOF** | CF, art. 153, §1º | [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]] |
 > | **Seletivo** (obrigatório, "será") e **não cumulativo** | **IPI** | CF, art. 153, §3º | [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]] |
-> | **Não cumulativo** (§2º, I) e seletividade **facultativa** ("poderá", §2º, III) | **ICMS** | CF, art. 155, §2º | [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]; LC 87/96, art. 19, em [[P2 - Legislação Tributária Estadual (BA)]] |
+> | **Não cumulativo** (§2º, I) e seletividade **facultativa** ("poderá", §2º, III) | **ICMS** | CF, art. 155, §2º | [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]; LC 87/96, art. 19, em nota da Bahia (arquivada) |
 > | Não cumulatividade pelos setores que a lei definir | **Contribuições** do art. 195, I, "b" e IV (PIS/COFINS) | CF, art. 195, §12 | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
 > | Serviço específico e divisível; poder de polícia | **Taxa** | CF, art. 145, II | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
 > | Base de cálculo própria de imposto proibida | **Taxa** | CF, art. 145, §2º; SV 29 | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
@@ -1242,7 +1242,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 > **Como resolver:** art. 124, parágrafo único: a solidariedade não comporta benefício de ordem, então o Fisco cobra de qualquer dos obrigados; art. 125: o pagamento por um aproveita aos demais e a isenção ou remissão pessoal só exonera o beneficiado.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Responsável, solidariedade e sucessão]]: o mesmo tema (responsável, solidariedade) no ICMS da Bahia.
+> - [[P2 - Legislação Tributária Estadual (RS)#Responsável, solidariedade e sucessão]]: o mesmo tema (responsável, solidariedade) no ICMS da Bahia.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q27 (Básicos)
 > **Q27 (Básicos, gab. E · oficial, definitivo)**
@@ -1411,7 +1411,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > [!info]- Ponte
 > - [[2026-09-17 Direito Tributário]]: errou em Responsabilidade Tributária (4/5) em 17/09.
 > - [[P1 - Direito Civil#- Sucessões.]]: a responsabilidade do espólio e do sucessor (art. 131) fala em "de cujus", partilha, quinhão, legado e meação, conceitos do direito das sucessões.
-> - [[P2 - Legislação Tributária Estadual (BA)#Responsável, solidariedade e sucessão]]: a mesma matéria no ICMS da Bahia.
+> - [[P2 - Legislação Tributária Estadual (RS)#Responsável, solidariedade e sucessão]]: a mesma matéria no ICMS da Bahia.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q102 (gab. C · preliminar)
 > **Trecho usado:** "são pessoalmente responsáveis pelos créditos de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos"
@@ -1566,7 +1566,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q40]]
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]]: o lançamento no ICMS da Bahia.
+> - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada): o lançamento no ICMS da Bahia.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q109 (gab. B · preliminar)
 > **Trecho usado:** "Art. 145 O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de: I - impugnação do sujeito passivo; II - recurso de ofício; III - iniciativa de ofício da autoridade administrativa"
@@ -1693,7 +1693,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 > **O erro clássico:** dizer que a moratória individual gera direito adquirido; aplicar penalidade em todos os casos de revogação; e trocar a regra da prescrição (com dolo, o tempo não conta; sem dolo, só se revoga antes de prescrever).
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Dívida ativa, certidões, parcelamento e denúncia espontânea]]: o parcelamento (inciso VI do art. 151) e a denúncia espontânea no ICMS da Bahia.
+> - Dívida ativa, certidões, parcelamento e denúncia espontânea (nota da Bahia, arquivada): o parcelamento (inciso VI do art. 151) e a denúncia espontânea no ICMS da Bahia.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q30 (Básicos), Q17 (Específicos)
 > **Q30 (Básicos, gab. E · oficial, definitivo)**
@@ -1838,7 +1838,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 > **O erro clássico:** usar os 5 anos como se o termo inicial fosse sempre o pagamento; trocar os 2 anos da anulatória por 5; e esquecer que a interrupção recomeça o prazo "por metade".
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]]: restituição no ICMS da Bahia.
+> - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada): restituição no ICMS da Bahia.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q13 (Específicos)
 > **Q13 (Específicos, gab. B · oficial, definitivo)**
@@ -2234,6 +2234,277 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 
+### Sigilo bancário e acesso do Fisco (LC 105/2001)
+- [x] status [dom:: 3] [peso:: 3] [prova:: 3] ✅ 2026-10-27
+
+> [!info] Fonte e data do texto
+> **Lei Complementar nº 105, de 10/01/2001** (sigilo das operações de instituições financeiras). Os textos literais abaixo foram conferidos, parágrafo a parágrafo, contra a página do Planalto (`planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm`) em **27/10/2026**; a cópia recebida (Gemini) saiu idêntica. Anotações do Planalto: o art. 1º, § 3º, VII foi incluído pela **LC 166/2019** e o VIII pela **LC 224/2025** (o Planalto marca "Produção de efeitos" no VIII; **não conferi** essa nota). Os arts. 12 (vigência na publicação) e 13 (revoga o art. 38 da Lei 4.595/1964) ficaram de fora. Esta seção existe só aqui; na nota da Bahia a mesma lei já tem outro tratamento: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]].
+
+> [!example]- 🧩 Quadro: quem acessa a informação sigilosa, e como
+> | Quem pede | Condição (lastro: LC 105) | Artigo |
+> | --- | --- | --- |
+> | <span class="g-comp">Banco Central</span> (e <span class="g-comp">CVM</span> no mercado de valores mobiliários) | o sigilo <span class="g-cond">não pode ser oposto</span> à fiscalização | art. 2º, § 1º e § 3º |
+> | <span class="g-comp">Poder Judiciário</span> | ordena; as partes têm <span class="g-cond">acesso restrito</span> e não usam para fim estranho à lide | art. 3º |
+> | Comissão de inquérito administrativo (servidor) | <span class="g-cond">prévia autorização do Judiciário</span> | art. 3º, § 1º |
+> | <span class="g-comp">Poder Legislativo Federal</span> / CPI | fundamentado; solicitação <span class="g-cond">aprovada pelo Plenário</span> (da Casa ou da CPI) | art. 4º |
+> | <span class="g-comp">Administração tributária da União</span> (informe periódico dos bancos) | só <span class="g-cond">identificação dos titulares e montantes globais</span> | art. 5º |
+> | <span class="g-comp">Fisco</span> da União, Estados, DF e Municípios (exame direto) | <span class="g-cond">processo administrativo ou procedimento fiscal em curso</span> + exame <span class="g-cond">indispensável</span> | art. 6º |
+> | <span class="g-comp">Ministério Público</span> | BACEN e CVM comunicam crime de ação pública, em até <span class="g-prazo">15 dias</span> | art. 9º |
+
+**Art. 1º, caput, §§ 1º e 2º — o dever de sigilo e quem é "instituição financeira".** As instituições financeiras <mark style="background:#fff88f">conservam sigilo em suas operações ativas e passivas e serviços prestados</mark> (caput). O § 1º lista 13 categorias, de bancos de qualquer espécie a bolsas, entidades de liquidação e compensação, e fecha com «outras sociedades que, em razão da natureza de suas operações, assim venham a ser consideradas pelo <span class="g-comp">Conselho Monetário Nacional</span>». As empresas de <mark style="background:#fff88f">fomento comercial (factoring)</mark> <span class="g-cond">obedecem às normas</span> das instituições financeiras (§ 2º). *(LC 105/2001, art. 1º, caput, §§ 1º e 2º)*
+
+> [!quote]- Texto literal: Art. 1º, caput, §§ 1º e 2º (LC 105/2001, texto do Planalto)
+> Art. 1º As instituições financeiras conservarão sigilo em suas operações ativas e passivas e serviços prestados.
+>
+> § 1º São consideradas instituições financeiras, para os efeitos desta Lei Complementar:
+>
+> I – os bancos de qualquer espécie;
+>
+> II – distribuidoras de valores mobiliários;
+>
+> III – corretoras de câmbio e de valores mobiliários;
+>
+> IV – sociedades de crédito, financiamento e investimentos;
+>
+> V – sociedades de crédito imobiliário;
+>
+> VI – administradoras de cartões de crédito;
+>
+> VII – sociedades de arrendamento mercantil;
+>
+> VIII – administradoras de mercado de balcão organizado;
+>
+> IX – cooperativas de crédito;
+>
+> X – associações de poupança e empréstimo;
+>
+> XI – bolsas de valores e de mercadorias e futuros;
+>
+> XII – entidades de liquidação e compensação;
+>
+> XIII – outras sociedades que, em razão da natureza de suas operações, assim venham a ser consideradas pelo Conselho Monetário Nacional.
+>
+> § 2º As empresas de fomento comercial ou factoring, para os efeitos desta Lei Complementar, obedecerão às normas aplicáveis às instituições financeiras previstas no § 1º.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: as instituições financeiras também aparecem no art. 197 do CTN, entre os obrigados a prestar informações ao Fisco.
+
+**Art. 1º, § 3º — o que <mark style="background:#fff88f">não constitui violação</mark> do dever de sigilo.** (I) troca de informações cadastrais entre instituições financeiras, inclusive por centrais de risco; (II) cadastro de emitentes de cheques sem fundos e de devedores inadimplentes a entidades de proteção ao crédito; (III) informações do art. 11, § 2º da Lei 9.311/1996; (IV) comunicação às autoridades de ilícitos penais ou administrativos; (V) <span class="g-cond">consentimento expresso</span> dos interessados; (VI) prestação de informações nos termos dos <span class="g-num">arts. 2º, 3º, 4º, 5º, 6º, 7º e 9º</span>; (VII) dados de crédito a gestores de bancos de dados, para histórico de crédito (LC 166/2019); (VIII) identificação dos beneficiários pessoas jurídicas e valores de incentivo ou benefício tributário, financeiro ou creditício (LC 224/2025). *(LC 105/2001, art. 1º, § 3º)*
+
+> [!quote]- Texto literal: Art. 1º, § 3º, I a VIII (LC 105/2001, texto do Planalto)
+> § 3º Não constitui violação do dever de sigilo:
+>
+> I – a troca de informações entre instituições financeiras, para fins cadastrais, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
+>
+> II - o fornecimento de informações constantes de cadastro de emitentes de cheques sem provisão de fundos e de devedores inadimplentes, a entidades de proteção ao crédito, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
+>
+> III – o fornecimento das informações de que trata o § 2º do art. 11 da Lei nº 9.311, de 24 de outubro de 1996;
+>
+> IV – a comunicação, às autoridades competentes, da prática de ilícitos penais ou administrativos, abrangendo o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa;
+>
+> V – a revelação de informações sigilosas com o consentimento expresso dos interessados;
+>
+> VI – a prestação de informações nos termos e condições estabelecidos nos artigos 2º, 3º, 4º, 5º, 6º, 7º e 9 desta Lei Complementar.
+>
+> VII - o fornecimento de dados financeiros e de pagamentos, relativos a operações de crédito e obrigações de pagamento adimplidas ou em andamento de pessoas naturais ou jurídicas, a gestores de bancos de dados, para formação de histórico de crédito, nos termos de lei específica.
+>
+> VIII - a prestação ou publicação de informações relativas à identificação dos beneficiários pessoas jurídicas e dos valores aproveitados na concessão de incentivo ou benefício de natureza tributária, financeira ou creditícia que implique diminuição de receita ou aumento de despesa.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q45 (gab. B · preliminar)
+> **Trecho usado:** hipóteses que não constituem violação do dever de sigilo (§ 3º)
+> **Como cobrou:** rol — a certa é «(B) I, III e IV»; o item II troca o cadastro de emitentes de cheques sem fundos por «patrimônio de pessoas físicas» e «grandes conglomerados varejistas»
+> **Lastro:** [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q45]]
+
+> [!tip]- Lupa: o § 3º é rol de exceções, e o inciso VI aponta para o resto da lei
+> **A ideia:** o § 3º lista situações em que passar a informação adiante **não é violar o sigilo**. É o contrário de "quebra de sigilo": aqui nada se quebra, a lei já autoriza.
+> **O passo a passo:** (1) leia cada inciso como "quem pode receber o quê"; (2) o inciso VI não cria hipótese nova: ele manda olhar os arts. 2º a 7º e 9º, que são os casos de acesso por BACEN/CVM, Judiciário, Legislativo, administração tributária e Ministério Público; (3) desconfie do inciso que troca o objeto: o cadastro do inciso II é de **emitentes de cheques sem fundos e devedores inadimplentes**, enviado a entidades de proteção ao crédito. *Exemplo ilustrativo (sem lastro):* um banco repassa o nome de um correntista com cheques devolvidos a um serviço de proteção ao crédito; isso cabe no inciso II e não viola o sigilo.
+> **Cuidado com:** o objeto do cadastro do inciso II (a Q45 trocou cheques sem fundos por "patrimônio de pessoas físicas" e "grandes conglomerados varejistas").
+
+**Art. 1º, § 4º — a quebra de sigilo.** A quebra de sigilo <mark style="background:#fff88f">poderá ser decretada</mark>, quando necessária para apuração de **qualquer ilícito**, em **qualquer fase do inquérito ou do processo judicial**, e **especialmente** nos nove crimes do rol (terrorismo; tráfico de drogas; contrabando ou tráfico de armas; extorsão mediante sequestro; crimes contra o sistema financeiro nacional, contra a Administração Pública e contra a ordem tributária e a previdência social; lavagem de dinheiro; organização criminosa). O "especialmente" mostra que o rol é <span class="g-cond">exemplificativo</span>. *(LC 105/2001, art. 1º, § 4º)*
+
+> [!quote]- Texto literal: Art. 1º, § 4º, I a IX (LC 105/2001, texto do Planalto)
+> § 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial, e especialmente nos seguintes crimes:
+>
+> I – de terrorismo;
+>
+> II – de tráfico ilícito de substâncias entorpecentes ou drogas afins;
+>
+> III – de contrabando ou tráfico de armas, munições ou material destinado a sua produção;
+>
+> IV – de extorsão mediante seqüestro;
+>
+> V – contra o sistema financeiro nacional;
+>
+> VI – contra a Administração Pública;
+>
+> VII – contra a ordem tributária e a previdência social;
+>
+> VIII – lavagem de dinheiro ou ocultação de bens, direitos e valores;
+>
+> IX – praticado por organização criminosa.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: a nota de Constitucional traz o resumo de quem pode quebrar o sigilo bancário.
+
+> [!tip]- Lupa: os três regimes de acesso à informação sigilosa (§ 3º × § 4º × art. 6º) — herdada da nota da Bahia
+> **A ideia:** a Lei separa três situações que a banca gosta de embaralhar — o que nunca foi violação de sigilo, o que autoriza a Justiça a decretar a quebra, e o que autoriza o próprio Fisco a examinar direto, sem passar pelo Judiciário.
+>
+> **O passo a passo:** (1) art. 1º, § 3º — certas trocas de informação (cadastral, consentimento, comunicação de ilícito) **nunca foram sigilosas** para esses fins, então divulgá-las não é "quebra" de nada; (2) art. 1º, § 4º — quando o fato é sigiloso de verdade, a quebra depende de **decisão judicial**, dentro de inquérito ou processo, e a lista de crimes do § 4º é exemplificativa ("especialmente"); (3) art. 6º (abaixo) — para a autoridade fiscal tributária, a Lei cria uma **quarta via**: acesso direto aos documentos bancários, sem ordem judicial, desde que haja processo administrativo ou procedimento fiscal já instaurado e o exame seja indispensável. *Exemplo ilustrativo (sem lastro):* um auditor fiscal com procedimento fiscal já aberto contra um contribuinte pode requisitar os extratos bancários dele diretamente da instituição financeira, sem pedir isso a um juiz — o que só é possível pela via específica do art. 6º, não pelo § 4º.
+>
+> **O erro clássico:** tratar toda quebra de sigilo bancário como dependente de autorização judicial. O § 4º trata da via judicial geral; o art. 6º é a exceção específica para a fiscalização tributária, e não aparece na lista de crimes do § 4º porque não é uma decretação judicial — é acesso administrativo direto.
+
+**Art. 2º — Banco Central e CVM.** O dever de sigilo é <mark style="background:#fff88f">extensivo ao Banco Central</mark>, quanto às operações que realizar e às informações que obtiver. Mas o sigilo, inclusive de contas de depósitos, aplicações e investimentos, <span class="g-cond">não pode ser oposto ao BACEN</span> (I) no desempenho de suas funções de fiscalização, inclusive para apurar a qualquer tempo ilícitos de controladores, administradores e prepostos de instituições financeiras, e (II) em inquérito de instituição sob regime especial (§ 1º). As comissões desses inquéritos podem examinar quaisquer documentos de bens, direitos e obrigações (§ 2º). A regra vale para a **CVM** na fiscalização do mercado de valores mobiliários (§ 3º). BACEN e CVM podem firmar **convênios** com outros órgãos fiscalizadores e com bancos centrais ou fiscalizadores de outros países (§ 4º). O dever de sigilo se estende a esses órgãos e a seus agentes (§ 5º), e eles fornecem ao **COAF** as informações cadastrais e de movimento de valores das operações do art. 11, I, da Lei 9.613/1998 (§ 6º). *(LC 105/2001, art. 2º)*
+
+> [!quote]- Texto literal: Art. 2º, caput e §§ 1º a 6º (LC 105/2001, texto do Planalto)
+> Art. 2º O dever de sigilo é extensivo ao Banco Central do Brasil, em relação às operações que realizar e às informações que obtiver no exercício de suas atribuições.
+>
+> § 1º O sigilo, inclusive quanto a contas de depósitos, aplicações e investimentos mantidos em instituições financeiras, não pode ser oposto ao Banco Central do Brasil:
+>
+> I – no desempenho de suas funções de fiscalização, compreendendo a apuração, a qualquer tempo, de ilícitos praticados por controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos de instituições financeiras;
+>
+> II – ao proceder a inquérito em instituição financeira submetida a regime especial.
+>
+> § 2º As comissões encarregadas dos inquéritos a que se refere o inciso II do § 1º poderão examinar quaisquer documentos relativos a bens, direitos e obrigações das instituições financeiras, de seus controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos, inclusive contas correntes e operações com outras instituições financeiras.
+>
+> § 3º O disposto neste artigo aplica-se à Comissão de Valores Mobiliários, quando se tratar de fiscalização de operações e serviços no mercado de valores mobiliários, inclusive nas instituições financeiras que sejam companhias abertas.
+>
+> § 4º O Banco Central do Brasil e a Comissão de Valores Mobiliários, em suas áreas de competência, poderão firmar convênios:
+>
+> I - com outros órgãos públicos fiscalizadores de instituições financeiras, objetivando a realização de fiscalizações conjuntas, observadas as respectivas competências;
+>
+> II - com bancos centrais ou entidades fiscalizadoras de outros países, objetivando:
+>
+> a) a fiscalização de filiais e subsidiárias de instituições financeiras estrangeiras, em funcionamento no Brasil e de filiais e subsidiárias, no exterior, de instituições financeiras brasileiras;
+>
+> b) a cooperação mútua e o intercâmbio de informações para a investigação de atividades ou operações que impliquem aplicação, negociação, ocultação ou transferência de ativos financeiros e de valores mobiliários relacionados com a prática de condutas ilícitas.
+>
+> § 5º O dever de sigilo de que trata esta Lei Complementar estende-se aos órgãos fiscalizadores mencionados no § 4º e a seus agentes.
+>
+> § 6º O Banco Central do Brasil, a Comissão de Valores Mobiliários e os demais órgãos de fiscalização, nas áreas de suas atribuições, fornecerão ao Conselho de Controle de Atividades Financeiras – COAF, de que trata o art. 14 da Lei nº 9.613, de 3 de março de 1998, as informações cadastrais e de movimento de valores relativos às operações previstas no inciso I do art. 11 da referida Lei.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q11 (gab. C · preliminar)
+> **Como cobrou:** soma de quatro afirmativas; a IV nega ao BCB o acesso, mas o sigilo não lhe pode ser oposto (art. 2º, § 1º).
+> **Lastro:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q11]]
+
+**Art. 3º — informações ordenadas pelo Judiciário.** BACEN, CVM e instituições financeiras prestam as informações <mark style="background:#fff88f">ordenadas pelo Poder Judiciário</mark>, preservado o caráter sigiloso mediante <span class="g-cond">acesso restrito às partes</span>, que não podem usá-las para fins estranhos à lide. A comissão de **inquérito administrativo** que apura responsabilidade de servidor depende de <span class="g-cond">prévia autorização do Judiciário</span> (§ 1º), e esse requerimento independe de processo judicial em curso (§ 2º). BACEN e CVM fornecem à **AGU** o que for necessário à defesa da União nas ações em que seja parte (§ 3º). *(LC 105/2001, art. 3º)*
+
+> [!quote]- Texto literal: Art. 3º, caput e §§ 1º a 3º (LC 105/2001, texto do Planalto)
+> Art. 3º Serão prestadas pelo Banco Central do Brasil, pela Comissão de Valores Mobiliários e pelas instituições financeiras as informações ordenadas pelo Poder Judiciário, preservado o seu caráter sigiloso mediante acesso restrito às partes, que delas não poderão servir-se para fins estranhos à lide.
+>
+> § 1º Dependem de prévia autorização do Poder Judiciário a prestação de informações e o fornecimento de documentos sigilosos solicitados por comissão de inquérito administrativo destinada a apurar responsabilidade de servidor público por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido.
+>
+> § 2º Nas hipóteses do § 1º, o requerimento de quebra de sigilo independe da existência de processo judicial em curso.
+>
+> § 3º Além dos casos previstos neste artigo o Banco Central do Brasil e a Comissão de Valores Mobiliários fornecerão à Advocacia-Geral da União as informações e os documentos necessários à defesa da União nas ações em que seja parte.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o art. 198 do CTN trata do sigilo fiscal, que protege o que o Fisco recebe.
+
+**Art. 4º — Poder Legislativo e CPI.** BACEN, CVM e instituições financeiras fornecem ao <mark style="background:#fff88f">Poder Legislativo Federal</mark> as informações e documentos sigilosos que, <span class="g-cond">fundamentadamente</span>, forem necessários às suas competências constitucionais e legais. As **CPIs** obtêm os dados diretamente das instituições financeiras, ou por meio do BACEN ou da CVM (§ 1º). A solicitação precisa ser <span class="g-cond">previamente aprovada pelo Plenário</span> da Câmara, do Senado ou do plenário da respectiva CPI (§ 2º). *(LC 105/2001, art. 4º)*
+
+> [!quote]- Texto literal: Art. 4º, caput e §§ 1º e 2º (LC 105/2001, texto do Planalto)
+> Art. 4º O Banco Central do Brasil e a Comissão de Valores Mobiliários, nas áreas de suas atribuições, e as instituições financeiras fornecerão ao Poder Legislativo Federal as informações e os documentos sigilosos que, fundamentadamente, se fizerem necessários ao exercício de suas respectivas competências constitucionais e legais.
+>
+> § 1º As comissões parlamentares de inquérito, no exercício de sua competência constitucional e legal de ampla investigação, obterão as informações e documentos sigilosos de que necessitarem, diretamente das instituições financeiras, ou por intermédio do Banco Central do Brasil ou da Comissão de Valores Mobiliários.
+>
+> § 2º As solicitações de que trata este artigo deverão ser previamente aprovadas pelo Plenário da Câmara dos Deputados, do Senado Federal, ou do plenário de suas respectivas comissões parlamentares de inquérito.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Das Comissões Parlamentares - Permanentes e Temporárias (art. 58 da CF/1988)]]: poderes de investigação das CPIs.
+
+**Art. 5º — informe periódico à administração tributária da União.** O Poder Executivo disciplina, inclusive quanto à <span class="g-cond">periodicidade e limites de valor</span>, como as instituições financeiras informam à administração tributária da **União** as operações financeiras dos usuários. O § 1º define "operações financeiras" em 15 incisos (depósitos, pagamentos, resgates, mútuo, desconto de títulos, fundos, câmbio, remessas ao exterior, ouro, cartão de crédito, arrendamento mercantil e outras semelhantes autorizadas). O informe <span class="g-cond">restringe-se</span> à identificação dos titulares e aos **montantes globais mensalmente movimentados**, **vedada** qualquer informação que permita identificar a origem ou a natureza dos gastos (§ 2º). **Não entram** as operações das <mark style="background:rgba(255,0,0,0.25)">administrações direta e indireta</mark> da União, dos Estados, do DF e dos Municípios (§ 3º). Se houver indícios de falhas, incorreções, omissões ou ilícito fiscal, a autoridade pode **requisitar** informações e documentos e fiscalizar (§ 4º). As informações ficam sob **sigilo fiscal** (§ 5º). *(LC 105/2001, art. 5º)*
+
+> [!quote]- Texto literal: Art. 5º, caput e §§ 1º a 5º (LC 105/2001, texto do Planalto)
+> Art. 5º O Poder Executivo disciplinará, inclusive quanto à periodicidade e aos limites de valor, os critérios segundo os quais as instituições financeiras informarão à administração tributária da União, as operações financeiras efetuadas pelos usuários de seus serviços.
+>
+> § 1º Consideram-se operações financeiras, para os efeitos deste artigo:
+>
+> I – depósitos à vista e a prazo, inclusive em conta de poupança;
+>
+> II – pagamentos efetuados em moeda corrente ou em cheques;
+>
+> III – emissão de ordens de crédito ou documentos assemelhados;
+>
+> IV – resgates em contas de depósitos à vista ou a prazo, inclusive de poupança;
+>
+> V – contratos de mútuo;
+>
+> VI – descontos de duplicatas, notas promissórias e outros títulos de crédito;
+>
+> VII – aquisições e vendas de títulos de renda fixa ou variável;
+>
+> VIII – aplicações em fundos de investimentos;
+>
+> IX – aquisições de moeda estrangeira;
+>
+> X – conversões de moeda estrangeira em moeda nacional;
+>
+> XI – transferências de moeda e outros valores para o exterior;
+>
+> XII – operações com ouro, ativo financeiro;
+>
+> XIII - operações com cartão de crédito;
+>
+> XIV - operações de arrendamento mercantil; e
+>
+> XV – quaisquer outras operações de natureza semelhante que venham a ser autorizadas pelo Banco Central do Brasil, Comissão de Valores Mobiliários ou outro órgão competente.
+>
+> § 2º As informações transferidas na forma do caput deste artigo restringir-se-ão a informes relacionados com a identificação dos titulares das operações e os montantes globais mensalmente movimentados, vedada a inserção de qualquer elemento que permita identificar a sua origem ou a natureza dos gastos a partir deles efetuados.
+>
+> § 3º Não se incluem entre as informações de que trata este artigo as operações financeiras efetuadas pelas <mark style="background:rgba(255,0,0,0.25)">administrações direta e indireta</mark> da União, dos Estados, do Distrito Federal e dos Municípios.
+>
+> § 4º Recebidas as informações de que trata este artigo, se detectados indícios de falhas, incorreções ou omissões, ou de cometimento de ilícito fiscal, a autoridade interessada poderá requisitar as informações e os documentos de que necessitar, bem como realizar fiscalização ou auditoria para a adequada apuração dos fatos.
+>
+> § 5º As informações a que refere este artigo serão conservadas sob sigilo fiscal, na forma da legislação em vigor.
+
+> [!tip]- Lupa: o art. 5º é triagem, e o art. 6º é o exame
+> **A ideia:** o banco manda ao Fisco só **quem movimentou e quanto**, não **de onde veio** nem **no que foi gasto**. É um filtro para achar indício, não um extrato.
+> **O passo a passo:** (1) o informe chega com titular e total mensal (§ 2º); (2) se o total não bater com o que o contribuinte declarou e surgir indício de falha, omissão ou ilícito, a autoridade pode requisitar mais informações e fiscalizar (§ 4º); (3) para olhar documentos, livros e registros do banco, vale o **art. 6º**, com procedimento aberto. *Exemplo ilustrativo (sem lastro):* o banco informa que um titular movimentou R$ 500 mil no ano; a Receita não sabe se foi salário, venda de bem ou aplicação, e só pode pedir o detalhe depois de apurar indício.
+> **Cuidado com:** o conteúdo do informe (a lei veda "origem" e "natureza dos gastos", § 2º) e com as operações do próprio poder público, que o § 3º exclui.
+
+**Art. 6º e parágrafo único — o exame direto pelo Fisco.** As autoridades e agentes fiscais tributários da <span class="g-comp">União, dos Estados, do DF e dos Municípios</span> <mark style="background:#fff88f">somente poderão examinar documentos, livros e registros de instituições financeiras</mark>, inclusive de contas de depósitos e aplicações financeiras, quando houver <span class="g-cond">processo administrativo instaurado ou procedimento fiscal em curso</span> **e** tais exames forem considerados <span class="g-cond">indispensáveis</span> pela autoridade administrativa competente. O resultado dos exames é conservado em **sigilo**, observada a legislação tributária (parágrafo único). *(LC 105/2001, art. 6º)*
+
+> [!quote]- Texto literal: Art. 6º e parágrafo único (LC 105/2001, texto do Planalto)
+> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
+>
+> Parágrafo único. O resultado dos exames, as informações e os documentos a que se refere este artigo serão conservados em sigilo, observada a legislação tributária.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q11 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q39 (gab. B · oficial)
+> **Q11:** a afirmativa II repete o art. 6º (processo ou procedimento em curso e exame indispensável).
+> **Q39:** o item IV, falso, dizia que o acesso sem autorização judicial seria exclusivo da Receita Federal, sem alcançar Fiscos estaduais e municipais; o art. 6º nomeia União, Estados, DF e Municípios.
+> **Lastro:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q11]] · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q39]]
+
+> [!tip]- Lupa: os dois requisitos do art. 6º são cumulativos
+> **A ideia:** o Fisco pode ir direto ao banco, sem ordem judicial, mas só com duas condições ao mesmo tempo: um **procedimento formal já aberto** e um **exame indispensável**.
+> **O passo a passo:** (1) existe processo administrativo instaurado ou procedimento fiscal em curso contra o sujeito passivo; (2) a autoridade administrativa competente considera o exame indispensável; (3) com os dois, examina os documentos, e o resultado fica sob sigilo. *Exemplo ilustrativo (sem lastro):* um auditor abre procedimento fiscal por suspeita de omissão de receita e, entendendo indispensável, examina os registros da conta da empresa no banco. Sem o procedimento aberto, o mesmo exame não caberia pelo art. 6º.
+> **Cuidado com:** o rol de entes (a Q39 cobrou como exclusivo da Receita Federal, mas o art. 6º nomeia União, Estados, DF e Municípios) e com os dois requisitos, que valem juntos: procedimento aberto **e** exame indispensável.
+> Erros do Pedro sobre sigilo, no mesmo bloco: [[ERRO DIREITO TRIBUTÁRIO#06/10]]
+
+**Arts. 7º, 8º e 9º — CVM, declaração das formalidades e comunicação ao Ministério Público.** A **CVM**, em inquérito administrativo instaurado, pode solicitar à autoridade judiciária o <mark style="background:#fff88f">levantamento do sigilo</mark> junto às instituições financeiras sobre bens, direitos e obrigações de quem esteja sujeito ao seu poder disciplinar; BACEN e CVM mantêm **permanente intercâmbio** de informações sobre inspeções, inquéritos e penalidades (art. 7º). O cumprimento das exigências dos **arts. 4º, 6º e 7º** é <span class="g-cond">expressamente declarado</span> pelas autoridades nas solicitações dirigidas ao BACEN, à CVM ou às instituições financeiras (art. 8º). Ao verificar crime de **ação pública** ou indícios, BACEN e CVM <span class="g-comp">informam o Ministério Público</span> com os documentos (art. 9º); a comunicação é feita pelos seus Presidentes, admitida delegação, no prazo máximo de <span class="g-prazo">15 dias</span> do recebimento do processo, com manifestação dos serviços jurídicos (§ 1º). Independentemente disso, comunicam aos órgãos competentes as irregularidades e ilícitos administrativos (§ 2º). *(LC 105/2001, arts. 7º a 9º)*
+
+> [!quote]- Texto literal: Arts. 7º, 8º e 9º (LC 105/2001, texto do Planalto)
+> Art. 7º Sem prejuízo do disposto no § 3º do art. 2º, a Comissão de Valores Mobiliários, instaurado inquérito administrativo, poderá solicitar à autoridade judiciária competente o levantamento do sigilo junto às instituições financeiras de informações e documentos relativos a bens, direitos e obrigações de pessoa física ou jurídica submetida ao seu poder disciplinar.
+>
+> Parágrafo único. O Banco Central do Brasil e a Comissão de Valores Mobiliários, manterão permanente intercâmbio de informações acerca dos resultados das inspeções que realizarem, dos inquéritos que instaurarem e das penalidades que aplicarem, sempre que as informações forem necessárias ao desempenho de suas atividades.
+>
+> Art. 8º O cumprimento das exigências e formalidades previstas nos artigos 4º, 6º e 7º, será expressamente declarado pelas autoridades competentes nas solicitações dirigidas ao Banco Central do Brasil, à Comissão de Valores Mobiliários ou às instituições financeiras.
+>
+> Art. 9º Quando, no exercício de suas atribuições, o Banco Central do Brasil e a Comissão de Valores Mobiliários verificarem a ocorrência de crime definido em lei como de ação pública, ou indícios da prática de tais crimes, informarão ao Ministério Público, juntando à comunicação os documentos necessários à apuração ou comprovação dos fatos.
+>
+> § 1º A comunicação de que trata este artigo será efetuada pelos Presidentes do Banco Central do Brasil e da Comissão de Valores Mobiliários, admitida delegação de competência, no prazo máximo de quinze dias, a contar do recebimento do processo, com manifestação dos respectivos serviços jurídicos.
+>
+> § 2º Independentemente do disposto no caput deste artigo, o Banco Central do Brasil e a Comissão de Valores Mobiliários comunicarão aos órgãos públicos competentes as irregularidades e os ilícitos administrativos de que tenham conhecimento, ou indícios de sua prática, anexando os documentos pertinentes.
+
+**Arts. 10 e 11 — crime e responsabilidade do servidor.** A quebra de sigilo <mark style="background:#fff88f">fora das hipóteses autorizadas</mark> pela lei <span class="g-comp">constitui crime</span>, com **reclusão de um a quatro anos, e multa**, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções (art. 10); as mesmas penas atingem quem **omitir, retardar injustificadamente ou prestar falsamente** as informações requeridas (parágrafo único). O **servidor público** que utilizar ou viabilizar o uso de informação obtida pela quebra de sigilo responde <span class="g-cond">pessoal e diretamente</span> pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que agiu de acordo com orientação oficial (art. 11). *(LC 105/2001, arts. 10 e 11)*
+
+> [!quote]- Texto literal: Arts. 10 e 11 (LC 105/2001, texto do Planalto)
+> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas nesta Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis.
+>
+> Parágrafo único. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
+>
+> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
+
+
 ### Dívida Ativa Tributária (arts. 201 a 204 do CTN)
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/604?indice=1&materia=602)
@@ -2257,7 +2528,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa]]: os mesmos requisitos na imersão de Processo Tributário.
-> - [[P1 - Direito Financeiro#Dívida Ativa]] e [[P2 - Legislação Tributária Estadual (BA)#Dívida ativa, certidões, parcelamento e denúncia espontânea]]: dívida ativa vista pelo Direito Financeiro e pelo ICMS da Bahia.
+> - [[P1 - Direito Financeiro#Dívida Ativa]] e Dívida ativa, certidões, parcelamento e denúncia espontânea (nota da Bahia, arquivada): dívida ativa vista pelo Direito Financeiro e pelo ICMS da Bahia.
 
     
 ### Certidão Negativa (arts. 205 a 208 do CTN)
@@ -2934,7 +3205,7 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > **O erro clássico:** dar o mesmo efeito ao "acima de 20%" nos dois cenários. No ano de início ele é **retroativo ao início de atividade**; nos anos seguintes é o **mês subsequente**. E esquecer que, até 20%, a exclusão só vale no ano seguinte, nunca no mês seguinte.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo tema pelo ângulo estadual (a nota registra a ADI 6.030 sobre ST e DIFAL para optantes); os sublimites de ICMS/ISS e a mesma régua de 20% estão em [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], no item "Sublimites".
+> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo tema pelo ângulo estadual (a nota registra a ADI 6.030 sobre ST e DIFAL para optantes); os sublimites de ICMS/ISS e a mesma régua de 20% estão em [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]], no item "Sublimites".
 
 **LC 123/2006: conceito, enquadramento e extensão da LC (arts. 3º, 3º-A e 3º-B)**
 
@@ -3241,7 +3512,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > II - das contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Substituição tributária — regras gerais e modalidades]]: onde a nota trata da ST do ICMS; o art. 5º, XII, tira do DAS o ICMS devido por ST, monofásico e antecipação com encerramento.
+> - [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]: onde a nota trata da ST do ICMS; o art. 5º, XII, tira do DAS o ICMS devido por ST, monofásico e antecipação com encerramento.
 > - [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]: a nota da LC 214 registra que o optante do Simples pode apurar IBS e CBS pelo regime regular; aqui está o outro lado, o que o Simples já substitui hoje (art. 4º).
 
 **Res. CGSN 140/2018: sublimites de ICMS e ISS** *(arts. 9º a 12, p. 13–16)*
@@ -3320,7 +3591,7 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 > § 9º Para fins do disposto neste artigo, serão consideradas, separadamente, as receitas brutas auferidas no mercado interno e aquelas decorrentes de exportação para o exterior.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo assunto pelo ângulo estadual; a nota registra ali a ADI 6.030 (ST e DIFAL para optantes).
+> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o mesmo assunto pelo ângulo estadual; a nota registra ali a ADI 6.030 (ST e DIFAL para optantes).
 > - [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]]: a régua de 20% do excesso e a lupa que compara limite geral, limite de início e sublimite.
 
 **Res. CGSN 140/2018: vedações ao ingresso** *(art. 15, p. 18–22)*
@@ -3836,7 +4107,7 @@ Valores fixos mensais de ICMS e ISS para ME *(art. 33, p. 47–48)*:
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: onde a nota trata das imunidades; o art. 30 da Resolução só define como o Simples soma os percentuais dos tributos **não** alcançados pela imunidade.
-> - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]] e [[P2 - Legislação Tributária Estadual (BA)#Substituição tributária — regras gerais e modalidades]]: ST e DIFAL do optante pelo ângulo estadual.
+> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] e [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]]: ST e DIFAL do optante pelo ângulo estadual.
 
 **Res. CGSN 140/2018: PGDAS-D, prazo e DAS** *(arts. 38 a 45, p. 49–55)*
 
@@ -3933,7 +4204,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 5º Na hipótese de emissão de NF-e, o valor correspondente ao crédito e a alíquota referida no caput deste artigo deverão ser informados nos campos próprios do documento fiscal, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]]: o crédito do adquirente não optante é o outro lado do ICMS estadual do optante; a nota registra ali a ADI 6.030 (ST e DIFAL).
+> - [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]: o crédito do adquirente não optante é o outro lado do ICMS estadual do optante; a nota registra ali a ADI 6.030 (ST e DIFAL).
 
 **Res. CGSN 140/2018: lucros distribuídos e CPP do Anexo IV** *(arts. 145 e 147, p. 133)*
 
@@ -4622,7 +4893,7 @@ Condições gerais *(art. 46, p. 55–56)*:
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: a nota registra que a adesão a parcelamento suspende a exigibilidade e interrompe a prescrição (REsp 1.922.063/PR); o art. 46, §2º, da Resolução proíbe parcelar débito cuja exigibilidade já esteja suspensa pelo art. 151 do CTN.
-> - [[P2 - Legislação Tributária Estadual (BA)#Dívida ativa, certidões, parcelamento e denúncia espontânea]]: o mesmo assunto pelo ângulo estadual.
+> - Dívida ativa, certidões, parcelamento e denúncia espontânea (nota da Bahia, arquivada): o mesmo assunto pelo ângulo estadual.
 
 
 ### Das Obrigações Acessórias (Res. CGSN 140, arts. 59 a 80)
@@ -5721,6 +5992,38 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: fato gerador e base de cálculo de IR e ITR no CTN; o § 4º, III (Município que opta por fiscalizar e cobrar o ITR) e o art. 158, II (a totalidade do ITR para ele) são a regra constitucional.
 > - [[P1 - Direito Constitucional#Dos Impostos da União (arts. 153 e 154 da CF/1988)]]: texto literal do caput e do art. 154; Imposto Seletivo (§ 6º).
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ouro-ativo financeiro (30/70) e o ITR de Município optante, na repartição.
+
+
+
+### IRPJ — Lucro Real (RIR/2018, Título VIII, arts. 257 a 586)
+
+> [!warning] Fora do VINTEUM de LTE; veio da nota da Bahia
+> Imposto **federal** (IRPJ). Entrou no cofre porque a disciplina "Legislação Tributária Federal" do TEC caiu no mesmo caderno de LTE de 17/09. Guardado sem tracker de dom/peso, de propósito, para não distorcer o plano do dia.
+
+#### Conceito e obrigatoriedade (arts. 257 a 259)
+
+> Art. 257. Ficam obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior a R$ 78.000.000,00 (ou proporcional ao nº de meses, se período < 12 meses); II - bancos, financeiras, corretoras, seguradoras, entidades de previdência complementar aberta e afins; III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior; IV - que usufruam de isenção/redução de IR como benefício fiscal; V - que tenham feito pagamento mensal por estimativa no ano-calendário; VI - factoring; VII - securitizadoras de créditos imobiliários/financeiros/agronegócio; VIII - SPE de ME/EPP (LC 123/2006, art. 56); IX - emissoras de ações nos termos do art. 16 da Lei 13.043/2014.
+
+> Art. 258. O lucro real é o lucro líquido do período de apuração ajustado pelas adições, exclusões ou compensações prescritas ou autorizadas pelo RIR. §1º A apuração do lucro real é sempre precedida da apuração do lucro líquido pelas normas contábeis (lei comercial) — a contabilidade vem primeiro, o ajuste fiscal vem depois. §2º Valor que compete a outro período de apuração e foi ajustado (add/excl) no período errado deve ser revertido no período certo — regra de competência do ajuste, não do fato em si.
+
+> Art. 259. O lucro líquido do período é a soma algébrica do lucro operacional + demais receitas/despesas + participações, apurado pela lei comercial.
+
+⚠️ **Pegadinha clássica:** "lucro real" ≠ "lucro líquido contábil". Lucro real = lucro líquido **já ajustado** pelas adições/exclusões/compensações fiscais. A banca gosta de trocar os dois conceitos entre si nas alternativas.
+
+#### Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)
+
+**Adições (art. 260)** — regra geral: voltam ao lucro (I) custo/despesa/encargo/perda/provisão que a lei fiscal não deixa deduzir; (II) receita que não entrou na contabilidade mas a lei manda tributar. Casos frequentes em prova: CSLL lançada como despesa (sempre indedutível, volta a adicionar); despesas com brindes; despesas com alimentação de sócios/administradores (fora a exceção de refeição-convênio); doações fora das hipóteses de dedutibilidade (incentivos culturais/Pronas-Pronon); perdas em day-trade; perdas em renda variável/swap que excedem os ganhos da mesma espécie.
+
+**Exclusões e compensações (art. 261)** — podem ser excluídos: (I) valor dedutível pela lei fiscal mas não lançado na contabilidade; (II) receita que entrou na contabilidade mas a lei fiscal não tributa; (III) **prejuízo fiscal de período anterior, limitado a 30% do lucro líquido já ajustado pelas adições/exclusões** — a "trava dos 30%" (regra central de compensação, ver Cap. XIV abaixo).
+
+#### Compensação de prejuízos fiscais (arts. 579 a 586)
+
+- **Art. 580 — a trava dos 30%.** Prejuízo fiscal só compensa até 30% do lucro líquido ajustado do período — mesmo que o prejuízo acumulado seja maior, sobra pra períodos seguintes (não há prazo de decadência pra usar o saldo, só o limite de 30% por período). Exige manter livros/documentos comprobatórios do prejuízo.
+- **Art. 581 — prejuízo não operacional só compensa com lucro da mesma natureza** (venda de imobilizado/investimento/intangível com prejuízo só abate contra lucro de mesma origem, não contra o lucro operacional normal), ainda sujeito à trava de 30%. Não se aplica a baixa por bem imprestável/obsoleto/em desuso (isso é perda normal, não "prejuízo não operacional").
+- **Art. 583 — atividade rural é exceção à trava de 30%**: prejuízo de atividade rural compensa integralmente com lucro da mesma atividade em períodos futuros, sem limite percentual.
+- **Art. 584 — mudança de controle societário + ramo de atividade.** ⚠️ Pegadinha de prova: a vedação só vale se as **duas** mudanças ocorrerem **cumulativamente** entre a apuração e a compensação. Mudar só o controle, ou só o ramo, não impede compensar o prejuízo próprio.
+- **Art. 585 — sucessão (incorporação/fusão/cisão).** A sucessora **nunca** compensa prejuízo fiscal da sucedida. Na cisão **parcial**, a própria cindida pode compensar os seus próprios prejuízos, mas só proporcionalmente à parcela do patrimônio líquido que restou com ela.
+- **Art. 586 — Sociedade em Conta de Participação (SCP).** Prejuízo da SCP só compensa com lucro real da mesma SCP — vedada a compensação cruzada entre SCPs diferentes ou entre a SCP e o sócio ostensivo.
 
 
 

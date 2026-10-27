@@ -29,6 +29,7 @@ tags:
   - **Dinâmica do PL e fato permutativo (2 erros de cálculo, #3975805 e #3553917):** Errei o cálculo do PL final deduzindo reservas ou me perdendo na movimentação interna. **Padrão comportamental e regra de ouro da FCC:** a constituição de reservas de lucros (Legal, Estatutária, Expansão) é fato **permutativo** interno ao PL — não altera o PL total! A **única** destinação que reduz o PL é o **dividendo obrigatório** (migra do PL para o Passivo Circulante). Atalho blindado: `PL final = PL inicial + Lucro Líquido − Dividendos`. A Reserva Legal só precisa ser calculada quando reduzir a base dos dividendos.
   - **Custos de transação em empréstimos (CPC 08, #3847031):** Marquei custos de transação como despesa financeira imediata na DRE no ato da captação. Custo de transação **nunca** é despesa direta na captação: é deduzido do passivo inicial (conta retificadora do passivo) e apropriado ao resultado pela **taxa efetiva** ao longo do contrato.
   - **Histórico e cálculo das reservas de lucros (#3365913 e #3846744):** Em #3365913 achei que a reversão de contingência era inovação da Lei 11.638/2007 (já constava desde 1976 no art. 195, § 2º; a Lei 11.638 introduziu o **art. 195-A**, criando a Reserva de Incentivos Fiscais). Em #3846744 calculei os dividendos sem excluir a parcela retida na Reserva de Incentivos Fiscais, contrariando o art. 195-A c/c art. 202, I.
+- **MEP: o que passa pela DRE e o que só mexe no investimento (caderno C04 CTBGA Ninja - Guruja, 27/10/2026):** 2º erro seguido no mesmo ponto (antes #4122772, 09/10; agora #3846339, FCC). Marquei R$ 360.000 de equivalência (D), que é 60% × (800.000 − 200.000): pus o ajuste de conversão (ORA) dentro do resultado de equivalência. O **REP é só a parcela do lucro** (60% × 800.000 = 480.000); o ORA da investida altera o saldo do investimento, mas tem contrapartida em ORA/PL da investidora, **não passa pela DRE**; dividendos baixam o investimento e não são receita. Ordem de resolução: (1) investimento inicial = preço pago (ágio dentro do saldo, sem amortizar); (2) uma linha por mutação do PL da investida × %; (3) só então separar o que é REP. Distratores da FCC: (C) esquece os dividendos, (E) é a variação líquida do investimento, (A) é só 60% do valor justo, sem o goodwill. A ponte com o cofre existe em [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], mas falta o exemplo com ágio, ORA e dividendos juntos.
 
 ---
 
@@ -61,6 +62,53 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 27/10
+
+> [!calendar]- 📅 27/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (AFRE, SEFAZ-SP, 2026) — MEP: investimento com goodwill, ajuste de conversão e dividendos (CPC 18)
+> > TEC #3846339. A Cia. Instável adquiriu, em 31/12/2024, 60% das ações da Cia. Flores Verdes por R$ 5.500.000 à vista. Na data da aquisição, o Patrimônio Líquido da Cia. Flores Verdes era R$ 6.000.000 e o valor justo líquido dos seus ativos e passivos identificáveis era R$ 8.000.000. Essa diferença era decorrente do valor justo atual e o valor contábil de um terreno que a Cia. Flores Verdes havia adquirido em 2020.
+> >
+> > No ano de 2025, a Cia. Flores Verdes reconheceu as seguintes mutações em seu Patrimônio Líquido:
+> > • Lucro líquido: R$ 800.000
+> > • Ajustes acumulados de conversão de investida no exterior: R$ 200.000 (devedor)
+> > • Distribuição e pagamento de dividendos: R$ 200.000
+> >
+> > Com base nessas informações, a Cia. Instável reconheceu
+> >
+> > (A) um ativo no valor de R$ 4.800.000, em 31/12/2024.
+> > (B) <mark style="background:#affad1">um ativo no valor de R$ 5.740.000, em 31/12/2025.</mark>
+> > (C) um ativo no valor de R$ 5.860.000, em 31/12/2025.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">resultado de equivalência patrimonial no valor de R$ 360.000, em 2025.</mark>
+> > (E) resultado de equivalência patrimonial no valor de R$ 240.000, em 2025.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O investimento entra pelo <mark style="background:#fff88f">preço pago (R$ 5.500.000), com o ágio embutido no saldo</mark>, e depois recebe uma linha para cada mutação do PL da investida × <span class="g-num">60%</span>: lucro **+480.000**, ajuste de conversão devedor **−120.000** e dividendos **−120.000**. Saldo em <span class="g-prazo">31/12/2025</span> = 5.500.000 + 480.000 − 120.000 − 120.000 = **R$ 5.740.000**. O **resultado de equivalência** (DRE) é só a parcela do lucro: 60% × 800.000 = **R$ 480.000**.
+> > >
+> > > - **(A)** é 60% × 8.000.000 = 4.800.000, a parte do valor justo; o ativo nasce pelo preço pago, 5.500.000 (a diferença de 700.000 é goodwill, que fica dentro do investimento e não se amortiza).
+> > > - **(C)** 5.860.000 = 5.500.000 + 480.000 − 120.000: esqueceu os dividendos.
+> > > - **(D)** foi a que marquei: 360.000 = 60% × (800.000 − 200.000), isto é, pôs o ajuste de conversão dentro do resultado de equivalência. O ORA não passa pela DRE; a contrapartida é ORA/PL da investidora.
+> > > - **(E)** 240.000 é a variação líquida do investimento (480.000 − 120.000 − 120.000), não o REP.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Mutação do PL da investida | × 60% | Efeito no investimento | Contrapartida |
+> > > | --- | --- | --- | --- |
+> > > | Lucro líquido 800.000 | 480.000 | ↑ | **DRE** (resultado de equivalência) |
+> > > | Ajuste de conversão (devedor) 200.000 | 120.000 | ↓ | **ORA/PL** (não é DRE) |
+> > > | Dividendos pagos 200.000 | 120.000 | ↓ | Caixa / Dividendos a receber (não é receita no MEP) |
+> > > | **Saldo** | | 5.500.000 + 480.000 − 120.000 − 120.000 | **5.740.000** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC pede "resultado de equivalência" e dá, ao lado, a variação líquida do investimento (E) e um valor que mistura o ORA com o lucro (D). Pergunta de **REP** = só o que veio do **lucro** da investida (e de ajustes de LÑR). Pergunta de **saldo do investimento** = todas as mutações do PL. O dado do valor justo de 8.000.000 serve para achar o goodwill, não para o saldo inicial.
+> >
+> > > [!tip] 💡 Macete
+> > > Investimento anda com **todo** o PL da investida; a DRE só pega o **lucro**. Dividendo baixa o investimento, ORA vai para ORA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP|5. Aplicação do MEP]] — o exemplo 5.3 e as linhas de AAC credor/devedor já estavam no cofre; não há exemplo com ágio, ORA e dividendos juntos (sem grifo novo: trecho do cofre é lastro de curso, não dispositivo literal). Ver também [[P2 - Contabilidade Avançada e de Custos#- Goodwill|Goodwill]]. Erro anterior no mesmo ponto: [[ERRO CONTABILIDADE GERAL#09/10]] (#4122772).
+> > > **Fonte:** comentário do TEC (#3846339) · CPC 18 · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2824-2860`
 
 ### 26/10
 

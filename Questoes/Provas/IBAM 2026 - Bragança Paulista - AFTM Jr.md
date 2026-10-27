@@ -541,7 +541,7 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — marcado (callout `Prova anterior`)
 > > [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]] — vizinho · (D)
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — vizinho · (A)
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — vizinho · (A)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md` (Súmulas 346 e 473) · `P2 - Legislação Tributária Estadual (BA).md` (LC 105, art. 6º)
 
 ### Q25
@@ -892,7 +892,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — marcado (callout `Prova anterior`)
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — marcado (callout `Prova anterior`)
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1597` (art. 198) e `P2 - Legislação Tributária Estadual (BA).md:550` (LC 105, art. 6º)
 
 ### Q40
@@ -913,5 +913,5 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]] — marcado (callout `Prova anterior`)
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — vizinho · (B) e (C)
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — vizinho · (B) e (C)
 > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1655` (CPEN, art. 206)

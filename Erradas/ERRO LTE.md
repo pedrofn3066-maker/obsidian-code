@@ -3,7 +3,7 @@ materia:
 tipo: caderno-de-erros
 tags:
 ---
-# 📉 Caderno de Erros: [[P2 - Legislação Tributária Estadual (BA)]]
+# 📉 Caderno de Erros: nota da Bahia (arquivada)
 
 > [!info] Regra de Ouro
 > Copie apenas o estritamente necessário. O objetivo não é reescrever a aula, é registrar a "pegadinha" da banca e a lacuna do seu conhecimento.

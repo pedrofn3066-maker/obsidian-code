@@ -243,8 +243,8 @@
 > > § 3º O convênio a que se refere o § 2º deste artigo poderá ser aprovado e ratificado com o voto favorável de, no mínimo: I - 2/3 (dois terços) das unidades federadas; e II - 1/3 (um terço) das unidades federadas integrantes de cada 1 (uma) das 5 (cinco) regiões do País.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 192/22]] — vizinho · heading vazio
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 24/75]] — vizinho · outros quóruns (l.451)
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — vizinho · outros quóruns (l.451)
 > > — lacuna: art. 2º, §§2º e 3º da LC 192
 > > **Fonte:** cofre `MATERIAL/LTE/lc-192-22-atualizada-lc-227.pdf`
 
@@ -294,8 +294,8 @@
 > > As empresas de fomento comercial ou factoring, para os efeitos desta Lei Complementar, obedecerão às normas aplicáveis às instituições financeiras previstas no § 1o. § 3o Não constitui violação do dever de sigilo: I – a troca de informações entre instituições financeiras, para fins cadastrais, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — marcado (callout `Prova anterior`)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:529` · cofre `MATERIAL/LTE/Lcp105.pdf`
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:529` · cofre `MATERIAL/LTE/Lcp105.pdf`
 
 ### Q12
 
@@ -534,7 +534,7 @@
 > > Parágrafo único. Incluem-se nas prestações de que trata inciso I do caput deste artigo os serviços de transporte intermunicipal ou interestadual que se prestarem a viabilizar a remessa da mercadoria para o exterior.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Não incidência, isenções e imunidades]] — vizinho · LC 87 art. 3º, II (exportação)
+> > [[P2 - Legislação Tributária Estadual (RS)#Não incidência, isenções e imunidades]] — vizinho · LC 87 art. 3º, II (exportação)
 > > — lacuna: a nota não traz a não incidência do transporte para exportação; a lei é do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 6º, p.ú.
 
@@ -555,7 +555,7 @@
 > > **(B)** Lei 18.665 art. 14, IX: são isentas <mark style="background:#fff88f">as saídas internas de leite bovino in natura, resfriado ou pasteurizado, exceto o do tipo longa vida (UHT)</mark>. **(A)**: a isenção de irrigação e eletrificação é do miniprodutor rural; **(C)**: o benefício é para queijo de manteiga e de coalho, de produtor ou cooperativa; **(D)**: ovino e caprino têm isenção, e o frango só em estado natural (exceto congelado e resfriado); **(E)** não consta do art. 14 como descrito.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Não incidência, isenções e imunidades]] — vizinho
+> > [[P2 - Legislação Tributária Estadual (RS)#Não incidência, isenções e imunidades]] — vizinho
 > > — lacuna: isenções da lei do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 14
 
@@ -576,7 +576,7 @@
 > > **(A)** Lei 18.665 art. 87: os saldos credores acumulados de exportação podem ser adquiridos mediante leilão pela Fazenda Pública, <mark style="background:#fff88f">com deságio mínimo de 2% para a empresa exclusivamente exportadora</mark> (4% para os demais). **(B)**, **(C)**, **(D)** e **(E)** trocam percentual, prazo ou o tipo de uso (transferência a terceiros, compensação de tributos de qualquer sujeito passivo).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Crédito acumulado: formação, utilização e transferência]] — vizinho · LC 87 art. 25, §1º
+> > [[P2 - Legislação Tributária Estadual (RS)#Crédito acumulado: formação, utilização e transferência]] — vizinho · LC 87 art. 25, §1º
 > > — lacuna: leilão e deságio são da lei estadual
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) arts. 87 e 88
 
@@ -600,7 +600,7 @@
 > > § 2.º Serão aplicadas às infrações da legislação do ICMS as seguintes penalidades, isoladas ou cumulativamente: I - multa; II - sujeição a regime especial de fiscalização e controle; III - cancelamento de benefícios fiscais; IV - cassação de regime especial para pagamento, emissão de documentos fiscais ou escrituração de livros fiscais.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Infrações e multas — tabela de penalidades]] — vizinho · heading vazio
+> > Infrações e multas — tabela de penalidades (nota da Bahia, arquivada) — vizinho · heading vazio
 > > — lacuna: penalidades do ICMS do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 173
 
@@ -625,7 +625,7 @@
 > > Art. 182. Haverá os seguintes descontos no pagamento da multa, desde que recolhida com o principal, se este houver: I - se o contribuinte ou responsável renunciar à defesa e pagar a multa no prazo desta: a) 79% (setenta e nove por cento) nos casos não compreendidos na alínea "b" deste inciso; b) 50% [...]; II - 30% (trinta por cento) se o contribuinte ou responsável renunciar, expressamente, ao recurso para o Conselho de Recursos Tributários, desde que pague a multa no prazo deste; III - 20% (vinte por cento) se o contribuinte ou responsável recolher a multa no prazo de liquidação [...]
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Infrações e multas — tabela de penalidades]] — vizinho · heading vazio
+> > Infrações e multas — tabela de penalidades (nota da Bahia, arquivada) — vizinho · heading vazio
 > > — lacuna: descontos de multa da lei do Ceará
 > > **Fonte:** internet Lei CE 18.665/2023 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2023/18665.htm) art. 182
 
@@ -671,7 +671,7 @@
 > > **(C)** Decreto 33.327 art. 26, IV: no cálculo do imposto devido à UF de destino, o remetente <mark style="background:#fff88f">calcula separadamente o imposto correspondente ao diferencial de alíquotas</mark>, aplicando o percentual sobre a base de cálculo. **(A)** erra: a base de cálculo é única (inciso I). **(B)** erra: o adicional do FECOP é calculado e recolhido para a UF de destino (inciso V). **(E)** erra: as fórmulas usam a alíquota interestadual ("ICMS origem = BC × ALQ inter") e a interna do destino (inciso III). **(D)** não é a regra do artigo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · LC 87 art. 13, §3º
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · LC 87 art. 13, §3º
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 26, I a V
 
 ### Q28
@@ -691,7 +691,7 @@
 > > **(D)** Decreto 33.327 art. 9º: diferimento é <mark style="background:#fff88f">a postergação do pagamento do ICMS devido em determinada operação ou prestação, transferido para etapas posteriores</mark>. **(C)** erra: a responsabilidade pelo ICMS diferido passa ao adquirente, destinatário ou tomador (§1º), não ao fornecedor. **(E)** erra: o diferimento se aplica somente às operações e prestações internas (§5º); às interestaduais só excepcionalmente, por acordo entre as UFs (§6º). **(A)** e **(B)** não descrevem as hipóteses do art. 11.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Diferimento e suspensão]] — vizinho · lupa do diferimento
+> > [[P2 - Legislação Tributária Estadual (RS)#Diferimento e suspensão]] — vizinho · lupa do diferimento
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 9º e 11
 
 ### Q29
@@ -711,7 +711,7 @@
 > > **(C)** Decreto 33.327 art. 15: estabelecimento é o local, privado ou público, edificado ou não, <mark style="background:#fff88f">ainda que existente apenas em ambiente virtual</mark>. **(A)** erra: o ouro, quando não é ativo financeiro, tem como local o Estado onde foi extraído (art. 14, I, g). **(B)** erra: mercadoria em situação irregular por falta de documentação tem como local onde se encontre, e o fato gerador ocorre (art. 14, I, b). **(D)** erra: o local do transporte é onde se iniciou a prestação (art. 14, II, a).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Local da operação e da prestação]] — vizinho · LC 87 art. 11
+> > [[P2 - Legislação Tributária Estadual (RS)#Local da operação e da prestação]] — vizinho · LC 87 art. 11
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 14 e 15
 
 ### Q30
@@ -754,8 +754,8 @@
 > > **(C)** Decreto 33.327 art. 59: o ICMS a recolher resulta da <mark style="background:#fff88f">diferença positiva, no período, entre os débitos e os créditos</mark>; a apuração por mercadoria ou serviço nos casos previstos em ato do Secretário da Fazenda vem da LC 87 art. 26. **(A)** erra: a compensação vai até o montante dos créditos escriturados, inclusive o saldo credor anterior (§5º). **(B)** erra: nos créditos entra o "eventual saldo credor anterior" (§2º, IV), não débitos declarados nem seis períodos. **(D)** restringe ao imposto efetivamente pago e ao mesmo Estado; a LC 87 art. 19 diz "cobrado nas anteriores pelo mesmo ou por outro Estado". **(E)** erra: a compensação é com saldo devedor de estabelecimento do mesmo sujeito passivo localizado neste Estado (§3º).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Apuração, período, compensação e prazos de recolhimento]] — vizinho · LC 87 art. 26
-> > [[P2 - Legislação Tributária Estadual (BA)#Não cumulatividade — direito ao crédito]] — vizinho · LC 87 art. 19 (D)
+> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — vizinho · LC 87 art. 26
+> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho · LC 87 art. 19 (D)
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 59
 
 ### Q32
@@ -775,7 +775,7 @@
 > > **(E)** Decreto 33.327 art. 61, X: constitui crédito fiscal o imposto relativo <mark style="background:#fff88f">à operação tributada posterior à entrada isenta ou não tributada</mark>, desde que seja produto agropecuário e o valor apropriado siga o regulamento. **(A)** erra: o crédito é do destaque na nota de entrada emitida no retorno de venda fora do estabelecimento (VIII). **(B)** erra: são os serviços de transporte e comunicação *utilizados* pelo estabelecimento (IV). **(C)** erra: se o imposto destacado é menor, o crédito é o destacado (§3º). **(D)** erra: o crédito de energia elétrica só existe quando a operação seguinte é saída de energia (art. 62).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Não cumulatividade — direito ao crédito]] — vizinho
+> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 61 e 62
 
 ### Q33
@@ -795,7 +795,7 @@
 > > **(B)** Decreto 33.327 art. 72, III: é vedado o crédito na entrada de bem ou mercadoria para o ativo imobilizado ou para uso ou consumo <mark style="background:#fff88f">usado exclusivamente na área administrativa</mark> e não necessário ao processo produtivo. **(A)** erra: a vedação do inciso V ressalva as saídas para o exterior. **(C)** erra: o inciso VIII ressalva o registro da operação no livro Registro de Saídas. **(D)** erra: o inciso VII ressalva o benefício concedido por convênio da LC 24/75. **(E)** erra: o inciso V exige que a saída sem débito seja conhecida na data da entrada.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho
+> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) art. 72
 
 ### Q34
@@ -815,7 +815,7 @@
 > > **(A)** Decreto 33.327 art. 86: os prazos fixados na legislação são <mark style="background:#fff88f">contínuos, excluindo-se o dia de início e incluindo-se o de vencimento</mark>. **(D)** erra: vencimento em feriado estadual ou nacional é prorrogado para o primeiro dia útil subsequente (art. 86, §1º), não antecipado. **(B)** erra: o recolhimento é na rede arrecadadora credenciada (art. 87), sem as unidades da Secretaria. **(C)** e **(E)** trocam os prazos do art. 88 (o prazo geral é até o 20º dia do mês subsequente ou o último dia útil, conforme o contribuinte).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Apuração, período, compensação e prazos de recolhimento]] — vizinho
+> > [[P2 - Legislação Tributária Estadual (RS)#Apuração, período, compensação e prazos de recolhimento]] — vizinho
 > > [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] — vizinho · CTN art. 210
 > > **Fonte:** internet Decreto CE 33.327/2019 (cópia em PDF de espelho; a SEFAZ-CE não respondeu: https://mauronegruni.com.br/wp-content/uploads/2019/11/Decreto-n%C2%BA-33.327-de-2019.pdf) arts. 86 a 88
 
@@ -842,7 +842,7 @@
 > > **(C)** Lei 15.812: incidem I (direitos autorais, bem móvel, Theobaldo domiciliado no Ceará), III (criptomoedas, bem móvel), IV (terreno em Jericoacoara, imóvel no Ceará) e V (aplicações financeiras, bem móvel, domicílio do falecido). II (galpão em São Luís) é imóvel no Maranhão: compete ao Estado da situação. A <mark style="background:#fff88f">extinção do usufruto não incide</mark> (art. 7º, III), então D e E erram.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#ITD — transmissão causa mortis e doação (COTEB)]] — vizinho · ITD da Bahia
+> > ITD — transmissão causa mortis e doação (COTEB) (nota da Bahia, arquivada) — vizinho · ITD da Bahia
 > > — lacuna: Lei 15.812 do Ceará
 > > **Fonte:** internet Lei CE 15.812/2015 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2015/15812.htm) arts. 1º e 7º, III
 
@@ -890,7 +890,7 @@
 > > **(A)** Marcela fica com mais do que sua meação (R$ 2,1 mi contra 1,8 mi: 0,6 + 1,2) e Daniel com menos (2,1 contra 2,4): o excesso de R$ 300 mil é doação de Daniel a Marcela. O móvel segue o domicílio do doador (Daniel, em Fortaleza): <mark style="background:#fff88f">Ceará</mark>. Como a donatária Marcela mora em Pernambuco, o contribuinte é o doador residente no Ceará, Daniel (art. 9º, parágrafo único).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — vizinho · ITD da Bahia
+> > Contribuinte e Responsáveis (arts. 5º-7º) (nota da Bahia, arquivada) — vizinho · ITD da Bahia
 > > — lacuna: Lei 15.812 do Ceará
 > > **Fonte:** internet Lei CE 15.812/2015 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2015/15812.htm) arts. 1º, III e 9º, II e p.ú.
 
@@ -916,7 +916,7 @@
 > > **(D)** Lei 12.023 art. 1º, §4º: veículo estrangeiro, para a primeira tributação, tem fato gerador <mark style="background:#fff88f">na data do desembaraço aduaneiro, quando importado por consumidor final (II da questão), e na incorporação ao ativo permanente da empresa importadora (IV)</mark>. I e III erram: a aquisição por consumidor final e a incorporação ao ativo permanente valem para veículo novo (§2º), não para novo ou usado.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#IPVA Bahia — Lei nº 6.348/1991]] — vizinho
+> > IPVA Bahia — Lei nº 6.348/1991 (nota da Bahia, arquivada) — vizinho
 > > — lacuna: Lei 12.023 do Ceará
 > > **Fonte:** internet Lei CE 12.023/1992 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis92/12023.htm) art. 1º, §§2º e 4º
 
@@ -942,7 +942,7 @@
 > > § 1.º O valor alcançado pela isenção será deduzido da base de cálculo para fins de aplicação da alíquota do imposto de que trata esta Lei. [...] Art. 17. A apuração do imposto devido será efetuada mediante a decomposição em faixas de valores totais dos bens e direitos transmitidos, que será convertida em Ufirce, ou outro índice que a substitua, sendo que a cada uma das faixas será aplicada a respectiva alíquota.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]] — vizinho · ITD da Bahia
+> > Alíquotas (art. 9º) (nota da Bahia, arquivada) — vizinho · ITD da Bahia
 > > — lacuna: Lei 15.812 do Ceará
 > > **Fonte:** internet Lei CE 15.812/2015 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis2015/15812.htm) arts. 1º, II, 8º, §1º, 16 e 17 · cálculo em Python
 
@@ -966,7 +966,7 @@
 > > Art. 9º - Contribuinte do imposto é o proprietário do veículo automotor.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#IPVA Bahia — Lei nº 6.348/1991]] — vizinho
+> > IPVA Bahia — Lei nº 6.348/1991 (nota da Bahia, arquivada) — vizinho
 > > — lacuna: Lei 12.023 do Ceará
 > > **Fonte:** internet Lei CE 12.023/1992 (https://www2.al.ce.gov.br/legislativo/legislacao5/leis92/12023.htm) arts. 9º e 10
 

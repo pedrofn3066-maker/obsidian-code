@@ -6,5 +6,16 @@
     "landscape": false,
     "margin": "0",
     "downscalePercent": 100
-  }
+  },
+  "settingsPopoutWindow": true,
+  "tabSize": 4,
+  "openBehavior": "file:00 INÍCIO.md",
+  "showLineNumber": false,
+  "showInlineTitle": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "rightToLeft": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showIndentGuide": true
 }

@@ -35,6 +35,7 @@ Domingo: S1+S2+S3 viram um simulado de 80 questões em prova FCC já absorvida (
 ## Datas do protocolo
 
 - **Início do ciclo do SEFAZ-RS**: 19/10/2026 (segunda-feira).
+- **Slot "LTE nacional"** (terça, S2): o plano lê o `# LTE nacional` da nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS)` (LC 87, LC 24, LC 160, LC 123 e institutos do ICMS). Antes de 27/10/2026 lia a nota da Bahia.
 - **Fases** (as de `FASES_RS` em `PY/plano-dia.py`): semanas 1–3 núcleo, 4–6 amplitude, 7 em diante contínuo.
 - **Fim**: em aberto até o edital sair. Quando houver data de prova, ajustar as fases.
 - Reforma Tributária não tem slot próprio: está dentro de Direito Tributário e atravessa a Legislação Estadual.

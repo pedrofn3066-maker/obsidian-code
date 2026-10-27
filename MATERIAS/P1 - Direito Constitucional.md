@@ -3328,7 +3328,7 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > | **União** | IR retido na fonte pago por Estados/Municípios (art. 157, I / 158, I) | Estado ou Município que pagou | 100% (não é bem "repartição", é receita própria de quem retém) |
 > | **União** | ITR (art. 158, II) | Município da situação do imóvel | 50% (ou 100% se o Município fiscalizar e cobrar por opção, art. 153, § 4º, III) |
 > | **União** | IR + IPI + Imposto Seletivo (art. 159, I) | FPE (Fundo de Participação dos Estados/DF) + FPM (Fundo de Participação dos Municípios) + Regiões N/NE/CO | 50% do total: 21,5% FPE · 22,5% FPM · 3% programas regionais · 1% FPM (dezembro) · 1% FPM (julho) · 1% FPM (setembro) |
-> | **União** | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10% — ⚠️ **limite de 20%** do montante por unidade federada; o excedente é distribuído entre os demais, mantido o critério de partilha (art. 159, § 2º) |
+> | **União** | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10% — ⚠️ **limite de <mark style="background:rgba(255,0,0,0.25)">20%</mark>** do montante por unidade federada; o excedente é distribuído entre os demais, mantido o critério de partilha (art. 159, § 2º) |
 > | **União** | CIDE-combustíveis (art. 159, III) | Estados/DF | 29% |
 > | **União** | Fundo Nacional de Desenvolvimento Regional — FNDR (art. 159-A, EC 132/2023) | Estados/DF | por coeficiente: 30% população + 70% coeficiente do FPE (calculado pelo **TCU**) |
 > | **Estado** | ICMS (art. 158, IV, "a") | Municípios do Estado | 25% — desses, no mínimo 65% por valor adicionado fiscal (VAF) e até 35% por lei estadual (com piso de 10 p.p. para indicadores de aprendizagem) |

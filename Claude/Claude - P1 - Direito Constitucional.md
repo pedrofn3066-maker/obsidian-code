@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/10
+
+> [!question]- 27/10/2026 · P1 - Direito Constitucional · IPI-exportações: 10% é a fatia, 20% é o teto por Estado (erro da /aula, lote 4)
+> **Explicação do Tutor:**
+> Dois números moram no art. 159: os ==10%== do IPI (e do Imposto Seletivo) são a **fatia** que vai ao conjunto dos Estados exportadores; o ==teto de 20%== do montante vale para **cada Estado** dentro dessa fatia. O que passa do teto <span class="g-cond">não volta à União</span>: é repartido entre os outros Estados, pelo mesmo critério. Reincidência de 12/10.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | 10% | 20% |
+> > | --- | --- | --- |
+> > | O que é | fatia do IPI + Seletivo para os Estados exportadores (art. 159, II) | teto por unidade federada nessa fatia (§ 2º) |
+> > | Proporção | valor das exportações de cada Estado | do montante do inciso II |
+> > | Excedente | — | distribuído entre os demais participantes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:3331`) · seus erros: [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]] (27/10)
+
 ### 24/10
 
 > [!question]- 24/10/2026 · P1 - Direito Constitucional · Tema 624: Judiciário não ordena projeto de revisão geral (erro da /aula, lote 4)

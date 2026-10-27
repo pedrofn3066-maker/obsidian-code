@@ -31,6 +31,8 @@ tags:
 - **ISS — trabalho temporário (Súmula 524 do STJ), 3 erros no mesmo ponto (22/09 duas vezes e 13/10):** na **intermediação** o ISS incide só sobre a taxa de agenciamento; no **fornecimento de mão de obra** a base inclui salários e encargos. Troco os dois casos; no mini-lote de 13/10 acertei os dois de múltipla escolha, mas marquei Errado na cópia fiel do fornecimento. Truque: agenciamento = ponte (comissão); fornecimento = trabalhadores dela (tudo). Aula: [[Claude - P2 - Direito Tributário#13/10]].
 - **Responsabilidade tributária, de novo (arts. 128 e 134) — caderno C02 DTRIB Ninja, 22/10/2026:** 2 erros, ambos FCC/SEFAZ-SP 2026, que somam 5 no assunto com os 3 de 29/09. #3846943: marquei "somente lei complementar" e dispensei o vínculo com o fato gerador; o art. 128 pede **lei** (ordinária basta), de modo **expresso**, terceiro **vinculado ao fato gerador**, e admite excluir o contribuinte **ou** deixá-lo supletivo. #3846281: no art. 134 acreditei em dois acréscimos que o CTN não traz (inventariante "desde que herdeiro"; tabeliães "exclusivamente pelos impostos", quando o inciso VI diz **tributos**). Padrão: item de rol legal com palavra somada ao inciso. Reler arts. 128 e 134 em [[P2 - Direito Tributário#Responsabilidade Tributária]].
 - **Lançamento por declaração — retificação da declaração (art. 147, §§ 1º e 2º do CTN), caderno C03 DTRIB (Ninja - FCC) - Guruja (22/10/2026):** errei a mesma questão duas vezes (#3565373, FCC/CGE-PI, e #3561388, FCC/SEFAZ-PI, as duas de 2025), as duas marcando só o item II. O erro é aplicar a um caso de **aumento** de tributo (o erro levaria a pagar a menos) as condições do § 1º, que valem só quando a retificação **visa a reduzir ou excluir** tributo: comprovar o erro (item II) e agir antes da notificação (item III). Só o item I, correção de ofício (§ 2º), é certo. O cofre já tinha "(para reduzir/excluir tributo)" na tabela de Lançamento (agora grifado); o texto literal do art. 147 não está no cofre.
+- **Simples Nacional (LC 123/2006) — caderno C04 DTRIB Ninja FCC do Guruja (27/10/2026):** 2 erros, os dois em dispositivo que o cofre **já tinha** (art. 9º, §§ 4º e 5º, e art. 23, § 1º). Nos dois, a alternativa errada trocava uma palavra ou um limite do parágrafo: "subsidiária" por "solidária" (#1736935) e "apenas nas operações interestaduais" acrescentado a um limite que eu tinha certo (#3368559). É a quinta vez que o Simples aparece neste caderno (21/09, 28/09, 04/10, 11/10). Antes de marcar, pergunte: **qual é a palavra do parágrafo que a alternativa mexeu: o tipo (solidária × subsidiária), o limite (efetivamente devido × alíquota) ou o âmbito (todas × só interestaduais)?**
+- **IRPJ — Lucro Real, RIR/2018 arts. 257-586 (2/3 no caderno de 17/09/2026).** Tópico federal; sem detalhe da questão (só o placar do TEC), então sem "onde caí" específico. Conteúdo de referência (conceito, adições/exclusões, compensação de prejuízos) em [[P2 - Direito Tributário#IRPJ — Lucro Real (RIR/2018, Título VIII, arts. 257 a 586)]].
 
 ---
 
@@ -111,6 +113,111 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 27/10
+
+> [!calendar]- 📅 27/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Tributário (LC 123/2006) · FCC (Juiz Estadual, TJ-GO, 2021, #1736935) — Baixa do empresário: solidária, e não subsidiária (art. 9º, § 5º)
+> > Em relação às microempresas e empresas de pequeno porte, conforme a Lei Complementar nº 123, de 14 de dezembro de 2006,
+> >
+> > (A) a baixa do empresário ou da pessoa jurídica obsta que, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
+> > (B) seus atos e contratos constitutivos só podem ser admitidos a registro, nos órgãos competentes, quando visados por advogados, economistas, contadores ou administradores de empresa devidamente inscritos em seus conselhos profissionais.
+> > (C) <mark style="background:#affad1">o registro dos atos constitutivos, de suas alterações e extinções (baixas), referentes a empresários e pessoas jurídicas em qualquer órgão dos três âmbitos de governo ocorrerá independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias, do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos titulares, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a solicitação de baixa do empresário ou da pessoa jurídica implica responsabilidade subsidiária dos empresários, dos titulares, dos sócios e dos administradores, no período da ocorrência dos respectivos fatos geradores, dentro do prazo prescricional concedido aos credores ou prejudicados.</mark>
+> > (E) o arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte, bem como o arquivamento de suas alterações, exigem certidão de inexistência de condenação criminal e prova de quitação, regularidade ou inexistência de débito tributário federal ou estadual, dispensada a prova da quitação do débito municipal.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A alternativa C copia o art. 9º, caput: o registro, a alteração e a baixa ocorrem <mark style="background:#fff88f">independentemente da regularidade fiscal, previdenciária ou trabalhista</mark>, sem prejuízo das responsabilidades dos titulares, sócios e administradores, apuradas antes ou depois da extinção.
+> > >
+> > > **(D)** troca duas coisas do § 5º: a responsabilidade pela baixa é <span class="g-comp">solidária</span>, e não subsidiária, e a lei não condiciona a baixa ao prazo prescricional dos credores. **(A)** troca "não impede" (§ 4º) por "obsta". **(B)** a exigência de visto de advogado (Lei 8.906/94, art. 1º, § 2º) não se aplica a ME e EPP (art. 9º, § 2º). **(E)** o § 1º **dispensa** a certidão de inexistência de condenação criminal (substituída por declaração do titular) e a prova de quitação de qualquer tributo ou contribuição.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dispositivo (LC 123/2006, art. 9º) | Regra | Troca da banca |
+> > > | --- | --- | --- |
+> > > | caput | registro, alteração e baixa <span class="g-cond">independem</span> da regularidade fiscal | exigir regularidade |
+> > > | § 1º | arquivamento <span class="g-cond">dispensa</span> certidão criminal e prova de quitação de tributo | "exigem", com federal e estadual sim e municipal não |
+> > > | § 2º | não se aplica a ME/EPP o visto de advogado (Lei 8.906/94, art. 1º, § 2º) | "só com visto" |
+> > > | § 4º | a baixa <span class="g-cond">não impede</span> lançar e cobrar depois | "obsta" |
+> > > | § 5º | a solicitação de baixa importa responsabilidade <span class="g-comp">solidária</span> no período dos fatos geradores | "subsidiária" e prazo prescricional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca uma palavra-chave dentro de um parágrafo copiado: "obsta" por "não impede" (A) e "subsidiária" por "solidária" (D), esta ainda com um acréscimo que a lei não traz.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 9º, § 4º e § 5º (via comentário do TEC)
+> > > § 4º A baixa do empresário ou da pessoa jurídica <span class="g-cond">não impede que</span>, posteriormente, sejam lançados ou cobrados tributos, contribuições e respectivas penalidades, decorrentes da falta do cumprimento de obrigações ou da prática comprovada e apurada em processo administrativo ou judicial de outras irregularidades praticadas pelos empresários, pelas pessoas jurídicas ou por seus titulares, sócios ou administradores.
+> > > § 5º A solicitação de baixa do empresário ou da pessoa jurídica importa responsabilidade <span class="g-comp">solidária</span> dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] — o art. 9º (caput e §§ 1º, 2º, 4º e 5º) **já estava lá** (linhas 3364 a 3366 e 3289 em diante); não regrifei.
+> > > **Fonte:** comentário do TEC (Q1736935); cofre `MATERIAS/P2 - Direito Tributário.md:3364-3366`
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Tributário (LC 123/2006) · FCC (Analista Judiciário, TRT-15, 2025, #3368559) — Crédito de ICMS do adquirente não optante (art. 23, § 1º)
+> > Uma empresa não optante pelo Simples Nacional que adquire mercadorias de uma microempresa optante pelo Simples Nacional.
+> >
+> > (A) <mark style="background:#affad1">poderá apropriar-se de créditos do ICMS, desde que as mercadorias sejam destinadas à comercialização ou industrialização, tendo como limites o ICMS efetivamente devido pela empresa optante do Simples Nacional.</mark>
+> > (B) não poderá, em hipótese alguma, apropriar-se de créditos do ICMS, uma vez que a empresa vendedora é optante pelo Simples Nacional.
+> > (C) poderá apropriar-se de créditos do ICMS em qualquer situação, tendo como limite a alíquota interna do imposto prevista na legislação estadual.
+> > (D) poderá apropriar-se de créditos do ICMS na situação em que a mercadoria, advinda de microempresa, seja destinada para industrialização. Caso fosse adquirida de empresa de pequeno porte, não haveria a possibilidade de crédito.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">poderá apropriar-se de créditos do ICMS apenas nas operações interestaduais, tendo como limite o ICMS efetivamente devido pela empresa optante do Simples Nacional.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O adquirente **não optante** tem direito a crédito do ICMS incidente nas aquisições de ME ou EPP optante, <mark style="background:#fff88f">desde que as mercadorias se destinem à comercialização ou industrialização</mark>, com limite no <span class="g-comp">ICMS efetivamente devido pelo optante</span> nessas aquisições (art. 23, § 1º).
+> > >
+> > > **(E)** você acertou o limite e errou o âmbito: o direito vale para qualquer aquisição, não só nas interestaduais. **(B)** há crédito, com condições. **(C)** o limite não é a alíquota interna estadual, é o valor efetivamente devido pelo optante. **(D)** a lei não distingue microempresa de empresa de pequeno porte.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | Regra (LC 123/2006, art. 23, § 1º) |
+> > > | --- | --- |
+> > > | Quem se credita | PJ <span class="g-cond">não optante</span> e equiparadas |
+> > > | Origem | aquisição de mercadoria de ME ou EPP optante (sem distinção entre as duas) |
+> > > | Destinação | <span class="g-cond">comercialização ou industrialização</span> |
+> > > | Limite | ICMS <span class="g-comp">efetivamente devido</span> pelo optante nessas aquisições |
+> > > | Não vale | crédito pelo próprio optante (art. 23, caput) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa E (a que você marcou) tem o limite certo e acrescenta "apenas nas operações interestaduais", restrição que o § 1º não traz. A C troca o limite (alíquota interna) e a D inventa uma diferença entre ME e EPP.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 23, caput e § 1º (via comentário do TEC)
+> > > Art. 23. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional não farão jus à apropriação nem transferirão créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
+> > > § 1º As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária não optantes pelo Simples Nacional terão direito a crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de microempresa ou empresa de pequeno porte optante pelo Simples Nacional, desde que destinadas à comercialização ou industrialização e observado, como limite, o ICMS efetivamente devido pelas optantes pelo Simples Nacional em relação a essas aquisições.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — o § 1º do art. 23 **já estava lá** (linha 4181); não regrifei.
+> > > **Fonte:** comentário do TEC (Q3368559); cofre `MATERIAS/P2 - Direito Tributário.md:4181`
+>
+> > [!question]- 27/10 12:38 · Direito Tributário · Treino de sigilo bancário (estilo FCC, item ilustrativo, sem lastro de prova) — informe do banco exclui o poder público; resultado do exame fica em sigilo
+> > De acordo com a LC 105/2001, considere:
+> >
+> > I. O resultado dos exames feitos pelo Fisco nos registros das instituições financeiras, e os documentos obtidos, são conservados em sigilo, observada a legislação tributária.
+> > II. O informe periódico dos bancos à administração tributária da União não inclui as operações financeiras efetuadas pelas administrações direta e indireta de União, Estados, DF e Municípios.
+> > III. Encerrado o procedimento fiscal, o resultado do exame direto nos registros do banco pode ser livremente divulgado.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I, apenas.</mark>
+> > (B) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (C) II e III, apenas.
+> > (D) I e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O informe dos bancos à União <span class="g-cond">não inclui</span> as operações financeiras de <mark style="background:#fff88f">administrações direta e indireta</mark> de nenhum ente (a lei exclui o próprio poder público), e o resultado dos exames do Fisco nos registros do banco <span class="g-cond">fica em sigilo</span>, observada a legislação tributária. **I** certa. **II** certa (era a que você recusou). **III** errada: o sigilo não acaba com o fim do procedimento.
+> > >
+> > > **Fonte:** nota `MATERIAS/P2 - Direito Tributário.md` linhas 2447 (art. 5º, § 3º) e 2463 (art. 6º, parágrafo único) · PDF `Lcp105.md` linhas 158 e 166 (Planalto).
+> >
+> > > [!quote]- 📜 Texto literal — LC 105/2001, art. 5º, § 3º, e art. 6º, parágrafo único
+> > > "§ 3º Não se incluem entre as informações de que trata este artigo as operações financeiras efetuadas pelas <mark style="background:#fff88f">administrações direta e indireta</mark> da União, dos Estados, do Distrito Federal e dos Municípios."
+> > > "Parágrafo único. O resultado dos exames, as informações e os documentos a que se refere este artigo serão <span class="g-cond">conservados em sigilo</span>, observada a legislação tributária."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] (`MATERIAS/P2 - Direito Tributário.md:2408` e `:2447`) · grifei em vermelho "administrações direta e indireta" no resumo e no texto literal do § 3º.
+> > > **Fonte:** treino /aula de 27/10/2026, lote 2, item 2.
 
 ### 22/10
 

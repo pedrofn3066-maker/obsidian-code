@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-revisoes.py — utilitário de revisão para o cofre SEFAZ-BA (Obsidian)
+revisoes.py — utilitário de revisão para o cofre nexus (Obsidian)
 
 TRÊS COMANDOS
 -------------
@@ -59,7 +59,7 @@ DIAS_PARA_ESCALONAR = 7
 # Pastas e arquivos ignorados. Os painéis e a nota de taxonomia contêm nomes
 # de tags dentro de consultas — marcá-los quebraria as próprias consultas.
 PASTAS_IGNORADAS = {".obsidian", ".smart-env", ".trash", ".git", "Excalidraw"}
-ARQUIVOS_IGNORADOS = {"SEFAZ BA.md", "PAINEL.md", "TAGs.md", "COMO USAR.md", "system.md"}
+ARQUIVOS_IGNORADOS = {"PAINEL.md", "TAGs.md", "COMO USAR.md", "system.md"}
 
 # =============================================================================
 

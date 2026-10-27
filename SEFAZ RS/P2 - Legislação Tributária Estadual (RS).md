@@ -17,7 +17,7 @@ status: 🟡 ICMS (Lei 8.820 e RICMS, 2026) e ITCD (Lei 8.821, 2024, e Decreto 3
 > Nasceu em 16/10/2026 só com a **estrutura**. Os tópicos vêm do edital do SEFAZ-RS de 2018 (Cebraspe), a única lista oficial de leis gaúchas que existe; ver [[RS 2018 - AFRE (Cebraspe) - estrutura e Bloco III]]. Desde 19/10/2026 o bloco **ICMS** tem o texto da **Lei 8.820/89 vigente (portal da Receita, atualizado até a Lei 16.496, de 09/04/2026)** e o **núcleo do RICMS (Decreto 37.699/97, atualizado até o Decreto 59.001, de 15/10/2026)**; listas de mercadorias, isenções e benefícios setoriais ficaram de fora. O bloco **ITCD** tem a **Lei 8.821/89 vigente (portal da Receita, atualizada até a Lei 16.244, de 25/12/2024)** e o **Decreto 33.156/89 (regulamento, atualizado até o Decreto 58.093, publicado em 08/04/2025)**. O bloco **PAT/TARF** tem a **Lei 6.537/73 vigente (portal da Receita, atualizada até a Lei 16.109, de 09/04/2024)**. **Taxas** têm a **Lei 8.109/85 consolidada (gerada em 10/09/2026, atualizada até a Lei 16.560, de 28/08/2026)**, **sem a Tabela de Incidência**, que o PDF não traz. Entraram também, em 20/10/2026, a **Dívida Ativa** (Lei 9.298), a **compensação com precatórios** (Lei 15.038), o **Simples no ICMS** (Lei 13.036), a **Lei 15.576/20** (Boas Práticas e Nos Conformes) e a **Lei 14.020/12** (Cidadania Fiscal); as quatro leis menores vêm de consolidados de jan-fev/2021 e levam aviso de vigência. O bloco **IPVA** tem a **Lei 8.115/85 consolidada (atualizada até a Lei 16.307, de 02/06/2025)** e o **Decreto 32.144/85 consolidado (atualizado até o Decreto 58.571, de 30/12/2025, com os prazos de 2026)**; ficaram de fora as tabelas de valores dos veículos (base de cálculo por marca e modelo). Entraram em 20/10/2026 a **Lei 11.400/99** (bom condutor do IPVA, consolidado de 02/10/2015), a **Lei 14.634/2014** (Taxa Única de Serviços Judiciais, consolidado de 2017, sem a Lei 16.395/2025) e a **Constituição do Estado** (Sistema Tributário, arts. 140 a 145, e os arts. 52, 53, 62 e 67 do processo legislativo; o resto da Constituição espera o edital). Quando o edital da FCC sair, conferir lei por lei e ajustar os headings.
 
 > [!info] Como se encaixa
-> - A parte **nacional** (Lei Kandir, Simples, CONFAZ, sigilo) mora em [[P2 - Legislação Tributária Estadual (BA)]], porque serve a qualquer estado. Aqui entra só o que é **gaúcho**.
+> - A parte **nacional** (Lei Kandir, CONFAZ, LC 160 e os institutos do ICMS) mora aqui mesmo, no `# LTE nacional` (desde 27/10/2026), e serve a qualquer Estado. O sigilo bancário (LC 105) está em [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] e em nota da Bahia (arquivada). Fora do `# LTE nacional`, entra só o que é **gaúcho**.
 > - Plano e ordem de ataque: [[Plano de ação SEFAZ RS]]. Painel: [[SEFAZ RS]].
 > - O RICMS-RS muda muito. Em cada tópico absorvido, anotar a **data do texto consolidado** usado.
 
@@ -247,6 +247,231 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 # - ICMS
 
+## - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)
+
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+
+> [!info] Fonte e data do texto
+> **Constituição Federal, art. 155, § 2º** e **Lei Complementar nº 192, de 11/03/2022**, ambas no texto do Planalto (`planalto.gov.br`), conferido em **27/10/2026**. O § 2º da CF foi extraído da página da Constituição **sem o texto riscado** (redações antigas dos incisos VII, VIII, IX, "a" e X, "a"), e a conferência foi por hash do texto vigente (36 parágrafos). Na LC 192 as redações da **LC 227/2026** (art. 2º, I e II; §§ 1º a 3º) são as vigentes no Planalto; os §§ 4º e 5º do art. 6º foram revogados pela **LC 201/2023**. O Planalto marca na CF "Vide EC 132/2023" e na LC 192 "Vide ADIN 7181", "Vide ADI 7191" e "Vide LC 214/2025 (Produção de efeitos)": **não li o conteúdo dessas remissões**; confirme antes de tratar o regime de combustíveis ou a transição da EC 132 como definitivos. Esta seção nasceu por decisão do Pedro de reunir aqui o ICMS na Constituição e as leis complementares nacionais; na nota da Bahia a LC 192 fica com o heading vazio.
+
+**CF/88, art. 155, § 2º — o que a Constituição já decide sobre o ICMS.** O imposto <mark style="background:#fff88f">será não cumulativo</mark>, compensando-se o devido em cada operação com o montante cobrado nas anteriores (I); a isenção ou não incidência, salvo determinação em contrário da legislação, **não gera crédito** nas operações seguintes e **anula o crédito** das anteriores (II); <span class="g-cond">poderá</span> ser seletivo (III). A **resolução do Senado** estabelece as alíquotas das operações **interestaduais e de exportação** (IV), e o Senado **tem a faculdade** de fixar alíquotas **mínimas nas operações internas** (V, "a") e **máximas** nas mesmas operações para resolver conflito específico entre Estados (V, "b"). Salvo deliberação dos Estados e do DF, as alíquotas **internas** não podem ser inferiores às interestaduais (VI). Nas operações a **consumidor final, contribuinte ou não**, em outro Estado, vale a alíquota interestadual e o Estado do destinatário fica com a **diferença** para a alíquota interna (VII); o **recolhimento** dessa diferença é do <span class="g-comp">destinatário</span>, se contribuinte, e do <span class="g-comp">remetente</span>, se não contribuinte (VIII). O imposto **incide também** sobre a entrada de bem ou mercadoria importados por pessoa física ou jurídica, ainda que não contribuinte habitual, e sobre serviço prestado no exterior, cabendo ao Estado do **domicílio ou estabelecimento do destinatário**, e sobre o valor total da operação com serviços fora da competência dos Municípios (IX). **Não incide** sobre exportação, **com manutenção do crédito** (X, "a"), sobre operações que destinem a **outros Estados petróleo, lubrificantes, combustíveis líquidos e gasosos derivados e energia elétrica** (X, "b"), sobre o ouro nas hipóteses do art. 153, § 5º (X, "c") e sobre radiodifusão sonora e de sons e imagens de recepção livre e gratuita (X, "d"). O IPI **não compõe a base** quando a operação, entre contribuintes e com produto destinado a industrialização ou comercialização, é fato gerador dos dois impostos (XI). Cabe à **lei complementar** (XII): definir contribuintes, dispor sobre substituição tributária, disciplinar a compensação, fixar o local das operações, excluir da incidência outras exportações, prever manutenção de crédito, regular como **isenções, incentivos e benefícios** são concedidos e revogados mediante deliberação dos Estados e do DF ("g"), definir os **combustíveis e lubrificantes de incidência única** ("h") e fixar a **base de cálculo**, de modo que o imposto a integre, também na importação ("i"). *(CF/88, art. 155, § 2º)*
+
+> [!example]- 🧩 Quadro: quem define o quê no ICMS (CF, art. 155, § 2º)
+> | Quem decide | O que decide | Inciso |
+> | --- | --- | --- |
+> | <span class="g-comp">Resolução do Senado</span> (obrigatória) | alíquotas **interestaduais e de exportação** | IV |
+> | Resolução do Senado (**facultativa**) | alíquotas **mínimas** nas operações **internas**; **máximas** nas internas, para conflito específico | V, "a" e "b" |
+> | <span class="g-comp">Lei complementar</span> | contribuintes, substituição tributária, compensação, local, manutenção de crédito, combustíveis monofásicos, base de cálculo | XII |
+> | <span class="g-comp">Deliberação dos Estados e do DF</span> | afastar a regra de que alíquota interna não pode ser menor que a interestadual; conceder e revogar isenções, incentivos e benefícios (na forma da LC) | VI e XII, "g" |
+
+> [!quote]- Texto literal: CF/88, art. 155, § 2º (Planalto, 27/10/2026; só o texto vigente, com as anotações do Planalto)
+> § 2º O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+>
+> I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
+>
+> II - a isenção ou não-incidência, salvo determinação em contrário da legislação:
+>
+> a) não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;
+>
+> b) acarretará a anulação do crédito relativo às operações anteriores;
+>
+> III - poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;
+>
+> IV - resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;
+>
+> V - é facultado ao Senado Federal:
+>
+> a) estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
+>
+> b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;
+>
+> VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
+>
+> VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+>
+> a) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+>
+> b) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+>
+> VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+>
+> a) ao destinatário, quando este for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+>
+> b) ao remetente, quando o destinatário não for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+>
+> IX - incidirá também:
+>
+> a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço; (Redação dada pela Emenda Constitucional nº 33, de 2001)
+>
+> b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
+>
+> X - não incidirá:
+>
+> a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+>
+> b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+>
+> c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;
+>
+> d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+>
+> XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;
+>
+> XII - cabe à lei complementar:
+>
+> a) definir seus contribuintes;
+>
+> b) dispor sobre substituição tributária;
+>
+> c) disciplinar o regime de compensação do imposto;
+>
+> d) fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;
+>
+> e) excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, "a"
+>
+> f) prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;
+>
+> g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+>
+> h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b ; (Incluída pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 33, de 2001)
+>
+> i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. (Incluída pela Emenda Constitucional nº 33, de 2001)
+
+> [!tip]- Lupa: três perguntas antes de marcar uma questão de ICMS na CF
+> **A ideia:** nas questões de 26/10 você acertou o conteúdo e atribuiu a regra ao **instrumento ou ao sujeito errado**. Antes de marcar, faça três perguntas.
+> **O passo a passo:** (1) **Instrumento:** quem decide isto: resolução do Senado (IV e V), lei complementar (XII) ou deliberação dos Estados (VI e XII, "g")? Alíquota **mínima** só existe nas operações **internas**, e por faculdade (V, "a"); (2) **Sujeito:** quem recolhe? No DIFAL, o <span class="g-comp">destinatário</span> se for contribuinte e o <span class="g-comp">remetente</span> se não for (VIII); (3) **Âmbito:** a regra é de operação interna, interestadual ou exportação? *Exemplo ilustrativo (sem lastro):* uma loja de Porto Alegre vende a um escritório de advocacia de Florianópolis, que não é contribuinte do ICMS; o DIFAL para Santa Catarina é recolhido pela loja (remetente), porque o destinatário não é contribuinte.
+> Erros do Pedro neste assunto: [[ERRO P2 - Legislação Tributária Estadual (RS)#26/10]]
+> **Cuidado com:** "mínimas interestaduais" (a mínima é só interna e facultativa) e com "cumulativo" no lugar de "não cumulativo".
+
+> [!info]- Ponte
+> - [[#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]: o cálculo do DIFAL e o texto da EC 87/2015.
+> - [[#Base de cálculo — composição, inclusões e exclusões]]: a base de cálculo do inciso XII, "i", na LC 87/96.
+> - [[#- Obrigação principal: base de cálculo e alíquota]] e [[#- Obrigação principal: substituição tributária]]: a aplicação na Lei 8.820.
+
+**LC 192/2022, art. 1º — o objeto.** A lei define, nos termos do art. 155, § 2º, **XII, "h"**, da CF, os combustíveis sobre os quais o ICMS incide <mark style="background:#fff88f">uma única vez</mark>, ainda que as operações se iniciem no exterior. *(LC 192/2022, art. 1º)*
+
+> [!quote]- Texto literal: Art. 1º (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 1º Esta Lei Complementar define, nos termos da alínea h do inciso XII do § 2º do art. 155 da Constituição Federal, os combustíveis sobre os quais incidirá uma única vez o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), ainda que as operações se iniciem no exterior.
+
+**LC 192/2022, art. 2º — quais são os combustíveis, suspensão para insumo petroquímico e quórum.** Os combustíveis de incidência única, qualquer que seja a finalidade, são: <mark style="background:#fff88f">gasolina e suas correntes e etanol anidro combustível</mark> (I); <mark style="background:#fff88f">diesel e suas correntes e biodiesel</mark> (II); e <mark style="background:#fff88f">gás liquefeito de petróleo, inclusive o derivado do gás natural</mark> (III). "Correntes" são os hidrocarbonetos líquidos derivados de petróleo e de gás natural usados em mistura mecânica para produzir gasolina ou diesel, conforme as normas da **ANP** (§ 1º). Por **convênio** nos termos da **LC 24/75**, os Estados e o DF podem deliberar hipóteses de **suspensão** do ICMS nas operações com hidrocarbonetos líquidos derivados de petróleo **não combustíveis** ou de gás natural, inclusive nafta, desde que (I) sejam **insumo da indústria petroquímica**, (II) obedeçam a critérios e condições do convênio e (III) sejam adquiridos por **centrais petroquímicas autorizadas pela ANP** (§ 2º). Esse convênio é aprovado e ratificado com o voto favorável de, no mínimo, <span class="g-num">2/3</span> das UFs **e** <span class="g-num">1/3</span> das UFs **de cada uma das 5 regiões** (§ 3º). As redações do art. 2º, I e II ("e suas correntes"), e os §§ 1º a 3º vêm da **LC 227/2026**. *(LC 192/2022, art. 2º)*
+
+> [!quote]- Texto literal: Art. 2º, caput, §§ 1º a 3º (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 2º Os combustíveis sobre os quais incidirá uma única vez o ICMS, qualquer que seja sua finalidade, são os seguintes:
+>
+> I - gasolina e suas correntes e etanol anidro combustível; (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> II - diesel e suas correntes e biodiesel; e (Redação dada pela Lei Complementar nº 227, de 2026)
+>
+> III - gás liquefeito de petróleo, inclusive o derivado do gás natural.
+>
+> § 1º Para efeitos dos incisos I e II do caput deste artigo, consideram-se correntes os hidrocarbonetos líquidos derivados de petróleo e os hidrocarbonetos líquidos derivados de gás natural utilizados em mistura mecânica para a produção de gasolinas ou de diesel, em conformidade com as normas estabelecidas pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> § 2º Mediante convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, observado o disposto no § 3º deste artigo, os Estados e o Distrito Federal poderão deliberar sobre hipóteses de suspensão do ICMS incidente nas operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta, desde que: (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> I - sejam utilizados como insumo pela indústria petroquímica; (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> II - obedeçam a critérios e condições estabelecidos em convênio; e (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> III - sejam adquiridos por centrais petroquímicas devidamente autorizadas pela ANP. (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> § 3º O convênio a que se refere o § 2º deste artigo poderá ser aprovado e ratificado com o voto favorável de, no mínimo: (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> I - 2/3 (dois terços) das unidades federadas; e (Incluído pela Lei Complementar nº 227, de 2026)
+>
+> II - 1/3 (um terço) das unidades federadas integrantes de cada 1 (uma) das 5 (cinco) regiões do País. (Incluído pela Lei Complementar nº 227, de 2026)
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q9 (gab. D · preliminar)
+> **Como cobrou:** conta de quórum — 18 votos favoráveis em 27 UFs, mas só 1 dos 7 Estados do Norte; a certa diz que, com mais três votos do Norte, o convênio teria sido aprovado (1/3 de 7 pede 3). A (A) exigia unanimidade, que a lei não pede.
+> **Lastro:** [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q9]]
+
+> [!tip]- Lupa: o quórum do § 3º tem duas travas, e as duas valem
+> **A ideia:** 2/3 do **país** não basta; é preciso também 1/3 **dentro de cada região**. Uma região pode barrar o convênio mesmo com maioria folgada no total.
+> **O passo a passo:** (1) 2/3 de 27 UFs = <span class="g-num">18</span>; (2) para cada região, 1/3 das suas UFs; arredonde para cima, porque não existe fração de voto. *Conta minha a partir do texto (a lei não traz estes números):* Norte (7 UFs) pede 3; Nordeste (9) pede 3; Centro-Oeste (3 Estados + DF = 4) pede 2; Sudeste (4) pede 2; Sul (3) pede 1. Na Q9 o Norte tinha só 1 voto, por isso o convênio não passava.
+> **Cuidado com:** "unanimidade" (a lei não pede, ao contrário da concessão de benefícios na LC 24/75) e com a troca de 1/3 por 2/3 em cada região.
+
+> [!info]- Ponte
+> - [[#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]: os quóruns da LC 24/75, de que este convênio é uma variante.
+
+**LC 192/2022, art. 3º — a quem cabe o imposto e como se fixa a alíquota.** Para a incidência única: (I) **não se aplica** a não incidência do art. 155, § 2º, X, "b", da CF (operações que destinam a outros Estados petróleo, combustíveis e energia elétrica); (II) nas operações com **combustíveis derivados de petróleo**, o imposto cabe ao **Estado onde ocorrer o consumo**; (III) nas operações **interestaduais entre contribuintes** com combustíveis **não incluídos no inciso II**, o imposto é **repartido** entre origem e destino, na mesma proporcionalidade das demais mercadorias; (IV) nas operações interestaduais com combustíveis não incluídos no inciso II **destinadas a não contribuinte**, o imposto cabe ao **Estado de origem**; (V) as alíquotas são definidas por **deliberação dos Estados e do DF** (art. 155, § 2º, XII, "g"), **uniformes** em todo o território e diferenciáveis por produto (a), **<mark style="background:rgba(255,0,0,0.25)">específicas (ad rem)</mark>**, por unidade de medida (b), e podem ser **reduzidas e restabelecidas no mesmo exercício** (c). *(LC 192/2022, art. 3º)*
+
+> [!quote]- Texto literal: Art. 3º, I a V (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 3º Para a incidência do ICMS nos termos desta Lei Complementar, será observado o seguinte:
+>
+> I - não se aplicará o disposto na alínea b do inciso X do § 2º do art. 155 da Constituição Federal;
+>
+> II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;
+>
+> III - nas operações interestaduais, entre contribuintes, com combustíveis não incluídos no inciso II deste caput, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
+>
+> IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, destinadas a não contribuinte, o imposto caberá ao Estado de origem;
+>
+> V - as alíquotas do imposto serão definidas mediante deliberação dos Estados e do Distrito Federal, nos termos da alínea g do inciso XII do § 2º do art. 155 da Constituição Federal, observado o seguinte:
+>
+> a) serão uniformes em todo o território nacional e poderão ser diferenciadas por produto;
+>
+> b) serão <mark style="background:rgba(255,0,0,0.25)">específicas (ad rem)</mark>, por unidade de medida adotada, nos termos do § 4º do art. 155 da Constituição Federal; e
+>
+> c) poderão ser reduzidas e restabelecidas no mesmo exercício financeiro, observado o disposto na alínea c do inciso III do caput do art. 150 da Constituição Federal.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO · Q46 (gab. D · preliminar) e SEFAZ-MT · Q41 (gab. B · preliminar)
+> **Q46 (GO):** a certa repete o art. 3º, I e II (consumo; sem a não incidência da alínea "b"). A (A) nega a aplicação da LC 24/75 aos incentivos (o art. 6º, § 2º manda aplicar), a (C) põe lei ordinária estadual para fixar alíquota (o art. 3º, V manda deliberação dos Estados) e a (E) inclui carvão mineral e álcool hidratado, que não estão no art. 2º.
+> **Q41 (MT):** as alternativas (C) e (E) tratam de gasolina e diesel nas hipóteses dos incisos III e IV, que o texto reserva a combustíveis **não** incluídos no inciso II.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q46]] · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q41]]
+
+> [!tip]- Lupa: inciso II × incisos III e IV
+> **A ideia:** o art. 3º separa os combustíveis em dois grupos. Os **derivados de petróleo** seguem a regra do **consumo** (II); os **demais** seguem a regra de repartição ou origem (III e IV).
+> **O passo a passo:** (1) pergunte se o combustível é derivado de petróleo; se sim, o imposto é do Estado do consumo, inclusive nas operações interestaduais; (2) se não é, veja o destinatário: contribuinte, repartição entre origem e destino (III); não contribuinte, origem (IV). *Leitura minha:* a lei não diz expressamente quais combustíveis do art. 2º são "derivados de petróleo"; gasolina e diesel entram nessa categoria, enquanto o etanol anidro e o biodiesel, por não derivarem de petróleo, ficam nos incisos III e IV. Confirme esse ponto na fonte antes de usá-lo em prova.
+> **Cuidado com:** o inciso IV (não contribuinte vai à **origem**) e a "lei ordinária" para fixar alíquota (o inciso V exige deliberação dos Estados).
+
+**LC 192/2022, arts. 4º e 5º — contribuinte e fato gerador.** São contribuintes o <span class="g-comp">produtor</span>, os que lhe sejam **equiparados** e o <span class="g-comp">importador</span> (art. 4º). Isso alcança quem produz de forma **residual**, os **formuladores** por mistura mecânica, as **centrais petroquímicas** e as **bases das refinarias** (parágrafo único). O fato gerador ocorre (I) na **saída** dos combustíveis do art. 2º do estabelecimento do contribuinte do art. 4º, nas operações no território nacional, e (II) no **desembaraço aduaneiro**, na importação (art. 5º). *(LC 192/2022, arts. 4º e 5º)*
+
+> [!quote]- Texto literal: Arts. 4º e 5º (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 4º São contribuintes do ICMS incidente nos termos desta Lei Complementar o produtor e aqueles que lhe sejam equiparados e o importador dos combustíveis.
+>
+> Parágrafo único. O disposto no caput deste artigo alcança inclusive as pessoas que produzem combustíveis de forma residual, os formuladores de combustíveis por meio de mistura mecânica, as centrais petroquímicas e as bases das refinarias de petróleo.
+>
+> Art. 5º Considera-se ocorrido o fato gerador do ICMS incidente nos termos desta Lei Complementar no momento:
+>
+> I - da saída dos combustíveis de que trata o art. 2º do estabelecimento do contribuinte de que trata o art. 4º desta Lei Complementar, nas operações ocorridas no território nacional; e
+>
+> II - do desembaraço aduaneiro dos combustíveis de que trata o art. 2º desta Lei Complementar, nas operações de importação.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT · Q41 (gab. B · preliminar)
+> **Como cobrou:** a certa é o fato gerador na saída do estabelecimento produtor (etanol anidro, diesel, GLP). A (A) excluía os equiparados e os produtores residuais, que o parágrafo único do art. 4º inclui; a (D) põe o desembaraço para carvão mineral, que não está no art. 2º.
+> **Lastro:** [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q41]]
+
+**LC 192/2022, art. 6º — regulamentação, equiparação, incentivos e compensação.** Os Estados e o DF disciplinam a lei por **deliberação** nos termos do art. 155, § 2º, XII, "g". São admitidas **equiparações a produtor** e a atribuição, a contribuinte ou a depositário, da **responsabilidade pela retenção e recolhimento** (§ 1º). Os **incentivos fiscais** sobre esses combustíveis, inclusive operações não tributadas ou isentas, seguem a **LC 24/75** (§ 2º). Serão instituídos **mecanismos de compensação** entre os entes, como câmara de compensação (§ 3º). Os §§ 4º e 5º (intervalo mínimo entre reajustes de alíquota e estimativas de preço) foram **revogados pela LC 201/2023**. *(LC 192/2022, art. 6º)*
+
+> [!quote]- Texto literal: Art. 6º, caput e §§ 1º a 3º (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 6º Os Estados e o Distrito Federal disciplinarão o disposto nesta Lei Complementar mediante deliberação nos termos da alínea g do inciso XII do § 2º do art. 155 da Constituição Federal.
+>
+> § 1º Serão admitidas:
+>
+> I - equiparações a produtores dos combustíveis referidos no art. 2º para fins de incidência do ICMS nos termos desta Lei Complementar; e
+>
+> II - atribuição, a contribuinte do imposto ou a depositário a qualquer título, da responsabilidade pela retenção e pelo recolhimento do ICMS incidente nos termos desta Lei Complementar.
+>
+> § 2º Os incentivos fiscais sobre as operações com os combustíveis referidos no art. 2º desta Lei Complementar, inclusive aquelas não tributadas ou isentas do imposto, serão concedidos nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, obedecidos os demais ditames constitucionais e legais.
+>
+> § 3º Serão instituídos mecanismos de compensação entre os entes federados referidos no caput deste artigo, tais como câmara de compensação ou outro instrumento mais adequado, com atribuições relativas aos recursos arrecadados em decorrência da incidência do ICMS nos termos desta Lei Complementar.
+
+> [!info]- Ponte
+> - [[#- Obrigação principal: substituição tributária]]: responsabilidade por retenção na Lei 8.820.
+> - [[#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]: a LC 24/75, que o § 2º manda aplicar aos incentivos.
+
+**LC 192/2022, arts. 7º a 10 — dispositivos transitórios e vigência.** O art. 7º fixou a base de cálculo da **substituição tributária do diesel** (média móvel dos preços médios ao consumidor final nos 60 meses anteriores) **até 31/12/2022**. Os arts. 8º, 9º, 9º-A e 9º-B tratam de medidas de **2022**: dispensa de exigências da LRF para proposições que entrassem em vigor no exercício de 2022, e redução a zero de **PIS/Pasep, Cofins e Cide** sobre combustíveis (diesel, biodiesel, GLP, querosene de aviação, gasolina e gás natural veicular) **até 31/12/2022**. Todos estão com **vigência encerrada**; o Planalto marca "Vide LC 214/2025 (Produção de efeitos)" e eu **não li** essa remissão. A lei entra em vigor na data da publicação (art. 10). Só os arts. 7º e 10 têm literal aqui; **os demais não foram transcritos**, por serem transitórios de 2022. *(LC 192/2022, arts. 7º a 10)*
+
+> [!quote]- Texto literal: Arts. 7º e 10 (LC 192/2022, texto do Planalto, 27/10/2026)
+> Art. 7º A base de cálculo do imposto, para fins de substituição tributária em relação às operações com diesel, será, até 31 de dezembro de 2022, em cada Estado e no Distrito Federal, a média móvel dos preços médios praticados ao consumidor final nos 60 (sessenta) meses anteriores à sua fixação. (Redação dada pela Lei Complementar nº 194, de 2022)
+>
+> Art. 10. Esta Lei Complementar entra em vigor na data de sua publicação.
+
+
+
+> [!info]- Jurisprudência: seletividade no ICMS (da antiga nota da Bahia)
+> Resumo de terceiro, sem conferência no STF:
+> - **Uma vez adotada a seletividade no ICMS**  (quando a tributação é diferenciada de acordo com a essencialidade dos produtos e mercadorias), **o estado não pode estabelecer alíquotas sobre as operações de energia elétrica e os serviços de comunicação mais elevadas que a alíquota das operações em geral**.
+
 ## - Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura
 
 - [ ] status [dom:: 0] [peso:: 3]
@@ -446,8 +671,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, <mark style="background:rgba(255,0,0,0.25)">somente é considerado como mostruário se composto apenas por uma unidade das partes que o compõem</mark>. (Acrescentado Dec. 55.306/20)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#ICMS - Lei 7.014/96]]: a lei do ICMS da Bahia, para comparar a mesma estrutura (instituição, incidência, sujeito passivo, base, crédito) com a gaúcha.
-> - [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 87/96]]: a lei nacional do ICMS; ligue cada instituto desta nota ao artigo correspondente da LC 87/96.
+> - ICMS - Lei 7.014/96 (nota da Bahia, arquivada): a lei do ICMS da Bahia, para comparar a mesma estrutura (instituição, incidência, sujeito passivo, base, crédito) com a gaúcha.
+> - [[#- Lei Complementar nº 87/96]]: a lei nacional do ICMS; ligue cada instituto desta nota ao artigo correspondente da LC 87/96.
 
 ## - Obrigação principal: incidência e não incidência
 
@@ -664,8 +889,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > NOTA 03 - Para fins fiscais, considera-se que a exportação não ocorreu quando não houver o registro do evento de averbação na nota fiscal de remessa para formação de lote de exportação e na remessa com fim específico de exportação, quando for o caso, observando-se no que couber o disposto na nota 01. (Redação Dec. 56.384/22)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Incidência do ICMS — hipóteses]]: as hipóteses de incidência da Bahia, para comparar com as oito do art. 3º.
-> - [[P2 - Legislação Tributária Estadual (BA)#Não incidência, isenções e imunidades]]: onde está o rol que esta seção ainda não tem.
+> - [[#Incidência do ICMS — hipóteses]]: as hipóteses de incidência da Bahia, para comparar com as oito do art. 3º.
+> - [[#Não incidência, isenções e imunidades]]: onde está o rol que esta seção ainda não tem.
 
 ## - Obrigação principal: fato gerador, momento e local da operação e da prestação
 
@@ -1066,9 +1291,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Parágrafo único - Para os fins deste Regulamento, a plataforma continental, o mar territorial e a zona econômica exclusiva integram o território do Estado e do Município que lhe é confrontante.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Fato gerador — momento da ocorrência]]: o mesmo rol de momentos na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Local da operação e da prestação]]: as regras de local e o conceito de estabelecimento, para comparar.
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]: o diferencial de alíquota visto do lado da Bahia.
+> - [[#Fato gerador — momento da ocorrência]]: o mesmo rol de momentos na Bahia.
+> - [[#Local da operação e da prestação]]: as regras de local e o conceito de estabelecimento, para comparar.
+> - [[#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]: o diferencial de alíquota visto do lado da Bahia.
 
 ## - Obrigação principal: isenção
 
@@ -1171,9 +1396,9 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Art. 10 - São também isentas do imposto as seguintes prestações de serviços:
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]: benefícios, CONFAZ e guerra fiscal na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 24/75]]: a LC 24/75 que o art. 28 cita.
-> - [[P2 - Legislação Tributária Estadual (BA)#Não incidência, isenções e imunidades]]: isenções, para comparar com o rol do art. 55.
+> - [[#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]: benefícios, CONFAZ e guerra fiscal na Bahia.
+> - [[#- Lei Complementar nº 24/75]]: a LC 24/75 que o art. 28 cita.
+> - [[#Não incidência, isenções e imunidades]]: isenções, para comparar com o rol do art. 55.
 
 ## - Obrigação principal: contribuinte e responsável
 
@@ -1346,8 +1571,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Art. 15 - A responsabilidade por substituição tributária em relação às operações ou prestações antecedentes, concomitantes ou subseqüentes, inclusive ao valor decorrente da diferença entre as alíquotas interna e interestadual nas operações e prestações que destinem bens e serviços a consumidor final localizado neste Estado, que seja contribuinte do imposto, obedecerá ao disposto no Livro III.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte]]: o conceito de contribuinte, para comparar com o art. 6º e o seu § 1º.
-> - [[P2 - Legislação Tributária Estadual (BA)#Responsável, solidariedade e sucessão]]: responsabilidade de terceiros e solidariedade, para comparar com os arts. 7º e 8º.
+> - [[#Contribuinte]]: o conceito de contribuinte, para comparar com o art. 6º e o seu § 1º.
+> - [[#Responsável, solidariedade e sucessão]]: responsabilidade de terceiros e solidariedade, para comparar com os arts. 7º e 8º.
 
 ## - Obrigação principal: base de cálculo e alíquota
 
@@ -2090,10 +2315,10 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Parágrafo único - Quando exigido registro de passagem em Posto Fiscal deste Estado, na falta de comprovação, pelo transportador, da efetiva saída para outra unidade da Federação, o destino final da mercadoria será considerado interno. (Acrescentado Dec. 55.777/21)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Base de cálculo — composição, inclusões e exclusões]]: composição da base na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Arbitramento da base de cálculo]]: o arbitramento, para comparar com o § 9º.
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]: alíquotas interestaduais e diferencial.
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas internas por mercadoria e serviço]]: o rol de alíquotas internas na Bahia.
+> - [[#Base de cálculo — composição, inclusões e exclusões]]: composição da base na Bahia.
+> - [[#Arbitramento da base de cálculo]]: o arbitramento, para comparar com o § 9º.
+> - [[#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]]: alíquotas interestaduais e diferencial.
+> - [[#Alíquotas internas por mercadoria e serviço]]: o rol de alíquotas internas na Bahia.
 
 ## - Obrigação principal: crédito fiscal
 
@@ -2651,8 +2876,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > § 2º - No cálculo do crédito a ser transferido, os percentuais de que trata o § 1º devem integrar o valor das mercadorias. (Acrescentado Dec. 57.886/24)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Não cumulatividade — direito ao crédito]]: o direito ao crédito na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Vedações ao crédito, estorno e manutenção de crédito]]: vedações e estornos, para comparar com os arts. 16 e 17.
+> - [[#Não cumulatividade — direito ao crédito]]: o direito ao crédito na Bahia.
+> - [[#Vedações ao crédito, estorno e manutenção de crédito]]: vedações e estornos, para comparar com os arts. 16 e 17.
 
 ## - Obrigação principal: apuração e pagamento
 
@@ -2888,7 +3113,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > NOTA - Ver documento fiscal inidôneo, Livro II, artigo 13. (Redação Dec. 38.205/98)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Apuração, período, compensação e prazos de recolhimento]]: apuração e prazos de recolhimento na Bahia.
+> - [[#Apuração, período, compensação e prazos de recolhimento]]: apuração e prazos de recolhimento na Bahia.
 
 ## - Obrigação principal: diferimento
 
@@ -3238,7 +3463,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > NOTA 01 - Os dispositivos mencionados referem-se a: produtos para uso na agropecuária (V); máquinas e equipamentos industriais destinados ao ativo permanente (XV); mercadorias destinadas a indústria que tenha por atividade a construção ou reparo de navios mercantes de grande porte ou a construção de plataforma de exploração e produção de petróleo (XXIX); compostos químicos destinados à fabricação de fertilizantes líquidos (XXXI); compostos químicos destinados à fabricação de herbicidas e fungicidas (XXXIII); partes, peças e componentes destinados à fabricação de vagões, locomotivas, máquinas e equipamentos ferroviários (XXXIV); máquinas e equipamentos destinados à criação de pintos e à coleta e à classificação de ovos (XLV); preparações dos tipos utilizados na alimentação de animais, antibióticos, medicamentos, proteínas fermentadas de batata e enzimas (LIV). (Redação Dec. 54.255/18)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Diferimento e suspensão]]: diferimento e suspensão na Bahia.
+> - [[#Diferimento e suspensão]]: diferimento e suspensão na Bahia.
 
 ## - Obrigação principal: substituição tributária
 
@@ -3610,8 +3835,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > a) na hipótese de pagamento ou creditamento anterior a 1º de janeiro de 2010: (Acrescentado Dec. 46.997/10)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Substituição tributária — regras gerais e modalidades]]: regras gerais e modalidades da ST na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#ST — base presumida, MVA, ressarcimento e restituição]]: base presumida, MVA, ressarcimento e restituição, para comparar com os arts. 34 e 37.
+> - [[#Substituição tributária — regras gerais e modalidades]]: regras gerais e modalidades da ST na Bahia.
+> - [[#ST — base presumida, MVA, ressarcimento e restituição]]: base presumida, MVA, ressarcimento e restituição, para comparar com os arts. 34 e 37.
 
 ## - Obrigação principal: suspensão, transferência de saldo credor, compensação e restituição
 
@@ -3767,8 +3992,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > § 3º - O direito de pleitear a restituição extingue-se com o decurso do período de 5 (cinco) anos.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Crédito acumulado: formação, utilização e transferência]]: crédito acumulado e transferência na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Apuração, período, compensação e prazos de recolhimento]]: compensação e prazos.
+> - [[#Crédito acumulado: formação, utilização e transferência]]: crédito acumulado e transferência na Bahia.
+> - [[#Apuração, período, compensação e prazos de recolhimento]]: compensação e prazos.
 
 ## - Obrigação acessória: inscrição, documentos fiscais e livros fiscais
 
@@ -4167,8 +4392,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Art. 157 - O livro Registro de Apuração do ICMS destina-se à escrituração dos totais dos valores contábeis e dos totais dos valores fiscais, correspondentes às operações de entrada e de saída e às utilizações e prestações de serviços extraídos dos livros próprios e agrupados segundo o CFOP (Apêndice VI).
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Cadastro de contribuintes: inscrição, alteração, suspensão, baixa]]: cadastro na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]]: documentos fiscais e livros.
+> - Cadastro de contribuintes: inscrição, alteração, suspensão, baixa (nota da Bahia, arquivada): cadastro na Bahia.
+> - [[#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]]: documentos fiscais e livros.
 
 ## - Obrigação acessória: guias informativas, equipamentos, regimes especiais e deveres de terceiros
 
@@ -4377,8 +4602,8 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > Parágrafo único - A inobservância do disposto neste artigo implica responsabilidade solidária pelo imposto e acréscimos legais, conforme previsto no Livro I, art. 14, V.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]]: obrigações acessórias na Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]]: o sigilo das instituições financeiras, que dialoga com o art. 49.
+> - [[#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]]: obrigações acessórias na Bahia.
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: o sigilo das instituições financeiras, que dialoga com o art. 49.
 
 ## - Lei 13.036/08: benefícios do Simples Nacional no ICMS
 - [ ] status [dom:: 0] [peso:: 3]
@@ -4433,7 +4658,1023 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 > - [[#- Obrigação principal: diferimento]]: o rol de diferimentos; algumas alíneas trazem a nota de que se aplica a exclusão de responsabilidade do art. 3º desta Lei.
 > - [[#- Obrigação principal: isenção]]: as isenções do ICMS no regime geral.
 > - [[#- Lei 8.109/85: isenções (art. 3º)]]: os incisos XII (microempresas e microprodutores rurais) e XXXII (optantes do Simples, no item 10 do Título VI) isentam também da Taxa de Serviços Diversos, na linha do art. 4º desta Lei.
-> - [[P2 - Legislação Tributária Estadual (BA)#Simples Nacional na ótica estadual (LC 123/2006)]]: o Simples sob a ótica estadual, que vale para qualquer UF.
+> - [[#Simples Nacional na ótica estadual (LC 123/2006)]]: o Simples sob a ótica estadual, que vale para qualquer UF.
+
+# LTE nacional
+
+> [!info] Como se encaixa
+> Parte **nacional** da legislação tributária estadual (LC 87/96, LC 24/75, LC 160/17 e os institutos do ICMS), que serve a qualquer Estado. Veio da nota da Bahia em **27/10/2026**, com `dom`, lupas, jurisprudência e pontes preservados. O Plano do dia lê este `#` como o segmento **LTE nacional** (slot de terça); os slots "LTE gaúcha (RS)" leem só o resto da nota. Na Bahia ficaram Lei 7.014, ITCMD, IPVA, LC 105 e o IRPJ.
+
+## Checklist por importância (VINTEUM)
+
+- [ ] LC nº 87/1996 — Lei Kandir [dom:: 3] [peso:: 22.0]
+- [ ] LC nº 24/1975 e CONFAZ [dom:: 0] [peso:: 8.0]
+- [ ] LC nº 160/2017 [dom:: 0] [peso:: 5.0]
+- [ ] LC nº 123/2006 — Simples Nacional [dom:: 2] [peso:: 18.0]
+
+*Pesos do checklist VINTEUM da nota da Bahia (o Simples Nacional aparece aqui pelo `###` "Simples Nacional na ótica estadual"; o texto da LC 123 está em [[P2 - Direito Tributário]]); a LC 192/2022 (2,0) está em "ICMS na CF/88…" dentro do `# - ICMS`.*
+
+
+## - Lei Complementar nº 87/96  
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-15
+parei no artigo 7, antes de substituicao tributaria
+
+As lupas, jurisprudência e pontes de cada dispositivo estão distribuídas pelos headings de instituto dentro de `# - ICMS` (Incidência, Não incidência, Contribuinte, Responsável, Substituição tributária, Diferimento, Local da operação, Fato gerador, Base de cálculo, Arbitramento, Alíquotas, Não cumulatividade, Vedações/estorno, Crédito acumulado, Apuração, Regimes especiais, Benefícios fiscais, Obrigações acessórias) — ver o `dom::` de cada um. Abaixo, a **leitura corrida da lei**, artigo por artigo, sem os comentários: só o texto (arts. VETADO e o Anexo transitório de partilha de recursos 2003-2006 foram omitidos, por não terem conteúdo normativo vigente testável).
+
+> Art. 1º Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+
+**Incidência**
+
+> Art. 2° O imposto incide sobre: I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares; II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores; III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza; IV - fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios; V - fornecimento de mercadorias com prestação de serviços sujeitos ao imposto sobre serviços, de competência dos Municípios, quando a lei complementar aplicável expressamente o sujeitar à incidência do imposto estadual.
+> § 1º O imposto incide também: I - sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; II - sobre o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; III - sobre a entrada, no território do Estado destinatário, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, e de energia elétrica, quando não destinados à comercialização ou à industrialização, decorrentes de operações interestaduais, cabendo o imposto ao Estado onde estiver localizado o adquirente.
+> § 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
+
+**Não Incidência**
+
+> Art. 3º O imposto não incide sobre: I - operações com livros, jornais, periódicos e o papel destinado a sua impressão; II - operações e prestações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semielaborados, ou serviços; III - operações interestaduais relativas a energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando destinados à industrialização ou à comercialização; IV - operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial; V - operações relativas a mercadorias que tenham sido ou que se destinem a ser utilizadas na prestação, pelo próprio autor da saída, de serviço de qualquer natureza definido em lei complementar como sujeito ao imposto sobre serviços, de competência dos Municípios, ressalvadas as hipóteses previstas na mesma lei complementar; VI - operações de qualquer natureza de que decorra a transferência de propriedade de estabelecimento industrial, comercial ou de outra espécie; VII - operações decorrentes de alienação fiduciária em garantia, inclusive a operação efetuada pelo credor em decorrência do inadimplemento do devedor; VIII - operações de arrendamento mercantil, não compreendida a venda do bem arrendado ao arrendatário; IX - operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras; e X - serviços de transmissão e distribuição e encargos setoriais vinculados às operações com energia elétrica [TUST e TUSD].
+> Parágrafo único. Equipara-se às operações de que trata o inciso II a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a: I - empresa comercial exportadora, inclusive tradings ou outro estabelecimento da mesma empresa; II - armazém alfandegado ou entreposto aduaneiro.
+
+⚠️ O inciso X está com eficácia suspensa por decisão liminar na ADI 7195 (nota do resumo comentado, p. 3 — conferir se a liminar ainda vigora antes de decorar).
+
+**Contribuintes**
+
+> Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+> § 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; III – adquira em licitação mercadorias ou bens apreendidos ou abandonados; IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
+> § 2º É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro Estado, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto; II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q47 (gab. A · preliminar)
+> **Trecho usado:** "Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações…"
+> **Como cobrou:** literalidade — a certa é "(A) qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior"; a (B) troca por "habitualidade mensal" e restringe à pessoa jurídica
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q47]]
+
+> [!tip]- Lupa de prova: - Lei Complementar nº 87/96
+> **O padrão:** a pergunta copia o art. 4º como alternativa certa e reescreve o conceito nas demais. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) "a pessoa jurídica, ou entidade não personalizada, que realize, com habitualidade mensal"; (D) é o conceito de responsável.
+> **Como resolver:** art. 4º: pessoa física ou jurídica, habitualidade ou intuito comercial; consumidor e arrematante só entram no §1º.
+
+> Art. 5º Lei poderá atribuir a terceiros a responsabilidade pelo pagamento do imposto e acréscimos devidos pelo contribuinte ou responsável, quando os atos ou omissões daqueles concorrerem para o não recolhimento do tributo.
+
+> Art. 6º Lei estadual poderá atribuir a contribuinte do imposto ou a depositário a qualquer título a responsabilidade pelo seu pagamento, hipótese em que assumirá a condição de substituto tributário.
+> § 1º A responsabilidade poderá ser atribuída em relação ao imposto incidente sobre uma ou mais operações ou prestações, sejam antecedentes, concomitantes ou subsequentes, inclusive ao valor decorrente da diferença entre alíquotas interna e interestadual nas operações e prestações que destinem bens e serviços a consumidor final localizado em outro Estado, que seja contribuinte do imposto.
+> § 2º A atribuição de responsabilidade dar-se-á em relação a mercadorias, bens ou serviços previstos em lei de cada Estado.
+
+**Substituição Tributária**
+
+> Art. 7º Para efeito de exigência do imposto por substituição tributária, inclui-se, também, como fato gerador do imposto, a entrada de mercadoria ou bem no estabelecimento do adquirente ou em outro por ele indicado.
+
+> Art. 8º A base de cálculo, para fins de substituição tributária, será: I - em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído; II - em relação às operações ou prestações subsequentes, obtida pelo somatório das parcelas seguintes: a) o valor da operação ou prestação própria realizada pelo substituto tributário ou pelo substituído intermediário; b) o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço; c) a margem de valor agregado, inclusive lucro, relativa às operações ou prestações subsequentes.
+> § 1º Na hipótese de responsabilidade tributária em relação às operações ou prestações antecedentes, o imposto devido pelas referidas operações ou prestações será pago pelo responsável, quando: I – da entrada ou recebimento da mercadoria, do bem ou do serviço; II - da saída subsequente por ele promovida, ainda que isenta ou não tributada; III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
+> § 2º Tratando-se de mercadoria ou serviço cujo preço final a consumidor, único ou máximo, seja fixado por órgão público competente, a base de cálculo do imposto, para fins de substituição tributária, é o referido preço por ele estabelecido.
+> § 3º Existindo preço final a consumidor sugerido pelo fabricante ou importador, poderá a lei estabelecer como base de cálculo este preço.
+> § 4º A margem a que se refere a alínea c do inciso II do caput será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados, devendo os critérios para sua fixação ser previstos em lei.
+> § 5º O imposto a ser pago por substituição tributária, na hipótese do inciso II do caput, corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto. [ICMSst = (alíquota interna × BCst) − (alíquota da operação própria × BCop)]
+> § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subsequentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 4º.
+
+> Art. 9º A adoção do regime de substituição tributária em operações interestaduais dependerá de acordo específico celebrado pelos Estados interessados.
+> § 1º A responsabilidade a que se refere o art. 6º poderá ser atribuída: I - ao contribuinte que realizar operação interestadual com petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, em relação às operações subsequentes; II - às empresas geradoras ou distribuidoras de energia elétrica, nas operações internas e interestaduais, na condição de contribuinte ou de substituto tributário, pelo pagamento do imposto, desde a produção ou importação até a última operação, sendo seu cálculo efetuado sobre o preço praticado na operação final, assegurado seu recolhimento ao Estado onde deva ocorrer essa operação.
+> § 2º Nas operações interestaduais com as mercadorias de que tratam os incisos I e II do parágrafo anterior, que tenham como destinatário consumidor final, o imposto incidente na operação será devido ao Estado onde estiver localizado o adquirente e será pago pelo remetente.
+
+> Art. 10. É assegurado ao contribuinte substituído o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
+> § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado segundo os mesmos critérios aplicáveis ao tributo.
+> § 2º Na hipótese do parágrafo anterior, sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
+
+**Local da Operação**
+
+> Art. 11. O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é: I - tratando-se de mercadoria ou bem: a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador; b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser a legislação tributária; c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado; d) importado do exterior, o do estabelecimento onde ocorrer a entrada física; e) importado do exterior, o do domicílio do adquirente, quando não estabelecido; f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; g) o do Estado onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização; h) o do Estado de onde o ouro tenha sido extraído, quando não considerado como ativo financeiro ou instrumento cambial; i) o de desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos;
+> II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação; b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser a legislação tributária; c) REVOGADA;
+> III - tratando-se de prestação onerosa de serviço de comunicação: a) o da prestação do serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção; b) o do estabelecimento da concessionária ou da permissionária que forneça ficha, cartão, ou assemelhados com que o serviço é pago; c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do art. 12; c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; d) onde seja cobrado o serviço, nos demais casos;
+> IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
+> V - tratando-se de operações ou prestações interestaduais destinadas a consumidor final, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: a) o do estabelecimento do destinatário, quando o destinatário ou o tomador for contribuinte do imposto; b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto.
+> § 1º O disposto na alínea c do inciso I não se aplica às mercadorias recebidas em regime de depósito de contribuinte de Estado que não o do depositário.
+> § 2º Para os efeitos da alínea h do inciso I, o ouro, quando definido como ativo financeiro ou instrumento cambial, deve ter sua origem identificada.
+> § 3º Para efeito desta Lei Complementar, estabelecimento é o local, privado ou público, edificado ou não, próprio ou de terceiro, onde pessoas físicas ou jurídicas exerçam suas atividades em caráter temporário ou permanente, bem como onde se encontrem armazenadas mercadorias, observado, ainda, o seguinte: I - na impossibilidade de determinação do estabelecimento, considera-se como tal o local em que tenha sido efetuada a operação ou prestação, encontrada a mercadoria ou constatada a prestação; II - é autônomo cada estabelecimento do mesmo titular; III - considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado; IV - respondem pelo crédito tributário todos os estabelecimentos do mesmo titular.
+> § 4º (VETADO)
+> § 5º Quando a mercadoria for remetida para armazém geral ou para depósito fechado do próprio contribuinte, no mesmo Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.
+> § 6º Na hipótese do inciso III do caput deste artigo, tratando-se de serviços não medidos, que envolvam localidades situadas em diferentes unidades da Federação e cujo preço seja cobrado por períodos definidos, o imposto devido será recolhido em partes iguais para as unidades da Federação onde estiverem localizados o prestador e o tomador.
+> § 7º Na hipótese da alínea "b" do inciso V do caput deste artigo, quando o destino final da mercadoria, bem ou serviço ocorrer em Estado diferente daquele em que estiver domiciliado ou estabelecido o adquirente ou o tomador, o imposto correspondente à diferença entre a alíquota interna e a interestadual será devido ao Estado no qual efetivamente ocorrer a entrada física da mercadoria ou bem ou o fim da prestação do serviço.
+> § 8º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto: I - o passageiro será considerado o consumidor final do serviço, e o fato gerador considerar-se-á ocorrido no Estado referido nas alíneas "a" ou "b" do inciso II do caput deste artigo, conforme o caso, não se aplicando o disposto no inciso V do caput e no § 7º deste artigo; e II - o destinatário do serviço considerar-se-á localizado no Estado da ocorrência do fato gerador, e a prestação ficará sujeita à tributação pela sua alíquota interna.
+
+**Fato Gerador**
+
+> Art. 12. Considera-se ocorrido o fato gerador do imposto no momento: I - da saída de mercadoria de estabelecimento de contribuinte; II - do fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento; III - da transmissão a terceiro de mercadoria depositada em armazém geral ou em depósito fechado, no Estado do transmitente; IV - da transmissão de propriedade de mercadoria, ou de título que a represente, quando a mercadoria não tiver transitado pelo estabelecimento transmitente; V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza; VI - do ato final do transporte iniciado no exterior; VII - das prestações onerosas de serviços de comunicação, feita por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza; VIII - do fornecimento de mercadoria com prestação de serviços: a) não compreendidos na competência tributária dos Municípios; b) compreendidos na competência tributária dos Municípios e com indicação expressa de incidência do imposto de competência estadual, como definido na lei complementar aplicável; IX – do desembaraço aduaneiro de mercadorias ou bens importados do exterior; X - do recebimento, pelo destinatário, de serviço prestado no exterior; XI – da aquisição em licitação pública de mercadorias ou bens importados do exterior e apreendidos ou abandonados; XII – da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização; XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subsequente; XIV - do início da prestação de serviço de transporte interestadual, nas prestações não vinculadas a operação ou prestação subsequente, cujo tomador não seja contribuinte do imposto domiciliado ou estabelecido no Estado de destino; XV - da entrada no território do Estado de bem ou mercadoria oriundos de outro Estado adquiridos por contribuinte do imposto e destinados ao seu uso ou consumo ou à integração ao seu ativo imobilizado (DIFAL); XVI - da saída, de estabelecimento de contribuinte, de bem ou mercadoria destinados a consumidor final não contribuinte do imposto domiciliado ou estabelecido em outro Estado.
+> § 1º Na hipótese do inciso VII, quando o serviço for prestado mediante pagamento em ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador do imposto quando do fornecimento desses instrumentos ao usuário.
+> § 2º Na hipótese do inciso IX, após o desembaraço aduaneiro, a entrega, pelo depositário, de mercadoria ou bem importados do exterior deverá ser autorizada pelo órgão responsável pelo seu desembaraço, que somente se fará mediante a exibição do comprovante de pagamento do imposto incidente no ato do despacho aduaneiro, salvo disposição em contrário.
+> § 3º Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto.
+> § 4º Não se considera ocorrido o fato gerador do imposto na saída de mercadoria de estabelecimento para outro de mesma titularidade, mantendo-se o crédito relativo às operações e prestações anteriores em favor do contribuinte, inclusive nas hipóteses de transferências interestaduais em que os créditos serão assegurados: I - pela unidade federada de destino, por meio de transferência de crédito, limitados aos percentuais estabelecidos nos termos do inciso IV do § 2º do art. 155 da Constituição Federal, aplicados sobre o valor atribuído à operação de transferência realizada; II - pela unidade federada de origem, em caso de diferença positiva entre os créditos pertinentes às operações e prestações anteriores e o transferido na forma do inciso I deste parágrafo.
+> § 5º Alternativamente ao disposto no § 4º deste artigo, por opção do contribuinte, a transferência de mercadoria para estabelecimento pertencente ao mesmo titular poderá ser equiparada a operação sujeita à ocorrência do fato gerador de imposto, hipótese em que serão observadas: I - nas operações internas, as alíquotas estabelecidas na legislação; II - nas operações interestaduais, as alíquotas fixadas nos termos do inciso IV do § 2º do art. 155 da Constituição Federal.
+
+**Base de Cálculo**
+
+> Art. 13. A base de cálculo do imposto é: I - na saída de mercadoria prevista nos incisos I, III e IV do art. 12, o valor da operação; II - na hipótese do inciso II do art. 12, o valor da operação, compreendendo mercadoria e serviço; III - na prestação de serviço de transporte interestadual e intermunicipal e de comunicação, o preço do serviço; IV - no fornecimento de que trata o inciso VIII do art. 12: a) o valor da operação, na hipótese da alínea a; b) o preço corrente da mercadoria fornecida ou empregada, na hipótese da alínea b; V - na hipótese do inciso IX do art. 12, a soma das seguintes parcelas: a) o valor da mercadoria ou bem constante dos documentos de importação, observado o disposto no art. 14; b) imposto de importação; c) imposto sobre produtos industrializados; d) imposto sobre operações de câmbio; e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras; VI - na hipótese do inciso X do art. 12, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados com a sua utilização; VII - no caso do inciso XI do art. 12, o valor da operação acrescido do valor dos impostos de importação e sobre produtos industrializados e de todas as despesas cobradas ou debitadas ao adquirente; VIII - na hipótese do inciso XII do art. 12, o valor da operação de que decorrer a entrada; IX - nas hipóteses dos incisos XIII e XV do caput do art. 12: a) o valor da operação ou prestação no Estado de origem, para o cálculo do imposto devido a esse Estado; b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado; X - nas hipóteses dos incisos XIV e XVI do caput do art. 12, o valor da operação ou o preço do serviço, para o cálculo do imposto devido ao Estado de origem e ao de destino.
+> § 1º Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e X do caput deste artigo: I - o montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle; II - o valor correspondente a: a) seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como descontos concedidos sob condição; b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado; III - a partir de 1º de janeiro de 2027, o valor correspondente ao Imposto Seletivo a que se refere o inciso VIII do caput do art. 153 da Constituição Federal.
+> § 2º Não integra a base de cálculo do imposto o montante do Imposto sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configurar fato gerador de ambos os impostos.
+> § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
+> § 4º REVOGADO.
+> § 5º Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador.
+> § 6º Utilizar-se-á, para os efeitos do inciso IX do caput deste artigo: I - a alíquota prevista para a operação ou prestação interestadual, para estabelecer a base de cálculo da operação ou prestação no Estado de origem; II - a alíquota prevista para a operação ou prestação interna, para estabelecer a base de cálculo da operação ou prestação no Estado de destino.
+> § 7º Utilizar-se-á, para os efeitos do inciso X do caput deste artigo, a alíquota prevista para a operação ou prestação interna no Estado de destino para estabelecer a base de cálculo da operação ou prestação.
+
+> Art. 14. O preço de importação expresso em moeda estrangeira será convertido em moeda nacional pela mesma taxa de câmbio utilizada no cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior se houver variação da taxa de câmbio até o pagamento efetivo do preço. Parágrafo único. O valor fixado pela autoridade aduaneira para base de cálculo do imposto de importação, nos termos da lei aplicável, substituirá o preço declarado.
+
+> Art. 15. Na falta do valor a que se referem os incisos I e VIII do art. 13, a base de cálculo do imposto é: I - o preço corrente da mercadoria, ou de seu similar, no mercado atacadista do local da operação ou, na sua falta, no mercado atacadista regional, caso o remetente seja produtor, extrator ou gerador, inclusive de energia; II - o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; III - o preço FOB estabelecimento comercial à vista, na venda a outros comerciantes ou industriais, caso o remetente seja comerciante.
+> § 1º Para aplicação dos incisos II e III do caput, adotar-se-á sucessivamente: I - o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente; II - caso o remetente não tenha efetuado venda de mercadoria, o preço corrente da mercadoria ou de seu similar no mercado atacadista do local da operação ou, na falta deste, no mercado atacadista regional.
+> § 2º Na hipótese do inciso III do caput, se o estabelecimento remetente não efetue vendas a outros comerciantes ou industriais ou, em qualquer caso, se não houver mercadoria similar, a base de cálculo será equivalente a setenta e cinco por cento do preço de venda corrente no varejo.
+
+> Art. 16. Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação.
+
+> Art. 17. Quando o valor do frete, cobrado por estabelecimento pertencente ao mesmo titular da mercadoria ou por outro estabelecimento de empresa que com aquele mantenha relação de interdependência, exceder os níveis normais de preços em vigor, no mercado local, para serviço semelhante, constantes de tabelas elaboradas pelos órgãos competentes, o valor excedente será havido como parte do preço da mercadoria. Parágrafo único. Considerar-se-ão interdependentes duas empresas quando: I - uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges ou filhos menores, for titular de mais de cinquenta por cento do capital da outra; II - uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação; III - uma delas locar ou transferir a outra, a qualquer título, veículo destinado ao transporte de mercadorias.
+
+> Art. 18. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
+
+**Compensação**
+
+> Art. 19. O imposto é não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação com o montante cobrado nas anteriores pelo mesmo ou por outro Estado.
+
+> Art. 20. Para a compensação a que se refere o artigo anterior, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação.
+> § 1º Não dão direito a crédito as entradas de mercadorias ou utilização de serviços resultantes de operações ou prestações isentas ou não tributadas, ou que se refiram a mercadorias ou serviços alheios à atividade do estabelecimento.
+> § 2º Salvo prova em contrário, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal.
+> § 3º É vedado o crédito relativo a mercadoria entrada no estabelecimento ou a prestação de serviços a ele feita: I - para integração ou consumo em processo de industrialização ou produção rural, quando a saída do produto resultante não for tributada ou estiver isenta do imposto, exceto se tratar-se de saída para o exterior; II - para comercialização ou prestação de serviço, quando a saída ou a prestação subsequente não forem tributadas ou estiverem isentas do imposto, exceto as destinadas ao exterior.
+> § 4º Deliberação dos Estados, na forma do art. 28, poderá dispor que não se aplique, no todo ou em parte, a vedação prevista no parágrafo anterior.
+> § 5º Para efeito do disposto no caput deste artigo, relativamente aos créditos decorrentes de entrada de mercadorias no estabelecimento destinadas ao ativo permanente, deverá ser observado: I – a apropriação será feita à razão de um quarenta e oito avos por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento; II – em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações de saídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período; III – para aplicação do disposto nos incisos I e II deste parágrafo, o montante do crédito a ser apropriado será obtido multiplicando-se o valor total do respectivo crédito pelo fator igual a 1/48 da relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para fins deste inciso, as saídas e prestações com destino ao exterior ou as saídas de papel destinado à impressão de livros, jornais e periódicos; IV – o quociente de um quarenta e oito avos será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração seja superior ou inferior a um mês; V – na hipótese de alienação dos bens do ativo permanente, antes de decorrido o prazo de quatro anos contado da data de sua aquisição, não será admitido, a partir da data da alienação, o creditamento de que trata este parágrafo em relação à fração que corresponderia ao restante do quadriênio; VI – serão objeto de outro lançamento, além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no art. 19, em livro próprio ou de outra forma que a legislação determinar; e VII – ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado.
+> § 6º Operações tributadas, posteriores a saídas de que trata o § 3º, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a: I - produtos agropecuários; II - quando autorizado em lei estadual, outras mercadorias.
+
+> Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 desta Lei Complementar, o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem.
+
+**Estorno**
+
+> Art. 21. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço; II - for integrada ou consumida em processo de industrialização, quando a saída do produto resultante não for tributada ou estiver isenta do imposto; III - vier a ser utilizada em fim alheio à atividade do estabelecimento; IV - vier a perecer, deteriorar-se ou extraviar-se.
+> § 1º REVOGADO.
+> § 2º Não se estornam créditos referentes a mercadorias e serviços que venham a ser objeto de operações ou prestações destinadas ao exterior ou de operações com o papel destinado à impressão de livros, jornais e periódicos.
+> § 3º O não creditamento ou o estorno a que se referem o § 3º do art. 20 e o caput deste artigo, não impedem a utilização dos mesmos créditos em operações posteriores, sujeitas ao imposto, com a mesma mercadoria.
+
+> Art. 23. O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidos na legislação. Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
+
+> Art. 24. A legislação tributária estadual disporá sobre o período de apuração do imposto. As obrigações consideram-se vencidas na data em que termina o período de apuração e são liquidadas por compensação ou mediante pagamento em dinheiro como disposto neste artigo: I - as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de período ou períodos anteriores, se for o caso; II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Estado; III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q42 (gab. A · preliminar)
+> **Trecho usado:** "As obrigações consideram-se vencidas na data em que termina o período de apuração e são liquidadas por compensação ou mediante pagamento em dinheiro"
+> **Como cobrou:** literalidade — a certa é «(A) são consideradas vencidas no último dia de cada mês, caso o regime de apuração seja mensal»
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q42]]
+
+> Art. 24-A. Os Estados e o Distrito Federal divulgarão, em portal próprio, as informações necessárias ao cumprimento das obrigações tributárias, principais e acessórias, nas operações e prestações interestaduais, conforme o tipo.
+> § 1º O portal de que trata o caput deste artigo deverá conter, inclusive: I - a legislação aplicável à operação ou prestação específica, incluídas soluções de consulta e decisões em processo administrativo fiscal de caráter vinculante; II - as alíquotas interestadual e interna aplicáveis à operação ou prestação; III - as informações sobre benefícios fiscais ou financeiros e regimes especiais que possam alterar o valor a ser recolhido do imposto; e IV - as obrigações acessórias a serem cumpridas em razão da operação ou prestação realizada.
+> § 2º O portal referido no caput deste artigo conterá ferramenta que permita a apuração centralizada do imposto pelo contribuinte definido no inciso II do § 2º do art. 4º desta Lei Complementar, e a emissão das guias de recolhimento, para cada ente da Federação, da diferença entre a alíquota interna do Estado de destino e a alíquota interestadual da operação.
+> § 3º Para o cumprimento da obrigação principal e da acessória disposta no § 2º deste artigo, os Estados e o Distrito Federal definirão em conjunto os critérios técnicos necessários para a integração e a unificação dos portais das respectivas secretarias de fazenda dos Estados e do Distrito Federal.
+> § 4º Para a adaptação tecnológica do contribuinte, o inciso II do § 2º do art. 4º, a alínea "b" do inciso V do caput do art. 11 e o inciso XVI do caput do art. 12 desta Lei Complementar somente produzirão efeito no primeiro dia útil do terceiro mês subsequente ao da disponibilização do portal de que trata o caput deste artigo.
+> § 5º A apuração e o recolhimento do imposto devido nas operações e prestações interestaduais de que trata a alínea "b" do inciso V do caput do art. 11 desta Lei Complementar observarão o definido em convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, e, naquilo que não lhe for contrário, nas respectivas legislações tributárias estaduais.
+
+> Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
+> § 1º Saldos credores acumulados a partir da data de publicação desta Lei Complementar por estabelecimentos que realizem operações e prestações de que tratam o inciso II do art. 3º e seu parágrafo único podem ser, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento: I - imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado; II - havendo saldo remanescente, transferidos pelo sujeito passivo a outros contribuintes do mesmo Estado, mediante a emissão pela autoridade competente de documento que reconheça o crédito.
+> § 2º Lei estadual poderá, nos demais casos de saldos credores acumulados a partir da vigência desta Lei Complementar, permitir que: I - sejam imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado; II - sejam transferidos, nas condições que definir, a outros contribuintes do mesmo Estado.
+
+> Art. 26. Em substituição ao regime de apuração mencionado nos arts. 24 e 25, a lei estadual poderá estabelecer: I - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço dentro de determinado período; II - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço em cada operação; III - que, em função do porte ou da atividade do estabelecimento, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório.
+> § 1º Na hipótese do inciso III, ao fim do período, será feito o ajuste com base na escrituração regular do contribuinte, que pagará a diferença apurada, se positiva; caso contrário, a diferença será compensada com o pagamento referente ao período ou períodos imediatamente seguintes.
+> § 2º A inclusão de estabelecimento no regime de que trata o inciso III não dispensa o sujeito passivo do cumprimento de obrigações acessórias.
+
+> Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028: I - 10%, em 2029; II - 20%, em 2030; III - 30%, em 2031; e IV - 40%, em 2032.
+> § 1º O disposto no caput aplica-se a todas as operações e prestações tributadas pelo imposto, inclusive: I - aos combustíveis sobre os quais a incidência ocorre uma única vez, a que se refere a Lei Complementar nº 192, de 11 de março de 2022; II - às alíquotas estabelecidas na Resolução nº 22, de 19 de maio de 1989, e na Resolução nº 13, de 25 de abril de 2012, ambas do Senado Federal.
+> § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas prevista nos incisos do caput.
+> § 3º Para os fins da aplicação do disposto no § 2º, os percentuais e outros parâmetros utilizados para calcular os benefícios ou incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas, em decorrência do disposto no caput deste artigo.
+> § 4º O disposto no § 3º não se aplica caso os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto já tenham sido reduzidos proporcionalmente por força da redução das alíquotas em decorrência do disposto nos termos do caput deste artigo.
+> § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada na hipótese a que se refere o § 3º.
+> § 6º Para fins do disposto no § 5º, as deliberações serão aprovadas por maioria simples dos votos.
+> § 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+
+> Art. 32. A partir da data de publicação desta Lei Complementar: I - o imposto não incidirá sobre operações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semielaborados, bem como sobre prestações de serviços para o exterior; II - darão direito de crédito, que não será objeto de estorno, as mercadorias entradas no estabelecimento para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semielaboradas, destinadas ao exterior; III - entra em vigor o disposto no Anexo integrante desta Lei Complementar.
+
+> Art. 32-A. As operações relativas aos combustíveis, ao gás natural, à energia elétrica, às comunicações e ao transporte coletivo, para fins de incidência de imposto de que trata esta Lei Complementar, são consideradas operações de bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
+> § 1º Para efeito do disposto neste artigo: I - é vedada a fixação de alíquotas sobre as operações referidas no caput deste artigo em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços; II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e III – REVOGADO.
+> § 2º No que se refere aos combustíveis, a alíquota definida conforme o disposto no § 1º deste artigo servirá como limite máximo para a definição das alíquotas específicas a que se refere a alínea b do inciso V do caput do art. 3º da Lei Complementar nº 192, de 11 de março de 2022.
+
+> Art. 33. Na aplicação do art. 20 observar-se-á o seguinte: I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento nele entradas a partir de 1º de janeiro de 2033; II – somente dará direito a crédito a entrada de energia elétrica no estabelecimento: a) quando for objeto de operação de saída de energia elétrica; b) quando consumida no processo de industrialização; c) quando seu consumo resultar em operação de saída ou prestação para o exterior, na proporção destas sobre as saídas ou prestações totais; e d) a partir de 1º de janeiro de 2033, nas demais hipóteses; III - somente darão direito de crédito as mercadorias destinadas ao ativo permanente do estabelecimento, nele entradas a partir da data da entrada desta Lei Complementar em vigor; IV – somente dará direito a crédito o recebimento de serviços de comunicação utilizados pelo estabelecimento: a) ao qual tenham sido prestados na execução de serviços da mesma natureza; b) quando sua utilização resultar em operação de saída ou prestação para o exterior, na proporção desta sobre as saídas ou prestações totais; e c) a partir de 1º de janeiro de 2033, nas demais hipóteses.
+
+> Art. 35. As referências feitas aos Estados nesta Lei Complementar entendem-se feitas também ao Distrito Federal.
+
+> Art. 36. Esta Lei Complementar entra em vigor no primeiro dia do segundo mês seguinte ao da sua publicação, observado o disposto nos arts. 32 e 33 e no Anexo integrante desta Lei Complementar.
+
+(LC 87/96, texto integral dos dispositivos vigentes e testáveis, arts. 1º a 36, p. 1-20; Brasília, 13 de setembro de 1996)
+
+
+
+
+## - Lei Complementar nº 24/75  
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/210/assuntos/2321)
+
+![[Captura de Tela 2026-09-01 às 11.24.48.png|748]]
+
+	Art. 1º - 
+As isenções do imposto sobre operações relativas à circulação de mercadorias serão concedidas ou revogadas nos termos de convênios celebrados e ratificados pelos Estados e pelo Distrito Federal, segundo esta Lei.
+Parágrafo único - O disposto neste artigo também se aplica:
+IV - <u>à quaisquer outros incentivos ou favores fiscais ou financeiro-fiscais, concedidos combase no Imposto de Circulação de Mercadorias, dos quais resulte redução ou eliminação, direta ou indireta, do respectivo ônus;</u>
+> I - à redução da base de cálculo;
+> II - à devolução total ou parcial, direta ou indireta, condicionada ou não, do tributo, ao contribuinte, a responsável ou a terceiros;
+> III - à concessão de créditos presumidos;
+> V - às prorrogações e às extensões das isenções vigentes nesta data.
+(LC 24/75, art. 1º, §único, p. 1)
+
+	Art. 2º - 
+[...] sob a presidência de representantes do Governo federal.
+	
+	Art. 10 - 
+Os **convênios** definirão as condições gerais em que se poderão conceder, unilateralmente, anistia, remissão, transação, moratória, parcelamento de débitos fiscais e ampliação do prazo de recolhimento do imposto de circulação de mercadorias.
+
+
+![[Captura de Tela 2026-09-01 às 11.28.51.png|944]]
+
+
+![[Pasted image 20260823112132.png|878]]
+
+---Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre:_
+II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior;
+§ 2º O imposto previsto no inciso II atenderá ao seguinte:
+VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no **inciso XII, "g"**, as **alíquotas internas**, nas operações relativas à circulação de mercadorias e nas prestações de serviços, <mark style="background:rgba(240, 107, 5, 0.2)">não poderão ser inferiores às previstas para as operações interestaduais;</mark>
+**XII** - cabe à lei complementar:
+**g)** Regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados
+
+![[Pasted image 20260830140236.png]]
+
+	Art. 8º - 
+A inobservância dos dispositivos desta Lei acarretará, cumulativamente:
+I - a **nulidade** do ato e a **ineficácia** do crédito fiscal atribuído ao estabelecimento recebedor da mercadoria;
+Il - a **exigibilidade** do imposto não pago ou devolvido e a **ineficácia** da lei ou ato que conceda  remissão do débito correspondente.
+**Parágrafo único** - As sanções previstas neste artigo **poder-se-ão acrescer a presunção de irregularidade das contas correspondentes ao exercício**,<mark style="background:rgba(163, 67, 31, 0.2)"> a juízo do Tribunal de Contas da União</mark>, <u>e a suspensão do pagamento das quotas referentes ao Fundo de Participação, ao Fundo
+</u> Especial e aos impostos referidos nos itens VIII e IX do art. 21 da Constituição federal.
+
+	Art. 9º - 
+É **vedado** aos Municípios,<mark style="background:rgba(163, 67, 31, 0.2)"> sob pena das sanções previstas no artigo anterior</mark>, concederem  qualquer dos benefícios relacionados no art. 1º <u>no que se refere à sua parcela na receita do imposto de circulação de mercadorias.</u>
+
+>§ 3o A inobservância dos dispositivos da lei complementar citada no parágrafo 1o (Lei 24/1975) deste artigo acarretará, **imediata e cumulativamente.**
+I - a nulidade do ato e a ineficácia do crédito fiscal atribuído ao estabelecimento recebedor da mercadoria ou serviço;
+II - a exigibilidade do imposto não-pago ou devolvido e a i**neficácia da lei ou ato de que conste a dispensa do débito correspondente**.
+
+**Art. 2º, §1º-3º — quórum das reuniões do CONFAZ**
+
+> § 1º - As reuniões se realizarão com a presença de representantes da maioria das Unidades da Federação.
+> § 2º - A concessão de benefícios dependerá sempre de decisão unânime dos Estados representados; a sua revogação total ou parcial dependerá de aprovação de quatro quintos, pelo menos, dos representantes presentes.
+> § 3º - Dentro de 10 (dez) dias, contados da data final da reunião a que se refere este artigo, a resolução nela adotada será publicada no Diário Oficial da União.
+(LC 24/75, art. 2º, p. 1)
+
+| Momento | Quórum |
+| --- | --- |
+| <mark style="background:#fff88f">Realização da reunião</mark> | presença da **maioria** das UFs |
+| <mark style="background:#fff88f">Concessão de benefício</mark> | **unanimidade** dos representantes presentes |
+| <mark style="background:#fff88f">Revogação total ou parcial</mark> | **4/5** dos representantes presentes |
+| Publicação da resolução | até **10 dias** da data final da reunião |
+
+> [!tip]- Lupa: quórum de reunião × quórum de decisão
+> A regra protege quem não estava na mesa: reunir é fácil (maioria basta), mas *conceder* benefício exige que todos os presentes concordem — e *tirar* um benefício já dado é mais fácil que dar (4/5 basta, não precisa de unanimidade).
+> Passo a passo: (1) confere se há maioria das UFs presentes → reunião válida; (2) se o convênio *concede* algo, todos os presentes votam a favor; (3) se o convênio *revoga*, bastam 4/5 dos presentes.
+> O erro clássico: trocar "presentes" por "todas as UFs do país" — esse quórum é sobre quem está na sala, não sobre o total nacional (isso só entra na ratificação do art. 4º).
+
+**Art. 3º**
+
+> Os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação.
+(LC 24/75, art. 3º, p. 1)
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q48 (gab. E · preliminar)
+> **Trecho usado:** "Os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação."
+> **Como cobrou:** literalidade — a certa é "(E) os convênios celebrados podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação"; as erradas trocam a ratificação (A), "unilateralmente" (B), a vinculação (C) e a sanção (D)
+> **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q48]]
+
+**Art. 4º, §1º-2º — ratificação pelos Estados**
+
+> Dentro do prazo de 15 (quinze) dias contados da publicação dos convênios no Diário Oficial da União, e independentemente de qualquer outra comunicação, o Poder Executivo de cada Unidade da Federação publicará decreto ratificando ou não os convênios celebrados, considerando-se ratificação tácita dos convênios a falta de manifestação no prazo assinalado neste artigo.
+> § 1º - O disposto neste artigo aplica-se também às Unidades da Federação cujos representantes não tenham comparecido à reunião em que hajam sido celebrados os convênios.
+> § 2º - Considerar-se-á rejeitado o convênio que não for expressa ou tacitamente ratificado pelo Poder Executivo de todas as Unidades da Federação ou, nos casos de revogação a que se refere o art. 2º, § 2º, desta Lei, pelo Poder Executivo de, no mínimo, quatro quintos das Unidades da Federação.
+(LC 24/75, art. 4º, p. 1-2)
+
+⚠️ O prazo de 15 dias corre **da publicação do convênio**, não da reunião; o silêncio nesse prazo vale como ratificação tácita, mas a rejeição pode ser **expressa**, inclusive por UF ausente da reunião.
+
+> [!tip]- Lupa: ratificação — quem decide e quando
+> A regra garante que nenhum Estado fique obrigado por um convênio que nem discutiu: mesmo ausente da reunião, cada UF tem 15 dias pra dizer não.
+> Passo a passo com o exemplo que já caiu: convênio celebrado em Boa Vista; Goiás não estava na reunião; ainda assim, Goiás publicou decreto rejeitando o convênio no 10º dia após a publicação — dentro do prazo de 15 dias — e essa rejeição vale (ver ponte).
+> O erro clássico: achar que só quem participou da reunião pode rejeitar, ou que o silêncio de UF ausente conta como recusa automática — na verdade o silêncio de qualquer UF (presente ou não) é ratificação **tácita**, não rejeição.
+
+**Art. 5º-7º — publicação, vigência e efeitos**
+
+> Art. 5º - Até 10 (dez) dias depois de findo o prazo de ratificação dos convênios, promover-se-á, segundo o disposto em Regimento, a publicação relativa à ratificação ou à rejeição no Diário Oficial da União.
+> Art. 6º - Os convênios entrarão em vigor no trigésimo dia após a publicação a que se refere o art. 5º, salvo disposição em contrário.
+> Art. 7º - Os convênios ratificados obrigam todas as Unidades da Federação, inclusive as que, regularmente convocadas, não se tenham feito representar na reunião.
+(LC 24/75, arts. 5º-7º, p. 2)
+
+Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) → **15 dias** (ratificação de cada UF, art. 4º) → **10 dias** (publicação do resultado, art. 5º) → **30º dia** após essa publicação = vigência (art. 6º).
+
+**Art. 10 — distinção com o art. 1º**
+
+> [!tip]- Lupa: art. 1º × art. 10 — convênio pra quê?
+> O art. 1º exige convênio pra **conceder ou revogar** o benefício em si (a isenção, a redução de BC etc.). O art. 10 é outra coisa: mesmo já existindo o benefício, o convênio ainda define as condições gerais pra o Estado conceder, **unilateralmente**, anistia, remissão, transação, moratória, parcelamento de débito fiscal e ampliação do prazo de recolhimento — atos sobre o crédito já existente, não sobre a isenção.
+> O erro clássico: achar que toda concessão unilateral do art. 10 dispensa convênio — dispensa a *unanimidade* do art. 1º, mas as condições gerais dessas medidas ainda vêm de convênio.
+
+**Art. 11**
+
+> O Regimento das reuniões de representantes das Unidades da Federação será aprovado em convênio.
+(LC 24/75, art. 11, p. 3)
+
+**Art. 12, §1º-3º — benefícios anteriores à Lei**
+
+> Art. 12 - São mantidos os benefícios fiscais decorrentes de convênios regionais e nacionais vigentes à data desta Lei, até que revogados ou alterados por outro.
+> § 2º - Quaisquer outros benefícios fiscais concedidos pela legislação estadual considerar-se-ão revogados se não forem convalidados pelo primeiro convênio que se realizar na forma desta Lei, ressalvados os concedidos por prazo certo ou em função de determinadas condições já incorporadas ao patrimônio jurídico do contribuinte. O prazo para a celebração deste convênio será de 90 (noventa) dias a contar da data da publicação desta Lei.
+> § 3º - A convalidação de que trata o parágrafo anterior se fará pela aprovação de 2/3 (dois terços) dos representantes presentes, observando-se, na respectiva ratificação, este quorum e o mesmo processo do disposto no art. 4º.
+(LC 24/75, art. 12, p. 3)
+
+⚠️ Esse §3º usa quórum de convalidação = **2/3 dos presentes** — um terceiro quórum, diferente dos do art. 2º (unanimidade/4-5 dos presentes) e do art. 2º da LC 160/2017 (2/3 das UFs do país + 1/3 por região, ver abaixo).
+
+**Art. 13 — altera o CTN**
+
+> "Art. 178 - A isenção, salvo se concedida por prazo certo e em função de determinadas condições, pode ser revogada ou modificada por lei, a qualquer tempo, observado o disposto no inciso III do art. 104."
+(LC 24/75, art. 13, p. 3, alterando o CTN)
+
+**Art. 14, §1º — suspensão entre cooperativas**
+
+> Art. 14 - Sairão com suspensão do Imposto de Circulação de Mercadorias:
+> I - as mercadorias remetidas pelo estabelecimento do produtor para estabelecimento de Cooperativa de que faça parte, situada no mesmo Estado;
+> II - as mercadorias remetidas pelo estabelecimento de Cooperativa de Produtores, para estabelecimento, no mesmo Estado, da própria Cooperativa, de Cooperativa Central ou de Federação de Cooperativas de que a Cooperativa remetente faça parte.
+> § 1º - O imposto devido pelas saídas mencionadas nos incisos I e II será recolhido pelo destinatário quando da saída subsequente, esteja esta sujeita ou não ao pagamento do tributo.
+(LC 24/75, art. 14, p. 3)
+
+⚠️ A suspensão só vale para remessas **dentro do mesmo Estado**; quem recolhe o imposto é o **destinatário**, na saída subsequente.
+
+**Art. 15 — Zona Franca de Manaus**
+
+> O disposto nesta Lei não se aplica às indústrias instaladas ou que vierem a instalar-se na Zona Franca de Manaus, sendo vedado às demais Unidades da Federação determinar a exclusão de incentivo fiscal, prêmio ou estímulo concedido pelo Estado do Amazonas.
+(LC 24/75, art. 15, p. 3)
+
+**STF (ADI 4832, Info 1120):** são inconstitucionais os incentivos de ICMS sem amparo em convênio interestadual que se estendam a todo o Estado do Amazonas ("crédito estímulo") ou que se dirijam só a empresas comerciais ("corredor de importação") — a exceção do art. 15 só alcança **indústrias** instaladas na Zona Franca, não empresas de natureza estritamente comercial. (p. 4)
+
+> [!tip]- Lupa: indústria × comércio na Zona Franca
+> A exceção do art. 15 protege a industrialização na Zona Franca de Manaus, não qualquer atividade econômica lá instalada.
+> Passo a passo: (1) o benefício precisa ser de ICMS; (2) o beneficiário precisa ser **indústria** instalada na ZFM; (3) se for empresa comercial (mesmo dentro da ZFM), o benefício exige convênio do CONFAZ como qualquer outro.
+> O erro clássico: a banca generaliza "toda empresa da Zona Franca está livre da LC 24/75" — só a indústria está.
+
+**STF (ADI 2056) — diferimento não é isenção nem imunidade**
+
+> O diferimento, pelo qual se transfere o momento do recolhimento do tributo cujo fato gerador já ocorreu, não pode ser confundido com a isenção ou com a imunidade e, dessa forma, pode ser disciplinado por lei estadual sem a prévia celebração de convênio.
+(Resumo comentado da LC 24/75, p. 1, citando ADI 2056)
+
+**LC 214/2025 (institui IBS/CBS), art. 543:** revoga os arts. 1º a 12, 14 e 15 da LC 24/75 a partir de 1º de janeiro de 2033 — mesma data da extinção do ICMS e do ISS. (p. 4)
+
+**Art. 16**
+
+> Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+(LC 24/75, art. 16, p. 4)
+
+> [!info]- Ponte
+> - caderno de erros da Bahia (arquivado): Goiás ausente da reunião rejeitou o convênio dentro do prazo do art. 4º — mesmo não presente, pode rejeitar (FGV).
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: art. 178 do CTN, alterado pelo art. 13 desta Lei, já lastreado lá.
+> - Diferimento e suspensão (heading do esqueleto de ICMS, ainda sem lastro): a definição de diferimento da ADI 2056 serve de base pra esse heading.
+> - Transição do ICMS para o IBS (callout "EC 132/2023" já na nota): mesma data de 2033 da revogação pela LC 214/2025.
+
+## Lei Complementar nº 160/17 
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-22
+
+**Art. 1º, I-II**
+
+> Mediante convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, os Estados e o Distrito Federal poderão deliberar sobre:
+> I - a remissão dos créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em desacordo com o disposto na alínea "g" do inciso XII do § 2º do art. 155 da Constituição Federal por legislação estadual publicada até a data de início de produção de efeitos desta Lei Complementar;
+> II - a reinstituição das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais referidos no inciso I deste artigo que ainda se encontrem em vigor.
+(LC 160/2017, art. 1º, p. 4)
+
+<mark style="background:#fff88f">Essa lei resolve a "guerra fiscal" retroativamente</mark>: convalida, por convênio, os benefícios de ICMS que os Estados deram sem autorização do CONFAZ (violando o art. 155 §2º XII "g" da CF) — remitindo o crédito tributário decorrente e permitindo reinstituir o benefício ainda vigente.
+
+**STF, Tema 817:** é constitucional lei estadual/distrital que, com amparo em convênio do CONFAZ, conceda remissão de créditos de ICMS de benefícios fiscais antes julgados inconstitucionais. (p. 4)
+
+**Art. 2º, I-II — quórum do convênio de remissão**
+
+> O convênio a que se refere o art. 1º desta Lei Complementar poderá ser aprovado e ratificado com o voto favorável de, no mínimo:
+> I - 2/3 (dois terços) das unidades federadas; e
+> II - 1/3 (um terço) das unidades federadas integrantes de cada uma das 5 (cinco) regiões do País.
+(LC 160/2017, art. 2º, p. 4)
+
+⚠️ 2/3 das UFs = **18 Estados/DF**. Esse quórum é sobre o **total nacional**, não sobre os presentes numa reunião — diferente dos quóruns da LC 24/75 (art. 2º: maioria dos presentes pra reunir, unanimidade dos presentes pra conceder, 4/5 dos presentes pra revogar; art. 12 §3º: 2/3 dos presentes pra convalidar).
+
+> [!tip]- Lupa: qual quórum é qual
+> A LC 24/75 mede quórum pelos **presentes na reunião**; a LC 160/2017 mede quórum pelo **total de UFs do país** (18 de 27) mais uma distribuição regional (pelo menos 1/3 de cada uma das 5 regiões, pra nenhuma região ficar de fora da decisão).
+> Passo a passo pra não confundir numa questão: (1) a lei citada é a 24/75 ou a 160/2017? (2) se 24/75, é sobre presentes na reunião; (3) se 160/2017, é sobre o total de 27 UFs + distribuição regional.
+> O erro clássico: aplicar "unanimidade dos presentes" (regra geral da LC 24/75) ao convênio de remissão da LC 160/2017, que na verdade pede 2/3 do total nacional.
+
+**Art. 3º, I-II + §1º — condicionantes**
+
+> O convênio de que trata o art. 1º desta Lei Complementar atenderá, no mínimo, às seguintes condicionantes, a serem observadas pelas unidades federadas:
+> I - publicar, em seus respectivos diários oficiais, relação com a identificação de todos os atos normativos relativos às isenções, aos incentivos e aos benefícios fiscais ou financeiro-fiscais abrangidos pelo art. 1º desta Lei Complementar;
+> II - efetuar o registro e o depósito, na Secretaria Executiva do Conselho Nacional de Política Fazendária (Confaz), da documentação comprobatória correspondente aos atos concessivos das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais mencionados no inciso I deste artigo, que serão publicados no Portal Nacional da Transparência Tributária, que será instituído pelo Confaz e disponibilizado em seu sítio eletrônico.
+> § 1º - O disposto no art. 1º desta Lei Complementar não se aplica aos atos relativos às isenções, aos incentivos e aos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS cujas exigências de publicação, registro e depósito, nos termos deste artigo, não tenham sido atendidas, devendo ser revogados os respectivos atos concessivos.
+(LC 160/2017, art. 3º, p. 4-5)
+
+**Art. 3º §2º, I-V — prazos máximos de fruição**
+
+> § 2º [...] a unidade federada [...] é autorizada a concedê-los e a prorrogá-los, nos termos do ato vigente na data de publicação do respectivo convênio, não podendo seu prazo de fruição ultrapassar:
+> I – 31 de dezembro do décimo quinto ano posterior à produção de efeitos do respectivo convênio, quanto àqueles destinados ao fomento das atividades agropecuária e industrial, inclusive agroindustrial, e ao investimento em infraestrutura rodoviária, aquaviária, ferroviária, portuária, aeroportuária e de transporte urbano, bem como quanto àqueles destinados a templos de qualquer culto e a entidades beneficentes de assistência social;
+> II - [...] às atividades portuária e aeroportuária vinculadas ao comércio internacional, incluída a operação subsequente à da importação, praticada pelo contribuinte importador;
+> III - [...] às atividades comerciais, desde que o beneficiário seja o real remetente da mercadoria;
+> IV - [...] às operações e às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura;
+> V - 31 de dezembro do primeiro ano posterior à produção de efeitos do respectivo convênio, quanto aos demais.
+(LC 160/2017, art. 3º §2º, p. 5)
+
+| Destinação do benefício | Prazo máximo |
+| --- | --- |
+| Fomento agropecuário/industrial/agroindustrial, infraestrutura (rodo/aqua/ferro/porto/aeroporto/transporte urbano), templos e entidades beneficentes | <mark style="background:#fff88f">15 anos</mark> |
+| Porto/aeroporto vinculados ao comércio internacional | <mark style="background:#fff88f">15 anos</mark> |
+| Atividade comercial (beneficiário = remetente real da mercadoria) | <mark style="background:#fff88f">15 anos</mark> |
+| Interestaduais com produtos agropecuários/extrativos in natura | <mark style="background:#fff88f">15 anos</mark> |
+| Demais casos | <mark style="background:#fff88f">1 ano</mark> |
+
+**Art. 3º §2º-A — redução escalonada**
+
+> A partir de 1º de janeiro do décimo segundo ano posterior à produção de efeitos do respectivo convênio, a concessão e a prorrogação de que trata o § 2º deste artigo deverão observar a redução em 20% (vinte por cento) ao ano com relação ao direito de fruição das isenções, dos incentivos e dos benefícios fiscais ou financeiros-fiscais vinculados ao ICMS destinados à manutenção ou ao incremento das atividades comerciais, às prestações interestaduais com produtos agropecuários e extrativos vegetais in natura e à manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas ao comércio internacional.
+(LC 160/2017, art. 3º §2º-A, p. 5)
+
+> [!warning]- Na prática, superado pela Reforma Tributária
+> O PDF (p. 5-6) observa que, embora o §2º-A siga vigente, não é mais aplicável, por força do art. 128 §2º da EC 132/2023: os benefícios do art. 3º da LC 160/2017 são reduzidos pela regra do art. 128 (proporção 9/10, 8/10, 7/10, 6/10 entre 2029 e 2032), "não se aplicando a redução prevista no §2º-A". Ver ponte.
+
+**Art. 3º §3º-8º — vigência, modificação e extensão dos benefícios**
+
+> § 3º - Os atos concessivos cujas exigências de publicação, de registro e de depósito, nos termos deste artigo, foram atendidas permanecerão vigentes e produzindo efeitos como normas regulamentadoras [...].
+> § 4º - A unidade federada concedente poderá revogar ou modificar o ato concessivo ou reduzir o seu alcance ou o montante das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais antes do termo final de fruição.
+> § 5º - O disposto no § 4º deste artigo não poderá resultar em isenções, incentivos ou benefícios fiscais ou financeiro-fiscais em valor superior ao que o contribuinte podia usufruir antes da modificação do ato concessivo.
+> § 6º - As unidades federadas deverão prestar informações sobre as isenções, os incentivos e os benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e mantê-las atualizadas no Portal Nacional da Transparência Tributária [...].
+> § 7º - As unidades federadas poderão estender a concessão das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais referidos no § 2º deste artigo a outros contribuintes estabelecidos em seu território, sob as mesmas condições e nos prazos-limites de fruição.
+> § 8º - As unidades federadas poderão aderir às isenções, aos incentivos e aos benefícios fiscais ou financeiro-fiscais concedidos ou prorrogados por outra unidade federada da mesma região [...], enquanto vigentes.
+(LC 160/2017, art. 3º §3º-8º, p. 6)
+
+⚠️ A UF pode **reduzir** o benefício, mas nunca pode deixar o contribuinte **pior** do que estava antes da mudança (§5º).
+
+**Art. 4º — afasta a LRF**
+
+> São afastadas as restrições decorrentes da aplicação do art. 14 da Lei Complementar nº 101, de 4 de maio de 2000, que possam comprometer a implementação das disposições desta Lei Complementar.
+(LC 160/2017, art. 4º, p. 6)
+
+**Art. 5º — remissão afasta sanções da LC 24/75, mas veda restituição**
+
+> A remissão ou a não constituição de créditos concedidas por lei da unidade federada de origem da mercadoria, do bem ou do serviço afastam as sanções previstas no art. 8º da Lei Complementar nº 24, de 7 de janeiro de 1975, retroativamente à data original de concessão da isenção, do incentivo ou do benefício fiscal ou financeiro-fiscal, vedadas a restituição e a compensação de tributo e a apropriação de crédito extemporâneo por sujeito passivo.
+(LC 160/2017, art. 5º, p. 7)
+
+**Art. 6º, §1º-3º — sanção por manter benefício irregular**
+
+> Ressalvado o disposto nesta Lei Complementar, a concessão ou a manutenção de isenções, incentivos e benefícios fiscais ou financeiro-fiscais em desacordo com a Lei Complementar nº 24, de 7 de janeiro de 1975, implica a sujeição da unidade federada responsável aos impedimentos previstos nos incisos I, II e III do § 3º do art. 23 da Lei Complementar nº 101, de 4 de maio de 2000, pelo prazo em que perdurar a concessão ou a manutenção das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais.
+> § 1º - A aplicação do disposto no caput deste artigo é condicionada ao acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada por Governador de Estado ou do Distrito Federal.
+> § 2º - Admitida a representação e ouvida, no prazo de 30 (trinta) dias, a unidade federada interessada, o Ministro de Estado da Fazenda, em até 90 (noventa) dias: I - determinará o arquivamento da representação, caso não seja constatada a infração; II - editará portaria declarando a existência da infração, a qual produzirá efeitos a partir de sua publicação.
+> § 3º - Compete ao Tribunal de Contas da União verificar a aplicação, pela União, da sanção prevista no caput deste artigo.
+(LC 160/2017, art. 6º, p. 7)
+
+⚠️ A sanção (sem transferência voluntária, garantia ou operação de crédito) só se aplica depois de um processo — não é automática.
+
+> [!tip]- Lupa: o rito do art. 6º, passo a passo
+> A regra dá à UF chance de se defender antes de ser punida por manter benefício irregular.
+> Passo a passo: (1) Governador de outro Estado representa ao Ministro da Fazenda; (2) Ministro ouve a UF representada, que tem 30 dias pra se manifestar; (3) em até 90 dias da representação admitida, o Ministro decide — arquiva (se não há infração) ou declara a infração por portaria; (4) só depois da portaria valem os impedimentos do art. 23 §3º da LRF.
+> O erro clássico (já caiu, ver ponte): confundir quem fiscaliza a sanção — é o **TCU** que verifica a aplicação **pela União**, não pela UF infratora.
+
+**Art. 7º**
+
+> Para fins de aprovação e de ratificação do convênio previsto no art. 1º desta Lei Complementar, aplicam-se os demais preceitos contidos na Lei Complementar nº 24, de 7 de janeiro de 1975, que não sejam contrários aos dispositivos desta Lei Complementar.
+(LC 160/2017, art. 7º, p. 7)
+
+**Art. 8º**
+
+> O convênio de que trata o art. 1º desta Lei Complementar deverá ser aprovado pelo Confaz no prazo de 180 (cento e oitenta) dias, a contar da data de publicação desta Lei Complementar, sob pena de perderem eficácia as disposições dos arts. 1º a 6º desta Lei Complementar.
+(LC 160/2017, art. 8º, p. 7)
+
+**Art. 9º-10 — altera a Lei nº 12.973/2014**
+
+> Art. 30 [...] § 4º Os incentivos e os benefícios fiscais ou financeiro-fiscais relativos ao imposto previsto no inciso II do caput do art. 155 da Constituição Federal, concedidos pelos Estados e pelo Distrito Federal, são considerados subvenções para investimento, vedada a exigência de outros requisitos ou condições não previstos neste artigo.
+> § 5º O disposto no § 4º deste artigo aplica-se inclusive aos processos administrativos e judiciais ainda não definitivamente julgados.
+(LC 160/2017, arts. 9º-10, p. 7-8)
+
+<mark style="background:#fff88f">Isso evita bitributação federal</mark>: o benefício estadual de ICMS não entra na base do IRPJ/CSLL como se fosse lucro, desde que reconhecido como subvenção para investimento — vale até para processo já em curso, não só para fatos novos.
+
+**Art. 11**
+
+> Esta Lei Complementar entra em vigor na data de sua publicação.
+(LC 160/2017, art. 11, p. 8)
+
+> [!info]- Ponte
+> - Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal (heading do esqueleto de ICMS, acima): a jurisprudência do RE 851.421 (Tema 817), já registrada lá, é exatamente o STF validando o art. 1º desta Lei.
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: arts. 14 e 23 §3º da LRF, referidos nos arts. 4º e 6º desta Lei, já estão lastreados lá (inclusive a lupa de como cumprir o art. 14).
+> - caderno de erros da Bahia (arquivado): o TCU verificando a sanção pela União (art. 6º §3º) já caiu em questão.
+> - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]: art. 128 da EC 132/2023 neutraliza o §2º-A do art. 3º desta Lei.
+> - `## - Lei Complementar nº 24/75` (acima, nesta mesma nota): quórum do art. 2º desta Lei (2/3 nacional + 1/3 por região) × quórum do art. 2º da LC 24/75 (maioria/unanimidade/4-5 dos presentes) — não confundir.
+
+
+## - Lei Complementar nº 194/22)
+- [ ] status [dom:: 2] [peso:: 3]
+        
+
+
+## ICMS: institutos (lupas e jurisprudência da LC 87)
+
+*Cada instituto traz jurisprudência, texto literal da LC 87/96, lupa e ponte. Subiram da nota da Bahia sem alteração de conteúdo.*
+
+### Incidência do ICMS — hipóteses
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Definição de mercadoria** (§2º, Lei estadual de ICMS): considera-se mercadoria, para efeitos de aplicação da legislação do ICMS, qualquer bem móvel, novo ou usado, suscetível de circulação econômica, inclusive semoventes, energia elétrica, mesmo quando importado do exterior para uso ou consumo do importador ou para incorporação ao ativo permanente do estabelecimento.
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Importação por pessoa física:** Súmula STJ 155 — incide ICMS na importação de <mark>aeronave</mark> por pessoa física para uso próprio; Súmula STJ 198 — o mesmo para <mark>veículo</mark> destinado a uso próprio. ⚠️ A Súmula STF 660 (não incide ICMS na importação por pessoa física ou jurídica que não seja contribuinte) consta no mesmo resumo: conferir a vigência antes de estudar como regra. — *Resumo Jurisp. Trib., p. 28–30*
+- **Súmula STJ 350:** o ICMS não incide sobre o serviço de **habilitação de telefone celular**. **Súmula STJ 391:** incide sobre a tarifa de energia elétrica correspondente à **demanda de potência efetivamente utilizada**. **Súmula STF 662:** é legítima a incidência na comercialização de exemplares de obras cinematográficas gravados em videocassete. — *Resumo Jurisp. Trib., p. 29–30*
+- O ICMS incide sobre a tarifa de **assinatura básica mensal** da telefonia, independentemente da franquia de minutos (STF, Plenário, RE 912.888/SP, 13/10/2016, Info 843). — *Resumo Jurisp. Trib., p. 34*
+- **Software:** licenciamento ou cessão do direito de uso, padronizado ou por encomenda, é tributável pelo <mark>ISS, e não pelo ICMS</mark> (STF, Plenário, ADI 5.576/SP, 2/8/2021, Info 1024). — *Resumo Jurisp. Trib., p. 33*
+
+**Art. 2º, I-III + §1º-2º — hipóteses de incidência**
+
+> Art. 2° O imposto incide sobre: I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares; II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores; III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza.
+> § 1º O imposto incide também: I - sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; II - sobre o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; III - sobre a entrada, no território do Estado destinatário, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, e de energia elétrica, quando não destinados à comercialização ou à industrialização, decorrentes de operações interestaduais.
+> § 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
+(LC 87/96, art. 2º, p. 1-2)
+
+**Súmula STF 574:** sem lei estadual que a estabeleça, é ilegítima a cobrança do ICMS sobre o fornecimento de alimentação e bebidas em restaurantes ou estabelecimentos similares — precisa de autorização expressa. **Súmula STJ 163:** esse fornecimento com simultânea prestação de serviço é fato gerador do ICMS, incidindo sobre o valor total da operação. (p. 1)
+
+⚠️ **Transporte aéreo:** o STF excluiu toda a navegação aérea do campo de incidência do art. 2º II — só incide ICMS no transporte aéreo de **carga e mala postal**, com alíquota de 4% fixada pelo Senado (CF art. 155 II). (p. 1)
+
+> [!tip]- Lupa: aéreo de pessoas × aéreo de carga
+> A regra tira o transporte aéreo de passageiros do campo do ICMS por interpretação do STF sobre o inciso II do art. 2º.
+> Passo a passo: (1) é transporte aéreo? (2) é de pessoas → não incide ICMS; (3) é de carga ou mala postal → incide, alíquota de 4%.
+> O erro clássico: a banca generaliza "não incide ICMS sobre transporte aéreo" sem separar pessoas de carga — carga sempre incide.
+
+**Comunicação onerosa (art. 2º III):** o STJ considera a transmissão de sinal por TV a cabo, quando onerosa, serviço de comunicação sujeito a tributação estadual — mas só na **atividade-fim**; serviços preparatórios/acessórios (adesão, habilitação, instalação de equipamento — atividade-meio) não incidem. Sobre publicidade e propaganda incide ISS, não ICMS. (p. 1)
+
+> [!info]- Ponte
+> - `## ICMS - Lei 7.014/96` (acima, nesta mesma nota): a Súmula 334 (provedores de acesso à internet) já está registrada lá — não repetir aqui.
+
+### Não incidência, isenções e imunidades
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STJ 649:** não incide ICMS sobre o serviço de **transporte interestadual de mercadorias destinadas ao exterior**. — *Resumo Jurisp. Trib., p. 30*
+
+**Art. 3º, I, II, IV, V, IX — rol de não incidência**
+
+> Art. 3º O imposto não incide sobre: I - operações com livros, jornais, periódicos e o papel destinado a sua impressão; II - operações e prestações que destinem ao exterior mercadorias, inclusive produtos primários e produtos industrializados semielaborados, ou serviços; IV - operações com ouro, quando definido em lei como ativo financeiro ou instrumento cambial; V - operações relativas a mercadorias que tenham sido ou que se destinem a ser utilizadas na prestação, pelo próprio autor da saída, de serviço de qualquer natureza definido em lei complementar como sujeito ao imposto sobre serviços, de competência dos Municípios, ressalvadas as hipóteses previstas na mesma lei complementar; IX - operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras.
+> Parágrafo único. Equipara-se às operações de que trata o inciso II a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a: I - empresa comercial exportadora, inclusive tradings ou outro estabelecimento da mesma empresa; II - armazém alfandegado ou entreposto aduaneiro.
+(LC 87/96, art. 3º, p. 2-3)
+
+⚠️ Ouro: **mercadoria → incide ICMS**; **ativo financeiro ou instrumento cambial → não incide**. (p. 2)
+
+**Art. 3º, VI — transferência de propriedade de estabelecimento**
+
+> VI - operações de qualquer natureza de que decorra a transferência de propriedade de estabelecimento industrial, comercial ou de outra espécie;
+(LC 87/96, art. 3º VI, p. 2)
+
+Mesmo havendo circulação física e jurídica da mercadoria de um estabelecimento a outro só por causa da transferência de propriedade do próprio estabelecimento, o legislador optou por não tributar essa situação. (p. 2)
+
+**Art. 3º, VII — alienação fiduciária em garantia**
+
+> VII - operações decorrentes de alienação fiduciária em garantia, inclusive a operação efetuada pelo credor em decorrência do inadimplemento do devedor;
+(LC 87/96, art. 3º VII, p. 2)
+
+Nenhuma das operações desse negócio é tributada — nem o pagamento da dívida (que encerra o contrato), nem o inadimplemento (que transfere o bem ao credor fiduciário). (p. 2)
+
+**Art. 3º, VIII — arrendamento mercantil (leasing)**
+
+> VIII - operações de arrendamento mercantil, não compreendida a venda do bem arrendado ao arrendatário;
+(LC 87/96, art. 3º VIII, p. 2)
+
+Só incide ICMS se houver a **venda do bem** ao arrendatário; enquanto isso não ocorre, não há transferência de propriedade jurídica.
+
+> [!tip]- Lupa: leasing internacional × leasing nacional
+> A regra não tributa quem só usa um bem sem comprá-lo — o dono continua sendo a instituição financeira.
+> Passo a passo (STF): (1) leasing internacional só tributa **operações internas** — se a arrendatária brasileira nunca exerce a opção de compra, pode devolver o bem ao arrendante estrangeiro, e não incide ICMS; (2) exceção: leasing de **aeronaves e peças/equipamentos p/ manutenção** — aí incide o ICMS na importação (CF art. 155 X "a"), porque a lei trata esse bem como de intuito comercial.
+> O erro clássico: achar que todo leasing internacional é livre de ICMS — a exceção das aeronaves inverte a regra geral. (p. 3)
+
+### Fato gerador — momento da ocorrência
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STJ 166:** não constitui fato gerador o simples <mark>deslocamento de mercadoria entre estabelecimentos do mesmo contribuinte</mark>. **Súmula STF 661:** na entrada de mercadoria importada, é legítima a cobrança por ocasião do <mark>desembaraço aduaneiro</mark>. — *Resumo Jurisp. Trib., p. 28 e 30*
+
+**Art. 12, I-XVI — rol do momento do fato gerador**
+
+> Art. 12. Considera-se ocorrido o fato gerador do imposto no momento: I - da saída de mercadoria de estabelecimento de contribuinte; II - do fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento; III - da transmissão a terceiro de mercadoria depositada em armazém geral ou em depósito fechado, no Estado do transmitente; IV - da transmissão de propriedade de mercadoria, ou de título que a represente, quando a mercadoria não tiver transitado pelo estabelecimento transmitente; V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza; VI - do ato final do transporte iniciado no exterior; VII - das prestações onerosas de serviços de comunicação, feita por qualquer meio; VIII - do fornecimento de mercadoria com prestação de serviços: a) não compreendidos na competência tributária dos Municípios; b) compreendidos na competência tributária dos Municípios e com indicação expressa de incidência do imposto estadual; IX – do desembaraço aduaneiro de mercadorias ou bens importados do exterior; X - do recebimento, pelo destinatário, de serviço prestado no exterior; XI – da aquisição em licitação pública de mercadorias ou bens importados do exterior e apreendidos ou abandonados; XII – da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização; XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subsequente; XIV - do início da prestação de serviço de transporte interestadual, nas prestações não vinculadas a operação ou prestação subsequente, cujo tomador não seja contribuinte do imposto domiciliado ou estabelecido no Estado de destino; XV - da entrada no território do Estado de bem ou mercadoria oriundos de outro Estado adquiridos por contribuinte do imposto e destinados ao seu uso ou consumo ou à integração ao seu ativo imobilizado (DIFAL); XVI - da saída, de estabelecimento de contribuinte, de bem ou mercadoria destinados a consumidor final não contribuinte do imposto domiciliado ou estabelecido em outro Estado.
+(LC 87/96, art. 12, p. 8-9)
+
+**Art. 12, §4º-5º — transferência entre estabelecimentos do mesmo titular**
+
+> § 4º Não se considera ocorrido o fato gerador do imposto na saída de mercadoria de estabelecimento para outro de mesma titularidade, mantendo-se o crédito relativo às operações e prestações anteriores em favor do contribuinte, inclusive nas hipóteses de transferências interestaduais em que os créditos serão assegurados: I - pela unidade federada de destino, por meio de transferência de crédito, limitados aos percentuais estabelecidos nos termos do inciso IV do § 2º do art. 155 da CF, aplicados sobre o valor atribuído à operação de transferência; II - pela unidade federada de origem, em caso de diferença positiva entre os créditos pertinentes às operações e prestações anteriores e o transferido na forma do inciso I.
+> § 5º Alternativamente ao disposto no § 4º, por opção do contribuinte, a transferência de mercadoria para estabelecimento pertencente ao mesmo titular poderá ser equiparada a operação sujeita à ocorrência do fato gerador, hipótese em que serão observadas: I - nas operações internas, as alíquotas estabelecidas na legislação; II - nas operações interestaduais, as alíquotas fixadas nos termos do inciso IV do § 2º do art. 155 da CF.
+(LC 87/96, art. 12 §4º-5º, p. 9, redação de 2023)
+
+⚠️ Desde 2023 (resposta legislativa à ADC 49), a transferência entre estabelecimentos do mesmo titular **NÃO é mais fato gerador** — mantém o crédito, repartido entre origem e destino. Só volta a ser FG se o contribuinte **optar** por equiparar.
+
+> [!tip]- Lupa: ADC 49 na prática
+> Antes da mudança, o Fisco tributava a simples remessa entre filiais do mesmo dono. O STF (ADC 49) declarou isso inconstitucional — não há duas titularidades, logo não há "circulação jurídica" de mercadoria.
+> Passo a passo: (1) a mercadoria sai de um estabelecimento pra outro do mesmo titular? (2) regra: não é FG, mas o crédito da entrada anterior é mantido e repartido entre a UF de origem e a de destino; (3) exceção: o contribuinte pode **optar** por continuar tratando como FG normal, aplicando a alíquota interna (operação interna) ou a do art. 155 §2º IV da CF (interestadual).
+> O erro clássico: achar que a transferência entre estabelecimentos nunca gera nenhum efeito tributário — o crédito é reparticionado, e o contribuinte ainda pode optar pelo regime antigo.
+
+> [!info]- Ponte
+> - Local da operação e da prestação (acima): o art. 11 §3º II (autonomia de cada estabelecimento do mesmo titular) e a ADC 49 são a base desta regra.
+
+### Local da operação e da prestação
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 11, I (a-i) — local da operação para mercadorias**
+
+> Art. 11. O local da operação [...] é: I - tratando-se de mercadoria ou bem: a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador; b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea; c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado; d) importado do exterior, o do estabelecimento onde ocorrer a entrada física; e) importado do exterior, o do domicílio do adquirente, quando não estabelecido; f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; g) o do Estado onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização; h) o do Estado de onde o ouro tenha sido extraído, quando não considerado como ativo financeiro ou instrumento cambial; i) o de desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos.
+(LC 87/96, art. 11 I, p. 6)
+
+⚠️ Alínea c) é a **circulação fictícia**: mesmo sem a mercadoria transitar pelo estabelecimento vendedor, o local da operação é onde está o vendedor. Alínea d) × e): importação por estabelecimento → local da **entrada física**, independentemente de onde ocorreu o desembaraço (STJ); importação por quem não tem estabelecimento (pessoa física) → domicílio do adquirente.
+
+> [!tip]- Lupa: qual alínea aplica a cada cenário
+> Cada alínea resolve um cenário diferente — a banca gosta de misturar os casos.
+> Passo a passo: (1) mercadoria comum, no estabelecimento → alínea a; (2) mercadoria irregular (sem nota) → alínea b, local onde foi encontrada, não importa origem/destino; (3) venda sem a mercadoria passar pelo vendedor → alínea c; (4) importação por empresa → alínea d (entrada física); (5) importação por pessoa física → alínea e (domicílio); (6) arrematação de bem importado apreendido → alínea f (onde ocorreu a licitação, mesmo que a apreensão tenha sido em outro lugar).
+> O erro clássico: aplicar a regra de importação (d/e) pra toda entrada de mercadoria de fora — essas alíneas só valem pra importação do **exterior**, não pra operação interestadual comum.
+
+**Art. 11, II-V — transporte, comunicação, exterior, DIFAL**
+
+> II - tratando-se de prestação de serviço de transporte: a) onde tenha início a prestação; b) onde se encontre o transportador, quando em situação irregular.
+> III - tratando-se de prestação onerosa de serviço de comunicação: a) o da prestação do serviço de radiodifusão sonora e de som e imagem; b) o do estabelecimento da concessionária ou permissionária que forneça ficha, cartão ou assemelhados com que o serviço é pago; c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; d) onde seja cobrado o serviço, nos demais casos.
+> IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
+> V - tratando-se de operações ou prestações interestaduais destinadas a consumidor final, em relação ao DIFAL: a) o do estabelecimento do destinatário, quando este for contribuinte do imposto; b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto.
+(LC 87/96, art. 11 II-V, p. 6-7)
+
+**Art. 11, §3º — definição de estabelecimento + ADC 49**
+
+> § 3º [...] estabelecimento é o local [...] onde pessoas físicas ou jurídicas exerçam suas atividades [...], observado, ainda, o seguinte: I - na impossibilidade de determinação do estabelecimento, considera-se como tal o local em que tenha sido efetuada a operação; II - é autônomo cada estabelecimento do mesmo titular; III - considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado; IV - respondem pelo crédito tributário todos os estabelecimentos do mesmo titular.
+(LC 87/96, art. 11 §3º, p. 7)
+
+**ADC 49 (STF):** é inconstitucional a incidência de ICMS na transferência de mercadorias entre estabelecimentos do mesmo contribuinte, inclusive entre Estados — o deslocamento físico sem mudança de propriedade não gera imposto. (p. 7)
+
+**Art. 11, §7º-8º — DIFAL e transporte de passageiros**
+
+> § 7º [...] quando o destino final da mercadoria [...] ocorrer em Estado diferente daquele em que estiver domiciliado ou estabelecido o adquirente ou o tomador, o imposto correspondente à diferença entre a alíquota interna e a interestadual será devido ao Estado no qual efetivamente ocorrer a entrada física da mercadoria [...] ou o fim da prestação do serviço.
+> § 8º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto: I - o passageiro será considerado o consumidor final do serviço [...], não se aplicando o disposto no inciso V do caput e no § 7º; e II - o destinatário do serviço considerar-se-á localizado no Estado da ocorrência do fato gerador, e a prestação ficará sujeita à tributação pela sua alíquota interna.
+(LC 87/96, art. 11 §7º-8º, p. 8)
+
+⚠️ Transporte de passageiros interestadual, tomador não contribuinte: **não** se aplica o diferencial de alíquota — aplica-se a alíquota **interna** do Estado onde teve início a prestação.
+
+> [!info]- Ponte
+> - [[ERRO LTE]]: a distinção entre importação **por conta e ordem** (imposto ao Estado de quem contratou a importadora) e **por encomenda** (imposto ao Estado do importador) já caiu em prova — não vem da LC 87/96, mas é jurisprudência/Receita sobre o mesmo tema (local da operação na importação).
+> - Fato gerador — momento da ocorrência (acima): art. 12 §4º-5º é a resposta legislativa à ADC 49 citada aqui.
+
+### Contribuinte
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 4º, caput e §1º — contribuinte**
+
+> Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+> § 1º É também contribuinte a pessoa física ou jurídica que, mesmo sem habitualidade ou intuito comercial: I – importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade; II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; III – adquira em licitação mercadorias ou bens apreendidos ou abandonados; IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização.
+(LC 87/96, art. 4º, p. 3-4)
+
+**Art. 4º, §2º — contribuinte do DIFAL**
+
+> § 2º É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro Estado, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto; II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
+(LC 87/96, art. 4º §2º, p. 4)
+
+| Destinatário | Contribuinte do DIFAL |
+| --- | --- |
+| Contribuinte do ICMS | o próprio **destinatário** |
+| Não contribuinte | o **remetente** |
+
+> [!info]- Ponte
+> - Alíquotas interestaduais e DIFAL (abaixo): mesma mecânica destinatário × remetente aparece no art. 11 V e no art. 13 §3º/§6º-7º.
+
+### Responsável, solidariedade e sucessão
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- O **adquirente de boa-fé** não responde pelo tributo não recolhido pela vendedora que fez a operação mediante indevida emissão de nota fiscal (STJ, 1ª T., AREsp 1.198.146/SP, 04/12/2018, Info 640). — *Resumo Jurisp. Trib., p. 33*
+
+**Art. 5º**
+
+> Art. 5º Lei poderá atribuir a terceiros a responsabilidade pelo pagamento do imposto e acréscimos devidos pelo contribuinte ou responsável, quando os atos ou omissões daqueles concorrerem para o não recolhimento do tributo.
+(LC 87/96, art. 5º, p. 3-4)
+
+### Substituição tributária — regras gerais e modalidades
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- A ST com atribuição ao **estabelecimento atacadista** do recolhimento nas operações subsequentes pode ser instituída por <mark>lei ordinária estadual</mark>, regulamentada por decreto (STF, Plenário, ADI 5.702/RS, 21/10/2022, Info 1073). A ST **progressiva** reclama previsão em <mark>lei complementar federal</mark> (STF, Plenário, RE 598.677/RS, 26/3/2021, Info 1011). ⚠️ Os dois julgados aparecem juntos no resumo: comparar o que cada um exige. — *Resumo Jurisp. Trib., p. 32–33*
+
+**Art. 6º — atribuição por lei estadual, só operações internas**
+
+> Art. 6º Lei estadual poderá atribuir a contribuinte do imposto ou a depositário a qualquer título a responsabilidade pelo seu pagamento, hipótese em que assumirá a condição de substituto tributário.
+> § 1º A responsabilidade poderá ser atribuída em relação ao imposto incidente sobre uma ou mais operações ou prestações, sejam antecedentes, concomitantes ou subsequentes, inclusive ao valor decorrente da diferença entre alíquotas interna e interestadual nas operações e prestações que destinem bens e serviços a consumidor final localizado em outro Estado, que seja contribuinte do imposto.
+> § 2º A atribuição de responsabilidade dar-se-á em relação a mercadorias, bens ou serviços previstos em lei de cada Estado.
+(LC 87/96, art. 6º, p. 4)
+
+⚠️ A atribuição de ST por lei estadual só vale para operações **internas**.
+
+**Art. 7º — a entrada no estabelecimento do adquirente também é fato gerador**
+
+> Art. 7º Para efeito de exigência do imposto por substituição tributária, inclui-se, também, como fato gerador do imposto, a entrada de mercadoria ou bem no estabelecimento do adquirente ou em outro por ele indicado.
+(LC 87/96, art. 7º, p. 4)
+
+A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente ou p/ trás), a lei pode considerar FG a **entrada** no estabelecimento do adquirente.
+
+**Art. 9º — ST interestadual depende de acordo CONFAZ**
+
+> Art. 9º A adoção do regime de substituição tributária em operações interestaduais dependerá de acordo específico celebrado pelos Estados interessados.
+> § 1º [...] poderá ser atribuída: I - ao contribuinte que realizar operação interestadual com petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, em relação às operações subsequentes; II - às empresas geradoras ou distribuidoras de energia elétrica, nas operações internas e interestaduais, na condição de contribuinte ou de substituto tributário.
+> § 2º Nas operações interestaduais com as mercadorias de que tratam os incisos I e II do parágrafo anterior, que tenham como destinatário consumidor final, o imposto incidente na operação será devido ao Estado onde estiver localizado o adquirente e será pago pelo remetente.
+(LC 87/96, art. 9º, p. 5)
+
+> [!info]- Ponte
+> - Fato gerador — momento da ocorrência (acima): o art. 7º é exceção à regra geral do art. 12 I.
+
+### ST — base presumida, MVA, ressarcimento e restituição
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- É devida a **restituição** da diferença do ICMS pago a mais na ST para frente se a base de cálculo efetiva for <mark>inferior à presumida</mark> (STF, Plenário, RE 593.849/MG, 19/10/2016, Info 844). — *Resumo Jurisp. Trib., p. 33*
+
+**Art. 8º — base de cálculo da ST**
+
+> Art. 8º A base de cálculo, para fins de substituição tributária, será: I - em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído; II - em relação às operações ou prestações subsequentes, obtida pelo somatório das parcelas seguintes: a) o valor da operação ou prestação própria realizada pelo substituto tributário ou pelo substituído intermediário; b) o montante dos valores de seguro, de frete e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço; c) a margem de valor agregado, inclusive lucro, relativa às operações ou prestações subsequentes.
+> § 1º [...] o imposto devido pelas operações ou prestações antecedentes será pago pelo responsável, quando: I – da entrada ou recebimento da mercadoria, do bem ou do serviço; II - da saída subsequente por ele promovida, ainda que isenta ou não tributada; III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
+> § 4º A margem a que se refere a alínea c do inciso II será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem, ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados.
+> § 5º O imposto a ser pago por substituição tributária [...] corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
+> § 6º Em substituição ao disposto no inciso II do caput, a base de cálculo [...] poderá ser o preço a consumidor final usualmente praticado no mercado considerado [...], adotando-se para sua apuração as regras estabelecidas no § 4º.
+(LC 87/96, art. 8º, p. 4-5)
+
+⚠️ Fórmula do §5º: **ICMSst = (alíquota interna × BCst) − (alíquota da operação própria × BCop)**.
+
+> [!tip]- Lupa: BC da ST passo a passo
+> A ideia é cobrar antecipadamente o ICMS que será devido lá na frente, na venda ao consumidor final — por isso a base soma o preço + frete/seguro + uma margem que represente o preço final de mercado.
+> Passo a passo: (1) pega o valor da operação própria do substituto (a); (2) soma frete, seguro e outros encargos repassados (b); (3) aplica a margem de valor agregado (MVA), obtida por pesquisa de mercado com média ponderada (c); (4) sobre essa soma, calcula o ICMS pela alíquota interna do destino; (5) desconta o ICMS da operação própria (alíquota normal sobre a BC normal) — a diferença é o ICMS-ST a recolher.
+> O erro clássico: esquecer de descontar o imposto da operação própria (§5º) e cobrar o ICMS-ST sobre o valor cheio, sem o abatimento.
+
+**Art. 10 — restituição do ICMS-ST**
+
+> Art. 10. É assegurado ao contribuinte substituído o direito à restituição do valor do imposto pago por força da substituição tributária, correspondente ao fato gerador presumido que não se realizar.
+> § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado.
+> § 2º [...] sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
+(LC 87/96, art. 10, p. 5-6)
+
+⚠️ **90 dias** sem decisão → pode se creditar; decisão contrária → **15 dias** para estornar.
+
+> [!info]- Ponte
+> - Jurisprudência já registrada acima (RE 593.849, restituição quando a base efetiva é menor que a presumida): mesma lógica do art. 10 deste artigo.
+
+### Antecipação tributária parcial e total
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- O regime de **antecipação de pagamento** do ICMS <mark>não é benefício fiscal próprio</mark> e não atrai a exigência de regulamentação por lei complementar (STF, Plenário, ADI 2.805/RS, 06/08/2024, Info 1144). — *Resumo Jurisp. Trib., p. 32*
+
+### Diferimento e suspensão
+- [ ] status [dom:: 2] [peso:: 3]
+
+> [!tip]- Lupa: diferimento × operação concomitante × operação subsequente
+> Os três termos aparecem juntos no resumo comentado da LC 87/96 sobre substituição tributária, e a banca gosta de trocar um pelo outro.
+> Passo a passo: **diferimento** = o fato gerador já ocorreu, mas o momento do pagamento é transferido pra frente, ficando o substituto tributário responsável; **operação concomitante** = a operação/prestação e a retenção do imposto acontecem ao mesmo tempo da contratação (ex.: transporte, em que o transportador retém o ICMS assim que contratado); **operação subsequente** = o fato gerador ocorre depois do pagamento do ICMS (é a ST "pra frente" clássica).
+> O erro clássico: chamar diferimento de "isenção" — o STF (ADI 2056, ver ponte) já deixou claro que diferimento não é isenção nem imunidade, é só adiamento do pagamento de um fato gerador que já ocorreu. *Exemplo ilustrativo (sem lastro): a saída de cana-de-açúcar do produtor pra usina, com o ICMS só sendo pago quando a usina vende o açúcar.*
+
+> [!info]- Ponte
+> - `## - Lei Complementar nº 24/75` (acima, nesta mesma nota): STF (ADI 2056) — diferimento não é isenção nem imunidade, dispensa convênio prévio.
+
+### Base de cálculo — composição, inclusões e exclusões
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STJ 237:** nas operações com cartão de crédito, os encargos do financiamento não entram no cálculo do ICMS. **Súmula STJ 395:** o ICMS incide sobre o valor da **venda a prazo** constante da nota fiscal. **Súmula STJ 431:** é ilegal a cobrança com base no valor da mercadoria submetido ao regime de **pauta fiscal**. **Súmula STJ 457:** os **descontos incondicionais** nas operações mercantis não se incluem na base de cálculo. — *Resumo Jurisp. Trib., p. 29–30*
+
+**Art. 13, I-X — composição da base de cálculo**
+
+> Art. 13. A base de cálculo do imposto é: I - na saída de mercadoria [incisos I, III e IV do art. 12], o valor da operação; II - no fornecimento de alimentação/bebidas, o valor da operação, compreendendo mercadoria e serviço; III - na prestação de serviço de transporte interestadual/intermunicipal e de comunicação, o preço do serviço; IV - no fornecimento com prestação de serviço: a) o valor da operação; b) o preço corrente da mercadoria fornecida ou empregada; V - na importação, a soma: a) o valor da mercadoria/bem constante dos documentos de importação; b) imposto de importação; c) imposto sobre produtos industrializados; d) imposto sobre operações de câmbio; e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras; VI - no recebimento de serviço prestado no exterior, o valor da prestação, acrescido dos encargos relacionados à sua utilização; VII - na aquisição em licitação, o valor da operação acrescido dos impostos de importação e sobre produtos industrializados e das despesas cobradas ou debitadas ao adquirente; VIII - na entrada de combustíveis/energia de outro Estado, o valor da operação de que decorrer a entrada; IX - nas hipóteses dos incisos XIII e XV do art. 12 (DIFAL contribuinte): a) o valor da operação ou prestação no Estado de origem, para o cálculo do imposto devido a esse Estado; b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado; X - nas hipóteses dos incisos XIV e XVI do art. 12 (DIFAL não contribuinte), o valor da operação ou o preço do serviço, para o cálculo do imposto devido ao Estado de origem e ao de destino.
+(LC 87/96, art. 13, p. 9-11)
+
+⚠️ No DIFAL, contribuinte (inciso IX) usa **base dupla** (uma BC pra origem, outra pra destino); não contribuinte (inciso X) usa **base simples** (uma BC só).
+
+> [!tip]- Lupa: base dupla × base simples no DIFAL
+> A diferença existe porque, quando o destinatário é contribuinte, cada Estado calcula "por dentro" o seu próprio imposto sobre a própria base; quando não é contribuinte, o cálculo é feito uma vez só.
+> Passo a passo: (1) o destinatário é contribuinte do ICMS? (2) se sim → art. 13 IX, base dupla; (3) se não → art. 13 X, base simples.
+> O erro clássico: aplicar a mesma fórmula de cálculo pros dois casos — são mecânicas diferentes.
+
+**Art. 13, §1º-2º — o que integra e o que não integra a BC**
+
+> § 1º Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e X: I - o montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle; II - o valor correspondente a: a) seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como descontos concedidos sob condição; b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado; III - a partir de 1º de janeiro de 2027, o valor correspondente ao Imposto Seletivo.
+> § 2º Não integra a base de cálculo do imposto o montante do Imposto sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configurar fato gerador de ambos os impostos.
+(LC 87/96, art. 13 §1º-2º, p. 11)
+
+⚠️ **O próprio ICMS entra na sua base de cálculo** ("cálculo por dentro") — o destaque na nota fiscal é só controle, não subtrai o imposto.
+
+> [!tip]- Lupa: imposto por dentro
+> Diferente do IPI (que é "por fora"), o ICMS soma a si mesmo antes de aplicar a alíquota — isso faz a alíquota efetiva ser maior que a nominal.
+> *Exemplo ilustrativo (sem lastro):* mercadoria de R$ 100 com alíquota de 18% "por dentro" não paga R$ 18 — a BC já embute o imposto, então BC = preço ÷ (1 − alíquota).
+> O erro clássico: calcular o ICMS "por fora", como se fosse IPI.
+
+**Art. 14 — câmbio na importação**
+
+> Art. 14. O preço de importação expresso em moeda estrangeira será convertido em moeda nacional pela mesma taxa de câmbio utilizada no cálculo do imposto de importação, sem qualquer acréscimo ou devolução posterior se houver variação da taxa de câmbio até o pagamento efetivo do preço. Parágrafo único. O valor fixado pela autoridade aduaneira para base de cálculo do imposto de importação substituirá o preço declarado.
+(LC 87/96, art. 14, p. 12)
+
+**Art. 15, I-III + §1º-2º — BC na falta de valor**
+
+> Art. 15. Na falta do valor a que se referem os incisos I e VIII do art. 13, a base de cálculo do imposto é: I - o preço corrente da mercadoria, ou de seu similar, no mercado atacadista do local da operação ou, na sua falta, no mercado atacadista regional, caso o remetente seja produtor, extrator ou gerador, inclusive de energia; II - o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial; III - o preço FOB estabelecimento comercial à vista, na venda a outros comerciantes ou industriais, caso o remetente seja comerciante.
+> § 1º Para aplicação dos incisos II e III, adotar-se-á sucessivamente: I - o preço efetivamente cobrado pelo remetente na operação mais recente; II - caso o remetente não tenha efetuado venda, o preço corrente da mercadoria/similar no mercado atacadista local ou, na falta deste, regional.
+> § 2º [...] se o remetente não efetua vendas a outros comerciantes/industriais ou, em qualquer caso, não há mercadoria similar, a base de cálculo será equivalente a 75% do preço de venda corrente no varejo.
+(LC 87/96, art. 15, p. 12-13)
+
+> [!tip]- Lupa: ordem dos critérios do art. 15
+> A regra busca um preço de mercado quando não há valor declarado, seguindo uma hierarquia por tipo de remetente.
+> Passo a passo: (1) quem é o remetente — produtor/extrator, industrial ou comerciante? (2) produtor → preço atacadista local/regional; (3) industrial/comerciante → preço FOB à vista da venda mais recente; (4) sem venda recente → preço atacadista; (5) comerciante sem mercadoria similar → 75% do preço de varejo.
+> O erro clássico: aplicar os 75% do varejo em qualquer situação sem venda — esse percentual só vale para o comerciante, no último degrau da hierarquia.
+
+**Art. 16-17 — prestação sem preço e frete entre interdependentes**
+
+> Art. 16. Nas prestações sem preço determinado, a base de cálculo do imposto é o valor corrente do serviço, no local da prestação.
+> Art. 17. Quando o valor do frete, cobrado por estabelecimento pertencente ao mesmo titular da mercadoria ou por outro estabelecimento de empresa que com aquele mantenha relação de interdependência, exceder os níveis normais de preços em vigor no mercado local, o valor excedente será havido como parte do preço da mercadoria. Parágrafo único. Consideram-se interdependentes duas empresas quando: I - uma delas for titular de mais de 50% do capital da outra; II - uma mesma pessoa fizer parte de ambas, como diretor ou sócio com funções de gerência; III - uma delas locar ou transferir à outra veículo destinado ao transporte de mercadorias.
+(LC 87/96, arts. 16-17, p. 13)
+
+> [!info]- Ponte
+> - Alíquotas interestaduais e DIFAL (abaixo): o art. 13 §3º/§6º-7º detalha o cálculo do DIFAL cuja base está definida aqui no art. 13 IX-X.
+
+### Arbitramento da base de cálculo
+- [ ] status [dom:: 2] [peso:: 3]
+
+> Art. 18. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
+(LC 87/96, art. 18, p. 13)
+
+### Alíquotas internas por mercadoria e serviço
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STJ 95:** a redução da alíquota do IPI ou do Imposto de Importação <mark>não implica redução do ICMS</mark>. — *Resumo Jurisp. Trib., p. 28*
+
+**Art. 32-A — bens e serviços essenciais**
+
+> Art. 32-A. As operações relativas aos combustíveis, ao gás natural, à energia elétrica, às comunicações e ao transporte coletivo, para fins de incidência do imposto de que trata esta Lei Complementar, são consideradas operações de bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
+> § 1º [...] I - é vedada a fixação de alíquotas sobre as operações referidas no caput em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços; II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput, como forma de beneficiar os consumidores em geral.
+(LC 87/96, art. 32-A, p. 18-19)
+
+5 itens considerados essenciais: **combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo** (no ICMS, o interestadual/intermunicipal). (p. 19)
+
+> [!tip]- Lupa: o que o art. 32-A veda e o que ele permite
+> A regra impede que bens essenciais sejam tratados como supérfluos, pagando alíquota mais alta que a média.
+> Passo a passo: (1) é um dos 5 itens do caput? (2) a alíquota **não pode** ser maior que a das operações em geral (vedação); (3) o Estado **pode** (faculdade, não obrigação) reduzir a alíquota desses itens.
+> O erro clássico: achar que a lei obriga a reduzir a alíquota — ela só proíbe que seja maior; reduzir é facultativo.
+
+### Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- São constitucionais as leis estaduais e distritais editadas <mark>após a EC 87/2015 e antes da LC 190/2022</mark> que instituíram o **DIFAL** nas operações a consumidor final não contribuinte, mas essas leis produzem efeitos <mark>somente a partir da vigência da LC 190/2022</mark> e naquilo que for compatível (STF, Plenário, RE 1.426.271/CE, 21/10/2025, Info 1196). — *Resumo Jurisp. Trib., p. 30–31*
+
+**Art. 13, §3º, §6º-7º — cálculo do DIFAL**
+
+> § 3º No caso da alínea "b" do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual.
+> § 6º Utilizar-se-á, para os efeitos do inciso IX do caput (DIFAL): I - a alíquota prevista para a operação ou prestação interestadual, para estabelecer a base de cálculo da operação ou prestação no Estado de origem; II - a alíquota prevista para a operação ou prestação interna, para estabelecer a base de cálculo da operação ou prestação no Estado de destino.
+> § 7º Utilizar-se-á, para os efeitos do inciso X do caput, a alíquota prevista para a operação ou prestação interna no Estado de destino para estabelecer a base de cálculo da operação ou prestação.
+(LC 87/96, art. 13 §3º, §6º-7º, p. 12)
+
+> [!tip]- Lupa: DIFAL passo a passo
+> A ideia é o Estado de destino não perder receita quando a venda é interestadual pra consumidor final.
+> Passo a passo: (1) calcula o imposto pela alíquota **interestadual** sobre a base de cálculo da origem; (2) calcula o imposto pela alíquota **interna** do destino sobre a base de cálculo do destino; (3) a diferença entre os dois é o DIFAL, devido ao Estado de destino.
+
+> [!info]- Ponte
+> - Contribuinte (acima): art. 4º §2º define quem é contribuinte do DIFAL (destinatário × remetente).
+> - Local da operação e da prestação (acima): art. 11 V define o local da operação para o DIFAL.
+> - Não cumulatividade — direito ao crédito (abaixo): art. 20-A limita o crédito do DIFAL ao débito da UF de origem.
+
+### Não cumulatividade — direito ao crédito
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STJ 509:** é lícito ao comerciante de boa-fé aproveitar os créditos de ICMS de nota fiscal posteriormente declarada **inidônea**, quando demonstrada a veracidade da compra e venda. — *Resumo Jurisp. Trib., p. 30*
+
+**Art. 19-20 — não cumulatividade e direito ao crédito**
+
+> Art. 19. O imposto é não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação com o montante cobrado nas anteriores pelo mesmo ou por outro Estado.
+> Art. 20. [...] é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação.
+> § 1º Não dão direito a crédito as entradas de mercadorias ou utilização de serviços resultantes de operações ou prestações isentas ou não tributadas, ou que se refiram a mercadorias ou serviços alheios à atividade do estabelecimento.
+> § 2º Salvo prova em contrário, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal.
+> § 3º É vedado o crédito relativo a mercadoria entrada no estabelecimento ou a prestação de serviços a ele feita: I - para integração ou consumo em processo de industrialização ou produção rural, quando a saída do produto resultante não for tributada ou estiver isenta do imposto, exceto se tratar-se de saída para o exterior; II - para comercialização ou prestação de serviço, quando a saída ou a prestação subsequente não forem tributadas ou estiverem isentas do imposto, exceto as destinadas ao exterior.
+(LC 87/96, arts. 19-20, p. 13-14)
+
+**Art. 20, §5º-7º — crédito do ativo permanente (CIAP)**
+
+> § 5º [...] relativamente aos créditos decorrentes de entrada de mercadorias no estabelecimento destinadas ao ativo permanente: I – a apropriação será feita à razão de um quarenta e oito avos por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento; III – o montante do crédito a ser apropriado será obtido multiplicando-se o valor total do crédito pelo fator 1/48 e pela relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para este fim, as saídas e prestações com destino ao exterior ou as saídas de papel destinado à impressão de livros, jornais e periódicos; IV – o quociente de 1/48 será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração seja superior ou inferior a um mês; V – na hipótese de alienação dos bens do ativo permanente, antes de decorrido o prazo de quatro anos contado da data de sua aquisição, não será admitido, a partir da alienação, o creditamento da fração que corresponderia ao restante do quadriênio; VII – ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado.
+(LC 87/96, art. 20 §5º-7º, p. 14-15)
+
+⚠️ **1/48 ao mês, proporcional às saídas tributadas, cancela o restante se alienado antes de 4 anos, saldo remanescente cancelado após 48 meses.**
+
+> [!tip]- Lupa: CIAP passo a passo, com o exemplo do próprio resumo
+> O crédito de um bem do ativo permanente não é apropriado de uma vez — é parcelado, porque o bem serve o estabelecimento por anos, não só no mês da compra.
+> Passo a passo com o exemplo do PDF: previsão de creditamento de R$ 1.000,00 referente à aquisição de um bem, mas no período houve saída isenta de R$ 4.000,00 e saídas totais de R$ 200.000,00 — retira-se do R$ 1.000,00 o valor de R$ 20,00 (= 4.000 ÷ 200.000 × 1.000), reduzindo o crédito apropriável naquele mês. (LC 87/96, p. 14)
+> O erro clássico: creditar o valor total do bem de uma vez, ou esquecer de proporcionalizar pelas saídas isentas do período.
+
+**Art. 20-A — crédito do DIFAL só contra o débito da origem**
+
+> Art. 20-A. Nas hipóteses dos incisos XIV e XVI do caput do art. 12 [operações a não contribuinte], o crédito relativo às operações e prestações anteriores deve ser deduzido apenas do débito correspondente ao imposto devido à unidade federada de origem.
+(LC 87/96, art. 20-A, p. 15)
+
+**Art. 33 — crédito de uso/consumo, energia e comunicação, datas até 2033**
+
+> Art. 33. [...] I – somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento nele entradas a partir de 1º de janeiro de 2033; II – somente dará direito a crédito a entrada de energia elétrica no estabelecimento: a) quando for objeto de operação de saída de energia elétrica; b) quando consumida no processo de industrialização; c) quando seu consumo resultar em operação de saída ou prestação para o exterior, na proporção destas sobre as saídas ou prestações totais; d) a partir de 1º de janeiro de 2033, nas demais hipóteses; III - somente darão direito de crédito as mercadorias destinadas ao ativo permanente do estabelecimento, nele entradas a partir da data da entrada desta Lei Complementar em vigor; IV – somente dará direito a crédito o recebimento de serviços de comunicação utilizados pelo estabelecimento: a) ao qual tenham sido prestados na execução de serviços da mesma natureza; b) quando sua utilização resultar em operação de saída ou prestação para o exterior, na proporção desta sobre as saídas ou prestações totais; c) a partir de 1º de janeiro de 2033, nas demais hipóteses.
+(LC 87/96, art. 33, p. 19-20)
+
+⚠️ Uso e consumo só dão crédito **a partir de 2033** — até lá, só as exceções específicas de energia e comunicação listadas nos incisos II e IV.
+
+> [!info]- Ponte
+> - Alíquotas interestaduais e DIFAL (acima): art. 20-A complementa o cálculo do crédito do DIFAL.
+
+### Vedações ao crédito, estorno e manutenção de crédito
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 21 — estorno**
+
+> Art. 21. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço; II - for integrada ou consumida em processo de industrialização, quando a saída do produto resultante não for tributada ou estiver isenta do imposto; III - vier a ser utilizada em fim alheio à atividade do estabelecimento; IV - vier a perecer, deteriorar-se ou extraviar-se.
+> § 2º Não se estornam créditos referentes a mercadorias e serviços que venham a ser objeto de operações ou prestações destinadas ao exterior ou de operações com o papel destinado à impressão de livros, jornais e periódicos.
+> § 3º O não creditamento ou o estorno a que se referem o § 3º do art. 20 e o caput deste artigo não impedem a utilização dos mesmos créditos em operações posteriores, sujeitas ao imposto, com a mesma mercadoria.
+(LC 87/96, art. 21, p. 15)
+
+**Art. 23 — condição e prazo do crédito**
+
+> Art. 23. O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à escrituração nos prazos e condições estabelecidos na legislação. Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
+(LC 87/96, art. 23, p. 15-16)
+
+### Crédito acumulado: formação, utilização e transferência
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 25, §1º-2º — saldo credor acumulado de exportadores**
+
+> § 1º Saldos credores acumulados [...] por estabelecimentos que realizem operações e prestações de exportação podem ser, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento: I - imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado; II - havendo saldo remanescente, transferidos pelo sujeito passivo a outros contribuintes do mesmo Estado, mediante a emissão pela autoridade competente de documento que reconheça o crédito.
+> § 2º Lei estadual poderá, nos demais casos de saldos credores acumulados [...], permitir que: I - sejam imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado; II - sejam transferidos, nas condições que definir, a outros contribuintes do mesmo Estado.
+(LC 87/96, art. 25 §1º-2º, p. 16-17)
+
+### Apuração, período, compensação e prazos de recolhimento
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 24 — período de apuração**
+
+> Art. 24. A legislação tributária estadual disporá sobre o período de apuração do imposto. [...] I - as obrigações consideram-se liquidadas por compensação até o montante dos créditos escriturados no mesmo período mais o saldo credor de período ou períodos anteriores; II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo Estado; III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
+(LC 87/96, art. 24, p. 16)
+
+**Art. 25, caput — apuração por estabelecimento**
+
+> Art. 25. Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado.
+(LC 87/96, art. 25, caput, p. 16)
+
+**Art. 26, I-II — regimes alternativos por mercadoria/período/operação**
+
+> Art. 26. Em substituição ao regime de apuração mencionado nos arts. 24 e 25, a lei estadual poderá estabelecer: I - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço dentro de determinado período; II - que o cotejo entre créditos e débitos se faça por mercadoria ou serviço em cada operação.
+(LC 87/96, art. 26 I-II, p. 17)
+
+### Regimes especiais e regime simplificado
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 26, III + §1º-2º — regime por estimativa**
+
+> III - que, em função do porte ou da atividade do estabelecimento, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório.
+> § 1º Na hipótese do inciso III, ao fim do período, será feito o ajuste com base na escrituração regular do contribuinte, que pagará a diferença apurada, se positiva; caso contrário, a diferença será compensada com o pagamento referente ao período ou períodos imediatamente seguintes.
+> § 2º A inclusão de estabelecimento no regime de que trata o inciso III não dispensa o sujeito passivo do cumprimento de obrigações acessórias.
+(LC 87/96, art. 26 III, §1º-2º, p. 17)
+
+### Simples Nacional na ótica estadual (LC 123/2006)
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- É constitucional a incidência de **ST e do DIFAL** para ME e EPP optantes do Simples Nacional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única (STF, Plenário, ADI 6.030/DF, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
+
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: sublimites de ICMS e ISS, ST, valores fixos, crédito de ICMS na compra de optante e escrituração digital, segundo a Res. CGSN 140/2018, estão nesse heading do Direito Tributário.
+
+### Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- É inconstitucional norma estadual que concede benefício de ICMS em operações com **produtos originados do próprio território**, por violar o art. 152 da CF (proíbe discriminação por procedência ou destino) (STF, Plenário, ADI 5.363/MG, 12/9/2023, Info 1107). — *Resumo Jurisp. Trib., p. 32*
+- A **redução de alíquota** do ICMS exige comprovação do impacto financeiro e orçamentário, <mark>convênio</mark> entre os estados e o DF e demonstração da essencialidade dos bens e serviços (STF, Plenário, ADI 6.152/MA, 30/9/2022, Info 1070). — *Resumo Jurisp. Trib., p. 32*
+- É constitucional lei estadual ou distrital que, com amparo em **convênio do CONFAZ**, conceda **remissão** de créditos de ICMS oriundos de benefícios fiscais anteriormente julgados inconstitucionais (STF, Plenário, RE 851.421/DF, 17/12/2021, Info 1042). — *Resumo Jurisp. Trib., p. 32*
+- É constitucional a **isenção de ICMS na aquisição de veículos por pessoas com deficiência**, desde que haja expressa autorização em convênio do CONFAZ, ainda que posterior à lei estadual originária, devidamente alterada por nova lei (STF, Plenário, ADI 3.495/ES, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
+
+**Art. 31-A — redução gradual de alíquotas rumo ao IBS/CBS**
+
+> Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028: I - 10%, em 2029; II - 20%, em 2030; III - 30%, em 2031; e IV - 40%, em 2032.
+> § 1º O disposto no caput aplica-se a todas as operações e prestações tributadas pelo imposto, inclusive: I - aos combustíveis sobre os quais a incidência ocorre uma única vez (LC 192/2022); II - às alíquotas estabelecidas nas Resoluções do Senado nº 22/1989 e nº 13/2012.
+> § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas.
+> § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada [...]. § 6º [...] as deliberações serão aprovadas por maioria simples dos votos.
+> § 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+(LC 87/96, art. 31-A, p. 18)
+
+⚠️ Redução **progressiva**: 10/20/30/40% de 2029 a 2032. As deliberações do CONFAZ sobre essa disciplina saem por **maioria simples** — quórum diferente dos quóruns de convênio da LC 24/75 e da LC 160/2017.
+
+> [!info]- Ponte
+> - `## - Lei Complementar nº 24/75` e `## Lei Complementar nº 160/17` (acima, nesta mesma nota): o art. 3º §2º-A da LC 160/2017 é exatamente o benefício neutralizado por este art. 31-A §7º.
+> - Transição do ICMS para o IBS (abaixo, callout "EC 132/2023"): mesmo cronograma de redução, calculado sobre a alíquota já líquida da redução deste artigo.
+
+### Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Art. 24-A — portal de transparência interestadual**
+
+> Art. 24-A. Os Estados e o Distrito Federal divulgarão, em portal próprio, as informações necessárias ao cumprimento das obrigações tributárias, principais e acessórias, nas operações e prestações interestaduais, conforme o tipo.
+> § 1º O portal [...] deverá conter, inclusive: I - a legislação aplicável à operação ou prestação específica, incluídas soluções de consulta e decisões em processo administrativo fiscal de caráter vinculante; II - as alíquotas interestadual e interna aplicáveis à operação ou prestação; III - as informações sobre benefícios fiscais ou financeiros e regimes especiais que possam alterar o valor a ser recolhido do imposto; e IV - as obrigações acessórias a serem cumpridas em razão da operação ou prestação realizada.
+> § 2º O portal [...] conterá ferramenta que permita a apuração centralizada do imposto pelo contribuinte [...] e a emissão das guias de recolhimento, para cada ente da Federação, da diferença entre a alíquota interna do Estado de destino e a alíquota interestadual da operação.
+(LC 87/96, art. 24-A, p. 16-17, LC 190/2022)
+
+### Transição do ICMS para o IBS
+- [ ] status [dom:: 2] [peso:: 3]
+
+> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
+> - **2026:** IBS 0,1% e CBS 0,9%. **2027 e 2028:** IBS 0,05% estadual + 0,05% municipal.
+> - **2029 a 2032:** alíquotas de ICMS e ISS a 9/10, 8/10, 7/10 e 6/10; benefícios e incentivos reduzidos na mesma proporção. **2033:** ICMS e ISS extintos.
+> - **Saldos credores de ICMS** ao final de 2032: se homologados, compensados com IBS pelo prazo remanescente (ativo permanente) ou em **240 parcelas** mensais; atualização pelo IPCA a partir de 2033; sem resposta do ente no prazo da LC, considera-se homologado.
+> - **Benefícios onerosos** (prazo certo e condição), concedidos até 31/5/2023: Fundo de Compensação de 2029 a 2032, com aportes da União (R$ 8 bi em 2025, chegando a R$ 32 bi em 2028 e 2029).
+> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+
+---
+
 
 # - Conformidade e cidadania fiscal
 
@@ -5181,8 +6422,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > f) na data da formalização do ato ou negócio jurídico, nos casos não previstos nas alíneas "a" a "e". (Acrescentado Dec. 47.213/10)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Fato Gerador, Doação e Não Incidência (arts. 1º-3º)]]: o fato gerador e a doação no ITCMD da Bahia, para comparar.
-> - [[P2 - Legislação Tributária Estadual (BA)#- ITCMD (Constituição Federal)]]: a competência estadual na CF, que dá base a este tributo.
+> - Fato Gerador, Doação e Não Incidência (arts. 1º-3º) (nota da Bahia, arquivada): o fato gerador e a doação no ITCMD da Bahia, para comparar.
+> - - ITCMD (Constituição Federal) (nota da Bahia, arquivada): a competência estadual na CF, que dá base a este tributo.
 > - [[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]: o lugar dos impostos estaduais no sistema tributário.
 > - [[#- ITCD: base de cálculo, avaliação e alíquotas]]: a avaliação que a Lei (art. 12) remete ao regulamento está nos arts. 14 a 20 do Reg.
 > - [[#- ITCD: pagamento, obrigações acessórias e de terceiros]]: o prazo e a forma de pagamento que a Lei (art. 21) remete ao regulamento estão nos arts. 25 a 31 do Reg.
@@ -5475,8 +6716,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > **O erro clássico:** olhar cada etapa isolada, em vez de somar, e converter tudo pela mesma UPF-RS, quando o texto manda usar a UPF-RS da data de cada avaliação.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Fato Gerador, Doação e Não Incidência (arts. 1º-3º)]]: não incidência no ITCMD da Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Isenções (art. 4º)]]: as isenções da Bahia, para comparar com o art. 7º.
+> - Fato Gerador, Doação e Não Incidência (arts. 1º-3º) (nota da Bahia, arquivada): não incidência no ITCMD da Bahia.
+> - Isenções (art. 4º) (nota da Bahia, arquivada): as isenções da Bahia, para comparar com o art. 7º.
 > - [[#- ITCD: pagamento, obrigações acessórias e de terceiros]]: o reconhecimento da desoneração é exigido de notários, registradores e servidores (Reg. arts. 38 e 43).
 
 ## - ITCD: contribuinte e responsável
@@ -5613,7 +6854,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > Parágrafo único - O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]]: contribuinte e responsáveis no ITCMD da Bahia.
+> - Contribuinte e Responsáveis (arts. 5º-7º) (nota da Bahia, arquivada): contribuinte e responsáveis no ITCMD da Bahia.
 
 ## - ITCD: base de cálculo, avaliação e alíquotas
 
@@ -5906,8 +7147,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > e) deverão, ainda, ser observadas as instruções baixadas pela Receita Estadual. (Redação Dec. 52.824/15)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Base de Cálculo (art. 10)]]: a base de cálculo no ITCMD da Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]]: as alíquotas na Bahia, para comparar com a tabela do RS.
+> - Base de Cálculo (art. 10) (nota da Bahia, arquivada): a base de cálculo no ITCMD da Bahia.
+> - Alíquotas (art. 9º) (nota da Bahia, arquivada): as alíquotas na Bahia, para comparar com a tabela do RS.
 > - [[#- ITCD: pagamento, obrigações acessórias e de terceiros]]: a petição do art. 34 e a DIT do art. 35, de onde conta o prazo de 30 dias da avaliação (Reg. art. 14, § 4º).
 
 ## - ITCD: pagamento, obrigações acessórias e de terceiros
@@ -6201,12 +7442,50 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > Art. 51 - Aplicam-se à transmissão de direitos, no que couber, as disposições concernentes à transmissão de bens, títulos, créditos, ações, quotas e valores, de qualquer natureza. (Redação Dec. 52.824/15)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]]: pagamento e lançamento no ITCMD da Bahia.
-> - [[P2 - Legislação Tributária Estadual (BA)#Infrações, Penalidades e Disposições Finais (arts. 13-16)]]: infrações e disposições finais, para comparar.
+> - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada): pagamento e lançamento no ITCMD da Bahia.
+> - Infrações, Penalidades e Disposições Finais (arts. 13-16) (nota da Bahia, arquivada): infrações e disposições finais, para comparar.
 > - [[#- Lei 6.537/73: infrações e penalidades]]: o procedimento tributário administrativo que o art. 28 manda aplicar.
 > - [[#- ITCD: base de cálculo, avaliação e alíquotas]]: a DIT e a petição do arrolamento alimentam a avaliação em 30 dias (Reg. art. 14, § 4º) e a cascata do contraditório.
 > - [[#- ITCD: imunidade, não incidência e isenção]]: o reconhecimento da desoneração que notários e registradores exigem (Reg. arts. 7º a 9º).
 > - [[#- Lei 6.537/73: infrações e penalidades]]: o art. 48 do Reg. manda aplicar a Lei 6.537/73 às infrações ao regulamento.
+
+## - ITCD: jurisprudência do STF e EC 132 (herdada da antiga nota da Bahia)
+
+> [!warning] Fonte e cuidado
+> Os pontos abaixo vieram do "Resumo VINTEUM D. Tributário" e do "Resumo Jurisp. Trib." (resumos de terceiros) que estavam na nota da Bahia, e foram copiados **sem conferência no STF**. São teses nacionais (ITCMD na CF), válidas para o ITCD gaúcho. Antes de tratar número de súmula, tema ou data como certo, confirme no site do tribunal.
+
+- [ ] status [dom:: 0] [peso:: 3]
+
+**Fato gerador, doação e não incidência**
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STF 331:** é legítima a incidência do imposto causa mortis no inventário por **morte presumida**. **Súmula STF 115:** sobre os honorários do advogado contratado pelo inventariante, com homologação do juiz, <mark>não incide</mark> o imposto causa mortis. — *Resumo Jurisp. Trib., p. 35*
+- É inconstitucional a incidência do ITCMD sobre o repasse aos beneficiários de valores e direitos de **VGBL ou PGBL** na hipótese de morte do titular (STF, Plenário, RE 1.363.013/RJ, 13/12/2024, Info 1163). — *Resumo Jurisp. Trib., p. 36*
+
+**Local da transmissão ou doação**
+> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
+> - Art. 155, § 1º, II da CF (EC 132): bens móveis, títulos e créditos → Estado do domicílio do *de cujus* ou do doador, ou DF. ⚠️ Antes: Estado do inventário ou arrolamento.
+> - EC 132, art. 17: a nova regra vale para as **sucessões abertas a partir da publicação** da Emenda.
+> - EC 132, art. 16: regra provisória do ITCMD internacional, até LC (doador no exterior → domicílio do donatário; donatário também no exterior → Estado onde estiver o bem).
+> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- É inconstitucional a instituição do ITCMD por norma estadual nas hipóteses com **elemento de conexão com o exterior**, <mark>antes da EC 132/2023</mark>, por violar o modelo de repartição de competências e a exigência de lei complementar nacional (art. 155, I, § 1º, III) (STF, Plenário, ADI 6.838/MT, 24/10/2025, Info 1196). — *Resumo Jurisp. Trib., p. 36*
+- É vedado aos estados e ao DF instituir o ITCMD nas hipóteses do art. 155, § 1º, III, <mark>sem a lei complementar federal</mark> exigida (STF, Plenário, ADI 6.828/AL, 28/10/2022, Info 1074; RE 851.108/SP, 27/2/2021, Info 1007). — *Resumo Jurisp. Trib., p. 36*
+
+**Alíquotas**
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STF 112:** o imposto causa mortis é devido pela <mark>alíquota vigente ao tempo da abertura da sucessão</mark>. — *Resumo Jurisp. Trib., p. 35*
+- A **progressividade** vale para impostos pessoais e também para os reais (art. 145, § 1º, da CF não a proíbe). O ITCMD, imposto real, <mark>pode ser progressivo</mark> mesmo sem previsão expressa na CF. Ao contrário do IPTU (Súmula STF 668), <mark>não é necessária EC</mark> (STF, Plenário, RE 562.045/RS, 6/2/2013, Info 694). — *Resumo Jurisp. Trib., p. 37*
+
+**Base de cálculo**
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STF 113:** o imposto causa mortis é calculado sobre o valor dos bens <mark>na data da avaliação</mark>. **Súmula STF 590:** calcula-se sobre o **saldo credor da promessa de compra e venda** de imóveis, no momento da abertura da sucessão do promitente vendedor. — *Resumo Jurisp. Trib., p. 35*
+
+**Cálculo, lançamento, pagamento e restituição**
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- **Súmula STF 114:** o imposto causa mortis <mark>não é exigível antes da homologação do cálculo</mark>. — *Resumo Jurisp. Trib., p. 35*
+- **Doação não declarada:** o prazo decadencial inicia no primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, conforme os arts. 144 e 173, I, do CTN (STJ, 1ª Seção, REsp 1.841.798/MG, 20/04/2021, Info 694). — *Resumo Jurisp. Trib., p. 36*
+
 
 # - Procedimento Tributário Administrativo
 
@@ -6687,8 +7966,8 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > § 2º - Os prazos de que trata o parágrafo anterior serão contados, na hipótese de sua reabertura, a partir da notificação do despacho concessório. (Redação Lei 7.027/76)
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Infrações, Penalidades e Disposições Finais (arts. 13-16)]]: infrações e penalidades do ITCMD da Bahia, para comparar.
-> - [[P2 - Legislação Tributária Estadual (BA)#Infrações e multas — tabela de penalidades]]: a tabela de multas da Bahia, para comparar com os percentuais do art. 9º.
+> - Infrações, Penalidades e Disposições Finais (arts. 13-16) (nota da Bahia, arquivada): infrações e penalidades do ITCMD da Bahia, para comparar.
+> - Infrações e multas — tabela de penalidades (nota da Bahia, arquivada): a tabela de multas da Bahia, para comparar com os percentuais do art. 9º.
 > - [[#- Obrigação acessória: inscrição, documentos fiscais e livros fiscais]]: as obrigações de ICMS cujo descumprimento gera as multas formais do art. 11.
 > - [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]: a Dívida Ativa na qual se baseiam a divulgação de devedores (art. 13) e a multa do art. 9º, § 2º.
 > - [[#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]: a multa moratória e os juros que o art. 9º, § 2º, manda aplicar (arts. 69 e 71).
@@ -7237,7 +8516,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > **O erro clássico:** achar que a reconsideração cabe de qualquer acórdão (só quando a Câmara deu provimento a recurso de ofício); confundir o prazo de 15 dias do voluntário com os 10 dias de reconsideração e extraordinário e os 5 dias do esclarecimento; esquecer que o recurso de ofício tem efeito suspensivo e que o voluntário só admite prova documental.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Processo administrativo fiscal — RPAF/BA e CONSEF]]: o processo administrativo fiscal da Bahia, para comparar com a impugnação e o TARF gaúchos.
+> - Processo administrativo fiscal — RPAF/BA e CONSEF (nota da Bahia, arquivada): o processo administrativo fiscal da Bahia, para comparar com a impugnação e o TARF gaúchos.
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: as regras gerais do CTN sobre o processo administrativo fiscal.
 > - [[#- Tribunal Administrativo de Recursos Fiscais (TARF)]]: a composição e o funcionamento do órgão que julga os recursos.
 > - [[#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]: o que acontece depois de definitiva a decisão (art. 66).
@@ -8243,10 +9522,10 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > **O erro clássico:** trocar o momento do **fato gerador** pelo momento do **lançamento**. O lançamento (Lei 6.537, art. 17-A) acontece no **registro** do veículo novo ou importado e em **1º/1** do usado, com a publicação da tabela. O fato gerador do importado é o **desembaraço**, não o registro.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#IPVA Bahia — Lei nº 6.348/1991]]: na Bahia o fato gerador é 1º de janeiro, com exceções por momento; compare o importado (desembaraço, nos dois estados).
+> - IPVA Bahia — Lei nº 6.348/1991 (nota da Bahia, arquivada): na Bahia o fato gerador é 1º de janeiro, com exceções por momento; compare o importado (desembaraço, nos dois estados).
 > - [[#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]: o art. 17-A, que define quando o IPVA é lançado e o sujeito passivo, notificado.
 > - [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]: a competência para instituir o IPVA.
-> - [[P2 - Legislação Tributária Estadual (BA)#Imunidades (art. 3º)]]: a Bahia reproduz as imunidades do art. 150, VI, da CF; compare com a lista do RS.
+> - Imunidades (art. 3º) (nota da Bahia, arquivada): a Bahia reproduz as imunidades do art. 150, VI, da CF; compare com a lista do RS.
 
 ## - Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -8375,9 +9654,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > **O erro clássico:** misturar os dois números. **4 UPF-RS** (inciso V) mede o **imposto devido**; **5.094 UPF-RS** (inciso VI, § 9º) mede a **base de cálculo**. A banca troca um pelo outro.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Isenções e Reconhecimento de Imunidades/Isenções (arts. 4º-5º)]]: na Bahia o reconhecimento da isenção depende do regulamento; compare a perda da condição (imposto devido, lá por duodécimo; aqui, art. 5º do Decreto).
+> - Isenções e Reconhecimento de Imunidades/Isenções (arts. 4º-5º) (nota da Bahia, arquivada): na Bahia o reconhecimento da isenção depende do regulamento; compare a perda da condição (imposto devido, lá por duodécimo; aqui, art. 5º do Decreto).
 > - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção no CTN, para comparar com o "reconhecimento" e a ausência de direito adquirido.
-> - [[P2 - Legislação Tributária Estadual (BA)#IPVA Bahia — Lei nº 6.348/1991]]: a jurisprudência do bloco (STF, ADI 5.268/MG) afasta condicionar a isenção do transporte escolar à filiação a sindicato ou cooperativa.
+> - IPVA Bahia — Lei nº 6.348/1991 (nota da Bahia, arquivada): a jurisprudência do bloco (STF, ADI 5.268/MG) afasta condicionar a isenção do transporte escolar à filiação a sindicato ou cooperativa.
 
 ## - Lei 8.115/85 e Decreto 32.144/85: contribuinte, responsável e inscrição
 - [ ] status [dom:: 0] [peso:: 3]
@@ -8441,7 +9720,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > **O erro clássico:** trocar o devedor fiduciante pelo **credor fiduciário** como contribuinte, ou transformar o "supletivamente" em solidariedade; e esquecer que a exceção do leilão judicial vale só para o **adquirente** (inciso III).
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Vinculação ao Veículo e Responsabilidade (art. 13)]]: na Bahia o IPVA é vinculado ao veículo; a jurisprudência do bloco (STF sobre o credor fiduciário; STJ, REsp 1.881.788/SP, sobre o alienante) testa os mesmos pontos.
+> - Vinculação ao Veículo e Responsabilidade (art. 13) (nota da Bahia, arquivada): na Bahia o IPVA é vinculado ao veículo; a jurisprudência do bloco (STF sobre o credor fiduciário; STJ, REsp 1.881.788/SP, sobre o alienante) testa os mesmos pontos.
 > - [[P2 - Direito Tributário#Responsabilidade Tributária]]: a responsabilidade por sucessão e a solidariedade do CTN, para comparar com o adquirente do art. 6º, III.
 
 ## - Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos
@@ -8660,8 +9939,8 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 > **O erro clássico:** aplicar a redução do pagamento antecipado sobre o imposto **cheio**, e não sobre o imposto já descontado; e esquecer que os descontos dos §§ 5º e 6º **dependem do pagamento no prazo**. Outra troca comum: o 1% de locadora **substitui** o 3% do automóvel, mas não vale para motocicleta nem para aeronave e embarcação.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Base de Cálculo (art. 7º)]]: na Bahia o veículo novo usa o valor da nota fiscal e o importado, o documento de desembaraço (mesma lógica do RS); o usado, a tabela anual da SEFAZ.
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 6º)]]: 3%, 2,5%, 1% e 1,5% na Bahia; as locadoras lá exigem frota própria de 20 veículos.
+> - Base de Cálculo (art. 7º) (nota da Bahia, arquivada): na Bahia o veículo novo usa o valor da nota fiscal e o importado, o documento de desembaraço (mesma lógica do RS); o usado, a tabela anual da SEFAZ.
+> - Alíquotas (art. 6º) (nota da Bahia, arquivada): 3%, 2,5%, 1% e 1,5% na Bahia; as locadoras lá exigem frota própria de 20 veículos.
 > - [[#- Lei 14.020/12: Cidadania Fiscal, Receita Certa e Devolve-ICMS]]: o Programa de Cidadania Fiscal (art. 11, II, da Lei 8.115) e a Nota Fiscal Gaúcha.
 
 ## - Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento
@@ -8860,7 +10139,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 > [!info]- Ponte
 > - [[#- Lei 6.537/73: efeitos das decisões, inadimplemento, dívida ativa e parcelamento]]: o IPVA parcelado e declarado ou confessado leva a multa moratória própria do art. 71, § 2º.
 > - [[#- Lei 6.537/73: infrações e penalidades]]: o art. 9º, § 2º, afasta as multas de 40%, 60% e 100% quando o tributo em atraso é IPVA.
-> - [[P2 - Legislação Tributária Estadual (BA)#Lançamento e Prazos (arts. 10º-11º)]]: na Bahia, o desconto de até 20% para a cota única e o prazo de 30 dias da nota para o novo.
+> - Lançamento e Prazos (arts. 10º-11º) (nota da Bahia, arquivada): na Bahia, o desconto de até 20% para a cota única e o prazo de 30 dias da nota para o novo.
 
 ## - Lei 8.115/85 e Decreto 32.144/85: obrigações, fiscalização, receita e normas aplicáveis
 - [ ] status [dom:: 0] [peso:: 3]
@@ -8951,7 +10230,27 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: a repartição do IPVA (50% ao Município de licenciamento) está no mapa de repartição. A questão IBAM Saquarema de 25/09/2026 (ERRO DIREITO CONSTITUCIONAL) trazia a alternativa "50% do IPVA… independentemente de onde estejam licenciados" como distrator, e a [[IBAM 2025 - Arraial do Cabo - Fiscal de Rendas#Q6]] trocou o percentual do IPVA.
 > - [[#- Lei 6.537/73: infrações e penalidades]]: as infrações materiais de IPVA são **privilegiadas** (art. 8º, parágrafo único), e a multa moratória é a do art. 71.
-> - [[P2 - Legislação Tributária Estadual (BA)#Vinculação ao Veículo e Responsabilidade (art. 13)]]: na Bahia, o comprovante de pagamento acompanha o veículo.
+> - Vinculação ao Veículo e Responsabilidade (art. 13) (nota da Bahia, arquivada): na Bahia, o comprovante de pagamento acompanha o veículo.
+
+## - IPVA: jurisprudência e EC 132 (herdada da antiga nota da Bahia)
+
+> [!warning] Fonte e cuidado
+> Resumos de terceiros (Resumo VINTEUM / Resumo Jurisp. Trib.) copiados da nota da Bahia **sem conferência** no STF/STJ. Teses nacionais, aplicáveis ao IPVA gaúcho.
+
+- [ ] status [dom:: 0] [peso:: 3]
+
+**A imunidade tributária subjetiva aplica-se a seus beneficiários na posição de contribuinte de direito**, **mas não na de simples contribuinte de fato**, sendo irrelevante, para a verificação da existência do beneplácito constitucional, a repercussão econômica do tributo envolvido. (STF. Plenário. RE 608872/MG, Rel. Min. Dias Toffoli, julgado em 22 e 23/2/2017 (repercussão geral) (Info 855))
+
+> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
+> - CF, art. 155, § 6º: alíquotas mínimas fixadas pelo Senado; alíquotas diferenciadas por tipo, valor, utilização e impacto ambiental; incide sobre veículos terrestres, aquáticos e aéreos.
+> - Exceções da CF: aeronaves agrícolas e de operador certificado de serviços aéreos a terceiros; embarcações de PJ com outorga de transporte aquaviário ou de quem pesca (industrial, artesanal, científica, subsistência); plataformas; tratores e máquinas agrícolas.
+> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- É inconstitucional atribuir ao **credor fiduciário**, como contribuinte ou responsável, a obrigação de recolher o IPVA do veículo alienado fiduciariamente, <mark>ressalvada a consolidação da propriedade plena</mark> em nome do credor por inadimplemento do devedor fiduciante (STF, Plenário, RE 1.355.870/MG, 03/10/2025, Info 1193). — *Resumo Jurisp. Trib., p. 38*
+- Só <mark>lei estadual ou distrital específica</mark> pode atribuir ao **alienante** responsabilidade solidária pelo IPVA do veículo alienado, na hipótese de ausência de comunicação da venda ao órgão de trânsito (STJ, 1ª Seção, REsp 1.881.788/SP, Tema 1118, 23/11/2022, Info 758). — *Resumo Jurisp. Trib., p. 38*
+- É inconstitucional condicionar a isenção de IPVA de veículos de **transporte escolar** à filiação dos motoristas autônomos a sindicato ou cooperativa (STF, Plenário, ADI 5.268/MG, 5/8/2022, Info 1062). — *Resumo Jurisp. Trib., p. 38*
+- A **notificação** do contribuinte para o recolhimento do IPVA <mark>constitui definitivamente o crédito</mark>, e o prazo prescricional da execução fiscal começa no dia seguinte à data do vencimento. A cientificação pode ser feita por qualquer meio idôneo, como o envio de carnê ou a publicação de calendário de pagamento com instruções (STJ, 1ª Seção, REsp 1.320.825/RJ, 10/8/2016, Info 588). — *Resumo Jurisp. Trib., p. 38–39*
 
 # - Taxas
 
@@ -9028,7 +10327,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]: as taxas no CTN, para comparar fato gerador (poder de polícia, serviço público) e base de cálculo.
-> - [[P2 - Legislação Tributária Estadual (BA)#Taxas estaduais (COTEB)]]: as taxas estaduais na Bahia.
+> - Taxas estaduais (COTEB) (nota da Bahia, arquivada): as taxas estaduais na Bahia.
 > - [[#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]]: o art. 4º dessa lei isenta as microempresas da Taxa de Serviços Diversos.
 
 ## - Lei 8.109/85: isenções (art. 3º)

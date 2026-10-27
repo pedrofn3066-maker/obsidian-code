@@ -18,6 +18,7 @@ tags:
 - **Remédios constitucionais: quem legitima e até onde o juiz vai — 2 erros em 23/10:** ação popular (só cidadão; "1 ano" é de associação nos remédios **coletivos**; Súmula 365) e MI coletivo sobre revisão geral anual (Tema 624: declara a mora, não ordena o projeto nem fixa índice). Gap de conteúdo.
 - **Jurisprudência recente do STF cobrada pela FCC — 4 dos 11 erros de 23/10** (ADI 5.668, ARE 1.309.642/ADI 5.543, SV 56, Tema 624). O cofre já tinha parte (ADI 5.668, SV 56) e eu ainda errei: vale revisar o bloco "Jurisprudência" (20,3% do VINTEUM, domínio 0).
 - **Padrão de comportamento (23/10):** comando invertido ("VETA-SE" no TJ SC: marquei um direito em vez da vedação) e alternativa plausível que "já está contida no geral" (ADI 5.668). Antes de marcar, reler o verbo do comando e conferir o que o STF **de fato** decidiu.
+- **IPI-exportações (art. 159, II e § 2º) — 2 erros (12/10 e 27/10, /aula):** troco o **10%** (fatia dos Estados exportadores) pelo **20%** (teto por unidade, com o excedente repartido entre os demais). Reincidente: reler a tabela da repartição e ligar os dois números.
 - 
 
 ---
@@ -80,6 +81,37 @@ _[...]_
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 27/10
+
+> [!calendar]- 📅 27/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 27/10 16:09 · Direito Constitucional · Treino de Repartição das Receitas (estilo FCC, item ilustrativo, sem lastro de prova) — IPI-exportações: 10% é a fatia dos Estados, 20% é o teto por unidade (reincidência de 12/10)
+> > Na partilha, entre os Estados exportadores, da parcela do IPI proporcional às exportações, a Constituição limita o que cada unidade federada pode receber. Assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O limite é de 10% do montante, e o excedente é distribuído entre os demais participantes.</mark>
+> > (B) O limite é de 20% do montante, e o excedente fica com a União.
+> > (C) <mark style="background:#affad1">O limite é de 20% do montante, e o excedente é distribuído entre os demais, mantido o critério de partilha.</mark>
+> > (D) O limite é de 20% do montante, e o excedente vai para o Fundo de Participação dos Municípios.
+> > (E) Não há limite: cada Estado recebe o total proporcional às suas exportações.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Há **dois números** no mesmo dispositivo: os <mark style="background:#fff88f">10%</mark> são a **fatia** do IPI (e do Imposto Seletivo) que vai ao conjunto dos Estados exportadores; o <mark style="background:#fff88f">teto de <span class="g-num">20%</span> do montante</mark> vale para **cada Estado** dentro dessa fatia. O que passar do teto **não volta à União**: é <mark style="background:#fff88f">distribuído entre os demais participantes</mark>, pelo mesmo critério (proporção das exportações).
+> > >
+> > > **(A)** usou o 10% da fatia como se fosse o teto. **(B)** o excedente não fica com a União. **(D)** não vai ao FPM: fica entre os próprios Estados exportadores. **(E)** há teto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > **Reincidência:** em 12/10 o Pedro errou este mesmo conceito (drill, nenhum Estado recebe mais de 20%). A confusão é a mesma: o 10% e o 20% moram no mesmo art. 159 e a banca troca um pelo outro. Em 12/10 a nota nem trazia o § 2º; hoje traz (linha 3331), então agora é memória, não lacuna.
+> >
+> > > [!quote]- 📜 Texto literal — CF/88, art. 159, II e § 2º (CF88_EC139_livro.atualizada, lida em 27/10)
+> > > II – do produto da arrecadação do imposto sobre produtos industrializados e do imposto previsto no art. 153, VIII, <mark style="background:#fff88f">10% (dez por cento)</mark> aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados;
+> > >
+> > > § 2º A nenhuma unidade federada poderá ser destinada parcela superior a <mark style="background:#fff88f">vinte por cento</mark> do montante a que se refere o inciso II, devendo o eventual excedente ser <mark style="background:#fff88f">distribuído entre os demais participantes</mark>, mantido, em relação a esses, o critério de partilha nele estabelecido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:3331`) — a tabela traz o 10% e o limite de 20%; o **texto literal do art. 159 não está na nota** (só os arts. 157, 160 e 162). Grifei em vermelho o `20%` na linha 3331.
+> > > **Fonte:** `.vault-meta/pdf-md/CF88_EC139_livro.atualizada.md:4216` e `:4222` (CF/88 atualizada até a EC 139).
 
 ### 24/10
 

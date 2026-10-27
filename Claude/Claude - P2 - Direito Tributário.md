@@ -207,3 +207,21 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
+
+### 27/10
+
+> [!question]- 27/10/2026 · P2 - Direito Tributário · Sigilo bancário: informe do art. 5º e exame do art. 6º (análise enxuta do lote 2)
+> **Explicação do Tutor:**
+> O ==informe== dos bancos à União é só uma triagem: <span class="g-cond">não inclui</span> as operações do <mark style="background:#fff88f">próprio poder público</mark> (administrações direta e indireta de todos os entes). Já o resultado do ==exame direto== do Fisco nos livros do banco <span class="g-cond">fica em sigilo</span>, sem prazo para acabar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Informe (art. 5º) | Exame direto (art. 6º) |
+> > | --- | --- | --- |
+> > | Quem recebe | administração tributária da **União** | agentes fiscais de União, Estados, DF e Municípios |
+> > | Precisa de procedimento aberto? | não | sim, **e** exame indispensável |
+> > | O que traz | titular + total mensal | documentos, livros e registros |
+> > | Poder público | **fora** do informe (§ 3º) | — |
+> > | Sigilo | sigilo fiscal (§ 5º) | resultado em sigilo (par. único) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] (`MATERIAS/P2 - Direito Tributário.md:2408`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (27/10)

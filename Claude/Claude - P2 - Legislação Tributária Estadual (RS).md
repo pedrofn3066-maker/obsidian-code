@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 27/10
+
+> [!question]- 27/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: alíquotas específicas, uniformes, fixadas pelos Estados (erro da /aula, lote 5)
+> **Explicação do Tutor:**
+> Nos combustíveis de incidência única a alíquota é ==específica (ad rem)==: valor fixo por unidade de medida, não percentual do preço. É ==uniforme== no país e fixada por <span class="g-comp">deliberação dos Estados e do DF</span>, nem lei de cada Estado, nem resolução do Senado. A CF (art. 155, § 4º, IV, "b") **permite** específica ou *ad valorem*; a LC 192 **escolheu** a específica.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | CF/88, art. 155, § 4º, IV | LC 192/2022, art. 3º, V |
+> > | --- | --- | --- |
+> > | Quem define | deliberação dos Estados e DF | deliberação dos Estados e DF |
+> > | Uniformidade | uniformes, podendo variar por produto | uniformes, podendo variar por produto |
+> > | Tipo | específicas **ou** *ad valorem* | **específicas (*ad rem*)** |
+> > | Redução/restabelecimento | podem ser reduzidas e restabelecidas, sem a anterioridade do exercício (art. 150, III, "b") | podem ser reduzidas e restabelecidas no mesmo exercício, observada a anterioridade nonagesimal (art. 150, III, "c") |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#💭 Dúvidas respondidas]] (27/10)
+
 ### 25/10
 
 > [!question]- 25/10/2026 · Legislação Tributária Estadual (RS) · ITCD: usufruto, instituição e extinção na doação (Lei 8.821, art. 4º, II, "a" e "b")

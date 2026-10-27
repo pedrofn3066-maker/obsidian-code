@@ -1066,7 +1066,7 @@
 > > Gabarito: <mark style="background:#fff88f">base «por dentro»: (V oper − ICMS origem) ÷ (1 − alíquota interna), vezes alíquota interna, menos V oper × alíquota interestadual</mark> (fórmula da LC 190/2022). Não conferi o texto do RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de DIFAL da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1109,7 +1109,7 @@
 > > Gabarito: <mark style="background:#fff88f">antecipação pelo remetente quanto às saídas promovidas por representantes, mandatários, comissários, gestores de negócios ou adquirentes dispensados de inscrição</mark>. Não conferi o RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Substituição tributária — regras gerais e modalidades]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de ST da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1130,7 +1130,7 @@
 > > Gabarito: <mark style="background:#fff88f">crédito do imposto debitado, com prova cabal da devolução e retorno em até 45 dias da saída, na troca</mark>. Não conferi o RICMS/MT.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Não cumulatividade — direito ao crédito]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#Não cumulatividade — direito ao crédito]] — vizinho · heading vazio
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura · o heading de crédito da nota da Bahia está vazio
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 
@@ -1245,7 +1245,7 @@
 > > Gabarito: <mark style="background:#fff88f">Anésio (propriedade transferida), a credora fiduciária e a arrendadora</mark>. Não conferi a Lei 7.301/2000; a nota da Bahia trata do IPVA baiano (Lei 6.348/1991), outra unidade federada.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Vinculação ao Veículo e Responsabilidade (art. 13)]] — vizinho · IPVA da Bahia, não de MT
+> > Vinculação ao Veículo e Responsabilidade (art. 13) (nota da Bahia, arquivada) — vizinho · IPVA da Bahia, não de MT
 > > — lacuna: legislação de Mato Grosso (RICMS/MT, Decreto 2.212/2014, e leis estaduais) fora do cofre; CLAUDE.md: legislação específica de outro concurso não se mistura
 > > **Fonte:** gabarito preliminar da FCC (sem fonte oficial consultada)
 

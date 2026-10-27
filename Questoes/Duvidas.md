@@ -12,6 +12,7 @@ Dúvidas respondidas, por matéria:
 - [[ERRO REFORMA TRIBUTÁRIA#💭 Dúvidas respondidas|Reforma Tributária]]
 - [[ERRO DIREITO CIVIL#💭 Dúvidas respondidas|Direito Civil]]
 - [[ERRO DIREITO EMPRESARIAL#💭 Dúvidas respondidas|Direito Empresarial]]
+- [[ERRO DIREITO PENAL#💭 Dúvidas respondidas|Direito Penal]]
 - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas|Direito Administrativo (LGPD)]]
 - [[ERRO P2 - Fluência de Dados CD#💭 Dúvidas respondidas|Fluência de Dados CD]]
 - [[ERRO Fluência de Dados BD#💭 Dúvidas respondidas|Fluência de Dados BD]]

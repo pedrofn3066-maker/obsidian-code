@@ -921,8 +921,8 @@
 > > **(B)** No item II o crédito (19.000) é maior que o débito (15.600): <mark style="background:#fff88f">saldo credor é consequência normal da não cumulatividade e pode ser mantido na escrita</mark>. **(E)** a CF garante o aproveitamento do crédito na exportação (art. 155, §2º, X, a); **(D)** a LC 87 permite a lei autorizar a manutenção também na isenção; **(A)** a "condição de débito no mesmo Estado" é invenção; **(C)** o item II é saída tributada, sem estorno.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e exportação (alternativa E); o saldo credor da alternativa B não está nessa nota
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1403` (e `:89`, CF art. 155, §2º, XII, f)
+> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e exportação (alternativa E); o saldo credor da alternativa B não está nessa nota
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:1403` (e `:89`, CF art. 155, §2º, XII, f)
 
 ### Q42
 
@@ -941,8 +941,8 @@
 > > **(E)** A CF (art. 155, §1º, na redação da EC 132) manda o ITCMD ser progressivo em razão do **valor da transmissão**; o STF (RE 562.045) entende que a alíquota se gradua pelo **valor do quinhão** recebido por cada herdeiro, e não pelo monte total nem pelo parentesco. **(A)**, **(C)** e **(D)** usam parentesco ou monte total; **(B)** inventa o critério da natureza do herdeiro.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]] — vizinho · progressividade do ITCMD (L844)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:844`; "quinhão": resolução própria (RE 562.045/RS)
+> > Alíquotas (art. 9º) (nota da Bahia, arquivada) — vizinho · progressividade do ITCMD (L844)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:844`; "quinhão": resolução própria (RE 562.045/RS)
 
 ### Q43
 
@@ -992,8 +992,8 @@
 > > [!info] 🔗 Na matéria
 > > [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]] — marcado (callout `Prova anterior`)
 > > [[Sumulas Vinculantes - Direito Tributario]] — vizinho · SV 24
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 105/2001]] — vizinho · o § 4º da LC 105 (inquérito e processo); a regra decisiva é a SV 24 (wiki)
-> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota, com a SV 24 do STF); wiki `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:30`; `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:498`
+> > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] — vizinho · o § 4º da LC 105 (inquérito e processo); a regra decisiva é a SV 24 (wiki)
+> > **Fonte:** cofre `MATERIAS/P1 - Penal.md` (heading acima; o trecho está no callout `Prova anterior` da nota, com a SV 24 do STF); wiki `wiki/concepts/Sumulas Vinculantes - Direito Tributario.md:30`; `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:498`
 
 ### Q45
 
@@ -1035,7 +1035,7 @@
 > > A LC 192/2022 não está no cofre; resolução apoiada no art. 155 da CF e no gabarito preliminar. Não conferi o texto da LC.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 192/22]] — vizinho · heading vazio
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] — vizinho · heading vazio
 > > — lacuna: LC 192/2022
 > > **Fonte:** gabarito preliminar; cofre `MATERIAS/P1 - Direito Constitucional.md:3132` (CF, art. 155, §2º, X)
 
@@ -1062,8 +1062,8 @@
 > > Art. 4º Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:120`
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:120`
 
 ### Q48
 
@@ -1082,8 +1082,8 @@
 > > **(E)** É o texto da LC 24: <mark style="background:#fff88f">os convênios podem dispor que a aplicação de qualquer de suas cláusulas seja limitada a uma ou a algumas Unidades da Federação</mark>. **(A)** a ratificação pode ser expressa **ou tácita** (art. 4º, §2º); **(B)** "unilateralmente" contraria o convênio, e a concessão exige decisão unânime (art. 2º, §2º); **(C)** os convênios obrigam todas as UFs, inclusive as que, convocadas, não se fizeram representar (art. 7º); **(D)** as sanções da LC 24 são fiscais (nulidade do ato, ineficácia do crédito), não perda de mandato.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#- Lei Complementar nº 24/75]] — marcado (callout `Prova anterior`)
-> > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Estadual (BA).md:407`
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] — marcado (callout `Prova anterior`)
+> > **Fonte:** cofre `tag arquivo-sefaz-ba: MATERIAS/P2 - Legislação Tributária Estadual (BA).md:407`
 
 ### Q49
 
@@ -1371,7 +1371,7 @@
 > > Resposta pelo gabarito preliminar. Mercadoria é bem **móvel** (a alternativa E acrescenta "ou imóvel"), o que é regra geral de ICMS, mas o restante não foi lido na lei.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Incidência do ICMS — hipóteses]] — vizinho · incidência do ICMS (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Incidência do ICMS — hipóteses]] — vizinho · incidência do ICMS (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (Lei 11.651/1991)
 > > **Fonte:** gabarito preliminar
 
@@ -1392,7 +1392,7 @@
 > > **(C)** Pelo gabarito preliminar, o fato gerador se dá quando se constata que a mercadoria que entrou em Goiás com documento para outra UF não saiu do Estado. O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Fato gerador — momento da ocorrência]] — vizinho · momento do fato gerador do ICMS (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Fato gerador — momento da ocorrência]] — vizinho · momento do fato gerador do ICMS (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (art. 13)
 > > **Fonte:** gabarito preliminar
 
@@ -1413,7 +1413,7 @@
 > > **(A)** Pelo gabarito preliminar, o CTEG tributa a entrada de mercadoria de outro Estado para uso, consumo ou ativo imobilizado do contribuinte (diferencial de alíquotas). O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás
 > > **Fonte:** gabarito preliminar
 
@@ -1434,7 +1434,7 @@
 > > **(D)** Pelo gabarito preliminar, é a definição do CTEG: subsídio de renúncia de receita relacionado a incentivo em futuras operações das atividades estimuladas. O texto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais e LC 24 (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais e LC 24 (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (benefícios fiscais)
 > > **Fonte:** gabarito preliminar
 
@@ -1455,7 +1455,7 @@
 > > **(E)** Pelo gabarito preliminar, o CTEG assegura a complementação ou a restituição do imposto pago a menor ou a maior por diferença entre a base presumida e a real, nos termos do regulamento (regra do art. 150, §7º, CF e do art. 10 da LC 87). O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#ST — base presumida, MVA, ressarcimento e restituição]] — vizinho · restituição na ST (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#ST — base presumida, MVA, ressarcimento e restituição]] — vizinho · restituição na ST (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (sujeição passiva por ST)
 > > **Fonte:** gabarito preliminar; CF art. 150, §7º
 
@@ -1500,7 +1500,7 @@
 > > A cópia do CTEG que abri (desatualizada) trazia 17% como alíquota interna geral e outros percentuais; não a usei como lastro. Falta conferir na versão vigente.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas internas por mercadoria e serviço]] — vizinho · alíquotas internas (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas internas por mercadoria e serviço]] — vizinho · alíquotas internas (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (alíquotas)
 > > **Fonte:** gabarito preliminar
 
@@ -1521,7 +1521,7 @@
 > > **(C)** Pelo gabarito preliminar, o CTEG manda estornar quando a conta mercadoria apresenta prejuízo, na proporção verificada no fim do exercício ou no encerramento das atividades. **(E)** é a hipótese de crédito (insumo de produto tributado), não de estorno; **(B)** contradiz a ressalva da manutenção autorizada. O texto do CTEG não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e manutenção de crédito (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Vedações ao crédito, estorno e manutenção de crédito]] — vizinho · estorno e manutenção de crédito (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (estorno)
 > > **Fonte:** gabarito preliminar
 
@@ -1542,7 +1542,7 @@
 > > **(A)** Pelo gabarito preliminar, entre as penas do CTEG consta a proibição de transacionar com os órgãos da administração pública estadual. O texto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Infrações e multas — tabela de penalidades]] — vizinho · penalidades (nota da Bahia)
+> > Infrações e multas — tabela de penalidades (nota da Bahia, arquivada) — vizinho · penalidades (nota da Bahia)
 > > — lacuna: Código Tributário do Estado de Goiás (penalidades)
 > > **Fonte:** gabarito preliminar
 
@@ -1563,7 +1563,7 @@
 > > **(B)** Pelo gabarito preliminar, <mark style="background:#fff88f">a EFD é a totalidade das informações em meio digital necessárias à apuração do imposto e de interesse do fisco e da RFB</mark>, definição que acompanha o Ajuste SINIEF 02/09. O texto do Decreto 4.852 não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Escrituração fiscal digital, SPED e arquivos eletrônicos]] — vizinho · EFD (nota da Bahia)
+> > Escrituração fiscal digital, SPED e arquivos eletrônicos (nota da Bahia, arquivada) — vizinho · EFD (nota da Bahia)
 > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] — vizinho · EFD nacional
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
@@ -1585,7 +1585,7 @@
 > > **(D)** Pelo gabarito preliminar, o Fisco pode exigir, mediante notificação, a apresentação de mercadoria, livro, documento, programa, arquivo magnético e outros objetos. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Fiscalização: termo de início, apreensão de mercadorias, poderes e deveres]] — vizinho · poderes do Fisco (nota da Bahia)
+> > Fiscalização: termo de início, apreensão de mercadorias, poderes e deveres (nota da Bahia, arquivada) — vizinho · poderes do Fisco (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
 
@@ -1646,7 +1646,7 @@
 > > **(E)** Pelo gabarito preliminar, o uso dos benefícios é condicionado à regularidade do contribuinte (em dia com as obrigações, sem crédito inscrito em dívida ativa ou com exigibilidade suspensa). O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] — vizinho · benefícios fiscais (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
 
@@ -1667,7 +1667,7 @@
 > > **(C)** Pelo gabarito preliminar, as transações em meio eletrônico devem estar vinculadas à emissão do documento fiscal. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]] — vizinho · obrigações acessórias (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Obrigações acessórias: documentos fiscais, NF-e, CT-e, MDF-e]] — vizinho · obrigações acessórias (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (RCTE-GO)
 > > **Fonte:** gabarito preliminar
 
@@ -1688,7 +1688,7 @@
 > > **(D)** Pelo gabarito preliminar, o DIFAL-SN é a diferença entre a alíquota interna de Goiás e a interestadual da origem, nas aquisições do optante pelo Simples para comercialização, produção rural ou industrialização. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Alíquotas interestaduais e DIFAL (EC 87/2015 e LC 190/2022)]] — vizinho · DIFAL (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (DIFAL-SN)
 > > **Fonte:** gabarito preliminar
 
@@ -1709,7 +1709,7 @@
 > > **(E)** Pelo gabarito preliminar, é substituto o estabelecimento comercial que realiza exclusivamente saídas interestaduais não presenciais a consumidor final (e-commerce), sob regime especial. O texto do Decreto não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Substituição tributária — regras gerais e modalidades]] — vizinho · ST (nota da Bahia)
+> > [[P2 - Legislação Tributária Estadual (RS)#Substituição tributária — regras gerais e modalidades]] — vizinho · ST (nota da Bahia)
 > > — lacuna: Decreto 4.852/1997 (substituição tributária)
 > > **Fonte:** gabarito preliminar
 
@@ -1730,7 +1730,7 @@
 > > **(A)** Pelo gabarito preliminar, cabe Pedido de Revisão Extraordinária, uma única vez, com prova inequívoca do erro do Auditor que tornou a intimação ineficaz. O texto da Lei 16.469 não foi conferido.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Processo administrativo fiscal — RPAF/BA e CONSEF]] — vizinho · processo administrativo fiscal (nota da Bahia)
+> > Processo administrativo fiscal — RPAF/BA e CONSEF (nota da Bahia, arquivada) — vizinho · processo administrativo fiscal (nota da Bahia)
 > > — lacuna: Lei 16.469/2009 (PAT de Goiás)
 > > **Fonte:** gabarito preliminar
 
@@ -1792,6 +1792,6 @@
 > > **Gabarito preliminar E (Francisco, 26.100); minha resolução C (Débora, 9.900).** Não consegui chegar aos 26.100 por nenhuma leitura razoável (nem somando doações sucessivas). A tabela de alíquotas vem de fonte secundária e precisa ser conferida no CTEG (art. 77 e 77-A). Há recurso público pedindo a alteração para C. Falta conferir no gabarito definitivo.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#ITD — transmissão causa mortis e doação (COTEB)]] — vizinho · ITD na nota da Bahia
+> > ITD — transmissão causa mortis e doação (COTEB) (nota da Bahia, arquivada) — vizinho · ITD na nota da Bahia
 > > [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]] — vizinho · competência espacial do ITCMD (móvel: domicílio do doador)
 > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3138`; internet https://www.itcmd.com.br/go (alíquotas, secundária); recurso público https://concursos.estrategia.com/portal/concurso-sefaz-go-2026-recursos-gabarito-prova-objetiva/

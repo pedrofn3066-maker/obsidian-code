@@ -3483,7 +3483,7 @@ O ITCMD incide sobre a transmissão de quaisquer bens ou direitos **com valor ec
 > § 3º A ocorrência do fato gerador na transmissão causa mortis independe da instauração de inventário ou arrolamento, judicial ou extrajudicial.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Fato Gerador, Doação e Não Incidência (arts. 1º-3º)]] — a lei baiana do ITD, para comparar com a norma geral.
+> - Fato Gerador, Doação e Não Incidência (arts. 1º-3º) (nota da Bahia, arquivada) — a lei baiana do ITD, para comparar com a norma geral.
 > - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]] — as definições de doação, sucessor e trust que este artigo usa.
 
 ## ITCMD: imunidades e não incidência (arts. 149 e 150)
@@ -3700,7 +3700,7 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, base de cálculo em bem financiado ou de consórcio, com e sem seguro prestamista (art. 153).
-> - [[P2 - Legislação Tributária Estadual (BA)#Base de Cálculo (art. 10)]] — a base de cálculo na lei baiana, para comparar.
+> - Base de Cálculo (art. 10) (nota da Bahia, arquivada) — a base de cálculo na lei baiana, para comparar.
 
 ## ITCMD: alíquota e contribuintes (arts. 156 e 157)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -3732,8 +3732,8 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > II - na transmissão por doação, o donatário.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]] — as alíquotas do ITD baiano.
-> - [[P2 - Legislação Tributária Estadual (BA)#Contribuinte e Responsáveis (arts. 5º-7º)]] — contribuinte e responsáveis na lei baiana.
+> - Alíquotas (art. 9º) (nota da Bahia, arquivada) — as alíquotas do ITD baiano.
+> - Contribuinte e Responsáveis (arts. 5º-7º) (nota da Bahia, arquivada) — contribuinte e responsáveis na lei baiana.
 
 ## ITCMD: sujeição ativa, competência por bem (arts. 158 e 159)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -3799,7 +3799,7 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, competência sobre bens móveis por domicílio, inclusive com pluralidade de domicílios (art. 159).
-> - [[P2 - Legislação Tributária Estadual (BA)#Local da Transmissão ou Doação (art. 8º)]] — onde a lei baiana trata a mesma competência.
+> - Local da Transmissão ou Doação (art. 8º) (nota da Bahia, arquivada) — onde a lei baiana trata a mesma competência.
 > - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — o fundamento constitucional da competência por domicílio e situação.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q8 (Específicos), Q14 (Específicos)
@@ -3855,4 +3855,4 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > Art. 164 Os Estados e o Distrito Federal poderão, mediante convênio, promover a padronização de obrigações acessórias e de metodologias para apuração da base de cálculo do ITCMD.
 
 > [!info]- Ponte
-> - [[P2 - Legislação Tributária Estadual (BA)#Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12)]] — o cálculo e o lançamento do ITD na lei baiana.
+> - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada) — o cálculo e o lançamento do ITD na lei baiana.

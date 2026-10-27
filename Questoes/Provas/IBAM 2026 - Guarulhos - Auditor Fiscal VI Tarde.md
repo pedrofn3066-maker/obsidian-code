@@ -85,7 +85,7 @@
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]] — vizinho
-> > [[P2 - Legislação Tributária Estadual (BA)#Alíquotas (art. 9º)]] — vizinho
+> > Alíquotas (art. 9º) (nota da Bahia, arquivada) — vizinho
 > > **Fonte:** cofre: MATERIAS/P2 - Reforma Tributária.md:336 e :354-356 (art. 155, §1º, II literal); inciso VI (progressivo) e IV (Senado) confirmados só em fontes secundárias (https://www.conjur.com.br/2024-jan-09/impactos-da-reforma-tributaria-do-itcmd-nos-planejamentos-sucessorios/ e https://netcpa.com.br/colunas/reforma-tributaria-e-itcmd/22159); Planalto não abriu (ECONNRESET), texto literal do VI não conferido
 
 ### Q85

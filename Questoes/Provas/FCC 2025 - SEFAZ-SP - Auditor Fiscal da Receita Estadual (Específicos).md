@@ -613,7 +613,7 @@
 > > rol/lista fechada (classificação minha, padrão de 1 prova, não confirmado).
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Legislação Tributária Estadual (BA)#Estrutura normativa: CF art. 155, LC 87/96, LC 24/75, Lei 7.014/96, RICMS/BA (Dec. 13.780/2012), COTEB]] — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
+> > Estrutura normativa: CF art. 155, LC 87/96, LC 24/75, Lei 7.014/96, RICMS/BA (Dec. 13.780/2012), COTEB (nota da Bahia, arquivada) — vizinho · tema mais próximo; sem marca (a nota não traz o dispositivo que decide, ou a questão depende do texto-base)
 > > **Fonte:** resolução própria (o cofre não decide)
 
 ### Q29

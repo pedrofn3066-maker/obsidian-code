@@ -56,7 +56,7 @@ NOTA_BLOCO = {
     "P2 - Contabilidade Avançada e de Custos": "Cont. Avançada e de Custos",
     "P2 - Direito Tributário": "Direito Tributário",
     "P2 - Reforma Tributária": "Direito Tributário",
-    "P2 - Legislação Tributária Estadual (BA)": "Legislação Tributária",
+    "P2 - Legislação Tributária Estadual (RS)": "Legislação Tributária",
     "P2 - Finanças Públicas": "Finanças Públicas",
     "P2 - Fluência de Dados BD": "Fluência de Dados",
     "P2 - Fluência de Dados CD": "Fluência de Dados",

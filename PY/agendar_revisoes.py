@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-agendar_revisoes.py — motor de revisão por tags para o cofre SEFAZ-BA
+agendar_revisoes.py — motor de revisão por tags para o cofre nexus
 
 O QUE FAZ
 ---------
@@ -66,7 +66,7 @@ PASTAS_IGNORADAS = {".obsidian", ".smart-env", ".trash", ".git", "Excalidraw"}
 
 # Arquivos ignorados: painéis (contêm nomes de tags dentro de queries) e a
 # documentação da taxonomia. Marcá-los quebraria as próprias consultas.
-ARQUIVOS_IGNORADOS = {"SEFAZ BA.md", "PAINEL.md", "TAGs.md", "COMO USAR.md"}
+ARQUIVOS_IGNORADOS = {"PAINEL.md", "TAGs.md", "COMO USAR.md"}
 
 # ---------------------------------------------------------------------------
 
