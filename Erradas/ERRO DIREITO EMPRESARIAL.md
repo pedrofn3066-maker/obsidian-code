@@ -1,0 +1,302 @@
+---
+materia: Direito Empresarial
+tipo: caderno-de-erros
+tags:
+---
+# 📉 Caderno de Erros: Direito Empresarial
+
+> [!info] Regra de Ouro
+> Copie apenas o estritamente necessário. O objetivo não é reescrever a aula, é registrar a "pegadinha" da banca e a lacuna do seu conhecimento.
+
+> [!note] Nota de matéria: [[P1 - Direito Empresarial]]
+> A nota foi criada em 27/10/2026 e cobre, por ora, a Lei 11.101/2005 (Bloco E), os institutos complementares (Bloco C: registro, nome, prepostos e escrituração), as sociedades (Bloco B), o empresário e o estabelecimento (Bloco A), a S.A. (Bloco D) e a desconsideração da personalidade (Bloco F).
+
+---
+
+## 🎯 Mapeamento de Pontos Cegos
+*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
+- **Conteúdo de verdade (2+ erros no mesmo ponto), caderno C01 DEMP do Guruja, 27/10:** (1) **Sociedade em conta de participação, arts. 991 a 996** (duas erradas, #660062 e #292034): trocou duas vezes a **personalidade jurídica** (a inscrição do contrato **não** a confere, art. 993) e, no #292034, errou quem exerce a atividade (o sócio **ostensivo**, art. 991) e quem a falência dissolve (também o ostensivo, art. 994, § 2º). (2) **Escrituração, arts. 1.179 a 1.195** (duas erradas, #400193 e #264862): fichas **podem** substituir o Diário por Balancetes Diários e Balanços (art. 1.185), e o valor probatório dos livros tem condição que a questão sem comentário embaralha. (3) **Quando nasce a personalidade jurídica** aparece em três questões diferentes (#279773, #660062, #292034): sociedade empresária adquire personalidade com a **inscrição no registro próprio** (art. 985), e a sociedade em conta de participação **nunca** adquire por inscrição.
+- **Nota do cofre:** seis das sete questões cobraram **Código Civil literal** (a #264862 veio sem comentário do TEC e foi conferida no art. 226; arts. 985, 987, 989, 991, 993 a 996, 1.006, 1.007, 1.055, 1.150 a 1.154, 1.172, 1.181 a 1.185). Registro, prepostos, escrituração (Bloco C), sociedade em comum, conta de participação e sociedade simples (Bloco B) já estão em [[P1 - Direito Empresarial]].
+- **Padrão de comportamento:** não identificado. O JSON traz só as 7 erradas, sem o total do caderno, então não dá para medir acerto geral nem afirmar erro de atenção.
+
+---
+
+## 💭 Dúvidas respondidas
+
+*(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 27/10
+
+> [!calendar]- 📅 27/10/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Procurador de Contas, TCE-CE, 2015) — Registro: onde cada tipo se vincula e quando nasce a personalidade
+> > Considere as seguintes proposições acerca do registro da empresa:
+> >
+> > I. Entre outras atribuições, cabe ao órgão incumbido do registro verificar a regularidade das publicações determinadas em lei.
+> > II. O ato sujeito a registro, ressalvadas disposições especiais da lei, não pode, antes do cumprimento das respectivas formalidades, ser oposto a terceiro, salvo prova de que este o conhecia.
+> > III. A sociedade empresária vincula-se ao Registro Civil das Pessoas Jurídicas.
+> > IV. Cumpre à autoridade competente, antes de efetivar o registro, verificar a legitimidade do signatário do requerimento, mas não a sua autenticidade.
+> > V. O registro é pressuposto para a constituição regular da sociedade empresária, mas a aquisição de personalidade jurídica somente ocorre com a sua inscrição no Cadastro Nacional de Pessoas Jurídicas − CNPJ.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) IV e V.
+> > (B) I e III.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e V.</mark>
+> > (D) III e IV.
+> > (E) <mark style="background:#affad1">I e II.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os itens I e II são cópia dos <span class="g-num">arts. 1.152 e 1.154</span> do CC. O V erra porque a sociedade <mark style="background:#fff88f">adquire personalidade jurídica com a inscrição dos atos constitutivos no registro próprio</mark> (<span class="g-num">art. 985</span>), e não com o CNPJ. Você acertou o II, mas aceitou o V e deixou de marcar o I.
+> > >
+> > > **(III)** a sociedade empresária vincula-se ao <span class="g-comp">Registro Público de Empresas Mercantis (Juntas Comerciais)</span>; o Registro Civil das Pessoas Jurídicas é da <span class="g-comp">sociedade simples</span> (art. 1.150). **(IV)** a autoridade verifica a <span class="g-cond">autenticidade e a legitimidade</span> do signatário (art. 1.153), não só a legitimidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Registro | Base |
+> > > | --- | --- | --- |
+> > > | Empresário e sociedade empresária | Registro Público de Empresas Mercantis (Juntas Comerciais) | art. 1.150 |
+> > > | Sociedade simples | Registro Civil das Pessoas Jurídicas | art. 1.150 |
+> > > | Sociedade simples que adota tipo de sociedade empresária | RCPJ, seguindo as normas do registro de empresas | art. 1.150 |
+> > > | Autoridade do registro | verifica **autenticidade e legitimidade** do signatário | art. 1.153 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o registro de cada tipo (Junta × RCPJ), cortar um dever da autoridade com "mas não" e fazer o CNPJ parecer o ato que dá personalidade.
+> >
+> > > [!tip] 💡 Macete
+> > > Personalidade nasce da **inscrição no registro próprio**, não do CNPJ.
+> >
+> > > [!quote]- 📜 Texto literal (via comentário do TEC)
+> > > **Art. 1.150.** O empresário e a sociedade empresária vinculam-se ao <span class="g-comp">Registro Público de Empresas Mercantis</span> a cargo das Juntas Comerciais, e a <span class="g-comp">sociedade simples ao Registro Civil das Pessoas Jurídicas</span>, o qual deverá obedecer às normas fixadas para aquele registro, se a sociedade simples adotar um dos tipos de sociedade empresária.
+> > > **Art. 1.153.** Cumpre à autoridade competente, antes de efetivar o registro, verificar a <span class="g-cond">autenticidade e a legitimidade</span> do signatário do requerimento, bem como fiscalizar a observância das prescrições legais concernentes ao ato ou aos documentos apresentados.
+> > > **Art. 985.** A sociedade adquire <mark style="background:#fff88f">personalidade jurídica com a inscrição, no registro próprio</mark> e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#279773), arts. 985, 1.150, 1.152, 1.153 e 1.154 do CC.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz do Trabalho, TRT 24ª Região, 2014) — Gerente é o preposto permanente
+> > Considera-se gerente
+> >
+> > (A) o sócio majoritário nas sociedades limitadas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o representante legal da sociedade.</mark>
+> > (C) somente o preposto permanente no exercício da empresa, em sua sede.
+> > (D) <mark style="background:#affad1">o preposto permanente no exercício da empresa, na sede desta, ou em sucursal, filial ou agência.</mark>
+> > (E) qualquer empregado que, mesmo eventualmente, estiver na sede da empresa, executando as ordens do empresário.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Gerente é o <mark style="background:#fff88f">preposto permanente no exercício da empresa</mark>, na sede <span class="g-cond">ou em sucursal, filial ou agência</span> (<span class="g-num">art. 1.172</span>). É um auxiliar do empresário, a quem ele confia a chefia do dia a dia, não o sócio nem o representante legal.
+> > >
+> > > **(A)** e **(B)** trocam o preposto por sócio ou representante legal. **(C)** acrescenta "somente" e corta a filial, a sucursal e a agência. **(E)** exige permanência, e o item admite o empregado "eventual".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o **perfil** do gerente (sócio, representante legal) e mexer em dois detalhes da definição: **permanente** (não eventual) e **local** (sede, sucursal, filial ou agência).
+> >
+> > > [!tip] 💡 Macete
+> > > Gerente = preposto **permanente**, na sede **ou** na filial.
+> >
+> > > [!quote]- 📜 Texto literal — art. 1.172, CC
+> > > **Art. 1.172.** Considera-se gerente o <mark style="background:#fff88f">preposto permanente</mark> no exercício da empresa, <span class="g-cond">na sede desta, ou em sucursal, filial ou agência</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Prepostos e gerente]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#250955), art. 1.172 do CC.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Auditor Fiscal da Receita Estadual, SEFAZ MA, 2016) — Escrituração: fichas, autenticação e balanço no Diário
+> > À vista das normas do Código Civil, considere as seguintes proposições acerca da escrituração das empresas e sociedades empresárias:
+> >
+> > I. Além dos demais livros exigidos por lei, é indispensável o Diário, sendo vedada, em qualquer hipótese, sua substituição pelo livro Balancetes Diários e Balanços.
+> > II. É permitida a autenticação dos livros obrigatórios, mesmo que o empresário ou sociedade empresária ainda não estejam inscritos no Registro Público de Empresas Mercantis.
+> > III. Salvo disposição especial de lei, os livros obrigatórios devem, necessariamente, ser autenticados no Registro Público de Empresas Mercantis antes de postos em uso.
+> > IV. A adoção de fichas dispensa o uso de livro apropriado para o lançamento do balanço patrimonial e do de resultado econômico.
+> > V. São lançados no Diário o balanço patrimonial e o de resultado econômico, devendo ambos ser assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) I e II.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e III.</mark>
+> > (C) II e IV.
+> > (D) <mark style="background:#affad1">III e V.</mark>
+> > (E) IV e V.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > III e V são literais (<span class="g-num">arts. 1.181 e 1.184, § 2º</span>). O I erra no <span class="g-cond">"em qualquer hipótese"</span>: quem adota o <mark style="background:#fff88f">sistema de fichas de lançamentos pode substituir o Diário</mark> por Balancetes Diários e Balanços (<span class="g-num">art. 1.185</span>). Você acertou o III e caiu no I.
+> > >
+> > > **(II)** a autenticação <span class="g-cond">não se faz sem que o empresário ou a sociedade esteja inscrito</span> (art. 1.181, parágrafo único). **(IV)** as fichas <span class="g-cond">não dispensam</span> o livro apropriado do balanço e do resultado econômico (art. 1.180, parágrafo único).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Veredito | Base |
+> > > | --- | --- | --- |
+> > > | I | errado: com fichas, o Diário pode ser substituído | art. 1.185 |
+> > > | II | errado: sem inscrição, não autentica livro obrigatório | art. 1.181, p. único |
+> > > | III | certo: livros obrigatórios são autenticados antes do uso | art. 1.181, caput |
+> > > | IV | errado: fichas não dispensam o livro do balanço e do resultado | art. 1.180, p. único |
+> > > | V | certo: balanço e resultado vão no Diário, assinados pelo contabilista e pelo empresário | art. 1.184, § 2º |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Absoluto que corta uma exceção legal ("vedada, em qualquer hipótese", item I) e inversão de verbo ("dispensa" no lugar de "não dispensa", item IV).
+> >
+> > > [!tip] 💡 Macete
+> > > Fichas: trocam o **Diário** por Balancetes e Balanços, mas **não** dispensam o livro do balanço e do resultado.
+> >
+> > > [!quote]- 📜 Texto literal (via comentário do TEC)
+> > > **Art. 1.185.** O empresário ou sociedade empresária que <span class="g-cond">adotar o sistema de fichas de lançamentos poderá substituir</span> o livro Diário pelo livro Balancetes Diários e Balanços, observadas as mesmas formalidades extrínsecas exigidas para aquele.
+> > > **Art. 1.181.** Salvo disposição especial de lei, os livros obrigatórios e, se for o caso, as fichas, <mark style="background:#fff88f">antes de postos em uso, devem ser autenticados no Registro Público de Empresas Mercantis</mark>. Parágrafo único. A autenticação <span class="g-cond">não se fará sem que esteja inscrito o empresário</span>, ou a sociedade empresária, que poderá fazer autenticar livros não obrigatórios.
+> > > **Art. 1.180, parágrafo único.** A adoção de fichas <span class="g-cond">não dispensa</span> o uso de livro apropriado para o lançamento do balanço patrimonial e do de resultado econômico.
+> > > **Art. 1.184, § 2º.** Serão lançados no Diário o balanço patrimonial e o de resultado econômico, devendo ambos ser assinados por técnico em Ciências Contábeis legalmente habilitado e pelo empresário ou sociedade empresária.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#400193), arts. 1.180, 1.181, 1.184 e 1.185 do CC.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz Estadual, TJ GO, 2015) — Livros e fichas como prova a favor do empresário
+> > Acerca dos livros e fichas dos empresários e sociedades, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">fazem prova contra as pessoas a que pertencem, mas não em seu favor.</mark>
+> > (B) a prova deles resultantes é bastante mesmo nos casos em que a lei exige escritura pública, já que se equiparam a documentos públicos.
+> > (C) <mark style="background:#affad1">quando escriturados sem vício extrínseco ou intrínseco, fazem prova a favor das pessoas a que pertencem, mas desde que confirmados por outros subsídios.</mark>
+> > (D) a prova deles resultantes pode ser ilidida pela comprovação da falsidade dos lançamentos, mas não da sua inexatidão.
+> > (E) não fazem prova senão depois de homologados pela Junta Comercial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Os livros e fichas fazem prova **contra** quem os escriturou e também **a favor**, mas só quando escriturados <span class="g-cond">sem vício extrínseco ou intrínseco</span> e <mark style="background:#fff88f">confirmados por outros subsídios</mark>. A alternativa A erra por dizer que nunca provam em favor do dono.
+> > >
+> > >
+> > > **(B)** a prova dos livros <span class="g-cond">não é bastante</span> quando a lei exige escritura pública ou escrito particular com requisitos especiais (art. 226, parágrafo único). **(D)** pode ser ilidida pela falsidade **ou pela inexatidão** dos lançamentos, e não só pela falsidade. **(E)** o art. 226 não exige homologação pela Junta Comercial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cortar uma condição ("nunca a favor", "só a falsidade") e inventar uma exigência que a lei não faz (homologação pela Junta).
+> >
+> > > [!quote]- 📜 Texto literal — art. 226, CC (Planalto, compilado)
+> > > **Art. 226.** Os livros e fichas dos empresários e sociedades provam <span class="g-comp">contra as pessoas a que pertencem</span>, e, <mark style="background:#fff88f">em seu favor, quando, escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios</mark>.
+> > > **Parágrafo único.** A prova resultante dos livros e fichas <span class="g-cond">não é bastante</span> nos casos em que a lei exige escritura pública, ou escrito particular revestido de requisitos especiais, e pode ser ilidida pela comprovação da <span class="g-cond">falsidade ou inexatidão</span> dos lançamentos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Exame dos livros: sigilo, Fisco e valor de prova]] — **está na nota** (Bloco C, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** gabarito do TEC (#264862), sem comentário; texto do art. 226 conferido em `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, compilado).md:2132`.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Auditor Fiscal de Tributos I, Pref. São Luís, 2018) — Sociedades não personificadas: em comum × em conta de participação
+> > Nas sociedades não personificadas,
+> >
+> > (A) <mark style="background:#affad1">os bens sociais, nas sociedades em comum, respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.</mark>
+> > (B) na sociedade em comum, os sócios, nas relações entre si ou com terceiros, podem provar a existência da sociedade por todos os meios de prova admitidos em direito, mas os terceiros só podem prová-la por escrito.
+> > (C) a constituição da sociedade em conta de participação independe de formalidade, mas só pode provar-se documentalmente.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o contrato social da sociedade em conta de participação produz efeito somente entre os sócios, mas a eventual inscrição de seu instrumento em qualquer registro confere personalidade jurídica à sociedade.</mark>
+> > (E) na sociedade em conta de participação, como regra o sócio ostensivo pode admitir livremente novo sócio sem anuência expressa dos demais, por ser quem exerce a atividade constitutiva do objeto social.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na sociedade em comum, <mark style="background:#fff88f">os bens sociais respondem pelos atos de gestão de qualquer sócio</mark>, e o pacto que limita poderes só vale contra o terceiro que o <span class="g-cond">conheça ou deva conhecer</span> (<span class="g-num">art. 989</span>). A D erra no final: na conta de participação a <span class="g-cond">inscrição do contrato em qualquer registro não confere personalidade jurídica</span> (<span class="g-num">art. 993</span>).
+> > >
+> > > **(B)** inverte quem prova só por escrito: são os **sócios** (os terceiros provam de qualquer modo), art. 987. **(C)** a conta de participação se prova por **todos os meios de direito**, art. 992. **(E)** o ostensivo **não** admite novo sócio sem consentimento expresso dos demais, salvo estipulação em contrário, art. 995.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Sociedade em comum | Sociedade em conta de participação |
+> > > | --- | --- | --- |
+> > > | Prova | sócios: **só por escrito**; terceiros: **qualquer modo** (art. 987) | **qualquer meio de direito**, sem formalidade (art. 992) |
+> > > | Personalidade | não tem | **inscrição não confere** (art. 993) |
+> > > | Responsabilidade | bens sociais respondem pelos atos de gestão de qualquer sócio (art. 989) | atividade só do sócio **ostensivo**, em nome e responsabilidade próprios (art. 991) |
+> > > | Novo sócio | (não cobrado) | ostensivo **não** admite sem consentimento expresso dos demais, salvo estipulação em contrário (art. 995) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter quem pode provar por qualquer meio (sócios × terceiros) e atribuir personalidade à sociedade em conta de participação por causa da inscrição. Essa troca de personalidade é a mesma do item V da primeira entrada deste dia.
+> >
+> > > [!quote]- 📜 Texto literal (via comentário do TEC)
+> > > **Art. 989.** Os bens sociais respondem pelos atos de gestão praticados por qualquer dos sócios, salvo pacto expresso limitativo de poderes, que somente terá eficácia contra o terceiro que o conheça ou deva conhecer.
+> > > **Art. 987.** Os sócios, nas relações entre si ou com terceiros, <span class="g-cond">somente por escrito</span> podem provar a existência da sociedade, mas os terceiros podem prová-la de qualquer modo.
+> > > **Art. 993.** O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro <mark style="background:#fff88f">não confere personalidade jurídica</mark> à sociedade.
+> > > **Art. 995.** Salvo estipulação em contrário, o sócio ostensivo não pode admitir novo sócio sem o <span class="g-cond">consentimento expresso dos demais</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota** (Bloco B, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#660062), arts. 987, 989, 991, 992, 993 e 995 do CC.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz Estadual, TJ RR, 2015) — Sociedade em conta de participação: quem exerce a atividade e o que a dissolve
+> > Analise as seguintes proposições acerca da sociedade em conta de participação:
+> >
+> > I. Com a inscrição do seu contrato social no registro competente, adquire personalidade jurídica.
+> > II. A atividade constitutiva do seu objeto social é exercida unicamente pelo sócio participante, em nome individual e sob responsabilidade própria e exclusiva dele.
+> > III. Sua constituição independe de qualquer formalidade e se prova por todos os meios de direito.
+> > IV. É dissolvida de pleno direito em caso de falência do sócio participante.
+> > V. É regida subsidiariamente pelas normas que disciplinam a sociedade simples, e a sua liquidação rege-se pelas normas relativas à prestação de contas, na forma da lei processual.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) I e II.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e III.</mark>
+> > (C) II e IV.
+> > (D) <mark style="background:#affad1">III e V.</mark>
+> > (E) IV e V.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > III e V são literais (<span class="g-num">arts. 992 e 996</span>). O I erra porque a sociedade em conta de participação é <mark style="background:#fff88f">não personificada</mark>: a inscrição do contrato não lhe dá personalidade (<span class="g-num">art. 993</span>, citado no comentário da questão #660062). Você acertou o III e aceitou o I.
+> > >
+> > > **(II)** a atividade é exercida só pelo sócio <span class="g-comp">ostensivo</span>, e não pelo participante (art. 991). **(IV)** quem dissolve a sociedade ao falir é o sócio <span class="g-comp">ostensivo</span>, cujo saldo da conta vira crédito quirografário (art. 994, § 2º), e não o participante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar **ostensivo** por **participante** nos itens II e IV, e dar personalidade à sociedade em conta de participação (I). Em conta de participação, quem aparece e responde é o ostensivo; o participante só divide o resultado.
+> >
+> > > [!tip] 💡 Macete
+> > > **Ostensivo** = o que aparece: exerce a atividade, responde sozinho e, se falir, dissolve a sociedade.
+> >
+> > > [!quote]- 📜 Texto literal (via comentário do TEC)
+> > > **Art. 991.** Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo sócio <span class="g-comp">ostensivo</span>, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
+> > > **Art. 992.** A constituição da sociedade em conta de participação independe de qualquer formalidade e pode provar-se por todos os meios de direito.
+> > > **Art. 994, § 2º.** A falência do sócio <span class="g-comp">ostensivo</span> acarreta a dissolução da sociedade e a liquidação da respectiva conta, cujo saldo constituirá crédito quirografário.
+> > > **Art. 996.** Aplica-se à sociedade em conta de participação, subsidiariamente e no que com ela for compatível, o disposto para a sociedade simples, e a sua liquidação rege-se pelas normas relativas à prestação de contas, na forma da lei processual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota** (Bloco B, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#292034), arts. 991, 992, 994, § 2º, e 996 do CC; art. 993 conforme o comentário do #660062.
+>
+> > [!question]- 27/10 (mesma captura, sem hora registrada) · Direito Empresarial · FCC (Juiz do Trabalho, CSJT, 2017) — Sociedade simples: sócio de serviços, lucros e integralização
+> > Jorge pretende celebrar contrato de sociedade com seus dois irmãos, Jaime e Jerônimo, sendo certo que Jorge pretende que sua contribuição para a formação da sociedade consista em prestação de serviços, ao passo que Jaime e Jerônimo integralizarão suas respectivas participações de 60% e 40% das quotas de capital, por meio de depósito de dinheiro para o caixa da sociedade. Diante de tais fatos, considere:
+> >
+> > I. Jorge, caso o contrato social seja silente acerca da exclusividade na prestação de serviços para a sociedade dos três irmãos, poderá, sem prejuízo de seus lucros, havendo compatibilidade de horários, empregar-se em atividade estranha à sociedade.
+> > II. O contrato social celebrado pelos três irmãos, que poderá ser instrumentalizado tanto de forma pública quanto particular, deverá mencionar as prestações a que Jorge se obriga.
+> > III. Com relação à participação dos lucros e das perdas, ressalvada estipulação em contrário, Jaime e Jerônimo participarão na proporção das respectivas quotas, ao passo que Jorge terá participação igual à do seu irmão Jerônimo, sócio com menor participação no capital.
+> > IV. Tendo em conta a forma de integralização do capital social, os três irmãos poderão celebrar contrato de sociedade simples, mas não poderão celebrar validamente contrato de sociedade empresária limitada.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (B) I e III.
+> > (C) I e IV.
+> > (D) II e III.
+> > (E) <mark style="background:#affad1">II e IV.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > II e IV estão certos. O I erra: o sócio cuja contribuição é **serviço** <mark style="background:#fff88f">não pode, salvo convenção em contrário, empregar-se em atividade estranha à sociedade</mark>, sob pena de perder os lucros e ser excluído (<span class="g-num">art. 1.006</span>). Você acertou o II e aceitou o I.
+> > >
+> > > **(III)** Jorge participa dos lucros na proporção da <span class="g-cond">média do valor das quotas</span> (art. 1.007), e não "igual à do menor sócio". **(IV)** serviço como contribuição cabe na sociedade simples (art. 997, V), mas a limitada <span class="g-cond">veda</span> contribuição em prestação de serviços (art. 1.055, § 2º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Sociedade simples | Sociedade limitada |
+> > > | --- | --- | --- |
+> > > | Contribuição em serviços | **permitida**; o contrato menciona as prestações (art. 997, V) | **vedada** (art. 1.055, § 2º) |
+> > > | Sócio de serviços e atividade estranha | só se o contrato convencionar; senão, perde lucros e pode ser excluído (art. 1.006) | (não cobrado) |
+> > > | Lucros do sócio de serviços | proporção da **média do valor das quotas** (art. 1.007) | (não cobrado) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter a **regra pela exceção** ("poderá empregar-se se o contrato silenciar", quando o silêncio proíbe) e trocar a base do lucro (média das quotas × menor sócio). O item IV usa o contraste simples × limitada, que a banca repete.
+> >
+> > > [!quote]- 📜 Texto literal (via comentário do TEC)
+> > > **Art. 1.006.** O sócio, cuja contribuição consista em serviços, <span class="g-cond">não pode, salvo convenção em contrário, empregar-se em atividade estranha à sociedade</span>, sob pena de ser privado de seus lucros e dela excluído.
+> > > **Art. 1.007.** Salvo estipulação em contrário, o sócio participa dos lucros e das perdas, na proporção das respectivas quotas, mas aquele, cuja contribuição consiste em serviços, somente participa dos lucros <span class="g-cond">na proporção da média do valor das quotas</span>.
+> > > **Art. 997, V.** O contrato mencionará <span class="g-cond">as prestações a que se obriga o sócio, cuja contribuição consista em serviços</span>.
+> > > **Art. 1.055, § 2º.** É <span class="g-cond">vedada</span> contribuição que consista em prestação de serviços.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Sociedade simples: contrato, sócios e partilha dos resultados]] — **está na nota** (Bloco B, 27/10/2026); sem grifo vermelho.
+> > > **Fonte:** comentário do TEC (#537190), arts. 997, V, 1.006, 1.007 e 1.055, § 2º, do CC.
