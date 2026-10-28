@@ -8,6 +8,58 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/10
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: quadro geral dos arts. 2º a 6º (erro da /aula, lote 11)
+> **Explicação do Tutor:**
+> Erro: tratei como falsa a regra do ==Estado do consumo== para derivados de petróleo. O quadro abaixo junta o que a LC 192 decide, em ordem de pergunta: **o que** é combustível (art. 2º), **quem** paga e **quando** (arts. 4º e 5º), **a quem** cabe (art. 3º) e **como** se fixa e se incentiva (arts. 3º, V, e 6º).
+>
+> > [!example]- 📊 Quadro de Confronto — LC 192/2022 numa página
+> > | Pergunta | Regra | Dispositivo |
+> > | --- | --- | --- |
+> > | Quais combustíveis? | gasolina e correntes, etanol anidro, diesel e correntes, biodiesel, GLP (inclusive o derivado do gás natural) | art. 2º |
+> > | Suspensão para insumo petroquímico | convênio (LC 24/75), com 2/3 das UFs **e** 1/3 de cada uma das 5 regiões | art. 2º, §§ 2º e 3º |
+> > | Quem é contribuinte? | produtor, equiparados (inclui residual, formuladores, centrais petroquímicas, bases de refinaria) e importador | art. 4º |
+> > | Quando nasce o fato gerador? | saída do estabelecimento; na importação, desembaraço aduaneiro | art. 5º |
+> > | Derivado de petróleo | Estado do **consumo** | art. 3º, II |
+> > | Não derivado, entre contribuintes (interestadual) | **repartido** origem × destino, na proporção das demais mercadorias | art. 3º, III |
+> > | Não derivado, a não contribuinte (interestadual) | **origem** | art. 3º, IV |
+> > | Não incidência de operação que destina a outro Estado petróleo, combustível, energia | **não se aplica** | art. 3º, I |
+> > | Alíquotas | deliberação dos Estados e DF; **uniformes** (podem variar por produto); **específicas (ad rem)**; podem ser reduzidas e restabelecidas no mesmo exercício | art. 3º, V |
+> > | Incentivos fiscais | LC 24/75 | art. 6º, § 2º |
+> > | Equiparação e retenção | admitidas equiparação a produtor e atribuição da retenção a contribuinte ou depositário | art. 6º, § 1º |
+> > | Compensação entre entes | serão instituídos mecanismos, como câmara de compensação | art. 6º, § 3º |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#💭 Dúvidas respondidas]] (28/10)
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · ITCD: bens no exterior, ADI 6.825 e revogação no regulamento (erro da /aula, lote 10)
+> **Explicação do Tutor:**
+> Sem ==Lei Complementar federal== (CF, art. 155, § 1º, III), nenhum Estado pode exigir ITCD sobre transmissões com inventário ou doador no exterior. O STF barrou a cobrança gaúcha na <span class="g-comp">ADI 6.825</span>. Diante disso, o Poder Executivo do RS editou o <span class="g-cond">Decreto nº 56.480/2022</span>, que **revogou expressamente** os incisos III e V do art. 2º do Decreto 33.156/89. Decreto não pode "suprir" ausência de lei complementar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação com Exterior | Lei 8.821/89 (art. 3º) | Regulamento (Dec. 33.156/89, art. 2º) |
+> > | --- | --- | --- |
+> > | Inventário ou "de cujus" no exterior (bens móveis) | Declarado inconstitucional (ADI 6.825) | ==Revogado== pelo Dec. 56.480/2022 |
+> > | Doador no exterior e donatário no RS (bens móveis) | Declarado inconstitucional (ADI 6.825) | ==Revogado== pelo Dec. 56.480/2022 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `:6367-6368`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#💭 Dúvidas respondidas]] (28/10)
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: venda interestadual a não contribuinte fica na origem (erro da /aula, lote 9)
+> **Explicação do Tutor:**
+> Na incidência única dos combustíveis, três regras. Derivados de petróleo: o imposto vai ao ==Estado do consumo==. Os demais, **entre contribuintes**: ==repartido== entre origem e destino. Os demais, **a não contribuinte**: ==Estado de origem==. Não confunda com o DIFAL do ICMS comum, que leva a diferença ao destino.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Destinatário | A quem cabe (LC 192, art. 3º) |
+> > | --- | --- | --- |
+> > | derivado de petróleo | qualquer | Estado do **consumo** (II) |
+> > | não derivado | contribuinte | **repartido** origem × destino, na proporção das demais mercadorias (III) |
+> > | não derivado | **não contribuinte** | Estado de **origem** (IV) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#💭 Dúvidas respondidas]] (28/10)
+
 ### 27/10
 
 > [!question]- 27/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: alíquotas específicas, uniformes, fixadas pelos Estados (erro da /aula, lote 5)

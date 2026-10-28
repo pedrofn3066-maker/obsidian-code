@@ -6633,7 +6633,7 @@ A questão não está perguntando quem pode criar tributo, mas para que serve a 
 
 
 ## Jurisprudência em Matéria Tributária
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-10-28
 [[Resumo Jurisprudencia - Direito Tributario (VINTEUM)]]
 [[MATERIAL/JURISPRUDENCIAS/Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0.pdf|Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0]]
 Súmulas Vinculantes de Direito Tributário (as 15 do resumo): [[Sumulas Vinculantes - Direito Tributario]]

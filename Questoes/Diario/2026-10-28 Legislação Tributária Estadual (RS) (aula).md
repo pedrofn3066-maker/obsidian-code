@@ -6,9 +6,10 @@ bloco: "Legislação Tributária"
 assuntos:
   - "- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)"
   - "- Lei Complementar nº 24/75"
+  - "- Lei 8.821/89 e Decreto 33.156/89"
 slot:
-total: 2
-acertos: 2
+total: 14
+acertos: 11
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -19,6 +20,7 @@ obs: "Gerado de Questoes/Aula/2026-10-28.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022) — 5/7
+- - Lei 8.821/89 e Decreto 33.156/89 — 5/6
 
 Log completo: [[2026-10-28]] (`Questoes/Aula/`).

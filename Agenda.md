@@ -212,3 +212,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (28/10, /aula)
 > **3 de 6** (50%) em 3 lotes, estilo FCC: 1/2, 1/2 e 1/2. Os 3 erros foram na conta de participação, todos de chute, trocando **ostensivo × participante** (personalidade, quem responde, quem dissolve). Funcionou: gerente, escrituração e personalidade × CNPJ, erros de 27/10, saíram certos (dois com certeza). Tutor salvo com o Palácio "Teatro do Ostensivo".
+
+## Legislação Tributária Estadual do RS (ICMS na CF/88 e LC 192/2022: combustíveis)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (27 e 28/10, LC 192 arts. 2º a 6º) e [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] (IPI-exportações) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]] (3 entradas de combustíveis) e [[ERRO DIREITO CONSTITUCIONAL#27/10]] (1 entrada)
+
+> [!todo] Próxima sessão
+> Abrir pelas filas de **29/10** e **30/10**: monofásico em derivados de petróleo (**consumo**), venda a não contribuinte (**origem**), gás natural e imposto seletivo; depois *ad rem*, quórum 2/3 + 1/3 por região, fato gerador, lista do art. 2º e incentivos pela LC 24/75. Um lote curto de comparação do art. 3º (consumo × repartição × origem) com o quadro do Claude. **Ainda sem treino:** art. 3º, I, art. 6º, §§ 1º e 3º e os transitórios dos arts. 7º a 10. Reforçar o IPI-exportações (10% é a fatia, 20% é o teto por Estado), que ainda não está dominado.
+
+> [!info]- Desempenho (27 e 28/10, /aula)
+> **8 de 12** (67%) em 4 lotes, estilo FCC: 2/3 em cada um. Os 4 erros: **10% × 20%** no IPI-exportações (reincidente de 12/10), **DIFAL contaminando** a venda a não contribuinte (origem, não destino), **CF permite *ad valorem* mas a LC 192 fixa *ad rem*** e **organização das regras do art. 3º** (derivado de petróleo vai ao consumo). Calibração: certeza 3 de 3, sem marca 3 de 4, chute 2 de 5; nenhuma ilusão de saber. Funcionou: quórum, fato gerador, lista do art. 2º e incentivos saíram certos; o quadro geral da LC 192 está em [[Claude - P2 - Legislação Tributária Estadual (RS)]].
