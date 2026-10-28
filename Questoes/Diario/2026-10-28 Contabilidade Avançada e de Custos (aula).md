@@ -6,8 +6,8 @@ bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "5. Aplicação do MEP"
 slot:
-total: 3
-acertos: 2
+total: 5
+acertos: 4
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-10-28.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- 5. Aplicação do MEP — 2/3
+- 5. Aplicação do MEP — 4/5
 
 Log completo: [[2026-10-28]] (`Questoes/Aula/`).
