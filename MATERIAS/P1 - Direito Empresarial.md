@@ -1432,10 +1432,10 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 ### Sociedade em conta de participação
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Quem exerce a atividade** (art. 991): a atividade constitutiva do objeto social é exercida <mark style="background:#fff88f">unicamente pelo sócio ostensivo</mark>, em seu nome individual e sob sua própria e exclusiva responsabilidade; os demais (sócios **participantes**) participam dos resultados. Perante terceiro obriga-se **só o ostensivo**; o participante obriga-se exclusivamente perante este, nos termos do contrato (parágrafo único).
+- **Quem exerce a atividade** (art. 991): a atividade constitutiva do objeto social é exercida <mark style="background:#fff88f">unicamente pelo sócio ostensivo</mark>, em seu nome individual e sob sua própria e exclusiva responsabilidade; os demais (sócios **participantes**) participam dos resultados. Perante terceiro obriga-se <mark style="background:rgba(255,0,0,0.25)">**só o ostensivo**</mark>; o participante obriga-se exclusivamente perante este, nos termos do contrato (parágrafo único).
 - **Constituição e prova** (art. 992): independe de qualquer formalidade e pode provar-se por **todos os meios de direito**.
 - **Sem personalidade** (art. 993): o contrato produz efeito **somente entre os sócios**, e a inscrição do contrato em qualquer registro <mark style="background:rgba(255,0,0,0.25)">**não confere personalidade jurídica**</mark>. O sócio participante pode fiscalizar a gestão, mas não pode tomar parte nas relações do ostensivo com terceiros, sob pena de responder solidariamente com ele (parágrafo único).
-- **Patrimônio e falência** (art. 994): a contribuição do participante constitui com a do ostensivo **patrimônio especial**, que só produz efeitos entre os sócios (§ 1º). A falência do sócio **ostensivo** dissolve a sociedade e liquida a conta, cujo saldo é crédito **quirografário** (§ 2º); a falência do participante submete o contrato às regras dos contratos bilaterais do falido (§ 3º).
+- **Patrimônio e falência** (art. 994): a contribuição do participante constitui com a do ostensivo **patrimônio especial**, que só produz efeitos entre os sócios (§ 1º). A <mark style="background:rgba(255,0,0,0.25)">falência do sócio **ostensivo** dissolve a sociedade</mark> e liquida a conta, cujo saldo é crédito **quirografário** (§ 2º); a falência do participante submete o contrato às regras dos contratos bilaterais do falido (§ 3º).
 - **Novo sócio** (art. 995): salvo estipulação em contrário, o ostensivo **não pode** admitir novo sócio sem o consentimento expresso dos demais.
 - **Normas subsidiárias** (art. 996): aplicam-se as da sociedade simples; a liquidação segue as normas de prestação de contas da lei processual.
 
@@ -1443,7 +1443,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 
 > [!quote]- Texto literal: arts. 991 a 996 (Lei 10.406/2002, texto vigente do Planalto)
 > Art. 991. Na sociedade em conta de participação, a atividade constitutiva do objeto social é exercida unicamente pelo sócio ostensivo, em seu nome individual e sob sua própria e exclusiva responsabilidade, participando os demais dos resultados correspondentes.
-> Parágrafo único. Obriga-se perante terceiro tão-somente o sócio ostensivo; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+> Parágrafo único. Obriga-se perante terceiro <mark style="background:rgba(255,0,0,0.25)">tão-somente o sócio ostensivo</mark>; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
 >
 > Art. 992. A constituição da sociedade em conta de participação independe de qualquer formalidade e pode provar-se por todos os meios de direito.
 >
@@ -1452,7 +1452,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 >
 > Art. 994. A contribuição do sócio participante constitui, com a do sócio ostensivo, patrimônio especial, objeto da conta de participação relativa aos negócios sociais.
 > § 1º A especialização patrimonial somente produz efeitos em relação aos sócios.
-> § 2º A falência do sócio ostensivo acarreta a dissolução da sociedade e a liquidação da respectiva conta, cujo saldo constituirá crédito quirografário.
+> § 2º A <mark style="background:rgba(255,0,0,0.25)">falência do sócio ostensivo acarreta a dissolução da sociedade</mark> e a liquidação da respectiva conta, cujo saldo constituirá crédito quirografário.
 > § 3º Falindo o sócio participante, o contrato social fica sujeito às normas que regulam os efeitos da falência nos contratos bilaterais do falido.
 >
 > Art. 995. Salvo estipulação em contrário, o sócio ostensivo não pode admitir novo sócio sem o consentimento expresso dos demais.

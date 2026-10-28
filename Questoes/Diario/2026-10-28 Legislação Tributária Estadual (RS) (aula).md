@@ -5,9 +5,10 @@ materia: "Legislação Tributária Estadual (RS)"
 bloco: "Legislação Tributária"
 assuntos:
   - "- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)"
+  - "- Lei Complementar nº 24/75"
 slot:
-total: 1
-acertos: 1
+total: 2
+acertos: 2
 tempo_min:
 erro_tipo:
 banca: FCC
