@@ -29,7 +29,34 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 28/10 14:39 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — No monofásico, a não incidência da CF sobre combustíveis remetidos a outro Estado não se aplica
+> > (estilo FCC) A Constituição afasta o ICMS das operações que destinam a outros Estados petróleo, lubrificantes e combustíveis líquidos e gasosos dele derivados. No regime de incidência única da LC 192/2022, essa regra:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">continua valendo, e por isso o imposto fica com o Estado de origem.</mark>
+> > (B) <mark style="background:#affad1">não se aplica.</mark>
+> > (C) aplica-se só ao gás liquefeito de petróleo.
+> > (D) aplica-se só quando o destinatário não é contribuinte.
+> > (E) aplica-se, com manutenção do crédito das operações anteriores.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No ICMS comum, a CF diz que o imposto **não incide** quando petróleo e combustíveis derivados vão para outro Estado; com isso, quem tributa é o Estado de destino, na entrada. No monofásico, a LC 192 <mark style="background:#fff88f">afasta essa não incidência</mark> (art. 3º, I): o imposto é cobrado uma vez só, na saída do produtor, e quem fica com ele é decidido pelo próprio art. 3º (derivado de petróleo: Estado do <span class="g-comp">consumo</span>).
+> > >
+> > > **(A)** inverte duas coisas: a regra não vale, e mesmo quando valia não mandava o imposto para a origem. **(C)**, **(D)** e **(E)** inventam recortes que a lei não traz (o "manutenção do crédito" é da exportação, art. 155, § 2º, X, "a").
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC cobrou exatamente isso na SEFAZ-GO 2026, Q46: a certa repetia o art. 3º, I e II (sem a não incidência da alínea "b"; imposto do Estado do consumo). Se o monofásico manda o imposto ao consumo, a não incidência interestadual não pode valer.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, I e II, e CF/88, art. 155, § 2º, X, "b" (Planalto, transcrito na nota, conferido em 27/10)
+> > > LC 192, art. 3º: I - <mark style="background:#fff88f">não se aplicará</mark> o disposto na alínea b do inciso X do § 2º do art. 155 da Constituição Federal; II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;
+> > > CF, art. 155, § 2º, X - não incidirá: (...) b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:400`). Grifei em vermelho "não se aplica" no resumo e "não se aplicará" no literal.
+> > > **Fonte:** literal da LC 192 e da CF transcritos na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
 > > [!question]- 28/10 13:34 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Não derivado de petróleo vendido a não contribuinte de outro Estado: o imposto fica na origem
 > > (estilo FCC) Uma empresa de São Paulo vende a um adquirente gaúcho **não contribuinte** do ICMS um combustível do rol da LC 192/2022 que **não é derivado de petróleo**. Nessa operação, o ICMS de incidência única cabe:
 > >
@@ -685,6 +712,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 > >
 > >

@@ -35,6 +35,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** LC 192/2022: combustível não derivado de petróleo vendido a não contribuinte de outro Estado fica com a origem; repartição é só entre contribuintes (lote 10, chute).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** LC 192/2022: o monofásico afasta a não incidência da CF nas remessas interestaduais de combustíveis (art. 3º, I) (lote 11, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 
 > [!calendar]- 📅 27/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
