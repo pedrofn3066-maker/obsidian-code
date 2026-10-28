@@ -5,7 +5,7 @@ atualizado: 2026-10-28
 
 # Agenda
 
-O que fazer na **próxima sessão** de cada matéria em que treinei questões. A tabela abaixo se monta sozinha a partir das seções; cada matéria tem a seção completa logo depois, com o placar e os padrões de erro. A `/aula` mantém as seções. As de Santos (prova encerrada) estão em [[Agenda - ISS Santos (encerrado)]].
+O que fazer na **próxima sessão** de cada matéria em que treinei questões. A tabela abaixo se monta sozinha a partir das seções; cada matéria tem a seção completa logo depois, com o placar e os padrões de erro. A `/aula` mantém as seções.
 
 ```dataviewjs
 // Resumo vivo: lê as seções abaixo (um "## matéria" com o callout "Próxima sessão") e monta a tabela.

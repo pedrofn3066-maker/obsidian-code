@@ -12,7 +12,7 @@ slot:
 total: 33
 acertos: 29
 tempo_min:
-erro_tipo:
+erro_tipo: excecao
 banca:
 origem: TEC (importado)
 tec:

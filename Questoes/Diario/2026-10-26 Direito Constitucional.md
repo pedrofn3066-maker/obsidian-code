@@ -11,7 +11,7 @@ slot:
 total: 9
 acertos: 8
 tempo_min:
-erro_tipo:
+erro_tipo: desatencao
 banca:
 origem: TEC (importado)
 tec:

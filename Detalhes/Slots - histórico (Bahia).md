@@ -3,74 +3,9 @@ tipo: arquivo
 movido-em: 2026-10-26
 ---
 
-# Slots: histórico (Santos e Bahia)
+# Slots: histórico (Bahia)
 
-O que saiu de [[Slots (Grade Semanal)]] quando todo o cofre passou a ser do SEFAZ-RS: a grade do pivô ISS Santos (28/09 a 18/10) e as análises de setembro feitas para o cronograma da Bahia. Nada aqui é lido por script. A versão anterior inteira também está no git.
-
-## Grade semanal (matéria por dia × slot) — PIVÔ ISS SANTOS até 18/10/2026
-
-> [!warning] Pivô temporário — só Santos, sem SEFAZ-BA, até a prova
-> A partir de 2026-09-28, **toda** a grade (S1–S5, 6h/dia) foi redirecionada para o edital nº 74/2026
-> (IBAM, AFTM Santos, prova em **18/10/2026**) — a pedido do Pedro, sem pensar no SEFAZ-BA por enquanto.
-> `PY/plano-dia.py` teve `INICIO_CICLO`/`FASES` recalibrados para esse prazo (~3 semanas: construção só
-> na semana de 28/09, consolidação na de 05/10, reta final a partir de 12/10). A grade e as fases antigas
-> do SEFAZ-BA (`INICIO_CICLO = 2026-09-07`, fases 13/18/∞ semanas) estão comentadas no topo do script —
-> quando o Pedro voltar a focar no SEFAZ-BA, é reverter essas duas coisas e trazer de volta a tabela
-> abaixo, preservada em `git log -- "Questoes/Slots (Grade Semanal).md"`.
-
-*Atualizada em 2026-09-28.*
-
-> [!info] Modo Santos no plano do dia (28/09 → 18/10)
-> Os slots desta grade não usam mais os checklists do SEFAZ-BA: `PY/plano-dia.py` lê
-> `LTM ISS SANTOS/Checklist Santos por bloco.md`, que lista os headings de tópico do edital de Santos e, embaixo de
-> cada um, os tópicos/headings do nexus que o cobrem. Só entra no plano o que está lá (nada de ICMS, Penal,
-> Custos, VPL/TIR, governança de TI…), com peso do bloco no edital × `foco` vindo da
-> análise de inteligência de prova das 5 provas IBAM (28/09). Conferir a cobertura: `python3 PY/plano-dia.py --diag-santos`.
-> A partir de 19/10 o script volta sozinho ao comportamento normal.
->
-> **Troca de 28/09:** sexta S4 passou de Constitucional/Administrativo para **Fiscalização, Simples e Tecnologia
-> Santos** (bloco de 10 pontos que não tinha slot). Constitucional/Administrativo fica 1×/semana (segunda S4).
-
-| Dia     | S2 · 90min                   | S3 · 90min                   | S4 · 60min                                                   | S5 · 90min                    |
-| ------- | ------------------------------ | ------------------------------ | -------------------------------------------------------------- | -------------------------------- |
-| Segunda | Direito Tributário             | Legislação Municipal Santos    | Constitucional/Administrativo Santos                            | Direito Tributário               |
-| Terça   | Legislação Municipal Santos    | Direito Tributário             | Contabilidade Geral e Auditoria Santos                          | Legislação Municipal Santos      |
-| Quarta  | Direito Tributário             | Legislação Municipal Santos    | Contabilidade e Finanças Públicas Santos                        | Direito Tributário               |
-| Quinta  | Legislação Municipal Santos    | Direito Tributário             | Rodízio Santos (RLM/Estatística/Mat. Financeira, Português)     | Legislação Municipal Santos      |
-| Sexta   | Direito Tributário             | Legislação Municipal Santos    | Fiscalização, Simples e Tecnologia Santos                       | Direito Tributário               |
-| Sábado  | Legislação Municipal Santos    | Direito Tributário             | Rodízio Santos (RLM/Estatística/Mat. Financeira, Português)     | Legislação Municipal Santos      |
-| Domingo | Simulado                       | Simulado                       | Correção com caderno de erros — 2h                              | Fechamento de ciclo — 1h         |
-
-S1 (revisão ativa, todos os dias) e, no domingo, o simulado ocupa S1+S2+S3 (3h). Domingo já usa provas-espelho
-de `LTM ISS SANTOS/PROVAS/` (IBAM/IBAMSP) — ver `Leitura de Provas — Padrão IBAM` nessa pasta.
-
-**Peso real do edital** (soma peso × nº de subtópicos, `LTM ISS SANTOS/Edital_Verticalizado_Auditor_Santos.xlsx`,
-40 pontos): Direito Tributário/CTN/Reforma = 10 e Legislação Tributária Municipal de Santos = 10 — **50% da
-prova**, por isso dominam a grade (Direito Tributário 9×/semana, Legislação Municipal 8×/semana — cada uma
-90 min, ~13–14h/semana). Constitucional/Administrativo/Municipal/PAF (peso 4) tem 2×/semana fixos (segunda e
-sexta, S4). Fiscalização/Simples/Tecnologia (peso 4) **não tem slot próprio**: Simples Nacional já está dentro
-de `MATERIAS/P2 - Direito Tributário.md` (heading "Simples Nacional") e NFS-e/DTE/Sistemas Eletrônicos de
-Fiscalização/Bases de Dados Fiscais já estão dentro de `LTM ISS SANTOS/P2 - Legislação Tributária Municipal
-de Santos.md` (headings próprios — alguns ainda sem conteúdo, ver abaixo) — como os dois blocos que carregam
-esse conteúdo já dominam a grade, um slot à parte só repetiria os mesmos tópicos.
-
-Os 4 blocos restantes (Português, RLM/Estatística/Mat. Financeira, Contabilidade Geral/Societária/Auditoria,
-Contabilidade e Finanças Públicas — 7,5% cada) ficam: Contabilidade Geral/Auditoria 1×/semana fixo (terça S4),
-Contabilidade e Finanças Públicas 1×/semana fixo (quarta S4), e RLM/Estatística/Mat. Financeira ⇄ Português
-revezando por semana no rodízio de quinta e sábado (S4) — cada um pega as duas ocorrências da semana em que
-"ganha" o rodízio. Menos tempo que os dois blocos de peso 2, proporcional ao peso do edital.
-
-**Conteúdo com gap real** (não é falha do plano, é o que falta escrever — vai aparecer como "Ler" até ter
-conteúdo): NFS-e (Decreto Municipal nº 10.324/2024) e Domicílio Tributário Eletrônico (LC Municipal nº
-1.143/2021), ambos com `[dom:: 0]` e nenhum texto sob o heading em `LTM ISS SANTOS/P2 - Legislação Tributária
-Municipal de Santos.md`. Sem o PDF do decreto/LC, `/absorver-pdf` não tem o que absorver; se cair questão
-sobre eles antes de eu conseguir o texto, guarde em `Questoes/Duvidas.md`.
-
-**Limitação conhecida:** `Questoes/Paineis/Fechamento da semana.md` e o Ganho Potencial/Fila de Reforço que
-ele alimenta ainda não foram recalibrados para Santos — continuam pensando nos blocos do SEFAZ-BA. Enquanto
-isso, o `PY/fechamento-semana.py` de domingo vai gerar uma nota desatualizada para esta grade; o
-`PY/plano-dia.py` já trata isso sozinho (cai no aviso "sem fechamento da semana" e usa só grade + edital,
-sem quebrar). Se quiser o Ganho Potencial certo para Santos também, é um trabalho à parte — avise.
+O que saiu de [[Slots (Grade Semanal)]] quando todo o cofre passou a ser do SEFAZ-RS: as análises de setembro feitas para o cronograma da Bahia. Nada aqui é lido por script. A versão anterior inteira também está no git.
 
 ## Datas do protocolo da Bahia (07/09/2026 a 31/01/2027)
 

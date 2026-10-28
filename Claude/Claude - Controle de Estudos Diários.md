@@ -90,9 +90,6 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Ressarcimento: Selic mensal + 1% × Selic diária no atraso (lote 7 da `/aula`)
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
-> * **Matéria:** [[Claude - P2 - Legislação Tributária Municipal de Santos|P2 - Legislação Tributária Municipal de Santos]]
->   * **Assunto:** LC 734/2011: proibição até o terceiro grau e suspeição na chefia imediata (lote 6 da `/aula`)
->   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Municipal de Santos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Decadência e prescrição: marco inicial, prescrição × ajuizamento, vício formal (lote da `/aula`)
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (3 análises enxutas, com quadro).
@@ -107,9 +104,6 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Extinção do crédito: compensação (art. 170-A) e consulta pendente (art. 161, §2º) (lotes 2 e 3 de extinção da `/aula`)
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (3 análises enxutas, com quadro; quadros também gravados na nota).
-> * **Matéria:** [[Claude - P2 - Legislação Tributária Municipal de Santos|P2 - Legislação Tributária Municipal de Santos]]
->   * **Assunto:** Sistemas eletrônicos de fiscalização: NFS-e fora do SPED (lote 29 da `/aula`)
->   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Municipal de Santos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Os 3 pontos que mais erro: Súmula 524 (ISS no trabalho temporário), art. 198 §4º × §5º e art. 196 (resumo curto)
 >   * **Mnemônica:** Ponte × time alugado (intermediação × fornecimento) e porteiro que pede × caixa que entrega (requisitar × compartilhar).
@@ -123,9 +117,6 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Retenção de ISS: alíquota informada menor não exime o prestador (lote 20 da `/aula`)
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
-> * **Matéria:** [[Claude - P2 - Legislação Tributária Municipal de Santos|P2 - Legislação Tributária Municipal de Santos]]
->   * **Assunto:** ITBI parte 1: retrovenda sem restituição, mais de 50% na atividade preponderante, SFH 1% + 2%
->   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Municipal de Santos (análise enxuta, com quadro, dos 3 erros do lote 13 da `/aula`).
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** Medidas de Dispersão: CV quando se soma uma constante (lote 21 da `/aula`)
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).

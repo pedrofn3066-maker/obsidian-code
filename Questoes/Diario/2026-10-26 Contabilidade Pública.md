@@ -13,7 +13,7 @@ slot:
 total: 25
 acertos: 18
 tempo_min:
-erro_tipo:
+erro_tipo: desconhecimento
 banca:
 origem: TEC (importado)
 tec:
