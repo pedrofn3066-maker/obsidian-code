@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-26
+atualizado: 2026-10-28
 ---
 
 # Agenda
@@ -73,13 +73,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 ## Contabilidade Geral
 
-**Caderno:** [[ERRO CONTABILIDADE GERAL]] (bloco `12/10`, 9 entradas)
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] (28/10, ajuste de conversão, dividendos e resultado de equivalência) · **Caderno:** [[ERRO CONTABILIDADE GERAL]] (blocos `12/10`, `27/10` e `28/10`) · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
 
 > [!todo] Próxima sessão
-> Quadro "o que cada demonstração mostra" (DRE, DVA, DMPL, DRA, DFC) com lote de pares vizinhos: Razão × Diário, DVA × DRE, DVA × DMPL. Treinar também o **marco do prazo** (equivalente de caixa conta da aquisição) e o verbo (dividendo **pago**, não declarado, na DFC).
+> Abrir pela fila e confirmar, em outro dia, o **ajuste de conversão do MEP** (vai ao AAC no PL, nunca à DRE): reincidente em 09/10, 27/10 e 28/10, acertado 2 de 2 no fim, sem marca de confiança. Ainda sem treino na /aula: o quadro "o que cada demonstração mostra" (DRE, DVA, DMPL, DRA, DFC) com pares vizinhos (Razão × Diário, DVA × DRE, DVA × DMPL), o marco do prazo do equivalente de caixa e o dividendo **pago** na DFC.
 
-> [!info]- Desempenho
-> Atributos trocados entre livros e demonstrações vizinhos, um item literal marcado Errado (DVA × DMPL) e uma conta de DFC com o valor errado (R$ 60.000 no lugar de R$ 90.000).
+> [!info]- Desempenho (28/10, /aula)
+> **4 de 5** (80%) em 2 lotes, estilo FCC: MEP 2/3 e ajuste de conversão 2/2. Padrão do erro: **contaminação de regra**, o ajuste de conversão puxado para a DRE pela 3ª vez. Funcionou: separar lucro × dividendos (acertou com certeza) e o lançamento contábil como ângulo de revisão.
 
 ## Auditoria (SPED)
 
@@ -118,17 +118,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 ## Simples Nacional (LC 123/2006)
 
-**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]] e [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (parte 1: retenção de ISS, opção e vedações) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (bloco `13/10`, 3 entradas do Simples) · **Aula:** [[Claude - P2 - Direito Tributário]]
+**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (parte 1 e, em 28/10, crédito do não optante) e [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (28/10) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `13/10`, `27/10` e `28/10`) · **Aula:** [[Claude - P2 - Direito Tributário]]
 
 > [!todo] Próxima sessão
-> Voltar pela fila (14/10) nos 7 conceitos que ficaram em andamento: **alíquota informada menor não exime o prestador** (errou por último), ISS por valor fixo, débito com exigibilidade suspensa, repartição CGSN × Fórum × CGSIM, composição do CGSN, "inexigível" e prazo da opção. Depois seguir para a **parte 2 de Tributos e Contribuições**, ainda sem treino: sublimites de ICMS e ISS, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e prazo do DAS, ICMS-ST e MEI. Também falta a CF/EC 132 do início de Disposições Preliminares (regime único de arrecadação, IBAM São Vicente Q25).
+> Abrir pela fila: 🎯 **crédito do não optante** (ilusão de saber em 28/10: o que tira o crédito é o destino, comercialização ou industrialização, nunca o âmbito interestadual), volta em 30/10; depois confirmar a **responsabilidade solidária** na baixa e a **presunção de baixa** após 60 dias de silêncio. Ainda sem treino: a **parte 2 de Tributos e Contribuições** (sublimites de ICMS e ISS, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e prazo do DAS, ICMS-ST e MEI) e a CF/EC 132 do início de Disposições Preliminares (IBAM São Vicente Q25).
 
-> [!info]- Desempenho na `/aula` de 13/10 (8 de 12, 67%)
-> Lotes: Disposições Preliminares 2/3 e 3/3; Tributos e Contribuições 1/3 e 2/3.
-> - **Frase literal verdadeira marcada como incorreta (2):** em "assinale a incorreta", deixei passar a condição trocada ("só se inscrito em dívida ativa", "fica eximido").
-> - **Associação de assuntos (1):** CGSIM × Fórum Permanente; saiu certo nos dois itens seguintes.
-> - **Regra aplicada sem checar a condição (1):** retenção a 5% com ISS por valor fixo; saiu certo no lote seguinte.
-> - **Funcionou:** os números (composição do CGSN, quórum, prazo da opção) e o caso prático para fixar a repartição.
+> [!info]- Desempenho (28/10, /aula)
+> **4 de 6** (67%) em 2 lotes, estilo FCC: 1/3 e 3/3. Padrão: **troca de uma palavra do parágrafo**, o âmbito ("interestadual") e o efeito do silêncio do órgão. Uma ilusão de saber (crédito do não optante, com certeza) e dois acertos chutados. Funcionou: repetir os três pontos em ângulo novo no lote seguinte (3/3).
 
 ## Estatística
 
@@ -207,3 +203,12 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 > [!info]- Desempenho (24/10, /aula)
 > **3 de 6** (50%) em 2 lotes, estilo FCC e drill (um lote inicial foi descartado por eu ter vazado o gabarito). Padrão dos 3 erros: **lista de momentos do fato gerador** (trocou "formalização" por "registro" e pôs a morte do fiduciário na doação) e **desconfiança de item literal** (Errado em cópia fiel). Funcionou: conceito de doação e o domicílio do doador. Nenhum conceito dominado ainda. Grifos vermelhos na nota (linhas 5058, 5103 e 5119).
 
+## Direito Empresarial
+
+**Treinado:** [[P1 - Direito Empresarial#Sociedade em conta de participação]], [[P1 - Direito Empresarial#Sociedade em comum]], [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]], [[P1 - Direito Empresarial#Prepostos e gerente]] e [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]] (28/10) · **Caderno:** [[ERRO DIREITO EMPRESARIAL]] (blocos `27/10` e `28/10`) · **Aula:** [[Claude - P1 - Direito Empresarial]]
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **29/10** na **conta de participação**, com a regra de ouro "o mundo de fora é do ostensivo" (quem exerce, quem responde a terceiros, de quem é a falência que dissolve; o registro não dá personalidade). Depois, os dois erros de 27/10 ainda sem treino: **livros como prova a favor do empresário** e **sócio de serviços na sociedade simples**. Ainda sem treino na /aula: o resto da nota (Lei 11.101/2005, registro e nome empresarial, limitada, S.A.).
+
+> [!info]- Desempenho (28/10, /aula)
+> **3 de 6** (50%) em 3 lotes, estilo FCC: 1/2, 1/2 e 1/2. Os 3 erros foram na conta de participação, todos de chute, trocando **ostensivo × participante** (personalidade, quem responde, quem dissolve). Funcionou: gerente, escrituração e personalidade × CNPJ, erros de 27/10, saíram certos (dois com certeza). Tutor salvo com o Palácio "Teatro do Ostensivo".
