@@ -33,6 +33,9 @@ tags:
 - **Lançamento por declaração — retificação da declaração (art. 147, §§ 1º e 2º do CTN), caderno C03 DTRIB (Ninja - FCC) - Guruja (22/10/2026):** errei a mesma questão duas vezes (#3565373, FCC/CGE-PI, e #3561388, FCC/SEFAZ-PI, as duas de 2025), as duas marcando só o item II. O erro é aplicar a um caso de **aumento** de tributo (o erro levaria a pagar a menos) as condições do § 1º, que valem só quando a retificação **visa a reduzir ou excluir** tributo: comprovar o erro (item II) e agir antes da notificação (item III). Só o item I, correção de ofício (§ 2º), é certo. O cofre já tinha "(para reduzir/excluir tributo)" na tabela de Lançamento (agora grifado); o texto literal do art. 147 não está no cofre.
 - **Simples Nacional (LC 123/2006) — caderno C04 DTRIB Ninja FCC do Guruja (27/10/2026):** 2 erros, os dois em dispositivo que o cofre **já tinha** (art. 9º, §§ 4º e 5º, e art. 23, § 1º). Nos dois, a alternativa errada trocava uma palavra ou um limite do parágrafo: "subsidiária" por "solidária" (#1736935) e "apenas nas operações interestaduais" acrescentado a um limite que eu tinha certo (#3368559). É a quinta vez que o Simples aparece neste caderno (21/09, 28/09, 04/10, 11/10). Antes de marcar, pergunte: **qual é a palavra do parágrafo que a alternativa mexeu: o tipo (solidária × subsidiária), o limite (efetivamente devido × alíquota) ou o âmbito (todas × só interestaduais)?**
 - **IRPJ — Lucro Real, RIR/2018 arts. 257-586 (2/3 no caderno de 17/09/2026).** Tópico federal; sem detalhe da questão (só o placar do TEC), então sem "onde caí" específico. Conteúdo de referência (conceito, adições/exclusões, compensação de prejuízos) em [[P2 - Direito Tributário#IRPJ — Lucro Real (RIR/2018, Título VIII, arts. 257 a 586)]].
+- **Responsabilidade de sócios e administradores, de novo (arts. 134 e 135 do CTN) — caderno C05 DTRIB Ninja FCC do Guruja, jurisprudência (28/10/2026):** 3 dos 9 erros (#2635891, #2173405, #1147537), mais a responsabilidade do substituto no ICMS (#265176). É a 3ª vez no caderno (29/09, 22/10 e hoje). O que se repete: troquei a **causa** da responsabilidade. Inadimplemento, ciência do não pagamento ou condição de sócio **não bastam** (Súmula STJ 430; art. 146, III, da CF no RE 562.276); o que basta é excesso de poderes, infração de lei ou dissolução irregular, e na dissolução o que conta é quem administrava **na data dela** (Tema 981), não quem saiu regularmente (Tema 962). Antes de marcar, pergunte: **a alternativa responsabiliza por quê: pela condição de sócio, pelo inadimplemento ou por um ato do art. 135?**
+- **Imunidade recíproca e SV 52: marquei a alternativa mais abrangente nas duas (#3113680 e #2324328):** "tanto do ISS como do IPTU" e "alcança todas as situações". Padrão de comportamento, não só lacuna: a imunidade vale para o **patrimônio, a renda e os serviços ligados às finalidades essenciais** e para quem os usa **sem fim lucrativo** (SV 52 só do IPTU; Tema 385 afasta a arrendatária com fins lucrativos). Pergunta antes de marcar "todas": **quem usa o bem e para quê?**
+- **Jurisprudência, o que o cofre ainda não tem (28/10):** SV 12, Súmula 667 e ADI 4411 (taxas), SV 52, Tema 385 e RE 727.851 (imunidade), SV 31, Temas 962 e 981 do STJ, REsp 1.104.900 e REsp 1.347.627 (ônus da prova e legitimidade), REsp 887.585 (ICMS-ST). Conferi por busca de texto na nota, não por leitura completa: vale uma passada antes de absorver.
 
 ---
 
@@ -116,7 +119,293 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (11 dúvidas · clique para expandir)
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (Procurador, PGE-GO, 2024, #3079706) — Taxa de polícia: não se exige prova de fiscalização efetiva
+> > A despeito de existir controvérsia doutrinária acerca do tema, o Código Tributário Nacional prevê como espécies tributárias os impostos, as taxas e as contribuições de melhoria. Acerca das taxas, é <span class="g-cond">INCORRETO</span> afirmar:
+> >
+> > (A) É inconstitucional a cobrança de taxa de matrícula nas universidades públicas.
+> > (B) A instituição de taxas para o custeio do serviço de segurança pública é inconstitucional, ante a ausência dos requisitos da especificidade e da divisibilidade do serviço.
+> > (C) <mark style="background:#affad1">As taxas diferem dos impostos por serem instituídas como contrapartida a uma atuação estatal específica, razão pela qual a cobrança da taxa de polícia demanda prova da efetiva ocorrência de atividade fiscalizatória estatal sobre o contribuinte.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Uma vez que a Justiça Comum Estadual presta o serviço público de exercício da jurisdição, compete aos Estados fixar, por lei, taxas judiciárias, que podem ter como base de cálculo o valor da causa nos processos judiciais promovidos junto à Justiça Estadual, desde que a legislação fixe limites máximos e respeite a razoabilidade.</mark>
+> > (E) As taxas não podem ter base de cálculo própria de impostos, sendo constitucional, todavia, a adoção, para seu cálculo, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A única errada é a C: a taxa de polícia <mark style="background:#fff88f">não exige prova da fiscalização efetiva sobre o contribuinte</mark>; basta o <span class="g-cond">exercício regular do poder de polícia</span>, demonstrado pela <span class="g-cond">existência de órgão e estrutura competentes</span> (STF, RE 588.322; RE 222.252-AgR). A primeira parte da C está certa (art. 77 do CTN).
+> > >
+> > > **(D)** é **certa**: taxa judiciária sobre o valor da causa vale <span class="g-cond">se houver limites</span> (Súmula STF 667; ADI 5688). **(A)** SV 12. **(B)** ADI 4411/MG. **(E)** SV 29.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Tese | Precedente | Certa? |
+> > > | --- | --- | --- | --- |
+> > > | A | taxa de matrícula em universidade pública | SV 12 | ✅ |
+> > > | B | segurança pública não se custeia por taxa (serviço indivisível, uti universi) | ADI 4411/MG | ✅ |
+> > > | C | taxa de polícia exige prova da fiscalização efetiva | RE 588.322; RE 222.252-AgR dizem o contrário | ❌ |
+> > > | D | taxa judiciária sobre o valor da causa, com limites mínimo e máximo | Súm. 667; ADI 5688 | ✅ |
+> > > | E | pode usar elemento da base de um imposto, sem identidade integral | SV 29 | ✅ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede a **incorreta**, e as quatro certas são todas precedentes famosos. A errada é a que parece mais "lógica" ("contrapartida a uma atuação específica, então prove a atuação"). Antes de marcar, confirme se o comando é correta ou incorreta.
+> >
+> > > [!quote]- 📜 Texto literal — art. 77 do CTN (como o comentário do TEC o transcreve)
+> > > Art. 77. As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador o <mark style="background:#fff88f">exercício regular do poder de polícia</mark>, ou a <span class="g-cond">utilização, efetiva ou potencial</span>, de serviço público <span class="g-cond">específico e divisível</span>, prestado ao contribuinte ou posto à sua disposição.
+> > >
+> > > Parágrafo único. A taxa não pode ter base de cálculo ou fato gerador <span class="g-cond">idênticos</span> aos que correspondam a imposto nem ser calculada em função do capital das empresas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] — traz as Súmulas STF 595 e 665 e a SV 29; a taxa de bombeiros (RE 1.417.155) aparece antes, na seção de Espécies de Tributos (linhas 184 a 187). **Não encontrei** a taxa de polícia sem prova de fiscalização efetiva (RE 588.322; RE 222.252-AgR), a SV 12, a Súmula 667 e a ADI 4411.
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:265`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · VUNESP (Juiz Estadual, TJ-SP, 2021, #1781604) — Anterioridade: quem escapa e a revogação de benefício fiscal
+> > No que tange ao princípio da anterioridade, podemos afirmar:
+> >
+> > (A) <mark style="background:#affad1">não se sujeitam ao princípio da anterioridade o imposto sobre importação de produtos estrangeiros; o imposto sobre exportação, para o exterior, de produtos nacionais ou nacionalizados; o IPI; o imposto sobre operações de crédito, câmbio e seguro, ou relativos a títulos e valores mobiliários; os impostos lançados por motivo de guerra; os empréstimos compulsórios para atender despesas extraordinárias decorrentes de calamidade pública, de guerra externa ou sua iminência.</mark>
+> > (B) o princípio da anterioridade nonagesimal não é de observância obrigatória na hipótese de incidência de tributo por retirada de benefícios fiscais.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">considerada a redação dada ao artigo 150, § 1º, da CF pela EC 42/2003, tem respaldo jurídico a tese de que lei que vier a majorar o IR pode entrar em vigor no dia 31 de dezembro e ser aplicada aos fatos ocorridos a partir de 1º de janeiro do mesmo exercício financeiro, não configurando "retroatividade in pejus".</mark>
+> > (D) é admissível invocar a supremacia do interesse público pra justificar a exigência fiscal e postergar a repetição do indébito tributário.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A lista da A é a das exceções à <mark style="background:#fff88f">anterioridade anual</mark> (art. 150, § 1º, 1ª parte, da CF): empréstimo compulsório de guerra ou calamidade (art. 148, I), II, IE, IPI, IOF e imposto extraordinário de guerra.
+> > >
+> > > **(C)** o IR **não** escapa da anterioridade anual (só da noventena): lei publicada em 31/12 não alcança fatos de 1º/1 do mesmo ano. A tese vinha da Súmula STF 584, que o comentário do TEC dá como superada e cancelada. **(B)** a revogação de benefício fiscal é <span class="g-cond">majoração indireta</span> e se sujeita à anterioridade geral e à nonagesimal (STF, RE 1.214.919-AgR; RE 564.225-AgR). **(D)** a supremacia do interesse público não justifica postergar a repetição do indébito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tributo | Escapa da anterioridade anual (art. 150, § 1º, 1ª parte) | Escapa da noventena (art. 150, § 1º, 2ª parte) |
+> > > | --- | --- | --- |
+> > > | Empréstimo compulsório (art. 148, I) | sim | sim |
+> > > | II e IE | sim | sim |
+> > > | **IPI** | **sim** | **não** |
+> > > | **IR** | **não** | **sim** |
+> > > | IOF | sim | sim |
+> > > | Imposto extraordinário de guerra | sim | sim |
+> > > | Base de cálculo do IPVA e do IPTU | não | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > IPI e IR trocam de lado: o IPI escapa só da anual e o IR só da noventena. A C usa o IR para sugerir que ele escaparia da anual.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, § 1º, da CF (como o comentário do TEC o transcreve)
+> > > § 1º A vedação do inciso III, b (anterioridade), não se aplica aos tributos previstos nos arts. <span class="g-comp">148, I</span>, <span class="g-comp">153, I, II, IV e V</span>; e <span class="g-comp">154, II</span>; e a vedação do inciso III, c (noventena), não se aplica aos tributos previstos nos arts. <span class="g-comp">148, I</span>, <span class="g-comp">153, I, II, III e V</span>; e <span class="g-comp">154, II</span>, nem à fixação da base de cálculo dos impostos previstos nos arts. <span class="g-comp">155, III</span>, e <span class="g-comp">156, I</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]] — heading de anterioridade, sem tracker. **Não confirmei** se a majoração indireta por revogação de benefício fiscal (RE 1.214.919) está na nota.
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:619`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (Analista em Gestão da Receita, Pref. Jaboatão dos Guararapes, 2024, #3113680) — SV 52: imune ao IPTU o imóvel alugado, não ao ISS do locatário
+> > A Instituição de Educação Cultura & Saber, com sede em Ipojuca/PE, é uma entidade sem fins lucrativos e que atende a todos os requisitos legais necessários para usufruir da imunidade constitucional sobre patrimônio, renda e serviços. Ela é proprietária de um casarão antigo, no Município de Jaboatão dos Guararapes/PE, que se encontra alugado para a empresa Buffet dos Nobres Ltda., que ali promove festas e recepções. A renda proveniente da locação desse imóvel é aplicada nas atividades para as quais essa instituição foi constituída. De acordo com Súmula Vinculante do Supremo Tribunal Federal, há imunidade
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">tanto do ISS como do IPTU devido pela Instituição de Educação ao Município de Jaboatão dos Guararapes.</mark>
+> > (B) do ISS devido pela empresa Buffet dos Nobres Ltda. ao Município de Jaboatão dos Guararapes.
+> > (C) <mark style="background:#affad1">do IPTU devido pela Instituição de Educação ao Município de Jaboatão dos Guararapes.</mark>
+> > (D) do IPTU devido pela empresa Buffet dos Nobres Ltda. na qualidade de contribuinte, ao Município de Ipojuca, sede da empresa locadora do imóvel.
+> > (E) do ISS devido pela Instituição de Educação ao Município de Jaboatão dos Guararapes.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A SV 52 só trata do <mark style="background:#fff88f">IPTU</mark>: <span class="g-cond">ainda quando alugado a terceiros</span>, permanece imune o imóvel das entidades do art. 150, VI, "c", <span class="g-cond">desde que o valor dos aluguéis seja aplicado nas atividades para as quais foram constituídas</span>.
+> > >
+> > > **(A)** e **(E)** estendem a imunidade ao ISS, que a SV não cobre. **(B)** o serviço do buffet é <span class="g-cond">tributado pelo ISS</span>: a imunidade não alcança a empresa privada. **(D)** o buffet é locatário, e a imunidade é da instituição, não dele (o comentário do TEC risca a "empresa Buffet" nas alternativas B e D).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Tanto do ISS como do IPTU" soma um imposto que a súmula não menciona. A imunidade dos arts. 150, VI, "c", e 150, § 4º, é sobre **patrimônio, renda e serviços relacionados com as finalidades essenciais**: o ISS é do serviço de festa, não do aluguel.
+> >
+> > > [!quote]- 📜 Texto literal — SV 52 e art. 150, § 4º, da CF
+> > > SV 52 - Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, <span class="g-cond">desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas</span>.
+> > >
+> > > § 4º As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, <span class="g-cond">relacionados com as finalidades essenciais</span> das entidades nelas mencionadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — imunidade dos entes e das entidades do art. 150, VI. **Não encontrei** a SV 52 (imóvel alugado a terceiros) nessa nota.
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:571`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (Analista, DETRAN-AP, 2022, #2324328) — Imunidade recíproca: IPVA do ente na alienação fiduciária e estatal de serviço essencial
+> > Considere, à luz da disciplina constitucional das limitações ao poder de tributar e da jurisprudência do Supremo Tribunal Federal, as seguintes situações, de incidência de:
+> >
+> > I. IPTU relativamente a imóvel de propriedade de autarquia estadual cujo uso é cedido a particular, pessoa jurídica, para exploração de atividade econômica com fins lucrativos.
+> > II. IPVA relativamente a veículo adquirido mediante contrato de alienação fiduciária em que pessoa jurídica de direito público figura como devedora.
+> > III. ITR relativamente a imóvel de propriedade de sociedade de economia mista que presta, em regime de exclusividade, serviço público essencial, sem intuito lucrativo.
+> >
+> > A imunidade tributária recíproca
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">alcança todas as situações.</mark>
+> > (B) alcança apenas as situações I e II.
+> > (C) alcança apenas as situações I e III.
+> > (D) <mark style="background:#affad1">alcança apenas as situações II e III.</mark>
+> > (E) não alcança situação alguma.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > **I não:** a imunidade <mark style="background:#fff88f">não se estende à empresa privada arrendatária que explora atividade econômica com fins lucrativos</mark>; o IPTU é devido (STF, RE 594.015, Tema 385; art. 150, § 3º). **II sim:** alienação fiduciária com pessoa de direito público devedora (STF, RE 727.851). **III sim:** estatal prestadora de serviço público <span class="g-cond">essencial e exclusivo</span>, sem distribuir lucros a privados e sem risco ao equilíbrio concorrencial (STF, RE 253.472; RE 1.320.054).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Imune? | Por quê |
+> > > | --- | --- | --- |
+> > > | I. imóvel de autarquia cedido a particular com fins lucrativos | ❌ | atividade econômica privada com lucro afasta a imunidade (Tema 385; art. 150, § 3º) |
+> > > | II. IPVA, alienação fiduciária, devedor de direito público | ✅ | imunidade do art. 150, VI, "a" (RE 727.851) |
+> > > | III. ITR, sociedade de economia mista, serviço essencial e exclusivo, sem lucro | ✅ | RE 253.472; RE 1.320.054 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item I tem uma autarquia, que tem imunidade pelo art. 150, § 2º. A banca esconde que o **uso** foi cedido a quem explora atividade lucrativa. Em imunidade, olhe **quem usa o bem e para quê**, não só quem é o dono.
+> >
+> > > [!quote]- 📜 Texto literal — art. 150, VI, "a", §§ 2º e 3º, da CF (como o comentário do TEC o transcreve)
+> > > § 2º A vedação do inciso VI, "a", é extensiva às <mark style="background:#fff88f">autarquias</mark> e às fundações instituídas e mantidas pelo poder público e à <span class="g-comp">empresa pública prestadora de serviço postal</span>, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
+> > >
+> > > § 3º As vedações do inciso VI, "a", e do parágrafo anterior <span class="g-cond">não se aplicam</span> ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — o RE 1.320.054 (estatal de serviço essencial, sem lucro a privados) **já está na nota** (linha 605). **Não encontrei** o Tema 385 (RE 594.015) nem o RE 727.851 (IPVA).
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:605`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (AFRE, SEFAZ-SP, 2026, #3846302) — ITCMD: o Estado não pode chamar de doação a compra e venda inadimplida (art. 110 do CTN)
+> > O Código Civil Brasileiro define doação nos seguintes termos: "Art. 538. Considera-se doação o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para o de outra." Um estado brasileiro, no entanto, aprovou lei ordinária alterando a Lei do ITCMD para criar mais uma hipótese de incidência em relação às doações: "Nos contratos de compra e venda de bens móveis ou imóveis, se o vendedor houver entregado o bem ao comprador, mas o comprador não tiver pago o preço ajustado, até o 60º dia posterior à data em que o comprador tiver sido notificado de sua inadimplência, e o vendedor, por sua vez, não houver tomado providências para a cobrança do valor pactuado, essa compra e venda será considerada doação para fins de incidência do ITCMD estadual, ainda que não haja elementos que demonstrem qualquer intenção do vendedor de fazer uma doação." Tendo em vista as informações acima e a disciplina estabelecida no Código Tributário Nacional, conclui-se que o referido estado
+> >
+> > (A) poderia criar dispositivo com esse conteúdo, mas apenas em relação aos bens móveis.
+> > (B) só poderia criar dispositivo com esse conteúdo para os casos de inadimplência total.
+> > (C) <mark style="background:#affad1">não poderia criar dispositivo legal com esse conteúdo.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">poderia criar dispositivo com esse conteúdo, desde que por meio de lei complementar estadual.</mark>
+> > (E) só poderia criar dispositivo com esse conteúdo, em relação às inadimplências parciais, em que a parte inadimplida seria equiparada a doação parcial.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos de direito privado</mark> usados pela CF para definir competências (art. 110 do CTN). A CF deu ao Estado o ITCMD sobre **doação**, e a doação exige <span class="g-cond">liberalidade</span> (CC, art. 538). Compra e venda é contrato oneroso: a falta de pagamento não a transforma em doação.
+> > >
+> > > **(D)** o vício é de **conteúdo**, não de hierarquia: lei complementar também não pode redefinir doação. **(A)**, **(B)** e **(E)** limitam a hipótese (bens móveis, inadimplência total ou parcial), mas todas mantêm a falsa "doação" sem liberalidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca oferece "consertos" de forma (lei complementar) e de alcance (só móveis, só inadimplência total ou parcial) para um defeito que é de **substância**. Se o instituto de direito privado foi redefinido, nenhuma dessas correções salva o dispositivo.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 109 e 110 do CTN e art. 538 do CC (como o comentário do TEC os transcreve)
+> > > Art. 109. Os princípios gerais de direito privado utilizam-se para pesquisa da <span class="g-cond">definição, do conteúdo e do alcance</span> de seus institutos, conceitos e formas, <span class="g-cond">mas não</span> para definição dos respectivos efeitos tributários.
+> > >
+> > > Art. 110. <mark style="background:#fff88f">A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado</mark>, utilizados, expressa ou implicitamente, pela Constituição Federal, pelas Constituições dos Estados, ou pelas Leis Orgânicas do Distrito Federal ou dos Municípios, para definir ou limitar competências tributárias.
+> > >
+> > > CC, art. 538. Considera-se doação o contrato em que uma pessoa, <span class="g-cond">por liberalidade</span>, transfere do seu patrimônio bens ou vantagens para o de outra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]] — o art. 110 **já está na nota** (linhas 996 a 1002). A SV 31 (ISS sobre locação de bens móveis), usada pelo comentário como exemplo do mesmo raciocínio, **não encontrei**.
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:992`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · VUNESP (Auditor Fiscal Tributário Municipal, Pref. São Paulo, 2023, #2635891) — Redirecionamento por dissolução irregular: Temas 962 e 981 do STJ
+> > Acerca do direcionamento da execução fiscal contra sócios e administradores de sociedade executada com fundamento na dissolução irregular e na respectiva responsabilidade tributária daqueles, é correto afirmar, de acordo com o entendimento das Cortes Superiores, que:
+> >
+> > (A) quando fundado na dissolução irregular da sociedade ou na presunção de sua ocorrência, o redirecionamento da execução fiscal pode ser autorizado contra sócio ou terceiro não sócio que exercesse poderes de gerência ao tempo do fato gerador, independentemente de incorrer na prática de atos com excesso de poderes, embora dela tenha se retirado regularmente, sem dar causa à dissolução irregular.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">para que seja autorizado o redirecionamento da execução fiscal contra sócio ou terceiro não sócio, é suficiente o inadimplemento do tributo e a ausência de bens da sociedade que possam garantir a execução, independentemente de estar dissolvida ou não, e que um ou outro estivesse exercendo a gerência na data da ocorrência do fato gerador não adimplido, por autorização expressa do Código Tributário Nacional no que se refere à responsabilidade de terceiros.</mark>
+> > (C) o inadimplemento da obrigação tributária gera, por si só, a responsabilidade de seus sócios e administradores, autorizando o redirecionamento da execução fiscal contra eles, independentemente da dissolução ou não da sociedade, seja ela regular ou irregular.
+> > (D) <mark style="background:#affad1">o redirecionamento da execução fiscal pode ser autorizado contra o sócio ou o terceiro não sócio, com poderes de administração na data em que, configurada ou presumida a dissolução irregular, ainda que não tenha exercido poderes de gerência quando ocorrido o fato gerador do tributo não pago, conforme autoriza o Código Tributário Nacional.</mark>
+> > (E) a presunção da dissolução irregular da sociedade, por deixar de funcionar em seu domicílio fiscal, sem a devida comunicação aos órgãos competentes, não comporta prova em contrário, autorizando, de plano, o redirecionamento da execução fiscal contra seus sócios e administradores.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Tema 981 do STJ: o redirecionamento por dissolução irregular <mark style="background:#fff88f">pode atingir quem tinha poderes de administração na data da dissolução</mark> (configurada ou presumida), <span class="g-cond">ainda que não fosse gerente no fato gerador</span> (art. 135, III, do CTN).
+> > >
+> > > **(B)** e **(C)** o inadimplemento não basta, por si só (Súmula STJ 430). **(A)** é o Tema 962 ao contrário: <span class="g-cond">não</span> se redireciona contra quem, embora gerente ao tempo do fato gerador, saiu regularmente e não deu causa à dissolução. **(E)** a presunção de dissolução irregular é <span class="g-cond">relativa</span> e comporta prova em contrário.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tema do STJ | Situação | Pode redirecionar? |
+> > > | --- | --- | --- |
+> > > | **981** | era administrador **na data da dissolução irregular**, mesmo sem gerir no fato gerador | **sim** |
+> > > | **962** | era gerente no fato gerador, mas se retirou regularmente e não deu causa à dissolução | **não** |
+> > > | Súmula 430 | só o inadimplemento da sociedade | não gera responsabilidade solidária do sócio-gerente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A A e a D parecem iguais. A diferença é **em que momento** a pessoa era administradora: na dissolução (981, pode) ou só no fato gerador, tendo saído regularmente (962, não).
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte "**quando** ele mandava?": na dissolução, responde; só no fato gerador e saiu em ordem, não.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — as Súmulas STJ 430 e 435 **já estão na nota** (linha 1312). **Não encontrei** os Temas 962 e 981 do STJ.
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:1312`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · VUNESP (Agente Fiscal, Pref. Piracicaba, 2022, #2173405) — Sócio e diretor: inadimplemento, mesmo conhecido, não gera responsabilidade por si só
+> > Carlos foi sócio quotista da sociedade limitada ABC Ltda. entre 2019 e 2020, sem jamais ter participado da sua administração. Jonas foi Diretor Financeiro da mesma empresa, entre 2018 e 2021, sem ter sido sócio. Fabrício foi sócio e Diretor-Presidente da ABC Ltda. entre 2018 e 2021. Em janeiro de 2022, o Fisco municipal autuou a sociedade por ausência de recolhimento de impostos e taxas municipais entre 2020 e 2021, ausência essa que era do conhecimento de todos os sócios e administradores, em razão da grave situação financeira do biênio de pandemia e crise econômica mundial. A respeito dessa situação hipotética, é correto afirmar, com base na legislação e jurisprudência tributárias nacionais, que
+> >
+> > (A) Jonas pode ser responsabilizado pessoalmente pela dívida tributária da sociedade, uma vez que detinha poderes de decisão sobre o pagamento ou não dos tributos devidos.
+> > (B) Carlos pode ser responsabilizado subsidiariamente pela dívida tributária da sociedade, uma vez que se trata de sociedade de pessoas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Fabrício pode ser responsabilizado pessoalmente pela dívida tributária da sociedade, em decorrência da sua posição como sócio e Diretor-Presidente.</mark>
+> > (D) a situação de grave perturbação da economia global resulta em excludente da ilicitude tributária para fins de aplicação de eventual multa moratória.
+> > (E) <mark style="background:#affad1">o inadimplemento da obrigação tributária, ainda que de seu conhecimento, não gera, por si só, a responsabilidade solidária de Fabrício.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">O inadimplemento da obrigação tributária pela sociedade não gera, por si só, a responsabilidade solidária do sócio-gerente</mark> (Súmula STJ 430; o comentário do TEC digitou "130", mas as outras duas questões deste caderno citam a 430). O redirecionamento exige <span class="g-cond">excesso de poderes, infração de lei, contrato social ou estatutos</span>, ou dissolução irregular (art. 135, III, do CTN).
+> > >
+> > > **(C)** a posição de sócio e diretor não basta, e o enunciado só diz que ele **sabia** do não pagamento. **(A)** só há responsabilidade pessoal do diretor se houver excesso de poderes ou infração (art. 135, III). **(B)** o quotista sem gerência não responde só por ser de sociedade de pessoas: o art. 134, VII, é para a **liquidação** de sociedade de pessoas. **(D)** não há excludente por crise econômica.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado enfatiza que "era do conhecimento de todos" o não pagamento. **Saber que não pagou não é infração de lei**: sem excesso de poderes ou dissolução irregular, a Súmula 430 afasta a responsabilidade.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 134, VII, e 135, III, do CTN (como o comentário do TEC os transcreve)
+> > > Art. 134. Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este nos atos em que intervierem ou pelas omissões de que forem responsáveis: <br>VII - os sócios, <span class="g-cond">no caso de liquidação de sociedade de pessoas</span>.
+> > >
+> > > Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados <mark style="background:#fff88f">com excesso de poderes ou infração de lei, contrato social ou estatutos</mark>: <br>III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — a Súmula STJ 430 **já está na nota**, com a lupa "Súmulas 430 e 435: o sócio-gerente e o inadimplemento" (linhas 1312 a 1323).
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:1312`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (Juiz Estadual, TJ-MS, 2020, #1147537) — Responsabilidade do sócio de limitada: só lei complementar cria (RE 562.276)
+> > À luz do Código Tributário Nacional e da jurisprudência atualmente sedimentada a respeito da responsabilidade dos sócios de empresas limitadas e desconsideração da personalidade jurídica,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os sócios cotistas, sem poder de administração, também podem ser atingidos pelo redirecionamento de ação de execução fiscal, ainda que o capital social esteja integralizado.</mark>
+> > (B) o ônus da prova de atos de excesso de poderes ou infração a lei, contrato social ou estatutos é do fisco, ainda que o nome do sócio conste na certidão de dívida ativa.
+> > (C) a simples falta de pagamento do tributo configura fraude a lei para a responsabilização do sócio que seja administrador da pessoa jurídica.
+> > (D) a pessoa jurídica tem interesse recursal para interpor medida contra decisão que determinou o redirecionamento da execução fiscal em face dos sócios.
+> > (E) <mark style="background:#affad1">por ser matéria afeita a lei complementar, lei ordinária não pode criar hipótese de responsabilidade solidária relativa a sócio sem poder de gestão em empresa constituída na forma de sociedade limitada.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">Responsabilidade tributária é norma geral, reservada a lei complementar</mark> (art. 146, III, da CF). O STF, no RE 562.276 (repercussão geral), declarou inconstitucional o art. 13 da Lei 8.620/93, que tornava os sócios da limitada solidários só <span class="g-cond">pela condição de sócio</span>. Só responde o sócio com <span class="g-cond">poderes de gestão ou representação</span> e que pratique ato com excesso de poderes ou infração (art. 135, III, do CTN).
+> > >
+> > > **(A)** cotista sem gestão não é redirecionável. **(B)** se o nome do sócio consta na CDA, o **ônus da prova é dele** (STJ, REsp 1.104.900/ES). **(C)** Súmula STJ 430. **(D)** a pessoa jurídica não tem legitimidade para recorrer no interesse do sócio (STJ, REsp 1.347.627/SP).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | O que o precedente diz | Certa? |
+> > > | --- | --- | --- |
+> > > | A | cotista sem gestão não responde só por ser sócio | ❌ |
+> > > | B | nome do sócio na CDA: o ônus da prova é do sócio (REsp 1.104.900/ES) | ❌ |
+> > > | C | inadimplemento não é infração de lei (Súmula 430) | ❌ |
+> > > | D | a PJ não tem legitimidade para recorrer no interesse do sócio (REsp 1.347.627/SP) | ❌ |
+> > > | E | lei ordinária não cria responsabilidade solidária de sócio sem gestão (RE 562.276) | ✅ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A B inverte o ônus da prova: com o nome na CDA, a presunção é de certeza e liquidez, e quem tem de afastá-la é o sócio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] — a Súmula STJ 430 **já está na nota**. Não confirmei se o RE 562.276 (Lei 8.620/93) está nessa seção; **não encontrei** o ônus da prova com o nome na CDA (REsp 1.104.900) nem a ilegitimidade da PJ para recorrer (REsp 1.347.627).
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:1291`.
+>
+> > [!question]- 28/10 (mesma captura, sem hora registrada) · Direito Tributário (Jurisprudência) · FCC (Juiz Estadual, TJ-PE, 2015, #265176) — ICMS-ST: liminar reformada, o Fisco cobra a diferença só do substituído (REsp 887.585/RS)
+> > A empresa X, substituída tributária, logrou êxito em liminar em mandado de segurança para pagar o ICMS com alíquota de 12%, e não mais de 17%. No curso da ordem judicial, a empresa Y, substituta tributária, passou a recolher o valor de ICMS relativo à substituição tributária em 12%, conforme determinação judicial. Posteriormente, a liminar foi reformada pelo Tribunal, restabelecendo a obrigatoriedade do recolhimento em 17%. Nos termos da legislação e da jurisprudência tributárias brasileiras, a Administração Fazendária:
+> >
+> > (A) desde que não ultrapassado o prazo decadencial, pode exigir a diferença de ICMS tanto do substituto quanto do substituído, uma vez que o instituto da substituição tributária estabelece, em geral, responsabilidade tributária solidária entre o responsável e o contribuinte.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">não pode exigir a diferença de ICMS, uma vez que o seu não recolhimento fundou-se em decisão judicial.</mark>
+> > (C) desde que não ultrapassado o prazo decadencial, pode exigir a diferença de ICMS apenas do substituto, uma vez que o instituto da substituição tributária exclui o contribuinte-substituído da relação jurídica tributária.
+> > (D) <mark style="background:#affad1">desde que não ultrapassado o prazo decadencial, pode exigir a diferença de ICMS apenas do substituído, uma vez que não houve dolo ou culpa do substituto tributário e ser-lhe-ia impossível repassar o ônus do tributo ao contribuinte-substituído.</mark>
+> > (E) desde que não ultrapassado o prazo decadencial, pode exigir a diferença de ICMS apenas do substituído, pois ele tem relação pessoal e direta com o fato gerador e, portanto, responde diretamente pelo ônus da tributação, em atenção ao princípio da capacidade contributiva.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > STJ, REsp 887.585/RS: o substituto deixou de recolher <span class="g-cond">por ordem judicial</span>, sem dolo nem culpa, e depois da reforma da liminar <mark style="background:#fff88f">o Fisco cobra a diferença só do contribuinte (substituído)</mark>, dentro do prazo decadencial. Cobrar do substituto seria injusto: ele não teria como repassar o ônus ao substituído.
+> > >
+> > > **(B)** o crédito **não** some: só não se cobra do substituto. **(A)** a substituição não cria solidariedade aqui. **(C)** a substituição não exclui o substituído da relação tributária. **(E)** acerta a pessoa a cobrar, mas a razão certa é a ausência de dolo ou culpa do substituto, não só a relação pessoal e direta com o fato gerador (que explica quem é o contribuinte, arts. 121 e 128 do CTN).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Fundou-se em decisão judicial" sugere que o Fisco perdeu o crédito. A decisão afasta a cobrança **do substituto**, e o substituído continua devendo a diferença.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]] — **não encontrei** o REsp 887.585 (substituto que não recolheu por ordem judicial).
+> > > **Fonte:** comentário do TEC; cofre `MATERIAS/P2 - Direito Tributário.md:1177`.
+>
 > > [!question]- 28/10 09:27 · Direito Tributário (LC 123/2006) · Treino de baixa da ME/EPP (estilo FCC, item ilustrativo, sem lastro de prova) — silêncio do órgão no prazo: presume-se a baixa
 > > Na LC 123/2006, se o órgão competente não se manifestar no prazo legal para efetivar a baixa dos registros de uma microempresa:
 > >

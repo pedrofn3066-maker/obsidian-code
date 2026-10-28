@@ -59,6 +59,24 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 # - Bloco A:
 ## - Conceitos Básicos;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 11 "Contas Nacionais" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Macro × Micro (p. 4–6).** A Micro estuda como consumidor e produtor interagem na formação de preços e quantidades em mercados específicos. A Macro estuda a economia <mark>como um todo, em nível agregado</mark> (PIB, juros, câmbio, inflação, moeda, carga tributária, desemprego). A agregação pode ser um país, estado, município ou bloco econômico. ⚠️ FCC/SABESP: o que separa as duas é o <mark>grau de agregação</mark>. Não separam: o tamanho das firmas, a estrutura de mercado (concorrência × monopólio é Micro), "oferta, demanda e produção só na Micro" (é ponto comum às duas) nem as expectativas dos agentes (podem entrar em teoria micro ou macro). Gabarito: e.
+
+**Objetivos da Macro (p. 6–8; incidência BAIXA).** Estabilidade de preços, alto nível de emprego, crescimento e desenvolvimento, distribuição de renda. Há trade-offs entre eles: nível de emprego muito alto desestabiliza os preços, e crescimento muito acelerado pode concentrar a renda. Agentes econômicos: famílias, empresas, governo e resto do mundo.
+
+**Contabilidade Social (p. 8–9; incidência BAIXA).** Instrumentos, quem apura e qual manual segue:
+
+| Instrumento | O que mede | Quem apura | Referência |
+| --- | --- | --- | --- |
+| Contas Nacionais | produção, renda e despesa agregados | IBGE | System of National Accounts (SNA), da ONU |
+| Balanço de Pagamentos | transações do país com os demais países | Banco Central | Balance of Payments Manual (BPM), do FMI |
+| Contas do Sistema Monetário | controle da moeda em circulação | Banco Central | Monetary and Financial Statistics Manual and Compilation Guide (MFSM), do FMI |
+| Contabilidade Fiscal | contas do governo: impacto na atividade econômica e dívida pública | Banco Central e Tesouro Nacional | Government Finance Statistics Manual (GFSM), do FMI |
+
+> [!info]- Ponte
+> [[#- Balanço de Pagamentos;]] — o BP é o instrumento do Banco Central (BPM/FMI) da tabela acima; o conteúdo do heading ainda será absorvido.
 ## - Contas Nacionais;
 ### Conceitos e Identidades Macroeconômicos
 - [ ] status [dom:: 2] [peso:: 2]
@@ -75,6 +93,206 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 3. fornecem bens e serviços aos consumidores
 4. utilizam os recursos das famílias
 ![[Pasted image 20260830132744.png]]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 11 "Contas Nacionais" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Os 7 conceitos básicos (p. 11–19; incidência MÉDIA).** Toda a contabilidade nacional parte de sete conceitos (Simonsen e Cysne): produto, renda, consumo, poupança, investimento, absorção e despesa. Todos são variáveis <mark>fluxo</mark>.
+
+**Produto (p. 12–14).** Total da produção de bens e serviços da economia num período, <mark>medido em valores monetários</mark> (o preço é a unidade comum), contando só <mark>bens e serviços finais</mark>. "Final" não é natureza do produto: é não ter sido usado na produção de outro bem (o pneu do supermercado é final; o pneu agregado ao carro zero quilômetro é intermediário). Outra forma de apurar é o **valor adicionado** = valor bruto da etapa − consumo intermediário (notebook de R$ 3.000 com componentes de R$ 2.000 → valor adicionado de R$ 1.000); o produto é a soma do valor adicionado de todas as unidades produtivas.
+
+**Fluxo × estoque (p. 13).** Fluxo é medido <mark>num período</mark> (salário); estoque é medido <mark>num instante</mark> (saldo bancário, "uma fotografia"). Os fluxos determinam os estoques.
+
+⚠️ Dupla contagem (CEBRASPE/FUNPRESP, p. 19): ocorre quando o bem **intermediário** é computado no produto, não quando o bem final é computado. Gabarito: Errado.
+
+**Renda (p. 14–16).** As empresas remuneram os fatores de produção, cujos donos são as famílias:
+
+| Fator | Remuneração |
+| --- | --- |
+| Trabalho | salários (s) |
+| Capital de empréstimo | juros (j) |
+| Capital de risco | lucros (l) |
+| Capital físico | aluguéis (a) |
+
+Versão simplificada: todo o capital como um só, remunerado com lucro. <mark>Y = s + j + l + a</mark> e <mark>Produto = Renda (P = Y)</mark>. Remunerações pagas entre empresas são eliminadas para evitar recontagem (o aluguel que A paga a B vira lucro de B). ⚠️ As letras mudam de banca para banca; o enunciado costuma dizer o que cada uma significa.
+
+**Consumo (p. 16–17).** C é o consumo das famílias (pessoal); G é o gasto do governo (bens e serviços de uso coletivo, como segurança, educação, saúde). <mark>C sozinho = só famílias</mark>; C + G = consumo total.
+
+**Poupança (p. 17).** Parte da renda não destinada ao consumo: <mark>S = Y − C</mark>.
+
+**Investimento (p. 17–18).** Em Contas Nacionais é o acréscimo do estoque físico de capital, não aplicação financeira: <mark>I = FBKF + ΔE</mark> (formação bruta de capital fixo + variação de estoques). Investimento líquido: IL = I − depreciação. ⚠️ Sem especificar, "investimento" e "produto" são BRUTOS.
+
+**Absorção interna (p. 18).** O que a sociedade absorve para consumir ou aumentar o estoque de capital: <mark>Ab = C + G + I</mark> = C + G + FBKF + ΔE = C total + I.
+
+**Despesa (demanda ou dispêndio) (p. 18–19).**
+
+| Agente | Despesa |
+| --- | --- |
+| Famílias | C — consumo |
+| Empresas | I — investimento |
+| Governo | G — gastos do governo |
+| Resto do mundo | X − M — exportações menos importações |
+
+<mark>D = C + I + G + X − M</mark>. M entra com sinal negativo porque importação é produção do resto do mundo; X soma porque é despesa do resto do mundo com a nossa produção. Na economia fechada, absorção = despesa; na aberta, a diferença é X − M.
+
+> [!info]- Ponte
+> [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] — produto medido a preços correntes × constantes. [[#Modelo Keynesiano.]] — D = C + I + G + X − M é a demanda agregada que esse modelo usa.
+
+**Identidade fundamental P ≡ Y ≡ D (p. 20–25).** O símbolo ≡ é de identidade (tautologia: dois nomes para o mesmo fenômeno), como compra e venda. Não há produção que não seja também despesa e geração de renda. Exemplo do PDF (p. 21): picolé de R$ 10 → produção de R$ 10; renda de R$ 10 (R$ 7 de salário + R$ 3 de lucro); despesa de R$ 10. Se ninguém compra, equivale a estoque (investimento em estoques).
+
+Fluxo circular da riqueza (p. 22–24): as famílias são donas dos fatores; famílias e empresas interagem no <mark>mercado de bens e serviços</mark> e no <mark>mercado de fatores de produção</mark>. O PDF distingue os fluxos reais (bens, serviços e fatores de produção) dos fluxos monetários. Daí as três óticas do produto: <mark>produção</mark> (valor adicionado), <mark>renda</mark> (s + j + l + a) e <mark>despesa</mark> (C + G + I + X − M). Acrescentar "agregada" a renda ou despesa não muda nada (p. 25).
+
+**Economia fechada e sem governo (p. 25).** Y = C + S e D = C + I; como Y = D, <mark>S = I</mark>. Os gastos das empresas são financiados pela poupança das famílias, com o sistema financeiro como intermediador.
+
+⚠️ FGV/Pref. Rio de Janeiro (p. 25–27): "demanda final = lucros + juros + aluguéis" está errado (demanda é C + G + I + X − M; renda soma também os salários). O dispêndio é que engloba todos os destinos do produto; a renda é a remuneração dos fatores. Gabarito: e.
+
+> [!info]- Ponte
+> A figura do fluxo circular já está no início deste heading (famílias × empresas). [[#- Balanço de Pagamentos;]] — as variáveis X, M, RLEE e TUR usadas abaixo são as do BP.
+
+**Economia aberta e com governo (p. 39–41).** Despesa: D = C + I + G + X − M. A renda se destina a consumo (C), poupança (S), impostos (T) e exterior na forma de renda de fatores (RLEE); as transferências unilaterais recebidas (TUR) reforçam a renda: <mark>R = C + S + T + RLEE − TUR</mark>. Igualando renda e despesa e cortando C dos dois lados: I + G + X − M = S + T + RLEE − TUR, que isolando I dá:
+
+<mark>I = S + T − G + M − X + RLEE − TUR</mark>
+
+- **T − G** = poupança do governo (T = impostos líquidos de subsídios, que coincide com a Renda Líquida do Governo, RLG).
+- **M − X + RLEE − TUR** = poupança externa (poupança do resto do mundo).
+- **S** = poupança privada (famílias).
+
+Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada tem poupança negativa: ou o investimento diminui, ou a poupança externa aumenta (governo financiado pelo resto do mundo, com mais dívida externa). Juntando privada e governo em poupança interna, <mark>I = Sint + Sext</mark>: com poupança interna negativa, o investimento é financiado por poupança externa positiva, isto é, importações > exportações, o que é um **déficit em transações correntes**.
+
+⚠️ Poupança externa = poupança do resto do mundo, <mark>não é reserva internacional</mark> (reservas são os recursos do país em moeda estrangeira e outros ativos). Poupança externa positiva não é "boa": o país é devedor líquido no período. Negativa: o país financia o resto do mundo (credor, superavitário).
+
+⚠️ FCC/MANAUSPREV 2021 (p. 115–116): o equilíbrio macroeconômico fundamental expressa a identidade entre o investimento e a soma da poupança nacional com o déficit em transações correntes (M − X). A alternativa chamou de "M − X" as transações correntes inteiras (comércio, serviços e rendas), e a questão está certa. Gabarito: c.
+
+> [!tip]- Lupa: quem financia o investimento (I = Sp + Sg + Sext)
+> **A ideia em uma frase.** Todo investimento é bancado por alguém que gastou menos do que ganhou; a identidade só diz quem: as famílias (Sp), o governo (Sg) ou o resto do mundo (Sext).
+>
+> **Passo a passo (exemplo do PDF, FCC/ALAP 2020, p. 119–120).** Dados: C = 1.500; G = 500; formação líquida de capital fixo = 300; X − M = −400; PIB = 2.000.
+> 1. Y = C + (FLKF + d + ΔE) + G + (X − M) → 2.000 = 1.500 + (300 + d + ΔE) + 500 − 400 → d + ΔE = 100.
+> 2. Duas incógnitas; o PDF assume ΔE = 0 porque a questão nada informou (p. 120) → d = 100, que é 5% do PIB.
+> 3. Investimento = 300 + 100 + 0 = 400.
+> 4. Poupança nacional = Y − C − G = 2.000 − 1.500 − 500 = 0.
+> 5. Os 400 de investimento foram financiados por poupança externa = −(X − M) = 400. Gabarito: a.
+>
+> **O erro clássico.** Trocar poupança externa por reservas internacionais. Dentro do mesmo exemplo, a banca também testou: "superávit comercial deixa a demanda agregada maior que a oferta" (errado: é a oferta que supera a demanda, porque atendeu à demanda externa) e "exportações líquidas = renda líquida enviada ao exterior" (errado: X − M é fluxo de bens e serviços; RLEE é fluxo de rendas) (p. 120).
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — a banca CEBRASPE já cobrou reservas internacionais × base monetária; a poupança externa não é reserva. [[#- Balanço de Pagamentos;]] — transações correntes. [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]] — o Sg negativo (T − G < 0) é o déficit do governo que lá se financia com dívida.
+
+**Renda Nacional e desdobramentos (p. 41–42, 46).**
+
+- <mark>Renda Nacional</mark>, sem indicação em contrário, = Produto Nacional Líquido a Custo de Fatores (<mark>RNLcf = PNLcf</mark>). ⚠️ RNB ≠ Renda Nacional.
+- Renda Pessoal = Renda Nacional − lucros retidos − impostos sobre lucros − contribuições previdenciárias + transferências de renda recebidas pelos cidadãos.
+- Renda Pessoal Disponível = Renda Pessoal − impostos diretos.
+- Renda Disponível Bruta (RDB) = Renda Nacional Bruta + transferências unilaterais correntes.
+- Renda Líquida do Governo (RLG) = impostos diretos + impostos indiretos − transferências do governo − subsídios.
+- Renda Privada Disponível (RPD) = RDB − RLG = C + S.
+
+Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a RDB. Se desconsiderarmos as TURs, teremos a RNB, ambas a preços de mercado.
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — errou (CEBRASPE) o PIB a custo de fatores; a Renda Nacional é a mesma conta levada ao grau mais "depurado" (PNLcf). A cadeia PIBpm → PNLcf está em [[#Medidas do produto (PIB, PNB, PIL e PNLcf)]].
+
+### Medidas do produto (PIB, PNB, PIL e PNLcf)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 11 "Contas Nacionais" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (p. 27).*
+
+Quatro pares de termos a separar: <mark>interno × nacional</mark>, <mark>bruto × líquido</mark>, <mark>a preço de mercado × a custo de fatores</mark>, <mark>real × nominal</mark> (este último em [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]]).
+
+**PIB: os quatro elementos (p. 28–29).** Medida de todos os (i) bens e serviços finais, (ii) gerados dentro das fronteiras do país, (iii) em determinado período, (iv) avaliados a preço de mercado.
+
+- **(i) Finais.** Só bens e serviços finais, para evitar dupla contagem. Bens de capital adquiridos no período (máquinas, instalações) <mark>entram</mark> no PIB; a parte consumida na produção é a **depreciação** (obsolescência, uso ou desgaste natural). Há recontagem: o preço do guarda-roupas inclui uma parcela do desgaste da serra, e a serra comprada no ano também entra. A recontagem é inerente ao PIB e some no PIL. **Estoques** também entram: produção não vendida no período e bens intermediários comprados e não usados são investimento em estoques, positivo ou negativo.
+- **(ii) Fronteiras.** Entram Ambev e Bradesco, e também BMW e TIM produzindo no Brasil; a filial da Ambev na Argentina não entra.
+- **(iii) Período.** Imóveis e veículos produzidos em 2019 não entram no PIB de 2020, nem os estoques formados antes. A venda de apartamento usado não entra no PIB, mas a corretagem entra, por ser serviço final (CEBRASPE, p. 57).
+- **(iv) Preços de mercado.** Ficam de fora o que não é comercializado (serviços das donas de casa em seu lar) e as atividades ilegais (jogo do bicho, tráfico).
+
+**PIB a preços de mercado × a custo de fatores (p. 29–31).** Impostos diretos incidem sobre renda ou patrimônio; <mark>impostos indiretos</mark> incidem sobre produtos e transações e entram no preço. Subsídios funcionam como imposto indireto invertido. O PIBcf soma a remuneração dos fatores (custo de fatores): PIBcf = s + j + l + a.
+
+- PIBcf = PIBpm − impostos indiretos + subsídios
+- PIBpm = PIBcf + impostos indiretos − subsídios
+- impostos líquidos = impostos indiretos − subsídios → <mark>PIBpm = PIBcf + impostos líquidos</mark>
+
+Quanto maiores os impostos líquidos, maior a diferença entre PIBpm e PIBcf.
+
+> [!tip]- Lupa: PIB a preços de mercado × a custo de fatores
+> **A ideia em uma frase.** O PIBpm é o que o consumidor paga (com imposto indireto dentro e subsídio fora); o PIBcf é só o que remunera os fatores de produção.
+>
+> **Passo a passo.** Parta do PIBpm, tire os impostos indiretos e devolva os subsídios. Exemplo ilustrativo (sem lastro): PIBpm = 1.000, impostos indiretos = 150, subsídios = 30 → PIBcf = 1.000 − 150 + 30 = 880 (impostos líquidos = 120; 880 + 120 = 1.000).
+>
+> **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark>a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas: inverter o sinal do subsídio e achar que imposto direto entra na diferença entre as duas medidas.
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — CEBRASPE: "a soma da remuneração dos fatores de produção é o PIB a custo de fatores". [[#Conceitos e Identidades Macroeconômicos]] — Y = s + j + l + a.
+
+**PIB × PIL (p. 31–32).** <mark>PIL = PIB − depreciação</mark> e PIB = PIL + depreciação (o mesmo vale para investimento bruto e líquido). ⚠️ "Líquido" nem sempre significa livre de depreciação: a renda líquida enviada ao exterior é a enviada livre da recebida; impostos líquidos são impostos livres de subsídios.
+
+**PIB × PNB (p. 32–34).** O PNB inclui as rendas dos residentes e das empresas domésticas no exterior e exclui as de estrangeiros que atuam no país. O PIB segue o critério territorial; o PNB, o critério da <mark>nacionalidade dos fatores de produção</mark>.
+
+Exemplo do PDF (milhões de dólares):
+
+| Empresa | PIB brasileiro | PNB brasileiro |
+| --- | --- | --- |
+| Brasileira no Brasil | 500 | 500 |
+| Brasileira em Portugal | — | 350 |
+| Alemã no Brasil | 800 | — |
+| Total | 1.300 | 850 |
+
+<mark>RLEE = REE − RRE</mark> (renda enviada − renda recebida) e <mark>PNB = PIB − RLEE</mark>: 850 = 1.300 − (800 − 350). No caso brasileiro, a RLEE costuma ser positiva e o PIB fica maior que o PNB. Pela conferência PIB = PNB + RLEE: RLEE = 0 → PIB = PNB; RLEE > 0 → PIB > PNB; RLEE < 0 → PIB < PNB.
+
+⚠️ CEBRASPE/Perito Criminal POLC AL (p. 37–38): "o PIL nunca será maior que o PIB" é verdadeiro (a depreciação nunca é zero); "o PNB nunca será maior que o PIB" é falso. Gabarito: Errado.
+
+⚠️ FCC/MANAUSPREV 2021 (p. 115–116): o produto nacional líquido é o PIB descontados a RLEE (interno → nacional) e a depreciação (bruto → líquido), <mark>não</mark> as reservas internacionais; o investimento bruto é FBKF **somada** à variação de estoques, não FBKF descontada a depreciação.
+
+> [!tip]- Lupa: do PIB ao PNB e ao produto líquido
+> **A ideia em uma frase.** O PIB olha onde se produz; o PNB olha de quem é o fator que produz; o "líquido" tira o desgaste do capital.
+>
+> **Passo a passo (exemplo do PDF).** Brasileira em Portugal: produção fora do território, fator brasileiro → fora do PIB, dentro do PNB (+350). Alemã no Brasil: dentro do PIB (+800), fora do PNB. RLEE = 800 − 350 = 450 → PNB = 1.300 − 450 = 850. Para chegar ao produto nacional líquido, desça mais um degrau: PNL = PNB − depreciação.
+>
+> **O erro clássico.** Afirmar "o PNB nunca é maior que o PIB" (só vale se RLEE ≥ 0; com RLEE negativa o PNB é maior) e tratar reserva internacional como ajuste entre as medidas (o ajuste é RLEE e depreciação).
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — mesmas medidas de produto cobradas pela CEBRASPE; a FCC cobra o cálculo (ver Q35 e Q64 em [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]]).
+
+**Quadro das medidas (figura da p. 34, texto das p. 34–35).** Do PIBpm descem-se os degraus subtraindo o fator considerado. O PNLcf subtrai a RLEE, a depreciação e os impostos e, como exceção à regra, <mark>soma os subsídios</mark>. Regra por salto, sintetizada da figura:
+
+| Passo | Ajuste |
+| --- | --- |
+| interno → nacional | (−) RLEE |
+| bruto → líquido | (−) depreciação |
+| preço de mercado → custo de fatores | (−) impostos indiretos (+) subsídios |
+
+O PNLcf, grau mais depurado, equivale à **Renda Nacional**. Resumo do PDF (p. 48): PIB − depreciação = PIL; PIB − RLEE = PNB; PIBpm − impostos líquidos = PIBcf.
+
+Componentes de cada medida (tabela da p. 47):
+
+| Bloco | Componente | Entra em |
+| --- | --- | --- |
+| Renda Pessoal Disponível | salários, aluguéis, juros, lucros distribuídos, transferências, (−) impostos diretos | PNBcf, PNBpm e PIBpm |
+| Renda bruta das empresas | lucros retidos, depreciação | PNBcf, PNBpm e PIBpm |
+| Renda líquida do governo | impostos diretos, (−) transferências, outras receitas correntes | PNBcf, PNBpm e PIBpm |
+| Renda líquida do governo | impostos indiretos, (−) subsídios | PNBpm e PIBpm |
+| Renda líquida enviada ao exterior | renda enviada ao exterior, (−) renda recebida do exterior | PIBpm |
+
+> [!warning]- Pendência: RLG nas p. 42 e 47
+> A definição da p. 42 (RLG = impostos diretos + indiretos − transferências − subsídios) não lista "outras receitas correntes", que aparece no quadro da p. 47. O PDF não concilia as duas; mantido como está nas fontes.
+
+**As três óticas (p. 42–46).** O PDF monta o quebra-cabeça em quatro peças (P/R/D → interno/nacional → bruto/líquido → pm/cf): a primeira letra é identidade, então PIB = RIB = DIB em valor.
+
+- **Produção (p. 43).** Três maneiras: (1) valor adicionado em cada etapa; (2) valor total produzido − consumo intermediário; (3) soma do valor de bens e serviços finais. Os itens 1 e 2 dão o PIBcf; o item 3 dá o PIBpm. Rigorosamente, só o item 1 é a ótica da produção, o 2 é abordagem alternativa e o 3 é ótica da despesa. ⚠️ "O PIB é apurado pela ótica da produção somando o valor de bens e serviços finais": marque errado. "O PIB pode ser mensurado como o valor total de bens e serviços finais": marque certo.
+- **Despesa (p. 44).** Soma o dispêndio de todos os agentes e dá o PIBpm. Desdobramento: absorção interna (C total + I, com I = FBKF + ΔE) + absorção externa (exportações − importações).
+- **Renda (p. 44–45).** Soma a renda dos fatores: trabalho = salários dos empregados + rendimento misto bruto (autônomos); capital = <mark>EOB</mark> (excedente operacional bruto = lucros + juros + aluguéis, o que excede os salários). O total é a renda agregada = Renda Nacional (PNLcf).
+
+> [!quote]- Texto literal: ótica da despesa (Paulani e Braga, A Nova Contabilidade Social, Saraiva, citado na p. 43)
+> A ótica da despesa ou ótica do dispêndio avalia o produto de uma economia considerando a soma dos valores de todos os bens e serviços produzidos no período que não foram destruídos (ou absorvidos como insumos) na produção de outros bens e serviços.
+
+> [!tip]- Lupa: qual ótica é qual
+> **A ideia em uma frase.** O produto é um número só, visto de três lados (o que se produz, o que se paga aos fatores, o que se gasta); a banca troca os rótulos.
+>
+> **Passo a passo.** Pergunte "o que estou somando?". Valor adicionado das etapas → produção. Salários, lucros, juros e aluguéis → renda. C + I + G + X − M → despesa. Exemplo do PDF (p. 21): picolé de R$ 10 → produção R$ 10; renda R$ 10 (R$ 7 de salário + R$ 3 de lucro); despesa R$ 10.
+>
+> **O erro clássico.** Colocar salários, lucros e juros na ótica da despesa (FCC/MANAUSPREV 2021, alternativa e: errada, p. 116) ou chamar de "ótica da produção" a soma dos bens finais (é despesa).
+
+> [!info]- Ponte
+> [[#Conceitos e Identidades Macroeconômicos]] — P ≡ Y ≡ D e S = I. [[ERRO MACRO]] — soma dos fatores = PIB a custo de fatores.
 
 ###  PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
@@ -110,6 +328,33 @@ A fórmula padrão é:
 
 ![[Captura de Tela 2026-08-19 às 16.30.32.png|596]]
 
+*Complemento (Estratégia, cap. 11, p. 35–37).*
+
+**Nominal × real.** O PIB nominal soma a produção a preços vigentes (correntes) e cresce por <mark>dois motivos</mark>: mais produção ou preços maiores. A <mark>ilusão monetária</mark> é a tendência a considerar a moeda em termos nominais em vez de reais (valor nominal confundido com poder de compra). O PIB real (também PNB real, PIL real) fixa os preços de um ano-base: é medido a <mark>preços constantes</mark>.
+
+Exemplo do PDF (livros de economia, ano-base 2017):
+
+| Ano | Quantidade | Preço | PIB nominal | PIB real |
+| --- | --- | --- | --- | --- |
+| 2017 | 100 | R$ 20 | R$ 2.000 | R$ 2.000 |
+| 2018 | 93 | R$ 22 | R$ 2.046 | R$ 1.860 |
+| 2019 | 89 | R$ 25 | R$ 2.225 | R$ 1.780 |
+| 2020 | 105 | R$ 30 | R$ 3.150 | R$ 2.100 |
+
+O nominal cresce todos os anos por causa dos preços; o real só cresce em 2020. Deflator de 2018 = 2.046 ÷ 1.860 = 1,1 = 110%. Exemplo VUNESP/DESENVOLVE SP (p. 37): PIB real +10% e PIB nominal +65% → deflator = 1,65 ÷ 1,1 = 1,5, isto é, 50%. Gabarito: a.
+
+**Potencial × efetivo e hiato do produto (p. 36–37).** PIB potencial = nível mais alto de produção possível sem causar inflação; PIB efetivo = o observado. A inflação surge quando a demanda agregada excede o produto potencial. <mark>Hiato do produto = PIB efetivo − PIB potencial.</mark>
+
+| Hiato | Condição | Efeito |
+| --- | --- | --- |
+| Positivo (inflacionário) | PIB efetivo > PIB potencial | produz acima da capacidade; pressão de alta nos preços |
+| Negativo (deflacionário) | PIB efetivo < PIB potencial | produz abaixo da capacidade; pressão de queda nos preços |
+
+O PIB potencial tende a crescer com avanços tecnológicos; o efetivo flutua com mais frequência.
+
+> [!info]- Ponte
+> [[#- Inflação;]] e [[#- Oferta e Demanda Agregada.]] — headings ainda vazios, onde o hiato e a pressão sobre preços se desenvolvem. As provas FCC acima (SEFAZ-CE Q35 e SEFAZ-GO Q64) cobraram o deflator.
+
 
 
 ## - Balanço de Pagamentos;
@@ -117,6 +362,191 @@ A fórmula padrão é:
 - #dominio/baixo [cad:: 3d] [prox:: 2026-08-24]
 
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1654)
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 12 "Exportações e importações, balanço de pagamentos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+> [!warning] BPM5 × BPM6
+> Desde abril/2015 o Banco Central adota o BPM6 (6ª edição do manual do FMI). O PDF avisa que ainda aparecem questões, até recentes, na metodologia anterior (BPM5); nos pontos abaixo em que as duas diferem, a diferença vem marcada (p. 4, 7).
+
+**Conceito (p. 4–6; incidência MÉDIA).** BP é o registro sistemático das transações entre residentes e não residentes durante determinado período (variável <mark>fluxo</mark>). "Transações" é mais amplo que "pagamentos": o BP registra também o que não envolve pagamento (ajuda humanitária em produtos, dinheiro que um parente no exterior envia à mãe). Os registros são em <mark>dólares americanos</mark>. CEBRASPE/CAESB: o BP é um registro estatístico de todas as transações internacionais de um país em determinado período (gabarito e).
+
+> [!quote]- Texto literal: definição de Balanço de Pagamentos (Simonsen e Cysne, citados no cap. 12, p. 5)
+> o registro sistemático das transações entre residentes e não residentes de um país durante determinado período de tempo
+
+**Partidas dobradas (p. 6–8).** Cada registro em uma conta tem outro de mesmo valor em outra, um a débito e outro a crédito.
+
+| Lançamos a crédito (C) | Lançamos a débito (D) |
+| --- | --- |
+| exportações de bens e serviços | importação de bens e serviços |
+| receitas | despesas |
+| redução de ativos de reserva | aumento de ativos de reserva |
+| aumento de obrigações | redução de obrigações |
+
+Em regra, o lançamento ocorre numa conta operacional, com a contrapartida numa <mark>conta de caixa (conta de reservas)</mark>, que registra os meios de pagamento internacionais à disposição do país. Exportação de 100: C Exportação (operacional) 100 / D Ativos de reserva (caixa) 100.
+
+**Residentes e não residentes (p. 8–9).** Residente é quem tem o <mark>centro de interesse econômico predominante</mark> no país: desenvolve atividade (por tempo indeterminado, ou determinado superior a 2 anos) ou transação econômica de escala significante. O critério não é morar ou ter sede, é produzir e consumir o PIB do país.
+
+**Residentes** (p. 8–9): pessoas físicas que cooperam na formação ou no consumo do PIB; quem tem residência fixa no país (inclui estrangeiros) e quem está no exterior em caráter não permanente (turismo, viagens de negócios); pessoas jurídicas instaladas no país (inclui filiais de empresas estrangeiras); embaixadas do país no exterior; funcionário em serviço no exterior.
+
+**Não residentes** (p. 8–9): pessoas físicas em turismo ou negócios no país em questão; pessoas jurídicas instaladas fora do país (inclui filiais de empresas brasileiras no exterior); embaixadas instaladas no país em questão; pessoas físicas em trabalho temporário no país em questão.
+
+> [!warning]- Pendência: quadro da p. 9
+> O quadro "residentes × não residentes" veio embaralhado na extração do PDF; as duas listas acima seguem os itens do quadro, sem garantia de que cada um esteja na coluna certa. Conferir na p. 9 antes de estudar por ele.
+
+Exceção: transações em ativos estrangeiros entre dois residentes de setores diferentes (ex.: o governo compra ativo estrangeiro de empresa residente) são registradas no BP, mas não variam os ativos de reserva.
+
+**Estrutura do BP (p. 9–15; incidência ALTA).** Conforme o BPM6:
+
+| Grupo | Conteúdo |
+| --- | --- |
+| 1. Balança comercial | exportações e importações de bens |
+| 2. Balança de serviços | receitas e despesas de serviços |
+| 3. Renda primária | salários e ordenados; renda de investimentos; demais rendas primárias |
+| 4. Renda secundária | transferências correntes |
+| **Saldo em transações correntes** | 1 + 2 + 3 + 4 |
+| 5. Conta capital | ativos não financeiros não produzidos; transferências de capital |
+| 6. Conta financeira | investimento direto, em carteira, derivativos, outros investimentos, ativos de reserva |
+| 7. Erros e omissões | conta residual ("de chegada") |
+
+A "linha" é o saldo em transações correntes (também "saldo da conta corrente" ou "saldo do BP em transações correntes"). Acima da linha: transações correntes. Abaixo: contas de capitais, que são <mark>autônomos</mark> (conta capital, investimento direto, em carteira, derivativos, outros investimentos como empréstimos; não têm por objetivo precípuo financiar o BP) e <mark>compensatórios</mark> (ativos de reserva, empréstimos de organismos como o FMI para financiar o BP e atrasados; os dois últimos são lançados em "Outros investimentos"). Erros e omissões serve para "fazer a conta fechar".
+
+<mark>Conta financeira = saldo em transações correntes + conta capital + erros e omissões</mark> (p. 15). Exemplo 2018 do PDF (US$ milhões): balança comercial 53.587; serviços −33.952; renda primária −36.668; renda secundária 2.522 → transações correntes −14.511; conta capital 440; erros e omissões 4.754; conta financeira −9.318 (valor negativo na conta financeira = emissão líquida de passivos).
+
+> [!warning]- Pendência: dados de 2018 divergentes no PDF
+> Na p. 14–15 o saldo em transações correntes de 2018 é −14.511 e a conta financeira, −9.318. Na p. 45, também para 2018, o PDF usa transações correntes −41.540, conta financeira −42.422 e ativos de reserva 2.928. Não concilio; vale como exemplo de cada identidade, não como dado.
+
+> [!tip]- Lupa: acima e abaixo da linha
+> **A ideia em uma frase.** Acima da linha estão as rendas e os bens e serviços que o país compra e vende; abaixo, quem financiou a diferença.
+>
+> **Passo a passo (exemplo do PDF, p. 14–15).** Some as quatro contas de cima: 53.587 − 33.952 − 36.668 + 2.522 = −14.511 (o país gastou mais dólares do que recebeu). Para fechar, some a conta capital (440) e erros e omissões (4.754): −14.511 + 440 + 4.754 = −9.317, que é a conta financeira (o PDF mostra −9.318): entraram dólares por passivos.
+>
+> **O erro clássico.** Colocar a conta capital acima da linha (é abaixo) ou achar que o saldo comercial positivo garante saldo positivo em transações correntes (o Brasil tem superávit comercial, mas serviços e rendas são deficitários, p. 30).
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — o BP já caiu em CEBRASPE (balança comercial × serviços, reservas × base monetária). [[#- Conceitos Básicos;]] — o BP é a contabilidade do Banco Central pelo BPM/FMI.
+
+**Balança comercial (p. 16–18).** Bens e mercadorias tangíveis (visíveis), pelo método <mark>FOB</mark> (livre de frete e seguro). Smartphone de US$ 1.000 com US$ 50 de frete e US$ 10 de seguro: só os US$ 1.000 vão para a balança comercial; frete e seguro vão para serviços. Exportações são lançadas a crédito e importações a débito, <mark>ambas com sinal positivo</mark>; o saldo é X − M. ⚠️ No BPM5 (até 2015) as importações eram negativas, e o saldo era a soma. Subcontas: <mark>merchanting</mark> (bens comprados e revendidos fora do país, sem entrar no território; pode ser exportação negativa; até o BPM5 ficava em serviços), <mark>ouro não monetário</mark> (o ouro monetário, mantido como reserva pelo Banco Central, vai para ativos de reserva na conta financeira) e mercadorias em geral.
+
+**Balança de serviços (p. 18–25).** Serviços (intangíveis, invisíveis): prestados a não residentes = crédito; prestados por não residentes = débito.
+
+| Subconta | O que registra | Atenção |
+| --- | --- | --- |
+| Manufatura (sobre insumos de terceiros) | ex.: refino de petróleo de outros países pela Petrobras | até o BPM5 ficava na balança comercial |
+| Manutenção e reparo | ex.: Embraer consertando avião de cliente argentino | até o BPM5 ficava na balança comercial |
+| Transportes | frete internacional, passagens, manutenção e operação dos meios de transporte | passagens ficam aqui, não em viagens |
+| Viagens | bens e serviços adquiridos por viajantes no país visitado | não inclui passagens |
+| Construção | projetos de engenharia e montagens sob encomenda no exterior | |
+| Seguros | prêmios de seguro | parte dos prêmios e todos os sinistros vão para renda secundária |
+| Serviços financeiros | corretagens, tarifas, comissões, garantias bancárias | inclui os serviços de intermediação financeira indiretamente medidos (novidade do BPM6: parte dos juros antes lançada em rendas) |
+| Propriedade intelectual | uso de patentes, marcas, franquias, direitos autorais | no BPM5 chamava-se "royalties e licenças" |
+| Telecomunicação, computação e informações | reunião de duas contas do BPM5 | |
+| Aluguel de equipamentos | aluguéis de equipamentos entre residentes e não residentes | não mudou com o BPM6 |
+| Outros serviços de negócios | honorários, passes de atletas, publicidade, arquitetura e engenharia | |
+| Serviços culturais, pessoais e recreativos | audiovisuais, saúde, educação | |
+| Serviços governamentais | gastos de governos e organismos não classificados em outro item (embaixadas, consulados, representações militares) | |
+
+Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença (2018: receitas 34.023; despesas 67.973; saldo −33.950). VUNESP/IPSA: o registro pelo <mark>uso</mark> de patentes e marcas é em serviços de propriedade intelectual, na balança de serviços (gabarito a).
+
+> [!tip]- Lupa: em que conta vai cada operação
+> **A ideia em uma frase.** O BP separa o bem (balança comercial), o serviço que acompanha o bem, a renda de quem é dono do fator e a transferência sem contrapartida.
+>
+> **Passo a passo (exemplo do PDF, p. 48).** Importação de máquina de 10 com frete de 1 e seguro de 1: a máquina (FOB) vai à balança comercial; o frete (transportes) e o seguro vão à balança de serviços; a contrapartida, 12, sai das reservas.
+>
+> **O erro clássico.** Lançar passagem em "viagens" (é transportes), manutenção de avião na balança comercial (no BPM6 é serviços) ou aluguel de equipamento em renda primária (é serviço; FGV/ALEP, gabarito b).
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — a questão da CEBRASPE em que frete e taxa entram na balança de serviços e só o valor do bem na balança comercial (critério FOB).
+
+**Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, lucros reinvestidos, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e o valor pago pela ação (US$ 15), para a conta financeira. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
+
+> [!quote]- Texto literal: investimento direto, 10% (BPM6, citado no cap. 12, p. 26)
+> Immediate direct investment relationships arise when a direct investor directly owns equity that entitles it to 10 percent or more of the voting power in the direct investment enterprise.
+
+**Renda secundária (p. 28–30).** Antes chamada <mark>transferências unilaterais</mark> (BPM5; termo ainda usado por bancas): renda gerada numa economia e distribuída para outra. Principal item: transferências pessoais (remessas entre pessoas físicas, qualquer que seja a origem do dinheiro; ampliou a antiga "manutenção de residentes"). O patrimônio de migrantes não é registrado (sem mudança de titularidade). Entram doações em dinheiro. VUNESP/ISS-SP: doações do governo brasileiro a desabrigados da Ucrânia = débito em transferências unilaterais correntes, hoje renda secundária (gabarito d). O Brasil é historicamente deficitário em transações correntes, porque serviços e rendas costumam ser deficitários (p. 30).
+
+**Conta capital (p. 31).** Transferências de capital entre residentes e não residentes (mudança de propriedade de ativo, exceto dinheiro e estoques, ou perdão de dívida) e aquisição e alienação de <mark>ativos não financeiros não produzidos</mark> (recursos naturais, contratos e licenças, marketing assets como marcas e patentes). Registra só capitais autônomos; receitas e despesas com sinal positivo.
+
+**Conta financeira (p. 31–35).**
+
+| Conta | Registra |
+| --- | --- |
+| Investimento direto | participação ≥ 10% do poder de voto; capital duradouro; "no exterior" (ativo) e "no país" (passivo, ou IED); inclui dívida intercompanhia |
+| Investimento em carteira | títulos de renda fixa ou variável, ações abaixo de 10% do capital votante |
+| Derivativos | contratos futuros, a termo e opções (hedge ou alavancagem) |
+| Outros investimentos | residual: empréstimos, moedas e depósitos; destacam-se atrasados e empréstimos de regularização |
+| Ativos de reserva | reservas internacionais (variação) |
+
+Os atrasados (pagamentos que o país deveria ter feito e não fez) e os empréstimos de regularização (FMI, BIS) compõem, junto aos ativos de reserva, os capitais compensatórios: financiam diretamente o déficit em transações correntes. Investimento direto é visto como mais resiliente em crises que o em carteira. <mark>Greenfield</mark> (capital novo; aumenta o estoque de capital) × <mark>brownfield</mark> (só muda de dono entre residente e não residente; fusões e aquisições); o BP não diferencia os dois. CEBRASPE/CACD: aquisição de ações no mercado secundário e reinvestimento de lucros não aumentam o estoque de capital da economia (gabarito Certo).
+
+**Posição Internacional de Investimentos (p. 35–41; incidência MUITO BAIXA).** O BP mede fluxos; a PII mede o <mark>estoque</mark>: ativos (incluindo reservas) menos passivos externos, em determinado momento (apuração trimestral pelo BCB). Estrutura: ativos (investimento direto no exterior, carteira, derivativos, outros, ativos de reserva) × passivos (investimento direto no país, carteira, derivativos, outros). Diferença para o BP: "ativos de reserva" na PII é o saldo, no BP é a variação. No Brasil, passivos superam ativos: passivo externo líquido (dez/2020: −US$ 552,2 bilhões; passivo bruto ≈ US$ 1,46 trilhão; reservas ≈ US$ 355,6 bilhões).
+
+**Relações fundamentais (p. 41–46; incidência ALTA).**
+
+1. <mark>−TC = S_ext</mark>: o saldo em transações correntes com sinal invertido é a poupança externa (poupança do resto do mundo, não do Brasil, e ≠ ativos de reserva). Déficit em TC só é possível se o resto do mundo poupou.
+2. <mark>TC + CC + EO = CF</mark>.
+3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": se positivo, há aquisição líquida de reservas. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
+
+CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva de estímulo às exportações e substituição de importações" — Errado (S_ext = −(X − M + RP + RS) diminui com mais exportações e menos importações). CEBRASPE/TCE-SC: "entrada de investimentos externos implica aumento das reservas" — Errado (investimentos externos são só uma subconta da conta financeira; as reservas dependem do saldo do BP).
+
+> [!tip]- Lupa: do saldo em transações correntes à variação das reservas
+> **A ideia em uma frase.** O que falta nas transações correntes é financiado pelo resto do mundo; o que sobra ou falta depois de tudo vira variação de reservas.
+>
+> **Passo a passo (exemplo do PDF, p. 45).** Transações correntes −41.540, conta capital 440, erros e omissões −1.322, conta financeira sem reservas (CF*) −45.350: −41.540 + 440 − 1.322 − (−45.350) = +2.928, que é a variação dos ativos de reserva. Superávit do BP de 2.928, isto é, aumento de reservas.
+>
+> **O erro clássico.** Concluir que entrada de investimento sobe as reservas (só o saldo total as altera) ou confundir poupança externa com reservas internacionais.
+
+> [!info]- Ponte
+> [[#Conceitos e Identidades Macroeconômicos]] — a poupança externa é a mesma de I = Sp + Sg + Sext. [[ERRO MACRO]] — reservas internacionais × base monetária.
+
+**Lançamentos (p. 46–52; incidência BAIXA).** A conta ativos de reserva é a "caixa" do BP. Em regra: entrada de divisas = D ativos de reserva e C na conta operacional; saída = D na conta operacional e C ativos de reserva. No BP publicado pelo Banco Central, aumento de reservas aparece com sinal negativo (compra de ativos).
+
+| Operação | Lançamento (valores do PDF) |
+| --- | --- |
+| Exportação de 50 recebida em moeda estrangeira | D Ativos de reserva 50 / C Balança comercial 50 |
+| Importação de equipamento de 5 pago em dinheiro | D Balança comercial 5 / C Ativos de reserva 5 |
+| Turista brasileiro paga hotel de 1 em Nova York | D Serviços (viagens) 1 / C Ativos de reserva 1 |
+| Máquina de 10 com frete de 1 e seguro de 1 | D Comercial 10, D Serviços (transportes) 1, D Serviços (seguros) 1 / C Reservas 12 |
+| Pagamento de juros de 5 a banco estrangeiro | D Rendas primárias 5 / C Ativos de reserva 5 |
+| Recebimento de lucros de 3 de filial no exterior | D Ativos de reserva 3 / C Rendas primárias 3 |
+| Remessa de 1 de parente no Canadá | D Ativos de reserva 1 / C Rendas secundárias 1 |
+| Parente envia iPad de 3 | D Balança comercial (importações) 3 / C Rendas secundárias 3 |
+| Estrangeiro compra ações da Petrobras (10) | D Ativos de reserva 10 / C Conta financeira (carteira) 10 |
+| Amortização 4 e juros 1 de empréstimo | D Financeira (outros inv.) 4, D Rendas primárias 1 / C Reservas 5 |
+| Lucros de 5 reinvestidos pela filial da Fiat | D Rendas primárias (lucros reinvestidos) 5 / C Financeira (inv. direto no país) 5 |
+| Brasil empresta 20 ao governo dos EUA | D Financeira (outros inv.) 20 / C Ativos de reserva 20 |
+
+O iPad (p. 49–50) não altera o saldo em transações correntes (a balança comercial cai e a renda secundária sobe no mesmo valor) nem as reservas, mas <mark>reduz o saldo da balança comercial</mark>. O reinvestimento de lucros (p. 51–52) não muda o saldo do BP nem as reservas, mas altera o saldo em transações correntes.
+
+> [!tip]- Lupa: como lançar sem decorar
+> **A ideia em uma frase.** Raciocine pela entrada ou saída de divisas: entrou dinheiro, debita a caixa (ativos de reserva) e credita o fato gerador; saiu, o contrário.
+>
+> **Passo a passo (exemplo do PDF, p. 51–52).** Fiat reinveste 5 de lucros no Brasil: o dinheiro não sai do país, então não há contrapartida em reservas; o lucro é renda do fator (renda primária) e o reinvestimento é investimento direto na conta financeira → D Rendas primárias 5 / C Conta financeira 5.
+>
+> **O erro clássico.** Lançar contrapartida em reservas quando a transferência é feita em bens (iPad) ou quando o lucro é reinvestido.
+
+**Mudanças do BPM6 (p. 52–53; incidência BAIXA).**
+
+| Item | Mudança |
+| --- | --- |
+| Renda primária | o que era "rendas" no BPM5 |
+| Renda secundária | o que era "transferências unilaterais" no BPM5 |
+| Convenção de sinais | no BPM5, crédito positivo e débito negativo; no BPM6, positivo para exportações, importações, receitas e despesas, aumentos de ativos e passivos; negativo só para renda negativa (perdas) e reduções de ativos ou passivos |
+| Propriedade econômica | registro no momento da mudança de propriedade econômica (riscos, responsabilidades, direitos e benefícios), distinta da propriedade legal |
+| Território econômico | área sob controle econômico efetivo de um único governo, sem exigir livre circulação de pessoas, bens e capitais |
+
+**Indicadores externos (p. 53–55; incidência BAIXA).**
+
+| Indicador | Objetivo |
+| --- | --- |
+| Reservas / dívida externa de curto prazo | capacidade de honrar obrigações imediatas e resistir a crises de liquidez |
+| Reservas / importações | meses de importações financiáveis só com reservas |
+| Dívida externa / PIB | peso do endividamento externo |
+| Dívida externa / exportações | capacidade de gerar divisas para pagar a dívida |
+| Serviço da dívida externa / exportações | pressão do pagamento da dívida sobre as receitas externas |
+| Saldo em conta corrente / PIB | se o país é poupador ou tomador líquido de recursos externos |
+| PII | posição patrimonial externa líquida |
+| Investimento direto externo / fluxos de capital | qualidade e estabilidade do financiamento externo |
+| Dívida externa de curto prazo / dívida externa total | vulnerabilidade a choques financeiros de curto prazo |
 
 
 
@@ -198,17 +628,346 @@ $$(1-c) + \frac{bk}{h} > (1-c) \;\Longrightarrow\; \gamma < \alpha \;\Longrighta
 > [!tip] Mecânica do crowding out
 > $\Delta \bar{G}$ eleva $Y$ → sobe a demanda por moeda por motivo transação ($kY$) → com oferta monetária fixa, $i$ precisa subir para reequilibrar o mercado monetário → o aumento de $i$ derruba o investimento privado ($b \cdot \Delta i$). A diferença exata entre $\Delta Y_{simples}$ e $\Delta Y_{ISLM}$ é o investimento "deslocado" da economia.
 
+
+### Curva IS: derivação, inclinação e deslocamentos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 15 "O modelo IS-LM (economia fechada)" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**De onde vem (p. 7–10).** Com Y = C + S + T e Y = C + I + G, resulta I + G = S + T. Como governo decide tributar e gastar por critério político, sem relação com juros e renda, no equilíbrio vale <mark>I = S</mark> (p. 8). O investimento (gasto das empresas em capital produtivo) é <mark>função inversa dos juros</mark>; a poupança é <mark>função direta da renda</mark> (p. 8–9). ⚠️ Investimento macroeconômico não é aplicação financeira (p. 8). O PDF ilustra com R$ 1 milhão: títulos a 5% ao ano ou máquinas a 15%; se os juros dos títulos sobem, comprar as máquinas fica menos atraente (p. 8).
+
+Por isso a curva IS é <mark>decrescente</mark>: com juros altos (ponto A) o investimento é baixo e, para haver I = S, a renda também é baixa; com juros baixos (ponto B) o investimento é alto e a poupança só o acompanha com renda maior. A IS mostra as combinações de renda e juros que equilibram o mercado real ao igualar poupança e investimento (p. 9–10).
+
+**Origem na cruz keynesiana (p. 10–16, "indo mais fundo").** Demanda planejada (DP) e despesa efetiva (DE, a linha de 45°). Com renda abaixo do equilíbrio, DP > DE, as empresas ampliam a produção e a renda sobe; com renda acima, DE > DP, as empresas acumulam estoques indesejados e reduzem a produção (p. 12). Um aumento de 100 nos gastos do governo eleva a renda em mais de 100, por causa do multiplicador keynesiano (p. 13–14). Juros menores elevam o investimento, deslocam a DP para cima e elevam a renda: essa relação entre juros e renda, no mercado real, é a curva IS (p. 15–16).
+
+**Inclinação (p. 16–17).** A IS tem inclinação negativa, e o grau diz a sensibilidade da demanda do mercado real aos juros e à renda.
+
+| | IS menos inclinada (plana) | IS mais inclinada (vertical) |
+| --- | --- | --- |
+| Efeito de uma mudança nos juros | pequena mudança nos juros muda muito a renda | grande mudança nos juros muda pouco a renda |
+| Investimento | sensível aos juros | insensível aos juros |
+| Propensão marginal a poupar (PMgS) | menor | maior |
+| Propensão marginal a consumir (PMgC) e multiplicador | maiores | menores |
+
+**Deslocamento (p. 17–19, 33).** Mudança nos juros move **ao longo** da curva. Aumento de consumo, investimento ou gastos do governo desloca a **curva inteira** para a direita (renda maior a qualquer juro); quedas deslocam para a esquerda (p. 18). A política fiscal (gastos e tributação) aparece na IS: mais tributação reduz o consumo e desloca a IS para a esquerda (p. 19, 33).
+
+> [!tip]- Lupa: inclinação da IS e PMgC
+> **A ideia em uma frase.** A IS é mais inclinada quando o multiplicador é pequeno, porque aí a renda reage pouco a qualquer estímulo.
+>
+> **Passo a passo (item CEBRASPE/SEPLAN-RR do PDF, p. 19).** O item dizia que a inclinação da IS cai se a PMgC cair. Resolva em cadeia: PMgC menor, multiplicador keynesiano menor, IS mais inclinada. O item está **errado**: é o contrário.
+>
+> **O erro clássico.** Inverter o sentido: associar "menos consumo" a "curva mais plana". PMgC e multiplicador crescem juntos, e ambos andam no sentido oposto ao da inclinação.
+
+### Curva LM: demanda por moeda, inclinação e deslocamentos
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Demanda e oferta de moeda (p. 19–22).** Segundo Keynes, a demanda por moeda tem três motivos:
+
+| Motivo | Variável | Relação |
+| --- | --- | --- |
+| Transação | renda | direta |
+| Precaução | renda | direta |
+| Especulação | juros | inversa |
+
+A oferta monetária é <mark>exógena e fixa</mark>, definida pela autoridade monetária: totalmente inelástica aos juros, curva vertical (p. 19, 21). Os juros são o preço da moeda, e a taxa de equilíbrio r* iguala demanda e oferta (p. 22). Se a renda sobe, a demanda por moeda (transação e precaução) se desloca para a direita e os juros sobem: é essa relação positiva que dá à <mark>LM inclinação positiva</mark> (p. 20, 22–23). A curva LM mostra as combinações de renda e juros que equilibram o mercado monetário (p. 20).
+
+**Inclinação (p. 23–24).** Quanto mais inclinada, maior a sensibilidade à renda e **menor** a sensibilidade da demanda por moeda aos juros.
+
+| | LM menos inclinada (plana) | LM mais inclinada |
+| --- | --- | --- |
+| Demanda por moeda em relação aos juros | elástica (sensível) | inelástica (insensível) |
+| Para reequilibrar | uma pequena mudança nos juros exige uma grande mudança na renda | uma pequena mudança na renda basta |
+
+**Deslocamento (p. 24–25).** Aumento da oferta de moeda pelo BC desloca a LM para a **direita** e derruba os juros a qualquer renda (política monetária expansiva, "afrouxamento"); a restritiva ("aperto") desloca para a esquerda (p. 24–25). ⚠️ Maior incerteza aumenta a preferência pela liquidez, a demanda por moeda e os juros de equilíbrio, com a oferta fixa (item CEBRASPE/ANTT, p. 28).
+
+### Equilíbrio IS-LM e álgebra
+- [ ] status [dom:: 0] [peso:: 2]
+
+O ponto E, onde as duas curvas se cruzam, dá a renda e os juros que equilibram o mercado real e o monetário ao mesmo tempo: não há excesso ou escassez de moeda ou de bens e serviços (p. 26). O PDF diz que a álgebra do equilíbrio não é dos tópicos mais frequentes (p. 26).
+
+**Exemplo do PDF (p. 26–28).** Y = C + I + G; C = 100 + 0,8Y; I = 100 − 20r; G = 100; demanda real de moeda M/P = 0,8Y − 20r; oferta de moeda = 200. Passos: (1) IS: Y = 100 + 0,8Y + 100 − 20r + 100, logo 0,2Y = 300 − 20r e Y = 1500 − 100r. (2) LM: 0,8Y − 20r = 200, logo Y = 250 + 25r. (3) Igualar: 1500 − 100r = 250 + 25r, r = 10 e Y = 500.
+
+> [!tip]- Lupa: achar juros e renda de equilíbrio
+> **A ideia em uma frase.** Uma curva diz o que equilibra os bens, a outra o que equilibra a moeda, e o equilíbrio é onde as duas dão o mesmo Y para o mesmo r.
+>
+> **Passo a passo.** (1) Escreva a IS: coloque C, I e G em Y = C + I + G e isole Y em função de r. (2) Escreva a LM: iguale demanda e oferta de moeda e isole Y em função de r. (3) Iguale as duas expressões e ache r. (4) Volte a r em qualquer uma das duas para achar Y. O exemplo acima (r = 10, Y = 500) é do PDF.
+>
+> **O erro clássico.** Parar no juro e entregar r como se fosse a renda, ou esquecer que a oferta de moeda (M/P) entra como valor fixo na LM e não na IS.
+
+### Eficácia das políticas monetária e fiscal pela inclinação das curvas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Política monetária (p. 29–32).** Expansiva: a LM vai para a direita, a renda sobe e os juros caem; a restritiva faz o inverso (p. 30). A queda dos juros aumenta o investimento e, com ele, a demanda agregada (p. 29). <mark>A eficácia da política monetária depende da inclinação da IS</mark>: com IS menos inclinada (investimento sensível aos juros) o mesmo deslocamento da LM eleva muito mais a renda; com IS mais inclinada, pouco (p. 30–31). Numa economia fechada a política contracionista desloca só a LM para a esquerda: a IS não se desloca e não há efeito sobre o câmbio (item FGV/Câmara, p. 31–32).
+
+**Política fiscal (p. 32–35).** Mais gastos: a IS vai para a direita na amplitude do aumento total da demanda, ΔG × 1/(1 − c) (p. 32–33). Mas a renda maior eleva a demanda por moeda e, com oferta fixa, os juros; juros maiores reduzem o investimento e atenuam o aumento da renda: é o <mark>crowding out</mark> (p. 33). Mais tributação: o consumo cai, a IS vai para a esquerda e a renda cai em ΔT × (−c)/(1 − c); o desaquecimento pressiona os juros para baixo e o investimento recupera parte da renda (p. 33–34). <mark>A eficácia da política fiscal depende da inclinação da LM</mark>: LM menos inclinada, menos crowding out, mais renda (p. 34–35). O crowding out é maior quanto menos inclinada a IS, porque os juros maiores derrubam muito o investimento (p. 37).
+
+Relações entre as variáveis (p. 34):
+
+| Causa | Efeito na renda (Y) | Efeito nos juros (r) |
+| --- | --- | --- |
+| Oferta monetária (M) ↑ | + | − |
+| Gastos do governo (G) ↑ | + | + |
+| Tributação (T) ↑ | − | − |
+
+**Banco Central fixando os juros (p. 37–38).** Se o BC fixa a taxa de juros, ele responde à política fiscal expansionista com política monetária também expansionista (LM para a direita), mantém os juros e amplia o efeito sobre o produto. Portanto o gasto do governo tem mais efeito sobre o produto quando <mark>a taxa de juros é fixada</mark> pela autoridade monetária do que quando ela fixa a quantidade de moeda (item CEBRASPE/TCDF, gabarito Errado, p. 37–38).
+
+> [!tip]- Lupa: qual curva decide a eficácia
+> **A ideia em uma frase.** Cada política desloca uma curva, e quem decide o quanto ela rende é a inclinação da **outra** curva.
+>
+> **Passo a passo.** Monetária desloca a LM e quem decide é a IS (IS plana: rende muito). Fiscal desloca a IS e quem decide é a LM (LM plana: rende muito, porque o crowding out é pequeno). Se o BC fixa os juros, a LM se acomoda e vira, na prática, horizontal para a fiscal.
+>
+> **O erro clássico.** Trocar "juros" por "renda" na sensibilidade: o item CEBRASPE/ANM do PDF (p. 25) dizia que a política fiscal rende mais quanto maior a sensibilidade da demanda por moeda **à renda**, e estava errado; o certo era a sensibilidade **aos juros** (LM mais horizontal). A segunda armadilha é achar que juros fixados pelo BC enfraquecem a fiscal.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#Os 4 casos extremos]] e [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o PDF 15 trata os casos especiais (armadilha da liquidez e caso clássico, p. 38–41) e o crowding out, que já estão nesses headings; este bloco acrescenta a derivação das curvas, a álgebra e a eficácia pela inclinação.
+> - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: classificação das medidas expansionistas e restritivas que se traduzem em deslocamentos de IS e LM.
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: a DA deduz-se deste modelo (PDF 16, p. 8–9).
+
 ## - Inflação;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Conceito (p. 3–4).** Inflação é o <mark>aumento generalizado e persistente no nível de preços</mark> de uma economia. Um bem isolado que sobe 3.000% não é inflação (p. 3). Se todos os preços, inclusive o salário, sobem igual, por que a inflação é um problema? Pelos custos sociais abaixo (p. 4).
+
+**Custos sociais da inflação (p. 4–6).** Lista do PDF: custos de sola de sapato, imposto inflacionário, tributação ineficiente e injusta, distorções nos preços relativos, custos de menu, custos de transação, desincentivo aos investimentos e redistribuição injusta da renda (p. 6).
+
+| Custo | O que é |
+| --- | --- |
+| Sola de sapato | com inflação de 20% ao mês, manter dinheiro parado perde valor, então se vai ao banco mais vezes; quanto maior a inflação, mais idas |
+| Imposto inflacionário | emitir moeda reduz a riqueza dos demais agentes, sem precisar de lei para criar ou aumentar tributo (exemplo do PDF: R$ 10 bi de R$ 1 tri são 1%; com 10% de emissão, passam a 0,9%) |
+| Senhoriagem | a emissão de moeda aumenta a riqueza do governo |
+| Tributação ineficiente e injusta | o imposto de renda pode tributar ganho de capital nominal sem ganho real (ações de R$ 100 vendidas por R$ 200 com inflação de 100%) |
+| Custos de menu | remarcar preços com frequência (o "remarcador de preços" dos anos 80) |
+| Distorções nos preços relativos e custos de transação | preços ajustados em momentos diferentes comprometem os preços relativos; a venda de cada firma passa a depender do ajuste que faz, não da eficiência, e as pessoas gastam tempo só para medir preços relativos |
+| Desincentivo ao investimento | sem saber o retorno real, os agentes evitam projetos; surgem contratos indexados, e a inflação dificilmente cai com cláusulas de correção automática |
+| Redistribuição injusta | os preços são reajustados mais rápido que os salários, e a renda mais alta tem mais acesso a aplicações que preservam o poder de compra |
+
+**Senhoriagem (p. 5, "indo além").** Resultado com senhoriagem = (variação da base monetária − despesas com emissão) ÷ nível de preços. Exemplo do PDF: base monetária variou 2.100, IPCA de 5% e gastos de 50: resultado = (2.100 − 50) ÷ 1,05 = 1.950 ÷ 1,05. O próprio PDF diz que viu o tema cobrado uma única vez (p. 5).
+
+**Regime de metas de inflação (p. 24–25).** Dá previsibilidade aos agentes: a autoridade se compromete com um nível de inflação e presta contas. O Brasil adotou em 1999, depois de Nova Zelândia (1990), Canadá e Chile (1991), Reino Unido (1992) e Suécia (1993) (p. 24). ⚠️ O primeiro país foi a **Nova Zelândia, em 1990** (item BCB, Errado, p. 25).
+
+| Etapa | Regra |
+| --- | --- |
+| 1 | o **CMN** fixa a meta e o intervalo de tolerância; desde 2025 a meta é **contínua** (hoje 3%, tolerância de 1,5 p.p. para mais ou para menos), e não mais por ano-calendário |
+| 2 | o **Banco Central** executa a política monetária necessária |
+| 3 | meta **descumprida** quando a inflação acumulada em 12 meses, medida pelo **IPCA**, fica fora do intervalo por **seis meses consecutivos** |
+| 4 | o **Presidente do BC** divulga as razões, em **carta aberta ao Ministro da Fazenda** |
+
+> [!warning]- Dado vigente: conferir na fonte oficial
+> A meta contínua, o valor de 3% com tolerância de 1,5 p.p. e a regra dos seis meses consecutivos vêm do PDF, que não cita o ato normativo. Confira na norma do CMN e do BCB antes de cravar número. O cofre não tem esse ato.
+
+**Regra de Taylor (p. 25–28).** Os dados vêm das duas questões que o PDF resolve. Fórmula, como aparece na questão do BNDES (p. 26): <mark>i = r* + π + α(π − π*) + β·100·(Y − Y*)/Y*</mark>, em que i é a taxa de juros nominal básica de curto prazo fixada pelo BC, r* a taxa de juros real neutra, π a inflação observada, π* a meta de inflação, Y o PIB real efetivo, Y* o PIB potencial (pleno emprego), e α e β os pesos dados à meta de inflação e ao pleno emprego (p. 26–27). A regra manda ajustar o juro nominal pela inflação e pelo hiato do produto (p. 26).
+
+**Exemplo do PDF (p. 27–28).** r* = 4%, π = 6% ao ano, π* = 3% ao ano, α = β = 0,5, hiato zero: i = 4 + 6 + 0,5 × (6 − 3) = 11,5% (nominal); juros real = 11,5 − 6 = 5,5%, ou seja, 1,5 ponto percentual acima da taxa real neutra (gabarito A).
+
+> [!tip]- Lupa: o que a regra de Taylor manda fazer
+> **A ideia em uma frase.** O BC sobe o juro quando a inflação passa da meta e quando a economia está acima do potencial, e desce quando ocorre o contrário.
+>
+> **Passo a passo (UniRIO, p. 25–26).** Expectativas de inflação abaixo da meta e hiato do produto muito negativo: a economia tem baixa demanda e opera abaixo do potencial. Seguindo a regra, o BC deve **reduzir** o juro nominal de curto prazo (gabarito B). Aumentar o juro agravaria a desaceleração; reduzir a base monetária seria política contracionista; manter o juro não resolve; congelar preços e salários não faz parte da regra.
+>
+> **O erro clássico.** Responder o nominal quando a questão pede o juro real (a do BNDES pede o real: nominal menos inflação), ou esquecer que α e β pesam inflação e produto.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: a política monetária e seus instrumentos, base do que o BC faz ao ajustar a Selic.
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]] e [[P1 - Macro Economia#- Curva de Phillips.]]: os modelos que explicam a inflação (PDF 16, p. 6–24).
+> - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: o imposto inflacionário e a senhoriagem aparecem de novo no cálculo das NFSP.
+
 ## - Oferta e Demanda Agregada.
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+O modelo OA-DA tem duas curvas, demanda agregada (DA) e oferta agregada (OA), e duas variáveis endógenas, preços (P) e renda (Y) (p. 7).
+
+**Demanda agregada (p. 8–12).** A DA relaciona o nível de preços ao produto total (PIB = RIB = DIB, então produto e renda dão no mesmo): a renda diminui quando os preços aumentam (p. 8). <mark>Dedução a partir do IS-LM</mark>: preços maiores sem aumento da moeda equivalem a uma política monetária contracionista, a LM se desloca para a esquerda e a renda cai, por causa dos juros maiores, que reduzem o investimento; na economia aberta, soma-se a queda das exportações pela valorização da moeda (p. 8–9). A inclinação da DA depende da das curvas IS e LM: <mark>direta com a da IS e inversa com a da LM</mark> (p. 9–11). Os fatores que determinam IS (PMgC e sensibilidade do investimento aos juros) e LM (sensibilidade da demanda por moeda aos juros e à renda) determinam, em conjunto, a inclinação da DA (p. 11).
+
+| Desloca a DA para a esquerda | Desloca a DA para a direita |
+| --- | --- |
+| política fiscal restritiva | política fiscal expansiva |
+| política monetária restritiva | política monetária expansiva |
+| redução nos gastos autônomos | aumento nos gastos autônomos |
+| aumento na taxa de juros | redução na taxa de juros |
+| redução da inflação esperada | aumento da inflação esperada |
+| expectativa de queda no emprego | expectativa de aumento no emprego |
+
+**Oferta agregada (p. 12–16).** A inclinação da OA depende do prazo. No <mark>longo prazo é vertical</mark>: preços flexíveis, pleno emprego, produto igual ao potencial, e um aumento da DA só eleva os preços (p. 13). No <mark>curto prazo</mark>, em que nem todos os preços se reajustam, a OA é horizontal com rigidez total de preços (as empresas suprem qualquer quantidade, e um aumento da DA eleva a renda) (p. 13–14), ou tem inclinação positiva quando alguns preços são rígidos: se o preço supera o esperado, a produção excede o nível natural, e aumentos da DA elevam preços e produção (p. 14). O crescimento econômico desloca a OA de longo prazo para a direita (p. 15). Os <mark>choques de oferta</mark> no curto prazo, adversos (para a esquerda) ou positivos (para a direita), vêm sobretudo de mudanças nos custos de produção (p. 15).
+
+| Desloca a OA para a esquerda | Desloca a OA para a direita |
+| --- | --- |
+| aumento nos salários | redução nos salários |
+| aumento nos preços de matérias-primas | redução nos preços de matérias-primas |
+| aumento da tributação sobre vendas ou produção | redução da tributação sobre vendas ou produção |
+| clima desfavorável à produção | clima favorável à produção |
+| crises financeiras (menos crédito) | redução na inflação esperada |
+| aumento na inflação esperada | |
+
+Com inflação esperada maior, as empresas preferem vender depois do aumento esperado e reduzem a oferta no presente (p. 16).
+
+> [!tip]- Lupa: DA e OA, o que muda de lado com a inflação esperada
+> **A ideia em uma frase.** A inflação esperada aparece nas duas tabelas, mas com sentidos diferentes: aumenta a DA e reduz a OA.
+>
+> **Passo a passo.** Na DA, expectativa de preço maior leva à direita (PDF, p. 12). Na OA, o mesmo aumento da inflação esperada leva à esquerda (p. 16), porque as empresas adiam a venda.
+>
+> **O erro clássico.** Decorar uma tabela só e reaplicar na outra. Os demais itens também se opõem entre si: o juro maior desloca a DA para a esquerda, e o salário maior desloca a OA para a esquerda.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Modelo IS-LM;]]: a DA se deduz do IS-LM; as curvas e suas inclinações estão nos headings "Curva IS" e "Curva LM".
+> - [[P1 - Macro Economia#- Curva de Phillips.]]: a Phillips é o espelho da OA (PDF 16, p. 20–22).
+
 
 # - Bloco C: 
 
 ## - Política Fiscal e Monetária;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 13 "Política monetária e taxas de juros. Política fiscal" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Política fiscal (p. 3–4).** Decisões e ações sobre gastos e arrecadação do governo para alterar o nível de produto. No plano federal, a Secretaria do Tesouro Nacional a administra; estados e municípios também são agentes. Os gastos se dividem em <mark>despesas</mark> (com contrapartida de bem ou serviço) e <mark>transferências</mark> (sem contrapartida). Instrumentos: <mark>gasto do governo (G), transferências (Tr) e tributação (T)</mark>, combinados no orçamento. G afeta diretamente a demanda agregada (Y = C + G + I + X − M); os demais instrumentos, indiretamente.
+
+**Expansionista × restritiva (p. 4–6).** Expansionista: o governo <mark>aumenta gastos ou reduz tributação</mark>. Restritiva (contracionista): <mark>diminui gastos ou aumenta tributação</mark>. A análise é dinâmica: compara-se a variação entre dois momentos. Quadro do PDF (p. 5, transcrito da figura):
+
+| Expansionistas | Restritivas |
+| --- | --- |
+| aumento do Bolsa Família (↑G: transferências) | recriação da CPMF (↑T: impostos) |
+| aumento dos subsídios dos servidores federais (↑G: despesas) | fechamento de delegacias da Receita Federal (↓G: despesas) |
+| nova sede do Banco Central em Salvador (↑G: despesas) | aumento da idade mínima para aposentadoria (↓G: transferências) |
+| redução da alíquota do Imposto de Renda (↓T: impostos) | redução de créditos subsidiados ao agricultor (↓G: transferências) |
+| isenção de IPI de eletrodomésticos (↓T: impostos) | criação do Imposto sobre Grandes Fortunas (↑T: impostos) |
+
+A política expansionista só deveria ser adotada em momento de <mark>demanda reprimida</mark> (economia abaixo do potencial); em economia aquecida causa inflação. A restritiva cabe no superaquecimento, para aliviar a pressão inflacionária; em baixa atividade, agrava a recessão ou compromete o crescimento.
+
+> [!tip]- Lupa: classificar uma medida fiscal
+> **A ideia em uma frase.** Pergunte se a medida aumenta ou diminui a demanda agregada: gasto e transferência para cima, ou imposto para baixo, expandem.
+>
+> **Passo a passo (itens do PDF).** Aumento do Bolsa Família: transferência para cima → expansionista. Redução da alíquota do IR: imposto para baixo → expansionista. Aumento da idade mínima para aposentadoria: transferências para baixo → restritiva. Recriação da CPMF: imposto para cima → restritiva.
+>
+> **O erro clássico.** Tratar corte de transferência como "gasto que sobe" ou considerar que um aumento de gasto é restritivo "porque o governo gasta menos em outra área". O sentido é o da variação do instrumento (G, Tr, T) entre os dois momentos.
+
+**Objetivos da política fiscal (p. 6).** Além da estabilização (controle da demanda agregada no curto prazo, atenuando ciclos): fornecimento de <mark>bens públicos</mark> (segurança, saúde, lazer), <mark>redistribuição de renda</mark> (transferências como Bolsa Família e Previdência) e <mark>promoção do desenvolvimento</mark> (créditos produtivos subsidiados e educação, estimulando a oferta agregada). Os últimos relacionam-se também com o longo prazo.
+
+**Estabilizadores automáticos (p. 6–7).** Mecanismos acionados de forma imediata, sem decisão política, para evitar o intervalo entre detectar a flutuação e agir (hiato temporal e custos de reação). Principais: <mark>seguro-desemprego</mark> (transferência que atenua a queda da renda do demitido e interrompe o ciclo recessivo; equivale a política fiscal expansionista, mas instantânea) e <mark>impostos proporcionais e progressivos</mark> (na recessão a renda e as transações caem e o imposto arrecadado cai; na expansão, mais gente cai nas alíquotas altas, e o consumo é reprimido). Os progressivos são estabilizadores mais agressivos.
+
+**Política monetária (p. 7–9).** Regulação da quantidade de moeda em circulação. No Brasil é formulada pelo <mark>Conselho Monetário Nacional (CMN)</mark> e executada pelo <mark>Banco Central</mark>, com competência exclusiva de emitir moeda; pode agir de forma direta (colocando moeda) ou indireta. Objetivos por escola: <mark>keynesiana</mark> (influencia atividade e renda no curto prazo; expansionista aumenta a demanda agregada, restritiva reduz o consumo e a pressão inflacionária) e <mark>monetarista</mark> (garantir meios de pagamento suficientes para as transações; a missão do Banco Central, "estabilidade do poder de compra da moeda", segue essa ótica). ⚠️ Sem indicação da escola, considere que a política monetária serve para estabilizar preços e regular o nível de emprego; erra a questão que atribui aos monetaristas o papel de determinar o emprego, ou limita a keynesiana ao nível de preços.
+
+**Instrumentos clássicos (p. 9–11).**
+
+| Instrumento | Como funciona | Observação |
+| --- | --- | --- |
+| Redesconto | linha de crédito do Banco Central aos bancos; quanto menor a taxa, mais os bancos emprestam | na prática pouco usado: o BC não controla a reação dos bancos e ela pode demorar; "mais eficiente que os demais" = errado |
+| Compulsórios | parte dos depósitos que os bancos recolhem ao BC; quanto maior a alíquota, menor a oferta de moeda | mais eficiente para restringir; a expansão depende do apetite dos bancos; também se usa a remuneração dos depósitos |
+| Mercado aberto | compra e venda de títulos públicos no mercado secundário | mercado primário: emissão pelo governo; secundário (aberto): negociação entre qualquer pessoa |
+
+**Outras ações (p. 11–12).** "Instrumentos" entre aspas: reservas internacionais (o BC compra moeda estrangeira de exportadores entregando reais, e a oferta monetária aumenta; moeda estrangeira não é meio de pagamento), regulação do crédito (CMN e BC), emissão de moeda e juros (preço do dinheiro; incidem principalmente sobre a demanda agregada, não sobre a oferta de moeda; juros e demanda agregada se relacionam negativamente).
+
+**Expansionista × restritiva (p. 12–13).** Quadro do PDF (p. 13, transcrito da figura):
+
+| Expansionistas | Restritivas |
+| --- | --- |
+| compra de títulos públicos pelo BC no mercado aberto | venda de títulos públicos pelo BC no mercado aberto |
+| redução da taxa de redesconto | aumento da taxa de redesconto |
+| aumento dos redescontos | redução dos redescontos |
+| emissão de moeda | aumento das alíquotas de reservas e depósitos compulsórios |
+| diminuição das alíquotas de reservas e depósitos compulsórios | venda de moeda estrangeira pelo BC a importadores brasileiros |
+| compra de moeda estrangeira de exportadores brasileiros pelo BC | aumento das exigências aos bancos, como direcionamento do crédito |
+| aumento da segurança dos bancos por normatização de garantias | |
+
+> [!tip]- Lupa: sinal das medidas monetárias
+> **A ideia em uma frase.** Medida que coloca mais moeda ou crédito na economia é expansionista; a que retira, restritiva.
+>
+> **Passo a passo (itens do PDF).** BC compra título → paga em reais → mais moeda → expansionista. BC vende título → recolhe reais → restritiva. BC compra dólar de exportador → entrega reais → expansionista. Aumento do compulsório → bancos têm menos para emprestar → restritiva.
+>
+> **O erro clássico.** Trocar "taxa de redesconto" por "redescontos" (o PDF destaca: aumentar a <mark>taxa</mark> de redesconto é restritivo; aumentar os <mark>redescontos</mark> é expansionista), ou trocar compra por venda de títulos.
+
+**Juros nominais e reais; curva de juros (p. 13–16).** Juros são o preço do dinheiro no tempo. <mark>Juros nominais = juros reais + inflação</mark> ("definição, não fórmula"; o cálculo exato, pela equação de Fisher, é de Matemática Financeira). Exemplo do PDF: empréstimo de R$ 100 com inflação esperada de 10%, pago por R$ 118: R$ 10 repõem a inflação e R$ 8 são os juros reais; os 18% são os nominais. Curva de juros: prazos mais longos pagam taxas maiores (ex.: 6 meses a 5,88% a.a. até 60 meses a 8,69% a.a.), pelo maior risco, inclusive de inflação. A <mark>Selic</mark> é a taxa básica porque determina o piso dos juros de curtíssimo prazo e influencia os de longo prazo; reduzi-la desloca a curva para baixo. Com títulos públicos (risco de crédito muito baixo), a curva revela basicamente as expectativas de inflação; com contratos bancários, inclui também risco de crédito e cambial.
+
+**Políticas monetárias não convencionais, PMNC (p. 16–21).** Não envolvem operações compromissadas em mercado aberto, redesconto nem compulsório. Foram adotadas por bancos centrais (FED, BCE) após a crise de 2008, quando os instrumentos clássicos se mostraram ineficazes (bancos pararam de emprestar e os juros de curto prazo já estavam perto de zero).
+
+| Tipo | Em que consiste |
+| --- | --- |
+| Sinalização (canal de sinalização, forward guidance, "orientação para frente") | controle das expectativas por compromissos e anúncios públicos (juros de longo prazo, compra de ativos, crédito, tolerância a aumento de preços); depende da confiança no banco central e potencializa as outras PMNC |
+| Crédito | empréstimos diretos a instituições bancárias (canal estrito) ou não bancárias (canal amplo); também por bancos públicos (Caixa, Banco do Brasil, BNDES) |
+| Quase débito | o BC compra títulos públicos de longo prazo definitivamente (quantitative easing, flexibilização quantitativa, com elevação da base monetária) ou os troca por títulos de curto prazo (flexibilização de metas, sem expansão da base) |
+| Câmbio | garantias contra a oscilação do câmbio, como swaps cambiais |
+| Reservas | linhas de empréstimo de liquidez para bancos e demais instituições |
+
+Crédito, quase débito, câmbio e reservas afetam o balanço do banco central ("políticas de balanço"), ao contrário da sinalização. Inédita (p. 21–22): todos os itens "crédito", "quase débito", "quantitative easing" e "sinalização" são PMNC (gabarito e).
+
+**Fiscal × monetária (p. 22–23).** Políticas fiscais restritivas podem ser contrabalançadas por monetárias expansionistas, e vice-versa (Brasil, 2017–2019: ajustes fiscais com cortes de despesas equilibrados por cortes na taxa básica de juros). A política fiscal é mais <mark>direcionada</mark> (pode redistribuir renda ao mesmo tempo que expande a demanda); a monetária tem efeitos mais rápidos, porém mais <mark>difusos</mark> (a estabilidade do poder de compra beneficia a todos e a moeda em circulação não pode ser direcionada a um grupo).
+
+> [!info]- Ponte
+> [[#- Modelo IS-LM;]] — política fiscal e monetária deslocam as curvas IS e LM (e o crowding out). [[#- Sistema Monetário;]] e [[#- Inflação;]] — headings ainda vazios onde a base monetária, o multiplicador e a relação entre juros e inflação se desenvolvem.
+
 ## - IS/LM BP;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 18 "O modelo IS-LM (economia aberta)" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**O modelo (p. 3–5).** IS-LM-BP é o <mark>modelo Mundell-Fleming</mark>, a versão do IS-LM para economia aberta: soma ao mercado de bens (IS) e ao monetário (LM) o mercado externo, em equilíbrio na curva BP, que mostra as combinações de juros e renda que equilibram o balanço de pagamentos, aqui formado pela balança comercial e pelos capitais autônomos (p. 3). Condição de equilíbrio: <mark>X(Y*, E) − M(Y, E) + CF(r − r*) = 0</mark>, sem variação das reservas oficiais (p. 4).
+
+| Componente | O que o determina |
+| --- | --- |
+| Exportações | renda do resto do mundo (Y*) e taxa de câmbio real (E) |
+| Importações | renda doméstica (Y) e taxa de câmbio real (E) |
+| Capitais autônomos (CF) | diferencial de juros (r − r*): r maior que r* atrai capital |
+
+Renda externa maior aumenta as exportações; renda interna maior aumenta as importações; câmbio real desvalorizado melhora a balança comercial (p. 4). ⚠️ Item BNDES (p. 4–5): juros internos bem acima dos externos promovem a **entrada de capitais**; importações e demanda agregada dependem da renda, não do diferencial de juros; e o aumento da oferta de dólares leva à **valorização** da moeda sob câmbio flutuante.
+
+**A curva BP e a mobilidade de capitais (p. 5–11).** O formato da BP depende da mobilidade de capitais (a liberdade de receber investimento estrangeiro e aplicar no exterior) (p. 5–6).
+
+| Mobilidade | Formato da BP | Por quê |
+| --- | --- | --- |
+| Perfeita | **horizontal** (inelástica à renda, infinitamente elástica aos juros) | déficit em transações correntes é financiado por capital externo; o que define déficit ou superávit é o diferencial de juros; só há equilíbrio com r = r* (r > r*: superávit; r < r*: déficit) (p. 6, 11) |
+| Nenhuma | **vertical** | o equilíbrio depende só das transações correntes, logo da renda: renda maior, mais importações, déficit (p. 7) |
+| Imperfeita | **inclinada para cima** (a mais realista) | renda maior eleva as importações, e o déficit precisa de capital atraído por juros mais altos (p. 7, 25) |
+
+Na mobilidade imperfeita (p. 25–28): quanto <mark>maior a sensibilidade dos capitais aos juros, menos inclinada</mark> a BP (pequeno aumento dos juros compensa grande déficit); quanto <mark>maior a propensão marginal a importar</mark> (PmgM = ΔM ÷ ΔY), <mark>mais inclinada</mark>. Pontos **abaixo** da BP são combinações de renda alta demais para os juros, com déficit no BP (item CESGRANRIO/PETROBRAS, p. 8–9).
+
+> [!tip]- Lupa: o formato da BP em uma frase por caso
+> **A ideia em uma frase.** A BP tem o formato do que decide o equilíbrio externo: se só importam os juros, é horizontal; se só importa a renda, é vertical.
+>
+> **Passo a passo.** Pergunte o que financia o déficit comercial. Capital livre (perfeita): tudo depende de r em relação a r*, então a curva é uma reta horizontal. Sem capital: só a renda (importações) importa, então a curva é vertical. Capital parcial (imperfeita): renda maior exige juros maiores, curva ascendente, mais íngreme se a PmgM é alta ou o capital é pouco sensível.
+>
+> **O erro clássico.** Confundir "mais inclinada" com "mais mobilidade": é o contrário. BP mais inclinada (mais vertical) é menos mobilidade de capital, e a BP menos inclinada é mais mobilidade.
+
+**Eficácia das políticas por regime e mobilidade (p. 11–36).** Resumo prévio do PDF para perfeita mobilidade (p. 18): <mark>câmbio fixo: monetária ineficaz e fiscal eficaz; câmbio flexível: monetária eficaz e fiscal ineficaz</mark>.
+
+| Mobilidade | Regime | Política monetária expansiva | Política fiscal expansiva |
+| --- | --- | --- | --- |
+| Perfeita | Fixo | **ineficaz**: LM para a direita, juros caem (r < r*), capital sai; o BC vende divisas e retira moeda (contração), a LM volta; a oferta de moeda passa a depender do câmbio (p. 12–13) | **eficaz**: IS para a direita, juros sobem e atraem capital; o BC compra divisas e expande a moeda, LM para a direita; renda maior, mesmos juros (p. 14–15) |
+| Perfeita | Flexível | **eficaz**: juros caem, saída de capitais, desvalorização, mais exportações, IS para a direita (p. 15–17) | **ineficaz**: juros sobem, entra capital, a moeda valoriza, as importações crescem e a renda volta ao nível anterior (p. 17) |
+| Nenhuma | Fixo | **ineficaz**: renda e importações sobem, o BC vende divisas (perde reservas) e retira moeda, e os juros voltam (p. 21–22) | **ineficaz**: renda e juros sobem, as importações pedem divisas, o BC as vende e contrai a moeda (LM para a esquerda): juros maiores, renda de volta e queda de reservas (p. 22–23) |
+| Nenhuma | Flexível | **eficaz**: renda e importações sobem, a moeda desvaloriza, as exportações aumentam e deslocam IS e BP (p. 23–24) | **eficaz**: renda e juros sobem, as importações aumentam e a moeda desvaloriza; mais exportações e novo aumento da renda, com a BP para a direita (p. 24–25) |
+| Imperfeita | Fixo | **ineficaz**: o ponto cai abaixo da BP (déficit), o BC vende divisas e restringe a moeda; o esforço é maior quanto mais inclinada a BP (p. 28–29) | **eficaz**: com BP mais inclinada que LM (mobilidade fraca), déficit no BP, LM volta para a esquerda, mas a renda fica acima da inicial (Y3 > Y1), embora menos eficaz; com BP menos inclinada (mobilidade forte), superávit, o BC expande a moeda (LM para a direita) e é **mais eficaz** (p. 29–32) |
+| Imperfeita | Flexível | **eficaz**: déficit no BP desvaloriza a moeda, BP e IS vão para a direita (p. 33–34) | **eficaz**: com BP mais inclinada que LM, déficit, desvalorização e mais exportações (IS à direita); com BP menos inclinada, superávit, valorização e menos exportações (IS volta), eficaz mas **menos** (p. 34–36) |
+
+Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
+
+| Hipótese | Política expansionista | Variável | Câmbio fixo | Câmbio flexível |
+| --- | --- | --- | --- | --- |
+| Economia fechada | monetária | renda / juros | ↑ / ↓ (igual nos dois regimes) | ↑ / ↓ |
+| Economia fechada | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
+| Perfeita mobilidade | monetária | renda / juros | − / − | ↑ / − |
+| Perfeita mobilidade | fiscal | renda / juros | ↑ / − | − / − |
+| Sem mobilidade | monetária | renda / juros | − / − | ↑ / − |
+| Sem mobilidade | fiscal | renda / juros | − / ↑ | ↑ / ↑ |
+| Imperfeita | monetária | renda / juros | − / − | ↑ / ↓ |
+| Imperfeita | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
+
+⚠️ Sob câmbio fixo e perfeita mobilidade a política monetária é **passiva**: o BC deve abrir mão dela como instrumento (itens CESPE TCE-MG 2018 e SEEDF 2017, p. 14–15). Se há alta mobilidade (não perfeita) com câmbio fixo, a monetária tem capacidade reduzida de alterar os juros (item TRANSPETRO, p. 20).
+
+> [!tip]- Lupa: quem se acomoda decide a eficácia
+> **A ideia em uma frase.** Sob câmbio fixo o BC absorve a política monetária; sob câmbio flexível é o câmbio que absorve a política fiscal.
+>
+> **Passo a passo (perfeita mobilidade, p. 12–17).** Monetária expansiva: juros caem e o capital sai. Se o câmbio é **fixo**, o BC vende divisas para segurar a taxa, e isso é uma contração que desfaz a expansão: ineficaz. Se é **flexível**, a moeda desvaloriza, as exportações crescem e a renda sobe: eficaz. Fiscal expansiva: juros sobem e o capital entra. No fixo, o BC compra divisas e expande a moeda, reforçando a renda: eficaz. No flexível, a moeda valoriza, as importações crescem e a renda volta: ineficaz.
+>
+> **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas. Sem mobilidade, a fiscal é ineficaz no fixo e eficaz no flexível, e na imperfeita as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: o câmbio fixo, flexível e a flutuação suja que este modelo usa como hipótese (PDF 17).
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: as contas do BP e o erro de 28/10 sobre juros, câmbio e balança: [[ERRO MACRO#28/10]] (a questão #279663, queda de juros com intenso fluxo de capitais, é o caso "perfeita mobilidade, câmbio flexível, monetária expansiva").
+> - [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]] e [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: o mesmo raciocínio de eficácia em economia fechada.
+
 ## - Crescimento econômico.
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -217,8 +976,331 @@ $$(1-c) + \frac{bk}{h} > (1-c) \;\Longrightarrow\; \gamma < \alpha \;\Longrighta
 - [ ] status [dom:: 2] [peso:: 2]
 ## - Regimes Cambiais;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 17 "Taxas de câmbio" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Taxa de câmbio nominal (p. 3–5).** É o preço de uma moeda estrangeira medido em moeda nacional. Se o BC divulga câmbio de 3, são 3 reais por dólar. O Brasil usa a <mark>convenção do incerto</mark> (cotação direta); EUA, Inglaterra e zona do euro, países de moeda forte, usam a <mark>convenção do certo</mark> (p. 3–4).
+
+| | Convenção do certo | Convenção do incerto |
+| --- | --- | --- |
+| O que indica | quanto vale uma unidade da moeda doméstica em moeda estrangeira (R$ 1,00 = U$ 0,33) | quanto vale uma unidade da moeda estrangeira em moeda nacional (U$ 1,00 = R$ 3,00) |
+| Quem usa | países de moeda forte (EUA, Inglaterra, zona do euro) | os demais, inclusive o Brasil |
+
+Pela convenção do incerto, quando a taxa **sobe** a moeda nacional **desvaloriza** (p. 4):
+
+| Aumento da taxa | Queda da taxa |
+| --- | --- |
+| desvalorização da taxa = depreciação da taxa | valorização da taxa = apreciação da taxa |
+| = desvalorização da moeda doméstica | = valorização da moeda doméstica |
+
+⚠️ Apreciação e valorização significam o mesmo na prática (valorização da moeda doméstica), mas, em termos conceituais, <mark>apreciação</mark> resulta das forças de oferta e demanda e <mark>valorização</mark> resulta da atuação do governo e do BC; o mesmo vale para depreciação e desvalorização (p. 5).
+
+**Taxa de câmbio real e termos de troca (p. 6–9).** A taxa nominal é o preço relativo das moedas; a <mark>real é o preço relativo dos bens</mark> dos dois países e também se chama termos de troca. Fórmula: <mark>e_real = e × P* ÷ P</mark> (e = nominal; P* = preço estrangeiro; P = preço nacional; na prática, índices de preços). Exemplo do PDF: e = 4, carro de US$ 20.000 nos EUA e R$ 100.000 no Brasil: 4 × 20.000 ÷ 100.000 = 0,8 (p. 6–7). A taxa real "manda" nas importações e exportações: se ela sobe (desvaloriza), há desvalorização real da moeda nacional e as exportações aumentam; três coisas a elevam: aumento da taxa nominal, aumento dos preços estrangeiros e redução dos preços domésticos (pela convenção do incerto) (p. 7).
+
+**Termos de troca como VX ÷ VM (p. 8).** Valor total das exportações dividido pelo das importações. Melhoram quando VX sobe (em quantidade ou preço) ou VM cai. Exemplos do PDF: o Brasil melhora quando sobe o preço da soja; a China, quando se valorizam manufaturados; os EUA pioram quando sobe o petróleo. ⚠️ A valorização cambial tende a elevar as importações e reduzir as exportações, e assim **piora** os termos de troca (p. 8).
+
+**Paridade do poder de compra e lei do preço único (p. 9–11).** Duas moedas estão em PPC quando uma unidade da moeda nacional compra a mesma quantidade de bens no país ou no exterior; exemplo: carro de R$ 100.000 no Brasil e U$ 20.000 nos EUA com câmbio de R$ 5/dólar (p. 9). A <mark>lei do preço único</mark> se aplica a **bens individuais**; a <mark>PPC</mark> se aplica ao **agregado** de bens e não depende da lei do preço único, porque desvios de bens específicos tendem a se anular no longo prazo (p. 10). Na prática nenhuma das duas se verifica de forma definitiva (o índice Big Mac existe por isso). Krugman: custos de transporte e barreiras, monopólios e oligopólios e índices de inflação com cestas diferentes; a isso se soma a existência de bens <mark>não comercializáveis</mark> (corte de cabelo, construção civil, consultas médicas) (p. 10–11). O resumo do PDF diz que a PPC não se verifica principalmente por bens não comercializáveis e tributos (p. 25).
+
+**Marshall-Lerner e curva J (p. 11–12).** O PDF traz só um item (ES, Errado): com a condição de Marshall-Lerner válida e os efeitos da curva J, a depreciação cambial **não** gera aumento das exportações líquidas no curto prazo; inicialmente elas **caem**, porque os agentes não ajustam as quantidades rápido (trecho inicial e decrescente do "J") (p. 12). O PDF não define a condição de Marshall-Lerner.
+
+> [!tip]- Lupa: apreciação, valorização e o sentido da taxa
+> **A ideia em uma frase.** Pela convenção do incerto, o número do câmbio é o preço do dólar em reais: sobe quando o real perde valor.
+>
+> **Passo a passo (exemplo do PDF, p. 4–5).** Ontem R$ 3 por dólar, hoje R$ 4. A taxa **aumentou**, a taxa **desvalorizou** (ou depreciou) e a moeda doméstica **desvalorizou**. Pense do ponto de vista de quem tem reais: R$ 4/U$ vale menos que R$ 3/U$.
+>
+> **O erro clássico.** Ler "valorização da taxa" como "taxa sobe". É o contrário: valorização da taxa é queda do número. Outra troca é achar que apreciação e valorização são sempre intercambiáveis: na prática sim, no conceito não (mercado × governo).
+
+**Regimes cambiais (p. 12–18).** O regime é a forma como o governo lida com a taxa. A maior intervenção está no câmbio fixo, a maior liberdade no flutuante. ⚠️ O <mark>controle cambial</mark> (o governo pode até proibir transações em moeda estrangeira) é mais restritivo que o câmbio fixo, mas <mark>não é um tipo de regime cambial</mark> (p. 13). Quadro-resumo da p. 13 (figura do PDF):
+
+| Regime | Como funciona | Vantagens | Desvantagens |
+| --- | --- | --- | --- |
+| Flexível (flutuante) | as forças de mercado determinam a taxa | equilíbrio no BP; política monetária ativa | instabilidade |
+| Bandas | a taxa flutua dentro de limites superior e inferior | | |
+| Administrado (flutuação suja) | intervenções pontuais para evitar desestabilização | | |
+| Fixo | o governo determina a taxa e a persegue por compras e vendas do BC | previsibilidade; âncora cambial (inflação) | necessidade de reservas; política monetária passiva |
+
+**Câmbio fixo (p. 13–15).** O BC entra no mercado até alcançar a taxa: para levar o dólar de R$ 5 a R$ 4, vende dólares; para R$ 6, compra. A taxa pode variar, mas só de forma intencional (p. 13–14). Vantagens: previsibilidade para exportadores e importadores, e a <mark>âncora cambial</mark> em economias inflacionárias, porque produtores pensam duas vezes antes de subir preços se os consumidores podem migrar para importados. Desvantagem: o BC precisa de muitas reservas, e entregar reais em troca de dólares é <mark>criação de moeda</mark> (política monetária expansionista); com mobilidade de capitais, o BC compra e vende o tempo todo e expande e contrai a oferta de moeda de forma não intencional: <mark>perde a autonomia da política monetária, que fica passiva</mark> (p. 14–15). ⚠️ Item SEFAZ-ES (Certo): a âncora cambial é vantagem do câmbio fixo (p. 17–18).
+
+**Flutuação suja e bandas (p. 15–16).** Na <mark>flutuação suja</mark> (ou flutuação administrada) o BC intervém pontualmente para evitar oscilações bruscas por ataques especulativos; o câmbio flutua livremente enquanto o mercado está estável (p. 15). É o regime do Brasil desde o abandono da âncora cambial, em 1999 (p. 15). ⚠️ Se a banca disser que o Brasil adota câmbio flutuante, está **certo**: flutuação administrada ainda é flutuação, só não é flutuação pura (p. 16). Nas <mark>bandas cambiais</mark> o BC fixa um piso e um teto: perto do teto vende moeda estrangeira (reduz a taxa), perto do piso compra (eleva a taxa); dentro dos limites funciona como flutuante e perto deles, como fixo (p. 16).
+
+> [!quote]- Texto literal: o regime do Brasil no site do BCB (PDF 17, p. 15)
+> "O Brasil adota o regime de câmbio flutuante, o que significa que o BC não interfere no mercado para determinar a taxa de câmbio, mas para manter a funcionalidade do mercado de câmbio."
+>
+> O PDF reproduz essa frase como sendo do site do BCB e comenta que, se o BC interfere, trata-se de flutuação administrada e não pura. O site não está no cofre.
+
+**Outros regimes (p. 17).**
+
+| Regime | O que é |
+| --- | --- |
+| Conselho de moeda (currency board) | troca moeda nacional (que emite) por estrangeira a taxa fixa e vice-versa; comum em países de baixa credibilidade; exige reservas na exata proporção da moeda em circulação; é na prática câmbio fixo, e a emissão não é função do BC |
+| Banda rastejante (crawling band) | bandas ajustadas por um fator definido, em geral a inflação, para manter a taxa de câmbio real |
+| Minidesvalorizações (crawling peg) | como a banda rastejante, sem bandas: câmbio fixo ajustado por um fator determinado |
+
+**Mercado de divisas (p. 18–21).** A taxa de equilíbrio iguala oferta e demanda por moeda estrangeira (p. 18). <mark>Demandam divisas</mark> importadores, turistas brasileiros no exterior, investidores brasileiros no exterior e multinacionais estrangeiras no Brasil; <mark>ofertam divisas</mark> exportadores, turistas estrangeiros, investidores estrangeiros e multinacionais brasileiras no exterior (p. 18). A oferta de divisas é ascendente (taxa maior, o exportador vende mais) e a demanda, descendente (taxa menor, o importador compra mais) (p. 19). No flutuante com livre mobilidade de capitais a taxa converge para o equilíbrio; no fixo, se a taxa é fixada acima do equilíbrio há excesso de oferta e o BC tem de comprar muitas divisas (p. 20); abaixo, excesso de demanda (p. 21).
+
+Relações da taxa de câmbio (quadro da p. 22):
+
+| Variável | Relação |
+| --- | --- |
+| Juros | quanto maiores os juros internos em relação aos externos (diferencial), mais entram investimentos e **menor** a taxa de câmbio |
+| Risco | quanto maior o risco, menor o influxo de capitais e **maior** a taxa; o prêmio de risco eleva os juros |
+| Exportações | taxa valorizada (baixa) desestimula |
+| Importações | taxa valorizada (baixa) estimula |
+| Inflação | taxa desvalorizada (alta) encarece os importados e tende a elevar a inflação |
+
+A desvalorização eleva a inflação por dois canais: encarece insumos e capital importados e dá espaço para os produtores nacionais elevarem preços, com desestímulo à eficiência (p. 21–22).
+
+**Paridade de juros (p. 22–25).** <mark>Paridade descoberta (PDTJ)</mark>: a diferença entre os juros de dois países deve igualar a depreciação ou apreciação esperada da taxa de câmbio: (1 + i) = (1 + i*) × (1 + e_esp). Exemplos do PDF: 10% e 4%: 1,10 ÷ 1,04 = 1,057, e_esp = 5,7% (desvalorização esperada); 15% e 2%: e_esp = 12,75% (p. 22–23). Conclusão: <mark>quanto maior o diferencial de juros, maior a desvalorização esperada da moeda doméstica</mark> (p. 24). A <mark>paridade coberta (PCTJ)</mark> usa contratos a termo (acordo hoje para comprar ou vender moeda a preço fixado em data futura; "coberta" = hedge): a diferença de juros é compensada pela diferença entre a taxa à vista e a taxa a termo, sem arbitragem; é considerada mais robusta que a descoberta (p. 24–25).
+
+> [!tip]- Lupa: paridade descoberta de juros, com o exemplo do PDF
+> **A ideia em uma frase.** Se o juro aqui é maior que lá, o mercado espera que a moeda daqui desvalorize na mesma proporção, senão haveria ganho fácil.
+>
+> **Passo a passo (p. 23).** Com 100 dólares e câmbio de R$ 5: (1) investir no exterior a 2% dá 102 dólares; (2) comprar R$ 500 e investir a 15% dá R$ 575, e para valerem os mesmos 102 dólares o real precisa ter desvalorizado 12,75% (R$ 5 para R$ 5,63). As duas opções se igualam.
+>
+> **O erro clássico.** Tratar a desvalorização esperada como certeza: o PDF diz que é só o que se espera, e na prática a expectativa muda o tempo todo e há desvios relevantes; é por isso que existe a versão coberta, com contrato a termo.
+
+> [!tip]- Lupa: queda dos juros, câmbio e balança comercial
+> **A ideia em uma frase.** Juro menor expulsa capital, o câmbio sobe e a balança comercial melhora.
+>
+> **Passo a passo (quadro da p. 22 e p. 7).** (1) Juros internos caem; pelo quadro, menos capital entra e a taxa de câmbio sobe (desvalorização). (2) A taxa maior desvaloriza a moeda e, segundo o PDF, aumenta as exportações (p. 7); pelo quadro, a taxa valorizada é a que estimula importações, logo a desvalorizada reduz as importações. (3) Exportações sobem e importações caem: X − M aumenta.
+>
+> **O erro clássico.** Acertar a depreciação e errar o efeito dela sobre a balança comercial: foi o erro de 28/10 (#279663), que marcou "depreciação e redução da balança". A balança anda no mesmo sentido do câmbio.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: a conta corrente e a conta financeira que a taxa de câmbio e os juros movem; o erro de 28/10 sobre juros, câmbio e balança está em [[ERRO MACRO#28/10]].
+> - [[P1 - Macro Economia#- IS/LM BP;]]: aqui o regime cambial e a mobilidade de capitais decidem a eficácia das políticas (PDF 18).
+> - [[P1 - Macro Economia#- Inflação;]]: a relação câmbio-inflação e a âncora cambial se ligam ao regime de metas.
+
 ## - Curva de Phillips.
 - [ ] status [dom:: 2] [peso:: 2]
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Curva de Phillips original (p. 16–17).** Relação <mark>negativa</mark> entre desemprego (μ) e inflação (π): quanto maior o desemprego, menor a inflação. Versão de A. W. Phillips (1958): π = −β(μ − μN), em que β é a sensibilidade dos preços ao desemprego e μN a taxa natural de desemprego. Com desemprego igual ao natural, a inflação seria zero (p. 17).
+
+**Expectativas adaptativas e choque de oferta (p. 17–19).** Friedman e Phelps acrescentaram a inflação esperada: curva de Phillips aceleracionista (ou com expectativas adaptativas), π = πE − β(μ − μN) (p. 18). Com o choque de oferta (ε), um choque adverso faz ε positivo e desloca a curva para a direita; um choque positivo faz ε negativo e desloca para a esquerda (p. 18). A inflação pode ser de oferta, de demanda ou inercial, conforme o componente que pese mais (p. 19).
+
+> [!warning]- Equação com choque de oferta fora do PDF
+> O PDF mostra apenas a lista de variáveis (incluindo ε, "choque de oferta (adverso)") e o efeito do sinal de ε; a equação completa com ε não aparece na página (p. 18). Não completei a fórmula.
+
+**Expectativas racionais (p. 19–20).** Versão de Robert Lucas: os agentes <mark>otimizam, usam todas as informações e não sofrem de ilusão monetária</mark>. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e só alterações não antecipadas alteram o produto real no curto prazo (p. 20).
+
+| | Phillips ao longo da curva | Phillips deslocada |
+| --- | --- | --- |
+| Causa | deslocamento da **DA** | deslocamento da **OA** (choque de oferta) |
+| Exemplo | DA sobe: preços maiores (π1 > π0) e menos desemprego (μ1 < μ0) | choque favorável de oferta: menor desemprego e menor inflação; a curva vai para a esquerda |
+
+A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **da** curva vêm da oferta (p. 20–22). No **longo prazo**, a Phillips é vertical, como a OA: não há relação entre inflação e desemprego, o desemprego fica no nível natural, o trade-off deixa de existir e a moeda é neutra (p. 22).
+
+**Lei de Okun (p. 22–24).** O nível de emprego se relaciona diretamente ao produto: <mark>(μ − μN) = λ·(Yp − Y)</mark>, com λ a sensibilidade do desemprego ao hiato do produto, Yp o produto potencial e Y o efetivo. Desemprego acima do natural significa produto abaixo do potencial (hiato do produto); desemprego abaixo do natural, produto acima do potencial, hiato inflacionário (p. 23). Cruzando Phillips (inflação sobe, desemprego cai) com Okun (desemprego cai, produto sobe): a inflação se relaciona positivamente com o produto quando ele está acima do potencial (p. 24).
+
+> [!tip]- Lupa: "ao longo" ou "deslocamento" da Phillips
+> **A ideia em uma frase.** A demanda anda pela mesma curva de Phillips; a oferta empurra a curva inteira.
+>
+> **Passo a passo (p. 20–22).** DA sobe: preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva. Choque favorável de oferta: renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
+>
+> **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É deslocamento da curva, como o ε positivo do choque adverso.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: as curvas DA e OA de que a Phillips é o espelho.
+> - [[P1 - Macro Economia#- Inflação;]]: expectativas e metas de inflação, que o PDF liga ao regime de metas (p. 24).
+
+
 ## - Dívida Pública, NFSP e Tipos de Déficit Público no Brasil
 - [ ] status [dom:: 3] [peso:: 12.7]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 19 "Déficit orçamentário e dívida pública, teto de gastos" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Identidade e financiamento do déficit (p. 9–13).** Na economia fechada, <mark>poupança = investimento</mark> (renda = C + S e renda = C + I). Na aberta, I = poupança interna + poupança externa. Separando público e privado: Ipub + Ipriv = Spriv + Spub + Sext, logo <mark>Ipub − Spub = Spriv − Ipriv + Sext</mark>. Como Ipub − Spub é o déficit público (DP), <mark>DP = Spriv − Ipriv + Sext</mark>: o déficit é financiado pela poupança privada e pela externa (p. 10).
+
+O déficit é apurado por ano, é variável <mark>fluxo</mark>. A dívida é o acúmulo de déficits e superávits, é variável <mark>estoque</mark> (p. 10–11, 13).
+
+Formas de financiar o déficit (p. 11, 13):
+
+| | Emitir moeda | Vender títulos ao setor privado |
+| --- | --- | --- |
+| Como | o BC emite e entrega ao Tesouro (equivale a vender títulos ao BC); sobe a base monetária | o setor privado entrega poupança ao governo e recebe título com juros |
+| Vantagem | não implica endividamento | não pressiona a inflação além da que o excesso de gasto já causou |
+| Custo | inflação (teoria quantitativa da moeda); é política monetária expansiva | aumenta a dívida e cria serviço da dívida (rolagem, juros, custas) |
+
+Quando os bancos compram os títulos, deixam de emprestar ao público, e caem investimento e poupança privada (p. 11). No Brasil, a emissão por venda de títulos ao BC não é praticada por limitação da LRF (p. 11).
+
+**Carga tributária e poupança do governo (p. 11–12).** Carga tributária bruta (CTB) = total de impostos. Carga tributária líquida (CTL) = CTB − transferências (programas de transferência de renda, subsídios, assistência e previdência social e juros da dívida interna). Poupança do governo = CTL − gastos correntes. <mark>Superávit público = poupança do governo − investimento (gastos de capital)</mark>, ou seja, impostos − transferências − gastos correntes − gastos de capital; resultado negativo é déficit. ⚠️ A poupança do governo <mark>não é o resultado do orçamento</mark> nem medida de déficit, porque ignora as despesas de capital: ela mostra a capacidade de investimento. Superávit é política fiscal contracionista; déficit, expansiva (p. 12).
+
+O método tradicional apresenta incorreções, porque considera só a administração direta. Desde o início dos anos 1980 o Brasil usa o método do FMI, a <mark>Necessidade de Financiamento do Setor Público (NFSP)</mark> (p. 13–14).
+
+> [!tip]- Lupa: DP = Spriv − Ipriv + Sext e o sinal da poupança externa
+> **A ideia em uma frase.** O déficit do governo precisa de quem o financie: a poupança privada que sobrou depois do investimento privado e a poupança vinda do exterior.
+>
+> **Passo a passo.** (1) Isole os termos públicos: Ipub − Spub, que é o déficit. (2) Do outro lado ficam Spriv − Ipriv + Sext. *Exemplo ilustrativo (sem lastro):* o setor privado poupa 16 e investe 15, e o governo está em equilíbrio (G = T, déficit zero). Então 0 = 16 − 15 + Sext e Sext = −1. O país está poupando 1 para o resto do mundo.
+>
+> **O erro clássico.** Ler "poupança externa negativa" como déficit externo. Poupança externa é o oposto do saldo em transações correntes: negativa significa saldo positivo. Foi o erro de 28/10 (#435911).
+
+**Déficits primário, operacional e nominal (p. 14–15, 18–21, 53).** Pelo critério acima da linha:
+
+| Conceito | Cálculo | Observação |
+| --- | --- | --- |
+| Primário | despesas não financeiras − receitas não financeiras ("receitas primárias" é o mesmo) | exclui juros e correção da dívida passada |
+| Operacional | primário + <mark>juros reais</mark> | era o mais adequado com inflação alta |
+| Nominal | operacional + correção monetária e cambial da dívida; ou primário + <mark>juros nominais</mark>; ou (despesas não-fin. + fin.) − (receitas não-fin. + fin.) | o mais amplo; com inflação e câmbio estáveis é o mais adequado |
+
+Juros reais = nominais − inflação; juros nominais = reais + inflação (p. 19). Os juros nominais já trazem a correção monetária e cambial; por isso <mark>nominal = primário + juros nominais</mark> e operacional = primário + juros reais (p. 19). Se a questão disser só "juros" sem qualificar: nominal = primário + juros + correção monetária e/ou cambial, e operacional = primário + juros (p. 20). ⚠️ <mark>NFSP sem qualificação é o conceito nominal</mark> (p. 20).
+
+A figura da p. 20 empilha os conceitos assim:
+
+| Camada | Conceito que ela fecha |
+| --- | --- |
+| Resultado primário | primário |
+| + juros reais | operacional (= juros reais + primário) |
+| + correção monetária e/ou cambial | nominal; juros nominais = correção + juros reais |
+
+Os mesmos conceitos valem para superávit, e com superávit a NFSP é negativa (p. 20). O primário é o mais citado na mídia, mas o mais relevante é o nominal. O primário mostra a condução da política fiscal e separa o esforço fiscal do efeito dos juros (p. 20–21). O Brasil busca superávits primários em porcentagem do PIB para reduzir a dívida (p. 14).
+
+> [!tip]- Lupa: qual juro entra em qual déficit
+> **A ideia em uma frase.** Cada déficit é o anterior mais uma camada: primário (sem juros), operacional (mais juros reais) e nominal (mais a correção monetária e cambial).
+>
+> **Passo a passo (exemplo do PDF, p. 19).** R$ 100 aplicados viram R$ 130 com inflação de 30% no período: juros nominais de 30% e juros reais de 0%. Como nominal = real + inflação, somar os juros **nominais** ao primário já inclui a correção, e dá o déficit **nominal**. Somar só os **reais** dá o **operacional**.
+>
+> **O erro clássico.** Trocar o conceito pelo vizinho. A questão FUNIVERSA/COFECON de 2009 (p. 24–25) trazia "déficit operacional é a soma do primário com os juros nominais" (é o nominal) e "déficit nominal é o operacional menos a correção monetária e cambial" (é mais, não menos).
+
+**Acima e abaixo da linha (p. 16–18, 21–25, 53–54).** <mark>Acima da linha</mark>: o déficit sai da execução orçamentária, receitas e despesas. <mark>Abaixo da linha</mark>: sai do financiamento, isto é, da <mark>variação da dívida líquida total</mark>: dívida líquida que sobe é déficit, a que cai é superávit (p. 16–17). Assim, NFSP = variação da dívida (p. 21). Exemplo do PDF (p. 17, 21): despesas de 2.600 e receitas de 2.300 dão necessidade de financiamento de 300, e a dívida varia 300. O dado oficial brasileiro é do Banco Central e usa o <mark>abaixo da linha</mark> (p. 17). ⚠️ Uma questão pode conceituar as NFSP "pelo critério acima da linha": é só forma de conceituar, não o método do BC (p. 18).
+
+Conceitos abaixo da linha, no Manual de Finanças Públicas do BCB, como o PDF os traz (p. 21–23; o PDF avisa que o examinador pode copiar e colar mudando palavras):
+
+| Resultado | Cálculo | Observação |
+| --- | --- | --- |
+| Nominal sem desvalorização cambial | variação da DLSP − ajustes patrimoniais − impacto da variação cambial sobre as dívidas interna e externa | abrange atualização monetária, juros reais e primário |
+| Nominal com desvalorização cambial | variação da DLSP − ajustes patrimoniais − impacto da variação cambial sobre a dívida externa | continua excluindo o efeito cambial sobre a dívida externa; inclui o da dívida mobiliária interna |
+| Nominal | variação da DFL entre dois períodos | DFL = DLSP − ajuste patrimonial |
+| Operacional | variação da DFL − correção monetária da dívida | a correção monetária é a parcela dos juros nominais que só repõe a perda de valor da dívida pela inflação |
+| Primário | variação da DFL − correção monetária − juros reais | também: NFSP nominal − juros nominais apropriados por competência |
+
+<mark>Ajuste patrimonial</mark> são variações da dívida líquida fora do cálculo do déficit: receitas de privatização e incorporação de passivos contingentes, os "esqueletos" (dívidas reconhecidas juridicamente, de valor certo, de déficits passados não contabilizados) (p. 22). Os juros externos e os da dívida mobiliária em moeda estrangeira são convertidos pela taxa média de câmbio de compra (p. 22). ⚠️ O Manual do BC "pula" o resultado operacional, e a LRF só cita nominal e primário, mas para concurso vale saber os três (p. 22). Não confunda a correção monetária da dívida com o imposto inflacionário, que é a perda de poder de compra de quem detém moeda (p. 23).
+
+**Regime de contabilização (p. 23–24).** Competência registra no fato gerador; caixa, no pagamento ou recebimento. O PDF dá o exemplo da compra de 10 aviões de caça por US$ 1,5 bilhão: pela competência a despesa entra na compra, pelo caixa só quando se paga. <mark>No Brasil, as NFSP são apuradas por regime de caixa, exceto os juros, que seguem a competência</mark>. Isso deixa a despesa de juros mais regular e coerente com a apuração da dívida junto ao sistema financeiro (p. 24).
+
+> [!tip]- Lupa: "acima da linha" no déficit fiscal e no balanço de pagamentos
+> **A ideia em uma frase.** A mesma expressão serve a duas contas diferentes. No resultado fiscal, acima da linha são receitas e despesas e abaixo é a variação da dívida. No balanço de pagamentos, a "linha" é o saldo em transações correntes.
+>
+> **Passo a passo.** Olhe os termos da questão. NFSP, resultado primário, dívida líquida e financiamento do déficit indicam o resultado fiscal. Transações correntes, conta capital e conta financeira indicam o balanço de pagamentos.
+>
+> **O erro clássico.** Levar a regra de uma conta para a outra. No resultado fiscal, abaixo da linha é a variação da dívida.
+
+**Setor público, governo geral e dívida (p. 10, 26–30).** O setor público usado para medir dívida e déficit é o <mark>setor público não-financeiro mais o Banco Central</mark>. O BC <mark>não faz parte</mark> do não-financeiro: só o seu resultado entra na conta (p. 26–27).
+
+| Conceito | Abrange | Observação |
+| --- | --- | --- |
+| Setor público não-financeiro | administrações diretas (federal, estaduais, municipais), administrações indiretas, sistema público de previdência, estatais não-financeiras (federais, estaduais, municipais), Itaipu Binacional e fundos públicos sem característica de intermediário financeiro (fonte em contribuições fiscais e parafiscais) | Petrobras fica de fora; o mesmo valia para a Eletrobras (excluída em 2010 e privatizada em 2022) |
+| Governo geral | administrações diretas e indiretas (federal, estaduais, municipais) e sistema público de previdência | exclui o BC e as estatais; aproxima os indicadores dos padrões internacionais |
+| Dívida líquida do setor público (DLSP) | saldo líquido do endividamento do setor público não-financeiro e do BC | desconta créditos financeiros; ativos reais (imóveis, ações de empresas) não entram no desconto |
+| Dívida bruta do governo geral | débitos dos governos federal, estaduais e municipais | não abate ativos; não inclui o BC nem as estatais |
+
+O BC entra na dívida líquida porque (a) seu lucro vai ao Tesouro e seu prejuízo é coberto por ele, (b) seus ativos e passivos financeiros (reservas internacionais, base monetária, operações compromissadas) afetam o endividamento líquido, e a base monetária é passivo financeiro do BC, (c) a Conta Única do Tesouro fica no BC, e (d) o BC arrecada o imposto inflacionário (p. 27–28).
+
+Na dívida bruta do governo geral os débitos entram pelo valor bruto, e a dívida externa é convertida pela taxa de câmbio de final de período (compra). Os componentes são: dívida mobiliária do Governo Federal em mercado; operações compromissadas (a dívida mobiliária usa a posição de carteira, que não considera as compromissadas do BC, e por isso elas são somadas); dívida bancária dos três níveis; dívida assumida pela União (Lei 8.727/1993); dívida mobiliária de estados e municípios; e dívida externa bruta (p. 29). Deduzem-se os títulos públicos em poder de órgãos da administração, de fundos públicos federais, de estados e municípios (previdência, FAT e outros fundos) e os títulos em tesouraria de estados e municípios (p. 29–30).
+
+> [!quote]- Texto literal: conceitos do BCB como o PDF os transcreve (PDF 19, p. 26, 28, 29)
+> p. 26: "O conceito de setor público utilizado para mensuração da dívida pública e do déficit público é o do setor público não-financeiro mais Banco Central. Consideram-se setor público não-financeiro as administrações diretas federal, estaduais e municipais, as administrações indiretas, o sistema público de previdência social e as empresas estatais não-financeiras federais, estaduais e municipais."
+>
+> p. 28: "Por fim, devemos conceituar “governo geral”: abrange as administrações diretas e indiretas federal, estaduais, municipais, bem como o sistema público de previdência social."
+>
+> p. 28 (sob o título "Dívida líquida do setor público"): "Corresponde ao saldo líquido do endividamento do setor público não-financeiro e do BC frente ao sistema financeiro (público e privado), ao setor privado não-financeiro e ao resto do mundo."
+>
+> p. 29: "A dívida bruta do governo geral abrange o total dos débitos de responsabilidade dos governos federal, estaduais e municipais, junto ao setor privado, ao setor público financeiro, ao BC e ao resto do mundo."
+>
+> O PDF avisa que "as bancas, às vezes, gostam de cobrar estes conceitos de forma literal" (p. 26). As frases acima são a transcrição do PDF, e o PDF diz que as sistematizou; a fonte original é o Manual de Finanças Públicas do BCB, que não está no cofre.
+
+**Inflação e finanças públicas (p. 30–32).** Três efeitos: <mark>Oliveira-Tanzi</mark>, a inflação corrói a arrecadação pela defasagem entre o fato gerador, o recolhimento e o uso da receita; <mark>Patinkin</mark> (também efeito Tanzi de despesa ou Bacha), despesa contratada num momento e paga depois perde valor real, o que reduz o gasto; e o <mark>imposto inflacionário</mark> (senhoriagem), a emissão de moeda para repor a quantidade de moeda numa economia inflacionária, que transfere renda da população ao governo (p. 30–31). Outra forma de escrever as NFSP: <mark>NFSP = ΔBM + Δ(dívida interna + externa)</mark>, a variação da base monetária mais a das dívidas; o PDF diz que é mais difícil de cair em prova (p. 32).
+
+**Sustentabilidade do endividamento (p. 24–25, 32–35, 54).** A sustentabilidade se avalia pela relação <mark>dívida/PIB</mark>: quanto menor, mais sustentável; ao subir, perde sustentabilidade (p. 33). Exemplo do PDF: dívida de R$ 1,5 trilhão com PIB de R$ 4,5 trilhões dá cerca de 33% (p. 33). O número sozinho não basta: conta se o país é bom pagador e quão fácil é obter financiamento, e um país de moeda e economia fortes com 100% preocupa menos que um instável com a mesma razão (p. 33).
+
+Conceitos do Tesouro Nacional (p. 33–34):
+
+| Conceito | Ideia |
+| --- | --- |
+| Solvência | o valor presente dos gastos primários correntes e futuros não passa o valor presente da renda corrente e futura, líquida do endividamento inicial |
+| Liquidez | ativos líquidos e financiamento de mercado bastam para pagar ou rolar serviço e amortizações |
+| Sustentabilidade | satisfaz a solvência sem correções maiores de receitas ou gastos, dados os custos de financiamento; reúne solvência e liquidez |
+| Vulnerabilidade | risco de que solvência e/ou liquidez sejam violadas e a entidade entre em crise |
+
+Argumento de Bohn, o mais relevante para concurso: <mark>se o resultado primário responde positivamente a acréscimos da dívida, ela pode ser vista como sustentável</mark> (p. 34, 54).
+
+Dinâmica: <mark>Δb = b·(r − g) − s</mark>, em que b é a dívida/PIB, r a taxa real de juros, g o crescimento real do PIB e s o superávit primário em % do PIB. Os juros reais fazem a dívida crescer, o crescimento do PIB faz a razão cair e o superávit abate dívida. Se r > g, a dívida tende a crescer a menos que o primário compense. O primário que mantém a razão estável (Δb = 0) é o superávit primário estabilizador: s* = b·(r − g) (p. 34). Exemplo do PDF: dívida de 80% do PIB, juros reais de 5% e crescimento de 2% exigem 0,8 × 3% = 2,4% do PIB. Nas questões a fórmula aparece com outras letras, como Δb = b·(r − y) − z (p. 34).
+
+Restrição orçamentária (questão FUNIVERSA/COFECON, p. 24–25): Bt − Bt−1 = r·Bt−1 + (Gt − Tt), com r real e Tt a receita menos as transferências. Bt − Bt−1 é o déficit e os juros sobre a dívida do ano anterior somam ao déficit. Para <mark>estabilizar a dívida</mark>, o déficit tem de ser zero, ou seja, o superávit primário (Tt − Gt) deve igualar os juros reais sobre a dívida existente (r·Bt−1) (p. 25).
+
+> [!tip]- Lupa: quando a dívida/PIB sobe ou desce
+> **A ideia em uma frase.** A razão dívida/PIB sobe quando os juros reais superam o crescimento e o superávit primário não cobre a diferença.
+>
+> **Passo a passo (exemplo do PDF, p. 34).** Dívida de 80% do PIB, r = 5% e g = 2%. (1) Diferencial r − g = 3%. (2) b·(r − g) = 0,8 × 3% = 2,4% do PIB. (3) Esse é o primário que deixa Δb em zero. Com primário menor, Δb fica positivo e a razão sobe; com primário maior, a razão cai.
+>
+> **O erro clássico.** A banca troca as letras (r − y, z no lugar de s) ou o termo: superávit primário igual aos juros **reais** (certo, p. 25), e não aos juros nominais nem ao déficit nominal.
+
+**Dívida pública no Brasil (p. 36–55).**
+
+> [!warning]- Dados de dez/2025 transcritos do PDF
+> Os números abaixo vêm do PDF (fontes que ele cita: Banco Central, Tesouro Nacional, IFI/Senado, FMI e TCU), com data-base dez/2025 e projeções de 2026. São dados datados: confira na fonte oficial antes de cravar número. O que vale é o raciocínio (juros, crescimento, primário), não o decimal. O cofre não tem a fonte original.
+
+Indicador padrão: a DBGG. A série do BCB (13762) só retroage a dez/2006; antes se usa a DLSP. A bruta soma os débitos sem descontar nada; a líquida desconta ativos financeiros (reservas, créditos junto a bancos públicos); por isso os níveis não se comparam e a líquida é sempre menor (p. 38). ⚠️ DBGG × DLSP é "clássico de questões conceituais" (p. 41).
+
+Fases desde o Plano Real (p. 37–40, 54):
+
+| Fase | Período | O que aconteceu |
+| --- | --- | --- |
+| 1 | 1994–2002 | custo da estabilização: âncora cambial exigia juros reais altíssimos; absorção das dívidas estaduais; crises de 1995 (México), 1997 (Ásia) e 1998 (Rússia); em 1999, fim da âncora e tripé (metas de inflação, câmbio flutuante, superávit primário); DLSP de 62,4% do PIB em set/2002 |
+| 2 | 2003–2013 | ciclo virtuoso: primários elevados (frequentemente acima de 3% do PIB), crescimento forte e custo real da dívida em queda; DBGG mínima de 51,5% em dez/2013; acúmulo de reservas |
+| 3 | 2014–2019 | reversão: recessão de 2015–16 (queda acumulada de cerca de 7% do PIB), superávits viram déficits; DBGG perto de 75% antes da pandemia; teto de gastos (EC 95/2016) e reforma da Previdência (EC 103/2019) |
+| 4 | 2020 em diante | pandemia: déficit primário de cerca de 9,5% do PIB em 2020 e pico de 87,6% da DBGG em dez/2020; queda até 74,3% em dez/2023 e nova alta |
+
+A queda de 87,6% para 74,3% não foi consolidação fiscal genuína (p. 39–40): <mark>efeito denominador</mark> (inflação alta inflou o PIB nominal), <mark>postergação de precatórios</mark> (EC 114/2021 criou teto anual para os da União) e, em 2023, o STF autorizou pagar os precatórios represados por créditos extraordinários fora da meta de primário e do limite de despesas, cobertos por emissão de dívida.
+
+Marcos da DBGG (p. 40) e retrato de dez/2025 (p. 41):
+
+| Momento | DBGG (% do PIB) | Contexto |
+| --- | --- | --- |
+| Dez/2013 | 51,5% | mínimo da série |
+| Dez/2019 | ≈ 74% | véspera da pandemia |
+| Dez/2020 | 87,6% | pico histórico |
+| Dez/2023 | 74,3% | queda mecânica |
+| Dez/2024 | 76,3% | retomada da alta |
+| Dez/2025 | 78,7% (R$ 10 tri) | patamar atual |
+
+| Indicador | Dez/2024 | Dez/2025 | Variação |
+| --- | --- | --- | --- |
+| DBGG (% do PIB) | 76,3% | 78,7% | +2,4 p.p. |
+| DBGG (R$) | R$ 8,98 tri | R$ 10,0 tri | +11,4% |
+| DLSP (% do PIB) | 61,1% | 65,3% | +4,2 p.p. |
+| DLSP (R$) | R$ 7,22 tri | R$ 8,3 tri | +15,0% |
+
+A líquida subiu mais porque a valorização do real em 2025 reduziu o valor em reais das reservas, que a líquida desconta e a bruta não; a diferença entre as duas era de cerca de 13 p.p. do PIB (p. 41). Fatores da DBGG em 2025 (p. 42):
+
+| Fator | Efeito (p.p. do PIB) |
+| --- | --- |
+| Incorporação de juros nominais | +8,9 |
+| Reconhecimento de dívidas | +0,2 |
+| Emissões líquidas | −0,3 |
+| Valorização cambial | −0,5 |
+| Crescimento do PIB nominal | −5,7 |
+| Outros ajustes da dívida externa | −0,2 |
+
+Dívida Pública Federal (DPF), gerida pelo Tesouro: R$ 8,635 tri em 2025 (+18%); R$ 879,9 bi vieram de juros e R$ 439 bi de emissões líquidas (cerca de R$ 0,67 e R$ 0,33 de cada R$ 1,00 de aumento) (p. 42). Por indexador (p. 43): taxa flutuante/Selic 48,25%; índices de preço 25,93%; prefixados 22,05%; câmbio 3,76%. Credores: instituições financeiras 32,88%, Previdência 22,76%, fundos de investimento 20,79%, não residentes 10,35%. Prazo médio de 4,0 anos (banda do PAF de 3,8 a 4,2); reserva de liquidez de R$ 1,19 tri, ou 7,3 meses de vencimentos (nível prudencial de 3 meses) (p. 43–44). Em comparação, a DBGG pelo critério do BCB é de 78,7% e pelo do FMI, 93,4% (EUA 121%, China 88%, Japão 214% em 2024); o TCU avaliou em 2023 o risco como moderado, e não crítico (p. 45).
+
+**Por que a dívida cresce (p. 46–49).** Quatro fatores jogam contra ao mesmo tempo: (1) <mark>déficits primários recorrentes</mark> desde 2014 (em 2025, R$ 55 bi ou 0,43% do PIB, contra um superávit estabilizador de 2,1% segundo a IFI, distância de cerca de 2,5 p.p., algo como R$ 300 bi por ano); (2) <mark>rigidez orçamentária</mark>: a maior parte das despesas primárias da União é obrigatória (no PLOA 2026: benefícios previdenciários R$ 1,110 tri, pessoal R$ 427,2 bi, Bolsa Família R$ 159,5 bi, BPC R$ 130,6 bi, abono e seguro-desemprego R$ 97,7 bi, precatórios R$ 68 bi, contra R$ 183,6 bi discricionários), agravada pela vinculação ao salário mínimo, pelos pisos de saúde e educação e pela demografia, e o ajuste acaba recaindo nas discricionárias, onde estão os investimentos; (3) <mark>juros reais elevados</mark> (Selic de 15% em 2025; custo médio da DPF perto de 12%), com *feedback loop* entre política fiscal e monetária; (4) <mark>crescimento modesto</mark> (a IFI projeta 2,2% ao ano) (p. 46–49).
+
+**Consequências e saídas (p. 49–52).** O déficit nominal de 2025 foi de R$ 1,06 tri, dos quais cerca de R$ 1 tri de juros nominais e R$ 55 bi de primário: um primário pequeno convive com um nominal grande se a conta de juros é alta (p. 49). A dívida elevada gera <mark>crowding out</mark> (mais dívida, mais necessidade de financiamento, juros mais altos, menos investimento privado, menos crescimento) e uma tensão entre as políticas monetária e fiscal: com 48% da DPF indexada à Selic, subir a taxa encarece a dívida. Quando a política monetária perde graus de liberdade por causa da situação fiscal, fala-se em <mark>dominância fiscal</mark>; o PDF diz que o Brasil não está formalmente nesse cenário (p. 50). A trajetória ascendente também pesa no rating e no custo de captação do setor privado (p. 50–51). Projeções (p. 51): governo (PLDO 2027), pico de 87,8% do PIB em 2029 e recuo a 83,4% em 2036; IFI, 100% em 2030 e 124,9% em 2034.
+
+Instrumentos do arcabouço institucional (p. 52):
+
+| Instrumento | O que faz | Situação |
+| --- | --- | --- |
+| Arcabouço fiscal (LC 200/2023) | limita o crescimento real das despesas a 2,5% ao ano e a 70% da variação da receita | em vigor, sob pressão |
+| Reforma tributária (EC 132/2023) | simplifica a tributação do consumo (IBS e CBS) e busca elevar eficiência e base de arrecadação | em regulamentação |
+| PRS 8/2025 | propõe limite para a DBGG, com base no art. 52 da CF (80% do PIB, excluídas as compromissadas) | em tramitação no Senado |
+| Reforma da Previdência (EC 103/2019) | endureceu aposentadoria e pensões | em vigor, com efeitos que se diluem |
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]]: a identidade I = Sp + Sg + Sext e a poupança externa como M − X + RLEE − TUR já estão lá (linhas 156 a 161). Errou em 28/10 o sinal da poupança externa (#435911): [[ERRO MACRO#28/10]].
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: a lupa "acima e abaixo da linha" desse heading trata a "linha" do BP (saldo em transações correntes), que não é a do resultado fiscal.
+> - [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o mecanismo teórico do crowding out (gasto sobe, juros sobem, investimento cai) que o PDF aplica à dívida (p. 50).
+> - [[P1 - Direito Financeiro#Classificação da Receita por Identificador de Resultado Primário]]: a classificação da receita para apurar o resultado primário, o mesmo conceito que o PDF define aqui.
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] e [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]]: o lado jurídico da dívida e o heading de Finanças Públicas, ainda sem conteúdo, que hoje só liga à LRF.

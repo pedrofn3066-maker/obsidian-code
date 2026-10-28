@@ -37,6 +37,13 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** LC 192/2022: o monofásico afasta a não incidência da CF nas remessas interestaduais de combustíveis (art. 3º, I) (lote 11, chute).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** LC 192/2022, art. 3º, IV: venda interestadual de combustível não derivado a não contribuinte fica na origem, não no destino como o DIFAL (lote 9).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** ITCD (Lei 8.821/89 e Decreto 33.156/89): exterior e ADI 6.825; o Regulamento revogou expressamente as hipóteses de cobrança sobre inventário ou doador no exterior (lote 10).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 192/2022, art. 3º, II: derivados de petróleo vão ao Estado do consumo; quadro geral dos arts. 2º a 6º a pedido do Pedro (lote 11).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro completo).
 
 > [!calendar]- 📅 27/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

@@ -29,7 +29,7 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 28/10 14:39 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — No monofásico, a não incidência da CF sobre combustíveis remetidos a outro Estado não se aplica
 > > (estilo FCC) A Constituição afasta o ICMS das operações que destinam a outros Estados petróleo, lubrificantes e combustíveis líquidos e gasosos dele derivados. No regime de incidência única da LC 192/2022, essa regra:
 > >
@@ -138,6 +138,102 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356` e `:363`). Grifei em vermelho "biodiesel" no resumo e no literal.
 > > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
+> > [!question]- 28/10 12:12 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Derivados de petróleo: o imposto vai ao Estado do consumo (comparação das regras do art. 3º)
+> > Sobre a quem cabe o ICMS de incidência única sobre combustíveis, na LC 192/2022, considere:
+> >
+> > I. Na operação interestadual com combustível derivado de petróleo, o imposto cabe ao Estado onde ocorrer o consumo.
+> > II. Na operação interestadual, entre contribuintes, com combustível não derivado de petróleo, o imposto é repartido entre origem e destino, na mesma proporcionalidade das demais mercadorias.
+> > III. Na operação interestadual com combustível não derivado de petróleo, destinada a não contribuinte, o imposto cabe ao Estado de destino.
+> >
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (C) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Três regras, três destinos. **I é verdadeira:** nos **derivados de petróleo** o imposto vai ao <mark style="background:#fff88f">Estado onde ocorrer o consumo</mark>, mesmo na venda interestadual. **II é verdadeira:** nos **não derivados**, entre **contribuintes**, o imposto é <mark style="background:#fff88f">repartido</mark> entre origem e destino. **III é falsa:** nos não derivados, a **não contribuinte**, o imposto fica na <mark style="background:#fff88f">origem</mark>, não no destino.
+> > >
+> > > Você marcou só a II, ou seja, tratou a I como falsa. A I é justamente a regra principal dos combustíveis comuns (gasolina, diesel): consumo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "interestadual" faz pensar em repartição ou em origem/destino, e a banca explora isso. Nos **derivados de petróleo** a pergunta não é quem vende nem para quem: é **onde se consome**. Foi chute (`?`): lacuna de organização das três regras, não ilusão de saber.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, II a IV (Planalto, transcrito na nota, conferido em 27/10)
+> > > II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao <mark style="background:#fff88f">Estado onde ocorrer o consumo</mark>;
+> > >
+> > > III - nas operações interestaduais, entre contribuintes, com combustíveis não incluídos no inciso II deste caput, o imposto será <mark style="background:#fff88f">repartido</mark> entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
+> > >
+> > > IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, destinadas a não contribuinte, o imposto caberá ao Estado de origem;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:402`) — grifei em vermelho "Estado onde ocorrer o consumo" no resumo e no literal. A lupa "inciso II × incisos III e IV" explica os dois grupos; o quadro completo do art. 3º foi para `Claude/Claude - P2 - Legislação Tributária Estadual (RS).md`.
+> > > **Fonte:** literal da LC 192 transcrito na nota (sem PDF em `.vault-meta/pdf-md/`). A lei não diz quais combustíveis são "derivados de petróleo" (leitura da nota, a confirmar).
+>
+> > [!question]- 28/10 11:50 · Legislação Tributária Estadual (RS) · Treino de ITCD: incidência (estilo FCC, item ilustrativo, sem lastro de prova) — bens móveis no exterior: inconstitucionalidade (ADI 6.825) e revogação no regulamento (Decreto 56.480/22)
+> > No tocante à exigência do ITCD pelo Estado do Rio Grande do Sul na transmissão de bens móveis, títulos e créditos relacionados a pessoas ou atos no exterior, confrontando a Lei nº 8.821/89, o Decreto nº 33.156/89 e a decisão do STF na ADI nº 6.825:
+> >
+> > A) O Decreto nº 33.156/89 mantém íntegra e plenamente eficaz a cobrança sobre herança caso o inventário tenha sido processado no exterior e o herdeiro resida no RS.
+> > B) A exigência do ITCD pelo RS sobre transmissões de bens móveis com doador residente no exterior foi confirmada como constitucional pelo plenário do STF.
+> > <mark style="background:rgba(0,200,0,0.25)">C) O Regulamento do ITCD (Decreto nº 33.156/89) revogou expressamente os dispositivos que previam a cobrança sobre bens móveis quando o inventário ou o doador estivesse no exterior.</mark>
+> > D) O ITCD é sempre devido ao Rio Grande do Sul quando o herdeiro for domiciliado no Estado, independentemente da localização física de bens imóveis no exterior.
+> > <mark style="background:rgba(255,0,0,0.25)">E) O STF autorizou os Estados a suprirem a ausência de Lei Complementar federal por meio de decretos regulamentares executivos autônomos.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O STF fixou que os Estados <span class="g-comp">não podem instituir nem cobrar ITCD</span> sobre transmissões no exterior sem que exista Lei Complementar federal de normas gerais (art. 155, § 1º, III da CF e Tema 825 / ADI 6.825). Em razão disso, o Governador do Estado editou o <span class="g-cond">Decreto nº 56.480/2022</span>, que **revogou expressamente** os incisos III e V do art. 2º do Decreto nº 33.156/89, eliminando do Regulamento a previsão de cobrança quando o inventário tramitar ou o doador residir no exterior.
+> > >
+> > > **(E)** é juridicamente impossível: o STF nunca autorizou decretos estaduais autônomos a suprirem a exigência de lei complementar federal. **(A)** e **(B)** contrariam a ADI 6.825 e a revogação expressa feita pelo Decreto 56.480/22. **(D)** para bens imóveis, a competência é sempre do Estado onde o bem se situa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação com o Exterior | Lei 8.821/89 (art. 3º) | Regulamento (Dec. 33.156/89, art. 2º) |
+> > > | --- | --- | --- |
+> > > | Inventário no exterior ou "de cujus" no exterior (móveis) | Declarado inconstitucional (ADI 6.825) | <span class="g-cond">Revogado pelo Decreto 56.480/2022</span> |
+> > > | Doador sem residência no País e donatário no RS (móveis) | Declarado inconstitucional (ADI 6.825) | <span class="g-cond">Revogado pelo Decreto 56.480/2022</span> |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que um decreto estadual tem poder de suprir a falta de lei complementar nacional ou ignorar que o Poder Executivo do RS expurgou as normas inconstitucionais revogando expressamente os incisos do Regulamento.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto nº 33.156/89, art. 2º, III e V (p. 1-2)
+> > > Art. 2º - O imposto de que trata este Regulamento é devido a este Estado quando: [...] III - (Revogado pelo art. 1º do Decreto 56.480, de 22/12/15 [com efeitos retroativos a 20/04/21]); [...] V - (Revogado pelo art. 1º do Decreto 56.480, de 22/12/15 [com efeitos retroativos a 20/04/21]).
+> >
+> > > [!info] 🔗 Na matéria
+> > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `:6367-6368`)
+> > > **Fonte:** nota linha 6298, 6367–6368; Decreto 33.156/89, art. 2º, III e V (`.vault-meta/pdf-md/RS Decreto 33.156-1989 ITCD (portal Receita, vigente).md:30-41`); STF ADI 6.825.
+> >
+> > [!question]- 28/10 11:45 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Venda interestadual a não contribuinte: o imposto fica na origem
+> > Nas operações interestaduais com combustíveis que **não** são derivados de petróleo, destinadas a **não contribuinte** do imposto, na incidência única da LC 192/2022, o ICMS cabe:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ao Estado de destino.</mark>
+> > (B) aos Estados de origem e de destino, repartido na proporção das demais mercadorias.
+> > (C) ao Estado onde ocorrer o consumo.
+> > (D) aos Estados de origem e de destino, em partes iguais.
+> > (E) <mark style="background:#affad1">ao Estado de origem.</mark>
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quando o comprador **não é contribuinte**, não há repartição: o imposto fica **todo** no <mark style="background:#fff88f">Estado de origem</mark>, onde o combustível sai. A repartição entre origem e destino (na mesma proporção das demais mercadorias) é só para venda **entre contribuintes**.
+> > >
+> > > **(A)** inverte a regra. **(B)** é a regra da venda entre contribuintes. **(C)** o Estado do consumo vale para os **derivados de petróleo**. **(D)** "partes iguais" não existe na lei.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação do **DIFAL**: no ICMS comum, venda interestadual a consumidor final não contribuinte leva a **diferença de alíquota ao destino** (CF, art. 155, § 2º, VII). Na incidência única dos combustíveis a regra é **outra**: o imposto fica na origem. Foi chute (`?`): lacuna de conteúdo, não ilusão de saber. A lupa "inciso II × incisos III e IV" da nota resume as três regras.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, IV (Planalto, transcrito na nota, conferido em 27/10)
+> > > IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, destinadas a não contribuinte, o imposto caberá ao <mark style="background:#fff88f">Estado de origem</mark>;
+> > >
+> > > Paralelo, CF/88, art. 155, § 4º, III: "nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:406`) — grifei em vermelho "Estado de origem" no resumo e no literal. O § 4º do art. 155 da CF **não está na nota**.
+> > > **Fonte:** literal da LC 192 transcrito na nota (sem PDF em `.vault-meta/pdf-md/`); CF: `.vault-meta/pdf-md/CF88_EC139_livro.atualizada.md:3883`.
 
 ### 27/10
 
@@ -712,6 +808,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 > >
 > >
