@@ -28,6 +28,9 @@ tags:
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** MEP: ajuste de conversão da investida vai ao AAC no PL, não ao resultado de equivalência (lote 6, 3ª reincidência).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 192/2022: rol do monofásico (biodiesel está no inciso II, com o diesel; etanol hidratado fica fora) (lote 8, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 
 > [!calendar]- 📅 27/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

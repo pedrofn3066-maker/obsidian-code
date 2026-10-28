@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 28/10
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: rol dos combustíveis de incidência única (erro da /aula, lote 8)
+> **Explicação do Tutor:**
+> O ICMS ==monofásico== vale para três pares: gasolina + ==etanol anidro==, diesel + ==biodiesel== e o GLP (inclusive o derivado do gás natural). O biocombustível entra junto com o fóssil em que é misturado. O ==etanol hidratado== (o da bomba) e o carvão mineral ficam fora: são os distratores da FCC.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Está no rol do art. 2º? |
+> > | --- | --- |
+> > | Gasolina e suas correntes | sim (I) |
+> > | Etanol **anidro** combustível | sim (I) |
+> > | Diesel e suas correntes | sim (II) |
+> > | Biodiesel | sim (II) |
+> > | GLP, inclusive o derivado do gás natural | sim (III) |
+> > | Etanol **hidratado** | não |
+> > | Carvão mineral | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
 ### 27/10
 
 > [!question]- 27/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: alíquotas específicas, uniformes, fixadas pelos Estados (erro da /aula, lote 5)

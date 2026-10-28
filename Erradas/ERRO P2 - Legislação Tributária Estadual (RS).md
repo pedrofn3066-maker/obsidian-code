@@ -27,6 +27,35 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/10
+
+> [!calendar]- 📅 28/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 28/10 13:18 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Rol do monofásico: o biodiesel está dentro; o etanol hidratado, fora
+> > (estilo FCC) Segundo a LC 192/2022, o ICMS incide uma única vez, qualquer que seja a finalidade, sobre determinados combustíveis. **Não** integra esse rol:
+> >
+> > (A) gasolina e suas correntes.
+> > (B) etanol anidro combustível.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">biodiesel.</mark>
+> > (D) gás liquefeito de petróleo, inclusive o derivado do gás natural.
+> > (E) <mark style="background:#affad1">etanol hidratado combustível.</mark>
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O monofásico vale para **três pares**, e cada par junta o combustível fóssil com o **biocombustível que vai misturado nele**: gasolina + <mark style="background:#fff88f">etanol anidro</mark>, diesel + <mark style="background:#fff88f"><span class="g-comp">biodiesel</span></mark>, e o GLP (inclusive o derivado do gás natural). O etanol **hidratado** (o que se abastece puro na bomba) não está na lista.
+> > >
+> > > **(A)**, **(B)** e **(D)** estão no rol (incisos I e III). **(C)** o biodiesel está no inciso II, junto com o diesel.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC usa como distrator o que **parece** combustível do monofásico e não está na lei: álcool (etanol) hidratado e carvão mineral (SEFAZ-GO 2026, Q46; SEFAZ-MT 2026, Q41). Foi chute (`?`): lacuna de conteúdo, não ilusão de saber.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 2º, I a III (Planalto, transcrito na nota, conferido em 27/10)
+> > > Art. 2º Os combustíveis sobre os quais incidirá uma única vez o ICMS, qualquer que seja sua finalidade, são os seguintes: I - gasolina e suas correntes e <mark style="background:#fff88f">etanol anidro combustível</mark>; II - diesel e suas correntes e <mark style="background:#fff88f">biodiesel</mark>; e III - gás liquefeito de petróleo, inclusive o derivado do gás natural.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356` e `:363`). Grifei em vermelho "biodiesel" no resumo e no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+
 ### 27/10
 
 > [!calendar]- 📅 27/10/2026 (3 dúvidas · clique para expandir)
@@ -600,6 +629,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 >
 > ---
 
