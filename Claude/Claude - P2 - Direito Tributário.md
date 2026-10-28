@@ -208,6 +208,35 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1805`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (14/10)
 
+### 26/10
+
+> [!question]- 26/10/2026 · P2 - Direito Tributário · Interrupção: só a prescrição (análise enxuta do lote 1 de decadência)
+> **Explicação do Tutor:**
+> ==Prescrição== se interrompe (citação, protesto, mora, reconhecimento do débito). ==Decadência== não se interrompe. A notificação de medida preparatória só ==antecipa o início== da contagem da decadência; não a interrompe. Reincidência: você errou esse conceito em 14/10.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Figura | Efeito |
+> > | --- | --- |
+> > | Despacho que ordena a citação | interrompe a prescrição |
+> > | Medida preparatória indispensável ao lançamento | antecipa o início da decadência |
+> > | Decadência | não se interrompe |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1897`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (26/10)
+
+> [!question]- 26/10/2026 · P2 - Direito Tributário · Decadência: sem pagamento, conta do exercício seguinte (análise enxuta do lote 1 de decadência)
+> **Explicação do Tutor:**
+> Sem pagamento antecipado, o prazo de 5 anos começa no ==1º dia do exercício seguinte== àquele em que o lançamento podia ser feito, não no fato gerador. Fato de 10/03/2020: começa 01/01/2021, termina 31/12/2025. Reincidência: mesmo erro de 14/10.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Marco da decadência |
+> > | --- | --- |
+> > | Pagamento antecipado, sem dolo, fraude ou simulação | fato gerador (art. 150, §4º) |
+> > | Sem pagamento, ou com dolo, fraude ou simulação | 1º dia do exercício seguinte (art. 173, I) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1897`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (26/10)
+
 ### 27/10
 
 > [!question]- 27/10/2026 · P2 - Direito Tributário · Sigilo bancário: informe do art. 5º e exame do art. 6º (análise enxuta do lote 2)
@@ -259,4 +288,3 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#28/10]]
-

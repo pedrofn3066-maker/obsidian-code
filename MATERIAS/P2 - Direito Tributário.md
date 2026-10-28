@@ -1911,8 +1911,8 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 | --- | --- | --- |
 | Objeto | direito da Fazenda de **constituir** o crédito, por inércia | direito da Fazenda de **cobrar judicialmente** crédito já constituído |
 | Prazo | **5 anos** | **5 anos** |
-| Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito; ou data em que se tornar definitiva a decisão que anulou o lançamento anterior por **vício formal**; antecipação da contagem: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
-| Interrupção | — | despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial |
+| Termo inicial | <mark style="background:rgba(255,0,0,0.25)">1º dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido feito; ou data em que se tornar definitiva a decisão que anulou o lançamento anterior por **vício formal**; <mark style="background:rgba(255,0,0,0.25)">antecipação da contagem</mark>: data da **notificação de medida preparatória** indispensável ao lançamento | **constituição definitiva** |
+| Interrupção | <mark style="background:rgba(255,0,0,0.25)">—</mark> | despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q40 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q66 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q25 e Q35 (gab. C e C · oficial) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q43 (gab. A · preliminar)
 > **Trecho usado:** "Termo inicial | 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito | constituição definitiva"
@@ -1940,14 +1940,14 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 > [!quote]- Texto literal: Art. 173 e Art. 174 (CTN Guruja, p. 73)
 > Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
-> I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+> I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
 > II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
 >
 > Parágrafo único. O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
 >
 > Art. 174 A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva.
 >
-> Parágrafo único. A prescrição se interrompe:
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A prescrição se interrompe</mark>:
 > I - pelo despacho do juiz que ordenar a citação em execução fiscal;
 > II - pelo protesto judicial ou extrajudicial;
 > III - por qualquer ato judicial que constitua em mora o devedor;
