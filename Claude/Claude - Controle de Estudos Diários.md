@@ -16,6 +16,11 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 28/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** Sociedade em conta de participação: a inscrição não dá personalidade e só o ostensivo responde perante terceiros (reincidência de 27/10, S1 de ontem, lote 1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
+
 > [!calendar]- 📅 27/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Sigilo bancário (LC 105/2001): informe do art. 5º × exame direto do art. 6º; o informe exclui o poder público e o resultado do exame fica em sigilo (lote 2).

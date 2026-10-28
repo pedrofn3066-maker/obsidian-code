@@ -25,6 +25,46 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/10
+
+> [!calendar]- 📅 28/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 28/10 08:46 · Direito Empresarial · Treino de sociedade em conta de participação (estilo FCC, item ilustrativo, sem lastro de prova) — inscrever o contrato não dá personalidade; só o ostensivo responde perante terceiros
+> > Sobre a sociedade em conta de participação, regulada no Código Civil, assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Adquire personalidade jurídica com a inscrição de seu contrato no registro próprio.</mark>
+> > (B) A atividade que constitui o objeto social é exercida unicamente pelo sócio participante.
+> > (C) <mark style="background:#affad1">Perante terceiros, obriga-se somente o sócio ostensivo, e o participante obriga-se exclusivamente perante este.</mark>
+> > (D) A falência do sócio participante acarreta a dissolução da sociedade e a liquidação da respectiva conta.
+> > (E) Sua constituição exige instrumento escrito, vedada a prova por outros meios de direito.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A conta de participação é a sociedade "de bastidor": só o sócio <mark style="background:#fff88f">ostensivo</mark> aparece e responde perante terceiros; o participante só responde perante o ostensivo. O contrato vale <span class="g-comp">somente entre os sócios</span> e <span class="g-cond">a inscrição, em qualquer registro, não confere personalidade jurídica</span>. Você aplicou a regra geral (a sociedade ganha personalidade com a inscrição) à única sociedade que nunca a ganha. É reincidência: a personalidade já pegou você em três questões do TEC em 27/10.
+> > >
+> > > **(B)** troca o ostensivo pelo participante: quem exerce a atividade é só o ostensivo (<span class="g-num">art. 991</span>). **(D)** troca quem dissolve: a falência do <span class="g-comp">ostensivo</span> dissolve a sociedade; a do participante apenas submete o contrato às regras dos contratos bilaterais (<span class="g-num">art. 994, §§ 2º e 3º</span>). **(E)** inverte a prova: a constituição independe de formalidade e prova-se por todos os meios de direito (<span class="g-num">art. 992</span>).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Sociedade em comum | Conta de participação |
+> > > | --- | --- | --- |
+> > > | Personalidade | ainda não (falta inscrever os atos) | **nunca**, mesmo inscrevendo o contrato |
+> > > | Quem responde perante terceiros | todos os sócios, solidária e ilimitadamente | **só o ostensivo** |
+> > > | Falência | — | do ostensivo dissolve; do participante, contratos bilaterais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar a regra geral ("personalidade com a inscrição") para a conta de participação, e trocar ostensivo por participante em quem exerce a atividade e quem dissolve ao falir.
+> >
+> > > [!tip] 💡 Macete
+> > > Conta de participação = sociedade fantasma: inscreveu, continua sem personalidade; só o ostensivo dá a cara.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 991 e 993, CC (Planalto, transcrito na nota)
+> > > **Art. 991, parágrafo único.** Obriga-se perante terceiro tão-somente o sócio ostensivo; e, exclusivamente perante este, o sócio participante, nos termos do contrato social.
+> > > **Art. 993.** O contrato social produz efeito <span class="g-comp">somente entre os sócios</span>, e a eventual inscrição de seu instrumento em qualquer registro <mark style="background:#fff88f">não confere personalidade jurídica à sociedade</mark>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Sociedade em conta de participação]] — **está na nota**; grifei em vermelho "não confere personalidade jurídica" (resumo e texto literal).
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1432-1450` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+
 ### 27/10
 
 > [!calendar]- 📅 27/10/2026 (7 dúvidas · clique para expandir)

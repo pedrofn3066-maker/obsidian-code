@@ -1434,7 +1434,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 
 - **Quem exerce a atividade** (art. 991): a atividade constitutiva do objeto social é exercida <mark style="background:#fff88f">unicamente pelo sócio ostensivo</mark>, em seu nome individual e sob sua própria e exclusiva responsabilidade; os demais (sócios **participantes**) participam dos resultados. Perante terceiro obriga-se **só o ostensivo**; o participante obriga-se exclusivamente perante este, nos termos do contrato (parágrafo único).
 - **Constituição e prova** (art. 992): independe de qualquer formalidade e pode provar-se por **todos os meios de direito**.
-- **Sem personalidade** (art. 993): o contrato produz efeito **somente entre os sócios**, e a inscrição do contrato em qualquer registro **não confere personalidade jurídica**. O sócio participante pode fiscalizar a gestão, mas não pode tomar parte nas relações do ostensivo com terceiros, sob pena de responder solidariamente com ele (parágrafo único).
+- **Sem personalidade** (art. 993): o contrato produz efeito **somente entre os sócios**, e a inscrição do contrato em qualquer registro <mark style="background:rgba(255,0,0,0.25)">**não confere personalidade jurídica**</mark>. O sócio participante pode fiscalizar a gestão, mas não pode tomar parte nas relações do ostensivo com terceiros, sob pena de responder solidariamente com ele (parágrafo único).
 - **Patrimônio e falência** (art. 994): a contribuição do participante constitui com a do ostensivo **patrimônio especial**, que só produz efeitos entre os sócios (§ 1º). A falência do sócio **ostensivo** dissolve a sociedade e liquida a conta, cujo saldo é crédito **quirografário** (§ 2º); a falência do participante submete o contrato às regras dos contratos bilaterais do falido (§ 3º).
 - **Novo sócio** (art. 995): salvo estipulação em contrário, o ostensivo **não pode** admitir novo sócio sem o consentimento expresso dos demais.
 - **Normas subsidiárias** (art. 996): aplicam-se as da sociedade simples; a liquidação segue as normas de prestação de contas da lei processual.
@@ -1447,7 +1447,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 >
 > Art. 992. A constituição da sociedade em conta de participação independe de qualquer formalidade e pode provar-se por todos os meios de direito.
 >
-> Art. 993. O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro não confere personalidade jurídica à sociedade.
+> Art. 993. O contrato social produz efeito somente entre os sócios, e a eventual inscrição de seu instrumento em qualquer registro <mark style="background:rgba(255,0,0,0.25)">não confere personalidade jurídica</mark> à sociedade.
 > Parágrafo único. Sem prejuízo do direito de fiscalizar a gestão dos negócios sociais, o sócio participante não pode tomar parte nas relações do sócio ostensivo com terceiros, sob pena de responder solidariamente com este pelas obrigações em que intervier.
 >
 > Art. 994. A contribuição do sócio participante constitui, com a do sócio ostensivo, patrimônio especial, objeto da conta de participação relativa aos negócios sociais.
