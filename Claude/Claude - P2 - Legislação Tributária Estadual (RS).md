@@ -10,6 +10,20 @@ tags:
 
 ### 28/10
 
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: a quem cabe o imposto (consumo, repartição ou origem) (erro da /aula, lote 10)
+> **Explicação do Tutor:**
+> Duas perguntas em ordem. Derivado de petróleo? Então ==Estado do consumo==. Não é? Olhe o comprador: <span class="g-cond">contribuinte</span>, o imposto é ==repartido entre origem e destino== como nas demais mercadorias; <span class="g-cond">não contribuinte</span>, fica todo na ==origem==. Troquei a regra do contribuinte pela do não contribuinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Destinatário | Imposto cabe a | LC 192, art. 3º |
+> > | --- | --- | --- | --- |
+> > | Derivado de petróleo | qualquer | Estado do consumo | II |
+> > | Não derivado de petróleo | contribuinte (interestadual) | origem e destino, repartido | III |
+> > | Não derivado de petróleo | não contribuinte (interestadual) | Estado de origem | IV |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
 > [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: formulador já é contribuinte, sem equiparação estadual (erro da /aula, lote 9)
 > **Explicação do Tutor:**
 > No monofásico, ==contribuinte== é o produtor, o equiparado e o importador, e o parágrafo único já põe dentro, sem equiparação, o ==formulador por mistura mecânica==, quem produz de forma residual, as centrais petroquímicas e as bases das refinarias. O fato gerador é a <span class="g-cond">saída</span> do estabelecimento dele. Equiparação existe para outros casos e vem por ==deliberação dos Estados e do DF==, nunca por lei de um Estado só.

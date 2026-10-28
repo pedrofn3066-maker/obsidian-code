@@ -29,7 +29,35 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 28/10 13:34 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Não derivado de petróleo vendido a não contribuinte de outro Estado: o imposto fica na origem
+> > (estilo FCC) Uma empresa de São Paulo vende a um adquirente gaúcho **não contribuinte** do ICMS um combustível do rol da LC 192/2022 que **não é derivado de petróleo**. Nessa operação, o ICMS de incidência única cabe:
+> >
+> > (A) ao Rio Grande do Sul, Estado onde ocorre o consumo.
+> > (B) <mark style="background:#affad1">a São Paulo, Estado de origem.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">aos dois Estados, repartido na mesma proporção das demais mercadorias.</mark>
+> > (D) aos dois Estados, em partes iguais.
+> > (E) a nenhum dos dois, pela não incidência sobre combustíveis destinados a outro Estado.
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 3º faz duas perguntas, nesta ordem. **(1) É derivado de petróleo?** Se sim, o imposto é do Estado do <span class="g-comp">consumo</span> (II). **(2) Se não é, quem compra?** <mark style="background:#fff88f">Contribuinte: reparte entre origem e destino</mark>, como nas demais mercadorias (III). <mark style="background:#fff88f">Não contribuinte: fica tudo na <span class="g-comp">origem</span></mark> (IV). Aqui, não derivado de petróleo e comprador não contribuinte: São Paulo.
+> > >
+> > > **(A)** aplica a regra do consumo, que é só dos derivados de petróleo. **(C)** é a regra do comprador **contribuinte** (III). **(D)** a lei não fala em partes iguais. **(E)** o art. 3º, I afasta justamente essa não incidência no monofásico.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (C) copia a redação certa do inciso III, só que para o destinatário errado. É o mesmo par que a FCC cobrou na SEFAZ-MT 2026, Q41. Antes de marcar, olhe o **destinatário**: contribuinte reparte; não contribuinte, origem.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, II a IV (Planalto, transcrito na nota, conferido em 27/10)
+> > > II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;
+> > > III - nas operações interestaduais, <mark style="background:#fff88f">entre contribuintes</mark>, com combustíveis não incluídos no inciso II deste caput, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
+> > > IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, <mark style="background:#fff88f">destinadas a não contribuinte, o imposto caberá ao Estado de origem</mark>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:406`). Grifei em vermelho "destinadas a não contribuinte" e "Estado de origem" no resumo e no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
 > > [!question]- 28/10 13:27 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Formulador já é contribuinte pela própria LC 192, sem equiparação estadual
 > > (estilo FCC) Uma empresa formuladora produz gasolina por mistura mecânica e dá saída do produto do seu estabelecimento para uma distribuidora no mesmo Estado. Segundo a LC 192/2022, a formuladora:
 > >
@@ -657,6 +685,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 > >
 >
