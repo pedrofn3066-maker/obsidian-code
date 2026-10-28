@@ -18,7 +18,7 @@ tags:
 > > | Ponto | ICMS comum (CF, art. 155, § 2º, X, "b") | Monofásico (LC 192, art. 3º, I e II) |
 > > | --- | --- | --- |
 > > | Saída interestadual de combustível derivado de petróleo | não incide | a não incidência não se aplica |
-> > | Quem fica com o imposto | destino, na entrada | Estado do consumo |
+> > | Quem fica com o imposto (derivado de petróleo) | fora do trecho estudado | Estado do consumo |
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]

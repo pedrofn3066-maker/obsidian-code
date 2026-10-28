@@ -42,9 +42,9 @@ tags:
 > > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 B
 > >
 > > > [!success] ✅ Resposta — B
-> > > No ICMS comum, a CF diz que o imposto **não incide** quando petróleo e combustíveis derivados vão para outro Estado; com isso, quem tributa é o Estado de destino, na entrada. No monofásico, a LC 192 <mark style="background:#fff88f">afasta essa não incidência</mark> (art. 3º, I): o imposto é cobrado uma vez só, na saída do produtor, e quem fica com ele é decidido pelo próprio art. 3º (derivado de petróleo: Estado do <span class="g-comp">consumo</span>).
+> > > No ICMS comum, a CF diz que o imposto **não incide** quando petróleo e combustíveis derivados vão para outro Estado. No monofásico, a LC 192 <mark style="background:#fff88f">afasta essa não incidência</mark> (art. 3º, I): o imposto é cobrado uma vez só, na saída do produtor, e quem fica com ele é decidido pelo próprio art. 3º (derivado de petróleo: Estado do <span class="g-comp">consumo</span>).
 > > >
-> > > **(A)** inverte duas coisas: a regra não vale, e mesmo quando valia não mandava o imposto para a origem. **(C)**, **(D)** e **(E)** inventam recortes que a lei não traz (o "manutenção do crédito" é da exportação, art. 155, § 2º, X, "a").
+> > > **(A)** a regra não vale no monofásico, e a origem só fica com o imposto no caso do art. 3º, IV (não derivado de petróleo, destinatário não contribuinte). **(C)**, **(D)** e **(E)** inventam recortes que a lei não traz (o "manutenção do crédito" é da exportação, art. 155, § 2º, X, "a").
 > >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > A FCC cobrou exatamente isso na SEFAZ-GO 2026, Q46: a certa repetia o art. 3º, I e II (sem a não incidência da alínea "b"; imposto do Estado do consumo). Se o monofásico manda o imposto ao consumo, a não incidência interestadual não pode valer.
