@@ -71,6 +71,8 @@ O Pedro utiliza concorrentemente o **Claude Code** (via terminal ou Claudian) e 
 - Em fluxos passo a passo ("faz do 1 ao 6 uma por vez"), faça perguntas curtas e termine com **uma ação recomendada**, de preferência como opção clicável, para ele só confirmar. Isso é preferência de processo: não vai em nota nenhuma.
 - Respostas objetivas. Explique o que fez e o que não deu para verificar.
 - Não faça commit, push nem apague arquivos sem ele pedir.
+- **Divisão do dia (desde 28/10/2026):** na **nuvem** (sessão do Claude Code na web/app) rodam `/aula` e `/tutor`; no **Mac** rodam `/importar-tec` e `/tec-erros`.
+- **Na nuvem, atualize a branch com a `main` antes de gravar qualquer coisa** (`git fetch origin main` e trazer para a branch de trabalho).
 
 ## Armadilhas técnicas
 
