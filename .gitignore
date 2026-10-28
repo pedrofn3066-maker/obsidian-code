@@ -19,3 +19,17 @@ copilot/copilot-conversations/
 
 # detalhes: conversas do Copilot (mudam a cada mensagem)
 Detalhes/copilot/copilot-conversations/
+
+# PDFs novos de material ficam só no Mac (os já versionados continuam no git);
+# a nuvem lê o texto extraído, não o PDF
+MATERIAL/**/*.pdf
+
+# Obsidian: só o que está ativo vai para o git (o resto fica no disco)
+.obsidian/icons/
+.obsidian/themes/*
+!.obsidian/themes/AnuPpuccin/
+.obsidian/plugins/copilot/
+.obsidian/plugins/cloze/
+.obsidian/plugins/flashcards-obsidian/
+.obsidian/plugins/notebook-navigator/
+.obsidian/plugins/obsidian-icon-folder/
