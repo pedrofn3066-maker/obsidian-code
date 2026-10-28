@@ -29,7 +29,35 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 28/10 13:27 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Formulador já é contribuinte pela própria LC 192, sem equiparação estadual
+> > (estilo FCC) Uma empresa formuladora produz gasolina por mistura mecânica e dá saída do produto do seu estabelecimento para uma distribuidora no mesmo Estado. Segundo a LC 192/2022, a formuladora:
+> >
+> > (A) não é contribuinte, porque só a refinaria produz combustível.
+> > (B) <mark style="background:#affad1">é contribuinte, e o fato gerador ocorre na saída do seu estabelecimento.</mark>
+> > (C) é contribuinte, mas o fato gerador ocorre na venda ao consumidor final.
+> > (D) é contribuinte, mas o fato gerador ocorre no desembaraço aduaneiro.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">só é contribuinte se a lei ordinária do seu Estado a equiparar a produtor.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O formulador **já é contribuinte pela própria LC 192**: o parágrafo único do art. 4º diz que o caput <mark style="background:#fff88f">alcança inclusive</mark> quem produz de forma residual, os <span class="g-comp">formuladores</span> por mistura mecânica, as centrais petroquímicas e as bases das refinarias. Não precisa de equiparação. E o fato gerador, numa operação dentro do país, é a <span class="g-cond">saída</span> do estabelecimento do contribuinte (art. 5º, I).
+> > >
+> > > **(A)** ignora o parágrafo único. **(C)** cobra no fim da cadeia, que é justamente o que o monofásico evita. **(D)** desembaraço é só na importação. **(E)** a equiparação existe (art. 6º, § 1º, I), mas é para **outros** casos e vem por **deliberação dos Estados e do DF** (art. 6º, caput), não por lei ordinária de cada Estado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Equiparado" está no art. 4º e tenta a pensar que todo mundo além do produtor precisa ser equiparado. Os quatro do parágrafo único entram direto. E nada no monofásico se decide por lei de um Estado só: alíquota, regulamentação e equiparação passam pela deliberação conjunta (mesma armadilha da (A) da SEFAZ-GO Q46 e do seu erro de 27/10).
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, arts. 4º, 5º, I, e 6º, caput e § 1º, I (Planalto, transcrito na nota, conferido em 27/10)
+> > > Art. 4º São contribuintes do ICMS incidente nos termos desta Lei Complementar o produtor e aqueles que lhe sejam equiparados e o importador dos combustíveis. Parágrafo único. O disposto no caput deste artigo <mark style="background:#fff88f">alcança inclusive</mark> as pessoas que produzem combustíveis de forma residual, <mark style="background:#fff88f">os formuladores de combustíveis por meio de mistura mecânica</mark>, as centrais petroquímicas e as bases das refinarias de petróleo.
+> > > Art. 5º (...) I - da <mark style="background:#fff88f">saída</mark> dos combustíveis de que trata o art. 2º do estabelecimento do contribuinte de que trata o art. 4º desta Lei Complementar, nas operações ocorridas no território nacional;
+> > > Art. 6º Os Estados e o Distrito Federal disciplinarão o disposto nesta Lei Complementar mediante <mark style="background:#fff88f">deliberação</mark> nos termos da alínea g do inciso XII do § 2º do art. 155 da Constituição Federal. § 1º Serão admitidas: I - equiparações a produtores dos combustíveis referidos no art. 2º para fins de incidência do ICMS nos termos desta Lei Complementar;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:426` e `:431`). Grifei em vermelho "formuladores" no resumo e "os formuladores de combustíveis por meio de mistura mecânica" no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
 > > [!question]- 28/10 13:18 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Rol do monofásico: o biodiesel está dentro; o etanol hidratado, fora
 > > (estilo FCC) Segundo a LC 192/2022, o ICMS incide uma única vez, qualquer que seja a finalidade, sobre determinados combustíveis. **Não** integra esse rol:
 > >
@@ -629,6 +657,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 >
 > ---

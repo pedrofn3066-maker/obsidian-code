@@ -10,6 +10,21 @@ tags:
 
 ### 28/10
 
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: formulador já é contribuinte, sem equiparação estadual (erro da /aula, lote 9)
+> **Explicação do Tutor:**
+> No monofásico, ==contribuinte== é o produtor, o equiparado e o importador, e o parágrafo único já põe dentro, sem equiparação, o ==formulador por mistura mecânica==, quem produz de forma residual, as centrais petroquímicas e as bases das refinarias. O fato gerador é a <span class="g-cond">saída</span> do estabelecimento dele. Equiparação existe para outros casos e vem por ==deliberação dos Estados e do DF==, nunca por lei de um Estado só.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Contribuinte pela LC 192? |
+> > | --- | --- |
+> > | Produtor e importador | sim, direto (art. 4º, caput) |
+> > | Formulador, produtor residual, central petroquímica, base de refinaria | sim, direto (art. 4º, parágrafo único) |
+> > | Outros equiparados a produtor | sim, se a deliberação dos Estados e do DF equiparar (art. 6º, § 1º, I) |
+> > | Lei ordinária de um Estado | não cria contribuinte do monofásico |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:426`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
 > [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: rol dos combustíveis de incidência única (erro da /aula, lote 8)
 > **Explicação do Tutor:**
 > O ICMS ==monofásico== vale para três pares: gasolina + ==etanol anidro==, diesel + ==biodiesel== e o GLP (inclusive o derivado do gás natural). O biocombustível entra junto com o fóssil em que é misturado. O ==etanol hidratado== (o da bomba) e o carvão mineral ficam fora: são os distratores da FCC.
