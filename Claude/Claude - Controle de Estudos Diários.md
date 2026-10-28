@@ -22,6 +22,12 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
 >   * **Assunto:** Tutor: conta de participação × sociedade em comum, personalidade (art. 985), gerente e escrituração, com o Palácio "Teatro do Ostensivo".
 >   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (tutor completo).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** LC 123/2006: silêncio do órgão em 60 dias presume a baixa; crédito do não optante depende do destino (comercialização ou industrialização), não do âmbito interestadual (lote 4, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** MEP: ajuste de conversão da investida vai ao AAC no PL, não ao resultado de equivalência (lote 6, 3ª reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 
 > [!calendar]- 📅 27/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

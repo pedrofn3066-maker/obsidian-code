@@ -63,6 +63,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/10
+
+> [!calendar]- 📅 28/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 28/10 09:35 · Contabilidade Geral · Treino de MEP (estilo FCC, item ilustrativo, sem lastro de prova) — ajuste de conversão vai ao PL, não ao resultado de equivalência
+> > No método da equivalência patrimonial, a parcela da investidora no ajuste acumulado de conversão de uma investida no exterior é reconhecida:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no resultado de equivalência patrimonial, na DRE da investidora.</mark>
+> > (B) <mark style="background:#affad1">no Investimento, em contrapartida a ajuste acumulado de conversão no patrimônio líquido da investidora, sem passar pela DRE.</mark>
+> > (C) como receita financeira, na DRE da investidora.
+> > (D) apenas nas demonstrações consolidadas, sem efeito no balanço individual.
+> > (E) como dividendo a receber.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O investimento acompanha **todas** as mutações do PL da investida, mas a DRE da investidora só recebe o **lucro**. O ajuste de conversão da investida, na proporção da participação, mexe no <mark style="background:#fff88f">Investimento em contrapartida ao AAC no PL</mark> da investidora (credor: D Investimento / C AAC; devedor: D AAC / C Investimento). Não passa pelo resultado de equivalência. **Reincidência:** é a 3ª vez no mesmo ponto (09/10, 27/10 e hoje).
+> > >
+> > > **(C)** não é receita financeira. **(D)** tem efeito no balanço individual, no Investimento. **(E)** dividendo é outra mutação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Mutação do PL da investida | Investimento | Contrapartida na investidora |
+> > > | --- | --- | --- |
+> > > | Lucro | ↑ | **DRE** (resultado de equivalência) |
+> > > | Ajuste de conversão | ↑ ou ↓ | **AAC no PL** (não DRE) |
+> > > | Dividendos | ↓ | Dividendos a receber |
+> >
+> > > [!tip] 💡 Macete
+> > > O investimento é o espelho do PL inteiro; a DRE só vê o lucro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] — **está na nota** (linhas de AAC credor/devedor). Sem grifo vermelho: o trecho está em bloco de código, que a regra do grifo não permite marcar.
+> > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2852-2857` (resumo de curso; não achei o CPC 18 em .vault-meta/pdf-md). Erros anteriores: [[ERRO CONTABILIDADE GERAL#27/10]], [[ERRO CONTABILIDADE GERAL#09/10]].
+
 ### 27/10
 
 > [!calendar]- 📅 27/10/2026 (1 dúvida · clique para expandir)

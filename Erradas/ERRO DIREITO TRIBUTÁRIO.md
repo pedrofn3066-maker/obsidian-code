@@ -114,6 +114,76 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 28/10
+
+> [!calendar]- 📅 28/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 28/10 09:27 · Direito Tributário (LC 123/2006) · Treino de baixa da ME/EPP (estilo FCC, item ilustrativo, sem lastro de prova) — silêncio do órgão no prazo: presume-se a baixa
+> > Na LC 123/2006, se o órgão competente não se manifestar no prazo legal para efetivar a baixa dos registros de uma microempresa:
+> >
+> > (A) o pedido considera-se indeferido.
+> > (B) <mark style="background:#affad1">presume-se a baixa dos registros.</mark>
+> > (C) a baixa fica suspensa até a quitação dos débitos tributários.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o empresário deve renovar o pedido no órgão de registro.</mark>
+> > (E) a baixa só pode ser obtida por decisão judicial.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na baixa da ME e da EPP, o <mark style="background:#fff88f">silêncio do órgão vale como baixa</mark>: os órgãos têm <span class="g-prazo">60 dias</span> para efetivá-la e, passado o prazo <span class="g-cond">sem manifestação</span>, presume-se a baixa dos registros (art. 9º, §§ 6º e 7º). O empresário não precisa fazer nada de novo. A presunção não perdoa dívida: o Fisco ainda pode lançar e cobrar depois (§ 4º).
+> > >
+> > > **(A)** inverte o efeito do silêncio. **(C)** a baixa não depende de regularidade tributária (caput). **(D)** não há renovação: o silêncio já resolve. **(E)** não há exigência judicial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar o silêncio da administração como indeferimento ou pendência, quando aqui ele favorece a ME/EPP.
+> >
+> > > [!tip] 💡 Macete
+> > > 60 dias de silêncio = baixa feita. Quem cala, baixa.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 9º, §§ 6º e 7º
+> > > **§ 6º** Os órgãos referidos no caput deste artigo terão o prazo de <span class="g-prazo">60 (sessenta) dias</span> para efetivar a baixa nos respectivos cadastros.
+> > > **§ 7º** Ultrapassado o prazo previsto no § 6º deste artigo <span class="g-cond">sem manifestação do órgão competente</span>, <mark style="background:#fff88f">presumir-se-á a baixa</mark> dos registros das microempresas e a das empresas de pequeno porte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] — **está na nota**; grifei em vermelho "sem manifestação" (resumo e texto literal).
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3371` e `:3422-3423` (LC 123/2006, p. 1).
+>
+> > [!question]- 28/10 09:27 · Direito Tributário (LC 123/2006) · Treino de crédito de ICMS do adquirente não optante (estilo FCC, item ilustrativo, sem lastro de prova) — o que tira o crédito é o destino da mercadoria, não o âmbito da operação
+> > Uma pessoa jurídica não optante pelo Simples Nacional adquire mercadorias de uma ME optante. Em qual situação ela **não** terá direito ao crédito do ICMS sobre essa aquisição?
+> >
+> > (A) Quando a operação for interna.
+> > (B) Quando o vendedor for empresa de pequeno porte, e não microempresa.
+> > (C) <mark style="background:#affad1">Quando a mercadoria se destinar ao uso do próprio adquirente, e não à comercialização ou industrialização.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Quando a operação for interestadual.</mark>
+> > (E) Quando o adquirente apurar o ICMS pelo regime normal de débito e crédito.
+> >
+> > **Marquei:** 🟥 D (com certeza) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O que liga ou desliga o crédito é o **destino da mercadoria**: o não optante tem crédito do ICMS nas aquisições de optante <mark style="background:#fff88f">desde que destinadas à comercialização ou à industrialização</mark>, limitado ao <span class="g-comp">ICMS efetivamente devido pelo optante</span>. Se a mercadoria vai para uso do próprio adquirente, não há crédito. Interna ou interestadual, ME ou EPP: tanto faz. **Ilusão de saber e reincidência:** em 27/10 você errou a mesma ideia ("apenas nas operações interestaduais") e hoje marcou o âmbito interestadual com certeza.
+> > >
+> > > **(A)** e **(D)** a regra não distingue operação interna de interestadual. **(B)** não distingue ME de EPP. **(E)** apurar pelo regime normal é justamente o perfil de quem pode se creditar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Importa? |
+> > > | --- | --- |
+> > > | Destino: comercialização ou industrialização | **sim**: sem isso, não há crédito |
+> > > | Limite | ICMS efetivamente devido pelo optante |
+> > > | Operação interna ou interestadual | **não** |
+> > > | Vendedor ME ou EPP | **não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acrescentar um âmbito ("apenas interestaduais") a uma regra que não tem âmbito. A condição real é o destino da mercadoria.
+> >
+> > > [!tip] 💡 Macete
+> > > Crédito do Simples segue a **mercadoria** (vai ser vendida ou industrializada?), não o **mapa** (de onde veio).
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140/2018, art. 58, § 1º (espelha a LC 123/2006, art. 23, § 1º)
+> > > **§ 1º** As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, terão direito ao crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de ME ou EPP optante pelo Simples Nacional, <mark style="background:#fff88f">desde que destinadas à comercialização ou à industrialização</mark> e observado, como limite, o <span class="g-comp">ICMS efetivamente devido</span> pelas optantes pelo Simples Nacional em relação a essas aquisições, aplicando-se o disposto nos arts. 60 a 62.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] — **está na nota**; grifei em vermelho "desde que destinadas à comercialização ou à industrialização" (texto literal; no resumo o trecho já tinha grifo amarelo e não sobrepus).
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:4188` (Res. CGSN 140, p. 60); erro anterior em [[ERRO DIREITO TRIBUTÁRIO#27/10]].
+
 ### 27/10
 
 > [!calendar]- 📅 27/10/2026 (3 dúvidas · clique para expandir)

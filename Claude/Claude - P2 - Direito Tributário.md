@@ -225,3 +225,38 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]] (`MATERIAS/P2 - Direito Tributário.md:2408`) · seus erros: [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]] (27/10)
+
+### 28/10
+
+> [!question]- 28/10/2026 · Direito Tributário · Baixa da ME/EPP: silêncio do órgão (treino de erro, lote 4)
+> **Pergunta:** o que acontece se o órgão não se manifesta no prazo para efetivar a baixa?
+>
+> **Explicação do Tutor:**
+> O ==silêncio vale como baixa==: os órgãos têm <span class="g-prazo">60 dias</span> (art. 9º, § 6º) e, passado o prazo <span class="g-cond">sem manifestação</span>, presume-se a baixa da ME e da EPP (§ 7º). Não é perdão: o Fisco ainda lança e cobra depois (§ 4º), com responsabilidade solidária dos sócios e administradores no período dos fatos geradores (§ 5º).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Efeito |
+> > | --- | --- |
+> > | Órgão efetiva a baixa em até 60 dias | baixa feita |
+> > | 60 dias sem manifestação | baixa **presumida** |
+> > | Débito anterior descoberto depois | pode ser lançado e cobrado; sócios respondem solidariamente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#28/10]]
+
+> [!question]- 28/10/2026 · Direito Tributário · Crédito de ICMS do não optante: destino × âmbito (treino de erro, lote 4)
+> **Pergunta:** quando o não optante perde o crédito do ICMS na compra de optante?
+>
+> **Explicação do Tutor:**
+> Quando a mercadoria **não** se destina à ==comercialização ou industrialização==. O crédito existe nas aquisições de ME ou EPP optante, com limite no <span class="g-comp">ICMS efetivamente devido pelo optante</span>, e a regra não distingue operação interna de interestadual nem ME de EPP. Errou com certeza, pela 2ª vez seguida no âmbito: ilusão de saber.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Importa? |
+> > | --- | --- |
+> > | Destino: comercialização ou industrialização | sim |
+> > | Interna ou interestadual | não |
+> > | ME ou EPP | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#28/10]]
+

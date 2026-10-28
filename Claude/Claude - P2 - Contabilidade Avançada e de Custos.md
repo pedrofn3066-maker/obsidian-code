@@ -110,3 +110,22 @@ tags:
 > > **Diagnóstico do cofre:** parcial. A seção de DFC (P2:2854) diz "PL > R$ 2 milhões", mas a Lei (art. 176, §6º) dispensa só com PL **inferior**, logo ≥ R$ 2 mi é obrigada. Não conferi o PDF do CPC 26: a lista de demonstrações do conjunto completo vem da tabela do P2 (resumo do guia).
 > > **Recomendação:** corrigir o ">" para "≥" no P2:2854 via /triar-inbox, com o "sim" do Pedro.
 > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2527-2562`, `P1 - Contabilidade Geral.md:150-198` · Lei 6.404 `pdf-md/Lei 6.404compilada.md:1876-1925`
+
+### 28/10
+
+> [!question]- 28/10/2026 · Contabilidade Avançada · MEP: ajuste de conversão × resultado de equivalência (treino de erro, lote 6)
+> **Pergunta:** onde entra a parcela da investidora no ajuste de conversão da investida?
+>
+> **Explicação do Tutor:**
+> O ==investimento espelha o PL inteiro== da investida, mas a DRE só recebe o ==lucro==. O ajuste de conversão, na proporção, vai ao Investimento em contrapartida ao <span class="g-comp">AAC no PL</span> da investidora, sem passar pelo resultado de equivalência. Dividendos baixam o investimento contra Dividendos a Receber. 3ª vez no mesmo ponto (09/10, 27/10, 28/10).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Mutação | Investimento | Contrapartida |
+> > | --- | --- | --- |
+> > | Lucro | ↑ | DRE (REP) |
+> > | Ajuste de conversão | ↑/↓ | AAC no PL |
+> > | Dividendos | ↓ | Dividendos a receber |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] · [[ERRO CONTABILIDADE GERAL#28/10]]
+
