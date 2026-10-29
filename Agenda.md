@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-28
+atualizado: 2026-10-29
 ---
 
 # Agenda
@@ -222,3 +222,23 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (27 e 28/10, /aula)
 > **8 de 12** (67%) em 4 lotes, estilo FCC: 2/3 em cada um. Os 4 erros: **10% × 20%** no IPI-exportações (reincidente de 12/10), **DIFAL contaminando** a venda a não contribuinte (origem, não destino), **CF permite *ad valorem* mas a LC 192 fixa *ad rem*** e **organização das regras do art. 3º** (derivado de petróleo vai ao consumo). Calibração: certeza 3 de 3, sem marca 3 de 4, chute 2 de 5; nenhuma ilusão de saber. Funcionou: quórum, fato gerador, lista do art. 2º e incentivos saíram certos; o quadro geral da LC 192 está em [[Claude - P2 - Legislação Tributária Estadual (RS)]].
+
+## Macroeconomia
+
+**Treinado:** [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]], [[P1 - Macro Economia#Medidas do produto (PIB, PNB, PIL e PNLcf)]], [[P1 - Macro Economia#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] e [[P1 - Macro Economia#- Balanço de Pagamentos;]] (29/10) · **Caderno:** [[ERRO MACRO]] (bloco `29/10`) · **Aula:** [[Claude - P1 - Macro Economia]]
+
+> [!todo] Próxima sessão
+> Abrir revisando os 2 acertos frágeis de hoje: **$PNL_{cf} \equiv \text{Renda Nacional}$** e **Hiato do produto positivo** ($\text{Efetivo} > \text{Potencial} \implies$ pressão inflacionária de alta). Em seguida, entrar direto no **Modelo Keynesiano** (`[[P1 - Macro Economia#Modelo Keynesiano.]]`), atacando os dois erros pendentes do caderno: **multiplicador keynesiano** dos gastos autônomos ($1 / (1 - \text{PMgC})$) e a leitura gráfica da **função consumo** ($C = c_0 + c_1 Y_d$, onde $c_1$ é a inclinação e $c_1 < 1$ gera poupança). Ainda sem treino na /aula: Sistema Monetário, Regimes Cambiais, Curva de Phillips e Dívida Pública/NFSP.
+
+> [!info]- Desempenho (29/10, /aula)
+> **13 de 15** (87%) em 5 lotes, estilo FCC: Balanço de Pagamentos 2/3, Contas Nacionais identidades 2/3, Consolidação 3/3, Medidas do produto 3/3, Deflator do PIB 3/3. Padrão do erro: **distrator intuitivo da FCC** no fluxo circular (achar que exportação "escasseia" produtos, superado no lote seguinte com exportação = injeção). Funcionou: cálculo do deflator implícito (125%, certeza `!`), ajuste fiscal $PIB_{pm} \to PIB_{cf}$ com expurgo de impostos diretos, e a relação de sinais opostos da poupança externa com o saldo em transações correntes atingiu o status de **🎯 dominado**.
+
+## Legislação Tributária Estadual do RS (Lei 6.537/73: infrações e penalidades)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, incisos I e II e §§ 2º e 3º: classificação das infrações, multas, reduções, UPF-RS e documentos fiscais) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]] (7 entradas da Lei 6.537) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Abrir pelas filas de **30/10** e **31/10**: o **mínimo de 30 UPF-RS** (só da saída não tributada ou isenta; nas demais de 10% é 5), a **qualificada por lei** com certeza (3 acertos, todos por chute), as multas de 40/60/100%, a exceção do IPVA e do declarado em guia, as janelas de 50% e 25% da infração formal e a desistência da impugnação (25%, integral em 15 dias). Depois, entrar na **parte 2b** (art. 11, incisos III e IV: livros fiscais, guias e informações). **Ainda sem treino:** documentos em branco com numeração paralela ou impressão não autorizada (250 UPF-RS), extravio (150 UPF-RS), MDF-e e o teto de 75 vezes o mínimo; a UPF-RS em si (art. 6º) e a antecipação de parcelas (art. 10, § 3º); a parte 2c (incisos V e VI), as medidas acauteladoras (arts. 13 a 15) e a equidade (art. 138).
+
+> [!info]- Desempenho (29/10, /aula)
+> **14 de 21** (67%) em 7 lotes, estilo FCC: 2/3, 1/3, 3/3, 2/3, 3/3, 1/3 e 2/3. Os 7 erros foram todos de chute: **número certo na situação errada** (25% × 40%, 50% × 25%, 20% × 25% e o 30 × 5 UPF-RS, duas vezes), **regra geral no lugar da exceção** (tributo declarado em guia) e **data "lógica" no lugar da da lei** (UPF-RS do mês anterior ao do Auto). Calibração no heading: certeza 6 de 6, sem marca 3 de 3, chute 5 de 12. Funcionou: depois do erro, as multas de 40/60/100%, a exceção do declarado, a janela de 25% da formal, a desistência e a base da multa no trânsito saíram certas. Grifos vermelhos na nota (linhas 7539 a 7925).

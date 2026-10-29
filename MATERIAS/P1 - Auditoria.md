@@ -1263,7 +1263,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 - **SPED:** <mark class="prova" style="background:rgba(0,170,170,0.28)">Unifica as atividades de **RECEPÇÃO**, **VALIDAÇÃO**, **ARMAZENAMENTO** e **AUTENTICAÇÃO** de livros e documentos que integram a escrituração contábil e fiscal</mark> dos empresários e das pessoas jurídicas, **inclusive imunes ou isentas,** mediante fluxo **único**, computadorizado, de informações.   
     ⚠️ Este sistema **não dispensa** o empresário e as pessoas jurídicas, inclusive imunes ou isentas, de **manter sob sua guarda e responsabilidade os livros e documentos** na forma e prazos previstos na legislação aplicável.
-- **Usuários do SPED:** _(deverão estabelecer, no âmbito de suas competências, a **obrigatoriedade**, **periodicidade** e **prazos** de apresentação dos livros e documentos)_
+- **<mark style="background:rgba(255,0,0,0.25)">Usuários do SPED</mark>:** _(deverão estabelecer, no âmbito de suas competências, a **obrigatoriedade**, **periodicidade** e **prazos** de apresentação dos livros e documentos)_
     - **Secretaria da Receita Federal** do Ministério da Fazenda.
     - **Administrações tributárias** dos **Estados**, do **Distrito Federal** e dos **Municípios**, mediante **convênio** celebrado com a Secretaria da Receita Federal.
     - **Órgãos e entidades da administração pública federal direta e indireta** que tenham atribuição legal de **regulação**, **normatização**, **controle** e **fiscalização** dos empresários e das pessoas jurídicas, **inclusive imunes ou isentas.**

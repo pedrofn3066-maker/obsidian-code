@@ -245,3 +245,161 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`) · grifado em vermelho
 > > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#21/10]]
+
+
+### 29/10
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Combustíveis fósseis monofásicos: 100% no consumo (LC 192/2022, art. 3º, II)
+> **Pergunta:** erro da `/aula` (lote 1): atribuí o ICMS monofásico de derivado de petróleo (diesel) à refinaria de origem (SP).
+>
+> **Explicação do Tutor:**
+> Nos ==combustíveis derivados de petróleo== (gasolina, diesel, GLP), a regra constitucional e da LC 192/2022 é taxativa: o imposto cabe integralmente ao <span class="g-comp">Estado onde ocorrer o consumo</span>. Não há partilha, não há DIFAL e nada fica no Estado produtor/refinador de origem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo de Combustível | Destinatário | A quem cabe o ICMS monofásico |
+> > | --- | --- | --- |
+> > | **Derivados de petróleo** | Qualquer (contribuinte ou não) | 100% no **Estado de consumo** |
+> > | **Não derivados** (etanol anidro, biodiesel) | Contribuinte | Repartido (origem × destino) |
+> > | **Não derivados** | Não contribuinte | 100% no **Estado de origem** |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · ITCD sobre bens no exterior: inconstitucionalidade sem LC federal (Tema 1093 / Dec. 56.480)
+> **Pergunta:** erro da `/aula` (lote 1): supus competência legislativa plena transitória estadual para tributar bens no exterior.
+>
+> **Explicação do Tutor:**
+> O STF fixou que o art. 155, § 1º, III da CF exige ==Lei Complementar federal== para instituir ITCD com conexão no exterior (doador ou falecido no exterior, ou bens lá situados). O Estado <span class="g-comp">não tem competência plena suplementar</span> (art. 24, § 3º) para isso. Por isso, o RS editou o <span class="g-cond">Decreto nº 56.480/2022</span> revogando as previsões do regulamento gaúcho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Pode cobrar antes de LC federal? | O que fez o RS |
+> > | --- | --- | --- |
+> > | Bens / doador / inventário no Brasil | Sim (leis estaduais válidas) | Mantém cobrança normal |
+> > | Bens ou partes no exterior | **Não** (inconstitucional, Tema 1093) | **Revogou** no regulamento (Dec. 56.480/22) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6367`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: multas das infrações materiais (40/60/100% do tributo)
+> **Pergunta:** erro da `/aula` (lote 7): marquei privilegiada 25%, básica 60%, qualificada 100%.
+>
+> **Explicação do Tutor:**
+> Nas infrações materiais a multa sobe com a gravidade e incide sobre o **tributo devido**: ==privilegiada 40%==, ==básica 60%== e ==qualificada 100%==. O <span class="g-num">25%</span> que eu usei existe na lei, mas é de outro lugar (multa do IPVA ou do declarado em guia, se inscrito em Dívida Ativa; redução da multa na desistência da impugnação).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Classificação | Quando é | Multa (do tributo devido) |
+> > | --- | --- | --- |
+> > | **Privilegiada** | o infrator se antecipa e informa tudo ao fiscal | 40% |
+> > | **Básica** | não é qualificada nem privilegiada | 60% |
+> > | **Qualificada** | fraude, conluio, simulação, falsificação | 100% |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7539`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: multa de 40/60/100% não vale para IPVA nem para tributo declarado em guia ou confissão
+> **Pergunta:** erro da `/aula` (lote 8): marquei que a multa percentual se aplica integralmente ao tributo declarado em termo de confissão.
+>
+> **Explicação do Tutor:**
+> O 40/60/100% é para o tributo que o Fisco apura. Se o tributo é de ==IPVA== ou já foi <span class="g-cond">declarado em guia informativa ou termo de confissão</span>, a tabela sai e vale a ==multa moratória== (a comum, se pago antes da Dívida Ativa; <span class="g-num">25% do imposto</span>, se já inscrito).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação do tributo | Multa | Base |
+> > | --- | --- | --- |
+> > | Apurado pelo Fisco (Auto) | 40% / 60% / 100% | privilegiada / básica / qualificada |
+> > | IPVA ou declarado em guia/confissão, pago antes da Dívida Ativa | moratória comum | art. 71 |
+> > | IPVA ou declarado, já inscrito em Dívida Ativa | 25% do imposto | art. 9º, § 2º, b |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7539`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: redução da multa da infração formal depois do 30º dia (25%)
+> **Pergunta:** erro da `/aula` (lote 8): marquei 50% para a formal paga depois do 30º dia e antes da Dívida Ativa.
+>
+> **Explicação do Tutor:**
+> A infração formal tem só duas janelas: <span class="g-num">50%</span> da multa em até 30 dias da notificação e ==25%== depois do 30º dia e antes da inscrição em Dívida Ativa. O 50% que marquei é da janela anterior; 30%, 20% e 10% são da infração **material**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quando se paga | Material | Formal |
+> > | --- | --- | --- |
+> > | Até 30 dias da notificação, à vista | 50% | 50% |
+> > | Depois do 30º dia, antes da Dívida Ativa, à vista | 30% | **25%** |
+> > | Depois do 30º dia, parcelado (até 12 / 13 a 24 / 25 a 36) | 20% / 15% / 10% | — |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7547`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: desistência da impugnação (25%, integral em 15 dias, sem outra redução)
+> **Pergunta:** erro da `/aula` (lote 10): marquei parcelar em 36 vezes com 20% para quem desiste da impugnação.
+>
+> **Explicação do Tutor:**
+> Quem desiste antes do julgamento tem desconto **próprio**: <span class="g-num">25%</span> da multa da parte desistida, <span class="g-prazo">pagamento integral em até 15 dias da homologação</span>, ==sem outra redução==. O 20% do parcelamento de 25 a 36 parcelas é de quem paga o Auto sem impugnar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Desconto na multa | Condição |
+> > | --- | --- | --- |
+> > | Paga sem impugnar, à vista, até 30 dias | 50% | prazo do Auto |
+> > | Paga sem impugnar, parcelado em 25 a 36, até 30 dias | 20% | parcelas nos vencimentos |
+> > | Impugnou e desistiu antes do julgamento | 25% | integral em 15 dias da homologação; sem outra redução |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7548`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: não exibir todos os documentos no trânsito (5% só dos não exibidos)
+> **Pergunta:** erro da `/aula` (lote 12): marquei 5% da carga toda, mínimo de 30 UPF-RS.
+>
+> **Explicação do Tutor:**
+> A multa recai só sobre as mercadorias dos ==documentos não exibidos de imediato==: <span class="g-num">5%</span> do valor delas, <span class="g-num">mín. 5 UPF-RS</span>. Apresentar os restantes depois <span class="g-cond">não afasta</span> a multa. O 30 UPF-RS que usei é o mínimo de outra infração.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Infração formal (documento fiscal) | Percentual | Mínimo |
+> > | --- | --- | --- |
+> > | Não emitir documento de entrada | 10% | 5 UPF-RS |
+> > | Não emitir documento de saída não tributada ou isenta | 10% | 30 UPF-RS |
+> > | **Não exibir todos os documentos no trânsito** | **5% (só dos não exibidos)** | **5 UPF-RS** |
+> > | Transportar mercadoria própria sem documento | 10% | 5 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7688`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: UPF-RS das multas formais (mês anterior ao do Auto)
+> **Pergunta:** erro da `/aula` (lote 12): marquei a UPF-RS do mês da infração.
+>
+> **Explicação do Tutor:**
+> Para aplicar as multas das infrações formais usa-se a UPF-RS ==do mês imediatamente anterior ao da lavratura do Auto de Lançamento==. A referência é o **Auto**, não a data da infração, da notificação ou do pagamento. Há ainda um teto: cada multa não passa de <span class="g-num">75 vezes</span> o seu mínimo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data candidata | A lei adota? |
+> > | --- | --- |
+> > | Mês da infração | não |
+> > | Mês anterior ao da lavratura do Auto | **sim** |
+> > | Mês da notificação ou do pagamento | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7720`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+> [!question]- 29/10/2026 · Legislação Tributária Estadual (RS) · Lei 6.537/73: não emitir documento de saída não tributada ou isenta (10%, mín. 30 UPF-RS)
+> **Pergunta:** erro da `/aula` (lote 13): marquei transportar mercadoria própria sem documentação para a multa de 10%, mínimo de 30 UPF-RS.
+>
+> **Explicação do Tutor:**
+> O 10% com ==mínimo de 30 UPF-RS== é de quem **não emite o documento de saída** (ou de prestação) de operação não tributada, isenta ou com tributo já pago. As outras infrações de 10% (entrada sem documento, mercadoria própria sem documentação) têm mínimo de <span class="g-num">5 UPF-RS</span>.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Infração formal (documentos) | Percentual | Mínimo |
+> > | --- | --- | --- |
+> > | Não emitir documento de entrada | 10% | 5 UPF-RS |
+> > | **Não emitir documento de saída não tributada ou isenta** | **10%** | **30 UPF-RS** |
+> > | Transportar mercadoria própria sem documentação | 10% | 5 UPF-RS |
+> > | Emitir com emenda, rasura ou informação incorreta | 5% | 5 UPF-RS |
+> > | Emitir documento sem operação efetiva | 20% | 10 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]

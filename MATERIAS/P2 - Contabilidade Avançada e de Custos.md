@@ -350,8 +350,8 @@ Requisitos formais que a lei impõe à escrituração — cada um já foi enunci
 
 |                         | **Razão**                                              | **Diário**                                                          |
 | ----------------------- | ------------------------------------------------------ | ------------------------------------------------------------------- |
-| Unidade de registro     | **conta** contábil                                     | **lançamento**                                                      |
-| Registro e autenticação | **DISPENSA**                                           | **REQUER**                                                          |
+| Unidade de registro     | <mark style="background:rgba(255,0,0,0.25)">**conta** contábil</mark>                                     | <mark style="background:rgba(255,0,0,0.25)">**lançamento**</mark>                                                      |
+| Registro e autenticação | <mark style="background:rgba(255,0,0,0.25)">**DISPENSA**</mark>                                           | <mark style="background:rgba(255,0,0,0.25)">**REQUER**</mark>                                                          |
 | Obrigatoriedade         | facultativo (obrigatório p/ IRPJ e Res. CFC 1.330)     | **obrigatório** (Código Civil)                                      |
 | Natureza                | principal, **sistemático**                             | principal, **cronológico**                                          |
 | Conteúdo                | título · data · histórico · débito/crédito · **saldo** | local e data · conta creditada · conta debitada · histórico · valor |

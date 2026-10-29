@@ -80,6 +80,36 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/10
+
+> [!calendar]- 📅 29/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 29/10 16:57 · Auditoria · Treino de SPED (estilo FCC, item ilustrativo, sem lastro de prova) — Decreto 6.022/2007: usuários × quem entrega os livros
+> > De acordo com o Decreto nº 6.022/2007, que institui o Sistema Público de Escrituração Digital (SPED), são legalmente qualificados como usuários do sistema:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">todos os contribuintes e empresários mercantis obrigados a apresentar periodicamente livros contábeis e fiscais.</mark>
+> > (B) os microempresários e empresas de pequeno porte optantes pelo regime simplificado de arrecadação.
+> > (C) <mark style="background:#affad1">a Receita Federal, as administrações tributárias de Estados, DF e Municípios mediante convênio, e órgãos federais com atribuição de fiscalização ou regulação.</mark>
+> > (D) as entidades de classe de âmbito nacional representativas dos contabilistas e auditores independentes.
+> > (E) exclusivamente os órgãos da administração tributária da União e dos Estados, vedado o acesso aos Municípios.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > Os usuários legais do SPED são exclusivamente os órgãos públicos fiscalizadores e reguladores: a Receita Federal, as administrações tributárias de Estados, DF e Municípios (mediante convênio) e órgãos federais de regulação/fiscalização. Contribuintes e empresários são os sujeitos passivos obrigados a apresentar os livros, não são "usuários" do sistema.
+> >
+> > > [!warning] Pegadinha
+> > > **Reincidência:** troca de **quem usa** por **quem entrega**. Você considerou quem envia a obrigação como usuário do sistema.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto nº 6.022/2007, art. 2º
+> > > Art. 2º São usuários do Sped:
+> > > I - a Secretaria da Receita Federal do Ministério da Fazenda;
+> > > II - as administrações tributárias dos Estados, do Distrito Federal e dos Municípios, mediante convênio celebrado com a Secretaria da Receita Federal; e
+> > > III - os órgãos e as entidades da administração pública federal direta e indireta que tenham atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas, inclusive imunes ou isentas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1266-1269` e `Decreto nº 6.022/2007, art. 2º`
+
 ### 24/10
 
 > [!calendar]- 📅 24/10/2026 (2 dúvidas · clique para expandir)

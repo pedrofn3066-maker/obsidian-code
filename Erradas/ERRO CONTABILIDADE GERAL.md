@@ -30,6 +30,7 @@ tags:
   - **Custos de transação em empréstimos (CPC 08, #3847031):** Marquei custos de transação como despesa financeira imediata na DRE no ato da captação. Custo de transação **nunca** é despesa direta na captação: é deduzido do passivo inicial (conta retificadora do passivo) e apropriado ao resultado pela **taxa efetiva** ao longo do contrato.
   - **Histórico e cálculo das reservas de lucros (#3365913 e #3846744):** Em #3365913 achei que a reversão de contingência era inovação da Lei 11.638/2007 (já constava desde 1976 no art. 195, § 2º; a Lei 11.638 introduziu o **art. 195-A**, criando a Reserva de Incentivos Fiscais). Em #3846744 calculei os dividendos sem excluir a parcela retida na Reserva de Incentivos Fiscais, contrariando o art. 195-A c/c art. 202, I.
 - **MEP: o que passa pela DRE e o que só mexe no investimento (caderno C04 CTBGA Ninja - Guruja, 27/10/2026):** 2º erro seguido no mesmo ponto (antes #4122772, 09/10; agora #3846339, FCC). Marquei R$ 360.000 de equivalência (D), que é 60% × (800.000 − 200.000): pus o ajuste de conversão (ORA) dentro do resultado de equivalência. O **REP é só a parcela do lucro** (60% × 800.000 = 480.000); o ORA da investida altera o saldo do investimento, mas tem contrapartida em ORA/PL da investidora, **não passa pela DRE**; dividendos baixam o investimento e não são receita. Ordem de resolução: (1) investimento inicial = preço pago (ágio dentro do saldo, sem amortizar); (2) uma linha por mutação do PL da investida × %; (3) só então separar o que é REP. Distratores da FCC: (C) esquece os dividendos, (E) é a variação líquida do investimento, (A) é só 60% do valor justo, sem o goodwill. A ponte com o cofre existe em [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], mas falta o exemplo com ágio, ORA e dividendos juntos.
+- **Razão × Diário e lei tributária na escrituração (29/10, `/aula`, 2ª rodada depois de 12/10):** troquei de novo unidade de registro (conta × lançamento) e autenticação (Razão dispensa, Diário requer), e mandei a lei tributária para a escrituração mercantil com nota explicativa (ela vai **exclusivamente** em livros ou registros auxiliares). Fixe os pares: Razão = conta, sistemático, dispensa autenticação; Diário = lançamento, cronológico, requer. Voltou no lote 15, no item em que o livro vinha **descrito** e eu tinha de dar o nome (Diário = cada operação, na ordem do tempo; Razão = por conta, com saldo): parta da descrição, não do nome.
 
 ---
 
@@ -62,6 +63,104 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 29/10
+
+> [!calendar]- 📅 29/10/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 29/10 17:29 · Contabilidade Geral · Treino de Escrituração (Lei 6.404/76) (estilo FCC, item ilustrativo, sem lastro de prova) — lei tributária que prescreve método diferente vai só em livros ou registros auxiliares
+> > Segundo a Lei das Sociedades por Ações, as disposições da lei tributária que prescrevam métodos ou critérios contábeis diferentes devem ser observadas pela companhia:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">na própria escrituração mercantil, com indicação em nota explicativa.</mark>
+> > (B) na própria escrituração mercantil, desde que os efeitos sejam relevantes.
+> > (C) em substituição ao regime de competência.
+> > (D) <mark style="background:#affad1">exclusivamente em livros ou registros auxiliares, sem modificação da escrituração mercantil e das demonstrações reguladas pela Lei.</mark>
+> > (E) em registros auxiliares, desde que modifiquem a escrituração mercantil.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai <span class="g-cond">exclusivamente em livros ou registros auxiliares</span>, sem tocar na escrituração mercantil nem nas demonstrações da Lei.
+> > >
+> > > **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 12/10: confundir o aviso em **nota explicativa** (mudança de método) com o destino da **lei tributária** (registros auxiliares, nunca a escrituração mercantil).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/76, art. 177, § 2º
+> > > § 2º A companhia observará <mark style="background:#fff88f">exclusivamente em livros ou registros auxiliares</mark>, <mark style="background:#fff88f">sem qualquer modificação da escrituração mercantil</mark> e das demonstrações reguladas nesta Lei, as disposições da lei tributária, ou de legislação especial sobre a atividade que constitui seu objeto, que prescrevam, conduzam ou incentivem a utilização de métodos ou critérios contábeis diferentes ou determinem registros, lançamentos ou ajustes ou a elaboração de outras demonstrações financeiras.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:326-346`) — **não está na nota**: ela traz o caput e o § 1º do art. 177, mas não o § 2º. Sem grifo vermelho (nada a grifar); fica para o `/triar-inbox` ou o `/absorver-pdf`.
+> > > **Fonte:** Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).
+>
+> > [!question]- 29/10 17:29 · Contabilidade Geral · Treino de Livros contábeis (estilo FCC, item ilustrativo, sem lastro de prova) — Razão tem a conta como unidade de registro e o Diário o lançamento
+> > No Livro Razão a unidade de registro é ___ e, no Livro Diário, é ___. As lacunas são preenchidas, respectivamente, por:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o lançamento; a conta.</mark>
+> > (B) o saldo; o lançamento.
+> > (C) <mark style="background:#affad1">a conta; o lançamento.</mark>
+> > (D) a conta; o histórico.
+> > (E) o título; a data.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O Razão organiza o registro **por conta** contábil (cada conta com o seu saldo); o Diário registra **cada lançamento**, na ordem em que acontece. Você inverteu os dois.
+> > >
+> > > **(B)**, **(D)** e **(E)** usam campos do conteúdo (saldo, histórico, título, data), que não são a unidade de registro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 12/10 (3 erros no mesmo drill): a troca entre Razão e Diário é a pegadinha clássica. Fixe o par: **Razão = conta**; **Diário = lançamento**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:353`) — grifado em vermelho "conta" e "lançamento".
+> > > **Fonte:** nota (resumo de curso, TEC · Escrituração, pp. 12–24); baseado só na nota; o PDF do TEC não está no cofre.
+>
+> > [!question]- 29/10 17:29 · Contabilidade Geral · Treino de Livros contábeis (estilo FCC, item ilustrativo, sem lastro de prova) — Razão e Diário: unidade de registro, ordem e autenticação trocadas
+> > Quanto à ordem e à autenticação, os livros Razão e Diário se distinguem porque:
+> >
+> > (A) o Razão é cronológico e requer autenticação; o Diário é sistemático e a dispensa.
+> > (B) <mark style="background:#affad1">o Razão é sistemático e dispensa registro e autenticação; o Diário é cronológico e as requer.</mark>
+> > (C) ambos são cronológicos, mas só o Diário requer autenticação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o Razão é sistemático e requer autenticação; o Diário é cronológico e a dispensa.</mark>
+> > (E) ambos dispensam autenticação, por serem livros principais.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A **ordem** você acertou: Razão <span class="g-comp">sistemático</span> (organizado por contas), Diário <span class="g-comp">cronológico</span> (só a ordem do tempo). O que escapou foi a **autenticação**: o Razão <span class="g-cond">dispensa</span> registro e autenticação; o Diário, que é o livro obrigatório, <span class="g-cond">requer</span>.
+> > >
+> > > **(A)** inverte a ordem e a autenticação. **(C)** o Razão não é cronológico. **(E)** só o Razão dispensa; o Diário requer.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ligue a autenticação à **obrigatoriedade**: o Diário é obrigatório (Código Civil), então requer registro e autenticação; o Razão é facultativo (obrigatório para IRPJ), então dispensa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:354`) — grifado em vermelho "DISPENSA" e "REQUER".
+> > > **Fonte:** nota (resumo de curso, TEC · Escrituração, pp. 12–24); baseado só na nota; o PDF do TEC não está no cofre.
+>
+> > [!question]- 29/10 17:38 · Contabilidade Geral · Treino de Livros contábeis (estilo FCC, item ilustrativo, sem lastro de prova) — Razão tem a conta como unidade de registro e o Diário o lançamento
+> > O livro em que cada operação é registrada como um lançamento, na ordem em que ocorre, e o livro em que os registros são agrupados por conta, com o respectivo saldo, são, respectivamente:
+> >
+> > (A) <mark style="background:#affad1">Diário; Razão.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Razão; Diário.</mark>
+> > (C) Diário; Caixa.
+> > (D) Razão; Caixa.
+> > (E) Caixa; Diário.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > **Cada operação, na ordem do tempo, como um lançamento** é o <span class="g-comp">Diário</span> (cronológico, unidade de registro: o lançamento). **Registros agrupados por conta, com o saldo** é o <span class="g-comp">Razão</span> (sistemático, unidade de registro: a conta). Você inverteu os dois, de novo.
+> > >
+> > > **(C)**, **(D)** e **(E)** trazem o Caixa, que é livro **auxiliar**: registra só fatos com movimentação financeira, não todas as operações.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve o livro sem dar o nome. Parta da descrição: "cada operação, na ordem em que ocorre" é o **Diário**; "agrupado por conta, com saldo" é o **Razão**. Terceira vez que a troca pega (12/10, lote 14 e agora), mesmo com os pares certos nos outros itens do lote.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:351-357`) — já estava grifado em vermelho ("conta" e "lançamento"); reincidência, não dupliquei.
+> > > **Fonte:** nota (resumo de curso, TEC · Escrituração, pp. 12–24); baseado só na nota; o PDF do TEC não está no cofre.
 
 ### 28/10
 

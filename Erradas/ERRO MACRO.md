@@ -65,6 +65,68 @@ No balancete do Banco Central, quando temos **aumento na conta de reservas inte
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 29/10
+
+> [!calendar]- 📅 29/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 29/10 06:00 · Macroeconomia · Treino de balanço de pagamentos, lote 2 (estilo FCC, item ilustrativo, sem lastro de prova) — a entrada de investimento externo não aumenta as reservas por si só; quem as move é o saldo do BP
+> > Uma empresa estrangeira instala uma fábrica no país, e a entrada de investimento direto é registrada. Em relação às reservas internacionais, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">aumentam necessariamente, pois a conta financeira recebeu o investimento.</mark>
+> > (B) diminuem necessariamente, pois o investimento é um passivo externo.
+> > (C) <mark style="background:#affad1">a variação das reservas depende do saldo do BP como um todo, e o investimento é apenas uma subconta da conta financeira.</mark>
+> > (D) não se alteram nunca, pois as reservas só mudam por transações correntes.
+> > (E) aumentam apenas se o investimento for em carteira, e não direto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O investimento direto é só <mark style="background:#fff88f">uma subconta da conta financeira</mark>. As reservas são a conta "caixa" do BP e só variam pelo <mark style="background:#fff88f">saldo do BP</mark> (transações correntes + conta capital + erros e omissões − conta financeira sem as reservas): se esse saldo é positivo, há aquisição líquida de reservas.
+> > >
+> > > **(A)** liga entrada de investimento a aumento garantido de reservas, e não há essa relação necessária. **(B)** inverte o sentido sem base: ser passivo externo não reduz reserva. **(D)** troca o saldo do BP (que inclui capital, financeira e erros e omissões) por só as transações correntes. **(E)** faz o tipo de investimento decidir; o que decide é o saldo total.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que acontece | Onde registra | Efeito nas reservas |
+> > > | --- | --- | --- |
+> > > | Entra investimento externo | subconta da conta financeira | nenhum automático |
+> > > | Saldo do BP positivo | TC + CC + EO − CF* > 0 | aquisição líquida de reservas |
+> > > | Reservas (ativos de reserva) | conta "caixa" do BP | variam pelo saldo do BP |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler "entrou dinheiro na conta financeira" como "as reservas subiram". É a mesma pegadinha da questão CEBRASPE/TCE-SC da nota (investimentos externos × reservas).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]] — **está na nota**; grifei em vermelho "as reservas dependem do saldo do BP" (linha 489).
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:489` e PDF cap. 12, p. 44–46 (`.vault-meta/pdf-md/12.  Exportações e importações, bala.md`).
+>
+> > [!question]- 29/10 12:58 · Macroeconomia · Treino de contas nacionais, lote 4 (estilo FCC, item ilustrativo, sem lastro de prova) — Fluxo circular ampliado: importação é vazamento, exportação alimenta o fluxo
+> > No modelo ampliado do fluxo circular da renda, considerando a interação entre famílias, empresas, governo e setor externo, sob a ótica do equilíbrio macroeconômico entre vazamentos e injeções:
+> >
+> > (A) as importações atuam como injeções de renda, visto que ampliam o volume de bens disponíveis no mercado doméstico.
+> > (B) a poupança privada, a tributação líquida e as exportações constituem o conjunto de vazamentos da renda agregada.
+> > (C) <mark style="background:#affad1">os investimentos, os gastos governamentais e as exportações representam injeções de demanda que alimentam o fluxo de renda.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">as exportações geram retração da atividade produtiva local ao transferirem bens físicos para fora das fronteiras.</mark>
+> > (E) a tributação líquida atua como injeção autônoma de recursos, ao passo que as compras do governo representam vazamentos.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As **injeções** no fluxo circular da renda correspondem à demanda que adiciona recursos ao circuito doméstico: <mark style="background:#fff88f">investimentos (I), gastos do governo (G) e exportações (X)</mark>. Os **vazamentos** correspondem à renda que deixa de circular internamente na produção de bens de consumo imediato: <span class="g-cond">poupança (S), tributos (T) e importações (M)</span>.
+> > >
+> > > **(D)** é a pegadinha clássica em que você já havia caído em 28/10 (ALAP 2020): as exportações **não** geram retração nem empobrecem a economia por "escassear" bens; ao contrário, representam despesa realizada pelo resto do mundo com a nossa produção, remunerando fatores locais e alimentando a renda agregada ($X$ entra somando na demanda agregada). **(A)** importação remunera o exterior, logo é vazamento. **(B)** exportação é injeção, não vazamento. **(E)** tributação drena renda (vazamento) e compras públicas adicionam demanda (injeção).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de ontem (28/10): achar que exportação é negativa porque tira produto físico do país. Em macroeconomia e contas nacionais, exportação traz dinheiro externo para as empresas nacionais ($X$ é injeção de demanda e renda).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fluxo | Variáveis | Efeito no circuito interno |
+> > > | --- | --- | --- |
+> > > | **Injeções** | Investimento ($I$), Gastos Públicos ($G$), Exportações ($X$) | Adicionam demanda e expandem a renda |
+> > > | **Vazamentos** | Poupança Privada ($S$), Tributos Líquidos ($T$), Importações ($M$) | Drenam renda do consumo local |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] (`MATERIAS/P1 - Macro Economia.md:135` e `:142`) — grifei em vermelho "X soma porque é despesa do resto do mundo com a nossa produção".
+> > > **Fonte:** nota `P1 - Macro Economia.md:135`; PDF Estratégia, cap. 11, p. 18-24.
+
 ### 28/10
 
 > [!calendar]- 📅 28/10/2026 (10 dúvidas · clique para expandir)

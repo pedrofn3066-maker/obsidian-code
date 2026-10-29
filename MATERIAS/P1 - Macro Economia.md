@@ -132,7 +132,7 @@ Versão simplificada: todo o capital como um só, remunerado com lucro. <mark>Y 
 | Governo | G — gastos do governo |
 | Resto do mundo | X − M — exportações menos importações |
 
-<mark>D = C + I + G + X − M</mark>. M entra com sinal negativo porque importação é produção do resto do mundo; X soma porque é despesa do resto do mundo com a nossa produção. Na economia fechada, absorção = despesa; na aberta, a diferença é X − M.
+<mark>D = C + I + G + X − M</mark>. M entra com sinal negativo porque importação é produção do resto do mundo; <mark style="background:rgba(255,0,0,0.25)">X soma porque é despesa do resto do mundo com a nossa produção</mark>. Na economia fechada, absorção = despesa; na aberta, a diferença é X − M.
 
 > [!info]- Ponte
 > [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] — produto medido a preços correntes × constantes. [[#Modelo Keynesiano.]] — D = C + I + G + X − M é a demanda agregada que esse modelo usa.
@@ -213,12 +213,28 @@ Quatro pares de termos a separar: <mark>interno × nacional</mark>, <mark>bruto 
 
 Quanto maiores os impostos líquidos, maior a diferença entre PIBpm e PIBcf.
 
-> [!tip]- Lupa: PIB a preços de mercado × a custo de fatores
-> **A ideia em uma frase.** O PIBpm é o que o consumidor paga (com imposto indireto dentro e subsídio fora); o PIBcf é só o que remunera os fatores de produção.
+| Característica | Preços de Mercado (PIBpm) | Custo de Fatores (PIBcf) |
+| --- | --- | --- |
+| **Ponto de vista** | Comprador / consumidor (preço de vitrine) | Produtor / fatores de produção (trabalho e capital) |
+| **Composição** | C + I + G + (X − M) (demanda agregada) | Salários (s) + juros (j) + lucros (l) + aluguéis (a) |
+| **Ajuste fiscal** | Contém impostos indiretos e deduz subsídios | Livre de impostos indiretos e com subsídios somados |
+| **Finalidade** | Medir o dispêndio, poder de compra e tamanho bruto da economia | Medir a geração real de renda, produtividade e repartição funcional |
+| **Depuração** | Menos depurado (inclui a distorção fiscal do governo) | **Mais depurado** (mede a renda pura gerada pelos fatores) |
+
+> [!tip]- Lupa: PIB a preços de mercado × a custo de fatores (por que o cf é mais depurado?)
+> **A ideia em uma frase.** O PIBpm é o preço de vitrine que o consumidor paga (com imposto dentro e subsídio fora); o PIBcf é a renda pura que remunera quem produziu.
 >
-> **Passo a passo.** Parta do PIBpm, tire os impostos indiretos e devolva os subsídios. Exemplo ilustrativo (sem lastro): PIBpm = 1.000, impostos indiretos = 150, subsídios = 30 → PIBcf = 1.000 − 150 + 30 = 880 (impostos líquidos = 120; 880 + 120 = 1.000).
+> **Para que serve cada um.** O PIBpm serve para medir o dispêndio da sociedade e o volume financeiro transacionado (é o PIB padrão divulgado no noticiário). O PIBcf serve para medir a capacidade produtiva real e como a renda se distribui entre trabalhadores (salários) e donos de capital (lucros, juros, aluguéis).
 >
-> **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark>a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas: inverter o sinal do subsídio e achar que imposto direto entra na diferença entre as duas medidas.
+> **Por que o custo de fatores é mais depurado.** Os impostos indiretos e subsídios são interferências artificiais do Estado sobre os preços. Se o governo aumentar alíquotas de tributos amanhã, o PIBpm cresce sem que a economia tenha produzido uma unidade física a mais. O PIBcf "limpa" essa maquiagem tributária, revelando apenas a remuneração dos fatores. Por isso, ao se buscar a **Renda Nacional**, a medida canônica é o **PNLcf** (produto nacional, líquido de depreciação e a custo de fatores).
+>
+> **Passo a passo com valores.** Parta do PIBpm, retire os impostos indiretos e devolva os subsídios. Exemplo ilustrativo (sem lastro):
+> - Garrafa vendida na vitrine por R$ 100 (PIBpm).
+> - Impostos indiretos embutidos = R$ 15; subsídio concedido pelo governo = R$ 5.
+> - PIBcf = 100 − 15 + 5 = R$ 90 (impostos líquidos = 15 − 5 = 10; logo 90 + 10 = 100).
+> - Exemplo agregado: PIBpm = 1.000, impostos indiretos = 150, subsídios = 30 → PIBcf = 1.000 − 150 + 30 = 880.
+>
+> **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark>a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas: inverter o sinal do subsídio e achar que imposto direto entra na diferença entre as duas medidas (imposto de renda e IPTU incidem sobre a renda das famílias depois, nunca entram na conversão entre pm e cf).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — CEBRASPE: "a soma da remuneração dos fatores de produção é o PIB a custo de fatores". [[#Conceitos e Identidades Macroeconômicos]] — Y = s + j + l + a.
@@ -486,7 +502,7 @@ Os atrasados (pagamentos que o país deveria ter feito e não fez) e os emprést
 2. <mark>TC + CC + EO = CF</mark>.
 3. Separando ativos de reserva da conta financeira (CF*): <mark>TC + CC + EO − CF* = ativos de reserva</mark>. O lado esquerdo é o que se chama "saldo do BP": se positivo, há aquisição líquida de reservas. Na metodologia atual o saldo do BP é zero, mas bancas e economistas ainda usam esse nome.
 
-CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva de estímulo às exportações e substituição de importações" — Errado (S_ext = −(X − M + RP + RS) diminui com mais exportações e menos importações). CEBRASPE/TCE-SC: "entrada de investimentos externos implica aumento das reservas" — Errado (investimentos externos são só uma subconta da conta financeira; as reservas dependem do saldo do BP).
+CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva de estímulo às exportações e substituição de importações" — Errado (S_ext = −(X − M + RP + RS) diminui com mais exportações e menos importações). CEBRASPE/TCE-SC: "entrada de investimentos externos implica aumento das reservas" — Errado (investimentos externos são só uma subconta da conta financeira; <mark style="background:rgba(255,0,0,0.25)">as reservas dependem do saldo do BP</mark>).
 
 > [!tip]- Lupa: do saldo em transações correntes à variação das reservas
 > **A ideia em uma frase.** O que falta nas transações correntes é financiado pelo resto do mundo; o que sobra ou falta depois de tudo vira variação de reservas.

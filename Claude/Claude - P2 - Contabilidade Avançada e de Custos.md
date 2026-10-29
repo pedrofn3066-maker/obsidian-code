@@ -129,3 +129,55 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] · [[ERRO CONTABILIDADE GERAL#28/10]]
 
+### 29/10
+
+> [!question]- 29/10/2026 · Contabilidade Geral · Escrituração: lei tributária só em livros ou registros auxiliares (Lei 6.404, art. 177, § 2º)
+> **Pergunta:** erro da `/aula` (lote 14, reincidência de 12/10): marquei que a lei tributária vai na escrituração mercantil, com nota explicativa.
+>
+> **Explicação do Tutor:**
+> A escrituração oficial **não muda** por causa da lei tributária: o que ela exige de diferente vai ==exclusivamente em livros ou registros auxiliares==, sem modificar a escrituração mercantil. A **nota explicativa** é de outro instituto: a mudança de método da própria companhia com efeito relevante (§ 1º).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Onde vai |
+> > | --- | --- |
+> > | Companhia muda método ou critério, efeito relevante | indica **em nota** e ressalta os efeitos (§ 1º) |
+> > | Lei tributária prescreve método diferente | **só livros ou registros auxiliares** (§ 2º) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] · o § 2º **não está na nota**
+> > **Seus erros:** [[ERRO CONTABILIDADE GERAL#29/10]]
+
+> [!question]- 29/10/2026 · Contabilidade Geral · Razão × Diário: unidade de registro, ordem e autenticação
+> **Pergunta:** erros da `/aula` (lote 14, reincidência de 12/10): troquei a unidade de registro (Razão = lançamento) e a autenticação (Razão requer, Diário dispensa).
+>
+> **Explicação do Tutor:**
+> Razão = ==conta==, sistemático, **dispensa** registro e autenticação, facultativo. Diário = ==lançamento==, cronológico, **requer** registro e autenticação, obrigatório. Ligue a autenticação à obrigatoriedade: o livro obrigatório é o que a exige.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Razão | Diário |
+> > | --- | --- | --- |
+> > | Unidade de registro | **conta** | **lançamento** |
+> > | Ordem | sistemático | cronológico |
+> > | Registro e autenticação | **dispensa** | **requer** |
+> > | Obrigatoriedade | facultativo (obrigatório p/ IRPJ) | obrigatório (Código Civil) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:351-357`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE GERAL#29/10]]
+
+> [!question]- 29/10/2026 · Contabilidade Geral · Razão × Diário: reconhecer o livro pela descrição
+> **Pergunta:** erro da `/aula` (lote 15): dei Razão para "cada operação, na ordem em que ocorre" e Diário para "agrupado por conta, com saldo".
+>
+> **Explicação do Tutor:**
+> Parta da descrição: **cada operação, na ordem do tempo, como lançamento** = ==Diário== (cronológico). **Registros agrupados por conta, com saldo** = ==Razão== (sistemático). O Caixa é livro **auxiliar** (só fatos com movimentação financeira).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Descrição | Livro |
+> > | --- | --- |
+> > | Lançamento a lançamento, na ordem do tempo | **Diário** |
+> > | Agrupado por conta, com o saldo de cada uma | **Razão** |
+> > | Só fatos com movimentação financeira | Caixa (auxiliar) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:351-357`) · já grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE GERAL#29/10]]

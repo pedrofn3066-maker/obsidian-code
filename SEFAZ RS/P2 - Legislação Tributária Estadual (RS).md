@@ -249,7 +249,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 
 ## - ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)
 
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+- [x] status [dom:: 2.5] [peso:: 3] [prova:: 3] ✅ 2026-10-29
 
 > [!info] Fonte e data do texto
 > **Constituição Federal, art. 155, § 2º** e **Lei Complementar nº 192, de 11/03/2022**, ambas no texto do Planalto (`planalto.gov.br`), conferido em **27/10/2026**. O § 2º da CF foi extraído da página da Constituição **sem o texto riscado** (redações antigas dos incisos VII, VIII, IX, "a" e X, "a"), e a conferência foi por hash do texto vigente (36 parágrafos). Na LC 192 as redações da **LC 227/2026** (art. 2º, I e II; §§ 1º a 3º) são as vigentes no Planalto; os §§ 4º e 5º do art. 6º foram revogados pela **LC 201/2023**. O Planalto marca na CF "Vide EC 132/2023" e na LC 192 "Vide ADIN 7181", "Vide ADI 7191" e "Vide LC 214/2025 (Produção de efeitos)": **não li o conteúdo dessas remissões**; confirme antes de tratar o regime de combustíveis ou a transição da EC 132 como definitivos. Esta seção nasceu por decisão do Pedro de reunir aqui o ICMS na Constituição e as leis complementares nacionais; na nota da Bahia a LC 192 fica com o heading vazio.
@@ -7536,7 +7536,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 - <mark>Classificação</mark> (art. 7º, p. 2): **qualificadas** (fraude, conluio, simulação, falsificação ou adulteração de livros, guias ou documentos, inserção de elementos falsos ou uso doloso de documentário viciado, ou quando a lei, ainda que por circunstâncias objetivas, assim as considere); **privilegiadas** (o infrator, antecipando-se a qualquer medida administrativa, informa ao servidor fiscal todos os elementos necessários ao conhecimento da infração, qualificada ou básica); **básicas** (as que não são qualificadas nem privilegiadas).
 - <mark>Qualificadas por lei</mark> (art. 8º, I, p. 2-3): utilizar crédito de ICM destacado em documento que não corresponda a efetiva operação ou decorrente de conluio ("a"); crédito de ICM de guia adulterada ou falsificada ("b" e "f"); emitir documento fiscal com numeração paralela, valores diversos, falsa indicação ou após a baixa da inscrição ("c"); adquirir, transportar ou depositar mercadorias sem documento fiscal ("d"); receber valor de substituição tributária sem emitir o documento ("e"); reduzir o imposto por adulteração de livro ("g"); lesão ao erário ocultada por falta de emissão de documentação ("h"); transferir crédito de ICM sem previsão ("i"). A alínea "j" foi revogada pela Lei 16.109/24.
 - <mark>Privilegiadas por lei</mark> (art. 8º, II, p. 3): o infrator apresenta guia informativa ou termo de confissão de dívida com o montante a pagar ("a"); apresenta denúncia espontânea com o montante do imposto ("b"); tem o imposto calculado por estimativa definida pelo servidor fiscal ("c"); exibe o resumo das operações de talonário de nota fiscal de produtor ("d"); apresenta o livro fiscal próprio escriturado, com o imposto a pagar ("e"). Também são privilegiadas as infrações materiais de **IPVA**, salvo se qualificadas pelo art. 7º, I (parágrafo único).
-- <mark>Multas</mark> (art. 9º, p. 3): **40%** do tributo devido se privilegiadas, **60%** se básicas e **100%** se qualificadas. O § 2º **afasta** essas multas quando os tributos em atraso forem de **IPVA** ou estiverem declarados em guia informativa ou termo de confissão (art. 17, II a IV): a multa passa a ser a moratória do art. 71 (se o pagamento ocorrer antes da inscrição em Dívida Ativa) ou de **25% do imposto** (se houver inscrição).
+- <mark>Multas</mark> (art. 9º, p. 3): <mark style="background:rgba(255,0,0,0.25)">**40%** do tributo devido se privilegiadas</mark>, **60%** se básicas e **100%** se qualificadas. O § 2º **afasta** essas multas quando os tributos em atraso forem de **IPVA** ou <mark style="background:rgba(255,0,0,0.25)">estiverem declarados em guia informativa ou termo de confissão</mark> (art. 17, II a IV): a multa passa a ser a moratória do art. 71 (se o pagamento ocorrer antes da inscrição em Dívida Ativa) ou de **25% do imposto** (se houver inscrição).
 
 **Reduções da multa (art. 10, p. 4-5)**
 
@@ -7544,8 +7544,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 | --- | --- | --- |
 | À vista, em até 30 dias da notificação do Auto (art. 10, I, "a", e II) | multa reduzida em **50%** | **50%** |
 | Parcelado, com a parcela paga até o vencimento e o início do pagamento em até 30 dias da notificação (art. 10, I, "b" a "d") | **40%** (até 12 parcelas), **30%** (13 a 24) ou **20%** (25 a 36) | — |
-| Depois do 30º dia e antes da inscrição em Dívida Ativa (art. 10, §§ 4º e 5º) | **30%** se pago integralmente; **20%**, **15%** ou **10%** nos parcelamentos de até 12, 13 a 24 e 25 a 36 parcelas, com as parcelas pagas nos vencimentos | **25%** |
-| Desistência da impugnação antes do julgamento de primeira ou única instância (art. 10, § 6º) | **25%** da multa da parte desistida, com pagamento integral em até 15 dias da homologação; vedada qualquer outra redução | igual |
+| Depois do 30º dia e antes da inscrição em Dívida Ativa (art. 10, §§ 4º e 5º) | **30%** se pago integralmente; **20%**, **15%** ou **10%** nos parcelamentos de até 12, 13 a 24 e 25 a 36 parcelas, com as parcelas pagas nos vencimentos | <mark style="background:rgba(255,0,0,0.25)">**25%**</mark> |
+| Desistência da impugnação antes do julgamento de primeira ou única instância (art. 10, § 6º) | **25%** da multa da parte desistida, com <mark style="background:rgba(255,0,0,0.25)">pagamento integral em até 15 dias da homologação</mark>; vedada qualquer outra redução | igual |
 
 - A redução incide sobre o **valor da multa**, no grau com que o obrigado concorda, calculada sobre o tributo que **não impugnar** (§ 1º). Se impugnar o Auto, não há redução sobre a diferença entre o que for condenado e o que pagou, ressalvada a desistência do § 6º (§ 2º). Nos parcelamentos de infração material pagos dentro dos 30 dias, as reduções de 40%, 30% e 20% valem também para a multa da parcela paga antecipadamente até o vencimento da 12ª, 24ª e 36ª parcela, se a antecipação for na ordem decrescente de vencimento (§ 3º). O art. 10 não se aplica às multas do § 2º do art. 9º.
 
@@ -7620,13 +7620,13 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > Art. 9º - Às infrações tributárias materiais serão cominadas as seguintes multas: (Redação Lei 8.694/88)
 >
-> I - de 40% (quarenta por cento) do valor do tributo devido, se privilegiadas; (Redação Lei 13.711/11)
+> I - de <mark style="background:rgba(255,0,0,0.25)">40% (quarenta por cento)</mark> do valor do tributo devido, se privilegiadas; (Redação Lei 13.711/11)
 >
 > II - de 60% do valor do tributo devido, se básicas; (Redação Lei 10.932/97)
 >
 > III - de 100% (cem por cento) do valor do tributo devido, se qualificadas. (Redação Lei 15.576/20)
 >
-> § 2º - O disposto neste artigo não se aplica nas hipóteses em que os tributos em atraso se refiram ao IPVA ou sejam declarados em guias informativas ou em termo de confissão de dívida, conforme o previsto nos incisos II a IV do art. 17, caso em que será devida multa moratória: (Redação Lei 15.576/20)
+> § 2º - O disposto neste artigo não se aplica nas hipóteses em que os tributos em atraso se refiram ao IPVA ou sejam <mark style="background:rgba(255,0,0,0.25)">declarados em guias informativas ou em termo de confissão de dívida</mark>, conforme o previsto nos incisos II a IV do art. 17, caso em que será devida multa moratória: (Redação Lei 15.576/20)
 >
 > a) nos termos do disposto no "caput" do artigo 71, se o pagamento ocorrer antes da inscrição do crédito tributário como Dívida Ativa; ou (Acrescentado Lei 10.768/96)
 >
@@ -7658,9 +7658,9 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > b) 20% (vinte por cento), 15% (quinze por cento) e 10% (dez por cento), de seu valor, respectivamente, para os parcelamentos com até 12 parcelas, com 13 a 24 parcelas e com 25 a 36 parcelas, desde que estas sejam pagas nos correspondentes vencimentos. (Acrescentado Lei 11.079/98)
 >
-> § 5º - No caso de infrações tributárias formais, se o pagamento do crédito tributário ocorrer após o 30º (trigésimo) dia contado da notificação do Auto de Lançamento e antes de sua inscrição como Dívida Ativa, as multas serão reduzidas de 25% (vinte e cinco por cento) de seu valor. (Redação Lei 11.079/98)
+> § 5º - No caso de infrações tributárias formais, se o pagamento do crédito tributário ocorrer após o 30º (trigésimo) dia contado da notificação do Auto de Lançamento e antes de sua inscrição como Dívida Ativa, as multas serão reduzidas de <mark style="background:rgba(255,0,0,0.25)">25% (vinte e cinco por cento)</mark> de seu valor. (Redação Lei 11.079/98)
 >
-> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado integralmente em até 15 (quinze) dias contados da homologação da desistência, vedada a utilização de qualquer outra redução. (Acrescentado Lei 15.576/20)
+> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado <mark style="background:rgba(255,0,0,0.25)">integralmente em até 15 (quinze) dias contados da homologação da desistência</mark>, vedada a utilização de qualquer outra redução. (Acrescentado Lei 15.576/20)
 
 > [!tip]- Lupa: a redução da multa (art. 10)
 > **A ideia:** quanto mais cedo e mais completo o pagamento, maior o desconto **sobre a multa** (o tributo não encolhe), e quem impugna perde o desconto da parte impugnada.
@@ -7685,9 +7685,9 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | I, "a" | operar sem inscrição no CGC/TE | 10% do valor das mercadorias entradas no período, mín. 50 UPF-RS |
 | I, "b" e "c" | omitir ou informar de forma inverídica ao se inscrever ou alterar; não comunicar modificação cadastral | 50 UPF-RS cada |
 | II, "a" | não emitir documento fiscal de entrada ou aquisição (salvo se houver infração material) | 10% do valor das mercadorias, mín. 5 UPF-RS |
-| II, "b" | não exibir, no trânsito, todos os documentos necessários à conferência da carga | 5% do valor das mercadorias dos documentos não exibidos, mín. 5 UPF-RS |
+| II, "b" | não exibir, no trânsito, todos os documentos necessários à conferência da carga | <mark style="background:rgba(255,0,0,0.25)">5% do valor das mercadorias dos documentos não exibidos</mark>, mín. 5 UPF-RS |
 | II, "c" | transportar mercadorias próprias sem a documentação exigida | 10% do valor das mercadorias, mín. 5 UPF-RS |
-| II, "d" | não emitir documento de saída ou de prestação não tributada, isenta ou com tributo pago | 10% do valor das mercadorias ou do serviço, mín. 30 UPF-RS |
+| II, "d" | não emitir documento de saída ou de prestação não tributada, isenta ou com tributo pago | 10% do valor das mercadorias ou do serviço, <mark style="background:rgba(255,0,0,0.25)">mín. 30 UPF-RS</mark> |
 | II, "e" | emitir documento sem os requisitos, com emendas, rasuras ou informações incorretas | 5% do valor, mín. 5 UPF-RS |
 | II, "f" e "g" | possuir documentos não utilizados com numeração paralela ("f") ou com impressão não autorizada ou de contribuinte baixado ou cancelado ("g") | mín. 250 UPF-RS, de 1 UPF-RS por documento |
 | II, "h" | extraviar, perder, inutilizar, manter fora do estabelecimento ou não exibir documento fiscal | mín. 150 UPF-RS, de 0,5 UPF-RS por documento |
@@ -7717,7 +7717,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | V, "v" | terceiro que omitir ou informar de forma incorreta, com base de cálculo do ITCD apurada abaixo da real | 30 UPF-RS |
 | VI, "a" a "u" | máquina registradora, equipamento emissor de cupom, equipamento de controle fiscal, sistema eletrônico de dados, comprovante de cartão | de 5 UPF-RS ("l", item 3) a 1.000 UPF-RS por equipamento ("q" e "r"); "t": 120 UPF-RS por período; "u": 300 UPF-RS por equipamento, por mês |
 
-- <mark>UPF-RS da multa</mark> (art. 11, § 2º): usa-se a UPF-RS vigente no mês imediatamente anterior ao da lavratura do Auto de Lançamento. <mark>Teto</mark> (§ 3º): o valor máximo de cada multa do artigo não pode passar de **75 vezes** o respectivo mínimo, quando previsto. Para os efeitos do artigo, exceto quanto ao inciso VI, "n", equiparam-se à máquina registradora os demais equipamentos emissores de cupom (§ 1º).
+- <mark>UPF-RS da multa</mark> (art. 11, § 2º): usa-se a <mark style="background:rgba(255,0,0,0.25)">UPF-RS vigente no mês imediatamente anterior ao da lavratura do Auto de Lançamento</mark>. <mark>Teto</mark> (§ 3º): o valor máximo de cada multa do artigo não pode passar de **75 vezes** o respectivo mínimo, quando previsto. Para os efeitos do artigo, exceto quanto ao inciso VI, "n", equiparam-se à máquina registradora os demais equipamentos emissores de cupom (§ 1º).
 
 > [!quote]- Texto literal: Art. 11 (Lei 6.537/73, pp. 5–11)
 > Art. 11 - Pela prática das infrações tributárias formais a seguir enumeradas, são cominadas as seguintes multas: (Redação Lei 8.694/88)
@@ -7734,11 +7734,11 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > a) não emitir documento fiscal relativo à entrada ou à aquisição de mercadorias, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 10% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
 >
-> b) não exibir, o contribuinte, ao agente fazendário, no trânsito de mercadorias, todos os documentos necessários à conferência da carga, mesmo que posteriormente venham a ser apresentados os restantes: multa equivalente a 5% do valor das mercadorias descritas nos documentos que não foram, desde logo, exibidos, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
+> b) não exibir, o contribuinte, ao agente fazendário, no trânsito de mercadorias, todos os documentos necessários à conferência da carga, <mark style="background:rgba(255,0,0,0.25)">mesmo que posteriormente venham a ser apresentados os restantes</mark>: multa equivalente a 5% do valor das mercadorias <mark style="background:rgba(255,0,0,0.25)">descritas nos documentos que não foram, desde logo, exibidos</mark>, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
 >
 > c) transportar ou fazer transportar mercadorias próprias, desacompanhadas, no todo ou em parte, da documentação exigida pela legislação tributária, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 10% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
 >
-> d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a 10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS: (Redação Lei 10.569/95)
+> d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a 10% do valor das mercadorias ou do preço do serviço, <mark style="background:rgba(255,0,0,0.25)">não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
 >
 > e) emitir documento fiscal que não contenha as indicações, não preencha os requisitos ou não seja o exigido pela legislação tributária, para a operação ou prestação ou, ainda, que contenha emendas, rasuras ou informações incorretas, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 5% do valor das mercadorias ou dos serviços, não inferior a 5 UPF-RS; (Redação Lei 15.576/20)
 >
@@ -7922,7 +7922,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 1º - Para os efeitos deste artigo, exceto em relação à alínea "n" do inciso VI, equiparam-se à máquina registradora os demais equipamentos emissores de cupom, referidos na legislação tributária estadual (Alterado Lei 10.904/96)
 >
-> § 2º - Para fins de aplicação das multas previstas neste artigo será utilizada a UPF-RS vigente no mês imediatamente anterior ao da lavratura do auto de lançamento. (Redação Lei 13.379/10)
+> § 2º - Para fins de aplicação das multas previstas neste artigo será utilizada a UPF-RS vigente <mark style="background:rgba(255,0,0,0.25)">no mês imediatamente anterior ao da lavratura do auto de lançamento</mark>. (Redação Lei 13.379/10)
 >
 > § 3º - O valor máximo de cada uma das multas de que trata este artigo não será superior a 75 (setenta e cinco) vezes o do respectivo valor mínimo, quando previsto. (Acrescentado Lei 11.263/98)
 

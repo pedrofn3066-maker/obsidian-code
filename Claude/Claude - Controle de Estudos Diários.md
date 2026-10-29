@@ -16,6 +16,31 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 29/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** SPED: empresas entregam os livros e documentos, não são usuárias do sistema; usuários são apenas órgãos públicos fiscalizadores (Decreto 6.022/2007, art. 2º) (lote 1 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** Balanço de pagamentos: entrada de investimento externo não aumenta as reservas por si só; saldo do BP = variação dos ativos de reserva (lote 2 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Lei 6.537/73: multas das infrações materiais, privilegiada 40%, básica 60% e qualificada 100% do tributo; o 25% é de outro dispositivo (lote 7 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Lei 6.537/73: a multa de 40/60/100% não vale para IPVA nem para tributo declarado em guia ou confissão (vira moratória); infração formal paga depois do 30º dia e antes da Dívida Ativa tem redução de 25% (lote 8 da /aula, 2 erros).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Lei 6.537/73: desistência da impugnação dá 25% da multa, pago integral em 15 dias, sem outra redução (lote 10 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Lei 6.537/73, multas formais: não exibir todos os documentos no trânsito leva 5% só dos não exibidos (mín. 5 UPF-RS), mesmo se apresentados depois; a UPF-RS é a do mês anterior ao do Auto (lote 12 da /aula, 2 erros).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Lei 6.537/73, multas formais: não emitir documento de saída não tributada ou isenta leva 10% com mínimo de 30 UPF-RS; as demais de 10% têm mínimo de 5 (lote 13 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Escrituração (Lei 6.404, art. 177, § 2º): lei tributária só em livros ou registros auxiliares; Razão × Diário (unidade, ordem e autenticação) (lote 14 da /aula, 3 erros, reincidência de 12/10).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** Razão × Diário pela descrição do livro (Diário = cada operação, na ordem do tempo; Razão = por conta, com saldo) (lote 15 da /aula, 1 erro; lei tributária e autenticação saíram certas, ambas com certeza).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
+
 > [!calendar]- 📅 28/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
 >   * **Assunto:** Sociedade em conta de participação: a inscrição não dá personalidade e só o ostensivo responde perante terceiros (reincidência de 27/10, S1 de ontem, lotes 1 a 3: errou de novo com o contrato registrado na Junta e com a falência do participante).
