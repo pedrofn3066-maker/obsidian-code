@@ -6,8 +6,8 @@ bloco: "Direito Tributário"
 assuntos:
   - "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)"
 slot:
-total: 3
-acertos: 1
+total: 6
+acertos: 2
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-10-30.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37) — 1/3
+- Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37) — 2/6
 
 Log completo: [[2026-10-30]] (`Questoes/Aula/`).

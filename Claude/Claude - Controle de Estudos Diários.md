@@ -22,6 +22,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 >   * **Assunto:** Recolhimento pelo adquirente: a opção é só do contribuinte do regime regular (lote 1 da /aula, 1 erro).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** Recolhimento pelo adquirente: o valor serve exclusivamente aos débitos ainda não extintos das respectivas operações (lote 2 da /aula, 1 erro, 4º no ponto).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** Recolhimento pelo adquirente: é faculdade e só do regime regular (lote 2 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 29/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]

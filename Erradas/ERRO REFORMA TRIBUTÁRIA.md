@@ -80,7 +80,7 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 
 ### 30/10
 
-> [!calendar]- 📅 30/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 30/10/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 30/10 15:21 · Reforma Tributária · Treino de Recolhimento pelo adquirente (estilo FCC, item ilustrativo, sem lastro de prova) — o valor recolhido só paga débitos ainda não extintos das respectivas operações; o excedente é transferido, não fica retido
 > > Após o adquirente recolher o IBS e a CBS por essa opção, é correto afirmar:
 > > - A) O valor recolhido paga débitos de qualquer operação do adquirente, e o excedente é transferido em até 3 dias úteis.
@@ -122,6 +122,53 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > >
 > > > [!quote]- 📜 Texto literal — art. 36, caput, LC nº 214/2025
 > > > "Art. 36. O adquirente de bens ou de serviços <span class="g-cond">que seja contribuinte do IBS e da CBS pelo regime regular</span> poderá pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado mediante a utilização de instrumento de pagamento que não permita a segregação e o recolhimento nos termos dos arts. 32 e 33 desta Lei Complementar." *(reaproveitado da entrada de 12/10; não relido no texto oficial nesta sessão)*
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1431` · PDF apostila 7 LC 214 (`MATERIAL/BAT RESUMOS/apostila-7-...-v2.pdf`, p. 18).
+>
+> > [!question]- 30/10 15:31 · Reforma Tributária · Treino de Recolhimento pelo adquirente (estilo FCC, item ilustrativo, sem lastro de prova) — o valor recolhido só paga débitos ainda não extintos das respectivas operações (lote 2)
+> > Sobre o valor que o adquirente recolhe ao optar por pagar o IBS e a CBS da operação, assinale a correta.
+> > - A) Serve a quaisquer débitos de IBS e CBS do fornecedor, de operações diversas.
+> > - B) Serve às respectivas operações, inclusive aos débitos já extintos por split payment.
+> > - C) <mark style="background:rgba(163, 67, 31, 0.2)">A sobra só é liberada ao fim do período de apuração.</mark>
+> > - D) <mark style="background:#affad1">Serve exclusivamente aos débitos ainda não extintos do IBS e da CBS das respectivas operações.</mark>
+> > - E) A sobra é compensada de ofício com débitos futuros do adquirente.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: o valor recolhido <span class="g-cond">serve exclusivamente aos débitos ainda não extintos</span> daquela operação
+> > > É o mesmo ponto do lote 1 (3º erro nele). Foco no **destino do dinheiro**: só débitos da própria operação que ainda estão abertos. A alternativa C falou do **momento** da sobra, que não era o ponto.
+> > > **Ressalva sobre o item:** a fonte diz que a sobra é transferida "em até 3 dias úteis após a apuração"; a minha redação "fim do período de apuração" ficou ambígua. O gabarito D continua sendo a única afirmação literal da fonte, mas o distrator C não era limpo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quando o enunciado pergunta o que o valor **serve a pagar**, procure a restrição ("exclusivamente", "ainda não extintos", "respectivas operações"). O distrator que muda o assunto (momento da sobra) tenta fazer você esquecer a restrição.
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, § 3º, I, LC nº 214/2025
+> > > "§ 3º O valor recolhido na forma deste artigo: I - será utilizado <span class="g-cond">exclusivamente</span> para pagamento dos valores dos débitos ainda não extintos do IBS e da CBS relativos às respectivas operações; [...]" *(reaproveitado da entrada de 12/10; não relido no texto oficial nesta sessão)*
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula). Reincidência: 4º erro neste ponto (12/10 duas vezes, 30/10 lotes 1 e 2).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1431` · PDF apostila 7 LC 214 (`MATERIAL/BAT RESUMOS/apostila-7-...-v2.pdf`, p. 18).
+>
+> > [!question]- 30/10 15:31 · Reforma Tributária · Treino de Recolhimento pelo adquirente (estilo FCC, item ilustrativo, sem lastro de prova) — o recolhimento pelo adquirente é faculdade e só do regime regular (lote 2)
+> > João, pessoa física consumidora final e não contribuinte do IBS e da CBS, pagou um serviço por instrumento que não permite a segregação do imposto. Sobre ele recolher o imposto da operação, é correto afirmar:
+> > - A) Pode, pois a opção é de qualquer adquirente nessa situação.
+> > - B) Pode, desde que o fornecedor autorize.
+> > - C) <mark style="background:rgba(163, 67, 31, 0.2)">Deve, pois a lei obriga o adquirente a recolher nessa situação.</mark>
+> > - D) Não pode, pois o recolhimento pelo adquirente é vedado em qualquer hipótese.
+> > - E) <mark style="background:#affad1">Não pode, pois a opção é só do adquirente contribuinte do regime regular.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E: <span class="g-cond">só o adquirente contribuinte do regime regular</span> pode optar; quem não é contribuinte não pode
+> > > A alternativa C inverteu a natureza do instituto: a lei diz que o adquirente <span class="g-cond">poderá</span> recolher (**faculdade**), nunca que **deve**. Por cima disso, João nem estaria no grupo que pode optar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas verificações em uma: (1) **quem** pode (regime regular) e (2) **se** é opção ou dever (opção). Era o ponto do lote 1, item 3, em caso prático: 2º erro no mesmo sujeito.
+> >
+> > > [!quote]- 📜 Texto literal — art. 36, caput, LC nº 214/2025
+> > > "Art. 36. O adquirente de bens ou de serviços <span class="g-cond">que seja contribuinte do IBS e da CBS pelo regime regular</span> <span class="g-cond">poderá</span> pagar o IBS e a CBS incidentes sobre a operação caso o pagamento ao fornecedor seja efetuado mediante a utilização de instrumento de pagamento que não permita a segregação e o recolhimento nos termos dos arts. 32 e 33 desta Lei Complementar." *(reaproveitado da entrada de 12/10; não relido no texto oficial nesta sessão)*
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] — o lastro é o dispositivo, não a questão (inventada pelo /aula).

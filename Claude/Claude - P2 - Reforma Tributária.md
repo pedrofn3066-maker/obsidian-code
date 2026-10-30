@@ -38,6 +38,34 @@ tags:
 > > [!info] 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
 
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: o valor serve exclusivamente a débitos não extintos das respectivas operações (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Pergunte sempre "==o dinheiro paga o quê?=="; a resposta é ==exclusivamente== os débitos ==ainda não extintos== das ==respectivas operações==. Não paga débito de outra operação, nem os já extintos por split. Quem desvia a atenção para o momento da sobra (fim do período, compensação de ofício) quer que você esqueça essa restrição. Reincidência: 4º erro neste ponto.
+>
+> > [!example]- 📊 Quadro de Confronto — o que o valor paga
+> > | Alternativa tentadora | Por que cai |
+> > | --- | --- |
+> > | Débitos de operações diversas | A lei limita às ==respectivas operações== |
+> > | Débitos já extintos por split | Só os ==ainda não extintos== |
+> > | Sobra liberada no fim do período / compensada de ofício | A sobra é ==transferida== em até 3 dias úteis; não há compensação de ofício |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: é faculdade ("poderá"), não dever, e só do regime regular (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Duas travas: ==poderá== (opção, nunca obrigação) e ==contribuinte do regime regular== (quem não é, não opta). No caso prático da pessoa física, a resposta correta vem do segundo filtro; a armadilha "deve" vem do primeiro. 2º erro seguido no mesmo sujeito.
+>
+> > [!example]- 📊 Quadro de Confronto — "pode" × "deve" × "quem"
+> > | Afirmação | Verdade |
+> > | --- | --- |
+> > | O adquirente deve recolher | ==Falso==: é opção (poderá) |
+> > | Qualquer adquirente pode | ==Falso==: só contribuinte do regime regular |
+> > | Depende da autorização do fornecedor | ==Falso==: a condição é o instrumento de pagamento que não permite a segregação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
 ### 21/10
 
 > [!question]- 21/10/2026 · P2 - Reforma Tributária · Split payment simplificado: opcional, percentual fixo e sem relação com o débito real (lote 4 da `/aula`)
