@@ -6,9 +6,10 @@ bloco: "Direito Tributário"
 assuntos:
   - "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)"
   - "Ressarcimento (arts. 39 e 40)"
+  - "Ressarcimento: prazos (art. 39, §§ 3º a 11)"
 slot:
-total: 9
-acertos: 5
+total: 12
+acertos: 8
 tempo_min:
 erro_tipo:
 banca: FCC
