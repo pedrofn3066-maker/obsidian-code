@@ -5,9 +5,10 @@ materia: "Reforma Tributária"
 bloco: "Direito Tributário"
 assuntos:
   - "Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)"
+  - "Ressarcimento (arts. 39 e 40)"
 slot:
-total: 6
-acertos: 2
+total: 9
+acertos: 5
 tempo_min:
 erro_tipo:
 banca: FCC
