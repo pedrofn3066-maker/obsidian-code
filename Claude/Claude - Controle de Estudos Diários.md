@@ -16,6 +16,13 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 30/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Recolhimento pelo adquirente (LC 214, art. 36): o valor recolhido só paga débitos ainda não extintos e a sobra é transferida em até 3 dias úteis (lote 1 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+>   * **Assunto:** Recolhimento pelo adquirente: a opção é só do contribuinte do regime regular (lote 1 da /aula, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 29/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** SPED: empresas entregam os livros e documentos, não são usuárias do sistema; usuários são apenas órgãos públicos fiscalizadores (Decreto 6.022/2007, art. 2º) (lote 1 da /aula, 1 erro).
