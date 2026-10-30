@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-29
+atualizado: 2026-10-30
 ---
 
 # Agenda
@@ -31,13 +31,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 ## Reforma Tributária
 
-**Treinado:** [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] (21/10, art. 33), [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (blocos `21/10` e `13/10`)
+**Treinado:** [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] (30/10, lotes 1 e 2), [[P2 - Reforma Tributária#Ressarcimento (arts. 39 e 40)]] (30/10, lote 3), [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (30/10, lote 4), [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] (21/10, art. 33), [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (blocos `30/10`, `21/10` e `13/10`) · **Aula:** [[Claude - P2 - Reforma Tributária]]
 
 > [!todo] Próxima sessão
-> No S1 de 22/10, refazer com outra redação os dois erros do simplificado do split (**é opcional**; **ordem de pagamento**: cronológica do documento fiscal, 1º o período com adquirente não contribuinte do regime regular, sobra ao fornecedor em até 3 dias úteis) e confirmar com outro ângulo **quem fixa o percentual**. Depois, ainda no heading do split: **art. 34** (liquidação, parcelas proporcionais, recebíveis, prestadores sem responsabilidade tributária) e **art. 35** (implementação gradual, adoção facultativa por ato conjunto). Reincidentes em aberto de 13/10: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81.
+> Abrir pelas filas de **31/10** e **01/11**. No Recolhimento pelo adquirente: o valor recolhido **serve exclusivamente aos débitos ainda não extintos das respectivas operações** (4 erros desde 12/10; testar em Certo/Errado) e a opção é **só do regime regular e é faculdade** ("poderá", nunca "deve"). Depois, confirmar com outro ângulo o instrumento que não permite a segregação, o remanescente (compensação **ou** ressarcimento posterior), o órgão que aprecia (CGIBS no IBS, RFB na CBS) e os 3 chutes certos dos prazos (Selic mensal + 1%, 30/60 dias no ativo imobilizado, 180 dias). **Antes:** decidir se o log do conceito "simplificado paga em ordem cronológica" é religado ao heading do split (hoje está no heading de prazos). Depois, ainda no split: **art. 34** (liquidação, parcelas proporcionais, recebíveis, prestadores sem responsabilidade tributária) e **art. 35** (implementação gradual, adoção facultativa por ato conjunto). Reincidentes em aberto de 13/10: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81.
 
-> [!info]- Desempenho (21/10, /aula)
-> **1 de 3** (33%), todos no art. 33 do split, estilo FCC: simplificado é opcional (errou), quem fixa o percentual, com vedação a um só tributo (acertou), ordem de pagamento dos débitos (errou). Padrão: **regra trocada ou filtro inventado** ("obrigatório" no lugar de "opcional"; "qualquer período" no lugar do período com adquirente não contribuinte), e os dois erros eram reincidentes de 12/10. A desconfiança de item literal não apareceu. Funcionou: reconhecer a cópia da lei no item sobre quem fixa o percentual.
+> [!info]- Desempenho (30/10, /aula)
+> **8 de 12** (67%) em 4 lotes, estilo FCC: Recolhimento pelo adquirente 1/3 e 1/3, Ressarcimento 3/3, Ressarcimento: prazos 3/3. Os 4 erros foram todos no Recolhimento: **destino do valor recolhido** (2, reincidência de 12/10) e **sujeito e natureza da opção** ("deve" no lugar de "poderá"; qualquer adquirente no lugar do regime regular). Sem ilusão de saber. Calibração da sessão: certeza 2 de 2, sem marca 3 de 5, chute 3 de 5. Funcionou: escapou do "apenas compensação" e da Selic diária, mas os 3 acertos dos prazos foram chutes (acerto frágil). Texto literal do art. 36 reaproveitado das entradas de 12/10, não relido na lei oficial.
 
 ## Direito Financeiro (LRF, Bloco VII)
 
