@@ -352,7 +352,116 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 28/10 14:39 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — No monofásico, a não incidência da CF sobre combustíveis remetidos a outro Estado não se aplica
+> > (estilo FCC) A Constituição afasta o ICMS das operações que destinam a outros Estados petróleo, lubrificantes e combustíveis líquidos e gasosos dele derivados. No regime de incidência única da LC 192/2022, essa regra:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">continua valendo, e por isso o imposto fica com o Estado de origem.</mark>
+> > (B) <mark style="background:#affad1">não se aplica.</mark>
+> > (C) aplica-se só ao gás liquefeito de petróleo.
+> > (D) aplica-se só quando o destinatário não é contribuinte.
+> > (E) aplica-se, com manutenção do crédito das operações anteriores.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No ICMS comum, a CF diz que o imposto **não incide** quando petróleo e combustíveis derivados vão para outro Estado. No monofásico, a LC 192 <mark style="background:#fff88f">afasta essa não incidência</mark> (art. 3º, I): o imposto é cobrado uma vez só, na saída do produtor, e quem fica com ele é decidido pelo próprio art. 3º (derivado de petróleo: Estado do <span class="g-comp">consumo</span>).
+> > >
+> > > **(A)** a regra não vale no monofásico, e a origem só fica com o imposto no caso do art. 3º, IV (não derivado de petróleo, destinatário não contribuinte). **(C)**, **(D)** e **(E)** inventam recortes que a lei não traz (o "manutenção do crédito" é da exportação, art. 155, § 2º, X, "a").
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC cobrou exatamente isso na SEFAZ-GO 2026, Q46: a certa repetia o art. 3º, I e II (sem a não incidência da alínea "b"; imposto do Estado do consumo). Se o monofásico manda o imposto ao consumo, a não incidência interestadual não pode valer.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, I e II, e CF/88, art. 155, § 2º, X, "b" (Planalto, transcrito na nota, conferido em 27/10)
+> > > LC 192, art. 3º: I - <mark style="background:#fff88f">não se aplicará</mark> o disposto na alínea b do inciso X do § 2º do art. 155 da Constituição Federal; II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;
+> > > CF, art. 155, § 2º, X - não incidirá: (...) b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:400`). Grifei em vermelho "não se aplica" no resumo e "não se aplicará" no literal.
+> > > **Fonte:** literal da LC 192 e da CF transcritos na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
+> > [!question]- 28/10 13:34 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Não derivado de petróleo vendido a não contribuinte de outro Estado: o imposto fica na origem
+> > (estilo FCC) Uma empresa de São Paulo vende a um adquirente gaúcho **não contribuinte** do ICMS um combustível do rol da LC 192/2022 que **não é derivado de petróleo**. Nessa operação, o ICMS de incidência única cabe:
+> >
+> > (A) ao Rio Grande do Sul, Estado onde ocorre o consumo.
+> > (B) <mark style="background:#affad1">a São Paulo, Estado de origem.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">aos dois Estados, repartido na mesma proporção das demais mercadorias.</mark>
+> > (D) aos dois Estados, em partes iguais.
+> > (E) a nenhum dos dois, pela não incidência sobre combustíveis destinados a outro Estado.
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 3º faz duas perguntas, nesta ordem. **(1) É derivado de petróleo?** Se sim, o imposto é do Estado do <span class="g-comp">consumo</span> (II). **(2) Se não é, quem compra?** <mark style="background:#fff88f">Contribuinte: reparte entre origem e destino</mark>, como nas demais mercadorias (III). <mark style="background:#fff88f">Não contribuinte: fica tudo na <span class="g-comp">origem</span></mark> (IV). Aqui, não derivado de petróleo e comprador não contribuinte: São Paulo.
+> > >
+> > > **(A)** aplica a regra do consumo, que é só dos derivados de petróleo. **(C)** é a regra do comprador **contribuinte** (III). **(D)** a lei não fala em partes iguais. **(E)** o art. 3º, I afasta justamente essa não incidência no monofásico.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (C) copia a redação certa do inciso III, só que para o destinatário errado. É o mesmo par que a FCC cobrou na SEFAZ-MT 2026, Q41. Antes de marcar, olhe o **destinatário**: contribuinte reparte; não contribuinte, origem.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 3º, II a IV (Planalto, transcrito na nota, conferido em 27/10)
+> > > II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo;
+> > > III - nas operações interestaduais, <mark style="background:#fff88f">entre contribuintes</mark>, com combustíveis não incluídos no inciso II deste caput, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias;
+> > > IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, <mark style="background:#fff88f">destinadas a não contribuinte, o imposto caberá ao Estado de origem</mark>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:406`). Grifei em vermelho "destinadas a não contribuinte" e "Estado de origem" no resumo e no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
+> > [!question]- 28/10 13:27 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Formulador já é contribuinte pela própria LC 192, sem equiparação estadual
+> > (estilo FCC) Uma empresa formuladora produz gasolina por mistura mecânica e dá saída do produto do seu estabelecimento para uma distribuidora no mesmo Estado. Segundo a LC 192/2022, a formuladora:
+> >
+> > (A) não é contribuinte, porque só a refinaria produz combustível.
+> > (B) <mark style="background:#affad1">é contribuinte, e o fato gerador ocorre na saída do seu estabelecimento.</mark>
+> > (C) é contribuinte, mas o fato gerador ocorre na venda ao consumidor final.
+> > (D) é contribuinte, mas o fato gerador ocorre no desembaraço aduaneiro.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">só é contribuinte se a lei ordinária do seu Estado a equiparar a produtor.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O formulador **já é contribuinte pela própria LC 192**: o parágrafo único do art. 4º diz que o caput <mark style="background:#fff88f">alcança inclusive</mark> quem produz de forma residual, os <span class="g-comp">formuladores</span> por mistura mecânica, as centrais petroquímicas e as bases das refinarias. Não precisa de equiparação. E o fato gerador, numa operação dentro do país, é a <span class="g-cond">saída</span> do estabelecimento do contribuinte (art. 5º, I).
+> > >
+> > > **(A)** ignora o parágrafo único. **(C)** cobra no fim da cadeia, que é justamente o que o monofásico evita. **(D)** desembaraço é só na importação. **(E)** a equiparação existe (art. 6º, § 1º, I), mas é para **outros** casos e vem por **deliberação dos Estados e do DF** (art. 6º, caput), não por lei ordinária de cada Estado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Equiparado" está no art. 4º e tenta a pensar que todo mundo além do produtor precisa ser equiparado. Os quatro do parágrafo único entram direto. E nada no monofásico se decide por lei de um Estado só: alíquota, regulamentação e equiparação passam pela deliberação conjunta (mesma armadilha da (A) da SEFAZ-GO Q46 e do seu erro de 27/10).
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, arts. 4º, 5º, I, e 6º, caput e § 1º, I (Planalto, transcrito na nota, conferido em 27/10)
+> > > Art. 4º São contribuintes do ICMS incidente nos termos desta Lei Complementar o produtor e aqueles que lhe sejam equiparados e o importador dos combustíveis. Parágrafo único. O disposto no caput deste artigo <mark style="background:#fff88f">alcança inclusive</mark> as pessoas que produzem combustíveis de forma residual, <mark style="background:#fff88f">os formuladores de combustíveis por meio de mistura mecânica</mark>, as centrais petroquímicas e as bases das refinarias de petróleo.
+> > > Art. 5º (...) I - da <mark style="background:#fff88f">saída</mark> dos combustíveis de que trata o art. 2º do estabelecimento do contribuinte de que trata o art. 4º desta Lei Complementar, nas operações ocorridas no território nacional;
+> > > Art. 6º Os Estados e o Distrito Federal disciplinarão o disposto nesta Lei Complementar mediante <mark style="background:#fff88f">deliberação</mark> nos termos da alínea g do inciso XII do § 2º do art. 155 da Constituição Federal. § 1º Serão admitidas: I - equiparações a produtores dos combustíveis referidos no art. 2º para fins de incidência do ICMS nos termos desta Lei Complementar;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:426` e `:431`). Grifei em vermelho "formuladores" no resumo e "os formuladores de combustíveis por meio de mistura mecânica" no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
+> > [!question]- 28/10 13:18 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Rol do monofásico: o biodiesel está dentro; o etanol hidratado, fora
+> > (estilo FCC) Segundo a LC 192/2022, o ICMS incide uma única vez, qualquer que seja a finalidade, sobre determinados combustíveis. **Não** integra esse rol:
+> >
+> > (A) gasolina e suas correntes.
+> > (B) etanol anidro combustível.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">biodiesel.</mark>
+> > (D) gás liquefeito de petróleo, inclusive o derivado do gás natural.
+> > (E) <mark style="background:#affad1">etanol hidratado combustível.</mark>
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O monofásico vale para **três pares**, e cada par junta o combustível fóssil com o **biocombustível que vai misturado nele**: gasolina + <mark style="background:#fff88f">etanol anidro</mark>, diesel + <mark style="background:#fff88f"><span class="g-comp">biodiesel</span></mark>, e o GLP (inclusive o derivado do gás natural). O etanol **hidratado** (o que se abastece puro na bomba) não está na lista.
+> > >
+> > > **(A)**, **(B)** e **(D)** estão no rol (incisos I e III). **(C)** o biodiesel está no inciso II, junto com o diesel.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC usa como distrator o que **parece** combustível do monofásico e não está na lei: álcool (etanol) hidratado e carvão mineral (SEFAZ-GO 2026, Q46; SEFAZ-MT 2026, Q41). Foi chute (`?`): lacuna de conteúdo, não ilusão de saber.
+> >
+> > > [!quote]- 📜 Texto literal — LC 192/2022, art. 2º, I a III (Planalto, transcrito na nota, conferido em 27/10)
+> > > Art. 2º Os combustíveis sobre os quais incidirá uma única vez o ICMS, qualquer que seja sua finalidade, são os seguintes: I - gasolina e suas correntes e <mark style="background:#fff88f">etanol anidro combustível</mark>; II - diesel e suas correntes e <mark style="background:#fff88f">biodiesel</mark>; e III - gás liquefeito de petróleo, inclusive o derivado do gás natural.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356` e `:363`). Grifei em vermelho "biodiesel" no resumo e no literal.
+> > > **Fonte:** literal da LC 192 transcrito na nota (não há PDF da LC 192 em `.vault-meta/pdf-md/`).
+>
 > > [!question]- 28/10 12:12 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Derivados de petróleo: o imposto vai ao Estado do consumo (comparação das regras do art. 3º)
 > > Sobre a quem cabe o ICMS de incidência única sobre combustíveis, na LC 192/2022, considere:
 > >

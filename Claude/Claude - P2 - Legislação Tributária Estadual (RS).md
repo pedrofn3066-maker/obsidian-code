@@ -65,6 +65,66 @@ tags:
 
 ### 28/10
 
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: o monofásico afasta a não incidência interestadual da CF (erro da /aula, lote 11)
+> **Explicação do Tutor:**
+> No ICMS comum, combustível derivado de petróleo remetido a outro Estado ==não sofre incidência== na saída (CF, art. 155, § 2º, X, "b"). No ==monofásico== essa regra ==não se aplica==: o imposto é cobrado uma vez, na saída do produtor, e vai para o <span class="g-comp">Estado do consumo</span> quando o combustível deriva de petróleo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | ICMS comum (CF, art. 155, § 2º, X, "b") | Monofásico (LC 192, art. 3º, I e II) |
+> > | --- | --- | --- |
+> > | Saída interestadual de combustível derivado de petróleo | não incide | a não incidência não se aplica |
+> > | Quem fica com o imposto (derivado de petróleo) | fora do trecho estudado | Estado do consumo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: a quem cabe o imposto (consumo, repartição ou origem) (erro da /aula, lote 10)
+> **Explicação do Tutor:**
+> Duas perguntas em ordem. Derivado de petróleo? Então ==Estado do consumo==. Não é? Olhe o comprador: <span class="g-cond">contribuinte</span>, o imposto é ==repartido entre origem e destino== como nas demais mercadorias; <span class="g-cond">não contribuinte</span>, fica todo na ==origem==. Troquei a regra do contribuinte pela do não contribuinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Destinatário | Imposto cabe a | LC 192, art. 3º |
+> > | --- | --- | --- | --- |
+> > | Derivado de petróleo | qualquer | Estado do consumo | II |
+> > | Não derivado de petróleo | contribuinte (interestadual) | origem e destino, repartido | III |
+> > | Não derivado de petróleo | não contribuinte (interestadual) | Estado de origem | IV |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: formulador já é contribuinte, sem equiparação estadual (erro da /aula, lote 9)
+> **Explicação do Tutor:**
+> No monofásico, ==contribuinte== é o produtor, o equiparado e o importador, e o parágrafo único já põe dentro, sem equiparação, o ==formulador por mistura mecânica==, quem produz de forma residual, as centrais petroquímicas e as bases das refinarias. O fato gerador é a <span class="g-cond">saída</span> do estabelecimento dele. Equiparação existe para outros casos e vem por ==deliberação dos Estados e do DF==, nunca por lei de um Estado só.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Contribuinte pela LC 192? |
+> > | --- | --- |
+> > | Produtor e importador | sim, direto (art. 4º, caput) |
+> > | Formulador, produtor residual, central petroquímica, base de refinaria | sim, direto (art. 4º, parágrafo único) |
+> > | Outros equiparados a produtor | sim, se a deliberação dos Estados e do DF equiparar (art. 6º, § 1º, I) |
+> > | Lei ordinária de um Estado | não cria contribuinte do monofásico |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:426`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
+> [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: rol dos combustíveis de incidência única (erro da /aula, lote 8)
+> **Explicação do Tutor:**
+> O ICMS ==monofásico== vale para três pares: gasolina + ==etanol anidro==, diesel + ==biodiesel== e o GLP (inclusive o derivado do gás natural). O biocombustível entra junto com o fóssil em que é misturado. O ==etanol hidratado== (o da bomba) e o carvão mineral ficam fora: são os distratores da FCC.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Está no rol do art. 2º? |
+> > | --- | --- |
+> > | Gasolina e suas correntes | sim (I) |
+> > | Etanol **anidro** combustível | sim (I) |
+> > | Diesel e suas correntes | sim (II) |
+> > | Biodiesel | sim (II) |
+> > | GLP, inclusive o derivado do gás natural | sim (III) |
+> > | Etanol **hidratado** | não |
+> > | Carvão mineral | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:356`) · seus erros: [[ERRO P2 - Legislação Tributária Estadual (RS)#28/10]]
+
 > [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: quadro geral dos arts. 2º a 6º (erro da /aula, lote 11)
 > **Explicação do Tutor:**
 > Erro: tratei como falsa a regra do ==Estado do consumo== para derivados de petróleo. O quadro abaixo junta o que a LC 192 decide, em ordem de pergunta: **o que** é combustível (art. 2º), **quem** paga e **quando** (arts. 4º e 5º), **a quem** cabe (art. 3º) e **como** se fixa e se incentiva (arts. 3º, V, e 6º).
