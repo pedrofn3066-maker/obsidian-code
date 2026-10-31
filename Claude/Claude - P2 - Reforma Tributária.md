@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/10
+
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: o valor só paga débitos não extintos e a sobra é transferida (lote 1 da `/aula`)
+> **Explicação do Tutor:**
+> O recolhimento do adquirente é um ==pagamento "avulso"==: serve ==exclusivamente== aos débitos ainda não extintos daquela operação. O que passar disso ==não vira saldo== do adquirente nem exige pedido de restituição: é ==transferido== em até <span class="g-prazo">3 dias úteis</span>. As trocas típicas são "qualquer operação", "restituição", "crédito do adquirente" e prazo maior.
+>
+> > [!example]- 📊 Quadro de Confronto — sobra do recolhimento × restituição
+> > | Ponto | Recolhimento pelo adquirente (art. 36) | Pagamento indevido ou a maior (art. 38) |
+> > | --- | --- | --- |
+> > | O que paga | Só débitos ainda não extintos das respectivas operações | — |
+> > | Sobra | ==Transferida== em até 3 dias úteis | Restituição, se a operação não gerou crédito ao adquirente |
+> > | Sobra vira crédito do adquirente? | Não | Não (a restituição só existe se não gerou crédito) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: opção só de quem é contribuinte do regime regular (lote 1 da `/aula`)
+> **Explicação do Tutor:**
+> A opção é ==faculdade== ("poderá") e é ==só do adquirente contribuinte do regime regular==. Quando o pagamento não permite separar o imposto, o regime regular é o filtro de quem pode assumir o recolhimento. Em "assinale a incorreta" o erro costuma ser uma oração curta que ==alarga o sujeito== ("inclusive quem não é do regime regular").
+>
+> > [!example]- 📊 Quadro de Confronto — quem pode optar
+> > | Sujeito | Pode optar pelo recolhimento? |
+> > | --- | --- |
+> > | Adquirente contribuinte do IBS/CBS pelo regime regular | Sim, se o instrumento de pagamento não permite a segregação |
+> > | Adquirente que não é do regime regular | ==Não== |
+> > | Responsável (art. 37) | Aplicam-se as regras de pagamento pelo contribuinte (art. 29), no que couber |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: o valor serve exclusivamente a débitos não extintos das respectivas operações (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Pergunte sempre "==o dinheiro paga o quê?=="; a resposta é ==exclusivamente== os débitos ==ainda não extintos== das ==respectivas operações==. Não paga débito de outra operação, nem os já extintos por split. Quem desvia a atenção para o momento da sobra (fim do período, compensação de ofício) quer que você esqueça essa restrição. Reincidência: 4º erro neste ponto.
+>
+> > [!example]- 📊 Quadro de Confronto — o que o valor paga
+> > | Alternativa tentadora | Por que cai |
+> > | --- | --- |
+> > | Débitos de operações diversas | A lei limita às ==respectivas operações== |
+> > | Débitos já extintos por split | Só os ==ainda não extintos== |
+> > | Sobra liberada no fim do período / compensada de ofício | A sobra é ==transferida== em até 3 dias úteis; não há compensação de ofício |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
+> [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: é faculdade ("poderá"), não dever, e só do regime regular (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Duas travas: ==poderá== (opção, nunca obrigação) e ==contribuinte do regime regular== (quem não é, não opta). No caso prático da pessoa física, a resposta correta vem do segundo filtro; a armadilha "deve" vem do primeiro. 2º erro seguido no mesmo sujeito.
+>
+> > [!example]- 📊 Quadro de Confronto — "pode" × "deve" × "quem"
+> > | Afirmação | Verdade |
+> > | --- | --- |
+> > | O adquirente deve recolher | ==Falso==: é opção (poderá) |
+> > | Qualquer adquirente pode | ==Falso==: só contribuinte do regime regular |
+> > | Depende da autorização do fornecedor | ==Falso==: a condição é o instrumento de pagamento que não permite a segregação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]]
+
 ### 21/10
 
 > [!question]- 21/10/2026 · P2 - Reforma Tributária · Split payment simplificado: opcional, percentual fixo e sem relação com o débito real (lote 4 da `/aula`)
