@@ -29,6 +29,88 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/10
+
+> [!calendar]- 📅 30/10/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 30/10 07:42 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73, multas formais (estilo FCC, item ilustrativo, sem lastro de prova) — não emitir documento de saída não tributada ou isenta: 10% das mercadorias, mínimo de 30 UPF-RS
+> > Na fiscalização, constata-se que o contribuinte deixou de emitir documento fiscal relativo à saída de mercadorias isentas. A multa formal prevista é de:
+> >
+> > (A) 5% do valor das mercadorias, não inferior a 5 UPF-RS.
+> > (B) 10% do valor das mercadorias, não inferior a 5 UPF-RS.
+> > (C) <mark style="background:#affad1">10% do valor das mercadorias, não inferior a 30 UPF-RS.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">5% do valor das mercadorias, não inferior a 30 UPF-RS.</mark>
+> > (E) 10% do valor das mercadorias, sem valor mínimo.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem deixa de emitir o documento fiscal de **saída** de mercadoria isenta ou não tributada paga <mark style="background:#fff88f">10% do valor das mercadorias</mark>, e o **mínimo** dessa multa é o mais alto da lista: <mark style="background:#fff88f">30 UPF-RS</mark>.
+> > >
+> > > **(D)** trocou o percentual: 5% é o de não exibir todos os documentos no trânsito (e só sobre os documentos não exibidos). **(A)** e **(B)** usam o mínimo de 5 UPF-RS, que é o das outras alíneas do inciso II (entrada sem documento, transporte de mercadoria própria, documento com erro). **(E)** tira o mínimo, que existe.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do mesmo heading (29/10): número igual em alínea vizinha. Fixe o percentual **e** o mínimo daquela alínea; hoje o erro foi o percentual, ontem foi o mínimo.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, II, "d"
+> > > d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a <mark style="background:#fff88f">10% do valor das mercadorias ou do preço do serviço, não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690` e `:7741`) — grifei em vermelho "10% do valor das mercadorias" (o "mín. 30 UPF-RS" já estava).
+> > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`; texto literal `:7741` (Lei 6.537/73, art. 11, II, "d").
+>
+> > [!question]- 30/10 07:42 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73, redução da multa (estilo FCC, item ilustrativo, sem lastro de prova) — desistência da impugnação: 25% da multa, pagamento integral em 15 dias, sem outra redução
+> > O contribuinte desiste da impugnação do Auto antes do julgamento de primeira instância e paga integralmente a multa no prazo legal. Quanto a outras reduções sobre a mesma multa:
+> >
+> > (A) pode cumular com a redução do pagamento após o 30º dia.
+> > (B) pode cumular, desde que o pagamento seja à vista.
+> > (C) <mark style="background:#affad1">é vedada a utilização de qualquer outra redução.</mark>
+> > (D) pode cumular, se a desistência for parcial.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">pode cumular com a redução aplicável às infrações formais.</mark>
+> >
+> > **Marquei:** 🟥 E (certeza `!`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem desiste da impugnação e paga tudo em até 15 dias da homologação ganha <mark style="background:#fff88f">25% de redução da multa e só essa</mark>: a lei <mark style="background:#fff88f">veda qualquer outra redução</mark> sobre a mesma multa. A desistência parcial só decide **qual parte** da multa recebe os 25%; não abre cúmulo.
+> > >
+> > > **(E)** e **(A)** cumulam com as reduções de pagamento da infração formal (a lei corta o cúmulo). **(B)** e **(D)** criam condições (pagamento à vista, desistência parcial) que a lei não coloca para liberar outra redução.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber: marquei com certeza. O item literal do final do parágrafo ("vedada a utilização de qualquer outra redução") é o que a banca troca por "pode cumular". Reincidência do mesmo heading (29/10, lote 10).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 10, § 6º
+> > > § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de <mark style="background:#fff88f">25% (vinte e cinco por cento)</mark> de seu valor, desde que o pagamento seja realizado integralmente em até 15 (quinze) dias contados da homologação da desistência, <mark style="background:#fff88f">vedada a utilização de qualquer outra redução</mark>. (Acrescentado Lei 15.576/20)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7548` e `:7663`) — grifei em vermelho "vedada a utilização de qualquer outra redução".
+> > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7548`; texto literal `:7663` (Lei 6.537/73, art. 10, § 6º).
+>
+> > [!question]- 30/10 10:55 · Legislação Tributária Estadual (RS) · Treino de incidência do ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — serviço prestado no exterior, ou iniciado lá, é hipótese de incidência
+> > Constitui hipótese de incidência do ICMS prevista na Lei 8.820/89:
+> >
+> > (A) apenas o serviço integralmente prestado dentro do território nacional.
+> > (B) a entrada de mercadoria importada, somente se feita por contribuinte habitual do imposto.
+> > (C) o transporte de pessoas realizado dentro do mesmo Município.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o fornecimento de mercadorias com serviços sujeitos ao ISS, em qualquer caso.</mark>
+> > (E) <mark style="background:#affad1">o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior.</mark>
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Entre as hipóteses de incidência está o <mark style="background:#fff88f">serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior</mark>: o que vem de fora também entra no ICMS, junto com a importação de mercadoria. A hipótese que você marcou (D) é a vizinha da lista, mas tem condição: o serviço do ISS só entra no ICMS <mark style="background:#fff88f">quando a lei complementar o sujeitar expressamente</mark> ao imposto estadual, nunca "em qualquer caso".
+> > >
+> > > **(A)** inverte o território. **(B)** exige habitualidade, que a importação dispensa. **(C)** é transporte intramunicipal, que é ISS. **(D)** apaga a condição da lei complementar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundi com **exportação** (que não incide) e descartei a certa. A direção decide: serviço **prestado no exterior** (vem de fora, incide, irmão da importação) × operação ou prestação **destinada ao exterior** (sai do Brasil, não incide). Chute errado, sem ilusão de saber; a alternativa D ainda perdeu a condição da lei complementar ("em qualquer caso").
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.820/89, art. 3º, V e VII
+> > > V - o fornecimento de mercadorias com prestação de serviços sujeitos ao imposto sobre serviços, de competência dos Municípios, quando a lei complementar aplicável expressamente o sujeitar à incidência do imposto estadual;
+> > > VII - <mark style="background:#fff88f">o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior</mark>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: incidência e não incidência]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:688` e `:710`) — grifei em vermelho "serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior".
+> > > **Fonte:** nota `:688`; texto literal `:710` (Lei 8.820/89, art. 3º, VII); Lei 8.820 (portal Receita, vigente 2026), `pdf-md`: Art. 3º.
+
 ### 29/10
 
 > [!calendar]- 📅 29/10/2026 (9 dúvidas · clique para expandir)
@@ -940,6 +1022,9 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
 > >
 > >
 > >

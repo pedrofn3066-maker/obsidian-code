@@ -643,7 +643,10 @@ def carregar(stem):
 
 
 def stems_materias():
-    return sorted(nfc(f.stem) for f in MATERIAS.glob("*.md") if not f.stem.startswith("MOC"))
+    # nota vazia não é matéria: a da Bahia ficou com 0 bytes em MATERIAS/ depois do arquivamento (27/10/2026)
+    # e, sem este filtro, atraía os cadernos de LTE do RS pelo nome
+    return sorted(nfc(f.stem) for f in MATERIAS.glob("*.md")
+                  if not f.stem.startswith("MOC") and f.stat().st_size > 0)
 
 
 # ---------------------------------------------------------------------------
@@ -659,7 +662,8 @@ class Caderno:
         self.erro_tipo = sem_acento(str(campos.get("erro_tipo") or "")).lower().strip()
         self.total = _int(campos.get("total"))
         self.acertos = _int(campos.get("acertos"))
-        self.pares = pares_do_caderno(self.materia)
+        self.pares = pares_do_caderno(self.materia, self.data)
+        self.origem = chave(str(campos.get("origem") or ""))  # "aula" nas notas geradas pelo PY/aula-diario.py
         assuntos = campos.get("assuntos") if isinstance(campos.get("assuntos"), list) else []
         erros_nao_listados = (not erros and self.total and self.acertos is not None
                               and self.acertos < self.total)
@@ -735,8 +739,17 @@ def ler_cadernos():
     return out
 
 
-def pares_do_caderno(materia):
+LTE_RS = [("P2 - Legislação Tributária Estadual (RS)", None),
+          ("P2 - Legislação Tributária Estadual (RS)", "lte nacional")]
+
+
+def pares_do_caderno(materia, data=None):
     k = chave(materia)
+    if k.startswith("legislacao tributaria estadual"):
+        # Caderno de LTE sem "(RS)" anterior a RS_DESDE era da Bahia (arquivada): não conta para o RS.
+        if "(rs)" not in k and data is not None and data < RS_DESDE:
+            return []
+        return LTE_RS
     if k in DIARIO_PARA_NOTAS:
         return DIARIO_PARA_NOTAS[k]
     if k.startswith("fluencia de dados"):
@@ -861,6 +874,7 @@ class Unidade:
         self.dist = None
         self.heading, self.score = None, 0.0
         self.ocorrencias = []
+        self.de_hoje = []  # (caderno, assunto) de hoje que caíram neste tópico: marcam o item do plano como feito
         self.conteudo, self.escrito_ult, self.prox_vencido = 0, None, None
         self.tec_link = None  # 1º link do TEC sob o heading ("Resumo tec: (…)")
         # modo Santos: heading do edital de Santos que este item cobre, peso do bloco, foco e dica da banca
@@ -969,19 +983,50 @@ def montar_unidades(pares):
     return unidades
 
 
+def chave_heading(txt):
+    # o PY/aula-diario.py troca " — " por " - " ao gravar o heading (o " — " separa o placar)
+    return chave(limpar_titulo(txt).replace(" — ", " - "))
+
+
+def unidade_do_heading(unidades, pares, texto):
+    """A /aula grava o heading exato que treinou. O tópico do plano é a unidade cujo heading É esse
+    heading ou o CONTÉM (sub-heading, como "Livros contábeis" dentro de "Escrituração"); entre várias,
+    a mais funda. None se o heading não existe nas notas do caderno (aí vale a semelhança de nomes)."""
+    k = chave_heading(texto)
+    melhor = None
+    for stem in {s for s, _ in pares if existe_nota(s)}:
+        n = carregar(stem)
+        for i, _, txt in n.headings:
+            if chave_heading(txt) != k:
+                continue
+            for u in unidades:
+                if not u.heading or u.heading[0] is not n:
+                    continue
+                _, ui, univel, _ = u.heading
+                if (ui == i or i in n.escopo(ui, univel)) and (melhor is None or ui > melhor[0]):
+                    melhor = (ui, u)
+    return melhor[1] if melhor else None
+
+
 def associar(unidades, pares, cadernos, hoje):
     alvo = set(pares)
     for c in cadernos:
         if c.data > hoje or not alvo & set(c.pares):
             continue
         for texto, erro, pct in c.itens:
-            melhor, ms = None, 0.0
-            for u in unidades:
-                s = semelhanca(u.topico, texto, u.dist, estrito=False)
-                if s > ms:
-                    melhor, ms = u, s
-            if melhor and ms >= SCORE_ASSUNTO:
+            melhor = unidade_do_heading(unidades, c.pares, texto) if c.origem == "aula" else None
+            if melhor is None:
+                ms = 0.0
+                for u in unidades:
+                    s = semelhanca(u.topico, texto, u.dist, estrito=False)
+                    if s > ms:
+                        melhor, ms = u, s
+                if ms < SCORE_ASSUNTO:
+                    melhor = None
+            if melhor:
                 melhor.ocorrencias.append((c.data, erro, pct, c))
+                if c.data == hoje:
+                    melhor.de_hoje.append((c, texto))
 
 
 def classificar(u, hoje):
@@ -1635,7 +1680,51 @@ def detalhe_guruja(a):
     return " · ".join(partes)
 
 
-def plano(hoje):
+FOTOS = VAULT / ".vault-meta" / "plano"  # foto do plano de cada dia (gitignorada)
+
+
+def ler_foto(hoje):
+    """Itens do plano gravados na 1ª geração do dia, por slot; None se o dia ainda não tem foto."""
+    f = FOTOS / f"{hoje.isoformat()}.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return None
+
+
+def gravar_foto(hoje, foto):
+    FOTOS.mkdir(parents=True, exist_ok=True)
+    (FOTOS / f"{hoje.isoformat()}.json").write_text(json.dumps(foto, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def secoes_da_foto(congelado, unidades, hoje):
+    """Remonta as seções do slot com os mesmos tópicos da foto, na mesma ordem e com os motivos da manhã."""
+    por_chave = {(u.nota.stem, u.topico): u for u in unidades}
+    secoes = []
+    for acao, itens in congelado:
+        its = []
+        for it in itens:
+            u = por_chave.get((it["nota"], it["topico"]))
+            if u:  # tópico que saiu do checklist depois da foto some sem aviso
+                its.append((u, it["razoes"], dicas(acao, u, it["razoes"], hoje)))
+        secoes.append((acao, its))
+    return secoes
+
+
+def feito_hoje(acao, u, hoje):
+    """Quem marcou o item hoje: caderno do TEC ou /aula no heading (Fazer questões, Revisar) ou escrita no
+    heading (Ler). Questões em outro heading não marcam nada: aparecem em 'Fora do plano'."""
+    if acao in ("questoes", "revisar"):
+        fontes = sorted({"aula" if c.origem == "aula" else "TEC" for c, _ in u.de_hoje})
+        return " + ".join(fontes) or None
+    if acao == "ler" and u.escrito_ult == hoje:
+        return "escrito hoje"
+    return None
+
+
+def plano(hoje, refazer=False):
+    foto = None if refazer else ler_foto(hoje)
+    nova_foto = {}
     fech, fech_msg = carregar_fechamento(hoje)
     guruja = meta_guruja(hoje)
     semana = (hoje - inicio_ciclo(hoje)).days // 7 + 1
@@ -1646,6 +1735,7 @@ def plano(hoje):
 
     fase_rf = fase_reta_final(hoje)
     slots = []
+    planejados = set()  # (caderno, assunto) de hoje que marcaram algum item do plano
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
              "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
@@ -1728,14 +1818,26 @@ def plano(hoje):
                         r = ("revisar", u.peso * 0.4, [f"roteiro da reta final (dia {fase_rf[0]}): {fase_rf[1]}"])
                     if r:
                         por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf), u, r[2]))
-                for acao, n in ENFASE.get(slot, [("ler", 2), ("questoes", 2), ("revisar", 2)]):
-                    if acao == "ler" and fase in ("consolidação", "reta final"):
-                        continue
-                    if topo and acao in ("questoes", "revisar"):
-                        n += COTA_TOP
-                    itens = sorted(por_acao[acao], key=lambda x: -x[0])[:n]
-                    s["secoes"].append((acao, [(u, razoes, dicas(acao, u, razoes, hoje))
-                                               for _, u, razoes in itens]))
+                congelado = (foto or {}).get(slot)
+                if congelado and congelado["rotulo"] == rotulo:
+                    s["secoes"] = secoes_da_foto(congelado["secoes"], unidades, hoje)
+                else:
+                    for acao, n in ENFASE.get(slot, [("ler", 2), ("questoes", 2), ("revisar", 2)]):
+                        if acao == "ler" and fase in ("consolidação", "reta final"):
+                            continue
+                        if topo and acao in ("questoes", "revisar"):
+                            n += COTA_TOP
+                        itens = sorted(por_acao[acao], key=lambda x: -x[0])[:n]
+                        s["secoes"].append((acao, [(u, razoes, dicas(acao, u, razoes, hoje))
+                                                   for _, u, razoes in itens]))
+                nova_foto[slot] = {"rotulo": rotulo, "secoes": [
+                    [acao, [{"nota": u.nota.stem, "topico": u.topico, "razoes": razoes} for u, razoes, _ in its]]
+                    for acao, its in s["secoes"]]}
+                for acao, its in s["secoes"]:
+                    for u, _, extra in its:
+                        extra["feito"] = feito_hoje(acao, u, hoje)
+                        if acao in ("questoes", "revisar"):
+                            planejados.update((c.nome, t) for c, t in u.de_hoje)
                 alocar(minutos - meta_min, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
                 flash = secao_flash(s["secoes"], unidades, hoje)
                 if flash:
@@ -1743,9 +1845,16 @@ def plano(hoje):
                 s["usado"], s["orcamento"] = alocar(minutos - meta_min, s["secoes"])
         slots.append(s)
 
+    if hoje == date.today() and nova_foto and nova_foto != foto:
+        gravar_foto(hoje, nova_foto)
+    fora = [(c.materia, texto, "aula" if c.origem == "aula" else "TEC")
+            for c in cadernos if c.data == hoje
+            for texto, _, _ in c.itens if (c.nome, texto) not in planejados]
+
     s1 = ("S1 · ocupado pelo simulado" if dia == "domingo"
           else "S1 · 30 min · revisão ativa — use o painel S1 - Revisão de ontem")
     return {"data": hoje, "dia": NOME_DIA[hoje.weekday()], "semana": semana, "fase": fase,
+            "congelado": foto is not None, "fora": fora,
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
@@ -1845,7 +1954,8 @@ def render_texto(p):
             for k, (u, razoes, extra) in enumerate(itens, 1):
                 prefixo = f"[{u.nota_exibida().stem}] " if varias_notas(s) else ""
                 alvo = seta(u)
-                out.append(f"    {k}. {prefixo}{u.topico}{'  → ' + alvo if alvo else ''}")
+                marca = f"  ✓ feito ({extra['feito']})" if extra.get("feito") else ""
+                out.append(f"    {k}. {prefixo}{u.topico}{'  → ' + alvo if alvo else ''}{marca}")
                 out.append(f"       {meta_item(u)}")
                 out.append(f"       {' · '.join(razoes)}")
                 out.append(f"       ⏱ {faixa(extra)}")
@@ -1857,6 +1967,11 @@ def render_texto(p):
                 out.append(f"       como: {extra['como']}")
         if s["secoes"]:
             out += ["", f"  {REGISTRO}"]
+    out += ["", ("Tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)." if p["congelado"]
+                 else "Tópicos escolhidos agora e congelados para o resto do dia.")]
+    if p["fora"]:
+        out.append("Fora do plano hoje (questões que não marcam nenhum item): "
+                   + "; ".join(f"{m} › {t} ({o})" for m, t, o in p["fora"]))
     return "\n".join(out)
 
 
@@ -1948,7 +2063,7 @@ JS = r"""
   }
   [].forEach.call(document.querySelectorAll("li.item"), function (li) {
     var cb = li.querySelector("input");
-    cb.checked = ler(li.dataset.k); li.classList.toggle("feito", cb.checked);
+    cb.checked = li.classList.contains("auto") || ler(li.dataset.k); li.classList.toggle("feito", cb.checked);
     cb.addEventListener("change", function () {
       gravar(li.dataset.k, cb.checked); li.classList.toggle("feito", cb.checked); contar();
     });
@@ -2083,8 +2198,10 @@ def render_html(p):
                     for r, hr in extra["onde"])
                 chave_item = escape(f"{s['slot']}:{u.topico}")
                 h.append(
-                    f'<li class="item {acao}{"" if extra["cabe"] else " sobra"}" data-k="{chave_item}">'
-                    f'<label class="chk"><input type="checkbox"><span class="tempo">{escape(faixa(extra))}</span></label>'
+                    f'<li class="item {acao}{"" if extra["cabe"] else " sobra"}{" auto" if extra.get("feito") else ""}"'
+                    f' data-k="{chave_item}">'
+                    f'<label class="chk"><input type="checkbox"><span class="tempo">{escape(faixa(extra))}'
+                    f'{"<br>✓ " + escape(extra["feito"]) if extra.get("feito") else ""}</span></label>'
                     f'<div class="corpo">{nota}<a class="topico" href="{href}">{escape(u.topico)}</a>{alvo_html}'
                     f'<span class="meta">{escape(meta_item(u))}</span>'
                     f'<span class="razao">{escape(" · ".join(razoes))}</span>'
@@ -2094,8 +2211,14 @@ def render_html(p):
         if s["secoes"]:
             h.append(f'<div class="registro">{escape(REGISTRO)}</div>')
         h.append("</div>")
+    if p["fora"]:
+        h.append('<div class="registro"><strong>Fora do plano hoje</strong> (questões que não marcam nenhum item): '
+                 + escape("; ".join(f"{m} › {t} ({o})" for m, t, o in p["fora"])) + "</div>")
     h.append('<div class="rodape">gerado por PY/plano-dia.py com o estado atual do vault · '
-             'critérios em Painel/Plano do dia.md · tempos são estimativas (MIN_ACAO)</div>')
+             + ("tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)" if p["congelado"]
+                else "tópicos escolhidos agora e congelados para o resto do dia")
+             + ' · ✓ = TEC ou /aula no heading hoje · critérios em Painel/Plano do dia.md · '
+             'tempos são estimativas (MIN_ACAO)</div>')
     if tem_itens:
         h.append(f"<script>{JS.replace('__DIA__', dia)}</script>")
     return "\n".join(h)
@@ -2162,6 +2285,8 @@ def main():
     ap.add_argument("--diag", metavar="MATÉRIA", help="audita casamentos e métricas de uma matéria")
     ap.add_argument("--diag-santos", action="store_true",
                     help="confere o Checklist Santos por bloco contra as notas do nexus")
+    ap.add_argument("--refazer", action="store_true",
+                    help="ignora a foto do dia (.vault-meta/plano/) e escolhe os tópicos de novo")
     a = ap.parse_args()
     hoje = date.fromisoformat(a.data) if a.data else date.today()
 
@@ -2171,7 +2296,7 @@ def main():
     if a.diag:
         diagnostico(a.diag, hoje)
         return
-    p = plano(hoje)
+    p = plano(hoje, refazer=a.refazer)
     if a.texto:
         print(render_texto(p))
         return

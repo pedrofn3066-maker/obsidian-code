@@ -1,0 +1,71 @@
+---
+name: revisao
+description: 'Retomada: primeiro o S1 em texto (o que errou e mexeu ontem), depois rodadas mistas ou simulado nos pontos mais críticos das filas de reforço e de releitura. Sem conteúdo novo. Digite /revisao.'
+disable-model-invocation: true
+---
+
+# Revisao (retomar o que ficou devendo, mais revisar que aprender)
+
+Paths relativos à raiz do cofre (`nexus/`). A `/aula` ensina o ponto que o Pedro indica; a `/revisao` **retoma** o que já passou por ele e não fixou. Mistura matérias à vontade, às vezes vira simulado. A `/vespera` fica para a semana da prova.
+
+**Palavras-guia: S1 primeiro, alicerce depois.** O que ele errou e mexeu **ontem** vem antes de tudo (é o S1, aqui no chat, sem abrir o HTML). Depois, entre dois pontos críticos da fila, vai primeiro o **alicerce**: o que sustenta os headings seguintes da matéria. Compreensão antes de decoreba: ponto que ele não entende não ganha item de memória, ganha 3 linhas e vai para a `/aula`.
+
+Reaproveita em vez de repetir: **estilo FCC, regra do endereço, ângulo, resposta com confiança e correção** são os Passos 4 e 5 de `.agents/skills/aula/SKILL.md` (leia esses dois antes da primeira rodada). **Registro** é o `.agents/skills/aula/registro.md`, com `Lote` = `R1`, `R2`… (o simulado também usa `R`).
+
+## Passo 0 — situar
+
+Mostre **sempre** estas opções, em toda sessão, mesmo que o Pedro já conheça a skill (pedido dele em 30/10: elas orientam a escolha). Pergunte numa linha, com opção clicável, o **tempo** (padrão 40 min: S1 de uns 15 + 2 rodadas da fila) e o **modo**:
+- **S1 + fila** (padrão): Passo 1, depois Passo 2 em rodadas mistas;
+- **só S1**: pare depois do Passo 1;
+- **uma matéria**: o recorte pedido, no Passo 2;
+- **simulado**: depois do S1, 10 a 20 itens no tamanho de prova FCC (o limite "curto" da `/aula` não vale aqui), resposta no fim, correção só depois do último.
+
+**Concluído** quando tempo e modo estão definidos.
+
+## Passo 1 — S1 em texto: o que errou e mexeu ontem
+
+Nunca rode `PY/s1-ontem.py` (abre o HTML). Tudo sai no chat:
+
+1. `sh PY/s1-ontem.sh`: lista as notas de ontem com a hora. "Ontem" é o dia anterior ao calendário; se não houve estudo (segunda-feira, folga), use o último dia com log em `Questoes/Aula/` e diga qual.
+2. **Erros de ontem** (prioridade máxima): linhas `errada` e `certa-motivo-errado` de `Questoes/Aula/<ontem>.md`, e `## Erros a revisar` dos cadernos `Questoes/Diario/<ontem>*.md` (TEC). Cada um volta com **ângulo novo** e redação nova (`python3 PY/aula-fila.py "<nota>" "<heading>"` sugere o ângulo e a redação exata do conceito); 🎯certeza vem primeiro.
+3. **O que ele mexeu**: notas de `MATERIAS/` e `SEFAZ RS/` da lista. O texto que entrou está em `sh PY/s1-ontem.sh -p > "$TMPDIR/s1.txt"` (saída grande: leia só o bloco das notas escolhidas, nunca despeje). Cada trecho acrescentado ou corrigido vira 1 item de **recuperação**, perguntado antes de ele reabrir a nota.
+4. Monte a rodada S1 (3 a 6 itens, matérias misturadas) no padrão do Passo 4 da `/aula`: FCC, A–E, curto, endereço, linha lida da nota e do dispositivo; sem fonte lida, sem item. Termine com a linha de resposta compacta (`1 B!, 2 D, 3 A?`). Corrija e registre (Passo 3 abaixo) antes de seguir.
+
+**Concluído** quando todo erro de ontem tem item na rodada (ou foi adiado com motivo dito em uma linha) e toda nota mexida ontem tem pelo menos 1 item de recuperação.
+
+## Passo 2 — a fila crítica (alicerce primeiro)
+
+Só depois do S1. Rode `python3 PY/revisao-fila.py` (regrava `Painel/Fila de revisão por tópico.md`) e leia o painel: ele junta, por **heading** e por **conceito**, todas as matérias do RS. Seções: 🎯 ilusão de saber · 1 reler antes de refazer · 2 refazer questões · 3 esquecimento ou agenda vencida · 4 conceitos que voltam hoje (com o ângulo sugerido) · 5 dominados que vencem · 6 reincidentes do caderno sem treino. Para ver uma matéria só: `python3 PY/plano-dia.py --diag "<matéria>"` ou `python3 PY/aula-fila.py "<nota>" "<heading>"`.
+
+`erro_tipo: desconhecimento` nos cadernos é o sinal mais próximo de "não compreendi": o painel já o coloca na seção 1.
+
+Ordem de escolha:
+1. ilusão de saber (🎯certeza) e reincidente que **não melhorou**;
+2. `desconhecimento` e acerto abaixo de 60%, **no heading mais cedo da nota** (alicerce: `python3 PY/indice-materia.py "MATERIAS/<nota>.md"` mostra a ordem);
+3. volta hoje e esquecimento vencido, pelo peso (ganho potencial);
+4. manutenção de dominado: no máximo 1 item em cada 5.
+
+Ponto **nunca visto** (sem log na `/aula` e sem caderno) não entra: diga quais são e indique `/aula`. Ponto que ele não entende: 3 linhas, marque `errada`, indique `/aula`.
+
+**Rodada** (5 itens de matérias diferentes) no padrão do Passo 4 da `/aula`, ângulo diferente do último usado. **Simulado:** itens no tamanho de prova (enunciado de até ~6 linhas, alternativas completas), matérias na proporção do peso VINTEUM, ordem embaralhada, uns ~90 s por item, sem corrigir no meio.
+
+**Concluído** quando cada item tem conceito, motivo (da lista acima), ângulo e linha lida, e a linha de resposta está no fim.
+
+## Passo 3 — corrigir e registrar (vale para o S1 e para cada rodada)
+
+Correção primeiro, ferramentas depois (Passo 5 da `/aula`): a primeira saída depois da resposta é o texto da correção. Curta: acertou, uma linha; errou, **conceito** em uma frase, `X → Y` e a pegadinha. Destaque **certeza e errou** e **chute e acertou**. Só o placar (`3 de 5`) e as matérias que falharam; no simulado, placar por matéria e tempo médio por item.
+
+Depois, sem pedir, o registro do `registro.md` (log, errados no caderno, grifo vermelho, `python3 PY/aula-diario.py`). Itens da `/revisao` contam como questões feitas.
+
+**Concluído** quando o log tem uma linha por item e cada errado tem entrada no caderno.
+
+## Passo 4 — repetir ou fechar
+
+Sobrou tempo: ofereça **outra rodada** da fila (recomendada), com a fila refeita (o que errou volta em outro ângulo), ou **fechar**. Ao fechar, ficha curta: placar total e por matéria, até 10 conceitos que ainda falharam (`[[Nota#Heading]]` + a regra em uma frase), o que ficou dominado, e **uma ação para amanhã** (ex.: `/aula` nos pontos nunca vistos ou nos que ele não compreendeu).
+
+## Regras
+
+- Só registra (como a `/aula`); nunca edita `MATERIAS/` além do grifo vermelho, nem `Agenda.md`.
+- Sem conteúdo novo e sem item sem lastro. Nunca invente artigo, número, prazo ou exceção.
+- RS apenas (Santos e Bahia só no histórico do git). Em dúvida, pergunte.
+- Português do Brasil, direto. Nunca commita nem apaga arquivo.

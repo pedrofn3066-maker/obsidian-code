@@ -8,6 +8,42 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/10
+
+> [!question]- 30/10/2026 · Contabilidade Geral · Razão é sistemático e o Diário é cronológico (Livros contábeis)
+> **Pergunta:** erro da `/revisao` (R1, marcado com certeza): colei no Razão a natureza cronológica, que é do Diário.
+>
+> **Explicação do Tutor:**
+> O ==Razão== agrupa o registro **por conta** (natureza ==sistemática==), é facultativo pela regra geral e obrigatório para o IRPJ, e dispensa registro e autenticação. O ==Diário== registra cada lançamento **em ordem do tempo** (==cronológico==) e é obrigatório pelo Código Civil.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Razão | Diário |
+> > | --- | --- | --- |
+> > | Unidade de registro | conta | lançamento |
+> > | Natureza | **sistemático** | **cronológico** |
+> > | Obrigatoriedade | facultativo (obrigatório p/ IRPJ e Res. CFC 1.330) | obrigatório (Código Civil) |
+> > | Registro e autenticação | dispensa | requer |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:353-357`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE GERAL#30/10]]
+
+> [!question]- 30/10/2026 · Contabilidade Geral · DFC: uma transação pode ter fluxos em mais de uma atividade (CPC 03)
+> **Pergunta:** erro da `/revisao` (R1): marquei que o pagamento da prestação de um financiamento fica inteiro numa só atividade.
+>
+> **Explicação do Tutor:**
+> Na DFC, ==uma única transação pode ter fluxos em mais de uma atividade==: na prestação do financiamento, os **juros pagos** têm classificação principal (Operacional) e ==alternativa (Financiamento)==, a critério da entidade, e a **amortização do principal** vai sempre para Financiamento. Por isso "deve ficar inteira numa só atividade" é errado pelo "deve", não pela atividade. "Não pode" e "nunca" em classificação costumam sinalizar item errado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parte da prestação | Atividade na DFC |
+> > | --- | --- |
+> > | Juros pagos | Operacional (principal) ou Financiamento (alternativa), a entidade escolhe e divulga |
+> > | Amortização do principal | Financiamento |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3339`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE GERAL#30/10]]
+
 ### 24/10
 
 > [!question]- 24/10/2026 · Contabilidade de Custos · Gasto × desembolso (treino /aula)

@@ -35,7 +35,9 @@ python3 "$HOME/Documents/nexus/PY/plano-dia.py" --diag Penal
 
 `--data` planeja outro dia (útil no domingo, para ver a semana). `--texto` imprime no terminal. `--diag` mostra, para uma matéria, cada tópico com o heading que o script escolheu, o conteúdo contado, os cadernos casados e a ação resultante — é o comando para desconfiar de uma recomendação.
 
-Nada é armazenado: cada execução lê o estado atual das notas, do Diario e da grade — **com uma exceção, o [[Fechamento da semana]]** (abaixo).
+Cada execução lê o estado atual das notas, do Diario e da grade, com duas exceções: o [[Fechamento da semana]] (abaixo) e a **foto do dia**.
+
+**Foto do dia e ✓ automático (desde 30/10/2026).** A 1ª geração do dia grava os tópicos de cada slot em `.vault-meta/plano/AAAA-MM-DD.json` (fora do git). As gerações seguintes do mesmo dia mostram **os mesmos tópicos**, com os motivos da manhã; `--refazer` descarta a foto e escolhe de novo. Um item fica marcado sozinho (✓, com a fonte) quando entra no Diario, com a data de hoje, um caderno do **TEC** ou uma **/aula** naquele heading (*Fazer questões* e *Revisar*), ou quando o heading recebe texto hoje (*Ler*). Questões de outro heading não marcam nada: aparecem no fim, em "Fora do plano hoje". A caixinha manual continua valendo. A /aula casa pelo **heading exato** que treinou (o item conta para o tópico cujo heading é ele ou o contém); o TEC continua casando pelo nome do assunto.
 
 ## Meta do Guruja (desde 24/10/2026)
 

@@ -127,6 +127,17 @@ Base da Estrutura Conceitual (Possati, p. 6–14): o objetivo da maioria das ent
 
 ⚠️ O alcance da informação contábil é **mais abrangente** que as demonstrações, mas a informação das demonstrações continua sendo o **núcleo**. É improvável que os RCPGs forneçam tudo — o usuário pode consultar outras fontes.
 
+**Seleção da informação para as demonstrações contábeis (item 8.11, NBC TSP Estrutura Conceitual — `ERRO CASP`, 06/10, #3798932):** as necessidades dos usuários incluem informação sobre situação patrimonial, desempenho e fluxos de caixa para: (a) identificar os **recursos** da entidade e as **demandas** por esses recursos na data do relatório; (b) avaliar se a entidade adquiriu recursos com **economicidade** e <mark style="background:#fff88f">os utilizou de forma eficiente e eficaz para alcançar os seus objetivos na prestação de serviços</mark>; e (c) avaliar o desempenho, a **liquidez** e a **solvência** da entidade. ⚠️ Distratores clássicos de banca (FGV): estimar valor de ações no mercado, maximizar lucro operacional, distribuir dividendos ou mensurar retorno financeiro de investidores privados (lógica privada, estranha ao RCPG).
+
+> [!quote]- Texto literal: item 8.11, NBC TSP Estrutura Conceitual (`ERRO CASP`, 06/10, #3798932)
+> 8.11 As necessidades de informação dos usuários identificados no Capítulo 2 corroboram a seleção da informação para as demonstrações contábeis. Essas necessidades incluem a informação sobre a situação patrimonial, o desempenho e os fluxos de caixa da entidade para:
+> (a) possibilitar aos usuários identificarem os recursos da entidade e as demandas por estes recursos na data do relatório;
+> (b) informar as avaliações de questões como se a entidade adquiriu recursos com economicidade e <mark style="background:#fff88f">os utilizou de forma eficiente e eficaz para alcançar os seus objetivos na prestação de serviços</mark>; e
+> (c) informar as avaliações do desempenho e a liquidez e solvência da entidade.
+
+> [!info]- Ponte
+> - [[P2 - CASP#- Introdução às DCs]]: retoma a finalidade das demonstrações contábeis na NBC TSP 11 (fontes, alocações e custos dos serviços).
+
 #### Características qualitativas
 
 | Característica | Conceito |
@@ -264,6 +275,28 @@ II - empresa controlada: sociedade cuja maioria do capital social com direito a 
 | IV. Empenho, liquidação e pagamento de folha de pessoal de R$ 120 mil | Despesa reconhecida em R$ 120.000 | VPD por causa da liquidação da despesa com pessoal |
 | V. Recebimento de garantia de R$ 20 mil, passível de devolução | Ingresso extraorçamentário de R$ 20.000 | Variação patrimonial qualitativa (não é receita) |
 
+**Caso clássico de prova — Aquisição e consumo de material de expediente (estoque):** no enfoque orçamentário a despesa ocorre no **empenho**; no enfoque patrimonial, a VPD só ocorre no <mark style="background:#fff88f">consumo efetivo (saída do estoque)</mark>, não na licitação, no empenho, na entrega nem na simples requisição (`ERRO CASP`, 06/10, #3385303):
+
+| Evento | Natureza | Efeito contábil / Lançamento (MCASP 11ª ed.) |
+| --- | --- | --- |
+| 1. Licitação e contrato | Controle | Atos potenciais (classes 7 e 8) — **sem efeito patrimonial** |
+| 2. Empenho | Orçamentária | `D 6.2.2.1.1 Crédito Disponível` / `C 6.2.2.1.3.01 Crédito Empenhado a Liquidar` — **sem efeito patrimonial** |
+| 3. Entrega pelo fornecedor (liquidação) | Patrimonial (**qualitativa** / permutativa) | `D 1.1.5.6 Estoque - Almoxarifado` / `C 2.1.3 Fornecedores a CP` — **não altera o PL** |
+| 4. Requisição pelo setor | Nenhum | Material ainda está no estoque |
+| 5. **Consumo** pelo setor | Patrimonial (**quantitativa — VPD**) | `D 3.3.1.1.1 Consumo de Material` / `C 1.1.5.6 Estoques - Almoxarifado` — **reduz o PL** |
+
+**VPD paga antecipadamente × Estoque** (`ERRO CASP`, 06/10, #3799022):
+- **Compra à vista de material de consumo** (expediente, limpeza) para uso no exercício seguinte → entra em **Estoques** (`D Estoques / C Caixa`), <span class="g-cond">não</span> em VPD paga antecipadamente.
+- **Pagamento antecipado de serviço contínuo** (ex.: aluguel de veículo ou seguro para o ano seguinte) → entra no Ativo como <mark style="background:#fff88f">VPD Paga Antecipadamente</mark> (`D VPD Paga Antecipadamente / C Caixa`, fato permutativo), sendo apropriada como VPD mês a mês conforme o uso (`D VPD / C VPD Paga Antecipadamente`).
+
+> [!tip]- Lupa: por que estoque para uso futuro não é VPD paga antecipadamente
+> **A ideia em uma frase:** bem físico estocável (papel, produto de limpeza) espera o consumo na conta **Estoques**; o que vai para **VPD Paga Antecipadamente** é o direito a um serviço futuro já pago (aluguel, prêmio de seguro, assinatura).
+> **O passo a passo (`ERRO CASP`, 06/10, #3799022):** a entidade pagou em 30/12 R$ 2.000 em material de escritório, R$ 3.000 em produtos de limpeza e R$ 24.000 de aluguel antecipado para o ano seguinte. No BP de 31/12: (1) os R$ 5.000 de materiais são **Estoques**; (2) só os **R$ 24.000** do aluguel são **VPD Paga Antecipadamente**.
+> **O erro clássico:** somar os materiais comprados para o trimestre seguinte como "VPD paga antecipadamente" (marcar R$ 5.000 ou R$ 29.000) ou marcar o mês do empenho como o mês da VPD de material de expediente.
+
+> [!info]- Ponte
+> - [[P2 - CASP#- Estoque]]: regras de mensuração e baixa de estoque pela NBC TSP 04.
+
 ## - Variação patrimonial
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -307,6 +340,21 @@ c. Pelo surgimento de um passivo, **sem o correspondente ativo**.
 - **Recebimento de depósitos em caução:** variação **qualitativa** (`D - Caixa` / `C - Valores restituíveis`).
 
 Gabarito da questão: alienação = incorreta; caução = correta (enunciado não capturado).
+
+**Cinco fatos cobrados pela FCC — Quantitativa (VPA/VPD) × Qualitativa × Orçamentária** (`ERRO CASP`, 06/10, #2873974):
+
+| Fato contábil | Classificação | Lançamento patrimonial (MCASP) |
+| --- | --- | --- |
+| **Reversão de provisão** (ex.: riscos cíveis) | **Quantitativa aumentativa (VPA)** | `D 2.x.7 Provisões` / `C 4.9.7.1 Reversão de Provisões` (extingue passivo sem saída de ativo → sobe o PL) |
+| **Lançamento de tributos** (impostos, taxas, contribuição de melhoria) no fato gerador | **Quantitativa aumentativa (VPA)** | `D 1.1.2.1 Créditos Tributários a Receber` / `C 4.1.1.2 Impostos` |
+| **Apropriação mensal de 13º salário** por competência | **Quantitativa diminutiva (VPD)** | `D 3.1.1 Remuneração a Pessoal - 13º` / `C 2.1.1.1 Pessoal a Pagar - 13º` (surge passivo sem ativo → reduz o PL) |
+| **Baixa de estoque por distribuição gratuita** em evento | **Quantitativa diminutiva (VPD)** | `D 3.3.2 VPD Distribuição Gratuita` / `C 1.1.5 Estoques` (sai ativo sem passivo → reduz o PL) |
+| **Empenho de despesa** (ex.: serviços de TI) | **Apenas orçamentária** | Sem lançamento nas classes 1 a 4 (não é variação patrimonial nem qualitativa nem quantitativa) |
+
+> [!tip]- Lupa: o teste de 5 segundos para separar Quantitativa de Qualitativa
+> **A ideia em uma frase:** se o lançamento usa conta da **Classe 3 (VPD)** ou **Classe 4 (VPA)**, o Patrimônio Líquido mudou — então a variação é **quantitativa**, nunca qualitativa.
+> **O passo a passo:** pergunte "entrou ou saiu ativo/passivo **sem contrapartida equivalente** no patrimônio?" (1) Apropriou 13º mês a mês: nasceu obrigação (Passivo) sem entrar bem (Ativo) → **VPD (quantitativa)**. (2) Reverteu provisão: sumiu obrigação (Passivo) sem sair dinheiro (Ativo) → **VPA (quantitativa)**. (3) Comprou estoque a prazo ou recebeu caução: subiu Ativo e subiu Passivo no mesmo valor → **permuta (qualitativa)**.
+> **O erro clássico:** chamar apropriação mensal de 13º ou lançamento de imposto de "qualitativa" por não haver saída/entrada imediata de caixa (`ERRO CASP`, 06/10, #2873974).
 
 **2.3. APROPRIAÇÃO**
 
@@ -418,6 +466,27 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 
 ## - Bens, inventário
 - [ ] status [dom:: 1] [peso:: 3]
+
+**Classificação dos Bens Públicos quanto à destinação** (Código Civil, art. 99; MCASP 11ª ed. — `ERRO CASP`, 25/09, IBAM Guarujá):
+
+| Espécie | Definição (MCASP / CC, art. 99) | Exemplos do MCASP |
+| --- | --- | --- |
+| **Bens de uso comum do povo** | destinados ao uso coletivo em geral, sem restrição ou formalidade | rios, mares, estradas, ruas e praças |
+| **Bens de uso especial** | edifícios ou terrenos <mark style="background:#fff88f">destinados a serviço ou estabelecimento</mark> da administração federal, estadual ou municipal, inclusive de suas autarquias e fundações públicas | imóveis residenciais oficiais, aquartelamentos, aeroportos, açudes, fazendas, museus, hospitais, escolas, repartições |
+| **Bens dominiais ou dominicais** | constituem o <mark style="background:#fff88f">patrimônio das pessoas jurídicas de direito público como objeto de direito pessoal ou real</mark> de cada uma dessas entidades (sem destinação pública específica; inclui os de estrutura de direito privado) | apartamentos, armazéns, casas, glebas, terrenos, lojas, bens destinados à reforma agrária |
+
+**Ativos de infraestrutura** (MCASP — `ERRO CASP`, 25/09): conservados por número significativamente maior de anos que a maioria do imobilizado; para serem classificados como ativos de infraestrutura, devem cumulativamente: (1) fazer parte de um **sistema ou rede**; (2) ser **especializados** por natureza; e (3) **não possuir usos alternativos**.
+
+> [!quote]- Texto literal: Bens de uso especial e dominicais (MCASP 11ª ed., via `ERRO CASP`, 25/09)
+> a. Bens de uso especial: compreendem os bens, tais como edifícios ou terrenos, destinados a serviço ou estabelecimento da administração federal, estadual ou municipal, inclusive os de suas autarquias e fundações públicas, como imóveis residenciais, terrenos, glebas, aquartelamento, aeroportos, açudes, fazendas, museus, hospitais, hotéis dentre outros.
+> b. Bens dominiais/dominicais: compreendem os bens que constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades. Compreende ainda, não dispondo a lei em contrário, os bens pertencentes às pessoas jurídicas de direito público a que se tenha dado estrutura de direito privado, como apartamentos, armazéns, casas, glebas, terrenos, lojas, bens destinados à reforma agrária, dentre outros.
+
+> [!tip]- Lupa: Uso Especial × Dominical (a troca de rótulos)
+> **A ideia em uma frase:** bem de **uso especial** está *afetado* a um serviço ou estabelecimento público (hospital, quartel, museu); bem **dominical** é patrimônio puro do ente (*desafetado*, objeto de direito pessoal ou real, como loja, armazém ou terra para reforma agrária).
+> **O erro clássico:** a banca copia literalmente as duas definições do MCASP e apenas inverte os títulos ("Bens dominicais compreendem os destinados a serviço..." e "Bens de uso especial compreendem o objeto de direito pessoal ou real...") (`ERRO CASP`, 25/09).
+
+> [!info]- Ponte
+> - [[P2 - CASP#- Imobilizado]]: ativos de infraestrutura e bens de uso especial entram no Ativo Imobilizado (NBC TSP 07 / NBC TSP 37).
 ## - Avaliação patrimonial
 - [ ] status [dom:: 1] [peso:: 3]
 ## - Aspectos de CASP
@@ -438,6 +507,15 @@ Integridade e fidedignidade: as variações devem ser reconhecidas **na sua tota
 - [ ] status [dom:: 1] [peso:: 3]
 ## - Crédito
 - [ ] status [dom:: 1] [peso:: 3]
+
+**Mensuração de direitos, títulos de crédito e obrigações (MCASP 10ª/11ª ed. — `ERRO CASP`, 25/09, FGV TCE-PA 2024):**
+- **Moeda nacional (regra geral):** mensurados pelo valor original, acrescido das variações monetárias e juros **incorridos**.
+- **Pós-fixados:** os direitos, os títulos de crédito e as obrigações pós-fixadas são ajustados considerando-se <mark style="background:#fff88f">todos os encargos incorridos até a data de encerramento das demonstrações contábeis</mark>. ⚠️ **Pegadinha da FGV:** encargos futuros ("e que irão incorrer") <span class="g-cond">não</span> entram no ajuste na data do balanço — respeita-se o regime de competência.
+- **Moeda estrangeira:** convertidos à **taxa de câmbio vigente na data das demonstrações contábeis (taxa de fechamento)** (ver [[#- Efeitos das mudanças nas taxas de câmbio (NBC TSP 24)]]).
+- **Ajuste para perdas:** os direitos/créditos a receber são ajustados por conta retificadora (ajuste para perdas estimadas) quando houver expectativa de não recebimento, reduzindo-os ao valor recuperável.
+
+> [!quote]- Texto literal: créditos e obrigações pós-fixadas (MCASP, via `ERRO CASP`, 25/09)
+> Os direitos, os títulos de crédito e as obrigações pós-fixadas são ajustados considerando-se todos os encargos incorridos até a data de encerramento das demonstrações contábeis.
 ## - Estoque
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1295,6 +1373,18 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 
 ## - Custos de empréstimos
 - [ ] status [dom:: 1] [peso:: 3]
+
+**Conceito e rol do que integra (MCASP / NBC TSP 14 — `ERRO CASP`, 25/09, FGV TCE-PA 2024):** custos dos empréstimos são os juros e outros custos em que a entidade incorre relacionados com o empréstimo de recursos. Incluem os <mark style="background:#fff88f">5 itens</mark> abaixo:
+1. **Juros** de empréstimos obtidos (curto e longo prazos) e de saldo bancário a descoberto;
+2. **Amortização de descontos ou prêmios** relacionados com empréstimos obtidos;
+3. **Amortização de custos adicionais** relacionados com a contratação de empréstimos;
+4. **Encargos financeiros** relativos a arrendamentos mercantis financeiros e contratos de concessão de serviços públicos;
+5. **Variações cambiais** decorrentes de empréstimos em moeda estrangeira, <span class="g-cond">na extensão em que sejam consideradas como ajuste do custo dos juros</span>.
+
+⚠️ **O que NÃO é custo de empréstimo (pegadinha FGV):** gastos com a **equipe da administração financeira** da entidade ou com empresa de consultoria geral para captação futura não integram o rol — são despesas administrativas operacionais (`ERRO CASP`, 25/09).
+
+> [!quote]- Texto literal: Custos dos empréstimos (MCASP, via `ERRO CASP`, 25/09)
+> Custos dos empréstimos: são os juros e outros custos em que a entidade incorre relacionados com o empréstimo de recursos. Esses custos podem incluir: a. Juros de empréstimos obtidos em curto e longo prazos e de saldo bancário a descoberto; b. Amortização de descontos ou prêmios relacionados com empréstimos obtidos; c. Amortização de custos adicionais relacionados com empréstimos obtidos; d. Encargos financeiros relativos a arrendamentos mercantis financeiros e contratos de concessão de serviços públicos; e. Variações cambiais decorrentes de empréstimos em moeda estrangeira, na extensão em que elas sejam consideradas como ajuste do custo dos juros.
 ## - Propriedade para investimento
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1324,6 +1414,25 @@ Critério da hierarquia: não é a natureza do custo (fixo/variável), mas a cap
 - [ ] status [dom:: 1] [peso:: 3]
 ## - Outras NBC TSPs
 - [ ] status [dom:: 1] [peso:: 3]
+
+#### Ativo Biológico e Produto Agrícola (NBC TSP 26)
+
+**Definições e alcance (NBC TSP 26, itens 4 e 16 — `ERRO CASP`, 25/09, FCC SEFAZ-PI 2025):**
+- **Ativo biológico:** é o <mark style="background:#fff88f">animal ou a planta, vivos</mark>.
+- **Atividade agrícola:** gerenciamento, pela entidade, da transformação biológica e da colheita de ativos biológicos para: (a) venda; (b) **distribuição gratuita ou por valor irrisório** (ex.: árvores frutíferas mantidas para colheita de frutas destinadas gratuitamente à merenda escolar — peculiaridade do setor público); ou (c) conversão em produto agrícola ou em outros ativos biológicos.
+- ⚠️ **Fora do alcance da NBC TSP 26 (item 4):** ativos biológicos utilizados em atividades **não agrícolas**, tais como <span class="g-cond">pesquisa, educação, transporte, entretenimento, recreação ou controle alfandegário</span> (ex.: plantas usadas em laboratório de pesquisa de medicamentos, cães farejadores ou cavalos da polícia) — esses são contabilizados como **Imobilizado (NBC TSP 07/37)** ou **Estoques (NBC TSP 04)**, conforme o caso.
+- **Mensuração:** no reconhecimento inicial e no encerramento de cada período, pelo **valor justo menos as despesas de venda** (salvo se o valor justo não puder ser mensurado de forma confiável). Na aquisição sem contraprestação, também entra pelo valor justo menos despesas de venda.
+
+> [!quote]- Texto literal: NBC TSP 26, itens 4 e 16 (`ERRO CASP`, 25/09)
+> 4. Quando ativos biológicos são utilizados em atividades de pesquisa, educação, transporte, entretenimento, recreação, controle alfandegário ou em quaisquer outras que não sejam agrícolas, esses ativos biológicos não são contabilizados de acordo com esta Norma.
+> 16. Ativo biológico é o animal ou a planta, vivos.
+
+> [!tip]- Lupa: o que decide a NBC TSP 26 é a atividade agrícola, não a espécie viva
+> **A ideia em uma frase:** ser planta ou animal vivo não basta — só é ativo biológico da NBC TSP 26 se houver **gerenciamento da transformação biológica (atividade agrícola)**, ainda que o fruto seja doado na merenda escolar.
+> **O erro clássico:** marcar plantas de pesquisa farmacêutica como ativo biológico da NBC TSP 26 e descartar árvores frutíferas cuja colheita é distribuída gratuitamente (`ERRO CASP`, 25/09, FCC SEFAZ-PI 2025).
+
+> [!info]- Ponte
+> - [[P2 - CASP#- Estoque]] e [[P2 - CASP#- Imobilizado]]: destino dos animais e plantas usados fora de atividade agrícola (pesquisa, policiamento, recreação).
 ## - Efeitos das mudanças nas taxas de câmbio (NBC TSP 24)
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -1409,6 +1518,20 @@ Quadro: exemplos do item 17.
 
 ## - Procedimentos contábeis específicos
 - [ ] status [dom:: 1] [peso:: 3]
+
+#### FUNDEB — Composição da cesta de 20% dos entes subnacionais (MCASP 11ª ed.)
+
+Estados, Distrito Federal e Municípios contribuem para a formação do **FUNDEB** com **20%** sobre a cesta de <mark style="background:#fff88f">8 fontes de receitas</mark> (MCASP 11ª ed. — `ERRO CASP`, 25/09, IBAM Caruaru 2025):
+
+| Item | Receita que integra a base de 20% do FUNDEB |
+| --- | --- |
+| **a / b** | **FPE** (Fundo de Participação dos Estados) e **FPM** (Fundo de Participação dos Municípios) |
+| **c / d** | **ICMS** e **Cota-parte do IPI-Exportação** |
+| **e / f** | **ITCD** e **IPVA** |
+| **g** | **50% do ITR** (cota-parte devida aos Municípios) |
+| **h** | Receita da **dívida ativa tributária**, bem como juros e multas, relativa aos impostos acima |
+
+⚠️ **Pegadinha:** não existe "Fundo de Participação Municipal e Distrital – FPMD"; e impostos municipais próprios (**ISS e IPTU**) e taxas **não** entram na cesta de retenção de 20% do FUNDEB (`ERRO CASP`, 25/09).
 ## - PCASP e escrituração contábil pública
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-10-12
 
@@ -1492,6 +1615,36 @@ X . X . X . X . X . XX . XX
 ```
 
 Exemplo já usado nos lançamentos desta nota: `2.x.7.x.x.xx.xx` (Provisões, classe 2 = Passivo) e `3.9.7.x.x.xx.xx` (VPD de Constituição de Provisões, classe 3 = VPD).
+
+**Como identificar o nível de desdobramento de uma conta (`ERRO CASP`, 02/10, Q653401):** <mark style="background:#fff88f">leia da esquerda para a direita e pare no último bloco diferente de zero</mark>. Os 5 primeiros níveis têm **1 dígito** cada (Classe · Grupo · Subgrupo · Título · Subtítulo) e os 2 últimos têm **2 dígitos** cada (Item · Subitem = 9 dígitos no total). Ex.: `1.2.1.1.2.01.00` para no 6º bloco (`01`) → **item**; `2.1.3.0.0.00.00` para no 3º bloco (`3`) → **subgrupo**.
+
+**Destaques da Classe 3 (VPD) cobrados em prova (`ERRO CASP`, 02/10, Q653444):**
+- **3.3 — Uso de Bens, Serviços e Consumo de Capital Fixo:** registra o desgaste normal pelo uso (**depreciação, amortização e exaustão**) e o consumo de materiais de estoque.
+- **3.4 — VPD Financeiras:** juros, encargos e variações monetárias/cambiais passivas.
+- **3.5 — Transferências e Delegações Concedidas:** repasses intergovernamentais e intragovernamentais.
+- **3.6 — Desvalorização e Perda de Ativos e Incorporação de Passivos:** registra a perda **além** do desgaste normal, incluindo a <mark style="background:#fff88f">redução ao valor recuperável (*impairment*, 3.6.1.5)</mark> e perdas involuntárias de ativos (`D 3.6.x / C 1.2.x`).
+
+**Quadro de Lançamentos da Execução da Despesa e Estorno (Orçamentário × Controle DDR — `ERRO CASP`, 02/10, Q3058674):**
+
+| Evento | Natureza | Débito | Crédito |
+| --- | --- | --- | --- |
+| **Fixação (LOA)** | Orçamentária (5 e 6) | `5.2.2.1.1` Dotação Inicial | `6.2.2.1.1` Crédito Disponível |
+| **Empenho** | Orçamentária (6) | `6.2.2.1.1` Crédito Disponível | `6.2.2.1.3.01` Crédito Empenhado a Liquidar |
+| **Empenho (DDR)** | Controle (8) | `8.2.1.1.1` Execução da DDR | `8.2.1.1.2` DDR Comprometida por Empenho |
+| **Estorno/Anulação de Empenho** | Orçamentária (6) | `6.2.2.1.3.01` Crédito Empenhado a Liquidar | `6.2.2.1.1` Crédito Disponível |
+| **Estorno/Anulação de Empenho (DDR)** | Controle (8) | <mark style="background:#fff88f">`8.2.1.1.2` DDR Comprometida por Empenho</mark> | <mark style="background:#fff88f">`8.2.1.1.1` Execução da DDR</mark> |
+| **Liquidação** | Orçamentária (6) | `6.2.2.1.3.01` Empenhado a Liquidar (ou `.02` em Liquidação) | `6.2.2.1.3.03` Crédito Empenhado Liquidado a Pagar |
+| **Liquidação (DDR)** | Controle (8) | `8.2.1.1.2` DDR Comprometida por Empenho | `8.2.1.1.3` DDR Comprometida por Liquidação e Entradas Compensatórias |
+| **Pagamento** | Orçamentária (6) | `6.2.2.1.3.03` Crédito Empenhado Liquidado a Pagar | `6.2.2.1.3.04` Crédito Empenhado Pago |
+| **Pagamento (DDR)** | Controle (8) | `8.2.1.1.3` DDR Comprometida por Liquidação | `8.2.1.1.4` DDR Utilizada |
+
+> [!tip]- Lupa: estorno de empenho e a conta de DDR (Classe 8)
+> **A ideia em uma frase:** anular (estornar) o empenho nunca mexe na *Dotação Inicial* (Classe 5); apenas **espelha (inverte)** o lançamento do empenho na Classe 6 (orçamentária) e na Classe 8 (controle da DDR).
+> **O passo a passo:** (1) no empenho, o crédito sai de *Disponível* para *Empenhado a Liquidar* (Classe 6) e a DDR sai de *Execução da DDR* para *DDR Comprometida por Empenho* (Classe 8); (2) no estorno, inverta débito e crédito: `D Crédito Empenhado a Liquidar / C Crédito Disponível` (orçamentário) e `D DDR Comprometida por Empenho / C Execução da DDR` (controle).
+> **O erro clássico:** marcar alternativa que credita *Dotação Inicial* na anulação do empenho ou confundir o lançamento original do empenho na DDR com o seu estorno (`ERRO CASP`, 02/10, Q3058674).
+
+> [!info]- Ponte
+> - [[P2 - CASP#- Redução ao valor recuperável]]: a mecânica do teste de *impairment* (NBC TSP 09 e 10) gera o débito no grupo **3.6** da VPD.
 
 #### 5º nível (subtítulo): consolidação — Intra e Inter OFSS
 

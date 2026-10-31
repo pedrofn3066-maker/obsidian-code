@@ -353,7 +353,7 @@ Requisitos formais que a lei impõe à escrituração — cada um já foi enunci
 | Unidade de registro     | <mark style="background:rgba(255,0,0,0.25)">**conta** contábil</mark>                                     | <mark style="background:rgba(255,0,0,0.25)">**lançamento**</mark>                                                      |
 | Registro e autenticação | <mark style="background:rgba(255,0,0,0.25)">**DISPENSA**</mark>                                           | <mark style="background:rgba(255,0,0,0.25)">**REQUER**</mark>                                                          |
 | Obrigatoriedade         | facultativo (obrigatório p/ IRPJ e Res. CFC 1.330)     | **obrigatório** (Código Civil)                                      |
-| Natureza                | principal, **sistemático**                             | principal, **cronológico**                                          |
+| Natureza                | principal, <mark style="background:rgba(255,0,0,0.25)">**sistemático**</mark>                             | principal, <mark style="background:rgba(255,0,0,0.25)">**cronológico**</mark>                                          |
 | Conteúdo                | título · data · histórico · débito/crédito · **saldo** | local e data · conta creditada · conta debitada · histórico · valor |
 
 Escrituração resumida do Diário: admitida desde que os totais **não excedam 30 dias**.
@@ -3336,7 +3336,7 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 FC = FCO + FCI + FCF
 ```
 
-⚠️ Item com **"não pode"**/**"nunca"** sobre classificação de atividade costuma estar errado: **uma única transação pode ter fluxos de caixa em mais de uma atividade** — ex.: pagamento de prestação de financiamento, em que os juros vão para Operacional (ou Financiamento, a critério da entidade) e a amortização do principal vai para Financiamento.
+⚠️ Item com **"não pode"**/**"nunca"** sobre classificação de atividade costuma estar errado: <mark style="background:rgba(255,0,0,0.25)">**uma única transação pode ter fluxos de caixa em mais de uma atividade**</mark> — ex.: pagamento de prestação de financiamento, em que os juros vão para Operacional (ou Financiamento, a critério da entidade) e a amortização do principal vai para Financiamento.
 
 **FCO — Operacionais**, ligadas à atividade **principal** da empresa:
 - (+) recebimento de vendas, clientes, royalties, honorários, comissões, aluguéis

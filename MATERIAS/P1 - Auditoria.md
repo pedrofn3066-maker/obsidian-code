@@ -1440,7 +1440,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     - **A:** Registros **mais detalhados**. _(é também o perfil **residual**!)_
     - **B:** Informações de forma **sintética**.
     - **C:** mais sintético que o B.
-- O contribuinte que possuir **mais de um estabelecimento** deverá prestar as informações relativas à EFD em arquivo digital **individualizado por estabelecimento**, **ainda que** a **apuração** dos impostos ou a escrituração contábil seja efetuada de forma **centralizada**.
+- O contribuinte que possuir **mais de um estabelecimento** deverá prestar as informações relativas à EFD em arquivo digital **<mark style="background:rgba(255,0,0,0.25)">individualizado por estabelecimento</mark>**, **ainda que** a **apuração** dos impostos ou a escrituração contábil seja efetuada de forma **centralizada**.
     
     ⚠️ _**Convênio, Protocolo, Ajuste ou até mesmo a Administração Tributária das UFs podem criar exceções!**_
 
@@ -1475,7 +1475,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     
 - **Em regra**, o arquivo digital da EFD deverá ser enviado **até o 5º dia do mês subsequente** ao **encerramento** do mês da apuração. Contudo, **a administração tributária da unidade federada poderá alterar este prazo**.
     
-- **Retificação da EFD:** É realizada mediante **envio de outro arquivo** para **substituição INTEGRAL** do arquivo digital da EFD regularmente recebido pela administração tributária.
+- **Retificação da EFD:** É realizada mediante **envio de outro arquivo** para **<mark style="background:rgba(255,0,0,0.25)">substituição INTEGRAL</mark>** do arquivo digital da EFD regularmente recebido pela administração tributária.
     
     - Não é permitido arquivo **complementar**.
     - **Prazo limite:**

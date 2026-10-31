@@ -67,6 +67,18 @@ Em síntese, a Atividade Financeira do Estado consiste em:
 3) **Gestão** do orçamento em sentido amplo; e
 4) **Dispêndios/Gastos** com as atividades estatais.
 
+**Ciência das Finanças × Direito Financeiro** (doutrina: Harada; Petter — `ERRO DIREITO FINANCEIRO`, 26/10, #684163): ambos têm o **mesmo objeto** (a atividade financeira do Estado — receita, despesa, orçamento e crédito público), mas abordagens distintas:
+- **Ciência das Finanças:** disciplina <mark style="background:#fff88f">especulativa, pré-jurídica (pré-legislativa) e informativa</mark>, <span class="g-cond">não normativa</span> — estuda teoricamente a atividade financeira (inclusive aspectos políticos, econômicos e sociais) para informar o agente político antes da lei, sem impor obrigações cogentes ao contribuinte.
+- **Direito Financeiro:** disciplina <mark style="background:#fff88f">normativa e cogente</mark> — conjunto de normas jurídicas que regulam a atividade financeira do Estado após a escolha política do legislador.
+
+> [!tip]- Lupa: Ciência das Finanças × Direito Financeiro
+> **A ideia em uma frase:** mesmo objeto (atividade financeira do Estado), momentos diferentes — a Ciência das Finanças **informa** antes da lei; o Direito Financeiro **normatiza** na lei.
+> **O passo a passo:** (1) o governante precisa decidir como financiar e gastar → a Ciência das Finanças fornece os estudos econômicos e políticos (pré-jurídica); (2) tomada a decisão e positivada na Constituição ou na lei → entra o Direito Financeiro, com regras imperativas e cogentes.
+> **O erro clássico:** a banca copia a definição de Direito Financeiro ("conjunto de normas sobre receitas, despesas, orçamento e crédito") e atribui à Ciência das Finanças, ou restringe o objeto da Ciência das Finanças apenas a receitas e despesas (exclui orçamento e crédito) (`ERRO DIREITO FINANCEIRO`, 26/10, #684163).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Normas Gerais de Direito Financeiro]]: onde o estudo pré-jurídico já virou norma cogente nacional (art. 163, I, CF e Lei 4.320/1964).
+
 
 
 ### Normas Gerais de Direito Financeiro
@@ -221,7 +233,7 @@ D- **D**espesa.
 > [!tip]- Lupa de prova: Exclusividade e orçamento bruto
 > **O padrão:** a banca junta duas violações num caso só (matéria estranha na LOA e receita pelo valor líquido); erro recente em DF:662 (orçamento bruto).
 > **A armadilha:** (E) "transparência e não vinculação da receita de impostos" e (C) "legalidade e não vinculação" trocam o par de princípios.
-> **Como resolver:** a nota cobre a exclusividade (DF:209); o princípio do orçamento bruto não está na nota (sugestão: /triar-inbox).
+> **Como resolver:** a nota cobre a exclusividade e o orçamento bruto (art. 6º, Lei 4.320/1964) logo abaixo.
 
 **Não Vinculação — dois complementos ao mnemônico "iFOD"/GATES/CGU acima:**
 - É **permitida** a vinculação de receitas **próprias** geradas pelos impostos — a vedação atinge a receita do imposto em si, não as receitas próprias do ente decorrentes dele.
@@ -233,6 +245,32 @@ D- **D**espesa.
 > **Trecho usado:** "Art. 2º, Lei nº 4.320/1964: A Lei do Orçamento conterá a discriminação da receita e despesa"
 > **Como cobrou:** conceito — "Qual princípio orçamentário estabelece que todas as receitas e despesas devem constar na Lei Orçamentária Anual?" A certa é "(A) Princípio da Universalidade"; a "(D) Princípio da Exclusividade" é o vizinho que a nota separa da universalidade.
 > **Lastro:** PDF p. 5 · [[IBAM 2025 - Mauá - AFTM#Q25]]
+
+**Orçamento Bruto** — art. 6º, *caput* e § 1º, Lei nº 4.320/1964: todas as receitas e despesas constarão da LOA pelos seus <mark style="background:#fff88f">totais (valores brutos), vedadas quaisquer deduções</mark>. Na transferência entre entidades públicas, a cota transferida entra inteira como **despesa** no orçamento de quem transfere e como **receita** no de quem recebe (§ 1º) (`ERRO DIREITO FINANCEIRO`, 01/10, #2904119).
+
+> [!quote]- Texto literal: art. 6º, caput e § 1º (Lei 4.320/1964, p. 2)
+> Art. 6º Tôdas as receitas e despesas constarão da Lei de Orçamento pelos seus totais, <mark style="background:#fff88f">vedadas quaisquer deduções</mark>.
+> § 1º As cotas de receitas que uma entidade pública deva transferir a outra incluir-se-ão, como despesa, no orçamento da entidade obrigada a transferência e, como receita, no orçamento da que as deva receber.
+
+**Discriminação (Especialização ou Especificação)** — art. 5º e art. 20, parágrafo único, Lei nº 4.320/1964; art. 5º, § 4º, LRF: a LOA <mark style="background:#fff88f">não consignará dotações globais</mark> destinadas a atender indiferentemente a despesas de pessoal, material, serviços de terceiros, transferências ou quaisquer outras, vedado também crédito com finalidade imprecisa ou com dotação ilimitada. ⚠️ **Duas exceções legais:** (1) <span class="g-cond">reserva de contingência</span> (art. 5º, III, LRF) e (2) <span class="g-cond">programas especiais de trabalho</span> (investimentos em regime de execução especial, art. 20, parágrafo único, Lei 4.320) (`ERRO DIREITO FINANCEIRO`, 26/10, #758736 e #618210).
+
+> [!quote]- Texto literal: art. 5º e art. 20, parágrafo único (Lei 4.320/1964) e art. 5º, § 4º (LRF)
+> Lei 4.320, Art. 5º A Lei de Orçamento <span class="g-cond">não consignará dotações globais</span> destinadas a atender indiferentemente a despesas de pessoal, material, serviços de terceiros, transferências ou quaisquer outras, ressalvado o disposto no artigo 20 e seu parágrafo único.
+> Lei 4.320, Art. 20, Parágrafo único. Os <span class="g-cond">programas especiais de trabalho</span> que, por sua natureza, não possam cumprir-se subordinadamente às normas gerais de execução da despesa poderão ser custeadas por dotações globais, classificadas entre as Despesas de Capital.
+> LRF, Art. 5º, § 4º É vedado consignar na lei orçamentária crédito com finalidade imprecisa ou com dotação ilimitada.
+
+> [!tip]- Lupa: quadro de blindagem dos princípios que a FCC troca entre si
+> **A ideia em uma frase:** a FCC costuma pôr no enunciado o nome de um princípio e, na alternativa, a definição ou a exceção de outro (`ERRO DIREITO FINANCEIRO`, 26/10: #758256, #758736 e #618210).
+> **O passo a passo:**
+> 1. **Universalidade (art. 2º, Lei 4.320; art. 165, § 5º, CF):** **tudo** na LOA (todas as receitas e despesas de todos os Poderes, órgãos, fundos e entidades mantidas). Excluem-se da previsão inicial apenas receitas extraorçamentárias (art. 3º, p.ú.) e créditos extraordinários (imprevisíveis), sem impedir créditos adicionais autorizados por lei.
+> 2. **Exclusividade (art. 165, § 8º, CF):** **nada estranho** à previsão da receita e fixação da despesa. Exceções: autorização para **créditos suplementares** e **operações de crédito (inclusive por ARO)**.
+> 3. **Não Afetação (art. 167, IV, CF):** não vincular receita de **impostos** (iFOD) — taxas e contribuições ficam de fora da vedação. Exceções: GATES + CGU/débitos.
+> 4. **Discriminação / Especialização (art. 5º, Lei 4.320):** sem **dotações globais** ("cheque em branco"). Exceções: **reserva de contingência** e **programas especiais de trabalho** ("ações do PPA" não são exceção).
+> 5. **Orçamento Bruto (art. 6º, Lei 4.320):** valores **totais e brutos**, sem deduções (transferência entra inteira nos dois orçamentos).
+> **O erro clássico:** aceitar "alocar receitas às despesas correspondentes" como discriminação (isso seria vinculação), aceitar "ações do PPA" como exceção à discriminação, ou aceitar vedação a "quaisquer tributos" na universalidade/não afetação.
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#LDO - Lei de Diretrizes Orçamentárias (CF/1988 e Lei nº 4.320/1964)]] e [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: a reserva de contingência tem forma e montante definidos na LDO e integra o PLOA (art. 5º, III, LRF).
 
 
 ## - Créditos Adicionais
@@ -422,6 +460,20 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > **Como cobrou:** conceito — a certa diz: "programação estabelece que os planos e programas nacionais, regionais e setoriais previstos na Constituição serão elaborados em consonância com o plano plurianual e, exceto pelo …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q19]]
 
+**Demonstrativo regionalizado do efeito sobre receitas e despesas (art. 165, § 6º, CF):** acompanha o **projeto de lei orçamentária (PLOA)** — e <span class="g-cond">não</span> o PPA —, demonstrando o efeito decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336).
+
+> [!quote]- Texto literal: art. 165, § 6º, CF (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336)
+> § 6º O <mark style="background:#fff88f">projeto de lei orçamentária</mark> será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
+
+> [!tip]- Lupa: onde a palavra "regionalizado" aparece na CF (PPA × PLOA)
+> **A ideia em uma frase:** a expressão "regionalizado" aparece duas vezes no art. 165 da CF, e as bancas trocam uma peça pela outra.
+> **O passo a passo:** (1) no **PPA (§ 1º)**, o que é estabelecido "de forma regionalizada" são as **diretrizes, objetivos e metas (DOM)** para despesas de capital e programas de duração continuada; (2) no **PLOA (§ 6º)**, o que é "regionalizado" é o **demonstrativo do efeito sobre receitas e despesas** das renúncias e benefícios (isenções, anistias, remissões, subsídios).
+> **O erro clássico:** ver a palavra "regionalizado" + "isenções/anistias" e marcar PPA por associação automática com "forma regionalizada" (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)]]: o § 1º usa "de forma regionalizada" para o DOM do PPA.
+> - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 14 da LRF regulamenta a renúncia de receita e exige que o demonstrativo do § 6º acompanhe o PLOA mais medidas de compensação.
+
 
 ## - Emendas
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
@@ -530,7 +582,18 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 ## - Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)
 - [ ] status [dom:: 2] [peso:: 2]
 
-*Os arts. 165 e 166 (PPA/LDO/LOA e o processo legislativo orçamentário, com emendas) já estão detalhados nos headings "Lei orçamentárias (LDO, PPA e LOA)" e "Emendas" acima; o art. 167 (vedações) está no heading anterior. Este bloco fecha o que falta: arts. 163, 164, 164-A, 168 e 169.*
+*Os arts. 165 e 166 (PPA/LDO/LOA e o processo legislativo orçamentário, com emendas) já estão detalhados nos headings "Lei orçamentárias (LDO, PPA e LOA)" e "Emendas" acima; o art. 167 (vedações) está no heading anterior. Este bloco fecha o que falta: arts. 163, 164, 164-A, 165 (§§ 3º e 9º), 168 e 169.*
+
+**Publicação do RREO na CF (art. 165, § 3º) e Reserva de Lei Complementar Orçamentária (art. 165, § 9º):**
+- **RREO (art. 165, § 3º, CF):** o <mark style="background:#fff88f">Poder Executivo</mark> publicará, <span class="g-prazo">até 30 dias</span> após o encerramento de cada **bimestre**, relatório resumido da execução orçamentária (`ERRO DIREITO FINANCEIRO`, 26/09 e 26/10, #358790). ⚠️ Quando a questão cobra a literalidade da CF, o sujeito é o **Poder Executivo** (não "o respectivo Poder").
+- **Matérias reservadas à Lei Complementar (art. 165, § 9º, CF):** cabe à **lei complementar**: (I) dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do PPA, da LDO e da LOA; (II) estabelecer <mark style="background:#fff88f">normas de gestão financeira e patrimonial da administração direta e indireta, bem como condições para a instituição e funcionamento de fundos</mark>; e (III) dispor sobre critérios para execução equitativa e procedimentos para emendas individuais impositivas (`ERRO DIREITO FINANCEIRO`, 26/10, #358790).
+
+> [!quote]- Texto literal: art. 165, §§ 3º e 9º, CF (`ERRO DIREITO FINANCEIRO`, 26/10, #358790)
+> § 3º O <span class="g-comp">Poder Executivo</span> publicará, <span class="g-prazo">até trinta dias</span> após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
+> § 9º Cabe à <span class="g-comp">lei complementar</span>:
+> I - dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a organização do plano plurianual, da lei de diretrizes orçamentárias e da lei orçamentária anual;
+> II - <mark style="background:#fff88f">estabelecer normas de gestão financeira e patrimonial da administração direta e indireta bem como condições para a instituição e funcionamento de fundos</mark>;
+> III - dispor sobre critérios para a execução equitativa, além de procedimentos que serão adotados quando houver impedimentos legais e técnicos, cumprimento de restos a pagar e limitação das programações de caráter obrigatório, para a realização do disposto nos §§ 11 e 12 do art. 166.
 
 > [!quote]- Texto literal: art. 163, caput e incisos (Planalto)
 > Art. 163. Lei complementar disporá sobre: I - finanças públicas; II - dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; III - concessão de garantias pelas entidades públicas; IV - emissão e resgate de títulos da dívida pública; V - fiscalização financeira da administração pública direta e indireta; VI - operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios; VII - compatibilização das funções das instituições oficiais de crédito da União; VIII - sustentabilidade da dívida (Incluído pela EC nº 109/2021); IX - condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária (Incluído pela EC nº 135/2024).
@@ -837,6 +900,27 @@ A despesa se classifica nas mesmas duas <mark>categorias econômicas</mark> da r
 **Subvenções** são as transferências correntes destinadas a cobrir despesas de **custeio** das entidades beneficiadas: <mark>sociais</mark> — a instituições públicas ou privadas de caráter assistencial ou cultural, sem fins lucrativos; <mark>econômicas</mark> — a empresas públicas ou privadas de caráter industrial, comercial, agrícola ou pastoril (art. 12, §3º c/c arts. 16-18) (Lei 4.320, p. 10-12).
 
 ⚠️ Não confundir **amortização da dívida pública** (Transferência de Capital — despesa) com **amortização de empréstimos** *concedidos* (Receita de Capital) — mesma palavra, lados opostos do balanço.
+
+**Classificação Programática (Por Programas — MCASP 10ª ed.):** articula o planejamento (PPA) com o orçamento (LOA) em **Programa** e **Ações Governamentais** (divididas em **Atividade**, **Projeto** e **Operação Especial**) (`ERRO DIREITO FINANCEIRO`, 23/09 #2503089, 01/10 #2841918 e 11/10 #2841992):
+
+| Categoria Programática | Duração | Resulta em produto (bem/serviço)? | Definição-chave (MCASP) |
+| --- | --- | --- | --- |
+| **Programa** | período do PPA (ou > 4 anos, ex.: PNE) | — (agrega ações) | instrumento de organização da atuação governamental que articula um conjunto de ações (atividades, projetos e operações especiais) que concorrem para um **objetivo** comum preestabelecido, visando à solução de um problema ou atendimento de necessidade da sociedade, mensurado por indicadores estabelecidos no PPA |
+| **Projeto** | <mark style="background:#fff88f">limitada no tempo</mark> | **sim** | instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações **limitadas no tempo**, das quais resulta um produto que concorre para a **expansão ou o aperfeiçoamento** da ação de governo |
+| **Atividade** | <mark style="background:#fff88f">contínua e permanente</mark> | **sim** | instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo **contínuo e permanente**, das quais resulta um produto ou serviço necessário à **manutenção** da ação de governo |
+| **Operação Especial** | — | <mark style="background:#fff88f">**não**</mark> (sem contraprestação direta) | despesas que **não contribuem** para a manutenção, expansão ou aperfeiçoamento das ações de governo, das quais **não resulta um produto**, e não geram contraprestação direta sob a forma de bens ou serviços (ex.: amortização/juros da dívida, transferências constitucionais, pagamento de inativos/pensões) |
+
+> [!tip]- Lupa: como não trocar Programa, Projeto, Atividade e Operação Especial
+> **A ideia em uma frase:** Programa é o guarda-chuva temático; Projeto, Atividade e Operação Especial são as ações que executam o gasto dentro dele, separadas por duas perguntas: **gera produto?** e **tem prazo para acabar?**
+> **O passo a passo:**
+> 1. **Não resulta em produto** nem gera contraprestação direta em bens/serviços? → **Operação Especial** (erro de 11/10, #2841992).
+> 2. Resulta em produto e é **limitada no tempo** para **expandir ou aperfeiçoar** a ação (ex.: construir hospital, implantar rede)? → **Projeto** (erros de 23/09 e 01/10, #2841918).
+> 3. Resulta em produto/serviço e é **contínua e permanente** para **manter** a ação (ex.: fiscalização rotineira)? → **Atividade**.
+> 4. Articula o conjunto dessas ações rumo a um objetivo medido por indicadores no PPA? → **Programa**.
+> **O erro clássico:** marcar "Programa" quando o enunciado fala em "operações limitadas no tempo" (é Projeto), ou marcar "Atividade" quando o enunciado descreve a ação pela negativa ("não resulta um produto", que é Operação Especial).
+
+> [!info]- Ponte
+> - [[P1 - Direito Financeiro#Funções de Governo]]: função e subfunção são padronizadas nacionalmente (Portaria 42/1999); já o programa e suas ações são definidos por cada ente no seu próprio PPA/LOA.
 
 ### Estágios da despesa
 

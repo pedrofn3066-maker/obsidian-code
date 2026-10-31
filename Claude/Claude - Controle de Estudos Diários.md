@@ -16,6 +16,19 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 30/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** EFD-ICMS/IPI: arquivo individualizado por estabelecimento (autonomia) e retificação exclusivamente por substituição integral (sem arquivo complementar) (lote 1 da /aula, 2 erros).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+> * **Assunto:** Lei 6.537/73: multa de 10% com mínimo de 30 UPF-RS é só da saída sem documento; desistência da impugnação veda qualquer outra redução (rodada R1 da /revisao, 2 erros, um deles com certeza). ; ICMS, incidência: serviço prestado no exterior × mistura com ISS (lote 5 da /aula, estilo FCC, chute errado)
+> * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+> * **Assunto:** Livros contábeis: Razão é sistemático, Diário é cronológico (rodada R1 da /revisao, 1 erro com certeza, 3ª troca do mesmo par).
+> * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Assunto:** DFC (CPC 03): uma única transação pode ter fluxos em mais de uma atividade (juros × amortização do principal) (rodada R1 da /revisao, 1 erro, ligado ao TEC de 29/10).
+> * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
 > [!calendar]- 📅 29/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** SPED: empresas entregam os livros e documentos, não são usuárias do sistema; usuários são apenas órgãos públicos fiscalizadores (Decreto 6.022/2007, art. 2º) (lote 1 da /aula, 1 erro).

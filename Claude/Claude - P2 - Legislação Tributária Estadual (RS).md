@@ -8,6 +8,61 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 30/10
+
+> [!question]- 30/10/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS: só a saída sem documento (Lei 6.537/73, art. 11, II, "d")
+> **Pergunta:** erro da `/revisao` (R1): troquei o percentual da multa por não emitir documento de saída não tributada ou isenta (marquei 5%, é 10%).
+>
+> **Explicação do Tutor:**
+> Das cinco infrações do inciso II, só uma tem mínimo de ==30 UPF-RS==: **não emitir documento de saída** de mercadoria não tributada, isenta ou com tributo já pago, e o percentual é ==10%==. As outras têm mínimo de 5 UPF-RS. Fixe percentual **e** mínimo juntos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Infração (art. 11, II) | Multa | Mínimo |
+> > | --- | --- | --- |
+> > | a) não emitir documento de entrada ou aquisição | 10% | 5 UPF-RS |
+> > | b) não exibir todos os documentos no trânsito | 5% (só dos não exibidos) | 5 UPF-RS |
+> > | c) transportar mercadoria própria sem documentação | 10% | 5 UPF-RS |
+> > | **d) não emitir documento de saída não tributada ou isenta** | **10%** | **30 UPF-RS** |
+> > | e) emitir documento sem requisitos ou com informação incorreta | 5% | 5 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690` e `:7741`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#30/10]]
+
+> [!question]- 30/10/2026 · Legislação Tributária Estadual (RS) · Desistência da impugnação: 25% e nenhuma outra redução (Lei 6.537/73, art. 10, § 6º)
+> **Pergunta:** erro da `/revisao` (R1, marcado com certeza): achei que a redução da desistência cumula com a das infrações formais.
+>
+> **Explicação do Tutor:**
+> A desistência da impugnação, com pagamento integral em até ==15 dias== da homologação, dá ==25%== de redução da multa **da parte desistida** e fecha a porta: <span class="g-cond">vedada a utilização de qualquer outra redução</span>. Desistência parcial só decide qual parte da multa recebe os 25%.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Redução | Cúmulo |
+> > | --- | --- | --- |
+> > | Desistência da impugnação (art. 10, § 6º) | 25% da multa da parte desistida, pagamento integral em até 15 dias da homologação | **vedada qualquer outra redução** |
+> > | Infração formal paga após o 30º dia e antes da inscrição (art. 10, § 5º) | 25% | — |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7548` e `:7663`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#30/10]]
+
+> [!question]- 30/10/2026 · Legislação Tributária Estadual (RS) · ICMS, incidência: serviço prestado no exterior (ou iniciado lá) é hipótese; serviço do ISS só entra com lei complementar expressa (Lei 8.820/89, art. 3º)
+> **Pergunta:** erro da `/aula` (lote 5, chute `?`): achei que "serviço prestado no exterior" era exportação e marquei "mercadoria com serviço do ISS, em qualquer caso".
+>
+> **Explicação do Tutor:**
+> O ICMS gaúcho tem 8 hipóteses. Na turma "vem de fora" estão a ==importação== (qualquer pessoa, qualquer finalidade), o ==serviço prestado ou iniciado no exterior== e o petróleo/energia de outra UF para consumo. Na turma "mistura com ISS", o serviço do ISS só entra ==se a lei complementar sujeitar expressamente==: "em qualquer caso" é a troca.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Condição | A banca troca por |
+> > | --- | --- | --- |
+> > | Mercadoria + serviço fora da competência dos Municípios | nenhuma | exigir lei complementar |
+> > | Mercadoria + serviço do ISS | **só se a LC sujeitar expressamente ao ICMS** | "em qualquer caso" |
+> > | Serviço prestado ou iniciado no exterior | nenhuma | limitar ao território nacional |
+> > | Exportação (RICMS, art. 11, V): destinada ao exterior | **não incide** | confundir com o serviço *prestado no* exterior, que incide |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: incidência e não incidência]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:688` e `:710`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#30/10]]
+
 ### 28/10
 
 > [!question]- 28/10/2026 · P2 - Legislação Tributária Estadual (RS) · LC 192/2022: quadro geral dos arts. 2º a 6º (erro da /aula, lote 11)

@@ -64,6 +64,61 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/10
+
+> [!calendar]- 📅 30/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/10 07:42 · Contabilidade Geral · Treino de Livros contábeis (estilo FCC, item ilustrativo, sem lastro de prova) — Razão é facultativo (obrigatório p/ IRPJ) e sistemático; o Diário é obrigatório e cronológico
+> > Em relação ao Livro Razão, é correto afirmar que:
+> >
+> > (A) tem o lançamento como unidade de registro e exige autenticação no registro competente.
+> > (B) <mark style="background:#affad1">é facultativo pela regra geral, mas se torna obrigatório para fins do IRPJ.</mark>
+> > (C) é obrigatório pelo Código Civil e tem natureza cronológica.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">dispensa registro e autenticação e tem natureza cronológica.</mark>
+> > (E) tem natureza sistemática, e seu uso depende da vontade das partes em qualquer hipótese.
+> >
+> > **Marquei:** 🟥 D (certeza `!`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==Razão== organiza o registro **por conta** (natureza <mark style="background:#fff88f">sistemática</mark>): é facultativo pela regra geral, mas obrigatório para o IRPJ, e dispensa registro e autenticação. O ==Diário== é o <mark style="background:#fff88f">cronológico</mark> e o obrigatório (Código Civil).
+> > >
+> > > **(D)** acertou a dispensa de autenticação e colou no Razão a natureza cronológica, que é do Diário. **(A)** troca a unidade (lançamento é do Diário) e a autenticação. **(C)** descreve o Diário. **(E)** nega a obrigatoriedade para o IRPJ.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber (marquei com certeza). Terceira vez que Razão e Diário se trocam (12/10, 29/10 e hoje). Hoje o erro foi a natureza: **sistemático = Razão; cronológico = Diário**.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Sem PDF-fonte achado: item baseado só na tabela da nota (resumo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:355-356`) — grifei em vermelho "sistemático" e "cronológico".
+> > > **Fonte:** nota `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:355-356` (baseado só na nota; PDF-fonte não achado).
+>
+> > [!question]- 30/10 07:57 · Contabilidade Geral · Treino de DFC (CPC 03) (estilo FCC, item ilustrativo, sem lastro de prova) — uma única transação pode ter fluxos em mais de uma atividade da DFC
+> > A empresa paga a prestação de um financiamento, composta de juros e amortização do principal. Na DFC:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a transação inteira deve ficar numa só atividade, a de financiamento.</mark>
+> > (B) <mark style="background:#affad1">uma única transação pode ter fluxos em mais de uma atividade; a amortização do principal vai para financiamento.</mark>
+> > (C) todo o valor vai para investimento.
+> > (D) os juros vão sempre para financiamento e o principal para operacional.
+> > (E) por não afetar o caixa, a operação não aparece na DFC.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Um mesmo pagamento pode ter <mark style="background:#fff88f">fluxos em mais de uma atividade</mark>: na prestação do financiamento, os juros pagos têm classificação **principal** (Operacional) e **alternativa** (Financiamento), e a entidade escolhe e divulga qual usa; já a amortização do principal vai sempre para Financiamento.
+> > >
+> > > **(A)** só seria possível se a entidade usasse a classificação alternativa dos juros (Financiamento); o "deve" a torna errada, porque a principal é Operacional e a escolha é da entidade. Item fraco do lado da A: ela é defensável na alternativa (observação do Pedro, 30/10). **(C)** manda tudo para investimento, que é de compra e venda de ativos de longo prazo. **(D)** inverte o principal e fixa os juros sem a escolha da entidade. **(E)** a prestação paga é saída de caixa e aparece.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item com "não pode", "nunca" ou "deve ficar numa só" sobre classificação de atividade costuma estar errado. Juros pagos: principal Operacional, alternativa Financiamento (item 34, a entidade escolhe). Reincidência de assunto: DFC (TEC de 29/10, 2 erros em 4, `desconhecimento`).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Sem PDF-fonte achado: item baseado só na nota (resumo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3339`) — grifei em vermelho "uma única transação pode ter fluxos de caixa em mais de uma atividade".
+> > > **Fonte:** nota `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3339` (baseado só na nota; PDF-fonte não achado).
+
 ### 29/10
 
 > [!calendar]- 📅 29/10/2026 (4 dúvidas · clique para expandir)

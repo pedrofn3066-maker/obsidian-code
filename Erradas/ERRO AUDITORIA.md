@@ -80,6 +80,57 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 30/10
+
+> [!calendar]- 📅 30/10/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 30/10 07:17 · Auditoria · Treino de EFD (estilo FCC, item ilustrativo, sem lastro de prova) — EFD individualizada por estabelecimento, ainda que com contabilidade centralizada
+> > A respeito das regras de prestação das informações e da abrangência territorial da Escrituração Fiscal Digital (EFD-ICMS/IPI) fixadas no Ajuste SINIEF nº 02/2009, é correto afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a empresa que possui matriz e diversas filiais na mesma unidade federada deve gerar um único arquivo da EFD abrangendo todos os seus estabelecimentos.</mark>
+> > (B) <mark style="background:#affad1">o contribuinte com mais de um estabelecimento deve apresentar arquivo da EFD individualizado por estabelecimento, ainda que mantenha apuração ou contabilidade centralizada.</mark>
+> > (C) as operações de entrada de mercadorias devem ser registradas sob a perspectiva e enquadramento fiscal do fornecedor remetente dos produtos.
+> > (D) os bens e produtos pertencentes ao declarante que se encontrem temporariamente estocados em posse de terceiros são dispensados de informação na EFD.
+> > (E) a centralização da EFD em arquivo único pela matriz independe de prévia autorização em Convênio, Protocolo ou regime especial.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] Resposta
+> > > Cada estabelecimento (matriz e filiais) gera seu próprio arquivo digital da EFD de forma individualizada, em consonância com o princípio da autonomia dos estabelecimentos no ICMS. Mesmo quando a empresa apura impostos ou mantém contabilidade centralizada, a regra geral exige arquivo separado por estabelecimento.
+> >
+> > > [!warning] Pegadinha
+> > > Supor que a contabilidade centralizada ou a localização na mesma UF autoriza o envio consolidado em arquivo único. Exceções a isso dependem de expressa previsão em Convênio, Protocolo, Ajuste ou regime especial.
+> >
+> > > [!quote]- 📜 Texto literal — Ajuste SINIEF nº 02/2009, cláusula sexta
+> > > Cláusula sexta O contribuinte que possuir mais de um estabelecimento, seja filial, sucursal, agência, depósito, fábrica ou outro qualquer, deverá prestar as informações relativas à EFD em arquivo digital individualizado por estabelecimento, ainda que a apuração dos impostos ou a escrituração contábil seja efetuada de forma centralizada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1443-1445` e `Ajuste SINIEF nº 02/2009, cláusula sexta`
+>
+> > [!question]- 30/10 07:17 · Auditoria · Treino de EFD (estilo FCC, item ilustrativo, sem lastro de prova) — retificação da EFD é por substituição integral; vedado arquivo complementar
+> > Quanto aos efeitos jurídicos da recepção do arquivo da EFD e ao procedimento de retificação previsto no Ajuste SINIEF nº 02/2009:
+> >
+> > (A) a recepção do arquivo digital com emissão de recibo de entrega extingue o crédito tributário e implica homologação tácita definitiva da apuração efetuada.
+> > (B) a constatação de omissão ou incorreção na EFD já entregue é sanada mediante a transmissão de arquivo digital complementar contendo apenas as correções.
+> > (C) <mark style="background:#affad1">a retificação da EFD regularmente recebida pelo Fisco é realizada exclusivamente mediante o envio de novo arquivo para substituição integral do anterior.</mark>
+> > (D) a emissão do recibo de entrega do arquivo digital gera presunção absoluta de veracidade e legitimidade dos créditos fiscais escriturados pelo contribuinte.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a retificação da EFD pelo contribuinte exige prévia autorização judicial caso o imposto a recolher seja apurado em valor superior ao do arquivo primitivo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] Resposta
+> > > A retificação da EFD se dá exclusivamente mediante a transmissão de um novo arquivo completo para substituição integral do arquivo anterior regularmente recebido. Não existe arquivo complementar (remendo) na EFD.
+> >
+> > > [!warning] Pegadinha
+> > > Criar exigência de autorização judicial para retificar tributo a maior (não existe isso; a retificação administrativa é a via própria) e não reconhecer a regra pétrea da substituição integral (vedado arquivo complementar).
+> >
+> > > [!quote]- 📜 Texto literal — Ajuste SINIEF nº 02/2009, cláusula décima terceira
+> > > Cláusula décima terceira O contribuinte poderá retificar a EFD: [...] § 1º A retificação de que trata esta cláusula será efetuada mediante envio de outro arquivo para substituição integral do arquivo digital da EFD regularmente recebido pela administração tributária. § 2º Não será permitido o envio de arquivo digital retificador complementar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1478-1480` e `Ajuste SINIEF nº 02/2009, cláusula décima terceira, §§ 1º e 2º`
+
 ### 29/10
 
 > [!calendar]- 📅 29/10/2026 (1 dúvida · clique para expandir)

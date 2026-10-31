@@ -582,7 +582,7 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 
 
 ## - Prescrição e decadência;
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
+- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-10-30
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2059)
 
 | **TABELA DOS PRINCIPAIS PRAZOS PRESCRICIONAIS** |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |

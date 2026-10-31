@@ -685,7 +685,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
   4. fornecimento de mercadorias com prestação de serviços não compreendidos na competência dos Municípios;
   5. fornecimento de mercadorias com serviços sujeitos ao ISS, quando a lei complementar expressamente o sujeitar ao ICMS;
   6. entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, <mark>ainda que não seja contribuinte habitual</mark>, qualquer que seja a finalidade;
-  7. serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
+  7. <mark style="background:rgba(255,0,0,0.25)">serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior</mark>;
   8. entrada no Estado de petróleo (inclusive lubrificantes e combustíveis líquidos e gasosos derivados) e de energia elétrica, de operação interestadual, quando não destinados a comercialização ou industrialização.
 - <mark>Presunção de operações sem documento fiscal</mark> (art. 3º-A, Lei 15.576/20, p. 3–5): <mark>presume-se</mark> a ocorrência de operações ou prestações tributáveis, sem documento fiscal idôneo, quando se constatar omissão ou inclusão de registros contábeis ou fiscais que indiquem omissão de valores, nas 12 hipóteses do artigo: saldo credor de caixa; falta de escrituração de pagamentos; passivo mantido com obrigações já pagas ou não comprovadas; suprimento de caixa sem origem comprovada; ativo oculto; estoque avaliado em desacordo com a legislação; valores creditados em conta de depósito ou investimento sem origem comprovada, após intimação; valores informados por instituições financeiras, administradoras de cartão, intermediadores virtuais e outros detentores de informação financeira; valores registrados em equipamento de controle fiscal usado sem autorização ou de forma irregular; omissão de registro de entradas de mercadorias, bens ou serviços (X) ou de matérias-primas e outros custos (XI); diferença de estoque.
 - A presunção é <mark>relativa</mark>, admitindo prova em contrário (§ 1º); o montante omitido pode ser apurado **por arbitramento**, com contestação na impugnação (§ 2º); identificadas operações isentas, não tributadas ou sujeitas à ST, elas são consideradas no cálculo (§ 3º). Documento de pagamento sem data de quitação considera-se pago no vencimento do título, ou, sem duplicata, na emissão do documento fiscal (§ 4º). O fato gerador ocorre no <mark>último dia do período de apuração</mark> em que se constatar o crédito pela instituição financeira (VII) ou a omissão de registro de entradas (X e XI) (§ 5º); nos demais casos, na impossibilidade de identificar o momento, presume-se no último dia do período de apuração, do mês, do exercício ou do período fiscalizado, nessa ordem (§ 6º).
@@ -707,7 +707,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > VI - a entrada de mercadoria ou bem importados do exterior, por pessoa fisica ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; (Redação Lei 13.099/08)
 >
-> VII - o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior; (Redação Lei 10.908/96)
+> VII - o <mark style="background:rgba(255,0,0,0.25)">serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior</mark>; (Redação Lei 10.908/96)
 >
 > VIII - a entrada no território deste Estado, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, e de energia elétrica, quando não destinados à comercialização ou à industrialização, decorrente de operações interestaduais. (Redação Lei 10.908/96)
 >
@@ -7545,7 +7545,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 | À vista, em até 30 dias da notificação do Auto (art. 10, I, "a", e II) | multa reduzida em **50%** | **50%** |
 | Parcelado, com a parcela paga até o vencimento e o início do pagamento em até 30 dias da notificação (art. 10, I, "b" a "d") | **40%** (até 12 parcelas), **30%** (13 a 24) ou **20%** (25 a 36) | — |
 | Depois do 30º dia e antes da inscrição em Dívida Ativa (art. 10, §§ 4º e 5º) | **30%** se pago integralmente; **20%**, **15%** ou **10%** nos parcelamentos de até 12, 13 a 24 e 25 a 36 parcelas, com as parcelas pagas nos vencimentos | <mark style="background:rgba(255,0,0,0.25)">**25%**</mark> |
-| Desistência da impugnação antes do julgamento de primeira ou única instância (art. 10, § 6º) | **25%** da multa da parte desistida, com <mark style="background:rgba(255,0,0,0.25)">pagamento integral em até 15 dias da homologação</mark>; vedada qualquer outra redução | igual |
+| Desistência da impugnação antes do julgamento de primeira ou única instância (art. 10, § 6º) | **25%** da multa da parte desistida, com <mark style="background:rgba(255,0,0,0.25)">pagamento integral em até 15 dias da homologação</mark>; <mark style="background:rgba(255,0,0,0.25)">vedada qualquer outra redução</mark> | igual |
 
 - A redução incide sobre o **valor da multa**, no grau com que o obrigado concorda, calculada sobre o tributo que **não impugnar** (§ 1º). Se impugnar o Auto, não há redução sobre a diferença entre o que for condenado e o que pagou, ressalvada a desistência do § 6º (§ 2º). Nos parcelamentos de infração material pagos dentro dos 30 dias, as reduções de 40%, 30% e 20% valem também para a multa da parcela paga antecipadamente até o vencimento da 12ª, 24ª e 36ª parcela, se a antecipação for na ordem decrescente de vencimento (§ 3º). O art. 10 não se aplica às multas do § 2º do art. 9º.
 
@@ -7660,7 +7660,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > § 5º - No caso de infrações tributárias formais, se o pagamento do crédito tributário ocorrer após o 30º (trigésimo) dia contado da notificação do Auto de Lançamento e antes de sua inscrição como Dívida Ativa, as multas serão reduzidas de <mark style="background:rgba(255,0,0,0.25)">25% (vinte e cinco por cento)</mark> de seu valor. (Redação Lei 11.079/98)
 >
-> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado <mark style="background:rgba(255,0,0,0.25)">integralmente em até 15 (quinze) dias contados da homologação da desistência</mark>, vedada a utilização de qualquer outra redução. (Acrescentado Lei 15.576/20)
+> § 6º - Na hipótese de desistência de impugnação do Auto de Lançamento, total ou parcialmente, antes da data do julgamento da primeira ou única instância, a multa, relativa à parte em que tenha ocorrido a desistência, será reduzida de 25% (vinte e cinco por cento) de seu valor, desde que o pagamento seja realizado <mark style="background:rgba(255,0,0,0.25)">integralmente em até 15 (quinze) dias contados da homologação da desistência</mark>, <mark style="background:rgba(255,0,0,0.25)">vedada a utilização de qualquer outra redução</mark>. (Acrescentado Lei 15.576/20)
 
 > [!tip]- Lupa: a redução da multa (art. 10)
 > **A ideia:** quanto mais cedo e mais completo o pagamento, maior o desconto **sobre a multa** (o tributo não encolhe), e quem impugna perde o desconto da parte impugnada.
@@ -7687,7 +7687,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 | II, "a" | não emitir documento fiscal de entrada ou aquisição (salvo se houver infração material) | 10% do valor das mercadorias, mín. 5 UPF-RS |
 | II, "b" | não exibir, no trânsito, todos os documentos necessários à conferência da carga | <mark style="background:rgba(255,0,0,0.25)">5% do valor das mercadorias dos documentos não exibidos</mark>, mín. 5 UPF-RS |
 | II, "c" | transportar mercadorias próprias sem a documentação exigida | 10% do valor das mercadorias, mín. 5 UPF-RS |
-| II, "d" | não emitir documento de saída ou de prestação não tributada, isenta ou com tributo pago | 10% do valor das mercadorias ou do serviço, <mark style="background:rgba(255,0,0,0.25)">mín. 30 UPF-RS</mark> |
+| II, "d" | não emitir documento de saída ou de prestação não tributada, isenta ou com tributo pago | <mark style="background:rgba(255,0,0,0.25)">10% do valor das mercadorias ou do serviço</mark>, <mark style="background:rgba(255,0,0,0.25)">mín. 30 UPF-RS</mark> |
 | II, "e" | emitir documento sem os requisitos, com emendas, rasuras ou informações incorretas | 5% do valor, mín. 5 UPF-RS |
 | II, "f" e "g" | possuir documentos não utilizados com numeração paralela ("f") ou com impressão não autorizada ou de contribuinte baixado ou cancelado ("g") | mín. 250 UPF-RS, de 1 UPF-RS por documento |
 | II, "h" | extraviar, perder, inutilizar, manter fora do estabelecimento ou não exibir documento fiscal | mín. 150 UPF-RS, de 0,5 UPF-RS por documento |
@@ -7738,7 +7738,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > c) transportar ou fazer transportar mercadorias próprias, desacompanhadas, no todo ou em parte, da documentação exigida pela legislação tributária, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 10% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
 >
-> d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a 10% do valor das mercadorias ou do preço do serviço, <mark style="background:rgba(255,0,0,0.25)">não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
+> d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a <mark style="background:rgba(255,0,0,0.25)">10% do valor das mercadorias ou do preço do serviço</mark>, <mark style="background:rgba(255,0,0,0.25)">não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
 >
 > e) emitir documento fiscal que não contenha as indicações, não preencha os requisitos ou não seja o exigido pela legislação tributária, para a operação ou prestação ou, ainda, que contenha emendas, rasuras ou informações incorretas, salvo se da irregularidade decorrer infração tributária material: multa equivalente a 5% do valor das mercadorias ou dos serviços, não inferior a 5 UPF-RS; (Redação Lei 15.576/20)
 >
