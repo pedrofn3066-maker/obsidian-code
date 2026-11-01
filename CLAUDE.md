@@ -25,6 +25,7 @@ Ponto de entrada do estudo: `00 INÍCIO.md` (só o que o Pedro usa no dia a dia)
 | `Questoes/Diario/` | Uma nota por caderno do TEC (`AAAA-MM-DD Slot Matéria`) e, desde 16/10/2026, uma por matéria/dia da `/aula` (`AAAA-MM-DD Matéria (aula)`, `origem: aula`). Dados no frontmatter. Ver `Questoes/LEIA-ME.md`. |
 | `Questoes/Capturas.md`, `Questoes/Duvidas.md` | Caixa de entrada de anotações rápidas (esvaziada pelo `/triar-inbox`) e dúvidas respondidas. |
 | `Questoes/Provas/` | Provas antigas resolvidas. |
+| `Questoes/Pontos/` | Pontos cobrados extraídos de cadernos do TEC pela `/absorver-caderno` (tabela por heading, sem texto de questão). Ainda não lida por `aula-fila.py` nem `revisao-fila.py`. |
 | `SEFAZ RS/` | Tudo do SEFAZ-RS: painel de transição, plano de ação, `Meta Guruja` e a nota da LTE do RS. A régua da FCC no edital de SP, a lista de leis do RS de 2018, o `Protocolo Neurocientífico` e o mapa visual ficam em `Detalhes/SEFAZ RS/`. |
 | `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
 | `Detalhes/Antigravity/` | Documentação, diretrizes e histórico do agente Antigravity (Google DeepMind). |
@@ -46,6 +47,7 @@ O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skill
 - `/importar-tec` — export .xlsx de Desempenho → notas em `Questoes/Diario/`.
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
 - `/absorver-pdf` e `/absorver-provas` — absorvem PDF ou prova antiga, **propondo antes de escrever**.
+- `/absorver-caderno` — (só digitado pelo Pedro, no Mac; desde 01/11/2026) lê o JSON do favorito 📚 `PY/tec-caderno-bookmarklet.html` (via `PY/tec-pontos.py`), extrai o **ponto cobrado** (conceito + detalhe que a banca troca) em palavras próprias, **propõe a tabela** e só grava `Questoes/Pontos/` depois do "sim"; depois treina mini-itens FCC curtos no padrão da `/aula` (`Lote` = `T1`…). O enunciado, as alternativas e o comentário do TEC **não entram no cofre**; o JSON fica em `~/Downloads`.
 - `/reescrever-fonte-primaria` — reescreve notas de `MATERIAS/` a partir da lei e da norma oficial para tirar a derivação de cursos (Estratégia, Guruja, TEC), **propondo a tabela antes de gravar**. Estado e fila da Penal em `.agents/skills/reescrever-fonte-primaria/references/estado-penal.md`.
 
 Antes de executar um desses, leia o `SKILL.md` dele: as regras estão lá.

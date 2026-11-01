@@ -1247,16 +1247,16 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 - **Parágrafo único:** <mark>leis complementares</mark> fixam normas de cooperação entre os entes.
 
 **Competência legislativa concorrente (art. 24)** *(p. 27–28)*
-- <mark>União, Estados e DF</mark>. **Municípios não constam do caput.**
+- <mark>União, Estados e DF</mark>. <mark style="background:rgba(255,0,0,0.25)">**Municípios não constam do caput.**</mark>
 - (I) <mark>direito tributário, financeiro, penitenciário, econômico e urbanístico</mark>; (II) orçamento; (III) juntas comerciais; (IV) custas dos serviços forenses; (VI) florestas, caça, pesca, fauna, meio ambiente e poluição; (IX) educação, cultura, ensino, desporto, ciência, tecnologia, pesquisa, desenvolvimento e inovação; (X) juizado de pequenas causas; (XI) <mark>**procedimentos em matéria processual**</mark>; (XII) **previdência social**, proteção e defesa da saúde; (XIII) assistência jurídica e defensoria pública; (XVI) organização, garantias, direitos e deveres das **polícias civis**.
-- **§ 1º:** a União limita-se a **normas gerais**. **§ 2º:** isso não exclui a competência **suplementar** dos Estados. **§ 3º:** sem lei federal de normas gerais, os Estados exercem a competência legislativa **plena**, para atender a suas peculiaridades. **§ 4º:** a superveniência de lei federal sobre normas gerais <mark>suspende a eficácia</mark> da lei estadual no que lhe for contrário.
+- **§ 1º:** a União limita-se a **normas gerais**. **§ 2º:** isso não exclui a competência **suplementar** dos Estados. **§ 3º:** <mark style="background:rgba(255,0,0,0.25)">sem lei federal de normas gerais, os Estados exercem a competência legislativa **plena**</mark>, para atender a suas peculiaridades. **§ 4º:** a superveniência de lei federal sobre normas gerais <mark>suspende a eficácia</mark> da lei estadual no que lhe for contrário.
 
 > [!quote]- Texto literal: art. 24, §§ 1º a 4º (CF/88 EC 139, p. 28)
 > § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
 >
 > § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
 >
-> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
+> § 3º <mark style="background:rgba(255,0,0,0.25)">Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena</mark>, para atender a suas peculiaridades.
 >
 > § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
 
@@ -1278,7 +1278,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > **Passo a passo:** diante do item, pergunte (1) o verbo é **executar/explorar/manter** ou **legislar sobre**? (2) O tema tem par no outro rol? Os pares mais trocados, todos do texto:
 > - emitir moeda (21, VII) × sistema monetário (22, VI);
 > - manter o serviço postal (21, X) × legislar sobre serviço postal (22, V);
-> - explorar serviços nucleares (21, XXIII) × atividades nucleares (22, XXVI);
+> - explorar serviços nucleares (21, XXIII) × <mark style="background:rgba(255,0,0,0.25)">atividades nucleares (22, XXVI)</mark>;
 > - organizar e fiscalizar dados pessoais (21, XXVI) × legislar sobre dados pessoais (22, XXX);
 > - direito **processual** (22, I) × **procedimentos** em matéria processual (24, XI);
 > - direito civil, comercial, penal, do trabalho (22, I) × direito **tributário, financeiro, penitenciário, econômico e urbanístico** (24, I);
@@ -1343,7 +1343,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-23
 
-- **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
+- **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com <mark style="background:rgba(255,0,0,0.25)">interstício mínimo de dez dias</mark>, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
 - (I) Prefeito, Vice e Vereadores: mandato de **4 anos**, pleito direto e **simultâneo em todo o País**. (II) Eleição de Prefeito e Vice no **1º domingo de outubro** do ano anterior ao término do mandato; regras do art. 77 (2º turno) nos <mark>Municípios com mais de 200 mil eleitores</mark>. (III) <mark>Posse de Prefeito e Vice em 1º de janeiro</mark> do ano subsequente ao da eleição. *(p. 29)*
 - ⚠️ A posse de Governador é em **6 de janeiro** (art. 28). A de Prefeito continua em **1º de janeiro** (art. 29, III).
 
@@ -1393,7 +1393,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 - ⚠️ A inviolabilidade do Vereador tem **limite territorial** (circunscrição do Município). O inciso VIII não fala em imunidade.
 
 > [!quote]- Texto literal: art. 29, caput e incisos I a XIV (CF/88 EC 139, p. 29–31)
-> Art. 29. O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:
+> Art. 29. O Município reger-se-á por lei orgânica, votada em dois turnos, com o <mark style="background:rgba(255,0,0,0.25)">interstício mínimo de dez dias</mark>, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos:
 >
 > I – eleição do Prefeito, do Vice-Prefeito e dos Vereadores, para mandato de quatro anos, mediante pleito direto e simultâneo realizado em todo o País;
 >
@@ -1538,7 +1538,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > **O erro clássico:** atribuir ao Prefeito o estouro dos 70% (é do Presidente da Câmara); trocar "até o dia vinte" por outro dia; aplicar os 70% sobre a receita do Município (é sobre a receita da Câmara); confundir os 5% do art. 29, VII (remuneração dos Vereadores sobre a receita do Município) com os percentuais do 29-A.
 
 **Competências dos Municípios (art. 30)** *(p. 31–32)*
-- (I) <mark>legislar sobre assuntos de interesse local</mark>; (II) <mark>suplementar a legislação federal e a estadual no que couber</mark>; (III) instituir e arrecadar seus tributos e aplicar suas rendas, com obrigação de prestar contas e publicar balancetes; (IV) criar, organizar e suprimir **distritos**, observada a legislação estadual; (V) organizar e prestar, diretamente ou sob concessão ou permissão, os serviços públicos de interesse local, incluído o <mark>transporte coletivo, que tem caráter essencial</mark>.
+- (I) <mark>legislar sobre assuntos de interesse local</mark>; (II) <mark><mark style="background:rgba(255,0,0,0.25)">suplementar a legislação federal e a estadual no que couber</mark></mark>; (III) instituir e arrecadar seus tributos e aplicar suas rendas, com obrigação de prestar contas e publicar balancetes; (IV) criar, organizar e suprimir **distritos**, observada a legislação estadual; (V) organizar e prestar, diretamente ou sob concessão ou permissão, os serviços públicos de interesse local, incluído o <mark>transporte coletivo, que tem caráter essencial</mark>.
 - (VI) programas de **educação infantil e ensino fundamental** e (VII) atendimento à **saúde**, ambos **com a cooperação técnica e financeira da União e do Estado**; (VIII) ordenamento territorial, mediante <mark class="prova" style="background:rgba(0,170,170,0.28)">planejamento e controle do uso, parcelamento e ocupação do solo urbano</mark>; (IX) proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
 > [!quote]- Texto literal: art. 30 (CF/88 EC 139, p. 31–32)
@@ -1546,7 +1546,7 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 >
 > I – legislar sobre assuntos de interesse local;
 >
-> II – suplementar a legislação federal e a estadual no que couber;
+> II – <mark style="background:rgba(255,0,0,0.25)">suplementar a legislação federal e a estadual no que couber</mark>;
 >
 > III – instituir e arrecadar os tributos de sua competência, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei;
 >
@@ -1639,7 +1639,7 @@ II - **Intervenção estadual** **(art. 35)**: quando o Estado intervém em mu
 | **(União nos Estados e no DF)** **Art. 34, inciso VI** **(2ª Parte)** **c/c art 36, § 3º** <br><br>Descumprimento de ordem judicial                                                                                                                                                                                                                                                                                                                          | **Provocada** por **Requisição** do <br><br>(TSE/STJ/STF) <br><br>***2** e ***3**                                                               | Não               | **Ato vinculado**<br><br>**(Presidente é obrigado a decretar intervenção)**                                | Não tem                                                                                                                                          |
 | **(União nos Estados e no DF)** **Art.34, inciso VI (1ª Parte)** **c/c art 36, § 3º** <br><br>Descumprimento lei federal (ação de executoriedade de lei federal)                                                                                                                                                                                                                                                                                             | **Provocada** por **requisição**<br><br>PGR => STF <br><br>(Representação do PGR ao STF e requisita ao Presidente da República)                 | Sim               | **Ato vinculado**<br><br>**(Presidente é obrigado a decretar intervenção)**                                | Não tem                                                                                                                                          |
 | **(União nos Estados e no DF)** **Art.34, inciso VII** **c/c art 36, III e § 3º** <br><br>Descumprimento dos **princípios constitucionais sensíveis 5**(representação interventiva)                                                                                                                                                                                                                                                                          |                                                                                                                                                 |                   |                                                                                                            |                                                                                                                                                  |
-| **(União nos municípios em Território e Estados nos municípios)** **Art. 35, incisos, I, II e III** <br><br>I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a **dívida fundada;**<br><br>II - não forem **prestadas contas** devidas, na forma da lei;<br><br>III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do **ensino** e nas ações e serviços públicos de **saúde**; | **Espontânea**                                                                                                                                  | Não               | **Ato discricionário**                                                                                     | Posterior  pela assembleia legislativa (decreto submetido em 24 horas)                                                                           |
+| **(União nos municípios em Território e Estados nos municípios)** **Art. 35, incisos, I, II e III** <br><br>I - deixar de ser paga, sem motivo de força maior, <mark style="background:rgba(255,0,0,0.25)">por dois anos consecutivos</mark>, a **dívida fundada;**<br><br>II - não forem **prestadas contas** devidas, na forma da lei;<br><br>III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do **ensino** e nas ações e serviços públicos de **saúde**; | **Espontânea**                                                                                                                                  | Não               | **Ato discricionário**                                                                                     | Posterior  pela assembleia legislativa (decreto submetido em 24 horas)                                                                           |
 | **(Estados nos municípios) Art. 35, inciso IV**<br><br>(o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial                                                                                                                                                                                                | **Provocada**por **Requisição**<br><br>(Representação do Procurador Geral da Justiça ao TJ e requisita ao Governador)                           | Sim               | **Ato vinculado**<br><br>**(Governador é obrigado a decretar intervenção)**                                | Não tem                                                                                                                                          |
 
 *1 – Uma vez o Congresso Nacional determinando o encerramento da medida, o Presidente da Republica responderá por **crime de responsabilidade** se mantiver a intervenção.

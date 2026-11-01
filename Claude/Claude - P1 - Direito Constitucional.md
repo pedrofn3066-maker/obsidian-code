@@ -10,6 +10,111 @@ tags:
 
 ### 01/11
 
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Competência plena do Estado: art. 24, § 3º, e não o parágrafo único do art. 22
+> **Pergunta:** erro da `/absorver-caderno` (lote T7): marquei o parágrafo único do art. 22 como a regra da competência legislativa plena dos Estados na falta de lei federal.
+>
+> **Explicação do Tutor:**
+> Na ==concorrente== (art. 24), se ==não há lei federal de normas gerais==, o Estado exerce a ==competência plena== (==§ 3º==). O ==parágrafo único do art. 22== é outra coisa: ==lei complementar== que autoriza o Estado em questões específicas de matéria ==privativa== da União.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dispositivo | O que diz |
+> > | --- | --- |
+> > | art. 24, § 1º | União se limita a normas gerais |
+> > | art. 24, § 3º | sem lei federal, Estado legisla de forma plena |
+> > | art. 24, § 4º | lei federal superveniente suspende a estadual no que for contrária |
+> > | art. 22, p.u. | LC autoriza Estados em matéria privativa |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1252` e `:1259`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Município suplementa pelo art. 30, II, não pelo art. 24
+> **Pergunta:** erro da `/absorver-caderno` (lote T6): marquei o art. 24, caput como fundamento da competência do Município para suplementar a legislação federal e a estadual.
+>
+> **Explicação do Tutor:**
+> O fundamento é o ==art. 30, II==: ==suplementar a legislação federal e a estadual no que couber==. O caput do art. 24 lista ==União, Estados e DF==, e o Município ==não consta==. O art. 30, I é o ==interesse local==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dispositivo | O que dá |
+> > | --- | --- |
+> > | art. 24, caput | concorrente: União, Estados e DF |
+> > | art. 30, I | interesse local |
+> > | art. 30, II | Município suplementa legislação federal e estadual |
+> > | art. 23, p.u. | LC de cooperação (comum) |
+> > | art. 22, p.u. | LC autoriza Estados em matéria privativa |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1541` e `:1549`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Município na competência concorrente: fora do caput do art. 24, mas suplementa pelo art. 30, II
+> **Pergunta:** erro da `/absorver-caderno` (lote T5): marquei, com certeza, que os Municípios estão excluídos do art. 24 e não podem suplementar nenhuma lei.
+>
+> **Explicação do Tutor:**
+> O caput do art. 24 lista ==União, Estados e DF==: o ==Município não consta==. Isso não o deixa sem competência: o art. 30, II manda ==suplementar a legislação federal e a estadual no que couber==. O Município está no art. 23 (comum, fazer) e suplementa pelo art. 30; só não entra na lista da concorrente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ente | Art. 23 (fazer) | Art. 24 (legislar) |
+> > | --- | --- | --- |
+> > | União, Estados e DF | sim | sim |
+> > | Município | sim | fora do caput, mas suplementa (art. 30, II) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1250` e `:1308`) e [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`:1541` e `:1549`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Lei orgânica: o interstício de dez dias é mínimo, não exato
+> **Pergunta:** erro da `/absorver-caderno` (lote T2): marquei, com certeza, que quinze dias entre os turnos da lei orgânica tornam a aprovação inválida.
+>
+> **Explicação do Tutor:**
+> A lei orgânica exige ==dois turnos==, ==interstício mínimo de dez dias== e aprovação por ==dois terços==. "Mínimo" é piso: ==quinze dias vale==. Não compare o prazo do caso com o número; compare com a regra ("pelo menos dez").
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Exigência | Regra | Troca da banca |
+> > | --- | --- | --- |
+> > | interstício | mínimo de dez dias | exatamente dez dias |
+> > | quórum | dois terços | três quintos ou maioria absoluta |
+> > | votação | dois turnos | turno único |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1346` e `:1396`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Atividades nucleares: a União explora e legisla privativamente
+> **Pergunta:** erro da `/absorver-caderno` (lote T2): marquei que os Estados legislam concorrentemente sobre atividades nucleares.
+>
+> **Explicação do Tutor:**
+> O art. 21 é de ==fazer== (a União ==explora== os serviços nucleares) e o art. 22 é de ==legislar== (==privativo da União== sobre atividades nucleares). A concorrente é o art. 24, e ==não inclui atividades nucleares==. A banca cola uma metade certa a uma trocada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Artigo | Verbo | Quem |
+> > | --- | --- | --- |
+> > | 21 | fazer | só União |
+> > | 22 | legislar | só União |
+> > | 23 | fazer | todos os entes |
+> > | 24 | legislar | União, Estados e DF |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1273`, `:1274` e `:1281`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Intervenção em Município: dívida fundada é de dois anos, não três
+> **Pergunta:** erro da `/absorver-caderno` (lote T1): marquei, com certeza, que a dívida fundada não paga por três anos consecutivos autoriza a intervenção.
+>
+> **Explicação do Tutor:**
+> A dívida fundada não paga só autoriza a intervenção se passar ==dois anos consecutivos==. A intervenção do ==Estado no Município== também cabe quando o ==TJ dá provimento a representação== para prover a execução de lei, ordem ou decisão judicial; a União só intervém direto em Município de ==Território==. Nesse caso do TJ, o decreto se limita a ==suspender o ato==, se bastar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Detalhe que a banca troca |
+> > | --- | --- |
+> > | dívida fundada | dois anos consecutivos (não três) |
+> > | ordem judicial descumprida | autoriza a intervenção (não "não autoriza") |
+> > | quem intervém no Município de Estado | o Estado (a União só em Território) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (`MATERIAS/P1 - Direito Constitucional.md:1642`, `:1643`, `:1651`, `:1683`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
 > [!question]- 01/11/2026 · P1 - Direito Constitucional · Total de Deputados é fixado por lei complementar
 > **Pergunta:** erro da `/revisao` (rodada 5): marquei que o número total de Deputados é fixado na própria CF.
 >

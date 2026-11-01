@@ -14,7 +14,7 @@
 <body>
   <h1>📚 TEC Caderno completo</h1>
   <p>Um clique: baixa o caderno que está aberto, <strong>inteiro</strong> — questões feitas e não feitas, certas e erradas —
-  com enunciado, alternativas, a sua resposta, o gabarito e o comentário. Arraste o botão para a barra de favoritos do Safari.</p>
+  com enunciado, alternativas, a sua resposta, o gabarito, o comentário e a sua anotação (mesmos campos do 📥 TEC Erros). Arraste o botão para a barra de favoritos do Safari.</p>
 
   <p><a class="bookmarklet" id="bk" href="#">📚 TEC Caderno</a></p>
 
@@ -60,6 +60,23 @@ void (async () => {
       .replace(/<s>/g, '~~').replace(/<\/s>/g, '~~')
       .replace(/<\/p>|<br\s*\/?>/g, '\n');
     return (div.textContent || '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+  };
+
+  // anotação pessoal da questão (mesmo endpoint do 📥 TEC Erros); null se não houver
+  const buscarAnotacao = async (idQuestao) => {
+    try {
+      const r = await pegar(`${BASE}/favoritas/${idQuestao}/anotacao`);
+      if (r.status !== 200) return null;
+      const j = await r.json();
+      let texto = null;
+      if (typeof j === 'string') texto = j;
+      else if (j && typeof j.anotacao === 'string') texto = j.anotacao;
+      else if (j && typeof j.textoAnotacao === 'string') texto = j.textoAnotacao;
+      else if (j && j.anotacao && typeof j.anotacao.texto === 'string') texto = j.anotacao.texto;
+      return texto ? (limparHtml(texto) || null) : null;
+    } catch (e) {
+      return null;
+    }
   };
 
   // 429/5xx: espera (Retry-After, ou 1,5s, 3s, 6s... até 60s) e tenta de novo
@@ -156,6 +173,9 @@ void (async () => {
         item.comentario_status = 0;
         avisos.push('questao ' + n + ': comentario falhou (' + e.message + ')');
       }
+      await sleep(PAUSA);
+      const anotacao = await buscarAnotacao(q.idQuestao);
+      if (anotacao) item.anotacao = anotacao;
       item.tem_comentario = !!item.comentario;
       const g = (item.comentario || '').match(/Gabarito:\s*(?:Letra\s*)?([A-E]|Certo|Errado)/i);
       item.gabarito_comentario = g ? g[1].toUpperCase() : null;
@@ -180,7 +200,7 @@ void (async () => {
     alert('Pronto: ' + arq + '\n' + questoes.length + ' de ' + total + ' questões'
       + '\nacertou ' + cont('acertou') + ' · errou ' + cont('errou') + ' · sem resposta ' + cont('sem_resposta')
       + (cont('respondida_sem_gabarito') ? ' · sem gabarito ' + cont('respondida_sem_gabarito') : '')
-      + '\nsem comentário: ' + semCom
+      + '\nsem comentário: ' + semCom + ' · com anotação: ' + questoes.filter(q => q.anotacao).length
       + (esperas429 ? '\nesperas por limite do TEC: ' + esperas429 : '')
       + (avisos.length ? '\n' + avisos.length + ' aviso(s) no campo avisos do JSON' : ''));
   } catch (e) {

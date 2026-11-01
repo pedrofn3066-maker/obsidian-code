@@ -84,7 +84,179 @@ _[...]_
 
 ### 01/11
 
-> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 01/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 01/11 15:20 · Direito Constitucional · Treino de Competências da União (estilo FCC, item ilustrativo, sem lastro de prova) — competência plena dos Estados na falta de lei federal: art. 24, § 3º
+> > Na falta de lei federal sobre normas gerais, os Estados exercem competência legislativa plena, para atender a suas peculiaridades. Essa regra está no:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">art. 22, parágrafo único.</mark>
+> > (B) art. 23, parágrafo único.
+> > (C) art. 24, § 1º.
+> > (D) <mark style="background:#affad1">art. 24, § 3º.</mark>
+> > (E) art. 25, § 1º.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A competência plena do Estado é o <mark style="background:#fff88f">art. 24, § 3º</mark>: <u>inexistindo</u> lei federal de normas gerais, o Estado legisla por inteiro, para atender a suas peculiaridades. **(A)** o parágrafo único do art. 22 é a lei complementar que autoriza o Estado em matéria <u>privativa</u> da União, e não tem a ver com a falta de lei federal. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação. **(C)** o § 1º limita a União a normas gerais. **(E)** o § 1º do art. 25 é a competência remanescente.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Dispositivo | O que diz |
+> > > > > > | --- | --- |
+> > > > > > | art. 24, § 1º | União se limita a normas gerais |
+> > > > > > | art. 24, § 2º | normas gerais não excluem a suplementar dos Estados |
+> > > > > > | art. 24, § 3º | sem lei federal, Estado legisla de forma plena |
+> > > > > > | art. 24, § 4º | lei federal superveniente suspende a estadual no que for contrária |
+> > > > > > | art. 22, p.u. | LC autoriza Estados em questões específicas de matéria privativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os dois "autorizam" o Estado a legislar, mas por caminhos opostos: no art. 24, § 3º é a <u>falta</u> de lei federal de normas gerais (concorrente); no art. 22, p.u. é uma lei complementar (matéria privativa). Pergunte primeiro: a matéria é concorrente ou privativa?
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1252` e `:1259`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1252`, `:1259` (art. 24, § 3º); baseado só na nota
+>
+> > [!question]- 01/11 15:10 · Direito Constitucional · Treino de Municípios (estilo FCC, item ilustrativo, sem lastro de prova) — o Município suplementa a legislação federal e a estadual pelo art. 30, II, não pelo art. 24
+> > O fundamento constitucional da competência do Município para suplementar a legislação federal e a estadual no que couber é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">art. 24, caput.</mark>
+> > (B) art. 23, parágrafo único.
+> > (C) art. 22, parágrafo único.
+> > (D) <mark style="background:#affad1">art. 30, II.</mark>
+> > (E) art. 30, I.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Município suplementa a legislação federal e a estadual por <mark style="background:#fff88f">art. 30, II</mark>. O caput do art. 24 lista União, Estados e DF, e o Município <u>não consta</u> dele. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação na competência comum. **(C)** o parágrafo único do art. 22 é a lei complementar que autoriza os Estados em questões específicas de matéria privativa. **(E)** o art. 30, I é o interesse local, não a suplementação.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Dispositivo | O que dá |
+> > > > > > | --- | --- |
+> > > > > > | art. 24, caput | legislar em concorrência: União, Estados e DF |
+> > > > > > | art. 30, I | Município legisla sobre interesse local |
+> > > > > > | art. 30, II | Município suplementa a legislação federal e a estadual no que couber |
+> > > > > > | art. 23, p.u. | LC de cooperação na competência comum |
+> > > > > > | art. 22, p.u. | LC autoriza Estados em questões específicas de matéria privativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca alinha artigos vizinhos de competência e pergunta o endereço. A resposta para o Município é o art. 30, II, e não o art. 24. É o segundo erro seguido neste ponto (o primeiro foi o item 5 do T5, marcado com certeza).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1541` e `:1549`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1541`, `:1549` (art. 30, II); baseado só na nota
+>
+> > [!question]- 01/11 14:30 · Direito Constitucional · Treino de Municípios (estilo FCC, item ilustrativo, sem lastro de prova) — competência concorrente (art. 24): o Município não consta do caput, mas suplementa pelo art. 30, II
+> > Na competência legislativa concorrente (art. 24), os Municípios:
+> >
+> > (A) <mark style="background:#affad1">não constam do caput, mas podem suplementar a legislação federal e a estadual no que couber.</mark>
+> > (B) estão incluídos no caput, ao lado de União, Estados e Distrito Federal.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">estão excluídos e não podem suplementar nenhuma lei.</mark>
+> > (D) só podem legislar com autorização de lei complementar federal.
+> > (E) podem editar normas gerais no lugar da União.
+> >
+> > **Marquei:** 🟥 C (com certeza) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O caput do art. 24 lista <mark style="background:#fff88f">União, Estados e DF</mark>: o Município <u>não consta</u>. Mas estar fora do caput não é ficar sem competência: o art. 30, II manda o Município <mark style="background:#fff88f">suplementar a legislação federal e a estadual no que couber</mark>. **(B)** põe o Município no art. 24 (ele está no art. 23, o da competência comum). **(C)** confunde "fora do caput" com "não legisla". **(D)** o art. 30, II já dá a competência, sem exigir lei complementar. **(E)** normas gerais são da União.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Ente | Art. 23 (fazer) | Art. 24 (legislar) |
+> > > > > > | --- | --- | --- |
+> > > > > > | União, Estados e DF | sim | sim |
+> > > > > > | Município | sim | fora do caput, mas suplementa (art. 30, II) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca oferece duas saídas extremas ("está no art. 24" ou "não legisla") e esconde a terceira: fora do caput, com suplementação pelo art. 30, II. Aqui você tinha certeza, o que faz do ponto uma ilusão de saber.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1250` e `:1308`) e [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`:1541` e `:1549`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1250`, `:1308`, `:1541`, `:1549` (arts. 24 e 30, II); baseado só na nota
+>
+> > [!question]- 01/11 12:34 · Direito Constitucional · Treino de Competências da União (estilo FCC, item ilustrativo, sem lastro de prova) — atividades nucleares: a União explora e legisla; legislar não é concorrente
+> > Sobre os serviços e as atividades nucleares, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a União explora os serviços nucleares, mas os Estados legislam concorrentemente sobre atividades nucleares.</mark>
+> > (B) <mark style="background:#affad1">a União explora os serviços nucleares e legisla privativamente sobre atividades nucleares de qualquer natureza.</mark>
+> > (C) os Estados podem legislar sobre atividades nucleares para atender a suas peculiaridades.
+> > (D) a exploração e a legislação sobre o tema são competências comuns de todos os entes.
+> > (E) a legislação sobre o tema cabe aos Municípios, por se tratar de interesse local.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os artigos vizinhos têm verbos diferentes: o art. 21 é de <mark style="background:#fff88f">fazer (explorar)</mark> e o art. 22 é de <mark style="background:#fff88f">legislar</mark>, os dois só da União. Explorar serviços nucleares é do art. 21; legislar sobre atividades nucleares é <mark style="background:#fff88f">privativo da União</mark>, e não concorrente. **(A)** acerta a primeira metade e troca a segunda. **(C)** peculiaridades é o argumento da competência plena do Estado na concorrente. **(D)** comum é só para tarefas materiais. **(E)** o interesse local não alcança o tema.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Artigo | Verbo | Quem |
+> > > > > > | --- | --- | --- |
+> > > > > > | 21 | fazer (material) | só União |
+> > > > > > | 22 | legislar | só União (privativamente) |
+> > > > > > | 23 | fazer (material) | União, Estados, DF e Municípios |
+> > > > > > | 24 | legislar | União, Estados e DF (sem Municípios) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca junta uma metade certa a uma metade trocada: "a União explora..., mas os Estados legislam concorrentemente". Em tema com par nos arts. 21 e 22, confira o verbo de cada metade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1237`, `:1273`, `:1274` e `:1281`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1237`, `:1273`, `:1274`, `:1281` (arts. 21, XXIII, e 22, XXVI); baseado só na nota (o texto literal do art. 22, XXVI, não está na nota)
+>
+> > [!question]- 01/11 12:34 · Direito Constitucional · Treino de Municípios (estilo FCC, item ilustrativo, sem lastro de prova) — lei orgânica: o interstício de dez dias é mínimo, não exato
+> > A Câmara Municipal aprovou a lei orgânica em dois turnos, com quinze dias entre eles, por dois terços dos membros. A aprovação:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é inválida, porque o interstício deve ser exatamente de dez dias.</mark>
+> > (B) é inválida, porque a lei orgânica exige turno único.
+> > (C) <mark style="background:#affad1">é válida, porque o interstício mínimo é de dez dias e o quórum é de dois terços.</mark>
+> > (D) é inválida, porque o quórum exigido é de três quintos.
+> > (E) é inválida, porque basta a maioria absoluta.
+> >
+> > **Marquei:** 🟥 A (com certeza) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A lei orgânica é votada em dois turnos, com <mark style="background:#fff88f">interstício <u>mínimo</u> de dez dias</mark>, e aprovada por <mark style="background:#fff88f">dois terços</mark> da Câmara. "Mínimo" é piso: quinze dias entre os turnos cumprem a regra. **(A)** transforma o piso em prazo exato. **(B)** são dois turnos. **(D)** e **(E)** trocam o quórum, que é de dois terços.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Exigência | Lei orgânica municipal |
+> > > > > > | --- | --- |
+> > > > > > | votação | dois turnos |
+> > > > > > | interstício entre os turnos | **mínimo** de dez dias (mais dias vale) |
+> > > > > > | aprovação | dois terços dos membros da Câmara |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "mínimo" por "exato" (ou "máximo") para fazer você comparar o prazo com o número em vez de com a regra. Aqui você tinha certeza, o que faz do ponto uma ilusão de saber.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1346` e `:1396`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1346`, `:1396` (art. 29, caput); baseado só na nota
+>
+> > [!question]- 01/11 12:26 · Direito Constitucional · Treino de Intervenção Federal e Estadual (estilo FCC, item ilustrativo, sem lastro de prova) — intervenção em Município: dívida fundada é de dois anos consecutivos e o TJ pode provocar a intervenção estadual
+> > Sobre a intervenção em Município situado em Estado, é correto afirmar:
+> >
+> > (A) A União pode intervir diretamente nele, sem passar pelo Estado.
+> > (B) O descumprimento de ordem judicial não autoriza a intervenção.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A dívida fundada não paga por três anos consecutivos a autoriza.</mark>
+> > (D) <mark style="background:#affad1">O Estado pode intervir quando o Tribunal de Justiça der provimento a representação para prover a execução de lei, ordem ou decisão judicial.</mark>
+> > (E) Depende sempre de aprovação prévia do Congresso Nacional.
+> >
+> > **Marquei:** 🟥 C (com certeza) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A intervenção do Estado em Município é exceção e só cabe nas hipóteses do art. 35. Uma delas é a <mark style="background:#fff88f">dívida fundada não paga por dois anos consecutivos</mark>, e não por três. Outra é o <mark style="background:#fff88f">provimento do TJ a representação</mark> para prover a execução de lei, ordem ou decisão judicial. **(A)** a União só intervém direto em Município de Território; em Município de Estado, quem intervém é o Estado. **(B)** descumprir ordem judicial autoriza a intervenção. **(E)** nesse caso o decreto se limita a suspender o ato, se bastar, e fica dispensada a apreciação do Legislativo.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Hipótese | Quem intervém | Detalhe |
+> > > > > > | --- | --- | --- |
+> > > > > > | dívida fundada não paga | Estado (ou União, em Território) | **dois** anos consecutivos |
+> > > > > > | prestação de contas devida | Estado (ou União, em Território) | contas não prestadas |
+> > > > > > | TJ dá provimento a representação | Estado | princípios da CE ou execução de lei, ordem ou decisão judicial |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o número do prazo: "três anos" onde a hipótese é de dois. Aqui você tinha certeza, o que faz do ponto uma ilusão de saber.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (`MATERIAS/P1 - Direito Constitucional.md:1642`, `:1643`, `:1651`, `:1683`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1642`, `:1643`, `:1651`, `:1683` (art. 35, I e IV, e § 3º do art. 36); baseado só na nota
+>
 > > [!question]- 01/11 · Direito Constitucional · Treino de Congresso Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — total de Deputados é fixado por lei complementar
 > > Sobre a composição e as deliberações do Congresso Nacional:
 > >

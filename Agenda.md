@@ -51,13 +51,16 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 ## Direito Administrativo (Lei 14.133, licitações e contratação direta)
 
-**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (bloco `12/10`, 9 entradas)
+**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (blocos `01/11` e `12/10`) · **Pontos do caderno C03:** [[2026-11-01 C03 DADM (Ninja - FCC) - Guruja]]
 
 > [!todo] Próxima sessão
-> Lote de **lacunas com valores**: 75% e 85% (inexequibilidade e garantia adicional), 1% (garantia de proposta), prazos do art. 55 (8, 10, 15, 25, 35, 60) e dispensa por valor (R$ 100.000 × R$ 50.000). Depois, 2 itens sobre requisitos **cumulativos** (art. 75, IV, "f").
+> 1. **Pontos 12 a 16 do caderno C03, ainda não treinados:** contratos contínuos de até 5 anos, suspensão que prorroga o cronograma por apostila, limite de 25% nas alterações, extinção por inexecução e sanção que não impede o aditamento. Antes, o ponto 15 (tributo novo e fato do príncipe) e o 18 (foro na licitação internacional) pedem conferir o gabarito, que o TEC não trouxe.
+> 2. A fila devolve entre **02/11 e 05/11** a dispensa por valor e o seguro-garantia (chutes certos) e fecha a defesa do agente e a garantia adicional (erradas e depois certas).
+> 3. Ainda de 12/10: lote de **lacunas com valores** (1% da garantia de proposta, prazos do art. 55) e 2 itens sobre requisitos **cumulativos** (art. 75, IV, "f").
+> 4. Estatais (Lei 13.303) e PPP (Lei 11.079) estão vazias na nota: trazer o texto oficial com `/absorver-pdf` antes de treinar (6 questões do C03 ficaram sem ponto).
 
-> [!info]- Desempenho
-> Quase tudo foi **valor ou percentual trocado**. A garantia de proposta de 1% foi errada duas vezes, uma em cada sentido. Também errei requisito cumulativo lido como alternativo.
+> [!info]- Desempenho (01/11)
+> Sessão da `/absorver-caderno` com 3 lotes: **11 de 13**. Certeza acertou 4 de 4, sem marca 5 de 7 e chute 2 de 2 (acertos frágeis). Os 2 erros foram **sujeito ou base trocados**: a defesa pela advocacia pública é a critério do agente (e não imposta), e a garantia adicional é orçado − proposta (e não 85% − proposta). Os dois voltaram certos no lote seguinte, em outro ângulo. Funcionou: nomear quem decide e contra que valor se mede antes de ler as alternativas.
 
 ## Direito Administrativo (Bloco A: Controle da Administração, TCU)
 
@@ -262,3 +265,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (01/11, /revisao e /aula)
 > **3 de 5** (60%) em 2 lotes, estilo FCC (rodada 2 da `/revisao`: 0 de 2; lote da `/aula`: 3 de 3). Os dois erros foram o mesmo critério trocado ("sem caixa = permutativo"); depois da explicação o lote saiu 3 de 3, mas nenhum conceito está dominado ainda (1 acerto cada).
+
+## Direito Constitucional (Organização do Estado e Administração Pública)
+
+**Treinado:** [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]], [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]], [[P1 - Direito Constitucional#Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)]], [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] e [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (01/11, `/absorver-caderno`, lotes T1 a T7) · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL#01/11]] (7 entradas)
+
+> [!todo] Próxima sessão
+> Abrir por **02/11** com o endereço dos artigos de competência: o Município suplementa pelo **art. 30, II** (não pelo art. 24, caput) e a competência **plena** do Estado é o **art. 24, § 3º** (não o parágrafo único do art. 22). Depois, a dívida fundada (**dois** anos consecutivos) e a lei orgânica (**mínimo** de dez dias e a ordem: 1º turno, interstício, 2º turno, promulgação). Em **05/11** confirmar os chutes certos com outro ângulo: Prefeito julgado pelo TJ, art. 23 como "fazer", intervenção federal para garantir os Poderes e região metropolitana. Ainda sem treino: art. 43, DF (art. 32), ADCT 69 e art. 198.
+
+> [!info]- Desempenho (01/11, /absorver-caderno)
+> **28 de 34** (82%) em 7 lotes, estilo FCC. Os 6 erros foram de **detalhe trocado** (dois anos × três, mínimo × exato, metade certa colada a metade trocada) ou de **endereço de artigo** (art. 30, II e art. 24, § 3º); 3 deles com certeza (ilusão de saber). Todos os chutes acertaram (5 de 5), mas são acertos frágeis. Grifos vermelhos na nota (linhas 1250 a 1683).

@@ -43,6 +43,26 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** Total de Deputados fixado por lei complementar, não pela CF (rodada R5 da /revisao, 1 erro).
 >   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Intervenção em Município: dívida fundada é de dois anos consecutivos, não três (lote T1 da /absorver-caderno, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Lei orgânica: interstício mínimo de dez dias, não exato (lote T2 da /absorver-caderno, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Atividades nucleares: a União explora (art. 21) e legisla privativamente (art. 22), não é concorrente (lote T2 da /absorver-caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Município na competência concorrente: fora do caput do art. 24, mas suplementa pelo art. 30, II (lote T5 da /absorver-caderno, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Município suplementa a legislação federal e a estadual pelo art. 30, II, não pelo art. 24 (lote T6 da /absorver-caderno, 1 erro, 2º erro seguido no ponto).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Assunto:** Competência plena do Estado na falta de lei federal: art. 24, § 3º, e não o parágrafo único do art. 22 (lote T7 da /absorver-caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+> * **Assunto:** Regras de associação: suporte é simétrico, confiança não; FP-Growth não gera candidatos (lote T7 da /absorver-caderno, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Assunto:** Discretização transforma contínuo em faixas; normalização só muda a escala (lote T7, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Defesa do agente pela advocacia pública é a critério dele, e não vale com dolo provado; garantia adicional na proposta abaixo de 85% é orçado − proposta (lote T9 da /absorver-caderno, 2 erros).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (2 análises enxutas, com quadro).
 
 > [!calendar]- 📅 31/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
