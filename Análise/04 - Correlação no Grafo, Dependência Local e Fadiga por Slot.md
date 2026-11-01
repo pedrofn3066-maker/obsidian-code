@@ -95,40 +95,52 @@ Os 8 pares interdisciplinares abaixo comprovam a violação da independência lo
 | **7** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (**14 erros**) | $\leftrightarrow$ | `[[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]` (**3 erros**) | Reserva de Lei Complementar (art. 146, III, b) para prescrição e decadência tributárias |
 | **8** | `[[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]` (**12 erros**) | $\leftrightarrow$ | `[[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular ou Simples (art. 41)]]` (**2 erros**) | Transferência de créditos de IBS/CBS e ICMS por optante pelo Simples Nacional |
 
-### 5.2. Top 8 "Pontos Cegos por Vizinhança" (Difusão 1-Hop, $\gamma = 0{,}25$)
+### 5.2. Top 8 "Pontos Cegos por Vizinhança" (Difusão 1-Hop, $\gamma = 0{,}25$ — revisado em 31/10/2026)
 
-Headings que estão com **risco próprio zero ou baixo** (pouco ou nenhum teste direto recente), mas que recebem alta contaminação por estarem conectados a tópicos onde você está errando:
+> [!warning] Revisão de 31/10/2026: erro contado duas vezes
+> Todo erro da `/aula` também vira entrada no caderno `ERRO` (é o registro da skill), e o script somava os dois (1,5 + 1,2 por erro). Agora a entrada do caderno que veio da `/aula` é ignorada no risco. O ranking mudou e os riscos caíram para cerca de metade. O $\gamma = 0{,}25$ e os pesos (1,5 caderno, 1,2 aula, +3 ilusão) são escolhas de desenho, não estimativas: o ranking ordena, não mede probabilidade.
 
 | # | Heading Vizinho (Ponto Cego a Testar) | Risco Próprio | Risco Herdado | Fonte da Contaminação (Ponte Direta) |
 | :-: | :--- | :---: | :---: | :--- |
-| **1** | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | 0,0 | **+4,05** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` (12 erros em ITCD) |
-| **2** | `[[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura Geral]]` | 0,0 | **+3,22** | `[[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]` (15 erros) |
-| **3** | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | 1,5 | **+3,12** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` (18 erros + 1 ilusão) |
-| **4** | `[[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]` | 0,0 | **+2,22** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (14 erros) |
-| **5** | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu máximo de Auditoria)]]` | 0,0 | **+1,96** | `[[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções]]` (8 erros) |
-| **6** | `[[P1 - Direito Financeiro#Classificação por Fonte / Destinação de Recursos]]` | 0,0 | **+1,85** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (27 erros) |
-| **7** | `[[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]]` | 0,0 | **+1,78** | `[[P1 - Contabilidade Geral#Escrituração, partidas dobradas, fatos contábeis]]` (6 erros) |
-| **8** | `[[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]]` | 1,5 | **+1,72** | `[[P2 - Contabilidade Avançada e de Custos#Livros contábeis]]` (8 erros + 1 ilusão) |
+| **1** | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | 1,5 | **+1,86** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` (10 erros na /aula, 1 ilusão) |
+| **2** | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | 0,0 | **+1,80** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` (6 erros na /aula) |
+| **3** | `[[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]` | 0,0 | **+1,54** | `[[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]` (1 do caderno + 7 na /aula) |
+| **4** | `[[P1 - Direito Financeiro#Classificação por Fonte / Destinação de Recursos]]` | 0,0 | **+1,42** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (9 do caderno + 10 na /aula) |
+| **5** | `[[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]` | 0,0 | **+1,35** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` (7 na /aula) |
+| **6** | `[[P1 - Direito Financeiro#- Suprimento de fundos]]` | 1,5 | **+1,30** | `[[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]` (6 do caderno) |
+| **7** | `[[P1 - Direito Financeiro#Classificação da Receita por Esfera Orçamentária]]` | 0,0 | **+1,30** | `[[P1 - Direito Financeiro#- Despesa: Conceitos, classificações e estágio]]` (6 do caderno) |
+| **8** | `[[P2 - Finanças Públicas#Lei de Responsabilidade Fiscal: limites e mecanismos]]` | 0,0 | **+1,20** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` (9 do caderno + 10 na /aula) |
 
 ### 5.3. Análise de Fadiga Semanal e Natureza da Falha no `Diario` (`191` Cadernos TEC, `3.761` Questões)
 
 #### A. Decomposição por `erro_tipo`
 - **`desconhecimento` (`37` cadernos, `708` q):** taxa de acerto cai para **65,1%** (`247` erros) — é o único tipo de falha que derruba o caderno para a faixa de releitura (< 65%).
 - **`desatencao` (`14` cadernos, `258` q):** taxa de acerto em **71,7%** (`73` erros) — mantém o patamar bruto, mas drena os 3 a 5 pontos que separam a aprovação do corte.
-- **`excecao` (`13` cadernos, `276` q):** taxa de acerto alta (**80,4%**, `54` erros) — confirma o achado da Nota 03: você já domina a matéria em nível de 80%+, e os poucos erros vêm de ressalvas específicas plantadas pela FCC.
+- **`excecao` (`13` cadernos, `276` q):** taxa de acerto alta (**80,4%**, `54` erros). Combina com a Nota 03 (os erros de exceção vêm de quem domina a regra geral), mas não a confirma: aqui é caderno do TEC classificado à mão, lá é marca de confiança na `/aula`.
 - **`(vazio)` (`127` cadernos, `2.519` q):** acerto de **75,2%** (`624` erros sem classificação).
 
-#### B. Curva Semanal de Fadiga Cognitiva (Segunda a Domingo)
+#### B. Acerto por Dia da Semana e por Tamanho de Bateria (revisado em 31/10/2026)
 
-| Dia da Semana | Cadernos TEC | Acertos / Questões | Taxa de Acerto | Diagnóstico Fisiológico / Rotina |
-| :--- | :---: | :---: | :---: | :--- |
-| **Segunda-feira** | 30 | 511 / 674 | **75,8%** | ✅ Alta energia pós-domingo |
-| **Terça-feira** | 22 | 330 / 426 | **77,5%** | 🏆 **Pico Semanal de Performance** |
-| **Quarta-feira** | 26 | 359 / 492 | **73,0%** | ⚪ Estável (média de prova) |
-| **Quinta-feira** | 40 | 538 / 721 | **74,6%** | ⚪ Maior volume semanal de questões (`721q`) |
-| **Sexta-feira** | 29 | 409 / 575 | **71,1%** | ⚠️ Início da fadiga acumulada da semana (-6,4 p.p. vs. terça) |
-| **Sábado** | 17 | 215 / 326 | **66,0%** | 🚨 **Vale de Fadiga Semanal (-11,5 p.p. vs. terça)** |
-| **Domingo** | 27 | 401 / 547 | **73,3%** | ✅ Recuperação em simulado/fechamento |
+> [!warning] Revisão de 31/10/2026: matéria confundia a "fadiga"
+> A versão anterior comparava o acerto bruto de cada dia e concluía um "vale de fadiga" no sábado (−11,5 p.p. contra terça). Mas cada dia tem uma mistura diferente de matérias. O ajuste abaixo desconta o acerto médio do bloco de cada caderno, com erro-padrão por caderno.
 
-> [!tip] Ajuste Estratégico na Grade Semanal
-> O seu aproveitamento no TEC cai de **77,5% na terça-feira** para **66,0% no sábado** (-11,5 pontos percentuais), puxado pelo acúmulo de carga cognitiva de quinta (`721` questões) e sexta (`575` questões). No sábado, priorize revisões guiadas (`/revisao`, leitura de quadros de confronto e baterias curtas de $\le 15$ questões, onde seu acerto médio é **73,6%** vs. **71,9%** nas baterias médias), evitando abrir tópicos inéditos densos de Contabilidade Avançada ou Economia quando a reserva pré-frontal da semana está baixa.
+| Dia da Semana | Cadernos TEC | Acerto bruto | **Ajustado pela matéria** | $p$ |
+| :--- | :---: | :---: | :---: | :---: |
+| Segunda | 30 | 75,8% | +1,3 p.p. | 0,55 |
+| Terça | 22 | 77,5% | +4,0 p.p. | 0,07 |
+| Quarta | 26 | 73,0% | 0,0 p.p. | 1,00 |
+| Quinta | 40 | 74,6% | +1,3 p.p. | 0,63 |
+| Sexta | 29 | 71,1% | −1,1 p.p. | 0,64 |
+| Sábado | 17 | 66,0% | **−7,9 p.p.** | 0,08 (poucos cadernos) |
+| Domingo | 27 | 73,3% | −0,5 p.p. | 0,82 |
+
+| Tamanho da bateria | Cadernos | Acerto bruto | Ajustado pela matéria | $p$ |
+| :--- | :---: | :---: | :---: | :---: |
+| Curta (1 a 15) | 58 | 73,6% | +0,1 p.p. | 0,97 |
+| Média (16 a 25) | 92 | 71,9% | −1,0 p.p. | 0,49 |
+| Longa (26+) | 41 | 75,6% | +1,3 p.p. | 0,44 |
+
+> [!tip] Ajuste na Grade Semanal (revisado)
+> - **Nenhum dia difere do esperado com significância.** O sábado é o pior (−7,9 p.p. ajustado), mas com 17 cadernos e $p = 0{,}08$: indício a observar, não motivo para mudar a grade.
+> - **Bateria longa não derruba o acerto** (ajustado +1,3 p.p.): a recomendação anterior de baterias de até 15 questões no sábado não tem apoio nos dados.
+> - **127 dos 191 cadernos estão sem `erro_tipo`**: a decomposição do item A vale só para um terço dos cadernos. Preencher `erro_tipo` no `/importar-tec` é o que mais melhora esta análise.

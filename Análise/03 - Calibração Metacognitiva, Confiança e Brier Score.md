@@ -77,34 +77,37 @@ Para conectar a **Frente 03 (Confiança)** com a **Frente 01 (Engenharia de Dist
 
 Dados extraídos de **576 itens treinados** em `Questoes/Aula/*.md` (foco SEFAZ-RS, excluindo `LTM ISS SANTOS`), sendo **92 itens com marcação explícita de confiança (`!` ou `?`)**.
 
-### 5.1. Curva de Calibração e Decomposição de Murphy
+### 5.1. Curva de Calibração e Decomposição de Murphy (atualizada em 31/10/2026, 612 itens, 120 marcados)
 
-| Faixa de Confiança | Acertos / Total | Taxa Real ($\bar{y}_k$) | Taxa de Erro | Confiança de Referência ($p_k$) | Diagnóstico |
+> [!warning] Revisão estatística de 31/10/2026
+> - **O Brier depende de uma suposição.** Você marca `!` ou `?`, não uma probabilidade. O script atribui 90% ao `!` e 35% ao `?`; o BS, o REL e o ECE mudam se essas probabilidades mudarem. Só a **RES** (quanto o `!` separa do `?`) é medida pura dos seus dados.
+> - **Amostras pequenas ganharam intervalo de confiança** (Wilson 95%). Taxa com $n < 20$ é indício, não regra.
+> - A primeira versão foi escrita às 07:23 com 576 itens; os números abaixo já incluem a `/revisao` de 31/10.
+
+| Faixa de Confiança | Acertos / Total | Taxa Real | Taxa de Erro | Probabilidade suposta pelo script | Diagnóstico |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Certeza (`!`)** | 46 / 49 | **93,9%** | **6,1%** (TIS) | ~90,0% | ✅ Excelente calibração (abaixo do teto de 8% de ilusão) |
-| **Sem marca (Padrão)** | 335 / 484 | **69,2%** | 30,8% | ~75,0% | ⚪ Consistente com o patamar de prova (72,5%) |
-| **Chute / Dúvida (`?`)** | 22 / 43 | **51,2%** | 48,8% | ~35,0% | ✅ **+31,2 p.p. acima do acaso (20%)** e **+1,2 p.p. acima do piso de Par Gêmeo (50%)** |
+| **Certeza (`!`)** | 57 / 60 | **95,0%** | **5,0%** (TIS; IC95 2–14%) | 90% | ✅ Certeza confiável |
+| **Sem marca (Padrão)** | 341 / 492 | **69,3%** | 30,7% | 75% | ⚪ Levemente abaixo do suposto |
+| **Chute / Dúvida (`?`)** | 32 / 60 | **53,3%** | 46,7% | 35% | ✅ Bem acima do acaso de 20% (seu `?` costuma ser dúvida entre duas) |
 
-- **Brier Score ($\text{BS}$ nos itens marcados):** `0,1604`
-  - **$\text{REL}$ (Descalibração):** `0,0130` (muito baixo — você não sofre de excesso de confiança generalizado).
-  - **$\text{RES}$ (Resolução Metacognitiva):** `0,0454` (discriminação metacognitiva $\Delta_{\text{meta}} = 93{,}9\% - 51{,}2\% = +42{,}7\text{ p.p.}$).
-  - **$\text{UNC}$ (Incerteza Base):** `0,1928`.
+- **Resolução ($\text{RES}$, não depende da suposição):** `0,0434` — o `!` acerta **+41,7 p.p.** a mais que o `?`. É o dado mais sólido desta nota: sua marca de confiança informa.
+- **Brier ($\text{BS}$) `0,1662`, $\text{REL}$ `0,0181`, ECE 11,7%:** valem só para as probabilidades supostas acima.
 
-### 5.2. Descoberta Crítica: Onde Nascem 100% das Suas "Ilusões de Saber"
+### 5.2. Onde Nascem as Ilusões de Saber (3 casos)
 
 Cruzando a marca de certeza (`!`) com o **ângulo de cobrança** da questão na `/aula`:
 
 | Ângulo de Cobrança | Acerto Geral | Acerto com Certeza (`!`) | Ilusões de Saber (`!` + ❌) | Acerto na Dúvida (`?`) |
 | :--- | :---: | :---: | :---: | :---: |
-| **`definição`** | 93 / 124 (75,0%) | **18 / 18 (100%)** | **0 / 18 (0,0%)** | 12 / 20 (60,0%) |
-| **`caso prático`** | 91 / 115 (79,1%) | **14 / 14 (100%)** | **0 / 14 (0,0%)** | 6 / 12 (50,0%) |
-| **`comparação`** | 51 / 77 (66,2%) | **10 / 10 (100%)** | **0 / 10 (0,0%)** | 3 / 8 (37,5%) |
-| **`exceção`** | 40 / 56 (71,4%) | **4 / 7 (57,1%)** | 🚨 **3 / 7 (42,9%)** | 1 / 3 (33,3%) |
+| **`definição`** | 107 / 142 (75,4%) | 22 / 22 (100%) | 0 / 22 (IC95 0–15%) | 18 / 29 (62,1%) |
+| **`caso prático`** | 95 / 123 (77,2%) | 16 / 16 (100%) | 0 / 16 (IC95 0–19%, $n<20$) | 7 / 16 (43,8%) |
+| **`comparação`** | 57 / 84 (67,9%) | 13 / 13 (100%) | 0 / 13 (IC95 0–23%, $n<20$) | 5 / 11 (45,5%) |
+| **`exceção`** | 43 / 59 (72,9%) | 6 / 9 (67%) | 🚨 **3 / 9 (33%; IC95 12–65%, $n<20$)** | 2 / 4 (50,0%) |
 | **`sequência`** | 6 / 10 (60,0%) | — | — | — |
 
-> [!danger] Achado Central: A Cegueira de Certeza mora exclusivamente no ângulo `exceção`
-> Nos ângulos de `definição`, `caso prático` e `comparação`, a sua marca de certeza (`!`) teve **100% de aproveitamento (42 acertos em 42 itens)**.
-> Porém, quando a questão cobra uma **`exceção`**, a sua certeza (`!`) falha em **42,9% das vezes (3 erros em 7 certezas)**! Isso acontece porque o cérebro reconhece a regra geral com fluência imediata, dispara o sinal de certeza (`!`) e ignora a ressalva específica (ex.: *Livros contábeis — Razão facultativo na legislação comercial mas obrigatório no IRPJ*; *LC 123 — crédito pelo destino vs. âmbito interestadual*; *Lei 6.537/73 — desistência da impugnação*).
+> [!danger] Achado (revisado): as ilusões se concentram em `exceção`, mas são só 3
+> As 3 ilusões de saber caíram em `exceção`, contra 0 em 51 certezas dos outros ângulos. O teste exato de Fisher dá $p = 0{,}0025$: dificilmente é acaso. Mas são **3 eventos**, e a taxa de 33% tem intervalo de 12% a 65%. A versão anterior falava em "42,9%" e "mora exclusivamente": com os 2 acertos de exceção com `!` de 31/10, já caiu para 33%.
+> **Uso prático:** em item de exceção ou ressalva, confira o quadro de confronto antes de marcar `!`. É hipótese forte a confirmar, não lei: reavalie quando houver 10+ ilusões registradas.
 
 ### 5.3. Calibração por Matéria (Itens Marcados)
 

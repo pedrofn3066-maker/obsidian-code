@@ -23,19 +23,22 @@ Centro de pesquisa e modelagem estatística do **nexus** para otimizar a pontua�
 | # | Nota da Frente | Núcleo Teórico | Fontes de Dados no Cofre | Script em `PY/` |
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | [[01 - Psicometria, TRI e Engenharia de Distratores (FCC)]] | Teoria Clássica dos Testes (TCT), Teoria de Resposta ao Item (TRI — 3PL) e heurísticas de eliminação em múltipla escolha (`A–E`) | `Questoes/Provas/FCC *.md` (SP, CE, GO, MT), `Erradas/ERRO *.md` e `Questoes/Aula/` | `PY/analise-distratores.py` |
-| **02** | [[02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)]] | Inferência Bayesiana (Beta-Binomial e Dirichlet-Multinomial), decaimento temporal e alavancagem no Escore Padronizado ($NP$) | `[peso::]`, `[dom::]` e `[prova:: N]` em `MATERIAS/`, `Questoes/Diario/`, [[Ganho potencial]] e [[Leitura de provas anteriores]] | `PY/analise-ev.py` |
+| **02** | [[02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)]] | Inferência Bayesiana (Beta-Binomial e Dirichlet-Multinomial) e ranking por pontos em jogo; validação em `PY/analise-backtest.py` | `[peso::]`, `[dom::]` e `[prova:: N]` em `MATERIAS/`, `Questoes/Diario/`, [[Ganho potencial]] e [[Leitura de provas anteriores]] | `PY/analise-ev.py` |
 | **03** | [[03 - Calibração Metacognitiva, Confiança e Brier Score]] | Metacognição, *Brier Score*, decomposição de Murphy (Resolução vs. Confiabilidade) e utilidade esperada do chute parcial | `Questoes/Aula/*.md` (marcas `!` e `?`) e `PY/aula-fila.py --calibracao` | `PY/analise-calibracao.py` |
 | **04** | [[04 - Correlação no Grafo, Dependência Local e Fadiga por Slot]] | Coeficiente $\phi$ (Matthews), correlação tetracórica, difusão de risco em grafos e regressão de desempenho por janela circadiana | Pontes `[[Nota#Heading]]` (`PY/checar-pontes.py`), `erro_tipo` em [[Diagnóstico de erro]] e [[Slots (Grade Semanal)]] | `PY/analise-correlacao.py` |
 | **05** | [[05 - Roadmap de Implementação em Python (PY) e Painéis]] | Arquitetura de execução, parâmetros dos modelos e comandos de terminal | Todos os scripts `PY/analise-*.py` | `PY/analise-painel.py` |
 
-## 2. Síntese Executiva das Descobertas Empíricas no Cofre
+## 2. Síntese Executiva das Descobertas Empíricas no Cofre (revisada em 31/10/2026)
 
-| Frente | Principal Achado nos Dados do Cofre | Ação Tática Derivada |
-| :--- | :--- | :--- |
-| **[[01 - Psicometria, TRI e Engenharia de Distratores (FCC)\|01. Distratores FCC]]** | • **Anti-repetição sequencial:** a FCC só repete a mesma letra seguida em **10,3%** dos casos (acaso = 20%)<br>• **Par Gêmeo ($\text{Jaccard} \ge 45\%$):** contém o gabarito em **58,8%** das vezes (acaso = 40%)<br>• **Gatilhos:** `sempre/obrigatoriamente` (7,1%), `somente` (10,5%), `vedado` (10,9%), `apenas` (13,8%), `ainda que` (14,0%) e `desde que` (14,5%) são armadilhas; `observado / nos termos / na forma` acerta **37,5%**<br>• **Sua Matriz (`724` erros):** parada precoce na **`(A)` (25,6% dos erros)**, com pico em **`Marquei A → Gab B` (74×)** e ponto cego em **`Gab C` (29,1% dos erros)** | Nunca marcar `(A)` sem antes contrastar com `(B)` e `(C)`; em dúvida entre duas alternativas, priorizar o Par Gêmeo e desconfiar da letra repetida da questão vizinha. |
-| **[[02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)\|02. EV Bayesiano]]** | • O painel `Ganho potencial` de 30 dias subestimava **Contabilidade Avançada (+4,65 pts, EV real = 10,99)** e **LTE (+3,76 pts, EV real = 7,76)** por ignorar as 580 questões de provas reais da FCC<br>• **Economia** salta da 8ª para a **5ª posição** (`EV = 2,57`), enquanto **Administração** e **Auditoria** caem para o fim da fila<br>• **Top 3 Subtópicos em $\text{EV}/\text{hora}$:** *ITCD RS* (`12,51 pts/h`), *PTA RS — Lei 6.537/73* (`11,07 pts/h`) e *Administração do IBS/CBS* (`4,50 pts/h`) | Usar o `PY/analise-ev.py` no fechamento de domingo para calibrar a cota extra e o rodízio sem cair na distorção de amostras pequenas de 30 dias. |
-| **[[03 - Calibração Metacognitiva, Confiança e Brier Score\|03. Calibração]]** | • **Brier Score = `0,1604`** ($\text{REL} = 0{,}0130$, $\text{RES} = 0{,}0454$)<br>• Certeza (`!`): **93,9%** (`46/49`) · Chute (`?`): **51,2%** (`22/43`, +31,2 p.p. acima do acaso)<br>• **100% das Ilusões de Saber (`!` + ❌)** ocorreram no ângulo **`exceção` (42,9% de erro quando tem certeza)**; em `definição`, `caso prático` e `comparação`, sua certeza acertou **42/42 (100%)** | Sempre que uma questão cobrar `exceção` ou ressalva legal, bloquear o impulso de marcar `!` por fluência da regra geral e checar o quadro de confronto. |
-| **[[04 - Correlação no Grafo, Dependência Local e Fadiga por Slot\|04. Grafo e Fadiga]]** | • **8 pares interdisciplinares** com erro confirmado nos dois lados da ponte (ex.: *LRF em Dir. Financeiro* $\leftrightarrow$ *CASP* e *CF Orçamentos*; *Decadência/Prescrição em Tributário* $\leftrightarrow$ *Civil*)<br>• **Top Pontos Cegos por Vizinhança:** *Impostos em Espécie no DT* (`+4,05` via ITCD-RS), *Guia Prático EFD* (`+3,22` via SPED) e *Dívida Ativa CTN* (`+3,12` via Lei 6.537/73)<br>• **Fadiga semanal:** acerto no TEC cai de **77,5% na terça** para **66,0% no sábado (-11,5 p.p.)** | Puxar os headings vizinhos contaminados para a fila da `/aula` e usar o sábado para revisão guiada e baterias curtas ($\le 15$ questões), poupando leitura inédita pesada. |
+> [!warning] Revisão estatística de 31/10/2026
+> A primeira versão (07:23) tinha erros de método que inflavam os achados: rótulos sem teste e com $n$ de 3 a 4, base de acaso errada na matriz pessoal, "EV/hora" acima do teto do tópico, prior da LTE vindo da lei de outros estados, erro da `/aula` contado duas vezes no grafo e "fadiga" sem controlar a matéria. Scripts e notas foram corrigidos; o que sobrou está abaixo. Toda estimativa nova de acerto passa pelo `PY/analise-backtest.py` antes de entrar no plano.
+
+| Frente | O que se sustenta (com teste) | O que caiu | Ação |
+| :--- | :--- | :--- | :--- |
+| **[[01 - Psicometria, TRI e Engenharia de Distratores (FCC)\|01. Distratores FCC]]** | • A FCC repete a letra da questão anterior em **10,3%** dos casos (acaso 20,1%; $p < 0{,}001$)<br>• O gabarito está no **Par Gêmeo** em **58,8%** (acaso 40%; $p < 0{,}001$)<br>• Alternativa com palavra absoluta (qualquer do grupo) é gabarito em **12,6%** (acaso 20%; $p = 0{,}002$); `nos termos / observado` em **37,5%** ($p = 0{,}009$)<br>• Nos seus erros, você marca `A` a mais (25,7% contra 21,3% esperado) e evita `E` | • Nenhuma palavra isolada (`somente`, `vedado`, `ainda que`, `desde que`) tem amostra para ser "armadilha"<br>• "Ponto cego na C" não se sustenta (falta denominador)<br>• Parada precoce existe, mas é de ~5 p.p. | Em dúvida entre duas: prefira o Par Gêmeo e desconfie da letra da questão vizinha; leia até a `E` antes de marcar `A`. |
+| **[[02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)\|02. Bayesiano]]** | • Com o prior corrigido, o bayesiano **empata** com a média de 30 dias do plano no backtest (5,1 p.p. de erro nos dois)<br>• Ranking por **pontos em jogo**: PTA RS (2,6), ITCD RS (2,2), Penal/funcionário público (1,5) | • "EV/hora" (14 pts/h no PTA RS, acima dos 2,8 pts que o tópico tem em jogo)<br>• "O painel subestimava Cont. Avançada e LTE" (era o prior da lei de outros estados) | Usar como segunda opinião de ordem, não para trocar o Ganho potencial. |
+| **[[03 - Calibração Metacognitiva, Confiança e Brier Score\|03. Calibração]]** | • `!` acerta **95%** (57/60) e `?` acerta **53%**: a marca separa bem (+41,7 p.p.)<br>• As 3 ilusões de saber estão em `exceção` (3/9 contra 0/51 nos outros ângulos; Fisher $p = 0{,}0025$) | • "100%/exclusivamente" e "42,9%" (são só 3 casos; hoje 33%, IC95 12–65%)<br>• Brier e REL dependem das probabilidades supostas pelo script | Em item de exceção, confira o quadro de confronto antes de marcar `!`. Reavaliar com 10+ ilusões. |
+| **[[04 - Correlação no Grafo, Dependência Local e Fadiga por Slot\|04. Grafo e Fadiga]]** | • Pontos cegos (sem dupla contagem): *Dívida Ativa CTN* via Lei 6.537/73, *Impostos em espécie* via ITCD-RS, *Guia Prático da EFD* via SPED<br>• Sábado é o pior dia ajustado (−7,9 p.p.), mas $p = 0{,}08$ com 17 cadernos | • "Vale de fadiga de −11,5 p.p." (era a mistura de matérias)<br>• "Baterias curtas no sábado" (bateria longa não piora o acerto) | Puxar os vizinhos contaminados para a `/aula`; não mudar a grade por fadiga. Preencher `erro_tipo` (127 de 191 cadernos sem). |
 
 ## 3. Notas desta Pasta (Índice Dataview)
 
@@ -52,33 +55,33 @@ SORT file.name ASC
 
 ## 4. Painel Vivo (Atualizado Automaticamente)
 
-*Gerado por `PY/analise-painel.py` em **31/10/2026 07:23**.*
+*Gerado por `PY/analise-painel.py` em **31/10/2026 08:50**.*
 
 ### Termômetro Instantâneo do Cofre
 
-- **Acervo FCC Analisado:** `697` questões de prova · `724` erros A–E mapeados (parada precoce: **53.6%**, letra-ímã de erro: **`A`** com `185` marcações).
-- **Calibração na `/aula` (`576` itens):** *Brier Score* = **`0.1604`** ($\text{REL} = 0.0130$, $\text{RES} = 0.0454$) · Ilusão de saber (`!` + ❌): **`6.1%`** (`3/49`) · Acerto no chute (`?`): **`51.2%`** (`22/43`).
-- **Top 3 Blocos por Ganho Esperado Bayesiano (580q Provas + `Diario`):** **1. Cont. Avançada e de Custos** (`10.99 pts`, $\hat{\theta}=57.5\%$) · **2. Legislação Tributária** (`7.76 pts`, $\hat{\theta}=65.6\%$) · **3. Direito Tributário** (`3.56 pts`, $\hat{\theta}=76.1\%$).
+- **Acervo FCC Analisado:** `697` questões de prova · `742` erros A–E mapeados (parada precoce: **53.9%**, letra-ímã de erro: **`A`** com `191` marcações).
+- **Calibração na `/aula` (`612` itens):** *Brier Score* = **`0.1662`** ($\text{REL} = 0.0181$, $\text{RES} = 0.0434$) · Ilusão de saber (`!` + ❌): **`5.0%`** (`3/60`) · Acerto no chute (`?`): **`53.3%`** (`32/60`).
+- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Cont. Avançada e de Custos** (`10.46 pts`, $\hat{\theta}=58.9\%$) · **2. Legislação Tributária** (`4.35 pts`, $\hat{\theta}=74.1\%$) · **3. Direito Tributário** (`3.55 pts`, $\hat{\theta}=76.1\%$).
 
-### Top 8 Subtópicos de Maior Retorno Marginal ($\text{EV}/\text{hora}$)
+### Top 8 Subtópicos por Pontos em Jogo (teto do que o tópico ainda pode render, não ganho por hora)
 
-| # | Matéria | Subtópico | Ação | $\hat{\pi}$ (Queda) | $\hat{\theta}$ (Domínio) | **EV/hora** |
-| :-: | :--- | :--- | :---: | :---: | :---: | :---: |
-| 1 | `Legislação Tributária Estadual (RS)` | ITCD (Lei 8.821/89 e Decreto 33.156/89) | `revisar` | 27.2% | 62% | **12.51 pts/h** |
-| 2 | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo e TARF (Lei 6.537/73) | `revisar` | 17.5% | 53% | **11.07 pts/h** |
-| 3 | `Reforma Tributária` | Administração do IBS/CBS. Comitê Gestor | `revisar` | 9.8% | 62% | **4.50 pts/h** |
-| 4 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.8% | 48% | **4.35 pts/h** |
-| 5 | `Legislação Tributária Estadual (RS)` | ICMS (Lei 8.820/89 e RICMS, Decreto 37.699/97) | `questoes` | 27.2% | 69% | **4.07 pts/h** |
-| 6 | `Legislação Tributária Estadual (RS)` | IPVA (Lei 8.115/85 e Decreto 32.144/85) | `questoes` | 14.0% | 56% | **3.94 pts/h** |
-| 7 | `Direito Tributário` | Jurisprudência em Matéria Tributária | `revisar` | 11.4% | 69% | **3.76 pts/h** |
-| 8 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 35% | **3.70 pts/h** |
+| # | Matéria | Subtópico | Ação | $\hat{\pi}$ (Queda) | $\hat{\theta}$ (Domínio) | min | **Em jogo** |
+| :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 1 | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo e TARF (Lei 6.537/73) | `revisar` | 17.5% | 48% | 12 | **2.58 pts** |
+| 2 | `Legislação Tributária Estadual (RS)` | ITCD (Lei 8.821/89 e Decreto 33.156/89) | `revisar` | 27.2% | 65% | 12 | **2.16 pts** |
+| 3 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 35% | 25 | **1.54 pts** |
+| 4 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.8% | 48% | 20 | **1.45 pts** |
+| 5 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` | 18.6% | 25% | 25 | **1.33 pts** |
+| 6 | `Legislação Tributária Estadual (RS)` | IPVA (Lei 8.115/85 e Decreto 32.144/85) | `questoes` | 14.0% | 63% | 25 | **1.23 pts** |
+| 7 | `Reforma Tributária` | Administração do IBS/CBS. Comitê Gestor | `revisar` | 9.8% | 62% | 12 | **0.90 pts** |
+| 8 | `Reforma Tributária` | Comitê Gestor — LC nº 227/2026 | `questoes` | 9.8% | 65% | 25 | **0.80 pts** |
 
 ### Top 5 Pontos Cegos por Vizinhança no Grafo (`[[Nota#Heading]]`)
 
 | # | Heading Vizinho (Pouco Testado) | Risco Herdado | Contaminado por (Ponte com Erro) |
 | :-: | :--- | :---: | :--- |
-| 1 | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | **+4.05** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` |
-| 2 | `[[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]` | **+3.22** | `[[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]` |
-| 3 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+3.12** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
-| 4 | `[[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]` | **+2.22** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` |
-| 5 | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]` | **+1.96** | `[[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]` |
+| 1 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+1.86** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
+| 2 | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | **+1.80** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` |
+| 3 | `[[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]` | **+1.54** | `[[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]` |
+| 4 | `[[P1 - Direito Financeiro#Classificação por Fonte / Destinação de Recursos]]` | **+1.42** | `[[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]` |
+| 5 | `[[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]` | **+1.35** | `[[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]` |

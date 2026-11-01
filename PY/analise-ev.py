@@ -1,13 +1,24 @@
 #!/usr/bin/env python3
 """
 analise-ev.py — Previsão Bayesiana de Temas (Dirichlet-Multinomial), Domínio Combinado (Beta-Binomial
-fundindo as 580 questões das 3 provas reais FCC com o Diario/Aula) e Ranking de Valor Esperado por Hora (EV/h).
+fundindo as provas FCC de outros estados resolvidas no cofre com o Diario/Aula) e Ranking por Pontos em Jogo.
 
 Uso:
     python3 PY/analise-ev.py                # relatório completo no terminal
-    python3 PY/analise-ev.py --top 25       # mostra os top N subtópicos por EV/hora
+    python3 PY/analise-ev.py --top 25       # mostra os top N subtópicos por pontos em jogo
 
 Só lê o cofre. Nunca escreve em MATERIAS/.
+
+Correções de 31/10/2026 (revisão estatística):
+  - "EV/hora" saiu. Ele multiplicava o ganho de UMA sessão (12-25 min) por 60/t, como se cada sessão
+    fechasse a lacuna inteira de novo, e chegava a mais pontos por hora do que o tópico tem em jogo (ex.: PTA RS
+    com 2,8 pontos em jogo aparecia com 14 pts/h). Agora o ranking é por PONTOS EM JOGO (pts do tópico ×
+    lacuna até a meta), que nunca passa do que o tópico vale; o tempo da ação aparece ao lado, sem dividir.
+  - Legislação Tributária saiu do prior das provas: as provas de SP, CE e MT cobram a lei estadual delas, que
+    não é a do RS. Finanças Públicas perdeu a "metade forte estimada" de SP (número estimado não é dado).
+  - Tudo aqui é ranking relativo, não previsão de nota: no PY/analise-backtest.py o theta bayesiano subestimou
+    o acerto no treino em quase todos os blocos; sem a LTE de outros estados, empata (5,1 p.p.) com a média de
+    30 dias que o plano já usa, então não há ganho em trocar.
 """
 import argparse
 import importlib.util
@@ -31,14 +42,15 @@ fs = _mod("fechamento_semana", "fechamento-semana.py")
 pr = _mod("provas_rec", "provas-recorrencia.py")
 norm = pr.norm
 
-# Dados reais das 3 provas FCC prestadas (580 questões), conforme Detalhes/Painel/Leitura de provas anteriores.md
+# Provas FCC de outros estados resolvidas no cofre (não prestadas), conforme Detalhes/Painel/Leitura de provas anteriores.md
 # Formato: bloco -> (acertos_provas_reais, total_provas_reais)
 PROVAS_REAIS_BLOCO = {
-    "Legislação Tributária":     (12 + 6 + 6 + 16, 20 + 15 + 15 + 25),   # CE 12/20, MT 6/15, SP 6/15 + 16/25 = 40/75 (53.3%)
+    # Legislação Tributária fora do prior: CE 12/20, MT 6/15, SP 22/40 cobram a lei de cada estado, não a do RS.
+    "Legislação Tributária":     (0,               0),
     "Cont. Avançada e de Custos":(11 + 10,         20 + 20),             # CE 11/20, SP 10/20 = 21/40 (52.5%)
     "Direito Tributário":        (14 + 11 + 10 + 15, 20 + 15 + 15 + 25), # CE 14/20, MT 11/15, SP 10/15 + 15/25 = 50/75 (66.7%)
     "Fluência de Dados":         (8 + 38 + 4,      10 + 45 + 10),        # CE 8/10, MT 38/45, SP 4/10 = 50/65 (76.9%)
-    "Finanças Públicas":         (9 + 4,           10 + 8),              # CE 9/10 + metade forte estimada SP = 13/18 (72.2%)
+    "Finanças Públicas":         (9,               10),                  # CE 9/10 (a parte de SP era estimativa, saiu)
     "Economia":                  (6 + 0 + 3,       10 + 5 + 7),          # CE 6/10, MT 0/5, SP 3/7 = 9/22 (40.9%)
     "Const./Adm./Civil/Penal":   (10 + 6 + 11,     12 + 8 + 25),         # CE 10/12, MT 6/8, SP 11/25 = 27/45 (60.0%)
     "Mat. Fin./Estat./RLM":      (10 + 8 + 10,     12 + 12 + 15),        # CE 10/12, MT 8/12, SP 10/15 = 28/39 (71.8%)
@@ -117,7 +129,7 @@ def contar_provas_fcc_por_heading():
 
 
 def ranking_subtopicos_ev(hoje, comp_por_bloco):
-    """Calcula o EV/hora de cada subtópico de MATERIAS/ e SEFAZ RS/ combinando Dirichlet-Multinomial + Beta-Binomial."""
+    """Calcula os pontos em jogo de cada subtópico de MATERIAS/ e SEFAZ RS/ combinando Dirichlet-Multinomial + Beta-Binomial."""
     cadernos = pd.ler_cadernos()
     rec_map = contar_provas_fcc_por_heading()
 
@@ -188,8 +200,7 @@ def ranking_subtopicos_ev(hoje, comp_por_bloco):
             # Se já está em dia, revisão rápida de manutenção tem retorno menor
             fator_acao = 1.0 if acao in ("ler", "questoes", "revisar") else 0.35
             lacuna = max(0.0, META - theta_u)
-            ev_abs = pts_topico * lacuna * fator_acao
-            ev_hora = ev_abs * (60.0 / t_min)
+            ev_abs = pts_topico * lacuna * fator_acao   # pontos em jogo: teto do que o tópico ainda pode render
 
             subtopicos.append({
                 "materia": fs.nome_curto(nome_mat),
@@ -204,16 +215,15 @@ def ranking_subtopicos_ev(hoje, comp_por_bloco):
                 "theta_u": theta_u,
                 "pts_topico": pts_topico,
                 "ev_abs": ev_abs,
-                "ev_hora": ev_hora,
                 "motivo": razoes[0] if razoes else "manutenção",
             })
 
-    subtopicos.sort(key=lambda x: -x["ev_hora"])
+    subtopicos.sort(key=lambda x: -x["ev_abs"])
     return subtopicos
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Previsão Bayesiana de Temas e Valor Esperado (EV/hora)")
+    ap = argparse.ArgumentParser(description="Previsão Bayesiana de Temas e Pontos em Jogo")
     ap.add_argument("--top", type=int, default=20)
     ap.add_argument("--data", help="AAAA-MM-DD")
     args = ap.parse_args()
@@ -223,7 +233,10 @@ def main():
     comp_por_bloco = {c["bloco"]: c for c in comp}
 
     print("=========================================================================================================")
-    print("1. GANHO POTENCIAL: SÓ DIARIO (30d) vs. MODELO BAYESIANO INTEGRADO (580q Provas Reais FCC + Diario 30d)")
+    tp = sum(t for _, t in PROVAS_REAIS_BLOCO.values())
+    print(f"1. GANHO POTENCIAL: SÓ DIARIO (30d) vs. MODELO BAYESIANO ({tp}q de provas FCC de outros estados + Diario 30d)")
+    print("   Ranking relativo, não previsão: no PY/analise-backtest.py o theta bayesiano empata com a média de 30 dias")
+    print("   do plano (não ganha). Legislação Tributária usa só o Diario (as provas são de outros estados).")
     print("=========================================================================================================")
     print(f"  {'#':2s} | {'Bloco':26s} | {'Pts':3s} | {'Provas FCC':13s} | {'Diario (30d)':13s} | {'Theta Bayes':11s} | {'EV Diario':9s} | {'EV Bayes':8s} | {'Delta'}")
     print("  " + "-" * 105)
@@ -236,13 +249,15 @@ def main():
 
     subs = ranking_subtopicos_ev(hoje, comp_por_bloco)
     print("\n=========================================================================================================")
-    print(f"2. TOP {args.top} SUBTÓPICOS POR VALOR ESPERADO MARGINAL POR HORA (EV/h — Dirichlet + Beta-Binomial)")
+    print(f"2. TOP {args.top} SUBTÓPICOS POR PONTOS EM JOGO (pts do tópico × lacuna até 85% — Dirichlet + Beta-Binomial)")
+    print("   Teto do que o tópico ainda pode render, não ganho por hora. Q.FCC = 0 quer dizer que a recorrência")
+    print("   FCC não achou o heading: a posição veio só do peso VINTEUM.")
     print("=========================================================================================================")
-    print(f"  {'#':2s} | {'Matéria':24s} | {'Subtópico (VINTEUM / Heading)':36s} | {'Ação':8s} | {'Q.FCC':5s} | {'Pi%':5s} | {'Dom%':5s} | {'EV/h'}")
-    print("  " + "-" * 105)
+    print(f"  {'#':2s} | {'Matéria':24s} | {'Subtópico (VINTEUM / Heading)':36s} | {'Ação':8s} | {'min':3s} | {'Q.FCC':5s} | {'Pi%':5s} | {'Dom%':5s} | {'Em jogo'}")
+    print("  " + "-" * 112)
     for i, s in enumerate(subs[:args.top], 1):
         top_curto = s["topico"][:36]
-        print(f"  {i:2d} | {s['materia'][:24]:24s} | {top_curto:36s} | {s['acao']:8s} | {s['q_fcc']:5d} | {s['pi_post_pct']:4.1f}% | {100*s['theta_u']:4.0f}% | {s['ev_hora']:5.2f} pts/h")
+        print(f"  {i:2d} | {s['materia'][:24]:24s} | {top_curto:36s} | {s['acao']:8s} | {s['tempo_min']:3.0f} | {s['q_fcc']:5d} | {s['pi_post_pct']:4.1f}% | {100*s['theta_u']:4.0f}% | {s['ev_abs']:5.2f} pts")
 
 
 if __name__ == "__main__":

@@ -8,6 +8,15 @@ Uso:
     python3 PY/analise-distratores.py --todas      # inclui provas não-FCC em Questoes/Provas/
 
 Só lê o cofre (Questoes/Provas/, Erradas/, Questoes/Aula/). Nunca escreve em MATERIAS/.
+
+Correções de 31/10/2026 (revisão estatística):
+  - todo "acima/abaixo do acaso" leva p-valor (binomial exato ou z) e só ganha rótulo com n >= 20 e p < 0,05;
+  - repetição de letra compara com o acaso da própria distribuição (soma de p²), não com 20% fixo;
+  - gatilhos lexicais separados pelo comando: em "assinale a INCORRETA" o gabarito é a afirmação falsa,
+    então misturar os dois comandos inverte o sinal das palavras;
+  - matriz pessoal: o acaso da parada precoce e da letra marcada vem da distribuição dos gabaritos errados,
+    e a taxa de erro por letra do gabarito só sai da /aula (único lugar com os acertos também), com o aviso
+    de que esses gabaritos foram escolhidos pelo Claude.
 """
 import argparse
 import math
@@ -96,6 +105,44 @@ def chi2_uniforme(contagem: Counter) -> tuple:
     # Aproximação de Wilson-Hilferty para p-valor de qui-quadrado com gl=4 (exata para gl=4: E = (1 + chi2/2)*exp(-chi2/2))
     p_val = (1.0 + chi2 / 2.0) * math.exp(-chi2 / 2.0)
     return chi2, min(1.0, max(0.0, p_val))
+
+
+N_MIN = 20       # abaixo disso nenhum gatilho ganha rótulo
+ALFA = 0.05
+CMD_INCORRETA = re.compile(r"incorret|\berrad[oa]s?\b|\bexceto\b|\bNÃO\b|\bnão\s+(?:está|é|se\s+aplica)\b.{0,40}corret", re.S)
+
+
+def binom_p(k, n, p):
+    """p-valor bilateral exato do teste binomial (soma das probabilidades <= a observada)."""
+    if n == 0:
+        return 1.0
+    pk = [math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(n + 1)]
+    obs = pk[k]
+    return min(1.0, sum(x for x in pk if x <= obs * (1 + 1e-9)))
+
+
+def z_p(obs, esperado, var):
+    """p-valor bilateral pela normal (para contagens com probabilidade variável por item)."""
+    if var <= 0:
+        return 1.0
+    z = (obs - esperado) / math.sqrt(var)
+    return math.erfc(abs(z) / math.sqrt(2))
+
+
+def fmt_p(p):
+    return "p < 0,001" if p < 0.001 else f"p = {p:.3f}".replace(".", ",")
+
+
+def rotulo(k, n, base, p, baixo="⚠️ ARMADILHA", alto="✅ BLINDAGEM"):
+    if n < N_MIN:
+        return "inconclusivo (n pequeno)"
+    if p >= ALFA:
+        return "neutro (não difere do acaso)"
+    return baixo if k / n < base else alto
+
+
+def eh_incorreta(q):
+    return bool(CMD_INCORRETA.search(q["enunciado"]))
 
 
 def carregar_provas(apenas_fcc=True):
@@ -262,8 +309,11 @@ def main():
                 if g_ant == g_atu:
                     rep += 1
     if tot_trans:
+        # acaso da repetição = soma dos p² da distribuição observada (≈ 20% se uniforme)
+        base_rep = sum((cont_global[k] / len(validas)) ** 2 for k in LETRAS)
         print(f"\n  -- Dependência Sequencial (Cadeia de Markov 1ª Ordem, n={tot_trans} pares Q_t -> Q_{{t+1}}) --")
-        print(f"  * Probabilidade de repetir a mesma letra seguida P(G_t = G_{{t-1}}): {rep}/{tot_trans} = {100*rep/tot_trans:.1f}% (acaso uniforme: 20,0%)")
+        print(f"  * Probabilidade de repetir a mesma letra seguida P(G_t = G_{{t-1}}): {rep}/{tot_trans} = "
+              f"{100*rep/tot_trans:.1f}% (acaso pela distribuição: {100*base_rep:.1f}%; {fmt_p(binom_p(rep, tot_trans, base_rep))})")
 
     print(f"\n======================================================================")
     print(f"2. ENGENHARIA DE DISTRATORES FCC (Textuais + Numéricas sem itens I/II, n={len(textuais)+len(numericas)})")
@@ -332,48 +382,58 @@ def main():
     n_nr = len(nao_romanas)
     if n_nr:
         print(f"  * Razão média de comprimento (Alternativa Correta / Média da Questão): {soma_ratio_gab/n_nr:.3f}x")
-        print(f"  * Alternativa MAIS LONGA é o gabarito:  {mais_longa_acerta:5.1f}/{n_nr} = {100*mais_longa_acerta/n_nr:5.1f}% (acaso: 20,0%)")
-        print(f"  * Alternativa MAIS CURTA é o gabarito:  {mais_curta_acerta:5.1f}/{n_nr} = {100*mais_curta_acerta/n_nr:5.1f}% (acaso: 20,0%)")
+        ml, mc = round(mais_longa_acerta), round(mais_curta_acerta)
+        print(f"  * Alternativa MAIS LONGA é o gabarito:  {mais_longa_acerta:5.1f}/{n_nr} = {100*mais_longa_acerta/n_nr:5.1f}% (acaso: 20,0%; {fmt_p(binom_p(ml, n_nr, 0.2))})")
+        print(f"  * Alternativa MAIS CURTA é o gabarito:  {mais_curta_acerta:5.1f}/{n_nr} = {100*mais_curta_acerta/n_nr:5.1f}% (acaso: 20,0%; {fmt_p(binom_p(mc, n_nr, 0.2))})")
     if n_centroide:
         print(f"  * Alternativa CENTROIDE (maior sobreposição vocabular com as outras 4) é o gabarito: "
-              f"{centroide_acerta:5.1f}/{n_centroide} = {100*centroide_acerta/n_centroide:5.1f}% (acaso: 20,0%)")
+              f"{centroide_acerta:5.1f}/{n_centroide} = {100*centroide_acerta/n_centroide:5.1f}% "
+              f"(acaso: 20,0%; {fmt_p(binom_p(round(centroide_acerta), n_centroide, 0.2))})")
     if par_gemeo_total:
         pct_pg = 100.0 * par_gemeo_contem_gab / par_gemeo_total
         pct_longa_pg = 100.0 * par_gemeo_mais_longa_vence / par_gemeo_contem_gab if par_gemeo_contem_gab else 0
         print(f"  * PAR GÊMEO (2 alternativas com Jaccard >= 45%, n={par_gemeo_total} questões):")
-        print(f"    -> O gabarito está dentro do Par Gêmeo em {par_gemeo_contem_gab}/{par_gemeo_total} = {pct_pg:.1f}% (acaso p/ 2 opções: 40,0%)")
-        print(f"    -> Dentro do Par Gêmeo, a opção mais longa/qualificada vence em {pct_longa_pg:.1f}% das vezes")
+        print(f"    -> O gabarito está dentro do Par Gêmeo em {par_gemeo_contem_gab}/{par_gemeo_total} = {pct_pg:.1f}% "
+              f"(acaso p/ 2 opções: 40,0%; {fmt_p(binom_p(par_gemeo_contem_gab, par_gemeo_total, 0.4))})")
+        print(f"    -> Dentro do Par Gêmeo, a opção mais longa/qualificada vence em {pct_longa_pg:.1f}% das vezes "
+              f"(acaso: 50%; {fmt_p(binom_p(round(par_gemeo_mais_longa_vence), par_gemeo_contem_gab, 0.5))})")
 
-    print("\n  -- Taxa de Acerto de Alternativas com Gatilhos Lexicais (Questões Textuais, Acaso = 20,0%) --")
-    print("  [A] Marcadores Restritivos / Absolutos:")
-    for nome, pat in RESTRITORES:
-        tot_ocor, tot_gab = 0, 0
-        rx = re.compile(pat, re.I)
-        for q in textuais:
+    # Gatilhos: separados pelo comando. Em "assinale a INCORRETA" o gabarito é a afirmação falsa.
+    cmd_cor = [q for q in textuais if not eh_incorreta(q)]
+    cmd_inc = [q for q in textuais if eh_incorreta(q)]
+    print(f"\n  -- Gatilhos Lexicais: taxa de a alternativa com a palavra ser o gabarito (acaso = 20%) --")
+    print(f"     Comando 'correta' n={len(cmd_cor)} questões · comando 'INCORRETA/EXCETO' n={len(cmd_inc)}. "
+          f"Rótulo só com n >= {N_MIN} e p < 0,05.")
+    for titulo, lista in (("[A] Marcadores Restritivos / Absolutos", RESTRITORES),
+                          ("[B] Marcadores de Ressalva / Modulação Legal", RESSALVAS)):
+        print(f"  {titulo}:")
+        for nome, pat in lista:
+            rx = re.compile(pat, re.I)
+            partes = []
+            for rot_cmd, qs_cmd in (("correta", cmd_cor), ("INCORRETA", cmd_inc)):
+                oc = gb = 0
+                for q in qs_cmd:
+                    for k, txt in q["alts"].items():
+                        if rx.search(txt):
+                            oc += 1
+                            gb += k == q["gab"]
+                if oc:
+                    pv = binom_p(gb, oc, 0.2)
+                    partes.append(f"{rot_cmd}: {gb}/{oc} ({100*gb/oc:.0f}%, {fmt_p(pv)}) {rotulo(gb, oc, 0.2, pv)}")
+            if partes:
+                print(f"    - {nome:38s}: " + " | ".join(partes))
+        # Agregado do grupo (cada alternativa conta uma vez): palavra isolada tem n pequeno demais
+        rxs = [re.compile(p, re.I) for _, p in lista]
+        oc = gb = 0
+        for q in cmd_cor:
             for k, txt in q["alts"].items():
-                if rx.search(txt):
-                    tot_ocor += 1
-                    if k == q["gab"]:
-                        tot_gab += 1
-        if tot_ocor >= 3:
-            pct = 100.0 * tot_gab / tot_ocor
-            sinal = "⚠️ ARMADILHA (<20%)" if pct < 17.0 else ("✅ FORTE (>25%)" if pct > 25.0 else "neutro")
-            print(f"    - {nome:38s}: {tot_gab:3d}/{tot_ocor:3d} corretas ({pct:5.1f}%) -> {sinal}")
-
-    print("  [B] Marcadores de Ressalva / Modulação Legal:")
-    for nome, pat in RESSALVAS:
-        tot_ocor, tot_gab = 0, 0
-        rx = re.compile(pat, re.I)
-        for q in textuais:
-            for k, txt in q["alts"].items():
-                if rx.search(txt):
-                    tot_ocor += 1
-                    if k == q["gab"]:
-                        tot_gab += 1
-        if tot_ocor >= 3:
-            pct = 100.0 * tot_gab / tot_ocor
-            sinal = "⚠️ ARMADILHA (<20%)" if pct < 17.0 else ("✅ BLINDAGEM (>25%)" if pct > 25.0 else "neutro")
-            print(f"    - {nome:38s}: {tot_gab:3d}/{tot_ocor:3d} corretas ({pct:5.1f}%) -> {sinal}")
+                if any(r.search(txt) for r in rxs):
+                    oc += 1
+                    gb += k == q["gab"]
+        if oc:
+            pv = binom_p(gb, oc, 0.2)
+            print(f"    = QUALQUER palavra do grupo (comando 'correta'): {gb}/{oc} ({100*gb/oc:.1f}%, {fmt_p(pv)}) "
+                  f"{rotulo(gb, oc, 0.2, pv)}")
 
     # 3. Matriz de Confusão Pessoal
     pares_erradas, pares_aula = carregar_erros_pessoais()
@@ -409,9 +469,36 @@ def main():
     print(f"  Total Gabarito| {cel_col} | {len(todos_erros):4d}")
 
     if todos_erros:
-        pct_prec = 100.0 * precoce / len(todos_erros)
+        n = len(todos_erros)
+        # Acaso: dado o gabarito g, o erro cai numa das 4 outras letras ao acaso. Assim P(anterior | g) = idx(g)/4
+        # e P(marcar L | g != L) = 1/4. Variância somada item a item (Poisson-binomial).
+        probs = [LETRAS.index(e["gab"]) / 4 for e in todos_erros]
+        esp_prec, var_prec = sum(probs), sum(p * (1 - p) for p in probs)
+        pct_prec = 100.0 * precoce / n
         print(f"\n  * Índice de Parada Precoce (Marquei letra ANTERIOR ao Gabarito, ex. A/B quando era D/E):")
-        print(f"    -> {precoce}/{len(todos_erros)} erros ({pct_prec:.1f}%) foram em letra anterior vs. {tardia}/{len(todos_erros)} ({100-pct_prec:.1f}%) em letra posterior (acaso simétrico: 50,0%)")
+        print(f"    -> {precoce}/{n} erros ({pct_prec:.1f}%) em letra anterior; acaso dado os gabaritos destes erros: "
+              f"{100*esp_prec/n:.1f}% ({fmt_p(z_p(precoce, esp_prec, var_prec))})")
+        print("  * Letra marcada nos erros × acaso (dado o gabarito, cada uma das 4 outras letras com 1/4):")
+        for m in LETRAS:
+            obs = sum(mat[m][g] for g in LETRAS)
+            ps = [0.25 if e["gab"] != m else 0.0 for e in todos_erros]
+            esp_m, var_m = sum(ps), sum(p * (1 - p) for p in ps)
+            print(f"    - marquei {m}: {obs} ({100*obs/n:.1f}%) · acaso {100*esp_m/n:.1f}% · {fmt_p(z_p(obs, esp_m, var_m))}")
+        # Taxa de erro por letra do gabarito: só a /aula tem os acertos também (denominador)
+        tot_g, err_g = Counter(), Counter()
+        for p in pares_aula:
+            tot_g[p["gab"]] += 1
+            err_g[p["gab"]] += p["res"] != "certa"
+        if tot_g:
+            taxa = sum(err_g.values()) / sum(tot_g.values())
+            print(f"  * Taxa de erro por letra do GABARITO (só /aula, {sum(tot_g.values())} itens; média {100*taxa:.1f}%). "
+                  "Atenção: esses gabaritos foram escolhidos pelo Claude, não pela FCC.")
+            for g in LETRAS:
+                if tot_g[g]:
+                    print(f"    - gabarito {g}: {err_g[g]}/{tot_g[g]} erradas ({100*err_g[g]/tot_g[g]:.1f}%; "
+                          f"{fmt_p(binom_p(err_g[g], tot_g[g], taxa))})")
+        print("  * Os cadernos do TEC entram sem o denominador (só os erros são gravados): a coluna 'Total Gabarito'\n"
+              "    mostra onde caem os erros, não a taxa de erro por letra.")
 
 
 if __name__ == "__main__":

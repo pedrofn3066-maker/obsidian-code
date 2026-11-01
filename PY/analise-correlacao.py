@@ -9,6 +9,7 @@ Uso:
 Só lê o cofre. Nunca escreve em MATERIAS/.
 """
 import importlib.util
+import math
 import re
 import sys
 import unicodedata
@@ -94,6 +95,10 @@ def calcular_risco_proprio():
     rotulos = {}
 
     for e in af.rv.indexar_erros():
+        # Correção de 31/10/2026: todo erro da /aula também vira entrada no caderno ERRO (registro.md), e o
+        # log da /aula já é contado abaixo. Sem este filtro o mesmo erro pesava duas vezes (1,5 + 1,2).
+        if "item ilustrativo" in (e.get("fonte") or ""):
+            continue
         for (nn, hn) in e["links"]:
             if nn in NOTAS_SANTOS:
                 continue
@@ -259,6 +264,24 @@ def main():
         fatia_erro = 100.0 * eq / tot_erros_tec
         print(f"  * {t:18s}: {nc:2d} caderno(s) | {eq:3d} erros em {tq:4d} questões (acerto {ac_pct:5.1f}%) | {fatia_erro:4.1f}% do total de erros")
 
+    # Correção de 31/10/2026: comparar acerto bruto entre grupos confunde fadiga com MATÉRIA (o sábado e as
+    # baterias longas não têm a mesma mistura de blocos). O "ajustado" desconta o acerto médio do bloco de cada
+    # caderno; o erro-padrão é por caderno (questões do mesmo caderno não são independentes).
+    tot_b = defaultdict(lambda: [0, 0])
+    for c in cads_tec:
+        tot_b[c["bloco"]][0] += c["total"]
+        tot_b[c["bloco"]][1] += c["acertos"]
+    p_bloco = {b: a / t for b, (t, a) in tot_b.items() if t}
+
+    def ajustado(sub):
+        tq = sum(c["total"] for c in sub)
+        res = [c["acertos"] - c["total"] * p_bloco.get(c["bloco"], 0.0) for c in sub]
+        dif = sum(res) / tq
+        se = math.sqrt(sum(r * r for r in res)) / tq
+        p = math.erfc(abs(dif / se) / math.sqrt(2)) if se else 1.0
+        return (f"ajustado pela matéria: {100*dif:+5.1f} p.p. (p = {p:.2f})"
+                + (" ⚠ poucos cadernos" if len(sub) < 20 else ""))
+
     print("\n  -- B. Efeito do Tamanho da Bateria (Fadiga / Vigilance Decrement em Cadernos TEC) --")
     faixas_tam = [
         ("Curta (1 a 15 questões)", lambda n: 1 <= n <= 15),
@@ -273,7 +296,7 @@ def main():
         aq = sum(c["acertos"] for c in sub)
         desat = sum(1 for c in sub if c["erro_tipo"] == "desatencao")
         exc = sum(1 for c in sub if c["erro_tipo"] == "excecao")
-        print(f"  * {rot:26s}: {len(sub):2d} cadernos | {aq:4d}/{tq:4d} certas ({100*aq/tq:5.1f}%) | desatenção: {desat} cad, exceção: {exc} cad")
+        print(f"  * {rot:26s}: {len(sub):2d} cadernos | {aq:4d}/{tq:4d} certas ({100*aq/tq:5.1f}%) | {ajustado(sub)} | desatenção: {desat} cad, exceção: {exc} cad")
 
     print("\n  -- C. Rendimento e Tipo de Erro por Dia da Semana (Cadernos TEC) --")
     por_dia = defaultdict(list)
@@ -287,7 +310,9 @@ def main():
         aq = sum(c["acertos"] for c in sub)
         tipos = Counter(c["erro_tipo"] for c in sub if c["erro_tipo"] != "(vazio)")
         t_str = ", ".join(f"{k}:{v}" for k, v in tipos.most_common(2)) or "sem erro_tipo"
-        print(f"  * {d:10s}: {len(sub):2d} cadernos | {aq:3d}/{tq:3d} certas ({100*aq/tq:5.1f}%) | predominância: {t_str}")
+        print(f"  * {d:10s}: {len(sub):2d} cadernos | {aq:3d}/{tq:3d} certas ({100*aq/tq:5.1f}%) | {ajustado(sub)} | predominância: {t_str}")
+    sem_tipo = sum(1 for c in cads_tec if c["erro_tipo"] == "(vazio)")
+    print(f"  ⚠ {sem_tipo} de {len(cads_tec)} cadernos estão sem erro_tipo: a predominância vale só para os classificados.")
 
 
 if __name__ == "__main__":

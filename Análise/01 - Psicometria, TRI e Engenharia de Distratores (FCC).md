@@ -119,22 +119,30 @@ Dados extraídos de **697 questões válidas da FCC** nas 9 provas absorvidas em
 | **Alternativa Centroide (maior sobreposição vocabular) é o gabarito** | **23,6%** (126,1 / 534) | 20,0% | **+18,0%** |
 | **Gabarito está dentro do Par Gêmeo ($\text{Jaccard} \ge 45\%$, $n=131$)** | **58,8%** (77 / 131) | 40,0% (2 em 5) | **+18,8 p.p.** |
 
-### 5.3. Probabilidade Empírica de Acerto por Gatilho Lexical ($n = 520$ questões textuais)
+### 5.3. Probabilidade Empírica de Acerto por Gatilho Lexical ($n = 516$ questões textuais de comando "correta")
 
-| Termo / Operador na Alternativa | Corretas / Total | Taxa Real ($P(\text{Gabarito} \mid \text{Termo})$) | Diagnóstico Estatístico (Acaso = 20,0%) |
-| :--- | :---: | :---: | :--- |
-| `em nenhuma hipótese` / `jamais` / `nunca` | 0 / 4 | **0,0%** | 🚨 **Armadilha Extrema** |
-| `obrigatoriamente` / `sempre` | 2 / 28 | **7,1%** | 🚨 **Armadilha Forte** (92,9% distrator) |
-| `somente` | 4 / 38 | **10,5%** | ⚠️ **Armadilha** (89,5% distrator) |
-| `vedado` / `proibido` | 5 / 46 | **10,9%** | ⚠️ **Armadilha** (89,1% distrator) |
-| `apenas` *(fora de opções "I e II, apenas")* | 16 / 116 | **13,8%** | ⚠️ **Armadilha** (86,2% distrator) |
-| `ainda que` / `mesmo que` | 7 / 50 | **14,0%** | ⚠️ **Armadilha** (concessiva inventada pela banca) |
-| `desde que` / `contanto que` | 10 / 69 | **14,5%** | ⚠️ **Armadilha** (condição restritiva inventada) |
-| `exclusivamente` | 6 / 38 | **15,8%** | ⚠️ **Armadilha** |
-| `independe` / `independentemente` | 5 / 27 | **18,5%** | ⚪ Neutro |
-| `salvo` / `exceto` / `ressalvado` | 10 / 47 | **21,3%** | ⚪ Neutro / Leve vantagem |
-| `poderá` / `poderão` *(faculdade legal)* | 16 / 65 | **24,6%** | ✅ **Favorável ao Gabarito** |
-| `observado` / `nos termos` / `na forma` | 15 / 40 | **37,5%** | ✅ **Blindagem Literal da FCC** (quase 2× o acaso) |
+> [!warning] Revisão estatística de 31/10/2026
+> A versão anterior desta tabela rotulava como "armadilha" toda taxa abaixo de 17%, sem teste e sem tamanho mínimo (chegou a chamar 0/4 de "armadilha extrema" e 1/3 de "blindagem"). Refeito com teste binomial exato contra 20%, rótulo só com $n \ge 20$ e $p < 0{,}05$. Os comandos "INCORRETA/EXCETO" (onde o gabarito é a afirmação falsa e o sinal das palavras se inverte) foram separados: são só 4 questões, então a tabela é dos itens de comando "correta".
+
+| Termo / Operador na Alternativa | Corretas / Total | Taxa | $p$ (binomial vs. 20%) | Diagnóstico |
+| :--- | :---: | :---: | :---: | :--- |
+| **Qualquer restritivo/absoluto** (agregado abaixo) | **35 / 277** | **12,6%** | **0,002** | ⚠️ **Armadilha** (o único sinal robusto do grupo) |
+| `obrigatoriamente` / `sempre` | 2 / 28 | 7,1% | 0,10 | não difere do acaso sozinho |
+| `somente` | 4 / 38 | 10,5% | 0,22 | não difere do acaso sozinho |
+| `vedado` / `proibido` | 5 / 46 | 10,9% | 0,14 | não difere do acaso sozinho |
+| `apenas` *(fora de "I e II, apenas")* | 16 / 115 | 13,9% | 0,13 | não difere do acaso sozinho |
+| `exclusivamente` | 6 / 38 | 15,8% | 0,69 | não difere do acaso |
+| `independe` / `independentemente` | 5 / 27 | 18,5% | 1,00 | neutro |
+| `em nenhuma hipótese` / `jamais` / `nunca` | 0 / 4 | 0,0% | 1,00 | inconclusivo ($n$ pequeno) |
+| **Qualquer ressalva/modulação** (agregado) | 51 / 249 | 20,5% | 0,87 | neutro |
+| `ainda que` / `mesmo que` | 7 / 50 | 14,0% | 0,38 | não difere do acaso |
+| `desde que` / `contanto que` | 9 / 65 | 13,8% | 0,28 | não difere do acaso |
+| `salvo` / `exceto` / `ressalvado` | 10 / 46 | 21,7% | 0,72 | neutro |
+| `poderá` / `poderão` *(faculdade legal)* | 16 / 65 | 24,6% | 0,35 | neutro |
+| `sem prejuízo` | 1 / 3 | 33,3% | 0,49 | inconclusivo ($n$ pequeno) |
+| `observado` / `nos termos` / `na forma` | 15 / 40 | **37,5%** | **0,009** | ✅ **Blindagem literal** |
+
+**Leitura correta:** "palavra absoluta na alternativa" é sinal fraco de distrator **em conjunto** (12,6% contra 20%), mas nenhuma palavra isolada tem amostra para virar regra; `ainda que` e `desde que` não são armadilha. A remissão à lei (`nos termos`, `observado`) é o único sinal favorável que se sustenta.
 
 ### 5.4. Sua Matriz de Confusão Pessoal (`Marquei × Gabarito`, $n = 724$ erros)
 
@@ -147,6 +155,9 @@ Dados extraídos de **697 questões válidas da FCC** nas 9 provas absorvidas em
 | **E** | 13 | 10 | **67** | 13 | — | **103 (14,2%)** |
 | **Total Gabarito** | **109 (15,1%)** | **170 (23,5%)** | **211 (29,1%)** | **118 (16,3%)** | **116 (16,0%)** | **724 (100%)** |
 
-> [!warning] Diagnóstico Comportamental da Matriz de Confusão
-> 1. **Ímã da Alternativa `(A)` (Parada Precoce):** 25,6% de todos os seus erros são marcando **`A`** (quando `A` só era o gabarito em 15,1% dos erros). O par **`Marquei A → Gabarito B` (74 ocorrências)** é o maior foco isolado de perda de pontos do cofre: a FCC coloca uma regra geral sedutora na `(A)` e a resposta completa/específica logo abaixo na `(B)` ou `(C)`.
-> 2. **Ponto Cego na Alternativa `(C)`:** 29,1% das questões que você errou tinham gabarito **`C`** (211/724), com forte confusão bilateral entre `C` e `E` (`Marquei E → Gab C` = 67; `Marquei C → Gab E` = 60).
+> [!warning] Diagnóstico Comportamental da Matriz de Confusão (revisado em 31/10/2026, 742 erros)
+> A versão anterior comparava com "acaso de 50%" e com a fatia de cada letra entre os gabaritos errados, o que não é a base certa. Refeito com o acaso **dado o gabarito de cada erro** (o erro cai numa das 4 outras letras com 1/4):
+> 1. **Ímã da `(A)` existe, mas é moderado:** você marca `A` em 25,7% dos erros, contra 21,3% esperados ($p = 0{,}003$). A `E` é **evitada** (14,4% contra 20,9%, $p < 0{,}001$) e a `C` é marcada a mais (23,0% contra 17,9%, $p < 0{,}001$).
+> 2. **Parada precoce é pequena:** 53,9% dos erros caem em letra anterior ao gabarito, contra 48,9% esperados ($p < 0{,}001$): efeito real de ~5 p.p., não uma regra para "nunca marcar A".
+> 3. **"Ponto cego na C" não pode ser afirmado com estes dados:** a coluna Total Gabarito mostra onde caem os erros, não a taxa de erro por letra (os cadernos do TEC só gravam os erros). Na `/aula`, único lugar com denominador, gabarito C tem 35,2% de erro contra 28,6% de média ($p = 0{,}07$, não significativo), e esses gabaritos foram escolhidos pelo Claude, não pela FCC.
+> 4. **Regra prática que sobra:** antes de marcar `A`, leia até a `E`; a confusão `C ↔ E` (67 e 64 casos) merece o quadro de confronto.

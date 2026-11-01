@@ -48,9 +48,12 @@ Na inspeção inicial do cofre, já temos massa crítica pronta para rodar a **F
 - [x] **Passo 3:** Implementar e rodar `PY/analise-ev.py` cruzando VINTEUM + Recorrência FCC + Histórico real (580 questões de provas reais + `Diario`), gravando o ranking de blocos e os Top 15 subtópicos por $\text{EV}/\text{hora}$ em [[02 - Previsão Bayesiana de Temas, Pesos e Valor Esperado (EV)#6. Resultados Empíricos Reais do Cofre (`PY/analise-ev.py` — 31/10/2026)]]
 - [x] **Passo 4:** Implementar e rodar `PY/analise-correlacao.py` mapeando as 905 pontes entre 653 headings, os 8 pares de dependência local interdisciplinar, os 8 pontos cegos por vizinhança e a curva semanal de fadiga no `Diario`, gravando em [[04 - Correlação no Grafo, Dependência Local e Fadiga por Slot#5. Resultados Empíricos Reais do Cofre (`PY/analise-correlacao.py` — 31/10/2026)]]
 
-## 5. Como Rodar os 4 Scripts no Terminal
+- [x] **Passo 5 (31/10/2026): revisão estatística.** Testes de significância e $n$ mínimo nos distratores; acaso da matriz pessoal pela distribuição dos gabaritos; "EV/hora" trocado por pontos em jogo; LTE fora do prior das provas de outros estados; erro da `/aula` sem dupla contagem no grafo; fadiga ajustada pela matéria; intervalos de confiança na calibração. Criado `PY/analise-backtest.py`: estimativa nova só entra no `PY/plano-dia.py` se ganhar da média de 30 dias (hoje o bayesiano empata). Os intervalos de revisão viraram uma regra só em `PY/espacamento.py`.
+
+## 5. Como Rodar os Scripts no Terminal
 
 ```bash
+python3 "$HOME/Documents/nexus/PY/analise-backtest.py"
 python3 "$HOME/Documents/nexus/PY/analise-distratores.py"
 python3 "$HOME/Documents/nexus/PY/analise-calibracao.py"
 python3 "$HOME/Documents/nexus/PY/analise-ev.py" --top 20

@@ -8,8 +8,15 @@ Uso:
     python3 PY/analise-calibracao.py --concurso todos
 
 Só lê o cofre (Questoes/Aula/*.md). Nunca escreve em MATERIAS/.
+
+Correções de 31/10/2026 (revisão estatística):
+  - o Pedro marca `!`/`?`, não uma probabilidade: o Brier e o REL dependem das probabilidades que ESTE script
+    atribui às marcas (PROB_CONF) e mudam se elas mudarem. A RES (separação entre `!` e `?`) não depende disso;
+  - taxas por matéria e por ângulo levam intervalo de Wilson 95% e aviso de amostra pequena (n < 20);
+  - a concentração das ilusões de saber num ângulo leva teste exato de Fisher contra os demais ângulos.
 """
 import argparse
+import math
 from collections import Counter, defaultdict
 from pathlib import Path
 import importlib.util
@@ -32,6 +39,33 @@ PROB_CONF = {
     "":  0.75,   # Sem marca (confiança padrão)
     "?": 0.35,   # Chute / dúvida entre alternativas (média entre chute aberto 20% e par gêmeo 50%)
 }
+
+
+N_MIN = 20
+
+
+def wilson(k, n, z=1.96):
+    """Intervalo de Wilson 95% para k/n, em %."""
+    if n == 0:
+        return (0.0, 0.0)
+    p = k / n
+    den = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / den
+    m = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+    return (100 * max(0.0, c - m), 100 * min(1.0, c + m))
+
+
+def fisher_maior(a, n1, b, n2):
+    """p unilateral (teste exato de Fisher): o grupo 1 tem proporção maior que o grupo 2?"""
+    tot, k = n1 + n2, a + b
+    den = math.comb(tot, k)
+    return sum(math.comb(n1, i) * math.comb(n2, k - i) for i in range(a, min(n1, k) + 1)) / den if den else 1.0
+
+
+def ic(k, n):
+    lo, hi = wilson(k, n)
+    aviso = " ⚠n<20" if n < N_MIN else ""
+    return f"IC95 {lo:.0f}–{hi:.0f}%{aviso}"
 
 
 def carregar_itens(concurso="rs"):
@@ -128,6 +162,8 @@ def main():
         print(f"    -> RES (Resolução Metacognitiva):        {m_mk['res']:.4f}  (quanto maior, mais separa o que sabe do que não sabe)")
         print(f"    -> UNC (Incerteza Base da Amostra):      {m_mk['unc']:.4f}")
         print(f"  * Expected Calibration Error (ECE):        {100*m_mk['ece']:.2f}%")
+        print("  ⚠ BS, REL e ECE usam as probabilidades que o script supõe para as marcas "
+              f"(! = {PROB_CONF['!']:.0%}, ? = {PROB_CONF['?']:.0%}); a RES não depende disso.")
 
     # 2. Calibração por Matéria
     print("\n======================================================================")
@@ -153,7 +189,7 @@ def main():
     print("  " + "-" * 100)
     for ilusoes, tis, tot, mat, ok, n_bang, n_ques, ac_ques in linhas_mat:
         g_str = f"{ok}/{tot} ({100*ok/tot:.0f}%)"
-        b_str = f"{n_bang - ilusoes}/{n_bang}" if n_bang else "—"
+        b_str = f"{n_bang - ilusoes}/{n_bang}" + (" ⚠n<20" if n_bang and n_bang < N_MIN else "") if n_bang else "—"
         t_str = f"{ilusoes} ({100*tis:.0f}%)" if n_bang else "—"
         q_str = f"{ac_ques}/{n_ques} ({100*ac_ques/n_ques:.0f}%)" if n_ques else "—"
         print(f"  {mat[:42]:42s} | {g_str:11s} | {b_str:14s} | {t_str:12s} | {q_str:12s}")
@@ -178,9 +214,23 @@ def main():
         aq = sum(1 for r in cq if r["res"] == "certa")
         g_s = f"{ok}/{tot} ({100*ok/tot:.1f}%)"
         cb_s = f"{len(cb)-il}/{len(cb)} ({100*(len(cb)-il)/len(cb):.0f}%)" if cb else "—"
-        il_s = f"{il}/{len(cb)} ({100*il/len(cb):.1f}%)" if cb else "—"
+        il_s = f"{il}/{len(cb)} ({100*il/len(cb):.1f}%; {ic(il, len(cb))})" if cb else "—"
         cq_s = f"{aq}/{len(cq)} ({100*aq/len(cq):.1f}%)" if cq else "—"
-        print(f"  {ang:18s} | {g_s:14s} | {cb_s:16s} | {il_s:16s} | {cq_s}")
+        print(f"  {ang:18s} | {g_s:14s} | {cb_s:16s} | {il_s:30s} | {cq_s}")
+
+    # Concentração das ilusões: cada ângulo contra a soma dos demais (Fisher exato, unilateral)
+    bang = [r for r in itens if r.get("conf") == "!"]
+    tot_il = sum(1 for r in bang if r["res"] != "certa")
+    if tot_il:
+        print(f"\n  -- As {tot_il} ilusões de saber se concentram em algum ângulo? (Fisher exato, unilateral) --")
+        for ang, lista in sorted(por_ang.items(), key=lambda x: -len(x[1])):
+            cb = [r for r in lista if r.get("conf") == "!"]
+            il = sum(1 for r in cb if r["res"] != "certa")
+            if not il:
+                continue
+            p = fisher_maior(il, len(cb), tot_il - il, len(bang) - len(cb))
+            print(f"  * {ang}: {il}/{len(cb)} contra {tot_il - il}/{len(bang) - len(cb)} nos demais → p = {p:.4f}"
+                  + (" (poucos eventos: trate como hipótese a confirmar)" if tot_il < 10 else ""))
 
 
 if __name__ == "__main__":

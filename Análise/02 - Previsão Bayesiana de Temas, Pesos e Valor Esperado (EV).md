@@ -16,7 +16,7 @@ tags:
 Modelagem quantitativa para prever a probabilidade de cobrança de cada tópico/heading na **[[SEFAZ RS|SEFAZ-RS (FCC)]]** e calcular o **Valor Esperado Marginal de Pontos por Hora de Estudo ($\text{EV}/\text{h}$)**, evoluindo a arquitetura atual de `PY/fechamento-semana.py`, `PY/plano-dia.py`, `PY/provas-recorrencia.py` e [[Ganho potencial]].
 
 > [!abstract] O Gargalo Atual que esta Modelagem Resolve
-> Hoje o painel [[Ganho potencial]] olha apenas para os últimos 30 dias de `Questoes/Diario/` (ignorando as **580 questões reais** de fazendas estaduais registradas em [[Leitura de provas anteriores]]), enquanto o `[prova:: N]` de `PY/provas-recorrencia.py` soma todas as provas com peso igual (sem diferenciar uma prova FCC de 2026 de outra banca ou ano). O modelo Bayesiano abaixo funde essas três fontes numa única distribuição de probabilidade.
+> Hoje o painel [[Ganho potencial]] olha apenas para os últimos 30 dias de `Questoes/Diario/` (ignorando as provas FCC de outros estados resolvidas em [[Leitura de provas anteriores]]; na revisão de 31/10 ficou claro que isso não piora a previsão: ver seção 6), enquanto o `[prova:: N]` de `PY/provas-recorrencia.py` soma todas as provas com peso igual (sem diferenciar uma prova FCC de 2026 de outra banca ou ano). O modelo Bayesiano abaixo funde essas três fontes numa única distribuição de probabilidade.
 
 ## 1. Previsão da Probabilidade de Cobrança do Tópico ($P(\text{Cair}_{d,h})$)
 
@@ -77,49 +77,57 @@ $$\text{EV}_{\text{hora}}(d, h) = \frac{60}{T_{\text{ação}}(h)} \times \underb
 - Próxima frente: [[03 - Calibração Metacognitiva, Confiança e Brier Score]]
 - Painéis e scripts base: [[Ganho potencial]], [[Leitura de provas anteriores]], `PY/fechamento-semana.py`, `PY/plano-dia.py`, `PY/provas-recorrencia.py`
 
-## 6. Resultados Empíricos Reais do Cofre (`PY/analise-ev.py` — 31/10/2026)
+## 6. Resultados Empíricos Reais do Cofre (`PY/analise-ev.py` — revisado em 31/10/2026)
 
-Execução do modelo **Beta-Binomial + Dirichlet-Multinomial** integrando as **580 questões das 3 provas reais da FCC** ([[Leitura de provas anteriores]]: SEFAZ-CE 2026, SEFAZ-MT 2025, SEFAZ-SP 2025) à janela móvel de 30 dias do `Questoes/Diario/` ($\eta = 0{,}75$, $K_{\text{prior}} = 15$, $M_0 = 25$).
+> [!warning] Revisão estatística de 31/10/2026
+> A primeira versão desta seção tinha três erros, corrigidos no script e nos números abaixo:
+> 1. **"EV/hora" passava do teto.** Multiplicava o ganho de uma sessão de 12 a 25 min por 60/t, como se cada sessão fechasse a lacuna inteira de novo. O PTA RS, com 2,8 pontos em jogo, aparecia com 14 pts/h. Agora o ranking é por **pontos em jogo** (pts do tópico × lacuna até 85%), que nunca passa do que o tópico vale; o tempo da ação fica ao lado, sem dividir.
+> 2. **O prior da Legislação Tributária vinha da lei de outros estados.** As provas de SP, CE e MT cobram a legislação delas, não a do RS; a LTE agora usa só o `Diario`. Finanças Públicas perdeu a "metade forte estimada" de SP (estimativa não é dado). As provas não foram **prestadas**: são provas de outros estados resolvidas no cofre.
+> 3. **"O painel subestimava Contabilidade Avançada e LTE" não se confirmou.** No `PY/analise-backtest.py` (prever o acerto das 2 semanas seguintes, 44 cortes × bloco, 01/09 a 31/10), a média de 30 dias suavizada do plano errou 5,1 p.p. e o bayesiano corrigido 5,1 p.p.: **empate**. Com a LTE de outros estados, o bayesiano perdia (5,5 p.p.) e subestimava a LTE em 11 p.p. Conclusão: o modelo serve de **ranking relativo**, não substitui o Ganho potencial nem prevê nota.
 
-### 6.1. Comparativo de Blocos: Só `Diario` (30d) vs. Modelo Bayesiano Integrado
+Modelo **Beta-Binomial + Dirichlet-Multinomial** com 442 questões de provas FCC de outros estados (sem a LTE) e a janela de 30 dias do `Questoes/Diario/` ($\eta = 0{,}75$, $K_{\text{prior}} = 15$, $M_0 = 25$).
 
-| # | Bloco | Pts | Provas Reais FCC | `Diario` (30d) | $\hat{\theta}_{\text{Bayes}}$ | EV `Diario` | **EV Bayesiano** | Diferença ($\Delta\text{EV}$) |
+### 6.1. Comparativo de Blocos: Só `Diario` (30d) vs. Modelo Bayesiano
+
+| # | Bloco | Pts | Provas FCC (outros estados) | `Diario` (30d) | $\hat{\theta}_{\text{Bayes}}$ | Ganho `Diario` | **Ganho Bayes** | Diferença |
 | :-: | :--- | :-: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1** | **Cont. Avançada e de Custos** | 40 | 21 / 40 (**52%**) | 34q (59%) | **57,5%** | 6,34 | **10,99** | **+4,65 pts** 🚨 |
-| **2** | **Legislação Tributária** | 40 | 40 / 75 (**53%**) | 124q (75%) | **65,6%** | 4,00 | **7,76** | **+3,76 pts** 🚨 |
-| **3** | **Direito Tributário** | 40 | 50 / 75 (67%) | 518q (78%) | **76,1%** | 2,86 | **3,56** | +0,70 pts |
-| **4** | **Finanças Públicas** | 20 | 13 / 18 (72%) | 0q (—) | **70,6%** | 2,00 | **2,87** | +0,87 pts |
-| **5** | **Economia** | 10 | 9 / 22 (**41%**) | 38q (68%) | **59,3%** | 1,25 | **2,57** | **+1,32 pts** ⚠️ |
-| **6** | **Direito Financeiro** | 8 | 6 / 8 (75%) | 55q (55%) | **60,4%** | 1,58 | **1,97** | +0,39 pts |
-| **7** | **Const./Adm./Civil/Penal** | 12 | 27 / 45 (60%) | 358q (70%) | **68,7%** | 1,70 | **1,96** | +0,26 pts |
-| **8** | **Fluência de Dados** | 20 | 50 / 65 (77%) | 109q (81%) | **78,1%** | 1,26 | **1,38** | +0,12 pts |
-| **9** | **Mat. Fin./Estat./RLM** | 12 | 28 / 39 (72%) | 45q (82%) | **75,3%** | 0,83 | **1,17** | +0,34 pts |
-| **10** | **Cont. Geral e Pública** | 10 | 30 / 35 (86%) | 277q (75%) | **75,9%** | 1,02 | **0,91** | -0,11 pts |
-| **11** | **Adm. e Governança** | 10 | 21 / 25 (84%) | 0q (—) | **78,3%** | 1,00 | **0,67** | -0,33 pts ✅ |
-| **12** | **Língua Portuguesa** | 10 | 40 / 50 (80%) | 72q (81%) | **78,8%** | 0,70 | **0,62** | -0,08 pts |
-| **13** | **Auditoria** | 8 | 26 / 28 (**93%**) | 123q (81%) | **82,3%** | 0,46 | **0,22** | -0,24 pts ✅ |
+| 1 | Cont. Avançada e de Custos | 40 | 21 / 40 (52%) | 36q (61%) | 58,9% | 6,08 | **10,46** | +4,38 |
+| 2 | Legislação Tributária | 40 | — (fora do prior) | 141q (74%) | 74,1% | 4,15 | **4,35** | +0,20 |
+| 3 | Direito Tributário | 40 | 50 / 75 (67%) | 533q (78%) | 76,1% | 2,90 | **3,55** | +0,65 |
+| 4 | Economia | 10 | 9 / 22 (41%) | 38q (68%) | 59,9% | 1,25 | **2,51** | +1,26 |
+| 5 | Const./Adm./Civil/Penal | 12 | 27 / 45 (60%) | 360q (70%) | 68,9% | 1,69 | **1,93** | +0,24 |
+| 6 | Direito Financeiro | 8 | 6 / 8 (75%) | 55q (55%) | 61,1% | 1,58 | **1,91** | +0,33 |
+| 7 | Fluência de Dados | 20 | 50 / 65 (77%) | 109q (81%) | 78,4% | 1,26 | **1,33** | +0,07 |
+| 8 | Finanças Públicas | 20 | 9 / 10 (90%) | 0q (—) | 79,0% | 2,00 | **1,19** | -0,81 |
+| 9 | Mat. Fin./Estat./RLM | 12 | 28 / 39 (72%) | 45q (82%) | 75,8% | 0,83 | **1,11** | +0,28 |
+| 10 | Cont. Geral e Pública | 10 | 30 / 35 (86%) | 277q (75%) | 76,0% | 1,02 | **0,90** | -0,12 |
+| 11 | Língua Portuguesa | 10 | 40 / 50 (80%) | 72q (81%) | 79,2% | 0,70 | **0,58** | -0,12 |
+| 12 | Adm. e Governança | 10 | 21 / 25 (84%) | 0q (—) | 79,4% | 1,00 | **0,56** | -0,44 |
+| 13 | Auditoria | 8 | 26 / 28 (93%) | 123q (81%) | 82,6% | 0,46 | **0,19** | -0,27 |
 
-> [!important] O Que o Modelo Bayesiano Revelou sobre o Painel Atual
-> 1. **Subestimação Severa de Contabilidade Avançada (+4,65 pts) e LTE (+3,76 pts):** como você fez apenas 34 questões de Contabilidade Avançada nos últimos 30 dias, a suavização de `K_BLOCO = 60` do `PY/fechamento-semana.py` puxava o acerto de 59% para perto da média geral (~73%), escondendo metade do ganho potencial! Já em LTE, os 75% de acerto no treino recente mascaravam o piso real de 53% nas provas da FCC.
-> 2. **Promoção de Economia para o Top 5 (+1,32 pts):** integrando os 41% das provas reais da FCC com os 68% do `Diario`, Economia salta da 8ª para a **5ª posição** em retorno líquido.
-> 3. **Corte de Ganho Fantasma em Administração (-0,33 pts):** por estar com `0` questões nos últimos 30 dias, Administração recebia a média geral e aparentava ter `1,00` ponto de ganho; com os **84% reais nas provas da FCC**, o modelo reduz sua urgência para `0,67`.
+> [!important] Como ler (revisado)
+> - **Contabilidade Avançada** continua no topo pelos dois cálculos; a diferença entre eles vem das provas de outros estados (52%), que ficam abaixo do seu treino.
+> - **Economia** sobe pelas provas (41% em 22 questões, amostra pequena): sinal a observar, não a seguir sozinho.
+> - O ganho é **teto de pontos em jogo pela régua de 85%**, não previsão de pontos ganhos por estudar.
 
-### 6.2. Top 15 Subtópicos por Valor Esperado Marginal por Hora ($\text{EV}/\text{h}$)
+### 6.2. Top 15 Subtópicos por Pontos em Jogo
 
-| # | Matéria | Subtópico (VINTEUM / Heading) | Ação | $\hat{\pi}_{d,h}$ | $\hat{\theta}_{d,h}$ | **$\text{EV}/\text{hora}$** |
-| :-: | :--- | :--- | :---: | :---: | :---: | :---: |
-| **1** | `Legislação Tributária Estadual (RS)` | ITCD (Lei 8.821/89 e Decreto 33.156/89) | `revisar` (12m) | 27,2% | 62% | **12,51 pts/h** |
-| **2** | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo (Lei 6.537/73) | `revisar` (12m) | 17,5% | 53% | **11,07 pts/h** |
-| **3** | `Reforma Tributária` | Administração do IBS/CBS e Comitê Gestor | `revisar` (12m) | 9,8% | 62% | **4,50 pts/h** |
-| **4** | `Reforma Tributária` | Disposições Preliminares: IBS/CBS sobre o consumo | `ler` (20m) | 9,8% | 48% | **4,35 pts/h** |
-| **5** | `Legislação Tributária Estadual (RS)` | ICMS (Lei 8.820/89 e RICMS, Decreto 37.699/97) | `questoes` (25m) | 27,2% | 69% | **4,07 pts/h** |
-| **6** | `Legislação Tributária Estadual (RS)` | IPVA (Lei 8.115/85 e Decreto 32.144/86) | `questoes` (25m) | 14,0% | 56% | **3,94 pts/h** |
-| **7** | `Direito Tributário` | Jurisprudência em Matéria Tributária | `revisar` (12m) | 11,4% | 69% | **3,76 pts/h** |
-| **8** | `Penal` | Crimes Praticados por Funcionário Público contra a Adm. | `questoes` (25m) | 25,7% | 35% | **3,70 pts/h** |
-| **9** | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` (25m) | 18,6% | 25% | **3,21 pts/h** |
-| **10** | `Contabilidade Avançada e de Custos` | Demonstração de Fluxo de Caixa (DFC — CPC 03) | `revisar` (12m) | 7,7% | 66% | **2,91 pts/h** |
-| **11** | `Reforma Tributária` | PAT, Distribuição e Transição do ICMS | `revisar` (12m) | 7,6% | 66% | **2,88 pts/h** |
-| **12** | `CASP` | Plano de Contas Aplicado ao Setor Público (PCASP) | `revisar` (12m) | 10,8% | 39% | **2,52 pts/h** |
-| **13** | `Direito Tributário` | Extinção do Crédito Tributário | `revisar` (12m) | 8,5% | 73% | **2,05 pts/h** |
-| **14** | `Estatística` | Probabilidades | `revisar` (12m) | 17,3% | 66% | **1,99 pts/h** |
-| **15** | `Legislação Tributária Estadual (RS)` | Taxas (Lei 8.109/85 e Lei 14.634/2014) | `questoes` (25m) | 7,0% | 56% | **1,97 pts/h** |
+`Q.FCC = 0` quer dizer que a recorrência das provas não achou o heading: a posição vem só do peso VINTEUM.
+
+| # | Matéria | Subtópico (VINTEUM / Heading) | Ação (min) | Q.FCC | $\hat{\pi}_{d,h}$ | $\hat{\theta}_{d,h}$ | **Pontos em jogo** |
+| :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 1 | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo e TARF (Lei 6.537/73) | `revisar` (12) | 0 | 17,5% | 48% | **2,58** |
+| 2 | `Legislação Tributária Estadual (RS)` | ITCD (Lei 8.821/89 e Decreto 33.156/89) | `revisar` (12) | 0 | 27,2% | 65% | **2,16** |
+| 3 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` (25) | 0 | 25,7% | 35% | **1,54** |
+| 4 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` (20) | 0 | 9,8% | 48% | **1,45** |
+| 5 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` (25) | 0 | 18,6% | 25% | **1,33** |
+| 6 | `Legislação Tributária Estadual (RS)` | IPVA (Lei 8.115/85 e Decreto 32.144/85) | `questoes` (25) | 0 | 14,0% | 63% | **1,23** |
+| 7 | `Reforma Tributária` | Administração do IBS/CBS. Comitê Gestor | `revisar` (12) | 0 | 9,8% | 62% | **0,90** |
+| 8 | `Reforma Tributária` | Comitê Gestor — LC nº 227/2026 | `questoes` (25) | 0 | 9,8% | 65% | **0,80** |
+| 9 | `Fluência de Dados BD` | Aprendizado de Máquina (Machine Learning) | `questoes` (25) | 3 | 18,8% | 65% | **0,75** |
+| 10 | `Direito Tributário` | Jurisprudência em Matéria Tributária | `revisar` (12) | 0 | 11,4% | 69% | **0,75** |
+| 11 | `Contabilidade Avançada e de Custos` | CPC 23 — Políticas Contábeis | `questoes` (25) | 4 | 8,3% | 65% | **0,67** |
+| 12 | `Reforma Tributária` | IBS/CBS sobre Operações II | `questoes` (25) | 1 | 14,3% | 74% | **0,65** |
+| 13 | `Penal` | Crimes contra as Finanças Públicas | `questoes` (25) | 2 | 17,4% | 55% | **0,62** |
+| 14 | `Legislação Tributária Estadual (RS)` | Taxas (Lei 8.109/85 e Lei 14.634/2014) | `questoes` (25) | 0 | 7,0% | 63% | **0,62** |
+| 15 | `Reforma Tributária` | EC nº 132/2023 (geral) | `questoes` (25) | 0 | 9,8% | 70% | **0,60** |

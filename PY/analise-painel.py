@@ -97,18 +97,18 @@ def gerar_bloco_vivo(hoje):
         f"($\\text{{REL}} = {m_brier['rel']:.4f}$, $\\text{{RES}} = {m_brier['res']:.4f}$) · "
         f"Ilusão de saber (`!` + ❌): **`{tis_pct:.1f}%`** (`{len(g_bang)-ok_bang}/{len(g_bang)}`) · "
         f"Acerto no chute (`?`): **`{chute_pct:.1f}%`** (`{ok_ques}/{len(g_ques)}`).",
-        f"- **Top 3 Blocos por Ganho Esperado Bayesiano (580q Provas + `Diario`):** "
+        f"- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** "
         + " · ".join(f"**{i}. {c['bloco']}** (`{c['ganho_bayes']:.2f} pts`, $\\hat{{\\theta}}={100*c['theta_bayes']:.1f}\\%$)"
                      for i, c in enumerate(comp_blocos[:3], 1)) + ".",
         "",
-        "### Top 8 Subtópicos de Maior Retorno Marginal ($\\text{EV}/\\text{hora}$)",
+        "### Top 8 Subtópicos por Pontos em Jogo (teto do que o tópico ainda pode render, não ganho por hora)",
         "",
-        "| # | Matéria | Subtópico | Ação | $\\hat{\\pi}$ (Queda) | $\\hat{\\theta}$ (Domínio) | **EV/hora** |",
-        "| :-: | :--- | :--- | :---: | :---: | :---: | :---: |",
+        "| # | Matéria | Subtópico | Ação | $\\hat{\\pi}$ (Queda) | $\\hat{\\theta}$ (Domínio) | min | **Em jogo** |",
+        "| :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
     ]
     for i, s in enumerate(subs_ev[:8], 1):
         L.append(f"| {i} | `{s['materia']}` | {s['topico']} | `{s['acao']}` | "
-                 f"{s['pi_post_pct']:.1f}% | {100*s['theta_u']:.0f}% | **{s['ev_hora']:.2f} pts/h** |")
+                 f"{s['pi_post_pct']:.1f}% | {100*s['theta_u']:.0f}% | {s['tempo_min']:.0f} | **{s['ev_abs']:.2f} pts** |")
 
     L += [
         "",
