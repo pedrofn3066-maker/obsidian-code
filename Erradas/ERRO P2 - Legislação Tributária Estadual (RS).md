@@ -17,7 +17,8 @@ tags:
 - **Quem decide e quem paga no ICMS da CF (26/10, caderno Guruja):** 4 erros seguidos no mesmo assunto. Misturei o instrumento (alíquotas **mínimas** só nas operações **internas**; interestadual e exportação são do Senado; o resto é lei complementar), o sujeito passivo do DIFAL (remetente quando o destinatário não é contribuinte; prestadora de serviço **não** é contribuinte do ICMS), a repartição do gás natural (como nas demais mercadorias, não meio a meio) e tratei "extrafiscal" como característica do ICMS. Antes de marcar, pergunte: qual **instrumento** (LC, resolução do Senado, convênio) e qual **sujeito** (origem, destino, remetente)?
 - **Quóruns da LC 24/75 (27/10, caderno C02 LTE Expert do Guruja):** 2 erros no mesmo assunto. Na questão do CONFAZ, neguei a revogação com 16 votos de 20 presentes (4/5 de 20 é exatamente 16); na FGV, aceitei "vigência por decreto das UFs presentes" (a vigência corre da publicação no DOU). Antes de calcular um quórum, pergunte: **conto sobre quem?** Reunir = maioria do total; conceder = unanimidade dos representados; revogar = 4/5 dos **presentes**.
 - **Número igual em janela diferente na Lei 6.537/73 (29/10, `/aula`):** duas vezes no mesmo heading. Troquei o 40% da privilegiada pelo 25% (que é da multa na Dívida Ativa e da desistência da impugnação) e o 25% da infração formal depois do 30º dia pelo 50% (a janela de até 30 dias). A lei repete os mesmos percentuais em lugares diferentes: antes de marcar, diga a **janela** (que infração, quando se paga) e só então o percentual. Repetiu na terceira rodada: parcelar em 36 vezes (20%) em vez da desistência da impugnação (25%, pagamento integral em 15 dias, sem outra redução).
-- **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração. Terceira vez em 31/10 (`/revisao`): marquei 5% com mínimo de 5, o par da omissão do registro de entrada.
+- **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração. Terceira vez em 31/10 (`/revisao`): marquei 5% com mínimo de 5, o par da omissão do registro de entrada. **Quarta vez em 01/11 (`/revisao`, sem marca):** em item de comparação das alíneas, marquei 5% com mínimo de 5 UPF-RS para não emitir a saída. Fixe o par antes de olhar as alternativas: emitir a saída = 10% e 30; todo o resto do inciso II = 5 UPF-RS de mínimo (o 10% de transportar mercadorias próprias também tem mínimo de 5).
+- **Mostruário exige valor comercial (01/11, `/revisao`, certeza):** marquei que a amostra sem valor comercial é mostruário; o art. 2º, XXI, do RICMS fala em amostra **com** valor comercial, remetida a empregado ou representante. Releia a definição inteira, não só as notas sobre peças idênticas.
 
 ---
 
@@ -28,6 +29,64 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/11 12:12 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73, multas formais (estilo FCC, item ilustrativo, sem lastro de prova) — não emitir documento de saída não tributada ou isenta: 10% das mercadorias, mínimo de 30 UPF-RS
+> > Sobre as multas por infração formal relativa a documentos fiscais no RS, assinale a correta.
+> >
+> > (A) Emitir documento com emendas ou rasuras: 10% do valor, mínimo de 30 UPF-RS.
+> > (B) Transportar mercadorias próprias sem a documentação exigida: 5% do valor, mínimo de 5 UPF-RS.
+> > (C) Não exibir, no trânsito, todos os documentos: 10% do valor das mercadorias, mínimo de 30 UPF-RS.
+> > (D) <mark style="background:#affad1">Não emitir documento de saída de mercadoria isenta: 10% do valor, mínimo de 30 UPF-RS.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Não emitir documento de saída de mercadoria isenta: 5% do valor, mínimo de 5 UPF-RS.</mark>
+> >
+> > **Marquei:** 🟥 E (sem marca) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quem **deixa de emitir** o documento fiscal de **saída** isenta ou não tributada paga <mark style="background:#fff88f">10% do valor das mercadorias ou do serviço</mark>, com <mark style="background:#fff88f">mínimo de 30 UPF-RS</mark>. O par 5% + 5 UPF-RS da alternativa (E) é de outra infração (omitir o **registro** do documento de entrada).
+> > >
+> > > **(A)** emitir documento com emendas ou rasuras é 5%, mínimo de 5 UPF-RS. **(B)** transportar mercadorias próprias sem documentação é 10%, mínimo de 5 UPF-RS. **(C)** não exibir no trânsito é 5% só do valor das mercadorias dos documentos não exibidos, mínimo de 5 UPF-RS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quarta vez no mesmo ponto (29/10, 30/10, 31/10 e hoje). O mínimo de **30 UPF-RS** só acompanha o 10% de **não emitir a saída**; o 10% de transportar mercadorias próprias sem documentação tem mínimo de **5**. Percentual e mínimo se fixam em par: "emitir = 10 e 30".
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, II, "d" e III, "b"
+> > > d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a <mark style="background:rgba(255,0,0,0.25)">10% do valor das mercadorias ou do preço do serviço</mark>, <mark style="background:rgba(255,0,0,0.25)">não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
+> > > b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7688-7691`, `:7741` e `:7761`) — o 10% e o mínimo de 30 UPF-RS já estão grifados em vermelho (29/10 e 30/10); nada novo a grifar.
+> > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690` (tabela do art. 11, II); texto literal `:7741` (art. 11, II, "d") e `:7761` (art. 11, III, "b").
+>
+> > [!question]- 01/11 12:30 · Legislação Tributária Estadual (RS) · Treino de operação com mostruário no RICMS (estilo FCC, item ilustrativo, sem lastro de prova) — mostruário é amostra com valor comercial a empregado ou representante
+> > Sobre a operação com mostruário no RICMS-RS, assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A remessa de amostra sem valor comercial a representante é operação com mostruário.</mark>
+> > (B) A remessa de dois pares do mesmo modelo, cor e acabamento, só com numeração diferente, forma mostruário.
+> > (C) Um par completo de calçados, com as duas unidades, é considerado mostruário.
+> > (D) <mark style="background:#affad1">A remessa de amostra de mercadoria, com valor comercial, a empregado ou representante, para apresentar o produto a potenciais clientes, é operação com mostruário.</mark>
+> > (E) A remessa de amostra a qualquer adquirente é operação com mostruário.
+> >
+> > **Marquei:** 🟥 A (certeza `!`, ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Mostruário é a remessa de amostra de mercadoria <mark style="background:#fff88f">com valor comercial</mark>, a <mark style="background:#fff88f">empregado ou representante</mark>, para apresentar o produto a potenciais clientes. A (A) troca "com" por "sem" valor comercial.
+> > >
+> > > **(B)** a NOTA 01 diz que mais de uma peça com características idênticas (só a numeração diferente) não é mostruário. **(C)** pela NOTA 02, produto de mais de uma unidade só é mostruário se tiver uma unidade de cada parte. **(E)** o destinatário é empregado ou representante, não qualquer adquirente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Errou com certeza num detalhe fino da definição: o **valor comercial** da amostra. Releia o conceito inteiro (o quê, para quem, para quê) antes de marcar, não só a parte já conhecida (peças idênticas, 21/10).
+> >
+> > > [!quote]- 📜 Texto literal — RICMS-RS, art. 2º, XXI e NOTAS 01 e 02
+> > > > XXI - considera-se operação com mostruário a remessa de amostra de mercadoria, <mark style="background:rgba(255,0,0,0.25)">com valor comercial</mark>, <mark style="background:rgba(255,0,0,0.25)">a empregado ou representante</mark>, com o objetivo de estes apresentarem o produto aos seus potenciais clientes. (Acrescentado Dec. 55.306/20)
+> > > > NOTA 01 - Não se considera mostruário aquele formado por <mark style="background:rgba(255,0,0,0.25)">mais de uma peça com características idênticas</mark>, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente. (Acrescentado Dec. 55.306/20)
+> > > > NOTA 02 - Na hipótese de produto formado por mais de uma unidade, tais como meias, calçados, luvas, brincos, <mark style="background:rgba(255,0,0,0.25)">somente é considerado como mostruário se composto apenas por uma unidade das partes que o compõem</mark>. (Acrescentado Dec. 55.306/20)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:667-671`) — grifei "com valor comercial" em vermelho.
+> > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:667` (XXI), `:669` (NOTA 01) e `:671` (NOTA 02).
 
 ### 31/10
 
@@ -1161,6 +1220,9 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
 > >
 > >
 > >

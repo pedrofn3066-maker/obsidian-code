@@ -25,6 +25,19 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** Material de consumo para uso futuro é Estoques, não VPD paga antecipadamente; apropriação mensal do 13º é VPD quantitativa (rodada 2 do S1, 2 erros, reincidência).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Lei 6.537/73: 10% com mínimo de 30 UPF-RS é só de não emitir a saída; as demais alíneas do inciso II têm mínimo de 5 (rodada R2 da /revisao, 1 erro, 4ª vez no ponto).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+>   * **Assunto:** Mostruário exige amostra com valor comercial a empregado ou representante (simulado R3 da /revisao, 1 erro, certeza).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Decadência sem pagamento antecipado conta do 1º dia do exercício seguinte, não do fato gerador (simulado R3 da /revisao, 1 erro, chute, 3ª vez no ponto).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Decadência: conta do prazo final, 31/12 do ano do fato gerador + 5 (R4 da /revisao, 1 erro, certeza, 4ª vez no ponto).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Omissão de receita (art. 335, XII): valores informados por terceiros superiores ao declarado (simulado R3 da /revisao, 1 erro, certeza, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 31/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
@@ -195,6 +208,8 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Retenção de ISS: alíquota informada menor não exime o prestador (lote 20 da `/aula`)
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+>   * **Assunto:** Notificação de medida preparatória antecipa a contagem da decadência; só a prescrição se interrompe (R5 da /revisao, 1 erro, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** Medidas de Dispersão: CV quando se soma uma constante (lote 21 da `/aula`)
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
@@ -220,6 +235,8 @@ tags:
 >   * **Assunto:** Órgãos do CGIBS (LC 227/2026): subordinações, quem dirige cada um e competências que geram dúvida.
 >   * **Mnemônica:** Analogia da S.A. (Conselho = conselho de administração) e Palácio do trono com 54 cadeiras; 1º Vice olha para fora (Assessoria), 2º Vice cuida da casa (Secretaria-Geral).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária, com diagrama Mermaid e diagnóstico ok do cofre (linhas 1901 a 2115).
+>   * **Assunto:** Suspensão na exportação: PL mínimo é o maior entre R$ 1 milhão e o valor dos tributos suspensos (R5 da /revisao, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 04/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]

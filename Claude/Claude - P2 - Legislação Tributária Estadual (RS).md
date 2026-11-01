@@ -8,6 +8,44 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS só vale para não emitir a saída (Lei 6.537/73, art. 11, II)
+> **Pergunta:** erro da `/revisao` (R2, sem marca): na comparação das alíneas do inciso II, marquei 5% com mínimo de 5 UPF-RS para não emitir documento de saída isenta. É 10% com mínimo de 30.
+>
+> **Explicação do Tutor:**
+> Dentro do inciso II, o ==mínimo de 30 UPF-RS== é só de ==não emitir== o documento de saída não tributada ou isenta (junto do 10%). As outras alíneas pedem ==5 UPF-RS== de mínimo, até a de transportar mercadorias próprias sem documento, que tem 10%, mas mínimo de 5. Quarta vez que o ponto cai: fixe o par antes de olhar as alternativas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alínea (art. 11, II) | Infração | Multa | Mínimo |
+> > | --- | --- | --- | --- |
+> > | "b" | não exibir, no trânsito, todos os documentos | 5% das mercadorias dos documentos não exibidos | 5 UPF-RS |
+> > | "c" | transportar mercadorias próprias sem a documentação | 10% do valor | 5 UPF-RS |
+> > | **"d"** | **não emitir documento de saída não tributada ou isenta** | **10% do valor** | **30 UPF-RS** |
+> > | "e" | emitir documento sem requisitos, com emendas ou rasuras | 5% do valor | 5 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7688-7691`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#01/11]]
+
+> [!question]- 01/11/2026 · Legislação Tributária Estadual (RS) · Mostruário é amostra com valor comercial a empregado ou representante (RICMS, art. 2º, XXI)
+> **Pergunta:** erro do simulado da `/revisao` (R3, certeza): marquei que a amostra sem valor comercial é mostruário.
+>
+> **Explicação do Tutor:**
+> Mostruário é amostra de mercadoria ==com valor comercial==, remetida a ==empregado ou representante== para apresentar o produto a potenciais clientes. Sem valor comercial, fica fora da definição. Duas notas restringem: peças idênticas com numeração diferente não formam mostruário, e produto de várias unidades só vale com uma unidade de cada parte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Remessa | É mostruário? |
+> > | --- | --- |
+> > | **amostra com valor comercial a empregado ou representante** | **sim** |
+> > | amostra sem valor comercial | fora do conceito do inciso XXI |
+> > | dois pares idênticos, só a numeração diferente | não (NOTA 01) |
+> > | par completo de calçados (as duas unidades) | não; só uma unidade de cada parte (NOTA 02) |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:667-671`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#01/11]]
+
 ### 31/10
 
 > [!question]- 31/10/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS: emitir × registrar (Lei 6.537/73, art. 11, II, "d" e III, "b")

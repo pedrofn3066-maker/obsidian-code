@@ -27,6 +27,8 @@ tags:
 - **Padrão comportamental confirmado (C07, 03/10/2026):** 3 dos 9 erros (art. 138, insumos agropecuários; art. 192, § 7º, derivativos; art. 200, II, "a", garantia) foram marcar Errado em item que era cópia literal do dispositivo, de novo. Os outros 6 foram o inverso: marcar Certo em item com **um único termo trocado** (prazo de 2 para 4 anos; ato conjunto a cada 120 dias para ato isolado semestral; pagamento para ato; locador para locatário; mensal para anual, com negativo trocado por positivo; vedada para permitida). Nos dois sentidos, o que decidia o item estava em uma palavra só.
 - **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
 - **Sujeição passiva: contribuinte × não contribuinte × responsável (arts. 21 a 26 e 164 a 165 da LC nº 214/2025) — 2/3 erros do caderno C08 RETRI Ninja ISS/Santos Guruja (07/10/2026):** ponto cego de **conteúdo**, nos dois casos por **estender a condição de contribuinte** a quem a lei trata de outro jeito: o nanoempreendedor (#3846967) é **não contribuinte** por regra e só entra se optar (art. 26, IV e § 1º, II), e o adquirente sem documento fiscal (#4122710) é **responsável solidário** (art. 24, I), não contribuinte (art. 21, II só tem licitação pública e leilão judicial). O #4122710 (FCC SEFAZ-CE Q17) já estava absorvido no cofre como prova anterior com lupa. O terceiro erro do lote foi **local da operação** (#4122708, art. 11): critério da entrega (bem material, inciso I) colado no bem imaterial, que cai no inciso X (domicílio do adquirente). Os arts. 164 e 165 (produtor rural, R$ 3,6 mi) **não estão no cofre**.
+- **Direção do valor na omissão de receita, art. 335, XII (01/11, `/revisao`, certeza):** marquei que valores informados por terceiros **inferiores** ao declarado caracterizam omissão; é o contrário, superiores (13/10 e 01/11). Antes de marcar, confira o sentido de cada inciso: terceiros informam mais que o declarado (XII), saldo credor de caixa (II), receita líquida menor que o custo (XIII).
+- **Patrimônio líquido mínimo da exportadora, art. 82, II (01/11, `/revisao`, chute):** comparei só com uma vez o valor dos tributos suspensos; o mínimo é o **maior** entre R$ 1.000.000,00 e esse valor. Com tributo suspenso de R$ 400 mil, o piso continua R$ 1 milhão.
 
 ---
 
@@ -77,6 +79,64 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/11 12:30 · Reforma Tributária · Treino de omissão de receita e presunções (estilo FCC, item ilustrativo, sem lastro de prova) — omissão quando valores informados por terceiros superam o declarado, não inferiores
+> > Nos termos da LC 214/2025, caracteriza omissão de receita e ocorrência de operações sujeitas à CBS e ao IBS:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">valores recebidos, informados por administradoras de cartão, inferiores ao valor das operações declaradas.</mark>
+> > (B) receita líquida superior ao custo das mercadorias vendidas no período analisado.
+> > (C) saldo devedor na conta caixa, apurado em procedimento fiscal.
+> > (D) manutenção, no passivo, de obrigações ainda não pagas e com exigibilidade comprovada.
+> > (E) <mark style="background:#affad1">valores recebidos, informados por administradoras de cartão, superiores ao valor das operações declaradas.</mark>
+> >
+> > **Marquei:** 🟥 A (certeza `!`, ilusão de saber, reincidente de 13/10) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Há omissão de receita quando os valores recebidos, informados por terceiros (cartão, intermediadores), são <mark style="background:#fff88f">superiores</mark> aos das operações declaradas, não inferiores.
+> > >
+> > > **(B)** o inciso é receita líquida **inferior** ao custo. **(C)** é saldo **credor** na conta caixa. **(D)** é manter no passivo obrigações **já pagas** ou sem exigibilidade comprovada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Errou com certeza e é o mesmo ponto de 13/10: a direção do número. Em cada inciso do art. 335, confira o sentido antes de marcar: terceiros informam **mais** que o declarado (XII), caixa com saldo **credor** (II), receita líquida **menor** que o custo (XIII).
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 335, II, III, XII e XIII
+> > > II - <mark class="prova" style="background:rgba(0,170,170,0.28)">saldo credor na conta caixa, apresentado na escrituração ou apurado em procedimento fiscal</mark>;
+> > > III - <mark class="prova" style="background:rgba(0,170,170,0.28)">manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada</mark>;
+> > > XII - valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, arranjos de pagamento, intermediação comercial virtual/e-commerce, condomínios comerciais ou outra PJ detentora de informações financeiras, <mark style="background:rgba(255,0,0,0.25)">superiores</mark> ao valor das operações declaradas;
+> > > XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou dos serviços prestados no período analisado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (`MATERIAS/P2 - Reforma Tributária.md:1687`, XII) — grifei "superiores" em vermelho.
+> > > **Fonte:** nota `MATERIAS/P2 - Reforma Tributária.md:1687` (art. 335, XII).
+>
+> > [!question]- 01/11 12:42 · Reforma Tributária · Treino de suspensão na exportação (estilo FCC, item ilustrativo, sem lastro de prova) — patrimônio líquido mínimo: o maior entre R$ 1 milhão e o valor dos tributos suspensos
+> > Uma empresa comercial exportadora é certificada no Programa OEA, optou pelo DTE, mantém escrituração contábil digital e está regular. Seu patrimônio líquido é de R$ 600 mil, e os tributos que seriam suspensos somam R$ 400 mil. Quanto à suspensão do pagamento do IBS e da CBS no fornecimento de bens com fim específico de exportação:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">ela atende, pois o patrimônio líquido supera uma vez o valor dos tributos suspensos.</mark>
+> > (B) ela não atende, pois falta a certificação no Programa OEA.
+> > (C) <mark style="background:#affad1">ela não atende, pois o patrimônio líquido mínimo é o maior entre R$ 1.000.000,00 e uma vez o valor dos tributos suspensos.</mark>
+> > (D) ela atende, pois o patrimônio líquido só é exigido de quem não opta pelo DTE.
+> > (E) ela não atende, pois a suspensão só alcança produtos agropecuários *in natura*.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O patrimônio líquido mínimo é o <mark style="background:#fff88f">maior</mark> entre R$ 1.000.000,00 e uma vez o valor total dos tributos suspensos. Com tributo de R$ 400 mil, o piso continua sendo R$ 1 milhão, e R$ 600 mil não atende.
+> > >
+> > > **(A)** comparou só com o valor dos tributos e esqueceu o piso de R$ 1 milhão. **(B)** a OEA existe no caso. **(D)** os requisitos do art. 82 são cumulativos. **(E)** o agropecuário *in natura* é outra hipótese (§ 11), não a regra do caput.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois números, um piso: o PL tem de cobrir o **maior** dos dois. Com tributo pequeno, vale o R$ 1 milhão; só acima de R$ 1 milhão de tributo suspenso o valor dos tributos passa a mandar.
+> >
+> > > [!quote]- 📜 Resumo na nota — art. 82, II (Resumo LC 214 Tít. I, p. 81)
+> > > - **Art. 82 — suspensão** do pagamento no fornecimento de bens **com fim específico de exportação** a **empresa comercial exportadora** que, cumulativamente: (I) seja certificada no **Programa OEA**; (II) tenha patrimônio líquido de no mínimo o <mark style="background:rgba(255,0,0,0.25)">**maior** entre <mark>R$ 1.000.000,00</mark> e **uma vez o valor total dos tributos suspensos**</mark>; (III) opte pelo **DTE**; (IV) mantenha escrituração contábil digital; (V) esteja em situação de **regularidade fiscal**. §1º: habilitação por ato conjunto do CGIBS e da RFB. §3º: fim específico = bens remetidos para embarque ou recinto alfandegado, por conta e ordem da exportadora, <mark>sem outra operação comercial ou industrial</mark> no intervalo. *(Resumo LC 214 Tít. I, p. 81)*
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] (`MATERIAS/P2 - Reforma Tributária.md:1626`, art. 82, II) — grifei o "maior entre R$ 1.000.000,00 e uma vez o valor total dos tributos suspensos" em vermelho.
+> > > **Fonte:** nota `MATERIAS/P2 - Reforma Tributária.md:1626` (art. 82, II).
 
 ### 30/10
 

@@ -36,6 +36,8 @@ tags:
 - **Responsabilidade de sócios e administradores, de novo (arts. 134 e 135 do CTN) — caderno C05 DTRIB Ninja FCC do Guruja, jurisprudência (28/10/2026):** 3 dos 9 erros (#2635891, #2173405, #1147537), mais a responsabilidade do substituto no ICMS (#265176). É a 3ª vez no caderno (29/09, 22/10 e hoje). O que se repete: troquei a **causa** da responsabilidade. Inadimplemento, ciência do não pagamento ou condição de sócio **não bastam** (Súmula STJ 430; art. 146, III, da CF no RE 562.276); o que basta é excesso de poderes, infração de lei ou dissolução irregular, e na dissolução o que conta é quem administrava **na data dela** (Tema 981), não quem saiu regularmente (Tema 962). Antes de marcar, pergunte: **a alternativa responsabiliza por quê: pela condição de sócio, pelo inadimplemento ou por um ato do art. 135?**
 - **Imunidade recíproca e SV 52: marquei a alternativa mais abrangente nas duas (#3113680 e #2324328):** "tanto do ISS como do IPTU" e "alcança todas as situações". Padrão de comportamento, não só lacuna: a imunidade vale para o **patrimônio, a renda e os serviços ligados às finalidades essenciais** e para quem os usa **sem fim lucrativo** (SV 52 só do IPTU; Tema 385 afasta a arrendatária com fins lucrativos). Pergunta antes de marcar "todas": **quem usa o bem e para quê?**
 - **Jurisprudência, o que o cofre ainda não tem (28/10):** SV 12, Súmula 667 e ADI 4411 (taxas), SV 52, Tema 385 e RE 727.851 (imunidade), SV 31, Temas 962 e 981 do STJ, REsp 1.104.900 e REsp 1.347.627 (ônus da prova e legitimidade), REsp 887.585 (ICMS-ST). Conferi por busca de texto na nota, não por leitura completa: vale uma passada antes de absorver.
+- **Termo inicial da decadência sem pagamento antecipado (01/11, `/revisao`, chute):** marquei a contagem do fato gerador (regra do art. 150, § 4º, que só vale com pagamento antecipado sem dolo, fraude ou simulação) onde a conta é do 1º dia do exercício seguinte (art. 173, I). Terceira vez neste conceito (14/10, 26/10 e hoje). Antes de contar, pergunte: houve pagamento antecipado? Não houve: 1º dia do exercício seguinte. **Quarta vez ainda em 01/11 (`/revisao`, R4, certeza):** acertei a regra (1º dia do exercício seguinte) e errei a conta: marquei 31/12/2025 para fato gerador de 2019. A data final é 31/12 do ano do fato gerador + 5 (2019: 31/12/2024). Escreva as duas datas antes de comparar com o lançamento.
+- **Notificação de medida preparatória × interrupção (01/11, `/revisao`, R5):** marquei como falso que a notificação de medida preparatória antecipa a contagem da decadência (é verdadeiro) e deixei passar que o despacho que ordena a citação interrompe a decadência (falso, só a prescrição se interrompe). Mesma troca de 26/10. A notificação antecipa o termo inicial; não interrompe nada.
 
 ---
 
@@ -116,6 +118,105 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 01/11 12:30 · Direito Tributário · Treino de decadência e prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — sem pagamento antecipado, a decadência conta do 1º dia do exercício seguinte
+> > Fato gerador de tributo sujeito a lançamento ocorrido em 2018, sem pagamento antecipado e sem dolo. O prazo decadencial de cinco anos começa e termina, respectivamente, em:
+> >
+> > (A) <mark style="background:#affad1">01/01/2019 e 31/12/2023.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">na data do fato gerador de 2018 e cinco anos depois dela.</mark>
+> > (C) 01/01/2019 e 31/12/2024.
+> > (D) na data da constituição definitiva do crédito e cinco anos depois dela.
+> > (E) 01/01/2018 e 31/12/2022.
+> >
+> > **Marquei:** 🟥 B (chute `?`, com dúvida se a D servia) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Sem pagamento antecipado, a decadência conta do <mark style="background:#fff88f">1º dia do exercício seguinte</mark> ao do fato gerador (01/01/2019) e termina cinco anos depois (31/12/2023).
+> > >
+> > > **(B)** é a regra do pagamento antecipado sem dolo, fraude ou simulação (art. 150, § 4º, do CTN), que conta do fato gerador; aqui não houve pagamento. **(D)** é o termo inicial da **prescrição**: a decadência é o prazo para constituir o crédito, então não pode começar na constituição. **(C)** soma um ano a mais. **(E)** conta do exercício do fato gerador.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no mesmo conceito (14/10, 26/10 e hoje). A pergunta que decide: houve pagamento antecipado? Não houve (ou houve dolo, fraude ou simulação): art. 173, I, 1º dia do exercício seguinte. Houve, sem dolo: art. 150, § 4º, do fato gerador.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 173
+> > > Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+> > > I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
+> > > II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`, tabela) — o "1º dia do exercício seguinte" já está grifado em vermelho; nada novo a grifar.
+> > > **Fonte:** nota `MATERIAS/P2 - Direito Tributário.md:1910-1915` (tabela) e Lupa de prova do heading; literal no art. 173, I.
+>
+> > [!question]- 01/11 12:37 · Direito Tributário · Treino de decadência (estilo FCC, item ilustrativo, sem lastro de prova) — fato gerador de 2019 sem pagamento antecipado: o prazo fecha em 31/12/2024
+> > Fato gerador ocorrido em 20/06/2019, sem pagamento antecipado e sem dolo, fraude ou simulação. O lançamento de ofício foi feito em 10/03/2025. Quanto à decadência:
+> >
+> > (A) não ocorreu, pois o prazo só terminou em 20/06/2025.
+> > (B) <mark style="background:#affad1">ocorreu, pois o prazo terminou em 31/12/2024.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não ocorreu, pois o prazo terminou em 31/12/2025.</mark>
+> > (D) ocorreu, pois o prazo terminou em 20/06/2024.
+> > (E) não ocorreu, pois a decadência só começa com a constituição definitiva do crédito.
+> >
+> > **Marquei:** 🟥 C (certeza `!`, ilusão de saber, 4ª vez no conceito) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Sem pagamento antecipado, a decadência conta do <mark style="background:#fff88f">1º dia do exercício seguinte</mark> ao do fato gerador (01/01/2020) e fecha cinco anos depois, em <mark style="background:#fff88f">31/12/2024</mark>. O lançamento de 10/03/2025 veio depois, então a decadência ocorreu.
+> > >
+> > > **(C)** soma um ano a mais ("5 anos mais um", o excesso que a nota registra nas provas). **(D)** conta do fato gerador, que é a regra do pagamento antecipado sem dolo (art. 150, § 4º). **(A)** conta cinco anos da data do fato gerador e ignora o exercício seguinte. **(E)** a constituição definitiva é o marco da prescrição.
+> > >
+> > > Conta rápida, derivada da regra da nota: fato gerador no ano N, sem pagamento antecipado, fecha em 31/12 do ano N+5 (2018: 31/12/2023; 2019: 31/12/2024).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quarta vez no mesmo conceito (14/10, 26/10, simulado de hoje e esta rodada). Dessa vez você acertou a regra (1º dia do exercício seguinte) e errou a **conta**, passando um ano. A data final é sempre 31/12, nunca o aniversário do fato gerador nem um ano depois.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, art. 173
+> > > Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+> > > I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
+> > > II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`, tabela) — o "1º dia do exercício seguinte" já está grifado em vermelho; nada novo a grifar (o erro foi de conta, não de dispositivo).
+> > > **Fonte:** nota `MATERIAS/P2 - Direito Tributário.md:1910-1915` (tabela) e Lupa de prova do heading; literal no art. 173, I. A data final do exemplo é conta feita a partir da regra da nota e das datas do enunciado.
+>
+> > [!question]- 01/11 12:42 · Direito Tributário · Treino de decadência e prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — só a prescrição se interrompe; a decadência não
+> > Sobre decadência e prescrição no crédito tributário, assinale a **incorreta**.
+> >
+> > (A) O prazo de decadência é de cinco anos.
+> > (B) A decadência conta, em regra, do 1º dia do exercício seguinte àquele em que o lançamento poderia ter sido feito.
+> > (C) Anulado o lançamento por vício formal, o novo prazo conta da data em que a decisão anulatória se torna definitiva.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A notificação de medida preparatória indispensável ao lançamento antecipa a contagem do prazo decadencial.</mark>
+> > (E) <mark style="background:#affad1">O despacho do juiz que ordena a citação interrompe a decadência.</mark>
+> >
+> > **Marquei:** 🟥 D (média, sem marca, reincidente de 26/10) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A incorreta é a E: o despacho do juiz que ordena a citação interrompe a <mark style="background:#fff88f">prescrição</mark>; a decadência <mark style="background:#fff88f">não se interrompe</mark> (o campo da tabela é "—").
+> > >
+> > > A **(D)** é verdadeira: a notificação de medida preparatória indispensável ao lançamento <mark style="background:#fff88f">antecipa a contagem</mark> do prazo decadencial; não interrompe nada. **(A)**, **(B)** e **(C)** reproduzem a tabela da nota.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma troca de 26/10: tratei a notificação de medida preparatória como causa de interrupção. Ela **antecipa o termo inicial**; interromper é coisa da prescrição (despacho que ordena a citação, protesto, ato que constitua o devedor em mora, reconhecimento do débito).
+> >
+> > > [!quote]- 📜 Texto literal — CTN, arts. 173 e 174
+> > > Art. 173 O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+> > > I - do <mark style="background:rgba(255,0,0,0.25)">primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
+> > > II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> > >
+> > > Parágrafo único. O direito a que se refere este artigo extingue-se definitivamente com o decurso do prazo nele previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+> > >
+> > > Art. 174 A ação para a cobrança do crédito tributário prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva.
+> > >
+> > > Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A prescrição se interrompe</mark>:
+> > > I - pelo despacho do juiz que ordenar a citação em execução fiscal;
+> > > II - pelo protesto judicial ou extrajudicial;
+> > > III - por qualquer ato judicial que constitua em mora o devedor;
+> > > IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`, linhas "Termo inicial" e "Interrupção") — o "—" da interrupção e a "antecipação da contagem" já estão grifados em vermelho; nada novo a grifar.
+> > > **Fonte:** nota `MATERIAS/P2 - Direito Tributário.md:1910-1915` (tabela); literal nos arts. 173 e 174.
 
 ### 28/10
 

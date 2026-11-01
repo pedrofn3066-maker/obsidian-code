@@ -8,6 +8,60 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P2 - Direito Tributário · Decadência sem pagamento antecipado: 1º dia do exercício seguinte (art. 173, I) × fato gerador (art. 150, § 4º)
+> **Pergunta:** erro do simulado da `/revisao` (R3, chute): fato gerador de 2018 sem pagamento antecipado; marquei que o prazo começa no fato gerador. Fiquei em dúvida se "constituição definitiva" servia: não, é da prescrição.
+>
+> **Explicação do Tutor:**
+> Pergunte primeiro: houve ==pagamento antecipado==? Não houve (ou houve dolo, fraude ou simulação): a decadência conta do ==1º dia do exercício seguinte== (fato de 2018: de 01/01/2019 a 31/12/2023). Houve, sem dolo: conta-se do fato gerador (art. 150, § 4º). "Constituição definitiva" é o marco da ==prescrição==, nunca da decadência. Terceira vez neste conceito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Regra | Começa em |
+> > | --- | --- | --- |
+> > | **sem pagamento antecipado** (ou com dolo, fraude, simulação) | **art. 173, I** | **1º dia do exercício seguinte** |
+> > | pagamento antecipado, sem dolo, fraude ou simulação | art. 150, § 4º | data do fato gerador |
+> > | anulação do lançamento por vício formal | art. 173, II | data em que a decisão anulatória se torna definitiva |
+> > | **prescrição** | art. 174 | constituição definitiva do crédito |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`)
+> > **Seus erros:** [[ERRO DIREITO TRIBUTÁRIO#01/11]]
+
+> [!question]- 01/11/2026 · P2 - Direito Tributário · Decadência: a conta do prazo final (fato gerador de 2019 sem pagamento antecipado fecha em 31/12/2024)
+> **Pergunta:** erro da R4 da `/revisao` (certeza): fato gerador de 2019 sem pagamento antecipado, lançamento em 10/03/2025; marquei que o prazo terminou em 31/12/2025.
+>
+> **Explicação do Tutor:**
+> A regra você já sabe: sem pagamento antecipado a decadência começa no ==1º dia do exercício seguinte==. O erro foi a **conta**: o prazo fecha em ==31/12== do ano do fato gerador **mais 5**, nunca um ano depois disso. Fato de 2019: de 01/01/2020 a 31/12/2024; lançar em março de 2025 já é tarde. Quarta vez neste conceito: escreva as duas datas antes de comparar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fato gerador em | Começa em | Termina em |
+> > | --- | --- | --- |
+> > | 2018 | 01/01/2019 | 31/12/2023 |
+> > | **2019** | **01/01/2020** | **31/12/2024** |
+> > | regra (conta derivada da nota) | 1º dia do ano N+1 | 31/12 do ano N+5 |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`)
+> > **Seus erros:** [[ERRO DIREITO TRIBUTÁRIO#01/11]]
+
+> [!question]- 01/11/2026 · P2 - Direito Tributário · Notificação de medida preparatória antecipa a contagem da decadência; só a prescrição se interrompe
+> **Pergunta:** erro da R5 da `/revisao` (média): marquei como falso que a notificação de medida preparatória antecipa a contagem, e deixei passar que o despacho que ordena a citação interrompe a decadência.
+>
+> **Explicação do Tutor:**
+> Dois verbos diferentes: ==antecipar a contagem== (decadência: a notificação de medida preparatória indispensável ao lançamento) e ==interromper== (prescrição: despacho que ordena a citação, protesto, mora, reconhecimento do débito). A decadência ==não se interrompe==. Mesma troca de 26/10.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Efeito |
+> > | --- | --- |
+> > | **notificação de medida preparatória indispensável ao lançamento** | **antecipa a contagem da decadência** (não interrompe) |
+> > | despacho do juiz que ordena a citação | interrompe a **prescrição**; a decadência não se interrompe |
+> > | protesto, ato que constitua o devedor em mora, reconhecimento do débito | interrompem a prescrição |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1910-1915`)
+> > **Seus erros:** [[ERRO DIREITO TRIBUTÁRIO#01/11]]
+
 ### 13/10
 
 > [!question]- 13/10/2026 · P2 - Direito Tributário · Retenção de ISS: alíquota informada menor não exime (análise enxuta do lote 20)
