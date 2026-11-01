@@ -11,8 +11,8 @@ assuntos:
   - "Regimes de apuração (arts. 41 a 46)"
   - "Ressarcimento: prazos (art. 39, §§ 3º a 11)"
 slot:
-total: 10
-acertos: 8
+total: 11
+acertos: 9
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -24,6 +24,6 @@ obs: "Gerado de Questoes/Aula/2026-11-01.md pela /aula. Itens inéditos curtos, 
 ## Erros a revisar
 
 - Fiscalização: omissão de receita e presunções (art. 335) — 1/2
-- Exportações (arts. 79 a 83) — 1/2
+- Exportações (arts. 79 a 83) — 2/3
 
 Log completo: [[2026-11-01]] (`Questoes/Aula/`).
