@@ -8,6 +8,62 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P1 - Direito Financeiro · Ciência das Finanças × Direito Financeiro: mesmo objeto, momentos diferentes
+> **Pergunta:** erro da `/revisao` (rodada 2, sem marca): atribuí ao Direito Financeiro o estudo pré-jurídico, que é da Ciência das Finanças.
+>
+> **Explicação do Tutor:**
+> As duas têm o ==mesmo objeto== (a atividade financeira do Estado). A **Ciência das Finanças vem antes**: ==informa== a decisão com estudos econômicos e políticos. O **Direito Financeiro vem depois**: ==normatiza== com regras cogentes. A banca troca a definição de uma pela da outra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Ciência das Finanças | Direito Financeiro |
+> > | --- | --- | --- |
+> > | Momento | antes da lei | depois da decisão positivada |
+> > | Papel | informa (estudos econômicos e políticos) | normatiza (regras imperativas e cogentes) |
+> > | Objeto | atividade financeira do Estado | o mesmo |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70` e `:75`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
+
+
+> [!question]- 01/11/2026 · P1 - Direito Financeiro · Demonstrativo regionalizado acompanha o PLOA (CF, art. 165, § 6º)
+> **Pergunta:** erro da `/revisao` (rodada 2, sem marca): marquei a LDO como a peça que leva o demonstrativo regionalizado dos benefícios fiscais.
+>
+> **Explicação do Tutor:**
+> O demonstrativo regionalizado do efeito de isenções, anistias, remissões e subsídios acompanha o ==projeto de lei orçamentária (PLOA)==. No PPA, "regionalizado" aparece para as diretrizes, objetivos e metas. Segundo erro no ponto (11/10 marquei PPA).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Peça | O que é "regionalizado" |
+> > | --- | --- |
+> > | PPA (§ 1º) | diretrizes, objetivos e metas (despesas de capital e programas de duração continuada) |
+> > | **PLOA (§ 6º)** | **demonstrativo do efeito de benefícios fiscais sobre receitas e despesas** |
+> > | LDO | não leva esse demonstrativo |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] (`MATERIAS/P1 - Direito Financeiro.md:463`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
+
+
+> [!question]- 01/11/2026 · P1 - Direito Financeiro · Ciência das Finanças não se restringe a receitas e despesas
+> **Pergunta:** erro da `/aula` (lote 2, sem marca): em item de "assinale a incorreta", marquei uma afirmação verdadeira (a Ciência das Finanças estuda também aspectos políticos, econômicos e sociais) e deixei passar a falsa.
+>
+> **Explicação do Tutor:**
+> A Ciência das Finanças tem o ==mesmo objeto== do Direito Financeiro: ==receita, despesa, orçamento e crédito público==. A afirmação "se restringe a receitas e despesas" é a falsa. Estudar também aspectos políticos, econômicos e sociais é verdadeiro: é justamente por ser pré-jurídica e informativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Verdadeira? |
+> > | --- | --- |
+> > | Mesmo objeto do Direito Financeiro | sim |
+> > | **Se restringe a receitas e despesas** | **não** |
+> > | Estuda também aspectos políticos, econômicos e sociais | sim |
+> > | Informativa, sem obrigações cogentes | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
+
 ### 04/10
 
 > [!question]- 04/10/2026 · P1 - Direito Financeiro · PPA x LDO x LOA (Funções e Diferenças)

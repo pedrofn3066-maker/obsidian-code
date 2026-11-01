@@ -57,6 +57,62 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/11 08:19 · CASP · Treino de estoque × VPD paga antecipadamente (estilo FCC, item ilustrativo, sem lastro de prova) — material de consumo comprado para uso futuro é Estoques; só o serviço pago antecipadamente é VPD paga antecipadamente
+> > Em 30/12, a entidade pagou à vista material de expediente para uso no exercício seguinte e o aluguel de um veículo para o ano seguinte. No balanço de 31/12:
+> >
+> > (A) os dois pagamentos ficam em VPD paga antecipadamente.
+> > (B) <mark style="background:#affad1">o material fica em Estoques, e o aluguel em VPD paga antecipadamente.</mark>
+> > (C) o material fica em VPD paga antecipadamente, e o aluguel em Estoques.
+> > (D) os dois são VPD do exercício encerrado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">os dois têm só registro orçamentário, sem efeito patrimonial.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **Bem físico** comprado para uso futuro espera o consumo na conta **Estoques**; o que vai para **VPD paga antecipadamente** é o direito a um **serviço** futuro já pago (aluguel, seguro). Os dois pagamentos são fatos permutativos: o caixa sai e um ativo entra, e o patrimônio líquido não muda.
+> > >
+> > > **(E)** esquece que o pagamento à vista tem efeito patrimonial (sai caixa, entra ativo); só o empenho, sozinho, é orçamentário. **(A)** e **(C)** trocam as duas contas. **(D)** trata como VPD do exercício o que ainda não foi consumido.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (06/10, `ERRO CASP`, #3799022). A regra de bolso: **material = Estoques; serviço pago adiantado = VPD paga antecipadamente**, e a VPD só nasce quando há consumo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > - **Compra à vista de material de consumo** (expediente, limpeza) para uso no exercício seguinte → entra em **Estoques**, não em VPD paga antecipadamente.
+> > > - **Pagamento antecipado de serviço contínuo** (ex.: aluguel de veículo ou seguro para o ano seguinte) → entra no Ativo como VPD Paga Antecipadamente (fato permutativo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] (`MATERIAS/P2 - CASP.md:289` e `:290`) — grifei em vermelho "Estoques" e "fato permutativo".
+> > > **Fonte:** nota `MATERIAS/P2 - CASP.md:289-290` (MCASP 11ª ed., segundo a nota).
+>
+> > [!question]- 01/11 08:19 · CASP · Treino de variações patrimoniais (estilo FCC, item ilustrativo, sem lastro de prova) — apropriação mensal do 13º é VPD quantitativa diminutiva: nasce passivo sem ativo e reduz o PL
+> > A apropriação mensal do 13º salário, por competência, é:
+> >
+> > (A) variação qualitativa, porque não há saída de caixa no mês.
+> > (B) fato apenas orçamentário, sem lançamento patrimonial.
+> > (C) <mark style="background:#affad1">variação quantitativa diminutiva (VPD), que reduz o patrimônio líquido.</mark>
+> > (D) variação quantitativa aumentativa (VPA).
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">fato permutativo, sem efeito no patrimônio líquido.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na apropriação mensal nasce uma **obrigação (passivo) sem que entre nenhum bem (ativo)**: o patrimônio líquido diminui. Por isso é **VPD, variação quantitativa diminutiva** (`D 3.1.1 Remuneração a Pessoal - 13º / C 2.1.1.1 Pessoal a Pagar - 13º`).
+> > >
+> > > **(E)** chama de permutativo (que troca ativo por ativo, ou passivo por passivo, sem mexer no PL) o que muda o PL. **(A)** repete a confusão clássica: achar que sem saída de caixa é qualitativa. **(B)** ignora o lançamento patrimonial por competência. **(D)** inverte o sinal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do mesmo ponto (06/10, `ERRO CASP`, #2873974): achar que, sem caixa no meio, o fato não altera o patrimônio. Teste de 5 segundos: o lançamento usa conta da **classe 3 (VPD)** ou **4 (VPA)**? Então o PL mudou e a variação é **quantitativa**.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > | **Apropriação mensal de 13º salário** por competência | **Quantitativa diminutiva (VPD)** | `D 3.1.1 Remuneração a Pessoal - 13º` / `C 2.1.1.1 Pessoal a Pagar - 13º` (surge passivo sem ativo → reduz o PL) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Variação patrimonial]] (`MATERIAS/P2 - CASP.md:350`) — grifei em vermelho "Quantitativa diminutiva (VPD)".
+> > > **Fonte:** nota `MATERIAS/P2 - CASP.md:350` (MCASP 11ª ed., segundo a nota).
+
 ### 24/10
 
 > [!calendar]- 📅 24/10/2026 (1 dúvida · clique para expandir)

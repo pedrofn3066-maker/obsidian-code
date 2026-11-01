@@ -67,12 +67,12 @@ Em síntese, a Atividade Financeira do Estado consiste em:
 3) **Gestão** do orçamento em sentido amplo; e
 4) **Dispêndios/Gastos** com as atividades estatais.
 
-**Ciência das Finanças × Direito Financeiro** (doutrina: Harada; Petter — `ERRO DIREITO FINANCEIRO`, 26/10, #684163): ambos têm o **mesmo objeto** (a atividade financeira do Estado — receita, despesa, orçamento e crédito público), mas abordagens distintas:
+**Ciência das Finanças × Direito Financeiro** (doutrina: Harada; Petter — `ERRO DIREITO FINANCEIRO`, 26/10, #684163): ambos têm o **mesmo objeto** (a atividade financeira do Estado — <mark style="background:rgba(255,0,0,0.25)">receita, despesa, orçamento e crédito público</mark>), mas abordagens distintas:
 - **Ciência das Finanças:** disciplina <mark style="background:#fff88f">especulativa, pré-jurídica (pré-legislativa) e informativa</mark>, <span class="g-cond">não normativa</span> — estuda teoricamente a atividade financeira (inclusive aspectos políticos, econômicos e sociais) para informar o agente político antes da lei, sem impor obrigações cogentes ao contribuinte.
 - **Direito Financeiro:** disciplina <mark style="background:#fff88f">normativa e cogente</mark> — conjunto de normas jurídicas que regulam a atividade financeira do Estado após a escolha política do legislador.
 
 > [!tip]- Lupa: Ciência das Finanças × Direito Financeiro
-> **A ideia em uma frase:** mesmo objeto (atividade financeira do Estado), momentos diferentes — a Ciência das Finanças **informa** antes da lei; o Direito Financeiro **normatiza** na lei.
+> **A ideia em uma frase:** mesmo objeto (atividade financeira do Estado), momentos diferentes — <mark style="background:rgba(255,0,0,0.25)">a Ciência das Finanças **informa** antes da lei</mark>; <mark style="background:rgba(255,0,0,0.25)">o Direito Financeiro **normatiza** na lei</mark>.
 > **O passo a passo:** (1) o governante precisa decidir como financiar e gastar → a Ciência das Finanças fornece os estudos econômicos e políticos (pré-jurídica); (2) tomada a decisão e positivada na Constituição ou na lei → entra o Direito Financeiro, com regras imperativas e cogentes.
 > **O erro clássico:** a banca copia a definição de Direito Financeiro ("conjunto de normas sobre receitas, despesas, orçamento e crédito") e atribui à Ciência das Finanças, ou restringe o objeto da Ciência das Finanças apenas a receitas e despesas (exclui orçamento e crédito) (`ERRO DIREITO FINANCEIRO`, 26/10, #684163).
 
@@ -460,7 +460,7 @@ CF/88, Art. 165 §7º — <mark style="background:#fff88f">os orçamentos fiscal
 > **Como cobrou:** conceito — a certa diz: "programação estabelece que os planos e programas nacionais, regionais e setoriais previstos na Constituição serão elaborados em consonância com o plano plurianual e, exceto pelo …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q19]]
 
-**Demonstrativo regionalizado do efeito sobre receitas e despesas (art. 165, § 6º, CF):** acompanha o **projeto de lei orçamentária (PLOA)** — e <span class="g-cond">não</span> o PPA —, demonstrando o efeito decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336).
+**Demonstrativo regionalizado do efeito sobre receitas e despesas (art. 165, § 6º, CF):** acompanha o <mark style="background:rgba(255,0,0,0.25)">**projeto de lei orçamentária (PLOA)**</mark> — e <span class="g-cond">não</span> o PPA —, demonstrando o efeito decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336).
 
 > [!quote]- Texto literal: art. 165, § 6º, CF (`ERRO DIREITO FINANCEIRO`, 11/10, #3692336)
 > § 6º O <mark style="background:#fff88f">projeto de lei orçamentária</mark> será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.

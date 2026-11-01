@@ -95,6 +95,81 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 01/11 08:19 · Direito Financeiro · Treino de Ciência das Finanças × Direito Financeiro (estilo FCC, item ilustrativo, sem lastro de prova) — Ciência das Finanças e Direito Financeiro têm o mesmo objeto; a Ciência informa antes da lei e o Direito normatiza
+> > Sobre a Ciência das Finanças e o Direito Financeiro, é correto afirmar:
+> >
+> > (A) A Ciência das Finanças é o conjunto de normas cogentes sobre receita, despesa, orçamento e crédito público.
+> > (B) O objeto da Ciência das Finanças se restringe a receitas e despesas, sem orçamento e crédito.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O Direito Financeiro antecede a decisão do governante, fornecendo os estudos econômicos e políticos.</mark>
+> > (D) <mark style="background:#affad1">Ambos têm por objeto a atividade financeira do Estado: a Ciência das Finanças informa a decisão antes da lei, e o Direito Financeiro a normatiza.</mark>
+> > (E) Têm objetos distintos: a Ciência das Finanças estuda a atividade financeira; o Direito Financeiro, só o orçamento.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > As duas disciplinas olham para o **mesmo objeto**, a atividade financeira do Estado (receita, despesa, orçamento e crédito público), em momentos diferentes: a **Ciência das Finanças vem antes** e informa a decisão com estudos econômicos e políticos; o **Direito Financeiro vem depois** e normatiza, com regras imperativas e cogentes.
+> > >
+> > > **(C)** trocou os papéis: o estudo pré-jurídico é da Ciência, não do Direito. **(A)** deu a definição do Direito Financeiro à Ciência. **(B)** restringe o objeto da Ciência, tirando orçamento e crédito. **(E)** nega o objeto comum e encolhe o do Direito Financeiro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do mesmo ponto (26/10, `ERRO DIREITO FINANCEIRO`, #684163): a banca copia a definição de uma e atribui à outra. Fixe a ordem: **Ciência informa antes, Direito normatiza depois**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70`) — grifei em vermelho "informa" e "normatiza" na lupa.
+> > > **Fonte:** nota `MATERIAS/P1 - Direito Financeiro.md:70` (doutrina: Harada; Petter; sem texto literal de lei).
+>
+> > [!question]- 01/11 08:19 · Direito Financeiro · Treino de LOA, demonstrativo regionalizado (estilo FCC, item ilustrativo, sem lastro de prova) — demonstrativo regionalizado do efeito de benefícios fiscais acompanha o PLOA, não o PPA nem a LDO
+> > O demonstrativo regionalizado do efeito, sobre as receitas e despesas, de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia deve acompanhar:
+> >
+> > (A) o plano plurianual.
+> > (B) <mark style="background:#affad1">o projeto de lei orçamentária anual.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a lei de diretrizes orçamentárias.</mark>
+> > (D) o relatório resumido da execução orçamentária.
+> > (E) o relatório de gestão fiscal.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Esse demonstrativo acompanha o **projeto de lei orçamentária (PLOA)**: mostra o efeito dos benefícios fiscais sobre a receita e a despesa que a LOA vai prever. Não acompanha o PPA nem a LDO.
+> > >
+> > > **(C)** a LDO não é a peça que leva esse demonstrativo. **(A)** é a associação automática com "regionalizado", que no PPA vale para diretrizes, objetivos e metas. **(D)** e **(E)** são relatórios de execução e gestão, sem relação com esse dispositivo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segundo erro neste ponto, com distrator diferente (11/10 marquei PPA, hoje LDO). Ao ler "regionalizado" + "isenções/anistias", pergunte **qual peça é o projeto de lei** a que o demonstrativo se agrega: é a orçamentária.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > § 6º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia. (CF, art. 165, § 6º)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] (`MATERIAS/P1 - Direito Financeiro.md:463`) — grifei em vermelho "projeto de lei orçamentária (PLOA)".
+> > > **Fonte:** nota `MATERIAS/P1 - Direito Financeiro.md:463` e texto literal `:465` (CF, art. 165, § 6º).
+>
+> > [!question]- 01/11 08:37 · Direito Financeiro · Treino de Ciência das Finanças × Direito Financeiro (estilo FCC, item ilustrativo, sem lastro de prova) — Ciência das Finanças e Direito Financeiro têm o mesmo objeto; a Ciência informa antes da lei e o Direito normatiza
+> > Sobre a Ciência das Finanças e o Direito Financeiro, assinale a **incorreta**.
+> >
+> > (A) Ambas têm por objeto a atividade financeira do Estado.
+> > (B) <mark style="background:#affad1">A Ciência das Finanças se restringe a receitas e despesas, não alcançando orçamento e crédito público.</mark>
+> > (C) A Ciência das Finanças é informativa e não impõe obrigações cogentes ao contribuinte.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">A Ciência das Finanças estuda também aspectos políticos, econômicos e sociais da atividade financeira.</mark>
+> > (E) O Direito Financeiro regula a atividade financeira do Estado depois da escolha política do legislador.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (a incorreta)
+> > > A Ciência das Finanças **não se restringe** a receitas e despesas: tem o **mesmo objeto** do Direito Financeiro (receita, despesa, orçamento e crédito público). Por isso a (B) é a afirmação falsa.
+> > >
+> > > **(D)** é **verdadeira**: a Ciência das Finanças estuda a atividade financeira inclusive em seus aspectos políticos, econômicos e sociais. Você marcou uma afirmação certa num item que pedia a incorreta. **(A)**, **(C)** e **(E)** também são verdadeiras.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do ponto (26/10 e 01/11): a banca encolhe o objeto da Ciência das Finanças, deixando só receitas e despesas (é o "erro clássico" que a própria nota registra). Em item de **"assinale a incorreta"**, teste cada alternativa como verdadeira ou falsa antes de marcar: a que soa como "ampliação" (D) estava certa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) — grifei em vermelho "receita, despesa, orçamento e crédito público".
+> > > **Fonte:** nota `MATERIAS/P1 - Direito Financeiro.md:70-72` (doutrina: Harada; Petter; sem texto literal de lei).
+
 ### 26/10
 
 > [!calendar]- 📅 26/10/2026 (7 dúvidas · clique para expandir)

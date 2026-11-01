@@ -16,6 +16,21 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 01/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** Ciência das Finanças × Direito Financeiro (mesmo objeto; a Ciência informa antes, o Direito normatiza) e demonstrativo regionalizado acompanha o PLOA (rodada 2 do S1, 2 erros, reincidência).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+>   * **Assunto:** Ciência das Finanças não se restringe a receitas e despesas (lote 2 da /aula, 1 erro, 3ª vez no ponto).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Material de consumo para uso futuro é Estoques, não VPD paga antecipadamente; apropriação mensal do 13º é VPD quantitativa (rodada 2 do S1, 2 erros, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+
+> [!calendar]- 📅 31/10/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Lei 6.537/73: 10% com mínimo de 30 UPF-RS é de não emitir a saída; 5% com mínimo de 5 é de omitir o registro da entrada (rodada R1 da /revisao, 1 erro, chute, 3ª vez no ponto).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+
 > [!calendar]- 📅 30/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** EFD-ICMS/IPI: arquivo individualizado por estabelecimento (autonomia) e retificação exclusivamente por substituição integral (sem arquivo complementar) (lote 1 da /aula, 2 erros).

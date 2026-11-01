@@ -8,6 +8,46 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P2 - CASP · Material de consumo para uso futuro é Estoques; só o serviço pago adiantado é VPD paga antecipadamente
+> **Pergunta:** erro da `/revisao` (rodada 2, sem marca): marquei que os dois pagamentos à vista só têm registro orçamentário.
+>
+> **Explicação do Tutor:**
+> Pagar à vista não é só orçamentário: o caixa sai e entra um ativo, e o patrimônio líquido não muda (==fato permutativo==). **Material** para o exercício seguinte entra em ==Estoques==; **serviço** pago adiantado (aluguel, seguro) entra em ==VPD paga antecipadamente==. A VPD só nasce com o consumo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Conta | Natureza |
+> > | --- | --- | --- |
+> > | Compra à vista de material de consumo | Estoques | permutativa |
+> > | Pagamento adiantado de aluguel ou seguro | VPD paga antecipadamente | permutativa |
+> > | Consumo do material (saída do estoque) | VPD (consumo de material) | quantitativa diminutiva |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] (`MATERIAS/P2 - CASP.md:289` e `:290`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CASP#01/11]]
+
+
+> [!question]- 01/11/2026 · P2 - CASP · Apropriação mensal do 13º é VPD quantitativa diminutiva
+> **Pergunta:** erro da `/revisao` (rodada 2, sem marca): chamei a apropriação mensal do 13º de fato permutativo, sem efeito no patrimônio líquido.
+>
+> **Explicação do Tutor:**
+> A apropriação mensal gera ==passivo sem ativo==: o patrimônio líquido diminui. É ==VPD, variação quantitativa diminutiva==. Teste de 5 segundos: se o lançamento usa conta da classe 3 (VPD) ou 4 (VPA), o PL mudou e a variação é quantitativa, nunca permutativa nem qualitativa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fato | Classificação |
+> > | --- | --- |
+> > | **Apropriação mensal de 13º** | **Quantitativa diminutiva (VPD)** |
+> > | Reversão de provisão | Quantitativa aumentativa (VPA) |
+> > | Lançamento de tributos no fato gerador | Quantitativa aumentativa (VPA) |
+> > | Baixa de estoque por distribuição gratuita | Quantitativa diminutiva (VPD) |
+> > | Empenho de despesa | Apenas orçamentária |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - CASP#- Variação patrimonial]] (`MATERIAS/P2 - CASP.md:350`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CASP#01/11]]
+
+
 ### 24/10
 
 > [!question]- 24/10/2026 · P2 - CASP · Contrato oneroso × contrato a executar (lote 11 da `/aula`, estilo FCC)

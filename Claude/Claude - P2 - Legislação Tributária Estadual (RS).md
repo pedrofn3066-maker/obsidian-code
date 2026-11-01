@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 31/10
+
+> [!question]- 31/10/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS: emitir × registrar (Lei 6.537/73, art. 11, II, "d" e III, "b")
+> **Pergunta:** erro da `/revisao` (R1, chute): marquei 5% com mínimo de 5 UPF-RS para não emitir documento de saída não tributada ou isenta. É 10% com mínimo de 30.
+>
+> **Explicação do Tutor:**
+> **Não emitir** o documento de saída não tributada ou isenta custa ==10%== do valor, com mínimo de ==30 UPF-RS==. O 5% com mínimo de 5 UPF-RS é de quem **omite o registro** do documento de entrada. Terceira vez que o ponto cai: fixe "emitir = 10 e 30; registrar a entrada = 5 e 5".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Infração | Multa | Mínimo |
+> > | --- | --- | --- |
+> > | **II, "d": não emitir documento de saída não tributada ou isenta** | **10% do valor** | **30 UPF-RS** |
+> > | III, "b": omitir o registro de documento de entrada | 5% do valor | 5 UPF-RS |
+> > | III, "c": omitir o registro de documento de saída não tributada ou isenta | valor fixo | 10 UPF-RS |
+> > | IV, "a": omissão ou incorreção em guia informativa | 5% da diferença a menor | 30 UPF-RS |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`, `:7741` e `:7761`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#31/10]]
+
 ### 30/10
 
 > [!question]- 30/10/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS: só a saída sem documento (Lei 6.537/73, art. 11, II, "d")

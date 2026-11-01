@@ -17,7 +17,7 @@ tags:
 - **Quem decide e quem paga no ICMS da CF (26/10, caderno Guruja):** 4 erros seguidos no mesmo assunto. Misturei o instrumento (alíquotas **mínimas** só nas operações **internas**; interestadual e exportação são do Senado; o resto é lei complementar), o sujeito passivo do DIFAL (remetente quando o destinatário não é contribuinte; prestadora de serviço **não** é contribuinte do ICMS), a repartição do gás natural (como nas demais mercadorias, não meio a meio) e tratei "extrafiscal" como característica do ICMS. Antes de marcar, pergunte: qual **instrumento** (LC, resolução do Senado, convênio) e qual **sujeito** (origem, destino, remetente)?
 - **Quóruns da LC 24/75 (27/10, caderno C02 LTE Expert do Guruja):** 2 erros no mesmo assunto. Na questão do CONFAZ, neguei a revogação com 16 votos de 20 presentes (4/5 de 20 é exatamente 16); na FGV, aceitei "vigência por decreto das UFs presentes" (a vigência corre da publicação no DOU). Antes de calcular um quórum, pergunte: **conto sobre quem?** Reunir = maioria do total; conceder = unanimidade dos representados; revogar = 4/5 dos **presentes**.
 - **Número igual em janela diferente na Lei 6.537/73 (29/10, `/aula`):** duas vezes no mesmo heading. Troquei o 40% da privilegiada pelo 25% (que é da multa na Dívida Ativa e da desistência da impugnação) e o 25% da infração formal depois do 30º dia pelo 50% (a janela de até 30 dias). A lei repete os mesmos percentuais em lugares diferentes: antes de marcar, diga a **janela** (que infração, quando se paga) e só então o percentual. Repetiu na terceira rodada: parcelar em 36 vezes (20%) em vez da desistência da impugnação (25%, pagamento integral em 15 dias, sem outra redução).
-- **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração.
+- **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração. Terceira vez em 31/10 (`/revisao`): marquei 5% com mínimo de 5, o par da omissão do registro de entrada.
 
 ---
 
@@ -28,6 +28,36 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 31/10
+
+> [!calendar]- 📅 31/10/2026 (1 dúvida · clique para expandir)
+> > [!question]- 31/10 08:29 · Legislação Tributária Estadual (RS) · Treino de Lei 6.537/73, multas formais (estilo FCC, item ilustrativo, sem lastro de prova) — não emitir documento de saída não tributada ou isenta: 10% das mercadorias, mínimo de 30 UPF-RS
+> > No RS, a multa por não emitir documento fiscal de saída de mercadoria não tributada ou isenta é de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">5% do valor das mercadorias, mínimo de 5 UPF-RS.</mark>
+> > (B) <mark style="background:#affad1">10% do valor das mercadorias ou do preço do serviço, mínimo de 30 UPF-RS.</mark>
+> > (C) 10 UPF-RS por documento.
+> > (D) 10% do valor das mercadorias, sem mínimo.
+> > (E) 5% da diferença a menor, mínimo de 30 UPF-RS.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem deixa de emitir o documento fiscal de **saída** de mercadoria isenta ou não tributada paga <mark style="background:#fff88f">10% do valor das mercadorias ou do preço do serviço</mark>, com <mark style="background:#fff88f">mínimo de 30 UPF-RS</mark>.
+> > >
+> > > **(A)** é o par da **omissão do registro** do documento de entrada (5%, mínimo de 5 UPF-RS); o 5% também aparece em não exibir documentos no trânsito. **(C)** é o valor fixo de omitir o registro de documento de saída não tributada ou isenta. **(E)** é a guia informativa (5% da diferença a menor). **(D)** tira o mínimo, que é justamente o que marca essa alínea.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no mesmo ponto (29/10 errei o mínimo, 30/10 o percentual, hoje os dois, num chute). O par **10% + 30 UPF-RS** é de *não emitir* a saída; o par 5% + 5 UPF-RS é de *não registrar* a entrada. Emitir × registrar é o que separa as duas alíneas.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.537/73, art. 11, II, "d" e III, "b"
+> > > d) não emitir documento fiscal relativo à saída ou ao fornecimento de mercadorias, ou às prestações de serviços de transporte interestadual e intermunicipal e de comunicação, não tributadas ou isentas ou, ainda, se tributadas, quando o tributo tenha sido pago: multa equivalente a <mark style="background:rgba(255,0,0,0.25)">10% do valor das mercadorias ou do preço do serviço</mark>, <mark style="background:rgba(255,0,0,0.25)">não inferior a 30 UPF-RS</mark>: (Redação Lei 10.569/95)
+> > > b) omitir a registro documento fiscal de entrada ou de aquisição de mercadorias, cuja circulação posterior tenha sido tributada ou, se isenta ou não tributada, tenha sido realizada com documento fiscal: multa equivalente a 5% do valor das mercadorias, não inferior a 5 UPF-RS; (Redação Lei 8.694/88)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`, `:7741` e `:7761`) — o 10% e o mínimo de 30 UPF-RS já estão grifados em vermelho (29/10 e 30/10); nada novo a grifar.
+> > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`; texto literal `:7741` (art. 11, II, "d") e `:7761` (art. 11, III, "b").
 
 ### 30/10
 
@@ -1131,6 +1161,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 > >
 > >

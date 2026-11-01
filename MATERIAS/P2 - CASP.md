@@ -286,8 +286,8 @@ II - empresa controlada: sociedade cuja maioria do capital social com direito a 
 | 5. **Consumo** pelo setor | Patrimonial (**quantitativa — VPD**) | `D 3.3.1.1.1 Consumo de Material` / `C 1.1.5.6 Estoques - Almoxarifado` — **reduz o PL** |
 
 **VPD paga antecipadamente × Estoque** (`ERRO CASP`, 06/10, #3799022):
-- **Compra à vista de material de consumo** (expediente, limpeza) para uso no exercício seguinte → entra em **Estoques** (`D Estoques / C Caixa`), <span class="g-cond">não</span> em VPD paga antecipadamente.
-- **Pagamento antecipado de serviço contínuo** (ex.: aluguel de veículo ou seguro para o ano seguinte) → entra no Ativo como <mark style="background:#fff88f">VPD Paga Antecipadamente</mark> (`D VPD Paga Antecipadamente / C Caixa`, fato permutativo), sendo apropriada como VPD mês a mês conforme o uso (`D VPD / C VPD Paga Antecipadamente`).
+- **Compra à vista de material de consumo** (expediente, limpeza) para uso no exercício seguinte → entra em <mark style="background:rgba(255,0,0,0.25)">**Estoques**</mark> (`D Estoques / C Caixa`), <span class="g-cond">não</span> em VPD paga antecipadamente.
+- **Pagamento antecipado de serviço contínuo** (ex.: aluguel de veículo ou seguro para o ano seguinte) → entra no Ativo como <mark style="background:#fff88f">VPD Paga Antecipadamente</mark> (`D VPD Paga Antecipadamente / C Caixa`, <mark style="background:rgba(255,0,0,0.25)">fato permutativo</mark>), sendo apropriada como VPD mês a mês conforme o uso (`D VPD / C VPD Paga Antecipadamente`).
 
 > [!tip]- Lupa: por que estoque para uso futuro não é VPD paga antecipadamente
 > **A ideia em uma frase:** bem físico estocável (papel, produto de limpeza) espera o consumo na conta **Estoques**; o que vai para **VPD Paga Antecipadamente** é o direito a um serviço futuro já pago (aluguel, prêmio de seguro, assinatura).
@@ -347,7 +347,7 @@ Gabarito da questão: alienação = incorreta; caução = correta (enunciado nã
 | --- | --- | --- |
 | **Reversão de provisão** (ex.: riscos cíveis) | **Quantitativa aumentativa (VPA)** | `D 2.x.7 Provisões` / `C 4.9.7.1 Reversão de Provisões` (extingue passivo sem saída de ativo → sobe o PL) |
 | **Lançamento de tributos** (impostos, taxas, contribuição de melhoria) no fato gerador | **Quantitativa aumentativa (VPA)** | `D 1.1.2.1 Créditos Tributários a Receber` / `C 4.1.1.2 Impostos` |
-| **Apropriação mensal de 13º salário** por competência | **Quantitativa diminutiva (VPD)** | `D 3.1.1 Remuneração a Pessoal - 13º` / `C 2.1.1.1 Pessoal a Pagar - 13º` (surge passivo sem ativo → reduz o PL) |
+| **Apropriação mensal de 13º salário** por competência | <mark style="background:rgba(255,0,0,0.25)">**Quantitativa diminutiva (VPD)**</mark> | `D 3.1.1 Remuneração a Pessoal - 13º` / `C 2.1.1.1 Pessoal a Pagar - 13º` (surge passivo sem ativo → reduz o PL) |
 | **Baixa de estoque por distribuição gratuita** em evento | **Quantitativa diminutiva (VPD)** | `D 3.3.2 VPD Distribuição Gratuita` / `C 1.1.5 Estoques` (sai ativo sem passivo → reduz o PL) |
 | **Empenho de despesa** (ex.: serviços de TI) | **Apenas orçamentária** | Sem lançamento nas classes 1 a 4 (não é variação patrimonial nem qualitativa nem quantitativa) |
 

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-10-30
+atualizado: 2026-11-01
 ---
 
 # Agenda
@@ -242,3 +242,23 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (29/10, /aula)
 > **14 de 21** (67%) em 7 lotes, estilo FCC: 2/3, 1/3, 3/3, 2/3, 3/3, 1/3 e 2/3. Os 7 erros foram todos de chute: **número certo na situação errada** (25% × 40%, 50% × 25%, 20% × 25% e o 30 × 5 UPF-RS, duas vezes), **regra geral no lugar da exceção** (tributo declarado em guia) e **data "lógica" no lugar da da lei** (UPF-RS do mês anterior ao do Auto). Calibração no heading: certeza 6 de 6, sem marca 3 de 3, chute 5 de 12. Funcionou: depois do erro, as multas de 40/60/100%, a exceção do declarado, a janela de 25% da formal, a desistência e a base da multa no trânsito saíram certas. Grifos vermelhos na nota (linhas 7539 a 7925).
+
+## Direito Financeiro (Atividade financeira e peças do orçamento: PPA, LDO, LOA)
+
+**Treinado:** [[P1 - Direito Financeiro#A Atividade Financeira do Estado]], [[P1 - Direito Financeiro#LOA - Lei Orçamentária Anual (CF/1988 e Lei nº 4.320/1964)]] e [[P1 - Direito Financeiro#PPA - Plano Plurianual (CF/1988 e Lei nº 4.320/1964)]] (01/11) · **Caderno:** [[ERRO DIREITO FINANCEIRO#01/11]] (3 entradas)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **02/11**: Ciência das Finanças × Direito Financeiro, com um lote só de **"assinale a incorreta"** (testar cada alternativa como verdadeira ou falsa e ler até a E antes de marcar). Em **03/11** voltam o demonstrativo regionalizado (acompanha o projeto da LOA, não o PPA nem a LDO) e o PPA regionalizado, em ângulos novos. Ainda não treinado: Operação Especial × Projeto × Atividade e os princípios orçamentários (discriminação, orçamento bruto).
+
+> [!info]- Desempenho (01/11, /revisao e /aula)
+> **4 de 7** (57%) em 2 lotes, estilo FCC (rodada 2 da `/revisao`: 2 de 4; lote da `/aula`: 2 de 3). Padrões: associação automática ("regionalizado" = plano), termo trocado entre peças vizinhas (LDO no lugar do projeto da LOA) e leitura incompleta em item de "incorreta" (marquei uma alternativa verdadeira). Ciência × Direito: 3 erros em 26/10 e 01/11, ainda não dominado.
+
+## CASP (Variação patrimonial e estoque: enfoque orçamentário × patrimonial)
+
+**Treinado:** [[P2 - CASP#- Variação patrimonial]] e [[P2 - CASP#Exemplo — enfoque orçamentário × patrimonial]] (01/11) · **Caderno:** [[ERRO CASP#01/11]] (2 entradas)
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **03/11**: o 13º como VPD quantitativa, material (Estoques) × serviço pago adiantado (VPD paga antecipadamente) e a VPD só no consumo, em ângulos novos. Antes de marcar, a pergunta-teste: **o patrimônio líquido mudou?** (o caixa não decide). Ainda não treinado: reversão de provisão e lançamento de tributos (VPA), baixa de estoque por distribuição gratuita e o empenho como fato só orçamentário.
+
+> [!info]- Desempenho (01/11, /revisao e /aula)
+> **3 de 5** (60%) em 2 lotes, estilo FCC (rodada 2 da `/revisao`: 0 de 2; lote da `/aula`: 3 de 3). Os dois erros foram o mesmo critério trocado ("sem caixa = permutativo"); depois da explicação o lote saiu 3 de 3, mas nenhum conceito está dominado ainda (1 acerto cada).
