@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P1 - Direito Civil · Só a decadência admite prazo convencional
+> **Pergunta:** erro da `/revisao` (rodada 5): marquei que a decadência é sempre legal.
+>
+> **Explicação do Tutor:**
+> A ==prescrição é sempre legal== (art. 192): as partes não pactuam prazo. A ==decadência pode ser legal ou convencional==. Marcos: prescrição ==nasce da violação==; decadência ==nasce com o surgimento do direito==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Prescrição | Decadência |
+> > | --- | --- | --- |
+> > | Prazo | sempre legal | legal ou convencional |
+> > | Início | violação | surgimento do direito |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:605` e `:609`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CIVIL#01/11]]
+
 ### 26/10
 
 > [!question]- 26/10/2026 · Direito Civil · Prescrição: quem alega e em que grau (treino /aula)

@@ -82,6 +82,36 @@ _[...]_
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Direito Constitucional · Treino de Congresso Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — total de Deputados é fixado por lei complementar
+> > Sobre a composição e as deliberações do Congresso Nacional:
+> >
+> > (A) A Câmara é eleita pelo sistema majoritário, e o Senado, pelo proporcional.
+> > (B) Cada Estado elege dois Senadores, com mandato de quatro anos.
+> > (C) Os Territórios elegem quatro Deputados e um Senador.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O número total de Deputados é fixado na própria Constituição.</mark>
+> > (E) <mark style="background:#affad1">Salvo disposição constitucional em contrário, as deliberações de cada Casa são tomadas por maioria dos votos, presente a maioria absoluta de seus membros.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O número total de Deputados, e a representação por Estado e pelo DF, é <mark style="background:#fff88f">estabelecido por lei complementar</mark>, proporcionalmente à população. A CF fixa só o piso (8) e o teto (70). **(E)** é o quórum do art. 47. **(A)** inverte os sistemas: Câmara é proporcional, Senado é majoritário. **(B)** são três Senadores por Estado, com mandato de oito anos. **(C)** o Território elege quatro Deputados e nenhum Senador.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Casa | Sistema | Composição |
+> > > > > > | --- | --- | --- |
+> > > > > > | Câmara | proporcional | total por lei complementar; 8 a 70 por Estado |
+> > > > > > | Senado | majoritário | 3 por Estado e DF; mandato de 8 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o instrumento normativo: a CF delega à lei complementar o que a alternativa atribui à própria CF.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Do Congresso Nacional (arts. 44 a 47 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2153` e `:2159`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2153`, `:2159` (art. 45, §1º, e Lupa); baseado só na nota
+
 ### 27/10
 
 > [!calendar]- 📅 27/10/2026 (1 dúvida · clique para expandir)

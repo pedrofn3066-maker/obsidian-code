@@ -64,6 +64,39 @@ N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herd
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Fluência de Dados [BD] · Treino de ETL, transformação (estilo FCC, item ilustrativo, sem lastro de prova) — pivotamento é linhas em colunas; derretimento é o inverso
+> > Sobre as operações de transformação no ETL:
+> >
+> > (A) A junção cria novos valores por regra de negócio, a partir de valores já existentes.
+> > (B) A derivação une registros de fontes diferentes por um campo-chave.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O pivotamento transforma colunas em linhas.</mark>
+> > (D) <mark style="background:#affad1">O derretimento é o inverso do pivotamento e transforma colunas em linhas.</mark>
+> > (E) A agregação (GROUP BY) não admite função de contagem.
+> >
+> > **Marquei:** 🟥 C (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > <mark style="background:#fff88f">Pivotamento</mark> vira **linhas em colunas** (tabela dinâmica); o <mark style="background:#fff88f">derretimento</mark> faz o caminho de volta, **colunas em linhas**. A C e a D descrevem o mesmo movimento (colunas → linhas), e só o derretimento tem esse nome. **(A)** e **(B)** trocam junção (une por chave) e derivação (calcula valor novo). **(E)** erra: a agregação aceita soma, média, contagem, máximo e mínimo.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | O que faz |
+> > > | --- | --- |
+> > > | Pivotamento | linhas → colunas |
+> > > | **Derretimento** | colunas → linhas |
+> > > | Junção | une tabelas por chave |
+> > > | Derivação | aplica regra de negócio e gera valor novo |
+> > > | Agregação (GROUP BY) | agrupa; soma, média, contagem, máximo, mínimo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o **nome** da operação, não o efeito: a descrição "colunas em linhas" é verdadeira, mas pertence ao derretimento. Erro com certeza: releia a tabela da nota antes de refazer.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Transformação]] (`MATERIAS/P2 - Fluência de Dados BD.md:923` e `:924`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:921-925`; agregação: [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q19]]
+
 ### 22/10
 
 > [!calendar]- 📅 22/10/2026 (5 dúvidas · clique para expandir)

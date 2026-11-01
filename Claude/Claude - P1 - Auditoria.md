@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P1 - Auditoria · Amostragem estatística é recomendável com população homogênea
+> **Pergunta:** erro da `/revisao` (rodada 4, chute): marquei que a amostragem estatística é recomendável com itens heterogêneos.
+>
+> **Explicação do Tutor:**
+> Amostragem estatística funciona quando os itens se parecem entre si: ==população homogênea==. Com itens muito diferentes, uma amostra pequena pode não representar o todo, e a escolha pede outra técnica. A banca troca só ==homogêneo por heterogêneo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | População | Amostragem estatística |
+> > | --- | --- |
+> > | Homogênea | recomendável |
+> > | Heterogênea | menos adequada |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#- Amostragem em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:381`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#01/11]]
+
 ### 29/10
 
 > [!question]- 29/10 · SPED: usuários do sistema (Decreto nº 6.022/2007, art. 2º)

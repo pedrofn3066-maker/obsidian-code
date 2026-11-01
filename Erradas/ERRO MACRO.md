@@ -65,6 +65,38 @@ No balancete do Banco Central, quando temos **aumento na conta de reservas inte
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Macroeconomia · Treino de Balanço de Pagamentos (estilo FCC, item ilustrativo, sem lastro de prova) — exportação vai a crédito; importação, a débito
+> > Pelo método das partidas dobradas do balanço de pagamentos, lançam-se a **crédito**:
+> >
+> > (A) <mark style="background:#affad1">as exportações de bens e serviços.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as importações de bens e serviços.</mark>
+> > (C) o aumento de ativos de reserva.
+> > (D) as despesas.
+> > (E) a redução de obrigações.
+> >
+> > **Marquei:** 🟥 B (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">Exportação, receita, redução de ativos de reserva e aumento de obrigações</mark> vão a **crédito**; <mark style="background:#fff88f">importação, despesa, aumento de ativos de reserva e redução de obrigações</mark> vão a **débito**. Importação é saída de recursos: debita-se a operação e credita-se a conta de caixa (reservas). **(C)** aumento de reservas é débito. **(D)** despesa é débito. **(E)** redução de obrigações é débito.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito (C) | Débito (D) |
+> > > | --- | --- |
+> > > | exportações de bens e serviços | importação de bens e serviços |
+> > > | receitas | despesas |
+> > > | redução de ativos de reserva | aumento de ativos de reserva |
+> > > | aumento de obrigações | redução de obrigações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca embaralha as quatro linhas do quadro. Teste rápido: entrou recurso do exterior para o país por exportação, receita ou nova obrigação = crédito; saída ou perda de reserva = débito só quando a reserva aumenta, pois a contrapartida da exportação é a reserva subindo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:396`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:388-397` (Estratégia, cap. 12, p. 6-8); sem PDF-fonte no cofre, baseado só na nota
+
 ### 29/10
 
 > [!calendar]- 📅 29/10/2026 (2 dúvidas · clique para expandir)

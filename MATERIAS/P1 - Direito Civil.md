@@ -602,11 +602,11 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 > **O padrão:** a questão descreve três pretensões concretas e pede o prazo de cada uma; a alternativa certa separa 5 anos (dívida líquida em instrumento e honorários) de 3 anos (aluguéis), e as erradas embaralham esses números. (padrão de 1 prova, não confirmado)
 > **A armadilha:** o enunciado fala em "honorários profissionais devidos a um advogado", palavras que a tabela não usa; o distrator B põe os honorários em "dois anos" e a D põe os aluguéis em "cinco anos", com dívida líquida e honorários em "três anos".
 > **Como resolver:** a tabela da nota resolve: dívida líquida em instrumento público ou particular e pretensão dos profissionais liberais (o advogado entra aqui) estão na linha dos 5 anos; aluguéis de prédios urbanos ou rústicos estão na linha dos 3 anos. Os 10 anos aparecem na nota só para a dívida verbal, o que afasta a E.
-- A decadência pode ser **legal** (quando o prazo estiver previsto na lei) ou **convencional** (quando sua previsão decorrer de cláusula pactuada pelas partes em um contrato). Entretanto, **a prescrição é sempre legal**, pois o prazo prescricional não pode ser pactuado pelas partes (art. 192 do CC).
+- A decadência pode ser **legal** (quando o prazo estiver previsto na lei) ou <mark style="background:rgba(255,0,0,0.25)">**convencional** (quando sua previsão decorrer de cláusula pactuada pelas partes em um contrato)</mark>. Entretanto, **a prescrição é sempre legal**, pois o prazo prescricional não pode ser pactuado pelas partes (art. 192 do CC).
 
 ![](https://cdn.tecconcursos.com.br/img/teoria/fique-ligado.png)
 **INÍCIO DO PRAZO PRESCRICIONAL** ⇒ com a **violação do direito**
-**INÍCIO DO PRAZO DECADENCIAL** ⇒ com o **surgimento do direito**
+**INÍCIO DO PRAZO DECADENCIAL** ⇒ com o <mark style="background:rgba(255,0,0,0.25)">**surgimento do direito**</mark>
 
 ![](https://cdn.tecconcursos.com.br/img/teoria/importante.png)
 <font color="#ff0000">Pela prescrição se perde o direito de resolver a pendência judicialmente. </font>Todavia, <font color="#245bdb">o direito material em si permanece existindo</font>, só que sem proteção jurídica para solucioná-lo. Para exemplificar, temos aquele que paga uma dívida prescrita. Pelo fato da dívida ainda existir, aquele que pagou não pode pedir a restituição do valor.

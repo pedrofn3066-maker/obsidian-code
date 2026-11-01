@@ -80,6 +80,36 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Auditoria · Treino de Amostragem (estilo FCC, item ilustrativo, sem lastro de prova) — amostragem estatística é recomendável com população homogênea
+> > Sobre a amostragem em auditoria:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O emprego de amostragem estatística é recomendável quando os itens da população apresentam características heterogêneas.</mark>
+> > (B) A amostragem dispensa o planejamento dos procedimentos de auditoria.
+> > (C) A seleção da amostra deve considerar apenas o tamanho da população.
+> > (D) <mark style="background:#affad1">O emprego de amostragem estatística é recomendável quando os itens da população apresentam características homogêneas.</mark>
+> > (E) Toda amostra deve ser selecionada obrigatoriamente de forma aleatória.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Amostragem estatística pressupõe uma população de itens <mark style="background:#fff88f">homogêneos</mark>: com características parecidas, uma amostra representa bem o todo. **(A)** troca homogêneo por heterogêneo. **(B)** erra: a amostragem exige planejamento. **(C)** erra: a seleção considera o objetivo, as características da população e os riscos. **(E)** erra: nem toda amostra é aleatória.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | População | Amostragem estatística |
+> > > | --- | --- |
+> > > | **Homogênea** (itens parecidos) | recomendável: a amostra representa o todo |
+> > > | Heterogênea | menos adequada: a amostra pode não representar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca um adjetivo e mantém o resto da frase. Em amostragem, o par que cai é **homogêneo × heterogêneo**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Amostragem em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:381`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:381` (Auditoria Contábil: teoria e prática, 10ª ed., p. 110) e [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]]; baseado só na nota
+
 ### 30/10
 
 > [!calendar]- 📅 30/10/2026 (2 dúvidas · clique para expandir)

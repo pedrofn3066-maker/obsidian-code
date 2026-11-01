@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P1 - Macro Economia · Partidas dobradas do BP: exportação a crédito, importação a débito
+> **Pergunta:** erro da `/revisao` (rodada 3, com certeza): marquei importações de bens e serviços como lançamento a crédito.
+>
+> **Explicação do Tutor:**
+> No BP, o que **entra** como ganho do país (==exportação==, receita, nova obrigação) é ==crédito==; o que **sai** (==importação==, despesa) é ==débito==. As reservas seguem a lógica inversa da conta operacional: reserva que ==aumenta== é débito; reserva que ==diminui== é crédito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito (C) | Débito (D) |
+> > | --- | --- |
+> > | exportações | importações |
+> > | receitas | despesas |
+> > | redução de ativos de reserva | aumento de ativos de reserva |
+> > | aumento de obrigações | redução de obrigações |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:396`) · grifado em vermelho
+> > **Seus erros:** [[ERRO MACRO#01/11]]
+
 ### 29/10
 
 > [!question]- 29/10/2026 · Macroeconomia · Investimento externo não sobe as reservas por si só (treino de erro, lote 2)

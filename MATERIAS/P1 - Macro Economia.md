@@ -393,7 +393,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1654)
 
 | Lançamos a crédito (C) | Lançamos a débito (D) |
 | --- | --- |
-| exportações de bens e serviços | importação de bens e serviços |
+| <mark style="background:rgba(255,0,0,0.25)">exportações de bens e serviços</mark> | <mark style="background:rgba(255,0,0,0.25)">importação de bens e serviços</mark> |
 | receitas | despesas |
 | redução de ativos de reserva | aumento de ativos de reserva |
 | aumento de obrigações | redução de obrigações |

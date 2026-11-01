@@ -25,6 +25,24 @@ tags:
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** Material de consumo para uso futuro é Estoques, não VPD paga antecipadamente; apropriação mensal do 13º é VPD quantitativa (rodada 2 do S1, 2 erros, reincidência).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** Pivotamento é linhas em colunas; derretimento é o inverso (rodada R2 da /revisao, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** Partidas dobradas do BP: exportação a crédito, importação a débito (rodada R3 da /revisao, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Amostragem estatística é recomendável com população homogênea (rodada R4 da /revisao, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** Lei penal mais benéfica retroage mesmo com trânsito em julgado (rodada R5 da /revisao, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Só a decadência admite prazo convencional; marcos de início de prescrição e decadência (rodada R5 da /revisao, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Total de Deputados fixado por lei complementar, não pela CF (rodada R5 da /revisao, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
 
 > [!calendar]- 📅 31/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

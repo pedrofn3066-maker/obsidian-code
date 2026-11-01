@@ -71,6 +71,37 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência pode ser convencional; prescrição, só legal
+> > Sobre prescrição e decadência:
+> >
+> > (A) O prazo prescricional pode ser pactuado pelas partes em contrato.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A decadência é sempre legal, nunca convencional.</mark>
+> > (C) O prazo prescricional começa com o surgimento do direito, e o decadencial, com a violação.
+> > (D) <mark style="background:#affad1">O prazo prescricional começa com a violação do direito, e o decadencial, com o surgimento do direito.</mark>
+> > (E) Com a prescrição, extingue-se o próprio direito material do titular.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > <mark style="background:#fff88f">A prescrição começa com a violação do direito; a decadência, com o surgimento do direito.</mark> **(B)** erra: a decadência pode ser legal ou convencional, e só a prescrição é sempre legal. **(A)** o prazo prescricional não pode ser pactuado (art. 192). **(C)** inverte os dois marcos. **(E)** com a prescrição perde-se a pretensão, o direito material permanece, sem proteção.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | | Prescrição | Decadência |
+> > > > > > | --- | --- | --- |
+> > > > > > | Fonte do prazo | sempre legal | legal ou convencional |
+> > > > > > | Início | violação do direito | surgimento do direito |
+> > > > > > | O que se perde | a pretensão | o direito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte qual dos dois admite convenção, e troca os marcos de início. Só a decadência admite prazo pactuado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:605` e `:609`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:605-609` (resumo TEC); baseado só na nota
+
 ### 26/10
 
 > [!calendar]- 📅 26/10/2026 (5 dúvidas · clique para expandir)

@@ -73,6 +73,38 @@ Art. 107 - Extingue-se a punibilidade:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 · Direito Penal · Treino de lei penal no tempo (estilo FCC, item ilustrativo, sem lastro de prova) — lei mais benéfica retroage mesmo com trânsito em julgado
+> > Sobre a sucessão de leis penais no tempo:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A lei posterior que favorece o agente não se aplica a fatos já decididos por sentença transitada em julgado.</mark>
+> > (B) A lei posterior que piora a situação do réu retroage se o fato ainda não foi julgado.
+> > (C) <mark style="background:#affad1">A lei posterior que deixa de considerar o fato como crime faz cessar a execução e os efeitos penais da sentença condenatória.</mark>
+> > (D) O julgador pode combinar partes benéficas de leis sucessivas, formando um terceiro regime.
+> > (E) Fato praticado durante a *vacatio legis* de lei mais benéfica já se submete a ela.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">A lei posterior que de qualquer modo favorece o agente aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.</mark> A alternativa C descreve a *abolitio criminis*: cessam a execução e os efeitos penais da condenação. **(B)** a lei que piora é irretroativa. **(D)** é vedada a combinação de leis (*lex tertia*, Súmula 501 do STJ). **(E)** durante a *vacatio legis* vale a lei anterior.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Hipótese | Efeito |
+> > > > > > | --- | --- |
+> > > > > > | *Abolitio criminis* | cessam execução e efeitos penais da condenação |
+> > > > > > | *Novatio legis in mellius* | retroage, ainda que haja trânsito em julgado |
+> > > > > > | *Novatio legis in pejus* | irretroativa |
+> > > > > > | *Novatio legis* incriminadora | irretroativa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A coisa julgada não bloqueia a lei mais benéfica. A banca descreve a *abolitio criminis* (fim da punibilidade) como se fosse o único caso e põe a *novatio in mellius* como se parasse no trânsito em julgado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] (`MATERIAS/P1 - Penal.md:64` e `:82`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:64`, `:82` (texto literal do art. 2º do CP, Planalto); baseado só na nota
+
 ### 26/10
 
 > [!calendar]- 📅 26/10/2026 (4 dúvidas · clique para expandir)

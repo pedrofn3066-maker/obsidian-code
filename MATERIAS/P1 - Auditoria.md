@@ -378,7 +378,7 @@ Resumo tec:
 > **Como cobrou:** conceito — a certa é "(C) a seleção da amostra deve considerar o objetivo do procedimento, as características da população e os riscos relacionados ao objeto examinado". As erradas trocam a regra: "(A) a amostragem dispensa o planejamento dos procedimentos de auditoria", "(B) toda amostra deve obrigatoriamente ser selecionada de forma aleatória", "(D) a amostragem somente pode ser utilizada em auditoria independente" e "(E) … com certeza absoluta, sobre toda a população". A nota cobre as características da população (A7), não os demais itens.
 > **Lastro:** PDF p. 20 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q154]]
 
-> O emprego de amostragem estatística é recomendável quando os itens da população apresentam características homogêneas. [Auditoria Contábil: teoria e prática. 10ª ed. São Paulo: Atlas, 2016, p.110]
+> O emprego de amostragem estatística é recomendável quando os itens da população apresentam características <mark style="background:rgba(255,0,0,0.25)">homogêneas</mark>. [Auditoria Contábil: teoria e prática. 10ª ed. São Paulo: Atlas, 2016, p.110]
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q56 (gab. C · preliminar)
 > **Trecho usado:** "O emprego de amostragem estatística é recomendável quando os itens da população apresentam características homogêneas"

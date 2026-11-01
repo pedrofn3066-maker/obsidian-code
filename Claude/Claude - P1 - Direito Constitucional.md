@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · P1 - Direito Constitucional · Total de Deputados é fixado por lei complementar
+> **Pergunta:** erro da `/revisao` (rodada 5): marquei que o número total de Deputados é fixado na própria CF.
+>
+> **Explicação do Tutor:**
+> A CF fixa só o ==piso de 8 e o teto de 70== por Estado. O ==total de Deputados== e a distribuição por Estado ficam para ==lei complementar==. O quórum do art. 47 é a regra residual: ==maioria dos votos, presente a maioria absoluta==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Casa | Sistema | Composição |
+> > | --- | --- | --- |
+> > | Câmara | proporcional | total por lei complementar |
+> > | Senado | majoritário | 3 por Estado, 8 anos |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#Do Congresso Nacional (arts. 44 a 47 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2153` e `:2159`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#01/11]]
+
 ### 27/10
 
 > [!question]- 27/10/2026 · P1 - Direito Constitucional · IPI-exportações: 10% é a fatia, 20% é o teto por Estado (erro da /aula, lote 4)

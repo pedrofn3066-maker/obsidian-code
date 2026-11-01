@@ -920,8 +920,8 @@ Pode impactar negativamente o desempenho do sistema de origem quando mal planeja
 | Operação | O que faz |
 | --- | --- |
 | **Agregação** (GROUP BY) | agrupa dados por variável(is); funções: soma, média, contagem, máximo, mínimo |
-| **Pivotamento** | transforma linhas em colunas (tabela dinâmica) |
-| **Derretimento** | inverso do pivotamento — colunas em linhas |
+| **Pivotamento** | transforma <mark style="background:rgba(255,0,0,0.25)">linhas em colunas</mark> (tabela dinâmica) |
+| **Derretimento** | inverso do pivotamento — <mark style="background:rgba(255,0,0,0.25)">colunas em linhas</mark> |
 | **Junção** | combina tabelas por chaves (JOIN) |
 | **Normalização** | ajusta a escala dos dados (ex.: 0 a 1) ou a estrutura em bancos |
 
