@@ -64,6 +64,67 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/11 · Fluência de Dados [CD] · Treino de regras de associação (estilo FCC, item ilustrativo, sem lastro de prova) — suporte é simétrico, confiança não; FP-Growth não gera candidatos
+> > Sobre as medidas de relevância das regras de associação, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">o suporte de X → Y é igual ao de Y → X, mas a confiança das duas regras pode diferir.</mark>
+> > (B) a confiança de X → Y usa como denominador o total de transações da base.
+> > (C) o suporte mede a probabilidade de Y ser comprado dado que X foi comprado.
+> > (D) as regras de associação são uma tarefa de aprendizado supervisionado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o FP-Growth gera explicitamente os conjuntos candidatos a cada nível, como o Apriori.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O <mark style="background:#fff88f">suporte</mark> conta as transações que têm X **e** Y, então a regra de ida e a de volta têm o mesmo suporte. A <mark style="background:#fff88f">confiança</mark> divide pelas transações que têm o antecedente, e esse denominador muda quando a regra se inverte. **(B)** erra o denominador (é só quem levou X, não a base toda); **(C)** descreve a confiança, não o suporte; **(D)** erra: é tarefa não supervisionada; **(E)** troca as máquinas: quem gera candidatos a cada nível é o Apriori, e o FP-Growth <mark style="background:rgba(255,0,0,0.25)">não gera candidatos</mark> (usa a FP-Tree e, em geral, duas leituras da base).
+> > >
+> > > > [!example]- 🧩 Quadro
+> > > > | Item | Apriori | FP-Growth |
+> > > > | --- | --- | --- |
+> > > > | Candidatos | gera a cada nível | **não gera** |
+> > > > | Estrutura | listas de candidatos | FP-Tree |
+> > > > | Leituras da base | várias, uma por nível | em geral duas |
+> > >
+> > > > [!warning] ⚠️ Pegadinha da banca
+> > > > A banca põe uma característica do Apriori na boca do FP-Growth ("gera candidatos") e inverte o que muda ao virar a regra. Foi chute: antes de marcar, pergunte "quem gera candidatos?".
+> > >
+> > > > [!info] 🔗 Na matéria
+> > > > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] (`MATERIAS/P2 - Fluência de Dados CD.md:699`; lupa em `:707`) · grifado em vermelho
+> > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:684-711`
+>
+> > [!question]- 01/11 · Fluência de Dados [CD] · Treino de pré-processamento (estilo FCC, item ilustrativo, sem lastro de prova) — discretização transforma contínuo em faixas; normalização só muda a escala
+> > Converter o atributo numérico "renda mensal" em faixas (baixa, média e alta) é uma operação de pré-processamento chamada
+> >
+> > (A) <mark style="background:#affad1">discretização.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">normalização.</mark>
+> > (C) imputação.
+> > (D) agregação.
+> > (E) redução de dimensionalidade.
+> >
+> > **Marquei:** 🟥 B (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">Discretização</mark> faz o atributo contínuo virar categorias ou faixas. <mark style="background:#fff88f">Normalização</mark> só põe os valores numa escala comum (Min-Max, Z-Score) e eles continuam numéricos, por isso a palavra "numérico" no enunciado não decide: o que decide é o resultado, "faixas". **(C)** imputação preenche valor ausente; **(D)** agregação soma, tira média ou conta e muda a granularidade; **(E)** redução de dimensionalidade tira atributos.
+> > >
+> > > > [!example]- 🧩 Quadro
+> > > > | Operação | O que faz |
+> > > > | --- | --- |
+> > > > | **Discretização** | contínuo → categorias ou faixas |
+> > > > | Normalização | escala comum (Min-Max, Z-Score) |
+> > > > | Imputação | estima valor ausente |
+> > > > | Agregação | soma, média, contagem; muda a granularidade |
+> > > > | Redução de dimensionalidade | menos atributos, preservando os relevantes |
+> > >
+> > > > [!warning] ⚠️ Pegadinha da banca
+> > > > O enunciado cita um atributo "numérico" e puxa a normalização, mas o produto da operação é categórico. Foi chute: leia o que sai (faixas), não o que entra.
+> > >
+> > > > [!info] 🔗 Na matéria
+> > > > [[P2 - Fluência de Dados CD#Bloco B: Data mining, CSV, XML, JSON, CRISP-DM]] (`MATERIAS/P2 - Fluência de Dados CD.md:356`; também `:305`, onde a nota a trata como parte da redução, e `:314`, na transformação do KDD) · grifado em vermelho
+> > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:305` e `:352-357`
+
 ### 07/10
 
 > [!calendar]- 📅 07/10/2026 (9 dúvidas · clique para expandir)

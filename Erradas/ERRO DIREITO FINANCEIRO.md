@@ -169,6 +169,34 @@ Art. 9o: Se verificado, ao final de um bimestre, que a realização da receita 
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) — grifei em vermelho "receita, despesa, orçamento e crédito público".
 > > > **Fonte:** nota `MATERIAS/P1 - Direito Financeiro.md:70-72` (doutrina: Harada; Petter; sem texto literal de lei).
+> >
+> > [!question]- 01/11 · Direito Financeiro · Treino de ciclo orçamentário (estilo FCC, item ilustrativo, sem lastro de prova) — RREO: Poder Executivo, até 30 dias após cada bimestre
+> > Quanto ao relatório resumido da execução orçamentária, a Constituição Federal determina que
+> >
+> > (A) <mark style="background:#affad1">o Poder Executivo o publique até trinta dias após o encerramento de cada bimestre.</mark>
+> > (B) o Poder Executivo o publique mensalmente.
+> > (C) o respectivo Poder o publique até trinta dias após o encerramento de cada bimestre.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o Poder Executivo o publique até trinta dias após o encerramento de cada quadrimestre.</mark>
+> > (E) o Tribunal de Contas o publique até trinta dias após o encerramento de cada bimestre.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O relatório resumido da execução orçamentária (RREO) é publicado pelo <mark style="background:#fff88f">Poder Executivo</mark>, <span class="g-prazo">até 30 dias</span> após o encerramento de cada <mark style="background:#fff88f">bimestre</mark>. **(D)** troca a periodicidade: quadrimestral é a do Relatório de Gestão Fiscal (RGF), não a do RREO. **(B)** erra a periodicidade (não é mensal). **(C)** erra o sujeito: na literalidade da CF o sujeito é o Poder Executivo, não "o respectivo Poder". **(E)** põe o Tribunal de Contas, que fiscaliza, mas não publica o RREO.
+> > >
+> > > > [!example]- 🧩 Quadro
+> > > > | | RREO | RGF |
+> > > > | --- | --- | --- |
+> > > > | Periodicidade | **bimestral** | quadrimestral |
+> > > > | Publicação | até **30 dias** após o bimestre | até 30 dias após o período |
+> > > > | Sujeito (CF, art. 165, § 3º) | **Poder Executivo** | titulares dos Poderes e órgãos do art. 20 (LRF) |
+> > >
+> > > > [!warning] ⚠️ Pegadinha da banca
+> > > > A banca troca a **periodicidade** do RREO pela do RGF (quadrimestre) e, na literalidade da CF, o **sujeito** ("o respectivo Poder"). Foi chute: associe RREO a bimestre.
+> > >
+> > > > [!info] 🔗 Na matéria
+> > > > [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]] (`MATERIAS/P1 - Direito Financeiro.md:588` e `:592`) · grifado em vermelho
+> > > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:588-596` e `:1670-1673` (RREO × RGF); `MATERIAS/P1 - Direito Constitucional.md:3397`
 
 ### 26/10
 

@@ -8,6 +8,43 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 01/11
+
+> [!question]- 01/11/2026 · Direito Administrativo · Defesa do agente é a critério dele, e não vale com dolo provado (treino /aula)
+> **Pergunta:** Como funciona a representação do agente pela advocacia pública (art. 10 da Lei 14.133).
+>
+> **Explicação do Tutor:**
+> A defesa é uma <span class="g-comp">faculdade do agente</span>: <mark style="background:#fff88f">a critério do agente público</mark> ele pede ou não; a Administração não impõe. Só vale se ele seguiu <span class="g-cond">estritamente o parecer jurídico</span> e <span class="g-cond">some</span> com prova de ilícito doloso nos autos. Você leu "promoverá" como obrigação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra | Armadilha |
+> > | --- | --- | --- |
+> > | Quem decide | <mark style="background:#fff88f">o agente</mark> | "a Administração impõe" |
+> > | Condição | ato com estrita observância de parecer jurídico | qualquer ato |
+> > | Dolo provado nos autos | <span class="g-cond">não se aplica</span> | "cabe mesmo assim" |
+> > | Agente que saiu do cargo | <span class="g-cond">vale também</span> | "cessa na saída" |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]] (`MATERIAS/P1 - Direito Administrativo.md:2143`)
+> > **Seus erros:** [[ERRO DIREITO ADMINISTRATIVO#01/11]]
+
+> [!question]- 01/11/2026 · Direito Administrativo · Garantia adicional: gatilho de 85%, base é o orçado (treino /aula)
+> **Pergunta:** Qual o valor da garantia adicional quando a proposta de obra fica abaixo de 85% do orçado.
+>
+> **Explicação do Tutor:**
+> O 85% é só o <span class="g-num">gatilho</span>. A garantia adicional é <mark style="background:#fff88f">orçado − proposta</mark>: R$ 2,0 mi − R$ 1,6 mi = <span class="g-num">R$ 400 mil</span>. Você mediu a diferença até os 85% (R$ 100 mil), que é o erro clássico. Abaixo de <span class="g-num">75%</span> a proposta nem fica de pé.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Proposta / orçado | Efeito | Garantia adicional |
+> > | --- | --- | --- |
+> > | 85% ou mais | segue | nenhuma |
+> > | 75% a 85% | segue | <mark style="background:#fff88f">orçado − proposta</mark> |
+> > | abaixo de 75% | <span class="g-cond">inexequível</span> | — (desclassificada) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] (`MATERIAS/P1 - Direito Administrativo.md:2833`, lupa `:2875-2880`)
+> > **Seus erros:** [[ERRO DIREITO ADMINISTRATIVO#01/11]]
+
 ### 25/10
 
 > [!question]- 25/10/2026 · Direito Administrativo · TCU: primeiro assina prazo, depois susta o ato (treino /aula)

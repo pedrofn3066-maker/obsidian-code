@@ -64,6 +64,23 @@ tags:
 > > **Onde está:** [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) · grifado em vermelho
 > > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
 
+[!question]- 01/11/2026 · P1 - Direito Financeiro · RREO: Poder Executivo, bimestral, até 30 dias (a periodicidade quadrimestral é do RGF)
+**Pergunta:** erro da `/absorver-caderno` (lote T16, chute): marquei que o RREO sai até 30 dias após cada quadrimestre.
+>
+> **Explicação do Tutor:**
+> O ==RREO== é do ==Poder Executivo== e sai ==a cada bimestre==, até <span class="g-prazo">30 dias</span> depois dele. O ==quadrimestre== é a periodicidade do RGF, outro relatório.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | RREO | RGF |
+> > | --- | --- | --- |
+> > | Periodicidade | bimestral | quadrimestral |
+> > | Publicação | até 30 dias após o bimestre | até 30 dias após o período |
+> > | Sujeito na CF | Poder Executivo | titulares dos Poderes e órgãos do art. 20 (LRF) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Financeiro#- Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)]] (`MATERIAS/P1 - Direito Financeiro.md:588`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO FINANCEIRO#01/11]]
+
 ### 04/10
 
 > [!question]- 04/10/2026 · P1 - Direito Financeiro · PPA x LDO x LOA (Funções e Diferenças)

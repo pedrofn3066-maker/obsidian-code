@@ -353,7 +353,7 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 | --- | --- |
 | Redução de dimensionalidade | menos atributos, preservando os relevantes |
 | Normalização numérica | escala comum (Min-Max, Z-Score) |
-| Discretização | atributos contínuos viram categorias ou faixas |
+| Discretização | <mark style="background:rgba(255,0,0,0.25)">atributos contínuos viram categorias ou faixas</mark> |
 | Agregação | soma, média, contagem; muda a granularidade |
 
 *(p. 81-82)*
@@ -696,7 +696,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 | Critério | Apriori | FP-Growth |
 | --- | --- | --- |
 | Busca | em largura (nível a nível) | em profundidade |
-| Candidatos | gera explicitamente a cada nível | <mark>não gera candidatos</mark> |
+| Candidatos | gera explicitamente a cada nível | <mark><mark style="background:rgba(255,0,0,0.25)">não gera candidatos</mark></mark> |
 | Estrutura | listas de transações e candidatos | **FP-Tree** (árvore de padrões frequentes) |
 | Leituras da base | múltiplas (uma por nível) | normalmente **duas** |
 | Memória e eficiência | alto consumo; baixa eficiência em bases densas | estrutura compacta; adequado a bases grandes e densas |

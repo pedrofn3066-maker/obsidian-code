@@ -77,6 +77,72 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/11 15:06 · Direito Administrativo · Treino de defesa do agente (estilo FCC, item ilustrativo, sem lastro de prova) — representação pela advocacia pública é a critério do agente
+> > Autoridade que participou de licitação precisa se defender por ato praticado com estrita observância de parecer jurídico. A representação pela advocacia pública:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é obrigatória, e a Administração pode impô-la mesmo contra a vontade do agente.</mark>
+> > (B) cabe ainda que haja provas de ilícito doloso nos autos, desde que o agente ocupe o cargo.
+> > (C) <mark style="background:#affad1">fica a critério do agente público e não se aplica quando há provas de ilícito doloso.</mark>
+> > (D) abrange somente a defesa judicial, excluídas a esfera administrativa e a controladora.
+> > (E) cessa quando o agente deixa o cargo, emprego ou função em que praticou o ato.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A defesa pela advocacia pública é uma **faculdade do agente**: ele escolhe se quer ser representado (<mark style="background:#fff88f">a critério do agente público</mark>), e a Administração não impõe. Vale quando o ato seguiu <span class="g-cond">estritamente</span> o parecer jurídico e <span class="g-cond">não vale</span> se há prova de ilícito doloso nos autos.
+> > >
+> > > **(A)** o agente decide; ninguém impõe a defesa. **(B)** com prova de dolo a regra não se aplica. **(D)** a lei cobre a esfera administrativa, a controladora e a judicial. **(E)** vale também depois que ele deixa o cargo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você leu "a advocacia pública promoverá" como dever imposto. A frase tem uma condição no meio, "a critério do agente público": quem decide é ele. A banca troca o sujeito da escolha (agente × Administração).
+> >
+> > > [!quote]- 📜 Texto literal — Lei nº 14.133/2021, art. 10 (PDF p.1; `MATERIAS/P1 - Direito Administrativo.md:2201-2206`)
+> > > Art. 10. Se as autoridades competentes e os servidores públicos [...] precisarem defender-se nas esferas administrativa, controladora ou judicial em razão de ato praticado com estrita observância de orientação constante em parecer jurídico [...], a advocacia pública promoverá, <span class="g-cond">a critério do agente público</span>, sua representação judicial ou extrajudicial.
+> > > § 1º Não se aplica o disposto no caput deste artigo quando: [...] II - <span class="g-cond">provas da prática de atos ilícitos dolosos</span> constarem nos autos do processo administrativo ou judicial.
+> > > § 2º Aplica-se o disposto no caput deste artigo inclusive na hipótese de o agente público <span class="g-cond">não mais ocupar o cargo</span>, emprego ou função em que foi praticado o ato questionado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]
+> > >
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2143` · texto literal `:2201-2206` · PDF da Lei 14.133/2021, p.1. O lastro é o dispositivo, não o item.
+>
+> > [!question]- 01/11 15:06 · Direito Administrativo · Treino de garantia adicional na proposta abaixo de 85% (estilo FCC, item ilustrativo, sem lastro de prova) — a garantia é a diferença entre o orçado e a proposta
+> > Uma obra foi orçada em R$ 2.000.000,00. O vencedor apresentou proposta exequível de R$ 1.600.000,00. Nos termos da Lei nº 14.133/2021, a Administração
+> >
+> > (A) não exige garantia adicional, pois a proposta supera 75% do valor orçado.
+> > (B) desclassifica a proposta, por ser inferior a 85% do valor orçado.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">exige garantia adicional de R$ 100.000,00, correspondente à diferença entre 85% do orçado e a proposta.</mark>
+> > (D) <mark style="background:#affad1">exige garantia adicional de R$ 400.000,00, equivalente à diferença entre o valor orçado e a proposta.</mark>
+> > (E) exige garantia adicional de R$ 200.000,00, correspondente a 10% do valor orçado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Em obra e serviço de engenharia, proposta <span class="g-num">abaixo de 85%</span> do orçado obriga o vencedor a dar <mark style="background:#fff88f">garantia adicional igual à diferença entre o orçado e a proposta</mark>. Aqui, R$ 2.000.000,00 − R$ 1.600.000,00 = **R$ 400.000,00**. O 85% é só o **gatilho**; a **base** da conta é o valor orçado.
+> > >
+> > > **(A)** a proposta é 80%, abaixo de 85%, então a garantia é exigida. **(B)** só abaixo de <span class="g-num">75%</span> a proposta é inexequível e cai. **(C)** usa o 85% como base da conta, que é o erro clássico. **(E)** a garantia não é percentual fixo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você usou o 85% como valor de referência (R$ 1,7 mi − R$ 1,6 mi = R$ 100 mil). A banca troca a base: o limiar é 85%, mas a diferença se mede contra o **valor orçado**. É o erro clássico que a própria nota anota.
+> >
+> > > [!example]- 🧩 Quadro das faixas (obras e serviços de engenharia)
+> > > | Proposta sobre o orçado | O que acontece |
+> > > | --- | --- |
+> > > | 85% ou mais | sem garantia adicional |
+> > > | entre 75% e 85% | segue; garantia adicional = orçado − proposta |
+> > > | abaixo de 75% | inexequível, desclassificada |
+> >
+> > > [!quote]- 📜 Texto literal — Lei nº 14.133/2021, art. 59, § 5º (PDF p.2; `MATERIAS/P1 - Direito Administrativo.md:2980`)
+> > > § 5º Nas contratações de obras e serviços de engenharia, será exigida garantia adicional do licitante vencedor cuja proposta for <span class="g-num">inferior a 85%</span> do valor orçado pela Administração, <span class="g-comp">equivalente à diferença entre este último e o valor da proposta</span>, sem prejuízo das demais garantias exigíveis de acordo com esta Lei.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+> > >
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2833` e lupa `:2875-2880` · texto literal `:2980` · PDF da Lei 14.133/2021, p.2. O lastro é o dispositivo, não o item.
+
 ### 25/10
 
 > [!calendar]- 📅 25/10/2026 (1 dúvida · clique para expandir)
@@ -423,7 +489,19 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
+>
+> >
+>
+> >
 >
 > >
 >
@@ -431,7 +509,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > A) 🟥 o Tribunal susta o contrato diretamente e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -439,7 +525,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > C) o Poder Executivo susta o contrato por determinação do Tribunal.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -447,11 +541,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > E) o Poder Judiciário deve ser acionado antes de qualquer medida do Congresso Nacional.
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -459,7 +565,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -467,7 +581,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > Com **contrato**, o TCU <span class="g-cond">não susta</span>: a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso Nacional</mark>, que pede de imediato as medidas ao Executivo. Só se em <span class="g-prazo">90 dias</span> ninguém agir é que o Tribunal decide. O "susta e comunica a Câmara e o Senado" da A é a regra do **ato**.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -475,11 +597,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > **(C)** o Executivo recebe o pedido do Congresso, não susta por ordem do Tribunal. **(D)** o Tribunal decide depois dos 90 dias. **(E)** não há etapa judicial prévia.
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -487,11 +621,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > Quarta vez no mesmo ponto (24/09, TEC de hoje, lote 11 e agora). A A copia a frase do ato ("susta e comunica a Câmara e o Senado") e a aplica ao contrato. Pergunte sempre primeiro: é **ato** ou **contrato**?
 >
 > >
 >
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -499,7 +645,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > X - sustar, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+>
+> >
+>
+> >
 >
 > >
 >
@@ -507,7 +661,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> >
+>
+> >
 >
 > >
 >
@@ -515,7 +677,15 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > [!info] 🔗 Na matéria
+>
+> >
+>
+> >
 >
 > >
 >
@@ -523,7 +693,27 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
 > > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:343, 351` · `MATERIAS/P1 - Direito Constitucional.md:2361-2365`. O lastro é o dispositivo, não o item.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -547,7 +737,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > Sobre a atuação do Tribunal de Contas da União diante de uma ilegalidade apurada, é correto afirmar:
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -563,7 +769,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > B) se a ilegalidade estiver em contrato, o Tribunal susta a execução diretamente, do mesmo modo que faz com os atos.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -579,7 +801,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > D) 🟩 não atendido o prazo assinado para corrigir a ilegalidade, o Tribunal susta a execução do ato impugnado e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -595,7 +833,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -611,7 +865,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -627,7 +897,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > O Tribunal de Contas primeiro <span class="g-prazo">assina prazo</span> para corrigir; <mark style="background:#fff88f">não atendido, susta o ato impugnado por conta própria</mark> e só <span class="g-comp">comunica</span> a Câmara e o Senado. O contrato é a exceção: a sustação é adotada <span class="g-comp">pelo Congresso</span>, que pede as medidas ao Executivo; se em <span class="g-prazo">90 dias</span> ninguém agir, <mark style="background:#fff88f">o Tribunal decide</mark>.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -643,6 +929,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > **(A)** inventa uma autorização prévia que a Constituição não exige para sustar ato. **(B)** trata contrato como ato. **(C)** quem adota a sustação do contrato é o Congresso, não o Executivo. **(E)** passados os 90 dias, o Tribunal decide; não arquiva.
 >
 > >
@@ -651,7 +945,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -667,6 +977,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Terceira vez no mesmo ponto (24/09, hoje no TEC e agora): em vez de errar o contrato, desta vez você pôs o Congresso como pré-requisito do ato. A regra é a mesma: **ato** = TCU sozinho; **contrato** = Congresso, depois Executivo, e só aí o TCU.
 >
 > >
@@ -675,7 +993,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -691,7 +1025,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -707,7 +1057,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > § 1º No caso de contrato, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -723,7 +1089,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -739,7 +1121,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >

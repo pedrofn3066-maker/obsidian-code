@@ -62,6 +62,18 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 > [!info]- Desempenho (01/11)
 > Sessão da `/absorver-caderno` com 3 lotes: **11 de 13**. Certeza acertou 4 de 4, sem marca 5 de 7 e chute 2 de 2 (acertos frágeis). Os 2 erros foram **sujeito ou base trocados**: a defesa pela advocacia pública é a critério do agente (e não imposta), e a garantia adicional é orçado − proposta (e não 85% − proposta). Os dois voltaram certos no lote seguinte, em outro ângulo. Funcionou: nomear quem decide e contra que valor se mede antes de ler as alternativas.
 
+## Direito Administrativo (Bloco B: LAI, LGPD, bens públicos e serviço público)
+
+**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] · **Pontos do caderno C02:** [[2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]
+
+> [!todo] Próxima sessão
+> 1. **Trazer o texto oficial da Lei 13.019/2014** (parcerias com o terceiro setor) com `/absorver-pdf`: o heading "Terceiro Setor" tem só uma imagem e o caderno C02 teve 5 questões dela. Depois, treinar.
+> 2. Também fora do cofre, em ordem de custo: transparência ativa e informação restrita na LAI (5 questões), desapropriação (heading "Intervenção do Estado na propriedade" vazio), Lei 8.625 (MP) e a regra do nexo causal na fuga de preso (RE 608.880).
+> 3. A fila devolve a **troca fundamento × princípio da LGPD** (chute certo) em outro ângulo, e a tarifa e a dupla garantia (acertos sem marca). O ponto 12 (dado anonimizado) ficou sem item porque o art. 12 da LGPD não está na nota.
+
+> [!info]- Desempenho (01/11)
+> Sessão da `/absorver-caderno` com 3 lotes: **13 de 13**. Certeza 10 de 10, sem marca 2 de 2 e chute 1 de 1 (fundamento × princípio da LGPD, acerto frágil). Sem erro, então não há padrão de erro; o padrão da FCC no caderno (rótulo trocado em instituto vizinho, absolutização) não pegou. Funcionou: nomear o instituto e o que ele nega antes de ler as alternativas.
+
 ## Direito Administrativo (Bloco A: Controle da Administração, TCU)
 
 **Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (bloco `24/10`) · **Trecho:** [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] · **Meta Guruja:** atividade #15 (Bloco A), já feita no Guruja
