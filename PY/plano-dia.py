@@ -33,6 +33,7 @@ import json
 import math
 import re
 import subprocess
+import sys
 import tempfile
 import unicodedata
 import webbrowser
@@ -40,6 +41,9 @@ from datetime import date, datetime, timedelta
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import espacamento as esp  # noqa: E402  (escada única de intervalos)
 
 VAULT = Path(__file__).resolve().parent.parent
 MATERIAS = VAULT / "MATERIAS"
@@ -158,7 +162,7 @@ MIN_CONTEUDO = 3          # linhas de conteúdo real sob o heading para contar c
 JANELA_ERRO = 30          # dias em que um erro de caderno ainda puxa revisão
 CORTE_ERRO = 0.70         # acerto abaixo disso no tópico conta como erro (Fila de reforço)
 CORTE_RELEITURA = 0.60    # abaixo disso o protocolo manda reler antes de refazer
-INTERVALO_POR_DOM = {0: 7, 1: 7, 2: 7, 3: 15, 4: 30, 5: 60}
+INTERVALO_POR_DOM = {d: esp.dias(esp.nivel_por_dom(d)) for d in range(6)}  # 7/7/7/15/30/60, escada de PY/espacamento.py
 # Fechamento de domingo (PY/fechamento-semana.py): a grade continua mandando na matéria de cada slot;
 # o fechamento só entra nestes três pontos.
 FORCA_GANHO = 0.5   # nota mais necessitada (peso_ordem = 1) ganha até +50% no score dos tópicos

@@ -14,12 +14,14 @@ aula-fila.py — o que o Pedro deve revisar hoje, a partir do log da /aula e dos
 Lê Questoes/Aula/*.md (uma linha por item treinado) e os cadernos Erradas/ERRO *.md. Só lê, não escreve.
 
 Conceito = a linha "Conceito" do log, agrupada por heading (textos parecidos contam como o mesmo conceito).
-  - Volta: o último resultado foi errado → volta 1 dia depois; 1 certa depois do erro → volta em 2 dias.
+  - Intervalos: vêm da escada única de PY/espacamento.py (a mesma do plano do dia e da Agenda de releitura).
+  - Volta: o último resultado foi errado → volta 1 dia depois; 1 certa depois do erro → volta em 2 dias
+    (4 dias se a certa veio com `!`). Certa com `?` é acerto frágil: não conta para a sequência.
     O intervalo é limitado a um terço dos dias que faltam para a prova.
   - Só acertos: conceito que nunca foi errado e tem 1 certa não entra em "Voltam hoje"; vai para "Só acertos"
     (só a contagem, ou a lista com --tudo) e a revisão dele é confirmar com outro ângulo.
   - Dominado: as 2 últimas respostas foram certas, em lotes diferentes e com ângulos diferentes
-    (ângulo em branco não impede). Dominado não some: volta em 7 dias, depois em 21 e depois a cada 45
+    (ângulo em branco não impede). Dominado não some: volta em 7 dias, depois em 15, 30 e a cada 60
     (cada rodada conta uma data diferente com acerto; um erro zera e o conceito volta ao ciclo de 1 dia).
     Enquanto não vence, fica em "Dominados"; no modo véspera aparece como "manutenção".
   - Concurso: a partir de 19/10/2026 (RS_DESDE de PY/plano-dia.py) a fila oculta as notas de LTM ISS SANTOS
@@ -38,6 +40,9 @@ from datetime import date, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import espacamento as esp  # noqa: E402  (escada única de intervalos)
+
 RAIZ = Path(__file__).resolve().parent.parent
 _spec = importlib.util.spec_from_file_location("rv", RAIZ / "PY" / "revisao-vespera.py")
 rv = importlib.util.module_from_spec(_spec)
@@ -49,7 +54,6 @@ ANGULOS = ["definição", "caso prático", "exceção", "comparação", "sequên
 SIM_MIN = 0.72
 DIAS_ERRO = 60
 MAX_CONCEITOS_CARTA = 4             # conceitos mostrados por carta do baralho de véspera
-INTERVALOS_DOMINADO = (7, 21, 45)   # dias até a próxima revisão de um conceito dominado, por rodada
 
 # Mesma data de virada que PY/plano-dia.py (fonte única); o recuo é só para o script não quebrar sem ele.
 try:
@@ -109,8 +113,7 @@ def dias_ate_prova(hoje):
 
 def limitar(dias, hoje):
     """Com prova marcada, nenhum intervalo passa de um terço dos dias que faltam."""
-    faltam = dias_ate_prova(hoje)
-    return max(1, min(dias, faltam // 3)) if faltam is not None and faltam > 0 else dias
+    return esp.limitar(dias, dias_ate_prova(hoje))
 
 
 def par_confirma(a, b):
@@ -126,7 +129,7 @@ def avaliar(c, hoje):
     h = c["hist"]
     streak = 0
     for r in reversed(h):
-        if r["res"] != "certa":
+        if not esp.conta(r):   # errada, certa-motivo-errado ou certa no chute (`?`) interrompem
             break
         streak += 1
     ult = h[-1]
@@ -139,10 +142,8 @@ def avaliar(c, hoje):
         i0 = next(k for k in range(1, len(corrida)) if par_confirma(corrida[k], corrida[k - 1]))
         dia_dom = data_do_arquivo(corrida[i0]["arq"], hoje)
         rodada = len({data_do_arquivo(r["arq"], hoje) for r in corrida[i0 + 1:]} - {dia_dom})
-        base = INTERVALOS_DOMINADO[min(rodada, len(INTERVALOS_DOMINADO) - 1)]
-    else:
-        base = 1 if streak == 0 else 2
-    intervalo = limitar(base, hoje)
+    nivel = esp.nivel_conceito(streak, ult.get("conf"), rodada if dominado else None)
+    intervalo = limitar(esp.dias(nivel), hoje)
     c["rodada"] = rodada
     c["streak"] = streak
     c["errou_antes"] = any(r["res"] != "certa" for r in h)
@@ -277,7 +278,7 @@ def fila(args, hoje):
     if args.tudo:
         for c in so_acertos:
             print(f"- [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} ({historico(c)})")
-    print(f"\n== Dominados que vencem hoje ({len(dom_vencem)}) — revisão espaçada de 7/21/45 dias ==")
+    print(f"\n== Dominados que vencem hoje ({len(dom_vencem)}) — revisão espaçada de 7/15/30/60 dias ==")
     for c in dom_vencem:
         print(f"- [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} (rodada {c['rodada'] + 1}, "
               f"vence desde {c['venc'].strftime('%d/%m')}; {historico(c)})")

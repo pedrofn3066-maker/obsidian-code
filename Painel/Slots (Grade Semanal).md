@@ -50,4 +50,4 @@ Domingo: S1+S2+S3 viram um simulado de 80 questões em prova FCC já absorvida (
 | 30 dias | 10 questões e caderno de erros. 80% libera para 60 dias. |
 | 60 dias | Bateria mista intercalada. Abaixo de 75%, retorna para a fila de 7 dias. |
 
-Os intervalos do plano (7, 15, 30 e 60 dias, por nível de `dom`) estão em `INTERVALO_POR_DOM` no `PY/plano-dia.py`.
+Os intervalos do plano (7, 15, 30 e 60 dias, por nível de `dom`) vêm da escada única de `PY/espacamento.py`, a mesma da fila da `/aula` e da [[Agenda de releitura]].
