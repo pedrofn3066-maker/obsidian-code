@@ -857,7 +857,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
     - Na cessão de crédito, o ced**IDO** é o **devedor**, é o fud....**IDO.**
     - Ainda, o **cedido** é estranho à cessão de crédito; logo, seu consentimento é **desnecessário** para a validade do negócio. Porém, a cessão **não terá eficácia** em relação ao devedor, **senão** depois de **notificado**.
         
-- Na **CESSÃO DE UM CRÉDITO** estão abrangidos **TODOS** os seus ACESSÓRIOS 
+- Na **CESSÃO DE UM CRÉDITO** estão abrangidos <mark style="background:rgba(255,0,0,0.25)">**TODOS** os seus ACESSÓRIOS</mark> 
 - A cessão pode ser onerosa ou gratuita
 - Condições para **eficácia** (em relação a terceiros) na transmissão do crédito:
     - celebrar mediante instrumento público **ou** particular (revestido de solenidades)
@@ -871,7 +871,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 
 - **A cessão pode ser:**
     - _**Pro soluto:**_ é a regra
-        - o cedente responde pela existência da dívida, mas NÃO responde pela SOLVÊNCIA do devedor (cedido)
+        - o cedente responde pela existência da dívida, mas <mark style="background:rgba(255,0,0,0.25)">NÃO responde pela SOLVÊNCIA do devedor (cedido)</mark>
         - inafastabilidade da responsabilidade em caso de cessão onerosa e cessão gratuita de má-fé
     - **_Pro solvendo:_** é a exceção
         - o cedente responde pela existência da dívida E pela solvência do devedor (cedido), até o limite do valor da cessão, mais juros, despesas de cessão e despesas que o cessionário tiver com a cobrança
@@ -883,7 +883,7 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 **4.2. Assunção de Dívida**
 
 - É a cessão do débito
-- Aqui, há uma **relação jurídica obrigacional** entre credor e devedor, na qual este **transmite sua dívida a um terceiro (assuntor)**, mediante **expressa anuência do credor**, conforme art. 299, caput, CC.
+- Aqui, há uma **relação jurídica obrigacional** entre credor e devedor, na qual este **transmite sua dívida a um terceiro (assuntor)**, mediante <mark style="background:rgba(255,0,0,0.25)">**expressa anuência do credor**</mark>, conforme art. 299, caput, CC.
 - Fique ligado desde já, pois a assunção de dívida é muito parecida com novação subjetiva passiva (substituição do devedor), residindo a diferença no fato de a **novação acarretar a criação de obrigação nova e a extinção da anterior**, e **não simples cessão de débito, como se verifica na assunção.**
     - _fique tranquilo, veremos melhor acerca da novação mais adiante!_
 - Anote aí a definição deste instituto jurídico, segundo Carlos Roberto Gonçalves, "_a assunção de dívida é um **negócio jurídico bilateral,** pelo qual o devedor, **com anuência expressa do credor,** transfere a um terceiro, que o substitui, os encargos obrigacionais, de modo que este assume sua posição na relação obrigacional, **responsabilizando-se pela dívida, que subsiste com os seus acessórios."**_
@@ -917,6 +917,310 @@ Art. 211 do CC - Se a decadência for <span class="g-cond">convencional</span>, 
 ### Das Obrigações Solidárias (arts. 264 a 285)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/3299?indice=1&materia=3289)
+
+### Do Pagamento (arts. 304 a 333)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(Fonte: Código Civil, Lei 10.406/2002, texto vigente. Os artigos entre parênteses indicam a origem de cada regra.)*
+
+**Quem deve pagar (arts. 304 a 307)**
+
+- **Qualquer interessado** na extinção da dívida pode pagá-la e, se o credor se opuser, usa <mark>os meios conducentes à exoneração do devedor</mark> (CC, art. 304, caput).
+- O **terceiro não interessado** tem igual direito se pagar <mark>em nome e à conta do devedor</mark>, salvo oposição deste (art. 304, parágrafo único).
+- Se o terceiro não interessado paga <mark>em seu próprio nome</mark>, tem direito ao **reembolso**, mas <mark>não se sub-roga</mark> nos direitos do credor (art. 305). Pagando **antes do vencimento**, só reembolsa-se <mark>no vencimento</mark> (art. 305, parágrafo único).
+- Pagamento por terceiro com **desconhecimento ou oposição do devedor** não obriga a reembolsar, se o devedor tinha meios para ilidir a ação (art. 306).
+- O pagamento que importa **transmissão da propriedade** só tem eficácia se feito por quem <mark>possa alienar</mark> o objeto (art. 307). Coisa fungível dada em pagamento e consumida de boa-fé pelo credor não se reclama mais (art. 307, parágrafo único).
+- ⚠️ A banca afirma que o terceiro não interessado **se sub-roga** (o art. 305 diz que não) e esquece que, pagando antes do vencimento, o reembolso só vem no vencimento.
+
+**Quadro: quem paga e o que recebe**
+
+| Quem paga | Como paga | Efeito | Art. |
+| --- | --- | --- | --- |
+| interessado | pagamento comum | pode pagar mesmo com a oposição do credor | 304, caput |
+| terceiro não interessado | em nome e à conta do devedor | igual direito, salvo oposição do devedor | 304, p.u. |
+| terceiro não interessado | em nome próprio | reembolso, sem sub-rogação | 305 |
+| terceiro não interessado | em nome próprio, antes do vencimento | reembolso só no vencimento | 305, p.u. |
+| terceiro | sem o conhecimento do devedor, ou contra a oposição dele | sem reembolso, se o devedor tinha meios de ilidir a ação | 306 |
+
+> [!quote]- Texto literal: arts. 304 a 307 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 304. Qualquer interessado na extinção da dívida pode pagá-la, usando, se o credor se opuser, dos meios conducentes à exoneração do devedor.
+>
+> Parágrafo único. Igual direito cabe ao terceiro não interessado, se o fizer em nome e à conta do devedor, salvo oposição deste.
+>
+> Art. 305. O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor.
+>
+> Parágrafo único. Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento.
+>
+> Art. 306. O pagamento feito por terceiro, com desconhecimento ou oposição do devedor, não obriga a reembolsar aquele que pagou, se o devedor tinha meios para ilidir a ação.
+>
+> Art. 307. Só terá eficácia o pagamento que importar transmissão da propriedade, quando feito por quem possa alienar o objeto em que ele consistiu.
+>
+> Parágrafo único. Se se der em pagamento coisa fungível, não se poderá mais reclamar do credor que, de boa-fé, a recebeu e consumiu, ainda que o solvente não tivesse o direito de aliená-la.
+
+> [!tip]- Lupa: quem paga e o que ganha
+> **A ideia em uma frase:** quando um estranho paga a dívida, a lei decide o que ele pode cobrar do devedor conforme o interesse que ele tinha e a forma como pagou.
+>
+> **Passo a passo:**
+> 1. O pagador tem interesse na extinção da dívida? *Exemplo ilustrativo (sem lastro):* o fiador que paga a dívida afiançada. Se tem, paga mesmo contra a vontade do credor (art. 304, caput).
+> 2. Se não tem interesse, pagou **em nome e à conta do devedor**? Então vale, salvo oposição do devedor (art. 304, p.u.).
+> 3. Pagou **em nome próprio**? Só tem o reembolso e **não se sub-roga** (art. 305): *exemplo ilustrativo (sem lastro):* ele cobra o valor pago, mas não herda a hipoteca que garantia o crédito do credor.
+> 4. Pagou **antes do vencimento**? O reembolso espera o vencimento (art. 305, p.u.).
+>
+> **O erro clássico:** dizer que o terceiro não interessado "se sub-roga" em nome próprio, e esquecer o parágrafo único do art. 305 (reembolso só no vencimento).
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#- Obrigações;]] (4.2, **assunção de dívida**, linha 883): quem **assume** a dívida, com o consentimento expresso do credor, ocupa o lugar do devedor; quem **paga** em nome próprio só se reembolsa.
+
+**A quem pagar (arts. 308 a 312)**
+
+- O pagamento deve ser feito <mark>ao credor ou a quem o represente</mark>; senão só vale se ratificado pelo credor, ou tanto quanto reverter em proveito dele (CC, art. 308).
+- Pagamento de boa-fé ao <mark>credor putativo</mark> é válido, <mark>ainda provado depois que não era credor</mark> (art. 309).
+- Pagamento feito **cientemente** ao credor <mark>incapaz de quitar</mark> não vale, se o devedor não provar que efetivamente reverteu em benefício dele (art. 310).
+- O <mark>portador da quitação</mark> considera-se autorizado a receber, <mark>salvo</mark> se as circunstâncias contrariarem a presunção (art. 311): presunção **relativa**.
+- Se o devedor paga ao credor apesar de **intimado da penhora** do crédito, ou da impugnação por terceiros, o pagamento não vale contra estes, que podem fazê-lo pagar de novo, com regresso contra o credor (art. 312).
+- ⚠️ Pegadinhas: "credor putativo: vale, salvo se provado depois que não era credor" (o art. 309 diz **ainda provado**); "portador da quitação: presunção absoluta" (é relativa).
+
+**Quadro: o pagamento vale?**
+
+| Quem recebeu | O pagamento vale? | Art. |
+| --- | --- | --- |
+| credor ou representante | sim | 308 |
+| quem não é credor nem representante | só se o credor ratificar, ou tanto quanto reverter em proveito dele | 308 |
+| credor putativo, de boa-fé | sim, mesmo provado depois que não era credor | 309 |
+| credor incapaz de quitar, com ciência do devedor | não, salvo prova de que reverteu em benefício dele | 310 |
+| portador da quitação | sim, salvo se as circunstâncias contrariarem | 311 |
+| credor com o crédito penhorado, devedor intimado | não vale contra o terceiro; o devedor paga de novo | 312 |
+
+> [!quote]- Texto literal: arts. 308 a 312 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 308. O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele ratificado, ou tanto quanto reverter em seu proveito.
+>
+> Art. 309. O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era credor.
+>
+> Art. 310. Não vale o pagamento cientemente feito ao credor incapaz de quitar, se o devedor não provar que em benefício dele efetivamente reverteu.
+>
+> Art. 311. Considera-se autorizado a receber o pagamento o portador da quitação, salvo se as circunstâncias contrariarem a presunção daí resultante.
+>
+> Art. 312. Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor.
+
+> [!tip]- Lupa: o pagamento que vale e o que não vale
+> **A ideia em uma frase:** pagar bem é pagar a quem a lei reconhece como destinatário, e a lei protege a boa-fé de quem paga e o interesse de quem tem direito.
+>
+> **Passo a passo:**
+> 1. Quem recebeu era o credor ou seu representante? Então vale (art. 308).
+> 2. Não era, mas parecia ser, e o devedor estava de boa-fé? É o **credor putativo**: vale (art. 309). *Exemplo ilustrativo (sem lastro):* a pessoa que todos tratam como credor e depois se prova que não era.
+> 3. O credor era **incapaz de quitar**, e o devedor sabia? Não vale, salvo prova de que o valor reverteu em benefício dele (art. 310).
+> 4. Quem recebeu portava a quitação? Presume-se autorizado, a menos que as circunstâncias digam o contrário (art. 311).
+> 5. O crédito estava penhorado, ou impugnado, e o devedor tinha sido intimado? O pagamento não vale contra o terceiro (art. 312).
+>
+> **O erro clássico:** acrescentar uma ressalva que o art. 309 não tem ("salvo se provado depois que não era credor") e chamar de absoluta a presunção do portador da quitação.
+
+**Objeto do pagamento (arts. 313 a 318)**
+
+- O credor <mark>não é obrigado a receber prestação diversa</mark> da devida, <mark>ainda que mais valiosa</mark> (CC, art. 313).
+- Prestação divisível: nem o credor é obrigado a receber, nem o devedor a pagar, <mark>por partes</mark>, se não se ajustou (art. 314).
+- Dívida em dinheiro: paga no vencimento, em <mark>moeda corrente</mark> e pelo <mark>valor nominal</mark> (art. 315).
+- É <mark>lícito</mark> convencionar o aumento progressivo de prestações sucessivas (art. 316).
+- Se, por **motivos imprevisíveis**, sobrevier desproporção manifesta entre o valor da prestação e o do momento da execução, o juiz pode corrigi-lo, a pedido da parte, para assegurar o valor real (art. 317).
+- São <mark>nulas</mark> as convenções de pagamento em ouro ou em moeda estrangeira, e as feitas para compensar a diferença entre esta e a moeda nacional, ressalvada a legislação especial (art. 318).
+- ⚠️ A banca troca "lícito" por "vedado" no escalonamento (art. 316) e "nulas" por "válidas" na moeda estrangeira (art. 318).
+
+**Quadro: o que as partes podem combinar e o que o juiz corrige**
+
+| Tema | Regra | Art. |
+| --- | --- | --- |
+| prestação diversa, ainda que mais valiosa | credor não é obrigado a receber | 313 |
+| pagamento por partes | só se ajustado | 314 |
+| dinheiro | moeda corrente, valor nominal | 315 |
+| aumento progressivo de prestações sucessivas | lícito convencionar | 316 |
+| desproporção manifesta por motivos imprevisíveis | juiz corrige, a pedido da parte | 317 |
+| ouro ou moeda estrangeira | convenção nula (salvo legislação especial) | 318 |
+
+> [!quote]- Texto literal: arts. 313 a 318 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 313. O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa.
+>
+> Art. 314. Ainda que a obrigação tenha por objeto prestação divisível, não pode o credor ser obrigado a receber, nem o devedor a pagar, por partes, se assim não se ajustou.
+>
+> Art. 315. As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor nominal, salvo o disposto nos artigos subseqüentes.
+>
+> Art. 316. É lícito convencionar o aumento progressivo de prestações sucessivas.
+>
+> Art. 317. Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, quanto possível, o valor real da prestação.
+>
+> Art. 318. São nulas as convenções de pagamento em ouro ou em moeda estrangeira, bem como para compensar a diferença entre o valor desta e o da moeda nacional, excetuados os casos previstos na legislação especial.
+
+> [!tip]- Lupa: lícito, corrigível e nulo no pagamento em dinheiro
+> **A ideia em uma frase:** o dinheiro se paga em moeda corrente pelo valor nominal; as exceções dizem o que as partes podem combinar (escalonar) e o que o juiz pode corrigir (desproporção imprevisível).
+>
+> **Passo a passo:**
+> 1. Qual a moeda e o valor? Moeda corrente, valor nominal (art. 315).
+> 2. As partes podem escalonar as prestações? Podem: é lícito (art. 316).
+> 3. E atrelar o pagamento a ouro ou moeda estrangeira? Não: a convenção é nula, salvo legislação especial (art. 318).
+> 4. Aconteceu algo imprevisível que desproporcionou a prestação? O juiz pode corrigir o valor, a pedido da parte (art. 317).
+>
+> **O erro clássico:** dizer que o aumento progressivo é vedado, que a prestação mais valiosa obriga o credor, ou que o pagamento em moeda estrangeira é válido.
+
+**Quitação e prova do pagamento (arts. 319 a 326)**
+
+- O devedor que paga tem direito a <mark>quitação regular</mark> e pode <mark>reter o pagamento</mark> enquanto não a receber (CC, art. 319).
+- A quitação pode ser dada por instrumento particular e designa valor e espécie da dívida, devedor (ou quem pagou por ele), tempo e lugar, com a assinatura do credor ou representante (art. 320); <mark>vale mesmo sem esses requisitos</mark>, se dos termos ou das circunstâncias resultar o pagamento (art. 320, parágrafo único).
+- Quitação em devolução de título perdido: o devedor pode exigir, retendo o pagamento, declaração que inutilize o título (art. 321).
+- Pagamento em **quotas periódicas**: a quitação da última <mark>presume as anteriores</mark>, até prova em contrário (art. 322). Quitação do capital **sem reserva dos juros**: <mark>juros presumidos pagos</mark> (art. 323).
+- A <mark>entrega do título ao devedor</mark> firma a presunção do pagamento (art. 324); a quitação fica sem efeito se o credor provar, em <mark>sessenta dias</mark>, a falta do pagamento (art. 324, parágrafo único).
+- Despesas do pagamento e da quitação: a cargo do devedor; se aumentarem por fato do credor, este as suporta (art. 325). Medida ou peso, no silêncio: os do lugar da execução (art. 326).
+- ⚠️ A banca nega a presunção de pagamento pela entrega do título ("não se presume"), esquecendo o art. 324.
+
+**Quadro: as presunções do pagamento**
+
+| Fato | Presume-se | Art. |
+| --- | --- | --- |
+| quitação da última quota periódica | pagas as anteriores, até prova em contrário | 322 |
+| quitação do capital sem reserva dos juros | juros pagos | 323 |
+| entrega do título ao devedor | pagamento; o credor tem 60 dias para provar a falta | 324 |
+
+> [!quote]- Texto literal: arts. 319 a 326 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 319. O devedor que paga tem direito a quitação regular, e pode reter o pagamento, enquanto não lhe seja dada.
+>
+> Art. 320. A quitação, que sempre poderá ser dada por instrumento particular, designará o valor e a espécie da dívida quitada, o nome do devedor, ou quem por este pagou, o tempo e o lugar do pagamento, com a assinatura do credor, ou do seu representante.
+>
+> Parágrafo único. Ainda sem os requisitos estabelecidos neste artigo valerá a quitação, se de seus termos ou das circunstâncias resultar haver sido paga a dívida.
+>
+> Art. 321. Nos débitos, cuja quitação consista na devolução do título, perdido este, poderá o devedor exigir, retendo o pagamento, declaração do credor que inutilize o título desaparecido.
+>
+> Art. 322. Quando o pagamento for em quotas periódicas, a quitação da última estabelece, até prova em contrário, a presunção de estarem solvidas as anteriores.
+>
+> Art. 323. Sendo a quitação do capital sem reserva dos juros, estes presumem-se pagos.
+>
+> Art. 324. A entrega do título ao devedor firma a presunção do pagamento.
+>
+> Parágrafo único. Ficará sem efeito a quitação assim operada se o credor provar, em sessenta dias, a falta do pagamento.
+>
+> Art. 325. Presumem-se a cargo do devedor as despesas com o pagamento e a quitação; se ocorrer aumento por fato do credor, suportará este a despesa acrescida.
+>
+> Art. 326. Se o pagamento se houver de fazer por medida, ou peso, entender-se-á, no silêncio das partes, que aceitaram os do lugar da execução.
+
+> [!tip]- Lupa: as presunções que facilitam a prova
+> **A ideia em uma frase:** a lei facilita a vida de quem pagou, presumindo o pagamento em três situações, todas passíveis de prova em contrário.
+>
+> **Passo a passo:**
+> 1. O devedor paga em quotas e tem a quitação da última? Presumem-se pagas as anteriores (art. 322). *Exemplo ilustrativo (sem lastro):* quem guarda o recibo da décima segunda parcela de um parcelamento.
+> 2. A quitação do capital veio sem reserva dos juros? Os juros presumem-se pagos (art. 323).
+> 3. O credor devolveu o título ao devedor? Presume-se o pagamento (art. 324); o credor ainda pode provar, em sessenta dias, que não foi pago.
+> 4. A quitação não tem todos os requisitos do art. 320? Ainda vale se as circunstâncias mostrarem o pagamento (parágrafo único).
+>
+> **O erro clássico:** negar a presunção da entrega do título, tratar as presunções como absolutas, ou dizer que a quitação sem os requisitos do art. 320 nunca vale.
+
+**Lugar do pagamento (arts. 327 a 330)**
+
+- Regra: o pagamento se faz no <mark>domicílio do devedor</mark>, salvo convenção diversa, lei, natureza da obrigação ou circunstâncias (CC, art. 327). Designados dois ou mais lugares, <mark>cabe ao credor escolher</mark> (art. 327, parágrafo único).
+- Tradição de imóvel, ou prestações relativas a imóvel: no <mark>lugar onde situado o bem</mark> (art. 328).
+- Com **motivo grave** para não pagar no lugar determinado, o devedor pode pagar em outro, sem prejuízo para o credor (art. 329).
+- O pagamento <mark>reiteradamente feito em outro local</mark> faz presumir **renúncia do credor** ao previsto no contrato (art. 330).
+- ⚠️ A banca inverte a regra (domicílio do credor) e dispensa a reiteração no art. 330 (uma vez só não presume renúncia).
+
+> [!quote]- Texto literal: arts. 327 a 330 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 327. Efetuar-se-á o pagamento no domicílio do devedor, salvo se as partes convencionarem diversamente, ou se o contrário resultar da lei, da natureza da obrigação ou das circunstâncias.
+>
+> Parágrafo único. Designados dois ou mais lugares, cabe ao credor escolher entre eles.
+>
+> Art. 328. Se o pagamento consistir na tradição de um imóvel, ou em prestações relativas a imóvel, far-se-á no lugar onde situado o bem.
+>
+> Art. 329. Ocorrendo motivo grave para que se não efetue o pagamento no lugar determinado, poderá o devedor fazê-lo em outro, sem prejuízo para o credor.
+>
+> Art. 330. O pagamento reiteradamente feito em outro local faz presumir renúncia do credor relativamente ao previsto no contrato.
+
+> [!tip]- Lupa: onde se paga
+> **A ideia em uma frase:** o lugar do pagamento tem uma regra (domicílio do devedor) e quatro desvios.
+>
+> **Passo a passo:**
+> 1. O contrato, a lei, a natureza da obrigação ou as circunstâncias indicam outro lugar? Segue o que indicam (art. 327).
+> 2. Senão, o domicílio do devedor. Mais de um lugar designado, o credor escolhe (art. 327, p.u.).
+> 3. É imóvel ou prestação relativa a imóvel? Onde está o bem (art. 328).
+> 4. Há motivo grave? O devedor paga em outro lugar, sem prejuízo para o credor (art. 329).
+> 5. O credor aceitou várias vezes o pagamento em outro local? Presume-se que renunciou ao lugar do contrato (art. 330).
+>
+> Terminologia doutrinária, que o Código não usa: dívida **quesível** é a paga no domicílio do devedor (a regra); **portável**, a paga no do credor.
+>
+> **O erro clássico:** trocar a regra pelo domicílio do credor, ou achar que um único pagamento em outro local já presume a renúncia.
+
+> [!info]- Ponte
+> - [[P1 - Direito Civil#- Domicílio;]] (linha 357): o tópico de domicílio da nota (ainda só com marcador): a regra do art. 327 usa o domicílio do devedor.
+
+**Tempo do pagamento (arts. 331 a 333)**
+
+- Sem época ajustada para o pagamento, o credor <mark>pode exigi-lo imediatamente</mark>, salvo disposição legal em contrário (CC, art. 331).
+- Obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor provar que o devedor teve ciência (art. 332).
+- **Vencimento antecipado** (art. 333): o credor pode cobrar antes do prazo (I) no caso de <mark>falência do devedor ou concurso de credores</mark>; (II) se os bens <mark>hipotecados ou empenhados</mark> forem penhorados em execução por outro credor; (III) se as garantias, fidejussórias ou reais, <mark>cessarem ou se tornarem insuficientes</mark> e o devedor, **intimado**, se negar a reforçá-las.
+- Havendo **solidariedade passiva**, <mark>a dívida não se reputa vencida quanto aos outros devedores solventes</mark> (art. 333, parágrafo único).
+- ⚠️ A banca estende o vencimento antecipado a todos os devedores solidários, ou dispensa a intimação e a recusa do inciso III.
+
+**Quadro: vencimento antecipado (art. 333)**
+
+| Inciso | Hipótese |
+| --- | --- |
+| I | falência do devedor ou concurso de credores |
+| II | bens hipotecados ou empenhados penhorados em execução por outro credor |
+| III | garantias (fidejussórias ou reais) cessam ou se tornam insuficientes, e o devedor intimado se nega a reforçá-las |
+
+> [!quote]- Texto literal: arts. 331 a 333 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 331. Salvo disposição legal em contrário, não tendo sido ajustada época para o pagamento, pode o credor exigi-lo imediatamente.
+>
+> Art. 332. As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor.
+>
+> Art. 333. Ao credor assistirá o direito de cobrar a dívida antes de vencido o prazo estipulado no contrato ou marcado neste Código:
+>
+> I - no caso de falência do devedor, ou de concurso de credores;
+>
+> II - se os bens, hipotecados ou empenhados, forem penhorados em execução por outro credor;
+>
+> III - se cessarem, ou se se tornarem insuficientes, as garantias do débito, fidejussórias, ou reais, e o devedor, intimado, se negar a reforçá-las.
+>
+> Parágrafo único. Nos casos deste artigo, se houver, no débito, solidariedade passiva, não se reputará vencido quanto aos outros devedores solventes.
+
+> [!tip]- Lupa: vencimento antecipado
+> **A ideia em uma frase:** o prazo protege o devedor, mas a lei o tira quando a garantia do credor corre risco.
+>
+> **Passo a passo:**
+> 1. O devedor faliu, ou há concurso de credores? O credor cobra já (inciso I).
+> 2. O bem dado em garantia foi penhorado por outro credor? O credor cobra já (inciso II).
+> 3. A garantia sumiu ou ficou fraca? O devedor é **intimado** a reforçá-la; se **se recusa**, o credor cobra já (inciso III).
+> 4. Há devedores solidários? O vencimento antecipado de um não vence a dívida para os outros solventes (parágrafo único). *Exemplo ilustrativo (sem lastro):* dois devedores solidários, um deles falido: a dívida vence só para o falido.
+>
+> **O erro clássico:** estender a todos os solidários, ou aplicar o inciso III só pela insuficiência da garantia, sem a intimação e a recusa.
+
+> [!info]- Ponte
+> - [[P1 - Direito Empresarial#Falência: disposições gerais]] (linha 558): o art. 77 da Lei 11.101 também vence antecipadamente as dívidas na falência.
+> - [[P1 - Direito Civil#- Obrigações;]] (3.7, **obrigações solidárias**, linha 823): o parágrafo único do art. 333 e o pagamento parcial do art. 275 mostram o limite da solidariedade.
+
+### Da Imputação do Pagamento (arts. 352 a 355)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*(Fonte: Código Civil, Lei 10.406/2002, texto vigente.)*
+
+- O devedor de **duas ou mais dívidas da mesma natureza** a um só credor tem o direito de <mark>indicar qual delas paga</mark>, se todas forem **líquidas e vencidas** (CC, art. 352).
+- Sem declaração do devedor, se ele aceitar a quitação de uma delas, não pode reclamar da imputação feita pelo credor, salvo provando violência ou dolo (art. 353).
+- Havendo capital e juros, o pagamento imputa-se <mark>primeiro nos juros vencidos</mark> e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital (art. 354).
+- Omissa a indicação do devedor e a quitação, a imputação se faz nas dívidas líquidas e vencidas **em primeiro lugar**; se todas forem líquidas e vencidas ao mesmo tempo, na **mais onerosa** (art. 355).
+- ⚠️ A banca inverte a ordem ("primeiro no capital") ou propõe imputação proporcional entre capital e juros.
+
+> [!quote]- Texto literal: arts. 352 a 355 (Código Civil, Lei 10.406/2002, texto vigente)
+> Art. 352. A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só credor, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos.
+>
+> Art. 353. Não tendo o devedor declarado em qual das dívidas líquidas e vencidas quer imputar o pagamento, se aceitar a quitação de uma delas, não terá direito a reclamar contra a imputação feita pelo credor, salvo provando haver ele cometido violência ou dolo.
+>
+> Art. 354. Havendo capital e juros, o pagamento imputar-se-á primeiro nos juros vencidos, e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital.
+>
+> Art. 355. Se o devedor não fizer a indicação do art. 352, e a quitação for omissa quanto à imputação, esta se fará nas dívidas líquidas e vencidas em primeiro lugar. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, a imputação far-se-á na mais onerosa.
+
+> [!tip]- Lupa: a ordem da imputação
+> **A ideia em uma frase:** quando o pagamento não cobre tudo, a lei diz a qual dívida (e a qual parte dela) ele se aplica, começando pela vontade do devedor.
+>
+> **Passo a passo:**
+> 1. O devedor indicou a dívida? Vale, desde que sejam líquidas e vencidas (art. 352).
+> 2. Não indicou e aceitou a quitação de uma? Não reclama depois, salvo violência ou dolo (art. 353).
+> 3. A dívida tem capital e juros? Os **juros vencidos** recebem primeiro, e depois o capital (art. 354). *Exemplo ilustrativo (sem lastro):* para um capital de R$ 1.000 e juros vencidos de R$ 100, um pagamento de R$ 100 é imputado nos juros, e o capital continua em R$ 1.000.
+> 4. Tudo omisso? Nas líquidas e vencidas em primeiro lugar; se vencidas ao mesmo tempo, na mais onerosa (art. 355).
+>
+> **O erro clássico:** dizer que o pagamento vai primeiro ao capital, ou que se distribui proporcionalmente; e esquecer a ressalva da quitação passada por conta do capital.
 
 ### Do Inadimplemento das Obrigações — Mora do Devedor (art. 394 e ss.)
 - [ ] status [dom:: 2] [peso:: 2]

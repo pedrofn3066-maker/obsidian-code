@@ -73,7 +73,89 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 
 ### 01/11
 
-> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 01/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 01/11 16:20 · Direito Civil · Treino de Obrigações (estilo FCC, item ilustrativo, sem lastro de prova) — cessão de crédito: o cedente responde pela existência, mas não pela solvência
+> > Na cessão de crédito, salvo estipulação em contrário, o cedente:
+> >
+> > (A) responde pela solvência do devedor, até o valor da cessão.
+> > (B) não responde nem pela solvência nem pela existência do crédito.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">responde pela solvência do devedor, mas não pela existência do crédito.</mark>
+> > (D) <mark style="background:#affad1">não responde pela solvência do devedor.</mark>
+> > (E) responde por tudo, inclusive pelas exceções que o devedor tenha contra o cessionário.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Salvo estipulação em contrário, <mark style="background:#fff88f">o cedente não responde pela solvência do devedor</mark> (art. 296): é a cessão <u>pro soluto</u>. Pela <u>existência</u> do crédito ele responde, na cessão onerosa (art. 295). **(A)** descreve a cessão pro solvendo, que é a exceção e precisa de estipulação. **(B)** esquece a existência do crédito. **(C)** inverte as duas responsabilidades. **(E)** as exceções do devedor não são responsabilidade do cedente.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Responsabilidade do cedente | Regra (pro soluto) | Se houver estipulação (pro solvendo) |
+> > > > > > | --- | --- | --- |
+> > > > > > | existência do crédito | responde (cessão onerosa; na gratuita, só se de má-fé) | responde |
+> > > > > > | solvência do devedor | **não** responde | responde, até o que recebeu, com juros, mais despesas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca as duas responsabilidades de lugar: o cedente garante que o crédito **existe**, não que o devedor **paga**. Guarde: "existe? eu garanto; paga? não é comigo".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:874` e `:881`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:873-881` e Código Civil, arts. 295 a 297
+>
+> > [!question]- 01/11 16:00 · Direito Civil · Treino de Obrigações (estilo FCC, item ilustrativo, sem lastro de prova) — assunção de dívida: o silêncio do credor, depois do prazo, é recusa
+> > Na assunção de dívida, o credor recebeu prazo para consentir e ficou em silêncio durante todo o período. Nesse caso:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">presume-se que consentiu.</mark>
+> > (B) o devedor primitivo fica exonerado automaticamente.
+> > (C) a assunção independe do consentimento do credor.
+> > (D) <mark style="background:#affad1">interpreta-se o silêncio como recusa.</mark>
+> > (E) o juiz supre o consentimento do credor.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A assunção exige o <mark style="background:#fff88f">consentimento expresso do credor</mark>, e, assinado prazo para ele consentir, <mark style="background:#fff88f">o silêncio é interpretado como recusa</mark> (art. 299 e parágrafo único). **(A)** inverte: calar não é aceitar. **(B)** o devedor primitivo só fica exonerado com o consentimento. **(C)** sem a anuência do credor a assunção não se completa. **(E)** a lei não prevê suprimento judicial.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | Situação | Efeito |
+> > > > > > | --- | --- |
+> > > > > > | credor consente expressamente | assunção vale; devedor primitivo exonerado (salvo se o novo era insolvente e o credor ignorava) |
+> > > > > > | credor silente no prazo concedido | silêncio é recusa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca "silêncio = recusa" por "silêncio = aceite", como se o prazo concedido criasse consentimento tácito. Aqui o prazo não muda nada: calar é recusar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:886`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:886` (anuência expressa) e Código Civil, art. 299 e parágrafo único; o silêncio como recusa não está na nota
+>
+> > [!question]- 01/11 16:00 · Direito Civil · Treino de Obrigações (estilo FCC, item ilustrativo, sem lastro de prova) — cessão de crédito: abrange os acessórios, salvo disposição em contrário
+> > Em relação aos acessórios do crédito cedido, a cessão de crédito:
+> >
+> > (A) <mark style="background:#affad1">abrange todos os acessórios, salvo disposição em contrário.</mark>
+> > (B) abrange todos os acessórios, ainda que haja disposição em contrário.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não abrange nenhum acessório, salvo disposição expressa.</mark>
+> > (D) abrange apenas as garantias reais, e não os juros.
+> > (E) abrange os acessórios somente se o devedor tiver sido notificado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na cessão de um crédito, <mark style="background:#fff88f">abrangem-se todos os seus acessórios, salvo disposição em contrário</mark> (art. 287). A regra é a abrangência, e a exceção é a disposição em contrário. **(B)** tira a ressalva ("ainda que haja disposição em contrário"). **(C)** inverte regra e exceção. **(D)** os acessórios incluem os juros. **(E)** a notificação é requisito de eficácia contra o devedor (art. 290), não da abrangência dos acessórios.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > > > > | | Cessão de crédito e acessórios |
+> > > > > > | --- | --- |
+> > > > > > | Regra | abrange todos os acessórios |
+> > > > > > | Exceção | disposição em contrário |
+> > > > > > | Notificação ao devedor | condiciona a eficácia contra ele, não os acessórios |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o ponto de partida: "não abrange, salvo disposição expressa". A regra é abranger, e só a disposição em contrário afasta. Quando a alternativa traz "ainda que haja disposição em contrário", ela apaga a ressalva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:860`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:860` e Código Civil, art. 287; a ressalva "salvo disposição em contrário" não está na nota
+>
 > > [!question]- 01/11 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência pode ser convencional; prescrição, só legal
 > > Sobre prescrição e decadência:
 > >

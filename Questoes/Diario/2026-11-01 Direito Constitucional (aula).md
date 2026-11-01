@@ -16,9 +16,10 @@ assuntos:
   - "Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)"
   - "Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)"
   - "Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)"
+  - "Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)"
 slot:
-total: 36
-acertos: 29
+total: 37
+acertos: 30
 tempo_min:
 erro_tipo:
 banca: FCC

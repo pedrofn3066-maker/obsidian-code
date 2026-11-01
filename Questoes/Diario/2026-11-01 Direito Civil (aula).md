@@ -5,9 +5,10 @@ materia: "Direito Civil"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "- Prescrição e decadência;"
+  - "- Obrigações;"
 slot:
-total: 1
-acertos: 0
+total: 11
+acertos: 7
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -19,5 +20,6 @@ obs: "Gerado de Questoes/Aula/2026-11-01.md pela /aula. Itens inéditos curtos, 
 ## Erros a revisar
 
 - - Prescrição e decadência; — 0/1
+- - Obrigações; — 7/10
 
 Log completo: [[2026-11-01]] (`Questoes/Aula/`).

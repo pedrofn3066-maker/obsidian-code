@@ -22,6 +22,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
 >   * **Assunto:** Ciência das Finanças não se restringe a receitas e despesas (lote 2 da /aula, 1 erro, 3ª vez no ponto).
 >   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Assunto:** RREO: Poder Executivo, bimestral, até 30 dias; quadrimestral é do RGF (lote T16 da /absorver-caderno, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
 >   * **Assunto:** Material de consumo para uso futuro é Estoques, não VPD paga antecipadamente; apropriação mensal do 13º é VPD quantitativa (rodada 2 do S1, 2 erros, reincidência).
 >   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
@@ -63,6 +65,13 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** Defesa do agente pela advocacia pública é a critério dele, e não vale com dolo provado; garantia adicional na proposta abaixo de 85% é orçado − proposta (lote T9 da /absorver-caderno, 2 erros).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (2 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Assunção de dívida: o silêncio do credor, depois do prazo, é recusa (lote T1 de Civil da /absorver-caderno, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Assunto:** Cessão de crédito: abrange os acessórios, salvo disposição em contrário (lote T1 de Civil da /absorver-caderno, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Assunto:** Cessão de crédito: o cedente responde pela existência, mas não pela solvência (lote T2 de Civil da /absorver-caderno, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
 
 > [!calendar]- 📅 31/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

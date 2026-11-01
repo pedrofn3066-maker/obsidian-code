@@ -10,6 +10,54 @@ tags:
 
 ### 01/11
 
+> [!question]- 01/11/2026 · P1 - Direito Civil · Cessão de crédito: o cedente responde pela existência, mas não pela solvência
+> **Pergunta:** erro da `/absorver-caderno` (lote T2 de Civil): marquei, num chute, que o cedente responde pela solvência do devedor, mas não pela existência do crédito.
+>
+> **Explicação do Tutor:**
+> É o contrário. O cedente ==responde pela existência do crédito== ao tempo da cessão (art. 295, na cessão onerosa) e ==não responde pela solvência== do devedor, salvo estipulação em contrário (art. 296). A regra é a cessão ==pro soluto==; a exceção, ==pro solvendo==, exige estipulação e tem teto: o que o cedente recebeu, com juros (art. 297).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Regra (pro soluto) | Estipulação (pro solvendo) |
+> > | --- | --- | --- |
+> > | existência do crédito | responde | responde |
+> > | solvência do devedor | não responde | responde, até o que recebeu |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:874` e `:881`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CIVIL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Civil · Assunção de dívida: o silêncio do credor, depois do prazo, é recusa
+> **Pergunta:** erro da `/absorver-caderno` (lote T1 de Civil): marquei, num chute, que o credor que fica em silêncio durante o prazo para consentir consentiu.
+>
+> **Explicação do Tutor:**
+> A assunção exige o ==consentimento expresso do credor==. Assinado prazo para ele consentir, o ==silêncio é interpretado como recusa== (art. 299, parágrafo único). O ==devedor primitivo== só fica exonerado com o consentimento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Efeito |
+> > | --- | --- |
+> > | credor consente expressamente | assunção vale; devedor primitivo exonerado |
+> > | credor silente no prazo | silêncio é recusa |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:886`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CIVIL#01/11]]
+
+> [!question]- 01/11/2026 · P1 - Direito Civil · Cessão de crédito: abrange os acessórios, salvo disposição em contrário
+> **Pergunta:** erro da `/absorver-caderno` (lote T1 de Civil): marquei que a cessão não abrange nenhum acessório, salvo disposição expressa.
+>
+> **Explicação do Tutor:**
+> A regra é a ==abrangência==: na cessão de um crédito abrangem-se ==todos os acessórios==, ==salvo disposição em contrário== (art. 287). A exceção é a disposição em contrário, não a regra. A ==notificação== (art. 290) condiciona a eficácia contra o devedor, não os acessórios.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Cessão de crédito e acessórios |
+> > | --- | --- |
+> > | Regra | abrange todos os acessórios |
+> > | Exceção | disposição em contrário |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Civil#- Obrigações;]] (`MATERIAS/P1 - Direito Civil.md:860`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CIVIL#01/11]]
+
 > [!question]- 01/11/2026 · P1 - Direito Civil · Só a decadência admite prazo convencional
 > **Pergunta:** erro da `/revisao` (rodada 5): marquei que a decadência é sempre legal.
 >
