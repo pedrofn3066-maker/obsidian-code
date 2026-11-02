@@ -129,6 +129,8 @@ Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem 
 - **Banca do lote:** a que mais cobrou o heading no `risco-heading.py`; empate ou sem sinal: IBAM se a matéria é de Santos, FCC se é só da Bahia. Matéria comum: pela evidência. Rotule cada item `(estilo IBAM)` ou `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado.
 - IBAM tem poucas entradas: se você notar um jeito novo de cobrar (estilo, pegadinha recorrente), registre (regra 8 do `CLAUDE.md`).
 
+**Layout no chat (pedido do Pedro, 01/11/2026).** O Markdown junta linhas sem linha em branco entre elas, e aí o "A)" cola no fim do enunciado. Por isso: cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas numa lista, uma por item (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
+
 **Formatos.**
 - **Múltipla escolha no estilo da banca** é o padrão: A–D para IBAM, A–E para FCC (ou o número que a prova-molde usa). Mistura "assinale a correta", "a incorreta" e, às vezes, "I, II, III: quais estão corretos". Cada distrator é um dado real trocado (idealmente um erro que o Pedro já cometeu); nunca misture eixos no mesmo distrator.
 - **Drill** (rotule `drill`, no máximo 1 por lote): Certo/Errado em **par gêmeo** do `/treino` (um item literal, Certo, e um trocado, Errado, separados por pelo menos um item; o valor trocado existe em outro dispositivo da mesma nota), ou **complete a lacuna** para número e prazo. Serve para fixar literalidade, não é o formato da prova.

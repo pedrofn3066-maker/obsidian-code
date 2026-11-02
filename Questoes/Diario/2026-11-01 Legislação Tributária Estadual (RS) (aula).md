@@ -5,9 +5,10 @@ materia: "Legislação Tributária Estadual (RS)"
 bloco: "Legislação Tributária"
 assuntos:
   - "- Lei 6.537/73: infrações e penalidades"
+  - "- Lei Complementar nº 24/75"
 slot:
-total: 1
-acertos: 1
+total: 4
+acertos: 4
 tempo_min:
 erro_tipo:
 banca: FCC

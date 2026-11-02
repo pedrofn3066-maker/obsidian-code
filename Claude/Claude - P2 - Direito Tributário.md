@@ -288,3 +288,22 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#28/10]]
+
+### 01/11
+
+> [!question]- 01/11/2026 · Direito Tributário · Estado sem Municípios × Território (lote T20 da /absorver-caderno, 1 erro, chute)
+> **Pergunta:** quem cobra os impostos municipais num Estado ainda não dividido em Municípios?
+>
+> **Explicação do Tutor:**
+> O ==próprio Estado==, <span class="g-cond">cumulativamente</span> com os estaduais (CTN, art. 18, II). A União só acumula impostos estaduais e municipais em <span class="g-comp">Território Federal</span> (CF, art. 147), porque Território não é ente federado. Estado tem autonomia: ninguém de fora tributa no lugar dele.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Espaço | Impostos estaduais | Impostos municipais |
+> > | --- | --- | --- |
+> > | Território Federal | União | União, se não dividido em Municípios |
+> > | Estado sem Municípios | Estado | **Estado**, cumulativamente |
+> > | Distrito Federal | DF | DF |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] · [[ERRO DIREITO TRIBUTÁRIO#01/11]]
+

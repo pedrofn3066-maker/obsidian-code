@@ -72,6 +72,9 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
 > * **Assunto:** Cessão de crédito: o cedente responde pela existência, mas não pela solvência (lote T2 de Civil da /absorver-caderno, 1 erro, chute).
 >   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Estado não dividido em Municípios cobra os impostos municipais; União só em Território (lote T20 da /absorver-caderno, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 
 > [!calendar]- 📅 31/10/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

@@ -117,6 +117,33 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 01/11 19:11 · Direito Tributário · Treino de competência tributária (estilo FCC, item ilustrativo, sem lastro de prova) — Estado sem Municípios: o próprio Estado cobra os impostos municipais
+> > Se um novo Estado da Federação for criado e, temporariamente, não for dividido em Municípios, a competência para instituir e arrecadar os impostos municipais em seu território caberá:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">à União, cumulativamente com os tributos federais, até a efetiva instalação dos municípios.</mark>
+> > (B) à União, sob condição de transferir integralmente o produto arrecadado ao novo Estado.
+> > (C) <mark style="background:#affad1">ao próprio novo Estado, cumulativamente com os impostos de competência estadual.</mark>
+> > (D) ao Estado confinante de maior extensão territorial, mediante convênio de cooperação.
+> > (E) a consórcio público interfederativo instituído por lei complementar federal.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem não tem Municípios dentro de si cobra os impostos deles: o **Estado** sem Municípios institui, <span class="g-cond">cumulativamente</span>, os impostos estaduais e os municipais (CTN, art. 18, II). A União só faz isso em <mark style="background:#fff88f">Território Federal</mark> (CF, art. 147; CTN, art. 18, I). Estado é ente federado com competência própria; Território é autarquia da União.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa A transplanta a regra do Território (União cobra tudo) para um Estado. A palavra "cumulativamente" está certa; o ente é que foi trocado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 147 da CF (CF/88, ed. Senado 2026, p. 88)
+> > > Art. 147. Competem à União, <span class="g-comp">em Território Federal</span>, os impostos estaduais e, se o Território não for dividido em Municípios, <span class="g-cond">cumulativamente</span>, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] — a nota traz só o art. 147 da CF (Território e DF). **Não encontrei** o art. 18, II, do CTN (Estado não dividido em Municípios): candidato a `/triar-inbox`.
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:797, 823`; CTN, art. 18 (fora da nota).
+
 ### 28/10
 
 > [!calendar]- 📅 28/10/2026 (11 dúvidas · clique para expandir)

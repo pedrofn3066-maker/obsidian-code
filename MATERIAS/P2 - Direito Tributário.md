@@ -820,7 +820,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > [!quote]- Texto literal: Art. 146-A e Art. 147 (CF/88, ed. Senado 2026, p. 88)
 > Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.
 >
-> Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+> Art. 147. Competem à União, <mark style="background:rgba(255,0,0,0.25)">em Território Federal</mark>, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: o CTN, nesta mesma seção, diz que a competência é indelegável e que o não-exercício não a transfere a outro ente (art. 8º).
