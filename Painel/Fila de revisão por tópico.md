@@ -1,24 +1,28 @@
 ---
 tipo: painel
-gerado: 01/11/2026 10:03
+gerado: 01/11/2026 21:09
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 01/11/2026 10:03. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 01/11/2026 21:09. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.
 
-**Hoje (01/11/2026):** 2 ilusão(ões) de saber · 11 tópico(s) para reler · 21 para refazer · 24 por esquecimento · 126 conceito(s) voltam hoje · 8 dominado(s) vencem.
+**Hoje (01/11/2026):** 6 ilusão(ões) de saber · 8 tópico(s) para reler · 17 para refazer · 15 por esquecimento · 123 conceito(s) voltam hoje · 8 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
 | Conceito | Histórico |
 | --- | --- |
-| [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] — Razão é facultativo (obrigatório p/ IRPJ) e sistemático; Diário é obrigatório e cronológico | ❌ 30/10 (FCC, exceção) 🎯certeza → ✅ 30/10 (FCC, caso prático) |
+| [[P1 - Macro Economia#- Balanço de Pagamentos;]] — no BP, exportações, receitas, redução de reservas e aumento de obrigações vão a crédito; importações e despesas, a débi… | ❌ 01/11 (FCC, definição) 🎯certeza |
+| [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] — intervenção do Estado em Município: TJ dá provimento a representação para prover execução de lei, ordem ou decisão judi… | ❌ 01/11 (FCC, definição) 🎯certeza |
+| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — lei orgânica: interstício mínimo de dez dias entre os turnos e dois terços; prazo maior que o mínimo vale | ❌ 01/11 (FCC, caso prático) 🎯certeza |
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — desistência da impugnação: 25% da multa, pagamento integral em 15 dias, sem outra redução | ❌ 29/10 (FCC, caso prático) → ✅ 29/10 (FCC, sequência) → ❌ 30/10 (FCC, exceção) 🎯certeza → ✅ 30/10 (FCC, definição) |
+| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] — Municípios não constam do art. 24, mas suplementam a legislação federal e a estadual no que couber | ❌ 01/11 (FCC, exceção) 🎯certeza → ✅ 01/11 (FCC, comparação) |
+| [[P2 - Fluência de Dados BD#Transformação]] — pivotamento transforma linhas em colunas; derretimento é o inverso, colunas em linhas | ❌ 01/11 (FCC, comparação) 🎯certeza → ✅ 01/11 (FCC, caso prático) |
 
 ## 1. Reler antes de refazer (erro de compreensão, acerto abaixo de 60% ou `desconhecimento`)
 
@@ -27,11 +31,8 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] | errou em 28/10 (0%) · releia o heading antes de refazer questões | 14.6% | 3 |
 | [[P2 - Direito Tributário#Legislação Tributária;]] | errou em 28/10 (0%) · releia o heading antes de refazer questões | 9.2% | 3 |
 | [[P2 - Legislação Tributária Estadual (RS)#- ITCD]] | errou em 29/10 (50%) · releia o heading antes de refazer questões | 15.5% | 0 |
-| [[P1 - Penal#- Aplicação da lei penal]] | errou em 27/10 (0%) · releia o heading antes de refazer questões | 5.1% | 4 |
 | [[P2 - CASP#- BP]] | errou em 02/10 (0%) · releia o heading antes de refazer questões | 4.0% | 1 |
 | [[P1 - Contabilidade Geral#Balancete de verificação]] | errou em 22/10 (0%) · releia o heading antes de refazer questões | 3.7% | 0 |
-| [[P1 - Contabilidade Geral#DFC, DMPL e DVA]] | errou em 29/10 (50%) · releia o heading antes de refazer questões | 6.6% | 2 |
-| [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] | errou em 29/10 (50%) · releia o heading antes de refazer questões | 3.7% | 0 |
 | [[P2 - CASP#- Imobilizado]] | errou em 02/10 (50%) · releia o heading antes de refazer questões | 3.6% | 3 |
 | [[P1 - Direito Administrativo#Atos administrativos: atributos, espécies, invalidação]] | errou em 24/10 (50%) e nada foi escrito sobre isso · heading ainda sem conteúdo escrito | 5.5% | 4 |
 | [[P2 - Reforma Tributária#BLOCO 5 . LC 214: Administração do IBS e da CBS e Imposto Seletivo]] | errou em 13/10 (50%) · releia o heading antes de refazer questões | 2.0% | 0 |
@@ -40,25 +41,21 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P2 - Legislação Tributária Estadual (RS)#- Procedimento Tributário Administrativo]] | errou em 31/10 (0%) · correção já escrita em 31/10 — refaça questões do tópico | 10.0% | 0 |
+| [[P1 - Auditoria#- Amostragem em Auditoria;]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 9.9% | 4 |
+| [[P1 - Direito Civil#- Prescrição e decadência;]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 9.6% | 3 |
 | [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] | errou em 08/10 (40%) · correção já escrita em 08/10 — refaça questões do tópico | 14.6% | 4 |
-| [[P1 - Direito Constitucional#Jurisprudência]] | errou em 24/10 (67%) · correção já escrita em 26/10 — refaça questões do tópico | 20.3% | 0 |
-| [[P1 - Estatística#Probabilidade]] | errou em 13/10 (67%) · refaça uma bateria curta (~15 questões) | 20.1% | 0 |
-| [[P1 - Auditoria#- Amostragem em Auditoria;]] | errou em 08/10 (33%) · correção já escrita em 23/10 — refaça questões do tópico | 9.9% | 4 |
-| [[P2 - CASP#- Provisões, passivos e ativos contingentes]] | errou em 24/10 (0%) · correção já escrita em 24/10 — refaça questões do tópico | 6.3% | 3 |
+| [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 17.4% | 4 |
 | [[P2 - CASP#- PCASP e escrituração contábil pública]] | errou em 02/10 (0%) · correção já escrita em 31/10 — refaça questões do tópico | 6.3% | 2 |
-| [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 12.3% | 0 |
-| [[P1 - Direito Constitucional#- Administração Pública (arts. 37 a 43);]] | errou em 09/10 (0%) · correção já escrita em 11/10 — refaça questões do tópico | 6.0% | 3 |
-| [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]] | errou em 23/10 (67%) · refaça uma bateria curta (~15 questões) | 11.0% | 4 |
-| [[P1 - Direito Civil#- Prescrição e decadência;]] | errou em 26/10 (67%) · correção já escrita em 26/10 — refaça questões do tópico | 9.6% | 3 |
-| [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] | errou em 09/10 (0%) · correção já escrita em 23/10 — refaça questões do tópico | 3.2% | 0 |
-| [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] | errou em 07/10 (50%) · correção já escrita em 24/10 — refaça questões do tópico | 4.5% | 0 |
-| [[P2 - Direito Tributário#Extinção do Crédito tributário]] | errou em 26/10 (67%) · correção já escrita em 27/10 — refaça questões do tópico | 6.5% | 4 |
+| [[P1 - Penal#- Aplicação da lei penal]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 5.1% | 4 |
+| [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 4.7% | 0 |
+| [[P1 - Direito Financeiro#- Lei orçamentárias (LDO, PPA e LOA)]] | errou em 01/11 (67%) · correção já escrita em 01/11 — refaça questões do tópico | 12.3% | 0 |
+| [[P1 - Macro Economia#- Balanço de Pagamentos;]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 4.1% | 1 |
+| [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 4.5% | 0 |
 | [[P1 - Contabilidade Geral#Contabilidade Basica]] | errou em 22/10 (50%) · correção já escrita em 23/10 — refaça questões do tópico | 4.1% | 4 |
+| [[P2 - Direito Tributário#Competência Tributária;]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 3.7% | 4 |
 | [[P2 - CASP#1.REGIMES ORÇAMENTÁRIO E PATRIMONIAL]] | errou em 01/11 (67%) · correção já escrita em 01/11 — refaça questões do tópico | 4.9% | 2 |
-| [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] | errou em 09/10 (67%) · refaça uma bateria curta (~15 questões) | 4.7% | 0 |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 27/10 (0%) · correção já escrita em 28/10 — refaça questões do tópico | 1.5% | — |
-| [[P1 - Auditoria#- Auditoria Fiscal;]] | errou em 30/10 (67%) · correção já escrita em 31/10 — refaça questões do tópico | 4.3% | 0 |
+| [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]] | errou em 01/11 (67%) · correção já escrita em 01/11 — refaça questões do tópico | 2.0% | 0 |
 | [[P1 - Direito Empresarial#Sociedade em comum]] | errou em 27/10 (67%) · correção já escrita em 27/10 — refaça questões do tópico | 1.5% | — |
 | [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] | errou em 13/10 (67%) · refaça uma bateria curta (~15 questões) | 1.0% | 0 |
 
@@ -66,12 +63,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] | último contato 08/10 (24 dias) · intervalo de 7d para dom 0 | 6.9% | 0 |
-| [[P2 - CASP#- NBC TSP 34]] | último contato 25/09 (37 dias) · intervalo de 15d para dom 3 | 10.9% | 3 |
-| [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]] | último contato 08/10 (24 dias) · intervalo de 7d para dom 0 | 3.6% | 0 |
 | [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] | último contato 22/10 (10 dias) · intervalo de 7d para dom 0 | 4.8% | 0 |
-| [[P2 - CASP#- DFC]] | último contato 23/09 (39 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
-| [[P1 - Administração Geral#- Processo de planejamento]] | último contato 09/09 (53 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Administração Geral#- Indicadores de desempenho]] | último contato 09/09 (53 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Auditoria#Auditoria Interna;]] | revisão agendada vencida desde 28/08 | 6.6% | 0 |
 | [[P2 - CASP#- Redução ao valor recuperável]] | último contato 25/09 (37 dias) · intervalo de 7d para dom 1 | 4.0% | 1 |
@@ -82,14 +74,10 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Administração Geral#- Administrador e Administração]] | revisão agendada vencida desde 30/09 | 3.3% | — |
 | [[P1 - Administração Geral#Resumo do capítulo Administrador]] | revisão agendada vencida desde 30/09 | 3.3% | — |
 | [[P1 - Língua Portuguesa#Concordância nominal e verbal]] | último contato 23/10 (9 dias) · intervalo de 7d para dom 2 | 4.3% | 2 |
-| [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
-| [[P1 - Direito Constitucional#- Da Nacionalidade (arts. 12 e 13 da CF/1988)]] | último contato 23/10 (9 dias) · intervalo de 7d para dom 0 | 2.3% | 0 |
 | [[P2 - CASP#- Depreciação]] | último contato 02/10 (30 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
 | [[P2 - Fluência de Dados BD#- Definições e Funções de Data Warehouse e Data Mart]] | último contato 10/09 (52 dias) · intervalo de 30d para dom 4 | 7.0% | 4 |
-| [[P1 - Direito Administrativo#- Serviço Público.]] | último contato 24/09 (38 dias) · intervalo de 30d para dom 4 | 8.7% | 4 |
 | [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] | último contato 05/10 (27 dias) · intervalo de 7d para dom 0 | 1.0% | 0 |
 | [[P2 - CASP#- Patrimônio público]] | último contato 14/09 (48 dias) · intervalo de 30d para dom 4 | 3.3% | 4 |
-| [[P1 - Língua Portuguesa#Pontuação]] | último contato 30/09 (32 dias) · intervalo de 30d para dom 4 | 4.0% | 4 |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -225,7 +213,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - TCU primeiro assina prazo; só se não atendido susta o ato impugnado — ❌ 25/10 (FCC, sequência) · ângulo sugerido: **definição**
 - TCU susta o ato impugnado direto; contrato é sustado pelo Congresso (90 dias, depois o TCU decide) — ❌ 24/10 (FCC, definição) → ❌ 24/10 (FCC, caso prático) → ✅ 25/10 (FCC, comparação) · ângulo sugerido: **exceção**
 
-_(+31 heading(s); rode com `--max N`)_
+_(+29 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -244,16 +232,14 @@ _(+31 heading(s); rode com `--max N`)_
 - [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;]] — 6 erros, o último em 21/10
 - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q43]] — 6 erros, o último em 13/10
 - [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q15]] — 6 erros, o último em 25/09
+- [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]] — 5 erros, o último em 01/11
 - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência)]] — 5 erros, o último em 11/10
 - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — 5 erros, o último em 08/10
-- [[P1 - Auditoria#- Amostragem em Auditoria;]] — 5 erros, o último em 08/10
 - [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] — 5 erros, o último em 08/10
 - [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] — 4 erros, o último em 28/10
 - [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — 4 erros, o último em 24/10
 - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]] — 4 erros, o último em 24/10
 - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]] — 4 erros, o último em 24/10
-- [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — 4 erros, o último em 09/10
-- [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q56]] — 4 erros, o último em 08/10
 - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q33]] — 4 erros, o último em 07/10
 - [[P2 - CASP#- Estoque]] — 4 erros, o último em 06/10
 - [[P2 - Reforma Tributária#Serviços financeiros e operações com bens imóveis (EC 132, art. 10)]] — 4 erros, o último em 03/10
@@ -265,3 +251,5 @@ _(+31 heading(s); rode com `--max N`)_
 - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — 3 erros, o último em 28/10
 - [[P1 - Contabilidade Geral#Dividendos]] — 3 erros, o último em 26/10
 - [[P1 - Direito Civil#- Fatos e Negócios Jurídicos;]] — 3 erros, o último em 25/10
+- [[P1 - Direito Constitucional#-Mandado de Injunção]] — 3 erros, o último em 24/10
+- [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — 3 erros, o último em 21/10
