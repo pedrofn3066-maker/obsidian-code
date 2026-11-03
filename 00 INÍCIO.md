@@ -41,15 +41,17 @@ if (!dia) {
 
 ## Ordem do dia
 
-| Passo | Faça | Abra |
+Uma ferramenta por momento (desde 03/11/2026):
+
+| Passo | Faça | Com |
 | --- | --- | --- |
-| 1 | Revisar o que errei ontem | [[S1 - Revisão de ontem]] |
-| 2 | Para cada slot da tabela acima: ver o item, estudar e treinar com `/aula` | [[Plano do dia]] |
-| 3 | Atividade do Guruja da semana | [[Meta Guruja]] |
-| 4 | Fechar o dia: conferir se todos os cadernos entraram | [[Dia]] |
+| 1 | Revisar o que errei ontem (S1 em texto) e o que ficou devendo | `/revisao` |
+| 2 | Cada slot da tabela acima, na ordem e no tempo do plano | `/slot` · [[Plano do dia]] |
+| 3 | Atividade do Guruja da semana no TEC; erro entra na hora | [[Meta Guruja]] · `/tec-erros` (no Mac) |
+| 4 | Fechar o dia: cadernos do TEC no Diario | `/importar-tec` (no Mac) |
 | Domingo | Simulado, correção e balanço da semana | [[Fechamento da semana]] |
 
-**Não sei o que fazer agora:** peça ao Claude "plano de hoje" e vá um passo de cada vez.
+**Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
 
 ## O que fazer na próxima sessão de cada matéria
 
@@ -71,9 +73,10 @@ if (!dia) {
 > [!note]- Quando o plano mandar
 > | O quê | Nota |
 > | --- | --- |
-> | Fila do que revisar | [[Fila de revisão]] · [[Fila de reforço]] · [[Agenda de releitura]] |
-> | Onde está o ponto | [[Ganho potencial]] · [[Diagnóstico de erro]] |
+> | Fila do que revisar | [[Fila de revisão por tópico]] · [[Agenda de releitura]] |
+> | Onde está o ponto | [[Ganho potencial]] |
 > | O que já fiz hoje | [[Hoje]] |
+> | Análise quantitativa | [[Análise]] |
 > | Concurso: o que se sabe e o plano | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] |
 > | Anotações rápidas | [[Capturas]] · [[Duvidas]] |
 
@@ -84,4 +87,5 @@ if (!dia) {
 > - Aulas já feitas: [[Questoes/Aula/Aula|Aula]] · [[Claude - Controle de Estudos Diários]]
 > - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
 > - Provas e cobertura: [[Leitura de provas anteriores]] · [[Cobertura VINTEUM]]
+> - Painéis do domingo e de consulta: [[Fila de reforço]] · [[Diagnóstico de erro]] · [[Dia]] (em `Detalhes/Painel/`)
 > - Tudo o que não é do estudo diário: [[Detalhes/Detalhes|Detalhes]] (nada foi apagado)

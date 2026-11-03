@@ -71,6 +71,7 @@ NOTA_BLOCO = {
     "P1 - Direito Administrativo": "Const./Adm./Civil/Penal",
     "P1 - Direito Civil": "Const./Adm./Civil/Penal",
     "P1 - Penal": "Const./Adm./Civil/Penal",
+    "P1 - Direito Empresarial": "Const./Adm./Civil/Penal",
     "P1 - Língua Portuguesa": "Língua Portuguesa",
     "P1 - Administração e Governança Pública": "Adm. e Governança",
     "P1 - Administração Geral": "Adm. e Governança",

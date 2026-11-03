@@ -36,8 +36,8 @@ tags:
 >   * **Assunto:** Fato gerador do ICMS no transporte: início da prestação, e não a entrega (lote 6 da /aula na LC 87/96, 1 erro, com certeza).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
->   * **Assunto:** CPC 23: dúvida entre política e estimativa vale estimativa (prospectiva); erro imaterial não intencional não se corrige; retroação impraticável vai ao saldo mais antigo praticável, com ajuste no PL (rodada R4 da /revisao, 3 erros, todos com certeza).
->   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (3 análises enxutas, com quadro).
+>   * **Assunto:** CPC 23: dúvida entre política e estimativa vale estimativa (prospectiva); erro imaterial não intencional não se corrige; retroação impraticável vai ao saldo mais antigo praticável, com ajuste no PL (rodada R4 da /revisao, 3 erros, todos com certeza); política para transação inédita não é mudança de política (rodada R5, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (4 análises enxutas, com quadro).
 
 > [!calendar]- 📅 01/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-01
+atualizado: 2026-11-03
 ---
 
 # Agenda
@@ -133,13 +133,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 ## Simples Nacional (LC 123/2006)
 
-**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (parte 1 e, em 28/10, crédito do não optante) e [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (28/10) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `13/10`, `27/10` e `28/10`) · **Aula:** [[Claude - P2 - Direito Tributário]]
+**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (retenção de ISS, vedações à opção e crédito de ICMS na compra de optante, §§ 1º a 3º do art. 58) e [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (baixa presumida, responsabilidade solidária e opção em início de atividade) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `13/10`, `27/10`, `28/10` e `03/11`) · **Aula:** [[Claude - P2 - Direito Tributário]]
 
 > [!todo] Próxima sessão
-> Abrir pela fila: 🎯 **crédito do não optante** (ilusão de saber em 28/10: o que tira o crédito é o destino, comercialização ou industrialização, nunca o âmbito interestadual), volta em 30/10; depois confirmar a **responsabilidade solidária** na baixa e a **presunção de baixa** após 60 dias de silêncio. Ainda sem treino: a **parte 2 de Tributos e Contribuições** (sublimites de ICMS e ISS, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e prazo do DAS, ICMS-ST e MEI) e a CF/EC 132 do início de Disposições Preliminares (IBAM São Vicente Q25).
+> Abrir pela fila: **ISS por valor fixo** (sem retenção, salvo ISS devido a outro Município; errou em 13/10 e 03/11, volta 04/11) e o **rol em que o optante não consigna o crédito** (acerto chutado em 03/11, volta 04/11); depois **baixa** (silêncio de 60 dias, solidária) e **opção em início de atividade** (30 dias), que voltam em 05/11, e o **1,36% × 1,44%**, em 07/11. Ainda sem treino: **Fórum, CGSN e CGSIM** (3 erros seus em Disposições Preliminares, voltam hoje na fila), **isenção do IR sobre lucros distribuídos** (2 erros em 11/10), as **Vedações da LC 123** (peso 3), a Definição de ME/EPP e o MEI, e da parte 2 de Tributos e Contribuições: sublimites de ICMS e ISS, regime de caixa, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e ICMS-ST.
 
-> [!info]- Desempenho (28/10, /aula)
-> **4 de 6** (67%) em 2 lotes, estilo FCC: 1/3 e 3/3. Padrão: **troca de uma palavra do parágrafo**, o âmbito ("interestadual") e o efeito do silêncio do órgão. Uma ilusão de saber (crédito do não optante, com certeza) e dois acertos chutados. Funcionou: repetir os três pontos em ângulo novo no lote seguinte (3/3).
+> [!info]- Desempenho (03/11, /aula)
+> **12 de 18** (67%) em 6 lotes, estilo FCC: 2/3, 0/3, 3/3, 1/3, 3/3 e 3/3. Padrão: **uma palavra ou número trocado** (presumida × pendente, solidária × subsidiária, 30 × 60 dias, 1,44% como critério de tempo), a regra geral colada na exceção (ISS por valor fixo) e o âmbito lido pela metade (transporte intermunicipal). Calibração: certeza 3/3, sem marca 8/12, chute 1/3; nenhuma ilusão de saber e um acerto frágil (rol do emissor). Funcionou: refazer no mesmo dia os pontos errados em ângulo novo (lotes 3 e 5, ambos 3/3) e descartar condições inventadas nos distratores (lote 6, 3/3).
 
 ## Estatística
 

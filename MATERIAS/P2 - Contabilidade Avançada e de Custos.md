@@ -749,7 +749,7 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 | **Política** contábil | **Retrospectiva** — como se sempre tivesse sido aplicada, a tantos períodos anteriores quanto possível |
 | **Estimativa** contábil | **Prospectiva** |
 
-**Não configura mudança de política contábil:** adotar política para transação/evento que **difere em essência** dos anteriores; ou adotar política nova para transação/evento que **não ocorria antes**, ou que era **imaterial**. Nesses casos não há "mudança" a aplicar retrospectivamente — é a primeira vez que o fato acontece.
+**Não configura mudança de política contábil:** adotar política para transação/evento que **difere em essência** dos anteriores; ou adotar política nova para transação/evento que **não ocorria antes**, ou que era **imaterial**. <mark style="background:rgba(255,0,0,0.25)">Nesses casos não há "mudança" a aplicar retrospectivamente</mark> — é a primeira vez que o fato acontece.
 
 ⚠️ **Difícil separar mudança de política de mudança de estimativa?** A norma resolve <mark style="background:rgba(255,0,0,0.25)">pela **estimativa**</mark> — trata-se como mudança de estimativa contábil (aplicação prospectiva).
 

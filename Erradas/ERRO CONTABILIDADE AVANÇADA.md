@@ -92,7 +92,7 @@ Um quinto processo, considerado remoto no ano anterior, foi condenado em última
 
 ### 03/11
 
-> [!calendar]- 📅 03/11/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 03/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — dúvida entre política e estimativa: trata-se como estimativa
 > > Quando é difícil distinguir uma mudança de política contábil de uma mudança de estimativa contábil, a mudança deve ser tratada como:
 > >
@@ -178,6 +178,35 @@ Um quinto processo, considerado remoto no ano anterior, foi condenado em última
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
+>
+> > [!question]- 03/11 16:20 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — política nova para transação inédita não é mudança de política
+> > Uma entidade adota, pela primeira vez, uma política para um tipo de transação que nunca havia ocorrido. Essa adoção:
+> >
+> > (A) é mudança de política, aplicada retrospectivamente.
+> > (B) é mudança de estimativa, aplicada prospectivamente.
+> > <mark style="background:#affad1">(C) não é mudança de política, então não há o que aplicar retrospectivamente.</mark>
+> > (D) é retificação de erro, com reapresentação dos comparativos.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(E) é mudança de política, mas só prospectiva por ser a primeira vez.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C: sem mudança, não há o que retroagir
+> > > <mark style="background:#fff88f">Adotar política para transação que nunca ocorreu antes não é mudança de política.</mark> Como é a primeira vez que o fato acontece, não existe "antes" para refazer: não há aplicação retrospectiva, nem prospectiva "por ser a primeira vez". Os mesmos casos: transação que difere em essência das anteriores e transação que era imaterial.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | É mudança de política? | Aplicação |
+> > > | --- | --- | --- |
+> > > | CPC exige, ou nova política gera informação mais relevante e confiável | **sim** | retrospectiva |
+> > > | Transação que difere em essência das anteriores | não | nada a aplicar |
+> > > | Evento que não ocorria antes | não | nada a aplicar |
+> > > | Transação que era imaterial | não | nada a aplicar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa E soa razoável porque mistura as duas palavras que você conhece (política e prospectiva). Teste: se não havia o fato antes, não há "mudança". Sem mudança, não há tratamento retrospectivo a escolher.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
 
 ### 24/10
 

@@ -268,3 +268,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`) · grifado em vermelho
 > > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]
+
+> [!question]- 03/11/2026 · Contabilidade Avançada · Política para transação inédita não é mudança de política
+> **Pergunta:** erro da `/revisao` (R5, chute): marquei "mudança de política, mas só prospectiva por ser a primeira vez" para política adotada em transação que nunca ocorreu.
+>
+> **Explicação do Tutor:**
+> Se o fato ==nunca ocorreu antes== (ou difere em essência, ou era imaterial), ==não há "mudança" de política==: é a primeira vez, não há período anterior para refazer. Não existe "política prospectiva por ser a primeira vez".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Mudança de política? |
+> > | --- | --- |
+> > | CPC exige / nova política mais relevante e confiável | **sim** (retrospectiva) |
+> > | Transação diferente em essência | não |
+> > | Evento que não ocorria antes | não |
+> > | Transação que era imaterial | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:752`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]

@@ -6,8 +6,8 @@ bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Políticas, erros e estimativas contábeis (CPC 23);"
 slot:
-total: 5
-acertos: 2
+total: 10
+acertos: 6
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-11-03.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- - Políticas, erros e estimativas contábeis (CPC 23); — 2/5
+- - Políticas, erros e estimativas contábeis (CPC 23); — 6/10
 
 Log completo: [[2026-11-03]] (`Questoes/Aula/`).

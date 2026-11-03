@@ -71,6 +71,20 @@ O plano avisa no topo quando não há fechamento da semana (ou quando ele é de 
 
 Cada item traz o tópico (nome do checklist VINTEUM), `→` o heading da nota onde ele mora quando o nome difere, o peso, o `dom` e **o motivo**. O motivo é a parte que importa — se ele não bate com o que você sabe do tópico, a recomendação está errada e o `--diag` mostra por quê.
 
+**Onde parou e com que skill (desde 03/11/2026).**
+
+| No plano | O que aparece |
+| --- | --- |
+| Item cujo heading (ou um sub-heading dele) a [[Agenda]] cita num `[[Nota#Heading]]` | Linha amarela **onde parou**, com o "Próxima sessão" daquela seção e a data do Desempenho |
+| Seção da Agenda que toca outro tópico do slot (ou a nota inteira, se a seção não tem heading: casa pelo título) | A mesma linha no **topo do slot**, no máximo 2 (as mais recentes), com `→ /aula <heading>` |
+| Seção com mais de 14 dias ou sem data | A linha leva **"confira"** e fica apagada: a fila pode ter mudado |
+| Fazer questões | `/slot Sx` no chat (ou o caderno do TEC) |
+| Revisar | `/slot Sx`; se o erro foi de desconhecimento, `/aula <heading>` antes |
+| Ler (heading sem texto) | `/absorver-pdf` com o PDF do chip Material |
+| S1 | `/revisao` |
+
+A Agenda só **mostra**: a ordem dos itens continua vindo de peso, erro e esquecimento, porque é texto livre e a matéria com Agenda mais detalhada passaria na frente sem ter mais peso. Seção sem link de nota e sem título reconhecível sai no fim do `--texto` ("Agenda sem [[Nota#Heading]]"). O código está em `ler_agenda`, `agenda_do_item` e `metodo` do `PY/plano-dia.py`.
+
 **Ler** — o heading não tem conteúdo escrito (menos de 3 linhas reais, sem contar tracker, link do TEC e tag), ou nem existe heading correspondente. Ordena por peso × lacuna, onde lacuna = (5 − dom) ÷ 5 e `dom 0` conta como lacuna cheia. Erro recente num tópico sem nada escrito **dobra** a prioridade: é o erro que não virou nota. Fica fora da lista o tópico com `dom ≥ 4` ou testado nos últimos 30 dias sem erro — ali o que falta é transcrição, não leitura (isso é [[Cobertura VINTEUM]]).
 
 **Fazer questões** — tem conteúdo escrito e **nenhum caderno desde que foi escrito**: estudado e nunca testado, ou reescrito depois do último teste. Ordena por peso × lacuna × 1,5.

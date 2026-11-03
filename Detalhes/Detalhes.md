@@ -24,6 +24,8 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `Painel/` (3 painéis) | `Questoes/Paineis/` | Cobertura VINTEUM, Leitura de provas anteriores e Por slot: consulta, não uso diário. Os painéis diários foram para `Painel/` na raiz |
 | `TEC - Árvore de assuntos.md` | `Questoes/` | 2.933 linhas geradas por `PY/tec-arvore.py`; só o Plano do dia a lê |
 | `SEFAZ RS/` | `SEFAZ RS/` | Protocolo Neurocientífico, Mapa Visual, `Referências/` (régua FCC de SP, leis do RS de 2018) e `TaskNotes/` vazia |
+| `Painel/` (mais 4, em 03/11) | `Painel/` | `Dia`, `Diagnóstico de erro`, `Fila de reforço` e `Fila de revisão` (a Dataview antiga; a viva é `Painel/Fila de revisão por tópico`): fora dos arquivos abertos recentemente. O Fechamento de domingo do `plano-dia.py` aponta para cá |
+| `skills-desativadas/` | `.agents/skills/` | Em 03/11: as 5 `copilot-*` (plugin desativado desde 11/10) e as cópias locais de `obsidian-markdown`, `obsidian-bases`, `obsidian-cli` e `json-canvas` (vêm iguais pelo plugin `anthropic-skills`). Fora de `.agents/skills/` não são carregadas; para reativar, `git mv` de volta |
 | `Slots - histórico (Bahia).md` | `Painel/Slots (Grade Semanal).md` | As análises de setembro da Bahia; o Slots ficou só com o SEFAZ-RS |
 
 ## Pastas técnicas escondidas da barra lateral

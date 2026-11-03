@@ -52,6 +52,8 @@ SEFAZ_RS = VAULT / "SEFAZ RS"  # notas específicas do SEFAZ-RS (ex.: LTE do RS)
 DIARIO = VAULT / "Questoes" / "Diario"
 GRADE = VAULT / "Painel" / "Slots (Grade Semanal).md"
 FECHAMENTO = VAULT / "Painel" / "Fechamento da semana.md"
+AGENDA = VAULT / "Agenda.md"   # "Próxima sessão" por matéria, gravada pela /aula (Passo 8)
+AGENDA_VELHA = 14              # dias: seção mais antiga que isso aparece com "confira"
 
 # ---------------------------------------------------------------------------
 # CONFIGURAÇÃO
@@ -129,10 +131,10 @@ TAREFAS_ESPECIAIS = {
          "confira o ranking do Ganho potencial, os rodízios de S5 e a Fila de reforço; o plano da semana lê dali.",
          [("Fechamento da semana", "Painel/Fechamento da semana"),
           ("Ganho potencial", "Painel/Ganho potencial"),
-          ("Fila de reforço", "Painel/Fila de reforço")]),
+          ("Fila de reforço", "Detalhes/Painel/Fila de reforço")]),
         ("fechar", "Diagnóstico de erro", 15,
          "Agrupe os erros da semana por erro_tipo: o que mais se repete manda no plano.",
-         [("Diagnóstico", "Painel/Diagnóstico de erro")]),
+         [("Diagnóstico", "Detalhes/Painel/Diagnóstico de erro")]),
     ],
     ("discursiva", None): [
         ("escrever", "Escolher tema e escrever, cronometrado", 50,
@@ -1012,6 +1014,115 @@ def unidade_do_heading(unidades, pares, texto):
     return melhor[1] if melhor else None
 
 
+RE_WIKI = re.compile(r"\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]*))?\]\]")
+
+
+def _ddmm(m, hoje):
+    try:
+        d = date(hoje.year, int(m.group(2)), int(m.group(1)))
+    except ValueError:
+        return None
+    return d.replace(year=d.year - 1) if d > hoje else d
+
+
+def limpar_agenda(txt):
+    txt = RE_WIKI.sub(lambda m: m.group(3) or (m.group(2) or m.group(1)).split("#")[-1], txt)
+    return re.sub(r"\s+", " ", txt.replace("**", "").replace("`", "")).strip()
+
+
+def ler_agenda(hoje):
+    """Seções '## matéria' da Agenda.md: os [[Nota#Heading]] citados, o callout 'Próxima sessão' e a data
+    do 'Desempenho'. O plano só mostra onde o Pedro parou; a ordem dos itens não muda."""
+    if not AGENDA.exists():
+        return []
+    secoes, atual, modo = [], None, None
+    for l in AGENDA.read_text(encoding="utf-8").splitlines():
+        if l.startswith("## "):
+            atual = {"titulo": l[3:].strip(), "links": [], "proxima": [], "data": None}
+            secoes.append(atual)
+            modo = None
+            continue
+        if atual is None:
+            continue
+        if re.match(r">\s*\[!todo\][+-]?\s*Próxima sessão", l):
+            modo = "proxima"
+            continue
+        m = re.match(r">\s*\[!info\][+-]?\s*Desempenho(.*)", l)
+        if m:
+            modo = None
+            d = re.search(r"(\d{1,2})/(\d{1,2})", m.group(1))
+            atual["data"] = _ddmm(d, hoje) if d else None
+            continue
+        if modo == "proxima":
+            if l.startswith(">"):
+                atual["proxima"].append(l[1:].strip())
+            else:
+                modo = None
+        for stem, h, _ in RE_WIKI.findall(l):
+            if existe_nota(stem.strip()):
+                atual["links"].append((stem.strip(), h.split("#")[-1].strip()))
+    por_nome = {chave(re.sub(r"^P\d - ", "", st)): st for st in stems_materias()}
+    for s in secoes:
+        s["texto"] = limpar_agenda(" ".join(x for x in s["proxima"] if x))
+        s["velha"] = s["data"] is None or (hoje - s["data"]).days > AGENDA_VELHA
+        # seção sem [[Nota#Heading]] (só o caderno de erros): casa com a nota pelo título, "Auditoria (SPED)"
+        s["nota"] = (None if any(h for _, h in s["links"])
+                     else por_nome.get(chave(s["titulo"].split("(")[0])))
+    return [s for s in secoes if s["texto"]]
+
+
+def agenda_casa(s, u):
+    """A seção cita o heading do item ou um sub-heading dele."""
+    if not u.heading:
+        return False
+    n, ui, univel, _ = u.heading
+    escopo = set(n.escopo(ui, univel)) | {ui}
+    idx = {chave_heading(t): i for i, _, t in n.headings}
+    return any(stem == n.stem and h and idx.get(chave_heading(h)) in escopo for stem, h in s["links"])
+
+
+def agenda_do_item(agenda, u):
+    return next((s for s in agenda if agenda_casa(s, u)), None)
+
+
+def agenda_do_slot_todo(agenda, unidades, stems, citadas, n=2):
+    """Seções que não casaram com um item escolhido, mas tocam um tópico do slot (ou a nota, se a seção não
+    tem heading). As 2 mais recentes."""
+    achadas = [a for a in agenda if id(a) not in citadas
+               and (a["nota"] in stems or any(agenda_casa(a, u) for u in unidades))]
+    return sorted(achadas, key=lambda a: a["data"] or date.min, reverse=True)[:n]
+
+
+def rotulo_agenda(s, limite=None):
+    quando = (f"sem data, confira" if s["data"] is None
+              else f"de {data_txt(s['data'])}, confira" if s["velha"] else data_txt(s["data"]))
+    texto = s["texto"] if not limite or len(s["texto"]) <= limite else s["texto"][:limite].rsplit(" ", 1)[0] + " …"
+    return f"onde parou ({s['titulo']} · {quando}): {texto}"
+
+
+def agenda_do_slot(s, a, limite=None):
+    """Linha de uma seção da Agenda que casou só com a nota do slot: continuar pela /aula no 1º heading citado."""
+    stems = {n.stem for n in s["notas"]}
+    alvo = next(((st, h) for st, h in a["links"] if st in stems and h), None)
+    if alvo:
+        return rotulo_agenda(a, limite) + f" → “/aula {alvo[0]} › {alvo[1]}”"
+    return rotulo_agenda(a, limite) + (f" → “/aula {a['nota']}”" if a["nota"] else "")
+
+
+def metodo(acao, u, slot, hoje):
+    """Qual skill usar no item: questões e revisão pela /slot; heading sem texto pela /absorver-pdf."""
+    if acao == "ler":
+        return " Sem texto no heading: traga a fonte com /absorver-pdf (chip Material); ele propõe antes de escrever."
+    if acao == "questoes":
+        return f" Ou no chat: “/slot {slot}” (lotes curtos espalhados pelos sub-headings; entram no Diario)."
+    erro = u.erro_recente(hoje)
+    c = u.caderno_do_erro(erro[0]) if erro else None
+    if c and c.erro_tipo == "desconhecimento" and u.heading_txt():
+        return (f" Erro de desconhecimento: “/aula {u.nota_exibida().stem} › {u.heading_txt()}” antes; "
+                f"depois “/slot {slot}”.")
+    return f" No chat: “/slot {slot}” (recuperação ativa e rodada de 5)."
+
+
 def associar(unidades, pares, cadernos, hoje):
     alvo = set(pares)
     for c in cadernos:
@@ -1249,11 +1360,7 @@ def dicas(acao, u, razoes, hoje):
         como += f" {u.ibam}" if u.ibam.startswith("Guruja") else f" IBAM: {u.ibam}"
     if cartao and acao in ("revisar", "questoes"):
         como += f" Antes ou depois: {cartao['n']} flashcards deste heading (chip 🃏)."
-    if acao in ("questoes", "revisar") and u.heading_txt():
-        # a /aula faz as questões inéditas curtas e grava no Diario (PY/aula-diario.py): contam como feitas
-        como += (f" Pela /aula: “/aula {u.nota_exibida().stem} › {u.heading_txt()}” "
-                 "(itens curtos, do básico ao avançado; entram no Diario).")
-    return {"onde": onde, "como": como, "tec": no}
+    return {"onde": onde, "como": como, "tec": no}  # a skill do item entra no plano(), que sabe o slot
 
 
 def secao_flash(itens_plano, unidades, hoje):
@@ -1736,6 +1843,7 @@ def plano(hoje, refazer=False):
     cadernos = ler_cadernos()
     dia = DIAS[hoje.weekday()]
     grade = ler_grade(hoje)
+    agenda = ler_agenda(hoje)
 
     fase_rf = fase_reta_final(hoje)
     slots = []
@@ -1743,7 +1851,8 @@ def plano(hoje, refazer=False):
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
              "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
-             "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None}
+             "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None,
+             "agenda": []}
         if guruja:
             s["guruja"] = guruja["slots"].get(slot, [])
             s["troca"] = guruja["trocas"].get(slot)
@@ -1837,11 +1946,17 @@ def plano(hoje, refazer=False):
                 nova_foto[slot] = {"rotulo": rotulo, "secoes": [
                     [acao, [{"nota": u.nota.stem, "topico": u.topico, "razoes": razoes} for u, razoes, _ in its]]
                     for acao, its in s["secoes"]]}
+                citadas = set()
                 for acao, its in s["secoes"]:
                     for u, _, extra in its:
                         extra["feito"] = feito_hoje(acao, u, hoje)
+                        extra["como"] += metodo(acao, u, slot, hoje)
+                        extra["agenda"] = agenda_do_item(agenda, u)
+                        if extra["agenda"]:
+                            citadas.add(id(extra["agenda"]))
                         if acao in ("questoes", "revisar"):
                             planejados.update((c.nome, t) for c, t in u.de_hoje)
+                s["agenda"] = agenda_do_slot_todo(agenda, unidades, {n.stem for n in s["notas"]}, citadas)
                 alocar(minutos - meta_min, s["secoes"])  # marca o que cabe; o flash só reforça o que cabe no slot
                 flash = secao_flash(s["secoes"], unidades, hoje)
                 if flash:
@@ -1856,9 +1971,11 @@ def plano(hoje, refazer=False):
             for texto, _, _ in c.itens if (c.nome, texto) not in planejados]
 
     s1 = ("S1 · ocupado pelo simulado" if dia == "domingo"
-          else "S1 · 30 min · revisão ativa — use o painel S1 - Revisão de ontem")
+          else "S1 · 30 min · revisão ativa — no chat: /revisao (S1 em texto e fila)")
     return {"data": hoje, "dia": NOME_DIA[hoje.weekday()], "semana": semana, "fase": fase,
             "congelado": foto is not None, "fora": fora,
+            "agenda_sem_link": [a["titulo"] for a in agenda
+                                if not a["nota"] and not any(h for _, h in a["links"])],
             "s1": s1, "slots": slots, "tem_grade": bool(grade), "fechamento": fech_msg,
             "reta_final": ({"dia": fase_rf[0], "desc": fase_rf[1],
                             "faltam": (PROVA_SANTOS - hoje).days} if fase_rf else None),
@@ -1934,6 +2051,8 @@ def render_texto(p):
             out.append(f"  {aviso}")
         if s["troca"]:
             out.append(f"  nesta semana: {s['troca']}")
+        for a in s["agenda"]:
+            out.append(f"  {agenda_do_slot(s, a, 240)}")
         if s["guruja"]:
             out.append("  Meta Guruja (primeiro)")
             for a in s["guruja"]:
@@ -1968,6 +2087,8 @@ def render_texto(p):
                 onde_txt = ' · '.join(r for r, _ in extra['onde'] if not r.startswith('TEC · ') or r == 'TEC · assunto')
                 if onde_txt:
                     out.append(f"       onde: {onde_txt}")
+                if extra.get("agenda"):
+                    out.append(f"       {rotulo_agenda(extra['agenda'], 240)}")
                 out.append(f"       como: {extra['como']}")
         if s["secoes"]:
             out += ["", f"  {REGISTRO}"]
@@ -1976,6 +2097,8 @@ def render_texto(p):
     if p["fora"]:
         out.append("Fora do plano hoje (questões que não marcam nenhum item): "
                    + "; ".join(f"{m} › {t} ({o})" for m, t, o in p["fora"]))
+    if p["agenda_sem_link"]:
+        out.append("Agenda sem [[Nota#Heading]] (não aparece no plano): " + "; ".join(p["agenda_sem_link"]))
     return "\n".join(out)
 
 
@@ -2038,6 +2161,9 @@ a.topico { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(
 .onde { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .1rem; }
 .onde .txt { font-size: .75rem; opacity: .6; padding: .18rem 0; }
 .como { display: block; font-size: .85rem; opacity: .8; }
+.agenda { display: block; font-size: .85rem; margin: .25rem 0; padding-left: .5rem;
+  border-left: 3px solid #c9a227; }
+.agenda.velha { opacity: .6; }
 .como::before { content: "como: "; opacity: .55; }
 .registro { margin-top: 1.2rem; font-size: .85rem; opacity: .7; padding: .5rem .8rem;
   border-left: 3px solid rgba(128,128,128,.4); }
@@ -2140,6 +2266,8 @@ def render_html(p):
         if s["notas"]:
             links = " · ".join(f'<a href="{uri(n)}">{escape(n.stem)}</a>' for n in s["notas"])
             h.append(f'<div class="notas">{links}</div>')
+        for a in s["agenda"]:
+            h.append(f'<div class="agenda{" velha" if a["velha"] else ""}">{escape(agenda_do_slot(s, a))}</div>')
         if s["secoes"]:
             h.append(f'<div class="roteiro">roteiro: {s["usado"]} min de {s["orcamento"]} '
                      f"+ {MIN_REGISTRO} de registro</div>")
@@ -2210,7 +2338,9 @@ def render_html(p):
                     f'<span class="meta">{escape(meta_item(u))}</span>'
                     f'<span class="razao">{escape(" · ".join(razoes))}</span>'
                     f'<span class="onde">{chips}</span>'
-                    f'<span class="como">{escape(extra["como"])}</span></div></li>')
+                    + (f'<span class="agenda{" velha" if extra["agenda"]["velha"] else ""}">'
+                       f'{escape(rotulo_agenda(extra["agenda"]))}</span>' if extra.get("agenda") else "")
+                    + f'<span class="como">{escape(extra["como"])}</span></div></li>')
             h.append("</ul>")
         if s["secoes"]:
             h.append(f'<div class="registro">{escape(REGISTRO)}</div>')

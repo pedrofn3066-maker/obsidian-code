@@ -33,6 +33,8 @@ Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓
 
 Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) a partir do heading do item. É ele que evita gastar o item inteiro no primeiro sub-heading.
 
+**Onde parou (desde 03/11/2026).** O plano copia, no item ou no topo do slot, o "Próxima sessão" da `Agenda.md` que cita aquele heading. Quando houver, o item **começa por ali**: os pontos que a Agenda manda abrir primeiro entram no 1º lote, e os "ainda sem treino" dela entram no alvo antes dos sem sinal. Linha marcada "confira" (mais de 14 dias): use só o que a fila ainda confirma.
+
 **Fazer questões** (lido e nunca testado, ou reescrito depois do último teste). É o teste do que foi escrito, sem aula antes:
 - Alvo pelo Passo 2 da `/aula`, espalhado pelos sub-headings do território: cada lote vai a um sub-heading diferente, de `dom` mais baixo e sem item no log primeiro.
 - Lotes de 3 no padrão do Passo 4 da `/aula`, subindo a escada (básico → exceção e comparação → caso curto). Orçamento: a faixa `⏱` do item, uns 2 min por item; 25 min dão uns 4 lotes.
