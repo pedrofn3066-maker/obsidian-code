@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/11
+
+> [!question]- 03/11/2026 · P1 - Macro Economia · Exportação a crédito, com a contrapartida em ativos de reserva a débito
+> **Pergunta:** erro da `/revisao` (S1, com certeza): marquei débito na exportação e crédito em ativos de reserva.
+>
+> **Explicação do Tutor:**
+> Toda partida dobrada tem dois lados que **não** podem ter o mesmo sinal. A ==exportação== é ==crédito== (operacional); as divisas que entram aumentam a reserva, e ==reserva que sobe é débito==. Foi a segunda vez que você inverteu crédito e débito no BP (a primeira foi em 01/11).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito (C) | Débito (D) |
+> > | --- | --- |
+> > | exportações | importações |
+> > | receitas | despesas |
+> > | redução de ativos de reserva | aumento de ativos de reserva |
+> > | aumento de obrigações | redução de obrigações |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:392-398`) · grifado em vermelho
+> > **Seus erros:** [[ERRO MACRO#03/11]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P1 - Macro Economia · Partidas dobradas do BP: exportação a crédito, importação a débito

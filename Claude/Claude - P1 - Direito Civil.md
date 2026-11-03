@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/11
+
+> [!question]- 03/11/2026 · P1 - Direito Civil · Decadência legal: o juiz conhece de ofício e a renúncia é nula
+> **Pergunta:** erro da `/revisao` (rodada R2, chute): marquei que o juiz só conhece da decadência legal se a parte alegar e que a renúncia seria válida depois de consumada.
+>
+> **Explicação do Tutor:**
+> Você levou para a decadência duas regras da ==prescrição== (depende de alegação da parte; renúncia depois de consumada). Na ==decadência legal==, o juiz ==conhece de ofício== e a ==renúncia é nula==. Só na ==decadência convencional== a parte precisa alegar, e o juiz não pode suprir a alegação. Em regra, as causas que impedem, suspendem ou interrompem a prescrição **não** se aplicam à decadência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Prescrição | Decadência legal | Decadência convencional |
+> > | --- | --- | --- | --- |
+> > | Juiz conhece de ofício? | depende de alegação | sim | não |
+> > | Renúncia | possível, depois de consumada | nula | — |
+> > | Impede, suspende, interrompe | aplicam-se | em regra, não | em regra, não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:687-693`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CIVIL#03/11]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P1 - Direito Civil · Cessão de crédito: o cedente responde pela existência, mas não pela solvência

@@ -65,6 +65,38 @@ No balancete do Banco Central, quando temos **aumento na conta de reservas inte
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/11 05:09 · Macroeconomia · Treino de Balanço de Pagamentos (estilo FCC, item ilustrativo, sem lastro de prova) — exportação a crédito, com a contrapartida em ativos de reserva a débito
+> > Um país exporta mercadorias no valor de 100 e recebe o pagamento em divisas, que passam a integrar suas reservas internacionais. Pelo método das partidas dobradas, o Balanço de Pagamentos registra:
+> >
+> > (A) <mark style="background:#affad1">crédito de 100 na exportação e débito de 100 em ativos de reserva.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">débito de 100 na exportação e crédito de 100 em ativos de reserva.</mark>
+> > (C) crédito de 100 na exportação e crédito de 100 em ativos de reserva.
+> > (D) débito de 100 na exportação e débito de 100 em ativos de reserva.
+> > (E) crédito de 100 na exportação, sem contrapartida, pois as reservas só variam por decisão do Banco Central.
+> >
+> > **Marquei:** 🟥 B (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Cada lançamento tem um par: a exportação é **crédito** e, como entram divisas, o ==aumento de ativos de reserva== é **débito**. Você inverteu os dois lados do par (reincidência: no S1 de 01/11 já tinha trocado crédito e débito). Atalho: <mark style="background:#fff88f">exportação, receita, redução de reserva e aumento de obrigação = crédito</mark>; reserva que **sobe** = débito. **(E)** a contrapartida existe sempre; reserva é a conta de caixa.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito (C) | Débito (D) |
+> > > | --- | --- |
+> > > | exportações de bens e serviços | importação de bens e serviços |
+> > > | receitas | despesas |
+> > > | redução de ativos de reserva | aumento de ativos de reserva |
+> > > | aumento de obrigações | redução de obrigações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter o par exportação × reserva. Teste: exportou 100 e recebeu divisas → crédito na exportação (operacional) e débito na reserva (caixa), que cresceu. Se os dois lados saem iguais (C/C ou D/D), a partida dobrada não fecha.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:392-398`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:392-401` (tabela e exemplo da exportação de 100); sem PDF-fonte no cofre, baseado só na nota
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)

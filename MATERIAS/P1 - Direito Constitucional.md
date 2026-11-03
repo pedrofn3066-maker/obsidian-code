@@ -1648,7 +1648,7 @@ II - **Intervenção estadual** **(art. 35)**: quando o Estado intervém em mu
 
 *3 – Sendo a decisão desrespeitada advinda da Justiça Federal ou Estadual, a competência para requisitar a intervenção ao Presidente da República será do **STF ou STJ**, caso se trate de assunto com repercussão constitucional ou infraconstitucional, respectivamente.
 
-*4 - § 3º - Nos casos do art. 34, VI e VII (**prover a execução de lei federal ou princípios sensíveis**), ou do art. 35, IV (**princípios da constituição estadual e prover execução de lei ou ordem judicial**) , dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o **decreto limitar-se-á a suspender a execução do ato impugnado**, se essa medida bastar ao restabelecimento da normalidade.
+*4 - § 3º - Nos casos do art. 34, VI e VII (**prover a execução de lei federal ou princípios sensíveis**), ou do art. 35, IV (**princípios da constituição estadual e prover execução de lei ou ordem judicial**) , <mark style="background:rgba(255,0,0,0.25)">dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa</mark>, o **<mark style="background:rgba(255,0,0,0.25)">decreto limitar-se-á a suspender a execução do ato impugnado</mark>**, se essa medida bastar ao restabelecimento da normalidade.
 
 * 5 - Os **princípios constitucionais sensíveis** são os elencados no art. 34, VII, da Constituição, cuja violação enseja a denominada representação interventiva:
 

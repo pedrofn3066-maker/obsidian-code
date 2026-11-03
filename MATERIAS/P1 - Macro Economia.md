@@ -395,7 +395,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1654)
 | --- | --- |
 | <mark style="background:rgba(255,0,0,0.25)">exportações de bens e serviços</mark> | <mark style="background:rgba(255,0,0,0.25)">importação de bens e serviços</mark> |
 | receitas | despesas |
-| redução de ativos de reserva | aumento de ativos de reserva |
+| redução de ativos de reserva | <mark style="background:rgba(255,0,0,0.25)">aumento de ativos de reserva</mark> |
 | aumento de obrigações | redução de obrigações |
 
 Em regra, o lançamento ocorre numa conta operacional, com a contrapartida numa <mark>conta de caixa (conta de reservas)</mark>, que registra os meios de pagamento internacionais à disposição do país. Exportação de 100: C Exportação (operacional) 100 / D Ativos de reserva (caixa) 100.

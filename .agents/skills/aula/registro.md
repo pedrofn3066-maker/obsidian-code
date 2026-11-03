@@ -15,16 +15,16 @@ data: 2026-10-13
 
 | Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno | Conf |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | IBAM | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] | ! |
+| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | FCC | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] | ! |
 ```
 
-- **Heading:** wikilink `[[Nota#Heading exato]]` da nota de `MATERIAS/` (ou `LTM ISS SANTOS/`), o mesmo que o item treinou. Sem wikilink válido a linha não conta no painel. Sem `|` dentro das células (nada de alias no wikilink).
+- **Heading:** wikilink `[[Nota#Heading exato]]` da nota de `MATERIAS/` (ou `SEFAZ RS/`), no **heading mais específico onde o conceito do item está escrito** (o `###` do território, não o heading que abriu a sessão). O `plano-dia.py` credita o item ao tópico cujo heading é esse ou o contém, então o filho também marca o pai. Conceito escrito num vizinho fora do heading pedido: grave no vizinho e diga no relato que o ✓ do plano não marca sozinho ali. Sem wikilink válido a linha não conta no painel. Sem `|` dentro das células (nada de alias no wikilink).
 - **Conceito:** a ideia treinada em até ~12 palavras. Número de dispositivo sozinho não é conceito (regra do endereço, Passo 4). **Conceito que já está no log volta com a redação exata** (a fila `PY/aula-fila.py` junta o histórico pelo texto): copie da saída da fila, não reescreva.
-- **Estilo:** `IBAM`, `FCC` ou `drill` (Certo/Errado e lacuna).
+- **Estilo:** `FCC` ou `drill` (Certo/Errado e lacuna). `IBAM` só aparece em logs antigos.
 - **Ângulo:** `definição`, `caso prático`, `exceção`, `comparação` ou `sequência`. Conta para o critério de dominado (2 certas seguidas, em lotes e ângulos diferentes).
 - **Resultado:** `certa`, `errada` ou `certa-motivo-errado`. Lacuna com duas partes: `errada` se uma falhou.
 - **Caderno:** o wikilink da entrada gravada (item 2), ou `—` se o item foi certo limpo.
-- **Conf (desde 27/10/2026):** a confiança que o Pedro declarou na resposta: `!` (certeza), `?` (chute) ou vazio (sem marca). Última coluna, de propósito: os scripts leem pelo cabeçalho (`revisao-vespera.py`, `aula-fila.py`, `aula-diario.py`), então logs antigos sem ela continuam válidos. **Arquivo do dia que já existe sem a coluna:** acrescente `Conf` ao cabeçalho, `---` ao separador e uma célula vazia ao fim das linhas já gravadas, antes de acrescentar as novas. `python3 PY/aula-fila.py --calibracao` lê essa coluna: `!` com `errada` vira "ilusão de saber" (🎯 no histórico da fila) e `?` com `certa` vira "acerto frágil".
+- **Conf (desde 27/10/2026):** a confiança que o Pedro declarou na resposta: `!` (certeza), `?` (chute) ou vazio (sem marca). Última coluna, de propósito: os scripts leem pelo cabeçalho (`aula-fila.py`, `aula-diario.py`, `revisao-fila.py`), então logs antigos sem ela continuam válidos. **Arquivo do dia que já existe sem a coluna:** acrescente `Conf` ao cabeçalho, `---` ao separador e uma célula vazia ao fim das linhas já gravadas, antes de acrescentar as novas. `python3 PY/aula-fila.py --calibracao` lê essa coluna: `!` com `errada` vira "ilusão de saber" (🎯 no histórico da fila) e `?` com `certa` vira "acerto frágil".
 - O **pré-teste** do Passo 3 da `/aula` e o aquecimento não mudam o formato: o pré-teste não é registrado; o aquecimento é um lote comum.
 - **Concluído** quando o lote tem uma linha por item e nenhuma linha repetida (confira o número do lote antes de acrescentar).
 
@@ -33,10 +33,10 @@ data: 2026-10-13
 Entra **todo item errado** e todo `certa-motivo-errado`. Acerto limpo só vai no log. O layout é **o mesmo do `/tec-erros`** (Passo 3) e do `/tirar-duvida` ("Arrumar o layout…"): leia esse trecho, não copie daqui. O que muda por ser item da `/aula`:
 
 - **Enunciado e alternativas completos** na entrada, com a alternativa do gabarito em verde e a marcada em vermelho, e a linha `**Marquei:** 🟥 B · **Gabarito:** 🟩 D`. Item `drill`: `Marquei: 🟥 Errado · Gabarito: 🟩 Certo`.
-- **Título:** `dd/mm hh:mm · <Matéria> · Treino de <tema> (estilo IBAM|FCC, item ilustrativo, sem lastro de prova) — <o conceito em poucas palavras>`. O lastro é o dispositivo, não o item.
+- **Título:** `dd/mm hh:mm · <Matéria> · Treino de <tema> (estilo FCC, item ilustrativo, sem lastro de prova) — <o conceito em poucas palavras>`. O lastro é o dispositivo, não o item.
 - **`[!success] Resposta`** abre com o **conceito** em linguagem simples; o dispositivo vem depois, na Fonte (regra do endereço). `📜 Texto literal` sai do PDF-fonte lido no Passo 1.
-- **`🔗 Na matéria`** com `[[Nota#Heading exato]]`: obrigatório, porque o painel de véspera e o `risco-heading.py` acham o erro por esse link. A Fonte traz `nota:linha` e `PDF (arquivo, p. N)`.
-- **Qual caderno:** regra 5 do `CLAUDE.md` (LOM e CE-SP, CTM/ITBI/PAF/dívida ativa/NFS-e de Santos têm caderno próprio em `LTM ISS SANTOS/`). Sem caderno da matéria, pergunte antes de criar.
+- **`🔗 Na matéria`** com `[[Nota#Heading exato]]`: obrigatório, porque a `aula-fila.py` e o `risco-heading.py` acham o erro por esse link. A Fonte traz `nota:linha` e `PDF (arquivo, p. N)`.
+- **Qual caderno:** `Erradas/ERRO <MATÉRIA>.md` da matéria do heading. Sem caderno da matéria, pergunte antes de criar.
 - **Dia:** `### dd/mm` antes da primeira entrada do dia; se o dia já tem bloco `[!calendar]-`, acrescente dentro dele. Depois de gravar o lote: `python3 PY/erros-dias.py "<caderno>"` (uma vez) e `grep -n '\[!.*\]-\]' "<caderno>"`, que tem de sair vazio.
 - **Padrão comportamental** repetido na sessão (ex.: marcar Errado em item literal por desconfiança) vai **uma vez** em "🎯 Mapeamento de Pontos Cegos", como no `/tec-erros` (Passo 4).
 - Caderno novo sem link em `Questoes/Duvidas.md`: acrescente como o `/tec-erros` faz.
@@ -62,11 +62,7 @@ Para cada item `errada` ou `certa-motivo-errado`, grife **na nota** o trecho que
 - **Reincidência:** o vermelho fica. Quando o Pedro dominar o ponto (fila `Dominados`), ele mesmo remove ou pede para remover.
 - No relato (item 5) acrescente: `grifei em vermelho: <trechos> (nota:linha)`.
 
-## 3. Painel de véspera
-
-Se `REVISAO DE VESPERA/` existir (até a prova de 18/10/2026), rode `python3 PY/revisao-vespera.py`. Ele regenera o painel e as notas por matéria e preserva "✍️ Minhas anotações". Lê `Questoes/Aula/*.md` e mostra: a coluna **Aula** (certas/feitas) no painel e na tabela de cada nota, o callout `🎓 Treino /aula` em cada tópico e, com 3+ itens no heading, o acerto da aula como mais um caderno no cálculo de prioridade. Os errados aparecem também em "Meus erros anteriores" pelo wikilink do caderno.
-
-Depois da prova a pasta é apagada pelo Pedro; sem a pasta, pule este item.
+## 3. Filas
 
 A fila de revisão (`python3 PY/aula-fila.py`) lê o mesmo log e não precisa de passo extra: usa o que foi gravado no item 1.
 
@@ -76,6 +72,6 @@ Depois do log, rode `python3 PY/aula-diario.py` (só o dia de hoje; `--dry` most
 
 ## 5. Relato (3 linhas)
 
-`Registrei N itens (x certos, y errados) em Questoes/Aula/…` · `y entrada(s) em <caderno>` · `Diario: <nota>(s) (aula) atualizada(s)` · `painel de véspera atualizado` (ou "sem painel").
+`Registrei N itens (x certos, y errados) em Questoes/Aula/…` · `y entrada(s) em <caderno>` · `Diario: <nota>(s) (aula) atualizada(s)` · `headings: <sub-headings que receberam item>`.
 
 Desde 16/10/2026 a `/aula` alimenta o `Diario` (pedido do Pedro), então os itens contam para Plano do dia, Ganho potencial e Fila de reforço. As notas `(aula)` ficam distinguíveis por `origem: aula`; `Painel/` ainda não lê `Questoes/Aula/` diretamente.

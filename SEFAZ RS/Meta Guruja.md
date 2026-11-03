@@ -1,11 +1,11 @@
 ---
 tipo: meta-guruja
-meta: Meta 2
-captura: inbox/guruja-meta-20261026-2244.md
-inicio: 2026-10-27
-fim: 2026-11-02
-feitas: 2, 21
-atualizado: 2026-10-27
+meta: Meta 3
+captura: inbox/guruja-meta-20261103-1338.md
+inicio: 2026-11-03
+fim: 2026-11-09
+feitas:
+atualizado: 2026-11-03
 ---
 
 # Meta Guruja
@@ -27,22 +27,22 @@ A coluna **Troca** diz o que o slot deixa de fazer naquele dia para caber a meta
 
 | Data | Slot | Atividades | Troca |
 | --- | --- | --- | --- |
-| 2026-10-27 | S2 | 21 | |
-| 2026-10-27 | S3 | 1, 10 | |
-| 2026-10-27 | S4 | 9 | Empresarial tem 140 min: toma também o S5 (Fluência de Dados sai hoje) |
-| 2026-10-28 | S3 | 2, 7 | |
-| 2026-10-28 | S4 | 11 | |
-| 2026-10-28 | S5 | 20 | |
-| 2026-10-29 | S2 | 18 | |
-| 2026-10-29 | S4 | 14 | |
-| 2026-10-29 | S5 | 23, 5 | 100 min de Auditoria do Guruja: o roteiro EFD/NF-e do cofre sai hoje |
-| 2026-10-30 | S3 | 25 | |
-| 2026-10-30 | S4 | 6 | |
-| 2026-10-30 | S5 | 15, 4 | 100 min de TI do Guruja: o roteiro do cofre sai hoje |
-| 2026-10-31 | S2 | 17 | |
-| 2026-10-31 | S4 | 19, 16 | Civil entra junto com AFO (80 min): CASP do cofre sai hoje |
-| 2026-10-31 | S5 | 8, 22 | Discursiva sai de novo (2ª semana seguida) |
-| 2026-11-02 | S4 | 12, 13 | 80 min: o roteiro do cofre sai hoje |
-| 2026-11-02 | S5 | 3, 24 | 90 min: Direito Tributário do cofre sai hoje |
+| 2026-11-03 | S4 | 12 | |
+| 2026-11-03 | S5 | 10 | |
+| 2026-11-04 | S3 | 7, 25 | |
+| 2026-11-04 | S4 | 8 | |
+| 2026-11-04 | S5 | 19 | |
+| 2026-11-05 | S2 | 6, 24 | |
+| 2026-11-05 | S4 | 14 | |
+| 2026-11-05 | S5 | 4, 22 | 100 min de Auditoria do Guruja: o roteiro EFD/NF-e do cofre sai hoje |
+| 2026-11-06 | S3 | 2, 9 | 100 min de Estatística do Guruja: Direito Tributário do cofre sai hoje (já teve 80 min de meta na quarta) |
+| 2026-11-06 | S4 | 5 | |
+| 2026-11-06 | S5 | 1, 18 | |
+| 2026-11-07 | S2 | 16 | |
+| 2026-11-07 | S4 | 17 | |
+| 2026-11-07 | S5 | 15, 23 | Discursiva sai de novo (3ª semana seguida) |
+| 2026-11-09 | S3 | 11 | Empresarial (Bloco A levou 140 min): Contabilidade Avançada do cofre sai hoje |
+| 2026-11-09 | S4 | 3, 13 | 80 min: o roteiro do cofre sai hoje |
+| 2026-11-09 | S5 | 21, 20 | 90 min: Direito Tributário do cofre sai hoje |
 
-Contexto e decisões: [[Plano de ação SEFAZ RS#Meta 2 do Guruja (27/10 a 02/11)]] e, da anterior, [[Plano de ação SEFAZ RS#Meta 1 do Guruja (20/10 a 27/10)]].
+Contexto e decisões: [[Plano de ação SEFAZ RS#Meta 3 do Guruja (03/11 a 09/11)]] e, das anteriores, [[Plano de ação SEFAZ RS#Meta 2 do Guruja (27/10 a 02/11)]] e [[Plano de ação SEFAZ RS#Meta 1 do Guruja (20/10 a 27/10)]].

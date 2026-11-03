@@ -307,3 +307,99 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)]] · [[ERRO DIREITO TRIBUTÁRIO#01/11]]
 
+### 03/11
+
+> [!question]- 03/11/2026 · Direito Tributário · ISS por valor fixo no Simples: sem retenção (treino de erro, lote 1)
+> **Pergunta:** o ISS do optante é recolhido por valor fixo mensal; cabe retenção na fonte?
+>
+> **Explicação do Tutor:**
+> ==Não cabe retenção==: o valor fixo já é quantia certa, sem alíquota a reter. A <span class="g-cond">única ressalva</span> é o ISS devido a **outro Município**. O "percentual efetivo do mês anterior" é a regra geral da retenção, não do valor fixo. Reincidência de 13/10.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação do optante | Retenção de ISS |
+> > | --- | --- |
+> > | ISS pelo Simples, faixa normal | sim, pelo percentual efetivo do mês anterior |
+> > | Início de atividade | sim, 2% (diferença acertada no mês seguinte) |
+> > | Alíquota não informada | 5% |
+> > | ISS por valor fixo | **não**, salvo ISS de outro Município |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+> [!question]- 03/11/2026 · Direito Tributário · Baixa presumida em 60 dias (treino de erro, lote 2, chute)
+> **Pergunta:** o que acontece se o órgão não responde ao pedido de baixa em 60 dias?
+>
+> **Explicação do Tutor:**
+> O silêncio ==vale como baixa==: passados <span class="g-prazo">60 dias</span> sem manifestação, presume-se a baixa de ME e EPP. Não fica pendente, não depende de ausência de débito e não é só do MEI.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Resposta |
+> > | --- | --- |
+> > | Prazo do órgão | 60 dias |
+> > | Silêncio | baixa **presumida** |
+> > | Vale para | ME e EPP |
+> > | Débito pendente impede? | não; o Fisco cobra depois |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+
+> [!question]- 03/11/2026 · Direito Tributário · Baixa: responsabilidade solidária (treino de erro, lote 2, reincidência)
+> **Pergunta:** a baixa da ME extingue a responsabilidade dos sócios?
+>
+> **Explicação do Tutor:**
+> Não. A baixa importa ==responsabilidade solidária== (não subsidiária) de titulares, sócios e administradores no período dos fatos geradores, e tributos e penalidades ainda podem ser lançados e cobrados. Reincidência de 27/10. A dispensa de prova de quitação vale para o arquivamento dos atos constitutivos, não livra da dívida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | Registro da baixa | independe da regularidade fiscal |
+> > | Depois da baixa | tributo e penalidade podem ser cobrados |
+> > | Quem responde | titulares, sócios e administradores, **solidariamente** |
+> > | Alcance | obrigações apuradas antes ou depois da extinção |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+
+> [!question]- 03/11/2026 · Direito Tributário · Opção em início de atividade (treino de erro, lote 2)
+> **Pergunta:** como a empresa nova opta pelo Simples e quanto tempo tem para regularizar pendências?
+>
+> **Explicação do Tutor:**
+> Pede a opção ==junto com a inscrição no CNPJ== (Redesim); os efeitos valem desde a data dessa inscrição. Se indeferida por pendência impeditiva, tem <span class="g-prazo">30 dias</span> da inscrição para regularizar (não 60).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Empresa | Prazo da opção | Efeitos |
+> > | --- | --- | --- |
+> > | Já existente | último dia útil de janeiro | 1º de janeiro |
+> > | Em início de atividade | junto com a inscrição no CNPJ | data da inscrição no CNPJ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+> [!question]- 03/11/2026 · Direito Tributário · Crédito de ICMS na compra de optante: rol do emitente (treino de erro, lote 4)
+> **Pergunta:** quando o optante não pode consignar a expressão do crédito de ICMS?
+>
+> **Explicação do Tutor:**
+> O rol de quem ==emite== a nota é fechado: valor fixo mensal, ICMS não devido pelo Simples, isenção na faixa, operação imune, regime de caixa e serviço de comunicação ou <span class="g-comp">transporte interestadual ou intermunicipal</span>. O destino da mercadoria é regra do ==comprador==, não do emitente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Regra |
+> > | --- | --- |
+> > | Emitente (optante) | não consigna: valor fixo, caixa, imune, isenção na faixa, comunicação e transporte |
+> > | Comprador (não optante) | só se credita se a mercadoria for para comercialização ou industrialização, e se o percentual vier na nota |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+
+> [!question]- 03/11/2026 · Direito Tributário · Crédito de ICMS: 1,36% e 1,44% nos 2 primeiros meses (treino de erro, lote 4, chute)
+> **Pergunta:** qual o percentual do crédito de ICMS nos 2 primeiros meses de atividade do optante?
+>
+> **Explicação do Tutor:**
+> Fixo, porque não há faixa anterior: <span class="g-num">1,36%</span> para ==revenda== e <span class="g-num">1,44%</span> para ==produtos industrializados pelo contribuinte==. A diferença é o tipo de mercadoria, não o momento. Do 3º mês em diante, vale o percentual efetivo do mês anterior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Percentual |
+> > | --- | --- |
+> > | 2 primeiros meses, revenda | 1,36% |
+> > | 2 primeiros meses, industrializado pelo optante | 1,44% |
+> > | A partir do 3º mês | percentual efetivo da faixa do mês anterior (média × 12 se < 13 meses) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]

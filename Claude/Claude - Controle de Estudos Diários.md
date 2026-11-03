@@ -16,6 +16,29 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 03/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** Exportação a crédito e aumento de ativos de reserva a débito (rodada R1 da /revisao, 1 erro, com certeza, reincidência).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Intervenção do Estado no Município por representação provida pelo TJ, dispensada a Assembleia (rodada R1 da /revisao, 1 erro).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Decadência legal: juiz conhece de ofício e a renúncia é nula; não confundir com a prescrição (rodada R2 da /revisao, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+>   * **Assunto:** *Abolitio criminis* cessa os efeitos penais, mas os efeitos civis permanecem (rodada R3 da /revisao, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** ISS por valor fixo no Simples Nacional: sem retenção, salvo ISS devido a outro Município (lote 1 da /aula, 1 erro); baixa presumida em 60 dias, responsabilidade solidária na baixa e opção em início de atividade (lote 2, 3 erros); crédito de ICMS na compra de optante: rol do emitente e 1,36%/1,44% nos 2 primeiros meses (lote 4, 2 erros).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Fato gerador do ICMS no transporte: início da prestação, e não a entrega (lote 6 da /aula na LC 87/96, 1 erro, com certeza).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** CPC 23: dúvida entre política e estimativa vale estimativa (prospectiva); erro imaterial não intencional não se corrige; retroação impraticável vai ao saldo mais antigo praticável, com ajuste no PL (rodada R4 da /revisao, 3 erros, todos com certeza).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (3 análises enxutas, com quadro).
+
 > [!calendar]- 📅 01/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
 >   * **Assunto:** Ciência das Finanças × Direito Financeiro (mesmo objeto; a Ciência informa antes, o Direito normatiza) e demonstrativo regionalizado acompanha o PLOA (rodada 2 do S1, 2 erros, reincidência).

@@ -104,6 +104,16 @@ A proposta da banca inclui discursiva de 3 questões, e no CE você não chegou 
 
 Os simulados rodam nas provas FCC já absorvidas: CE (gerais e específicos), GO (básicos e específicos) e, quando entrarem, SP e MT. O fechamento alimenta o [[Ganho potencial]] e o [[Fechamento da semana]]; a cada domingo, olhe o ganho potencial e ajuste a semana seguinte em favor do bloco que estiver no topo.
 
+## Meta 3 do Guruja (03/11 a 09/11)
+
+Captura em `inbox/guruja-meta-20261103-1338.md` (03/11, 13:38): 25 atividades de 17 disciplinas. A Meta 4 é liberada em 10/11, então a janela vai de 03/11 a 09/11 (segunda 09/11 conta como dia de estudo). A agenda está em [[Meta Guruja]].
+
+- **A captura veio incompleta:** os painéis das atividades não abriram, então não há caderno, link, questões nem tempo. O plano do dia mostra "sem caderno na captura" e assume 40 min por atividade. Os tempos da agenda são estimados pelas metas 1 e 2 (uns **1.215 min, ~20 h**). Recapture com o favorito 🗓️ Guruja Meta para trazer os tempos reais e refazer os encaixes.
+- **Encaixe:** a meta cabe só ocupando todos os slots fora da LTE. Ficam protegidos a LTE gaúcha (S2 de quarta, sexta e segunda; S3 de quinta e sábado), o S1 de revisão e o domingo de simulado. Trocas: Auditoria dobra na quinta (sai EFD/NF-e), Estatística toma o S3 de D. Tributário na sexta, a Discursiva sai no sábado pela **3ª semana seguida**, e a segunda vira quase toda Guruja.
+- **Custo:** cerca de 10 h vão para blocos de 12 pontos ou menos (Constitucional, Administrativo, Civil e Penal; Auditoria; Português; Estatística e RL), e a meta de novo **não tem LTE gaúcha**. **Ordem de corte** se a semana escorregar: #22, #23, #20 e #3 (o Guruja deixa ignorar atividade).
+- **S1 (30 min) com os erros que se repetem:** quarta, `/aula` de Balanço de Pagamentos; quinta, prescrição × decadência; sexta, intervenção estadual; sábado, FNBC × 3FN; nos outros dias, `/revisao` da fila (148 conceitos vencidos em 03/11). O #12 Penal (extinção da punibilidade) puxa a *abolitio criminis*, e o #19 Reforma cobre Ressarcimento e Regimes de apuração, que estão no topo da fila.
+- **Sobras da Meta 2:** o `feitas` parou em "2, 21". Pelos cadernos de 27/10 a 03/11 parte foi feita, sem confirmação de quais. Como na Meta 1, não voltam para a agenda.
+
 ## Meta 2 do Guruja (27/10 a 02/11)
 
 Captura em `inbox/guruja-meta-20261026-2244.md` (26/10, 22:44): 25 atividades, **1205 min (~20 h)** de tempo ideal. O Guruja marca início em 26/10 e a Meta 3 em 02/11; a janela no cofre vai de 27/10 a 02/11 (segunda 02/11 é folga, como foi 26/10 na Meta 1). A agenda está em [[Meta Guruja]] e o [[Plano do dia]] põe cada caderno no topo do slot.

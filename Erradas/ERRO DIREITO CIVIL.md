@@ -71,6 +71,40 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/11 05:20 · Direito Civil · Treino de Prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência legal: o juiz conhece de ofício e a renúncia é nula
+> > Quanto à **decadência** no Código Civil, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">o juiz deve conhecer de ofício da decadência estabelecida em lei, e é nula a renúncia a ela.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o juiz só conhece da decadência legal se a parte beneficiada a alegar, e a renúncia é válida depois de consumada.</mark>
+> > (C) a decadência convencional pode ser suprida de ofício pelo juiz, como a legal.
+> > (D) as causas que impedem, suspendem ou interrompem a prescrição aplicam-se, em regra, à decadência.
+> > (E) é válida a renúncia à decadência fixada em lei, desde que expressa.
+> >
+> > **Marquei:** 🟥 B (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A decadência **estabelecida em lei** é tratada com mais rigor que a prescrição: o ==juiz conhece de ofício== (não depende de a parte alegar) e ==a renúncia é nula==. Você puxou para a decadência duas regras da **prescrição** (depende de alegação da parte; renúncia possível, depois de consumada). Só a decadência **convencional** depende de alegação: o juiz não pode supri-la. **(D)** a regra é o contrário: em regra, ==não se aplicam à decadência== as causas que impedem, suspendem ou interrompem a prescrição.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | | Prescrição | Decadência legal | Decadência convencional |
+> > > | --- | --- | --- | --- |
+> > > | Juiz conhece de ofício? | depende de alegação da parte (a quem aproveita) | sim | não; o juiz não pode suprir a alegação |
+> > > | Renúncia | possível, depois de consumada, sem prejuízo de terceiro | nula | (a parte a quem aproveita pode alegá-la em qualquer grau) |
+> > > | Impedimento, suspensão, interrupção | aplicam-se | em regra, não | em regra, não |
+> >
+> > > [!quote]- 📜 Texto literal
+> > > "Art. 207. Salvo disposição legal em contrário, não se aplicam à decadência as normas que impedem, suspendem ou interrompem a prescrição." · "Art. 209. É nula a renúncia à decadência fixada em lei." · "Art. 210. Deve o juiz, de ofício, conhecer da decadência, quando estabelecida por lei." · "Art. 211. Se a decadência for convencional, a parte a quem aproveita pode alegá-la em qualquer grau de jurisdição, mas o juiz não pode suprir a alegação."
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Embaralhar prescrição e decadência: levar para a decadência legal a regra da prescrição (alegação pela parte, renúncia possível). Teste: decadência **legal** = juiz de ofício e sem renúncia; só a **convencional** depende da parte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:687-693`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:686-693` (arts. 207 a 211 do CC); sem PDF-fonte conferido, baseado só na nota
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (4 dúvidas · clique para expandir)

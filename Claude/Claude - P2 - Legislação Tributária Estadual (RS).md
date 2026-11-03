@@ -538,3 +538,22 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7690`) · grifado em vermelho
 > > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]]
+
+### 03/11
+
+> [!question]- 03/11/2026 · Legislação Tributária Estadual (RS) · LC 87/96: fato gerador do transporte
+> **Pergunta:** erro da `/aula` (lote 6): marquei, com certeza, que o ICMS do transporte nasce na entrega da carga.
+>
+> **Explicação do Tutor:**
+> No transporte interestadual e intermunicipal, o imposto nasce no ==início da prestação==, e não na chegada. O ato final só vale quando o transporte vem do **exterior**. Pense: transporte = começo; transporte iniciado fora = fim.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Transporte | Momento do fato gerador | Local |
+> > | --- | --- | --- |
+> > | Interestadual ou intermunicipal | **início** da prestação | onde **começa** a prestação |
+> > | Iniciado no exterior | **ato final** do transporte | — |
+> > | Entrega, pagamento do frete, conhecimento no destino | nenhum deles | — |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#03/11]]

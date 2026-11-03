@@ -732,7 +732,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-11-03
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -751,7 +751,7 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 
 **Não configura mudança de política contábil:** adotar política para transação/evento que **difere em essência** dos anteriores; ou adotar política nova para transação/evento que **não ocorria antes**, ou que era **imaterial**. Nesses casos não há "mudança" a aplicar retrospectivamente — é a primeira vez que o fato acontece.
 
-⚠️ **Difícil separar mudança de política de mudança de estimativa?** A norma resolve pela **estimativa** — trata-se como mudança de estimativa contábil (aplicação prospectiva).
+⚠️ **Difícil separar mudança de política de mudança de estimativa?** A norma resolve <mark style="background:rgba(255,0,0,0.25)">pela **estimativa**</mark> — trata-se como mudança de estimativa contábil (aplicação prospectiva).
 
 **Retificação de erro:** erros de registro, mensuração, apresentação ou divulgação. Erro do período corrente descoberto no próprio período deve ser corrigido **antes** de as DC's serem autorizadas para publicação. **Erro material de período anterior** é corrigido **retrospectivamente**, no primeiro conjunto de DC's autorizado após a descoberta: reapresentam-se os valores comparativos do período em que ocorreu o erro, e os saldos de abertura (ativos, passivos, PL) do período anterior mais antigo apresentado.
 
@@ -763,7 +763,7 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 | Mudança de estimativa contábil | Prospectiva |
 | Erro material (intencional ou não) | Retrospectiva |
 | Erro imaterial **intencional** | Retrospectiva |
-| Erro imaterial **não intencional** | Sem aplicação (não corrige) |
+| Erro imaterial **não intencional** | <mark style="background:rgba(255,0,0,0.25)">Sem aplicação (não corrige)</mark> |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q64 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q66 (gab. A · preliminar)
 > **Trecho usado:** "Mudança de estimativa contábil → Prospectiva"
@@ -772,7 +772,7 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 > **Como cobrou:** cálculo — prensa de R$ 1,1 mi, vida útil revista para 4 anos (prospectiva) e venda por R$ 420.000; a certa é «(A) a perda de R$ 61.250,00 … no resultado do exercício»
 > **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]] · PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
 
-Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
+Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política <mark style="background:rgba(255,0,0,0.25)">ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável</mark>; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64 (Específicos)
 > **Q64 (Específicos, gab. A · oficial, definitivo)**

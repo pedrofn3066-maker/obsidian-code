@@ -117,6 +117,158 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 03/11 14:30 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — ISS por valor fixo não tem retenção, salvo ISS devido a outro Município
+> > Uma sociedade optante tem o ISS recolhido no Simples Nacional por valor fixo mensal. Quanto à retenção na fonte do ISS sobre seus serviços, é **correto** afirmar:
+> >
+> > (A) <mark style="background:#affad1">Não cabe retenção, salvo se o ISS for devido a outro Município.</mark>
+> > (B) Não cabe retenção, em nenhuma hipótese.
+> > (C) Cabe retenção, pela alíquota de 5%, por falta de percentual efetivo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Cabe retenção, pelo percentual efetivo da faixa de receita do mês anterior.</mark>
+> > (E) Cabe retenção apenas se o tomador for pessoa jurídica de direito público.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quem paga o ISS do Simples por **valor fixo mensal** não sofre retenção na fonte: o valor já é uma quantia certa, então não há alíquota para reter. A única exceção é quando o ISS é devido a **outro Município**. A alternativa D descreve a regra geral da retenção (percentual efetivo do mês anterior), que não vale para o valor fixo. É reincidência: você já errou este ponto em 13/10.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca pega a regra geral (percentual efetivo da faixa do mês anterior) e a cola no caso do valor fixo. A "exceção" não é a retenção: a retenção é que fica de fora, salvo o ISS de outro Município. O B erra pelo oposto, "em nenhuma hipótese" ignora a ressalva.
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140, art. 27, IV (p. 41–44)
+> > > IV - na hipótese de a ME ou a EPP estar sujeita à tributação do ISS pelo Simples Nacional por valores fixos mensais, <span class="g-cond">não caberá a retenção</span> a que se refere o caput, <span class="g-cond">salvo quando o ISS for devido a outro Município</span>;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:4010, 4021`; PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 27, IV, p. 41–44).
+>
+> > [!question]- 03/11 14:36 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — silêncio do órgão em 60 dias: presume-se a baixa da ME e EPP
+> > Sobre a baixa de microempresa e empresa de pequeno porte na LC 123/2006, assinale a **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O prazo é de 60 dias e, sem manifestação do órgão, o pedido fica pendente até decisão expressa.</mark>
+> > (B) O prazo é de 30 dias e, sem manifestação do órgão, presume-se a baixa.
+> > (C) <mark style="background:#affad1">O prazo é de 60 dias e, sem manifestação do órgão, presume-se a baixa.</mark>
+> > (D) O prazo é de 60 dias, e a presunção de baixa só vale se a empresa não tiver débito tributário.
+> > (E) A presunção de baixa vale apenas para o microempreendedor individual.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O silêncio do órgão **vale como resposta**: os órgãos têm 60 dias para efetivar a baixa e, passado o prazo sem manifestação, a baixa de ME e EPP é **presumida**, sem condição de ausência de débito. A alternativa A inverte: trata o silêncio como pendência. Você marcou com chute.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o efeito do silêncio ("fica pendente") e acrescenta condições que a lei não faz (sem débito; só MEI). O prazo certo é 60 dias, e não 30.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 9º, §§6º e 7º (p. 1)
+> > > § 6º Os órgãos referidos no caput deste artigo terão o prazo de <span class="g-prazo">60 (sessenta) dias</span> para efetivar a baixa nos respectivos cadastros.
+> > > § 7º Ultrapassado o prazo previsto no § 6º deste artigo sem manifestação do órgão competente, <mark style="background:#fff88f">presumir-se-á a baixa</mark> dos registros das microempresas e a das empresas de pequeno porte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3371, 3421–3424`; PDF `Lcp 123.md` (art. 9º, §§6º e 7º).
+>
+> > [!question]- 03/11 14:36 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — baixa importa responsabilidade solidária, não subsidiária (reincidência)
+> > Quanto aos efeitos da baixa de uma ME, assinale a **incorreta**.
+> >
+> > (A) O registro da baixa ocorre independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas.
+> > (B) <mark style="background:#affad1">A solicitação de baixa importa responsabilidade subsidiária de titulares, sócios e administradores no período dos fatos geradores.</mark>
+> > (C) A baixa não impede que tributos e penalidades sejam lançados e cobrados posteriormente.
+> > (D) A responsabilidade de titulares, sócios e administradores alcança obrigações apuradas antes ou depois do ato de extinção.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No arquivamento dos atos constitutivos, a ME é dispensada de prova de quitação de tributo ou contribuição.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem pede a baixa **continua respondendo, e de forma solidária** (não subsidiária): titulares, sócios e administradores respondem no período dos fatos geradores, e o Fisco ainda pode lançar e cobrar depois. A alternativa B é a incorreta porque troca "solidária" por "subsidiária". A E está correta: a ME é dispensada da prova de quitação no arquivamento dos atos constitutivos. Você a tomou por falsa, e deixou a B passar. Reincidência de 27/10.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Em "assinale a incorreta", a troca de **uma palavra** (solidária → subsidiária) é a pegadinha. Alternativas que parecem benefício demais (dispensa de quitação) são literais da lei.
+> >
+> > > [!quote]- 📜 Texto literal — LC 123/2006, art. 9º, §1º, II e §5º (p. 1)
+> > > § 1º O arquivamento, nos órgãos de registro, dos atos constitutivos de empresários, de sociedades empresárias e de demais equiparados que se enquadrarem como microempresa ou empresa de pequeno porte bem como o arquivamento de suas alterações são dispensados das seguintes exigências: (...) II - prova de quitação, regularidade ou inexistência de débito referente a tributo ou contribuição de qualquer natureza.
+> > > § 5º A solicitação de baixa do empresário ou da pessoa jurídica importa <span class="g-cond">responsabilidade solidária</span> dos empresários, dos titulares, dos sócios e dos administradores no período da ocorrência dos respectivos fatos geradores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3371, 3417–3421`; PDF `Lcp 123.md` (art. 9º, §§1º e 5º, linha 300).
+>
+> > [!question]- 03/11 14:36 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — opção em início de atividade: junto com o CNPJ, efeitos da inscrição, 30 dias para regularizar
+> > Sobre a opção pelo Simples Nacional por empresa em **início de atividade**, assinale a **correta**.
+> >
+> > (A) Solicita-se antes da inscrição no CNPJ, com efeitos a partir de 1º de janeiro seguinte.
+> > (B) Deve ser feita até o último dia útil de janeiro, como a das demais empresas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Se indeferida por pendências impeditivas, o contribuinte tem 60 dias contados da inscrição no CNPJ para regularizá-las.</mark>
+> > (D) <mark style="background:#affad1">A solicitação é simultânea à inscrição no CNPJ, e a opção produz efeitos a partir da data dessa inscrição.</mark>
+> > (E) A opção é retratável durante todo o ano-calendário de início.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Empresa nova não espera janeiro: pede a opção **junto com a inscrição no CNPJ** (Portal Redesim) e os efeitos valem **desde a data dessa inscrição**. Se houver pendência impeditiva, o prazo para regularizar é de **30 dias** (e não 60), contados da inscrição no CNPJ. A alternativa C estava certa no raciocínio e errada no número.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o prazo (30 → 60) numa alternativa que acerta o resto da regra; é a mesma lógica do ISS e do silêncio da baixa, em que um número muda tudo.
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140/2018, art. 6º, §5º, V e VI (p. 11–12)
+> > > § 5º No caso de opção pelo Simples Nacional feita por ME ou EPP na condição de empresa em início de atividade, a realização da solicitação será <span class="g-cond">simultânea à inscrição no CNPJ</span> por meio do sistema (...) Portal Redesim:
+> > > V - a opção produzirá efeitos a partir da data de inscrição no CNPJ; e
+> > > VI - caso a opção seja indeferida por pendências impeditivas do ingresso no Simples Nacional, o contribuinte poderá regularizá-las no prazo de até <span class="g-prazo">30 (trinta) dias</span> contados a partir da data de inscrição no CNPJ.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:3307, 3357`; PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 6º, §5º). O resumo da nota não traz o §3º (o §2º, de regularizar e cancelar, não vale para início de atividade); está só no texto literal.
+>
+> > [!question]- 03/11 15:27 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — rol em que o optante não consigna o crédito de ICMS; o destino da mercadoria é regra do comprador
+> > A ME ou EPP optante **não pode consignar** na nota a expressão que permite o aproveitamento do crédito de ICMS (ou deve inutilizá-la) em várias situações. Assinale a alternativa que **não** é uma delas.
+> >
+> > (A) O ICMS do optante é tributado no Simples por valores fixos mensais.
+> > (B) O optante apura o Simples pelo regime de caixa.
+> > (C) A operação é imune ao ICMS.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Trata-se de prestação de serviço de transporte intermunicipal.</mark>
+> > (E) <mark style="background:#affad1">A mercadoria vendida será destinada pelo adquirente à industrialização.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O rol de quem **emite** a nota é fechado: valor fixo mensal, ICMS não devido pelo Simples, isenção do Estado na faixa, operação imune, regime de caixa e serviço de comunicação ou de transporte (**interestadual ou intermunicipal**). O destino da mercadoria (comercialização ou industrialização) não está nesse rol: é condição **do comprador** para se creditar. Por isso a E é a que "não é uma delas". Você marcou D, mas o transporte intermunicipal está no rol, ao lado do interestadual.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca mete uma regra do comprador (destino da mercadoria) no rol do emitente, e coloca no meio uma situação verdadeira que parece restrita (o transporte intermunicipal, quando se pensa só no interestadual). Em "assinale a que não é", confira cada alternativa contra o rol inteiro.
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140/2018, art. 61, I a VI e art. 62, II
+> > > Art. 61. A ME ou a EPP optante pelo Simples Nacional <span class="g-cond">não poderá consignar</span> no documento fiscal a expressão mencionada no caput do art. 60, ou caso já consignada, deverá inutilizá-la, quando: I - estiver sujeita à tributação do ICMS no Simples Nacional por valores fixos mensais; (...) IV - a operação for imune ao ICMS; V - considerar, por opção, que a base de cálculo (...) será representada pela receita recebida no mês (Regime de Caixa); ou VI - tratar-se de prestação de serviço de comunicação, <span class="g-comp">de transporte interestadual ou de transporte intermunicipal</span>.
+> > > Art. 62. O adquirente da mercadoria não poderá se creditar do ICMS (...) quando: (...) II - a mercadoria adquirida não se destinar à comercialização ou à industrialização;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md` (tabela do art. 61, logo após o cálculo do crédito); PDF `Resolucao_CGSN_1col.docx_588c13.md` (arts. 61 e 62, linhas 3996 e 4010).
+>
+> > [!question]- 03/11 15:27 · Direito Tributário · Treino de Simples Nacional (estilo FCC, item ilustrativo, sem lastro de prova) — início de atividade: crédito fixo de 1,36% na revenda e 1,44% em industrializado, nos 2 primeiros meses
+> > Uma ME optante, no segundo mês de atividade, vende ao não optante mercadorias que ela comprou para revenda. Sobre o percentual do crédito de ICMS do adquirente, assinale a **correta**.
+> >
+> > (A) É de 1,44%, percentual fixo dos dois primeiros meses.
+> > (B) <mark style="background:#affad1">É de 1,36%, percentual fixo dos dois primeiros meses para revenda de mercadorias.</mark>
+> > (C) É o percentual efetivo da faixa do mês anterior, calculado normalmente.
+> > (D) É zero, pois não há receita anterior para calcular o percentual.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">É de 1,36% nos dois primeiros meses e de 1,44% a partir do terceiro.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Nos **2 primeiros meses** de atividade não há faixa anterior, então o percentual é fixo, e o valor depende do **tipo de mercadoria**: **1,36%** para revenda e **1,44%** para produtos industrializados pelo próprio contribuinte. A partir do terceiro mês volta o cálculo pelo percentual efetivo do mês anterior. A alternativa E tratou 1,44% como o percentual "depois" dos 2 meses, mas ele é só a versão da indústria. Você marcou como chute.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca transforma a distinção revenda × industrializado numa distinção de tempo (2 primeiros meses × depois), mantendo os dois números certos.
+> >
+> > > [!quote]- 📜 Texto literal — Res. CGSN 140/2018, art. 60, §3º (p. 64–65)
+> > > § 3º O percentual de crédito de ICMS corresponderá a <span class="g-num">1,36%</span> (um inteiro e trinta e seis centésimos por cento) <span class="g-comp">para revenda de mercadorias</span> e <span class="g-num">1,44%</span> (um inteiro e quarenta e quatro centésimos por cento) <span class="g-comp">para venda de produtos industrializados pelo contribuinte</span>, na hipótese de a operação ocorrer nos 2 (dois) primeiros meses de início de atividade da ME ou da EPP optante pelo Simples Nacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md` (item "Cálculo do crédito" e texto literal do art. 60); PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 60, §3º).
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)

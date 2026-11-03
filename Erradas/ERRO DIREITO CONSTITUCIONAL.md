@@ -82,6 +82,41 @@ _[...]_
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/11 05:09 · Direito Constitucional · Treino de Intervenção Federal e Estadual (estilo FCC, item ilustrativo, sem lastro de prova) — TJ dá provimento a representação: intervenção do Estado no Município, dispensada a Assembleia
+> > O Tribunal de Justiça de um Estado dá provimento a representação para prover a execução de uma ordem judicial descumprida por um Município do seu território. Nesse caso, a Constituição Federal prevê que:
+> >
+> > (A) a União intervém no Município, por decreto do Presidente da República submetido ao Congresso Nacional.
+> > (B) o Estado intervém no Município, e o decreto depende sempre de aprovação da Assembleia Legislativa.
+> > (C) <mark style="background:#affad1">o Estado intervém no Município, dispensada a apreciação da Assembleia Legislativa, e o decreto se limita a suspender a execução do ato impugnado, se isso bastar.</mark>
+> > (D) não cabe intervenção, pois a autonomia municipal impede qualquer intervenção do Estado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a intervenção só é possível mediante requisição do Supremo Tribunal Federal.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quando o ==Tribunal de Justiça dá provimento a representação== (para assegurar princípios da Constituição Estadual ou prover a execução de lei, ordem ou decisão judicial), quem intervém no Município é o ==Estado==. Nesse caso, <mark style="background:#fff88f">fica dispensada a apreciação da Assembleia Legislativa</mark> e o decreto só ==suspende a execução do ato impugnado==, se isso bastar. **(E)** a requisição do STF/STJ/TSE é outra via (descumprimento de ordem judicial por Estado, pela União, art. 34, VI); aqui a provocação é a representação ao TJ. **(A)** a União só intervém em Município de Território.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | | Intervenção federal (art. 34) | Intervenção estadual no Município (art. 35) |
+> > > | --- | --- | --- |
+> > > | Quem intervém | União, em Estado ou DF | Estado, em Município do seu território |
+> > > | Gatilho do descumprimento de lei, ordem ou decisão | requisição do STF, STJ ou TSE (e provimento de representação do PGR, no caso de lei federal) | provimento de representação pelo TJ |
+> > > | Controle político | em regra, Congresso Nacional | em regra, Assembleia Legislativa |
+> > > | Quando é dispensado | art. 34, VI e VII | art. 35, IV |
+> >
+> > > [!quote]- 📜 Texto literal
+> > > "§ 3º Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembleia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade." (art. 36, § 3º)
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar as duas vias: ordem judicial descumprida por Estado → requisição ao tribunal competente e decreto da União; ordem judicial descumprida por Município → representação no TJ e intervenção do Estado. Em ambos os casos de prover execução de lei ou ordem, o controle político é dispensado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (`MATERIAS/P1 - Direito Constitucional.md:1643,1651`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1622-1655`; PDF `CF88_EC139_livro.atualizada.md` (arts. 35, IV, p. 33, e 36, § 3º, p. 34)
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (7 dúvidas · clique para expandir)

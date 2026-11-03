@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 03/11
+
+> [!question]- 03/11/2026 · P1 - Direito Constitucional · Intervenção no Município por provimento de representação do TJ: o Estado intervém, sem controle da Assembleia
+> **Pergunta:** erro da `/revisao` (S1): marquei que a intervenção dependeria de requisição do STF.
+>
+> **Explicação do Tutor:**
+> Duas vias diferentes. **Ordem judicial descumprida por Estado**: requisição do STF, STJ ou TSE e decreto da União. **Ordem ou lei descumprida por Município**: ==representação provida pelo TJ==, e o ==Estado== intervém. Nesse caso (art. 35, IV), ==dispensa-se a apreciação da Assembleia== e o decreto só ==suspende a execução do ato impugnado==, se bastar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Intervenção federal | Estadual no Município |
+> > | --- | --- | --- |
+> > | Quem intervém | União (Estado ou DF) | Estado (Município do seu território) |
+> > | Gatilho (ordem/lei) | requisição de STF, STJ ou TSE; STF provê representação do PGR | TJ dá provimento a representação |
+> > | Controle político dispensado | art. 34, VI e VII | art. 35, IV |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (`MATERIAS/P1 - Direito Constitucional.md:1643,1651`) · grifado em vermelho
+> > **Seus erros:** [[ERRO DIREITO CONSTITUCIONAL#03/11]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P1 - Direito Constitucional · Competência plena do Estado: art. 24, § 3º, e não o parágrafo único do art. 22

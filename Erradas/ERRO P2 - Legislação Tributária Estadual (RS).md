@@ -29,6 +29,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/11 15:45 · Legislação Tributária Estadual (RS) · Treino de LC 87/96, fato gerador (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: o imposto nasce no início da prestação
+> > Nos serviços de transporte interestadual e intermunicipal, considera-se ocorrido o fato gerador do ICMS no momento:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">da entrega da carga ao destinatário.</mark>
+> > (B) <mark style="background:#affad1">do início da prestação do serviço.</mark>
+> > (C) do pagamento do frete pelo tomador.
+> > (D) do ato final do transporte, em qualquer caso.
+> > (E) da emissão do conhecimento de transporte no destino.
+> >
+> > **Marquei:** 🟥 A (certeza `!`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No transporte, o imposto nasce quando o serviço **começa**: <mark style="background:#fff88f"><span class="g-cond">início da prestação</span></mark>, não quando termina. O fato gerador não espera a entrega nem o pagamento do frete.
+> > >
+> > > **(A)** inverte o momento: a entrega é o fim, e a lei escolheu o começo. **(D)** é a exceção do transporte **iniciado no exterior**, em que o fato gerador é o ato final, e não vale "em qualquer caso". **(C)** e **(E)** (pagamento do frete e emissão do conhecimento no destino) não são momento de fato gerador nenhum no art. 12.
+> > >
+> > > > [!warning] ⚠️ Pegadinha da banca
+> > > > Você marcou com certeza: é ilusão de saber. A intuição "serviço pronto, imposto devido" empurra para a chegada. A lei faz o contrário e só inverte (ato final) quando o transporte vem do exterior. Associe: transporte = **começo**; importação de transporte = **fim**.
+> > >
+> > > > [!quote]- 📜 Texto literal — LC 87/96, art. 12, V e VI
+> > > > V - do <mark style="background:#fff88f"><span class="g-cond">início da prestação</span></mark> de serviços de transporte interestadual e intermunicipal, de qualquer natureza;
+> > > > VI - do ato final do transporte iniciado no exterior;
+> > >
+> > > > [!info] 🔗 Na matéria
+> > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`) · grifado em vermelho
+> > > > **Fonte:** nota `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`; PDF `.vault-meta/pdf-md/LC87_Kandir_2col.docx_6b4a21.md` (art. 12, V e VI, a partir da linha 255).
+
 ### 31/10
 
 > [!calendar]- 📅 31/10/2026 (1 dúvida · clique para expandir)
@@ -1161,6 +1191,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
 > >
 > >
 > >

@@ -286,7 +286,7 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 
 | Índice | Característica |
 | --- | --- |
-| **Primário (clusterizado)** | organiza **fisicamente** os dados da tabela, em geral pela chave primária: os dados ficam ordenados pelo índice |
+| **Primário (clusterizado)** | <mark style="background:#fff88f">organiza **fisicamente** os dados da tabela</mark>, em geral pela chave primária: os dados ficam ordenados pelo índice |
 | **Secundário (não clusterizado)** | criado em outras colunas muito usadas em buscas; <mark>não muda a ordem física</mark>, mantém um mapa dos valores para as posições |
 
 > [!info]- Ponte

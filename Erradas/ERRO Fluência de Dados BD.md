@@ -14,6 +14,8 @@ tags:
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Bloco A de BD, primeiro caderno (C01 TINFO [BD] Ninja, 22/10/2026): 5 erros em 5 tópicos diferentes** (projeto lógico × físico, locks, federado, chave-valor, paginação de sombra), o que aponta para matéria ainda nova (todos os headings do Bloco A estão com domínio 0). Dois pontos para voltar: (1) **isolamento × atomicidade distribuída**: lock exclusivo evita dirty read, 2PC/3PC só confirmam transação distribuída (#2792738); (2) **"nunca"/"exige" em recuperação**: diretório de sombra nunca é alterado, mas pode ficar na memória e não exige log em monousuário (#3176031). Federado (#3076413) não está no cofre; o heading "Outros Tipos e Modelos" está vazio.
 - **Padrão comportamental, CEBRASPE (22/10/2026):** os 2 itens C/E do TCE-AC (#3076413 e #3076438) eram **Certo** e marquei **Errado** nos dois. Em ambos o item era literal ao livro; o que pesou foi a desconfiança de frase que parece forçada ("autonomia × centralizado", "menos adequados"). Em item C/E de TI, procurar o que está errado antes de marcar Errado: se nada contradiz o conceito, é Certo.
+- **Bloco B de BD, primeiro caderno (C02 TINFO [BD] Ninja, 03/11/2026): 7 erros, 5 deles em "Conceitos e Fundamentos de Modelo Relacional".** Conteúdo para voltar: (1) **FNBC × 3FN** (#2217485 e #2046914): na FNBC o teste é o **determinante ser superchave**; a 3FN tem uma segunda saída ("A é membro de chave candidata"); `→→` é 4FN. O heading **Normalização** está vazio e a 3FN/4FN não estão no cofre. (2) **UNIQUE × PRIMARY KEY** (#3685193): única aceita NULL, primária não. (3) **Relacional × NoSQL × vetorial** (#3600984 e #3076416): cada distrator descreve outro tipo de banco; "exclusiva" mata o item NoSQL. (4) **Entidade associativa** (#3041222) e **vetorial** não estão no cofre.
+- **Padrão comportamental, CEBRASPE (03/11/2026):** nos 2 itens C/E do lote (#3041222 e #3076416) marquei **Certo** e os dois eram **Errado**; em um deles o gatilho é a palavra absoluta "exclusiva". É o contrário do padrão de 22/10 (Errado em item Certo): a calibração do C/E ainda oscila. Em C/E de TI, procurar a palavra absoluta ("exclusivamente", "sempre", "somente") antes de marcar Certo.
 
 ---
 
@@ -63,6 +65,214 @@ N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herd
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (AFTM, Pref. Mossoró, 2024, #3041222) — MER: entidade associativa
+> > Julgue o item subsequente, relativo a modelagem de dados e a análise de pontos de função.
+> >
+> > No modelo entidade-relacionamento a seguir, considerando que idDepartamento e idChefe são, respectivamente, chaves primárias de departamento e de chefe_departamento, é correto afirmar que funcionario é uma entidade associativa.
+> >
+> > *(A figura do modelo não veio no JSON do TEC; o raciocínio depende dela.)*
+> >
+> > (Certo) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (Errado) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O TEC não publicou comentário. <mark style="background:#fff88f">Entidade associativa</mark> é o relacionamento tratado como entidade (em geral nasce de um relacionamento N:N que ganha atributos e chave próprios); no item, `funcionario` não cumpre esse papel. Sem a figura, o motivo exato não dá para reconstruir: refazer olhando o diagrama no TEC.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] — **entidade associativa não está no cofre**; só aparece a tabela associativa do mapeamento N:N (`MATERIAS/P2 - Fluência de Dados BD.md:583`).
+> > > **Fonte:** (sem fonte confirmada: item sem comentário e sem figura)
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Auditor de Controle Externo, TCE-MS, 2025, #3685193) — UNIQUE aceita NULL; PRIMARY KEY não
+> > Em um SGBD relacional, a restrição que garante que todos os valores em uma coluna sejam distintos entre si e que permite valor NULL é denominada
+> >
+> > (A) cardinalidade.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">chave primária.</mark>
+> > (C) índice.
+> > (D) <mark style="background:#affad1">chave única.</mark>
+> > (E) chave estrangeira.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > <mark style="background:#fff88f">UNIQUE</mark> impede valores repetidos **e aceita** <span class="g-cond">NULL</span>; a chave primária é <span class="g-cond">UNIQUE + NOT NULL</span>. Na lógica de três valores, NULL = NULL dá UNKNOWN, então dois NULLs não contam como duplicata.
+> > >
+> > > **(A)** cardinalidade é o número de ocorrências do relacionamento. **(B)** é a pegadinha: também é única, mas nunca aceita NULL. **(C)** índice acelera consulta e não impõe unicidade por si. **(E)** a chave estrangeira cria vínculo entre tabelas e costuma ter valores repetidos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Restrição | Valores repetidos | NULL |
+> > > | --- | --- | --- |
+> > > | `UNIQUE` | não | **aceita** |
+> > > | `PRIMARY KEY` | não | não |
+> > > | `FOREIGN KEY` | aceita | aceita (relacionamento opcional) |
+> > > | `NOT NULL` | aceita | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve a chave primária **sem** dizer o NOT NULL: se a descrição admite NULL, não é primária. Esta é a 2ª vez que o cofre registra o par (já foi cobrado pela IBAM e pela FCC).
+> >
+> > > [!tip] 💡 Macete
+> > > Primária = única + obrigatória; única = só não repete.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]] (`MATERIAS/P2 - Fluência de Dados BD.md:370` e `:997`) — a primária sem NULL já estava grifada; a nota **não diz expressamente** que `UNIQUE` aceita NULL (só por contraste).
+> > > **Fonte:** comentário do TEC (lógica de três valores; restrições NOT NULL/UNIQUE/PRIMARY KEY) · cofre `MATERIAS/P2 - Fluência de Dados BD.md:370`, `:996-997`
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Auditor de Controle Externo, TCE-PE, 2025, #3600984) — Características do banco relacional
+> > Bancos de dados são serviços que permitem armazenamento, gerenciamento e recuperação de dados, de forma eficiente e escalável. Considerando as características dos bancos de dados relacionais, assinale a afirmativa que descreve corretamente esse tipo de tecnologia.
+> >
+> > (A) Implementa um tipo de banco de dados distribuído focado em dados não estruturados e em vetores agrupados com base na similaridade.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Elimina a necessidade de vincular tabelas, possuindo recursos integrados de fragmentação e alta disponibilidade que facilitam o dimensionamento horizontal.</mark>
+> > (C) <mark style="background:#affad1">Exige esquemas e vinculação de tabelas, com foco no gerenciamento de conjuntos de dados estruturados e semiestruturados em formatos específicos, tipicamente associados a bancos de dados transacionais.</mark>
+> > (D) Implementa pontos de dados representados por vetores com número fixo de dimensões.
+> > (E) Utiliza armazenamento de dados em estruturas de dados, como um documento JSON, sem utilizar esquema.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O banco relacional <span class="g-cond">exige esquema</span> definido antes e se baseia na <span class="g-cond">vinculação entre tabelas</span> (chave primária e estrangeira); é o modelo típico de sistemas transacionais.
+> > >
+> > > **(A)** mistura conceitos: "vetores agrupados por similaridade" é banco vetorial. **(B)** o vínculo entre tabelas é a ideia central do relacional. **(D)** descreve o banco vetorial. **(E)** descreve o NoSQL de documentos (JSON, sem esquema).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Traço que a banca usa |
+> > > | --- | --- |
+> > > | **Relacional** | esquema prévio, tabelas vinculadas, transacional |
+> > > | NoSQL de documentos | JSON, sem esquema |
+> > > | Vetorial | pontos como vetores de dimensão fixa, similaridade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada distrator descreve **outro** tipo de banco com o rótulo "relacional"; na B, o traço de NoSQL (escala horizontal, fragmentação) vem junto com a negação do vínculo entre tabelas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]] e [[P2 - Fluência de Dados BD#NoSQL]] (`MATERIAS/P2 - Fluência de Dados BD.md:1164`, tipos de NoSQL) — **banco vetorial não está no cofre**.
+> > > **Fonte:** comentário do TEC
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Analista de TI, TCE-AC, 2024, #3076416) — NoSQL × relacional: "de forma exclusiva"
+> > Em relação a banco de dados, julgue o item a seguir.
+> >
+> > Os bancos de dados não relacionais se diferenciam dos bancos de dados relacionais por utilizarem de forma exclusiva objetos codificados com estado armazenado em um atributo estruturado, em vez de tabelas com colunas e linhas.
+> >
+> > (Certo) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (Errado) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O erro está em <span class="g-cond">de forma exclusiva</span>: o banco não relacional é mais flexível e aceita dados <span class="g-cond">estruturados, semiestruturados e não estruturados</span>, então não há formato único. O trecho "objetos codificados com estado em atributo estruturado" só diz, de outro jeito, que os dados são estruturados.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Palavra absoluta ("exclusiva") sobre uma característica que é só uma das possíveis. O NoSQL tem vários modelos (chave-valor, documento, colunas, grafo).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#NoSQL]] (`MATERIAS/P2 - Fluência de Dados BD.md:1164-1169`) — a tabela traz quatro tipos de NoSQL, o que já nega o "exclusivo".
+> > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados BD.md:1166-1169`
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Analista Técnico, TCE-TO, 2022, #2217485) — Normalização: Boyce-Codd (FNBC)
+> > No contexto da Teoria de Projeto de bancos de dados relacionais, analise o script de criação de uma tabela.
+> >
+> > `CREATE TABLE T(A int not null UNIQUE, B int not null UNIQUE, C int)`
+> >
+> > Considere ainda as seguintes dependências funcionais acerca dos atributos A, B e C: A → B; B → A; A → C; B → C. As dependências necessárias para que o esquema relacional acima esteja normalizado até a Forma Normal Boyce-Codd são:
+> >
+> > (A) todas, exceto a primeira;
+> > (B) todas, exceto a segunda;
+> > (C) todas, exceto a terceira;
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">todas, exceto a quarta;</mark>
+> > (E) <mark style="background:#affad1">todas.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na FNBC, para cada dependência não trivial X → Y, o **determinante** X tem de ser <span class="g-cond">superchave</span>. Como A e B são `UNIQUE NOT NULL`, os dois são superchaves; então as quatro dependências (todas com A ou B à esquerda) atendem à FNBC. Quem está à **direita** (B, A ou C) não entra no teste.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Dependência | Determinante | É superchave? | Respeita FNBC? |
+> > > | --- | --- | --- | --- |
+> > > | A → B | A | sim (UNIQUE NOT NULL) | sim |
+> > > | B → A | B | sim | sim |
+> > > | A → C | A | sim | sim |
+> > > | B → C | B | sim | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O teste da FNBC é no **lado esquerdo** da dependência. C não ser chave é irrelevante, porque C nunca é determinante aqui.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]] (`MATERIAS/P2 - Fluência de Dados BD.md:378-400`: a nota já traz esta questão e a definição de FNBC) · o heading [[P2 - Fluência de Dados BD#- Normalização]] (`:598`) está **vazio**, só com o tracker.
+> > > **Fonte:** comentário do TEC (Silberschatz, Korth e Sudarshan)
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Gestor de TI, SEFAZ-AM, 2022, #1989823) — Índices clusterizados
+> > A respeito de índices clusterizados em tabelas de bancos de dados relacionais, analise as afirmativas a seguir.
+> >
+> > I. Separam completamente as chaves e os registros da tabela indexada.
+> > II. Podem resultar em ganhos significativos de performance na execução de consultas que acessam registros associados a um certo valor, como os itens de uma ordem de compra, por exemplo.
+> > III. São raramente utilizados, porque demandam mais espaço de armazenagem.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, II e III.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, somente.</mark>
+> > (C) I e III, somente.
+> > (D) II e III, somente.
+> > (E) <mark style="background:#affad1">II, somente.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Só a **II** é verdadeira: o índice clusterizado <mark style="background:#fff88f">ordena fisicamente as linhas</mark> pela chave, o que acelera consulta por valor ou faixa. **I** é falsa: no clusterizado, <span class="g-cond">índice e dados ficam no mesmo arquivo</span> (quem guarda só ponteiro e mantém dados e índice separados é o **não clusterizado**). **III** é falsa: índice clusterizado é muito usado (o SQL Server cria um por padrão na chave primária); ocupar espaço é custo de índice em geral, não motivo de uso raro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Clusterizado | Não clusterizado |
+> > > | --- | --- | --- |
+> > > | Ordem física das linhas | segue o índice | não muda |
+> > > | Quantos por tabela | **só um** | vários |
+> > > | Índice × dados | mesmo arquivo | locais separados, com ponteiro |
+> > > | Insert e update | mais custoso (reorganiza) | mais barato |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na I, a banca passa ao clusterizado a característica do **não** clusterizado ("separam"). Na III, o absoluto "raramente" é o sinal do erro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]] (`MATERIAS/P2 - Fluência de Dados BD.md:289-290`) — grifado agora: "organiza fisicamente os dados da tabela". A nota **não traz** "só um por tabela" nem "índice e dados no mesmo arquivo".
+> > > **Fonte:** comentário do TEC (Navathe; documentação do SQL Server)
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Agente de Tributos Estaduais, SEFAZ-BA, 2022, #2046914) — Normalização: 3FN × FNBC × 4FN
+> > Leia o fragmento a seguir.
+> >
+> > "Uma tabela está na (1) se, e somente se, para cada (2), onde X e A são atributos simples ou compostos, uma das duas condições precisam ser mantidas: ou o atributo X é uma (3), ou o atributo A é uma chave candidata. Se o atributo A é membro de uma chave candidata."
+> >
+> > Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima.
+> >
+> > (A) forma normal boyce-codd – dependência multivalorada – chave primária.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">forma normal boyce-codd – dependência funcional não trivial X →→ A – chave primária.</mark>
+> > (C) terceira forma normal – dependência funcional trivial X →→ A – chave candidata.
+> > (D) <mark style="background:#affad1">terceira forma normal – dependência funcional não trivial X → A – superchave.</mark>
+> > (E) quarta forma normal – dependência funcional trivial X →→ A – chave candidata.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O fragmento é a definição da <mark style="background:#fff88f">3FN</mark>: para cada dependência funcional **não trivial** X → A, ou X é <span class="g-cond">superchave</span>, ou A é <span class="g-cond">membro de uma chave candidata</span>. A cláusula final "A é membro de chave candidata" é a que a FNBC **não tem** (a FNBC só aceita X superchave).
+> > >
+> > > **(B)** erra três vezes: →→ é dependência **multivalorada** (4FN), não funcional; e "chave primária" não é "superchave". **(A)** mistura FNBC com multivalorada. **(C)** e **(E)** usam dependência **trivial** e →→.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Forma normal | Dependência | Condição |
+> > > | --- | --- | --- |
+> > > | **3FN** | funcional não trivial X → A | X é superchave **ou** A é membro de chave candidata |
+> > > | FNBC | funcional não trivial X → Y | X é superchave (sem a 2ª saída) |
+> > > | 4FN | multivalorada X →→ A | trata dependências multivaloradas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O sinal que separa 3FN de FNBC é a frase "ou A é membro de uma chave candidata". E a seta dupla →→ entrega a 4FN. Esta é a 2ª questão do lote em que a FNBC é o ponto (ver #2217485).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Normalização]] (`MATERIAS/P2 - Fluência de Dados BD.md:598`) — heading **vazio**; **3FN e 4FN não estão no cofre**, e a FNBC só aparece em `:378-384`, dentro de Conceitos e Fundamentos.
+> > > **Fonte:** enunciado + comentário do TEC (Date; Machado). A distinção por cláusula sai do próprio enunciado; o comentário explica a 3FN por dependência transitiva.
 
 ### 01/11
 

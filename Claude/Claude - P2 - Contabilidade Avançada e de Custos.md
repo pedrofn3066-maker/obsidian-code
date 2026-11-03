@@ -217,3 +217,54 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Livros contábeis]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:351-357`) · já grifado em vermelho
 > > **Seus erros:** [[ERRO CONTABILIDADE GERAL#29/10]]
+
+### 03/11
+
+> [!question]- 03/11/2026 · Contabilidade Avançada · Dúvida entre política e estimativa: trata-se como estimativa
+> **Pergunta:** erro da `/revisao` (R4, marcado com certeza): apliquei "política = retrospectiva" a um caso em que é difícil separar política de estimativa.
+>
+> **Explicação do Tutor:**
+> Quando a norma não deixa distinguir, ==vale a estimativa== e a aplicação é ==prospectiva==. A regra geral (política → retrospectiva) só vale quando dá para dizer que é mesmo política.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Política | Estimativa | Difícil separar |
+> > | --- | --- | --- | --- |
+> > | Tratamento | política | estimativa | **estimativa** |
+> > | Aplicação | retrospectiva | prospectiva | **prospectiva** |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]
+
+> [!question]- 03/11/2026 · Contabilidade Avançada · Erro imaterial não intencional: sem aplicação
+> **Pergunta:** erro da `/revisao` (R4, marcado com certeza): marquei prospectivo para erro imaterial não intencional de período anterior.
+>
+> **Explicação do Tutor:**
+> Erro ==imaterial não intencional== não se corrige (==sem aplicação==). Erro material, e imaterial intencional, são retrospectivos. ==Prospectivo== é de estimativa, não de erro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Erro | Aplicação |
+> > | --- | --- |
+> > | Material (intencional ou não) | Retrospectiva |
+> > | Imaterial intencional | Retrospectiva |
+> > | Imaterial **não intencional** | **Sem aplicação** |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:766`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]
+
+> [!question]- 03/11/2026 · Contabilidade Avançada · Retroação impraticável: saldo mais antigo praticável, ajuste no PL
+> **Pergunta:** erro da `/revisao` (R4, marcado com certeza): marquei prospectivo (efeito no resultado) para mudança de política cuja retroação é impraticável.
+>
+> **Explicação do Tutor:**
+> Impraticável não vira prospectivo: a política ==retroage até o saldo mais antigo praticável== e o ajuste vai para ==Ajustes de Exercícios Anteriores==, no ==PL==, não no resultado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Regra | Se impraticável |
+> > | --- | --- | --- |
+> > | Alcance | todos os períodos anteriores possíveis | saldo mais antigo praticável |
+> > | Contrapartida | Ajustes de Exercícios Anteriores (PL) | Ajustes de Exercícios Anteriores (PL) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#03/11]]

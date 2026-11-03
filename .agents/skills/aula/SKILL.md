@@ -1,6 +1,6 @@
 ---
 name: aula
-description: 'Aula interativa sobre um heading ou trecho: explica, treina em lotes curtos no chat, corrige e registra todos os itens (certos e errados) no log, no caderno de erros e no painel de véspera. Use quando o Pedro pedir "aula de X" ou "me treina em X", ou indicar um trecho para dominar.'
+description: 'Aula interativa sobre um heading ou trecho: explica, treina em lotes curtos no chat, corrige e registra todos os itens (certos e errados) no log e no caderno de erros, cobrindo os sub-headings do trecho. Use quando o Pedro pedir "aula de X" ou "me treina em X", ou indicar um trecho para dominar.'
 metadata:
   copilot-enabled-agents: claude,codex,opencode
 ---
@@ -13,17 +13,24 @@ Diferença para os vizinhos: `/tutor` ensina um tópico e arquiva em `Claude/`; 
 
 As três palavras do cofre valem aqui: **lastro** (fato, número, artigo, prazo só do que você leu agora), **ponte** (liga ao que o cofre já tem, sem trazer fato novo), **lupa** (a explicação didática, que não acrescenta regra).
 
-Três ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
+Quatro ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
+- **Território, não heading:** o heading pedido é a porta; o treino cobre os sub-headings dele, e cada item é registrado no heading mais específico que testou (Passos 0 e 7).
 - **Reincidente primeiro:** o conceito que o Pedro erra de novo vem antes de tudo (Passo 2).
-- **Estilo da banca:** o item parece uma questão de IBAM ou FCC, copiada da forma como elas cobram (Passo 4).
+- **Estilo FCC:** o item parece uma questão da FCC, copiada da forma como ela cobra (Passo 4).
 - **Número é endereço, o item cobra o conceito:** ninguém aqui decora artigo, inciso ou alínea sozinhos (Passo 4).
 
-## Passo 0 — escopo
+## Passo 0 — escopo e território
 
 - **Trecho selecionado ou nota anexada:** use direto, e ache o heading dele com `python3 PY/achar-heading.py "<nota>" "<termo>"`.
-- **Só o nome do tema:** descubra a nota (`python3 PY/diretorio-materias.py <palavra>`; Santos mora em `LTM ISS SANTOS/`) e o heading. Se houver dois candidatos plausíveis (BA × Santos, ou duas notas), pergunte em uma linha.
-- **Heading grande** (mais de ~80 linhas): proponha dividir em partes e comece pela primeira, em vez de despejar tudo.
+- **Só o nome do tema:** descubra a nota (`python3 PY/diretorio-materias.py <palavra>`) e o heading. Se houver dois candidatos plausíveis, pergunte em uma linha.
 - Nunca leia a nota inteira (têm 100 a 1400+ linhas): `Read` com `offset`/`limit` no trecho.
+
+**Território (desde 03/11/2026).** Em 03/11, 9 itens da LC 87/96 foram gravados no heading-pai, e os 22 `###` de "ICMS: institutos", onde aqueles conceitos moram, seguiram como nunca treinados na fila. Por isso, antes de ler, monte o território com `python3 PY/indice-materia.py "<nota>"`:
+1. **Filhos:** todo `###`/`####` dentro do heading pedido, com linha e `dom`.
+2. **Vizinhos:** headings de outro ponto da nota que tratam dos mesmos institutos (ex.: `## - Lei Complementar nº 87/96` × `## ICMS: institutos (lupas e jurisprudência da LC 87)`). Achou pelo nome dos institutos; na dúvida, não inclua.
+3. Mostre o território numa tabela curta (sub-heading, `dom`, já tem item no log?) e proponha a ordem (Passo 2). Território grande (mais de ~80 linhas ou de ~5 sub-headings): a sessão cobre uma parte, dita em uma linha, e o resto fica no relatório geral como "ainda não coberto".
+
+**Concluído** quando a nota e o heading estão definidos e o território (filhos e vizinhos, com `dom` e histórico) foi mostrado.
 
 ## Passo 0b — aquecimento: revisitar antes de abrir assunto novo (desde 27/10/2026)
 
@@ -42,10 +49,10 @@ Exceção: se o Pedro já fez este aquecimento hoje (o log do dia tem lote de ou
 
 **1. Ler a nota** no heading (linha exata, `Read` com `offset`/`limit`).
 
-**2. Achar o PDF-fonte.** A nota cita a origem no texto (ex.: "CTM Santos - Parte Geral, p. 7", "Art. 221"). Procure nesta ordem:
+**2. Achar o PDF-fonte.** A nota cita a origem no texto (ex.: "LC 87/96, art. 12", "Art. 221"). Procure nesta ordem:
 1. Texto já extraído em `.vault-meta/pdf-md/` (nome parecido com o da citação; confira também as variantes por hash no nome): `ls .vault-meta/pdf-md | grep -i "<palavra>"`, depois localize o dispositivo com `grep -n "Art. 221" "<arquivo>.md"` e leia ~30 linhas. Os marcadores `<!-- p.N -->` dão a página.
-2. PDF original: `LTM ISS SANTOS/MATERIAL/LTM/` (Santos) ou `MATERIAL/` (demais). Sem texto extraído, rode `python3 PY/pdf-md.py "<pdf>"` (grava em `.vault-meta/pdf-md/`, ignorado pelo git).
-3. **Nota sem citação de fonte:** procure por uma frase característica do trecho em todo o texto interno: `grep -rl "<frase>" .vault-meta/pdf-md "LTM ISS SANTOS/MATERIAL" MATERIAL`.
+2. PDF original em `MATERIAL/`. Sem texto extraído, rode `python3 PY/pdf-md.py "<pdf>"` (grava em `.vault-meta/pdf-md/`, ignorado pelo git).
+3. **Nota sem citação de fonte:** procure por uma frase característica do trecho em todo o texto interno: `grep -rl "<frase>" .vault-meta/pdf-md MATERIAL`.
 4. PDF escaneado, tabela, gráfico ou fração: renderize a página e **leia a imagem** (o OCR embaralha; ver "Armadilhas técnicas" do `CLAUDE.md`).
 5. Mais de uma edição do mesmo PDF (hashes diferentes): leia as duas e use a que a nota cita; se divergirem, avise o Pedro.
 6. Sem PDF achado em nenhum desses lugares: diga "não achei a fonte original", use só a nota e rotule o lote "baseado só na nota (resumo)".
@@ -74,7 +81,7 @@ Nunca altere a nota nem o PDF; os achados de omissão e divergência vão no cha
 
 Se o trecho tiver "redação anterior"/"revogado" (Reforma Tributária muda com frequência), não vire ponto com o texto revogado. Cofre ausente ou parcial para o trecho: diga, e só complete com fonte oficial (`/tirar-duvida`, "Passo 3 — internet").
 
-**Concluído** quando você leu o trecho na nota **e** no PDF-fonte (ou disse que não achou o PDF), cada dispositivo do intervalo está como cobre, omitiu, diverge ou ilegível, e a lista de pontos traz o conceito e a linha de cada um, nos dois arquivos.
+**Concluído** quando você leu o trecho na nota **e** no PDF-fonte (ou disse que não achou o PDF), cada dispositivo do intervalo está como cobre, omitiu, diverge ou ilegível, e a lista de pontos traz o conceito, a linha nos dois arquivos e o **sub-heading do território** onde o conceito está escrito.
 
 ## Passo 2 — alvo (o que treinar primeiro)
 
@@ -86,9 +93,9 @@ Três levantamentos, que se cruzam com a lista do Passo 1:
 
 Ordem do alvo:
 0. **Voltam hoje** (da fila), com o ângulo sugerido; os marcados 🎯certeza (errou com certeza) vêm primeiro; dominados ficam de fora.
-1. **Heading grande:** comece pelo sub-heading com mais provas e erros, não pelo primeiro da nota.
-2. **Reincidentes** primeiro; depois o ponto com mais provas (IBAM e FCC); por último o ponto sem nenhuma evidência.
-3. **Mostre o alvo** ao Pedro: 3 a 5 pontos, cada um com o conceito em uma linha e o motivo ("5 provas, 4 delas IBAM; você errou 2x, sempre trocando o sujeito"). Diga quantas provas são de cada banca. A amostra é pequena e a IBAM ainda tem poucas entradas: é sinal, não regra.
+1. **Território:** rode a fila e o `risco-heading.py` também nos sub-headings e vizinhos. Comece pelo sub-heading com mais provas e erros e, entre iguais, pelo de `dom` mais baixo sem item no log; não pelo primeiro da nota. Entre lotes, avance de sub-heading em vez de esgotar um só.
+2. **Reincidentes** primeiro; depois o ponto com mais provas FCC; por último o ponto sem nenhuma evidência.
+3. **Mostre o alvo** ao Pedro: 3 a 5 pontos, cada um com o conceito em uma linha, o sub-heading e o motivo ("3 provas FCC; você errou 2x, sempre trocando o sujeito"). Provas de outra banca contam como sinal de conteúdo, não de estilo. A amostra é pequena: é sinal, não regra.
 4. Sem prova e sem erro: diga "sem sinal" e siga a ordem de tipos do Passo 4.
 
 **Concluído** quando você rodou a fila, cada ponto do alvo cita a evidência que o colocou ali (ou leva o rótulo "sem sinal"), e os reincidentes e o que volta hoje estão marcados.
@@ -123,16 +130,12 @@ Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem 
 - **Um conceito por item**, e um detalhe trocado por distrator (a regra do endereço continua valendo).
 - **Escada de dificuldade por heading:** o 1º lote é **básico** (definição, o que é e o que não é); o 2º traz exceção e comparação; o **avançado** (caso prático curto, combinação de duas regras vizinhas) só depois de ele acertar o lote anterior. Errou: volta ao degrau anterior com outra redação. Nunca passe do avançado curto: a complexidade de prova de verdade é do TEC e dos simulados.
 
-**Estilo da banca (IBAM e FCC).** O formato vem das provas do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) e copie **o número de alternativas e o comando**; o tamanho do enunciado e a complexidade seguem o padrão TEC inédita acima (curto), e não o da prova. O que as provas do cofre mostram hoje (confira e atualize se mudar):
-- **IBAM:** 4 alternativas (A–D) na maioria das provas (Guarulhos tem 5); comando "assinale a correta/incorreta", associação de colunas (resposta tipo "4, 1, 2, 3") e alternativas que são afirmações, com o conceito e um detalhe trocado (aqui, curtas).
-- **FCC:** 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade (ex.: "anual" onde é mensal).
-- **Banca do lote:** a que mais cobrou o heading no `risco-heading.py`; empate ou sem sinal: IBAM se a matéria é de Santos, FCC se é só da Bahia. Matéria comum: pela evidência. Rotule cada item `(estilo IBAM)` ou `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado.
-- IBAM tem poucas entradas: se você notar um jeito novo de cobrar (estilo, pegadinha recorrente), registre (regra 8 do `CLAUDE.md`).
+**Estilo FCC (só FCC desde 21/10/2026).** O formato vem das provas FCC do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) e copie **o comando**; o tamanho do enunciado e a complexidade seguem o padrão TEC inédita acima (curto), e não o da prova. FCC: 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade (ex.: "anual" onde é mensal). Rotule cada item `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado. Se notar um jeito novo de a FCC cobrar, registre (regra 8 do `CLAUDE.md`).
 
 **Layout no chat (pedido do Pedro, 01/11/2026).** O Markdown junta linhas sem linha em branco entre elas, e aí o "A)" cola no fim do enunciado. Por isso: cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas numa lista, uma por item (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
 
 **Formatos.**
-- **Múltipla escolha no estilo da banca** é o padrão: A–D para IBAM, A–E para FCC (ou o número que a prova-molde usa). Mistura "assinale a correta", "a incorreta" e, às vezes, "I, II, III: quais estão corretos". Cada distrator é um dado real trocado (idealmente um erro que o Pedro já cometeu); nunca misture eixos no mesmo distrator.
+- **Múltipla escolha FCC (A–E)** é o padrão. Mistura "assinale a correta", "a incorreta" e, às vezes, "I, II, III: quais estão corretos". Cada distrator é um dado real trocado (idealmente um erro que o Pedro já cometeu); nunca misture eixos no mesmo distrator.
 - **Drill** (rotule `drill`, no máximo 1 por lote): Certo/Errado em **par gêmeo** do `/treino` (um item literal, Certo, e um trocado, Errado, separados por pelo menos um item; o valor trocado existe em outro dispositivo da mesma nota), ou **complete a lacuna** para número e prazo. Serve para fixar literalidade, não é o formato da prova.
 - **Ordene** para sequência.
 
@@ -148,7 +151,7 @@ Por que a marca: *Make It Stick* chama de **ilusão de saber** o erro com certez
 - Na correção, a resposta abre com o **conceito** em linguagem simples; o número vem depois, na Fonte.
 - **Teste antes de enviar o lote:** tire mentalmente todos os números de dispositivo; o item ainda tem resposta defensável pelo conteúdo? Se não, reescreva.
 
-**Concluído** quando cada item aponta para uma linha lida, cobre um conceito (e os reincidentes estão no lote), copia o estilo da banca rotulada, passa no teste do endereço, e o lote termina com a linha de formato de resposta.
+**Concluído** quando cada item aponta para uma linha lida, cobre um conceito (e os reincidentes estão no lote), copia o estilo FCC, passa no teste do endereço, e o lote termina com a linha de formato de resposta.
 
 ## Passo 5 — corrigir (a primeira coisa depois da resposta)
 
@@ -182,7 +185,7 @@ Se o Pedro disser que a correção não veio, **repita-a na hora**, completa, em
 - Tabela por lote (lote, tópico, placar) e **placar total**.
 - Erros agrupados por **padrão** (termo trocado, contaminação, desconfiança de literal, número), com o que repete do caderno, e quais **reincidentes** melhoraram, continuam ou ficaram **dominados** (rode a fila de novo para ver).
 - **Calibração:** rode `python3 PY/aula-fila.py --calibracao` e mostre o acerto por nível de confiança (certeza, sem marca, chute) e as ilusões de saber da sessão. Se a certeza acerta bem menos que 90%, diga: ele está confiante demais nesses temas.
-- O que ficou **registrado** (log, caderno, painel) e o que **ainda não** foi coberto no heading.
+- O que ficou **registrado** (log, caderno) e o **território**: tabela dos sub-headings com itens feitos e acerto, e os que **ainda não** tiveram item.
 - Uma ação recomendada para a próxima sessão.
 
 Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei tudo?"), responda com a tabela parcial daquele lote, sem virar relatório geral.
@@ -199,19 +202,17 @@ Subir de dificuldade só quando ele acerta o lote; se errou, repita os mesmos po
 
 ## Passo 7 — registrar (automático, depois de escrever a correção)
 
-Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; o **Diario** é atualizado (`python3 PY/aula-diario.py`), para que os itens contem como questões feitas no Plano do dia, no Ganho potencial e na Fila de reforço; e o **painel de véspera** é regenerado (se existir). Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
+Só depois do texto do Passo 5, sem pedir "sim": todo item feito, certo ou errado, entra no **log do dia** (`Questoes/Aula/AAAA-MM-DD.md`), no **heading mais específico do território** onde o conceito está escrito (não no heading que abriu a sessão); os errados (e os acertos com motivo errado) entram no **caderno de erros** no padrão do `/tec-erros`; e o **Diario** é atualizado (`python3 PY/aula-diario.py`), para que os itens contem como questões feitas no Plano do dia, no Ganho potencial e na Fila de reforço. Formato do log, layout da entrada, comandos e validações: [registro.md](registro.md). Relate em três linhas o que gravou.
 
-**Concluído** quando o log tem uma linha por item do lote, cada errado tem a entrada no caderno (com o link no log), as validações do `registro.md` passaram e o painel foi regenerado (ou não existe).
+**Concluído** quando o log tem uma linha por item do lote, cada linha aponta para o heading mais específico do conceito, cada errado tem a entrada no caderno (com o link no log) e as validações do `registro.md` passaram.
 
-**Grifo do erro na nota (pedido do Pedro, 21/10/2026):** todo item errado (e `certa-motivo-errado`) também **grifa em vermelho, na própria nota de `MATERIAS/` (ou `SEFAZ RS/`, `LTM ISS SANTOS/`), o trecho que o item testou**, para a revisão ver o ponto fraco no texto. Regras e validação em [registro.md](registro.md), item 2b. É a única escrita permitida na nota, e só envolve texto que já existe.
-
-Banca IBAM: se o trecho for de matéria comum aos dois concursos e ele tiver trazido estilo de cobrança, registre também (regra 8 do `CLAUDE.md`).
+**Grifo do erro na nota (pedido do Pedro, 21/10/2026):** todo item errado (e `certa-motivo-errado`) também **grifa em vermelho, na própria nota de `MATERIAS/` (ou `SEFAZ RS/`), o trecho que o item testou**, para a revisão ver o ponto fraco no texto. Regras e validação em [registro.md](registro.md), item 2b. É a única escrita permitida na nota, e só envolve texto que já existe.
 
 ## Passo 8 — atualizar a Agenda (ao fechar a sessão, só com o "sim")
 
 A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedro treina, para ele ver o que fazer na próxima sessão. Quando sair o **relatório geral** (Passo 5), pergunte em uma linha se pode atualizar a Agenda e só escreva depois do "sim". Não há pergunta separada se ele já pediu a atualização.
 
-- **Heading da matéria:** use o mesmo nome do caderno (ex.: `Direito Constitucional de Santos`, `Reforma Tributária`). Se não existe, crie no fim da nota, com o link `[[Nota#Heading]]` treinado e o link do caderno de erros. Se existe, atualize só o que mudou.
+- **Heading da matéria:** use o mesmo nome do caderno (ex.: `Direito Constitucional`, `Reforma Tributária`). Se não existe, crie no fim da nota, com o link `[[Nota#Heading]]` treinado e o link do caderno de erros. Se existe, atualize só o que mudou.
 - **Callout `[!todo] Próxima sessão`:** a "ação recomendada para a próxima sessão" do relatório geral, mais o que **ainda não foi treinado** no heading. Substitui o anterior, não acumula.
 - **Callout `[!info]- Desempenho`:** placar da sessão (total e por lote), os padrões de erro com a contagem e o que funcionou. Em poucas linhas. A data do desempenho vai no título e a sessão nova substitui a anterior, a menos que o Pedro peça histórico.
 - **Frontmatter:** atualize `atualizado:` com a data de hoje (`date`).
@@ -220,10 +221,10 @@ A nota `Agenda.md` (raiz do cofre) tem **um heading por matéria** em que o Pedr
 
 ## Regras
 
-- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/`, `Erradas/ERRO *` / `LTM ISS SANTOS/ERRO *` e `REVISAO DE VESPERA/` (pelo script); a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/` além do **grifo vermelho de erro** (registro.md, item 2b: só envolve texto existente, sem pedir "sim"); não grifa o resto por conta própria. Em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
+- **Escreve só no registro e na Agenda.** O registro (Passo 7) vai, sem pedir "sim", para `Questoes/Aula/` e `Erradas/ERRO *`; a `Agenda.md` (Passo 8) só com o "sim". Nunca edita `MATERIAS/` além do **grifo vermelho de erro** (registro.md, item 2b: só envolve texto existente, sem pedir "sim"); não grifa o resto por conta própria. Em `Questoes/Diario/` só grava as notas `AAAA-MM-DD <Matéria> (aula).md`, e apenas pelo `PY/aula-diario.py` (nunca à mão e nunca nas notas do TEC, que são do `/tec-erros` e do `/importar-tec`). Desde 16/10/2026 os itens da `/aula` **contam como questões feitas** no Diario (pedido do Pedro); `origem: aula` distingue das notas do TEC.
 - "Está no cofre" só depois de ler o trecho. Se não achou, diga.
 - **Nota × PDF:** a nota é resumo e pode errar ou omitir. Em caso de conflito, o PDF (ou a lei oficial) manda; avise e não corrija a nota por conta própria.
-- Legislação específica não se mistura: Santos (`LTM ISS SANTOS/`, arquivado) × RS (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que desde 27/10/2026 guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
+- Legislação estadual é só a do RS (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md`, que desde 27/10/2026 guarda também a parte nacional no `# LTE nacional`). Em dúvida, pergunte.
 - Contabilidade pública: confira a NBC TSP contra a vigência da tabela em `MATERIAS/P2 - CASP.md` antes de transformar em item (regra 7).
 - Português do Brasil, direto, sem enrolação; o Pedro pediu **menos jargão**: se ele disser "não entendi", refaça a explicação mais simples antes de seguir.
 - Nunca commita nem apaga arquivo.

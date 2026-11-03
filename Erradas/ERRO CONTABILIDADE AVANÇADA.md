@@ -12,7 +12,7 @@ tags:
 
 ## 🎯 Mapeamento de Pontos Cegos
 *(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
-- 
+- **CPC 23 (03/11):** com certeza, aplico a regra geral (política = retrospectiva, estimativa = prospectiva) nas exceções: dúvida entre as duas, erro imaterial não intencional e retroação impraticável. Primeiro pergunte: "é exceção?"
 - 
 
 ---
@@ -90,9 +90,98 @@ Um quinto processo, considerado remoto no ano anterior, foi condenado em última
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — dúvida entre política e estimativa: trata-se como estimativa
+> > Quando é difícil distinguir uma mudança de política contábil de uma mudança de estimativa contábil, a mudança deve ser tratada como:
+> >
+> > <mark style="background:#affad1">(A) mudança de estimativa contábil, com aplicação prospectiva.</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) mudança de política contábil, com aplicação retrospectiva.</mark>
+> > (C) mudança de política contábil, com aplicação prospectiva.
+> > (D) retificação de erro, com aplicação retrospectiva.
+> > (E) mudança de estimativa contábil, com aplicação retrospectiva se for material.
+> >
+> > **Marquei:** 🟥 B (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: na dúvida, vale estimativa e a aplicação é prospectiva
+> > > <mark style="background:#fff88f">Se não dá para separar política de estimativa, a norma resolve pela estimativa</mark>, e estimativa se aplica de forma prospectiva. Você levou a regra geral (política → retrospectiva) para uma exceção, e com certeza.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Tratamento | Aplicação |
+> > > | --- | --- | --- |
+> > > | Mudança de política | política | retrospectiva |
+> > > | Mudança de estimativa | estimativa | prospectiva |
+> > > | **Difícil separar as duas** | **estimativa** | **prospectiva** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A regra "política = retrospectiva" é a que vem primeiro e o item monta o caso em que ela não vale. Sinal no enunciado: "difícil distinguir" = estimativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:754`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
+>
+> > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — erro imaterial não intencional: sem aplicação
+> > A entidade descobre um erro **imaterial**, **não intencional**, de período anterior. Pelo CPC 23, o tratamento é:
+> >
+> > (A) retrospectivo, com reapresentação dos comparativos.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) prospectivo, a partir do período da descoberta.</mark>
+> > (C) retrospectivo, porque o CPC 23 não distingue erro material de imaterial.
+> > (D) como mudança de política contábil, retrospectivamente.
+> > <mark style="background:#affad1">(E) sem aplicação: o erro não é corrigido.</mark>
+> >
+> > **Marquei:** 🟥 B (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E: erro imaterial não intencional não se corrige
+> > > <mark style="background:#fff88f">Erro imaterial não intencional: sem aplicação, o erro não é corrigido.</mark> Prospectivo é tratamento de estimativa; na tabela da nota, erro só é retrospectivo (material, ou imaterial intencional) ou fica sem aplicação.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Aplicação |
+> > > | --- | --- |
+> > > | Mudança de política | Retrospectiva |
+> > > | Mudança de estimativa | Prospectiva |
+> > > | Erro material (intencional ou não) | Retrospectiva |
+> > > | Erro imaterial **intencional** | Retrospectiva |
+> > > | Erro imaterial **não intencional** | **Sem aplicação (não corrige)** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O que decide é a **intenção**, só quando o erro é imaterial. Erro nunca cai em "prospectivo": essa coluna é de estimativa. Imaterial + não intencional = não corrige.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:766`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:766`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
+>
+> > [!question]- 03/11 15:57 · Contabilidade Avançada · Treino de CPC 23 (estilo FCC, item ilustrativo, sem lastro de prova) — impraticável a retroação: saldo mais antigo praticável, ajuste no PL
+> > Se for **impraticável** determinar o efeito, em períodos anteriores, de uma mudança de política contábil, a nova política:
+> >
+> > (A) não se aplica, por falta de base para mensurar.
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) aplica-se prospectivamente desde a data da mudança, com efeito no resultado do período.</mark>
+> > (C) aplica-se só aos saldos de abertura do período corrente, sem ajustar o patrimônio líquido.
+> > <mark style="background:#affad1">(D) aplica-se ao saldo mais antigo para o qual a retrospectiva seja praticável, com os ajustes em Ajustes de Exercícios Anteriores, no PL.</mark>
+> > (E) exige reapresentar todas as demonstrações desde a constituição da entidade.
+> >
+> > **Marquei:** 🟥 B (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D: retroage até onde der, e o ajuste vai ao PL
+> > > <mark style="background:#fff88f">Impraticável não vira prospectivo:</mark> a política segue retroativa até o saldo mais antigo em que a retroação for praticável, e os ajustes vão para Ajustes de Exercícios Anteriores, conta do **PL** (não ao resultado).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | O que acontece |
+> > > | --- | --- |
+> > > | Regra | política nova aplicada retrospectivamente, a tantos períodos quanto possível |
+> > > | Impraticável determinar o efeito | aplica ao saldo mais antigo praticável |
+> > > | Onde vai o ajuste | Ajustes de Exercícios Anteriores (PL) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O "prospectivo" é atalho tentador, mas é de estimativa. Aqui o limite é a praticabilidade, e o efeito sai do resultado e vai ao PL.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:775`; sem PDF-fonte do CPC 23 no cofre, baseado só na nota
+
 ### 24/10
 
-> [!calendar]- 📅 24/10/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/10/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 24/10 15:11 · Contabilidade de Custos · Treino de definições de custos (estilo FCC, item ilustrativo, sem lastro de prova) — gasto × desembolso
 > > Uma indústria comprou matéria-prima a prazo em 01/01 e a pagou em 01/02. Nessa situação:
 > >

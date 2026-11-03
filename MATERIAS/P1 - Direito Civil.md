@@ -688,7 +688,7 @@ Art. 207 do CC - Salvo disposição legal em contrário, <span class="g-cond">n�
 
 Art. 208 do CC - Aplica-se à decadência o disposto nos arts. 195 e 198, inciso I.
 
-Art. 209 do CC - É <span class="g-cond">nula</span> a renúncia à decadência fixada em lei.
+Art. 209 do CC - É <span class="g-cond"><mark style="background:rgba(255,0,0,0.25)">nula</mark></span> a renúncia à decadência fixada em lei.
 
 Art. 210 do CC - Deve o juiz, <span class="g-cond"><mark style="background:rgba(255,0,0,0.25)">de ofício</mark></span>, conhecer da decadência, quando estabelecida por lei.
 

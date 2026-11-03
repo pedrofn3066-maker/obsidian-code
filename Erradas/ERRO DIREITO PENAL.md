@@ -73,6 +73,41 @@ Art. 107 - Extingue-se a punibilidade:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 03/11
+
+> [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 03/11 05:28 · Direito Penal · Treino de Conflitos de Leis Penais no Tempo (estilo FCC, item ilustrativo, sem lastro de prova) — *abolitio criminis* cessa os efeitos penais, mas os efeitos civis permanecem
+> > Sobre a sucessão de leis penais no tempo, assinale a **correta**:
+> >
+> > (A) a lei posterior mais benéfica não alcança fatos já decididos por sentença condenatória transitada em julgado.
+> > (B) <mark style="background:#affad1">a *abolitio criminis* cessa a execução e os efeitos penais da sentença condenatória, mas permanecem os efeitos civis.</mark>
+> > (C) a lei posterior que piora a situação do réu retroage se ele ainda não foi julgado.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a *abolitio criminis* extingue também a obrigação de reparar o dano civil.</mark>
+> > (E) a lei que passa a definir como crime conduta antes atípica alcança os fatos praticados durante a *vacatio legis*.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ==*abolitio criminis*== apaga o lado **penal** (cessam a execução e os efeitos penais da condenação, como reincidência e maus antecedentes), mas ==os efeitos civis e extrapenais permanecem==: continua a obrigação de reparar o dano. **(A)** a lei mais benéfica retroage mesmo com trânsito em julgado. **(C)** a lei mais gravosa é irretroativa. **(E)** a lei incriminadora é absolutamente irretroativa; fatos da *vacatio legis* seguem a lei anterior.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Alcança fatos anteriores? | Efeito |
+> > > | --- | --- | --- |
+> > > | *abolitio criminis* | sim | cessam execução e efeitos penais; efeitos civis permanecem |
+> > > | *novatio legis in mellius* | sim, mesmo com trânsito em julgado | aplica-se ao fato anterior |
+> > > | *novatio legis in pejus* | não | rege só fatos a partir da vigência |
+> > > | *novatio legis* incriminadora | não | absolutamente irretroativa |
+> >
+> > > [!quote]- 📜 Texto literal
+> > > "Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória." · "Parágrafo único - A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado."
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a *abolitio criminis* ao lado civil. Teste: só cessam os efeitos **penais** da sentença; o dever de reparar o dano (art. 91, I, do CP, segundo a nota) subsiste.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]] (`MATERIAS/P1 - Penal.md:63`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:56-100` (tabela de hipóteses e texto literal dos arts. 1º e 2º do CP); sem PDF-fonte conferido, baseado só na nota
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)

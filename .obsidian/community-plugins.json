@@ -17,7 +17,7 @@
   "pdf-plus",
   "obsidian-tasks-plugin",
   "editing-toolbar",
-  "obsidian-shellcommands",
   "realclaudian",
-  "pretty-properties"
+  "pretty-properties",
+  "obsidian-shellcommands"
 ]
