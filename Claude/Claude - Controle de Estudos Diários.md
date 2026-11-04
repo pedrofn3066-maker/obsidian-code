@@ -16,6 +16,21 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 04/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** Aumento de ativos de reserva vai a débito, contrapartida da exportação a crédito (rodada R1 do S1 da /revisao, 1 erro, chute, terceiro dia seguido).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Fato gerador do ICMS no transporte: início da prestação, não a entrega (rodada R1 do S1 da /revisao, 1 erro, segundo seguido).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Penal|P1 - Penal]]
+>   * **Assunto:** Reincidente: prescrição executória pela pena aplicada, com prazo +1/3 (rodada R1 do S1 da /revisao, 1 erro, terceiro no conceito); antes do trânsito vale a pena máxima cominada e, depois, a pena aplicada nos degraus do art. 109 (lote 1 da /aula de prescrição, 2 erros, um com certeza); a pena só escolhe o degrau, depois do trânsito a tabela é a mesma e o termo inicial nunca é anterior à denúncia (lote 2, 3 erros, um com certeza); fronteira "até 12" inclui o 12 e o +1/3 do reincidente incide sobre o prazo, não sobre a pena (lote 3, drill, 2 erros, ambos com certeza); os dois voltaram certos no lote 4 (4 de 4).
+>   * **Mnemônica:** Palácio dos 6 andares da tabela do art. 109 (20 rei, 16 chef, 12 relógio, 8 polvo, 4 carro, 3 trio) e quadro das fases (máximo antes do trânsito, aplicada depois).
+>   * **Ação:** Salvo em Claude - P1 - Penal (8 análises enxutas e a aula do Tutor sobre a tabela e as fases, com quadros). Diagnóstico: parcial, falta o art. 110, caput e os arts. 111–114, 116, 118 e 119 na nota.
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** IPVA: reconhecimento da exoneração não gera direito adquirido; prova falsa, imposto devido desde a aquisição (lote P2 da /slot S2, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+
 > [!calendar]- 📅 03/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** Exportação a crédito e aumento de ativos de reserva a débito (rodada R1 da /revisao, 1 erro, com certeza, reincidência).
@@ -26,7 +41,7 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
 >   * **Assunto:** Decadência legal: juiz conhece de ofício e a renúncia é nula; não confundir com a prescrição (rodada R2 da /revisao, 1 erro, chute).
 >   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
-> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+> * **Matéria:** [[Claude - P1 - Direito Penal|P1 - Penal]]
 >   * **Assunto:** *Abolitio criminis* cessa os efeitos penais, mas os efeitos civis permanecem (rodada R3 da /revisao, 1 erro, chute); Súmula 497 no crime continuado e multa alternativa que acompanha o prazo da privativa (lote 7 da /aula, 2 erros); reincidente com prazo +1/3 depois do trânsito (certeza, ilusão de saber) e formal impróprio cumula (lote 8 da /aula, 2 erros).
 >   * **Ação:** Salvo em Claude - P1 - Penal (5 análises enxutas, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
@@ -59,7 +74,7 @@ tags:
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** Amostragem estatística é recomendável com população homogênea (rodada R4 da /revisao, 1 erro, chute).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
-> * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
+> * **Matéria:** [[Claude - P1 - Direito Penal|P1 - Penal]]
 >   * **Assunto:** Lei penal mais benéfica retroage mesmo com trânsito em julgado (rodada R5 da /revisao, 1 erro, chute).
 >   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]

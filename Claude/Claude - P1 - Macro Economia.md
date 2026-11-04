@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/11
+
+> [!question]- 04/11/2026 · P1 - Macro Economia · Aumento de ativos de reserva vai a débito
+> **Pergunta:** erro da `/revisao` (S1, chute): marquei a exportação de serviços como lançamento a débito.
+>
+> **Explicação do Tutor:**
+> A reserva é o ==caixa do país==: ==reserva que sobe é débito==, e é ela a contrapartida da ==exportação==, que é ==crédito==. Terceiro dia seguido invertendo os lados do BP (01/11, 03/11 e hoje).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito (C) | Débito (D) |
+> > | --- | --- |
+> > | exportações | importações |
+> > | receitas | despesas |
+> > | redução de ativos de reserva | aumento de ativos de reserva |
+> > | aumento de obrigações | redução de obrigações |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:394-399`) · já estava grifado em vermelho
+> > **Seus erros:** [[ERRO MACRO#04/11]]
+
 ### 03/11
 
 > [!question]- 03/11/2026 · P1 - Macro Economia · Exportação a crédito, com a contrapartida em ativos de reserva a débito

@@ -29,6 +29,72 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/11
+
+> [!calendar]- 📅 04/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 04/11 18:57 · Legislação Tributária Estadual (RS) · Treino de IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — reconhecimento não gera direito adquirido; prova falsa: imposto devido desde a aquisição
+> > O reconhecimento da exoneração (imunidade ou isenção) do IPVA:
+> >
+> > (A) gera direito adquirido, que subsiste mesmo se o beneficiado deixar de usar o veículo para os fins do benefício.
+> > (B) <mark style="background:#affad1">não gera direito adquirido; se apurada prova falsa, o imposto é devido desde a data da aquisição.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não gera direito adquirido; se apurada prova falsa, o imposto é devido só a partir do reconhecimento.</mark>
+> > (D) não gera direito adquirido; se o beneficiado deixou de usar o veículo para os fins do benefício, o imposto é devido desde o 1º de janeiro do ano seguinte.
+> > (E) não gera direito adquirido, mas o imposto não é devido retroativamente em nenhuma hipótese.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A isenção ou a imunidade reconhecida não vira direito para sempre: se aparece <mark style="background:#fff88f">==prova falsa==</mark>, o Fisco cobra o imposto <mark style="background:#fff88f"><span class="g-prazo">==desde a data da aquisição==</span></mark>, para trás, e não só dali em diante. Você trocou o ponto de partida ("só a partir do reconhecimento"), que é o contrário de retroagir.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação apurada | Imposto devido desde |
+> > > | --- | --- |
+> > > | prova falsa | a data da aquisição |
+> > > | o beneficiado deixou de usar o veículo para o fim do benefício | a data em que deixou de usar |
+> > > | reconhecimento da exoneração | não gera direito adquirido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o termo inicial: "a partir do reconhecimento" ou "do ano seguinte" soam razoáveis, mas a regra retroage. Pergunta de decisão: o benefício foi obtido com prova falsa? Então vale desde a aquisição.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Decreto 32.144/85, art. 5º: "O reconhecimento da exoneração tributária não gera direito adquirido, tornando-se devido o imposto respectivo <mark style="background:#fff88f">desde a data da aquisição</mark>, se apurado que o beneficiado prestou prova falsa, ou quando for o caso, desde a data em que o beneficiado deixou de utilizar o veículo automotor para os fins que lhe asseguraram o benefício."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9551` e `:9641`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9551` e `:9641` (texto literal do Decreto 32.144/85, art. 5º, p. 5 do PDF `DECRETON32144DE30DEDEZEMBRODE1985RegulamentodoIPVAdoc.pdf`)
+>
+> > [!question]- 04/11 13:16 · Legislação Tributária Estadual (RS) · Treino de fato gerador do ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: fato gerador no início da prestação, não na entrega
+> > Uma transportadora gaúcha começa em 10/03 um frete de Porto Alegre para Florianópolis, entrega a carga em 12/03 e emite a fatura em 15/03. Para o ICMS, o fato gerador da prestação ocorre:
+> >
+> > (A) em 15/03, na emissão da fatura.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">em 12/03, na entrega ao destinatário.</mark>
+> > (C) <mark style="background:#affad1">em 10/03, no início da prestação.</mark>
+> > (D) na data do recebimento do frete.
+> > (E) quando o veículo deixa o território gaúcho.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No transporte interestadual e intermunicipal, o fato gerador é o <mark style="background:#fff88f">==início da prestação==</mark>: o dia em que o frete começa (10/03). Entrega, fatura e pagamento não mudam o momento. Segundo erro seguido no conceito (ontem, com certeza, no lote 6 da `/aula`).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | É o fato gerador? |
+> > > | --- | --- |
+> > > | início do frete (10/03) | <span class="g-cond">sim</span> (LC 87/96, art. 12, V) |
+> > > | entrega (12/03) | não |
+> > > | fatura (15/03) | não |
+> > > | transporte iniciado no exterior | o **ato final** do transporte (art. 12, VI) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A "entrega" parece completar o serviço, mas a lei fixa o **início**. Pergunta de decisão: quando o caminhão saiu com a carga?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 87/96, art. 12: "Considera-se ocorrido o fato gerador do imposto no momento: [...] V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`) · já estava grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759` (LC 87/96, art. 12, V) e `:919` (Lei 8.820/89, mesmo texto)
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)
@@ -1191,6 +1257,9 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
 > >
 > >
 > >

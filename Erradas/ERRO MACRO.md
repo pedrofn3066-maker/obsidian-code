@@ -65,6 +65,38 @@ No balancete do Banco Central, quando temos **aumento na conta de reservas inte
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/11
+
+> [!calendar]- 📅 04/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 04/11 13:16 · Macroeconomia · Treino de Balanço de Pagamentos (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de ativos de reserva vai a débito
+> > No Balanço de Pagamentos, pelo método das partidas dobradas, é lançado a **débito**:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a exportação de serviços.</mark>
+> > (B) o aumento de obrigações com não residentes.
+> > (C) a redução de ativos de reserva.
+> > (D) <mark style="background:#affad1">o aumento de ativos de reserva.</mark>
+> > (E) o recebimento de receitas do exterior.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A reserva é a conta de caixa do país: quando ela **sobe**, o lançamento é ==débito==. É a contrapartida da exportação (C Exportação / D Ativos de reserva). Terceiro dia seguido trocando crédito e débito no BP (01/11, 03/11 e hoje). Atalho: <mark style="background:#fff88f">exportação, receita, redução de reserva e aumento de obrigação = crédito</mark>; importação, despesa, aumento de reserva e redução de obrigação = débito.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito (C) | Débito (D) |
+> > > | --- | --- |
+> > > | exportações de bens e serviços | importação de bens e serviços |
+> > > | receitas | despesas |
+> > > | redução de ativos de reserva | aumento de ativos de reserva |
+> > > | aumento de obrigações | redução de obrigações |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Exportação é bom para o país, logo é débito." Não: a exportação é crédito; o débito é a reserva que cresce com as divisas que entraram.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Balanço de Pagamentos;]] (`MATERIAS/P1 - Macro Economia.md:394-399`) · já estava grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:392-401` (tabela e exemplo da exportação de 100); sem PDF-fonte no cofre, baseado só na nota
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-03
+atualizado: 2026-11-04
 ---
 
 # Agenda
@@ -287,3 +287,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (01/11, /absorver-caderno)
 > **28 de 34** (82%) em 7 lotes, estilo FCC. Os 6 erros foram de **detalhe trocado** (dois anos × três, mínimo × exato, metade certa colada a metade trocada) ou de **endereço de artigo** (art. 30, II e art. 24, § 3º); 3 deles com certeza (ilusão de saber). Todos os chutes acertaram (5 de 5), mas são acertos frágeis. Grifos vermelhos na nota (linhas 1250 a 1683).
+
+## Direito Penal (Prescrição da pretensão punitiva: arts. 109 a 119 do CP)
+
+**Treinado:** [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (04/11) · **Caderno:** [[ERRO DIREITO PENAL]] (bloco `04/11`) · **Aula:** [[Claude - P1 - Direito Penal]]
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **05/11**: trânsito para a acusação, pena aplicada com termo inicial **nunca anterior à denúncia ou queixa** (o último resultado foi erro). Em **06/11**, o **+1/3 do reincidente incide sobre o prazo da tabela**, não sobre a pena, e a fuga do condenado ou revogação do livramento (prescrição pelo tempo que resta da pena). Em **08/11**, pena máxima antes do trânsito, pena aplicada nos degraus e a fronteira do "até 12". Depois, ainda sem treino: causas suspensivas e interruptivas, redução etária pela metade e prescrição executória. Pendência na nota: o art. 110, *caput* e os arts. 111 a 114, 116, 118 e 119 não estão em `P1 - Penal`.
+
+> [!info]- Desempenho (04/11, /aula e /revisao)
+> **11 de 19** (58%): prescrição na `/aula` 10 de 17 em 4 lotes (3/5, 1/4, 2/4 e 4/4), mais 1 de 2 na `/revisao`. Padrão do erro: tratar a **pena como se fosse o prazo** (a pena só escolhe a faixa da tabela), **fase trocada** (pena aplicada antes do trânsito), **fronteira do "até"** (12 exatos prescrevem em 16) e o **+1/3 somado à pena**; 4 dos 8 erros foram com certeza (ilusão de saber). Funcionou: o drill de faixa → prazo, que deixou o lote 4 em 4 de 4, com as duas mecânicas que falharam voltando certas. Nenhum conceito está dominado ainda (precisa de duas certas em lotes diferentes). Grifos vermelhos na nota (linhas 1293 a 1341).

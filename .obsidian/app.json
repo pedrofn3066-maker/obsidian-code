@@ -17,5 +17,6 @@
   "rightToLeft": false,
   "foldHeading": true,
   "foldIndent": true,
-  "showIndentGuide": true
+  "showIndentGuide": true,
+  "alwaysUpdateLinks": true
 }

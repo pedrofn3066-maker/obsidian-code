@@ -9548,7 +9548,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 - <mark>Reconhecimento</mark> (Dec, art. 4º, § 1º e § 9º, pp. 3-4): as isenções dos incisos I, III, VI, VII e VIII dependem de reconhecimento por Fiscal de Tributos Estaduais, depois de documentos que comprovem a propriedade; a do inciso VI é reconhecida pela Receita Estadual, conforme suas instruções.
 - <mark>Perda total</mark> (Lei, art. 4º, §§ 1º, 2º e 11, pp. 3-4; Dec, art. 4º, §§ 4º a 7º, pp. 3-4): perda total por furto, roubo, sinistro ou outro motivo que descaracterize o domínio útil ou a posse → **dispensa do pagamento**, concedida pela Fiscalização (Dec). Na ocorrência, desonera-se o imposto **na proporção dos meses** em que o titular não exerceu seus direitos (nos furtos e roubos, enquanto não restaurados). O contribuinte deve comunicar **por escrito** a restauração (Dec, § 7º). Sinistro inclui o **desastre natural** com perda total (Lei, § 11).
-- <mark>Sem direito adquirido</mark> (Dec, art. 5º, p. 5): o reconhecimento da exoneração (imunidade ou isenção) não gera direito adquirido; o imposto é devido **desde a aquisição** se houve prova falsa, ou, se for o caso, **desde que o beneficiado deixou de usar** o veículo para os fins que lhe davam o benefício.
+- <mark>Sem direito adquirido</mark> (Dec, art. 5º, p. 5): o reconhecimento da exoneração (imunidade ou isenção) não gera direito adquirido; o imposto é devido **<mark style="background:rgba(255,0,0,0.25)">desde a aquisição</mark>** se houve prova falsa, ou, se for o caso, **desde que o beneficiado deixou de usar** o veículo para os fins que lhe davam o benefício.
 
 > [!warning] Dispositivos que merecem conferência
 > - O **§ 11 do art. 4º da Lei** (desastre natural) traz a anotação "Lei 16.288/25, de 09/05/25 (DOE 09/09/25), efeitos a partir de 09/05/25". O PDF foi gerado em 03/06/2025, antes de 09/09/25; a data do DOE parece erro de digitação do portal. A Lei 16.288/25 não veio.
@@ -9638,7 +9638,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 11 - Para os fins do disposto no inciso VII, "d", é escolar o transporte de estudantes e professores executado mediante contrato entre as partes com período de duração regular, efetuado por ônibus, microônibus, furgão ou veículos assemelhados, obedecidas as normas estabelecidas pelo Código de Trânsito Brasileiro e autorizado pelo Poder Público Municipal. (Acrescentado Decreto 42.925/04)
 >
-> Art. 5º - O reconhecimento da exoneração tributária não gera direito adquirido, tornando-se devido o imposto respectivo desde a data da aquisição, se apurado que o beneficiado prestou prova falsa, ou quando for o caso, desde a data em que o beneficiado deixou de utilizar o veículo automotor para os fins que lhe asseguraram o benefício. (Redação Decreto 32.711/87)
+> Art. 5º - O reconhecimento da exoneração tributária não gera direito adquirido, tornando-se devido o imposto respectivo <mark style="background:rgba(255,0,0,0.25)">desde a data da aquisição</mark>, se apurado que o beneficiado prestou prova falsa, ou quando for o caso, desde a data em que o beneficiado deixou de utilizar o veículo automotor para os fins que lhe asseguraram o benefício. (Redação Decreto 32.711/87)
 
 > [!tip]- Lupa: isenção da pessoa com deficiência (inciso VI)
 > **A ideia:** a isenção do inciso VI não é para qualquer veículo: ela tem três travas que valem **ao mesmo tempo** (tipo de deficiência, teto de base de cálculo e um veículo só).

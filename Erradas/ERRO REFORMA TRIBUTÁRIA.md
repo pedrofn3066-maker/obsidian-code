@@ -27,6 +27,7 @@ tags:
 - **Padrão comportamental confirmado (C07, 03/10/2026):** 3 dos 9 erros (art. 138, insumos agropecuários; art. 192, § 7º, derivativos; art. 200, II, "a", garantia) foram marcar Errado em item que era cópia literal do dispositivo, de novo. Os outros 6 foram o inverso: marcar Certo em item com **um único termo trocado** (prazo de 2 para 4 anos; ato conjunto a cada 120 dias para ato isolado semestral; pagamento para ato; locador para locatário; mensal para anual, com negativo trocado por positivo; vedada para permitida). Nos dois sentidos, o que decidia o item estava em uma palavra só.
 - **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
 - **Sujeição passiva: contribuinte × não contribuinte × responsável (arts. 21 a 26 e 164 a 165 da LC nº 214/2025) — 2/3 erros do caderno C08 RETRI Ninja ISS/Santos Guruja (07/10/2026):** ponto cego de **conteúdo**, nos dois casos por **estender a condição de contribuinte** a quem a lei trata de outro jeito: o nanoempreendedor (#3846967) é **não contribuinte** por regra e só entra se optar (art. 26, IV e § 1º, II), e o adquirente sem documento fiscal (#4122710) é **responsável solidário** (art. 24, I), não contribuinte (art. 21, II só tem licitação pública e leilão judicial). O #4122710 (FCC SEFAZ-CE Q17) já estava absorvido no cofre como prova anterior com lupa. O terceiro erro do lote foi **local da operação** (#4122708, art. 11): critério da entrega (bem material, inciso I) colado no bem imaterial, que cai no inciso X (domicílio do adquirente). Os arts. 164 e 165 (produtor rural, R$ 3,6 mi) **não estão no cofre**.
+- **Caderno C03 RETRI Ninja Guruja (04/11/2026), 7 erros (6 entradas novas, #3370870 já registrada em 24/09), sem lacuna de conteúdo nova: padrão comportamental nos dois sentidos.** 5 dos 7 foram marcar Certo em item com **um termo trocado**: Selic diária no lugar de mensal + 1% (art. 39, § 9º × § 11), 365 dias e 10 dias no lugar de 360 e 15 (§§ 6º e 7º), "apenas compensação" no lugar de compensação ou ressarcimento (§ 1º), alíquota zero somada à anulação de créditos (arts. 51 e 52) e "alguma" no lugar de "nenhuma" das duas modalidades do art. 48. Os outros 2 (art. 46, § 2º, apuração assistida; art. 53, § 1º, ressarcimento no lugar do inciso III) foram o já conhecido marcar Errado em item literal. Subtópicos: **Ressarcimento (art. 39)**, 3 erros, e **Não cumulatividade (arts. 47 a 56)**, 3 erros; os dois já estavam bem grifados no cofre, então o gargalo é leitura de uma palavra, não falta de nota. **Reincidência:** #3370870 (art. 39, § 1º: o remanescente do saldo a recuperar pode ser compensado **ou ressarcido**, não "apenas compensado") foi errada em 24/09 e de novo em 04/11, com a mesma alternativa marcada (Certo). A entrada de referência está em 24/09 neste caderno; o que falha é o "apenas" no fecho de um item que começa literal.
 
 ---
 
@@ -77,6 +78,175 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 04/11
+
+> [!calendar]- 📅 04/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3370880) — Ressarcimento: Selic mensal + 1% é a regra geral (art. 39, § 9º); Selic diária só quando o Fisco estoura o prazo (§ 11)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > O valor dos saldos credores cujo ressarcimento tenha sido solicitado nos termos desta lei será corrigido, caso o pagamento ocorra a partir do primeiro dia do segundo mês seguinte ao do pedido, diariamente pela taxa Selic a partir do primeiro dia do início do prazo para apreciação do pedido até o dia anterior ao do ressarcimento.
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
+> > <mark style="background:#affad1">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: o item mistura o § 9º (regra geral) com o § 11 (atraso do Fisco)
+> > > Regra geral (§ 9º): pagamento a partir do 1º dia do **2º mês** seguinte ao do pedido → <mark style="background:#fff88f">Selic acumulada mensalmente</mark> + <span class="g-num">1%</span> no mês do pagamento. A **Selic diária**, do início do prazo de apreciação até o dia anterior ao ressarcimento, é a regra do § 11, só quando o **Fisco descumpre os prazos** dos §§ 3º a 5º, e sem o 1%.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O item pegou o **gatilho** do § 9º (pagamento depois do 2º mês) e plantou o **mecanismo** do § 11 (Selic diária). Os dois parágrafos tratam de correção do saldo credor, o que facilita a colagem.
+> >
+> > > [!tip] 💡 Macete
+> > > **§ 9º = Mensal + 1%** (regra geral) · **§ 11 = Diária** (Fisco atrasou, sem o 1%).
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, §§ 9º e 11, LC nº 214/2025
+> > > "§ 9º O valor dos saldos credores cujo ressarcimento tenha sido solicitado nos termos deste artigo será corrigido, caso o pagamento ocorra a partir do primeiro dia do segundo mês seguinte ao do pedido, pela taxa Selic acumulada mensalmente a partir desta data até o mês anterior ao pagamento, acrescido de <span class="g-num">1% (um por cento)</span> no mês de pagamento."
+> > >
+> > > "§ 11. Na hipótese de descumprimento dos prazos previstos nos §§ 3º a 5º deste artigo, o valor do saldo credor será corrigido diariamente pela taxa Selic a partir do primeiro dia do início do prazo para apreciação do pedido até o dia anterior ao do ressarcimento."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — já estava grifado (§ 9º: Selic mensal + 1%; § 11: Selic diária).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1501` · comentário do TEC (texto legal da LC 214/2025)
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3370878) — Fiscalização do pedido de ressarcimento: máximo de 360 dias e pagamento em 15 dias (art. 39, §§ 6º e 7º)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > Caso seja iniciado procedimento de fiscalização relativo ao pedido de ressarcimento do IBS e da CBS antes do encerramento dos prazos de apreciação estabelecidos nesta lei e não seja finalizado em até 365 dias, o crédito será ressarcido ao contribuinte nos 10 dias subsequentes.
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
+> > <mark style="background:#affad1">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: dois números trocados: o limite é <span class="g-num">360 dias</span> e o pagamento sai em <span class="g-num">15 dias</span>, não 365 e 10
+> > > A estrutura do item está certa (fiscalização iniciada antes do fim do prazo → prazos suspensos; se a fiscalização estourar o limite, o crédito é ressarcido). O que a banca mexeu foram **os dois números**: <span class="g-num">360</span> → 365 e <span class="g-num">15</span> → 10.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item com **dois números adulterados juntos**, perto de outros dois prazos parecidos do mesmo artigo (15 dias do § 4º, quando o Fisco silencia, e do § 5º, II, após a conclusão da fiscalização). Quem lembra só "é 15" ou só "é um ano" cai.
+> >
+> > > [!tip] 💡 Macete
+> > > **360 dias** de fiscalização (quase um ano, mas não 365) e **15 dias** para pagar, em todos os atrasos do Fisco (§§ 4º, 5º, II e 7º).
+> >
+> > > [!quote]- 📜 Texto literal — art. 39, §§ 5º a 7º, LC nº 214/2025
+> > > "§ 5º Caso seja iniciado procedimento de fiscalização relativo ao pedido de ressarcimento antes do encerramento dos prazos estabelecidos no § 3º deste artigo serão: I - suspensos os prazos; e II - ressarcidos os créditos homologados em até <span class="g-prazo">15 (quinze) dias</span> contados da conclusão da fiscalização."
+> > >
+> > > "§ 6º O procedimento de fiscalização de que trata o § 5º deste artigo não poderá estender-se por mais de <span class="g-prazo">360 (trezentos e sessenta) dias</span>."
+> > >
+> > > "§ 7º Caso o procedimento de fiscalização não seja encerrado no prazo de que trata o § 6º deste artigo, o crédito será ressarcido ao contribuinte nos <span class="g-prazo">15 (quinze) dias</span> subsequentes."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — já estava grifado (360 dias; 15 dias).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1500` · comentário do TEC (texto legal da LC 214/2025)
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3345585) — Apuração assistida: se apresentada, o contribuinte só pode ajustá-la (art. 46, § 2º)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > O Comitê Gestor do IBS e a RFB poderão, respectivamente, apresentar ao sujeito passivo apuração assistida do saldo do IBS e da CBS do período de apuração. Caso ela seja apresentada, a apuração pelo contribuinte somente poderá ser realizada mediante ajustes na apuração assistida.
+> >
+> > <mark style="background:#affad1">(A) Certo</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: item **literal** do art. 46, caput e § 2º
+> > > **Poderão** (faculdade do Fisco, caput) + se apresentada, o contribuinte apura **somente mediante ajustes** nela (§ 2º). Marquei Errado por desconfiar do "somente".
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sem troca de termo: o item é cópia dos dois dispositivos. O "somente" é da própria lei, não uma restrição plantada pela banca.
+> >
+> > > [!quote]- 📜 Texto literal — art. 46, caput e § 2º, LC nº 214/2025
+> > > "Art. 46. O Comitê Gestor do IBS e a RFB <span class="g-cond">poderão</span>, respectivamente, apresentar ao sujeito passivo apuração assistida do saldo do IBS e da CBS do período de apuração."
+> > >
+> > > "§ 2º Caso haja a apresentação da apuração assistida de que trata o caput deste artigo, a apuração pelo contribuinte de que trata o art. 45 desta Lei Complementar <span class="g-cond">somente</span> poderá ser realizada mediante ajustes na apuração assistida."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Apuração e confissão de dívida (arts. 42 a 46)]] — já estava grifado (art. 46, §§ 2º a 4º).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1524` · comentário do TEC (texto legal da LC 214/2025)
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3345594) — Ordem de utilização dos créditos: a compensação com períodos subsequentes (inciso III) pode ser trocada por ressarcimento (art. 53, § 1º)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > Os créditos do IBS e da CBS apropriados em cada período de apuração poderão ser utilizados observada a ordem legal determinada nesta nesta Lei Complementar. A última forma é mediante compensação, respectivamente, com os débitos do IBS e da CBS decorrentes de fatos geradores de períodos de apuração subsequentes, observada a ordem cronológica do documento fiscal. Vale ressaltar que, alternativamente a ela, o contribuinte poderá solicitar ressarcimento conforme o regramento previsto nesta Lei Complementar.
+> >
+> > <mark style="background:#affad1">(A) Certo</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A: o item reproduz o art. 53, III e § 1º
+> > > Ordem: **I** saldo a recolher vencido de períodos anteriores → **II** débitos do mesmo período → **III** débitos de períodos subsequentes (a "última forma"). Alternativamente ao III, o contribuinte pode pedir <mark style="background:#fff88f">ressarcimento</mark> (§ 1º), ou seja, o ressarcimento não fura a ordem, ele **substitui o inciso III**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item longo e literal, com um "vale ressaltar" que parece apêndice inventado, mas é o § 1º. De novo, o padrão de marcar Errado em item específico demais (ver Pontos Cegos).
+> >
+> > > [!tip] 💡 Macete
+> > > Compensação em **3 degraus** (anteriores → mesmo período → períodos seguintes); o **ressarcimento** só entra **no lugar do 3º**.
+> >
+> > > [!quote]- 📜 Texto literal — art. 53, caput e § 1º, LC nº 214/2025
+> > > "Art. 53. Os créditos do IBS e da CBS apropriados em cada período de apuração poderão ser utilizados, na seguinte ordem, mediante: I - compensação com o saldo a recolher do IBS e da CBS vencido, não extinto e não inscrito em dívida ativa relativo a períodos de apuração anteriores, inclusive os acréscimos legais; e II - compensação com os débitos do IBS e da CBS decorrentes de fatos geradores do <span class="g-cond">mesmo período</span> de apuração, observada a ordem cronológica [...]; e III - compensação, respectivamente, com os débitos do IBS e da CBS decorrentes de fatos geradores de períodos de apuração <span class="g-cond">subsequentes</span>, observada a ordem cronológica [...]."
+> > >
+> > > "§ 1º <span class="g-cond">Alternativamente ao disposto no inciso III</span>, o contribuinte poderá solicitar ressarcimento, nos termos da Seção X deste Capítulo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: utilização, prazo e transferência (arts. 53 a 56)]] — já estava grifado (art. 53 e § 1º).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1576` · comentário do TEC (texto legal da LC 214/2025)
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3345550) — Imunidade e isenção ANULAM os créditos anteriores; alíquota zero MANTÉM (arts. 51 e 52)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > Operações imunes, isentas e as sujeitas a alíquota zero acarretarão a anulação dos créditos relativos às operações anteriores.
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
+> > <mark style="background:#affad1">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: a <span class="g-cond">alíquota zero</span> não anula: os créditos são <span class="g-cond">mantidos</span> (art. 52)
+> > > Art. 51: **imunidade e isenção** acarretam a anulação (proporcional, § 1º; não vale para exportações nem art. 9º, IV e VI). Art. 52: na **alíquota zero**, ficam <mark style="background:#fff88f">mantidos os créditos</mark> das operações anteriores.
+> > >
+> > > **Cuidado com o outro lado:** o art. 49 veda crédito ao **adquirente** nas operações com alíquota zero (e imunes, isentas, diferidas, suspensas), salvo créditos presumidos. Uma coisa é o crédito que o **fornecedor** mantém pelas suas compras; outra, o crédito do **comprador** na operação com alíquota zero.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca juntou a alíquota zero na lista do art. 51 (imune e isenta), quando o art. 52 dá o tratamento contrário em artigo separado.
+> >
+> > > [!tip] 💡 Macete
+> > > Imune e isenta **cortam** o crédito de trás; alíquota zero **zera** o imposto, mas **mantém** o crédito.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 51 e 52, LC nº 214/2025
+> > > "Art. 51. A imunidade e a isenção acarretarão a <span class="g-cond">anulação</span> dos créditos relativos às operações anteriores. § 1º A anulação dos créditos de que trata o caput deste artigo será proporcional ao valor das operações imunes e isentas sobre o valor de todas as operações do fornecedor. § 2º O disposto no caput e no § 1º deste artigo não se aplica às: I - exportações; e II - operações de que tratam os incisos IV e VI do caput do art. 9º desta Lei Complementar."
+> > >
+> > > "Art. 52. No caso de operações sujeitas a <span class="g-cond">alíquota zero</span>, serão <span class="g-cond">mantidos</span> os créditos relativos às operações anteriores."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — já estava grifado (art. 51 e art. 52 "mantêm-se").
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1570` · comentário do TEC (texto legal da LC 214/2025)
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3345539) — Dispensa da extinção do débito para apropriar crédito: só se NENHUMA das duas modalidades (split payment e recolhimento pelo adquirente) foi implementada (art. 48)
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
+> >
+> > O contribuinte sujeito ao regime regular do IBS e da CBS ficará dispensado do requisito de extinção dos débitos para fins de apropriação dos créditos desses tributos se não houver sido implementada alguma das modalidades de extinção previstas nesta lei Complementar.
+> >
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(A) Certo</mark>
+> > <mark style="background:#affad1">(B) Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B: <span class="g-cond">nenhuma</span> das duas modalidades específicas, não "alguma" das cinco do art. 27
+> > > A dispensa (art. 48) é <span class="g-cond">exclusiva</span> do caso em que **não foi implementado nem o split payment (arts. 31 e 32) nem o recolhimento pelo adquirente (art. 36)**. O item generalizou para "alguma das modalidades de extinção" (as cinco do art. 27, que incluem compensação, pagamento pelo contribuinte e pagamento pelo responsável).
+> > >
+> > > Condição para aproveitar a dispensa: destaque correto dos valores no documento fiscal eletrônico (parágrafo único).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A troca foi **"nenhuma das duas" → "alguma das modalidades"**. Como o art. 27 lista cinco formas de extinção, o item parece natural, mas a dispensa só olha para duas.
+> >
+> > > [!quote]- 📜 Texto literal — art. 48, LC nº 214/2025
+> > > "Art. 48. Ficará dispensado o requisito de extinção dos débitos para fins de apropriação dos créditos de que trata o caput do art. 47 desta Lei Complementar, <span class="g-cond">exclusivamente</span>, se não houver sido implementada <span class="g-cond">nenhuma</span> das seguintes modalidades de extinção: I - recolhimento na liquidação financeira da operação (split payment), nos termos dos arts. 31 e 32 desta Lei Complementar; ou II - recolhimento pelo adquirente, nos termos do art. 36 desta Lei Complementar. Parágrafo único. Na hipótese de que trata o caput deste artigo, a apropriação dos créditos ficará condicionada ao destaque dos valores corretos do IBS e da CBS no documento fiscal eletrônico relativo à aquisição."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — já estava no cofre (art. 48 em **IMPORTANTE**, com "exclusivamente" em negrito; sem grifo `g-cond`, deixei como está).
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1565` · comentário do TEC (texto legal da LC 214/2025)
 
 ### 30/10
 

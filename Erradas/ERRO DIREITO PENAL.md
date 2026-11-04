@@ -76,6 +76,246 @@ Art. 107 - Extingue-se a punibilidade:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 04/11
+
+> [!calendar]- 📅 04/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 04/11 18:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — a faixa "até 12" inclui o 12: pena de 12 anos exatos prescreve em 16
+> > Antes da sentença, a prescrição de um crime com pena máxima de **12 anos** (exatos) ocorre em:
+> >
+> > (A) 12 anos.
+> > (B) <mark style="background:#affad1">16 anos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">20 anos.</mark>
+> > (D) 8 anos.
+> > (E) 10 anos e 8 meses.
+> >
+> > **Marquei:** 🟥 C (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A faixa <span class="g-cond">superior a 8 e até 12</span> <mark style="background:#fff88f">==inclui o 12==. </mark>Pena máxima de 12 exatos fica nela e prescreve em <span class="g-num">16 anos</span>. Os 20 anos são só para pena <span class="g-cond">superior a 12</span>. Você tratou o 12 como se já fosse o degrau de cima. Vale para todo degrau: "até X" inclui X.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Pena | Faixa | Prazo |
+> > > | --- | --- | --- |
+> > > | 12 anos | superior a 8 e <span class="g-cond">até 12</span> | <span class="g-num">16 anos</span> |
+> > > | 12 anos e 1 dia | superior a 12 | 20 anos |
+> > > | 8 anos | superior a 4 e até 8 | 12 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pena na fronteira da faixa (4, 8, 12 exatos). "Até" inclui o número; "superior a" o exclui.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 109, II: "em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1298`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1298`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+>
+> > [!question]- 04/11 18:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — o +1/3 do reincidente incide sobre o prazo da tabela, não sobre a pena
+> > Um condenado **reincidente** recebeu pena de **4 anos**, com trânsito em julgado. O prazo da prescrição é de:
+> >
+> > (A) 8 anos.
+> > (B) 12 anos.
+> > (C) <mark style="background:#affad1">10 anos e 8 meses.</mark>
+> > (D) 16 anos.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">5 anos e 4 meses.</mark>
+> >
+> > **Marquei:** 🟥 E (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Ordem fixa: <span class="g-cond">pena → faixa → prazo → só então o +1/3</span>. Pena de 4 anos cai em "superior a 2 e até 4" e dá <span class="g-num">8 anos</span>; <mark style="background:#fff88f">==o acréscimo de um terço é do prazo==, não da pena</mark>: 8 + 2 anos e 8 meses = <span class="g-num">10 anos e 8 meses</span>. Você somou o terço à pena (4 + 1 ano e 4 meses = 5 anos e 4 meses).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Conta |
+> > > | --- | --- |
+> > > | 1. pena aplicada | 4 anos |
+> > > | 2. faixa → prazo | superior a 2 e até 4 → 8 anos |
+> > > | 3. +1/3 do prazo (reincidente) | 8 + 2a8m = <span class="g-num">10 anos e 8 meses</span> |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Distrator com o terço sobre a pena (5 anos e 4 meses) ou sem o terço (8 anos). O acréscimo é sempre depois da tabela.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 110: "A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] · o art. 110, *caput*, não está na nota (sem grifo)
+> > > **Fonte:** `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+>
+> > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — a pena máxima só escolhe o degrau: máximo de 8 anos prescreve em 12
+> > Ana responde a processo por crime com pena de 2 a 8 anos de reclusão e ainda não foi julgada. O prazo da prescrição, neste momento, é de:
+> >
+> > (A) 4 anos, calculado pela pena mínima de 2 anos.
+> > (B) 16 anos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">8 anos.</mark>
+> > (D) <mark style="background:#affad1">12 anos, calculado pela pena máxima de 8 anos.</mark>
+> > (E) 10 anos e 8 meses.
+> >
+> > **Marquei:** 🟥 C (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Antes do trânsito vale o máximo cominado, mas <mark style="background:#fff88f">==a pena não é o prazo: ela só indica o degrau da tabela==</mark>. Máximo de 8 anos cai em <span class="g-cond">superior a 4 e até 8 anos</span>, que prescreve em <span class="g-num">12 anos</span>. Você usou o 8 da pena como prazo, o mesmo erro do item de 3 anos do lote 1.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Pena (máxima ou aplicada) | Prazo |
+> > > | --- | --- |
+> > > | superior a 12 | 20 anos |
+> > > | superior a 8 e até 12 | 16 anos |
+> > > | <span class="g-cond">superior a 4 e até 8</span> | <span class="g-num">12 anos</span> |
+> > > | superior a 2 e até 4 | 8 anos |
+> > > | de 1 até 2 | 4 anos |
+> > > | inferior a 1 | 3 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o número da pena como resposta. A pena entra, e o prazo sai **sempre maior** que ela (exceto na faixa inferior a 1 ano).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 109, III: "em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1299` e `:1340`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1299`, `:1340`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+>
+> > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — depois do trânsito: pena aplicada nos mesmos prazos do art. 109, sem redução
+> > Para o condenado **não** reincidente, a prescrição depois do trânsito em julgado da sentença condenatória:
+> >
+> > (A) <mark style="background:#affad1">regula-se pela pena aplicada, nos mesmos prazos previstos para a prescrição antes do trânsito.</mark>
+> > (B) continua regulada pelo máximo da pena cominada ao crime.
+> > (C) tem prazos próprios, sempre menores que os da tabela geral.
+> > (D) regula-se pela pena aplicada, com os prazos sempre aumentados de um terço.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">corre pela metade dos prazos da tabela geral.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Depois do trânsito muda só a pena que entra (<mark style="background:#fff88f">==a aplicada==, no lugar da máxima); <mark style="background:#fff88f">==a tabela é a mesma do art. 109==</mark>. A "metade" é a regra da <span class="g-cond">idade</span> (art. 115), e o +1/3 é só do <span class="g-cond">reincidente</span>: as duas foram puxadas da regra vizinha.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar os modificadores (reincidência +1/3, idade metade) com a regra geral. Sem reincidente nem idade no enunciado, não há modificador.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 110: "A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior, os quais se aumentam de um terço, se o condenado é reincidente."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] · o art. 110, *caput*, não está na nota
+> > > **Fonte:** `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+>
+> > [!question]- 04/11 17:48 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — só a defesa recorre: pena aplicada, termo inicial nunca anterior à denúncia
+> > A sentença condena o réu a 2 anos de reclusão. O Ministério Público não recorre, e só a defesa apela. A partir daí, a prescrição regula-se:
+> >
+> > (A) pela pena máxima cominada, enquanto houver recurso pendente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pela pena aplicada, contada desde a data do fato.</mark>
+> > (C) <mark style="background:#affad1">pela pena aplicada, sem poder ter por termo inicial data anterior à da denúncia ou queixa.</mark>
+> > (D) pela pena aplicada, aumentada de um terço.
+> > (E) por nenhum prazo, porque não corre enquanto pende o recurso da defesa.
+> >
+> > **Marquei:** 🟥 B (chute `?`) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Com trânsito para a acusação, a pena aplicada vira teto (não pode piorar) e passa a regular o prazo. Mas <mark style="background:#fff88f">==a contagem não volta à data do fato==</mark>: desde a Lei 12.234/2010 o termo inicial <span class="g-cond">nunca é anterior à denúncia ou queixa</span>. A alternativa B é a prescrição retroativa que a lei vedou.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Desde a data do fato" é a redação antiga (retroativa ampla). Para fatos posteriores a 2010, o marco mais antigo é a denúncia ou queixa.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 110, § 1º: "A prescrição, depois da sentença condenatória com trânsito em julgado para a acusação ou depois de improvido seu recurso, regula-se pela pena aplicada, não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1305`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1305`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+>
+> > [!question]- 04/11 13:39 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — antes do trânsito: pena máxima cominada, não a aplicada
+> > Antes de transitar em julgado a sentença final, a prescrição regula-se, em regra, pelo(a):
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pena aplicada na sentença.</mark>
+> > (B) <mark style="background:#affad1">máximo da pena privativa de liberdade cominada ao crime.</mark>
+> > (C) mínimo da pena cominada ao crime.
+> > (D) pena aplicada, aumentada de um terço.
+> > (E) média entre o mínimo e o máximo da pena cominada.
+> >
+> > **Marquei:** 🟥 A (com certeza `!`, ilusão de saber) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Antes do trânsito ainda não há pena definitiva, então o prazo se mede pelo <mark style="background:#fff88f">==máximo da pena cominada==</mark> na lei. A pena aplicada só regula depois do trânsito (art. 110). Você levou a regra nova da pena aplicada para a fase errada: contaminação da regra vizinha.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Fase | Pena que entra na tabela do art. 109 |
+> > > | --- | --- |
+> > > | <span class="g-cond">antes do trânsito em julgado</span> | máximo da pena cominada (art. 109) |
+> > > | trânsito só para a acusação | pena aplicada, termo inicial nunca antes da denúncia (art. 110, § 1º) |
+> > > | depois do trânsito | pena aplicada, +1/3 se reincidente (art. 110, caput) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a fase: "pena aplicada" antes do trânsito. Pergunta de decisão: **já existe condenação definitiva?** Não → pena máxima.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 109: "A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1º do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1293` e `:1337`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1293`, `:1337`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1011`
+>
+> > [!question]- 04/11 13:39 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — depois do trânsito, a pena aplicada entra nos degraus do art. 109
+> > Um condenado **não** reincidente recebeu 3 anos de reclusão, com trânsito em julgado, por crime de pena máxima de 6 anos. O prazo da prescrição da pretensão executória é de:
+> >
+> > (A) <mark style="background:#affad1">8 anos.</mark>
+> > (B) 12 anos.
+> > (C) 10 anos e 8 meses.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">4 anos.</mark>
+> > (E) 6 anos.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Depois do trânsito, a <mark style="background:#fff88f">==pena aplicada entra na mesma tabela do art. 109==</mark>. Pena de 3 anos fica no degrau <span class="g-cond">superior a 2 e até 4 anos</span>: <span class="g-num">8 anos</span>. A pena máxima de 6 anos (que daria 12) já não conta; sem reincidência, não há +1/3 (que daria 10 anos e 8 meses). 4 anos é o degrau de pena até 2 anos.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Pena que entra | Degrau | Prazo |
+> > > | --- | --- | --- |
+> > > | até 2 anos (≥ 1) | inciso V | 4 anos |
+> > > | <span class="g-cond">superior a 2 e até 4</span> | inciso IV | <span class="g-num">8 anos</span> |
+> > > | superior a 4 e até 8 | inciso III | 12 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Descer ou subir um degrau na tabela, ou misturar a pena máxima com a aplicada. Ordem: (1) qual fase? (2) qual pena? (3) qual degrau? (4) reincidente: +1/3.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 110: "A prescrição depois de transitar em julgado a sentença condenatória regula-se pela pena aplicada e verifica-se nos prazos fixados no artigo anterior [...]". Art. 109, IV: "em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1300` e `:1341`) · grifado em vermelho; o art. 110, *caput*, não está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1300`, `:1341`; `inbox/CP - Decreto-Lei 2.848-1940 (Planalto, compilado).txt:1031`
+>
+> > [!question]- 04/11 13:16 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — reincidente: executória pela pena aplicada, prazo aumentado de um terço
+> > Um réu reincidente foi condenado, com trânsito em julgado, a 2 anos de reclusão por crime de pena máxima de 4 anos. O prazo da prescrição da pretensão executória é de:
+> >
+> > (A) 4 anos, calculado pela pena aplicada, sem aumento.
+> > (B) <mark style="background:#affad1">5 anos e 4 meses: pena aplicada, com o prazo aumentado de um terço.</mark>
+> > (C) 8 anos, calculado pela pena máxima cominada.
+> > (D) 10 anos e 8 meses: pena máxima, com o prazo aumentado de um terço.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">4 anos, porque a reincidência agrava a pena, mas não altera o prazo prescricional.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Depois do trânsito, a prescrição usa a <mark style="background:#fff88f">==pena aplicada==</mark> (2 anos → 4 anos, art. 109, V) e o <span class="g-num">prazo aumenta de um terço</span> se o condenado é <span class="g-cond">reincidente</span>: 4 anos + 1/3 = 5 anos e 4 meses. A reincidência mexe no **prazo**, não só na pena. Terceiro erro no conceito (C02 do TEC e lote 8 da `/aula`, ambos em 03/11).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | | Antes do trânsito (punitiva) | Depois do trânsito (executória) |
+> > > | --- | --- | --- |
+> > > | Base | pena **máxima** cominada (art. 109) | pena **aplicada** (art. 110) |
+> > > | Reincidência | não entra | prazo +1/3 |
+> > > | Neste caso | 8 anos (máx. 4 → art. 109, IV) | 5 anos e 4 meses |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Reincidência só agrava a pena" (E) e usar a pena máxima depois do trânsito (C). Antes de marcar: **antes ou depois do trânsito?** e **o condenado é reincidente?**
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 109: "[...] V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois". O art. 110, *caput* (pena aplicada, prazos "aumentam de um terço, se o condenado é reincidente"), não está em `P1 - Penal`: veio do comentário do TEC em [[ERRO DIREITO PENAL#03/11]].
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1337-1343`) · o art. 110, *caput*, não está na nota (não grifei)
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1342` (art. 109, V) e `Erradas/ERRO DIREITO PENAL.md:225` (art. 110, *caput*, pelo comentário do TEC)
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (11 dúvidas · clique para expandir)

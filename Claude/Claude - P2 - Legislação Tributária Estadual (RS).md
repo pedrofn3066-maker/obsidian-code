@@ -8,6 +8,40 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 04/11
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · IPVA: reconhecimento da exoneração não gera direito adquirido (Decreto 32.144/85, art. 5º)
+> **Pergunta:** erro da `/slot` S2 (lote P2): marquei que, com prova falsa, o imposto é devido só a partir do reconhecimento. É o contrário: retroage.
+>
+> **Explicação do Tutor:**
+> O reconhecimento de imunidade ou isenção do IPVA ==não gera direito adquirido==. Descoberta ==prova falsa==, o imposto é devido ==desde a data da aquisição==, e não só dali para frente. Se o beneficiado apenas ==deixou de usar== o veículo para o fim do benefício, a cobrança volta ao dia em que deixou de usar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação apurada | Imposto devido desde |
+> > | --- | --- |
+> > | prova falsa | a data da aquisição |
+> > | deixou de usar o veículo para o fim do benefício | a data em que deixou de usar |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9551` e `:9641`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · P2 - Legislação Tributária Estadual (RS) · Transporte: fato gerador no início da prestação, não na entrega
+> **Pergunta:** erro da `/revisao` (S1): marquei a data da entrega como fato gerador do frete.
+>
+> **Explicação do Tutor:**
+> No transporte interestadual e intermunicipal, o ICMS nasce no ==início da prestação==. Entrega, fatura e pagamento ficam de fora. Só o transporte ==iniciado no exterior== tem o fato gerador no ==ato final==. Segundo erro seguido no conceito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Fato gerador |
+> > | --- | --- |
+> > | transporte interestadual ou intermunicipal | início da prestação (LC 87/96, art. 12, V) |
+> > | transporte iniciado no exterior | ato final do transporte (art. 12, VI) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`) · já estava grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
 ### 31/10
 
 > [!question]- 31/10/2026 · Legislação Tributária Estadual (RS) · Multa de 10% com mínimo de 30 UPF-RS: emitir × registrar (Lei 6.537/73, art. 11, II, "d" e III, "b")

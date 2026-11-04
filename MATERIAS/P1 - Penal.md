@@ -1295,14 +1295,14 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 | Pena máxima cominada em abstrato | Prazo prescricional (art. 109 do CP) |
 | :--- | :--- |
 | Superior a 12 anos | **20 anos** (inciso I) |
-| Superior a 8 anos e até 12 anos | **16 anos** (inciso II) |
-| Superior a 4 anos e até 8 anos | **12 anos** (inciso III) |
+| <mark style="background:rgba(255,0,0,0.25)">Superior a 8 anos e até 12 anos</mark> | **16 anos** (inciso II) |
+| <mark style="background:rgba(255,0,0,0.25)">Superior a 4 anos e até 8 anos</mark> | **12 anos** (inciso III) |
 | <mark style="background:rgba(255,0,0,0.25)">Superior a 2 anos e até 4 anos</mark> | **8 anos** (inciso IV) |
 | Igual a 1 ano ou, sendo superior, não excede a 2 anos | **4 anos** (inciso V) |
 | Inferior a 1 ano | **3 anos** (inciso VI, redação dada pela Lei 12.234/2010) |
 
 - **Prescrição das penas restritivas de direito (art. 109, parágrafo único):** Aplicam-se às penas restritivas exatamente os mesmos prazos previstos para as privativas de liberdade.
-- **Vedação de retroatividade da PPP para marco anterior à denúncia (art. 110, § 1º, do CP):** Com o advento da Lei 12.234/2010, é vedada a prescrição retroativa computada entre a data do fato e o recebimento da denúncia ou queixa, ressalvados fatos praticados antes da referida lei.
+- **Vedação de retroatividade da PPP para marco anterior à denúncia (art. 110, § 1º, do CP):** Com o advento da Lei 12.234/2010, <mark style="background:rgba(255,0,0,0.25)">é vedada a prescrição retroativa computada entre a data do fato e o recebimento da denúncia ou queixa</mark>, ressalvados fatos praticados antes da referida lei.
 - **Redução etária do art. 115 do CP:**
   - São **reduzidos de metade** os prazos prescricionais quando o criminoso era, ao tempo do crime, **menor de vinte e um anos**, ou, na data da sentença, **maior de setenta anos**.
   - ⚠️ *Ressalva da Lei 15.160/2025:* A redução prescricional pela metade **não se aplica aos crimes que envolvam violência sexual contra a mulher** (art. 115, parágrafo único, incluído pela Lei 15.160/2025; norma penal material mais gravosa, irretroativa para fatos pretéritos — IBAM 2026 Guarulhos Q78).
@@ -1337,7 +1337,7 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1o do art. 110 deste Código, regula-se pelo <mark style="background:rgba(255,0,0,0.25)">máximo da pena privativa de liberdade cominada ao crime</mark>, verificando-se:
 > I - em vinte anos, se o máximo da pena é superior a doze;
 > II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze;
-> III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;
+> III - em doze anos, se o máximo da pena é <mark style="background:rgba(255,0,0,0.25)">superior a quatro anos e não excede a oito</mark>;
 > IV - em oito anos, se o máximo da pena é <mark style="background:rgba(255,0,0,0.25)">superior a dois anos e não excede a quatro</mark>;
 > V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
 > VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.
