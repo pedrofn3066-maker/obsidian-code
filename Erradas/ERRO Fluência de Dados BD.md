@@ -16,6 +16,8 @@ tags:
 - **Padrão comportamental, CEBRASPE (22/10/2026):** os 2 itens C/E do TCE-AC (#3076413 e #3076438) eram **Certo** e marquei **Errado** nos dois. Em ambos o item era literal ao livro; o que pesou foi a desconfiança de frase que parece forçada ("autonomia × centralizado", "menos adequados"). Em item C/E de TI, procurar o que está errado antes de marcar Errado: se nada contradiz o conceito, é Certo.
 - **Bloco B de BD, primeiro caderno (C02 TINFO [BD] Ninja, 03/11/2026): 7 erros, 5 deles em "Conceitos e Fundamentos de Modelo Relacional".** Conteúdo para voltar: (1) **FNBC × 3FN** (#2217485 e #2046914): na FNBC o teste é o **determinante ser superchave**; a 3FN tem uma segunda saída ("A é membro de chave candidata"); `→→` é 4FN. O heading **Normalização** está vazio e a 3FN/4FN não estão no cofre. (2) **UNIQUE × PRIMARY KEY** (#3685193): única aceita NULL, primária não. (3) **Relacional × NoSQL × vetorial** (#3600984 e #3076416): cada distrator descreve outro tipo de banco; "exclusiva" mata o item NoSQL. (4) **Entidade associativa** (#3041222) e **vetorial** não estão no cofre.
 - **Padrão comportamental, CEBRASPE (03/11/2026):** nos 2 itens C/E do lote (#3041222 e #3076416) marquei **Certo** e os dois eram **Errado**; em um deles o gatilho é a palavra absoluta "exclusiva". É o contrário do padrão de 22/10 (Errado em item Certo): a calibração do C/E ainda oscila. Em C/E de TI, procurar a palavra absoluta ("exclusivamente", "sempre", "somente") antes de marcar Certo.
+- **Bloco C de BD, primeiro caderno (C03 TINFO [BD] Ninja, 03/11/2026): 7 erros, 4 em Cloud Computing** (#3173385, #2876871, #3052940, #2589540): a fronteira **IaaS × PaaS**. Pergunta de decisão: **quem instala e administra o sistema operacional?** Cliente = IaaS (administra VM, SO, middleware, aplicação); provedor = PaaS (cliente só com **aplicações e dados**). Pontos isolados: **B-tree** é o índice padrão do relacional, não o bitmap (#2792736); **drill down detalha, drill up resume** (#2579736); **decomposição = slice/dice**, vista bidimensional do cubo (#3663365). A nota tem as definições de cloud, mas a divisão de responsabilidades só aparece em imagens; "decomposição" não aparece.
+- **Padrão comportamental, CEBRASPE (03/11/2026, C03):** nos 2 itens com palavra restritiva ("**necessariamente**" no #3173385, "**apenas**" no #2589540) marquei **Certo** e os dois eram **Errado**; nos itens que descreviam fato literal (#3663365 e #2876871) marquei **Errado** e eram **Certo**. Antes de julgar, ache o termo que muda a frase (palavra restritiva) e cheque se o conceito dela sustenta: na dúvida de frase longa e bem escrita, tende a ser Certo.
 
 ---
 
@@ -68,7 +70,7 @@ N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herd
 
 ### 03/11
 
-> [!calendar]- 📅 03/11/2026 (7 dúvidas · clique para expandir)
+> [!calendar]- 📅 03/11/2026 (14 dúvidas · clique para expandir)
 > > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (AFTM, Pref. Mossoró, 2024, #3041222) — MER: entidade associativa
 > > Julgue o item subsequente, relativo a modelagem de dados e a análise de pontos de função.
 > >
@@ -273,6 +275,168 @@ N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herd
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#- Normalização]] (`MATERIAS/P2 - Fluência de Dados BD.md:598`) — heading **vazio**; **3FN e 4FN não estão no cofre**, e a FNBC só aparece em `:378-384`, dentro de Conceitos e Fundamentos.
 > > > **Fonte:** enunciado + comentário do TEC (Date; Machado). A distinção por cláusula sai do próprio enunciado; o comentário explica a 3FN por dependência transitiva.
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Auditor de Contas Públicas, CGE-PB, 2024, #2792736) — Índice padrão dos SGBDs relacionais: B-tree
+> > O desempenho e a otimização de consultas em bancos de dados, além dos cuidados básicos necessários, depende da indexação, uma vez que normalmente há uma enorme área de armazenagem. O índice mais utilizado, e usualmente adotado por default em gerenciadores de bancos de dados relacionais, é conhecido genericamente como:
+> >
+> > (A) <mark style="background:#affad1">B-tree;</mark>
+> > (B) Cluster;
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Bitmap;</mark>
+> > (D) Tabela Hash;
+> > (E) Árvore binária.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O índice <mark style="background:#fff88f">padrão</mark> da maioria dos SGBDs relacionais é a **B-tree**: árvore <span class="g-cond">balanceada</span> que busca em tempo logarítmico, ordena as chaves e serve tanto para igualdade quanto para intervalo (maior/menor que). **(C)** o bitmap é bom para colunas de <span class="g-cond">baixa cardinalidade</span> e para DW, mas não está em todo SGBD e vai mal em tabela com muita atualização. **(D)** o hash só atende igualdade exata. **(E)** a árvore binária simples não se rebalanceia, a B-tree sim. **(B)** o índice de cluster define a ordem física dos dados.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Índice | Melhor para | Limite |
+> > > | --- | --- | --- |
+> > > | **B-tree** (padrão) | consultas gerais, intervalo, `LIKE 'prefixo%'` | — |
+> > > | Hash | igualdade exata | não atende intervalo |
+> > > | Bitmap | baixa cardinalidade, BI/DW | atualizações frequentes; nem todo SGBD tem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Bitmap aparece como "muito usado em BI" e atrai quem lembra do DW. A pergunta é pelo **default** do relacional, e esse é a B-tree.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]] (`MATERIAS/P2 - Fluência de Dados BD.md:764`) — o resumo já separa B-tree, hash e bitmap; a nota não diz que a B-tree é o **padrão** (só aparece como "em geral B-Tree ou hash" em `:285`). Não grifei agora.
+> > > **Fonte:** comentário do TEC (cita Navathe, p. 424); cofre `MATERIAS/P2 - Fluência de Dados BD.md:764` e `:285`.
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · VUNESP (Analista de Políticas Públicas, Pref. SP, 2023, #2579736) — Drill down detalha; drill up resume (e floco de neve economiza disco)
+> > Sobre conceitos, modelagem e técnicas relacionados ao uso de Business Intelligence (BI) nas organizações, assinale a alternativa **correta**.
+> >
+> > (A) <mark style="background:#affad1">O uso do modelo Floco de Neve, em relação ao modelo Estrela para o mesmo conjunto de dados traz como benefício a redução do espaço em disco utilizado pelo Data Warehouse.</mark>
+> > (B) A consulta de dados no modelo Estrela é mais complexa do que no Floco de Neve em razão de todas as tabelas dimensão possuírem chave estrangeira para a tabela fato.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Nas dimensões do cubo OLAP, emprega-se o uso de operadores dimensionais Drill Up para aumento e Drill Down para diminuição do detalhamento dos dados.</mark>
+> > (D) OLTP é o nome do processo de extração dos dados de fontes externas para o Data Warehouse, transformando suas tabelas e informações em dimensões e fatos.
+> > (E) O modelo Estrela usa dados normalizados e possui maior facilidade em análise de dimensões.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O <mark style="background:#fff88f">floco de neve</mark> normaliza as dimensões e, por isso, <span class="g-cond">economiza espaço</span> (menos redundância), ao custo de mais tabelas e consulta mais complexa. **(C)** inverte as operações: **drill down** <span class="g-cond">aumenta</span> o detalhe (ano → mês) e **drill up** o <span class="g-cond">diminui</span> (mês → ano). **(B)** inverte a complexidade: o floco de neve é que tem mais joins. **(D)** descreve o ETL/ELT, não o OLTP. **(E)** a estrela é **desnormalizada**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Estrela | Floco de neve |
+> > > | --- | --- | --- |
+> > > | Dimensões | desnormalizadas | normalizadas |
+> > > | Joins | menos | mais |
+> > > | Espaço em disco | maior (redundância) | **menor** |
+> > > | Consulta | mais simples | mais complexa |
+> >
+> > > [!tip] 💡 Macete
+> > > **Down = desce ao detalhe** (ano → mês → dia). **Up = sobe e resume.**
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]] (`MATERIAS/P2 - Fluência de Dados BD.md:721-722`, drill down e drill up) e [[P2 - Fluência de Dados BD#- Modelagem Dimensional]] (`:640-649`, estrela × floco de neve) — já estavam na nota, com a tabela grifada; não grifei agora.
+> > > **Fonte:** comentário do TEC (Turban, BI); cofre `MATERIAS/P2 - Fluência de Dados BD.md:721-722` e `:640-649`.
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Auditor Público Externo, TCE-RS, 2025, #3663365) — OLAP: decomposição (*slice/dice*) cria a vista bidimensional do cubo
+> > Julgue o próximo item, relativos a data warehouse, ETL e OLAP.
+> >
+> > No OLAP, a operação de decomposição é utilizada para a criação de uma exibição bidimensional do cubo.
+> >
+> > (Certo) <mark style="background:#affad1">Certo</mark>
+> > (Errado) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > A <mark style="background:#fff88f">decomposição (*slice/dice*)</mark> seleciona valores nas dimensões do cubo e projeta o resultado numa <span class="g-cond">vista de duas dimensões</span>, como uma planilha de produtos × cidades para um mês fixo.
+> > >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O nome "decomposição" não aparece no resumo do cofre, que só fala em *slice* e *dice*. Item literal ao livro que parece inventado: é a desconfiança de frase que parece forçada (o padrão do C01, 22/10).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]] (`MATERIAS/P2 - Fluência de Dados BD.md:718-719`) — traz *slice* e *dice*, mas **não** o termo "decomposição" nem a vista bidimensional. Não grifei.
+> > > **Fonte:** comentário do TEC (referência: "O que é OLAP", AWS); cofre `MATERIAS/P2 - Fluência de Dados BD.md:718-719`.
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Auditor de Controle Externo, TC-DF, 2024, #3173385) — PaaS: o sistema operacional não é do usuário
+> > A respeito de computação em nuvem, julgue o item a seguir.
+> >
+> > No modelo PaaS, o sistema operacional é um dos recursos computacionais que são necessariamente controlados pelo usuário.
+> >
+> > (Certo) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (Errado) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O TEC não publicou comentário. No <mark style="background:#fff88f">PaaS</mark> o provedor entrega a plataforma de execução já com o **sistema operacional** (o comentário do #3052940 diz que o cliente "não instala nem gerencia máquinas virtuais ou sistemas operacionais"). É no **IaaS** que o usuário administra VM e SO. "Necessariamente controlados pelo usuário" é a troca do PaaS pelo IaaS.
+> > >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Necessariamente" torna o item falso por si só: o SO é do usuário no IaaS, mas não no PaaS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > Veja a entrada do #3052940, logo abaixo (quadro de responsabilidades IaaS × PaaS × SaaS).
+> > > **Fonte:** deduzido do comentário do #3052940 e do cofre `MATERIAS/P2 - Fluência de Dados BD.md:774-776`; (sem comentário próprio do TEC).
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Analista de Planejamento e Orçamento, MPO, 2024, #2876871) — PaaS: usuário gerencia aplicações e dados; provedor, o resto
+> > No que se refere à computação em nuvem, julgue o item subsecutivo.
+> >
+> > No modelo PaaS (platform as a service), o usuário gerencia as aplicações e os dados, e o provedor gerencia os servidores, runtime, middleware, o armazenamento e networking.
+> >
+> > (Certo) <mark style="background:#affad1">Certo</mark>
+> > (Errado) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 Errado · **Gabarito:** 🟩 Certo
+> >
+> > > [!success] ✅ Resposta — Certo
+> > > O TEC não publicou comentário. A divisão do <mark style="background:#fff88f">PaaS</mark> é: o <span class="g-cond">usuário</span> fica com **aplicações e dados**; o <span class="g-cond">provedor</span> fica com runtime, middleware, SO, servidores, armazenamento e rede. O item é a descrição literal dessa divisão (e consistente com o comentário do #3052940: no PaaS o SO fica com o provedor). Marquei Errado por desconfiança de uma frase longa que estava certa.
+> > >
+> > > [!info] 🔗 Na matéria
+> > > Veja a entrada do #3052940, logo abaixo.
+> > > **Fonte:** gabarito do TEC e comentário do #3052940; cofre `MATERIAS/P2 - Fluência de Dados BD.md:776`; (sem comentário próprio do TEC).
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Auditor de Controle Externo, TCE-PA, 2024, #3052940) — IaaS: o cliente ainda instala VMs e SO
+> > Uma empresa possui uma aplicação corporativa em software, onde seus funcionários executam projetos e trocam informações. A equipe de TI contratou um serviço de computação em nuvem e migrou esta aplicação de seu datacenter corporativo para aquele ambiente. Depois disso, a equipe deixou de se preocupar com os ativos e serviços de infraestrutura (servidores, switches, roteadores, energia, refrigeração, conexão com internet etc.). Entretanto, manteve a necessidade da instalação de máquinas virtuais, sistemas operacionais, customização do software, gerenciamento de permissões de usuários etc. Assinale a opção que apresenta o tipo de computação em nuvem contratado pela empresa.
+> >
+> > (A) <mark style="background:#affad1">IaaS (Infrastructure as a Service).</mark>
+> > (B) DaaS (Datacenter as a Service).
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">PaaS (Platform as a Service).</mark>
+> > (D) CaaS (Computer as a Service).
+> > (E) SaaS (Software as a Service).
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A empresa largou o datacenter físico, mas <mark style="background:#fff88f">continua instalando VMs e sistemas operacionais</mark>: isso é **IaaS**. No PaaS o cliente "não instala nem gerencia máquinas virtuais ou sistemas operacionais", essas camadas ficam com o provedor. **(B)** DaaS é *Desktop as a Service*. **(D)** não é um dos três modelos clássicos. **(E)** no SaaS a aplicação já vem pronta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Usuário administra | Provedor administra |
+> > > | --- | --- | --- |
+> > > | **IaaS** | VMs, SO, middleware, aplicações, segurança e acessos | hardware, rede, virtualização (*hypervisor*) |
+> > > | **PaaS** | **aplicações e dados** | runtime, middleware, SO, servidores, armazenamento, rede |
+> > > | **SaaS** | só usa (e configura) a aplicação | tudo, inclusive a aplicação |
+> >
+> > > [!tip] 💡 Macete
+> > > Pergunte: **"quem instala o sistema operacional?"** Se é o cliente, é **IaaS**. Se o SO já vem pronto e o cliente só coloca o código, é **PaaS**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] (`MATERIAS/P2 - Fluência de Dados BD.md:774-776`) — a nota tem as definições de IaaS, PaaS e SaaS e duas imagens da divisão de responsabilidades (`Pasted image 20260902140859` e `…140845`); não confirmei o que as imagens mostram. Não grifei.
+> > > **Fonte:** comentário do TEC (Schulze et al., *Computação em nuvem*, 2011); cofre `MATERIAS/P2 - Fluência de Dados BD.md:774-776`.
+>
+> > [!question]- 03/11 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · CEBRASPE (Analista Fazendário Municipal, Pref. Fortaleza, 2023, #2589540) — PaaS: o provedor cuida da infraestrutura, não o usuário
+> > Julgue o item a seguir, relacionado a conceitos de nuvem computacional e suas tipologias.
+> >
+> > O modelo PaaS (Platform as a Service), que é um conjunto de serviços de nuvem que organiza um ambiente para o desenvolvimento de aplicativos, permite que novas soluções sejam desenvolvidas, sendo necessário apenas configurar os itens de infraestrutura.
+> >
+> > (Certo) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (Errado) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 Certo · **Gabarito:** 🟩 Errado
+> >
+> > > [!success] ✅ Resposta — Errado
+> > > O TEC não publicou comentário. No <mark style="background:#fff88f">PaaS</mark> o cliente <span class="g-cond">não configura infraestrutura</span>: servidores, SO e rede ficam com o provedor, e o cliente se concentra em **aplicação e dados**. "Configurar os itens de infraestrutura" é o IaaS. A palavra <span class="g-cond">"apenas"</span> também denuncia o item, porque esconde que a infraestrutura nem é do cliente.
+> > >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O começo do item está certo (PaaS = ambiente para desenvolver aplicativos) e dá confiança para engolir a segunda metade, que é a troca com o IaaS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > Veja a entrada do #3052940 (quadro IaaS × PaaS × SaaS) e [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] (`MATERIAS/P2 - Fluência de Dados BD.md:776`).
+> > > **Fonte:** deduzido do comentário do #3052940 e do cofre `MATERIAS/P2 - Fluência de Dados BD.md:776`; (sem comentário próprio do TEC).
 
 ### 01/11
 

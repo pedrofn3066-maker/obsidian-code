@@ -34,7 +34,7 @@
     "isPauseDimUnfocusedWhileSelectingEnabled": true
   },
   "currentLine": {
-    "isHighlightCurrentLineEnabled": true,
+    "isHighlightCurrentLineEnabled": false,
     "isHighlightCurrentLineOnlyInWritingFocusModeEnabled": false,
     "isFadeLinesEnabled": false,
     "isFadeLinesOnlyInWritingFocusModeEnabled": false,

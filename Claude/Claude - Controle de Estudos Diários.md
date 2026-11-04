@@ -27,8 +27,8 @@ tags:
 >   * **Assunto:** Decadência legal: juiz conhece de ofício e a renúncia é nula; não confundir com a prescrição (rodada R2 da /revisao, 1 erro, chute).
 >   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Penal|P1 - Penal]]
->   * **Assunto:** *Abolitio criminis* cessa os efeitos penais, mas os efeitos civis permanecem (rodada R3 da /revisao, 1 erro, chute).
->   * **Ação:** Salvo em Claude - P1 - Penal (análise enxuta, com quadro).
+>   * **Assunto:** *Abolitio criminis* cessa os efeitos penais, mas os efeitos civis permanecem (rodada R3 da /revisao, 1 erro, chute); Súmula 497 no crime continuado e multa alternativa que acompanha o prazo da privativa (lote 7 da /aula, 2 erros); reincidente com prazo +1/3 depois do trânsito (certeza, ilusão de saber) e formal impróprio cumula (lote 8 da /aula, 2 erros).
+>   * **Ação:** Salvo em Claude - P1 - Penal (5 análises enxutas, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** ISS por valor fixo no Simples Nacional: sem retenção, salvo ISS devido a outro Município (lote 1 da /aula, 1 erro); baixa presumida em 60 dias, responsabilidade solidária na baixa e opção em início de atividade (lote 2, 3 erros); crédito de ICMS na compra de optante: rol do emitente e 1,36%/1,44% nos 2 primeiros meses (lote 4, 2 erros).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
