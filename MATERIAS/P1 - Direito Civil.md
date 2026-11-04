@@ -86,12 +86,17 @@ No silêncio da lei, é de 45 dias a Vacatio Legis, **mas nada impede que a lei
 - **Contagem**: inclui-se o dia do começo (dia da publicação) e também o último dia do prazo, entrando a lei em vigor no dia subsequente à sua consumação integral, ainda que este seja domingo ou feriado (art. 8°, §1°, LC n° 95/98, alterado pela LC n° 107/01).
 
 ### 1.2. EFICÁCIA DA LEI
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
 - **Regra:** a lei é permanente (eficácia contínua).
 - **Princípio da Continuidade -** conceito do art. 2º da LINDB
 
 _🔦 **Art. 2º:** Não se destinando à vigência temporária, a Lei terá vigor até que outra a modifique ou revogue._
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q36 (gab. C · preliminar)
+> **Trecho usado:** "🔦 Art. 2º: Não se destinando à vigência temporária, a Lei terá vigor até que outra a modifique ou revogue."
+> **Como cobrou:** literalidade — a certa é "(C) A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior"; a (B) inverte o art. 28 ("exceto se for erro grosseiro")
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q36]]
 
 ***exceções:** **_lei temporária_**: prazo determinado; objetivo específico; **_lei circunstancial_**
 
@@ -582,7 +587,7 @@ Os defeitos do negócio jurídico são **imperfeições oriundas da declaraçã
 
 
 ## - Prescrição e decadência;
-- [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-10-30
+- [x] status [dom:: 2] [peso:: 2] [prova:: 2] ✅ 2026-10-30
 (https://www.tecconcursos.com.br/aulas/materias/6/assuntos/2059)
 
 | **TABELA DOS PRINCIPAIS PRAZOS PRESCRICIONAIS** |                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -676,6 +681,11 @@ Vejamos o art. 202 do CC.
 > V - por qualquer ato judicial que constitua em mora o devedor;
 > VI - por qualquer ato inequívoco, ainda que extrajudicial, que importe reconhecimento do direito pelo devedor.
 > Parágrafo único. A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q38 (gab. D · preliminar)
+> **Trecho usado:** "Parágrafo único. A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper."
+> **Como cobrou:** literalidade — a certa é "(D) A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo para a interromper"; a (B) troca indivisível por divisível e a (E) põe 5 anos no lugar de 3
+> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]]
 
 | **CAUSAS SUSPENSIVAS / IMPEDITIVAS**                                                                                                        | **CAUSAS INTERRUPTIVAS**        |
 | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |

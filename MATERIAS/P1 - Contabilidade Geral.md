@@ -297,9 +297,14 @@ O CPC 25, as reservas, DVA, DMPL e agora a DFC foram preenchidos em 2026-09-10. 
 
 
 ## Análise das demonstrações
-- [x] status [dom:: 1] [peso:: 2] ✅ 2026-09-26
+- [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-26
 
 Nível P1: índices de liquidez, endividamento, rentabilidade e atividade; análise vertical e horizontal.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q57 (gab. C · preliminar)
+> **Trecho usado:** "Nível P1: índices de liquidez, endividamento, rentabilidade e atividade; análise vertical e horizontal."
+> **Como cobrou:** cálculo — a certa é a (C), endividamento 150%, dependência 60%, independência 40% e onerosos 62,5% do CT
+> **Lastro:** PDF p. 18 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q57]]
 
 > [!note]- Fronteira do que veio da captura
 > Este bloco não vem do TEC nem do guia VINTEUM — nenhum dos dois cobre o tema (o VINTEUM só cita a técnica de relance e dá duas peças soltas: *CCL = AC − PC* e Disponibilidades como *liquidez imediata*). Conteúdo buscado na internet (Estratégia Concursos + fontes de finanças corporativas) em 2026-09-24 e organizado no formato do vault. Confira as fórmulas contra um exercício/gabarito antes de fixar como verdade — `dom` aqui deve continuar 0 até isso acontecer.
@@ -312,6 +317,17 @@ Nível P1: índices de liquidez, endividamento, rentabilidade e atividade; anál
 | --- | --- | --- |
 | **Vertical** (estrutura) | contas diferentes, mesmo período | Conta / Total do grupo (Ativo, Passivo ou Receita) × 100 |
 | **Horizontal** (evolução) | mesma conta, períodos diferentes | (Valor do período atual − Valor do período-base) / Valor do período-base × 100 |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q53 (gab. A · preliminar) e FCC 2026 · ISS Manaus (Específicos) · Q58 (gab. E · preliminar)
+> **Trecho usado:** "Horizontal (evolução) | mesma conta, períodos diferentes | (Valor do período atual − Valor do período-base) / Valor do período-base × 100"
+> **Q53 (ISS Manaus, 2026) — como cobrou:** cálculo — a certa é "(A) os Estoques apresentaram índice 130 e as Disponibilidades índice 80"; a (D) troca os índices de clientes e estoques
+> **Como cobrou:** cálculo — a certa é a (E): clientes +50%, estoques +30%, margem bruta de 40% para 35% e CCL de 800 para 640 mil
+> **Lastro:** Q53: PDF p. 17 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q53]] · PDF p. 19 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q58]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q54 (gab. C · preliminar)
+> **Trecho usado:** "Vertical (estrutura) | contas diferentes, mesmo período | Conta / Total do grupo (Ativo, Passivo ou Receita) × 100"
+> **Como cobrou:** cálculo — a certa é a (C), CMV 65%, LB 35%, administrativas 12% e LAIR 13%; a (B) divide pela receita bruta
+> **Lastro:** PDF p. 17 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]]
 
 ⚠️ Pegadinha clássica: trocar as duas — Vertical é **foto** de uma conta contra o todo; Horizontal é **filme** da mesma conta ao longo do tempo.
 
@@ -402,13 +418,28 @@ PMRE e PMRV: quanto menor, melhor (gira mais rápido). PMPC: quanto maior, melho
 - **Ciclo Operacional (CO)** = PMRE + PMRV → da entrada da mercadoria no estoque até o recebimento da venda.
 - **Ciclo Financeiro (Ciclo de Caixa)** = Ciclo Operacional − PMPC = PMRE + PMRV − PMPC → tempo que a empresa precisa financiar com recursos próprios, não coberto pelo fornecedor.
 
-⚠️ Ciclo Financeiro maior = mais dias sem cobertura do fornecedor = mais Necessidade de Capital de Giro.
+⚠️ <mark class="prova" style="background:rgba(0,170,170,0.28)">Ciclo Financeiro maior = mais dias sem cobertura do fornecedor</mark> = mais Necessidade de Capital de Giro.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q55 (gab. B · preliminar)
+> **Trecho usado:** "⚠️ Ciclo Financeiro maior = mais dias sem cobertura do fornecedor = mais Necessidade de Capital de Giro."
+> **Como cobrou:** cálculo — a certa é "(B) o prazo médio de cobrança é de 40 dias, o ciclo operacional é de 120 dias, o ciclo de caixa é de 90 dias e o giro de caixa corresponde a 4 vezes ao ano"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q55]]
 
 ### Capital de Giro e Necessidade de Capital de Giro (NCG)
 
-- **Capital Circulante Líquido (CCL)** = AC − PC (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada com dívida de curto prazo.
+- **Capital Circulante Líquido (CCL)** <mark class="prova" style="background:rgba(0,170,170,0.28)">= AC − PC</mark> (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada com dívida de curto prazo.
 - **Necessidade de Capital de Giro (NCG)**, também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só entram contas **operacionais/cíclicas** (estoques, clientes, fornecedores) — caixa, aplicações financeiras e empréstimos de curto prazo ficam de fora, por serem financeiros/erráticos, não operacionais.
 - Pela ótica do ciclo: a NCG cresce quando o Ciclo Financeiro se alonga (estoque parado, cliente demorando a pagar, fornecedor cobrando rápido).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q81 (gab. C · preliminar)
+> **Trecho usado:** "Necessidade de Capital de Giro (NCG), também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só…"
+> **Como cobrou:** cálculo — a certa é "(C) o Capital Circulante Líquido é positivo"; a (D) afirma NCG positiva, mas ela é negativa
+> **Lastro:** PDF p. 23 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q56 (gab. B · preliminar)
+> **Trecho usado:** "Capital Circulante Líquido (CCL) = AC − PC (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada…"
+> **Como cobrou:** cálculo — a certa é "(B) aumenta de R$ 600.000 para R$ 1.200.000, enquanto o custo financeiro anual… aumenta em R$ 36.000"; a (E) inverte o custo
+> **Lastro:** PDF p. 18 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]]
 
 📌 Trio clássico de prova: **CCL** (visão contábil, todo o AC/PC) × **NCG** (visão operacional, só o cíclico) × **Saldo de Tesouraria (ST)** = CCL − NCG (folga ou aperto financeiro de curto prazo, olhando só a parte não operacional).
 
@@ -428,6 +459,11 @@ Mede a geração de caixa operacional "bruta", isolada de decisões de financiam
 | --- | --- | --- |
 | **Alavancagem Operacional (GAO)** | efeito de Δ vendas sobre o lucro operacional, via custos fixos | GAO = 1 + (Custos Fixos / Lucro) — desenvolvido em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)\|Avançada — Bloco C]] |
 | **Alavancagem Financeira (GAF)** | efeito do capital de terceiros sobre o retorno do sócio | GAF = ROE / ROA |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q59 (gab. A · preliminar)
+> **Trecho usado:** "Alavancagem Operacional (GAO) | efeito de Δ vendas sobre o lucro operacional, via custos fixos | GAO = 1 + (Custos Fixos / Lucro) —…"
+> **Como cobrou:** cálculo — a certa é a (A), ROI 15%, Kd 10%, RSPL ≈ 18,33% e GAF ≈ 1,22
+> **Lastro:** PDF p. 19 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q59]]
 
 GAF > 1: a dívida trabalha a favor do acionista (o retorno sobre o Ativo supera o custo da dívida, e o excedente potencializa o ROE) → alavancagem financeira favorável. GAF < 1: desfavorável (o custo da dívida corrói o retorno do sócio). GAF = 1: neutra (ou nula, conforme o autor).
 

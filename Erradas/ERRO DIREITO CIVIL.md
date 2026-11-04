@@ -104,6 +104,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:687-693`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:686-693` (arts. 207 a 211 do CC); sem PDF-fonte conferido, baseado só na nota
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 
 ### 01/11
 
@@ -217,6 +219,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] (`MATERIAS/P1 - Direito Civil.md:605` e `:609`) · grifado em vermelho
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:605-609` (resumo TEC); baseado só na nota
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 
 ### 26/10
 
@@ -253,6 +257,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **não está na nota**: o art. 193 só aparece neste caderno (entrada de 25/10). Sem grifo vermelho na nota.
 > > > **Fonte:** comentário do TEC (art. 193, CC), cf. entrada de 25/10 neste caderno · cofre `MATERIAS/P1 - Direito Civil.md` (arts. 210 e 211, linhas 693 em diante)
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 26/10 09:26 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — renúncia à prescrição: só depois de consumada
 > > De acordo com o Código Civil, a renúncia à prescrição:
@@ -289,6 +295,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava** (art. 191, linha 614 em diante); grifei em vermelho `depois que a prescrição se consumar`.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (art. 191 e bullet do art. 192) · reincidente: arts. 191, 192, 193 e 196 errados em 25/10
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 26/10 09:17 · Direito Civil · Treino de prescrição e decadência (estilo FCC, item ilustrativo, sem lastro de prova) — decadência legal: o juiz conhece de ofício
 > > Segundo o Código Civil, a respeito da prescrição e da decadência, é correto afirmar:
@@ -326,6 +334,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — arts. 189, 207 a 211 e a lupa entraram na nota em 26/10; grifei em vermelho `pretensão` (art. 189) e `de ofício` (art. 210).
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md` (seção Prescrição e decadência, arts. 189, 205, 207 a 211) · Planalto, CC compilado
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 26/10 08:30 · Direito Civil · dúvida solta (a partir do art. 178, CC) — Prescrição × decadência: qual a lógica e onde está no CC
 > > **Pergunta:** "Sempre confundo onde é decadência ou prescrição. Tem alguma lógica? E em algum lugar se diz prescrição no Código Civil?" (trecho: *É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado…*)
@@ -368,6 +378,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava** a tabela dos prazos prescricionais, o início de cada prazo (violação × surgimento), a prescrição sempre legal (art. 192) e a renúncia (art. 191), linhas 584 a 609. **Não está** o critério pretensão × direito potestativo nem os arts. 207 a 211; o heading [[P1 - Direito Civil#Prescrição e decadência no direito civil]] (linha 983) só tem tracker.
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Civil.md:584-609` · internet <https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm> (arts. 189, 205, 207 a 211 e estrutura do Título IV); o critério pretensão × direito potestativo é doutrina, sem fonte oficial.
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 26/10 08:26 · Direito Civil · dúvida solta (a partir da questão FCC SEFAZ PE 2022, art. 41, IV) — O que é associação pública
 > > **Pergunta:** "Ainda não domino a ideia de associação pública. Não consigo visualizar bem sua definição." (trecho: *as autarquias, inclusive as associações públicas*)
@@ -675,6 +687,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **não está no cofre**: o art. 204 não aparece; o art. 202 sim (linhas 657 a 660), mas sem os efeitos para terceiros.
 > > > **Fonte:** comentário do TEC (arts. 202 e 204, CC) · cofre `MATERIAS/P1 - Direito Civil.md:657`
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Auditor da Receita Estadual, SEFAZ AP, 2022, #2163326) — Interrupção da prescrição só ocorre uma vez (art. 202)
 > > Interrompida pelo protesto, a prescrição
@@ -711,6 +725,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava**: a nota traz o art. 202 com "somente poderá ocorrer uma vez" (linha 657).
 > > > **Fonte:** comentário do TEC (art. 202, CC) · cofre `MATERIAS/P1 - Direito Civil.md:657`
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista Judiciário, TJ MA, 2019, #1009176) — Prescrição: renúncia tácita, alegação e sucessão (arts. 191, 192, 193 e 196)
 > > Em relação à prescrição, considere:
@@ -745,6 +761,8 @@ Parágrafo único. *Após o vencimento, poderá o devedor dar a coisa em pagame
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Civil#- Prescrição e decadência;]] — **já estava, em parte**: o art. 191 está com "pode ser expressa ou tácita" grifado (linha 614); os arts. 192, 193 e 196 não aparecem como texto de lei.
 > > > **Fonte:** comentário do TEC (arts. 191, 192, 193 e 196, CC; Gonçalves, 15. ed.) · cofre `MATERIAS/P1 - Direito Civil.md:614`
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Prescrição e decadência), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q38 (gab. D, preliminar), prescrição no Código Civil · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q38]].
 >
 > > [!question]- 25/10 (mesma captura, sem hora registrada) · Direito Civil · FCC (Analista de Gestão em Metrologia e Qualidade Industrial, IPEM PE, 2026, #3821642) — LINDB: vigência, correção antes da vigência e Estados estrangeiros (art. 1º)
 > > Antes de entrar em vigor, ocorreu nova publicação do texto de determinada lei, destinada à correção. Nessa situação, sabendo-se que essa lei não previu o início de sua vigência, em conformidade com a Lei de Introdução às Normas do Direito Brasileiro, para que a referida lei comece a vigorar em todo pais, o prazo de

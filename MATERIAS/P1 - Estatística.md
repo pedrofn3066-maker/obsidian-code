@@ -123,12 +123,22 @@ Vale notar duas outras importantes relações:
 > - **Histograma:** dados contínuos; as barras são intervalos (classes) e a altura é a frequência naquele intervalo. Serve para ver a forma da distribuição e os picos.
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q22 (gab. D · preliminar)
+> **Trecho usado:** "Bizu do Guruja: gráfico de barras × histograma (já cobrado)"
+> **Como cobrou:** cálculo — histograma de densidades 0,01/0,03/0,04/0,015/0,005 em classes de 10 kg; a certa é "(D) 22,5 kg"
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q22]]
+
 ## Medidas de Posição
 
 > [!tip]- Bizu do Guruja: tendência central × separatrizes
 > - **Tendência central:** buscam o centro ou valor típico: médias, mediana e moda.
 > - **Separatrizes:** separam a série em partes com a mesma quantidade de elementos: mediana, quartis, decis e percentis.
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q21 (gab. A · preliminar)
+> **Trecho usado:** "Tendência central: buscam o centro ou valor típico: médias, mediana e moda."
+> **Como cobrou:** cálculo — oito tempos; a certa é "(A) [12,0; 13,5]" (moda 12, mediana 12,5, média 13,5); a (E) [12,0; 13,0] deixa a média de fora
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q21]]
 
 > [!tip]- Bizu do Guruja: média aritmética e suas propriedades
 > Acostume-se com a notação de somatório. Propriedades:
@@ -437,7 +447,12 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 ## Cálculo de Probabilidades Usando Análise Combinatória
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
 
-**P = casos favoráveis / casos possíveis**, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q25 (gab. C · preliminar)
+> **Trecho usado:** "P = casos favoráveis / casos possíveis, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em P1 -…"
+> **Como cobrou:** cálculo — 5 relatórios, 2 com erro, os dois primeiros revisados; a certa é "(C) 0,10"
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q25]]
 
 Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as duas pretas) = C(3,2) / C(5,2) = 3 / 10. Confere com o cálculo em cascata da [[#Probabilidade da Intersecção]]: 3/5 × 2/4 = 3/10.
     
@@ -447,7 +462,7 @@ Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as d
 ---
 
 # Distribuições Discretas
-- [ ] status [dom:: 2] [peso:: 9.3] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 9.3] [prova:: 3]
 
 *Fonte: Estratégia Concursos, "Resumo das Distribuições Discretas" (ISS-BH) — seção nova; o cofre não tinha nada sobre distribuições de probabilidade além do que está em Probabilidade (acima).*
 
@@ -462,11 +477,17 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
 | **Uniforme discreta** | todos os valores de a a b **igualmente prováveis** | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q20 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
 > **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
+> **Q20 (ISS Manaus, 2026) — como cobrou:** cálculo — Poisson λ = 3, "crítico" com 4 ou mais, primeiro crítico na 3ª hora; a certa é "(E) 0,1479"; a (D) para em P(X ≥ 4) = 0,35
 > **Como cobrou:** cálculo — Poisson com média de 10 processos por turno e filtro de 20% de urgentes (exatamente três processos, dois urgentes); a certa é "(C) 16 × e^−10" (P(N=3) × C(3,2)·0,2²·0,8)
 > **Como cobrou:** cálculo — Poisson com média de 2 fraudes por mês; a certa é «(D) 1 − e⁻²»
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q65]]
+> **Lastro:** Q20: PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q20]] · PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q65]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "Binomial | n ensaios independentes, com reposição, mesma probabilidade p | C(n,k)·pᵏ·q^(n-k) | n·p | n·p·q"
+> **Como cobrou:** cálculo — 4 requisições, p = 10%, exatamente 2 com erro; a certa é "(D) 0,0486"; a (C) desloca a vírgula
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q19]]
 
 (q = 1-p em todas as linhas que usam q.)
 
@@ -525,7 +546,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 ---
 
 # Amostragem e Intervalos de Confiança
-- [ ] status [dom:: 2] [peso:: 7.6] [prova:: 2]
+- [ ] status [dom:: 2] [peso:: 7.6] [prova:: 3]
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
@@ -536,8 +557,13 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 **Distribuição amostral da proporção:** E(p̂) = p, Var(p̂) = p(1-p)/n — mesma lógica da média, aplicada a uma proporção amostral.
 
 **Intervalo de Confiança (IC) para a média:**
-- σ **conhecido** (ou n≥30, usando s no lugar de σ pelo TCL): **IC = x̄ ± z_(α/2) · (σ/√n)**
+- σ **conhecido** (ou n≥30, usando s no lugar de σ pelo TCL): **<mark class="prova" style="background:rgba(0,170,170,0.28)">IC = x̄ ± z_(α/2) · (σ/√n)</mark>**
 - σ **desconhecido** e n<30 (população normal): **IC = x̄ ± t_(α/2, n-1) · (s/√n)**, com n-1 graus de liberdade
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q24 (gab. C · preliminar)
+> **Trecho usado:** "σ conhecido (ou n≥30, usando s no lugar de σ pelo TCL): IC = x̄ ± z(α/2) · (σ/√n)"
+> **Como cobrou:** cálculo — n = 400, x̄ = 100, σ = 20, z = 1,96; a certa é "(C) [98,04; 101,96]"; a (A) dobra a margem
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q24]]
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Margem de erro** = a metade do intervalo</mark> = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
 

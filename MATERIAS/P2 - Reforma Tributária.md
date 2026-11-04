@@ -463,7 +463,7 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > II – Será permitida a apropriação de créditos dos tributos IBS e CBS, pelo adquirente não optante pelo regime único de que trata o §1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único.
 
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
@@ -474,11 +474,12 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 **Art. 149-B:** <mark class="prova" style="background:rgba(0,170,170,0.28)">IBS e CBS seguem as mesmas regras quanto a</mark> (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
 - Parágrafo único: observam as imunidades do <mark style="background:#fff88f">art. 150, VI</mark> (impostos); **não** se aplica a elas o <mark style="background:#fff88f">art. 195, § 7º</mark> (isenção de contribuição para a seguridade social das entidades beneficentes de assistência social).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q49 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q25 (gab. B · preliminar) e FCC 2026 · SEFAZ-GO (Específicos) · Q49 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
 > **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos"
+> **Q25 (ISS Manaus, 2026) — como cobrou:** literalidade — a certa é "(B) IBS e a CBS"; as erradas põem ICMS e IPI no mesmo regime
 > **Q49 (SEFAZ-GO, 2026) — como cobrou:** rol/lista fechada — as mesmas regras do IBS e da CBS; a certa é "(B) fatos geradores, bases de cálculo, hipóteses de não incidência e imunidades"; as erradas acrescentam "prazo de pagamento e de parcelamento" (C), "fiscalização" (D) e "contencioso" (E), que o art. 149-B não lista
 > **Q8 (SEFAZ-CE, 2026) — como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
-> **Lastro:** Q49: PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q49]] · Q8: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
+> **Lastro:** Q25: PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q25]] · Q49: PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q49]] · Q8: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
 
 > [!tip]- Lupa de prova: Contribuições e Administração Pública
 > **O padrão:** a pergunta pede o rol exato de regras comuns e cada alternativa mistura itens do art. 149-B com itens de fora. (2 provas já absorvidas na mesma regra)
@@ -946,6 +947,16 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 	**OU**
 	**Por opção do contribuinte**, **os créditos serão anulados**
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q36 (gab. B · preliminar)
+> **Trecho usado:** "Então, quanto às doações sem contraprestação em benefício do doador:"
+> **Como cobrou:** literalidade — a certa é "(B) na doação com contraprestação em benefício do doador"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: doação só entra com contraprestação
+> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
+> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
+> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
+
 		Art. 5º O IBS e a CBS também **incidem** sobre as seguintes operações:
 (...)
 II - **fornecimento** de brindes e **bonificações;**
@@ -1134,7 +1145,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 
 ## Local da operação (art. 11)
-- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
 > O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
@@ -1164,7 +1175,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Como resolver:** bem móvel material: local da entrega ou disponibilização ao destinatário; operação não presencial: o destino final indicado pelo adquirente; IBS e CBS seguem a mesma regra.
 
 - **§1º:** (I) operação **não presencial**: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro responsável pelo transporte (se é do adquirente); (II) **veículo automotor** terrestre, aquático ou aéreo: domicílio principal do destinatário; (III) local onde se encontra o bem móvel material: aquisição em licitação de bem apreendido ou abandonado, leilão judicial, ou irregularidade por falta de documentação ou documentação inidônea. *(Resumo LC 214 Tít. I, p. 23)*
-- §2º: imóvel em mais de um Município: o **Município onde está a maior parte da área**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
+- §2º: imóvel em mais de um Município: o **<mark class="prova" style="background:rgba(0,170,170,0.28)">Município onde está a maior parte da área</mark>**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
 - **§7º — água, gás canalizado e energia elétrica:** para consumo, o local da entrega ou disponibilização; sem efetivo consumo (transmissão; geração, distribuição ou comercialização), o **estabelecimento principal do adquirente** (§4º). §9º: aquisição multilateral de energia: estabelecimento do agente na posição devedora da liquidação financeira apurada pela **CCEE**. §10: **transporte dutoviário de gás natural**: estabelecimento principal do fornecedor (contratação de capacidade de entrada) e do adquirente (capacidade de saída). §11: cessão de espaço para serviços publicitários segue o inciso X. *(Resumo LC 214 Tít. I, p. 25)*
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q38 (Básicos)
@@ -1172,6 +1183,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Trecho usado:** "§1º: (I) operação não presencial: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro"
 > **Como cobrou:** conceito — a certa diz: "local do estabelecimento do fornecedor; quando se tratar de venda de bem móvel material, ocorrida dentro do estabelecimento do fornecedor, estando presentes, no ato da …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q38]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q31 (gab. C · preliminar)
+> **Trecho usado:** "§2º: imóvel em mais de um Município: o Município onde está a maior parte da área. §4º: aquisições centralizadas por contribuinte do regime regular com…"
+> **Como cobrou:** literalidade — a certa é "(C) o Município onde estiver situada a maior parte da sua área"; a (E) rateia pela área
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: local da operação: imóvel em vários Municípios
+> **O padrão:** o art. 11 da LC 214 já caiu em mais de uma prova (mais de uma no heading)
+> **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
+> **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
 
 
 ## Base de cálculo: complementos (arts. 12 e 13)
@@ -1741,11 +1762,16 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 # BLOCO 9 . EC 132: Demais Disposições (regime de transição, ITCMD, IPVA, contribuições, etc.)
 
 ## Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
 
 **Art. 8º:** fica criada a <mark style="background:#fff88f">Cesta Básica Nacional de Alimentos</mark>, que considera a diversidade regional e cultural da alimentação e garante alimentação saudável e nutricionalmente adequada (art. 6º da CF). LC define os produtos; sobre eles, IBS e CBS têm <mark style="background:#fff88f">alíquota reduzida a zero</mark>.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q28 (gab. A · preliminar)
+> **Trecho usado:** "Art. 8º: fica criada a Cesta Básica Nacional de Alimentos, que considera a diversidade regional e cultural da alimentação e garante alimentação saudável e nutricionalmente…"
+> **Como cobrou:** literalidade — a certa é "(A) Complementar, e as alíquotas do IBS e da CBS aplicáveis aos produtos dela constantes serão reduzidas a zero"
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q28]]
 
 **Art. 9º:** LC pode prever regimes diferenciados, desde que <mark style="background:#fff88f">uniformes em todo o território nacional</mark> e com ajuste das alíquotas de referência para reequilibrar a arrecadação da esfera federativa.
 
@@ -2751,7 +2777,7 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 
 
 ## Processo administrativo tributário do IBS (LC 227/26)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
 *Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
 
@@ -2837,12 +2863,17 @@ b) <mark>exclusão de programas especiais de parcelamento</mark>;
 c) indeferimento de opção ou exclusão de ofício do regime do Simples Nacional [...].
 Parágrafo único. Nas hipóteses de que trata este artigo, a decisão de primeira instância de julgamento será considerada <mark>definitiva</mark>, ressalvado o direito de interposição de pedido de retificação e dos recursos de que tratam o art. 323-G da Lei Complementar nº 214 [...] e, no caso do inciso I do caput deste artigo, o art. 79 desta Lei Complementar.
 Art. 77 O órgão julgador de primeira instância administrativa recorrerá de ofício à segunda instância sempre que a decisão for, no todo ou em parte, contrária à Fazenda Pública.
-§ 3º Não caberá recurso de ofício: [...] VI - no processo administrativo sujeito ao rito sumário, nos termos do art. 76 desta Lei Complementar.
+§ 3º <mark class="prova" style="background:rgba(0,170,170,0.28)">Não caberá recurso de ofício</mark>: [...] VI - no processo administrativo sujeito ao rito sumário, nos termos do art. 76 desta Lei Complementar.
 § 6º <mark>Ato do CGIBS</mark> poderá estabelecer outras hipóteses de não cabimento do recurso de ofício, em razão da controvérsia da matéria ou da natureza da infração.
 Art. 79. Caberá recurso de uniformização, dirigido à <mark>Câmara Superior do IBS</mark>, no prazo de <mark>10 (dez) dias</mark>, contra decisão de segunda instância ou proferida no rito sumário de que trata o inciso I do caput do art. 76 desta Lei Complementar, que conferir à <mark>legislação específica do IBS</mark> interpretação do direito divergente da que lhe haja atribuído outra decisão de segunda instância ou da própria Câmara Superior, com vistas a uniformizar a jurisprudência administrativa do IBS em âmbito nacional.
 § 6º Não é cabível a interposição de recurso de uniformização em relação à legislação comum do IBS e da CBS, hipótese em que será observado o disposto no art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
 LC nº 214/2025, art. 323-G. Cabe <mark>recurso especial</mark>, no prazo de <mark>10 (dez) dias úteis</mark>, contra decisão do CGIBS proferida por Câmara Recursal de Julgamento ou por Câmara de Julgamento de primeira instância no rito sumário, ou contra decisão de Câmara, turma de Câmara, turma extraordinária ou turma especial do Conselho Administrativo de Recursos Fiscais (Carf), que conferir à <mark>legislação comum do IBS e da CBS</mark> interpretação do direito divergente [...]. § 1º O recurso de que trata o caput será apreciado pela <mark>Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS</mark>.
 Art. 80 Da decisão de qualquer instância administrativa, caberá pedido de retificação para a própria Câmara que a proferiu [...], no prazo de <mark>5 (cinco) dias</mark>, contado da intimação da decisão, exclusivamente para corrigir erro de fato, eliminar contradição ou obscuridade ou suprir omissão [...].
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q40 (gab. A · preliminar)
+> **Trecho usado:** "§ 3º Não caberá recurso de ofício: [...] VI - no processo administrativo sujeito ao rito sumário, nos termos do art. 76 desta Lei Complementar."
+> **Como cobrou:** exceção — a certa é "(A) de decisão que aplicar penalidade mais benéfica à conduta infracional… decorrente exclusivamente de alteração superveniente na legislação"
+> **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q40]]
 
 ```flashcard
 front: PAT do IBS: prazos de impugnação, recurso, contrarrazões, retificação e uniformização.
@@ -2932,7 +2963,7 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 ---
 
 ## Forma dos atos, escopo do Título e intimação — complementos (arts. 54, 56, 59, 62 e 64)
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
 
@@ -2953,6 +2984,11 @@ Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tribu
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa o § 4º do art. 62 (prazo residual de 10 dias) já registrado lá.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q23 (gab. E · preliminar)
+> **Trecho usado:** ""Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.""
+> **Como cobrou:** literalidade — a certa é "(E) o curso dos prazos processuais é suspenso nos dias compreendidos entre 20 de dezembro e 20 de janeiro de cada ano, inclusive"; a (C) põe 5 dias no prazo residual
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q23]]
 
 ---
 

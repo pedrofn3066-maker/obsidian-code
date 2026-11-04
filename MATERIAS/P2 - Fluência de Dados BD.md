@@ -64,7 +64,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 # Bloco A:
 
 ## - Conceitos Iniciais de Banco de Dados
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **SGBD e sistema de banco de dados** *(TEC · SGBD, p. 1–2)*
 
@@ -97,12 +97,17 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 
 **Características adicionais** *(p. 4–5)*
 
-- **Controle de redundância:** redundância é a duplicação desnecessária dos dados e pode levar à inconsistência; o SGBD deve controlá-la.
+- **Controle de redundância:** <mark class="prova" style="background:rgba(0,170,170,0.28)">redundância é a duplicação desnecessária dos dados</mark> e pode levar à inconsistência; o SGBD deve controlá-la.
 - **Restrição de acesso não autorizado:** vale para quem é de fora (nenhum acesso) e para usuários do banco que só podem ver parte das informações.
 - **Processamento eficiente de consulta:** acesso eficiente e mecanismos de monitoramento e melhoria de desempenho.
 - **Backup e recuperação:** técnicas de recuperação em caso de falha ou erro (ex.: queda de energia no meio de uma compra) e ferramentas de backup contra falha de disco.
 - **Relacionamentos complexos:** o SGBD permite especificar relacionamentos entre os dados.
 - **Restrições de integridade:** regras que os dados devem obedecer (ex.: produto vencido não pode ser vendido; salário não pode ficar abaixo do mínimo).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q2 (gab. C · preliminar)
+> **Trecho usado:** "Controle de redundância: redundância é a duplicação desnecessária dos dados e pode levar à inconsistência; o SGBD deve controlá-la."
+> **Como cobrou:** conceito — a certa é "(C) redução da redundância dos dados, à coordenação das transações concorrentes e à aplicação consistente de restrições de integridade"
+> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q2]]
 
 **Vantagens** *(p. 5–6)*
 
@@ -572,7 +577,7 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 
 
 ## - Modelagem e Mapeamento ER-relacional
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem associar-se a outra e define a estrutura física. A solução ideal de mapeamento depende do tipo de relacionamento (incidência média). *(Estratégia, Modelagem Relacional, p. 58-79, 111)*
 
@@ -581,6 +586,16 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 | **1:1** | depende da cardinalidade mínima, com três possibilidades (nova tabela, chave estrangeira ou fusão de tabelas); cai pouco em prova |
 | **1:N** | <mark>chave estrangeira do lado N</mark> (ex.: o cartão recebe a chave da pessoa) |
 | **N:N** | <mark>nova tabela</mark> (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q5 (gab. A · preliminar)
+> **Trecho usado:** "N:N | nova tabela (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento"
+> **Como cobrou:** conceito — a certa é a (A), PRIMARY KEY(id_funcionario, id_projeto) e uma FOREIGN KEY para cada tabela
+> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q5]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q4 (gab. D · preliminar)
+> **Trecho usado:** "1:N | chave estrangeira do lado N (ex.: o cartão recebe a chave da pessoa)"
+> **Como cobrou:** conceito — a certa é a (D), PROCESSO(id_processo PK, situacao, id_departamento FK → DEPARTAMENTO); FK no lado N
+> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q4]]
 
 ⚠️ **SEFAZ-RS 2018 (CESPE, Assistente Administrativo Fazendário)**: o relacionamento que implica criar uma terceira tabela, para onde vão as chaves primárias e os atributos das duas originais, é o **N:N**. Os distratores eram 1:1, 1:N, autorrelacionamento 1:N e ternário. *(p. 63)*
 
@@ -997,6 +1012,11 @@ CREATE DOMAIN TIPO_PLACA AS CHAR(7);
 | `PRIMARY KEY` | equivale a `UNIQUE` **e** `NOT NULL` ao mesmo tempo. Chave simples: na coluna ou como `PRIMARY KEY (CPF)`; chave **composta**: obrigatoriamente na forma `PRIMARY KEY (a, b)` |
 | `FOREIGN KEY` | indica o atributo e a tabela referenciados (`REFERENCES tabela(atributo)`). Chave simples: na coluna ou como cláusula `FOREIGN KEY (...) REFERENCES ...`; chave **composta**: obrigatoriamente como cláusula. A tabela pode ter qualquer número de chaves estrangeiras |
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q3 (gab. B · preliminar)
+> **Trecho usado:** "CHECK | restrição de regra de negócio; o INSERT que a viola falha com erro. Ex. do PDF: SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO…"
+> **Como cobrou:** conceito — lacunas do CREATE TABLE; a certa é "(B) INTEGER; PRIMARY KEY; VARCHAR(100); CHECK; FOREIGN KEY"; a (D) troca VARCHAR por CHAR
+> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q3]]
+
 ```sql
 PRIMARY KEY (CPF_AUTOR, TITULO)
 CPF_DONO CHAR(11) NOT NULL REFERENCES PESSOA(CPF)
@@ -1104,6 +1124,11 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 > - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: heading sem corpo; as consultas ficaram neste heading.
 > - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)|Modelo Entidade-Relacionamento]]: a tabela LIVRO, com chave primária composta, é a entidade fraca Livro do MER.
 > - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: os comandos DDL (CREATE, DROP) são registrados no catálogo pelo SGBD.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q1 (gab. E · preliminar)
+> **Trecho usado:** "ORDER BY *(p. 18–19)*: vem depois do WHERE. ASC é opcional (crescente é o padrão); o decrescente exige DESC. Funciona com números, datas e qualquer…"
+> **Como cobrou:** conceito — lacunas I, II e III; a certa é "(E) WHERE; AND; ORDER BY"; a (B) põe HAVING no filtro de linhas
+> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q1]]
 
 
 

@@ -455,7 +455,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
-- [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-10-05
+- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-05
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -795,13 +795,23 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 → **Erro judiciário, razoável duração do processo e proteção de dados** - art. 5º, LXXV, LXXVIII e LXXIX *(CF/88 EC 139, p. 16)*
 - O Estado <mark>indenizará</mark> o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença (LXXV).
-- A todos, <mark>no âmbito judicial e administrativo</mark>, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação (LXXVIII).
+- A todos, <mark>no âmbito judicial e administrativo</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">são assegurados a razoável duração do processo</mark> e os meios que garantam a celeridade de sua tramitação (LXXVIII).
 - É assegurado, nos termos da lei, o direito à <mark>proteção dos dados pessoais, inclusive nos meios digitais</mark> (LXXIX).
 
 > [!quote]- Texto literal: art. 5º, LXXVIII e LXXIX (CF/88 EC 139, p. 16)
 > LXXVIII – a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação;
 >
 > LXXIX – é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q32 (gab. E · preliminar)
+> **Trecho usado:** "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação (LXXVIII)."
+> **Como cobrou:** conceito — o trecho do acórdão define o princípio sem nomeá-lo; a certa é "(E) imediata, segundo a qual a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo"; (C) e (D) trocam a aplicabilidade por "mediata"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]]
+
+> [!tip]- Lupa de prova: princípio pelo efeito, aplicabilidade imediata
+> **O padrão:** a banca descreve o princípio pelo efeito e pede o dispositivo mais a aplicabilidade (mais de uma prova no heading)
+> **A armadilha:** (C)/(D) "mediata": todo direito fundamental do art. 5º tem aplicação imediata (§ 1º)
+> **Como resolver:** prazo razoável e celeridade = LXXVIII; direitos e garantias fundamentais têm aplicação imediata
 
 → **Aplicação imediata, rol aberto, tratados e TPI** - art. 5º, §§ 1º a 4º *(CF/88 EC 139, p. 16–17)*
 - As normas definidoras dos direitos e garantias fundamentais têm <mark>aplicação imediata</mark> (§ 1º).
@@ -1688,7 +1698,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
 
 *Concurso público (inciso I e jurisprudência), acumulação (XVI-XVII) e responsabilidade civil (§ 6º) já estão detalhados nos headings abaixo ("Agentes Públicos", "Acumulação Remunerada", "Responsabilidade Civil"); o mandato eletivo do servidor (art. 38) já está resumido no heading "Dos Servidores Públicos". Aqui vai o texto literal do caput e o restante dos incisos.*
 
@@ -1710,6 +1720,16 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 
 > [!info]- Ponte
 > - [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]: o art. 22, p.ú., I, da LRF ressalva a revisão geral do art. 37, X, da vedação dos 95%; a tese também está nas seções da LDO e de despesa com pessoal.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q30 (gab. D · preliminar)
+> **Trecho usado:** "XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na…"
+> **Como cobrou:** literalidade — a certa é "(D) a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q30]]
+
+> [!tip]- Lupa de prova: art. 37, XVIII: precedência do fisco
+> **O padrão:** o inciso XVIII volta como a alternativa certa entre trocas de outros incisos do art. 37 (mais de uma prova no heading)
+> **A armadilha:** (C) junta funções de confiança e cargos em comissão no mesmo percentual mínimo; (E) diz que a vedação de acumular não alcança cargo político
+> **Como resolver:** XVIII: precedência da administração fazendária; V: funções de confiança só para efetivos, cargos em comissão com percentual mínimo de carreira
 
 **Incisos que o callout acima não traz** *(CF/88 EC 139, p. 34–35)*
 - **I:** cargos, empregos e funções públicas acessíveis aos brasileiros que preencham os requisitos legais e, na forma da lei, aos estrangeiros. **II:** a investidura depende de <mark>aprovação prévia em concurso público</mark>, de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo, ressalvadas as nomeações para <mark>cargo em comissão declarado em lei de livre nomeação e exoneração</mark>.
@@ -2116,13 +2136,23 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - STJ: candidato nomeado após longo período não tem direito a indenização pelo tempo em que não trabalhou.
 
 ### Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 - A vedação de acumulação remunerada estende-se a toda a Administração Direta e Indireta (autarquias, fundações, empresas públicas, sociedades de economia mista), abrangendo cargos, empregos e funções.
-- Acumulação na ativa é vedada, exceto: 2 cargos de professor; 1 cargo de professor com outro de qualquer natureza (EC 138/2025); 2 cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas — exigidos compatibilidade de horários e respeito ao teto remuneratório para cada cargo separadamente.
+- Acumulação na ativa é vedada, exceto: 2 cargos de professor; <mark class="prova" style="background:rgba(0,170,170,0.28)">1 cargo de professor com outro de qualquer natureza (EC 138/2025)</mark>; 2 cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas — exigidos compatibilidade de horários e respeito ao teto remuneratório para cada cargo separadamente.
 - Aposentadoria pelo RGPS (INSS): vedada a acumulação de duas aposentadorias desse regime, mas isso não impede que o aposentado pelo RGPS ocupe um cargo público. Nos RPPS (servidores públicos), a acumulação de proventos é possível quando os cargos na ativa também seriam acumuláveis (ex.: dois cargos de professor). Pode-se acumular aposentadoria do RGPS com aposentadoria do RPPS.
 - Outras hipóteses de acumulação: vereador com seu cargo/emprego/função, havendo compatibilidade de horários (art. 38, III); juízes com cargo de magistério (art. 95, parágrafo único, I); membros do MP com função de magistério (art. 125, § 5º, II, "d"); profissionais de saúde das Forças Armadas com outro cargo privativo de saúde, com prevalência da atividade militar (art. 142, VIII); militares estaduais e distritais seguem as regras gerais de acumulação, com prevalência da atividade militar (art. 42, § 3º).
 - Cargo comissionado é de livre nomeação e exoneração, sem estabilidade.
 - Perda do cargo do servidor estável: sentença judicial transitada em julgado; processo administrativo com ampla defesa; avaliação periódica de desempenho (lei complementar, com ampla defesa); redução de despesa com pessoal, respeitada a ordem — primeiro reduzir em ao menos 20% cargos em comissão e funções de confiança, depois exonerar não estáveis, só então exonerar estável (motivado em ato normativo).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q31 (gab. A · preliminar)
+> **Trecho usado:** "Acumulação na ativa é vedada, exceto: 2 cargos de professor; 1 cargo de professor com outro de qualquer natureza (EC 138/2025); 2 cargos ou empregos…"
+> **Como cobrou:** troca de termo — a certa é "(A) lícita, qualquer que seja a natureza do outro cargo, desde que haja compatibilidade de horários, observados como limites remuneratórios o subsídio do Prefeito"; (C) e (E) trazem a redação anterior à EC 138/2025
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q31]]
+
+> [!tip]- Lupa de prova: professor + cargo de qualquer natureza
+> **O padrão:** a FCC cobrou a redação nova do art. 37, XVI, "b", e cruzou com o subteto municipal (padrão de 1 prova, não confirmado)
+> **A armadilha:** (C) "lícita, desde que o outro cargo seja de natureza técnico-científica" e (D) "observados… o subsídio dos Ministros do Supremo"
+> **Como resolver:** EC 138/2025: professor + outro de qualquer natureza; teto no Município = subsídio do Prefeito (art. 37, XI)
 
 ### Responsabilidade Civil do Estado (art. 37, § 6º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -2968,7 +2998,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Efeitos do controle difuso** — regra: **inter partes** (só vale para as partes daquele processo) e **ex tunc** (retroage à edição da norma, porque ela nunca foi válida). **Papel do Senado (art. 52, X):** depois de decisão **definitiva** do STF em controle difuso, o Senado pode suspender a execução da lei — mas a jurisprudência atual do STF (RE 955.227, tese da **"abstrativização/objetivação do controle difuso"**, também chamada de mutação constitucional do art. 52, X) entende que essa suspensão tem hoje efeito apenas de **publicidade**: a decisão do STF em controle difuso, uma vez consolidada, já produz efeitos **gerais** por si mesma, independentemente do ato do Senado.
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 > [!quote]- Texto literal: art. 102, caput e I, "a" (Planalto)
 > Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal.
@@ -2992,6 +3022,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
 - **ADC**: objeto é **só** lei ou ato normativo **federal** (não alcança lei estadual); pressupõe **controvérsia judicial relevante** sobre sua validade (não cabe "no vácuo").
 - Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q33 (gab. C · preliminar)
+> **Trecho usado:** "ADI: objeto é lei ou ato normativo federal ou estadual (nunca municipal — para isso existe a ADPF); cabível mesmo sem controvérsia judicial prévia."
+> **Como cobrou:** competência — lei municipal sobre arrecadação e multa das compensações; a certa é "(C) inconstitucional, no que se refere à arrecadação e à imposição de penalidades… cabendo… arguição de descumprimento de preceito fundamental"; a (D) troca a ADPF por ADI
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q33]]
 
 **ADI por omissão (§ 2º):** quando o vício não é uma lei que existe e contraria a CF, e sim a **falta** de lei que a CF exige — a decisão **não pode obrigar o Legislativo a legislar** (não há prazo para o Congresso, sob pena de violar a separação de poderes), mas, se a omissão for de **órgão administrativo**, o STF fixa **30 dias** para saná-la.
 
@@ -3263,12 +3298,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
     
 ### Dos Impostos dos Municípios (art. 156 da CF/1988)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3219?indice=1&materia=457)
 
 > [!quote]- Texto literal: art. 156, caput e § 1º (Planalto)
 > Art. 156. Compete aos Municípios instituir impostos sobre: I - propriedade predial e territorial urbana; II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição; III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar.
 > § 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, II, o imposto previsto no inciso I poderá: I - ser progressivo em razão do valor do imóvel; II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel; III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal (Incluído pela EC nº 132/2023).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q32 (gab. D · preliminar)
+> **Trecho usado:** "Texto literal: art. 156, caput e § 1º (Planalto)"
+> **Como cobrou:** literalidade — a certa é "(D) ter diferentes alíquotas, de acordo com a localização do imóvel, e ter sua base de cálculo atualizada pelo Poder Executivo"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]]
 
 **Mnemônico: IPTU · ITBI · ISS.**
 

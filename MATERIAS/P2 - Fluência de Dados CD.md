@@ -204,6 +204,11 @@ Caso da questão: representantes da Coordenadoria de Fiscalização, da Subsecre
 
 <mark style="background:#fff88f">Gestor de Dados</mark> é o rótulo mais comum para a responsabilidade e a prestação de contas pelos dados e pelos processos que garantem o controle eficaz e o uso dos ativos de dados. Pode ser formalizado por cargos e descrições de trabalho, ou ser uma função menos formal, exercida por pessoas que ajudam a organização a obter valor dos dados. *Custodiante* e *fiduciário* costumam ser sinônimos de quem exerce funções semelhantes.
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q12 (gab. D · preliminar)
+> **Trecho usado:** "Gestor de Dados é o rótulo mais comum para a responsabilidade e a prestação de contas pelos dados e pelos processos que garantem o controle…"
+> **Como cobrou:** conceito — a certa é "(D) nomear proprietários de dados nas áreas finalísticas, aprovar a definição corporativa e suas regras de qualidade e acompanhar indicadores de conformidade"
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q12]]
+
 - Gerenciam ativos de dados **em nome de outros** e no melhor interesse da organização (McGilvray, 2008).
 - Representam os interesses de **todas as partes interessadas** e adotam perspectiva empresarial, para que os dados sejam de alta qualidade e usados com eficácia.
 - Os eficazes são responsáveis e prestam contas pelas atividades de governança de dados e dedicam parte do tempo a elas.
@@ -249,6 +254,11 @@ Erro que cometi: não percebi o reducionismo do enunciado.
 #### Dimensões de qualidade de dados
 
 Item CORRETO: a qualidade de dados é tratada como <mark style="background:#fff88f">disciplina multidimensional</mark>, cujas dimensões (como acurácia, completude, consistência, tempestividade e unicidade) devem ser definidas e medidas com base nos **requisitos e na criticidade do negócio**. Uma dimensão serve para definir resultados da avaliação inicial da qualidade dos dados. São definidas **quatro categorias de dimensões**, e cada uma tem várias dimensões, entre elas as citadas.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q14 (gab. C · preliminar)
+> **Trecho usado:** "Item CORRETO: a qualidade de dados é tratada como disciplina multidimensional, cujas dimensões (como acurácia, completude, consistência, tempestividade e unicidade) devem ser definidas e medidas…"
+> **Como cobrou:** conceito — a certa é "(C) estabelecer regras de validação, correspondência e precedência, homologar dados com as áreas responsáveis, sanear registros e monitorar indicadores de qualidade cadastral"
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q14]]
 
 #### Quality by Design (QbD)
 

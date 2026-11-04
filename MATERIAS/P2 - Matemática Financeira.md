@@ -416,7 +416,7 @@ onde:
 > **Como cobrou:** cálculo — a certa diz: "R$ 4.400,00"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q35]]
 ## - Taxas Efetivas, Nominais e Equivalentes;
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 **TAXAS**
 
@@ -435,6 +435,11 @@ EXEMPLO
 A⚡**Q****uestão [#1896855](https://www.tecconcursos.com.br/questoes/1896855)**  mostra o cálculo do juros simples aliado da interpretação da taxa de juros proporcionais. 
 
 **2. TAXAS EQUIVALENTES**
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q16 (gab. E · preliminar)
+> **Trecho usado:** "2. TAXAS EQUIVALENTES"
+> **Como cobrou:** cálculo — 3% a.t. contra 12,55% a.a.; a certa é "(E) … as taxas são equivalentes, visto que 3% ao trimestre resulta em, aproximadamente, 12,55% ao ano"; a (C) usa a taxa proporcional, 12%
+> **Lastro:** PDF p. 5 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q16]]
 
 - Duas taxas são ditas equivalentes quando, aplicadas a um mesmo capital inicial, pelo mesmo prazo, produzem o mesmo montante. 
 - No regime simples, taxas proporcionais são equivalentes, portanto, para se achar a taxa equivalente, basta usar regra de três.
@@ -671,11 +676,12 @@ Muitas vezes, questões disponibilizam os fatores para possibilitar as resoluç
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior.</mark> 
 - Os juros e as prestações formam progressões aritméticas decrescentes de razão (−i.A)(−i.A).
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q18 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q76 (gab. B · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q18 (gab. E · preliminar) e IBAM 2026 · Guarulhos · Q18 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q76 (gab. B · preliminar)
 > **Trecho usado:** "O juro pago em cada prestação é calculado incidindo a taxa de juros sobre o saldo devedor do período anterior."
+> **Q18 (ISS Manaus, 2026) — como cobrou:** conceito — a certa é "(E) na primeira parcela, o valor cobrado a título de juros será exatamente o mesmo (R$ 1.200,00) em ambos os sistemas"; a (B) inverte a comparação da 1ª prestação
 > **Como cobrou:** cálculo — "financiamento de R$ 120.000,00 para pagamento em 6 prestações mensais pelo Sistema de Amortização Constante (SAC), com taxa de juros de 2% ao mês incidente sobre o saldo devedor antes de cada amortização… qual será o valor da terceira prestação?". A certa é "(B) R$ 21.600,00": amortização de 20.000 (120.000 / 6) + juros de 2% sobre o saldo de 80.000 (1.600).
 > **Como cobrou:** cálculo — SAC, 60 prestações a 3% ao mês e 1ª prestação de R$ 5.600; a certa é «(B) R$ 5.060,00»
-> **Lastro:** PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q18]] · PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q76]]
+> **Lastro:** Q18: PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q18]] · PDF p. 10 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q18]] · PDF p. 20 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q76]]
 
 > [!tip]- Lupa de prova: SAC, prestação de um mês específico
 > **O padrão:** a questão pede uma prestação intermediária (a 3ª de 6), não a primeira; o SAC já tinha caído em São Vicente Q18 e volta em Guarulhos Q18 (o distrator de contar o período errado é padrão de 1 prova, não confirmado).

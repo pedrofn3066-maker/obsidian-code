@@ -949,11 +949,16 @@ O texto vigente traz a redação da **Lei 14.112/2020** em vários artigos (como
 > § 8º Aplica-se à recuperação extrajudicial, desde o respectivo pedido, a suspensão de que trata o art. 6º desta Lei, exclusivamente em relação às espécies de crédito por ele abrangidas, e somente deverá ser ratificada pelo juiz se comprovado o quórum inicial exigido pelo § 7º deste artigo.
 
 ### Crimes falimentares
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O Capítulo VII traz os crimes em espécie (arts. 168 a 178), as disposições comuns (179 a 182) e o procedimento penal (183 a 188).
-- **Fraude a credores** (art. 168): praticar, antes ou depois da sentença que decretar a falência, conceder a recuperação judicial ou homologar a extrajudicial, ato fraudulento de que resulte ou possa resultar prejuízo aos credores, com o fim de obter ou assegurar vantagem indevida. Pena de **reclusão de 3 a 6 anos e multa**. A pena aumenta de <span class="g-num">1/6 a 1/3</span> se o agente elabora escrituração ou balanço com dados inexatos, omite lançamento, destrói dados contábeis, simula a composição do capital social ou destrói os documentos contábeis obrigatórios (§ 1º), e de <span class="g-num">1/3 até metade</span> se manteve recursos paralelamente à contabilidade exigida, inclusive violando o art. 6º-A (§ 2º). Respondem também contadores, técnicos contábeis e auditores que concorrerem para o crime (§ 3º).
+- **Fraude a credores** (art. 168): <mark class="prova" style="background:rgba(0,170,170,0.28)">praticar, antes ou depois da sentença que decretar a falência, conceder a recuperação judicial</mark> ou homologar a extrajudicial, ato fraudulento de que resulte ou possa resultar prejuízo aos credores, com o fim de obter ou assegurar vantagem indevida. Pena de **reclusão de 3 a 6 anos e multa**. A pena aumenta de <span class="g-num">1/6 a 1/3</span> se o agente elabora escrituração ou balanço com dados inexatos, omite lançamento, destrói dados contábeis, simula a composição do capital social ou destrói os documentos contábeis obrigatórios (§ 1º), e de <span class="g-num">1/3 até metade</span> se manteve recursos paralelamente à contabilidade exigida, inclusive violando o art. 6º-A (§ 2º). Respondem também contadores, técnicos contábeis e auditores que concorrerem para o crime (§ 3º).
 - Os arts. 169 a 188 não foram resumidos nesta rodada.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q52 (gab. A · preliminar)
+> **Trecho usado:** "Fraude a credores (art. 168): praticar, antes ou depois da sentença que decretar a falência, conceder a recuperação judicial ou homologar a extrajudicial, ato fraudulento…"
+> **Como cobrou:** literalidade — "antes ou depois da sentença"; a certa é "(A) as condutas fraudulentas praticadas por Atena antes da concessão da recuperação judicial podem, em tese, caracterizar crime… condição objetiva de punibilidade"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q52]]
 
 *(Lei 11.101/2005, art. 168; l.6367)*
 
@@ -1365,13 +1370,18 @@ O Título II do Livro de Direito de Empresa trata da **sociedade**. A ordem do C
 Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.102 a 1.112) e a sociedade dependente de autorização (1.123 a 1.141). A sociedade anônima tem só dois artigos no Código (1.088 e 1.089); o resto é a Lei 6.404/76 (Bloco D, ainda não escrito).
 
 ### Sociedade: disposições gerais e personalidade jurídica
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Contrato de sociedade** (art. 981): celebram-no as pessoas que reciprocamente se obrigam a contribuir, **com bens ou serviços**, para o exercício de atividade econômica e a **partilha dos resultados**. A atividade pode se restringir a um ou mais negócios determinados.
 - **Empresária × simples** (art. 982): é <span class="g-comp">empresária</span> a sociedade cujo objeto é atividade própria de empresário sujeito a registro (art. 967); as demais são <span class="g-comp">simples</span>. Independentemente do objeto, a **sociedade por ações é empresária** e a **cooperativa é simples** (parágrafo único).
 - **Tipos** (art. 983): a sociedade empresária deve se constituir segundo um dos tipos dos arts. 1.039 a 1.092; a simples pode adotar um deles ou se subordinar às normas próprias. Ressalvam-se a conta de participação, a cooperativa e as leis especiais que imponham um tipo.
 - **Sociedade rural** (art. 984): a sociedade de objeto próprio de empresário rural, constituída ou transformada segundo um tipo de sociedade empresária, pode pedir inscrição no Registro Público de Empresas Mercantis e fica, depois de inscrita, **equiparada à empresária** para todos os efeitos.
 - **Personalidade** (art. 985): <mark style="background:#fff88f">a sociedade adquire personalidade jurídica com a inscrição, no registro próprio, dos seus atos constitutivos</mark> (arts. 45 e 1.150).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q42 (gab. B · preliminar)
+> **Trecho usado:** "Personalidade (art. 985): a sociedade adquire personalidade jurídica com a inscrição, no registro próprio, dos seus atos constitutivos (arts. 45 e 1.150)."
+> **Como cobrou:** literalidade — a certa é "(B) A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos"; a (A) inverte S.A. e cooperativa
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q42]]
 
 *(Código Civil, arts. 981 a 985; l.6966)*
 
@@ -2186,13 +2196,18 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > **O erro clássico:** dizer que a autorização judicial é dispensada, que o sócio incapaz pode administrar, ou que basta integralizar parte do capital; e esquecer que a aprovação do gerente pelo juiz **não exime** o representante.
 
 ### Regime de bens e atos do empresário casado
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Sociedade entre cônjuges** (art. 977): é facultado aos cônjuges contratar sociedade, entre si ou com terceiros, **desde que não casados** no regime da comunhão universal de bens ou no da separação obrigatória.
-- **Imóveis da empresa** (art. 978): o empresário casado pode, **sem outorga conjugal**, qualquer que seja o regime de bens, **alienar os imóveis** que integrem o patrimônio da empresa ou gravá-los de ônus real.
+- **Imóveis da empresa** (art. 978): o empresário casado pode, **<mark class="prova" style="background:rgba(0,170,170,0.28)">sem outorga conjugal</mark>**, qualquer que seja o regime de bens, **alienar os imóveis** que integrem o patrimônio da empresa ou gravá-los de ônus real.
 - **Arquivamento na Junta** (art. 979): além do Registro Civil, são arquivados e averbados no Registro Público de Empresas Mercantis os **pactos e declarações antenupciais** do empresário e o título de doação, herança ou legado de bens clausulados de incomunicabilidade ou inalienabilidade.
 - **Separação** (art. 980): a sentença que decretar ou homologar a separação judicial do empresário e o ato de reconciliação **não podem ser opostos a terceiros** antes de arquivados e averbados no Registro Público de Empresas Mercantis.
 - O art. 980-A (empresa individual de responsabilidade limitada) foi **revogado** pela Lei 14.382/2022.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q37 (gab. E · preliminar)
+> **Trecho usado:** "Imóveis da empresa (art. 978): o empresário casado pode, sem outorga conjugal, qualquer que seja o regime de bens, alienar os imóveis que integrem o…"
+> **Como cobrou:** literalidade — a certa é "(E) O empresário casado pode, sem necessidade de outorga conjugal, qualquer que seja o regime de bens, alienar os imóveis que integrem o patrimônio da empresa"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q37]]
 
 ⚠️ O art. 978 **dispensa** a outorga conjugal para alienar imóvel da empresa, em qualquer regime; já o art. 977 **veda** a sociedade entre cônjuges em dois regimes específicos. São regras diferentes sobre cônjuges, e cada uma tem o seu ponto de troca.
 

@@ -230,7 +230,7 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 ![[Pasted image 20260823125124.png]]
 
 ## - Controle da administração pública no direito brasileiro.
-- [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-25
+- [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-25
 
 **Conceito**: conjunto de mecanismos jurídicos e administrativos de fiscalização e correção da atuação estatal, para assegurar que a Administração observe a **legalidade** (e a juridicidade, em sentido amplo — princípios) e persiga o **interesse público** (mérito).
 
@@ -372,6 +372,11 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 
 > [!info]- Ponte
 > - Remédios na nota de Constitucional: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Mandado de Injunção]], [[P1 - Direito Constitucional#-Habeas Data]] e [[P1 - Direito Constitucional#-Ação Popular]].
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q29 (gab. A · preliminar)
+> **Trecho usado:** "Ação civil pública | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc."
+> **Como cobrou:** exceção — pede o que NÃO cabe; a certa é "(A) ação civil pública para veicular pretensões relativas a tributos"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]
 
 - #jurisprudencia 
 - <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados. *(RE 684.612, STF; o Guruja Bizu, p. 5, chama o julgado de Tema 220: conferir o número do tema.)*
@@ -3715,7 +3720,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - caso a seguradora não assuma a execução do contrato, pagará a integralidade da importância segurada indicada na apólice.
 
 ### Alocação de riscos e prerrogativas (arts. 103 e 104)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Art. 103 — matriz de alocação de riscos:** o contrato <span class="g-cond">pode</span> identificar os riscos previstos e presumíveis e prever matriz que os aloque entre contratante e contratado (assumidos pelo setor público, pelo privado ou compartilhados). § 1º: a alocação considera a natureza do risco, o beneficiário das prestações e a capacidade de cada setor para melhor gerenciá-lo. § 2º: os riscos com cobertura de seguradoras são <mark style="background:#fff88f">preferencialmente transferidos ao contratado</mark>. § 3º: a alocação é quantificada para projetar os custos no valor estimado. § 4º: a matriz define o <mark style="background:#fff88f">equilíbrio econômico-financeiro inicial</mark> diante de eventos supervenientes e é observada na solução de pleitos. § 5º: atendidas as condições do contrato e da matriz, o equilíbrio é mantido e as partes renunciam aos pedidos de restabelecimento ligados aos riscos assumidos, <span class="g-cond">exceto</span> (I) alterações unilaterais da Administração (art. 124, I) e (II) aumento ou redução, por lei superveniente, dos tributos diretamente pagos pelo contratado em razão do contrato. § 6º: podem ser usados métodos e padrões de entidades públicas e privadas, e os ministérios e secretarias supervisores podem definir parâmetros. *(PDF p.3)*
 - **Art. 104 — prerrogativas da Administração:** (I) <mark style="background:#fff88f">modificar unilateralmente</mark> o contrato, para adequá-lo ao interesse público, respeitados os direitos do contratado; (II) <mark style="background:#fff88f">extingui-lo unilateralmente</mark>, nos casos da lei; (III) fiscalizar a execução; (IV) aplicar sanções motivadas pela inexecução total ou parcial; (V) ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto, em (a) risco à prestação de serviços essenciais e (b) necessidade de acautelar apuração administrativa de faltas contratuais, inclusive após a extinção. § 1º: <span class="g-cond">as cláusulas econômico-financeiras e monetárias não podem ser alteradas sem prévia concordância do contratado</span>. § 2º: na modificação unilateral do inciso I, as cláusulas econômico-financeiras são revistas para manter o equilíbrio. *(PDF p.3)*
@@ -3762,6 +3767,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato.
 > § 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado.
 > § 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "II - ao aumento ou à redução, por legislação superveniente, dos tributos diretamente pagos pelo contratado em decorrência do contrato."
+> **Como cobrou:** exceção — a certa é "(C) impõe a revisão do equilíbrio contratual na hipótese de desoneração tributária com comprovada repercussão sobre os preços contratados"; a (D) aplica a renúncia do § 5º ao risco tributário, que o inciso II ressalva
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]]
 
 ### Duração e execução dos contratos (arts. 105 a 123)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3911,7 +3921,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. Salvo disposição legal ou cláusula contratual que estabeleça prazo específico, concluída a instrução do requerimento, a Administração terá o prazo de 1 (um) mês para decidir, admitida a prorrogação motivada por igual período.
 
 ### Alteração dos contratos e dos preços (arts. 124 a 136)
-- [x] status [dom:: 2.5] [peso:: 2] [prova:: 1] ✅ 2026-10-02
+- [x] status [dom:: 2.5] [peso:: 2] [prova:: 2] ✅ 2026-10-02
 
 - **Art. 124 — hipóteses de alteração (com justificativas):** (I) <mark style="background:#fff88f">unilateralmente</mark> pela Administração: (a) modificação do projeto ou das especificações, para melhor adequação técnica; (b) modificação do valor contratual por acréscimo ou diminuição quantitativa do objeto, nos limites da lei; (II) <mark style="background:#fff88f">por acordo entre as partes</mark>: (a) substituição da garantia de execução; (b) modificação do regime de execução ou do modo de fornecimento, por verificação técnica da inaplicabilidade dos termos originários; (c) modificação da forma de pagamento por circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a antecipação sem a contraprestação; (d) restabelecimento do equilíbrio econômico-financeiro inicial em caso de força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, que inviabilizem a execução, <span class="g-cond">respeitada a repartição objetiva de risco do contrato</span>. § 1º: se as alterações em obras e serviços de engenharia decorrerem de falhas de projeto, ensejam apuração de responsabilidade do responsável técnico e o ressarcimento dos danos. § 2º: a alínea "d" vale para engenharia quando a execução for obstada pelo atraso em desapropriação, desocupação, servidão administrativa ou licenciamento ambiental, por circunstâncias alheias ao contratado. *(Lei 14.133/2021, PDF p.3)*
 - **Arts. 125 e 126 — limites:** nas alterações unilaterais do art. 124, I, o contratado é obrigado a aceitar, nas mesmas condições, acréscimos ou supressões de até <span class="g-num">25%</span> do valor inicial atualizado do contrato; na reforma de edifício ou de equipamento, o limite para os <mark style="background:#fff88f">acréscimos</mark> é de <span class="g-num">50%</span>. Art. 126: as alterações unilaterais <span class="g-cond">não podem transfigurar o objeto</span> da contratação. *(PDF p.3)*
@@ -4018,6 +4028,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > II - atualizações, compensações ou penalizações financeiras decorrentes das condições de pagamento previstas no contrato;
 > III - alterações na razão ou na denominação social do contratado;
 > IV - empenho de dotações orçamentárias.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "Art. 134. Os preços contratados serão alterados, para mais ou para menos, conforme o caso, se houver, após a data da apresentação da proposta, criação,…"
+> **Como cobrou:** exceção — a certa é "(C) impõe a revisão do equilíbrio contratual na hipótese de desoneração tributária com comprovada repercussão sobre os preços contratados"; a (D) aplica a renúncia do § 5º ao risco tributário, que o inciso II ressalva
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]]
+
+> [!tip]- Lupa de prova: matriz de riscos não alcança o tributo superveniente
+> **O padrão:** o enunciado põe lado a lado o art. 134 (preço sobe ou desce com tributo novo) e a renúncia do art. 103, § 5º (padrão de 1 prova, não confirmado)
+> **A armadilha:** (D) "a alocação do risco de aumento da carga tributária ao contratado na matriz de riscos implica renúncia ao pedido de restabelecimento do equilíbrio econômico-financeiro"
+> **Como resolver:** o § 5º considera mantido o equilíbrio e afasta o pedido, **exceto** (I) alteração unilateral e (II) aumento ou redução, por lei superveniente, de tributo pago pelo contratado; nesse caso vale o art. 134, para mais ou para menos
 
 ### Hipóteses de extinção dos contratos (arts. 137 a 139)
 - [x] status [dom:: 2.5] [peso:: 2] ✅ 2026-10-02
@@ -4822,7 +4842,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - ⚠️ **Gabarito desatualizado no próprio bloco:** uma questão (p. 173–174) dá como certa a nulidade da condenação "por tipo diverso daquele definido na petição inicial" (art. 17, § 10-F, I), mas o PDF registra que as ADIs 7156 e 7236 declararam esse inciso inconstitucional (p. 92). Item com essa redação hoje tende a estar errado.
 
 ### Conceito, natureza e dolo (art. 1º)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Base constitucional:** o art. 37, § 4º, da CF liga a improbidade à suspensão dos direitos políticos, à perda da função pública, à indisponibilidade dos bens e ao ressarcimento ao erário, "na forma e gradação previstas em lei, sem prejuízo da ação penal cabível". A Lei 8.429/1992 é <mark style="background:#fff88f">lei nacional</mark>: alcança União, estados, DF e municípios (Estratégia, Improbidade, p. 3–5).
 - **Conceito legal (art. 1º):** são atos de improbidade as <mark style="background:#fff88f">condutas dolosas tipificadas nos arts. 9º, 10 e 11</mark>, ressalvados tipos de leis especiais; violam a probidade na organização do Estado e no exercício de suas funções e a integridade do patrimônio público e social (Estratégia, Improbidade, p. 6).
@@ -4842,6 +4862,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 | Revogação do art. 11, I (e II) | — | retroage | ARE 1.484.966/PR-AgR (STF); AgInt no AREsp 2.380.545-SP |
 | Fim do enquadramento genérico no caput do art. 11 | — | retroage | PDF, p. 19 |
 | Prejuízo efetivo no art. 10 | — | aplica-se aos processos em curso | REsp 1.929.685-TO (27/8/2024) |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q53 (gab. C · preliminar)
+> **Trecho usado:** "Fim da modalidade culposa | não retroage (nem na execução das penas) | retroage; o juiz verifica se houve dolo | Tema 1.199 (ARE 843.989,…"
+> **Como cobrou:** jurisprudência — três situações num caso; a certa é "(C) Zeus poderá, em tese, responder pelo crime previsto no art. 19… Já a condenação definitiva de Tirésias por improbidade culposa não é desconstituída automaticamente… Tema 1.199"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q53]]
 
 *Fonte do quadro: Estratégia, Improbidade, p. 15–19, 121.*
 
@@ -4871,7 +4896,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: a FCC cobrou exatamente a definição de dolo do § 2º.
 
 ### Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 - **Sujeitos passivos (art. 1º, §§ 5º a 7º):** (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade econômica; (b) entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; (c) entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, ⚠️ com o ressarcimento <mark style="background:#fff88f">limitado à repercussão do ilícito sobre a contribuição dos cofres públicos</mark>. Exemplo do PDF: a entidade recebeu R$ 10 milhões públicos e R$ 15 milhões privados e os dirigentes desviaram R$ 20 milhões; o ressarcimento pela LIA para em R$ 10 milhões. Entram aí Sistema S, OS e Oscip (Estratégia, Improbidade, p. 20–21). O sujeito passivo pode propor a ação como "pessoa jurídica interessada" (Estratégia, Improbidade, p. 20).
 - **Agente público (art. 2º):** conceito amplo: agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades do art. 1º (exemplos do PDF: mesário, estagiário, temporário, dirigente de paraestatal) (Estratégia, Improbidade, p. 23–25).
@@ -4895,6 +4920,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Terceiro Setor (OS, OSCIP, OSC, ...)]]: OS, Oscip e OSC são as entidades dos §§ 6º e 7º e os parceiros do parágrafo único do art. 2º.
 > - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: heading ainda vazio; é a lei que prevalece sobre a LIA para a PJ (art. 3º, § 2º).
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: agente e particular na mesma contratação; a certa exigia dolo dos dois.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q28 (gab. E · preliminar)
+> **Trecho usado:** "Sujeitos passivos (art. 1º, §§ 5º a 7º): (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade…"
+> **Como cobrou:** conceito — a certa é "(E) não havia obrigatoriedade de realização de licitação pela Organização Social, mas a conduta fiscalizada é enquadrável como ato de improbidade"; a (D) tira a pessoa jurídica do polo passivo
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q28]]
 
 ### Enriquecimento ilícito (art. 9º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5086,14 +5116,19 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o julgamento de contas pelo Tribunal de Contas, que o art. 21, II, declara irrelevante para a sanção.
 
 ### Apuração e ação de improbidade (arts. 14 a 18-A)
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
 **Apuração administrativa e pelo MP**
 
 - **Representação (art. 14):** qualquer pessoa pode representar à autoridade administrativa, por escrito ou reduzida a termo e assinada, com a qualificação do representante, as informações sobre o fato e a autoria e a indicação das provas. ⚠️ A anônima é rejeitada, mas a Administração pode usar o conteúdo numa apuração preliminar reservada e agir de ofício. A rejeição fundamentada não impede representar ao MP (art. 22). Atendidos os requisitos, a apuração é obrigatória, pelo rito disciplinar aplicável ao agente (Estratégia, Improbidade, p. 86–87).
 - **Arts. 15 e 7º:** a comissão processante dá conhecimento ao MP e ao Tribunal ou Conselho de Contas, que podem designar representante para acompanhar; havendo indícios, a autoridade representa ao MP (Estratégia, Improbidade, p. 87).
-- **Art. 19:** é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia, Improbidade, p. 88).
+- **Art. 19:** <mark class="prova" style="background:rgba(0,170,170,0.28)">é crime representar contra quem o autor sabe inocente</mark> (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia, Improbidade, p. 88).
 - **Art. 22:** o MP pode instaurar inquérito civil ou procedimento assemelhado e requisitar inquérito policial, de ofício, a requerimento de autoridade administrativa ou por representação; o investigado pode se manifestar por escrito e juntar documentos (Estratégia, Improbidade, p. 88).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q53 (gab. C · preliminar)
+> **Trecho usado:** "Art. 19: é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia,…"
+> **Como cobrou:** jurisprudência — três situações num caso; a certa é "(C) Zeus poderá, em tese, responder pelo crime previsto no art. 19… Já a condenação definitiva de Tirésias por improbidade culposa não é desconstituída automaticamente… Tema 1.199"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q53]]
 
 **A ação**
 

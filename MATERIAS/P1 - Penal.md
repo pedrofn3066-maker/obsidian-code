@@ -1290,14 +1290,14 @@ A punibilidade consubstancia a consequência jurídica ordinária do fato típic
 
 A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - antes do trânsito em julgado para a acusação) e prescrição da pretensão executória (PPE - após o trânsito em julgado).
 
-- **Tabela geral da PPP em abstrato (art. 109 do CP):** Regula-se pelo limite máximo da pena privativa de liberdade cominada em abstrato ao tipo penal:
+- **Tabela geral da PPP em abstrato (art. 109 do CP):** Regula-se pelo <mark style="background:rgba(255,0,0,0.25)">limite máximo da pena privativa de liberdade cominada em abstrato</mark> ao tipo penal:
 
 | Pena máxima cominada em abstrato | Prazo prescricional (art. 109 do CP) |
 | :--- | :--- |
 | Superior a 12 anos | **20 anos** (inciso I) |
 | Superior a 8 anos e até 12 anos | **16 anos** (inciso II) |
 | Superior a 4 anos e até 8 anos | **12 anos** (inciso III) |
-| Superior a 2 anos e até 4 anos | **8 anos** (inciso IV) |
+| <mark style="background:rgba(255,0,0,0.25)">Superior a 2 anos e até 4 anos</mark> | **8 anos** (inciso IV) |
 | Igual a 1 ano ou, sendo superior, não excede a 2 anos | **4 anos** (inciso V) |
 | Inferior a 1 ano | **3 anos** (inciso VI, redação dada pela Lei 12.234/2010) |
 
@@ -1334,11 +1334,11 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > VI - pela retratação do agente, nos casos em que a lei a admite;
 > IX - pelo perdão judicial, nos casos previstos em lei.
 > 
-> Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1o do art. 110 deste Código, regula-se pelo máximo da pena privativa de liberdade cominada ao crime, verificando-se:
+> Art. 109. A prescrição, antes de transitar em julgado a sentença final, salvo o disposto no § 1o do art. 110 deste Código, regula-se pelo <mark style="background:rgba(255,0,0,0.25)">máximo da pena privativa de liberdade cominada ao crime</mark>, verificando-se:
 > I - em vinte anos, se o máximo da pena é superior a doze;
 > II - em dezesseis anos, se o máximo da pena é superior a oito anos e não excede a doze;
 > III - em doze anos, se o máximo da pena é superior a quatro anos e não excede a oito;
-> IV - em oito anos, se o máximo da pena é superior a dois anos e não excede a quatro;
+> IV - em oito anos, se o máximo da pena é <mark style="background:rgba(255,0,0,0.25)">superior a dois anos e não excede a quatro</mark>;
 > V - em quatro anos, se o máximo da pena é igual a um ano ou, sendo superior, não excede a dois;
 > VI - em 3 (três) anos, se o máximo da pena é inferior a 1 (um) ano.
 > 
@@ -1856,7 +1856,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > § 1º Os efeitos de que trata este artigo não são automáticos, devendo ser motivadamente declarados na sentença pelo juiz, mas independem de pedido expresso da acusação, observado o disposto no inciso III do § 2º deste artigo.
 
 ### Peculato (arts. 312 e 313 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 312, caput (peculato-apropriação e peculato-desvio):** o funcionário público **apropria-se** (fica com o bem como seu) ou **desvia** (dá-lhe destino diverso) de dinheiro, valor ou qualquer outro bem móvel, público ou particular, **de que tem a posse em razão do cargo**, em proveito próprio ou alheio. O bem pode ser particular, desde que esteja sob a guarda do funcionário por causa da função.
 - **§ 1º (peculato-furto):** o funcionário que **não tem a posse** do bem, mas o **subtrai**, ou concorre para que seja subtraído, **valendo-se da facilidade** que a qualidade de funcionário lhe proporciona, incorre na mesma pena.
@@ -1908,6 +1908,11 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Art. 313 - Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem:
 >
 > Pena - reclusão, de um a quatro anos, e multa.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q51 (gab. E · preliminar)
+> **Trecho usado:** "Art. 312 - Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão…"
+> **Como cobrou:** conceito — a certa é "(E) praticou, em tese, o crime de corrupção passiva… sendo irrelevante, para a consumação, que não tenha praticado o ato de ofício… além disso, praticou peculato-desvio"
+> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q51]]
 
 ### Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -1970,7 +1975,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
 
 ### Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
 
 - **Art. 316, caput (concussão):** o funcionário **exige**, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida. A doutrina vê na exigência a imposição do peso do cargo (doutrina, sem lastro em lei). Crime formal: consuma-se com a exigência, e o recebimento é exaurimento (ver [[#Consumação e exaurimento]]).
 - **§ 1º (excesso de exação):** o funcionário exige **tributo ou contribuição social** que sabe ou deveria saber indevido, ou, quando devido, emprega na cobrança meio vexatório ou gravoso que a lei não autoriza. Pena de reclusão de 3 a 8 anos e multa, maior que a do caput.
@@ -2041,6 +2046,16 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > § 2º - Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem:
 >
 > Pena - detenção, de três meses a um ano, ou multa.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q51 (gab. E · preliminar)
+> **Trecho usado:** "Art. 317 - Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em…"
+> **Como cobrou:** conceito — a certa é "(E) praticou, em tese, o crime de corrupção passiva… sendo irrelevante, para a consumação, que não tenha praticado o ato de ofício… além disso, praticou peculato-desvio"
+> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q51]]
+
+> [!tip]- Lupa de prova: corrupção passiva é formal
+> **O padrão:** solicitar, receber ou aceitar promessa consuma o art. 317; a banca tira o ato de ofício para testar a consumação (mais de uma prova no heading)
+> **A armadilha:** (A) "corrupção passiva apenas na forma tentada, pois a vantagem não foi integralmente recebida"
+> **Como resolver:** art. 317: solicitar ou receber, ainda que fora da função, mas em razão dela; o ato de ofício só agrava a pena (§ 1º)
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -2498,13 +2513,18 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - [ ] status [dom:: 1] [peso:: 2]
 
 ### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2]
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
 - **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
 - ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e todos os incisos do art. 2º são crimes formais e independem de lançamento definitivo.
 - **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; II - deixar de recolher tributo descontado ou cobrado na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
 - **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
 - Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q50 (gab. B · preliminar)
+> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
+> **Como cobrou:** jurisprudência — caso longo com omissão de vendas, nota não emitida e ICMS não recolhido; a certa é a (B), que junta SV 24, art. 1º, V, formal e contumácia no art. 2º, II
+> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q50]]
 
 | Inciso | Art. 1º — reclusão de 2 a 5 anos, e multa (material, salvo V) | Art. 2º — detenção de 6 meses a 2 anos, e multa (formal) |
 | --- | --- | --- |

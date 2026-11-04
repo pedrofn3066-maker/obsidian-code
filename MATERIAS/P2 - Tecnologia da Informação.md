@@ -70,14 +70,19 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 - [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-18
 
 #### 1. Resumo Teórico 
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
+- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 
 A Segurança da Informação (SI) é um conjunto de práticas, políticas, procedimentos e controles que visam proteger os ativos de informação de uma organização contra diversas ameaças. O objetivo é garantir a continuidade dos negócios, minimizar os riscos e maximizar o retorno sobre os investimentos e as oportunidades.
 
-A literatura fala na "trindade" **CID** (confidencialidade, integridade, disponibilidade). Se um dos princípios é desrespeitado, houve incidente de segurança. <mark>Não existe hierarquia entre os princípios</mark>, embora a figura usual seja uma pirâmide. *(Estratégia, Segurança da Informação, p. 5)*
+A literatura fala na "trindade" **CID** (<mark class="prova" style="background:rgba(0,170,170,0.28)">confidencialidade, integridade, disponibilidade</mark>). Se um dos princípios é desrespeitado, houve incidente de segurança. <mark>Não existe hierarquia entre os princípios</mark>, embora a figura usual seja uma pirâmide. *(Estratégia, Segurança da Informação, p. 5)*
 
 > [!quote]- Texto literal: Decreto 9.637/2018, Política Nacional de Segurança da Informação, como citado no PDF (Estratégia, Segurança da Informação, p. 5)
 > "Assegurar a disponibilidade, integridade, a confidencialidade e a autenticidade da informação a nível nacional. Para os fins do disposto neste Decreto, a segurança da informação abrange: I – a segurança cibernética; II – a defesa cibernética; III – a segurança física e a proteção de dados organizacionais; e IV – as ações destinadas a assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação".
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q18 (gab. D · preliminar)
+> **Trecho usado:** "A literatura fala na "trindade" CID (confidencialidade, integridade, disponibilidade). Se um dos princípios é desrespeitado, houve incidente de segurança. Não existe hierarquia entre os princípios,…"
+> **Como cobrou:** conceito — três incidentes; a certa é "(D) confidencialidade; disponibilidade; integridade"
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q18]]
 
 > [!warning]- Pendência do texto literal
 > O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, sem indicar os artigos. Antes de citar número de artigo, conferir no texto oficial do Decreto 9.637/2018.

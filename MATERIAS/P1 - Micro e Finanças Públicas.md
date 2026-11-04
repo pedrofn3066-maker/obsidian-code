@@ -112,7 +112,7 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 > [[#Custos]] — a linha de isocusto da firma (inclinação −w/r) é o análogo da restrição orçamentária.
     
 ### Preferências e Curvas de Indiferença
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1618?indice=1&materia=1605)
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (preferências, p. 19).*
@@ -169,6 +169,11 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 
 > [!info]- Ponte
 > [[#Produção]] — a função min(K, L) é a mesma Leontief da firma, e a Cobb-Douglas também aparece na função de produção. [[#-Restrição Orçamentária]] — a TMS só iguala a razão de preços no equilíbrio.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q86 (gab. A · preliminar)
+> **Trecho usado:** "Lupa: Cobb-Douglas e a fatia da renda"
+> **Como cobrou:** cálculo — a certa é "(A) x = 10 e y = 20"
+> **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q86]]
     
 ### Equilíbrio do Consumidor
 - [ ] status [dom:: 2] [peso:: 2]
@@ -199,14 +204,19 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 > [[#Custos]] — a minimização de custos da firma tem a mesma tangência (isoquanta com isocusto; PMgL/w = PMgK/r). [[#Efeitos econômicos da tributação sobre o consumo]] — heading deste assunto ainda a preencher.
     
 ### Efeitos Renda e Substituição
-- [ ] status [dom:: 2] [peso:: 2]
+- [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1620?indice=1&materia=1605)
 
 *Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (efeitos renda e substituição, p. 48).*
 
 **Efeito preço (p. 48–49).** A variação da quantidade demandada diante da variação do preço de um bem é o efeito preço, que se divide em <mark>efeito substituição</mark> (os preços relativos mudaram) e <mark>efeito renda</mark> (o poder aquisitivo mudou). Efeito total = efeito substituição + efeito renda.
 
-**Efeito substituição (p. 50).** Obtém-se mantendo a nova relação de preços e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é a distância horizontal entre E₀ e Eₛ. É <mark>sempre negativo</mark>: o bem que fica relativamente mais barato tem consumo maior, e o que fica mais caro, menor (preço e demanda andam em sentidos opostos).
+**Efeito substituição (p. 50).** Obtém-se <mark class="prova" style="background:rgba(0,170,170,0.28)">mantendo a nova relação de preços</mark> e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é a distância horizontal entre E₀ e Eₛ. É <mark>sempre negativo</mark>: o bem que fica relativamente mais barato tem consumo maior, e o que fica mais caro, menor (preço e demanda andam em sentidos opostos).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q88 (gab. C · preliminar)
+> **Trecho usado:** "Efeito substituição (p. 50). Obtém-se mantendo a nova relação de preços e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é…"
+> **Como cobrou:** conceito — a certa é "(C) Redução do bem-estar geral do consumidor e diminuição do consumo do bem tributado, devido ao efeito substituição"
+> **Lastro:** PDF p. 26 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q88]]
 
 **Efeito renda (p. 50–51).** É a parte do efeito total não explicada pelo efeito substituição. <mark>Pode ser positivo ou negativo</mark>: positivo se o aumento do poder aquisitivo aumenta o consumo (bem normal), negativo se o diminui (bem inferior).
 

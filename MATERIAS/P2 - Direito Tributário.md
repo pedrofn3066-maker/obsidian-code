@@ -384,6 +384,11 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 Instituída por **lei municipal ou distrital**, respeitados legalidade, irretroatividade, **anterioridade anual e nonagesimal** (CF 150, I e III, "a", "b", "c").
 Desde a **Lei Complementar nº 227/2026**, o art. 82-A deixou de cobrir só iluminação pública: o Município e o DF podem instituir a contribuição também para custear, expandir e melhorar <mark>sistemas de monitoramento para segurança e preservação de logradouros públicos</mark>. ⚠️ É <mark>facultada</mark> a cobrança na fatura de energia elétrica — não é obrigatório usar essa via.
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q30 (gab. E · preliminar)
+> **Trecho usado:** "Desde a Lei Complementar nº 227/2026, o art. 82-A deixou de cobrir só iluminação pública: o Município e o DF podem instituir a contribuição também…"
+> **Como cobrou:** literalidade — a certa é "(E) manutenção de equipamentos destinados à prestação de serviços relativos à rede de iluminação pública… em qualquer área do território municipal"; as erradas incluem Município contíguo ou bem privado
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q30]]
+
 ```flashcard
 front: Além da iluminação pública, o que a COSIP (art. 82-A do CTN) passou a poder custear?
 back: **Sistemas de monitoramento para segurança e preservação de logradouros públicos**; e não só o custeio: também a **expansão** e a **melhoria** (LC 227/2026).
@@ -413,7 +418,7 @@ back: **Sistemas de monitoramento para segurança e preservação de logradouros
 
 
 #### Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 *(CF/88, ed. Senado 2026, pp. 18–19, 88–89 e 120–121)*
 
@@ -428,6 +433,11 @@ back: **Sistemas de monitoramento para segurança e preservação de logradouros
 | Alíquotas | ad valorem (faturamento, receita bruta ou valor da operação; na importação, o valor aduaneiro) ou específica (unidade de medida) (§ 2º, III) |
 | Importação por pessoa natural | a pessoa natural destinatária das operações de importação pode ser equiparada a pessoa jurídica, na forma da lei (§ 3º) |
 | Incidência única | a lei define as hipóteses em que as contribuições incidem uma única vez (§ 4º) |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q29 (gab. D · preliminar)
+> **Trecho usado:** "Déficit atuarial | a contribuição ordinária de aposentados e pensionistas pode incidir sobre o que superar o salário mínimo (§ 1º-A); a extraordinária é facultada…"
+> **Como cobrou:** literalidade — a certa é "(D) por meio de lei, cobradas tanto dos servidores ativos, como dos aposentados e dos pensionistas, e poderão ter alíquotas progressivas"
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q29]]
 
 *(CF/88, ed. Senado 2026, pp. 88–89)*
 
@@ -680,6 +690,11 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Imunidades (arts. 8º e 9º)]]: a LC 214 trata das imunidades do IBS e da CBS; o art. 9º, IV, do CTN é o modelo dos impostos tradicionais.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q37 (gab. E · preliminar)
+> **Trecho usado:** "Art. 11 | o CTN vedava discriminação só de bens; a CF (art. 152) inclui bens e serviços, em razão da procedência ou destino"
+> **Como cobrou:** conceito — a certa é "(E) são inconstitucionais os dispositivos da referida Lei municipal, que estabelecem essa diferença entre as alíquotas"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q37]]
 
 #### Art. 150, §§ 1º a 7º (CF/88)
 - [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
@@ -1062,7 +1077,7 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 ## Obrigação Tributária.
 
 ### Fato Gerador (arts. 114 a 118 do CTN)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-09-14
+- [x] status [dom:: 2] [peso:: 3] [prova:: 6] ✅ 2026-09-14
 Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?indice=1&materia=592)
 
 > Art. 114. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência.
@@ -1172,6 +1187,16 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/4003?ind
 
 > [!info]- Ponte
 > - [[2026-09-17 Direito Tributário]]: errou em Obrigação Tributária (Conceito, Principal e Acessória) 3/4 e em Fato Gerador 1/2. A nota não trazia o art. 113 antes desta rodada.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q39 (gab. C · preliminar)
+> **Trecho usado:** "4. Condição suspensiva: o negócio se reputa perfeito desde o implemento; resolutória: desde a prática do ato (art. 117). Exemplos do PDF (p. 47): a…"
+> **Como cobrou:** conceito — a certa é "(C) 12 de setembro de 2023, enquanto o fato gerador relativo à doação feita a Bianca ocorreu em 03 de março de 2022"; a (E) diz que a doação revogada não gerou fato gerador
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q39]]
+
+> [!tip]- Lupa de prova: art. 117: suspensiva no implemento, resolutória desde o ato
+> **O padrão:** fato gerador do art. 117 aparece em muitas provas (6 no heading)
+> **A armadilha:** (E) "enquanto o fato gerador relativo à doação feita a Bianca não ocorreu"
+> **Como resolver:** suspensiva → implemento da condição; resolutória → desde a prática do ato; a resolução posterior não apaga o fato gerador
 
 
 ### Responsabilidade Tributária (arts. 128 a 138 do CTN);
@@ -1442,7 +1467,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 # Bloco C:   
 ## Crédito Tributário;   
 ### Lançamento
-- [x] status [dom:: 1] [peso:: 3] [prova:: 8] ✅ 2026-09-14
+- [x] status [dom:: 1] [peso:: 3] [prova:: 9] ✅ 2026-09-14
 
 Art. 149. O lançamento **é efetuado e revisto de ofício pela autoridade administrativa** nos seguintes casos:  
 [...]  
@@ -1486,10 +1511,11 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 **Art. 142 — mnemônico VDCIP** (lançamento é procedimento administrativo **privativo** da autoridade): **V**erificar a ocorrência do fato gerador · **D**eterminar a matéria tributável · **C**alcular o montante do tributo · **I**dentificar o sujeito passivo · <mark class="prova" style="background:rgba(0,170,170,0.28)">**P**ropor a penalidade cabível, se for o caso</mark>.
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q54 (gab. B · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q33 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q54 (gab. B · preliminar)
 > **Trecho usado:** "Art. 142 — mnemônico VDCIP (lançamento é procedimento administrativo privativo da autoridade): Verificar a ocorrência do fato gerador · Determinar a matéria tributável · Calcular o montante do tributo · Identificar o sujeito passivo · Propor a penalidade cabível, se for o caso"
+> **Q33 (ISS Manaus, 2026) — como cobrou:** literalidade — a certa é "(B) III e IV"; o item I inverte o "ainda que posteriormente modificada" do art. 144 e o II põe intrusos no rol do art. 145
 > **Como cobrou:** literalidade — a sentença I ("O lançamento… mas não inclui a proposição de aplicação de penalidade") nega o último elemento do art. 142; a II ("O AIIM… não se confunde com o lançamento do crédito tributário, que é um ato posterior") também contraria a nota. O gabarito "(A) Somente a sentença IV é falsa" dá I e II como verdadeiras; ver o aviso abaixo.
-> **Lastro:** PDF p. 28 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q54]]
+> **Lastro:** Q33: PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q33]] · PDF p. 28 · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q54]]
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** Q54, alternativa A (só a sentença IV falsa), dá a sentença I como verdadeira.
@@ -1586,7 +1612,7 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 
 ### Suspensão do Crédito tributário 
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 112:** o depósito só suspende a exigibilidade se for <mark>integral e em dinheiro</mark>. — *Resumo Jurisp. Trib., p. 21*
@@ -1595,13 +1621,19 @@ O **art. 144** (lei aplicável ao lançamento) está transcrito na seção de Vi
 
 *(CTN comentado, Guruja, p. 62–64)*
 
-**Art. 151 — suspendem a exigibilidade:** moratória; depósito do montante integral; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; <mark class="prova" style="background:rgba(0,170,170,0.28)">parcelamento</mark>. O parágrafo único não dispensa as **obrigações acessórias** dependentes.
+**Art. 151 — suspendem a exigibilidade:** moratória; <mark class="prova" style="background:rgba(0,170,170,0.28)">depósito do montante integral</mark>; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; <mark class="prova" style="background:rgba(0,170,170,0.28)">parcelamento</mark>. O parágrafo único não dispensa as **obrigações acessórias** dependentes.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q110 (gab. D · preliminar) e IBAM 2026 · Bragança Paulista · Q35 (gab. C · oficial)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q47 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q110 (gab. D · preliminar) e IBAM 2026 · Bragança Paulista · Q35 (gab. C · oficial)
 > **Trecho usado:** "Art. 151 — suspendem a exigibilidade: moratória; depósito do montante integral; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; parcelamento."
+> **Q47 (ISS Manaus, 2026) — como cobrou:** rol/lista fechada — a certa é "(D) A concessão de medida liminar suspende a exigibilidade do crédito"; a (A) suspende com depósito parcial e a (E) inverte a SV 28
 > **Q110 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — pede, "sucessivamente", uma causa de suspensão, uma de exclusão e uma de extinção; a certa é "(D) Parcelamento, isenção e compensação", com o parcelamento como suspensão (art. 151, VI). A "(E)" põe o parcelamento na posição da extinção ("Depósito do montante integral, pagamento e parcelamento").
 > **Q35 (Bragança, 2026) — como cobrou:** conceito — item (4), tido como verdadeiro: o parcelamento deferido "suspende a exigibilidade do crédito tributário, impedindo que o município promova a execução fiscal enquanto o contribuinte estiver adimplente com as parcelas".
-> **Lastro:** Q110: PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+> **Lastro:** Q47: PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q47]] · Q110: PDF p. 12 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q110]] · Q35: Caderno tipo 3, p. 17 · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q35]]
+
+> [!tip]- Lupa de prova: art. 151: liminar suspende, depósito só se integral
+> **O padrão:** a causa de suspensão do art. 151 volta em várias provas (mais de uma no heading)
+> **A armadilha:** (A) "o depósito, mesmo que parcial, suspende a exigibilidade"
+> **Como resolver:** art. 151: moratória, depósito do montante **integral**, reclamações e recursos, liminar em MS, liminar ou tutela em outras ações, parcelamento
 
 > [!tip]- Lupa de prova: Art. 151: o parcelamento suspende, não extingue
 > **O padrão:** duas provas do IBAM 2026 (Bragança Q35 e Guarulhos Q110) usam o parcelamento como exemplo de suspensão da exigibilidade. (padrão de 2 provas da mesma banca)
@@ -2235,7 +2267,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Sigilo bancário e acesso do Fisco (LC 105/2001)
-- [x] status [dom:: 3] [peso:: 3] [prova:: 3] ✅ 2026-10-27
+- [x] status [dom:: 3] [peso:: 3] [prova:: 4] ✅ 2026-10-27
 
 > [!info] Fonte e data do texto
 > **Lei Complementar nº 105, de 10/01/2001** (sigilo das operações de instituições financeiras). Os textos literais abaixo foram conferidos, parágrafo a parágrafo, contra a página do Planalto (`planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm`) em **27/10/2026**; a cópia recebida (Gemini) saiu idêntica. Anotações do Planalto: o art. 1º, § 3º, VII foi incluído pela **LC 166/2019** e o VIII pela **LC 224/2025** (o Planalto marca "Produção de efeitos" no VIII; **não conferi** essa nota). Os arts. 12 (vigência na publicação) e 13 (revoga o art. 38 da Lei 4.595/1964) ficaram de fora. Esta seção existe só aqui; na nota da Bahia a mesma lei já tem outro tratamento: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]].
@@ -2480,6 +2512,16 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Cuidado com:** o rol de entes (a Q39 cobrou como exclusivo da Receita Federal, mas o art. 6º nomeia União, Estados, DF e Municípios) e com os dois requisitos, que valem juntos: procedimento aberto **e** exame indispensável.
 > Erros do Pedro sobre sigilo, no mesmo bloco: [[ERRO DIREITO TRIBUTÁRIO#06/10]]
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q24 (gab. C · preliminar)
+> **Trecho usado:** "Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e…"
+> **Como cobrou:** literalidade — a certa é "(C) quando houver processo administrativo instaurado ou procedimento fiscal em curso, e desde que tais exames sejam considerados indispensáveis pela autoridade administrativa competente"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q24]]
+
+> [!tip]- Lupa de prova: LC 105, art. 6º: procedimento em curso + indispensável
+> **O padrão:** o art. 6º da LC 105 volta como literalidade em várias provas (mais de uma no heading)
+> **A armadilha:** (A) "fundada suspeita… ou quando houver expressa autorização judicial"
+> **Como resolver:** art. 6º: processo administrativo instaurado ou procedimento fiscal em curso e exame indispensável; não depende de ordem judicial (STF, ADI 2.859)
+
 **Arts. 7º, 8º e 9º — CVM, declaração das formalidades e comunicação ao Ministério Público.** A **CVM**, em inquérito administrativo instaurado, pode solicitar à autoridade judiciária o <mark style="background:#fff88f">levantamento do sigilo</mark> junto às instituições financeiras sobre bens, direitos e obrigações de quem esteja sujeito ao seu poder disciplinar; BACEN e CVM mantêm **permanente intercâmbio** de informações sobre inspeções, inquéritos e penalidades (art. 7º). O cumprimento das exigências dos **arts. 4º, 6º e 7º** é <span class="g-cond">expressamente declarado</span> pelas autoridades nas solicitações dirigidas ao BACEN, à CVM ou às instituições financeiras (art. 8º). Ao verificar crime de **ação pública** ou indícios, BACEN e CVM <span class="g-comp">informam o Ministério Público</span> com os documentos (art. 9º); a comunicação é feita pelos seus Presidentes, admitida delegação, no prazo máximo de <span class="g-prazo">15 dias</span> do recebimento do processo, com manifestação dos serviços jurídicos (§ 1º). Independentemente disso, comunicam aos órgãos competentes as irregularidades e ilícitos administrativos (§ 2º). *(LC 105/2001, arts. 7º a 9º)*
 
 > [!quote]- Texto literal: Arts. 7º, 8º e 9º (LC 105/2001, texto do Planalto)
@@ -2611,7 +2653,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 
 ### Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 2]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
 
 *Capítulo IV do CTN, entre a Certidão Negativa e as Disposições Finais — inteiramente novo, incluído pela Lei Complementar nº 236/2026. Estabelece normas gerais do processo administrativo fiscal (PAF) para todos os entes federativos, e não só para o IBS.*
 
@@ -2674,6 +2716,16 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > - [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)]] — a lupa do art. 210 (contagem de prazos) já registrava que "a regra própria da LC 227 continua pendente"; este heading fecha essa pendência para o regime geral.
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — comparação completa do regime específico do IBS (arts. 56 a 102), inclusive o prazo em dobro do art. 75, §2º, que o CTN geral não repete.
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 208-C, I remete expressamente ao art. 151, III, do próprio CTN (impugnação suspende a exigibilidade).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q23 (gab. E · preliminar)
+> **Trecho usado:** "§ 5º Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive."
+> **Como cobrou:** literalidade — a certa é "(E) o curso dos prazos processuais é suspenso nos dias compreendidos entre 20 de dezembro e 20 de janeiro de cada ano, inclusive"; a (C) põe 5 dias no prazo residual
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q23]]
+
+> [!tip]- Lupa de prova: PAT do IBS: recesso de 20/12 a 20/01
+> **O padrão:** prazos do processo administrativo da LC 227 já caíram em mais de uma prova (mais de uma no heading)
+> **A armadilha:** (C) "se não houver prazo expressamente previsto… o prazo será de 05 dias"
+> **Como resolver:** dias úteis, exclui o início e inclui o vencimento, só em dia de expediente; residual de 10 dias; suspensão de 20/12 a 20/01
 
 ### Disposições Finais e Transitórias (arts. 209 a 218 do CTN)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -2742,11 +2794,16 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > **Como resolver:** o art. 210 vale para os dois: prazos contínuos, exclui-se o dia de início e inclui-se o de vencimento (a lupa "art. 210" deste heading traz o passo a passo).
 
 ### Art. 37, XXII (CF/88): as administrações tributárias
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 *(CF/88, ed. Senado 2026, pp. 35 e 108)*
 
 As administrações tributárias da União, dos Estados, do DF e dos Municípios são <mark style="background:#fff88f">atividades essenciais ao funcionamento do Estado</mark>, exercidas por <mark style="background:#fff88f">servidores de carreiras específicas</mark>. Terão <mark style="background:#fff88f">recursos prioritários</mark> para suas atividades e atuarão de <mark style="background:#fff88f">forma integrada</mark>, inclusive com o <mark style="background:#fff88f">compartilhamento de cadastros e de informações fiscais</mark>, na forma da lei ou convênio. *(art. 37, XXII, p. 35)*
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q35 (gab. B · preliminar)
+> **Trecho usado:** "As administrações tributárias da União, dos Estados, do DF e dos Municípios são atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas.…"
+> **Como cobrou:** jurisprudência — vedação de compartilhar dados do RERCT com o Município; a certa é "(B) constitucional, uma vez que… não é assegurado o compartilhamento irrestrito de cadastros e informações fiscais"
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q35]]
 
 ⚠️ O art. 167, IV, cita o art. 37, XXII entre as exceções à vedação de vincular receita de imposto a órgão, fundo ou despesa: as atividades da administração tributária. *(p. 108)*
 
@@ -5308,7 +5365,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 
 
 ### Do Processo (Res. CGSN 140, arts. 121 a 141-G)
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
 **Contencioso, DTE-SN e consulta** *(arts. 121 a 127, p. 117–120)*
 
@@ -5328,6 +5385,11 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 - **Auxílio à PGFN** *(art. 136)*: Estados, DF e Municípios auxiliam <mark>independentemente de convênio</mark>, em prazo <mark>não inferior à terça parte</mark> do prazo judicial em curso.
 - **Dívida ativa** *(art. 138, p. 125)*: o crédito do Simples é apurado, inscrito em <mark>DAU</mark> e cobrado judicialmente pela <mark>PGFN</mark>, **exceto**: convênio; crédito de AINF por obrigação acessória; ICMS e ISS do Simei; ICMS e ISS lançados por Estado/DF/Município nos termos do art. 90-A. O pagamento dos tributos inscritos em DAU é feito por <mark>DAS</mark> (§5º).
 - **Convênio** *(arts. 139 e 140, p. 126)*: os entes manifestam interesse; o convênio implica <mark>delegação pela União</mark> da competência para inscrição, cobrança e defesa relativa ao ICMS ou ao ISS. **Legitimidade ativa** *(art. 141)*: à exceção da execução fiscal, Estados, DF e Municípios podem ajuizar ações contra a optante, independentemente do convênio.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q26 (gab. A · preliminar)
+> **Trecho usado:** "Dívida ativa *(art. 138, p. 125)*: o crédito do Simples é apurado, inscrito em DAU e cobrado judicialmente pela PGFN, exceto: convênio; crédito de AINF…"
+> **Como cobrou:** literalidade — a certa é "(A) os Municípios deverão manifestar seu interesse na sua celebração com a PGFN, para efetuar a inscrição em dívida ativa e a cobrança do ISSQN"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q26]]
 
 **Transação** *(arts. 141-A a 141-G, p. 126–131)*
 
@@ -5477,7 +5539,7 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 
 
 ### 2. Imposto sobre Serviços - ISS
-- [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
+- [x] status [dom:: 1] [peso:: 3] [prova:: 5] ✅ 2026-09-22
 
 Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas não sobre leasing operacional.
 > RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
@@ -5588,6 +5650,16 @@ Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Merce
 📍§ 1o No caso dos serviços a que se refere o subitem 3.04 da lista anexa, considera-se ocorrido o **fato gerador e devido o imposto em cada Município em cujo território haja extensão de ferrovia, rodovia, postes, cabos,** dutos e condutos de qualquer natureza, objetos de locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não.
 
 📍§ 3 o  Considera-se ocorrido o fato gerador do imposto no local do **estabelecimento prestador nos serviços executados em águas marítimas,** **excetuados os serviços descritos no subitem 20.01.**
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q34 (gab. D · preliminar)
+> **Trecho usado:** "📍§ 3 o Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos…"
+> **Como cobrou:** exceção — mesma empresa, dragagem no mar e no rio; a certa é "(D) Manaus, relativamente aos serviços de dragagem prestados no mar, e ao Município de Itacoatiara, relativamente aos serviços de dragagem prestados no rio"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]]
+
+> [!tip]- Lupa de prova: ISS: águas marítimas vão ao estabelecimento
+> **O padrão:** o local do ISS do art. 3º da LC 116 é tema recorrente (mais de uma prova no heading)
+> **A armadilha:** (C) "São Luís, relativamente aos serviços de dragagem prestados no mar"
+> **Como resolver:** § 3º: serviço em águas marítimas → estabelecimento prestador (exceto 20.01); dragagem de rio (7.18) → local da execução
 
 20.01 – Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.
 
@@ -5814,7 +5886,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 
 ### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-10-05
+- [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-05
 
 *(CTN comentado, Guruja, p. 20–22)*
 | Elemento | Descrição |
@@ -5836,6 +5908,11 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 > *Exemplo ilustrativo (sem lastro):* hipotecar o apartamento ao banco não gera ITBI; se o banco adjudicar o imóvel por falta de pagamento, gera.
 >
 > **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q38 (gab. B · preliminar)
+> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
+> **Como cobrou:** rol/lista fechada — a certa é "(B) II e III" (sobre imóvel e por ato oneroso)
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]]
 
 ```flashcard
 front: ITBI (CTN, art. 35): quais as hipóteses do fato gerador e qual a exclusão expressa?
@@ -5865,6 +5942,11 @@ back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóv
 > **O padrão:** pergunta "sobre o que incide" e esconde entre as erradas hipóteses de não incidência, uma delas com a condição da atividade preponderante. (padrão de 1 prova, não confirmado)
 > **A armadilha:** (B) integralização de capital "cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"; (D) "transmissão de imóvel da empresa incorporada para a empresa incorporadora"; (E) "transmissão causa mortis a título oneroso".
 > **Como resolver:** o fato gerador é a transmissão onerosa da propriedade, do domínio útil ou de direitos reais sobre imóveis (exceto os de garantia); não incidem a integralização de capital, a incorporação ou fusão e a devolução de bens aos sócios, salvo atividade imobiliária preponderante.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q21 (gab. A · preliminar)
+> **Trecho usado:** "⚠️ Base de cálculo do ITBI × IPTU (STJ, Tema 1.113): a expressão "valor venal" do art. 38 do CTN é o valor do imóvel…"
+> **Como cobrou:** literalidade — a certa é "(A) é aquele pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado"; (C) e (D) amarram ao IPTU
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]]
 
 **Não incidência:** transmissão para integralizar capital social; incorporação ou fusão; devolução de bens aos sócios.
 
@@ -6196,9 +6278,14 @@ São **legitimados ativamente para promover a execução fiscal:**
 
 
 #### 2.1.1. Legitimidade Passiva
-- [ ] status [dom:: 3] [peso:: 3]
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
-A **execução fiscal pode ser promovida contra** (art. 4º, caput, LEF):
+A **<mark class="prova" style="background:rgba(0,170,170,0.28)">execução fiscal pode ser promovida contra</mark>** (art. 4º, caput, LEF):
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q48 (gab. C · preliminar)
+> **Trecho usado:** "A execução fiscal pode ser promovida contra (art. 4º, caput, LEF):"
+> **Como cobrou:** literalidade — completa o art. 4º da LEF; a certa é "(C) a massa; o responsável… por dívidas, tributárias ou não, de pessoas físicas ou pessoas jurídicas de direito privado; e os sucessores a qualquer título"
+> **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q48]]
 
 - O **devedor**
     

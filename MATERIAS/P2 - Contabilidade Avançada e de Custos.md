@@ -732,7 +732,7 @@ Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos
 > O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
-- [x] status [dom:: 2] [peso:: 3] [prova:: 4] ✅ 2026-11-03
+- [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-11-03
 
 Objetivo do CPC 23: melhorar relevância e confiabilidade das demonstrações e permitir **comparabilidade** ao longo do tempo e com outras entidades.
 
@@ -771,6 +771,16 @@ A entidade **deve** alterar a política se: for exigida por um CPC (obrigatória
 > **Q64 (SEFAZ-CE (Gerais), 2026) — como cobrou:** cálculo — máquina de R$ 15.300.000, vida útil de 20 anos revista para 15 e residual de R$ 1.080.000; a certa é "(E) 12.780.000" (14.580.000 − 2 × 900.000)
 > **Como cobrou:** cálculo — prensa de R$ 1,1 mi, vida útil revista para 4 anos (prospectiva) e venda por R$ 420.000; a certa é «(A) a perda de R$ 61.250,00 … no resultado do exercício»
 > **Lastro:** Q66: PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]] · Q64: PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q64]] · PDF p. 17 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q66]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q76 (gab. C · preliminar)
+> **Trecho usado:** "Erro imaterial não intencional | Sem aplicação (não corrige)"
+> **Como cobrou:** exceção — falha acidental de sistema, despesa imaterial; a certa é "(C) não é obrigatória a retificação retrospectiva do erro dada sua natureza acidental e imaterialidade"
+> **Lastro:** PDF p. 21 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]
+
+> [!tip]- Lupa de prova: CPC 23: imaterial e não intencional não corrige
+> **O padrão:** a pegadinha é a materialidade combinada com a intenção: só o erro imaterial **não intencional** fica sem retificação (conferir com o ERRO de 03/11)
+> **A armadilha:** (E) "a retificação do erro é obrigatória e deve ser realizada por uma correção retrospectiva"
+> **Como resolver:** material (intencional ou não) → retrospectiva; imaterial intencional → retrospectiva; imaterial não intencional → sem aplicação
 
 Quando for impraticável determinar o efeito em períodos anteriores, aplica-se a nova política <mark style="background:rgba(255,0,0,0.25)">ao saldo mais antigo para o qual a aplicação retrospectiva seja praticável</mark>; os ajustes vão para **Ajustes de Exercícios Anteriores**, conta do PL.
 
@@ -2008,14 +2018,15 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
     
 ## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
 **<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivo de prazo ou valor incertos</mark>.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q71 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q77 (gab. A · preliminar) e FCC 2026 · SEFAZ-GO (Básicos) · Q71 (gab. D · preliminar)
 > **Trecho usado:** "Passivo de prazo ou valor incertos. Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão:"
+> **Q77 (ISS Manaus, 2026) — como cobrou:** conceito — quatro contas chamadas "provisão"; a certa é "(A) III e IV"; I (férias) e II (PCLD) não são provisões do CPC 25
 > **Como cobrou:** cálculo — quatro processos, dois prováveis e dois possíveis; a certa é "(D) um ganho de 480.000 e um saldo de 1.920.000" (só perda provável gera provisão; a redução é reversão)
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q71]]
+> **Lastro:** Q77: PDF p. 22 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q77]] · PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q71]]
 
 > [!tip]- Lupa de prova: - Provisões, Passivos e Ativos Contingentes
 > **O padrão:** o enunciado traz provisão anterior e a nova probabilidade de cada processo; é preciso comparar o saldo final com o inicial. (3 provas já absorvidas na mesma regra)
@@ -2120,9 +2131,14 @@ As provisões **devem ser reavaliadas em toda data de balanço**.
 # Bloco D:
 
 ## - Propriedades para Investimento
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para **auferir aluguel ou valorização de capital**, não para uso próprio nem para venda no curso ordinário do negócio.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q78 (gab. C · preliminar)
+> **Trecho usado:** "Propriedade para Investimento (PPI, CPC 28) é imóvel mantido para auferir aluguel ou valorização de capital, não para uso próprio nem para venda no curso…"
+> **Como cobrou:** conceito — terreno para valorização; a certa é "(C) … deverá aplicar a avaliação a valor justo também ao novo ativo"
+> **Lastro:** PDF p. 22 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q78]]
 
 | **É PPI** (item 8) | **Não é PPI** (item 9) |
 | --- | --- |
@@ -2640,8 +2656,13 @@ Em combinação de negócios realizada em estágios, o adquirente deve **mensura
 
 
 ## CPC 36 - Demonstrações Consolidadas;
-- [ ] status [dom:: 2] [peso:: 3]
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 📌 Demonstrações Consolidadas ⇒ são as **DC's de grupo econômico,** em que os ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da **controladora e de suas controladas são apresentados como se fossem uma única entidade econômica.**
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q80 (gab. B · preliminar)
+> **Trecho usado:** "📌 Demonstrações Consolidadas ⇒ são as DC's de grupo econômico, em que os ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da controladora…"
+> **Como cobrou:** cálculo — controlada vende estoque à controladora; a certa é "(B) R$ 121.100,00 e R$ 258.900,00"; a (C) soma os estoques sem eliminar o lucro
+> **Lastro:** PDF p. 23 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q80]]
 
 ### 1. Alcance
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2992,7 +3013,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 # Bloco E:
 
 ## - Apresentação das Demonstrações Contábeis (CPC 26);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 
 **DEMONSTRATIVOS CONTÁBEIS OBRIGATÓRIOS:**
@@ -3034,11 +3055,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 - **Quebra de covenant** (cláusula contratual de dívida): a exigibilidade continua **Circulante** mesmo que o credor tenha concordado, **após** a data do balanço, em não exigir pagamento antecipado. Só vira **Não Circulante** se o credor tiver concordado, **até** a data do balanço, em dar dilação de prazo que termine pelo menos 12 meses após a data do balanço.
 - **Notas Explicativas** devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas; divulgar informação exigida pelos Pronunciamentos que não tenha sido apresentada nas DC's; e prover informação adicional relevante para a compreensão das DC's, mesmo que não exigida.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q69 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q134 (gab. D · preliminar)
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q60 (gab. E · preliminar) e FCC 2026 · SEFAZ-GO (Básicos) · Q69 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q134 (gab. D · preliminar)
 > **Trecho usado:** "Ciclo operacional: tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes"
+> **Q60 (ISS Manaus, 2026) — como cobrou:** cálculo — a certa é a (E), PC passa a 5.900 e PNC a 4.100, sem mudar passivo total, PL ou resultado; a (D) diz que o CCL não muda
 > **Q69 (SEFAZ-GO, 2026) — como cobrou:** conceito — ciclo operacional de 20 meses e venda a prazo para fevereiro de 2026; a certa é "(A) ativo circulante, ativo não circulante, ativo não circulante e ativo circulante"
 > **Q134 (Guarulhos, 2026) — como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante". Este heading define só o ciclo operacional (12 meses se não identificável), não o critério de circulante.
-> **Lastro:** Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
+> **Lastro:** Q60: PDF p. 20 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]] · Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
 
 > [!tip]- Lupa de prova: - Apresentação das Demonstrações Contábeis
 > **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (20) e uma venda a receber em 14 meses. (2 provas já absorvidas na mesma regra)
@@ -3436,6 +3458,11 @@ FC = FCO + FCI + FCF
 > **Como cobrou:** cálculo — método indireto: 122.000 + depreciação 52.000 − equivalência 24.000 + despesas financeiras não pagas 104.000 − lucro na venda de terrenos 56.000 − variações do giro 104.000 = 94.000 (gab. B)
 > **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q46]]
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q83 (gab. E · preliminar)
+> **Trecho usado:** "⚠️ Só o método direto exige, obrigatoriamente, a conciliação entre lucro líquido e o FCO — apresentar o direto sem essa conciliação é erro."
+> **Como cobrou:** cálculo — a certa é "(E) Recebimento de clientes de R$ 1.015.000,00, positivo"
+> **Lastro:** PDF p. 24 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q83]]
+
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
 
 ## - Arrendamento (CPC 06);
@@ -3480,11 +3507,16 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 
 
 ## - Estoques (CPC 16)
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
 **Conceito.** Estoques são ativos mantidos para **venda** no curso normal (acabados), **em produção** para venda, ou **insumos** a serem consumidos ou transformados (matéria-prima).
 
 <mark style="background:#fff88f">Mensuração: o **menor** entre valor de custo e valor realizável líquido (VRL).</mark> A Lei das S/A fala em valor de mercado; o CPC 16 em VRL.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q84 (gab. B · preliminar)
+> **Trecho usado:** "Mensuração: o menor entre valor de custo e valor realizável líquido (VRL). A Lei das S/A fala em valor de mercado; o CPC 16 em…"
+> **Como cobrou:** cálculo — a certa é "(B) R$ 9.450,00"; a (C) usa o VRL, que é maior que o custo
+> **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q84]]
 
 **Custo de aquisição** (compra para revenda):
 - (+) preço de compra · (+) imposto de importação e outros tributos **não** recuperáveis · (+) fretes, seguros e manuseio · (+) outros custos diretamente atribuíveis
