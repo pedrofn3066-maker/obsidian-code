@@ -30,6 +30,21 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** IPVA: reconhecimento da exoneração não gera direito adquirido; prova falsa, imposto devido desde a aquisição (lote P2 da /slot S2, 1 erro).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** IPVA: veículo novo paga até o dia 15 do mês seguinte; perda do direito à exoneração reduz o imposto pelos meses anteriores ao mês da perda (lote P4 da /slot S2, 2 erros, chutes).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (2 análises enxutas, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+> * **Assunto:** Execução fiscal: embargos em 30 dias da garantia; arresto × penhora no despacho inicial (caderno C07 do TEC, lote T1, 2 erros, ambos chute); cautelar fiscal antes da constituição do crédito (lote T3, 1 erro, chute).
+> * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Taxas: contribuinte da Taxa de Serviços Diversos é pessoa física ou jurídica, com serviço prestado ou à disposição, ou poder de polícia (lote P5 da /slot S2, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Taxas: renovação dos alvarás e registros anuais até 31 de março; o último dia útil do ano civil é exceção (lote P6 da /slot S2, 1 erro).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD, momentos do fato gerador (abertura da sucessão, antecipação de legítima, usufruto simultâneo, bens no exterior, fiduciário); rodada P7 da /slot S2 com letras reaplicadas por posição, a pedido (5 erros que não medem leitura).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (5 análises enxutas, com quadro).
 
 > [!calendar]- 📅 03/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]

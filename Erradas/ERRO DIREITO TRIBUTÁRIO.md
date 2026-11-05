@@ -11,7 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
+> [!example]- 🗺️ Mapa mental: Erros de Execução fiscal e cautelar (04/11)
+> ![[Mapa de erros - Execução fiscal (04-11).excalidraw]]
+
 - **Repartição Constitucional de Receitas Tributárias:** 2 dos 6 erros do caderno C07 DTRIB (27/09/2026) vieram daqui — FGV/TCE-PA (#3043737) e CEBRASPE/TCE-PR (#3048791). Não conhecia a lista **taxativa** de exceções à não afetação de imposto (art. 167, IV, CF: só repartição dos arts. 158/159, saúde, educação, administração tributária e ARO — causa "boa" como cultura/segurança/educação não entra) nem os critérios de repasse do IBS estadual aos Municípios (art. 158, § 2º: 80% população / 10% educação / 5% ambiente / 5% igual entre Municípios).
 - **Consulta tributária e art. 161, §2º do CTN (#3846928):** errei a mesma questão 2x (20/09 e 27/09), as duas vezes marcando a alternativa "D". O erro não é decoreba do dispositivo — é confundir **o que** fica suspenso (juros, multa, garantia — nunca a atualização monetária) com **quando** fica suspenso (marco = consulta protocolada dentro do prazo legal de pagamento, nunca "antes do fato gerador" ou "antes do AIIM"). Ver explicação reforçada no callout da questão.
 - **Simples Nacional — reincidência (caderno C04 DTRIB Ninja, 28/09/2026):** errei de novo as duas mesmas questões já registradas em 21/09: o rol do que o DAS **não** exclui (FCC/Pref. Barueri, #3906950, art. 13, § 1º, XIV, LC 123 — marquei I, II, III e IV; certos só I e III) e a sociedade de propósito específico (VUNESP/Pref. SP, #2635938, art. 56 — marquei que pode ter integrante não optante; a lei veda). Não gerei entrada nova (já estão registradas); a resposta de cada uma está nas entradas de 21/09. Conteúdo, não comportamento: reler o art. 13, § 1º e o art. 56, §§ 1º a 5º antes da próxima bateria.
@@ -39,83 +41,84 @@ tags:
 
 ---
 
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-**A obrigação acessória <mark style="background:rgba(240, 200, 0, 0.2)">NÃO SEGUE</mark> o principal, é independente e autônomo.**
-**Obrigação acessória tem conteúdo NÃO PATRIMONIAL é uma obrigação de fazer ou de não fazer** **_Decorre da legislação tributária._**
->`Direito civil regra é acessório seguir principal`
-  `Direito tributário regra é acessório não  seguir principal`
-
-**Dicas de Memorização e Alertas de Pegadinhas**
-**1. A Linha do Tempo do IPTU (O "Pulo do Gato" das Bancas):** As bancas de concurso adoram testar o candidato misturando as três emendas históricas que alteraram o IPTU. Memorize este fluxo cronológico para não cair em armadilhas:
-- **Ano 2000 (EC 29)** → **Alíquotas** (Progressividade por valor, diferença por uso e localização).
-- **Ano 2022 (EC 116)** → **Imunidade** (Igrejas alugadas livres de <span class="cloze-span">IPTU</span>).
-- **Ano 2023 (EC 132)** → **Base de Cálculo** (Atualização real por decreto do Prefeito sob critérios legais).
-**2. Alerta de Pegadinha: A Legalidade Não Foi Extinta!:** Cuidado ao ler que o "Prefeito pode aumentar o IPTU como quiser por decreto". **Isso está errado!** O Executivo não ganhou um "cheque em branco". A Constituição exige que o decreto de atualização siga estritamente os **critérios e diretrizes técnicas estabelecidos em <span class="cloze-span">lei municipal</span> prévia** aprovada pela Câmara de Vereadores (a chamada "lei de critérios"). Se o Prefeito editar um decreto sem uma lei base que dê o suporte metodológico, o ato será nulo por violação da legalidade.
-**3. Atenção ao Prazo (Exceção à Noventena):** Lembre-se de que o IPTU possui uma peculiaridade temporal na Constituição (art. 150, § 1º): ele **deve observar a anterioridade anual, mas é exceção à anterioridade nonagesimal (noventena) no que tange à fixação de sua base de cálculo**. Portanto, se o Prefeito publicar o decreto de atualização da base em 31 de dezembro, o novo valor já poderá ser cobrado no dia 1º de janeiro do ano seguinte.
-
-- #jurisprudencia 
--  O serviço de esgoto é remunerado mediante **<span class="cloze-span">tarifa</span>**, uma vez que se submete ao regime de direito privado.
-> **_A natureza jurídica da remuneração dos serviços de água e esgoto, prestados por concessionária de serviço público, é de tarifa ou preço público_**_, consubstanciando, assim, contraprestação de caráter não-tributário, razão pela qual não se subsume ao regime jurídico tributário estabelecido para as taxas. [STJ. Tema 253]._
-
-
-# FCC
-- #banca/fcc 
-**_Resposta rápida_**: 
-- **Tributo**/**Alíquota**/**Fato Gerador**: **NÃO retroage**! É a **DATA** DO FATO. É uma **fotografia**. 
-- **Multa**/**Penalidade** **MAIOR**: **NÃO retroage**
-- **Multa**/**Penalidade** **MENOR**: **Retroage** (lex mitior). 
-- **Fiscalização** e **Procedimento**: Aplicação **imediata**.
-
-- Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
-II - **cujo titular ou sócio seja domiciliado no exterior;**
-VI - **que preste serviço de transporte intermunicipal e interestadual de passageiros**, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
-
->Nesse caso aparecem duas pessoas importantes:
--  o tutor (Antenor), porque ele representa o menor e aceitou a doação em nome dele
-- o tabelião, porque ele não poderia lavrar a escritura sem verificar o pagamento do imposto
-- Os pais não entram porque a questão afirma que eles não tinham poder familiar sobre o menor - #pegadinha 
-
-- **Art. 156** § 1º- A O imposto previsto no inciso I do caput deste artigo (IPTU) **não incide sobre <span class="cloze-span">templos de qualquer culto</span>, ainda que as entidades abrangidas pela imunidade de que trata a alínea b do inciso VI do caput do art. 150 desta Constituição <mark style="background:rgba(163, 67, 31, 0.2)">sejam apenas locatárias do bem imóvel.</mark>
-- #pegadinha 
-- **Resumo da Ópera:** Imóvel de particular alugado para ente imune PAGA IPTU. A única exceção constitucional atual é quando o inquilino for um **templo de qualquer culto**.
-
-# FGV
-- #banca/fgv 
-
-**I. As microempresas e as empresas de pequeno porte ~~não~~ têm direito a procedimentos simplificados na exportação.**
-**ERRADO.**
-> _Art. 49-A. A **microempresa** e a **empresa de pequeno porte** beneficiárias do SIMPLES usufruirão de regime de **exportação** que contemplará **procedimentos simplificados** de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento._
-
-
-# OUTRAS BANCAS 
-- #banca/outras
-
-> [!bug] Q106 — IBAM (prova antiga) · certidões de regularidade fiscal
-> **Onde caí:** fiquei em dúvida entre B e D e marquei **D**; gabarito **B**.
-> **A Regra:** art. 205, parágrafo único, do CTN — a certidão negativa é <mark>sempre expedida nos termos em que foi requerida</mark> e fornecida em <mark>10 dias</mark> da entrada do requerimento. Nota: [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]. `#pegadinha`
-> **Revisão Ativa:** certidão negativa: prazo para fornecer e termos do pedido :: 10 dias, nos termos em que requerida (art. 205, p.u.)
-> **Por que a D erra:** art. 208 do CTN — a certidão negativa com dolo ou fraude responsabiliza pessoalmente <mark>o funcionário que a expedir</mark>, não a pessoa física que a solicitou. A alternativa (C) veio cortada na captura.
->
-> **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q106, gab. B, preliminar): você marcou D e o gabarito é B, registro e gabarito batem; não conta como recorrência. Mesmo heading (Certidão Negativa), outro dispositivo — a IBAM 2026 Bragança Q40 (gab. D), a Guarulhos Q62 (gab. E) e a Guarulhos Q95 (gab. C) cobraram a CPEN do art. 206; a Q95 traz o art. 205, parágrafo único, só na alternativa (B), com 30 dias no lugar de 10, e o art. 208 na (E); este cobra o art. 205, parágrafo único (10 dias) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]]
-
----
-
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 04/11
+
+> [!calendar]- 📅 04/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 04/11 19:23 · Direito Tributário · Treino de Execução Fiscal (estilo FCC, item ilustrativo, sem lastro de prova) — embargos: 30 dias contados da garantia, não da citação
+> > Na execução fiscal, o executado citado garantiu o juízo por fiança bancária. Nos termos da Lei nº 6.830/1980, os embargos do executado serão oferecidos no prazo de
+> >
+> > (A) 15 dias, contados da citação.
+> > (B) 30 dias, contados da citação.
+> > (C) <mark style="background:#affad1">30 dias, contados da juntada da prova da fiança bancária.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">15 dias, contados da juntada da prova da fiança bancária.</mark>
+> > (E) 5 dias, contados da intimação da penhora.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem garantiu a execução tem **30 dias** para embargar, e o relógio só começa **depois da garantia**: da data do depósito, da juntada da fiança ou do seguro, ou da intimação da penhora. A citação abre só o prazo de 5 dias para pagar ou garantir. Você acertou o marco (a garantia) e errou o número: 15 dias é o prazo do contestar da cautelar fiscal. Marcou com chute.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca mistura o prazo certo com o marco errado (30 dias da **citação**) ou o marco certo com o prazo errado (15 dias da garantia). Os 5 dias são os da citação, não os dos embargos.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > <span class="g-prazo">Art. 16 - O executado oferecerá embargos, no prazo de 30 (trinta) dias</span>, contados: I - do depósito; II - <span class="g-cond">da juntada da prova da fiança bancária ou do seguro garantia</span>; III - da intimação da penhora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#3.2. Prazo e Requisitos]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6526`; PDF `inbox/L6830.pdf` (art. 16).
+>
+> > [!question]- 04/11 19:23 · Direito Tributário · Treino de Execução Fiscal (estilo FCC, item ilustrativo, sem lastro de prova) — despacho inicial: arresto se sem domicílio ou se oculta; penhora se não paga nem garante
+> > O despacho do juiz que defere a inicial da execução fiscal importa em ordem para
+> >
+> > (A) <mark style="background:#affad1">arresto, se o executado não tiver domicílio ou dele se ocultar.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">penhora, se o executado não tiver domicílio ou dele se ocultar.</mark>
+> > (C) arresto, se não for paga a dívida nem garantida a execução.
+> > (D) registro da penhora, condicionado ao prévio pagamento das custas.
+> > (E) citação, exclusivamente por oficial de justiça.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O **arresto** é a constrição de quem **some**: sem domicílio ou se oculta. A **penhora** é a constrição de quem **não pagou nem garantiu** depois de citado. O despacho já ordena as duas, cada uma na sua condição. A alternativa B (e a C) trocam as condições entre si. Marcou com chute.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca pega as duas condições e as cruza: penhora no lugar do arresto e vice-versa. O D erra pelo registro, que se faz **independentemente** de custas; o E erra pela citação, que é pelo correio primeiro.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > <span class="g-cond">II - penhora, se não for paga a dívida, nem garantida a execução</span>, por meio de depósito, fiança ou seguro garantia; III - <span class="g-cond">arresto, se o executado não tiver domicílio ou dele se ocultar</span>; IV - registro da penhora ou do arresto, <span class="g-cond">independentemente do pagamento de custas</span> ou outras despesas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2.5.1. Despacho Inicial e Citação]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6375, 6382, 6384`; PDF `inbox/L6830.pdf` (art. 7º).
+>
+> > [!question]- 04/11 19:51 · Direito Tributário · Treino de Execução Fiscal (estilo FCC, item ilustrativo, sem lastro de prova) — cautelar fiscal pode ser requerida antes da constituição do crédito em duas hipóteses
+> > O contribuinte foi notificado para pagar uma multa tributária e, ainda dentro do prazo de pagamento, passou a colocar seus bens em nome de terceiros. Nessa hipótese, a Fazenda Pública pode requerer a medida cautelar fiscal
+> >
+> > (A) <mark style="background:#affad1">mesmo antes da constituição do crédito tributário.</mark>
+> > (B) somente após a inscrição do crédito em dívida ativa.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">somente depois de ajuizada a execução fiscal.</mark>
+> > (D) apenas se houver decisão definitiva no processo administrativo.
+> > (E) nunca, devendo ajuizar ação anulatória dos negócios.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A regra é pedir a cautelar **depois** de constituído o crédito. A lei abre **duas exceções**, em que ela cabe antes: quando o devedor, notificado para pagar, **põe ou tenta pôr bens em nome de terceiros**, e quando **aliena bens sem comunicar** o órgão fazendário, se a lei exigir a comunicação. Nesses casos a Fazenda não espera a constituição, porque o risco de esvaziar o patrimônio é imediato. Você marcou com chute.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca coloca um marco processual (inscrição, execução, decisão administrativa) como condição, quando nas duas exceções a lei **dispensa** a prévia constituição. O E erra pelo instituto: a anulatória não protege o patrimônio.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.397/1992, art. 1º, parágrafo único
+> > > O requerimento da medida cautelar, na hipótese dos incisos V, alínea "b", e VII, do art. 2º, <span class="g-cond">independe da prévia constituição do crédito tributário</span>.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#5.3. Momento de Requerimento]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:6657`; PDF `inbox/L8397.pdf` (art. 1º, par. único; art. 2º, V, "b" e VII).
 
 ### 03/11
 
@@ -3674,3 +3677,59 @@ VI - **que preste serviço de transporte intermunicipal e interestadual de pass
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1144-1149`, `:929` · (sem fonte confirmada) a parte do STJ e a redação vigente do inciso II, por falta de acesso ao Planalto.
 > >
 > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo dispositivo, outro ângulo — a IBAM 2026 São Vicente Q60 (gab. A, incorreta) cobrou o art. 174 do CTN pelo lado inverso: a inscrição em dívida ativa não interrompe a prescrição tributária (a suspensão de 180 dias da LEF vale só para a não tributária); a IBAM 2026 Guarulhos Q87 (gab. C, preliminar) cobrou o art. 174 pela prescrição da ação de cobrança como causa de extinção do crédito (art. 156, V), sem tratar das causas de interrupção; este cobra o protesto como causa de interrupção · [[IBAM 2026 - São Vicente - Auditor Fiscal Tributário#Q60]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q87]]
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> **A obrigação acessória <mark style="background:rgba(240, 200, 0, 0.2)">NÃO SEGUE</mark> o principal, é independente e autônomo.**
+> **Obrigação acessória tem conteúdo NÃO PATRIMONIAL é uma obrigação de fazer ou de não fazer** **_Decorre da legislação tributária._**
+> >`Direito civil regra é acessório seguir principal`
+>   `Direito tributário regra é acessório não  seguir principal`
+>
+> **Dicas de Memorização e Alertas de Pegadinhas**
+> **1. A Linha do Tempo do IPTU (O "Pulo do Gato" das Bancas):** As bancas de concurso adoram testar o candidato misturando as três emendas históricas que alteraram o IPTU. Memorize este fluxo cronológico para não cair em armadilhas:
+> - **Ano 2000 (EC 29)** → **Alíquotas** (Progressividade por valor, diferença por uso e localização).
+> - **Ano 2022 (EC 116)** → **Imunidade** (Igrejas alugadas livres de <span class="cloze-span">IPTU</span>).
+> - **Ano 2023 (EC 132)** → **Base de Cálculo** (Atualização real por decreto do Prefeito sob critérios legais).
+> **2. Alerta de Pegadinha: A Legalidade Não Foi Extinta!:** Cuidado ao ler que o "Prefeito pode aumentar o IPTU como quiser por decreto". **Isso está errado!** O Executivo não ganhou um "cheque em branco". A Constituição exige que o decreto de atualização siga estritamente os **critérios e diretrizes técnicas estabelecidos em <span class="cloze-span">lei municipal</span> prévia** aprovada pela Câmara de Vereadores (a chamada "lei de critérios"). Se o Prefeito editar um decreto sem uma lei base que dê o suporte metodológico, o ato será nulo por violação da legalidade.
+> **3. Atenção ao Prazo (Exceção à Noventena):** Lembre-se de que o IPTU possui uma peculiaridade temporal na Constituição (art. 150, § 1º): ele **deve observar a anterioridade anual, mas é exceção à anterioridade nonagesimal (noventena) no que tange à fixação de sua base de cálculo**. Portanto, se o Prefeito publicar o decreto de atualização da base em 31 de dezembro, o novo valor já poderá ser cobrado no dia 1º de janeiro do ano seguinte.
+>
+> - #jurisprudencia 
+> -  O serviço de esgoto é remunerado mediante **<span class="cloze-span">tarifa</span>**, uma vez que se submete ao regime de direito privado.
+> > **_A natureza jurídica da remuneração dos serviços de água e esgoto, prestados por concessionária de serviço público, é de tarifa ou preço público_**_, consubstanciando, assim, contraprestação de caráter não-tributário, razão pela qual não se subsume ao regime jurídico tributário estabelecido para as taxas. [STJ. Tema 253]._
+
+> [!note]- FCC
+> **_Resposta rápida_**: 
+> - **Tributo**/**Alíquota**/**Fato Gerador**: **NÃO retroage**! É a **DATA** DO FATO. É uma **fotografia**. 
+> - **Multa**/**Penalidade** **MAIOR**: **NÃO retroage**
+> - **Multa**/**Penalidade** **MENOR**: **Retroage** (lex mitior). 
+> - **Fiscalização** e **Procedimento**: Aplicação **imediata**.
+>
+> - Art. 17. Não poderão recolher os impostos e contribuições na forma do Simples Nacional a microempresa ou empresa de pequeno porte:
+> II - **cujo titular ou sócio seja domiciliado no exterior;**
+> VI - **que preste serviço de transporte intermunicipal e interestadual de passageiros**, exceto quando na modalidade fluvial ou quando possuir características de transporte urbano ou metropolitano ou realizar-se sob fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
+>
+> >Nesse caso aparecem duas pessoas importantes:
+> -  o tutor (Antenor), porque ele representa o menor e aceitou a doação em nome dele
+> - o tabelião, porque ele não poderia lavrar a escritura sem verificar o pagamento do imposto
+> - Os pais não entram porque a questão afirma que eles não tinham poder familiar sobre o menor - #pegadinha 
+>
+> - **Art. 156** § 1º- A O imposto previsto no inciso I do caput deste artigo (IPTU) **não incide sobre <span class="cloze-span">templos de qualquer culto</span>, ainda que as entidades abrangidas pela imunidade de que trata a alínea b do inciso VI do caput do art. 150 desta Constituição <mark style="background:rgba(163, 67, 31, 0.2)">sejam apenas locatárias do bem imóvel.</mark>
+> - #pegadinha 
+> - **Resumo da Ópera:** Imóvel de particular alugado para ente imune PAGA IPTU. A única exceção constitucional atual é quando o inquilino for um **templo de qualquer culto**.
+
+> [!note]- FGV
+> **I. As microempresas e as empresas de pequeno porte ~~não~~ têm direito a procedimentos simplificados na exportação.**
+> **ERRADO.**
+> > _Art. 49-A. A **microempresa** e a **empresa de pequeno porte** beneficiárias do SIMPLES usufruirão de regime de **exportação** que contemplará **procedimentos simplificados** de habilitação, licenciamento, despacho aduaneiro e câmbio, na forma do regulamento._
+
+> [!note]- Outras bancas
+> > [!bug] Q106 — IBAM (prova antiga) · certidões de regularidade fiscal
+> > **Onde caí:** fiquei em dúvida entre B e D e marquei **D**; gabarito **B**.
+> > **A Regra:** art. 205, parágrafo único, do CTN — a certidão negativa é <mark>sempre expedida nos termos em que foi requerida</mark> e fornecida em <mark>10 dias</mark> da entrada do requerimento. Nota: [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]. `#pegadinha`
+> > **Revisão Ativa:** certidão negativa: prazo para fornecer e termos do pedido :: 10 dias, nos termos em que requerida (art. 205, p.u.)
+> > **Por que a D erra:** art. 208 do CTN — a certidão negativa com dolo ou fraude responsabiliza pessoalmente <mark>o funcionário que a expedir</mark>, não a pessoa física que a solicitou. A alternativa (C) veio cortada na captura.
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão da prova (IBAM 2026 Guarulhos Q106, gab. B, preliminar): você marcou D e o gabarito é B, registro e gabarito batem; não conta como recorrência. Mesmo heading (Certidão Negativa), outro dispositivo — a IBAM 2026 Bragança Q40 (gab. D), a Guarulhos Q62 (gab. E) e a Guarulhos Q95 (gab. C) cobraram a CPEN do art. 206; a Q95 traz o art. 205, parágrafo único, só na alternativa (B), com 30 dias no lugar de 10, e o art. 208 na (E); este cobra o art. 205, parágrafo único (10 dias) · [[IBAM 2026 - Bragança Paulista - AFTM Jr#Q40]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q62]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q95]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q106]]

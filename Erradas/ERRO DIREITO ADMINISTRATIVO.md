@@ -11,7 +11,6 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Controle da Administração (TCU/Tribunais de Contas)** — 24/09: 2 de 5 erros do caderno "DADM Ninja" foram nesse tema (sustar ato/contrato, julgar x apreciar contas, Súmula 347, competência STF x STJ p/ crime de responsabilidade de Ministro de Tribunal de Contas). Coincide com o heading que estava **vazio** no cofre até hoje — gargalo de conteúdo confirmado, não falha de leitura. **Atualização 08/10:** o bizu Guruja de Controle foi absorvido em `P1 - Direito Administrativo` (recursos administrativos, prazos de decadência e prescrição, instrumentos de controle judicial, SV 21, Súmula 430 do STF, Súmula 665 do STJ, RE 684.612 e prévio requerimento administrativo), então o heading não está mais vazio nesses pontos. A parte do TCU (art. 71) já estava no cofre.
 - **Bens Públicos (domínio eminente x patrimonial, formas de uso por particular)** — 24/09: outros 2 de 5 erros foram aqui. Mesmo padrão: heading também estava vazio até hoje.
 - **Lei 9.784/1999 (processo administrativo federal)** — 29/09: 3 dos 7 erros do caderno C03 DADM vieram daqui — direitos do administrado no art. 3º (#4099196 e #2502984, IBAM) e prazo/prioridade nos arts. 49 e 69-A (#2926827). O heading do cofre só tem a jurisprudência do art. 54 (sem os arts. 2º a 9º): gargalo de conteúdo confirmado, não falha de leitura.
@@ -25,51 +24,6 @@ tags:
 - **Controle e invalidação: quem pode revogar, anular e sustar (24/10/2026, caderno C01 DADM Ninja):** 2 erros no mesmo eixo: marquei "revogação judicial" (#3454542; revogação é mérito e só da Administração, e ato vinculado não se revoga) e marquei que o Tribunal de Contas "susta e anula contrato" (#3556048; o TC susta **ato**, e o contrato é sustado pelo Congresso, art. 71, X e § 1º). Reincidente do ponto de 24/09 (Tribunais de Contas). Gap de conteúdo; vale refazer o quadro anulação × revogação × quem controla.
 - **Lei 9.784 — decisão coordenada (art. 49-B), 24/10/2026:** #3544438, errei só o "recorrível" (a decisão que defere o ouvinte é **irrecorrível**). Decisão coordenada não está no cofre.
 - **LINDB, arts. 20 a 30 (24/10/2026):** 2 erros (art. 24, revisão leva em conta as orientações da época, #3295352; art. 29, consulta pública é facultativa, #3364447). O cofre só traz o Decreto 9.830/2019 nesse heading, então a lacuna é também do material: absorver os arts. 20 a 30 da LINDB.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* "#tec/erro" [cad:: 3d] [prox:: 2026-08-24]
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-___
-
-# CEBRASPE
-- #banca/cebraspe 
-A questão versa sobre a conceituação dos **atos administrativos ordinatórios**. A doutrina administrativista classifica os atos administrativos em **cinco categorias** distintas, considerando o conteúdo e a finalidade de cada manifestação administrativa. Essa classificação pode ser memorizada através do acrônimo **_NONEP_**, que representa:
-> **N** - Normativos
-> **O** - Ordinatórios
-> **N** - Negociais
-> **E** - Enunciativos
-> **P** - Punitivos
-
-_Dica:_
-_Atos normativos → Baseia-se no Poder regulamentar_
-_Atos ordinários  → Baseia-se no Poder hierárquico_
-
-#pegadinha 
-É certo que silêncio **não é ato administrativo por ausência de exteriorização de comando prescritivo**. Trata-se de **simples fato administrativo** porque o silêncio nada ordena. 
-
-> § 2º As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar **pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo**, importando em **crime de responsabilidade a recusa**, ou o não - atendimento, no prazo de trinta dias, bem como a prestação de informações falsas. (CF/88)
-
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</mark> aquele manifesto, evidente e inescusável praticado com culpa grave, caracterizado por ação ou omissão com elevado grau de negligência, imprudência ou imperícia.
-
-- Art. 12. § 5º  O montante do dano ao erário, **ainda que expressivo,** não poderá, por si só, ser elemento para caracterizar o erro grosseiro ou o dolo.
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 
@@ -501,9 +455,35 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
+>
 > > >
+>
 > > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -519,7 +499,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > A) 🟥 o Tribunal susta o contrato diretamente e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -535,7 +531,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > C) o Poder Executivo susta o contrato por determinação do Tribunal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -551,6 +563,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > E) o Poder Judiciário deve ser acionado antes de qualquer medida do Congresso Nacional.
 >
 > >
@@ -559,7 +579,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -575,7 +611,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -591,7 +643,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Com **contrato**, o TCU <span class="g-cond">não susta</span>: a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso Nacional</mark>, que pede de imediato as medidas ao Executivo. Só se em <span class="g-prazo">90 dias</span> ninguém agir é que o Tribunal decide. O "susta e comunica a Câmara e o Senado" da A é a regra do **ato**.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -607,6 +675,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > **(C)** o Executivo recebe o pedido do Congresso, não susta por ordem do Tribunal. **(D)** o Tribunal decide depois dos 90 dias. **(E)** não há etapa judicial prévia.
 >
 > >
@@ -615,7 +691,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -631,6 +723,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Quarta vez no mesmo ponto (24/09, TEC de hoje, lote 11 e agora). A A copia a frase do ato ("susta e comunica a Câmara e o Senado") e a aplica ao contrato. Pergunte sempre primeiro: é **ato** ou **contrato**?
 >
 > >
@@ -639,7 +739,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -655,7 +771,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > X - sustar, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -671,7 +803,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -687,6 +835,14 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [!info] 🔗 Na matéria
 >
 > >
@@ -695,7 +851,23 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz a regra (linhas 343 e 351), mas não diz que o Congresso é quem adota a sustação do contrato.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -735,9 +907,59 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:14 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — TCU susta ato direto; contrato é do Congresso
+>
 > > >
+>
 > > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -769,7 +991,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > A) 🟥 para sustar a execução de qualquer ato impugnado, o Tribunal precisa de autorização prévia do Congresso Nacional.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -801,7 +1055,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > C) a sustação de contrato é adotada pelo Poder Executivo, a pedido do Tribunal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -833,6 +1119,22 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > E) se o Congresso e o Executivo não adotarem as medidas sobre o contrato em noventa dias, o Tribunal arquiva o caso.
 >
 > >
@@ -849,7 +1151,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -881,7 +1215,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -913,7 +1279,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > O Tribunal de Contas primeiro <span class="g-prazo">assina prazo</span> para corrigir; <mark style="background:#fff88f">não atendido, susta o ato impugnado por conta própria</mark> e só <span class="g-comp">comunica</span> a Câmara e o Senado. O contrato é a exceção: a sustação é adotada <span class="g-comp">pelo Congresso</span>, que pede as medidas ao Executivo; se em <span class="g-prazo">90 dias</span> ninguém agir, <mark style="background:#fff88f">o Tribunal decide</mark>.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -945,6 +1343,22 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > **(A)** inventa uma autorização prévia que a Constituição não exige para sustar ato. **(B)** trata contrato como ato. **(C)** quem adota a sustação do contrato é o Congresso, não o Executivo. **(E)** passados os 90 dias, o Tribunal decide; não arquiva.
 >
 > >
@@ -961,7 +1375,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -993,6 +1439,22 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Terceira vez no mesmo ponto (24/09, hoje no TEC e agora): em vez de errar o contrato, desta vez você pôs o Congresso como pré-requisito do ato. A regra é a mesma: **ato** = TCU sozinho; **contrato** = Congresso, depois Executivo, e só aí o TCU.
 >
 > >
@@ -1009,7 +1471,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1041,7 +1535,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1073,7 +1599,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > § 1º No caso de contrato, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1105,7 +1663,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1137,7 +1727,39 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -2290,3 +2912,32 @@ Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:435-438`
 > >
 > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q30 (gab. D, preliminar) cobrou só as definições do art. 5º, V, VI e VII (titular, controlador, operador), não quando o operador responde solidariamente (art. 42, § 1º, I) · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Manhã#Q30]] · **Também (23/10):** ✅ Condiz — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q69 (gab. D, preliminar) cobrou o mesmo art. 42, § 1º; a alternativa (C) troca «instruções lícitas» por «lícitas ou ilícitas» do controlador, a armadilha desta regra · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q69]]
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- Sem banca
+> ___
+
+> [!note]- CEBRASPE
+> A questão versa sobre a conceituação dos **atos administrativos ordinatórios**. A doutrina administrativista classifica os atos administrativos em **cinco categorias** distintas, considerando o conteúdo e a finalidade de cada manifestação administrativa. Essa classificação pode ser memorizada através do acrônimo **_NONEP_**, que representa:
+> > **N** - Normativos
+> > **O** - Ordinatórios
+> > **N** - Negociais
+> > **E** - Enunciativos
+> > **P** - Punitivos
+>
+> _Dica:_
+> _Atos normativos → Baseia-se no Poder regulamentar_
+> _Atos ordinários  → Baseia-se no Poder hierárquico_
+>
+> #pegadinha 
+> É certo que silêncio **não é ato administrativo por ausência de exteriorização de comando prescritivo**. Trata-se de **simples fato administrativo** porque o silêncio nada ordena. 
+>
+> > § 2º As Mesas da Câmara dos Deputados e do Senado Federal poderão encaminhar **pedidos escritos de informações a Ministros de Estado ou a qualquer das pessoas referidas no caput deste artigo**, importando em **crime de responsabilidade a recusa**, ou o não - atendimento, no prazo de trinta dias, bem como a prestação de informações falsas. (CF/88)
+
+> [!note]- FGV
+> Art. 12. § 1º  Considera-se <mark style="background:#fff88f">erro grosseiro</mark> aquele manifesto, evidente e inescusável praticado com culpa grave, caracterizado por ação ou omissão com elevado grau de negligência, imprudência ou imperícia.
+>
+> - Art. 12. § 5º  O montante do dano ao erário, **ainda que expressivo,** não poderá, por si só, ser elemento para caracterizar o erro grosseiro ou o dolo.

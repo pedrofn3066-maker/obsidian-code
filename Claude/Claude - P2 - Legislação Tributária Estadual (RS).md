@@ -10,6 +10,155 @@ tags:
 
 ### 04/11
 
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: causa mortis nasce na abertura da sucessão (Lei 8.821/89, art. 4º, I, "a")
+> **Pergunta:** erro da `/slot` S2 (rodada P7, resposta reaplicada por posição a pedido; não mede leitura): partilha, homologação ou inventário no lugar da morte.
+>
+> **Explicação do Tutor:**
+> Na causa mortis o imposto nasce com a ==abertura da sucessão==, a data da morte. Inventário, partilha e homologação vêm depois e não mudam o momento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Fato gerador? |
+> > | --- | --- |
+> > | morte (abertura da sucessão) | sim |
+> > | inventário, partilha, homologação | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `:6342`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: doação por antecipação de legítima nasce na partilha do bem (Lei 8.821/89, art. 4º, II, "c")
+> **Pergunta:** erro da `/slot` S2 (rodada P7, resposta reaplicada por posição a pedido; não mede leitura): abertura da sucessão no lugar da partilha.
+>
+> **Explicação do Tutor:**
+> Na doação por antecipação da legítima o imposto nasce na ==data da partilha do bem==, em vida. Cuidado: o Decreto também lista a partilha por antecipação na causa mortis; na Lei ela é da doação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Fato gerador |
+> > | --- | --- |
+> > | doação por antecipação de legítima | partilha do bem |
+> > | causa mortis | abertura da sucessão |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `:6354`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: usufruto simultâneo com direito de acrescer (Lei 8.821/89, art. 4º, II, "d")
+> **Pergunta:** erro da `/slot` S2 (rodada P7, resposta reaplicada por posição a pedido; não mede leitura): apenas na instituição do usufruto.
+>
+> **Explicação do Tutor:**
+> No usufruto simultâneo com ==direito de acrescer==, a ==morte de um dos usufrutuários== gera novo fato gerador da doação, além da instituição e da consolidação da propriedade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Fato gerador da doação |
+> > | --- | --- |
+> > | instituição do usufruto convencional | sim |
+> > | morte de um usufrutuário (com acrescer) | sim, outro |
+> > | extinção / consolidação da propriedade | sim, outro |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `:6356`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: hipóteses de inventário e "de cujus" no exterior caíram (ADI 6.825)
+> **Pergunta:** erro da `/slot` S2 (rodada P7, resposta reaplicada por posição a pedido; não mede leitura): tratei o texto da Lei como vigente.
+>
+> **Explicação do Tutor:**
+> O texto das alíneas "a" e "b" do art. 3º, III, ainda está na Lei, mas foi ==declarado inconstitucional (ADI 6.825)== e o regulamento o retirou. Escrito não é vigente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Onde | Situação |
+> > | --- | --- |
+> > | Lei, art. 3º, III, "a" e "b" | texto mantido, inconstitucional |
+> > | Decreto 33.156, art. 2º | texto retirado (Decreto 56.480/22) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `:6328` e `:6330`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: morte do fiduciário é o fato gerador na substituição de fideicomisso (Lei 8.821/89, art. 4º, I, "b")
+> **Pergunta:** erro da `/slot` S2 (rodada P7, resposta reaplicada por posição a pedido; não mede leitura): homologação do cálculo no lugar da morte do fiduciário.
+>
+> **Explicação do Tutor:**
+> Na substituição de fideicomisso, o imposto (causa mortis) nasce com a ==morte do fiduciário==. O fiduciário recebe primeiro; o fideicomissário é o destinatário final.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Papel |
+> > | --- | --- |
+> > | fiduciário | recebe primeiro; sua morte é o fato gerador |
+> > | fideicomissário | destinatário final do bem |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `:6344`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · Taxas: renovação dos alvarás e registros anuais até 31 de março (Lei 8.109/85, art. 4º)
+> **Pergunta:** erro da `/slot` S2 (lote P6): marquei o último dia útil do ano civil como regra geral de renovação.
+>
+> **Explicação do Tutor:**
+> A regra geral é renovar ==até 31 de março==. O ==último dia útil do ano civil== é exceção de um título específico (Título VII), e o ==dia 5== é dos alvarás mensais. A banca põe a exceção no lugar da regra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Caso | Renovação |
+> > | --- | --- |
+> > | regra geral | até 31 de março |
+> > | Título II (e inciso VIII do item 2 do Título III) | data de emissão; pedido 120 dias antes |
+> > | Título VII | último dia útil do ano civil |
+> > | alvarás mensais | até o dia 5 do mês |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10471` e `:10495`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · Taxas: contribuinte é pessoa física ou jurídica (Lei 8.109/85, art. 2º)
+> **Pergunta:** erro da `/slot` S2 (lote P5, chute): marquei que o contribuinte da Taxa de Serviços Diversos é apenas a pessoa jurídica.
+>
+> **Explicação do Tutor:**
+> Contribuinte da taxa é a ==pessoa, física ou jurídica==, a quem o Estado ==presta ou põe à disposição== serviço público especial, ou que pratica ato sujeito ao ==poder de polícia==. A banca encolhe o conceito ("só PJ", "só quem usa").
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Elemento | O que a lei diz |
+> > | --- | --- |
+> > | quem | pessoa física ou jurídica |
+> > | situação 1 | serviço público especial prestado ou posto à disposição |
+> > | situação 2 | ato ou atividade sujeitos ao poder de polícia |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: incidência, contribuinte, base de cálculo e destino da receita]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10267` e `:10305`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · IPVA: veículo novo paga até o dia 15 do mês seguinte (Decreto 32.144/85, art. 14, III)
+> **Pergunta:** erro da `/slot` S2 (lote P4, chute): marquei o último dia do mês seguinte.
+>
+> **Explicação do Tutor:**
+> O veículo novo paga em ==pagamento único== até o ==dia 15 do mês seguinte== ao da aquisição, sem passar do ano-calendário. Comprou em junho, vence em 15 de julho. O 30 de abril é prazo do usado e não vale para o novo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Veículo | Prazo |
+> > | --- | --- |
+> > | usado | cota única em abril (30/04 em 2026), antecipado ou parcelado |
+> > | novo | dia 15 do mês seguinte à aquisição |
+> > | importado pelo consumidor | uma vez, no desembaraço aduaneiro |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9966` e `:10028`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
+> [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · IPVA: perda do direito à exoneração reduz o imposto pelos meses anteriores ao mês da perda (Decreto 32.144/85, art. 12, § 2º)
+> **Pergunta:** erro da `/slot` S2 (lote P4, chute): marquei que na perda do direito à exoneração o imposto é sempre integral.
+>
+> **Explicação do Tutor:**
+> Veículo novo e perda do direito à exoneração têm a mesma lógica: o imposto do ano é ==reduzido proporcionalmente== pelos meses ==anteriores ao marco== (o mês da aquisição, ou o mês da perda). A perda não gera cobrança integral.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Redução pelos meses... |
+> > | --- | --- |
+> > | veículo novo | anteriores ao mês da aquisição (art. 12, § 1º) |
+> > | perda do direito à exoneração | anteriores ao mês da perda (art. 12, § 2º) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9759` e `:9834`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#04/11]]
+
 > [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · IPVA: reconhecimento da exoneração não gera direito adquirido (Decreto 32.144/85, art. 5º)
 > **Pergunta:** erro da `/slot` S2 (lote P2): marquei que, com prova falsa, o imposto é devido só a partir do reconhecimento. É o contrário: retroage.
 >

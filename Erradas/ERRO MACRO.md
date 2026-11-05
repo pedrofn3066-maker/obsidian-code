@@ -11,53 +11,11 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Conceitos e identidades macroeconômicas: sinais e dupla contagem — caderno C01 MACRO (Ninja - FCC) do Guruja, 28/10/2026:** 3 dos 4 erros do tópico (#299682, #435911, #410754) foram de **sinal ou de parcela repetida**, não de fórmula desconhecida. X − M com sinal trocado; poupança externa com o sinal oposto ao do saldo em conta corrente (Se = −1 quer dizer saldo de +1); e a renda disponível, que já inclui as transferências, somada de novo. Antes de fechar a conta, pergunte: **esse sinal e essa parcela já estão dentro do valor que a questão me deu?** E confira por uma segunda via (Y = C + I + G + X − M).
 - **Balanço de pagamentos — 4 erros em 4 questões do mesmo caderno (28/10/2026):** (1) **classificar a rubrica** (#3975765): lucros e dividendos são renda primária, **conta corrente**, e a conta financeira é só o que se investe (direto, carteira, derivativos, outros); (2) **calcular a variação antes de aceitar o percentual** (#697274); (3) **quem financia o déficit** (#279894): bens, serviços e exportações são partes da conta corrente e não a financiam, quem financia é a conta capital e financeira; (4) **juros → câmbio → balança comercial** (#279663): acertei a depreciação e errei o efeito dela sobre X − M. No VINTEUM de Macro, Balanço de Pagamentos pesa 4,1% com `dom` 1 na tabela e `dom` 2 no heading.
 - **Modelo keynesiano — 2 erros (#3845209, #640420):** multiplicador 1/(1 − PMgC) e leitura da função consumo (c1 é a inclinação; c1 < 1 gera poupança). O heading `Modelo Keynesiano.` da nota está quase vazio (só o link do resumo do TEC).
 - **Padrão de comportamento (provável):** em 7 das 10 questões o erro é de sinal, de parcela repetida ou de classificação de rubrica, e a conta fechou com um valor que existia entre as alternativas (849 → 857, −5 → 22, +1 → −1). Faltou conferir o resultado por uma segunda via antes de marcar.
 - **Nota do cofre:** o fluxo circular, a identidade da demanda, a poupança externa e a renda disponível já estão em [[P1 - Macro Economia]]; **faltam** vazamentos e injeções, poupança bruta direta, a cadeia juros → câmbio → balança, o multiplicador derivado da demanda agregada e a função consumo. Conferi por busca de texto na nota.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
->**c) PIB a custo de fatores. CERTO**
-A soma da remuneração dos fatores de produção é dada pela soma dos salários, juros, lucros e aluguéis.  Esses componentes são custo de produção e nos traz a definição de PIB a custo de fatores.
-
->**D)** o valor correspondente ao **preço do livro.**
-Explicação Professor Celso Natale
-- **Frete** e **Taxa** entrarão na **balança de** **serviços**
-- **IOF** entrará como tributo
-**Valor do bem** que é considerado na **balança comercial** (critério Free on Board)
-
-> **b) O aumento das reservas internacionais tem como contrapartida o aumento da base monetária. CERTO**
-Essa é uma informação preciosa para esse tipo de questão, daquela que vale a pena grifar e deixar marcado.
-O Banco Central é depositário das reservas internacionais no país.
-No balancete do Banco Central, quando temos **aumento na conta de reservas internacionais (ativo), temos um aumento em contrapartida da base monetária (passivo).**
-
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 
@@ -468,3 +426,22 @@ No balancete do Banco Central, quando temos **aumento na conta de reservas inte
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Macro Economia#Modelo Keynesiano.]] — **não encontrei** a função consumo C = c0 + c1·Yd nem a leitura gráfica de c1 na nota.
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Macro Economia.md:556`.
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> >**c) PIB a custo de fatores. CERTO**
+> A soma da remuneração dos fatores de produção é dada pela soma dos salários, juros, lucros e aluguéis.  Esses componentes são custo de produção e nos traz a definição de PIB a custo de fatores.
+>
+> >**D)** o valor correspondente ao **preço do livro.**
+> Explicação Professor Celso Natale
+> - **Frete** e **Taxa** entrarão na **balança de** **serviços**
+> - **IOF** entrará como tributo
+> **Valor do bem** que é considerado na **balança comercial** (critério Free on Board)
+>
+> > **b) O aumento das reservas internacionais tem como contrapartida o aumento da base monetária. CERTO**
+> Essa é uma informação preciosa para esse tipo de questão, daquela que vale a pena grifar e deixar marcado.
+> O Banco Central é depositário das reservas internacionais no país.
+> No balancete do Banco Central, quando temos **aumento na conta de reservas internacionais (ativo), temos um aumento em contrapartida da base monetária (passivo).**

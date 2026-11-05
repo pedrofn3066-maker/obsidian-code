@@ -11,21 +11,8 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Criptografia simétrica × assimétrica (14/10/2026, /aula, 3 de 3 errados):** trocou o número de chaves entre os tipos, montou a associação na ordem da lista e atribuiu confidencialidade à assinatura digital. Sempre conferir quantas chaves, e assinatura ≠ sigilo.
 - **Controle físico × lógico depende do recurso protegido (13/10/2026, /aula):** tratou a classificação como etiqueta fixa por tecnologia. A mesma biometria é física na porta da sala e lógica para entrar no sistema.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
 
 ---
 

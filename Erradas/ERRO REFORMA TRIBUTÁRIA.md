@@ -11,7 +11,6 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Padrão comportamental, não de conteúdo:** no caderno C01 RETRI (23/09/2026), 5 dos 6 erros de "Estrutura Organizacional do CGIBS" foram marcar Errado em item que era cópia literal do art. 27/29/32/41 (competência de órgão) — desconfiança da extensão/detalhe do item, não falta de conteúdo. Item longo e específico sobre competência costuma ser literal, não pegadinha. **Confirmado de novo no caderno C04 RETRI (24/09/2026):** 3 dos 8 erros (split payment, art. 32 § 4º / art. 34, V / art. 55) foram de novo marcar Errado em item literal correto — o padrão não é pontual, é recorrente. **E de novo no caderno C1 RETRI Guruja (28/09/2026):** 3 dos 5 erros (CBS art. 195, § 18; fornecedor art. 3º, § 2º; split payment art. 31, § 1º-A, II) foram marcar Errado em item que era lei seca literal.
 - Da Estrutura Organizacional do CGIBS (arts. 7º a 39 da LC nº 227/2026) — 6/7 erros do caderno C01 RETRI (23/09/2026) vieram daqui.
 - **Caderno C01 RETRI Expert ISS/Santos (05/10/2026), 6 erros, 2 deles repetidos:** #3929564 (Diretoria Executiva × Assessoria, art. 27, XXIII) e #3945655 (art. 32, V) já tinham sido erradas em 15/09 e foram erradas de novo, com a mesma alternativa marcada. Em ambos a lição já estava no cofre; o que falta é fixar. Os outros 4: quórum do art. 10 (30% × **mais de 50%** da população), escala da retenção do art. 109 (80% só até 2032, depois 90% e 1/45 ao ano) e as deduções do FCP/Fundeb/CGIBS nos arts. 122 e 123 (2 erros, ponto cego de **conteúdo**: Fundeb e CGIBS incidem também sobre o FCP; no componente de fundos estaduais só o CGIBS). Padrão comportamental de novo: 3 dos 6 foram marcar Errado em item que era Certo.
@@ -28,50 +27,6 @@ tags:
 - **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
 - **Sujeição passiva: contribuinte × não contribuinte × responsável (arts. 21 a 26 e 164 a 165 da LC nº 214/2025) — 2/3 erros do caderno C08 RETRI Ninja ISS/Santos Guruja (07/10/2026):** ponto cego de **conteúdo**, nos dois casos por **estender a condição de contribuinte** a quem a lei trata de outro jeito: o nanoempreendedor (#3846967) é **não contribuinte** por regra e só entra se optar (art. 26, IV e § 1º, II), e o adquirente sem documento fiscal (#4122710) é **responsável solidário** (art. 24, I), não contribuinte (art. 21, II só tem licitação pública e leilão judicial). O #4122710 (FCC SEFAZ-CE Q17) já estava absorvido no cofre como prova anterior com lupa. O terceiro erro do lote foi **local da operação** (#4122708, art. 11): critério da entrega (bem material, inciso I) colado no bem imaterial, que cai no inciso X (domicílio do adquirente). Os arts. 164 e 165 (produtor rural, R$ 3,6 mi) **não estão no cofre**.
 - **Caderno C03 RETRI Ninja Guruja (04/11/2026), 7 erros (6 entradas novas, #3370870 já registrada em 24/09), sem lacuna de conteúdo nova: padrão comportamental nos dois sentidos.** 5 dos 7 foram marcar Certo em item com **um termo trocado**: Selic diária no lugar de mensal + 1% (art. 39, § 9º × § 11), 365 dias e 10 dias no lugar de 360 e 15 (§§ 6º e 7º), "apenas compensação" no lugar de compensação ou ressarcimento (§ 1º), alíquota zero somada à anulação de créditos (arts. 51 e 52) e "alguma" no lugar de "nenhuma" das duas modalidades do art. 48. Os outros 2 (art. 46, § 2º, apuração assistida; art. 53, § 1º, ressarcimento no lugar do inciso III) foram o já conhecido marcar Errado em item literal. Subtópicos: **Ressarcimento (art. 39)**, 3 erros, e **Não cumulatividade (arts. 47 a 56)**, 3 erros; os dois já estavam bem grifados no cofre, então o gargalo é leitura de uma palavra, não falta de nota. **Reincidência:** #3370870 (art. 39, § 1º: o remanescente do saldo a recuperar pode ser compensado **ou ressarcido**, não "apenas compensado") foi errada em 24/09 e de novo em 04/11, com a mesma alternativa marcada (Certo). A entrada de referência está em 24/09 neste caderno; o que falha é o "apenas" no fecho de um item que começa literal.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
->Não há essa exigência para o cargo de Presidente do Comitê, apenas para a composição do corpo técnico da instituição.
-Art. 156-B § 5º O Presidente do Comitê Gestor do Imposto sobre Bens e Serviços deverá ter notórios conhecimentos de **administração tributária**.
-_Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos em **economia / tributos / administração pública**" - **errado**._
-
-
-# FCC
-- #banca/fcc 
-
-- E) As referências presentes nesta Lei Complementar às ~~alíquotas de referência~~ alíquotas-padrão devem ser entendidas como remissões às alíquotas fixadas por cada ente federativo da forma prevista.
-
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
-
-> [!bug] Q122 — ISS Guarulhos · processo administrativo tributário do IBS (LC 227/26)
-> **Onde caí:** marquei **D** (intimado após 15 dias do comprovante de entrega no DTE); gabarito **E**.
-> **A Regra:** o processo observa princípios como simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé. Nota: [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]]. `#pegadinha`
-> **Revisão Ativa:** princípios do processo administrativo tributário do IBS :: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé
-> **Pendência:** o prazo certo de intimação depende do texto da LC 227/26, que a nota ainda não tem.
->
-> **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão desta prova — a IBAM 2026 Guarulhos Q122 (gab. E, preliminar) é este registro: marcou D e o gabarito é E, como aqui; a prova resolvida traz a intimação após 10 dias (LC 214, art. 333, §2º), não 15; a Q160 (gab. E) cobrou a ciência dos atos na Lei municipal 5.420/1999 (art. 4º: pessoal, carta com AR, edital), não o prazo de intimação do IBS · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q160]] · a FCC 2026 SEFAZ-CE Q19 (gab. E, preliminar) cobra o art. 57 (sistema eletrônico do CGIBS) como a certa, o que aqui era o distrator (A) com o e-CAC · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]] Além disso: 🔶 Mesmo heading (Processo administrativo tributário do IBS (LC 227/26)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q40 (gab. A, preliminar), PAT do IBS: recurso de ofício incabível · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q40]].
-
-- **Corrigindo o item:** A sociedade em conta de participação poderá optar pelo regime regular do IBS e da CBS, No entanto, caso ela não exerça essa opção, o ~~**sócio participante**~~ **sócio ostensivo** ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a ~~**sócios ostensivos**~~ **sócios participantes**.
 
 ---
 
@@ -3181,3 +3136,26 @@ _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)]]
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1686`, `:1694-1695`
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> >Não há essa exigência para o cargo de Presidente do Comitê, apenas para a composição do corpo técnico da instituição.
+> Art. 156-B § 5º O Presidente do Comitê Gestor do Imposto sobre Bens e Serviços deverá ter notórios conhecimentos de **administração tributária**.
+> _Pegadinha possível da banca: "o presidente deverá ter notórios conhecimentos em **economia / tributos / administração pública**" - **errado**._
+
+> [!note]- FCC
+> - E) As referências presentes nesta Lei Complementar às ~~alíquotas de referência~~ alíquotas-padrão devem ser entendidas como remissões às alíquotas fixadas por cada ente federativo da forma prevista.
+
+> [!note]- Outras bancas
+> > [!bug] Q122 — ISS Guarulhos · processo administrativo tributário do IBS (LC 227/26)
+> > **Onde caí:** marquei **D** (intimado após 15 dias do comprovante de entrega no DTE); gabarito **E**.
+> > **A Regra:** o processo observa princípios como simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé. Nota: [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]]. `#pegadinha`
+> > **Revisão Ativa:** princípios do processo administrativo tributário do IBS :: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé
+> > **Pendência:** o prazo certo de intimação depende do texto da LC 227/26, que a nota ainda não tem.
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🟰 É a própria questão desta prova — a IBAM 2026 Guarulhos Q122 (gab. E, preliminar) é este registro: marcou D e o gabarito é E, como aqui; a prova resolvida traz a intimação após 10 dias (LC 214, art. 333, §2º), não 15; a Q160 (gab. E) cobrou a ciência dos atos na Lei municipal 5.420/1999 (art. 4º: pessoal, carta com AR, edital), não o prazo de intimação do IBS · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q122]] · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q160]] · a FCC 2026 SEFAZ-CE Q19 (gab. E, preliminar) cobra o art. 57 (sistema eletrônico do CGIBS) como a certa, o que aqui era o distrator (A) com o e-CAC · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]] Além disso: 🔶 Mesmo heading (Processo administrativo tributário do IBS (LC 227/26)), outro ângulo — FCC 2026 ISS Manaus (Específicos) Q40 (gab. A, preliminar), PAT do IBS: recurso de ofício incabível · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q40]].
+>
+> - **Corrigindo o item:** A sociedade em conta de participação poderá optar pelo regime regular do IBS e da CBS, No entanto, caso ela não exerça essa opção, o ~~**sócio participante**~~ **sócio ostensivo** ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a ~~**sócios ostensivos**~~ **sócios participantes**.

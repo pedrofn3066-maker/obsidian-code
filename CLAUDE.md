@@ -30,12 +30,13 @@ Ponto de entrada do estudo: `00 INÍCIO.md` (só o que o Pedro usa no dia a dia)
 | `Claude/` | Respostas do `/tutor` salvas por matéria (`Claude - <Matéria>.md`), mais o painel `Claude - Controle de Estudos Diários.md`. Antes se chamava `Gemini/`. |
 | `Detalhes/Antigravity/` | Documentação, diretrizes e histórico do agente Antigravity (Google DeepMind). |
 | `PY/` | Scripts de apoio (TEC, planos, índices). Prefira rodá-los a ler arquivo na unha. |
+| `Excalidraw/` | Mapas mentais da `/mapa`, uma subpasta por matéria (pasta configurada no plugin Excalidraw). Gerados por `PY/mapa-excalidraw.py`; regerar sobrescreve o que foi desenhado à mão. |
 | `TEMPLATE/` | Modelos de nota. |
 | `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis e wiki gerada (esquema em `Detalhes/WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
 
 ## Skills
 
-O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skills` é um **link** para `../.agents/skills`, então os dois caminhos funcionam e aparecem as mesmas skills. `.claude/commands/` não é mais usada (os comandos viraram skills). Todas são **pastas reais** em `.agents/skills/` (`aula`, `slot`, `revisao`, `vespera`, `tutor`, `tirar-duvida`, `treino`, `openartifacts-publish`, `tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`, `reescrever-fonte-primaria`), que é a **fonte única**; o Pedro usa só o Claudian. Desde 03/11/2026 as `copilot-*` e as cópias locais de `obsidian-*` e `json-canvas` estão em `Detalhes/skills-desativadas/` (as `obsidian-*` e a `json-canvas` continuam vindo pelo plugin `anthropic-skills`). `Detalhes/copilot/skills/` é cópia antiga do plugin Copilot (desativado): não edite lá. Não use links para `copilot/skills`: o plugin Copilot os apagava ao abrir o Obsidian.
+O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skills` é um **link** para `../.agents/skills`, então os dois caminhos funcionam e aparecem as mesmas skills. `.claude/commands/` não é mais usada (os comandos viraram skills). Todas são **pastas reais** em `.agents/skills/` (`aula`, `slot`, `revisao`, `vespera`, `tutor`, `tirar-duvida`, `treino`, `openartifacts-publish`, `mapa`, `tec-erros`, `importar-tec`, `triar-inbox*`, `absorver-*`, `reescrever-fonte-primaria`), que é a **fonte única**; o Pedro usa só o Claudian. Desde 03/11/2026 as `copilot-*` e as cópias locais de `obsidian-*` e `json-canvas` estão em `Detalhes/skills-desativadas/` (as `obsidian-*` e a `json-canvas` continuam vindo pelo plugin `anthropic-skills`). `Detalhes/copilot/skills/` é cópia antiga do plugin Copilot (desativado): não edite lá. Não use links para `copilot/skills`: o plugin Copilot os apagava ao abrir o Obsidian.
 
 - `/tirar-duvida` — explica pelo cofre primeiro; só pesquisa na internet, em fonte oficial, se o cofre não cobrir.
 - `/treino` — questões (Artifact) e flashcards a partir dos erros do TEC.
@@ -50,6 +51,7 @@ O diretório real das skills é `.agents/skills/<nome>/SKILL.md`; `.claude/skill
 - `/triar-inbox` e `/triar-inbox-plus` — distribuem `Capturas.md` nas notas de `MATERIAS/`.
 - `/absorver-pdf` e `/absorver-provas` — absorvem PDF ou prova antiga, **propondo antes de escrever**.
 - `/absorver-caderno` — (só digitado pelo Pedro, no Mac; desde 01/11/2026) lê o JSON do favorito 📚 `PY/tec-caderno-bookmarklet.html` (via `PY/tec-pontos.py`), extrai o **ponto cobrado** (conceito + detalhe que a banca troca) em palavras próprias, **propõe a tabela** e só grava `Questoes/Pontos/` depois do "sim"; depois treina mini-itens FCC curtos no padrão da `/aula` (`Lote` = `T1`…). O enunciado, as alternativas e o comentário do TEC **não entram no cofre**; o JSON fica em `~/Downloads`.
+- `/mapa` — (desde 04/11/2026) mapa mental no Excalidraw dos erros de uma matéria, de um tema ou de um trecho: monta a árvore só com o que o cofre tem (cada caixa linka o heading de origem), **propõe o esboço** e, depois do "sim", grava com `PY/mapa-excalidraw.py` em `Excalidraw/<Matéria>/` e embute num callout `🗺️ Mapa mental` recolhido sob o heading (erros espalhados: no `🎯 Mapeamento de Pontos Cegos` do `ERRO *.md`).
 - `/reescrever-fonte-primaria` — reescreve notas de `MATERIAS/` a partir da lei e da norma oficial para tirar a derivação de cursos (Estratégia, Guruja, TEC), **propondo a tabela antes de gravar**. Estado e fila da Penal em `.agents/skills/reescrever-fonte-primaria/references/estado-penal.md`.
 
 Antes de executar um desses, leia o `SKILL.md` dele: as regras estão lá.

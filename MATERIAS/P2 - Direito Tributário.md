@@ -6379,9 +6379,9 @@ Admitindo a ação proposta pela Fazenda Pública, **o despacho do juiz importa 
 
 - **Citação** do devedor, para no prazo de **5 dias** pagar a dívida ou garantir a execução
     
-- **Penhora**, se não paga a dívida nem garantida a execução
+- **Penhora**, <mark style="background:rgba(255,0,0,0.25)">se não paga a dívida nem garantida a execução</mark>
     
-- **Arresto**, se o executado não tiver domicílio ou dele se ocultar
+- **Arresto**, <mark style="background:rgba(255,0,0,0.25)">se o executado não tiver domicílio ou dele se ocultar</mark>
     
 - **Registro da penhora ou do arresto**
     
@@ -6526,7 +6526,7 @@ Os **embargos à execução fiscal** constituem a principal modalidade de **defe
 ### 3.2. Prazo e Requisitos
 - [ ] status [dom:: 3] [peso:: 3]
 
-O **prazo para oposição** dos embargos é de **30 dias**, contados:
+O **prazo para oposição** dos embargos é de **<mark style="background:rgba(255,0,0,0.25)">30 dias</mark>**, contados:
 
 - Do depósito
     
@@ -6654,7 +6654,7 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
 
 - **Regra**: **após a constituição do crédito**, inclusive no curso da execução judicial
     
-- **Exceção**: independe da prévia constituição quando o devedor:
+- **Exceção**: <mark style="background:rgba(255,0,0,0.25)">independe da prévia constituição</mark> quando o devedor:
     
     - Notificado para recolhimento, **põe bens em nome de terceiros**
         

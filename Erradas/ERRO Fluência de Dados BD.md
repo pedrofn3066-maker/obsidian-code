@@ -11,56 +11,12 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Bloco A de BD, primeiro caderno (C01 TINFO [BD] Ninja, 22/10/2026): 5 erros em 5 tópicos diferentes** (projeto lógico × físico, locks, federado, chave-valor, paginação de sombra), o que aponta para matéria ainda nova (todos os headings do Bloco A estão com domínio 0). Dois pontos para voltar: (1) **isolamento × atomicidade distribuída**: lock exclusivo evita dirty read, 2PC/3PC só confirmam transação distribuída (#2792738); (2) **"nunca"/"exige" em recuperação**: diretório de sombra nunca é alterado, mas pode ficar na memória e não exige log em monousuário (#3176031). Federado (#3076413) não está no cofre; o heading "Outros Tipos e Modelos" está vazio.
 - **Padrão comportamental, CEBRASPE (22/10/2026):** os 2 itens C/E do TCE-AC (#3076413 e #3076438) eram **Certo** e marquei **Errado** nos dois. Em ambos o item era literal ao livro; o que pesou foi a desconfiança de frase que parece forçada ("autonomia × centralizado", "menos adequados"). Em item C/E de TI, procurar o que está errado antes de marcar Errado: se nada contradiz o conceito, é Certo.
 - **Bloco B de BD, primeiro caderno (C02 TINFO [BD] Ninja, 03/11/2026): 7 erros, 5 deles em "Conceitos e Fundamentos de Modelo Relacional".** Conteúdo para voltar: (1) **FNBC × 3FN** (#2217485 e #2046914): na FNBC o teste é o **determinante ser superchave**; a 3FN tem uma segunda saída ("A é membro de chave candidata"); `→→` é 4FN. O heading **Normalização** está vazio e a 3FN/4FN não estão no cofre. (2) **UNIQUE × PRIMARY KEY** (#3685193): única aceita NULL, primária não. (3) **Relacional × NoSQL × vetorial** (#3600984 e #3076416): cada distrator descreve outro tipo de banco; "exclusiva" mata o item NoSQL. (4) **Entidade associativa** (#3041222) e **vetorial** não estão no cofre.
 - **Padrão comportamental, CEBRASPE (03/11/2026):** nos 2 itens C/E do lote (#3041222 e #3076416) marquei **Certo** e os dois eram **Errado**; em um deles o gatilho é a palavra absoluta "exclusiva". É o contrário do padrão de 22/10 (Errado em item Certo): a calibração do C/E ainda oscila. Em C/E de TI, procurar a palavra absoluta ("exclusivamente", "sempre", "somente") antes de marcar Certo.
 - **Bloco C de BD, primeiro caderno (C03 TINFO [BD] Ninja, 03/11/2026): 7 erros, 4 em Cloud Computing** (#3173385, #2876871, #3052940, #2589540): a fronteira **IaaS × PaaS**. Pergunta de decisão: **quem instala e administra o sistema operacional?** Cliente = IaaS (administra VM, SO, middleware, aplicação); provedor = PaaS (cliente só com **aplicações e dados**). Pontos isolados: **B-tree** é o índice padrão do relacional, não o bitmap (#2792736); **drill down detalha, drill up resume** (#2579736); **decomposição = slice/dice**, vista bidimensional do cubo (#3663365). A nota tem as definições de cloud, mas a divisão de responsabilidades só aparece em imagens; "decomposição" não aparece.
 - **Padrão comportamental, CEBRASPE (03/11/2026, C03):** nos 2 itens com palavra restritiva ("**necessariamente**" no #3173385, "**apenas**" no #2589540) marquei **Certo** e os dois eram **Errado**; nos itens que descreviam fato literal (#3663365 e #2876871) marquei **Errado** e eram **Certo**. Antes de julgar, ache o termo que muda a frase (palavra restritiva) e cheque se o conceito dela sustenta: na dúvida de frase longa e bem escrita, tende a ser Certo.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-- Para ser uma entidade **associativa** precisaria ser um <mark style="background:rgba(5, 117, 197, 0.2)">relacionamento muitos para muitos</mark>;
-Relacionamentos:
-1:1 (Fusão de tabelas);
-1:N ( Criação de mais uma coluna do lado N com a chave estrangeira do lado 1);
-N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herda a chave primária das outras duas tabelas).
-
-- A **modelagem do tipo relacional** organiza os dados em forma de **tabelas**, **com linhas e colunas**, e utiliza os elementos de medidas e dimensões.
-- Logo, no modelo relacional de dados todas as relações necessitam de uma chave primária formada por uma ou mais ~~tuplas~~ <mark style="background:#fff88f">colunas</mark> que identificam um único registro <mark style="background:rgba(74, 82, 199, 0.2)">/ linha/ tupla.</mark>
-<mark style="background:rgba(5, 117, 197, 0.2)">- Tuplas = linhas = registros = instâncias;</mark>
-<mark style="background:rgba(5, 117, 197, 0.2)">- Colunas = Campos = Atributos = Domínios = Cabeçalhos;</mark>
-<mark style="background:rgba(5, 117, 197, 0.2)">- Tabelas = Relações = Entidades.</mark>
-
-- **ITEM CERTO**. Em questões de concurso, especialmente aquelas que abordam conceitos teóricos de normalização, o foco está no entendimento **canônico** das formas normais. Nesse contexto, a 5FN é considerada a forma normal que elimina todas as anomalias **passíveis de serem resolvidas por projeções**.
-
-
-
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 
@@ -618,3 +574,22 @@ N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herd
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#RECUPERAÇÃO DE DADOS]] — o cofre só traz a definição geral (cópia "sombra" antes da modificação, evita logs complexos). **Faltam** diretório ativo × de sombra, NO-UNDO/NO-REDO, páginas de tamanho fixo e a condição do log em multiusuário; vieram do comentário do TEC (Navathe, p. 552–553).
 > > > **Fonte:** TEC #3176031 · comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados BD.md:420`
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> - Para ser uma entidade **associativa** precisaria ser um <mark style="background:rgba(5, 117, 197, 0.2)">relacionamento muitos para muitos</mark>;
+> Relacionamentos:
+> 1:1 (Fusão de tabelas);
+> 1:N ( Criação de mais uma coluna do lado N com a chave estrangeira do lado 1);
+> N:N ( Criação de mais uma tabela chamada de ''entidade associativa a qual herda a chave primária das outras duas tabelas).
+>
+> - A **modelagem do tipo relacional** organiza os dados em forma de **tabelas**, **com linhas e colunas**, e utiliza os elementos de medidas e dimensões.
+> - Logo, no modelo relacional de dados todas as relações necessitam de uma chave primária formada por uma ou mais ~~tuplas~~ <mark style="background:#fff88f">colunas</mark> que identificam um único registro <mark style="background:rgba(74, 82, 199, 0.2)">/ linha/ tupla.</mark>
+> <mark style="background:rgba(5, 117, 197, 0.2)">- Tuplas = linhas = registros = instâncias;</mark>
+> <mark style="background:rgba(5, 117, 197, 0.2)">- Colunas = Campos = Atributos = Domínios = Cabeçalhos;</mark>
+> <mark style="background:rgba(5, 117, 197, 0.2)">- Tabelas = Relações = Entidades.</mark>
+>
+> - **ITEM CERTO**. Em questões de concurso, especialmente aquelas que abordam conceitos teóricos de normalização, o foco está no entendimento **canônico** das formas normais. Nesse contexto, a 5FN é considerada a forma normal que elimina todas as anomalias **passíveis de serem resolvidas por projeções**.

@@ -11,35 +11,8 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Matéria inteiramente nova** — primeiro caderno de Estatística (C02, 25/09/2026): 6 erros em 5 assuntos diferentes, todos dentro de Medidas de Dispersão (desvio em relação à média, desvio médio, variância/desvio padrão, coeficiente de variação, propriedades). Faz tempo que não revisa Estatística — o bloco inteiro precisa de reforço, não só um ponto isolado.
 - **Propriedades das Medidas de Dispersão — 2 erros no caderno C02 (25/09/2026):** não aplicou corretamente que somar/subtrair constante não altera variância nem desvio padrão (grupos deslocados) e errou o sistema para achar `a` e `b` de uma transformação linear `Y = aX + b`. Padrão: sabe a regra de cor, mas trava ao aplicá-la num problema com números.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 

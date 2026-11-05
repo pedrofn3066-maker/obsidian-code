@@ -403,3 +403,52 @@ tags:
 >
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] · [[ERRO DIREITO TRIBUTÁRIO#03/11]]
+
+### 04/11
+
+> [!question]- 04/11/2026 · Direito Tributário · Embargos à execução fiscal: 30 dias da garantia (treino de erro, lote T1, chute)
+> **Pergunta:** qual o prazo e o marco dos embargos na execução fiscal?
+>
+> **Explicação do Tutor:**
+> Dois relógios diferentes: a **citação** abre <span class="g-prazo">5 dias</span> para pagar ou garantir; só depois de ==garantida a execução== começam os <span class="g-prazo">30 dias</span> dos embargos, contados do depósito, da juntada da fiança ou do seguro, ou da intimação da penhora. Sem garantia, não há embargos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ato | Prazo | Marco |
+> > | --- | --- | --- |
+> > | Pagar ou garantir | 5 dias | citação |
+> > | Embargos | 30 dias | depósito, juntada da fiança/seguro ou intimação da penhora |
+> > | Contestar a cautelar fiscal | 15 dias | juntada do mandado de citação ou da execução da liminar |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#3.2. Prazo e Requisitos]] · [[ERRO DIREITO TRIBUTÁRIO#04/11]]
+
+> [!question]- 04/11/2026 · Direito Tributário · Despacho inicial da LEF: arresto × penhora (treino de erro, lote T1, chute)
+> **Pergunta:** o despacho que defere a inicial ordena arresto e penhora em que condições?
+>
+> **Explicação do Tutor:**
+> O despacho já deixa tudo ordenado, cada medida com a sua condição. ==Penhora==: <span class="g-cond">se não pagou nem garantiu</span> a execução. ==Arresto==: <span class="g-cond">se não tem domicílio ou se oculta</span>. Regra de bolso: arresto é para quem **some**; penhora é para quem **não paga**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Medida | Condição |
+> > | --- | --- |
+> > | Penhora | não pagou nem garantiu a execução |
+> > | Arresto | sem domicílio ou se oculta |
+> > | Registro da penhora/arresto | independe de custas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#2.5.1. Despacho Inicial e Citação]] · [[ERRO DIREITO TRIBUTÁRIO#04/11]]
+> [!question]- 04/11/2026 · Direito Tributário · Cautelar fiscal antes da constituição do crédito (treino de erro, lote T3, chute)
+> **Pergunta:** quando a cautelar fiscal pode ser requerida antes de constituído o crédito?
+>
+> **Explicação do Tutor:**
+> Regra: ==depois== da constituição do crédito, até no curso da execução. Exceção, em duas hipóteses: o devedor <span class="g-cond">põe bens em nome de terceiros</span> depois de notificado, ou <span class="g-cond">aliena bens sem comunicar</span> o órgão fazendário quando a lei exige. Aí a prévia constituição é dispensada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Quando cabe |
+> > | --- | --- |
+> > | Regra geral | após a constituição do crédito, inclusive no curso da execução |
+> > | Notificado que põe bens em nome de terceiros | independe da prévia constituição |
+> > | Aliena bens sem comunicar o fisco | independe da prévia constituição |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#5.3. Momento de Requerimento]] · [[ERRO DIREITO TRIBUTÁRIO#04/11]]

@@ -11,7 +11,6 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Análise Vertical × Horizontal — 3 erros seguidos no caderno C04 (24/09/2026), sempre trocando a direção.** É o ponto mais claro: matéria inteiramente nova (nunca estudada antes), e as bancas adoram testar exatamente a troca AH↔AV. Grude o macete: **Horizontal = tempo** (mesma conta, anos diferentes), **Vertical = estrutura** (contas diferentes, mesmo ano).
 - **Fórmulas de índices trocadas por "quase certo"** — 2 erros (liquidez seca marcada como corrente; participação de capital de terceiros com só o PNC no numerador). O padrão: memorizar por decoreba sem entender o que cada índice exclui/inclui erra fácil quando a banca troca uma palavra da fórmula.
 - **Cálculo de rentabilidade usando a base errada** — 2 erros (ROE calculado sobre o Passivo em vez do Patrimônio Líquido; giro/margem com ativo total em vez de ativo total **médio**, quando o enunciado fornece a média). Sempre conferir qual base o enunciado está pedindo antes de aplicar a fórmula decorada.
@@ -31,32 +30,6 @@ tags:
   - **Histórico e cálculo das reservas de lucros (#3365913 e #3846744):** Em #3365913 achei que a reversão de contingência era inovação da Lei 11.638/2007 (já constava desde 1976 no art. 195, § 2º; a Lei 11.638 introduziu o **art. 195-A**, criando a Reserva de Incentivos Fiscais). Em #3846744 calculei os dividendos sem excluir a parcela retida na Reserva de Incentivos Fiscais, contrariando o art. 195-A c/c art. 202, I.
 - **MEP: o que passa pela DRE e o que só mexe no investimento (caderno C04 CTBGA Ninja - Guruja, 27/10/2026):** 2º erro seguido no mesmo ponto (antes #4122772, 09/10; agora #3846339, FCC). Marquei R$ 360.000 de equivalência (D), que é 60% × (800.000 − 200.000): pus o ajuste de conversão (ORA) dentro do resultado de equivalência. O **REP é só a parcela do lucro** (60% × 800.000 = 480.000); o ORA da investida altera o saldo do investimento, mas tem contrapartida em ORA/PL da investidora, **não passa pela DRE**; dividendos baixam o investimento e não são receita. Ordem de resolução: (1) investimento inicial = preço pago (ágio dentro do saldo, sem amortizar); (2) uma linha por mutação do PL da investida × %; (3) só então separar o que é REP. Distratores da FCC: (C) esquece os dividendos, (E) é a variação líquida do investimento, (A) é só 60% do valor justo, sem o goodwill. A ponte com o cofre existe em [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], mas falta o exemplo com ágio, ORA e dividendos juntos.
 - **Razão × Diário e lei tributária na escrituração (29/10, `/aula`, 2ª rodada depois de 12/10):** troquei de novo unidade de registro (conta × lançamento) e autenticação (Razão dispensa, Diário requer), e mandei a lei tributária para a escrituração mercantil com nota explicativa (ela vai **exclusivamente** em livros ou registros auxiliares). Fixe os pares: Razão = conta, sistemático, dispensa autenticação; Diário = lançamento, cronológico, requer. Voltou no lote 15, no item em que o livro vinha **descrito** e eu tinha de dar o nome (Diário = cada operação, na ordem do tempo; Razão = por conta, com saldo): parta da descrição, não do nome.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 

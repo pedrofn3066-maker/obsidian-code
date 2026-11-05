@@ -11,7 +11,6 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - Balanço Orçamentário (MCASP e NBC TSP 13) — 2 erros no caderno C02 (23/09/2026): critério de classificação receita x despesa, e um bloco V/F (TEC não publicou resolução; item III resolvido via cofre, item IV ainda em aberto).
 - Balanço Financeiro — 2 erros no caderno C02 (23/09/2026): confusão de definição com a DVP, e um cálculo numérico do saldo financeiro (resolvido via fórmula do cofre — ver 💭 Dúvidas respondidas).
 - Demonstração das Mutações do Patrimônio Líquido (DMPL) — 2 erros no caderno C02 (23/09/2026): onde entra o ajuste de exercício anterior, e a conta patrimônio social/capital social.
@@ -22,34 +21,6 @@ tags:
 - Definições com termo trocado (MCASP / NBC TSP Estrutura Conceitual) — 2 erros no caderno C04 (02/10/2026): "internas/externas" e "oriundos/não oriundos"; depreciação × redução ao valor recuperável. O texto está certo e o **nome** está errado: conferir o nome contra o que o texto descreve.
 - Despesa patrimonial × orçamentária e classificação das variações patrimoniais — 2 erros no caderno C05 (06/10/2026): marquei o empenho como momento da despesa patrimonial de material de expediente (é o consumo, na saída do estoque) e marquei "qualitativa" para a apropriação mensal do 13º, que é VPD quantitativa. Regra: empenho é fato orçamentário; VPA/VPD (quantitativas) mudam o patrimônio líquido, qualitativa é só permuta. O cofre tem a regra geral (regimes, linhas 205-225), mas não os exemplos de estoque e de VP por fato.
 - Lacunas de conteúdo achadas no caderno C05 (06/10/2026), **fora do cofre**: Estrutura Conceitual item 8.11 (informação para avaliar eficiência e eficácia na prestação de serviços), NBC TSP 24 (itens monetários × taxa de fechamento; **absorvida em 06/10** no `P2 - CASP`, heading "Efeitos das mudanças nas taxas de câmbio", com a vigência na tabela) e VPD paga antecipadamente × estoque. Candidatos a `/absorver-pdf` ou `/triar-inbox`.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
-
-- 2.19 Alguns recursos para dar suporte às atividades das entidades do setor público<mark style="background:rgba(240, 200, 0, 0.2)"> podem ser recebidos de doadores, credores por empréstimos ou como resultado de transações com contraprestação.</mark> Entretanto, os recursos se originam, predominantemente, de transações sem contraprestação advindas dos contribuintes e de outros, de acordo com as **expectativas refletidas no orçamento aprovado.**
 
 ---
 
@@ -1388,3 +1359,10 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - CASP#- Patrimônio público]] (resultado patrimonial, art. 104 — grounded) · superávit/déficit financeiro no Balanço Patrimonial não está citado literalmente no cofre ainda.
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- Outras bancas
+> - 2.19 Alguns recursos para dar suporte às atividades das entidades do setor público<mark style="background:rgba(240, 200, 0, 0.2)"> podem ser recebidos de doadores, credores por empréstimos ou como resultado de transações com contraprestação.</mark> Entretanto, os recursos se originam, predominantemente, de transações sem contraprestação advindas dos contribuintes e de outros, de acordo com as **expectativas refletidas no orçamento aprovado.**

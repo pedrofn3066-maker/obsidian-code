@@ -21,17 +21,288 @@ tags:
 
 ---
 
-## ❌ Registro de Erros (TEC Concursos)
-
----
-
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
 ### 04/11
 
-> [!calendar]- 📅 04/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 04/11/2026 (11 dúvidas · clique para expandir)
+> > [!question]- 04/11 21:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — causa mortis: fato gerador na abertura da sucessão
+> > Maria faleceu em 10 de março. O inventário foi aberto em junho e a partilha foi homologada em dezembro. O fato gerador do ITCD causa mortis ocorre:
+> >
+> > (A) em junho, na abertura do inventário.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">em dezembro, na homologação da partilha.</mark>
+> > (C) <mark style="background:#affad1">em 10 de março, na data da abertura da sucessão.</mark>
+> > (D) na data do pagamento do imposto.
+> > (E) na data do trânsito em julgado da sentença de partilha.
+> >
+> > **Marquei:** 🟥 B (letra reaplicada por posição, a pedido; não mede leitura) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na causa mortis o imposto nasce com a <mark style="background:#fff88f">==abertura da sucessão==</mark>, isto é, a data da morte (10 de março). Inventário, homologação, partilha e pagamento acontecem depois e não mudam o momento.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | É o fato gerador? |
+> > > | --- | --- |
+> > > | morte / abertura da sucessão (10/03) | sim |
+> > > | abertura do inventário, homologação, trânsito em julgado | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O processo (inventário, partilha, homologação) soa como o "momento" do imposto, mas a lei fixa a morte. Seu texto da recuperação ativa trazia a mesma troca ("partilha").
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 4º, I, "a": "na data da <mark style="background:#fff88f">abertura da sucessão legítima ou testamentária</mark>, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6342`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6342` (Lei 8.821/89, art. 4º, I, "a", p. 2 do PDF `LEIN8821DE27DEJANEIRODE1989doc.pdf`)
+>
+> > [!question]- 04/11 21:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — doação por antecipação de legítima: fato gerador na partilha do bem
+> > Um pai divide seus imóveis entre os filhos, em vida, por antecipação da legítima. Quanto ao ITCD da doação, o fato gerador ocorre:
+> >
+> > (A) na data da abertura da sucessão do pai.
+> > (B) na data do registro dos imóveis em nome dos filhos.
+> > (C) na data da homologação do cálculo do imposto.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">na data do pagamento do imposto.</mark>
+> > (E) <mark style="background:#affad1">na data da partilha do bem.</mark>
+> >
+> > **Marquei:** 🟥 D (letra reaplicada por posição, a pedido; não mede leitura) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na doação por antecipação da legítima o imposto nasce na <mark style="background:#fff88f"><span class="g-comp">==data da partilha do bem==</span></mark>, em vida, e não na morte do doador nem no registro ou no pagamento.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Fato gerador |
+> > > | --- | --- |
+> > > | doação por antecipação de legítima | data da partilha do bem |
+> > > | causa mortis | abertura da sucessão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O Decreto também lista a partilha por antecipação de legítima na causa mortis (art. 3º, I, "c"), o que confunde; na Lei, ela é da doação. Leia o tributo (doação) antes do momento.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 4º, II, "c": "na data da <mark style="background:#fff88f">partilha de bem por antecipação da legítima</mark>".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6354`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6354` (Lei 8.821/89, art. 4º, II, "c", p. 2 do PDF)
+>
+> > [!question]- 04/11 21:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — usufruto simultâneo com direito de acrescer: fato gerador na morte de um dos usufrutuários
+> > O usufruto de um bem é doado a dois irmãos, com direito de acrescer ao sobrevivente. Na morte de um deles, o fato gerador do ITCD da doação:
+> >
+> > (A) não ocorre, porque nada se transmite ao sobrevivente.
+> > (B) ocorre apenas na morte do último usufrutuário.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ocorre somente na data da instituição do usufruto.</mark>
+> > (D) <mark style="background:#affad1">ocorre na data da morte de um dos usufrutuários.</mark>
+> > (E) ocorre na data do registro do usufruto.
+> >
+> > **Marquei:** 🟥 C (letra reaplicada por posição, a pedido; não mede leitura) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No usufruto simultâneo com <mark style="background:#fff88f">==direito de acrescer==</mark>, a parte do que morre passa ao sobrevivente: há novo fato gerador da doação na <mark style="background:#fff88f">==data da morte de um dos usufrutuários==</mark>, além do da instituição.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Fato gerador da doação |
+> > > | --- | --- |
+> > > | instituição do usufruto convencional | sim |
+> > > | morte de um dos usufrutuários (com direito de acrescer) | sim, outro |
+> > > | consolidação da propriedade (extinção do usufruto) | sim, outro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você tinha esse ponto na recuperação ativa só pela metade (instituição e extinção). Faltava a morte de um dos usufrutuários.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 4º, II, "d": "na data da <mark style="background:#fff88f">morte de um dos usufrutuários</mark>, no caso de usufruto simultâneo em que tenha sido estipulado o direito de acrescer ao usufrutuário sobrevivente".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6356`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6356` (Lei 8.821/89, art. 4º, II, "d", p. 2 do PDF)
+>
+> > [!question]- 04/11 21:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — bens no exterior: hipóteses declaradas inconstitucionais (ADI 6.825)
+> > O texto da Lei 8.821 que previa ITCD devido ao RS quando o inventário é processado no exterior ou o "de cujus" é residente ou domiciliado no exterior:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">vale integralmente, pois o STF não analisou o tema.</mark>
+> > (B) <mark style="background:#affad1">consta da Lei, mas não vale: foi declarado inconstitucional (ADI 6.825).</mark>
+> > (C) foi revogado por nova lei estadual.
+> > (D) vale apenas para bens imóveis.
+> > (E) vale apenas para as doações.
+> >
+> > **Marquei:** 🟥 A (letra reaplicada por posição, a pedido; não mede leitura) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O texto continua escrito na Lei, mas as alíneas "a" e "b" do inciso III do art. 3º foram <mark style="background:#fff88f">==declaradas inconstitucionais pelo STF (ADI 6.825)==</mark> e o regulamento retirou esse texto. Escrito não é igual a vigente.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Onde | Situação |
+> > > | --- | --- |
+> > > | Lei, art. 3º, III, "a" e "b" | texto mantido, inconstitucional (ADI 6.825) |
+> > > | Decreto 33.156, art. 2º | texto retirado (Decreto 56.480/22) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca usa a letra da Lei, que ainda traz o texto, para fazer o candidato achar que vale. O STF retirou a eficácia; o regulamento acompanhou.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 3º, III, "a" e "b": "[Declarada a inconstitucionalidade do dispositivo na ADI nº 6825. D.J.U. 29/03/22.]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6328` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6330`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6328`, `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6330` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6367` (Lei 8.821/89, art. 3º, III, pp. 1-2 do PDF; Decreto 33.156/89, art. 2º)
+>
+> > [!question]- 04/11 21:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — morte do fiduciário na substituição de fideicomisso: causa mortis
+> > Na substituição de fideicomisso, o fato gerador do ITCD ocorre na data:
+> >
+> > (A) <mark style="background:#affad1">da morte do fiduciário.</mark>
+> > (B) da morte do fideicomissário.
+> > (C) da instituição do fideicomisso, como doação.
+> > (D) do registro do fideicomisso.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">da homologação do cálculo do imposto.</mark>
+> >
+> > **Marquei:** 🟥 E (letra reaplicada por posição, a pedido; não mede leitura) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Fideicomisso é a herança em que o <mark style="background:#fff88f">==fiduciário==</mark> recebe primeiro e depois passa o bem ao fideicomissário. Na substituição, o imposto (causa mortis) nasce com a <mark style="background:#fff88f">==morte do fiduciário==</mark>, não com o registro nem com a homologação.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Papel |
+> > > | --- | --- |
+> > > | fiduciário | recebe primeiro; sua morte é o fato gerador na substituição |
+> > > | fideicomissário | destinatário final do bem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você tinha o ponto certo na recuperação ativa ("a morte do fiduciário gera o fato gerador"); aqui a letra reaplicada não correspondeu. O cuidado é não confundir os dois papéis.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 4º, I, "b": "na data da <mark style="background:#fff88f">morte do fiduciário</mark>, na substituição de fideicomisso".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6344`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6299` e `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6344` (Lei 8.821/89, art. 4º, I, "b", p. 2 do PDF)
+>
+> > [!question]- 04/11 19:38 · Legislação Tributária Estadual (RS) · Treino de Taxas (estilo FCC, item ilustrativo, sem lastro de prova) — renovação dos alvarás e registros anuais: regra geral até 31 de março
+> > Em regra, os alvarás e registros anuais previstos na Tabela de Incidência da Taxa de Serviços Diversos devem ser renovados até:
+> >
+> > (A) 30 de abril de cada ano.
+> > (B) 31 de janeiro de cada ano.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o último dia útil do ano civil.</mark>
+> > (D) o dia 5 do mês a que se referirem.
+> > (E) <mark style="background:#affad1">31 de março de cada ano.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A regra geral é renovar <mark style="background:#fff88f"><span class="g-prazo">==até 31 de março==</span></mark> de cada ano. O "último dia útil do ano civil" que você marcou é a <mark style="background:#fff88f">==exceção==</mark> de um título específico da Tabela, e o "dia 5" é dos alvarás mensais. Você pôs a exceção no lugar da regra.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Renovação |
+> > > | --- | --- |
+> > > | regra geral (alvarás e registros anuais) | até 31 de março |
+> > > | Título II e inciso VIII do item 2 do Título III | conforme a data de emissão; pedido com no mínimo 120 dias de antecedência |
+> > > | Título VII | até o último dia útil do ano civil |
+> > > | alvarás mensais | até o dia 5 do mês a que se referirem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC pega uma exceção verdadeira (último dia útil do ano civil) e a põe como regra geral. Pergunta de decisão: a pergunta fala "em regra" ou nomeia um título específico?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.109/85, art. 4º: "Os alvarás e os registros anuais, previstos na Tabela de Incidência, serão renovados <mark style="background:#fff88f">até o dia 31 de março de cada ano</mark>, exceto quanto: I - ao Título II e ao inciso VIII do item \"2\" do Título III, cujas renovações dar-se-ão anualmente de acordo com a data de sua emissão, devendo sua renovação ser requerida no mínimo cento e vinte dias antes do término de sua vigência; e II - ao Título VII, cujas renovações anuais dar-se-ão até o último dia útil do ano civil."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10471` e `:10495`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10471` e `:10495` a `:10499` (Lei 8.109/85, art. 4º, pp. 5-6 do PDF `RS Lei 8.109-1985 Taxas (consolidada, gerada 10-09-2026).pdf`)
+>
+> > [!question]- 04/11 19:30 · Legislação Tributária Estadual (RS) · Treino de Taxas (estilo FCC, item ilustrativo, sem lastro de prova) — contribuinte da taxa: pessoa física ou jurídica que recebe serviço público especial ou pratica ato sujeito ao poder de polícia
+> > Sobre o contribuinte da Taxa de Serviços Diversos, assinale a correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">É apenas a pessoa jurídica a quem o Estado presta serviço público especial.</mark>
+> > (B) É somente quem efetivamente utiliza o serviço, não quem o tem à disposição.
+> > (C) É a pessoa física ou jurídica inscrita no cadastro de contribuintes do ICMS.
+> > (D) É o proprietário do imóvel onde o serviço é prestado.
+> > (E) <mark style="background:#affad1">É a pessoa física ou jurídica a quem o Estado presta ou põe à disposição serviço público especial, ou que pratica ato sujeito ao poder de polícia.</mark>
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem paga a taxa é <mark style="background:#fff88f"><span class="g-comp">==a pessoa, física ou jurídica==</span></mark> que recebe (ou tem à disposição) um serviço público especial, ou que pratica ato sujeito ao poder de polícia. Você restringiu a <mark style="background:#fff88f">==só pessoa jurídica==</mark> e deixou de fora o serviço posto à disposição e o poder de polícia.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | O que a lei diz |
+> > > | --- | --- |
+> > > | quem | pessoa física **ou** jurídica |
+> > > | situação 1 | o Estado presta ou põe à disposição serviço público especial |
+> > > | situação 2 | a pessoa pratica ato ou atividade sujeitos ao poder de polícia |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca encolhe o conceito: "apenas pessoa jurídica", "somente quem utiliza", "só inscrito no ICMS". A lei é ampla: física ou jurídica, serviço prestado ou à disposição, ou poder de polícia.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.109/85, art. 2º: "Contribuinte da Taxa é <mark style="background:#fff88f">a pessoa, física ou jurídica</mark>, a quem o Estado presta ou põe à disposição serviço público especial ou que pratica ato ou atividade sujeitos ao poder de polícia."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: incidência, contribuinte, base de cálculo e destino da receita]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10267` e `:10305`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10267` e `:10305` (Lei 8.109/85, art. 2º, p. 1 do PDF `RS Lei 8.109-1985 Taxas (consolidada, gerada 10-09-2026).pdf`)
+>
+> > [!question]- 04/11 19:21 · Legislação Tributária Estadual (RS) · Treino de IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — veículo novo: pagamento único até o dia 15 do mês seguinte ao da aquisição
+> > Um veículo novo é adquirido em junho. O IPVA deve ser pago em pagamento único:
+> >
+> > (A) até 30 de abril do ano seguinte.
+> > (B) <mark style="background:#affad1">até o dia 15 do mês seguinte ao da aquisição, desde que não ultrapasse o ano-calendário da aquisição.</mark>
+> > (C) até o dia 15 de junho, no mesmo mês da aquisição.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">até o último dia do mês seguinte ao da aquisição.</mark>
+> > (E) até 30 de abril do mesmo ano-calendário da aquisição.
+> >
+> > **Marquei:** 🟥 D (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O veículo novo paga uma vez só, até o <mark style="background:#fff88f"><span class="g-prazo">==dia 15 do mês seguinte ao da aquisição==</span></mark> (comprado em junho, até 15 de julho), contanto que o prazo não passe do ano-calendário da compra. Não é o fim do mês seguinte, nem o 30 de abril do veículo usado.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Veículo | Prazo |
+> > > | --- | --- |
+> > > | usado | cota única no vencimento de abril (30/04 em 2026), ou antecipado/parcelado |
+> > > | novo | dia 15 do mês seguinte ao da aquisição, dentro do ano-calendário |
+> > > | importado pelo consumidor | uma única vez, no desembaraço aduaneiro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o dia (15 por "último dia") ou empresta ao veículo novo o prazo do usado (30 de abril). Associe: novo = mês seguinte, dia 15.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Decreto 32.144/85, art. 14, III: "quanto aos veículos automotores novos, em pagamento único, a ser efetuado até o <mark style="background:#fff88f">dia 15 do mês seguinte ao da aquisição</mark>, desde que não ultrapasse o ano-calendário da respectiva aquisição."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: pagamento, prazos de 2026 e parcelamento]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9966` e `:10028`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9966` e `:10028` (Decreto 32.144/85, art. 14, III, p. 9 do PDF)
+>
+> > [!question]- 04/11 19:21 · Legislação Tributária Estadual (RS) · Treino de IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — perda do direito à exoneração: imposto reduzido pelos meses anteriores ao mês da perda
+> > Sobre a redução proporcional do IPVA pelos meses do ano-calendário, assinale a correta.
+> >
+> > (A) <mark style="background:#affad1">No veículo novo, conta-se pelos meses anteriores ao mês da aquisição; na perda do direito à exoneração, pelos meses anteriores ao mês da perda.</mark>
+> > (B) No veículo novo, conta-se pelos meses posteriores à aquisição; na perda do direito à exoneração, pelos posteriores à perda.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">No veículo novo, conta-se pelos meses anteriores ao mês da aquisição; na perda do direito à exoneração, o imposto é sempre integral.</mark>
+> > (D) No veículo novo, o mês da aquisição também entra na redução; na perda do direito à exoneração, conta-se pelos meses anteriores ao mês da perda.
+> > (E) A redução proporcional existe só para o veículo novo; na perda do direito à exoneração não há redução.
+> >
+> > **Marquei:** 🟥 C (chute `?`) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Nos dois casos a conta é a mesma: o imposto do ano é reduzido pelos meses que vieram <mark style="background:#fff88f">==antes do marco==</mark>, o mês da aquisição (veículo novo) ou o mês da perda (perda do direito à exoneração). Você acertou a ponta do veículo novo; a perda também reduz, não é integral. Item com duas regras no enunciado (fora do padrão de um conceito por item): o registro conta o erro no ponto da perda.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Imposto reduzido pelos meses do ano... |
+> > > | --- | --- |
+> > > | veículo novo | anteriores ao mês da aquisição |
+> > > | perda do direito à exoneração | anteriores ao mês da perda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A cobrança "integral" na perda (alternativa C) soa rigorosa, mas a lei reduz proporcionalmente nos dois casos. Pergunta de decisão: qual é o marco que corta o ano, a compra ou a perda do benefício?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Decreto 32.144/85, art. 12, § 2º: "O imposto devido em decorrência de perda do direito à exoneração tributária será reduzido proporcionalmente ao número de meses decorridos do ano-calendário, <mark style="background:#fff88f">anteriores ao mês em que tenha ocorrido a referida perda</mark>."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: base de cálculo, alíquotas, imposto devido e descontos]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9759` e `:9834`) · grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9759` e `:9834` (Decreto 32.144/85, art. 12, § 2º, pp. 7-8 do PDF)
+>
 > > [!question]- 04/11 18:57 · Legislação Tributária Estadual (RS) · Treino de IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — reconhecimento não gera direito adquirido; prova falsa: imposto devido desde a aquisição
 > > O reconhecimento da exoneração (imunidade ou isenção) do IPVA:
 > >
@@ -1257,6 +1528,11 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
+> >
+> >
 > >
 > >
 > >

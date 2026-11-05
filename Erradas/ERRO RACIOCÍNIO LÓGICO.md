@@ -11,35 +11,8 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Análise combinatória — 2 erros no caderno C02 RLOG (01/10/2026):** #3912759 (comitê de 4 entre 11: combinação, ordem não importa) e #3732047 (senha com grupos juntos: arranjo nas letras e símbolos, 3! entre os blocos). Os dois são decidir se a ordem conta. Não há heading de combinatória em `P1 - Raciocínio Lógico`: falta absorver.
 - **Probabilidade — 2 erros no mesmo caderno (01/10/2026):** #3178505 (sem reposição, "não vermelha" como soma de dois caminhos) e #3732048 (probabilidade total como média ponderada). Em `P1 - Estatística`, a Intersecção está escrita (linha 238) e o Teorema da Probabilidade Total está só como heading (linha 266).
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 

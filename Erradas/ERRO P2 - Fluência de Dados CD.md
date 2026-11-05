@@ -11,52 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **DAMA-DMBOK (governança e qualidade de dados): 6 erros em 29/09, todos de conteúdo.** Misturei itens da mesma família: categoria × dimensão (intrínseca/contextual/representacional/acessibilidade × acurácia/completude), MAR × MNAR, governança centralizada × compartilhada × colegiada, disponibilidade × performance, Integração × Dados Mestres, accuracy × consistency. Estudar por **quadro comparativo** e por pergunta-chave de cada item.
 - **Machine Learning e Data Mining (07/10/2026, caderno C05): 9 erros, todos de conteúdo (nenhum padrão de comportamento).** (1) **Métodos de treino/teste:** troquei holdout, bootstrap e K-Fold nos dois sentidos (#3603549 e #1921415); no cofre só há holdout e K-Fold, **bootstrap, leave-one-out, estratificado e resubstituição faltam**. (2) **Overfitting = baixo viés + alta variância** (#3879019): a nota só tem treino × dados novos, **viés × variância falta**. (3) **Algoritmos que não estão no cofre:** árvore de decisão e MLP × "todos conectados" (#3258717), regressão logística multinomial × ordinal (#3975962), Random Forest × Naive Bayes (#2346889). (4) **Outliers e MSE:** GMM não está no cofre (#3235138); "menor MSE = melhor" só vale para o mesmo problema (#3195655). (5) **MAR × MNAR** (#3401316): a causa estar em outra variável observada é MAR.
 - 
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
-- A <font color="#ff0000">regressão</font> tem como objetivos a CESP:
-<mark style="background:rgba(240, 200, 0, 0.2)">Controle</mark>
-<mark style="background:rgba(240, 200, 0, 0.2)">Estimação</mark>
-<mark style="background:rgba(240, 200, 0, 0.2)">Sumarização</mark>
-<mark style="background:rgba(240, 200, 0, 0.2)">Predição</mark>
-
-- Os <font color="#ff0000">comentários</font> que adicionamos em nosso arquivo JSON <mark style="background:rgba(240, 200, 0, 0.2)">são incluídos no objeto JSON.</mark> Em outras palavras, os comentários **são tratados como dados.**
-
-
-
-# FCC
-- #banca/fcc 
-
-# FGV
-- #banca/fgv 
-
-- <font color="#ff0000">Errado</font>. A questão inverteu os conceitos nos itens I e II
-I. ~~Reuso e redistribuição~~ (Disponibilidade e acesso): os dados precisam estar disponíveis integralmente, devendo estar em um formato conveniente e modificável e sob custo não maior que um custo razoável de reprodução.
-II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam ser fornecidos em condições de reuso e redistribuição, podendo ser recombinados com outros dados.
-
-
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 
@@ -677,3 +634,21 @@ II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam
 > > > **Pegadinha:** a banca troca o componente técnico (OLAP, DW, ETL) pelo produto final (QlikView, Power BI, Tableau).
 > > >
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:297` (Business Intelligence e Analytics) e `:180` (OLAP). O nome "QlikView" como exemplo de ferramenta não está no cofre; a distinção conceito × ferramenta é do professor/análise, não do cofre.
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> - A <font color="#ff0000">regressão</font> tem como objetivos a CESP:
+> <mark style="background:rgba(240, 200, 0, 0.2)">Controle</mark>
+> <mark style="background:rgba(240, 200, 0, 0.2)">Estimação</mark>
+> <mark style="background:rgba(240, 200, 0, 0.2)">Sumarização</mark>
+> <mark style="background:rgba(240, 200, 0, 0.2)">Predição</mark>
+>
+> - Os <font color="#ff0000">comentários</font> que adicionamos em nosso arquivo JSON <mark style="background:rgba(240, 200, 0, 0.2)">são incluídos no objeto JSON.</mark> Em outras palavras, os comentários **são tratados como dados.**
+
+> [!note]- FGV
+> - <font color="#ff0000">Errado</font>. A questão inverteu os conceitos nos itens I e II
+> I. ~~Reuso e redistribuição~~ (Disponibilidade e acesso): os dados precisam estar disponíveis integralmente, devendo estar em um formato conveniente e modificável e sob custo não maior que um custo razoável de reprodução.
+> II. ~~Disponibilidade e acesso~~ (Reuso e redistribuição): os dados precisam ser fornecidos em condições de reuso e redistribuição, podendo ser recombinados com outros dados.

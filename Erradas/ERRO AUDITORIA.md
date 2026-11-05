@@ -11,7 +11,6 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Capitalização indevida de despesa no estoque (CPC 16) — superavaliação × subavaliação:** 24/09, errei 3 questões seguidas (TEC #3883365, #3883372, #3883380) invertendo a direção do efeito. Regra fixa: despesa ativada indevidamente no Ativo → Ativo **sobe**, Despesa **some** da DRE → Lucro **sobe** — é sempre "super", nunca "sub".
 - **SPED / Decreto nº 6.022/2007 — detalhes conceituais (CEBRASPE, ANSA 2026):** 2º erro no mesmo assunto — 24/09 errei achando que o PVA não valida a ECD (TEC #4023866, gabarito Certo) e 27/09 errei achando que microempresários/pequenos empresários são "usuários" do SPED (TEC #4023882, gabarito Errado). O art. 2º do Decreto 6.022/2007 é uma lista fechada de usuários (Receita Federal, administrações tributárias de Estados/DF/Municípios, órgãos federais de regulação/fiscalização) — empresários e PJ são o **objeto** da escrituração unificada, não os "usuários" no sentido legal. **04/10:** mais dois erros no mesmo assunto, agora na ECD (#3293587, gabarito Errado: órgãos públicos, autarquias e fundações não apresentam ECD; #4023891, gabarito Certo: mapeamento para as contas referenciais só das contas analíticas, ainda sem fonte no cofre). Já são 4 erros em SPED/Decreto 6.022 (24/09, 27/09 e 04/10 ×2): vale revisar o heading de ECD e ECF antes do próximo caderno.
 - **Opinião modificada: abstenção × adversa (NBC TA 705/200) — 2 erros no caderno C05 AUD Ninja (29/09/2026):** marquei adversa nos dois casos em que o auditor **não obteve evidência** e a renúncia era impossível (#3976540 e #3395889). Regra: obteve evidência e as distorções são relevantes e generalizadas → adversa; não obteve evidência e o efeito possível é relevante e generalizado → abstenção.
@@ -21,58 +20,6 @@ tags:
 - **Caderno C08 AUD Ninja ISS/Santos (08/10/2026), 6 erros (5 de Auditoria e 1 de ECD):** (1) **procedimento analítico escolhido sozinho** em #3683744 (risco elevado pede testes de detalhes, NBC TA 330 item 21): é a **terceira vez** (29/09, 06/10 #3952163 e hoje), e o cofre já tinha a regra (linha 273). (2) **NBC TA 530 fora do cofre**, 3 dos 6 erros: fatores do tamanho da amostra (risco de amostragem, desvio esperado e tolerável; anomalia não entra, #3604822), distorção esperada alta × amostra maior (#3684034, A7 já no cofre) e o item 8, "mesma chance de seleção" (#3157523). Amostragem pesa 9,9% do VINTEUM e o heading está com a seção quase vazia. (3) **Nome técnico × nome comum:** "cruzamento de dados" no lugar de revisão analítica (#3736946). (4) **ECD, dispensadas (IN RFB 2.003/2021, art. 3º, § 1º):** marquei Itaipu (dispensada, inciso VI) em vez do sindicato (imune/isenta com receita acima de R$ 4,8 milhões, #2590871); o cofre já tinha o rol, e a ECD já tinha caído em 04/10. **Padrão de comportamento repetido:** em #3157523 excluí um item que era cópia literal da norma (item 8), o mesmo padrão de "listas de norma ao pé da letra".
 - **Risco de distorção relevante: componentes e níveis (NBC TA 200) — 2 erros no caderno C02 AUD Ninja (24/10/2026):** (1) #2235999 marquei "risco de controle" para o exemplo de obsolescência/estoque, que é risco **inerente** (A40; capital de giro e setor em declínio também), e (2) #397151 troquei o nível geral da demonstração por "controle interno" (os dois níveis são o **geral** e o da **afirmação**, A34). Reincidente: é o embaralhamento inerente × controle × detecção do caderno de 06/10 (#3604614). Gap de conteúdo; a nota de Auditoria (heading "2. RISCO DE AUDITORIA") não traz os exemplos do A40 nem o nível geral.
 - 
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-# CEBRASPE
-
-- #banca/cebraspe 
-> **17. Quando são detectados desvios de controles nos quais o auditor pretende confiar, o auditor deve fazer indagações específicas para entender esses assuntos e suas potenciais consequências e deve determinar se (ver item A42):** 
-> (a) os testes de controle realizados fornecem uma base apropriada para se confiar nos controles;
-> (b) são necessários testes adicionais de controle; ou
-> **(c) os riscos de distorção relevante precisam ser tratados usando procedimentos substantivos.**
-
-> Dada a dependência entre as partes relacionadas, <mark style="background:#fff88f">sob nenhum aspecto</mark> o auditor pode se esquivar de obter conhecimento suficiente para concluir que as demonstrações contábeis publicadas estão adequadas.
-
-> **_Evento subsequente é ~~aquele ocorrido após o encerramento e a publicação das demonstrações contábeis.~~_**
-  **ERRADO.** Na verdade, <font color="#c00000">eventos subsequentes</font> são aqueles ocorridos <mark style="background:#affad1">entre a data das demonstrações contábeis e a data do relatório do auditor independente e fatos que chegaram ao conhecimento do auditor independente após a data do seu relatório.</mark>
->
-> **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q151 (gab. E, preliminar) cobrou a NBC TA 560 pelo procedimento do auditor diante de evento entre a data-base e a conclusão do trabalho (avaliar a natureza, se revela condição já existente na data-base e se exige ajuste ou divulgação); a definição de evento subsequente só aparece no enunciado · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q151]]
-
-- Se, após ter sido comunicada pelo auditor, a empresa auditada alterar as referidas demonstrações financeiras em consonância com o fato que chegou posteriormente ao conhecimento do auditor, ~~este não estará mais obrigado a aplicar qualquer procedimento de auditoria em decorrência da alteração efetuada pela empresa auditada.~~
-	**INCORRETO**. Nesta situação, o auditor deve **aplicar os procedimentos de auditoria necessários nas circunstâncias da alteração**, conforme NBC TA 560:
-
-
-
-# FCC
-- #banca/fcc 
->NBC TA 200  
-A40. O **risco inerente** é mais alto para algumas afirmações e classes relacionadas de transações, saldos contábeis e divulgações do que para outras. Por exemplo, ele pode ser mais alto para cálculos complexos ou contas compostas de valores derivados de estimativas contábeis sujeitas à incerteza significativa de estimativa. **Circunstâncias externas que dão origem a riscos de negócios também podem influenciar o risco inerente**. Por exemplo, desenvolvimentos tecnológicos podem tornar obsoleto um produto específico, tornando assim o estoque mais suscetível de distorção em relação à superavaliação. Fatores na entidade e no seu ambiente, relacionados às várias ou todas as classes de transações, saldos contábeis ou divulgações também podem influenciar o risco inerente relacionado a uma afirmação específica. Tais fatores podem incluir, por exemplo, **falta de capital de giro suficiente para a continuidade das operações** ou um setor em declínio caracterizado por um grande número de falências.
-
-# FGV
-- #banca/fgv 
->A26. A indagação consiste na busca de informações junto a pessoas com conhecimento, financeiro e não financeiro, dentro ou fora da entidade. A indagação é utilizada extensamente em toda a auditoria, além de outros procedimentos de auditoria. **As indagações podem incluir desde indagações escritas formais** até indagações orais informais. A avaliação das respostas às indagações é parte integral do processo de indagação.
-<mark style="background:#d3f8b6">NO CASO FOI UM PAPEL NECESSARIO QUE NAO FOI ACHADO ENTAO O QUE DEVE SER FEITO É SE UTILIZAR DE INDAGAÇÃO POR ESCRITO. </mark>
-
-# OUTRAS BANCAS
-- #banca/outras 
-
-
-
-
-
-
-
-
 
 ---
 
@@ -1467,3 +1414,31 @@ A40. O **risco inerente** é mais alto para algumas afirmações e classes rel
 > > > **Fonte:** internet NBC TA 240 (R1), itens 32 e 38 — https://www.legisweb.com.br/legislacao/?id=496113 · resposta do professor colada na captura
 > >
 > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q149 (gab. E, preliminar) cobrou a NBC TA 240 pela distinção fraude (ato intencional) × erro (não intencional) e trouxe como distrator "o auditor é responsável pela prevenção de todas as fraudes"; FCC 2026 SEFAZ-CE (Gerais) Q75 (gab. D, preliminar) cobrou a responsabilidade primária da administração e dos responsáveis pela governança, com lançamentos manuais de encerramento no cenário; nenhuma das 9 provas cobrou o procedimento obrigatório contra burla de controles (item 32) como pergunta · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q149]] · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · E a FCC 2026 SEFAZ-GO (Específicos) Q14 (gab. D, preliminar) cobrou outro dispositivo da NBC TA 240: os fatores de risco de fraude (rotatividade da administração, sistemas ineficazes, projeções agressivas) · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q14]] · **Também (23/10):** 🔶 Mesmo tópico, outro ângulo — a FCC 2026 SEFAZ-MT (FTE, Gerais e Básicos) Q51 (gab. E, preliminar) cobrou a NBC TA 240 em afirmativas: ceticismo profissional, responsabilidade primária da administração e risco maior de não detectar fraude (conluio e burla de controles), sem pedir o procedimento obrigatório · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q51]]
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> > **17. Quando são detectados desvios de controles nos quais o auditor pretende confiar, o auditor deve fazer indagações específicas para entender esses assuntos e suas potenciais consequências e deve determinar se (ver item A42):** 
+> > (a) os testes de controle realizados fornecem uma base apropriada para se confiar nos controles;
+> > (b) são necessários testes adicionais de controle; ou
+> > **(c) os riscos de distorção relevante precisam ser tratados usando procedimentos substantivos.**
+>
+> > Dada a dependência entre as partes relacionadas, <mark style="background:#fff88f">sob nenhum aspecto</mark> o auditor pode se esquivar de obter conhecimento suficiente para concluir que as demonstrações contábeis publicadas estão adequadas.
+>
+> > **_Evento subsequente é ~~aquele ocorrido após o encerramento e a publicação das demonstrações contábeis.~~_**
+>   **ERRADO.** Na verdade, <font color="#c00000">eventos subsequentes</font> são aqueles ocorridos <mark style="background:#affad1">entre a data das demonstrações contábeis e a data do relatório do auditor independente e fatos que chegaram ao conhecimento do auditor independente após a data do seu relatório.</mark>
+> >
+> > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo tópico, outro ângulo — IBAM 2026 Guarulhos Q151 (gab. E, preliminar) cobrou a NBC TA 560 pelo procedimento do auditor diante de evento entre a data-base e a conclusão do trabalho (avaliar a natureza, se revela condição já existente na data-base e se exige ajuste ou divulgação); a definição de evento subsequente só aparece no enunciado · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q151]]
+>
+> - Se, após ter sido comunicada pelo auditor, a empresa auditada alterar as referidas demonstrações financeiras em consonância com o fato que chegou posteriormente ao conhecimento do auditor, ~~este não estará mais obrigado a aplicar qualquer procedimento de auditoria em decorrência da alteração efetuada pela empresa auditada.~~
+> 	**INCORRETO**. Nesta situação, o auditor deve **aplicar os procedimentos de auditoria necessários nas circunstâncias da alteração**, conforme NBC TA 560:
+
+> [!note]- FCC
+> >NBC TA 200  
+> A40. O **risco inerente** é mais alto para algumas afirmações e classes relacionadas de transações, saldos contábeis e divulgações do que para outras. Por exemplo, ele pode ser mais alto para cálculos complexos ou contas compostas de valores derivados de estimativas contábeis sujeitas à incerteza significativa de estimativa. **Circunstâncias externas que dão origem a riscos de negócios também podem influenciar o risco inerente**. Por exemplo, desenvolvimentos tecnológicos podem tornar obsoleto um produto específico, tornando assim o estoque mais suscetível de distorção em relação à superavaliação. Fatores na entidade e no seu ambiente, relacionados às várias ou todas as classes de transações, saldos contábeis ou divulgações também podem influenciar o risco inerente relacionado a uma afirmação específica. Tais fatores podem incluir, por exemplo, **falta de capital de giro suficiente para a continuidade das operações** ou um setor em declínio caracterizado por um grande número de falências.
+
+> [!note]- FGV
+> >A26. A indagação consiste na busca de informações junto a pessoas com conhecimento, financeiro e não financeiro, dentro ou fora da entidade. A indagação é utilizada extensamente em toda a auditoria, além de outros procedimentos de auditoria. **As indagações podem incluir desde indagações escritas formais** até indagações orais informais. A avaliação das respostas às indagações é parte integral do processo de indagação.
+> <mark style="background:#d3f8b6">NO CASO FOI UM PAPEL NECESSARIO QUE NAO FOI ACHADO ENTAO O QUE DEVE SER FEITO É SE UTILIZAR DE INDAGAÇÃO POR ESCRITO. </mark>

@@ -6295,8 +6295,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 - <mark>Art. 1º</mark> institui o Imposto sobre a Transmissão "Causa Mortis" e Doação de Quaisquer Bens ou Direitos (ITCD) (Lei 8.821, p. 1).
 - <mark>Fato gerador</mark> (art. 2º, p. 1): a transmissão "causa mortis" e a doação, a qualquer título, de (I) propriedade ou domínio útil de bens imóveis e direitos a eles relativos; (II) bens móveis, títulos, créditos, ações, quotas e valores, de qualquer natureza, e direitos a eles relativos (Lei 14.741/15).
 - <mark>Doação</mark> é qualquer ato em que o doador, por liberalidade, transmite bens, vantagens ou direitos ao donatário que os aceita, expressa, tácita ou presumidamente, inclusive com encargos (§ 1º). Também é doação a transmissão a pessoa **sem capacidade financeira**, inclusive o incapaz (§ 5º, Lei 14.136/12). Ocorrem <mark>tantos fatos geradores quantos forem os herdeiros ou legatários</mark> (§ 2º) ou os donatários (§ 3º). Não se aplica aos direitos reais de garantia (§ 4º).
-- <mark>Devido ao RS</mark> (art. 3º, p. 1-2) quando: (I) os imóveis estiverem no território; (II) os bens móveis, títulos, ações etc. forem transmitidos em inventário ou arrolamento processado no Estado; (III) o herdeiro ou legatário for domiciliado no RS, na transmissão de bens móveis etc.; (IV) a doação tiver doador domiciliado no RS; (V) o doador não tiver residência ou domicílio no País e o donatário for domiciliado no RS. Aplica-se também à transmissão de direitos (parágrafo único). ⚠️ As alíneas "a" e "b" do inciso III (inventário processado no exterior; "de cujus" residente ou domiciliado no exterior) foram **declaradas inconstitucionais na ADI 6.825** (D.J.U. 29/03/22): constam do texto, mas não valem.
-- <mark>Momento do fato gerador</mark> (art. 4º, p. 2): <mark>causa mortis</mark>: abertura da sucessão legítima ou testamentária, mesmo na sucessão provisória e na instituição de fideicomisso e usufruto (a); <mark style="background:rgba(255,0,0,0.25)">morte do fiduciário</mark>, na substituição de fideicomisso (b); nos demais casos, a data do fato jurídico (c). <mark>Doação</mark>: instituição do usufruto convencional (a); <mark style="background:rgba(255,0,0,0.25)">fato ou ato que consolida a propriedade, como a extinção de usufruto, uso, habitação e servidões</mark> (b); <mark style="background:rgba(255,0,0,0.25)">partilha de bem por antecipação da legítima</mark> (c); morte de usufrutuário em usufruto simultâneo com direito de acrescer (d); transmissão da nua-propriedade (e); <mark style="background:rgba(255,0,0,0.25)">formalização do ato ou negócio</mark> nos demais casos (f).
+- <mark>Devido ao RS</mark> (art. 3º, p. 1-2) quando: (I) os imóveis estiverem no território; (II) os bens móveis, títulos, ações etc. forem transmitidos em inventário ou arrolamento processado no Estado; (III) o herdeiro ou legatário for domiciliado no RS, na transmissão de bens móveis etc.; (IV) a doação tiver doador domiciliado no RS; (V) o doador não tiver residência ou domicílio no País e o donatário for domiciliado no RS. Aplica-se também à transmissão de direitos (parágrafo único). ⚠️ As alíneas "a" e "b" do inciso III (inventário processado no exterior; "de cujus" residente ou domiciliado no exterior) foram **<mark style="background:rgba(255,0,0,0.25)">declaradas inconstitucionais na ADI 6.825</mark>** (D.J.U. 29/03/22): constam do texto, mas não valem.
+- <mark>Momento do fato gerador</mark> (art. 4º, p. 2): <mark>causa mortis</mark>: <mark style="background:rgba(255,0,0,0.25)">abertura da sucessão legítima ou testamentária</mark>, mesmo na sucessão provisória e na instituição de fideicomisso e usufruto (a); <mark style="background:rgba(255,0,0,0.25)">morte do fiduciário</mark>, na substituição de fideicomisso (b); nos demais casos, a data do fato jurídico (c). <mark>Doação</mark>: instituição do usufruto convencional (a); <mark style="background:rgba(255,0,0,0.25)">fato ou ato que consolida a propriedade, como a extinção de usufruto, uso, habitação e servidões</mark> (b); <mark style="background:rgba(255,0,0,0.25)">partilha de bem por antecipação da legítima</mark> (c); <mark style="background:rgba(255,0,0,0.25)">morte de usufrutuário em usufruto simultâneo com direito de acrescer</mark> (d); transmissão da nua-propriedade (e); <mark style="background:rgba(255,0,0,0.25)">formalização do ato ou negócio</mark> nos demais casos (f).
 
 > [!quote]- Texto literal: Arts. 1º a 4º (Lei 8.821/89, pp. 1–2)
 > Art. 1º - Fica instituído, nos termos desta Lei, o Imposto sobre a Transmissão "Causa Mortis" e Doação de Quaisquer Bens ou Direitos (ITCD).
@@ -6325,9 +6325,9 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > III - o herdeiro ou legatário for domiciliado neste Estado, no caso de transmissão de bens móveis, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como dos direitos a eles relativos, e: (Redação Lei 14.741/15)
 >
-> a) o inventário ou arrolamento tiver sido processado no exterior; [Declarada a inconstitucionalidade do dispositivo na ADI nº 6825. D.J.U. 29/03/22.]
+> a) o inventário ou arrolamento tiver sido processado no exterior; [<mark style="background:rgba(255,0,0,0.25)">Declarada a inconstitucionalidade do dispositivo na ADI nº 6825</mark>. D.J.U. 29/03/22.]
 >
-> b) o "de cujus" era residente ou domiciliado no exterior, ainda que o inventário ou arrolamento tenha sido processado no País. [Declarada a inconstitucionalidade do dispositivo na ADI nº 6825. D.J.U. 29/03/22.]
+> b) o "de cujus" era residente ou domiciliado no exterior, ainda que o inventário ou arrolamento tenha sido processado no País. [<mark style="background:rgba(255,0,0,0.25)">Declarada a inconstitucionalidade do dispositivo na ADI nº 6825</mark>. D.J.U. 29/03/22.]
 >
 > IV - os bens móveis, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como dos direitos a eles relativos, forem transmitidos em decorrência de doação em que o doador tiver domicílio neste Estado; (Redação Lei 14.741/15)
 >
@@ -6339,7 +6339,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > I - na transmissão "causa mortis":
 >
-> a) na data da abertura da sucessão legítima ou testamentária, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto;
+> a) na data da <mark style="background:rgba(255,0,0,0.25)">abertura da sucessão legítima ou testamentária</mark>, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto;
 >
 > b) na data da <mark style="background:rgba(255,0,0,0.25)">morte do fiduciário</mark>, na substituição de fideicomisso;
 >
@@ -6353,7 +6353,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > c) na data da <mark style="background:rgba(255,0,0,0.25)">partilha de bem por antecipação da legítima</mark>;
 >
-> d) na data da morte de um dos usufrutuários, no caso de usufruto simultâneo em que tenha sido estipulado o direito de acrescer ao usufrutuário sobrevivente; (Acrescentado Lei 12.741/07)
+> d) na data da <mark style="background:rgba(255,0,0,0.25)">morte de um dos usufrutuários</mark>, no caso de usufruto simultâneo em que tenha sido estipulado o direito de acrescer ao usufrutuário sobrevivente; (Acrescentado Lei 12.741/07)
 >
 > e) na data da transmissão da nua-propriedade; (Redação Lei 13.337/09)
 >
@@ -6401,7 +6401,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > I - na transmissão "causa mortis":
 >
-> a) na data da abertura da sucessão legítima ou testamentária, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto;
+> a) na data da <mark style="background:rgba(255,0,0,0.25)">abertura da sucessão legítima ou testamentária</mark>, mesmo nos casos de sucessão provisória e na instituição de fideicomisso e de usufruto;
 >
 > b) na data da morte do fiduciário, na substituição de fideicomisso;
 >
@@ -9756,7 +9756,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 - <mark>Imposto</mark> = alíquota do art. 9º **sobre** a base de cálculo do art. 8º (Lei, art. 10; Dec, art. 12).
 - <mark>Veículo novo</mark> (Lei, art. 10; Dec, art. 12, § 1º): o imposto é <mark>reduzido proporcionalmente ao número de meses decorridos do ano-calendário, anteriores ao mês da aquisição</mark>.
-- <mark>Perda do direito à exoneração</mark> (Dec, § 2º): redução proporcional aos meses anteriores ao mês da perda.
+- <mark>Perda do direito à exoneração</mark> (Dec, § 2º): redução proporcional aos meses <mark style="background:rgba(255,0,0,0.25)">anteriores ao mês da perda</mark>.
 - <mark>Imposto já pago</mark> (Dec, § 3º; Lei, art. 11, § 1º, p. 6): não se exige o imposto comprovadamente pago, a quem de direito, no ano da alienação ou da transferência do domicílio de outra unidade da Federação; no veículo transferido para o Estado, não se exige o período quitado na origem.
 - <mark>Transmissão de usado</mark> (Dec, § 4º): se o **transmitente** tinha imunidade ou isenção e o adquirente não tem direito a benefício, o imposto do adquirente é reduzido proporcionalmente aos meses anteriores ao da transmissão (alínea "a"); o mesmo vale quando o transmitente era **locadora** com alíquota de 1% e o adquirente não tem o benefício (alínea "b").
 
@@ -9831,7 +9831,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > § 1º - No caso de veículo novo, o imposto calculado nos termos deste artigo será reduzido proporcionalmente ao número de meses decorridos do ano-calendário, anteriores ao mês da aquisição. (Redação Decreto 32.159/86)
 >
-> § 2º - O imposto devido em decorrência de perda do direito à exoneração tributária será reduzido proporcionalmente ao número de meses decorridos do ano-calendário, anteriores ao mês em que tenha ocorrido a referida perda. (Redação Decreto 32.711/87)
+> § 2º - O imposto devido em decorrência de perda do direito à exoneração tributária será reduzido proporcionalmente ao número de meses decorridos do ano-calendário, <mark style="background:rgba(255,0,0,0.25)">anteriores ao mês em que tenha ocorrido a referida perda</mark>. (Redação Decreto 32.711/87)
 >
 > § 3º - Não será exigido o imposto comprovadamente pago, a quem de direito, relativamente ao ano-calendário em que ocorrer a alienação do veículo ou a transferência do domicílio do proprietário, de outra para esta unidade da Federação. (Redação Decreto 32.159/86)
 >
@@ -9963,7 +9963,7 @@ Calendário de 2026, veículos **usados** (Dec, art. 14, I, pp. 8-9):
 | Antecipado | até 31/03/2026 | <mark>1%</mark> |
 | Em 6 parcelas | opção e 1ª parcela até 30/01; 2ª até 27/02; 3ª até 31/03; 4ª até 30/04; 5ª até 29/05; 6ª até 30/06/2026 | As 3 primeiras podem ter as reduções do pagamento antecipado (3%, 2% e 1%), se pagas até 30/01, 27/02 e 31/03 |
 
-- <mark>Veículo novo</mark> (Dec, art. 14, III, p. 9): pagamento único até o **dia 15 do mês seguinte ao da aquisição**, desde que não ultrapasse o ano-calendário da aquisição. O novo é considerado usado a partir do primeiro dia do ano-calendário seguinte ao da primeira aquisição (§ 2º).
+- <mark>Veículo novo</mark> (Dec, art. 14, III, p. 9): pagamento único até o **<mark style="background:rgba(255,0,0,0.25)">dia 15 do mês seguinte ao da aquisição</mark>**, desde que não ultrapasse o ano-calendário da aquisição. O novo é considerado usado a partir do primeiro dia do ano-calendário seguinte ao da primeira aquisição (§ 2º).
 - <mark>Usado não registrado no País</mark> (§ 3º): para multa e acréscimos, considera-se vencido o prazo em **15 de janeiro** do ano seguinte ao da primeira aquisição. <mark>Importado</mark> (§ 7º): primeiro pagamento **em uma única vez, no desembaraço aduaneiro**.
 - <mark>Perda do direito à exoneração</mark> (§ 4º): se a perda ocorrer em data igual ou posterior à do prazo do inciso I, pagamento **em uma única vez até o dia 15 do mês seguinte** ao da perda, sem ultrapassar o ano-calendário.
 - <mark>Dia sem expediente bancário</mark> (§ 6º): o prazo se prorroga para o **primeiro dia útil subsequente**.
@@ -10025,7 +10025,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > 2 - podendo ser efetuado o pagamento das 3 (três) primeiras parcelas com as reduções previstas na alínea "b", 2, desde que efetuado até 30 de janeiro de 2026, até 27 de fevereiro de 2026 ou até 31 de março de 2026; (Redação Decreto 58.521/25)
 >
-> III - quanto aos veículos automotores novos, em pagamento único, a ser efetuado até o dia 15 do mês seguinte ao da aquisição, desde que não ultrapasse o ano-calendário da respectiva aquisição. (Redação Decreto 43.473/04)
+> III - quanto aos veículos automotores novos, em pagamento único, a ser efetuado até o <mark style="background:rgba(255,0,0,0.25)">dia 15 do mês seguinte ao da aquisição</mark>, desde que não ultrapasse o ano-calendário da respectiva aquisição. (Redação Decreto 43.473/04)
 >
 > § 1º - O pagamento do imposto precederá sempre o registro inicial do veículo ou a renovação da licença para trafegar, ressalvado o disposto no § 17. (Redação Decreto 41.315/02)
 >
@@ -10264,7 +10264,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 > Os itens e títulos citados nesta lei (Título II, IV, VI, VII, IX etc.) remetem à Tabela anexa, que o PDF não traz. O que cada título cobra, e quanto, precisa de outro PDF (o anexo da lei no portal da Receita). A Lei 14.634/2014, também citada no edital de 2018, não foi enviada.
 
 - <mark>Taxa de Serviços Diversos</mark> (art. 1º, p. 1): cobrada pelo Estado <mark>em razão de atividade especial dirigida ao contribuinte</mark>, conforme a Tabela de Incidência anexa.
-- <mark>Contribuinte</mark> (art. 2º): a pessoa, física ou jurídica, a quem o Estado **presta ou põe à disposição serviço público especial** ou que **pratica ato ou atividade sujeitos ao poder de polícia**.
+- <mark>Contribuinte</mark> (art. 2º): a pessoa, <mark style="background:rgba(255,0,0,0.25)">física ou jurídica</mark>, a quem o Estado **presta ou põe à disposição serviço público especial** ou que **pratica ato ou atividade sujeitos ao poder de polícia**.
 - <mark>Base de cálculo</mark> (art. 8º, p. 8): o valor da <mark>UPF-RS vigente no mês anterior ao da prestação do serviço</mark>. A Secretaria da Fazenda publica a Tabela em Reais, desprezando frações menores que R$ 0,01 (§ 1º). Exceção: nos incisos I e II do item 4 do Título VII, o percentual incide sobre o **valor de face das cartelas** (§ 3º).
 - <mark>Reduções na base</mark>: a taxa do item 7 do Título VI cai a **25%** do valor para uva industrializada em suco concentrado (§ 2º); a do inciso II do item 1 do Título XII cai a **50%** quando houve Ofício de Diretrizes para a gleba objeto de Termo de Anuência Prévia (§ 7º, p. 9).
 - <mark>Faturamento no Título IX</mark> (art. 8º, §§ 4º a 6º, p. 8-9): o contribuinte informa o faturamento bruto do exercício anterior **até 10 de janeiro**. Se não informar, **multa de 20%** sobre o montante devido, atualizado e acrescido de juros. Se não der para apurar, a AGERGS adota o último valor informado ou, sucessivamente, o faturamento de empresa congênere de porte semelhante, com atualização e juros, assegurada a compensação do que for cobrado a maior.
@@ -10302,7 +10302,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 >
 > § 2º - As receitas provenientes da cobrança das taxas a seguir mencionadas terão a destinação conforme segue: (quadro de destinação: ver tabela acima)
 >
-> Art. 2º - Contribuinte da Taxa é a pessoa, física ou jurídica, a quem o Estado presta ou põe à disposição serviço público especial ou que pratica ato ou atividade sujeitos ao poder de polícia.
+> Art. 2º - Contribuinte da Taxa é a pessoa, <mark style="background:rgba(255,0,0,0.25)">física ou jurídica</mark>, a quem o Estado presta ou põe à disposição serviço público especial ou que pratica ato ou atividade sujeitos ao poder de polícia.
 
 > [!quote]- Texto literal: Arts. 8º e 9º (Lei 8.109/85, pp. 8–9)
 > Art. 8º - A base de cálculo da Taxa de Serviços Diversos é igual ao valor da Unidade Padrão Fiscal do Estado do Rio Grande do Sul (UPF-RS) vigente no mês anterior ao da prestação do serviço. (Redação Lei 11.561/00)
@@ -10468,7 +10468,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 
 **Renovação (arts. 4º e 5º, p. 5-6)**
 
-- <mark>Regra geral</mark> (art. 4º): alvarás e registros anuais são renovados <mark>até 31 de março</mark> de cada ano. **Exceções:** o **Título II** e o inciso VIII do item 2 do Título III, renovados anualmente conforme a **data de emissão**, com pedido de renovação **no mínimo 120 dias antes** do fim da vigência; e o **Título VII**, renovado até o **último dia útil do ano civil**.
+- <mark>Regra geral</mark> (art. 4º): alvarás e registros anuais são renovados <mark>até <mark style="background:rgba(255,0,0,0.25)">31 de março</mark></mark> de cada ano. **Exceções:** o **Título II** e o inciso VIII do item 2 do Título III, renovados anualmente conforme a **data de emissão**, com pedido de renovação **no mínimo 120 dias antes** do fim da vigência; e o **Título VII**, renovado até o **último dia útil do ano civil**.
 - <mark>Concessão tardia</mark>: a concessão inicial **depois do primeiro trimestre** paga a taxa **proporcional ao número de trimestres não decorridos** (§ 1º). Para os itens 1, 2 e 5 do Título VII expedidos **depois do primeiro mês**, a proporção é pelos **meses** não decorridos do ano (§ 2º).
 - <mark>Alvarás mensais</mark> (art. 5º): renovados até o **dia 5** do mês a que se referirem.
 
@@ -10492,7 +10492,7 @@ As alterações cadastrais posteriores ao registro inicial **não** são registr
 > [!warning] Quadro reconstituído
 > O quadro do § 5º (p. 6) sai embaralhado na extração do PDF. A tabela acima liga cada período ao vencimento que aparece na mesma linha; confira no PDF antes de decorar as datas.
 > [!quote]- Texto literal: Arts. 4º a 7º (Lei 8.109/85, pp. 5–8)
-> Art. 4º - Os alvarás e os registros anuais, previstos na Tabela de Incidência, serão renovados até o dia 31 de março de cada ano, exceto quanto: (Redação Lei 13.935/12)
+> Art. 4º - Os alvarás e os registros anuais, previstos na Tabela de Incidência, serão renovados <mark style="background:rgba(255,0,0,0.25)">até o dia 31 de março</mark> de cada ano, exceto quanto: (Redação Lei 13.935/12)
 >
 > I - ao Título II e ao inciso VIII do item "2" do Título III, cujas renovações dar-se-ão anualmente de acordo com a data de sua emissão, devendo sua renovação ser requerida no mínimo cento e vinte dias antes do término de sua vigência; e (Redação Lei 14.391/13)
 >

@@ -11,64 +11,12 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
-*(Liste aqui os subtópicos dessa matéria que você percebeu que são o seu "calcanhar de Aquiles" nas baterias do TEC)*
 - **Conteúdo de verdade (2+ erros no mesmo assunto), caderno C01 DPEN (Ninja - FCC) do Guruja, 26/10:** **Tentativa, art. 14, II** (#2040250 e #660043). Nas duas, troquei a tentativa por um instituto vizinho: arrependimento eficaz (roubo interrompido pela polícia) e crime culposo (definição de crime tentado). Antes de escolher, pergunte: **a execução começou e quem a interrompeu?** Circunstância alheia = tentativa; o próprio agente = art. 15; reparação do dano = art. 16; meio ou objeto impossível = art. 17. As outras duas erradas (#1818201 legalidade e #3845725 abolitio criminis) são pontos isolados.
 - **Nota do cofre:** as quatro já estão em [[P1 - Penal]] (Conflitos de Leis Penais no Tempo, Crimes contra as Finanças Públicas, Tentativa e o quadro de decisão), exceto a **taxatividade**, que não aparece no cofre; o heading `-Princípios` está só com o tracker.
 - **Padrão de comportamento:** não identificado. O JSON traz só as 4 erradas, sem o total do caderno.
 - **Conteúdo de verdade (3 erros no mesmo assunto), caderno C02 DPEN (Ninja - FCC) do Guruja, 03/11:** **Prescrição** (#2152407, #1752348, #682663). Os três erros são de número ou artigo trocado: **art. 110, *caput*** (depois do trânsito, pena aplicada e +1/3 se reincidente; **Súmula 497/STF**: o continuado não soma o acréscimo), **art. 116** (impeditivas: questão prejudicial, pena no exterior, embargos inadmissíveis) × **art. 117** (interruptivas: recebimento da denúncia, pronúncia, cumprimento da pena) e **art. 114** (multa isolada: 2 anos). Antes de marcar, pergunte: **antes ou depois do trânsito?** (pena máxima × pena aplicada) e **zera ou só pausa?** (117 × 116). Os arts. 110 *caput*, 114, 116 e 119 e a Súmula 497 não estão em `P1 - Penal`.
 - **Conteúdo de verdade (3 erros em assuntos vizinhos), mesmo caderno:** **Concurso de pessoas e de crimes** (#2741123, #2040657, #3355370). Troquei os parágrafos do art. 29 (§ 1º diminui; § 2º aplica a pena do crime menos grave), li "punidos de forma idêntica" como monismo (é na medida da culpabilidade) e confundi o **crime continuado** (mais de uma ação, art. 71) com o concurso formal (uma só ação, art. 70). Teste: **uma ação ou várias?** e **qual parágrafo do art. 29 a lacuna descreve?**
 - **Padrão de comportamento (C02):** não identificado. O JSON traz só as 6 erradas, sem o total do caderno.
-
----
-
-## ❌ Registro de Erros (TEC Concursos)
-
-*(Copie e cole o modelo abaixo para cada nova questão errada)*
-
-> [!bug] TEC: Q[Número] - [Banca]
-> **Onde caí:** *(Descreva rapidamente por que errou)*
-> **A Regra:** *(A explicação direta para não errar mais)* `#tec/erro`
-> **Revisão Ativa:** [Pegadinha/Conceito da Questão] :: [A Regra Certa] 
-
-
----
-
-# CEBRASPE
-- #banca/cebraspe 
-
->Lei penal no tempo
-Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.  
-[...]  
- **Extinção da punibilidade**
-Art. 107 - Extingue-se a punibilidade:
-[...]
- III - **pela retroatividade de lei que não mais considera o fato como criminoso**;
-
-- **Concurso material**
-	Art. 69 - **Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido**. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
-
-- #jurisprudencia 
-- Súmula 497/STF. Crime continuado. Prescrição. Cálculo. CP, arts. 51, § 2º e 110, parágrafo único.  
-**Quando se tratar de crime continuado, a prescrição regula-se pela pena imposta na sentença, não se computando o acréscimo decorrente da continuação.**
-
-# FCC
-- #banca/fcc 
-
-- **Código Penal**
-	**Crime continuado** 
-	**Art. 71** - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, **aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.**
-
-- Art. 120 do Código Penal. <mark style="background:rgba(240, 200, 0, 0.2)">A sentença que conceder perdão judicial</mark> **não será considerada para efeitos de reincidência**.
-
-# FGV
-- #banca/fgv 
-
-- **b)**  sete crimes de roubo circunstanciado pela pluralidade de agentes, em continuidade delitiva, sem prejuízo da responsabilização pela corrupção de menores.
-	**CORRETA**. De fato, o agente responderá por sete crimes de roubo circunstanciado pela pluralidade de agentes em razão de ter atingido o patrimônio de sete vítimas distintas, segundo o entendimento majoritário da doutrina e jurisprudência:
-
-
-# OUTRAS BANCAS 
-- #banca/outras
 
 ---
 
@@ -821,3 +769,34 @@ Art. 107 - Extingue-se a punibilidade:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Tentativa: requisitos e pena]] — **já está na nota**, com o art. 14 literal e os três requisitos.
 > > > **Fonte:** comentário do TEC; cofre `MATERIAS/P1 - Penal.md:626`.
+
+## 📎 Anotações antigas (por banca)
+
+*(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*
+
+> [!note]- CEBRASPE
+> >Lei penal no tempo
+> Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.  
+> [...]  
+>  **Extinção da punibilidade**
+> Art. 107 - Extingue-se a punibilidade:
+> [...]
+>  III - **pela retroatividade de lei que não mais considera o fato como criminoso**;
+>
+> - **Concurso material**
+> 	Art. 69 - **Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido**. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
+>
+> - #jurisprudencia 
+> - Súmula 497/STF. Crime continuado. Prescrição. Cálculo. CP, arts. 51, § 2º e 110, parágrafo único.  
+> **Quando se tratar de crime continuado, a prescrição regula-se pela pena imposta na sentença, não se computando o acréscimo decorrente da continuação.**
+
+> [!note]- FCC
+> - **Código Penal**
+> 	**Crime continuado** 
+> 	**Art. 71** - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, **aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.**
+>
+> - Art. 120 do Código Penal. <mark style="background:rgba(240, 200, 0, 0.2)">A sentença que conceder perdão judicial</mark> **não será considerada para efeitos de reincidência**.
+
+> [!note]- FGV
+> - **b)**  sete crimes de roubo circunstanciado pela pluralidade de agentes, em continuidade delitiva, sem prejuízo da responsabilização pela corrupção de menores.
+> 	**CORRETA**. De fato, o agente responderá por sete crimes de roubo circunstanciado pela pluralidade de agentes em razão de ter atingido o patrimônio de sete vítimas distintas, segundo o entendimento majoritário da doutrina e jurisprudência:
