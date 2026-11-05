@@ -25,8 +25,59 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 # - Bloco A:
 ## - Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 1 "Microeconomia: conceitos básicos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Escassez (p. 6–7).** <mark>Economia é o estudo de como a sociedade administra seus recursos escassos</mark>; a análise econômica estuda a produção, a distribuição e o consumo de bens e serviços. ⚠️ TCE-PA (Errado): os recursos não bastariam para todas as necessidades nem se fossem produzidos e distribuídos com eficiência, porque as necessidades são ilimitadas e os recursos, escassos.
+
+**Problema econômico fundamental (p. 7).** O que, como, quando, para quem e quanto produzir. Sem escassez nenhuma dessas perguntas seria um problema.
+
+**Custo de oportunidade (p. 8–10).** O tradeoff (abrir mão de algo para obter outra coisa) decorre da escassez. <mark>Custo de oportunidade é o benefício que seria obtido pela segunda melhor opção, a melhor alternativa não escolhida.</mark> Escolhida a opção A, o que torna A mais atraente reduz o custo de oportunidade de escolhê-la; o que torna a alternativa B mais atraente o aumenta (p. 10).
+
+**Princípios econômicos (p. 8–16; incidência BAIXA).** O PDF avisa que a banca não os cobra pela literalidade, pela ordem nem pelo número. São nove: as pessoas enfrentam tradeoffs; custos de oportunidade; incentivos (recompensas e punições); há benefícios no comércio; os mercados rumam ao equilíbrio; quando os mercados falham, o governo pode ajudar; produção e padrão de vida (PIB per capita); os preços sobem quando o governo emite moeda demais; tradeoff entre inflação e desemprego no curto prazo. ⚠️ CEBRASPE (Errado, p. 14): o resultado eficiente de um sistema competitivo não ocorre "quando há falhas de mercado", porque as falhas são causa de ineficiência.
+
+**Sistemas econômicos (p. 16–19; incidência BAIXA).**
+
+| Sistema | Como resolve o problema econômico | Onde aparece |
+| --- | --- | --- |
+| Economia de mercado | propriedade privada dos meios de produção, livre iniciativa e concorrência; os agentes decidem individualmente e o <mark>sistema de preços</mark> ("automático e inconsciente") coordena | economias capitalistas |
+| Planificada centralmente | propriedade estatal; o planejamento central decide o que, como e para quem; os preços só facilitam | países socialistas |
+| Mista | mescla dos dois, que é o que se observa na prática | EUA mais perto do mercado, Cuba mais perto da planificação |
+
+⚠️ CEBRASPE (Errado, p. 19): pela teoria, a economia de mercado é usualmente eficiente; as falhas de mercado são exceção, não regra.
+
+> [!info]- Ponte
+> [[P1 - Macro Economia#- Conceitos Básicos;]] — o que separa Micro de Macro é o grau de agregação. [[#- Curva de Possibilidades de Produção;]] — o tradeoff e o custo de oportunidade viram gráfico na CPP.
+
 ## - Curva de Possibilidades de Produção;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 1 "Microeconomia: conceitos básicos" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (p. 20).*
+
+**O modelo (p. 20–21).** Modelos econômicos são simplificações da realidade que conservam o essencial. A CPP (ou FPP, fronteira de possibilidades de produção) mostra as combinações de dois bens que uma economia pode produzir, <mark>dados os fatores de produção e a tecnologia disponíveis</mark>. Exemplo do PDF: Oikonomos produz pizza e cerveja.
+
+| Ponto | Significado |
+| --- | --- |
+| Sobre a curva | possível e <mark>eficiente</mark> |
+| Abaixo da curva | possível, mas ineficiente: há fatores de produção desempregados (capacidade ociosa) |
+| Acima da curva | inatingível com os fatores e a tecnologia atuais |
+
+Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
+
+**Formato côncavo (p. 21–22).** <mark>A concavidade decorre da especialização.</mark> Com tudo em pizza (0, 80), passar alguns trabalhadores para a cerveja rende 25 cervejas ao custo de só 5 pizzas (25, 75); conforme mais gente muda, entram na cerveja bons pizzaiolos fora da sua especialidade e a produtividade cai. ⚠️ FGV/TCM-PA (p. 24–25): "a CPP é côncava porque os recursos são escassos" está errada; o motivo é a especialização.
+
+**Deslocamentos (p. 23–24).**
+
+| Causa | Efeito na CPP |
+| --- | --- |
+| Mais fatores de produção ou avanço tecnológico geral | desloca para fora (direita) |
+| Tecnologia que só afeta um bem (o "superforno de pizza") | desloca só no eixo desse bem |
+| Guerras, calamidades, emigração, intervenções do governo ou de sindicatos | desloca para dentro |
+| Empregar fatores que já existiam e estavam ociosos | <mark>não desloca</mark>: o ponto sai de baixo da curva e vai para cima dela |
+
+> [!info]- Ponte
+> [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — o que se perde de um bem ao andar sobre a curva é o custo de oportunidade. [[#Custos]] — as curvas de transformação da economia de escopo usam o mesmo desenho (côncava, convexa, linear).
+
 ## - Demanda e Oferta;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -35,7 +86,87 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
  VARIAVEIS EXOGENAS :  O RESTO 
 OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ DE REFERINDO A OUTRO BEM.
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 1 "Microeconomia: conceitos básicos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
+**Demanda (p. 25–27; incidência MÉDIA).** <mark>Demanda é a quantidade de um bem que os consumidores desejam e podem comprar</mark>; não é a concretização da compra. A demanda de mercado é a soma das demandas individuais (p. 26). DPE-RS (p. 44–45): a curva de mercado resulta da agregação, para cada preço, das demandas individuais.
+
+**Curva de demanda (p. 27–34; incidência ALTA).** Mostra quanto se demanda a cada preço; é decrescente (relação inversa entre preço e quantidade). Preço e quantidade são as <mark>variáveis endógenas</mark> do modelo; os demais fatores são exógenos (p. 33).
+
+| O que muda | Efeito no gráfico | Como se chama |
+| --- | --- | --- |
+| Preço do próprio bem (endógena) | movimento <mark>ao longo</mark> da curva | variação da quantidade demandada |
+| Fator exógeno (renda, preço de bem relacionado, gostos, expectativas, tamanho do mercado) | <mark>deslocamento</mark> da curva | variação da demanda |
+
+**Fatores exógenos da demanda (p. 35–44).**
+
+- **Renda.** Em geral, renda maior desloca a curva para a direita (p. 35–36). <mark>Bem inferior</mark>: a demanda cai quando a renda sobe. <mark>Bem de Giffen</mark>: preço e quantidade demandada andam no mesmo sentido (exemplo do PDF com ovos e carne, p. 38). <mark>Todo bem de Giffen é inferior, mas nem todo inferior é de Giffen</mark> (p. 39). A curva de Giffen é a única curva de demanda de mercado ascendente (p. 45).
+- **Preço de bens relacionados (p. 40–43).** Complementares (arroz e feijão): o preço de um sobe e a demanda do outro cai. Substitutos (etanol e gasolina): o preço de um sobe e a demanda do outro sobe. ⚠️ TCE-CE (Errado): a demanda varia diretamente, e não inversamente, com o preço dos substitutos.
+- **Gostos e expectativas; tamanho do mercado (p. 43–44).** O número de consumidores desloca a demanda de mercado, não a individual. Outros fatores: clima, época do ano, guerra, catástrofes.
+
+⚠️ CEBRASPE (p. 46): a alta do preço do estacionamento aumenta a demanda por táxi (substituto) por deslocamento da curva, não ao longo dela.
+
+**Função de demanda (p. 47–48).** Exemplo do PDF: qDX = r − 2pX + pY − pZ. A renda entra com sinal + (bem normal), pY com + (Y é substituto de X) e pZ com − (Z é complementar).
+
+**Oferta (p. 48–54).** <mark>Quantidade que os produtores querem e podem vender</mark>; a curva é crescente (relação direta entre preço e quantidade). O preço do próprio bem move ao longo da curva. Deslocam a curva:
+
+| Fator | Efeito na oferta |
+| --- | --- |
+| Custos (preço dos insumos, impostos) | sobem → oferta cai |
+| Tecnologia (qualquer mudança que aumente a eficiência, não só a de ponta) | geralmente desloca para a direita |
+| Preço de outros bens | substitutos na produção (Brahma × Skol): o preço de um sobe e o outro é menos produzido; complementares na produção (petróleo e gás): sobem juntos |
+| Expectativas | espera preço maior no futuro → oferta menos hoje (estoca) |
+| Tamanho do mercado | a oferta de mercado é a soma horizontal das individuais: mais produtores deslocam para a direita |
+
+⚠️ TCE-AC (Errado, p. 52): a queda no preço do fertilizante (insumo) desloca a curva de oferta; movimento ao longo só com mudança no preço do próprio produto.
+
+**Equilíbrio (p. 54–59; incidência ALTA).** Mercado competitivo: nenhum agente sozinho determina o preço. <mark>Preço de equilíbrio é aquele em que a quantidade ofertada iguala a demandada</mark>. Preço acima dele gera excesso de oferta e o preço cai; abaixo, gera escassez e o preço sobe (p. 57–59).
+
+**Choques (p. 59–66).**
+
+| Choque | Preço de equilíbrio | Quantidade de equilíbrio |
+| --- | --- | --- |
+| Demanda aumenta | sobe | sobe |
+| Demanda diminui | cai | cai |
+| Oferta aumenta | cai | sobe |
+| Oferta diminui | sobe | cai |
+
+Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta</mark>. FCC/TCE-CE 2015: queda do preço e da quantidade indica queda da demanda com oferta constante. FCC/SEFAZ-RJ 2013 (p. 63–64): campanhas e alertas antifumo deslocam a demanda por cigarros para a esquerda; o aumento do imposto desloca a oferta, e na demanda há só movimento ao longo da curva (gab. B).
+
+> [!tip]- Lupa: movimento ao longo × deslocamento, e o choque
+> **A ideia em uma frase.** A curva só se move quando muda algo que não está nos eixos; se o que mudou foi o preço do próprio bem, anda-se sobre a curva.
+>
+> **Passo a passo (exemplo do PDF, SEFAZ-RJ 2013).** (1) Pergunte em qual curva o fato bate primeiro: gosto do fumante é demanda; imposto sobre a fabricação é custo, logo oferta. (2) Desloque só essa curva (a demanda para a esquerda; a oferta para a esquerda). (3) Leia o novo equilíbrio pela tabela de choques. (4) A outra curva não se move: no caso do imposto, o preço sobe e a quantidade demandada cai ao longo da demanda.
+>
+> **O erro clássico.** Dizer que o imposto "desloca a demanda" (ele desloca a oferta), ou trocar "aumento da demanda" (curva inteira) por "aumento da quantidade demandada" (ponto da curva).
+
+**Excedentes do consumidor e do produtor (p. 66–71; incidência MÉDIA).** <mark>Excedente do consumidor</mark> = preço máximo que ele estaria disposto a pagar (preço de reserva) − preço que paga; no gráfico, área abaixo da demanda e acima do preço. <mark>Excedente do produtor</mark> = preço que recebe − preço mínimo pelo qual aceitaria vender; área acima da oferta e abaixo do preço. Exemplo do PDF (smartphones, 15 compradores e 15 vendedores): equilíbrio em 8 unidades a R$ 2.750; EC = (8 × 1.750) ÷ 2 = R$ 7.000, sendo 1.750 a diferença entre o maior preço de reserva (R$ 4.500) e o de equilíbrio (p. 69–70). O EP também é R$ 7.000 e o excedente total, R$ 14.000, metade para cada lado (p. 70 e 73). ⚠️ STN (p. 71): o excedente é a diferença entre o que o consumidor <mark>está disposto</mark> a pagar e o preço de mercado (não o que ele "pode" pagar); <mark>excedente é medida de bem-estar</mark>.
+
+**Controle de preços (p. 72–75; incidência BAIXA).** No equilíbrio os excedentes, e portanto o bem-estar, são máximos. **Teto** abaixo do equilíbrio: com teto de R$ 2.000 saem os produtores P6 a P8 e entram os compradores C9 a C11; são ofertadas 5 unidades para 11 compradores (escassez permanente de 6). Consequências do teto (p. 73–75):
+
+| Consequência | Por quê |
+| --- | --- |
+| Quantidade abaixo da eficiente e peso morto | o excedente das trocas que deixaram de ocorrer se perde (R$ 2.250 no exemplo, p. 74) |
+| Alocação ineficiente entre compradores | quem compra é quem tem sorte ou contatos, não quem valoriza mais (C8, disposto a R$ 2.750, pode ficar sem) |
+| Desperdício de recursos | tempo em filas |
+| Sucateamento | sem poder subir preço e com fila de compradores, falta incentivo à qualidade |
+| Mercado ilegal | vende-se acima do teto a quem paga mais |
+
+**Piso** acima do equilíbrio (salário mínimo): peso morto e excesso de oferta (de trabalho) (p. 75).
+
+> [!warning]- Pendência: números do teto de R$ 1.500 (p. 72–73)
+> O PDF abre o exemplo com teto de R$ 1.500 e diz que seriam ofertadas 5 unidades e demandadas 11, mas esses números só fecham com as tabelas da p. 67 para o teto de R$ 2.000 (que o próprio PDF usa logo depois). Registrei só o caso de R$ 2.000.
+
+> [!tip]- Lupa: excedente e peso morto pelas tabelas do PDF
+> **A ideia em uma frase.** O excedente é um triângulo entre a curva e o preço; o peso morto é o triângulo das trocas que o controle de preço impediu.
+>
+> **Passo a passo (tabelas da p. 67).** (1) Excedente do consumidor: base = quantidade de equilíbrio (8); altura = maior preço de reserva − preço de equilíbrio (4.500 − 2.750 = 1.750); área = 8 × 1.750 ÷ 2 = 7.000. (2) Teto de R$ 2.000: só vendem P1 a P5, então a quantidade cai para 5. (3) Peso morto: triângulo entre a demanda e a oferta, de q = 5 a q = 8. Em q = 5 o 5º comprador (C5) pagaria R$ 3.500 e o 5º vendedor (P5) aceitaria R$ 2.000; altura = 1.500, base = 3; área = 3 × 1.500 ÷ 2 = 2.250, o número que o PDF dá na p. 74.
+>
+> **O erro clássico.** Achar que o teto aumenta o bem-estar do consumidor "porque o preço caiu" (parte dos consumidores fica sem o bem e o excedente total cai), ou medir a escassez pela quantidade de equilíbrio (é a distância entre demandada e ofertada ao preço do teto: 11 − 5).
+
+**Álgebra do equilíbrio (p. 76–78; incidência MÉDIA).** Iguale qD = qO e jogue o preço em qualquer das funções. Exemplo do PDF: qD = 400 − 10p e qO = 100 + 5p → 300 = 15p → p = 20 e q = 200. PETROBRAS (Certo): Q = 2.100 − 100p e Q = 1.800 + 200p → p = 1 e Q = 2.000.
+
+> [!info]- Ponte
+> [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo (heading ainda a preencher).
 
 ## - Elasticidades;
 
@@ -53,18 +184,117 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 
 ![[Pasted image 20260905184757.png|671]]
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Definição (p. 4–7).** A elasticidade mede "quanto", em termos relativos: a sensibilidade de uma variável à outra. <mark>EPD = variação % da quantidade demandada ÷ variação % do preço.</mark> Exemplo do PDF: o preço sobe de R$ 6 para R$ 10 (+67%) e a quantidade cai de 10 para 9 milhões (−10%) → EPD = −10/67 = −0,1492. Fora o bem de Giffen, a EPD é sempre negativa, e por isso a convenção é omitir o sinal; se a questão trouxer −0,1492 e 0,1492, marque o negativo (p. 7).
+
+**Os cinco graus (p. 8–13).**
+
+| EPD (em módulo) | Classificação | Curva e significado |
+| --- | --- | --- |
+| 0 | perfeitamente inelástica | vertical: o preço muda e a quantidade não |
+| entre 0 e 1 | inelástica | a quantidade varia proporcionalmente menos que o preço (bens essenciais, pouco substituíveis) |
+| 1 | unitária | preço e quantidade variam na mesma proporção |
+| entre 1 e ∞ | elástica | a quantidade varia proporcionalmente mais que o preço |
+| ∞ | infinitamente elástica | horizontal: se o preço sobe, a demanda vai a zero; se cai, vai ao infinito |
+
+**Receita total (p. 14–16).** <mark>RT = p × q</mark>, que também é a despesa total do consumidor.
+
+| Demanda | Quem vence | Preço sobe → RT | Preço cai → RT |
+| --- | --- | --- | --- |
+| Inelástica | o efeito preço | aumenta | diminui |
+| Unitária | empate | não muda | não muda |
+| Elástica | o efeito quantidade | diminui | aumenta |
+
+⚠️ BACEN (Errado, p. 16): com EPD menor que 1, o aumento de preço <mark>aumenta</mark> a receita total, não a reduz.
+
+**Elasticidade ao longo da curva (p. 16–17).** <mark>A elasticidade varia ao longo da curva de demanda</mark>: numa demanda linear, o trecho de cima é elástico, o ponto do meio tem elasticidade unitária e o trecho de baixo é inelástico. O correto é falar da elasticidade "no segmento X", não da curva inteira. A exceção é a curva de elasticidade unitária em todos os pontos.
+
+**Elasticidade-arco ou no ponto médio (p. 17–19).** O cálculo com o valor inicial como base dá resultados diferentes conforme o sentido da mudança: no mesmo trecho, de R$ 6 para R$ 10 a EPD é 0,15; de R$ 10 para R$ 6, é 0,28. O ponto médio resolve isso dividindo as variações pela <mark>média entre os valores inicial e final</mark>: EPD = [ΔQ ÷ (Q₀ + Q₁)] ÷ [ΔP ÷ (P₀ + P₁)] (o ÷ 2 se cancela). No exemplo: 1 ÷ 9,5 = 10,5% e 4 ÷ 8 = 50% → EPD = 0,21, igual nos dois sentidos e entre os dois valores. Só use essa fórmula se a questão pedir "ponto médio" ou "arco"; se não pedir, a base é o valor inicial.
+
+FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 para 600. Quantidade média 500 → 200 ÷ 500 = 40%; preço médio 90 → 20 ÷ 90 = 22,2%; EPD = 1,80, elástica; a RT sobe de R$ 40.000 para R$ 48.000 (gab. C).
+
+> [!tip]- Lupa: receita total e elasticidade-arco
+> **A ideia em uma frase.** Elasticidade maior que 1 quer dizer que a quantidade reage mais que o preço; por isso, numa demanda elástica, baixar o preço aumenta a receita.
+>
+> **Passo a passo (FCC/SEFAZ-CE, p. 18–19).** (1) Variação da quantidade sobre a média: 200 ÷ [(400 + 600) ÷ 2] = 40%. (2) Variação do preço sobre a média: 20 ÷ [(100 + 80) ÷ 2] = 22,2%. (3) EPD = 40 ÷ 22,2 = 1,80 > 1, elástica. (4) Confira a receita: 100 × 400 = 40.000; 80 × 600 = 48.000. Subiu, como a tabela prevê para preço em queda com demanda elástica.
+>
+> **O erro clássico.** Usar o valor inicial como base quando a questão pede ponto médio (dá 50% ÷ 20% = 2,5, que não é o gabarito), ou dizer que a demanda linear tem elasticidade única (ela muda ponto a ponto: elástica em cima, inelástica embaixo).
+
+**Fatores que afetam a EPD (p. 19).**
+
+| Fator | Efeito |
+| --- | --- |
+| Muitos substitutos | mais elástica |
+| Essencialidade | quanto mais essencial, menos elástica (luxo é mais elástico) |
+| Peso no orçamento | <mark>quanto menor a parte da renda gasta com o bem, menos elástica</mark> (o cafezinho × o seguro do carro) |
+| Tempo para adaptação | menor no curto prazo, maior no longo |
+| Barreiras à entrada | as firmas estabelecidas enfrentam demanda menos elástica (o consumidor tem poucas alternativas) |
+
+⚠️ Pegadinha do peso no orçamento: mais peso na renda = <mark>mais</mark> elástica, não menos.
+
+> [!info]- Ponte
+> [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
 
 ### Elasticidade Renda da Demanda
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1613?indice=1&materia=1605)
-    
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 23).*
+
+**Definição (p. 23).** <mark>ERD = variação % da quantidade demandada ÷ variação % da renda.</mark> Bem normal: a renda sobe e a demanda sobe. Bem inferior: a renda sobe e a demanda cai.
+
+| ERD | Tipo de bem | Elasticidade |
+| --- | --- | --- |
+| < 0 | inferior | negativa |
+| = 0 | consumo saciado | nula |
+| entre 0 e 1 | normal | inelástica |
+| = 1 | normal | unitária |
+| > 1 | superior ou de luxo (também normal) | elástica |
+
+⚠️ FCC/TCE-SP 2008, adaptada (Errado, p. 25): "o bem X é normal se a proporção da renda gasta com ele aumenta à medida que a renda diminui". Essa condição só diz que a ERD é menor que 1, o que vale para o bem inferior e para o normal necessário. Exemplo do PDF: a renda cai 10% e a demanda de arroz cai 5%; o arroz é normal e passa a pesar mais no orçamento. <mark>Bem normal é o que tem ERD positiva</mark>, e não o que muda de peso no orçamento.
+
+> [!tip]- Lupa: a pegadinha da proporção da renda
+> **A ideia em uma frase.** A fatia da renda gasta com um bem sobe quando a renda cai sempre que a quantidade cai menos que a renda, isto é, sempre que a ERD é menor que 1.
+>
+> **Passo a passo (exemplo do PDF, p. 25).** Renda −10%, quantidade de arroz −5%: ERD = −5 ÷ −10 = 0,5, positiva e menor que 1, bem normal necessário. O gasto com arroz caiu menos que a renda, logo a fatia subiu. Um bem inferior (ERD negativa) faria a fatia subir ainda mais, porque a quantidade cresceria com a renda menor. A fatia subir serve aos dois casos e não separa normal de inferior.
+>
+> **O erro clássico.** Tomar "pesa mais no orçamento quando a renda cai" como definição de bem inferior ou de bem normal; o que define o tipo é o sinal da ERD.
+
+> [!info]- Ponte
+> [[#Efeitos Renda e Substituição]] — o sinal do efeito renda segue a mesma classificação (normal, inferior, Giffen). [[#Equilíbrio do Consumidor]] — a curva de Engel mostra a demanda contra a renda. [[#- Demanda e Oferta;]] — renda como fator que desloca a curva de demanda.
+
 ### Elasticidade Preço Cruzada
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1614?indice=1&materia=1605)
-    
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 21).*
+
+**Definição (p. 21–22).** <mark>EPCD = variação % da quantidade demandada do bem A ÷ variação % do preço do bem B.</mark> Exemplo do PDF: para a gasolina, o etanol é substituto e o carro é complementar.
+
+| EPCD | Bens | O que acontece |
+| --- | --- | --- |
+| > 0 | substitutos | o preço de B sobe e a demanda de A sobe (mesma direção) |
+| < 0 | complementares | o preço de B sobe e a demanda de A cai (direções opostas) |
+| = 0 | independentes | sem relação (iPhone e Coca-Cola) |
+
+⚠️ <mark>Cruzada nula = bens independentes</mark>, não complementares.
+
+> [!info]- Ponte
+> [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erro FGV 2: "complementares com cruzada nula" é falso. [[#- Demanda e Oferta;]] — os mesmos bens relacionados como fator que desloca a demanda.
+
 ### Elasticidade Preço da Oferta
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1615?indice=1&materia=1605)
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: BAIXA (p. 25).*
+
+**Definição (p. 25–26).** <mark>EPO = variação % da quantidade ofertada ÷ variação % do preço</mark>, o mesmo raciocínio da EPD do ponto de vista do produtor. Tem os mesmos cinco graus: perfeitamente inelástica (0), inelástica (entre 0 e 1), unitária (1), elástica (> 1) e infinitamente elástica (∞).
+
+**Fatores (p. 26).** <mark>Disponibilidade de insumos</mark>: insumos fáceis permitem responder rápido ao preço (EPO maior); insumos raros a reduzem. <mark>Tempo para adaptação</mark>: a EPO costuma ser maior em prazos mais longos. ⚠️ IADES/IRBR 2022 (Errado, p. 26–27): a hemodiálise pode ter oferta inelástica, mas pela dificuldade de obter insumos e profissionais treinados, e não por ser um serviço vital (essencialidade é fator da demanda).
+
+> [!info]- Ponte
+> [[#Elasticidade Preço da Demanda]] — os fatores da demanda (substitutos, essencialidade, peso no orçamento) não valem para a oferta. [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — as elasticidades de oferta e demanda decidem quem arca com o tributo (heading ainda a preencher).
 
 # - Bloco B:
 ## - Teoria do Consumidor;
@@ -468,8 +698,291 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 # - Bloco C:
 ## - Estruturas de mercado; 
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, caps. 6 "Mercados competitivos", 7 "Poder de mercado: monopólio, monopsônio", 8 "Poder de mercado: oligopólio" e 9 "Noções de teoria dos jogos" (Prof. Celso Natale). As páginas citadas são as do PDF de cada capítulo.*
+
+**Mercado (c6 p. 3–5).** <mark>Mercado é um lugar, concreto ou abstrato, que reúne compradores e vendedores de determinado bem</mark> (o mercado de trabalho não tem endereço, mas é mercado). As estruturas se classificam pelo número de compradores e vendedores, pela diferenciação do produto e pela facilidade de entrada e saída. Quadro preliminar do PDF (p. 5):
+
+| Estrutura | Compradores | Vendedores | Produto diferenciado | Entrada e saída fáceis |
+| --- | --- | --- | --- | --- |
+| Concorrência perfeita | muitos | muitos | não | sim |
+| Monopólio | muitos | um | não | não |
+| Oligopólio | muitos | poucos | não | não |
+| Concorrência monopolística | muitos | muitos | sim | sim |
+| Monopsônio | um | muitos | não | não |
+| Oligopsônio | poucos | muitos | não | não |
+
+**Lucro e receitas (c6 p. 5–7).** A maximização de lucro fica subentendida em toda questão. <mark>LT = RT − CT</mark>; <mark>RT = p·q</mark>; receita média RMe = RT/q = p (a empresa cobra o mesmo preço por unidade); receita marginal RMg = variação da RT por unidade a mais. Em concorrência perfeita o preço independe da quantidade da firma e a RT é linear (CEBRASPE, Certo, p. 7).
+
+**A regra de ouro (c6 p. 7–10).** <mark>Toda empresa maximiza o lucro onde RMg = CMg</mark>, em qualquer estrutura. O PDF demonstra de três formas: derivando LT e igualando a zero; pelo gráfico (no q* as curvas de RT e CT têm a mesma inclinação); e pela lógica (se a próxima unidade traz RMg > CMg, vale produzi-la; se RMg < CMg, vale reduzir).
+
+> [!info]- Ponte
+> [[#Custos]] — lucro econômico × contábil e as curvas de CMg, CMe e CVMe que entram em todas as estruturas. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] e [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q94]] — as provas que apontam para este heading (monopólio; concorrência perfeita no longo prazo).
+
+### Concorrência perfeita
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 6 "Mercados competitivos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Características (p. 11–12).** Consumidores e firmas são <mark>tomadores de preço</mark>: ninguém, sozinho, influencia o preço. Isso exige quatro características (resumo, p. 37): <mark>mercado atomizado</mark> (muitos agentes, cada um pequeno), <mark>produtos homogêneos</mark>, <mark>livre entrada e saída</mark> (sem patentes nem restrições legais) e <mark>informação completa</mark>. FCC/PGE-MT (p. 12): a firma competitiva não pode influenciar o preço do produto vendido (gab. E).
+
+**Demanda da firma (p. 13–14).** A curva de demanda da firma individual é <mark>horizontal</mark>, na altura do preço de equilíbrio do mercado: vende quanto quiser, desde que ao preço de mercado (CEBRASPE, Certo). Por isso <mark>RMg = p = RMe</mark>.
+
+**Equilíbrio de curto prazo (p. 14–19).** Juntando RMg = CMg com RMg = p: a firma produz onde <mark>p = CMg</mark> (CEBRASPE/SLU-DF, Certo, p. 16). As curvas de CMe e CVMe são cortadas pelo CMg em seus pontos mínimos (p. 15). O lucro é o retângulo (p − CMe) × q: no exemplo do PDF, 70 unidades a R$ 80 com CMe de R$ 60 dão RT de R$ 5.600, CT de R$ 4.200 e lucro de R$ 1.400 (p. 17). ⚠️ Se p = CMg em dois pontos (no exemplo, 20 e 70 unidades), o máximo é aquele em que o <mark>CMg é crescente</mark> (p. 18–19).
+
+**Prejuízo e fechamento (p. 19–27).** Partindo de "produzir dá prejuízo maior que o custo fixo" (−CF > pq − CV − CF), chega-se à <mark>regra de encerramento: fechar quando CVMe > p</mark> (p. 21). As cinco situações do PDF:
+
+| Situação | Exemplo do PDF | Decisão |
+| --- | --- | --- |
+| 1. p > CMe | p = 10, CMe = 8, q = 20: lucro de R$ 40 (p. 22) | produz, com lucro |
+| 2. p = CMe | RT = CT = R$ 126 (7 × 18) (p. 23) | produz: lucro econômico zero, fatores remunerados |
+| 3. CMe > p > CVMe | RMe = 5, CMe = 6, q = 16: prejuízo de R$ 16, menor que o CF de R$ 32 (p. 24) | continua produzindo no curto prazo |
+| 4. p = CVMe (mínimo) | prejuízo de R$ 28, igual ao CF de R$ 28 (p. 25) | indiferente |
+| 5. p < CVMe | p = 2, CMe = 7, q = 8: prejuízo de R$ 40, maior que o CF de R$ 32 (p. 26) | <mark>encerra</mark> |
+
+O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no trecho ascendente do CMg acima do CVMe (p. 26). O PDF supõe custos fixos irreversíveis; se fossem todos reversíveis, o abandono se daria abaixo do custo total médio (p. 27).
+
+> [!tip]- Lupa: as cinco situações e a regra de fechamento
+> **A ideia em uma frase.** No curto prazo o custo fixo já está perdido de qualquer jeito; a firma só fecha quando cada unidade vendida não paga nem o custo variável dela.
+>
+> **Passo a passo (exemplos do PDF).** (1) Compare p com o CMe: acima, lucro; igual, lucro zero. (2) Se p está abaixo do CMe, compare com o CVMe. (3) Situação 3: prejuízo de R$ 16 produzindo contra R$ 32 de custo fixo parando, então produz. (4) Situação 5: prejuízo de R$ 40 produzindo contra R$ 32 parando, então fecha. (5) No meio, p = CVMe, os dois prejuízos empatam (R$ 28).
+>
+> **O erro clássico.** Dizer que a firma fecha quando o preço fica abaixo do custo médio total (no curto prazo o limite é o CVMe), ou que a curva de oferta é o CMg inteiro (só o trecho acima do CVMe mínimo).
+
+**Curvas de oferta (p. 27–33).** <mark>A oferta de curto prazo da firma é o trecho do CMg acima do CVMe</mark>; abaixo dele, a firma não oferta (p. 28–29). A oferta de mercado de curto prazo é a <mark>soma horizontal</mark> das ofertas das firmas: no exemplo, a p = 3 só a firma 3 oferta (4 unidades); a p = 5, as três ofertam 5 + 3 + 1 = 9 (p. 30). No longo prazo a curva de mercado depende do setor (p. 31–33):
+
+| Setor | Origem | Curva de oferta de longo prazo |
+| --- | --- | --- |
+| Custos constantes | custos crescem na mesma proporção da produção (economias e deseconomias externas se compensam) | horizontal: o preço tende ao CMe mínimo, que é constante (p. 32) |
+| Custos crescentes | deseconomias externas de escala: pecuniárias (fatores mais caros) ou não pecuniárias (congestionamento) | crescente: o CMe de cada firma sobe com a produção (p. 33) |
+| Custos decrescentes (o mais raro) | economias externas de escala (insumo mais barato pela escala, avanço técnico do setor) | decrescente |
+
+**Longo prazo (p. 34–36).** No longo prazo todos os custos são variáveis (CMe = CVMe) e as firmas entram e saem livremente. Os custos já incluem o lucro normal (a remuneração dos donos); o que sobra é lucro extraordinário, que atrai entrantes, desloca a oferta para a direita e derruba o preço até que <mark>p = CMe e o lucro econômico seja zero</mark> (RT = CT, lucro normal). CEBRASPE/FUNPRESP (Certo): em concorrência perfeita não há lucro econômico no longo prazo.
+
+> [!info]- Ponte
+> [[#Custos]] — o CMg corta o CVMe e o CMe nos mínimos, e o lucro econômico inclui o custo de oportunidade. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q94]] — lucro econômico zero no longo prazo considerando o custo de oportunidade. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q58]] — receita e custo marginais na concorrência perfeita. [[#- Demanda e Oferta;]] — a oferta de mercado como soma horizontal.
+
+### Monopólio e monopsônio
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 7 "Poder de mercado: monopólio, monopsônio" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Monopólio (p. 3–5).** Um único produtor de um bem sem substitutos; o monopólio puro é construção teórica, porque na prática sempre há similar. <mark>O mercado inteiro é a firma</mark>, que ajusta a quantidade e, com ela, o preço, sempre limitada pela curva de demanda. Hipóteses: o monopolista conhece sua curva de custos e a curva de demanda do mercado e quer maximizar o lucro (p. 4).
+
+**Barreiras à entrada (p. 4–6).**
+
+| Barreira | Exemplo do PDF |
+| --- | --- |
+| Controle de recursos escassos | fabricante de joias dona de grande parte das minas de diamante |
+| Economias de escala (<mark>monopólio natural</mark>) | energia elétrica: investimento inicial enorme e custo médio decrescente |
+| Superioridade tecnológica | qualidade a custo menor que os rivais |
+| Externalidade de rede | quanto mais usuários, mais valor tem o produto (rede social) |
+| Barreiras legais | exclusividade de serviço (Correios nas cartas), patentes (invenções) e direitos autorais (criações artísticas) |
+| Controle de recursos essenciais (*essential facilities*) | ferrovia que controlava os acessos a St. Louis e negava passagem às rivais |
+
+**Demanda e receita média (p. 6–7).** A demanda do monopolista é a <mark>demanda de mercado</mark> (decrescente), e é também sua curva de receita média e de preço (RMe = p).
+
+**Receita marginal (p. 8–13).** Para vender uma unidade a mais, o monopolista tem de baixar o preço de todas, por isso <mark>RMg < p</mark>. Tabela do PDF para p = 10 − q (p. 9):
+
+| q | p | RT | RMg |
+| --- | --- | --- | --- |
+| 1 | 9 | 9 | 9 |
+| 2 | 8 | 16 | 7 |
+| 3 | 7 | 21 | 5 |
+| 4 | 6 | 24 | 3 |
+| 5 | 5 | 25 | 1 |
+| 6 | 4 | 24 | −1 |
+| 7 | 3 | 21 | −3 |
+
+Enquanto a RMg é positiva a RT cresce; negativa, a RT cai. Relação com a elasticidade (p. 11–12): <mark>RMg = p(1 − 1/|EPD|)</mark>. Com EPD = 2, RMg = p/2 (positiva); com EPD = 0,5, RMg = −p. ⚠️ <mark>O monopolista não opera no trecho inelástico</mark> da demanda: lá a RMg é negativa e não há CMg negativo para igualá-la; além disso, subir o preço aumentaria a receita e reduziria o custo (p. 12–13). Com demanda linear, <mark>a RMg tem o dobro da inclinação da demanda</mark> (p. 13).
+
+**Maximização e preço (p. 13–22).** Produz onde <mark>RMg = CMg</mark> e cobra o preço da curva de demanda nessa quantidade (CEBRASPE/FUNPRESP, Certo, p. 14). Regra de determinação do preço (p. 17): <mark>p = CMg ÷ (1 − 1/|EPD|)</mark>. Quanto mais elástica a demanda, mais o preço se aproxima do CMg; com EPD infinita (concorrência perfeita), p = CMg. Exemplo do PDF (p. 18), CMg = 5: com EPD = 100, p = 5,05; com EPD = 1,1, p = 55,55. A margem sobre o CMg é o <mark>mark-up</mark>: p/CMg = 1 ÷ (1 − 1/|EPD|).
+
+**Índice de Lerner (p. 19).** <mark>L = (p − CMg) ÷ p</mark>, entre 0 e 1. Zero quando p = CMg (sem poder de monopólio, mercado competitivo); perto de 1, grande poder de monopólio.
+
+> [!tip]- Lupa: receita marginal, mark-up e Lerner
+> **A ideia em uma frase.** O poder do monopolista depende de quão pouco o consumidor reage ao preço: demanda menos elástica, preço mais acima do custo marginal.
+>
+> **Passo a passo (CEBRASPE/CAESB, p. 22).** EPD = 1,5 em módulo. (1) 1/|EPD| = 1/1,5 = 2/3. (2) 1 − 2/3 = 1/3. (3) p = CMg ÷ (1/3) = 3 × CMg: o preço é o triplo do custo marginal (gab. E). (4) Lerner com esse preço: (3·CMg − CMg) ÷ 3·CMg = 2/3.
+>
+> **O erro clássico.** Dizer que o monopolista produz onde p = CMg (isso é concorrência perfeita; ele produz onde RMg = CMg e cobra acima do CMg), ou que ele pode operar onde a demanda é inelástica.
+
+**Lucro (p. 23).** <mark>Lucro = (RMe − CMe) × q*</mark>. Com barreiras à entrada, o lucro extraordinário pode persistir no longo prazo, ao contrário da concorrência perfeita. No curto prazo, a regra de fechar é a mesma: preço abaixo do CVMe.
+
+**Peso morto (p. 24–27).** Comparado ao mercado competitivo, o monopolista <mark>cobra mais e oferta menos</mark> (pM > pC; qM < qC).
+
+| Quem | Ganha | Perde |
+| --- | --- | --- |
+| Consumidor | — | A + B |
+| Monopolista | A (tirado dos consumidores) | C |
+| Mercado como um todo | — | <mark>B + C (peso morto)</mark> |
+
+O peso morto não ocorre em concorrência perfeita; aparece no monopólio, no oligopólio e com tributação, subsídios ou controles de preço (p. 26).
+
+**Regulação (p. 27–31).**
+
+| Caso | Solução | O que o PDF conclui |
+| --- | --- | --- |
+| Monopólio não natural | impedir a concentração ou dissolver o poder de mercado (CADE: fusões Sadia–Perdigão e Nestlé–Garoto) | o governo age para evitar |
+| Qualquer monopólio: preço máximo = CMg | leva a pC e qC | solução ideal: <mark>elimina o peso morto</mark>; no não natural o monopolista ainda lucra |
+| Monopólio natural: p = CMg | como o CMe é decrescente e maior que o CMg, dá prejuízo | o monopolista deixaria de atender o mercado |
+| Monopólio natural: p = CMg + subsídio do prejuízo | eficiente | impraticável: o governo teria de conhecer as curvas de custo |
+| Monopólio natural: <mark>p = CMe</mark> (pR) | lucro econômico zero, cobrando mais e ofertando menos que o competitivo | não é a mais eficiente, mas é <mark>considerada a melhor solução</mark> |
+
+Para o monopólio natural, além de regular, há a estatização, cujos problemas não são cobrados (p. 28).
+
+**Discriminação de preços (p. 32–35).** Vender o mesmo produto a preços diferentes com o mesmo custo (cobrar o frete de uma região distante não é discriminação).
+
+| Grau | O que é | Efeito |
+| --- | --- | --- |
+| 1º (perfeita) | cobra de cada consumidor o seu preço de reserva | captura todo o excedente do consumidor; RMg = demanda; <mark>sem peso morto: é eficiente</mark>. Ex. do PDF: p = 10 − 2q → vende a 8, 6, 4 e 2, RT = 20 (sem discriminar, 4 × 2 = 8) |
+| 2º | preço conforme a quantidade comprada | "compre 4, pague 3", fidelidade; ou o inverso, tarifa maior em faixas de consumo maiores (água e energia no racionamento) |
+| 3º | preços diferentes para grupos diferentes, independentemente da quantidade | residual (o que não é 1º nem 2º): meia-entrada, aposentados, preço intertemporal, preço de pico, tarifa em duas partes |
+
+O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
+
+**Sem curva de oferta (p. 35; resumo p. 38).** <mark>O monopolista não tem curva de oferta</mark>: não há correspondência entre cada preço e uma quantidade ofertada.
+
+**Monopsônio (p. 36–37).** <mark>Um único comprador</mark>, que consegue comprar abaixo do preço que vigoraria com muitos compradores (CEBRASPE/ANAC, Certo). O comprador competitivo tem despesa marginal constante (igual ao preço); o monopsonista enfrenta oferta crescente, e sua <mark>despesa marginal tem o dobro da inclinação da despesa média</mark>, como no monopólio. Resultado: <mark>compra menos, a preço menor</mark>. O PDF estima que o monopsônio cai umas 50 vezes menos que o monopólio.
+
+> [!info]- Ponte
+> [[#Elasticidade Preço da Demanda]] — por que o trecho inelástico tem RMg negativa (receita total × elasticidade). [[#- Demanda e Oferta;]] — o peso morto é o mesmo triângulo do controle de preços. [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]] — o monopólio natural como falha de mercado. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q34]] — lucro do monopolista no gráfico de curto prazo. [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q65]] — imposto sobre o lucro do monopolista (o PDF não trata desse imposto).
+
+### Concorrência monopolística e oligopólio
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 8 "Poder de mercado: oligopólio" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Concorrência imperfeita (p. 3–4).** Basta faltar uma característica da concorrência perfeita (há barreiras, poucos vendedores ou produto heterogêneo) para o mercado ser de concorrência imperfeita, uma estrutura intermediária que se aproxima do monopólio. Exemplos: monopólio, oligopólio, concorrência monopolística, monopsônio e oligopsônio (resumo, p. 15).
+
+**Concorrência monopolística (p. 5–10; incidência MÉDIA).** Parecida com a concorrência perfeita, mas com <mark>produtos diferenciados</mark>, substitutos próximos (elasticidade cruzada alta, mas não infinita), e <mark>sem barreiras relevantes</mark>. A diferenciação é a única fonte de poder de mercado.
+
+| Forma de diferenciação | Exemplo do PDF |
+| --- | --- |
+| Por tipo | comida japonesa, pizza, hambúrguer; livros de mistério, romance, didáticos |
+| Por lugar | papelaria em frente à escola, farmácia no hospital |
+| Por qualidade | mais qualidade, preço maior |
+
+| Prazo | O que acontece |
+| --- | --- |
+| Curto | demanda da firma decrescente, como no monopólio: <mark>lucro extraordinário</mark> (p. 6–7) |
+| Longo | o lucro atrai entrantes; a demanda individual desce até <mark>tangenciar o CMe</mark>: lucro econômico zero, mas o poder de monopólio continua (p. 8–10) |
+
+⚠️ No longo prazo a concorrência monopolística é <mark>ineficiente</mark>: o preço fica acima do CMg, há <mark>peso morto</mark> (qCM < qCP) e <mark>capacidade ociosa</mark> (a firma não opera no CMe mínimo) (p. 8–10).
+
+**Oligopólio (p. 10–12; incidência ALTA).** Poucas empresas dominam o mercado (pode haver várias, mas só algumas dominam); têm poder de mercado e não são tomadoras de preço. Características (p. 11–12): <mark>ações estratégicas</mark> (cada uma considera a reação das rivais); produto homogêneo ou diferenciado; <mark>barreiras de entrada relevantes</mark>, naturais (economias de escala, tecnologia, patentes) ou não naturais (estratégicas, como o <mark>preço-limite</mark>: o maior preço possível sem atrair novos concorrentes). Exemplos do PDF: aviação civil, telefonia, refrigerantes, hipermercados e as duas mercearias de uma cidade pequena.
+
+**Modelos de oligopólio (resumo, p. 15).** O PDF indica como mais cobrados Cournot, Bertrand, Cartel e Stackelberg; Sweezy é bem menos cobrado (p. 12). Os modelos usam o duopólio.
+
+| Modelo | Competem por | Decisão | Resultado |
+| --- | --- | --- | --- |
+| Cournot | quantidades | simultânea | cada um usa a curva de reação; <mark>equilíbrio de Nash onde as curvas de reação se cruzam</mark> |
+| Bertrand | preços | simultânea | <mark>igual à concorrência perfeita</mark>: p = CMg e lucro econômico zero |
+| Stackelberg | quantidades | líder e seguidora | <mark>a líder lucra mais</mark> |
+| Sweezy (demanda quebrada) | — | — | explica a <mark>rigidez de preços</mark> no oligopólio |
+| Cartel | acordo (conluio, coalizão) | cooperação | cumprido o acordo, dividem o resultado de monopólio; o incentivo a descumprir é maior quando a EPD é alta (quem baixa o preço vende muito mais) |
+
+> [!warning]- Pendência: desenvolvimento dos modelos ausente do PDF
+> Na p. 12 o PDF anuncia os cinco modelos e na p. 13 já passa à análise de concentração. O quadro acima vem só do resumo (p. 15). As curvas de reação, o cálculo de Cournot e a curva quebrada de Sweezy não estão no PDF: não completei por fora.
+
+**Concentração (p. 13–14; incidência BAIXA).** <mark>Horizontal</mark>: empresas do mesmo ramo se associam (fusões, incorporações, cartéis) para ganhar poder de mercado. <mark>Vertical</mark>: empresas de estágios diferentes da cadeia (extração de borracha + fábrica de pneus). <mark>IHH (Herfindahl-Hirschman) = soma dos quadrados das participações</mark>; vai de perto de 0 (competitivo) a 1 (monopólio).
+
+| Mercado (exemplo do PDF) | IHH |
+| --- | --- |
+| Monopólio (100%) | 1 |
+| Duopólio 50% + 50% | 0,25 + 0,25 = 0,5 |
+| Cinco firmas com 10, 5, 15, 25 e 45% | 0,3 |
+| Cinco firmas com 20% cada | 0,2 |
+
+⚠️ Mesmo número de firmas, IHH diferente: o mercado com participações equilibradas (0,2) é mais competitivo que o concentrado (0,3).
+
+> [!info]- Ponte
+> [[#Concorrência perfeita]] — Bertrand chega ao mesmo p = CMg; a concorrência monopolística repete o lucro zero de longo prazo, mas sem eficiência. [[#Monopólio e monopsônio]] — o cartel cumprido reproduz o monopólio; o índice de Lerner é o par do IHH para medir poder de mercado. [[#Teoria dos jogos]] — Cournot é um equilíbrio de Nash e o cartel é um jogo repetido.
+
+### Teoria dos jogos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: cap. 9 "Noções de teoria dos jogos: dilema do prisioneiro, equilíbrio de Nash" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**O que é (p. 3–4).** Área da matemática aplicada que a Micro usa para estudar <mark>decisões estratégicas</mark>, as que levam em conta as decisões dos outros jogadores. ⚠️ Um jogo pode ter um só jogador: a FCC considerou errada a afirmação de que são necessários pelo menos dois (p. 4). Nas provas, dois jogadores com duas ou três opções cada.
+
+**Matriz de payoffs (p. 4–6).** Mostra os jogadores, as decisões de cada um e os ganhos de cada combinação. Em cada célula, o primeiro número é o do jogador das linhas e o segundo, o do jogador das colunas. Os ganhos podem ser reais, utilidade ou só ordinais (o mais comum). <mark>Estratégia ótima</mark>: plano de ação que maximiza o ganho do jogador.
+
+| Conceito | Definição do PDF |
+| --- | --- |
+| Estratégia dominante | a melhor para o jogador, <mark>qualquer que seja</mark> a escolha do outro (p. 7) |
+| Estratégia dominada | aquela para a qual existe alternativa melhor, qualquer que seja a escolha do outro (p. 9) |
+| Equilíbrio em estratégias dominantes | cada jogador faz o melhor possível, não importa o que faça o outro (p. 8) |
+| <mark>Equilíbrio de Nash</mark> | cada jogador faz o melhor possível <mark>considerando</mark> o que o outro está fazendo (p. 10) |
+| Eficiência de Pareto | não dá para melhorar um jogador sem piorar o outro (p. 12) |
+
+⚠️ <mark>Todo equilíbrio em estratégias dominantes é de Nash, mas nem todo Nash é em estratégias dominantes</mark> (p. 10). Um jogo pode ter um, vários ou nenhum equilíbrio de Nash em estratégias puras: na matriz do PDF com [−10, −10 | 20, 20 / 20, 20 | −10, −10] ninguém tem estratégia dominante e há dois Nash (p. 10–11); na matriz [0, 0 | 0, −2 / 1, 0 | −2, 4] não há nenhum (p. 11–12).
+
+**Dilema dos prisioneiros (p. 12–14).**
+
+| | P2 confessa | P2 silencia |
+| --- | --- | --- |
+| **P1 confessa** | −3, −3 | 0, −6 |
+| **P1 silencia** | −6, 0 | −1, −1 |
+
+Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é um Nash em estratégias dominantes (−3, −3) que <mark>não é eficiente no sentido de Pareto</mark>: se ambos silenciassem, os dois ficariam melhor (−1, −1), mas não podem se comunicar. "Payoffs típicos do dilema dos prisioneiros" = Nash em estratégias puras que não é Pareto-eficiente (p. 19).
+
+> [!tip]- Lupa: achar o Nash na matriz
+> **A ideia em uma frase.** Uma célula é Nash quando nenhum dos dois quer mudar sozinho, dado o que o outro escolheu.
+>
+> **Passo a passo (dilema dos prisioneiros do PDF).** (1) Fixe a coluna "P2 confessa": para P1, confessar dá −3 e silenciar dá −6; marque −3. (2) Fixe "P2 silencia": 0 contra −1; marque 0. P1 marcou sempre "confessa", logo é dominante. (3) Faça o mesmo nas linhas para P2: marca −3 na primeira e 0 na segunda, sempre "confessa". (4) A célula com as duas marcas é (−3, −3): é o Nash. (5) Teste Pareto: (−1, −1) melhora os dois, então o Nash não é eficiente. O PDF recomenda rabiscar a matriz na prova (p. 6).
+>
+> **O erro clássico.** Achar que o equilíbrio de Nash é sempre o melhor resultado para todos (no dilema não é), ou que todo Nash exige estratégia dominante (o jogo das empresas A e B tem dois Nash e nenhuma dominante).
+
+**Estratégia maxmin (p. 14–15).** Estratégia conservadora: <mark>maximizar o ganho mínimo</mark> (ou minimizar a perda máxima). Na matriz do PDF (lançar ou não um produto), a empresa 2 só ganha (10) se as duas lançarem e perde 100 se só ela lançar; pelo maxmin, a empresa 2 não lança (mínimo −10, em vez de −100) e a empresa 1 lança (mínimo 10): equilíbrio maxmin [lançar, não lançar] = (10, −10).
+
+**Estratégias puras e mistas (p. 15–17).** Pura: cada jogador escolhe uma estratégia e não muda. Mista: escolhe cada opção com uma frequência. No par ou ímpar não há Nash em estratégias puras, mas há em mistas (cada um joga par metade das vezes). <mark>Todo jogo tem pelo menos um equilíbrio de Nash se forem permitidas estratégias mistas e o número de jogadores e opções for finito</mark> (p. 17).
+
+**Jogos repetidos (p. 17–21).** A repetição traz a <mark>reputação</mark>. Estratégia <mark>olho por olho</mark> (*tit-for-tat*): responder na mesma medida (coopera se o outro coopera, burla se o outro burla).
+
+| Repetições | Resultado |
+| --- | --- |
+| Infinitas (indefinidas) | pode surgir <mark>equilíbrio cooperativo</mark>: no duopólio do PDF, os dois cobram preço alto e lucram 50 por rodada, em vez de alternar entre 100, 10, −50 e 50 (média de 27,5) (p. 19–20) |
+| Número determinado | <mark>não há cooperação</mark>: na última rodada ambos burlam, então também na penúltima, e assim até a primeira; o equilíbrio é o do jogo de uma só vez (p. 20–21) |
+
+**Jogos sequenciais (p. 21–22).** Cada jogador joga na sua vez, vendo o lance anterior. Exemplo do PDF (notebook ou tablet): simultaneamente, os dois tenderiam ao tablet e perderiam 20 cada; em sequência, a empresa 1 lança o tablet e a 2 responde com o notebook, resultado (50, 30). ⚠️ <mark>Quem joga primeiro tem vantagem</mark>, porque limita as opções do rival. A forma extensiva (árvore) é a melhor maneira de representar o jogo sequencial (p. 22).
+
+> [!info]- Ponte
+> [[#Concorrência monopolística e oligopólio]] — Cournot é um equilíbrio de Nash, Stackelberg é um jogo sequencial (a líder joga primeiro) e o cartel é o jogo repetido do preço alto. [[#- Eficiência econômica;]] — a eficiência de Pareto que o dilema dos prisioneiros não alcança.
+
 ## - Eficiência econômica;
 - [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 "Eficiência econômica" (Prof. Celso Natale). As páginas citadas são as do PDF. Falhas de mercado e funções do Estado, do mesmo capítulo, estão em [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]].*
+
+**Eficiência de Pareto (p. 4–6).** A eficiência que as bancas cobram é a de Pareto ("ótimo de Pareto"). Segundo Varian: <mark>uma situação é eficiente no sentido de Pareto se não existe forma de melhorar a situação de uma pessoa sem piorar a de outra</mark>. Se dá para melhorar alguém sem piorar ninguém, a situação é ineficiente. Exemplo do PDF: você prefere a trufa e ganhou o cachorro-quente; seu amigo, o contrário. Trocar melhora os dois, logo a situação antes da troca era ineficiente. O mercado competitivo leva a um resultado Pareto-eficiente, por gerar os maiores excedentes globais (p. 5). ⚠️ <mark>Eficiente não quer dizer justo</mark>: numa economia de dois indivíduos em que um tem tudo e o outro nada, a situação é eficiente, porque só dá para melhorar o segundo piorando o primeiro (p. 5–6).
+
+**Equilíbrio parcial × geral (p. 6–10).** O parcial examina um mercado isolado, com o resto constante; o <mark>geral</mark> determina preços e quantidades que igualam oferta e demanda <mark>em todos os mercados ao mesmo tempo</mark>, considerando o efeito *feedback* entre eles. Exemplo do PDF (streaming e cinema, substitutos): o imposto sobe a assinatura de R$ 40 para R$ 50; a demanda por cinema aumenta e o ingresso vai de R$ 20 para R$ 25, o que volta a aumentar a demanda por streaming, até um novo equilíbrio geral (p. 7–9).
+
+| Bens | O equilíbrio parcial… |
+| --- | --- |
+| Substitutos | <mark>subestima</mark> a variação dos preços (no geral os preços sobem mais) |
+| Complementares | <mark>superestima</mark> a variação dos preços (no geral o aumento é atenuado) |
+
+**Lei de Walras (p. 10–11).** <mark>Se todos os mercados menos um estão em equilíbrio, o restante também está</mark>: o excesso de demanda num mercado é compensado por excesso de oferta em outro, porque os recursos são limitados. CEBRASPE/Câmara (Certo): se o excesso de demanda total dos alimentos é nulo, o dos bens não alimentares também é. Crítica à teoria do equilíbrio geral: pressupõe informação perfeita, concorrência perfeita e agentes racionais (p. 10).
+
+**Teoremas do bem-estar (p. 11–13).** As bancas cobram as conclusões, não a álgebra.
+
+| Teorema | O que diz | Ressalva do PDF |
+| --- | --- | --- |
+| 1º | <mark>todo equilíbrio competitivo é eficiente no sentido de Pareto</mark>: os agentes trocam até esgotar os ganhos de troca | não garante justiça distributiva (um agente pode ter todos os recursos) e supõe <mark>ausência de externalidades</mark> |
+| 2º | <mark>toda alocação eficiente pode ser sustentada como equilíbrio competitivo</mark>, se o governo redistribuir as dotações iniciais e deixar o mercado funcionar | vale se os agentes decidem considerando a escassez refletida nos preços; assim, <mark>eficiência e equidade podem ser tratadas separadamente</mark> |
+
+> [!tip]- Lupa: Pareto, eficiência e equidade
+> **A ideia em uma frase.** Pareto só pergunta se ainda sobra troca que melhore alguém sem custo para ninguém; não pergunta se a divisão é justa.
+>
+> **Passo a passo (exemplos do PDF).** (1) Trufa e cachorro-quente nas mãos erradas: a troca melhora os dois, então havia ineficiência. (2) Depois da troca, qualquer mudança piora alguém: eficiente. (3) Um agente com tudo e outro com nada: também eficiente, porque tirar do primeiro o piora. (4) Para chegar a uma divisão mais justa sem perder eficiência, o 2º teorema diz: redistribua as dotações iniciais e deixe o mercado competitivo trocar.
+>
+> **O erro clássico.** Confundir eficiência de Pareto com bem-estar máximo ou com justiça social, ou dizer que o 1º teorema vale mesmo com externalidades (ele as exclui).
+
+> [!info]- Ponte
+> [[#Teoria dos jogos]] — o dilema dos prisioneiros é o caso de equilíbrio de Nash que não é Pareto-eficiente. [[#- Demanda e Oferta;]] — os excedentes que o mercado competitivo maximiza. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q48]] — eficiência de Pareto e princípios tributários. [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] — a separação entre eficiência e equidade do 2º teorema (heading ainda a preencher).
+
 ## - Falhas de Mercado.
 
 
@@ -503,6 +1016,9 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 
 ### Falhas de mercado e intervenção estatal
 - [ ] status [dom:: 2] [peso:: 2]
+
+> [!info]- Ponte
+> [[#- Demanda e Oferta;]] — teto e piso de preços, excedentes e peso morto estão lá (cap. 1, p. 66–75), que é onde respondem as FCC SEFAZ-SP Q87 e Q92 que apontam para este heading.
 
 ### Contas nacionais e PIB
 - [ ] status [dom:: 2] [peso:: 2]
