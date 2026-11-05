@@ -1254,6 +1254,9 @@ O regime de <mark>adiantamento</mark> — conhecido como <mark>suprimento de fun
 - [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-12
 (https://www.tecconcursos.com.br/aulas/materias/69/assuntos/1522?indice=1&materia=1521)
 
+> [!example]- 🗺️ Mapa mental: Erros na LRF, Bloco VII
+> ![[Mapa de erros - LRF Bloco VII (04-11).excalidraw]]
+
 (https://www.borarevisar.com.br/lei-seca/lrf-lc101)
 
 *Fonte deste bloco: LC 101/2000 comentada (Guruja), texto atualizado até as LC 212, 214 e 224/2025. Origem por página: `(LC 101 Guruja, p. N)`. As questões listadas no PDF aparecem só como contagem, sem enunciado.*

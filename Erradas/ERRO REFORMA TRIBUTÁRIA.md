@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros no split payment e no recolhimento pelo adquirente
+> ![[Mapa de erros - Split payment e adquirente (04-11).excalidraw]]
+
 - **Padrão comportamental, não de conteúdo:** no caderno C01 RETRI (23/09/2026), 5 dos 6 erros de "Estrutura Organizacional do CGIBS" foram marcar Errado em item que era cópia literal do art. 27/29/32/41 (competência de órgão) — desconfiança da extensão/detalhe do item, não falta de conteúdo. Item longo e específico sobre competência costuma ser literal, não pegadinha. **Confirmado de novo no caderno C04 RETRI (24/09/2026):** 3 dos 8 erros (split payment, art. 32 § 4º / art. 34, V / art. 55) foram de novo marcar Errado em item literal correto — o padrão não é pontual, é recorrente. **E de novo no caderno C1 RETRI Guruja (28/09/2026):** 3 dos 5 erros (CBS art. 195, § 18; fornecedor art. 3º, § 2º; split payment art. 31, § 1º-A, II) foram marcar Errado em item que era lei seca literal.
 - Da Estrutura Organizacional do CGIBS (arts. 7º a 39 da LC nº 227/2026) — 6/7 erros do caderno C01 RETRI (23/09/2026) vieram daqui.
 - **Caderno C01 RETRI Expert ISS/Santos (05/10/2026), 6 erros, 2 deles repetidos:** #3929564 (Diretoria Executiva × Assessoria, art. 27, XXIII) e #3945655 (art. 32, V) já tinham sido erradas em 15/09 e foram erradas de novo, com a mesma alternativa marcada. Em ambos a lição já estava no cofre; o que falta é fixar. Os outros 4: quórum do art. 10 (30% × **mais de 50%** da população), escala da retenção do art. 109 (80% só até 2032, depois 90% e 1/45 ao ano) e as deduções do FCP/Fundeb/CGIBS nos arts. 122 e 123 (2 erros, ponto cego de **conteúdo**: Fundeb e CGIBS incidem também sobre o FCP; no componente de fundos estaduais só o CGIBS). Padrão comportamental de novo: 3 dos 6 foram marcar Errado em item que era Certo.

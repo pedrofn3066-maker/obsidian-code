@@ -6289,6 +6289,9 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 - [ ] status [dom:: 0] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Erros no ITCD: momento do fato gerador e bens no exterior
+> ![[Mapa de erros - ITCD, fato gerador (04-11).excalidraw]]
+
 > [!info] Fonte e data do texto
 > **Lei 8.821, de 27/01/1989**, texto do portal da Receita Estadual, **atualizado até a Lei 16.244 (DOE 27/12/2024)** (PDF `inbox/LEIN8821DE27DEJANEIRODE1989doc.pdf`; as páginas citadas como "Lei 8.821, p. N" ou "p. N" nos resumos da Lei são as desse PDF). As **Leis 14.741/2015** e **16.244/2024** (PDFs em `inbox/`) já estão consolidadas nesse texto: cada dispositivo alterado traz a lei de origem entre parênteses. O **Decreto 33.156/89** (regulamento, "Reg.") foi absorvido nos blocos "Regulamento" de cada heading de ITCD, com as páginas do PDF dele; a Lei remete a ele o prazo e a forma de pagamento (art. 21) e os critérios de avaliação (art. 12).
 
@@ -7492,6 +7495,9 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 ## - Lei 6.537/73: infrações e penalidades
 
 - [ ] status [dom:: 0] [peso:: 3]
+
+> [!example]- 🗺️ Mapa mental: Erros na Lei 6.537/73: multas e reduções
+> ![[Mapa de erros - Lei 6.537-73, multas (04-11).excalidraw]]
 
 > [!info] Fonte e data do texto
 > **Lei 6.537, de 27/02/1973**, texto do portal da Receita Estadual, **atualizado até a Lei 16.109 (DOE 10/04/2024)** (PDF `inbox/RS Lei 6.537-1973 PAT (portal Receita, vigente).pdf`, 43 págs; as páginas citadas nos sete headings do PAT são as desse PDF). A **Lei 16.109/2024** (PDF `inbox/RS Lei 16.109-2024.pdf`) já está consolidada nele: art. 65, parágrafo único, título do Capítulo IV do Título II e revogação da alínea "j" do inciso I do art. 8º. A parte do ICMS dela está no bloco de ICMS. Cada dispositivo alterado traz a lei de origem entre parênteses. ~~Texto riscado~~ é o que o PDF mostra tachado (declarado inconstitucional na ADI 2.405-1, DJU 17/02/2006). Algumas passagens ainda falam em "Fiscal de Tributos Estaduais" e "Superintendência da Administração Tributária", sem atualização para "Receita Estadual".

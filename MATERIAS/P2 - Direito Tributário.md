@@ -1939,6 +1939,9 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 
 #### Decadência e prescrição (arts. 173 e 174)
 
+> [!example]- 🗺️ Mapa mental: Erros em decadência e prescrição (arts. 173 e 174)
+> ![[Mapa de erros - Decadência e prescrição (04-11).excalidraw]]
+
 | | Decadência | Prescrição |
 | --- | --- | --- |
 | Objeto | direito da Fazenda de **constituir** o crédito, por inércia | direito da Fazenda de **cobrar judicialmente** crédito já constituído |

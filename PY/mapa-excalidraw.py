@@ -204,9 +204,17 @@ def _embutir(spec, arquivo):
     if idx is None:
         sys.exit(f"heading não encontrado: {alvo['heading']} (use PY/achar-heading.py)")
     j = idx + 1
+    bloco = [f"> [!example]- 🗺️ Mapa mental: {spec['titulo']}", f"> ![[{nome}]]", ""]
+    # a linha "- [ ] status" pode vir colada no heading ou depois de uma linha em branco
+    k = j
+    while k < len(linhas) and not linhas[k].strip():
+        k += 1
+    if k < len(linhas) and re.match(r"^- \[.\] status", linhas[k]):
+        j = k
     while j < len(linhas) and re.match(r"^- \[.\] status", linhas[j]):
         j += 1
-    bloco = [f"> [!example]- 🗺️ Mapa mental: {spec['titulo']}", f"> ![[{nome}]]", ""]
+    if j < len(linhas) and not linhas[j].strip():
+        bloco = ["", *bloco[:2]]  # aproveita a linha em branco que já vem depois do status
     linhas[j:j] = bloco
     nota.write_text("\n".join(linhas), encoding="utf-8")
     print(f"embed em {alvo['nota']}:{j + 1} (logo abaixo de '{linhas[idx].strip()}')")

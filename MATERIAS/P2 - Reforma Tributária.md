@@ -1490,6 +1490,9 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Ressarcimento: prazos (art. 39, §§ 3º a 11)
 - [ ] status [dom:: 1] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Erros nos prazos do ressarcimento (art. 39)
+> ![[Mapa de erros - Ressarcimento, prazos (04-11).excalidraw]]
+
 | Prazo para apreciar o pedido | Quando |
 | --- | --- |
 | até <mark>30 dias</mark> | contribuintes em **programas de conformidade** do CGIBS e da RFB que atendam ao art. 40 |

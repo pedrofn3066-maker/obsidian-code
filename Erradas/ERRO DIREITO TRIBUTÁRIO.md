@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros no Simples Nacional: ISS retido, crédito de ICMS, opção e baixa
+> ![[Mapa de erros - Simples Nacional (04-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros de Execução fiscal e cautelar (04/11)
 > ![[Mapa de erros - Execução fiscal (04-11).excalidraw]]
 
