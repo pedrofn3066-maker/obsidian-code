@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/11
+
+> [!question]- 05/11/2026 · P1 - Direito Penal · Retroativa depois da Lei 12.234/2010: cortada antes da denúncia, não extinta (R3 da `/revisao`)
+> **Explicação do Tutor:**
+> A Lei 12.234/2010 ==não acabou com a prescrição retroativa==. Ela só proibiu contar o trecho ==entre o fato e a denúncia ou queixa==. Com trânsito para a acusação, vale a pena aplicada, contada da denúncia em diante.
+>
+> > [!example]- 📊 Quadro de Confronto — retroativa antes e depois de 2010
+> > | Trecho | Antes de 2010 | Depois de 2010 |
+> > | --- | --- | --- |
+> > | fato → denúncia | contava | vedado |
+> > | denúncia → sentença | contava | conta |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
+
 ### 04/11
 
 > [!question]- 04/11/2026 · P1 - Penal · A faixa "até 12" inclui o 12: pena de 12 anos prescreve em 16

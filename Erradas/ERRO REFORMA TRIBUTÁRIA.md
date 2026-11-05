@@ -37,6 +37,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/11
+
+> [!calendar]- 📅 05/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/11 10:07 · Reforma Tributária · Treino de ressarcimento (estilo FCC, item ilustrativo, sem lastro de prova) — sem manifestação, ressarcimento em 15 dias; fiscalização posterior continua possível
+> > Sobre o ressarcimento do saldo a recuperar de IBS e CBS (LC 214/2025), é correto:
+> >
+> > (A) o pedido de contribuinte em programa de conformidade, que atenda aos requisitos legais, é apreciado em até 60 dias.
+> > (B) <mark style="background:#affad1">sem manifestação no prazo, o crédito é ressarcido nos 15 dias seguintes.</mark>
+> > (C) iniciada a fiscalização do pedido, os prazos são interrompidos e recomeçam do zero.
+> > (D) a fiscalização do pedido não tem prazo máximo.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o ressarcimento impede a fiscalização posterior dos créditos ressarcidos.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Se o Fisco ==não se manifestar== no prazo, o crédito é ressarcido nos <span class="g-prazo">15 dias</span> seguintes. Ressarcir **não** fecha a porta: os créditos ressarcidos ==podem ser fiscalizados depois==. As outras trocam o prazo (programa de conformidade = 30 dias, não 60), o efeito da fiscalização (os prazos ficam **suspensos**, não interrompidos) e o teto (a fiscalização tem limite de <span class="g-prazo">360 dias</span>).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | prazo para apreciar | 30 dias (conformidade) · 60 dias (atende ao art. 40) · 180 dias (demais) |
+> > > | sem manifestação | ressarcido em 15 dias |
+> > > | fiscalização iniciada | prazos **suspensos**; homologado, ressarce em 15 dias da conclusão |
+> > > | teto da fiscalização | 360 dias; depois disso, ressarce em 15 dias |
+> > > | fiscalização posterior | **não** é impedida pelo ressarcimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Impede a fiscalização posterior" soa como segurança jurídica, mas a lei diz o contrário. Ressarcir não é homologar de forma definitiva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1496-1503`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1503` (LC 214/2025, art. 39, §§ 4º a 8º; Resumo LC 214 Tít. I, p. 53–54). A nota não traz o texto literal recolhido desses parágrafos.
+
 ### 04/11
 
 > [!calendar]- 📅 04/11/2026 (6 dúvidas · clique para expandir)

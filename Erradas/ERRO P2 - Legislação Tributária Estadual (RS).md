@@ -18,12 +18,79 @@ tags:
 - **Quóruns da LC 24/75 (27/10, caderno C02 LTE Expert do Guruja):** 2 erros no mesmo assunto. Na questão do CONFAZ, neguei a revogação com 16 votos de 20 presentes (4/5 de 20 é exatamente 16); na FGV, aceitei "vigência por decreto das UFs presentes" (a vigência corre da publicação no DOU). Antes de calcular um quórum, pergunte: **conto sobre quem?** Reunir = maioria do total; conceder = unanimidade dos representados; revogar = 4/5 dos **presentes**.
 - **Número igual em janela diferente na Lei 6.537/73 (29/10, `/aula`):** duas vezes no mesmo heading. Troquei o 40% da privilegiada pelo 25% (que é da multa na Dívida Ativa e da desistência da impugnação) e o 25% da infração formal depois do 30º dia pelo 50% (a janela de até 30 dias). A lei repete os mesmos percentuais em lugares diferentes: antes de marcar, diga a **janela** (que infração, quando se paga) e só então o percentual. Repetiu na terceira rodada: parcelar em 36 vezes (20%) em vez da desistência da impugnação (25%, pagamento integral em 15 dias, sem outra redução).
 - **Mínimo em UPF-RS trocado entre alíneas do art. 11 (29/10, `/aula`):** duas vezes. O mínimo de 30 UPF-RS é só de não emitir documento de saída não tributada ou isenta (e do MDF-e); nas demais de 5% ou 10% do inciso II o mínimo é 5 UPF-RS. Antes de marcar, fixe o percentual e só então o mínimo daquela infração. Terceira vez em 31/10 (`/revisao`): marquei 5% com mínimo de 5, o par da omissão do registro de entrada.
+- **Fato gerador do transporte no ICMS (03/11 a 05/11):** 4 erros seguidos no mesmo conceito, sempre marcando um momento do **destino** (entrega, entrada no destinatário). O "ato final" é só do transporte iniciado no exterior; no resto vale o **início da prestação**. Antes de marcar, pergunte: começou no exterior?
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 05/11
+
+> [!calendar]- 📅 05/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 05/11 10:29 · Legislação Tributária Estadual (RS) · Treino de Taxas (estilo FCC, item ilustrativo, sem lastro de prova) — renovação dos alvarás e registros anuais: regra geral até 31 de março (reincidência)
+> > Pela Lei 8.109/85, a regra geral para renovar alvarás e registros anuais é:
+> >
+> > (A) <mark style="background:#affad1">até 31 de março de cada ano.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">até 30 de abril de cada ano.</mark>
+> > (C) conforme a data de emissão, com pedido no mínimo 120 dias antes.
+> > (D) até o último dia útil de janeiro.
+> > (E) até o 5º dia útil de cada mês.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A regra geral de renovação dos alvarás e registros anuais é <span class="g-prazo">==até 31 de março==</span>. "Conforme a data de emissão, com 120 dias de antecedência" é a exceção do Título II; o Título VII vai até o último dia útil do ano. O 30 de abril é o teto de pagamento do **IPVA**, outro tributo: contaminação entre as duas leis. Segunda vez seguida no conceito (04/11, lote P6).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Caso | Prazo |
+> > > | --- | --- |
+> > > | regra geral (Taxa, art. 4º) | <span class="g-prazo">até 31 de março</span> |
+> > > | Título II | conforme a data de emissão, pedido no mínimo 120 dias antes |
+> > > | Título VII | último dia útil do ano civil |
+> > > | IPVA (outro tributo) | teto de pagamento em 30 de abril |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Datas de leis gaúchas vizinhas trocadas entre si. Pergunte primeiro: **qual tributo?**
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.109/85, art. 4º: "Os alvarás e os registros anuais, previstos na Tabela de Incidência, serão renovados até o dia 31 de março de cada ano, exceto quanto: [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10477`) · já estava grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:10477` e `:10501` (Lei 8.109/85, art. 4º)
+>
+> > [!question]- 05/11 10:07 · Legislação Tributária Estadual (RS) · Treino de fato gerador do ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — transporte: fato gerador no início da prestação (reincidência)
+> > Pela LC 87/96, considera-se ocorrido o fato gerador do ICMS, na prestação de serviço de transporte intermunicipal de carga iniciada no RS, no momento:
+> >
+> > (A) do ato final do transporte, qualquer que seja a origem da prestação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">da entrada da mercadoria no estabelecimento destinatário.</mark>
+> > (C) do recebimento do valor do frete pelo transportador.
+> > (D) <mark style="background:#affad1">do início da prestação do serviço, de qualquer natureza.</mark>
+> > (E) da emissão da nota fiscal da mercadoria transportada.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No transporte interestadual e intermunicipal, o imposto nasce no <mark style="background:#fff88f">==início da prestação==</mark>, quando o frete começa. A chegada ao destinatário não conta. O "ato final" só vale para o transporte **iniciado no exterior**. É a 4ª vez seguida que erro esse conceito (03/11, duas vezes em 04/11 e hoje), sempre puxado para o lado do destino.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Momento do fato gerador |
+> > > | --- | --- |
+> > > | transporte interestadual ou intermunicipal | <span class="g-cond">início da prestação</span> (LC 87/96, art. 12, V) |
+> > > | transporte iniciado no exterior | ato final do transporte (art. 12, VI) |
+> > > | mercadoria (não serviço) | saída do estabelecimento (art. 12, I) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Entrada no destinatário" e "ato final" puxam para o destino. Pergunta de decisão: o transporte começou no exterior? Se não, vale o início.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 87/96, art. 12: "Considera-se ocorrido o fato gerador do imposto no momento: [...] V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza; VI - do ato final do transporte iniciado no exterior".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759`) · já estava grifado em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4759` (LC 87/96, art. 12, V e VI) e `:919` (Lei 8.820/89, art. 4º, V)
 
 ### 04/11
 
@@ -1528,6 +1595,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
 > >
 > >
 > >

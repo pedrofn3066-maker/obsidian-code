@@ -16,6 +16,20 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 05/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Fato gerador do ICMS no transporte: início da prestação, não o destino (R1 do S1 da /revisao, 4ª reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: 15 dias sem manifestação; fiscalização posterior não é impedida (R1 do S1 da /revisao, chute).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Taxa: renovação até 31 de março, sem confundir com o 30 de abril do IPVA (R3 do S1 da /revisao, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Penal|P1 - Direito Penal]]
+>   * **Assunto:** Retroativa depois da Lei 12.234/2010: vedada antes da denúncia, não extinta (R3 do S1 da /revisao, chute).
+>   * **Ação:** Salvo em Claude - P1 - Direito Penal (análise enxuta, com quadro).
+
 > [!calendar]- 📅 04/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** Abaixo da linha: dívida líquida que sobe indica déficit, a que cai indica superávit (lote P10 do S4 da /slot, 1 erro, chute).

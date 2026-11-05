@@ -24,6 +24,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/11
+
+> [!calendar]- 📅 05/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 05/11 10:29 · Direito Penal · Treino de prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — trânsito para a acusação: pena aplicada, sem termo inicial anterior à denúncia ou queixa (reincidência)
+> > Desde a Lei 12.234/2010, depois do trânsito em julgado para a acusação, a prescrição calculada pela pena aplicada:
+> >
+> > (A) pode ser contada entre a data do fato e o recebimento da denúncia.
+> > (B) <mark style="background:#affad1">não pode ter por termo inicial data anterior à da denúncia ou queixa.</mark>
+> > (C) passa a regular-se pelo máximo da pena cominada.
+> > (D) só é admitida para crimes com pena inferior a um ano.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">foi extinta, restando só a prescrição da pretensão executória.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A Lei 12.234/2010 **não extinguiu** a prescrição retroativa: só ==cortou o trecho entre o fato e a denúncia ou queixa==. Depois do trânsito para a acusação, a prescrição se calcula pela ==pena aplicada== e pode ser contada para trás, mas <span class="g-cond">nunca para antes da denúncia ou queixa</span>. Ressalva: fatos anteriores à lei. Segunda vez seguida no conceito (04/11, lote 2).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Trecho | Conta para a retroativa? |
+> > > | --- | --- |
+> > > | fato → recebimento da denúncia | não (vedado desde a Lei 12.234/2010) |
+> > > | denúncia → sentença | sim, pela pena aplicada |
+> > > | sentença → trânsito | sim (intercorrente) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Vedada a retroativa **antes da denúncia**" vira "extinta a retroativa". Corte parcial não é extinção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1308`) · já estava grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1308` (CP, art. 110, § 1º, redação da Lei 12.234/2010). O texto literal do § 1º não está recolhido na nota.
+
 ### 04/11
 
 > [!calendar]- 📅 04/11/2026 (8 dúvidas · clique para expandir)

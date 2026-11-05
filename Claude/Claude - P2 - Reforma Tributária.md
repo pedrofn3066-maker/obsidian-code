@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/11
+
+> [!question]- 05/11/2026 · P2 - Reforma Tributária · Ressarcimento: sem manifestação, sai em 15 dias, e a fiscalização posterior continua possível (R1 da `/revisao`)
+> **Explicação do Tutor:**
+> O Fisco tem prazo para apreciar o pedido (30, 60 ou 180 dias). Calou-se, o crédito é ressarcido em <span class="g-prazo">15 dias</span>. Fiscalização iniciada ==suspende== os prazos e tem teto de <span class="g-prazo">360 dias</span>. E ressarcir ==não impede== fiscalizar depois.
+>
+> > [!example]- 📊 Quadro de Confronto — o que a banca troca
+> > | Afirmação trocada | Regra |
+> > | --- | --- |
+> > | prazos interrompidos | prazos suspensos |
+> > | fiscalização sem limite | até 360 dias |
+> > | ressarcimento impede fiscalizar depois | não impede |
+> > | conformidade em 60 dias | conformidade em 30 dias |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
 ### 30/10
 
 > [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: o valor só paga débitos não extintos e a sobra é transferida (lote 1 da `/aula`)

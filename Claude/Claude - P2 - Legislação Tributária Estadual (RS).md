@@ -8,6 +8,34 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/11
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Taxa: renovação de alvarás e registros anuais até 31 de março; 30 de abril é do IPVA (R3 da `/revisao`)
+> **Explicação do Tutor:**
+> A regra geral da Lei 8.109/85 é ==renovar até 31 de março==. As exceções são o Título II (pela data de emissão, pedido 120 dias antes) e o Título VII (último dia útil do ano). O ==30 de abril== é o teto do IPVA: não leve uma data de uma lei para a outra.
+>
+> > [!example]- 📊 Quadro de Confronto — datas vizinhas
+> > | Tributo | Data |
+> > | --- | --- |
+> > | Taxa (renovação anual, regra) | 31 de março |
+> > | IPVA (teto de pagamento) | 30 de abril |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.109/85: renovação, pagamento e mora (arts. 4º a 7º)]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · ICMS do transporte nasce no início da prestação, não no destino (R1 da `/revisao`, 4ª reincidência)
+> **Explicação do Tutor:**
+> No frete interestadual ou intermunicipal, o ICMS nasce no ==início da prestação==: o caminhão saiu, nasceu o imposto. Entrega, entrada no destinatário, frete pago: nada disso muda o momento. O ==ato final do transporte== só vale quando o transporte começou ==no exterior==.
+>
+> > [!example]- 📊 Quadro de Confronto — início × ato final
+> > | Transporte | Fato gerador |
+> > | --- | --- |
+> > | iniciado no Brasil (inter ou intramunicipal entre municípios) | início da prestação |
+> > | iniciado no exterior | ato final do transporte |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 87/96]]
+
 ### 04/11
 
 > [!question]- 04/11/2026 · Legislação Tributária Estadual (RS) · ITCD: causa mortis nasce na abertura da sucessão (Lei 8.821/89, art. 4º, I, "a")
