@@ -25,7 +25,31 @@ tags:
 
 ### 04/11
 
-> [!calendar]- 📅 04/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 04/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 04/11 23:04 · Macroeconomia · Treino de Dívida Pública e déficits (estilo FCC, item ilustrativo, sem lastro de prova) — abaixo da linha: dívida líquida que sobe indica déficit
+> > Pelo critério **abaixo da linha**, o resultado fiscal é apurado a partir
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">da diferença entre receitas e despesas da execução orçamentária.</mark>
+> > (B) da variação da dívida líquida total: se ela diminui, houve déficit.
+> > (C) da variação do saldo em transações correntes do balanço de pagamentos.
+> > (D) da diferença entre despesas não financeiras e receitas não financeiras.
+> > (E) <mark style="background:#affad1">da variação da dívida líquida total: se ela aumenta, houve déficit.</mark>
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > "Abaixo da linha" olha **como o déficit foi financiado**: se a dívida líquida total **sobe**, o governo precisou se endividar, então houve déficit; se **cai**, houve superávit. A alternativa A descreve o critério vizinho, o **acima da linha** (receitas e despesas da execução orçamentária). A B inverte o sentido, a C é balanço de pagamentos e a D é o resultado primário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca descreve o critério **vizinho** (acima da linha) com o nome do outro, ou troca o **sentido** (dívida que cai como se fosse déficit).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Segundo o critério "abaixo da linha", <span class="g-cond">quando a dívida líquida total aumenta, interpreta-se que houve resultado fiscal negativo (déficit)</span>, do contrário, quando a dívida líquida total diminui, sabe-se que houve superávit. (PDF 19, p. 16)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]
+> > > **Fonte:** `MATERIAS/P1 - Macro Economia.md:1182`; PDF `.vault-meta/pdf-md/19.  Déficit orçamentário e dívida p.md` (p. 16).
+>
 > > [!question]- 04/11 13:16 · Macroeconomia · Treino de Balanço de Pagamentos (estilo FCC, item ilustrativo, sem lastro de prova) — aumento de ativos de reserva vai a débito
 > > No Balanço de Pagamentos, pelo método das partidas dobradas, é lançado a **débito**:
 > >

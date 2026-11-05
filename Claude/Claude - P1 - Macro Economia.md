@@ -10,6 +10,22 @@ tags:
 
 ### 04/11
 
+> [!question]- 04/11/2026 · P1 - Macro Economia · Abaixo da linha: dívida líquida que sobe indica déficit
+> **Pergunta:** erro da `/slot` S4 (chute): marquei que o critério abaixo da linha apura o resultado pela diferença entre receitas e despesas da execução orçamentária.
+>
+> **Explicação do Tutor:**
+> ==Acima da linha== é a conta de **receitas e despesas** da execução orçamentária. ==Abaixo da linha== olha o **financiamento**: se a ==dívida líquida total sobe==, o governo se endividou para cobrir o buraco, então houve ==déficit==; se cai, houve superávit.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | De onde sai o resultado | Dívida líquida sobe |
+> > | --- | --- | --- |
+> > | Acima da linha | receitas e despesas da execução orçamentária | não é o que ele olha |
+> > | Abaixo da linha | variação da dívida líquida total (financiamento) | déficit (se cai, superávit) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] (`MATERIAS/P1 - Macro Economia.md:1182`) · grifado em vermelho
+> > **Seus erros:** [[ERRO MACRO#04/11]]
+
 > [!question]- 04/11/2026 · P1 - Macro Economia · Aumento de ativos de reserva vai a débito
 > **Pergunta:** erro da `/revisao` (S1, chute): marquei a exportação de serviços como lançamento a débito.
 >

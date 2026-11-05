@@ -18,6 +18,15 @@ tags:
 
 > [!calendar]- 📅 04/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** Abaixo da linha: dívida líquida que sobe indica déficit, a que cai indica superávit (lote P10 do S4 da /slot, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+> * **Matéria:** [[Claude - P2 - Finanças Públicas|P2 - Finanças Públicas]]
+>   * **Assunto:** Efeito deslocamento de Peacock e Wiseman e estágios de Musgrave e Rostow (lote P11 do S4 da /slot, 2 erros, chutes).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (2 análises enxutas, com quadro).
+>   * **Assunto:** Categoria econômica avalia poupança, investimento e rigidez; participação na renda é o grau agregado (lote P9 do S4 da /slot, 1 erro, chute).
+>   * **Ação:** Salvo em Claude - P2 - Finanças Públicas (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** Aumento de ativos de reserva vai a débito, contrapartida da exportação a crédito (rodada R1 do S1 da /revisao, 1 erro, chute, terceiro dia seguido).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

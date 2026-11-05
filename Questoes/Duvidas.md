@@ -28,11 +28,9 @@ Dúvidas respondidas, por matéria:
 - [[ERRO PORTUGUÊS#💭 Dúvidas respondidas|Português]]
 - [[ERRO TECNOLOGIA DA INFORMAÇÃO#💭 Dúvidas respondidas|Tecnologia da Informação]]
 - [[ERRO P2 - Legislação Tributária Estadual (RS)#💭 Dúvidas respondidas|Legislação Tributária Estadual (RS)]]
+- [[ERRO MICRO E FINANÇAS PÚBLICAS#💭 Dúvidas respondidas|Micro e Finanças Públicas]]
 
 ## Dúvida
 - 24 de set. de 2026, 15:23 — nao sei porque mas em direito tributario sempre me enrolo para saber se a substituicao tributária é regressiva ou progressiva
 - 24 de set. de 2026, 15:37 — - reler responsabilidade tributária de fundos de comércios 
 - 3 de out. de 2026, 12:24 — [Direito Tributário] o ITCMD tem alguma regra sobre aumento de capital da empresa (doação disfarçada quando o aumento é a preços diferenciados / renúncia ao direito de preferência)? → o PLP 108/2024 previa essa hipótese (benefício desproporcional por liberalidade, ao lado da distribuição desproporcional de dividendos); segundo advogados (Barbieri, Fortes) ela NÃO ficou no texto final da LC 227/2026, mas o Fisco estadual ainda pode requalificar como doação (simulação). Não consegui abrir o texto da LC 227 no Planalto: conferir lá (sem fonte confirmada). Contexto: FGV OAB 2026, ITBI na integralização de capital, [[ERRO DIREITO TRIBUTÁRIO]] 02/10
-
-
-
