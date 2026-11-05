@@ -1,6 +1,6 @@
 {
   "cssTheme": "AnuPpuccin",
-  "showRibbon": false,
+  "showRibbon": true,
   "theme": "moonstone",
   "enabledCssSnippets": [
     "extended-colorschemes",

@@ -6,6 +6,7 @@ slot do dia, por subtópico da matéria que a Grade Semanal marca para o slot.
     python3 PY/plano-dia.py                     # hoje; abre HTML no navegador
     python3 PY/plano-dia.py --data 2026-09-16   # outro dia
     python3 PY/plano-dia.py --texto             # saída no terminal
+    python3 PY/plano-dia.py --nota              # grava Painel/Dia/AAAA-MM-DD.md e abre no Obsidian
     python3 PY/plano-dia.py --diag Penal        # audita casamentos e métricas de uma matéria
     python3 PY/plano-dia.py --diag-santos       # confere LTM ISS SANTOS/Checklist Santos por bloco.md
 
@@ -2102,6 +2103,157 @@ def render_texto(p):
     return "\n".join(out)
 
 
+DIA_DIR = VAULT / "Painel" / "Dia"   # --nota: uma nota por dia, com caixinhas e [[links]] para o heading
+ANOTACOES = "## 📝 Anotações do dia"  # tudo dali para baixo é do Pedro e sobrevive a uma nova geração
+RE_ID_NOTA = re.compile(r"%%id:(.+?)%%")
+RE_FEITO_TASKS = re.compile(r"✅ \d{4}-\d{2}-\d{2}")
+
+
+def _wikilink(nota_stem, heading=None, rotulo=None):
+    """[[Nota#Heading|rótulo]]; tira | [ ] do rótulo e do heading, que quebram o link."""
+    limpa = lambda t: re.sub(r"[|\[\]]", " ", t).strip()
+    alvo = nota_stem + (f"#{limpa(heading)}" if heading else "")
+    return f"[[{alvo}|{limpa(rotulo)}]]" if rotulo else f"[[{alvo}]]"
+
+
+def _ler_nota_antiga(path):
+    """O que o Pedro marcou e escreveu na nota do dia: {id: sufixo ✅ do Tasks} e o bloco de anotações."""
+    if not path.exists():
+        return {}, None
+    marcados, anot, linhas = {}, None, path.read_text(encoding="utf-8").split("\n")
+    for k, l in enumerate(linhas):
+        if l.strip() == ANOTACOES:
+            anot = "\n".join(linhas[k:]).rstrip() + "\n"
+            break
+        m = RE_ID_NOTA.search(l)
+        if m and re.match(r"\s*- \[[xX]\]", l):
+            f = RE_FEITO_TASKS.search(l)
+            marcados[m.group(1)] = f.group(0) if f else ""
+    return marcados, anot
+
+
+def render_nota(p, antigo):
+    """Plano do dia como nota do cofre: caixinha por item (marca-se no Obsidian), link para o heading,
+    motivo, tempo e método em sub-itens. Item já feito (TEC ou /aula no heading) sai marcado; o que o
+    Pedro marcou à mão continua marcado numa nova geração (pelo %%id%% da linha)."""
+    marcados, anot = antigo
+    hoje = p["data"]
+
+    def tarefa(ident, texto, auto=None, indent=""):
+        feito = bool(auto) or ident in marcados
+        suf = marcados.get(ident, "")
+        auto_txt = f" · ✓ {auto}" if auto else ""
+        return f"{indent}- [{'x' if feito else ' '}] {texto}{auto_txt} %%id:{ident}%%" + (f" {suf}" if suf else "")
+
+    out = ["---", "tipo: plano-dia", f"data: {hoje.isoformat()}",
+           f"gerado: {datetime.now().strftime('%Y-%m-%d %H:%M')}", "---",
+           f"# Plano do dia — {p['dia']}, {hoje.strftime('%d/%m/%Y')}", "",
+           f"semana {p['semana']} do ciclo · fase {p['fase']} · [[Painel/Hoje|Hoje]] · [[Painel/Plano do dia|critérios]] · "
+           f"[[Painel/Slots (Grade Semanal)|grade]]", ""]
+    if not p["fechamento_ok"]:
+        out += [f"> [!warning] Fechamento", f"> {p['fechamento']}", ""]
+    if p.get("reta_final"):
+        rf = p["reta_final"]
+        out += [f"> [!warning] Reta final ISS Santos · dia {rf['dia']} de 14 · faltam {rf['faltam']} dias",
+                f"> {rf['desc']}", ""]
+    g = p.get("guruja")
+    if g:
+        out += ["> [!tip] Meta Guruja", f"> {g['resumo']} · [[SEFAZ RS/Meta Guruja|atualizar feitas e agenda]]"]
+        if g["sem_slot"]:
+            out.append("> Sem slot na janela (adie no Guruja ou troque um slot na agenda): "
+                       + "; ".join(f"{titulo_guruja(a)} ({a['ideal']} min)" for a in g["sem_slot"]))
+        out.append("")
+    if not p["tem_grade"]:
+        out += ["> [!warning] Tabela da Grade Semanal não encontrada.", ""]
+    out += [f"> [!tip] Dica do dia", f"> {dica_do_dia(p)}", ""]
+
+    out += ["## S1", tarefa("S1", p["s1"]), ""]
+    for s in p["slots"]:
+        sl = s["slot"]
+        out.append(f"## {sl} · {s['min']} min · {s['rotulo']}")
+        info = [s["funcao"]] + [x for x in (s["edital"], s["rodizio"] and f"rodízio: {s['rodizio']}", s["ganho"]) if x]
+        if s["notas"]:
+            info.append(" · ".join(_wikilink(n.stem) for n in s["notas"]))
+        if s["secoes"]:
+            info.append(f"roteiro: {s['usado']} min de {s['orcamento']} + {MIN_REGISTRO} de registro")
+        out.append(" · ".join(x for x in info if x))
+        for aviso in filter(None, [s["aviso"], s["especial"]]):
+            out += ["", f"> [!warning] {aviso}"]
+        if s["troca"]:
+            out += ["", f"nesta semana: {s['troca']}"]
+        for a in s["agenda"]:
+            out += ["", f"> [!todo]- Onde parou", f"> {agenda_do_slot(s, a)}"]
+        if s["guruja"]:
+            out += ["", "### Meta Guruja (primeiro)"]
+            for a in s["guruja"]:
+                links = " · ".join(f"[{r}]({hr})" for r, hr in (("caderno no TEC", a["link"]),
+                                                                ("atividade e bizu", a["atividade"])) if hr)
+                out.append(tarefa(f"{sl}:guruja:{a['n']}", f"**{titulo_guruja(a)}** · {a['ideal']} min"))
+                out.append(f"    - {detalhe_guruja(a)}" + (f" · {links}" if links else ""))
+                if a["assuntos"]:
+                    out.append("    - assuntos: " + "; ".join(a["assuntos"][:6]) + (" …" if len(a["assuntos"]) > 6 else ""))
+                out.append(f"    - como: {GURUJA_COMO}")
+        if s["tarefas"]:
+            out.append("")
+            acum, orc = 0, s["min"] - MIN_REGISTRO
+            for k, (cat, titulo, mi, como, onde) in enumerate(s["tarefas"]):
+                acum += mi
+                tempo = f"{mi} min" if acum <= orc or k == 0 else "se sobrar tempo"
+                out.append(tarefa(f"{sl}:{cat}:{titulo}", f"**{ROTULO_CAT[cat]}** · {titulo} · ⏱ {tempo}"))
+                links = " · ".join(f"[{r}]({hr})" for r, hr in onde)
+                out.append(f"    - como: {como}" + (f" · {links}" if links else ""))
+        for d, materia, texto, pct in s["erros"]:
+            out.append(f"- {data_txt(d)} · {materia} · {texto} ({pct_txt(pct)})")
+        for acao, itens in s["secoes"]:
+            out += ["", f"### {ROTULO_ACAO[acao]}"]
+            if not itens:
+                out.append("—")
+                continue
+            for u, razoes, extra in itens:
+                if u.heading:
+                    link = _wikilink(u.heading[0].stem, u.heading[3], u.topico)
+                else:
+                    link = _wikilink(u.nota.stem, None, u.topico)
+                prefixo = f"[{u.nota_exibida().stem}] " if varias_notas(s) else ""
+                texto = f"{prefixo}**{link}** · ⏱ {faixa(extra)}"
+                out.append(tarefa(f"{sl}:{acao}:{u.topico}", texto, extra.get("feito")))
+                out.append(f"    - {meta_item(u)} · {' · '.join(razoes)}")
+                onde = [f"[{r}]({hr})" if hr else r for r, hr in extra["onde"]
+                        if hr or not r.startswith("TEC · ") or r == "TEC · assunto"]
+                if extra.get("tec") and not any(hr and r.startswith("TEC · ") for r, hr in extra["onde"]):
+                    onde.insert(0, f"TEC: {rotulo_no_tec(extra['tec'])}")
+                if onde:
+                    out.append("    - onde: " + " · ".join(onde))
+                if extra.get("agenda"):
+                    out.append(f"    - {rotulo_agenda(extra['agenda'])}")
+                out.append(f"    - como: {extra['como']}")
+        if s["secoes"]:
+            out += ["", tarefa(f"{sl}:registro", REGISTRO)]
+        out.append("")
+    rod = [("Tópicos congelados desde a 1ª geração de hoje (--refazer escolhe de novo)." if p["congelado"]
+            else "Tópicos escolhidos agora e congelados para o resto do dia.")]
+    if p["fora"]:
+        rod.append("Fora do plano hoje (questões que não marcam nenhum item): "
+                   + "; ".join(f"{m} › {t} ({o})" for m, t, o in p["fora"]))
+    if p["agenda_sem_link"]:
+        rod.append("Agenda sem [[Nota#Heading]] (não aparece no plano): " + "; ".join(p["agenda_sem_link"]))
+    out += ["> [!info]- Como esta nota funciona",
+            "> Gerada por `PY/plano-dia.py --nota`. ✓ = TEC ou /aula no heading hoje (marca sozinho). "
+            "O que você marca à mão continua marcado se a nota for gerada de novo; o que escrever em "
+            "\"Anotações do dia\" também. Tempos são estimativas (MIN_ACAO)."]
+    out += [f"> {r}" for r in rod]
+    out += ["", anot.rstrip() if anot else ANOTACOES, ""]
+    return "\n".join(out)
+
+
+def gravar_nota(p):
+    DIA_DIR.mkdir(parents=True, exist_ok=True)
+    path = DIA_DIR / f"{p['data'].isoformat()}.md"
+    texto = render_nota(p, _ler_nota_antiga(path))
+    path.write_text(texto, encoding="utf-8")
+    return path
+
+
 CSS = """
 :root { color-scheme: light dark; }
 body { max-width: 50rem; margin: 2.5rem auto; padding: 0 1.5rem 5rem;
@@ -2416,6 +2568,8 @@ def main():
     ap = argparse.ArgumentParser(description="Plano do dia por subtópico.")
     ap.add_argument("--data", help="AAAA-MM-DD (padrão: hoje)")
     ap.add_argument("--texto", action="store_true", help="imprime no terminal em vez de abrir HTML")
+    ap.add_argument("--nota", action="store_true",
+                    help="grava Painel/Dia/AAAA-MM-DD.md (caixinhas e [[links]] no Obsidian) e abre a nota")
     ap.add_argument("--diag", metavar="MATÉRIA", help="audita casamentos e métricas de uma matéria")
     ap.add_argument("--diag-santos", action="store_true",
                     help="confere o Checklist Santos por bloco contra as notas do nexus")
@@ -2433,6 +2587,12 @@ def main():
     p = plano(hoje, refazer=a.refazer)
     if a.texto:
         print(render_texto(p))
+        return
+    if a.nota:
+        path = gravar_nota(p)
+        rel = path.relative_to(VAULT).with_suffix("").as_posix()
+        print(f"Gravado: {path.relative_to(VAULT)}")
+        webbrowser.open(abrir(rel))
         return
     destino = Path(tempfile.gettempdir()) / "plano-dia.html"
     destino.write_text(render_html(p), encoding="utf-8")

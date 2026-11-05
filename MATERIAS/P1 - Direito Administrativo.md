@@ -4821,10 +4821,46 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - Art. 37, XVI, CF — <mark style="background:rgba(240, 200, 0, 0.2)">é vedada a acumulação remunerada de cargos públicos</mark>, exceto, havendo compatibilidade de horários e observado o teto do inciso XI: (a) dois cargos de professor; (b) um cargo de professor com outro de qualquer natureza; (c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
   ⚠️ Caso TEC: enfermeira, servidora pública, também trabalhando em hospital particular — cai na exceção da alínea (c).
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/2221?indice=1&materia=537)
+
+- <mark>Contratação temporária (CF, art. 37, IX):</mark> os Temas 916, 551 e 612 do STF fixam que o contrato fora do art. 37, IX só gera salário e saque do FGTS; que o temporário não tem 13º nem férias com 1/3, salvo previsão ou desvirtuamento; e os cinco requisitos da contratação válida (Estratégia, aula 1, p. 9).
+- <mark>Nepotismo (Tema 66):</mark> a vedação **independe de lei formal**, porque decorre do art. 37, caput; a lei não pode abrir exceção (aula 1, p. 25–26).
+- <mark>Comissionado e aposentadoria:</mark> o servidor efetivo aposentado compulsoriamente pode permanecer no cargo comissionado ou ser nomeado para outro (Tema 763); o ocupante exclusivamente de cargo em comissão fica no RGPS (CF, art. 40, § 13) (aula 1, p. 27).
+- <mark>Requisitos do concurso:</mark> a súmula do STJ sobre o diploma exige a habilitação **na posse**, não na inscrição; a Súmula 683 do STF só admite limite de idade quando a natureza das atribuições o justificar (aula 3, p. 24).
+
+> [!quote]- Texto literal: Temas 916, 551, 612, 66 e 763 do STF (Estratégia, Estatuto dos Servidores do RS, aula 1, p. 9–27)
+> A contratação por tempo determinado para atendimento de necessidade temporária de excepcional interesse público realizada em desconformidade com os preceitos do art. 37, IX, da Constituição Federal não gera quaisquer efeitos jurídicos válidos em relação aos servidores contratados, com exceção do direito à percepção dos salários referentes ao período trabalhado e, nos termos do art. 19-A da Lei 8.036/1990, ao levantamento dos depósitos efetuados no Fundo de Garantia do Tempo de Serviço – FGTS
+>
+> Servidores temporários não fazem jus a décimo terceiro salário e férias remuneradas acrescidas do terço constitucional, salvo (I) expressa previsão legal e/ou contratual em sentido contrário, ou (II) comprovado desvirtuamento da contratação temporária pela Administração Pública, em razão de sucessivas e reiteradas renovações e/ou prorrogações
+>
+> Nos termos do art. 37, IX, da Constituição Federal, para que se considere válida a contratação temporária de servidores públicos, é preciso que: a) os casos excepcionais estejam previstos em lei; b) o prazo de contratação seja predeterminado; c) a necessidade seja temporária; d) o interesse público seja excepcional; e) a contratação seja indispensável, sendo vedada para os serviços ordinários permanentes do Estado que estejam sob o espectro das contingências normais da Administração.
+>
+> A vedação ao nepotismo não exige a edição de lei formal para coibir a prática, dado que essa proibição decorre diretamente dos princípios contidos no art. 37, caput, da Constituição Federal
+>
+> Ressalvados impedimentos de ordem infraconstitucional, não há óbice constitucional a que o servidor efetivo aposentado compulsoriamente permaneça no cargo comissionado que já desempenhava ou a que seja nomeado para cargo de livre nomeação e exoneração, uma vez que não se trata de continuidade ou criação de vínculo efetivo com a Administração
+>
+> Art. 40, § 13 (CF): "Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social."
+
+> [!warning]- Numeração da súmula do STJ
+> A apostila (aula 3, p. 24) numera como **Súmula 286 do STJ** o enunciado "O diploma ou habilitação legal para o exercício do cargo deve ser exigido na posse e não na inscrição para o concurso público". Não confirmei a numeração na fonte do STJ; antes de memorizar o número, conferir. O conteúdo está certo.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Disposições preliminares (arts. 1º a 9º)]]: a regra gaúcha de quem ocupa comissão e função, e o nepotismo do Estatuto (2º grau) contra a SV 13 (3º grau).
+> - [[P1 - Direito Constitucional#Jurisprudência: servidores públicos e concurso]]: a SV 13 e a Súmula 14 do STF já estão lá.
     
 ### Criação, Transformação e Extinção de Cargos Públicos
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1967?indice=1&materia=537)
+
+- <mark>Cargos em comissão (Tema 1010):</mark> só se justifica criá-los para **direção, chefia e assessoramento**, nunca para atividades burocráticas, técnicas ou operacionais; exige **relação de confiança**, **proporcionalidade** com o número de efetivos e **atribuições descritas na própria lei** (Estratégia, aula 1, p. 26).
+
+> [!quote]- Texto literal: Tema 1010 do STF (Estratégia, Estatuto dos Servidores do RS, aula 1, p. 26)
+> a) A criação de cargos em comissão somente se justifica para o exercício de funções de direção, chefia e assessoramento, não se prestando ao desempenho de atividades burocráticas, técnicas ou operacionais;
+>
+> b) tal criação deve pressupor a necessária relação de confiança entre a autoridade nomeante e o servidor nomeado;
+>
+> c) o número de cargos comissionados criados deve guardar proporcionalidade com a necessidade que eles visam suprir e com o número de servidores ocupantes de cargos efetivos no ente federativo que os criar; e
+>
+> d) as atribuições dos cargos em comissão devem estar descritas, de forma clara e objetiva, na própria lei que os instituir.
 
 
 

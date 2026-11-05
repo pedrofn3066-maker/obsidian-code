@@ -6376,7 +6376,7 @@ O **processo de execução fiscal** se distingue do processo de conhecimento, po
 > Em ações de execução fiscal, é **desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito**, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980. (Súmula 559 do STJ)
 
 #### 2.5.1. Despacho Inicial e Citação
-- [ ] status [dom:: 3] [peso:: 3]
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-11-04
 
 Admitindo a ação proposta pela Fazenda Pública, **o despacho do juiz importa em ordem para** (art. 7º, LEF):
 
