@@ -16,9 +16,9 @@ tags:
 
 ## Onde entra e heading de dia
 
-A entrada vai no **fim** de `## 💭 Dúvidas respondidas`, a mais nova por último, igual aos `Erradas/ERRO *.md`. Compare `DD/MM` com a última entrada da nota:
+Os dias vão do **mais recente (topo) para o mais antigo (embaixo)**, igual aos `Erradas/ERRO *.md` (pedido do Pedro, 05/11/2026). Compare `DD/MM` com o primeiro `### DD/MM` da nota:
 
-- **Dia novo** (ou nota sem entrada): insira `### DD/MM` (sem ano nem hora), com uma linha em branco antes e outra depois, e então o callout.
+- **Dia novo** (ou nota sem entrada): insira `### DD/MM` (sem ano nem hora) **logo abaixo de `## 💭 Dúvidas respondidas`** (e da linha de descrição, se houver), acima dos dias anteriores, com uma linha em branco antes e outra depois, e então o callout.
 - **Mesmo dia:** não repita o heading. A entrada cai depois da última do dia, com uma linha em branco entre elas.
 - Nunca grave entrada solta, sem heading de dia: o heading é o que deixa a nota navegável quando as dúvidas se acumulam.
 

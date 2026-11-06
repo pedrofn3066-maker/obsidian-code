@@ -224,7 +224,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
     - **Risco de Detecção:** Risco de que os procedimentos executados **pelo auditor** para reduzir os riscos de auditoria a um nível aceitável não detectem uma distorção.
         
         - Pode ser reduzido, mas nunca eliminado.
-        - É uma função da **EFICÁCIA do procedimento de auditoria** e de sua aplicação pelo auditor.
+        - É uma função da <mark style="background:rgba(255,0,0,0.25)">**EFICÁCIA do procedimento de auditoria**</mark> e de sua aplicação pelo auditor.
     - **Risco de Distorção Relevante:** Risco de que as DCs contenham **DISTORÇÃO RELEVANTE <mark style="background:#fff88f">antes da auditoria**.</mark>
         
         - Este risco é composto pelo **Risco Inerente** e **Risco de Controle**.
@@ -274,7 +274,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 (https://www.tecconcursos.com.br/aulas/materias/29/assuntos/2736)
 
-> NBC TA 330, item 18 — <mark style="background:rgba(240, 200, 0, 0.2)">independentemente dos riscos identificados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo de contas e divulgações significativas</mark>. Obrigação expressa, não condicionada ao nível de risco avaliado.
+> NBC TA 330, item 18 — <mark style="background:rgba(240, 200, 0, 0.2)">independentemente dos riscos identificados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo de contas e divulgações significativas</mark>. <mark style="background:rgba(255,0,0,0.25)">Obrigação expressa, não condicionada ao nível de risco avaliado.</mark>
 
 > NBC T 11, alínea e — **revisão analítica**: verificação do comportamento de valores significativos, mediante índices, quocientes, quantidades absolutas ou outros meios, com vistas à identificação de situação ou tendências atípicas.
 
@@ -298,12 +298,12 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Testes de detalhes** costumam ser mais apropriados para obter evidência sobre **afirmações relacionadas a saldos contábeis**, como existência e avaliação.
 
 **Timing — data intermediária × final do período** (NBC TA 330, item 22):
-- Quanto **maior o risco avaliado** de distorção relevante, **maior a probabilidade** de o auditor executar procedimentos substantivos **próximo ou no final do período**, em vez de em data intermediária.
+- Quanto **maior o risco avaliado** de distorção relevante, **maior a probabilidade** de o auditor executar procedimentos substantivos <mark style="background:rgba(255,0,0,0.25)">**próximo ou no final do período**</mark>, em vez de em data intermediária.
 - Se testes de controle ou procedimentos substantivos forem executados em **data intermediária**, o auditor deve cobrir o **período remanescente** mediante: (a) procedimentos substantivos combinados com testes de controle; ou (b), se suficiente, apenas **procedimentos substantivos adicionais** — que forneçam base razoável para estender as conclusões da data intermediária até o final do período.
 
 **Procedimentos substantivos no encerramento das demonstrações** (NBC TA 330; captura 06/10, comentário do TEC na #3952163) — os procedimentos substantivos <span class="g-cond">devem incluir</span> os relacionados ao processo de encerramento: (a) <mark style="background:#fff88f">confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam</mark>; (b) examinar lançamentos relevantes de diário e outros ajustes feitos na elaboração das demonstrações. Vale <span class="g-cond">independentemente</span> do nível de risco avaliado (ver item 18, acima).
 
-⚠️ A conciliação com os registros é procedimento **substantivo** (teste de detalhes), e não procedimento analítico, recálculo ou circularização. Marquei "revisão analítica" em 29/09 e "procedimentos analíticos" em 06/10 (#3952163).
+⚠️ A conciliação com os registros é procedimento **substantivo** (teste de detalhes), <mark style="background:rgba(255,0,0,0.25)">e não procedimento analítico</mark>, recálculo ou circularização. Marquei "revisão analítica" em 29/09 e "procedimentos analíticos" em 06/10 (#3952163).
 
 > [!quote]- Texto literal: NBC TA 330, procedimentos relacionados ao encerramento (comentário do TEC, #3952163)
 > […] os procedimentos substantivos do auditor devem incluir obrigatoriamente a etapa de "confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam", bem como o exame de lançamentos relevantes de diário e outros ajustes efetuados durante a elaboração das demonstrações.
@@ -830,7 +830,7 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 | Ativo (super) | Clientes | liquidação subsequente e cut-off de vendas | verifica se houve quitação na data prevista e se as vendas foram contabilizadas pelo regime de competência (notas fiscais emitidas no mês contabilizadas no próprio mês) |
 | Ativo (super) | Aplicações financeiras | apropriação de rendimento pró-rata | rendimentos contabilizados no próprio mês |
 | Ativo (super) | Permanente | cálculo global | verificam-se os lançamentos de depreciação e correção monetária cabíveis a cada bem |
-| Passivo (sub) | Fornecedores | liquidação subsequente | dívidas pagas em tempo hábil; lançamentos pelo regime de competência |
+| Passivo (sub) | Fornecedores | <mark style="background:rgba(255,0,0,0.25)">liquidação subsequente</mark> | dívidas pagas em tempo hábil; lançamentos pelo regime de competência |
 | Passivo (sub) | Impostos | liquidação subsequente e cálculo global | provisionado no mês de competência e pago na data correta; saldo da conta (ou receita a tributar) × alíquota, conferindo se foi provisionado ou pago conforme a lei |
 | Passivo (sub) | Patrimônio líquido | cálculo global, correção monetária e exame de documentos | variações ocorridas corretamente demonstradas |
 
@@ -1083,7 +1083,7 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 | **Disponibilidades** *(pp. 7–8)* | existência (na companhia, em bancos ou com terceiros); pertencer à companhia; restrições de uso ou vinculações em garantia | contagem de caixa e fundo fixo, aplicações financeiras, confirmação de saldos bancários, pessoas autorizadas a assinar, cheques pagos, avisos bancários, atas, contratos, conciliações, razão auxiliar dos bancos, juros pagos ou recebidos |
 | **Contas a receber** *(p. 8)* | existência e representatividade contra os devedores; propriedade da companhia; restrições de uso, garantias ou contingências | contagem de duplicatas e títulos a receber, adiantamentos a fornecedores e funcionários, exame de vendas e contratos, cálculo de juros, investigação detalhada das vendas e da baixa de duplicatas, inquérito |
 | **Estoques** *(pp. 8–9)* | existência (na companhia, em custódia com terceiros ou em trânsito); propriedade; estoques penhorados ou dados em garantia | exame de matérias-primas, produtos em processo e acabados, confirmação com terceiros, notas fiscais de compra e venda, contratos, cálculo de impostos, preço unitário |
-| **Despesas antecipadas** *(p. 9)* | representar gastos efetivos que beneficiarão o período subsequente | confirmação com seguradoras, faturas, notas fiscais, apólices, cálculo da amortização mensal, observação dos controles internos |
+| **Despesas antecipadas** *(p. 9)* | representar <mark style="background:rgba(255,0,0,0.25)">gastos efetivos que beneficiarão o período subsequente</mark> | confirmação com seguradoras, faturas, notas fiscais, apólices, cálculo da amortização mensal, observação dos controles internos |
 | **Realizável a longo prazo** *(pp. 9–10)* | os mesmos de caixa, contas a receber e estoques; muda só a realização, em prazo superior a um exercício | os mesmos de caixa, contas a receber e estoques |
 | **Passivos** *(p. 11)* | pertencer à companhia; ativos dados em garantia ou vinculações aos passivos | contagem de contas a pagar, confirmação com fornecedores, notas fiscais, cálculo dos encargos, impostos a pagar, verificação de passivos não registrados |
 | **Patrimônio líquido** *(pp. 11–12)* | ações ou títulos do capital social adequadamente autorizados e emitidos; cumprimento do estatuto e das obrigações sociais e legais; restrições de uso das contas patrimoniais | contagem das ações, confirmação da participação acionária, atas e estatutos, contas de reserva, correlação entre saldos de reservas e resultado do exercício |

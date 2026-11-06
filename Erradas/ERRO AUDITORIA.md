@@ -27,6 +27,167 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/11
+
+> [!calendar]- 📅 05/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 05/11 18:29 · Auditoria · Treino de Testes em Áreas Específicas (estilo FCC, item ilustrativo, sem lastro de prova) — Fornecedores vai com liquidação subsequente
+> > Na correspondência entre conta e teste de auditoria, é **correto** associar
+> >
+> > (A) Caixa à liquidação subsequente.
+> > (B) <mark style="background:#affad1">Fornecedores à liquidação subsequente, conferindo se as dívidas foram pagas em tempo hábil.</mark>
+> > (C) Bancos à contagem física de numerário.
+> > (D) Aplicações financeiras ao cut-off de vendas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Clientes à conferência com extratos bancários.</mark>
+> >
+> > **Marquei:** 🟥 E (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Cada teste responde a uma pergunta. **Liquidação subsequente** pergunta: o que estava em aberto no balanço foi pago depois, na data certa? Serve a Fornecedores (dívidas pagas em tempo hábil, lançadas por competência), a Impostos e também a Clientes (junto do cut-off de vendas). **(A)** Caixa vai com contagem física. **(C)** Bancos vai com conferência com os extratos; contagem física é do Caixa. **(D)** Aplicações vão com apropriação de rendimento pró-rata. **(E)** Clientes vai com liquidação subsequente e cut-off de vendas; extratos são de Bancos.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Teste |
+> > > | --- | --- |
+> > > | Caixa | contagem física |
+> > > | Bancos | conferência com os extratos |
+> > > | Clientes | liquidação subsequente e cut-off de vendas |
+> > > | Aplicações financeiras | rendimento pró-rata |
+> > > | **Fornecedores** | **liquidação subsequente** |
+> > > | Impostos | liquidação subsequente e cálculo global |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o par conta × teste mantendo nomes reais dos dois lados: extrato bancário parece "conferir Clientes", mas é o teste de Bancos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Que teste vai com qual conta]] (`MATERIAS/P1 - Auditoria.md:833`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:826-835` e `.vault-meta/pdf-md/TEC Concursos - Imprimir Capítulo de Testes em Áreas Específicas das Demonstrações Contábeis.md` (TEC, pp. 23 e 26–27, Crepaldi)
+>
+> > [!question]- 05/11 18:40 · Auditoria · Treino de Testes em Áreas Específicas (estilo FCC, item ilustrativo, sem lastro de prova) — gasto efetivo que beneficia o período seguinte é despesa antecipada
+> > Além dos objetivos comuns a todas as contas, o objetivo específico de verificar se a conta representa **gastos efetivos que beneficiarão o período subsequente** pertence à auditoria de
+> >
+> > (A) estoques.
+> > (B) <mark style="background:#affad1">despesas antecipadas.</mark>
+> > (C) patrimônio líquido.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">contas a receber.</mark>
+> > (E) disponibilidades.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Despesa antecipada é um gasto já feito (pago) cujo benefício vem depois, como um seguro pago adiantado. Por isso o objetivo específico é ver se ela representa <mark style="background:#fff88f">gastos efetivos que beneficiarão o período subsequente</mark>. **(D)** Contas a receber têm objetivo de existência e representatividade contra os devedores e propriedade da companhia: é direito a receber, não gasto. **(A)** e **(E)** têm objetivo de existência; **(C)** PL, ações autorizadas e emitidas.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Objetivo específico |
+> > > | --- | --- |
+> > > | Disponibilidades, Contas a receber, Estoques | existência e propriedade (e restrições/garantias) |
+> > > | **Despesas antecipadas** | **gastos efetivos que beneficiarão o período subsequente** |
+> > > | Passivos | pertencer à companhia; ativos dados em garantia |
+> > > | Patrimônio líquido | ações autorizadas e emitidas; estatuto cumprido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transplantar o objetivo de uma conta para outra. "Existência" é dos ativos (caixa, recebíveis, estoques); despesa antecipada, passivo e PL têm objetivos próprios.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] (`MATERIAS/P1 - Auditoria.md:1086`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:1079-1089` e `.vault-meta/pdf-md/TEC Concursos - Imprimir Capítulo de Testes em Áreas Específicas das Demonstrações Contábeis.md` (TEC, pp. 7–12)
+>
+> > [!question]- 05/11 18:49 · Auditoria · Treino de Risco de Auditoria (estilo FCC, item ilustrativo, sem lastro de prova) — risco de detecção é função da eficácia do procedimento do auditor
+> > O risco que pode ser reduzido, mas nunca eliminado, e que é função da **eficácia do procedimento** de auditoria e da sua aplicação pelo auditor, denomina-se risco
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inerente.</mark>
+> > (B) de controle.
+> > (C) <mark style="background:#affad1">de detecção.</mark>
+> > (D) de distorção relevante.
+> > (E) de negócio.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Pergunte "de quem é o risco?". O risco **inerente** e o **de controle** são da entidade: existem antes da auditoria e somados formam o risco de distorção relevante; o auditor só os avalia. O risco **de detecção** é o único do auditor: é o de os procedimentos dele não acharem a distorção, por isso é <mark style="background:#fff88f">função da eficácia do procedimento de auditoria</mark> e pode ser reduzido, nunca eliminado. **(A)** inerente é a suscetibilidade da afirmação a distorção antes de qualquer controle. **(D)** distorção relevante = inerente + controle, antes da auditoria. **(E)** de negócio é da entidade alcançar seus objetivos.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De quem | O que é | O auditor... |
+> > > | --- | --- | --- | --- |
+> > > | Inerente | entidade | suscetibilidade a distorção, antes do controle | avalia |
+> > > | De controle | entidade | o controle interno não prevenir ou detectar | avalia |
+> > > | **De detecção** | **auditor** | os procedimentos não detectarem a distorção | **controla** (eficácia do procedimento) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (06/10 e 24/10): a banca descreve o risco pelo que o auditor faz e oferece "inerente" como distrator. Se depende do procedimento do auditor, é detecção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] (`MATERIAS/P1 - Auditoria.md:224-227`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:224-230` (NBC TA 200); baseado só na nota (resumo)
+>
+> > [!question]- 05/11 19:01 · Auditoria · Treino de Testes e Procedimentos (estilo FCC, item ilustrativo, sem lastro de prova) — substantivo é obrigatório por norma, não por prudência
+> > Os procedimentos substantivos para cada classe de transações, saldo de contas e divulgação **significativos** devem ser planejados e executados
+> >
+> > (A) <mark style="background:#affad1">independentemente dos riscos identificados de distorção relevante.</mark>
+> > (B) apenas quando o risco de controle for avaliado como alto.
+> > (C) apenas na abordagem combinada.
+> > (D) apenas quando os testes de controle indicarem controles inefetivos.
+> > (E) apenas quando houver risco significativo.
+> >
+> > **Marquei:** 🟩 A (acerto com motivo errado: "princípio da prudência") · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A obrigação vem da **própria norma de auditoria**, não de um princípio contábil. Prudência é critério de quem **elabora** as demonstrações (a entidade); o auditor segue a NBC TA 330, que manda executar procedimentos substantivos para todo item significativo <mark style="background:#fff88f">independentemente dos riscos identificados</mark>. O motivo: a avaliação de risco é julgamento e pode falhar, e o controle interno tem limitações; então sempre há uma camada mínima de substantivo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca condiciona o substantivo a algo ("apenas se o risco for alto", "apenas se o controle falhar"). Qualquer "apenas" ali está errado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:277`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:277` (NBC TA 330, item 18); baseado só na nota (resumo)
+>
+> > [!question]- 05/11 19:01 · Auditoria · Treino de Testes e Procedimentos (estilo FCC, item ilustrativo, sem lastro de prova) — conciliar demonstrações com registros é substantivo, não analítico (3ª vez)
+> > No encerramento das demonstrações, confrontar ou conciliar as informações das demonstrações com os registros contábeis que as suportam é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">procedimento analítico, por examinar o comportamento dos valores.</mark>
+> > (B) <mark style="background:#affad1">procedimento substantivo obrigatório, qualquer que seja o nível de risco.</mark>
+> > (C) teste de controle, por verificar a escrituração.
+> > (D) facultativo, cabível apenas se o risco for significativo.
+> > (E) revisão analítica, prevista para situações atípicas.
+> >
+> > **Marquei:** 🟥 A (chute `?`) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Conciliar é **bater número com número**: a cifra da demonstração contra o registro que a origina. Isso é teste de detalhes, um procedimento **substantivo**, e a norma o exige <mark style="background:#fff88f">independentemente</mark> do risco. Procedimento **analítico** não confere documento nem registro: olha o **comportamento** dos valores (índices, tendências, variações) para achar o atípico.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Procedimento | Pergunta | Exemplo |
+> > > | --- | --- | --- |
+> > > | Teste de detalhes (substantivo) | o número bate com o registro/documento? | conciliar DC × razão |
+> > > | Analítico (substantivo) | o comportamento é esperado? | margem bruta caiu 10 p.p. sem motivo |
+> > > | Teste de controle | o controle funciona? | quem aprova as compras aprova mesmo? |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (29/09, 06/10 e hoje): sempre "analítico" no lugar de "substantivo". Gatilho: **conciliar = detalhe**.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:304-306`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:304-309` (NBC TA 330, comentário do TEC #3952163); baseado só na nota (resumo)
+>
+> > [!question]- 05/11 19:01 · Auditoria · Treino de Testes e Procedimentos (estilo FCC, item ilustrativo, sem lastro de prova) — risco maior empurra o substantivo para o fim do período
+> > Quanto **maior** o risco avaliado de distorção relevante, maior a probabilidade de o auditor executar os procedimentos substantivos
+> >
+> > (A) apenas na data intermediária, dispensando o período remanescente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">antes do planejamento.</mark>
+> > (C) somente por procedimentos analíticos.
+> > (D) <mark style="background:#affad1">próximo ao final do período ou no final dele.</mark>
+> > (E) com extensão menor, compensada pelos testes de controle.
+> >
+> > **Marquei:** 🟥 B (chute `?`) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Com risco alto, o auditor quer evidência **o mais perto possível da data do balanço**, porque um teste feito no meio do ano deixa um período descoberto em que a distorção pode surgir. Por isso o substantivo vai <mark style="background:#fff88f">próximo ou no final do período</mark>. Se testar em data intermediária, tem de cobrir o período remanescente. **(B)** nada de auditoria vem antes do planejamento. **(A)** o período remanescente nunca é dispensado. **(C)** e **(E)** vão contra a resposta ao risco alto, que pede evidência mais forte, não menos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Risco maior mexe nos três eixos na mesma direção: natureza mais forte (detalhe), época mais perto do fim, extensão maior.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:301`) · grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:300-302` (NBC TA 330, item 22); baseado só na nota (resumo)
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (1 dúvida · clique para expandir)

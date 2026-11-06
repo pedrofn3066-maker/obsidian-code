@@ -1,0 +1,14 @@
+{
+  "collapseSidebars": true,
+  "hideRibbon": true,
+  "hideStatusBar": true,
+  "hideTabBar": true,
+  "hideOtherPanes": true,
+  "hideViewHeader": true,
+  "collapseProperties": true,
+  "showFooter": true,
+  "typewriterSounds": false,
+  "volume": 35,
+  "hemingwayMode": false,
+  "topSpace": 10
+}

@@ -20,6 +20,15 @@ o que a lei diz), erro (vermelho, o que o Pedro marcou), pegadinha (laranja, o q
 lei (azul, artigo literal), ponte (cinza, ligação a outra nota).
 
 Layout: raiz no centro, primeiros ramos divididos à direita e à esquerda, filhos empilhados.
+
+Opcionais no spec (desde 05/11/2026, pedido do Pedro: menos esticado na horizontal, cara de lápis):
+  "layout": "vertical"   raiz no topo; os ramos em colunas ("colunas": 2 por padrão) e, dentro de
+                         cada ramo, os filhos descem em escada (recuo + seta em L), como esquema de caderno.
+  "layout": "misto"      meio-termo: ramos em colunas, como no vertical, mas cada erro aponta para a
+                         regra à DIREITA dele, numa linha só (o par erro → regra fica lado a lado).
+  "rotulo" (em um nó)    texto curto escrito na seta que chega ao nó (ex.: por que errei).
+  "estilo": "lapis"      fonte manuscrita (Excalifont), traço fino mais solto e preenchimento
+                         hachurado nas mesmas cores, como lápis de cor.
 O desenho é gravado sem compressão (o plugin comprime ao salvar). Rodar de novo sobrescreve o
 desenho; o embed não é duplicado.
 """
@@ -50,6 +59,16 @@ LARG_PADRAO = 34
 GAP_X = 90
 GAP_Y = 22
 PAD = 14
+GAP_ROT = 170       # layout misto: espaço da seta horizontal (cabe o rótulo)
+TINTA = "#000000"   # texto em preto puro (pedido de 05/11: leitura mais destacada)
+RECUO = 34          # layout vertical: recuo de cada nível dentro da coluna
+GAP_COL = 80        # layout vertical: espaço entre colunas
+ESTILO = {"fonte": 2, "rough": 1, "traco": 2, "fill": "solid", "larg_char": 0.55}
+# estilo lápis: hachura precisa de tom médio (o pastel some na hachura)
+FUNDO_LAPIS = {
+    "raiz": "#ffe066", "ramo": "#a5d8ff", "regra": "#8ce99a", "erro": "#ffa8a8",
+    "pegadinha": "#ffc078", "lei": "#74c0fc", "ponte": "#ced4da", "folha": "#ffffff",
+}
 
 
 def _id():
@@ -71,7 +90,7 @@ def _medir(no, prof):
     no["_linhas"] = linhas
     no["_tipo"] = tipo
     no["_fs"] = fs
-    no["_w"] = max(len(l) for l in linhas) * fs * 0.55 + 2 * PAD
+    no["_w"] = max(len(l) for l in linhas) * fs * ESTILO["larg_char"] + 2 * PAD
     no["_h"] = len(linhas) * fs * 1.25 + 2 * PAD
     for f in no.get("filhos", []):
         _medir(f, prof + 1)
@@ -122,12 +141,70 @@ def _layout(raiz):
             f["_lado"] = lado
 
 
+MISTO = {"on": False}
+
+
+def _coluna(no, x, y):
+    """Layout vertical: põe o nó em (x, y) e os filhos abaixo, recuados. Devolve (base, largura)."""
+    filhos = no.get("filhos", [])
+    if MISTO["on"] and filhos and all(not f.get("filhos") for f in filhos):
+        # par lado a lado: o nó à esquerda, as folhas empilhadas à direita
+        alt_f = sum(f["_h"] for f in filhos) + GAP_Y * 0.6 * (len(filhos) - 1)
+        alt = max(no["_h"], alt_f)
+        no["_x"], no["_y"] = x, y + (alt - no["_h"]) / 2
+        xf, yf, larg_f = x + no["_w"] + GAP_ROT, y + (alt - alt_f) / 2, 0
+        for f in filhos:
+            f["_lado"] = 2
+            f["_x"], f["_y"] = xf, yf
+            yf += f["_h"] + GAP_Y * 0.6
+            larg_f = max(larg_f, f["_w"])
+        return y + alt, no["_w"] + GAP_ROT + larg_f
+    no["_x"], no["_y"] = x, y
+    base, larg = y + no["_h"], no["_w"]
+    for f in no.get("filhos", []):
+        f["_lado"] = 0
+        b, l = _coluna(f, x + RECUO, base + GAP_Y)
+        base, larg = b, max(larg, l + RECUO)
+    return base, larg
+
+
+def _layout_vertical(raiz, ncol):
+    _medir(raiz, 0)
+    filhos = raiz.get("filhos", [])
+    # mede cada ramo numa coluna provisória
+    medidas = []
+    for f in filhos:
+        b, l = _coluna(f, 0, 0)
+        medidas.append((b, l))
+    ncol = max(1, min(ncol, len(filhos)))
+    # reparte equilibrando a altura (maior ramo primeiro na coluna mais baixa) e mantém a ordem do spec
+    cols_i, alt = [[] for _ in range(ncol)], [0] * ncol
+    for i in sorted(range(len(filhos)), key=lambda i: -medidas[i][0]):
+        c = alt.index(min(alt))
+        cols_i[c].append(i); alt[c] += medidas[i][0] + GAP_Y * 2.5
+    cols = [[(filhos[i], *medidas[i]) for i in sorted(c)] for c in cols_i if c]
+    cols.sort(key=lambda c: filhos.index(c[0][0]))
+    largs = [max(l for _, _, l in c) for c in cols]
+    total_w = sum(largs) + GAP_COL * (len(cols) - 1)
+    raiz["_x"], raiz["_y"] = -raiz["_w"] / 2, 0
+    y0 = raiz["_h"] + 80
+    raiz["_barra_y"] = raiz["_h"] + 40   # barramento: a seta corre por cima das colunas
+    x = -total_w / 2
+    for c, w in zip(cols, largs):
+        y = y0
+        for f, b, l in c:
+            b2, _ = _coluna(f, x, y)
+            f["_lado"] = 0
+            y = b2 + GAP_Y * 2.5
+        x += w + GAP_COL
+
+
 def _base(tipo_el, x, y, w, h, cor, fundo):
     return {
         "id": _id(), "type": tipo_el, "x": round(x, 2), "y": round(y, 2),
         "width": round(w, 2), "height": round(h, 2), "angle": 0,
-        "strokeColor": cor, "backgroundColor": fundo, "fillStyle": "solid",
-        "strokeWidth": 2, "strokeStyle": "solid", "roughness": 1, "opacity": 100,
+        "strokeColor": cor, "backgroundColor": fundo, "fillStyle": ESTILO["fill"],
+        "strokeWidth": ESTILO["traco"], "strokeStyle": "solid", "roughness": ESTILO["rough"], "opacity": 100,
         "groupIds": [], "frameId": None, "roundness": {"type": 3},
         "seed": random.randint(1, 2**31), "version": 1, "versionNonce": random.randint(1, 2**31),
         "isDeleted": False, "boundElements": [], "updated": int(time.time() * 1000),
@@ -137,14 +214,17 @@ def _base(tipo_el, x, y, w, h, cor, fundo):
 
 def _elementos(no, pai, els, textos, lado=1):
     cor, fundo = CORES[no["_tipo"]]
+    if ESTILO.get("lapis"):
+        fundo = FUNDO_LAPIS[no["_tipo"]]
     caixa = _base("rectangle", no["_x"], no["_y"], no["_w"], no["_h"], cor, fundo)
     if no.get("link"):
         caixa["link"] = "[[" + no["link"].strip("[]") + "]]"
     texto_str = "\n".join(no["_linhas"])
-    tx = _base("text", no["_x"] + PAD, no["_y"] + PAD, no["_w"] - 2 * PAD, no["_h"] - 2 * PAD, "#1e1e1e", "transparent")
+    tx = _base("text", no["_x"] + PAD, no["_y"] + PAD, no["_w"] - 2 * PAD, no["_h"] - 2 * PAD, TINTA, "transparent")
+    tx["fillStyle"] = "solid"
     tx.update({
         "roundness": None, "text": texto_str, "originalText": texto_str, "rawText": texto_str,
-        "fontSize": no["_fs"], "fontFamily": 2, "textAlign": "center", "verticalAlign": "middle",
+        "fontSize": no["_fs"], "fontFamily": ESTILO["fonte"], "textAlign": "center", "verticalAlign": "middle",
         "containerId": caixa["id"], "lineHeight": 1.25, "autoResize": True,
     })
     caixa["boundElements"].append({"type": "text", "id": tx["id"]})
@@ -152,21 +232,60 @@ def _elementos(no, pai, els, textos, lado=1):
     textos.append((tx["id"], texto_str))
     if pai is not None:
         lado = no.get("_lado", lado)
-        if lado > 0:
-            x0, x1 = pai["_x"] + pai["_w"], no["_x"]
+        cor_seta = CORES[pai["_tipo"]][0]
+        bind_ini = {"elementId": pai["_caixa"], "focus": 0, "gap": 4}
+        if lado == 0 and pai["_tipo"] == "raiz":
+            # vertical, raiz → ramo: desce da raiz, corre pelo barramento, desce pela margem da coluna
+            x0, y0 = pai["_x"] + pai["_w"] / 2, pai["_y"] + pai["_h"]
+            x1, y1 = no["_x"], no["_y"] + no["_h"] / 2
+            xm, yb = no["_x"] - 18 - x0, pai["_barra_y"] - y0
+            pts = [[0, 0], [0, round(yb, 2)], [round(xm, 2), round(yb, 2)],
+                   [round(xm, 2), round(y1 - y0, 2)], [round(x1 - x0, 2), round(y1 - y0, 2)]]
+        elif lado == 2:
+            # misto: seta horizontal do lado direito do pai ao lado esquerdo do filho
+            x0, y0 = pai["_x"] + pai["_w"], pai["_y"] + pai["_h"] / 2
+            x1, y1 = no["_x"], no["_y"] + no["_h"] / 2
+            pts = [[0, 0], [round(x1 - x0, 2), round(y1 - y0, 2)]]
+        elif lado == 0:
+            # vertical, dentro da coluna: seta em L, desce do pai e entra pela esquerda do filho
+            x0, y0 = pai["_x"] + RECUO / 2, pai["_y"] + pai["_h"]
+            x1, y1 = no["_x"], no["_y"] + no["_h"] / 2
+            pts = [[0, 0], [0, round(y1 - y0, 2)], [round(x1 - x0, 2), round(y1 - y0, 2)]]
+            bind_ini = None
         else:
-            x0, x1 = pai["_x"], no["_x"] + no["_w"]
-        y0, y1 = pai["_y"] + pai["_h"] / 2, no["_y"] + no["_h"] / 2
-        seta = _base("arrow", x0, y0, abs(x1 - x0), abs(y1 - y0), CORES[pai["_tipo"]][0], "transparent")
+            if lado > 0:
+                x0, x1 = pai["_x"] + pai["_w"], no["_x"]
+            else:
+                x0, x1 = pai["_x"], no["_x"] + no["_w"]
+            y0, y1 = pai["_y"] + pai["_h"] / 2, no["_y"] + no["_h"] / 2
+            pts = [[0, 0], [round(x1 - x0, 2), round(y1 - y0, 2)]]
+        seta = _base("arrow", x0, y0, abs(x1 - x0), abs(y1 - y0), cor_seta, "transparent")
         seta.update({
-            "roundness": {"type": 2}, "points": [[0, 0], [round(x1 - x0, 2), round(y1 - y0, 2)]],
+            "roundness": {"type": 2} if len(pts) == 2 else None, "points": pts,
             "lastCommittedPoint": None, "startArrowhead": None, "endArrowhead": "arrow",
-            "startBinding": {"elementId": pai["_caixa"], "focus": 0, "gap": 4},
+            "startBinding": bind_ini,
             "endBinding": {"elementId": caixa["id"], "focus": 0, "gap": 4}, "elbowed": False,
         })
+        seta["fillStyle"] = "solid"
         caixa["boundElements"].append({"type": "arrow", "id": seta["id"]})
-        pai["_caixa_el"]["boundElements"].append({"type": "arrow", "id": seta["id"]})
+        if bind_ini:
+            pai["_caixa_el"]["boundElements"].append({"type": "arrow", "id": seta["id"]})
         els.append(seta)
+        if no.get("rotulo"):
+            rot = "\n".join(textwrap.wrap(no["rotulo"].strip(), 20))
+            nl = rot.count("\n") + 1
+            fs = 13
+            w = max(len(l) for l in rot.split("\n")) * fs * ESTILO["larg_char"]
+            h = nl * fs * 1.25
+            mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+            rt = _base("text", mx - w / 2, my - h / 2, w, h, TINTA, "transparent")
+            rt.update({"roundness": None, "fillStyle": "solid", "text": rot, "originalText": rot, "rawText": rot,
+                       "fontSize": fs, "fontFamily": ESTILO["fonte"], "textAlign": "center",
+                       "verticalAlign": "middle", "containerId": seta["id"], "lineHeight": 1.25,
+                       "autoResize": True})
+            seta["boundElements"].append({"type": "text", "id": rt["id"]})
+            els.append(rt)
+            textos.append((rt["id"], rot))
     no["_caixa"], no["_caixa_el"] = caixa["id"], caixa
     for f in no.get("filhos", []):
         f.setdefault("_lado", no.get("_lado", lado))
@@ -231,13 +350,22 @@ def main():
     arquivo = spec["arquivo"]
     if not arquivo.endswith(".excalidraw.md"):
         sys.exit("arquivo precisa terminar em .excalidraw.md")
-    _layout(spec["raiz"])
+    if spec.get("estilo") == "lapis":
+        ESTILO.update({"fonte": 5, "rough": 1, "traco": 2, "fill": "hachure", "larg_char": 0.6, "lapis": True})
+    if spec.get("layout") == "misto":
+        MISTO["on"] = True
+        LARG_CHARS.update({"ramo": 30})
+        globals()["LARG_PADRAO"] = 24
+    if spec.get("layout") in ("vertical", "misto"):
+        _layout_vertical(spec["raiz"], spec.get("colunas", 2))
+    else:
+        _layout(spec["raiz"])
     els, textos = [], []
     _elementos(spec["raiz"], None, els, textos)
     dados = {
         "type": "excalidraw", "version": 2, "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin",
         "elements": els,
-        "appState": {"gridSize": None, "viewBackgroundColor": "#ffffff", "currentItemFontFamily": 2},
+        "appState": {"gridSize": None, "viewBackgroundColor": "#ffffff", "currentItemFontFamily": ESTILO["fonte"]},
         "files": {},
     }
     corpo = [

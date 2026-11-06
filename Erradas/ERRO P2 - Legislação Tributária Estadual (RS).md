@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros do slot S3 de 05/11 (Lei 6.537/73, Nos Conformes, CE-RS)
+> ![[Mapa de erros - LTE, slot S3 (05-11).excalidraw]]
+
 - **Interdependência de empresas (Lei 8.820, art. 2º, III):** na primeira `/aula` (21/10) troquei "cônjuges ou filhos **menores**" por "filhos maiores". O detalhe fino das listas é onde escorrego, não a estrutura.
 - **Momentos do fato gerador do ITCD (24/10):** troco o inciso (doação × causa mortis) e o fato residual ("formalização" por "registro"); também marquei Errado em item literal. Antes de responder, pergunte a qual tributo (doação ou causa mortis) pertence a data.
 - **Usufruto no ITCD (25/10):** na doação, marquei que só a instituição do usufruto gera fato gerador e esqueci que a **extinção** (consolidação da propriedade) também gera. Quando a regra vier "só um ou só outro", confira se a lei tem os dois pares.
@@ -28,7 +31,389 @@ tags:
 
 ### 05/11
 
-> [!calendar]- 📅 05/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 05/11/2026 (14 dúvidas · clique para expandir)
+> > [!question]- 05/11 16:33 · Legislação Tributária Estadual (RS) · Treino de disposições gerais do PAT (estilo FCC, item ilustrativo, sem lastro de prova) — por convênio, o Estado pode julgar questões tributárias municipais
+> > Pela Lei 6.537/73, mediante convênios entre o Estado e os Municípios, as autoridades administrativas estaduais:
+> >
+> > (A) podem lançar os tributos municipais em nome do Município.
+> > (B) <mark style="background:#affad1">podem ser incumbidas de apreciar e julgar questões entre a Fazenda Pública Municipal e seus contribuintes.</mark>
+> > (C) passam a ter competência tributária sobre o ISS.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">podem inscrever débitos municipais na Dívida Ativa do Estado.</mark>
+> > (E) ficam vedadas de julgar qualquer questão municipal.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O convênio empresta ao Município o ==julgador estadual==: as autoridades administrativas do Estado <span class="g-comp">==podem ser incumbidas da apreciação e do julgamento==</span> do contencioso entre a Fazenda Municipal e seus contribuintes. O convênio não transfere lançamento, inscrição em Dívida Ativa nem competência tributária (que é indelegável).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | O convênio Estado–Município permite | Não permite |
+> > > | --- | --- |
+> > > | autoridade estadual apreciar e julgar a lide municipal | lançar tributo municipal |
+> > > | | inscrever débito municipal na Dívida Ativa do Estado |
+> > > | | transferir competência tributária (ISS) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dispositivo pouco lido: a FCC monta distratores plausíveis de "cooperação" (lançar, inscrever, cobrar). O que a lei autoriza é só **julgar**.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 139: "Mediante convênios firmados entre o Estado e os Municípios, as autoridades administrativas estaduais poderão ser incumbidas da apreciação e do julgamento de questões suscitadas entre a Fazenda Pública Municipal e seus contribuintes."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8208`) · grifei em vermelho "apreciação e do julgamento" (só no texto literal; o resumo da nota não traz o art. 139)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8208` (Lei 6.537/73, art. 139)
+>
+> > [!question]- 05/11 16:03 · Legislação Tributária Estadual (RS) · Treino de lançamento (estilo FCC, item ilustrativo, sem lastro de prova) — valor declarado em guia informativa ou confissão de dívida não é impugnável
+> > Pela Lei 6.537/73, o valor do tributo declarado pelo contribuinte em guia informativa ou apresentado em termo de confissão de dívida:
+> >
+> > (A) pode ser impugnado no prazo de 30 dias da entrega da guia.
+> > (B) <mark style="background:#affad1">não será objeto de impugnação.</mark>
+> > (C) pode ser impugnado apenas quanto à multa moratória.
+> > (D) pode ser impugnado diretamente perante o TARF.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser impugnado no prazo de 15 dias da notificação.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem declarou o próprio débito (guia informativa) ou o confessou (termo de confissão) ==não discute o valor== no processo administrativo: <span class="g-cond">==não será objeto de impugnação==</span>. É a mesma lógica de não lavrar Auto para esses casos: o crédito já foi formalizado pelo contribuinte, não pelo Fisco. O que a lei abre é outra porta: <span class="g-cond">erro de fato</span> na guia informativa pode ser corrigido até o encaminhamento da certidão de Dívida Ativa para execução.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Crédito | Auto de Lançamento? | Impugnação do valor? |
+> > > | --- | --- | --- |
+> > > | apurado pelo Fisco (Auto) | sim | sim, 30 dias |
+> > > | declarado em guia informativa | não | não (só correção de erro de fato) |
+> > > | termo de confissão de dívida | não | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC oferece um "prazo pequeno" para impugnar (15 dias é o do recurso; 30 dias, o da impugnação do Auto). Para valor declarado ou confessado não há prazo nenhum: não cabe impugnação.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17, § 4º: "O valor do tributo declarado em guia informativa ou apresentado em termo de confissão de dívida não será objeto de impugnação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7988`) · grifei em vermelho "não é impugnável" (7988) e "não será objeto de impugnação" (8045)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7988` e `:8045` (Lei 6.537/73, art. 17, §§ 4º e 5º)
+>
+> > [!question]- 05/11 12:40 · Legislação Tributária Estadual (RS) · Treino de início do procedimento (estilo FCC, item ilustrativo, sem lastro de prova) — exclusão da espontaneidade não dura a fiscalização inteira: 90 dias, renovados por ato escrito (reincidência)
+> > Iniciada a fiscalização por ato escrito, com ciência do contribuinte, o fiscal lavra no 80º dia um novo termo escrito indicando o prosseguimento dos trabalhos. No 120º dia, o contribuinte apresenta denúncia espontânea. Pela Lei 6.537/73, a denúncia:
+> >
+> > (A) é espontânea, porque já passaram os 90 dias da exclusão.
+> > (B) <mark style="background:#affad1">não é espontânea, porque o termo escrito prorrogou a exclusão por igual período.</mark>
+> > (C) é espontânea, porque a prorrogação dependeria de despacho do chefe da repartição.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não é espontânea, porque a exclusão dura até o fim da fiscalização, independentemente de novo ato.</mark>
+> > (E) é espontânea, porque a prorrogação exigiria nova intimação pessoal.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A conclusão (não é espontânea) estava certa; o motivo, não. A exclusão **não** acompanha a fiscalização por inércia: dura <span class="g-prazo">==90 dias==</span> e só continua se houver <span class="g-cond">==ato escrito que indique o prosseguimento==</span>, que a renova por igual período, quantas vezes for preciso. Sem ato escrito no prazo, a espontaneidade volta. No caso, o termo do 80º dia renovou a exclusão; o 120º dia está dentro do novo período.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Espontaneidade |
+> > > | --- | --- |
+> > > | dentro dos 90 dias do 1º ato escrito | excluída |
+> > > | ato escrito de prosseguimento antes de vencer | excluída por mais 90 dias (sucessivamente) |
+> > > | 90 dias sem nenhum ato escrito | volta |
+> > > | comunicação de divergência para autorregularização | não é início de procedimento (§ 3º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa com a conclusão certa e o fundamento errado: a FCC cobra o porquê. A exclusão depende de ato escrito, não da duração da fiscalização.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 16, § 2º: "A exclusão a que se refere o parágrafo anterior será sustentada pelo prazo de 90 (noventa) dias, prorrogável, sucessivamente, por igual período, por qualquer outro ato escrito que indique o prosseguimento dos trabalhos."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7987`) · grifei em vermelho "por qualquer outro ato escrito que indique o prosseguimento dos trabalhos"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7987` e `:8005` (Lei 6.537/73, art. 16, § 2º)
+>
+> > [!question]- 05/11 12:24 · Legislação Tributária Estadual (RS) · Treino de Sistema Tributário na CE-RS (estilo FCC, item ilustrativo, sem lastro de prova) — benefícios de convênio: prazo certo, condições e eficácia só após ratificação pela Assembleia
+> > Pela Constituição do Estado do RS, as isenções e os benefícios fiscais objeto de convênios com as demais unidades da Federação:
+> >
+> > (A) têm eficácia imediata, desde a publicação do convênio.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">dispensam autorização legislativa, por decorrerem de lei complementar federal.</mark>
+> > (C) <mark style="background:#affad1">têm prazo certo e condições determinadas e só têm eficácia após ratificação pela Assembleia Legislativa.</mark>
+> > (D) podem ser concedidos por prazo indeterminado, por decreto do Governador.
+> > (E) só têm eficácia depois de homologação pelo Tribunal de Contas do Estado.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A CE-RS amarra o benefício de convênio ao Legislativo gaúcho: <span class="g-cond">==prazo certo e condições determinadas==</span>, e eficácia <span class="g-comp">==só após ratificação pela Assembleia Legislativa==</span>. O caput do art. 141 já exige autorização legislativa para anistia, remissão, isenção e benefícios. A ratificação pelo **Executivo**, por decreto em 15 dias, é regra da **LC 24/75** (art. 4º), no plano nacional. A Lei 8.820/89 junta as duas: o convênio vai à Assembleia, e sem deliberação no prazo considera-se ratificado.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Norma | Quem ratifica | Regra |
+> > > | --- | --- | --- |
+> > > | LC 24/75, art. 4º | Poder Executivo de cada UF | decreto em 15 dias da publicação no DOU; silêncio = ratificação tácita |
+> > > | CE-RS, art. 141, parágrafo único | Assembleia Legislativa | prazo certo, condições determinadas, eficácia só após ratificação |
+> > > | Lei 8.820/89 (rito no RS) | Assembleia | sem deliberação no prazo, consideram-se ratificados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Na prova de legislação do RS, a pergunta "segundo a CE-RS" cobra o texto da CE-RS, que fala em Assembleia. A regra do Executivo é da LC 24/75.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CE-RS, art. 141, parágrafo único: "As isenções, os benefícios e incentivos fiscais objeto de convênios celebrados entre o Estado e as demais unidades da Federação serão estabelecidos por prazo certo e sob condições determinadas e somente terão eficácia após ratificação pela Assembléia Legislativa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:51`) · grifei em vermelho "após ratificação pela Assembleia" · ponte: [[P2 - Legislação Tributária Estadual (RS)#- Obrigação principal: isenção]] (`:1306`, rito na Lei 8.820/89)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:51` e `:73` (CE-RS, art. 141, parágrafo único); `:1306` (Lei 8.820/89); `:4942` (LC 24/75, art. 4º)
+>
+> > [!question]- 05/11 12:18 · Legislação Tributária Estadual (RS) · Treino de Nos Conformes RS (estilo FCC, item ilustrativo, sem lastro de prova) — pedido de 10 dias só corrige erro material, não o mérito dos critérios
+> > Disponibilizada a classificação no Domicílio Tributário Eletrônico, o contribuinte pode requerer, justificadamente:
+> >
+> > (A) em até 30 dias, a revisão de qualquer critério da pontuação.
+> > (B) <mark style="background:#affad1">em até 10 dias, a correção de erro material.</mark>
+> > (C) em até 15 dias, recurso voluntário ao TARF.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">em até 10 dias, a revisão do mérito dos critérios do regulamento.</mark>
+> > (E) nada: a classificação é definitiva desde a publicação.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O prazo você acertou (<span class="g-prazo">==10 dias==</span> da disponibilização no DTE). O que a lei deixa pedir é só a <span class="g-cond">==correção de erro material==</span> **na aplicação** dos critérios, ou seja, conta errada ou dado trocado. Discordar dos critérios em si (o mérito do regulamento) não cabe nesse pedido. Os critérios só mudam por alteração do regulamento, que entra em vigor 6 meses depois de publicada.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | onde sai a classificação | Domicílio Tributário Eletrônico |
+> > > | prazo do pedido | 10 dias da disponibilização |
+> > > | objeto do pedido | erro material na aplicação dos critérios |
+> > > | mudança dos critérios | regulamento, vigência 6 meses após publicação |
+> > > | classificação final | consulta pública no site da Receita |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC mantém o prazo certo e troca o objeto: "erro material" vira "mérito" ou "qualquer critério".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 15.576/20, art. 23, § 1º: "O contribuinte poderá requerer, em até 10 (dez) dias após a disponibilização da pontuação e da classificação em seu Domicílio Tributário Eletrônico, justificadamente, a correção de erro material na aplicação dos critérios de classificação pela Receita Estadual, órgão da Secretaria da Fazenda, cuja análise e deliberação acerca de sua procedência ocorrerá conforme dispuser o regulamento."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6029`) · grifei em vermelho "erro material"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6029` e `:6099` (Lei 15.576/20, art. 23, § 1º)
+>
+> > [!question]- 05/11 11:57 · Legislação Tributária Estadual (RS) · Treino de processo contencioso (estilo FCC, item ilustrativo, sem lastro de prova) — impugnação em 30 dias; os 15 dias são do recurso voluntário (ilusão de saber)
+> > Pela Lei 6.537/73, a impugnação ao lançamento de tributo ou penalidade deve ser apresentada por escrito, com os documentos que a fundamentam, no prazo de:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">15 dias, contados da notificação ou intimação.</mark>
+> > (B) <mark style="background:#affad1">30 dias, contados da notificação ou intimação.</mark>
+> > (C) 30 dias, contados da lavratura do Auto de Lançamento.
+> > (D) 10 dias, contados da notificação ou intimação.
+> > (E) 60 dias, contados da lavratura do Auto de Lançamento.
+> >
+> > **Marquei:** 🟥 A (certeza) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A defesa contra o Auto (impugnação, 1ª instância) tem <span class="g-prazo">==30 dias==</span> da <span class="g-cond">notificação ou intimação</span>, não da lavratura. Os <span class="g-prazo">15 dias</span> são do **recurso voluntário**, contra a decisão de 1ª instância, contados da intimação dela. Você tinha certeza: ilusão de saber, prioridade de revisão.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Peça | Contra o quê | Prazo |
+> > > | --- | --- | --- |
+> > > | impugnação ou contestação | Auto de Lançamento ou recusa da denúncia espontânea | 30 dias da notificação ou intimação |
+> > > | recurso voluntário | decisão de 1ª instância | 15 dias da intimação da decisão |
+> > > | pedido de reconsideração / recurso extraordinário | decisões das Câmaras | 10 dias |
+> > > | pedido de esclarecimento | acórdão omisso, contraditório ou obscuro | 5 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca o prazo da defesa inicial (30) pelo do recurso (15), ou o marco (notificação → lavratura).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 28: "A impugnação e a contestação, formalizadas por escrito e instruídas com os documentos em que se fundamentarem, serão apresentadas no prazo de 30 (trinta) dias, contado da notificação ou intimação, à repartição mencionada no artigo 24." Art. 45: "O prazo para apresentação de recursos é de 15 (quinze) dias, contados da data da intimação da decisão prolatada em primeira instância."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8227`) · grifei em vermelho "30 dias" (resumo) e "30 (trinta) dias" (literal)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8227`, `:8271` e `:8413` (Lei 6.537/73, arts. 28 e 45)
+>
+> > [!question]- 05/11 11:57 · Legislação Tributária Estadual (RS) · Treino de processo contencioso (estilo FCC, item ilustrativo, sem lastro de prova) — alçada: Auto até 3.850 UPF-RS julgado em primeira e única instância, sem recurso ao TARF
+> > Pela Lei 6.537/73, a impugnação de Auto de Lançamento cujo valor, na data da lavratura, não ultrapasse 3.850 UPF-RS é julgada:
+> >
+> > (A) <mark style="background:#affad1">em primeira e única instância.</mark>
+> > (B) diretamente pelo Plenário do TARF.
+> > (C) em primeira instância, com recurso de ofício obrigatório a uma das Câmaras do TARF.
+> > (D) por uma das Câmaras do TARF, depois do parecer do Defensor da Fazenda.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">em primeira instância, cabendo apenas o pedido de reconsideração.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Auto pequeno (até <span class="g-num">==3.850 UPF-RS==</span> na lavratura) é julgado em <span class="g-comp">==primeira e única instância==</span>: não sobe ao TARF. O mesmo teto vale para o pedido de restituição (valor na data do pedido). O **pedido de reconsideração** é outra coisa: cabe contra decisão de **Câmara do TARF** que deu provimento a recurso de ofício, então nem existe para o processo que não sobe.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | Auto até 3.850 UPF-RS (data da lavratura) | primeira e única instância |
+> > > | restituição até 3.850 UPF-RS (data do pedido) | primeira e única instância |
+> > > | vários Autos da mesma ação fiscal, mesmo sujeito | somam-se enquanto não julgados |
+> > > | pedido de reconsideração | contra Câmara que deu provimento a recurso de ofício, 10 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 3.850 UPF-RS aparece duas vezes: na alçada (art. 39-A, única instância) e no recurso de ofício (art. 41, I, a autoridade pode deixar de recorrer). Mesmo número, efeitos vizinhos.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 39-A: "Será realizado, em primeira e única instância, o julgamento do processo: I - que tratar de impugnação de Auto de Lançamento, cujo valor, na data de lavratura, não ultrapasse o montante de 3.850 UPF-RS; II - que tratar de restituição de tributo, cujo valor requerido, na data do pedido, não ultrapasse o montante de 3.850 UPF-RS."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8319`) · grifei em vermelho "primeira e única instância" (resumo e literal)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8319` e `:8356` a `:8360` (Lei 6.537/73, art. 39-A)
+>
+> > [!question]- 05/11 11:37 · Legislação Tributária Estadual (RS) · Treino de início do procedimento e lançamento (estilo FCC, item ilustrativo, sem lastro de prova) — exclusão da espontaneidade: 90 dias, prorrogáveis sucessivamente por qualquer ato escrito
+> > Pela Lei 6.537/73, o início do procedimento tributário exclui a espontaneidade do sujeito passivo. Essa exclusão é sustentada por:
+> >
+> > (A) 60 dias, sem prorrogação.
+> > (B) <mark style="background:#affad1">90 dias, prorrogáveis sucessivamente por igual período por qualquer ato escrito que indique o prosseguimento dos trabalhos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">90 dias, prorrogáveis uma única vez, por despacho fundamentado do chefe da repartição.</mark>
+> > (D) 30 dias, contados da ciência do sujeito passivo.
+> > (E) prazo indeterminado, até a lavratura do Auto de Lançamento.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Começou a fiscalização por escrito, o contribuinte perde a chance de se autodenunciar (espontaneidade) por <span class="g-prazo">==90 dias==</span>. Esse prazo se <span class="g-cond">==renova quantas vezes for preciso==</span>, por <span class="g-cond">qualquer ato escrito</span> que mostre que o trabalho continua. Não há limite de uma prorrogação nem exigência de despacho do chefe.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | marco inicial | primeiro ato de ofício escrito, com ciência do sujeito passivo |
+> > > | duração | 90 dias |
+> > > | prorrogação | sucessiva, por igual período |
+> > > | o que prorroga | qualquer ato escrito que indique prosseguimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Uma única vez" e "despacho fundamentado" soam como garantia ao contribuinte, mas a lei aceita prorrogações sucessivas por qualquer ato escrito.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 16, § 2º: "A exclusão a que se refere o parágrafo anterior será sustentada pelo prazo de 90 (noventa) dias, prorrogável, sucessivamente, por igual período, por qualquer outro ato escrito que indique o prosseguimento dos trabalhos."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7987`) · grifei em vermelho "prorrogável, sucessivamente"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7987` e `:8005` (Lei 6.537/73, art. 16, § 2º)
+>
+> > [!question]- 05/11 11:37 · Legislação Tributária Estadual (RS) · Treino de início do procedimento e lançamento (estilo FCC, item ilustrativo, sem lastro de prova) — Auto de Lançamento não é lavrado para tributo que o próprio contribuinte já declarou (confissão de dívida)
+> > Pela Lei 6.537/73, a exigência do crédito tributário é formalizada em Auto de Lançamento, **exceto** quando:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o tributo for apurado pelo servidor fiscal em ação fiscal no estabelecimento.</mark>
+> > (B) se tratar de infração formal sem tributo a recolher.
+> > (C) <mark style="background:#affad1">o tributo for apresentado pelo sujeito passivo em termo de confissão de dívida.</mark>
+> > (D) a infração for qualificada por fraude ou conluio.
+> > (E) a denúncia espontânea for recusada pela autoridade.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Há <span class="g-comp">==um só Auto de Lançamento==</span>, e ele serve para tudo: tributo, multa e/ou juros, inclusive a infração formal (o § 1º manda descrever "o fato que haja infringido a legislação"). O Auto **só não é lavrado** quando o ==próprio contribuinte já formalizou a dívida==: pagamento antecipado sujeito a homologação, ICMS ou tributo declarado em guia informativa e <span class="g-cond">termo de confissão de dívida</span>. Tributo apurado pelo Fisco em ação fiscal é o caso **típico** de Auto. É a mesma lógica do § 2º do art. 9º (tributo declarado → só moratória).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Auto de Lançamento? |
+> > > | --- | --- |
+> > > | apurado pelo Fisco (ação fiscal), infração material ou formal | sim |
+> > > | denúncia espontânea recusada | sim (a autoridade lança) |
+> > > | pagamento antecipado sujeito a homologação | não |
+> > > | declarado em guia informativa | não |
+> > > | termo de confissão de dívida | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC lista como "exceção" o caso mais comum de Auto (ação fiscal). Pergunte: quem formalizou a dívida, o Fisco ou o contribuinte?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17: "A exigência do crédito tributário será formalizada em Auto de Lançamento por servidor a quem compete a fiscalização do tributo, exceto quanto: [...] IV - ao montante do tributo devido e apresentado em termo de confissão de dívida formalizado pelo contribuinte, conforme instruções normativas publicadas pela Receita Estadual".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7988`) · grifei em vermelho "termo de confissão de dívida"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7988`, `:8013` e `:8021` (Lei 6.537/73, art. 17, caput e IV)
+>
+> > [!question]- 05/11 11:37 · Legislação Tributária Estadual (RS) · Treino de início do procedimento e lançamento (estilo FCC, item ilustrativo, sem lastro de prova) — intimação: pessoal ou por remessa à escolha da autoridade; edital só depois de tentativa frustrada, válido 5 dias após a publicação
+> > Sobre a intimação do sujeito passivo no procedimento da Lei 6.537/73, é **correto** afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a autoridade pode escolher livremente entre intimação pessoal, por remessa ou por edital.</mark>
+> > (B) <mark style="background:#affad1">a intimação por edital considera-se feita 5 dias após a publicação.</mark>
+> > (C) a intimação pessoal considera-se feita na data da juntada aos autos.
+> > (D) a intimação por remessa considera-se feita na data da postagem.
+> > (E) a autoridade deve tentar primeiro a intimação pessoal e só depois a remessa com aviso de recebimento.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A autoridade <span class="g-comp">==escolhe à vontade==</span> entre **pessoal** e **remessa com AR** (sem ordem entre as duas). O **edital** é o plano B: só depois de <span class="g-cond">==uma tentativa frustrada==</span> das outras ou se elas forem impossíveis, e vale <span class="g-prazo">==5 dias após a publicação==</span>. Pessoal vale na data da assinatura; remessa, na data do aviso de recebimento.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Forma | Quando cabe | Considera-se feita |
+> > > | --- | --- | --- |
+> > > | pessoal | à escolha da autoridade | data da assinatura |
+> > > | remessa com AR | à escolha da autoridade | data do AR (ou da devolução, se omitida) |
+> > > | edital | só após tentativa frustrada ou impossibilidade | 5 dias após a publicação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas trocas na mesma questão: "livremente entre as três" (o edital é subsidiário) e "primeiro a pessoal" (entre pessoal e remessa não há ordem).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 21: § 1º, d) "quando por edital, 5 dias após a data de publicação"; § 3º "A autoridade competente poderá optar indistintamente por qualquer uma das formas de notificação ou intimação previstas nos incisos I e II deste artigo"; § 4º "A notificação ou intimação por edital somente será cabível após uma tentativa frustrada de realizá-las por qualquer uma das formas previstas nos incisos I e II deste artigo ou quando constatada a impossibilidade de fazê-las."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7992`) · grifei em vermelho "somente será cabível após uma tentativa frustrada"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7992`, `:8101`, `:8103` e `:8105` (Lei 6.537/73, art. 21, §§ 1º, 3º e 4º)
+>
+> > [!question]- 05/11 11:19 · Legislação Tributária Estadual (RS) · Treino de infrações e penalidades (estilo FCC, item ilustrativo, sem lastro de prova) — quem se antecipa e informa a infração, mesmo qualificada, cai na privilegiada (40%), não na moratória (reincidência)
+> > Um contribuinte comete infração material com fraude. Antes de qualquer medida administrativa, ele informa ao Fisco todos os elementos necessários ao conhecimento da infração. Pela Lei 6.537/73, a multa será de:
+> >
+> > (A) 100% do tributo, porque a fraude torna a infração sempre qualificada.
+> > (B) <mark style="background:#affad1">40% do tributo, porque a infração passa a ser privilegiada.</mark>
+> > (C) 60% do tributo, porque a infração passa a ser básica.
+> > (D) 50% do tributo, metade da multa da infração qualificada.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">moratória, porque houve denúncia antes da ação fiscal.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem se <span class="g-cond">==antecipa a qualquer medida administrativa==</span> e conta tudo ao Fisco comete infração **privilegiada**, com multa de <span class="g-num">40%</span>, ==tanto se a infração era qualificada como se era básica==. Continua sendo multa punitiva do art. 9º, só que no grau mais baixo. A **moratória** só aparece no § 2º do art. 9º: IPVA ou tributo já declarado em guia informativa ou termo de confissão. Contar a infração antes da ação fiscal não transforma a multa em moratória.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Enquadramento | Multa |
+> > > | --- | --- | --- |
+> > > | fraude, conluio, falsificação | qualificada | 100% |
+> > > | nem qualificada nem privilegiada | básica | 60% |
+> > > | se antecipou e informou tudo (até sendo fraude) | privilegiada | 40% |
+> > > | IPVA, guia informativa, confissão de dívida | fora do art. 9º | moratória (art. 71; 25% se inscrito) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Denúncia antes da ação fiscal" puxa para a ideia de moratória ou exclusão da multa. Na Lei 6.537/73 ela só **rebaixa** a infração para privilegiada (40%).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 7º, II: "privilegiadas, quando o infrator, antecipando-se a qualquer medida administrativa, informe a servidor a quem compete a fiscalização, na forma prevista na legislação tributária, todos os elementos necessários ao conhecimento da infração, tanto qualificada como básica". Art. 9º, I: "de 40% (quarenta por cento) do valor do tributo devido, se privilegiadas".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7542`) · grifei em vermelho "antecipando-se a qualquer medida administrativa" e "tanto qualificada como básica"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7542`, `:7563` e `:7629` (Lei 6.537/73, arts. 7º, II, e 9º, I)
+>
+> > [!question]- 05/11 11:09 · Legislação Tributária Estadual (RS) · Treino de infrações e penalidades (estilo FCC, item ilustrativo, sem lastro de prova) — multas de 40/60/100% não valem para IPVA nem para tributo declarado em guia ou confissão (reincidência)
+> > Pela Lei 6.537/73, as multas de 40%, 60% e 100% do tributo devido, aplicadas às infrações materiais, **não** incidem quando o tributo em atraso:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">for ICMS apurado pelo Fisco em ação fiscal no estabelecimento.</mark>
+> > (B) <mark style="background:#affad1">se referir ao IPVA ou estiver declarado em guia informativa ou em termo de confissão de dívida, quando cabe multa moratória.</mark>
+> > (C) for ITCD, em qualquer hipótese de transmissão.
+> > (D) tiver o pagamento parcelado iniciado em até 30 dias da notificação do Auto de Lançamento.
+> > (E) decorrer de infração qualificada por fraude comprovada.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As multas de 40/60/100% punem o tributo que o Fisco **descobre**. Quando o próprio contribuinte já **declarou** a dívida (guia informativa ou termo de confissão) ou o tributo é o **IPVA**, não há o que descobrir: cabe só a <span class="g-cond">==multa moratória==</span> (a do art. 71 se pagar antes da inscrição em Dívida Ativa, <span class="g-num">25% do imposto</span> se houver inscrição). ICMS apurado em ação fiscal é o caso típico **das** multas de 40/60/100%. Segunda vez no conceito (29/10, lote de exceção).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Multa |
+> > > | --- | --- |
+> > > | infração material descoberta pelo Fisco (ex.: ICMS em ação fiscal) | 40% privilegiada · 60% básica · 100% qualificada |
+> > > | IPVA em atraso | moratória |
+> > > | tributo declarado em guia informativa ou termo de confissão | moratória |
+> > > | moratória com inscrição em Dívida Ativa | 25% do imposto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Privilegiada" (40%) é quem se antecipa e informa a infração; isso **não** é o mesmo que tributo já declarado em guia, que sai do art. 9º e vai para a moratória.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 9º, § 2º: "O disposto neste artigo não se aplica nas hipóteses em que os tributos em atraso se refiram ao IPVA ou sejam declarados em guias informativas ou em termo de confissão de dívida, conforme o previsto nos incisos II a IV do art. 17, caso em que será devida multa moratória: a) nos termos do disposto no 'caput' do artigo 71, se o pagamento ocorrer antes da inscrição do crédito tributário como Dívida Ativa; ou b) de 25% (vinte e cinco por cento) do valor do imposto se ocorrer a inscrição do crédito tributário como Dívida Ativa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7545`) · grifei em vermelho "IPVA"
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7545` e `:7635` a `:7639` (Lei 6.537/73, art. 9º, § 2º)
+>
 > > [!question]- 05/11 10:29 · Legislação Tributária Estadual (RS) · Treino de Taxas (estilo FCC, item ilustrativo, sem lastro de prova) — renovação dos alvarás e registros anuais: regra geral até 31 de março (reincidência)
 > > Pela Lei 8.109/85, a regra geral para renovar alvarás e registros anuais é:
 > >
@@ -1595,6 +1980,15 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
+> >
+> >
+> >
+> >
+> >
+> >
 > >
 > >
 > >

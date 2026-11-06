@@ -17,6 +17,64 @@ tags:
 ### Outubro 2026
 
 > [!calendar]- 📅 05/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Substantivo obrigatório por norma (NBC TA 330), não por prudência (P19 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Conciliar demonstrações com registros é substantivo, não analítico (3ª vez) (P19 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Risco maior: substantivo próximo ou no final do período (P19 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Risco de detecção: o único que é função da eficácia do procedimento do auditor (P17 da /slot S5, reincidência).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Fórmula do Z: padronizar é contar passos de σ (tutor, Palácio do Edifício Gauss, quadro e mapa).
+>   * **Mnemônica:** Edifício Gauss: porteiro μ no térreo, degraus de σ, "tira a raiz!", placas 68-95-99,7 nos andares 1-2-3.
+>   * **Ação:** Salvo em Claude - P1 - Estatística, depois da /slot S4.
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Objetivos por conta: "gasto efetivo que beneficia o período seguinte" é de despesas antecipadas, não de contas a receber (P16 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Que teste vai com qual conta: Fornecedores → liquidação subsequente; extratos são de Bancos (P15 da /slot S5, chute).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Regra empírica: μ ± 2σ = 95%, contar os desvios sem tabela (P13 da /slot S4, chute).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Padronização da normal: Z = (X − μ)/σ, raiz da variância antes (P12 da /slot S4, chute).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Convênio Estado–Município: autoridade estadual pode julgar a lide tributária municipal (P12 da /aula, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** Probabilidade por combinação: 2 bolas de uma vez, C(4,2)/C(6,2) = 2/5 (P10 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Valor declarado em guia informativa ou confissão de dívida não é impugnável (P9 da /aula, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Exclusão da espontaneidade: 90 dias renovados só por ato escrito (P8 da /aula, chute, reincidência do P3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** CE-RS: benefícios de convênio com prazo certo e eficácia só após ratificação pela Assembleia × Executivo da LC 24/75 (P7 da /slot S3, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Nos Conformes: 10 dias para pedir correção de erro material, não do mérito dos critérios (P6 da /slot S3, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Impugnação 30 dias × recurso voluntário 15 dias (ilusão de saber) e alçada de 3.850 UPF-RS em única instância (P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Início do procedimento (90 dias sucessivos), Auto de Lançamento × tributo declarado, intimação por edital subsidiária (P3 da /slot S3, três chutes).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Antecipar-se e informar a infração (mesmo fraudulenta) = privilegiada 40%, não moratória (P2 da /slot S3, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Multas de 40/60/100% não valem para IPVA nem tributo declarado em guia ou confissão: só moratória (P1 da /slot S3, chute).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** Fato gerador do ICMS no transporte: início da prestação, não o destino (R1 do S1 da /revisao, 4ª reincidência).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).

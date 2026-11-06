@@ -1,0 +1,161 @@
+/* ---------- Monk Mode ---------- */
+
+/* Ribbon */
+body.monk-mode-active.monk-hide-ribbon .workspace-ribbon {
+  display: none;
+}
+
+/* Status bar */
+body.monk-mode-active.monk-hide-status-bar .status-bar {
+  display: none;
+}
+
+/* Tabs, title bar, window buttons and sidebar toggles */
+body.monk-mode-active.monk-hide-tab-bar .workspace-tab-header-container,
+body.monk-mode-active.monk-hide-tab-bar .titlebar,
+body.monk-mode-active.monk-hide-tab-bar .titlebar-button-container,
+body.monk-mode-active.monk-hide-tab-bar .sidebar-toggle-button {
+  display: none;
+}
+
+/* Other panes in a split editor: show only the active tab group */
+body.monk-mode-active.monk-hide-other-panes .workspace-split.mod-root .workspace-tabs:not(.mod-active),
+body.monk-mode-active.monk-hide-other-panes .workspace-split.mod-root > hr.workspace-leaf-resize-handle,
+body.monk-mode-active.monk-hide-other-panes .workspace-split.mod-root .workspace-split > hr.workspace-leaf-resize-handle {
+  display: none;
+}
+
+/* Note header: becomes a thin transparent strip across the top showing only
+   the note's name, small and muted, plus a faint Monk Mode toggle on the right. */
+body.monk-mode-active.monk-hide-view-header .workspace-leaf-content .view-header {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: transparent;
+  border: none;
+  z-index: var(--layer-cover, 5);
+}
+
+body.monk-mode-active.monk-hide-view-header .view-header-left,
+body.monk-mode-active.monk-hide-view-header .view-header-breadcrumb,
+body.monk-mode-active.monk-hide-view-header .view-header-breadcrumb-separator,
+body.monk-mode-active.monk-hide-view-header .view-actions > :not(.monk-mode-action) {
+  display: none;
+}
+
+body.monk-mode-active.monk-hide-view-header .view-header-title-container {
+  flex: 1;
+  justify-content: center;
+}
+
+body.monk-mode-active.monk-hide-view-header .view-header-title {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+}
+
+/* The big title inside the note is replaced by the small one at the top. */
+body.monk-mode-active.monk-hide-view-header .inline-title {
+  display: none;
+}
+
+body.monk-mode-active.monk-hide-view-header .monk-mode-action {
+  opacity: 0.25;
+  transition: opacity 150ms ease;
+}
+
+body.monk-mode-active.monk-hide-view-header .monk-mode-action:hover {
+  opacity: 1;
+}
+
+/* Properties: smaller and faded until you hover over or edit them. */
+body.monk-mode-active .metadata-container {
+  font-size: var(--font-ui-smaller);
+  opacity: 0.35;
+  transition: opacity 150ms ease;
+}
+
+body.monk-mode-active .metadata-container:hover,
+body.monk-mode-active .metadata-container:focus-within {
+  opacity: 1;
+}
+
+/* Active toggle */
+.monk-mode-action.is-active {
+  color: var(--interactive-accent);
+}
+
+/* Negative space: push the note down toward the middle of the screen, and
+   allow scrolling the last line up to the middle so writing stays centered. */
+body.monk-mode-active .workspace-leaf-content .markdown-source-view.mod-cm6 .cm-scroller,
+body.monk-mode-active .workspace-leaf-content .markdown-reading-view .markdown-preview-view {
+  padding-top: var(--monk-top-space, 10vh);
+  padding-bottom: 50vh;
+}
+
+/* Footer: a solid band along the bottom, about 2.5x as tall as its icons, so
+   a long note is cut off above it instead of running to the edge of the screen.
+   Two faint buttons bottom-left, word count bottom-right. */
+body {
+  --monk-footer-height: 64px;
+}
+
+.monk-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--monk-footer-height);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0 14px 6px;
+  background: var(--background-primary);
+  color: var(--text-faint);
+  font-size: var(--font-ui-smaller);
+  z-index: var(--layer-status-bar, 15);
+}
+
+.monk-footer-left,
+.monk-footer-words {
+  opacity: 0.45;
+  transition: opacity 150ms ease;
+}
+
+.monk-footer:hover .monk-footer-left,
+.monk-footer:hover .monk-footer-words {
+  opacity: 1;
+}
+
+.monk-footer-left {
+  display: flex;
+  gap: 2px;
+}
+
+.monk-footer-words {
+  font-variant-numeric: tabular-nums;
+  /* Line the text up with the middle of the icons beside it. */
+  line-height: var(--icon-size, 18px);
+  padding: var(--size-2-2, 4px) 0;
+}
+
+/* Buttons that are switched on are brighter than ones that are off. The
+   properties and Hemingway icons don't change shape, so this is their cue. */
+.monk-footer-button.is-active {
+  color: var(--text-normal);
+}
+
+/* Properties switched off with the footer button: hide the whole panel.
+   Obsidian shows it with a very specific rule
+   (.markdown-source-view.is-live-preview.show-properties .metadata-container:not(.mod-error)),
+   so turn off its own display variables and back that up with !important. */
+body.monk-mode-active.monk-hide-properties {
+  --metadata-display-editing: none;
+  --metadata-display-reading: none;
+}
+
+body.monk-mode-active.monk-hide-properties .metadata-container {
+  display: none !important;
+}

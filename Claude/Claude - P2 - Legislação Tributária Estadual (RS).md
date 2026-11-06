@@ -10,6 +10,124 @@ tags:
 
 ### 05/11
 
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Convênio Estado–Município: autoridade estadual pode julgar a lide tributária municipal (P12 da `/aula`, chute)
+> **Explicação do Tutor:**
+> Por ==convênio==, as autoridades administrativas estaduais podem ser incumbidas da ==apreciação e do julgamento== das questões entre a Fazenda Municipal e seus contribuintes. Só isso: o convênio não transfere ==lançamento==, inscrição em Dívida Ativa nem competência tributária.
+>
+> > [!example]- 📊 Quadro de Confronto — o que o convênio dá ao Estado
+> > | Pode | Não pode |
+> > | --- | --- |
+> > | julgar a lide municipal | lançar, inscrever, ter competência sobre o ISS |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Valor declarado em guia informativa ou confissão de dívida não é impugnável (P9 da `/aula`, chute)
+> **Explicação do Tutor:**
+> Quem ==declarou== (guia informativa) ou ==confessou== (termo de confissão) o débito não discute o valor: ==não será objeto de impugnação==. Não há "prazo pequeno" para isso. A saída é corrigir ==erro de fato== da guia até a certidão de Dívida Ativa ir para execução.
+>
+> > [!example]- 📊 Quadro de Confronto — dá para impugnar?
+> > | Crédito | Impugna o valor? |
+> > | --- | --- |
+> > | Auto de Lançamento | sim, 30 dias |
+> > | guia informativa / confissão | não (só erro de fato na guia) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Exclusão da espontaneidade: 90 dias, renovados só por ato escrito, não pela duração da fiscalização (P8 da `/aula`, chute)
+> **Explicação do Tutor:**
+> A espontaneidade fica ==excluída por 90 dias== a partir do 1º ato escrito. Ela só continua excluída se vier ==outro ato escrito de prosseguimento==, que renova por igual período, ==sucessivamente==. Fiscalização parada sem papel por 90 dias devolve a espontaneidade.
+>
+> > [!example]- 📊 Quadro de Confronto — o que mantém a exclusão
+> > | Fato | Efeito |
+> > | --- | --- |
+> > | ato escrito de prosseguimento | +90 dias |
+> > | fiscalização "em andamento" sem ato escrito | nada: vence nos 90 |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · CE-RS: benefício de convênio só vale após ratificação pela Assembleia (P7 da `/slot` S3, chute)
+> **Explicação do Tutor:**
+> Pela CE-RS, benefício fiscal de convênio tem ==prazo certo e condições determinadas== e só ganha eficácia ==após ratificação pela Assembleia Legislativa==. A ratificação ==pelo Executivo, por decreto em 15 dias==, é da LC 24/75. No RS, a Lei 8.820/89 manda o convênio à Assembleia, com ratificação tácita se ela não deliberar no prazo.
+>
+> > [!example]- 📊 Quadro de Confronto — quem ratifica
+> > | Norma | Quem |
+> > | --- | --- |
+> > | LC 24/75 | Executivo de cada UF (decreto, 15 dias) |
+> > | CE-RS, art. 141 | Assembleia Legislativa |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Nos Conformes: pedido de 10 dias só corrige erro material, não o mérito dos critérios (P6 da `/slot` S3, chute)
+> **Explicação do Tutor:**
+> Saiu a classificação no ==Domicílio Tributário Eletrônico==, o contribuinte tem ==10 dias== para pedir, justificadamente, a correção de ==erro material na aplicação== dos critérios. Discordar do critério em si não cabe: critério muda por regulamento, com ==6 meses== de vacância.
+>
+> > [!example]- 📊 Quadro de Confronto — erro material × mérito
+> > | Pedido | Cabe? |
+> > | --- | --- |
+> > | dado ou conta errada na pontuação | sim, 10 dias |
+> > | discordar do critério do regulamento | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Impugnação em 30 dias (15 é do recurso) e alçada de 3.850 UPF-RS em única instância (P4 da `/slot` S3, uma ilusão de saber)
+> **Explicação do Tutor:**
+> Defesa contra o Auto (==impugnação==): ==30 dias da notificação==. Contra a decisão de 1ª instância (==recurso voluntário==): ==15 dias da intimação==. Auto de até ==3.850 UPF-RS== na lavratura: ==primeira e única instância==, não sobe ao TARF; o pedido de reconsideração só existe contra decisão de Câmara.
+>
+> > [!example]- 📊 Quadro de Confronto — prazos do contencioso
+> > | Peça | Prazo |
+> > | --- | --- |
+> > | impugnação | 30 dias da notificação |
+> > | recurso voluntário | 15 dias da intimação da decisão |
+> > | reconsideração / extraordinário | 10 dias |
+> > | esclarecimento | 5 dias |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: processo contencioso, recursos e definitividade]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Início do procedimento, Auto de Lançamento e intimação (P3 da `/slot` S3, três chutes)
+> **Explicação do Tutor:**
+> Começou a fiscalização por escrito: ==90 dias sem espontaneidade==, que se renovam ==sucessivamente== por qualquer ato escrito. O ==Auto de Lançamento== é um só (tributo, multa, juros) e só não é lavrado quando o ==contribuinte já declarou== a dívida (homologação, guia, confissão). Intimação ==pessoal ou por remessa à escolha==; ==edital só depois de tentativa frustrada==, valendo 5 dias após a publicação.
+>
+> > [!example]- 📊 Quadro de Confronto — quem formaliza a dívida
+> > | Quem formalizou | Instrumento | Multa |
+> > | --- | --- | --- |
+> > | Fisco (ação fiscal) | Auto de Lançamento | 40/60/100% (material) ou art. 11 (formal) |
+> > | contribuinte (guia, confissão) | sem Auto | moratória |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Quem se antecipa e informa a infração, mesmo fraudulenta, cai na privilegiada (40%), não na moratória (P2 da `/slot` S3, chute)
+> **Explicação do Tutor:**
+> Se o infrator se ==antecipa a qualquer medida administrativa== e informa tudo, a infração vira ==privilegiada (40%)==, tanto se era qualificada como se era básica. A multa continua punitiva. A ==moratória== é só para IPVA e para tributo declarado em guia informativa ou confissão de dívida.
+>
+> > [!example]- 📊 Quadro de Confronto — privilegiada × moratória
+> > | Situação | Multa |
+> > | --- | --- |
+> > | se antecipou e informou a infração | privilegiada, 40% |
+> > | IPVA ou tributo declarado em guia ou confissão | moratória |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+
+> [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Multas de 40/60/100% não valem para IPVA nem para tributo declarado em guia ou confissão: só moratória (P1 da `/slot` S3, chute)
+> **Explicação do Tutor:**
+> As multas de 40/60/100% são para o tributo que o ==Fisco descobre==. Se a dívida já foi ==declarada em guia informativa ou confissão==, ou se é ==IPVA==, cabe só a ==multa moratória== (a do art. 71 antes da inscrição; 25% do imposto depois). ICMS apurado em ação fiscal é justamente o caso das multas de 40/60/100%.
+>
+> > [!example]- 📊 Quadro de Confronto — punitiva × moratória
+> > | Situação | Multa |
+> > | --- | --- |
+> > | infração material descoberta pelo Fisco | 40 / 60 / 100% |
+> > | IPVA ou tributo declarado em guia ou confissão | moratória (art. 71; 25% se inscrito) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+
 > [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Taxa: renovação de alvarás e registros anuais até 31 de março; 30 de abril é do IPVA (R3 da `/revisao`)
 > **Explicação do Tutor:**
 > A regra geral da Lei 8.109/85 é ==renovar até 31 de março==. As exceções são o Título II (pela data de emissão, pedido 120 dias antes) e o Título VII (último dia útil do ano). O ==30 de abril== é o teto do IPVA: não leve uma data de uma lei para a outra.

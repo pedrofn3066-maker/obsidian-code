@@ -945,6 +945,100 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 
   C – Ajuste do CMV  35
 
+**5.3. Alocação do Preço da Transação**
+
+- **Objetivo**: alocar a cada obrigação de performance o valor que reflita a contraprestação esperada por ela (item 73). A base é o <mark>preço de venda individual</mark> (item 74), determinado no início do contrato, e o preço da transação é alocado <mark>proporcionalmente</mark> a esses preços (item 76). Com uma única obrigação de performance, os itens 76 a 86 não se aplicam (item 75). *(p. 18)*
+- ⚠️ O preço contratual ou de tabela <mark>pode ser, mas não se deve presumir que seja</mark>, o preço de venda individual; a melhor evidência é o preço observável quando o bem é vendido separadamente. *(item 77, p. 18)*
+- Não observável → estimar (item 78), por exemplo por: **avaliação de mercado ajustada**, **custo esperado mais margem** ou **abordagem residual** (esta só em condições restritas). *(item 79, p. 19)*
+- **Desconto** (soma dos preços individuais maior que a contraprestação): alocado <mark>proporcionalmente a todas</mark> as obrigações de performance, salvo evidência observável do item 82 de que pertence só a algumas. *(item 81, p. 19–20)*
+
+> [!quote]- Texto literal: CPC 47, itens 73 a 77, 79 e 81 (p. 18–20)
+> 73. O objetivo, ao alocar o preço da transação, consiste em que a entidade aloque o preço da transação a cada obrigação de performance(bem ou serviço distinto) pelo valor que reflita o valor da contraprestação à qual a entidade espera ter direito em troca da transferência dos bens ou serviços prometidos ao cliente. 74. Para atingir o objetivo de alocação, a entidade deve alocar o preço da transação a cada obrigação de performance identificada no contrato com base no preço de venda individual, de acordo com os itens 76 a 80, exceto conforme especificado nos itens 81 a 83 (para a alocação de descontos) e nos itens 84 a 86 (para a alocação de contraprestação que inclua valores variáveis). 75. Os itens 76 a 86 não serão aplicáveis, se o contrato tiver apenas uma obrigação de performance. Contudo, os itens 84 a 86 podem ser aplicados se a entidade prometer transferir uma série de bens ou serviços distintos identificados como uma única obrigação de performance de acordo com o item 22(b) e a contraprestação prometida incluir valores variáveis. Alocação com base em preço de venda individual 76. Para alocar o preço da transação a cada obrigação de performance com base no preço de venda individual, a entidade deve determinar o preço de venda individual no início do contrato do bem ou serviço distinto subjacente a cada obrigação de performance no contrato e deve alocar o preço da transação proporcionalmente a esses preços de venda individuais. 77. O preço de venda individual é o preço pelo qual a entidade venderia o bem ou o serviço prometido separadamente ao cliente. A melhor evidência do preço de venda individual é o preço observável do bem ou serviço quando a entidade vende esse bem ou serviço separadamente em circunstâncias similares e a clientes similares. O preço contratualmente declarado ou o preço de tabela do bem ou serviço pode ser (mas não se deve presumir que seja) o preço de venda individual desse bem ou serviço.
+>
+> 79. Métodos adequados para estimar o preço de venda individual de bem ou serviço incluem, entre outros, os seguintes: (a) abordagem de avaliação de mercado ajustada – a entidade pode avaliar o mercado no qual vende bens ou serviços e estimar o preço que o cliente nesse mercado estaria disposto a pagar por esses bens ou serviços. Essa abordagem pode incluir também consultar os preços dos concorrentes da entidade para bens ou serviços similares e ajustar esses preços, conforme necessário, para refletir os custos e margens da entidade; (b) abordagem do custo esperado mais margem – a entidade pode prever seus custos esperados para satisfazer à obrigação de performance e então adicionar a margem apropriada para esse bem ou serviço; (c) abordagem residual – a entidade pode estimar o preço de venda individual por referência ao preço de transação total menos a soma dos preços de venda individuais observáveis de outros bens ou serviços prometidos no contrato. Contudo, a entidade pode usar uma abordagem residual para estimar, de acordo com o item 78, o preço de venda individual de bem ou serviço somente se for atendido um dos seguintes critérios:
+>
+> 81. O cliente recebe desconto por comprar um grupo de bens ou serviços, se a soma dos preços de venda individuais desses bens ou serviços prometidos no contrato exceder a contraprestação prometida no contrato. Exceto quando a entidade tiver evidências observáveis, de acordo com o item 82, de que todo o desconto refere-se somente a uma ou mais das obrigações de performance do contrato, mas não a todas, a entidade deve alocar o desconto proporcionalmente a todas as obrigações de performance do contrato. A alocação proporcional do desconto nessas circunstâncias é uma consequência da alocação pela entidade do preço da transação a cada obrigação de performance com base nos preços de venda individuais dos bens ou serviços distintos subjacentes.
+>
+> (o item 79 continua com os critérios da abordagem residual, não transcritos aqui)
+
+> [!tip]- Lupa: alocação do preço da transação
+> **A ideia em uma frase:** o cliente paga um preço único pelo pacote, e cada entrega fica com a fatia proporcional ao seu preço de venda individual.
+>
+> **O passo a passo** — exemplo ilustrativo (sem lastro): aparelho com preço individual de 800 e garantia estendida, vendida também à parte, com preço individual de 200; o pacote sai por 900.
+> 1. Some os preços individuais: 800 + 200 = 1.000. O desconto do pacote é 100.
+> 2. Rateie o preço da transação: aparelho 900 × 800/1.000 = **720**; garantia 900 × 200/1.000 = **180**.
+> 3. Reconheça cada parte quando a obrigação for satisfeita: 720 na entrega do aparelho; os 180 da garantia ficam como passivo de contrato e viram receita ao longo da cobertura.
+>
+> **O erro clássico:** usar o preço de lista cheio (800 e 200) como receita, jogar todo o desconto num item só ou tratar a garantia vendida à parte como parte do bem (o item B29, abaixo, manda alocar preço a ela).
+
+> [!info]- Ponte
+> - "3. Definições" deste heading: a definição de preço de venda individual que o rateio usa.
+> - [[#- Operações com Receitas e Despesas Antecipadas]]: a parte recebida antes da entrega fica no passivo até ser receita.
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2336664 e #2424417 (rateio e garantia estendida), sem resposta em 05/11.
+
+**6. Garantias**
+
+- Garantia que o cliente <mark>pode comprar separadamente</mark> → serviço distinto → **obrigação de performance**, com parte do preço alocada a ela. *(item B29, p. 36)*
+- Sem essa opção → contabiliza pelo <mark>CPC 25</mark> (provisão), salvo se a garantia fornecer serviço adicional à garantia de que o produto cumpre as especificações. *(item B30, p. 36)*
+
+> [!quote]- Texto literal: CPC 47, itens B29 e B30 (p. 36)
+> B29. Se o cliente tiver a opção de comprar a garantia separadamente (por exemplo, porque a garantia é precificada ou negociada separadamente), a garantia deve ser um serviço distinto porque a entidade compromete-se a prestar o serviço ao cliente adicionalmente ao produto que tem a funcionalidade descrita no contrato. Nessas circunstâncias, a entidade deve contabilizar a garantia prometida como obrigação de performance de acordo com os itens 22 a 30 e deve alocar parte do preço da transação a essa obrigação de performance de acordo com os itens 73 a 86. B30. Se o cliente não tiver opção de comprar a garantia separadamente, a entidade deve contabilizar a garantia de acordo com o CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, salvo se a garantia prometida, ou parte dela, fornecer ao cliente serviço adicional à garantia de que o produto cumpre as especificações pactuadas.
+
+> [!info]- Ponte
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: onde vai a garantia que não é obrigação de performance.
+
+**7. Principal × Agente**
+
+- Quando outra parte participa, a entidade decide, para cada bem ou serviço especificado, se promete fornecê-lo ela mesma (**principal**) ou providenciar que outra parte o forneça (**agente**). *(item B34, p. 37)*
+- **Principal**: <mark>controla o bem ou serviço antes da transferência</mark> ao cliente. Ter a titularidade legal só um pouco antes de transferi-la não basta; o principal pode subcontratar a execução. *(item B35, p. 37)*
+- **Agente**: não controla o bem antes da transferência e reconhece como receita <mark>só a taxa ou comissão</mark>, que pode ser o líquido depois de pagar a outra parte. *(item B36, p. 38)*
+- **Indicadores de controle** (item B37, p. 38): (a) é o responsável primário pelo cumprimento da promessa; (b) tem risco de estoque; (c) tem critério para fixar o preço. ⚠️ O próprio B37(c) ressalva que o agente também pode ter alguma liberdade de preço.
+
+> [!quote]- Texto literal: CPC 47, itens B34 a B37 (p. 37–38)
+> B34. Quando outra parte estiver envolvida no fornecimento de bens ou serviços ao cliente, a entidade deve determinar se a natureza de sua promessa é uma obrigação de performance para fornecer os próprios bens ou serviços específicos (ou seja, a entidade é principal) ou para organizar para que esses bens ou serviços sejam fornecidos por outra parte (ou seja, a entidade é agente). A entidade deve determinar se ela é o principal ou o agente para cada bem ou serviço específico prometido ao cliente. O bem ou serviço especifico é um bem ou serviço distinto (ou conjunto distinto de bens ou serviços) a ser fornecido para o cliente (ver itens 27 a 30). Se o contrato com o cliente incluir mais de um bem ou serviço especificado, a entidade pode ser o principal para alguns bens ou serviços especificados e o agente para outros. B34A. Para determinar a natureza do seu compromisso (como descrito no item B34), a entidade deve: (a) identificar os produtos ou serviços especificados a serem fornecidos para o cliente (que, por exemplo, pode ser o direito sobre bem ou serviço a ser prestado por outra parte (ver item 26); e (b) avaliar se ela controla (como descrito no item 33) cada bem ou serviço antes que o bem ou serviço especificado seja transferido para o cliente.
+>
+> B35. A entidade é principal se ela controlar o bem ou o serviço especificado antes que o bem ou o serviço seja transferido ao cliente. Contudo, a entidade não necessariamente controla o bem especificado se a entidade obtiver a titularidade legal para aquele bem somente um pouco antes que a titularidade legal seja transferida ao cliente. A entidade que seja principal pode satisfazer à obrigação de performance para fornecer o bem ou o serviço, especificado por si mesma, ou pode contratar outra parte (por exemplo, subcontratada) para satisfazer a totalidade ou parte da obrigação de performance em seu nome.
+>
+> B36. A entidade é agente se a obrigação de performance da entidade for providenciar o fornecimento de bens ou serviços especificados por outra parte. A entidade, que é o agente, não controla o bem ou o serviço especificado fornecido pela outra parte antes que o bem ou o serviço seja transferido ao cliente. Quando (ou como) a entidade, que seja agente, satisfizer à obrigação de performance, ela deve reconhecer a receita equivalente ao valor de qualquer taxa ou comissão sobre a qual espera ter direito por providenciar que a outra parte forneça seus bens ou serviços especificados, que serão fornecidos por essa outra parte. A taxa ou a comissão da entidade pode ser o valor líquido da contraprestação que a entidade retiver após pagar à outra parte a contraprestação recebida pelos bens ou serviços a serem fornecidos por essa outra parte.
+>
+> B37. Os indicadores de que a entidade controla o bem ou o serviço especificado, antes de ser transferido ao cliente (e é, por conseguinte, o principal (ver item B35)), incluem, mas não estão limitados a, o seguinte: (a) a entidade é a responsável primária para o cumprimento do compromisso de fornecer o bem ou serviço especificado. Isso normalmente inclui a responsabilidade para a aceitabilidade do bem ou serviço especificado (por exemplo, a responsabilidade primária pelo bem ou serviço, atendendo às especificações do cliente). Se a entidade é a responsável primária para o cumprimento do compromisso de fornecer o bem ou serviço especificado, isso pode indicar que a outra parte, envolvida no fornecimento do bem ou serviço especificado, está agindo em nome da entidade; (b) a entidade tem risco de estoque antes que o bem ou o serviço especificado tenha sido transferido ao cliente; ou após a transferência do controle ao cliente (por exemplo, se o cliente tem o direito de retorno). Por exemplo, se a entidade obtém ou compromete-se a obter o bem ou o serviço especificado antes de obter o contrato com o cliente, que pode indicar que a entidade tem a capacidade de dirigir a utilização do (e obter substancialmente todos os benefícios remanescentes) bem ou serviço antes de ele ser transferido ao cliente; (c) a entidade tem critério para determinação do preço para o bem ou serviço especificado. Estabelecer o preço que o cliente paga pelo bem ou serviço especificado pode indicar que a entidade tem a capacidade de dirigir o uso desse bem ou serviço e obter substancialmente todos os benefícios restantes. No entanto, o agente pode ter liberdade para estabelecer os preços em alguns casos. Por exemplo, o agente pode ter alguma flexibilidade na fixação dos preços, a fim de gerar receitas adicionais de seu serviço de organizar bens ou serviços a serem fornecidos por outras partes para os clientes.
+
+> [!tip]- Lupa: principal ou agente?
+> **A ideia em uma frase:** a receita bruta fica com quem controla o bem antes de o cliente recebê-lo; quem só intermedeia fatura a comissão.
+>
+> **O passo a passo** — exemplo ilustrativo (sem lastro): plataforma vende por 100 um produto de terceiro e repassa 85 ao fornecedor.
+> 1. Pergunte quem controla o produto antes da entrega.
+> 2. Confira os indicadores do B37: quem responde pelo produto perante o cliente, quem carrega o risco de estoque, quem fixa o preço.
+> 3. Se a plataforma é agente, a receita é **15** (a comissão). Se é principal (estoque próprio, responde pelo produto, fixa o preço), a receita é **100** e o custo é 85.
+>
+> **O erro clássico:** inverter os papéis, somar a receita bruta nos dois lados ou tomar um indicador isolado (por exemplo, fixar preço) como prova de que a entidade é principal.
+
+> [!info]- Ponte
+> - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: a receita bruta do presumido inclui "o resultado auferido nas operações de conta alheia".
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2266737, sem resposta em 05/11.
+
+**8. Passivo e Ativo de Contrato (apresentação)**
+
+- Cliente paga (ou o direito à contraprestação fica incondicional) **antes** da transferência → <mark>passivo de contrato</mark>, quando o pagamento é feito ou devido, o que ocorrer antes. *(item 106, p. 24)*
+- A entidade cumpre **antes** de o cliente pagar → <mark>ativo de contrato</mark>, excluídos os valores apresentados como recebível. *(item 107, p. 24)*
+
+> [!quote]- Texto literal: CPC 47, itens 106 e 107 (p. 24)
+> 106. Se o cliente pagar a contraprestação ou a entidade tiver direito ao valor da contraprestação que seja incondicional (ou seja, recebível), antes que a entidade transfira o bem ou serviço ao cliente, a entidade deve apresentar o contrato como passivo de contrato quando o pagamento for efetuado ou o pagamento for devido (o que ocorrer antes). Passivo de contrato é a obrigação da entidade de transferir bens ou serviços ao cliente, em relação aos quais a entidade recebeu a contraprestação do cliente ou o valor da contraprestação for devido pelo cliente. 107. Se a entidade concluir o desempenho por meio da transferência de bens ou serviços ao cliente antes que o cliente pague a contraprestação, ou antes que o pagamento seja devido, a entidade deve apresentar o contrato como ativo de contrato, excluindo quaisquer valores apresentados como recebível. Ativo de contrato é um direito da entidade à contraprestação em troca de bens ou serviços que a entidade transferiu ao cliente. A entidade deve avaliar um ativo de contrato quanto à redução ao valor recuperável de acordo com o CPC 48. A redução ao valor recuperável de ativo de contrato deve ser mensurada, apresentada e divulgada da mesma forma que um ativo financeiro que esteja dentro do alcance do CPC 48 (ver também item 113(b)).
+
+> [!info]- Ponte
+> - [[#- Operações com Receitas e Despesas Antecipadas]]: o adiantamento de cliente é o passivo de contrato na linguagem do CPC 47.
+
+**9. Divulgação**
+
+- Divulgar, salvo se já apresentados separadamente na demonstração do resultado abrangente: (a) a receita de contratos com clientes, <mark>separada das outras fontes de receita</mark>; (b) as perdas por redução ao valor recuperável sobre recebíveis ou ativos de contrato, separadas das de outros contratos. *(item 113, p. 25)*
+
+> [!quote]- Texto literal: CPC 47, item 113 (p. 25)
+> 113. A entidade deve divulgar todos os valores a seguir para o período de relatório a menos que esses valores sejam apresentados separadamente na demonstração do resultado abrangente de acordo com outros pronunciamentos: (a) receitas reconhecidas de contratos com clientes, as quais a entidade divulga separadamente de suas outras fontes de receitas; e (b) quaisquer perdas por redução ao valor recuperável reconhecidas (de acordo com o CPC 48) sobre quaisquer recebíveis ou ativos de contrato provenientes de contratos da entidade com clientes, as quais a entidade deve divulgar separadamente das perdas por redução ao valor recuperável de outros contratos.
+
+> [!info]- Ponte
+> - [[#- Demonstração do Resultado Abrangente (DRA); e]]: a demonstração que dispensa a divulgação quando já separa a receita.
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2448038 (a banca troca a demonstração por DFC, DVA ou DMPL).
+
 
 # Bloco B:
 
@@ -1494,8 +1588,10 @@ C - Receita IR Diferido  3.40
 
 - **IRPJ a recuperar (corrente)** → Ativo **circulante**
 - **IR Diferido (ativo fiscal diferido)** → Ativo **não circulante** (sempre)
-CPC 32, item 56: 
-“Os ativos e passivos fiscais diferidos devem ser classificados como não circulantes nas demonstrações contábeis.”
+
+> [!warning]- Citação corrigida em 05/11/2026
+> A nota citava aqui, como "CPC 32, item 56", a frase "Os ativos e passivos fiscais diferidos devem ser classificados como não circulantes nas demonstrações contábeis." No CPC 32 (Revisão 12) o item 56 trata da revisão e redução do ativo diferido (ver "Reconhecimento do ativo fiscal diferido", abaixo), e essa frase não aparece no pronunciamento. A regra do não circulante está atribuída ao CPC 26 em [[#- Apresentação das Demonstrações Contábeis (CPC 26);]], que não foi conferido nesta absorção.
+
 
 **Adições ao Lucro Real (LALUR)** — despesa considerada na DRE mas indedutível para fins fiscais é adição; receita não considerada na DRE mas tributável no período também é adição. Compõem adições ao lucro antes do IR (contábil):
 - despesas com multas;
@@ -1512,6 +1608,299 @@ CPC 32, item 56:
 **Lucros de filial/sucursal no exterior** — pelo Decreto nº 9.580/2018 (RIR), art. 446, § 3º, os lucros apurados por filial ou sucursal no exterior são considerados **disponibilizados para a empresa no País na data do balanço em que foram apurados** (regime de bases universais).
 
 **Presunção de omissão de receita** — art. 293 do RIR (Decreto nº 9.580/2018) caracteriza omissão no registro de receita, ressalvada a prova de improcedência pelo contribuinte, quando há: saldo credor de caixa; falta de escrituração de pagamentos efetuados; ou manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada. A lógica: se um passivo já foi liquidado (ou não pode ser comprovado), presume-se que houve entrada de recursos correspondente — e se essa entrada não está registrada, a receita pode não ter sido declarada.
+
+**Conceitos do CPC 32 (Revisão 12)**
+
+- **Tributo corrente**: tributo devido (recuperável) sobre o lucro tributável (prejuízo fiscal) do período. **Passivo fiscal diferido**: tributo devido em período futuro sobre <mark>diferenças temporárias tributáveis</mark>. **Ativo fiscal diferido**: tributo recuperável no futuro por (a) <mark>diferenças temporárias dedutíveis</mark>, (b) prejuízos fiscais não utilizados e (c) créditos fiscais não utilizados. *(CPC 32, item 5, p. 3)*
+- **Diferença temporária** = valor contábil do ativo ou passivo − sua **base fiscal**. Tributável: gera valores tributáveis no futuro, quando o valor contábil é recuperado ou liquidado; dedutível: gera valores dedutíveis no futuro. *(item 5, p. 4)*
+- **Base fiscal de um ativo**: o valor que será dedutível para fins fiscais quando a entidade recuperar o valor contábil; se os benefícios não forem tributáveis, a base fiscal é igual ao valor contábil. *(item 7, p. 4)*
+
+> [!quote]- Texto literal: CPC 32, itens 5 e 7 (Revisão 12, p. 3–4)
+> Tributo corrente é o valor do tributo devido (recuperável) sobre o lucro tributável (prejuízo fiscal) do período. Passivo fiscal diferido é o valor do tributo sobre o lucro devido em período futuro relacionado às diferenças temporárias tributáveis. Ativo fiscal diferido é o valor do tributo sobre o lucro recuperável em período futuro relacionado a: (a) diferenças temporárias dedutíveis; (b) compensação futura de prejuízos fiscais não utilizados; e (c) compensação futura de créditos fiscais não utilizados. Diferença temporária é a diferença entre o valor contábil de ativo ou passivo no balanço e sua base fiscal. As diferenças temporárias podem ser tanto: (a) diferença temporária tributável, a qual é a diferença temporária que resulta em valores tributáveis para determinar o lucro tributável (prejuízo fiscal) de períodos futuros quando o valor contábil de ativo ou passivo é recuperado ou liquidado; ou (b) diferença temporária dedutível, a qual é a diferença temporária que resulta em valores que são dedutíveis para determinar o lucro tributável (prejuízo fiscal) de futuros períodos quando o valor contábil do ativo ou passivo é recuperado ou liquidado. Base fiscal de ativo ou passivo é o valor atribuído àquele ativo ou passivo para fins fiscais.
+>
+> 7. A base fiscal de um ativo é o valor que será dedutível para fins fiscais contra quaisquer benefícios econômicos tributáveis que fluirão para a entidade quando ela recuperar o valor contábil desse ativo. Se aqueles benefícios econômicos não serão tributáveis, a base fiscal do ativo é igual ao seu valor contábil.
+
+**Quando nasce passivo e quando nasce ativo fiscal diferido**
+
+- <mark>Passivo fiscal diferido: reconhecido para todas as diferenças temporárias tributáveis</mark>, salvo o que advém do reconhecimento inicial do goodwill ou de ativo/passivo em transação que não é combinação de negócios e não afeta nem o lucro contábil nem o tributável. *(item 15, p. 6)*
+- <mark>Ativo fiscal diferido: reconhecido na medida em que seja provável lucro tributável</mark> contra o qual a diferença dedutível possa ser usada, com a mesma exceção do reconhecimento inicial. *(item 24, p. 11)*
+- Ativo com valor contábil acima da base fiscal → diferença **tributável** → passivo (item 16, p. 6–7). Passivo cuja liquidação será dedutível no futuro, ou ativo com valor contábil abaixo da base fiscal → diferença **dedutível** → ativo (item 25, p. 11–12).
+
+Casos do PDF:
+
+| Situação | Diferença | Resultado | Item (p.) |
+| --- | --- | --- | --- |
+| Depreciação **fiscal acelerada** (mais rápida que a contábil) | tributável | <mark>passivo</mark> fiscal diferido | 17(b) (p. 7) |
+| Depreciação fiscal **menos rápida** que a contábil | dedutível | ativo fiscal diferido | 17(b) (p. 7) |
+| Receita de juros por competência, tributada só no recebimento | tributável | passivo | 17(a) (p. 7) |
+| Custos de desenvolvimento capitalizados na contabilidade e deduzidos no fisco quando incorridos | tributável | passivo | 17(c) (p. 7–8) |
+| **Provisão** para garantia de produto, dedutível só quando paga | dedutível | <mark>ativo</mark> fiscal diferido | 25 (p. 12) |
+| Benefícios de **aposentadoria**, deduzidos no fisco só quando pagos | dedutível | ativo | 26(a) (p. 12) |
+| Gastos com **pesquisa**: despesa contábil já, dedução fiscal depois | dedutível | ativo | 26(b) (p. 12) |
+
+⚠️ A banca troca as colunas: provisão lida como passivo diferido e depreciação acelerada lida como ativo. *(caderno C07, [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]])*
+
+> [!quote]- Texto literal: CPC 32, itens 15, 16 (exemplo), 17, 24, 25 e 26(a)–(b) (p. 6–12)
+> 15. Um passivo fiscal diferido deve ser reconhecido para todas as diferenças temporárias tributáveis, exceto o passivo fiscal diferido que advenha de: (a) reconhecimento inicial de ágio derivado da expectativa de rentabilidade futura (goodwill); ou (b) reconhecimento inicial de ativo ou passivo em transação que: (i) não é combinação de negócios; e (ii) no momento da transação, não afeta nem o lucro contábil nem o lucro tributável (prejuízo fiscal). Entretanto, para diferenças temporárias tributáveis relacionadas a investimentos em controladas, filiais e coligadas, e interesses em empreendimentos sob controle conjunto, um passivo fiscal diferido deve ser reconhecido de acordo com o item 39.
+>
+> Um ativo que tenha custado $ 150 está com o valor contábil de $ 100, por ter sido depreciado contabilmente em $ 50. Mas a depreciação acumulada para fins fiscais é $ 90 e a alíquota do tributo sobre o lucro é de 25%. A base fiscal do ativo é $ 60 (custo de $ 150 menos a depreciação fiscal acumulada de $ 90). Para recuperar o valor contábil de $ 100, a entidade deve obter renda tributável de $ 100, mas somente poderá deduzir a depreciação para fins fiscais de $ 60. Consequentemente, a entidade pagará tributos sobre o lucro no valor de $ 10 ($ 40 a 25%) quando ela recuperar o valor contábil do ativo.
+>
+> 17. Algumas diferenças temporárias surgem quando a receita ou a despesa está incluída no lucro contábil em um período, mas vai ser incluída no lucro tributável em um período diferente. Essas diferenças temporárias são geralmente descritas como diferenças temporárias. Os exemplos a seguir são de diferenças temporárias desse tipo, as quais são diferenças temporárias tributáveis e que, portanto, resultam em passivo fiscal diferido: (a) a receita de juros está incluída no lucro contábil em base proporcional ao tempo, mas em alguns países pode ser incluída no lucro tributável quando o dinheiro é recebido. A base fiscal de qualquer conta a receber reconhecida no balanço patrimonial relacionada a essa receita é zero porque as receitas não afetam o lucro tributável até que o dinheiro seja recebido; (b) a depreciação usada para determinar o lucro tributável (prejuízo fiscal) pode diferir daquela usada para determinar o lucro contábil. A diferença temporária é a diferença entre o valor contábil do ativo e sua base fiscal, a qual é o custo original do ativo menos todas as deduções referentes àquele ativo permitidas pelas autoridades tributárias para determinar o lucro tributável dos períodos corrente e anteriores. A diferença temporária tributável surge, e resulta em passivo fiscal diferido, quando a depreciação para fins fiscais é acelerada (se a depreciação para fins fiscais é menos rápida do que a depreciação contábil, a diferença temporária surge e resulta em ativo fiscal diferido); e (c) os custos de desenvolvimento podem ser capitalizados e amortizados em períodos futuros para determinar o lucro contábil, mas às vezes podem ser deduzidos para determinar o lucro tributável no período em que eles são incorridos. Esses custos de desenvolvimento possuem base fiscal zero, já que eles foram deduzidos na apuração do lucro tributável. A diferença temporária é a diferença entre o valor contábil dos custos de desenvolvimento e sua base fiscal zero.
+>
+> 24. O ativo fiscal diferido deve ser reconhecido para todas as diferenças temporárias dedutíveis na medida em que seja provável a existência de lucro tributável contra o qual a diferença temporária dedutível possa ser utilizada, a não ser que o ativo fiscal diferido surja do reconhecimento inicial de ativo ou passivo na transação que: (a) não é uma combinação de negócios; e (b) no momento da transação não afeta nem o lucro contábil nem o lucro tributável (prejuízo fiscal). Entretanto, para diferenças temporárias dedutíveis associadas com investimentos em controladas, filiais e coligadas, e interesses em empreendimentos sob controle conjunto, o ativo fiscal diferido deve ser reconhecido de acordo com o item 44.
+>
+> 25. É inerente ao reconhecimento de um passivo que o valor contábil seja liquidado em períodos futuros por meio de saída de recursos da entidade que incorporam benefícios econômicos. Quando os recursos fluem da entidade, parte ou todos os seus valores podem ser dedutíveis para determinar o lucro tributável de um período posterior ao período no qual o passivo é reconhecido. Nesses casos, existe a diferença temporária entre o valor contábil do passivo e sua base fiscal. Consequentemente, surge o ativo fiscal diferido relativo ao tributo sobre os lucros o qual será recuperável nos períodos futuros quando aquela parte do passivo for dedutível para determinar o lucro tributável. Similarmente, se o valor contábil do ativo é menor do que a sua base fiscal, a diferença dá margem a um ativo fiscal diferido decorrente dos tributos sobre o lucro que devem ser recuperáveis em períodos futuros. Exemplo A entidade reconhece o passivo de $ 100 relativo à provisão para gastos com garantia de produto. Para fins fiscais, os gastos de garantia de produto não são dedutíveis até que a entidade pague as reclamações. A alíquota do tributo é de 25%. A base fiscal do passivo é zero (valor contábil de $ 100, menos o valor que será dedutível para fins fiscais relacionado àquele passivo em períodos futuros). Ao liquidar o passivo pelo seu valor contábil, a entidade reduz seu lucro tributável futuro no valor de $ 100 e, consequentemente, reduz seus futuros pagamentos de tributos em $ 25 ($ 100 a 25%). A diferença entre o valor contábil de $ 100 e a base fiscal de zero é a diferença temporária dedutível de $ 100. Portanto, a entidade reconhece o ativo fiscal diferido de $ 25 ($ 100 a 25%) desde que seja provável que a entidade venha a obter lucro tributável suficiente nos períodos futuros para se beneficiar da redução dos pagamentos de tributos.
+>
+> 26. O que segue são exemplos de diferenças temporárias dedutíveis que resultam em ativos fiscais diferidos: (a) despesas com benefícios de aposentadoria podem ser deduzidas para determinar o lucro contábil na medida em que o serviço é prestado pelo empregado, mas deduzidas para determinar lucro tributável somente quando as contribuições são pagas para um fundo constituído pela entidade ou os benefícios de aposentadoria são pagos pela entidade. Existe uma diferença temporária entre o valor contábil do passivo e a sua base fiscal; em geral, a base fiscal do passivo é zero. Tal diferença temporária dedutível resulta em um ativo fiscal diferido, já que benefícios econômicos irão fluir para a entidade na forma de dedução dos lucros tributáveis quando as contribuições ou os benefícios de aposentadoria forem pagos; (b) os gastos com pesquisa devem ser reconhecidos como despesa para determinar o lucro contábil no período em que são incorridos, mas podem não ser dedutíveis para determinar o lucro tributável (prejuízo fiscal) até um período posterior. A diferença entre a base fiscal dos gastos com pesquisa, que é o valor que as autoridades tributárias permitem como dedução nos períodos futuros, e o valor contábil de zero é a diferença temporária dedutível que resulta em ativo fiscal diferido;
+>
+> (o item 26 continua com as alíneas (c) e (d), sobre combinação de negócios e ativos ao valor justo, não transcritas aqui)
+
+> [!tip]- Lupa: ativo ou passivo fiscal diferido?
+> **A ideia em uma frase:** o diferido registra hoje o tributo que a diferença entre contabilidade e fisco vai gerar (passivo) ou poupar (ativo) quando se desfizer.
+>
+> **O passo a passo:**
+> 1. Ache a base fiscal do item (o que o fisco ainda deixa deduzir, ou o que já tributou).
+> 2. Compare com o valor contábil. Ativo contábil maior que a base → no futuro o lucro tributável será maior → **passivo**. Passivo contábil cuja liquidação o fisco só deduz depois (base zero) → no futuro o lucro tributável será menor → **ativo**.
+> 3. Multiplique a diferença pela alíquota.
+> 4. No ativo, confira se o lucro tributável futuro é provável; sem isso, não reconhece.
+>
+> Exemplos do PDF: máquina com custo de $ 150, valor contábil de $ 100 e depreciação fiscal acumulada de $ 90 → base fiscal de $ 60 → diferença tributável de $ 40 × 25% = **passivo de $ 10** (item 16, p. 7). Provisão de garantia de $ 100 com base fiscal zero → diferença dedutível de $ 100 × 25% = **ativo de $ 25**, se for provável lucro suficiente (item 25, p. 12).
+>
+> **O erro clássico:** olhar só para "despesa" e "provisão" e concluir passivo. A provisão já é um passivo contábil, mas o tributo que ela gera é um **ativo**: o fisco vai deixar deduzir depois. Depreciação acelerada é o contrário: o fisco deduziu antes, e o tributo vem depois, então é **passivo**. O exemplo de LAIR no topo deste heading mostra a provisão adicionada hoje e o ativo diferido de 3.400.
+
+> [!info]- Ponte
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a provisão do CPC 25 é o caso típico de diferença dedutível que gera ativo diferido.
+> - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: a adição no LALUR é o lado fiscal da diferença temporária.
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: errou #2292812 e #2709590 em 05/11 (provisão × depreciação acelerada).
+
+**Reconhecimento do ativo fiscal diferido e prejuízos fiscais**
+
+- Só reconhece quando for <mark>provável</mark> que haja lucros tributáveis contra os quais as diferenças dedutíveis possam ser usadas. *(item 27, p. 13)*
+- Prejuízos fiscais e créditos não utilizados seguem o mesmo critério, mas ⚠️ <mark>a existência de prejuízos fiscais não utilizados é forte evidência de que lucros tributáveis futuros podem não estar disponíveis</mark>. Com histórico de perdas recentes, só reconhece com diferenças tributáveis suficientes ou <mark>outras evidências convincentes</mark>. *(itens 34 e 35, p. 16)*
+- Critérios de probabilidade (item 36, p. 16): (a) diferenças tributáveis suficientes na mesma autoridade e entidade; (b) lucro tributável provável antes que os prejuízos expirem; (c) prejuízos de causas identificáveis improváveis de se repetir; (d) oportunidades de planejamento tributário.
+- Ativo **não reconhecido** é reavaliado ao fim de cada período e passa a ser reconhecido quando o lucro futuro se torna provável. *(item 37, p. 17)*
+- Ativo **reconhecido** é revisado ao fim de cada período e <mark>reduzido</mark> quando o lucro suficiente deixa de ser provável; a redução é revertida se voltar a ser provável. *(item 56, p. 25)*
+- O valor do diferido muda mesmo sem mudar a diferença temporária quando muda a alíquota ou a lei, a avaliação de recuperabilidade ou a forma esperada de recuperação; o efeito vai ao **resultado**, salvo item reconhecido fora dele. *(item 60, p. 26)*
+- Divulgação: valor do ativo diferido e natureza da evidência quando o uso depende de lucros futuros além das reversões existentes e houve prejuízo no período corrente ou no anterior. *(item 82, p. 33)*
+
+> [!quote]- Texto literal: CPC 32, itens 27, 34 a 37, 56, 60 e 82 (p. 13–33)
+> 27. A reversão das diferenças temporárias dedutíveis resulta em deduções para determinar os lucros tributáveis em períodos futuros. Entretanto, os benefícios econômicos na forma de reduções em pagamentos de tributos fluirão para a entidade somente se ela obtiver lucros tributáveis suficientes contra os quais as deduções possam ser compensadas. Portanto, a entidade deve reconhecer os ativos fiscais diferidos somente quando for provável que venham a estar disponíveis lucros tributáveis contra os quais as diferenças temporárias dedutíveis possam ser utilizadas.
+>
+> 34. Um ativo fiscal diferido deve ser reconhecido para o registro de prejuízos fiscais não utilizados e créditos fiscais não utilizados na medida em que seja provável que estarão disponíveis lucros tributáveis futuros contra os quais os prejuízos fiscais não utilizados e créditos fiscais não utilizados possam ser utilizados. 35. Os critérios para reconhecer ativos fiscais diferidos advindos do registro de prejuízos fiscais e créditos fiscais não utilizados são os mesmos critérios para reconhecer ativos fiscais diferidos advindos de diferenças temporárias dedutíveis. Entretanto, a existência de prejuízos fiscais não utilizados é uma forte evidência de que futuros lucros tributáveis podem não estar disponíveis. Portanto, quando a entidade tem um histórico de perdas recentes, ela deve reconhecer ativo fiscal diferido advindo de prejuízos fiscais ou créditos fiscais não utilizados somente na medida em que tenha diferenças temporárias tributáveis suficientes ou existam outras evidências convincentes de que haverá disponibilidade de lucro tributável suficiente para compensação futura dos prejuízos fiscais ou créditos fiscais não utilizados. Nessas circunstâncias, o item 82 exige divulgação do valor do ativo fiscal diferido e a natureza da evidência que comprova o seu reconhecimento. 36. A entidade deve considerar os seguintes critérios para avaliar a probabilidade de que haverá disponibilidade de lucro tributável, contra o qual os prejuízos fiscais ou créditos fiscais não utilizados possam ser utilizados: (a) se a entidade tem diferenças temporárias tributáveis suficientes relacionadas com a mesma autoridade tributária e a mesma entidade tributável que resultarão em valores tributáveis contra os quais os prejuízos fiscais ou créditos fiscais não utilizados podem ser utilizados antes que expirem; (b) se for provável que a entidade terá lucros tributáveis antes que os prejuízos fiscais ou créditos fiscais não utilizados expirem; (c) se os prejuízos fiscais não utilizados resultarem de causas identificáveis que são improváveis de ocorrer novamente; e (d) se estiverem disponíveis para a entidade oportunidades de planejamento tributário (ver item 30) que criarão lucro tributável no período em que prejuízos fiscais ou créditos fiscais não utilizados possam ser utilizados. Na medida em que não for provável que estará disponível lucro tributável contra o qual prejuízos fiscais ou créditos fiscais não utilizados sejam utilizados, o ativo fiscal diferido não deve ser reconhecido.
+>
+> 37. Ao final de cada período de apresentação das demonstrações contábeis, a entidade deve reavaliar os ativos fiscais diferidos não reconhecidos. A entidade reconhece um ativo fiscal diferido não reconhecido previamente na medida em que se torna provável que lucros tributáveis futuros permitirão que o ativo fiscal diferido seja recuperado.
+>
+> 56. O valor contábil do ativo fiscal diferido deve ser revisado ao final de cada período de reporte. A entidade deve reduzir o valor contábil do ativo fiscal diferido na medida em que não seja mais provável que lucro tributável suficiente estará disponível para permitir que o benefício de parte ou de todo aquele ativo fiscal diferido possa ser utilizado. Qualquer redução do ativo fiscal diferido deve ser revertida na medida em que se torne provável que lucro tributável suficiente estará disponível.
+>
+> 60. O valor contábil de ativos e passivos fiscais diferidos pode ser alterado, mesmo que não exista nenhuma alteração no valor das diferenças temporárias relacionadas. Isso pode resultar, por exemplo, de: (a) alteração nas alíquotas do tributo ou na legislação fiscal; (b) avaliação da recuperabilidade dos ativos fiscais diferidos; ou (c) alteração na maneira esperada de recuperação de ativo. O tributo diferido resultante é reconhecido no resultado, exceto quando ele estiver relacionado a itens previamente reconhecidos fora do resultado (ver item 63).
+>
+> 82. A entidade deve divulgar o valor do ativo fiscal diferido e a natureza da evidência que comprova o seu reconhecimento, quando: (a) a utilização do ativo fiscal diferido depende de lucros futuros tributáveis superiores aos lucros advindos da reversão de diferenças temporárias tributáveis existentes; e (b) a entidade tenha sofrido prejuízo quer no período corrente quer no período precedente na jurisdição fiscal com o qual o ativo fiscal diferido está relacionado.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]: o lado fiscal do prejuízo (trava dos 30% por período).
+> - [[#- Ativo Realizável a Longo Prazo - ARLP;]]: o crédito tributário sobre prejuízo fiscal já registrado na nota.
+> - [[#- Políticas, erros e estimativas contábeis (CPC 23);]]: o quadro de mudança de estimativa × erro × política, cobrado junto com a recuperabilidade.
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2558379 (projeção que falha repetidamente × evidência convincente), sem resposta em 05/11.
+
+**Mensuração**
+
+- Ativos e passivos diferidos são mensurados pelas <mark>alíquotas esperadas para o período de realização ou liquidação</mark>, com base nas alíquotas e na lei <mark>em vigor ao final do período</mark> reportado. *(item 47, p. 19)*
+- Alíquotas diferentes por faixa de lucro → usa as <mark>alíquotas médias</mark> esperadas nos períodos de reversão. *(item 49, p. 19)*
+
+> [!quote]- Texto literal: CPC 32, itens 47 e 49 (p. 19)
+> 47. Os ativos e passivos fiscais diferidos devem ser mensurados pelas alíquotas que se espera que sejam aplicáveis no período quando for realizado o ativo ou liquidado o passivo, com base nas alíquotas (e legislação fiscal) que estejam em vigor ao final do período que está sendo reportado.
+>
+> 49. Quando diferentes alíquotas de tributos se aplicam a diferentes níveis de lucro tributável, os ativos e passivos fiscais diferidos devem ser mensurados utilizando-se as alíquotas médias que se espera sejam aplicadas ao lucro tributável (prejuízo fiscal) dos períodos nos quais se espera que as diferenças temporárias sejam revertidas.
+
+> [!info]- Ponte
+> - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: o adicional de 10% do IRPJ é um caso de alíquota por faixa de lucro.
+
+### Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)
+- [ ] status [dom:: 0] [peso:: 3]
+
+> [!warning]- Vigência não conferida
+> Fonte: capítulo XIII do Perguntas e Respostas IRPJ 2019 da RFB, "arquivo atualizado até 31/12/2018". Alterações posteriores (inclusive nos percentuais de presunção) não foram conferidas. A CSLL não está neste capítulo: a alíquota de 9% cobrada no caderno C07 ficou sem lastro.
+
+**Quem pode optar e como**
+
+- Pode optar a PJ com <mark>receita total no ano anterior de até R$ 78.000.000,00</mark> (ou R$ 6.500.000,00 × meses em atividade, se menos de 12) e que não seja obrigada ao lucro real. *(perg. 004, p. 3)*
+- Passar do limite no curso do ano **não** muda o regime naquele ano; obriga ao lucro real no ano seguinte. *(perg. 008, p. 7)*
+- Obrigadas ao lucro real (perg. 009, p. 8): receita acima do limite; bancos, financeiras, corretoras, arrendamento mercantil, cooperativas de crédito, seguradoras, capitalização e previdência aberta; lucros, rendimentos ou ganhos de capital do exterior; quem usufrui de isenção ou redução do IR; quem recolheu por estimativa no ano; <mark>factoring</mark>; securitização. Também não podem optar: SPE do Simples; atividades imobiliárias enquanto houver custo orçado de operações não concluídas (p. 8–9).
+- Opção: pagamento da 1ª quota ou quota única do 1º período, <mark>definitiva para todo o ano-calendário</mark> (perg. 003, p. 2); a mudança no ano só é admitida para o lucro arbitrado (perg. 010, p. 9). Apuração <mark>trimestral</mark>: 31/3, 30/6, 30/9 e 31/12. *(perg. 002, p. 2)*
+
+> [!quote]- Texto literal: Perguntas e Respostas IRPJ 2019, cap. XIII, pergs. 002 a 004 e 008 a 010 (p. 2–9)
+> O imposto de renda com base no lucro presumido é determinado por períodos de apuração trimestrais, encerrados em 31 de março, 30 de junho, 30 de setembro e 31 de dezembro de cada ano-calendário.
+>
+> Via de regra, a opção é manifestada com o pagamento da primeira quota ou quota única do imposto devido correspondente ao primeiro período de apuração de cada anocalendário, sendo considerada definitiva para todo o ano-calendário.
+>
+> Podem optar as pessoas jurídicas: a) cuja receita total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses em atividade no anocalendário anterior, quando inferior a 12 (doze) meses. b) que não estejam obrigadas à tributação pelo lucro real em função da atividade exercida ou da sua constituição societária ou natureza jurídica.
+>
+> Não, tendo em vista que o limite para opção pelo lucro presumido é verificado em relação à receita total do ano-calendário anterior. Quando a pessoa jurídica ultrapassar o limite legal em algum período de apuração dentro do próprio ano-calendário, tal fato não implica necessariamente mudança do regime de tributação, podendo continuar sendo tributada com base no lucro presumido dentro deste mesmo ano. Contudo, automaticamente, estará obrigada à apuração do lucro real no ano-calendário subsequente, independentemente do valor da receita total que for auferida naquele ano.
+>
+> Aquelas pessoas jurídicas que, por determinação legal, estão obrigadas à apuração do lucro real, a seguir: a) cuja receita total, no ano-calendário anterior, tenha excedido o limite de R$ 78.000.000,00 (setenta e oito milhões de reais) ou de R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses do período, quando inferior a 12 (doze) meses. b) cujas atividades sejam de bancos comerciais, bancos de investimentos, bancos de desenvolvimento, caixas econômicas, sociedades de crédito, financiamento e investimento, sociedades de crédito imobiliário, sociedades corretoras de títulos e valores mobiliários, empresas de arrendamento mercantil, cooperativas de crédito, empresas de seguro privado e de capitalização e entidades de previdência privada aberta; c) que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior; d) que, autorizadas pela legislação tributária, queiram usufruam de benefícios fiscais relativos à isenção ou redução do imposto de renda; e) que, no decorrer do ano-calendário, tenham efetuado o recolhimento mensal pelo regime de estimativa, na forma prevista no art. 32 da IN RFB nº 1.700, de 2017; f) que explorem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring); g) que explorem as atividades de securitização de créditos imobiliários, financeiros e do agronegócio; e h) as pessoas jurídicas que explorem as atividades de compra de direitos creditórios, ainda que se destinem à formação de lastro de valores mobiliários (securitização)
+>
+> Também, não poderão optar pelo regime do lucro presumido: a) as microempresas e empresas de pequeno porte do Simples Nacional constituídas como Sociedade de Propósito Específica - SPE, nos termos do artigo 56 da Lei Complementar nº 123/2006; b) as pessoas jurídicas que exerçam as atividades de construção, incorporação, compra e venda de imóveis, enquanto não concluídas as operações imobiliárias para as quais haja registro de custo orçado;
+>
+> Como regra, não há a possibilidade de mudança. A opção pela tributação com base no lucro presumido será definitiva em relação a todo o ano-calendário. Todavia, abre-se exceção quando ocorrer qualquer das hipóteses de arbitramento previstas na legislação tributária, situação em que a pessoa jurídica poderá, desde que conhecida a receita bruta, determinar o lucro tributável segundo as regras relativas ao regime de tributação com base no lucro arbitrado.
+
+**Base de cálculo e percentuais de presunção**
+
+- Base = <mark>percentual da atividade × receita bruta</mark> do trimestre (menos devoluções, vendas canceladas e descontos incondicionais), acrescida de ganhos de capital, demais receitas, rendimentos de aplicações financeiras, JCP e valores recuperados, entre outros. *(perg. 014, p. 11–12)*
+- Atividades diversificadas → <mark>percentual de cada atividade</mark> sobre a receita dela, apurada separadamente. *(perg. 016, p. 18)*
+
+Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
+
+| Atividade | % |
+| --- | --- |
+| Revenda, para consumo, de combustível derivado de petróleo, álcool etílico carburante e gás natural | 1,6 |
+| Atividades em geral (RIR/2018, art. 591); serviços de transporte de cargas | 8 |
+| Serviços hospitalares e de auxílio diagnóstico e terapia (rol da tabela), de sociedade empresária que atenda às normas da Anvisa | 8 |
+| Atividades imobiliárias: loteamento, incorporação, construção de prédios para venda, venda de imóveis construídos ou adquiridos para revenda | 8 |
+| <mark>Construção por empreitada com todos os materiais</mark> indispensáveis, incorporados à obra | 8 |
+| Serviços de transporte (exceto o de carga) | 16 |
+| Bancos, agências de fomento, caixas econômicas, sociedades de crédito, corretoras e distribuidoras, arrendamento mercantil, cooperativas de crédito, seguradoras, capitalização e previdência privada aberta | 16 |
+| Prestação de serviços em geral (exceto hospitalares); profissões regulamentadas; intermediação de negócios; administração, locação ou cessão de bens e direitos | 32 |
+| <mark>Construção por administração ou por empreitada unicamente de mão de obra</mark> ou com emprego parcial de materiais | 32 |
+| Construção, recuperação, reforma, ampliação ou melhoramento de infraestrutura em concessão de serviço público (com ou sem materiais) | 32 |
+| <mark>Factoring</mark> (prestação cumulativa e contínua de assessoria creditícia, mercadológica, gestão de crédito, seleção de riscos, contas a pagar e a receber, compra de direitos creditórios) | 32 |
+| Coleta e transporte de resíduos até aterros ou local de descarte; qualquer outro serviço não mencionado | 32 |
+
+- **16% para pequena prestadora**: PJ exclusivamente prestadora dos serviços das alíneas indicadas na nota, com <mark>receita bruta anual de até R$ 120.000,00</mark>, pode usar 16% (nota 1, p. 16). Se passar do limite no ano, paga a diferença do imposto postergado até o último dia útil do mês seguinte ao excesso, sem acréscimos (nota 2, p. 16). ⚠️ <mark>Profissões regulamentadas</mark> (como escolas e creches) não usam os 16%, mesmo abaixo do limite: 32% (nota 3, p. 16–17).
+- Limpeza e locação de mão de obra: 32%, mesmo com fornecimento de materiais. *(nota 7, p. 17)*
+- **Construção civil**: <mark>32% só com mão de obra</mark>; <mark>8% na empreitada total</mark>, com todos os materiais indispensáveis incorporados à obra (perg. 019, p. 19–20). Instrumentos de trabalho e materiais consumidos na obra não contam como incorporados (p. 20).
+
+> [!quote]- Texto literal: Perguntas e Respostas IRPJ 2019, cap. XIII, pergs. 014, 015 (notas 1, 2, 3 e 7), 016 e 019 (p. 12–20)
+> 1) valor resultante da aplicação dos percentuais de que trata o art. 33 da IN RFB 1.700, de 2017, sobre a receita bruta definida no art. 26 desta mesma instrução normativa, relativa a cada atividade, auferida nos trimestres encerrados em 31 de março, 30 de junho, 30 de setembro e 31 de dezembro de cada ano calendário, deduzida das devoluções e vendas canceladas e dos descontos incondicionais concedidos. 2) ao resultado obtido na forma do item 1, anterior, deverão ser acrescidos: 1. os ganhos de capital, demais receitas e resultados positivos decorrentes de receitas não abrangidas pelo item 1, auferidos no mesmo período;
+>
+> 1) Para as pessoas jurídicas exclusivamente prestadoras de serviços em geral, mencionados nas alíneas “b”, “c”, “d”, “f”, “g” e “h” do inciso IV do § 1º do art. 33 IN RFB nº 1.700, de 2017, cuja receita bruta anual seja até R$120.000,00 (cento e vinte mil reais), poderão utilizar, na determinação da parcela da base de cálculo do imposto sobre a renda de que trata o § 1º deste mesmo artigo, o percentual de 16% (dezesseis por cento) (IN RFB nº 1.700, de 2017, art. 33, §7º).
+>
+> 2) A pessoa jurídica que houver utilizado o percentual reduzido mencionado na Nota 1), cuja a receita bruta acumulada até determinado mês do ano-calendário exceder o limite de R$120.000,00 (cento e vinte mil) ficará sujeita ao pagamento da diferença do imposto postergado, apurada em relação a cada mês transcorrido, até o último dia útil do mês subsequente aquele em que ocorreu o excesso, sem acréscimos
+>
+> 3) O exercício de profissões legalmente regulamentadas, como as escolas, inclusive as creches, mesmo com receita bruta anual de até R$120.000,00 (cento e vinte mil reais), não podem aplicar o percentual de 16% (dezesseis por cento) sobre a receita bruta para fins de determinação do lucro presumido, devendo, portanto, aplicar o percentual de 32% (trinta e dois por cento) (ADN Cosit nº 22, de 2000).
+>
+> 7) A receita bruta auferida pela pessoa jurídica decorrente da prestação de serviços em geral, como limpeza e locação de mão de obra, ainda que sejam fornecidos os materiais, está sujeita à aplicação do percentual de 32% (trinta e dois por cento).
+>
+> No caso de a pessoa jurídica explorar atividades diversificadas deverá ser aplicado especificamente, para cada uma delas, o respectivo percentual previsto na legislação, devendo as receitas serem apuradas separadamente.
+>
+> O percentual a ser aplicado sobre a receita bruta para apuração da base de cálculo do lucro presumido na atividade de prestação de serviço de construção civil é de 32% (trinta e dois por cento) quando houver emprego unicamente de mão-de-obra, e de 8% (oito por cento) quando se tratar de contratação por empreitada de construção civil, na modalidade total, fornecendo o empreiteiro todos os materiais indispensáveis à sua execução, sendo tais materiais incorporados à obra.
+>
+> Não serão considerados como materiais incorporados à obra, os instrumentos de trabalho utilizados e os materiais consumidos na execução da obra.
+>
+> (a perg. 014 continua com os demais acréscimos à base, não transcritos aqui)
+
+**Receita bruta, ganho de capital e regime**
+
+- Receita bruta: venda de bens em conta própria; preço dos serviços; <mark>resultado das operações de conta alheia</mark>; demais receitas da atividade principal. Incluem-se os tributos incidentes e o ajuste a valor presente. *(perg. 021, p. 21)*
+- ⚠️ <mark>O ICMS não se deduz</mark>: integra o preço de venda, e o percentual se aplica sobre o valor total da venda. *(perg. 022, p. 22)*
+- Pode ser apurado pelo <mark>regime de caixa ou de competência</mark>. *(perg. 021, nota 1, p. 21)*
+- Ganho de capital: valor de alienação − custo contábil dos bens do ativo não circulante; sem comprovação do custo, a receita entra inteira; <mark>perda não é computada</mark>. *(perg. 023 e notas 2 e 3, p. 22)*
+
+> [!warning]- Ponto confuso na fonte
+> A perg. 021 (p. 21) diz que na receita bruta "incluem-se os tributos sobre ela incidentes" e, na mesma frase, lista "os tributos sobre ela incidentes" entre as exclusões. A perg. 022 (p. 22) resolve o caso do ICMS: não se deduz. Fica registrado como está; não completei com outra fonte.
+
+> [!quote]- Texto literal: Perguntas e Respostas IRPJ 2019, cap. XIII, pergs. 021 a 023 (p. 21–22)
+> Compreende-se no conceito de receita bruta: a) o produto da venda de bens nas operações de conta própria; b) o preço da prestação de serviços em geral; c) o resultado auferido nas operações de conta alheia; e d) as receitas da atividade ou objeto principal da pessoa jurídica não compreendida nas alíneas anteriores. Na receita bruta incluem-se os tributos sobre elas incidentes e os valores decorrentes do ajuste a valor presente, de que trata o inciso VIII do caput do art. 183 da Lei n.º 6.404, de 1976, e deverão ser excluídas: as devoluções e vendas canceladas; os descontos incondicionais concedidos; os tributos sobre ela incidentes; e os valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 1976, das operações vinculadas à receita bruta, bem como os tributos não cumulativos cobrados, destacadamente, do comprador ou contratante pelo vendedor dos bens ou pelo prestador dos serviços na condição de mero depositário.
+>
+> 1) A pessoa jurídica, optante pelo regime de tributação com base no lucro presumido, poderá determiná-lo pelo regime de caixa ou de competência (§ 9º do art. 215 da IN RFB nº 1.700, de 2017).
+>
+> No caso de tributação com base no lucro presumido o ICMS poderá ser deduzido para obtenção da receita bruta operacional? Não, visto que o ICMS integra o preço de venda, e que o percentual para obtenção do lucro presumido se aplica sobre o valor total da venda de bens (receita bruta), conforme disposto no § 3º do art. 26 da IN RFB nº 1.700, de 2017.
+>
+> Nas alienações de bens classificáveis no ativo não circulante, investimentos, imobilizados, intangíveis e de ouro não considerado ativo financeiro, corresponderá à diferença positiva verificada entre o valor da alienação e o respectivo custo contábil.
+>
+> 2) A não comprovação dos custos pela pessoa jurídica implicará a adição integral da receita à base de cálculo do lucro presumido. 3) Caso na alienação de bem ou direito seja verificada perda essa não será computada para fins do lucro presumido.
+
+**Alíquota, adicional e distribuição de lucros**
+
+- IRPJ de <mark>15%</mark> sobre a base. **Adicional** de <mark>10% sobre a parcela que exceder R$ 20.000,00 × número de meses do período</mark> de apuração, recolhido integralmente, <mark>sem nenhuma dedução</mark>. *(p. 25)*
+- Lucro distribuído sem IR (e sem retenção) até o <mark>lucro presumido diminuído de todos os tributos</mark> (IRPJ com adicional, CSLL, Cofins, PIS/Pasep); acima disso, até o lucro contábil, se a escrituração demonstrar que ele é maior. *(perg. 029, p. 28)*
+
+> [!quote]- Texto literal: Perguntas e Respostas IRPJ 2019, cap. XIII, alíquota e adicional e perg. 029 (p. 25 e 28)
+> A alíquota do imposto de renda que incidirá sobre a base de cálculo é de 15% (quinze por cento). O adicional do imposto de renda devido pelas pessoas jurídicas tributadas com base no lucro presumido será calculado mediante a aplicação do percentual de 10% (dez por cento) sobre a parcela do lucro presumido que exceder ao valor da multiplicação de R$ 20.000,00 (vinte mil reais) pelo número de meses do respectivo período de apuração, sujeita-se a incidência de adicional de imposto sobre a renda à alíquota de 10% (dez por cento). O valor do adicional deverá ser recolhido integralmente, não sendo admitidas quaisquer deduções.
+>
+> Poderá ser distribuído a título de lucros, sem incidência de imposto de renda (dispensada, portanto, a retenção na fonte), ao titular, sócio ou acionista da pessoa jurídica, o valor correspondente ao lucro presumido, diminuído de todos os impostos e contribuições (inclusive adicional do IR, CSLL, Cofins, PIS/Pasep) a que estiver sujeita a pessoa jurídica. Acima desse valor, a pessoa jurídica poderá distribuir, sem incidência do imposto de renda, até o limite do lucro contábil efetivo, desde que ela demonstre, via escrituração contábil feita de acordo com as leis comerciais, que esse último é maior que o lucro presumido.
+
+> [!tip]- Lupa: cálculo do Lucro Presumido
+> **A ideia em uma frase:** o fisco não usa o lucro contábil; presume o lucro como uma fração da receita de cada atividade e tributa essa fração.
+>
+> **O passo a passo** — exemplo ilustrativo (sem lastro): construtora com R$ 1.000.000 de receita no trimestre, em empreitada só de mão de obra.
+> 1. Separe a receita bruta do trimestre por atividade, já sem devoluções e descontos incondicionais (o ICMS fica dentro).
+> 2. Aplique o percentual de cada atividade: 32% × 1.000.000 = **320.000**.
+> 3. Some ganhos de capital e demais receitas pelo valor integral (aqui, nenhum).
+> 4. IRPJ: 15% × 320.000 = **48.000**.
+> 5. Adicional: o limite do trimestre é 20.000 × 3 = 60.000; 10% × (320.000 − 60.000) = **26.000**. Total de IRPJ: 74.000.
+> Na empreitada com todos os materiais incorporados, a base seria 8% × 1.000.000 = 80.000; IRPJ 12.000; adicional 10% × 20.000 = 2.000.
+>
+> **O erro clássico:** usar 8% na construção só de mão de obra (ou 32% na empreitada total), aplicar 16% a profissão regulamentada, esquecer o adicional, usar R$ 20 mil como limite do trimestre ou deduzir o ICMS da receita.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Conceito e obrigatoriedade (arts. 257 a 259)]]: o art. 257 do RIR, com quem é obrigado ao lucro real.
+> - [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]: no lucro real há a trava dos 30% (caderno C07, #2395568).
+> - [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]]: a mesma lógica de isenção até o presumido, ampliada com escrituração.
+> - [[#- Receita com Contrato com Cliente (CPC 47)]]: principal × agente decide o que é "operação de conta alheia".
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2395571 e #2857685, sem resposta em 05/11.
+
+### Retenção na fonte de tributos federais (IN RFB 1.234/2012)
+- [ ] status [dom:: 0] [peso:: 3]
+
+> [!warning]- Vigência não conferida
+> Fonte: "Visão Multivigente" da IN RFB 1.234/2012 gerada em 18/03/2019. Alterações posteriores não foram conferidas.
+
+- **Quem retém** (art. 2º, p. 1–2): órgãos da administração pública federal direta, autarquias, fundações federais, empresas públicas, sociedades de economia mista e demais entidades em que a União detenha a maioria do capital votante, que recebam recursos do Tesouro e registrem a execução no Siafi. Retêm <mark>IR, CSLL, Cofins e PIS/Pasep</mark> nos pagamentos a PJ por bens ou serviços, inclusive obras.
+- A retenção dispensa as demais retenções de IR sobre esses pagamentos (§ 1º) e incide sobre qualquer forma de pagamento, <mark>inclusive os antecipados</mark> para entrega futura (§ 2º). Quem tem isenção, não incidência ou alíquota zero precisa informar a condição no documento fiscal; se não informar, sofre retenção sobre o total (§ 5º).
+- **Alíquotas** (art. 3º, p. 2–3): percentual da coluna 06 do Anexo I = soma das contribuições + IR, este calculado a <mark>15% sobre a base do art. 15 da Lei 9.249/95</mark> conforme a natureza do bem ou serviço. CSLL <mark>1%</mark>; Cofins <mark>3%</mark>; PIS/Pasep <mark>0,65%</mark>. Dispensada a retenção <mark>inferior a R$ 10,00</mark>, salvo Darf eletrônico pelo Siafi (§ 6º).
+
+> [!quote]- Texto literal: IN RFB 1.234/2012, arts. 2º e 3º (p. 1–3)
+> Art. 2º Ficam obrigados a efetuar as retenções na fonte do Imposto sobre a Renda (IR), da Contribuição Social sobre o Lucro Líquido (CSLL), da Contribuição para o Financiamento da Seguridade Social (Cofins) e da Contribuição para o PIS/Pasep sobre os pagamentos que efetuarem às pessoas jurídicas, pelo fornecimento de bens ou prestação de serviços em geral, inclusive obras, os seguintes órgãos e entidades da administração pública federal: I - os órgãos da administração pública federal direta; II - as autarquias; III -as fundações federais; IV - as empresas públicas; V - as sociedades de economia mista; e VI - as demais entidades em que a União, direta ou indiretamente detenha a maioria do capital social sujeito a voto, e que recebam recursos do Tesouro Nacional e estejam obrigadas a registrar sua execução orçamentária e financeira no Sistema Integrado de Administração Financeira do Governo Federal (Siafi). § 1º A retenção efetuada na forma deste artigo dispensa, em relação aos pagamentos efetuados, as demais retenções previstas na legislação do IR. § 2º As retenções serão efetuadas sobre qualquer forma de pagamento, inclusive os pagamentos antecipados por conta de fornecimento de bens ou de prestação de serviços, para entrega futura.
+>
+> § 5º Para fins do § 3º, as pessoas jurídicas amparadas por isenção, não incidência ou alíquota zero devem informar essa condição no documento fiscal, inclusive o enquadramento legal, sob pena de, se não o fizerem, sujeitarem-se à retenção do IR e das contribuições sobre o valor total do documento fiscal, no percentual total correspondente à natureza do bem ou serviço.
+>
+> Art. 3º A retenção será efetuada aplicando-se, sobre o valor a ser pago, o percentual constante da coluna 06 do Anexo I a esta Instrução Normativa, que corresponde à soma das alíquotas das contribuições devidas e da alíquota do IR, determinada mediante a aplicação de 15% (quinze por cento) sobre a base de cálculo estabelecida no art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, conforme a natureza do bem fornecido ou do serviço prestado. § 1º O percentual a ser aplicado sobre o valor a ser pago corresponderá à espécie do bem fornecido ou do serviço prestado, conforme estabelecido em contrato. § 2º Sem prejuízo do estabelecido no § 7º do art. 2º, caso o pagamento se refira a contratos distintos celebrados com a mesma pessoa jurídica pelo fornecimento de bens ou de serviços prestados com percentuais diferenciados, aplicar-se-á o percentual correspondente a cada fornecimento contratado. § 3º O valor da CSLL, a ser retido, será determinado mediante a aplicação da alíquota de 1% (um por cento) sobre o montante a ser pago. § 4º Os valores da Cofins e da Contribuição para o PIS/Pasep a serem retidos serão determinados, aplicando-se, sobre o montante a ser pago, respectivamente as alíquotas de 3% (três por cento) e 0,65% (sessenta e cinco centésimos por cento), exceto nas situações especificadas no art. 5º; no § 2º do art. 19; no parágrafo único do art. 20; nos §§ 1º e 2º do art. 21 e nos §§ 1º e 2º do art. 22.
+>
+> § 6º Fica dispensada a retenção de valor inferior a R$ 10,00 (dez reais), exceto na hipótese de Documento de Arrecadação de Receitas Federais (Darf) eletrônico efetuado por meio do Siafi.
+
+**Tratamento dos valores retidos (art. 9º, redação da IN RFB 1.540/2015, p. 9–10)**
+
+- O retido é <mark>antecipação</mark> do devido e pode ser compensado ou deduzido por quem sofreu a retenção:
+    - **IR**: deduz <mark>só do imposto apurado no próprio mês da retenção</mark> (I); o excesso compensa com o <mark>imposto mensal dos meses seguintes</mark> (II).
+    - **CSLL, PIS/Pasep e Cofins**: deduzem só da <mark>mesma espécie</mark> de contribuição, no mês de apuração da retenção (III); o excesso pode ser <mark>restituído ou compensado com débitos de outros tributos da RFB</mark> (IV), e a restituição pode ser pedida a partir do mês seguinte ao de apuração (V).
+- O valor a deduzir é <mark>determinado pelo próprio contribuinte</mark>, aplicando sobre o documento fiscal as alíquotas das retenções (parágrafo único).
+- ⚠️ A redação original do caput falava em fatos geradores "a partir do mês da retenção"; o PDF traz as duas versões, e a vigente é a da IN 1.540/2015.
+
+> [!quote]- Texto literal: IN RFB 1.234/2012, art. 9º, redação original e redação da IN RFB 1.540/2015 (p. 9–10)
+> Art. 9º Os valores retidos na forma desta Instrução Normativa poderão ser deduzidos, pelo contribuinte que sofreu a retenção, do valor do imposto e das contribuições de mesma espécie devidos, relativamente a fatos geradores ocorridos a partir do mês da retenção.
+>
+> Art. 9º O valor do imposto e das contribuições sociais retidos será considerado como antecipação do que for devido pelo contribuinte em relação ao mesmo imposto e às mesmas contribuições e poderá ser compensado ou deduzido pelo contribuinte que sofreu a retenção, observando-se as seguintes regras: (Redação dada pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015) I - o valor retido relativo ao IR somente poderá ser deduzido do valor do imposto apurado no próprio mês da retenção; (Incluído(a) pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015) II - na hipótese em que o valor do IR retido na fonte seja superior ao devido, a diferença poderá ser compensada com o imposto mensal a pagar relativo aos meses subsequentes; (Incluído(a) pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015) III - os valores retidos na fonte a título de CSLL, Contribuição para o PIS/Pasep e Cofins somente poderão ser deduzidos com o que for devido em relação à mesma espécie de contribuição e no mês de apuração a que se refere a retenção; (Incluído(a) pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015) IV - os valores retidos na fonte a título de CSLL, Contribuição para o PIS/Pasep e Cofins que excederem ao valor da respectiva contribuição a pagar no mesmo mês de apuração, poderão ser restituídos ou compensados com débitos relativos a outros tributos administrados pela RFB; (Incluído(a) pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015) V - a restituição de que trata o inciso IV do caput poderá ser requerida à RFB a partir do mês subsequente ao mês de apuração da contribuição retida. (Incluído(a) pelo(a) Instrução
+>
+> Parágrafo único. O valor a ser deduzido, correspondente ao IR e a cada espécie de contribuição, será determinado pelo próprio contribuinte mediante a aplicação, sobre o valor do documento fiscal, das alíquotas respectivas às retenções efetuadas. (Redação dada pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015)
+>
+> (a anotação do inciso V está cortada na quebra de página do PDF)
+
+**Seguros e telefone**
+
+- **Seguro**, ainda que por corretora: retenção sobre o <mark>valor do prêmio pago à seguradora</mark>, sem deduzir a corretagem; o direito à dedução é da <mark>seguradora</mark>, em nome de quem sai o comprovante. *(art. 13, p. 13)*
+- **Telefone**: retenção sobre o valor total; quem deduz é a companhia emissora da fatura. *(art. 14, p. 13)*
+
+> [!quote]- Texto literal: IN RFB 1.234/2012, arts. 13 e 14 (p. 13)
+> Art. 13. Nos pagamentos de seguros, ainda que por intermédio de corretora, a retenção será feita sobre o valor do prêmio que estiver sendo pago à seguradora, não deduzida qualquer parcela correspondente à corretagem. Parágrafo único. O direito à dedução, prevista no art. 9º, do imposto e das contribuições retidos é da companhia seguradora, em nome da qual será emitido o comprovante de retenção.
+>
+> Art. 14. Nos pagamentos de contas de telefone, a retenção será efetuada sobre o valor total a ser pago, devendo o valor retido ser deduzido pela companhia emissora da fatura, em nome da qual será emitido o comprovante de retenção.
+
+> [!tip]- Lupa: o que fazer com o valor retido (art. 9º)
+> **A ideia em uma frase:** a retenção é um adiantamento, e a IN trata o IR de um jeito e as três contribuições de outro.
+>
+> **O passo a passo:**
+> 1. Some o retido no mês, separando IR, CSLL, PIS/Pasep e Cofins.
+> 2. IR: abata do IR apurado no mesmo mês; se sobrar, leve para o imposto mensal dos meses seguintes.
+> 3. Cada contribuição: abata só da mesma contribuição no mês; se sobrar, peça restituição (a partir do mês seguinte) ou compense com outro tributo da RFB.
+> 4. Quem calcula o valor a deduzir é o contribuinte, sobre o documento fiscal.
+>
+> **O erro clássico:** atribuir a apuração à Receita Federal, dizer que o excesso de IR compensa com contribuições (o inciso II fala só no imposto dos meses seguintes), trocar "no próprio mês" pela redação antiga ("a partir do mês") ou dar a dedução do seguro à corretora.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: a fonte pagadora retém como responsável, não como contribuinte.
+> - [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: a compensação do CTN, que a IN usa para o excesso das contribuições.
+> - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: o IR retido é 15% sobre a mesma base presumida do art. 15 da Lei 9.249/95.
+> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2709679 (art. 9º) e #2709681 (art. 13), sem resposta em 05/11.
 
 ## - Folha de Pagamento (CPC 33).
 - [ ] status [dom:: 2] [peso:: 3]

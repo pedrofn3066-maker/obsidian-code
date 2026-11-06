@@ -8,6 +8,108 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 05/11
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Fornecedores vai com liquidação subsequente
+> **Pergunta:** erro da `/slot S5` (lote P15, chute): associei Clientes à conferência com extratos bancários.
+>
+> **Explicação do Tutor:**
+> O nome do teste já diz a pergunta. ==Liquidação subsequente== = "o que estava em aberto no balanço foi pago depois, no prazo?", e por isso cabe a Fornecedores (e a Impostos e Clientes). ==Conferência com extratos== é de Bancos; ==contagem física==, de Caixa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Teste | Pergunta que responde |
+> > | --- | --- | --- |
+> > | Caixa | contagem física | o dinheiro está lá? |
+> > | Bancos | extratos | o saldo bate com o banco? |
+> > | Clientes | liquidação subsequente + cut-off | foi recebido? a venda está no mês certo? |
+> > | Fornecedores | liquidação subsequente | foi pago no prazo? |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#Que teste vai com qual conta]] (`MATERIAS/P1 - Auditoria.md:833`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Gasto efetivo que beneficia o período seguinte: objetivo de despesas antecipadas
+> **Pergunta:** erro da `/slot S5` (lote P16): atribuí a contas a receber o objetivo de "gastos efetivos que beneficiarão o período subsequente".
+>
+> **Explicação do Tutor:**
+> Todas as contas dividem o mesmo esqueleto (princípios uniformes, classificação, notas explicativas); muda a ==pergunta específica==. Despesa antecipada é gasto já feito com benefício futuro, então a pergunta é se ela é ==gasto efetivo que beneficia o período seguinte==. Contas a receber é direito: a pergunta é ==existência e propriedade==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Natureza | Objetivo específico |
+> > | --- | --- | --- |
+> > | Contas a receber | direito | existência, representatividade, propriedade |
+> > | Despesas antecipadas | gasto já feito, benefício futuro | gasto efetivo para o período subsequente |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#Objetivos de auditoria por conta do balanço]] (`MATERIAS/P1 - Auditoria.md:1086`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Risco de detecção: o único que depende do procedimento do auditor
+> **Pergunta:** erro da `/slot S5` (lote P17, reincidência de 06/10 e 24/10): chamei de inerente o risco que é função da eficácia do procedimento de auditoria.
+>
+> **Explicação do Tutor:**
+> Pergunte ==de quem é o risco==. Inerente e de controle são da entidade e existem antes da auditoria (juntos, o risco de distorção relevante); o auditor só avalia. O ==risco de detecção== é do auditor: depende da eficácia dos procedimentos dele, reduz-se e nunca zera.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco | De quem | O auditor |
+> > | --- | --- | --- |
+> > | Inerente | entidade | avalia |
+> > | De controle | entidade | avalia |
+> > | De detecção | auditor | controla pela extensão e eficácia dos procedimentos |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#2. RISCO DE AUDITORIA]] (`MATERIAS/P1 - Auditoria.md:224`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Substantivo é obrigatório por norma, não por prudência
+> **Pergunta:** acerto com motivo errado (lote P19): justifiquei pelo princípio da prudência a obrigação de procedimentos substantivos independentemente do risco.
+>
+> **Explicação do Tutor:**
+> A obrigação é da ==NBC TA 330==, não de princípio contábil: prudência é de quem elabora as demonstrações. O auditor sempre faz uma ==camada mínima de substantivo== em todo item significativo, porque a avaliação de risco é julgamento e o controle interno tem limites.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fonte da regra | Para quem | O que manda |
+> > | --- | --- | --- |
+> > | Prudência (contábil) | entidade que elabora | não superestimar ativo/receita |
+> > | NBC TA 330, item 18 | auditor | substantivo em todo item significativo, qualquer risco |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:277`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Conciliar demonstrações com registros é substantivo, não analítico (3ª vez)
+> **Pergunta:** erro do lote P19 (chute), reincidência de 29/09 e 06/10: marquei procedimento analítico.
+>
+> **Explicação do Tutor:**
+> ==Conciliar = bater número com número==, demonstração contra registro: é teste de detalhes, procedimento ==substantivo==. O analítico não confere registro; olha o ==comportamento== dos valores para achar o atípico.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Procedimento | Pergunta |
+> > | --- | --- |
+> > | Teste de detalhes | o número bate com o registro? |
+> > | Analítico substantivo | o comportamento é o esperado? |
+> > | Teste de controle | o controle funciona? |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:306`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
+> [!question]- 05/11/2026 · P1 - Auditoria · Risco maior empurra o substantivo para o fim do período
+> **Pergunta:** erro do lote P19 (chute): marquei "antes do planejamento".
+>
+> **Explicação do Tutor:**
+> Com risco alto, o auditor quer evidência ==perto da data do balanço==; teste no meio do ano deixa período descoberto, que ainda teria de ser coberto. Risco maior move os três eixos juntos: natureza mais forte, ==época mais tarde==, extensão maior.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco avaliado | Natureza | Época | Extensão |
+> > | --- | --- | --- | --- |
+> > | Baixo | analítico pode bastar | data intermediária possível | menor |
+> > | Alto | testes de detalhes | próximo ou no final do período | maior |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:301`) · grifado em vermelho
+> > **Seus erros:** [[ERRO AUDITORIA#05/11]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P1 - Auditoria · Amostragem estatística é recomendável com população homogênea

@@ -447,7 +447,7 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 ## Cálculo de Probabilidades Usando Análise Combinatória
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
 
-**<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, <mark style="background:rgba(255,0,0,0.25)">contando os dois por combinação quando a ordem não importa</mark>. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q25 (gab. C · preliminar)
 > **Trecho usado:** "P = casos favoráveis / casos possíveis, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em P1 -…"
@@ -529,9 +529,9 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 **Normal (Gaussiana):** a distribuição contínua mais cobrada em prova. Simétrica em torno da média μ, parametrizada por μ e σ² (ou σ).
 
-**Padronização:** Z = (X - μ) / σ transforma qualquer normal em **normal padrão** N(0,1), a única que está tabelada (é assim que se calcula qualquer probabilidade normal na prova — sempre padroniza primeiro, depois consulta a tabela ou usa o Z dado pelo enunciado).
+**Padronização:** <mark style="background:rgba(255,0,0,0.25)">Z = (X - μ) / σ</mark> transforma qualquer normal em **normal padrão** N(0,1), a única que está tabelada (é assim que se calcula qualquer probabilidade normal na prova — sempre padroniza primeiro, depois consulta a tabela ou usa o Z dado pelo enunciado).
 
-**Regra empírica (68-95-99,7):** aproximadamente 68% dos dados caem em μ±1σ; 95% em μ±2σ; 99,7% em μ±3σ.
+**Regra empírica (68-95-99,7):** aproximadamente 68% dos dados caem em μ±1σ; <mark style="background:rgba(255,0,0,0.25)">95% em μ±2σ</mark>; 99,7% em μ±3σ.
 
 > [!tip]- Lupa: padronizar e ler o resultado (exemplo ilustrativo)
 > **A ideia em uma frase:** toda questão de normal se resolve em dois passos — padronizar (achar Z) e depois olhar a tabela (ou usar o Z que a própria questão fornece).

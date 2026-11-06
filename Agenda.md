@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-04
+atualizado: 2026-11-05
 ---
 
 # Agenda
@@ -257,6 +257,16 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (29/10, /aula)
 > **14 de 21** (67%) em 7 lotes, estilo FCC: 2/3, 1/3, 3/3, 2/3, 3/3, 1/3 e 2/3. Os 7 erros foram todos de chute: **número certo na situação errada** (25% × 40%, 50% × 25%, 20% × 25% e o 30 × 5 UPF-RS, duas vezes), **regra geral no lugar da exceção** (tributo declarado em guia) e **data "lógica" no lugar da da lei** (UPF-RS do mês anterior ao do Auto). Calibração no heading: certeza 6 de 6, sem marca 3 de 3, chute 5 de 12. Funcionou: depois do erro, as multas de 40/60/100%, a exceção do declarado, a janela de 25% da formal, a desistência e a base da multa no trânsito saíram certas. Grifos vermelhos na nota (linhas 7539 a 7925).
+
+## Legislação Tributária Estadual do RS (Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (05/11, arts. 16 a 23, 136-C a 136-I, 137, 139 e 141: espontaneidade, Auto de Lançamento, intimação e edital, nulidades, comunicação eletrônica e disposições gerais) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#05/11]] (6 entradas deste heading) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Abrir pela **exclusão da espontaneidade** (errada no P3 e no P8, cada vez por um lado), em ângulo de **sequência**: qual ato a abre, qual a renova (qualquer ato escrito de prosseguimento, por mais 90 dias, sucessivamente) e quando ela vence (90 dias sem ato escrito). Depois, confirmar com outro ângulo o **valor declarado ou confessado não impugnável** e o **convênio Estado–Município** (só apreciar e julgar). **Ainda sem treino:** IPVA considerado lançado (art. 17-A), depósito judicial integral (art. 17, § 7º), edital com endereço desatualizado e guia notificada na entrega (art. 21, §§ 5º e 6º), prazos contínuos (art. 22) e processo eletrônico (arts. 136-J a 136-O).
+
+> [!info]- Desempenho (05/11, /slot S3 e /aula)
+> **9 de 12** (75%) na `/aula` em 4 lotes, estilo FCC: P8 2/3, P9 2/3, P11 3/3, P12 2/3 (antes, no P3 da `/slot`, 0 de 3). Padrão do erro: quando a lei **fecha a porta por completo** ou **limita o alcance** (não cabe impugnação; o convênio só serve para julgar; a exclusão depende de ato escrito), ele procura uma exceção que ela não tem. Calibração na aula: certeza 3 de 3, sem marca 6 de 6, chute 0 de 3 (os três chutes foram os três erros). Funcionou: depois do erro, o Auto para tributo declarado, o edital após tentativa frustrada e a correção do erro de fato na guia saíram certos. Grifos vermelhos na nota (linhas 7987, 7988, 8005, 8045, 8105 e 8208).
 
 ## Direito Financeiro (Atividade financeira e peças do orçamento: PPA, LDO, LOA)
 

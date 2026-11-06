@@ -20,6 +20,83 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 05/11
+
+> [!calendar]- 📅 05/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 05/11 16:45 · Estatística · Treino de Distribuições Contínuas (estilo FCC, item ilustrativo, sem lastro de prova) — regra empírica 68-95-99,7: quantos desvios cabem no intervalo
+> > X segue distribuição normal com média 60 e desvio padrão 5. Pela regra empírica, a porcentagem **aproximada** de valores de X entre 50 e 70 é
+> >
+> > (A) 68%
+> > <mark style="background:#affad1">(B) 95%</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) 99,7%</mark>
+> > (D) 50%
+> > (E) 34%
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (95%)
+> > > A regra empírica dispensa a tabela do Z: basta contar **quantos desvios padrão** o intervalo tem de cada lado da média. 50 = 60 − 10 e 70 = 60 + 10; com σ = 5, 10 = **2σ**. O intervalo é μ ± 2σ → <mark style="background:#fff88f">95%</mark>. 99,7% seria μ ± 3σ (de 45 a 75); 68% seria μ ± 1σ (de 55 a 65).
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Intervalo | Com μ = 60 e σ = 5 | % aproximada |
+> > > | --- | --- | --- |
+> > > | μ ± 1σ | 55 a 65 | 68% |
+> > > | μ ± 2σ | 50 a 70 | <mark style="background:#fff88f">95%</mark> |
+> > > | μ ± 3σ | 45 a 75 | 99,7% |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]] — regra empírica na linha 534.
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:534`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 05/11 16:30 · Estatística · Treino de Distribuições Contínuas (estilo FCC, item ilustrativo, sem lastro de prova) — padronização da normal: Z usa o desvio padrão
+> > X segue distribuição normal com média 50 e **variância** 16. O valor padronizado (Z) correspondente a x = 58 é
+> >
+> > (A) 0,5
+> > <mark style="background:#affad1">(B) 2,0</mark>
+> > (C) 8,0
+> > (D) 4,0
+> > (E) 1,0
+> >
+> > **Marquei:** 🟥 — (chute, esqueci a fórmula) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (2,0)
+> > > Z mede **quantos desvios padrão** o valor está acima (ou abaixo) da média: Z = (X − μ) / σ. A questão deu a **variância** (σ² = 16), então primeiro se tira a raiz: σ = 4. Distância até a média: 58 − 50 = 8. Z = 8 / 4 = <mark style="background:#fff88f">2,0</mark>. A (A) 0,5 divide pela variância (8/16); a (C) 8,0 esquece de dividir; a (D) 4,0 é o próprio σ.
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Conta | Resultado | O que errou |
+> > > | --- | --- | --- |
+> > > | (58 − 50) / 4 | <mark style="background:#fff88f">2,0</mark> | certo: divide pelo desvio padrão |
+> > > | (58 − 50) / 16 | 0,5 | dividiu pela variância |
+> > > | 58 − 50 | 8,0 | não dividiu |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Distribuições Contínuas]] — padronização na linha 532 e a lupa "o erro clássico: usar variância no lugar de desvio padrão".
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:532`; PDF-fonte não localizado, baseado só na nota.
+>
+> > [!question]- 05/11 16:07 · Estatística · Treino de Probabilidade (estilo FCC, item ilustrativo, sem lastro de prova) — probabilidade por combinação sem reposição
+> > Uma urna tem 4 bolas brancas e 2 pretas. Retiram-se 2 bolas de uma vez, ao acaso. A probabilidade de as duas serem brancas é
+> >
+> > (A) 4/9
+> > <mark style="background:#affad1">(B) 2/5</mark>
+> > <mark style="background:rgba(163, 67, 31, 0.2)">(C) 1/3</mark>
+> > (D) 2/3
+> > (E) 8/15
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (2/5)
+> > > Probabilidade = casos favoráveis / casos possíveis, e os **dois** lados se contam por combinação, porque retirar "de uma vez" não tem ordem. Favoráveis: escolher 2 das 4 brancas, C(4,2) = 6. Possíveis: escolher 2 das 6 bolas, C(6,2) = 15. P = 6/15 = <mark style="background:#fff88f">2/5</mark>. Conferindo em cascata: 4/6 × 3/5 = 12/30 = 2/5. A (A) 4/9 é (4/6)², que seria **com reposição**; a (C) 1/3 não sai de nenhuma das duas contas corretas (provável troca no denominador ou contar só um dos lados por combinação).
+> >
+> > > [!example]- 🧩 Quadro de confronto
+> > > | Situação | Conta | Resultado |
+> > > | --- | --- | --- |
+> > > | 2 de uma vez (sem reposição) | C(4,2)/C(6,2) ou 4/6 × 3/5 | <mark style="background:#fff88f">2/5</mark> |
+> > > | Com reposição | 4/6 × 4/6 | 4/9 |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Cálculo de Probabilidades Usando Análise Combinatória]] — a nota traz a regra e o exemplo da urna 2 vermelhas e 3 pretas (C(3,2)/C(5,2) = 3/10).
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:450` e `:457`; PDF-fonte não localizado, baseado só na nota.
+
 ### 13/10
 
 > [!calendar]- 📅 13/10/2026 (3 dúvidas · clique para expandir)
