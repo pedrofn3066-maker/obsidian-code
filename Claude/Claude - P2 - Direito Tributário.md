@@ -10,6 +10,50 @@ tags:
 
 ### 07/11
 
+> [!question]- 07/11/2026 · Direito Tributário · Rol do art. 61 completo: fixo, fora, faixa, imune, caixa, serviço (L4 da /aula S3)
+> **Explicação do Tutor:**
+> O emitente não consigna o crédito em seis casos, todos em que ==o ICMS dele não é o comum do Simples==: valor ==fixo==, ICMS ==fora== do Simples, isenção na ==faixa==, operação ==imune==, regime de ==caixa==, ==serviço== de comunicação e transporte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Palavra | Situação do art. 61 |
+> > | --- | --- |
+> > | fixo | ICMS por valores fixos mensais |
+> > | fora | ICMS não devido pelo Simples |
+> > | faixa | isenção estadual na faixa de receita |
+> > | imune | operação imune |
+> > | caixa | regime de caixa |
+> > | serviço | comunicação e transporte interestadual ou intermunicipal |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
+> [!question]- 07/11/2026 · Direito Tributário · Simples: o teste "ICMS de quem vende × destino de quem compra" (L3 da /aula S3, 3ª vez no rol do art. 61)
+> **Explicação do Tutor:**
+> Antes de marcar, pergunte: o motivo está ==no ICMS do vendedor== (isento na faixa, imune, valor fixo, regime de caixa → ==não consigna==) ou ==no destino do comprador== (uso e consumo → ==comprador não se credita==)?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Motivo | Está em quem | Consequência |
+> > | --- | --- | --- |
+> > | isenção na faixa / imunidade | vendedor | não consigna |
+> > | uso e consumo | comprador | não se credita |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
+> [!question]- 07/11/2026 · Direito Tributário · Simples: quem não consigna o crédito de ICMS (emitente) × quem não se credita (adquirente) (L1 da /aula S3, reincidência)
+> **Explicação do Tutor:**
+> Pergunte ==de quem é a regra==. O ==emitente== não consigna o crédito quando o ICMS dele foge do Simples comum: ==valor fixo==, ==isenção na faixa==, ==imunidade==, ==regime de caixa==, ==comunicação e transporte==. O ==comprador== não se credita quando a mercadoria vai para ==uso e consumo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Regra de quem | Efeito |
+> > | --- | --- | --- |
+> > | optante no regime de caixa | emitente (art. 61) | não consigna |
+> > | mercadoria para uso e consumo | adquirente (art. 62) | não se credita |
+> > | operação interna | nenhuma | crédito normal |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
 > [!question]- 07/11/2026 · Direito Tributário · Multa isolada: 60% do tributo, 20% só da operação (R4 da /revisao S1, reincidência)
 > **Explicação do Tutor:**
 > Olhe primeiro a ==base==. Tem ==tributo vinculado==? Teto de ==60%== (==100%== com agravantes). Só tem ==valor da operação==? Teto de ==20%== (==30%==). O 20% anda sempre com a palavra "operação".

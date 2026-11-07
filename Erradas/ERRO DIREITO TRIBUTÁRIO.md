@@ -11,6 +11,15 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros no Simples Nacional (1/3): crédito de ICMS, ICMS fora do DAS e ISS (07/11)
+> ![[Mapa de erros - Simples, ICMS e ISS (07-11).excalidraw]]
+
+> [!example]- 🗺️ Mapa mental: Erros no Simples Nacional (2/3): gestão, vedações, inscrição e baixa (07/11)
+> ![[Mapa de erros - Simples, gestão, opção e baixa (07-11).excalidraw]]
+
+> [!example]- 🗺️ Mapa mental: Erros no Simples Nacional (3/3): MEI, isenção do IR e omissão de receita (07/11)
+> ![[Mapa de erros - Simples, MEI, IR e omissão (07-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros no Simples Nacional: ISS retido, crédito de ICMS, opção e baixa
 > ![[Mapa de erros - Simples Nacional (04-11).excalidraw]]
 
@@ -50,7 +59,101 @@ tags:
 
 ### 07/11
 
-> [!calendar]- 📅 07/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 07/11/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 07/11 08:00 · Direito Tributário · Treino de Simples Nacional, crédito de ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — operação imune também impede o emitente de consignar o crédito (4ª vez no dia)
+> > Segundo a Resolução CGSN nº 140/2018, pode consignar no documento fiscal a expressão que permite o crédito de ICMS ao adquirente a ME optante que
+> >
+> > (A) recolhe o ICMS por valores fixos mensais.
+> > (B) optou pelo regime de caixa para determinar a base de cálculo mensal.
+> > (C) <mark style="background:#affad1">recolhe o ICMS pelo Simples, no regime de competência, e vende mercadoria a comerciante não optante que a usará como material de consumo.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">realiza operação imune ao ICMS.</mark>
+> > (E) presta serviço de transporte intermunicipal.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A, B, D e E estão ==todas no rol do emitente== (art. 61): ==valor fixo==, ==regime de caixa==, operação ==imune== e serviço de ==transporte==. Em nenhuma delas o vendedor paga o ICMS "normal" do Simples. Na C, o vendedor está no Simples comum e ==pode consignar==; o uso e consumo só tira o crédito ==do comprador== (art. 62).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Está no art. 61 (emitente)? |
+> > > | --- | --- |
+> > > | A valor fixo | sim |
+> > > | B regime de caixa | sim |
+> > > | C competência + uso e consumo do comprador | não (só o comprador perde o crédito) |
+> > > | D operação imune | sim |
+> > > | E transporte intermunicipal | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chute (?). No mesmo lote você acertou os dois drills e o caso do regime de caixa, então a separação emitente × comprador já funciona. Falta o rol do emitente completo: a imunidade (II do item do L3) escapou de novo. Fórmula de bolso: **fixo, fora, faixa, imune, caixa, serviço** (valor fixo; ICMS fora do Simples; isenção na faixa; imunidade; regime de caixa; comunicação e transporte).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > A nota resume o art. 61 na tabela; o texto literal dele não está no cofre (o callout literal traz só os arts. 58 e 60).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (`MATERIAS/P2 - Direito Tributário.md:4241`) · grifei em vermelho "operação imune" (4241)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4233-4243` (Res. CGSN 140/2018, arts. 61 e 62, p. 64–65)
+>
+> > [!question]- 07/11 07:40 · Direito Tributário · Treino de Simples Nacional, crédito de ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — isenção na faixa e imunidade impedem o emitente; uso e consumo é regra do comprador (3ª vez no dia)
+> > Considere as situações abaixo, relativas a uma ME optante pelo Simples Nacional que vende mercadorias a um comerciante não optante: I. A ME está em faixa de receita com isenção estadual do ICMS. II. A operação é imune ao ICMS. III. O adquirente destinará a mercadoria ao seu próprio uso e consumo. Segundo a Resolução CGSN nº 140/2018, impedem a ME, emitente, de consignar no documento fiscal a expressão que permite o crédito de ICMS apenas
+> >
+> > (A) I.
+> > (B) <mark style="background:#affad1">I e II.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e III.</mark>
+> > (D) I e III.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==emitente== olha para o ==próprio ICMS==: se ele não paga ICMS "normal" no Simples (==isento na faixa==, operação ==imune==, valor fixo, regime de caixa...), não há crédito para passar adiante. O ==destino== da mercadoria (==uso e consumo==) é problema do ==comprador==, que não se credita (art. 62), mas não proíbe o emitente de consignar.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Regra de quem | Emitente pode consignar? |
+> > > | --- | --- | --- |
+> > > | I. isenção estadual na faixa | emitente (art. 61) | não |
+> > > | II. operação imune | emitente (art. 61) | não |
+> > > | III. uso e consumo do adquirente | adquirente (art. 62) | sim (o comprador é que não se credita) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no dia neste rol (L1 errou, L2 acertou por chute, L3 errou). Hoje caiu na armadilha que o L1 evitou: puxou o "uso e consumo" para o emitente e deixou de fora a isenção na faixa. Teste: "o motivo está no ICMS de quem vende ou no destino de quem compra?"
+> >
+> > > [!quote]- 📜 Texto literal
+> > > A nota resume o art. 61 na tabela; o texto literal dele não está no cofre (o callout literal traz só os arts. 58 e 60).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (`MATERIAS/P2 - Direito Tributário.md:4241`) · grifei em vermelho "isenção estadual na faixa" (4241)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4233-4243` (Res. CGSN 140/2018, arts. 61 e 62, p. 64–65)
+>
+> > [!question]- 07/11 07:00 · Direito Tributário · Treino de Simples Nacional, crédito de ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — o regime de caixa impede consignar o crédito; o destino da mercadoria é regra do comprador
+> > Segundo a Resolução CGSN nº 140/2018, a ME ou EPP optante pelo Simples Nacional não pode consignar no documento fiscal a expressão que permite ao adquirente aproveitar crédito de ICMS quando
+> >
+> > (A) a mercadoria vendida for destinada à comercialização pelo adquirente não optante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a operação for interna, dentro do mesmo Estado.</mark>
+> > (C) a mercadoria for destinada ao uso e consumo do adquirente, pois essa vedação é do emitente.
+> > (D) <mark style="background:#affad1">tiver optado pelo regime de caixa para determinar a base de cálculo mensal.</mark>
+> > (E) estiver nos 2 primeiros meses de atividade.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Duas listas, dois destinatários. O ==emitente optante== não consigna a expressão do crédito (art. 61) quando o ICMS dele não é o "normal" do Simples: ==valor fixo==, ICMS ==não devido pelo Simples==, ==isenção estadual na faixa==, operação ==imune==, ==regime de caixa== ou serviço de ==comunicação e transporte==. Já o ==adquirente== não se credita (art. 62) quando a mercadoria ==não vai para comercialização ou industrialização== (uso e consumo). Operação interna não impede nada.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Regra | Situações |
+> > > | --- | --- | --- |
+> > > | emitente optante (art. 61) | não consigna a expressão | valor fixo; ICMS fora do Simples; isenção na faixa; imunidade; **regime de caixa**; comunicação e transporte |
+> > > | adquirente (art. 62) | não se credita | alíquota não informada; mercadoria **não** destinada a comercialização ou industrialização; casos do art. 61 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (03/11, comparação). Chute (?). A C é o distrator construído do seu erro anterior: uso e consumo é regra do **comprador**, não do emitente. A B (operação interna) não existe em nenhuma das listas.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > A nota resume o art. 61 na tabela; o texto literal dele não está no cofre (o callout literal traz só os arts. 58 e 60).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (`MATERIAS/P2 - Direito Tributário.md:4239-4241`) · grifei em vermelho "regime de caixa" (4241)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:4233-4243` (Res. CGSN 140/2018, arts. 58 a 62, p. 60–65)
+>
 > > [!question]- 07/11 06:10 · Direito Tributário · Treino de jurisprudência (multa isolada) (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada vinculada a tributo: teto de 60% do tributo (reincidência de 06/11)
 > > Lei estadual prevê multa isolada, em percentual, por descumprimento de obrigação acessória vinculada a um tributo, sem circunstâncias agravantes. Segundo o STF, essa multa não pode ultrapassar
 > >

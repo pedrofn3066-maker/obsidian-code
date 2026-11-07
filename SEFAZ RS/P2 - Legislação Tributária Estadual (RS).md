@@ -5028,6 +5028,9 @@ Linha do tempo: reunião → **10 dias** (resolução no DOU, art. 2º §3º) �
 ## Lei Complementar nº 160/17 
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-22
 
+> [!example]- 🗺️ Mapa mental: LC 160 na transição do IBS: a régua do § 2º-A × a régua das alíquotas (questão do L7, 07/11)
+> ![[Mapa - LC 160 na transição do IBS (07-11).excalidraw]]
+
 **Art. 1º, I-II**
 
 > Mediante convênio celebrado nos termos da Lei Complementar nº 24, de 7 de janeiro de 1975, os Estados e o Distrito Federal poderão deliberar sobre:
@@ -5623,7 +5626,7 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 - [ ] status [dom:: 2] [peso:: 3]
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
-- É constitucional a incidência de **ST e do DIFAL** para ME e EPP optantes do Simples Nacional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única (STF, Plenário, ADI 6.030/DF, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
+- <mark style="background:rgba(255,0,0,0.25)">É constitucional</mark> a incidência de <mark style="background:rgba(255,0,0,0.25)">**ST e do DIFAL**</mark> para ME e EPP optantes do Simples Nacional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única (STF, Plenário, ADI 6.030/DF, 16/08/2024, Info 1146). — *Resumo Jurisp. Trib., p. 31*
 
 
 > [!info]- Ponte
@@ -5642,9 +5645,9 @@ A regra geral do art. 12 I é a **saída** da mercadoria; para a ST (p/ frente o
 
 > Art. 31-A. Em relação aos fatos geradores ocorridos de 1º de janeiro de 2029 a 31 de dezembro de 2032, as alíquotas do imposto serão reduzidas nas seguintes proporções das alíquotas previstas nas legislações dos Estados ou do Distrito Federal, vigentes em 31 de dezembro de 2028: I - 10%, em 2029; II - 20%, em 2030; III - 30%, em 2031; e IV - 40%, em 2032.
 > § 1º O disposto no caput aplica-se a todas as operações e prestações tributadas pelo imposto, inclusive: I - aos combustíveis sobre os quais a incidência ocorre uma única vez (LC 192/2022); II - às alíquotas estabelecidas nas Resoluções do Senado nº 22/1989 e nº 13/2012.
-> § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas.
+> § 2º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão <mark style="background:rgba(255,0,0,0.25)">reduzidos na mesma proporção da redução das alíquotas</mark>.
 > § 5º Compete ao Conselho Nacional de Política Fazendária (Confaz) estabelecer a disciplina a ser observada [...]. § 6º [...] as deliberações serão aprovadas por maioria simples dos votos.
-> § 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+> § 7º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, <mark style="background:rgba(255,0,0,0.25)">não se aplicando a redução prevista no § 2º-A</mark> do art. 3º da referida Lei Complementar.
 (LC 87/96, art. 31-A, p. 18)
 
 ⚠️ Redução **progressiva**: 10/20/30/40% de 2029 a 2032. As deliberações do CONFAZ sobre essa disciplina saem por **maioria simples** — quórum diferente dos quóruns de convênio da LC 24/75 e da LC 160/2017.

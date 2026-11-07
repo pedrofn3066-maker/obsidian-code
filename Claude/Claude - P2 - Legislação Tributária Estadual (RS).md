@@ -10,6 +10,34 @@ tags:
 
 ### 07/11
 
+> [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · LC 160 na transição: benefícios caem com as alíquotas, sem o § 2º-A (L7 da /aula S3)
+> **Explicação do Tutor:**
+> De 2029 a 2032, o benefício ==acompanha a alíquota==: 10%, 20%, 30%, 40% a menos. A redução de ==20% ao ano== do § 2º-A da LC 160 ==não se soma==: o art. 31-A, § 7º, da LC 87 a afasta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regra | Vale de 2029 a 2032? |
+> > | --- | --- |
+> > | redução proporcional às alíquotas (art. 31-A) | sim |
+> > | 20% ao ano do § 2º-A da LC 160 | não (afastada) |
+> > | as duas somadas | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]]
+
+> [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · ADI 6.030: ST e DIFAL do optante do Simples são constitucionais (L2 da /aula S3, chute)
+> **Explicação do Tutor:**
+> Estar no Simples ==não tira== a empresa de todo ICMS. A ==ST== e o ==DIFAL== ficam ==fora do DAS==, e o STF disse que é ==constitucional nos dois==: escolha legítima do legislador.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | ICMS do optante | Onde se paga |
+> > | --- | --- |
+> > | operação própria | no DAS |
+> > | ST | fora do DAS (constitucional) |
+> > | DIFAL | fora do DAS (constitucional) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]]
+
 > [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · ITCD: ajuste pela UPF-RS e a exceção dos 30 dias (R3 da /revisao S1, chute)
 > **Explicação do Tutor:**
 > Todo imposto do ITCD passa pela ==UPF-RS==: o ==vencido== usa a do ==vencimento==, o ==não vencido== usa a do ==pagamento==. Só escapa do ajuste o não vencido ==pago em até 30 dias da avaliação==.

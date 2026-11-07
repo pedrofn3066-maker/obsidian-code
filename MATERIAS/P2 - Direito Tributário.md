@@ -4238,7 +4238,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 | Não pode consignar a expressão do crédito (art. 61) | O adquirente não pode se creditar (art. 62) |
 | --- | --- |
-| ICMS por valores fixos mensais; ICMS não devido pelo Simples; isenção estadual na faixa; operação imune; optante pelo <mark>regime de caixa</mark>; serviço de comunicação, <mark style="background:rgba(255,0,0,0.25)">transporte interestadual ou intermunicipal</mark> | alíquota do art. 60, §1º, não informada; mercadoria não destinada a comercialização ou industrialização; operação nas situações do art. 61, I a VI |
+| ICMS por valores fixos mensais; ICMS não devido pelo Simples; <mark style="background:rgba(255,0,0,0.25)">isenção estadual na faixa</mark>; <mark style="background:rgba(255,0,0,0.25)">operação imune</mark>; optante pelo <mark style="background:rgba(255,0,0,0.25)">regime de caixa</mark>; serviço de comunicação, <mark style="background:rgba(255,0,0,0.25)">transporte interestadual ou intermunicipal</mark> | alíquota do art. 60, §1º, não informada; mercadoria não destinada a comercialização ou industrialização; operação nas situações do art. 61, I a VI |
 
 - O destinatário que usa crédito indevido ou a maior **estorna** o crédito, sem prejuízo das sanções ao emitente (art. 62, parágrafo único).
 

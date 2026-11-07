@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-06
+atualizado: 2026-11-07
 ---
 
 # Agenda
@@ -142,13 +142,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Simples Nacional (LC 123/2006)
 
-**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (retenção de ISS, vedações à opção e crédito de ICMS na compra de optante, §§ 1º a 3º do art. 58) e [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (baixa presumida, responsabilidade solidária e opção em início de atividade) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `13/10`, `27/10`, `28/10` e `03/11`) · **Aula:** [[Claude - P2 - Direito Tributário]]
+**Treinado:** [[P2 - Direito Tributário#Das Disposições Preliminares (arts. 1º e 2º da LC nº 123/2006)]], [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (retenção de ISS, vedações à opção e crédito de ICMS na compra de optante, §§ 1º a 3º do art. 58) (e, em 07/11, o rol do art. 61, o crédito de 1,36% × 1,44% e o ICMS fora do DAS) e [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] (baixa presumida, responsabilidade solidária e opção em início de atividade) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `13/10`, `27/10`, `28/10` e `03/11` e `07/11`) · **Mapas:** 3 mapas de erros do Simples (07/11) no `🎯 Mapeamento de Pontos Cegos` · **Aula:** [[Claude - P2 - Direito Tributário]]
 
 > [!todo] Próxima sessão
-> Abrir pela fila: **ISS por valor fixo** (sem retenção, salvo ISS devido a outro Município; errou em 13/10 e 03/11, volta 04/11) e o **rol em que o optante não consigna o crédito** (acerto chutado em 03/11, volta 04/11); depois **baixa** (silêncio de 60 dias, solidária) e **opção em início de atividade** (30 dias), que voltam em 05/11, e o **1,36% × 1,44%**, em 07/11. Ainda sem treino: **Fórum, CGSN e CGSIM** (3 erros seus em Disposições Preliminares, voltam hoje na fila), **isenção do IR sobre lucros distribuídos** (2 erros em 11/10), as **Vedações da LC 123** (peso 3), a Definição de ME/EPP e o MEI, e da parte 2 de Tributos e Contribuições: sublimites de ICMS e ISS, regime de caixa, alíquota efetiva, fator "r" e Anexos III, IV e V, PGDAS-D e ICMS-ST.
+> A fila traz de volta o **rol do art. 61** em **09/11** (o emitente não consigna o crédito em 6 casos: **fixo, fora, faixa, imune, caixa, serviço**; foram 3 erros em 07/11, cada vez faltando um item) e o **ICMS fora do DAS** em **11/11**. Ainda sem treino: os **sublimites** de ICMS e ISS (R$ 1,8 mi e R$ 3,6 mi), **Fórum, CGSN e CGSIM**, a **isenção do IR sobre lucros distribuídos**, as **Vedações da LC 123**, a Definição de ME/EPP e o MEI, e da parte 2 de Tributos e Contribuições: regime de caixa, alíquota efetiva, fator "r", Anexos III, IV e V e PGDAS-D.
 
-> [!info]- Desempenho (03/11, /aula)
-> **12 de 18** (67%) em 6 lotes, estilo FCC: 2/3, 0/3, 3/3, 1/3, 3/3 e 3/3. Padrão: **uma palavra ou número trocado** (presumida × pendente, solidária × subsidiária, 30 × 60 dias, 1,44% como critério de tempo), a regra geral colada na exceção (ISS por valor fixo) e o âmbito lido pela metade (transporte intermunicipal). Calibração: certeza 3/3, sem marca 8/12, chute 1/3; nenhuma ilusão de saber e um acerto frágil (rol do emissor). Funcionou: refazer no mesmo dia os pontos errados em ângulo novo (lotes 3 e 5, ambos 3/3) e descartar condições inventadas nos distratores (lote 6, 3/3).
+> [!info]- Desempenho (07/11, /aula S3)
+> Parte LC 123 da sessão: **6 de 9** em 4 lotes. O único ponto que falhou foi o **rol do art. 61**: 2 erros e 1 chute certo em redações diferentes, e o 4º lote (2 drills) mostrou que a separação emitente × comprador já funciona. Falta decorar o rol inteiro. O 1,36% × 1,44% (errado em 03/11) veio com certeza e acerto, e o ICMS fora do DAS também. Funcionou: o drill em par gêmeo (regra do emitente × regra do comprador).
 
 ## Estatística
 
@@ -326,3 +326,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (06/11, /aula)
 > **12 de 16** (75%) em 5 lotes (3/3, 2/4, 3/3, 2/3, 2/3), estilo FCC. Padrões dos 4 erros: **classificar o terceiro pelo comportamento** e não pela posição na lei (tabelião "pagaria tudo", diretor "solidário"; 2), **contaminação do IR** (cálculo por parcelas em vez de faixa única; 1) e **par invertido** na correção pela UPF-RS (1, chute). Funcionou: refazer o erro com outra redação no lote seguinte (os 3 primeiros voltaram certos). Calibração da sessão: certeza 3/3, chute 2/3, nenhuma ilusão de saber. Nenhum conceito dominado ainda. Divergência a registrar pelo /triar-inbox: a LC 227/2026 (art. 157) põe o **donatário** como contribuinte na doação, e a Lei 8.821/89 põe o **doador**. Grifos vermelhos na nota (linhas 6731 a 6976 e 6805/6827 no texto literal).
+
+## Legislação Tributária Estadual do RS (Simples estadual, LC 160/17 e benefícios fiscais)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]], [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] (ADI 6.030), [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]], [[P2 - Legislação Tributária Estadual (RS)#- Lei Complementar nº 24/75]] (quóruns) e [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] (Tema 817 e art. 31-A da LC 87) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#07/11]] (ADI 6.030 e transição do IBS) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Abrir pelo que ainda **não teve item**: os **sublimites** de ICMS (R$ 1,8 mi e R$ 3,6 mi) e as 3 jurisprudências do heading de benefícios fiscais (**ADI 5.363**, benefício para produto do próprio território; **ADI 6.152**, redução de alíquota com convênio e impacto; **ADI 3.495**, veículo de PcD com convênio posterior). Depois, pela fila: a **transição do IBS** (benefício da LC 160 cai na proporção das alíquotas, 10/20/30/40%, sem o § 2º-A; errado em 07/11) e os §§ 1º, 4º a 8º e o art. 4º da LC 160 (acerto chutado no L6, confirmado depois só nos §§ 5º, 7º e 8º). Na Lei 13.036, falta o art. 6º (microprodutores rurais).
+
+> [!info]- Desempenho (07/11, /aula S3)
+> **11 de 13** nos lotes da parte estadual (Lei 13.036 4/4, ADI 6.030 1/2, LC 160 em 3 lotes: 3/3, 3/3, 2/3, do iniciante ao avançado). Os 2 erros: **tese dividida** (ADI 6.030 vale para ST **e** DIFAL) e **duas regras somadas** (o art. 31-A da LC 87 afasta o § 2º-A da LC 160). Calibração da sessão S3 inteira: certeza 8/8, sem marca 6/8, chute 3/6; nenhuma ilusão de saber. Funcionou: subir de nível a cada lote limpo, até o avançado com casos combinados (Tema 817 + art. 1º + art. 5º, todos certos).

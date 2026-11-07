@@ -34,7 +34,70 @@ tags:
 
 ### 07/11
 
-> [!calendar]- 📅 07/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 07/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 07/11 08:50 · Legislação Tributária Estadual (RS) · Treino de LC 160/2017 e transição do ICMS (estilo FCC, item ilustrativo, sem lastro de prova) — de 2029 a 2032 os benefícios caem na proporção das alíquotas, sem a redução de 20% ao ano da LC 160
+> > Um benefício de ICMS destinado à manutenção das atividades comerciais foi reinstituído com base na LC nº 160/2017. A LC nº 160/2017 previa, a partir do 12º ano, redução de 20% ao ano no direito de fruição desses benefícios. Considerando a transição do ICMS para o IBS (EC nº 132/2023 e art. 31-A da LC nº 87/1996), entre 2029 e 2032 esse benefício
+> >
+> > (A) será reduzido em 20% ao ano, conforme a LC nº 160/2017, sem relação com a redução das alíquotas do ICMS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">sofrerá, cumulativamente, a redução de 20% ao ano da LC nº 160/2017 e a redução proporcional às alíquotas.</mark>
+> > (C) será mantido integralmente até o fim do prazo de 15 anos, por se tratar de direito adquirido.
+> > (D) será extinto em 1º de janeiro de 2029, com o início da redução das alíquotas do ICMS.
+> > (E) <mark style="background:#affad1">será reduzido na mesma proporção da redução das alíquotas do ICMS (10%, 20%, 30% e 40%), não se aplicando a redução de 20% ao ano prevista na LC nº 160/2017.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na transição, ==uma régua substitui a outra==, e elas não se somam. De 2029 a 2032 as alíquotas do ICMS caem ==10%, 20%, 30% e 40%==, e os benefícios caem ==na mesma proporção== (art. 31-A, § 2º, da LC 87). Para os benefícios da LC 160, o § 7º diz expressamente: ==não se aplica== a redução de 20% ao ano do ==§ 2º-A==. O § 2º-A continua no texto da LC 160, mas está ==neutralizado==.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ano | Alíquota do ICMS | Benefício da LC 160 |
+> > > | --- | --- | --- |
+> > > | 2029 | −10% | −10% (não −20%) |
+> > > | 2030 | −20% | −20% |
+> > > | 2031 | −30% | −30% |
+> > > | 2032 | −40% | −40% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "cumulativamente" junta duas regras verdadeiras em si, o § 2º-A no texto da LC 160 e o art. 31-A, quando uma afasta a outra. Em transição de regime, procure o "não se aplicando".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 87/96, art. 31-A, § 2º: "No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas." § 7º: "Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Benefícios fiscais estaduais, LC 24/75, CONFAZ e guerra fiscal]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5643-5650`) e [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] (`:5084-5088`) · grifei em vermelho "reduzidos na mesma proporção da redução das alíquotas" (5645) e "não se aplicando a redução prevista no § 2º-A" (5647)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5643-5650` (LC 87/96, art. 31-A, p. 18) e `:5084-5088` (LC 160/2017, art. 3º, § 2º-A, p. 5)
+>
+> > [!question]- 07/11 07:20 · Legislação Tributária Estadual (RS) · Treino de Simples Nacional na ótica estadual (estilo FCC, item ilustrativo, sem lastro de prova) — ST e DIFAL de optante do Simples são constitucionais (ADI 6.030)
+> > Lei estadual exige o ICMS por substituição tributária e o diferencial de alíquotas (DIFAL) de microempresas e empresas de pequeno porte optantes pelo Simples Nacional, fora do documento único de arrecadação. Segundo o STF, essa cobrança é
+> >
+> > (A) inconstitucional, porque viola o tratamento favorecido e diferenciado garantido a essas empresas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">constitucional quanto à substituição tributária, mas inconstitucional quanto ao DIFAL.</mark>
+> > (C) constitucional quanto ao DIFAL, mas inconstitucional quanto à substituição tributária.
+> > (D) constitucional apenas se autorizada por convênio celebrado no CONFAZ.
+> > (E) <mark style="background:#affad1">constitucional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O Simples ==não blinda== a empresa de todo ICMS. A própria LC 123 deixa ==fora do DAS== o ICMS por ==ST== e o ==DIFAL== das aquisições interestaduais, e o STF disse que isso é ==constitucional== nos ==dois casos==: o legislador pode escolher submeter essas operações a um procedimento diferente da guia única (ADI 6.030, 2024).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | ICMS do optante | Onde se paga | Constitucional? |
+> > > | --- | --- | --- |
+> > > | operação própria comum | dentro do DAS | — |
+> > > | ST, monofásico, antecipação | fora do DAS | sim (ADI 6.030) |
+> > > | DIFAL nas aquisições interestaduais | fora do DAS | sim (ADI 6.030) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chute (?). A FCC divide a tese ("constitucional quanto a um, inconstitucional quanto ao outro") para pegar quem lembra só de metade. A tese do STF vale para ST **e** DIFAL juntos.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "É constitucional a incidência de ST e do DIFAL para ME e EPP optantes do Simples Nacional, por legítima opção do legislador de submetê-las a procedimento diverso do recolhimento por guia única (STF, Plenário, ADI 6.030/DF, 16/08/2024, Info 1146)." Base legal da cobrança fora do DAS: Res. CGSN 140/2018, art. 5º, XII (`MATERIAS/P2 - Direito Tributário.md:3542`).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5626`) · grifei em vermelho "É constitucional" e "ST e do DIFAL" (5626)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5626` (Resumo de Jurisprudência VINTEUM, p. 31)
+>
 > > [!question]- 07/11 05:45 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — ajuste pela UPF-RS: não se aplica ao imposto não vencido pago em 30 dias da avaliação
 > > Pela Lei nº 8.821/89, a base de cálculo do ITCD é ajustada pela UPF-RS: divide-se o valor pela UPF-RS da data da avaliação e multiplica-se pela de outra data. Não se aplica esse ajuste
 > >
@@ -2288,6 +2351,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
 > >
 > >
 > >

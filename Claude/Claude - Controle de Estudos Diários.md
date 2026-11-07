@@ -17,6 +17,21 @@ tags:
 ### Outubro 2026
 
 > [!calendar]- 📅 07/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 160 na transição do IBS: benefícios caem com as alíquotas (art. 31-A da LC 87), sem a redução de 20% do § 2º-A (L7 da /aula S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Rol do art. 61 da Res. CGSN 140 completo (fixo, fora, faixa, imune, caixa, serviço) (L4 da /aula S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Simples: isenção na faixa e imunidade impedem o emitente; uso e consumo é do comprador (L3 da /aula S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ADI 6.030: ST e DIFAL de optante do Simples são constitucionais, os dois (L2 da /aula S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Simples Nacional: emitente não consigna o crédito de ICMS (regime de caixa etc.) × adquirente não se credita (uso e consumo) (L1 da /aula S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Multa isolada: 60% do tributo vinculado (100% com agravantes); 20% só sobre a operação (R4 da /revisao S1, reincidência).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
