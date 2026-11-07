@@ -30,12 +30,191 @@ tags:
 - **LC 214/2025: reduções de alíquota, operações de crédito, bens imóveis e compensação do IS — 9/9 erros do caderno C07 RETRI Ninja ISS/Santos (03/10/2026):** ponto cego de **conteúdo**, 2 erros em cada um de 4 assuntos (reduções a zero, arts. 143 a 156; crédito e garantias, arts. 192 a 200; bens imóveis, arts. 251 a 270; compensação pela troca IPI → IS, arts. 477 a 479) mais 1 em reduções de 60% (art. 138). Todos os dispositivos **não estão no cofre** (ele só tem o nível EC 132 nesses temas). Dados a fixar: art. 152, I (táxi, intervalo de 2 anos); art. 146, § 3º (ato conjunto Fazenda + CGIBS, 120 dias); art. 254, III e art. 263, III (locação: fato gerador no pagamento, contribuinte o locador); art. 477, §§ 1º e 2º (apuração mensal; negativo deduz no mês seguinte, positivo entrega no segundo mês); art. 479, § 2º (vedada qualquer restrição à entrega).
 - **Sujeição passiva: contribuinte × não contribuinte × responsável (arts. 21 a 26 e 164 a 165 da LC nº 214/2025) — 2/3 erros do caderno C08 RETRI Ninja ISS/Santos Guruja (07/10/2026):** ponto cego de **conteúdo**, nos dois casos por **estender a condição de contribuinte** a quem a lei trata de outro jeito: o nanoempreendedor (#3846967) é **não contribuinte** por regra e só entra se optar (art. 26, IV e § 1º, II), e o adquirente sem documento fiscal (#4122710) é **responsável solidário** (art. 24, I), não contribuinte (art. 21, II só tem licitação pública e leilão judicial). O #4122710 (FCC SEFAZ-CE Q17) já estava absorvido no cofre como prova anterior com lupa. O terceiro erro do lote foi **local da operação** (#4122708, art. 11): critério da entrega (bem material, inciso I) colado no bem imaterial, que cai no inciso X (domicílio do adquirente). Os arts. 164 e 165 (produtor rural, R$ 3,6 mi) **não estão no cofre**.
 - **Caderno C03 RETRI Ninja Guruja (04/11/2026), 7 erros (6 entradas novas, #3370870 já registrada em 24/09), sem lacuna de conteúdo nova: padrão comportamental nos dois sentidos.** 5 dos 7 foram marcar Certo em item com **um termo trocado**: Selic diária no lugar de mensal + 1% (art. 39, § 9º × § 11), 365 dias e 10 dias no lugar de 360 e 15 (§§ 6º e 7º), "apenas compensação" no lugar de compensação ou ressarcimento (§ 1º), alíquota zero somada à anulação de créditos (arts. 51 e 52) e "alguma" no lugar de "nenhuma" das duas modalidades do art. 48. Os outros 2 (art. 46, § 2º, apuração assistida; art. 53, § 1º, ressarcimento no lugar do inciso III) foram o já conhecido marcar Errado em item literal. Subtópicos: **Ressarcimento (art. 39)**, 3 erros, e **Não cumulatividade (arts. 47 a 56)**, 3 erros; os dois já estavam bem grifados no cofre, então o gargalo é leitura de uma palavra, não falta de nota. **Reincidência:** #3370870 (art. 39, § 1º: o remanescente do saldo a recuperar pode ser compensado **ou ressarcido**, não "apenas compensado") foi errada em 24/09 e de novo em 04/11, com a mesma alternativa marcada (Certo). A entrada de referência está em 24/09 neste caderno; o que falha é o "apenas" no fecho de um item que começa literal.
+- **Caderno C03 RETRI Ninja Guruja, segunda leva (registrada em 06/11/2026 pela `/absorver-caderno`), 7 entradas novas:** de novo o padrão comportamental, agora no sentido oposto: 5 dos 7 foram marcar **Errado** em item certo e literal (#3354332 imputação do responsável, #3370873 e #3370872 prazos de 60 e 30 dias do art. 40, #3345589 apuração assistida, #3314345 Simples sem crédito). Os outros 2 são de conteúdo: #3314347 (falência do adquirente **permite** crédito, art. 47, § 11) e #3561802 (art. 38: "não gerou crédito" + art. 166 do CTN).
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 06/11 10:40 · Reforma Tributária · Treino de ressarcimento (estilo FCC, item ilustrativo, sem lastro de prova) — fora da conformidade e fora do art. 40: 180 dias
+> > Na LC 214/2025, o pedido de ressarcimento de contribuinte fora de programa de conformidade, que não atende às hipóteses de prazo reduzido, deve ser apreciado em até:
+> >
+> > (A) 30 dias.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">60 dias.</mark>
+> > (C) 90 dias.
+> > (D) 360 dias.
+> > (E) <mark style="background:#affad1">180 dias.</mark>
+> >
+> > **Marquei:** 🟥 B (certeza: ilusão de saber) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A escada tem três degraus: ==30 dias== para quem está em programa de conformidade e atende ao art. 40; ==60 dias== para quem atende ao art. 40 (ativo imobilizado ou valor até 150% da média), fora da conformidade; ==180 dias== nos <span class="g-cond">==demais casos==</span>. O item tirava as duas portas (conformidade e art. 40), então é 180.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Conformidade? | Atende ao art. 40? | Prazo |
+> > > | --- | --- | --- |
+> > > | sim | sim | 30 dias |
+> > > | não | sim | 60 dias |
+> > > | — | não | 180 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 60 exige o art. 40. Sem ele, cai no residual de 180, mesmo fora da conformidade.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 39, § 3º (resumo da nota, sem o texto literal no cofre): até 30 dias (programas de conformidade que atendam ao art. 40), até 60 dias (pedidos que atendam ao art. 40) e até 180 dias (demais casos).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1500`) · grifei em vermelho "demais casos" (1500)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1496-1505` (LC 214/2025, arts. 39, § 3º, e 40)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3354332) — Pagamento pelo responsável: vincula à operação; sem operação, ordem cronológica
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. Na hipótese de extinção dos débitos da CBS por meio da modalidade pagamento por aquele a quem esta Lei Complementar atribuir responsabilidade, caso se refira a uma operação específica, a extinção desses valores será vinculada a essa operação. Mas, caso não se refira a uma operação específica, será imputada aos valores dos débitos não extintos da CBS incidentes sobre as operações ocorridas no período de apuração na ordem cronológica do documento fiscal, segundo critérios estabelecidos no regulamento.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na extinção por <mark style="background:#fff88f">pagamento pelo responsável</mark> (**art. 27, V, LC 214/2025**), o valor fica <span class="g-cond">vinculado à operação específica</span>; se não se referir a uma, é imputado como nos incisos I e II: aos débitos não extintos do período, em <span class="g-cond">ordem cronológica do documento fiscal</span>.
+> > >
+> > > O item descreveu exatamente as duas pernas do parágrafo único. Item certo.
+> >
+> > > [!tip] 💡 Macete
+> > > I e II (compensação, pagamento do contribuinte) = fila cronológica; III e IV (split, adquirente) = presos à operação; V (responsável) = híbrido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Modalidades de extinção dos débitos (arts. 27 e 28)]] (`MATERIAS/P2 - Reforma Tributária.md:1363`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1363` (LC 214/2025, art. 27, parágrafo único)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRE SEFAZ GO 2025, #3561802) — Restituição do IBS/CBS: operação sem crédito ao adquirente + art. 166 do CTN
+> > De acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária, analise o que se pede. No que diz respeito à situação de pagamento indevido ou a maior do IBS ou da CBS, assinale a alternativa correta:
+> >
+> > (A) Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao contribuinte na hipótese em que a operação tenha gerado crédito para o adquirente dos bens ou serviços, independentemente de quem haja assumido o encargo financeiro da operação.
+> > (B) Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao contribuinte na hipótese em que a operação não tenha gerado crédito para o adquirente dos bens ou serviços, independentemente de quem haja assumido o encargo financeiro da operação.
+> > (C) Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao contribuinte na hipótese em que a operação tenha gerado crédito para o adquirente dos bens ou serviços. Ademais, também é necessário que o solicitante prove haver assumido o encargo financeiro, ou, no caso de tê-lo transferido a terceiro, estar por este expressamente autorizado a receber a restituição.
+> > (D) <mark style="background:#affad1">Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS somente será devida ao contribuinte na hipótese em que a operação não tenha gerado crédito para o adquirente dos bens ou serviços. Ademais, também é necessário que o solicitante prove haver assumido o encargo financeiro, ou, no caso de tê-lo transferido a terceiro, estar por este expressamente autorizado a receber a restituição.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Em caso de pagamento indevido ou a maior, a restituição do IBS e da CBS será devida ao contribuinte independentemente de a operação ter ou não gerado crédito para o adquirente dos bens ou serviços. No entanto, é necessário que o solicitante prove haver assumido o encargo financeiro, ou, no caso de tê-lo transferido a terceiro, estar por este expressamente autorizado a receber a restituição.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A restituição só é devida se, <span class="g-cond">cumulativamente</span>, (I) a operação <mark style="background:#fff88f">não tiver gerado crédito para o adquirente</mark> e (II) for observado o **art. 166 do CTN** (prova de ter assumido o encargo ou autorização de quem o assumiu) (**art. 38, LC 214/2025**).
+> > >
+> > > **(A)** e **(C)** trocam para "tenha gerado crédito". **(B)** dispensa o art. 166. **(E)** dispensa a condição do crédito.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As alternativas combinam as duas condições em 2 × 2: crédito sim/não × art. 166 sim/não. Só a dupla "não gerou crédito + art. 166" está certa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Pagamento indevido ou a maior (art. 38)]] (`MATERIAS/P2 - Reforma Tributária.md:1465`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1465-1468` (LC 214/2025, art. 38, texto literal)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3370873) — Ressarcimento de crédito do ativo imobilizado, fora da conformidade: 60 dias
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. No caso de solicitação de ressarcimento de créditos do IBS relativos à aquisição de bens e serviços incorporados ao ativo imobilizado do contribuinte, a apreciação será feita pelo Comitê Gestor do IBS. Caso o contribuinte não seja enquadrado em programas de conformidade desenvolvidos pelo Comitê Gestor do IBS e pela RFB, o prazo para a apreciação do pedido será de até 60 dias contados da data da solicitação.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Crédito de bens e serviços do <mark style="background:#fff88f">ativo imobilizado</mark> está no **art. 40, I**, então entra na faixa reduzida: <span class="g-prazo">30 dias</span> com programa de conformidade e <span class="g-prazo">60 dias</span> sem ele (**art. 39, § 3º, LC 214/2025**). O residual de <span class="g-prazo">180 dias</span> é para quem não atende ao art. 40.
+> > >
+> > > Item certo: fora da conformidade, mas no art. 40, o prazo é de até 60 dias.
+> >
+> > > [!example-] 🧩 Quadro
+> > > | Conformidade? | Atende ao art. 40? | Prazo |
+> > > | --- | --- | --- |
+> > > | sim | sim | 30 dias |
+> > > | não | sim | 60 dias |
+> > > | — | não | 180 dias |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1498`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1496-1505` (LC 214/2025, arts. 39, § 3º, e 40, I)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3370872) — Ressarcimento do ativo imobilizado, com programa de conformidade: 30 dias
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. No caso de solicitação de ressarcimento de créditos do IBS relativos à aquisição de bens e serviços incorporados ao ativo imobilizado do contribuinte a apreciação será feita pelo Comitê Gestor do IBS. Caso o contribuinte seja enquadrado em programas de conformidade desenvolvidos pelo Comitê Gestor do IBS e pela RFB, o prazo para a apreciação do pedido será de até 30 dias contados da data da solicitação.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Com o contribuinte em <mark style="background:#fff88f">programa de conformidade</mark> do CGIBS e da RFB e o pedido no art. 40 (ativo imobilizado), o prazo é de até <span class="g-prazo">30 dias</span> (**art. 39, § 3º, I, LC 214/2025**).
+> > >
+> > > Item certo. É o par do #3370873: a mesma situação, só muda a conformidade (30 × 60).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1498`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1496-1505` (LC 214/2025, arts. 39, § 3º, e 40, I)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3345589) — Apuração assistida: faculdade do CGIBS e da RFB; saldo positivo a recolher, negativo a recuperar
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. O Comitê Gestor do IBS e a RFB poderão, respectivamente, apresentar ao sujeito passivo apuração assistida do saldo do IBS e da CBS do período de apuração. O saldo resultante dessa apuração constituirá saldo a recolher, quando positivo, ou saldo a recuperar, quando negativo.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > CGIBS e RFB <span class="g-cond">poderão</span> apresentar a <mark style="background:#fff88f">apuração assistida</mark> (**art. 46, LC 214/2025**), e o saldo da apuração é <span class="g-cond">a recolher</span> quando positivo e <span class="g-cond">a recuperar</span> quando negativo (**art. 45, § 3º**).
+> > >
+> > > Item certo. O "respectivamente" casa CGIBS ↔ IBS e RFB ↔ CBS.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC costuma trocar o "poderão" por "deverão": a apuração assistida é faculdade do Fisco, não dever.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Apuração e confissão de dívida (arts. 42 a 46)]] (`MATERIAS/P2 - Reforma Tributária.md:1527`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1525-1527` (LC 214/2025, arts. 45, § 3º, e 46)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3314347) — Falência do adquirente: o fornecedor PODE se creditar dos débitos extintos não pagos
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. O contribuinte do IBS e da CBS no regime regular não poderá se creditar dos valores dos débitos extintos relativos a fornecimentos de bens e serviços não pagos por adquirente que tenha a falência decretada.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O **art. 47, § 11, LC 214/2025** <mark style="background:#fff88f">permite</mark> ao contribuinte se creditar dos débitos extintos de fornecimentos não pagos por adquirente com falência decretada, desde que: (I) a aquisição <span class="g-cond">não tenha permitido crédito</span> ao adquirente; (II) a operação esteja registrada na contabilidade desde o fato gerador; (III) o pagamento dos credores do falido esteja <span class="g-cond">encerrado de forma definitiva</span>.
+> > >
+> > > O item negou a possibilidade. Item errado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverteu permissão em vedação. A regra existe, com três condições cumulativas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)]] (`MATERIAS/P2 - Reforma Tributária.md:1561`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1561` (LC 214/2025, art. 47, § 11)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3314345) — Simples sem opção pelo regime regular: o optante não se apropria de créditos
+> > Julgue o item a seguir de acordo com a Lei Complementar nº 214/2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária. Na hipótese de o pagamento do IBS e da CBS ser realizado por meio do Simples Nacional, quando não for exercida a opção pelo regime regular, não será permitida a apropriação de créditos do IBS e da CBS pelo optante pelo Simples Nacional.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Com o IBS e a CBS pagos pelo Simples, <span class="g-cond">sem opção pelo regime regular</span>, o optante <mark style="background:#fff88f">não se apropria de créditos</mark> (**art. 47, § 9º, I, LC 214/2025**). Quem compra dele, no regime regular, credita o valor pago no Simples (inciso II).
+> > >
+> > > Item certo.
+> >
+> > > [!tip] 💡 Macete
+> > > Optante não credita; quem compra do optante credita o que ele pagou no DAS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)]] (`MATERIAS/P2 - Reforma Tributária.md:1559`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1559` (LC 214/2025, art. 47, § 9º) e `:461`
 
 ### 05/11
 
@@ -238,6 +417,133 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — já estava no cofre (art. 48 em **IMPORTANTE**, com "exclusivamente" em negrito; sem grifo `g-cond`, deixei como está).
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1565` · comentário do TEC (texto legal da LC 214/2025)
+
+### 01/11
+
+> [!calendar]- 📅 01/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRE SEFAZ GO 2025, #3509156) — Valor de mercado como base: falta de valor, sem valor determinado, não em dinheiro, partes relacionadas
+> > Assinale a alternativa que NÃO corresponde a uma das hipóteses em que a base de cálculo do IBS e da CBS corresponderá ao valor de mercado, conforme a LC nº 214/2025.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Quando o valor da operação não for representado em dinheiro.</mark>
+> > (B) <mark style="background:#affad1">Quando o contribuinte estiver sujeito ao regime específico de tributação simplificada.</mark>
+> > (C) Quando a operação ocorrer sem valor determinado.
+> > (D) Quando houver falta do valor da operação.
+> > (E) Quando a operação for realizada entre partes relacionadas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 12, § 4º, da LC 214/2025 manda usar o <mark style="background:#fff88f">valor de mercado</mark> (operações comparáveis entre partes não relacionadas) em <span class="g-num">quatro</span> hipóteses: <span class="g-cond">falta do valor da operação</span>, <span class="g-cond">operação sem valor determinado</span>, <span class="g-cond">valor não representado em dinheiro</span> e <span class="g-cond">operação entre partes relacionadas</span>. Regime específico não está na lista: cada regime traz a própria base.
+> > >
+> > > A (marcada) é o inciso III, hipótese verdadeira; a questão pedia a que NÃO corresponde.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comando negativo ("NÃO corresponde"): a marcada era uma hipótese da lista. Releia o comando antes de marcar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] (`MATERIAS/P2 - Reforma Tributária.md:1206`)
+> > > **Fonte:** comentário do TEC (LC 214/2025, art. 12, § 4º) e cofre `MATERIAS/P2 - Reforma Tributária.md:1206`
+>
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AFRE SEFAZ GO 2025, #3561792) — Plataforma digital: não presencial, controla UM ou mais elementos (cobrança, pagamento, termos e condições, entrega)
+> > Sobre a sujeição passiva do IBS e da CBS e o conceito de plataforma digital, assinale a correta.
+> >
+> > (A) … operações presenciais ou por meio eletrônico, **ou** controla apenas um dos elementos: suporte técnico, cobrança, pagamento e entrega.
+> > (B) … operações presenciais ou por meio eletrônico, e controla **dois ou mais** elementos: suporte técnico, cobrança, pagamento e entrega.
+> > (C) … operações presenciais ou por meio eletrônico, e controla **dois ou mais** elementos: entrega, pagamento, cobrança e definição dos termos e condições.
+> > (D) <mark style="background:#affad1">… operações **não presenciais** ou por meio eletrônico, e controla **um ou mais** elementos: entrega, pagamento, cobrança e **definição dos termos e condições**.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">… operações **não presenciais** ou por meio eletrônico, e controla **um ou mais** elementos: **suporte técnico**, cobrança, pagamento e entrega.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Art. 22, § 1º: plataforma digital é a que (I) <span class="g-cond">atua como intermediária</span> em operações <mark style="background:#fff88f">não presenciais ou por meio eletrônico</mark> **e** (II) controla <span class="g-num">um ou mais</span> destes elementos: cobrança, pagamento, <mark style="background:#fff88f">definição dos termos e condições</mark> e entrega.
+> > >
+> > > A E acertou tudo menos o elemento: "suporte técnico" não está na lista.
+> >
+> > > [!tip] 💡 Macete
+> > > Os quatro elementos são o que fecha o negócio: **C**obra, **P**aga, **T**ermos, **E**ntrega. Suporte técnico não fecha negócio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] (`MATERIAS/P2 - Reforma Tributária.md:1284`)
+> > > **Fonte:** sem comentário do TEC; cofre `MATERIAS/P2 - Reforma Tributária.md:1020-1028` (LC 214/2025, art. 22, § 1º, texto colado)
+>
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3277648) — Reembolso por conta e ordem fora da base: documento em nome do TERCEIRO
+> > Não integram a base de cálculo do IBS e da CBS os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por conta e ordem ou em nome de terceiros, desde que a documentação fiscal relativa a essas operações seja emitida em nome do prestador do serviço.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Art. 12, § 2º, IV: o reembolso por conta e ordem fica fora da base <span class="g-cond">desde que a documentação fiscal seja emitida</span> <mark style="background:#fff88f">em nome do terceiro</mark>, não do prestador. O item trocou o titular da nota.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item longo e literal com uma palavra trocada no fim. Leia até o último sujeito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] (`MATERIAS/P2 - Reforma Tributária.md:1204`) · já estava grifado ("seja emitida em nome do terceiro", 1006)
+> > > **Fonte:** comentário do TEC e cofre `MATERIAS/P2 - Reforma Tributária.md:1006` (LC 214/2025, art. 12, § 2º, IV)
+>
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3314326) — SCP sem opção pelo regime regular: paga o sócio OSTENSIVO
+> > A sociedade em conta de participação poderá optar pelo regime regular do IBS e da CBS. No entanto, caso ela não exerça essa opção, o sócio participante ficará obrigado ao pagamento do IBS e da CBS quanto às operações realizadas pela sociedade, vedada a exclusão de valores devidos a sócios ostensivos.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A SCP <span class="g-cond">não é contribuinte</span> (art. 26) e pode optar pelo regime regular. Sem a opção, quem paga é o <mark style="background:#fff88f">sócio ostensivo</mark>, <span class="g-cond">vedada a exclusão de valores devidos a sócios participantes</span> (art. 26, § 4º). O item inverteu os dois sócios.
+> >
+> > > [!tip] 💡 Macete
+> > > Ostensivo é o que aparece para o mercado: é ele que opera e é ele que paga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] (`MATERIAS/P2 - Reforma Tributária.md:1331`)
+> > > **Fonte:** sem comentário do TEC; cofre `MATERIAS/P2 - Reforma Tributária.md:1331` (LC 214/2025, art. 26, § 4º, resumo)
+>
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3253976) — Bonificação: incide; fora se no documento e sem evento posterior, SALVO alíquota específica
+> > O IBS e a CBS incidem sobre operações de fornecimento de bonificações. Vale ressaltar que essa previsão aplica-se também ao bem dado em bonificação que esteja sujeito à alíquota específica por unidade de medida, inclusive quando o fornecimento desse bem constar no respectivo documento fiscal e não depender de evento posterior.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Art. 5º, II: o IBS e a CBS <mark style="background:#fff88f">incidem sobre brindes e bonificações</mark>. § 1º, I: não incide na bonificação que <span class="g-cond">conste do documento fiscal</span> e <span class="g-cond">não dependa de evento posterior</span>. § 1º, II: a incidência vale para o bem com <span class="g-cond">alíquota específica por unidade de medida</span>, <mark style="background:#fff88f">inclusive</mark> na hipótese do inciso I.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Bonificação | Incide? |
+> > > | --- | --- |
+> > > | regra | sim |
+> > > | no documento fiscal e sem evento posterior | não (é desconto incondicional) |
+> > > | idem, mas com alíquota específica (*ad rem*) | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > É a exceção da exceção. Marquei Errado lembrando só do § 1º, I.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fornecimento não oneroso e partes relacionadas (art. 5º)]] (`MATERIAS/P2 - Reforma Tributária.md:1056`)
+> > > **Fonte:** comentário do TEC e cofre `MATERIAS/P2 - Reforma Tributária.md:962-966` (LC 214/2025, art. 5º, II e § 1º)
+>
+> > [!question]- 01/11 (mesma captura, sem hora registrada) · Reforma Tributária · Inéditas (AF SEFAZ PR 2025, #3268371) — Bem desacobertado: fornecimento ocorre quando o bem é ENCONTRADO
+> > No caso de o bem estar desacobertado de documentação fiscal idônea, considera-se ocorrido o fornecimento no momento em que o bem for encontrado.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Art. 10, § 1º, IV: considera-se ocorrido o fornecimento no momento <mark style="background:#fff88f">em que o bem for encontrado desacobertado de documentação fiscal idônea</mark>. Item literal.
+> > >
+> > > Os outros momentos do § 1º: <span class="g-cond">início do transporte</span> (transporte iniciado no País), <span class="g-cond">término do transporte</span> (carga iniciada no exterior), <span class="g-cond">término do fornecimento</span> (demais serviços) e <span class="g-cond">aquisição</span> em licitação de bem apreendido ou abandonado ou em leilão judicial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] (`MATERIAS/P2 - Reforma Tributária.md:1110`)
+> > > **Fonte:** comentário do TEC e cofre `MATERIAS/P2 - Reforma Tributária.md:1110` (LC 214/2025, art. 10, § 1º)
 
 ### 30/10
 

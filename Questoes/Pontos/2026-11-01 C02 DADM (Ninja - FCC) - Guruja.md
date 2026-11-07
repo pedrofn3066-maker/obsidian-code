@@ -6,6 +6,7 @@ caderno: "C02. DADM (Ninja - FCC) - Guruja"
 materia: Direito Administrativo
 banca: FCC
 questoes: 28
+nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C02. DADM (Ninja - FCC) - Guruja (01/11/2026)
 

@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Reincidências da /revisao de 06/11
+> ![[Mapa de erros - Reincidências (06-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros do slot S3 de 05/11 (Lei 6.537/73, Nos Conformes, CE-RS)
 > ![[Mapa de erros - LTE, slot S3 (05-11).excalidraw]]
 
@@ -28,6 +31,311 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 07/11
+
+> [!calendar]- 📅 07/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 07/11 05:45 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — ajuste pela UPF-RS: não se aplica ao imposto não vencido pago em 30 dias da avaliação
+> > Pela Lei nº 8.821/89, a base de cálculo do ITCD é ajustada pela UPF-RS: divide-se o valor pela UPF-RS da data da avaliação e multiplica-se pela de outra data. Não se aplica esse ajuste
+> >
+> > (A) ao imposto vencido e não pago, que usa a UPF-RS da data da avaliação.
+> > (B) <mark style="background:#affad1">ao imposto não vencido pago em até 30 dias da data da avaliação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">ao imposto não vencido, qualquer que seja a data do pagamento.</mark>
+> > (D) ao imposto vencido, se pago em até 30 dias do vencimento.
+> > (E) às transmissões causa mortis com avaliação judicial.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O imposto ==não vencido== tem ajuste, sim: multiplica-se pela UPF-RS da ==data do pagamento== (art. 13, II). A única dispensa é o § 1º: imposto não vencido ==pago em até 30 dias da avaliação== não passa pelo ajuste, porque a UPF-RS mal mudou. A C apaga o prazo de 30 dias e transforma a exceção em regra.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | UPF-RS que multiplica |
+> > > | --- | --- |
+> > > | vencido e não pago | a do **vencimento** (+ acréscimos da Lei 6.537) |
+> > > | não vencido | a do **pagamento** |
+> > > | não vencido, pago em até 30 dias da avaliação | **sem ajuste** (§ 1º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Chute (?) e dúvida declarada entre B e C. A banca tira o prazo ("qualquer que seja a data") para que a exceção pareça regra. Ontem o erro no mesmo artigo foi a data do ajuste (vencimento × pagamento).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 13, II: "do pagamento, na hipótese de imposto não vencido." § 1º: "O disposto no 'caput' não se aplica na hipótese de imposto não vencido pago no prazo de trinta dias contados da data da avaliação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6903` e `:6925`) · grifei em vermelho "pago em 30 dias da avaliação" (6903) e "pago no prazo de trinta dias contados da data da avaliação" (6925)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6903, 6921-6925` (Lei 8.821/89, art. 13)
+>
+> > [!question]- 07/11 05:20 · Legislação Tributária Estadual (RS) · Treino de infrações e penalidades da Lei 6.537/73 (estilo FCC, item ilustrativo, sem lastro de prova) — imposto calculado por estimativa do fiscal é infração privilegiada por lei: multa de 40%
+> > Pela Lei nº 6.537/73 (RS), o contribuinte cometeu infração material, e o imposto devido foi calculado por estimativa definida pelo servidor fiscal. Não há fraude, conluio nem simulação. A multa cabível é de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">60% do tributo, por se tratar de infração básica.</mark>
+> > (B) <mark style="background:#affad1">40% do tributo, por se tratar de infração privilegiada por lei.</mark>
+> > (C) 100% do tributo, por se tratar de infração qualificada por lei.
+> > (D) 20% do tributo, a título de multa moratória.
+> > (E) 25% do tributo, se houver inscrição em Dívida Ativa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > "Sem fraude" não quer dizer ==básica==. Antes de cair na básica (que é ==residual==: o que não é qualificada nem privilegiada, art. 7º, III), confira a ==lista do art. 8º, II==. O imposto ==calculado por estimativa== definida pelo fiscal está nela (alínea "c"), então a infração é ==privilegiada por lei== e a multa é de ==40%== (art. 9º).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Classe | Como se chega | Multa (art. 9º) |
+> > > | --- | --- | --- |
+> > > | qualificada | fraude, conluio, simulação... (art. 7º, I) ou lista do art. 8º, I | 100% |
+> > > | privilegiada | infrator se antecipa (art. 7º, II) ou lista do art. 8º, II (guia/confissão, denúncia, **estimativa**, talonário, livro) | 40% |
+> > > | básica | o que sobra (art. 7º, III) | 60% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber (marcou com certeza). Ontem o erro foi o percentual (marcou 60% onde era 40%); hoje foi a classe, porque descartou "qualificada" e foi direto para a básica, esquecendo as privilegiadas **por lei**.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 7º, III: "básicas, quando não se constituam em infrações qualificadas ou privilegiadas." Art. 8º, II, "c": "tiver o montante do imposto devido calculado por estimativa definida por servidor a quem compete a fiscalização do tributo;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7578-7579` e `:7649`) · grifei em vermelho "estimativa definida pelo servidor fiscal" (7578) e "calculado por estimativa definida por servidor" (7649)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7578-7579, 7598, 7649` (Lei 6.537/73, arts. 7º a 9º)
+
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 06/11 11:57 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — correção pela UPF-RS: vencido usa a do vencimento, não vencido a do pagamento
+> > Segundo a Lei 8.821/89, o valor da avaliação, expresso em UPF-RS, é convertido em reais pela UPF-RS vigente na data:
+> >
+> > (A) da avaliação, em qualquer hipótese.
+> > (B) <mark style="background:#affad1">do vencimento, se o imposto estiver vencido e não pago; do pagamento, se não estiver vencido; e não há ajuste se o imposto não vencido for pago em até 30 dias da avaliação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">do pagamento, se o imposto estiver vencido; do vencimento, se não estiver vencido.</mark>
+> > (D) do óbito ou da doação, em qualquer hipótese.
+> > (E) do pagamento, em qualquer hipótese, sem exceção.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A correção para ==na data em que a dívida "trava"==: <mark style="background:#fff88f">imposto <span class="g-cond">vencido e não pago</span> → UPF-RS do <span class="g-prazo">vencimento</span></mark> (dali em diante correm os acréscimos da Lei 6.537/73); imposto <span class="g-cond">não vencido</span> → UPF-RS do <span class="g-prazo">pagamento</span>. Não vencido e pago em até <span class="g-prazo">30 dias da avaliação</span>: sem ajuste.
+> > >
+> > > (C) inverte as datas. (A), (D) e (E) ignoram a bifurcação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC inverte os pares (vencido ↔ pagamento). Gancho: depois do vencimento quem corrige a dívida são os acréscimos da Lei 6.537, por isso a UPF-RS para no vencimento.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 13 (p. 7)
+> > > Art. 13 - [...] dividindo-se [...] o valor apurado [...] pelo valor da UPF-RS vigente na data da avaliação e, a seguir, multiplicando-se o resultado pelo valor da UPF-RS vigente na data: I - do vencimento, na hipótese de imposto vencido e não pago, devendo, a partir dessa data, aplicar-se os acréscimos legais previstos na Lei nº 6.537, de 27 de fevereiro de 1973; II - do pagamento, na hipótese de imposto não vencido.
+> > > § 1º - O disposto no "caput" não se aplica na hipótese de imposto não vencido pago no prazo de trinta dias contados da data da avaliação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6903`) · grifado em vermelho agora: vencimento/vencido (6903 e 6921) e pagamento/não vencido (6923)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6903, 6919-6925` (Lei 8.821/89, art. 13, p. 7)
+>
+> > [!question]- 06/11 11:48 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — alíquota da faixa sobre o quinhão inteiro, sem cálculo por parcelas
+> > Um herdeiro recebe quinhão avaliado em 40.000 UPF-RS. Segundo a Lei 8.821/89, o ITCD devido é:
+> >
+> > (A) <mark style="background:#affad1">5% sobre o valor inteiro do quinhão.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">0% sobre as primeiras 2.000 UPF-RS, 3% até 10.000, 4% até 30.000 e 5% sobre o restante.</mark>
+> > (C) 6% sobre o valor inteiro do quinhão.
+> > (D) 4% sobre o valor inteiro do quinhão.
+> > (E) 5% só sobre o que passar de 30.000 UPF-RS.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O quinhão serve para ==achar a faixa==; a alíquota da faixa incide <mark style="background:#fff88f">sobre o valor inteiro do quinhão</mark>, sem fatiar por parcelas como no IR. 40.000 UPF-RS está na faixa <span class="g-num">acima de 30.000 até 50.000</span> → <span class="g-num">5%</span> sobre as 40.000.
+> > >
+> > > (C) é a faixa acima de 50.000. (D) é a faixa de 10.000 a 30.000. (E) aplica a alíquota só no excedente, que é outra forma de progressão por parcela.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A tabela em faixas lembra a do IR e puxa para o cálculo por parcelas. No ITCD gaúcho, a faixa só escolhe a alíquota, que vale para o valor todo (§ 1º do art. 18; o mesmo na doação, § 1º do art. 19).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 18, § 1º (p. 8)
+> > > § 1º - O imposto devido será calculado pela aplicação da alíquota correspondente sobre o valor do quinhão, conforme tabela deste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6962`) · grifado em vermelho agora: "aplicada sobre o valor do quinhão" (6962) e "alíquota correspondente sobre o valor do quinhão" (6976)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6962-6976` e lupa em 7020-7030 (Lei 8.821/89, art. 18 e § 1º, p. 8)
+>
+> > [!question]- 06/11 11:20 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — tabelião responde só se impossível exigir do contribuinte e, em multa, só a moratória
+> > O doador, domiciliado no RS, sumiu sem deixar bens, e não há como cobrar dele o ITCD de uma doação. O tabelião lavrou a escritura sem exigir a prova do pagamento. Segundo a Lei 8.821/89, o tabelião:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">responde solidariamente pelo imposto e por todas as multas, inclusive as punitivas.</mark>
+> > (B) não responde, porque só o contribuinte paga o imposto.
+> > (C) <mark style="background:#affad1">responde solidariamente pelo imposto e, em penalidades, só pelas de caráter moratório.</mark>
+> > (D) responde subsidiariamente, e só depois de esgotados os bens do donatário.
+> > (E) responde só se ficar provado que agiu com dolo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> > **Obs.:** "marco isso porque o tabelião agiu errado".
+> >
+> > > [!success] ✅ Resposta — C
+> > > Pais, tutores, curadores, administradores, inventariante e tabeliães são o ==plano B==: respondem com o contribuinte só quando <span class="g-cond">é impossível exigir dele</span>, pelos atos em que intervieram ou pelas omissões de que são responsáveis. Mesmo tendo falhado, o tabelião <mark style="background:#fff88f">só responde, em penalidades, pelas de <span class="g-cond">caráter moratório</span></mark>; a multa punitiva fica com o contribuinte.
+> > >
+> > > (B) ignora o art. 11. (D) "subsidiariamente" é o termo da lei da Bahia (art. 7º), não da gaúcha, que diz "solidariamente com este". (E) a lei não exige dolo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A falha do terceiro tenta você a puni-lo por tudo. A lei limita a responsabilidade dele à multa de mora, por mais grave que a omissão pareça (é a lógica do art. 134 do CTN).
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 11 (pp. 6–7)
+> > > Art. 11 - Nos casos de impossibilidade de exigência do cumprimento da obrigação principal pelo contribuinte, respondem solidariamente com este, nos atos em que intervierem ou pelas omissões de que forem responsáveis: [...] V - os servidores públicos, os tabeliães, escrivães e demais serventuários de ofício, pelo imposto devido sobre os atos praticados por eles, ou perante eles, em razão de seu ofício.
+> > > Parágrafo único - O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6733`) · grifado em vermelho agora: "caráter moratório" (6733 e 6793)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6733, 6781-6793` (Lei 8.821/89, art. 11, pp. 6–7)
+>
+> > [!question]- 06/11 11:20 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — diretor com excesso de poderes: responsável pessoal, limitado ao período do cargo
+> > O diretor de uma pessoa jurídica praticou atos com excesso de poderes que geraram crédito de ITCD. Segundo a Lei 8.821/89, ele é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">solidário, por ter interesse comum no fato gerador.</mark>
+> > (B) <mark style="background:#affad1">pessoalmente responsável, limitada a responsabilidade ao período em que exerceu o cargo.</mark>
+> > (C) pessoalmente responsável, sem limite de tempo, inclusive por fatos anteriores à posse.
+> > (D) responsável só subsidiariamente, depois de esgotados os bens da pessoa jurídica.
+> > (E) responsável só pelas penalidades de caráter moratório.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem age com ==excesso de poderes ou infração de lei, contrato ou estatuto== responde <mark style="background:#fff88f">==pessoalmente==</mark>; para diretores, gerentes e representantes de PJ, a responsabilidade é <span class="g-cond">limitada ao período de exercício do cargo</span>. "Interesse comum no fato gerador" é outra coisa: é quem participa da própria situação tributada (art. 10, I), não quem a administra mal.
+> > >
+> > > (C) tira o limite temporal. (D) a lei não condiciona aos bens da PJ. (E) mistura com o parágrafo único do art. 11.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Tipo | Limite |
+> > > | --- | --- | --- |
+> > > | sucessor e cônjuge meeiro | pessoal | quinhão, legado ou meação; até a partilha |
+> > > | espólio | pessoal | até a abertura da sucessão |
+> > > | mandatários, prepostos, diretores (excesso de poderes) | pessoal | diretor: período do cargo |
+> > > | interesse comum; donatário ↔ doador | solidário | — |
+> > > | pais, tutores, inventariante, tabeliães | solidário, se impossível cobrar do contribuinte | multa só moratória |
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.821/89, art. 9º, II (p. 6)
+> > > II - pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração da lei, contrato social ou estatuto: a) as pessoas referidas no artigo 11; b) os mandatários, prepostos ou empregados; c) os diretores, gerentes ou representantes de pessoas jurídicas, limitada esta responsabilidade ao período de exercício do cargo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6731`) · grifado em vermelho agora: "limitada ao período do cargo" (6731) e "limitada esta responsabilidade ao período de exercício do cargo" (6771)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6731, 6765-6771` (Lei 8.821/89, art. 9º, II, p. 6)
+>
+> > [!question]- 06/11 09:05 · Legislação Tributária Estadual (RS) · Treino da CE-RS (estilo FCC, item ilustrativo, sem lastro de prova) — benefício de convênio: prazo certo, condições e eficácia só após ratificação pela Assembleia
+> > Pela Constituição do Estado do RS, as isenções, benefícios e incentivos fiscais objeto de convênios entre o Estado e as demais unidades da Federação:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">valem por prazo indeterminado e têm eficácia imediata após a publicação do convênio.</mark>
+> > (B) dependem de lei complementar estadual para ter eficácia.
+> > (C) têm prazo certo, mas eficácia imediata, com controle posterior do Tribunal de Contas.
+> > (D) só têm eficácia depois de sancionados pelo Governador.
+> > (E) <mark style="background:#affad1">são estabelecidos por prazo certo e sob condições determinadas, e só têm eficácia depois de ratificados pela Assembleia Legislativa.</mark>
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No RS, o benefício que vem de convênio tem ==prazo certo== e ==condições determinadas==, e <span class="g-cond">==só tem eficácia após ratificação pela Assembleia Legislativa==</span>. A ratificação é ==legislativa==, não do Governador. Na Lei 8.820/89 o silêncio da Assembleia no prazo vale como ratificação tácita.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Elemento | CE-RS, art. 141, parágrafo único |
+> > > | --- | --- |
+> > > | prazo | certo (não indeterminado) |
+> > > | condições | determinadas |
+> > > | eficácia | só após ratificação pela Assembleia |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (05/11, P7). A FCC tira a ratificação (eficácia imediata) ou a desloca para o Executivo (Governador), como na LC 24/75, onde quem ratifica é o Poder Executivo de cada UF.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CE-RS, art. 141, parágrafo único: "As isenções, os benefícios e incentivos fiscais objeto de convênios celebrados entre o Estado e as demais unidades da Federação serão estabelecidos por prazo certo e sob condições determinadas e somente terão eficácia após ratificação pela Assembléia Legislativa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:73`) · grifo vermelho já existente (51 e 73), não dupliquei
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:51-73` (CE-RS, art. 141, parágrafo único, PDF p. 18)
+>
+> > [!question]- 06/11 09:05 · Legislação Tributária Estadual (RS) · Treino do Nos Conformes (estilo FCC, item ilustrativo, sem lastro de prova) — 10 dias para pedir correção de erro material, não revisão de mérito
+> > No Programa Nos Conformes RS, depois que a classificação é disponibilizada no Domicílio Tributário Eletrônico, o contribuinte pode:
+> >
+> > (A) <mark style="background:#affad1">pedir, justificadamente, em até 10 dias, a correção de erro material.</mark>
+> > (B) recorrer ao TARF em 15 dias contra os critérios de classificação.
+> > (C) impugnar a classificação em 30 dias, com efeito suspensivo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pedir, em até 10 dias, a revisão de mérito dos critérios de pontuação.</mark>
+> > (E) pedir, a qualquer tempo, a exclusão da consulta pública da classificação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O prazo de ==10 dias== você já tem; o que escapa é o ==objeto==: o pedido serve só para corrigir <span class="g-cond">==erro material na aplicação dos critérios==</span>, e não para discutir se os critérios são justos. E precisa ser ==justificado==.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Pedido | Cabe? |
+> > > | --- | --- |
+> > > | corrigir erro material na aplicação dos critérios, em 10 dias, justificado | sim |
+> > > | rever o mérito dos critérios | não |
+> > > | recurso ao TARF / impugnação de 30 dias | não (não é PAT) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (05/11, P6). O distrator mantém o prazo certo (10 dias) e troca o objeto (erro material → mérito).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 15.576/20, art. 23, § 1º: "O contribuinte poderá requerer, em até 10 (dez) dias após a disponibilização da pontuação e da classificação em seu Domicílio Tributário Eletrônico, justificadamente, a correção de erro material na aplicação dos critérios de classificação [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6099`) · grifo vermelho já existente (6029 e 6099), não dupliquei
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6029-6099` (Lei 15.576/20, art. 23, § 1º)
+>
+> > [!question]- 06/11 08:40 · Legislação Tributária Estadual (RS) · Treino de lançamento (estilo FCC, item ilustrativo, sem lastro de prova) — ICMS declarado em guia não anual dispensa o Auto de Lançamento e não é impugnável
+> > Um contribuinte declarou o ICMS devido em guia informativa não anual e não pagou. Pela Lei 6.537/73, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">não se lavra Auto de Lançamento, e o valor declarado não pode ser objeto de impugnação.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">lavra-se Auto de Lançamento, que pode ser impugnado em 30 dias.</mark>
+> > (C) não se lavra Auto, mas o valor declarado pode ser impugnado em 30 dias da entrega da guia.
+> > (D) lavra-se Auto de Lançamento sem multa, irrecorrível.
+> > (E) a guia só dispensa o Auto de Lançamento quando for anual.
+> >
+> > **Marquei:** 🟥 B (certeza: ilusão de saber) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O que o contribuinte ==já declarou== não precisa de Auto: o crédito é formalizado em Auto de Lançamento <span class="g-cond">==exceto==</span> no pagamento antecipado sujeito a homologação, no ICMS declarado em guia informativa ==não anual==, no tributo declarado em guia nas demais hipóteses das instruções e no termo de confissão de dívida. E o valor declarado ou confessado <span class="g-cond">==não será objeto de impugnação==</span>: na entrega da guia o sujeito passivo já se considera notificado a pagar.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Origem do crédito | Auto de Lançamento? | Impugna o valor? |
+> > > | --- | --- | --- |
+> > > | apurado pelo Fisco | sim | sim, 30 dias |
+> > > | guia informativa / confissão de dívida | não (art. 17, II a IV) | não (art. 17, § 4º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (05/11, P3 e P9). A FCC põe o rito completo (Auto + impugnação de 30 dias) num caso de débito declarado. Declarou ou confessou: sem Auto e sem impugnação; só correção de erro de fato da guia (§ 5º).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17: "A exigência do crédito tributário será formalizada em Auto de Lançamento [...] exceto quanto: [...] II - ao montante do ICMS devido e declarado em guia informativa, não anual [...]". § 4º: "O valor do tributo declarado em guia informativa ou apresentado em termo de confissão de dívida não será objeto de impugnação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8017`) · grifei em vermelho "declarado em guia informativa, não anual" (8017) e "ICMS devido e declarado em guia informativa não anual" (7988)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8013-8045` (Lei 6.537/73, art. 17, II a IV e § 4º)
+>
+> > [!question]- 06/11 08:40 · Legislação Tributária Estadual (RS) · Treino de penalidades (estilo FCC, item ilustrativo, sem lastro de prova) — infração material básica: multa de 60%
+> > Na Lei 6.537/73, a infração tributária material básica (sem fraude e sem denúncia espontânea) é punida com multa de:
+> >
+> > (A) 40% do valor do tributo devido.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">50% do valor do tributo devido.</mark>
+> > (C) <mark style="background:#affad1">60% do valor do tributo devido.</mark>
+> > (D) 100% do valor do tributo devido.
+> > (E) 75% do valor do tributo devido.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As multas das infrações materiais sobem com a gravidade: <span class="g-num">==40%==</span> se ==privilegiada== (o infrator se antecipa e informa), <span class="g-num">==60%==</span> se ==básica== (o caso comum) e <span class="g-num">==100%==</span> se ==qualificada== (fraude, conluio, simulação). O 50% é outra coisa: a ==redução== da multa no pagamento à vista em 30 dias da notificação do Auto (art. 10).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Infração material | Multa |
+> > > | --- | --- |
+> > > | privilegiada | 40% |
+> > > | básica | 60% |
+> > > | qualificada | 100% |
+> > > | (redução por pagar em 30 dias) | −50% da multa, não é multa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (05/11, P2). O 50% vem da tabela de reduções do art. 10 e se disfarça de multa. Base da escada: 40/60/100.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 9º: "I - de 40% (quarenta por cento) do valor do tributo devido, se privilegiadas; II - de 60% do valor do tributo devido, se básicas; III - de 100% (cem por cento) do valor do tributo devido, se qualificadas."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7631`) · grifei em vermelho "60% do valor do tributo devido, se básicas" (7631) e "**60%** se básicas" (7545)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7627-7633` (Lei 6.537/73, art. 9º)
 
 ### 05/11
 
@@ -1980,6 +2288,13 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
+> >
+> >
+> >
+> >
 > >
 > >
 > >

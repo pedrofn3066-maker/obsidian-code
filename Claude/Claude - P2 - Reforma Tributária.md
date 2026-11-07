@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · Reforma Tributária · Ressarcimento: sem conformidade e sem art. 40, 180 dias (R6 da `/revisao`, ilusão de saber)
+> **Explicação do Tutor:**
+> Escada: ==30== (conformidade + art. 40), ==60== (só art. 40), ==180== (==demais casos==). Sem o art. 40 não existe 60.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conformidade | Art. 40 | Prazo |
+> > | --- | --- | --- |
+> > | sim | sim | 30 |
+> > | não | sim | 60 |
+> > | — | não | 180 |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
 ### 05/11
 
 > [!question]- 05/11/2026 · P2 - Reforma Tributária · Ressarcimento: sem manifestação, sai em 15 dias, e a fiscalização posterior continua possível (R1 da `/revisao`)

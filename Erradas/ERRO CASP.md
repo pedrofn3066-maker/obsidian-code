@@ -28,6 +28,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 10:10 · CASP · Treino de Balanço Orçamentário (estilo FCC, item ilustrativo, sem lastro de prova) — déficit vai junto às receitas, superávit junto às despesas
+> > No Balanço Orçamentário, a receita realizada foi de 900 e a despesa empenhada, de 1.000. Nesse caso:
+> >
+> > (A) registra-se um superávit de 100, junto às despesas.
+> > (B) <mark style="background:#affad1">registra-se um déficit de 100, junto às receitas.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">registra-se um déficit de 100, junto às despesas.</mark>
+> > (D) registra-se um superávit de 100, junto às receitas.
+> > (E) a diferença vai para notas explicativas, sem linha própria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A linha de diferença serve para ==equilibrar== o quadro, então fica do lado ==menor==. Faltou receita (déficit)? A linha entra ==junto às receitas== para completá-las. Sobrou receita (superávit)? A linha entra ==junto às despesas==. A linha que não existe recebe um traço.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Linha | Lado |
+> > > | --- | --- | --- |
+> > > | receita < despesa empenhada | Déficit | junto às receitas |
+> > > | receita > despesa empenhada | Superávit | junto às despesas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (12/10). A intuição "déficit é coisa de despesa" puxa o lado errado. Pense no prato da balança que está mais leve.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > MCASP: "Déficit: Demonstra a diferença negativa entre as receitas realizadas e as despesas empenhadas, se for o caso. [...] Se as receitas realizadas forem superiores às despesas empenhadas, essa diferença será lançada na linha Superávit (XIII). Nesse caso, a linha Déficit (VI) deverá ser preenchida com um traço (-)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] (`MATERIAS/P2 - CASP.md:2021-2033`, em "Linhas do Quadro Principal") · grifei em vermelho "apresentado junto às receitas" (2026)
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:2021-2035` (MCASP 11ª ed., PDF pp. 556-563)
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)

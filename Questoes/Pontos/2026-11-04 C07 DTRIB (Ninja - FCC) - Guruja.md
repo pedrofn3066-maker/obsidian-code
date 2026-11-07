@@ -6,6 +6,7 @@ caderno: "C07. DTRIB (Ninja - FCC) - Guruja"
 materia: Direito Tributário
 banca: FCC
 questoes: 20
+nota_caderno: "[[Questoes/Cadernos/2026-11-04 C07 DTRIB (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C07. DTRIB (Ninja - FCC) - Guruja (04/11/2026)
 
@@ -23,11 +24,11 @@ Extraídos do caderno 107799972 pela `/absorver-caderno`. Sem texto de questão 
 | 8 | [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]] | **Cautelar contra pessoa jurídica:** indisponibilidade só do ativo permanente, extensível ao controlador e a quem tinha poderes de gestão ao tempo do fato gerador (lançamento de ofício) ou do inadimplemento (demais casos). | Lançamento, inscrição em dívida ativa, vencimento. | 1 | — | #1747126¹ | 6664; Lei 8.397 art. 4º, § 1º |
 | 9 | [[P2 - Direito Tributário#5.5. Procedimento]] | **Contestação na cautelar fiscal:** 15 dias, contados da juntada do mandado de citação ou do mandado de execução da liminar. | 5 dias. | 1 | — | #3079835 | 6678; Lei 8.397 art. 8º |
 | 10 | [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]] | **Protesto de CDA:** cabe para crédito de qualquer natureza, tributária ou não (ADI 5.135). | "Só não tributária"; "só título cambial"; "impossível por ser exequível". | 1 | — | #1787677 | 2555 |
-| 11 | não está no cofre | **Recurso em execução de pequeno valor:** sentença em execução de até 50 ORTN só admite embargos infringentes e de declaração. | — | 1 | — | #2021328 | LEF art. 34 |
-| 12 | não está no cofre | **Ação judicial × recurso administrativo:** propor ação com o mesmo objeto importa renúncia ao recurso administrativo e desistência do interposto. | — | 1 | — | #1784722 | LEF art. 38, par. único |
-| 13 | não está no cofre | **Embargos na execução por carta:** oferecidos no juízo deprecado e julgados no deprecante, salvo vício de ato do próprio deprecado. | — | 1 | — | #1767755 | LEF art. 20 |
-| 14 | não está no cofre | **Bem de família doado após a citação:** não configura fraude à execução, porque o bem já era impenhorável (STJ). | — | 1 | — | #2782699 | sem lastro lido |
-| 15 | não está no cofre | **Indisponibilidade sobre responsável secundário:** exige os mesmos requisitos que o Fisco demonstraria na execução fiscal (STJ, REsp 962.023). | — | 1 | — | #3079835 | sem lastro lido |
+| 11 | não está no cofre (LEF art. 34 sem corpo) | **Recurso em execução de pequeno valor:** sentença em execução de até 50 ORTN só admite embargos infringentes e de declaração. | — | 1 | — | #2021328 | LEF art. 34 |
+| 12 | não está no cofre (LEF art. 38 sem corpo) | **Ação judicial × recurso administrativo:** propor ação com o mesmo objeto importa renúncia ao recurso administrativo e desistência do interposto. | — | 1 | — | #1784722 | LEF art. 38, par. único |
+| 13 | [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] | **Embargos na execução por carta:** oferecidos no juízo deprecado e julgados no deprecante, salvo vício de ato do próprio deprecado. | — | 1 | — | #1767755 | LEF art. 20; heading dos embargos (6514) sem o art. 20 escrito |
+| 14 | [[P2 - Direito Tributário#2.5.4. Penhora de Bens]] | **Bem de família doado após a citação:** não configura fraude à execução, porque o bem já era impenhorável (STJ). | — | 1 | — | #2782699 | 6444 (bem de família impenhorável); fraude à execução sem lastro no cofre |
+| 15 | [[P2 - Direito Tributário#5. Medida Cautelar Fiscal]] | **Indisponibilidade sobre responsável secundário:** exige os mesmos requisitos que o Fisco demonstraria na execução fiscal (STJ, REsp 962.023). | — | 1 | — | #3079835 | heading da cautelar (6616); o REsp 962.023 não está escrito |
 
 ¹ Sem gabarito no TEC; resposta tirada direto do texto da Lei 8.397.
 

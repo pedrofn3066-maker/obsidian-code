@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-05
+atualizado: 2026-11-06
 ---
 
 # Agenda
@@ -21,9 +21,18 @@ const linhas = txt.split(/^## /m).slice(1).map((sec) => {
   const m = sec.match(/>\s*\[!todo\][^\n]*\n((?:>[^\n]*\n?)+)/);
   let acao = m ? limpa(m[1].replace(/^>\s?/gm, "")) : "—";
   if (acao.length > 170) acao = acao.slice(0, 170).replace(/\s\S*$/, "") + "…";
-  return [`[[Agenda#${alvo(nome)}|${nome}]]`, acao];
+  // Último desempenho: o callout "Desempenho (DD/MM, ...)" com "**X de Y** (NN%)". Selo: .nx-selo do painel.css (06/11/2026).
+  const d = sec.match(/\[!info\][^\n]*Desempenho \((\d{2}\/\d{2})[^\n]*\n>\s*\*\*(\d+) de (\d+)\*\*/);
+  let selo = "—";
+  if (d) {
+    const p = (100 * Number(d[2])) / Number(d[3]);
+    selo = document.createElement("span");
+    selo.className = "nx-selo " + (p < 60 ? "ruim" : p < 80 ? "medio" : "bom");
+    selo.textContent = `${Math.round(p)}% · ${d[1]}`;
+  }
+  return [`[[Agenda#${alvo(nome)}|${nome}]]`, selo, acao];
 });
-dv.table(["Matéria", "Próxima sessão"], linhas);
+dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 ```
 
 > [!tip] Regra de ouro dos erros
@@ -307,3 +316,13 @@ dv.table(["Matéria", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (04/11, /aula e /revisao)
 > **11 de 19** (58%): prescrição na `/aula` 10 de 17 em 4 lotes (3/5, 1/4, 2/4 e 4/4), mais 1 de 2 na `/revisao`. Padrão do erro: tratar a **pena como se fosse o prazo** (a pena só escolhe a faixa da tabela), **fase trocada** (pena aplicada antes do trânsito), **fronteira do "até"** (12 exatos prescrevem em 16) e o **+1/3 somado à pena**; 4 dos 8 erros foram com certeza (ilusão de saber). Funcionou: o drill de faixa → prazo, que deixou o lote 4 em 4 de 4, com as duas mecânicas que falharam voltando certas. Nenhum conceito está dominado ainda (precisa de duas certas em lotes diferentes). Grifos vermelhos na nota (linhas 1293 a 1341).
+
+## Legislação Tributária Estadual do RS (ITCD: contribuinte, responsáveis, base de cálculo e alíquotas)
+
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]] e [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (06/11, Lei 8.821/89, arts. 8º a 13, 18 e 19) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#06/11]] (4 entradas do ITCD) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+
+> [!todo] Próxima sessão
+> Abrir pela fila de **07/11**: correção pela UPF-RS (vencido e não pago → UPF do **vencimento**, com acréscimos da Lei 6.537; não vencido → UPF do **pagamento**; pago em até **30 dias da avaliação**, sem ajuste), em caso prático; o erro foi inverter os pares. Em **08/11** voltam o cálculo por **faixa única** (alíquota da faixa sobre o quinhão inteiro, nunca por parcelas), a soma das doações de **menos de 1 ano**, o diretor (pessoal, **limitado ao período do cargo**) e o usufruto; em **10/11**, o art. 11 (tabelião e inventariante só se impossível cobrar do contribuinte; multa **só moratória**). Ainda sem treino: **avaliação contraditória** (Lei, arts. 14 a 17; Reg., arts. 17 a 20: 20 dias para pedir, 20 dias para o parecer, despesas do sujeito passivo, Delegado decide se majorado) e os acréscimos do Regulamento (cotação em bolsa e 180 dias, 50% na alienação com meação, construção do adquirente, reavaliação de ofício). Depois, "ITCD: pagamento, obrigações acessórias e de terceiros".
+
+> [!info]- Desempenho (06/11, /aula)
+> **12 de 16** (75%) em 5 lotes (3/3, 2/4, 3/3, 2/3, 2/3), estilo FCC. Padrões dos 4 erros: **classificar o terceiro pelo comportamento** e não pela posição na lei (tabelião "pagaria tudo", diretor "solidário"; 2), **contaminação do IR** (cálculo por parcelas em vez de faixa única; 1) e **par invertido** na correção pela UPF-RS (1, chute). Funcionou: refazer o erro com outra redação no lote seguinte (os 3 primeiros voltaram certos). Calibração da sessão: certeza 3/3, chute 2/3, nenhuma ilusão de saber. Nenhum conceito dominado ainda. Divergência a registrar pelo /triar-inbox: a LC 227/2026 (art. 157) põe o **donatário** como contribuinte na doação, e a Lei 8.821/89 põe o **doador**. Grifos vermelhos na nota (linhas 6731 a 6976 e 6805/6827 no texto literal).

@@ -39,6 +39,8 @@ Regras da árvore:
 - **Tipos** (cor): `regra` (verde, o certo), `erro` (vermelho, o que ele marcou), `pegadinha` (laranja, o detalhe que a banca troca), `lei` (azul, artigo), `ponte` (cinza, outra nota). No ramo **erros**, cada erro vira o par `erro` → `regra` sob o heading onde mora, e reincidência (mesmo ponto errado 2+ vezes) ganha "(2×)" no texto.
 - **Links**: todo ramo leva `link` para `<nota sem .md>#<heading exato>`, copiado do índice ou do `🔗 Na matéria`, nunca digitado de memória.
 - **Tamanho**: até ~25 caixas. Passou disso, divida em dois mapas por sub-heading.
+- **Leitura limpa (pedido do Pedro, 06/11/2026)**: caixas com **fundo liso e claro, sem hachura interna**. O `"estilo": "lapis"` (fonte manuscrita, traço solto) já sai com fundo liso; o hachurado só volta com `"preenchimento": "hachura"`, e só se ele pedir. Padrão do spec: `"layout": "misto"`, `"estilo": "lapis"`.
+- **Sem sobreposição e letra grande (pedido do Pedro, 06/11/2026)**: o `"rotulo"` (o porquê do erro) vai no nó `erro`. No misto, o script o escreve **acima da seta horizontal erro → regra**, nunca sobre a linha do ramo. Rótulo com até ~6 palavras. A fonte já é maior (raiz 36, ramo 26, caixas 21, rótulos 17): não reduza. Antes de propor, confira que nenhum rótulo cruza caixa ou linha.
 
 Grave o spec em `$TMPDIR/mapa-spec.json` (fora do cofre), com `arquivo`, `titulo`, `embutir_em` e `raiz`.
 

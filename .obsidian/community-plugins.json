@@ -2,7 +2,6 @@
   "table-editor-obsidian",
   "obsidian-advanced-uri",
   "colored-text",
-  "copilot",
   "editing-toolbar",
   "dataview",
   "obsidian-git",
@@ -14,5 +13,8 @@
   "obsidian-tasks-plugin",
   "templater-obsidian",
   "typewriter-mode",
-  "monk-mode"
+  "monk-mode",
+  "obsidian-shellcommands",
+  "realclaudian",
+  "terminal"
 ]

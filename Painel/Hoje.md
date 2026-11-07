@@ -6,24 +6,24 @@ tipo: painel
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a></div>
 
-```dataview
-TABLE WITHOUT ID
-  materia AS "Matéria", assuntos AS "Assuntos", slot AS "Slot",
-  total AS "Q", acertos AS "Ac",
-  round(100 * acertos / total, 1) AS "%", tec AS "Observação"
-FROM "Questoes/Diario"
-WHERE materia AND data = date(today)
-SORT slot ASC
-```
+```dataviewjs
+// Cadernos de hoje com selo de % (06/11/2026; antes era DQL). Selo: .nx-selo do painel.css.
+const selo = (a, t) => {
+  if (!t) return "—";
+  const p = Math.round((1000 * a) / t) / 10, s = document.createElement("span");
+  s.className = "nx-selo " + (p < 60 ? "ruim" : p < 80 ? "medio" : "bom");
+  s.textContent = p.toFixed(1).replace(".", ",") + "%";
+  return s;
+};
+const hoje = dv.date("today").toFormat("yyyy-MM-dd");
+const cad = dv.pages('"Questoes/Diario"')
+  .where((p) => p.materia && p.data && dv.date(p.data)?.toFormat("yyyy-MM-dd") === hoje)
+  .sort((p) => String(p.slot ?? ""), "asc");
+dv.table(["Matéria", "Assuntos", "Slot", "Q", "Ac", "%", "Observação"],
+  cad.map((p) => [p.materia, p.assuntos, p.slot, p.total, p.acertos, selo(Number(p.acertos) || 0, Number(p.total) || 0), p.tec]));
 
-## Total do dia
-
-```dataview
-TABLE WITHOUT ID
-  sum(rows.total) AS "Questões",
-  sum(rows.acertos) AS "Acertos",
-  round(100 * sum(rows.acertos) / sum(rows.total), 1) AS "% acerto"
-FROM "Questoes/Diario"
-WHERE materia AND data = date(today)
-GROUP BY true
+dv.header(2, "Total do dia");
+const T = cad.array().reduce((x, p) => x + (Number(p.total) || 0), 0);
+const A = cad.array().reduce((x, p) => x + (Number(p.acertos) || 0), 0);
+dv.table(["Questões", "Acertos", "% acerto"], [[T, A, selo(A, T)]]);
 ```

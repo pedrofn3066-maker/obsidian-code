@@ -20,6 +20,32 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Micro e Finanças Públicas · FCC (ALMS, 2016, #411015) — Preço do próprio bem move ao longo da curva; não a desloca
+> > Sobre a curva de demanda, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">A mudança no preço das bicicletas não levará a um deslocamento da curva de demanda por bicicletas.</mark>
+> > (B) O aumento do preço dos carros levará a um queda na demanda por motocicleta.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A mudança na demanda é equivalente a um movimento ao longo da curva de demanda.</mark>
+> > (D) Quando o preço cai, a quantidade demandada também cai.
+> > (E) Quando a curva de demanda se desloca para a direita, a curva de oferta também se desloca para a direita.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Mudança no <mark style="background:#fff88f">preço do próprio bem</mark> altera a **quantidade demandada**: movimento <span class="g-cond">ao longo</span> da curva, sem deslocá-la. Deslocamento da curva (mudança na **demanda**) vem de renda, preço de substitutos e complementares, gostos.
+> > >
+> > > **(C)** troca "mudança na demanda" (deslocamento) por movimento ao longo da curva. **(B)** carro e moto são substitutos: carro mais caro **aumenta** a demanda por moto. **(D)** a relação é inversa. **(E)** demanda e oferta se deslocam por causas independentes.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Demanda" × "quantidade demandada": a FCC usa os dois termos como se fossem sinônimos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#- Demanda e Oferta;|Demanda e Oferta]] (`MATERIAS/P1 - Micro e Finanças Públicas.md:106`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Micro e Finanças Públicas.md:106-133`
+
 ### 04/11
 
 > [!calendar]- 📅 04/11/2026 (3 dúvidas · clique para expandir)

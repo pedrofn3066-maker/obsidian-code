@@ -20,6 +20,133 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 06/11 21:00 · Tecnologia da Informação · Treino de backup (estilo FCC, item ilustrativo, sem lastro de prova) — diferencial copia tudo desde o último completo
+> > Item inventado para treino (não é de prova real): no plano de backup, a cópia do tipo **diferencial** grava
+> > - (A) <span style="color:#e03131">apenas os dados alterados desde o último backup de qualquer tipo, marcando-os como já copiados.</span>
+> > - (B) todos os dados, tenham sido alterados ou não.
+> > - (C) <span style="color:#2f9e44">todos os dados alterados desde o último backup completo, ainda que já tenha sido feito outro diferencial depois dele.</span>
+> > - (D) apenas os dados alterados desde o último backup diferencial.
+> > - (E) somente os dados que o backup incremental anterior deixou de copiar.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> > **Obs.:** marquei com `?` (chute). Dei ao diferencial a descrição do incremental, que copia só desde o último backup de qualquer tipo e marca o que copiou. Mesma troca do caderno C01 TINFO SGE, Q19 (FCC, TRT-17 2022), em que marquei "completo e parcial" no lugar de "completo e diferencial".
+> >
+> > > [!success] ✅ Resposta — C
+> > > O diferencial <span class="g-cond">não marca</span> o que copiou, então não "enxerga" diferenciais anteriores: copia <span class="g-cond">tudo o que mudou desde o último backup completo</span>, a cada vez maior. O incremental marca e copia só o que mudou desde o último backup, completo ou incremental.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o ponto de partida: "desde o último backup" (incremental) × "desde o último completo" (diferencial).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > "no backup diferencial, não são marcadas as "flags" de registro dos dados. Dessa maneira, ele não consegue reconhecer outros backups diferenciais e por esse motivo pega todos os dados após o último backup completo, mesmo que tenha sido executado um backup diferencial anterior." (resumo da nota, sem texto de norma)
+> >
+> > > [!info]- 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]]
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:343` · caderno [[Questoes/Cadernos/2026-08-17 C01.TINFO -SGE- (Ninja) - Guruja]] Q19 (#2274851). Sem PDF-fonte achado: baseado na nota. O lastro é a nota, não a questão.
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · CEBRASPE (INPI, 2024, #2796917) — Malware, ransomware e spyware são ameaças, não vulnerabilidades
+> > Julgue o próximo item, relativo a conceitos de ameaça, vulnerabilidade e impacto em sistemas de informação. São exemplos de vulnerabilidade em segurança da informação nas empresas públicas brasileiras: falhas humanas; malware; ransomware e spyware.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > <mark style="background:#fff88f">Vulnerabilidade</mark> é a fraqueza do ativo (falha humana, configuração ruim); **ameaça** é o agente ou evento que a explora. Malware, ransomware e spyware são <span class="g-cond">ameaças</span>. O item misturou as duas listas: errado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Lista com um item certo (falhas humanas) e três de outra categoria.
+> >
+> > > [!tip] 💡 Macete
+> > > Vulnerabilidade = porta mal trancada; ameaça = quem entra por ela.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Conceitos Fundamentais]] (`MATERIAS/P2 - Tecnologia da Informação.md:105-106`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:105-120`; comentário do TEC (ISO 27005)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · CEBRASPE (TCE-RS, 2025, #3663449) — Fitas LTO servem a backup corporativo: alta capacidade e longa durabilidade
+> > Acerca de tecnologias de armazenamento, julgue o item a seguir. As fitas LTO (linear tape-open) podem ser usadas em soluções de backup corporativo, devido à sua alta capacidade de armazenamento e longa durabilidade, sendo capazes de armazenar dados por décadas quando mantidas em condições adequadas.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Fitas <mark style="background:#fff88f">LTO</mark> são mídia clássica de backup corporativo e arquivamento: alta capacidade, baixo custo por GB e durabilidade de décadas em condições adequadas. Item certo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]] (`MATERIAS/P2 - Tecnologia da Informação.md:340`) (LTO não está no cofre)
+> > > **Fonte:** (sem fonte confirmada no cofre; gabarito do TEC, sem comentário publicado)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · CEBRASPE (TCE RJ, 2021, #1510115) — Deduplicação no destino: remove redundância depois de os dados chegarem ao servidor de backup
+> > Julgue o item seguinte, a respeito de cloud computing, virtualização, servidores de aplicação e tecnologias e arquiteturas de data center. A realização de becape com deduplicação de destino caracteriza-se pela realização do processamento e da remoção dos dados redundantes após o envio dos dados do ambiente de produção para o sistema servidor de becape.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na deduplicação <mark style="background:#fff88f">no destino</mark>, os dados vão inteiros da produção ao servidor de backup e lá se processam e removem as repetições. Na deduplicação **na origem**, isso acontece antes do envio (poupa rede). Item certo.
+> >
+> > > [!tip] 💡 Macete
+> > > Destino = deduplica onde chega; origem = deduplica antes de sair.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]] (`MATERIAS/P2 - Tecnologia da Informação.md:340`) (deduplicação em lupa; origem × destino não está no cofre)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:355-357`; comentário do TEC
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · CEBRASPE (AEB, 2025, #3367067) — Firewall bridge = transparente: move quadros (camada 2) sem endereço IP
+> > O firewall do tipo bridge, também conhecido como
+> >
+> > (A) NAT firewall, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces.
+> > (B) <mark style="background:#affad1">firewall transparente, é capaz de inspecionar, filtrar e mover quadros de rede entre interfaces.</mark>
+> > (C) IP firewall, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">firewall de transporte, é capaz de inspecionar, filtrar e mover pacotes de rede entre interfaces.</mark>
+> > (E) firewall de aplicação, é capaz de inspecionar, filtrar e mover dados da aplicação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O firewall do tipo <mark style="background:#fff88f">bridge</mark> é o **firewall transparente**: fica entre interfaces como uma ponte, sem IP próprio, e inspeciona, filtra e move <span class="g-cond">quadros</span> de rede (enlace).
+> > >
+> > > **(A)**, **(C)** e **(D)** falam de **pacotes** (camada 3) e dão nomes de outros tipos. **(E)** é o firewall de aplicação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Quadro (camada 2) × pacote (camada 3): só a B fala em quadros.
+> >
+> > > [!info] 🔗 Na matéria
+> > > não está no cofre (tipos de firewall)
+> > > **Fonte:** comentário do TEC
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · FCC (TRT 12ª, 2023, #2817146) — UTM protege a rede inteira; WAF só aplicações web; DMZ isola interna e externa
+> > Em uma reunião relativa a segurança da informação, uma Analista do Tribunal Regional do Trabalho foi solicitada a apresentar as diferenças entre os sistemas de proteção UTM WAF, e explicar como esses só relacionam com uma DMZ. A Analista afirmou, corretamente, que o UTM
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">oferece proteção exclusiva para o tráfego de entrada, enquanto o WAF se concentra no tráfego de saída. A DMZ age como um proxy reverso para inspecionar todo o trafego antes que este alcance a rede interna.</mark>
+> > (B) e o WAF agem de forma conjunta e centralizada, oferecendo recursos como antivírus, filtragem de conteúdo, filtragem de e-mail, antispam etc., enquanto a DMZ fornece segregação entre redes internas e externas.
+> > (C) é projetado para proteger apenas a camada de aplicação das ameaças da web, enquanto o WAF abrange todas as ameaças de rede. Havendo esses sistemas de segurança implantados, a DMZ ficaria como uma proteção redundante.
+> > (D) <mark style="background:#affad1">é voltado para a proteção de toda a rede, incluindo funções de firewall, antivírus e IDS/IPS, enquanto o WAF se concentra exclusivamente em proteger aplicativos web. A DMZ atua como uma camada adicional de isolamento entre a rede interna e a externa.</mark>
+> > (E) e o WAF oferecem mecanismos de proteção à rede interna contra ameaças internas, enquanto a DMZ lida principalmente com a filtragem de tráfego externo não autorizado, devendo ser utilizados em conjunto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O <mark style="background:#fff88f">UTM</mark> reúne firewall, antivírus e IDS/IPS para a **rede toda**; o **WAF** protege <span class="g-cond">exclusivamente</span> aplicações web (camada 7). A **DMZ** é camada extra de isolamento entre rede interna e externa.
+> > >
+> > > **(A)** inventa entrada × saída e põe a DMZ como proxy reverso. **(B)** junta UTM e WAF numa coisa só. **(C)** inverte os papéis. **(E)** "ameaças internas" não é o foco de nenhum dos dois.
+> >
+> > > [!tip] 💡 Macete
+> > > UTM = Unifica Tudo na Malha; WAF = Web Application Firewall, só web.
+> >
+> > > [!info] 🔗 Na matéria
+> > > não está no cofre (UTM, WAF e DMZ)
+> > > **Fonte:** (sem fonte confirmada no cofre; gabarito do TEC, sem comentário publicado)
+
 ### 14/10
 
 > [!calendar]- 📅 14/10/2026 (3 dúvidas · clique para expandir)

@@ -25,7 +25,7 @@ Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova o
 ### 1. REFORMAS ADMINISTRATIVAS
 - [ ] status [dom:: 2] [peso:: 2]
 - - **Disfunções:**
--  - 💣💥Não caia na pegadinha clássica! **As disfunções não são características da burocracia, mas sim consequências indesejadas**.A Burocracia é o modelo constituído por Weber para garantir a **EFICIÊNCIA** nas organizações. Em resumo: burocracia é um **modelo positivo e que representou um grande avanço em relação ao patrimonialismo**
+-  - 💣💥Não caia na pegadinha clássica! **As disfunções não são características da burocracia, mas sim <mark style="background:rgba(255,0,0,0.25)">consequências indesejadas</mark>**.A Burocracia é o modelo constituído por Weber para garantir a **EFICIÊNCIA** nas organizações. Em resumo: burocracia é um **modelo positivo e que representou um grande avanço em relação ao patrimonialismo**
 - **Disfunções da burocracia** correspondem aos problemas que surgiram: apego exagerado às normas, excesso de papel, descaso pelo cidadão, etc
 
 |   |   |   |
@@ -115,7 +115,7 @@ Na burocracia lembre-se sempre do FIP:
             -  Descentralização das decisões;
                 - **Objetivo - aumentar a participação do usuário**
             -  **Foco - equidade/isonomia;**
-            -  Usuário do serviço público - **cidadão**.
+            -  Usuário do serviço público - <mark style="background:rgba(255,0,0,0.25)">**cidadão**</mark>.
 
 ❗É essencial que você saiba as características de cada reforma administrativa.
 

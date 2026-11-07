@@ -33,7 +33,7 @@ Carta sem conceito e sem erro ("nenhum registrado na /aula"): **não cobre a fri
 
 ## Passo 2 — a rodada
 
-**5 itens por rodada, de matérias diferentes**, no chat, numerados, sem gabarito. Siga o Passo 4 da `/aula`: múltipla escolha no estilo FCC (A–E; desde 21/10/2026 não se treina IBAM), distrator real, **ângulo diferente do último** daquele conceito (a fila sugere), `drill` Certo/Errado no máximo 1 por rodada, regra do endereço e teste dos números.
+**5 itens por rodada, de matérias diferentes**, no chat, numerados, sem gabarito. Siga o Passo 4 da `/aula`: múltipla escolha no estilo FCC (A–E; desde 21/10/2026 não se treina IBAM), distrator real, **ângulo diferente do último** daquele conceito (a fila sugere), `drill` Certo/Errado no máximo 1 por rodada, regra do endereço e teste dos números. **Nível** (tabela do Passo 4 da `/aula`): intermediário, e avançado para conceito dominado; véspera não abre caso longo novo.
 
 O lastro é **enxuto**: para cada item leia só a linha da nota e o dispositivo exato no PDF (Passo 1 da `/aula`, sem o levantamento completo). Fonte só na correção; sem fonte lida, sem item. Nada de explicação antes. Termine com a linha de resposta compacta com confiança (`1 B!, 2 D, 3 A?, 4 certo, 5 C`; `!` certeza, `?` chute, como no Passo 4 da `/aula`) e lembre que ele pode medir uns ~90 s por item. Registre a marca na coluna `Conf`. Na correção, destaque **certeza e errou** (ilusão de saber) e **chute e acertou**; na ficha de véspera (Passo 5), liste as ilusões de saber primeiro.
 

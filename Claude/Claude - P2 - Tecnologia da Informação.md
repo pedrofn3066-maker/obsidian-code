@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · P2 - Tecnologia da Informação · Backup diferencial × incremental: de onde cada um conta
+> **Pergunta:** por que errei o item do backup diferencial (P8 da /slot S5)?
+>
+> **Explicação do Tutor:**
+> Pergunte "desde quando?". O ==incremental== conta desde o **último backup, de qualquer tipo**, e marca o que copiou: cada cópia é pequena. O ==diferencial== <span class="g-cond">não marca</span>, então conta sempre desde o **último completo**: cada cópia cresce até o próximo completo. Para restaurar, o diferencial pede o completo + o último diferencial; o incremental, o completo + todos os incrementais (lupa da tutoria).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Copia o quê | Marca o arquivo? |
+> > | --- | --- | --- |
+> > | Completo | tudo, sempre | — |
+> > | Incremental | o que mudou desde o último backup (completo ou incremental) | sim |
+> > | Diferencial | tudo o que mudou desde o último completo | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Tecnologia da Informação#BACKUP]] (`MATERIAS/P2 - Tecnologia da Informação.md:343`)
+> > **Seus erros:** [[ERRO TECNOLOGIA DA INFORMAÇÃO#06/11]] · errou 06/11 (P8 da /slot S5) e no caderno C01 TINFO SGE, Q19
+
 ### 14/10
 
 > [!question]- 14/10/2026 · P2 - Tecnologia da Informação · Criptografia: simétrica (1 chave) × assimétrica (par) × híbrida

@@ -13,10 +13,11 @@ Diferença para os vizinhos: `/tutor` ensina um tópico e arquiva em `Claude/`; 
 
 As três palavras do cofre valem aqui: **lastro** (fato, número, artigo, prazo só do que você leu agora), **ponte** (liga ao que o cofre já tem, sem trazer fato novo), **lupa** (a explicação didática, que não acrescenta regra).
 
-Quatro ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
+Cinco ideias guiam o treino todo; cada uma tem sua regra no passo indicado:
 - **Território, não heading:** o heading pedido é a porta; o treino cobre os sub-headings dele, e cada item é registrado no heading mais específico que testou (Passos 0 e 7).
 - **Reincidente primeiro:** o conceito que o Pedro erra de novo vem antes de tudo (Passo 2).
 - **Estilo FCC:** o item parece uma questão da FCC, copiada da forma como ela cobra (Passo 4).
+- **Nível sobe com o acerto:** iniciante → intermediário → avançado, e o avançado cruza pontos e matérias com os cadernos absorvidos (Passos 1 e 4).
 - **Número é endereço, o item cobra o conceito:** ninguém aqui decora artigo, inciso ou alínea sozinhos (Passo 4).
 
 ## Passo 0 — escopo e território
@@ -81,7 +82,9 @@ Nunca altere a nota nem o PDF; os achados de omissão e divergência vão no cha
 
 Se o trecho tiver "redação anterior"/"revogado" (Reforma Tributária muda com frequência), não vire ponto com o texto revogado. Cofre ausente ou parcial para o trecho: diga, e só complete com fonte oficial (`/tirar-duvida`, "Passo 3 — internet").
 
-**Concluído** quando você leu o trecho na nota **e** no PDF-fonte (ou disse que não achou o PDF), cada dispositivo do intervalo está como cobre, omitiu, diverge ou ilegível, e a lista de pontos traz o conceito, a linha nos dois arquivos e o **sub-heading do território** onde o conceito está escrito.
+**6. Cadernos absorvidos (desde 06/11/2026).** Rode `python3 PY/pontos-heading.py "<nota>" "<heading>"`. Ele lista os pontos que a `/absorver-caderno` tirou dos cadernos do TEC para o território, com o detalhe que a banca troca, o resultado do Pedro e o endereço de cada questão inteira (`Questoes/Cadernos/<nota>.md:<linha> Q<n>`). Esses pontos entram na lista acima com o rótulo `caderno` e são a matéria-prima dos níveis **intermediário** e **avançado** (Passo 4): leia só as `### Q<n>` que for usar. O fato do item continua vindo da nota e da lei lidas agora; o caderno dá o formato, o caso e os distratores reais. Gabarito `sem gabarito confiável` (resolução da `/absorver-caderno`, não do TEC) não decide item sozinho: confirme na nota ou na lei. Território sem ponto de caderno: diga em uma linha.
+
+**Concluído** quando você leu o trecho na nota **e** no PDF-fonte (ou disse que não achou o PDF), cada dispositivo do intervalo está como cobre, omitiu, diverge ou ilegível, a lista de pontos traz o conceito, a linha nos dois arquivos e o **sub-heading do território** onde o conceito está escrito, e o `pontos-heading.py` rodou.
 
 ## Passo 2 — alvo (o que treinar primeiro)
 
@@ -122,15 +125,22 @@ Curto: o ponto é ele conseguir responder, não ler uma aula. Sem Palácio da Me
 
 Tamanho padrão: **3 questões** (ele pode pedir mais ou menos). Questões saem **no chat, numeradas, sem gabarito**, e a resposta dele é a próxima mensagem. Não vão para Artifact nem para arquivo (ao contrário do `/treino`).
 
-**O que entra no lote.** Siga o **alvo** (Passo 2): pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há (senão, os pontos de maior evidência). Um reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência; o sugerido pela fila) e outra redação, nunca o mesmo enunciado; cada item leva o ângulo no registro; o erro dele vira o distrator mais tentador e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Sem alvo ou com o alvo esgotado, siga a ordem de tipos: conceitos, números e prazos, listas e sujeitos, exceções, comparações e sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver.
+**O que entra no lote.** Siga o **alvo** (Passo 2): pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há (senão, os pontos de maior evidência). Um reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência; o sugerido pela fila) e outra redação, nunca o mesmo enunciado; cada item leva o ângulo no registro; o erro dele vira o distrator mais tentador e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Sem alvo ou com o alvo esgotado, siga a ordem de tipos: conceitos, números e prazos, listas e sujeitos, exceções, comparações e sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. O lote sai no **nível** do heading (abaixo); a partir do intermediário, pelo menos 1 item usa ponto de caderno, quando o território tem.
 
-**Padrão das questões: "inéditas" do TEC (pedido do Pedro, 16/10/2026).** A `/aula` existe para aprender conceito específico, do básico ao avançado, no formato das questões inéditas do TecConcursos: **curtas e sem complexidade de prova inteira**. Vale para todo item, em qualquer banca:
-- **Enunciado curto:** 1 a 3 linhas (uns 40 palavras). Sem texto-base, caso longo, tabela, cálculo encadeado ou duas regras misturadas no mesmo item.
-- **Alternativas curtas:** uma linha cada, uma afirmação só.
-- **Um conceito por item**, e um detalhe trocado por distrator (a regra do endereço continua valendo).
-- **Escada de dificuldade por heading:** o 1º lote é **básico** (definição, o que é e o que não é); o 2º traz exceção e comparação; o **avançado** (caso prático curto, combinação de duas regras vizinhas) só depois de ele acertar o lote anterior. Errou: volta ao degrau anterior com outra redação. Nunca passe do avançado curto: a complexidade de prova de verdade é do TEC e dos simulados.
+**Níveis (desde 06/11/2026; substituem a escada "básico ao avançado curto" de 16/10).** Todo item tem um **nível**, e é ele que diz o tamanho, a fonte e quantos pontos o item junta. Esta tabela é a fonte única dos níveis: `/revisao`, `/slot`, `/vespera` e `/absorver-caderno` apontam para cá.
 
-**Estilo FCC (só FCC desde 21/10/2026).** O formato vem das provas FCC do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) e copie **o comando**; o tamanho do enunciado e a complexidade seguem o padrão TEC inédita acima (curto), e não o da prova. FCC: 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade (ex.: "anual" onde é mensal). Rotule cada item `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado. Se notar um jeito novo de a FCC cobrar, registre (regra 8 do `CLAUDE.md`).
+| Nível | O item | Tamanho | Fonte |
+| --- | --- | --- | --- |
+| **iniciante** | um conceito: definição, o que é e o que não é | enunciado de 1 a 3 linhas, alternativas de uma linha | nota e lei |
+| **intermediário** | um conceito com exceção, número, sujeito ou comparação; ou **combinado** de 2 pontos do mesmo heading (cada alternativa de um ponto) | enunciado de até 3 linhas, alternativas de uma linha | nota e lei; distratores = alternativas erradas reais do caderno (Passo 1, item 6), encurtadas |
+| **avançado** | **combinado** de 2 ou 3 pontos de headings **ou matérias diferentes** que a prova cruza (CTN + LC 87, LIA + Lei 8.112, CPC 32 + LALUR), ou **caso** curto adaptado de uma questão do caderno, destrinchada até sobrar o que testa os pontos | enunciado de até ~6 linhas (como o simulado da `/revisao`), alternativas completas | nota e lei de cada ponto, mais a `### Q<n>` do caderno |
+
+- **Subir e descer:** heading sem item no log começa no **iniciante**; lote todo certo sobe um nível no próximo lote daquele heading; erro desce um nível, com outra redação, no mesmo ponto. Conceito **dominado** (fila) volta direto no **avançado**. Sem ponto de caderno no território, o avançado é combinado de dois pontos de nota vizinhos.
+- **Combinado:** cada alternativa vem de um ponto e cobra só ele; o enunciado diz o tema comum em uma linha ("Sobre a responsabilidade do sócio, está correto:"). Embaixo do item, na correção, diga de onde veio cada alternativa (`A ← Responsabilidade Tributária; C ← Sociedade limitada`). Caso adaptado nunca reproduz a questão do TEC: troca nomes, valores e a ordem, e corta o que não testa ponto.
+- **Regra do endereço e um distrator por eixo** valem em todos os níveis. O nível vai no registro (coluna `Nível`, registro.md), não no enunciado.
+- Prova inteira (texto-base longo, cálculo em cadeia, tabela grande) continua fora: é do TEC e dos simulados.
+
+**Estilo FCC (só FCC desde 21/10/2026).** O formato vem das provas FCC do cofre, não da memória: leia 1 ou 2 questões de `Questoes/Provas/` que caíram neste heading (`grep -l "Nota#Heading" Questoes/Provas/*.md`; o `risco-heading.py` já diz quais) ou da nota do caderno, e copie **o comando**; o tamanho segue o **nível** (tabela acima), não o da prova. FCC: 5 alternativas (A–E), cada uma uma afirmação completa; a errada costuma trocar a abrangência, a exceção ou a periodicidade (ex.: "anual" onde é mensal). Rotule cada item `(estilo FCC)`; conceito e ângulo entram no registro (Passo 7), não no enunciado. Se notar um jeito novo de a FCC cobrar, registre (regra 8 do `CLAUDE.md`).
 
 **Layout no chat (pedido do Pedro, 01/11/2026).** O Markdown junta linhas sem linha em branco entre elas, e aí o "A)" cola no fim do enunciado. Por isso: cabeçalho `**1.** *(estilo FCC)*` e enunciado; **linha em branco**; alternativas numa lista, uma por item (`- **A)** texto`); termo-chave do comando em negrito (**correta**, **incorreta**, **exceto**); `---` entre itens.
 
@@ -151,7 +161,7 @@ Por que a marca: *Make It Stick* chama de **ilusão de saber** o erro com certez
 - Na correção, a resposta abre com o **conceito** em linguagem simples; o número vem depois, na Fonte.
 - **Teste antes de enviar o lote:** tire mentalmente todos os números de dispositivo; o item ainda tem resposta defensável pelo conteúdo? Se não, reescreva.
 
-**Concluído** quando cada item aponta para uma linha lida, cobre um conceito (e os reincidentes estão no lote), copia o estilo FCC, passa no teste do endereço, e o lote termina com a linha de formato de resposta.
+**Concluído** quando cada item tem nível, cada ponto dele aponta para uma linha lida (o combinado, uma por alternativa), os reincidentes estão no lote, copia o estilo FCC, passa no teste do endereço, e o lote termina com a linha de formato de resposta.
 
 ## Passo 5 — corrigir (a primeira coisa depois da resposta)
 
@@ -194,11 +204,11 @@ Se o Pedro pedir o resultado de um lote específico no meio do estudo ("acertei 
 
 **Só depois** da correção escrita (Passo 5) e do registro (Passo 7), ofereça em uma pergunta curta, **em texto no fim da mensagem da correção** (não clicável: o `AskUserQuestion` faz a correção sumir), com a recomendação primeiro, para ele só responder "sim" ou o número. O campo `question` abre com o placar do lote (`Lote 3: 2 de 3.`) como lembrete; ele **não** substitui a correção:
 
-1. **Novo lote:** só o que errou com outra redação (as ilusões de saber primeiro), se houve erro; mais difícil, se acertou tudo.
+1. **Novo lote:** só o que errou com outra redação, um nível abaixo (as ilusões de saber primeiro), se houve erro; um nível acima, se acertou tudo.
 2. **Passar para o próximo trecho/heading.**
 3. **Fechar a sessão** (relatório geral).
 
-Subir de dificuldade só quando ele acerta o lote; se errou, repita os mesmos pontos com outra redação antes de avançar. Flashcards só se ele pedir (regra 4 do `CLAUDE.md`).
+Flashcards só se ele pedir (regra 4 do `CLAUDE.md`).
 
 ## Passo 7 — registrar (automático, depois de escrever a correção)
 

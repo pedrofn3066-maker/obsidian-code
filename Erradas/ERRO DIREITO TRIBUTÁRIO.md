@@ -48,9 +48,354 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 07/11
+
+> [!calendar]- 📅 07/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 07/11 06:10 · Direito Tributário · Treino de jurisprudência (multa isolada) (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada vinculada a tributo: teto de 60% do tributo (reincidência de 06/11)
+> > Lei estadual prevê multa isolada, em percentual, por descumprimento de obrigação acessória vinculada a um tributo, sem circunstâncias agravantes. Segundo o STF, essa multa não pode ultrapassar
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">20% do valor do tributo vinculado.</mark>
+> > (B) 100% do valor do tributo vinculado.
+> > (C) 20% do valor da operação, ainda que haja tributo vinculado.
+> > (D) <mark style="background:#affad1">60% do valor do tributo ou do crédito tributário vinculado.</mark>
+> > (E) 150% do valor do tributo, por se tratar de multa isolada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A base decide o teto. ==Com tributo vinculado==, a multa isolada vai até ==60% do tributo== (==100%== com agravantes). Os ==20%== (==30%== com agravantes) são para quando ==não há tributo==, só ==valor da operação==. A alternativa A juntou o percentual de uma base com a outra.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa isolada | Teto | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% | 100% |
+> > > | só valor da operação (sem tributo) | 20% | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segunda vez no mesmo ponto (ontem marcou A, hoje A de novo, como chute). O 20% "gruda" porque é o número menor e soa razoável para multa de obrigação acessória; amarre o 20% à palavra **operação**.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar 60% do valor do tributo ou do crédito tributário vinculado (até 100% havendo circunstâncias agravantes). Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é 20% desse valor (até 30% com agravantes)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · "60%" já estava grifado em vermelho (06/11), sem novo grifo
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+>
+> > [!question]- 07/11 05:00 · Direito Tributário · Treino de jurisprudência (parcelamento e prescrição) (estilo FCC, item ilustrativo, sem lastro de prova) — pedido de parcelamento indeferido interrompe a prescrição (reincidência de 06/11)
+> > Um contribuinte pede o parcelamento de débito já constituído, e o Fisco indefere o pedido. Segundo o STJ, quanto à prescrição da ação de cobrança,
+> >
+> > (A) o prazo ficou suspenso enquanto o pedido era analisado e volta a correr do indeferimento.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o prazo não é afetado, porque só o parcelamento deferido produz efeito.</mark>
+> > (C) <mark style="background:#affad1">o prazo foi interrompido, porque o pedido, ainda que indeferido, é confissão extrajudicial do débito.</mark>
+> > (D) o prazo só seria interrompido se o parcelamento tivesse sido deferido e depois rescindido.
+> > (E) o prazo fica suspenso até a inscrição em dívida ativa.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem interrompe é o ==ato do devedor==: pedir parcelamento já é ==reconhecer a dívida== (confissão extrajudicial, ato inequívoco do art. 174, parágrafo único, IV). O desfecho do pedido não importa: ==ainda que indeferido==, interrompe (Súmula STJ 653). E é ==interrupção== (zera e recomeça), não suspensão.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Efeito na prescrição |
+> > > | --- | --- |
+> > > | pedido do contribuinte, deferido ou indeferido | interrompe (Súmula 653) |
+> > > | parcelamento em curso | suspende a exigibilidade (art. 151, VI) |
+> > > | parcelamento de ofício, sem anuência | não interrompe |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segunda vez no mesmo erro (06/11 marcou A, "não há interrupção porque não foi concedido"; hoje B, a mesma ideia com outra redação). O raciocínio "sem deferimento, sem efeito" é o distrator que a FCC usa. A alternativa A (suspensão) troca o efeito.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Súmula STJ 653: "O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional, pois caracteriza confissão extrajudicial do débito."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · "ainda que indeferido" já estava grifado em vermelho (06/11), sem novo grifo
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 06/11 17:52 · Direito Tributário · Treino de denúncia espontânea (estilo FCC, item ilustrativo, sem lastro de prova) — paga tributo e juros; só as multas caem
+> > Configurada a denúncia espontânea, o contribuinte paga:
+> >
+> > (A) o tributo, os juros de mora e a multa moratória, afastada só a multa punitiva.
+> > (B) <mark style="background:#affad1">o tributo e os juros de mora, sem multa punitiva nem moratória.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">só o tributo, sem juros nem multas.</mark>
+> > (D) o tributo e a multa moratória, afastados os juros.
+> > (E) o tributo, os juros e metade das multas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A denúncia espontânea perdoa a ==punição==, não o ==tempo do dinheiro==: o contribuinte paga o ==tributo + juros de mora== (o art. 138 exige os dois) e ficam afastadas ==as multas, punitiva e moratória== (STJ). Juros não são sanção: remuneram o atraso, por isso continuam.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Na denúncia espontânea |
+> > > | --- | --- |
+> > > | tributo | paga |
+> > > | juros de mora | paga (art. 138) |
+> > > | multa moratória | afastada (STJ) |
+> > > | multa punitiva | afastada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber (marcou com certeza). Terceiro erro de denúncia espontânea no dia (T3 e Tema 385 no P3): juros ≠ multa.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CTN, art. 138: "A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] (`MATERIAS/P2 - Direito Tributário.md:1381`) · grifei em vermelho "juros de mora" (linhas 1381 e 1421); multa moratória afastada: [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (linha 6751)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1381, 1421, 6751` (CTN, art. 138; STJ)
+>
+> > [!question]- 06/11 17:40 · Direito Tributário · Treino de responsabilidade por infrações (estilo FCC, item ilustrativo, sem lastro de prova) — comunicar e pagar antes do Fisco é denúncia espontânea
+> > Uma empresa descobre que deixou de escriturar notas com ICMS destacado. Antes de qualquer fiscalização, comunica o fato ao Fisco e paga o imposto com juros de mora. Segundo o CTN, isso configura:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">arrependimento eficaz, com multa reduzida em 50%.</mark>
+> > (B) <mark style="background:#affad1">denúncia espontânea, que exclui a responsabilidade pela infração.</mark>
+> > (C) autorregularização, que só exclui a multa se também for paga a multa moratória.
+> > (D) denúncia espontânea, válida mesmo se feita depois de iniciada a fiscalização.
+> > (E) desistência voluntária, que exclui o tributo e mantém a multa.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O CTN tem ==um só instituto== para quem confessa e paga antes do Fisco: a ==denúncia espontânea==. Com o ==tributo e os juros de mora== pagos, ela ==exclui a responsabilidade== pela infração: não há multa, nem reduzida. Só vale ==antes de qualquer procedimento== ou medida de fiscalização ligada à infração. "Arrependimento eficaz" e "desistência voluntária" são do Direito Penal: a FCC os traz como nome falso.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Nome na alternativa | Existe no CTN? |
+> > > | --- | --- |
+> > > | denúncia espontânea (art. 138) | sim: exclui a responsabilidade, sem multa |
+> > > | arrependimento eficaz, desistência voluntária, autorregularização | não: nomes do Penal ou inventados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ponto do caderno C01 (#3561419). A FCC inventa instituto parecido e põe "multa reduzida". Mesmo tema do Tema 385 errado no P3: denúncia espontânea está fraca.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CTN, art. 138: "A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] (`MATERIAS/P2 - Direito Tributário.md:1381`) · grifei em vermelho "denúncia espontânea" (linhas 1381 e 1421)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1381, 1421` (CTN, art. 138)
+>
+> > [!question]- 06/11 17:24 · Direito Tributário · Treino de jurisprudência (denúncia espontânea) (estilo FCC, item ilustrativo, sem lastro de prova) — declaração parcial retificada antes do Fisco: há denúncia espontânea
+> > Uma empresa declara parte do ICMS do mês, sujeito a lançamento por homologação, e paga integralmente o valor declarado. Antes de qualquer procedimento do Fisco, retifica a declaração e paga a diferença com juros. Segundo o STJ:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não há denúncia espontânea, porque o tributo é sujeito a lançamento por homologação.</mark>
+> > (B) <mark style="background:#affad1">há denúncia espontânea quanto à diferença, que afasta inclusive a multa moratória.</mark>
+> > (C) há denúncia espontânea só quanto à multa punitiva, mantida a moratória.
+> > (D) só há denúncia espontânea se a retificação ocorrer em até 30 dias da declaração.
+> > (E) não há denúncia espontânea, porque parte do débito já havia sido declarada.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A diferença que ==ninguém tinha declarado== é novidade para o Fisco: confessá-la e pagá-la ==antes de qualquer procedimento== é denúncia espontânea, ==mesmo no lançamento por homologação==, e afasta multa punitiva e moratória (Tema 385). O que fica sem denúncia é o débito ==já declarado e pago com atraso== (Súmula 360): esse o Fisco já conhecia.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Denúncia espontânea? |
+> > > | --- | --- |
+> > > | declarou tudo, pagou com atraso | não (Súmula 360) |
+> > > | declarou parte, retificou e pagou a diferença antes do Fisco | sim, na diferença (Tema 385) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca usa "homologação" para puxar a Súmula 360. O que decide é se a parte paga já estava declarada.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Tema Repetitivo 385 (STJ): "A denúncia espontânea resta configurada na hipótese em que o contribuinte, após efetuar a declaração parcial do débito tributário (sujeito a lançamento por homologação) acompanhado do respectivo pagamento integral, retifica-a (antes de qualquer procedimento da Administração Tributária), noticiando a existência de diferença a maior, cuja quitação se dá concomitantemente."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6750`) · grifei em vermelho "(sujeito a lançamento por homologação)"
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6750` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+>
+> > [!question]- 06/11 17:24 · Direito Tributário · Treino de jurisprudência (multa isolada) (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada vinculada a tributo: teto de 60%
+> > Segundo o STF, a multa isolada por descumprimento de obrigação acessória, fixada em percentual e vinculada a um tributo, tem como teto, salvo circunstâncias agravantes:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">20% do valor do tributo ou do crédito vinculado.</mark>
+> > (B) <mark style="background:#affad1">60% do valor do tributo ou do crédito vinculado.</mark>
+> > (C) 100% do valor do tributo ou do crédito vinculado.
+> > (D) 150% do valor do tributo, em caso de reincidência.
+> > (E) 20% do valor da operação, em qualquer caso.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Há ==dois tetos== conforme a base: com ==tributo ou crédito vinculado==, até ==60%== dele (100% com agravantes); ==sem tributo vinculado==, mas com valor de operação, até ==20%== da operação (30% com agravantes). Os 20% que você lembrou são o teto da segunda base.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa isolada | Teto | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% | 100% |
+> > > | só valor da operação (sem tributo) | 20% | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca a base: põe o percentual da operação (20%) no lugar do tributo (60%). Multa qualificada (100%/150%) é outra tese, em Limitações.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar 60% do valor do tributo ou do crédito tributário vinculado (até 100% havendo circunstâncias agravantes). Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é 20% desse valor (até 30% com agravantes)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · grifei em vermelho "60%"
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+>
+> > [!question]- 06/11 17:24 · Direito Tributário · Treino de jurisprudência (parcelamento e prescrição) (estilo FCC, item ilustrativo, sem lastro de prova) — pedido de parcelamento indeferido também interrompe a prescrição
+> > O contribuinte pede parcelamento de um débito tributário e o pedido é indeferido. Quanto à prescrição para a cobrança, segundo o STJ:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não há interrupção, porque o parcelamento não chegou a ser concedido.</mark>
+> > (B) <mark style="background:#affad1">a prescrição é interrompida, porque o pedido configura confissão extrajudicial do débito.</mark>
+> > (C) a prescrição fica suspensa até o trânsito em julgado da decisão de indeferimento.
+> > (D) só há interrupção se o contribuinte pagar a primeira parcela.
+> > (E) a interrupção depende de lei específica do ente sobre parcelamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O que interrompe é o ==pedido==, não o deferimento: pedir parcelamento é ==reconhecer a dívida== (confissão extrajudicial, ato inequívoco do art. 174, IV). Por isso, ==ainda que indeferido==, interrompe (Súmula STJ 653). O parcelamento ==de ofício==, sem anuência do contribuinte, é que não interrompe.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Interrompe a prescrição? |
+> > > | --- | --- |
+> > > | pedido do contribuinte, deferido | sim |
+> > > | pedido do contribuinte, indeferido | sim (Súmula 653) |
+> > > | parcelamento de ofício | não (sem anuência) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ilusão de saber (marcou com certeza). O "não chegou a ser concedido" soa lógico; a súmula olha para o ato do devedor.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Súmula STJ 653: "O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional, pois caracteriza confissão extrajudicial do débito."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · grifei em vermelho "ainda que indeferido"
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading)
+>
+> > [!question]- 06/11 12:45 · Direito Tributário · Treino de suspensão do crédito (estilo FCC, item ilustrativo, sem lastro de prova) — parcelamento não exclui juros nem multas
+> > Sobre o parcelamento do crédito tributário, disciplinado no CTN, é correto afirmar:
+> >
+> > (A) extingue o crédito tributário parcelado, que renasce se houver inadimplência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">salvo disposição de lei em contrário, exclui as multas, mas não os juros.</mark>
+> > (C) <mark style="background:#affad1">salvo disposição de lei em contrário, não exclui a incidência de juros e multas.</mark>
+> > (D) pode ser concedido por despacho da autoridade, independentemente de lei específica.
+> > (E) aplicam-se a ele, subsidiariamente, as disposições do CTN relativas à compensação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Parcelar é só ==dividir a dívida no tempo==: não é perdão. Por isso, em regra, ==juros e multas continuam== correndo e sendo cobrados. Só uma ==lei em contrário== (um programa de parcelamento com redução, por exemplo) pode tirá-los. O parcelamento depende de ==lei específica== e usa, ==subsidiariamente, as regras da moratória== (não as da compensação).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra do art. 155-A |
+> > > | --- | --- |
+> > > | forma e condições | lei específica (caput) |
+> > > | juros e multas | <span class="g-cond">salvo lei em contrário</span>, não são excluídos (§ 1º) |
+> > > | regra subsidiária | disposições da moratória (§ 2º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (06/10, parcelamento do art. 155-A). A banca separa juros de multa para parecer razoável ("perdoa a multa, cobra os juros"); o CTN não separa: os dois ficam.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CTN, art. 155-A: "O parcelamento será concedido na forma e condição estabelecidas em lei específica. § 1º Salvo disposição de lei em contrário, o parcelamento do crédito tributário não exclui a incidência de juros e multas. § 2º Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, relativas à moratória."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Suspensão do Crédito tributário]] (`MATERIAS/P2 - Direito Tributário.md:1614`) · o art. 155-A não está na nota (sem grifo)
+> > > **Fonte:** CTN Guruja, `.vault-meta/pdf-md/Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279.md:1583-1585` (p. 64)
+>
+> > [!question]- 06/11 10:40 · Direito Tributário · Treino de decadência (estilo FCC, item ilustrativo, sem lastro de prova) — homologação sem pagamento: conta do 1º dia do exercício seguinte
+> > O fato gerador de um tributo sujeito a lançamento por homologação ocorreu em 15/06/2019. Não houve pagamento antecipado nem dolo. Pelo CTN, o prazo decadencial começa em:
+> >
+> > (A) <mark style="background:#affad1">1º/01/2020.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">15/06/2019.</mark>
+> > (C) 1º/01/2019.
+> > (D) 15/06/2020.
+> > (E) na data da notificação de medida preparatória, sempre.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Contar ==do fato gerador== (art. 150, § 4º) é privilégio de quem ==pagou== alguma coisa: há o que homologar. ==Sem pagamento==, não há homologação, e a regra volta à geral do art. 173, I: <span class="g-prazo">==1º dia do exercício seguinte==</span> àquele em que o lançamento poderia ter sido feito. Fato em 2019 → começa em 1º/01/2020.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Termo inicial |
+> > > | --- | --- |
+> > > | homologação com pagamento, sem dolo | fato gerador (art. 150, § 4º) |
+> > > | sem pagamento, ou com dolo/fraude | 1º dia do exercício seguinte (art. 173, I) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (14/10, 26/10). "Homologação" puxa para o fato gerador, mas o que decide é ter havido pagamento.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CTN, art. 173: "O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado; [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] (`MATERIAS/P2 - Direito Tributário.md:1949`) · grifo vermelho já existente ("1º dia do exercício seguinte"), não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1949-1979` (CTN, arts. 150, § 4º, e 173, I)
+
 ### 04/11
 
-> [!calendar]- 📅 04/11/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 04/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Notário TJ MS 2026, #3851058) — Embargos: 30 dias da juntada da fiança, contados em dias úteis
+> > Execução fiscal: citação em 06/10 (segunda-feira); fiança bancária juntada em 13/10, quinto dia útil após a citação; embargos oferecidos 25 dias úteis depois da juntada. Os embargos são:
+> >
+> > (A) intempestivos e não devem ser conhecidos, uma vez que ultimado o prazo da garantia do juízo;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">intempestivos e não devem ser conhecidos, uma vez que ultimado o prazo para o seu oferecimento;</mark>
+> > (C) tempestivos, mas não devem ser conhecidos, uma vez que garantido o juízo fora do prazo legal;
+> > (D) <mark style="background:#affad1">tempestivos e devem ser conhecidos, uma vez que garantido o juízo com a prova da fiança bancária;</mark>
+> > (E) tempestivos e devem ser conhecidos, uma vez que desnecessária a garantia do juízo pela fiança bancária.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Citado, o executado tem <span class="g-prazo">5 dias</span> para pagar ou garantir (LEF, art. 8º); a fiança no 5º dia útil foi tempestiva. Os embargos têm <mark style="background:#fff88f">30 dias</mark> contados <span class="g-cond">da juntada da prova da fiança bancária</span> (art. 16, II), e o prazo processual corre em <span class="g-prazo">dias úteis</span> (CPC, art. 219, segundo o comentário do TEC). 25 dias úteis &lt; 30: tempestivos, e o juízo estava garantido (art. 16, § 1º).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contei o prazo dos embargos a partir da citação. O termo inicial é a garantia (depósito, juntada da fiança ou intimação da penhora).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#3.2. Prazo e Requisitos]] (`MATERIAS/P2 - Direito Tributário.md:6532-6541`) · "30 dias" já estava grifado (6532)
+> > > **Fonte:** comentário do TEC (LEF, arts. 8º, 9º e 16; CPC, art. 219) e cofre `MATERIAS/P2 - Direito Tributário.md:6532-6541`. A contagem em dias úteis não está no cofre.
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Juiz TJ GO 2026, #3929358) — CDA com fundamento legal errado (ITBI no lugar de ISS) é vício substancial: não se emenda
+> > Execução fiscal de ISS cuja CDA indicava, por engano, a legislação do ITBI. A juíza mandou só corrigir a CDA, e o TJ confirmou. À luz da jurisprudência do STJ e da LEF, é correto afirmar:
+> >
+> > (A) é possível à Fazenda, antes da sentença dos embargos, substituir ou emendar a CDA para incluir, complementar ou modificar o fundamento legal do crédito;
+> > (B) a exceção de pré-executividade tem procedimento na LEF e a decisão desafia apelação, não agravo;
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a exceção de pré-executividade é construção doutrinária sem previsão legal; admite-se nos vícios reconhecíveis de ofício, ainda que haja necessidade de produção de provas;</mark>
+> > (D) <mark style="background:#affad1">foi errônea a decisão: a deficiência no fundamento legal da CDA é vício no lançamento ou na inscrição, que impede emenda ou substituição;</mark>
+> > (E) agiram corretamente: a CDA pode ser corrigida independentemente da fundamentação legal.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A substituição da CDA só corrige <span class="g-cond">erro material ou formal</span> (Súmula 392 do STJ). Trocar o fundamento legal de um imposto para outro é <mark style="background:#fff88f">vício substancial</mark>: exige anular a inscrição e lançar de novo (Temas 166 e 1350 do STJ).
+> > >
+> > > A C quase acerta a exceção de pré-executividade, mas estraga no fim: ela só cabe quando <span class="g-cond">não há necessidade de dilação probatória</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Ainda que haja a necessidade de produção de provas" no fim de uma alternativa que vinha certa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#1.2.3. Substituição da CDA]] (`MATERIAS/P2 - Direito Tributário.md:6224-6235`) · [[P2 - Direito Tributário#4.1. Características Gerais]] (`MATERIAS/P2 - Direito Tributário.md:6574`)
+> > > **Fonte:** comentário do TEC (REsp 1.045.472, Tema 166) e cofre `MATERIAS/P2 - Direito Tributário.md:6211-6235`. A exigência de prova pré-constituída não está escrita no 4.1.
+>
+> > [!question]- 04/11 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor Substituto TCE RR 2025, #3252184) — Dívida ativa de qualquer natureza segue a responsabilidade tributária; Fazenda tem CPEN sem penhora
+> > V ou F: (I) pela LEF, não se aplicam à dívida ativa não tributária as normas de responsabilidade da legislação tributária; (II) a Fazenda Pública que ajuíza anulatória ou embargos só tem CPEN se houver penhora (art. 206 do CTN); (III) cabe execução de débito inscrito em dívida ativa contra a Fazenda pelo art. 910 do CPC; os embargos da Fazenda e a CPEN independem de garantia.
+> >
+> > (A) V – V – F.
+> > (B) F – V – F.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">V – F – V.</mark>
+> > (D) <mark style="background:#affad1">F – F – V.</mark>
+> > (E) V – V – V.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > (I) **F**: à Dívida Ativa da Fazenda Pública <mark style="background:#fff88f">de qualquer natureza</mark> aplicam-se as normas de responsabilidade da legislação tributária, civil e comercial (LEF, art. 4º, § 2º).
+> > > (II) **F**: a Fazenda faz jus à CPEN <span class="g-cond">independentemente de penhora</span>, porque seus bens são inexpropriáveis (STJ, Tema 273).
+> > > (III) **V**: execução contra a Fazenda segue o art. 910 do CPC, sem garantia do juízo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#2.1.1. Legitimidade Passiva]] (`MATERIAS/P2 - Direito Tributário.md:6283`)
+> > > **Fonte:** comentário do TEC (LEF, art. 4º, § 2º; CTN, art. 206; STJ, Tema 273). O § 2º do art. 4º e o Tema 273 não estão escritos no cofre.
+>
 > > [!question]- 04/11 19:23 · Direito Tributário · Treino de Execução Fiscal (estilo FCC, item ilustrativo, sem lastro de prova) — embargos: 30 dias contados da garantia, não da citação
 > > Na execução fiscal, o executado citado garantiu o juízo por fiança bancária. Nos termos da Lei nº 6.830/1980, os embargos do executado serão oferecidos no prazo de
 > >

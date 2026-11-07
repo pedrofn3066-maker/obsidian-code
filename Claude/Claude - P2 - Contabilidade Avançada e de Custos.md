@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · Contabilidade Avançada · Ativo fiscal diferido = diferença dedutível + lucro tributável provável (R2 da `/revisao`, ilusão de saber)
+> **Explicação do Tutor:**
+> ==Dedutível== → ==ativo== (vou deduzir depois, crédito futuro), só se for ==provável lucro tributável==. ==Tributável== → ==passivo== (vou pagar depois), para todas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Diferença | Gera | Condição |
+> > | --- | --- | --- |
+> > | tributável | passivo diferido | todas |
+> > | dedutível | ativo diferido | lucro tributável provável |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]]
+
 ### 30/10
 
 > [!question]- 30/10/2026 · Contabilidade Geral · Razão é sistemático e o Diário é cronológico (Livros contábeis)

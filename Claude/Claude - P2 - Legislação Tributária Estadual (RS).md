@@ -8,6 +8,146 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/11
+
+> [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · ITCD: ajuste pela UPF-RS e a exceção dos 30 dias (R3 da /revisao S1, chute)
+> **Explicação do Tutor:**
+> Todo imposto do ITCD passa pela ==UPF-RS==: o ==vencido== usa a do ==vencimento==, o ==não vencido== usa a do ==pagamento==. Só escapa do ajuste o não vencido ==pago em até 30 dias da avaliação==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Ajuste |
+> > | --- | --- |
+> > | vencido e não pago | UPF-RS do vencimento |
+> > | não vencido | UPF-RS do pagamento |
+> > | não vencido, pago em 30 dias da avaliação | nenhum |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]]
+
+> [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · Estimativa do fiscal = infração privilegiada por lei, multa de 40% (R2 da /revisao S1, ilusão de saber)
+> **Explicação do Tutor:**
+> A ==básica== é ==residual==: só sobra para ela o que não está em nenhuma lista. Antes de marcar 60%, passe pela ==lista do art. 8º, II==: guia ou confissão, denúncia, ==estimativa do fiscal==, talonário de produtor, livro escriturado. Estando lá, é ==privilegiada== e a multa é de ==40%==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Classe | Multa |
+> > | --- | --- | --- |
+> > | fraude, conluio, simulação | qualificada | 100% |
+> > | imposto por estimativa do fiscal | privilegiada por lei | 40% |
+> > | nenhuma das listas | básica | 60% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+
+### 06/11
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · ITCD: correção pela UPF-RS, vencido → vencimento, não vencido → pagamento (lote 5 da `/aula`, chute)
+> **Explicação do Tutor:**
+> O valor em UPF-RS é convertido pela UPF do ==vencimento== se o imposto está ==vencido e não pago== (daí em diante correm os ==acréscimos da Lei 6.537==), e pela do ==pagamento== se ==não vencido==. Pago em ==até 30 dias da avaliação==, sem ajuste.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | UPF-RS usada |
+> > | --- | --- |
+> > | vencido e não pago | do vencimento (+ acréscimos) |
+> > | não vencido | do pagamento |
+> > | não vencido, pago em 30 dias da avaliação | sem ajuste |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · ITCD: alíquota da faixa sobre o quinhão inteiro, sem parcelas (lote 1 da `/aula`, base e alíquotas)
+> **Explicação do Tutor:**
+> O valor do quinhão só ==escolhe a faixa==; a alíquota da faixa vale para o ==valor inteiro==. Nada de somar 0% + 3% + 4% como no IR. Quinhão de 40.000 UPF-RS → ==5% sobre tudo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modelo | Como calcula |
+> > | --- | --- |
+> > | ITCD-RS (art. 18, § 1º) | alíquota da faixa × valor inteiro |
+> > | IR (tabela progressiva) | alíquota por parcela, com dedução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · ITCD: tabelião responde só se impossível cobrar do contribuinte, e em multa só a moratória (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Os terceiros do art. 11 (pais, tutores, inventariante, ==tabeliães==) são ==plano B==: só entram quando é ==impossível exigir do contribuinte==, e em penalidades só respondem pelas de ==caráter moratório==, mesmo que tenham falhado. A lei gaúcha diz "solidariamente com este", não "subsidiariamente" (termo da lei da Bahia).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Responde por | Tabelião (art. 11) |
+> > | --- | --- |
+> > | imposto | sim, se impossível cobrar do contribuinte |
+> > | multa moratória | sim |
+> > | multa punitiva | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · ITCD: diretor com excesso de poderes, responsável pessoal limitado ao período do cargo (lote 2 da `/aula`)
+> **Explicação do Tutor:**
+> Quem age com ==excesso de poderes== ou ==infração de lei, contrato ou estatuto== responde ==pessoalmente==; diretor, gerente e representante, ==só pelo período do cargo==. ==Interesse comum== (solidário) é de quem participa do fato gerador, não de quem administra mal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Figura | Tipo | Limite |
+> > | --- | --- | --- |
+> > | diretor com excesso de poderes | pessoal | período do cargo |
+> > | interesse comum no fato gerador | solidário | — |
+> > | sucessor e cônjuge meeiro | pessoal | quinhão, legado ou meação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: contribuinte e responsável]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · CE-RS: benefício de convênio com prazo certo, só eficaz após ratificação da Assembleia (R3 da `/revisao`, chute, reincidência)
+> **Explicação do Tutor:**
+> Convênio de benefício no RS: ==prazo certo==, ==condições determinadas== e eficácia ==só após ratificação pela Assembleia Legislativa==. Quem ratifica aqui é o ==Legislativo==; na LC 24/75 é o Executivo de cada UF.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Norma | Quem ratifica |
+> > | --- | --- |
+> > | CE-RS / Lei 8.820 | Assembleia Legislativa |
+> > | LC 24/75 | Executivo de cada UF (decreto, 15 dias) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Constituição do Estado do RS: disposições gerais e impostos do Estado]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · Nos Conformes: 10 dias só para erro material, não para o mérito (R3 da `/revisao`, reincidência)
+> **Explicação do Tutor:**
+> O prazo é ==10 dias== e o objeto é só o ==erro material na aplicação dos critérios==, com pedido ==justificado==. Discordar dos critérios não cabe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pedido | Cabe? |
+> > | --- | --- |
+> > | erro material, 10 dias | sim |
+> > | mérito dos critérios | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 15.576/20: Programa Nos Conformes RS (arts. 20 a 32)]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · Débito declarado em guia não anual: sem Auto de Lançamento e sem impugnação (R2 da `/revisao`, ilusão de saber)
+> **Explicação do Tutor:**
+> Quem ==declarou== o ICMS em guia informativa não anual (ou ==confessou== em termo) não recebe Auto de Lançamento: a entrega da guia já é a notificação para pagar. E esse valor ==não será objeto de impugnação==. Auto + 30 dias de impugnação é o rito do crédito que o ==Fisco apurou==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Crédito | Auto? | Impugna? |
+> > | --- | --- | --- |
+> > | apurado pelo Fisco | sim | sim, 30 dias |
+> > | declarado / confessado | não | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 06/11/2026 · Legislação Tributária Estadual (RS) · Infração material básica: 60% (50% é a redução, não a multa) (R2 da `/revisao`, chute)
+> **Explicação do Tutor:**
+> Escada das multas materiais: ==40%== privilegiada, ==60%== básica, ==100%== qualificada. O ==50%== que tenta é a ==redução== da multa para quem paga à vista em 30 dias da notificação do Auto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Multa |
+> > | --- | --- |
+> > | privilegiada | 40% |
+> > | básica | 60% |
+> > | qualificada | 100% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]
+
 ### 05/11
 
 > [!question]- 05/11/2026 · Legislação Tributária Estadual (RS) · Convênio Estado–Município: autoridade estadual pode julgar a lide tributária municipal (P12 da `/aula`, chute)

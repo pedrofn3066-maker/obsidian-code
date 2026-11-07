@@ -27,6 +27,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 10:10 · Auditoria · Treino de procedimentos substantivos (estilo FCC, item ilustrativo, sem lastro de prova) — conciliar demonstrações com registros é substantivo (teste de detalhes), não analítico
+> > No encerramento, confrontar ou conciliar as informações das demonstrações contábeis com os registros contábeis que as suportam é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">procedimento analítico.</mark>
+> > (B) teste de controle.
+> > (C) recálculo, que dispensa outros procedimentos.
+> > (D) circularização.
+> > (E) <mark style="background:#affad1">procedimento substantivo de inclusão obrigatória.</mark>
+> >
+> > **Marquei:** 🟥 A (chute; disse que o tema está nublado) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ==procedimento substantivo== procura ==distorção no número==. Ele tem duas ferramentas: o ==teste de detalhes==, que pega o valor e vai ao documento ou registro que o sustenta, e o ==procedimento analítico substantivo==, que compara o valor com uma expectativa (índices, tendências) sem abrir o documento. Conciliar as demonstrações com os registros é ==ir ao registro==, então é teste de detalhes, e a norma manda <span class="g-cond">==incluí-lo obrigatoriamente==</span> no encerramento.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Procedimento | Pergunta que faz | Exemplo |
+> > > | --- | --- | --- |
+> > > | teste de controle | o controle funciona? | refazer a aprovação de compras numa amostra |
+> > > | substantivo: teste de detalhes | este valor bate com o suporte? | conciliar demonstração × razão, circularizar, contar estoque |
+> > > | substantivo: analítico | este valor faz sentido frente ao esperado? | comparar despesa com folha × número de empregados |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 4ª vez (29/09, 06/10, 05/11, 06/11). "Analítico" atrai porque conciliar parece "analisar". O teste prático: se você abre o registro ou documento, é teste de detalhes.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > NBC TA 330 (comentário do TEC, #3952163): "os procedimentos substantivos do auditor devem incluir obrigatoriamente a etapa de 'confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam' [...]". NBC TA 330, item 4: procedimento substantivo "compreende (a) testes de detalhes [...] e (b) procedimentos analíticos substantivos".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] (`MATERIAS/P1 - Auditoria.md:304-310`) · grifo vermelho já existente (306), não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:281-310` (NBC TA 330, item 4, e trecho do encerramento)
+
 ### 05/11
 
 > [!calendar]- 📅 05/11/2026 (6 dúvidas · clique para expandir)

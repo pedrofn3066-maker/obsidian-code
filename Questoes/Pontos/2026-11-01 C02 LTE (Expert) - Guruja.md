@@ -3,9 +3,10 @@ tipo: pontos-tec
 data: 2026-11-01
 idCaderno: 107006397
 caderno: "C02. LTE (Expert) - Guruja"
-materia: Legislação Tributária Estadual
+materia: "Legislação Tributária Estadual (RS)"
 banca: FCC
 questoes: 15
+nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 LTE (Expert) - Guruja]]"
 ---
 # Pontos cobrados — C02. LTE (Expert) - Guruja (27/10/2026)
 

@@ -8,6 +8,131 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 07/11
+
+> [!question]- 07/11/2026 · Direito Tributário · Multa isolada: 60% do tributo, 20% só da operação (R4 da /revisao S1, reincidência)
+> **Explicação do Tutor:**
+> Olhe primeiro a ==base==. Tem ==tributo vinculado==? Teto de ==60%== (==100%== com agravantes). Só tem ==valor da operação==? Teto de ==20%== (==30%==). O 20% anda sempre com a palavra "operação".
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Teto | Com agravantes |
+> > | --- | --- | --- |
+> > | tributo vinculado | 60% | 100% |
+> > | valor da operação | 20% | 30% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+> [!question]- 07/11/2026 · Direito Tributário · Súmula 653: pedido de parcelamento indeferido interrompe a prescrição (R1 da /revisao S1, reincidência)
+> **Explicação do Tutor:**
+> O que conta é o ==pedido==, não a resposta do Fisco: pedir parcelamento é ==confessar a dívida==. Por isso, ==ainda que indeferido==, ==interrompe== a prescrição (zera o prazo), não só suspende.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Prescrição |
+> > | --- | --- |
+> > | pedido deferido | interrompe |
+> > | pedido indeferido | interrompe (Súmula 653) |
+> > | parcelamento de ofício | não interrompe |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+### 06/11
+
+> [!question]- 06/11/2026 · Direito Tributário · Denúncia espontânea: paga tributo e juros, caem as multas (P4, ilusão de saber)
+> **Explicação do Tutor:**
+> Perdoa a ==punição==, não o ==atraso do dinheiro==: paga ==tributo + juros de mora==; caem a ==multa punitiva e a moratória==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Paga? |
+> > | --- | --- |
+> > | tributo | sim |
+> > | juros de mora | sim |
+> > | multas (punitiva e moratória) | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Denúncia espontânea: o único instituto do CTN, sem multa (T3 do caderno C01)
+> **Explicação do Tutor:**
+> Confessar e pagar ==tributo + juros== ==antes de qualquer procedimento== = ==denúncia espontânea== (art. 138): exclui a responsabilidade, ==sem multa nenhuma==. Arrependimento eficaz e desistência voluntária são nomes do Penal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alternativa | Certo? |
+> > | --- | --- |
+> > | denúncia espontânea, antes do Fisco | sim |
+> > | arrependimento eficaz com multa de 50% | não existe no CTN |
+> > | depois de iniciada a fiscalização | não é espontânea |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Tema 385: declaração parcial retificada antes do Fisco tem denúncia espontânea (P3 da /slot S3)
+> **Explicação do Tutor:**
+> Declarou ==parte== e pagou; retificou a ==diferença== e pagou ==antes do Fisco== → denúncia espontânea, mesmo na ==homologação==. Já o débito ==declarado e pago com atraso== não tem (Súmula 360).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Caso | DE? |
+> > | --- | --- |
+> > | declarado, pago atrasado | não |
+> > | diferença retificada e paga antes do Fisco | sim |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Multa isolada: 60% do tributo vinculado; 20% só sobre a operação (P3 da /slot S3)
+> **Explicação do Tutor:**
+> Com ==tributo vinculado==, teto de ==60%== (100% com agravantes). ==Sem tributo==, sobre o valor da operação, ==20%== (30%).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Teto |
+> > | --- | --- |
+> > | tributo vinculado | 60% (100%) |
+> > | valor da operação | 20% (30%) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Súmula 653: pedido de parcelamento indeferido interrompe a prescrição (ilusão de saber) (P3 da /slot S3)
+> **Explicação do Tutor:**
+> Interrompe o ==pedido== (confissão extrajudicial), ==ainda que indeferido==. O parcelamento ==de ofício== não interrompe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Interrompe? |
+> > | --- | --- |
+> > | pedido indeferido | sim |
+> > | de ofício | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Parcelamento não exclui juros nem multas, salvo lei em contrário (P1 da /slot S3, reincidência)
+> **Explicação do Tutor:**
+> Parcelar é ==dividir no tempo==, não perdoar: ==juros e multas ficam== (art. 155-A, § 1º), salvo ==lei em contrário==. Forma e condições em ==lei específica==; no silêncio, aplica-se a ==moratória==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Afirmação | Certo? |
+> > | --- | --- |
+> > | exclui multa, cobra juros | não: cobra os dois |
+> > | não exclui juros nem multas, salvo lei em contrário | sim |
+> > | subsidiária: compensação | não: moratória |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Suspensão do Crédito tributário]]
+
+> [!question]- 06/11/2026 · Direito Tributário · Homologação sem pagamento: decadência do 1º dia do exercício seguinte (R6 da `/revisao`, reincidência)
+> **Explicação do Tutor:**
+> Contar do ==fato gerador== exige ==pagamento== (há o que homologar). ==Sem pagamento== (ou com dolo) → ==art. 173, I==: 1º dia do exercício seguinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Termo inicial |
+> > | --- | --- |
+> > | pagou, sem dolo | fato gerador |
+> > | não pagou / dolo | 1º/01 do ano seguinte |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]
+
 ### 13/10
 
 > [!question]- 13/10/2026 · P2 - Direito Tributário · Retenção de ISS: alíquota informada menor não exime (análise enxuta do lote 20)

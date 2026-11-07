@@ -49,3 +49,48 @@ a.tag[href="#s/dominado"] { background: var(--gu-ok); color: #fff; border-radius
 .indice-botoes a.botao::after { display: none !important; }
 @media (max-width: 700px) { .indice-botoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .indice-botoes { grid-template-columns: minmax(0, 1fr); } }
+
+/* ===== 00 INÍCIO: cards, alerta, sequência e selos (06/11/2026, inspirado no Bora Revisar e no Guruja) ===== */
+.theme-light { --nx-card: #ffffff; --nx-borda: #e3e3dd; --nx-fundo-alerta: #fff7e0; --nx-borda-alerta: #f0d58a; --nx-vazio: #e6e5df; --nx-cheio: #788c5d; --nx-forte: #141413; }
+.theme-dark  { --nx-card: #262624; --nx-borda: #3a3a37; --nx-fundo-alerta: #3a3220; --nx-borda-alerta: #8a7334; --nx-vazio: #34342f; --nx-cheio: #90a173; --nx-forte: #faf9f5; }
+
+.nx-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0.4em 0 1em; }
+.nx-card { background: var(--nx-card); border: 1px solid var(--nx-borda); border-radius: 14px; padding: 14px 18px; }
+.nx-card .nx-num { font-size: 1.9em; font-weight: 800; line-height: 1.1; color: var(--nx-forte); }
+.nx-card .nx-num.alerta { color: #b8860b; }
+.nx-card .nx-rot { font-size: 0.72em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-top: 4px; }
+@media (max-width: 700px) { .nx-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.nx-alerta { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--nx-fundo-alerta); border: 1px solid var(--nx-borda-alerta); border-radius: 14px; padding: 12px 18px; margin: 0.4em 0 0.8em; }
+.nx-alerta b { display: block; }
+.nx-alerta small { color: var(--text-muted); }
+
+.nx-seq { background: var(--nx-card); border: 1px solid var(--nx-borda); border-radius: 14px; padding: 12px 18px; margin: 0 0 1em; }
+.nx-seq .nx-rot { font-size: 0.72em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+.nx-dias { display: flex; gap: 5px; }
+.nx-dia { width: 24px; height: 24px; border-radius: 5px; background: var(--nx-vazio); }
+.nx-dia.cheio { background: var(--nx-cheio); }
+.nx-dia.hoje { outline: 2px solid var(--nx-forte); outline-offset: 1px; }
+
+/* Selo de % de acerto: <span class="nx-selo ruim|medio|bom">75%</span> */
+.nx-selo { display: inline-block; padding: 1px 8px; border-radius: 6px; font-weight: 700; font-size: 0.85em; }
+.nx-selo.ruim  { background: #f6d5cc; color: #8f2f16; }
+.nx-selo.medio { background: #f7ecc2; color: #7a5b00; }
+.nx-selo.bom   { background: #dfe8cf; color: #3f5222; }
+.theme-dark .nx-selo.ruim  { background: #5a2a1e; color: #f3b9a7; }
+.theme-dark .nx-selo.medio { background: #4d4119; color: #f0d985; }
+.theme-dark .nx-selo.bom   { background: #354425; color: #c9dcae; }
+
+/* Botão principal largura total só no 00 INÍCIO (cssclasses: inicio); os outros viram pílulas */
+.inicio .botoes-painel a.botao:first-child { flex: 1 1 100%; justify-content: center; padding: 14px 18px; font-size: 1.05em; border-radius: 12px; background: #141413; }
+.theme-dark .inicio .botoes-painel a.botao:first-child { background: #faf9f5; color: #141413 !important; }
+.inicio .botoes-painel a.botao:not(:first-child) { background: transparent; color: var(--text-normal) !important; border: 1px solid var(--nx-borda); box-shadow: none; border-radius: 999px; padding: 6px 14px; }
+.inicio .botoes-painel a.botao:not(:first-child):hover { background: var(--background-modifier-hover); }
+
+/* Callout de pílulas: > [!pilulas] Título  +  uma linha de [[links|rótulo]] (00 INÍCIO, 06/11/2026) */
+.callout[data-callout="pilulas"] { --callout-color: 120, 120, 110; --callout-icon: lucide-compass; background: transparent; border: none; padding: 4px 0; }
+.callout[data-callout="pilulas"] .callout-title { font-size: 0.72em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.callout[data-callout="pilulas"] .callout-title-icon { display: none; }
+.callout[data-callout="pilulas"] .callout-content p { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; }
+.callout[data-callout="pilulas"] a.internal-link { display: inline-block; padding: 5px 14px; border: 1px solid var(--nx-borda); border-radius: 999px; background: var(--nx-card); color: var(--text-normal); text-decoration: none; font-size: 0.9em; }
+.callout[data-callout="pilulas"] a.internal-link:hover { background: var(--background-modifier-hover); }

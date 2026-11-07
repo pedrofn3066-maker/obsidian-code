@@ -16,6 +16,85 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 07/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Multa isolada: 60% do tributo vinculado (100% com agravantes); 20% só sobre a operação (R4 da /revisao S1, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: ajuste pela UPF-RS (vencimento × pagamento) e a exceção do pago em 30 dias da avaliação (R3 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Estimativa do fiscal é infração privilegiada por lei, multa de 40% (R2 da /revisao S1, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Súmula 653: pedido de parcelamento, ainda que indeferido, interrompe a prescrição (R1 da /revisao S1, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+
+> [!calendar]- 📅 06/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Administração e Governança Pública|P1 - Administração e Governança Pública]]
+>   * **Assunto:** Disfunções da burocracia e PSO (cidadão) × consumerismo (cliente) (P10 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Administração e Governança Pública (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** Backup diferencial × incremental: o diferencial conta desde o último completo (P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** Indicador social (Januzzi) × indicador de desempenho (P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Denúncia espontânea: paga tributo e juros de mora, caem as multas (P4, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Denúncia espontânea: único instituto do CTN, exclui a responsabilidade sem multa (T3 do caderno C01).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Jurisprudência: Tema 385 (denúncia espontânea na declaração parcial), multa isolada 60%/20% e Súmula 653 (P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Parcelamento não exclui juros nem multas, salvo lei em contrário (P1 da /slot S3, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: correção pela UPF-RS, vencido → vencimento, não vencido → pagamento (lote 5 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: alíquota da faixa sobre o quinhão inteiro, sem cálculo por parcelas (lote 1 da /aula, base e alíquotas).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: tabelião só se impossível cobrar do contribuinte, multa só moratória; diretor com excesso de poderes, pessoal e limitado ao cargo (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Técnica e preço veda o modo aberto (R6 da /revisao, ilusão de saber, 3ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: sem conformidade e sem art. 40, 180 dias (R6 da /revisao, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Homologação sem pagamento: decadência do 1º dia do exercício seguinte (R6 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** Substantivo = teste de detalhes + analítico; conciliação é teste de detalhes (R5 da /revisao, 4ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Balanço Orçamentário: déficit junto às receitas (R5 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Intervenção estadual em Município por ordem judicial: TJ, não STF (R4 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** CE-RS: benefício de convênio só eficaz após ratificação da Assembleia (R3 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Nos Conformes: 10 dias só para erro material, não mérito (R3 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Débito declarado em guia não anual: sem Auto e sem impugnação (R2 da /revisao, ilusão de saber, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Infração material básica: 60% (50% é redução) (R2 da /revisao, reincidência).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Ativo fiscal diferido: diferença dedutível e lucro tributável provável (R2 da /revisao, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+
 > [!calendar]- 📅 05/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** Substantivo obrigatório por norma (NBC TA 330), não por prudência (P19 da /slot S5).

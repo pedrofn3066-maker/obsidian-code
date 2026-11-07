@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · CASP · Balanço Orçamentário: déficit junto às receitas (R5 da `/revisao`, reincidência)
+> **Explicação do Tutor:**
+> A linha de diferença ==equilibra== o quadro e fica do lado ==menor==: ==déficit junto às receitas==, ==superávit junto às despesas==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Linha | Lado |
+> > | --- | --- | --- |
+> > | receita < despesa | Déficit | receitas |
+> > | receita > despesa | Superávit | despesas |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P2 - CASP · Material de consumo para uso futuro é Estoques; só o serviço pago adiantado é VPD paga antecipadamente

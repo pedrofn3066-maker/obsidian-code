@@ -32,7 +32,10 @@ for (const p of dv.pages('"Questoes/Diario"')) {
 
 const rows = Object.entries(agg).map(([b, v]) => {
   const pct = v.a / v.t, pts = PONTOS[b] ?? 0;
-  return [b, pts, v.t, (pct * 100).toFixed(1) + "%",
+  const selo = document.createElement("span"); // .nx-selo do painel.css (06/11/2026)
+  selo.className = "nx-selo " + (pct < 0.6 ? "ruim" : pct < 0.8 ? "medio" : "bom");
+  selo.textContent = (pct * 100).toFixed(1).replace(".", ",") + "%";
+  return [b, pts, v.t, selo,
           (pts * Math.max(0, META - pct)).toFixed(1)];
 }).sort((x, y) => Number(y[4]) - Number(x[4]));
 

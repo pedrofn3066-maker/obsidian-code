@@ -1,6 +1,8 @@
 ---
 tipo: painel
-atualizado: 2026-10-26
+cssclasses:
+  - inicio
+atualizado: 2026-11-06
 ---
 
 # 00 INÍCIO
@@ -8,6 +10,48 @@ atualizado: 2026-10-26
 Foco: **SEFAZ-RS (FCC)**, edital pendente. Sentar, abrir esta nota e seguir a ordem. Nada além do que está aqui precisa ser aberto durante o estudo.
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 Revisão de ontem</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=fechasemana01">📊 Fechamento da semana</a> <a class="botao" href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">📈 Progresso: leitura e tempo</a></div>
+
+```dataviewjs
+// Cards do topo (06/11/2026): lê Questoes/Diario e a linha "Hoje" do Painel/Fila de revisão por tópico.
+const iso = (d) => d.toFormat ? d.toFormat("yyyy-MM-dd") : String(d).slice(0, 10);
+const hojeD = dv.date("today");
+const hoje = iso(hojeD);
+const cad = dv.pages('"Questoes/Diario"').where((p) => p.tipo === "caderno" && p.data && !p.file.name.startsWith("_"));
+const porDia = {};
+for (const p of cad) { const k = iso(p.data); (porDia[k] ??= { t: 0, a: 0 }); porDia[k].t += Number(p.total) || 0; porDia[k].a += Number(p.acertos) || 0; }
+const dias = (n) => [...Array(n)].map((_, i) => iso(hojeD.minus({ days: n - 1 - i })));
+const ult7 = dias(7);
+let t7 = 0, a7 = 0; for (const k of ult7) if (porDia[k]) { t7 += porDia[k].t; a7 += porDia[k].a; }
+const pct7 = t7 ? Math.round((100 * a7) / t7) : null;
+let seq = 0; for (let i = 0; ; i++) { const k = iso(hojeD.minus({ days: i })); if (porDia[k]?.t) seq++; else if (i === 0) continue; else break; }
+const qHoje = porDia[hoje]?.t ?? 0;
+
+// Fila de revisão (gerada por PY/revisao-fila.py)
+let voltam = null, ilusao = null, gerado = "";
+try {
+  const fila = await dv.io.load("Painel/Fila de revisão por tópico.md");
+  gerado = (fila.match(/^gerado:\s*(.+)$/m) || [])[1] || "";
+  const linha = (fila.match(/^\*\*Hoje \(.+$/m) || [""])[0];
+  voltam = Number((linha.match(/(\d+) conceito\(s\) voltam hoje/) || [])[1] ?? NaN);
+  ilusao = Number((linha.match(/(\d+) ilusão\(ões\) de saber/) || [])[1] ?? NaN);
+} catch (e) {}
+const selo = (p) => p == null ? "—" : `<span class="nx-selo ${p < 60 ? "ruim" : p < 80 ? "medio" : "bom"}">${p}%</span>`;
+const el = (html) => { const d = dv.el("div", ""); d.innerHTML = html; return d; };
+
+const filaHoje = gerado.startsWith(hojeD.toFormat("dd/MM/yyyy"));
+if (!filaHoje) el(`<div class="nx-alerta"><div><b>Fila de revisão desatualizada</b><small>Gerada em ${gerado || "?"}. Os números de revisão abaixo são dessa data.</small></div><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar</a></div>`);
+else if (ilusao > 0) el(`<div class="nx-alerta"><div><b>${ilusao} ilusão(ões) de saber esperando</b><small>Errou com certeza: vão primeiro na /revisao. Fila gerada em ${gerado}.</small></div></div>`);
+
+el(`<div class="nx-cards">
+<div class="nx-card"><div class="nx-num ${voltam > 0 ? "alerta" : ""}">${Number.isFinite(voltam) ? voltam : "—"}</div><div class="nx-rot">Conceitos voltam hoje</div></div>
+<div class="nx-card"><div class="nx-num">${qHoje}</div><div class="nx-rot">Questões hoje</div></div>
+<div class="nx-card"><div class="nx-num">${selo(pct7)}</div><div class="nx-rot">Acerto 7 dias · ${t7} questões</div></div>
+<div class="nx-card"><div class="nx-num">${seq}</div><div class="nx-rot">Dias seguidos</div></div>
+</div>`);
+
+const q14 = dias(14).map((k) => `<div class="nx-dia ${porDia[k]?.t ? "cheio" : ""} ${k === hoje ? "hoje" : ""}" title="${k.slice(8)}/${k.slice(5, 7)}: ${porDia[k]?.t ?? 0} questões"></div>`).join("");
+el(`<div class="nx-seq"><div class="nx-rot">Últimos 14 dias</div><div class="nx-dias">${q14}</div></div>`);
+```
 
 ## Hoje
 
@@ -70,15 +114,8 @@ Uma ferramenta por momento (desde 03/11/2026):
 > | Sábado | Contabilidade de Custos | LTE: questões FCC | Direito Financeiro e CASP | Discursiva |
 > | Domingo | Simulado FCC | Simulado FCC | Correção com caderno de erros (2 h) | Fechamento da semana (1 h) |
 
-> [!note]- Quando o plano mandar
-> | O quê | Nota |
-> | --- | --- |
-> | Fila do que revisar | [[Fila de revisão por tópico]] · [[Agenda de releitura]] |
-> | Onde está o ponto | [[Ganho potencial]] |
-> | O que já fiz hoje | [[Hoje]] |
-> | Análise quantitativa | [[Análise]] |
-> | Concurso: o que se sabe e o plano | [[SEFAZ RS]] · [[Plano de ação SEFAZ RS]] |
-> | Anotações rápidas | [[Capturas]] · [[Duvidas]] |
+> [!pilulas] Quando o plano mandar
+> [[Fila de revisão por tópico|🔁 Fila de revisão]] [[Agenda de releitura|📖 Releitura]] [[Ganho potencial|🎯 Ganho potencial]] [[Hoje|✅ Feito hoje]] [[SEFAZ RS|🏛️ SEFAZ RS]] [[Plano de ação SEFAZ RS|🗺️ Plano de ação]] [[Capturas|📥 Capturas]] [[Duvidas|❓ Dúvidas]]
 
 > [!note]- Consultar (não é para estudar agora)
 > Abrir só para **procurar uma coisa específica**, nunca para "dar uma olhada".
@@ -88,4 +125,5 @@ Uma ferramenta por momento (desde 03/11/2026):
 > - PDFs a absorver: pasta `inbox/` · Biblioteca: `MATERIAL/`, `wiki/concepts`
 > - Provas e cobertura: [[Leitura de provas anteriores]] · [[Cobertura VINTEUM]]
 > - Painéis do domingo e de consulta: [[Fila de reforço]] · [[Diagnóstico de erro]] · [[Dia]] (em `Detalhes/Painel/`)
+> - Análise quantitativa (TRI, Bayes, Brier): [[Análise]] (em `Detalhes/Análise/`)
 > - Tudo o que não é do estudo diário: [[Detalhes/Detalhes|Detalhes]] (nada foi apagado)

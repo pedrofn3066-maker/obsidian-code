@@ -6,6 +6,7 @@ caderno: "C02. AFO (Ninja - FCC) - Guruja"
 materia: Direito Financeiro
 banca: FCC
 questoes: 21
+nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 AFO (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C02. AFO (Ninja - FCC) - Guruja (01/11/2026)
 

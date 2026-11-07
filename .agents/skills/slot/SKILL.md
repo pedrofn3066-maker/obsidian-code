@@ -37,13 +37,13 @@ Para cada item, na ordem do plano, monte o **território** (Passo 0 da `/aula`) 
 
 **Fazer questões** (lido e nunca testado, ou reescrito depois do último teste). É o teste do que foi escrito, sem aula antes:
 - Alvo pelo Passo 2 da `/aula`, espalhado pelos sub-headings do território: cada lote vai a um sub-heading diferente, de `dom` mais baixo e sem item no log primeiro.
-- Lotes de 3 no padrão do Passo 4 da `/aula`, subindo a escada (básico → exceção e comparação → caso curto). Orçamento: a faixa `⏱` do item, uns 2 min por item; 25 min dão uns 4 lotes.
+- Lotes de 3 no padrão do Passo 4 da `/aula`, subindo os **níveis** de lá (iniciante → intermediário → avançado, um nível por lote certo). Rode `python3 PY/pontos-heading.py "<nota>" "<heading do item>"` antes do 2º lote: o intermediário e o avançado saem dos cadernos absorvidos, quando o território tem. Orçamento: a faixa `⏱` do item, uns 2 min por item; 25 min dão uns 4 lotes.
 - Sem explicação longa (Passo 3 da `/aula`): só o pré-teste, se o território nunca teve item, e a correção. Ponto que ele não entende: 3 linhas na correção e o heading anotado para `/aula`.
 
 **Revisar** (erro recente, agenda vencida ou esquecimento). A linha **como** do plano diz o remédio:
 - **Esquecimento e agenda vencida:** primeiro, **recuperação ativa**. Peça ao Pedro, em uma pergunta, que escreva em 3 a 5 linhas o que lembra do heading, sem abrir a nota. Compare com a nota e diga o que faltou. O que faltou vira a rodada.
 - **Erro recente:** comece pelos conceitos errados do caderno do dia, com ângulo novo (`python3 PY/aula-fila.py "<nota>" "<heading>"`). `erro_tipo: desconhecimento` ou acerto abaixo de 60%: 3 linhas do conceito antes do item. Campo vazio: pergunte numa linha se foi leitura, lacuna ou exceção, porque o remédio muda.
-- Rodada de 5 itens no padrão do Passo 2 da `/revisao`, um só heading-pai mas sub-headings diferentes. Orçamento: 12 min, uma rodada.
+- Rodada de 5 itens no padrão do Passo 2 da `/revisao` (começa no intermediário), um só heading-pai mas sub-headings diferentes; o avançado combinado cruza dois sub-headings do território. Orçamento: 12 min, uma rodada.
 
 **Concluído** (por item) quando o orçamento do item acabou ou o território foi coberto, cada lote foi corrigido e registrado, e os sub-headings sem item foram ditos em uma linha.
 

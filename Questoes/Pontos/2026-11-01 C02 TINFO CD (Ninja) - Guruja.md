@@ -6,6 +6,7 @@ caderno: "C02. TINFO [CD] (Ninja) - Guruja"
 materia: Fluência de Dados CD
 banca: misto (CEBRASPE 12, FCC 8, FGV 4)
 questoes: 24
+nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 TINFO CD (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C02. TINFO [CD] (Ninja) - Guruja (01/11/2026)
 

@@ -238,6 +238,20 @@ def pct(x):
     return "—" if x is None else f"{x * 100:.1f}%".replace(".", ",")
 
 
+def selo(x):
+    """% em selo colorido (.nx-selo do painel.css): vermelho < 60%, amarelo < 80%, verde."""
+    if x is None:
+        return "—"
+    c = "ruim" if x < 0.6 else "medio" if x < 0.8 else "bom"
+    return f'<span class="nx-selo {c}">{pct(x)}</span>'
+
+
+def cards(itens):
+    """Fileira de cards no padrão do 00 INÍCIO: [(número, rótulo), ...]."""
+    return '<div class="nx-cards">' + "".join(
+        f'<div class="nx-card"><div class="nx-num">{n}</div><div class="nx-rot">{r}</div></div>' for n, r in itens) + "</div>"
+
+
 def num(x):
     return f"{x:.2f}".replace(".", ",")
 
@@ -281,6 +295,8 @@ def montar(hoje, seg):
          "# Fechamento da semana", "", BOTOES, "",
          f"Semana de **{seg.strftime('%d/%m/%Y')}** · fechado em {hoje.strftime('%d/%m/%Y')} · janela de {JANELA} dias "
          f"({len(cads)} cadernos) · meta {META:.0%}.", "",
+         cards([(sum(b["questoes"] for b in blocos), f"Questões em {JANELA} dias"), (len(cads), "Cadernos"),
+                (selo(media), "Acerto médio"), (blocos[0]["bloco"] if blocos else "—", "Prioridade nº 1")]), "",
          "Gerado por `PY/fechamento-semana.py` — não edite à mão, "
          "[▶ rode de novo](obsidian://shell-commands/?vault=nexus&execute=fechasemana01). O [[Plano do dia]] lê o bloco "
          "`json` no fim desta nota e só o aplica nos dias da semana acima.", "",
@@ -293,7 +309,7 @@ def montar(hoje, seg):
          "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for b in blocos:
         L.append(f"| {b['posicao']} | {b['bloco']} | {b['pontos']} | {b['questoes']} | {b['cadernos']} | "
-                 f"{pct(b['acerto_bruto'])} | {pct(b['acerto'])} | {num(b['ganho'])} | {b['amostra']} |")
+                 f"{selo(b['acerto_bruto'])} | {pct(b['acerto'])} | {num(b['ganho'])} | {b['amostra']} |")
     L += ["", f"**Prioridade da semana:** {', '.join(f'{i}. {b}' for i, b in enumerate(top, 1))}.", "",
           "## Slots da semana", "",
           "`#` é a posição do bloco no ranking. Rodízios de S5 mostram a matéria escolhida.", "",
@@ -311,7 +327,7 @@ def montar(hoje, seg):
             p = c.acertos / c.total
             resumo = "; ".join(assuntos[:3])
             resumo = resumo if len(resumo) <= 140 else resumo[:137] + "…"
-            L.append(f"| {pd.data_txt(c.data)} | {md(c.materia)} | {md(resumo)} | {pct(p)} | "
+            L.append(f"| {pd.data_txt(c.data)} | {md(c.materia)} | {md(resumo)} | {selo(p)} | "
                      f"{'Releitura' if p < pd.CORTE_RELEITURA else 'Refazer em 7d'} |")
     else:
         L.append("Nenhum caderno abaixo de 70% na janela.")
@@ -322,7 +338,7 @@ def montar(hoje, seg):
           "| Nota | Bloco | Questões (30d) | Acerto usado | Lacuna do edital | peso_ordem |",
           "| --- | --- | --- | --- | --- | --- |"]
     for stem, n in sorted(notas.items(), key=lambda kv: -kv[1]["peso_ordem"]):
-        L.append(f"| {nome_curto(stem)} | {n['bloco']} | {n['questoes']} | {pct(n['acerto'])} | "
+        L.append(f"| {nome_curto(stem)} | {n['bloco']} | {n['questoes']} | {selo(n['acerto'])} | "
                  f"{pct(n['lacuna_edital'])} | {num(n['peso_ordem'])} |")
     if avisos:
         L += ["", "## Avisos", ""] + [f"- {a}" for a in sorted(set(avisos))]

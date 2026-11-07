@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · Direito Constitucional · Intervenção estadual em Município por ordem judicial: provoca o TJ, não o STF (R4 da `/revisao`, chute, reincidência)
+> **Explicação do Tutor:**
+> Ordem judicial descumprida pelo ==Município== → o ==TJ== dá provimento a representação, o Governador decreta (==vinculado==), ==sem Assembleia==, só suspendendo o ato. Ordem descumprida pelo ==Estado== → ==requisição do STF, STJ ou TSE== e intervenção federal.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem descumpre | Quem provoca |
+> > | --- | --- |
+> > | Estado | STF / STJ / TSE (requisição) |
+> > | Município | TJ (representação) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]
+
 ### 03/11
 
 > [!question]- 03/11/2026 · P1 - Direito Constitucional · Intervenção no Município por provimento de representação do TJ: o Estado intervém, sem controle da Assembleia

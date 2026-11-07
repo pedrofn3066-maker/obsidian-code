@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · Direito Administrativo · Técnica e preço veda o modo aberto (R6 da `/revisao`, ilusão de saber, 3ª vez)
+> **Explicação do Tutor:**
+> ==Técnica e preço== → vedado o ==aberto== (proposta técnica não vira leilão). ==Menor preço/maior desconto== → vedado o ==fechado isolado==. Âncora: técnica pede sigilo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Critério | Vedado |
+> > | --- | --- |
+> > | menor preço / maior desconto | fechado isolado |
+> > | técnica e preço | aberto |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · Direito Administrativo · Defesa do agente é a critério dele, e não vale com dolo provado (treino /aula)

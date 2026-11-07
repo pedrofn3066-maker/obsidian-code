@@ -18,7 +18,7 @@ Mostre **sempre** estas opções, em toda sessão, mesmo que o Pedro já conheç
 - **S1 + fila** (padrão): Passo 1, depois Passo 2 em rodadas mistas;
 - **só S1**: pare depois do Passo 1;
 - **uma matéria**: o recorte pedido, no Passo 2;
-- **simulado**: depois do S1, 10 a 20 itens no tamanho de prova FCC (o limite "curto" da `/aula` não vale aqui), resposta no fim, correção só depois do último.
+- **simulado**: depois do S1, 10 a 20 itens no nível avançado (Passo 2), resposta no fim, correção só depois do último.
 
 **Concluído** quando tempo e modo estão definidos.
 
@@ -47,9 +47,9 @@ Ordem de escolha:
 
 Ponto **nunca visto** (sem log na `/aula` e sem caderno) não entra: diga quais são e indique `/aula`. Ponto que ele não entende: 3 linhas, marque `errada`, indique `/aula`.
 
-**Rodada** (5 itens de matérias diferentes) no padrão do Passo 4 da `/aula`, ângulo diferente do último usado. **Simulado:** itens no tamanho de prova (enunciado de até ~6 linhas, alternativas completas), matérias na proporção do peso VINTEUM, ordem embaralhada, uns ~90 s por item, sem corrigir no meio.
+**Rodada** (5 itens de matérias diferentes) no padrão do Passo 4 da `/aula`, ângulo diferente do último usado. **Nível** (tabela do Passo 4 da `/aula`): a rodada começa no **intermediário**, porque o ponto já foi visto; quem errou da última vez volta um nível abaixo, dominado vai no avançado. Pelo menos 1 item por rodada é **avançado combinado** de duas matérias da fila. Fonte do intermediário e do avançado: `python3 PY/pontos-heading.py "<nota>" "<heading>"` em cada heading escolhido (os cadernos absorvidos dão o caso e os distratores reais; o fato vem da nota e da lei). **Simulado:** todo item no **avançado** (enunciado de até ~6 linhas, alternativas completas), matérias na proporção do peso VINTEUM, ordem embaralhada, uns ~90 s por item, sem corrigir no meio.
 
-**Concluído** quando cada item tem conceito, motivo (da lista acima), ângulo e linha lida, e a linha de resposta está no fim.
+**Concluído** quando cada item tem conceito, motivo (da lista acima), ângulo, nível e linha lida, e a linha de resposta está no fim.
 
 ## Passo 3 — corrigir e registrar (vale para o S1 e para cada rodada)
 

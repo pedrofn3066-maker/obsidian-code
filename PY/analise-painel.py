@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
 analise-painel.py — Roda os 4 módulos de Análise Quantitativa e Psicometria (Distratores, Calibração,
-EV Bayesiano e Correlação no Grafo), atualiza a seção viva de Análise/Análise.md e imprime resumo curto
+EV Bayesiano e Correlação no Grafo), atualiza a seção viva de Detalhes/Análise/Análise.md e imprime resumo curto
 para notificação do plugin Shell commands no Obsidian.
 
 Uso:
-    python3 PY/analise-painel.py            # atualiza Análise/Análise.md e imprime resumo
+    python3 PY/analise-painel.py            # atualiza Detalhes/Análise/Análise.md e imprime resumo
     python3 PY/analise-painel.py --seco     # só imprime o resumo no terminal, sem gravar
 """
 import argparse
@@ -17,7 +17,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-NOTA_PAINEL = RAIZ / "Análise" / "Análise.md"
+NOTA_PAINEL = RAIZ / "Detalhes" / "Análise" / "Análise.md"
 MARCA_VIVA = "## 4. Painel Vivo (Atualizado Automaticamente)"
 
 

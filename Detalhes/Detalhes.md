@@ -27,6 +27,8 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `Painel/` (mais 4, em 03/11) | `Painel/` | `Dia`, `Diagnóstico de erro`, `Fila de reforço` e `Fila de revisão` (a Dataview antiga; a viva é `Painel/Fila de revisão por tópico`): fora dos arquivos abertos recentemente. O Fechamento de domingo do `plano-dia.py` aponta para cá |
 | `skills-desativadas/` | `.agents/skills/` | Em 03/11: as 5 `copilot-*` (plugin desativado desde 11/10) e as cópias locais de `obsidian-markdown`, `obsidian-bases`, `obsidian-cli` e `json-canvas` (vêm iguais pelo plugin `anthropic-skills`). Fora de `.agents/skills/` não são carregadas; para reativar, `git mv` de volta |
 | `Slots - histórico (Bahia).md` | `Painel/Slots (Grade Semanal).md` | As análises de setembro da Bahia; o Slots ficou só com o SEFAZ-RS |
+| `Análise/` | raiz | Em 06/11: painel de Análise Quantitativa (TRI, Bayes, Brier, grafo) e as 5 notas de método. Consulta, não uso diário; `PY/analise-painel.py` já grava em `Detalhes/Análise/Análise.md` |
+| `skills-desativadas/copilot-raiz-2026-11-05/` | `copilot/` na raiz | Em 06/11: o plugin Copilot recriou `copilot/skills` na raiz (fora do git). O plugin saiu da lista de ativos em 06/11 |
 
 ## Pastas técnicas escondidas da barra lateral
 

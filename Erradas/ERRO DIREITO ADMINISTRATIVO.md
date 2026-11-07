@@ -31,6 +31,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 10:40 · Direito Administrativo · Treino de modo de disputa (estilo FCC, item ilustrativo, sem lastro de prova) — técnica e preço: vedado o modo aberto
+> > Numa licitação julgada por técnica e preço, pela Lei 14.133/21, quanto ao modo de disputa é correto afirmar que:
+> >
+> > (A) só se admite o modo aberto.
+> > (B) é obrigatório usar os modos aberto e fechado conjuntamente.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é vedado o modo fechado.</mark>
+> > (D) <mark style="background:#affad1">é vedado o modo aberto.</mark>
+> > (E) a escolha do modo é livre, sem restrição legal.
+> >
+> > **Marquei:** 🟥 C (certeza: ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > São duas vedações espelhadas. Em ==menor preço ou maior desconto==, o preço é tudo, e a lei proíbe só o ==fechado isolado== (quer lances). Em ==técnica e preço==, a nota técnica pesa e a lei <span class="g-cond">==veda o modo aberto==</span>: leilão de lances não combina com proposta técnica.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Critério | Vedado |
+> > > | --- | --- |
+> > > | menor preço / maior desconto | fechado isolado |
+> > > | técnica e preço | aberto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 3ª vez (12/10, 24/10, 06/11), agora com certeza. Você inverte as duas vedações. Âncora: técnica pede sigilo, então técnica = fechado.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 14.133/21, art. 56: § 1º "A utilização isolada do modo de disputa fechado será vedada quando adotados os critérios de julgamento de menor preço ou de maior desconto." § 2º "A utilização do modo de disputa aberto será vedada quando adotado o critério de julgamento de técnica e preço."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] (`MATERIAS/P1 - Direito Administrativo.md:2836`) · grifo vermelho já existente, não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2836` (Lei 14.133/21, art. 56, §§ 1º e 2º)
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)
@@ -471,11 +504,63 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:25 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — contrato ilegal: quem susta é o Congresso
+>
+> >
 >
 > > >
 >
+> >
+>
 > > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -507,7 +592,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > A) 🟥 o Tribunal susta o contrato diretamente e comunica a decisão à Câmara dos Deputados e ao Senado Federal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -539,7 +656,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > C) o Poder Executivo susta o contrato por determinação do Tribunal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -571,6 +720,22 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > E) o Poder Judiciário deve ser acionado antes de qualquer medida do Congresso Nacional.
 >
 > >
@@ -587,7 +752,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -619,7 +816,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -651,7 +880,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Com **contrato**, o TCU <span class="g-cond">não susta</span>: a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso Nacional</mark>, que pede de imediato as medidas ao Executivo. Só se em <span class="g-prazo">90 dias</span> ninguém agir é que o Tribunal decide. O "susta e comunica a Câmara e o Senado" da A é a regra do **ato**.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -683,6 +944,22 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > **(C)** o Executivo recebe o pedido do Congresso, não susta por ordem do Tribunal. **(D)** o Tribunal decide depois dos 90 dias. **(E)** não há etapa judicial prévia.
 >
 > >
@@ -699,7 +976,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -731,6 +1040,22 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Quarta vez no mesmo ponto (24/09, TEC de hoje, lote 11 e agora). A A copia a frase do ato ("susta e comunica a Câmara e o Senado") e a aplica ao contrato. Pergunte sempre primeiro: é **ato** ou **contrato**?
 >
 > >
@@ -747,7 +1072,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -779,7 +1136,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > X - sustar, se não atendido, a execução do <span class="g-comp">ato impugnado</span>, comunicando a decisão à Câmara dos Deputados e ao Senado Federal;
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -811,7 +1200,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > § 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de <span class="g-prazo">noventa dias</span>, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -843,6 +1264,22 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [!info] 🔗 Na matéria
 >
 > >
@@ -859,7 +1296,39 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz a regra (linhas 343 e 351), mas não diz que o Congresso é quem adota a sustação do contrato.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -939,11 +1408,111 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > [!question]- 24/10 19:14 · Direito Administrativo · Treino de controle externo, TCU (estilo FCC, item ilustrativo, sem lastro de prova) — TCU susta ato direto; contrato é do Congresso
+>
+> >
 >
 > > >
 >
+> >
+>
 > > > **Prova anterior (04/11 · 18 provas absorvidas):** 🔶 Mesmo heading (Controle da administração pública no direito brasileiro), outro ângulo — FCC 2026 ISS Manaus (Gerais) Q29 (gab. A, preliminar), controle jurisdicional: o que não cabe · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]].
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1007,7 +1576,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > A) 🟥 para sustar a execução de qualquer ato impugnado, o Tribunal precisa de autorização prévia do Congresso Nacional.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1071,7 +1704,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > C) a sustação de contrato é adotada pelo Poder Executivo, a pedido do Tribunal.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1135,6 +1832,38 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > E) se o Congresso e o Executivo não adotarem as medidas sobre o contrato em noventa dias, o Tribunal arquiva o caso.
 >
 > >
@@ -1167,7 +1896,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1231,7 +2024,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1295,7 +2152,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > O Tribunal de Contas primeiro <span class="g-prazo">assina prazo</span> para corrigir; <mark style="background:#fff88f">não atendido, susta o ato impugnado por conta própria</mark> e só <span class="g-comp">comunica</span> a Câmara e o Senado. O contrato é a exceção: a sustação é adotada <span class="g-comp">pelo Congresso</span>, que pede as medidas ao Executivo; se em <span class="g-prazo">90 dias</span> ninguém agir, <mark style="background:#fff88f">o Tribunal decide</mark>.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1359,6 +2280,38 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > **(A)** inventa uma autorização prévia que a Constituição não exige para sustar ato. **(B)** trata contrato como ato. **(C)** quem adota a sustação do contrato é o Congresso, não o Executivo. **(E)** passados os 90 dias, o Tribunal decide; não arquiva.
 >
 > >
@@ -1391,7 +2344,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1455,6 +2472,38 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > Terceira vez no mesmo ponto (24/09, hoje no TEC e agora): em vez de errar o contrato, desta vez você pôs o Congresso como pré-requisito do ato. A regra é a mesma: **ato** = TCU sozinho; **contrato** = Congresso, depois Executivo, e só aí o TCU.
 >
 > >
@@ -1487,7 +2536,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1551,7 +2664,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > IX - <span class="g-comp">assinar prazo</span> para que o órgão ou entidade adote as providências necessárias ao exato cumprimento da lei, se verificada ilegalidade;
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1615,7 +2792,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > § 1º No caso de contrato, o ato de sustação será adotado <span class="g-comp">diretamente pelo Congresso Nacional</span>, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1679,7 +2920,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >
@@ -1743,7 +3048,71 @@ tags:
 >
 > >
 >
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
 > > > > [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] — a nota traz o ato e o contrato (linhas 343 e 351), mas **não diz** que a sustação do contrato é adotada pelo próprio Congresso (§ 1º); só que o TCU comunica e o Congresso aciona o Executivo.
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
+>
+> >
 >
 > >
 >

@@ -37,6 +37,55 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CGE SC, 2023, #2292812) — CPC 32: depreciação fiscal mais rápida que a contábil gera passivo fiscal diferido
+> > Assinale a opção que indica um fato que trará como consequência a constituição de um passivo fiscal diferido, de acordo com o Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Reconhecimento de provisão para contingências.</mark>
+> > (B) Venda com prejuízo de ativo imobilizado cuja vida útil contábil e fiscal são diferentes.
+> > (C) <mark style="background:#affad1">Reconhecimento de depreciação de ativo cuja vida útil contábil é maior do que a vida útil fiscal.</mark>
+> > (D) Reconhecimento de prejuízo fiscal por uma entidade que não apresenta perspectivas de lucros futuros.
+> > (E) Reconhecimento de prejuízo fiscal por uma entidade que apresenta perspectivas de lucros futuros.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > <mark style="background:#fff88f">Passivo fiscal diferido</mark> nasce de <span class="g-cond">diferença temporária tributável</span>: o fisco deixa deduzir antes, o tributo é pago depois. Vida útil contábil **maior** que a fiscal = depreciação fiscal acelerada = passivo diferido (**CPC 32, itens 15 e 17(b)**).
+> > >
+> > > **(A)** provisão para contingências é diferença temporária **dedutível** (ativo diferido). **(B)** na venda a diferença temporária se realiza (reverte); não nasce passivo novo. **(D)** e **(E)** prejuízo fiscal gera, quando muito, **ativo** diferido (só se houver lucro futuro provável).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca as colunas: provisão lida como passivo diferido; depreciação acelerada lida como ativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1633`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1614-1641` (CPC 32, itens 15, 17 e 24)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (CAM DEP, 2023, #2709590) — CPC 32: despesa reconhecida antes no contábil e deduzida depois no fiscal gera ativo fiscal diferido
+> > Assinale a opção que apresenta um exemplo de diferença temporária dedutível que resulta em ativos fiscais diferidos, de acordo com o Pronunciamento Técnico CPC 32 - Tributos sobre o Lucro.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Depreciação do ativo que é acelerada para fins fiscais.</mark>
+> > (B) Receita da venda de mercadorias que é incluída no lucro contábil quando as mercadorias são entregues, mas é considerada no lucro tributável quando o pagamento é recebido.
+> > (C) Despesas antecipadas que já foram deduzidas com base no regime de caixa para determinar o lucro tributável dos períodos corrente e anteriores.
+> > (D) Receita de juros que é recebida posteriormente e incluída no lucro contábil em base proporcional de tempo, mas é incluída no lucro tributável em regime de caixa.
+> > (E) <mark style="background:#affad1">Despesas com benefícios de aposentadoria que podem ser deduzidas para determinar o lucro contábil na medida em que o serviço é prestado pelo empregado, mas deduzidas para determinar lucro tributável somente quando as contribuições são pagas para um fundo constituído pela entidade ou os benefícios de aposentadoria são pagos pela entidade.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > <mark style="background:#fff88f">Diferença temporária dedutível</mark>: a despesa entra no lucro contábil agora e só será deduzida do lucro tributável depois. Gera **ativo** fiscal diferido (**CPC 32, item 24**). É o caso dos benefícios de aposentadoria, deduzidos no fiscal só quando pagos ao fundo.
+> > >
+> > > **(A)** depreciação fiscal acelerada é diferença **tributável** (passivo). **(B)**, **(C)** e **(D)** adiam a tributação de receita ou anteciparam a dedução: todas geram **passivo** diferido.
+> >
+> > > [!tip] 💡 Macete
+> > > Fisco dá o benefício antes = passivo diferido. Fisco só dá o benefício depois = ativo diferido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1633`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1614-1650` (CPC 32, itens 17 e 24)
+
 ### 30/10
 
 > [!calendar]- 📅 30/10/2026 (2 dúvidas · clique para expandir)

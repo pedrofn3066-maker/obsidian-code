@@ -2023,7 +2023,7 @@ Ambos aparecem no campo **Saldos de Exercícios Anteriores**. Para verificar o e
 | Linha | O que é |
 | --- | --- |
 | Operações de Crédito / Refinanciamento (IV) | receita de emissão de títulos públicos e de empréstimos, inclusive para refinanciamento da dívida; segregada em operações **internas e externas** e, dentro delas, em dívida **mobiliária e contratual**; a mesma agregação vale para a amortização na despesa |
-| Déficit (VI) | diferença negativa entre receitas realizadas e despesas empenhadas; apresentado junto às receitas para demonstrar o equilíbrio |
+| Déficit (VI) | diferença negativa entre receitas realizadas e despesas empenhadas; <mark style="background:rgba(255,0,0,0.25)">apresentado junto às receitas</mark> para demonstrar o equilíbrio |
 | Superávit | diferença positiva entre receitas realizadas e despesas empenhadas; apresentado junto às despesas para demonstrar o equilíbrio |
 | Reserva de Contingência (X) | parte das receitas orçamentárias para passivos contingentes, outros riscos e eventos fiscais imprevistos, inclusive abertura de créditos adicionais; subfunção **999** |
 | Reserva do RPPS | parte das receitas do RPPS para aposentadorias e pensões futuras; subfunção **997**; <span class="g-cond">sem</span> empenho, liquidação ou pagamento |

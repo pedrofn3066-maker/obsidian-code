@@ -6725,13 +6725,47 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 ## - ITCD: contribuinte e responsável
 
-- [ ] status [dom:: 0] [peso:: 3]
+- [x] status [dom:: 0] [peso:: 3] ✅ 2026-11-06
 
 - <mark>Contribuinte</mark> (art. 8º, p. 5-6): nas **doações**, o <mark>doador</mark>, quando domiciliado ou residente no País (a); o <mark>donatário</mark>, quando o doador não for (b); o nu-proprietário, na extinção do usufruto por morte do usufrutuário (c); o beneficiário, na morte de usufrutuário em usufruto simultâneo com direito de acrescer, na renúncia de usufruto e na extinção de uso, habitação e servidões (d). Nas transmissões **"causa mortis"**, o beneficiário ou recebedor do bem ou direito (II).
-- <mark>Responsáveis pessoais</mark> (art. 9º, p. 6): pelo imposto devido pelo "de cujus", o sucessor a qualquer título e o cônjuge meeiro, até a partilha ou adjudicação e **limitados ao quinhão, legado ou meação**, e o espólio, até a abertura da sucessão (I); pelos créditos de atos com excesso de poderes ou infração de lei, contrato ou estatuto, as pessoas do art. 11, os mandatários, prepostos e empregados, e os diretores, gerentes ou representantes, limitada ao período do cargo (II).
+- <mark>Responsáveis pessoais</mark> (art. 9º, p. 6): pelo imposto devido pelo "de cujus", o sucessor a qualquer título e o cônjuge meeiro, até a partilha ou adjudicação e **limitados ao quinhão, legado ou meação**, e o espólio, até a abertura da sucessão (I); pelos créditos de atos com excesso de poderes ou infração de lei, contrato ou estatuto, as pessoas do art. 11, os mandatários, prepostos e empregados, e os diretores, gerentes ou representantes, <mark style="background:rgba(255,0,0,0.25)">limitada ao período do cargo</mark> (II).
 - <mark>Solidários</mark> (art. 10, p. 6): as pessoas com interesse comum na situação que constitua o fato gerador (I); o **donatário**, quanto ao devido pelo doador residente ou domiciliado no País, inclusive em doações anteriores (II); o **doador** residente ou domiciliado fora do País, quanto ao devido pelo donatário (III).
-- Quando for impossível exigir do contribuinte, respondem solidariamente, nos atos em que intervierem ou nas omissões de que forem responsáveis (art. 11, p. 6-7): os pais, pelos filhos menores; os tutores e curadores; os administradores de bens de terceiros; o inventariante, pelo espólio; e os servidores públicos, tabeliães, escrivães e serventuários, pelo imposto sobre atos praticados por eles ou perante eles. Essa responsabilidade só alcança, quanto a penalidades, as de **caráter moratório** (parágrafo único).
+- Quando for impossível exigir do contribuinte, respondem solidariamente, nos atos em que intervierem ou nas omissões de que forem responsáveis (art. 11, p. 6-7): os pais, pelos filhos menores; os tutores e curadores; os administradores de bens de terceiros; o inventariante, pelo espólio; e os servidores públicos, tabeliães, escrivães e serventuários, pelo imposto sobre atos praticados por eles ou perante eles. Essa responsabilidade só alcança, quanto a penalidades, as de **<mark style="background:rgba(255,0,0,0.25)">caráter moratório</mark>** (parágrafo único).
 - ⚠️ Na doação, o doador domiciliado no País é o contribuinte e o donatário é solidário; se o doador está fora do País, os papéis se invertem (art. 8º, I, "a" e "b", e art. 10, II e III).
+
+> [!example]- Lupa: linha do tempo do de cujus, do espólio, do sucessor e do meeiro (art. 9º, I × CTN art. 131, II e III)
+> **① Em vida → ⚰️ MORTE (abertura da sucessão) → ② Inventário → 📜 PARTILHA ou ADJUDICAÇÃO → ③ Depois**
+>
+> | | ① Em vida | ② Da morte até a partilha | ③ Depois da partilha |
+> | --- | --- | --- | --- |
+> | **Fato gerador** | do de cujus | ocorrido durante o inventário | novo, já sobre o bem herdado |
+> | **Contribuinte** | de cujus | espólio (*) | herdeiro ou meeiro, em nome próprio |
+> | **Quem paga a dívida do de cujus** | ele mesmo | **espólio**: responsável pelo devido até a **abertura da sucessão** (alínea "b") | **sucessor e meeiro**: responsáveis pelo devido até a **partilha** (alínea "a") |
+> | **Limite** | — | a alínea "b" não fixa teto | **quinhão, legado ou meação** de cada um |
+>
+> 1. **Em vida**, o de cujus é o contribuinte; os fatos geradores dele formam a dívida que vai ser herdada.
+> 2. **Da morte à partilha**, o patrimônio ainda está indiviso e quem paga a dívida do de cujus é o **espólio** (alínea "b": até a **abertura da sucessão**). Se o inventariante se omite, ele responde solidariamente pelo espólio, e só pela multa moratória (art. 11 e parágrafo único).
+> 3. **Na partilha** o espólio se extingue e a dívida passa ao **sucessor e ao meeiro** (alínea "a": até a **partilha ou adjudicação**), cada um **limitado ao que recebeu**. São **responsáveis**, não contribuintes: o fato gerador foi de outra pessoa.
+> 4. **Depois da partilha**, fato gerador novo sobre o bem já é do herdeiro ou meeiro como **contribuinte**.
+>
+> (*) Que o espólio é contribuinte dos fatos geradores ocorridos durante o inventário é leitura da doutrina, não está escrito no art. 9º.
+>
+> **Comparação com o CTN** ([[P2 - Direito Tributário#Responsabilidade Tributária]]):
+>
+> | Ponto | Lei 8.821/89 (RS, ITCD) | CTN |
+> | --- | --- | --- |
+> | Sucessor e meeiro | art. 9º, I, "a": "devido pelo de cujus até a data da partilha ou adjudicação", limite quinhão, legado ou meação | art. 131, II: mesma regra, mesmo marco e mesmo teto |
+> | Espólio | art. 9º, I, "b": até a abertura da sucessão | art. 131, III: até a abertura da sucessão |
+> | Objeto | só o **imposto** (ITCD) | **tributos**, de qualquer espécie |
+> | Adquirente ou remitente de bens | não há | art. 131, I |
+> | Inventariante | art. 11: solidário pelo espólio, só multa moratória | art. 134, IV e parágrafo único: mesma regra |
+> | Atos com excesso de poderes | art. 9º, II, limitada ao período do cargo | art. 135 (sem a menção expressa ao período do cargo) |
+>
+> A lei gaúcha copia o art. 131, II e III, do CTN para dentro do ITCD. O Regulamento repete as duas alíneas no art. 11, I. Pela regra geral do CTN (art. 129), os créditos constituídos depois da sucessão também alcançam o sucessor, desde que o fato gerador seja anterior a ela.
+>
+> ⚠️ **Pegadinha FCC:** a banca troca os marcos (espólio → **abertura da sucessão**; sucessor/meeiro → **partilha**) ou tira o teto ("responde integralmente" está errado).
+>
+> Exemplo ilustrativo (sem lastro), para memorizar: o espólio olha para trás, até a morte; o herdeiro chega depois e só arrisca o que herdou.
 
 > [!quote]- Texto literal: Arts. 8º a 11 (Lei 8.821/89, pp. 5–7)
 > Art. 8º - Contribuinte do imposto é:
@@ -6768,7 +6802,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > b) os mandatários, prepostos ou empregados;
 >
-> c) os diretores, gerentes ou representantes de pessoas jurídicas, limitada esta responsabilidade ao período de exercício do cargo.
+> c) os diretores, gerentes ou representantes de pessoas jurídicas, <mark style="background:rgba(255,0,0,0.25)">limitada esta responsabilidade ao período de exercício do cargo</mark>.
 >
 > Art. 10 - São solidariamente obrigados pelo pagamento dos créditos correspondentes a obrigações tributárias:
 >
@@ -6790,7 +6824,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > V - os servidores públicos, os tabeliães, escrivães e demais serventuários de ofício, pelo imposto devido sobre os atos praticados por eles, ou perante eles, em razão de seu ofício.
 >
-> Parágrafo único - O disposto neste artigo só se aplica, em matéria de penalidades, às de caráter moratório.
+> Parágrafo único - O disposto neste artigo só se aplica, em matéria de penalidades, às de <mark style="background:rgba(255,0,0,0.25)">caráter moratório</mark>.
 
 **Regulamento (Decreto 33.156/89), arts. 10 a 13 (p. 6-7)**
 
@@ -6866,7 +6900,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 **Base de cálculo e avaliação (arts. 12 a 17, p. 7-8)**
 
 - <mark>Base de cálculo</mark> (art. 12, Lei 14.741/15): o <mark>valor venal</mark> dos bens, títulos, créditos, ações, quotas e valores transmitidos, e dos direitos a eles relativos, apurado por **avaliação da Fazenda Pública Estadual ou avaliação judicial**, expresso em moeda corrente e em UPF-RS, conforme critérios do regulamento. Na transmissão de direitos, o valor venal do respectivo bem (§ 1º). Na avaliação judicial, a Fazenda é intimada previamente para indicar assistente técnico (§ 2º). No arrolamento, a Fazenda avalia em **30 dias** do recebimento da solicitação do art. 22 (§ 4º). Além do contribuinte, também fornecem os elementos as empresas (na transmissão gratuita de quotas e ações), o cônjuge sobrevivente, o responsável e o solidário (§ 5º). A Fazenda pode adotar procedimento eletrônico e simplificado (§ 6º).
-- <mark>Correção pela UPF-RS</mark> (art. 13, p. 7): divide-se o valor apurado pela UPF-RS vigente na data da avaliação e multiplica-se o resultado pela UPF-RS vigente na data (I) do **vencimento**, se o imposto estiver vencido e não pago, com os acréscimos da Lei 6.537/73, ou (II) do **pagamento**, se não vencido. Não se aplica ao imposto não vencido <mark>pago em 30 dias da avaliação</mark> (§ 1º). A reavaliação pode ser de ofício ou a requerimento, se circunstância posterior prejudicar a avaliação, antes do pagamento ou da constituição do crédito (§ 2º).
+- <mark>Correção pela UPF-RS</mark> (art. 13, p. 7): divide-se o valor apurado pela UPF-RS vigente na data da avaliação e multiplica-se o resultado pela UPF-RS vigente na data (I) do <mark style="background:rgba(255,0,0,0.25)">**vencimento**, se o imposto estiver vencido e não pago</mark>, com os acréscimos da Lei 6.537/73, ou (II) do **pagamento**, se não vencido. Não se aplica ao imposto não vencido <mark style="background:rgba(255,0,0,0.25)">pago em 30 dias da avaliação</mark> (§ 1º). A reavaliação pode ser de ofício ou a requerimento, se circunstância posterior prejudicar a avaliação, antes do pagamento ou da constituição do crédito (§ 2º).
 - <mark>Avaliação contraditória</mark> (arts. 14 a 17, p. 7-8): quem discorda da avaliação requer, em <mark>20 dias</mark> da ciência, a avaliação contraditória, na repartição onde foi feita, podendo juntar laudo de técnico habilitado (§ 1º); sem laudo, o órgão pode exigir que indique assistente (§ 2º); em **20 dias** do recebimento do pedido o órgão emite parecer fundamentado e o assistente seu laudo (§ 3º); a autoridade administrativa decide o valor (§ 4º) e pode processar nova avaliação, retificando a anterior (§ 5º). As **despesas** correm por conta do sujeito passivo (art. 15). Na sucessão e nos procedimentos judiciais, aplica-se o CPC (art. 16). Na impugnação do lançamento sobre avaliação, a autoridade determina a avaliação contraditória (art. 17).
 
 > [!quote]- Texto literal: Arts. 12 a 17 (sem o § 3º do art. 12, alterado) (Lei 8.821/89, pp. 7–8)
@@ -6884,11 +6918,11 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > Art. 13 - A base de cálculo estabelecida no artigo 12, expressa em moeda corrente nacional, será ajustada monetariamente, dividindo-se, para tanto, o valor apurado de acordo com o "caput" do artigo 12 pelo valor da UPF-RS vigente na data da avaliação e, a seguir, multiplicando-se o resultado pelo valor da UPF-RS vigente na data: (Redação Lei 14.136/12)
 >
-> I - do vencimento, na hipótese de imposto vencido e não pago, devendo, a partir dessa data, aplicar-se os acréscimos legais previstos na Lei nº 6.537, de 27 de fevereiro de 1973; (Redação Lei 14.136/12)
+> I - <mark style="background:rgba(255,0,0,0.25)">do vencimento, na hipótese de imposto vencido e não pago</mark>, devendo, a partir dessa data, aplicar-se os acréscimos legais previstos na Lei nº 6.537, de 27 de fevereiro de 1973; (Redação Lei 14.136/12)
 >
-> II - do pagamento, na hipótese de imposto não vencido. (Redação Lei 14.136/12)
+> II - <mark style="background:rgba(255,0,0,0.25)">do pagamento, na hipótese de imposto não vencido</mark>. (Redação Lei 14.136/12)
 >
-> § 1º - O disposto no "caput" não se aplica na hipótese de imposto não vencido pago no prazo de trinta dias contados da data da avaliação. (Redação Lei 14.136/12)
+> § 1º - O disposto no "caput" não se aplica na hipótese de imposto não vencido <mark style="background:rgba(255,0,0,0.25)">pago no prazo de trinta dias contados da data da avaliação</mark>. (Redação Lei 14.136/12)
 >
 > § 2º - A reavaliação dos bens, títulos, créditos, ações, quotas e valores, de qualquer natureza, bem como os direitos a eles relativos, poderá ser efetuada de ofício ou a requerimento do interessado, quando circunstância posteriormente conhecida venha a prejudicar a avaliação, ou ainda, na forma e no prazo previstos em regulamento, desde que não tenha sido pago o imposto ou constituído o respectivo crédito tributário. (Redação Lei 14.741/15)
 >
@@ -6925,7 +6959,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 **Alíquotas (arts. 18 e 19, p. 8-9)**
 
-- <mark>Causa mortis</mark> (art. 18, Lei 14.741/15): a alíquota é definida pela **soma dos valores venais** de todos os imóveis situados no RS, bens móveis, títulos, créditos, ações, quotas e valores, e direitos, compreendidos **em cada quinhão**, aplicando-se a tabela: até 2.000 UPF-RS, <mark>0%</mark>; de 2.000 a 10.000, <mark>3%</mark>; de 10.000 a 30.000, <mark>4%</mark>; de 30.000 a 50.000, <mark>5%</mark>; acima de 50.000, <mark>6%</mark>. O imposto é a alíquota **correspondente** aplicada sobre o valor do quinhão (§ 1º). Havendo **sobrepartilha**, soma-se ao valor partilhado e complementa-se o imposto se mudar de faixa (§ 2º, I). Excetuam-se da soma os bens do art. 7º, VIII; a UPF-RS é a da data da avaliação (§ 2º, II e III).
+- <mark>Causa mortis</mark> (art. 18, Lei 14.741/15): a alíquota é definida pela **soma dos valores venais** de todos os imóveis situados no RS, bens móveis, títulos, créditos, ações, quotas e valores, e direitos, compreendidos **em cada quinhão**, aplicando-se a tabela: até 2.000 UPF-RS, <mark>0%</mark>; de 2.000 a 10.000, <mark>3%</mark>; de 10.000 a 30.000, <mark>4%</mark>; de 30.000 a 50.000, <mark>5%</mark>; acima de 50.000, <mark>6%</mark>. O imposto é a alíquota **correspondente** <mark style="background:rgba(255,0,0,0.25)">aplicada sobre o valor do quinhão</mark> (§ 1º). Havendo **sobrepartilha**, soma-se ao valor partilhado e complementa-se o imposto se mudar de faixa (§ 2º, I). Excetuam-se da soma os bens do art. 7º, VIII; a UPF-RS é a da data da avaliação (§ 2º, II e III).
 - <mark>Doação</mark> (art. 19): a alíquota é definida pela soma dos valores venais dos bens transmitidos: até 10.000 UPF-RS, <mark>3%</mark>; acima, <mark>4%</mark>; o imposto é a alíquota correspondente sobre o valor da transmissão (§ 1º). **Somam-se** as doações anteriores entre os mesmos doador e donatário feitas em período **inferior a 1 ano**, com complementação do imposto se mudar de faixa (§ 2º, I).
 
 > [!quote]- Texto literal: Arts. 18 e 19 (Lei 8.821/89, pp. 8–9)
@@ -6939,7 +6973,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 > | IV | 30.000 | 50.000 | 5% |
 > | V | 50.000 | — | 6% |
 >
-> § 1º - O imposto devido será calculado pela aplicação da alíquota correspondente sobre o valor do quinhão, conforme tabela deste artigo. (Redação Lei 14.741/15)
+> § 1º - O imposto devido será calculado pela aplicação da <mark style="background:rgba(255,0,0,0.25)">alíquota correspondente sobre o valor do quinhão</mark>, conforme tabela deste artigo. (Redação Lei 14.741/15)
 >
 > § 2º - Para efeitos do disposto neste artigo: (Redação Lei 14.741/15)
 >
@@ -7541,8 +7575,8 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 
 - <mark>Classificação</mark> (art. 7º, p. 2): **qualificadas** (fraude, conluio, simulação, falsificação ou adulteração de livros, guias ou documentos, inserção de elementos falsos ou uso doloso de documentário viciado, ou quando a lei, ainda que por circunstâncias objetivas, assim as considere); **privilegiadas** (o infrator, <mark style="background:rgba(255,0,0,0.25)">antecipando-se a qualquer medida administrativa</mark>, informa ao servidor fiscal todos os elementos necessários ao conhecimento da infração, qualificada ou básica); **básicas** (as que não são qualificadas nem privilegiadas).
 - <mark>Qualificadas por lei</mark> (art. 8º, I, p. 2-3): utilizar crédito de ICM destacado em documento que não corresponda a efetiva operação ou decorrente de conluio ("a"); crédito de ICM de guia adulterada ou falsificada ("b" e "f"); emitir documento fiscal com numeração paralela, valores diversos, falsa indicação ou após a baixa da inscrição ("c"); adquirir, transportar ou depositar mercadorias sem documento fiscal ("d"); receber valor de substituição tributária sem emitir o documento ("e"); reduzir o imposto por adulteração de livro ("g"); lesão ao erário ocultada por falta de emissão de documentação ("h"); transferir crédito de ICM sem previsão ("i"). A alínea "j" foi revogada pela Lei 16.109/24.
-- <mark>Privilegiadas por lei</mark> (art. 8º, II, p. 3): o infrator apresenta guia informativa ou termo de confissão de dívida com o montante a pagar ("a"); apresenta denúncia espontânea com o montante do imposto ("b"); tem o imposto calculado por estimativa definida pelo servidor fiscal ("c"); exibe o resumo das operações de talonário de nota fiscal de produtor ("d"); apresenta o livro fiscal próprio escriturado, com o imposto a pagar ("e"). Também são privilegiadas as infrações materiais de **IPVA**, salvo se qualificadas pelo art. 7º, I (parágrafo único).
-- <mark>Multas</mark> (art. 9º, p. 3): <mark style="background:rgba(255,0,0,0.25)">**40%** do tributo devido se privilegiadas</mark>, **60%** se básicas e **100%** se qualificadas. O § 2º **afasta** essas multas quando os tributos em atraso forem de <mark style="background:rgba(255,0,0,0.25)">**IPVA**</mark> ou <mark style="background:rgba(255,0,0,0.25)">estiverem declarados em guia informativa ou termo de confissão</mark> (art. 17, II a IV): a multa passa a ser a moratória do art. 71 (se o pagamento ocorrer antes da inscrição em Dívida Ativa) ou de **25% do imposto** (se houver inscrição).
+- <mark>Privilegiadas por lei</mark> (art. 8º, II, p. 3): o infrator apresenta guia informativa ou termo de confissão de dívida com o montante a pagar ("a"); apresenta denúncia espontânea com o montante do imposto ("b"); tem o imposto calculado por <mark style="background:rgba(255,0,0,0.25)">estimativa definida pelo servidor fiscal</mark> ("c"); exibe o resumo das operações de talonário de nota fiscal de produtor ("d"); apresenta o livro fiscal próprio escriturado, com o imposto a pagar ("e"). Também são privilegiadas as infrações materiais de **IPVA**, salvo se qualificadas pelo art. 7º, I (parágrafo único).
+- <mark>Multas</mark> (art. 9º, p. 3): <mark style="background:rgba(255,0,0,0.25)">**40%** do tributo devido se privilegiadas</mark>, <mark style="background:rgba(255,0,0,0.25)">**60%** se básicas</mark> e **100%** se qualificadas. O § 2º **afasta** essas multas quando os tributos em atraso forem de <mark style="background:rgba(255,0,0,0.25)">**IPVA**</mark> ou <mark style="background:rgba(255,0,0,0.25)">estiverem declarados em guia informativa ou termo de confissão</mark> (art. 17, II a IV): a multa passa a ser a moratória do art. 71 (se o pagamento ocorrer antes da inscrição em Dívida Ativa) ou de **25% do imposto** (se houver inscrição).
 
 **Reduções da multa (art. 10, p. 4-5)**
 
@@ -7612,7 +7646,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > b) apresentar denúncia espontânea de infração que consigne o montante do imposto a pagar;
 >
-> c) tiver o montante do imposto devido calculado por estimativa definida por servidor a quem compete a fiscalização do tributo; (Redação Lei 10.904/96)
+> c) tiver o montante do imposto devido <mark style="background:rgba(255,0,0,0.25)">calculado por estimativa definida por servidor</mark> a quem compete a fiscalização do tributo; (Redação Lei 10.904/96)
 >
 > d) exibir ao Fiscal de Tributos Estaduais, quando solicitado, resumo das operações efetuadas, referentes a talonário de notas fiscais de produtor, no caso de produtor agropecuário; (Redação Lei 10.608/95)
 >
@@ -7628,7 +7662,7 @@ Os valores são atualizados pela variação da UPF-RS (nota do Anexo e art. 7º,
 >
 > I - de <mark style="background:rgba(255,0,0,0.25)">40% (quarenta por cento)</mark> do valor do tributo devido, se privilegiadas; (Redação Lei 13.711/11)
 >
-> II - de 60% do valor do tributo devido, se básicas; (Redação Lei 10.932/97)
+> II - de <mark style="background:rgba(255,0,0,0.25)">60% do valor do tributo devido, se básicas</mark>; (Redação Lei 10.932/97)
 >
 > III - de 100% (cem por cento) do valor do tributo devido, se qualificadas. (Redação Lei 15.576/20)
 >
@@ -7985,7 +8019,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 **Início do procedimento, lançamento e notificação (arts. 16 a 23-A, p. 12-16)**
 
 - <mark>Início do procedimento</mark> (art. 16, p. 12-13): com o **primeiro ato de ofício, escrito**, de servidor fiscal, cientificado o sujeito passivo (I), ou com a constatação da falta de pagamento denunciada espontaneamente (II). O início **exclui a espontaneidade** do sujeito passivo quanto às infrações anteriores e, independentemente de intimação, a dos demais envolvidos (§ 1º); a exclusão é sustentada por **90 dias**, <mark style="background:rgba(255,0,0,0.25)">prorrogável, sucessivamente</mark>, por igual período, <mark style="background:rgba(255,0,0,0.25)">por qualquer outro ato escrito que indique o prosseguimento dos trabalhos</mark> (§ 2º). A comunicação da Receita sobre divergências ou inconsistências para **autorregularização** não é início de procedimento (§ 3º): o contribuinte sana as irregularidades nos termos da comunicação (§ 4º), e a exclusão se restringe às irregularidades descritas nela (§ 5º).
-- <mark>Auto de Lançamento</mark> (art. 17, p. 13-14): a exigência do crédito é formalizada em Auto de Lançamento por servidor fiscal, **exceto**: pagamento antecipado sujeito a homologação (I); ICMS devido e declarado em guia informativa não anual (II); tributo devido e declarado em guia informativa, nas demais hipóteses de instruções (III); tributo apresentado em **<mark style="background:rgba(255,0,0,0.25)">termo de confissão de dívida</mark>** (IV). O Auto contém: qualificação do sujeito passivo; local, data e hora; descrição da matéria tributável, fato gerador e base de cálculo e/ou o fato infringente; capitulação legal; valor do tributo, multa e/ou juros; notificação para pagar com o prazo; repartição e prazo da impugnação; qualificação e assinatura do autor (§ 1º). O prazo para pagar é de **30 dias** da notificação (§ 3º). O valor declarado em guia informativa ou apresentado em termo de confissão **<mark style="background:rgba(255,0,0,0.25)">não é impugnável</mark>** (§ 4º); erro de fato em guia informativa pode ser corrigido até o encaminhamento da certidão de Dívida Ativa para execução (§ 5º). Havendo **depósito judicial integral**, o Auto sai sem multa (salvo depósito feito depois do prazo, que inclui a multa moratória depositada) e o crédito se extingue pela conversão do depósito em renda (§ 7º).
+- <mark>Auto de Lançamento</mark> (art. 17, p. 13-14): a exigência do crédito é formalizada em Auto de Lançamento por servidor fiscal, **exceto**: pagamento antecipado sujeito a homologação (I); <mark style="background:rgba(255,0,0,0.25)">ICMS devido e declarado em guia informativa não anual</mark> (II); tributo devido e declarado em guia informativa, nas demais hipóteses de instruções (III); tributo apresentado em **<mark style="background:rgba(255,0,0,0.25)">termo de confissão de dívida</mark>** (IV). O Auto contém: qualificação do sujeito passivo; local, data e hora; descrição da matéria tributável, fato gerador e base de cálculo e/ou o fato infringente; capitulação legal; valor do tributo, multa e/ou juros; notificação para pagar com o prazo; repartição e prazo da impugnação; qualificação e assinatura do autor (§ 1º). O prazo para pagar é de **30 dias** da notificação (§ 3º). O valor declarado em guia informativa ou apresentado em termo de confissão **<mark style="background:rgba(255,0,0,0.25)">não é impugnável</mark>** (§ 4º); erro de fato em guia informativa pode ser corrigido até o encaminhamento da certidão de Dívida Ativa para execução (§ 5º). Havendo **depósito judicial integral**, o Auto sai sem multa (salvo depósito feito depois do prazo, que inclui a multa moratória depositada) e o crédito se extingue pela conversão do depósito em renda (§ 7º).
 - <mark>IPVA lançado</mark> (art. 17-A, p. 14): o IPVA considera-se lançado e o sujeito passivo notificado, nos veículos **novos e importados pelo consumidor**, no dia do registro no órgão competente (I); nos **usados registrados no Estado**, em **1º de janeiro** de cada ano, mediante publicação da tabela da base de cálculo no Diário Oficial (II).
 - <mark>Denúncia espontânea</mark> (art. 18, p. 14): por escrito, à autoridade local, com a descrição da infração e da matéria tributável e **prova do pagamento** do tributo e acessórios. A autoridade recebe ou recusa a denúncia e lança o tributo cujo pagamento não foi comprovado, a multa e os juros (§ 1º); a recusa não impede o procedimento (§ 2º).
 - <mark>Representação</mark> (art. 19, p. 14): pessoalmente ou por procurador **advogado** inscrito na OAB; os entes jurídicos, por dirigentes legalmente constituídos; os poderes devem ser comprovados; o procurador sem prova de habilitação pode prestar caução "de rato" (§ 3º).
@@ -8014,7 +8048,7 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 >
 > I - ao pagamento antecipado sujeito a homologação; (Acrescentado Lei 10.608/95)
 >
-> II - ao montante do ICMS devido e declarado em guia informativa, não anual, cujo vencimento do prazo para entrega, na forma estabelecida na legislação tributária estadual, ocorra a partir de abril de 1996; (Redação Lei 10.768/96)
+> II - ao montante do ICMS devido e <mark style="background:rgba(255,0,0,0.25)">declarado em guia informativa, não anual</mark>, cujo vencimento do prazo para entrega, na forma estabelecida na legislação tributária estadual, ocorra a partir de abril de 1996; (Redação Lei 10.768/96)
 >
 > III - ao montante do tributo devido e declarado em guia informativa, nas demais hipóteses previstas em instruções baixadas pelo Departamento da Receita Pública Estadual; (Acrescentado Lei 12.209/04)
 >

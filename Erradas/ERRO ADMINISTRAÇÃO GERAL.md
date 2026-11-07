@@ -20,6 +20,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 18:10 · Administração Geral · Treino de indicadores (estilo FCC, item ilustrativo, sem lastro de prova) — significado social substantivo é indicador social, não KPI
+> > "Medida em geral quantitativa, dotada de significado social substantivo, que substitui ou operacionaliza um conceito social abstrato." Essa definição corresponde, segundo Januzzi, a:
+> >
+> > (A) indicador de desempenho.
+> > (B) indicador de produtividade.
+> > (C) <mark style="background:#affad1">indicador social.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">indicador-chave de processo (KPI).</mark>
+> > (E) meta de resultado.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A palavra que decide é ==social==: "significado social substantivo" e "conceito social abstrato" são a definição de ==indicador social== (Januzzi). O ==KPI== (indicador de desempenho) é outra coisa: ==dados objetivos ou numéricos sobre os resultados dos processos== (Mauriti e Macieira). A banca cola uma definição na outra.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Conceito | Definição | Autor |
+> > > | --- | --- | --- |
+> > > | indicador de desempenho (KPI) | dados objetivos/numéricos sobre resultados dos processos | Mauriti e Macieira |
+> > > | indicador social | medida quantitativa de significado social substantivo | Januzzi |
+> > > | indicador (geral) | quantitativo ou qualitativo | Ferreira, Cassiolato e Gonzales |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A nota já avisa: "significado social substantivo" atribuído a indicador de desempenho está errado. Procure a palavra "social".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "afirmar que indicador de desempenho é 'medida em geral quantitativa dotada de significado social substantivo' está errado — essa é a definição de indicador social (Januzzi), que substitui ou operacionaliza um conceito social abstrato."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#- Indicadores de desempenho]] (`MATERIAS/P1 - Administração Geral.md:252`) · grifei em vermelho "indicador social"
+> > > **Fonte:** cofre `MATERIAS/P1 - Administração Geral.md:248-252` (baseado só na nota: sem PDF-fonte localizado)
+
 ## 📎 Anotações antigas (por banca)
 
 *(Anotações de antes do formato atual, guardadas sem edição. As entradas novas vão em 💭 Dúvidas respondidas.)*

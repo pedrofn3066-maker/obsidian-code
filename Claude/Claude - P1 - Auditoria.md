@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 06/11
+
+> [!question]- 06/11/2026 · Auditoria · Substantivo = teste de detalhes + analítico; conciliar com registros é teste de detalhes (R5 da `/revisao`, 4ª vez)
+> **Explicação do Tutor:**
+> ==Substantivo== caça distorção no número, de dois jeitos: ==teste de detalhes== (vai ao documento ou registro) e ==analítico substantivo== (compara com o esperado, sem abrir documento). Conciliar demonstração × registros ==abre o registro==, então é teste de detalhes, ==obrigatório== no encerramento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Procedimento | Abre documento ou registro? |
+> > | --- | --- |
+> > | teste de detalhes (conciliação, circularização, contagem) | sim |
+> > | analítico substantivo (índices, tendências) | não |
+> > | teste de controle | testa o controle, não o número |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]
+
 ### 05/11
 
 > [!question]- 05/11/2026 · P1 - Auditoria · Fornecedores vai com liquidação subsequente

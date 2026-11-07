@@ -21,6 +21,189 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (9 dúvidas · clique para expandir)
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · CEBRASPE (EMBRAPA, 2025, #3436585) — Regressão linear: intercepto = Y com X = 0; inclinação × ΔX = ΔY
+> > Julgue o item a seguir, relativo a aprendizado de máquina. Considere que, em um modelo de regressão linear ajustado para prever a produção de soja (Y, em sacas por hectare) com base na quantidade de fertilizante aplicado (X, em kg/ha), a equação estimada foi Y = 30 + 0,8X. Nesse caso, o coeficiente angular dessa equação indica que, ao aplicar 10 kg/ha a mais de fertilizante, espera-se um aumento de 8 sacas por hectare na produção de soja, e, sem aplicação de fertilizante, a produção esperada de soja será de 30 sacas por hectare.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Em Y = 30 + 0,8X, o <mark style="background:#fff88f">intercepto</mark> (30) é a produção esperada com X = 0, e o **coeficiente angular** (0,8) é a variação de Y por unidade de X: 10 kg × 0,8 = <span class="g-num">8 sacas</span>. Item certo nas duas partes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Bloco C: ML e algoritmos]] (`MATERIAS/P2 - Fluência de Dados CD.md:474-486`) · o cofre já trazia esta mesma questão resolvida
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:474-486`
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · CEBRASPE (PF Escrivão, 2025, #3552919) — Classificação e regressão são aplicações do aprendizado supervisionado
+> > Julgue o item subsecutivo, no que se refere a aprendizado de máquina e API (application programming interface). Em aprendizado de máquina, as técnicas de classificação e regressão são exemplos de aplicações práticas para a solução de problemas.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O aprendizado <mark style="background:#fff88f">supervisionado</mark> treina com exemplos rotulados e resolve problemas de **classificação** (categoria) e **regressão** (valor numérico). Item certo: são aplicações práticas típicas de ML.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] (`MATERIAS/P2 - Fluência de Dados CD.md:557`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:557`
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 15ª, 2025, #3377094) — Pré-processamento: imputação, escalonamento e seleção de variáveis por importância
+> > Uma equipe está trabalhando em um projeto de análise preditiva com base em dados estruturados provenientes de diferentes fontes de um Tribunal Regional do Trabalho. Durante a etapa de pré-processamento, o time precisa lidar com valores ausentes/faltantes, escalonar os dados para uniformizar as unidades e selecionar as variáveis mais importantes para treinar um modelo supervisionado. Para realizar estas tarefas nesta etapa, a equipe deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">utilizar uma Convolutional Neural Network (CNN) para preencher valores ausentes, normalizar os dados com a técnica Principal Component Analysis (PCA) e realizar redução dimensional com regressão logística.</mark>
+> > (B) aplicar a imputação de valores ausentes, escalonar os dados utilizando-se CNN e identificar variáveis importantes por meio da análise de cluster K-means.
+> > (C) <mark style="background:#affad1">preencher os valores ausentes com imputação (média ou mediana), escalonar os dados com standard scaler e realizar a seleção de variáveis com base na importância de features calculada por um modelo de árvore de decisão.</mark>
+> > (D) remover diretamente todas as linhas com valores ausentes, normalizar os dados com decomposição em valores singulares (SVD) e utilizar o algoritmo K-means para selecionar variáveis mais relevantes.
+> > (E) usar o algoritmo supervisionando análise de cluster hierárquico (HCA) para prever valores ausentes, aplicar normalização z-score nos dados e calcular a importância das variáveis com uma rede neural profunda.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Pré-processamento clássico: <mark style="background:#fff88f">imputar</mark> ausentes (média ou mediana), **escalonar** (standard scaler / z-score) e **selecionar** variáveis pela importância de features de uma árvore.
+> > >
+> > > **(A)** CNN não imputa, PCA não normaliza e regressão logística não reduz dimensionalidade. **(B)** CNN não escalona; K-means agrupa, não seleciona variáveis. **(D)** SVD reduz dimensão, não normaliza; K-means não seleciona variáveis. **(E)** HCA é **não supervisionado**.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC põe cada técnica na etapa errada: algoritmo de modelo (CNN, K-means, HCA) fazendo trabalho de pré-processamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#- 3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.|Ciclo de Vida dos Dados]] (`MATERIAS/P2 - Fluência de Dados CD.md:134`, imputação) · escalonamento e importância de features não estão no cofre
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:134`; resto pelo gabarito do TEC
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · CEBRASPE (CTI, 2024, #2798142) — Regras de associação: suporte mínimo E confiança mínima
+> > Julgue o item a seguir, a respeito de algoritmos e técnicas supervisionadas e não supervisionadas de aprendizado de máquina e aprendizagem profunda. O objetivo das regras de associação é encontrar todos os conjuntos de itens que possuem confiança mínima com máximo de dados observados.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As regras de associação buscam itens frequentes pelo <mark style="background:#fff88f">suporte mínimo</mark> e, deles, as regras com **confiança mínima**. Definir só pela confiança, "com máximo de dados observados", está errado. Item errado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Troca suporte por confiança. O Apriori filtra primeiro pelo suporte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Regras de Associação: Apriori e FP-Growth]] (`MATERIAS/P2 - Fluência de Dados CD.md:698-704`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:698-704`
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 22ª, 2022, #2160555) — RMSE = raiz da média dos erros ao quadrado
+> > No âmbito do Aprendizado de Máquina, uma das métricas mais conhecidas para problemas de regressão é o RMSE (Root Mean Squared Error). Considere os dados abaixo (valores fornecidos: raiz quadrada de 81,25 = 9,01; raiz quadrada de 325 = 18,03; raiz quadrada de 100 = 10; raiz quadrada de 25 = 5). Com base nos dados fornecidos,
+> >
+> > (A) <mark style="background:#affad1">a média de X (erro elevado ao quadrado) é 325/4 = 81,25 e o RMSE corresponde a 9,01.</mark>
+> > (B) o RMSE corresponde à média da soma dos valores da coluna X, ou seja, 325/4 = 81,25.
+> > (C) o RMSE corresponde à raiz quadrada da soma dos valores da coluna X, ou seja, 18,03.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">X corresponde ao RMSE de cada valor do modelo comparado ao valor real.</mark>
+> > (E) o RMSE de cada valor do modelo comparado ao valor real é a raiz quadrada de X, ou seja: 10, 10, 5 e 10.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > <mark style="background:#fff88f">RMSE = √MSE</mark>: eleva cada erro ao quadrado (coluna X), tira a **média** (325/4 = 81,25) e, por fim, a **raiz** (<span class="g-num">9,01</span>).
+> > >
+> > > **(B)** para no MSE, sem a raiz. **(C)** tira a raiz da soma, sem a média. **(D)** e **(E)** chamam de RMSE o erro de cada observação; o RMSE é um número só para o modelo.
+> >
+> > > [!tip] 💡 Macete
+> > > R-M-S-E de trás pra frente: Erro → Squared (quadrado) → Mean (média) → Root (raiz).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] (`MATERIAS/P2 - Fluência de Dados CD.md:804`, só o MSE; RMSE não está no cofre)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:804` (MSE)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FCC (TRT 15ª, 2025, #3377708) — Pipeline scikit-learn: OneHotEncoder + DecisionTreeClassifier
+> > Uma Analista está desenvolvendo um modelo de aprendizado de máquina em Python 3, em condições ideais, Após dividir o conjunto de dados em treinamento e teste, deseja criar um pipeline no scikit-learn para pré-processamento e treino do modelo. O pipeline deve lidar com variáveis categóricas utilizando OneHotEncoder e treinar um modelo de árvore de decisão com os parâmetros padrão. Isso pode ser feito com base no trecho de código abaixo. from sklearn.pipeline import Pipeline from sklearn.preprocessing import OneHotEncoder from sklearn.tree import DecisionTreeClassifier pipeline = Pipeline ([ **I** ]) pipeline.fit (X_train, y_train) A lacuna **I** deve ser corretamente preenchida com:
+> >
+> > (A) ('encoder', OneHotEncoder (handle_unknown" 'error') ), ('modelo', DecisionTreeRegressor ( ) )
+> > (B) ('encoder', OneHotEncoder (sparse = 'False') ) , ('modelo', DecisionTreeRegressor (criterion =' gini'} )
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">('encoder', Label_Encoder ( ) ), ('modelo', DecisionTreeClassifier ( ) )</mark>
+> > (D) <mark style="background:#affad1">('encoder', OneHotEncoder (handle_unknown=' ignore') ), ('modelo', DecisionTreeClassifier ( ) )</mark>
+> > (E) ('encoder', LabelBinarizer ( ) ), ('modelo', DecisionTreeClassifier (maxdepth=) )
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Variável categórica na entrada → <mark style="background:#fff88f">OneHotEncoder</mark> (com `handle_unknown='ignore'` para categorias novas no teste); árvore de **classificação** com parâmetros padrão → `DecisionTreeClassifier()`.
+> > >
+> > > **(A)** e **(B)** usam `DecisionTreeRegressor` (regressão, e nem foi importado). **(C)** `Label_Encoder` não existe com esse nome e o enunciado pediu OneHotEncoder. **(E)** `LabelBinarizer` é para o rótulo e `maxdepth=` não é parâmetro padrão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > não está no cofre (scikit-learn)
+> > > **Fonte:** (sem fonte confirmada no cofre; gabarito do TEC, sem comentário publicado)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FGV (DATAPREV, 2024, #3172950) — K-fold estratificado preserva a proporção das classes em partições disjuntas
+> > A validação cruzada é uma importante técnica em aprendizado de máquina, usada para obter uma estimativa mais robusta do erro de generalização. Dessa forma, ela contribui para a construção de modelos mais confiáveis, permitindo uma avaliação mais precisa de sua capacidade preditiva em diferentes cenários. Uma das características da validação cruzada com k conjuntos é que esse método
+> >
+> > (A) <mark style="background:#affad1">considera, na sua versão estratificada, a proporção de exemplos de cada classe quando da geração de subconjuntos mutuamente exclusivos.</mark>
+> > (B) divide aleatoriamente registros em treinamento e teste em proporções p e (1-p), respectivamente.
+> > (C) gera conjuntos cuja interseção é não vazia, utilizados a cada iteração como conjunto de treino e teste.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">penaliza os conjuntos de treino com k sorteios aleatórios, de modo a torná-lo equilibrado frente ao conjunto de teste.</mark>
+> > (E) produz o conjunto de treinamento a partir de N sorteios aleatórios com reposição a partir dos dados originais.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No k-fold, os dados se dividem em K partes <span class="g-cond">mutuamente exclusivas</span>; na versão <mark style="background:#fff88f">estratificada</mark>, cada parte mantém a proporção das classes.
+> > >
+> > > **(B)** é o holdout. **(C)** as partes não se sobrepõem. **(D)** não há "penalização" de treino. **(E)** sorteio com reposição é bootstrap.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os distratores descrevem outras técnicas de validação: holdout (B) e bootstrap (E).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] (`MATERIAS/P2 - Fluência de Dados CD.md:799`; a versão estratificada não está no cofre)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:798-799`
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FGV (TCE SP, 2023, #2690383) — Modelo interpretável em dado tabular com regras complexas: árvore de decisão
+> > João precisa criar um modelo interpretável de previsão de cancelamento de serviços com base em dados de cliente, demográficos e de tipo de serviço. Para tanto, João deve considerar que o problema é tabular, com vários atributos e regras de escolha complexas. No contexto de técnicas de classificação, o tipo de algoritmo que João deverá utilizar é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">naive bayes;</mark>
+> > (B) <mark style="background:#affad1">árvore de decisão;</mark>
+> > (C) k-vizinhos mais próximos;
+> > (D) rede neural convolucional;
+> > (E) máquina de vetores de suporte.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A <mark style="background:#fff88f">árvore de decisão</mark> é o classificador interpretável por excelência: o caminho raiz → folha é uma regra legível, e lida bem com dado tabular e regras de escolha.
+> > >
+> > > **(A)** naive bayes supõe atributos independentes e não expressa regras. **(C)** KNN não gera modelo explícito. **(D)** CNN é para imagem e é caixa-preta. **(E)** SVM é pouco interpretável.
+> >
+> > > [!tip] 💡 Macete
+> > > "Interpretável" + "regras" no enunciado = árvore de decisão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`MATERIAS/P2 - Fluência de Dados CD.md:626`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:626`
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados CD · FGV (TCE SP, 2023, #2690382) — Rótulo categórico (cachorro, gato…): tarefa supervisionada de classificação
+> > João está trabalhando em um projeto de reconhecimento de animais por imagens, em que o conjunto de dados possui um atributo como rótulo, o qual indica o nome do animal retratado, como "cachorro", "gato", "pássaro" e "peixe". Para treinar o modelo de reconhecimento de imagens de animais, a tarefa de aprendizado supervisionado que João deverá utilizar é:
+> >
+> > (A) regressão;
+> > (B) associação;
+> > (C) <mark style="background:#affad1">classificação;</mark>
+> > (D) agrupamento;
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">redução de dimensionalidade.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Com rótulo de <mark style="background:#fff88f">categoria</mark>, a tarefa supervisionada é **classificação**; regressão seria para rótulo numérico.
+> > >
+> > > **(B)** associação e **(D)** agrupamento são não supervisionados. **(E)** redução de dimensionalidade é técnica de pré-processamento, não tarefa de rotular.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]] (`MATERIAS/P2 - Fluência de Dados CD.md:557`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:557`
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (2 dúvidas · clique para expandir)

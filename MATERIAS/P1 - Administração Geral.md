@@ -249,7 +249,7 @@ Segundo **Mauriti e Macieira (2010)**, os indicadores são a face mais represent
 
 **Paranhos Filho (2007)** — o **indicador de produtividade** associa-se à otimização dos recursos empregados (*inputs*) para maximizar os resultados desejados (*outputs*).
 
-⚠️ **Pegadinha:** afirmar que *indicador de desempenho* é "medida em geral quantitativa dotada de significado social substantivo" está **errado** — essa é a definição de **indicador social** (Januzzi), que substitui ou operacionaliza um conceito social abstrato. Para **Ferreira, Cassiolato e Gonzales (2009)**, o indicador é medida <mark style="background:#fff88f">de ordem quantitativa **ou qualitativa**</mark>, usada para organizar e captar informações relevantes do objeto observado. Os dois conceitos não se equivalem.
+⚠️ **Pegadinha:** afirmar que *indicador de desempenho* é "medida em geral quantitativa dotada de significado social substantivo" está **errado** — essa é a definição de <mark style="background:rgba(255,0,0,0.25)">**indicador social**</mark> (Januzzi), que substitui ou operacionaliza um conceito social abstrato. Para **Ferreira, Cassiolato e Gonzales (2009)**, o indicador é medida <mark style="background:#fff88f">de ordem quantitativa **ou qualitativa**</mark>, usada para organizar e captar informações relevantes do objeto observado. Os dois conceitos não se equivalem.
 
 # - Bloco C:
 

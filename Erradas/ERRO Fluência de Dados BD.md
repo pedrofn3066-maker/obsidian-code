@@ -24,6 +24,65 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados BD · FURB (AFTM Florianópolis, 2025, #3517897) — Tuning: JOIN é custoso; otimizador por custo compara planos; desnormalizar cria redundância
+> > Considere as seguintes assertivas sobre técnicas de otimização e projeto de bancos de dados e marque V, para as verdadeiras, e F, para as falsas: (__) A desnormalização do esquema de banco de dados é uma técnica que busca eliminar toda e qualquer redundância, garantindo a maior consistência possível dos dados. (__) A operação de junção (JOIN) é reconhecida como uma das operações que potencialmente mais consomem tempo no processamento de consultas. (__) Em um otimizador de consulta baseado em custo, o sistema estima e compara os custos de diferentes estratégias de execução para escolher a mais eficiente. (__) A criação de índices em atributos que não são usados em cláusulas de junção ou seleção melhora o desempenho das consultas, pois permite que todos os caminhos de acesso à tabela sejam otimizados igualmente. A alternativa que apresenta a sequência correta é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">F − V − F − V.</mark>
+> > (B) F − F − V − F.
+> > (C) V − V − F − F.
+> > (D) <mark style="background:#affad1">F − V − V − F.</mark>
+> > (E) V − F − V − V.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Sequência **F − V − V − F**. <mark style="background:#fff88f">Desnormalizar</mark> é o contrário de eliminar redundância: introduz redundância de propósito para acelerar consultas (I falso). O JOIN está entre as operações mais caras (II verdadeiro). O otimizador baseado em custo estima e compara estratégias (III verdadeiro). Índice em atributo que não aparece em junção nem seleção não ajuda e ainda custa na escrita (IV falso).
+> > >
+> > > Marquei **F − V − F − V**: errei a III (otimizador por custo) e a IV (índice "inútil").
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Índice só acelera consulta que usa o atributo indexado. "Otimiza todos os caminhos igualmente" é falso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Otimização (Tuning) em Banco de Dados]] (`MATERIAS/P2 - Fluência de Dados BD.md:776`) · desnormalização em [[P2 - Fluência de Dados BD#- Modelagem Dimensional]] (`:639`). O otimizador por custo não está no cofre.
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:639, 776-779`; comentário do TEC (análise item a item)
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados BD · CEBRASPE (SEPLAN RR, 2023, #2271546) — Esquema estrela: fato no centro, dimensões ao redor, FKs da fato para as dimensões
+> > Julgue o próximo item a respeito do conceito de data warehousing. O esquema em estrela é uma abordagem adotada por data warehouses relacionais e composta por tabela de fatos, várias tabelas de dimensão e chaves estrangeiras da tabela de fatos para as tabelas de dimensão.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O <mark style="background:#fff88f">esquema estrela</mark> tem uma tabela de **fatos** central e várias tabelas de **dimensão**; as chaves primárias das dimensões são <span class="g-cond">chaves estrangeiras na fato</span>. Item certo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Modelagem Dimensional]] (`MATERIAS/P2 - Fluência de Dados BD.md:629-630`)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:629-630`; comentário do TEC
+>
+> > [!question]- 06/11 (mesma captura, sem hora registrada) · Fluência de Dados BD · CEBRASPE (Pref Fortaleza, 2023, #2589560) — Zona de disponibilidade: datacenters próprios, não compartilhados com outras AZs
+> > No que se refere a componentes da arquitetura em nuvem, julgue o item subsecutivo. Uma zona de disponibilidade é composta por um conjunto de datacenters que não são compartilhados com outras zonas de disponibilidade.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A <mark style="background:#fff88f">zona de disponibilidade</mark> é unidade isolada dentro de uma região, com um ou mais datacenters <span class="g-cond">próprios</span>, energia, refrigeração e rede independentes, para que a falha de uma não derrube as outras. Item certo.
+> >
+> > > [!tip] 💡 Macete
+> > > Região contém AZs; AZ contém datacenters; datacenter não é dividido entre AZs.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] (`MATERIAS/P2 - Fluência de Dados BD.md:800-806`) · o cofre já trazia esta mesma questão resolvida
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:800-806`
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (14 dúvidas · clique para expandir)

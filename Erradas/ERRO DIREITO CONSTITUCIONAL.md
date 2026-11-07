@@ -26,6 +26,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 09:40 · Direito Constitucional · Treino de intervenção (estilo FCC, item ilustrativo, sem lastro de prova) — intervenção estadual em Município por ordem judicial: TJ provoca, sem Assembleia; STF é da federal
+> > O TJ dá provimento a representação para prover a execução de decisão judicial, o que leva à intervenção do Estado em Município. Nesse caso, é correto afirmar que:
+> >
+> > (A) o decreto de intervenção é submetido à Assembleia Legislativa em 24 horas.
+> > (B) <mark style="background:#affad1">fica dispensada a apreciação pela Assembleia Legislativa, e o decreto se limita a suspender a execução do ato impugnado, se isso bastar.</mark>
+> > (C) o Governador decide com discricionariedade se decreta ou não a intervenção.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a intervenção depende de requisição do STF.</mark>
+> > (E) cabe recurso extraordinário contra o acórdão do TJ que defere o pedido.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na intervenção ==estadual== em Município por ordem judicial, quem provoca é o ==TJ== (dá provimento a representação), e o Governador ==fica vinculado== a decretar. Como já houve controle judicial, <span class="g-cond">==dispensa-se a apreciação da Assembleia==</span>, e o decreto ==se limita a suspender o ato impugnado==, se isso bastar. A ==requisição do STF== (ou do STJ ou do TSE) é da intervenção ==federal== no Estado por descumprimento de ordem judicial.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Intervenção por ordem/decisão judicial | Quem provoca | Controle político |
+> > > | --- | --- | --- |
+> > > | União no Estado (art. 34, VI) | requisição do STF, STJ ou TSE | dispensado |
+> > > | Estado no Município (art. 35, IV) | TJ dá provimento a representação | dispensado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (01/11 com certeza, 03/11). A FCC transplanta a requisição do STF, que é da intervenção federal, para a estadual. No Município, quem decide é o TJ, e não cabe RE contra esse acórdão (Súmula 637/STF).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 35, IV: "o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial." Art. 36, § 3º: "Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]] (`MATERIAS/P1 - Direito Constitucional.md:1653`) · grifei em vermelho "o Tribunal de Justiça der provimento a representação" (1653); o § 3º (1661) já tinha vermelho
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1650-1661` (CF, arts. 34, VI; 35, IV; 36, § 3º) e :1692 (Súmula 637/STF)
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (1 dúvida · clique para expandir)

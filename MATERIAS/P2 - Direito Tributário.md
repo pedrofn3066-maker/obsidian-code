@@ -1378,7 +1378,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 - **Art. 137:** a responsabilidade por infrações é **pessoal ao agente** quando (I) a infração é crime ou contravenção (salvo exercício regular de administração, mandato, função, cargo ou emprego, ou ordem expressa), (II) o dolo específico é elementar, ou (III) decorre direta e exclusivamente de dolo específico contra quem se responde. (p. 55)
 
-- **Art. 138:** a responsabilidade é <mark>excluída pela denúncia espontânea</mark> da infração, acompanhada, se for o caso, do pagamento do tributo e dos juros de mora, ou do depósito do valor arbitrado. ⚠️ Não é espontânea a denúncia feita **após o início** de procedimento administrativo ou medida de fiscalização ligados à infração. (p. 55)
+- **Art. 138:** a responsabilidade é <mark>excluída pela <mark style="background:rgba(255,0,0,0.25)">denúncia espontânea</mark></mark> da infração, acompanhada, se for o caso, do pagamento do tributo e dos <mark style="background:rgba(255,0,0,0.25)">juros de mora</mark>, ou do depósito do valor arbitrado. ⚠️ Não é espontânea a denúncia feita **após o início** de procedimento administrativo ou medida de fiscalização ligados à infração. (p. 55)
 
 > [!quote]- Texto literal: Art. 130, Art. 131 e Art. 133 (CTN Guruja, p. 51–53)
 > Art. 130 Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub-rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação.
@@ -1418,7 +1418,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > b) dos mandatários, prepostos ou empregados, contra seus mandantes, preponentes ou empregadores;
 > c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito privado, contra estas.
 >
-> Art. 138 A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
+> Art. 138 A responsabilidade é excluída pela <mark style="background:rgba(255,0,0,0.25)">denúncia espontânea</mark> da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos <mark style="background:rgba(255,0,0,0.25)">juros de mora</mark>, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 >
 > Parágrafo único. Não se considera espontânea a denúncia apresentada APÓS o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
 
@@ -6731,7 +6731,7 @@ Súmulas Vinculantes de Direito Tributário (as 15 do resumo): [[Sumulas Vincula
 "**Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange as multas moratórias e punitivas a ela aplicadas no período anterior à sucessão.**" 
 
 - #jurisprudencia
-> Súmula STJ nº 653: **O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional**, pois caracteriza confissão extrajudicial do débito.  [[#Crédito tributário constituição e lançamento]]
+> Súmula STJ nº 653: **O pedido de parcelamento fiscal, <mark style="background:rgba(255,0,0,0.25)">ainda que indeferido</mark>, interrompe o prazo prescricional**, pois caracteriza confissão extrajudicial do débito.  [[#Crédito tributário constituição e lançamento]]
 
 ![](https://cdn.tecconcursos.com.br/img/teoria/sumula.png)
 - O Superior Tribunal de Justiça afirmou no acórdão do Recurso Especial nº 478.958, que o “Estado não pode ser coagido à realização de serviços públicos, como contraprestação ao pagamento de impostos”.
@@ -6747,7 +6747,7 @@ As contribuições cobradas pela OAB não são consideradas tributos. Já as anu
 
 - O benefício da denúncia espontânea aplica-se quando se tratar de declaração parcial do débito, de acordo com o STJ:
 
-> Tema Repetitivo 385: <mark style="background:rgba(240, 200, 0, 0.2)">A denúncia espontânea resta configurada na hipótese em que o contribuinte</mark>, após efetuar a declaração parcial do débito tributário (sujeito a lançamento por homologação) acompanhado do respectivo pagamento integral, retifica-a (antes de qualquer procedimento da Administração Tributária), noticiando a existência de diferença a maior, cuja quitação se dá concomitantemente.
+> Tema Repetitivo 385: <mark style="background:rgba(240, 200, 0, 0.2)">A denúncia espontânea resta configurada na hipótese em que o contribuinte</mark>, após efetuar a declaração parcial do débito tributário <mark style="background:rgba(255,0,0,0.25)">(sujeito a lançamento por homologação)</mark> acompanhado do respectivo pagamento integral, retifica-a (antes de qualquer procedimento da Administração Tributária), noticiando a existência de diferença a maior, cuja quitação se dá concomitantemente.
   <font color="#4f81bd">O entendimento do STJ é que a denúncia espontânea pode, sim, isentar o contribuinte</font> <mark style="background:#fdbfff">tanto da multa punitiva quanto da multa moratória</mark>
 
 - o fato de a renda por um dos cônjuges ser usufruída por ambos não os torna corresponsáveis pela obrigação tributária sobre tais rendimentos. **A <mark style="background:rgba(240, 200, 0, 0.2)">corresponsabilidade</mark> somente se define quando há interesse comum na situação que conforma o fato gerador**, mas não na fruição comum da riqueza percebida por um dos parceiros. Em matéria tributária, somente a lei pode instituir a obrigação, e não se legitima que o Fisco crie ou formule, administrativamente, hipóteses obrigacionais (REsp n. 1.273.396/DF, relator Ministro Napoleão Nunes Maia Filho, Primeira Turma, julgado em 5/12/2019, DJe de 12/12/2019.).
@@ -6763,5 +6763,5 @@ As contribuições cobradas pela OAB não são consideradas tributos. Já as anu
 
 - Os requisitos para o gozo de imunidade hão de estar previstos em <mark style="background:rgba(240, 200, 0, 0.2)">lei complementar</mark>.
 
-- Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar <mark style="background:rgba(240, 200, 0, 0.2)">60% do valor do tributo ou do crédito tributário vinculado</mark> (até 100% havendo circunstâncias agravantes). Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é <mark style="background:rgba(240, 200, 0, 0.2)">20% desse valor</mark> (até 30% com agravantes).
+- Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar <mark style="background:rgba(240, 200, 0, 0.2)"><mark style="background:rgba(255,0,0,0.25)">60%</mark> do valor do tributo ou do crédito tributário vinculado</mark> (até 100% havendo circunstâncias agravantes). Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é <mark style="background:rgba(240, 200, 0, 0.2)">20% desse valor</mark> (até 30% com agravantes).
   ⚠️ Não se aplicam esses limites à multa isolada que, embora aplicada pelo órgão fiscal, tenha natureza predominantemente administrativa (ex.: multas aduaneiras).

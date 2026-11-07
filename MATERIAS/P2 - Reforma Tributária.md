@@ -1497,7 +1497,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 | --- | --- |
 | até <mark>30 dias</mark> | contribuintes em **programas de conformidade** do CGIBS e da RFB que atendam ao art. 40 |
 | até <mark>60 dias</mark> | pedidos que atendam ao art. 40, salvo o caso anterior |
-| até <mark>180 dias</mark> | demais casos |
+| até <mark>180 dias</mark> | <mark style="background:rgba(255,0,0,0.25)">demais casos</mark> |
  *(Resumo LC 214 Tít. I, p. 52–53)*
 
 - §4º: sem manifestação no prazo, o crédito é ressarcido nos **<mark style="background:rgba(255,0,0,0.25)">15 dias</mark>** seguintes. §5º: se a **fiscalização** do pedido começar antes do fim do prazo, os prazos ficam **suspensos** e os créditos homologados são ressarcidos em até 15 dias da conclusão. §6º: a fiscalização **não pode passar de <mark>360 dias</mark>**; §7º: decorrido esse prazo, o crédito é ressarcido em 15 dias. §8º: o ressarcimento **<mark style="background:rgba(255,0,0,0.25)">não impede</mark>** a fiscalização posterior dos créditos ressarcidos. *(Resumo LC 214 Tít. I, p. 53–54)*

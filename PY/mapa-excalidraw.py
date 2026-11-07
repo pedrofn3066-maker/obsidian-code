@@ -26,9 +26,13 @@ Opcionais no spec (desde 05/11/2026, pedido do Pedro: menos esticado na horizont
                          cada ramo, os filhos descem em escada (recuo + seta em L), como esquema de caderno.
   "layout": "misto"      meio-termo: ramos em colunas, como no vertical, mas cada erro aponta para a
                          regra à DIREITA dele, numa linha só (o par erro → regra fica lado a lado).
-  "rotulo" (em um nó)    texto curto escrito na seta que chega ao nó (ex.: por que errei).
-  "estilo": "lapis"      fonte manuscrita (Excalifont), traço fino mais solto e preenchimento
-                         hachurado nas mesmas cores, como lápis de cor.
+  "rotulo" (em um nó)    texto curto escrito na seta que chega ao nó (ex.: por que errei). No misto,
+                         o rótulo do erro vai para cima da seta horizontal erro → regra, nunca
+                         sobre a linha do ramo (06/11/2026).
+  "estilo": "lapis"      fonte manuscrita (Excalifont) e traço fino mais solto, com fundo LISO e
+                         claro nas caixas (desde 06/11/2026, pedido do Pedro: a hachura interna
+                         atrapalhava a leitura).
+  "preenchimento": "hachura"  só se pedido: volta o hachurado de lápis de cor dentro das caixas.
 O desenho é gravado sem compressão (o plugin comprime ao salvar). Rodar de novo sobrescreve o
 desenho; o embed não é duplicado.
 """
@@ -52,14 +56,15 @@ CORES = {
     "ponte": ("#495057", "#e9ecef"),
     "folha": ("#495057", "#ffffff"),
 }
-FONTE = {"raiz": 28, "ramo": 20}
-FONTE_PADRAO = 16
+FONTE = {"raiz": 36, "ramo": 26}   # 06/11: letras maiores (pedido do Pedro: lia-se mal)
+FONTE_PADRAO = 21
+FONTE_ROT = 17
 LARG_CHARS = {"raiz": 22, "ramo": 26}
 LARG_PADRAO = 34
 GAP_X = 90
-GAP_Y = 22
+GAP_Y = 28
 PAD = 14
-GAP_ROT = 170       # layout misto: espaço da seta horizontal (cabe o rótulo)
+GAP_ROT = 250       # layout misto: espaço da seta horizontal (o rótulo vai em cima dela)
 TINTA = "#000000"   # texto em preto puro (pedido de 05/11: leitura mais destacada)
 RECUO = 34          # layout vertical: recuo de cada nível dentro da coluna
 GAP_COL = 80        # layout vertical: espaço entre colunas
@@ -214,7 +219,7 @@ def _base(tipo_el, x, y, w, h, cor, fundo):
 
 def _elementos(no, pai, els, textos, lado=1):
     cor, fundo = CORES[no["_tipo"]]
-    if ESTILO.get("lapis"):
+    if ESTILO.get("hachura"):
         fundo = FUNDO_LAPIS[no["_tipo"]]
     caixa = _base("rectangle", no["_x"], no["_y"], no["_w"], no["_h"], cor, fundo)
     if no.get("link"):
@@ -271,19 +276,30 @@ def _elementos(no, pai, els, textos, lado=1):
         if bind_ini:
             pai["_caixa_el"]["boundElements"].append({"type": "arrow", "id": seta["id"]})
         els.append(seta)
-        if no.get("rotulo"):
-            rot = "\n".join(textwrap.wrap(no["rotulo"].strip(), 20))
+        # rótulo: no misto, sempre em cima da seta horizontal erro → regra (o do erro passa para ela);
+        # nas setas em L da coluna ele ficava em cima da linha do ramo (06/11)
+        rotulo = no.get("rotulo")
+        if MISTO["on"]:
+            rotulo = (rotulo or pai.get("rotulo")) if lado == 2 else (None if lado == 0 else rotulo)
+        if rotulo:
+            rot = "\n".join(textwrap.wrap(rotulo.strip(), 22))
             nl = rot.count("\n") + 1
-            fs = 13
+            fs = FONTE_ROT
             w = max(len(l) for l in rot.split("\n")) * fs * ESTILO["larg_char"]
             h = nl * fs * 1.25
             mx, my = (x0 + x1) / 2, (y0 + y1) / 2
-            rt = _base("text", mx - w / 2, my - h / 2, w, h, TINTA, "transparent")
+            if lado == 2:
+                # texto solto logo acima da seta, sem cruzar a linha
+                rt = _base("text", mx - w / 2, my - h - 8, w, h, TINTA, "transparent")
+                rt.update({"containerId": None})
+            else:
+                rt = _base("text", mx - w / 2, my - h / 2, w, h, TINTA, "transparent")
+                rt.update({"containerId": seta["id"]})
+                seta["boundElements"].append({"type": "text", "id": rt["id"]})
             rt.update({"roundness": None, "fillStyle": "solid", "text": rot, "originalText": rot, "rawText": rot,
                        "fontSize": fs, "fontFamily": ESTILO["fonte"], "textAlign": "center",
-                       "verticalAlign": "middle", "containerId": seta["id"], "lineHeight": 1.25,
+                       "verticalAlign": "top" if lado == 2 else "middle", "lineHeight": 1.25,
                        "autoResize": True})
-            seta["boundElements"].append({"type": "text", "id": rt["id"]})
             els.append(rt)
             textos.append((rt["id"], rot))
     no["_caixa"], no["_caixa_el"] = caixa["id"], caixa
@@ -351,7 +367,9 @@ def main():
     if not arquivo.endswith(".excalidraw.md"):
         sys.exit("arquivo precisa terminar em .excalidraw.md")
     if spec.get("estilo") == "lapis":
-        ESTILO.update({"fonte": 5, "rough": 1, "traco": 2, "fill": "hachure", "larg_char": 0.6, "lapis": True})
+        ESTILO.update({"fonte": 5, "rough": 1, "traco": 2, "fill": "solid", "larg_char": 0.6, "lapis": True})
+        if spec.get("preenchimento") == "hachura":
+            ESTILO.update({"fill": "hachure", "hachura": True})
     if spec.get("layout") == "misto":
         MISTO["on"] = True
         LARG_CHARS.update({"ramo": 30})

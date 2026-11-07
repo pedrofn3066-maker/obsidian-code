@@ -13,9 +13,9 @@ data: 2026-10-13
 ---
 # Treino /aula — 13/10/2026
 
-| Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno | Conf |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | FCC | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] | ! |
+| Lote | Heading | Conceito | Estilo | Ângulo | Marcou | Gab | Resultado | Caderno | Conf | Nível |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [[P2 - Direito Tributário#Lançamento]] | lançamento por homologação: paga antes, o Fisco confere depois | FCC | definição | B | D | errada | [[ERRO DIREITO TRIBUTÁRIO#13/10]] | ! | iniciante |
 ```
 
 - **Heading:** wikilink `[[Nota#Heading exato]]` da nota de `MATERIAS/` (ou `SEFAZ RS/`), no **heading mais específico onde o conceito do item está escrito** (o `###` do território, não o heading que abriu a sessão). O `plano-dia.py` credita o item ao tópico cujo heading é esse ou o contém, então o filho também marca o pai. Conceito escrito num vizinho fora do heading pedido: grave no vizinho e diga no relato que o ✓ do plano não marca sozinho ali. Sem wikilink válido a linha não conta no painel. Sem `|` dentro das células (nada de alias no wikilink).
@@ -25,6 +25,8 @@ data: 2026-10-13
 - **Resultado:** `certa`, `errada` ou `certa-motivo-errado`. Lacuna com duas partes: `errada` se uma falhou.
 - **Caderno:** o wikilink da entrada gravada (item 2), ou `—` se o item foi certo limpo.
 - **Conf (desde 27/10/2026):** a confiança que o Pedro declarou na resposta: `!` (certeza), `?` (chute) ou vazio (sem marca). Última coluna, de propósito: os scripts leem pelo cabeçalho (`aula-fila.py`, `aula-diario.py`, `revisao-fila.py`), então logs antigos sem ela continuam válidos. **Arquivo do dia que já existe sem a coluna:** acrescente `Conf` ao cabeçalho, `---` ao separador e uma célula vazia ao fim das linhas já gravadas, antes de acrescentar as novas. `python3 PY/aula-fila.py --calibracao` lê essa coluna: `!` com `errada` vira "ilusão de saber" (🎯 no histórico da fila) e `?` com `certa` vira "acerto frágil".
+- **Nível (desde 06/11/2026):** `iniciante`, `intermediário` ou `avançado` (tabela no Passo 4 da `/aula`). Coluna depois de `Conf`, pelo mesmo motivo: os scripts leem pelo cabeçalho. Arquivo do dia sem a coluna: acrescente-a como manda o item `Conf`, com célula vazia nas linhas antigas.
+- **Item combinado = uma linha por ponto** (escolha do Pedro, 06/11/2026): cada ponto do item vai no **seu** heading, com o seu conceito, o mesmo `Lote` e o mesmo `Marcou`/`Gab`. `Resultado` por linha: `errada` só nas linhas cujo ponto o Pedro errou (a alternativa marcada veio dele, ou a alternativa certa veio dele e ele não a marcou); as outras ficam `certa`. Assim a fila acompanha cada conceito, e o item conta como N questões no Diario.
 - O **pré-teste** do Passo 3 da `/aula` e o aquecimento não mudam o formato: o pré-teste não é registrado; o aquecimento é um lote comum.
 - **Concluído** quando o lote tem uma linha por item e nenhuma linha repetida (confira o número do lote antes de acrescentar).
 

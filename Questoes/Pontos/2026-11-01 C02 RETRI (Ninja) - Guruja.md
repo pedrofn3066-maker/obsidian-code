@@ -6,6 +6,7 @@ caderno: "C02. RETRI (Ninja) - Guruja"
 materia: Reforma Tributária
 banca: FCC
 questoes: 28
+nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 RETRI (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C02. RETRI (Ninja) - Guruja (22/08/2026)
 

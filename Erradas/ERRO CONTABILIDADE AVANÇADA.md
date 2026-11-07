@@ -20,6 +20,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 06/11
+
+> [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 06/11 08:40 · Contabilidade Avançada · Treino de tributos sobre o lucro (estilo FCC, item ilustrativo, sem lastro de prova) — ativo fiscal diferido nasce de diferença dedutível, se houver lucro tributável provável
+> > Pelo CPC 32, o ativo fiscal diferido:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é reconhecido sobre as diferenças temporárias tributáveis.</mark>
+> > (B) é reconhecido sobre as diferenças temporárias dedutíveis, em qualquer caso.
+> > (C) decorre só de prejuízos fiscais não utilizados, nunca de diferenças temporárias.
+> > (D) <mark style="background:#affad1">é reconhecido sobre as diferenças temporárias dedutíveis, na medida em que seja provável haver lucro tributável futuro para utilizá-las.</mark>
+> > (E) é o tributo devido no próprio período sobre o lucro tributável.
+> >
+> > **Marquei:** 🟥 A (certeza: ilusão de saber) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Diferença ==dedutível== = pagou imposto antes e vai deduzir depois, então tem um ==crédito futuro== (ativo). Diferença ==tributável== = deduziu antes e vai tributar depois, então tem uma ==dívida futura== (passivo). O ativo só entra <span class="g-cond">==na medida em que seja provável lucro tributável==</span> contra o qual usar a dedução; o passivo entra para todas as tributáveis.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Diferença temporária | Gera | Condição |
+> > > | --- | --- | --- |
+> > > | tributável | passivo fiscal diferido | todas (salvo goodwill e reconhecimento inicial) |
+> > > | dedutível | ativo fiscal diferido | só se provável lucro tributável futuro |
+> > > | (no período) | tributo corrente | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca "dedutível" por "tributável" (A) e tira a condição de probabilidade (B). Ativo ↔ dedutível ↔ provável.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CPC 32, item 24: "O ativo fiscal diferido deve ser reconhecido para todas as diferenças temporárias dedutíveis na medida em que seja provável a existência de lucro tributável contra o qual a diferença temporária dedutível possa ser utilizada [...]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1650`) · grifei em vermelho "para todas as diferenças temporárias dedutíveis" (1650; o resumo da linha 1626 já tem grifo)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1614-1650` (CPC 32, itens 5, 15 e 24)
+
 ### 03/11
 
 > [!calendar]- 📅 03/11/2026 (4 dúvidas · clique para expandir)
