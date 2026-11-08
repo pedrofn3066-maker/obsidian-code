@@ -26,6 +26,226 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 08/11 18:28 · Direito Constitucional · Treino de ISS (estilo FCC, item ilustrativo, sem lastro de prova) — exportação de serviços: a CF manda a lei complementar excluir do ISS (não é resolução do Senado nem imunidade direta)
+> > Quanto ao ISS e à exportação de serviços para o exterior, a Constituição Federal
+> >
+> > (A) <mark style="background:#affad1">atribui à lei complementar excluir da incidência do ISS as exportações de serviços para o exterior.</mark>
+> > (B) concede imunidade direta às exportações de serviços, como faz com o ICMS.
+> > (C) deixa a cada Município decidir, por lei própria, se tributa ou não essas exportações.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">atribui ao Senado Federal, por resolução, excluir da incidência as exportações de serviços.</mark>
+> > (E) determina que as exportações de serviços sejam tributadas pelo ICMS, e não pelo ISS.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No ISS, quem cuida das grandes regras é a ==lei complementar== (hoje a LC 116/2003): ela fixa ==alíquotas máximas e mínimas==, ==exclui as exportações de serviços== e regula ==isenções e incentivos==. Não é ==imunidade direta== da CF (como no ICMS e no IPI) nem tarefa do ==Senado==: a CF ==delega à LC==.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Imposto | Exportação | Quem define |
+> > > | --- | --- | --- |
+> > > | ICMS, IPI | imunidade | a própria CF |
+> > > | ISS | exclusão da incidência | lei complementar (art. 156, § 3º, II) |
+> > > | ICMS: alíquotas interestaduais, mínimas e máximas | — | resolução do Senado (art. 155, § 2º, IV e V) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (12/10). Logo depois de um item sobre o Senado no ICMS, o Senado "contamina" o ISS. No ISS o Senado não entra: tudo o que a CF manda regular vai para a lei complementar.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 156, § 3º: "Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: I – fixar as suas alíquotas máximas e mínimas; II – excluir da sua incidência exportações de serviços para o exterior; […]"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:3300`) · grifei em vermelho "exclui da incidência as exportações de serviços para o exterior" (3333)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3333` e PDF `CF88_EC139` (pdf-md:3948), CF, art. 156, § 3º, II
+>
+> > [!question]- 08/11 18:18 · Direito Constitucional · Treino de súmula vinculante (estilo FCC, item ilustrativo, sem lastro de prova) — súmula vinculante: 2/3 dos membros do STF, de ofício ou por provocação, após reiteradas decisões
+> > Sobre a súmula vinculante, prevista no art. 103-A da Constituição Federal, está correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é aprovada pela maioria absoluta dos membros do STF.</mark>
+> > (B) vincula, além dos demais órgãos do Judiciário, o Poder Legislativo no exercício da função de legislar.
+> > (C) sua aprovação, revisão ou cancelamento só podem ser provocados pelo Procurador-Geral da República.
+> > (D) <mark style="background:#affad1">pode ser aprovada pelo STF de ofício ou por provocação, por decisão de dois terços de seus membros, após reiteradas decisões sobre matéria constitucional.</mark>
+> > (E) produz efeito vinculante desde a data do julgamento, independentemente de publicação.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A súmula vinculante é um "atalho" do STF para fixar entendimento já repetido: exige <span class="g-num">==dois terços==</span> dos membros (8 de 11), ==reiteradas decisões== sobre matéria constitucional, pode nascer ==de ofício ou por provocação== (os legitimados da ADI) e só vincula ==a partir da publicação== na imprensa oficial. Vincula o ==Judiciário== e a ==Administração==, não o Legislativo.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Quórum | Para quê |
+> > > | --- | --- |
+> > > | maioria absoluta | tribunal declarar inconstitucionalidade (art. 97) |
+> > > | 2/3 dos membros | súmula vinculante (art. 103-A) e modulação de efeitos (Lei 9.868, art. 27) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca os dois quóruns do controle: maioria absoluta é da reserva de plenário; 2/3 é da súmula vinculante e da modulação.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 103-A: "O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei." § 2º: "Sem prejuízo do que vier a ser estabelecido em lei, a aprovação, revisão ou cancelamento de súmula poderá ser provocada por aqueles que podem propor a ação direta de inconstitucionalidade."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]] (`MATERIAS/P1 - Direito Constitucional.md:2497`) · o art. 103-A não está na nota (sem grifo); candidato a `/triar-inbox` ou `/absorver-pdf`
+> > > **Fonte:** PDF `CF88_EC139` (pdf-md:2717 e 2721), CF, art. 103-A
+>
+> > [!question]- 08/11 18:18 · Direito Constitucional · Treino de ADI por omissão (estilo FCC, item ilustrativo, sem lastro de prova) — ADO: ao Legislativo só ciência, sem prazo; órgão administrativo tem 30 dias
+> > Em ação direta de inconstitucionalidade por omissão, o STF reconheceu duas omissões: (I) a do Congresso Nacional, que não editou a lei exigida pela Constituição; e (II) a de um Ministério, órgão administrativo, que não editou o regulamento necessário para tornar efetiva norma constitucional. Nesse caso,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">em I e em II, será fixado o prazo de trinta dias para suprir a omissão.</mark>
+> > (B) em I, o Congresso terá trinta dias para legislar; em II, será apenas dada ciência ao Ministério.
+> > (C) em I, o próprio STF editará a norma faltante; em II, o Ministério terá trinta dias.
+> > (D) em I, será dada ciência ao Congresso; em II, o Ministério terá noventa dias.
+> > (E) <mark style="background:#affad1">em I, será dada ciência ao Congresso para a adoção das providências necessárias, sem prazo fixado; em II, o Ministério terá trinta dias para fazê-lo.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O STF ==não pode mandar o Legislativo legislar== em prazo certo (separação de poderes): ao Poder competente ele só ==dá ciência==. O prazo de <span class="g-prazo">==trinta dias==</span> é exclusivo do ==órgão administrativo==.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Quem está omisso | Consequência |
+> > > | --- | --- |
+> > > | Poder Legislativo | ciência, sem prazo |
+> > > | Órgão administrativo | 30 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do mesmo dia (L4, acerto com chute): a FCC estende os 30 dias ao Congresso ou troca por 90 dias. O prazo só existe para o órgão administrativo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 103, § 2º: "Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:3000`) · grifei em vermelho "em se tratando de órgão administrativo, para fazê-lo em trinta dias" no texto literal (3009)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3009` e :3031 (CF, art. 103, § 2º)
+>
+> > [!question]- 08/11 18:13 · Direito Constitucional · Treino de classificações do controle (estilo FCC, item ilustrativo, sem lastro de prova) — difuso nasce nos EUA (Marbury v. Madison); concentrado é o modelo austríaco de Kelsen
+> > Sobre as formas e a origem do controle de constitucionalidade, está correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">O caso Marbury v. Madison (1803) consagrou a supremacia da Constituição e o controle judicial de constitucionalidade das leis.</mark>
+> > (B) O caso Marbury v. Madison consagrou o controle concentrado, exercido por tribunal constitucional situado fora do Poder Judiciário.
+> > (C) O controle preventivo nunca é exercido pelo Judiciário, nem mesmo em mandado de segurança de parlamentar contra vício no próprio processo legislativo.
+> > (D) No Brasil, o controle repressivo é sempre jurisdicional, sem nenhuma hipótese de controle repressivo político.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O controle difuso tem origem no modelo austríaco idealizado por Hans Kelsen.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Dois modelos, duas origens. O ==difuso== (qualquer juiz, no caso concreto) nasce nos ==EUA==, com ==Marbury v. Madison (1803)==, que firmou a ==supremacia da Constituição== e o poder do juiz de deixar de aplicar a lei contrária a ela. O ==concentrado== (um tribunal só, ação própria) é o modelo ==europeu/austríaco== de ==Hans Kelsen==. O Brasil combina os dois.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | | Difuso | Concentrado |
+> > > | --- | --- | --- |
+> > > | Origem | americana: Marbury v. Madison, 1803 | europeia/austríaca: Kelsen |
+> > > | Quem julga | qualquer juiz ou tribunal | um único órgão |
+> > > | Via | exceção/defesa (incidental) | ação (principal) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC cruza as duas origens: põe Kelsen no difuso ou Marbury no concentrado (caderno C04, Q15, alternativa D). Âncora: "Marbury" e "juiz americano" andam juntos com o caso concreto.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Não há dispositivo: é classificação doutrinária. A nota traz na tabela de classificações: "Origem histórica | Modelo americano (Marbury v. Madison, 1803) | Modelo europeu/austríaco (Hans Kelsen)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]] (`MATERIAS/P1 - Direito Constitucional.md:2966`) · grifei em vermelho "Modelo americano (Marbury v. Madison, 1803)" (2981)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2977-2985`
+>
+> > [!question]- 08/11 18:05 · Direito Constitucional · Treino de controle estadual (estilo FCC, item ilustrativo, sem lastro de prova) — representação de inconstitucionalidade: Constituição Estadual não pode dar a ação a um único órgão
+> > A Constituição Federal permite aos Estados instituir a representação de inconstitucionalidade (art. 125, § 2º). Sobre ela, está correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">tem por objeto leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, sendo vedado atribuir a legitimação para agir a um único órgão.</mark>
+> > (B) é julgada pelo Supremo Tribunal Federal, tendo como parâmetro a Constituição Federal.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a Constituição Estadual pode atribuir a legitimação para propô-la exclusivamente ao Procurador-Geral de Justiça.</mark>
+> > (D) tem por objeto apenas leis estaduais, ficando as municipais sujeitas só à ação direta de inconstitucionalidade no STF.
+> > (E) só pode ser proposta depois de julgada ação direta de inconstitucionalidade no STF sobre a mesma norma.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Cada Estado tem o seu "ADI estadual": a ==representação de inconstitucionalidade==, julgada pelo ==TJ==, que confronta lei ==estadual ou municipal== com a ==Constituição Estadual==. A CF faz uma exigência expressa: a legitimação tem de ser <span class="g-cond">==plural==</span>, é ==vedado entregá-la a um único órgão== (como só ao Procurador-Geral de Justiça).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | | ADI (federal) | Representação estadual |
+> > > | --- | --- | --- |
+> > > | Quem julga | STF | TJ |
+> > > | Parâmetro | CF | Constituição Estadual |
+> > > | Objeto | lei federal ou estadual | lei estadual ou municipal |
+> > > | Legitimados | rol do art. 103 | definidos pela CE, nunca um só órgão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC dá à CE liberdade para escolher "um" legitimado (o PGJ parece natural). A CF proíbe isso no próprio § 2º do art. 125.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 125, § 2º: "Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:3058`) · grifei em vermelho "vedada a atribuição da legitimação para agir a um único órgão" no texto literal (3063)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3061-3067` (CF, art. 125, § 2º; PDF `CF88_EC139`, pdf-md:3123)
+>
+> > [!question]- 08/11 18:05 · Direito Constitucional · Treino de controle difuso (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de plenário dispensada quando o STF ou o Plenário do tribunal já decidiu a questão
+> > Ao julgar uma apelação, a câmara de um Tribunal de Justiça conclui que uma lei estadual aplicável ao caso é incompatível com a Constituição Federal. O Plenário do STF já havia declarado, em julgamento anterior, a inconstitucionalidade dessa mesma lei. Nesse caso, a câmara
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">deve suspender o julgamento e remeter a questão ao órgão especial do Tribunal, mesmo havendo decisão do STF.</mark>
+> > (B) <mark style="background:#affad1">pode deixar de aplicar a lei sem submeter a questão ao Plenário ou ao órgão especial, porque já há pronunciamento do STF sobre ela.</mark>
+> > (C) só pode afastar a lei se declarar expressamente sua inconstitucionalidade, por maioria simples de seus membros.
+> > (D) pode afastar a incidência da lei no caso concreto, sem declará-la inconstitucional, sem que isso viole a reserva de plenário.
+> > (E) deve aguardar a resolução do Senado Federal que suspenda a execução da lei.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A reserva de plenário existe para que a turma não decida ==sozinha e pela primeira vez== que uma lei é inconstitucional. Se o ==STF== ou o ==Plenário/órgão especial do próprio tribunal== já firmou esse entendimento, a turma <span class="g-cond">==só replica a tese==</span> e ==dispensa== nova remessa. A remessa obrigatória vale quando a questão é ==nova== no tribunal.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação na turma | Precisa do Plenário? |
+> > > | --- | --- |
+> > > | Questão nova, vai declarar ou afastar a lei | sim (art. 97 e SV 10) |
+> > > | STF ou Plenário do tribunal já decidiu | não |
+> > > | Vai confirmar a constitucionalidade | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do mesmo dia (L1): o erro anterior foi achar a turma livre demais (SV 10); este, achá-la presa demais. A regra tem as duas pontas: precisa do Plenário na questão nova, dispensa quando já há decisão.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 97: "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público." A dispensa (pronunciamento anterior do STF ou do Plenário) está no resumo da nota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2987`) · a dispensa está só na lupa (2996), sem grifo
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2993-2996` (CF, art. 97)
+>
+> > [!question]- 08/11 17:45 · Direito Constitucional · Treino de controle difuso (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de plenário: turma que só afasta a lei também viola (SV 10); juiz singular está livre
+> > Quanto à cláusula de reserva de plenário, prevista no art. 97 da CF, que exige voto da maioria absoluta dos membros do tribunal (ou do órgão especial) para declarar a inconstitucionalidade de lei, está correto afirmar que
+> >
+> > (A) o juiz de primeiro grau também se submete a ela e não pode, sozinho, deixar de aplicar lei inconstitucional.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a turma do tribunal pode afastar a incidência da lei no caso concreto, desde que não declare expressamente sua inconstitucionalidade.</mark>
+> > (C) o quórum exigido é de dois terços dos membros do tribunal.
+> > (D) ela se aplica também à decisão que confirma a constitucionalidade da lei.
+> > (E) <mark style="background:#affad1">ela não se aplica ao juiz singular, que pode declarar a inconstitucionalidade no caso concreto, mas impede o órgão fracionário de fazê-lo sozinho.</mark>
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A reserva de plenário amarra só os ==tribunais==: o ==juiz singular== declara a inconstitucionalidade sozinho, no caso concreto. No tribunal, a ==turma ou câmara== (órgão fracionário) precisa levar a questão ao ==Plenário ou órgão especial==, que decide por <span class="g-num">==maioria absoluta==</span>. E não adianta "disfarçar": a turma que ==afasta a incidência== da lei sem declarar a inconstitucionalidade <span class="g-cond">==também viola==</span> a cláusula (==Súmula Vinculante 10==).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Quem decide | Pode afastar a lei sozinho? |
+> > > | --- | --- |
+> > > | Juiz singular (1º grau) | sim |
+> > > | Turma, câmara (órgão fracionário) | não, nem só afastando a incidência (SV 10) |
+> > > | Plenário ou órgão especial | sim, por maioria absoluta |
+> > > | Turma que confirma a constitucionalidade, ou repete tese já firmada pelo Plenário/STF | dispensa o Plenário |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC oferece a "saída" de não declarar expressamente: a turma apenas deixa de aplicar a lei. É exatamente o que a SV 10 proíbe.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 97: "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público." SV 10 (resumo da nota): viola a reserva de plenário a decisão de órgão fracionário que, embora não declare expressamente a inconstitucionalidade, afasta a incidência da norma.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2987`) · grifei em vermelho "maioria absoluta" no texto literal do art. 97 (2991); a SV 10 está só na lupa (2995), sem grifo
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2990-2996` (CF, art. 97; SV 10)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

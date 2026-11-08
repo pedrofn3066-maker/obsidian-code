@@ -8,6 +8,102 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Direito Constitucional · ISS: a lei complementar exclui a exportação de serviços, não o Senado (L6 da `/aula`, reincidência de 12/10)
+> **Explicação do Tutor:**
+> No ISS, a CF manda a ==lei complementar== fixar alíquotas ==máximas e mínimas==, ==excluir as exportações de serviços== e regular ==isenções==. O ==Senado== só entra no ==ICMS== (alíquotas por resolução).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Imposto | Quem regula a exportação/alíquota |
+> > | --- | --- |
+> > | ISS | lei complementar |
+> > | ICMS (alíquotas) | resolução do Senado |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · Súmula vinculante: 2/3 do STF, não maioria absoluta (L5 da `/aula`, chute)
+> **Explicação do Tutor:**
+> Súmula vinculante: <span class="g-num">==2/3 dos membros==</span>, ==de ofício ou por provocação==, após ==reiteradas decisões==, vale ==a partir da publicação==. ==Maioria absoluta== é o quórum da ==reserva de plenário==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quórum | Para quê |
+> > | --- | --- |
+> > | maioria absoluta | declarar inconstitucionalidade no tribunal |
+> > | 2/3 | súmula vinculante e modulação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · ADO: Legislativo só recebe ciência; 30 dias só para órgão administrativo (L5 da `/aula`, reincidência do dia)
+> **Explicação do Tutor:**
+> Na ==ADO==, o STF ==não fixa prazo ao Legislativo== (separação de poderes): só ==dá ciência==. O prazo de <span class="g-prazo">==30 dias==</span> é só do ==órgão administrativo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Omisso | Consequência |
+> > | --- | --- |
+> > | Legislativo | ciência, sem prazo |
+> > | Órgão administrativo | 30 dias |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · Origem dos modelos: difuso = EUA (Marbury), concentrado = Áustria (Kelsen) (L4 da `/aula`, chute)
+> **Explicação do Tutor:**
+> ==Difuso== nasce nos ==EUA== com ==Marbury v. Madison (1803)==: supremacia da Constituição e juiz que afasta a lei no caso concreto. ==Concentrado== é o modelo ==austríaco de Kelsen==: um tribunal só, ação própria. O Brasil usa os dois.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Difuso | Concentrado |
+> > | --- | --- | --- |
+> > | Origem | EUA, Marbury 1803 | Áustria, Kelsen |
+> > | Quem julga | qualquer juiz | um só órgão |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · Representação de inconstitucionalidade estadual: vedado legitimado único (L2 da `/aula`, chute)
+> **Explicação do Tutor:**
+> O "ADI estadual" é a ==representação de inconstitucionalidade==: ==TJ== julga lei ==estadual ou municipal== contra a ==Constituição Estadual==, e a CE <span class="g-cond">==não pode dar a ação a um único órgão==</span>.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ADI | Representação estadual |
+> > | --- | --- | --- |
+> > | Julga | STF | TJ |
+> > | Parâmetro | CF | CE |
+> > | Objeto | federal ou estadual | estadual ou municipal |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · Reserva de plenário dispensada quando STF ou Plenário já decidiu (L2 da `/aula`, reincidência do dia)
+> **Explicação do Tutor:**
+> A turma só precisa do ==Plenário== quando a questão é ==nova==. Se o ==STF== ou o ==Plenário do tribunal== já decidiu, ela <span class="g-cond">==replica a tese sem remeter==</span>. Na questão nova, nem ==afastar a incidência== pode (SV 10).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Plenário? |
+> > | --- | --- |
+> > | Questão nova | sim |
+> > | STF/Plenário já decidiu | não |
+> > | Confirma a constitucionalidade | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]]
+
+> [!question]- 08/11/2026 · Direito Constitucional · Reserva de plenário: juiz singular livre; turma não afasta a lei nem "sem declarar" (L1 da `/aula`, chute)
+> **Explicação do Tutor:**
+> A cláusula do art. 97 vale só para ==tribunais==. O ==juiz singular== declara sozinho no caso concreto. A ==turma== precisa do ==Plenário ou órgão especial==, por <span class="g-num">==maioria absoluta==</span>, e ==afastar a incidência== sem declarar <span class="g-cond">==também viola==</span> (==SV 10==).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | Afasta a lei sozinho? |
+> > | --- | --- |
+> > | Juiz singular | sim |
+> > | Turma ou câmara | não (SV 10) |
+> > | Plenário ou órgão especial | sim, maioria absoluta |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Direito Constitucional · Intervenção estadual em Município por ordem judicial: provoca o TJ, não o STF (R4 da `/revisao`, chute, reincidência)

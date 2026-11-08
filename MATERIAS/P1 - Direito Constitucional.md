@@ -2978,7 +2978,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 | --- | --- | --- |
 | Quem julga | **Qualquer** juiz ou tribunal, no caso concreto | Um **único** órgão (STF para lei federal/estadual × CF; TJ para lei estadual/municipal × Constituição Estadual) |
 | Via | **De exceção/defesa** (incidental — surge como fundamento, não como pedido) | **De ação** (principal — a própria inconstitucionalidade é o pedido) |
-| Origem histórica | Modelo **americano** (Marbury v. Madison, 1803) | Modelo **europeu/austríaco** (Hans Kelsen) |
+| Origem histórica | <mark style="background:rgba(255,0,0,0.25)">Modelo **americano** (Marbury v. Madison, 1803)</mark> | Modelo **europeu/austríaco** (Hans Kelsen) |
 | Efeito típico | **Inter partes** e, em regra, **ex tunc** | **Erga omnes** e, em regra, **ex tunc** |
 
 > [!tip]- Lupa: o Brasil é um sistema híbrido — e o que isso muda na prática
@@ -2988,7 +2988,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - [ ] status [dom:: 2] [peso:: 2]
 
 > [!quote]- Texto literal: art. 97 (Planalto)
-> Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
+> Art. 97. Somente pelo voto da <mark style="background:rgba(255,0,0,0.25)">maioria absoluta</mark> de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
 
 > [!tip]- Lupa: a "cláusula de reserva de plenário" — quem ela amarra e o que a burla
 > **A ideia em uma frase:** um **juiz singular** pode, sozinho, declarar a inconstitucionalidade de uma lei no caso concreto (controle difuso de 1º grau) — a reserva de plenário **não se aplica a ele**. Ela só amarra os **tribunais**: uma **turma, câmara ou órgão fracionário** de um tribunal **não pode**, por conta própria, declarar inconstitucionalidade — precisa levar a questão ao **Plenário** (ou ao **órgão especial**, nos tribunais grandes que o tenham) e obter **maioria absoluta**.
@@ -3006,7 +3006,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!quote]- Texto literal: art. 103, caput, incisos I a IX e §§ 1º a 3º (Planalto)
 > Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: I - o Presidente da República; II - a Mesa do Senado Federal; III - a Mesa da Câmara dos Deputados; IV - a Mesa de Assembleia Legislativa ou da Câmara Legislativa do Distrito Federal; V - o Governador de Estado ou do Distrito Federal; VI - o Procurador-Geral da República; VII - o Conselho Federal da Ordem dos Advogados do Brasil; VIII - partido político com representação no Congresso Nacional; IX - confederação sindical ou entidade de classe de âmbito nacional.
 > § 1º O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal.
-> § 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias.
+> § 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, <mark style="background:rgba(255,0,0,0.25)">em se tratando de órgão administrativo, para fazê-lo em trinta dias</mark>.
 > § 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
 
 > [!tip]- Lupa: legitimados universais × especiais, e por que a ADC "nasceu" separada
@@ -3060,7 +3060,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!quote]- Texto literal: art. 125, caput e § 2º (Planalto)
 > Art. 125. Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.
-> § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
+> § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, <mark style="background:rgba(255,0,0,0.25)">vedada a atribuição da legitimação para agir a um único órgão</mark>.
 
 > [!tip]- Lupa: o "ADI estadual" e o problema da norma repetida
 > **A ideia em uma frase:** cada Estado tem seu próprio controle concentrado — a **representação de inconstitucionalidade** (o nome popular "ADI estadual" não está na CF), julgada pelo **Tribunal de Justiça**, tendo como **parâmetro a Constituição Estadual** (não a Federal) e como objeto lei/ato normativo **estadual ou municipal**.
@@ -3197,7 +3197,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Como resolver:** art. 150, IV, fala em "tributo"; o STF estendeu a vedação às multas, sem tratá-las como tributo (art. 3º, CTN).
 
 **Imunidades do inciso VI — quatro grupos, dois regimes distintos:**
-- **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou com contraprestação/tarifa (§ 3º) — nem exonera o promitente comprador do imposto sobre o imóvel.
+- **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou <mark style="background:rgba(255,0,0,0.25)">com contraprestação/tarifa (§ 3º)</mark> — nem exonera o promitente comprador do imposto sobre o imóvel.
 - **Templos (b):** alcança as organizações assistenciais e beneficentes das próprias entidades religiosas desde a EC 132/2023.
 - **Subjetiva (c):** partidos políticos e suas fundações, entidades sindicais **dos trabalhadores** (não dos empregadores), instituições de educação e assistência social sem fins lucrativos — condicionada aos requisitos de lei (hoje, art. 14 do CTN: não distribuir patrimônio/renda, aplicar integralmente os recursos no País, manter escrituração regular).
 - **Só a finalidade essencial (§ 4º):** as imunidades das alíneas **"b" e "c"** (templos; partidos, sindicatos de trabalhadores, educação e assistência social) compreendem **somente** o patrimônio, a renda e os serviços **relacionados com as finalidades essenciais** da entidade. ⚠️ A alínea "a" (recíproca) tem regra própria nos §§ 2º e 3º; a banca troca "b" por "a" no § 4º.
@@ -3330,7 +3330,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 **ITBI (II):** fato gerador é a transmissão **inter vivos**, **onerosa**, de bem imóvel ou direito real sobre imóvel (exceto os de garantia, como hipoteca); **não incide** sobre a transmissão de bens incorporados ao patrimônio de PJ em realização de capital, nem sobre fusão/incorporação/cisão/extinção — **salvo** se a atividade preponderante do adquirente for compra e venda desses bens, locação ou arrendamento mercantil (§ 2º, I — a chamada imunidade condicionada à atividade). Sujeito ativo: **Município da situação do bem** (§ 2º, II) — mesmo que o negócio jurídico tenha sido celebrado em outro lugar.
 
-**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I), **exclui da incidência as exportações de serviços para o exterior** (§ 3º, II — ⚠️ aqui a exclusão não é imunidade direta da CF, como no ICMS e no IPI: a CF delega à LC) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
+**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I), <mark style="background:rgba(255,0,0,0.25)">**exclui da incidência as exportações de serviços para o exterior**</mark> (§ 3º, II — ⚠️ aqui a exclusão não é imunidade direta da CF, como no ICMS e no IPI: a CF delega à LC) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - IPTU (§ 1º, III): a base de cálculo pode ser atualizada pelo Poder Executivo, conforme critérios de lei municipal.

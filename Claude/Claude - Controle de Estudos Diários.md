@@ -53,6 +53,21 @@ tags:
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** NFSP abaixo da linha: dívida líquida que sobe é déficit (P8 da /slot).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+> * **Assunto:** Reserva de plenário: juiz singular livre; turma que só afasta a lei viola a SV 10 (L1 da /aula, Meta Guruja 13).
+> * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+> * **Assunto:** Reserva de plenário dispensada se STF/Plenário já decidiu; representação estadual sem legitimado único (L2 da /aula, Meta Guruja 13).
+> * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+> * **Assunto:** Origem dos modelos de controle: difuso nos EUA (Marbury), concentrado na Áustria (Kelsen) (L4 da /aula, Meta Guruja 13).
+> * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+> * **Assunto:** Súmula vinculante por 2/3; ADO: ciência ao Legislativo, 30 dias só ao órgão administrativo (L5 da /aula, Meta Guruja 13).
+> * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+> * **Assunto:** ISS: exclusão da exportação de serviços é da lei complementar, não do Senado (L6 da /aula, Meta Guruja 13).
+> * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
 
 > [!calendar]- 📅 07/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]

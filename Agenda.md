@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-07
+atualizado: 2026-11-08
 ---
 
 # Agenda
@@ -117,13 +117,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Direito Constitucional (tributário)
 
-**Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (bloco `12/10`, 6 entradas) · Temas: impostos dos Estados e Municípios, repartição de receitas, limitações do poder de tributar.
+**Treinado:** [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]], [[P1 - Direito Constitucional#Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)]], [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]], [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]], [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (blocos `12/10` e `08/11`)
 
 > [!todo] Próxima sessão
-> Lote misto com 3 pontos que eu **não lembrava**: quórum do Senado para alíquota máxima × mínima de ICMS, exportação de serviços no ISS (por lei complementar, não imunidade direta) e limite de 20% por unidade no repasse do IPI. Depois, imunidade recíproca de autarquia que cobra tarifa e o art. 150, § 4º (alíneas "b" e "c").
+> Abrir pelo **ISS**: a exclusão da exportação de serviços é da **lei complementar** (art. 156, § 3º, II), não do Senado nem imunidade direta (reincidência de 12/10, errado de novo em 08/11). Depois, o **§ 4º do art. 150** (alíneas **b e c**, não a), a **imunidade recíproca × tarifa** (§ 3º na letra; Tema 1140 no STF) e o **teto de 20%** do IPI-exportações (acerto frágil). Ainda **sem item**: Impostos da União (arts. 153 e 154) e o IBS (arts. 156-A e 156-B).
 
-> [!info]- Desempenho
-> Metade foi **lacuna de conteúdo** (marquei Errado em ponto que eu não lembrava) e metade foi aceitar generalização (capacidade contributiva só nos impostos pessoais, imunidade com tarifa).
+> [!info]- Desempenho (08/11, /aula, Meta Guruja 13)
+> **5 de 6** em 2 lotes da fila (L6 e L7; 1 item anulado por ambiguidade com o Tema 1140). Voltaram certos: capacidade contributiva em imposto real, Senado nas alíquotas máximas do ICMS, isenção heterônoma × tratado, anterioridades (IR e base do IPTU) e art. 152. O erro foi de **contaminação** (o Senado do ICMS passou para o ISS).
 
 ## Direito Tributário (CTN: Fiscalização e ISS)
 
@@ -336,3 +336,14 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 > [!info]- Desempenho (07/11, /aula S3)
 > **11 de 13** nos lotes da parte estadual (Lei 13.036 4/4, ADI 6.030 1/2, LC 160 em 3 lotes: 3/3, 3/3, 2/3, do iniciante ao avançado). Os 2 erros: **tese dividida** (ADI 6.030 vale para ST **e** DIFAL) e **duas regras somadas** (o art. 31-A da LC 87 afasta o § 2º-A da LC 160). Calibração da sessão S3 inteira: certeza 8/8, sem marca 6/8, chute 3/6; nenhuma ilusão de saber. Funcionou: subir de nível a cada lote limpo, até o avançado com casos combinados (Tema 817 + art. 1º + art. 5º, todos certos).
+
+## Direito Constitucional (Bloco D: Controle de Constitucionalidade)
+
+**Treinado:** [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (bloco `08/11`)
+
+> [!todo] Próxima sessão
+> Abrir pelos **números entre regras vizinhas**: na ADO, o órgão **administrativo** tem **30 dias** e o Legislativo só recebe **ciência**; a súmula vinculante exige **2/3** do STF (maioria absoluta é a reserva de plenário). Depois, os acertos frágeis (legitimado especial com pertinência temática, PGR ouvido na ADO, súmula vinculante provocada pelos legitimados da ADI). Para fechar o Bloco D falta **Finanças Públicas** (normas gerais e orçamentos, arts. 163 a 169), que ainda não teve item nesta meta.
+
+> [!info]- Desempenho (08/11, /aula, Meta Guruja 13)
+> **10 de 16** em 5 lotes (L1 a L5), estilo FCC, do iniciante ao intermediário. Padrões: **exceção esquecida** (dispensa do Plenário, legitimado único, SV 10), recuperada no L3 (4 de 4); **número trocado** entre regras vizinhas (30 dias da ADO, 2/3 da súmula), ainda aberto; **origem trocada** (Kelsen × Marbury), recuperada no L5 com certeza. Sem ilusão de saber; 4 acertos com chute. Grifos vermelhos na nota (art. 97, art. 103, § 2º, art. 125, § 2º e a origem do difuso). A nota não traz o art. 103-A (súmula vinculante).
+
