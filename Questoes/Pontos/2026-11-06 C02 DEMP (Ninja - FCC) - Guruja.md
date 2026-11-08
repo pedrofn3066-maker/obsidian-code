@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013332
-caderno: "C02. DEMP (Ninja - FCC) - Guruja"
+caderno: C02. DEMP (Ninja - FCC) - Guruja
 materia: Direito Empresarial
 banca: FCC
 questoes: 22
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C02 DEMP (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Empresarial/2026-11-06 C02 DEMP (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C02. DEMP (Ninja - FCC) - Guruja (06/11/2026)
 

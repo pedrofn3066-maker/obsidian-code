@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-10-28
 idCaderno: 107152267
-caderno: "C01. MACRO (Ninja - FCC) - Guruja"
+caderno: C01. MACRO (Ninja - FCC) - Guruja
 materia: Macro Economia
 banca: FCC
 questoes: 21
-nota_caderno: "[[Questoes/Cadernos/2026-10-28 C01 MACRO (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Macro Economia/2026-10-28 C01 MACRO (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. MACRO (Ninja - FCC) - Guruja (28/10/2026)
 

@@ -57,6 +57,63 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 08/11 · Direito Tributário · Treino de Jurisprudência em Matéria Tributária (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada: 60/100 com tributo vinculado, 20/30 sem tributo e com valor de operação
+> > Segundo o STF, sobre os tetos da multa isolada por descumprimento de obrigação acessória fixada em percentual, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">Com tributo vinculado, o teto é de 60% do tributo, chegando a 100% com agravantes. Sem tributo vinculado, mas com valor de operação vinculado, o teto é de 20% desse valor, chegando a 30% com agravantes.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Com tributo vinculado, o teto é de 20%, chegando a 30% com agravantes. Sem tributo, mas com valor de operação, é de 60%, chegando a 100%.</mark>
+> > (C) Com tributo vinculado, o teto é de 100% do tributo, chegando a 150% com agravantes.
+> > (D) Sem tributo vinculado, não há teto, ainda que haja valor de operação vinculado.
+> > (E) Com tributo vinculado, o teto é de 60% do tributo, e as agravantes não permitem majorá-lo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O teto maior acompanha a base menor: sobre o ==tributo vinculado==, até ==60%== (==100%== com agravantes); sobre o ==valor da operação== (que é bem maior que o tributo), só ==20%== (==30%== com agravantes).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa | Teto | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% | 100% |
+> > > | valor da operação (sem tributo vinculado) | 20% | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter os pares. Lembre: base grande (operação), percentual pequeno.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (STF): "Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar 60% do valor do tributo ou do crédito tributário vinculado (até 100% havendo circunstâncias agravantes). Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é 20% desse valor (até 30% com agravantes)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · reincidente (07/11 e 08/11, S1 acertado com chute) · grifei em vermelho "20%" (6766)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766`
+>
+> > [!question]- 08/11 · Direito Tributário · Treino de Jurisprudência em Matéria Tributária (estilo FCC, item ilustrativo, sem lastro de prova) — pedido de parcelamento, ainda que indeferido, interrompe a prescrição
+> > O crédito já está definitivamente constituído. O contribuinte pede parcelamento, e a Fazenda o indefere dois meses depois. Quanto à prescrição da ação de cobrança, é correto afirmar que ela
+> >
+> > (A) não foi afetada, pois só o parcelamento deferido interrompe a prescrição.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ficou suspensa durante a análise do pedido e retoma o curso do ponto em que parou.</mark>
+> > (C) foi interrompida apenas se o pedido veio acompanhado de garantia do débito.
+> > (D) deixou de correr, pois o pedido de parcelamento extingue o crédito.
+> > (E) <mark style="background:#affad1">foi interrompida pelo pedido, ainda que indeferido, por ser reconhecimento inequívoco do débito.</mark>
+> >
+> > **Marquei:** 🟥 B (certeza) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Pedir parcelamento é ==confessar a dívida==. Esse reconhecimento ==interrompe== a prescrição (o prazo de 5 anos ==zera e recomeça==), e o indeferimento não desfaz a confissão. Não é ==suspensão== (que congela e retoma de onde parou): suspensão é efeito do parcelamento ==concedido== sobre a exigibilidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar interrupção por suspensão. Pedido (mesmo negado) interrompe a prescrição; parcelamento deferido suspende a exigibilidade.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Súmula STJ nº 653: "O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional, pois caracteriza confissão extrajudicial do débito." CTN, art. 174, parágrafo único, IV: a prescrição se interrompe "por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6734`) · "ainda que indeferido" já estava em vermelho (erro de 07/11): reincidência
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Súmula 653 do STJ) e `:2018` (CTN, art. 174)
+
 ### 07/11
 
 > [!calendar]- 📅 07/11/2026 (5 dúvidas · clique para expandir)

@@ -1,0 +1,22 @@
+---
+tipo: pontos-tec
+data: 2026-11-08
+idCaderno: 108125026
+caderno: CONTABILIDADADE GERAL E AVANÇADA - Bloco X - CEBRASPE (Fiscal 4.0) VINTEUM
+materia: Contabilidade Geral
+banca: CEBRASPE
+questoes: 40
+nota_caderno: "[[Questoes/Cadernos/Contabilidade Geral/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco X - CEBRASPE (Fiscal 4.0) VINTEUM]]"
+---
+# Pontos cobrados — CONTABILIDADADE GERAL E AVANÇADA - Bloco X - CEBRASPE (Fiscal 4.0) VINTEUM (08/11/2026)
+
+Extraídos do caderno 108125026 pela `/absorver-caderno` em 08/11/2026. Caderno **todo sem resposta** e quase todo **sem gabarito do TEC** (baixado antes de resolver): o ponto foi tirado resolvendo pelo cofre (escolha do Pedro, 08/11/2026). Na coluna Gab., `cofre` = conferido na nota; `cálculo` = o ponto é a regra que decide a conta, sem resolver o número; `—` = não conferido. O gabarito do TEC, quando houver, entra no banco (`PY/pontos-banco.py`). Banca CEBRASPE: o ponto vale como conteúdo, mas todo item treinado sai em estilo FCC (regra 8). 40 questões, 6 pontos. Lastro = linhas de `MATERIAS/P2 - Contabilidade Avançada e de Custos.md` (ou da P1, quando indicado). Sem texto de questão do TEC.
+
+| # | Heading | Ponto cobrado | Detalhe que a banca troca | Vezes | Pedro | Gab. | Ref. TEC | Lastro |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [[P2 - Contabilidade Avançada e de Custos#As três atividades]] | **Classificar na DFC:** amortização de empréstimo e emissão de ações = financiamento; concessão e recebimento de empréstimo a terceiros, compra e venda de imobilizado e intangível = investimento (exceto para quem tem imóvel como estoque); pagamento a fornecedores = operacional; operacional ligada à atividade principal. | Amortização como operacional; concessão de empréstimo como financiamento; compra de imóvel sempre investimento. | 12 | sem resposta | cofre (C/E) | #3400404 #3314940 #3296040 #3681106 #2924795 #3084024 #3046962 #2777027 #2924739 #2722933 #3039410 #3495942 | 3744-3806 |
+| 2 | [[P2 - Contabilidade Avançada e de Custos#Método direto × indireto]] | **Método indireto:** ajusta o lucro por itens que não afetam caixa (depreciação, perda cambial não realizada, REP negativo somam) e pela variação do capital de giro; obrigatória a conciliação do lucro com o caixa operacional. | Subtrair a depreciação; somar REP positivo. | 5 | sem resposta | cofre (C/E) | #3830919 #3883238 #3454096 #2270056 #3599068 | 3807-3857 |
+| 3 | [[P2 - Contabilidade Avançada e de Custos#- Disponibilidades;]] | **Equivalentes de caixa:** aplicações de curto prazo, alta liquidez, prontamente conversíveis em montante conhecido e risco insignificante de mudança de valor (em regra, vencimento até 3 meses); movimentos entre itens de caixa e equivalentes não são fluxos. | "Todas as aplicações de curto prazo"; baixo risco (em vez de insignificante); movimentação interna como fluxo. | 5 | sem resposta | cofre (C/E) | #3474835 #3373179 #3493821 #3385414 #3101821 | 1047 (definição na nota de DFC, 3726) |
+| 4 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)]] | **Obrigatoriedade e apresentação:** DFC dispensada para companhia **fechada** com PL abaixo de R$ 2 milhões (não aberta); fluxos de terceiros (aluguel repassado) podem ir em base líquida. | Dispensa para companhia aberta; base líquida proibida sempre. | 4 | sem resposta | cofre (C/E) | #2777024 #2777026 #3454079 #3039478 | 3726-3744 |
+| 5 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);]] | **DVA:** obrigatória para companhia aberta; valor adicionado inclui o recebido em transferência (não só o criado pela empresa); bruto × líquido difere pelas retenções (depreciação, amortização, exaustão); distribuição obrigatória em pessoal, impostos, capital de terceiros e capital próprio (inclui lucros retidos); soma das DVAs aproxima o PIB. | DVA só com riqueza criada; "riqueza recebida distribuída só a sócios"; capital próprio fora da distribuição. | 13 | sem resposta | cofre (C/E) | #3831179 #3446254 #3495944 #3314939 #3251798 #3320262 #3373175 #3008772 #2590419 #2270057 #1937400 #1784232 #1813328 | 3552-3614 |
+| 6 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] | **Objetivo de cada demonstração:** a DRE mostra o desempenho (receitas e despesas); riqueza gerada e distribuída é da DVA. | Atribuir à DRE o papel da DVA. | 1 | sem resposta | cofre: Errado | #3251798 | 3478 |

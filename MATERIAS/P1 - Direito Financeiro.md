@@ -955,7 +955,7 @@ A despesa percorre: <mark>fixação</mark> (na LOA) → <mark>empenho</mark> →
 
 **Empenho: compromisso orçamentário, não financeiro** (TEC Estágios, p. 3–4). O empenho é o primeiro estágio da execução e **compromete a dotação**: garante ao fornecedor que, se cumprir o contratado, o orçamento já reservou o recurso. Só é feito por autoridade competente (em geral o ordenador de despesas, ou por delegação).
 
-O art. 58 fala em obrigação "pendente ou não de implemento de condição". O implemento de condição é o estágio da **liquidação** (o credor cumpriu). Por isso <mark>o empenho não gera, por si só, obrigação financeira de pagamento</mark>: "obrigação de pagamento" é o **compromisso orçamentário**. Se o credor não cumpre, o empenho é anulado e o saldo pode ser usado depois, sem prejuízo ao poder público.
+O art. 58 fala em obrigação "pendente ou não de implemento de condição". O implemento de condição é o estágio da **liquidação** (o credor cumpriu). Por isso <mark style="background:rgba(255,0,0,0.25)">o empenho não gera, por si só, obrigação financeira de pagamento</mark>: "obrigação de pagamento" é o **compromisso orçamentário**. Se o credor não cumpre, o empenho é anulado e o saldo pode ser usado depois, sem prejuízo ao poder público.
 
 O empenho gera **passivo financeiro** (art. 105, § 3º, da Lei 4.320: dívidas fundadas e outros pagamentos que independam de autorização orçamentária), usado no cálculo do superávit financeiro. É obrigação **orçamentária**, não obrigação financeira (passivo patrimonial).
 

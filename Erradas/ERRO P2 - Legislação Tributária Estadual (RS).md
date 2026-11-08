@@ -32,6 +32,121 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 08/11 · Legislação Tributária Estadual (RS) · Treino de fato gerador do ITCD e lançamento do IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — IPVA de veículo novo se considera lançado no dia do registro; usufruto com acrescer é doação na morte de um usufrutuário
+> > Sobre o momento em que se consideram ocorridos o fato gerador do ITCD e o lançamento do IPVA no Rio Grande do Sul, é correto afirmar:
+> >
+> > (A) Na doação por antecipação da legítima, o fato gerador do ITCD ocorre na data da escritura de doação.
+> > (B) O IPVA do veículo usado registrado no Estado considera-se lançado na data do licenciamento anual.
+> > (C) Na substituição de fideicomisso, a morte do fiduciário é fato gerador do ITCD por doação.
+> > (D) <mark style="background:#affad1">O IPVA do veículo novo considera-se lançado, e o sujeito passivo notificado, no dia do registro no órgão competente.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No usufruto simultâneo com direito de acrescer ao sobrevivente, o fato gerador do ITCD ocorre na instituição do usufruto.</mark>
+> >
+> > **Marquei:** 🟥 E (certeza) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Duas regras. ==IPVA==: o novo considera-se ==lançado e notificado no dia do registro== no órgão competente; o usado, em ==1º de janeiro==, com a tabela publicada no Diário Oficial. ==ITCD== no usufruto simultâneo com ==direito de acrescer==: a doação ao sobrevivente acontece quando ==morre um dos usufrutuários== (é aí que a parte dele cresce), não na instituição. A instituição é o fato gerador do ==usufruto convencional== comum.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Momento |
+> > > | --- | --- |
+> > > | IPVA, veículo novo | dia do registro |
+> > > | IPVA, veículo usado | 1º de janeiro (tabela publicada) |
+> > > | ITCD, usufruto convencional | instituição |
+> > > | ITCD, usufruto simultâneo com acrescer | morte de um dos usufrutuários |
+> > > | ITCD, antecipação da legítima | partilha do bem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A instituição do usufruto é fato gerador de doação, mas do usufruto convencional; com direito de acrescer, o acréscimo só nasce com a morte. Ilusão de saber: marcou com certeza. Reincidente (04/11).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17-A: "O IPVA considera-se lançado e o sujeito passivo notificado: I - em relação aos veículos novos e aos importados do exterior pelo consumidor, no dia em que for efetivado o registro pelo proprietário ou em seu nome no órgão público competente; II - em relação aos veículos usados registrados no Estado, no dia 1.º de janeiro de cada ano, mediante publicação, no Diário Oficial do Estado, da tabela relativa à base de cálculo do imposto." Lei 8.821/89, art. 4º, II: na doação, "a) na data da instituição do usufruto convencional; [...] c) na data da partilha de bem por antecipação da legítima; d) na data da morte de um dos usufrutuários, no caso de usufruto simultâneo em que tenha sido estipulado o direito de acrescer ao usufrutuário sobrevivente".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8026` e literal `:8094-8098`) e [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`:6305` e literal `:6356-6362`) · grifei em vermelho "no dia do registro no órgão competente" (8026) e "no dia em que for efetivado o registro" (8096); o usufruto com acrescer já estava em vermelho
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8026`, `:8094-8098` (Lei 6.537/73, art. 17-A, p. 14) e `:6305`, `:6356-6362` (Lei 8.821/89, art. 4º, p. 2)
+>
+> > [!question]- 08/11 · Legislação Tributária Estadual (RS) · Treino de isenções do IPVA (estilo FCC, item ilustrativo, sem lastro de prova) — sem direito adquirido: com prova falsa, o IPVA é devido desde a aquisição
+> > O proprietário de um veículo teve reconhecida a isenção do IPVA. Depois, apurou-se que ele havia apresentado prova falsa para obtê-la. Pela legislação gaúcha do IPVA, é correto afirmar:
+> >
+> > (A) A isenção reconhecida gera direito adquirido, e o imposto só é devido a partir da apuração da fraude.
+> > (B) O imposto é devido a partir do exercício seguinte ao da apuração.
+> > (C) <mark style="background:#affad1">O reconhecimento não gera direito adquirido, e o imposto é devido desde a aquisição do veículo.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O imposto é devido desde a data em que a isenção foi reconhecida.</mark>
+> > (E) Cabe apenas multa formal, e a isenção fica mantida até o fim do exercício.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O reconhecimento da isenção ==não gera direito adquirido==. Com ==prova falsa==, o benefício nunca valeu: o IPVA é devido ==desde a aquisição== do veículo, não desde o reconhecimento. Se o problema for ==deixar de usar== o veículo para o fim do benefício, aí o imposto é devido ==desde que deixou de usar==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Causa | IPVA devido desde |
+> > > | --- | --- |
+> > > | prova falsa | a aquisição |
+> > > | deixou de usar para o fim do benefício | quando deixou de usar |
+> > > | (ITCD, mesmo instituto) prova falsa | a transmissão ou doação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr o marco no reconhecimento: com prova falsa o vício é de origem, e o imposto retroage à aquisição. Reincidente (04/11).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Dec. 32.144/85, art. 5º (como resumido no cofre): o reconhecimento da exoneração (imunidade ou isenção) não gera direito adquirido, tornando-se devido o imposto desde a aquisição, se apurado que o beneficiado prestou prova falsa, ou, se for o caso, desde que deixou de usar o veículo para os fins que lhe asseguraram o benefício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9594`) · "desde a aquisição" já estava em vermelho (04/11): reincidência
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:9594` (Dec. 32.144/85, art. 5º, p. 5)
+>
+> > [!question]- 08/11 · Legislação Tributária Estadual (RS) · Treino de lançamento na Lei 6.537/73 (estilo FCC, item ilustrativo, sem lastro de prova) — valor declarado em guia não é impugnável; erro de fato corrige até a certidão ir para execução
+> > Um contribuinte declarou o ICMS mensal em guia informativa e agora quer discutir o valor que ele mesmo declarou. Pela Lei 6.537/73, é correto afirmar:
+> >
+> > (A) Ele pode impugnar o valor declarado em 30 dias da entrega da guia.
+> > (B) Ele só pode impugnar o valor declarado se alegar erro de direito.
+> > (C) O valor declarado é impugnável, desde que ainda não tenha sido inscrito em Dívida Ativa.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O erro de fato na guia só pode ser corrigido até a inscrição em Dívida Ativa.</mark>
+> > (E) <mark style="background:#affad1">O valor declarado não é impugnável, mas o erro de fato na guia pode ser corrigido até o encaminhamento da certidão de Dívida Ativa para execução.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O que o contribuinte ==declarou ele mesmo não se impugna==: guia informativa e termo de confissão já ==dispensam o Auto de Lançamento== e não abrem litígio. A saída para ==erro de fato== no preenchimento é ==corrigir==, demonstrando o erro à administração, e o prazo vai ==até o encaminhamento da certidão da Dívida Ativa para a ação executiva==, não até a inscrição.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o marco: inscrição em Dívida Ativa (antes) × encaminhamento da certidão para execução (depois, o certo).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17, § 4º: "O valor do tributo declarado em guia informativa ou apresentado em termo de confissão de dívida não será objeto de impugnação." § 5º: "Na hipótese de erro de fato no preenchimento de guia informativa referida nos incisos II ou III, o sujeito passivo poderá, até o encaminhamento da certidão da Dívida Ativa para propositura da ação executiva, corrigi-lo, demonstrando à administração tributária estadual o erro cometido."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8025` e literal `:8082-8084`) · reincidente (05/11 e 06/11) · grifei em vermelho "até o encaminhamento da certidão de Dívida Ativa para execução" (8025) e "até o encaminhamento da certidão da Dívida Ativa para propositura da ação executiva" (8084)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8025` (art. 17, §§ 4º e 5º, p. 13-14) e `:8082-8084`
+>
+> > [!question]- 08/11 · Legislação Tributária Estadual (RS) · Treino de ITCD (estilo FCC, item ilustrativo, sem lastro de prova) — UPF-RS: vencido usa o vencimento, não vencido usa o pagamento, pago em 30 dias da avaliação não se ajusta
+> > No ITCD gaúcho, o valor apurado na avaliação é corrigido pela UPF-RS. Assinale a correta:
+> >
+> > (A) Se o imposto está vencido e não foi pago, usa-se a UPF-RS da data do pagamento.
+> > (B) Se o imposto não está vencido, usa-se a UPF-RS da data do vencimento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Se o imposto não está vencido e foi pago em 30 dias da avaliação, corrige-se pela UPF-RS da data do pagamento.</mark>
+> > (D) <mark style="background:#affad1">Se o imposto está vencido e não foi pago, usa-se a UPF-RS da data do vencimento, com os acréscimos da Lei 6.537/73.</mark>
+> > (E) Se o imposto está vencido, usa-se a UPF-RS da data da avaliação, sem acréscimos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ajuste leva o valor da avaliação até uma data: ==vencido e não pago → data do vencimento== (dali em diante, acréscimos da Lei 6.537); ==não vencido → data do pagamento==. Exceção: o não vencido ==pago em 30 dias da avaliação não passa por ajuste nenhum==.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a regra geral (data do pagamento) justamente à exceção dos 30 dias, onde não há ajuste. Reincidência do erro de 07/11.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.821/89, art. 13: o valor "será ajustado monetariamente, dividindo-se [...] pelo valor da UPF-RS vigente na data da avaliação e, a seguir, multiplicando-se o resultado pelo valor da UPF-RS vigente na data: I - do vencimento, na hipótese de imposto vencido e não pago, devendo, a partir dessa data, aplicar-se os acréscimos legais previstos na Lei nº 6.537 [...]; II - do pagamento, na hipótese de imposto não vencido. § 1º - O disposto no 'caput' não se aplica na hipótese de imposto não vencido pago no prazo de trinta dias contados da data da avaliação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6906` e literal `:6922-6928`) · trechos já em vermelho desde 07/11: reincidência
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6906` e `:6922-6928` (art. 13 e § 1º)
+
 ### 07/11
 
 > [!calendar]- 📅 07/11/2026 (4 dúvidas · clique para expandir)
@@ -2351,6 +2466,9 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
+> >
+> >
+> >
 > >
 > >
 > >

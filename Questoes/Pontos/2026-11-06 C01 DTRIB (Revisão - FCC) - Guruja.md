@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 107966918
-caderno: "C01. DTRIB (Revisão - FCC) - Guruja"
+caderno: C01. DTRIB (Revisão - FCC) - Guruja
 materia: Direito Tributário
 banca: FCC
 questoes: 17
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C01 DTRIB (Revisão - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Tributário/2026-11-06 C01 DTRIB (Revisão - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. DTRIB (Revisão - FCC) - Guruja (06/11/2026)
 

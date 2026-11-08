@@ -28,6 +28,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · Direito Financeiro · Treino de estágios da despesa, combinado com o Balanço Orçamentário (estilo FCC, item ilustrativo, sem lastro de prova) — o empenho não gera, por si só, obrigação financeira
+> > No exercício, um município empenhou R$ 500 mil, liquidou R$ 420 mil e pagou R$ 380 mil dessas despesas; pagou também R$ 50 mil de restos a pagar de exercícios anteriores (exemplo ilustrativo). Sobre a execução da despesa e o Balanço Orçamentário, é correto afirmar:
+> >
+> > (A) A despesa executada no Balanço Orçamentário é de R$ 420 mil, o valor liquidado.
+> > (B) As Despesas Pagas do Balanço Orçamentário somam R$ 430 mil, já incluídos os restos a pagar.
+> > (C) O pagamento pode anteceder a liquidação, desde que a despesa esteja empenhada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O empenho, por si só, gera para o município obrigação financeira de pagar o credor.</mark>
+> > (E) <mark style="background:#affad1">A despesa executada é de R$ 500 mil, o valor empenhado, e as Despesas Pagas somam R$ 380 mil, sem os restos a pagar.</mark>
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O empenho é ==compromisso orçamentário==: reserva a dotação, mas ==não gera, por si só, obrigação financeira==. A obrigação de pagar nasce quando o credor cumpre (==liquidação==), e o ==pagamento só vem depois da liquidação==. A alternativa certa (E) é do Balanço Orçamentário: veja a entrada de 08/11 em [[ERRO CASP#08/11]].
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Estágio | O que faz |
+> > > | --- | --- |
+> > > | empenho | compromete a dotação (orçamentário) |
+> > > | liquidação | verifica o direito do credor (nasce a obrigação de pagar) |
+> > > | pagamento | só após a regular liquidação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Obrigação de pagamento" no art. 58 é compromisso orçamentário, pendente do implemento de condição, e não dívida financeira já exigível.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 4.320/64, art. 58: "O empenho de despesa é o ato emanado de autoridade competente que cria para o Estado obrigação de pagamento pendente ou não de implemento de condição." Art. 62: "O pagamento da despesa só será efetuado quando ordenado após sua regular liquidação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Financeiro#Estágios da despesa]] (`MATERIAS/P1 - Direito Financeiro.md:927-933` e `:958`) · grifei em vermelho "o empenho não gera, por si só, obrigação financeira de pagamento" (958)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Financeiro.md:929-933` (Lei 4.320, arts. 58 a 65, p. 24-25) e `:958-960` (TEC Estágios, p. 3-4)
+
 ### 01/11
 
 > [!calendar]- 📅 01/11/2026 (3 dúvidas · clique para expandir)

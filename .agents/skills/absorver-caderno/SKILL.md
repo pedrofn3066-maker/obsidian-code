@@ -23,7 +23,7 @@ Reaproveita em vez de repetir: **estilo FCC, enunciado curto, regra do endereço
 
 ## Passo 0b — guardar o caderno inteiro
 
-Sem pedir aprovação (é cópia, não redação): `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"`. Grava `Questoes/Cadernos/AAAA-MM-DD <Caderno>.md` com **todas** as questões (também as acertadas e anuladas), por assunto: enunciado, alternativas, gabarito ✅, o que ele marcou e o comentário do TEC recolhido. Regerar sobrescreve; não edite a nota à mão. JSON `parcial`: grave mesmo assim e diga quantas faltaram.
+Sem pedir aprovação (é cópia, não redação): `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"`. Grava `Questoes/Cadernos/<Matéria>/AAAA-MM-DD <Caderno>.md` (subpasta por matéria desde 08/11/2026; o `nota_caderno:` da nota de pontos leva esse caminho completo) com **todas** as questões (também as acertadas e anuladas), por assunto: enunciado, alternativas, gabarito ✅, o que ele marcou e o comentário do TEC recolhido. Regerar sobrescreve; não edite a nota à mão. JSON `parcial`: grave mesmo assim e diga quantas faltaram.
 
 **Concluído** quando o script disse `gravado` e o número de questões bate com o `total` do JSON.
 

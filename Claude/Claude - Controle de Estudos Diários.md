@@ -16,6 +16,44 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 08/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Súmula 653: pedido de parcelamento, mesmo indeferido, interrompe a prescrição (R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** ITCD: UPF-RS do vencimento, do pagamento ou sem ajuste em 30 dias da avaliação (R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** CPC 32: provisão dedutível só quando paga gera ativo fiscal diferido, não passivo (R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: ativo imobilizado sem programa de conformidade, 60 dias (R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Multa isolada: 60/100 sobre o tributo, 20/30 sobre a operação (R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Financeiro|P1 - Direito Financeiro]]
+>   * **Assunto:** Empenho não gera, por si só, obrigação financeira; pagamento após a liquidação (R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Financeiro (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Balanço Orçamentário: executada é a empenhada; Despesas Pagas sem restos a pagar (R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Guia informativa: valor não impugnável; erro de fato corrige até a certidão ir para execução (P1 da /slot).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** IPVA de veículo novo lançado no registro; usufruto com acrescer na morte de um usufrutuário (P2 da /slot).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** IPVA: isenção sem direito adquirido, prova falsa devida desde a aquisição (P2 da /slot).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Penal|P1 - Direito Penal]]
+>   * **Assunto:** Concurso formal impróprio: desígnios autônomos somam as penas (P4 da /slot).
+>   * **Ação:** Salvo em Claude - P1 - Direito Penal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
+>   * **Assunto:** NFSP abaixo da linha: dívida líquida que sobe é déficit (P8 da /slot).
+>   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+
 > [!calendar]- 📅 07/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
 >   * **Assunto:** LC 160 na transição do IBS: benefícios caem com as alíquotas (art. 31-A da LC 87), sem a redução de 20% do § 2º-A (L7 da /aula S3).

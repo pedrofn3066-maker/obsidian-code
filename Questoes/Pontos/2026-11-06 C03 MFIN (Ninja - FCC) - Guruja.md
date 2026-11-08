@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013360
-caderno: "C03. MFIN (Ninja - FCC) - Guruja"
+caderno: C03. MFIN (Ninja - FCC) - Guruja
 materia: Matemática Financeira
 banca: FCC
 questoes: 15
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C03 MFIN (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Matemática Financeira/2026-11-06 C03 MFIN (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C03. MFIN (Ninja - FCC) - Guruja (06/11/2026)
 

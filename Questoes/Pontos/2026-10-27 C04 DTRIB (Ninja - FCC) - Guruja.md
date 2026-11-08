@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-10-27
 idCaderno: 107033541
-caderno: "C04. DTRIB (Ninja - FCC) - Guruja"
+caderno: C04. DTRIB (Ninja - FCC) - Guruja
 materia: Direito Tributário
 banca: FCC
 questoes: 20
-nota_caderno: "[[Questoes/Cadernos/2026-10-27 C04 DTRIB (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Tributário/2026-10-27 C04 DTRIB (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C04. DTRIB (Ninja - FCC) - Guruja (27/10/2026)
 

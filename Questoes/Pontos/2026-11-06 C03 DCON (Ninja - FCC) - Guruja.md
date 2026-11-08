@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013284
-caderno: "C03. DCON (Ninja - FCC) - Guruja"
+caderno: C03. DCON (Ninja - FCC) - Guruja
 materia: Direito Constitucional
 banca: FCC
 questoes: 24
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C03 DCON (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Constitucional/2026-11-06 C03 DCON (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C03. DCON (Ninja - FCC) - Guruja (06/11/2026)
 

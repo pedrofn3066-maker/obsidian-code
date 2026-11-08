@@ -38,6 +38,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · Reforma Tributária · Treino de ressarcimento na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — crédito do ativo imobilizado, sem programa de conformidade: 60 dias
+> > Pela LC 214/2025, um contribuinte pede ressarcimento de crédito de IBS e CBS relativo a bens incorporados ao ativo imobilizado. Ele não participa de programa de conformidade. O prazo para a administração apreciar o pedido é de até
+> >
+> > (A) 30 dias.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">180 dias.</mark>
+> > (C) <mark style="background:#affad1">60 dias.</mark>
+> > (D) 15 dias.
+> > (E) 360 dias.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Crédito de ==ativo imobilizado== é uma das hipóteses do ==art. 40== (a outra é o pedido de até ==150% da média== mensal dos 24 meses). Quem cai no art. 40 tem prazo curto: ==30 dias== com programa de conformidade, ==60 dias== sem ele. Os ==180 dias== são só para os ==demais casos==, fora do art. 40.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Prazo |
+> > > | --- | --- |
+> > > | art. 40 + programa de conformidade | 30 dias |
+> > > | art. 40 sem programa (ex.: ativo imobilizado) | 60 dias |
+> > > | demais casos | 180 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sem programa de conformidade não quer dizer 180 dias: antes, veja se o pedido cai no art. 40 (ativo imobilizado ou até 150% da média).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 39, § 3º e art. 40 (como resumido no cofre): prazo de até 30 dias para contribuintes em programas de conformidade que atendam ao art. 40; até 60 dias para pedidos que atendam ao art. 40, salvo o caso anterior; até 180 dias nos demais casos. Art. 40: aplicam-se os prazos de 30 e 60 dias (I) aos créditos de bens e serviços incorporados ao ativo imobilizado; (II) aos pedidos de valor igual ou inferior a 150% do valor médio mensal [...] dos 24 meses anteriores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1497-1500` e `:1505`) · grifei em vermelho "ativo imobilizado" (1505)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1497-1505` (Resumo LC 214 Tít. I, p. 52–53)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (8 dúvidas · clique para expandir)

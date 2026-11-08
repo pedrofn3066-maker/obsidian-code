@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-04
 idCaderno: 107825669
-caderno: "C01. MICRO (Ninja - FCC) - Guruja"
+caderno: C01. MICRO (Ninja - FCC) - Guruja
 materia: Micro e Finanças Públicas
 banca: FCC
 questoes: 21
-nota_caderno: "[[Questoes/Cadernos/2026-11-04 C01 MICRO (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Micro e Finanças Públicas/2026-11-04 C01 MICRO (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. MICRO (Ninja - FCC) - Guruja (04/11/2026)
 

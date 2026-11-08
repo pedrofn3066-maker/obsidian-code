@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Grava o caderno inteiro do TEC (JSON do favorito 📚) como nota em Questoes/Cadernos/,
+Grava o caderno inteiro do TEC (JSON do favorito 📚) como nota em Questoes/Cadernos/<Matéria>/,
 para a /absorver-caderno montar itens combinados a partir dele. Todas as questões
 entram (errou, sem resposta, acertou, anulada), agrupadas por assunto, com enunciado,
 alternativas, gabarito, o que o Pedro marcou e o comentário do TEC recolhido.
@@ -88,16 +88,18 @@ def main():
     bruto = json.loads(Path(caminho).read_text(encoding="utf-8"))
     id_cad = bruto.get("idCaderno") if isinstance(bruto, dict) else None
     iso = data_iso(data)
-    destino = PASTA / f"{iso} {nome_arquivo(nome)}.md"
+    materia = a.materia or (Counter(q.get("materia") for q in questoes).most_common(1) or [(None,)])[0][0]
+    # desde 08/11/2026 uma subpasta por matéria (Questoes/Cadernos/<Matéria>/)
+    pasta = PASTA / (materia or "Sem matéria")
+    destino = pasta / f"{iso} {nome_arquivo(nome)}.md"
     # nota de pontos já gravada para o mesmo idCaderno manda no nome (as duas andam juntas)
     for p in Path("Questoes/Pontos").glob("*.md"):
         if id_cad and re.search(rf"^idCaderno:\s*{id_cad}\s*$", p.read_text(encoding="utf-8")[:600], re.M):
-            destino = PASTA / p.name
+            destino = pasta / p.name
             break
     pontos = Path("Questoes/Pontos") / destino.name
     status = Counter(ROTULO.get(q.get("status"), q.get("status")) for q in questoes)
     bancas = Counter(q.get("banca") for q in questoes)
-    materia = a.materia or (Counter(q.get("materia") for q in questoes).most_common(1) or [(None,)])[0][0]
 
     grupos = defaultdict(list)
     for q in questoes:
@@ -130,7 +132,7 @@ def main():
           + (" — PARCIAL" if parcial else ""))
     if a.seco:
         return
-    PASTA.mkdir(parents=True, exist_ok=True)
+    pasta.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8")
     print("gravado")
 

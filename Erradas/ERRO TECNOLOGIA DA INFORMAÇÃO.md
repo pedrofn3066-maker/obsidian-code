@@ -45,7 +45,7 @@ tags:
 > >
 > > > [!info]- 🔗 Na matéria
 > > > [[P2 - Tecnologia da Informação#BACKUP]]
-> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:343` · caderno [[Questoes/Cadernos/2026-08-17 C01.TINFO -SGE- (Ninja) - Guruja]] Q19 (#2274851). Sem PDF-fonte achado: baseado na nota. O lastro é a nota, não a questão.
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:343` · caderno [[Questoes/Cadernos/Tecnologia da Informação/2026-08-17 C01.TINFO -SGE- (Ninja) - Guruja]] Q19 (#2274851). Sem PDF-fonte achado: baseado na nota. O lastro é a nota, não a questão.
 >
 > > [!question]- 06/11 (mesma captura, sem hora registrada) · Tecnologia da Informação · CEBRASPE (INPI, 2024, #2796917) — Malware, ransomware e spyware são ameaças, não vulnerabilidades
 > > Julgue o próximo item, relativo a conceitos de ameaça, vulnerabilidade e impacto em sistemas de informação. São exemplos de vulnerabilidade em segurança da informação nas empresas públicas brasileiras: falhas humanas; malware; ransomware e spyware.

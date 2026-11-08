@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Reforma Tributária · Ressarcimento: ativo imobilizado sem programa de conformidade = 60 dias (R4 da /revisao)
+> **Explicação do Tutor:**
+> O ==art. 40== tira dois casos da fila longa: ==ativo imobilizado== e pedido de até ==150% da média==. Neles, ==30 dias== com programa de conformidade e ==60 dias== sem programa. ==180 dias== é só para quem fica fora do art. 40.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pedido | Prazo |
+> > | --- | --- |
+> > | art. 40 + conformidade | 30 |
+> > | art. 40 sem conformidade | 60 |
+> > | demais | 180 |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Reforma Tributária · Ressarcimento: sem conformidade e sem art. 40, 180 dias (R6 da `/revisao`, ilusão de saber)

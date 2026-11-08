@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-01
 idCaderno: 101518307
-caderno: "C02. RETRI (Ninja) - Guruja"
+caderno: C02. RETRI (Ninja) - Guruja
 materia: Reforma Tributária
 banca: FCC
 questoes: 28
-nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 RETRI (Ninja) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Reforma Tributária/2026-11-01 C02 RETRI (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C02. RETRI (Ninja) - Guruja (22/08/2026)
 

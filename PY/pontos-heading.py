@@ -99,7 +99,7 @@ def achar_caderno(idc, nome):
     if nome and (CADERNOS / f"{nome}.md").exists():
         return CADERNOS / f"{nome}.md"
     if idc:
-        for c in CADERNOS.glob("*.md"):
+        for c in CADERNOS.rglob("*.md"):
             if re.search(rf"^idCaderno: {idc}$", c.read_text(encoding="utf-8"), re.M):
                 return c
     return None

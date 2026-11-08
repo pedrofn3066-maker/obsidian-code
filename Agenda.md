@@ -60,7 +60,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Direito Administrativo (Lei 14.133, licitações e contratação direta)
 
-**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (blocos `01/11` e `12/10`) · **Pontos do caderno C03:** [[2026-11-01 C03 DADM (Ninja - FCC) - Guruja]]
+**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] (blocos `01/11` e `12/10`) · **Pontos do caderno C03:** [[Questoes/Pontos/2026-11-01 C03 DADM (Ninja - FCC) - Guruja]]
 
 > [!todo] Próxima sessão
 > 1. **Pontos 12 a 16 do caderno C03, ainda não treinados:** contratos contínuos de até 5 anos, suspensão que prorroga o cronograma por apostila, limite de 25% nas alterações, extinção por inexecução e sanção que não impede o aditamento. Antes, o ponto 15 (tributo novo e fato do príncipe) e o 18 (foro na licitação internacional) pedem conferir o gabarito, que o TEC não trouxe.
@@ -73,7 +73,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Direito Administrativo (Bloco B: LAI, LGPD, bens públicos e serviço público)
 
-**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] · **Pontos do caderno C02:** [[2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]
+**Caderno:** [[ERRO DIREITO ADMINISTRATIVO]] · **Pontos do caderno C02:** [[Questoes/Pontos/2026-11-01 C02 DADM (Ninja - FCC) - Guruja]]
 
 > [!todo] Próxima sessão
 > 1. **Trazer o texto oficial da Lei 13.019/2014** (parcerias com o terceiro setor) com `/absorver-pdf`: o heading "Terceiro Setor" tem só uma imagem e o caderno C02 teve 5 questões dela. Depois, treinar.

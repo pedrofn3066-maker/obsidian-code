@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-08-30
 idCaderno: 102158293
-caderno: "C03. RETRI (Ninja) - Guruja"
+caderno: C03. RETRI (Ninja) - Guruja
 materia: Reforma Tributária
 banca: FCC
 questoes: 25
-nota_caderno: "[[Questoes/Cadernos/2026-08-30 C03 RETRI (Ninja) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Reforma Tributária/2026-08-30 C03 RETRI (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C03. RETRI (Ninja) - Guruja (30/08/2026)
 

@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-01
 idCaderno: 107468167
-caderno: "C02. DCIV (Ninja - FCC) - Guruja"
+caderno: C02. DCIV (Ninja - FCC) - Guruja
 materia: Direito Civil
 banca: FCC
 questoes: 25
-nota_caderno: "[[Questoes/Cadernos/2026-11-01 C02 DCIV (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Civil/2026-11-01 C02 DCIV (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C02. DCIV (Ninja - FCC) - Guruja (01/11/2026)
 

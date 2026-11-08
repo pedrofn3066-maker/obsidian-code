@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Direito Penal · Concurso formal impróprio: desígnios autônomos somam as penas (P4 da /slot, reincidente)
+> **Explicação do Tutor:**
+> Conta-se ==quantas vontades==, não quantas ações. Uma ação com ==dolo dirigido a cada resultado== (desígnios autônomos) ==soma as penas==. Sem desígnios autônomos, é o formal ==próprio==: a mais grave, ==aumentada de 1/6 até 1/2==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Concurso | Pena |
+> > | --- | --- |
+> > | formal próprio | mais grave + 1/6 a 1/2 |
+> > | formal impróprio | soma |
+> > | continuado | + 1/6 a 2/3 |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Penal#- Concurso de crimes]]
+
 ### 05/11
 
 > [!question]- 05/11/2026 · P1 - Direito Penal · Retroativa depois da Lei 12.234/2010: cortada antes da denúncia, não extinta (R3 da `/revisao`)

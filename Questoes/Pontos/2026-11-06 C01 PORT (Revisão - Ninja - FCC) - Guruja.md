@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013485
-caderno: "C01. PORT (Revisão - Ninja - FCC) - Guruja"
+caderno: C01. PORT (Revisão - Ninja - FCC) - Guruja
 materia: Língua Portuguesa
 banca: FCC
 questoes: 22
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C01 PORT (Revisão - Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Língua Portuguesa/2026-11-06 C01 PORT (Revisão - Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. PORT (Revisão - Ninja - FCC) - Guruja (06/11/2026)
 

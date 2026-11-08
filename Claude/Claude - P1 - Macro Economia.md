@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Macroeconomia · NFSP abaixo da linha: dívida que sobe é déficit (P8 da /slot, reincidente)
+> **Explicação do Tutor:**
+> Abaixo da linha, olha-se ==como o governo se financiou==: se a ==dívida líquida subiu==, ele precisou de dinheiro emprestado, logo gastou mais do que arrecadou: ==déficit==. Dívida que ==cai== é ==superávit==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dívida líquida | Resultado |
+> > | --- | --- |
+> > | sobe | déficit |
+> > | cai | superávit |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]
+
 ### 04/11
 
 > [!question]- 04/11/2026 · P1 - Macro Economia · Abaixo da linha: dívida líquida que sobe indica déficit

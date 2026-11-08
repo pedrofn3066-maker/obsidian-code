@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · CASP · Balanço Orçamentário: executada = empenhada; Despesas Pagas sem restos a pagar (R4 da /revisao, combinado com Financeiro)
+> **Explicação do Tutor:**
+> No Balanço Orçamentário, ==despesa executada é a empenhada==. A coluna ==Despesas Pagas== mostra só o pago ==no exercício==: o ==pagamento de restos a pagar fica de fora==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Coluna | Entra |
+> > | --- | --- |
+> > | empenhadas | executada do exercício |
+> > | pagas | só despesas do exercício |
+> > | pagamento de RP | não entra |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · CASP · Balanço Orçamentário: déficit junto às receitas (R5 da `/revisao`, reincidência)

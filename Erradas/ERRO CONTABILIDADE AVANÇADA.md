@@ -20,6 +20,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · Contabilidade Avançada · Treino de tributos sobre o lucro (estilo FCC, item ilustrativo, sem lastro de prova) — provisão dedutível só quando paga gera ativo fiscal diferido, não passivo
+> > Conforme o CPC 32 (tributos sobre o lucro), é correto afirmar:
+> >
+> > (A) O passivo fiscal diferido só é reconhecido se for provável haver lucro tributável futuro.
+> > (B) O ativo fiscal diferido é reconhecido para todas as diferenças temporárias dedutíveis, independentemente de lucro futuro.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A provisão para garantia de produto, dedutível só quando paga, gera passivo fiscal diferido.</mark>
+> > (D) <mark style="background:#affad1">O ativo fiscal diferido é reconhecido na medida em que for provável haver lucro tributável contra o qual a diferença temporária dedutível possa ser usada.</mark>
+> > (E) A depreciação fiscal acelerada, mais rápida que a contábil, gera ativo fiscal diferido.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A despesa já entrou na contabilidade, mas ==o fisco só a deduz no futuro==: é uma ==diferença dedutível==, que vai baixar o imposto lá na frente, e por isso gera ==ativo== fiscal diferido. Esse ativo só é reconhecido ==se for provável haver lucro tributável== para absorvê-la. Passivo diferido nasce de diferença ==tributável== (imposto que fica para pagar depois), como na depreciação fiscal acelerada.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Diferença | Gera |
+> > > | --- | --- | --- |
+> > > | provisão para garantia, dedutível só quando paga | dedutível | ativo |
+> > > | depreciação fiscal acelerada | tributável | passivo |
+> > > | depreciação fiscal menos rápida | dedutível | ativo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Provisão" soa como passivo no balanço, e a banca aproveita para trocar o diferido. Pergunte: o imposto cai no futuro (dedução depois)? Então é ativo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CPC 32, item 24 (como resumido no cofre): o ativo fiscal diferido é reconhecido para diferenças temporárias dedutíveis "na medida em que seja provável lucro tributável" contra o qual possam ser usadas. Item 25/26: provisão para garantia e benefícios de aposentadoria, dedutíveis só quando pagos, geram diferença dedutível → ativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` e tabela `:1637`) · grifei em vermelho "ativo" na linha da provisão para garantia (1637)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1627` (CPC 32, item 24, p. 11) e `:1637` (item 25, p. 12)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

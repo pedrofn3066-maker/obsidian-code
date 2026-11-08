@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-03
 idCaderno: 107665638
-caderno: "C02. DPEN (Ninja - FCC) - Guruja"
+caderno: C02. DPEN (Ninja - FCC) - Guruja
 materia: Penal
 banca: FCC
 questoes: 17
-nota_caderno: "[[Questoes/Cadernos/2026-11-03 C02 DPEN (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Penal/2026-11-03 C02 DPEN (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C02. DPEN (Ninja - FCC) - Guruja (03/11/2026)
 

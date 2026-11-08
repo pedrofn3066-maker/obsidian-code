@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013425
-caderno: "C03. CUST (Ninja - FCC) - Guruja"
-materia: "Contabilidade Avançada e de Custos"
+caderno: C03. CUST (Ninja - FCC) - Guruja
+materia: Contabilidade Avançada e de Custos
 banca: FCC
 questoes: 17
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C03 CUST (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Contabilidade Avançada e de Custos/2026-11-06 C03 CUST (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C03. CUST (Ninja - FCC) - Guruja (06/11/2026)
 

@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013448
-caderno: "C04. DADM (Ninja - FCC) - Guruja"
+caderno: C04. DADM (Ninja - FCC) - Guruja
 materia: Direito Administrativo
 banca: FCC
 questoes: 27
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C04 DADM (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Administrativo/2026-11-06 C04 DADM (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C04. DADM (Ninja - FCC) - Guruja (06/11/2026)
 

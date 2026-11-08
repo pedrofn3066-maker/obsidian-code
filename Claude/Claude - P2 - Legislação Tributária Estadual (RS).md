@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Legislação Tributária Estadual (RS) · IPVA de veículo novo lançado no registro; usufruto com acrescer na morte (P2 da /slot, ilusão de saber)
+> **Explicação do Tutor:**
+> ==IPVA novo==: lançado e notificado ==no dia do registro==; ==usado==: em ==1º de janeiro==. No ITCD, o usufruto ==com direito de acrescer== só vira doação ao sobrevivente ==quando morre um dos usufrutuários==; a ==instituição== é o momento do usufruto ==convencional==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Momento |
+> > | --- | --- |
+> > | IPVA novo | registro |
+> > | IPVA usado | 1º de janeiro |
+> > | usufruto convencional | instituição |
+> > | usufruto com acrescer | morte de um usufrutuário |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 08/11/2026 · Legislação Tributária Estadual (RS) · IPVA: isenção sem direito adquirido; prova falsa, devido desde a aquisição (P2 da /slot, reincidente)
+> **Explicação do Tutor:**
+> Isenção reconhecida ==não é direito adquirido==. Com ==prova falsa==, o IPVA volta ==até a aquisição==; se o dono ==deixou de usar== o veículo para o fim do benefício, volta ==desde que deixou de usar==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Causa | Devido desde |
+> > | --- | --- |
+> > | prova falsa | aquisição |
+> > | desvio de finalidade | quando deixou de usar |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.115/85 e Decreto 32.144/85: isenções (art. 4º)]]
+
+> [!question]- 08/11/2026 · Legislação Tributária Estadual (RS) · Guia informativa: valor não impugnável; erro de fato corrige até a certidão ir para execução (P1 da /slot, reincidente)
+> **Explicação do Tutor:**
+> O que o contribuinte ==declarou não se impugna== (guia ou confissão). Se errou de fato no preenchimento, ele ==corrige==, provando o erro, ==até o encaminhamento da certidão da Dívida Ativa para execução==, e não só até a inscrição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Saída |
+> > | --- | --- |
+> > | discordar do valor declarado | não cabe impugnação |
+> > | erro de fato na guia | correção até a certidão ir para execução |
+> > | Auto de Lançamento de ofício | impugnação em 30 dias |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
+> [!question]- 08/11/2026 · Legislação Tributária Estadual (RS) · ITCD: a UPF-RS de qual data (R1 da /revisao S1, reincidência)
+> **Explicação do Tutor:**
+> O valor da avaliação é levado em UPF-RS até ==o vencimento, se vencido e não pago== (com os acréscimos da Lei 6.537), ou até ==o pagamento, se não vencido==. Se o imposto não vencido for ==pago em 30 dias da avaliação, não há ajuste==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | UPF-RS da data |
+> > | --- | --- |
+> > | vencido e não pago | do vencimento (+ acréscimos) |
+> > | não vencido | do pagamento |
+> > | não vencido, pago em 30 dias da avaliação | sem ajuste |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ITCD: base de cálculo, avaliação e alíquotas]]
+
 ### 07/11
 
 > [!question]- 07/11/2026 · Legislação Tributária Estadual (RS) · LC 160 na transição: benefícios caem com as alíquotas, sem o § 2º-A (L7 da /aula S3)

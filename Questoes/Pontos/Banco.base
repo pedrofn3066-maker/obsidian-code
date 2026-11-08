@@ -1,0 +1,86 @@
+filters:
+  and:
+    - file.inFolder("Questoes/Pontos/Banco")
+    - 'tipo == "ponto-banco"'
+
+properties:
+  tema:
+    displayName: Tema
+  ponto:
+    displayName: Ponto cobrado
+  detalhe:
+    displayName: Detalhe que a banca troca
+  vezes:
+    displayName: Vezes
+  secao:
+    displayName: Heading
+  banca:
+    displayName: Banca
+  gab:
+    displayName: Gab. (cofre)
+  gab_tec:
+    displayName: Gab. TEC
+  no_cofre:
+    displayName: No cofre
+  caderno:
+    displayName: Caderno
+
+views:
+  - type: table
+    name: "Por heading"
+    groupBy:
+      property: secao
+      direction: ASC
+    order:
+      - tema
+      - ponto
+      - detalhe
+      - vezes
+      - banca
+      - materia
+      - caderno
+    summaries:
+      vezes: Sum
+
+  - type: table
+    name: "Mais cobrados"
+    order:
+      - tema
+      - secao
+      - vezes
+      - banca
+      - ponto
+      - detalhe
+    sort:
+      - property: vezes
+        direction: DESC
+
+  - type: table
+    name: "Fora do cofre"
+    filters:
+      and:
+        - 'no_cofre == false'
+    order:
+      - tema
+      - heading
+      - lastro
+      - vezes
+      - materia
+      - caderno
+
+  - type: table
+    name: "Contabilidade 08/11"
+    filters:
+      and:
+        - 'data == "2026-11-08"'
+    groupBy:
+      property: secao
+      direction: ASC
+    order:
+      - tema
+      - ponto
+      - detalhe
+      - vezes
+      - banca
+      - gab
+      - gab_tec

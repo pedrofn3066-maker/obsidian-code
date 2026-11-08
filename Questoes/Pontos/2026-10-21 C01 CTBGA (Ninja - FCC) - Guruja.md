@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-10-21
 idCaderno: 106542319
-caderno: "C01. CTBGA (Ninja - FCC) - Guruja"
+caderno: C01. CTBGA (Ninja - FCC) - Guruja
 materia: Contabilidade Geral
 banca: FCC
 questoes: 18
-nota_caderno: "[[Questoes/Cadernos/2026-10-21 C01 CTBGA (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Contabilidade Geral/2026-10-21 C01 CTBGA (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. CTBGA (Ninja - FCC) - Guruja (21/10/2026)
 

@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013325
-caderno: "C02. ESTAT Inferencial (Ninja) - Guruja"
+caderno: C02. ESTAT Inferencial (Ninja) - Guruja
 materia: Estatística Aplicada
 banca: FCC
 questoes: 20
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C02 ESTAT Inferencial (Ninja) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Estatística Aplicada/2026-11-06 C02 ESTAT Inferencial (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C02. ESTAT Inferencial (Ninja) - Guruja (06/11/2026)
 

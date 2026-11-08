@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-09-02
 idCaderno: 102392047
-caderno: "C03. TINFO [BD] (Ninja) - Guruja"
+caderno: C03. TINFO [BD] (Ninja) - Guruja
 materia: Fluência de Dados BD
 banca: FCC
 questoes: 25
-nota_caderno: "[[Questoes/Cadernos/2026-09-02 C03 TINFO -BD- (Ninja) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Fluência de Dados BD/2026-09-02 C03 TINFO -BD- (Ninja) - Guruja]]"
 ---
 # Pontos cobrados — C03. TINFO [BD] (Ninja) - Guruja (02/09/2026)
 

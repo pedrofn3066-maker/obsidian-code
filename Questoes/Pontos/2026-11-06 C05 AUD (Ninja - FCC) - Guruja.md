@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013304
-caderno: "C05. AUD (Ninja - FCC) - Guruja"
+caderno: C05. AUD (Ninja - FCC) - Guruja
 materia: Auditoria
 banca: FCC
 questoes: 24
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C05 AUD (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Auditoria/2026-11-06 C05 AUD (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C05. AUD (Ninja - FCC) - Guruja (06/11/2026)
 

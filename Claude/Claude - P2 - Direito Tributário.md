@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Direito Tributário · Multa isolada: 60/100 sobre o tributo, 20/30 sobre a operação (R4 da /revisao, reincidente)
+> **Explicação do Tutor:**
+> ==Base pequena, teto grande==: sobre o ==tributo vinculado==, até ==60%== (100% com agravantes). ==Base grande, teto pequeno==: sobre o ==valor da operação==, só ==20%== (30% com agravantes).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Teto | Agravantes |
+> > | --- | --- | --- |
+> > | tributo vinculado | 60% | 100% |
+> > | valor da operação | 20% | 30% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+> [!question]- 08/11/2026 · Direito Tributário · Súmula 653: pedido de parcelamento, mesmo indeferido, interrompe a prescrição (R1 da /revisao S1, certeza e errou)
+> **Explicação do Tutor:**
+> Pedir parcelamento é ==confessar a dívida==, e a confissão ==interrompe== a prescrição: o prazo ==zera==. O indeferimento não apaga a confissão. ==Suspender== (congelar e retomar) é outra coisa, e vale para a exigibilidade no parcelamento ==concedido==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Efeito |
+> > | --- | --- |
+> > | pedido de parcelamento (deferido ou não) | interrompe a prescrição (zera) |
+> > | parcelamento concedido | suspende a exigibilidade |
+> > | suspensão | congela e retoma de onde parou |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
 ### 07/11
 
 > [!question]- 07/11/2026 · Direito Tributário · Rol do art. 61 completo: fixo, fora, faixa, imune, caixa, serviço (L4 da /aula S3)

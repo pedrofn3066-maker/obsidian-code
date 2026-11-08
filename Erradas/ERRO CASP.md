@@ -28,6 +28,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · CASP · Treino de Balanço Orçamentário, combinado com estágios da despesa (estilo FCC, item ilustrativo, sem lastro de prova) — despesa executada é a empenhada; Despesas Pagas sem restos a pagar
+> > No exercício, um município empenhou R$ 500 mil, liquidou R$ 420 mil e pagou R$ 380 mil dessas despesas; pagou também R$ 50 mil de restos a pagar de exercícios anteriores (exemplo ilustrativo). Sobre a execução da despesa e o Balanço Orçamentário, é correto afirmar:
+> >
+> > (A) A despesa executada no Balanço Orçamentário é de R$ 420 mil, o valor liquidado.
+> > (B) As Despesas Pagas do Balanço Orçamentário somam R$ 430 mil, já incluídos os restos a pagar.
+> > (C) O pagamento pode anteceder a liquidação, desde que a despesa esteja empenhada.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O empenho, por si só, gera para o município obrigação financeira de pagar o credor.</mark>
+> > (E) <mark style="background:#affad1">A despesa executada é de R$ 500 mil, o valor empenhado, e as Despesas Pagas somam R$ 380 mil, sem os restos a pagar.</mark>
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No Balanço Orçamentário, ==despesa executada é a empenhada== (R$ 500 mil), não a liquidada nem a paga. A coluna ==Despesas Pagas== mostra só o pago ==do exercício== (R$ 380 mil): o ==pagamento de restos a pagar não entra==.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Coluna | Valor no exemplo |
+> > > | --- | --- |
+> > > | empenhadas (= executada) | 500 |
+> > > | liquidadas | 420 |
+> > > | pagas (sem RP) | 380 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Somar os restos a pagar pagos às Despesas Pagas (o mesmo erro do caderno de 02/10) ou tomar a liquidada como executada.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > MCASP, Balanço Orçamentário: "Despesas Pagas: Demonstra os valores das despesas pagas no exercício de referência. Não inclui os valores referentes ao pagamento de restos a pagar, processados ou não processados." Despesas Empenhadas: a despesa executada é a empenhada (inclui as em liquidação, liquidadas e pagas).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] (`MATERIAS/P2 - CASP.md:1994-1996` e `:2012`) · grifei em vermelho "despesa executada é a empenhada" (1994) e "não inclui o pagamento de restos a pagar" (1996)
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1994-1996` e `:2012` (MCASP)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

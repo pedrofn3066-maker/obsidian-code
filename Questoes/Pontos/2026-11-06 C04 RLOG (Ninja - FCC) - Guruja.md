@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013440
-caderno: "C04. RLOG (Ninja - FCC) - Guruja"
+caderno: C04. RLOG (Ninja - FCC) - Guruja
 materia: Raciocínio Lógico
 banca: FCC
 questoes: 18
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C04 RLOG (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Raciocínio Lógico/2026-11-06 C04 RLOG (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C04. RLOG (Ninja - FCC) - Guruja (06/11/2026)
 

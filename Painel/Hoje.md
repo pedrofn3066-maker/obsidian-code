@@ -19,11 +19,15 @@ const hoje = dv.date("today").toFormat("yyyy-MM-dd");
 const cad = dv.pages('"Questoes/Diario"')
   .where((p) => p.materia && p.data && dv.date(p.data)?.toFormat("yyyy-MM-dd") === hoje)
   .sort((p) => String(p.slot ?? ""), "asc");
-dv.table(["Matéria", "Assuntos", "Slot", "Q", "Ac", "%", "Observação"],
-  cad.map((p) => [p.materia, p.assuntos, p.slot, p.total, p.acertos, selo(Number(p.acertos) || 0, Number(p.total) || 0), p.tec]));
 
+// Total do dia em cima do quadro por matéria (pedido do Pedro, 08/11/2026).
 dv.header(2, "Total do dia");
 const T = cad.array().reduce((x, p) => x + (Number(p.total) || 0), 0);
 const A = cad.array().reduce((x, p) => x + (Number(p.acertos) || 0), 0);
 dv.table(["Questões", "Acertos", "% acerto"], [[T, A, selo(A, T)]]);
+
+dv.el("hr", "");   // linha separando o total do quadro por matéria (08/11/2026)
+
+dv.table(["Matéria", "Assuntos", "Slot", "Q", "Ac", "%", "Observação"],
+  cad.map((p) => [p.materia, p.assuntos, p.slot, p.total, p.acertos, selo(Number(p.acertos) || 0, Number(p.total) || 0), p.tec]));
 ```

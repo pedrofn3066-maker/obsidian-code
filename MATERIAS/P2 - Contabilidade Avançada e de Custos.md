@@ -974,7 +974,7 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 > [!info]- Ponte
 > - "3. Definições" deste heading: a definição de preço de venda individual que o rateio usa.
 > - [[#- Operações com Receitas e Despesas Antecipadas]]: a parte recebida antes da entrega fica no passivo até ser receita.
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2336664 e #2424417 (rateio e garantia estendida), sem resposta em 05/11.
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2336664 e #2424417 (rateio e garantia estendida), sem resposta em 05/11.
 
 **6. Garantias**
 
@@ -1015,7 +1015,7 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 
 > [!info]- Ponte
 > - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: a receita bruta do presumido inclui "o resultado auferido nas operações de conta alheia".
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2266737, sem resposta em 05/11.
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2266737, sem resposta em 05/11.
 
 **8. Passivo e Ativo de Contrato (apresentação)**
 
@@ -1037,7 +1037,7 @@ A entidade deve **contabilizar os efeitos de um contrato,** quando **todos os cr
 
 > [!info]- Ponte
 > - [[#- Demonstração do Resultado Abrangente (DRA); e]]: a demonstração que dispensa a divulgação quando já separa a receita.
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2448038 (a banca troca a demonstração por DFC, DVA ou DMPL).
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2448038 (a banca troca a demonstração por DFC, DVA ou DMPL).
 
 
 # Bloco B:
@@ -1634,11 +1634,11 @@ Casos do PDF:
 | Depreciação fiscal **menos rápida** que a contábil | dedutível | ativo fiscal diferido | 17(b) (p. 7) |
 | Receita de juros por competência, tributada só no recebimento | tributável | passivo | 17(a) (p. 7) |
 | Custos de desenvolvimento capitalizados na contabilidade e deduzidos no fisco quando incorridos | tributável | passivo | 17(c) (p. 7–8) |
-| **Provisão** para garantia de produto, dedutível só quando paga | dedutível | <mark>ativo</mark> fiscal diferido | 25 (p. 12) |
+| **Provisão** para garantia de produto, dedutível só quando paga | dedutível | <mark style="background:rgba(255,0,0,0.25)">ativo</mark> fiscal diferido | 25 (p. 12) |
 | Benefícios de **aposentadoria**, deduzidos no fisco só quando pagos | dedutível | ativo | 26(a) (p. 12) |
 | Gastos com **pesquisa**: despesa contábil já, dedução fiscal depois | dedutível | ativo | 26(b) (p. 12) |
 
-⚠️ A banca troca as colunas: provisão lida como passivo diferido e depreciação acelerada lida como ativo. *(caderno C07, [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]])*
+⚠️ A banca troca as colunas: provisão lida como passivo diferido e depreciação acelerada lida como ativo. *(caderno C07, [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]])*
 
 > [!quote]- Texto literal: CPC 32, itens 15, 16 (exemplo), 17, 24, 25 e 26(a)–(b) (p. 6–12)
 > 15. Um passivo fiscal diferido deve ser reconhecido para todas as diferenças temporárias tributáveis, exceto o passivo fiscal diferido que advenha de: (a) reconhecimento inicial de ágio derivado da expectativa de rentabilidade futura (goodwill); ou (b) reconhecimento inicial de ativo ou passivo em transação que: (i) não é combinação de negócios; e (ii) no momento da transação, não afeta nem o lucro contábil nem o lucro tributável (prejuízo fiscal). Entretanto, para diferenças temporárias tributáveis relacionadas a investimentos em controladas, filiais e coligadas, e interesses em empreendimentos sob controle conjunto, um passivo fiscal diferido deve ser reconhecido de acordo com o item 39.
@@ -1671,7 +1671,7 @@ Casos do PDF:
 > [!info]- Ponte
 > - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a provisão do CPC 25 é o caso típico de diferença dedutível que gera ativo diferido.
 > - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: a adição no LALUR é o lado fiscal da diferença temporária.
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: errou #2292812 e #2709590 em 05/11 (provisão × depreciação acelerada).
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: errou #2292812 e #2709590 em 05/11 (provisão × depreciação acelerada).
 
 **Reconhecimento do ativo fiscal diferido e prejuízos fiscais**
 
@@ -1700,7 +1700,7 @@ Casos do PDF:
 > - [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]: o lado fiscal do prejuízo (trava dos 30% por período).
 > - [[#- Ativo Realizável a Longo Prazo - ARLP;]]: o crédito tributário sobre prejuízo fiscal já registrado na nota.
 > - [[#- Políticas, erros e estimativas contábeis (CPC 23);]]: o quadro de mudança de estimativa × erro × política, cobrado junto com a recuperabilidade.
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2558379 (projeção que falha repetidamente × evidência convincente), sem resposta em 05/11.
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2558379 (projeção que falha repetidamente × evidência convincente), sem resposta em 05/11.
 
 **Mensuração**
 
@@ -1837,7 +1837,7 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 > - [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]]: no lucro real há a trava dos 30% (caderno C07, #2395568).
 > - [[P2 - Direito Tributário#Da Isenção do Imposto de Renda sobre Lucros Distribuídos (art. 14 da LC nº 123/2006)]]: a mesma lógica de isenção até o presumido, ampliada com escrituração.
 > - [[#- Receita com Contrato com Cliente (CPC 47)]]: principal × agente decide o que é "operação de conta alheia".
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2395571 e #2857685, sem resposta em 05/11.
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2395571 e #2857685, sem resposta em 05/11.
 
 ### Retenção na fonte de tributos federais (IN RFB 1.234/2012)
 - [ ] status [dom:: 0] [peso:: 3]
@@ -1900,7 +1900,7 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 > - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: a fonte pagadora retém como responsável, não como contribuinte.
 > - [[P2 - Direito Tributário#Outras modalidades (arts. 156, 170 a 172)]]: a compensação do CTN, que a IN usa para o excesso das contribuições.
 > - [[#Lucro Presumido (IRPJ, cap. XIII do Perguntas e Respostas da RFB)]]: o IR retido é 15% sobre a mesma base presumida do art. 15 da Lei 9.249/95.
-> - [[2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2709679 (art. 9º) e #2709681 (art. 13), sem resposta em 05/11.
+> - [[Questoes/Pontos/2026-11-05 C07 CTBGA (Ninja - FCC) - Guruja]]: #2709679 (art. 9º) e #2709681 (art. 13), sem resposta em 05/11.
 
 ## - Folha de Pagamento (CPC 33).
 - [ ] status [dom:: 2] [peso:: 3]

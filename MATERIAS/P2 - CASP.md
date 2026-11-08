@@ -1991,9 +1991,9 @@ Ambos aparecem no campo **Saldos de Exercícios Anteriores**. Para verificar o e
 | Saldo (receita) | excesso ou insuficiência de arrecadação | (c − b) |
 | Dotação Inicial | créditos iniciais da LOA, inalterados | |
 | Dotação Atualizada | inicial + créditos adicionais abertos ou reabertos + atualizações monetárias após a LOA | menos anulações e cancelamentos |
-| Despesas Empenhadas | despesas empenhadas no exercício; **despesa executada é a empenhada** | inclui as em liquidação, liquidadas e pagas |
+| Despesas Empenhadas | despesas empenhadas no exercício; <mark style="background:rgba(255,0,0,0.25)">**despesa executada é a empenhada**</mark> | inclui as em liquidação, liquidadas e pagas |
 | Despesas Liquidadas | liquidadas no exercício | inclui as pagas; <span class="g-cond">não inclui</span> a liquidação de restos a pagar não processados |
-| Despesas Pagas | pagas no exercício | <span class="g-cond">não inclui</span> o pagamento de restos a pagar, processados ou não |
+| Despesas Pagas | pagas no exercício | <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">não inclui</span> o pagamento de restos a pagar</mark>, processados ou não |
 | Saldo da Dotação | dotação não empenhada | (f − g) |
 
 > [!quote]- Texto literal: colunas do Quadro Principal (MCASP 11ª ed., PDF pp. 559–560 e 562)

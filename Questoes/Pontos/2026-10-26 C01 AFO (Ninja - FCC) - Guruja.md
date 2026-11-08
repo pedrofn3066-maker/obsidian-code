@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-10-26
 idCaderno: 106933694
-caderno: "C01. AFO (Ninja - FCC) - Guruja"
+caderno: C01. AFO (Ninja - FCC) - Guruja
 materia: Direito Financeiro
 banca: FCC
 questoes: 25
-nota_caderno: "[[Questoes/Cadernos/2026-10-26 C01 AFO (Ninja - FCC) - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Financeiro/2026-10-26 C01 AFO (Ninja - FCC) - Guruja]]"
 ---
 # Pontos cobrados — C01. AFO (Ninja - FCC) - Guruja (26/10/2026)
 

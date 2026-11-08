@@ -2,11 +2,11 @@
 tipo: pontos-tec
 data: 2026-11-06
 idCaderno: 108013227
-caderno: "C02. ESTAT Básica (Questões - FCC) - Ninja - Guruja"
+caderno: C02. ESTAT Básica (Questões - FCC) - Ninja - Guruja
 materia: Estatística
 banca: FCC
 questoes: 15
-nota_caderno: "[[Questoes/Cadernos/2026-11-06 C02 ESTAT Básica (Questões - FCC) - Ninja - Guruja]]"
+nota_caderno: "[[Questoes/Cadernos/Estatística/2026-11-06 C02 ESTAT Básica (Questões - FCC) - Ninja - Guruja]]"
 ---
 # Pontos cobrados — C02. ESTAT Básica (Questões - FCC) - Ninja - Guruja (06/11/2026)
 

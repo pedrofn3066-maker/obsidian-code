@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Contabilidade Avançada · Provisão dedutível só quando paga gera ativo fiscal diferido (R3 da /revisao, reincidente)
+> **Explicação do Tutor:**
+> A pergunta é sempre ==quando o fisco deixa deduzir==. Se a despesa entra na contabilidade agora e ==só é dedutível depois== (provisão para garantia), o imposto vai ==cair no futuro==: isso é ==ativo== fiscal diferido, reconhecido se houver ==lucro tributável provável==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Diferença temporária | Gera | Exemplo |
+> > | --- | --- | --- |
+> > | dedutível | ativo (se provável lucro) | provisão para garantia |
+> > | tributável | passivo (sempre) | depreciação fiscal acelerada |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Contabilidade Avançada · Ativo fiscal diferido = diferença dedutível + lucro tributável provável (R2 da `/revisao`, ilusão de saber)

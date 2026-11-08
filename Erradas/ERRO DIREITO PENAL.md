@@ -24,6 +24,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · Direito Penal · Treino de concurso de crimes (estilo FCC, item ilustrativo, sem lastro de prova) — uma só ação com desígnios autônomos: penas somadas (concurso formal impróprio)
+> > Com um só disparo, praticado com dolo direto de matar as duas pessoas, o agente causa a morte de ambas. Quanto à aplicação da pena, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">aplica-se a pena de um só crime, aumentada de um sexto até a metade.</mark>
+> > (B) aplica-se a pena de um só crime, aumentada de um sexto a dois terços, como no crime continuado.
+> > (C) aplica-se a pena de um só crime, sem aumento, por ter havido uma única conduta.
+> > (D) aplica-se a pena mais grave, aumentada até o triplo.
+> > (E) <mark style="background:#affad1">aplicam-se as penas cumulativamente, porque a ação é dolosa e os crimes resultam de desígnios autônomos.</mark>
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Uma ação só, mas ==querendo cada resultado== (dolo direto nos dois): é ==concurso formal impróprio==, e as penas ==somam-se==, como no concurso material. O aumento de ==um sexto até a metade== é do concurso formal ==próprio==, quando não há desígnios autônomos (ex.: atinge o segundo por culpa).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Concurso | Dolo | Pena |
+> > > | --- | --- | --- |
+> > > | formal próprio | sem desígnios autônomos | mais grave + 1/6 a 1/2 |
+> > > | formal impróprio | desígnios autônomos | soma das penas |
+> > > | continuado | crimes da mesma espécie em continuação | + 1/6 a 2/3 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Uma só ação" puxa para o aumento de 1/6 a 1/2; o que decide é o desígnio: dolo dirigido a cada resultado manda somar. Reincidente (03/11).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CP, art. 70: "Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Penal#- Concurso de crimes]] (`MATERIAS/P1 - Penal.md:1241-1242` e literal `:882`) · "As penas aplicam-se cumulativamente" já estava em vermelho (1242): reincidência
+> > > **Fonte:** cofre `MATERIAS/P1 - Penal.md:1241-1242` e `:882` (CP, art. 70)
+
 ### 05/11
 
 > [!calendar]- 📅 05/11/2026 (1 dúvida · clique para expandir)

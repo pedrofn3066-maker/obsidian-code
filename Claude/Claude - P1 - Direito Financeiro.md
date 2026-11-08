@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 08/11
+
+> [!question]- 08/11/2026 · Direito Financeiro · Empenho não gera, por si só, obrigação financeira (R4 da /revisao, combinado com CASP)
+> **Explicação do Tutor:**
+> O empenho ==reserva a dotação== (compromisso ==orçamentário==). A obrigação de pagar só nasce quando o credor cumpre, na ==liquidação==, e o ==pagamento vem depois da liquidação==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Estágio | Efeito |
+> > | --- | --- |
+> > | empenho | compromete a dotação |
+> > | liquidação | nasce o direito do credor |
+> > | pagamento | só após liquidar |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Financeiro#Estágios da despesa]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P1 - Direito Financeiro · Ciência das Finanças × Direito Financeiro: mesmo objeto, momentos diferentes

@@ -23,6 +23,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 08/11
+
+> [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 08/11 · Macroeconomia · Treino de NFSP (estilo FCC, item ilustrativo, sem lastro de prova) — abaixo da linha: dívida líquida que sobe é déficit
+> > No conceito "abaixo da linha" das necessidades de financiamento do setor público, a dívida líquida total do setor público aumentou no período. Isso indica
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">superávit, pois houve mais captação de recursos.</mark>
+> > (B) <mark style="background:#affad1">déficit, pois a variação da dívida líquida mede o resultado: a dívida que sobe é déficit.</mark>
+> > (C) equilíbrio, pois o critério abaixo da linha ignora a dívida.
+> > (D) superávit primário, independentemente dos juros.
+> > (E) déficit, apurado pela diferença entre receitas e despesas orçamentárias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Abaixo da linha, o resultado se mede pelo ==financiamento==: a ==variação da dívida líquida==. Se a dívida ==subiu==, o setor público ==precisou se financiar==, ou seja, gastou mais do que arrecadou: ==déficit==. Dívida que ==cai== é ==superávit==. A diferença receitas × despesas é o critério ==acima da linha==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Critério | Mede pelo | Dívida sobe |
+> > > | --- | --- | --- |
+> > > | abaixo da linha | variação da dívida líquida | déficit |
+> > > | acima da linha | receitas − despesas | (não olha a dívida) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Mais captação" soa como dinheiro entrando (superávit), mas captar é se endividar para cobrir o buraco. Reincidente (04/11).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (PDF, p. 16–17, 21): "Abaixo da linha: sai do financiamento, isto é, da variação da dívida líquida total: dívida líquida que sobe é déficit, a que cai é superávit. Assim, NFSP = variação da dívida."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]] (`MATERIAS/P1 - Macro Economia.md:1182`) · o trecho já estava em vermelho (04/11): reincidência
+> > > **Fonte:** cofre `MATERIAS/P1 - Macro Economia.md:1182` (p. 16–17, 21)
+
 ### 04/11
 
 > [!calendar]- 📅 04/11/2026 (2 dúvidas · clique para expandir)
