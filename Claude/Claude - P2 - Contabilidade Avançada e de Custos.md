@@ -26,6 +26,22 @@ tags:
 > > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487`) · grifado em vermelho
 > > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#09/11]]
 
+> [!question]- 09/11/2026 · Contabilidade Avançada · Contratado e não liberado: não é passivo, mas tem controle e nota
+> **Pergunta:** erro da `/slot` S3 (P4, certeza): marquei "não pode receber nenhum controle contábil antes da liberação".
+>
+> **Explicação do Tutor:**
+> O contratado e não liberado ==não é passivo==, mas ==pode ser controlado== em contas de contratos assinados ou em ==conta redutora do total contratado==, e vale ==divulgar em nota explicativa==. Fora do passivo não quer dizer fora da contabilidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Passivo | Controle e nota |
+> > | --- | --- | --- |
+> > | Parcela recebida | sim | sim |
+> > | Contratado e não liberado | não | sim (pode controlar; útil divulgar) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1489`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#09/11]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Contabilidade Avançada · Provisão dedutível só quando paga gera ativo fiscal diferido (R3 da /revisao, reincidente)

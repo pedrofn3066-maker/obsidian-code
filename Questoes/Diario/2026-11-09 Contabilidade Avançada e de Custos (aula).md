@@ -13,8 +13,8 @@ assuntos:
   - "Provisão para contingência × Reserva de contingência"
   - "- Empréstimos;"
 slot:
-total: 13
-acertos: 12
+total: 15
+acertos: 13
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -25,6 +25,6 @@ obs: "Gerado de Questoes/Aula/2026-11-09.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- - Empréstimos; — 2/3
+- - Empréstimos; — 3/5
 
 Log completo: [[2026-11-09]] (`Questoes/Aula/`).

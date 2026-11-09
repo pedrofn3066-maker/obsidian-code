@@ -18,6 +18,9 @@ tags:
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Empréstimo contratado e não liberado: não é passivo, mas tem controle contábil e nota explicativa (P4 da /slot S3, certeza e errou).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** Empréstimo liberado em parcelas: passivo a cada parcela recebida, não na assinatura (P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]

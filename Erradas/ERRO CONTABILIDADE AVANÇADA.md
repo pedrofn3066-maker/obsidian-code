@@ -22,7 +22,7 @@ tags:
 
 ### 09/11
 
-> [!calendar]- 📅 09/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 09/11 12:55 · Contabilidade Avançada · Treino de empréstimos (estilo FCC, item ilustrativo, sem lastro de prova) — liberação em parcelas: o passivo nasce a cada parcela recebida, não na assinatura
 > > Um contrato de financiamento prevê a liberação do valor total em várias parcelas ao longo do ano. Quanto ao reconhecimento do passivo, é correto afirmar:
 > >
@@ -53,6 +53,36 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487` e citação `:1489`) · grifei em vermelho "à medida do recebimento" nas linhas 1487 e 1489
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487–1489` (Manual Prático de Contabilidade Societária, citado na nota)
+>
+> > [!question]- 09/11 13:10 · Contabilidade Avançada · Treino de empréstimos (estilo FCC, item ilustrativo, sem lastro de prova) — contratado e não liberado não é passivo, mas pode ter controle contábil e nota explicativa
+> > Sobre o valor de um empréstimo já contratado e ainda não liberado à empresa, é correto afirmar:
+> >
+> > (A) deve compor o passivo circulante, porque o contrato já foi assinado.
+> > (B) <mark style="background:#affad1">pode ser controlado em contas que registrem os contratos assinados e ainda não liberados, ou numa conta redutora do total contratado, e é informação útil para as notas explicativas.</mark>
+> > (C) deve ser registrado no patrimônio líquido até a liberação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não pode receber nenhum tipo de controle contábil antes da liberação.</mark>
+> > (E) deve ser reconhecido no passivo não circulante quando a liberação estiver prevista para depois de 12 meses.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Não ser passivo não quer dizer sumir da contabilidade.== O valor contratado e não liberado ==não entra no passivo== (não houve recebimento), mas ==pode ser controlado== em contas que registram os contratos assinados ou numa ==conta redutora do total contratado==, e é informação ==útil para as notas explicativas==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Valor | Passivo? | Controle contábil? | Nota explicativa? |
+> > > | --- | --- | --- | --- |
+> > > | parcela recebida | sim | sim | conforme a norma |
+> > > | contratado e não liberado | não | pode (contas de contrato ou redutora) | útil divulgar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O "nunca" e o "nenhum" da alternativa D. Você levou a regra certa ("não é passivo") um passo além: proibir qualquer controle. Foi com certeza, então é ilusão de saber.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Manual Prático de Contabilidade Societária, como citado no cofre: "Pode-se, todavia, controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados. Essa informação é útil para ser divulgada em notas explicativas."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1489`) · grifei em vermelho "controlar contabilmente … ainda não liberados" (1489)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1489` (Manual Prático de Contabilidade Societária, citado na nota)
 
 ### 08/11
 
