@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · Contabilidade Avançada · Empréstimo em parcelas: passivo a cada parcela recebida
+> **Pergunta:** erro da `/slot` S3 (P3, chute): marquei "passivo pelo total na assinatura" para financiamento liberado em parcelas.
+>
+> **Explicação do Tutor:**
+> O passivo de empréstimo nasce ==quando o dinheiro entra==. Em liberação parcelada, ==cada parcela recebida vira passivo==; o contratado e não liberado fica em ==controle próprio ou conta redutora== e vai para ==nota explicativa==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Assinatura sem liberação | Parcela recebida |
+> > | --- | --- | --- |
+> > | Passivo? | não | sim, pelo valor recebido |
+> > | O que fazer | controle e nota explicativa | lançar o passivo |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#09/11]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Contabilidade Avançada · Provisão dedutível só quando paga gera ativo fiscal diferido (R3 da /revisao, reincidente)

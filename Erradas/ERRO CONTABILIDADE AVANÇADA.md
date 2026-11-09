@@ -20,6 +20,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 09/11 12:55 · Contabilidade Avançada · Treino de empréstimos (estilo FCC, item ilustrativo, sem lastro de prova) — liberação em parcelas: o passivo nasce a cada parcela recebida, não na assinatura
+> > Um contrato de financiamento prevê a liberação do valor total em várias parcelas ao longo do ano. Quanto ao reconhecimento do passivo, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o passivo é reconhecido pelo valor total na data da assinatura do contrato, ainda que as parcelas não tenham sido liberadas.</mark>
+> > (B) o passivo só é reconhecido quando a última parcela é liberada.
+> > (C) os contratos assinados e ainda não liberados não podem ser controlados contabilmente.
+> > (D) é vedado divulgar em notas explicativas os valores contratados e ainda não liberados.
+> > (E) <mark style="background:#affad1">o passivo é reconhecido à medida que cada parcela é recebida, e não se reconhece passivo cuja contrapartida ainda não foi recebida.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O passivo de empréstimo ==nasce quando o dinheiro entra==, não quando o contrato é assinado. Com liberação em parcelas, ==cada parcela recebida vira passivo naquele momento==; a parte ainda não liberada não é passivo, porque não houve contrapartida. O contratado e não liberado ==pode ser controlado em contas próprias ou numa redutora== e é útil ==divulgar em notas explicativas==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Passivo no balanço? |
+> > > | --- | --- |
+> > > | assinatura do contrato, nada liberado | não (só controle e nota explicativa) |
+> > > | cada parcela recebida | sim, pelo valor recebido |
+> > > | saldo contratado ainda não liberado | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Assinou, deve" soa lógico, mas a régua é o recebimento dos recursos: a data do contrato só coincide com o reconhecimento quando o dinheiro entra de uma vez.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Manual Prático de Contabilidade Societária, como citado no cofre: "No caso dos contratos com liberação do total em diversas parcelas, o registro do passivo correspondente deve ser feito à medida do recebimento das parcelas, ou seja, não se deve reconhecer um passivo cuja contrapartida ainda não se tenha recebido. Pode-se, todavia, controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487` e citação `:1489`) · grifei em vermelho "à medida do recebimento" nas linhas 1487 e 1489
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:1487–1489` (Manual Prático de Contabilidade Societária, citado na nota)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)

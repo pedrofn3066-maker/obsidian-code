@@ -17,6 +17,9 @@ tags:
 ### Outubro 2026
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Empréstimo liberado em parcelas: passivo a cada parcela recebida, não na assinatura (P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Multa isolada: 60% sem agravantes, 100% só com agravantes (R1 da /revisao S1, certeza e errou).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
