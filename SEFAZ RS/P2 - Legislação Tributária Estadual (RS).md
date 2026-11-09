@@ -664,7 +664,7 @@ Quadro das hipóteses em que o ICMS **não incide** (§ 7º, II):
 >
 > XX - considera-se demonstração a operação pela qual o contribuinte remete mercadorias a terceiros, em quantidade necessária para se conhecer o produto; (Acrescentado Dec. 55.306/20)
 >
-> XXI - considera-se operação com mostruário a remessa de amostra de mercadoria, com valor comercial, <mark style="background:rgba(255,0,0,0.25)">a empregado ou representante</mark>, com o objetivo de estes apresentarem o produto aos seus potenciais clientes. (Acrescentado Dec. 55.306/20)
+> XXI - considera-se operação com mostruário a remessa de amostra de mercadoria, <mark style="background:rgba(255,0,0,0.25)">com valor comercial</mark>, <mark style="background:rgba(255,0,0,0.25)">a empregado ou representante</mark>, com o objetivo de estes apresentarem o produto aos seus potenciais clientes. (Acrescentado Dec. 55.306/20)
 >
 > NOTA 01 - Não se considera mostruário aquele formado por <mark style="background:rgba(255,0,0,0.25)">mais de uma peça com características idênticas</mark>, tais como: mesma cor, mesmo modelo, espessura, acabamento e numeração diferente. (Acrescentado Dec. 55.306/20)
 >
