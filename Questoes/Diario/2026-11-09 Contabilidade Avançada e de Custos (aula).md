@@ -9,9 +9,11 @@ assuntos:
   - "- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)"
   - "Provisão × passivo contingente × ativo contingente"
   - "Casos peculiares"
+  - "Lançamentos"
+  - "Provisão para contingência × Reserva de contingência"
 slot:
-total: 5
-acertos: 5
+total: 10
+acertos: 10
 tempo_min:
 erro_tipo:
 banca: FCC
