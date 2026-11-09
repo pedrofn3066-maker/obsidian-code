@@ -6,9 +6,12 @@ bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Políticas, erros e estimativas contábeis (CPC 23);"
   - "- Demonstração de Fluxo de Caixa (CPC 03)"
+  - "- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)"
+  - "Provisão × passivo contingente × ativo contingente"
+  - "Casos peculiares"
 slot:
-total: 2
-acertos: 2
+total: 5
+acertos: 5
 tempo_min:
 erro_tipo:
 banca: FCC
