@@ -43,7 +43,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > O ==procedimento substantivo== procura ==distorção no número==. Ele tem duas ferramentas: o ==teste de detalhes==, que pega o valor e vai ao documento ou registro que o sustenta, e o ==procedimento analítico substantivo==, que compara o valor com uma expectativa (índices, tendências) sem abrir o documento. Conciliar as demonstrações com os registros é ==ir ao registro==, então é teste de detalhes, e a norma manda <span class="g-cond">==incluí-lo obrigatoriamente==</span> no encerramento.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Procedimento | Pergunta que faz | Exemplo |
 > > > | --- | --- | --- |
@@ -77,7 +77,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Cada teste responde a uma pergunta. **Liquidação subsequente** pergunta: o que estava em aberto no balanço foi pago depois, na data certa? Serve a Fornecedores (dívidas pagas em tempo hábil, lançadas por competência), a Impostos e também a Clientes (junto do cut-off de vendas). **(A)** Caixa vai com contagem física. **(C)** Bancos vai com conferência com os extratos; contagem física é do Caixa. **(D)** Aplicações vão com apropriação de rendimento pró-rata. **(E)** Clientes vai com liquidação subsequente e cut-off de vendas; extratos são de Bancos.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Conta | Teste |
 > > > | --- | --- |
@@ -108,7 +108,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Despesa antecipada é um gasto já feito (pago) cujo benefício vem depois, como um seguro pago adiantado. Por isso o objetivo específico é ver se ela representa <mark style="background:#fff88f">gastos efetivos que beneficiarão o período subsequente</mark>. **(D)** Contas a receber têm objetivo de existência e representatividade contra os devedores e propriedade da companhia: é direito a receber, não gasto. **(A)** e **(E)** têm objetivo de existência; **(C)** PL, ações autorizadas e emitidas.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Conta | Objetivo específico |
 > > > | --- | --- |
@@ -137,7 +137,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Pergunte "de quem é o risco?". O risco **inerente** e o **de controle** são da entidade: existem antes da auditoria e somados formam o risco de distorção relevante; o auditor só os avalia. O risco **de detecção** é o único do auditor: é o de os procedimentos dele não acharem a distorção, por isso é <mark style="background:#fff88f">função da eficácia do procedimento de auditoria</mark> e pode ser reduzido, nunca eliminado. **(A)** inerente é a suscetibilidade da afirmação a distorção antes de qualquer controle. **(D)** distorção relevante = inerente + controle, antes da auditoria. **(E)** de negócio é da entidade alcançar seus objetivos.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Risco | De quem | O que é | O auditor... |
 > > > | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Conciliar é **bater número com número**: a cifra da demonstração contra o registro que a origina. Isso é teste de detalhes, um procedimento **substantivo**, e a norma o exige <mark style="background:#fff88f">independentemente</mark> do risco. Procedimento **analítico** não confere documento nem registro: olha o **comportamento** dos valores (índices, tendências, variações) para achar o atípico.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Procedimento | Pergunta | Exemplo |
 > > > | --- | --- | --- |
@@ -238,7 +238,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Amostragem estatística pressupõe uma população de itens <mark style="background:#fff88f">homogêneos</mark>: com características parecidas, uma amostra representa bem o todo. **(A)** troca homogêneo por heterogêneo. **(B)** erra: a amostragem exige planejamento. **(C)** erra: a seleção considera o objetivo, as características da população e os riscos. **(E)** erra: nem toda amostra é aleatória.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | População | Amostragem estatística |
 > > > | --- | --- |
@@ -1273,16 +1273,16 @@ tags:
 > > > - **(B)** sem ressalva exigiria evidência suficiente sem achado relevante.
 > > > - **(D)** "opinião personalizada" não existe como categoria da NBC TA 700/705.
 > > > - **(E)** abstenção de opinião é a saída certa quando a limitação de escopo é relevante **e generalizada** — o enunciado diz que não era generalizada.
-> > >
+> >
 > > > [!example]- 🧩 Quadro — matriz de modificação de opinião (NBC TA 705)
 > > > | | Relevante, não generalizado | Relevante e generalizado |
 > > > | --- | --- | --- |
 > > > | Auditor **não obteve** evidência suficiente (limitação de escopo) | Opinião **com ressalva** | **Abstenção** de opinião |
 > > > | Auditor **obteve** evidência e achou distorção | Opinião **com ressalva** | Opinião **adversa** |
-> > >
+> >
 > > > [!tip] 💡 Macete
 > > > "Não generalizado" = sempre ressalva, seja por falta de evidência ou por distorção encontrada. "Generalizado" é que decide entre abstenção (faltou evidência) ou adversa (achou distorção).
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;|Auditoria › Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
 > > > **Fonte:** TEC (comentário da questão), NBC TA 705 — Modificações na Opinião do Auditor Independente
@@ -1316,7 +1316,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C (II – V – IV – I – III)
 > > > <mark style="background:#fff88f">Cada situação tem uma direção fixa de lançamento em disponibilidades</mark>: crédito = saída de caixa, débito = entrada de caixa — e o par mais fácil de confundir é II × III, ambos sobre "empréstimo".
-> > >
+> >
 > > > [!example] 🧩 Quadro — correlação situação × conclusão
 > > > | # | Conclusão | Situação | Por quê |
 > > > | --- | --- | --- | --- |
@@ -1327,13 +1327,13 @@ tags:
 > > > | 5ª | Débito irregular, aumenta passivo | **III** | Empréstimo simulado que não existe — entrada de caixa (débito) fictícia, cria passivo fictício |
 > > >
 > > > **Onde errei (D → III–V–IV–I–II):** troquei a 1ª e a 5ª posição — coloquei III (empréstimo simulado, entrada de caixa) na 1ª conclusão (que é de saída/crédito) e II (pagamento de empréstimo, saída de caixa) na 5ª (que é de entrada/débito). Inverti o sentido do fluxo de caixa dos dois.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > II (pagar empréstimo não comprovado → crédito, saída) e III (empréstimo simulado → débito, entrada) são o par mais parecido do lote — os dois falam de "empréstimo", mas em direções opostas de caixa. A banca conta com essa troca.
-> > >
+> >
 > > > [!tip] 💡 Macete
 > > > **Pagou** empréstimo → **saiu** dinheiro → **crédito** em caixa → passivo **some**. **Pegou** (simulou) empréstimo → **entrou** dinheiro → **débito** em caixa → passivo **aparece**.
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;|Auditoria › Testes em Áreas Específicas das Demonstrações Contábeis]] — heading existe, ainda sem conteúdo no cofre; não está no cofre.
 > > > **Fonte:** TEC (comentário da questão)
@@ -1352,10 +1352,10 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Errado
 > > > O TEC não publicou comentário para esta questão. O art. 2º do Decreto 6.022/2007 traz uma <mark style="background:#fff88f">lista fechada de "usuários" do SPED</mark>: a Receita Federal, as administrações tributárias de Estados/DF/Municípios (via convênio) e órgãos federais com competência de regulação/fiscalização de empresários e PJ. Microempresários e pequenos empresários (como qualquer empresário/PJ) são o **objeto** da escrituração unificada pelo SPED, não os "usuários" no sentido legal do Decreto — essa é a mesma troca de sujeito já registrada em [[#🎯 Mapeamento de Pontos Cegos]].
-> > >
+> >
 > > > [!quote]- 📜 Texto literal — art. 2º, Decreto nº 6.022/2007 (via cofre)
 > > > "Usuários do SPED: Secretaria da Receita Federal do Ministério da Fazenda; administrações tributárias dos Estados, do Distrito Federal e dos Municípios, mediante convênio celebrado com a Secretaria da Receita Federal; órgãos e entidades da administração pública federal direta e indireta que tenham atribuição legal de regulação, normatização, controle e fiscalização dos empresários e das pessoas jurídicas, inclusive imunes ou isentas."
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#1. DECRETO Nº 6.022/2007|Auditoria › Decreto nº 6.022/2007]] — já traz a lista fechada de usuários; não grifado com `<mark>`, não mexi na nota agora.
 > > > **Fonte:** cofre `MATERIAS/P1 - Auditoria.md:326`

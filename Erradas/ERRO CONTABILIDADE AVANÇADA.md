@@ -36,7 +36,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A despesa já entrou na contabilidade, mas ==o fisco só a deduz no futuro==: é uma ==diferença dedutível==, que vai baixar o imposto lá na frente, e por isso gera ==ativo== fiscal diferido. Esse ativo só é reconhecido ==se for provável haver lucro tributável== para absorvê-la. Passivo diferido nasce de diferença ==tributável== (imposto que fica para pagar depois), como na depreciação fiscal acelerada.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Diferença | Gera |
 > > > | --- | --- | --- |
@@ -70,7 +70,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Diferença ==dedutível== = pagou imposto antes e vai deduzir depois, então tem um ==crédito futuro== (ativo). Diferença ==tributável== = deduziu antes e vai tributar depois, então tem uma ==dívida futura== (passivo). O ativo só entra <span class="g-cond">==na medida em que seja provável lucro tributável==</span> contra o qual usar a dedução; o passivo entra para todas as tributáveis.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Diferença temporária | Gera | Condição |
 > > > | --- | --- | --- |
@@ -104,7 +104,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A: na dúvida, vale estimativa e a aplicação é prospectiva
 > > > <mark style="background:#fff88f">Se não dá para separar política de estimativa, a norma resolve pela estimativa</mark>, e estimativa se aplica de forma prospectiva. Você levou a regra geral (política → retrospectiva) para uma exceção, e com certeza.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Tratamento | Aplicação |
 > > > | --- | --- | --- |
@@ -134,7 +134,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E: erro imaterial não intencional não se corrige
 > > > <mark style="background:#fff88f">Erro imaterial não intencional: sem aplicação, o erro não é corrigido.</mark> Prospectivo é tratamento de estimativa; na tabela da nota, erro só é retrospectivo (material, ou imaterial intencional) ou fica sem aplicação.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Evento | Aplicação |
 > > > | --- | --- |
@@ -166,7 +166,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D: retroage até onde der, e o ajuste vai ao PL
 > > > <mark style="background:#fff88f">Impraticável não vira prospectivo:</mark> a política segue retroativa até o saldo mais antigo em que a retroação for praticável, e os ajustes vão para Ajustes de Exercícios Anteriores, conta do **PL** (não ao resultado).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Passo | O que acontece |
 > > > | --- | --- |
@@ -196,7 +196,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C: sem mudança, não há o que retroagir
 > > > <mark style="background:#fff88f">Adotar política para transação que nunca ocorreu antes não é mudança de política.</mark> Como é a primeira vez que o fato acontece, não existe "antes" para refazer: não há aplicação retrospectiva, nem prospectiva "por ser a primeira vez". Os mesmos casos: transação que difere em essência das anteriores e transação que era imaterial.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | É mudança de política? | Aplicação |
 > > > | --- | --- | --- |
@@ -216,7 +216,7 @@ tags:
 
 ### 24/10
 
-> [!calendar]- 📅 24/10/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/10/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 24/10 15:11 · Contabilidade de Custos · Treino de definições de custos (estilo FCC, item ilustrativo, sem lastro de prova) — gasto × desembolso
 > > Uma indústria comprou matéria-prima a prazo em 01/01 e a pagou em 01/02. Nessa situação:
 > >
@@ -232,22 +232,22 @@ tags:
 > > > <mark style="background:#fff88f">Gasto é a aquisição, mesmo a prazo</mark>; o pagamento é o <mark style="background:#fff88f">desembolso</mark>. Em 01/01 a matéria-prima passou para a empresa e a dívida foi reconhecida: gasto. Em 01/02 houve o pagamento: desembolso.
 > > >
 > > > **(E)** reconhecer a dívida não gera despesa. Despesa só nasce quando o produto é vendido (consumo para obter receita); na compra a prazo a matéria-prima vai para o estoque, que é investimento.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Data | O que acontece | Termo |
 > > > | --- | --- | --- |
 > > > | 01/01 | Recebe a matéria-prima, reconhece a dívida | **gasto** (e depois investimento, no estoque) |
 > > > | 01/02 | Paga | **desembolso** |
 > > > | Venda do produto, mais adiante | Consome o bem para obter receita | **despesa** |
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > Despesa, custo, gasto e desembolso são palavras do dia a dia, mas aqui cada uma marca um momento. Compra a prazo já é gasto; despesa só na venda, e a saída de caixa é o desembolso.
-> > >
+> >
 > > > [!quote]- 📜 Texto literal
 > > > > **Gasto:** compra de um produto ou serviço qualquer, que gera sacrifício financeiro para a entidade (desembolso), sacrifício esse representado pela entrega ou promessa de entrega de ativos (normalmente dinheiro).
 > > > >
 > > > > **Desembolso**: Pagamento, decréscimo financeiro da empresa. *(PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.2)*
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] — bloco 1, grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3761` · PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.1–2
@@ -267,7 +267,7 @@ tags:
 > > > <mark style="background:#fff88f">Usou na fabricação = custo; vendeu o produto = despesa</mark>. Antes do uso, a matéria-prima estocada era investimento; o produto acabado também volta ao estoque como investimento até ser vendido.
 > > >
 > > > **(A)** recua um passo: "investimento" é a matéria-prima parada no estoque, e não o momento em que é usada. E na venda não é custo: o nome "Custo dos Produtos Vendidos" da DRE esconde que ali se reconhece despesa.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Momento | Classificação |
 > > > | --- | --- |
@@ -275,19 +275,19 @@ tags:
 > > > | Uso na fabricação | **custo** |
 > > > | Produto acabado no estoque | investimento |
 > > > | Venda do produto | **despesa** (o "CPV") |
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > O CPV leva "custo" no nome, mas o que se reconhece na venda é despesa. O custo é o uso na produção.
-> > >
+> >
 > > > [!quote]- 📜 Texto literal
 > > > > **Custo:** gasto relativo a bem ou serviço utilizado na produção de outros bens ou serviços.
 > > > >
 > > > > **Despesa**: bem ou serviço consumido direta ou indiretamente para a obtenção de receitas. *(PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.4–5)*
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Definições — diferença entre gastos, despesas, custos e perdas]] — bloco 3 (tabela do caminho da matéria-prima), grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3786` · PDF TEC Concursos, Definições - Diferença entre Gastos, Despesas, Custos e Perdas, p.4–6
-> >
+>
 > > [!question]- 24/10 19:20 · Contabilidade de Custos · Treino de custeio por absorção (estilo FCC, item ilustrativo, sem lastro de prova) — rateio dos indiretos proporcional aos diretos
 > > Uma fábrica produz os produtos X e Y. Os custos diretos são R$ 60.000,00 (X) e R$ 40.000,00 (Y). Os custos indiretos de R$ 20.000,00 são rateados proporcionalmente aos custos diretos. O custo indireto apropriado a X é:
 > >
@@ -303,19 +303,19 @@ tags:
 > > > <mark style="background:#fff88f">Os indiretos são rateados na proporção dos custos diretos</mark>: X tem R$ 60.000 dos R$ 100.000 de diretos (60%), então recebe 60% × R$ 20.000 = **R$ 12.000** (Y recebe 40% = R$ 8.000).
 > > >
 > > > **(B)** R$ 10.000 é a metade de R$ 20.000: dá a X a mesma parte de Y e ignora que o critério é o peso de cada produto nos custos diretos (60% / 40%).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Produto | Custo direto | % dos diretos | Indireto rateado (R$ 20.000) |
 > > > | --- | --- | --- | --- |
 > > > | X | 60.000 | 60% | **12.000** |
 > > > | Y | 40.000 | 40% | **8.000** |
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > O rateio não divide em partes iguais: a parte de cada produto é o **percentual dele nos custos diretos** aplicado ao indireto. O erro é fazer a conta com o número de produtos, não com o peso deles.
-> > >
+> >
 > > > [!quote]- 📜 Texto literal
 > > > > Vamos apropriar esses custos de forma proporcional aos custos diretos de cada produto. *(PDF TEC Concursos, Custeio por Absorção: Caso Geral sem Departamentalização, p.5)*
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#Custeio por Absorção: Caso Geral sem Departamentalização]] — 3º passo, grifado em vermelho agora.
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4011` · PDF TEC Concursos, Custeio por Absorção: Caso Geral sem Departamentalização, p.5–6

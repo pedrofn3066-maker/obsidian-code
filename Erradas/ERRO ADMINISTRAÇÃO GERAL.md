@@ -36,7 +36,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > A palavra que decide é ==social==: "significado social substantivo" e "conceito social abstrato" são a definição de ==indicador social== (Januzzi). O ==KPI== (indicador de desempenho) é outra coisa: ==dados objetivos ou numéricos sobre os resultados dos processos== (Mauriti e Macieira). A banca cola uma definição na outra.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Conceito | Definição | Autor |
 > > > | --- | --- | --- |

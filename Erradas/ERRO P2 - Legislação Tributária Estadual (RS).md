@@ -163,7 +163,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > Na transição, ==uma régua substitui a outra==, e elas não se somam. De 2029 a 2032 as alíquotas do ICMS caem ==10%, 20%, 30% e 40%==, e os benefícios caem ==na mesma proporção== (art. 31-A, § 2º, da LC 87). Para os benefícios da LC 160, o § 7º diz expressamente: ==não se aplica== a redução de 20% ao ano do ==§ 2º-A==. O § 2º-A continua no texto da LC 160, mas está ==neutralizado==.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ano | Alíquota do ICMS | Benefício da LC 160 |
 > > > | --- | --- | --- |
@@ -195,7 +195,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > O Simples ==não blinda== a empresa de todo ICMS. A própria LC 123 deixa ==fora do DAS== o ICMS por ==ST== e o ==DIFAL== das aquisições interestaduais, e o STF disse que isso é ==constitucional== nos ==dois casos==: o legislador pode escolher submeter essas operações a um procedimento diferente da guia única (ADI 6.030, 2024).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | ICMS do optante | Onde se paga | Constitucional? |
 > > > | --- | --- | --- |
@@ -226,7 +226,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O imposto ==não vencido== tem ajuste, sim: multiplica-se pela UPF-RS da ==data do pagamento== (art. 13, II). A única dispensa é o § 1º: imposto não vencido ==pago em até 30 dias da avaliação== não passa pelo ajuste, porque a UPF-RS mal mudou. A C apaga o prazo de 30 dias e transforma a exceção em regra.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | UPF-RS que multiplica |
 > > > | --- | --- |
@@ -257,7 +257,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > "Sem fraude" não quer dizer ==básica==. Antes de cair na básica (que é ==residual==: o que não é qualificada nem privilegiada, art. 7º, III), confira a ==lista do art. 8º, II==. O imposto ==calculado por estimativa== definida pelo fiscal está nela (alínea "c"), então a infração é ==privilegiada por lei== e a multa é de ==40%== (art. 9º).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Classe | Como se chega | Multa (art. 9º) |
 > > > | --- | --- | --- |
@@ -404,7 +404,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > No RS, o benefício que vem de convênio tem ==prazo certo== e ==condições determinadas==, e <span class="g-cond">==só tem eficácia após ratificação pela Assembleia Legislativa==</span>. A ratificação é ==legislativa==, não do Governador. Na Lei 8.820/89 o silêncio da Assembleia no prazo vale como ratificação tácita.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Elemento | CE-RS, art. 141, parágrafo único |
 > > > | --- | --- |
@@ -435,7 +435,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > O prazo de ==10 dias== você já tem; o que escapa é o ==objeto==: o pedido serve só para corrigir <span class="g-cond">==erro material na aplicação dos critérios==</span>, e não para discutir se os critérios são justos. E precisa ser ==justificado==.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Pedido | Cabe? |
 > > > | --- | --- |
@@ -466,7 +466,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > O que o contribuinte ==já declarou== não precisa de Auto: o crédito é formalizado em Auto de Lançamento <span class="g-cond">==exceto==</span> no pagamento antecipado sujeito a homologação, no ICMS declarado em guia informativa ==não anual==, no tributo declarado em guia nas demais hipóteses das instruções e no termo de confissão de dívida. E o valor declarado ou confessado <span class="g-cond">==não será objeto de impugnação==</span>: na entrega da guia o sujeito passivo já se considera notificado a pagar.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Origem do crédito | Auto de Lançamento? | Impugna o valor? |
 > > > | --- | --- | --- |
@@ -496,7 +496,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > As multas das infrações materiais sobem com a gravidade: <span class="g-num">==40%==</span> se ==privilegiada== (o infrator se antecipa e informa), <span class="g-num">==60%==</span> se ==básica== (o caso comum) e <span class="g-num">==100%==</span> se ==qualificada== (fraude, conluio, simulação). O 50% é outra coisa: a ==redução== da multa no pagamento à vista em 30 dias da notificação do Auto (art. 10).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Infração material | Multa |
 > > > | --- | --- |
@@ -531,7 +531,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O convênio empresta ao Município o ==julgador estadual==: as autoridades administrativas do Estado <span class="g-comp">==podem ser incumbidas da apreciação e do julgamento==</span> do contencioso entre a Fazenda Municipal e seus contribuintes. O convênio não transfere lançamento, inscrição em Dívida Ativa nem competência tributária (que é indelegável).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | O convênio Estado–Município permite | Não permite |
 > > > | --- | --- |
@@ -562,7 +562,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Quem declarou o próprio débito (guia informativa) ou o confessou (termo de confissão) ==não discute o valor== no processo administrativo: <span class="g-cond">==não será objeto de impugnação==</span>. É a mesma lógica de não lavrar Auto para esses casos: o crédito já foi formalizado pelo contribuinte, não pelo Fisco. O que a lei abre é outra porta: <span class="g-cond">erro de fato</span> na guia informativa pode ser corrigido até o encaminhamento da certidão de Dívida Ativa para execução.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Crédito | Auto de Lançamento? | Impugnação do valor? |
 > > > | --- | --- | --- |
@@ -593,7 +593,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A conclusão (não é espontânea) estava certa; o motivo, não. A exclusão **não** acompanha a fiscalização por inércia: dura <span class="g-prazo">==90 dias==</span> e só continua se houver <span class="g-cond">==ato escrito que indique o prosseguimento==</span>, que a renova por igual período, quantas vezes for preciso. Sem ato escrito no prazo, a espontaneidade volta. No caso, o termo do 80º dia renovou a exclusão; o 120º dia está dentro do novo período.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Espontaneidade |
 > > > | --- | --- |
@@ -625,7 +625,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > A CE-RS amarra o benefício de convênio ao Legislativo gaúcho: <span class="g-cond">==prazo certo e condições determinadas==</span>, e eficácia <span class="g-comp">==só após ratificação pela Assembleia Legislativa==</span>. O caput do art. 141 já exige autorização legislativa para anistia, remissão, isenção e benefícios. A ratificação pelo **Executivo**, por decreto em 15 dias, é regra da **LC 24/75** (art. 4º), no plano nacional. A Lei 8.820/89 junta as duas: o convênio vai à Assembleia, e sem deliberação no prazo considera-se ratificado.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Norma | Quem ratifica | Regra |
 > > > | --- | --- | --- |
@@ -656,7 +656,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O prazo você acertou (<span class="g-prazo">==10 dias==</span> da disponibilização no DTE). O que a lei deixa pedir é só a <span class="g-cond">==correção de erro material==</span> **na aplicação** dos critérios, ou seja, conta errada ou dado trocado. Discordar dos critérios em si (o mérito do regulamento) não cabe nesse pedido. Os critérios só mudam por alteração do regulamento, que entra em vigor 6 meses depois de publicada.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ponto | Regra |
 > > > | --- | --- |
@@ -689,7 +689,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A defesa contra o Auto (impugnação, 1ª instância) tem <span class="g-prazo">==30 dias==</span> da <span class="g-cond">notificação ou intimação</span>, não da lavratura. Os <span class="g-prazo">15 dias</span> são do **recurso voluntário**, contra a decisão de 1ª instância, contados da intimação dela. Você tinha certeza: ilusão de saber, prioridade de revisão.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Peça | Contra o quê | Prazo |
 > > > | --- | --- | --- |
@@ -721,7 +721,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Auto pequeno (até <span class="g-num">==3.850 UPF-RS==</span> na lavratura) é julgado em <span class="g-comp">==primeira e única instância==</span>: não sobe ao TARF. O mesmo teto vale para o pedido de restituição (valor na data do pedido). O **pedido de reconsideração** é outra coisa: cabe contra decisão de **Câmara do TARF** que deu provimento a recurso de ofício, então nem existe para o processo que não sobe.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ponto | Regra |
 > > > | --- | --- |
@@ -753,7 +753,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Começou a fiscalização por escrito, o contribuinte perde a chance de se autodenunciar (espontaneidade) por <span class="g-prazo">==90 dias==</span>. Esse prazo se <span class="g-cond">==renova quantas vezes for preciso==</span>, por <span class="g-cond">qualquer ato escrito</span> que mostre que o trabalho continua. Não há limite de uma prorrogação nem exigência de despacho do chefe.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ponto | Regra |
 > > > | --- | --- |
@@ -785,7 +785,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Há <span class="g-comp">==um só Auto de Lançamento==</span>, e ele serve para tudo: tributo, multa e/ou juros, inclusive a infração formal (o § 1º manda descrever "o fato que haja infringido a legislação"). O Auto **só não é lavrado** quando o ==próprio contribuinte já formalizou a dívida==: pagamento antecipado sujeito a homologação, ICMS ou tributo declarado em guia informativa e <span class="g-cond">termo de confissão de dívida</span>. Tributo apurado pelo Fisco em ação fiscal é o caso **típico** de Auto. É a mesma lógica do § 2º do art. 9º (tributo declarado → só moratória).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Auto de Lançamento? |
 > > > | --- | --- |
@@ -818,7 +818,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A autoridade <span class="g-comp">==escolhe à vontade==</span> entre **pessoal** e **remessa com AR** (sem ordem entre as duas). O **edital** é o plano B: só depois de <span class="g-cond">==uma tentativa frustrada==</span> das outras ou se elas forem impossíveis, e vale <span class="g-prazo">==5 dias após a publicação==</span>. Pessoal vale na data da assinatura; remessa, na data do aviso de recebimento.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Forma | Quando cabe | Considera-se feita |
 > > > | --- | --- | --- |
@@ -849,7 +849,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Quem se <span class="g-cond">==antecipa a qualquer medida administrativa==</span> e conta tudo ao Fisco comete infração **privilegiada**, com multa de <span class="g-num">40%</span>, ==tanto se a infração era qualificada como se era básica==. Continua sendo multa punitiva do art. 9º, só que no grau mais baixo. A **moratória** só aparece no § 2º do art. 9º: IPVA ou tributo já declarado em guia informativa ou termo de confissão. Contar a infração antes da ação fiscal não transforma a multa em moratória.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Enquadramento | Multa |
 > > > | --- | --- | --- |
@@ -881,7 +881,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > As multas de 40/60/100% punem o tributo que o Fisco **descobre**. Quando o próprio contribuinte já **declarou** a dívida (guia informativa ou termo de confissão) ou o tributo é o **IPVA**, não há o que descobrir: cabe só a <span class="g-cond">==multa moratória==</span> (a do art. 71 se pagar antes da inscrição em Dívida Ativa, <span class="g-num">25% do imposto</span> se houver inscrição). ICMS apurado em ação fiscal é o caso típico **das** multas de 40/60/100%. Segunda vez no conceito (29/10, lote de exceção).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Multa |
 > > > | --- | --- |
@@ -913,7 +913,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > A regra geral de renovação dos alvarás e registros anuais é <span class="g-prazo">==até 31 de março==</span>. "Conforme a data de emissão, com 120 dias de antecedência" é a exceção do Título II; o Título VII vai até o último dia útil do ano. O 30 de abril é o teto de pagamento do **IPVA**, outro tributo: contaminação entre as duas leis. Segunda vez seguida no conceito (04/11, lote P6).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Caso | Prazo |
 > > > | --- | --- |
@@ -945,7 +945,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > No transporte interestadual e intermunicipal, o imposto nasce no <mark style="background:#fff88f">==início da prestação==</mark>, quando o frete começa. A chegada ao destinatário não conta. O "ato final" só vale para o transporte **iniciado no exterior**. É a 4ª vez seguida que erro esse conceito (03/11, duas vezes em 04/11 e hoje), sempre puxado para o lado do destino.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Momento do fato gerador |
 > > > | --- | --- |
@@ -979,7 +979,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Na causa mortis o imposto nasce com a <mark style="background:#fff88f">==abertura da sucessão==</mark>, isto é, a data da morte (10 de março). Inventário, homologação, partilha e pagamento acontecem depois e não mudam o momento.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Evento | É o fato gerador? |
 > > > | --- | --- |
@@ -1009,7 +1009,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > Na doação por antecipação da legítima o imposto nasce na <mark style="background:#fff88f"><span class="g-comp">==data da partilha do bem==</span></mark>, em vida, e não na morte do doador nem no registro ou no pagamento.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Fato gerador |
 > > > | --- | --- |
@@ -1039,7 +1039,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > No usufruto simultâneo com <mark style="background:#fff88f">==direito de acrescer==</mark>, a parte do que morre passa ao sobrevivente: há novo fato gerador da doação na <mark style="background:#fff88f">==data da morte de um dos usufrutuários==</mark>, além do da instituição.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Momento | Fato gerador da doação |
 > > > | --- | --- |
@@ -1070,7 +1070,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O texto continua escrito na Lei, mas as alíneas "a" e "b" do inciso III do art. 3º foram <mark style="background:#fff88f">==declaradas inconstitucionais pelo STF (ADI 6.825)==</mark> e o regulamento retirou esse texto. Escrito não é igual a vigente.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Onde | Situação |
 > > > | --- | --- |
@@ -1100,7 +1100,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Fideicomisso é a herança em que o <mark style="background:#fff88f">==fiduciário==</mark> recebe primeiro e depois passa o bem ao fideicomissário. Na substituição, o imposto (causa mortis) nasce com a <mark style="background:#fff88f">==morte do fiduciário==</mark>, não com o registro nem com a homologação.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Quem | Papel |
 > > > | --- | --- |
@@ -1130,7 +1130,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > A regra geral é renovar <mark style="background:#fff88f"><span class="g-prazo">==até 31 de março==</span></mark> de cada ano. O "último dia útil do ano civil" que você marcou é a <mark style="background:#fff88f">==exceção==</mark> de um título específico da Tabela, e o "dia 5" é dos alvarás mensais. Você pôs a exceção no lugar da regra.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Caso | Renovação |
 > > > | --- | --- |
@@ -1162,7 +1162,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > Quem paga a taxa é <mark style="background:#fff88f"><span class="g-comp">==a pessoa, física ou jurídica==</span></mark> que recebe (ou tem à disposição) um serviço público especial, ou que pratica ato sujeito ao poder de polícia. Você restringiu a <mark style="background:#fff88f">==só pessoa jurídica==</mark> e deixou de fora o serviço posto à disposição e o poder de polícia.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Elemento | O que a lei diz |
 > > > | --- | --- |
@@ -1193,7 +1193,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O veículo novo paga uma vez só, até o <mark style="background:#fff88f"><span class="g-prazo">==dia 15 do mês seguinte ao da aquisição==</span></mark> (comprado em junho, até 15 de julho), contanto que o prazo não passe do ano-calendário da compra. Não é o fim do mês seguinte, nem o 30 de abril do veículo usado.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Veículo | Prazo |
 > > > | --- | --- |
@@ -1224,7 +1224,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Nos dois casos a conta é a mesma: o imposto do ano é reduzido pelos meses que vieram <mark style="background:#fff88f">==antes do marco==</mark>, o mês da aquisição (veículo novo) ou o mês da perda (perda do direito à exoneração). Você acertou a ponta do veículo novo; a perda também reduz, não é integral. Item com duas regras no enunciado (fora do padrão de um conceito por item): o registro conta o erro no ponto da perda.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Imposto reduzido pelos meses do ano... |
 > > > | --- | --- |
@@ -1254,7 +1254,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A isenção ou a imunidade reconhecida não vira direito para sempre: se aparece <mark style="background:#fff88f">==prova falsa==</mark>, o Fisco cobra o imposto <mark style="background:#fff88f"><span class="g-prazo">==desde a data da aquisição==</span></mark>, para trás, e não só dali em diante. Você trocou o ponto de partida ("só a partir do reconhecimento"), que é o contrário de retroagir.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação apurada | Imposto devido desde |
 > > > | --- | --- |
@@ -1285,7 +1285,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > No transporte interestadual e intermunicipal, o fato gerador é o <mark style="background:#fff88f">==início da prestação==</mark>: o dia em que o frete começa (10/03). Entrega, fatura e pagamento não mudam o momento. Segundo erro seguido no conceito (ontem, com certeza, no lote 6 da `/aula`).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Momento | É o fato gerador? |
 > > > | --- | --- |
@@ -1687,7 +1687,7 @@ tags:
 
 ### 28/10
 
-> [!calendar]- 📅 28/10/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 28/10/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 28/10 14:39 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — No monofásico, a não incidência da CF sobre combustíveis remetidos a outro Estado não se aplica
 > > (estilo FCC) A Constituição afasta o ICMS das operações que destinam a outros Estados petróleo, lubrificantes e combustíveis líquidos e gasosos dele derivados. No regime de incidência única da LC 192/2022, essa regra:
 > >
@@ -1864,7 +1864,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:6298`, `:6367-6368`)
 > > > **Fonte:** nota linha 6298, 6367–6368; Decreto 33.156/89, art. 2º, III e V (`.vault-meta/pdf-md/RS Decreto 33.156-1989 ITCD (portal Receita, vigente).md:30-41`); STF ADI 6.825.
-> >
+>
 > > [!question]- 28/10 11:45 · Legislação Tributária Estadual (RS) · Treino de combustíveis, LC 192/2022 (estilo FCC, item ilustrativo, sem lastro de prova) — Venda interestadual a não contribuinte: o imposto fica na origem
 > > Nas operações interestaduais com combustíveis que **não** são derivados de petróleo, destinadas a **não contribuinte** do imposto, na incidência única da LC 192/2022, o ICMS cabe:
 > >
@@ -2466,53 +2466,6 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:444`)
 > > > **Fonte:** nota linhas 444–446; RICMS, Livro I, art. 1º, XXI, NOTA 01 (`.vault-meta/pdf-md/RS Decreto 37.699-1997 RICMS (portal Receita, vigente 2026).md`:143-145)
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
-> >
 >
 > ---
 

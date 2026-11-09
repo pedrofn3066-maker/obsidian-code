@@ -44,7 +44,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > O empenho é ==compromisso orçamentário==: reserva a dotação, mas ==não gera, por si só, obrigação financeira==. A obrigação de pagar nasce quando o credor cumpre (==liquidação==), e o ==pagamento só vem depois da liquidação==. A alternativa certa (E) é do Balanço Orçamentário: veja a entrada de 08/11 em [[ERRO CASP#08/11]].
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Estágio | O que faz |
 > > > | --- | --- |
@@ -64,7 +64,7 @@ tags:
 
 ### 01/11
 
-> [!calendar]- 📅 01/11/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 01/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 01/11 08:19 · Direito Financeiro · Treino de Ciência das Finanças × Direito Financeiro (estilo FCC, item ilustrativo, sem lastro de prova) — Ciência das Finanças e Direito Financeiro têm o mesmo objeto; a Ciência informa antes da lei e o Direito normatiza
 > > Sobre a Ciência das Finanças e o Direito Financeiro, é correto afirmar:
 > >
@@ -136,7 +136,7 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#A Atividade Financeira do Estado]] (`MATERIAS/P1 - Direito Financeiro.md:70-72`) — grifei em vermelho "receita, despesa, orçamento e crédito público".
 > > > **Fonte:** nota `MATERIAS/P1 - Direito Financeiro.md:70-72` (doutrina: Harada; Petter; sem texto literal de lei).
-> >
+>
 > > [!question]- 01/11 · Direito Financeiro · Treino de ciclo orçamentário (estilo FCC, item ilustrativo, sem lastro de prova) — RREO: Poder Executivo, até 30 dias após cada bimestre
 > > Quanto ao relatório resumido da execução orçamentária, a Constituição Federal determina que
 > >
@@ -422,13 +422,13 @@ tags:
 > >
 > > > [!success] ✅ Resposta
 > > > Art. 5º, §2º: o refinanciamento da dívida pública consta <span class="g-comp">separadamente</span> na LOA e nos créditos adicionais. Não vai misturado às demais despesas da dívida (§1º).
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > A alternativa errada dizia "sem discriminação em separado". Em "assinale a INCORRETA" conferi cada item como se fosse verdadeiro e dei como errada a que já era literal do art. 5º, II (demonstrativo regionalizado).
-> > >
+> >
 > > > [!quote]- Texto literal: LC 101, art. 5º, §2º
 > > > § 2.º O refinanciamento da dívida pública constará <span class="g-comp">separadamente</span> na lei orçamentária e nas de crédito adicional.
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
 > > > **Fonte:** LC 101 Guruja, p. 4–5 (o lastro é o dispositivo, não a questão).

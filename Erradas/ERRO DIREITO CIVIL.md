@@ -36,7 +36,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > A decadência **estabelecida em lei** é tratada com mais rigor que a prescrição: o ==juiz conhece de ofício== (não depende de a parte alegar) e ==a renúncia é nula==. Você puxou para a decadência duas regras da **prescrição** (depende de alegação da parte; renúncia possível, depois de consumada). Só a decadência **convencional** depende de alegação: o juiz não pode supri-la. **(D)** a regra é o contrário: em regra, ==não se aplicam à decadência== as causas que impedem, suspendem ou interrompem a prescrição.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | Prescrição | Decadência legal | Decadência convencional |
 > > > | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Salvo estipulação em contrário, <mark style="background:#fff88f">o cedente não responde pela solvência do devedor</mark> (art. 296): é a cessão <u>pro soluto</u>. Pela <u>existência</u> do crédito ele responde, na cessão onerosa (art. 295). **(A)** descreve a cessão pro solvendo, que é a exceção e precisa de estipulação. **(B)** esquece a existência do crédito. **(C)** inverte as duas responsabilidades. **(E)** as exceções do devedor não são responsabilidade do cedente.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Responsabilidade do cedente | Regra (pro soluto) | Se houver estipulação (pro solvendo) |
 > > > > > > | --- | --- | --- |
@@ -99,7 +99,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A assunção exige o <mark style="background:#fff88f">consentimento expresso do credor</mark>, e, assinado prazo para ele consentir, <mark style="background:#fff88f">o silêncio é interpretado como recusa</mark> (art. 299 e parágrafo único). **(A)** inverte: calar não é aceitar. **(B)** o devedor primitivo só fica exonerado com o consentimento. **(C)** sem a anuência do credor a assunção não se completa. **(E)** a lei não prevê suprimento judicial.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Situação | Efeito |
 > > > > > > | --- | --- |
@@ -126,7 +126,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Na cessão de um crédito, <mark style="background:#fff88f">abrangem-se todos os seus acessórios, salvo disposição em contrário</mark> (art. 287). A regra é a abrangência, e a exceção é a disposição em contrário. **(B)** tira a ressalva ("ainda que haja disposição em contrário"). **(C)** inverte regra e exceção. **(D)** os acessórios incluem os juros. **(E)** a notificação é requisito de eficácia contra o devedor (art. 290), não da abrangência dos acessórios.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | | Cessão de crédito e acessórios |
 > > > > > > | --- | --- |
@@ -154,7 +154,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > <mark style="background:#fff88f">A prescrição começa com a violação do direito; a decadência, com o surgimento do direito.</mark> **(B)** erra: a decadência pode ser legal ou convencional, e só a prescrição é sempre legal. **(A)** o prazo prescricional não pode ser pactuado (art. 192). **(C)** inverte os dois marcos. **(E)** com a prescrição perde-se a pretensão, o direito material permanece, sem proteção.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | | Prescrição | Decadência |
 > > > > > > | --- | --- | --- |

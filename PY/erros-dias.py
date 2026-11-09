@@ -144,6 +144,11 @@ def processar(texto):
         primeiro = True
         for t, conteudo in its:
             if t == "entrada":
+                # linhas em branco no fim da entrada não são conteúdo: sem isso, cada passada
+                # grudava mais uma (o separador seguinte era lido como branco da entrada; 09/11)
+                conteudo = list(conteudo)
+                while len(conteudo) > 1 and not conteudo[-1].strip(" >"):
+                    conteudo.pop()
                 if not primeiro:
                     saida.append(">")
                 saida += ["> " + x for x in conteudo]  # linha em branco da entrada vira "> >"
@@ -159,6 +164,32 @@ def processar(texto):
         saida.append("")
     novo = linhas[:ini + 1] + saida + linhas[fim:]
     return "\n".join(novo), resumo
+
+
+RE_CALLOUT = re.compile(r"^((?:> ?)+)\[!\w+")
+
+
+def fechar_callouts(texto):
+    """(texto, n) — conserta callout irmão escrito DENTRO do anterior (desde 09/11/2026).
+
+    Um callout que começa logo depois de uma linha em branco do MESMO nível ('> > >' antes de
+    '> > > [!example]- 🧩 Quadro') fica dentro do callout anterior como texto: o Obsidian não o
+    reconhece e a tabela dele sai crua. O certo é a linha de antes ter um '>' a menos ('> >'), que
+    fecha o anterior. Nível 1 (o próprio [!calendar]) não é tocado.
+    """
+    linhas, n = texto.split("\n"), 0
+    saida = linhas[:1]
+    for i in range(1, len(linhas)):
+        m = RE_CALLOUT.match(linhas[i])
+        if m:
+            d = m.group(1).count(">")
+            ant = saida[-1]
+            s = ant.strip()
+            if d >= 3 and s and set(s) <= {">", " "} and s.count(">") == d:
+                saida[-1] = " ".join([">"] * (d - 1))   # branco do mesmo nível → um nível acima
+                n += 1
+        saida.append(linhas[i])
+    return "\n".join(saida), n
 
 
 def conteudo_util(texto):
@@ -190,15 +221,25 @@ def main():
         if resumo is None:
             print(f"- {c.name}: sem seção '{SECAO}', nada a fazer")
             continue
+        depois, n_fix = fechar_callouts(depois)
         n_ant = len(re.findall(r"^>(?: >)* \[!question\]", antes, re.M))
         n_dep = len(re.findall(r"^>(?: >)* \[!question\]", depois, re.M))
         if n_ant != n_dep or conteudo_util(antes) != conteudo_util(depois):
             print(f"! {c.name}: a conferência de conteúdo falhou (entradas {n_ant} → {n_dep}); não gravei")
             erro = True
             continue
+        l_ant, l_dep = antes.count("\n"), depois.count("\n")
+        if l_dep > l_ant * 1.02 + 5:
+            # trava (09/11): o conteúdo bate, mas o arquivo incharia (linhas em branco multiplicadas,
+            # como no ERRO DIREITO ADMINISTRATIVO desde 24/10). Não grava: precisa de conserto à mão.
+            print(f"! {c.name}: o arquivo cresceria de {l_ant} para {l_dep} linhas sem conteúdo novo; não gravei")
+            erro = True
+            continue
         mudou = depois != antes
         print(f"- {c.name}: {sum(n for _, n in resumo)} entradas em {len(resumo)} dias "
-              f"({', '.join(d for d, _ in resumo)}){'' if mudou else ' — já estava certo'}")
+              f"({', '.join(d for d, _ in resumo)}){'' if mudou else ' — já estava certo'}"
+              + (f" · consertei {n_fix} callout(s) que estavam dentro do anterior (Quadro etc.)"
+                 if n_fix and mudou else ""))
         if mudou and not a.dry_run:
             c.write_text(depois, encoding="utf-8")
     sys.exit(1 if erro else 0)

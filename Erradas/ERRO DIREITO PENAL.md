@@ -74,7 +74,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A Lei 12.234/2010 **não extinguiu** a prescrição retroativa: só ==cortou o trecho entre o fato e a denúncia ou queixa==. Depois do trânsito para a acusação, a prescrição se calcula pela ==pena aplicada== e pode ser contada para trás, mas <span class="g-cond">nunca para antes da denúncia ou queixa</span>. Ressalva: fatos anteriores à lei. Segunda vez seguida no conceito (04/11, lote 2).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Trecho | Conta para a retroativa? |
 > > > | --- | --- |
@@ -105,7 +105,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A faixa <span class="g-cond">superior a 8 e até 12</span> <mark style="background:#fff88f">==inclui o 12==. </mark>Pena máxima de 12 exatos fica nela e prescreve em <span class="g-num">16 anos</span>. Os 20 anos são só para pena <span class="g-cond">superior a 12</span>. Você tratou o 12 como se já fosse o degrau de cima. Vale para todo degrau: "até X" inclui X.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Pena | Faixa | Prazo |
 > > > | --- | --- | --- |
@@ -136,7 +136,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Ordem fixa: <span class="g-cond">pena → faixa → prazo → só então o +1/3</span>. Pena de 4 anos cai em "superior a 2 e até 4" e dá <span class="g-num">8 anos</span>; <mark style="background:#fff88f">==o acréscimo de um terço é do prazo==, não da pena</mark>: 8 + 2 anos e 8 meses = <span class="g-num">10 anos e 8 meses</span>. Você somou o terço à pena (4 + 1 ano e 4 meses = 5 anos e 4 meses).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Passo | Conta |
 > > > | --- | --- |
@@ -167,7 +167,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Antes do trânsito vale o máximo cominado, mas <mark style="background:#fff88f">==a pena não é o prazo: ela só indica o degrau da tabela==</mark>. Máximo de 8 anos cai em <span class="g-cond">superior a 4 e até 8 anos</span>, que prescreve em <span class="g-num">12 anos</span>. Você usou o 8 da pena como prazo, o mesmo erro do item de 3 anos do lote 1.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Pena (máxima ou aplicada) | Prazo |
 > > > | --- | --- |
@@ -249,7 +249,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Antes do trânsito ainda não há pena definitiva, então o prazo se mede pelo <mark style="background:#fff88f">==máximo da pena cominada==</mark> na lei. A pena aplicada só regula depois do trânsito (art. 110). Você levou a regra nova da pena aplicada para a fase errada: contaminação da regra vizinha.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Fase | Pena que entra na tabela do art. 109 |
 > > > | --- | --- |
@@ -280,7 +280,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Depois do trânsito, a <mark style="background:#fff88f">==pena aplicada entra na mesma tabela do art. 109==</mark>. Pena de 3 anos fica no degrau <span class="g-cond">superior a 2 e até 4 anos</span>: <span class="g-num">8 anos</span>. A pena máxima de 6 anos (que daria 12) já não conta; sem reincidência, não há +1/3 (que daria 10 anos e 8 meses). 4 anos é o degrau de pena até 2 anos.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Pena que entra | Degrau | Prazo |
 > > > | --- | --- | --- |
@@ -311,7 +311,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Depois do trânsito, a prescrição usa a <mark style="background:#fff88f">==pena aplicada==</mark> (2 anos → 4 anos, art. 109, V) e o <span class="g-num">prazo aumenta de um terço</span> se o condenado é <span class="g-cond">reincidente</span>: 4 anos + 1/3 = 5 anos e 4 meses. A reincidência mexe no **prazo**, não só na pena. Terceiro erro no conceito (C02 do TEC e lote 8 da `/aula`, ambos em 03/11).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | Antes do trânsito (punitiva) | Depois do trânsito (executória) |
 > > > | --- | --- | --- |
@@ -345,7 +345,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A ==*abolitio criminis*== apaga o lado **penal** (cessam a execução e os efeitos penais da condenação, como reincidência e maus antecedentes), mas ==os efeitos civis e extrapenais permanecem==: continua a obrigação de reparar o dano. **(A)** a lei mais benéfica retroage mesmo com trânsito em julgado. **(C)** a lei mais gravosa é irretroativa. **(E)** a lei incriminadora é absolutamente irretroativa; fatos da *vacatio legis* seguem a lei anterior.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Hipótese | Alcança fatos anteriores? | Efeito |
 > > > | --- | --- | --- |
@@ -588,7 +588,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > No crime continuado a prescrição olha a pena da sentença <mark style="background:#fff88f">sem o aumento da continuação</mark>: o acréscimo existe só para dosar a pena, não para alongar o prazo. É a **Súmula 497/STF**. **(C)** vale só antes do trânsito. **(D)** e **(E)** inventam soma ou aumento que a súmula afasta.
-> > >
+> >
 > > > [!tip] 💡 Macete
 > > > Continuado: **aplica a pena, tira o aumento** da continuação. Reincidente é outra coisa: esse **sobe** o prazo em 1/3.
 > >
@@ -598,7 +598,6 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — a **Súmula 497 não está** na nota; entra pelo texto da entrada de 03/11 (#2152407) deste caderno. Não grifei em vermelho porque o dispositivo não está na nota.
 > > > **Fonte:** entrada #2152407 deste caderno (comentário do TEC); lote 7 da `/aula`, item 1; reincidência do erro de #2152407.
-> >
 >
 > > [!question]- 03/11 23:00 · Direito Penal · Treino de Prescrição (estilo FCC, item ilustrativo, sem lastro de prova) — Multa alternativa ou cumulativa prescreve no prazo da pena privativa
 > > Um tipo penal comina, **alternativamente**, pena de detenção ou de multa. Nesse caso, a prescrição da pena de multa ocorre
@@ -613,7 +612,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > A multa só prescreve em <span class="g-prazo">2 anos</span> quando é a **única** cominada ou aplicada. Sendo <mark style="background:#fff88f">alternativa ou cumulativa</mark>, segue o **prazo da pena privativa de liberdade**. **(A)** ignora a segunda regra. **(B)** prazo de três anos não existe para multa. **(D)** mistura o +1/3 do reincidente (que é da prescrição depois do trânsito) com a multa.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > A banca testa os **dois** ramos da regra: o número "dois anos" só vale para a multa **isolada**. Quando o enunciado diz "alternativamente" ou "cumulativamente", o número some e a multa acompanha a privativa.
 > >
@@ -637,7 +636,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Depois do trânsito, a prescrição usa a <mark style="background:#fff88f">pena aplicada</mark> e, se o condenado é <span class="g-cond">reincidente</span>, os prazos <span class="g-num">aumentam de um terço</span>. A reincidência mexe **também** no prazo, não só na dosimetria. **(A)** e **(D)** erram o número (metade). **(E)** usa a pena máxima em abstrato, que só vale antes do trânsito.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > A banca apresenta a reincidência como "só dosimetria" para quem lembra que ela agrava a pena e esquece que também alonga o prazo. É o mesmo ponto do #2152407 (alternativa E), agora errado com certeza.
 > >
@@ -650,7 +649,6 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] (`MATERIAS/P1 - Penal.md:1289`) — o art. 110, *caput*, **não está** na nota; entra pela entrada de 03/11 (#2152407) deste caderno. Sem grifo vermelho na nota pelo mesmo motivo.
 > > > **Fonte:** entrada #2152407 deste caderno (comentário do TEC); lote 8 da `/aula`, item 1; **reincidência do mesmo ponto, agora com certeza**.
-> >
 >
 > > [!question]- 03/11 23:30 · Direito Penal · Treino de Concurso de crimes (estilo FCC, item ilustrativo, sem lastro de prova) — Concurso formal impróprio: desígnios autônomos cumulam as penas
 > > Mediante **uma só ação dolosa**, e com **desígnios autônomos** em relação a cada resultado, o agente pratica dois crimes. As penas
@@ -665,7 +663,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > Uma só ação dolosa com <mark style="background:#fff88f">desígnios autônomos</mark> é o concurso formal **impróprio**: as penas se <span class="g-cond">cumulam</span>, como no concurso material. A exasperação de 1/6 a 1/2 é do formal **próprio** (sem desígnios autônomos). **(B)** usa a faixa de 1/6 a 2/3, que é do crime continuado. **(D)** é o parágrafo único do art. 71.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | Condutas | Desígnios | Pena |
 > > > | --- | --- | --- | --- |
@@ -696,7 +694,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > <mark style="background:#fff88f">A lei posterior que de qualquer modo favorece o agente aplica-se aos fatos anteriores, ainda que decididos por sentença transitada em julgado.</mark> A alternativa C descreve a *abolitio criminis*: cessam a execução e os efeitos penais da condenação. **(B)** a lei que piora é irretroativa. **(D)** é vedada a combinação de leis (*lex tertia*, Súmula 501 do STJ). **(E)** durante a *vacatio legis* vale a lei anterior.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Hipótese | Efeito |
 > > > > > > | --- | --- |

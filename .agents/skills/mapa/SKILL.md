@@ -1,6 +1,6 @@
 ---
 name: mapa
-description: 'Mapa mental no Excalidraw dos erros do Pedro numa matéria, de um tema ou de um trecho de nota, embutido no heading de onde o conteúdo vem. Use quando ele pedir "mapa mental", "desenho", "esquema visual" ou "Excalidraw" de algo do cofre.'
+description: 'Mapa mental no Excalidraw dos erros do Pedro numa matéria, de um tema, de um trecho de nota ou do caminho do erro (ilusão de saber, contaminação por outra matéria ou por erro antigo), embutido no heading de onde o conteúdo vem. Use quando ele pedir "mapa mental", "desenho", "esquema visual" ou "Excalidraw" de algo do cofre, ou quiser ver por que erra, de onde vem a resposta errada ou o padrão das ilusões de saber.'
 ---
 
 # Mapa (mapa mental no Excalidraw)
@@ -11,15 +11,16 @@ O desenho é gerado por `PY/mapa-excalidraw.py` a partir de um JSON (formato no 
 
 ## Passo 0 — o que mapear
 
-Três ramos, pelo que o Pedro indicou:
+Quatro ramos, pelo que o Pedro indicou:
 
 - **erros** — "mapa dos meus erros de X": a matéria inteira ou um tema dentro dela.
 - **tema** — um heading de `MATERIAS/` (ou da nota da LTE em `SEFAZ RS/`), com os sub-headings.
 - **trecho** — linhas ou texto que ele selecionou ou anexou.
+- **raciocínio** — "por que eu erro", "de onde vem a resposta errada", "minhas ilusões de saber": o **caminho do erro** (gatilho → origem → resposta → regra), agrupado por padrão de raciocínio, de uma matéria ou de todas. Neste ramo, os Passos 1 e 2 são os de [raciocinio.md](raciocinio.md): leia o arquivo antes de colher. Os Passos 3 e 4 são os daqui.
 
 Se não der para saber o ramo ou o alvo, pergunte numa linha com opção clicável.
 
-**Concluído** quando ramo e alvo (matéria, heading ou trecho) estão definidos.
+**Concluído** quando ramo e alvo (matéria, heading, trecho ou recorte) estão definidos.
 
 ## Passo 1 — colher o material
 
@@ -40,7 +41,7 @@ Regras da árvore:
 - **Links**: todo ramo leva `link` para `<nota sem .md>#<heading exato>`, copiado do índice ou do `🔗 Na matéria`, nunca digitado de memória.
 - **Tamanho**: até ~25 caixas. Passou disso, divida em dois mapas por sub-heading.
 - **Leitura limpa (pedido do Pedro, 06/11/2026)**: caixas com **fundo liso e claro, sem hachura interna**. O `"estilo": "lapis"` (fonte manuscrita, traço solto) já sai com fundo liso; o hachurado só volta com `"preenchimento": "hachura"`, e só se ele pedir. Padrão do spec: `"layout": "misto"`, `"estilo": "lapis"`.
-- **Sem sobreposição e letra grande (pedido do Pedro, 06/11/2026)**: o `"rotulo"` (o porquê do erro) vai no nó `erro`. No misto, o script o escreve **acima da seta horizontal erro → regra**, nunca sobre a linha do ramo. Rótulo com até ~6 palavras. A fonte já é maior (raiz 36, ramo 26, caixas 21, rótulos 17): não reduza. Antes de propor, confira que nenhum rótulo cruza caixa ou linha.
+- **Sem sobreposição e letra grande (pedido do Pedro, 06/11/2026)**: o `"rotulo"` (o porquê do erro) vai no nó `erro`. No misto, o script o grava como **rótulo preso à seta** horizontal erro → regra (desde 09/11/2026: texto solto "voava" ao mexer nas caixas), nunca sobre a linha do ramo. Rótulo com até ~4 palavras, para caber na seta sem quebrar em duas linhas. A fonte já é maior (raiz 36, ramo 26, caixas 21, rótulos 17): não reduza. Antes de propor, confira que nenhum rótulo cruza caixa ou linha.
 
 Grave o spec em `$TMPDIR/mapa-spec.json` (fora do cofre), com `arquivo`, `titulo`, `embutir_em` e `raiz`.
 

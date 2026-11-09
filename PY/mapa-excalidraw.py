@@ -27,8 +27,9 @@ Opcionais no spec (desde 05/11/2026, pedido do Pedro: menos esticado na horizont
   "layout": "misto"      meio-termo: ramos em colunas, como no vertical, mas cada erro aponta para a
                          regra à DIREITA dele, numa linha só (o par erro → regra fica lado a lado).
   "rotulo" (em um nó)    texto curto escrito na seta que chega ao nó (ex.: por que errei). No misto,
-                         o rótulo do erro vai para cima da seta horizontal erro → regra, nunca
-                         sobre a linha do ramo (06/11/2026).
+                         o rótulo do erro vai na seta horizontal erro → regra, nunca na linha do
+                         ramo (06/11/2026). É sempre rótulo preso à seta (containerId), nunca
+                         texto solto: move junto com ela (09/11/2026).
   "estilo": "lapis"      fonte manuscrita (Excalifont) e traço fino mais solto, com fundo LISO e
                          claro nas caixas (desde 06/11/2026, pedido do Pedro: a hachura interna
                          atrapalhava a leitura).
@@ -280,7 +281,9 @@ def _elementos(no, pai, els, textos, lado=1):
         # nas setas em L da coluna ele ficava em cima da linha do ramo (06/11)
         rotulo = no.get("rotulo")
         if MISTO["on"]:
-            rotulo = (rotulo or pai.get("rotulo")) if lado == 2 else (None if lado == 0 else rotulo)
+            # o rótulo do pai vai só na 1ª seta do par (com origem + regra, não repete; 09/11)
+            herdado = pai.get("rotulo") if pai.get("filhos", [None])[0] is no else None
+            rotulo = (rotulo or herdado) if lado == 2 else (None if lado == 0 else rotulo)
         if rotulo:
             rot = "\n".join(textwrap.wrap(rotulo.strip(), 22))
             nl = rot.count("\n") + 1
@@ -288,17 +291,15 @@ def _elementos(no, pai, els, textos, lado=1):
             w = max(len(l) for l in rot.split("\n")) * fs * ESTILO["larg_char"]
             h = nl * fs * 1.25
             mx, my = (x0 + x1) / 2, (y0 + y1) / 2
-            if lado == 2:
-                # texto solto logo acima da seta, sem cruzar a linha
-                rt = _base("text", mx - w / 2, my - h - 8, w, h, TINTA, "transparent")
-                rt.update({"containerId": None})
-            else:
-                rt = _base("text", mx - w / 2, my - h / 2, w, h, TINTA, "transparent")
-                rt.update({"containerId": seta["id"]})
-                seta["boundElements"].append({"type": "text", "id": rt["id"]})
+            # rótulo preso à seta (containerId): o Excalidraw o centra na linha, abre a linha atrás
+            # dele e o move junto com a seta. Antes (06/11), no misto, era texto solto acima da
+            # seta e ficava "voando" ao mexer nas caixas (pedido do Pedro, 09/11).
+            rt = _base("text", mx - w / 2, my - h / 2, w, h, TINTA, "transparent")
+            rt.update({"containerId": seta["id"]})
+            seta["boundElements"].append({"type": "text", "id": rt["id"]})
             rt.update({"roundness": None, "fillStyle": "solid", "text": rot, "originalText": rot, "rawText": rot,
                        "fontSize": fs, "fontFamily": ESTILO["fonte"], "textAlign": "center",
-                       "verticalAlign": "top" if lado == 2 else "middle", "lineHeight": 1.25,
+                       "verticalAlign": "middle", "lineHeight": 1.25,
                        "autoResize": True})
             els.append(rt)
             textos.append((rt["id"], rot))

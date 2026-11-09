@@ -96,7 +96,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A reserva é a conta de caixa do país: quando ela **sobe**, o lançamento é ==débito==. É a contrapartida da exportação (C Exportação / D Ativos de reserva). Terceiro dia seguido trocando crédito e débito no BP (01/11, 03/11 e hoje). Atalho: <mark style="background:#fff88f">exportação, receita, redução de reserva e aumento de obrigação = crédito</mark>; importação, despesa, aumento de reserva e redução de obrigação = débito.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Crédito (C) | Débito (D) |
 > > > | --- | --- |
@@ -128,7 +128,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Cada lançamento tem um par: a exportação é **crédito** e, como entram divisas, o ==aumento de ativos de reserva== é **débito**. Você inverteu os dois lados do par (reincidência: no S1 de 01/11 já tinha trocado crédito e débito). Atalho: <mark style="background:#fff88f">exportação, receita, redução de reserva e aumento de obrigação = crédito</mark>; reserva que **sobe** = débito. **(E)** a contrapartida existe sempre; reserva é a conta de caixa.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Crédito (C) | Débito (D) |
 > > > | --- | --- |
@@ -160,7 +160,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > <mark style="background:#fff88f">Exportação, receita, redução de ativos de reserva e aumento de obrigações</mark> vão a **crédito**; <mark style="background:#fff88f">importação, despesa, aumento de ativos de reserva e redução de obrigações</mark> vão a **débito**. Importação é saída de recursos: debita-se a operação e credita-se a conta de caixa (reservas). **(C)** aumento de reservas é débito. **(D)** despesa é débito. **(E)** redução de obrigações é débito.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Crédito (C) | Débito (D) |
 > > > | --- | --- |

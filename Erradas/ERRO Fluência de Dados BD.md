@@ -360,7 +360,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Certo
 > > > A <mark style="background:#fff88f">decomposição (*slice/dice*)</mark> seleciona valores nas dimensões do cubo e projeta o resultado numa <span class="g-cond">vista de duas dimensões</span>, como uma planilha de produtos × cidades para um mês fixo.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > O nome "decomposição" não aparece no resumo do cofre, que só fala em *slice* e *dice*. Item literal ao livro que parece inventado: é a desconfiança de frase que parece forçada (o padrão do C01, 22/10).
 > >
@@ -380,7 +380,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Errado
 > > > O TEC não publicou comentário. No <mark style="background:#fff88f">PaaS</mark> o provedor entrega a plataforma de execução já com o **sistema operacional** (o comentário do #3052940 diz que o cliente "não instala nem gerencia máquinas virtuais ou sistemas operacionais"). É no **IaaS** que o usuário administra VM e SO. "Necessariamente controlados pelo usuário" é a troca do PaaS pelo IaaS.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > "Necessariamente" torna o item falso por si só: o SO é do usuário no IaaS, mas não no PaaS.
 > >
@@ -400,7 +400,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Certo
 > > > O TEC não publicou comentário. A divisão do <mark style="background:#fff88f">PaaS</mark> é: o <span class="g-cond">usuário</span> fica com **aplicações e dados**; o <span class="g-cond">provedor</span> fica com runtime, middleware, SO, servidores, armazenamento e rede. O item é a descrição literal dessa divisão (e consistente com o comentário do #3052940: no PaaS o SO fica com o provedor). Marquei Errado por desconfiança de uma frase longa que estava certa.
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > Veja a entrada do #3052940, logo abaixo.
 > > > **Fonte:** gabarito do TEC e comentário do #3052940; cofre `MATERIAS/P2 - Fluência de Dados BD.md:776`; (sem comentário próprio do TEC).
@@ -445,7 +445,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Errado
 > > > O TEC não publicou comentário. No <mark style="background:#fff88f">PaaS</mark> o cliente <span class="g-cond">não configura infraestrutura</span>: servidores, SO e rede ficam com o provedor, e o cliente se concentra em **aplicação e dados**. "Configurar os itens de infraestrutura" é o IaaS. A palavra <span class="g-cond">"apenas"</span> também denuncia o item, porque esconde que a infraestrutura nem é do cliente.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > O começo do item está certo (PaaS = ambiente para desenvolver aplicativos) e dá confiança para engolir a segunda metade, que é a troca com o IaaS.
 > >
@@ -469,7 +469,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > <mark style="background:#fff88f">Pivotamento</mark> vira **linhas em colunas** (tabela dinâmica); o <mark style="background:#fff88f">derretimento</mark> faz o caminho de volta, **colunas em linhas**. A C e a D descrevem o mesmo movimento (colunas → linhas), e só o derretimento tem esse nome. **(A)** e **(B)** trocam junção (une por chave) e derivação (calcula valor novo). **(E)** erra: a agregação aceita soma, média, contagem, máximo e mínimo.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Operação | O que faz |
 > > > | --- | --- |

@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
+> ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
+
 - Balanço Orçamentário (MCASP e NBC TSP 13) — 2 erros no caderno C02 (23/09/2026): critério de classificação receita x despesa, e um bloco V/F (TEC não publicou resolução; item III resolvido via cofre, item IV ainda em aberto).
 - Balanço Financeiro — 2 erros no caderno C02 (23/09/2026): confusão de definição com a DVP, e um cálculo numérico do saldo financeiro (resolvido via fórmula do cofre — ver 💭 Dúvidas respondidas).
 - Demonstração das Mutações do Patrimônio Líquido (DMPL) — 2 erros no caderno C02 (23/09/2026): onde entra o ajuste de exercício anterior, e a conta patrimônio social/capital social.
@@ -44,7 +47,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > No BO a despesa ==executada== é a ==empenhada== (regime orçamentário da despesa: art. 35, II, da Lei 4.320). A coluna Empenhadas ==contém== as em liquidação, liquidadas e pagas. Pagas e Liquidadas ==não incluem== restos a pagar de exercícios anteriores.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Coluna | Inclui | Não inclui |
 > > > | --- | --- | --- |
@@ -75,7 +78,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Item combinado: A e D ← DMPL (Contabilidade Geral); B ← qual demonstração responde; C e E ← Balanço Orçamentário (CASP). A E erra o ponto de CASP: a despesa executada é a ==empenhada==, nem a liquidada nem a paga. A D é a regra da DMPL: reserva de ==capital== altera o total do PL; reserva de ==lucros== só move de conta.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Estágio | É a despesa executada? |
 > > > | --- | --- |
@@ -109,7 +112,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > No Balanço Orçamentário, ==despesa executada é a empenhada== (R$ 500 mil), não a liquidada nem a paga. A coluna ==Despesas Pagas== mostra só o pago ==do exercício== (R$ 380 mil): o ==pagamento de restos a pagar não entra==.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Coluna | Valor no exemplo |
 > > > | --- | --- |
@@ -143,7 +146,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A linha de diferença serve para ==equilibrar== o quadro, então fica do lado ==menor==. Faltou receita (déficit)? A linha entra ==junto às receitas== para completá-las. Sobrou receita (superávit)? A linha entra ==junto às despesas==. A linha que não existe recebe um traço.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Linha | Lado |
 > > > | --- | --- | --- |

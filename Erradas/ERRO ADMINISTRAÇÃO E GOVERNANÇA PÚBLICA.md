@@ -42,7 +42,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A burocracia de Weber é um modelo ==positivo==, pensado para a ==eficiência== e um avanço sobre o patrimonialismo. As disfunções (apego às normas, excesso de papel, descaso pelo cidadão) são o ==excesso== dessas características: ==consequências indesejadas==, não traços de outro modelo.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Escassez | Característica visada | Excesso (disfunção) |
 > > > | --- | --- | --- |
@@ -73,7 +73,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > São ==três fases== do gerencialismo, e cada uma vê o usuário de um jeito: ==gerencialismo puro== → contribuinte (eficiência); ==consumerismo== → cliente (efetividade, qualidade); ==PSO== → ==cidadão== (==equidade==, accountability, transparência, participação).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Forma | Usuário | Foco |
 > > > | --- | --- | --- |

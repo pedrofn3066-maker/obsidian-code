@@ -42,7 +42,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > No ISS, quem cuida das grandes regras é a ==lei complementar== (hoje a LC 116/2003): ela fixa ==alíquotas máximas e mínimas==, ==exclui as exportações de serviços== e regula ==isenções e incentivos==. Não é ==imunidade direta== da CF (como no ICMS e no IPI) nem tarefa do ==Senado==: a CF ==delega à LC==.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Imposto | Exportação | Quem define |
 > > > | --- | --- | --- |
@@ -73,7 +73,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A súmula vinculante é um "atalho" do STF para fixar entendimento já repetido: exige <span class="g-num">==dois terços==</span> dos membros (8 de 11), ==reiteradas decisões== sobre matéria constitucional, pode nascer ==de ofício ou por provocação== (os legitimados da ADI) e só vincula ==a partir da publicação== na imprensa oficial. Vincula o ==Judiciário== e a ==Administração==, não o Legislativo.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Quórum | Para quê |
 > > > | --- | --- |
@@ -103,7 +103,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > O STF ==não pode mandar o Legislativo legislar== em prazo certo (separação de poderes): ao Poder competente ele só ==dá ciência==. O prazo de <span class="g-prazo">==trinta dias==</span> é exclusivo do ==órgão administrativo==.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Quem está omisso | Consequência |
 > > > | --- | --- |
@@ -133,7 +133,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Dois modelos, duas origens. O ==difuso== (qualquer juiz, no caso concreto) nasce nos ==EUA==, com ==Marbury v. Madison (1803)==, que firmou a ==supremacia da Constituição== e o poder do juiz de deixar de aplicar a lei contrária a ela. O ==concentrado== (um tribunal só, ação própria) é o modelo ==europeu/austríaco== de ==Hans Kelsen==. O Brasil combina os dois.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | Difuso | Concentrado |
 > > > | --- | --- | --- |
@@ -164,7 +164,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Cada Estado tem o seu "ADI estadual": a ==representação de inconstitucionalidade==, julgada pelo ==TJ==, que confronta lei ==estadual ou municipal== com a ==Constituição Estadual==. A CF faz uma exigência expressa: a legitimação tem de ser <span class="g-cond">==plural==</span>, é ==vedado entregá-la a um único órgão== (como só ao Procurador-Geral de Justiça).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | ADI (federal) | Representação estadual |
 > > > | --- | --- | --- |
@@ -196,7 +196,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A reserva de plenário existe para que a turma não decida ==sozinha e pela primeira vez== que uma lei é inconstitucional. Se o ==STF== ou o ==Plenário/órgão especial do próprio tribunal== já firmou esse entendimento, a turma <span class="g-cond">==só replica a tese==</span> e ==dispensa== nova remessa. A remessa obrigatória vale quando a questão é ==nova== no tribunal.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação na turma | Precisa do Plenário? |
 > > > | --- | --- |
@@ -227,7 +227,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > A reserva de plenário amarra só os ==tribunais==: o ==juiz singular== declara a inconstitucionalidade sozinho, no caso concreto. No tribunal, a ==turma ou câmara== (órgão fracionário) precisa levar a questão ao ==Plenário ou órgão especial==, que decide por <span class="g-num">==maioria absoluta==</span>. E não adianta "disfarçar": a turma que ==afasta a incidência== da lei sem declarar a inconstitucionalidade <span class="g-cond">==também viola==</span> a cláusula (==Súmula Vinculante 10==).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Quem decide | Pode afastar a lei sozinho? |
 > > > | --- | --- |
@@ -262,7 +262,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Na intervenção ==estadual== em Município por ordem judicial, quem provoca é o ==TJ== (dá provimento a representação), e o Governador ==fica vinculado== a decretar. Como já houve controle judicial, <span class="g-cond">==dispensa-se a apreciação da Assembleia==</span>, e o decreto ==se limita a suspender o ato impugnado==, se isso bastar. A ==requisição do STF== (ou do STJ ou do TSE) é da intervenção ==federal== no Estado por descumprimento de ordem judicial.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Intervenção por ordem/decisão judicial | Quem provoca | Controle político |
 > > > | --- | --- | --- |
@@ -295,7 +295,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Quando o ==Tribunal de Justiça dá provimento a representação== (para assegurar princípios da Constituição Estadual ou prover a execução de lei, ordem ou decisão judicial), quem intervém no Município é o ==Estado==. Nesse caso, <mark style="background:#fff88f">fica dispensada a apreciação da Assembleia Legislativa</mark> e o decreto só ==suspende a execução do ato impugnado==, se isso bastar. **(E)** a requisição do STF/STJ/TSE é outra via (descumprimento de ordem judicial por Estado, pela União, art. 34, VI); aqui a provocação é a representação ao TJ. **(A)** a União só intervém em Município de Território.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | | Intervenção federal (art. 34) | Intervenção estadual no Município (art. 35) |
 > > > | --- | --- | --- |
@@ -330,7 +330,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A competência plena do Estado é o <mark style="background:#fff88f">art. 24, § 3º</mark>: <u>inexistindo</u> lei federal de normas gerais, o Estado legisla por inteiro, para atender a suas peculiaridades. **(A)** o parágrafo único do art. 22 é a lei complementar que autoriza o Estado em matéria <u>privativa</u> da União, e não tem a ver com a falta de lei federal. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação. **(C)** o § 1º limita a União a normas gerais. **(E)** o § 1º do art. 25 é a competência remanescente.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Dispositivo | O que diz |
 > > > > > > | --- | --- |
@@ -360,7 +360,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > O Município suplementa a legislação federal e a estadual por <mark style="background:#fff88f">art. 30, II</mark>. O caput do art. 24 lista União, Estados e DF, e o Município <u>não consta</u> dele. **(B)** o parágrafo único do art. 23 é a lei complementar de cooperação na competência comum. **(C)** o parágrafo único do art. 22 é a lei complementar que autoriza os Estados em questões específicas de matéria privativa. **(E)** o art. 30, I é o interesse local, não a suplementação.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Dispositivo | O que dá |
 > > > > > > | --- | --- |
@@ -390,7 +390,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > O caput do art. 24 lista <mark style="background:#fff88f">União, Estados e DF</mark>: o Município <u>não consta</u>. Mas estar fora do caput não é ficar sem competência: o art. 30, II manda o Município <mark style="background:#fff88f">suplementar a legislação federal e a estadual no que couber</mark>. **(B)** põe o Município no art. 24 (ele está no art. 23, o da competência comum). **(C)** confunde "fora do caput" com "não legisla". **(D)** o art. 30, II já dá a competência, sem exigir lei complementar. **(E)** normas gerais são da União.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Ente | Art. 23 (fazer) | Art. 24 (legislar) |
 > > > > > > | --- | --- | --- |
@@ -417,7 +417,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Os artigos vizinhos têm verbos diferentes: o art. 21 é de <mark style="background:#fff88f">fazer (explorar)</mark> e o art. 22 é de <mark style="background:#fff88f">legislar</mark>, os dois só da União. Explorar serviços nucleares é do art. 21; legislar sobre atividades nucleares é <mark style="background:#fff88f">privativo da União</mark>, e não concorrente. **(A)** acerta a primeira metade e troca a segunda. **(C)** peculiaridades é o argumento da competência plena do Estado na concorrente. **(D)** comum é só para tarefas materiais. **(E)** o interesse local não alcança o tema.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Artigo | Verbo | Quem |
 > > > > > > | --- | --- | --- |
@@ -446,7 +446,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > A lei orgânica é votada em dois turnos, com <mark style="background:#fff88f">interstício <u>mínimo</u> de dez dias</mark>, e aprovada por <mark style="background:#fff88f">dois terços</mark> da Câmara. "Mínimo" é piso: quinze dias entre os turnos cumprem a regra. **(A)** transforma o piso em prazo exato. **(B)** são dois turnos. **(D)** e **(E)** trocam o quórum, que é de dois terços.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Exigência | Lei orgânica municipal |
 > > > > > > | --- | --- |
@@ -474,7 +474,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A intervenção do Estado em Município é exceção e só cabe nas hipóteses do art. 35. Uma delas é a <mark style="background:#fff88f">dívida fundada não paga por dois anos consecutivos</mark>, e não por três. Outra é o <mark style="background:#fff88f">provimento do TJ a representação</mark> para prover a execução de lei, ordem ou decisão judicial. **(A)** a União só intervém direto em Município de Território; em Município de Estado, quem intervém é o Estado. **(B)** descumprir ordem judicial autoriza a intervenção. **(E)** nesse caso o decreto se limita a suspender o ato, se bastar, e fica dispensada a apreciação do Legislativo.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Hipótese | Quem intervém | Detalhe |
 > > > > > > | --- | --- | --- |
@@ -502,7 +502,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > O número total de Deputados, e a representação por Estado e pelo DF, é <mark style="background:#fff88f">estabelecido por lei complementar</mark>, proporcionalmente à população. A CF fixa só o piso (8) e o teto (70). **(E)** é o quórum do art. 47. **(A)** inverte os sistemas: Câmara é proporcional, Senado é majoritário. **(B)** são três Senadores por Estado, com mandato de oito anos. **(C)** o Território elege quatro Deputados e nenhum Senador.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > > > > | Casa | Sistema | Composição |
 > > > > > > | --- | --- | --- |

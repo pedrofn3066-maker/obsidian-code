@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
+> ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros no split payment e no recolhimento pelo adquirente
 > ![[Mapa de erros - Split payment e adquirente (04-11).excalidraw]]
 
@@ -54,7 +57,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > ==15 dias== não é prazo de apreciação: é o prazo para **pagar** o ressarcimento depois que o prazo de apreciação vence sem manifestação (ou depois da fiscalização). Para **apreciar**: ==30 dias== (art. 40 + programa de conformidade), ==60 dias== (art. 40 sem programa, como o ==ativo imobilizado==), ==180 dias== (demais casos).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Prazo | Para quê |
 > > > | --- | --- |
@@ -85,7 +88,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > O prazo curto depende de ==duas condições juntas==: programa de conformidade **e** pedido que ==atenda ao art. 40== (ativo imobilizado ou até 150% da média). Faltou o art. 40, o pedido cai nos ==demais casos==: ==180 dias==, mesmo com programa de conformidade.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Programa de conformidade | Atende ao art. 40 | Prazo |
 > > > | --- | --- | --- |
@@ -143,7 +146,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Crédito de ==ativo imobilizado== é uma das hipóteses do ==art. 40== (a outra é o pedido de até ==150% da média== mensal dos 24 meses). Quem cai no art. 40 tem prazo curto: ==30 dias== com programa de conformidade, ==60 dias== sem ele. Os ==180 dias== são só para os ==demais casos==, fora do art. 40.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Prazo |
 > > > | --- | --- |
@@ -177,7 +180,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — E
 > > > A escada tem três degraus: ==30 dias== para quem está em programa de conformidade e atende ao art. 40; ==60 dias== para quem atende ao art. 40 (ativo imobilizado ou valor até 150% da média), fora da conformidade; ==180 dias== nos <span class="g-cond">==demais casos==</span>. O item tirava as duas portas (conformidade e art. 40), então é 180.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Conformidade? | Atende ao art. 40? | Prazo |
 > > > | --- | --- | --- |
@@ -355,7 +358,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Se o Fisco ==não se manifestar== no prazo, o crédito é ressarcido nos <span class="g-prazo">15 dias</span> seguintes. Ressarcir **não** fecha a porta: os créditos ressarcidos ==podem ser fiscalizados depois==. As outras trocam o prazo (programa de conformidade = 30 dias, não 60), o efeito da fiscalização (os prazos ficam **suspensos**, não interrompidos) e o teto (a fiscalização tem limite de <span class="g-prazo">360 dias</span>).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ponto | Regra |
 > > > | --- | --- |
@@ -2240,7 +2243,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Errado: a vedação é total, não um percentual de 5%
 > > > O art. 147, VII, da LC 227/2026 exige que a instituição <mark style="background:#fff88f">não efetue distribuição de lucro a qualquer título</mark> para ser considerada "sem fins lucrativos com finalidade de relevância pública e social". Não existe "meio lucro": um único real do superávit que vá para sócio, diretor ou mantenedor já tira a natureza especial da entidade perante o ITCMD. Todo o recurso deve ser reinvestido na promoção dos direitos dos arts. 5º, 6º e Título VIII da CF.
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > Troca a vedação absoluta por um percentual que soa razoável (5% do superávit) — em benefício/imunidade tributária, "sem fins lucrativos" nunca admite grau: é tudo ou nada.
 > >
@@ -2291,7 +2294,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Certo: a instituição do usufruto é doação, e o fato gerador nasce nessa data
 > > > O usufruto convencional nasce da vontade das partes (contrato ou testamento), diferente do legal (ex.: pais sobre bens de filho menor). <mark style="background:#fff88f">Instituir esse direito é uma transmissão gratuita com valor econômico</mark> — o dono doa apenas o uso e a fruição — e o fato gerador ocorre na data dessa instituição (art. 151, II, "c").
-> > >
+> >
 > > > [!tip] 💡 Macete
 > > > Instituir usufruto = fato gerador (doação, art. 151, II, "c"); **extinguir** usufruto = não incidência (art. 150, II) — o imposto pega a entrada, nunca a saída.
 > >
@@ -2362,7 +2365,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — Errado: pluralidade de domicílio se resolve pela DIRPF, não pela localização física do bem
 > > > Para bens móveis, a competência do ITCMD segue o **domicílio das pessoas** (do de cujus, do doador, do herdeiro ou do donatário — art. 159, I e II), não o local físico do ativo — isso só vale no caso residual do inciso III (transmitente e recebedor ambos no exterior). Havendo pluralidade de domicílio, <mark style="background:#fff88f">presume-se como domicílio o informado na declaração de rendimentos (IRPF)</mark> entregue à Receita Federal (art. 159, § 2º).
-> > >
+> >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > Troca o critério pessoal (domicílio da pessoa, regra geral para bens móveis) pelo critério físico/territorial (que só vale para imóveis, art. 158, e para o caso residual do art. 159, III).
 > >

@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
+> ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
+
 - **Análise Vertical × Horizontal — 3 erros seguidos no caderno C04 (24/09/2026), sempre trocando a direção.** É o ponto mais claro: matéria inteiramente nova (nunca estudada antes), e as bancas adoram testar exatamente a troca AH↔AV. Grude o macete: **Horizontal = tempo** (mesma conta, anos diferentes), **Vertical = estrutura** (contas diferentes, mesmo ano).
 - **Fórmulas de índices trocadas por "quase certo"** — 2 erros (liquidez seca marcada como corrente; participação de capital de terceiros com só o PNC no numerador). O padrão: memorizar por decoreba sem entender o que cada índice exclui/inclui erra fácil quando a banca troca uma palavra da fórmula.
 - **Cálculo de rentabilidade usando a base errada** — 2 erros (ROE calculado sobre o Passivo em vez do Patrimônio Líquido; giro/margem com ativo total em vez de ativo total **médio**, quando o enunciado fornece a média). Sempre conferir qual base o enunciado está pedindo antes de aplicar a fórmula decorada.
@@ -53,7 +56,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A alternativa certa vinha da ==DMPL== e não foi marcada. Reserva de ==lucros== nasce do próprio lucro, que já está no PL: só ==move de conta==. Reserva de ==capital== entra de fora (ex.: ágio na emissão de ações): ==aumenta o total==. A B troca DVA por DMPL: quem mostra a ==destinação do lucro== é a DMPL.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Evento | Total do PL |
 > > > | --- | --- |
@@ -86,7 +89,7 @@ tags:
 > > > A reserva de ==lucros== é feita com o lucro que ==já está no PL==: sai de Lucros Acumulados e vai para a reserva, e o ==total não muda==. A reserva de ==capital== e o ==aumento de capital com recursos novos== trazem valor ==de fora==, e o total ==sobe==. Você inverteu I e II.
 > > >
 > > > ⚠️ Ressalva do Pedro (09/11): o enunciado não dizia de onde veio a reserva de capital, e ele leu como remanejamento. Mas a lei não admite reserva de capital por remanejamento: o art. 182, § 1º, da Lei 6.404 só lista entradas de fora (ágio na subscrição, alienação de partes beneficiárias e bônus de subscrição). Mesmo nessa leitura, a D continuava errada, porque afirma que a reserva de lucros (I) altera o total.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Evento | Total do PL |
 > > > | --- | --- |
@@ -117,7 +120,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > O PL é uma caixa com gavetas. ==Altera o total== o que entra ou sai da caixa: o ágio (I) entra em dinheiro, e os dividendos declarados (IV) saem para o passivo. ==Não altera== o que só muda de gaveta: Lucros Acumulados → reserva estatutária (II) e reserva de lucros → capital social (III).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Evento | Contrapartida | Total do PL |
 > > > | --- | --- | --- |
@@ -2061,7 +2064,7 @@ tags:
 > >
 > > > [!tip] 💡 Macete
 > > > Quanto maiores os **custos fixos** em relação ao total, maior o GAO — pense nos custos fixos como uma "alavanca": pequenas variações nas vendas fazem o lucro balançar muito mais, porque os custos fixos não acompanham. Esse é o par da Alavancagem Operacional já registrado em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C]] (GAO = 1 + Custos Fixos/Lucro).
-> > >
+> >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#Alavancagem Operacional × Alavancagem Financeira|P1 — Alavancagem Operacional × Financeira]] · [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)|Avançada — Bloco C (GAO)]] — mesmo índice, duas notas ligadas.
 > > > **Fonte:** TEC (comentário da questão, cita material próprio de MBA em Controladoria e Finanças)

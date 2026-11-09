@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
+> ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Erros no Simples Nacional (1/3): crédito de ICMS, ICMS fora do DAS e ISS (07/11)
 > ![[Mapa de erros - Simples, ICMS e ISS (07-11).excalidraw]]
 
@@ -73,7 +76,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A multa isolada **tem teto**. Com ==tributo vinculado==, ==60%== é o teto **sem** agravantes; ==100%== só **com** agravantes. O enunciado disse "sem circunstâncias agravantes": fica no 60%.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Base da multa | Sem agravantes | Com agravantes |
 > > > | --- | --- | --- |
@@ -103,7 +106,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Mesmo erro da manhã, na outra linha da tabela: você pegou o número ==com agravantes== num caso ==sem agravantes==. Sem tributo vinculado, sobre o ==valor da operação==: ==20%==; ==30%== só com agravantes.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Base da multa | Sem agravantes | Com agravantes |
 > > > | --- | --- | --- |
@@ -136,7 +139,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > O teto maior acompanha a base menor: sobre o ==tributo vinculado==, até ==60%== (==100%== com agravantes); sobre o ==valor da operação== (que é bem maior que o tributo), só ==20%== (==30%== com agravantes).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Base da multa | Teto | Com agravantes |
 > > > | --- | --- | --- |
@@ -193,7 +196,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > A, B, D e E estão ==todas no rol do emitente== (art. 61): ==valor fixo==, ==regime de caixa==, operação ==imune== e serviço de ==transporte==. Em nenhuma delas o vendedor paga o ICMS "normal" do Simples. Na C, o vendedor está no Simples comum e ==pode consignar==; o uso e consumo só tira o crédito ==do comprador== (art. 62).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Alternativa | Está no art. 61 (emitente)? |
 > > > | --- | --- |
@@ -226,7 +229,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O ==emitente== olha para o ==próprio ICMS==: se ele não paga ICMS "normal" no Simples (==isento na faixa==, operação ==imune==, valor fixo, regime de caixa...), não há crédito para passar adiante. O ==destino== da mercadoria (==uso e consumo==) é problema do ==comprador==, que não se credita (art. 62), mas não proíbe o emitente de consignar.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Regra de quem | Emitente pode consignar? |
 > > > | --- | --- | --- |
@@ -257,7 +260,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > Duas listas, dois destinatários. O ==emitente optante== não consigna a expressão do crédito (art. 61) quando o ICMS dele não é o "normal" do Simples: ==valor fixo==, ICMS ==não devido pelo Simples==, ==isenção estadual na faixa==, operação ==imune==, ==regime de caixa== ou serviço de ==comunicação e transporte==. Já o ==adquirente== não se credita (art. 62) quando a mercadoria ==não vai para comercialização ou industrialização== (uso e consumo). Operação interna não impede nada.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Quem | Regra | Situações |
 > > > | --- | --- | --- |
@@ -287,7 +290,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — D
 > > > A base decide o teto. ==Com tributo vinculado==, a multa isolada vai até ==60% do tributo== (==100%== com agravantes). Os ==20%== (==30%== com agravantes) são para quando ==não há tributo==, só ==valor da operação==. A alternativa A juntou o percentual de uma base com a outra.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Base da multa isolada | Teto | Com agravantes |
 > > > | --- | --- | --- |
@@ -317,7 +320,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Quem interrompe é o ==ato do devedor==: pedir parcelamento já é ==reconhecer a dívida== (confissão extrajudicial, ato inequívoco do art. 174, parágrafo único, IV). O desfecho do pedido não importa: ==ainda que indeferido==, interrompe (Súmula STJ 653). E é ==interrupção== (zera e recomeça), não suspensão.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Efeito na prescrição |
 > > > | --- | --- |
@@ -351,7 +354,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A denúncia espontânea perdoa a ==punição==, não o ==tempo do dinheiro==: o contribuinte paga o ==tributo + juros de mora== (o art. 138 exige os dois) e ficam afastadas ==as multas, punitiva e moratória== (STJ). Juros não são sanção: remuneram o atraso, por isso continuam.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Parcela | Na denúncia espontânea |
 > > > | --- | --- |
@@ -383,7 +386,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O CTN tem ==um só instituto== para quem confessa e paga antes do Fisco: a ==denúncia espontânea==. Com o ==tributo e os juros de mora== pagos, ela ==exclui a responsabilidade== pela infração: não há multa, nem reduzida. Só vale ==antes de qualquer procedimento== ou medida de fiscalização ligada à infração. "Arrependimento eficaz" e "desistência voluntária" são do Direito Penal: a FCC os traz como nome falso.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Nome na alternativa | Existe no CTN? |
 > > > | --- | --- |
@@ -413,7 +416,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > A diferença que ==ninguém tinha declarado== é novidade para o Fisco: confessá-la e pagá-la ==antes de qualquer procedimento== é denúncia espontânea, ==mesmo no lançamento por homologação==, e afasta multa punitiva e moratória (Tema 385). O que fica sem denúncia é o débito ==já declarado e pago com atraso== (Súmula 360): esse o Fisco já conhecia.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Denúncia espontânea? |
 > > > | --- | --- |
@@ -443,7 +446,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > Há ==dois tetos== conforme a base: com ==tributo ou crédito vinculado==, até ==60%== dele (100% com agravantes); ==sem tributo vinculado==, mas com valor de operação, até ==20%== da operação (30% com agravantes). Os 20% que você lembrou são o teto da segunda base.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Base da multa isolada | Teto | Com agravantes |
 > > > | --- | --- | --- |
@@ -473,7 +476,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — B
 > > > O que interrompe é o ==pedido==, não o deferimento: pedir parcelamento é ==reconhecer a dívida== (confissão extrajudicial, ato inequívoco do art. 174, IV). Por isso, ==ainda que indeferido==, interrompe (Súmula STJ 653). O parcelamento ==de ofício==, sem anuência do contribuinte, é que não interrompe.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Interrompe a prescrição? |
 > > > | --- | --- |
@@ -504,7 +507,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — C
 > > > Parcelar é só ==dividir a dívida no tempo==: não é perdão. Por isso, em regra, ==juros e multas continuam== correndo e sendo cobrados. Só uma ==lei em contrário== (um programa de parcelamento com redução, por exemplo) pode tirá-los. O parcelamento depende de ==lei específica== e usa, ==subsidiariamente, as regras da moratória== (não as da compensação).
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Ponto | Regra do art. 155-A |
 > > > | --- | --- |
@@ -535,7 +538,7 @@ tags:
 > >
 > > > [!success] ✅ Resposta — A
 > > > Contar ==do fato gerador== (art. 150, § 4º) é privilégio de quem ==pagou== alguma coisa: há o que homologar. ==Sem pagamento==, não há homologação, e a regra volta à geral do art. 173, I: <span class="g-prazo">==1º dia do exercício seguinte==</span> àquele em que o lançamento poderia ter sido feito. Fato em 2019 → começa em 1º/01/2020.
-> > >
+> >
 > > > [!example]- 🧩 Quadro
 > > > | Situação | Termo inicial |
 > > > | --- | --- |
