@@ -7,7 +7,7 @@
   "exposeInternalModules": true,
   "focusOnNewInstance": true,
   "hideStatusBar": "focused",
-  "showTerminalTabPrefix": false,
+  "showTerminalTabPrefix": true,
   "tabStatus": "animated",
   "interceptKeysWhenFocused": true,
   "interceptLogging": true,

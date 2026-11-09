@@ -17,6 +17,54 @@ tags:
 ### Outubro 2026
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Lei 8.112: exoneração só após o PAD; prescrição disciplinar desde o conhecimento (CD6 da /caderno, C04 DADM Q15).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Lei 8.112: mandato classista sem remoção de ofício; tempo conta, exceto merecimento (CD5 da /caderno, C04 DADM Q12, ilusão de saber).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Lei 8.112: indenizações (ajuda de custo, diárias, transporte, auxílio-moradia) × adicionais (CD4 da /caderno, C04 DADM Q9).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Chefia remunerada por cargo em comissão, sem acumular vínculos nem somar tetos (CD3 da /caderno, C04 DADM Q5).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Prescrição da improbidade: 8 anos do fato, permanente do dia em que cessou (CD2 da /caderno, C04 DADM Q26).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Processo legislativo: veto só dentro dos 15 dias, sem veto tardio (ADPF 893) (P12 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Formalização (Lei 14.133, art. 90): facultado chamar remanescentes, nas condições do vencedor (P11 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Nulidade do contrato (Lei 14.133): só se de interesse público; eficácia futura até 6 meses + 1 prorrogação (P9 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Poder Legislativo: decreto legislativo (CN exclusiva) × resolução (Casas e delegação) (P8 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Poder Legislativo: delegação ao Presidente por resolução do CN; Casas por resolução (P7 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Poder Legislativo: Mesa declara a perda nos incisos III a V; Ministro de Estado não perde o mandato (P7 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Improbidade: sanções sempre prescrevem, mesmo com dano ao erário (P6 da /slot S4, 2ª vez no dia).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Improbidade: fim da culpa retroage só sem trânsito em julgado (Tema 1.199) (P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Improbidade: legitimidade concorrente do MP e da PJ interessada; Defensoria não (P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Improbidade: sanções prescrevem; ressarcimento por ato doloso é imprescritível; o de TC prescreve (P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Improbidade: sem foro por prerrogativa; prefeito responde pelo DL 201 e pela LIA (P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** Empréstimo contratado e não liberado: não é passivo, mas tem controle contábil e nota explicativa (P4 da /slot S3, certeza e errou).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).

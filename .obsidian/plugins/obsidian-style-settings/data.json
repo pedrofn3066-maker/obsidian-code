@@ -162,7 +162,7 @@
   "anuppuccin-theme-settings-extended@@catppuccin-theme-dark-extended": "ctp-amoled-dark",
   "anuppuccin-theme-settings@@anp-td-highlight": "anp-table-col-alt",
   "anuppuccin-theme-settings@@anp-header-margin-value": 4,
-  "anuppuccin-theme-settings@@file-line-width": 890,
+  "anuppuccin-theme-settings@@file-line-width": 1050,
   "anuppuccin-theme-settings@@anp-callout-select": "anp-callout-sleek",
   "anuppuccin-theme-settings@@bold-weight": "600",
   "anuppuccin-theme-settings@@anp-cursor": "initial",
@@ -173,7 +173,7 @@
   "anuppuccin-theme-settings@@callout-title-padding": "4px",
   "anuppuccin-theme-settings@@anp-table-align-th": "center",
   "anuppuccin-theme-settings@@anp-table-highlight-opacity": 0.5,
-  "anuppuccin-theme-settings@@anp-font-live-preview-wt": "400",
+  "anuppuccin-theme-settings@@anp-font-live-preview-wt": "500",
   "pln@@pln-hi-line": true,
   "pln@@pln-hi-line-hover": true,
   "pln@@pln-hi-tr": true,
@@ -198,7 +198,9 @@
   "vicious@@vibrant-folders": false,
   "blue-topaz-theme@@font-family-change-to-default": false,
   "anuppuccin-theme-settings@@anp-preview-width-pct": 90,
-  "anuppuccin-theme-settings@@file-margins": 50,
+  "anuppuccin-theme-settings@@file-margins": 60,
   "anuppuccin-theme-settings@@anp-colorful-frame-color@@dark": "#E21919",
-  "anuppuccin-theme-settings@@anp-stacked-header-width": 50
+  "anuppuccin-theme-settings@@anp-stacked-header-width": 50,
+  "anuppuccin-theme-settings@@anp-font-preview-wt": "300",
+  "anuppuccin-theme-settings@@anp-font-editor-wt": "400"
 }

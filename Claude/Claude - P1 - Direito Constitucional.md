@@ -8,6 +8,77 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · Direito Constitucional · Delegação por resolução; Casas por resolução (P7 da /slot S4)
+> **Explicação do Tutor:**
+> ==Lei== (CN com sanção), ==decreto legislativo== (CN exclusiva), ==resolução== (cada Casa). Exceção: a ==delegação ao Presidente== é do CN, mas por ==resolução==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Veículo |
+> > | --- | --- |
+> > | CN com sanção | lei |
+> > | CN exclusiva | decreto legislativo |
+> > | Câmara ou Senado | resolução |
+> > | delegação ao Presidente | resolução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Resumo do capítulo]]
+
+> [!question]- 09/11/2026 · Direito Constitucional · Mesa declara a perda (III a V); Ministro de Estado não perde (P7 da /slot S4, chute)
+> **Explicação do Tutor:**
+> Fato ==objetivo== (falta a 1/3, direitos políticos, Justiça Eleitoral): ==Mesa declara==. Juízo ==político== (decoro, incompatibilidade, condenação criminal): ==Plenário==. ==Ministro de Estado não perde o mandato==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Hipótese | Quem resolve |
+> > | --- | --- |
+> > | decoro, incompatibilidade, condenação | Plenário |
+> > | falta a 1/3, direitos políticos, JE | Mesa declara |
+> > | Ministro de Estado | não perde |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]]
+
+> [!question]- 09/11/2026 · Direito Constitucional · Decreto legislativo × resolução: quem decide (P8 da /slot S4, 2 erros)
+> **Explicação do Tutor:**
+> Pergunte ==quem decide==. ==Congresso inteiro, sem sanção== (julgar contas, autorizar guerra) = ==decreto legislativo==. ==Câmara ou Senado sozinho== = ==resolução==. Única exceção: ==delegação ao Presidente== = ==resolução do CN==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem decide | Veículo |
+> > | --- | --- |
+> > | CN exclusiva | decreto legislativo |
+> > | Câmara ou Senado | resolução |
+> > | CN delega ao Presidente | resolução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Resumo do capítulo]]
+
+> [!question]- 09/11/2026 · Direito Constitucional · Veto só no prazo de 15 dias (P12 da /slot S4)
+> **Explicação do Tutor:**
+> O veto tem ==prazo fatal de 15 dias==. Expirado, ==não há veto tardio==, mesmo sem promulgação (ADPF 893).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | Pode vetar? |
+> > | --- | --- |
+> > | dentro de 15 dias | sim |
+> > | depois, ainda sem promulgação | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]
+
+> [!question]- 09/11/2026 · Direito Constitucional · Chefia remunerada: cargo em comissão, sem somar tetos (CD3 da /caderno, C04 DADM Q5)
+> **Explicação do Tutor:**
+> Chefia, direção e assessoramento cabem a ==cargo em comissão== ou ==função de confiança== (art. 37, V). Chefiar ==não gera vínculo acumulável== nem ==teto separado==. Leia a alternativa ==até o fim==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Veículo | Quem ocupa |
+> > | --- | --- |
+> > | função de confiança | só efetivo |
+> > | cargo em comissão | livre, % mínimo de carreira |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Direito Constitucional · ISS: a lei complementar exclui a exportação de serviços, não o Senado (L6 da `/aula`, reincidência de 12/10)

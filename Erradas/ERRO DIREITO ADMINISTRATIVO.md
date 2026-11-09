@@ -31,6 +31,376 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (12 dúvidas · clique para expandir)
+> > [!question]- 09/11 11:35 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — fim da culpa retroage só sem trânsito em julgado
+> > Em 2019, Caio foi condenado por ato de improbidade culposo que causou lesão ao erário, e a sentença transitou em julgado. Tício respondia a ação idêntica, ainda sem trânsito em julgado quando a Lei 14.230/2021 entrou em vigor. Segundo o STF, a extinção da modalidade culposa
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">alcança Caio e Tício, por ser lei mais benéfica, como na lei penal.</mark>
+> > (B) <mark style="background:#affad1">não alcança Caio, mas alcança Tício, e cabe ao juiz verificar se houve dolo.</mark>
+> > (C) alcança Caio só na execução das penas e não alcança Tício.
+> > (D) não alcança nenhum dos dois, porque a lei de improbidade é irretroativa em qualquer caso.
+> > (E) alcança Tício e, com ela, os novos prazos de prescrição, contados desde o ajuizamento da ação.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A lei de improbidade ==não é lei penal==: o benefício não volta sobre a ==coisa julgada==. Sem trânsito, o tipo culposo sumiu e o juiz <span class="g-cond">==analisa se houve dolo==</span>. Com trânsito, a condenação fica, ==nem na execução das penas== retroage. E a prescrição nova ==não retroage== em caso nenhum: conta da publicação da lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Mudança | Com trânsito | Sem trânsito |
+> > > | --- | --- | --- |
+> > > | fim da culpa | não retroage | retroage (juiz vê o dolo) |
+> > > | prescrição nova | não retroage | não retroage |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC usa a analogia com a lei penal (retroatividade benéfica ampla) como isca. O STF afastou: vale a coisa julgada.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > STF, ARE 843.989 (Tema 1.199), tese 2: "A norma benéfica da Lei 14.230/2021 revogação da modalidade culposa do ato de improbidade administrativa, é irretroativa, em virtude do artigo 5º, inciso XXXVI, da Constituição Federal, não tendo incidência em relação à eficácia da coisa julgada; nem tampouco durante o processo de execução das penas e seus incidentes;" Tese 3: "A nova Lei 14.230/2021 aplica-se aos atos de improbidade administrativa culposos praticados na vigência do texto anterior, porém sem condenação transitada em julgado, em virtude da revogação expressa do tipo culposo, devendo o juízo competente analisar eventual dolo por parte do agente."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]] (`MATERIAS/P1 - Direito Administrativo.md:4895`) · grifei em vermelho a coluna "com trânsito" e a coisa julgada no texto literal
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:4895` e `:4918` (STF, Tema 1.199; Estratégia, Improbidade, p. 16)
+>
+> > [!question]- 09/11 11:35 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — legitimidade: MP e PJ interessada, Defensoria não
+> > Sobre a legitimidade na ação de improbidade, segundo o STF e o STJ, está correto:
+> >
+> > (A) só o Ministério Público pode propor a ação, como diz o texto da lei após 2021.
+> > (B) <mark style="background:#affad1">o MP e a pessoa jurídica interessada têm legitimidade concorrente e disjuntiva, também para o acordo de não persecução civil.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a Defensoria Pública pode propor a ação quando houver interesse de hipossuficientes.</mark>
+> > (D) a pessoa jurídica lesada só propõe a ação em litisconsórcio com o MP.
+> > (E) é obrigatória a defesa do agente pela advocacia pública que emitiu o parecer.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O texto da lei de 2021 dava a ação só ao MP, mas o STF devolveu a legitimidade à ==pessoa jurídica lesada==: as duas são <span class="g-comp">==concorrentes e disjuntivas==</span> (qualquer uma propõe sozinha), também para o acordo de não persecução civil. A ==Defensoria Pública não tem legitimidade== (STJ, 2025). A defesa pela advocacia pública ==não é obrigatória==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Propõe? |
+> > > | --- | --- |
+> > > | MP | sim |
+> > > | PJ interessada (lesada) | sim, sozinha (concorrente e disjuntiva) |
+> > > | Defensoria Pública | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Hipossuficiente" puxa a Defensoria, mas improbidade é ação sancionatória, não tutela de necessitado.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do julgado, não é texto oficial): "o STF (ADIs 7042 e 7043, 31/8/2022) reconheceu legitimidade concorrente e disjuntiva do MP e da pessoa jurídica interessada (a lesada), também para o acordo de não persecução civil. [...] A Defensoria Pública não tem legitimidade (STJ, 19/8/2025)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] (`MATERIAS/P1 - Direito Administrativo.md:5171`) · grifei em vermelho "A Defensoria Pública não tem legitimidade"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5171` (ADIs 7042 e 7043; STJ, 19/8/2025; Estratégia, Improbidade, p. 89–90 e 116)
+>
+> > [!question]- 09/11 11:35 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — sanções prescrevem; ressarcimento doloso não
+> > Quanto à prescrição em matéria de improbidade, segundo o STF:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a ação para aplicar as sanções da Lei de Improbidade é imprescritível quando o ato é doloso.</mark>
+> > (B) <mark style="background:#affad1">é imprescritível o ressarcimento fundado em ato doloso tipificado na Lei de Improbidade, mas prescreve o ressarcimento fundado em decisão de Tribunal de Contas.</mark>
+> > (C) é imprescritível o ressarcimento fundado em decisão de Tribunal de Contas, por ser título executivo.
+> > (D) todo ressarcimento ao erário é imprescritível, seja o ato doloso ou culposo.
+> > (E) o ressarcimento fundado em ato doloso prescreve nos mesmos prazos das sanções.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Separe os dois pedidos. ==Punir== (multa, perda da função, suspensão de direitos) <span class="g-prazo">==sempre prescreve==</span>. ==Devolver o dinheiro== por ato doloso de improbidade é ==imprescritível==. Mas o ressarcimento cobrado com base em ==decisão de Tribunal de Contas prescreve==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pretensão | Prescreve? |
+> > > | --- | --- |
+> > > | sanções da LIA | sim, sempre |
+> > > | ressarcimento por ato doloso da LIA | não |
+> > > | ressarcimento fundado em decisão de TC | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC empresta a imprescritibilidade do ressarcimento para as sanções. O dolo torna imprescritível só a devolução, nunca a punição.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > STF, RE 852.475: "São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] (`MATERIAS/P1 - Direito Administrativo.md:5277`) · grifei em vermelho "a ação de improbidade (sanções) é sempre prescritível"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5277` e `:1060` (RE 852.475; Tema 899; Estratégia, Improbidade, p. 111 e 113)
+>
+> > [!question]- 09/11 11:35 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — sem foro por prerrogativa; prefeito responde pelo DL 201 e pela LIA
+> > Sobre os sujeitos e as condutas na improbidade, segundo a jurisprudência, está correto:
+> >
+> > (A) governadores respondem só por crime de responsabilidade, como o Presidente da República.
+> > (B) <mark style="background:#affad1">o prefeito pode responder tanto pelo Decreto-Lei 201/1967 quanto pela Lei de Improbidade.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a ação de improbidade contra agente com foro por prerrogativa tramita no tribunal competente para o crime comum.</mark>
+> > (D) contratar temporários sem concurso, com base em lei local, configura por si só atentado aos princípios da administração.
+> > (E) o caixa dois eleitoral afasta a ação de improbidade, que fica absorvida pelo crime eleitoral.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> > *Item combinado: A ← Sujeitos (Pet 3240); B ← Sujeitos (Tema 576); C ← Apuração e ação (foro); D ← Atentado aos princípios (Tema 1108); E ← Independência das instâncias (Tema 1260).*
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ação de improbidade é civil-sancionatória e corre no ==juiz de primeiro grau==, <span class="g-comp">==sem foro por prerrogativa de função==</span>, mesmo contra quem tem foro no crime. E o ==duplo regime== vale para todo agente político, menos o Presidente: o ==prefeito responde pelo DL 201/1967 e pela LIA==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | foro | não há foro por prerrogativa; 1º grau |
+> > > | Presidente | só crime de responsabilidade |
+> > > | governador e prefeito | LIA e crime de responsabilidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação pelo processo penal: o foro do crime comum não se estende à ação de improbidade.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > STF, Pet 3240, item 1: "Os agentes políticos, com exceção do Presidente da República, encontram-se sujeitos a um duplo regime sancionatório, de modo que se submetem tanto à responsabilização civil pelos atos de improbidade administrativa, quanto à responsabilização político-administrativa por crimes de responsabilidade."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]] (`MATERIAS/P1 - Direito Administrativo.md:5180`) · [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]] (`:4939`) · grifei em vermelho "sem foro por prerrogativa de função" e "Prefeito processado pelo DL 201/1967 também responde por improbidade"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5180` e `:4939` (ADI 2797; Pet 3240; RE 976.566, Tema 576; Estratégia, Improbidade, p. 24, 101–102 e 123)
+>
+> > [!question]- 09/11 11:43 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — sanções sempre prescrevem, mesmo com dano (2ª vez no dia)
+> > Sobre as sanções da Lei de Improbidade (multa, perda da função, suspensão dos direitos políticos), é correto afirmar que a pretensão de aplicá-las
+> >
+> > (A) é imprescritível se o ato for doloso.
+> > (B) <mark style="background:#affad1">é sempre prescritível.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">é imprescritível se houver dano ao erário.</mark>
+> > (D) prescreve só se o ato for culposo.
+> > (E) é imprescritível quando reconhecida por Tribunal de Contas.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==dano ao erário== torna imprescritível só a ==devolução do dinheiro== (e só se o ato for doloso). A ==punição== <span class="g-prazo">==sempre prescreve==</span>, com ou sem dano, com ou sem dolo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pretensão | Prescreve? |
+> > > | --- | --- |
+> > > | sanções da LIA | sim, sempre |
+> > > | ressarcimento por ato doloso da LIA | não |
+> > > | ressarcimento fundado em decisão de TC | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 2ª vez no mesmo dia (P5 com "doloso", P6 com "dano"). Âncora: imprescritível é o dinheiro, não a pena.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > STF, RE 852.475: "São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] (`MATERIAS/P1 - Direito Administrativo.md:5277`) · grifo vermelho já existente (P5), não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5277` (RE 852.475; Tema 899; Estratégia, Improbidade, p. 111 e 113)
+>
+> > [!question]- 09/11 12:06 · Direito Administrativo · Treino de nulidade dos contratos (estilo FCC, item ilustrativo, sem lastro de prova) — suspensão ou nulidade só se for medida de interesse público
+> > Constatada irregularidade na execução de contrato administrativo, sem possibilidade de saneamento, a Lei 14.133/2021 determina que a suspensão da execução ou a declaração de nulidade
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é obrigatória, por força do princípio da legalidade.</mark>
+> > (B) <mark style="background:#affad1">só será adotada se revelar medida de interesse público; não sendo, o poder público opta pela continuidade do contrato e pela indenização por perdas e danos.</mark>
+> > (C) depende de autorização prévia do Tribunal de Contas.
+> > (D) é discricionária, sem necessidade de avaliar impactos.
+> > (E) só pode ser decidida pelo Poder Judiciário.
+> >
+> > **Marquei:** 🟥 A (chute; a dúvida era com a B) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na Lei 14.133 a nulidade é ==exceção==: mesmo com irregularidade insanável, só se suspende ou anula <span class="g-cond">==se for medida de interesse público==</span>, pesando custo da paralisação, empregos, deterioração da obra etc. Se não for, ==o contrato continua== e a irregularidade vira ==indenização por perdas e danos==, com responsabilização.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Irregularidade insanável | Consequência |
+> > > | --- | --- |
+> > > | parar ou anular é de interesse público | suspende ou declara nulo |
+> > > | não é | continua + perdas e danos + responsabilização |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Legalidade obriga a anular" é a regra antiga. Seu instinto (continuidade, nenhum princípio absoluto) estava certo: confie nele quando a lei nova pondera consequências.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 14.133/2021, art. 147, caput: "Constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato somente será adotada na hipótese em que se revelar medida de interesse público, com avaliação, entre outros, dos seguintes aspectos:" · Parágrafo único: "Caso a paralisação ou anulação não se revele medida de interesse público, o poder público deverá optar pela continuidade do contrato e pela solução da irregularidade por meio de indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e da aplicação de penalidades cabíveis."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] (`MATERIAS/P1 - Direito Administrativo.md:4210`) · grifei em vermelho "só será adotada se for medida de interesse público" (`:4210`) e o trecho do texto literal (`:4227`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:4210` e `:4227` (Lei 14.133/2021, art. 147)
+>
+> > [!question]- 09/11 12:06 · Direito Administrativo · Treino de nulidade dos contratos (estilo FCC, item ilustrativo, sem lastro de prova) — eficácia futura da nulidade: até 6 meses, prorrogável uma vez
+> > Ao declarar a nulidade do contrato, para garantir a continuidade da atividade administrativa, a autoridade poderá decidir que ela só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até
+> >
+> > (A) 3 meses, improrrogável.
+> > (B) <mark style="background:#affad1">6 meses, prorrogável uma única vez.</mark>
+> > (C) 12 meses, prorrogável uma única vez.
+> > (D) 6 meses, prorrogável sucessivamente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">1 ano, improrrogável.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A nulidade pode ter ==eficácia adiada== só pelo tempo de fazer ==nova contratação==: <span class="g-prazo">==até 6 meses==</span>, <span class="g-cond">==prorrogável uma única vez==</span>. A lei não fixa o tamanho da prorrogação, só que ela é uma.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Distrator | O que troca |
+> > > | --- | --- |
+> > > | 1 ano improrrogável | soma os dois blocos e tira a prorrogação |
+> > > | 6 meses sucessivos | prorrogação ilimitada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC junta prazo e prorrogação num "1 ano improrrogável". O texto é até 6 meses, com uma única prorrogação.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 14.133/2021, art. 148, § 2º: "Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até 6 (seis) meses, prorrogável uma única vez."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] (`MATERIAS/P1 - Direito Administrativo.md:4211`) · grifei em vermelho "6 meses, prorrogável uma única vez" (`:4211`) e o trecho do texto literal (`:4244`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:4211` e `:4244` (Lei 14.133/2021, art. 148, § 2º)
+>
+> > [!question]- 09/11 12:17 · Direito Administrativo · Treino de formalização dos contratos (estilo FCC, item ilustrativo, sem lastro de prova) — vencedor não assina: facultado chamar remanescentes nas condições do vencedor
+> > Convocado no prazo do edital, o vencedor da licitação não assina o contrato. Nesse caso,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a Administração é obrigada a convocar os remanescentes, na ordem de classificação, nas condições propostas por cada um.</mark>
+> > (B) <mark style="background:#affad1">é facultado à Administração convocar os remanescentes, na ordem de classificação, nas condições propostas pelo vencedor.</mark>
+> > (C) a Administração deve anular a licitação e abrir outra.
+> > (D) o vencedor pode pedir prorrogação do prazo quantas vezes precisar, desde que justifique.
+> > (E) a Administração convoca os remanescentes por sorteio.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Chamar os remanescentes é <span class="g-cond">==faculdade==</span>, não dever. E o 2º colocado é chamado para contratar ==nas condições do vencedor==, não nas suas. Só se ==nenhum aceitar== é que a Administração pode ==negociar== com eles (até acima do preço do adjudicatário) ou contratar nas condições que eles ofereceram.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Regra |
+> > > | --- | --- |
+> > > | 1ª chamada dos remanescentes | facultativa, na ordem, nas condições do vencedor |
+> > > | nenhum aceita | pode negociar ou contratar nas condições deles |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca dois eixos de uma vez: "obrigada" (é facultado) e "condições de cada um" (é a do vencedor). As condições de cada um só entram na 2ª etapa (§ 4º, II).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 14.133/2021, art. 90, § 2º: "Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] (`MATERIAS/P1 - Direito Administrativo.md:3527`) · grifei em vermelho "facultado convocar os licitantes remanescentes" e "nas condições propostas pelo vencedor" (`:3527`) e os mesmos trechos no texto literal (`:3588`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:3527` e `:3588` (Lei 14.133/2021, art. 90, § 2º)
+>
+> > [!question]- 09/11 13:12 · Direito Administrativo · Caderno C04 DADM, Q26 (FCC TRF-4 2025, questão leve da /caderno) — prescrição da improbidade: 8 anos do fato, não 5
+> > A ação para aplicar as sanções da Lei de Improbidade prescreve em
+> >
+> > (A) 7 anos do fato; na infração permanente, do dia em que se iniciou a permanência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">5 anos do fato; na infração permanente, do dia em que cessou a permanência.</mark>
+> > (C) 5 anos da ciência do fato pelo autor; na infração permanente, do início da permanência.
+> > (D) 8 anos da ciência do fato pelo autor; na infração permanente, do início da permanência.
+> > (E) <mark style="background:#affad1">8 anos do fato; na infração permanente, do dia em que cessou a permanência.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Desde a Lei 14.230/2021 o prazo é ==único==: <span class="g-prazo">==8 anos==</span> contados ==do fato== (não da ciência), e na infração ==permanente== conta ==do dia em que cessou== a permanência. Os 5 anos eram do regime antigo, que contava do fim do mandato ou do cargo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Eixo | Regra atual | Distrator |
+> > > | --- | --- | --- |
+> > > | prazo | 8 anos | 5 ou 7 anos |
+> > > | termo inicial | ocorrência do fato | ciência do fato pelo autor |
+> > > | permanente | cessou a permanência | iniciou a permanência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC troca três eixos (prazo, termo inicial e permanência). Você acertou os dois últimos e caiu no número antigo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do art. 23, caput, não é texto oficial): "8 anos, contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência; prazo único (Estratégia, Improbidade, p. 107)." O texto literal do art. 23 não está na nota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] (`MATERIAS/P1 - Direito Administrativo.md:5270`) · grifei em vermelho o prazo e o termo inicial
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5270` (Lei 8.429/1992, art. 23, caput)
+>
+> > [!question]- 09/11 13:31 · Direito Administrativo · Caderno C04 DADM, Q9 (FCC TRT-2 2025, questão leve da /caderno) — indenizações da Lei 8.112: ajuda de custo, diárias, transporte e auxílio-moradia
+> > São indenizações ao servidor, pela Lei 8.112:
+> >
+> > (A) diárias, transporte e adicional noturno.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">serviço extraordinário, insalubridade e periculosidade.</mark>
+> > (C) <mark style="background:#affad1">ajuda de custo, transporte e auxílio-moradia.</mark>
+> > (D) auxílio-moradia, diárias e gratificação por encargo de curso ou concurso.
+> > (E) adicional noturno, ajuda de custo e diárias.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Indenização ==devolve um gasto== que o servidor teve ==por causa do serviço== (mudar de sede, viajar, se deslocar, morar fora). São só ==quatro==: <span class="g-num">==ajuda de custo, diárias, transporte e auxílio-moradia==</span>. Hora extra, insalubridade, periculosidade e adicional noturno ==pagam uma condição de trabalho==: são ==adicionais== (gratificações e adicionais), não indenização.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Vantagem | Grupo |
+> > > | --- | --- |
+> > > | ajuda de custo, diárias, transporte, auxílio-moradia | indenizações |
+> > > | serviço extraordinário, noturno, insalubridade, periculosidade | adicionais |
+> > > | encargo de curso ou concurso | gratificação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Indenização = compensa algo ruim" puxa para insalubridade e hora extra. Na lei, indenização é reembolso de despesa, e a FCC mistura um adicional (noturno) ou uma gratificação (encargo de curso) no meio da lista.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.112/1990, art. 51 (Planalto, lido em 09/11/2026): "Constituem indenizações ao servidor:" I - ajuda de custo; II - diárias; III - transporte; IV - auxílio-moradia.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] · heading ainda vazio: não está na nota, sem grifo (lastro só pela lei)
+> > > **Fonte:** Lei 8.112/1990, art. 51 (planalto.gov.br/ccivil_03/leis/l8112cons.htm)
+>
+> > [!question]- 09/11 13:39 · Direito Administrativo · Caderno C04 DADM, Q12 (FCC TRF-4 2025, questão leve da /caderno) — mandato classista: sem remoção de ofício; tempo conta para antiguidade (ilusão de saber)
+> > Mário, servidor federal efetivo, foi eleito presidente do sindicato da categoria. Pela Lei 8.112, ele
+> >
+> > (A) <mark style="background:#affad1">não pode ser removido nem redistribuído de ofício para localidade diversa daquela onde exerce o mandato.</mark>
+> > (B) dá à esposa, servidora do mesmo órgão, licença por afastamento do cônjuge.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não tem o tempo de mandato contado para promoção por antiguidade.</mark>
+> > (D) faz a esposa entrar em licença compulsória, para evitar conflito de interesses.
+> > (E) recebe ajuda de custo se tiver de mudar de sede.
+> >
+> > **Marquei:** 🟥 C (certeza: ilusão de saber) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quem exerce ==mandato classista== fica ==protegido do deslocamento==: <span class="g-cond">==não pode ser removido nem redistribuído de ofício==</span> para fora da localidade do mandato (art. 94, § 2º). E o tempo da licença ==conta como efetivo exercício==, só ==não conta para promoção por merecimento== (art. 102, VIII, c). Antiguidade conta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Promoção | Tempo de mandato classista conta? |
+> > > | --- | --- |
+> > > | por antiguidade | sim |
+> > > | por merecimento | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você trocou merecimento por antiguidade, com certeza. A mesma exceção ("exceto promoção por merecimento") vale para o servidor em mandato eletivo (CF, art. 38, IV), que você acertou na Q6: é a mesma regra nos dois casos.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.112/1990 (Planalto, lido em 09/11/2026): art. 94, § 2º, o servidor investido em mandato eletivo ou classista "não poderá ser removido ou redistribuído de ofício para localidade diversa daquela onde exerce o mandato"; art. 102, VIII, c, licença para mandato classista é efetivo exercício, "exceto para efeito de promoção por merecimento".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] · heading ainda vazio: não está na nota, sem grifo · ponte: [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]] (art. 38, IV, mesma exceção)
+> > > **Fonte:** Lei 8.112/1990, arts. 94, § 2º, e 102, VIII, c (planalto.gov.br/ccivil_03/leis/l8112cons.htm)
+>
+> > [!question]- 09/11 13:57 · Direito Administrativo · Caderno C04 DADM, Q15 (FCC TRT-15 2025, questão leve da /caderno) — Lei 8.112: exoneração só após o PAD; prescrição disciplinar conta do conhecimento do fato
+> > Pela Lei 8.112, é correto:
+> >
+> > (A) a absolvição criminal pelo mesmo fato sempre afasta a responsabilidade administrativa.
+> > (B) a única penalidade do comissionado é a exoneração.
+> > (C) <mark style="background:#affad1">quem responde a PAD só pode ser exonerado a pedido depois de concluído o processo e cumprida a penalidade aplicada.</mark>
+> > (D) o cancelamento da penalidade pelo decurso do tempo retroage.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a prescrição para abrir o processo começa na data do cometimento da conduta.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem está ==respondendo a PAD== não escapa pedindo exoneração: <span class="g-cond">==só depois de concluído o processo e cumprida a penalidade==</span>. E a prescrição da ação disciplinar corre ==da data em que o fato se tornou conhecido==, não da data do fato (a E troca isso). Absolvição criminal só afasta se ==negar o fato ou a autoria==; o cancelamento ==não retroage==; e o comissionado pode sofrer ==destituição==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regra | Prescrição começa |
+> > > | --- | --- |
+> > > | ação disciplinar (Lei 8.112) | do conhecimento do fato |
+> > > | improbidade (Lei 8.429) | da ocorrência do fato |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC empresta o termo inicial da improbidade (do fato), que você fixou hoje, para a ação disciplinar, que conta do conhecimento. Mesma palavra "prescrição", termos iniciais opostos.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.112/1990, art. 172: "O servidor que responder a processo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada." · Art. 142, § 1º: "O prazo de prescrição começa a correr da data em que o fato se tornou conhecido."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] (`MATERIAS/P1 - Direito Administrativo.md:5028`) · grifei em vermelho "da data em que o fato se tornou conhecido" (`:5028` e `:5063`) · ponte: [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5028` e `:5063` (Lei 8.112/1990, arts. 142, § 1º, e 172)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (1 dúvida · clique para expandir)

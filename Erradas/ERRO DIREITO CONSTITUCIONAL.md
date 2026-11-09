@@ -26,6 +26,194 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 09/11 11:55 · Direito Constitucional · Treino de Poder Legislativo (estilo FCC, item ilustrativo, sem lastro de prova) — delegação ao Presidente por resolução do CN; Casas por resolução
+> > Quanto à forma de exteriorizar as competências do Poder Legislativo, está correto:
+> >
+> > (A) a competência exclusiva do Congresso Nacional se exterioriza por lei, sancionada pelo Presidente.
+> > (B) <mark style="background:#affad1">a delegação legislativa ao Presidente da República se faz por resolução do Congresso Nacional.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">as competências privativas da Câmara e do Senado se exteriorizam por decreto legislativo.</mark>
+> > (D) as matérias do art. 48, que dependem de sanção presidencial, se exteriorizam por resolução.
+> > (E) a delegação legislativa ao Presidente se faz por decreto legislativo, como toda competência exclusiva do Congresso.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Três veículos: ==lei== quando o Congresso decide com ==sanção== do Presidente; ==decreto legislativo== na competência ==exclusiva do Congresso==; ==resolução== na competência privativa de ==cada Casa== (Câmara ou Senado). A exceção é a ==delegação ao Presidente==: competência do Congresso, mas por <span class="g-comp">==resolução==</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem decide | Veículo |
+> > > | --- | --- |
+> > > | CN com sanção (art. 48) | lei |
+> > > | CN exclusiva (art. 49) | decreto legislativo |
+> > > | Câmara ou Senado (arts. 51 e 52) | resolução |
+> > > | CN delega ao Presidente (lei delegada) | resolução (exceção) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você levou o decreto legislativo do Congresso para as Casas. Âncora: Casa sozinha = resolução; Congresso sozinho = decreto, salvo a delegação.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 68, § 2º: "A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Resumo do capítulo]] (`MATERIAS/P1 - Direito Constitucional.md:2245`) · [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] (`:2174`) · grifei em vermelho "Resolução" (`:2174`); a linha da delegação (`:2245`) já tem o grifo de prova, não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2174` e `:2245` (CF, art. 68, § 2º)
+>
+> > [!question]- 09/11 11:55 · Direito Constitucional · Treino de Poder Legislativo (estilo FCC, item ilustrativo, sem lastro de prova) — Mesa declara a perda (III a V); Ministro de Estado não perde o mandato
+> > Sobre o Poder Legislativo e seus membros, está correto:
+> >
+> > (A) a perda do mandato por condenação criminal transitada em julgado é apenas declarada pela Mesa, de ofício.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">perde o mandato o Deputado investido no cargo de Ministro de Estado.</mark>
+> > (C) qualquer parlamentar pode, individualmente, encaminhar pedido escrito de informações a Ministro de Estado, sob pena de crime de responsabilidade.
+> > (D) a CPI pode determinar busca e apreensão domiciliar, por ter poderes de investigação próprios das autoridades judiciais.
+> > (E) <mark style="background:#affad1">a perda do mandato por falta a um terço das sessões ordinárias é declarada pela Mesa, de ofício ou por provocação.</mark>
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 E
+> > *Item combinado: A, B e E ← Dos Deputados e Senadores (arts. 55 e 56); C ← Atribuições do Congresso (art. 50); D ← Comissões Parlamentares (CPI).*
+> >
+> > > [!success] ✅ Resposta — E
+> > > Fato ==objetivo== (falta a ==1/3 das sessões==, perda ou suspensão de direitos políticos, decisão da Justiça Eleitoral): a ==Mesa declara==, de ofício ou por provocação. Juízo ==político== (incompatibilidades, decoro, ==condenação criminal==): decide o ==Plenário==. E quem vira ==Ministro de Estado não perde o mandato==: o suplente é convocado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Hipótese | Quem resolve |
+> > > | --- | --- |
+> > > | incompatibilidade, decoro, condenação criminal | Plenário (maioria absoluta) |
+> > > | falta a 1/3, direitos políticos, Justiça Eleitoral | Mesa declara |
+> > > | investido em Ministro de Estado | não perde o mandato |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ir para o Executivo parece abandonar o mandato, mas a CF garante: Ministro de Estado, Secretário e chefe de missão diplomática temporária não perdem o mandato.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 55, § 3º: "Nos casos previstos nos incisos III a V, a perda será declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação de qualquer de seus membros, ou de partido político representado no Congresso Nacional, assegurada ampla defesa."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#- Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:2334`, `:2339`, `:2343`) · grifei em vermelho o § 3º no texto literal, "a Mesa apenas declara" e "Ministro de Estado"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2334`, `:2339` e `:2343` (CF, arts. 55 e 56)
+>
+> > [!question]- 09/11 12:01 · Direito Constitucional · Treino de Poder Legislativo (estilo FCC, item ilustrativo, sem lastro de prova) — julgar contas do Presidente: decreto legislativo, não resolução
+> > O julgamento anual das contas do Presidente da República, competência exclusiva do Congresso Nacional, é exteriorizado por
+> >
+> > (A) lei ordinária.
+> > (B) <mark style="background:#affad1">decreto legislativo.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">resolução do Senado Federal.</mark>
+> > (D) lei complementar.
+> > (E) resolução da Câmara dos Deputados.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem julga as contas é o ==Congresso== (competência ==exclusiva==, sem sanção), então o veículo é <span class="g-comp">==decreto legislativo==</span>. Resolução é para ==cada Casa sozinha== (e para a delegação ao Presidente).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem decide | Veículo |
+> > > | --- | --- |
+> > > | CN exclusiva (julgar contas) | decreto legislativo |
+> > > | Câmara ou Senado | resolução |
+> > > | delegação ao Presidente | resolução do CN |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Depois de corrigir "Casa = resolução", você passou a pôr resolução em tudo. Pergunte primeiro: quem decide? Congresso inteiro, sem sanção = decreto legislativo.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo, não é texto oficial): "Competência exclusiva do CN = Será externalizada por meio de Decreto legislativo" · "Congresso Nacional – Art. 49 → Decreto Legislativo. Ex.: autorizar guerra/paz, julgar contas do Presidente, sustar atos do Executivo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Resumo do capítulo]] (`MATERIAS/P1 - Direito Constitucional.md:2238`) · [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] (`:2172`) · grifei em vermelho "Decreto legislativo" (`:2172`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2172` e `:2238` (CF, art. 49)
+>
+> > [!question]- 09/11 12:01 · Direito Constitucional · Treino de Poder Legislativo (estilo FCC, item ilustrativo, sem lastro de prova) — delegação ao Presidente por resolução do CN (2ª vez no dia)
+> > O Presidente da República pede autorização para editar lei delegada. O Congresso Nacional concede a delegação por meio de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">decreto legislativo, que especifica o conteúdo.</mark>
+> > (B) lei ordinária, sancionada pelo próprio Presidente.
+> > (C) <mark style="background:#affad1">resolução, que especifica o conteúdo e os termos do exercício.</mark>
+> > (D) medida provisória convertida.
+> > (E) lei complementar.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > É a ==única exceção==: a competência é do ==Congresso==, mas a delegação sai por <span class="g-comp">==resolução==</span>, não por decreto legislativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ato do CN | Veículo |
+> > > | --- | --- |
+> > > | regra (art. 49) | decreto legislativo |
+> > > | delegação ao Presidente (art. 68) | resolução |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 2ª vez no dia (P7 e P8). Âncora: o Presidente pede, o Congresso "resolve" deixar: delegação = resolução.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 68, § 2º: "A delegação ao Presidente da República terá a forma de resolução do Congresso Nacional, que especificará seu conteúdo e os termos de seu exercício."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Resumo do capítulo]] (`MATERIAS/P1 - Direito Constitucional.md:2245`) · grifei em vermelho a linha da delegação (`:2245`)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2245` (CF, art. 68, § 2º)
+>
+> > [!question]- 09/11 12:26 · Direito Constitucional · Treino de jurisprudência do processo legislativo (estilo FCC, item ilustrativo, sem lastro de prova) — veto só no prazo de 15 dias, nunca depois
+> > Sobre o veto presidencial, o STF decidiu que ele
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode ser exercido depois do prazo constitucional, se o projeto ainda não tiver sido promulgado.</mark>
+> > (B) <mark style="background:#affad1">só pode ser exercido dentro do prazo expressamente previsto na Constituição, de 15 dias, sem possibilidade de exercício depois disso.</mark>
+> > (C) pode ser exercido em até 30 dias, por analogia com a medida provisória.
+> > (D) pode ser retratado a qualquer tempo pelo Presidente.
+> > (E) não tem prazo, pois é ato político discricionário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O veto tem ==prazo fatal==: <span class="g-prazo">==15 dias==</span>. Passou o prazo, o poder de vetar ==acabou==, mesmo que o projeto ainda não tenha sido promulgado. Não existe veto tardio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | Pode vetar? |
+> > > | --- | --- |
+> > > | dentro dos 15 dias | sim |
+> > > | depois dos 15 dias (ainda sem promulgação) | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Ainda não promulgado" dá a impressão de que o processo está aberto. O prazo do veto corre sozinho e não espera a promulgação.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > STF, ADPF 893/DF (Info 1059): "A prerrogativa do poder de veto presidencial somente pode ser exercida dentro do prazo expressamente previsto na Constituição (15 dias), não se admitindo exercê-la após a sua expiração."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]] (`MATERIAS/P1 - Direito Constitucional.md:3840`) · grifei em vermelho "não se admitindo exercê-la após a sua expiração"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:3840` (ADPF 893; Resumo de Jurisprudência D. Constitucional, p. 30)
+>
+> > [!question]- 09/11 13:20 · Direito Constitucional · Caderno C04 DADM, Q5 (FCC SEFAZ-GO 2026, questão leve da /caderno) — chefia remunerada: cargo em comissão, sem acumular vínculos nem somar tetos
+> > A remuneração de atribuições de chefia a um servidor pode se dar
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">por gratificação a efetivo, admitida a acumulação de vínculos e o cômputo separado dos tetos.</mark>
+> > (B) <mark style="background:#affad1">por nomeação para cargo em comissão cujas atribuições legais incluam a chefia.</mark>
+> > (C) só por cargo em comissão, independentemente de qualquer vínculo anterior.
+> > (D) só por concurso, porque implica nomeação para cargo efetivo.
+> > (E) só com vínculo efetivo anterior, porque a chefia é privativa de titular de cargo efetivo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Chefia, direção e assessoramento são o ==único destino== de ==cargos em comissão== e ==funções de confiança== (art. 37, V). Por isso a chefia se remunera pelo ==cargo em comissão== que tenha essa atribuição em lei. A A erra no fim: chefiar ==não cria um segundo vínculo== acumulável, nem permite ==somar tetos separados==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Veículo | Quem ocupa | Para quê |
+> > > | --- | --- | --- |
+> > > | função de confiança | só efetivo | direção, chefia, assessoramento |
+> > > | cargo em comissão | livre, com percentual mínimo de carreira | direção, chefia, assessoramento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A FCC começa a alternativa com uma verdade (gratificação a efetivo) e estraga no rabo (acumulação e tetos separados). Leia até o fim.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CF, art. 37, V: "as funções de confiança, exercidas exclusivamente por servidores ocupantes de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia e assessoramento;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]] (`MATERIAS/P1 - Direito Constitucional.md:1749`) · grifei em vermelho "destinam-se apenas às atribuições de direção, chefia e assessoramento"
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:1736` e `:1749` (CF, art. 37, V)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (7 dúvidas · clique para expandir)

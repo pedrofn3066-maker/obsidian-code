@@ -24,7 +24,7 @@ Reaproveita em vez de repetir. Antes do primeiro item, leia em `.agents/skills/a
 Monte uma tabela curta: ação, tópico `→` heading, motivo, faixa `⏱` e ✓. Regras:
 - Item já ✓ sai da lista.
 - **Ler** (heading sem texto) fica fora: diga em uma linha que é leitura de material (`/absorver-pdf`), não item de chat.
-- **Meta Guruja** fica fora: é caderno do TEC, que entra pelo `/tec-erros` e pelo `/importar-tec`.
+- **Meta Guruja** fica fora da lista: se o caderno dela já está em `Questoes/Cadernos/` (`python3 PY/caderno-mapa.py`), diga em uma linha que ele se faz com a `/caderno`; se não, é caderno do TEC, que entra pelo `/tec-erros` e pelo `/importar-tec`.
 - Item "se sobrar tempo" vai para o fim.
 
 **Concluído** quando a lista tem todo item pendente de *Fazer questões* e *Revisar* do slot, com o heading que o plano casou.

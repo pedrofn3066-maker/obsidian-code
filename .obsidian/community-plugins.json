@@ -16,5 +16,8 @@
   "monk-mode",
   "obsidian-shellcommands",
   "realclaudian",
-  "terminal"
+  "terminal",
+  "obsidian-quiet-outline",
+  "obsidian-hover-editor",
+  "callout-manager"
 ]

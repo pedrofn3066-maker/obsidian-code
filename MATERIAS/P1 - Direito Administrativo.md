@@ -3524,7 +3524,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - [ ] status [dom:: 2] [peso:: 2]
 
 - **Art. 89 — regime e conteúdo:** os contratos regem-se pelas suas cláusulas e pelos <mark style="background:#fff88f">preceitos de direito público</mark>, aplicando-se <span class="g-cond">supletivamente</span> os princípios da teoria geral dos contratos e as disposições de direito privado. § 1º: todo contrato menciona os nomes das partes e de seus representantes, a finalidade, o ato que autorizou a lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes à lei e às cláusulas. § 2º: as cláusulas estabelecem com clareza e precisão as condições de execução, os direitos, as obrigações e as responsabilidades, conforme o edital e a proposta vencedora ou o ato da contratação direta e a proposta. *(Lei 14.133/2021, PDF p.3)*
-- **Art. 90, caput e §§ 1º a 3º — convocação:** a Administração convoca regularmente o vencedor para assinar o termo de contrato (ou aceitar ou retirar o instrumento equivalente) no prazo e nas condições do edital, <span class="g-cond">sob pena de decair o direito à contratação</span>, sem prejuízo das sanções. § 1º: o prazo pode ser prorrogado <span class="g-prazo">1 vez, por igual período</span>, a pedido da parte durante o prazo, justificado e aceito pela Administração. § 2º: é <span class="g-cond">facultado</span> convocar os licitantes remanescentes, na ordem de classificação, para contratar nas condições propostas pelo vencedor. § 3º: vencido o prazo de validade da proposta sem convocação, os licitantes ficam liberados. *(PDF p.3)*
+- **Art. 90, caput e §§ 1º a 3º — convocação:** a Administração convoca regularmente o vencedor para assinar o termo de contrato (ou aceitar ou retirar o instrumento equivalente) no prazo e nas condições do edital, <span class="g-cond">sob pena de decair o direito à contratação</span>, sem prejuízo das sanções. § 1º: o prazo pode ser prorrogado <span class="g-prazo">1 vez, por igual período</span>, a pedido da parte durante o prazo, justificado e aceito pela Administração. § 2º: é <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">facultado</span> convocar os licitantes remanescentes</mark>, na ordem de classificação, para contratar <mark style="background:rgba(255,0,0,0.25)">nas condições propostas pelo vencedor</mark>. § 3º: vencido o prazo de validade da proposta sem convocação, os licitantes ficam liberados. *(PDF p.3)*
 - **Art. 90, §§ 4º a 9º — remanescentes e recusa:** § 4º: se nenhum remanescente aceitar nos termos do § 2º, a Administração, observados o valor estimado e sua atualização, pode (I) convocá-los para negociação, em ordem, por preço melhor, <mark style="background:#fff88f">mesmo que acima do preço do adjudicatário</mark>, ou (II) adjudicar e contratar nas condições ofertadas por eles, na ordem, se a negociação frustrar. § 5º: a recusa injustificada do adjudicatário caracteriza <mark style="background:#fff88f">descumprimento total</mark>, sujeita às penalidades e à <mark style="background:#fff88f">imediata perda da garantia de proposta</mark>. § 6º: o § 5º não vale para os remanescentes convocados pelo § 4º, I. § 7º: pode-se convocar os demais classificados para o remanescente de obra, serviço ou fornecimento decorrente de rescisão, pelos critérios dos §§ 2º e 4º. § 8º: autorizado o aproveitamento, pela nova contratada, do saldo a liquidar inscrito em despesas empenhadas ou em restos a pagar não processados (Lei 14.770/2023). § 9º: frustradas as providências dos §§ 2º e 4º, o saldo pode ser computado como disponibilidade para nova licitação, se vantajoso e mantido o objeto. *(PDF p.3)*
 - **Art. 91 — forma e verificações:** os contratos e aditamentos têm <mark style="background:#fff88f">forma escrita</mark>, são juntados ao processo, divulgados e mantidos à disposição do público em sítio oficial. § 1º: admite-se o <span class="g-cond">sigilo</span> quando imprescindível à segurança da sociedade e do Estado, nos termos da lei de acesso à informação. § 2º: contratos de direitos reais sobre imóveis são formalizados por <mark style="background:#fff88f">escritura pública</mark> em notas de tabelião, com o teor divulgado. § 3º: admitida a forma eletrônica, nos termos do regulamento. § 4º: antes de formalizar ou prorrogar o prazo, a Administração verifica a regularidade fiscal do contratado, consulta o **Ceis** e o **Cnep**, emite as certidões negativas de inidoneidade, de impedimento e de débitos trabalhistas e as junta ao processo. *(PDF p.3)*
 - **Art. 92, caput — as 19 cláusulas necessárias:** (I) objeto e elementos característicos; (II) vinculação ao edital e à proposta, ou ao ato da contratação direta; (III) legislação aplicável, inclusive os casos omissos; (IV) regime de execução ou forma de fornecimento; (V) preço, condições de pagamento, critérios, data-base e periodicidade do reajustamento e atualização monetária entre o adimplemento e o pagamento; (VI) critérios e periodicidade da medição, prazo para liquidação e pagamento; (VII) prazos de início, conclusão, entrega, observação e recebimento definitivo; (VIII) crédito da despesa (classificação funcional programática e categoria econômica); (IX) <mark style="background:#fff88f">matriz de risco</mark>, quando for o caso; (X) prazo de resposta ao pedido de repactuação; (XI) prazo de resposta ao pedido de restabelecimento do equilíbrio econômico-financeiro; (XII) garantias, inclusive na antecipação de valores; (XIII) garantia mínima do objeto, manutenção e assistência técnica; (XIV) direitos, responsabilidades, penalidades e multas com suas bases de cálculo; (XV) condições de importação, data e taxa de câmbio; (XVI) <mark style="background:#fff88f">manter, durante toda a execução, as condições de habilitação</mark> (ou de qualificação, na contratação direta); (XVII) reserva de cargos para pessoa com deficiência, reabilitado e aprendiz; (XVIII) modelo de gestão; (XIX) casos de extinção. *(PDF p.3)*
@@ -3585,7 +3585,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 90 (Lei 14.133/2021, PDF p.3)
 > Art. 90. A Administração convocará regularmente o licitante vencedor para assinar o termo de contrato ou para aceitar ou retirar o instrumento equivalente, dentro do prazo e nas condições estabelecidas no edital de licitação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas nesta Lei.
 > § 1º O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
-> § 2º Será facultado à Administração, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições propostas pelo licitante vencedor.
+> § 2º <mark style="background:rgba(255,0,0,0.25)">Será facultado à Administração</mark>, quando o convocado não assinar o termo de contrato ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições estabelecidas, convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato <mark style="background:rgba(255,0,0,0.25)">nas condições propostas pelo licitante vencedor</mark>.
 > § 3º Decorrido o prazo de validade da proposta indicado no edital sem convocação para a contratação, ficarão os licitantes liberados dos compromissos assumidos.
 > § 4º Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do § 2º deste artigo, a Administração, observados o valor estimado e sua eventual atualização nos termos do edital, poderá:
 > I - convocar os licitantes remanescentes para negociação, na ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
@@ -4207,8 +4207,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Nulidade dos contratos (arts. 147 a 150)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- **Art. 147 — suspensão e nulidade só por interesse público:** constatada irregularidade na licitação ou na execução sem possibilidade de saneamento, a suspensão ou a declaração de nulidade <span class="g-cond">só será adotada se for medida de interesse público</span>, avaliados, entre outros: (I) impactos econômicos e financeiros do atraso na fruição do objeto; (II) riscos sociais, ambientais e à segurança da população; (III) motivação social e ambiental do contrato; (IV) custo da deterioração ou perda das parcelas executadas; (V) despesa de preservação das instalações e serviços já executados; (VI) despesa de desmobilização e retorno; (VII) medidas do titular do órgão para sanear os indícios; (VIII) custo total e estágio de execução; (IX) fechamento de postos de trabalho; (X) custo de nova licitação ou contrato; (XI) custo de oportunidade do capital durante a paralisação. Parágrafo único: se a paralisação ou anulação não for medida de interesse público, o poder público opta pela <mark style="background:#fff88f">continuidade do contrato</mark> e pela solução da irregularidade por <mark style="background:#fff88f">indenização por perdas e danos</mark>, sem prejuízo da responsabilidade e das penalidades. *(PDF p.3)*
-- **Arts. 148 a 150 — efeitos da nulidade:** art. 148: a declaração de nulidade exige análise prévia do interesse público (art. 147) e <mark style="background:#fff88f">opera retroativamente</mark>, impedindo os efeitos que o contrato deveria produzir e desconstituindo os já produzidos; § 1º: se não for possível o retorno à situação anterior, resolve-se por indenização por perdas e danos, sem prejuízo da responsabilidade; § 2º: para a continuidade da atividade administrativa, a autoridade pode decidir que a nulidade só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até <span class="g-prazo">6 meses</span>, <span class="g-cond">prorrogável uma única vez</span>. Art. 149: a nulidade <mark style="background:#fff88f">não exonera</mark> a Administração do dever de indenizar o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem deu causa. Art. 150: nenhuma contratação é feita sem a caracterização adequada do objeto e sem a indicação dos créditos orçamentários para as parcelas vincendas no exercício, sob pena de nulidade do ato e de responsabilização. *(PDF p.3)*
+- **Art. 147 — suspensão e nulidade só por interesse público:** constatada irregularidade na licitação ou na execução sem possibilidade de saneamento, a suspensão ou a declaração de nulidade <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">só será adotada se for medida de interesse público</span></mark>, avaliados, entre outros: (I) impactos econômicos e financeiros do atraso na fruição do objeto; (II) riscos sociais, ambientais e à segurança da população; (III) motivação social e ambiental do contrato; (IV) custo da deterioração ou perda das parcelas executadas; (V) despesa de preservação das instalações e serviços já executados; (VI) despesa de desmobilização e retorno; (VII) medidas do titular do órgão para sanear os indícios; (VIII) custo total e estágio de execução; (IX) fechamento de postos de trabalho; (X) custo de nova licitação ou contrato; (XI) custo de oportunidade do capital durante a paralisação. Parágrafo único: se a paralisação ou anulação não for medida de interesse público, o poder público opta pela <mark style="background:#fff88f">continuidade do contrato</mark> e pela solução da irregularidade por <mark style="background:#fff88f">indenização por perdas e danos</mark>, sem prejuízo da responsabilidade e das penalidades. *(PDF p.3)*
+- **Arts. 148 a 150 — efeitos da nulidade:** art. 148: a declaração de nulidade exige análise prévia do interesse público (art. 147) e <mark style="background:#fff88f">opera retroativamente</mark>, impedindo os efeitos que o contrato deveria produzir e desconstituindo os já produzidos; § 1º: se não for possível o retorno à situação anterior, resolve-se por indenização por perdas e danos, sem prejuízo da responsabilidade; § 2º: para a continuidade da atividade administrativa, a autoridade pode decidir que a nulidade só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até <mark style="background:rgba(255,0,0,0.25)"><span class="g-prazo">6 meses</span>, <span class="g-cond">prorrogável uma única vez</span></mark>. Art. 149: a nulidade <mark style="background:#fff88f">não exonera</mark> a Administração do dever de indenizar o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem deu causa. Art. 150: nenhuma contratação é feita sem a caracterização adequada do objeto e sem a indicação dos créditos orçamentários para as parcelas vincendas no exercício, sob pena de nulidade do ato e de responsabilização. *(PDF p.3)*
 
 > [!tip]- Lupa: nulidade do contrato: interesse público, indenização e eficácia futura
 > **A ideia em uma frase:** a nulidade é exceção: só se declara se for de interesse público, retroage, e nunca livra a Administração de pagar o que o contratado executou sem culpa.
@@ -4224,7 +4224,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o seu erro de 01/10 (#3360892) marcou a alternativa D (art. 150, correta) em vez da C ("a nulidade exonerará…", falsa, art. 149).
 
 > [!quote]- Texto literal: Art. 147 (Lei 14.133/2021, PDF p.3)
-> Art. 147. Constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato somente será adotada na hipótese em que se revelar medida de interesse público, com avaliação, entre outros, dos seguintes aspectos:
+> Art. 147. Constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato <mark style="background:rgba(255,0,0,0.25)">somente será adotada na hipótese em que se revelar medida de interesse público</mark>, com avaliação, entre outros, dos seguintes aspectos:
 > I - impactos econômicos e financeiros decorrentes do atraso na fruição dos benefícios do objeto do contrato;
 > II - riscos sociais, ambientais e à segurança da população local decorrentes do atraso na fruição dos benefícios do objeto do contrato;
 > III - motivação social e ambiental do contrato;
@@ -4241,7 +4241,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 148 (Lei 14.133/2021, PDF p.3)
 > Art. 148. A declaração de nulidade do contrato administrativo requererá análise prévia do interesse público envolvido, na forma do art. 147 desta Lei, e operará retroativamente, impedindo os efeitos jurídicos que o contrato deveria produzir ordinariamente e desconstituindo os já produzidos.
 > § 1º Caso não seja possível o retorno à situação fática anterior, a nulidade será resolvida pela indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e aplicação das penalidades cabíveis.
-> § 2º Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até 6 (seis) meses, prorrogável uma única vez.
+> § 2º Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, <mark style="background:rgba(255,0,0,0.25)">por prazo de até 6 (seis) meses, prorrogável uma única vez</mark>.
 
 > [!quote]- Texto literal: Art. 149 (Lei 14.133/2021, PDF p.3)
 > Art. 149. A nulidade <span class="g-cond">não exonerará</span> a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem lhe tenha dado causa.
@@ -4866,6 +4866,239 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 ## - Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Provimento: reversão (art. 25)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Conceito:** reversão é o <mark style="background:#fff88f">retorno à atividade de servidor aposentado</mark>, em duas hipóteses: (I) **invalidez**, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria; (II) **interesse da administração**, desde que, cumulativamente, o servidor tenha **solicitado**, a aposentadoria tenha sido **voluntária**, ele fosse **estável** na atividade, a aposentadoria tenha ocorrido nos **cinco anos** anteriores ao pedido e haja **cargo vago** (Lei 8.112/1990, art. 25, I e II; Planalto).
+- **Onde e como volta:** no <mark style="background:#fff88f">mesmo cargo ou no cargo resultante de sua transformação</mark> (§ 1º); na invalidez, com o cargo provido, exerce as atribuições **como excedente** até abrir vaga (§ 3º); no interesse da administração, recebe a remuneração do cargo, com as vantagens pessoais que tinha (§ 4º), e só terá proventos pelas regras atuais se ficar **pelo menos cinco anos** no cargo (§ 5º) (Lei 8.112/1990, art. 25, §§ 1º a 5º; Planalto).
+- ⚠️ **Pegadinha (caderno C04 DADM, Q7):** "reversão não pode ser a pedido" (no interesse da administração ela depende do pedido); "precisa do cargo vago na invalidez" (fica como excedente); "dispensa a estabilidade" (é exigida).
+
+> [!quote]- Texto literal: art. 25 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 25. Reversão é o retorno à atividade de servidor aposentado:
+> I - por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria; ou
+> II - no interesse da administração, desde que:
+> a) tenha solicitado a reversão;
+> b) a aposentadoria tenha sido voluntária;
+> c) estável quando na atividade;
+> d) a aposentadoria tenha ocorrido nos cinco anos anteriores à solicitação;
+> e) haja cargo vago.
+> § 1o A reversão far-se-á no mesmo cargo ou no cargo resultante de sua transformação.
+> § 2o O tempo em que o servidor estiver em exercício será considerado para concessão da aposentadoria.
+> § 3o No caso do inciso I, encontrando-se provido o cargo, o servidor exercerá suas atribuições como excedente, até a ocorrência de vaga.
+> § 4o O servidor que retornar à atividade por interesse da administração perceberá, em substituição aos proventos da aposentadoria, a remuneração do cargo que voltar a exercer, inclusive com as vantagens de natureza pessoal que percebia anteriormente à aposentadoria.
+> § 5o O servidor de que trata o inciso II somente terá os proventos calculados com base nas regras atuais se permanecer pelo menos cinco anos no cargo.
+> § 6o O Poder Executivo regulamentará o disposto neste artigo.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Promoção e provimento derivado (arts. 36 a 55)]]: o provimento derivado no Estatuto do RS (a prova é estadual).
+
+### Remoção e mandato (arts. 36 e 94)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Remoção** é o deslocamento do servidor, a pedido ou de ofício, <mark style="background:#fff88f">no âmbito do mesmo quadro</mark>, com ou sem mudança de sede. Modalidades: (I) de ofício, no interesse da Administração; (II) a pedido, a critério da Administração; (III) a pedido, **independentemente do interesse da Administração**, para (a) acompanhar cônjuge ou companheiro, servidor civil ou militar de **qualquer dos Poderes** da União, dos Estados, do DF e dos Municípios, deslocado no interesse da Administração; (b) saúde do servidor, cônjuge, companheiro ou dependente, com junta médica oficial; (c) processo seletivo, quando há mais interessados que vagas (Lei 8.112/1990, art. 36; Planalto).
+- **Mandato:** mandato federal, estadual ou distrital afasta do cargo; Prefeito é afastado e pode optar pela remuneração; Vereador com compatibilidade de horário acumula, sem ela é afastado e opta. ⚠️ O servidor investido em mandato **eletivo ou classista** <mark style="background:#fff88f">não poderá ser removido ou redistribuído de ofício</mark> para localidade diversa daquela onde exerce o mandato (Lei 8.112/1990, art. 94, I a III e § 2º; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q8 e Q12):** remoção para acompanhar cônjuge virar "de ofício" ou exigir cônjuge "federal"; e esquecer a proteção do mandato classista contra a remoção de ofício.
+
+> [!quote]- Texto literal: arts. 36 e 94 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 36. Remoção é o deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.
+> Parágrafo único. Para fins do disposto neste artigo, entende-se por modalidades de remoção:
+> I - de ofício, no interesse da Administração;
+> II - a pedido, a critério da Administração;
+> III - a pedido, para outra localidade, independentemente do interesse da Administração:
+> a) para acompanhar cônjuge ou companheiro, também servidor público civil ou militar, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, que foi deslocado no interesse da Administração;
+> b) por motivo de saúde do servidor, cônjuge, companheiro ou dependente que viva às suas expensas e conste do seu assentamento funcional, condicionada à comprovação por junta médica oficial;
+> c) em virtude de processo seletivo promovido, na hipótese em que o número de interessados for superior ao número de vagas, de acordo com normas preestabelecidas pelo órgão ou entidade em que aqueles estejam lotados.
+>
+> Art. 94. Ao servidor investido em mandato eletivo aplicam-se as seguintes disposições:
+> I - tratando-se de mandato federal, estadual ou distrital, ficará afastado do cargo;
+> II - investido no mandato de Prefeito, será afastado do cargo, sendo-lhe facultado optar pela sua remuneração;
+> III - investido no mandato de vereador:
+> a) havendo compatibilidade de horário, perceberá as vantagens de seu cargo, sem prejuízo da remuneração do cargo eletivo;
+> b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe facultado optar pela sua remuneração.
+> § 1o No caso de afastamento do cargo, o servidor contribuirá para a seguridade social como se em exercício estivesse.
+> § 2o O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído de ofício para localidade diversa daquela onde exerce o mandato.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vacância, remoção e redistribuição]]: remoção e redistribuição no Estatuto do RS.
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 38 da CF tem o mesmo desenho do art. 94 para o mandato eletivo.
+
+### Vantagens: indenizações (art. 51)
+- [ ] status [dom:: 0] [peso:: 2]
+- **As indenizações são só quatro:** <mark style="background:#fff88f">ajuda de custo, diárias, transporte e auxílio-moradia</mark> (Lei 8.112/1990, art. 51; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q9):** a FCC mistura na lista um adicional (serviço extraordinário, noturno, insalubridade) ou uma gratificação (encargo de curso ou concurso). Esses não são indenização.
+
+> [!quote]- Texto literal: art. 51 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 51. Constituem indenizações ao servidor:
+> I - ajuda de custo;
+> II - diárias;
+> III - transporte.
+> IV - auxílio-moradia.
+
+> [!tip]- Lupa: indenização × adicional
+> **A ideia em uma frase:** indenização **devolve um gasto** que o servidor teve por causa do serviço; adicional e gratificação **pagam uma condição** do trabalho.
+>
+> **Passo a passo:** pergunte "o servidor gastou do próprio bolso por causa do serviço?". Mudou de sede (ajuda de custo), viajou a serviço (diárias), usou meio próprio de locomoção a serviço (transporte), teve de morar fora (auxílio-moradia): indenização. Trabalhou à noite, em hora extra ou em ambiente insalubre: adicional. Exemplo ilustrativo (sem lastro): servidor removido de ofício para outra cidade, que trabalha em turno noturno, recebe ajuda de custo (indenização) e adicional noturno (adicional).
+>
+> **O erro clássico:** ler "indenização" no sentido comum (compensar algo ruim) e marcar insalubridade ou hora extra. Foi o erro de 09/11 no caderno C04 DADM.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Vantagens: indenizações, gratificações e adicionais (arts. 85 a 122)]]: o rol de vantagens do Estatuto do RS.
+> - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: o erro da Q9 (marcou a lista de adicionais).
+
+### Férias (arts. 77 a 80)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Regra:** trinta dias, acumuláveis até o <mark style="background:#fff88f">máximo de dois períodos</mark>, por necessidade do serviço; o primeiro período aquisitivo exige <span class="g-prazo">12 meses</span> de exercício; falta ao serviço não se leva à conta de férias; parcelamento em <mark style="background:#fff88f">até três etapas</mark>, se requerido pelo servidor e no interesse da administração (Lei 8.112/1990, art. 77; Planalto).
+- **Exoneração:** o exonerado do cargo efetivo ou em comissão recebe indenização das férias a que tiver direito **e do período incompleto**, à razão de 1/12 por mês de exercício ou fração superior a 14 dias (Lei 8.112/1990, art. 78, § 3º; Planalto).
+- **Interrupção:** só por calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou necessidade do serviço declarada pela autoridade máxima; o restante é gozado de uma só vez (Lei 8.112/1990, art. 80; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q10):** 24 meses (são 12), três períodos acumulados (são dois), indenização só com 12 meses completos (há a proporcional) e férias "não interrompíveis".
+
+> [!quote]- Texto literal: arts. 77, 78, § 3º, e 80 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 77. O servidor fará jus a trinta dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, ressalvadas as hipóteses em que haja legislação específica.
+> § 1o Para o primeiro período aquisitivo de férias serão exigidos 12 (doze) meses de exercício.
+> § 2o É vedado levar à conta de férias qualquer falta ao serviço.
+> § 3o As férias poderão ser parceladas em até três etapas, desde que assim requeridas pelo servidor, e no interesse da administração pública.
+>
+> § 3o O servidor exonerado do cargo efetivo, ou em comissão, perceberá indenização relativa ao período das férias a que tiver direito e ao incompleto, na proporção de um doze avos por mês de efetivo exercício, ou fração superior a quatorze dias.
+>
+> Art. 80. As férias somente poderão ser interrompidas por motivo de calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou por necessidade do serviço declarada pela autoridade máxima do órgão ou entidade.
+> Parágrafo único. O restante do período interrompido será gozado de uma só vez, observado o disposto no art. 77.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Férias (arts. 67 a 77)]]: férias no Estatuto do RS.
+
+### Licenças (arts. 81 a 92 e 102)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Rol:** doença em pessoa da família; afastamento do cônjuge ou companheiro; serviço militar; atividade política; capacitação; interesses particulares; mandato classista (Lei 8.112/1990, art. 81, I a VII; Planalto). Na licença por doença em pessoa da família é <mark style="background:#fff88f">vedado exercer atividade remunerada</mark> (§ 3º).
+- **Atividade política:** da escolha em convenção até a véspera do registro da candidatura, licença <mark style="background:#fff88f">sem remuneração</mark>; do registro até o décimo dia após a eleição, licença com os vencimentos do cargo efetivo, só por três meses (Lei 8.112/1990, art. 86, caput e § 2º; Planalto).
+- **Capacitação:** após cada <mark style="background:#fff88f">quinquênio</mark> de efetivo exercício, até três meses, com remuneração, no interesse da Administração; os períodos não se acumulam (Lei 8.112/1990, art. 87; Planalto).
+- **Interesses particulares:** a critério da Administração, ao ocupante de cargo efetivo fora do estágio probatório, até três anos consecutivos, sem remuneração; <mark style="background:#fff88f">pode ser interrompida a qualquer tempo, a pedido do servidor ou no interesse do serviço</mark> (Lei 8.112/1990, art. 91; Planalto).
+- **Mandato classista:** licença sem remuneração; só para eleitos a cargos de direção ou representação em entidade cadastrada; duração igual à do mandato, <mark style="background:#fff88f">podendo ser renovada no caso de reeleição</mark> (Lei 8.112/1990, art. 92, caput e §§ 1º e 2º; Planalto). Conta como efetivo exercício, ⚠️ <mark style="background:#fff88f">exceto para efeito de promoção por merecimento</mark> (Lei 8.112/1990, art. 102, VIII, c; Planalto); a mesma exceção vale para o mandato eletivo (art. 102, V).
+- ⚠️ **Pegadinha (C04 DADM, Q11 e Q12):** triênio no lugar de quinquênio; licença política remunerada desde a convenção; classista "vedada a renovação"; e trocar **merecimento** por **antiguidade** na exceção do tempo de mandato.
+
+> [!quote]- Texto literal: arts. 81, 86, 87, 91, 92 e 102, V e VIII (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 81. Conceder-se-á ao servidor licença:
+> I - por motivo de doença em pessoa da família;
+> II - por motivo de afastamento do cônjuge ou companheiro;
+> III - para o serviço militar;
+> IV - para atividade política;
+> V - para capacitação;
+> VI - para tratar de interesses particulares;
+> VII - para desempenho de mandato classista.
+> § 3o É vedado o exercício de atividade remunerada durante o período da licença prevista no inciso I deste artigo.
+>
+> Art. 86. O servidor terá direito a licença, sem remuneração, durante o período que mediar entre a sua escolha em convenção partidária, como candidato a cargo eletivo, e a véspera do registro de sua candidatura perante a Justiça Eleitoral.
+> § 1o O servidor candidato a cargo eletivo na localidade onde desempenha suas funções e que exerça cargo de direção, chefia, assessoramento, arrecadação ou fiscalização, dele será afastado, a partir do dia imediato ao do registro de sua candidatura perante a Justiça Eleitoral, até o décimo dia seguinte ao do pleito.
+> § 2o A partir do registro da candidatura e até o décimo dia seguinte ao da eleição, o servidor fará jus à licença, assegurados os vencimentos do cargo efetivo, somente pelo período de três meses.
+>
+> Art. 87. Após cada qüinqüênio de efetivo exercício, o servidor poderá, no interesse da Administração, afastar-se do exercício do cargo efetivo, com a respectiva remuneração, por até três meses, para participar de curso de capacitação profissional.
+> Parágrafo único. Os períodos de licença de que trata o caput não são acumuláveis.
+>
+> Art. 91. A critério da Administração, poderão ser concedidas ao servidor ocupante de cargo efetivo, desde que não esteja em estágio probatório, licenças para o trato de assuntos particulares pelo prazo de até três anos consecutivos, sem remuneração.
+> Parágrafo único. A licença poderá ser interrompida, a qualquer tempo, a pedido do servidor ou no interesse do serviço.
+>
+> Art. 92. É assegurado ao servidor o direito à licença sem remuneração para o desempenho de mandato em confederação, federação, associação de classe de âmbito nacional, sindicato representativo da categoria ou entidade fiscalizadora da profissão ou, ainda, para participar de gerência ou administração em sociedade cooperativa constituída por servidores públicos para prestar serviços a seus membros, observado o disposto na alínea c do inciso VIII do art. 102 desta Lei, conforme disposto em regulamento e observados os seguintes limites: (Regulamento)
+> I - para entidades com até 5.000 (cinco mil) associados, 2 (dois) servidores;
+> II - para entidades com 5.001 (cinco mil e um) a 30.000 (trinta mil) associados, 4 (quatro) servidores;
+> III - para entidades com mais de 30.000 (trinta mil) associados, 8 (oito) servidores.
+> § 1o Somente poderão ser licenciados os servidores eleitos para cargos de direção ou de representação nas referidas entidades, desde que cadastradas no órgão competente.
+> § 2o A licença terá duração igual à do mandato, podendo ser renovada, no caso de reeleição.
+>
+> Art. 102. Além das ausências ao serviço previstas no art. 97, são considerados como de efetivo exercício os afastamentos em virtude de:
+> V - desempenho de mandato eletivo federal, estadual, municipal ou do Distrito Federal, exceto para promoção por merecimento;
+> VIII - licença:
+> c) para o desempenho de mandato classista ou participação de gerência ou administração em sociedade cooperativa constituída por servidores para prestar serviços a seus membros, exceto para efeito de promoção por merecimento;
+
+> [!tip]- Lupa: o tempo de mandato e a promoção
+> **A ideia em uma frase:** quem sai para exercer mandato (eletivo ou classista) não perde tempo de serviço, mas não pode ser avaliado pelo mérito de um trabalho que não fez.
+>
+> **Passo a passo:** (1) o afastamento conta como efetivo exercício para tudo; (2) a única exceção é a **promoção por merecimento**, porque merecimento depende de avaliação do desempenho no cargo; (3) a promoção por **antiguidade** depende só do tempo, e o tempo conta. A mesma regra aparece na CF (art. 38, IV) e na Lei 8.112 (art. 102, V e VIII, c).
+>
+> **O erro clássico:** trocar merecimento por antiguidade. Foi a ilusão de saber de 09/11 (Q12 do caderno C04 DADM, marcada com certeza).
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Licenças (arts. 127 a 157)]]: licenças no Estatuto do RS.
+> - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: CF, art. 38, IV, a mesma exceção do merecimento.
+> - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: a ilusão de saber da Q12.
+
+### Regime disciplinar (arts. 116 a 142 e 172)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Proibições que dão demissão:** entre outras, valer-se do cargo para lograr proveito pessoal ou de outrem e <mark style="background:#fff88f">receber propina, comissão, presente ou vantagem</mark> em razão das atribuições (Lei 8.112/1990, art. 117, IX e XII; Planalto); a transgressão dos incisos IX a XVI do art. 117 leva à demissão (Lei 8.112/1990, art. 132, XIII; Planalto).
+- **Demissão (art. 132):** crime contra a administração, abandono de cargo, inassiduidade habitual, improbidade, incontinência pública, insubordinação grave, ofensa física, aplicação irregular de dinheiros públicos, <mark style="background:#fff88f">revelação de segredo apropriado em razão do cargo</mark>, lesão aos cofres públicos, corrupção, <mark style="background:#fff88f">acumulação ilegal de cargos</mark> e a transgressão do art. 117, IX a XVI (Lei 8.112/1990, art. 132; Planalto).
+- **Instâncias:** as sanções civis, penais e administrativas podem cumular-se e são independentes; a responsabilidade administrativa só é afastada pela <mark style="background:#fff88f">absolvição criminal que negue a existência do fato ou sua autoria</mark> (Lei 8.112/1990, arts. 125 e 126; Planalto).
+- **Cancelamento:** advertência e suspensão têm o registro cancelado após 3 e 5 anos de efetivo exercício sem nova infração; ⚠️ o cancelamento <mark style="background:#fff88f">não surte efeitos retroativos</mark> (Lei 8.112/1990, art. 131; Planalto).
+- **Prescrição da ação disciplinar:** 5 anos (demissão, cassação de aposentadoria ou disponibilidade, destituição de comissionado), 2 anos (suspensão), 180 dias (advertência); ⚠️ corre <mark style="background:rgba(255,0,0,0.25)"><mark style="background:#fff88f">da data em que o fato se tornou conhecido</mark></mark>; a abertura de sindicância ou PAD interrompe (Lei 8.112/1990, art. 142; Planalto).
+- **Exoneração durante o PAD:** quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, <mark style="background:#fff88f">após a conclusão do processo e o cumprimento da penalidade</mark> (Lei 8.112/1990, art. 172; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q13 a Q15):** advertência no lugar de demissão (segredo, acumulação); suspensão por "primariedade" na propina; absolvição criminal que "sempre" afasta; cancelamento retroativo; prescrição contada "do fato" (na 8.112 conta do conhecimento, ao contrário da improbidade, que conta do fato).
+
+> [!quote]- Texto literal: arts. 117, IX e XII, 125, 126, 131, 132, 142 e 172 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 117. Ao servidor é proibido:
+> IX - valer-se do cargo para lograr proveito pessoal ou de outrem, em detrimento da dignidade da função pública;
+> XII - receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;
+>
+> Art. 125. As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.
+>
+> Art. 126. A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.
+>
+> Art. 131. As penalidades de advertência e de suspensão terão seus registros cancelados, após o decurso de 3 (três) e 5 (cinco) anos de efetivo exercício, respectivamente, se o servidor não houver, nesse período, praticado nova infração disciplinar.
+> Parágrafo único. O cancelamento da penalidade não surtirá efeitos retroativos.
+>
+> Art. 132. A demissão será aplicada nos seguintes casos:
+> I - crime contra a administração pública;
+> II - abandono de cargo;
+> III - inassiduidade habitual;
+> IV - improbidade administrativa;
+> V - incontinência pública e conduta escandalosa, na repartição;
+> VI - insubordinação grave em serviço;
+> VII - ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem;
+> VIII - aplicação irregular de dinheiros públicos;
+> IX - revelação de segredo do qual se apropriou em razão do cargo;
+> X - lesão aos cofres públicos e dilapidação do patrimônio nacional;
+> XI - corrupção;
+> XII - acumulação ilegal de cargos, empregos ou funções públicas;
+> XIII - transgressão dos incisos IX a XVI do art. 117.
+>
+> Art. 142. A ação disciplinar prescreverá:
+> I - em 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão;
+> II - em 2 (dois) anos, quanto à suspensão;
+> III - em 180 (cento e oitenta) dias, quanto à advertência.
+> § 1o O prazo de prescrição <mark style="background:rgba(255,0,0,0.25)">começa a correr da data em que o fato se tornou conhecido</mark>.
+> § 2o Os prazos de prescrição previstos na lei penal aplicam-se às infrações disciplinares capituladas também como crime.
+> § 3o A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição, até a decisão final proferida por autoridade competente.
+> § 4o Interrompido o curso da prescrição, o prazo começará a correr a partir do dia em que cessar a interrupção.
+>
+> Art. 172. O servidor que responder a processo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
+> - [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: na improbidade o prazo conta do fato; na ação disciplinar da 8.112, do conhecimento.
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Penalidades (arts. 187 a 197)]]: penalidades no Estatuto do RS.
+
+### Processo administrativo disciplinar (arts. 143 a 182)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Comissão:** três servidores **estáveis**, designados pela autoridade competente, que indica o presidente, ocupante de cargo efetivo superior ou de mesmo nível, ou com escolaridade igual ou superior à do indiciado (Lei 8.112/1990, art. 149; Planalto).
+- **Fases:** instauração; <mark style="background:#fff88f">inquérito administrativo, que compreende instrução, defesa e relatório</mark>; julgamento (Lei 8.112/1990, art. 151; Planalto). ⚠️ O julgamento não faz parte do inquérito.
+- **Prazo e dedicação:** conclusão em até <span class="g-prazo">60 dias</span>, prorrogáveis por igual prazo; sempre que necessário, a comissão dedica tempo integral, com os membros <mark style="background:#fff88f">dispensados do ponto</mark>, até o relatório final (Lei 8.112/1990, art. 152; Planalto).
+- **Revisão:** a qualquer tempo, <mark style="background:#fff88f">a pedido ou de ofício</mark>, quando surgirem fatos novos ou circunstâncias que justifiquem a inocência ou a inadequação da pena (Lei 8.112/1990, art. 174; Planalto); procedente, a penalidade fica sem efeito, com o <mark style="background:#fff88f">restabelecimento de todos os direitos</mark>, salvo a destituição de comissionado, que vira exoneração; da revisão não resulta agravamento (Lei 8.112/1990, art. 182; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q16 e Q17):** revisão barrada pela segurança jurídica, só judicial ou só a pedido; revisão sem ressarcimento; e pôr o julgamento dentro do inquérito.
+
+> [!quote]- Texto literal: arts. 149, 151, 152, 174 e 182 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 149. O processo disciplinar será conduzido por comissão composta de três servidores estáveis designados pela autoridade competente, observado o disposto no § 3o do art. 143, que indicará, dentre eles, o seu presidente, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado.
+>
+> Art. 151. O processo disciplinar se desenvolve nas seguintes fases:
+> I - instauração, com a publicação do ato que constituir a comissão;
+> II - inquérito administrativo, que compreende instrução, defesa e relatório;
+> III - julgamento.
+>
+> Art. 152. O prazo para a conclusão do processo disciplinar não excederá 60 (sessenta) dias, contados da data de publicação do ato que constituir a comissão, admitida a sua prorrogação por igual prazo, quando as circunstâncias o exigirem.
+> § 1o Sempre que necessário, a comissão dedicará tempo integral aos seus trabalhos, ficando seus membros dispensados do ponto, até a entrega do relatório final.
+>
+> Art. 174. O processo disciplinar poderá ser revisto, a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade aplicada.
+>
+> Art. 182. Julgada procedente a revisão, será declarada sem efeito a penalidade aplicada, restabelecendo-se todos os direitos do servidor, exceto em relação à destituição do cargo em comissão, que será convertida em exoneração.
+> Parágrafo único. Da revisão do processo não poderá resultar agravamento de penalidade.
+
+> [!info]- Ponte
+> - [[P2 - Estatuto dos Servidores do RS (LC 10.098)#- Processo administrativo disciplinar: comissão, instrução e julgamento (arts. 205 a 249)]]: o PAD no Estatuto do RS.
+
 ## - Improbidade administrativa (Lei nº 8.429/1992).
 - [ ] status [dom:: 1] [peso:: 2]
 
@@ -4892,7 +5125,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 | Mudança benéfica | Com trânsito em julgado | Sem trânsito em julgado | Fonte |
 | --- | --- | --- | --- |
-| Fim da modalidade culposa | não retroage (nem na execução das penas) | retroage; o juiz verifica se houve dolo | Tema 1.199 (ARE 843.989, 18/8/2022), teses 2 e 3 |
+| Fim da modalidade culposa | <mark style="background:rgba(255,0,0,0.25)">não retroage (nem na execução das penas)</mark> | retroage; o juiz verifica se houve dolo | Tema 1.199 (ARE 843.989, 18/8/2022), teses 2 e 3 |
 | Novos prazos de prescrição | não retroagem | não retroagem; contam de 26/10/2021 | Tema 1.199, tese 4 |
 | Fim do dolo genérico | — | retroage | REsp 2.107.601-MG (23/4/2024) |
 | Revogação do art. 11, I (e II) | — | retroage | ARE 1.484.966/PR-AgR (STF); AgInt no AREsp 2.380.545-SP |
@@ -4915,7 +5148,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!quote]- Texto literal: teses do Tema 1.199 (STF, ARE 843.989; Estratégia, Improbidade, p. 16)
 > 1) É necessária a comprovação de responsabilidade subjetiva para a tipificação dos atos de improbidade administrativa, exigindo-se nos artigos 9º, 10 e 11 da LIA a presença do elemento subjetivo dolo;
-> 2) A norma benéfica da Lei 14.230/2021 revogação da modalidade culposa do ato de improbidade administrativa, é irretroativa, em virtude do artigo 5º, inciso XXXVI, da Constituição Federal, não tendo incidência em relação à eficácia da coisa julgada; nem tampouco durante o processo de execução das penas e seus incidentes;
+> 2) A norma benéfica da Lei 14.230/2021 revogação da modalidade culposa do ato de improbidade administrativa, é irretroativa, em virtude do artigo 5º, inciso XXXVI, da Constituição Federal, <mark style="background:rgba(255,0,0,0.25)">não tendo incidência em relação à eficácia da coisa julgada</mark>; nem tampouco durante o processo de execução das penas e seus incidentes;
 > 3) A nova Lei 14.230/2021 aplica-se aos atos de improbidade administrativa culposos praticados na vigência do texto anterior, porém sem condenação transitada em julgado, em virtude da revogação expressa do tipo culposo, devendo o juízo competente analisar eventual dolo por parte do agente.
 > 4) O novo regime prescricional previsto na Lei 14.230/2021 é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei. [ARE 843.989 (Tema 1.199). Rel. Min. Alexandre de Moraes. Julg. em 18/8/2022]
 
@@ -4936,7 +5169,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 - **Sujeitos passivos (art. 1º, §§ 5º a 7º):** (a) administração direta e indireta dos três Poderes de todos os entes, inclusive estatais que exploram atividade econômica; (b) entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício, de entes públicos; (c) entidade privada para cuja criação ou custeio o erário haja concorrido ou concorra, ⚠️ com o ressarcimento <mark style="background:#fff88f">limitado à repercussão do ilícito sobre a contribuição dos cofres públicos</mark>. Exemplo do PDF: a entidade recebeu R$ 10 milhões públicos e R$ 15 milhões privados e os dirigentes desviaram R$ 20 milhões; o ressarcimento pela LIA para em R$ 10 milhões. Entram aí Sistema S, OS e Oscip (Estratégia, Improbidade, p. 20–21). O sujeito passivo pode propor a ação como "pessoa jurídica interessada" (Estratégia, Improbidade, p. 20).
 - **Agente público (art. 2º):** conceito amplo: agente político, servidor e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por qualquer forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades do art. 1º (exemplos do PDF: mesário, estagiário, temporário, dirigente de paraestatal) (Estratégia, Improbidade, p. 23–25).
-- **Presidente da República:** ⚠️ única exceção ao duplo regime sancionatório (STF, Pet 3240): responde só por crime de responsabilidade (CF, art. 85, V). Governadores e prefeitos respondem pela LIA **e** por crime de responsabilidade. Pelo art. 2º, agentes políticos estão na LIA; só use a exceção se a questão abrir o debate (Estratégia, Improbidade, p. 24). Prefeito processado pelo DL 201/1967 também responde por improbidade (RE 976.566, Tema 576; AREsp 2.031.414-MG) (Estratégia, Improbidade, p. 123).
+- **Presidente da República:** ⚠️ única exceção ao duplo regime sancionatório (STF, Pet 3240): responde só por crime de responsabilidade (CF, art. 85, V). Governadores e prefeitos respondem pela LIA **e** por crime de responsabilidade. Pelo art. 2º, agentes políticos estão na LIA; só use a exceção se a questão abrir o debate (Estratégia, Improbidade, p. 24). <mark style="background:rgba(255,0,0,0.25)">Prefeito processado pelo DL 201/1967 também responde por improbidade</mark> (RE 976.566, Tema 576; AREsp 2.031.414-MG) (Estratégia, Improbidade, p. 123).
 - **Particular parceiro (art. 2º, parágrafo único):** a pessoa física ou jurídica que celebra convênio, contrato de repasse, contrato de gestão, termo de parceria, termo de cooperação ou ajuste equivalente sujeita-se às sanções no que se refere a <mark style="background:#fff88f">recursos de origem pública</mark>; o rol de instrumentos é exemplificativo e "recursos" inclui bens e pessoal (Estratégia, Improbidade, p. 26–28).
 - **Terceiro (art. 3º):** quem, não sendo agente público, <mark style="background:#fff88f">induza ou concorra dolosamente</mark>; a reforma tirou o verbo "se beneficia" e exigiu dolo. ⚠️ Não atua isoladamente (precisa de relação com um agente público) e sofre as sanções "no que couber" (não perde função pública). Pessoa jurídica pode ser terceiro (Estratégia, Improbidade, p. 28–29).
 - **Sócios, cotistas, diretores e colaboradores (art. 3º, § 1º):** em regra <mark style="background:#fff88f">não respondem</mark> pelo ato imputado à PJ, salvo participação comprovada, nos limites dela. O requisito adicional de "benefícios diretos" foi declarado inconstitucional (ADIs 7156 e 7236) (Estratégia, Improbidade, p. 29–30).
@@ -5168,7 +5401,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 **A ação**
 
-- **Legitimidade:** o texto do art. 17 diz MP; o STF (ADIs 7042 e 7043, 31/8/2022) reconheceu legitimidade <mark style="background:#fff88f">concorrente e disjuntiva</mark> do MP e da pessoa jurídica interessada (a lesada), também para o acordo de não persecução civil. ⚠️ Questão literal pode cobrar "o MP"; em caso concreto ou na posição do STF, marque a legitimidade concorrente (Estratégia, Improbidade, p. 89–90). A Defensoria Pública não tem legitimidade (STJ, 19/8/2025) (Estratégia, Improbidade, p. 116). Se o MP propõe, a PJ interessada é intimada para intervir, se quiser (§ 14) (Estratégia, Improbidade, p. 92).
+- **Legitimidade:** o texto do art. 17 diz MP; o STF (ADIs 7042 e 7043, 31/8/2022) reconheceu legitimidade <mark style="background:#fff88f">concorrente e disjuntiva</mark> do MP e da pessoa jurídica interessada (a lesada), também para o acordo de não persecução civil. ⚠️ Questão literal pode cobrar "o MP"; em caso concreto ou na posição do STF, marque a legitimidade concorrente (Estratégia, Improbidade, p. 89–90). <mark style="background:rgba(255,0,0,0.25)">A Defensoria Pública não tem legitimidade</mark> (STJ, 19/8/2025) (Estratégia, Improbidade, p. 116). Se o MP propõe, a PJ interessada é intimada para intervir, se quiser (§ 14) (Estratégia, Improbidade, p. 92).
 - **Defesa pela advocacia pública (§ 20):** não é obrigatória; a assessoria que emitiu o parecer pode defender o agente se autorizada por lei específica do ente (ADIs 7042 e 7043) (Estratégia, Improbidade, p. 97).
 - **Rito:** procedimento comum do CPC, salvo o que a LIA dispõe; foro do local do dano ou da PJ prejudicada (§ 4º-A); a inicial individualiza a conduta e traz indícios do dolo (§ 6º); contestação em prazo comum de <span class="g-prazo">30 dias</span>; agravo de instrumento das interlocutórias, inclusive da que rejeita preliminares; antes da fase de provas, o juiz indica com precisão a tipificação (Estratégia, Improbidade, p. 90–91, 94).
 - **Capitulação:** os §§ 10-C e 10-D e o § 10-F, I, que vedavam indicar mais de um dispositivo e condenar por tipo diverso do da inicial, foram declarados inconstitucionais: o réu se defende dos fatos. Continua nula a condenação sem a produção das provas que o réu especificou a tempo (§ 10-F, II); verificada a inexistência do ato, o juiz julga improcedente a qualquer momento (§ 11) (Estratégia, Improbidade, p. 92–93).
@@ -5177,7 +5410,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 17-D:** a ação é repressiva e sancionatória, ⚠️ <mark style="background:#fff88f">não é ação civil</mark> e não serve ao controle de legalidade de políticas públicas nem à tutela de interesses difusos e coletivos, que vão para a ação civil pública (Lei 7.347/1985). O trecho "agentes públicos, inclusive políticos" do parágrafo único foi declarado inconstitucional (Estratégia, Improbidade, p. 95).
 - **Conversão (§ 16):** sem requisitos para sancionar, mas com ilegalidade a sanar, o juiz converte a ação em ação civil pública, em decisão motivada e agravável (§ 17), no primeiro grau e antes da sentença (STJ, REsp 2.139.458-SC) (Estratégia, Improbidade, p. 95–96, 117).
 - **Desconsideração da PJ (§ 15):** segue os arts. 133 a 137 do CPC (Estratégia, Improbidade, p. 94–95).
-- **Competência:** juiz de primeiro grau do local do dano; Justiça Federal se União, autarquia ou empresa pública federal estiver no processo, e não pela origem federal da verba (CC 174.764-MA); ⚠️ <mark style="background:#fff88f">sem foro por prerrogativa de função</mark> (ADI 2797; Pet 3240) (Estratégia, Improbidade, p. 101–102, 123).
+- **Competência:** juiz de primeiro grau do local do dano; Justiça Federal se União, autarquia ou empresa pública federal estiver no processo, e não pela origem federal da verba (CC 174.764-MA); ⚠️ <mark style="background:rgba(255,0,0,0.25)"><mark style="background:#fff88f">sem foro por prerrogativa de função</mark></mark> (ADI 2797; Pet 3240) (Estratégia, Improbidade, p. 101–102, 123).
 
 **Quadro: acordo de não persecução civil (art. 17-B; Estratégia, Improbidade, p. 97–98)**
 
@@ -5267,14 +5500,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Prescrição e ressarcimento (art. 23)
 - [ ] status [dom:: 2] [peso:: 2]
 
-- **Prazo (caput):** <span class="g-prazo">8 anos</span>, contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência; prazo único (Estratégia, Improbidade, p. 107).
+- **Prazo (caput):** <mark style="background:rgba(255,0,0,0.25)"><span class="g-prazo">8 anos</span>, contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência</mark>; prazo único (Estratégia, Improbidade, p. 107).
 - **Suspensão (§ 1º):** a instauração de inquérito civil ou de processo administrativo suspende o prazo por no máximo <span class="g-prazo">180 dias corridos</span>; volta a correr após a conclusão ou, se não concluído, ao fim desse prazo (Estratégia, Improbidade, p. 108).
 - **Inquérito civil (§§ 2º e 3º):** concluído em <span class="g-prazo">365 dias corridos</span>, prorrogável uma única vez por igual período, por ato fundamentado revisto pela instância do MP; encerrado o prazo, a ação vem em <span class="g-prazo">30 dias</span>, se não for caso de arquivamento (Estratégia, Improbidade, p. 108).
 - **Interrupção (escada):** ajuizamento da ação; publicação da sentença condenatória; decisão ou acórdão de TJ ou TRF que confirma a condenação ou reforma a improcedência; o mesmo do STJ; o mesmo do STF. ⚠️ Decisão favorável ao réu não interrompe (Estratégia, Improbidade, p. 109).
 - **Intercorrente (§ 5º):** interrompida, a prescrição recomeça do dia da interrupção; o STF derrubou a "metade do prazo", de modo que o prazo intercorrente é de 8 anos, com <mark style="background:#fff88f">teto de 20 anos</mark> de tramitação (Estratégia, Improbidade, p. 109).
 - **Extensão (§§ 6º e 7º):** suspensão e interrupção valem para todos os que concorreram para o ato e se estendem aos atos conexos do mesmo processo (Estratégia, Improbidade, p. 110). Os marcos novos contam de 26/10/2021 (Tema 1.199) (Estratégia, Improbidade, p. 110).
 - **Particular:** Súmula 634 do STJ, mesmo regime prescricional do agente público (hoje redundante, porque o prazo é único) (Estratégia, Improbidade, p. 110–111).
-- **Ressarcimento:** a ação de improbidade (sanções) é sempre prescritível; a ação de ressarcimento fundada em ato doloso tipificado na LIA é ⚠️ <mark style="background:#fff88f">imprescritível</mark> (RE 852.475), e como hoje só existe ato doloso, o dano decorrente de improbidade é imprescritível. Já o ressarcimento fundado em decisão de Tribunal de Contas prescreve (Tema 899) (Estratégia, Improbidade, p. 111, 113). Tema 1089 (STJ): a ação prossegue para o ressarcimento mesmo com as demais sanções prescritas (Estratégia, Improbidade, p. 124).
+- **Ressarcimento:** <mark style="background:rgba(255,0,0,0.25)">a ação de improbidade (sanções) é sempre prescritível</mark>; a ação de ressarcimento fundada em ato doloso tipificado na LIA é ⚠️ <mark style="background:#fff88f">imprescritível</mark> (RE 852.475), e como hoje só existe ato doloso, o dano decorrente de improbidade é imprescritível. Já o ressarcimento fundado em decisão de Tribunal de Contas prescreve (Tema 899) (Estratégia, Improbidade, p. 111, 113). Tema 1089 (STJ): a ação prossegue para o ressarcimento mesmo com as demais sanções prescritas (Estratégia, Improbidade, p. 124).
 
 > [!warning]- Pendência: 4 ou 8 anos entre os marcos?
 > Na p. 109, o PDF diz que o STF declarou inconstitucional a "metade do prazo" do § 5º, ficando 8 anos com teto de 20. Mas na p. 110 o mesmo PDF ainda manda o juiz reconhecer de ofício a prescrição intercorrente se, entre os marcos, "transcorra o prazo de quatro anos", e o exemplo da p. 17 também usa 4 anos. É contradição interna do PDF; não completei por fora. Para a prova, a leitura mais recente do PDF é a da p. 109.
@@ -5299,6 +5532,74 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 ## - Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).
 - [ ] status [dom:: 2] [peso:: 2]
+
+### Responsabilização da pessoa jurídica (arts. 1º a 4º)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Quem:** sociedades empresárias e simples, personificadas ou não, fundações, associações e <mark style="background:#fff88f">sociedades estrangeiras com sede, filial ou representação no território brasileiro</mark>, ainda que temporariamente (Lei 12.846/2013, art. 1º, parágrafo único; Planalto).
+- **Como:** a pessoa jurídica responde <mark style="background:#fff88f">objetivamente</mark>, nos âmbitos administrativo e civil, pelos atos lesivos praticados em seu interesse ou benefício, exclusivo ou não (Lei 12.846/2013, art. 2º; Planalto).
+- **Dirigentes:** a responsabilização da PJ não exclui a das pessoas naturais e independe dela; os dirigentes ou administradores só respondem <mark style="background:#fff88f">na medida da sua culpabilidade</mark> (Lei 12.846/2013, art. 3º; Planalto).
+- **Sucessão:** a responsabilidade subsiste na alteração contratual, transformação, incorporação, fusão ou cisão; na fusão e na incorporação, a sucessora responde só pela multa e pela reparação integral, <mark style="background:#fff88f">até o limite do patrimônio transferido</mark>, salvo simulação ou fraude; controladoras, controladas, coligadas e consorciadas respondem solidariamente pela multa e pela reparação (Lei 12.846/2013, art. 4º; Planalto).
+- ⚠️ **Pegadinha (C04 DADM, Q1 e Q2):** condicionar a responsabilidade da PJ à dos dirigentes; exigir dolo da PJ; responsabilidade "afastada" na incorporação.
+
+> [!quote]- Texto literal: arts. 1º a 4º (Lei 12.846/2013) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 1º Esta Lei dispõe sobre a responsabilização objetiva administrativa e civil de pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira.
+> Parágrafo único. Aplica-se o disposto nesta Lei às sociedades empresárias e às sociedades simples, personificadas ou não, independentemente da forma de organização ou modelo societário adotado, bem como a quaisquer fundações, associações de entidades ou pessoas, ou sociedades estrangeiras, que tenham sede, filial ou representação no território brasileiro, constituídas de fato ou de direito, ainda que temporariamente.
+>
+> Art. 2º As pessoas jurídicas serão responsabilizadas objetivamente, nos âmbitos administrativo e civil, pelos atos lesivos previstos nesta Lei praticados em seu interesse ou benefício, exclusivo ou não.
+>
+> Art. 3º A responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes ou administradores ou de qualquer pessoa natural, autora, coautora ou partícipe do ato ilícito.
+> § 1º A pessoa jurídica será responsabilizada independentemente da responsabilização individual das pessoas naturais referidas no caput .
+> § 2º Os dirigentes ou administradores somente serão responsabilizados por atos ilícitos na medida da sua culpabilidade.
+>
+> Art. 4º Subsiste a responsabilidade da pessoa jurídica na hipótese de alteração contratual, transformação, incorporação, fusão ou cisão societária.
+> § 1º Nas hipóteses de fusão e incorporação, a responsabilidade da sucessora será restrita à obrigação de pagamento de multa e reparação integral do dano causado, até o limite do patrimônio transferido, não lhe sendo aplicáveis as demais sanções previstas nesta Lei decorrentes de atos e fatos ocorridos antes da data da fusão ou incorporação, exceto no caso de simulação ou evidente intuito de fraude, devidamente comprovados.
+> § 2º As sociedades controladoras, controladas, coligadas ou, no âmbito do respectivo contrato, as consorciadas serão solidariamente responsáveis pela prática dos atos previstos nesta Lei, restringindo-se tal responsabilidade à obrigação de pagamento de multa e reparação integral do dano causado.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]]: as sanções da Lei de Improbidade não se aplicam à PJ quando o ato também é sancionado como ato lesivo da Lei 12.846 (art. 3º, § 2º, da LIA).
+
+### Sanções e acordo de leniência (arts. 6º a 19)
+- [ ] status [dom:: 0] [peso:: 2]
+- **Sanções administrativas:** multa de 0,1% a 20% do faturamento bruto do exercício anterior à instauração (nunca inferior à vantagem auferida, quando estimável) e publicação extraordinária da decisão; aplicadas isolada ou cumulativamente; ⚠️ <mark style="background:#fff88f">não excluem, em qualquer hipótese, a reparação integral do dano</mark> (Lei 12.846/2013, art. 6º; Planalto).
+- **Dosimetria:** entre outros fatores, a cooperação da PJ e a <mark style="background:#fff88f">existência de mecanismos e procedimentos internos de integridade</mark>, auditoria, incentivo à denúncia e aplicação efetiva de códigos de ética (Lei 12.846/2013, art. 7º, VII e VIII; Planalto).
+- **Leniência:** celebrada pela autoridade máxima do órgão com a PJ que colabore efetivamente (identificação dos envolvidos, provas céleres), se for a primeira a se manifestar, cessar o envolvimento e admitir a participação; <mark style="background:#fff88f">isenta da publicação extraordinária e da proibição de receber incentivos</mark> e reduz a multa em até <span class="g-num">2/3</span>; ⚠️ <mark style="background:#fff88f">não exime da reparação integral do dano</mark> (Lei 12.846/2013, art. 16; Planalto).
+- **Sanções judiciais:** perdimento de bens, suspensão ou interdição parcial das atividades, dissolução compulsória e proibição de receber incentivos por 1 a 5 anos, isolada ou cumulativamente (Lei 12.846/2013, art. 19; Planalto). A lei não prevê sanção penal à pessoa jurídica.
+- ⚠️ **Pegadinha (C04 DADM, Q3):** leniência que isenta de todas as sanções ou da reparação; programa de integridade "irrelevante" pela responsabilidade objetiva; sanção penal à PJ.
+
+> [!quote]- Texto literal: arts. 6º, 7º, 16 e 19 (Lei 12.846/2013) (Planalto, texto compilado, lido em 09/11/2026)
+> Art. 6º Na esfera administrativa, serão aplicadas às pessoas jurídicas consideradas responsáveis pelos atos lesivos previstos nesta Lei as seguintes sanções:
+> I - multa, no valor de 0,1% (um décimo por cento) a 20% (vinte por cento) do faturamento bruto do último exercício anterior ao da instauração do processo administrativo, excluídos os tributos, a qual nunca será inferior à vantagem auferida, quando for possível sua estimação; e
+> II - publicação extraordinária da decisão condenatória.
+> § 1º As sanções serão aplicadas fundamentadamente, isolada ou cumulativamente, de acordo com as peculiaridades do caso concreto e com a gravidade e natureza das infrações.
+> § 2º A aplicação das sanções previstas neste artigo será precedida da manifestação jurídica elaborada pela Advocacia Pública ou pelo órgão de assistência jurídica, ou equivalente, do ente público.
+> § 3º A aplicação das sanções previstas neste artigo não exclui, em qualquer hipótese, a obrigação da reparação integral do dano causado.
+>
+> Art. 7º Serão levados em consideração na aplicação das sanções:
+> VII - a cooperação da pessoa jurídica para a apuração das infrações;
+> VIII - a existência de mecanismos e procedimentos internos de integridade, auditoria e incentivo à denúncia de irregularidades e a aplicação efetiva de códigos de ética e de conduta no âmbito da pessoa jurídica;
+>
+> Art. 16. A autoridade máxima de cada órgão ou entidade pública poderá celebrar acordo de leniência com as pessoas jurídicas responsáveis pela prática dos atos previstos nesta Lei que colaborem efetivamente com as investigações e o processo administrativo, sendo que dessa colaboração resulte:
+> I - a identificação dos demais envolvidos na infração, quando couber; e
+> II - a obtenção célere de informações e documentos que comprovem o ilícito sob apuração.
+> § 1º O acordo de que trata o caput somente poderá ser celebrado se preenchidos, cumulativamente, os seguintes requisitos:
+> I - a pessoa jurídica seja a primeira a se manifestar sobre seu interesse em cooperar para a apuração do ato ilícito;
+> II - a pessoa jurídica cesse completamente seu envolvimento na infração investigada a partir da data de propositura do acordo;
+> III - a pessoa jurídica admita sua participação no ilícito e coopere plena e permanentemente com as investigações e o processo administrativo, comparecendo, sob suas expensas, sempre que solicitada, a todos os atos processuais, até seu encerramento.
+> §2º A celebração do acordo de leniência isentará a pessoa jurídica das sanções previstas no inciso II do art. 6º e no inciso IV do art. 19 e reduzirá em até 2/3 (dois terços) o valor da multa aplicável.
+> § 3º O acordo de leniência não exime a pessoa jurídica da obrigação de reparar integralmente o dano causado.
+> § 10. A Controladoria-Geral da União - CGU é o órgão competente para celebrar os acordos de leniência no âmbito do Poder Executivo federal, bem como no caso de atos lesivos praticados contra a administração pública estrangeira.
+>
+> Art. 19. Em razão da prática de atos previstos no art. 5º desta Lei, a União, os Estados, o Distrito Federal e os Municípios, por meio das respectivas Advocacias Públicas ou órgãos de representação judicial, ou equivalentes, e o Ministério Público, poderão ajuizar ação com vistas à aplicação das seguintes sanções às pessoas jurídicas infratoras:
+> I - perdimento dos bens, direitos ou valores que representem vantagem ou proveito direta ou indiretamente obtidos da infração, ressalvado o direito do lesado ou de terceiro de boa-fé;
+> II - suspensão ou interdição parcial de suas atividades;
+> III - dissolução compulsória da pessoa jurídica;
+> IV - proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de 1 (um) e máximo de 5 (cinco) anos.
+> I - ter sido a personalidade jurídica utilizada de forma habitual para facilitar ou promover a prática de atos ilícitos; ou
+> II - ter sido constituída para ocultar ou dissimular interesses ilícitos ou a identidade dos beneficiários dos atos praticados.
+> § 3º As sanções poderão ser aplicadas de forma isolada ou cumulativa.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Sanções (arts. 12, 20 e 21)]]: o quadro das sanções da Lei de Improbidade, para comparar com as da Lei Anticorrupção.
 
 
 # Jurisprudência em Matéria Administrativa

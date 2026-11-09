@@ -8,6 +8,157 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · Direito Administrativo · Fim da culpa retroage só sem trânsito em julgado (P5 da /slot S4, chute)
+> **Explicação do Tutor:**
+> Lei de improbidade ==não é lei penal==. Sem trânsito, o juiz ==analisa o dolo==; com trânsito, ==a coisa julgada fica== (nem na execução). Prescrição nova ==nunca retroage==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Mudança | Com trânsito | Sem trânsito |
+> > | --- | --- | --- |
+> > | fim da culpa | não retroage | retroage |
+> > | prescrição nova | não retroage | não retroage |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Conceito, natureza e dolo (art. 1º)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Legitimidade: MP e PJ interessada, Defensoria não (P5 da /slot S4, chute)
+> **Explicação do Tutor:**
+> STF: ==MP e pessoa jurídica lesada==, ==concorrentes e disjuntivos== (cada um propõe sozinho), também no acordo. ==Defensoria não tem legitimidade==. Defesa pela advocacia pública não é obrigatória.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Propõe? |
+> > | --- | --- |
+> > | MP | sim |
+> > | PJ interessada | sim, sozinha |
+> > | Defensoria | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Sanções prescrevem; ressarcimento doloso não (P5 da /slot S4)
+> **Explicação do Tutor:**
+> ==Punir sempre prescreve==. ==Devolver por ato doloso== é imprescritível. Ressarcimento fundado em ==decisão de TC prescreve==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pretensão | Prescreve? |
+> > | --- | --- |
+> > | sanções | sim |
+> > | ressarcimento doloso (LIA) | não |
+> > | ressarcimento por decisão de TC | sim |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Sem foro por prerrogativa; prefeito no DL 201 e na LIA (P5 da /slot S4, chute)
+> **Explicação do Tutor:**
+> Ação de improbidade corre no ==1º grau==, ==sem foro por prerrogativa==. Duplo regime para todo agente político, ==menos o Presidente==: prefeito responde pelo ==DL 201/1967 e pela LIA==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | foro | não há; 1º grau |
+> > | Presidente | só crime de responsabilidade |
+> > | prefeito e governador | LIA e crime de responsabilidade |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Apuração e ação de improbidade (arts. 14 a 18-A)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Sanções sempre prescrevem, mesmo com dano (P6 da /slot S4, chute, 2ª vez no dia)
+> **Explicação do Tutor:**
+> Imprescritível é ==o dinheiro== (ressarcimento por ato doloso), ==nunca a pena==. Dano ao erário não muda isso: as ==sanções sempre prescrevem==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pretensão | Prescreve? |
+> > | --- | --- |
+> > | sanções | sim, sempre |
+> > | ressarcimento doloso (LIA) | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Nulidade do contrato: só se de interesse público; eficácia futura de 6 meses + 1 (P9 da /slot S4)
+> **Explicação do Tutor:**
+> Na Lei 14.133 a nulidade é ==exceção==: só se anula ou suspende ==se for de interesse público==; senão, ==continua + perdas e danos==. Pode ter ==eficácia futura de até 6 meses, prorrogável uma única vez==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | anular ou suspender | só se for de interesse público |
+> > | não é | continua + perdas e danos |
+> > | eficácia futura | até 6 meses, 1 prorrogação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Vencedor não assina: facultado chamar remanescentes nas condições do vencedor (P11 da /slot S4)
+> **Explicação do Tutor:**
+> Chamar os remanescentes é ==faculdade==, na ordem, ==nas condições do vencedor==. Só se ==nenhum aceitar== vem a negociação ou o contrato nas condições deles.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Regra |
+> > | --- | --- |
+> > | 1ª chamada | facultativa, condições do vencedor |
+> > | nenhum aceita | negocia ou contrata nas condições deles |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Prescrição da improbidade: 8 anos do fato (CD2 da /caderno, C04 DADM Q26)
+> **Explicação do Tutor:**
+> Prazo ==único de 8 anos==, contado ==do fato== (não da ciência); infração permanente, ==do dia em que cessou==. Os 5 anos são do ==regime antigo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Eixo | Atual | Distrator |
+> > | --- | --- | --- |
+> > | prazo | 8 anos | 5 ou 7 |
+> > | início | fato | ciência |
+> > | permanente | cessou | iniciou |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Indenizações da Lei 8.112 (CD4 da /caderno, C04 DADM Q9)
+> **Explicação do Tutor:**
+> Indenização ==reembolsa despesa do serviço==: ==ajuda de custo, diárias, transporte, auxílio-moradia==. Hora extra, noturno, insalubridade e periculosidade são ==adicionais==; encargo de curso é ==gratificação==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Vantagem | Grupo |
+> > | --- | --- |
+> > | ajuda de custo, diárias, transporte, auxílio-moradia | indenização |
+> > | extraordinário, noturno, insalubridade | adicional |
+> > | encargo de curso ou concurso | gratificação |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Mandato classista: sem remoção de ofício; antiguidade conta (CD5 da /caderno, C04 DADM Q12, ilusão de saber)
+> **Explicação do Tutor:**
+> Mandato classista: ==não pode ser removido nem redistribuído de ofício==. O tempo ==conta como efetivo exercício==, ==exceto promoção por merecimento== (antiguidade conta), a mesma exceção do ==mandato eletivo== (CF, art. 38, IV).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Promoção | Conta o mandato? |
+> > | --- | --- |
+> > | antiguidade | sim |
+> > | merecimento | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]
+
+> [!question]- 09/11/2026 · Direito Administrativo · Lei 8.112: exoneração só após o PAD; prescrição desde o conhecimento (CD6 da /caderno, C04 DADM Q15)
+> **Explicação do Tutor:**
+> Respondendo a PAD, ==só se exonera a pedido depois do processo e da pena==. A prescrição disciplinar conta ==do conhecimento do fato==; a da improbidade, ==do fato==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lei | Prescrição começa |
+> > | --- | --- |
+> > | 8.112 (disciplinar) | conhecimento do fato |
+> > | 8.429 (improbidade) | ocorrência do fato |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Direito Administrativo · Técnica e preço veda o modo aberto (R6 da `/revisao`, ilusão de saber, 3ª vez)

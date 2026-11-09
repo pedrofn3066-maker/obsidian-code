@@ -1,16 +1,16 @@
 ---
 name: absorver-caderno
-description: 'Guarda o caderno do TEC inteiro (JSON do favorito 📚), extrai os pontos cobrados e treina com mini-itens FCC curtos, simples ou combinados. Digite /absorver-caderno.'
+description: 'Guarda o caderno do TEC inteiro (JSON do favorito 📚), extrai os pontos cobrados e passa o treino para a /caderno. Digite /absorver-caderno.'
 disable-model-invocation: true
 ---
 
 # Absorver caderno (do caderno do TEC ao ponto cobrado)
 
-Paths relativos à raiz do cofre (`nexus/`). Duas notas por caderno: a **nota do caderno** (`Questoes/Cadernos/`, texto do TEC inteiro, gravada só por script, decisão do Pedro de 06/11/2026) é a **base** dos itens; a **nota de pontos** (`Questoes/Pontos/`) é o que a skill escreve de cabeça própria: o conceito e o detalhe que a banca explora, ligado ao heading da matéria. Dos dois saem mini-itens no padrão da `/aula`: a questão do TEC é **destrinchada**, nunca reapresentada inteira.
+Paths relativos à raiz do cofre (`nexus/`). Duas notas por caderno: a **nota do caderno** (`Questoes/Cadernos/`, texto do TEC inteiro, gravada só por script, decisão do Pedro de 06/11/2026) é a **base** dos itens; a **nota de pontos** (`Questoes/Pontos/`) é o que a skill escreve de cabeça própria: o conceito e o detalhe que a banca explora, ligado ao heading da matéria. Dos dois sai o treino da `/caderno` (Passo 4).
 
 **Palavra-guia: ponto cobrado.** Uma questão grande vira uma linha: *o que a banca testou* + *o detalhe que ela troca*. Cinco questões que testam o mesmo ponto são **um** ponto com contagem, e é essa repetição que mostra o que a FCC gosta de cobrar.
 
-Reaproveita em vez de repetir: **estilo FCC, enunciado curto, regra do endereço, resposta com confiança e correção** são os Passos 4 e 5 de `.agents/skills/aula/SKILL.md` (leia os dois antes do primeiro lote). **Registro** é o `.agents/skills/aula/registro.md`, com `Lote` = `T1`, `T2`… Só FCC (regra 8 do `CLAUDE.md`): questão de outra banca rende o ponto, mas o mini-item sai em estilo FCC.
+Só FCC (regra 8 do `CLAUDE.md`): questão de outra banca também rende ponto. Lotes `T1`, `T2`… nos logs antigos são o treino que esta skill fazia até 09/11/2026.
 
 ## Passo 0 — fonte
 
@@ -61,19 +61,11 @@ Mais 2 linhas de **padrão da FCC** neste caderno (ex.: "troca abrangência", "t
 
 **Concluído** quando o Pedro aprovou (ou recusou) e a nota foi gravada com a tabela aprovada.
 
-## Passo 4 — mini-itens no chat
+## Passo 4 — treinar o caderno
 
-Lotes de 3 a 5 itens, ordem: ponto que ele errou e repete > ponto repetido no caderno > sem resposta > questão acertada da nota do caderno. Leia na nota do caderno só a(s) questão(ões) `### Q<n>` do item. Todo item segue o Passo 4 da `/aula` (A–E, endereço testado, rótulo `item ilustrativo (sem lastro de prova)`) e é **mais leve que a questão de origem**. O **nível** de cada item é o da tabela de níveis do Passo 4 da `/aula` (fonte única): o lote começa no **intermediário** (ponto simples com o detalhe trocado, ou combinado de 2 pontos do mesmo heading) e sobe para o **avançado** (combinado de headings diferentes, ou caso curto destrinchado) quando ele acerta. No combinado, os distratores são as **alternativas erradas reais** do caderno, encurtadas para o detalhe trocado, e embaixo vai de onde veio cada alternativa (`A ← Q3, C ← Q7`).
+Desde 09/11/2026 o treino do caderno incorporado é da `/caderno` (`.agents/skills/caderno/SKILL.md`): questões leves em lotes de 3 a 6, com leitura de cada lote e cobertura por questão (`PY/caderno-mapa.py`). Depois de gravar a nota de pontos, ofereça em uma linha seguir com a `/caderno` neste caderno, ou parar.
 
-Questão grande (caso, tabela, cálculo) se **destrincha**: cada alternativa vira uma afirmação curta, e só as que testam um ponto entram em itens. Termine o lote com a linha de resposta com confiança (`1 B!, 2 D, 3 A?`).
-
-**Concluído** quando cada alternativa de cada item aponta para uma linha lida (nota da matéria ou dispositivo), o combinado diz de que questão veio cada uma, e o lote passa no teste do endereço.
-
-## Passo 5 — corrigir e registrar
-
-Correção primeiro (Passo 5 da `/aula`), depois o registro do `registro.md`: log do dia com `Lote` = `T<n>`, errados no `Erradas/ERRO *`, grifo vermelho, `python3 PY/aula-diario.py`. Itens contam como questões feitas. Feche oferecendo outro lote do mesmo caderno ou parar.
-
-**Concluído** quando o log tem uma linha por item e cada errado tem entrada no caderno.
+**Concluído** quando o Pedro escolheu seguir com a `/caderno` ou parar.
 
 ## Regras
 
