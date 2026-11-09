@@ -103,6 +103,42 @@ tags:
 > > [!info] 🔗 Na matéria
 > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
 
+### 01/11
+
+> [!question]- 01/11/2026 · P2 - Reforma Tributária · Omissão de receita: valores informados por terceiros superiores ao declarado (art. 335, XII)
+> **Pergunta:** erro do simulado da `/revisao` (R3, certeza): marquei que valores informados por terceiros inferiores ao declarado caracterizam omissão. É o contrário.
+>
+> **Explicação do Tutor:**
+> A presunção do inciso XII nasce quando terceiros (bancos, cartão, e-commerce) informam ==valores recebidos superiores== ao das operações declaradas: o contribuinte declarou menos do que entrou. Inferior ao declarado não diz nada contra ele. Mesmo ponto errado em 13/10, agora com certeza: confira o sentido do número em cada inciso.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Inciso | O que caracteriza a omissão |
+> > | --- | --- |
+> > | II | saldo **credor** na conta caixa |
+> > | III | passivo com obrigações **já pagas** ou sem exigibilidade comprovada |
+> > | **XII** | **valores informados por terceiros superiores** ao declarado |
+> > | XIII | receita líquida **inferior** ao custo |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (`MATERIAS/P2 - Reforma Tributária.md:1687`) · grifado em vermelho
+> > **Seus erros:** [[ERRO REFORMA TRIBUTÁRIA#01/11]]
+
+> [!question]- 01/11/2026 · P2 - Reforma Tributária · Suspensão na exportação: patrimônio líquido mínimo é o maior entre R$ 1 milhão e o valor dos tributos suspensos (art. 82, II)
+> **Pergunta:** erro da R5 da `/revisao` (chute): PL de R$ 600 mil e tributos suspensos de R$ 400 mil; marquei que atende.
+>
+> **Explicação do Tutor:**
+> O PL mínimo é o ==maior== entre ==R$ 1.000.000,00== e ==uma vez o valor total dos tributos suspensos==. Com tributo de R$ 400 mil, o piso continua R$ 1 milhão e R$ 600 mil não atende. Os cinco requisitos são **cumulativos**.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tributos suspensos | PL mínimo | PL de R$ 600 mil atende? |
+> > | --- | --- | --- |
+> > | R$ 400 mil | **R$ 1.000.000,00** (o maior) | **não** |
+> > | R$ 1,5 milhão | R$ 1,5 milhão (o maior) | não |
+>
+> [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] (`MATERIAS/P2 - Reforma Tributária.md:1626`) · grifado em vermelho
+> > **Seus erros:** [[ERRO REFORMA TRIBUTÁRIA#01/11]]
+
 ### 30/10
 
 > [!question]- 30/10/2026 · P2 - Reforma Tributária · Recolhimento pelo adquirente: o valor só paga débitos não extintos e a sobra é transferida (lote 1 da `/aula`)
