@@ -33,7 +33,7 @@ tags:
 
 ### 09/11
 
-> [!calendar]- 📅 09/11/2026 (12 dúvidas · clique para expandir)
+> [!calendar]- 📅 09/11/2026 (13 dúvidas · clique para expandir)
 > > [!question]- 09/11 11:35 · Direito Administrativo · Treino de jurisprudência de improbidade (estilo FCC, item ilustrativo, sem lastro de prova) — fim da culpa retroage só sem trânsito em julgado
 > > Em 2019, Caio foi condenado por ato de improbidade culposo que causou lesão ao erário, e a sentença transitou em julgado. Tício respondia a ação idêntica, ainda sem trânsito em julgado quando a Lei 14.230/2021 entrou em vigor. Segundo o STF, a extinção da modalidade culposa
 > >
@@ -400,6 +400,36 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] (`MATERIAS/P1 - Direito Administrativo.md:5028`) · grifei em vermelho "da data em que o fato se tornou conhecido" (`:5028` e `:5063`) · ponte: [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:5028` e `:5063` (Lei 8.112/1990, arts. 142, § 1º, e 172)
+>
+> > [!question]- 09/11 15:11 · Direito Administrativo · Caderno C04 DADM, volta da Q15 (questão leve da /caderno) — termo inicial da prescrição: 8.112 do conhecimento, improbidade do fato (2ª vez no dia, invertido)
+> > Sobre o termo inicial da prescrição, é correto:
+> >
+> > (A) na Lei 8.112 e na Lei de Improbidade, conta-se da data do fato.
+> > (B) <mark style="background:#affad1">na Lei 8.112, conta-se da data em que o fato se tornou conhecido; na Lei de Improbidade, da ocorrência do fato.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">na Lei 8.112, da data do fato; na Lei de Improbidade, do conhecimento.</mark>
+> > (D) nas duas leis, conta-se do conhecimento do fato.
+> > (E) na Lei 8.112, conta-se da instauração da sindicância.
+> >
+> > **Marquei:** 🟥 C (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > As duas leis usam termos iniciais ==opostos==. ==Disciplinar (8.112)==: a Administração só pode agir depois que ==sabe do fato==, então conta <span class="g-cond">==do conhecimento==</span>. ==Improbidade (8.429)==: conta <span class="g-cond">==da ocorrência do fato==</span> (permanente: de quando cessou).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lei | Começa a contar | Prazo |
+> > > | --- | --- | --- |
+> > > | 8.112 (ação disciplinar) | do conhecimento do fato | 5 anos (demissão), 2 (suspensão), 180 dias (advertência) |
+> > > | 8.429 (improbidade) | da ocorrência do fato | 8 anos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Você inverteu as duas, na troca exata que a FCC monta. Âncora: "PAD é da Administração, e ela precisa SABER para punir" → conhecimento.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.112/1990, art. 142, § 1º: "O prazo de prescrição começa a correr da data em que o fato se tornou conhecido." · Lei 8.429 (resumo da nota, art. 23): 8 anos, "contados da ocorrência do fato ou, na infração permanente, do dia em que cessou a permanência".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]] (`:5028`) · [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]] · grifos vermelhos já existentes nos dois (P5/CD2 e CD6), não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md` (Lei 8.112, art. 142, § 1º; Lei 8.429, art. 23)
 
 ### 06/11
 

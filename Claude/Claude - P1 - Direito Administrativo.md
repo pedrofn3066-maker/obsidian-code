@@ -159,6 +159,19 @@ tags:
 > > [!info] 🔗 Na matéria
 > > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]
 
+> [!question]- 09/11/2026 · Direito Administrativo · Prescrição: 8.112 do conhecimento × improbidade do fato (CD7 da /caderno, invertido)
+> **Explicação do Tutor:**
+> ==Disciplinar (8.112)==: conta ==do conhecimento== (a Administração precisa saber para punir). ==Improbidade==: conta ==do fato==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lei | Começa |
+> > | --- | --- |
+> > | 8.112 | conhecimento |
+> > | 8.429 | fato |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]
+
 ### 06/11
 
 > [!question]- 06/11/2026 · Direito Administrativo · Técnica e preço veda o modo aberto (R6 da `/revisao`, ilusão de saber, 3ª vez)

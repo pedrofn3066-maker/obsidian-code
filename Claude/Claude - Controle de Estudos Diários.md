@@ -18,6 +18,9 @@ tags:
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Prescrição: Lei 8.112 do conhecimento × improbidade do fato (CD7 da /caderno, invertido).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** Lei 8.112: exoneração só após o PAD; prescrição disciplinar desde o conhecimento (CD6 da /caderno, C04 DADM Q15).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
