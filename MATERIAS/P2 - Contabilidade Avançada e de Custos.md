@@ -1484,9 +1484,9 @@ Prazos fiscais, aplicáveis **só quando a questão omitir a vida útil contábi
 = **9.522.353,73**
 
 
-A entidade só deve reconhecer um passivo de empréstimo quando do recebimento dos recursos. No caso de liberações parciais, como é o da questão, o reconhecimento deve ser feito à medida do recebimento de cada uma das parcelas. Veja o que diz o **Manual Prático de Contabilidade Societária**¹ (grifamos):
+A entidade só deve reconhecer um passivo de empréstimo quando do recebimento dos recursos. No caso de liberações parciais, como é o da questão, o reconhecimento deve ser feito <mark style="background:rgba(255,0,0,0.25)">à medida do recebimento de cada uma das parcelas</mark>. Veja o que diz o **Manual Prático de Contabilidade Societária**¹ (grifamos):
 
-> "O passivo deve ser contabilizado quando do recebimento dos recursos pela empresa, o que, na maioria das vezes, coincide com a data do contrato. **No caso dos contratos com liberação do total em diversas parcelas, o registro do passivo correspondente deve ser feito à medida do recebimento das parcelas, ou seja, não se deve reconhecer um passivo cuja contrapartida ainda não se tenha recebido**. Pode-se, todavia, controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados. Essa informação é útil para ser divulgada em notas explicativas."
+> "O passivo deve ser contabilizado quando do recebimento dos recursos pela empresa, o que, na maioria das vezes, coincide com a data do contrato. **No caso dos contratos com liberação do total em diversas parcelas, o registro do passivo correspondente deve ser feito <mark style="background:rgba(255,0,0,0.25)">à medida do recebimento das parcelas</mark>, ou seja, não se deve reconhecer um passivo cuja contrapartida ainda não se tenha recebido**. Pode-se, todavia, <mark style="background:rgba(255,0,0,0.25)">controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados</mark>, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados. Essa informação é útil para ser divulgada em notas explicativas."
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Específicos)
 > **Q66 (Específicos, gab. C · oficial, definitivo)**
