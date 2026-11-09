@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-11-08
+atualizado: 2026-11-09
 ---
 
 # Agenda
@@ -43,10 +43,10 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Reforma Tributária#Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)]] (30/10, lotes 1 e 2), [[P2 - Reforma Tributária#Ressarcimento (arts. 39 e 40)]] (30/10, lote 3), [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (30/10, lote 4), [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] (21/10, art. 33), [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]], [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]], [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]], [[P2 - Reforma Tributária#Importação de bens materiais (arts. 65 a 78)]] e [[P2 - Reforma Tributária#Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)]] · **Caderno:** [[ERRO REFORMA TRIBUTÁRIA]] (blocos `30/10`, `21/10` e `13/10`) · **Aula:** [[Claude - P2 - Reforma Tributária]]
 
 > [!todo] Próxima sessão
-> Abrir pelas filas de **31/10** e **01/11**. No Recolhimento pelo adquirente: o valor recolhido **serve exclusivamente aos débitos ainda não extintos das respectivas operações** (4 erros desde 12/10; testar em Certo/Errado) e a opção é **só do regime regular e é faculdade** ("poderá", nunca "deve"). Depois, confirmar com outro ângulo o instrumento que não permite a segregação, o remanescente (compensação **ou** ressarcimento posterior), o órgão que aprecia (CGIBS no IBS, RFB na CBS) e os 3 chutes certos dos prazos (Selic mensal + 1%, 30/60 dias no ativo imobilizado, 180 dias). **Antes:** decidir se o log do conceito "simplificado paga em ordem cronológica" é religado ao heading do split (hoje está no heading de prazos). Depois, ainda no split: **art. 34** (liquidação, parcelas proporcionais, recebíveis, prestadores sem responsabilidade tributária) e **art. 35** (implementação gradual, adoção facultativa por ato conjunto). Reincidentes em aberto de 13/10: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81.
+> **Antes de tudo, o ressarcimento** (3 erros em 09/11, um por ângulo): a ordem de decisão é **art. 40 primeiro** (ativo imobilizado ou até **150%** da média **mensal** dos **24 meses**), programa de conformidade depois: art. 40 + programa = 30 dias; art. 40 sem programa = 60; fora do art. 40 = 180, com ou sem programa. **15 dias** é para pagar (após silêncio ou fiscalização), **360** é o teto da fiscalização. Depois, abrir pelas filas de **31/10** e **01/11**. No Recolhimento pelo adquirente: o valor recolhido **serve exclusivamente aos débitos ainda não extintos das respectivas operações** (4 erros desde 12/10; testar em Certo/Errado) e a opção é **só do regime regular e é faculdade** ("poderá", nunca "deve"). Depois, confirmar com outro ângulo o instrumento que não permite a segregação, o remanescente (compensação **ou** ressarcimento posterior), o órgão que aprecia (CGIBS no IBS, RFB na CBS) e os 3 chutes certos dos prazos (Selic mensal + 1%, 30/60 dias no ativo imobilizado, 180 dias). **Antes:** decidir se o log do conceito "simplificado paga em ordem cronológica" é religado ao heading do split (hoje está no heading de prazos). Depois, ainda no split: **art. 34** (liquidação, parcelas proporcionais, recebíveis, prestadores sem responsabilidade tributária) e **art. 35** (implementação gradual, adoção facultativa por ato conjunto). Reincidentes em aberto de 13/10: **guarda de documentos** (decadência, não prescrição) e **prazos do cashback** (15 + 10 dias, 24 meses de uso). Ainda sem treino: Tabaco em folhas tratadas, Contencioso administrativo e Representação do IBS (BLOCO 5), arts. 63 e 64 (consumo no País), arts. 65 a 71 e art. 81.
 
-> [!info]- Desempenho (30/10, /aula)
-> **8 de 12** (67%) em 4 lotes, estilo FCC: Recolhimento pelo adquirente 1/3 e 1/3, Ressarcimento 3/3, Ressarcimento: prazos 3/3. Os 4 erros foram todos no Recolhimento: **destino do valor recolhido** (2, reincidência de 12/10) e **sujeito e natureza da opção** ("deve" no lugar de "poderá"; qualquer adquirente no lugar do regime regular). Sem ilusão de saber. Calibração da sessão: certeza 2 de 2, sem marca 3 de 5, chute 3 de 5. Funcionou: escapou do "apenas compensação" e da Selic diária, mas os 3 acertos dos prazos foram chutes (acerto frágil). Texto literal do art. 36 reaproveitado das entradas de 12/10, não relido na lei oficial.
+> [!info]- Desempenho (09/11, /revisao)
+> **3 de 6** (50%) no ressarcimento, em 6 rodadas. Os 3 erros: **15 dias** (prazo de pagar) lido como de apreciar; **programa de conformidade** levando direto a 30 dias sem o art. 40; janela da média **12** em vez de **24 meses**. Funcionou: separar os relógios (15 e 360), a fiscalização que suspende os prazos e a sequência 30/60/180 em caso de três contribuintes.
 
 ## Direito Financeiro (LRF, Bloco VII)
 
@@ -100,10 +100,10 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] (28/10, ajuste de conversão, dividendos e resultado de equivalência) · **Caderno:** [[ERRO CONTABILIDADE GERAL]] (blocos `12/10`, `27/10` e `28/10`) · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
 
 > [!todo] Próxima sessão
-> Abrir pela fila e confirmar, em outro dia, o **ajuste de conversão do MEP** (vai ao AAC no PL, nunca à DRE): reincidente em 09/10, 27/10 e 28/10, acertado 2 de 2 no fim, sem marca de confiança. Ainda sem treino na /aula: o quadro "o que cada demonstração mostra" (DRE, DVA, DMPL, DRA, DFC) com pares vizinhos (Razão × Diário, DVA × DRE, DVA × DMPL), o marco do prazo do equivalente de caixa e o dividendo **pago** na DFC.
+> **`/aula` em [[P1 - Contabilidade Geral#DMPL]]**, com a tabela "o que altera o PL" da Avançada: ponto **não compreendido** (3 erros em 09/11, 2 com certeza). Regra a construir: olhar a **contrapartida**; dentro do PL (Lucros Acumulados → reserva, reserva → capital) o total não muda; ágio em dinheiro e **dividendos declarados** (o PL cai na declaração, não no pagamento) mudam. Depois, confirmar o ajuste de conversão do MEP (vai ao AAC no PL) e o dividendo **pago** na DFC.
 
-> [!info]- Desempenho (28/10, /aula)
-> **4 de 5** (80%) em 2 lotes, estilo FCC: MEP 2/3 e ajuste de conversão 2/2. Padrão do erro: **contaminação de regra**, o ajuste de conversão puxado para a DRE pela 3ª vez. Funcionou: separar lucro × dividendos (acertou com certeza) e o lançamento contábil como ângulo de revisão.
+> [!info]- Desempenho (09/11, /revisao)
+> **0 de 2** na DMPL (F3 e F4), mais o item combinado da F2 (DMPL + CASP), também errado. Padrão: tratar **reserva de lucros** como entrada no PL, sempre com certeza nas duas últimas. Ressalva registrada no caderno: o F3 não dizia a origem da reserva de capital, mas ela só vem de fora (Lei 6.404, art. 182, § 1º). Funcionou: DMPL × DVA na destinação do lucro.
 
 ## Auditoria (SPED)
 
@@ -272,7 +272,7 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (05/11, arts. 16 a 23, 136-C a 136-I, 137, 139 e 141: espontaneidade, Auto de Lançamento, intimação e edital, nulidades, comunicação eletrônica e disposições gerais) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#05/11]] (6 entradas deste heading) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> Abrir pela **exclusão da espontaneidade** (errada no P3 e no P8, cada vez por um lado), em ângulo de **sequência**: qual ato a abre, qual a renova (qualquer ato escrito de prosseguimento, por mais 90 dias, sucessivamente) e quando ela vence (90 dias sem ato escrito). Depois, confirmar com outro ângulo o **valor declarado ou confessado não impugnável** e o **convênio Estado–Município** (só apreciar e julgar). **Ainda sem treino:** IPVA considerado lançado (art. 17-A), depósito judicial integral (art. 17, § 7º), edital com endereço desatualizado e guia notificada na entrega (art. 21, §§ 5º e 6º), prazos contínuos (art. 22) e processo eletrônico (arts. 136-J a 136-O).
+> Abrir pela **exclusão da espontaneidade** (errada no P3 e no P8, cada vez por um lado), em ângulo de **sequência**: qual ato a abre, qual a renova (qualquer ato escrito de prosseguimento, por mais 90 dias, sucessivamente) e quando ela vence (90 dias sem ato escrito). Depois, confirmar com outro ângulo o **valor declarado ou confessado não impugnável** e o **convênio Estado–Município** (só apreciar e julgar). Em 09/11 (/revisao): IPVA lançado (novo no registro, usado em 1º de janeiro) recuperado do 🎯 de 08/11, valor declarado não impugnável certo com chute e Auto não lavrado para o declarado certo com certeza. **Ainda sem treino:** depósito judicial integral (art. 17, § 7º), edital com endereço desatualizado e guia notificada na entrega (art. 21, §§ 5º e 6º), prazos contínuos (art. 22) e processo eletrônico (arts. 136-J a 136-O).
 
 > [!info]- Desempenho (05/11, /slot S3 e /aula)
 > **9 de 12** (75%) na `/aula` em 4 lotes, estilo FCC: P8 2/3, P9 2/3, P11 3/3, P12 2/3 (antes, no P3 da `/slot`, 0 de 3). Padrão do erro: quando a lei **fecha a porta por completo** ou **limita o alcance** (não cabe impugnação; o convênio só serve para julgar; a exclusão depende de ato escrito), ele procura uma exceção que ela não tem. Calibração na aula: certeza 3 de 3, sem marca 6 de 6, chute 0 de 3 (os três chutes foram os três erros). Funcionou: depois do erro, o Auto para tributo declarado, o edital após tentativa frustrada e a correção do erro de fato na guia saíram certos. Grifos vermelhos na nota (linhas 7987, 7988, 8005, 8045, 8105 e 8208).
@@ -342,8 +342,28 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 **Treinado:** [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (bloco `08/11`)
 
 > [!todo] Próxima sessão
-> Abrir pelos **números entre regras vizinhas**: na ADO, o órgão **administrativo** tem **30 dias** e o Legislativo só recebe **ciência**; a súmula vinculante exige **2/3** do STF (maioria absoluta é a reserva de plenário). Depois, os acertos frágeis (legitimado especial com pertinência temática, PGR ouvido na ADO, súmula vinculante provocada pelos legitimados da ADI). Para fechar o Bloco D falta **Finanças Públicas** (normas gerais e orçamentos, arts. 163 a 169), que ainda não teve item nesta meta.
+> Os números vizinhos de 08/11 saíram certos em 09/11 (30 dias da ADO e 2/3 da súmula, com certeza). Confirmar em outro ângulo os **acertos frágeis**: reserva de plenário (o juiz singular não depende do Plenário; dispensa quando o Plenário ou o STF já decidiu), legitimado especial com pertinência temática, PGR ouvido na ADO. Para fechar o Bloco D falta **Finanças Públicas** (arts. 163 a 169), ainda sem item nesta meta.
 
-> [!info]- Desempenho (08/11, /aula, Meta Guruja 13)
-> **10 de 16** em 5 lotes (L1 a L5), estilo FCC, do iniciante ao intermediário. Padrões: **exceção esquecida** (dispensa do Plenário, legitimado único, SV 10), recuperada no L3 (4 de 4); **número trocado** entre regras vizinhas (30 dias da ADO, 2/3 da súmula), ainda aberto; **origem trocada** (Kelsen × Marbury), recuperada no L5 com certeza. Sem ilusão de saber; 4 acertos com chute. Grifos vermelhos na nota (art. 97, art. 103, § 2º, art. 125, § 2º e a origem do difuso). A nota não traz o art. 103-A (súmula vinculante).
+> [!info]- Desempenho (09/11, /revisao)
+> **7 de 7** no S1 e na fila: reserva de plenário (combinado, chute), Marbury × difuso, ADO 30 dias, súmula vinculante 2/3, ISS na exportação por lei complementar e SV 46 (privativa da União, chute na F2 e certeza na F4). Os erros de 08/11 foram todos recuperados.
+
+## CASP (Balanço Orçamentário)
+
+**Treinado:** [[P2 - CASP#- Balanço Orçamentário]] (08/11 e 09/11, /revisao) · **Caderno:** [[ERRO CASP]] (blocos `08/11` e `09/11`) · **Aula:** [[Claude - P2 - CASP]]
+
+> [!todo] Próxima sessão
+> Confirmar com outro ângulo que a despesa **executada é a empenhada** (nem a liquidada nem a paga) e as exclusões das colunas: Liquidadas sem a liquidação de restos a pagar não processados; Pagas sem o pagamento de restos a pagar. Os dois últimos acertos foram um chute e uma certeza.
+
+> [!info]- Desempenho (09/11, /revisao)
+> **4 de 6** (67%). Os 2 erros foram o mesmo, com roupas diferentes: "executada" lida como **paga** (S1-2) e como **liquidada** (F2, combinado com DMPL). Funcionou: caso numérico (800 empenhado = executado, com chute), a coluna Liquidadas com RP não processados (chute) e a incorreta "executada é a paga" (certeza).
+
+## Direito Tributário (Jurisprudência: multa isolada e Súmulas 436 e 653)
+
+**Treinado:** [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] e [[P2 - Direito Tributário#Lançamento]] (06/11 a 09/11) · **Caderno:** [[ERRO DIREITO TRIBUTÁRIO]] (blocos `06/11` a `09/11`) · **Aula:** [[Claude - P2 - Direito Tributário]]
+
+> [!todo] Próxima sessão
+> Multa isolada: **coluna antes do número** (o caso tem agravantes?). Com tributo vinculado, 60% (100% com agravantes); só com valor da operação, 20% (30% com agravantes). Acertou as duas linhas na F4 com certeza, depois de 2 ilusões de saber no dia: confirmar em outro dia e ângulo. Súmula 653 (parcelamento, ainda que indeferido, interrompe a prescrição) e Súmula 436 saíram certas com certeza.
+
+> [!info]- Desempenho (09/11, /revisao)
+> **3 de 5** (60%). Os 2 erros foram ilusão de saber, ambos o teto **com agravantes** num caso **sem** (100% no lugar de 60%; 30% no lugar de 20%). Funcionou: o combinado declaração e confissão (Súmula 436, Súmula 653 e Lei 6.537) e o caso com dois autos na F4.
 

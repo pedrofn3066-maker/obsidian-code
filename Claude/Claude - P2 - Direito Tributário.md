@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · Direito Tributário · Multa isolada sem tributo vinculado: 20%, e 30% só com agravantes (F3 da /revisao, certeza e errou)
+> **Explicação do Tutor:**
+> Duas vezes hoje o mesmo deslize: o número ==com agravantes== num caso ==sem==. Decida a ==coluna== primeiro (tem agravante?), depois a ==linha== (tributo vinculado ou só operação).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Sem agravantes | Com agravantes |
+> > | --- | --- | --- |
+> > | tributo vinculado | 60% | 100% |
+> > | valor da operação | 20% | 30% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+
+> [!question]- 09/11/2026 · Direito Tributário · Multa isolada: 60% sem agravantes, 100% só com agravantes (R1 da /revisao S1, certeza e errou)
+> **Explicação do Tutor:**
+> O ==100%== não é o teto geral: é o teto ==com agravantes==. Sem agravantes, a multa isolada sobre o ==tributo vinculado== para em ==60%==. Primeiro passo de todo item: o enunciado tem agravante?
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Base | Sem agravantes | Com agravantes |
+> > | --- | --- | --- |
+> > | tributo vinculado | 60% | 100% |
+> > | valor da operação | 20% | 30% |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Direito Tributário · Multa isolada: 60/100 sobre o tributo, 20/30 sobre a operação (R4 da /revisao, reincidente)

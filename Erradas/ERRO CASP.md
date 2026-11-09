@@ -28,6 +28,71 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 09/11 06:40 · CASP · Treino de Balanço Orçamentário (estilo FCC, item ilustrativo, sem lastro de prova) — despesa executada é a empenhada, não a paga (reincidente de 08/11)
+> > No Balanço Orçamentário, segundo o MCASP, sobre as colunas da execução da despesa, é correto afirmar:
+> >
+> > (A) A despesa orçamentária executada é a despesa liquidada no exercício.
+> > (B) As Despesas Pagas incluem o pagamento de restos a pagar processados inscritos em exercícios anteriores.
+> > (C) <mark style="background:#affad1">As Despesas Empenhadas incluem as despesas em liquidação, liquidadas e pagas, e a despesa executada é a empenhada.</mark>
+> > (D) As Despesas Liquidadas incluem a liquidação de restos a pagar não processados.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A despesa executada é a paga, e os empenhos ainda não liquidados não aparecem no balanço.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > No BO a despesa ==executada== é a ==empenhada== (regime orçamentário da despesa: art. 35, II, da Lei 4.320). A coluna Empenhadas ==contém== as em liquidação, liquidadas e pagas. Pagas e Liquidadas ==não incluem== restos a pagar de exercícios anteriores.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Coluna | Inclui | Não inclui |
+> > > | --- | --- | --- |
+> > > | Empenhadas (= executada) | em liquidação, liquidadas e pagas | — |
+> > > | Liquidadas | as pagas | liquidação de RP não processados |
+> > > | Pagas | pagas no exercício | pagamento de RP, processados ou não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir "executada" com o caixa (paga). No orçamento, executar é empenhar.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > MCASP (como no cofre): "Despesas Empenhadas: Demonstra os valores das despesas empenhadas no exercício, inclusive das despesas em liquidação, liquidadas ou pagas. Considera-se despesa orçamentária executada a despesa empenhada." "Despesas Pagas: [...] Não inclui os valores referentes ao pagamento de restos a pagar, processados ou não processados."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] (`MATERIAS/P2 - CASP.md:1994-1996` e `:2008-2012`) · reincidente (08/11) · grifei em vermelho "Considera-se despesa orçamentária executada a despesa empenhada" (2008)
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1994-2012` (MCASP, Balanço Orçamentário)
+>
+> > [!question]- 09/11 07:15 · CASP · Treino combinado de demonstrações (estilo FCC, item ilustrativo, sem lastro de prova) — despesa executada é a empenhada, não a liquidada (3ª vez em dois dias)
+> > Sobre as demonstrações contábeis, é correto afirmar:
+> >
+> > (A) Na DMPL, a constituição de reserva de lucros aumenta o saldo total do patrimônio líquido.
+> > (B) A DVA é a demonstração que evidencia a destinação do lucro do exercício entre reservas e dividendos.
+> > (C) No Balanço Orçamentário, a coluna Despesas Pagas inclui o pagamento de restos a pagar processados inscritos em exercícios anteriores.
+> > (D) <mark style="background:#affad1">Na DMPL, a constituição de reserva de capital altera o saldo total do patrimônio líquido, enquanto a de reserva de lucros apenas move valores entre contas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No Balanço Orçamentário, considera-se despesa orçamentária executada a despesa liquidada.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Item combinado: A e D ← DMPL (Contabilidade Geral); B ← qual demonstração responde; C e E ← Balanço Orçamentário (CASP). A E erra o ponto de CASP: a despesa executada é a ==empenhada==, nem a liquidada nem a paga. A D é a regra da DMPL: reserva de ==capital== altera o total do PL; reserva de ==lucros== só move de conta.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Estágio | É a despesa executada? |
+> > > | --- | --- |
+> > > | empenho | sim |
+> > > | liquidação | não (é a coluna Liquidadas) |
+> > > | pagamento | não (é a coluna Pagas) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Hoje cedo você trocou empenhada por paga; agora, por liquidada. É o mesmo erro: "executar" no orçamento é empenhar.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > MCASP (como no cofre): "Despesas Empenhadas: Demonstra os valores das despesas empenhadas no exercício, inclusive das despesas em liquidação, liquidadas ou pagas. Considera-se despesa orçamentária executada a despesa empenhada."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - CASP#- Balanço Orçamentário]] (`MATERIAS/P2 - CASP.md:1994` e `:2008`) · reincidente (08/11 e 09/11 06:40) · "Considera-se despesa orçamentária executada a despesa empenhada" já grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - CASP.md:1994-2012` (MCASP, Balanço Orçamentário)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)

@@ -8,6 +8,52 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · Reforma Tributária · Art. 40: imobilizado ou até 150% da média mensal dos 24 meses (F4 da /revisao)
+> **Explicação do Tutor:**
+> Duas portas para o prazo curto: ==ativo imobilizado== ou pedido de até ==150%== da média ==mensal== dos ==24 meses== anteriores (sem o imobilizado na conta).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dado | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | percentual | 150% | 200% |
+> > | janela | 24 meses | 12 meses |
+> > | média | mensal | anual |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
+
+> [!question]- 09/11/2026 · Reforma Tributária · Ressarcimento: programa de conformidade sem art. 40 cai nos 180 dias (F1 da /revisao)
+> **Explicação do Tutor:**
+> O prazo de ==30 dias== exige ==programa de conformidade E art. 40==. Sem o art. 40 (ativo imobilizado ou até 150% da média), o pedido vai para os ==demais casos==: ==180 dias==. O programa sozinho não encurta nada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Programa | Art. 40 | Prazo |
+> > | --- | --- | --- |
+> > | sim | sim | 30 dias |
+> > | não | sim | 60 dias |
+> > | qualquer | não | 180 dias |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
+> [!question]- 09/11/2026 · Reforma Tributária · Ressarcimento: 15 dias é para pagar, 60 dias é para apreciar o ativo imobilizado (R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Há dois relógios. O de ==apreciar== o pedido: ==30/60/180 dias==. O de ==pagar== depois do silêncio ou da fiscalização: ==15 dias==. Ativo imobilizado sem programa de conformidade cai no ==art. 40==: ==60 dias== para apreciar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Prazo | Para quê |
+> > | --- | --- |
+> > | 30 / 60 / 180 dias | apreciar o pedido |
+> > | 15 dias | ressarcir após silêncio ou fiscalização |
+> > | 360 dias | teto da fiscalização |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Reforma Tributária · Ressarcimento: ativo imobilizado sem programa de conformidade = 60 dias (R4 da /revisao)

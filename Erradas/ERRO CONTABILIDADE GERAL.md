@@ -37,6 +37,105 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 09/11 07:15 · Contabilidade Geral · Treino combinado de demonstrações (estilo FCC, item ilustrativo, sem lastro de prova) — DMPL: reserva de capital altera o total do PL, reserva de lucros não
+> > Sobre as demonstrações contábeis, é correto afirmar:
+> >
+> > (A) Na DMPL, a constituição de reserva de lucros aumenta o saldo total do patrimônio líquido.
+> > (B) A DVA é a demonstração que evidencia a destinação do lucro do exercício entre reservas e dividendos.
+> > (C) No Balanço Orçamentário, a coluna Despesas Pagas inclui o pagamento de restos a pagar processados inscritos em exercícios anteriores.
+> > (D) <mark style="background:#affad1">Na DMPL, a constituição de reserva de capital altera o saldo total do patrimônio líquido, enquanto a de reserva de lucros apenas move valores entre contas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">No Balanço Orçamentário, considera-se despesa orçamentária executada a despesa liquidada.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A alternativa certa vinha da ==DMPL== e não foi marcada. Reserva de ==lucros== nasce do próprio lucro, que já está no PL: só ==move de conta==. Reserva de ==capital== entra de fora (ex.: ágio na emissão de ações): ==aumenta o total==. A B troca DVA por DMPL: quem mostra a ==destinação do lucro== é a DMPL.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Total do PL |
+> > > | --- | --- |
+> > > | constituir reserva de lucros | não altera (só move) |
+> > > | constituir reserva de capital | altera |
+> > > | dividendos, aumento de capital com recursos novos, ações em tesouraria | alteram |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Reserva" não é tudo igual: a de lucros é realocação interna; a de capital é entrada.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "Constituir reserva de lucros não altera o total do PL (só move de conta); constituir reserva de capital altera. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) e [[P1 - Contabilidade Geral#Qual demonstração responde a pergunta]] · grifei em vermelho "constituir reserva de capital altera" (170)
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota)
+>
+> > [!question]- 09/11 07:30 · Contabilidade Geral · Treino de DMPL (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de lucros não altera o total do PL (certeza e errou, reincidente do F2)
+> > Durante o exercício, uma companhia: (I) constituiu reserva de lucros com parte do lucro do período; (II) constituiu reserva de capital; (III) aumentou o capital com recursos novos dos sócios. Na DMPL, alteram o saldo total do patrimônio líquido
+> >
+> > (A) apenas I.
+> > (B) apenas II.
+> > (C) <mark style="background:#affad1">apenas II e III.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">apenas I e III.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A reserva de ==lucros== é feita com o lucro que ==já está no PL==: sai de Lucros Acumulados e vai para a reserva, e o ==total não muda==. A reserva de ==capital== e o ==aumento de capital com recursos novos== trazem valor ==de fora==, e o total ==sobe==. Você inverteu I e II.
+> > >
+> > > ⚠️ Ressalva do Pedro (09/11): o enunciado não dizia de onde veio a reserva de capital, e ele leu como remanejamento. Mas a lei não admite reserva de capital por remanejamento: o art. 182, § 1º, da Lei 6.404 só lista entradas de fora (ágio na subscrição, alienação de partes beneficiárias e bônus de subscrição). Mesmo nessa leitura, a D continuava errada, porque afirma que a reserva de lucros (I) altera o total.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Total do PL |
+> > > | --- | --- |
+> > > | reserva de lucros (I) | não altera |
+> > > | reserva de capital (II) | altera |
+> > > | aumento de capital com recursos novos (III) | altera |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Constituir reserva" soa igual nas duas. Pergunte de onde vem o valor: de dentro do PL (lucros) ou de fora (capital).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "Constituir reserva de lucros não altera o total do PL (só move de conta); constituir reserva de capital altera. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) · reincidente (F2 de hoje) · grifei em vermelho "Constituir reserva de lucros não altera o total do PL" (170)
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota)
+>
+> > [!question]- 09/11 07:45 · Contabilidade Geral · Treino de DMPL (estilo FCC, item ilustrativo, sem lastro de prova) — transferir lucro para reserva estatutária não altera o total do PL (certeza e errou, 3ª vez hoje)
+> > No exercício, uma companhia: (I) emitiu novas ações recebendo em dinheiro valor acima do nominal, e registrou o excedente (ágio) como reserva de capital; (II) transferiu parte do saldo de Lucros Acumulados para uma reserva estatutária; (III) incorporou ao capital social parte de uma reserva de lucros; (IV) declarou dividendos aos acionistas. Na DMPL, alteram o saldo total do patrimônio líquido
+> >
+> > (A) <mark style="background:#affad1">apenas I e IV.</mark>
+> > (B) apenas I, III e IV.
+> > (C) apenas II e III.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">apenas I e II.</mark>
+> > (E) I, II, III e IV.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O PL é uma caixa com gavetas. ==Altera o total== o que entra ou sai da caixa: o ágio (I) entra em dinheiro, e os dividendos declarados (IV) saem para o passivo. ==Não altera== o que só muda de gaveta: Lucros Acumulados → reserva estatutária (II) e reserva de lucros → capital social (III).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Contrapartida | Total do PL |
+> > > | --- | --- | --- |
+> > > | ágio na emissão (reserva de capital) | caixa (ativo) | altera |
+> > > | Lucros Acumulados → reserva estatutária | outra conta do PL | não altera |
+> > > | reserva de lucros → capital social | outra conta do PL | não altera |
+> > > | dividendos declarados | dividendos a pagar (passivo) | altera |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Olhe a contrapartida: se ela está dentro do PL, o total não muda.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "Constituir reserva de lucros não altera o total do PL (só move de conta); constituir reserva de capital altera. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total." Na Avançada: constituição de reserva de lucros "NÃO — é distribuição do LPA, só move de conta para conta"; reserva de capital "SIM — tem contrapartida em Caixa ou outro ativo"; incorporação de reservas ao capital: "+ CS / − Reserva".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) e [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]] (`:3632-3637`) · 3ª vez hoje (F2, F3, F4), sempre com a reserva de lucros · trechos já grifados em vermelho · indicado para `/aula`
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3632-3637`
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (2 dúvidas · clique para expandir)

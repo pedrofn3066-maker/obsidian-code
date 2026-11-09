@@ -38,6 +38,95 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 09/11 06:25 · Reforma Tributária · Treino de ressarcimento na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — ativo imobilizado sem programa de conformidade: 60 dias, não 15 (reincidente de 08/11)
+> > Pela LC 214/2025, um contribuinte que não participa de programa de conformidade pede o ressarcimento de saldo credor de IBS e CBS gerado por bens incorporados ao seu ativo imobilizado. O prazo para apreciar o pedido é de até
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">15 dias.</mark>
+> > (B) 30 dias.
+> > (C) <mark style="background:#affad1">60 dias.</mark>
+> > (D) 180 dias.
+> > (E) 360 dias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==15 dias== não é prazo de apreciação: é o prazo para **pagar** o ressarcimento depois que o prazo de apreciação vence sem manifestação (ou depois da fiscalização). Para **apreciar**: ==30 dias== (art. 40 + programa de conformidade), ==60 dias== (art. 40 sem programa, como o ==ativo imobilizado==), ==180 dias== (demais casos).
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Prazo | Para quê |
+> > > | --- | --- |
+> > > | 30 / 60 / 180 dias | apreciar o pedido |
+> > > | 15 dias | ressarcir após o silêncio ou a fiscalização |
+> > > | 360 dias | teto da fiscalização do pedido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Misturar o prazo de apreciar com o de pagar (15) ou com o teto da fiscalização (360).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 39, §§ 3º e 4º, e art. 40 (como resumido no cofre): até 30 dias (programas de conformidade que atendam ao art. 40); até 60 dias (pedidos que atendam ao art. 40, salvo o caso anterior); até 180 dias (demais casos). Sem manifestação no prazo, o crédito é ressarcido nos 15 dias seguintes. Art. 40, I: créditos de bens e serviços incorporados ao ativo imobilizado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1497-1505`) · reincidente (08/11) · "ativo imobilizado", "demais casos" e "15 dias" já grifados em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1497-1505` (Resumo LC 214 Tít. I, p. 52–53)
+>
+> > [!question]- 09/11 07:00 · Reforma Tributária · Treino de ressarcimento na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — programa de conformidade fora do art. 40: 180 dias, não 30
+> > Pela LC 214/2025, um contribuinte que participa de programa de conformidade do CGIBS e da RFB pede ressarcimento de saldo credor de IBS e CBS. O pedido não se enquadra em nenhuma das hipóteses do art. 40 (não é ativo imobilizado nem fica dentro de 150% da média mensal). O prazo para apreciar o pedido é de até
+> >
+> > (A) 15 dias.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">30 dias.</mark>
+> > (C) 60 dias.
+> > (D) <mark style="background:#affad1">180 dias.</mark>
+> > (E) 360 dias.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O prazo curto depende de ==duas condições juntas==: programa de conformidade **e** pedido que ==atenda ao art. 40== (ativo imobilizado ou até 150% da média). Faltou o art. 40, o pedido cai nos ==demais casos==: ==180 dias==, mesmo com programa de conformidade.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Programa de conformidade | Atende ao art. 40 | Prazo |
+> > > | --- | --- | --- |
+> > > | sim | sim | 30 dias |
+> > > | não | sim | 60 dias |
+> > > | sim ou não | não | 180 dias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler "programa de conformidade" e pular para 30 dias. O filtro primeiro é o art. 40.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 39, § 3º (como resumido no cofre): até 30 dias para contribuintes em programas de conformidade do CGIBS e da RFB que atendam ao art. 40; até 60 dias para pedidos que atendam ao art. 40, salvo o caso anterior; até 180 dias nos demais casos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1498-1500`) · reincidente (🎯 06/11) · grifei em vermelho "que atendam ao art. 40" (1498)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1497-1505` (Resumo LC 214 Tít. I, p. 52–53)
+>
+> > [!question]- 09/11 07:45 · Reforma Tributária · Treino de ressarcimento na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — art. 40: média mensal dos 24 meses anteriores, não 12
+> > Pela LC 214/2025, os prazos menores de apreciação do ressarcimento (30 e 60 dias) aplicam-se
+> >
+> > (A) <mark style="background:#affad1">aos créditos de bens e serviços incorporados ao ativo imobilizado e aos pedidos de valor igual ou inferior a 150% da média mensal da diferença entre créditos e débitos dos 24 meses anteriores, excluídos os créditos do ativo imobilizado.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">aos créditos do ativo imobilizado e aos pedidos de valor até 150% da média mensal dos 12 meses anteriores.</mark>
+> > (C) aos pedidos de valor até 200% da média mensal dos 24 meses anteriores, incluídos os créditos do ativo imobilizado.
+> > (D) só aos contribuintes em programa de conformidade, qualquer que seja o crédito pedido.
+> > (E) aos créditos do ativo circulante e aos pedidos de valor até 150% da média anual dos 5 anos anteriores.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 40 tem duas portas: ==ativo imobilizado== (I) e pedido de até ==150%== da média ==mensal== da diferença entre créditos e débitos, calculada sobre os ==24 meses anteriores==, sem os créditos do imobilizado (II). A B troca 24 por 12.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a janela da média (24 → 12) ou o percentual (150 → 200).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 40 (como resumido no cofre): aplicam-se os prazos de 30 e 60 dias (I) aos créditos de bens e serviços incorporados ao ativo imobilizado; (II) aos pedidos de valor igual ou inferior a 150% do valor médio mensal da diferença entre créditos apropriados e débitos, calculado sobre os 24 meses anteriores, excluídos os créditos do ativo imobilizado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1505`) · grifei em vermelho "24 meses anteriores" (1505)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1505` (Resumo LC 214 Tít. I, p. 52–53)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (1 dúvida · clique para expandir)

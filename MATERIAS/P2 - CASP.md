@@ -2005,7 +2005,7 @@ Ambos aparecem no campo **Saldos de Exercícios Anteriores**. Para verificar o e
 >
 > **Dotação Atualizada:** Demonstra a dotação inicial somada aos créditos adicionais abertos ou reabertos durante o exercício de referência e às atualizações monetárias efetuadas após a data da publicação da LOA, deduzidos das respectivas anulações e cancelamentos. Se não ocorrerem eventos que ocasionem a atualização da despesa, a coluna Dotação Atualizada apresentará os mesmos valores da coluna Dotação Inicial.
 >
-> **Despesas Empenhadas:** Demonstra os valores das despesas empenhadas no exercício, inclusive das despesas em liquidação, liquidadas ou pagas. Considera-se despesa orçamentária executada a despesa empenhada.
+> **Despesas Empenhadas:** Demonstra os valores das despesas empenhadas no exercício, inclusive das despesas em liquidação, liquidadas ou pagas. <mark style="background:rgba(255,0,0,0.25)">Considera-se despesa orçamentária executada a despesa empenhada.</mark>
 >
 > **Despesas Liquidadas:** Demonstra os valores das despesas liquidadas no exercício de referência, inclusive das despesas pagas. Não inclui os valores referentes à liquidação de restos a pagar não processados.
 >

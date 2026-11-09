@@ -167,7 +167,7 @@ Nível P1: saber o que a DMPL mostra e **o que muda o saldo total do PL**.
 
 - **Facultativa** pela Lei 6.404, **obrigatória** pelo CPC 26. Quando é apresentada, dispensa a DLPA.
 - É a demonstração mais abrangente do PL: a DLPA mostra só a conta de lucros/prejuízos.
-- **Constituir reserva de lucros não altera o total do PL** (só move de conta); **constituir reserva de capital altera**. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total.
+- **<mark style="background:rgba(255,0,0,0.25)">Constituir reserva de lucros não altera o total do PL</mark>** (só move de conta); **<mark style="background:rgba(255,0,0,0.25)">constituir reserva de capital altera</mark>**. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total.
 
 ### DRA
 - [ ] status [dom:: 1] [peso:: 2.4] [prova:: 1]

@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · CASP · Despesa executada é a empenhada, nem a liquidada nem a paga (F2 da /revisao, 3ª vez)
+> **Explicação do Tutor:**
+> Três estágios, uma só resposta: no Balanço Orçamentário a despesa ==executada== é a ==empenhada==. ==Liquidadas== e ==Pagas== são colunas próprias, não a execução.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Estágio | É a executada? |
+> > | --- | --- |
+> > | empenho | sim |
+> > | liquidação | não |
+> > | pagamento | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]]
+
+> [!question]- 09/11/2026 · CASP · Balanço Orçamentário: despesa executada é a empenhada (R2 da /revisao S1, reincidente)
+> **Explicação do Tutor:**
+> No orçamento, ==executar é empenhar==, não pagar. A coluna ==Empenhadas== já contém as liquidadas e as pagas. ==Pagas== e ==Liquidadas== ficam só com o exercício: ==restos a pagar== de antes não entram.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Coluna | Inclui | Não inclui |
+> > | --- | --- | --- |
+> > | Empenhadas (= executada) | em liquidação, liquidadas, pagas | — |
+> > | Liquidadas | as pagas | liquidação de RP não processados |
+> > | Pagas | pagas no exercício | pagamento de RP |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - CASP#- Balanço Orçamentário]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · CASP · Balanço Orçamentário: executada = empenhada; Despesas Pagas sem restos a pagar (R4 da /revisao, combinado com Financeiro)

@@ -57,6 +57,69 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 09/11 06:25 · Direito Tributário · Treino de Jurisprudência em Matéria Tributária (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada com tributo vinculado: teto de 60%, não 100% (certeza e errou, 4ª vez)
+> > Uma lei estadual fixa multa isolada, em percentual, por descumprimento de obrigação acessória vinculada a tributo devido. Segundo o entendimento do STF, sem circunstâncias agravantes, essa multa
+> >
+> > (A) não pode ultrapassar 20% do valor do tributo ou do crédito vinculado.
+> > (B) <mark style="background:#affad1">não pode ultrapassar 60% do valor do tributo ou do crédito vinculado.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode chegar a 100% do valor do tributo, pois a multa isolada não se submete a teto.</mark>
+> > (D) não pode ultrapassar 30% do valor da operação vinculada, mesmo havendo tributo vinculado.
+> > (E) não pode ultrapassar 150% do tributo, limite que se aplica só às multas qualificadas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A multa isolada **tem teto**. Com ==tributo vinculado==, ==60%== é o teto **sem** agravantes; ==100%== só **com** agravantes. O enunciado disse "sem circunstâncias agravantes": fica no 60%.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa | Sem agravantes | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% | 100% |
+> > > | valor da operação (sem tributo vinculado) | 20% | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O 100% existe, mas é o teto **com agravantes**. Leia primeiro se o enunciado tem agravante.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (STF): "Multa isolada aplicada por descumprimento de obrigação tributária acessória, estabelecida em percentual, não pode ultrapassar 60% do valor do tributo ou do crédito tributário vinculado (até 100% havendo circunstâncias agravantes)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · reincidente (06/11, 07/11, 08/11; hoje com certeza) · "60%" já grifado em vermelho
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766`
+>
+> > [!question]- 09/11 07:30 · Direito Tributário · Treino de Jurisprudência em Matéria Tributária (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada sem tributo vinculado: 20% da operação, 30% só com agravantes (certeza e errou)
+> > Uma lei estadual aplica multa isolada, em percentual, por descumprimento de obrigação acessória. Não há tributo ou crédito vinculado, mas há valor de operação vinculado à penalidade, e o caso não tem agravantes. Segundo o STF, o teto da multa é de
+> >
+> > (A) 60% do valor da operação.
+> > (B) <mark style="background:#affad1">20% do valor da operação.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">30% do valor da operação.</mark>
+> > (D) 100% do valor da operação.
+> > (E) não há teto, pois não existe tributo vinculado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Mesmo erro da manhã, na outra linha da tabela: você pegou o número ==com agravantes== num caso ==sem agravantes==. Sem tributo vinculado, sobre o ==valor da operação==: ==20%==; ==30%== só com agravantes.
+> > >
+> > > [!example]- 🧩 Quadro
+> > > | Base da multa | Sem agravantes | Com agravantes |
+> > > | --- | --- | --- |
+> > > | tributo ou crédito vinculado | 60% | 100% |
+> > > | valor da operação (sem tributo vinculado) | 20% | 30% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A tabela tem duas colunas. Antes do número, decida a coluna: o enunciado tem agravante?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (STF): "Não havendo tributo ou crédito vinculado, mas havendo valor de operação ou prestação vinculado à penalidade, o teto é 20% desse valor (até 30% com agravantes)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · reincidente (mesma família de 06/11 a 09/11) · grifei em vermelho "até 30% com agravantes" (6766)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766`
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (2 dúvidas · clique para expandir)

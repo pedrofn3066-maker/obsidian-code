@@ -16,6 +16,38 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 09/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Multa isolada: 60% sem agravantes, 100% só com agravantes (R1 da /revisao S1, certeza e errou).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: 15 dias é para pagar; ativo imobilizado sem programa, 60 dias para apreciar (R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Balanço Orçamentário: despesa executada é a empenhada; Pagas sem restos a pagar (R2 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: programa de conformidade sem art. 40 cai nos 180 dias (F1 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - CASP|P2 - CASP]]
+>   * **Assunto:** Despesa executada é a empenhada, nem a liquidada nem a paga (F2 da /revisao, 3ª vez).
+>   * **Ação:** Salvo em Claude - P2 - CASP (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** DMPL: reserva de capital altera o total do PL, reserva de lucros não (F2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Multa isolada sem tributo vinculado: 20%, e 30% só com agravantes (F3 da /revisao, certeza e errou).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** DMPL: reserva de lucros não muda o total do PL (F3 da /revisao, certeza e errou).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** DMPL: contrapartida dentro do PL não muda o total (F4 da /revisao, 3ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Art. 40: imobilizado ou até 150% da média mensal dos 24 meses (F4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 08/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Súmula 653: pedido de parcelamento, mesmo indeferido, interrompe a prescrição (R1 da /revisao S1).
