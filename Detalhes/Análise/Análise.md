@@ -55,33 +55,33 @@ SORT file.name ASC
 
 ## 4. Painel Vivo (Atualizado Automaticamente)
 
-*Gerado por `PY/analise-painel.py` em **06/11/2026 20:00**.*
+*Gerado por `PY/analise-painel.py` em **10/11/2026 10:42**.*
 
 ### Termômetro Instantâneo do Cofre
 
-- **Acervo FCC Analisado:** `817` questões de prova · `1029` erros A–E mapeados (parada precoce: **53.6%**, letra-ímã de erro: **`A`** com `273` marcações).
-- **Calibração na `/aula` (`1114` itens):** *Brier Score* = **`0.1572`** ($\text{REL} = 0.0090$, $\text{RES} = 0.0384$) · Ilusão de saber (`!` + ❌): **`9.4%`** (`25/266`) · Acerto no chute (`?`): **`50.3%`** (`83/165`).
-- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Cont. Avançada e de Custos** (`9.69 pts`, $\hat{\theta}=60.8\%$) · **2. Legislação Tributária** (`5.25 pts`, $\hat{\theta}=71.9\%$) · **3. Direito Tributário** (`3.80 pts`, $\hat{\theta}=75.5\%$).
+- **Acervo FCC Analisado:** `817` questões de prova · `1220` erros A–E mapeados (parada precoce: **53.1%**, letra-ímã de erro: **`A`** com `324` marcações).
+- **Calibração na `/aula` (`1560` itens):** *Brier Score* = **`0.1644`** ($\text{REL} = 0.0172$, $\text{RES} = 0.0287$) · Ilusão de saber (`!` + ❌): **`9.3%`** (`40/432`) · Acerto no chute (`?`): **`56.0%`** (`154/275`).
+- **Top 3 Blocos por Ganho Esperado Bayesiano (provas FCC de outros estados + `Diario`; ranking relativo, não previsão):** **1. Cont. Avançada e de Custos** (`7.94 pts`, $\hat{\theta}=65.2\%$) · **2. Legislação Tributária** (`4.60 pts`, $\hat{\theta}=73.5\%$) · **3. Direito Tributário** (`3.60 pts`, $\hat{\theta}=76.0\%$).
 
 ### Top 8 Subtópicos por Pontos em Jogo (teto do que o tópico ainda pode render, não ganho por hora)
 
 | # | Matéria | Subtópico | Ação | $\hat{\pi}$ (Queda) | $\hat{\theta}$ (Domínio) | min | **Em jogo** |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo e TARF (Lei 6.537/73) | `revisar` | 17.5% | 58% | 12 | **1.86 pts** |
-| 2 | `Legislação Tributária Estadual (RS)` | ITCD (Lei 8.821/89 e Decreto 33.156/89) | `revisar` | 27.2% | 68% | 12 | **1.86 pts** |
-| 3 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 36% | 25 | **1.52 pts** |
-| 4 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.5% | 48% | 20 | **1.41 pts** |
-| 5 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` | 18.6% | 26% | 25 | **1.32 pts** |
-| 6 | `Reforma Tributária` | Administração do IBS/CBS. Comitê Gestor | `revisar` | 9.5% | 62% | 12 | **0.88 pts** |
-| 7 | `Reforma Tributária` | Comitê Gestor — LC nº 227/2026 | `questoes` | 9.5% | 64% | 25 | **0.79 pts** |
-| 8 | `Direito Tributário` | Jurisprudência em Matéria Tributária | `revisar` | 10.9% | 67% | 12 | **0.78 pts** |
+| 1 | `Penal` | Crimes Praticados por Funcionário Público contra a Administração em Geral | `questoes` | 25.7% | 36% | 25 | **1.51 pts** |
+| 2 | `Legislação Tributária Estadual (RS)` | Procedimento Tributário Administrativo e TARF (Lei 6.537/73) | `revisar` | 17.5% | 65% | 12 | **1.42 pts** |
+| 3 | `Reforma Tributária` | Disposições Preliminares. IBS/CBS sobre Operações I | `ler` | 9.5% | 48% | 20 | **1.40 pts** |
+| 4 | `Penal` | Lei nº 8.137/1990 (Crimes contra a Ordem Tributária) | `questoes` | 18.6% | 26% | 25 | **1.32 pts** |
+| 5 | `Legislação Tributária Estadual (RS)` | ICMS (Lei 8.820/89 e RICMS, Decreto 37.699/97) | `revisar` | 27.2% | 77% | 12 | **0.86 pts** |
+| 6 | `Penal` | Crimes contra as Finanças Públicas | `questoes` | 17.4% | 56% | 25 | **0.61 pts** |
+| 7 | `Reforma Tributária` | EC nº 132/2023 (geral) | `questoes` | 9.5% | 70% | 25 | **0.59 pts** |
+| 8 | `Tecnologia da Informação` | ITIL | `questoes` | 10.6% | 58% | 25 | **0.58 pts** |
 
 ### Top 5 Pontos Cegos por Vizinhança no Grafo (`[[Nota#Heading]]`)
 
 | # | Heading Vizinho (Pouco Testado) | Risco Herdado | Contaminado por (Ponte com Erro) |
 | :-: | :--- | :---: | :--- |
-| 1 | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | **+3.30** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` |
-| 2 | `[[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]` | **+2.45** | `[[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]` |
-| 3 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+2.23** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
-| 4 | `[[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]` | **+2.07** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]` |
-| 5 | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]` | **+1.90** | `[[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]]` |
+| 1 | `[[P2 - Direito Tributário#Impostos Federais, Estaduais, Municipais]]` | **+4.35** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]]` |
+| 2 | `[[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]` | **+2.86** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]` |
+| 3 | `[[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)]]` | **+2.78** | `[[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]]` |
+| 4 | `[[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]` | **+2.77** | `[[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]` |
+| 5 | `[[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\]]` | **+2.45** | `[[P1 - Contabilidade Geral#DMPL]]` |
