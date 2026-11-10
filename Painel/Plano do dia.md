@@ -47,7 +47,7 @@ O plano junta a meta semanal do Guruja ao roteiro do cofre, para fechar as duas 
 - **Em cada slot:** bloco **Meta Guruja (primeiro)** com o caderno do TEC (número, link, questões, tempo ideal e máximo, banca), os assuntos e o link da atividade no Guruja (bizu). O roteiro do cofre vem depois, no tempo que sobra (o tempo da meta sai do orçamento do slot).
 - **Onde cada atividade cai:** pela agenda da nota; sem agenda, no primeiro slot de hoje até o fim da janela cuja matéria bate com a disciplina e onde o tempo ideal cabe (`DISCIPLINA_GURUJA` no script). Agenda de dia que já passou não vale: a pendente volta para essa distribuição.
 - **Troca:** a coluna Troca da agenda tira o roteiro próprio do slot especial (ex.: Discursiva) naquele dia.
-- **Meta nova:** capture com o favorito 🗓️ Guruja Meta, salve em `inbox/` e, em [[Meta Guruja]], troque `captura`, `meta`, `inicio` e `fim`, zere `feitas` e limpe a agenda. Caderno de banca Geral conta para a meta, não como amostra do estilo FCC.
+- **Meta nova:** capture com o favorito 🗓️ Guruja Meta e salve em `inbox/` (desde 10/11/2026 o favorito baixa um JSON: converta com `python3 PY/guruja-meta-json.py ~/Downloads/guruja-meta-<data>.json`, que grava a captura em Markdown no `inbox/`); depois, em [[Meta Guruja]], troque `captura`, `meta`, `inicio` e `fim`, zere `feitas` e limpe a agenda. Caderno de banca Geral conta para a meta, não como amostra do estilo FCC.
 
 ## Fechamento de domingo
 

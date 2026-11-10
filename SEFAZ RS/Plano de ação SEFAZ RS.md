@@ -104,9 +104,19 @@ A proposta da banca inclui discursiva de 3 questões, e no CE você não chegou 
 
 Os simulados rodam nas provas FCC já absorvidas: CE (gerais e específicos), GO (básicos e específicos) e, quando entrarem, SP e MT. O fechamento alimenta o [[Ganho potencial]] e o [[Fechamento da semana]]; a cada domingo, olhe o ganho potencial e ajuste a semana seguinte em favor do bloco que estiver no topo.
 
+## Meta 4 do Guruja (10/11 a 16/11)
+
+Captura em `inbox/guruja-meta-20261110-1009.md` (10/11, 10:09), convertida do JSON do favorito 🗓️ Guruja Meta por `PY/guruja-meta-json.py`: **25 atividades, 1.110 min (~18,5 h)** de tempo ideal, mais **16 reforços**. Desta vez a captura veio completa (caderno, link, questões e tempo de todas, menos a #22, que é revisão por cartões de fixação sem caderno). A janela vai de 10/11 a 16/11 (segunda 16/11 conta como dia de estudo). A agenda está em [[Meta Guruja]].
+
+- **Encaixe:** cada atividade foi para o slot da mesma matéria. Ficam protegidos a LTE gaúcha (S2 de quarta, sexta e segunda; S3 de quinta e sábado), o S1, o domingo de simulado e, desta vez, a **Discursiva** de sábado, que tinha saído três semanas seguidas. Trocas: TI dobra hoje no S5 (sai Fluência do cofre), Mat. Financeira entra no S2 de quinta (sai Contabilidade Avançada), Auditoria dobra na quinta (sai EFD/NF-e), RLM fica com 50 min do S3 de D. Tributário na sexta, Micro com 50 min do S3 de Contabilidade Avançada na segunda, e o S5 de segunda vira Estatística e Administrativo.
+- **Primeiro corte:** #14 Civil (Família e Sucessões, relevância 2 de 5) fica fora da agenda. Se a semana escorregar, os próximos cortes são #8 Micro e #22 Auditoria (revisão por cartões), ambos com relevância 3 de 5.
+- **LTE:** a meta tem a #12 (LC 160/17 e LC 192/22), LTE nacional, no S2 de hoje. A LC 192 é a mesma que falhou na `/revisao` de hoje (Estado do consumo e não incidência interestadual). LTE gaúcha de novo não aparece na meta: fica nos slots protegidos.
+- **Reforços:** cadernos de blocos já feitos, para refazer as erradas. Ficam fora dos slots, no S1 ou nas sobras; a tabela está em [[Meta Guruja#Reforços (fora da distribuição)]]. Por onde começar: R8 (Passivo e PL), R13 (Jurisprudência tributária) e R9 (ICMS na CF).
+- **Sobras da Meta 3:** o `feitas` parou em "7, 8, 19, 21" (4 de 25). Como nas metas anteriores, as pendentes não voltam para a agenda.
+
 ## Meta 3 do Guruja (03/11 a 09/11)
 
-Captura em `inbox/guruja-meta-20261103-1338.md` (03/11, 13:38): 25 atividades de 17 disciplinas. A Meta 4 é liberada em 10/11, então a janela vai de 03/11 a 09/11 (segunda 09/11 conta como dia de estudo). A agenda está em [[Meta Guruja]].
+Captura em `inbox/guruja-meta-20261103-1338.md` (03/11, 13:38): 25 atividades de 17 disciplinas. A Meta 4 foi liberada em 10/11, então a janela vai de 03/11 a 09/11 (segunda 09/11 conta como dia de estudo). A agenda está em [[Meta Guruja]].
 
 - **A captura veio incompleta:** os painéis das atividades não abriram, então não há caderno, link, questões nem tempo. O plano do dia mostra "sem caderno na captura" e assume 40 min por atividade. Os tempos da agenda são estimados pelas metas 1 e 2 (uns **1.215 min, ~20 h**). Recapture com o favorito 🗓️ Guruja Meta para trazer os tempos reais e refazer os encaixes.
 - **Encaixe:** a meta cabe só ocupando todos os slots fora da LTE. Ficam protegidos a LTE gaúcha (S2 de quarta, sexta e segunda; S3 de quinta e sábado), o S1 de revisão e o domingo de simulado. Trocas: Auditoria dobra na quinta (sai EFD/NF-e), Estatística toma o S3 de D. Tributário na sexta, a Discursiva sai no sábado pela **3ª semana seguida**, e a segunda vira quase toda Guruja.
