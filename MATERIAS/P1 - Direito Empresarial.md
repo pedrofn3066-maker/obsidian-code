@@ -1116,6 +1116,7 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 - **Proteção** (arts. 1.166 a 1.168): a inscrição assegura o uso **exclusivo** do nome nos limites do Estado, e em todo o território nacional se registrado na forma da lei especial. O prejudicado pode, a qualquer tempo, pedir a anulação da inscrição feita com violação da lei ou do contrato. A inscrição é cancelada, a requerimento de qualquer interessado, quando cessar a atividade ou ultimar-se a liquidação.
 - **Lei 8.934/1994**: a proteção ao nome decorre **automaticamente** do arquivamento dos atos constitutivos (art. 33); o nome obedece aos princípios da <span class="g-comp">veracidade</span> e da <span class="g-comp">novidade</span> (art. 34); o empresário ou a pessoa jurídica pode optar por usar o **número do CNPJ** como nome empresarial, seguido da partícula do tipo societário, quando exigida por lei (art. 35-A).
 
+- **Nome empresarial × nome fantasia, posição de "Companhia" na S.A. e sociedade simples** (CC, art. 997, II; Enunciado 213 da III JDC): o **nome empresarial** identifica o sujeito de direito nas obrigações, contratos e notas fiscais, não se confundindo com o **nome fantasia** (*título de estabelecimento*, que identifica o local perante o público na fachada). Na **sociedade anônima**, a expressão **"Companhia" (ou "Cia.") não pode figurar no final** da denominação, para não se confundir com o `"& Cia."` privativo das firmas sociais. A **sociedade em comum**, por não ser personificada, não tem previsão legal de nome empresarial; já a **sociedade simples**, embora o art. 997, II, mencione apenas "denominação", **pode utilizar firma (razão social) ou denominação** (Enunciado 213 da III Jornada de Direito Civil). *(2. Institutos Complementares, p. 92–93 e 98–100)*
 *(Código Civil, arts. 1.155 a 1.168, l.8822; Lei 8.934/1994, arts. 33, 34 e 35-A, l.566, 576 e 662)*
 
 > [!quote]- Texto literal: arts. 1.155 a 1.168 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1163,6 +1164,13 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 >
 > Art. 35-A. O empresário ou a pessoa jurídica poderá optar por utilizar o número de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) como nome empresarial, seguido da partícula identificadora do tipo societário ou jurídico, quando exigida por lei.
 
+
+> [!quote]- Texto literal: CC, art. 997, II; Enunciado 213 da III Jornada de Direito Civil (2. Institutos Complementares, p. 100)
+> Art. 997. A sociedade constitui-se mediante contrato escrito, particular ou público, que, além de cláusulas estipuladas pelas partes, mencionará: (...)
+> II - denominação, objeto, sede e prazo da sociedade;
+>
+> Conselho de Justiça Federal na Terceira Jornada de Direito Civil - Enunciado 213 – Art. 997: O art. 997, inc. II, não exclui a possibilidade de sociedade simples utilizar firma ou razão social.
+
 > [!tip]- Lupa: que nome cada tipo societário usa
 > **A ideia em uma frase:** o tipo da sociedade decide se o nome é firma (com nomes de sócios) ou denominação (com o objeto), e algumas expressões são obrigatórias.
 >
@@ -1179,7 +1187,7 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 > **O erro clássico:** dar nome à sociedade em conta de participação; dizer que a omissão de "limitada" responsabiliza os **sócios** (a lei diz os **administradores**); aceitar sócio **pessoa jurídica** na firma da limitada (o § 1º do art. 1.158 exige pessoas físicas); tratar o nome como alienável (só o uso do nome do alienante, como sucessor, e se o contrato permitir).
 
 > [!info]- Ponte
-> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: a inscrição que assegura o nome (art. 1.166) é o mesmo registro desse heading. [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: os arts. 33 e 34 da Lei 8.934 e a proibição de arquivar nome idêntico (art. 35, V) estão lá.
+> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: a inscrição que assegura o nome (art. 1.166) é o mesmo registro desse heading. [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: os arts. 33 e 34 da Lei 8.934 e a proibição de arquivar nome idêntico (art. 35, V) estão lá. [[P1 - Direito Empresarial#Sociedade simples: contrato, sócios e partilha dos resultados]]: traz os requisitos do contrato social do art. 997. [[P1 - Direito Empresarial#Companhia: características, objeto, denominação e companhia aberta ou fechada]]: o art. 3º da Lei 6.404/1976 veda o uso de 'Companhia' ao final da denominação da S.A.
 
 ### Prepostos e gerente
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1191,6 +1199,7 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 - **Atos do gerente** (arts. 1.175 e 1.176): o preponente responde com o gerente pelos atos que este pratique em nome próprio, mas **à conta daquele**; o gerente pode estar em juízo em nome do preponente pelas obrigações do exercício da função.
 - **Responsabilidade** (arts. 1.177 e 1.178): os assentos lançados nos livros pelos prepostos encarregados da escrituração produzem os mesmos efeitos como se fossem do preponente, salvo má-fé. No exercício das funções, os prepostos respondem **pessoalmente** perante o preponente pelos atos culposos e, perante terceiros, **solidariamente com o preponente** pelos atos dolosos. Os preponentes respondem pelos atos de prepostos praticados **no estabelecimento** e relativos à atividade, ainda que sem autorização escrita; praticados **fora** do estabelecimento, só obrigam nos limites dos poderes conferidos por escrito.
 
+- **Teoria da aparência e contabilista como preposto** (arts. 1.171, 1.177 e 1.178): a preposição funda-se na **teoria da aparência** e na boa-fé objetiva — quem trata com preposto dentro do estabelecimento empresarial não precisa exigir procuração ou contrato de trabalho, razão pela qual é perfeita a entrega de papéis, bens ou valores recebidos sem protesto (art. 1.171) e o preponente responde pelos atos praticados **dentro do estabelecimento** mesmo sem autorização escrita (art. 1.178, caput). O **contador ou contabilista** (empregado ou autônomo) é **preposto** do empresário para a escrituração: seus lançamentos nos livros produzem efeito como se fossem feitos pelo próprio empresário preponente, **salvo se o contabilista agiu de má-fé** (art. 1.177). *(2. Institutos Complementares, p. 122 e 125–127)*
 *(Código Civil, arts. 1.169 a 1.178; l.8925)*
 
 > [!quote]- Texto literal: arts. 1.169 a 1.178 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1243,6 +1252,7 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 - **Fichas, na prática** (arts. 1.185 e 1.186): quem adota fichas pode substituir o Diário pelo livro **Balancetes Diários e Balanços**, com as mesmas formalidades extrínsecas. Esse livro registra a posição diária de cada conta, em balancetes diários, e o balanço patrimonial e o de resultado no encerramento do exercício.
 - **Guarda e filiais** (arts. 1.194 e 1.195): guardar toda a escrituração, correspondência e papéis da atividade enquanto não ocorrer prescrição ou decadência quanto aos atos neles consignados. O Capítulo vale também para sucursais, filiais ou agências no Brasil de empresário ou sociedade com sede no exterior.
 
+- **Funções, formalidades extrínsecas × intrínsecas e livros**: a escrituração cumpre três funções (**gerencial**, **documental** e **fiscal**). Divide-se em **formalidades extrínsecas** (aspectos externos e prévios ao uso: encadernação, folhas numeradas, termos de abertura e encerramento e **autenticação na Junta Comercial**, vedada ao empresário irregular, art. 1.181) e **formalidades intrínsecas** (aspectos internos do lançamento: idioma e moeda nacionais, forma contábil, ordem cronológica e ausência de intervalos em branco, entrelinhas, borrões, rasuras, emendas ou transportes para as margens, art. 1.183). Os **livros fiscais** são sempre obrigatórios; os **livros empresariais/comerciais** dividem-se em **obrigatórios** (o **Diário** é o único obrigatório comum a todos os empresários pelo Código Civil, art. 1.180; o **Razão** é obrigatório na legislação tributária para quem apura o IR pelo Lucro Real) e **facultativos** (como o Livro Caixa na esfera comercial). *(2. Institutos Complementares, p. 143–148)*
 *(Código Civil, arts. 1.179 a 1.186, 1.194 e 1.195; l.8990, 9158 e 9163)*
 
 > [!quote]- Texto literal: arts. 1.179 a 1.186, 1.194 e 1.195 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1328,6 +1338,8 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 - **Fisco** (art. 1.193): as restrições deste Capítulo ao exame da escrituração <mark style="background:#fff88f">não se aplicam às autoridades fazendárias</mark>, no exercício da fiscalização do pagamento de impostos, nos termos estritos das respectivas leis especiais.
 - **Valor de prova** (art. 226, Parte Geral): os livros e fichas provam **contra** as pessoas a que pertencem e, **em seu favor**, quando escriturados sem vício extrínseco ou intrínseco e confirmados por outros subsídios. A prova **não é bastante** quando a lei exige escritura pública ou escrito particular com requisitos especiais, e pode ser **ilidida** pela comprovação da falsidade ou inexatidão dos lançamentos.
 
+- **Regras do CPC sobre exibição e força probante dos livros** (CPC, arts. 417 a 421): os livros empresariais **provam contra seu autor**, sendo lícito ao empresário demonstrar, por todos os meios permitidos em direito, que os lançamentos não correspondem à verdade dos fatos (art. 417); e **provam a favor de seu autor no litígio entre empresários**, desde que preencham os requisitos exigidos por lei (art. 418). Pelo <mark style="background:#fff88f">**princípio da indivisibilidade da escrituração contábil**</mark> (art. 419), se dos lançamentos uns fatos forem favoráveis ao autor e outros contrários, **ambos serão considerados em conjunto, como unidade**. Quanto à exibição no CPC: o juiz só pode ordenar a **exibição integral** <span class="g-cond">a requerimento da parte</span> nos casos de **liquidação de sociedade**, **sucessão por morte de sócio** ou **quando e como determinar a lei** (art. 420); já a **exibição parcial** pode ser ordenada **de ofício** pelo juiz, extraindo-se a suma que interessar ao litígio (art. 421). *(2. Institutos Complementares, p. 150 e 153–154)*
+- **Súmulas do STF sobre exame de livros** (Súmulas 260, 390 e 439): em ação judicial, o exame de livros comerciais fica **limitado às transações entre os litigantes** (Súmula 260/STF) e pode ser requerido como **medida preventiva** (Súmula 390/STF); na fiscalização **tributária ou previdenciária**, estão sujeitos ao exame quaisquer livros comerciais, **limitado o exame aos pontos objeto da investigação** (Súmula 439/STF). *(2. Institutos Complementares, p. 151)*
 *(Código Civil, arts. 1.190 a 1.193, l.9116; art. 226, l.2130)*
 
 > [!quote]- Texto literal: arts. 1.190 a 1.193 e 226 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1344,6 +1356,27 @@ Fonte do texto: `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vig
 >
 > Art. 226. Os livros e fichas dos empresários e sociedades provam contra as pessoas a que pertencem, e, em seu favor, quando, escriturados sem vício extrínseco ou intrínseco, forem confirmados por outros subsídios.
 > Parágrafo único. A prova resultante dos livros e fichas não é bastante nos casos em que a lei exige escritura pública, ou escrito particular revestido de requisitos especiais, e pode ser ilidida pela comprovação da falsidade ou inexatidão dos lançamentos.
+
+
+> [!quote]- Texto literal: CPC, arts. 417 a 421; Súmulas 260, 390 e 439 do STF (2. Institutos Complementares, p. 150–151 e 153–154)
+> CPC - Art. 417. Os livros empresariais provam contra seu autor, sendo lícito ao empresário, todavia, demonstrar, por todos os meios permitidos em direito, que os lançamentos não correspondem à verdade dos fatos.
+>
+> Art. 418. Os livros empresariais que preencham os requisitos exigidos por lei provam a favor de seu autor no litígio entre empresários.
+>
+> Art. 419. A escrituração contábil é indivisível, e, se dos fatos que resultam dos lançamentos, uns são favoráveis ao interesse de seu autor e outros lhe são contrários, ambos serão considerados em conjunto, como unidade.
+>
+> Art. 420. O juiz pode ordenar, a requerimento da parte, a exibição integral dos livros empresariais e dos documentos do arquivo:
+> I - na liquidação de sociedade;
+> II - na sucessão por morte de sócio;
+> III - quando e como determinar a lei.
+>
+> Art. 421. O juiz pode, de ofício, ordenar à parte a exibição parcial dos livros e dos documentos, extraindo-se deles a suma que interessar ao litígio, bem como reproduções autenticadas.
+>
+> Súmula 439 do STF - Estão sujeitos a fiscalização tributária ou previdenciária quaisquer livros comerciais, limitado o exame aos pontos objeto da investigação.
+>
+> Súmula 260 do STF - O exame de livros comerciais, em ação judicial, fica limitado as transações entre os litigantes.
+>
+> Súmula 390 do STF - A exibição judicial de livros comerciais pode ser requerida como medida preventiva.
 
 > [!tip]- Lupa: quem pode examinar os livros e o que eles provam
 > **A ideia em uma frase:** os livros do empresário são protegidos contra bisbilhotice, mas a lei abre exceções para o juiz, em casos fechados, e para o Fisco, na fiscalização de impostos.
@@ -1383,6 +1416,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > **Como cobrou:** literalidade — a certa é "(B) A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos"; a (A) inverte S.A. e cooperativa
 > **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q42]]
 
+- **Requisitos e as 5 classificações das sociedades**: toda sociedade exige **contrato social** (em sentido amplo: contrato ou estatuto), **pluralidade de sócios** (regra geral, excepcionada pela **Sociedade Limitada Unipessoal — SLU** e pela **subsidiária integral** na S.A.), ***affectio societatis*** (vontade de se associar e permanecer em sociedade), **capital social** (exceto na cooperativa, em que pode ser dispensado) e **participação nos resultados** (lucros e perdas). Classificam-se: (**1**) **quanto ao objeto**: **empresárias** (exercem atividade do art. 966; S.A. e Comandita por Ações são sempre empresárias) × **simples** (exercem atividade não empresarial, como profissões intelectuais e sociedades de advogados; Cooperativa e Sociedade Simples Pura são sempre simples; Limitada, Nome Coletivo e Comandita Simples podem ser simples ou empresárias conforme o objeto); (**2**) **quanto à personalidade**: **não personificadas** (Em Comum e Conta de Participação) × **personificadas** (Simples Pura, Nome Coletivo, Comandita Simples, Limitada, S.A., Comandita por Ações e Cooperativa); (**3**) **quanto à responsabilidade dos sócios** (que é sempre **subsidiária** à da sociedade pelo benefício de ordem do art. 1.024, enquanto a responsabilidade da própria sociedade é sempre ilimitada): **limitada** (Limitada e S.A.), **ilimitada** (Nome Coletivo) ou **mista** (Comandita Simples e Comandita por Ações; na Simples Pura e na Cooperativa depende do ato constitutivo); (**4**) **quanto ao regime de constituição**: **contratuais** (constituídas por contrato social e regidas pelo CC: Simples, Nome Coletivo, Comandita Simples e Limitada) × **institucionais ou estatutárias** (constituídas por estatuto social: S.A., Comandita por Ações e Cooperativa); (**5**) **quanto à composição do capital / alienação da participação**: **de pessoas** (importam os atributos pessoais do sócio, como na Nome Coletivo, Comandita Simples, Simples, Cooperativa e na Limitada na omissão do contrato, em que a cessão de quota a estranho depende da não oposição de mais de <span class="g-num">1/4 do capital social</span>, art. 1.057) × **de capital** (livre ingresso e transferência, como na S.A.). *(Aula 02, p. 3–13)*
 *(Código Civil, arts. 981 a 985; l.6966)*
 
 > [!quote]- Texto literal: arts. 981 a 985 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1399,6 +1433,22 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > Parágrafo único. Embora já constituída a sociedade segundo um daqueles tipos, o pedido de inscrição se subordinará, no que for aplicável, às normas que regem a transformação.
 >
 > Art. 985. A sociedade adquire personalidade jurídica com a inscrição, no registro próprio e na forma da lei, dos seus atos constitutivos (arts. 45 e 1.150).
+
+
+> [!quote]- Texto literal: arts. 44, 45, 49-A e 1.057 do Código Civil (Aula 02, p. 3, 8, 10 e 13)
+> CC - Art. 44. São pessoas jurídicas de direito privado:
+> I - as associações;
+> II - as sociedades;
+> III - as fundações.
+> IV - as organizações religiosas;
+> V - os partidos políticos.
+> VII - os empreendimentos de economia solidária.
+>
+> Art. 45. Começa a existência legal das pessoas jurídicas de direito privado com a inscrição do ato constitutivo no respectivo registro, precedida, quando necessário, de autorização ou aprovação do Poder Executivo, averbando-se no registro todas as alterações por que passar o ato constitutivo.
+>
+> Art. 49-A. A pessoa jurídica não se confunde com os seus sócios, associados, instituidores ou administradores.
+>
+> Art. 1.057. Na omissão do contrato, o sócio pode ceder sua quota, total ou parcialmente, a quem seja sócio, independentemente de audiência dos outros, ou a estranho, se não houver oposição de titulares de mais de um quarto do capital social.
 
 > [!tip]- Lupa: quando nasce a personalidade e quem é empresária
 > **A ideia em uma frase:** a sociedade só ganha personalidade com a inscrição dos atos constitutivos no registro próprio; antes disso ela existe, mas é "não personificada".
@@ -1423,6 +1473,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 - **Gestão** (art. 989): os bens sociais respondem pelos atos de gestão praticados por **qualquer** dos sócios, salvo pacto limitativo de poderes, que só vale contra o terceiro que o conheça ou deva conhecer.
 - **Responsabilidade** (art. 990): todos os sócios respondem <span class="g-cond">solidária e ilimitadamente</span> pelas obrigações sociais, e quem **contratou pela sociedade** perde o benefício de ordem do art. 1.024.
 
+- **Sociedade de fato × sociedade irregular e exceção da S.A. em organização** (arts. 986 e 990): a doutrina subdivide a sociedade em comum em **sociedade de fato** (funciona sem sequer ter contrato escrito) e **sociedade irregular** (possui ato constitutivo escrito, mas não foi levado a inscrição no registro próprio), em oposição às **sociedades de direito** (regularmente inscritas). A **sociedade por ações em organização** é excluída do regime da sociedade em comum (art. 986) porque sua constituição tem trâmite legal próprio e prolongado na Lei 6.404/1976. Na responsabilidade perante terceiros (art. 990), todos os sócios respondem **solidária e ilimitadamente**, mas têm o **benefício de ordem** (art. 1.024 — primeiro excutem-se os bens do patrimônio especial da sociedade), <span class="g-cond">exceto o sócio que contratou pela sociedade</span>, que responde diretamente sem benefício de ordem. *(Aula 02, p. 14–17)*
 *(Código Civil, arts. 986 a 990; l.7010)*
 
 > [!quote]- Texto literal: arts. 986 a 990 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1449,6 +1500,7 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 - **Novo sócio** (art. 995): salvo estipulação em contrário, o ostensivo **não pode** admitir novo sócio sem o consentimento expresso dos demais.
 - **Normas subsidiárias** (art. 996): aplicam-se as da sociedade simples; a liquidação segue as normas de prestação de contas da lei processual.
 
+- **Terminologia de prova e contraste na falência** (art. 994, §§ 2º e 3º): a doutrina também chama a sociedade em conta de participação de **sociedade secreta ou sigilosa**, e o sócio **participante** de **sócio oculto** (mero investidor que não aparece perante terceiros). Na falência, os efeitos são opostos conforme o sócio que falir: a falência do sócio **ostensivo** **dissolve** a sociedade e liquida a conta, cujo saldo vira **crédito quirografário** na massa falida (§ 2º); já a falência do sócio **participante** **não dissolve automaticamente** a sociedade, submetendo o contrato às regras dos **contratos bilaterais do falido** (cabendo ao administrador judicial decidir se cumpre ou resolve o contrato, § 3º). *(Aula 02, p. 19–20)*
 *(Código Civil, arts. 991 a 996; l.7033)*
 
 > [!quote]- Texto literal: arts. 991 a 996 (Lei 10.406/2002, texto vigente do Planalto)
@@ -1716,42 +1768,131 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 >
 > **O erro clássico:** trocar 60 por 30 dias (os 30 dias são o prazo dos **demais sócios** para optar pela dissolução); dizer que a exclusão por falta grave é decidida só pelos sócios, sem juiz; contar os 2 anos do pagamento, e não da **averbação** da resolução.
 
-### Outros tipos societários: resumo
+### Sociedade em nome coletivo (arts. 1.039 a 1.044)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Sociedade em nome coletivo** (arts. 1.039 a 1.044): só **pessoas físicas** participam, e todos os sócios respondem <span class="g-cond">solidária e ilimitadamente</span> pelas obrigações sociais (art. 1.039); regida pelas normas da sociedade simples no que for omissa.
-- **Sociedade em comandita simples** (arts. 1.045 a 1.051): tem duas categorias de sócios: os **comanditados**, pessoas físicas, responsáveis solidária e ilimitadamente; e os **comanditários**, obrigados somente pelo valor de sua quota (art. 1.045). O comanditário não pode praticar ato de gestão nem ter o nome na firma, sob pena de responder como comanditado (art. 1.047).
-- **Sociedade anônima ou companhia** (arts. 1.088 e 1.089): o capital se divide em **ações**, e cada sócio ou acionista se obriga **somente pelo preço de emissão** das ações que subscrever ou adquirir (art. 1.088); rege-se por **lei especial**, e o Código só se aplica nos casos omissos (art. 1.089).
-- **Sociedade em comandita por ações** (arts. 1.090 a 1.092): capital dividido em ações, regida pelas normas da anônima, com firma ou denominação (art. 1.090); **somente o acionista** administra e, como diretor, responde **subsidiária e ilimitadamente** pelas obrigações da sociedade (art. 1.091).
-- **Sociedade cooperativa** (arts. 1.093 a 1.096): reger-se pelo Capítulo, ressalvada a legislação especial (art. 1.093). Características (art. 1.094): capital variável ou dispensado; número mínimo de sócios sem máximo; limite de quotas por sócio; quotas **intransferíveis** a estranhos; quórum pelo **número de sócios presentes**, e não pelo capital; **um voto** por sócio; resultados distribuídos pelo valor das operações de cada sócio com a sociedade; fundo de reserva indivisível. A responsabilidade dos sócios pode ser **limitada ou ilimitada** (art. 1.095).
+- **Quadro societário e responsabilidade** (art. 1.039): <mark style="background:#fff88f">**somente pessoas físicas** podem tomar parte</mark> na sociedade em nome coletivo, respondendo **todos os sócios, solidária e ilimitadamente**, pelas obrigações sociais (responsabilidade subsidiária em relação à sociedade, com o benefício de ordem do art. 1.024, e solidária entre os sócios). Sem prejuízo da responsabilidade perante terceiros, os sócios podem, no **ato constitutivo** ou por **unânime convenção posterior**, limitar **entre si** a responsabilidade de cada um (parágrafo único). *(Aula 02, p. 22–23)*
+- **Regência, firma e administração** (arts. 1.040 a 1.042): rege-se pelo seu Capítulo e, no que for omisso, pelas normas da **sociedade simples** (art. 1.040). Opera exclusivamente sob **firma social** (art. 1.041 c/c art. 1.157). ⚠️ A **administração compete exclusivamente a sócios** (vedado administrador não sócio), sendo o uso da firma privativo dos que tenham os necessários poderes (art. 1.042). *(Aula 02, p. 23)*
+- **Credor particular de sócio e dissolução** (arts. 1.043 e 1.044): o credor particular de sócio **não pode**, antes de dissolver-se a sociedade, pretender a liquidação da quota do devedor, **salvo** quando: (**I**) a sociedade houver sido **prorrogada tacitamente**; ou (**II**) tendo ocorrido **prorrogação contratual**, for acolhida judicialmente **oposição do credor**, levantada no prazo de <span class="g-prazo">90 dias</span> contado da publicação do ato dilatório (art. 1.043). Dissolve-se de pleno direito pelas causas do art. 1.033 e, se empresária, também pela declaração da **falência** (art. 1.044). *(Aula 02, p. 23–24)*
 
-*(Código Civil, arts. 1.039 a 1.051 e 1.088 a 1.096; l.7480, 7513, 8117, 8128 e 8165)*
-
-> [!warning]- Pendência: artigos desta seção não resumidos
-> Ficam sem resumo: os arts. 1.040 a 1.044 (nome coletivo: regência, firma, administração, credor particular e dissolução), 1.046, 1.048 a 1.051 (comandita simples: aplicação das regras do nome coletivo, redução de quota, lucros e dissolução), 1.092 (limites da assembleia na comandita por ações) e 1.096 (regência subsidiária da cooperativa). Se aparecerem em prova, voltar à fonte (l.7480 em diante).
-
-> [!quote]- Texto literal: arts. 1.039, 1.045, 1.047, 1.088, 1.089, 1.090, 1.091, 1.093, 1.094 e 1.095 (Lei 10.406/2002, texto vigente do Planalto)
+> [!quote]- Texto literal: arts. 1.039 a 1.044 (Lei 10.406/2002, Aula 02, p. 22–24)
 > Art. 1.039. Somente pessoas físicas podem tomar parte na sociedade em nome coletivo, respondendo todos os sócios, solidária e ilimitadamente, pelas obrigações sociais.
 > Parágrafo único. Sem prejuízo da responsabilidade perante terceiros, podem os sócios, no ato constitutivo, ou por unânime convenção posterior, limitar entre si a responsabilidade de cada um.
 >
+> Art. 1.040. A sociedade em nome coletivo se rege pelas normas deste Capítulo e, no que seja omisso, pelas do Capítulo antecedente.
+>
+> Art. 1.041. O contrato deve mencionar, além das indicações referidas no art. 997, a firma social.
+>
+> Art. 1.042. A administração da sociedade compete exclusivamente a sócios, sendo o uso da firma, nos limites do contrato, privativo dos que tenham os necessários poderes.
+>
+> Art. 1.043. O credor particular de sócio não pode, antes de dissolver-se a sociedade, pretender a liquidação da quota do devedor.
+> Parágrafo único. Poderá fazê-lo quando:
+> I - a sociedade houver sido prorrogada tacitamente;
+> II - tendo ocorrido prorrogação contratual, for acolhida judicialmente oposição do credor, levantada no prazo de noventa dias, contado da publicação do ato dilatório.
+>
+> Art. 1.044. A sociedade se dissolve de pleno direito por qualquer das causas enumeradas no art. 1.033 e, se empresária, também pela declaração da falência.
+
+> [!info]- Ponte
+> [[P1 - Direito Empresarial#Sociedade simples: responsabilidade dos sócios e credores]]: enquanto na sociedade simples o credor particular do sócio pode pedir a liquidação da quota a qualquer tempo na insuficiência de outros bens (art. 1.026, parágrafo único), na sociedade em nome coletivo o art. 1.043 veda a liquidação antes da dissolução, salvo prorrogação tácita ou oposição judicial em 90 dias.
+
+### Sociedade em comandita simples (arts. 1.045 a 1.051)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Duas categorias de sócios e regência** (arts. 1.045 e 1.046): o contrato deve discriminar: (**1**) os **comanditados**: <mark style="background:#fff88f">**pessoas físicas**, responsáveis **solidária e ilimitadamente**</mark> pelas obrigações sociais (exercem a administração e têm os mesmos direitos e obrigações dos sócios da sociedade em nome coletivo); e (**2**) os **comanditários** (*"comanditário não é otário"*): pessoas físicas ou jurídicas, **obrigados somente pelo valor de sua quota** (art. 1.045). Aplicam-se à comandita simples, no que forem compatíveis, as normas da **sociedade em nome coletivo** (art. 1.046). *(Aula 02, p. 25–26)*
+- **Vedações e direitos do sócio comanditário** (arts. 1.047 a 1.050): o comanditário pode participar das deliberações e fiscalizar as operações, mas <span class="g-cond">**não pode praticar qualquer ato de gestão nem ter o nome na firma social**</span>, sob pena de ficar sujeito às responsabilidades de sócio **comanditado** (art. 1.047, caput); ⚠️ pode, porém, ser constituído **procurador da sociedade para negócio determinado e com poderes especiais** (parágrafo único). A diminuição da quota do comanditário por redução do capital só produz efeito contra terceiros após **averbada** a modificação, sem prejuízo dos credores preexistentes (art. 1.048). O comanditário **não é obrigado à reposição de lucros recebidos de boa-fé** e de acordo com o balanço, mas, diminuído o capital por perdas supervenientes, **não pode receber quaisquer lucros antes de reintegrado** o capital (art. 1.049). Na **morte de sócio comanditário**, salvo disposição do contrato, a sociedade **continua com os seus sucessores**, que designarão quem os represente (art. 1.050). *(Aula 02, p. 25–27)*
+- **Dissolução e falta de categoria de sócio** (art. 1.051): dissolve-se de pleno direito pelas causas do art. 1.044 ou quando **por mais de <span class="g-prazo">180 dias</span> perdurar a falta de uma das categorias de sócio**. Na falta de sócio **comanditado**, os comanditários nomearão **administrador provisório** para praticar, durante o prazo de 180 dias e **sem assumir a condição de sócio**, os atos de administração (parágrafo único). *(Aula 02, p. 27)*
+
+> [!quote]- Texto literal: arts. 1.045 a 1.051 (Lei 10.406/2002, Aula 02, p. 25–27)
 > Art. 1.045. Na sociedade em comandita simples tomam parte sócios de duas categorias: os comanditados, pessoas físicas, responsáveis solidária e ilimitadamente pelas obrigações sociais; e os comanditários, obrigados somente pelo valor de sua quota.
 > Parágrafo único. O contrato deve discriminar os comanditados e os comanditários.
+>
+> Art. 1.046. Aplicam-se à sociedade em comandita simples as normas da sociedade em nome coletivo, no que forem compatíveis com as deste Capítulo.
+> Parágrafo único. Aos comanditados cabem os mesmos direitos e obrigações dos sócios da sociedade em nome coletivo.
 >
 > Art. 1.047. Sem prejuízo da faculdade de participar das deliberações da sociedade e de lhe fiscalizar as operações, não pode o comanditário praticar qualquer ato de gestão, nem ter o nome na firma social, sob pena de ficar sujeito às responsabilidades de sócio comanditado.
 > Parágrafo único. Pode o comanditário ser constituído procurador da sociedade, para negócio determinado e com poderes especiais.
 >
-> Art. 1.088. Na sociedade anônima ou companhia, o capital divide-se em ações, obrigando-se cada sócio ou acionista somente pelo preço de emissão das ações que subscrever ou adquirir.
+> Art. 1.048. Somente após averbada a modificação do contrato, produz efeito, quanto a terceiros, a diminuição da quota do comanditário, em conseqüência de ter sido reduzido o capital social, sempre sem prejuízo dos credores preexistentes.
 >
-> Art. 1.089. A sociedade anônima rege-se por lei especial, aplicando-se-lhe, nos casos omissos, as disposições deste Código.
+> Art. 1.049. O sócio comanditário não é obrigado à reposição de lucros recebidos de boa-fé e de acordo com o balanço.
+> Parágrafo único. Diminuído o capital social por perdas supervenientes, não pode o comanditário receber quaisquer lucros, antes de reintegrado aquele.
 >
-> Art. 1.090. A sociedade em comandita por ações tem o capital dividido em ações, regendo-se pelas normas relativas à sociedade anônima, sem prejuízo das modificações constantes deste Capítulo, e opera sob firma ou denominação.
+> Art. 1.050. No caso de morte de sócio comanditário, a sociedade, salvo disposição do contrato, continuará com os seus sucessores, que designarão quem os represente.
+>
+> Art. 1.051. Dissolve-se de pleno direito a sociedade:
+> I - por qualquer das causas previstas no art. 1.044;
+> II - quando por mais de cento e oitenta dias perdurar a falta de uma das categorias de sócio.
+> Parágrafo único. Na falta de sócio comanditado, os comanditários nomearão administrador provisório para praticar, durante o período referido no inciso II e sem assumir a condição de sócio, os atos de administração.
+
+> [!tip]- Lupa: Sócio Comanditado × Sócio Comanditário na Comandita Simples
+> **A ideia em uma frase:** o **comanditado** entra com o trabalho de gestão e responde ilimitadamente, enquanto o **comanditário** (*"não é otário"*) entra só com o capital e responde apenas pela sua quota, desde que não se imiscua na gestão.
+>
+> | Aspecto | Sócio Comanditado | Sócio Comanditário |
+> | --- | --- | --- |
+> | Quem pode ser | **Somente pessoa física** (art. 1.045) | Pessoa física ou jurídica |
+> | Responsabilidade | **Solidária e ilimitada** pelas obrigações sociais | **Limitada** ao valor de sua quota (salvo se praticar ato de gestão ou figurar na firma, art. 1.047) |
+> | Administração e firma | Exerce a gestão e figura na **firma social** | **Não pode** gerir nem ter nome na firma; pode fiscalizar, deliberar e ser **procurador para negócio determinado** (art. 1.047, par. ún.) |
+> | Morte / Falta da categoria | Falta de comanditado → comanditários nomeiam **administrador provisório** (não sócio) por até **180 dias** (art. 1.051, par. ún.) | Morte de comanditário → sociedade **continua com os sucessores** (salvo contrato, art. 1.050) |
+>
+> **O erro clássico:** inverter quem responde ilimitadamente (comanditado × comanditário); dizer que o comanditário nunca pode representar a sociedade (pode como **procurador para negócio determinado e com poderes especiais**, art. 1.047, parágrafo único); ou dizer que a morte do comanditário dissolve a sociedade.
+
+> [!info]- Ponte
+> [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]]: na firma social da comandita simples só podem figurar os nomes dos sócios comanditados (art. 1.157).
+
+### Sociedade em comandita por ações (arts. 1.090 a 1.092 do CC e arts. 280 a 284 da Lei 6.404/1976)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza, capital e nome empresarial** (CC, art. 1.090; LSA, arts. 280 e 281): tem o capital dividido em **ações**, é **sempre empresária** (art. 982, parágrafo único) e rege-se pelas normas da **sociedade anônima**, com as modificações especiais do seu Capítulo. Opera sob **firma ou denominação**, sempre seguida das palavras **"Comandita por Ações"** (por extenso ou abreviadamente, `C/A`); se usar firma, dela **só farão parte os nomes dos sócios-diretores ou gerentes** (LSA, art. 281). *(Aula 02, p. 28)*
+- **Administração e responsabilidade dos diretores** (CC, art. 1.091; LSA, art. 282): <mark style="background:#fff88f">**somente o acionista** tem qualidade para administrar</mark> a sociedade e, como diretor ou gerente, responde <span class="g-cond">**subsidiária, ilimitada e solidariamente**</span> pelas obrigações da sociedade (após esgotados os bens sociais). Os diretores são nomeados no **ato constitutivo (estatuto)**, **sem limitação de tempo**, e somente podem ser destituídos por deliberação de acionistas que representem no mínimo <span class="g-num">2/3 do capital social</span> (§ 2º). ⚠️ O diretor destituído ou exonerado continua, durante <span class="g-prazo">2 anos</span>, responsável pelas obrigações sociais contraídas sob sua administração (§ 3º). *(Aula 02, p. 29)*
+- **Limites da assembleia-geral e institutos de S.A. vedados** (CC, art. 1.092; LSA, arts. 283 e 284): a assembleia-geral **não pode, sem o consentimento dos diretores**, mudar o **objeto essencial**, prorrogar o **prazo de duração**, **aumentar ou diminuir o capital social**, criar **debêntures** ou **partes beneficiárias** (nem aprovar participação em grupo de sociedade, LSA art. 283). ⚠️ **Não se aplicam** à comandita por ações as regras da S.A. sobre **conselho de administração**, **autorização estatutária de aumento de capital**, **emissão de bônus de subscrição** (e voto plural, LSA art. 284). *(Aula 02, p. 28–29)*
+
+> [!quote]- Texto literal: arts. 1.090 a 1.092 do CC e arts. 280 a 284 da Lei 6.404/1976 (Aula 02, p. 28–29; Planalto vigente)
+> CC - Art. 1.090. A sociedade em comandita por ações tem o capital dividido em ações, regendo-se pelas normas relativas à sociedade anônima, sem prejuízo das modificações constantes deste Capítulo, e opera sob firma ou denominação.
 >
 > Art. 1.091. Somente o acionista tem qualidade para administrar a sociedade e, como diretor, responde subsidiária e ilimitadamente pelas obrigações da sociedade.
 > § 1º Se houver mais de um diretor, serão solidariamente responsáveis, depois de esgotados os bens sociais.
 > § 2º Os diretores serão nomeados no ato constitutivo da sociedade, sem limitação de tempo, e somente poderão ser destituídos por deliberação de acionistas que representem no mínimo dois terços do capital social.
 > § 3º O diretor destituído ou exonerado continua, durante dois anos, responsável pelas obrigações sociais contraídas sob sua administração.
 >
-> Art. 1.093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
+> Art. 1.092. A assembléia geral não pode, sem o consentimento dos diretores, mudar o objeto essencial da sociedade, prorrogar-lhe o prazo de duração, aumentar ou diminuir o capital social, criar debêntures, ou partes beneficiárias.
+>
+> Lei 6.404 - Art. 280. A sociedade em comandita por ações terá o capital dividido em ações e reger-se-á pelas normas relativas às companhias ou sociedades anônimas, sem prejuízo das modificações constantes deste Capítulo.
+>
+> Art. 281. A sociedade poderá comerciar sob firma ou razão social, da qual só farão parte os nomes dos sócios-diretores ou gerentes. Ficam ilimitada e solidariamente responsáveis, nos termos desta Lei, pelas obrigações sociais, os que, por seus nomes, figurarem na firma ou razão social.
+> Parágrafo único. A denominação ou a firma deve ser seguida das palavras "Comandita por Ações", por extenso ou abreviadamente.
+>
+> Art. 282. Apenas o sócio ou acionista tem qualidade para administrar ou gerir a sociedade, e, como diretor ou gerente, responde, subsidiária mas ilimitada e solidariamente, pelas obrigações da sociedade.
+> § 1º Os diretores ou gerentes serão nomeados, sem limitação de tempo, no estatuto da sociedade, e somente poderão ser destituídos por deliberação de acionistas que representem 2/3 (dois terços), no mínimo, do capital social.
+> § 2º O diretor ou gerente que for destituído ou se exonerar continuará responsável pelas obrigações sociais contraídas sob sua administração.
+>
+> Art. 283. A assembléia-geral não pode, sem o consentimento dos diretores ou gerentes, mudar o objeto essencial da sociedade, prorrogar-lhe o prazo de duração, aumentar ou diminuir o capital social, emitir debêntures ou criar partes beneficiárias nem aprovar a participação em grupo de sociedade.
+>
+> Art. 284. Não se aplica à sociedade em comandita por ações o disposto nesta Lei sobre voto plural, sobre conselho de administração, sobre autorização estatutária de aumento de capital e sobre emissão de bônus de subscrição.
+
+> [!tip]- Lupa: Sociedade Anônima × Comandita por Ações
+> **A ideia em uma frase:** ambas têm o capital dividido em ações e são sempre empresárias, mas na comandita por ações **só acionista pode ser diretor** e o diretor responde **ilimitadamente** pelas dívidas sociais.
+>
+> | Aspecto | Sociedade Anônima (S.A.) | Comandita por Ações (C/A) |
+> | --- | --- | --- |
+> | Nome empresarial | **Só denominação** ("S.A." ou "Companhia") | **Firma ou denominação** ("Comandita por Ações") |
+> | Quem pode ser diretor | Acionista **ou não acionista** (eleito por prazo de até 3 anos) | **Somente acionista**, nomeado no estatuto **sem limitação de tempo** (destituição exige **2/3** do capital) |
+> | Responsabilidade do diretor | Regra: **não responde** pelas obrigações regulares da companhia (salvo culpa/dolo ou violação da lei/estatuto, art. 158 da LSA) | Responde **subsidiária, ilimitada e solidariamente** pelas obrigações sociais (e por **2 anos** após deixar o cargo, art. 1.091, § 3º) |
+> | Órgãos e títulos vedados na C/A | Tem conselho de administração, capital autorizado e bônus de subscrição | **Não tem** conselho de administração, capital autorizado, bônus de subscrição nem voto plural (LSA, art. 284) |
+>
+> **O erro clássico:** dizer que a comandita por ações tem **conselho de administração** ou que seus diretores podem ser terceiros não acionistas; ou esquecer o quórum de **2/3 do capital social** para destituir o diretor e o prazo de **2 anos** de responsabilidade residual após a saída.
+
+> [!info]- Ponte
+> [[P1 - Direito Empresarial#Administração: conselho de administração e diretoria]]: compara com a administração da S.A., em que os diretores podem não ser acionistas e têm mandato de até 3 anos.
+
+### Sociedade cooperativa (arts. 1.093 a 1.096 do CC e Lei 5.764/1971)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Natureza jurídica, registro e regência** (CC, arts. 982, parágrafo único, 1.093 e 1.096; Enunciado 69 da I JDC; Lei 8.934/1994, art. 32, II, *a*): independentemente do seu objeto, a cooperativa é <mark style="background:#fff88f">**sempre sociedade simples**</mark> (e sociedade de pessoas, de natureza institucional/estatutária e finalidade **mutualística**, sem objetivo de lucro para si). ⚠️ Apesar de ser sociedade simples, a doutrina e a Lei de Registro de Empresas determinam sua **inscrição nas Juntas Comerciais** (Enunciado 69 do CJF e art. 32, II, *a*, da Lei 8.934/1994). Rege-se pelo Código Civil e pela **Lei 5.764/1971** e, no que a lei for omissa, pelas disposições da **sociedade simples** (art. 1.096). A criação de cooperativas **independe de autorização**, sendo vedada a interferência estatal em seu funcionamento (CF, art. 5º, XVIII), e cabe à **lei complementar** dar adequado tratamento tributário ao **ato cooperativo** (CF, art. 146, III, *c*). *(Aula 02, p. 30–31)*
+- **Oito características legais e ato cooperativo** (CC, art. 1.094; Lei 5.764/1971, arts. 3º e 79): (**I**) **variabilidade ou dispensa** do capital social (única sociedade que pode existir sem capital social); (**II**) número mínimo de sócios para compor a administração, **sem limite máximo**; (**III**) limitação do valor da soma de quotas por sócio; (**IV**) **intransferibilidade das quotas a terceiros estranhos**, <span class="g-cond">ainda que por herança</span>; (**V**) quórum da assembleia fundado no **número de sócios presentes**, e não no capital representado; (**VI**) **direito de cada sócio a um só voto** (*voto por cabeça*), tenha ou não capital a sociedade; (**VII**) distribuição dos resultados **proporcionalmente ao valor das operações** do sócio com a sociedade, podendo atribuir **juro fixo** ao capital realizado; (**VIII**) **indivisibilidade do fundo de reserva** entre os sócios, **ainda que em caso de dissolução**. O **ato cooperativo** (praticado entre a cooperativa e seus associados, ou entre cooperativas associadas, para os objetivos sociais) **não implica operação de mercado, nem contrato de compra e venda** de produto ou mercadoria (Lei 5.764/1971, art. 79). *(Aula 02, p. 32–33 e 84)*
+- **Responsabilidade dos sócios** (art. 1.095): pode ser **limitada** (o sócio responde pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, na **proporção de sua participação nas mesmas operações**, § 1º) ou **ilimitada** (responde solidária e ilimitadamente pelas obrigações sociais, § 2º). *(Aula 02, p. 31)*
+
+> [!quote]- Texto literal: CC, arts. 1.093 a 1.096; CF, arts. 5º, XVIII, 146, III, c e 174, § 2º; Lei 5.764/1971, arts. 3º e 79; Enunciado 69 do CJF (Aula 02, p. 30–33 e 84)
+> CC - Art. 1.093. A sociedade cooperativa reger-se-á pelo disposto no presente Capítulo, ressalvada a legislação especial.
 >
 > Art. 1.094. São características da sociedade cooperativa:
 > I - variabilidade, ou dispensa do capital social;
@@ -1766,9 +1907,24 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 > Art. 1.095. Na sociedade cooperativa, a responsabilidade dos sócios pode ser limitada ou ilimitada.
 > § 1º É limitada a responsabilidade na cooperativa em que o sócio responde somente pelo valor de suas quotas e pelo prejuízo verificado nas operações sociais, guardada a proporção de sua participação nas mesmas operações.
 > § 2º É ilimitada a responsabilidade na cooperativa em que o sócio responde solidária e ilimitadamente pelas obrigações sociais.
+>
+> Art. 1.096. No que a lei for omissa, aplicam-se as disposições referentes à sociedade simples, resguardadas as características estabelecidas no art. 1.094.
+>
+> Enunciado 69 do CJF - As sociedades cooperativas são sociedades simples sujeitas à inscrição nas Juntas Comerciais.
+>
+> Constituição Federal – Art. 5º - XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;
+>
+> Art. 146. Cabe à lei complementar: (...) III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre: (...) c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas.
+>
+> Art. 174 - § 2º - A lei apoiará e estimulará o cooperativismo e outras formas de associativismo.
+>
+> Lei nº 5.764/71 - Art. 3° Celebram contrato de sociedade cooperativa as pessoas que reciprocamente se obrigam a contribuir com bens ou serviços para o exercício de uma atividade econômica, de proveito comum, sem objetivo de lucro.
+>
+> Art. 79. Denominam-se atos cooperativos os praticados entre as cooperativas e seus associados, entre estes e aquelas e pelas cooperativas entre si quando associados, para a consecução dos objetivos sociais.
+> Parágrafo único. O ato cooperativo não implica operação de mercado, nem contrato de compra e venda de produto ou mercadoria.
 
 > [!info]- Ponte
-> Os nomes dos tipos (firma, denominação e expressão obrigatória) estão em [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]]. A sociedade anônima será tratada com a Lei 6.404/76 no Bloco D (ainda não escrito).
+> [[P1 - Direito Empresarial#Registro de empresas (Lei 8.934/1994): Juntas, arquivamento e o que não se arquiva]]: o art. 32, II, *a*, da Lei 8.934/1994 inclui expressamente o arquivamento dos atos das cooperativas nas Juntas Comerciais. [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, XVIII, da CF garante a criação de cooperativas sem autorização estatal.
 
 ### Sociedade limitada: responsabilidade, capital e quotas
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2095,6 +2251,46 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: a liquidação (arts. 1.1
 
 O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização e inscrição (arts. 966 a 971) e sua capacidade (972 a 980). Depois do Título da Sociedade vem o **estabelecimento** (1.142 a 1.149), isto é, o conjunto de bens com que o empresário exerce a empresa. O art. 980-A (empresa individual de responsabilidade limitada) e o Título I-A que o continha foram **revogados** pela Lei 14.382/2022. *(Código Civil, Livro II, Títulos I e III; l.6762 e l.8680 do arquivo extraído)*
 
+### Conceito, fontes, princípios e evolução histórica
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e autonomia** (CF, art. 22, I): o Direito Empresarial (ou Comercial) é ramo do **direito privado**, autônomo e independente em relação ao Direito Civil. O Código Civil de 2002 promoveu apenas a **unificação formal** do direito privado (regulando obrigações e o Livro de Direito de Empresa nos arts. 966 a 1.195), mantendo-se a **autonomia material/substancial** do Direito Empresarial. Compete **privativamente à União** legislar sobre direito comercial (CF, art. 22, I). *(Aula 00, p. 5–6)*
+- **Fontes e princípios**: a fonte **primária** é a **lei** (CC arts. 966–1.195; Lei 6.404/1976; Lei 11.101/2005; Lei 9.279/1996; LC 123/2006; leis cambiárias e parte vigente de Direito Marítimo do Código Comercial de 1850); são fontes **subsidiárias** (aplicadas em caso de lacuna legal) os **usos e costumes mercantis** (prática constante, uniforme, por certo tempo, de boa-fé e conforme a lei), a doutrina e a jurisprudência. Regem a matéria os princípios constitucionais da **livre iniciativa** (CF, arts. 1º, IV e 170, caput; Lei 13.874/2019), da **propriedade privada** (art. 170, II), da **livre concorrência** (art. 170, IV; Lei 12.529/2011) e o princípio da **preservação e função social da empresa** (Lei 11.101/2005). *(Aula 00, p. 6–9)*
+- **As três fases históricas do Direito Comercial/Empresarial**: **1ª fase (Subjetivista — Idade Média)**: surge nas feiras feudais pela prática dos próprios mercadores organizados nas **Corporações de Ofício** (Corporações de Mercadores), com **Tribunais Consulares** e regras baseadas nos usos e costumes aplicáveis apenas aos **sujeitos matriculados** na corporação; **2ª fase (Objetivista — Teoria dos Atos de Comércio)**: com os Estados Nacionais e o **Código Comercial Napoleônico de 1807**, o Estado monopoliza a legislação e a jurisdição, definindo comerciante por um critério **objetivo** — quem pratica profissionalmente **atos de comércio** (intermediação com intuito de lucro). No Brasil, foi adotada pelo **Código Comercial de 1850** e pelo **Regulamento 737/1850 (art. 19)**, que listou em rol taxativo o que era *mercancia*, deixando de fora a **prestação de serviços**, a **atividade imobiliária** e a **atividade rural**; **3ª fase (Teoria da Empresa — Subjetiva Moderna ou Material)**: nascida no **Código Civil Italiano de 1942** e adotada pelo **Código Civil brasileiro de 2002** (após já aparecer em leis esparsas como a LSA de 1976 e o CDC de 1990), substitui a figura do comerciante pela do **empresário**, definido pelo exercício profissional de **atividade econômica organizada** (art. 966), abrangendo indústria, comércio e serviços. *(Aula 00, p. 9–13)*
+
+> [!quote]- Texto literal: CF, arts. 1º, IV, 22, I e 170; Regulamento 737/1850, art. 19 (Aula 00, p. 5, 9 e 12)
+> Constituição Federal - Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos:
+> (...) IV - os valores sociais do trabalho e da livre iniciativa;
+>
+> Art. 22. Compete privativamente à União legislar sobre:
+> I - direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho;
+>
+> Art. 170. A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos, existência digna, conforme os ditames da justiça social, observados os seguintes princípios:
+> (...) II - propriedade privada;
+> (...) IV - livre concorrência;
+> Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, salvo nos casos previstos em lei.
+>
+> Regulamento 737 de 1850 - Art. 19. Considera-se mercancia:
+> § 1º A compra e venda ou troca de efeitos móveis ou semoventes para os vender por grosso ou a retalho, na mesma espécie ou manufaturados, ou para alugar o seu uso.
+> § 2º As operações de câmbio, banco e corretagem.
+> § 3° As empresas de fabricas; de comissões; de depósitos; de expedição, consignação e transporte de mercadorias; de espetáculos públicos. (Vide Decreto nº 1.102, de 1903)
+> § 4.° Os seguros, fretamentos, risco, e quaisquer contratos relativos ao comércio marítimo.
+> § 5.° A armação e expedição de navios.
+
+> [!tip]- Lupa: as 3 fases da evolução histórica do Direito Empresarial
+> **A ideia em uma frase:** o Direito Comercial nasceu como direito de uma classe fechada (corporações), virou o direito de uma lista fechada de atos (atos de comércio) e hoje é o direito de qualquer atividade econômica organizada (teoria da empresa).
+>
+> | Fase | Marco histórico | Critério de aplicação | Quem ficava de fora / limite |
+> | --- | --- | --- | --- |
+> | **1ª Fase — Subjetivista** | Idade Média (Corporações de Ofício e Tribunais Consulares) | **Sujeito**: aplicava-se aos mercadores **matriculados** na corporação (usos e costumes) | Quem não era membro matriculado na corporação |
+> | **2ª Fase — Objetivista (Atos de Comércio)** | Código Napoleônico (França, 1807); no Brasil, **Código Comercial de 1850** + **Regulamento 737/1850** | **Objeto**: prática habitual de **atos de comércio / mercancia** (intermediação listada em lei) | Prestação de serviços, negócios imobiliários e atividade rural |
+> | **3ª Fase — Teoria da Empresa (Material / Subjetiva Moderna)** | **Código Civil Italiano de 1942**; no Brasil, **Código Civil de 2002** (art. 966) | **Empresa**: atividade econômica organizada para produção ou circulação de bens ou serviços | Profissionais intelectuais (salvo elemento de empresa), rurais não inscritos e cooperativas |
+>
+> **O erro clássico:** dizer que o Código Civil de 2002 extinguiu a autonomia material do Direito Empresarial; dizer que o Código Comercial de 1850 foi **totalmente** revogado (a Parte Segunda, sobre **Direito Marítimo**, segue em vigor); ou trocar os marcos da França (1807, Atos de Comércio) e da Itália (1942, Teoria da Empresa).
+
+> [!info]- Ponte
+> [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: o art. 22, I, fixa a competência privativa da União para legislar sobre direito comercial, ao passo que o art. 24, III, fixa competência concorrente para juntas comerciais. [[P1 - Direito Constitucional#- Ordem Econômica e Financeira (art. 170 a 192); ]]: desenvolve os princípios constitucionais da livre iniciativa, propriedade privada e livre concorrência do art. 170.
+
 ### Empresário: conceito, inscrição e filiais
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2106,6 +2302,9 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 - **Tratamento favorecido** (art. 970): a lei assegura tratamento favorecido, diferenciado e simplificado ao **empresário rural** e ao **pequeno empresário**, quanto à inscrição e aos efeitos dela.
 - **Empresário rural** (art. 971): aquele cuja atividade rural é sua **principal profissão** *pode* requerer a inscrição, nas formalidades do art. 968; depois de inscrito, fica **equiparado**, para todos os efeitos, ao empresário sujeito a registro. O mesmo vale para a **associação** que desenvolva atividade futebolística em caráter habitual e profissional, que com a inscrição é considerada empresária (parágrafo único).
 
+- **Elementos do art. 966 e natureza jurídica**: **empresa** é a **atividade** econômica organizada (objeto); **empresário** é o **sujeito de direito** que a exerce (empresário individual = pessoa física, que responde **ilimitadamente** com seus bens particulares e **não é pessoa jurídica** embora tenha CNPJ para fins fiscais; ou sociedade empresária = pessoa jurídica; ⚠️ o **sócio** da sociedade empresária não é empresário). Os 4 requisitos do art. 966 são: **profissionalismo** (habitualidade, não esporádico), **atividade econômica** (intuito lucrativo + assunção do **risco técnico** e do **risco da atividade/financeiro**), **organização** (articulação dos 4 fatores de produção: **capital, mão de obra, insumos e tecnologia**) e **produção ou circulação de bens ou serviços** para o mercado. Na profissão intelectual (art. 966, parágrafo único), há **elemento de empresa** quando a organização dos fatores de produção absorve a atuação pessoal, tornando impessoal o serviço (ex.: clínica médica ou odontológica — Enunciado 195 da III JDC). *(Aula 00, p. 14–18 e 37)*
+- **Natureza da inscrição: empresário comum × produtor rural** (Enunciados 199 e 202 da III JDC): para o empresário em geral (art. 967), a inscrição na Junta Comercial antes do início da atividade é **obrigatória**, mas tem natureza **declaratória** — é requisito de **regularidade**, e não de caracterização (Enunciado 199/CJF; quem exerce empresa sem registro já é empresário, porém **irregular**, não podendo pedir recuperação judicial nem falência de terceiro, autenticar livros, obter CNPJ ou participar de licitações). Já para o **empresário rural** (art. 971), a inscrição é **facultativa** e de natureza **constitutiva** (Enunciado 202/CJF: só se sujeita ao regime empresarial se optar por se inscrever). *(Aula 00, p. 28–29, 32–33, 36 e 42)*
+- **Pequeno empresário e MEI** (CF, art. 179; CC, art. 970; LC 123/2006, arts. 18-A, 18-E e 68): para fins dos arts. 970 e 1.179, § 2º, do CC (dispensa de escrituração), **pequeno empresário** é o **empresário individual** caracterizado como microempresa com receita bruta anual de até <span class="g-num">R$ 81.000,00</span> (art. 68 c/c art. 18-A, § 1º, da LC 123/2006). O **MEI** é modalidade de microempresa e política pública de formalização e inclusão social/previdenciária (art. 18-E da LC 123/2006). *(Aula 00, p. 30–32)*
 *(Código Civil, arts. 966 a 971; l.6762)*
 
 > [!quote]- Texto literal: arts. 966 a 971 (Lei 10.406/2002, texto vigente do Planalto)
@@ -2148,8 +2347,30 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 >
 > **O erro clássico (SP 2025, Q16):** (a) dizer que a assinatura autógrafa da firma **não pode** ser substituída por assinatura autenticada com certificação digital (pode); (b) reduzir o requerimento a "**apenas**" nome, nacionalidade, residência e estado civil, sem firma, capital, objeto e sede; (c) tratar como empresário o artista ou o profissional intelectual "ainda que" a profissão **não** seja elemento de empresa. O gabarito foi o requerimento com capital, objeto e sede.
 
+
+> [!quote]- Texto literal: CF, art. 179; LC 123/2006, arts. 18-A, § 1º, 18-E e 68; Enunciados 195, 199 e 202 da III Jornada de Direito Civil (Aula 00, p. 30–32, 36–37 e 42)
+> Constituição Federal - Art. 179. A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
+>
+> LC 123 de 2006 - Art. 68. Considera-se pequeno empresário, para efeito de aplicação do disposto nos arts. 970 e 1.179 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), o empresário individual caracterizado como microempresa na forma desta Lei Complementar que aufira receita bruta anual até o limite previsto no § 1o do art. 18-A. (R$ 81.000,00 ao ano)
+>
+> Art. 18-A. (...) § 1º Para os efeitos desta Lei Complementar, considera-se MEI quem tenha auferido receita bruta, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo, e seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça:
+> I - as atividades de que trata o § 4º-A deste artigo;
+> II - as atividades de que trata o § 4º-B deste artigo estabelecidas pelo CGSN; e
+> III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural.
+>
+> Art. 18-E. O instituto do MEI é uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária.
+> § 1o A formalização de MEI não tem caráter eminentemente econômico ou fiscal.
+> § 2o Todo benefício previsto nesta Lei Complementar aplicável à microempresa estende-se ao MEI sempre que lhe for mais favorável.
+> § 3o O MEI é modalidade de microempresa.
+>
+> Enunciado 195 da III Jornada de Direito Civil - A expressão "elemento de empresa" demanda interpretação econômica, devendo ser analisada sob a égide da absorção da atividade intelectual, de natureza científica, literária ou artística, como um dos fatores da organização empresarial.
+>
+> Enunciado 199 da III Jornada de Direito Civil - A inscrição do empresário ou sociedade empresária é requisito delineador de sua regularidade, e não de sua caracterização.
+>
+> Enunciado 202/CJF - O registro do empresário ou sociedade rural na Junta Comercial é facultativo e de natureza constitutiva, sujeitando-o ao regime jurídico empresarial. É inaplicável esse regime ao empresário ou sociedade rural que não exercer tal opção.
+
 > [!info]- Ponte
-> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: o registro em que o empresário se inscreve (Junta Comercial) e o prazo de 30 dias para registrar os atos. [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]]: a firma do empresário (art. 1.156) é o nome que consta da inscrição. [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]]: o pequeno empresário é dispensado de escriturar (art. 1.179, § 2º). [[P2 - Direito Tributário#Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)]]: a LC 123/2006 define o pequeno empresário dos arts. 970 e 1.179. [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]]: o art. 984 trata da sociedade rural, como o art. 971 trata do empresário rural. [[P1 - Direito Empresarial#Transformação, incorporação e fusão]]: a transformação do registro (art. 968, § 3º) remete aos arts. 1.113 a 1.115.
+> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: o registro em que o empresário se inscreve (Junta Comercial) e o prazo de 30 dias para registrar os atos. [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]]: a firma do empresário (art. 1.156) é o nome que consta da inscrição. [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]]: o pequeno empresário é dispensado de escriturar (art. 1.179, § 2º). [[P2 - Direito Tributário#Das Regras Civis e Empresariais (arts. 68 a 73-A da LC nº 123/2006)]]: a LC 123/2006 define o pequeno empresário dos arts. 970 e 1.179. [[P1 - Direito Empresarial#Sociedade: disposições gerais e personalidade jurídica]]: o art. 984 trata da sociedade rural, como o art. 971 trata do empresário rural. [[P1 - Direito Empresarial#Transformação, incorporação e fusão]]: a transformação do registro (art. 968, § 3º) remete aos arts. 1.113 a 1.115. [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]]: detalha os requisitos e o recolhimento fixo mensal do MEI.
 
 ### Capacidade para ser empresário e impedimentos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2160,6 +2381,7 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 - **Gerente** (art. 975): se o representante ou assistente do incapaz não puder, por lei, ser empresário, nomeia, com aprovação do juiz, um ou mais **gerentes**; o juiz pode exigir a nomeação em qualquer caso; a aprovação **não exime** o representante ou assistente da responsabilidade pelos atos dos gerentes.
 - **Registro** (art. 976): a prova da emancipação e da autorização do incapaz, e de sua revogação, é inscrita ou averbada no Registro Público de Empresas Mercantis. O uso da nova firma cabe, conforme o caso, ao gerente, ao representante do incapaz ou a este, quando puder ser autorizado.
 
+- **Rol de legalmente impedidos e alcance da vedação**: são impedidos de exercer empresa (como empresário individual ou como administrador/sócio-gerente de sociedade) os **juízes** (LC 35/1979, art. 36), os **membros do Ministério Público** (Lei 8.625/1993, art. 44, III), os **servidores públicos federais** (Lei 8.112/1990, art. 117, X), os **militares na ativa** (Lei 6.880/1980, art. 29) e o **falido não reabilitado** (Lei 11.101/2005, art. 102). ⚠️ Esses impedidos **podem** participar de sociedade como **cotistas ou acionistas** (investidores, sem administrar); e os **emancipados** têm capacidade civil plena, podendo iniciar empresa. No alvará de continuação da empresa pelo incapaz (art. 974, § 2º), a relação dos bens particulares preexistentes funciona como **patrimônio de afetação**, blindando-os dos resultados da empresa. *(Aula 00, p. 19–23 e 41)*
 *(Código Civil, arts. 972 a 976; l.6864)*
 
 > [!quote]- Texto literal: arts. 972 a 976 (Lei 10.406/2002, texto vigente do Planalto)
@@ -2182,6 +2404,18 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > Art. 976. A prova da emancipação e da autorização do incapaz, nos casos do art. 974, e a de eventual revogação desta, serão inscritas ou averbadas no Registro Público de Empresas Mercantis.
 > Parágrafo único. O uso da nova firma caberá, conforme o caso, ao gerente; ou ao representante do incapaz; ou a este, quando puder ser autorizado.
 
+
+> [!quote]- Texto literal: arts. 1º, 3º e 4º do Código Civil (Aula 00, p. 19)
+> Art. 1º Toda pessoa é capaz de direitos e deveres na ordem civil.
+>
+> Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
+>
+> Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer:
+> I - os maiores de dezesseis e menores de dezoito anos;
+> II - os ébrios habituais e os viciados em tóxico;
+> III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
+> IV - os pródigos.
+
 > [!tip]- Lupa: o incapaz como empresário ou como sócio
 > **A ideia em uma frase:** o incapaz não abre uma empresa do zero, mas pode **continuar** uma que já existia, e pode ser **sócio** sem administrar.
 >
@@ -2194,6 +2428,9 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > **Passo a passo (sócio incapaz, art. 974, § 3º):** a Junta só registra se, ao mesmo tempo, (i) o incapaz **não administra**, (ii) o capital está **totalmente integralizado** e (iii) há **assistência** (relativamente incapaz) ou **representação** (absolutamente incapaz).
 >
 > **O erro clássico:** dizer que a autorização judicial é dispensada, que o sócio incapaz pode administrar, ou que basta integralizar parte do capital; e esquecer que a aprovação do gerente pelo juiz **não exime** o representante.
+
+> [!info]- Ponte
+> [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: o art. 117, X, da Lei 8.112/1990 proíbe o servidor de participar de gerência ou administração de sociedade privada, personificada ou não, e de exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário. [[P1 - Direito Civil#- Pessoas naturais;]]: trata da capacidade civil absoluta e relativa (arts. 3º e 4º) e da emancipação (art. 5º). [[P1 - Direito Empresarial#Falido e autofalência]]: o art. 102 da Lei 11.101/2005 inabilita o falido para exercer qualquer atividade empresarial da decretação da falência até a sentença de extinção das obrigações.
 
 ### Regime de bens e atos do empresário casado
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -2211,6 +2448,8 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 
 ⚠️ O art. 978 **dispensa** a outorga conjugal para alienar imóvel da empresa, em qualquer regime; já o art. 977 **veda** a sociedade entre cônjuges em dois regimes específicos. São regras diferentes sobre cônjuges, e cada uma tem o seu ponto de troca.
 
+- **Alcance do art. 977 ("entre si ou com terceiros")**: a vedação para os regimes de **comunhão universal** e de **separação obrigatória** impede que os dois cônjuges figurem **juntos no mesmo quadro societário** (seja uma sociedade só dos dois — "entre si" —, seja dos dois mais outras pessoas — "com terceiros"); ⚠️ **não impede** que apenas um dos cônjuges contrate sociedade com terceiros sem a participação do outro cônjuge. *(Aula 00, p. 25–26, 73 e 82)*
+- **Conferência e alienação de imóvel pelo empresário individual casado** (Enunciado 58 da II JDC): o destinatário do art. 978 é o **empresário individual casado**, que dispensa outorga conjugal para alienar ou gravar de ônus real o imóvel utilizado no exercício da empresa, <span class="g-cond">desde que exista prévia averbação de autorização conjugal à conferência do imóvel ao patrimônio empresarial</span> no Cartório de Registro de Imóveis, com averbação à margem da inscrição na Junta Comercial. *(Aula 00, p. 26, 38 e 74)*
 *(Código Civil, arts. 977 a 980-A; l.6928)*
 
 > [!quote]- Texto literal: arts. 977 a 980-A (Lei 10.406/2002, texto vigente do Planalto)
@@ -2224,6 +2463,25 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 >
 > Art. 980-A. (Revogado pela Lei nº 14.382, de 2022)
 
+
+> [!quote]- Texto literal: Enunciado 58 da II Jornada de Direito Comercial (Aula 00, p. 26 e 38)
+> II Jornada de Direito Comercial - Enunciado 58 - O empresário individual casado é o destinatário da norma do art. 978 do CCB e não depende da outorga conjugal para alienar ou gravar de ônus real o imóvel utilizado no exercício da empresa, desde que exista prévia averbação de autorização conjugal à conferência do imóvel ao patrimônio empresarial no cartório de registro de imóveis, com a consequente averbação do ato à margem de sua inscrição no registro público de empresas mercantis.
+
+> [!tip]- Lupa: contratar sociedade (art. 977) × vender imóvel da empresa (art. 978)
+> **A ideia em uma frase:** o regime de bens do casamento **importa** para dois cônjuges serem sócios juntos (art. 977), mas **não importa** para alienar ou hipotecar imóvel que já integra o patrimônio da empresa (art. 978).
+>
+> | Situação | O regime de bens importa? | Regra | Base |
+> | --- | --- | --- | --- |
+> | **Cônjuges sócios juntos** (só os dois ou ambos com terceiros) | **Sim** | **Proibido** na **comunhão universal** e na **separação obrigatória**; permitido nos demais (comunhão parcial, separação convencional e participação final nos aquestos) | art. 977 |
+> | **Um cônjuge sócio com terceiro** (sem o outro cônjuge) | **Não** | **Permitido** em qualquer regime de bens | art. 977 (Aula 00, p. 26) |
+> | **Alienar ou gravar de ônus real imóvel da empresa** | **Não** ("qualquer que seja o regime de bens") | **Dispensa outorga conjugal** (pelo Enunciado 58/CJF, exige prévia averbação da autorização conjugal quando da conferência do imóvel ao patrimônio empresarial) | art. 978 e En. 58/II JDC |
+> | **Pacto antenupcial, bens clausulados e separação judicial** | — | Devem ser arquivados e averbados também na **Junta Comercial** para valerem contra terceiros | arts. 979 e 980 |
+>
+> **O erro clássico:** trocar a regra do art. 977 pela do art. 978 — dizendo que na comunhão universal o empresário casado precisa de outorga conjugal para vender imóvel da empresa, ou que um cônjuge casado em separação obrigatória não pode ter sociedade com terceiro estranho ao casamento.
+
+> [!info]- Ponte
+> [[P1 - Direito Civil#- Direito de Família;]]: traz os regimes de bens do casamento (comunhão parcial, comunhão universal, participação final nos aquestos e separação obrigatória do art. 1.641, como para maiores de 70 anos). [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: a exigência de arquivar e averbar a separação judicial na Junta Comercial antes de opô-la a terceiros (art. 980) aplica a regra geral de oponibilidade do art. 1.154.
+
 ### Estabelecimento: conceito e negócios
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2231,6 +2489,9 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 - **Objeto unitário** (art. 1.143): o estabelecimento pode ser objeto unitário de direitos e de negócios jurídicos, translativos ou constitutivos, compatíveis com a sua natureza.
 - **Eficácia perante terceiros** (art. 1.144): o contrato de **alienação, usufruto ou arrendamento** do estabelecimento só produz efeitos quanto a terceiros depois de **averbado** à margem da inscrição do empresário ou da sociedade empresária, no Registro Público de Empresas Mercantis, e de **publicado na imprensa oficial**.
 
+- **Natureza jurídica e elementos** (CC, arts. 90 e 91): o estabelecimento é uma <mark style="background:#fff88f">**universalidade de fato**</mark> (pluralidade de bens singulares pertencentes à mesma pessoa, com destinação unitária por vontade do empresário, art. 90 — como a biblioteca ou o rebanho), não se confundindo com a **universalidade de direito** (complexo de relações jurídicas unificado por determinação da lei, art. 91 — como a **massa falida** e o **espólio**). Compõe-se de bens **materiais/corpóreos** (mercadorias, máquinas, utensílios, veículos e o imóvel usado na atividade) e **imateriais/incorpóreos** (marcas, patentes, nome empresarial, desenho industrial e o ponto comercial — STJ, REsp 633.179/MT). ⚠️ Imóvel da sociedade que **não** é utilizado no exercício da atividade empresarial (ex.: clube recreativo para funcionários) **não integra** o estabelecimento empresarial (STJ). *(2. Institutos Complementares, p. 3, 5 e 62–64)*
+- **Negócios translativos × constitutivos, aviamento e clientela**: o negócio **translativo** transfere a titularidade plena do estabelecimento (**trespasse** = venda/alienação onerosa do estabelecimento como um todo), enquanto o **constitutivo** transfere apenas o uso/fruição temporária (**arrendamento** e **usufruto**). O **aviamento** (*fundo de comércio*) e a **clientela** **não são bens** que compõem o estabelecimento, mas **atributos/qualidades** dele: o aviamento é a aptidão do complexo organizado para gerar lucros (o sobrevalor em relação à soma dos bens isolados). *(2. Institutos Complementares, p. 6 e 14)*
+- **Penhora da sede e do website** (Súmula 451/STJ e Enunciado 488/CJF): é **legítima a penhora da sede** do estabelecimento comercial (Súmula 451/STJ), e admite-se a penhora do **website** e de outros intangíveis ligados ao comércio eletrônico (Enunciado 488 da V Jornada de Direito Civil). *(2. Institutos Complementares, p. 65 e 67)*
 *(Código Civil, arts. 1.142 a 1.144; l.8680)*
 
 > [!quote]- Texto literal: arts. 1.142 a 1.144 (Lei 10.406/2002, texto vigente do Planalto)
@@ -2243,8 +2504,21 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 >
 > Art. 1.144. O contrato que tenha por objeto a alienação, o usufruto ou arrendamento do estabelecimento, só produzirá efeitos quanto a terceiros depois de averbado à margem da inscrição do empresário, ou da sociedade empresária, no Registro Público de Empresas Mercantis, e de publicado na imprensa oficial.
 
+
+> [!quote]- Texto literal: CC, arts. 90 e 91; Súmula 451 do STJ; Enunciado 488 da V Jornada de Direito Civil; STJ, REsp 633.179/MT (2. Institutos Complementares, p. 5, 62 e 65)
+> CC - Art. 90. Constitui universalidade de fato a pluralidade de bens singulares que, pertinentes à mesma pessoa, tenham destinação unitária.
+> Parágrafo único. Os bens que formam essa universalidade podem ser objeto de relações jurídicas próprias.
+>
+> Art. 91. Constitui universalidade de direito o complexo de relações jurídicas, de uma pessoa, dotadas de valor econômico.
+>
+> Súmula nº 451 do STJ - É legítima a penhora da sede do estabelecimento comercial.
+>
+> Enunciado 488 da V Jornada de Direito Civil - Admite-se a penhora do website e de outros intangíveis relacionados com o comércio eletrônico.
+>
+> STJ (REsp 633.179/MT) - (...) 3. O "estabelecimento comercial" é composto por patrimônio material e imaterial, constituindo exemplos do primeiro os bens corpóreos essenciais à exploração comercial, como mobiliários, utensílios e automóveis, e, do segundo, os bens e direitos industriais, como patente, nome empresarial, marca registrada, desenho industrial e o ponto. (...)
+
 > [!info]- Ponte
-> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: o art. 1.144 usa o mesmo registro (Junta Comercial) e a mesma ideia de ato que só vale contra terceiros depois de registrado, do art. 1.154.
+> [[P1 - Direito Empresarial#Registro: onde cada tipo se vincula e quando o ato vale contra terceiros]]: o art. 1.144 usa o mesmo registro (Junta Comercial) e a mesma ideia de ato que só vale contra terceiros depois de registrado, do art. 1.154. [[P1 - Direito Civil#2.1. CLASSIFICAÇÃO DOUTRINÁRIA]]: traz os bens coletivos (universalidade de fato, art. 90, e de direito, art. 91). [[P1 - Direito Empresarial#Inventário e balanço: critérios de avaliação]]: o art. 1.187, parágrafo único, III, trata da amortização da quantia paga a título de aviamento de estabelecimento adquirido.
 
 ### Alienação do estabelecimento: efeitos, sucessão e concorrência
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2255,6 +2529,8 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 - **Contratos** (art. 1.148): salvo disposição em contrário, a transferência importa a **sub-rogação** do adquirente nos contratos de exploração do estabelecimento que **não tenham caráter pessoal**; os terceiros podem rescindi-los em <span class="g-prazo">90 dias</span> da publicação da transferência, havendo justa causa, ressalvada a responsabilidade do alienante.
 - **Créditos** (art. 1.149): a cessão dos créditos referentes ao estabelecimento transferido produz efeito em relação aos devedores desde a **publicação** da transferência, mas o devedor de boa-fé que pagar ao cedente fica **exonerado**.
 
+- **Validade/efeitos perante terceiros × eficácia do trespasse** (arts. 1.144 e 1.145): enquanto o art. 1.144 exige **averbação na Junta Comercial e publicação na imprensa oficial** para que o negócio produza **efeitos perante terceiros**, o art. 1.145 condiciona a **eficácia** da alienação (quando não restarem ao alienante bens suficientes para solver o passivo) ao pagamento de todos os credores ou ao consentimento deles (expresso ou tácito, pelo silêncio em <span class="g-prazo">30 dias</span> da notificação). *(2. Institutos Complementares, p. 7–8)*
+- **Sucessão trabalhista, tributária e falimentar na venda do estabelecimento**: além da regra civil dos débitos contabilizados (art. 1.146: adquirente responde pelos contabilizados e alienante segue solidário por <span class="g-prazo">1 ano</span> — da **publicação** para os vencidos e do **vencimento** para os vincendos), os **débitos trabalhistas** passam à responsabilidade do sucessor (CLT, arts. 448 e 448-A); os **tributos** seguem o art. 133 do CTN (responsabilidade **integral** do adquirente se o alienante cessar a exploração, ou **subsidiária** se o alienante prosseguir ou iniciar nova atividade em <span class="g-prazo">6 meses</span>); já na **falência**, a arrematação judicial do estabelecimento é **livre de qualquer ônus e sem sucessão** do arrematante nas obrigações do devedor, inclusive tributárias e trabalhistas (Lei 11.101/2005, art. 141, II). *(2. Institutos Complementares, p. 8–10)*
 *(Código Civil, arts. 1.145 a 1.149; l.8713)*
 
 > [!quote]- Texto literal: arts. 1.145 a 1.149 (Lei 10.406/2002, texto vigente do Planalto)
@@ -2268,6 +2544,19 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > Art. 1.148. Salvo disposição em contrário, a transferência importa a sub-rogação do adquirente nos contratos estipulados para exploração do estabelecimento, se não tiverem caráter pessoal, podendo os terceiros rescindir o contrato em noventa dias a contar da publicação da transferência, se ocorrer justa causa, ressalvada, neste caso, a responsabilidade do alienante.
 >
 > Art. 1.149. A cessão dos créditos referentes ao estabelecimento transferido produzirá efeito em relação aos respectivos devedores, desde o momento da publicação da transferência, mas o devedor ficará exonerado se de boa-fé pagar ao cedente.
+
+
+> [!quote]- Texto literal: CTN, art. 133; CLT, arts. 448 e 448-A; Lei 11.101/2005, art. 141, II (2. Institutos Complementares, p. 9–10)
+> CTN - Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
+> I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
+> II - subsidiariamente com o alienante, se este prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
+>
+> CLT - Art. 448 - A mudança na propriedade ou na estrutura jurídica da empresa não afetará os contratos de trabalho dos respectivos empregados.
+>
+> Art. 448-A. Caracterizada a sucessão empresarial ou de empregadores prevista nos arts. 10 e 448 desta Consolidação, as obrigações trabalhistas, inclusive as contraídas à época em que os empregados trabalhavam para a empresa sucedida, são de responsabilidade do sucessor.
+>
+> Lei 11.101 de 2005 - Art. 141. Na alienação conjunta ou separada de ativos, inclusive da empresa ou de suas filiais, promovida sob qualquer das modalidades de que trata o art. 142:
+> (...) II – o objeto da alienação estará livre de qualquer ônus e não haverá sucessão do arrematante nas obrigações do devedor, inclusive as de natureza tributária, as derivadas da legislação do trabalho e as decorrentes de acidentes de trabalho.
 
 > [!tip]- Lupa: os prazos da venda do estabelecimento
 > **A ideia em uma frase:** vender o estabelecimento não livra o dono antigo de imediato, e a lei coloca quatro prazos diferentes em volta da venda.
@@ -2283,7 +2572,7 @@ O Livro de Direito de Empresa começa pelo **empresário**: sua caracterização
 > **O erro clássico:** dizer que o adquirente responde por **todos** os débitos (a lei diz os **regularmente contabilizados**); contar o prazo de 1 ano da **alienação**, e não da publicação ou do vencimento; trocar os prazos 30, 90 dias e 5 anos entre si; ou dizer que o arrendamento tem proibição de 5 anos (dura enquanto durar o contrato).
 
 > [!info]- Ponte
-> [[P2 - Direito Tributário#Responsabilidade Tributária]]: o art. 133 do CTN trata da responsabilidade do adquirente do estabelecimento pelos **tributos**: integral se o alienante cessar a exploração, subsidiária se ele prosseguir ou iniciar nova atividade em 6 meses; e não se aplica à alienação judicial em processo de falência. O art. 1.146 daqui é a regra civil, para as dívidas contabilizadas. [[P1 - Direito Empresarial#Ineficácia e ação revocatória]]: o art. 129, VI, da Lei 11.101 torna **ineficaz** na falência a venda do estabelecimento sem consentimento ou pagamento de todos os credores, se não restarem bens para o passivo, regra paralela ao art. 1.145. [[P1 - Direito Empresarial#Pedido e decretação da falência]]: transferir o estabelecimento sem o consentimento dos credores e sem bens suficientes é também ato de falência (art. 94, III, *c*).
+> [[P2 - Direito Tributário#Responsabilidade Tributária]]: o art. 133 do CTN trata da responsabilidade do adquirente do estabelecimento pelos **tributos**: integral se o alienante cessar a exploração, subsidiária se ele prosseguir ou iniciar nova atividade em 6 meses; e não se aplica à alienação judicial em processo de falência. O art. 1.146 daqui é a regra civil, para as dívidas contabilizadas. [[P1 - Direito Empresarial#Ineficácia e ação revocatória]]: o art. 129, VI, da Lei 11.101 torna **ineficaz** na falência a venda do estabelecimento sem consentimento ou pagamento de todos os credores, se não restarem bens para o passivo, regra paralela ao art. 1.145. [[P1 - Direito Empresarial#Pedido e decretação da falência]]: transferir o estabelecimento sem o consentimento dos credores e sem bens suficientes é também ato de falência (art. 94, III, *c*). [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: detalha o art. 133 do CTN. [[P1 - Direito Empresarial#Realização do ativo e pagamento]]: traz o art. 141, II, da Lei 11.101/2005 na falência.
 
 ## Sociedade anônima (Lei 6.404/1976)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3382,3 +3671,293 @@ Ficam **fora** desta nota, por decisão de 27/10/2026: outros regimes de descons
 
 > [!info]- Ponte
 > [[P1 - Direito Empresarial#Incidente de desconsideração da personalidade jurídica (CPC, arts. 133 a 137)]]: o incidente (arts. 133 a 137) é o caminho obrigatório de que o art. 795, § 4º, fala. [[P1 - Direito Empresarial#Sociedade simples: responsabilidade dos sócios e credores]]: o Código Civil traz o mesmo benefício de ordem para a sociedade simples (art. 1.024) e a regra da sociedade em comum (art. 990). [[P2 - Direito Tributário#Responsabilidade Tributária]]: a responsabilidade tributária de sócios e administradores (CTN, arts. 134 e 135) é outro regime, tratado na nota tributária.
+
+## Propriedade industrial (Lei 9.279/1996)
+- [ ] status [dom:: 0] [peso:: 2]
+
+A proteção constitucional à propriedade industrial (CF, art. 5º, XXIX) é regulada pela **Lei 9.279/1996 (LPI)** e executada pelo **INPI** (autarquia federal; ações de nulidade tramitam na **Justiça Federal**, art. 175 da LPI c/c art. 109, I, da CF). Os direitos de propriedade industrial são considerados **bens móveis** para todos os efeitos legais (art. 5º) e efetivam-se mediante: **concessão de patentes** (invenção e modelo de utilidade), **concessão de registro** (desenho industrial e marca) e **repressão** às falsas indicações geográficas e à concorrência desleal (art. 2º). *(Aula 04 Exercícios, p. 3, 20, 62–64 e 69–71)*
+
+### Patentes: invenção, modelo de utilidade, vigência e licenças
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Titularidade e cotitularidade** (arts. 6º e 7º): ao autor é assegurado o direito de obter a patente que lhe garanta a propriedade, presumindo-se legitimado o requerente (§ 1º). Na criação conjunta por duas ou mais pessoas, a patente pode ser requerida por <mark style="background:#fff88f">todas ou qualquer delas</mark>, mediante nomeação e qualificação das demais (art. 6º, § 3º). ⚠️ Se dois autores realizarem a mesma invenção de forma independente, o direito cabe a quem provar o <span class="g-cond">depósito mais antigo</span>, independentemente da data da criação (**princípio da anterioridade do depósito**, art. 7º). *(Aula 04 Exercícios, p. 5–6, 13 e 55)*
+- **Invenção × Modelo de Utilidade (MU)** (arts. 8º, 9º, 13 e 14): a **invenção** exige <span class="g-cond">novidade, atividade inventiva e aplicação industrial</span> (art. 8º), sendo dotada de **atividade inventiva** sempre que, para um técnico no assunto, **não decorra de maneira evidente ou óbvia** do estado da técnica (art. 13). O **modelo de utilidade** é o <mark style="background:#fff88f">objeto de uso prático</mark> (ou parte deste), suscetível de aplicação industrial, com **nova forma ou disposição**, envolvendo **ato inventivo**, que resulte em <span class="g-cond">melhoria funcional no seu uso ou em sua fabricação</span> (art. 9º); há **ato inventivo** quando não decorre de maneira **comum ou vulgar** do estado da técnica (art. 14). O pedido de invenção deve se referir a uma única invenção ou grupo inter-relacionado num único conceito inventivo (art. 22). *(Aula 04 Exercícios, p. 9, 19, 54 e 58)*
+- **O que não é invenção/MU (art. 10) × O que não é patenteável (art. 18)**: o art. 10 exclui do próprio conceito de invenção/MU descobertas, teorias científicas, métodos matemáticos, concepções abstratas, métodos comerciais/contábeis/financeiros/educativos, obras literárias/artísticas, **programas de computador em si**, regras de jogo, técnicas operatórias/cirúrgicas ou terapêuticas no corpo humano ou animal e seres vivos ou materiais biológicos naturais. Já o art. 18 veda a patente por política legislativa, proibindo patentear o todo ou parte de seres vivos, <span class="g-cond">exceto os **micro-organismos transgênicos**</span> que atendam aos três requisitos do art. 8º (novidade, atividade inventiva e aplicação industrial) e **não sejam mera descoberta** (inc. III e parágrafo único). *(Aula 04 Exercícios, p. 11–12 e 15)*
+- **Prioridade, carta-patente, vigência e proteção** (arts. 16, 38 a 40, 42 e 44): pedido depositado em país com acordo tem direito de prioridade (art. 16). Deferido o pedido e paga a retribuição, expede-se a **carta-patente** (arts. 38 e 39). Prazo de vigência contado da <span class="g-prazo">data do depósito</span>: invenção por <span class="g-prazo">20 anos</span> e modelo de utilidade por <span class="g-prazo">15 anos</span> (art. 40). O titular pode impedir terceiros de produzir, usar, vender ou importar o produto ou processo patenteado (art. 42) e obter **indenização por exploração indevida**, inclusive no período entre a **publicação do pedido e a concessão da patente** (art. 44). A ação de nulidade pode ser proposta **a qualquer tempo da vigência** da patente pelo INPI ou por qualquer legítimo interessado (art. 56). *(Aula 04 Exercícios, p. 9, 13–14, 17, 20–21 e 56–58)*
+- **Cessão, licença voluntária e licença compulsória** (arts. 58 a 62, 68, 71 e 72): o pedido ou a patente (indivisíveis) podem ser cedidos total ou parcialmente, produzindo as anotações e a averbação do contrato de licença efeitos perante terceiros a partir da **publicação** (para mera prova de uso, a licença dispensa averbação, art. 62, § 2º). A **licença compulsória** (sempre **sem exclusividade** e **vedado o sublicenciamento**, art. 72) cabe por decisão administrativa ou judicial quando o titular exercer os direitos de forma abusiva, praticar **abuso de poder econômico**, não explorar o objeto no Brasil ou quando a comercialização não satisfizer o mercado (art. 68). Nos casos de **emergência nacional ou internacional**, **interesse público** ou **estado de calamidade pública nacional**, pode ser concedida <span class="g-cond">de ofício, temporária e não exclusiva</span>, sem prejuízo dos direitos do titular, se este ou seu licenciado não atender à necessidade (art. 71, redação da Lei 14.200/2021). *(Aula 04 Exercícios, p. 4–5, 10, 16, 18 e 67–68)*
+- **Extinção, caducidade e invenção de empregado** (arts. 78, 80, 88 e 90): a patente extingue-se (caindo em **domínio público**) pela expiração do prazo, renúncia (ressalvados terceiros), **caducidade**, falta de retribuição anual ou falta de procurador no Brasil para domiciliado no exterior (art. 78 c/c art. 217). Caduca a patente, de ofício ou a requerimento, se decorridos <span class="g-prazo">2 anos</span> da concessão da **primeira licença compulsória** sem sanar o abuso ou desuso (art. 80). Pertence **exclusivamente ao empregador** a invenção/MU decorrente de contrato de trabalho executado no Brasil que tenha por objeto pesquisa ou atividade inventiva (art. 88), e **exclusivamente ao empregado** quando desvinculada do contrato e **sem uso de recursos, meios, dados, materiais ou equipamentos** do empregador (art. 90). *(Aula 04 Exercícios, p. 17, 20–21 e 24)*
+
+> [!quote]- Texto literal: CF, art. 5º, XXIX; Lei 9.279/1996, arts. 1º, 2º, 5º a 10, 13, 14, 16, 18, 22, 38 a 40, 42, 44, 56, 58 a 62, 68, 71, 72, 78, 80, 88 e 90 (Aula 04 Exercícios, p. 3, 5–6, 9–21, 54–58 e 62–71)
+> CF - Art. 5º (...) XXIX — a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;
+>
+> LPI - Art. 1º Esta Lei regula direitos e obrigações relativos à propriedade industrial.
+>
+> Art. 2º A proteção dos direitos relativos à propriedade industrial, considerado o seu interesse social e o desenvolvimento tecnológico e econômico do País, efetua-se mediante:
+> I - concessão de patentes de invenção e de modelo de utilidade;
+> II - concessão de registro de desenho industrial;
+> III - concessão de registro de marca;
+> IV - repressão às falsas indicações geográficas; e
+> V - repressão à concorrência desleal.
+>
+> Art. 5º Consideram-se bens móveis, para os efeitos legais, os direitos de propriedade industrial.
+>
+> Art. 6º Ao autor de invenção ou modelo de utilidade será assegurado o direito de obter a patente que lhe garanta a propriedade, nas condições estabelecidas nesta Lei.
+> § 1º Salvo prova em contrário, presume-se o requerente legitimado a obter a patente.
+> § 2º A patente poderá ser requerida em nome próprio, pelos herdeiros ou sucessores do autor, pelo cessionário ou por aquele a quem a lei ou o contrato de trabalho ou de prestação de serviços determinar que pertença a titularidade.
+> § 3° Quando se tratar de invenção ou de modelo de utilidade realizado conjuntamente por duas ou mais pessoas, a patente poderá ser requerida por todas ou qualquer delas, mediante nomeação e qualificação das demais, para ressalva dos respectivos direitos.
+>
+> Art. 7º Se dois ou mais autores tiverem realizado a mesma invenção ou modelo de utilidade, de forma independente, o direito de obter patente será assegurado àquele que provar o depósito mais antigo, independentemente das datas de invenção ou criação.
+>
+> Art. 8° É patenteável a invenção que atenda aos requisitos de novidade, atividade inventiva e aplicação industrial.
+>
+> Art. 9º É patenteável como modelo de utilidade o objeto de uso prático, ou parte deste, suscetível de aplicação industrial, que apresente nova forma ou disposição, envolvendo ato inventivo, que resulte em melhoria funcional no seu uso ou em sua fabricação.
+>
+> Art. 10. Não se considera invenção nem modelo de utilidade:
+> I - descobertas, teorias científicas e métodos matemáticos;
+> II - concepções puramente abstratas;
+> III - esquemas, planos, princípios ou métodos comerciais, contábeis, financeiros, educativos, publicitários, de sorteio e de fiscalização;
+> IV - as obras literárias, arquitetônicas, artísticas e científicas ou qualquer criação estética;
+> V - programas de computador em si;
+> VI - apresentação de informações;
+> VII - regras de jogo;
+> VIII - técnicas e métodos operatórios ou cirúrgicos, bem como métodos terapêuticos ou de diagnóstico, para aplicação no corpo humano ou animal; e
+> IX - o todo ou parte de seres vivos naturais e materiais biológicos encontrados na natureza, ou ainda que dela isolados, inclusive o genoma ou germoplasma de qualquer ser vivo natural e os processos biológicos naturais.
+>
+> Art. 13. A invenção é dotada de atividade inventiva sempre que, para um técnico no assunto, não decorra de maneira evidente ou óbvia do estado da técnica.
+>
+> Art. 14. O modelo de utilidade é dotado de ato inventivo sempre que, para um técnico no assunto, não decorra de maneira comum ou vulgar do estado da técnica.
+>
+> Art. 16. Ao pedido de patente depositado em país que mantenha acordo com o Brasil, ou em organização internacional, que produza efeito de depósito nacional, será assegurado direito de prioridade, nos prazos estabelecidos no acordo, não sendo o depósito invalidado nem prejudicado por fatos ocorridos nesses prazos.
+>
+> Art. 18. Não são patenteáveis: (...)
+> III - o todo ou parte dos seres vivos, exceto os microorganismos transgênicos que atendam aos três requisitos de patenteabilidade - novidade, atividade inventiva e aplicação industrial - previstos no art. 8º e que não sejam mera descoberta.
+> Parágrafo único. Para os fins desta Lei, microorganismos transgênicos são organismos, exceto o todo ou parte de plantas ou de animais, que expressem, mediante intervenção humana direta em sua composição genética, uma característica normalmente não alcançável pela espécie em condições naturais.
+>
+> Art. 22. O pedido de patente de invenção terá de se referir a uma única invenção ou a um grupo de invenções inter-relacionadas de maneira a compreenderem um único conceito inventivo.
+>
+> Art. 38. A patente será concedida depois de deferido o pedido, e comprovado o pagamento da retribuição correspondente, expedindo-se a respectiva carta-patente.
+>
+> Art. 39. Da carta-patente deverão constar o número, o título e a natureza respectivos, o nome do inventor, observado o disposto no § 4º do art. 6º, a qualificação e o domicílio do titular, o prazo de vigência, o relatório descritivo, as reivindicações e os desenhos, bem como os dados relativos à prioridade.
+>
+> Art. 40. A patente de invenção vigorará pelo prazo de 20 (vinte) anos e a de modelo de utilidade pelo prazo 15 (quinze) anos contados da data de depósito.
+>
+> Art. 42. A patente confere ao seu titular o direito de impedir terceiro, sem o seu consentimento, de produzir, usar, colocar à venda, vender ou importar com estes propósitos:
+> I - produto objeto de patente;
+> II - processo ou produto obtido diretamente por processo patenteado.
+>
+> Art. 44. Ao titular da patente é assegurado o direito de obter indenização pela exploração indevida de seu objeto, inclusive em relação à exploração ocorrida entre a data da publicação do pedido e a da concessão da patente.
+> § 3º O direito de obter indenização por exploração indevida, inclusive com relação ao período anterior à concessão da patente, está limitado ao conteúdo do seu objeto, na forma do art. 41.
+>
+> Art. 56. A ação de nulidade poderá ser proposta a qualquer tempo da vigência da patente, pelo INPI ou por qualquer pessoa com legítimo interesse.
+>
+> Art. 58. O pedido de patente ou a patente, ambos de conteúdo indivisível, poderão ser cedidos, total ou parcialmente.
+>
+> Art. 59. O INPI fará as seguintes anotações:
+> I - da cessão, fazendo constar a qualificação completa do cessionário;
+> II - de qualquer limitação ou ônus que recaia sobre o pedido ou a patente; e
+> III - das alterações de nome, sede ou endereço do depositante ou titular.
+>
+> Art. 60. As anotações produzirão efeito em relação a terceiros a partir da data de sua publicação.
+>
+> Art. 61. O titular de patente ou o depositante poderá celebrar contrato de licença para exploração.
+>
+> Art. 62. O contrato de licença deverá ser averbado no INPI para que produza efeitos em relação a terceiros.
+> § 1º A averbação produzirá efeitos em relação a terceiros a partir da data de sua publicação.
+> § 2º Para efeito de validade de prova de uso, o contrato de licença não precisará estar averbado no INPI.
+>
+> Art. 68. O titular ficará sujeito a ter a patente licenciada compulsoriamente se exercer os direitos dela decorrentes de forma abusiva, ou por meio dela praticar abuso de poder econômico, comprovado nos termos da lei, por decisão administrativa ou judicial.
+> § 1º Ensejam, igualmente, licença compulsória:
+> I - a não exploração do objeto da patente no território brasileiro por falta de fabricação ou fabricação incompleta do produto, ou, ainda, a falta de uso integral do processo patenteado, ressalvados os casos de inviabilidade econômica, quando será admitida a importação; ou
+> II - a comercialização que não satisfizer às necessidades do mercado.
+>
+> Art. 71. Nos casos de emergência nacional ou internacional ou de interesse público declarados em lei ou em ato do Poder Executivo federal, ou de reconhecimento de estado de calamidade pública de âmbito nacional pelo Congresso Nacional, poderá ser concedida licença compulsória, de ofício, temporária e não exclusiva, para a exploração da patente ou do pedido de patente, sem prejuízo dos direitos do respectivo titular, desde que seu titular ou seu licenciado não atenda a essa necessidade. (Redação dada pela Lei nº 14.200, de 2021)
+>
+> Art. 72. As licenças compulsórias serão sempre concedidas sem exclusividade, não se admitindo o sublicenciamento.
+>
+> Art. 78. A patente extingue-se:
+> I - pela expiração do prazo de vigência;
+> II - pela renúncia de seu titular, ressalvado o direito de terceiros;
+> III - pela caducidade;
+> IV - pela falta de pagamento da retribuição anual, nos prazos previstos no § 2º do art. 84 e no art. 87; e
+> V - pela inobservância do disposto no art. 217.
+> Parágrafo único. Extinta a patente, o seu objeto cai em domínio público.
+>
+> Art. 80. Caducará a patente, de ofício ou a requerimento de qualquer pessoa com legítimo interesse, se, decorridos 2 (dois) anos da concessão da primeira licença compulsória, esse prazo não tiver sido suficiente para prevenir ou sanar o abuso ou desuso, salvo motivos justificáveis.
+>
+> Art. 88. A invenção e o modelo de utilidade pertencem exclusivamente ao empregador quando decorrerem de contrato de trabalho cuja execução ocorra no Brasil e que tenha por objeto a pesquisa ou a atividade inventiva, ou resulte esta da natureza dos serviços para os quais foi o empregado contratado.
+>
+> Art. 90. Pertencerá exclusivamente ao empregado a invenção ou o modelo de utilidade por ele desenvolvido, desde que desvinculado do contrato de trabalho e não decorrente da utilização de recursos, meios, dados, materiais, instalações ou equipamentos do empregador.
+
+> [!tip]- Lupa: Invenção × Modelo de Utilidade e o que entra na patente
+> **A ideia em uma frase:** a invenção cria uma solução técnica nova (não evidente), enquanto o modelo de utilidade dá uma nova forma a um objeto prático já existente para melhorar sua função (não comum ou vulgar).
+>
+> | Critério | Patente de Invenção | Modelo de Utilidade (MU) |
+> | --- | --- | --- |
+> | Objeto | Produto ou processo novo | Objeto de uso prático (ou parte) com **nova forma ou disposição** que traga **melhoria funcional** (art. 9º) |
+> | Requisito inventivo | **Atividade inventiva**: não decorre de maneira **evidente ou óbvia** do estado da técnica (art. 13) | **Ato inventivo**: não decorre de maneira **comum ou vulgar** do estado da técnica (art. 14) |
+> | Vigência | **20 anos** contados da data do **depósito** (art. 40) | **15 anos** contados da data do **depósito** (art. 40) |
+> | Título expedido | **Carta-patente** (art. 38) | **Carta-patente** (art. 38) |
+>
+> **O erro clássico:** (a) trocar os adjetivos do art. 13 (**evidente ou óbvia**, da invenção) pelos do art. 14 (**comum ou vulgar**, do modelo de utilidade); (b) contar os prazos de 20 e 15 anos a partir da **concessão** (contam-se do **depósito**); (c) dizer que na coautoria todos precisam requerer juntos (qualquer um pode requerer, nomeando os demais, art. 6º, § 3º); (d) dizer que nenhum ser vivo é patenteável (os **micro-organismos transgênicos** que atendam ao art. 8º e não sejam mera descoberta são patenteáveis, art. 18, III).
+
+> [!info]- Ponte
+> [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o inciso XXIX do art. 5º da CF assegura privilégio temporário para inventos industriais e proteção às criações industriais, marcas e nomes de empresas. [[P2 - CASP#- Intangível]]: patentes e licenças compõem os ativos intangíveis da contabilidade. [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]]: patentes são o exemplo clássico de barreira legal à entrada em estruturas de mercado.
+
+### Desenho industrial, marcas e indicações geográficas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Desenho industrial (DI)** (arts. 95, 97, 98, 100, 106, 108, 111, 112 e 119): é a **forma plástica ornamental** de um objeto ou o **conjunto ornamental de linhas e cores** aplicável a um produto, proporcionando resultado visual **novo e original** na sua configuração externa e que possa servir de **tipo de fabricação industrial** (art. 95). É original quando resulta configuração visual distintiva em relação a objetos anteriores, ainda que pela **combinação de elementos conhecidos** (art. 97). ⚠️ **Não é DI**: obra de caráter **puramente artístico** (art. 98); e **não é registrável** o que for contrário à moral/bons costumes ou a **forma necessária comum ou vulgar** ou determinada essencialmente por **considerações técnicas ou funcionais** (art. 100). O pedido é **automaticamente publicado e simultaneamente concedido**, sem exame prévio de mérito quanto a novidade e originalidade, podendo o titular pedir esse exame a qualquer tempo ao INPI (arts. 106 e 111). Vigora por <span class="g-prazo">10 anos</span> contados do **depósito**, prorrogável por <span class="g-prazo">3 períodos sucessivos de 5 anos</span> (total máximo de **25 anos**, art. 108). *(Aula 04 Exercícios, p. 11, 23–28 e 68)*
+- **Marca — conceito e espécies** (arts. 122 e 123): são registráveis como marca os <mark style="background:#fff88f">sinais distintivos **visualmente perceptíveis**</mark>, não compreendidos nas proibições legais (art. 122 — ⚠️ o Brasil **não admite** marcas sonoras, olfativas ou gustativas). Quanto à finalidade (art. 123): **I — marca de produto ou serviço** (distingue de outro idêntico, semelhante ou afim, de origem diversa); **II — marca de certificação** (atesta a **conformidade** com normas ou especificações técnicas de qualidade, natureza, material ou metodologia; só pode ser requerida por pessoa **sem interesse comercial ou industrial direto** no produto/serviço atestado, art. 128, § 3º); **III — marca coletiva** (identifica produtos/serviços provindos de **membros de uma determinada entidade** representativa de coletividade, art. 128, § 2º). O uso da marca coletiva e da de certificação **independe de licença**, bastando autorização no regulamento de utilização (art. 150), e seu registro extingue-se se a entidade deixar de existir ou se usada fora do regulamento (art. 151). *(Aula 04 Exercícios, p. 4, 6–7, 29–30, 33–36, 44–46, 65–66 e 76–77)*
+- **Sinais não registráveis como marca** (art. 124): brasão, armas, medalha, bandeira e **monumento oficiais** (I); letra, algarismo e data isoladamente, salvo suficiente forma distintiva (II); sigla de **órgão público** quando não requerido por ele próprio (IV); elemento de **título de estabelecimento ou nome de empresa** de terceiros que cause confusão (V); sinal **genérico, necessário, comum, vulgar ou descritivo** salvo forma distintiva (VI); expressão usada **apenas como meio de propaganda** (VII); **cores** e suas denominações, salvo combinadas de modo peculiar e distintivo (VIII); **indicação geográfica** (IX); nome civil, assinatura, patronímico, imagem ou pseudônimo/apelido notório sem consentimento (XV e XVI); obra protegida por **direito autoral** sem consentimento (XVII); termo técnico (XVIII); reprodução ou imitação de marca alheia registrada no mesmo ramo (XIX); dualidade de marcas de um só titular para o mesmo produto/serviço salvo suficiente distinção (XX); forma necessária/funcional ou protegida por desenho industrial de terceiro (XXI e XXII). *(Aula 04 Exercícios, p. 31–32, 41–43 e 72)*
+- **Marca de alto renome × Marca notoriamente conhecida** (arts. 125 e 126): à marca **registrada no Brasil** considerada de <span class="g-comp">alto renome</span> (reconhecida pelo INPI, não pelo Judiciário) é assegurada proteção especial <mark style="background:#fff88f">em **todos os ramos de atividade**</mark> (afasta o princípio da especialidade, art. 125). Já a marca <span class="g-comp">notoriamente conhecida</span> **em seu ramo de atividade** (art. 6º *bis* da Convenção da União de Paris) goza de proteção especial no seu ramo (inclusive para marcas de serviço, § 1º), <mark style="background:#fff88f">**independentemente** de estar previamente depositada ou registrada no Brasil</mark>, podendo o INPI indeferir de ofício pedido que a imite (art. 126). *(Aula 04 Exercícios, p. 8, 22, 47–50, 65–66, 74 e 76)*
+- **Aquisição, precedência, direitos, procedimento e nulidade da marca** (arts. 128 a 132, 139, 140, 155, 157, 158, 160 e 167): a propriedade adquire-se pelo **registro validamente expedido** (sistema atributivo), com uso exclusivo em todo o território nacional (art. 129). ⚠️ Tem **direito de precedência** ao registro quem, de boa-fé, usava no País há pelo menos <span class="g-prazo">6 meses</span> marca idêntica ou semelhante (art. 129, § 1º). O titular pode ceder, licenciar (averbado no INPI para valer contra terceiros, arts. 139 e 140) e zelar pela integridade (art. 130), mas **não pode impedir** comerciantes/distribuidores de usar seus sinais próprios na comercialização, **fabricantes de acessórios** de indicar a destinação do produto com lealdade concorrencial, a livre circulação após colocação no mercado interno (**exaustão**) ou a citação em obra/discurso sem cunho comercial (art. 132). No procedimento: cada pedido refere-se a **um único sinal distintivo** (art. 155); falhas formais com dados mínimos são sanáveis em <span class="g-prazo">5 dias</span> (art. 157); publicado o pedido, correm <span class="g-prazo">60 dias</span> para **oposição** e <span class="g-prazo">60 dias</span> para manifestação ou comprovação de depósito nos casos do art. 124, XXIII, ou art. 126 (art. 158). A declaração de nulidade (tal como no DI, art. 112, § 1º) produz efeito **retroativo** (*ex tunc*) a partir da **data do depósito** (art. 167). *(Aula 04 Exercícios, p. 22–23, 34–41, 50–53 e 75)*
+- **Indicações geográficas e procurador no País** (arts. 176 a 178, 182 e 217): dividem-se em **indicação de procedência** (nome geográfico que se tornou **conhecido como centro** de extração, produção ou fabricação, sem exigir vínculo qualitativo com o meio — art. 177) e **denominação de origem** (produto ou serviço cujas **qualidades ou características se devam exclusiva ou essencialmente ao meio geográfico**, incluídos fatores naturais e humanos — art. 178). O uso é restrito aos produtores e prestadores estabelecidos no local (art. 182). Pessoa domiciliada no exterior deve manter **procurador domiciliado no Brasil** com poderes para representá-la e receber citações (art. 217). *(Aula 04 Exercícios, p. 8, 24 e 59–61)*
+
+> [!quote]- Texto literal: arts. 95, 97, 98, 100, 106, 108, 111, 112, 119, 122 a 126, 128 a 130, 132, 139, 140, 148, 150, 151, 155, 157, 158, 160, 167, 175 a 178, 182 e 217 (Lei 9.279/1996, Aula 04 Exercícios, p. 4, 6–8, 11, 22–53, 59–61, 64–68 e 72–77)
+> Art. 95. Considera-se desenho industrial a forma plástica ornamental de um objeto ou o conjunto ornamental de linhas e cores que possa ser aplicado a um produto, proporcionando resultado visual novo e original na sua configuração externa e que possa servir de tipo de fabricação industrial.
+>
+> Art. 97. O desenho industrial é considerado original quando dele resulte uma configuração visual distintiva, em relação a outros objetos anteriores.
+> Parágrafo único. O resultado visual original poderá ser decorrente da combinação de elementos conhecidos.
+>
+> Art. 98. Não se considera desenho industrial qualquer obra de caráter puramente artístico.
+>
+> Art. 100. Não é registrável como desenho industrial:
+> I - o que for contrário à moral e aos bons costumes ou que ofenda a honra ou imagem de pessoas, ou atente contra liberdade de consciência, crença, culto religioso ou idéia e sentimentos dignos de respeito e veneração;
+> II - a forma necessária comum ou vulgar do objeto ou, ainda, aquela determinada essencialmente por considerações técnicas ou funcionais.
+>
+> Art. 106. Depositado o pedido de registro de desenho industrial e observado o disposto nos arts. 100, 101 e 104, será automaticamente publicado e simultaneamente concedido o registro, expedindo-se o respectivo certificado.
+>
+> Art. 108. O registro vigorará pelo prazo de 10 (dez) anos contados da data do depósito, prorrogável por 3 (três) períodos sucessivos de 5 (cinco) anos cada.
+> § 1º O pedido de prorrogação deverá ser formulado durante o último ano de vigência do registro, instruído com o comprovante do pagamento da respectiva retribuição.
+>
+> Art. 111. O titular do desenho industrial poderá requerer o exame do objeto do registro, a qualquer tempo da vigência, quanto aos aspectos de novidade e de originalidade.
+> Parágrafo único. O INPI emitirá parecer de mérito, que, se concluir pela ausência de pelo menos um dos requisitos definidos nos arts. 95 a 98, servirá de fundamento para instauração de ofício de processo de nulidade do registro.
+>
+> Art. 112. É nulo o registro concedido em desacordo com as disposições desta Lei.
+> § 1º A nulidade do registro produzirá efeitos a partir da data do depósito do pedido.
+>
+> Art. 119. O registro extingue-se:
+> I - pela expiração do prazo de vigência;
+> II - pela renúncia de seu titular, ressalvado o direito de terceiros;
+> III - pela falta de pagamento da retribuição prevista nos arts. 108 e 120; ou
+> IV - pela inobservância do disposto no art. 217.
+>
+> Art. 122. São suscetíveis de registro como marca os sinais distintivos visualmente perceptíveis, não compreendidos nas proibições legais.
+>
+> Art. 123. Para os efeitos desta Lei, considera-se:
+> I - marca de produto ou serviço: aquela usada para distinguir produto ou serviço de outro idêntico, semelhante ou afim, de origem diversa;
+> II - marca de certificação: aquela usada para atestar a conformidade de um produto ou serviço com determinadas normas ou especificações técnicas, notadamente quanto à qualidade, natureza, material utilizado e metodologia empregada; e
+> III - marca coletiva: aquela usada para identificar produtos ou serviços provindos de membros de uma determinada entidade.
+>
+> Art. 124. Não são registráveis como marca:
+> I - brasão, armas, medalha, bandeira, emblema, distintivo e monumento oficiais, públicos, nacionais, estrangeiros ou internacionais, bem como a respectiva designação, figura ou imitação;
+> II - letra, algarismo e data, isoladamente, salvo quando revestidos de suficiente forma distintiva;
+> III - expressão, figura, desenho ou qualquer outro sinal contrário à moral e aos bons costumes ou que ofenda a honra ou imagem de pessoas ou atente contra liberdade de consciência, crença, culto religioso ou idéia e sentimento dignos de respeito e veneração;
+> IV - designação ou sigla de entidade ou órgão público, quando não requerido o registro pela própria entidade ou órgão público;
+> V - reprodução ou imitação de elemento característico ou diferenciador de título de estabelecimento ou nome de empresa de terceiros, suscetível de causar confusão ou associação com estes sinais distintivos;
+> VI - sinal de caráter genérico, necessário, comum, vulgar ou simplesmente descritivo, quando tiver relação com o produto ou serviço a distinguir, ou aquele empregado comumente para designar uma característica do produto ou serviço, quanto à natureza, nacionalidade, peso, valor, qualidade e época de produção ou de prestação do serviço, salvo quando revestidos de suficiente forma distintiva;
+> VII - sinal ou expressão empregada apenas como meio de propaganda;
+> VIII - cores e suas denominações, salvo se dispostas ou combinadas de modo peculiar e distintivo;
+> IX - indicação geográfica, sua imitação suscetível de causar confusão ou sinal que possa falsamente induzir indicação geográfica;
+> X - sinal que induza a falsa indicação quanto à origem, procedência, natureza, qualidade ou utilidade do produto ou serviço a que a marca se destina;
+> XI - reprodução ou imitação de cunho oficial, regularmente adotada para garantia de padrão de qualquer gênero ou natureza;
+> XII - reprodução ou imitação de sinal que tenha sido registrado como marca coletiva ou de certificação por terceiro, observado o disposto no art. 154;
+> XIII - nome, prêmio ou símbolo de evento esportivo, artístico, cultural, social, político, econômico ou técnico, oficial ou oficialmente reconhecido, bem como a imitação suscetível de criar confusão, salvo quando autorizados pela autoridade competente ou entidade promotora do evento;
+> XIV - reprodução ou imitação de título, apólice, moeda e cédula da União, dos Estados, do Distrito Federal, dos Territórios, dos Municípios, ou de país;
+> XV - nome civil ou sua assinatura, nome de família ou patronímico e imagem de terceiros, salvo com consentimento do titular, herdeiros ou sucessores;
+> XVI - pseudônimo ou apelido notoriamente conhecidos, nome artístico singular ou coletivo, salvo com consentimento do titular, herdeiros ou sucessores;
+> XVII - obra literária, artística ou científica, assim como os títulos que estejam protegidos pelo direito autoral e sejam suscetíveis de causar confusão ou associação, salvo com consentimento do autor ou titular;
+> XVIII - termo técnico usado na indústria, na ciência e na arte, que tenha relação com o produto ou serviço a distinguir;
+> XIX - reprodução ou imitação, no todo ou em parte, ainda que com acréscimo, de marca alheia registrada, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, suscetível de causar confusão ou associação com marca alheia;
+> XX - dualidade de marcas de um só titular para o mesmo produto ou serviço, salvo quando, no caso de marcas de mesma natureza, se revestirem de suficiente forma distintiva;
+> XXI - a forma necessária, comum ou vulgar do produto ou de acondicionamento, ou, ainda, aquela que não possa ser dissociada de efeito técnico;
+> XXII - objeto que estiver protegido por registro de desenho industrial de terceiro; e
+> XXIII - sinal que imite ou reproduza, no todo ou em parte, marca que o requerente evidentemente não poderia desconhecer em razão de sua atividade, cujo titular seja sediado ou domiciliado em território nacional ou em país com o qual o Brasil mantenha acordo ou que assegure reciprocidade de tratamento, se a marca se destinar a distinguir produto ou serviço idêntico, semelhante ou afim, suscetível de causar confusão ou associação com aquela marca alheia.
+>
+> Art. 125. À marca registrada no Brasil considerada de alto renome será assegurada proteção especial, em todos os ramos de atividade.
+>
+> Art. 126. A marca notoriamente conhecida em seu ramo de atividade nos termos do art. 6º bis (I), da Convenção da União de Paris para Proteção da Propriedade Industrial, goza de proteção especial, independentemente de estar previamente depositada ou registrada no Brasil.
+> § 1º A proteção de que trata este artigo aplica-se também às marcas de serviço.
+> § 2º O INPI poderá indeferir de ofício pedido de registro de marca que reproduza ou imite, no todo ou em parte, marca notoriamente conhecida.
+>
+> Art. 128. Podem requerer registro de marca as pessoas físicas ou jurídicas de direito público ou de direito privado.
+> § 1º As pessoas de direito privado só podem requerer registro de marca relativo à atividade que exerçam efetiva e licitamente, de modo direto ou através de empresas que controlem direta ou indiretamente, declarando, no próprio requerimento, esta condição, sob as penas da lei.
+> § 2º O registro de marca coletiva só poderá ser requerido por pessoa jurídica representativa de coletividade, a qual poderá exercer atividade distinta da de seus membros.
+> § 3º O registro da marca de certificação só poderá ser requerido por pessoa sem interesse comercial ou industrial direto no produto ou serviço atestado.
+> § 4º A reivindicação de prioridade não isenta o pedido da aplicação dos dispositivos constantes deste Título.
+>
+> Art. 129. A propriedade da marca adquire-se pelo registro validamente expedido, conforme as disposições desta Lei, sendo assegurado ao titular seu uso exclusivo em todo o território nacional, observado quanto às marcas coletivas e de certificação o disposto nos arts. 147 e 148.
+> § 1º Toda pessoa que, de boa fé, na data da prioridade ou depósito, usava no País, há pelo menos 6 (seis) meses, marca idêntica ou semelhante, para distinguir ou certificar produto ou serviço idêntico, semelhante ou afim, terá direito de precedência ao registro.
+> § 2º O direito de precedência somente poderá ser cedido juntamente com o negócio da empresa, ou parte deste, que tenha direta relação com o uso da marca, por alienação ou arrendamento.
+>
+> Art. 130. Ao titular da marca ou ao depositante é ainda assegurado o direito de:
+> I - ceder seu registro ou pedido de registro;
+> II - licenciar seu uso;
+> III - zelar pela sua integridade material ou reputação.
+>
+> Art. 132. O titular da marca não poderá:
+> I - impedir que comerciantes ou distribuidores utilizem sinais distintivos que lhes são próprios, juntamente com a marca do produto, na sua promoção e comercialização;
+> II - impedir que fabricantes de acessórios utilizem a marca para indicar a destinação do produto, desde que obedecidas as práticas leais de concorrência;
+> III - impedir a livre circulação de produto colocado no mercado interno, por si ou por outrem com seu consentimento, ressalvado o disposto nos §§ 3º e 4º do art. 68; e
+> IV - impedir a citação da marca em discurso, obra científica ou literária ou qualquer outra publicação, desde que sem conotação comercial e sem prejuízo para seu caráter distintivo.
+>
+> Art. 139. O titular de registro ou o depositante de pedido de registro poderá celebrar contrato de licença para uso da marca, sem prejuízo de seu direito de exercer controle efetivo sobre as especificações, natureza e qualidade dos respectivos produtos ou serviços.
+>
+> Art. 140. O contrato de licença deverá ser averbado no INPI para que produza efeitos em relação a terceiros.
+> § 1º A averbação produzirá efeitos em relação a terceiros a partir da data de sua publicação.
+>
+> Art. 148. O pedido de registro da marca de certificação conterá:
+> I - as características do produto ou serviço objeto de certificação; e
+> II - as medidas de controle que serão adotadas pelo titular.
+>
+> Art. 150. O uso da marca independe de licença, bastando sua autorização no regulamento de utilização.
+>
+> Art. 151. Além das causas de extinção estabelecidas no art. 142, o registro da marca coletiva e de certificação extingue-se quando:
+> I - a entidade deixar de existir; ou
+> II - a marca for utilizada em condições outras que não aquelas previstas no regulamento de utilização.
+>
+> Art. 155. O pedido deverá referir-se a um único sinal distintivo e, nas condições estabelecidas pelo INPI, conterá:
+> I - requerimento;
+> II - etiquetas, quando for o caso; e
+> III - comprovante do pagamento da retribuição relativa ao depósito.
+>
+> Art. 157. O pedido que não atender formalmente ao disposto no art. 155, mas que contiver dados suficientes relativos ao depositante, sinal marcário e classe, poderá ser entregue, mediante recibo datado, ao INPI, que estabelecerá as exigências a serem cumpridas pelo depositante, em 5 (cinco) dias, sob pena de ser considerado inexistente.
+> Parágrafo único. Cumpridas as exigências, o depósito será considerado como efetuado na data da apresentação do pedido.
+>
+> Art. 158. Protocolizado, o pedido será publicado para apresentação de oposição no prazo de 60 (sessenta) dias.
+> § 1º O depositante será intimado da oposição, podendo se manifestar no prazo de 60 (sessenta) dias.
+> § 2º Não se conhecerá da oposição, nulidade administrativa ou de ação de nulidade se, fundamentada no inciso XXIII do art. 124 ou no art. 126, não se comprovar, no prazo de 60 (sessenta) dias após a interposição, o depósito do pedido de registro da marca na forma desta Lei.
+>
+> Art. 160. Concluído o exame, será proferida decisão, deferindo ou indeferindo o pedido de registro.
+>
+> Art. 167. A declaração de nulidade produzirá efeito a partir da data do depósito do pedido.
+>
+> Art. 175. A ação de nulidade do registro será ajuizada no foro da justiça federal e o INPI, quando não for autor, intervirá no feito.
+>
+> Art. 176. Constitui indicação geográfica a indicação de procedência ou a denominação de origem.
+>
+> Art. 177. Considera-se indicação de procedência o nome geográfico de país, cidade, região ou localidade de seu território, que se tenha tornado conhecido como centro de extração, produção ou fabricação de determinado produto ou de prestação de determinado serviço.
+>
+> Art. 178. Considera-se denominação de origem o nome geográfico de país, cidade, região ou localidade de seu território, que designe produto ou serviço cujas qualidades ou características se devam exclusiva ou essencialmente ao meio geográfico, incluídos fatores naturais e humanos.
+>
+> Art. 182. O uso da indicação geográfica é restrito aos produtores e prestadores de serviço estabelecidos no local, exigindo-se, ainda, em relação às denominações de origem, o atendimento de requisitos de qualidade.
+> Parágrafo único. O INPI estabelecerá as condições de registro das indicações geográficas.
+>
+> Art. 217. A pessoa domiciliada no exterior deverá constituir e manter procurador devidamente qualificado e domiciliado no País, com poderes para representá-la administrativa e judicialmente, inclusive para receber citações.
+
+> [!tip]- Lupa: Alto Renome × Notoriamente Conhecida e os prazos da LPI
+> **A ideia em uma frase:** a marca de alto renome já tem registro no Brasil e ganha proteção em **todos os ramos**; a notoriamente conhecida é protegida **mesmo sem registro no Brasil**, mas só no **seu próprio ramo**.
+>
+> | Categoria / Instituto | Registro no Brasil? | Alcance / Vigência | Base |
+> | --- | --- | --- | --- |
+> | **Marca de alto renome** | **Exige** registro prévio no INPI | Protegida em **todos os ramos de atividade** (exceção à especialidade) | art. 125 |
+> | **Marca notoriamente conhecida** | **Independe** de depósito ou registro no Brasil (protegida pela Convenção de Paris) | Protegida **no seu ramo de atividade** (inclui marcas de serviço) | art. 126 |
+> | **Patente de invenção** | Carta-patente | **20 anos** do depósito (improrrogável) | art. 40 |
+> | **Modelo de utilidade** | Carta-patente | **15 anos** do depósito (improrrogável) | art. 40 |
+> | **Desenho industrial** | Certificado de registro (concessão automática no depósito) | **10 anos** do depósito + até **3 prorrogações de 5 anos** (máx. 25 anos) | arts. 106 e 108 |
+> | **Indicação de procedência × Denominação de origem** | Registro no INPI | Procedência = **fama/notoriedade** do centro produtor; Origem = qualidades devidas **ao meio geográfico** (fatores naturais e humanos) | arts. 177 e 178 |
+>
+> **O erro clássico:** (a) inverter os requisitos de **alto renome** (exige registro no Brasil e vale para todos os ramos) e **notoriamente conhecida** (dispensa registro no Brasil, mas restringe-se ao seu ramo); (b) trocar **marca coletiva** (membros de uma entidade, art. 123, III) por **marca de certificação** (atesta normas técnicas por quem **não tem interesse comercial direto**, arts. 123, II e 128, § 3º); (c) inverter **indicação de procedência** (centro conhecido) e **denominação de origem** (meio geográfico + fatores naturais e humanos).
+
+> [!info]- Ponte
+> [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]]: o nome empresarial identifica o sujeito de direito e é protegido pela Junta Comercial nos limites do Estado (art. 1.166 do CC), enquanto a marca identifica o produto ou serviço e é registrada no INPI com proteção em todo o território nacional (art. 129 da LPI).
