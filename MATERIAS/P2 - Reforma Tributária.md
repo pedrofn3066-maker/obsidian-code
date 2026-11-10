@@ -2582,7 +2582,7 @@ Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida p
 
 Art. 19: a Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">1º Vice-Presidente</mark></mark>, é responsável pela ouvidoria e pela interlocução institucional do CGIBS.
 
-⚠️ Pegadinha de banca (espelha o art. 17, §§ 1º-2º): quem dirige a Secretaria-Geral é o 2º Vice (mesma esfera do Presidente); quem dirige a Assessoria é o 1º Vice (esfera diversa) — fácil de inverter.
+⚠️ Pegadinha de banca (espelha o art. 17, §§ 1º-2º): quem dirige a Secretaria-Geral é o 2º Vice (mesma esfera do Presidente); quem dirige a Assessoria é o 1º Vice (<mark style="background:rgba(255,0,0,0.25)">esfera diversa</mark>) — fácil de inverter.
 
 Art. 20: competências da Assessoria — planejar/coordenar/supervisionar programas de comunicação interna e externa (I); assessorar dirigentes no relacionamento com a imprensa (II); produzir textos/matérias para veículos do CGIBS (III); manter atualizados sítios eletrônicos, intranet e redes sociais (V); promover a interlocução institucional com Estados/DF/Municípios (VII, "a" — <mark>ressalvado o art. 27, XXIII</mark>), com o Legislativo federal (VII, "b") e com entidades de representação dos contribuintes (VII, "c"); receber e responder manifestações da sociedade (VIII); atividades de ouvidoria (X). Parágrafo único: <mark>3 representantes da sociedade civil</mark> atuam na ouvidoria, além dos servidores dos entes federativos.
 

@@ -29,6 +29,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 09:17 · Direito Constitucional · Treino de espécies normativas do Legislativo pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — competência do CN com sanção é lei, não decreto legislativo
+> > Quanto à espécie normativa que exterioriza as competências do Poder Legislativo, é correto afirmar:
+> >
+> > (A) a competência exclusiva do Congresso Nacional se exterioriza por resolução, e a privativa do Senado, por decreto legislativo.
+> > (B) a delegação legislativa ao Presidente da República, para a edição de lei delegada, é feita por decreto legislativo do Congresso Nacional.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a competência do Congresso Nacional que depende de sanção presidencial se exterioriza por decreto legislativo.</mark>
+> > (D) a competência privativa da Câmara dos Deputados ou do Senado Federal se exterioriza por lei.
+> > (E) <mark style="background:#affad1">a delegação legislativa ao Presidente é feita por resolução do Congresso Nacional, e as competências privativas de cada Casa também se exteriorizam por resolução.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Três veículos: competência do CN ==com sanção== do Presidente vira ==lei==; competência ==exclusiva do CN== (sem sanção) vira ==decreto legislativo==; competência privativa de ==cada Casa== vira ==resolução==. Exceção: a ==delegação ao Presidente== é do CN, mas sai por ==resolução==. A exceção você lembrou; trocou a regra-base: o que passa por sanção não é decreto legislativo, é lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem decide | Veículo |
+> > > | --- | --- |
+> > > | CN, com sanção do Presidente | lei |
+> > > | CN, competência exclusiva | decreto legislativo |
+> > > | Câmara ou Senado, privativa | resolução |
+> > > | CN delegando ao Presidente | resolução (exceção) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Decreto legislativo é o veículo do CN ==sem== sanção; se a alternativa fala em sanção, o veículo é lei.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "1. Competência exclusiva do CN = Será externalizada por meio de Decreto legislativo 2. Competência do CN que dependa de sanção do PR = Será externalizada por meio de Lei 3. Competência exclusiva da CD/SF = Será externalizada por meio de Resolução" · "Resolução do Congresso Nacional (art. 68, §2º): delegação legislativa ao Presidente da República (caso único de competência privativa do CN via resolução, não decreto legislativo)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Resumo do capítulo]] (`MATERIAS/P1 - Direito Constitucional.md:2172-2174` e `:2245`) · reincidente (09/11, 2 vezes) · grifei em vermelho "Lei" (2173)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Constitucional.md:2172-2174` e `:2245`
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (6 dúvidas · clique para expandir)

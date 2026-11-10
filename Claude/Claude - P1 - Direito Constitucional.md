@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Direito Constitucional · CN com sanção = lei; exclusiva = decreto legislativo; Casas e delegação = resolução (R1 da /revisao S1)
+> **Explicação do Tutor:**
+> ==Sanção== no meio, é ==lei==. CN sozinho, ==decreto legislativo==. Cada Casa sozinha, ==resolução==. A única exceção do CN é a ==delegação ao Presidente==, por ==resolução==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Veículo |
+> > | --- | --- |
+> > | CN com sanção | lei |
+> > | CN exclusiva | decreto legislativo |
+> > | Câmara ou Senado | resolução |
+> > | delegação ao Presidente | resolução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Resumo do capítulo]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Direito Constitucional · Delegação por resolução; Casas por resolução (P7 da /slot S4)

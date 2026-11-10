@@ -46,6 +46,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 09:34 · Reforma Tributária · Treino do CGIBS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — acerto com motivo errado: Assessoria é do 1º Vice, de esfera diversa
+> > Sobre a atividade de ouvidoria do Comitê Gestor do IBS (LC 227/2026), é correto afirmar:
+> >
+> > (A) cabe à Secretaria-Geral, dirigida pelo 1º Vice-Presidente.
+> > (B) <mark style="background:#affad1">cabe à Assessoria de Relações Institucionais e Interfederativas, e nela atuam, além dos servidores dos entes federativos, 3 representantes da sociedade civil, escolhidos pelos critérios do regimento interno.</mark>
+> > (C) cabe à Assessoria de Relações Institucionais e Interfederativas e é exercida exclusivamente por servidores dos entes federativos.
+> > (D) cabe à Corregedoria, com 3 representantes das entidades de contribuintes.
+> > (E) cabe à Assessoria de Relações Institucionais e Interfederativas, com representantes da sociedade civil indicados pelo Presidente do CGIBS.
+> >
+> > **Marquei:** 🟩 B (justificativa: "a Assessoria é da mesma esfera do Presidente") · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B (acerto com motivo errado)
+> > > A ouvidoria fica na ==Assessoria de Relações Institucionais e Interfederativas==, com ==3 representantes da sociedade civil== ao lado dos servidores. O motivo dado inverteu a direção: a Assessoria é dirigida pelo ==1º Vice, de esfera diversa== da do Presidente; quem é da ==mesma esfera== é o ==2º Vice==, que dirige a ==Secretaria-Geral==. A intuição "ouvidoria olha para fora" está certa e casa com a esfera diversa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | Quem dirige | Esfera em relação ao Presidente | Olha para |
+> > > | --- | --- | --- | --- |
+> > > | Assessoria (ouvidoria) | 1º Vice | diversa | fora |
+> > > | Secretaria-Geral | 2º Vice | mesma | a casa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter quem dirige qual órgão, ou "mesma" × "diversa" esfera.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Art. 20, parágrafo único: "Além dos servidores dos entes federativos em atuação no CGIBS, atuarão na atividade de ouvidoria 3 (três) representantes da sociedade civil escolhidos conforme critérios estabelecidos no regimento interno." Resumo no cofre (art. 19): "a Assessoria [...] dirigida pelo 1º Vice-Presidente, é responsável pela ouvidoria".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] (`MATERIAS/P2 - Reforma Tributária.md:2583-2589`) · reincidente (09/11, P19) · grifei em vermelho "esfera diversa" (2585)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2583-2589` (LC 227/2026, arts. 19 e 20, p. 42-43)
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (5 dúvidas · clique para expandir)

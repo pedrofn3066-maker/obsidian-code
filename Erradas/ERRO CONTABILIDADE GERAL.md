@@ -43,6 +43,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 09:17 · Contabilidade Geral · Treino de DMPL pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de lucros não altera o total do PL (4ª vez; marcou reserva de capital)
+> > Entre as operações abaixo, a única que não altera o saldo total do Patrimônio Líquido é:
+> >
+> > (A) a distribuição de dividendos aos acionistas.
+> > (B) <mark style="background:#affad1">a constituição de reserva de lucros a partir do lucro do exercício.</mark>
+> > (C) a aquisição de ações de emissão própria, mantidas em tesouraria.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a constituição de reserva de capital.</mark>
+> > (E) o aumento de capital com recursos novos aportados pelos sócios.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Reserva de ==lucros== sai do lucro que ==já está no PL==: só troca de conta (lucros acumulados → reserva), o total fica igual. Reserva de ==capital== é ==entrada de fora== (ex.: ágio na emissão de ações) e ==aumenta o total==. Dividendos e ações em tesouraria reduzem; aumento de capital com recursos novos aumenta. Quarta vez que a troca é a mesma: a palavra "reserva" puxa as duas para o mesmo lado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Evento | Total do PL | Por quê |
+> > > | --- | --- | --- |
+> > > | reserva de lucros | não altera | dinheiro já era do PL |
+> > > | reserva de capital | altera (aumenta) | entra de fora |
+> > > | dividendos, ações em tesouraria | alteram (reduzem) | sai do PL |
+> > > | aumento de capital com recursos novos | altera (aumenta) | entra de fora |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pergunta "não altera" e põe a reserva de capital ao lado da de lucros: a de capital é a que altera.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "Constituir reserva de lucros não altera o total do PL (só move de conta); constituir reserva de capital altera. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) · reincidente (09/11, 3 vezes) · grifo vermelho já existente, não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota)
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (3 dúvidas · clique para expandir)

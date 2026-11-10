@@ -16,6 +16,17 @@ tags:
 
 ### Outubro 2026
 
+> [!calendar]- 📅 10/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** DMPL: reserva de lucros não altera o total do PL, reserva de capital altera (R1 da /revisao S1, 4ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** Espécies do Legislativo: com sanção é lei, exclusiva do CN é decreto legislativo, Casas e delegação por resolução (R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** CGIBS: ouvidoria na Assessoria do 1º Vice (esfera diversa), 3 representantes da sociedade civil (R2 da /revisao S1, motivo errado).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
 >   * **Assunto:** Posse: representante, presunção dos móveis, composse e benfeitorias do possuidor de má-fé (CD17 da /caderno C03 DCIV).

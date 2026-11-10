@@ -2170,7 +2170,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 Complementando o comentário do amigo: **Como será externalizada essa competência privativa do Senado Federal? Será por meio de RESOLUÇÃO.**
 **Sobre as competências exclusivas das Casas:**
 1. Competência exclusiva do CN = Será externalizada por meio de <mark style="background:rgba(255,0,0,0.25)"><mark style="background:rgba(240, 200, 0, 0.2)">Decreto legislativo</mark></mark>
-2. Competência do CN que dependa de sanção do PR = Será externalizada por meio de <mark style="background:rgba(240, 200, 0, 0.2)">Lei</mark>
+2. Competência do CN que dependa de sanção do PR = Será externalizada por meio de <mark style="background:rgba(255,0,0,0.25)"><mark style="background:rgba(240, 200, 0, 0.2)">Lei</mark></mark>
 3. Competência exclusiva da CD/SF = Será externalizada por meio de <mark style="background:rgba(255,0,0,0.25)"><mark style="background:rgba(240, 200, 0, 0.2)">Resolução</mark></mark>
 
 

@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Reforma Tributária · Ouvidoria na Assessoria (1º Vice, esfera diversa), 3 da sociedade civil (R2 da /revisao S1, motivo errado)
+> **Explicação do Tutor:**
+> A ==ouvidoria== mora na ==Assessoria==, que olha ==para fora== e é dirigida pelo ==1º Vice, de esfera diversa==. A ==Secretaria-Geral== cuida da casa e é do ==2º Vice, da mesma esfera== do Presidente. Na ouvidoria atuam ==3 representantes da sociedade civil==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | Dirigente | Esfera |
+> > | --- | --- | --- |
+> > | Assessoria (ouvidoria) | 1º Vice | diversa |
+> > | Secretaria-Geral | 2º Vice | mesma |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Reforma Tributária · CGIBS: Assessoria (1º Vice, ouvidoria) × Secretaria-Geral (2º Vice) (P19 da /slot S5)

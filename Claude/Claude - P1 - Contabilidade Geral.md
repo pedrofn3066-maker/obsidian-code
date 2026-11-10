@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Contabilidade Geral · DMPL: reserva de lucros não altera o total do PL (R1 da /revisao S1, 4ª vez)
+> **Explicação do Tutor:**
+> Reserva de ==lucros== é dinheiro que ==já está no PL== mudando de gaveta: total igual. Reserva de ==capital== ==entra de fora== (ágio na emissão): total sobe. Pergunte sempre "de onde veio o valor?": de dentro, não altera; de fora ou para fora, altera.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Evento | Total do PL |
+> > | --- | --- |
+> > | reserva de lucros | não altera |
+> > | reserva de capital | altera |
+> > | dividendos, ações em tesouraria | reduzem |
+> > | aumento de capital com recursos novos | aumenta |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#DMPL]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Contabilidade Geral · DMPL: olhe a contrapartida, dentro do PL não muda o total (F4 da /revisao, 3ª vez)
