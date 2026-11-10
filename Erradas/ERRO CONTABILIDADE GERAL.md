@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: DMPL, Empréstimos e Balanço Orçamentário
+> ![[Mapa de erros - DMPL, Empréstimos e BO (09-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
 > ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
 

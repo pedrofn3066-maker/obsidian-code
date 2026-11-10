@@ -3,12 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0.7227138643067846
+    "scroll": 6.566371681415929
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
-      "item-1-0"
-    ]
+      "item-1-0",
+      "item-2-5"
+    ],
+    "scroll": 0.18032786885245902
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -17,10 +19,9 @@
       "item-1-28",
       "item-1-44",
       "item-1-79",
-      "item-1-97",
       "item-2-8"
     ],
-    "scroll": 65.07376953125
+    "scroll": 67.14666666666666
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -29,5 +30,46 @@
   "Painel/Hoje.md": {
     "expandedKeys": [],
     "scroll": 0
+  },
+  "Questoes/Duvidas.md": {
+    "expandedKeys": []
+  },
+  "Questoes/Capturas.md": {
+    "expandedKeys": []
+  },
+  "Questoes/LEIA-ME.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-5"
+    ],
+    "scroll": 126.625
+  },
+  "Painel/Ganho potencial.md": {
+    "expandedKeys": [],
+    "scroll": 0
+  },
+  "Painel/Dia/2026-11-04.md": {
+    "expandedKeys": [
+      "item-2-2",
+      "item-1-0",
+      "item-2-6"
+    ],
+    "scroll": 89.37795275590551
+  },
+  "Painel/Dia/Dia.md": {
+    "expandedKeys": []
+  },
+  "Painel/Agenda de releitura.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 21.991812865497074
+  },
+  "SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-1-2"
+    ],
+    "scroll": 43.25
   }
 }

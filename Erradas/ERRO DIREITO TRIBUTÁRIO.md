@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: Multa isolada (STF), LEF e Cautelar Fiscal
+> ![[Mapa de erros - Multa isolada, LEF e Cautelar (09-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
 > ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
 
@@ -64,7 +67,7 @@ tags:
 
 ### 09/11
 
-> [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 09/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 09/11 06:25 · Direito Tributário · Treino de Jurisprudência em Matéria Tributária (estilo FCC, item ilustrativo, sem lastro de prova) — multa isolada com tributo vinculado: teto de 60%, não 100% (certeza e errou, 4ª vez)
 > > Uma lei estadual fixa multa isolada, em percentual, por descumprimento de obrigação acessória vinculada a tributo devido. Segundo o entendimento do STF, sem circunstâncias agravantes, essa multa
 > >
@@ -124,6 +127,68 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`MATERIAS/P2 - Direito Tributário.md:6766`) · reincidente (mesma família de 06/11 a 09/11) · grifei em vermelho "até 30% com agravantes" (6766)
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:6766`
+>
+> > [!question]- 09/11 18:10 · Direito Tributário · Treino da LEF pela /caderno C07 DTRIB (estilo FCC, item ilustrativo, sem lastro de prova) — execução por carta: embargos oferecidos no deprecado, julgados no deprecante
+> > João, casado, é executado por carta precatória em comarca diversa da do juízo da execução. Quer indicar à penhora imóvel próprio e depois embargar. Pela LEF:
+> >
+> > (A) a indicação dispensa a anuência do cônjuge, e os embargos são oferecidos e julgados no juízo deprecante.
+> > (B) <mark style="background:#affad1">a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecado e julgados no deprecante.</mark>
+> > (C) a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos e julgados no juízo deprecado.
+> > (D) a indicação dispensa a anuência do cônjuge se o casamento for em separação de bens, e os embargos são julgados no deprecado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a indicação exige o consentimento expresso do cônjuge, e os embargos são oferecidos no juízo deprecante.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Os embargos se ==entregam onde a carta está== (juízo ==deprecado==, que fez a penhora) e se ==julgam onde a execução nasceu== (juízo ==deprecante==). Exceção: vício de ato do ==próprio deprecado== é julgado só por ele. A metade do cônjuge você acertou: imóvel indicado à penhora exige ==consentimento expresso do cônjuge==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Juízo |
+> > > | --- | --- |
+> > > | oferecimento dos embargos | deprecado (recebeu a carta) |
+> > > | instrução e julgamento | deprecante (expediu a carta) |
+> > > | vício de ato do próprio deprecado | deprecado julga só essa matéria |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter onde se oferece e onde se julga. Lembrete: entrega aqui (onde penhoraram), decide lá (de onde veio a ordem).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LEF, art. 20: "Na execução por carta, os embargos do executado serão oferecidos no Juízo deprecado, que os remeterá ao Juízo deprecante, para instrução e julgamento." Parágrafo único: "Quando os embargos tiverem por objeto vícios ou irregularidades de atos do próprio Juízo deprecado, caber-lhe-á unicamente o julgamento dessa matéria." Art. 9º, § 1º: "O executado só poderá indicar e o terceiro oferecer bem imóvel à penhora com o consentimento expresso do respectivo cônjuge."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] · o art. 20 não está escrito na nota (sem grifo; candidato ao /triar-inbox) · caderno C07 DTRIB Q14 (chute certo no CD10)
+> > > **Fonte:** `.vault-meta/pdf-md/L6830.md:234-236` (Lei 6.830/1980, arts. 9º, § 1º, e 20)
+>
+> > [!question]- 09/11 18:40 · Direito Tributário · Treino da Cautelar Fiscal pela /caderno C07 DTRIB (estilo FCC, item ilustrativo, sem lastro de prova) — ativo permanente e substituição por garantia são verdadeiros
+> > Julgue: I. Contra pessoa jurídica, a indisponibilidade dos bens próprios dela recai somente sobre o ativo permanente. II. A medida decretada pode ser substituída, a qualquer tempo, por garantia na forma da LEF, ouvida necessariamente a Fazenda sobre o pedido. III. O indeferimento da cautelar fiscal impede a Fazenda de propor a execução da dívida ativa.
+> >
+> > (A) V, V e V.
+> > (B) <mark style="background:#affad1">V, V e F.</mark>
+> > (C) F, V e V.
+> > (D) F, F e V.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">F, F e F.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > I é ==verdadeira==: na PJ, a indisponibilidade dos bens dela fica no ==ativo permanente== (o STJ admite ir além só em fraude). II é ==verdadeira==: a medida pode ser ==substituída a qualquer tempo== por garantia da LEF (depósito, fiança, seguro, bens), ==ouvida a Fazenda== em 5 dias, e o silêncio vale como concordância. III é falsa: o ==indeferimento não impede a execução==, salvo se o juiz reconheceu pagamento, prescrição, decadência ou outra extinção.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Juízo | Regra |
+> > > | --- | --- | --- |
+> > > | I. ativo permanente | V | Lei 8.397, art. 4º, § 1º |
+> > > | II. substituição por garantia | V | art. 10 e parágrafo único |
+> > > | III. indeferimento impede execução | F | art. 15 (salvo extinção reconhecida) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiar do "somente" da I e do "a qualquer tempo" da II: são palavras da própria lei.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 8.397/1992, art. 4º, § 1º: "Na hipótese de pessoa jurídica, a indisponibilidade recairá somente sobre os bens do ativo permanente [...]". Art. 10: "A medida cautelar fiscal decretada poderá ser substituída, a qualquer tempo, pela prestação de garantia correspondente ao valor da prestação da Fazenda Pública, na forma do art. 9° da Lei n° 6.830 [...]". Parágrafo único: "A Fazenda Pública será ouvida necessariamente sobre o pedido de substituição, no prazo de cinco dias, presumindo-se da omissão a sua aquiescência."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]] (`MATERIAS/P2 - Direito Tributário.md:6672`) · grifei em vermelho "somente sobre os bens do ativo permanente" · a substituição (art. 10) e o art. 15 não estão na nota ([[P2 - Direito Tributário#5. Medida Cautelar Fiscal]]), candidatos ao /triar-inbox
+> > > **Fonte:** `.vault-meta/pdf-md/L8397.md:58, 88-89, 104` (Lei 8.397/1992, arts. 4º, § 1º, 10 e 15)
 
 ### 08/11
 

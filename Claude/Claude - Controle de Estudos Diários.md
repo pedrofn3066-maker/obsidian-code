@@ -17,6 +17,27 @@ tags:
 ### Outubro 2026
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Posse: representante, presunção dos móveis, composse e benfeitorias do possuidor de má-fé (CD17 da /caderno C03 DCIV).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Vizinhança: corte de ramos e raízes, janela a 1,5 m, entrada com aviso e passagem forçada com indenização (CD15 da /caderno C03 DCIV).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
+>   * **Assunto:** Ato ilícito: mora desde o fato (art. 398 do CC), responsabilidade subjetiva (CD14 da /caderno C03 DCIV).
+>   * **Ação:** Salvo em Claude - P1 - Direito Civil (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Cautelar Fiscal: ativo permanente, substituição por garantia e indeferimento × execução (CD13 da /caderno C07 DTRIB).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** LEF, art. 20: embargos na execução por carta oferecidos no deprecado e julgados no deprecante (CD11 da /caderno C07 DTRIB).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** CGIBS: Assessoria dirigida pelo 1º Vice (ouvidoria) × Secretaria-Geral do 2º Vice (P19 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Art. 7º-A: redução a zero antes da isenção; reduções sem previsão de cumulação, prevalece a maior (P16 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
 >   * **Assunto:** Prescrição: Lei 8.112 do conhecimento × improbidade do fato (CD7 da /caderno, invertido).
 >   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).

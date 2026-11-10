@@ -1079,7 +1079,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 - **Art. 7º:** no fornecimento de bens e serviços diferentes na mesma operação, é <mark>obrigatória a especificação</mark> de cada fornecimento e do seu valor, **exceto** se: (I) todos tiverem o mesmo tratamento tributário; ou (II) algum for o **principal** e os demais **acessórios**, caso em que há fornecimento único, com o tratamento do principal. *(Resumo LC 214 Tít. I, p. 16)*
 - §1º: há tratamento distinto quando as regras diferem quanto a incidência, regimes de tributação, isenção, momento do fato gerador, local da operação, alíquota, sujeição passiva e não cumulatividade. §2º: **acessórios** são os que sejam condição ou meio para o fornecimento principal. §3º: cobrança unificada em desacordo: cada fornecimento é independente e a base de cada um é **arbitrada** (art. 13). *(Resumo LC 214 Tít. I, p. 16–17)*
-- **Art. 7º-A — ordem de aplicação** quando couber mais de um instituto à mesma operação: (I) redução a zero de alíquota; (II) suspensão com conversão em alíquota zero; (III) isenção; (IV) diferimento; (V) redução de alíquota distinta da do inciso I. *(Resumo LC 214 Tít. I, p. 17)*
+- **Art. 7º-A — ordem de aplicação** quando couber mais de um instituto à mesma operação: <mark style="background:rgba(255,0,0,0.25)">(I) redução a zero de alíquota</mark>; (II) suspensão com conversão em alíquota zero; (III) isenção; (IV) diferimento; (V) redução de alíquota distinta da do inciso I. *(Resumo LC 214 Tít. I, p. 17)*
 - Parágrafo único: mais de uma redução de alíquota na mesma operação: (I) **cumulação só com previsão expressa**; (II) sem previsão de cumulação, <mark>prevalece a maior redução</mark>. *(Resumo LC 214 Tít. I, p. 17)*
 
 
@@ -2580,7 +2580,7 @@ LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da
 
 Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida pelo 2º Vice-Presidente</mark>, cuida do apoio técnico-administrativo ao Conselho Superior e da integração dos órgãos do CGIBS.
 
-Art. 19: a Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e <mark>dirigida pelo 1º Vice-Presidente</mark>, é responsável pela ouvidoria e pela interlocução institucional do CGIBS.
+Art. 19: a Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">1º Vice-Presidente</mark></mark>, é responsável pela ouvidoria e pela interlocução institucional do CGIBS.
 
 ⚠️ Pegadinha de banca (espelha o art. 17, §§ 1º-2º): quem dirige a Secretaria-Geral é o 2º Vice (mesma esfera do Presidente); quem dirige a Assessoria é o 1º Vice (esfera diversa) — fácil de inverter.
 

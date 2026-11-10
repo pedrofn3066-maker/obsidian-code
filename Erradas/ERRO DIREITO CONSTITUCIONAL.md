@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: Poder Legislativo e Administração Pública
+> ![[Mapa de erros - Legislativo e Administração (09-11).excalidraw]]
+
 - **Bloco Fiscalização/Controle Externo + Finanças Públicas (arts. 70 a 169, CF) — 3 dos 6 erros do caderno C03 (25/09/2026):** competências do TCU (apreciar × julgar contas do Presidente), competência dos Tribunais de Contas estaduais/municipais (por extensão do art. 75), e emenda parlamentar a projeto orçamentário (art. 63/166). Confirmado pelo próprio Pedro como gap de conteúdo, não é padrão comportamental — vale revisar o bloco inteiro (arts. 70-91 e 163-169), não só os pontos específicos errados.
 - **Competências federativas (arts. 20 a 24 e 30, CF) — 2 erros em 4 dias:** art. 22, XXX (06/10, dados pessoais) e art. 23, XI (09/10, IBAM Caruaru: concessões de recursos hídricos e minerais como competência **comum** do Município, marcando o plano diretor). É gap de conteúdo, não de comportamento: vale rever a lupa "arts. 21 × 22 × 23 × 24" do cofre e separar a lista **comum** da **privativa** do Município. No mesmo caderno (C06, 09/10) ainda errei o art. 39, § 3º (a jornada de 6h em turnos fica fora dos direitos estendidos ao servidor).
 - **Direitos políticos: reeleição e inelegibilidade reflexa (art. 14, §§ 5º a 7º) — 2 erros em 23/10 (caderno DCON Guruja):** SEFAZ PE 2022 (SV 18, morte do titular, Vice que sucede) e SAD PE 2026 (cônjuge de Prefeito × Governador; ressalva "candidato à reeleição"). Gap de conteúdo: refazer a tabela sucessão × substituição e o território do titular, e ligar o Tema 1.229 à tabela do Vice.

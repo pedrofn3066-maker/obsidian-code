@@ -8,6 +8,65 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 09/11
+
+> [!question]- 09/11/2026 · P1 - Direito Civil · Posse: representante, presunção dos móveis, composse e benfeitorias do possuidor de má-fé (CD17 da /caderno C03 DCIV)
+> **Explicação do Tutor:**
+> A posse se adquire ==pela própria pessoa ou por representante==; a do ==imóvel presume== a dos ==móveis== nele. Na ==composse==, cada um age ==sozinho==, sem ==excluir== os outros. O possuidor de ==má-fé== recebe ==só as benfeitorias necessárias==, sem retenção.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | aquisição | pessoa ou representante | não por representante |
+> > | imóvel × móveis | presume a posse dos móveis | não presume |
+> > | composse | age sozinho, sem excluir | só em conjunto |
+> > | má-fé | só necessárias, sem retenção | nada / todas |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]]
+
+> [!question]- 09/11/2026 · P1 - Direito Civil · Vizinhança: corte de ramos sem autorização, janela a 1,5 m, entrada com aviso (CD15 da /caderno C03 DCIV)
+> **Explicação do Tutor:**
+> O dono do terreno invadido ==corta ramos e raízes== até o plano vertical ==sem pedir licença==; janela, terraço ou varanda a ==menos de 1,5 m== do vizinho é ==proibido==; com ==prévio aviso==, tolera-se a entrada do vizinho para buscar ==coisas suas==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | corte de ramos e raízes | sem autorização | exige autorização / só ramos |
+> > | janela a menos de 1,5 m | proibida | permitida na zona urbana |
+> > | entrada do vizinho | tolerada com aviso | vedada |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]]
+
+> [!question]- 09/11/2026 · P1 - Direito Civil · Passagem forçada: imposta pela lei, com indenização cabal (CD15 da /caderno C03 DCIV)
+> **Explicação do Tutor:**
+> A ==passagem forçada== nasce da ==lei==: o dono do imóvel ==encravado== constrange o vizinho, ==judicialmente== se preciso, ==mediante indenização cabal==. Contrato registrado é ==servidão==, outro instituto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dado | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | origem | lei (vizinhança) | contrato |
+> > | imposição | judicial, se preciso | só por acordo |
+> > | indenização | sim, cabal | sem indenização |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]]
+
+> [!question]- 09/11/2026 · P1 - Direito Civil · Ato ilícito: mora desde o fato (art. 398), responsabilidade subjetiva (CD14 da /caderno C03 DCIV)
+> **Explicação do Tutor:**
+> Dano por ==culpa== = responsabilidade ==subjetiva==. Dívida de ==ato ilícito==: o devedor está em ==mora desde que o praticou==, então juros correm da ==data do fato==, nunca da citação ou do ajuizamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dado | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | mora no ato ilícito | data do fato | citação / ajuizamento |
+> > | natureza (culpa do particular) | subjetiva | objetiva |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Civil#- Responsabilidade Civil;]]
+
+
 ### 03/11
 
 > [!question]- 03/11/2026 · P1 - Direito Civil · Decadência legal: o juiz conhece de ofício e a renúncia é nula

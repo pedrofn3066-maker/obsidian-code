@@ -4,7 +4,7 @@ meta: Meta 3
 captura: inbox/guruja-meta-20261103-1338.md
 inicio: 2026-11-03
 fim: 2026-11-09
-feitas: 8, 19, 21
+feitas: 7, 8, 19, 21
 atualizado: 2026-11-09
 ---
 

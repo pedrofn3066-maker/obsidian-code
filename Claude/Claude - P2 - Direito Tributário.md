@@ -10,6 +10,36 @@ tags:
 
 ### 09/11
 
+> [!question]- 09/11/2026 · Direito Tributário · Cautelar Fiscal: ativo permanente e substituição por garantia (CD13 da /caderno C07 DTRIB)
+> **Explicação do Tutor:**
+> Na PJ, a indisponibilidade dos bens próprios fica ==somente no ativo permanente==; a medida pode ser ==substituída a qualquer tempo== por garantia da LEF, ==ouvida a Fazenda== (5 dias, silêncio = concordância); o ==indeferimento não impede a execução==, salvo extinção reconhecida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | bens da PJ | só ativo permanente | todos os bens |
+> > | substituição | a qualquer tempo, ouvida a Fazenda | vedada / sem ouvir a Fazenda |
+> > | indeferimento | não impede a execução | impede a execução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#5.4. Efeitos da Medida Cautelar Fiscal]]
+
+
+> [!question]- 09/11/2026 · Direito Tributário · LEF: execução por carta, embargos no deprecado e julgamento no deprecante (CD11 da /caderno C07 DTRIB)
+> **Explicação do Tutor:**
+> Os embargos se ==oferecem no deprecado== (onde a carta foi cumprida) e se ==julgam no deprecante== (de onde a execução veio); vício de ato do ==próprio deprecado== fica com ele.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dado | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | onde oferecer | juízo deprecado | juízo deprecante |
+> > | onde julgar | juízo deprecante | juízo deprecado |
+> > | vício do deprecado | julga o deprecado | julga o deprecante |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]]
+
+
 > [!question]- 09/11/2026 · Direito Tributário · Multa isolada sem tributo vinculado: 20%, e 30% só com agravantes (F3 da /revisao, certeza e errou)
 > **Explicação do Tutor:**
 > Duas vezes hoje o mesmo deslize: o número ==com agravantes== num caso ==sem==. Decida a ==coluna== primeiro (tem agravante?), depois a ==linha== (tributo vinculado ou só operação).

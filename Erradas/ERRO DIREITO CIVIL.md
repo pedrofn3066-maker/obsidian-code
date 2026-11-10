@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: Mora, Direito de Vizinhança e Posse
+> ![[Mapa de erros - Mora, Vizinhança e Posse (09-11).excalidraw]]
+
 - **Padrão de comportamento (25/10, caderno C01 DCIV do Guruja, feito com pouca atenção):** 12 acertos em 25 (48%), abaixo do que o conteúdo explica. 5 dos 13 erros caíram em pontos que **já estão inteiros no cofre** (art. 179, arts. 171 e 178, art. 202, art. 1º e art. 26 da LINDB) e 2 em pontos que a nota **resumiu** (art. 166, III, "comum a ambas as partes"; arts. 192, 193 e 196). Nesses, o erro foi de **leitura**, não de conteúdo: refazer devagar, sublinhando "regra × exceção", "comum a ambas as partes" e "uma vez".
 - **Conteúdo de verdade (2+ erros no mesmo ponto):** (1) **Pessoas jurídicas** (arts. 41, 56 e 50, § 5º, três erros): os três headings (linhas 325 a 352) estão **vazios** no cofre, só com tracker; vale `/triar-inbox` ou `/absorver-pdf`. (2) **Prazos de decadência e prescrição** (arts. 178, 179, 202, 204: quatro erros): trocar 4 × 2 anos, "uma vez" e os efeitos do art. 204 para terceiros. (3) **LINDB arts. 20 a 30** (dosimetria, art. 22, § 3º, e compromisso, art. 26): reincidente do caderno de Administrativo (29/09 e 08/10).
 
@@ -19,6 +22,222 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 09/11
+
+> [!calendar]- 📅 09/11/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 09/11 19:00 · Direito Civil · Treino de responsabilidade civil pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — ato ilícito: mora desde a data do fato, não do ajuizamento
+> > Joaquim, distraído com o celular, perde o controle da moto e danifica o muro de uma escola estadual. Na ação do Estado contra ele, a responsabilidade e a mora são:
+> >
+> > (A) <mark style="background:#affad1">subjetiva, com mora desde a data da colisão.</mark>
+> > (B) objetiva, com mora desde a data da colisão.
+> > (C) subjetiva, com mora desde a citação.
+> > (D) objetiva, com mora desde a citação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">subjetiva, com mora desde o ajuizamento da ação.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Quem causa dano por ==culpa== (aqui, a distração ao dirigir) responde de forma ==subjetiva== (arts. 186 e 927). E, na dívida que nasce de ==ato ilícito==, o devedor está em ==mora desde que o praticou==: os juros correm da ==data do fato==, não da citação nem do ajuizamento. A citação só marca a mora nas obrigações ==contratuais== sem prazo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Origem da dívida | Mora desde |
+> > > | --- | --- |
+> > > | ato ilícito (extracontratual) | a data do fato (art. 398) |
+> > > | obrigação sem termo | interpelação ou citação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o marco da mora por um ato do processo (citação, ajuizamento). No ilícito, o processo não marca nada: a mora nasce com o dano.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 398: "Nas obrigações provenientes de ato ilícito, considera-se o devedor em mora, desde que o praticou." Art. 186: "Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#- Responsabilidade Civil;]] · heading sem texto na nota (sem grifo); lastro no CC · caderno C03 DCIV Q4
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md:3104` (art. 398) e `:1715` (art. 186)
+>
+> > [!question]- 09/11 19:20 · Direito Civil · Treino de direitos de vizinhança pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — ramos cortáveis sem autorização, janela a menos de 1,5 m proibida, entrada do vizinho com aviso
+> > Julgue: I. Os ramos que ultrapassam a divisa podem ser cortados, até o plano vertical divisório, pelo dono do terreno invadido, sem autorização do dono da árvore. II. Na zona urbana, é permitido abrir janela, terraço ou varanda a menos de metro e meio do terreno vizinho, sem anuência do vizinho. III. O ocupante do imóvel, mediante prévio aviso, deve tolerar que o vizinho entre para pegar coisas suas que ali estejam casualmente.
+> >
+> > (A) II e III, apenas.
+> > (B) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (C) I, apenas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > I ==certa==: o dono do terreno invadido corta ==ramos e raízes== até o plano vertical, ==sem pedir licença== (a lei dá o direito direto). II ==errada==: é ==proibido== abrir janela, terraço ou varanda a ==menos de metro e meio== do vizinho. III ==certa==: com ==prévio aviso==, o ocupante ==tolera== a entrada do vizinho para buscar coisas suas (inclusive animais).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Juízo | Regra |
+> > > | --- | --- | --- |
+> > > | I. corte dos ramos | certa | art. 1.283 |
+> > > | II. janela a menos de 1,5 m | errada (proibido) | art. 1.301 |
+> > > | III. entrada com aviso | certa | art. 1.313, II |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar "ditatorial" o corte sem autorização e por isso julgar falso: a lei dá o direito direto ao dono do terreno invadido. E achar que, por ser zona urbana, a janela colada é livre.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.283: "As raízes e os ramos de árvore, que ultrapassarem a estrema do prédio, poderão ser cortados, até o plano vertical divisório, pelo proprietário do terreno invadido." Art. 1.301: "É defeso abrir janelas, ou fazer eirado, terraço ou varanda, a menos de metro e meio do terreno vizinho." Art. 1.313: "O proprietário ou ocupante do imóvel é obrigado a tolerar que o vizinho entre no prédio, mediante prévio aviso, para: [...] II - apoderar-se de coisas suas, inclusive animais que aí se encontrem casualmente."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse e vizinhança sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9950, 10132, 10211
+>
+> > [!question]- 09/11 19:21 · Direito Civil · Treino de direitos de vizinhança pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — pode cortar ramos e raízes sem autorização; frutos caídos são do dono do solo
+> > Raízes e ramos do pomar de Vitor invadem o terreno de Noemi, e frutos dele caem na piscina dela. Noemi:
+> >
+> > (A) pode cortar só os ramos, até o plano vertical divisório, e os frutos caídos são dela.
+> > (B) não pode cortar nada sem autorização de Vitor, e os frutos caídos são de Vitor.
+> > (C) <mark style="background:#affad1">pode cortar ramos e raízes, até o plano vertical divisório, e os frutos caídos são dela.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">não pode cortar nada sem autorização de Vitor, mas os frutos caídos são dela.</mark>
+> > (E) pode cortar só os ramos, e os frutos caídos são de Vitor.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Noemi pode cortar ==ramos e raízes== até o ==plano vertical divisório==, ==sem autorização== de Vitor; e os ==frutos caídos== pertencem ao ==dono do solo onde caíram== (ela). Você acertou a metade dos frutos e errou a do corte.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | ramos e raízes invasores | corta o dono do terreno invadido, até o plano vertical (art. 1.283) |
+> > > | frutos caídos | do dono do solo onde caíram, se particular (art. 1.284) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir autorização do dono da árvore, ou limitar o corte aos ramos (a lei fala em raízes e ramos).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.283 (como acima). Art. 1.284: "Os frutos caídos de árvore do terreno vizinho pertencem ao dono do solo onde caíram, se este for de propriedade particular."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse e vizinhança sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9950-9955
+>
+> > [!question]- 09/11 19:22 · Direito Civil · Treino de direitos de vizinhança pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — passagem forçada: imposta ao vizinho, judicialmente se preciso, mediante indenização
+> > O imóvel de Luiz não tem acesso a via pública, e o vizinho se recusa a dar passagem. Luiz:
+> >
+> > (A) <mark style="background:#affad1">pode constranger o vizinho a dar passagem, inclusive judicialmente, se necessário, mediante pagamento de indenização.</mark>
+> > (B) só pode exigir do Município a abertura de nova via pública.
+> > (C) pode constranger o vizinho a dar passagem, inclusive judicialmente, sem pagar indenização.
+> > (D) só obtém a passagem por contrato, que não pode ser imposto judicialmente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">só obtém a passagem por contrato, que deve ser obrigatoriamente registrado como direito real.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A ==passagem forçada== é direito de vizinhança: nasce da ==lei==, não de contrato. O dono do prédio ==encravado== pode ==constranger== o vizinho, com o rumo fixado ==judicialmente== se preciso, ==mediante indenização cabal==. Não confundir com a ==servidão== de passagem, que é direito real criado por vontade e se registra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Instituto | Origem | Indenização |
+> > > | --- | --- | --- |
+> > > | passagem forçada (vizinhança) | lei, imposta ao vizinho | sim, cabal |
+> > > | servidão de passagem (direito real) | vontade, com registro | conforme o título |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir passagem forçada (lei, imposta, com indenização) com servidão (contrato registrado); ou tirar a indenização.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.285: "O dono do prédio que não tiver acesso a via pública, nascente ou porto, pode, mediante pagamento de indenização cabal, constranger o vizinho a lhe dar passagem, cujo rumo será judicialmente fixado, se necessário."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse e vizinhança sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9961-9963
+>
+> > [!question]- 09/11 19:40 · Direito Civil · Treino de posse pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — aquisição por representante; a posse do imóvel presume a dos móveis
+> > De acordo com o Código Civil, a posse:
+> >
+> > (A) direta anula a indireta.
+> > (B) é induzida inclusive por atos de mera permissão ou tolerância.
+> > (C) é justa quando o possuidor ignora o vício que impede a aquisição da coisa.
+> > (D) <mark style="background:#affad1">pode ser adquirida pela própria pessoa que a pretende ou por seu representante.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">do imóvel não faz presumir a dos móveis que nele estiverem.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A posse se ==adquire pela própria pessoa ou por representante== (e por terceiro sem mandato, com ratificação). E a posse do ==imóvel faz presumir== a dos ==móveis== que estão nele, até prova em contrário: a E nega a lei. A C troca ==justa== (sem violência, clandestinidade ou precariedade) por ==boa-fé== (ignorar o vício).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Erro |
+> > > | --- | --- |
+> > > | A | direta não anula a indireta (1.197) |
+> > > | B | permissão e tolerância não induzem posse (1.208) |
+> > > | C | definição de boa-fé, não de justa (1.200 × 1.201) |
+> > > | E | o imóvel presume os móveis (1.209) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter a presunção do art. 1.209 com um "não" e trocar posse justa por posse de boa-fé.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.205: "A posse pode ser adquirida: I - pela própria pessoa que a pretende ou por seu representante; II - por terceiro sem mandato, dependendo de ratificação." Art. 1.209: "A posse do imóvel faz presumir, até prova contrária, a das coisas móveis que nele estiverem."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9178-9240
+>
+> > [!question]- 09/11 19:41 · Direito Civil · Treino de posse pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — composse: cada um age sozinho, sem excluir os atos dos outros
+> > Os irmãos João e Carolina são os únicos possuidores de um imóvel indivisível, onde moram. João:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">só pode praticar atos possessórios em conjunto com Carolina, salvo os de defesa da posse contra injusta agressão.</mark>
+> > (B) <mark style="background:#affad1">pode praticar atos possessórios sem Carolina, contanto que não excluam os dela.</mark>
+> > (C) pode praticar atos que excluam os de Carolina, ressalvado a ela o direito a perdas e danos.
+> > (D) pode praticar atos que excluam os de Carolina, sempre que esteja de boa-fé.
+> > (E) só pode praticar atos possessórios em conjunto com Carolina, inclusive os de defesa da posse.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==composse== (coisa indivisa com mais de um possuidor), ==cada um== pode praticar atos possessórios ==sozinho==, sem precisar do outro, com um só limite: ==não excluir os atos dos demais==. Não existe regra de "só em conjunto".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | agir sozinho | pode |
+> > > | limite | não excluir os atos dos outros compossuidores |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir atuação conjunta (como num condomínio de administração) ou liberar atos que excluem o outro.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.199: "Se duas ou mais pessoas possuírem coisa indivisa, poderá cada uma exercer sobre ela atos possessórios, contanto que não excluam os dos outros compossuidores."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9196
+>
+> > [!question]- 09/11 19:42 · Direito Civil · Treino de posse pela /caderno C03 DCIV (estilo FCC, item ilustrativo, sem lastro de prova) — possuidor de má-fé recebe só as benfeitorias necessárias
+> > Segundo o Código Civil:
+> >
+> > (A) a posse se transmite aos herdeiros, mas não aos legatários.
+> > (B) a alegação de propriedade impede a manutenção na posse.
+> > (C) os atos de mera permissão induzem posse.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a posse não pode ser adquirida por representante.</mark>
+> > (E) <mark style="background:#affad1">ao possuidor de má-fé são ressarcidas as benfeitorias necessárias.</mark>
+> >
+> > **Marquei:** 🟥 D (chute) · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Até o possuidor de ==má-fé== recebe as ==benfeitorias necessárias== (as que conservam a coisa), mas ==só elas==, sem ==direito de retenção== e sem levantar as voluptuárias. A D nega o art. 1.205: a posse ==pode== ser adquirida por ==representante==. A: transmite-se a ==herdeiros e legatários==. B: a ==alegação de propriedade não impede== a proteção possessória.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Possuidor | Necessárias | Úteis | Voluptuárias | Retenção |
+> > > | --- | --- | --- | --- | --- |
+> > > | boa-fé | sim | sim | levanta | sim |
+> > > | má-fé | sim | não | não | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a má-fé tira todo ressarcimento; a lei preserva as necessárias para evitar enriquecimento do dono.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CC, art. 1.220: "Ao possuidor de má-fé serão ressarcidas somente as benfeitorias necessárias; não lhe assiste o direito de retenção pela importância destas, nem o de levantar as voluptuárias." Art. 1.205, I (representante); art. 1.206 (herdeiros ou legatários); art. 1.210, § 2º (alegação de propriedade).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Civil#Dos Direitos Reais (arts. 1.225 a 1.510)]] · posse sem heading próprio na nota (sem grifo); lastro no CC · caderno C03 DCIV
+> > > **Fonte:** `.vault-meta/pdf-md/Lei 10.406-2002 Código Civil (Planalto, vigente).md`:9233-9253 e art. 1.220
 
 ### 03/11
 

@@ -1,23 +1,22 @@
 ---
 tipo: painel
-gerado: 09/11/2026 13:21
+gerado: 09/11/2026 18:16
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 09/11/2026 13:21. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 09/11/2026 18:16. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só RS; Santos e Bahia ficam de fora.
 
-**Hoje (09/11/2026):** 15 ilusão(ões) de saber · 3 tópico(s) para reler · 13 para refazer · 26 por esquecimento · 153 conceito(s) voltam hoje · 16 dominado(s) vencem.
+**Hoje (09/11/2026):** 16 ilusão(ões) de saber · 3 tópico(s) para reler · 18 para refazer · 36 por esquecimento · 151 conceito(s) voltam hoje · 16 dominado(s) vencem.
 
 ## 🎯 Ilusão de saber (errou com certeza) — vão primeiro
 
 | Conceito | Histórico |
 | --- | --- |
-| [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — omissão quando valores informados por terceiros superam o declarado, não inferiores | ❌ 13/10 (IBAM, exceção) → ❌ 01/11 (FCC, exceção) 🎯certeza → ✅ 01/11 (FCC, caso prático) |
 | [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] — decadência de fato de 2018 sem pagamento completa-se em 31/12/2023, último dia do 5º ano | ❌ 14/10 (IBAM, caso prático) → ❌ 01/11 (FCC, definição) → ❌ 01/11 (FCC, caso prático) 🎯certeza → ✅ 01/11 (FCC, sequência) |
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.820/89 e RICMS (Decreto 37.699/97): estrutura]] — mostruário: amostra com valor comercial a empregado ou representante; peças idênticas não formam mostruário | ❌ 01/11 (FCC, definição) 🎯certeza → ✅ 01/11 (FCC, caso prático) |
 | [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]] — reincidente, depois do trânsito: prazos aumentados de um terço, calculados sobre a pena aplicada | ❌ 03/11 (FCC, definição) 🎯certeza → ❌ 04/11 (FCC, caso prático) → ✅ 04/11 (FCC, comparação) → ✅ 04/11 (FCC, exceção) |
@@ -25,10 +24,12 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — desistência da impugnação: 25% da multa, pagamento integral em 15 dias, sem outra redução | ❌ 29/10 (FCC, caso prático) → ✅ 29/10 (FCC, sequência) → ❌ 30/10 (FCC, exceção) 🎯certeza → ✅ 30/10 (FCC, definição) → ✅ 01/11 (FCC, comparação) → ✅ 03/11 (FCC, comparação) |
 | [[P1 - Contabilidade Geral#DMPL]] — reserva de lucros não altera o total do PL; reserva de capital altera | ❌ 09/11 (FCC, comparação) → ❌ 09/11 (FCC, caso prático) 🎯certeza → ❌ 09/11 (FCC, caso prático) 🎯certeza |
 | [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] — contratado e não liberado: controle em contas próprias ou redutora, e nota explicativa | ❌ 09/11 (FCC, definição) 🎯certeza |
+| [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] — mandato classista: sem remoção ou redistribuição de ofício; tempo conta, exceto promoção por merecimento | ❌ 09/11 (FCC, caso prático) 🎯certeza |
 | [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] — prazo de apreciação para programas de conformidade: 30 dias, os demais 180 | ✅ 01/11 (FCC, exceção) → ❌ 06/11 (FCC, exceção) 🎯certeza → ✅ 07/11 (FCC, comparação) → ✅ 08/11 (FCC, caso prático) → ❌ 09/11 (FCC, exceção) → ✅ 09/11 (FCC, sequência) |
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 8.821/89 e Decreto 33.156/89]] — usufruto simultâneo com acrescer: fato gerador na morte de um dos usufrutuários | ✅ 25/10 (FCC, exceção) → ❌ 04/11 (FCC, caso prático) → ❌ 08/11 (FCC, comparação) 🎯certeza → ✅ 09/11 (FCC, caso prático) |
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — IPVA lançado: novo no dia do registro; usado em 1º de janeiro, com a tabela publicada | ❌ 08/11 (FCC, comparação) 🎯certeza → ✅ 09/11 (FCC, definição) |
 | [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e]] — ativo fiscal diferido: diferenças temporárias dedutíveis, se provável lucro tributável futuro | ❌ 06/11 (FCC, definição) 🎯certeza → ✅ 07/11 (FCC, caso prático) → ❌ 08/11 (FCC, exceção) → ✅ 08/11 (FCC, definição) |
+| [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] — omissão quando valores informados por terceiros superam o declarado, não inferiores | ❌ 13/10 (IBAM, exceção) → ❌ 01/11 (FCC, exceção) 🎯certeza → ✅ 01/11 (FCC, caso prático) → ✅ 09/11 (FCC, caso prático) |
 | [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] — Auto de Lançamento não é lavrado para tributo já declarado pelo contribuinte (guia, confissão, homologação) | ❌ 05/11 (FCC, exceção) → ✅ 05/11 (FCC, comparação) → ❌ 06/11 (FCC, caso prático) 🎯certeza → ✅ 07/11 (FCC, definição) → ✅ 08/11 (FCC, caso prático) → ✅ 09/11 (FCC, comparação) |
 | [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] — pedido de parcelamento, ainda que indeferido, interrompe a prescrição (Súmula 653) | ❌ 06/11 (FCC, caso prático) 🎯certeza → ❌ 07/11 (FCC, exceção) → ❌ 08/11 (FCC, caso prático) 🎯certeza → ✅ 08/11 (FCC, comparação) → ✅ 09/11 (FCC, comparação) |
 | [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] — multa isolada sem tributo vinculado: teto de 20% do valor da operação (30% com agravantes) | ❌ 09/11 (FCC, caso prático) 🎯certeza → ✅ 09/11 (FCC, caso prático) |
@@ -46,14 +47,19 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
 | [[P1 - Contabilidade Geral#DFC, DMPL e DVA]] | errou em 09/11 (0%) · correção já escrita em 09/11 — refaça questões do tópico | 6.6% | 2 |
+| [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 09/11 (67%) · correção já escrita em 09/11 — refaça questões do tópico | 17.4% | 4 |
+| [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]] | errou em 09/11 (20%) · correção já escrita em 09/11 — refaça questões do tópico | 6.9% | 4 |
 | [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] | errou em 09/11 (67%) · correção já escrita em 09/11 — refaça questões do tópico | 14.6% | 3 |
-| [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] | errou em 01/11 (0%) · correção já escrita em 01/11 — refaça questões do tópico | 4.7% | 0 |
+| [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]] | errou em 09/11 (33%) · correção já escrita em 09/11 — refaça questões do tópico | 6.7% | 0 |
+| [[P1 - Direito Constitucional#- Poder Legislativo (arts. 44 a 75);]] | errou em 09/11 (33%) · correção já escrita em 09/11 — refaça questões do tópico | 4.7% | 0 |
+| [[P1 - Direito Constitucional#- Administração Pública (arts. 37 a 43);]] | errou em 09/11 (50%) · correção já escrita em 09/11 — refaça questões do tópico | 6.0% | 3 |
 | [[P2 - CASP#- Balanço Orçamentário]] | errou em 09/11 (60%) · correção já escrita em 09/11 — refaça questões do tópico | 6.3% | 1 |
 | [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 4.5% | 0 |
 | [[P1 - Direito Empresarial#Sociedades (Código Civil, arts. 981 a 1.122)]] | errou em 27/10 (0%) · correção já escrita em 04/11 — refaça questões do tópico | 1.5% | — |
 | [[P1 - Contabilidade Geral#Contabilidade Basica]] | errou em 03/11 (67%) · correção já escrita em 09/11 — refaça questões do tópico | 4.1% | 4 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]] | errou em 03/11 (67%) · correção já escrita em 08/11 — refaça questões do tópico | 4.1% | 4 |
-| [[P2 - Reforma Tributária#BLOCO 5 . LC 214: Administração do IBS e da CBS e Imposto Seletivo]] | errou em 01/11 (50%) · correção já escrita em 01/11 — refaça questões do tópico | 2.0% | 0 |
+| [[P2 - Reforma Tributária#LC 227/26 . Comitê Gestor do IBS (CGIBS)]] | errou em 09/11 (33%) · correção já escrita em 09/11 — refaça questões do tópico | 2.0% | 0 |
+| [[P2 - Reforma Tributária#BLOCO 2.  LC 214: Regra-Matriz de Incidência Tributária (RMIT) (IBS/CBS sobre Operações II)]] | errou em 09/11 (50%) · correção já escrita em 09/11 — refaça questões do tópico | 2.0% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 09/11 (60%) · correção já escrita em 09/11 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Reforma Tributária#BLOCO 3 . LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração (IBS/CBS sobre Operações III/IV)]] | errou em 09/11 (57%) · correção já escrita em 09/11 — refaça questões do tópico | 2.0% | 0 |
 | [[P1 - Direito Empresarial#Sociedade em comum]] | errou em 27/10 (67%) · correção já escrita em 27/10 — refaça questões do tópico | 1.5% | — |
@@ -69,6 +75,9 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]] | último contato 01/11 (8 dias) · intervalo de 7d para dom 0 | 6.9% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] | último contato 28/10 (12 dias) · intervalo de 7d para dom 2 | 6.9% | 2 |
 | [[P1 - Auditoria#Auditoria Interna;]] | revisão agendada vencida desde 28/08 | 6.6% | 0 |
+| [[P2 - CASP#- Redução ao valor recuperável]] | último contato 25/09 (45 dias) · intervalo de 7d para dom 1 | 4.0% | 1 |
+| [[P2 - CASP#- BP]] | último contato 02/10 (38 dias) · intervalo de 7d para dom 1 | 4.0% | 1 |
+| [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]] | último contato 21/09 (49 dias) · intervalo de 7d para dom 0 | 3.2% | 0 |
 | [[P1 - Contabilidade Geral#Balanço patrimonial e DRE]] | último contato 27/10 (13 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
 | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] | último contato 27/10 (13 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
 | [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] | último contato 23/10 (17 dias) · intervalo de 15d para dom 3 | 13.4% | 3 |
@@ -78,17 +87,14 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]] | último contato 27/10 (13 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);]] | último contato 27/10 (13 dias) · intervalo de 7d para dom 0 | 2.2% | 0 |
 | [[P2 - CASP#- DFC]] | último contato 01/11 (8 dias) · intervalo de 7d para dom 2 | 5.6% | 2 |
+| [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e]] | último contato 01/10 (39 dias) · intervalo de 7d para dom 1 | 2.4% | 1 |
 | [[P1 - Administração Geral#- Processo de planejamento]] | último contato 01/11 (8 dias) · intervalo de 7d para dom — | 3.3% | — |
 | [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] | último contato 01/11 (8 dias) · intervalo de 7d para dom 0 | 3.2% | 0 |
 | [[P1 - Administração Geral#- Administrador e Administração]] | revisão agendada vencida desde 30/09 | 3.3% | — |
 | [[P1 - Administração Geral#Resumo do capítulo Administrador]] | revisão agendada vencida desde 30/09 | 3.3% | — |
 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
-| [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]] | último contato 27/10 (13 dias) · intervalo de 7d para dom — | 1.5% | — |
-| [[P1 - Direito Constitucional#- Da Nacionalidade (arts. 12 e 13 da CF/1988)]] | último contato 01/11 (8 dias) · intervalo de 7d para dom 0 | 2.3% | 0 |
-| [[P1 - Direito Empresarial#Prepostos e gerente]] | último contato 28/10 (12 dias) · intervalo de 7d para dom — | 1.5% | — |
-| [[P1 - Direito Empresarial#Escrituração: obrigatoriedade, livros e fichas]] | último contato 28/10 (12 dias) · intervalo de 7d para dom — | 1.5% | — |
-| [[P1 - Direito Empresarial#Sociedade em conta de participação]] | último contato 29/10 (11 dias) · intervalo de 7d para dom — | 1.5% | — |
-| _(+1 tópico(s); rode com `--max N`)_ | | | |
+| [[P2 - CASP#- Imobilizado]] | último contato 02/10 (38 dias) · intervalo de 15d para dom 3 | 3.6% | 3 |
+| _(+11 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -225,11 +231,11 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - requisição do §4º convive com o art. 197 e o compartilhamento não exige convênio — ❌ 13/10 (FCC, comparação) · ângulo sugerido: **definição**
 - termo de início vai no livro fiscal exibido, senão cópia autenticada — ❌ 13/10 (drill, sequência) → ✅ 13/10 (IBAM, comparação) · ângulo sugerido: **definição**
 
-### [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]] (2)
-- guarda dos comprovantes vai até o fim do prazo decadencial, não da prescrição — ❌ 13/10 (IBAM, comparação) → ❌ 13/10 (IBAM, caso prático) · ângulo sugerido: **definição**
-- omissão quando valores informados por terceiros superam o declarado, não inferiores — ❌ 13/10 (IBAM, exceção) → ❌ 01/11 (FCC, exceção) 🎯certeza → ✅ 01/11 (FCC, caso prático) · ângulo sugerido: **definição**
+### [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] (2)
+- tabaco: valor de referência usa obrigatoriamente o preço de venda no varejo — ❌ 13/10 (IBAM, definição) · ângulo sugerido: **caso prático**
+- base do IS na incorporação ao ativo imobilizado é o valor contábil — ❌ 13/10 (IBAM, caso prático) → ✅ 13/10 (IBAM, comparação) · ângulo sugerido: **definição**
 
-_(+44 heading(s); rode com `--max N`)_
+_(+43 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 

@@ -10,6 +10,36 @@ tags:
 
 ### 09/11
 
+> [!question]- 09/11/2026 · Reforma Tributária · CGIBS: Assessoria (1º Vice, ouvidoria) × Secretaria-Geral (2º Vice) (P19 da /slot S5)
+> **Explicação do Tutor:**
+> A ==Assessoria de Relações Institucionais== fala para fora (comunicação, ==ouvidoria== com ==3 representantes da sociedade civil==) e é dirigida pelo ==1º Vice==; a ==Secretaria-Geral== apoia o Conselho Superior e é do ==2º Vice==. A interlocução com adm. tributárias, RFB e PGFN não é da Assessoria: é da ==Diretoria Executiva==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Dado | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | quem dirige a Assessoria | 1º Vice-Presidente | 2º Vice-Presidente |
+> > | quem dirige a Secretaria-Geral | 2º Vice-Presidente | 1º Vice-Presidente |
+> > | interlocução com RFB e PGFN | Diretoria Executiva | Assessoria |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]]
+
+
+> [!question]- 09/11/2026 · Reforma Tributária · Art. 7º-A: redução a zero vem antes da isenção (P16 da /slot S5)
+> **Explicação do Tutor:**
+> Na concorrência de institutos, aplica-se primeiro o ==mais forte==: ==redução a zero== → suspensão convertida em zero → ==isenção== → diferimento → redução parcial. Duas reduções de alíquota só somam com ==previsão expressa==; sem ela, ==prevalece a maior==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | isenção × alíquota zero | alíquota zero primeiro | isenção primeiro |
+> > | duas reduções, sem previsão | prevalece a maior | cumulam / prevalece a menor |
+> > | principal + acessório | fornecimento único, tratamento do principal | tributação independente |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Fornecimentos diversos na mesma operação e ordem dos institutos (arts. 7º e 7º-A)]]
+
+
 > [!question]- 09/11/2026 · Reforma Tributária · Art. 40: imobilizado ou até 150% da média mensal dos 24 meses (F4 da /revisao)
 > **Explicação do Tutor:**
 > Duas portas para o prazo curto: ==ativo imobilizado== ou pedido de até ==150%== da média ==mensal== dos ==24 meses== anteriores (sem o imobilizado na conta).

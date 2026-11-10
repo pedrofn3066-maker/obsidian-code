@@ -6669,7 +6669,7 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
 
 A decretação da medida cautelar fiscal produz a **indisponibilidade imediata** dos bens do requerido, até o limite da satisfação da obrigação (art. 4º).
 
-Quando proposta contra pessoa jurídica, a indisponibilidade recai **somente sobre os bens do ativo permanente**, podendo **estender-se** aos bens:
+Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style="background:rgba(255,0,0,0.25)">somente sobre os bens do ativo permanente</mark>**, podendo **estender-se** aos bens:
 
 - Do acionista **controlador**
     

@@ -11,6 +11,9 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: Ressarcimento, Ordem dos Institutos e CGIBS
+> ![[Mapa de erros - Ressarcimento, Institutos e CGIBS (09-11).excalidraw]]
+
 > [!example]- 🗺️ Mapa mental: Caminho do erro: revisão de 09/11 (Tributário, Reforma, CASP, Contabilidade Geral)
 > ![[Mapa de raciocínio - Revisão (09-11).excalidraw]]
 
@@ -45,7 +48,7 @@ tags:
 
 ### 09/11
 
-> [!calendar]- 📅 09/11/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 09/11/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 09/11 06:25 · Reforma Tributária · Treino de ressarcimento na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — ativo imobilizado sem programa de conformidade: 60 dias, não 15 (reincidente de 08/11)
 > > Pela LC 214/2025, um contribuinte que não participa de programa de conformidade pede o ressarcimento de saldo credor de IBS e CBS gerado por bens incorporados ao seu ativo imobilizado. O prazo para apreciar o pedido é de até
 > >
@@ -131,6 +134,70 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1505`) · grifei em vermelho "24 meses anteriores" (1505)
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1505` (Resumo LC 214 Tít. I, p. 52–53)
+>
+> > [!question]- 09/11 15:40 · Reforma Tributária · Treino de fornecimentos diversos na LC 214 (estilo FCC, item ilustrativo, sem lastro de prova) — ordem dos institutos: redução a zero vem antes da isenção
+> > Sobre os fornecimentos diversos na mesma operação e a concorrência de institutos, a LC 214/2025 estabelece que
+> >
+> > (A) a especificação de cada fornecimento e do seu valor é sempre obrigatória, ainda que todos tenham o mesmo tratamento tributário.
+> > (B) havendo um fornecimento principal e outros acessórios, cada um é tributado de forma independente, segundo o seu próprio tratamento.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">comportando a mesma operação isenção e redução a zero da alíquota, aplica-se primeiro a isenção.</mark>
+> > (D) <mark style="background:#affad1">havendo mais de uma redução de alíquota na mesma operação, sem previsão expressa de cumulação, prevalece a maior redução.</mark>
+> > (E) a cobrança unificada em desacordo com a regra de especificação faz que todos os fornecimentos recebam o tratamento do fornecimento principal.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Quando cabe mais de um benefício na mesma operação, a lei manda aplicar primeiro o ==mais forte==: a ==redução a zero da alíquota== vem em 1º lugar, a suspensão convertida em zero em 2º, e só então a ==isenção== (3º), o diferimento (4º) e a redução parcial (5º). Duas reduções de alíquota só se somam com ==previsão expressa==; sem ela, ==prevalece a maior==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ordem (art. 7º-A) | Instituto |
+> > > | --- | --- |
+> > > | 1º | redução a zero de alíquota |
+> > > | 2º | suspensão com conversão em alíquota zero |
+> > > | 3º | isenção |
+> > > | 4º | diferimento |
+> > > | 5º | redução de alíquota (não zero) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que a isenção, por ser o benefício "clássico", vem antes. Na LC 214, a alíquota zero vem primeiro. As outras erradas trocam a exceção do art. 7º (mesmo tratamento dispensa a especificação; o acessório segue o principal) e o efeito da cobrança unificada (cada fornecimento independente, com a base arbitrada).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 214/2025, art. 7º-A (como resumido no cofre): ordem de aplicação quando couber mais de um instituto à mesma operação: (I) redução a zero de alíquota; (II) suspensão com conversão em alíquota zero; (III) isenção; (IV) diferimento; (V) redução de alíquota distinta da do inciso I. Parágrafo único: mais de uma redução de alíquota: (I) cumulação só com previsão expressa; (II) sem previsão de cumulação, prevalece a maior redução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Fornecimentos diversos na mesma operação e ordem dos institutos (arts. 7º e 7º-A)]] (`MATERIAS/P2 - Reforma Tributária.md:1080-1083`) · grifei em vermelho "(I) redução a zero de alíquota" (1082)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1080-1083` (Resumo LC 214 Tít. I, p. 16–17)
+>
+> > [!question]- 09/11 16:30 · Reforma Tributária · Treino de órgãos do CGIBS na LC 227 (estilo FCC, item ilustrativo, sem lastro de prova) — Assessoria: dirigida pelo 1º Vice, cuida da ouvidoria (com 3 representantes da sociedade civil)
+> > Sobre a Assessoria de Relações Institucionais e Interfederativas do CGIBS, nos termos da LC 227/2026, está correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é dirigida pelo 2º Vice-Presidente do CGIBS.</mark>
+> > (B) compete-lhe promover a interlocução com as administrações tributárias e as Procuradorias dos Estados, do DF e dos Municípios, com a RFB e com a PGFN.
+> > (C) <mark style="background:#affad1">é responsável pela ouvidoria, atividade em que atuam, além dos servidores dos entes federativos, 3 representantes da sociedade civil.</mark>
+> > (D) é subordinada à Diretoria Executiva.
+> > (E) promove a interlocução com o Poder Legislativo federal, mas não com entidades de representação dos contribuintes.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A Assessoria é a "voz para fora" do CGIBS: comunicação, imprensa e ==ouvidoria==, esta com ==3 representantes da sociedade civil== além dos servidores. Quem a dirige é o ==1º Vice-Presidente== (esfera diversa da do Presidente); o ==2º Vice== dirige a ==Secretaria-Geral== (apoio ao Conselho Superior). B é a armadilha que você evitou: a interlocução com as administrações tributárias, RFB e PGFN é da ==Diretoria Executiva== (art. 27, XXIII). D: subordina-se ao ==Conselho Superior==. E: ela fala também com as entidades de representação dos contribuintes.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | Quem dirige | O que faz |
+> > > | --- | --- | --- |
+> > > | Assessoria de Relações Institucionais | 1º Vice-Presidente | comunicação, ouvidoria, interlocução institucional |
+> > > | Secretaria-Geral | 2º Vice-Presidente | apoio técnico-administrativo ao Conselho Superior |
+> > > | Diretoria Executiva | Diretor-Executivo | interlocução com adm. tributárias, RFB e PGFN (XXIII) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter os Vice-Presidentes: Assessoria × Secretaria-Geral. Mnemônico do próprio cofre: o 2º Vice é da mesma esfera do Presidente e fica "em casa" (Secretaria-Geral); o 1º Vice, da outra esfera, fala para fora (Assessoria).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 227/2026 (como resumido no cofre): art. 18 — Secretaria-Geral, subordinada ao Conselho Superior e dirigida pelo 2º Vice-Presidente; art. 19 — Assessoria de Relações Institucionais e Interfederativas, subordinada ao Conselho Superior e dirigida pelo 1º Vice-Presidente, responsável pela ouvidoria e pela interlocução institucional; art. 20, parágrafo único — "Além dos servidores dos entes federativos em atuação no CGIBS, atuarão na atividade de ouvidoria 3 (três) representantes da sociedade civil escolhidos conforme critérios estabelecidos no regimento interno."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] (`MATERIAS/P2 - Reforma Tributária.md:2582-2588`) · grifei em vermelho "1º Vice-Presidente" (art. 19) · ponte: [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]]
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2582-2591` (LC 227/2026, arts. 18 a 20, PDF p. 42–44)
 
 ### 08/11
 

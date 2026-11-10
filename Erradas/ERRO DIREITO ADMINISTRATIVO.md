@@ -11,6 +11,12 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+> [!example]- 🗺️ Mapa mental: Erros de 09/11: Improbidade, Lei 14.133 e Lei 8.112
+> ![[Mapa de erros - Improbidade, Contratos e 8.112 (09-11).excalidraw]]
+
+> [!example]- 🗺️ Mapa mental: Reincidentes e certezas erradas (09/11)
+> ![[Mapa de erros - Reincidentes e certezas (09-11).excalidraw]]
+
 - **Controle da Administração (TCU/Tribunais de Contas)** — 24/09: 2 de 5 erros do caderno "DADM Ninja" foram nesse tema (sustar ato/contrato, julgar x apreciar contas, Súmula 347, competência STF x STJ p/ crime de responsabilidade de Ministro de Tribunal de Contas). Coincide com o heading que estava **vazio** no cofre até hoje — gargalo de conteúdo confirmado, não falha de leitura. **Atualização 08/10:** o bizu Guruja de Controle foi absorvido em `P1 - Direito Administrativo` (recursos administrativos, prazos de decadência e prescrição, instrumentos de controle judicial, SV 21, Súmula 430 do STF, Súmula 665 do STJ, RE 684.612 e prévio requerimento administrativo), então o heading não está mais vazio nesses pontos. A parte do TCU (art. 71) já estava no cofre.
 - **Bens Públicos (domínio eminente x patrimonial, formas de uso por particular)** — 24/09: outros 2 de 5 erros foram aqui. Mesmo padrão: heading também estava vazio até hoje.
 - **Lei 9.784/1999 (processo administrativo federal)** — 29/09: 3 dos 7 erros do caderno C03 DADM vieram daqui — direitos do administrado no art. 3º (#4099196 e #2502984, IBAM) e prazo/prioridade nos arts. 49 e 69-A (#2926827). O heading do cofre só tem a jurisprudência do art. 54 (sem os arts. 2º a 9º): gargalo de conteúdo confirmado, não falha de leitura.
