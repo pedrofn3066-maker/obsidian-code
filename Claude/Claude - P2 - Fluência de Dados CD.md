@@ -8,6 +8,77 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · P2 - Fluência de Dados CD · IA fraca é limite de escopo e cognição, não de infraestrutura proprietária
+> **Pergunta:** erro da `/caderno` (lote CD15): aceitei "usa só infraestrutura proprietária do fabricante" como justificativa de IA fraca.
+>
+> **Explicação do Tutor:**
+> A ==IA fraca== se define pelo ==limite do que faz==: ==tarefas específicas==, dentro de ==funções predefinidas==, sem cognição completa. Propriedade da infraestrutura ou fornecedor do modelo (ChatGPT) não mudam a classificação. Teste: a frase explica por que ela ==não generaliza==? Se não, é distrator.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Justificativa | Fala de | Classifica como fraca? |
+> > | --- | --- | --- |
+> > | tarefas específicas, escopo predefinido | capacidade | sim |
+> > | infraestrutura proprietária | propriedade | não |
+> > | usa ChatGPT | tecnologia usada | não |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] (`MATERIAS/P2 - Fluência de Dados CD.md:838`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Fluência de Dados CD#10/11]]
+
+> [!question]- 10/11/2026 · P2 - Fluência de Dados CD · Reincidência: IA estreita é escopo predefinido, não infraestrutura
+> **Pergunta:** erro da `/caderno` (lote CD16, chute): marquei que a ANI é estreita "porque roda em infraestrutura proprietária".
+>
+> **Explicação do Tutor:**
+> ==Estreita== é ==estreita no escopo==: só o ==conjunto de funções predefinidas==, sem desviar do programado. É o mesmo ponto do CD15, com o distrator agora como definição. A ANI também ==não evolui sozinha== até a AGI.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | O que define |
+> > | --- | --- |
+> > | IA fraca/estreita | tarefas específicas, funções predefinidas |
+> > | IA forte/geral | cognição completa (não vem da estreita sozinha) |
+> > | infraestrutura proprietária | nada: não classifica |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] (`MATERIAS/P2 - Fluência de Dados CD.md:838`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Fluência de Dados CD#10/11]]
+
+> [!question]- 10/11/2026 · P2 - Fluência de Dados CD · Random Forest é ensemble de árvores; independência condicional é Naive Bayes
+> **Pergunta:** erro da `/caderno` (lote CD17): dei a descrição do Naive Bayes para o Random Forest (o inverso do erro de 07/10).
+>
+> **Explicação do Tutor:**
+> ==Floresta== = ==muitas árvores==: o Random Forest é um ==ensemble de árvores de decisão==, supervisionado. ==Independência condicional== e ==probabilidade== são do ==Naive Bayes==. Amarre nome e selo: floresta → árvores; Bayes → probabilidade.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Algoritmo | Selo |
+> > | --- | --- |
+> > | Random Forest | várias árvores (ensemble) |
+> > | Naive Bayes | probabilidade, independência condicional |
+> > | SVM | hiperplano |
+> > | KNN | vizinhos |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`MATERIAS/P2 - Fluência de Dados CD.md:600, 634`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Fluência de Dados CD#10/11]]
+
+> [!question]- 10/11/2026 · P2 - Fluência de Dados CD · BERT e RoBERTa também são LLMs (codificadores bidirecionais)
+> **Pergunta:** erro da `/caderno` (lote CD17, chute): marquei F na lista "GPT, Llama, BERT e RoBERTa são LLMs".
+>
+> **Explicação do Tutor:**
+> A lista da nota tem ==GPT==, ==Llama== e os ==codificadores bidirecionais BERT e RoBERTa==: todos são LLMs. O nome menos conhecido não torna a lista falsa. As palavras viram ==vetores== (embeddings), não números isolados.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modelo | Tipo |
+> > | --- | --- |
+> > | GPT-3/GPT-4 | LLM (via ChatGPT) |
+> > | Llama | LLM |
+> > | BERT, RoBERTa | LLM, codificador bidirecional |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] (`MATERIAS/P2 - Fluência de Dados CD.md:889`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Fluência de Dados CD#10/11]]
+
 ### 01/11
 
 > [!question]- 01/11/2026 · P2 - Fluência de Dados CD · Regras de associação: suporte é simétrico, confiança não; FP-Growth não gera candidatos

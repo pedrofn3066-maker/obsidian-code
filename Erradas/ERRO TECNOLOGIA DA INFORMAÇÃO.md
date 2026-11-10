@@ -20,6 +20,267 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (8 dúvidas · clique para expandir)
+> > [!question]- 10/11 13:13 · Tecnologia da Informação · Treino de COBIT 2019 pela /caderno CD5 (estilo FCC, item ilustrativo, sem lastro de prova) — perfil de risco reúne os cenários de risco; cenário de ameaças é só normal × alto
+> > No COBIT 2019, o fator de projeto que reúne as categorias de cenários de risco ligados à I&T a que a empresa está exposta, avaliadas por probabilidade e impacto, é o
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cenário de ameaças.</mark>
+> > (B) requisitos de conformidade.
+> > (C) <mark style="background:#affad1">perfil de risco.</mark>
+> > (D) problemas relacionados à I&T.
+> > (E) papel da TI.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ==perfil de risco== é o fator que olha para ==dentro==: quais ==categorias de cenários de risco== de I&T a empresa enfrenta, medidas por ==probabilidade × impacto==. O ==cenário de ameaças== olha o ==ambiente== em que ela opera e tem só duas opções: ==normal== ou ==alto==. A palavra "ameaça" puxa para a A, mas o enunciado descreve o perfil de risco.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fator de projeto | Opções |
+> > > | --- | --- |
+> > > | perfil de risco | categorias de cenários de risco (probabilidade × impacto) |
+> > > | cenário de ameaças | normal × alto |
+> > > | requisitos de conformidade | baixo, normal, alto |
+> > > | problemas relacionados à I&T | pontos de dor (severidade 1 a 3) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Descrever o perfil de risco e chamar de cenário de ameaças (a FCC já usou Risk Profile e Threat Landscape como distratores um do outro no TRT-18 2022).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Perfil de risco | categorias de cenários de risco (probabilidade × impacto)"; "Cenário de ameaças | normal × alto".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Componentes, áreas de foco e fatores de projeto]] (`MATERIAS/P2 - Tecnologia da Informação.md:1483-1485`) · caderno C02 TINFO SGE do Guruja
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1483-1485` (Estratégia, "TI para SEFAZ-RS", aula 14, COBIT 2019, p. 15-27; sem texto oficial da ISACA no cofre)
+>
+> > [!question]- 10/11 13:13 · Tecnologia da Informação · Treino de COBIT 2019 pela /caderno CD5 (estilo FCC, item ilustrativo, sem lastro de prova) — áreas de foco não são os domínios: nuvem, privacidade e DevOps, em número ilimitado
+> > Sobre as áreas de foco do COBIT 2019, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">São exatamente cinco e coincidem com os domínios EDM, APO, BAI, DSS e MEA.</mark>
+> > (B) Restringem-se a temas de segurança cibernética.
+> > (C) Seu número é fixado em 40, um para cada objetivo de governança e gestão.
+> > (D) <mark style="background:#affad1">Computação em nuvem, privacidade e DevOps são exemplos, e cada uma pode ser tratada por um conjunto de objetivos de governança e gestão e seus componentes.</mark>
+> > (E) Substituem os fatores de projeto na personalização do sistema de governança.
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > ==Área de foco== é um ==tema== de governança (PMEs, segurança cibernética, transformação digital, ==nuvem, privacidade, DevOps==) que se trata com ==um conjunto de objetivos e componentes==. Não é domínio: os ==domínios são 5 e fixos== (EDM, APO, BAI, DSS, MEA); as áreas de foco são em número ==virtualmente ilimitado==, e é isso que torna o COBIT aberto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Domínios | Áreas de foco |
+> > > | --- | --- | --- |
+> > > | quantos | 5, fixos | virtualmente ilimitadas |
+> > > | o que são | agrupam os 40 objetivos | temas (nuvem, privacidade, DevOps) |
+> > > | como se usam | modelo de referência | tratadas por conjunto de objetivos e componentes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir a lista fixa (5 domínios, 40 objetivos) com a lista aberta (áreas de foco).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Áreas de foco: temas de governança tratáveis por um conjunto de objetivos e componentes. Exemplos: [...] computação em nuvem, privacidade e DevOps. O número é virtualmente ilimitado, o que torna o COBIT aberto (CESPE, SEFAZ-AL 2021)."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Componentes, áreas de foco e fatores de projeto]] (`MATERIAS/P2 - Tecnologia da Informação.md:1475`) · caderno C02 TINFO SGE do Guruja
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1475` (Estratégia, "TI para SEFAZ-RS", aula 14, COBIT 2019, p. 15-27; sem texto oficial da ISACA no cofre)
+>
+> > [!question]- 10/11 13:19 · Tecnologia da Informação · Treino de COBIT 2019 pela /caderno CD6 (estilo FCC, item ilustrativo, sem lastro de prova) — objetivos de governança só no EDM; BAI é gestão
+> > No COBIT 2019, os objetivos de governança estão agrupados no domínio
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Construir, Adquirir e Implementar (BAI).</mark>
+> > (B) Alinhar, Planejar e Organizar (APO).
+> > (C) Entregar, Servir e Suportar (DSS).
+> > (D) <mark style="background:#affad1">Avaliar, Dirigir e Monitorar (EDM).</mark>
+> > (E) Monitorar, Avaliar e Analisar (MEA).
+> >
+> > **Marquei:** 🟥 A (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Dos 5 domínios, ==só o EDM (Avaliar, Dirigir e Monitorar) é de governança==, a cargo da diretoria: avalia, ==define a direção== e monitora. Os outros quatro são ==gestão==: APO planeja, ==BAI constrói e adquire==, DSS entrega e suporta, MEA monitora o desempenho. O BAI (A) é justamente a troca da questão original (CEBRASPE, CNPq 2024).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio | Lado | Objetivos |
+> > > | --- | --- | --- |
+> > > | EDM | governança | 5 |
+> > > | APO | gestão | 14 |
+> > > | BAI | gestão | 11 |
+> > > | DSS | gestão | 6 |
+> > > | MEA | gestão | 4 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr os objetivos de governança num domínio de gestão (BAI) ou chamar o MEA de governança porque ele "monitora".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "São 40 objetivos de governança e gestão em 5 domínios [...] Só o EDM é de governança, a cargo da diretoria; os outros quatro são de gestão."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 5 domínios e os 40 objetivos]] (`MATERIAS/P2 - Tecnologia da Informação.md:1518-1522`) · caderno C02 TINFO SGE do Guruja, Q19
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1518-1526` (Estratégia, "TI para SEFAZ-RS", aula 14, COBIT 2019, p. 31-43; sem texto oficial da ISACA no cofre)
+>
+> > [!question]- 10/11 13:35 · Tecnologia da Informação · Treino de COBIT 2019 pela /caderno CD9 (estilo FCC, item ilustrativo, sem lastro de prova) — "alinhado a grandes padrões" é princípio da estrutura, não do sistema
+> > Entre os princípios do sistema de governança do COBIT 2019, está o de
+> >
+> > (A) manter um sistema de governança estático e estável.
+> > (B) concentrar-se nas funções do departamento de TI.
+> > (C) <mark style="background:#affad1">distinguir governança de gestão.</mark>
+> > (D) unificar governança e gestão num modelo único.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">estar alinhado a grandes padrões do mercado.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O COBIT 2019 tem ==dois grupos de princípios==. Os ==3 da estrutura (framework)== falam do próprio modelo: ==baseado em modelo conceitual, aberto e flexível, alinhado a grandes padrões==. Os ==6 do sistema== falam da empresa: valor às partes interessadas, abordagem holística, sistema dinâmico, ==distinção entre governança e gestão==, adaptado às necessidades e ponta a ponta. A E é verdadeira sobre o COBIT, mas é princípio da ==estrutura==, não do sistema. A, B e D são antônimos de princípios do sistema.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Estrutura (3) | Sistema (6) |
+> > > | --- | --- |
+> > > | modelo conceitual | valor às partes interessadas |
+> > > | aberto e flexível | abordagem holística |
+> > > | alinhado a grandes padrões | dinâmico |
+> > > | | distinção governança × gestão |
+> > > | | adaptado às necessidades |
+> > > | | ponta a ponta |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer um princípio verdadeiro do outro grupo (estrutura no lugar de sistema) junto com antônimos óbvios.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Princípios da estrutura (framework) de governança, 3: baseado em um modelo conceitual; aberto e flexível; alinhado a grandes padrões. Princípios do sistema de governança, 6: fornecer valor para as partes interessadas; abordagem holística; sistema de governança dinâmico; distinção entre governança e gestão; adaptado às necessidades da empresa; sistema de governança de ponta a ponta."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Princípios: estrutura × sistema de governança]] (`MATERIAS/P2 - Tecnologia da Informação.md:1436-1445`) · caderno C02 TINFO SGE do Guruja, Q15 (volta)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1434-1452` (Estratégia, "TI para SEFAZ-RS", aula 14, COBIT 2019, p. 8-12; sem texto oficial da ISACA no cofre)
+>
+> > [!question]- 10/11 16:42 · Tecnologia da Informação · Treino de PMBOK 7 pela /caderno CD10 (estilo FCC, item ilustrativo, sem lastro de prova) — sistema de entrega de valor: portfólios, programas, projetos, produtos e operações
+> > Segundo o PMBOK 7ª edição, podem fazer parte do sistema de entrega de valor:
+> >
+> > (A) supervisão, controle e avaliação de valor.
+> > (B) <mark style="background:#affad1">portfólios, programas, projetos, produtos e operações.</mark>
+> > (C) iniciação, planejamento, execução, monitoramento e encerramento.
+> > (D) as dez áreas de conhecimento da edição anterior.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">os doze princípios do gerenciamento de projetos.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O ==sistema de entrega de valor== é o conjunto de ==atividades estratégicas para construir, sustentar ou promover a organização==, e o que entra nele são as ==iniciativas que geram valor==: ==portfólios, programas, projetos, produtos e operações==. Os doze princípios (E) orientam o ==comportamento== de quem gerencia, não são componentes. Supervisão e controle (A) são funções da ==governança==; os grupos de processos (C) e as dez áreas (D) são da ==edição anterior==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conceito do PMBOK 7 | O que é |
+> > > | --- | --- |
+> > > | sistema de entrega de valor | portfólios, programas, projetos, produtos, operações |
+> > > | princípios (12) | como se comportar |
+> > > | domínios (8) | onde se concentra o trabalho |
+> > > | governança | supervisão, controle, decisão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os componentes (iniciativas) por funções de governança ou por outros blocos do PMBOK (princípios, áreas, grupos de processos).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Sistema de entrega de valor | atividades estratégicas para construir, sustentar ou promover a organização; portfólios, programas, projetos, produtos e operações podem fazer parte dele".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#O que mudou no PMBOK 7]] (`MATERIAS/P2 - Tecnologia da Informação.md:1120`) · caderno C02 TINFO SGE do Guruja, Q6
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1113-1122` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 155-156; sem texto oficial do PMI no cofre)
+>
+> > [!question]- 10/11 16:58 · Tecnologia da Informação · Treino de PMBOK 7 pela /caderno CD12 (estilo FCC, item ilustrativo, sem lastro de prova) — abordagem de desenvolvimento e ciclo de vida trata de abordagem, cadência e fases (não de métricas)
+> > O domínio de desempenho da abordagem de desenvolvimento e do ciclo de vida trata de
+> >
+> > (A) estimativas, orçamento e reservas de contingência.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">métricas, linhas de base e indicadores de desempenho.</mark>
+> > (C) cultura e ambiente para uma equipe de alto desempenho.
+> > (D) <mark style="background:#affad1">abordagem (preditiva, adaptativa ou híbrida), cadência das entregas e fases do projeto.</mark>
+> > (E) escopo, requisitos e custo da qualidade.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O domínio diz ==como o projeto vai ser tocado==: a ==abordagem== (preditiva, adaptativa ou híbrida), a ==cadência== das entregas (única, múltiplas, periódicas, contínua) e as ==fases==. ==Métricas e linhas de base== (B) são do domínio da ==medição==; estimativas e reservas (A), do planejamento; cultura (C), da equipe; escopo e qualidade (E), da entrega.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio | Do que trata |
+> > > | --- | --- |
+> > > | abordagem de desenvolvimento e ciclo de vida | abordagem (preditiva, adaptativa, híbrida), cadência, fases |
+> > > | medição | métricas, linha de base, dashboard, KPIs |
+> > > | planejamento | estimativas, cronograma, orçamento e reservas |
+> > > | entrega | escopo, requisitos, qualidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar as atribuições entre domínios vizinhos: aqui, ciclo de vida recebeu as de medição (e, no item seguinte do mesmo lote, o inverso).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Abordagem de desenvolvimento e ciclo de vida | abordagem, cadência e fases | preditiva [...], adaptativa [...], híbrida; cadência: entrega única, múltiplas, periódicas, contínua".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] (`MATERIAS/P2 - Tecnologia da Informação.md:1168`) · caderno C02 TINFO SGE do Guruja · par trocado com o item vizinho do mesmo lote (CD12)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1159-1175` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 90-124; sem texto oficial do PMI no cofre)
+>
+> > [!question]- 10/11 16:58 · Tecnologia da Informação · Treino de PMBOK 7 pela /caderno CD12 (estilo FCC, item ilustrativo, sem lastro de prova) — comparar com a linha de base é do domínio da medição
+> > No PMBOK 7ª edição, comparar o desempenho com as linhas de base de escopo, cronograma e custo, para mensurar e controlar a execução, é trabalho do domínio de
+> >
+> > (A) partes interessadas.
+> > (B) equipe.
+> > (C) <mark style="background:#affad1">medição.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">abordagem de desenvolvimento e ciclo de vida.</mark>
+> > (E) trabalho do projeto.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem ==avalia o desempenho e age para mantê-lo== é a ==medição==: ==métricas, linha de base==, painel de controle e KPIs *leading* e *lagging*. A ==linha de base== é a referência contra a qual se compara o realizado. O ciclo de vida (D) escolhe a abordagem e a cadência; não mede.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio | Do que trata |
+> > > | --- | --- |
+> > > | abordagem de desenvolvimento e ciclo de vida | abordagem (preditiva, adaptativa, híbrida), cadência, fases |
+> > > | medição | métricas, linha de base, dashboard, KPIs |
+> > > | planejamento | estimativas, cronograma, orçamento e reservas |
+> > > | entrega | escopo, requisitos, qualidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Associar "controlar a execução" ao ciclo de vida, porque a execução é uma fase.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): "Medição | avaliar o desempenho e agir para mantê-lo | métrica, linha de base, painel de controle (dashboard); KPIs leading e lagging".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] (`MATERIAS/P2 - Tecnologia da Informação.md:1172`) · caderno C02 TINFO SGE do Guruja · par trocado com o item vizinho do mesmo lote (CD12)
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1159-1175` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 90-124; sem texto oficial do PMI no cofre)
+>
+> > [!question]- 10/11 17:07 · Tecnologia da Informação · Treino de PMBOK 7 pela /caderno CD13 (estilo FCC, item ilustrativo, sem lastro de prova) — medição e incerteza são domínios; stewardship e liderança são princípios
+> > São dois dos doze princípios do gerenciamento de projetos no PMBOK 7ª edição:
+> >
+> > (A) planejamento e entrega.
+> > (B) equipe e ciclo de vida.
+> > (C) <mark style="background:#affad1">ser um administrador diligente, respeitoso e atencioso (stewardship) e demonstrar comportamentos de liderança.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">medição e incerteza.</mark>
+> > (E) trabalho do projeto e medição.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > ==Princípio é conduta==, uma frase no ==imperativo== ("seja um administrador diligente", "demonstre liderança", "navegue pela complexidade"). ==Domínio é área de foco==, um ==substantivo== (medição, incerteza, planejamento, entrega, equipe). Todas as alternativas erradas listam só domínios. O risco tem os dois lados: =="otimize as respostas aos riscos"== é princípio; =="incerteza"== é domínio.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tema | Princípio (conduta) | Domínio (área) |
+> > > | --- | --- | --- |
+> > > | risco | otimize as respostas aos riscos | incerteza |
+> > > | partes interessadas | envolva-se de fato com elas | partes interessadas |
+> > > | equipe | crie um ambiente colaborativo | equipe |
+> > > | gestão | seja um administrador diligente; demonstre liderança | — |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer pares de domínios como se fossem princípios. Teste da forma: imperativo = princípio; substantivo = domínio.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (resumo do PDF): princípios "1 Seja um administrador diligente, respeitoso e atencioso [...] 6 Demonstre comportamentos de liderança [...] 10 Otimize as respostas aos riscos"; domínios "Partes interessadas, Equipe, Abordagem de desenvolvimento e ciclo de vida, Planejamento, Trabalho do projeto, Entrega, Medição, Incerteza".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Valores e os 12 princípios]] (`MATERIAS/P2 - Tecnologia da Informação.md:1136` e `:1141`, mais a lupa princípio × domínio) · [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] · caderno C02 TINFO SGE do Guruja, Q7
+> > > **Fonte:** cofre `MATERIAS/P2 - Tecnologia da Informação.md:1131-1175` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 34 e 84-128; sem texto oficial do PMI no cofre)
+
 ### 06/11
 
 > [!calendar]- 📅 06/11/2026 (6 dúvidas · clique para expandir)

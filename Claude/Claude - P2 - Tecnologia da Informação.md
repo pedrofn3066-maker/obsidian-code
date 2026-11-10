@@ -8,6 +8,94 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · PMBOK 7: princípio × domínio (CD13 da /caderno)
+> **Explicação do Tutor:**
+> Leia a ==forma da frase==. ==Imperativo== ("seja", "demonstre", "otimize", "navegue") é ==princípio==, a conduta. ==Substantivo== (medição, incerteza, entrega) é ==domínio==, a área de trabalho. Medição e incerteza são dois domínios; os princípios da resposta eram ==stewardship== e ==liderança==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Forma | Tipo | Exemplos |
+> > | --- | --- | --- |
+> > | imperativo | princípio (12) | seja um administrador diligente; demonstre liderança; otimize respostas aos riscos |
+> > | substantivo | domínio (8) | medição; incerteza; entrega; planejamento |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Valores e os 12 princípios]]
+
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · PMBOK 7: ciclo de vida × medição, trocados entre si (CD12 da /caderno)
+> **Explicação do Tutor:**
+> Pense em ==antes e durante==. O domínio da ==abordagem de desenvolvimento e ciclo de vida== decide antes ==como tocar o projeto== (preditivo, adaptativo, híbrido; cadência; fases). A ==medição== confere durante ==se está indo bem==: métricas, ==linha de base==, dashboard, KPIs.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Domínio | Pergunta | Ferramentas |
+> > | --- | --- | --- |
+> > | ciclo de vida | como vamos tocar? | preditivo, adaptativo, híbrido; cadência; fases |
+> > | medição | está indo bem? | métricas, linha de base, KPIs |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · PMBOK 7: o que compõe o sistema de entrega de valor (CD10 da /caderno, chute)
+> **Explicação do Tutor:**
+> O sistema de entrega de valor é ==onde o valor nasce==: as iniciativas ==portfólios, programas, projetos, produtos e operações==. Princípios dizem ==como agir==, domínios dizem ==onde trabalhar==, e supervisão e controle são da ==governança==. Nenhum deles é componente do sistema.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Bloco | Papel |
+> > | --- | --- |
+> > | portfólio, programa, projeto, produto, operação | componentes do sistema de entrega de valor |
+> > | 12 princípios | conduta |
+> > | supervisão, controle | governança |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#O que mudou no PMBOK 7]]
+
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · COBIT 2019: princípios da estrutura (3) × do sistema (6) (CD9 da /caderno)
+> **Explicação do Tutor:**
+> A ==estrutura== é o manual, e seus 3 princípios falam do manual: ==modelo conceitual, aberto e flexível, alinhado a padrões==. O ==sistema== é a governança rodando na empresa, e seus 6 falam da empresa: ==valor, holística, dinâmico, governança ≠ gestão, sob medida, ponta a ponta==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | Estrutura | Sistema |
+> > | --- | --- | --- |
+> > | fala de quê | do próprio modelo | da empresa |
+> > | quantos | 3 | 6 |
+> > | exemplo | alinhado a grandes padrões | distinção governança × gestão |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Princípios: estrutura × sistema de governança]]
+
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · COBIT 2019: só o EDM é governança; BAI é gestão (CD6 da /caderno, chute)
+> **Explicação do Tutor:**
+> Governança ==decide e confere==; gestão ==faz==. No COBIT 2019, isso vira domínio: ==EDM é o único de governança== (avaliar, dirigir, monitorar). ==APO, BAI, DSS e MEA são gestão==: planejar, construir, entregar e monitorar o desempenho.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Governança | Gestão |
+> > | --- | --- |
+> > | EDM (5 objetivos) | APO 14, BAI 11, DSS 6, MEA 4 |
+> > | avalia, dirige, monitora | planeja, constrói, entrega, monitora desempenho |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 5 domínios e os 40 objetivos]]
+
+
+> [!question]- 10/11/2026 · Tecnologia da Informação · COBIT 2019: perfil de risco × cenário de ameaças; áreas de foco × domínios (CD5 da /caderno, 2 chutes errados)
+> **Explicação do Tutor:**
+> Dois pares que a banca embaralha. ==Perfil de risco== lista os ==cenários de risco== (probabilidade × impacto); ==cenário de ameaças== só diz se o ambiente é ==normal ou alto==. E ==domínios são 5 e fixos==, enquanto ==áreas de foco== (nuvem, privacidade, DevOps) são ==ilimitadas== e tratadas por um conjunto de objetivos e componentes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Par | Um | Outro |
+> > | --- | --- | --- |
+> > | fatores de risco | perfil de risco: cenários (prob. × impacto) | cenário de ameaças: normal × alto |
+> > | listas | domínios: 5 fixos | áreas de foco: ilimitadas |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Componentes, áreas de foco e fatores de projeto]]
+
+
 ### 06/11
 
 > [!question]- 06/11/2026 · P2 - Tecnologia da Informação · Backup diferencial × incremental: de onde cada um conta

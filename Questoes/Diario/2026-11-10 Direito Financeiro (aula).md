@@ -8,7 +8,7 @@ assuntos:
   - "Lei de Responsabilidade Fiscal (LRF) - Bloco VII (disposições, planejamento, receita, despesa)"
   - "- Restos a pagar"
 slot:
-total: 3
+total: 4
 acertos: 3
 tempo_min:
 erro_tipo:
@@ -20,6 +20,6 @@ obs: "Gerado de Questoes/Aula/2026-11-10.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Lei de Responsabilidade Fiscal (LRF) - Bloco VII (disposições, planejamento, receita, despesa) — 1/2
 
 Log completo: [[2026-11-10]] (`Questoes/Aula/`).

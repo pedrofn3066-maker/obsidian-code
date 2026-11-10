@@ -101,6 +101,37 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Responsabilidade Tributária]] (`MATERIAS/P2 - Direito Tributário.md:1381` e `:1421`) e [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`:6751`) · reincidente (06/11, com certeza) · grifei em vermelho "tanto da multa punitiva quanto da multa moratória" (6751)
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1381`, `:1421` e `:6751` (CTN, art. 138; STJ)
+> >
+> > [!question]- 10/11 15:30 · Direito Tributário · Treino de sublimites do Simples pela /slot S2 P1 (estilo FCC, item ilustrativo, sem lastro de prova) — R$ 1,8 mi é opção de UF com PIB até 1%, não obrigação
+> > Sobre os sublimites de receita bruta para o recolhimento do ICMS e do ISS no Simples Nacional, é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">O sublimite de R$ 1.800.000,00 é obrigatório para todos os Estados com participação no PIB brasileiro de até 1%.</mark>
+> > (B) <mark style="background:#affad1">Os Estados com participação no PIB de até 1% podem optar pelo sublimite de R$ 1.800.000,00; os que não o adotarem observam o de R$ 3.600.000,00.</mark>
+> > (C) Os Estados com participação no PIB superior a 1% podem optar pelo sublimite de R$ 1.800.000,00.
+> > (D) O sublimite de R$ 3.600.000,00 vale apenas para o mercado interno, sem sublimite adicional para exportação.
+> > (E) A opção pelo sublimite produz efeitos no próprio ano-calendário da publicação do decreto estadual.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O sublimite é uma ==régua menor só para o ICMS e o ISS==: acima dela a EPP continua no Simples para os tributos federais, mas paga ICMS e ISS por fora. O ==padrão é R$ 3,6 mi== (vale para todo Estado com PIB ==acima de 1%== e para quem não adotou outro). O de ==R$ 1,8 mi é faculdade== ("poderão optar") só de Estado ou DF com PIB ==até 1%==, que o adota por ==decreto==. Em nenhum dos dois casos é obrigatório "por ter PIB pequeno".
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sublimite | Quem | Como |
+> > > | --- | --- | --- |
+> > > | R$ 1,8 mi (+ igual para exportação) | UF com PIB até 1% | opção, por decreto |
+> > > | R$ 3,6 mi (+ igual para exportação) | UF com PIB acima de 1% e UF que não optou | obrigatório |
+> > > | efeitos | ano-calendário seguinte | salvo deliberação do CGSN |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "poderão optar" por "é obrigatório", ou dar a opção do R$ 1,8 mi a Estado com PIB acima de 1%.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Res. CGSN 140/2018, art. 9º: "O Distrito Federal e os Estados cuja participação no Produto Interno Bruto (PIB) brasileiro seja de ATÉ 1% (um por cento) poderão optar pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 (um milhão e oitocentos mil reais) no mercado interno e, adicionalmente, de receita bruta anual de igual valor ao do sublimite para exportação [...]". § 1º: "Para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput E para aqueles cuja participação no PIB brasileiro seja superior a 1% (um por cento), deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de R$ 3.600.000,00 [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (`MATERIAS/P2 - Direito Tributário.md:3582` e `:3611`) · chute (?) · Pedro: "ainda não peguei a lógica por trás dos sublimites" → indicar /aula · grifei em vermelho "poderão optar" (3611)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:3580-3613` (Res. CGSN 140/2018, arts. 9º a 11)
 
 ### 09/11
 

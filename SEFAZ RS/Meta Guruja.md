@@ -4,7 +4,7 @@ meta: Meta 4
 captura: inbox/guruja-meta-20261110-1009.md
 inicio: 2026-11-10
 fim: 2026-11-16
-feitas:
+feitas: 1, 12, 18
 atualizado: 2026-11-10
 ---
 
@@ -42,6 +42,7 @@ A coluna **Troca** diz o que o slot deixa de fazer naquele dia para caber a meta
 | 2026-11-13 | S5 | 10 | |
 | 2026-11-14 | S2 | 15 | |
 | 2026-11-14 | S4 | 16 | |
+| 2026-11-14 | S5 | 14 | Civil #14 (45 min) entra no slot da Discursiva: sobram 45 min para o cofre |
 | 2026-11-16 | S3 | 8 | Micro #8 (50 min) entra no slot de Contabilidade Avançada: sobram 35 min para o cofre |
 | 2026-11-16 | S4 | 20 | |
 | 2026-11-16 | S5 | 9, 21 | 80 min de Estatística e Administrativo do Guruja: D. Tributário do cofre sai hoje |

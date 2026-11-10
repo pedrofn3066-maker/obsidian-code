@@ -35,7 +35,7 @@ tags:
 
 ### 10/11
 
-> [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 10/11/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 10/11 10:15 · LTE-RS · Treino de guia informativa pela /revisao R6 (estilo FCC, item ilustrativo, sem lastro de prova) — declarado em guia não vira Auto nem é impugnável; erro de fato corrige até a certidão ir para execução
 > > Uma empresa gaúcha declarou em guia informativa mensal o ICMS que devia e não pagou no vencimento. Sobre essa situação, é correto afirmar:
 > >
@@ -99,6 +99,69 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:402`) · reincidente (28/10 e 29/10) · grifos vermelhos já existentes, não dupliquei
 > > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395-402` (LC 192/2022, art. 3º)
+>
+> > [!question]- 10/11 11:24 · LTE-RS · Treino da LC 160 pela /caderno CD1 (estilo FCC, item ilustrativo, sem lastro de prova) — sanção à UF irregular: representação do Governador, TCU verifica a União, crédito para dívida mobiliária continua permitido
+> > O Estado X representou contra o Estado Y, que mantém benefício de ICMS sem autorização do Confaz. Considere: I. Enquanto durar a irregularidade, Y não pode contratar operação de crédito, nem mesmo para pagar a sua dívida mobiliária. II. Quem firma a representação de X é o seu Secretário de Fazenda. III. Cabe ao Tribunal de Contas da União verificar se a União aplicou a sanção. Está correto o que se afirma em
+> >
+> > (A) I, somente.
+> > (B) II, somente.
+> > (C) <mark style="background:#affad1">III, somente.</mark>
+> > (D) I e II, somente.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A UF que mantém benefício sem convênio sofre os ==impedimentos da LRF== (sem transferência voluntária, sem garantia, sem operação de crédito), mas a própria LRF ==ressalva a operação de crédito para pagar dívida mobiliária==: a I erra ao tirar a exceção. A representação é do ==Governador de Estado ou do DF==, acolhida pelo ==Ministro da Fazenda==, não do Secretário: a II erra o sujeito. A III é literal: o ==TCU== verifica a aplicação da sanção ==pela União==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa (LC 160, art. 6º) | Quem |
+> > > | --- | --- |
+> > > | representa | Governador de outro Estado ou do DF |
+> > > | acolhe e decide (30 dias para ouvir, 90 para decidir) | Ministro da Fazenda |
+> > > | verifica a aplicação pela União | TCU |
+> > > | impedimentos | LRF, art. 23, § 3º, I a III (operação de crédito, salvo dívida mobiliária) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o sujeito da representação (Secretário de Fazenda no lugar do Governador) e apagar a exceção da LRF ("nem mesmo para dívida mobiliária").
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 160/2017, art. 6º, § 1º: "A aplicação do disposto no caput deste artigo é condicionada ao acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada por Governador de Estado ou do Distrito Federal." § 3º: "Compete ao Tribunal de Contas da União verificar a aplicação, pela União, da sanção prevista no caput deste artigo."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5117-5120`) · [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]] (`MATERIAS/P1 - Direito Financeiro.md:1508`) · caderno C03 LTE, Q12 (FGV · SEFAZ-ES 2021)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:5117-5120` (LC 160/2017, art. 6º, caput e §§ 1º e 3º) e `MATERIAS/P1 - Direito Financeiro.md:1508` (LRF, art. 23, § 3º, III)
+>
+> > [!question]- 10/11 11:53 · LTE-RS · Treino da LC 192 pela /caderno CD4 (estilo FCC, item ilustrativo, sem lastro de prova) — gasolina e diesel são derivados de petróleo: Estado do consumo; a regra "não contribuinte → origem" é só dos demais combustíveis
+> > Nas operações sujeitas à incidência única do ICMS sobre combustíveis (LC 192/2022), é correto afirmar:
+> >
+> > (A) São contribuintes o importador e o produtor, excluídos os equiparados a produtor e os que produzem combustível de forma residual.
+> > (B) Nas operações interestaduais entre contribuintes com gasolina e diesel, o imposto é repartido entre origem e destino, na mesma proporção das demais mercadorias.
+> > (C) Na importação de gasolina, diesel e carvão mineral, o fato gerador ocorre no desembaraço aduaneiro.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Nas operações interestaduais com gasolina e diesel destinadas a não contribuinte, o imposto cabe ao Estado de origem.</mark>
+> > (E) <mark style="background:#affad1">No território nacional, o fato gerador ocorre, entre outras hipóteses, na saída do etanol anidro, do diesel e do GLP do estabelecimento produtor.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O fato gerador do monofásico, em operação interna ao país, é a ==saída do combustível do estabelecimento do contribuinte== (produtor ou equiparado); na importação, o ==desembaraço==. A D copia a regra certa, mas no combustível errado: "==não contribuinte → Estado de origem==" vale só para combustíveis ==não derivados de petróleo==. ==Gasolina e diesel são derivados de petróleo==, e para eles o imposto vai sempre ao ==Estado do consumo==. A B erra do mesmo jeito (repartição é só dos não derivados); a A exclui equiparados e residuais, que a lei inclui; a C põe carvão mineral, fora do rol.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Combustível | Operação interestadual | Quem fica com o ICMS |
+> > > | --- | --- | --- |
+> > > | derivado de petróleo (gasolina, diesel) | qualquer destinatário | Estado do consumo |
+> > > | não derivado, a contribuinte | entre contribuintes | repartido origem/destino |
+> > > | não derivado, a não contribuinte | a não contribuinte | Estado de origem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar os incisos III e IV (repartição e origem) a gasolina e diesel, que estão no inciso II (consumo). Primeira pergunta sempre: é derivado de petróleo?
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 192/2022, art. 3º: "II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; [...] IV - nas operações interestaduais com combustíveis não incluídos no inciso II deste caput, destinadas a não contribuinte, o imposto caberá ao Estado de origem". Art. 5º: "Considera-se ocorrido o fato gerador [...] no momento: I - da saída dos combustíveis de que trata o art. 2º do estabelecimento do contribuinte de que trata o art. 4º [...], nas operações ocorridas no território nacional; e II - do desembaraço aduaneiro [...], nas operações de importação."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395`, `:402-406` e `:435`) · reincidente (28/10, 29/10 e R8 de hoje, no mesmo art. 3º) · caderno C03 LTE, Q14 (FCC · MT 2026)
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395-406` e `:426-437` (LC 192/2022, arts. 3º e 5º)
 
 ### 08/11
 

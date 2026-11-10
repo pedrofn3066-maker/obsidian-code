@@ -13,6 +13,7 @@ tags:
 ## 🎯 Mapeamento de Pontos Cegos
 - **DAMA-DMBOK (governança e qualidade de dados): 6 erros em 29/09, todos de conteúdo.** Misturei itens da mesma família: categoria × dimensão (intrínseca/contextual/representacional/acessibilidade × acurácia/completude), MAR × MNAR, governança centralizada × compartilhada × colegiada, disponibilidade × performance, Integração × Dados Mestres, accuracy × consistency. Estudar por **quadro comparativo** e por pergunta-chave de cada item.
 - **Machine Learning e Data Mining (07/10/2026, caderno C05): 9 erros, todos de conteúdo (nenhum padrão de comportamento).** (1) **Métodos de treino/teste:** troquei holdout, bootstrap e K-Fold nos dois sentidos (#3603549 e #1921415); no cofre só há holdout e K-Fold, **bootstrap, leave-one-out, estratificado e resubstituição faltam**. (2) **Overfitting = baixo viés + alta variância** (#3879019): a nota só tem treino × dados novos, **viés × variância falta**. (3) **Algoritmos que não estão no cofre:** árvore de decisão e MLP × "todos conectados" (#3258717), regressão logística multinomial × ordinal (#3975962), Random Forest × Naive Bayes (#2346889). (4) **Outliers e MSE:** GMM não está no cofre (#3235138); "menor MSE = melhor" só vale para o mesmo problema (#3195655). (5) **MAR × MNAR** (#3401316): a causa estar em outra variável observada é MAR.
+- **IA fraca/estreita (10/11/2026, caderno C04 CD, CD15 e CD16): 2 erros seguidos no mesmo ponto.** Aceitei "infraestrutura proprietária" como justificativa e depois como definição de IA fraca. Padrão: tomo um critério vizinho (propriedade, fornecedor) pelo critério da classificação (capacidade, escopo). Teste: a frase explica por que a IA não generaliza?
 - 
 
 ---
@@ -20,6 +21,148 @@ tags:
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 10/11 · Fluência de Dados CD · Treino de IA fraca pela /caderno CD15 (estilo FCC, item ilustrativo, sem lastro de prova) — IA fraca é limite de escopo, não infraestrutura proprietária
+> > Assistentes virtuais como Siri e Alexa são IA fraca porque:
+> >
+> > I. realizam tarefas específicas, sem habilidades cognitivas completas.
+> > II. usam o ChatGPT como base de conhecimento.
+> > III. operam dentro de funções predefinidas e não fazem tarefas fora do escopo treinado.
+> > IV. usam só a infraestrutura proprietária do fabricante.
+> >
+> > Está correto o que se afirma apenas em:
+> >
+> > (A) I e II.
+> > (B) II e IV.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I, III e IV.</mark>
+> > (D) III e IV.
+> > (E) <mark style="background:#affad1">I e III.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A IA é ==fraca (estreita)== pelo que ela **consegue fazer**: só ==tarefas específicas==, dentro de ==funções predefinidas==, sem habilidades cognitivas completas (I e III). **Quem é dono** da infraestrutura (IV) não tem relação com isso: uma IA forte também poderia rodar em servidor proprietário. II erra porque ChatGPT é só um dos modelos existentes, não o critério.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Critério | Vale? |
+> > > | --- | --- | --- |
+> > > | I. tarefas específicas | capacidade (escopo) | sim |
+> > > | II. usa ChatGPT | tecnologia usada | não |
+> > > | III. funções predefinidas | capacidade (escopo) | sim |
+> > > | IV. infraestrutura proprietária | propriedade | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Justificativa que soa técnica, mas fala de **propriedade** ou de **fornecedor**, não da **limitação cognitiva**. O teste: a afirmação explica por que a IA não generaliza? Se não explica, sai.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "IA Fraca (Estreita): modela a inteligência humana para tarefas específicas, sem habilidades cognitivas completas — opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] (`MATERIAS/P2 - Fluência de Dados CD.md:838`) · caderno C04 TINFO [CD] do Guruja, Q14 (FGV, SEDUC-SP 2024)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:838`
+>
+> > [!question]- 10/11 · Fluência de Dados CD · Treino de IA estreita pela /caderno CD16 (estilo FCC, item ilustrativo, sem lastro de prova) — reincidência: IA estreita se define pelo escopo predefinido, não pela infraestrutura
+> > Sobre a Inteligência Artificial Estreita (ANI), está correto:
+> >
+> > (A) Evolui sozinha até a IA Geral (AGI), sem intervenção humana.
+> > (B) <mark style="background:#affad1">Opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado.</mark>
+> > (C) Tem habilidades cognitivas completas, como as do cérebro humano.
+> > (D) Faz tarefas fora do escopo treinado quando o usuário pede.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">É chamada de estreita porque roda em infraestrutura proprietária.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > ==Estreita== quer dizer ==estreita no escopo==: a IA só faz o que está no ==conjunto de funções predefinidas== e não desvia do caminho programado. É a mesma regra do CD15, agora pelo outro lado: lá a infraestrutura proprietária era justificativa falsa; aqui virou definição falsa. (A) também erra: a ANI não ==evolui sozinha== até a AGI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Fala de | Vale? |
+> > > | --- | --- | --- |
+> > > | funções predefinidas, sem desviar | escopo | sim |
+> > > | infraestrutura proprietária | propriedade | não |
+> > > | evolui sozinha para AGI | autonomia | não |
+> > > | cognição completa | é a IA forte | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (CD15 → CD16): o distrator de propriedade ganhou de novo. "Estreita" e "fraca" são sobre capacidade, nunca sobre quem é dono.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "IA Fraca (Estreita): modela a inteligência humana para tarefas específicas, sem habilidades cognitivas completas — opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] (`MATERIAS/P2 - Fluência de Dados CD.md:838`) · caderno C04 TINFO [CD] do Guruja, Q18 (FGV, STN 2024)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:838`
+>
+> > [!question]- 10/11 · Fluência de Dados CD · Treino de Random Forest pela /caderno CD17 (estilo FCC, item ilustrativo, sem lastro de prova) — Random Forest é ensemble de árvores; independência condicional é o Naive Bayes
+> > O algoritmo Random Forest (floresta aleatória) é:
+> >
+> > (A) um algoritmo não supervisionado de agrupamento.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">um classificador probabilístico que supõe independência condicional entre os atributos.</mark>
+> > (C) um algoritmo que busca o hiperplano de margem máxima entre as classes.
+> > (D) um classificador que decide pela distância aos vizinhos mais próximos.
+> > (E) <mark style="background:#affad1">um ensemble de várias árvores de decisão, usado na classificação supervisionada.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > ==Floresta== = ==muitas árvores==: o Random Forest junta várias ==árvores de decisão== (*ensemble*) para classificar melhor, com dados rotulados (supervisionado). ==Probabilidade com independência condicional== é o selo do ==Naive Bayes==. Reincidência invertida: em 07/10 você deu Random Forest para a descrição do Naive Bayes; agora deu Naive Bayes para o Random Forest.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Algoritmo | Selo |
+> > > | --- | --- |
+> > > | Random Forest | várias árvores (ensemble) |
+> > > | Naive Bayes | probabilidade, independência condicional |
+> > > | SVM | hiperplano, margem máxima |
+> > > | KNN | vizinhos mais próximos |
+> > > | K-Means | agrupamento, não supervisionado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cada alternativa é o selo de outro algoritmo da mesma tabela. Ligue o nome ao selo: floresta → árvores.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "as florestas aleatórias (ensemble de várias árvores para melhorar a classificação)"; "Naive Bayes: classificador probabilístico, baseado no Teorema de Bayes, que assume independência condicional entre atributos dada a classe."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]] (`MATERIAS/P2 - Fluência de Dados CD.md:600, 634`) · caderno C04 TINFO [CD] do Guruja, Q21 (CEBRASPE, ANP 2022)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:600, 634`
+>
+> > [!question]- 10/11 · Fluência de Dados CD · Treino de LLMs pela /caderno CD17 (estilo FCC, item ilustrativo, sem lastro de prova) — BERT e RoBERTa também são LLMs, ao lado de GPT e Llama
+> > Sobre os grandes modelos de linguagem (LLMs), marque V ou F:
+> >
+> > ( ) Respondem perguntas, traduzem, resumem documentos e geram código.
+> > ( ) GPT, Llama, BERT e RoBERTa são exemplos de LLMs.
+> > ( ) Representam cada palavra por um número inteiro isolado, sem relação de proximidade entre palavras de sentido parecido.
+> >
+> > (A) <mark style="background:#affad1">V – V – F.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">V – F – F.</mark>
+> > (C) V – V – V.
+> > (D) F – V – V.
+> > (E) F – V – F.
+> >
+> > **Marquei:** 🟥 B (chute) · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os exemplos estão certos: ==GPT== e ==Llama== são LLMs, e ==BERT== e ==RoBERTa== também, como ==codificadores bidirecionais==. A III é falsa porque as palavras viram ==vetores multidimensionais== (embeddings), e palavras de sentido parecido ficam ==próximas== no espaço vetorial.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Afirmação | Veredito | Por quê |
+> > > | --- | --- | --- |
+> > > | funções (responder, traduzir, resumir, código) | V | lista da nota |
+> > > | GPT, Llama, BERT, RoBERTa | V | BERT/RoBERTa = codificadores bidirecionais |
+> > > | palavra = número inteiro isolado | F | é vetor, com proximidade semântica |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desconfiar de lista de exemplos com nome menos famoso (BERT, RoBERTa). A FGV cobrou essa mesma lista como verdadeira.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota: "Outros exemplos: Llama, e os codificadores bidirecionais BERT e RoBERTa"; "os LLMs representam as palavras por vetores multidimensionais, de modo que palavras com significados contextuais semelhantes [...] fiquem próximas entre si no espaço vetorial."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]] (`MATERIAS/P2 - Fluência de Dados CD.md:889, 893`) · caderno C04 TINFO [CD] do Guruja, Q23 (FGV, TCE-PE 2025)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:889, 893`
 
 ### 06/11
 

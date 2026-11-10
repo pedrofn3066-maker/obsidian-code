@@ -6,9 +6,10 @@ bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Empréstimos;"
   - "- Tributos sobre Lucro (CPC 32); e"
+  - "- Estoques (CPC 16)"
 slot:
-total: 2
-acertos: 2
+total: 9
+acertos: 8
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -19,6 +20,6 @@ obs: "Gerado de Questoes/Aula/2026-11-10.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- - Estoques (CPC 16) — 6/7
 
 Log completo: [[2026-11-10]] (`Questoes/Aula/`).

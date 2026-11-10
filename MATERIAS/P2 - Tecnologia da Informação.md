@@ -1117,7 +1117,7 @@ Responder
 | **Programa** | grupo de projetos, subprogramas e atividades gerenciados de forma coordenada para obter benefícios que não viriam se fossem gerenciados individualmente |
 | **Portfólio** | projetos, programas, subportfólios e operações gerenciados em grupo para alcançar objetivos estratégicos |
 | **Resultado** | consequência final de um processo ou projeto; foca nos benefícios e no valor |
-| **Sistema de entrega de valor** | atividades estratégicas para construir, sustentar ou promover a organização; portfólios, programas, projetos, produtos e operações podem fazer parte dele |
+| **Sistema de entrega de valor** | atividades estratégicas para construir, sustentar ou promover a organização; <mark style="background:rgba(255,0,0,0.25)">portfólios, programas, projetos, produtos e operações</mark> podem fazer parte dele |
 | **Valor** | benefício, importância ou utilidade de algo |
 
 Projetos produzem valor ao criar um novo produto, serviço ou resultado; ao gerar contribuições sociais ou ambientais positivas; ao aprimorar eficiência, produtividade, eficácia ou capacidade de resposta; e ao viabilizar a transição para o estado futuro desejado. *(p. 12, 156)*
@@ -1133,12 +1133,12 @@ Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsa
 
 | # | Princípio | Palavra-chave |
 | --- | --- | --- |
-| 1 | Seja um administrador diligente, respeitoso e atencioso | administração (integridade, cuidado, confiabilidade, conformidade) |
+| 1 | <mark style="background:rgba(255,0,0,0.25)">Seja um administrador diligente, respeitoso e atencioso</mark> | administração (integridade, cuidado, confiabilidade, conformidade) |
 | 2 | Crie um ambiente colaborativo para a equipe do projeto | equipe |
 | 3 | Envolva-se de fato com as partes interessadas | partes interessadas |
 | 4 | Concentre-se no valor | valor (necessidade, justificativa e estratégia do negócio) |
 | 5 | Reconheça, avalie e reaja às interações do sistema | pensamento sistêmico |
-| 6 | Demonstre comportamentos de liderança | liderança |
+| 6 | <mark style="background:rgba(255,0,0,0.25)">Demonstre comportamentos de liderança</mark> | liderança |
 | 7 | Faça a adaptação de acordo com o contexto | tailoring |
 | 8 | Crie qualidade nos processos e nas entregas | qualidade |
 | 9 | Navegue pela complexidade | complexidade |
@@ -1165,11 +1165,11 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 | --- | --- | --- |
 | **Partes interessadas** | relação de trabalho produtiva e acordo com os objetivos | parte interessada afeta, é afetada ou se sente afetada; <mark>não se trata de amizade</mark>; as partes interessadas mudam durante o projeto *(p. 84-85, 94)* |
 | **Equipe** | cultura e ambiente para uma equipe de alto desempenho | propriedade compartilhada; liderança centralizada (gerente) × distribuída (equipes auto-organizadas, com facilitador) *(p. 86-90)* |
-| **Abordagem de desenvolvimento e ciclo de vida** | abordagem, cadência e fases | preditiva (escopo, prazo e custo definidos no início; cascata), adaptativa (requisitos incertos e voláteis; iterativa e incremental), híbrida; cadência: entrega única, múltiplas, periódicas, contínua *(p. 90-100)* |
+| **Abordagem de desenvolvimento e ciclo de vida** | <mark style="background:rgba(255,0,0,0.25)">abordagem, cadência e fases</mark> | preditiva (escopo, prazo e custo definidos no início; cascata), adaptativa (requisitos incertos e voláteis; iterativa e incremental), híbrida; cadência: entrega única, múltiplas, periódicas, contínua *(p. 90-100)* |
 | **Planejamento** | organização e coordenação iniciais e contínuas | estimativas; cronograma preditivo × adaptativo; orçamento com reservas; comunicação, recursos físicos, aquisições e mudanças *(p. 101-109)* |
 | **Trabalho do projeto** | processos, recursos físicos, aquisições e aprendizado | lean, retrospectivas e lições aprendidas; balanceamento de restrições; licitação, reunião com licitantes; conhecimento explícito × tácito *(p. 109-115)* |
 | **Entrega** | escopo e qualidade esperados | requisito, EAP, definição de pronto (DoD), custo da qualidade *(p. 115-121)* |
-| **Medição** | avaliar o desempenho e agir para mantê-lo | métrica, linha de base, painel de controle (dashboard); KPIs *leading* e *lagging*; o valor está nas conversas sobre os dados *(p. 121-124)* |
+| **Medição** | avaliar o desempenho e agir para mantê-lo | <mark style="background:rgba(255,0,0,0.25)">métrica, linha de base</mark>, painel de controle (dashboard); KPIs *leading* e *lagging*; o valor está nas conversas sobre os dados *(p. 121-124)* |
 | **Incerteza** | riscos e incertezas | volatilidade, incerteza, complexidade, ambiguidade; risco pode ser positivo (oportunidade) ou negativo (ameaça); <mark>incerteza não é sempre negativa</mark> *(p. 124-128)* |
 
 **Planejamento: estimativas e cronograma** *(p. 102-108)*
@@ -1408,6 +1408,9 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 ### COBIT 2019
 - [ ] status [dom:: 2] [peso:: 3]
 
+> [!example]- 🗺️ Mapa mental: Pares do COBIT 2019
+> ![[Mapa - Pares do COBIT 2019.excalidraw]]
+
 *Fonte: Estratégia, "TI para SEFAZ-RS", aula 14 (COBIT 2019), atualizada em 22/10/2026, com base em ISACA, COBIT 2019 Framework: Introduction and Methodology.*
 
 #### Conceito, públicos e benefícios
@@ -1438,7 +1441,7 @@ Os princípios se dividem em dois grupos (relevância alta, "o tópico mais cobr
 | --- | --- |
 | baseado em um modelo conceitual | fornecer valor para as partes interessadas |
 | aberto e flexível | abordagem holística |
-| alinhado a grandes padrões | sistema de governança dinâmico |
+| <mark style="background:rgba(255,0,0,0.25)">alinhado a grandes padrões</mark> | sistema de governança dinâmico |
 | | distinção entre governança e gestão |
 | | adaptado às necessidades da empresa |
 | | sistema de governança de ponta a ponta |
@@ -1472,7 +1475,7 @@ Os princípios se dividem em dois grupos (relevância alta, "o tópico mais cobr
 
 Componentes **genéricos** aplicam-se a qualquer situação e precisam ser personalizados; os **variantes** derivam dos genéricos e são feitos sob medida para uma área de foco. *(p. 15)*
 
-**Áreas de foco**: temas de governança tratáveis por um conjunto de objetivos e componentes. Exemplos: pequenas e médias organizações, segurança cibernética, transformação digital, computação em nuvem, privacidade e DevOps. O número é <mark>virtualmente ilimitado</mark>, o que torna o COBIT aberto (CESPE, SEFAZ-AL 2021). *(p. 15-16)*
+**Áreas de foco**: <mark style="background:rgba(255,0,0,0.25)">temas de governança tratáveis por um conjunto de objetivos e componentes</mark>. Exemplos: pequenas e médias organizações, segurança cibernética, transformação digital, computação em nuvem, privacidade e DevOps. O número é <mark>virtualmente ilimitado</mark>, o que torna o COBIT aberto (CESPE, SEFAZ-AL 2021). *(p. 15-16)*
 
 **Os 11 fatores de projeto** (*design factors*): influenciam o sistema de governança e o posicionam para o sucesso. *(p. 17-27, 63-71)*
 
@@ -1480,7 +1483,7 @@ Componentes **genéricos** aplicam-se a qualquer situação e precisam ser perso
 | --- | --- |
 | Estratégia organizacional | arquétipos: crescimento/aquisição, inovação/diferenciação, liderança em custo, serviço ao cliente/estabilidade (importância de 1 a 5) |
 | Objetivos organizacionais | 13 objetivos corporativos (EG01-EG13) nas 4 dimensões do BSC |
-| Perfil de risco | categorias de cenários de risco (probabilidade × impacto) |
+| Perfil de risco | <mark style="background:rgba(255,0,0,0.25)">categorias de cenários de risco</mark> (probabilidade × impacto) |
 | Problemas relacionados à I&T | pontos de dor (severidade de 1 a 3) |
 | Cenário de ameaças | normal × alto |
 | Requisitos de conformidade | baixo, normal, alto |
@@ -1519,7 +1522,7 @@ São 40 objetivos de governança e gestão em 5 domínios (relevância altíssim
 
 | Domínio | Foco | Objetivos |
 | --- | --- | --- |
-| **EDM/ADM**: Avaliar, Dirigir e Monitorar (governança) | avaliar opções estratégicas e direcionar | **5**: EDM01 modelo de governança; EDM02 realização de benefícios; EDM03 otimização de riscos; EDM04 otimização de recursos; EDM05 transparência (engajamento) das partes interessadas |
+| **EDM/ADM**: <mark style="background:rgba(255,0,0,0.25)">Avaliar, Dirigir e Monitorar (governança)</mark> | avaliar opções estratégicas e direcionar | **5**: EDM01 modelo de governança; EDM02 realização de benefícios; EDM03 otimização de riscos; EDM04 otimização de recursos; EDM05 transparência (engajamento) das partes interessadas |
 | **APO**: Alinhar, Planejar e Organizar | visão abrangente, portfólio, arquitetura, RH | **14**: 01 estrutura de gestão de TI; 02 estratégia; 03 arquitetura; 04 inovação; 05 portfólio; 06 orçamento e custos; 07 recursos humanos; 08 relacionamentos; 09 contratos de serviço; 10 fornecedores; 11 qualidade; 12 riscos; 13 segurança; 14 dados |
 | **BAI/CAI**: Construir, Adquirir e Implementar | definição, aquisição e implementação de soluções | **11**: 01 programas; 02 requisitos; 03 identificação e construção de soluções; 04 disponibilidade e capacidade; 05 mudança organizacional; 06 mudanças de TI; 07 aceitação e transição de mudanças; 08 conhecimento; 09 ativos; 10 configuração; 11 projetos |
 | **DSS/ESS**: Entregar, Servir e Suportar | entrega e suporte operacional | **6**: 01 operações; 02 solicitações de serviço e incidentes; 03 problemas; 04 continuidade; 05 serviços de segurança; 06 controles de processos de negócio |

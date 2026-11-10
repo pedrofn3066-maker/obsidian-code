@@ -631,7 +631,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 
 **Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
 
-- **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (*ensemble* de várias árvores para melhorar a classificação).
+- **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (<mark style="background:rgba(255,0,0,0.25)">*ensemble* de várias árvores para melhorar a classificação</mark>).
 - **Regressão (estimação)**: prevê **valores numéricos contínuos** (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
 
 | Aprendizado | Entrada | Saída | Exemplos |
@@ -835,7 +835,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 ## Conceitos Iniciais e Gerais de IA
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 
-<mark style="background:#fff88f">IA Fraca (Estreita)</mark>: modela a inteligência humana para tarefas específicas, sem habilidades cognitivas completas — opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado. Ex.: assistentes de voz (Siri, Alexa) classificam dados e respondem consultas rapidamente, mas não realizam tarefas fora do escopo treinado.
+<mark style="background:#fff88f">IA Fraca (Estreita)</mark>: modela a inteligência humana <mark style="background:rgba(255,0,0,0.25)">para tarefas específicas, sem habilidades cognitivas completas</mark> — <mark style="background:rgba(255,0,0,0.25)">opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado</mark>. Ex.: assistentes de voz (Siri, Alexa) classificam dados e respondem consultas rapidamente, mas não realizam tarefas fora do escopo treinado.
 > [!warning]- Pendência de autoria
 > A captura original citava "8 exemplos práticos de IA fraca/estreita" mas só trouxe o primeiro (assistentes de voz). Completar com os outros 7 se for revisar o material de origem.
 
@@ -886,7 +886,7 @@ Modelos generativos profundos: adicionam ruído gaussiano aos dados de treinamen
 ## Processamento de Linguagem Natural e LLMs
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 
-LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u>Llama, e os codificadores bidirecionais BERT e RoBERTa</u>.
+LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u><mark style="background:rgba(255,0,0,0.25)">Llama, e os codificadores bidirecionais BERT e RoBERTa</mark></u>.
 GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar texto preciso a partir de entradas no ChatGPT.
 Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos, gerar código, chatbots e assistentes digitais — qualquer tarefa de geração ou compreensão de texto.
 

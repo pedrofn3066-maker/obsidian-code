@@ -20,6 +20,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 16:10 · Contabilidade Avançada · Treino de Estoques (CPC 16) pela /slot S3 P3 (estilo FCC, item ilustrativo, sem lastro de prova) — o VRL desconta acabamento e comissões antes de comparar com o custo
+> > Ao final do exercício, um lote de estoque tem custo de R$ 50.000,00. O preço de venda estimado no curso normal dos negócios é de R$ 56.000,00, e para vendê-lo a empresa ainda terá R$ 4.000,00 de comissões e R$ 5.000,00 de custos de acabamento. De acordo com o CPC 16, a empresa deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">manter o estoque por R$ 50.000,00, porque o preço de venda estimado supera o custo.</mark>
+> > (B) <mark style="background:#affad1">apresentar o estoque por R$ 47.000,00, reconhecendo perda de R$ 3.000,00 no resultado, em contrapartida a conta retificadora do ativo.</mark>
+> > (C) apresentar o estoque por R$ 56.000,00, seu valor justo.
+> > (D) apresentar o estoque por R$ 47.000,00, reconhecendo a diferença de R$ 3.000,00 em ajuste de avaliação patrimonial, no patrimônio líquido.
+> > (E) apresentar o estoque por R$ 52.000,00, deduzindo do preço de venda apenas as comissões.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O custo não se compara com o ==preço de venda==, e sim com o ==VRL==: o preço de venda ==menos o que ainda falta gastar== para terminar e vender (acabamento e comissões). 56.000 − 5.000 − 4.000 = ==47.000==, abaixo do custo de 50.000. Vale o ==menor==: o estoque cai para 47.000, e a perda de 3.000 vai ao ==resultado== (despesa), contra ==conta retificadora do ativo== (perdas estimadas por redução ao VRL).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Valor |
+> > > | --- | --- |
+> > > | preço de venda estimado | 56.000 |
+> > > | (−) custo de acabamento | 5.000 |
+> > > | (−) comissões | 4.000 |
+> > > | = VRL | 47.000 |
+> > > | custo | 50.000 |
+> > > | menor dos dois | 47.000 · perda 3.000 no resultado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comparar o custo com o preço de venda bruto ("vende por mais do que custou, então não ajusta"), ou mandar a perda para o PL.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (CPC 16): o valor realizável líquido corresponde ao "preço de venda estimado no curso normal dos negócios, deduzido dos custos estimados para conclusão do bem e dos gastos necessários para efetivar a venda". Ajuste: "D Despesas por Redução ao VRL (Resultado) / C Perdas Estimadas por Redução ao VRL de Estoques (Retificadora do Ativo)".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3903`, `:3922` e `:3947`) · grifei em vermelho "deduzido dos custos estimados para conclusão do bem e dos gastos necessários para efetivar a venda" (3947)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3903-3923` e `:3947` (CPC 16)
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (2 dúvidas · clique para expandir)

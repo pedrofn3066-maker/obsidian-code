@@ -3944,7 +3944,7 @@ Os estoques são classificados no **Ativo Circulante**, pois representam bens e 
 (c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação 
 de serviços. (**Matérias-Primas** e os **insumos**.)
 
-<mark style="background:#fff88f">Valor Realizável Líquido (VRL)</mark>. Segundo o pronunciamento, o valor realizável líquido corresponde ao "**preço de venda** estimado no **curso normal dos negócios**, **deduzido dos custos estimados para conclusão do bem e dos gastos necessários para efetivar a venda**".
+<mark style="background:#fff88f">Valor Realizável Líquido (VRL)</mark>. Segundo o pronunciamento, o valor realizável líquido corresponde ao "**preço de venda** estimado no **curso normal dos negócios**, **<mark style="background:rgba(255,0,0,0.25)">deduzido dos custos estimados para conclusão do bem e dos gastos necessários para efetivar a venda</mark>**".
 <mark style="background:rgba(5, 117, 197, 0.2)">Entre os gastos que podem ser deduzidos estão:</mark>
 - Comissões de vendedores;
 - Custos de embalagem;

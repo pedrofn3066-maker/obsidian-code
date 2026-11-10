@@ -12,9 +12,10 @@ assuntos:
   - "2.5.5. Suspensão da Execução Fiscal"
   - "Lançamento"
   - "Arts. 9º a 15 do CTN diante da CF/88"
+  - "Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)"
 slot:
-total: 9
-acertos: 8
+total: 12
+acertos: 10
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -26,5 +27,6 @@ obs: "Gerado de Questoes/Aula/2026-11-10.md pela /aula. Itens inéditos curtos, 
 ## Erros a revisar
 
 - Responsabilidade Tributária — 1/2
+- Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006) — 2/3
 
 Log completo: [[2026-11-10]] (`Questoes/Aula/`).

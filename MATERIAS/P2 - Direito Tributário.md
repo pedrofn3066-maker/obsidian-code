@@ -3608,7 +3608,7 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 - Receitas do mercado interno e de exportação são consideradas <mark>separadamente</mark>. *(§9º)*
 
 > [!quote]- Texto literal: Arts. 9º a 12 (Res. CGSN 140, p. 13–16)
-> Art. 9º O Distrito Federal e os Estados cuja participação no Produto Interno Bruto (PIB) brasileiro seja de ATÉ 1% (um por cento) poderão optar pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 (um milhão e oitocentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
+> Art. 9º O Distrito Federal e os Estados cuja participação no Produto Interno Bruto (PIB) brasileiro seja de ATÉ 1% (um por cento) <mark style="background:rgba(255,0,0,0.25)">poderão optar</mark> pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 (um milhão e oitocentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
 >
 > § 1º Para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput E para aqueles cuja participação no PIB brasileiro seja superior a 1% (um por cento), deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de R$ 3.600.000,00 (três milhões e seiscentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior.
 >

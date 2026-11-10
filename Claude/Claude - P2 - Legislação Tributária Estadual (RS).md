@@ -10,6 +10,36 @@ tags:
 
 ### 10/11
 
+> [!question]- 10/11/2026 · LTE-RS · LC 192: gasolina e diesel vão ao Estado do consumo; "não contribuinte → origem" só para não derivados (CD4 da /caderno)
+> **Explicação do Tutor:**
+> Antes de olhar o destinatário, pergunte: ==é derivado de petróleo?== Se for (==gasolina, diesel==), o ICMS vai ==inteiro ao Estado do consumo==, ponto. Só os ==não derivados== caem na repartição (entre contribuintes) ou na ==origem== (a não contribuinte). Fato gerador: ==saída== do produtor; na importação, ==desembaraço==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Combustível | Regra |
+> > | --- | --- |
+> > | derivado de petróleo | Estado do consumo, sempre |
+> > | não derivado, entre contribuintes | repartido |
+> > | não derivado, a não contribuinte | origem |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+
+
+> [!question]- 10/11/2026 · LTE-RS · LC 160, sanção à UF irregular: Governador representa, TCU verifica a União, dívida mobiliária fica de fora (CD1 da /caderno)
+> **Explicação do Tutor:**
+> Manter benefício sem convênio rende os ==impedimentos da LRF==, mas só depois do rito: ==Governador== de outra UF representa, o ==Ministro da Fazenda== acolhe e decide, e o ==TCU== confere se a ==União== aplicou. A operação de crédito ==para pagar dívida mobiliária== continua liberada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | quem representa | Governador | Secretário de Fazenda |
+> > | quem verifica | TCU, sobre a União | TCE ou a própria UF |
+> > | operação de crédito | vedada, salvo dívida mobiliária | "nem para dívida mobiliária" |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#Lei Complementar nº 160/17]] · [[P1 - Direito Financeiro#Lei de Responsabilidade Fiscal (LRF) — Bloco VII (disposições, planejamento, receita, despesa)]]
+
+
 > [!question]- 10/11/2026 · LTE-RS · Monofásico: derivados de petróleo ao Estado do consumo; sem a não incidência interestadual (R8 da /revisao)
 > **Explicação do Tutor:**
 > No ==monofásico==, a CF deixa de proteger a remessa interestadual: a ==não incidência não se aplica==. Por isso o ICMS dos ==derivados de petróleo== vai ==inteiro ao Estado do consumo==. Não derivados: ==repartem== entre contribuintes e ficam na ==origem== se o destinatário não é contribuinte.

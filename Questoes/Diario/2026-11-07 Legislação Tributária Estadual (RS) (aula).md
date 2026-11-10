@@ -19,7 +19,7 @@ slot:
 total: 31
 acertos: 26
 tempo_min:
-erro_tipo:
+erro_tipo: desconhecimento
 banca: FCC
 origem: aula
 tec:

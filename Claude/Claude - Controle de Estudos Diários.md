@@ -44,6 +44,48 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Split payment: procedimento simplificado é opcional (R8 da /revisao, 3ª vez).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 160, sanção à UF irregular: representação do Governador, TCU verifica a União, crédito para dívida mobiliária permitido (CD1 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 192: gasolina e diesel (derivados de petróleo) ao Estado do consumo; origem a não contribuinte só para não derivados (CD4 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Sublimites do Simples: R$ 1,8 mi é opção de UF com PIB até 1%, R$ 3,6 mi é o padrão (P1 da /slot S2, chute).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Sublimites do Simples: para que servem, quem escolhe a régua e se ficar com ICMS e ISS dentro ou fora do Simples é bom ou ruim.
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (explicação com quadros).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** Estoques (CPC 16): o custo se compara com o VRL, que desconta acabamento e comissões (P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** COBIT 2019: perfil de risco × cenário de ameaças e áreas de foco × domínios (CD5 da /caderno, 2 chutes errados).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** COBIT 2019: só o EDM é governança; BAI e os demais são gestão (CD6 da /caderno, chute).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** COBIT 2019: "alinhado a grandes padrões" é princípio da estrutura, não do sistema (CD9 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** PMBOK 7: sistema de entrega de valor reúne portfólios, programas, projetos, produtos e operações (CD10 da /caderno, chute).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** PMBOK 7: domínio do ciclo de vida (abordagem, cadência, fases) × medição (linha de base), trocados entre si (CD12 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** PMBOK 7: medição e incerteza são domínios; stewardship e liderança são princípios (CD13 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** IA fraca é limite de escopo e cognição, não infraestrutura proprietária (lote CD15 da /caderno).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** Reincidência: IA estreita é escopo predefinido, não infraestrutura (lote CD16 da /caderno, chute).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** Random Forest é ensemble de árvores; independência condicional é Naive Bayes (lote CD17 da /caderno, reincidência invertida de 07/10).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** BERT e RoBERTa também são LLMs (lote CD17, chute).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]

@@ -10,6 +10,20 @@ tags:
 
 ### 10/11
 
+> [!question]- 10/11/2026 · Direito Tributário · Sublimites do Simples: R$ 1,8 mi é opção de UF com PIB até 1% (P1 da /slot S2, chute)
+> **Explicação do Tutor:**
+> O sublimite é uma ==régua só do ICMS e do ISS== dentro do Simples. Padrão: ==R$ 3,6 mi==, obrigatório para UF com PIB ==acima de 1%== e para quem não optou. O ==R$ 1,8 mi== é ==faculdade== (decreto) de UF com PIB ==até 1%==. Passou do sublimite: o estabelecimento daquela UF ==paga ICMS e ISS por fora==, e o resto continua no DAS.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | R$ 1,8 mi | opção de UF com PIB até 1% | obrigatório |
+> > | R$ 3,6 mi | PIB acima de 1% e quem não optou | opção |
+> > | excesso | ICMS e ISS fora do Simples | exclusão total |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]
+
 > [!question]- 10/11/2026 · Direito Tributário · Denúncia espontânea afasta também a multa moratória (R5 da /revisao, certeza e errou)
 > **Explicação do Tutor:**
 > Denúncia espontânea: paga ==tributo + juros==, e ==zero multa==. Juros pagam o ==tempo==; multa é ==sanção==, e a sanção sai inteira, ==punitiva e moratória== (STJ). Só não vale ==depois de iniciada a fiscalização== nem para o declarado e pago a destempo (==Súmula 360==).
@@ -23,6 +37,40 @@ tags:
 >
 > > [!info] 🔗 Na matéria
 > > [[P2 - Direito Tributário#Responsabilidade Tributária]]
+
+> [!question]- 10/11/2026 · Direito Tributário · Sublimites do Simples: para que servem e se ficar dentro ou fora do Simples é bom ou ruim (pergunta depois da /slot S2)
+> **Pergunta:** é bom ou ruim para o contribuinte ficar com o ICMS e o ISS dentro do Simples ou fora?
+>
+> **Explicação do Tutor:**
+> O sublimite é uma ==régua só do ICMS e do ISS== dentro do Simples. Passou dela, o estabelecimento da UF fica ==impedido== de recolher esses dois pelo DAS e vai às ==normas gerais==; os federais continuam no DAS até o limite geral. "Impedido" diz tudo: é ==perda imposta==, não escolha. Quem escolhe a régua é o ==Estado==: o padrão é ==R$ 3,6 mi== (obrigatório para PIB ==acima de 1%== e para quem não optou); o de ==R$ 1,8 mi== é ==faculdade==, por decreto, do Estado ou DF com PIB ==até 1%==.
+>
+> *Leitura didática (sem lastro: o cofre traz a regra, não esta análise de vantagem):* para a empresa, ficar dentro costuma ser melhor (uma guia, alíquota efetiva reduzida, menos obrigação acessória). O custo de ficar dentro aparece com o ==cliente que quer crédito==: o optante não aproveita nem transfere crédito, e o comprador não optante só se credita do ==ICMS efetivamente devido== pelo optante, e só na compra para ==comercialização ou industrialização==. Do lado do Estado, o sublimite limita até onde ele aceita receber ICMS pela alíquota do Simples; o Estado de PIB pequeno pode baixar a régua para proteger a arrecadação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Dentro do Simples | Fora (normas gerais) |
+> > | --- | --- | --- |
+> > | pagamento | DAS, guia única | apuração própria de ICMS (débito e crédito) e ISS |
+> > | alíquota | efetiva, por faixa | a da legislação do Estado e do Município |
+> > | crédito para o cliente não optante | só o ICMS efetivamente devido pelo optante | o destacado no regime normal |
+> > | quem decide | o Estado fixa a régua; a empresa só cai fora se passar dela | — |
+> >
+> > | Sublimite | Quem | Como |
+> > | --- | --- | --- |
+> > | R$ 1,8 mi (+ igual para exportação) | UF com PIB até 1% | opção, por decreto |
+> > | R$ 3,6 mi (+ igual para exportação) | UF com PIB acima de 1% e UF que não optou | obrigatório |
+> > | excesso acima de 20% | efeito no mês seguinte | art. 12, I |
+> > | excesso até 20% | efeito no ano-calendário seguinte | art. 12, II |
+> > | excesso do R$ 1,8 mi | só os estabelecimentos nas UFs que o adotaram | art. 12, §8º, I |
+> > | excesso do R$ 3,6 mi | todos os estabelecimentos da empresa | art. 12, §8º, II |
+>
+> > [!warning]- ⚠️ Pegadinha da Banca
+> > A FCC não pergunta se é bom ou ruim: cobra a ==consequência== (ICMS ==e== ISS fora do DAS, não exclusão do Simples), o ==sujeito== (o estabelecimento da UF cujo sublimite foi ultrapassado), o ==momento== (régua dos 20%) e ==quem escolhe== o R$ 1,8 mi (o Estado de PIB até 1%, por opção; trocar por "obrigatório" foi o seu erro do P1 de 10/11).
+>
+> > [!info]- 🔗 Na matéria / Diagnóstico
+> > **Onde está:** [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (`MATERIAS/P2 - Direito Tributário.md:3578-3613`, sublimites; `:4233-4243`, crédito na compra de optante) · grifado agora em vermelho "poderão optar" (3611)
+> > **Ponte:** [[P2 - Legislação Tributária Estadual (RS)#Simples Nacional na ótica estadual (LC 123/2006)]] (ADI 6.030) · [[P2 - Reforma Tributária#Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)]] (o mesmo dilema do crédito no IBS e na CBS)
+> > **Seus erros:** [[ERRO DIREITO TRIBUTÁRIO#10/11]] · sublimite de R$ 1,8 mi tratado como obrigatório (chute)
+> > **Ainda sem item:** ano de início de atividade (R$ 150 mil ou R$ 300 mil por mês), retorno do §5º
 
 ### 09/11
 

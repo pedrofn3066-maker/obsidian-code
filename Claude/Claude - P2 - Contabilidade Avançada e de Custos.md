@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Contabilidade Avançada · Estoques: o custo se compara com o VRL, não com o preço de venda (P3 da /slot S3)
+> **Explicação do Tutor:**
+> O estoque vale o ==menor entre custo e VRL==. VRL não é o preço de venda: é o ==preço de venda menos o que falta gastar== (acabamento, comissões, embalagem). Vender por mais do que custou não basta; se o VRL ficar ==abaixo do custo==, a diferença é ==perda no resultado==, contra ==retificadora do ativo==, nunca no PL.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | comparar o custo com | VRL (preço − conclusão − gastos de venda) | preço de venda bruto |
+> > | vale | o menor | o maior / o valor justo |
+> > | perda | resultado, contra retificadora | ajuste de avaliação patrimonial (PL) |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Contabilidade Avançada · Empréstimo em parcelas: passivo a cada parcela recebida
