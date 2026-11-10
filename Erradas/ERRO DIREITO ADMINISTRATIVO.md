@@ -37,6 +37,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 10:35 · Direito Administrativo · Treino de contratação direta pela /revisao R8 (estilo FCC, item ilustrativo, sem lastro de prova) — emergência: vedadas a prorrogação e a recontratação da mesma empresa
+> > Na contratação direta por emergência ou calamidade pública (Lei 14.133/2021), é correto afirmar:
+> >
+> > (A) o contrato pode ser prorrogado enquanto durar a situação emergencial.
+> > (B) <mark style="background:#affad1">a dispensa alcança só os bens necessários e as parcelas de obras e serviços que possam ser concluídas em até 1 ano da ocorrência, vedadas a prorrogação do contrato e a recontratação da empresa já contratada com base nessa hipótese.</mark>
+> > (C) o prazo máximo do contrato é de 180 dias, prorrogável uma única vez.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a empresa contratada pode ser recontratada com base na mesma emergência, se o prazo se mostrar insuficiente.</mark>
+> > (E) a empresa contratada fica impedida de participar da licitação posterior para o mesmo objeto.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A dispensa emergencial é ==remédio de curto prazo==: só o necessário para a emergência, com obras e serviços concluíveis em ==até 1 ano== da ocorrência, e são ==vedadas a prorrogação== e a ==recontratação da mesma empresa== com base na mesma hipótese (o STF julgou constitucional essa vedação). Prazo insuficiente não abre exceção: a saída é licitar. O que a lei não proíbe é a empresa ==participar da licitação== substitutiva (por isso a E está errada).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | objeto | só bens necessários e parcelas concluíveis em 1 ano |
+> > > | prorrogação | vedada |
+> > > | recontratação pela mesma emergência | vedada |
+> > > | participar da licitação posterior | permitido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Se o prazo se mostrar insuficiente" parece justificar a recontratação; a lei veda sem exceção.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 14.133/2021, art. 75, VIII: "[...] para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;"
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] (`MATERIAS/P1 - Direito Administrativo.md:3109` e `:3203`) e [[P1 - Direito Administrativo#Jurisprudência em Matéria Administrativa]] (`:1691`) · reincidente (12/10) · grifei em vermelho "vedadas a prorrogação ... e a recontratação" (3109 e 3203)
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:3109`, `:3203` e `:1691` (Lei 14.133/2021, art. 75, VIII; STF)
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (13 dúvidas · clique para expandir)

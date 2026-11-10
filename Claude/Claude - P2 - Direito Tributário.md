@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Direito Tributário · Denúncia espontânea afasta também a multa moratória (R5 da /revisao, certeza e errou)
+> **Explicação do Tutor:**
+> Denúncia espontânea: paga ==tributo + juros==, e ==zero multa==. Juros pagam o ==tempo==; multa é ==sanção==, e a sanção sai inteira, ==punitiva e moratória== (STJ). Só não vale ==depois de iniciada a fiscalização== nem para o declarado e pago a destempo (==Súmula 360==).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | Paga? |
+> > | --- | --- |
+> > | tributo e juros | sim |
+> > | multa punitiva | não |
+> > | multa moratória | não |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Direito Tributário#Responsabilidade Tributária]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Direito Tributário · Cautelar Fiscal: ativo permanente e substituição por garantia (CD13 da /caderno C07 DTRIB)

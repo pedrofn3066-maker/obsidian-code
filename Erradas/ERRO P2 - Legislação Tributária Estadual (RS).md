@@ -33,6 +33,73 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 10/11 10:15 · LTE-RS · Treino de guia informativa pela /revisao R6 (estilo FCC, item ilustrativo, sem lastro de prova) — declarado em guia não vira Auto nem é impugnável; erro de fato corrige até a certidão ir para execução
+> > Uma empresa gaúcha declarou em guia informativa mensal o ICMS que devia e não pagou no vencimento. Sobre essa situação, é correto afirmar:
+> >
+> > (A) o Fisco precisa lavrar Auto de Lançamento para constituir o crédito declarado, sob pena de decadência.
+> > (B) o valor declarado pode ser impugnado no prazo de 30 dias da notificação.
+> > (C) a declaração do contribuinte não constitui o crédito tributário, que depende de lançamento de ofício para ser exigido.
+> > (D) <mark style="background:#affad1">o montante declarado não é formalizado em Auto de Lançamento e não pode ser objeto de impugnação.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">um erro de fato no preenchimento da guia só pode ser corrigido até a inscrição do débito em dívida ativa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ICMS ==declarado em guia informativa não anual== é uma das exceções do Auto de Lançamento: o próprio contribuinte já formalizou o débito, então ==não se lavra Auto== e o valor declarado ==não é impugnável==. A E trocou o marco da correção do erro de fato: não é a ==inscrição== em dívida ativa, é o ==encaminhamento da certidão da Dívida Ativa para a ação executiva==, que vem depois. A C errava pelo CTN: a declaração ==constitui o crédito== (Súmula 436).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | ICMS declarado em guia não anual | sem Auto de Lançamento |
+> > > | valor declarado em guia ou confissão | não impugnável |
+> > > | erro de fato na guia | corrige até a certidão ir para a execução |
+> > > | declaração (CTN) | constitui o crédito (Súmula 436) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Antecipar o marco: "até a inscrição em dívida ativa" no lugar de "até o encaminhamento da certidão para a ação executiva".
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Lei 6.537/73, art. 17: "A exigência do crédito tributário será formalizada em Auto de Lançamento [...], exceto quanto: [...] II - ao montante do ICMS devido e declarado em guia informativa, não anual [...]". § 4º: "O valor do tributo declarado em guia informativa ou apresentado em termo de confissão de dívida não será objeto de impugnação." § 5º: "Na hipótese de erro de fato no preenchimento de guia informativa referida nos incisos II ou III, o sujeito passivo poderá, até o encaminhamento da certidão da Dívida Ativa para propositura da ação executiva, corrigi-lo [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8025`, `:8054`, `:8082` e `:8084`) · reincidente (05/11 e 06/11) · grifos vermelhos já existentes, não dupliquei
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:8050-8084` (Lei 6.537/73, art. 17, II, §§ 4º e 5º)
+>
+> > [!question]- 10/11 10:35 · LTE-RS · Treino de ICMS monofásico de combustíveis pela /revisao R8 (estilo FCC, item ilustrativo, sem lastro de prova) — derivados de petróleo: Estado do consumo; a incidência única afasta a não incidência interestadual
+> > Sobre o ICMS de incidência única sobre combustíveis (LC 192/2022), é incorreto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">nas operações com combustíveis derivados de petróleo, o imposto cabe ao Estado onde ocorrer o consumo.</mark>
+> > (B) nas operações interestaduais entre contribuintes com combustíveis não derivados de petróleo, o imposto é repartido entre os Estados de origem e de destino.
+> > (C) nas operações interestaduais com combustíveis não derivados de petróleo destinados a não contribuinte, o imposto cabe ao Estado de origem.
+> > (D) as alíquotas são definidas por deliberação dos Estados e do DF e são uniformes em todo o território nacional.
+> > (E) <mark style="background:#affad1">aplica-se a não incidência constitucional das operações que destinam combustíveis a outros Estados.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O comando pedia a ==incorreta==. A A é ==verdadeira==: nos ==derivados de petróleo==, o ICMS monofásico vai ==inteiro para o Estado do consumo==. A E é a falsa: na incidência única, ==não se aplica== a não incidência da CF nas remessas interestaduais de combustíveis (é justamente por isso que o imposto pode ir ao Estado de consumo). Dois erros num item: negar a regra do consumo e não reconhecer que a não incidência fica afastada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação (incidência única) | Quem fica com o ICMS |
+> > > | --- | --- |
+> > > | derivados de petróleo | Estado do consumo |
+> > > | não derivados, interestadual entre contribuintes | repartido origem/destino |
+> > > | não derivados, interestadual a não contribuinte | Estado de origem |
+> > > | não incidência interestadual da CF (art. 155, § 2º, X, "b") | não se aplica |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Comando "incorreto" com quatro regras verdadeiras da LC 192 e a não incidência da CF como a falsa.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > LC 192/2022, art. 3º: "I - não se aplica o disposto na alínea 'b' do inciso X do § 2º do art. 155 da Constituição Federal; II - nas operações com os combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; [...]".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395` e `:402`) · reincidente (28/10 e 29/10) · grifos vermelhos já existentes, não dupliquei
+> > > **Fonte:** cofre `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:395-402` (LC 192/2022, art. 3º)
+
 ### 08/11
 
 > [!calendar]- 📅 08/11/2026 (4 dúvidas · clique para expandir)

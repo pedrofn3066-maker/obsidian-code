@@ -5,9 +5,10 @@ materia: "Direito Constitucional"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Resumo do capítulo"
+  - "Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)"
 slot:
-total: 1
-acertos: 0
+total: 2
+acertos: 1
 tempo_min:
 erro_tipo:
 banca: FCC

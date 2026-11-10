@@ -26,6 +26,24 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** CGIBS: ouvidoria na Assessoria do 1º Vice (esfera diversa), 3 representantes da sociedade civil (R2 da /revisao S1, motivo errado).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** DMPL de novo: reserva de lucros não altera o total, ao contrário da de capital (R3 da /revisao, 5ª vez).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Denúncia espontânea: tributo e juros, sem multa punitiva nem moratória (R5 da /revisao, certeza e errou).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** Guia informativa: sem Auto de Lançamento nem impugnação; erro de fato corrigível até a certidão ir para execução (R6 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** Dispensa emergencial: até 1 ano, sem prorrogação nem recontratação da mesma empresa (R8 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Estadual (RS)|P2 - Legislação Tributária Estadual (RS)]]
+>   * **Assunto:** LC 192: derivados de petróleo ao Estado do consumo; incidência única afasta a não incidência interestadual (R8 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Split payment: procedimento simplificado é opcional (R8 da /revisao, 3ª vez).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]

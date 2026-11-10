@@ -45,7 +45,7 @@ tags:
 
 ### 10/11
 
-> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 10/11 09:17 · Contabilidade Geral · Treino de DMPL pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de lucros não altera o total do PL (4ª vez; marcou reserva de capital)
 > > Entre as operações abaixo, a única que não altera o saldo total do Patrimônio Líquido é:
 > >
@@ -76,6 +76,36 @@ tags:
 > >
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) · reincidente (09/11, 3 vezes) · grifo vermelho já existente, não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota)
+>
+> > [!question]- 10/11 09:49 · Contabilidade Geral · Treino de DMPL pela /revisao R3 (estilo FCC, item ilustrativo, sem lastro de prova) — reserva de lucros não altera o total do PL (5ª vez; chutou "igual à de capital")
+> > Na Demonstração das Mutações do Patrimônio Líquido, a constituição de reserva de lucros:
+> >
+> > (A) aumenta o total do PL, porque cria uma conta nova de reserva.
+> > (B) reduz o total do PL, porque retira valor do lucro do exercício.
+> > (C) <mark style="background:#affad1">não altera o total do PL, porque só transfere valor entre contas do próprio PL.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">altera o total do PL, do mesmo modo que a constituição de reserva de capital.</mark>
+> > (E) só altera o total do PL quando a reserva é estatutária.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O lucro do exercício ==já está dentro do PL== (lucros acumulados). Constituir reserva de lucros só ==tira de uma gaveta do PL e põe em outra==: o total não mexe. A reserva de ==capital== é diferente porque o valor ==entra de fora== (ex.: ágio na emissão de ações). Nesta rodada você igualou as duas; nas anteriores, trocou a de lucros pela de capital. Nos dois casos o nó é o mesmo: não perguntar de onde veio o valor.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Reserva de lucros | Reserva de capital |
+> > > | --- | --- | --- |
+> > > | de onde vem o valor? | do lucro, que já é do PL | de fora (sócios, ágio) |
+> > > | total do PL | não altera | altera |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Do mesmo modo que a reserva de capital" junta as duas reservas: a palavra é igual, a origem do valor não.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre: "Constituir reserva de lucros não altera o total do PL (só move de conta); constituir reserva de capital altera. Dividendos, aumento de capital com recursos novos e ações em tesouraria alteram o total."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] (`MATERIAS/P1 - Contabilidade Geral.md:170`) · reincidente (09/11 3 vezes, 10/11 R1) · grifo vermelho já existente, não dupliquei
 > > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:170` (baseado só na nota)
 
 ### 09/11

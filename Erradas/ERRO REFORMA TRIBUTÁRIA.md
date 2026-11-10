@@ -48,7 +48,7 @@ tags:
 
 ### 10/11
 
-> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 10/11 09:34 · Reforma Tributária · Treino do CGIBS pela /revisao S1 (estilo FCC, item ilustrativo, sem lastro de prova) — acerto com motivo errado: Assessoria é do 1º Vice, de esfera diversa
 > > Sobre a atividade de ouvidoria do Comitê Gestor do IBS (LC 227/2026), é correto afirmar:
 > >
@@ -78,6 +78,39 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] (`MATERIAS/P2 - Reforma Tributária.md:2583-2589`) · reincidente (09/11, P19) · grifei em vermelho "esfera diversa" (2585)
 > > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:2583-2589` (LC 227/2026, arts. 19 e 20, p. 42-43)
+>
+> > [!question]- 10/11 10:35 · Reforma Tributária · Treino do split payment pela /revisao R8 (estilo FCC, item ilustrativo, sem lastro de prova) — o simplificado é opcional (3ª vez como "obrigatório")
+> > Um fornecedor vende a um adquirente, e a transação de pagamento é originada sem a identificação dos valores de IBS e CBS. Sobre o procedimento simplificado do split payment (LC 214/2025), é correto afirmar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o procedimento simplificado é obrigatório para todos os contribuintes.</mark>
+> > (B) o percentual é fixado pelo CGIBS, para o IBS, e pela RFB, para a CBS, admitida a aplicação do procedimento a apenas um dos tributos.
+> > (C) <mark style="background:#affad1">originar a transação sem identificar os valores de IBS e CBS implica opção pelo procedimento simplificado, que é opcional e cujo percentual é fixado pelo CGIBS e pela RFB, vedada a aplicação a apenas um dos tributos.</mark>
+> > (D) os valores recolhidos pelo simplificado geram crédito ao adquirente contribuinte do regime regular.
+> > (E) o valor não utilizado é transferido ao fornecedor em até 30 dias da conclusão da apuração.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O split ==simplificado é opcional==: o contribuinte ==escolhe== (e originar a transação sem identificar IBS e CBS ==já vale como opção==). Só um ==ato conjunto== pode impô-lo, e apenas quando o adquirente não é do regime regular, enquanto o padrão não funcionar. O percentual é do ==CGIBS (IBS) e da RFB (CBS)==, ==vedado== usar o simplificado em só um dos tributos; ele ==não gera crédito== e o não utilizado volta ao fornecedor em ==3 dias úteis==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Regra |
+> > > | --- | --- |
+> > > | natureza | opcional (imposição só por ato conjunto, caso do § 6º) |
+> > > | transação sem identificar IBS/CBS | implica opção |
+> > > | percentual | CGIBS (IBS) e RFB (CBS); vedado só um tributo |
+> > > | crédito ao adquirente regular | não gera |
+> > > | sobra ao fornecedor | até 3 dias úteis |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "opcional" por "obrigatório", apoiada no § 6º, que só permite impor em caso restrito.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Resumo no cofre (art. 33): "simplificado (opcional): os valores são calculados com base em percentual preestabelecido do valor das operações. §2º: o percentual é fixado pelo CGIBS (IBS) e pela RFB (CBS), vedado aplicar o procedimento a apenas um dos tributos [...] §2º-A: originar a transação sem identificar os valores de IBS e CBS implica opção pelo simplificado."
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]] (`MATERIAS/P2 - Reforma Tributária.md` heading Split payment, art. 33) · reincidente (12/10 e 21/10) · grifo vermelho "opcional" já existente, não dupliquei
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md`, art. 33, §§ 2º, 2º-A, 4º, 6º e 7º (Resumo LC 214 Tít. I, p. 48–50)
 
 ### 09/11
 

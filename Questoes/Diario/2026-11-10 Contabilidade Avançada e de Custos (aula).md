@@ -5,9 +5,10 @@ materia: "Contabilidade Avançada e de Custos"
 bloco: "Cont. Avançada e de Custos"
 assuntos:
   - "- Empréstimos;"
+  - "- Tributos sobre Lucro (CPC 32); e"
 slot:
-total: 1
-acertos: 1
+total: 2
+acertos: 2
 tempo_min:
 erro_tipo:
 banca: FCC

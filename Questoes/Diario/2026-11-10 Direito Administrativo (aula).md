@@ -9,9 +9,13 @@ assuntos:
   - "Formalização dos contratos (arts. 89 a 95)"
   - "Provimento: reversão (art. 25)"
   - "Férias (arts. 77 a 80)"
+  - "- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990)."
+  - "Julgamento, habilitação e encerramento (arts. 55 a 71)"
+  - "Sanções e acordo de leniência (arts. 6º a 19)"
+  - "Contratação direta (arts. 72 a 75)"
 slot:
-total: 6
-acertos: 6
+total: 11
+acertos: 10
 tempo_min:
 erro_tipo:
 banca: FCC
@@ -22,6 +26,6 @@ obs: "Gerado de Questoes/Aula/2026-11-10.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Contratação direta (arts. 72 a 75) — 0/1
 
 Log completo: [[2026-11-10]] (`Questoes/Aula/`).

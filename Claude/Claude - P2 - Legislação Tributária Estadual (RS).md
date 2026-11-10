@@ -8,6 +8,37 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · LTE-RS · Monofásico: derivados de petróleo ao Estado do consumo; sem a não incidência interestadual (R8 da /revisao)
+> **Explicação do Tutor:**
+> No ==monofásico==, a CF deixa de proteger a remessa interestadual: a ==não incidência não se aplica==. Por isso o ICMS dos ==derivados de petróleo== vai ==inteiro ao Estado do consumo==. Não derivados: ==repartem== entre contribuintes e ficam na ==origem== se o destinatário não é contribuinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Estado |
+> > | --- | --- |
+> > | derivados de petróleo | consumo |
+> > | não derivados, entre contribuintes | repartido |
+> > | não derivados, a não contribuinte | origem |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- ICMS na CF/88 e leis complementares nacionais: combustíveis (LC 192/2022)]]
+
+
+> [!question]- 10/11/2026 · LTE-RS · Guia informativa: sem Auto, sem impugnação; erro de fato até a certidão ir para execução (R6 da /revisao)
+> **Explicação do Tutor:**
+> Quem ==declarou em guia== já confessou: ==não há Auto de Lançamento== e ==não há impugnação== do declarado. Errou um dado de fato na guia? Corrige até a ==certidão da Dívida Ativa ser encaminhada para a execução==, não só até a inscrição.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | Auto de Lançamento | não para o declarado em guia não anual |
+> > | impugnação | não para guia ou confissão |
+> > | erro de fato | até a certidão ir para a execução |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades]]
+
 ### 08/11
 
 > [!question]- 08/11/2026 · Legislação Tributária Estadual (RS) · IPVA de veículo novo lançado no registro; usufruto com acrescer na morte (P2 da /slot, ilusão de saber)

@@ -10,6 +10,19 @@ tags:
 
 ### 10/11
 
+> [!question]- 10/11/2026 · Contabilidade Geral · DMPL de novo: reserva de lucros não é "igual à de capital" (R3 da /revisao, 5ª vez)
+> **Explicação do Tutor:**
+> Antes de responder, faça ==uma pergunta só==: o valor ==veio de fora do PL== ou ==já estava dentro==? Lucro do exercício ==já está dentro==, então a reserva de lucros ==não altera==. Ágio na emissão vem ==de fora==, então a de capital ==altera==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Reserva de lucros | Reserva de capital |
+> > | --- | --- | --- |
+> > | origem | lucro (dentro do PL) | sócios/ágio (fora) |
+> > | total do PL | igual | muda |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#DMPL]]
+
 > [!question]- 10/11/2026 · Contabilidade Geral · DMPL: reserva de lucros não altera o total do PL (R1 da /revisao S1, 4ª vez)
 > **Explicação do Tutor:**
 > Reserva de ==lucros== é dinheiro que ==já está no PL== mudando de gaveta: total igual. Reserva de ==capital== ==entra de fora== (ágio na emissão): total sobe. Pergunte sempre "de onde veio o valor?": de dentro, não altera; de fora ou para fora, altera.

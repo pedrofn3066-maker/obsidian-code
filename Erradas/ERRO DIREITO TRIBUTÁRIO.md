@@ -65,6 +65,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 10/11 10:07 · Direito Tributário · Treino de denúncia espontânea pela /revisao R5 (estilo FCC, item ilustrativo, sem lastro de prova) — exclui também a multa moratória (certeza e errou, reincidente de 06/11)
+> > Antes de qualquer procedimento administrativo ou medida de fiscalização, um contribuinte confessa ao Fisco uma infração e paga o tributo devido com os juros de mora. Segundo o CTN e o STJ, é correto afirmar:
+> >
+> > (A) <mark style="background:#affad1">a responsabilidade pela infração fica excluída, sem incidência de multa punitiva nem de multa moratória.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">fica excluída a multa punitiva, mas a multa moratória continua devida.</mark>
+> > (C) a denúncia só produz efeito se o contribuinte depositar o valor arbitrado pela autoridade, mesmo quando o tributo já é conhecido.
+> > (D) a denúncia seria igualmente espontânea se feita depois de iniciada a fiscalização relacionada à infração.
+> > (E) o benefício alcança também o tributo sujeito a lançamento por homologação regularmente declarado e pago com atraso.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A denúncia espontânea ==exclui a responsabilidade pela infração==: o contribuinte paga ==tributo + juros de mora== e ==nenhuma multa==, nem a punitiva nem a ==moratória== (entendimento do STJ registrado na nota). O que sobra é só o custo do tempo (juros), não a sanção. A "multa moratória ainda devida" é o distrator clássico: parece razoável porque houve atraso, mas multa é penalidade e a denúncia afasta a penalidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Na denúncia espontânea | Paga? |
+> > > | --- | --- |
+> > > | tributo | sim |
+> > > | juros de mora | sim |
+> > > | multa punitiva | não |
+> > > | multa moratória | não (STJ) |
+> > > | depois de iniciada a fiscalização | não é espontânea |
+> > > | declarado e pago a destempo (homologação) | não cabe (Súmula 360) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Separar as multas: "afasta a punitiva, mantém a moratória". Para o STJ, afasta as duas.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CTN, art. 138: "A responsabilidade é excluída pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração." Nota (jurisprudência): "O entendimento do STJ é que a denúncia espontânea pode, sim, isentar o contribuinte tanto da multa punitiva quanto da multa moratória".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Responsabilidade Tributária]] (`MATERIAS/P2 - Direito Tributário.md:1381` e `:1421`) e [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] (`:6751`) · reincidente (06/11, com certeza) · grifei em vermelho "tanto da multa punitiva quanto da multa moratória" (6751)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1381`, `:1421` e `:6751` (CTN, art. 138; STJ)
+
 ### 09/11
 
 > [!calendar]- 📅 09/11/2026 (4 dúvidas · clique para expandir)

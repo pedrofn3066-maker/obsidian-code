@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Direito Administrativo · Dispensa emergencial: 1 ano, sem prorrogação nem recontratação (R8 da /revisao)
+> **Explicação do Tutor:**
+> Emergência é ==ponte, não casa==: compra só o necessário, conclui em ==até 1 ano== e ==não prorroga nem recontrata== a mesma empresa pela mesma emergência. Faltou prazo? ==Licita==, e a empresa ==pode disputar== essa licitação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | prazo | até 1 ano da ocorrência |
+> > | prorrogação | vedada |
+> > | recontratação | vedada |
+> > | licitação posterior | pode participar |
+>
+> > [!info] 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+
 ### 09/11
 
 > [!question]- 09/11/2026 · Direito Administrativo · Fim da culpa retroage só sem trânsito em julgado (P5 da /slot S4, chute)

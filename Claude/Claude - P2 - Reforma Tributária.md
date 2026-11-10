@@ -10,6 +10,21 @@ tags:
 
 ### 10/11
 
+> [!question]- 10/11/2026 · Reforma Tributária · Split simplificado é opcional (R8 da /revisao, 3ª vez)
+> **Explicação do Tutor:**
+> ==Simplificado = opção== do contribuinte (transacionar sem destacar IBS/CBS ==já é optar==). Percentual do ==CGIBS e da RFB==, nunca só para um tributo, ==sem crédito== ao adquirente regular. Imposição, só por ==ato conjunto== e em caso restrito.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Regra |
+> > | --- | --- |
+> > | natureza | opcional |
+> > | percentual | CGIBS + RFB, os dois tributos |
+> > | crédito | não gera |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)]]
+
+
 > [!question]- 10/11/2026 · Reforma Tributária · Ouvidoria na Assessoria (1º Vice, esfera diversa), 3 da sociedade civil (R2 da /revisao S1, motivo errado)
 > **Explicação do Tutor:**
 > A ==ouvidoria== mora na ==Assessoria==, que olha ==para fora== e é dirigida pelo ==1º Vice, de esfera diversa==. A ==Secretaria-Geral== cuida da casa e é do ==2º Vice, da mesma esfera== do Presidente. Na ouvidoria atuam ==3 representantes da sociedade civil==.
