@@ -3,7 +3,6 @@
   "cssTheme": "AnuPpuccin",
   "showRibbon": false,
   "enabledCssSnippets": [
-    "branco",
     "extended-colorschemes",
     "frame-laterais",
     "vault-colors",
@@ -12,7 +11,10 @@
     "grifos",
     "painel",
     "its-frontmatter",
-    "custom-background"
+    "custom-background",
+    "notion-cards",
+    "tabelas-bonitas",
+    "branco"
   ],
   "showViewHeader": true,
   "nativeMenus": true,

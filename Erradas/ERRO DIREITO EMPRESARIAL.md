@@ -24,6 +24,82 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 10/11
+
+> [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 10/11 18:17 · Direito Empresarial · Treino de nome empresarial (estilo FCC, item ilustrativo, sem lastro de prova) — o nome não se aliena; o adquirente só usa o do alienante como sucessor, se o contrato permitir
+> > Marta vende seu estabelecimento a Rui, por contrato entre vivos (exemplo ilustrativo, sem lastro). Quanto ao nome empresarial, é correto afirmar:
+> >
+> > (A) Rui adquire o nome empresarial de Marta junto com o estabelecimento.
+> > (B) Rui pode usar o nome de Marta sozinho, sem o seu, desde que o contrato permita.
+> > (C) <mark style="background:#affad1">Se o contrato permitir, Rui pode usar o nome de Marta, precedido do seu próprio, com a qualificação de sucessor.</mark>
+> > (D) Rui pode usar o nome de Marta como sucessor, independentemente de previsão no contrato.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O nome empresarial pode ser alienado separadamente do estabelecimento, por escritura pública.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O nome empresarial é atributo do sujeito, não mercadoria: <span class="g-cond">não pode ser objeto de alienação</span>, nem junto com o estabelecimento nem separado dele. O que a lei permite é o **uso**: o adquirente usa o nome do alienante <span class="g-cond">se o contrato o permitir</span>, <span class="g-comp">precedido do seu próprio</span> e com a qualificação de <span class="g-comp">sucessor</span>. Você tratou o nome como bem transferível por escritura.
+> > >
+> > > **(A)** e **(E)** tratam o nome como alienável. **(B)** tira o nome do próprio adquirente, que tem de vir antes. **(D)** dispensa a permissão do contrato, que é condição.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Pode? | Condição |
+> > > | --- | --- | --- |
+> > > | Vender o nome | **não** | — |
+> > > | Adquirente usar o nome do alienante | sim | contrato permite + nome próprio antes + "sucessor" |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "uso do nome como sucessor" por "alienação do nome", ou tirar a condição do contrato.
+> >
+> > > [!tip] 💡 Macete
+> > > O nome não se vende, se empresta: "Rui, sucessor de Marta".
+> >
+> > > [!quote]- 📜 Texto literal — art. 1.164, CC (Planalto, transcrito na nota)
+> > > **Art. 1.164.** O nome empresarial <mark style="background:#fff88f">não pode ser objeto de alienação</mark>.
+> > > **Parágrafo único.** O adquirente de estabelecimento, por ato entre vivos, pode, se o contrato o permitir, usar o nome do alienante, precedido do seu próprio, com a qualificação de sucessor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]] — **está na nota**; grifei em vermelho "não pode ser alienado" (resumo) e "não pode ser objeto de alienação" (texto literal).
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1115` e `:1148-1149` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+>
+> > [!question]- 10/11 18:17 · Direito Empresarial · Treino de nome empresarial, combinado (estilo FCC, item ilustrativo, sem lastro de prova) — nome de sócio que sai não fica na firma; na firma com sócios ilimitados, quem figura responde
+> > Sobre o nome empresarial nos diversos tipos societários, está correto:
+> >
+> > (A) A sociedade em conta de participação opera sob a firma do sócio ostensivo, aditada da expressão "em participação".
+> > (B) Na sociedade anônima, a expressão "companhia" pode figurar no final da denominação.
+> > (C) A sociedade simples só pode usar denominação, porque o contrato social menciona apenas a "denominação".
+> > (D) <mark style="background:#affad1">Na sociedade com sócios de responsabilidade ilimitada, só os nomes destes podem figurar na firma, e os que nela figurarem respondem solidária e ilimitadamente pelas obrigações contraídas sob a firma social.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O nome de sócio que se retirar pode ser conservado na firma, se os demais sócios consentirem.</mark>
+> >
+> > **Marquei:** 🟥 E (chute) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A firma diz quem responde: por isso nela só entram os nomes dos sócios de <span class="g-cond">responsabilidade ilimitada</span>, e quem aparece na firma <span class="g-cond">responde solidária e ilimitadamente</span>. Pela mesma lógica, o nome de sócio que <span class="g-comp">falecer, for excluído ou se retirar</span> <span class="g-cond">não pode ser conservado</span> na firma, nem com o consentimento dos demais: o terceiro seria enganado sobre quem responde. A lei não abre exceção por acordo.
+> > >
+> > > **(A)** a conta de participação não pode ter firma nem denominação. **(B)** na S.A., "companhia" não pode ficar no final, para não confundir com o "& Cia." das firmas. **(C)** a sociedade simples pode usar firma ou denominação (Enunciado 213 da III JDC). **(E)** cria uma exceção por consentimento que a lei não tem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Regra |
+> > > | --- | --- |
+> > > | Quem entra na firma (sócios ilimitados) | só os nomes deles; quem figura responde solidária e ilimitadamente |
+> > > | Sócio morreu, foi excluído ou saiu | o nome **sai** da firma, sem exceção |
+> > > | Conta de participação | **sem** firma e sem denominação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acrescentar "se os demais consentirem" a uma proibição sem exceção.
+> >
+> > > [!tip] 💡 Macete
+> > > Firma = lista de quem responde. Saiu da sociedade, sai da lista.
+> >
+> > > [!quote]- 📜 Texto literal — arts. 1.157 e 1.165, CC (Planalto, transcrito na nota)
+> > > **Art. 1.157, parágrafo único.** Ficam solidária e ilimitadamente responsáveis pelas obrigações contraídas sob a firma social aqueles que, por seus nomes, figurarem na firma da sociedade de que trata este artigo.
+> > > **Art. 1.165.** O nome de sócio que vier a falecer, for excluído ou se retirar, <mark style="background:#fff88f">não pode ser conservado</mark> na firma social.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]] — **está na nota**; grifei em vermelho "não pode ser conservado" (resumo e texto literal).
+> > > **Fonte:** `MATERIAS/P1 - Direito Empresarial.md:1114-1115`, `:1129` e `:1151` (texto literal do Planalto transcrito na nota; não consultei PDF separado).
+
 ### 28/10
 
 > [!calendar]- 📅 28/10/2026 (3 dúvidas · clique para expandir)

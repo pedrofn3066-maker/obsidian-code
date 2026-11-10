@@ -1,0 +1,215 @@
+/* ==========================================================================
+   TABELAS — ESTILO CLÁSSICO / LÚDICO & ELEGANTE (PALETA CREME E DOURADO)
+   Visual calmo de caderno / livro impresso, sem excesso de curvas ou efeitos "tech"
+   Compatível com Live Preview e Modo de Leitura
+   ========================================================================== */
+
+/* 1. Estrutura Geral (Reto, simples e equilibrado como papel/caderno) */
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-radius: 4px !important; /* cantos quase retos, nada de curvas exageradas */
+  border: 1px solid #ded9cc !important;
+  box-shadow: none !important; /* sem sombras pesadas de app moderno */
+  margin: 1.5em auto !important;
+  width: 100% !important;
+  background-color: var(--background-primary, #ffffff) !important;
+  font-size: 0.93em !important;
+}
+
+/* 2. Cabeçalho (Fundo plano cor de pergaminho/papel + traço dourado elegante) */
+.markdown-rendered th,
+.markdown-source-view.mod-cm6 .cm-table-widget th {
+  background-color: #f5efe4 !important; /* cor sólida, sem gradientes digitais */
+  color: #2f2b24 !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  font-size: 0.82em !important;
+  padding: 10px 14px !important;
+  border: none !important;
+  border-bottom: 2px solid #b8860b !important; /* traço artesanal dourado */
+  border-right: 1px solid #e7e2d6 !important;
+  vertical-align: middle !important;
+}
+
+.markdown-rendered th:last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget th:last-child {
+  border-right: none !important;
+}
+
+/* 2.1. Números e Contadores no Cabeçalho (ex: "(10)") */
+/* Simples, natural e legível — sem pílula ou botão digital */
+th .dataview.small-text,
+.table-view-table th .dataview.small-text,
+.markdown-rendered th .dataview.small-text,
+.markdown-source-view.mod-cm6 .cm-table-widget th .dataview.small-text,
+.markdown-rendered th small,
+.markdown-source-view.mod-cm6 .cm-table-widget th small,
+.markdown-rendered th sub,
+.markdown-rendered th sup {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  color: #b8860b !important; /* dourado clássico sobre o fundo creme */
+  font-weight: 600 !important;
+  font-size: 0.88em !important;
+  margin-left: 4px !important;
+}
+
+.markdown-rendered th a,
+.markdown-source-view.mod-cm6 .cm-table-widget th a {
+  color: #8c5b05 !important;
+  text-decoration: underline !important;
+}
+
+/* 3. Células de Dados */
+.markdown-rendered td,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  padding: 9px 14px !important;
+  border-bottom: 1px solid #ebe5d8 !important;
+  border-right: 1px solid #f1ece1 !important;
+  line-height: 1.5 !important;
+  color: #2f2b24 !important;
+  vertical-align: middle !important;
+}
+
+.markdown-rendered td:last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget td:last-child {
+  border-right: none !important;
+}
+
+/* 4. Alinhamento Inteligente: Texto à esquerda, Métricas/Números centralizados */
+/* Colunas 1 e 2 (Matéria e Assuntos/Conteúdo): à esquerda */
+.markdown-rendered th:first-child,
+.markdown-rendered td:first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget th:first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget td:first-child,
+.markdown-rendered th:nth-child(2),
+.markdown-rendered td:nth-child(2),
+.markdown-source-view.mod-cm6 .cm-table-widget th:nth-child(2),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(2) {
+  text-align: left !important;
+}
+
+/* Colunas 3 em diante (Slot, Q, AC, %, Observação curta): centralizados */
+.markdown-rendered th:nth-child(n+3),
+.markdown-rendered td:nth-child(n+3),
+.markdown-source-view.mod-cm6 .cm-table-widget th:nth-child(n+3),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(n+3) {
+  text-align: center !important;
+}
+
+/* Listas (bullet points): sempre alinhadas à esquerda com recuo limpo */
+.markdown-rendered td ul,
+.markdown-rendered td ol,
+.markdown-source-view.mod-cm6 .cm-table-widget td ul,
+.markdown-source-view.mod-cm6 .cm-table-widget td ol {
+  text-align: left !important;
+  margin: 0 !important;
+  padding-left: 1.2em !important;
+}
+
+.markdown-rendered td:has(ul),
+.markdown-rendered td:has(ol),
+.markdown-source-view.mod-cm6 .cm-table-widget td:has(ul),
+.markdown-source-view.mod-cm6 .cm-table-widget td:has(ol) {
+  text-align: left !important;
+}
+
+/* Respeita alinhamentos manuais definidos no Markdown (:---, :---:, ---:) */
+.markdown-rendered th[align="left"], .markdown-rendered td[align="left"],
+.markdown-source-view.mod-cm6 .cm-table-widget th[align="left"], .markdown-source-view.mod-cm6 .cm-table-widget td[align="left"] {
+  text-align: left !important;
+}
+.markdown-rendered th[align="center"], .markdown-rendered td[align="center"],
+.markdown-source-view.mod-cm6 .cm-table-widget th[align="center"], .markdown-source-view.mod-cm6 .cm-table-widget td[align="center"] {
+  text-align: center !important;
+}
+.markdown-rendered th[align="right"], .markdown-rendered td[align="right"],
+.markdown-source-view.mod-cm6 .cm-table-widget th[align="right"], .markdown-source-view.mod-cm6 .cm-table-widget td[align="right"] {
+  text-align: right !important;
+}
+
+/* 5. Primeira Coluna (Destaque sutil de caderno, sem blocos pesados) */
+.markdown-rendered td:first-child,
+.markdown-source-view.mod-cm6 .cm-table-widget td:first-child {
+  background-color: #faf6ee !important;
+  font-weight: 600 !important;
+  color: #7a4d04 !important;
+  border-right: 1.5px solid #ded5c2 !important;
+}
+
+/* 6. Linhas Alternadas Calmas (Branco / Creme Suave) */
+.markdown-rendered tr:nth-child(even) td:not(:first-child),
+.markdown-source-view.mod-cm6 .cm-table-widget tr:nth-child(even) td:not(:first-child) {
+  background-color: #fcfaf5 !important;
+}
+
+.markdown-rendered tr:nth-child(odd) td:not(:first-child),
+.markdown-source-view.mod-cm6 .cm-table-widget tr:nth-child(odd) td:not(:first-child) {
+  background-color: #ffffff !important;
+}
+
+/* 7. Hover Suave (Sem brilhos artificiais, apenas leve calor na linha) */
+.markdown-rendered tr:hover td,
+.markdown-source-view.mod-cm6 .cm-table-widget tr:hover td {
+  background-color: #f5ede0 !important;
+  transition: background-color 0.12s ease !important;
+}
+
+/* ==========================================================================
+   8. MODO ESCURO (Dark Mode — Papel e Linhas Noturnas Calmas)
+   ========================================================================== */
+.theme-dark .markdown-rendered table,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget table {
+  border-color: #3b372e !important;
+  background-color: #1f1d19 !important;
+}
+
+.theme-dark .markdown-rendered th,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget th {
+  background-color: #292620 !important;
+  color: #ebe5d5 !important;
+  border-bottom: 2px solid #d4a338 !important;
+  border-right: 1px solid #363228 !important;
+}
+
+.theme-dark th .dataview.small-text,
+.theme-dark .table-view-table th .dataview.small-text,
+.theme-dark .markdown-rendered th .dataview.small-text,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget th .dataview.small-text,
+.theme-dark .markdown-rendered th small,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget th small {
+  color: #f0c14f !important;
+}
+
+.theme-dark .markdown-rendered td,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget td {
+  border-bottom: 1px solid #2d2922 !important;
+  border-right: 1px solid #28251f !important;
+  color: #dfd9c9 !important;
+}
+
+.theme-dark .markdown-rendered td:first-child,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget td:first-child {
+  background-color: #25221c !important;
+  color: #f0c14f !important;
+  border-right: 1.5px solid #453e30 !important;
+}
+
+.theme-dark .markdown-rendered tr:nth-child(even) td:not(:first-child),
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget tr:nth-child(even) td:not(:first-child) {
+  background-color: #23201b !important;
+}
+
+.theme-dark .markdown-rendered tr:nth-child(odd) td:not(:first-child),
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget tr:nth-child(odd) td:not(:first-child) {
+  background-color: #1f1d19 !important;
+}
+
+.theme-dark .markdown-rendered tr:hover td,
+.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget tr:hover td {
+  background-color: #2f2a20 !important;
+}

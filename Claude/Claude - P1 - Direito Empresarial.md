@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 10/11
+
+> [!question]- 10/11/2026 · Direito Empresarial · Nome empresarial: não se aliena; o adquirente usa como sucessor (slot S4, lote P5)
+> **Pergunta:** quem compra o estabelecimento leva o nome empresarial?
+>
+> **Explicação do Tutor:**
+> Não. O nome empresarial <span class="g-cond">não pode ser objeto de alienação</span> (art. 1.164). O adquirente, por ato entre vivos, pode só **usar** o nome do alienante, <span class="g-cond">se o contrato permitir</span>, ==precedido do seu próprio, como sucessor==. Você o tratou como bem vendável por escritura.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Pode? | Condição |
+> > | --- | --- | --- |
+> > | Vender o nome | não | — |
+> > | Usar o nome do alienante | sim | contrato permite + nome próprio antes + "sucessor" |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]] · [[ERRO DIREITO EMPRESARIAL#10/11]]
+
+> [!question]- 10/11/2026 · Direito Empresarial · Nome empresarial: sócio que sai não fica na firma (slot S4, lote P5)
+> **Pergunta:** o nome do sócio que se retira pode ficar na firma, se os outros consentirem?
+>
+> **Explicação do Tutor:**
+> Não. A firma mostra ==quem responde==: nela só entram os sócios de responsabilidade ilimitada, e quem figura responde <span class="g-cond">solidária e ilimitadamente</span> (art. 1.157). O nome de quem falece, é excluído ou se retira <span class="g-cond">não pode ser conservado</span> (art. 1.165), e a lei não abre exceção por consentimento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Regra |
+> > | --- | --- |
+> > | Sócio ilimitado na firma | responde solidária e ilimitadamente |
+> > | Sócio saiu, morreu ou foi excluído | nome sai da firma, sem exceção |
+> > | Conta de participação | sem firma e sem denominação |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Empresarial#Nome empresarial: firma, denominação e proteção]] · [[ERRO DIREITO EMPRESARIAL#10/11]]
+
 ### 28/10
 
 > [!question]- 28/10/2026 · Direito Empresarial · Sociedade em conta de participação: personalidade e quem responde (treino de erro, lote 1)

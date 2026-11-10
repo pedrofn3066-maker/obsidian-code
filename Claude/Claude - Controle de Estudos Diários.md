@@ -86,6 +86,9 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 >   * **Assunto:** BERT e RoBERTa também são LLMs (lote CD17, chute).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Empresarial|P1 - Direito Empresarial]]
+>   * **Assunto:** Nome empresarial: não se aliena (adquirente usa como sucessor, se o contrato permitir) e o nome do sócio que sai não fica na firma (slot S4, lote P5, 2 erros).
+>   * **Ação:** Salvo em Claude - P1 - Direito Empresarial (análise enxuta, com quadro).
 
 > [!calendar]- 📅 09/11/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P1 - Direito Civil|P1 - Direito Civil]]
