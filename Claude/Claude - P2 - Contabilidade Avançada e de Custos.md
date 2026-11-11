@@ -28,6 +28,41 @@ tags:
 > > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945`) · grifado em vermelho
 > > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#11/11]]
 
+> [!question]- 11/11/2026 · Contabilidade Avançada · DMPL: ajuste de exercícios anteriores não passa pelo resultado
+> **Pergunta:** erro da `/aula` de DMPL (item 2, intermediário): mandei o ajuste retrospectivo de política para a DRE de 20X2.
+>
+> **Explicação do Tutor:**
+> Política e erro vão para os ==ajustes de exercícios anteriores==, no ==PL de abertura==, por componente. Só a ==mudança de estimativa== é prospectiva e passa pelo resultado. É a mesma troca de 03/11: o ajuste retrospectivo nunca estreia na DRE.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Origem | Contrapartida |
+> > | --- | --- |
+> > | mudança de política (retrospectiva) | ajustes de exercícios anteriores (PL) |
+> > | retificação de erro material | ajustes de exercícios anteriores (PL) |
+> > | mudança de estimativa | resultado (prospectiva) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#Estrutura Matricial (Linhas × Colunas)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5183`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#11/11]]
+
+> [!question]- 11/11/2026 · Contabilidade Avançada · DMPL: absorver prejuízo com reserva não muda o total do PL
+> **Pergunta:** erro da `/aula` de DMPL (item 3, chute): disse que absorver prejuízos acumulados com reservas de lucros reduz o total do PL.
+>
+> **Explicação do Tutor:**
+> O prejuízo ==já está dentro do PL== (saldo devedor em lucros acumulados). Abater com reserva só ==mexe de conta==: permutativa, total igual. Só altera o total o que vem de fora (lucro, capital em dinheiro, dividendos, tesouraria, ORA).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Total do PL |
+> > | --- | --- |
+> > | absorção de prejuízo por reserva | não muda |
+> > | capitalização de reservas | não muda |
+> > | emissão de ações com ágio | aumenta |
+> > | dividendos | reduz |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5168`) · grifado em vermelho
+> > **Seus erros:** [[ERRO CONTABILIDADE AVANÇADA#11/11]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Contabilidade Avançada · Estoques: o custo se compara com o VRL, não com o preço de venda (P3 da /slot S3)

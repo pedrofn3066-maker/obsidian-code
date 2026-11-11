@@ -35,7 +35,7 @@ tags:
 
 ### 11/11
 
-> [!calendar]- 📅 11/11/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 11/11/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 11/11 08:12 · Legislação Tributária Estadual (RS) · Treino de benefícios fiscais pela /aula L1 (estilo FCC, item ilustrativo, sem lastro de prova) — ADI 6.152: redução de alíquota exige impacto, convênio e essencialidade
 > > Segundo o STF, a redução de alíquota do ICMS por um Estado exige:
 > >
@@ -172,6 +172,41 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 13.036/08: benefícios do Simples Nacional no ICMS]] — **está na nota**; grifei em vermelho "microempresa e de empresa de pequeno porte" (resumo e texto literal).
 > > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:4620` e `:4634`.
+>
+> > [!question]- 11/11 13:50 · Legislação Tributária Estadual (RS) · Treino de medidas acauteladoras pela /aula 7 (estilo FCC, item ilustrativo, sem lastro de prova) — divulgação do devedor exige crédito inscrito em Dívida Ativa
+> > A divulgação dos devedores do Estado, prevista na Lei 6.537/73, alcança:
+> >
+> > (A) todos os devedores com crédito tributário inscrito em Dívida Ativa, inclusive os que estejam com o pagamento parcelado.
+> > (B) <mark style="background:#affad1">os devedores com crédito tributário inscrito em Dívida Ativa, com menção aos valores devidos, exceto os que estejam com pagamento parcelado.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os devedores com crédito tributário vencido, ainda que não inscrito em Dívida Ativa.</mark>
+> > (D) os devedores com crédito inscrito em Dívida Ativa, vedada a menção aos valores devidos.
+> > (E) apenas os devedores cujo crédito esteja com exigibilidade suspensa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A divulgação alcança o devedor com crédito ==inscrito em Dívida Ativa==, com os valores devidos, e deixa de fora quem está com ==pagamento parcelado==. Crédito vencido e ainda não inscrito não entra na lista: a mora sozinha não põe o nome na vitrine.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação do crédito | Entra na divulgação? |
+> > > | --- | --- |
+> > > | inscrito em Dívida Ativa | sim, com os valores |
+> > > | inscrito e parcelado | não (exceção do art. 13) |
+> > > | apenas vencido | não |
+> > > | exigibilidade suspensa ou garantido | pode ser excluído (§ 1º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "inscrito em Dívida Ativa" por "vencido": a mora sozinha não põe o nome na lista.
+> >
+> > > [!tip] 💡 Macete
+> > > Lista = inscrito e não parcelado.
+> >
+> > > [!quote]- 📜 Texto literal — art. 13, Lei 6.537/73 (p. 12)
+> > > Art. 13 - A partir de 1º de julho de 2005, o Estado divulgará os devedores que tenham crédito tributário inscrito como Dívida Ativa, inclusive com menção aos valores devidos, exceto se estiverem parcelados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] — **está na nota**; grifei em vermelho "inscrito em **Dívida Ativa**" (resumo e texto literal).
+> > > **Fonte:** `SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7977` e `:7981`.
 
 ### 10/11
 

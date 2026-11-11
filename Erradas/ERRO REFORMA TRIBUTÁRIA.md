@@ -46,6 +46,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 11/11
+
+> [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)
+> > [!question]- 11/11 10:40 · Reforma Tributária · Treino de ressarcimento pela /slot S5 P4 (estilo FCC, item ilustrativo, sem lastro de prova) — correção do saldo credor: Selic mensal mais 1% no mês do pagamento (chute, reincidente)
+> > O pedido de ressarcimento foi apreciado no prazo, e o pagamento ocorreu no segundo mês seguinte ao do pedido. O saldo credor será corrigido pela
+> >
+> > (A) <mark style="background:#affad1">Selic acumulada mensalmente a partir do primeiro dia do segundo mês seguinte ao do pedido, mais 1% no mês do pagamento.</mark>
+> > (B) Selic diária desde o início do prazo de apreciação.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Selic acumulada mensalmente desde a data do pedido, sem acréscimo no mês do pagamento.</mark>
+> > (D) variação do IPCA, mais 1% no mês do pagamento.
+> > (E) Selic acumulada mensalmente, mais 2% no mês do pagamento.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A correção só entra se o pagamento cair ==a partir do 1º dia do segundo mês== seguinte ao do pedido: aí corre a ==Selic acumulada mensalmente==, mais ==1% no mês do pagamento==. A ==Selic diária desde o início do prazo== é outra regra: vale só quando o Fisco ==descumpre os prazos== (§11).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Correção |
+> > > | --- | --- |
+> > > | pago no prazo, a partir do 2º mês seguinte ao pedido | Selic mensal + 1% no mês do pagamento (§9º) |
+> > > | prazos descumpridos | Selic diária desde o início do prazo de apreciação (§11) |
+> > > | Simples, MEI ou deixou de ser contribuinte | prazos suspensos até 5 anos, sem a correção do §9º (§10) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tirar o "+ 1% no mês do pagamento", começar a Selic na data do pedido ou trocar a Selic mensal pela diária do §11.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > Nota (LC 214, art. 39, §9º): "o saldo credor é corrigido pela Selic acumulada mensalmente, se o pagamento ocorrer a partir do 1º dia do segundo mês seguinte ao do pedido, mais 1% no mês do pagamento". §11: "descumpridos os prazos, a Selic corre diariamente desde o início do prazo de apreciação".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]] (`MATERIAS/P2 - Reforma Tributária.md:1523`) · reincidente (12/10 drill e 14/10) · chute (?) · grifei em vermelho "se o pagamento ocorrer a partir do 1º dia do **segundo mês** seguinte ao do pedido" (1523)
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1523` (LC 214/2025, art. 39, §§ 9º a 11; Resumo LC 214 Tít. I, p. 54)
+
 ### 10/11
 
 > [!calendar]- 📅 10/11/2026 (2 dúvidas · clique para expandir)

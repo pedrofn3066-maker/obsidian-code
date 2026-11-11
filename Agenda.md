@@ -97,13 +97,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Contabilidade Geral
 
-**Treinado:** [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] (28/10, ajuste de conversão, dividendos e resultado de equivalência) · **Caderno:** [[ERRO CONTABILIDADE GERAL]] (blocos `12/10`, `27/10` e `28/10`) · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
+**Treinado:** [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] (28/10, ajuste de conversão, dividendos e resultado de equivalência) · DMPL em [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);]] (11/11, `/aula`, lotes 1 a 5) · **Caderno:** [[ERRO CONTABILIDADE GERAL]] (blocos `12/10`, `27/10` e `28/10`) e [[ERRO CONTABILIDADE AVANÇADA#11/11]] · **Aula:** [[Claude - P2 - Contabilidade Avançada e de Custos]]
 
 > [!todo] Próxima sessão
-> **`/aula` em [[P1 - Contabilidade Geral#DMPL]]**, com a tabela "o que altera o PL" da Avançada: ponto **não compreendido** (3 erros em 09/11, 2 com certeza). Regra a construir: olhar a **contrapartida**; dentro do PL (Lucros Acumulados → reserva, reserva → capital) o total não muda; ágio em dinheiro e **dividendos declarados** (o PL cai na declaração, não no pagamento) mudam. Depois, confirmar o ajuste de conversão do MEP (vai ao AAC no PL) e o dividendo **pago** na DFC.
+> **Aquecimento em 12/11:** a fila devolve "reserva de lucros não altera o total do PL" (❌→✅; falta um acerto em ângulo novo para dominar) e "custos de emissão de ações reduzem o PL, sem passar pela DRE" (chute certo). Depois, **`/aula` em [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Lucro e Prejuízo Acumulado (DLPA);]]** (dom 2, nenhum item): fechar DLPA × DMPL, porque a coluna de lucros acumulados é justamente o que a DMPL absorve. Seguem sem item: DRA (dom 1) e Contas do PL (dom 1); o `## - DMPL` do CASP (NBC TSP 11) é território à parte.
 
-> [!info]- Desempenho (09/11, /revisao)
-> **0 de 2** na DMPL (F3 e F4), mais o item combinado da F2 (DMPL + CASP), também errado. Padrão: tratar **reserva de lucros** como entrada no PL, sempre com certeza nas duas últimas. Ressalva registrada no caderno: o F3 não dizia a origem da reserva de capital, mas ela só vem de fora (Lei 6.404, art. 182, § 1º). Funcionou: DMPL × DVA na destinação do lucro.
+> [!info]- Desempenho (11/11, `/aula` de DMPL)
+> **12 de 15** (80%). 5 lotes (2/3, 3/3, 1/3, 3/3, 3/3), mais o pré-teste, que errou (colunas × linhas) e não conta. Os 3 erros são 2 padrões: permutação lida como "mexe no total" (reserva de lucros no lote 1; absorção de prejuízo no lote 3) e ajuste retrospectivo mandado para a DRE (lote 3, mesma família do CPC 23 de 03/11). Funcionou: a tabela "o que altera o PL" no lote 2 (3 de 3), o combinado dos dois pontos no lote 5 e **nenhuma ilusão de saber** — as 5 marcas `!` caíram no gabarito, inclusive a do ponto que ele errou 3 vezes em 09/11 com certeza.
 
 ## Auditoria (SPED)
 
@@ -259,13 +259,13 @@ dv.table(["Matéria", "Última", "Próxima sessão"], linhas);
 
 ## Legislação Tributária Estadual do RS (Lei 6.537/73: infrações e penalidades)
 
-**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, incisos I e II e §§ 2º e 3º: classificação das infrações, multas, reduções, UPF-RS e documentos fiscais) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#29/10]] (7 entradas da Lei 6.537) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
+**Treinado:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (29/10, arts. 1º a 10 e art. 11, incisos I e II e §§ 2º e 3º: classificação das infrações, multas, reduções, UPF-RS e documentos fiscais; 11/11, arts. 7º a 11, 13 a 15 e 138: grau da multa, § 2º do art. 9º, janela de 25%, divulgação de devedores, equidade e remisso) · **Caderno:** [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]] (1 entrada nova) · **Aula:** [[Claude - P2 - Legislação Tributária Estadual (RS)]]
 
 > [!todo] Próxima sessão
-> Abrir pelas filas de **30/10** e **31/10**: o **mínimo de 30 UPF-RS** (só da saída não tributada ou isenta; nas demais de 10% é 5), a **qualificada por lei** com certeza (3 acertos, todos por chute), as multas de 40/60/100%, a exceção do IPVA e do declarado em guia, as janelas de 50% e 25% da infração formal e a desistência da impugnação (25%, integral em 15 dias). Depois, entrar na **parte 2b** (art. 11, incisos III e IV: livros fiscais, guias e informações). **Ainda sem treino:** documentos em branco com numeração paralela ou impressão não autorizada (250 UPF-RS), extravio (150 UPF-RS), MDF-e e o teto de 75 vezes o mínimo; a UPF-RS em si (art. 6º) e a antecipação de parcelas (art. 10, § 3º); a parte 2c (incisos V e VI), as medidas acauteladoras (arts. 13 a 15) e a equidade (art. 138).
+> Abrir pelo **art. 11**, a tabela das infrações formais: o par "não emitir documento de saída não tributada ou isenta = **10% e mínimo de 30 UPF-RS**" (4 erros no mesmo ponto), a **UPF-RS do mês anterior ao da lavratura do Auto** e o **teto de 75× o mínimo**; e os documentos no trânsito (5% só dos não exibidos). Antes disso, revisar o que saiu de **chute** hoje: o 25% da infração formal (art. 10, § 5º) e o art. 13 (divulgação). **Ainda sem treino:** arts. 1º a 6º (denúncia espontânea, coautoria, sanções, UPF-RS) e a parte 2c do art. 11 (incisos V e VI).
 
-> [!info]- Desempenho (29/10, /aula)
-> **14 de 21** (67%) em 7 lotes, estilo FCC: 2/3, 1/3, 3/3, 2/3, 3/3, 1/3 e 2/3. Os 7 erros foram todos de chute: **número certo na situação errada** (25% × 40%, 50% × 25%, 20% × 25% e o 30 × 5 UPF-RS, duas vezes), **regra geral no lugar da exceção** (tributo declarado em guia) e **data "lógica" no lugar da da lei** (UPF-RS do mês anterior ao do Auto). Calibração no heading: certeza 6 de 6, sem marca 3 de 3, chute 5 de 12. Funcionou: depois do erro, as multas de 40/60/100%, a exceção do declarado, a janela de 25% da formal, a desistência e a base da multa no trânsito saíram certas. Grifos vermelhos na nota (linhas 7539 a 7925).
+> [!info]- Desempenho (11/11, /aula)
+> **7 de 8** (88%) em 3 lotes: 3/3, 2/3 e 3/3. O único erro foi **troca de requisito por efeito**: li "crédito vencido" onde a lei exige "**inscrito em Dívida Ativa**" (art. 13) — o mesmo padrão do § 2º do art. 9º, de 29/10 e 05/11. Deram certo: grau da multa (40/60/100, inclusive privilegiada mesmo se qualificada), § 2º do art. 9º (IPVA, guia e confissão), 25% da formal, equidade do art. 138 e remisso. Calibração na sessão: certeza 1 de 1, sem marca 2 de 2, **chute 5 de 5** — reconhecimento ao ler, não domínio. Grifos vermelhos na nota (7977 e 7981).
 
 ## Legislação Tributária Estadual do RS (Lei 6.537/73: início do procedimento, lançamento, intimações e nulidades)
 

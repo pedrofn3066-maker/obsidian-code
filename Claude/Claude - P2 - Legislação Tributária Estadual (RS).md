@@ -10,6 +10,25 @@ tags:
 
 ### 11/11
 
+> [!question]- 11/11/2026 · Legislação Tributária Estadual (RS) · Divulgação de devedores exige crédito inscrito em Dívida Ativa (aula 7)
+> **Pergunta:** erro da `/aula` (lote 7): marquei que a divulgação alcança o devedor com crédito vencido, ainda que não inscrito em Dívida Ativa.
+>
+> **Explicação do Tutor:**
+> A lista do art. 13 não é de ==devedor em mora==: é de devedor com crédito <span class="g-cond">inscrito em Dívida Ativa</span>, com os valores devidos, e com uma exceção expressa — quem está com ==pagamento parcelado== fica fora.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação do crédito | Entra na divulgação? |
+> > | --- | --- |
+> > | inscrito em Dívida Ativa | **sim**, com os valores |
+> > | inscrito e parcelado | **não** (exceção do art. 13) |
+> > | vencido, sem inscrição | não |
+> > | exigibilidade suspensa ou garantido | pode ser excluído (§ 1º) |
+>
+> > [!info]- 🔗 Na matéria
+> > **Onde está:** [[P2 - Legislação Tributária Estadual (RS)#- Lei 6.537/73: infrações e penalidades]] (`SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7977`) · grifado em vermelho
+> > **Seus erros:** [[ERRO P2 - Legislação Tributária Estadual (RS)#11/11]]
+
+
 > [!question]- 11/11/2026 · LTE · ADI 6.152: redução de alíquota do ICMS exige impacto, convênio e essencialidade (aula L1)
 > **Pergunta:** lei estadual basta para reduzir alíquota de ICMS?
 >

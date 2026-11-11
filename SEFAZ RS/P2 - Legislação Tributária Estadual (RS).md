@@ -7974,11 +7974,11 @@ O art. 11 enumera as infrações formais e as multas; o art. 12 está revogado. 
 
 **Medidas acauteladoras (arts. 13 a 15, p. 12)**
 
-- <mark>Divulgação de devedores</mark> (art. 13): a partir de 1º/7/2005 o Estado divulga os devedores com crédito inscrito em **Dívida Ativa**, com os valores devidos, **exceto os parcelados**. Podem ser excluídos os créditos com exigibilidade suspensa ou garantidos (§ 1º), ou usados os critérios do CADIN/RS (§ 2º). As informações podem ser usadas por entidades de proteção ao crédito, cartórios e entidades do sistema financeiro (§ 3º). Os órgãos da administração direta e indireta ficam **proibidos de transacionar** com os devedores divulgados (§ 5º): pagamento de créditos, concorrência ou coleta de preços, contratos, empréstimos e quaisquer atos que importem em transação com o Estado (§ 6º).
+- <mark>Divulgação de devedores</mark> (art. 13): a partir de 1º/7/2005 o Estado divulga os devedores com crédito <mark style="background:rgba(255,0,0,0.25)">inscrito em **Dívida Ativa**</mark>, com os valores devidos, **exceto os parcelados**. Podem ser excluídos os créditos com exigibilidade suspensa ou garantidos (§ 1º), ou usados os critérios do CADIN/RS (§ 2º). As informações podem ser usadas por entidades de proteção ao crédito, cartórios e entidades do sistema financeiro (§ 3º). Os órgãos da administração direta e indireta ficam **proibidos de transacionar** com os devedores divulgados (§ 5º): pagamento de créditos, concorrência ou coleta de preços, contratos, empréstimos e quaisquer atos que importem em transação com o Estado (§ 6º).
 - Paga a dívida ou deferido o pagamento parcelado, **cessam os efeitos da declaração de remisso**, com publicação no Diário Oficial (art. 14). O **cancelamento da inscrição fiscal** é determinado, a juízo do Secretário da Fazenda, nos casos previstos em lei (art. 15).
 
 > [!quote]- Texto literal: Arts. 13 a 15 (Lei 6.537/73, p. 12)
-> Art. 13 - A partir de 1º de julho de 2005, o Estado divulgará os devedores que tenham crédito tributário inscrito como Dívida Ativa, inclusive com menção aos valores devidos, exceto se estiverem parcelados. (Redação Lei 12.209/04)
+> Art. 13 - A partir de 1º de julho de 2005, o Estado divulgará os devedores que tenham crédito tributário <mark style="background:rgba(255,0,0,0.25)">inscrito como Dívida Ativa</mark>, inclusive com menção aos valores devidos, exceto se estiverem parcelados. (Redação Lei 12.209/04)
 >
 > § 1º - Poderão ser excluídos da divulgação os créditos tributários com exigibilidade suspensa ou, na forma da lei, garantidos, conforme disposto em instruções baixadas pelo Departamento da Receita Pública Estadual. (Redação Lei 12.209/04)
 >

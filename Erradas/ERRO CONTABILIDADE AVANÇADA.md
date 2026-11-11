@@ -22,7 +22,7 @@ tags:
 
 ### 11/11
 
-> [!calendar]- 📅 11/11/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 11/11/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 11/11 12:23 · Contabilidade Avançada · Treino de DMPL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — constituir reserva de lucros não altera o total do PL
 > > Sobre o efeito da destinação do lucro do exercício para reservas de lucros, é correto afirmar que a constituição de reserva legal e de reserva estatutária
 > >
@@ -55,6 +55,69 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945`) · grifei em vermelho "NÃO" (4804)
 > > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4945` e `:4919-5005` (CPC 26 (R1), itens 106 e 109 — PDF, p. 71–72)
+>
+> > [!question]- 11/11 12:50 · Contabilidade Avançada · Treino de DMPL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — ajuste de exercícios anteriores vai no saldo de abertura do PL, não pelo resultado
+> > Em 20X2, a Cia. Cedro aplicou retrospectivamente uma política contábil nova, o que reduziu em R$ 40.000,00 o saldo de abertura da conta de lucros acumulados. Na DMPL de 20X2, esse efeito
+> >
+> > (A) <mark style="background:#affad1">aparece em linha própria de ajustes de exercícios anteriores, por componente do PL, sem passar pelo resultado de 20X2.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">é reconhecido como despesa na DRE de 20X2 e chega ao PL por meio do resultado.</mark>
+> > (C) pode ser evidenciado apenas em nota explicativa, sem aparecer na DMPL.
+> > (D) é lançado contra o capital social, reduzindo a coluna de capital.
+> > (E) aparece na coluna de ajustes de avaliação patrimonial (AAP).
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Aplicar política contábil retrospectivamente ==corrige o passado==, não o resultado de hoje. O efeito entra na DMPL numa ==linha própria de ajustes de exercícios anteriores==, mexendo no ==saldo de abertura== de cada componente do PL afetado. Nada disso passa pela DRE de 20X2 — se passasse, o lucro do ano apareceria pior por causa de um erro de ano anterior.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Origem do ajuste | Contrapartida |
+> > > | --- | --- |
+> > > | mudança de política (retrospectiva) | ajustes de exercícios anteriores (PL) |
+> > > | retificação de erro material | ajustes de exercícios anteriores (PL) |
+> > > | mudança de estimativa | resultado do período (prospectiva) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar "ajustes de exercícios anteriores" por "despesa do período" — é a mesma troca que você já fez em 03/11 com o CPC 23. Política e erro vão ao PL de abertura; estimativa vai ao resultado.
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CPC 26 (R1), item 106(b): a DMPL inclui "para cada componente do patrimônio líquido, os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva, reconhecidos de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura Matricial (Linhas × Colunas)]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5183`) · grifei em vermelho "Ajustes de exercícios anteriores" (5183)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5183` (CPC 26 (R1), item 106(b) — PDF, p. 71–72); liga [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);]]
+>
+> > [!question]- 11/11 12:50 · Contabilidade Avançada · Treino de DMPL pela /aula (estilo FCC, item ilustrativo, sem lastro de prova) — absorver prejuízo com reserva de lucros não altera o total do PL
+> > Sobre operações que passam pela DMPL, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">a capitalização de reservas de lucros, com incorporação ao capital social, não altera o saldo final do PL.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a absorção de prejuízos acumulados por reservas de lucros reduz o total do PL.</mark>
+> > (C) a emissão de ações reflete sempre de forma diminutiva no PL.
+> > (D) o pagamento de dividendos não contabilizado como provisão aumenta o PL.
+> > (E) os ajustes de exercícios anteriores sempre aumentam o PL.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Absorver prejuízo com reserva de lucros é ==permutação==: sai da reserva e abate o prejuízo acumulado, dentro do PL. O total ==não muda==. A conta devedora é de prejuízo, a credora é a reserva — as duas estão dentro da mesma bolha.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Total do PL |
+> > > | --- | --- |
+> > > | capitalização de reservas ao capital | não muda |
+> > > | absorção de prejuízo por reserva | não muda |
+> > > | reversão de reserva para lucros acumulados | não muda |
+> > > | emissão de ações com ágio (entra dinheiro) | aumenta |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A palavra "absorção" e o verbo "reduzir" puxam para "PL menor", mas o prejuízo já estava no PL (saldo devedor em lucros acumulados). A FCC usa essa assertiva desde 2016 (TRT 23ª, Q7-E).
+> >
+> > > [!quote]- 📜 Texto literal
+> > > CPC 26 (R1), item 109: a variação do PL "com exceção das alterações resultantes de transações com os proprietários na qualidade de proprietários... representa o montante total de receitas e despesas" — permutação interna não é receita nem despesa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que altera o PL Total vs Mutações Permutativas]] (`MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5168`) · grifei em vermelho "NÃO" (5168)
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5168` (linha "Compensação de Prejuízos com Reservas" da tabela); CPC 26 (R1), item 109 (PDF, p. 72); caderno FCC TRT 23ª/2016 Q7 (`Questoes/Cadernos/Contabilidade Geral/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco IX - FCC (Fiscal 4.0) VINTEUM.md:498`)
 
 ### 10/11
 

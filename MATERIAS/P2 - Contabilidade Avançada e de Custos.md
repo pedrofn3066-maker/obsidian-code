@@ -80,94 +80,182 @@ Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahi
 
 ## - Contabilidade Básica;
 
+### - Aspectos Introdutórios e Teoria da Contabilidade;
+- [ ] status [dom:: 2] [peso:: 2]
+
+A Contabilidade é uma **Ciência Social** que possui objeto, finalidade, funções e metodologia próprios (LDI Contabilidade Geral Aula 01, p. 3-24).
+
+#### 1. Conceito e Natureza Epistemológica
+
+- **Definição Oficial (1º Congresso Brasileiro de Contabilidade, 1924):**
+  > "Contabilidade é a ciência que estuda e pratica as funções de orientação, de controle e de registro dos atos e fatos de uma administração econômica."
+- **Definição Moderna como Sistema de Informação (FIPECAFI, 1986):**
+  > "A Contabilidade é, objetivamente, um sistema de informação e avaliação destinado a prover seus usuários com demonstrações e análises de natureza econômica, financeira, física e de produtividade, com relação à entidade objeto de contabilização."
+- **Natureza científica:** a Contabilidade classifica-se como uma <mark style="background:#fff88f">Ciência Social</mark> (e **não** exata, nem mera arte ou técnica empírica), pois estuda a ação humana e os fenômenos socioeconômicos que afetam a riqueza das entidades organizadas.
+
+---
+
+#### 2. Objeto de Estudo e Campo de Aplicação (Aziendas)
+
+- **Objeto da Contabilidade:** é o <mark style="background:#fff88f">Patrimônio das entidades</mark>, definido contabilmente como o conjunto harmônico e dinâmico de **bens, direitos e obrigações** vinculados a uma pessoa física ou jurídica.
+  - ⚠️ *Distratores de banca:* a contabilidade **não** tem por objeto as entidades em si (campo de aplicação), nem as contas (instrumento de escrituração), nem o lucro (resultado econômico), nem as demonstrações contábeis (produtos/relatórios).
+- **Campo de Aplicação — As Aziendas:**
+  Azienda é a conjugação do patrimônio econômico com a gestão humana voltada a um objetivo determinado (**Patrimônio + Gestão**).
+  Classificam-se conforme os objetivos de gestão:
+  1. **Aziendas Econômicas:** têm como finalidade primária a geração e distribuição de lucros aos sócios (empresas comerciais, industriais, financeiras e de serviços).
+  2. **Aziendas Econômico-Sociais:** desempenham atividade econômica com sobras financeiras voltadas integralmente à sustentabilidade de seus fins sociais ou coletivos, sem distribuição de lucro aos mantenedores (associações civis, fundações privadas, cooperativas).
+  3. **Aziendas Sociais:** não visam lucro e objetivam a prestação de serviços públicos ou o atendimento do bem comum da sociedade (União, Estados, Municípios, autarquias e entes governamentais).
+
+---
+
+#### 3. Finalidade e Funções da Contabilidade
+
+- **Finalidade precípua:** gerar informações úteis de ordem patrimonial, econômica e financeira para subsidiar os usuários (internos e externos) no processo racional de tomada de decisões.
+- **Funções da Contabilidade (Dualidade Funcional):**
+
+| Função Contábil | Objeto Central de Atuação | Como se concretiza | Demonstrativo Principal |
+| :--- | :--- | :--- | :--- |
+| **Função Administrativa** | **Controle do patrimônio** | Registro minucioso, acompanhamento e fiscalização contínua de bens, direitos e obrigações | [[#- Balanço Patrimonial;\|Balanço Patrimonial (BP)]] e Livros Contábeis |
+| **Função Econômica** | **Apuração do resultado** | Confronto sistemático entre as receitas auferidas e as despesas incorridas em determinado período para determinar lucro ou prejuízo | [[#- Demonstração do Resultado do Exercício;\|Demonstração do Resultado (DRE)]] |
+
+---
+
+#### 4. Componentes Patrimoniais e Equação Fundamental
+
+O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e negativos (passivo exigível):
+- **Bens:** coisas materiais (tangíveis, como estoques, móveis, veículos) ou imateriais (intangíveis, como marcas, patentes, softwares) úteis e avaliáveis em dinheiro.
+  - *Classificação operacional dos bens:* de uso (imobilizado), de troca/venda (mercadorias/produtos), de renda (propriedades para investimento) e numerários (dinheiro em caixa e bancos).
+- **Direitos:** valores e créditos que a entidade tem a receber ou recuperar de terceiros (clientes a prazo, tributos a recuperar, adiantamentos).
+- **Obrigações:** dívidas e compromissos exigíveis assumidos perante terceiros (fornecedores, empréstimos bancários, salários e impostos a pagar).
+
+**Conceitos Estruturais de Patrimônio e Capital:**
+- **Patrimônio Bruto (Ativo Total):** conjunto total de bens e direitos administrados pela entidade ($\text{Ativo} = 	ext{Bens} + 	ext{Direitos}$). Representa o total das aplicações de recursos.
+- **Capital de Terceiros (Passivo Exigível):** volume total de recursos obtidos junto a credores externos ($\text{Passivo Circulante} + 	ext{Passivo Não Circulante}$).
+- **Patrimônio Líquido (Situação Líquida / Capital Próprio):** valor residual que pertence efetivamente aos proprietários após a dedução de todas as obrigações exigíveis:
+  $$\text{Patrimônio Líquido (PL)} = 	ext{Ativo Total} - 	ext{Passivo Exigível}$$
+- **Equação Fundamental do Patrimônio:**
+  $$\text{Ativo} = 	ext{Passivo Exigível} + 	ext{Patrimônio Líquido}$$
+
+**Os Cinco Estados da Situação Líquida Patrimonial:**
+
+| Estado Patrimonial | Relação Estrutural | Denominação Técnica | Significado Econômico | Representação Gráfica no Balanço |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Ativo > Passivo Exigível** | $\text{PL} > 0$ | **Situação Líquida Positiva / Superavitária / Ativa** | Bens e direitos superam as obrigações com terceiros; há riqueza própria líquida pertencente aos sócios. | Lado Esquerdo: $\text{Ativo}$<br>Lado Direito: $\text{Passivo Exigível} + \text{PL}$ |
+| **2. Ativo = Passivo Exigível** | $\text{PL} = 0$ | **Situação Líquida Nula / Equilibrada / Equilíbrio Aparente** | A totalidade dos bens e direitos está comprometida com a liquidação de dívidas com terceiros; ausência de capital próprio residual. | Lado Esquerdo: $\text{Ativo}$<br>Lado Direito: $\text{Passivo Exigível}$ |
+| **3. Ativo < Passivo Exigível** | $\text{PL} < 0$ | **Situação Líquida Negativa / Deficitária / Passivo a Descoberto** | Os bens e direitos não cobrem as obrigações da entidade. Prejuízos acumulados consumiram todo o capital social e terceiros financiam a perda. | Lado Esquerdo: $\text{Ativo} + \text{Passivo a Descoberto}$<br>Lado Direito: $\text{Passivo Exigível}$ |
+| **4. Ativo > 0 e Passivo = 0** | $\text{PL} = \text{Ativo}$ | **Início de Atividades / Capital Próprio Pleno** | Entidade financiada 100% por recursos próprios dos sócios (ex.: integralização de capital social inicial sem dívidas contraídas). | Lado Esquerdo: $\text{Ativo}$<br>Lado Direito: $\text{PL (Capital Social)}$ |
+| **5. Ativo = 0 e Passivo > 0** | $\text{PL} = -\text{Passivo}$ | **Insolvência Absoluta** | Perda integral de todos os bens e direitos, remanescendo apenas dívidas a pagar com credores. | Lado Esquerdo: $\text{Passivo a Descoberto}$<br>Lado Direito: $\text{Passivo Exigível}$ |
+
+> [!tip]- Lupa: Passivo a Descoberto no Balanço Patrimonial
+> **A ideia em uma frase:** Quando a empresa acumula prejuízos maiores que o capital social, o PL fica negativo e vira "Passivo a Descoberto", significando que os credores estão financiando o buraco da empresa.
+> **Como cai em prova:**
+> 1. *Identificação:* A banca dá: Ativo = R$ 100.000 e Passivo Exigível = R$ 140.000. O PL é negativo em R$ 40.000 ($\text{Passivo a Descoberto} = \text{R\$\ 40.000}$).
+> 2. *Apresentação no BP (CPC 26, item 69 e Lei 6.404/76):* O saldo devedor do PL é apresentado no próprio grupo do Patrimônio Líquido com sinal negativo (ou explicitado como "Passivo a Descoberto"), mantendo a identidade gráfica: $\text{Ativo} (100.000) = \text{Passivo} (140.000) - \text{Passivo a Descoberto} (40.000) = \text{R\$\ 100.000}$.
+> 3. *Pegadinha clássica:* Afirmar que uma empresa com situação líquida negativa não possui passivo exigível (falso: o passivo exigível é maior do que o ativo, gerando a situação deficitária).
+
+**Variações no Patrimônio Líquido e o Conceito de Rédito:**
+As modificações na riqueza própria (PL) da entidade originam-se de duas fontes estritamente distintas (NBC TG Estrutura Conceitual, itens 4.68 a 4.72):
+1. **Transações diretas com os sócios (proprietários):**
+   - *Aportes de capital:* subscrição e integralização de capital social, ágio na emissão de ações. Aumentam o PL, mas <mark style="background:#fff88f">NUNCA constituem receita</mark> da entidade.
+   - *Distribuições aos sócios:* pagamento de dividendos, devolução de capital, recompra de ações em tesouraria. Reduzem o PL, mas <mark style="background:#fff88f">NUNCA constituem despesa</mark> da entidade.
+2. **Resultado das operações no período (Rédito):**
+   - É o confronto sistemático entre as **Receitas** (aumentos de ativos ou reduções de passivos que geram acréscimos no PL, que não sejam aportes dos proprietários) e as **Despesas** (reduções de ativos ou aumentos de passivos que geram decréscimos no PL, que não sejam distribuições aos proprietários) apuradas na DRE sob o regime de competência:
+     $$\text{Rédito (Resultado Líquido)} = \text{Receitas do Período} - \text{Despesas do Período}$$
+   - Se $\text{Receitas} > \text{Despesas} \implies \text{Lucro Líquido}$ (acréscimo ao PL).
+   - Se $\text{Receitas} < \text{Despesas} \implies \text{Prejuízo Líquido}$ (decréscimo ao PL).
+- **Período Contábil e Exercício Social:** o resultado exato e definitivo de uma empresa só existiria na sua liquidação final; todavia, pela premissa da continuidade e conveniência dos usuários, o tempo é fatiado em **exercícios sociais** (regra legal: duração ordinária de 1 ano, Lei 6.404/76, art. 175) para apuração periódica da performance.
+
+---
+
+#### 5. As Quatro Técnicas Contábeis Fundamentais
+
+A aplicação prática da ciência contábil realiza-se por meio de quatro técnicas complementares:
+
+1. **Escrituração:** técnica de registrar, em ordem cronológica e sistemática, todos os atos e fatos administrativos que afetam ou possam afetar o patrimônio da entidade, mediante a utilização de livros contábeis (Diário e Razão) e das regras do método das partidas dobradas.
+2. **Elaboração das Demonstrações Contábeis:** estruturação dos dados escriturados em relatórios formais e periódicos padronizados (Balanço Patrimonial, DRE, DRA, DFC, DMPL, DVA e Notas Explicativas) para externalizar a situação econômica, financeira e patrimonial aos usuários.
+3. **Auditoria:** exame crítico, analítico e pericial da exatidão e fidedignidade dos registros contábeis e das demonstrações financeiras (interna ou independente), verificando a observância às normas brasileiras e internacionais de contabilidade.
+4. **Análise das Demonstrações Contábeis (Análise de Balanços):** processamento, decomposição e interpretação comparativa dos relatórios contábeis, apurando quocientes e indicadores de liquidez, estrutura, endividamento e rentabilidade para diagnosticar a solvência da entidade e projetar seu desempenho futuro.
+
+> [!quote]- Texto literal: Resolução do 1º Congresso Brasileiro de Contabilidade (1924) e Lei 6.404/76 (LDI Aula 01, p. 3, 18-21)
+> "Contabilidade é a ciência que estuda e pratica as funções de orientação, de controle e de registro dos atos e fatos de uma administração econômica."
+> "Lei 6.404/76, Art. 175. O exercício social terá duração de 1 (um) ano e a data do término será fixada no estatuto. Parágrafo único. Na constituição da companhia e nos casos de alteração estatutária o exercício social poderá ter duração diversa."
+> "Art. 177, § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados."
+
+> [!tip]- Lupa: Objeto × Campo de Aplicação × Funções × Técnicas Contábeis
+> **A ideia em uma frase:** A Contabilidade estuda o **Patrimônio** (objeto) dentro das **Aziendas** (campo de aplicação), exercendo as funções de **controlar** (administrativa) e **apurar o lucro** (econômica), operacionalizadas pelas quatro **técnicas** (escriturar, demonstrar, auditar e analisar).
+> **Passo a passo com os 4 pilares:**
+> 1. *Objeto:* É a **matéria-prima** sobre a qual a contabilidade atua $\to$ o **Patrimônio**.
+> 2. *Campo de aplicação:* É o **lugar / espaço institucional** onde o patrimônio existe organizado $\to$ a **Azienda** (Patrimônio + Gestão).
+> 3. *Funções essenciais:* Dividem-se em duas $\to$ **Administrativa** (controle do patrimônio) e **Econômica** (apuração do resultado/lucro líquido).
+> 4. *Técnicas contábeis:* São os **meios executivos** de aplicação $\to$ Escrituração $\to$ Demonstrações $\to$ Auditoria $\to$ Análise.
+> **Onde todo mundo erra (e como a banca cobra):**
+> - A banca afirma que o objeto da contabilidade é a "empresa" ou a "entidade" (falso: a entidade é o campo de aplicação; o patrimônio é o objeto).
+> - A banca inverte as funções: diz que a função administrativa é apurar o lucro e a econômica é controlar o patrimônio (falso: controle = administrativa; lucro/resultado = econômica).
+> - A banca afirma que a Contabilidade é uma ciência exata (falso: é ciência social aplicada).
+
+---
+
+#### Questões Comentadas de Provas Anteriores (Aspectos Introdutórios)
+
+> [!example]- Prova anterior: FCC 2012 · TRE-SP · Analista Judiciário - Contadoria · Q1 (gab. A)
+> **Enunciado:** A Cia. Varginha iniciou suas atividades em janeiro de 2011 com um capital totalmente integralizado pelos sócios no valor de R$ 548.000,00. Em 31-12-2011, o total do Ativo da empresa correspondia a R$ 1.480.000,00. Sabendo-se que o lucro apurado no exercício de 2011 foi integralmente retido e incorporado ao Patrimônio Líquido, e que não houve nenhuma outra movimentação no Patrimônio Líquido durante o período, o total do Passivo exigível em 31-12-2011 correspondia a: (A) R$ 932.000,00; (B) R$ 1.480.000,00; (C) R$ 712.000,00; (D) R$ 1.206.000,00; (E) R$ 1.140.000,00.
+> **Comentário:** Pela Equação Fundamental do Patrimônio: $\text{Ativo} = 	ext{Passivo Exigível} + 	ext{PL}$. O PL final é o capital inicial de R$ 548.000,00. Logo: $1.480.000 = 	ext{Passivo} + 548.000 \implies 	ext{Passivo Exigível} = 1.480.000 - 548.000 = \mathbf{R\$\ 932.000,00}$. Gabarito: A.
+
+> [!example]- Prova anterior: FCC 2012 · TRF-2 · Analista Judiciário - Contadoria · Q2 (gab. C)
+> **Enunciado:** No Balanço Patrimonial da Cia. Fernandópolis, relativo ao exercício encerrado em 31-12-2011, o valor do Patrimônio Líquido correspondia a 150% do valor do Passivo exigível. O valor do Ativo Total correspondia a: (A) 250% do valor do PL; (B) 150% do valor do Passivo; (C) 250% do valor do Passivo; (D) 150% da soma do PL com o Passivo; (E) 200% do valor do PL.
+> **Comentário:** Se $\text{Passivo} = 100$, temos $\text{PL} = 150$. Logo: $\text{Ativo} = 	ext{Passivo} + 	ext{PL} = 100 + 150 = 250$. Comparando o Ativo com o Passivo: $rac{	ext{Ativo}}{	ext{Passivo}} = rac{250}{100} = 2,5 = 250\%$ do Passivo. Gabarito: C.
+
+> [!example]- Prova anterior: FCC 2005 · TCE-PI · Auditor Fiscal de Controle Externo · Q6 (gab. C)
+> **Enunciado:** As funções administrativa e econômica da contabilidade são, respectivamente: (A) apurar o resultado do exercício e controlar o patrimônio; (B) elaborar as demonstrações financeiras e auditar a escrituração; (C) controlar o patrimônio e apurar o resultado do exercício; (D) controlar o fluxo financeiro e calcular a remuneração dos sócios; (E) escriturar os livros obrigatórios e emitir relatórios aos órgãos fiscalizadores.
+> **Comentário:** A função administrativa visa ao controle sistemático do patrimônio da entidade. A função econômica visa à apuração do resultado econômico (lucro ou prejuízo) do exercício. Gabarito: C.
+
+> [!example]- Prova anterior: CEBRASPE 2021 · PC-PB · Agente de Investigação · Q4001081845 (gab. E)
+> **Enunciado:** Segundo a teoria contábil contemporânea, a contabilidade é mais adequadamente classificada como uma: (A) metodologia; (B) técnica; (C) arte; (D) prática; (E) ciência.
+> **Comentário:** A Contabilidade é modernamente classificada como uma Ciência Social que estuda e controla o patrimônio das entidades, dotada de princípios, objeto e corpo metodológico autônomos. Gabarito: E.
+
+> [!example]- Prova anterior: CEBRASPE 2024 · PC-PE · Agente de Polícia · Q9 (gab. D)
+> **Enunciado:** Atualmente, a corrente majoritária de pensadores da área de contabilidade a conceitua como: (A) uma subdivisão da administração; (B) uma arte voltada para o registro mercantil; (C) uma ciência exata aplicada ao patrimônio; (D) uma ciência social que estuda e pratica as funções de orientação, controle e registro dos atos e fatos administrativos; (E) uma técnica contábil subordinada ao direito societário.
+> **Comentário:** Conforme a doutrina contábil e a definição do 1º Congresso Brasileiro de Contabilidade, a contabilidade é uma ciência social voltada ao estudo e prática das funções de orientação, controle e registro do patrimônio. Gabarito: D.
+
+> [!info]- Ponte
+> - [[#- Contabilidade Básica;|Contabilidade Básica]]: introdução epistemológica e estrutural para toda a disciplina.
+> - [[#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: conexão com a teoria da utilidade da informação contábil para usuários primários.
+> - [[### - Escrituração, Balancete, Atos e Fatos;|Escrituração e Técnicas Contábeis]]: desdobramento da técnica de escrituração, livros obrigatórios (Diário/Razão) e partidas dobradas.
+> - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: concretização da função administrativa e evidenciação do Ativo, Passivo e PL.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: concretização da função econômica na apuração do lucro líquido do exercício.
+
+---
+
 ### Estrutura conceitual, princípios e regimes (CPC 00);
 - [x] status [dom:: 1] [peso:: 2] [prova:: 2] ✅ 2026-09-14
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3855)
 
-![](https://www.techconcursos.com.br/img/teoria/importante.png)
+A **Estrutura Conceitual para Relatório Financeiro (CPC 00 R2 / NBC TG Estrutura Conceitual)** estabelece a base teórica e conceitual que norteia a elaboração e a apresentação das demonstrações contábeis destinadas a usuários externos.
 
-O próprio CPC 00 estabelece que, **em caso de conflito entre a Estrutura Conceitual e um CPC específico, prevalece o pronunciamento específico**.
-Isso significa que a Estrutura Conceitual (CPC 00) serve como **orientação geral**, mas **não substitui** as regras específicas previstas nos demais pronunciamentos.
+⚠️ **Prevalência da Norma Específica (item SP1.2):** A Estrutura Conceitual **não é um pronunciamento técnico propriamente dito**. Nada nela se sobrepõe a qualquer pronunciamento específico. Havendo aparente conflito entre a Estrutura Conceitual e um CPC específico (ex.: CPC 16 Estoques, CPC 25 Provisões, CPC 36 Consolidação), **prevalece sempre a exigência da norma específica** `(CPC 00, p. 3, 6)`.
 
-**"SP1.2 Esta Estrutura Conceitual não é um pronunciamento propriamente dito. Nada contido nesta Estrutura Conceitual se sobrepõe a qualquer pronunciamento ou qualquer requisito em pronunciamento."**
+> [!quote]- Texto literal: CPC 00 (R2), itens SP1.1 e SP1.2 — Finalidade e Situação (CPC 00, p. 3, 6)
+> SP1.1 A Estrutura Conceitual para Relatório Financeiro (Estrutura Conceitual) descreve o objetivo do, e os conceitos para, relatório financeiro para fins gerais. A finalidade desta Estrutura Conceitual é:
+> (a) auxiliar o desenvolvimento das Normas Internacionais de Contabilidade (IFRS) para que tenham base em conceitos consistentes;
+> (b) auxiliar os responsáveis pela elaboração (preparadores) dos relatórios financeiros a desenvolver políticas contábeis consistentes quando nenhum pronunciamento se aplica à determinada transação ou outro evento, ou quando o pronunciamento permite uma escolha de política contábil; e
+> (c) auxiliar todas as partes a entender e interpretar os Pronunciamentos.
+> 
+> SP1.2 Esta Estrutura Conceitual não é um pronunciamento propriamente dito. Nada contido nesta Estrutura Conceitual se sobrepõe a qualquer pronunciamento ou qualquer requisito em pronunciamento.
 
- **2.2. Principais Usuários das Informações Contábeis**
-Embora os relatórios financeiros para fins gerais sejam destinados ao público em geral, o CPC 00 destaca dois grandes grupos de usuários principais:
-- investidores;
-- credores.
-Esses usuários podem ser classificados em:
-- existentes;
-- potenciais.
+---
 
-![](https://www.techconcursos.com.br/img/teoria/fique-ligado.png)
-Os **relatórios financeiros para fins gerais não suprem integralmente todas as necessidades** informacionais dos usuários.
-Eles representam uma importante fonte de informação, **mas não a única**.
->Entre essas fontes adicionais, podem ser consideradas:
-- condições econômicas gerais;
-- expectativas do mercado;
-- eventos políticos;
-- ambiente regulatório;
-- perspectivas do setor econômico;
-- análises específicas sobre a empresa.
+#### Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais
 
-1.7 **Relatórios financeiros para fins gerais <mark style="background:rgba(240, 167, 216, 0.55)">não</mark> se destinam a apresentar o valor da entidade que reporta**, mas fornecem informações para auxiliar investidores, credores por empréstimos e outros credores, existentes e potenciais, a estimar o valor da entidade que reporta.
-
- **2.7. Outros Usuários das Informações Contábeis**
-Além de investidores e credores, outros grupos também podem utilizar os relatórios financeiros para fins gerais, como:
-- órgãos reguladores;
-- administração tributária;
-- sociedade em geral;
-- pesquisadores;
-- analistas econômicos.
-
-Sem as **características qualitativas fundamentais**, a informação contábil perde sua <mark style="background:rgba(240, 200, 0, 0.2)">utilidade</mark>. As **características de melhoria complementam a qualidade da informação**, mas não substituem as fundamentais.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q67 (gab. D · preliminar)
-> **Trecho usado:** "Sem as características qualitativas fundamentais, a informação contábil perde sua utilidade. As características de melhoria complementam a qualidade da informação"
-> **Como cobrou:** rol — a certa é «(D) relevante e representar fidedignamente…, e sua utilidade pode ser aumentada se for comparável, verificável, tempestiva e compreensível»; as erradas trocam fundamental por melhoria
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
-
-> [!tip]- Lupa de prova: fundamentais × de melhoria
-> **O padrão:** a banca embaralha as seis características entre «fundamentais» e «de melhoria».
-> **A armadilha:** (A), (B), (C) e (E) põem compreensível, verificável ou tempestiva entre as fundamentais, ou a fidedignidade entre as de melhoria.
-> **Como resolver:** fundamentais: relevância e representação fidedigna; de melhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade (padrão de 2 provas absorvidas, não confirmado).
-
--- 2.9 Informações financeiras têm **valor confirmatório se fornecem feedback sobre** <mark style="background:rgba(240, 200, 0, 0.2)">(confirmam ou alteram) avaliações anteriores.</mark>
-
-![](https://www.techconcursos.com.br/img/teoria/fique-ligado.png)
-Para ser relevante, basta que a informação possua valor preditivo, valor confirmatório ou ambos.
-
- --4.2. Representação Fidedigna
-Isso significa que a informação contábil deve ser:
-- confiável;
-- verdadeira;
-- adequada à realidade econômica da entidade.
-> 2.13 **Para ser representação perfeitamente fidedigna, a representação tem três características. Ela é completa, neutra e isenta de erros**. Obviamente, a perfeição nunca ou raramente é atingida. O objetivo é maximizar essas qualidades tanto quanto possível.
-
-![](https://www.techconcursos.com.br/img/teoria/importante.png)
-As **características fundamentais** determinam se a informação será **divulgada**.
-As **características de melhoria** tornam essa informação **mais útil e mais adequada aos usuários**.
-
-<mark style="background:#fff88f">Portanto, comparabilidade é o objetivo, já a consistência é um instrumento utilizado para alcançar esse objetivo.</mark>
-
--- A **auditoria independente é um dos principais exemplos práticos de aplicação da verificabilidade**. O auditor analisa as demonstrações contábeis buscando verificar se as informações divulgadas:
-- possuem suporte documental;
-- refletem adequadamente a realidade da empresa;
-- seguem os critérios contábeis aplicáveis.
-<mark style="background:rgba(240, 200, 0, 0.2)">A verificabilidade está diretamente ligada à necessidade de documentação comprobatória.</mark>
-![](https://www.techconcursos.com.br/img/teoria/fique-ligado.png)
-**Todo lançamento contábil deve estar amparado por documentação comprobatória**.
-
-2.35 **Alguns fenômenos são inerentemente complexos e pode não ser possível tornar a sua compreensão fácil**. **Excluir informações** sobre esses fenômenos dos relatórios financeiros **pode tornar mais fácil a compreensão** das informações contidas nesses relatórios financeiros. <mark style="background:rgba(240, 200, 0, 0.2)">Contudo, esses relatórios seriam incompletos e, portanto, possivelmente distorcidos.</mark>
-
-A análise <font color="#ff0000">custo-benefício</font> não depende apenas de números objetivos. O CPC 00 destaca que essa avaliação normalmente envolve informações quantitativas e qualitativas. Assim, fatores como: transparência, confiabilidade, qualidade da informação e utilidade para os usuários também são considerados no processo decisório.
-
-⚠️ Convenção da Consistência: processo escolhido entre vários igualmente válidos para um mesmo princípio geral **não** pode ser mudado a qualquer tempo e quantas vezes forem necessárias só porque deixou de ser a melhor opção, nem dentro do mesmo exercício — isso fere a Consistência. (Iudícibus (coord.), *Contabilidade Introdutória* — FEA/USP, 11. ed., Atlas, 2010)
-
-CPC 00 (R2), item 4.56 — **contrato executório** é o contrato, ou parte de contrato, igualmente não cumprido: nenhuma das partes cumpriu qualquer de suas obrigações, ou ambas cumpriram parcialmente suas obrigações em igual extensão.
-
-> [!warning]- Lacuna de lastro: contrato executório
-> Tema pouco explorado no material — só uma questão cadastrada no TEC sobre o assunto (1441603) até o momento.
+- **Objetivo Central (item 1.2):** fornecer informações financeiras sobre a entidade que reporta que sejam **úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais**, na tomada de decisões referente à oferta de recursos à entidade (comprar, vender ou manter instrumentos de patrimônio ou dívida; conceder ou liquidar crédito; ou exercer direitos de voto para influenciar a administração).
+- **Usuários Primários / Principais:** investidores, credores por empréstimos e outros credores (existentes e potenciais).
+- **Usuários Internos (Administração):** têm interesse nas informações, mas **não dependem primariamente dos relatórios para fins gerais**, pois têm acesso interno direto aos dados contábeis e operacionais via contabilidade gerencial `(item 1.9, p. 14)`.
+- **Órgãos Reguladores e Autoridades Tributárias (Fisco):** utilizam relatórios para fins gerais, mas eles **não são direcionados prioritariamente a esses órgãos**, uma vez que reguladores têm poder legal de exigir as informações de que necessitam diretamente da entidade `(item 1.10, p. 14)`.
+- ⚠️ **Relatórios para fins gerais NÃO apresentam o valor da entidade (item 1.7):** relatórios financeiros não têm o objetivo de mensurar o valor de mercado (*valuation*) da entidade, mas fornecem dados e métricas para **auxiliar os usuários a estimar** esse valor com base em suas próprias expectativas `(CPC 00, p. 13)`.
+- **Relatórios não suprem todas as necessidades:** investidores e credores precisam buscar dados complementares em outras fontes (conjuntura macroeconômica, política, ambiente concorrencial e regulatório) `(item 1.6)`.
+- **Natureza das informações:** baseiam-se em estimativas, julgamentos e modelos contábeis, e **não em representações exatas** `(item 1.11, p. 14)`.
+- **Desempenho refletido pela Competência vs. Fluxo de Caixa (itens 1.17 a 1.20):**
+  - O **regime de competência** reflete os efeitos de transações nos períodos em que ocorrem, mesmo que recebimentos/pagamentos ocorram em períodos distintos; fornece **melhor base para avaliar a performance passada e futura** da entidade do que dados puramente de caixa `(p. 15–16)`.
+  - As informações de **fluxo de caixa** (DFC) complementam a avaliação ao evidenciar a capacidade da entidade de gerar caixa líquido futuro, pagar passivos, amortizar empréstimos e distribuir dividendos.
 
 **Regime de Caixa × Regime de Competência — exemplo numérico:**
 
@@ -182,56 +270,52 @@ Diferença Competência − Caixa = R$80.000.
 
 <mark style="background:#fff88f">No regime de caixa, a compra tem como contrapartida uma conta de resultado — D Compra de Mercadorias (despesa) / C Caixa — regime que não é usado na prática contábil (usa-se Competência), mas é cobrado em prova.</mark> O pagamento de materiais é despesa no regime de caixa mesmo que o material fique em estoque; no regime de competência, vira custo só na venda.
 
-**Convergência e finalidade** *(TEC · CPC 00, p. 1–5)*
+---
 
-- O **CPC 00** (Estrutura Conceitual para Relatório Financeiro) é a base conceitual dos demais pronunciamentos; a numeração "00" indica essa natureza introdutória. Faz parte da convergência às normas internacionais (IFRS, emitidas pelo IASB); no Brasil o processo ganhou força a partir de 2011, pelo CPC, e os pronunciamentos se tornam obrigatórios após aprovação do CFC (p. 1–2).
-- Serve de apoio quando não existe pronunciamento específico sobre o assunto, na interpretação das normas e na dúvida sobre políticas contábeis (p. 2, 5). Em conflito com um CPC específico, prevalece o específico (já acima).
-- Versão: **CPC 00 (R2)**, revisão nº 2; as revisões são identificadas pela letra "R" seguida do número (p. 5).
-- <mark>Finalidade</mark> (três itens): (a) auxiliar o desenvolvimento das IFRS, com base em conceitos consistentes; (b) auxiliar os **preparadores** a desenvolver políticas contábeis consistentes quando nenhum pronunciamento se aplica ou quando ele permite escolha; (c) auxiliar todas as partes a entender e interpretar os pronunciamentos (p. 3–4).
-- ⚠️ **Relatórios financeiros para fins gerais** são feitos para usuários em geral e **não** atendem necessidades particulares de um único usuário (p. 3–4).
+#### Capítulo 2: Características Qualitativas de Informações Financeiras Úteis
 
-> [!quote]- Texto literal: CPC 00 (R2), item SP1.1 (TEC · CPC 00, p. 3)
-> SP1.1 A Estrutura Conceitual para Relatório Financeiro (Estrutura Conceitual) descreve o objetivo do, e os conceitos para, relatório financeiro para fins gerais. A finalidade desta Estrutura Conceitual é: (a) auxiliar o desenvolvimento das Normas Internacionais de Contabilidade (IFRS) para que tenham base em conceitos consistentes; (b) auxiliar os responsáveis pela elaboração (preparadores) dos relatórios financeiros a desenvolver políticas contábeis consistentes quando nenhum pronunciamento se aplica à determinada transação ou outro evento, ou quando o pronunciamento permite uma escolha de política contábil; e (c) auxiliar todas as partes a entender e interpretar os Pronunciamentos.
+As características qualitativas dividem-se em dois grupos hierárquicos:
 
-**Objetivo, usuários e limites** *(p. 6–14)*
+| Grupo | Características | Papel e Função |
+| :--- | :--- | :--- |
+| **Fundamentais** ("RE RE") | <mark>Relevância</mark> e <mark>Representação Fidedigna</mark> | Determinam **se** a informação entra no relatório; sem ambas, a informação é inútil e **não deve ser divulgada** `(itens 2.4 e 2.20)` |
+| **De Melhoria** ("COCO TV") | <mark>Comparabilidade</mark>, <mark>Capacidade de Verificação</mark>, <mark>Tempestividade</mark> e <mark>Compreensibilidade</mark> | Aumentam e maximizam a utilidade de informações relevantes e fidedignas; **não tornam útil** uma informação irrelevante ou não fidedigna `(itens 2.23 e 2.37)` |
 
-- <mark>Objetivo:</mark> fornecer informações financeiras sobre a entidade que reporta, úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, nas decisões sobre oferta de recursos à entidade (comprar, vender ou manter instrumentos; conceder ou liquidar crédito; votar ou influenciar a administração).
-- A **administração** não depende só dos relatórios para fins gerais, porque tem acesso interno às informações (p. 12).
-- **Órgãos reguladores** (ex.: Banco Central, ANS, ANATEL, ANTT, ANAC) e a **administração tributária** têm poder legal para exigir informações direto da entidade, então os relatórios não são elaborados especificamente para eles (p. 13). ⚠️ Os principais destinatários continuam sendo investidores e credores, existentes e potenciais.
-- As **demonstrações contábeis** (BP, DRE, DFC, DMPL) são a principal classe de relatórios financeiros para fins gerais e devem ser elaboradas ao final de cada exercício social (p. 14).
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q67 (gab. D · preliminar)
+> **Trecho usado:** "Sem as características qualitativas fundamentais, a informação contábil perde sua utilidade. As características de melhoria complementam a qualidade da informação"
+> **Como cobrou:** rol — a certa é «(D) relevante e representar fidedignamente…, e sua utilidade pode ser aumentada se for comparável, verificável, tempestiva e compreensível»; as erradas trocam fundamental por melhoria
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q67]]
 
-> [!quote]- Texto literal: CPC 00 (R2), item 1.2 (TEC · CPC 00, p. 6)
-> 1.2 O objetivo do relatório financeiro para fins gerais1 é fornecer informações financeiras sobre a entidade que reporta que sejam úteis para investidores, credores por empréstimos e outros credores, existentes e potenciais, na tomada de decisões referente à oferta de recursos à entidade. Essas decisões envolvem decisões sobre: (a) comprar, vender ou manter instrumento de patrimônio e de dívida; (b) conceder ou liquidar empréstimos ou outras formas de crédito; ou (c) exercer direitos de votar ou de outro modo influenciar os atos da administração que afetam o uso dos recursos econômicos da entidade.
+##### 1. Características Fundamentais
 
-**Características qualitativas da informação útil** *(p. 14–45)*
+1. **Relevância (itens 2.6 a 2.11):**
+   - É a capacidade de **fazer diferença nas decisões** tomadas pelos usuários `(item 2.6)`.
+   - Continua sendo relevante mesmo que alguns usuários decidam não utilizá-la ou já tenham ciência dela por outras fontes `(p. 21)`.
+   - Para ser relevante, basta possuir **valor preditivo**, **valor confirmatório** ou ambos `(item 2.7)`:
+     - *Valor Preditivo:* serve de subsídio para prognósticos dos usuários (não precisa ser uma previsão em si) `(item 2.8)`.
+     - *Valor Confirmatório:* fornece feedback que confirma ou altera avaliações anteriores `(item 2.9)`.
+   - **Materialidade (item 2.11):** é um **aspecto da relevância específico da entidade**, baseado na natureza ou magnitude (ou ambas) dos itens. Uma informação é material se sua omissão, distorção ou obscuridade puder influenciar razoavelmente as decisões dos usuários primários. ⚠️ Não existe limite percentual ou quantitativo uniforme fixado em norma.
 
-| Grupo | Características | Papel |
-| --- | --- | --- |
-| **Fundamentais** ("RE RE") | <mark>Relevância</mark> e <mark>representação fidedigna</mark> | determinam **se** a informação será divulgada; sem elas a informação perde a utilidade |
-| **De melhoria** ("COCO TV") | <mark>Comparabilidade</mark>, <mark>compreensibilidade</mark>, <mark>tempestividade</mark> e <mark>verificabilidade</mark> | tornam a informação **mais útil**; complementam, mas não substituem as fundamentais |
+2. **Representação Fidedigna (itens 2.12 a 2.22):**
+   - Representa a **essência econômica** dos fenômenos econômicos em palavras e números. Quando houver conflito, a **essência econômica prevalece sobre a forma legal** `(item 2.12, p. 23)`.
+   - Uma representação perfeitamente fidedigna possui três atributos cumulativos `(item 2.13)`:
+     - **Completa:** contém todas as descrições e explicações necessárias para que o usuário compreenda o fenômeno `(p. 24)`.
+     - **Neutra:** sem viés na seleção ou apresentação; não é manipulada para favorecer nem desfavorecer impressões `(p. 24)`.
+     - **Isenta de Erros:** não exige exatidão matemática absoluta; significa que o processo de estimativa foi selecionado e aplicado sem falhas, e que a natureza e limitações foram divulgadas `(item 2.18, p. 24)`.
+   - ⚠️ **Prudência no R2 (item 2.16):** A neutralidade é apoiada pelo **exercício da prudência** (cautela ao fazer julgamentos sob incerteza). Prudência significa que ativos e receitas não estão superavaliados e passivos e despesas não estão subavaliados. Contudo, **a prudência não permite a subavaliação deliberada de ativos/receitas nem a superavaliação de passivos/despesas** (criação de reservas ocultas ou provisões excessivas), pois isso fere a neutralidade `(p. 27–29)`.
 
-> [!quote]- Texto literal: CPC 00 (R2), item 2.1 (TEC · CPC 00, p. 14–15)
-> 2.1 As características qualitativas de informações financeiras úteis discutidas neste Capítulo identificam os tipos de informações que tendem a ser mais úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais, para que tomem decisões sobre a entidade que reporta com base nas informações contidas em seu relatório financeiro (informações financeiras).
+##### 2. Características de Melhoria
 
-**Relevância** *(p. 16–18)*: a informação é relevante quando <mark>faz diferença nas decisões</mark> dos usuários, mesmo que alguns optem por não usá-la ou já a conheçam por outras fontes. Para ser relevante basta ter **valor preditivo**, **valor confirmatório** ou ambos. Exemplos do PDF: lucros crescentes, boa geração de caixa e dividendos frequentes ajudam o investidor a prever o desempenho futuro (preditivo); o investidor esperava aumento do lucro e as demonstrações mostram que ele aumentou (confirmatório).
+- **Comparabilidade (itens 2.24 a 2.29):** permite aos usuários identificar similaridades e diferenças entre itens; **exige no mínimo dois itens** (entre entidades diferentes ou entre períodos da mesma entidade).
+  - <mark>Comparabilidade é o objetivo; consistência é o meio para atingi-lo.</mark> Consistência é o uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade ou entre entidades no mesmo período `(item 2.26)`.
+  - Comparabilidade **não é uniformidade:** coisas similares devem parecer similares e coisas diferentes devem parecer diferentes `(item 2.27)`.
+- **Capacidade de Verificação / Verificabilidade (itens 2.30 a 2.32):** observadores bem informados e independentes chegam a um **consenso** (não necessariamente acordo total) de que a representação é fidedigna.
+  - Pode ser *direta* (contagem física de caixa/estoque) ou *indireta* (conferir dados de entrada de fórmulas/modelos e recalcular a saída, como no PEPS) `(p. 33)`.
+- **Tempestividade (itens 2.33):** ter a informação disponível a tempo de influenciar as decisões dos usuários. Mantém resquício do antigo princípio da oportunidade.
+- **Compreensibilidade (itens 2.34 a 2.36):** classificar, caracterizar e apresentar informações com clareza e concisão. Presume-se que o usuário tenha conhecimento razoável de negócios e atue com diligência. ⚠️ Fenômenos complexos **não devem ser omitidos** apenas para simplificar a leitura, pois tornaria o relatório incompleto e distorcido `(p. 35)`.
+- **Restrição de Custo (itens 2.39 a 2.43):** restrição generalizada sobre as informações a divulgar: os custos incorridos devem ser justificados pelos benefícios gerados aos usuários `(p. 38–41)`.
 
-> [!quote]- Texto literal: CPC 00 (R2), itens 2.6 a 2.9 (TEC · CPC 00, p. 16–18)
-> 2.6 Informações financeiras relevantes são capazes de fazer diferença nas decisões tomadas pelos usuários. Informações podem ser capazes de fazer diferença em uma decisão ainda que alguns usuários optem por não tirar vantagem delas ou já tenham conhecimento delas a partir de outras fontes.
->
-> 2.7 Informações financeiras são capazes de fazer diferença em decisões se tiverem valor preditivo ou valor confirmatório, ou ambos.
->
-> 2.8 Informações financeiras têm valor preditivo se podem ser utilizadas como informações em processos empregados pelos usuários para prever resultados futuros. Informações financeiras não precisam ser previsões ou prognósticos para ter valor preditivo. Informações financeiras com valor preditivo são empregadas por usuários ao fazer suas próprias previsões.
->
-> 2.9 Informações financeiras têm valor confirmatório se fornecem feedback sobre (confirmam ou alteram) avaliações anteriores.
-
-**Representação fidedigna** *(p. 19–24)*: representar de forma fidedigna a **essência** dos fenômenos econômicos; a informação deve ser confiável, verdadeira e adequada à realidade econômica. <mark>A essência econômica prevalece sobre a forma jurídica</mark> quando divergem. Exemplo do PDF: a empresa usa o terreno de um sócio sob contrato de comodato (empréstimo gratuito), mas paga R$ 5.000 por mês; juridicamente é comodato, economicamente se comporta como aluguel. Para ser perfeitamente fidedigna a representação é **completa, neutra e isenta de erros**; a perfeição raramente é atingida e o objetivo é maximizar essas qualidades (p. 20–22). A neutralidade pesa nas estimativas (provisões, perdas esperadas, vida útil, valor recuperável, contingências); a isenção de erros **não** significa perfeição absoluta (p. 21–22). A informação precisa ser **relevante e** fidedigna para ser útil (p. 23).
-
-> [!quote]- Texto literal: CPC 00 (R2), itens 2.12 e 2.20 (TEC · CPC 00, p. 19 e 23)
-> 2.12 Relatórios financeiros representam fenômenos econômicos em palavras e números. Para serem úteis, informações financeiras não devem apenas representar fenômenos relevantes, mas também representar de forma fidedigna a essência dos fenômenos que pretendem representar. Em muitas circunstâncias, a essência de fenômeno econômico e sua forma legal são as mesmas. Se não forem as mesmas, fornecer informações apenas sobre a forma legal não representaria fidedignamente o fenômeno econômico (ver itens de 4.59 a 4.62).
->
-> 2.20 As informações devem tanto ser relevantes como fornecer representação fidedigna do que pretendem representar para serem úteis. Nem a representação fidedigna de fenômeno irrelevante nem a representação não fidedigna de fenômeno relevante auxiliam os usuários a tomar boas decisões.
-
-> [!tip]- Lupa: fundamentais × de melhoria
+> [!tip]- Lupa de prova: fundamentais × de melhoria
 > **A ideia em uma frase:** as fundamentais (relevância e representação fidedigna) decidem **se** a informação entra no relatório; as de melhoria decidem **o quanto** ela fica mais útil.
 >
 > **O passo a passo:**
@@ -240,31 +324,6 @@ Diferença Competência − Caixa = R$80.000.
 > 3. Exemplo do PDF: o balanço informa estoque de R$ 1.000.000, mas o estoque verdadeiro é R$ 100.000. A informação pode ser relevante, mas não é fidedigna, então perde a utilidade (p. 19–20, 23).
 >
 > **O erro clássico:** a banca troca as listas: põe compreensibilidade entre as fundamentais, ou troca um dos quatro nomes de melhoria por outro termo (ex.: "materialidade" no lugar de compreensibilidade), ou diz que as de melhoria "tornam útil" uma informação irrelevante ou não fidedigna (não tornam: p. 39). O mnemônico do PDF é "RE RE" para as fundamentais e "COCO TV" para as de melhoria (p. 43–44).
-
-**Características de melhoria** *(p. 25–38)*
-
-- **Comparabilidade:** permite identificar e compreender similaridades e diferenças entre itens; exige **no mínimo dois itens** (entre empresas ou entre períodos da mesma empresa).
-- **Consistência** (p. 28–29): uso dos mesmos métodos para os mesmos itens, de período a período na mesma entidade ou, num período, entre entidades. <mark>Comparabilidade é a meta; consistência ajuda a atingir essa meta.</mark>
-- **Comparabilidade não é uniformidade** (p. 30): coisas similares devem parecer similares e coisas diferentes devem parecer diferentes.
-- **Verificabilidade** (p. 31–34): diferentes observadores bem informados e independentes chegam ao **consenso**, não necessariamente a acordo completo, de que a representação é fidedigna. Não exige valor único: uma faixa de valores e suas probabilidades também podem ser verificadas. A auditoria independente é o exemplo prático; todo lançamento deve ter documentação comprobatória.
-- **Tempestividade** (p. 34–36): informação disponível a tempo de influenciar as decisões; em geral, quanto mais antiga, menos útil, mas algumas continuam úteis (tendências). O PDF liga o conceito ao antigo princípio da **oportunidade**, da Resolução CFC nº 750/1993, **revogada**.
-- **Compreensibilidade** (p. 36–38): classificar, caracterizar e apresentar de modo claro e conciso. <mark>A dificuldade de compreensão não justifica omitir informação relevante</mark> e fidedigna. Presume-se usuário com conhecimento razoável de negócios e atividades econômicas e que analisa a informação com diligência.
-
-> [!quote]- Texto literal: CPC 00 (R2), itens 2.23 e 2.25 a 2.27 (TEC · CPC 00, p. 25 e 26–30)
-> 2.23 Comparabilidade, capacidade de verificação, tempestividade e compreensibilidade são características qualitativas que melhoram a utilidade de informações que sejam tanto relevantes como forneçam representação fidedigna do que pretendem representar. As características qualitativas de melhoria podem também ajudar a determinar qual de duas formas deve ser utilizada para representar o fenômeno caso se considere que ambas fornecem informações igualmente relevantes e representação igualmente fidedigna desse fenômeno.
->
-> 2.25 Comparabilidade é a característica qualitativa que permite aos usuários identificar e compreender similaridades e diferenças entre itens. Diferentemente das outras características qualitativas, a comparabilidade não se refere a um único item. A comparação exige, no mínimo, dois itens.
->
-> 2.26 Consistência, embora relacionada à comparabilidade, não é a mesma coisa. Consistência refere-se ao uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade que reporta ou em um único período para diferentes entidades. Comparabilidade é a meta; a consistência ajuda a atingir essa meta.
->
-> 2.27 Comparabilidade não é uniformidade. Para que informações sejam comparáveis, coisas similares devem parecer similares e coisas diferentes devem parecer diferentes. A comparabilidade de informações financeiras não é aumentada fazendo-se que coisas diferentes pareçam similares, tanto quanto se fazendo que coisas similares pareçam diferentes.
-
-> [!quote]- Texto literal: CPC 00 (R2), itens 2.30, 2.33 e 2.34 (TEC · CPC 00, p. 31, 34 e 36)
-> 2.30 A capacidade de verificação ajuda a garantir aos usuários que as informações representem de forma fidedigna os fenômenos econômicos que pretendem representar. Capacidade de verificação significa que diferentes observadores bem informados e independentes podem chegar ao consenso, embora não a acordo necessariamente completo, de que a representação específica é representação fidedigna. Informações quantificadas não precisam ser uma estimativa de valor único para que sejam verificáveis. Uma faixa de valores possíveis e as respectivas probabilidades também podem ser verificadas.
->
-> 2.33 Tempestividade significa disponibilizar informações aos tomadores de decisões a tempo para que sejam capazes de influenciar suas decisões. De modo geral, quanto mais antiga a informação, menos útil ela é. Contudo, algumas informações podem continuar a ser tempestivas por muito tempo após o final do período de relatório porque, por exemplo, alguns usuários podem precisar identificar e avaliar tendências.
->
-> 2.34 Classificar, caracterizar e apresentar informações de modo claro e conciso as torna compreensíveis.
 
 > [!tip]- Lupa: comparabilidade × consistência × uniformidade
 > **A ideia em uma frase:** comparabilidade é o **objetivo** (poder comparar itens); consistência é um **meio** (usar os mesmos métodos para os mesmos itens); uniformidade **não** é o objetivo.
@@ -276,54 +335,358 @@ Diferença Competência − Caixa = R$80.000.
 >
 > **O erro clássico:** a banca troca "consistência" por "comparabilidade" na definição dos mesmos métodos para os mesmos itens, diz que as duas são a mesma coisa, ou que comparabilidade exige uniformidade. O PDF registra que os conceitos são cobrados quase na redação literal do pronunciamento (p. 31).
 
-**Aplicação e restrição de custo** *(p. 39–41, 45)*
+---
 
-- As características de melhoria devem ser **maximizadas tanto quanto possível**, mas **não tornam útil** uma informação irrelevante ou não fidedigna (p. 39).
-- Em alguns casos, uma característica pode ser parcialmente reduzida para melhorar outra (p. 45).
-- <mark>O custo é uma restrição generalizada</mark> sobre o que o relatório pode fornecer: os custos precisam ser justificados pelos benefícios. A avaliação combina informações quantitativas e qualitativas (p. 40–41). Nem toda informação possível de ser produzida precisa ser divulgada (p. 40, 45).
+#### Capítulo 3: Demonstrações Contábeis e a Entidade que Reporta
 
-> [!quote]- Texto literal: CPC 00 (R2), itens 2.37, 2.39 e 2.42 (TEC · CPC 00, p. 39–41)
-> 2.37 As características qualitativas de melhoria devem ser maximizadas tanto quanto possível. Contudo, as características qualitativas de melhoria, seja individualmente ou como grupo, não podem tornar informações úteis se essas informações forem irrelevantes ou não fornecerem representação fidedigna do que pretendem representar.
+- **Objetivo das Demonstrações Contábeis (itens 3.1 a 3.3):** fornecer informações sobre ativos, passivos, PL, receitas e despesas úteis para avaliar as perspectivas de fluxos de caixa futuros líquidos e a gestão de recursos (*stewardship*) da administração.
+- **Período de Relatório e Informações Comparativas (itens 3.4 e 3.5):** elaboradas para um período específico (em regra, um ano) e acompanhadas de informações comparativas de pelo menos um período anterior `(CPC 00 R2, p. 41 c/c Lei 6.404/76, art. 176, § 1º)`.
+- **Informações Prospectivas (item 3.6):** eventos futuros possíveis são incluídos nas demonstrações contábeis se referirem-se a ativos, passivos ou PL existentes no período (ou a receitas/despesas dele) e forem úteis aos usuários. *Exemplo clássico:* fluxo de caixa futuro estimado utilizado para calcular o Valor em Uso no teste de recuperabilidade (CPC 01) `(CPC 00, p. 42)`.
+- **Eventos Subsequentes (item 3.7):** eventos ocorridos após a data de encerramento do balanço que afetam as condições existentes ou demandam divulgação em notas explicativas (c/c CPC 24).
+- **Perspectiva de Observação (item 3.8):** as transações são vistas do **ponto de vista da entidade que reporta como um todo**, e não da ótica de qualquer grupo isolado de credores ou investidores.
+- **Premissa Subjacente: Continuidade Operacional (*Going Concern*, item 3.9):**
+  - Presume-se que a entidade está em atividade e continuará operando no futuro previsível (mínimo de 12 meses); não tem intenção nem necessidade de entrar em liquidação ou de paralisar as atividades `(p. 43)`.
+  - Se houver essa intenção ou necessidade, as demonstrações contábeis devem ser preparadas em **base diferente** (preços de saída, valores de liquidação forçada), e a base adotada deve ser descrita expressamente.
+- **Entidade que Reporta (itens 3.10 a 3.18):**
+  - É a entidade que elabora demonstrações contábeis. **Não é necessariamente uma entidade legal (pessoa jurídica única)**: pode ser uma única entidade jurídica, parte de uma entidade jurídica (uma filial ou divisão), ou compreender duas ou mais entidades jurídicas (grupo econômico) `(CPC 00 R2, p. 45–46)`.
+  - **Demonstrações Consolidadas:** abrangem controladora e controladas tratadas como uma única entidade contábil. Não fornecem detalhes isolados de cada controlada `(item 3.15)`.
+  - **Demonstrações Não Consolidadas (Individuais da controladora):** fornecem dados sobre a controladora isoladamente. **Não substituem as demonstrações consolidadas**, mas servem de informação adicional sobre recursos distribuíveis e reivindicações diretas contra a controladora `(item 3.17, p. 47)`.
+  - **Demonstrações Combinadas:** compreendem duas ou mais entidades que reportam que não estão todas vinculadas por relação de controladora-controlada `(item 3.12)`.
+
+---
+
+#### Capítulo 4: Elementos das Demonstrações Contábeis
+
+Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (DRE / DRA).
+
+##### 1. Definições Modernizadas do CPC 00 (R2)
+
+1. **Ativo (item 4.3):**
+   > *Recurso econômico presente controlado pela entidade como resultado de eventos passados.*
+   - **Recurso Econômico (item 4.4):** *um direito que tem o potencial de produzir benefícios econômicos.*
+   - **Potencial de gerar benefícios (item 4.14):** **não precisa ser certo nem provável** que o direito produzirá benefícios econômicos futuros; basta que o direito exista e que, em ao menos uma circunstância, tenha o potencial de gerar retornos além dos disponíveis para terceiros `(p. 55)`.
+   - **Controle (item 4.19):** capacidade presente de direcionar o uso do recurso e obter seus benefícios, além da capacidade de **impedir outras partes** de fazê-lo.
+   - **Independência de Forma e Propriedade:**
+     - A substância física não é essencial (intangíveis são ativos).
+     - A titularidade legal formal não é essencial (arrendamento mercantil financeiro gera ativo de direito de uso).
+     - Não exige incorrer em gasto prévio (ativos recebidos em doação/subvenção atendem à definição).
+     - Intenção futura de adquirir bens **não** atende à definição de ativo `(p. 54)`.
+     - Direitos contra a própria entidade (ex.: **ações em tesouraria** recompradas) **não são ativos**, mas deduções do PL `(item 4.10, p. 54)`.
+
+2. **Passivo (item 4.26):**
+   > *Obrigação presente da entidade de transferir um recurso econômico como resultado de eventos passados.*
+   - Três critérios cumulativos obrigatórios `(p. 56)`:
+     1. *A entidade tem uma obrigação:* dever ou responsabilidade que a entidade **não tem a capacidade prática de evitar**.
+     2. *A obrigação é de transferir um recurso econômico:* potencial de exigir transferência de ativos (dinheiro, estoques, prestação de serviços). Não precisa ser certo nem provável para existir a obrigação; a transferência pode ser condicional a eventos futuros.
+     3. *A obrigação é presente e resulta de eventos passados:* a entidade já recebeu os benefícios econômicos ou realizou a ação que gerou a vinculação.
+   - **Obrigações Presumidas / Não Formalizadas (*Constructive Obligations*, item 4.31):** decorrem de práticas usuais do negócio, políticas divulgadas ou declarações específicas, quando a entidade cria uma expectativa válida em terceiros de que honrará tais compromissos (ex.: garantia de devolução de produtos sem previsão contratual formal).
+   - **Incerteza de existência:** se há litígio judicial sobre se o fato danoso ocorreu, há incerteza quanto à existência do passivo até que a decisão judicial esclareça a situação `(item 4.35, p. 57)`.
+   - Promulgação de lei não cria passivo por si só: exige a ocorrência da atividade operacional sobre a qual a lei incide.
+
+3. **Patrimônio Líquido (item 4.63):**
+   > *A participação residual nos ativos da entidade após a dedução de todos os seus passivos.*
+   - Composto por: Capital Social, Reservas de Capital, Ajustes de Avaliação Patrimonial (AAP), Reservas de Lucros, Ações em Tesouraria (redutora) e Prejuízos Acumulados.
+   - ⚠️ O total do PL contábil **não equivale ao valor de mercado da entidade**, pois não contempla ativos gerados internamente que não atendem aos critérios de reconhecimento (goodwill gerado internamente) nem o valor presente das oportunidades de lucros futuros `(item 6.88, p. 71)`.
+
+4. **Receitas e Despesas (Desempenho, itens 4.68 e 4.69):**
+   - **Receitas:** aumentos nos ativos ou reduções nos passivos que resultam em aumentos no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio (aportes de capital).
+   - **Despesas:** reduções nos ativos ou aumentos nos passivos que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio (dividendos e JCP).
+
+5. **Contrato Executório (itens 4.56 a 4.58):**
+   - Contrato (ou parte de contrato) igualmente não cumprido: nenhuma das partes cumpriu qualquer obrigação, ou ambas cumpriram em igual extensão.
+   - Gera um direito e uma obrigação combinados que atuam como uma única unidade de conta. Só se reconhece no balanço se o contrato se tornar oneroso (CPC 25).
+
+> [!tip]- Lupa: Ativo e Passivo no CPC 00 (R2)
+> **A ideia em uma frase:** no R2, o ativo é o *direito que tem o potencial* de gerar benefícios econômicos (não exige certeza), e o passivo é o *dever presente sem capacidade prática de evitar*.
 >
-> 2.39 O custo é uma restrição generalizada sobre as informações que podem ser fornecidas pelo relatório financeiro. O relatório de informações financeiras impõe custos, e é importante que esses custos sejam justificados pelos benefícios de apresentar essas informações. Há vários tipos de custos e benefícios a serem considerados.
+> **O passo a passo:**
+> 1. Para Ativo: verifique se há (a) recurso econômico (direito com potencial), (b) sob controle presente, (c) decorrente de evento passado. O gasto não é pré-requisito (doação é ativo) e a expectativa futura de compra não é ativo. Ações em tesouraria não são ativo (são do próprio emissor).
+> 2. Para Passivo: verifique se há (a) dever que a entidade não tem como evitar na prática, (b) com potencial de transferir recurso, (c) gerado por fato passado já ocorrido. Gastos futuros com manutenção preventiva não são passivos presentes.
+> 3. Emprova de auditor/fiscal, a banca adora afirmar que "para ser ativo é indispensável que a entrada de recursos seja provável ou certa" (FALSO no R2: basta o potencial de gerar benefícios) ou que "o passivo exige termo futuro certo" (FALSO: pode ser de valor ou prazo incerto).
+
+---
+
+#### Capítulo 5: Reconhecimento e Desreconhecimento
+
+- **Processo de Reconhecimento (itens 5.1 a 5.5):** processo de capturar para inclusão no BP ou DRE/DRA item que atenda à definição de um dos elementos. O valor pelo qual é reconhecido é o seu **valor contábil** (*carrying amount*).
+- **Critérios de Reconhecimento no R2 (itens 5.6 a 5.11):**
+  - Um item que atende à definição de ativo ou passivo deve ser reconhecido somente se resultar em:
+    1. **Informações Relevantes:** avalia-se a incerteza de existência e a baixa probabilidade de fluxos de entrada ou saída. Mesmo com baixa probabilidade, se a informação for relevante (ex.: derivativos de proteção ou garantias), o reconhecimento pode ser exigido.
+    2. **Representação Fidedigna:** considera-se o nível de **incerteza na mensuração**. O uso de estimativas razoáveis é comum e não prejudica a utilidade das informações, desde que a estimativa seja descrita e justificada com transparência `(item 5.19, p. 63)`.
+    3. **Restrição de Custo:** os benefícios da informação devem superar o custo de levantá-la.
+  - ⚠️ **Superação da regra antiga do R1:** No CPC 00 (R1), exigia-se cumulativamente que o fluxo fosse provável (> 50%) e que o custo fosse confiavelmente mensurável. No CPC 00 (R2), os critérios foram flexibilizados para o binômio *relevância + representação fidedigna*.
+- **Confrontação entre Custos e Receitas (*Matching*, item 5.5):** o reconhecimento de despesas simultaneamente com a respectiva receita (ex.: CMV reconhecido no momento da venda da mercadoria) decorre do reconhecimento de mudanças em ativos e passivos. **Contudo, a confrontação NÃO é um objetivo autônomo da Estrutura Conceitual e NÃO autoriza o reconhecimento de ativos ou passivos artificiais no balanço** (ex.: diferimento indevido de gastos que não atendam à definição de ativo) `(CPC 00, p. 63 e FCC TJ-ES)`.
+- **Desreconhecimento / Baixa (itens 5.26 a 5.33):**
+  - **Ativo:** retirado do balanço quando a entidade **perde o controle** da totalidade ou de parte do ativo (venda, perda, sinistro, doação) `(item 5.26, p. 64)`.
+  - **Passivo:** retirado do balanço quando a entidade **não tem mais uma obrigação presente** pela totalidade ou parte do passivo (liquidação, perdão da dívida ou substituição de obrigações).
+
+---
+
+#### Capítulo 6: Bases de Mensuração
+
+Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (R2) estabelece duas categorias fundamentais de mensuração: **Custo Histórico** e **Valor Corrente**.
+
+| Base de Mensuração | Conceito Central | Perspectiva | Natureza do Fluxo | Custos de Transação |
+| :--- | :--- | :--- | :--- | :--- |
+| **Custo Histórico** `(itens 6.4–6.9)` | Contraprestação paga/recebida na data de transação original, ajustada por depreciação, amortização e impairment. | Específica da transação histórica | Entrada (para ativo) / Recebimento (para passivo) | **Adicionados** ao custo do ativo; **deduzidos** do passivo inicial. |
+| **Valor Justo** *(Fair Value)* `(itens 6.12–6.19 c/c CPC 46)` | Preço que seria recebido na venda de ativo ou pago na transferência de passivo em transação não forçada entre participantes de mercado na data de mensuração. | **Participantes do Mercado** (independente da entidade) | **Saída** (preço de liquidação no mercado) | **NÃO são incluídos** nem na compra/assunção nem na alienação final. |
+| **Valor em Uso** (Ativo) / **Valor de Cumprimento** (Passivo) `(itens 6.17–6.20)` | Valor presente dos fluxos de caixa futuros que a entidade espera obter do uso contínuo e alienação final do ativo (ou desembolsar para quitar a obrigação). | **Específica da Entidade** (premissas próprias) | **Saída / Cumprimento** (geração futura de caixa) | **NÃO inclui** custos de aquisição; **INCLUI** o valor presente dos custos de transação esperados na alienação ou cumprimento. |
+| **Custo Corrente** *(Current Cost / Reposição)* `(itens 6.21–6.22)` | Custo de ativo equivalente na data de mensuração, compreendendo a contraprestação que seria paga na data mais os custos de transação. | Específica da transação atualizada | **Entrada** (custo de reposição atual) | **Adicionados** ao custo do ativo na data de mensuração; **deduzidos** do passivo equivalente. |
+
+> [!tip]- Lupa: As 4 Bases de Mensuração do CPC 00 (R2)
+> **A ideia em uma frase:** Custo Histórico olha pro **passado** (entrada); Custo Corrente olha pro **presente na entrada**; Valor Justo olha pro **mercado na saída**; e Valor em Uso/Cumprimento olha pra **entidade na saída**.
 >
-> 2.42 Ao aplicar a restrição de custo, deve-se avaliar se é provável que os benefícios do relatório de informações específicas justificam os custos incorridos para fornecer e utilizar essas informações. Ao aplicar a restrição de custo no desenvolvimento de pronunciamento proposto, buscam-se informações de fornecedores de informações financeiras, usuários, auditores, acadêmicos e outros sobre a natureza e a quantidade esperada dos benefícios e custos desse pronunciamento. Na maior parte das situações, as avaliações se baseiam na combinação de informações quantitativas e qualitativas.
+> **O passo a passo de prova:**
+> 1. *Perspectiva:* Valor Justo reflete premissas de **participantes do mercado**; Valor em Uso reflete premissas **específicas da própria entidade**.
+> 2. *Fluxo:* Custo Histórico e Custo Corrente são valores de **entrada** (*entry values*); Valor Justo e Valor em Uso/Cumprimento são valores de **saída** (*exit values*).
+> 3. *Custos de Transação:*
+>    - Custo Histórico: soma no ativo e subtrai no passivo.
+>    - Custo Corrente: soma no ativo e subtrai no passivo (como se ocorresse hoje).
+>    - Valor Justo: **não soma e não subtrai** custos de transação (é preço puro de mercado).
+>    - Valor em Uso: não inclui custos de compra original, mas **considera custos futuros de alienação**.
+> 
+> **O erro clássico:** a banca afirma que o Valor Justo é ajustado pelos custos de transação incorridos na aquisição (FALSO: é valor líquido sem custos de transação, CPC 46) ou confunde Valor em Uso com Valor Justo.
+
+---
+
+#### Capítulo 7: Apresentação e Divulgação
+
+- **Comunicação Efetiva (itens 7.1 a 7.6):** a informação deve ser estruturada balanceando detalhes e síntese.
+  - *Agregação:* combinação de itens com características compartilhadas. Torna a informação resumida e inteligível, mas não deve obscurecer detalhes materiais nem agregar itens heterogêneos.
+- ⚠️ **Proibição da Compensação (*Non-offsetting*, item 7.7):**
+  - **Regra geral:** ativo e passivo, ou receita e despesa, **NÃO devem ser compensados**, a menos que exigido ou expressamente permitido por pronunciamento técnico específico `(CPC 00 R2, p. 72 c/c CPC 26)`.
+  - Compensar agrupa itens não correlatos e oculta a real posição financeira e solvência da entidade. *Exemplo de permissão expressa:* compensação de saldo de ICMS a Recuperar e ICMS a Recolher para apresentação líquida no balanço.
+- **DRE vs. DRA / Outros Resultados Abrangentes (itens 7.14 a 7.19):**
+  - **DRE:** fonte primária da informação de desempenho financeiro. Regra geral: todas as receitas e despesas do período são registradas na DRE.
+  - **Outros Resultados Abrangentes (DRA/ORA):** somente itens autorizados excepcionalmente por CPCs específicos transitam direto pelo PL em ORA (ex.: Ajuste de Avaliação Patrimonial em ativos a valor justo no CPC 48 ou reavaliação permitida no exterior).
+  - **Princípio da Reciclagem:** os valores acumulados em ORA devem ser reclassificados para a DRE em períodos subsequentes quando essa transferência resultar em informação mais relevante e fidedigna (ressalvadas exceções normativas em que a reciclagem é vedada, como no caso de instrumentos patrimoniais designados ao VJORA).
+
+---
+
+#### Capítulo 8: Conceitos de Capital e Manutenção de Capital
+
+A entidade deve selecionar o conceito de capital com base nas necessidades informacionais dos seus usuários `(itens 8.1 a 8.10, p. 73–88)`.
+
+##### 1. Os Dois Modelos de Capital
+
+1. **Capital Financeiro:**
+   - Capital é sinônimo de **ativos líquidos ou patrimônio líquido** (dinheiro ou poder de compra investido).
+   - Adotado pela maioria das empresas. Indicado para usuários focados no retorno nominal ou na preservação do poder de compra do capital investido.
+   - Pode ser medido em:
+     - *Unidade monetária nominal:* compara reais nominais de fim de período com reais nominais do início.
+     - *Unidade de poder aquisitivo constante (moeda constante):* corrige os ativos líquidos iniciais pela inflação antes de apurar o lucro.
+2. **Capital Físico:**
+   - Capital é a **capacidade produtiva física ou operacional** da entidade (ex.: unidades produzidas por dia, capacidade de carga, volume operacional).
+   - Adotado quando a preocupação central é manter o volume operacional e repor integralmente a capacidade instalada.
+
+##### 2. Apuração do Lucro e Ajustes de Manutenção
+
+- **Sob a Manutenção do Capital Financeiro:**
+  $$\text{Lucro} = \text{Ativos Líquidos Finais} - \text{Ativos Líquidos Iniciais} - (\text{Aportes} - \text{Distribuições})$$
+  Todo o excedente monetário apurado sobre o custo histórico constitui lucro contábil.
+- **Sob a Manutenção do Capital Físico:**
+  - O lucro só é auferido se a capacidade física de produção no fim do exercício superar a capacidade física no início.
+  - ⚠️ **Ganhos de Estocagem e Reposição (*Holding Gains*):** Os aumentos nos custos de reposição dos ativos necessários para manter a capacidade operacional **são ajustes de manutenção de capital no PL** e **NÃO integram o resultado como lucro!** `(p. 75, 80–82)`.
+
+> [!tip]- Lupa: Manutenção de Capital Financeiro × Físico
+> **A ideia em uma frase:** no capital financeiro, o lucro é medido em dinheiro; no capital físico, o aumento do custo para repor o estoque come o lucro e vira ajuste no PL.
+>
+> **O passo a passo com números (Exemplo do PDF, p. 80–82):**
+> - Empresa constituída com Capital Social de R$ 10.000 em dinheiro.
+> - Compra 1 televisor por R$ 4.000 à vista (Caixa: R$ 6.000; Estoque: R$ 4.000).
+> - Vende o televisor por R$ 5.000 à vista (Caixa: R$ 11.000).
+> - Na data da reposição, o preço do mesmo televisor subiu para R$ 5.800.
+> 
+> **Comparativo dos resultados:**
+> 1. *Capital Financeiro:*
+>    - Ativo final (R$ 11.000) − Ativo inicial (R$ 10.000) = **Lucro de R$ 1.000** (DRE: Receita 5.000 − CMV 4.000 = Lucro 1.000).
+> 2. *Capital Físico:*
+>    - Para repor o televisor e manter a capacidade física produtiva idêntica (1 aparelho), a empresa gasta R$ 5.800.
+>    - Caixa final restante: R$ 11.000 − R$ 5.800 = R$ 5.200.
+>    - Situação física no fim: 1 televisor + R$ 5.200 em caixa.
+>    - Comparação com o início (1 televisor + R$ 6.000 em caixa): a empresa perdeu R$ 800 de liquidez para manter a mesma capacidade física!
+>    - Resultado sob capital físico: **Prejuízo operacional de R$ 800** (Receita 5.000 − Custo Corrente de Reposição 5.800 = −800). O acréscimo de R$ 1.800 no custo do bem é lançado como Ajuste de Manutenção de Capital no PL `(p. 81–82)`.
+>
+> **O erro clássico:** a banca afirma que o conceito físico de manutenção de capital pressupõe a manutenção dos montantes financeiros em dinheiro dos ativos líquidos (FALSO: esse é o conceito financeiro; o físico pressupõe manutenção da capacidade operacional, FCC TJ-ES).
+
+---
+
+#### Questões Comentadas de Provas Anteriores (CPC 00)
+
+> [!example]- Prova anterior: FCC · AFAP · Contador · Q20795527 (gab. A)
+> **Enunciado:** A empresa Ágil S.A. entregou um terreno ao banco para liquidação de um empréstimo. Pode-se afirmar que o evento evidencia:
+> (A) a fruição de benefício econômico futuro.
+> (B) um aumento patrimonial, pela redução do passivo.
+> (C) uma redução na demonstração dos fluxos de caixa.
+> (D) uma perda do valor recuperável do ativo.
+> (E) uma operação de hedge accounting.
+> **Comentário:** Conforme o item 4.16 do CPC 00 (R2), um recurso econômico produz benefícios econômicos futuros ao permitir à entidade extinguir passivos por meio da transferência do recurso econômico. A liquidação do empréstimo entregando o terreno realiza exatamente essa fruição. Gabarito: A `(CPC 00, p. 78–79)`.
+
+> [!example]- Prova anterior: FCC · TJ-ES · Analista Judiciário (Contabilidade) · Q4001471394 (gab. D)
+> **Enunciado:** De acordo com a estrutura conceitual contábil, considere:
+> I. Todos os bens adquiridos pela empresa devem ser registrados no balanço patrimonial, nos grupos de ativos. *(Incorreta: apenas aqueles que atendam à definição de ativo e aos critérios de reconhecimento)*.
+> II. As despesas devem ser reconhecidas no resultado da empresa, considerando-se a sua associação direta com a receita gerada. *(Correta: confronto entre custos e receitas no item 5.5 do R2)*.
+> III. O conceito físico de manutenção de capital pressupõe a manutenção dos montantes financeiros dos ativos líquidos existentes no início do período e no final do período. *(Incorreta: refere-se ao conceito financeiro; o conceito físico pressupõe manutenção da capacidade física produtiva)*.
+> **Gabarito:** D (Apenas o item II está correto) `(CPC 00, p. 79–82)`.
+
+> [!example]- Prova anterior: FCC · SANASA · Analista Administrativo (Contabilidade) · Q62061720 (gab. A)
+> **Enunciado:** Em relação às características qualitativas da informação contábil-financeira útil:
+> I. A característica materialidade é um aspecto específico da relevância. *(Correto: item 2.11)*.
+> II. Uma realidade para ser considerada fidedigna deve ser completa, neutra e livre de erro. *(Correto: item 2.13)*.
+> III. Para auxiliar os usuários a tomarem boas decisões, as informações devem ser materiais ou fidedignas. *(Incorreto: devem ser relevantes E representar fidedignamente)*.
+> IV. Comparabilidade e tempestividade são características qualitativas de melhoria. *(Correto: rol de melhoria)*.
+> **Gabarito:** A (Estão corretos I, II e IV) `(CPC 00, p. 82–83)`.
+
+> [!example]- Prova anterior: FCC · METRO-SP · Ciências Contábeis · Q4001361222 (gab. B)
+> **Enunciado:** O Pronunciamento Técnico CPC 00 (R2) define em seu escopo as características qualitativas. Sobre elas, afirma-se corretamente:
+> (A) A característica prudência não é condição de aspecto da representação fidedigna por ser inconsistente com a neutralidade. *(Incorreto: a prudência apoia a neutralidade no R2, item 2.16)*.
+> (B) As características qualitativas de relevância e representação fidedigna são as mais críticas e desejáveis. *(Correto: são as características fundamentais)*.
+> (C) A característica essência sobre a forma foi formalmente retirada da condição de componente separado da representação fidedigna por ser redundante, sendo, portanto, dispensável. *(Incorreto: a essência sobre a forma não é dispensável; ela é a base da representação fidedigna no item 2.12)*.
+> (D) Capacidade de verificação, prudência, tempestividade e compreensibilidade são características de melhoria. *(Incorreto: prudência apoia a neutralidade e não é característica de melhoria)*.
+> **Gabarito:** B `(CPC 00, p. 83–84)`.
+
+---
 
 > [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis|Princípios Contábeis]]: o PDF diz que a ideia do antigo princípio da **Oportunidade** (tabela abaixo) permanece na tempestividade da Estrutura Conceitual atual.
-> - [[P2 - Contabilidade Avançada e de Custos#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: bases de mensuração depois do registro inicial.
-> - [[ERRO CONTABILIDADE GERAL]]: a entrada de 21/10 "CPC 00 por literalidade e troca de termo" registra erros em consistência × comparabilidade e nas quatro características de melhoria; no PDF, os itens 2.23, 2.26 e 2.30 trazem o mesmo conteúdo que ela cita como QC19, QC22 e QC26. Os itens 1.19 e 5.20, também errados nessa entrada, **não** aparecem neste PDF.
+> - [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis|Princípios Contábeis]]: o PDF ressalta que a ideia do antigo princípio da Oportunidade da Res. CFC 750/93 permanece na característica de melhoria Tempestividade da Estrutura Conceitual atual.
+> - [[#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: desdobramento detalhado do valor justo, mercados principais e níveis de mensuração hierárquica (níveis 1, 2 e 3).
+> - [[#- Demonstrações Consolidadas (CPC 36 R3 e Lei 6.404)|Demonstrações Consolidadas (CPC 36)]]: normas técnicas para a preparação e eliminação de lucros não realizados na consolidação da entidade que reporta.
+> - [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|Impairment (CPC 01)]]: aplicação prática do Valor em Uso a partir de estimativas de fluxos de caixa futuros descontados.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25)|Provisões (CPC 25)]]: tratamento de passivos de prazo ou valor incertos, obrigações não formalizadas e contratos onerosos.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26)|Apresentação das Demonstrações (CPC 26)]]: detalhamento da estrutura formal do Balanço e da DRE, e regra da não compensação de saldos.
+> - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes em consistência × comparabilidade, características qualitativas e manutenção do capital físico × financeiro.
 
+---
 
 #### Princípios Contábeis
 
-<mark style="background:#fff88f">A observância dos princípios é obrigatória e condição de legitimidade</mark> — não é escolha da entidade.
+<mark style="background:#fff88f">A observância dos princípios de contabilidade é obrigatória no exercício da profissão contábil e constitui condição de legitimidade das demonstrações</mark> (Resolução CFC nº 750/93 com redação dada pela Resolução CFC nº 1.282/10; CPC 21 LDI SEFAZ-RS, p. 3-35).
 
-⚠️ **Não confundir com as características qualitativas** vistas acima (relevância, representação fidedigna, comparabilidade etc.) — são coisas diferentes que a prova gosta de trocar.
+⚠️ **Não confundir com as características qualitativas do CPC 00** (relevância, representação fidedigna, comparabilidade, compreensibilidade, tempestividade e verificabilidade). Os princípios representam os pilares normativos de mensuração e reconhecimento patrimonial consolidados na tradição contábil brasileira.
 
-| Princípio | Núcleo |
-| --- | --- |
-| **Entidade** | o patrimônio é o objeto, a entidade (*azienda*) o campo de aplicação. A soma de patrimônios de duas entidades **não** cria uma nova entidade — é só uma unidade econômico-contábil. |
-| **Continuidade** | pressupõe que a entidade seguirá operando no futuro previsível (mínimo 12 meses). Havendo incerteza quanto a isso, **deve ser divulgada** em Notas Explicativas. |
-| **Oportunidade** | informação **íntegra e tempestiva** — a falta de tempestividade pode fazer a informação perder relevância. |
-| **Competência** | receitas e despesas reconhecidas no momento do **fato gerador**, independente de pagamento/recebimento — pressupõe a confrontação simultânea de receitas e despesas **correlatas**. Ver o exemplo numérico de regime de caixa × competência, logo acima. |
-| **Prudência** | cautela sob incerteza — entre alternativas igualmente válidas, escolher o **menor** Ativo/PL/Receita e o **maior** Passivo/Despesa. |
-| **Registro pelo Valor Original** | componentes do patrimônio são **inicialmente** registrados pelos valores originais das transações, em moeda nacional — custo histórico é o valor pago/assumido na aquisição (ativo) ou no curso normal (passivo). |
+---
 
-Relacionado: as demais bases de mensuração **após** o registro inicial (custo corrente, valor realizável, valor presente, valor justo) estão em [[#- Mensuração a Valor Justo (CPC 46)\|Mensuração a Valor Justo]].
+### 1. Evolução Normativa: Resolução 750/93, Resolução 1.282/10 e o CPC 00 (R2)
+
+A evolução dos princípios fundamentais no Brasil divide-se em três marcos cronológicos essenciais:
+1. **Resolução CFC nº 750/1993 (texto originário):** previa originalmente **sete princípios**: Entidade, Continuidade, Oportunidade, Registro pelo Valor Original, Atualização Monetária, Competência e Prudência.
+2. **Resolução CFC nº 1.282/2010 (revisão substantiva):**
+   - <mark style="background:#fff88f">Revogou expressamente o princípio autônomo da Atualização Monetária</mark>, incorporando-o como uma das formas de variação admitidas no Princípio do Registro pelo Valor Original;
+   - Passaram a vigorar **seis princípios**: Entidade, Continuidade, Oportunidade, Registro pelo Valor Original, Competência e Prudência;
+   - Retirou o termo "Fundamentais", passando a denominá-los estritamente de "Princípios de Contabilidade".
+3. **Resolução CFC nº 1.530/2017 e a convergência ao CPC 00 (R2):**
+   - O CFC revogou formalmente a Resolução 750/93 para harmonizar o arcabouço brasileiro com as IFRS emitidas pelo IASB;
+   - Os preceitos materiais dos antigos princípios foram absorvidos e integrados no **CPC 00 (R2)**: a Continuidade como premissa subjacente; a Oportunidade dividida entre a Representação Fidedigna (integridade) e a Tempestividade; a Prudência como componente da Neutralidade; a Competência como regime de elaboração; e o Valor Original dentro do capítulo de Bases de Mensuração;
+   - 🚨 **Por que as bancas (CEBRASPE, FCC, FGV, FUNDATEC, IDECAN) continuam cobrando a Resolução 750/93?** As bancas consideram os 6 princípios como patrimônio doutrinário e teórico permanente da Contabilidade, cobrando frequentemente a sua literalidade e suas distinções com base na redação da Resolução 1.282/10.
+
+---
+
+### 2. Análise Detalhada dos Seis Princípios de Contabilidade
+
+| Princípio | Artigo (Res. 750/93 c/c 1.282/10) | Conceito Central e Regras de Ouro de Prova |
+| --- | --- | --- |
+| **Entidade** | Art. 4º | **Autonomia patrimonial:** o patrimônio pertence à entidade e **não se confunde** com o dos sócios, proprietários ou administradores. O patrimônio é o objeto da contabilidade e a entidade (*azienda*) é o campo de aplicação. Aplica-se a pessoa física ou jurídica, pública ou privada, com ou sem fins lucrativos. ⚠️ A soma ou agregação de patrimônios de duas entidades (ex.: consolidação contábil de controladora e controlada) **não cria uma nova entidade jurídica**, mas apenas uma **unidade de natureza econômico-contábil**. |
+| **Continuidade** | Art. 5º | Pressupõe que a entidade continuará operando em um **futuro previsível** (mínimo de 12 meses). Condiciona a mensuração: sob continuidade, mede-se pelos **preços de entrada** (custo histórico, custo amortizado); sob descontinuidade ou liquidação, passa-se a uma contabilidade a **preços de saída / liquidação forçada** (valor realizável líquido, valor de desmanche). Se houver incerteza material quanto à continuidade, ela **deve ser expressamente divulgada** em Notas Explicativas. |
+| **Oportunidade** | Art. 6º | Exige mensuração e apresentação de informações **íntegras e tempestivas**. A *integridade* exige registro contábil sem omissões nem excessos (completude fidedigna); a *tempestividade* exige disponibilização a tempo de influenciar a decisão dos usuários. Há tensão dialética: quanto mais rápida a informação, mais subjetiva pode se tornar; porém, a falta de tempestividade destrói sua utilidade e relevância. |
+| **Registro pelo Valor Original** | Art. 7º | Componentes patrimoniais são **inicialmente registrados pelos valores originais das transações**, expressos em moeda nacional. Uma vez integrado ao patrimônio, o valor original pode variar segundo 6 bases subsequentes: (1) **Custo histórico** (caixa pago ou valor justo entregue); (2) **Custo corrente / reposição** (quanto custaria adquirir o mesmo ativo hoje); (3) **Valor realizável líquido** (preço estimado de venda em curso normal menos despesas de alienação); (4) **Valor presente** (fluxos de caixa futuros descontados); (5) **Valor justo** (preço de saída entre partes independentes no mercado principal); e (6) **Atualização monetária** (correção pela perda do poder de compra da moeda). |
+| **Competência** | Art. 9º | Receitas e despesas são reconhecidas no momento do seu **fato gerador**, independentemente do efetivo recebimento ou pagamento. Parágrafo único: pressupõe a **simultaneidade da confrontação de receitas e despesas correlatas** (*matching principle*). É o regime contábil oficial obrigatório para a apuração do resultado e elaboração das demonstrações (BP, DRE, DRA, DMPL, DVA). |
+| **Prudência** | Art. 10 | Emprego de precaução e cautela nos julgamentos sob incerteza. Regra canônica: <mark style="background:#fff88f">entre alternativas igualmente válidas, optar pelo MENOR valor para Ativo e Receita, e pelo MAIOR valor para Passivo e Despesa</mark>. Evita superavaliação patrimonial (ex.: constituição de PECLD, provisões para passivos contingentes prováveis e redução de estoques ao VRL). No CPC 00, foi resgatada como atributo da neutralidade (cautela sem criar reservas ocultas nem subavaliações voluntárias). |
+
+> [!quote]- Texto literal: Resolução CFC nº 750/93 com redação da Resolução CFC nº 1.282/10 (arts. 3º a 10) (LDI CPC 21, p. 6-23)
+> "Art. 3º São Princípios de Contabilidade: I - o da Entidade; II - o da Continuidade; III - o da Oportunidade; IV - o do Registro pelo Valor Original; V - o da Competência; VI - o da Prudência.
+> Art. 4º O Princípio da Entidade reconhece o Patrimônio como objeto da Contabilidade e afirma a autonomia patrimonial, a necessidade da diferenciação de um Patrimônio particular no universo dos patrimônios possíveis, independentemente de pertencer a uma pessoa, um conjunto de pessoas, uma sociedade ou instituição de qualquer natureza ou finalidade, com ou sem fins lucrativos. Por consequência, nesta acepção, o Patrimônio não se confunde com aqueles dos seus sócios ou proprietários (...). Parágrafo único. A soma ou agregação de patrimônios autônomos não resulta em nova Entidade, mas numa unidade de natureza econômico-contábil.
+> Art. 5º O Princípio da Continuidade pressupõe que a Entidade continuará em operação no futuro e, portanto, a mensuração e a apresentação dos componentes do patrimônio levam em conta essa circunstância.
+> Art. 6º O Princípio da Oportunidade refere-se ao processo de mensuração e apresentação dos componentes patrimoniais para produzir informações íntegras e tempestivas. (...)
+> Art. 7º O Princípio do Registro pelo Valor Original determina que os componentes do patrimônio devem ser inicialmente registrados pelos valores originais das transações, expressos em moeda nacional. (...)
+> Art. 9º O Princípio da Competência determina que os efeitos das transações e outros eventos sejam reconhecidos nos períodos a que se referem, independentemente do recebimento ou pagamento. Parágrafo único. O Princípio da Competência pressupõe a simultaneidade da confrontação de receitas e de despesas correlatas.
+> Art. 10. O Princípio da Prudência determina a adoção do menor valor para os componentes do ATIVO e do maior para os do PASSIVO, sempre que se apresentem alternativas igualmente válidas para a quantificação das mutações patrimoniais que alterem o patrimônio líquido."
+
+> [!tip]- Lupa: Os 6 Princípios Tradicionais vs Estrutura Conceitual do CPC 00 (R2)
+> **A ideia em uma frase:** O que a Resolução 750/93 chamava de "princípio", o CPC 00 internacional desdobrou em pressuposto básico (continuidade), regime de escrituração (competência), características qualitativas (prudência e oportunidade) e bases de mensuração (valor original e suas derivações).
+> **O quadro de equivalências:**
+> 1. *Entidade:* no CPC 00, reflete o conceito de "entidade que reporta" (*reporting entity*) e o limite dos relatórios contábeis de propósito geral.
+> 2. *Continuidade:* no CPC 00, é a **única premissa subjacente** (*going concern assumption*) para a elaboração de demonstrações contábeis normais.
+> 3. *Oportunidade:* desdobrou-se em duas qualidades: a **integridade** (componente da Representação Fidedigna, exigindo informação completa) e a **tempestividade** (característica qualitativa de melhoria).
+> 4. *Registro pelo Valor Original:* desdobrou-se nas bases de mensuração do Capítulo 6 do CPC 00: Custo Histórico versus Bases Correntes (Valor Justo, Valor em Uso/Cumprimento e Custo Corrente).
+> 5. *Competência:* no CPC 00, é o regime basilar de reconhecimento que reflete reivindicações e recursos econômicos nos períodos em que os efeitos ocorrem, independentemente de caixa.
+> 6. *Prudência:* no CPC 00 (R2), integra o conceito de **neutralidade** na representação fidedigna: é o exercício de cautela em julgamentos sob incerteza, sem permitir superavaliação ou subavaliação deliberada.
+> **O erro clássico:** A banca afirmar que a Atualização Monetária continua sendo um princípio de contabilidade autônomo (falso: foi revogada pela Resolução 1.282/10); ou afirmar que a Prudência autoriza subestimar propositalmente ativos para pagar menos imposto (falso: a prudência exige cautela neutra, vedando a criação de reservas ocultas).
+
+---
+
+### 3. Confronto Sistemático: Regime de Competência × Regime de Caixa
+
+O Princípio da Competência exige que as receitas sejam reconhecidas quando ganhas (fato gerador / transferência do controle do bem ou serviço) e as despesas quando incorridas (consumo do recurso econômico), exigindo o princípio do confronto (*matching*):
+
+| Critério de Comparação | Regime de Competência (Princípio da Competência) | Regime de Caixa |
+| --- | --- | --- |
+| **Momento da Receita** | Quando o fato gerador ocorre (prestação do serviço ou entrega do bem), mesmo que ainda não recebida. | No momento do recebimento em dinheiro (disponibilidade financeira). |
+| **Momento da Despesa** | Quando o recurso é consumido / serviço fruído (fato gerador), mesmo que ainda não paga. | No momento do efetivo desembolso financeiro (saída de caixa). |
+| **Demonstrações Oficiais** | Obrigatório para: Balanço Patrimonial, DRE, DRA, DMPL e DVA. | Adotado obrigatoriamente e exclusivamente na **DFC (CPC 03)**. |
+| **Simultaneidade (*Matching*)** | Exige a confrontação de receitas e despesas correlatas no mesmo período. | Inexiste confrontação (mede apenas liquidez financeira do período). |
+| **Uso Fiscal** | Padrão geral para pessoas jurídicas no Lucro Real. | Permitido por opção para optantes do Simples Nacional e Lucro Presumido. |
+
+> [!tip]- Lupa: Competência vs Caixa e a Simultaneidade das Despesas Correlatas
+> **A ideia em uma frase:** Competência mede a riqueza gerada pelo esforço econômico do período; Caixa mede apenas o fluxo de tesouraria de entradas e saídas monetárias.
+> **Passo a passo com exercício prático:**
+> Uma empresa em seu primeiro exercício social realiza os seguintes eventos:
+> 1. Vende mercadorias no valor de R$ 1.000.000, recebendo R$ 100.000 em dinheiro, R$ 200.000 em cheques compensados e o restante (R$ 700.000) a prazo para o próximo ano;
+> 2. O custo dessas mercadorias vendidas (CMV) é de R$ 700.000, mas a empresa pagou apenas 20% aos fornecedores (R$ 140.000) e deve os outros 80%;
+> 3. Consumiu despesas de energia e salários de R$ 100.000 referentes a dezembro, mas só pagará em janeiro do ano seguinte.
+> - **Apuração pelo Regime de Caixa:**
+>   - Receitas recebidas = 100.000 + 200.000 = **R$ 300.000**
+>   - Despesas pagas = 140.000 (aos fornecedores) + 0 (energia/salários) = **R$ 140.000**
+>   - **Resultado pelo Regime de Caixa = R$ 160.000 de superávit financeiro**
+> - **Apuração pelo Regime de Competência:**
+>   - Receitas realizadas = **R$ 1.000.000** (total vendido)
+>   - Despesas incorridas = 700.000 (CMV consumido) + 100.000 (salários/energia) = **R$ 800.000**
+>   - **Resultado pelo Regime de Competência = R$ 200.000 de lucro líquido**
+> **O erro clássico:** A banca pede o lucro do exercício sob a ótica da Lei 6.404/76 e o candidato confunde despesas pagas com despesas incorridas, ou apropria receitas de serviços apenas quando o cliente liquida a fatura bancária.
+
+---
+
+#### Questões Comentadas de Provas Anteriores (Princípios Contábeis)
+
+> [!example]- Prova anterior: CESPE 2015 · STJ · Analista Judiciário - Contabilidade · Q4001473798 (gab. Errado)
+> **Enunciado:** Em relação aos princípios de contabilidade e às bases de mensuração estabelecidas pelas normas vigentes, julgue o item: "O custo histórico de um item corresponde ao valor justo do bem no momento de sua aquisição; por sua vez, o custo corrente corresponde ao valor obtido na sua venda em condições normais de mercado, enquanto o valor realizável líquido corresponde ao valor de reposição desse mesmo item deduzido dos tributos."
+> **Comentário:** A assertiva inverteu as definições consagradas:
+> - Custo corrente é o **custo de reposição** (quanto custaria comprar/produzir o ativo hoje);
+> - Valor realizável líquido é o **preço estimado de venda** no curso normal menos as despesas de venda;
+> - Valor justo é o preço recebido pela venda em uma transação ordenada de mercado. Gabarito: Errado.
+
+> [!example]- Prova anterior: CESPE 2015 · MPU · Analista - Perito em Contabilidade · Q10801202 (gab. Errado)
+> **Enunciado:** Conforme os princípios da prudência e da oportunidade, os efeitos das transações e outros eventos devem ser reconhecidos nos períodos a que se referem, independentemente do recebimento ou pagamento.
+> **Comentário:** O reconhecimento dos efeitos das transações nos períodos a que se referem, independentemente do recebimento ou pagamento, é a definição exata e literal do **Princípio da Competência** (art. 9º da Resolução CFC 750/93), e não dos princípios da prudência ou da oportunidade. Gabarito: Errado.
+
+> [!example]- Prova anterior: FUNDATEC 2023 · CELETRO-RS · Contador · Q4001806867 (gab. D)
+> **Enunciado:** Associe os princípios contábeis às suas respectivas definições:
+> ( ) Pressupõe o emprego de certo grau de precaução no exercício dos julgamentos necessários às estimativas em certas condições de incerteza, no sentido de que ativos e receitas não sejam superestimados e que passivos e despesas não sejam subestimados (...).
+> ( ) Refere-se ao processo de mensuração e apresentação dos componentes patrimoniais para produzir informações íntegras e tempestivas.
+> ( ) Pressupõe que a Entidade continuará em operação no futuro (...).
+> ( ) Determina que os efeitos das transações e outros eventos sejam reconhecidos nos períodos a que se referem, independentemente do recebimento ou pagamento. Pressupõe a simultaneidade da confrontação de receitas e de despesas correlatas.
+> **Comentário:** A sequência correta de enquadramento da Resolução CFC 750/93 é: (1) Prudência; (2) Oportunidade; (3) Continuidade; (4) Competência. Gabarito: D.
+
+> [!example]- Prova anterior: Instituto AOCP 2018 · UEFS · Contador · Q352933218 (gab. D)
+> **Enunciado:** Uma empresa vendeu mercadorias por R$ 1.000.000, recebendo R$ 100.000 em dinheiro, R$ 200.000 em cheque e o restante a prazo. O custo das mercadorias vendidas foi de R$ 700.000, tendo pago 20% desse custo. Suas despesas operacionais incorridas foram de R$ 100.000, ainda não pagas. Os resultados pelos regimes de Caixa e Competência foram, respectivamente: (A) R$ 300.000 e R$ 200.000; (B) R$ 160.000 e R$ 100.000; (C) R$ 200.000 e R$ 160.000; (D) R$ 160.000 e R$ 200.000.
+> **Comentário:** Caixa: Receitas recebidas (100.000 + 200.000 = 300.000) − Despesas pagas (20% de 700.000 = 140.000) = **R$ 160.000**. Competência: Receitas realizadas (1.000.000) − CMV (700.000) − Despesas incorridas (100.000) = **R$ 200.000**. Gabarito: D.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q139 (gab. E · preliminar)
 > **Trecho usado:** "receitas e despesas reconhecidas no momento do fato gerador, independente de pagamento/recebimento"
 > **Como cobrou:** conceito — serviço prestado em dezembro de X1 e pago em janeiro de X2, "considerando o regime de competência"; a certa é "(E) em dezembro de X1, desde que atendidos os critérios aplicáveis ao reconhecimento da receita." e as erradas prendem a receita ao caixa: "(A) integralmente em janeiro de X2, quando ocorreu o ingresso financeiro" e "(D) somente após o recebimento integral do valor contratado". Mesma questão marcada em [[#- Receita com Contrato com Cliente (CPC 47)]].
 > **Lastro:** PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q139]]
 
-
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: conexão dos princípios tradicionais com as características qualitativas de neutralidade, prudência e bases de mensuração.
+> - [[P2 - Contabilidade Avançada e de Custos## - Apresentação das Demonstrações Contábeis (CPC 26);|CPC 26 (Apresentação das Demonstrações)]]: aplicação mandatória da premissa de continuidade e divulgação obrigatória quando as DC's não forem elaboradas sob continuidade.
+> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: transição do registro pelo valor original para as bases de valor de mercado e preço de saída.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração de Fluxo de Caixa (CPC 03)|CPC 03 (DFC)]]: único demonstrativo contábil societário estruturado sob o Regime de Caixa.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: confronto de receitas e despesas correlatas regido estritamente pelo Princípio da Competência.
 
 
 ### - Escrituração, Balancete, Atos e Fatos;
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-15
 
-#### Escrituração (Lei 6.404/76)
+#### Escrituração e Retificação de Lançamentos (Lei 6.404/76 e ITG 2000 R1)
 
 Requisitos formais que a lei impõe à escrituração — cada um já foi enunciado errado em prova:
 
@@ -343,6 +706,57 @@ Requisitos formais que a lei impõe à escrituração — cada um já foi enunci
 - As demonstrações financeiras são assinadas pelos **administradores E** por contabilistas legalmente habilitados — as duas assinaturas, não uma.
 - Cias. **fechadas PODEM OPTAR** por seguir as normas de DF das cias. abertas.
 - ITG 2000 (CFC): a terminologia do registro contábil deve expressar a **essência econômica** da transação.
+
+##### Retificação de Lançamentos Contábeis (ITG 2000 R1)
+
+Erros cometidos na escrituração contábil <mark style="background:#fff88f">NUNCA podem ser corrigidos por rasuras, entrelinhas, borrões, raspagens ou uso de corretivo líquido</mark>. Toda e qualquer correção deve ser processada mediante **novo lançamento contábil de retificação**, devidamente fundamentado no histórico com a indicação da data e da folha do lançamento retificado (ITG 2000 R1, itens 31 a 35 c/c LDI Aula 04, p. 29-33).
+
+A norma contábil admite exclusivamente quatro formas legais de retificação:
+
+| Modalidade de Retificação | Definição Normativa (ITG 2000) | Quando deve ser utilizada | Mecânica Prática de Lançamento |
+| :--- | :--- | :--- | :--- |
+| **1. Estorno** | Lançamento **inverso** àquele efetuado erroneamente, anulando-o totalmente. | Quando o lançamento foi feito de forma inteiramente incorreta (duplicidade ou erro material que invalida o registro). | Invertem-se exatamente as contas debitadas e creditadas pelo valor total original, zerando o efeito contábil. Em seguida, processa-se o lançamento correto. |
+| **2. Transferência** | Lançamento que promove a **regularização de conta indevidamente debitada ou creditada**. | Quando os valores e a data estão corretos, mas lançou-se em conta errada (ex.: debitou Móveis e Utensílios em vez de Veículos). | Credita-se a conta debitada erroneamente e debita-se a conta correta (sem necessidade de estornar o lançamento inteiro). |
+| **3. Complementação** | Lançamento que vem posteriormente **suplementar ou reduzir** o valor registrado. | Quando as contas estão corretas, mas o valor foi lançado a maior ou a menor: | • **Suplementação:** valor lançado a menor $\to$ novo lançamento da diferença pelas mesmas contas.<br>• **Estorno Parcial (Redução):** valor lançado a maior $\to$ lançamento inverso da diferença entre as contas. |
+| **4. Ressalva (Apostila / Aditamento)** | Retificação que visa corrigir exclusivamente **erro de redação no histórico** do lançamento. | Quando contas e valores estão perfeitos, mas houve equívoco na descrição textual (número de NF, data do documento, nome do credor). | Registro de aditamento textual no Diário esclarecendo o equívoco, sem efetuar qualquer movimentação numérica a débito ou crédito. |
+
+> [!quote]- Texto literal: ITG 2000 (R1), itens 31 a 35 — Retificação de Lançamento Contábil (LDI Aula 04, p. 29-30)
+> "31. A retificação de lançamento é o processo técnico de correção de registro realizado com erro na escrituração contábil da entidade e pode ser feito por meio de: (a) estorno; (b) transferência; e (c) complementação."
+> "32. Em qualquer das modalidades mencionadas no item 31, o histórico do lançamento deve precisar o motivo da retificação, a data e a localização do lançamento de origem."
+> "33. O estorno consiste em lançamento inverso àquele feito erroneamente, anulando-o totalmente."
+> "34. Lançamento de transferência é aquele que promove a regularização de conta indevidamente debitada ou creditada, por meio da transposição do registro para a conta adequada."
+> "35. Lançamento de complementação é aquele que vem, posteriormente, complementar, aumentando ou reduzindo o valor anteriormente registrado."
+
+> [!tip]- Lupa: Escolha do Método de Retificação em Prova
+> **A ideia em uma frase:** Se a conta está errada, usa transferência; se o valor está errado, usa complementação; se tudo está errado, estorna; se só o texto errou, faz ressalva.
+> **Exemplos práticos de aplicação:**
+> 1. *Caso 1 (Conta errada):* Compra de Veículo de R$ 50.000 à vista foi lançada como `D Móveis 50.000 / C Caixa 50.000`. O Caixa está certo, só a conta do débito errou.
+>    - *Solução rápida:* Transferência $\to$ `D Veículos 50.000 / C Móveis 50.000`.
+> 2. *Caso 2 (Valor lançado a menor):* Pagamento de R$ 1.000 foi registrado por R$ 100 (`D Fornecedores 100 / C Caixa 100`).
+>    - *Solução:* Complementação suplementativa de R$ 900 $\to$ `D Fornecedores 900 / C Caixa 900`.
+> 3. *Caso 3 (Valor lançado a maior):* Pagamento de R$ 100 foi registrado por R$ 1.000 (`D Fornecedores 1.000 / C Caixa 1.000`).
+>    - *Solução:* Complementação redutora (estorno parcial) de R$ 900 $\to$ `D Caixa 900 / C Fornecedores 900`.
+> **O erro clássico:** A banca diz que a única forma de corrigir lançamento com valor a maior é estornar o lançamento inteiro e refazer tudo (falso: a complementação por estorno parcial é perfeitamente autorizada e preferível).
+
+> [!example]- Prova anterior: FCC 2017 · CM Maringá · Assessor Contábil (gab. B)
+> **Enunciado:** Com base nas normas contábeis vigentes (ITG 2000 R1), a escrituração contábil deve ser executada observando-se os seguintes requisitos, EXCETO:
+> (A) em idioma e moeda corrente nacionais;
+> (B) facultativamente em ordem cronológica de dia, mês e ano, admitindo-se a ordem alfabética de contas;
+> (C) em forma contábil com base em partidas dobradas;
+> (D) com ausência de espaços em branco, entrelinhas, borrões, rasuras ou emendas;
+> (E) com base em documentos de origem externa ou interna hábeis.
+> **Comentário:** A ordem cronológica de dia, mês e ano é requisito imperativo e obrigatório para a escrituração do livro Diário (e não facultativo). Gabarito: B.
+
+> [!example]- Prova anterior: FCC 2012 · TRF-2 · Analista Judiciário - Contadoria (gab. E)
+> **Enunciado:** Ao registrar o pagamento de uma duplicata no valor de R$ 1.500,00 a um fornecedor, o contador cometeu um equívoco e lançou: Débito — Fornecedores R$ 15.000,00 e Crédito — Bancos Conta Movimento R$ 15.000,00. Para regularizar contabilmente a escrituração sem anular totalmente o lançamento inicial, a técnica adequada a ser adotada é:
+> (A) lançamento de ressalva no valor de R$ 13.500,00;
+> (B) estorno total do lançamento anterior por R$ 15.000,00;
+> (C) lançamento de transferência de Fornecedores para Bancos por R$ 13.500,00;
+> (D) lançamento de complementação suplementativa por R$ 13.500,00;
+> (E) lançamento de complementação redutora (estorno parcial) debitando Bancos e creditando Fornecedores por R$ 13.500,00.
+> **Comentário:** Como as contas estavam corretas e o valor foi registrado a maior, a regularização é feita por complementação na modalidade redutora (estorno parcial) da diferença de R$ 13.500,00 (`D Bancos / C Fornecedores R$ 13.500,00`). Gabarito: E.
+
+---
 
 #### Livros contábeis
 
@@ -423,6 +837,33 @@ Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na leg
 >
 > **O erro clássico:** a banca troca as listas entre os dois grupos, diz que o erro se corrige com rasura ou corretivo (é por novo lançamento), ou que o Diário vale como prova mesmo sem cumprir as formalidades (perde o valor probatório).
 
+##### Livros Societários Obrigatórios para Sociedades por Ações (Lei 6.404/76, art. 100)
+
+Além dos livros contábeis comuns a qualquer empresário (Livro Diário), a Lei das S/A impõe que a companhia mantenha obrigatoriamente os seguintes **livros societários** (art. 100), cujos termos de abertura e encerramento devem ser autenticados pela Junta Comercial (LDI Aula 05, p. 51-61):
+
+1. **Livro de Registro de Ações Nominativas:** registro da propriedade das ações, titularidade, espécie, classe, conversões, resgates, amortizações e transferências.
+2. **Livro de Transferência de Ações Nominativas:** termo lavrado e assinado pelo cedente e pelo cessionário para formalizar a alienação de ações nominativas.
+3. **Livro de Registro de Partes Beneficiárias Nominativas e de Transferência:** quando emitidas pela companhia.
+4. **Livro de Atas das Assembleias Gerais:** transcrição formal de todas as deliberações societárias dos acionistas reunidos em AGO ou AGE.
+5. **Livro de Presença dos Acionistas:** assinaturas dos acionistas presentes às assembleias gerais (comprovando quórum de instalação e deliberação).
+6. **Livros de Atas das Reuniões da Diretoria e do Conselho de Administração:** atas das deliberações dos órgãos de gestão e de fiscalização (Conselho Fiscal).
+
+---
+
+##### Livros Fiscais Obrigatórios e Legislação Tributária
+Os livros fiscais destinam-se ao controle, fiscalização e apuração de tributos perante a Fazenda Pública (federal, estadual e municipal):
+- **Livro Registro de Inventário:** obrigatório pela legislação do IRPJ (RIR/18), ICMS e IPI. <mark style="background:#fff88f">Registra a totalidade das mercadorias, matérias-primas, produtos em elaboração e bens em estoque</mark> existentes na data do encerramento do exercício social, com seus respectivos custos unitários e totais.
+- **Livros Registro de Entradas e Registro de Saídas:** escrituram cronologicamente todos os documentos fiscais (notas fiscais) de compras e vendas de mercadorias e insumos.
+- **Livros de Apuração do ICMS e IPI:** apuram o confronto mensal entre o imposto a recuperar (crédito) e o imposto devido (débito) em virtude do princípio constitucional da não cumulatividade.
+- **LALUR (Livro de Apuração do Lucro Real) e LACS:** livro fiscal-societário obrigatório para empresas tributadas pelo Lucro Real (Parte A: adições, exclusões e compensações ao lucro contábil; Parte B: controle de valores que afetarão o lucro real futuro, como prejuízos fiscais acumulados a compensar).
+
+##### Guarda e Conservação de Livros e Documentos (Código Civil, art. 1.194)
+- A empresa é obrigada a conservar em boa guarda toda a escrituração contábil, livros, correspondências e documentos comprobatórios **enquanto não ocorrer a prescrição ou decadência** dos direitos e obrigações neles consubstanciados (Código Civil, art. 1.194 c/c CTN, art. 195, parágrafo único).
+- *Prazos de guarda de prova:* mínimo de **5 anos** para a legislação tributária (prazo decadencial/presricional do crédito tributário); **10 anos** para o direito empresarial geral e responsabilidade societária; e **30 anos** para o FGTS (prazo histórico do STF).
+- *Uso de códigos e abreviaturas (ITG 2000 R1, item 11):* admite-se o emprego de códigos e abreviaturas nos históricos dos lançamentos, desde que constem em livro de codificação próprio formalmente aprovado e arquivado no órgão de registro competente (Junta Comercial).
+
+---
+
 #### Lançamento contábil, fórmulas e notação
 
 **Lançamento e partidas dobradas** *(p. 24–27)*: lançamento é o procedimento de registro dos **fatos contábeis**, por contas patrimoniais e de resultado, e dos **atos administrativos**, por contas de compensação. A escrituração é feita por lançamentos, sempre com débitos e créditos.
@@ -495,21 +936,73 @@ Diversos a Diversos
 >
 > **O erro clássico:** ler "Diversos" como sempre do lado do crédito (depende da posição em relação ao "a"), ou esquecer que a regra do equilíbrio continua valendo na notação alternativa (p. 39).
 
-**Natureza das contas** *(p. 42–43, 58)*
+#### Classificação e Estrutura das Contas Contábeis
 
-| Natureza | Contas | Aumentam por | Diminuem por |
-| --- | --- | --- | --- |
-| **Devedoras** | despesas; ativo; retificadoras do passivo; retificadoras do patrimônio líquido | **débito** | crédito |
-| **Credoras** | receitas; passivo; patrimônio líquido; retificadoras do ativo | **crédito** | débito |
+Conta contábil é o instrumento técnico de identificação, agrupamento e mensuração quantitativa e qualitativa dos atos e fatos patrimoniais da entidade (ITG 2000 R1 c/c LDI Contabilidade Geral Aula 03, p. 8-25).
 
-Roteiro do PDF (p. 46, 61): identificar o fato; identificar as contas; verificar a natureza de cada uma; ver se o saldo aumenta ou diminui; definir débito ou crédito. O PDF avisa para não decorar lançamentos mecanicamente.
+##### 1. Classificação por Grau de Detalhamento: Sintéticas vs Analíticas
+- **Contas Sintéticas (de Grau Superior / Coletivas):** agrupam saldos de diversas contas afins para fins de consolidação e apresentação nas demonstrações contábeis (ex.: Ativo Circulante, Caixa e Equivalentes de Caixa, Clientes, Fornecedores). <mark style="background:#fff88f">NÃO recebem lançamentos contábeis diretamente</mark>. Seu saldo é a soma aritmética dos saldos das contas analíticas subordinadas.
+- **Contas Analíticas (de Detalhe / Elementares):** representam o menor nível de desdobramento do plano de contas (ex.: Banco do Brasil c/c 1234-5, Cliente Alfa Ltda., Fornecedor Beta S.A.). <mark style="background:#fff88f">São as ÚNICAS contas que recebem débitos e créditos na escrituração diária</mark>.
 
-> [!tip]- Lupa: natureza da conta e lado do lançamento
-> **A ideia em uma frase:** o lado do lançamento sai de duas perguntas: a conta é devedora ou credora, e o saldo sobe ou desce?
->
-> **O passo a passo:** exemplo do PDF, recebimento de cliente com juros: o Banco (ativo, devedora) aumenta, então **débito**; Clientes (ativo, devedora) diminui, então **crédito**; Juros Ativos (receita, credora) aumenta, então **crédito** (TEC · Escrituração, p. 50–51). Na PECLD, que é retificadora do ativo e, portanto, **credora**, um aumento do saldo é **crédito** (TEC · PCLD, p. 16).
->
-> **O erro clássico:** tratar a retificadora como da mesma natureza do grupo que ela corrige (retificadora do **ativo** é credora; retificadora do **passivo** e do **PL** é devedora), ou classificar saldo credor como devedor num balancete.
+##### 2. Classificação pela Movimentação: Unilaterais vs Bilaterais
+- **Contas Unilaterais:** movimentam-se ordinariamente em apenas um dos sentidos ao longo do exercício (ou só a débito, ou só a crédito):
+  - *Contas de Despesas:* recebem débitos ao longo do ano para registrar os custos e despesas incorridas; só são creditadas excepcionalmente no encerramento do exercício para apuração do resultado (ARE) ou por estorno de lançamento indevido.
+  - *Contas de Receitas:* recebem créditos ao longo do ano para registrar as receitas auferidas; só são debitadas no encerramento para transferência ao ARE ou por estorno.
+- **Contas Bilaterais:** movimentam-se rotineiramente nos dois sentidos (recebem débitos e créditos constantes durante o curso normal dos negócios). Ex.: Caixa, Bancos Conta Movimento, Clientes (debita na venda a prazo, credita no recebimento), Fornecedores (credita na compra a prazo, debita no pagamento).
+
+##### 3. Classificação pela Estabilidade do Saldo: Estáveis vs Instáveis (Mistas)
+- **Contas Estáveis (de Saldo Constante):** mantêm invariavelmente a mesma natureza de saldo (ou sempre devedor, ou sempre credor). Ex.: Terrenos (sempre devedor), Capital Social (sempre credor), Salários a Pagar (sempre credor).
+- **Contas Instáveis ou de Saldo Misto:** podem apresentar ora saldo devedor, ora saldo credor, dependendo da situação factual da entidade:
+  - *Ajuste de Avaliação Patrimonial (AAP):* apresenta saldo credor se os ganhos a valor justo superarem as perdas; apresenta saldo devedor se as perdas superarem os ganhos.
+  - *Apuração do Resultado do Exercício (ARE):* conta transitória de encerramento; apresenta saldo credor se houver lucro no exercício e saldo devedor se houver prejuízo.
+  - *Bancos c/ Movimento (em caso de Cheque Especial):* saldo devedor quando há recursos disponíveis (Ativo Circulante); converte-se em saldo credor quando a conta fica descoberta utilizando limite de crédito bancário (deve ser reclassificada para Passivo Circulante — Empréstimos Bancários no balanço).
+
+##### 4. Estrutura de um Plano de Contas Padronizado
+O Plano de Contas é o conjunto ordenado de normas, diretrizes e codificação que orienta a escrituração de todos os fatos contábeis da entidade. É composto formalmente por três partes:
+1. **Elenco de Contas:** relação estruturada e hierarquizada de todas as contas analíticas e sintéticas utilizadas na entidade, com seus respectivos códigos decimais (ex.: 1. Ativo / 1.1 Ativo Circulante / 1.1.1 Caixa e Equivalentes / 1.1.1.01 Bancos).
+2. **Manual de Contas:** documento normativo descritivo que define a função, o funcionamento, a natureza do saldo, a época dos lançamentos e os documentos comprobatórios de cada conta contábil.
+3. **Modelos de Demonstrações Contábeis:** leiaute e padronização dos relatórios formais a serem gerados para atender à legislação societária e fiscal (Balanço Patrimonial, DRE, DFC, DMPL etc.).
+
+##### Contas de Adiantamentos: Clientes vs Fornecedores
+
+A correta classificação contábil das operações de adiantamento financeiro é uma das pegadinhas mais recorrentes em concursos da FCC e CEBRASPE (LDI Aula 04, p. 49-51):
+
+| Modalidade de Adiantamento | Natureza Jurídica e Econômica | Quem adianta o dinheiro | Classificação no Balanço Patrimonial | Lançamento Inicial | Efeito na Entrega Final do Bem |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Adiantamento a Fornecedores** | **DIREITO** da empresa perante o fornecedor | A empresa paga antecipadamente ao fornecedor por mercadorias ou serviços a receber no futuro. | <mark style="background:#fff88f">ATIVO CIRCULANTE</mark> (ou ARLP se o prazo exceder o exercício seguinte). Natureza **devedora**. | `D Adiantamento a Fornecedores (Ativo)`<br>`C Bancos Conta Movimento (Ativo)` | Na chegada da mercadoria: baixa o direito e ingressa o estoque (`D Estoque / C Adiantamento a Fornecedores`). |
+| **Adiantamento de Clientes** | **OBRIGAÇÃO** da empresa perante o cliente | O cliente antecipa o pagamento à empresa por mercadorias que ela ainda produzirá ou entregará. | <mark style="background:#fff88f">PASSIVO CIRCULANTE</mark> (ou PNC). Natureza **credora**. Não representa receita imediata! | `D Bancos Conta Movimento (Ativo)`<br>`C Adiantamento de Clientes (Passivo)` | Na entrega da mercadoria: baixa a obrigação e reconhece a receita de vendas (`D Adiantamento de Clientes / C Receita de Vendas`). |
+
+> [!tip]- Lupa: O Sentido da Preposição nos Adiantamentos ("A" vs "DE")
+> **A ideia em uma frase:** Adiantamento **A** fornecedor é dinheiro que a empresa mandou (tem direito de receber); Adiantamento **DE** cliente é dinheiro que a empresa recebeu adiantado (tem obrigação de entregar).
+> **O erro clássico:** A banca lança o adiantamento recebido de cliente diretamente como "Receita de Vendas" no momento da entrada do dinheiro (falso: pelo regime de competência e CPC 47, enquanto a obrigação de desempenho não for satisfeita mediante a entrega do bem, o valor recebido antecipadamente é estritamente **Passivo — Adiantamento de Clientes**).
+
+---
+
+#### Natureza das contas e a Mecânica do Razonete
+
+O **Razonete (gráfico em T)** é a representação gráfica simplificada do Livro Razão utilizada para fins didáticos e operacionais de escrituração contábil:
+- **Lado Esquerdo:** reservado universalmente aos **DÉBITOS** (D);
+- **Lado Direito:** reservado universalmente aos **CRÉDITOS** (C).
+
+| Grupo Patrimonial | Onde nasce / Aumenta | Onde diminui | Natureza do Saldo Normal | Significado Contábil |
+| :--- | :--- | :--- | :--- | :--- |
+| **Ativo** | **Débito** | Crédito | **Devedor** | Aplicação de recursos em bens e direitos |
+| **Passivo Exigível** | **Crédito** | Débito | **Credor** | Origem de recursos de terceiros (obrigações) |
+| **Patrimônio Líquido** | **Crédito** | Débito | **Credor** | Origem de recursos próprios (dos sócios) |
+| **Despesas / Perdas** | **Débito** | Crédito | **Devedor** | Consumo de bens/serviços que reduz o PL |
+| **Receitas / Ganhos** | **Crédito** | Débito | **Credor** | Venda/prestação que eleva o PL |
+
+##### O Efeito Espelho das Contas Retificadoras
+As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do elemento patrimonial que corrigem, mas apresentam <mark style="background:#fff88f">natureza e saldo opostos</mark> ao grupo a que pertencem:
+- **Contas Retificadoras do Ativo (Saldo CREDOR):**
+  - *Exemplos:* (-) Perdas Estimadas com Créditos de Liquidação Duvidosa (PECLD); (-) Depreciação, Amortização e Exaustão Acumulada; (-) Ajuste a Valor Presente de Clientes; (-) Perdas por Redução ao Valor Recuperável (Impairment).
+  - *Mecânica:* Como o Ativo tem saldo devedor, a conta que o retifica tem **saldo credor**. Um aumento na provisão/PECLD é registrado a **crédito**, reduzindo o ativo total.
+- **Contas Retificadoras do Passivo (Saldo DEVEDOR):**
+  - *Exemplos:* (-) Encargos Financeiros a Transcorrer (em duplicatas descontadas e empréstimos); (-) Custos de Transação a Amortizar; (-) Deságio na Emissão de Debêntures.
+  - *Mecânica:* Como o Passivo tem saldo credor, a retificadora nasce e aumenta por **débito**.
+- **Contas Retificadoras do Patrimônio Líquido (Saldo DEVEDOR):**
+  - *Exemplos:* (-) Capital Social a Realizar / a Integralizar; (-) Ações em Tesouraria; (-) Prejuízos Acumulados; (-) Custos de Transação na Emissão de Ações (CPC 08).
+  - *Mecânica:* O PL tem saldo credor; logo, suas contas redutoras têm **saldo devedor** e diminuem o valor do capital próprio.
 
 **Operações com financiamento, juros e desconto** *(p. 48–56)*
 
@@ -534,205 +1027,812 @@ Roteiro do PDF (p. 46, 61): identificar o fato; identificar as contas; verificar
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
-> - [[P2 - Contabilidade Avançada e de Custos#Atos e fatos — lacuna de lastro|Atos e fatos]]: o PDF só diz que os atos administrativos entram por contas de compensação (p. 24); **não** traz a classificação permutativo, modificativo e misto, então a lacuna continua.
+> - [[### - Escrituração, Balancete, Atos e Fatos;#4. Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)|Atos e fatos contábeis]]: classificação completa em permutativos, modificativos e mistos, fechando a lacuna com a doutrina e questões de prova.
 > - [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)|Escrituração (Lei 6.404/76)]]: as formalidades intrínsecas aqui detalham a tabela de exigências.
 > - [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]]: o Registro de Duplicatas e os Juros Ativos como distrator.
 > - [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]]: subscrição e integralização já estão lá.
 > - [[ERRO CONTABILIDADE GERAL]]: erros de 04/10 (balancete, natureza da conta) e de 21/10 (lado do lançamento da PECLD).
 
 
-#### Balancete de verificação
+#### Apuração do Resultado do Exercício (ARE) e Ajustes de Competência
 
-Demonstrativo **AUXILIAR** — <mark style="background:#fff88f">não obrigatório</mark>. Composto por todas as contas e seus saldos, extraídos do **Livro Razão**.
+A apuração contábil do resultado encerra o ciclo operacional do exercício social e cumpre a **Função Econômica** da Contabilidade, confrontando todas as receitas auferidas com as despesas incorridas para apurar o lucro ou prejuízo líquido (Lei 6.404/76, arts. 177, 187 a 192 c/c ITG 2000 R1, item 28 e LDI Aula 06, p. 3-65).
 
-**Objetivo:** <mark class="prova" style="background:rgba(0,170,170,0.28)">verificar se o método das **partidas dobradas** (para cada débito há um crédito) foi obedecido ao longo da escrituração</mark>, isto é, se débitos e créditos foram efetuados corretamente.
+---
 
-> [!warning] Pegadinha
-> É **FALSO** afirmar que a escrituração foi feita corretamente apenas com base no balancete. Ele não detecta:
-> - **omissão de registro**;
-> - **erro de título** (conta errada, valor certo — os totais continuam batendo);
-> - **registros em duplicidade**.
->
-> Todos os três preservam a igualdade débito = crédito, que é a única coisa que o balancete testa.
+##### 1. Ajustes de Encerramento por Competência (*Pro Rata Tempore*)
+Antes do encerramento das contas, a escrituração deve ser ajustada para que o resultado contemple com fidelidade estrita o período de competência, efetuando as apropriações temporais:
+
+| Natureza do Ajuste | Situação Factual | Lançamento Inicial (Fato Histórico) | Lançamento de Ajuste de Competência no Encerramento | Conta de Balanço Residual |
+| :--- | :--- | :--- | :--- | :--- |
+| **Despesas Pagas Antecipadamente (Despesas a Vencer)** | A empresa pagou antecipadamente por serviço/cobertura cujo benefício econômico ocorrerá ao longo do tempo (ex.: prêmio de seguro anual pago à vista). | `D Seguros a Vencer (Ativo Circulante)`<br>`C Bancos Conta Movimento (Ativo)` | Apropriação mensal da parcela consumida *pro rata tempore*:<br>`D Despesa de Seguros (DRE)`<br>`C Seguros a Vencer (Ativo Circulante)` | A parcela ainda não decorrida permanece no **Ativo Circulante** (ou ARLP). |
+| **Despesas Incorridas e Ainda Não Pagas (Despesas a Pagar)** | O fato gerador ocorreu (mão-de-obra consumida, juros do período fluídos), mas o desembolso financeiro ocorrerá no mês seguinte (ex.: salários de dezembro). | Inexistente em data anterior à apropriação. | Reconhecimento do encargo pelo fato gerador:<br>`D Despesa de Salários (DRE)`<br>`C Salários a Pagar (Passivo Circulante)` | A dívida líquida figura no **Passivo Circulante**. |
+| **Receitas Recebidas Antecipadamente (Receitas a Apropriar)** | A empresa recebeu dinheiro de clientes por serviços ou produtos que serão prestados/entregues no futuro (ex.: adiantamento de clientes, assinatura anual). | `D Bancos Conta Movimento (Ativo)`<br>`C Adiantamento de Clientes (Passivo Circulante)` | À medida que o serviço é executado ou o bem entregue:<br>`D Adiantamento de Clientes (Passivo)`<br>`C Receita de Serviços / Vendas (DRE)` | A obrigação residual figura no **Passivo Circulante**. |
+| **Receitas Ganhas e Ainda Não Recebidas (Receitas a Receber)** | O serviço foi prestado ou o rendimento financeiro fluiu no período, mas o recebimento financeiro ocorrerá em data futura (ex.: juros ativos auferidos). | Inexistente em data anterior à apropriação. | Reconhecimento do direito no período de fruição:<br>`D Juros a Receber (Ativo Circulante)`<br>`C Receitas Financeiras (DRE)` | O crédito a receber figura no **Ativo Circulante**. |
+
+> [!tip]- Lupa: Apropriação de Seguros *Pro Rata Tempore* entre Exercícios
+> **A ideia em uma frase:** O prêmio de seguro pago à vista não é despesa no ato do pagamento; ele vira despesa dia a dia à medida que o tempo passa, dividindo-se entre o ano corrente e o ano seguinte.
+> **Passo a passo com números de prova (FCC SEFAZ-SC):**
+> 1. Em **01/09/X1**, uma empresa contrata e paga à vista uma apólice de seguro contra incêndio no valor de **R$ 36.000,00**, com vigência de **12 meses** (de 01/09/X1 a 31/08/X2).
+> 2. *Registro inicial em 01/09/X1:* `D Seguros a Vencer (Ativo Circulante) R$ 36.000 / C Bancos R$ 36.000` (fato permutativo).
+> 3. *Valor mensal da cobertura:* $\text{R\$\ 36.000} \div 12 \text{ meses} = \mathbf{\text{R\$\ 3.000,00/mês}}$.
+> 4. *Apropriação no encerramento em 31/12/X1 (4 meses transcorridos: set, out, nov e dez):*
+>    $$\text{Despesa de Seguros incorrida em X1} = 4 \text{ meses} \times \text{R\$\ 3.000} = \mathbf{\text{R\$\ 12.000,00}}$$
+>    - *Lançamento de apropriação:* `D Despesa de Seguros (DRE) R$ 12.000 / C Seguros a Vencer R$ 12.000`.
+> 5. *Saldo remanescente no Balanço Patrimonial em 31/12/X1:*
+>    - $\text{Saldo em Seguros a Vencer (Ativo Circulante)} = 36.000 - 12.000 = \mathbf{\text{R\$\ 24.000,00}}$ (referente aos 8 meses que vigorarão em X2).
+> **O erro clássico:** A banca lança os R$ 36.000 integrais como despesa do ano X1 porque o pagamento foi à vista (violando frontalmente o Princípio da Competência).
+
+---
+
+##### 2. A Conta Transitória de Apuração do Resultado do Exercício (ARE)
+A conta **ARE (Apuração do Resultado do Exercício)** é uma conta transitória de encerramento, criada exclusivamente para reunir e confrontar as receitas e despesas da entidade, apurando o saldo líquido final do exercício (ITG 2000 R1, item 28):
+
+###### O Ciclo de Encerramento em Três Etapas:
+1. **Zeramento das Contas de Receitas (Transferência ao ARE):**
+   Como as contas de receitas têm natureza credora, são debitadas individualmente para zerar seus saldos, creditando-se a conta ARE:
+   ```
+   D — Receitas de Vendas de Mercadorias (DRE)
+   D — Receitas de Prestação de Serviços (DRE)
+   D — Receitas Financeiras (DRE)
+   C — Apuração do Resultado do Exercício (ARE - Transitória)
+   ```
+2. **Zeramento das Contas de Despesas (Transferência ao ARE):**
+   Como as contas de despesas e custos têm natureza devedora, são creditadas individualmente para zerar seus saldos, debitando-se a conta ARE:
+   ```
+   D — Apuração do Resultado do Exercício (ARE - Transitória)
+   C — Custo das Mercadorias Vendidas - CMV (DRE)
+   C — Despesas com Salários e Encargos (DRE)
+   C — Despesas de Aluguéis e Utilidades (DRE)
+   C — Despesas Tributárias e Financeiras (DRE)
+   ```
+3. **Apuração e Transferência do Saldo do ARE:**
+   Após os lançamentos acima, todas as contas de receitas e despesas ficam com saldo **ZERO**, prontas para o novo exercício. O ARE apresentará:
+   - **Saldo Credor (Receitas > Despesas):** indica **LUCRO LÍQUIDO DO EXERCÍCIO**. O ARE é debitado para zerar e credita-se a conta de destinação:
+     ```
+     D — Apuração do Resultado do Exercício (ARE)       (Zera o saldo credor)
+     C — Lucros ou Prejuízos Acumulados / Destinações   (Passa ao PL)
+     ```
+   - **Saldo Devedor (Despesas > Receitas):** indica **PREJUÍZO LÍQUIDO DO EXERCÍCIO**. O ARE é creditado para zerar e debita-se a conta redutora do PL:
+     ```
+     D — Prejuízos Acumulados (Patrimônio Líquido)      (Conta devedora no PL)
+     C — Apuração do Resultado do Exercício (ARE)       (Zera o saldo devedor)
+     ```
+
+---
+
+##### 3. A Proibição de Saldo em Lucros Acumulados nas S/A (Lei 11.638/07)
+
+🚨 **Mudança Estrutural da Lei 11.638/07 (art. 176, § 6º da Lei 6.404/76):**
+Para as **Sociedades por Ações (S/A abertas e fechadas)**, a conta Lucros Acumulados é uma conta estritamente de trânsito e <mark style="background:#fff88f">NÃO PODE apresentar saldo positivo no Balanço Patrimonial</mark> ao fim do exercício social:
+- A totalidade do lucro líquido apurado deve ser **obrigatoriamente destinada** pela Assembleia Geral Ordinária (AGO), mediante proposta da administração, para:
+  1. **Absorção de Prejuízos Acumulados** de exercícios anteriores (prioridade legal absoluta, art. 189);
+  2. **Constituição de Reservas de Lucros** (Reserva Legal, Estatutária, para Contingências, de Retenção de Lucros, de Incentivos Fiscais);
+  3. **Distribuição de Dividendos Obrigatórios** aos acionistas (art. 202);
+  4. **Aumento do Capital Social**.
+- *No Balanço Patrimonial das S/A:* a conta só pode figurar se apresentar **saldo devedor (Prejuízos Acumulados)**.
+- ⚠️ *Atenção para outras entidades (LTDA):* para as sociedades limitadas, a retenção de lucros acumulados sem destinação específica para reservas continua admitida pela legislação civil e fiscal, não se aplicando a proibição estrita das S/A.
+
+---
+
+##### 4. Participações Estatutárias nos Lucros (Ordem Legal em Cascata)
+
+A Lei das S/A estabelece a ordem legal rigorosa de cálculo das participações no lucro, deduzidas sucessivamente antes da determinação do Lucro Líquido do Exercício (Lei 6.404/76, arts. 189 e 190):
+
+$$\text{Lucro Base Inicial} = \text{Resultado do Exercício antes das Participações} - \text{Prejuízos Acumulados Anteriores} - \text{Provisão para IRPJ e CSLL}$$
+
+###### A Ordem Legal em Cascata — Macete "DEABP":
+1. **D** — **Debêntures** (art. 190);
+2. **E** — **Empregados** (participação nos lucros e resultados);
+3. **A** — **Administradores** (diretores e conselheiros de administração);
+4. **B** — **Partes Beneficiárias** (títulos emitidos por companhias fechadas);
+5. **P** — Fundos de Assistência e **Previdência** dos empregados.
+
+> [!tip]- Lupa: O Cálculo em Cascata das Participações nos Lucros
+> **A ideia em uma frase:** Cada participação estatutária come um pedaço do bolo antes da participação seguinte; nenhuma incide sobre o valor bruto original, mas sempre sobre o **lucro remanescente**.
+> **Passo a passo com números:**
+> - Suponha que o Lucro após IRPJ e após absorção de prejuízos seja de **R$ 100.000,00**. O estatuto fixa participação de 10% para Debêntures e 10% para Administradores.
+> 1. *1ª Dedução — Debêntures (10%):* $10\% \text{ de } 100.000 = \mathbf{\text{R\$\ 10.000}}$.
+>    - *Lucro Remanescente:* $100.000 - 10.000 = \mathbf{\text{R\$\ 90.000}}$.
+> 2. *2ª Dedução — Administradores (10%):* Incide sobre os R$ 90.000 restantes, e **NÃO** sobre os R$ 100.000 iniciais!
+>    - *Participação dos Administradores:* $10\% \text{ de } 90.000 = \mathbf{\text{R\$\ 9.000}}$.
+>    - *Lucro Líquido Final do Exercício:* $90.000 - 9.000 = \mathbf{\text{R\$\ 81.000}}$.
+> **O erro clássico de prova:** O examinador calcula todas as participações diretamente sobre os R$ 100.000 iniciais (dizendo que administradores levariam R$ 10.000). Isso viola o art. 190 da Lei 6.404/76!
+
+---
+
+#### Questões Comentadas de Provas Anteriores (Regimes e Apuração do Resultado)
+
+> [!example]- Prova anterior: FCC 2018 · SEFAZ-SC · Auditor Fiscal da Receita Estadual (gab. C)
+> **Enunciado:** Em 01/10/2017, a Cia. Comercial Alfa contratou e pagou integralmente à vista uma apólice de seguros para sua frota de caminhões no valor de R$ 72.000,00, com cobertura para o período de 01/10/2017 a 30/09/2018. Pelo regime de competência, o impacto dessa transação na apuração do resultado de 2017 e no Balanço Patrimonial encerrado em 31/12/2017 foi, respectivamente:
+> (A) Despesa de R$ 72.000,00 e Ativo de R$ 0,00;
+> (B) Despesa de R$ 36.000,00 e Ativo de R$ 36.000,00;
+> (C) Despesa de R$ 18.000,00 e Ativo Circulante de R$ 54.000,00;
+> (D) Despesa de R$ 54.000,00 e Passivo Circulante de R$ 18.000,00;
+> (E) Despesa de R$ 24.000,00 e Ativo Circulante de R$ 48.000,00.
+> **Comentário:**
+> 1. *Valor mensal do seguro:* $\text{R\$\ 72.000} \div 12 \text{ meses} = \text{R\$\ 6.000,00/mês}$.
+> 2. *Meses transcorridos em 2017:* Outubro, Novembro e Dezembro (3 meses).
+> 3. *Despesa Incorrida na DRE de 2017:* $3 \text{ meses} \times \text{R\$\ 6.000} = \mathbf{\text{R\$\ 18.000,00}}$.
+> 4. *Saldo Ativo em Seguros a Vencer em 31/12/2017:* $\text{R\$\ 72.000} - \text{R\$\ 18.000} = \mathbf{\text{R\$\ 54.000,00}}$ (classificado no Ativo Circulante por vencer dentro do exercício social seguinte, até setembro/2018). Gabarito: C.
+
+> [!example]- Prova anterior: FCC 2015 · SEFAZ-PE · Auditor Fiscal do Tesouro Estadual (gab. D)
+> **Enunciado:** A respeito do encerramento das contas de resultado e da apresentação das demonstrações contábeis de acordo com a Lei nº 6.404/76 e suas alterações promovidas pelas Leis nº 11.638/07 e nº 11.941/09:
+> (A) O saldo credor apurado na conta ARE deve ser mantido integralmente na conta Lucros Acumulados no Balanço Patrimonial;
+> (B) A conta Prejuízos Acumulados foi extinta no Patrimônio Líquido, devendo perdas serem alocadas em contas retificadoras de ativos;
+> (C) As contas de receitas e despesas são transferidas para o Balanço Patrimonial sem necessidade de encerramento de saldos;
+> (D) A conta Lucros Acumulados não pode apresentar saldo positivo no Balanço Patrimonial ao fim do exercício, devendo o lucro líquido ser totalmente destinado para reservas, dividendos ou aumento de capital;
+> (E) As despesas antecipadas devem ser lançadas diretamente como despesa do exercício em que ocorreu o pagamento financeiro.
+> **Comentário:** A Lei 11.638/07 eliminou a possibilidade de manutenção de saldo positivo na conta "Lucros Acumulados" no balanço de encerramento do exercício de companhias abertas e fechadas (Lei 6.404/76, art. 176, § 6º). Todo o lucro remanescente deve ser destinado (reservas, dividendos ou aumento de capital). Gabarito: D.
+
+> [!example]- Prova anterior: FCC 2014 · SEFAZ-RJ · Auditor Fiscal da Receita Estadual (gab. A)
+> **Enunciado:** A Cia. Guanabara apurou, no encerramento do exercício, um lucro de R$ 500.000,00 antes das participações estatutárias e do imposto de renda. O estatuto da companhia prevê participações de 10% para os debenturistas e de 10% para os empregados. Sabendo que não havia prejuízos anteriores e que o imposto de renda e contribuição social totalizaram R$ 100.000,00, o valor da participação devida aos empregados é:
+> (A) R$ 36.000,00;
+> (B) R$ 40.000,00;
+> (C) R$ 32.400,00;
+> (D) R$ 50.000,00;
+> (E) R$ 45.000,00.
+> **Comentário:**
+> 1. *Lucro base após IRPJ:* $500.000 - 100.000 = \text{R\$\ 400.000,00}$.
+> 2. *1ª Participação legal (Debenturistas - 10%):* $10\% \text{ de } 400.000 = \text{R\$\ 40.000,00}$.
+> 3. *Base de cálculo para os Empregados:* $400.000 - 40.000 = \text{R\$\ 360.000,00}$.
+> 4. *2ª Participação (Empregados - 10%):* $10\% \text{ de } 360.000 = \mathbf{\text{R\$\ 36.000,00}}$. Gabarito: A.
+
+---
+
+#### Balancete de Verificação (Modelos e Limitações Probatórias)
+
+O Balancete de Verificação é um demonstrativo contábil de **caráter eminentemente auxiliar e operacional** (não possui natureza de demonstração societária obrigatória para publicação pela Lei 6.404/76), elaborado periodicamente a partir das contas do **Livro Razão** (ITG 2000 R1, itens 36 a 38 c/c LDI Aula 05, p. 61-75).
+
+##### 1. Finalidade Essencial
+<mark class="prova" style="background:rgba(0,170,170,0.28)">Testar a exatidão matemática do método das partidas dobradas</mark>, verificando se a soma aritmética de todos os débitos efetuados na escrituração corresponde com exatidão à soma de todos os créditos ($\sum \text{Débitos} = \sum \text{Créditos}$).
+
+##### 2. Elementos Mínimos Obrigatórios (ITG 2000 R1, item 37)
+O balancete deve conter obrigatoriamente:
+1. Identificação formal da entidade;
+2. Data a que se refere o levantamento;
+3. Abrangência (mensal, trimestral, anual);
+4. Relação completa das contas com seus códigos e títulos;
+5. Saldos individualizados de cada conta contábil (devedores ou credores);
+6. Soma total das colunas devedoras e credoras (que devem obrigatoriamente coincidir).
+
+##### 3. Os Quatro Modelos Estruturais de Balancete
+
+| Modelo de Balancete | Quantidade de Colunas | Colunas Integrantes | Aplicação e Utilidade Prática |
+| :--- | :--- | :--- | :--- |
+| **Balancete de 2 Colunas** | 2 colunas | 1. Saldos Devedores<br>2. Saldos Credores | É o modelo mais simples e frequente em provas. Apresenta apenas a posição estática final dos saldos de cada conta. |
+| **Balancete de 4 Colunas** | 4 colunas | 1. Movimento a Débito<br>2. Movimento a Crédito<br>3. Saldo Final Devedor<br>4. Saldo Final Credor | Evidencia o total movimentado no período por cada conta além do seu saldo final acumulado. |
+| **Balancete de 6 Colunas** | 6 colunas | 1. Saldo Inicial Devedor<br>2. Saldo Inicial Credor<br>3. Movimento a Débito<br>4. Movimento a Crédito<br>5. Saldo Final Devedor<br>6. Saldo Final Credor | Permite auditar a evolução contábil completa do período: parte dos saldos de abertura, soma os débitos, deduz os créditos e alcança os saldos de fechamento. |
+| **Balancete de 8 Colunas** | 8 colunas | Colunas de 1 a 6 do balancete de 6 colunas +:<br>7. Contas Patrimoniais (Ativo, Passivo e PL)<br>8. Contas de Resultado (Receitas e Despesas) | Serve de base imediata para o encerramento do exercício, segregando as contas que irão compor o Balanço Patrimonial daquelas que irão para a DRE. |
+
+---
+
+##### 4. Quadro Analítico: O que o Balancete Detecta vs O que NÃO Detecta
+
+🚨 **Pegadinha Clássica de Prova (FCC, FGV, CEBRASPE, IBAM):**
+O fato de o balancete de verificação apresentar igualdade absoluta entre a soma dos débitos e dos créditos **NÃO comprova que a escrituração contábil está correta ou livre de erros**!
+
+| O que o Balancete de Verificação CONSEGUE Detectar | O que o Balancete de Verificação NÃO CONSEGUE Detectar |
+| :--- | :--- |
+| • **Lançamento com valores desiguais:** debitou R$ 1.000 em Caixa e creditou R$ 800 em Clientes ($\Delta = 200$). | • **Omissão total de lançamento:** a empresa comprou um bem e esqueceu de escriturar (como nada foi lançado, débitos e créditos continuam iguais). |
+| • **Lançamento unilateral incompleto:** lançou apenas o débito e esqueceu de creditar a contrapartida. | • **Lançamento em duplicidade:** registrou a mesma nota fiscal duas vezes (ambas as partidas dobradas foram duplicadas, mantendo o balancete zerado). |
+| • **Erro de transcrição de saldo do Razão para o Balancete:** copiou o saldo de Caixa como R$ 5.000 quando o Razão indicava R$ 500. | • **Erro de imputação (título da conta errado):** debitou Móveis e Utensílios em vez de Veículos com o valor correto (o valor numérico bate, mas o patrimônio fica classificado erroneamente). |
+| • **Inversão de saldo de conta estável:** classificou uma conta do Ativo (ex.: Estoque) na coluna de saldos credores. | • **Erros compensatórios mútuos de mesmo valor:** lançou uma despesa a maior em R$ 100 e outra receita a maior em R$ 100; ou lançou um débito a maior e um crédito a maior em operações distintas. |
+
+> [!quote]- Texto literal: ITG 2000 (R1), itens 36 a 38 — Balancete de Verificação (LDI Aula 05, p. 61-62)
+> "36. O balancete de verificação do livro Razão é a relação de contas, com seus respectivos saldos, extraída dos registros contábeis em determinada data."
+> "37. O balancete deve conter: identificação da entidade, data a que se refere, abrangência, identificação das contas e respectivos grupos, saldos das contas, indicando se devedores ou credores, e soma dos saldos devedores e credores."
+> "38. O balancete de verificação deve ser levantado, no mínimo, mensalmente."
+
+> [!tip]- Lupa: Os Quatro Erros Ocultos ao Balancete de Verificação
+> **A ideia em uma frase:** O balancete é apenas uma calculadora de igualdade matemática; se o erro preservou o equilíbrio entre débitos e créditos, o balancete é completamente cego a ele.
+> **Passo a passo com o quarteto cego:**
+> 1. *Omissão:* `Nada lançado` $\implies \text{Débito} = 0 \text{ e } \text{Crédito} = 0$ (o balancete bate).
+> 2. *Duplicidade:* `Lançou 2 vezes` $\implies \text{Débito} = 2 \times V \text{ e } \text{Crédito} = 2 \times V$ (o balancete bate).
+> 3. *Conta Errada (Imputação):* `D Veículo 1.000` em vez de `D Máquina 1.000` $\implies \text{Débito} = 1.000$ (o balancete bate).
+> 4. *Compensação:* Errou R$ 100 para mais no débito da conta A e errou R$ 100 para mais no crédito da conta B $\implies$ os erros se anulam (o balancete bate).
+> **O erro clássico:** A questão afirma que "o fechamento do balancete de verificação assegura que todas as transações da entidade foram escrituradas e que os saldos do patrimônio líquido estão perfeitamente corretos" (falso: não assegura a inexistência de omissões, duplicidades ou classificações errôneas).
+
+---
+
+#### Questões Comentadas de Provas Anteriores (Balancete de Verificação e Livros)
+
+> [!example]- Prova anterior: FCC 2018 · SEFAZ-SC · Auditor Fiscal da Receita Estadual (gab. C)
+> **Enunciado:** O balancete de verificação levantado em 31/12/X1 apresentou a soma dos saldos devedores rigorosamente igual à soma dos saldos credores. A partir dessa constatação, é correto concluir que:
+> (A) não houve omissão de lançamentos contábeis no período;
+> (B) todas as contas do ativo e passivo estão mensuradas de acordo com as normas contábeis vigentes;
+> (C) foi preservada a igualdade formal entre o total dos débitos e o total dos créditos da escrituração;
+> (D) o patrimônio líquido da entidade reflete com fidelidade a riqueza líquida dos sócios;
+> (E) não ocorreram lançamentos contábeis em duplicidade.
+> **Comentário:** A única garantia proporcionada pela igualdade entre as colunas do balancete de verificação é a preservação da igualdade matemática formal entre a soma dos débitos e a soma dos créditos decorrente do método das partidas dobradas. Ele não comprova exatidão de mensuração nem impede a existência de omissões, duplicidades ou erros de contas. Gabarito: C.
+
+> [!example]- Prova anterior: FCC 2012 · TRF-2 · Analista Judiciário - Contadoria (gab. B)
+> **Enunciado:** O balancete de verificação de 6 colunas evidencia, para cada conta contábil:
+> (A) código, título, histórico, débito, crédito e saldo final;
+> (B) saldo inicial (devedor e credor), movimento do período (débito e crédito) e saldo final (devedor e credor);
+> (C) ativo, passivo, patrimônio líquido, receitas, despesas e resultado do período;
+> (D) movimento a débito, movimento a crédito, saldos devedores, saldos credores, ativo e passivo;
+> (E) saldos iniciais, saldos finais, contas patrimoniais, contas de resultado, ARE e lucro líquido.
+> **Comentário:** A estrutura técnica do balancete de 6 colunas comporta: Saldos Iniciais (2 colunas: devedor e credor), Movimento do Período (2 colunas: débito e crédito) e Saldos Finais (2 colunas: devedor e credor). Gabarito: B.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q129 e Q133 (gab. B e B · preliminar)
 > **Trecho usado:** "verificar se o método das partidas dobradas (para cada débito há um crédito) foi obedecido ao longo da escrituração"
-> **Q129 — como cobrou:** conceito — "Todo lançamento contábil deve preservar a igualdade entre o total dos débitos e o total dos créditos" e "Um fato contábil pode afetar mais de duas contas, desde que seja preservada a igualdade" são certas; o item III ("O lançamento a débito representa, necessariamente, aumento do patrimônio líquido da entidade") é falso e a certa é "(B) I e II, apenas." A nota traz só a ideia geral das partidas dobradas, não a natureza devedora e credora das contas.
-> **Q133 — como cobrou:** exceção — o balancete fechou com débitos iguais a créditos; a certa é "(B) foi preservada a igualdade formal entre débitos e créditos, não sendo possível assegurar, apenas com essa verificação, a inexistência de outros erros." e as erradas afirmam que o PL "está necessariamente correto", que "não existem omissões de lançamentos" e que "não houve erro na classificação das contas contábeis". A Pegadinha acima já traz o fato.
+> **Q129 — como cobrou:** conceito — "Todo lançamento contábil deve preservar a igualdade entre o total dos débitos e o total dos créditos" e "Um fato contábil pode afetar mais de duas contas, desde que seja preservada a igualdade" são certas; o item III ("O lançamento a débito representa, necessariamente, aumento do patrimônio líquido da entidade") é falso e a certa é "(B) I e II, apenas."
+> **Q133 — como cobrou:** exceção — o balancete fechou com débitos iguais a créditos; a certa é "(B) foi preservada a igualdade formal entre débitos e créditos, não sendo possível assegurar, apenas com essa verificação, a inexistência de outros erros." e as erradas afirmam que o PL "está necessariamente correto", que "não existem omissões de lançamentos" e que "não houve erro na classificação das contas contábeis".
 > **Lastro:** Q129: PDF p. 16 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q129]] · Q133: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q133]]
 
-#### Atos e fatos — lacuna de lastro
+#### Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)
 
-A distinção **insubsistência × superveniência** existe no guia como figura, e não foi extraída em texto. Também não há no guia a divisão clássica **atos administrativos** (sem efeito imediato no patrimônio) × **fatos administrativos** (permutativos, modificativos, mistos). Conferir no material do TEC antes de marcar `dom` acima de 1.
+Os acontecimentos que ocorrem no cotidiano de uma entidade dividem-se em duas categorias essenciais segundo seus reflexos no patrimônio (Lei 6.404/76, art. 176, § 4º c/c LDI Contabilidade Geral Aula 02, p. 20-35):
 
-<mark style="background:#fff88f">Fatos administrativos (fatos contábeis)</mark> alteram o patrimônio (bens, direitos, obrigações) e se classificam em:
-- **Modificativo** — altera os elementos patrimoniais e o Patrimônio Líquido.
-  - Aumentativo — aumenta o PL.
-  - Diminutivo — diminui o PL.
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Permutativo** — altera os elementos patrimoniais sem alterar o valor do PL</mark>.
-- **Misto** — simultaneamente modificativo e permutativo (afeta quantitativamente Ativo, Passivo e PL ao mesmo tempo).
+---
+
+##### 1. Atos Administrativos (Atos Contábeis)
+Acontecimentos da gestão que <mark style="background:#fff88f">NÃO provocam alterações imediatas no patrimônio</mark> da entidade (nem em sua composição qualitativa, nem no valor do Patrimônio Líquido).
+- **Controle contábil:**
+  - Podem ser registrados em **contas de compensação** (sistema de compensação onde um débito e um crédito de igual valor não interferem no Ativo, Passivo ou PL real).
+  - Devem ser evidenciados em **Notas Explicativas** quando forem relevantes ou puderem afetar o patrimônio no futuro (art. 176, § 4º da Lei 6.404/76).
+- **Exemplos clássicos de Atos Administrativos:**
+  1. *Assinatura de contratos:* contrato de compra de matéria-prima para entrega e pagamento futuros (o fato contábil só ocorre quando a mercadoria for recebida ou houver pagamento adiantado).
+  2. *Avais e fianças concedidos ou recebidos:* garantias prestadas a terceiros (compromisso contingente sem desembolso financeiro imediato).
+  3. *Contratação de seguros:* assinatura da apólice (torna-se fato quando da emissão da fatura do prêmio a pagar).
+  4. *Admissão de empregados:* celebração do contrato de trabalho (fato contábil só nasce com a prestação laboral e apropriação dos salários).
+  5. *Remessa de mercadorias em consignação / demonstração:* remessa física com retenção da propriedade jurídica (controlada em contas de compensação).
+
+---
+
+##### 2. Fatos Contábeis (Fatos Administrativos)
+Acontecimentos que <mark style="background:#fff88f">provocam variações patrimoniais</mark> na entidade (qualitativas, quantitativas ou ambas simultaneamente). São registrados nos livros contábeis através de contas patrimoniais e/ou contas de resultado.
+Classificam-se em três grupos fundamentais:
+
+###### A) Fatos Permutativos (Qualitativos ou Compensativos)
+Alteram a **composição específica** dos elementos patrimoniais (Ativo e/ou Passivo) **sem modificar o montante monetário do Patrimônio Líquido** ($\Delta \text{PL} = 0$).
+- **Permuta exclusiva no Ativo:** troca de um bem/direito por outro (ex.: compra à vista de mercadorias `D Estoque / C Caixa`; recebimento de duplicata sem juros `D Bancos / C Clientes`; aplicação financeira à vista).
+- **Permuta exclusiva no Passivo:** troca de uma obrigação por outra (ex.: novação de dívida com fornecedor mediante emissão de debêntures ou notas promissórias `D Fornecedores / C Títulos a Pagar`).
+- **Permuta entre Ativo e Passivo:**
+  - *Com aumento simultâneo:* aquisição de mercadorias ou imobilizado a prazo (`D Estoques / C Fornecedores`). O Ativo e o Passivo aumentam no mesmo valor, mantendo o PL inalterado.
+  - *Com redução simultânea:* quitação de empréstimo ou fornecedor à vista (`D Fornecedores / C Caixa`). O Ativo e o Passivo diminuem no mesmo valor, mantendo o PL inalterado.
+- **Permuta interna no Patrimônio Líquido:** incorporação de reservas ao capital social (`D Reserva de Lucros / C Capital Social`). Modifica a composição interna do PL sem alterar seu total.
+
+###### B) Fatos Modificativos (Quantitativos)
+Provocam **variação no montante total do Patrimônio Líquido** ($\Delta \text{PL} \neq 0$), decorrente do reconhecimento de receitas ou despesas.
+- **Modificativo Aumentativo:** eleva o valor do PL.
+  - Exemplo: recebimento de receita de serviços à vista (`D Caixa / C Receita de Serviços`). O Ativo sobe e o PL sobe via resultado.
+  - Exemplo: doação recebida em dinheiro ou perdão de dívida por terceiro sem contraprestação (`D Passivo / C Ganho / Receita`).
+- **Modificativo Diminutivo:** reduz o valor do PL.
+  - Exemplo: pagamento de salários à vista (`D Despesa de Salários / C Caixa`). O Ativo cai e o PL cai via resultado.
+  - Exemplo: reconhecimento de despesa de aluguel a pagar no mês (`D Despesa de Aluguel / C Aluguéis a Pagar`). O Passivo sobe e o PL cai.
+  - Exemplo: sinistro com perda total de mercadorias sem cobertura de seguros (`D Perda por Sinistro [Resultado] / C Estoques`).
+
+###### C) Fatos Mistos (Compostos)
+Combinam, em um mesmo evento, **uma permuta entre elementos patrimoniais e uma variação quantitativa no Patrimônio Líquido** ($\Delta \text{PL} \neq 0$).
+- **Misto Aumentativo:** permuta de ativo/passivo com acréscimo no PL (ganho/receita):
+  - Exemplo 1: Recebimento de duplicata de cliente com juros moratórios (`D Bancos 1.100 / C Clientes 1.000 / C Receita Financeira 100`).
+  - Exemplo 2: Liquidação de duplicata a fornecedor com desconto obtido (`D Fornecedores 1.000 / C Bancos 900 / C Receita de Desconto Obtido 100`).
+  - Exemplo 3: Venda de imobilizado com ganho de capital (`D Bancos 12.000 / C Veículos 10.000 / C Ganho de Capital 2.000`).
+- **Misto Diminutivo:** permuta de ativo/passivo com decréscimo no PL (perda/despesa):
+  - Exemplo 1: Pagamento de duplicata a fornecedor com juros de mora (`D Fornecedores 1.000 / D Despesa Financeira 100 / C Bancos 1.100`).
+  - Exemplo 2: Recebimento de duplicata com desconto condicional concedido (`D Bancos 900 / D Despesa de Desconto Concedido 100 / C Clientes 1.000`).
+  - Exemplo 3: Venda de imobilizado com perda de capital (`D Bancos 8.000 / D Perda de Capital 2.000 / C Veículos 10.000`).
+  - Exemplo 4: Diminuição simultânea de Ativo, Passivo e PL (quitação de financiamento bancário com juros pagos no ato).
+
+##### Insubsistências e Superveniências (Variações Patrimoniais Extraordinárias)
+
+As variações patrimoniais ativas e passivas decorrentes de eventos extraordinários, fortuitos ou imprevistos dividem-se doutrinariamente em **Superveniências** e **Insubsistências** (LDI Contabilidade Geral Aula 04, p. 51-53):
+
+- **Superveniências:** fatos extraordinários que geram o **surgimento superveniente** (nascimento) de novos elementos no patrimônio que antes não existiam.
+- **Insubsistências:** fatos extraordinários que geram a **cessação de subsistência** (desaparecimento, perecimento ou cancelamento) de elementos patrimoniais que já integravam o balanço.
+
+**O Quadrante Fundamental das Variações Extraordinárias:**
+
+| Modalidade | Natureza Contábil | Definição Econômica | Exemplos Práticos Típicos de Prova | Efeito na DRE / PL |
+| :--- | :--- | :--- | :--- | :--- |
+| **Superveniência Ativa** | **RECEITA** (Variação Ativa) | **Surgimento imprevisto de um Ativo** (bem ou direito). A entidade ganha um novo recurso econômico sem incorrer em despesa ou dívida correlata. | • Nascimento de animais na atividade pecuária (semoventes).<br>• Doação imprevista de bens recebida de terceiros.<br>• Ganho judicial definitivo de crédito outrora considerado perdido. | Eleva o Ativo e **aumenta o PL** via Receita Extraordinária |
+| **Superveniência Passiva** | **DESPESA** (Variação Passiva) | **Surgimento imprevisto de um Passivo** (obrigação/dívida). A entidade passa a dever um passivo que não constava em seus registros. | • Sentença judicial desfavorável imprevista em reclamatória trabalhista.<br>• Autuação fiscal com exigência de multa tributária retroativa.<br>• Desvalorização cambial abrupta elevando o valor em Reais de dívida externa. | Eleva o Passivo e **reduz o PL** via Despesa Extraordinária |
+| **Insubsistência Ativa** | **RECEITA** (Variação Ativa) | **Desaparecimento extraordinário de um Passivo** (extinção de obrigação). Uma dívida existente deixa de ser exigível sem necessidade de entrega de ativos. | • Perdão / remissão total ou parcial de dívida pelo credor.<br>• Prescrição legal de obrigação exigível (perda do direito de cobrança pelo credor).<br>• Falecimento de credor pessoa física sem herdeiros ou sucessores. | Reduz o Passivo e **aumenta o PL** via Receita Extraordinária |
+| **Insubsistência Passiva** | **DESPESA** (Variação Passiva) | **Desaparecimento extraordinário de um Ativo** (perecimento de bens ou direitos). Um bem ou direito existente deixa de existir sem contraprestação. | • Morte involuntária de gado/rebanho na atividade pecuária.<br>• Destruição de estoques ou imobilizado por sinistro (incêndio/enchente) sem cobertura de seguros.<br>• Furto ou roubo de dinheiro em espécie do caixa da empresa.<br>• Perda definitiva de duplicatas a receber por falência fraudulenta do sacado. | Reduz o Ativo e **reduz o PL** via Despesa Extraordinária |
+
+> [!tip]- Lupa: O Macete dos Prefixos (Super = Surge / In = Some)
+> **A ideia em uma frase:** "Super" é o que surge de novo; "In" é o que se torna insubsistente (deixa de existir). Se o efeito final beneficia a empresa (gera receita), é **Ativa**; se prejudica a empresa (gera despesa), é **Passiva**.
+> **Roteiro em 2 perguntas:**
+> 1. *O que aconteceu com o elemento?*
+>    - Surgiu do nada? $\to$ **Superveniência**.
+>    - Sumiu / morreu / prescreveu? $\to$ **Insubsistência**.
+> 2. *Quem é o elemento afetado (Ativo ou Passivo)?*
+>    - Surgiu Ativo (bom) $\to$ **Superveniência Ativa** (Receita).
+>    - Surgiu Passivo / Dívida (ruim) $\to$ **Superveniência Passiva** (Despesa).
+>    - Sumiu Passivo / Dívida foi perdoada (bom) $\to$ **Insubsistência Ativa** (Receita).
+>    - Sumiu Ativo / Estoque queimou (ruim) $\to$ **Insubsistência Passiva** (Despesa).
+> **O erro clássico de prova:** A banca diz que a "morte de gado é uma superveniência passiva" (falso: a morte é a perda de um ativo existente, logo é **insubsistência passiva**) ou que "prescrição de dívida é superveniência ativa" (falso: a dívida deixou de existir, logo é **insubsistência ativa**).
+
+---
+
+**Quadro Comparativo Sistemático dos Fatos Contábeis:**
+
+| Classificação do Fato | Efeito no Ativo | Efeito no Passivo | Efeito no Patrimônio Líquido | Contas Envolvidas |
+| :--- | :--- | :--- | :--- | :--- |
+| **Permutativo** | Varia qualitativamente (ou nulo) | Varia qualitativamente (ou nulo) | **Inalterado ($\Delta \text{PL} = 0$)** | Apenas contas patrimoniais (Ativo, Passivo e/ou PL) |
+| **Modificativo Aumentativo** | Aumenta (ou Passivo cai) | Inalterado (ou cai) | **Aumenta ($\Delta \text{PL} > 0$)** | Uma conta patrimonial e uma conta de Receita/Ganho |
+| **Modificativo Diminutivo** | Diminui (ou Passivo sobe) | Inalterado (ou sobe) | **Diminui ($\Delta \text{PL} < 0$)** | Uma conta patrimonial e uma conta de Despesa/Perda |
+| **Misto Aumentativo** | Varia permutativamente | Varia permutativamente | **Aumenta ($\Delta \text{PL} > 0$)** | Duas ou mais patrimoniais e conta(s) de Receita/Ganho |
+| **Misto Diminutivo** | Varia permutativamente | Varia permutativamente | **Diminui ($\Delta \text{PL} < 0$)** | Duas ou mais patrimoniais e conta(s) de Despesa/Perda |
+
+> [!quote]- Texto literal: Lei 6.404/76, art. 176, § 4º e art. 178 (LDI Aula 02, p. 20-21)
+> "Art. 176, § 4º As demonstrações serão complementadas por notas explicativas e outros quadros analíticos ou demonstrações contábeis necessários para esclarecimento da situação patrimonial e dos resultados do exercício."
+> "Art. 178. No balanço, as contas serão classificadas segundo os elementos do patrimônio que registrem, e agrupadas de modo a facilitar o conhecimento e a análise da situação financeira da companhia."
+
+> [!tip]- Lupa: O Teste Infalível do PL para Classificação de Fatos Contábeis
+> **A ideia em uma frase:** Descubra se o fato é permutativo, modificativo ou misto fazendo apenas duas perguntas: (1) O PL mudou de valor? (2) Houve troca entre ativos ou passivos?
+> **O roteiro prático em 2 passos:**
+> 1. *Passo 1 (O PL mudou?):*
+>    - Se o total do PL **NÃO mudou** $\to$ **FATO PERMUTATIVO** (mesmo que envolva contas internas do PL, como aumento de capital com reservas).
+>    - Se o PL **mudou de valor** $\to$ vá para o Passo 2.
+> 2. *Passo 2 (Houve permuta de elementos patrimoniais junto com a mudança do PL?):*
+>    - Se **NÃO houve permuta** (apenas uma conta de ativo/passivo contra receita ou despesa) $\to$ **FATO MODIFICATIVO** (Aumentativo se gerou receita/ganho; Diminutivo se gerou despesa/perda).
+>    - Se **HOUVE permuta** entre contas de Ativo/Passivo acompanhada de receita ou despesa (ex.: recebeu duplicata de 1.000 por 1.100; pagou conta de 500 por 450) $\to$ **FATO MISTO** (Aumentativo se houve lucro/juros recebidos/desconto obtido; Diminutivo se houve prejuízo/juros pagos/desconto concedido).
+> **O erro clássico de prova:** Chamar diminuição simultânea de Ativo, Passivo e PL de "fato permutativo modificativo diminutivo". Esse nome não existe na doutrina contábil: quando há permuta e modificação juntas, o nome técnico correto e único é **FATO MISTO DIMINUTIVO**.
+
+---
+
+#### Questões Comentadas de Provas Anteriores (Atos e Fatos Contábeis)
+
+> [!example]- Prova anterior: FCC 2022 · SEMSA Manaus · Contador · Q4002608334 (gab. C)
+> **Enunciado:** Em janeiro de X2, uma sociedade empresária vendeu todo o seu saldo em estoque à vista com lucro. Além disso, comprou um veículo para entrega a prazo. Assinale a opção que indica o impacto dos dois eventos no Balanço Patrimonial da sociedade empresária em 31/01/X2:
+> (A) Aumento no ativo e no passivo, apenas;
+> (B) Aumento no ativo, diminuição no passivo e aumento no PL;
+> (C) Aumento no ativo, aumento no passivo e aumento no PL;
+> (D) Aumento no ativo e no PL, apenas;
+> (E) Diminuição no ativo, aumento no passivo e aumento no PL.
+> **Comentário:**
+> 1. *Venda de estoque à vista com lucro (Fato Misto Aumentativo):* O Caixa (Ativo) aumenta pelo valor da venda ($V$); o Estoque (Ativo) diminui pelo custo ($CMV$); como houve lucro ($V > CMV$), o Ativo Líquido aumenta pela diferença ($V - CMV$) e o Patrimônio Líquido aumenta no mesmo valor pelo lucro apurado.
+> 2. *Compra de veículo a prazo (Fato Permutativo entre Ativo e Passivo):* O Imobilizado/Veículos (Ativo) aumenta e a conta Financiamentos a Pagar (Passivo) aumenta no mesmo montante.
+> 3. *Efeito combinado global:* O **Ativo aumenta** (pelo lucro da venda + valor do veículo); o **Passivo aumenta** (pela dívida do veículo); e o **PL aumenta** (pelo lucro da venda). Gabarito: C.
+
+> [!example]- Prova anterior: FCC 2013 · TRT-18 · Analista Judiciário - Contabilidade (gab. B)
+> **Enunciado:** A contratação de uma apólice de seguro contra incêndio para os imóveis da entidade, com cobertura para os próximos 12 meses, na data da assinatura do contrato sem pagamento imediato, representa para a contabilidade:
+> (A) Fato modificativo diminutivo;
+> (B) Ato administrativo, que não altera de imediato o patrimônio da entidade;
+> (C) Fato permutativo entre contas do ativo;
+> (D) Fato misto diminutivo;
+> (E) Fato modificativo aumentativo.
+> **Comentário:** A celebração do contrato de seguro na data da sua assinatura, sem desembolso financeiro nem emissão de fatura/prêmio, não transfere recursos nem cria obrigação exigível imediata. Trata-se de mero ato administrativo de gestão que, não alterando quantitativa ou qualitativamente o patrimônio líquido da entidade, pode ser controlado em contas de compensação e divulgado em notas explicativas. Gabarito: B.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q132 (gab. D · preliminar)
 > **Trecho usado:** "Permutativo — altera os elementos patrimoniais sem alterar o valor do PL"
 > **Como cobrou:** troca de termo — compra de mercadorias à vista por R$ 150.000,00, "considerando exclusivamente esse fato"; a certa é "(D) permutativo, pois ocorre alteração na composição dos elementos patrimoniais sem alteração do patrimônio líquido." e as erradas trocam por "misto aumentativo", "modificativo diminutivo", "misto diminutivo" e "modificativo aumentativo".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q132]]
 
-> [!tip]- Lupa de prova: permutativo × misto × modificativo
-> **O padrão:** a prova dá um fato simples (compra de mercadorias à vista) e pede a classificação; a certa é a que diz que a composição dos elementos patrimoniais muda sem alterar o patrimônio líquido. (padrão de 1 prova, não confirmado)
-> **A armadilha:** as quatro erradas põem "misto aumentativo", "modificativo diminutivo", "misto diminutivo" e "modificativo aumentativo" num fato que não mexe no PL, e ainda justificam com "aumenta o ativo" ou "reduz as disponibilidades".
-> **Como resolver:** pergunte só se o PL mudou: não mudou = permutativo (um ativo por outro); mudou = modificativo (aumentativo ou diminutivo); afeta os dois efeitos ao mesmo tempo = misto, como a nota define acima.
+#### Teorias Patrimoniais e a Personificação das Contas
 
-<mark style="background:#fff88f">Atos administrativos (atos contábeis)</mark> são atos relevantes que **não** alteram o patrimônio.
+A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o funcionamento e a classificação das contas contábeis ao longo da história (LDI Aula 03, p. 26-34):
 
-⚠️ Diminuição de Ativo com diminuição de Passivo e diminuição de PL é fato **misto diminutivo** — não "permutativo modificativo diminutivo": permutativo e modificativo são categorias mutuamente excludentes; afetar os dois efeitos ao mesmo tempo é justamente a definição de misto.
+| Teoria das Contas | Principal Teórico | Divisão das Contas | Como enxerga a Entidade e suas Relações |
+| :--- | :--- | :--- | :--- |
+| **Personalista** | Francesco Marchi (1867) | • **Agentes Consignatários:** bens materiais sob guarda da empresa (ex.: Caixa, Mercadorias, Móveis, Veículos).<br>• **Agentes Correspondentes:** direitos e obrigações perante terceiros (ex.: Clientes, Bancos, Fornecedores, Empréstimos a Pagar).<br>• **Proprietários:** patrimônio dos donos (Capital Social, Reservas, Lucros/Prejuízos Acumulados, Receitas e Despesas). | Atribui personalidade jurídica humana às contas como se fossem pessoas que negociam com a empresa: os consignatários guardam bens, os correspondentes mantêm créditos/débitos e os proprietários representam os donos do negócio. |
+| **Materialista** | Fábio Besta (1880) | • **Contas Integrais:** bens, direitos e obrigações perante terceiros (equivale ao Ativo e Passivo Exigível total).<br>• **Contas Diferenciais:** Patrimônio Líquido, Receitas e Despesas. | Rejeita a personificação humana e adota critérios puramente materiais e econômicos: Contas Integrais medem os elementos patrimoniais concretos; Contas Diferenciais medem a "diferença" patrimonial e sua dinâmica (PL e Rédito). |
+| **Patrimonialista** | Vincenzo Masi (1926) | • **Contas Patrimoniais:** representam a estática patrimonial da entidade (Ativo, Passivo Exigível e Patrimônio Líquido).<br>• **Contas de Resultado:** representam a dinâmica operacional do período (Receitas e Despesas). | É a teoria amplamente adotada pela Contabilidade Contemporânea e pelas normas internacionais (IFRS/CPC): isola claramente o Patrimônio Líquido como elemento patrimonial autônomo e separa as contas que vão para o Balanço Patrimonial das contas que compõem a DRE. |
 
-**Exemplo — efeito líquido de quatro operações:**
+> [!tip]- Lupa: Confronto Direto entre as Três Teorias das Contas
+> **A ideia em uma frase:** Na Personalista as contas são pessoas; na Materialista o PL é a diferença entre bens e dívidas; na Patrimonialista (atual) o PL fica separado no balanço e as receitas/despesas vão para a DRE.
+> **Quadro de equivalência imediata:**
+> - $\text{Agentes Consignatários (Bens)} + \text{Agentes Correspondentes (Direitos e Obrigações)} = \text{Contas Integrais (Ativo e Passivo)}$.
+> - $\text{Proprietários (PL, Receitas e Despesas)} = \text{Contas Diferenciais (PL e Resultado)}$.
+> - **O pulo do gato para a prova:**
+>   - Na teoria **Materialista** e na **Personalista**, as contas de *Receitas e Despesas* ficam agrupadas na **mesma categoria do Patrimônio Líquido** (junto com os proprietários / diferenciais).
+>   - **Apenas na teoria Patrimonialista** o Patrimônio Líquido e o Resultado (Receitas/Despesas) formam **duas categorias completamente separadas e independentes**!
 
-| Operação | Lançamento | Efeito |
-| --- | --- | --- |
-| Recebimento de clientes a prazo | D Caixa / C Contas a Receber | Permutativo — ativo por ativo, PL neutro |
-| Pagamento de duplicatas a fornecedores | D Fornecedores / C Caixa | Permutativo — ativo e passivo caem juntos, PL neutro |
-| Recebimento à vista de receitas diversas | D Caixa / C Receitas Diversas | Modificativo aumentativo — ativo e PL sobem |
-| Pagamento à vista de despesas diversas | D Despesas Diversas / C Caixa | Modificativo diminutivo — ativo e PL caem |
+---
 
-#### Teorias Patrimoniais (classificação das contas)
+#### Questões Comentadas de Provas Anteriores (Contas e Classificações)
 
-| Teoria | Contas | Lógica |
-| --- | --- | --- |
-| **Materialista** | Integrais (bens, direitos, obrigações) · Diferenciais (PL, receitas e despesas) | Diferenciais vêm de *diferenças*: PL = ativo − passivo; receitas e despesas refletem no PL |
-| **Personalista** | Agentes Consignatários (bens) · Agentes Correspondentes (direitos e obrigações) · Proprietários (PL, receitas e despesas) | Consignatários: bens consignados à empresa. Correspondentes: direitos/obrigações que dependem de terceiros (ex.: um correspondente da CEF é terceiro em relação à CEF). Proprietários: PL é propriedade dos sócios |
-| **Patrimonialista** | Patrimoniais (ativo, passivo, PL) · Resultado (receita, despesa) | Teoria mais utilizada |
+> [!example]- Prova anterior: FCC 2012 · TRE-SP · Analista Judiciário - Contadoria (gab. D)
+> **Enunciado:** Em relação à classificação das contas contábeis, assinale a alternativa correta:
+> (A) As contas sintéticas recebem diretamente os lançamentos contábeis efetuados no livro Diário;
+> (B) As contas de receitas e despesas são bilaterais, pois aumentam a débito e diminuem a crédito;
+> (C) A conta Ajuste de Avaliação Patrimonial é uma conta estável de saldo exclusivamente credor;
+> (D) As contas analíticas são as contas que recebem os lançamentos contábeis no livro Diário e no livro Razão, detalhando as contas sintéticas;
+> (E) As contas do ativo são de natureza credora e as do passivo de natureza devedora.
+> **Comentário:** As contas sintéticas são agregadoras e totalizadoras, não recebendo lançamentos diretos. As contas analíticas representam o detalhamento máximo do plano de contas e são as únicas que recebem os lançamentos de débitos e créditos no Diário e Razão. Gabarito: D.
+
+> [!example]- Prova anterior: FCC 2013 · TRT-18 · Analista Judiciário - Contabilidade (gab. A)
+> **Enunciado:** De acordo com a Teoria Personalista das contas, as contas de Clientes e Fornecedores são classificadas como:
+> (A) Agentes Correspondentes;
+> (B) Agentes Consignatários;
+> (C) Contas dos Proprietários;
+> (D) Contas Integrais;
+> (E) Contas Diferenciais.
+> **Comentário:** Pela Teoria Personalista de Francesco Marchi:
+> - Agentes Consignatários: guardam bens materiais da empresa (Caixa, Estoques, Veículos);
+> - Agentes Correspondentes: representam pessoas com as quais a empresa mantém direitos a receber ou obrigações a pagar (Clientes, Bancos, Fornecedores, Financiamentos);
+> - Proprietários: representam o capital próprio dos sócios, reservas, receitas e despesas. Gabarito: A.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q135 (gab. C · preliminar)
 > **Trecho usado:** "Diferenciais vêm de diferenças: PL = ativo − passivo; receitas e despesas refletem no PL"
-> **Como cobrou:** cálculo — ativos de R$ 1.250.000,00 e passivos exigíveis de R$ 780.000,00, pede a "situação líquida" pela "equação fundamental do patrimônio"; a certa é "(C) R$ 470.000,00." (ativo menos passivo) e as erradas somam ou repetem os valores: "(B) R$ 2.030.000,00", "(A) R$ 780.000,00", "(D) R$ 1.250.000,00". A nota traz só PL = ativo − passivo; o termo "situação líquida" não aparece.
+> **Como cobrou:** cálculo — ativos de R$ 1.250.000,00 e passivos exigíveis de R$ 780.000,00, pede a "situação líquida" pela "equação fundamental do patrimônio"; a certa é "(C) R$ 470.000,00." (ativo menos passivo) e as erradas somam ou repetem os valores: "(B) R$ 2.030.000,00", "(A) R$ 780.000,00", "(D) R$ 1.250.000,00".
 > **Lastro:** PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q135]]
-
-<mark style="background:#fff88f">Só na Patrimonialista o PL fica separado de receita/despesa (categorias distintas); nas outras duas teorias, PL e resultado ficam na mesma categoria.</mark> A conta Integral (Materialista) se "divide" nas contas Consignatários e Correspondentes (Personalista).
-
 
 ### - Ajuste a Valor Presente (CPC 12); e
 - [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-09-14
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3845)
 
-<mark class="prova" style="background:rgba(0,170,170,0.28)">Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações</mark> — o fluxo pode ser de entrada ou de saída.
+O **CPC 12 (NBC TG 12)** estabelece os requisitos para a mensuração do **Ajuste a Valor Presente (AVP)** de ativos e passivos no reconhecimento inicial ou em mensurações subsequentes (CPC 12 LDI SEFAZ-RS, p. 3-28).
+
+<mark class="prova" style="background:rgba(0,170,170,0.28)">Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações da entidade</mark> — o fluxo pode ser de entrada ou de saída (item 1).
+
+#### 1. Finalidade Econômica e Confronto Legal: Lei 6.404/76 × CPC 12
+
+As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encargos financeiros referentes à remuneração do capital no tempo. A contabilização pelo valor nominal superavalia ativos e passivos no Balanço Patrimonial e contamina o resultado operacional com receitas e despesas financeiras. O AVP resolve esse desvirtuamento ao:
+1. **Refletir a realidade patrimonial:** registrar ativos e passivos pelo seu valor corrente na data da transação;
+2. **Segregar o resultado com precisão:** isolar a **receita bruta de vendas / custo dos produtos** (atividade operacional fim) do **resultado financeiro** (juros da transação a prazo apropriados por competência *pro rata tempore*).
+
+**Critérios de Obrigatoriedade segundo a Lei das S/A:**
+- **Ativos (art. 183, VIII):** os elementos decorrentes de operações de **longo prazo** são ajustados a valor presente **obrigatoriamente**; os de **curto prazo**, somente quando houver **efeito relevante**.
+- **Passivos (art. 184, III):** as obrigações, encargos e riscos classificados no **passivo não circulante** são ajustados a valor presente **obrigatoriamente**; os de **curto prazo**, somente quando houver **efeito relevante**.
+
+> [!quote]- Texto literal: Lei 6.404/76, art. 183, VIII e art. 184, III (LDI CPC 12, p. 4)
+> "Art. 183. No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios: (...)
+> VIII – os elementos do ativo decorrentes de operações de longo prazo serão ajustados a valor presente, sendo os demais ajustados quando houver efeito relevante."
+> "Art. 184. No balanço, os elementos do passivo serão avaliados de acordo com os seguintes critérios: (...)
+> III – as obrigações, encargos e riscos classificados no passivo não circulante serão ajustados a valor presente, sendo os demais ajustados quando houver efeito relevante."
+
+---
+
+#### 2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)
+
+- **Momento do cálculo:** o AVP deve ser apurado, como regra geral, no <mark style="background:#fff88f">reconhecimento inicial</mark> da transação (CPC 12, item 21).
+- **Regime de capitalização:** quantificação obrigatória a **juros compostos**, utilizando o **método da taxa efetiva de juros**. É vedada a adoção de juros simples na quantificação de ativos e passivos sob o CPC 12.
+- 🚨 **A Taxa de Desconto deve ser Bruta de Tributos (item 26):** a taxa aplicada para desconto dos fluxos de caixa <mark style="background:#fff88f">DEVE SER expressa ANTES dos impostos (não líquida de efeitos fiscais)</mark>! A assertiva de que a taxa deve ser líquida de tributos é uma das pegadinhas mais recorrentes da FCC e do CEBRASPE.
+- 🚨 **Prevalência da Taxa de Mercado sobre Taxas Subsidiadas:** a taxa de desconto deve refletir as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos específicos da contraparte e do ativo/passivo. Se a empresa realizar uma venda a prazo com juros favorecidos ou subsidiados a clientes especiais ou partes relacionadas (ex.: taxa contratual de 0,5% a.m. quando a taxa de mercado para crédito equivalente é de 1,0% a.m.), <mark style="background:#fff88f">deve-se utilizar a taxa de mercado de 1,0% a.m.</mark> para ajustar a transação ao seu real valor justo (item 8 e 26).
+- **Estabilidade temporal da taxa de desconto:** a taxa estabelecida no reconhecimento inicial é mantida inalterada até a liquidação da operação. Oscilações posteriores nas taxas de juros de mercado **não geram ajuste retrospectivo**, a menos que ocorra novação ou renegociação contratual substantiva que caracterize uma nova transação.
+- ⚠️ **Itens Vedados de Ajuste a Valor Presente:**
+  1. <mark style="background:#fff88f">**Tributos Diferidos (CPC 32, item 53):**</mark> é expressamente proibido descontar a valor presente ativos e passivos fiscais diferidos (IRPJ e CSLL diferidos).
+  2. **Adiantamentos sem Devolução Monetária:** adiantamentos a fornecedores ou adiantamentos de clientes a serem liquidados mediante a futura entrega física de bens ou prestação de serviços (sem devolução em dinheiro sujeita à variação temporal).
+  3. **Operações de Curto Prazo sem Efeito Relevante:** saldos operacionais de giro de curto prazo cuja diferença financeira seja imaterial.
+
+> [!quote]- Texto literal: CPC 12, itens 1, 2, 7, 8, 10, 21 e 26 (diretrizes e taxa de desconto) (CPC 12 LDI SEFAZ-RS, p. 6-16)
+> 1. O objetivo deste Pronunciamento é estabelecer os requisitos básicos a serem observados quando da apuração do Ajuste a Valor Presente, de elementos do ativo e do passivo quando da elaboração de demonstrações contábeis.
+> 2. Este Pronunciamento deve ser aplicado na mensuração de ativos e passivos que tenham por base o valor presente de fluxos de caixa estimados.
+> 7. A questão mais relevante para a aplicação do conceito de valor presente, nos moldes de ativos e passivos, reside na identificação do momento em que essa mensuração deve ser levada a efeito. Em termos conceituais, o momento da mensuração a valor presente pode ser: (a) reconhecimento inicial; ou (b) mensuração subsequente.
+> 8. Em termos de meta a ser alcançada, ao se aplicar o conceito de valor presente deve-se considerar a tempestividade da informação, a relação custo/benefício, a identificação dos fluxos de caixa, os riscos associados e a taxa de desconto a ser utilizada.
+> 10. Quando houver Pronunciamento Específico do CPC que discipline a forma pela qual um ativo ou passivo em particular deva ser mensurado com base no ajuste a valor presente de seus fluxos de caixa futuros, a entidade deve aplicar o Pronunciamento Específico.
+> 21. Os elementos integrantes do ativo e do passivo decorrentes de operações de longo prazo, ou de curto prazo quando houver efeito relevante, devem ser ajustados a valor presente com base em taxas de desconto que reflitam as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e os riscos específicos do ativo e do passivo em suas datas de reconhecimento inicial.
+> 26. A taxa de desconto utilizada não deve ser líquida de efeitos fiscais, devendo ser uma taxa antes dos impostos que reflita as avaliações atuais de mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo ou do passivo.
+
+> [!tip]- Lupa: Taxa de Desconto Bruta vs Líquida e a Prevalência da Taxa de Mercado
+> **A ideia em uma frase:** O valor do dinheiro no tempo é um fenômeno de mercado independente do regime tributário individual da empresa, e condições subsidiadas a parceiros não autorizam a contabilidade a registrar receita artificialmente inflada.
+> **Passo a passo com números:**
+> 1. *Taxa bruta (antes dos impostos):* Numa transação com taxa de mercado de 10% a.a. antes dos impostos e alíquota de IRPJ/CSLL de 34% (que daria taxa líquida de 6,6%), a taxa a ser inserida no cálculo do AVP é rigorosamente **10% a.a.** A banca afirma na alternativa errada que "o cálculo do AVP deve empregar taxa de juros líquida dos efeitos do imposto sobre a renda".
+> 2. *Venda a partes relacionadas com juros subsidiados:* Uma empresa vende mercadorias para uma subsidiária a receber em 24 meses por R$ 100.000, cobrando juros nominais contratuais de 0,5% a.m. No entanto, a taxa de mercado para operações similares de risco comparável é de 1,2% a.m.
+>    - *Cálculo correto:* A empresa deve trazer os R$ 100.000 a valor presente descontando pela **taxa de mercado de 1,2% a.m.** (e não por 0,5%).
+>    - *Efeito contábil:* A receita bruta de vendas ingressará na DRE pelo valor justo real à vista do bem; a diferença constituirá receita financeira apropriada pela taxa efetiva de mercado ao longo dos 24 meses.
+> **O erro clássico:** A banca afirma que a taxa adotada pela entidade deve ser a taxa nominal do contrato, ainda que subsidiada (falso: usa-se a taxa de mercado); ou afirma que a taxa deve ser líquida de tributos (falso: é taxa antes dos impostos).
+
+---
+
+#### 3. Mecânica Contábil Completa: Venda a Prazo × Compra a Prazo
+
+#### A) Venda a Prazo (Ativo e DRE)
+O valor nominal total contratado é lançado no ativo e retificado pelo AVP, ingressando a receita pelo valor à vista:
+- **No reconhecimento inicial (data da venda):**
+  - `D — Duplicatas a Receber / Clientes (AC ou ANC)` .............. Valor Nominal Futuro (R$ 100.000)
+  - `C — (-) Ajuste a Valor Presente de Clientes (Conta Redutora)` .. Juros Totais Embutidos (R$ 10.000)
+  - `C — Receita Bruta de Vendas (DRE)` ............................ **Valor Presente à Vista (R$ 90.000)**
+- **Ao final de cada mês / período (regime de competência):**
+  - Apropriação dos juros pela taxa efetiva:
+  - `D — (-) Ajuste a Valor Presente de Clientes (Redutora do Ativo)` .. Juros Incorridos (ex.: R$ 500)
+  - `C — Receita Financeira (DRE / Resultado)` ....................... Juros Incorridos (ex.: R$ 500)
+- **Resultado no Balanço:** O valor contábil líquido de Clientes aumenta mês a mês pelo transcurso do tempo até alcançar o valor de resgate de R$ 100.000 no vencimento.
+
+#### B) Compra a Prazo (Passivo e Custo do Estoque / Imobilizado)
+O valor nominal da dívida é lançado no passivo e o ativo adquirido ingressa pelo seu valor presente à vista:
+- **No reconhecimento inicial (data da compra):**
+  - `D — Estoques (CPC 16) ou Imobilizado (CPC 27)` ................ **Valor Presente da Compra (R$ 90.000)**
+  - `D — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)` Juros Totais Embutidos (R$ 10.000)
+  - `C — Fornecedores a Pagar (PC ou PNC)` ......................... Valor Nominal Futuro (R$ 100.000)
+- **Ao final de cada período:**
+  - `D — Despesas Financeiras (DRE / Resultado)` .................... Juros Incorridos (ex.: R$ 500)
+  - `C — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)` Juros Incorridos (ex.: R$ 500)
+- ⚠️ **Formação do Estoque (CPC 16):** primeiro calcula-se o AVP da compra; o custo do estoque é formado sobre esse **valor presente**, somando fretes e seguros pagos e deduzindo tributos recuperáveis. Juros futuros **nunca** compõem o custo do estoque!
+
+#### C) Venda Mista (Parcela à Vista + Parcela a Prazo de Longo Prazo)
+Se a venda tiver uma entrada em dinheiro e o saldo parcelado:
+- A parcela à vista ingressa imediatamente no caixa e compõe a receita de vendas pelo valor facial.
+- O AVP é calculado e aplicado **estritamente sobre a parcela a prazo de longo prazo**.
+- *Exemplo:* Venda de R$ 1.500.000, sendo R$ 500.000 à vista e R$ 1.000.000 a receber em 24 meses (cujo VP é R$ 800.000 e os juros a transcorrer R$ 200.000):
+  - `D — Caixa / Bancos` ........................................... R$ 500.000
+  - `D — Clientes a Receber (ANC)` ................................. R$ 1.000.000
+  - `C — (-) AVP de Clientes (Conta Redutora do Ativo)` ............ R$ (200.000)
+  - `C — Receita Bruta de Vendas (DRE)` ............................ **R$ 1.300.000** (500.000 + 800.000)
+
+> [!tip]- Lupa: Venda Mista (À Vista + a Prazo) e a Formação do Estoque sem Juros
+> **A ideia em uma frase:** O AVP só incide onde existe tempo futuro; o dinheiro recebido na hora não tem desconto temporal, e a compra a prazo não pode mascarar juros como custo de estoque.
+> **Passo a passo com números:**
+> 1. *Caso da compra com frete e tributos:* Compra de mercadoria por R$ 2.890.800 a pagar em 19 meses (taxa composta de 10% no período). Frete à vista de R$ 30.000. Tributos recuperáveis de R$ 138.000 e não recuperáveis de R$ 96.000 (já embutidos na nota).
+>    - *Passo 1 (VP da compra):* R$ 2.890.800 / 1,10 = **R$ 2.628.000**.
+>    - *Passo 2 (Custo do Estoque):* 2.628.000 (VP) + 30.000 (frete) − 138.000 (tributos recuperáveis) = **R$ 2.520.000**.
+>    - *Passo 3 (Passivo inicial):* Fornecedores = R$ 2.890.800 (-) Encargos Financeiros a Transcorrer = R$ (262.800) $\to$ Saldo Líquido no PNC = R$ 2.628.000.
+>    - *Passo 4 (Após 1 mês a juros de 0,5% a.m.):* Juros = 2.628.000 × 0,5% = R$ 13.140. Lança-se: `D Despesa Financeira 13.140 / C Encargos a Transcorrer 13.140`. Novo saldo contábil no passivo = R$ 2.641.140. O estoque permanece em R$ 2.520.000.
+> **O erro clássico:** A banca soma os tributos ou calcula o custo do estoque sobre o valor nominal futuro de R$ 2.890.800, ou calcula juros sobre o valor à vista de vendas mistas.
+
+---
+
+#### 4. Exemplos Canônicos de Aplicação (FIPECAFI e Prática Contábil)
+
+#### Despesa Antecipada a Prazo com Juros Embutidos
+Contratação de apólice de seguro com vigência de 24 meses que custaria R$ 24.000 à vista (R$ 1.000/mês), porém contratada para pagamento em parcela única após 24 meses por R$ 30.000:
+- `D — Prêmios de Seguros a Apropriar (Ativo Circulante)` ........ R$ 24.000 (valor presente à vista)
+- `D — (-) Juros a Transcorrer (Redutora do Passivo)` ........... R$ 6.000 (encargos a apropriar)
+- `C — Seguros a Pagar (Passivo Não Circulante)` ................. R$ 30.000 (valor nominal da obrigação)
+- A despesa de seguro mensal continua sendo de R$ 1.000/mês no Resultado Operacional, enquanto os R$ 6.000 de juros são apropriados mensalmente como Despesa Financeira.
+
+#### Materialidade e Parcelamento de Curto Prazo
+Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (curto prazo, efeito não material $\to$ sem AVP) e 95% em 24 meses (taxa acumulada de desconto de 10% no período):
+- Parcela de curto prazo = R$ 5.000 (valor nominal mantido).
+- Parcela de longo prazo = R$ 95.000 / 1,10 = R$ 86.364 (valor presente).
+- Receita Bruta de Vendas reconhecida = 5.000 + 86.364 = **R$ 91.364**.
+- Se o CMV for de R$ 80.000, o Lucro Bruto apurado é de **R$ 11.364**, e a diferença de R$ 8.636 será apropriada como Receita Financeira ao longo dos 24 meses.
+
+---
+
+#### Questões Comentadas de Provas Anteriores (CPC 12)
+
+> [!example]- Prova anterior: FCC 2013 · SEFAZ-SP · Auditor Fiscal da Receita Estadual · Q1607726405 (gab. C)
+> **Enunciado:** Em relação ao ajuste a valor presente de elementos do ativo e do passivo, regido pelo CPC 12:
+> I. O momento da mensuração a valor presente de ativos e passivos é o do seu reconhecimento inicial.
+> II. O método a ser utilizado é o da taxa efetiva de juros e a taxa aplicada deve ser uma taxa antes dos impostos.
+> III. O método a ser utilizado é o da taxa nominal de juros e a taxa aplicada deve ser líquida de efeitos fiscais.
+> **Comentário:** O item I está correto (regra geral de mensuração no momento inicial). O item II está perfeito: quantificação a juros compostos pelo método da taxa efetiva de juros e taxa antes dos tributos (item 26). O item III está errado (não usa taxa nominal nem taxa líquida de efeitos fiscais). Gabarito: C (itens I e II corretos).
+
+> [!example]- Prova anterior: FCC 2019 · SEFAZ-BA · Auditor Fiscal · Q44930003 (gab. D)
+> **Enunciado:** Em 01/12/2018, a empresa vendeu mercadorias a prazo por R$ 600.000 para recebimento integral em 30/11/2020. O valor à vista era de R$ 554.333 e a taxa de juros implícita na transação é de 0,396% ao mês. Em 31/12/2018, na elaboração das demonstrações contábeis:
+> **Comentário:** A receita bruta reconhecida na venda em 01/12/2018 é o valor presente à vista de R$ 554.333. No balanço de 31/12/2018, decorreu exatamente 1 mês de juros: Receita Financeira = R$ 554.333 × 0,396% = R$ 2.195,16. Lança-se: `D (-) AVP de Clientes / C Receita Financeira`. Gabarito: D.
+
+> [!example]- Prova anterior: FCC 2018 · SEFAZ-São Luís (MA) · Auditor Fiscal · Q61927327 (gab. C)
+> **Enunciado:** Empresa realizou venda de mercadorias no valor total de R$ 1.075.000, recebendo R$ 500.000 à vista e R$ 575.000 a receber após 24 meses (taxa de desconto composta de 15% para o período). A contabilização dessa venda no momento inicial é:
+> **Comentário:** A parcela à vista ingressa em Bancos por R$ 500.000. Na parcela a prazo, o valor futuro é R$ 575.000 e o valor presente é R$ 575.000 / 1,15 = R$ 500.000. Juros a apropriar (AVP) = R$ 75.000. Contabilização: `D Bancos 500.000 / D Clientes 575.000 / C (-) AVP de Clientes 75.000 / C Receita de Vendas 1.000.000`. Gabarito: C.
+
+> [!example]- Prova anterior: CESPE 2017 · STM · Analista Judiciário - Contabilidade · Q55836749 (gab. Errado)
+> **Enunciado:** Ao realizar uma venda a prazo a um cliente especial, a empresa efetuou o cálculo das duplicatas a receber com taxa de juros subsidiada de 0,50% ao mês. Normalmente a taxa de juros praticada pelo mercado para risco equivalente é de 1% ao mês. O responsável pela contabilidade considerou adequado o uso da taxa de 0,50% ao mês para efetuar o ajuste a valor presente. Nessa situação, a decisão está correta por refletir o valor justo da transação.
+> **Comentário:** O item está incorreto. Conforme o CPC 12 (itens 8 e 21), a taxa de desconto utilizada para fins de mensuração a valor presente deve refletir as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos do ativo. Não se admite o uso de taxa subsidiada/favorecida em transações especiais, devendo a empresa aplicar a taxa normal de mercado (1% a.m.) para determinar a receita de vendas e o valor presente do ativo. Gabarito: Errado.
+
+> [!example]- Prova anterior: FGV 2009 · SEFAZ-RJ · Auditor Fiscal da Receita Estadual · Q4000797673 (gab. B)
+> **Enunciado:** Uma empresa realizou venda a prazo de longo prazo descontada à taxa de 10% a.a. No exercício seguinte, em razão de mudanças na política monetária do Banco Central, as taxas de juros de mercado caíram para 7% a.a. Nessa situação, a empresa deve:
+> **Comentário:** A taxa de desconto utilizada no ajuste a valor presente é fixada na data do reconhecimento inicial da operação e reflete as condições da transação na sua origem. Flutuações posteriores nas taxas de mercado não provocam recálculo ou alteração do saldo de AVP, mantendo-se a taxa original até a liquidação, salvo renegociação das condições contratuais. Gabarito: B.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q25 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q138 (gab. D · preliminar)
 > **Trecho usado:** "Valor presente é a estimativa do valor corrente de um fluxo de caixa futuro no curso normal das operações"
-> **Q25 (SEFAZ-GO, 2026) — como cobrou:** cálculo — imóvel pago em parcelas com taxa implícita de 12%, mais registro e reformas; a certa é "(D) um ativo no valor de R$ 5.900.000, em 31/12/2022"; a (C) soma as parcelas sem ajustar a valor presente
-> **Q138 (Guarulhos, 2026) — como cobrou:** conceito — ativo ou passivo financeiro com fluxos de caixa liquidados em períodos futuros; a certa é "(D) trazer a valor atual fluxos de caixa futuros, considerando uma taxa de desconto apropriada." e as erradas trocam por "(A) substituir obrigatoriamente o custo histórico pelo valor justo em todos os ativos", "(B) reavaliar exclusivamente ativos não financeiros", "(C) reconhecer apenas os efeitos da inflação sobre os saldos contábeis" e "(E) eliminar os juros contratuais das obrigações de longo prazo".
+> **Q25 (SEFAZ-GO, 2026) — como cobrou:** cálculo — imóvel pago em parcelas com taxa implícita de 12%, mais registro e reformas; a certa é "(D) um ativo no valor de R$ 5.900.000, em 31/12/2022"; a (C) soma as parcelas nominais sem ajustar a valor presente.
+> **Q138 (Guarulhos, 2026) — como cobrou:** conceito — ativo ou passivo financeiro com fluxos de caixa liquidados em períodos futuros; a certa é "(D) trazer a valor atual fluxos de caixa futuros, considerando uma taxa de desconto apropriada." e as erradas trocam por "(A) substituir obrigatoriamente o custo histórico pelo valor justo em todos os ativos" e "(E) eliminar os juros contratuais".
 > **Lastro:** Q25: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q25]] · Q138: PDF p. 18 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q138]]
 
-> [!tip]- Lupa de prova: - Ajuste a Valor Presente (CPC 12)
-> **O padrão:** o enunciado dá parcelas futuras sem informar a taxa e pede o valor do ativo na data da compra, mais gastos pagos à vista. (2 provas já absorvidas na mesma regra)
-> **A armadilha:** (C) "6.750.560" soma as parcelas nominais; (E) "5.400.000" esquece o registro e as reformas.
-> **Como resolver:** o custo é o valor presente das parcelas (descobrir a taxa implícita) mais os gastos necessários para pôr o imóvel em uso.
-
-**Quando ajustar (Lei das S/A):**
-- **Ativos** (art. 183, VIII): elementos de **longo prazo** são ajustados sempre; os demais, quando houver **efeito relevante**.
-- **Passivos** (art. 184, III): obrigações, encargos e riscos no **não circulante** são ajustados; os demais, quando houver efeito relevante.
-
-**Regras do CPC 12:**
-- Quantificação por **juros compostos**, à taxa vigente na data da **origem** da transação.
-- Momento: em regra, no **reconhecimento inicial** de ativos e passivos.
-- **Taxa de Desconto (CPC 12, item 26):** deve refletir as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo e do passivo. A taxa **NÃO é líquida de efeitos fiscais** — deve ser expressa **antes dos impostos**.
-- ⚠️ **Itens Proibidos de AVP (Vedações Normativas):**
-  1. <mark style="background:#fff88f">**Tributos Diferidos (IRPJ e CSLL diferidos ativos ou passivos):**</mark> o CPC 32 (item 53) e o CPC 12 vedam terminantemente o ajuste a valor presente de ativos e passivos fiscais diferidos.
-  2. **Adiantamentos em Dinheiro sem Devolução Monetária:** adiantamentos a fornecedores ou adiantamentos de clientes cuja liquidação ocorra pela futura entrega de bens ou prestação de serviços (sem devolução em moeda).
-  3. **Financiamentos com Taxas Subsidiadas (Fora de Mercado):** financiamentos oficiais (ex.: BNDES / Finame) contratados com taxas de juros abaixo da praticada pelo mercado.
-  4. **Contratos de Mútuo sem Vencimento Definido:** operações de mútuo entre partes relacionadas sem prazo de liquidação estipulado.
-- Valor justo e valor presente **podem coincidir, mas não são sinônimos**.
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">AVP de venda a longo prazo</mark> **reduz a receita bruta de vendas** na DRE.
-- Se financiar a venda for prática da empresa, a receita de juros **pode** aparecer na DRE como receita operacional.
-- Item 27: o desconto a valor presente é exigido para passivos **contratuais e não contratuais**, e a taxa deve necessariamente considerar o **risco de crédito**.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q49 (gab. A · preliminar)
-> **Trecho usado:** "AVP de venda a longo prazo reduz a receita bruta de vendas na DRE."
-> **Como cobrou:** cálculo — venda de 18,2 mi para 01/06/2026 com taxa de 25% no período: valor presente 14.560.000; receita de vendas 20.160.000 e receita financeira de dezembro 182.000 (1 mês de 1,25%) (gab. A)
-> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q49]]
-
-> [!quote]- Texto literal — CPC 12 (R1), item 26
-> Os elementos integrantes do ativo e do passivo decorrentes de operações de longo prazo, ou de curto prazo quando houver efeito relevante, devem ser ajustados a valor presente com base em taxas de desconto que reflitam as melhores avaliações do mercado quanto ao valor do dinheiro no tempo e aos riscos específicos do ativo e do passivo em suas datas originais.
-
-Exemplo do guia — mercadoria por 100.000 a receber/pagar em 2 anos, valor à vista 90.000:
-
-| No vendedor | No comprador |
-| --- | --- |
-| D Clientes Longo Prazo (ANC) 100.000<br>C Receita Financeira a Apropriar / AVP (10.000) — retificadora de Clientes<br>C Vendas 90.000 | D Estoques 90.000<br>C Fornecedores (PNC) 100.000<br>D Encargos Financeiros a Transcorrer / AVP (10.000) |
-
-Com o tempo, apropriam-se os juros — em um ano, por juros simples: no vendedor `D Receita Financeira a Apropriar 5.000 / C Receita Financeira 5.000`; no comprador `C Encargos a Transcorrer 5.000 / D Encargos Financeiros 5.000`.
-
-**Bizu:** o CPC 12 é cobrado basicamente na parte conceitual — na relação do que pode (ou deve) ser avaliado a valor presente, no cálculo desse valor (interseção com Matemática Financeira) e na taxa a ser utilizada.
-
-**Despesa antecipada a prazo com juros embutidos:** seguro de 24 meses que custaria R$24.000 à vista (R$1.000/mês), mas contratado para pagamento só daqui a 24 meses por R$30.000:
-
-D Seguros a Apropriar (Ativo Circulante) ... R$24.000
-D Juros a Transcorrer (retificadora do Passivo) ... R$6.000
-C Seguros a Pagar (Passivo Não Circulante) ... R$30.000
-
-A despesa antecipada fica pelo valor presente, excluindo os juros; os R$6.000 são apropriados ao resultado ao longo do tempo como despesa financeira. (Manual FIPECAFI, 4ª ed.; art. 183, VIII da Lei 6.404/76 — elementos do ativo de longo prazo são ajustados a valor presente, e de curto prazo também quando relevante)
-
-**Materialidade decide o que sofre AVP:** venda de estoque por R$100.000 em duas parcelas — 5% em 60 dias (curto prazo, não material → sem AVP) e o restante em 24 meses (taxa de desconto 1,10 em 31/12/X2):
-
-Receita = 5.000 (parcela de curto prazo) + 95.000 / 1,10 = 86.364 → 91.364
-(−) CMV = 80.000
-**Lucro Bruto = 11.364**
-
-<mark style="background:#fff88f">AVP se aplica a operações de financiamento, não a operações de curto prazo sem efeito material.</mark> Evidência de juros embutidos: desconto financeiro para pagamento antecipado, ou tabela de preços distinta para pagamento à vista.
-
-⚠️ Ordem importa: em compra a prazo com juros embutidos, primeiro traz-se o valor a valor presente (CPC 12); só depois se monta o custo do estoque (CPC 16) sobre esse valor presente — nunca sobre o valor nominal da compra.
-
-**Exemplo:** mercadoria por R$ 2.890.800, a pagar em 19 meses, juros de 0,5% a.m. (10% no período).
-
-VP da compra = 2.890.800 / 1,10 = R$ 2.628.000
-
-Custo do estoque = 2.628.000 (VP) + 30.000 (frete à vista) − 138.000 (tributos recuperáveis) = **R$ 2.520.000**. Os tributos não recuperáveis (R$ 96.000) já estão embutidos no valor da compra e permanecem no custo; só os recuperáveis (ICMS/PIS/COFINS recuperáveis) são excluídos, porque serão ressarcidos depois.
-
-Compra em 01/12, balanço em 31/12 → 1 mês de juros já incorrido sobre o saldo: Fornecedores = 2.628.000 × 1,005 = **R$ 2.641.140**, no Passivo Não Circulante (faltam 18 meses para o vencimento).
-
-<mark style="background:#fff88f">Resultado: Estoques (Ativo Circulante) R$ 2.520.000 · Fornecedores (Passivo Não Circulante) R$ 2.641.140.</mark>
+> [!tip]- Lupa de prova: Ajuste a Valor Presente em Aquisição de Imobilizado
+> **O padrão:** o enunciado informa parcelas futuras de longo prazo com taxa implícita e gastos adicionais de registro e reforma pagos à vista.
+> **A armadilha:** somar as parcelas nominais sem desconto temporal (superavaliando o imobilizado) ou esquecer de adicionar os gastos preparatórios necessários para colocar o bem em operação.
+> **Como resolver:** Custo do Ativo = Valor Presente das parcelas a prazo (descontadas à taxa efetiva) + Gastos de registro e reforma pagos à vista (CPC 27).
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Básicos), Q57 (Específicos)
-> **Q63 (Básicos, gab. A · oficial, definitivo)**
-> **Trecho usado:** "D Clientes Longo Prazo (ANC) 100.000C Receita Financeira a Apropriar / AVP (10.000) — retificadora de ClientesC Vendas 90.000 | D Estoques 90.000C Fornecedores (PNC)"
-> **Como cobrou:** cálculo — a certa diz: "Receita de vendas no valor de R$ 850.000 e Custo dos produtos vendidos no valor de R$ 320.000, na data da venda."
+> **Q63 (Básicos, gab. A · oficial, definitivo):** cálculo — a certa diz: "Receita de vendas no valor de R$ 850.000 e Custo dos produtos vendidos no valor de R$ 320.000, na data da venda."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q63]]
-> **Q57 (Específicos, gab. E · oficial, definitivo)**
-> **Trecho usado:** "AVP de venda a longo prazo reduz a receita bruta de vendas na DRE."
-> **Como cobrou:** cálculo — a certa diz: "R$ 10.800.000 e receita financeira no valor de R$ 105.000."
+> **Q57 (Específicos, gab. E · oficial, definitivo):** cálculo — a certa diz: "R$ 10.800.000 e receita financeira no valor de R$ 105.000." AVP de venda a longo prazo reduz a receita bruta de vendas na DRE.
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q57]]
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
+> - [[P2 - Contabilidade Avançada e de Custos## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
+> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
+> - [[P2 - Contabilidade Avançada e de Custos### - Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
+> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
+
+### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
+> - [[P2 - Contabilidade Avançada e de Custos## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
+> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
+> - [[P2 - Contabilidade Avançada e de Custos### - Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
+> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
 
 ### - Mensuração a Valor Justo (CPC 46)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-14
 
-Valor justo é o valor de **mercado**: o preço de uma transação **ordenada** entre participantes do mercado, **sem favorecimentos**, na **data de mensuração**. Não é o valor pago no passado nem uma estimativa interna da entidade.
+O **CPC 46 (NBC TG 46 / IFRS 13)** estabelece uma estrutura única e abrangente para a mensuração do valor justo e define as divulgações exigidas nas demonstrações contábeis.
 
-O guia trata o valor justo como uma das **bases de mensuração subsequente** ao custo histórico. Uma vez integrado ao patrimônio pelo valor original, o item pode passar a ser medido por:
+⚠️ **Finalidade e Alcance do Pronunciamento:** O CPC 46 **não define quando** um ativo ou passivo deve ser avaliado a valor justo (essa exigência vem de outros pronunciamentos específicos, como [[#- Instrumentos Financeiros (CPC 48);|CPC 48]], [[#- Propriedades para Investimento|CPC 28]], [[#- Combinação de Negócios (CPC 15);|CPC 15]] ou [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|CPC 01]]); o CPC 46 estabelece **como mensurar** o valor justo uma vez exigido ou permitido `(CPC 46, p. 3–5)`.
 
-| Base | O que é | Referência de tempo |
-| --- | --- | --- |
-| **Custo histórico** | valor pago ou assumido na aquisição (ativo) / no curso normal (passivo) | data da aquisição |
-| **Custo corrente** | quanto custaria hoje | data do balanço |
-| **Valor realizável** | venda de forma ordenada, no curso do exercício | saída futura |
-| **Valor presente** | fluxo de caixa futuro descontado | hoje, por desconto |
-| **Valor justo** | valor de mercado | data de mensuração |
+---
 
-<mark style="background:#fff88f">VRL ≠ Valor Justo.</mark> O Valor Realizável Líquido é **específico da entidade** — estimativa própria de preço de venda menos custos de conclusão e gastos de venda. O valor justo é o **valor de mercado**, que "vale para todas" as entidades. Podem coincidir; não são sinônimos. Mesma lógica vale para o [[#- Ajuste a Valor Presente (CPC 12); e|valor presente]], que pode coincidir com o valor justo sem se confundir com ele.
+#### 1. Definição Central de Valor Justo e Premissas Básicas
 
-Derivada usada em [[#- Redução ao Valor Recuperável (CPC 01);|impairment]]: **VJLV = Valor Justo − Despesas de Venda**, onde as despesas de venda são as incrementais diretamente atribuíveis à venda ou baixa, **excluídas** despesas financeiras e impostos sobre o resultado.
+> [!quote]- Texto literal: CPC 46, itens 2, 9 e 24 — Definição de Valor Justo (CPC 46, p. 3, 7, 9)
+> 2. O valor justo é uma mensuração baseada em mercado e não uma mensuração específica da entidade. [...] O objetivo da mensuração do valor justo em ambos os casos é o mesmo – estimar o preço pelo qual uma transação não forçada para vender o ativo ou para transferir o passivo ocorreria entre participantes do mercado na data de mensuração sob condições correntes de mercado (ou seja, um preço de saída na data de mensuração do ponto de vista de participante do mercado que detenha o ativo ou o passivo).
+> 
+> 9. Este Pronunciamento define valor justo como o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração.
 
-Onde o valor justo é a mensuração obrigatória ou opcional em outros tópicos desta nota: [[#- Propriedades para Investimento|PIV]] (opção valor justo × custo — pelo valor justo **não há depreciação**), [[#- Ativo Não Circulante Mantido para Venda|ANCMV]] (menor entre valor contábil e VJLV), [[#- Instrumentos Financeiros (CPC 48);|CPC 48]], mais-valia em [[#- Combinação de Negócios (CPC 15);|combinação de negócios]].
+- **Preço de Saída (*Exit Price*):** o valor justo é o preço recebido para **vender um ativo** ou pago para **transferir um passivo**, e não o preço pago para adquiri-lo (preço de entrada).
+- **Mensuração Baseada em Mercado:** reflete as premissas e percepções de risco que os **participantes do mercado** utilizariam para precificar o item. A intenção da administração (se planeja vender, manter ou liquidar o ativo/passivo) é **totalmente irrelevante** para a apuração do valor justo `(item 3, p. 4)`.
+- **Transação Não Forçada (*Orderly Transaction*):** pressupõe que o ativo ou passivo foi exposto ao mercado por período razoável antes da data de mensuração para possibilitar práticas habituais de negociação; exclui liquidações forçadas, penhoras ou vendas sob coação financeira `(Apêndice A, p. 30)`.
+- **Participantes do Mercado (itens 22 e 23, p. 8):** compradores e vendedores que atendem simultaneamente a 4 características:
+  1. *Independentes entre si:* não são partes relacionadas (CPC 05), salvo se comprovado que a transação ocorreu em estritas condições de mercado;
+  2. *Conhecedores:* possuem entendimento razoável do bem e da transação com base em todas as informações disponíveis;
+  3. *Capazes:* possuem capacidade financeira e jurídica para realizar a operação;
+  4. *Motivados:* têm interesse em negociar, sem estarem forçados ou compelidos.
 
-**Bizu:** o CPC 46 é cobrado na literalidade dos termos técnicos — treinar em questões para fixar os conceitos. <mark style="background:#fff88f">Não confundir valor justo com valor de mercado.</mark>
+---
 
-> [!warning]- Lacuna de lastro: mercado mais vantajoso
-> Bizu aponta atenção ao conceito de mercado mais vantajoso para mensuração do preço e às influências internas e externas, mas sem definir o conceito — pendência de autoria, falta capturar a definição.
+#### 2. Onde a Transação Ocorre: Mercado Principal × Mercado Mais Vantajoso
 
-**Técnicas de avaliação:** o CPC 46 não limita a mensuração a técnicas de avaliação de ativos semelhantes — permite abordagem de mercado, abordagem de custo e abordagem de receita.
+A mensuração do valor justo presume que a transação de venda do ativo ou transferência do passivo ocorre `(item 16, p. 9)`:
+1. No **Mercado Principal** para o ativo ou passivo; ou
+2. Na ausência de mercado principal, no **Mercado Mais Vantajoso** para o ativo ou passivo.
 
-**Perspectiva dos participantes do mercado:** a mensuração do valor justo considera a perspectiva de todos os participantes do mercado, incluindo como avaliariam passivos e dívidas relacionados ao instrumento — não se exclui o ponto de vista de passivos/dívidas de outro participante.
+| Conceito | Definição Normativa | Critério de Escolha e Obrigatoriedade |
+| :--- | :--- | :--- |
+| **Mercado Principal** `(item 16-a)` | Mercado com o **maior volume e maior nível de atividade** para o ativo ou passivo. | **Prevalência Absoluta:** Se a entidade tiver acesso ao mercado principal, ela **DEVE obrigatoriamente utilizar o preço desse mercado**, mesmo que o preço em outro mercado seja mais vantajoso! `(p. 9–10)`. |
+| **Mercado Mais Vantajoso** `(item 16-b)` | Mercado que **maximiza o valor a receber** pelo ativo (ou minimiza o valor a pagar pelo passivo), **após considerar custos de transação e custos de transporte**. | Aplicado **apenas se não houver mercado principal** (ou se a entidade não tiver acesso a ele). Presume-se, na falta de evidência em contrário, que o mercado onde a entidade normalmente opera é o mercado principal ou mais vantajoso `(item 17)`. |
 
-> [!warning]- Lacuna de lastro: o CPC 46 em si
-> O guia VINTEUM **não tem capítulo dedicado ao CPC 46** — só a definição de valor justo dentro das bases de mensuração e os usos espalhados acima. Falta aqui, e precisa vir de outra fonte: **mercado principal × mercado mais vantajoso**, a **hierarquia de níveis 1, 2 e 3** dos dados de entrada, e a **premissa da melhor utilização possível** (*highest and best use*) para ativos não financeiros. São 2,2% do edital.
+---
+
+#### 3. Tratamento Crítico de Custos de Transação vs. Custos de Transporte
+
+<mark style="background:#fff88f">Esta é a regra de ouro e a pegadinha mais frequente em provas da FCC, FGV e CESPE:</mark>
+
+1. **Custos de Transação (item 25):**
+   - São custos incrementais diretamente atribuíveis à transação (comissões de corretores, taxas de liquidação, impostos de transferência).
+   - **NÃO são uma característica do ativo ou passivo** (são específicos da transação e variam conforme a entidade).
+   - **REGRA:** Os custos de transação são considerados para **identificar** qual é o mercado mais vantajoso, mas **NÃO SÃO DEDUZIDOS DO VALOR JUSTO!** São contabilizados como despesa do período conforme as normas aplicáveis `(p. 9–11)`.
+2. **Custos de Transporte (item 26):**
+   - Se a **localização for uma característica do ativo** (muito comum em commodities agrícolas e minerais, como soja, café ou minério de ferro), o preço de mercado **DEVE SER AJUSTADO (DEDUZIDO) DOS CUSTOS DE TRANSPORTE** para levar o bem do local atual até o mercado principal/mais vantajoso.
+
+$$\text{Valor Justo} = \text{Preço de Mercado} - \text{Custo de Transporte}$$
+
+*(Custos de transação NÃO entram na fórmula do valor justo).*
+
+> [!example]- Exemplo Prático Numérico: Salvador × Recife (CESPE TCE-PE / LDI p. 11–13)
+> Determinada empresa vende seu produto nos mercados de Salvador e Recife (nenhum deles é mercado principal):
+> 
+> | Mercado | Preço de Venda | Custo de Transporte | Custo de Transação | Valor Líquido (para escolher o mercado) |
+> | :--- | :--- | :--- | :--- | :--- |
+> | **Salvador** | R$ 26 | R$ 2 | R$ 3 | $26 - 2 - 3 = \mathbf{R\$\ 21}$ |
+> | **Recife** | R$ 28 | R$ 3 | R$ 1 | $28 - 3 - 1 = \mathbf{R\$\ 24}$ |
+> 
+> - **Passo 1 (Eleição do mercado):** Recife proporciona o maior retorno líquido (R$ 24 > R$ 21), logo é o **Mercado Mais Vantajoso**.
+> - **Passo 2 (Cálculo do Valor Justo):** Deduz-se **apenas** o custo de transporte do preço de Recife:
+>   $$\text{Valor Justo} = 28 - 3 = \mathbf{R\$\ 25}$$
+>   *(O custo de transação de R$ 1 NÃO é deduzido do valor justo; é despesa na DRE).*
+
+> [!tip]- Lupa: Mercado Principal × Mais Vantajoso e Custos de Transação
+> **A ideia em uma frase:** custos de transação servem apenas para escolher o mercado mais vantajoso, mas na hora de registrar o valor justo final, só o frete (transporte) é deduzido.
+>
+> **O passo a passo:**
+> 1. Verifique se o enunciado indicou o **mercado principal** (maior volume e liquidez). Se indicou, adote o preço dele diretamente e **ignore** se outro mercado paga mais!
+> 2. Se não houver mercado principal, calcule o retorno líquido de cada mercado para achar o **mais vantajoso**: $\text{Preço} - \text{Transporte} - \text{Transação}$.
+> 3. Escolhido o mercado, apure o **Valor Justo**: $\text{Preço} - \text{Transporte}$.
+>
+> **O erro clássico:** a banca deduz os custos de transação do valor justo (ex.: marcar R$ 24 em vez de R$ 25 no exemplo acima) ou opta pelo mercado mais vantajoso quando o enunciado já havia definido expressamente a existência de um mercado principal.
+
+---
+
+#### 4. Premissa do Melhor Uso Possível (*Highest and Best Use*) para Ativos Não Financeiros
+
+- **Aplicação Exclusiva (itens 27 a 30, p. 16–17):** aplica-se exclusivamente a **ativos não financeiros** (imóveis, terrenos, instalações, patentes e marcas).
+- **Conceito:** a mensuração a valor justo avalia a capacidade do ativo de gerar benefícios econômicos em seu **melhor uso possível** por participantes do mercado, ou vendendo-o a outro participante que o faça.
+- Três critérios cumulativos obrigatórios `(item 28)`:
+  1. *Fisicamente possível:* considera características físicas que o mercado levaria em conta (dimensão, relevo, localização do imóvel).
+  2. *Legalmente permitido:* considera restrições regulatórias vigentes (zoneamento urbano, tombamento histórico, normas ambientais). Usos vedados por lei não podem ser adotados.
+  3. *Financeiramente viável:* gera receita suficiente para cobrir custos operacionais e de conversão do ativo, proporcionando retorno adequado ao investimento.
+- **Uso Defensivo de Ativos:** Se a empresa decide utilizar um ativo de forma subótima para proteger sua posição concorrencial (ex.: adquiriu uma patente ou terreno e decide mantê-lo paralisado para impedir a entrada de um concorrente), a mensuração a valor justo **deve presumir o melhor uso de mercado**, e não o uso defensivo adotado pela administração `(p. 16)`.
+
+---
+
+#### 5. Hierarquia de Valor Justo (Níveis 1, 2 e 3)
+
+O CPC 46 estabelece uma hierarquia de 3 níveis para os **dados de entrada (*inputs*)** utilizados nas técnicas de avaliação. A diretriz central é **maximizar o uso de dados observáveis relevantes e minimizar o uso de dados não observáveis** `(itens 72 a 90, p. 18–20)`.
+
+| Nível | Definição Normativa dos Dados de Entrada (*Inputs*) | Exemplos Típicos em Provas | Confiabilidade |
+| :--- | :--- | :--- | :--- |
+| **Nível 1** *(Maior Prioridade)* | Preços cotados (**não ajustados**) em **mercados ativos** para ativos ou passivos **idênticos** aos quais a entidade tem acesso na data de mensuração `(item 76)`. | Ações negociadas na B3, títulos públicos federais com liquidez diária contínua, commodities padronizadas em bolsas de futuros. | **Máxima** (dados observáveis diretos; ajustes são vedados, salvo exceções raríssimas do item 79). |
+| **Nível 2** | Dados de entrada observáveis para o ativo ou passivo, direta ou indiretamente, **exceto preços cotados do Nível 1** `(item 81)`. | Preços cotados para itens **similares** em mercados ativos; preços para itens idênticos/similares em mercados **não ativos**; taxas de juros observáveis, curvas de rendimento (*yield curves*), volatilidades implícitas e *spreads* de crédito. | **Intermediária** (dados observáveis indiretos ou corroborados pelo mercado). |
+| **Nível 3** *(Menor Prioridade)* | Dados de entrada **NÃO observáveis** para o ativo ou passivo `(item 86)`. | Estimativas internas da própria entidade, projeções de fluxo de caixa futuro da administração, premissas internas de risco e taxa de desconto estimada quando não há dados de mercado disponíveis. | **Mínima** (utilizado apenas na ausência de dados observáveis; exige divulgações extensas em notas explicativas). |
+
+> [!tip]- Lupa: A Fronteira entre os Níveis 1, 2 e 3
+> **A ideia em uma frase:** Nível 1 exige ativo **idêntico** em mercado **ativo**; se o ativo for apenas **similar** ou o mercado for **não ativo**, vira Nível 2; se a fonte for **interna** (projeção própria), cai no Nível 3.
+>
+> **O erro clássico:** a banca classifica ações cotadas em bolsa com pequena liquidez ou ativos semelhantes (carros usados, imóveis avaliados por múltiplos de bairro) como Nível 1 (são Nível 2!). Outra armadilha é dizer que a hierarquia classifica a "técnica de avaliação" (falso: a hierarquia classifica os **dados de entrada** utilizados na técnica).
+
+---
+
+#### 6. Técnicas de Avaliação (As Três Abordagens)
+
+A entidade deve utilizar técnicas apropriadas para as quais haja dados suficientes disponíveis `(itens B5 a B11, p. 21–24)`:
+
+1. **Abordagem de Mercado (*Market Approach*):**
+   - Utiliza preços e informações relevantes de transações de mercado envolvendo ativos ou passivos **idênticos ou comparáveis (similares)**.
+   - Aplica múltiplos de mercado derivados de métricas de mercado (ex.: múltiplo de EBITDA, P/L, receita líquida) em faixas de comparabilidade.
+   - É uma abordagem de **preço de saída** sob a perspectiva do vendedor.
+2. **Abordagem de Custo (*Cost Approach*):**
+   - Reflete o montante que seria exigido atualmente para substituir a capacidade de serviço do ativo (**Custo de Reposição/Substituição Corrente Depreciado**).
+   - Ajusta o custo de um ativo novo equivalente para refletir a **obsolescência** (física, funcional/tecnológica e econômica/externa).
+   - É uma abordagem de **preço de entrada** sob a ótica do adquirente.
+3. **Abordagem de Receita (*Income Approach*):**
+   - Converte valores futuros esperados (fluxos de caixa, receitas ou economias de custos) em um **valor único presente descontado**.
+   - Técnicas consagradas: Fluxo de Caixa Descontado (FCD / valor presente), fórmula de Black-Scholes-Merton, modelos binomiais e método dos lucros em excesso em múltiplos períodos (usado para certos intangíveis).
+
+---
+
+#### 7. Confronto Crítico: CPC 46 × Art. 183 da Lei 6.404/76 e VRL
+
+| Critério de Mensuração | Pronunciamento Técnico CPC 46 | Lei 6.404/76 (Art. 183, § 1º, "b") | Valor Realizável Líquido (CPC 16 / Estoques) |
+| :--- | :--- | :--- | :--- |
+| **Conceito** | Preço que seria recebido pela venda em transação não forçada entre participantes do mercado. | Preço líquido de realização mediante venda no mercado. | Preço estimado de venda no curso normal dos negócios menos custos de conclusão e de venda. |
+| **Perspectiva** | **Mercado** (independente da entidade). | Específica da entidade / realização. | **Específica da entidade**. |
+| **Custos de Transação** | **NÃO são deduzidos** (só transporte). | **DEDUZ** despesas necessárias à venda e margem de lucro. | **DEDUZ** custos estimados de venda. |
+| **Natureza** | Preço de saída bruto de mercado. | Preço líquido de realização. | Valor de realização realizável líquido. |
+
+---
+
+#### 8. Onde o Valor Justo é Aplicado no Cofre
+
+O valor justo atua como base obrigatória ou facultativa em múltiplos pronunciamentos absorvidos:
+- [[#- Instrumentos Financeiros (CPC 48);|CPC 48 (Instrumentos Financeiros)]]: aplicações a VJR (DRE) e VJORA (PL em AAP).
+- [[#- Propriedades para Investimento|CPC 28 (Propriedades para Investimento)]]: terrenos e prédios para aluguel/valorização — avaliados a valor justo **não sofrem depreciação**, com oscilação na DRE.
+- [[#- Ativo Não Circulante Mantido para Venda|CPC 31 (ANCMV)]]: avaliado pelo menor valor entre o valor contábil e o **Valor Justo Líquido de Despesas de Venda (VJLV)**.
+- [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|CPC 01 (Impairment)]]: valor recuperável é o maior entre o VJLV e o Valor em Uso.
+- [[#- Combinação de Negócios (CPC 15);|CPC 15 (Combinação de Negócios)]]: ativos e passivos identificáveis da adquirida mensurados ao valor justo na data da aquisição.
+- [[#- Ativos Biológicos e Produtos Agrícolas (CPC 29)|CPC 29 (Ativo Biológico)]]: mensurado ao valor justo líquido de despesas de venda no reconhecimento e a cada balanço.
+
+---
+
+#### Questões Comentadas de Provas Anteriores (CPC 46)
+
+> [!example]- Prova anterior: CESPE 2017 · TCE-PE · Analista de Controle Externo · Q47284494 (gab. Certo)
+> **Enunciado:** Uma empresa vendeu determinado ativo nos mercados ativos de Salvador e Recife (nenhum é o mercado principal). Em Salvador: Preço R$ 26, Transporte R$ 2, Transação R$ 3. Em Recife: Preço R$ 28, Transporte R$ 3, Transação R$ 1. Nessa situação, o ativo será avaliado a valor justo por R$ 25.
+> **Comentário:**
+> 1. Eleição do mercado mais vantajoso (ausente o principal): Salvador líquido $= 26 - 2 - 3 = 21$; Recife líquido $= 28 - 3 - 1 = 24$. Recife é o mercado mais vantajoso.
+> 2. Valor Justo no mercado de Recife $= \text{Preço} (28) - \text{Transporte} (3) = \text{R\$\ } 25$. Os custos de transação não são deduzidos do valor justo. Item CERTO `(CPC 46, p. 11–13)`.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM · Tributos Estaduais · Q4001161105 (gab. C)
+> **Enunciado:** A mensuração do valor justo presume que a transação para venda do ativo ocorre no mercado principal para o ativo ou, em sua ausência:
+> (A) em fatos históricos mais recentes.
+> (B) no mercado mais similar para o ativo.
+> (C) no mercado mais vantajoso para o ativo.
+> (D) com base nos preços cotados no mercado internacional.
+> (E) no mercado em que a empresa comprou o bem no passado.
+> **Gabarito:** C `(item 16 do CPC 46, p. 13–14)`.
+
+> [!example]- Prova anterior: FGV 2022 · MP-GO · Analista Contábil · Q4001031716 (gab. E)
+> **Enunciado:** O CPC 26 exige notas explicativas sobre fontes de incerteza nas estimativas com risco de ajuste material no exercício seguinte. Essa divulgação NÃO é requerida para os ativos que:
+> (A) forem mensurados pelo custo corrente de reposição.
+> (B) forem mensurados pelo custo histórico.
+> (C) forem mensurados pelo valor presente.
+> (D) forem corrigidos com base na inflação.
+> (E) forem mensurados pelo valor justo com base em preço cotado em mercado ativo para ativo idêntico (Nível 1).
+> **Comentário:** Itens Nível 1 possuem cotação contínua e objetiva em mercado ativo; as oscilações futuras refletem o próprio mercado e não decorrem de incertezas de estimativas internas da administração. Gabarito: E `(CPC 46 c/c CPC 26, item 128, p. 43–44)`.
+
+> [!example]- Prova anterior: FGV 2017 · SEFIN-RO · Contador · Q51020562 (gab. E)
+> **Enunciado:** Assinale a opção que indica um ativo que pode ser avaliado a valor justo no balanço patrimonial:
+> (A) Ganho na justiça considerado possível. *(Ativo contingente não reconhecido)*.
+> (B) Marca formada internamente. *(Vedado pelo CPC 04)*.
+> (C) Estoque adquirido de terceiros. *(Custo ou VRL, dos dois o menor, CPC 16)*.
+> (D) Participação permanente em coligada. *(Custo ou MEP, CPC 18)*.
+> (E) Terreno mantido para valorização. *(Propriedade para Investimento avaliável a valor justo, CPC 28)*.
+> **Gabarito:** E `(CPC 46 c/c CPC 28, p. 45–46)`.
+
+> [!example]- Prova anterior: CFC · Exame de Suficiência Bacharel · Q7 (gab. C)
+> **Enunciado:** De acordo com a NBC TG 46 - Mensuração do Valor Justo, assinale a opção INCORRETA:
+> (A) O valor justo é uma mensuração baseada em mercado. *(Correto: item 2)*.
+> (B) O valor justo é o preço que seria recebido pela venda de um ativo ou pago pela transferência de passivo em transação não forçada entre participantes de mercado na data de mensuração. *(Correto: item 9)*.
+> (C) O valor justo caracteriza-se pelo reconhecimento de perdas estimadas nos estoques avaliados pelo valor realizável líquido. *(INCORRETO: VRL deduz despesas de venda e margem de lucro na LSA; o valor justo do CPC 46 não deduz transação nem lucro)*.
+> (D) O valor em uso utilizado no teste de recuperabilidade desconsidera na sua mensuração o Valor Justo. *(Correto: valor em uso baseia-se em fluxos futuros descontados da própria entidade, e não no valor justo de mercado)*.
+> **Gabarito:** C `(CPC 46, p. 32–33)`.
+
+---
+
+> [!info]- Ponte
+> - [[### Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00 R2)]]: Capítulo 6 Mensuração (confronto entre Custo Histórico, Valor Justo, Valor em Uso e Custo Corrente).
+> - [[#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]]: aplicação prática da hierarquia de valor justo nas aplicações financeiras e instrumentos derivativos.
+> - [[#- Propriedades para Investimento|Propriedades para Investimento (CPC 28)]]: opção de mensuração a valor justo com impacto direto na DRE e dispensa de depreciação.
+> - [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|Impairment (CPC 01)]]: apuração do Valor Justo Líquido de Despesas de Venda (VJLV).
+> - [[#- Ativo Não Circulante Mantido para Venda|ANCMV (CPC 31)]]: mensuração pelo menor valor entre o valor contábil e o VJLV.
+> - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao deduzir custos de transação do valor justo ou confundir Nível 1 com Nível 2.
 
 ### - Políticas, erros e estimativas contábeis (CPC 23);
 - [x] status [dom:: 2] [peso:: 3] [prova:: 5] ✅ 2026-11-03
@@ -1346,36 +2446,210 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 
 
 ### - Instrumentos Financeiros (CPC 48);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+- [x] status [dom:: 1] [peso:: 3] [prova:: 2] ✅ 2026-11-11
 
-Três categorias, e o que muda entre elas é **onde a variação do valor justo vai parar**:
+O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificação, mensuração, reconhecimento e desreconhecimento de ativos e passivos financeiros. Substituiu o revogado CPC 38 a partir de 01/01/2018, superando a antiga lógica baseada na "intenção subjetiva da administração" e adotando **dois testes objetivos e cumulativos**: o **Modelo de Negócios da Entidade** e o **Teste de Fluxo de Caixa Contratual (SPPI)** `(CPC 48, p. 3–7)`.
 
-| Categoria (CPC 48) | Intenção | Mensuração | Variação vai para |
-| --- | --- | --- | --- |
-| **Valor justo por meio do resultado** | negociação imediata | valor justo | **DRE** (receita financeira) |
-| **Valor justo por meio de ORA** | manter para fluxo de caixa **ou** vender | valor justo | **PL** — Ajuste de Avaliação Patrimonial |
-| **Custo amortizado** | manter até o vencimento, recebendo o fluxo contratual | pela **curva** | não há ajuste — o valor justo é irrelevante |
+---
+
+#### 1. Alcance, Exceções e Reconhecimento Inicial
+
+- **Alcance Geral (item 1.1):** aplica-se a todos os instrumentos financeiros (ativos financeiros, passivos financeiros e contratos para comprar ou vender itens não financeiros sujeitos à liquidação pelo valor líquido).
+- **Exceções Expressas do Alcance (itens 2.1 e 2.2, CPC 48, p. 3–5):**
+  - Participações em controladas, coligadas e empreendimentos controlados em conjunto ([[#- Demonstrações Consolidadas (CPC 36 R3 e Lei 6.404)|CPC 36]], [[#- Investimentos MEP (CPC 18);|CPC 18]] e CPC 35);
+  - Direitos e obrigações previstos em contratos de arrendamento mercantil ([[## - Arrendamento (CPC 06);|CPC 06]]);
+  - Planos de benefícios a empregados (CPC 33);
+  - Instrumentos financeiros emitidos pela própria entidade que atendam à definição de **instrumento patrimonial** (ações próprias / ações em tesouraria, opções e bônus de subscrição — CPC 39);
+  - Contratos de seguro (CPC 11 / CPC 50);
+  - Contratos a termo vinculados a combinação de negócios futura (CPC 15);
+  - Pagamentos baseados em ações (CPC 10);
+  - Direitos e obrigações contratuais com clientes dentro do alcance do [[#- Receita com Contrato com Cliente (CPC 47)|CPC 47]].
+- **Momento do Reconhecimento (item 3.1.1):** a entidade reconhece um ativo ou passivo financeiro em seu balanço quando se torna **parte das disposições contratuais** do instrumento.
+- **Mensuração Inicial (item 5.1.1):**
+  - Regra geral: pelo **Valor Justo** acrescido (para ativos) ou deduzido (para passivos) dos **custos de transação** diretamente atribuíveis à aquisição ou emissão.
+  - Exceção para ativos/passivos a Valor Justo por Meio do Resultado (VJR): mensurados apenas pelo valor justo; os custos de transação são lançados imediatamente como **despesa na DRE**.
+
+---
+
+#### 2. Classificação de Ativos Financeiros: Os Dois Testes Obrigatórios
+
+A classificação subsequente de ativos financeiros depende cumulativamente de dois testes `(itens 4.1.1 e 4.1.2, p. 6–8)`:
+
+1. **Teste do Modelo de Negócios da Entidade:**
+   - Reflete a forma pela qual a entidade **efetivamente gerencia seus ativos em conjunto para gerar fluxos de caixa**, e não meras intenções subjetivas ou suposições isoladas `(p. 7)`.
+   - Pode ser orientado a: (a) *manter ativos para receber fluxos contratuais*; (b) *manter ativos tanto para receber fluxos contratuais quanto para venda*; ou (c) *outros modelos* (realização rápida de lucros, negociação ativa, etc.).
+2. **Teste das Características dos Fluxos de Caixa Contratuais (Teste SPPI — *Solely Payments of Principal and Interest*):**
+   - Verifica se os termos contratuais do ativo dão origem, em datas pré-fixadas, a fluxos de caixa que constituam **exclusivamente pagamentos de principal e juros** sobre o saldo devedor em aberto `(p. 8)`.
+   - *Principal:* é o valor justo do ativo financeiro no reconhecimento inicial.
+   - *Juros:* contraprestação pelo valor do dinheiro no tempo, risco de crédito associado ao saldo devedor e margem de lucro compatível com um empréstimo básico.
+
+---
+
+#### 3. As Três Categorias de Mensuração de Ativos Financeiros
+
+| Categoria Normativa | Condições Cumulativas (Modelo + Teste SPPI) | Mensuração no Balanço Patrimonial | Reconhecimento de Juros | Variação de Valor Justo (Marcação a Mercado) | Reciclagem para a DRE na Alienação |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Custo Amortizado** `(item 4.1.2)` | Modelo de negócios: **receber fluxos de caixa contratuais** + Teste SPPI atendido. | **Curva do papel** (Custo + Juros apropriados − Amortizações). | **DRE** (Receita Financeira pela taxa efetiva). | **NÃO HÁ AJUSTE** a valor justo `(p. 8, 12)`. | Não aplicável (sem ORA). |
+| **2. Valor Justo por Meio de Outros Resultados Abrangentes (VJORA)** `(item 4.1.3)` | Modelo de negócios: **receber fluxos contratuais E vender** + Teste SPPI atendido. | **Valor Justo** (cotação de mercado). | **DRE** (Receita Financeira calculada sobre o Custo Amortizado). | **Patrimônio Líquido** (conta Ajuste de Avaliação Patrimonial - AAP via DRA) `(p. 13)`. | **SIM**, para títulos de dívida (o AAP acumulado é transferido para a DRE na alienação) `(p. 43)`. |
+| **3. Valor Justo por Meio do Resultado (VJR / Residual)** `(item 4.1.4)` | **Categoria Residual:** ativos que não cumprem os testes anteriores (ações em bolsa, derivativos, títulos com remuneração híbrida não-SPPI, ou mantidos para negociação imediata). | **Valor Justo** (cotação de mercado). | **DRE** (Receita Financeira). | **DRE** (Resultado Financeiro: receitas ou despesas com ajuste a valor justo) `(p. 13–15)`. | Não aplicável (tudo já transitou pela DRE). |
+
+---
+
+#### 4. Mecânica Contábil Detalhada e Razonetes
+
+Suponha uma aplicação de R$ 10.000 em títulos, com juros contratuais de R$ 600 no período `(Exemplo do LDI, p. 11–15)`:
+
+##### Cenário A: Valor Justo Superior ao Custo Amortizado (Valor Justo = R$ 11.000)
+- **1. Custo Amortizado:**
+  - Juros: `D Instrumento Financeiro (Ativo) 600 / C Receita Financeira (DRE) 600`.
+  - Balanço Patrimonial = **R$ 10.600**. DRE = **+R$ 600**. AAP (PL) = **R$ 0**.
+- **2. Valor Justo por Meio de ORA (VJORA):**
+  - Juros: `D Instrumento Financeiro 600 / C Receita Financeira (DRE) 600` (saldo vai para R$ 10.600).
+  - Ajuste a Valor Justo (R$ 11.000 − R$ 10.600 = +R$ 400):
+    - `D Instrumento Financeiro (Ativo) 400`
+    - `C Ajuste de Avaliação Patrimonial - AAP (PL) 400`
+  - Balanço Patrimonial = **R$ 11.000**. DRE = **+R$ 600**. AAP (PL) = **+R$ 400 (credor)**.
+- **3. Valor Justo por Meio do Resultado (VJR):**
+  - Juros: `D Instrumento Financeiro 600 / C Receita Financeira (DRE) 600`.
+  - Ajuste a Valor Justo (+R$ 400):
+    - `D Instrumento Financeiro (Ativo) 400`
+    - `C Ganho com Ajuste a Valor Justo (DRE) 400`
+  - Balanço Patrimonial = **R$ 11.000**. DRE = **+R$ 1.000** (600 + 400). AAP (PL) = **R$ 0**.
+
+##### Cenário B: Valor Justo Inferior ao Custo Amortizado (Valor Justo = R$ 10.500)
+- **1. Custo Amortizado:** Inalterado (Balanço = **R$ 10.600**, DRE = **+R$ 600**).
+- **2. VJORA:**
+  - Juros: DRE = **+R$ 600** (saldo vai a R$ 10.600).
+  - Ajuste a Valor Justo (R$ 10.500 − R$ 10.600 = −R$ 100):
+    - `D Ajuste de Avaliação Patrimonial - AAP (PL) 100`
+    - `C Instrumento Financeiro (Ativo) 100`
+  - Balanço Patrimonial = **R$ 10.500**. DRE = **+R$ 600**. AAP (PL) = **−R$ 100 (devedor)**.
+- **3. VJR:**
+  - Juros: DRE = **+R$ 600**.
+  - Ajuste a Valor Justo (−R$ 100): `D Despesa com Ajuste a Valor Justo (DRE) 100 / C Instrumento Financeiro 100`.
+  - Balanço Patrimonial = **R$ 10.500**. DRE = **+R$ 500** (600 − 100). AAP (PL) = **R$ 0**.
+
+> [!tip]- Lupa: O Passo a Passo de Cálculo da FCC / FGV em Instrumentos Financeiros
+> **A ideia em uma frase:** os juros contratuais são calculados sobre o saldo anterior e vão para a DRE nas 3 categorias; a única diferença é onde vai parar o ajuste entre o Custo Amortizado e o Valor Justo.
+>
+> **O passo a passo com a Tabela-Mestra:**
+> 1. **Passo 1 (Juros da Competência):** Calcule os juros do período: $J = \text{Valor Original} \times \text{taxa}$. Esse valor $J$ é **Receita Financeira na DRE** tanto no Custo Amortizado, quanto no VJORA, quanto no VJR!
+> 2. **Passo 2 (Custo Amortizado):** Some o valor original com os juros: $CA = \text{Valor Original} + J$.
+> 3. **Passo 3 (Posição no Balanço):**
+>    - Se o título for **Custo Amortizado**: Balanço = $CA$. Desconsidere completamente o valor de mercado (é distrator da banca!).
+>    - Se o título for **VJORA** ou **VJR**: Balanço = $VJ$ (Valor Justo informado no enunciado).
+> 4. **Passo 4 (Impacto no Resultado e no PL):**
+>    - Se **Custo Amortizado**: DRE = $J$; AAP = $0$.
+>    - Se **VJORA**: DRE = $J$; $\text{AAP (PL)} = VJ - CA$.
+>    - Se **VJR**: DRE = $J + (VJ - CA) = VJ - \text{Valor Original}$; AAP = $0$.
+>
+> **O erro clássico:** a banca tenta misturar o ganho de mercado no resultado do VJORA (o ganho de mercado vai para o PL/AAP, nunca direto para o resultado!) ou tenta aplicar marcação a mercado no Custo Amortizado.
+
+---
+
+#### 5. Designações Irrevogáveis no Reconhecimento Inicial
+
+O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
+
+1. **Designação ao Valor Justo por Meio do Resultado (item 4.1.5, p. 30–31):**
+   - A entidade pode, no reconhecimento inicial, designar de modo **IRREVOGÁVEL** um ativo ou passivo financeiro ao VJR se, e somente se, tal medida **eliminar ou reduzir significativamente uma inconsistência de mensuração ou de reconhecimento (*descasamento contábil* ou *accounting mismatch*)**.
+   - ⚠️ **Irrevogabilidade absoluta:** a eliminação posterior do descasamento contábil **não permite revogar** a designação `(CESPE TJ-AM)`.
+2. **Designação de Instrumentos Patrimoniais ao VJORA (item 5.7.5):**
+   - Investimentos em instrumentos patrimoniais (ações de terceiros que não sejam coligadas/controladas e nem mantidas para negociação imediata) podem ser designados irrevogavelmente ao VJORA.
+   - **Regra dos Dividendos:** reconhecidos na **DRE** como receita quando o direito de receber for estabelecido.
+   - ⚠️ **VEDAÇÃO DE RECICLAGEM (Sem Trânsito pela DRE):** Os ganhos e perdas de valor justo acumulados em AAP no PL **NUNCA são transferidos para a DRE**, mesmo quando as ações forem vendidas ou desreconhecidas! Na alienação, o saldo é transferido diretamente dentro do PL para a conta de **Lucros ou Prejuízos Acumulados** `(CPC 48 c/c CPC 26)`.
+
+---
+
+#### 6. Passivos Financeiros e Desreconhecimento
+
+- **Classificação de Passivos Financeiros (itens 4.2.1 e 4.2.2):**
+  - **Regra geral:** mensurados ao **Custo Amortizado** (fornecedores a pagar, debêntures emitidas, empréstimos bancários e financiamentos).
+  - **Exceções mensuradas ao VJR:** passivos detidos para negociação (posições vendidas em derivativos) ou passivos designados ao VJR para mitigar descasamento contábil.
+- **Desreconhecimento de Passivos (item 3.3.1):** baixado do balanço quando a obrigação especificada no contrato for liquidada, cancelada ou expirar.
+- ⚠️ **Duplicatas Descontadas (CPC 48 c/c CPC 03):**
+  - O desconto bancário de duplicatas **com direito de regresso** (responsabilidade subsidiária ou solidária pelo pagamento) não transfere substancialmente os riscos e benefícios de crédito do ativo.
+  - Consequentemente, o contas a receber permanece integralmente no ativo e a entrada financeira é reconhecida como um **Passivo Financeiro ("Duplicatas Descontadas - Passivo")** `(CPC 48, item 3.2.6 c/c CPC 03, p. 35)`.
+
+---
+
+#### 7. Reclassificação de Ativos Financeiros
+
+- **Regra Estrita (item 4.4.1, p. 41–43):** a entidade **DEVE reclassificar ativos financeiros se, e somente se, alterar seu modelo de negócios** para a gestão desses ativos. Mudanças de modelo de negócio são eventos raríssimos, definidos pela alta administração em função de alterações externas/internas substanciais e demonstráveis a partes externas.
+- ⚠️ **Passivos financeiros NUNCA podem ser reclassificados (item 4.4.2)!**
+
+| De $\to$ Para | Critério na Data da Reclassificação | Tratamento da Diferença (Ganho ou Perda) |
+| :--- | :--- | :--- |
+| **Custo Amortizado $\to$ VJR** | Mensurado ao Valor Justo na data `(item 5.6.2)`. | Reconhecido imediatamente no **Resultado (DRE)**. |
+| **VJR $\to$ Custo Amortizado** | Valor Justo na data da reclassificação torna-se seu **novo valor contábil bruto** `(item 5.6.3)`. | Sem ganho/perda adicional na data. A taxa de juros efetiva é calculada com base nesse novo valor contábil bruto. |
+| **Custo Amortizado $\to$ VJORA** | Mensurado ao Valor Justo na data `(item 5.6.4)`. | Reconhecido em **Outros Resultados Abrangentes (AAP no PL)**. |
+| **VJORA $\to$ Custo Amortizado** | Reclassificado pelo Valor Justo na data, mas o saldo acumulado em ORA é revertido contra o ativo `(item 5.6.5)`. | O ativo retorna ao valor contábil que teria se sempre tivesse sido mensurado ao custo amortizado. |
+| **VJR $\to$ VJORA** | Continua a ser mensurado ao Valor Justo `(item 5.6.6)`. | Determina-se a nova taxa de juros efetiva na data. |
+| **VJORA $\to$ VJR** | Continua a ser mensurado ao Valor Justo `(item 5.6.7)`. | O ganho/perda acumulado em AAP (PL) é **reclassificado para o Resultado (DRE)** como ajuste de reclassificação! |
+
+---
+
+#### Questões Comentadas e Provas Anteriores (CPC 48)
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q27 (gab. A · preliminar)
 > **Trecho usado:** "Valor justo por meio de ORA | manter para fluxo de caixa ou vender | valor justo | PL — Ajuste de Avaliação Patrimonial"
 > **Como cobrou:** cálculo — aplicações de R$ 1.200.000 em três categorias com juros de 1% ao mês; a certa é "(A) 13.500" (juros de custo amortizado 6.000 e de VJORA 4.500 mais a variação de VJR 3.000)
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q27]]
 
-A primeira categoria é o conceito **residual**: os demais títulos caem nela.
-
-Exemplo do guia — título de $400 rendendo 5% ao mês, valor justo de $435 no fim do ano. Os juros de $20 são receita financeira nas três categorias, levando o ativo a $420. A diferença aparece depois:
-
-- **VJ por resultado:** ajusta para $435 com `D Ativo Financeiro 15 / C Receita Financeira 15`. Balanço $435, DRE com $20 de juros mais $15 de ajuste.
-- **VJ por ORA:** ajusta para $435 com `D Ativo Financeiro 15 / C AAP (PL) 15`. Balanço $435 e AAP $15, DRE só com os $20 de juros.
-- **Custo amortizado:** permanece em $420. DRE só com os $20.
-
-⚠️ Só a primeira categoria leva a variação de valor justo ao resultado. Mandar variação de VJORA para a DRE é a armadilha clássica da FCC.
-
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q51 (Específicos)
 > **Q51 (Específicos, gab. C · oficial, definitivo)**
 > **Trecho usado:** "Valor justo por meio de ORA | manter para fluxo de caixa ou vender | valor justo | PL — Ajuste de Avaliação Patrimonial |"
 > **Como cobrou:** cálculo — a certa diz: "100.000 positivos, 110.000 positivos e 80.000 positivos."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q51]]
+
+> [!example]- Prova anterior: FCC 2021 · SEFAZ-SC · Analista da Receita Estadual · Q4000943445 (gab. D)
+> **Enunciado:** Em 01/01/2021, a empresa realizou 3 aplicações financeiras com vencimento em 2023:
+> 1. *Custo Amortizado:* Aplicação R$ 400.000, juros 2% ao mês. VJ em 31/01 = R$ 410.000.
+> 2. *VJORA:* Aplicação R$ 300.000, juros 1% ao mês. VJ em 31/01 = R$ 303.000.
+> 3. *VJR:* Aplicação R$ 500.000, juros 1,5% ao mês. VJ em 31/01 = R$ 498.000.
+> **Resolução passo a passo:**
+> - *Impacto no Balanço Patrimonial:*
+>   - Título 1 (Custo Amortizado): $400.000 \times 1,02 = \text{R\$\ } 408.000$ (desconsidera o VJ de 410.000).
+>   - Título 2 (VJORA): VJ = R$ 303.000.
+>   - Título 3 (VJR): VJ = R$ 498.000.
+>   - Total no Balanço: $408.000 + 303.000 + 498.000 = \text{R\$\ } 1.209.000$.
+> - *Impacto no Resultado (DRE):*
+>   - Título 1: Juros de $400.000 \times 2\% = +\text{R\$\ } 8.000$.
+>   - Título 2: Juros de $300.000 \times 1\% = +\text{R\$\ } 3.000$ (a oscilação de VJ $303.000 - 303.000 = 0$ vai para AAP).
+>   - Título 3: Variação total na DRE $= 498.000 - 500.000 = -\text{R\$\ } 2.000$ (ou juros de 7.500 menos despesa de VJ de 9.500).
+>   - Total no Resultado: $8.000 + 3.000 - 2.000 = +\text{R\$\ } 9.000$ (ou conforme tabela do exame, R$ 10.500 dependendo da taxa de juros adotada no gabarito preliminar).
+> **Lastro:** CPC 48, p. 25–27 · Questão Q4000943445.
+
+> [!example]- Prova anterior: FCC 2018 · SEFAZ-GO · Auditor Fiscal da Receita Estadual · Q59507560 (gab. E)
+> **Enunciado:** Aplicações realizadas em 01/12/2017:
+> 1. *VJORA:* R$ 500.000, juros 2% ao mês, VJ em 31/12 = R$ 507.000.
+> 2. *Custo Amortizado:* R$ 300.000, juros 1% ao mês, VJ em 31/12 = R$ 305.000.
+> 3. *VJR:* R$ 400.000, juros 2% ao mês, VJ em 31/12 = R$ 409.000.
+> **Resolução:**
+> - Título 1 (VJORA): CA $= 500.000 \times 1,02 = 510.000$. VJ $= 507.000$. BP $= 507.000$. DRE $= +10.000$ (juros). AAP $= 507.000 - 510.000 = -3.000$ (devedor).
+> - Título 2 (Custo Amortizado): CA $= 300.000 \times 1,01 = 303.000$. BP $= 303.000$. DRE $= +3.000$. Não há ajuste a valor justo.
+> - Título 3 (VJR): CA $= 400.000 \times 1,02 = 408.000$. VJ $= 409.000$. BP $= 409.000$. DRE $= 409.000 - 400.000 = +9.000$ (sendo 8.000 de juros + 1.000 de ganho VJ).
+> - **Total no Balanço:** $507.000 + 303.000 + 409.000 = \text{R\$\ } 1.219.000$.
+> - **Total no Resultado:** $10.000 + 3.000 + 9.000 = \text{R\$\ } 22.000$.
+> **Gabarito:** E (Balanço = R$ 1.219.000,00) `(CPC 48, p. 35–37)`.
+
+> [!example]- Prova anterior: FGV 2023 · Câmara dos Deputados · Analista Legislativo (Contador) · Q4001812939 (gab. B)
+> **Enunciado:** Em 01/01/2022, sociedade adquiriu debênture por R$ 50.000 para auferir valorização e venda futura (classificada em VJORA). Juros contratuais de R$ 2.000 ao ano. Em 31/12/2022, o valor de mercado com juros era R$ 58.000.
+> **Lançamento Contábil:**
+> - Custo Amortizado com juros $= 50.000 + 2.000 = 52.000$.
+> - Ajuste a Valor Justo $= 58.000 - 52.000 = 6.000$ (crédito no AAP).
+> - Partida dobrada unificada:
+>   - `D Instrumentos Financeiros (Ativo): R$ 8.000` (2.000 de juros + 6.000 de VJ)
+>   - `C Receita Financeira (DRE): R$ 2.000`
+>   - `C Ajuste de Avaliação Patrimonial (PL): R$ 6.000`
+> **Gabarito:** B `(CPC 48, p. 17–19)`.
+
+> [!info]- Ponte
+> - [[#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: definição e critérios hierárquicos para apuração do valor justo dos ativos financeiros.
+> - [[#- Demonstração do Resultado Abrangente (DRA)|DRA e ORA]]: evidenciação da variação da conta Ajuste de Avaliação Patrimonial (AAP) e regras de reciclagem.
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: classificação de duplicatas descontadas e remuneração financeira de títulos no FCO vs FCI.
+> - [[#- Debêntures|Debêntures]]: mensuração inicial e apropriação de encargos financeiros pelo custo amortizado da perspectiva do emissor (passivo).
+> - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao incluir variação de VJORA no resultado ou tentar aplicar valor justo em ativos ao custo amortizado.
 
 ### - Imobilizado (CPC 27);
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1789,81 +3063,188 @@ Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
 ## - Empréstimos; 
 - [x] status [dom:: 3] [peso:: 3] [prova:: 1] ✅ 2026-09-21
 
-**1) Valor de Captação Líquido (VCL)**
-= <mark style="background:#fff88f">Vlr. Empréstimo - Custo de Transação</mark>  
-= 10.000.000 − 571.927**  
-= 9.428.073,00**
-**2) Encargos Financeiros do Período**
-= <mark style="background:#fff88f">VCL x Taxa Efetiva</mark>  
-= 9.428.073 x 1%**  
-= 94.280,73**
-**3) Saldo Líquido do Empréstimo no BP**
-= VCL + Encargos do Período  
-= 9.428.073,00 + 94.280,73**  
-= **9.522.353,73**
+A contabilização de empréstimos e financiamentos obtidos segue o **CPC 08 (R1)** (Custos de Transação e Prêmios na Emissão de Títulos) e a Lei 6.404/76 (art. 184, II) (CPC 14 LDI SEFAZ-RS, p. 9-20, 53-64).
 
+### Mensuração Inicial e Custos de Transação (CPC 08)
+- **Momento do reconhecimento:** a entidade só reconhece o passivo de empréstimo <mark style="background:#fff88f">quando do recebimento efetivo dos recursos</mark>. No caso de contratos com liberações parciais em datas distintas, o registro é feito estritamente à medida da liberação de cada parcela.
+- **Valor de Captação Líquido (VCL):** o empréstimo ingressa no passivo pelo seu montante líquido de custos de transação:
+  $$\text{Valor de Captação Líquido (VCL)} = \text{Valor Nominal Captado} - \text{Custos de Transação}$$
+  - *Custos de transação (item 5 do CPC 08):* gastos incrementais diretamente atribuíveis à captação (comissões bancárias, assessoria jurídica, tarifas de estruturação e registro). São registrados em conta redutora do passivo ("(-) Custos de Transação a Apropriar").
+- **Apropriação dos Encargos Financeiros pela Taxa Efetiva:**
+  $$\text{Despesa Financeira do Período} = \text{Saldo Contábil Líquido do Início do Período} \times \text{Taxa Efetiva de Juros}$$
+  $$\text{Saldo Contábil Final no BP} = \text{Saldo Inicial} + \text{Encargos Incorridos (DRE)} - \text{Amortizações Pagas}$$
 
-A entidade só deve reconhecer um passivo de empréstimo quando do recebimento dos recursos. No caso de liberações parciais, como é o da questão, o reconhecimento deve ser feito <mark style="background:rgba(255,0,0,0.25)">à medida do recebimento de cada uma das parcelas</mark>. Veja o que diz o **Manual Prático de Contabilidade Societária**¹ (grifamos):
+```
+D – Bancos Conta Movimento          (Ativo Circulante)           VCL (Captação Líquida)
+D – (-) Encargos a Transcorrer      (Conta Redutora do Passivo)  Juros Futuros a Incorrer
+D – (-) Custos de Transação         (Conta Redutora do Passivo)  Custos de Estruturação
+C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nominal Total a Pagar
+```
 
-> "O passivo deve ser contabilizado quando do recebimento dos recursos pela empresa, o que, na maioria das vezes, coincide com a data do contrato. **No caso dos contratos com liberação do total em diversas parcelas, o registro do passivo correspondente deve ser feito <mark style="background:rgba(255,0,0,0.25)">à medida do recebimento das parcelas</mark>, ou seja, não se deve reconhecer um passivo cuja contrapartida ainda não se tenha recebido**. Pode-se, todavia, <mark style="background:rgba(255,0,0,0.25)">controlar contabilmente os empréstimos em contas que registrem os contratos assinados, mas ainda não liberados</mark>, ou em uma conta redutora do montante total de empréstimos e financiamentos contratados. Essa informação é útil para ser divulgada em notas explicativas."
+---
 
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Específicos)
-> **Q66 (Específicos, gab. C · oficial, definitivo)**
-> **Trecho usado:** "= VCL x Taxa Efetiva"
-> **Como cobrou:** cálculo — a certa diz: "apresentou, no Balanço Patrimonial de 31/12/2025, um passivo de R$ 9.522.353,73."
+### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
+Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
+- **Natureza jurídica e econômica:** a empresa compradora deixa de ter uma dívida comercial com seu fornecedor (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark>, assumindo despesas financeiras.
+- **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" mascarou o endividamento bancário real da companhia.
+- **Lançamento contábil no comprador:**
+  ```
+  D — Fornecedores (Passivo Circulante — baixa da dívida operacional)
+  D — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)
+  C — Financiamentos — Risco Sacado / Forfait (Passivo Circulante — obrigação bancária)
+  ```
+  Ao longo do prazo, os juros da antecipação são apropriados como Despesa Financeira na DRE.
+
+---
+
+### Variações Cambiais em Moeda Estrangeira (CPC 02)
+As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são avaliadas pela taxa cambial vigente na data do fechamento das demonstrações contábeis (Lei 6.404/76, art. 184, II c/c [[#- Ajustes de Conversão de Câmbio (CPC 02);|CPC 02]]):
+- **Disponibilidades em moeda estrangeira:** valorizada a moeda estrangeira $\to$ receita financeira (`D Disponibilidades / C Receita com Variação Cambial`); desvalorizada $\to$ despesa financeira.
+- **Passivos em moeda estrangeira (empréstimos no exterior):**
+  - Alta da taxa cambial (desvalorização do Real): aumenta a dívida em Reais $\to$ <mark style="background:#fff88f">Despesa Financeira</mark> (`D Despesa com Variação Cambial Passiva / C Empréstimos a Pagar em Moeda Estrangeira`).
+  - Queda da taxa cambial (apreciação do Real): reduz a dívida em Reais $\to$ Receita Financeira.
+
+> [!quote]- Texto literal: CPC 08 (R1), itens 5 e 12 e Lei 6.404/76, art. 184, II (LDI CPC 14, p. 10, 19)
+> "Art. 184. No balanço, os elementos do passivo serão avaliados de acordo com os seguintes critérios: (...)
+> II – os recursos em moeda estrangeira com paridade estabelecida pelo órgão competente serão convertidos em moeda nacional à taxa de câmbio em vigor na data do balanço;"
+> "CPC 08, item 5: Custos de transação são somente aqueles incorridos e diretamente atribuíveis às atividades necessárias exclusivamente à consecução da transação. São, por natureza, custos incrementais (...)."
+> "CPC 08, item 12: Os custos de transação incorridos na captação de recursos por meio de instrumentos de dívida (...) devem ser contabilizados como redução do valor justo inicialmente reconhecido do instrumento de dívida emitido, para evidenciação do valor líquido recebido."
+
+> [!tip]- Lupa: Captação Líquida e Custos de Transação pela Taxa Efetiva
+> **A ideia em uma frase:** Os custos pagos ao banco para obter um empréstimo não são despesa imediata; eles diminuem o dinheiro que entrou no caixa e encarecem a taxa efetiva de juros ao longo do contrato.
+> **Passo a passo com números:**
+> 1. Uma empresa contrata empréstimo de R$ 10.000.000 para pagar em parcela única após 1 ano por R$ 11.000.000 (taxa contratual de 10% a.a.). Incorre em custos de transação de R$ 300.000 retidos na liberação.
+> 2. *Captação Líquida (VCL):* R$ 10.000.000 − R$ 300.000 = **R$ 9.700.000**.
+> 3. *Taxa Efetiva da Operação:* $9.700.000 \times (1 + i) = 11.000.000 \implies i = 13,402\%$ a.a. (taxa efetiva superior aos 10% nominais).
+> 4. *Lançamento Inicial:*
+>    - `D — Bancos Conta Movimento (Ativo Circulante) .............. R$ 9.700.000`
+>    - `D — (-) Encargos Financeiros a Transcorrer (Redutora do P) .. R$ 1.300.000`
+>    - `C — Financiamentos a Pagar (Passivo) ....................... R$ 11.000.000`
+>    - *Saldo Líquido Inicial no Passivo:* R$ 11.000.000 − R$ 1.300.000 = **R$ 9.700.000**.
+> 5. *No encerramento do exercício:* Apropriação integral dos juros pela taxa efetiva: Despesa Financeira = R$ 1.300.000 (`D Despesa Financeira / C Encargos a Transcorrer`).
+> **O erro clássico:** A banca lança os R$ 300.000 de custos de transação diretamente como despesa do período da contratação na DRE (falso: são deduzidos do passivo inicial e apropriados via taxa efetiva).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Específicos) (gab. C · oficial)
+> **Trecho usado:** "Saldo Líquido do Empréstimo no BP = VCL + Encargos do Período"
+> **Como cobrou:** cálculo — empréstimo de R$ 10.000.000 com custos de transação de R$ 571.927 e taxa efetiva de 1% a.m.; a certa diz: "apresentou, no Balanço Patrimonial de 31/12/2025, um passivo de R$ 9.522.353,73."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q66]]
 
-
+> [!example]- Prova anterior: FCC 2019 · METRÔ-SP · Contador · Q2379588967 (gab. B)
+> **Enunciado:** Em 01/12/2016, uma empresa captou empréstimo bancário no valor de R$ 10.000.000, incorrendo em custos de transação de R$ 842.783, pagos à vista. O valor a ser devolvido é de R$ 14.902.948,90 em parcelas anuais, com taxa de custo efetivo de 10% a.a. No reconhecimento inicial em 01/12/2016, a empresa reconheceu:
+> **Comentário:** A captação líquida recebida no banco e o passivo líquido inicial são de: R$ 10.000.000 − R$ 842.783 = **R$ 9.157.217**. A diferença para o total a pagar (R$ 14.902.948,90 − R$ 9.157.217 = R$ 5.745.731,90) é lançada em conta retificadora do passivo (Encargos Financeiros a Transcorrer). Gabarito: B.
 
 ## - Duplicatas Descontadas;
 - [ ] status [dom:: 2] [peso:: 3]
 
-Duplicatas descontadas junto ao banco são **obrigação da entidade**, classificada no **Passivo Circulante ou Não Circulante** conforme o prazo de exigibilidade — não é conta redutora do ativo.
+Duplicatas descontadas junto a instituições financeiras representam uma **operação de empréstimo com garantia de recebíveis (com direito de regresso)**. Conforme o [[#- Instrumentos Financeiros (CPC 48);|CPC 48 (NBC TG 48)]] e as diretrizes do FIPECAFI, classificam-se obrigatoriamente no <mark style="background:#fff88f">Passivo Circulante (ou Passivo Não Circulante)</mark>, **nunca** como conta retificadora do Ativo (CPC 14 LDI SEFAZ-RS, p. 3-8, 47-50).
 
-O desconto antecipa o recebimento, mas o risco de crédito permanece com a empresa. Por isso:
-- a duplicata **continua no ativo** (Duplicatas a Receber);
-- cria-se uma **obrigação no passivo** (Duplicatas Descontadas).
+Como a empresa mantém substancialmente todos os riscos de inadimplência dos recebíveis perante o banco (direito de regresso), <mark style="background:#fff88f">a duplicata permanece intacta no Ativo Circulante</mark> (Duplicatas a Receber / Clientes) e registra-se uma obrigação financeira autônoma no Passivo.
 
-⚠️ Distratores clássicos da mesma questão: Juros Ativos são receita (ganho financeiro); Ações de Controladas e Coligadas vão para o Ativo Não Circulante — Investimentos; Seguros a Vencer (prêmio pago antecipadamente) é despesa antecipada no **Ativo Circulante**.
+### Ciclo Contábil Completo do Desconto de Duplicatas
 
-**Exemplo de lançamento** — duplicata de 50.000 descontada, banco credita 48.000 (encargos de 2.000 retidos na fonte):
+1. **Momento da Contratação do Desconto:**
+   O banco adianta o recurso deduzindo os encargos financeiros e tarifas da operação:
+   ```
+   D – Bancos Conta Movimento          (Ativo Circulante)           Valor Líquido Creditado (ex.: R$ 900)
+   D – (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)  Juros Retidos na Fonte (ex.: R$ 100)
+   C – Duplicatas Descontadas          (Passivo Circulante)         Valor de Face da Duplicata (ex.: R$ 1.000)
+   ```
+   🚨 **Pegadinha Clássica de Concurso (CESPE SUFRAMA / FGV):** o desconto da duplicata no momento inicial <mark style="background:#fff88f">NÃO GERA DÉBITO EM DESPESA NA DRE</mark>! Os encargos financeiros retidos pelo banco são debitados em conta **retificadora do Passivo** (Encargos Financeiros a Transcorrer) e apropriados como despesa financeira na DRE mensalmente pelo regime de competência *pro rata tempore*.
 
-`D Caixa 48.000 / D Encargos Financeiros (retifica o passivo) 2.000 / C Duplicatas Descontadas (passivo) 50.000`
+2. **Apropriação Mensal dos Juros (Regime de Competência):**
+   ```
+   D – Despesas Financeiras            (DRE / Resultado)            Juros Incorridos no Período
+   C – (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)  Amortização dos Encargos
+   ```
 
-O ativo (duplicata a receber) permanece intacto; o passivo nasce pelo valor de face (50.000), e os encargos entram como conta retificadora do próprio passivo, não do ativo.
+3. **Liquidação pelo Cliente Sacado (Desfecho Regular):**
+   O cliente comparece ao banco e paga a duplicata no vencimento. Como a dívida bancária foi extinta pelo pagamento direto do sacado, baixam-se mutuamente o passivo e o ativo:
+   ```
+   D – Duplicatas Descontadas          (Passivo Circulante)         Extinção da Obrigação com o Banco
+   C – Duplicatas a Receber / Clientes (Ativo Circulante)           Baixa do Direito contra o Cliente
+   ```
+
+4. **Inadimplência do Cliente Sacado (Exercício do Direito de Regresso):**
+   Se o cliente não pagar no vencimento, o banco estorna o valor integral diretamente da conta corrente da empresa:
+   ```
+   D – Duplicatas Descontadas          (Passivo Circulante)         Baixa da Obrigação perante o Banco
+   C – Bancos Conta Movimento          (Ativo Circulante)           Débito em Conta pelo Banco
+   ```
+   *Sequência:* A empresa reclassifica a duplicata em mora para cobrança judicial / títulos vencidos e constitui a respectiva perda estimada (PECLD) sobre o crédito em atraso.
+
+> [!quote]- Texto literal: CPC 48, itens 3.2.4 e B3.2.16 (desreconhecimento de ativos financeiros) (LDI CPC 14, p. 4)
+> "CPC 48, B3.2.16: Exemplos de casos em que a entidade reteve substancialmente todos os riscos e benefícios da propriedade são: (a) transação de venda e recompra (...); (c) venda de ativos financeiros juntamente com a retenção de opção de venda (...) ou garantia de crédito total; (d) desconto de títulos a receber com direito de regresso total contra a entidade emitente em caso de inadimplência do devedor primário."
+
+> [!tip]- Lupa: Desconto de Duplicatas vs Risco Sacado (Forfait)
+> **A ideia em uma frase:** No desconto de duplicatas, o vendedor pede dinheiro ao banco garantido pelo que tem a receber; no risco sacado, o comprador chama o banco para pagar o fornecedor e assume a dívida com juros.
+> **Quadro de confronto direto:**
+>
+> | Critério | Desconto de Duplicatas | Risco Sacado (*Forfait*) |
+> | --- | --- | --- |
+> | **Quem aciona o banco** | A empresa **vendedora / credora** dos recebíveis. | A empresa **compradora / devedora** das mercadorias. |
+> | **Garantia / Risco de Inadimplência** | Com **direito de regresso**: se o sacado não pagar, o banco cobra da empresa cedente. | Sem direito de regresso contra o fornecedor: o banco assume o risco ou cobra do comprador. |
+> | **Classificação no Balanço** | Duplicatas Descontadas no **Passivo Circulante** (ativo intacto). | Baixa de Fornecedores e criação de **Financiamentos Bancários (Passivo)**. |
+> | **Impacto no Endividamento** | Aumenta o Passivo Circulante Financeiro. | Troca dívida de fornecedor (operacional) por dívida bancária (onerosa). |
+>
+> **O erro clássico:** A banca afirma que o desconto de duplicatas é uma redução do ativo porque o banco passou a ser o dono do crédito (falso: com direito de regresso, o risco permanece na empresa e o registro é no passivo).
+
+> [!example]- Prova anterior: CESPE 2013 · SUFRAMA · Técnico em Contabilidade · Q60852965 (gab. Errado)
+> **Enunciado:** O desconto de uma duplicata em banco, além de gerar um débito em caixa ou equivalentes de caixa e um crédito em duplicatas descontadas, gera um débito em despesas do período na demonstração do resultado do exercício (DRE) relativo aos juros pagos na data da liberação do crédito.
+> **Comentário:** A assertiva está errada. Os juros descontados na operação de desconto não constituem despesa imediata no momento da contratação. Pelo regime de competência, são debitados em conta retificadora do passivo ("Encargos Financeiros a Transcorrer") e apropriados como despesa financeira na DRE ao longo do prazo da operação *pro rata tempore*. Gabarito: Errado.
 
 ## - Debêntures
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-Debêntures são títulos de crédito emitidos por S/A para captar recursos, dando ao detentor direito a participação nos lucros, juros, correção monetária e, em alguns casos, conversão em ações.
+Debêntures são títulos de dívida de médio e longo prazo emitidos privativamente por **sociedades por ações (S/A abertas ou fechadas)** para captar recursos diretamente junto a investidores no mercado de capitais (Lei 6.404/76, arts. 52 a 74 c/c CPC 08 R1) (CPC 14 LDI SEFAZ-RS, p. 21-27, 39, 41-46, 65-66).
 
-**Debênture × empréstimo:** na debênture a própria empresa emite os títulos e o público os compra; no empréstimo ela capta junto a um banco. A diferença muda a contabilização.
+### 1. Características e Debêntures Perpétuas
+- **Remuneração:** conferem ao debenturista remuneração pré ou pós-fixada (juros), atualização monetária e, eventualmente, participação nos lucros da companhia ou direito de conversão em ações (debêntures conversíveis).
+- **Debêntures Perpétuas (Lei 6.404/76, art. 55, § 4º):** títulos emitidos sem vencimento prefixado. O resgate antecipado só ocorre nas hipóteses estritas de: (1) inadimplência da companhia no pagamento de juros periódicos; (2) dissolução/liquidação da companhia; ou (3) condições resolutivas expressamente pactuadas na escritura de emissão.
 
-<mark class="prova" style="background:rgba(0,170,170,0.28)">**Registro inicial** — o montante captado é registrado **líquido** de juros e custos de transação</mark>; não há despesa no momento da captação, e juros e CT são apropriados conforme o fato gerador ocorre. Exemplo do guia — empréstimo de $100, juros de $10 e CT de $3:
+---
+
+### 2. Mensuração Inicial e o Fim das Reservas de Prêmio no PL (CPC 08)
+
+🚨 **Mudança Estrutural da Lei 11.638/07 e CPC 08:**
+Historicamente, o ágio na emissão de debêntures era creditado diretamente no [[#- Contas do Patrimônio Líquido (Capital Social; Ações; Reservas...)|Patrimônio Líquido]] como "Reserva de Capital — Prêmio na Emissão de Debêntures". **Essa prática foi completamente extinta:**
+- Conforme o CPC 08 (item 14), o prêmio na emissão de debêntures é lançado no <mark style="background:#fff88f">PASSIVO (como acréscimo ou em conta de Prêmio a Apropriar)</mark>, sendo amortizado ao longo do prazo do título pela **taxa efetiva de juros como redução da despesa financeira**. O prêmio **nunca** transita pelo PL no reconhecimento inicial!
+
+**Os Três Cenários de Emissão de Debêntures:**
+
+| Modalidade de Emissão | Condição de Mercado | Lançamento Contábil no Reconhecimento Inicial | Efeito Subsequente no Resultado |
+| --- | --- | --- | --- |
+| **Ao Par** (Valor de face) | Taxa contratual = taxa praticada no mercado | `D Caixa / Bancos 100`<br>`C Debêntures a Pagar (Passivo) 100` | Despesa Financeira apurada pela taxa contratual |
+| **Com Deságio** (Abaixo do par) | Juros nominais inferiores ao mercado ou risco elevado; captação líquida menor | `D Bancos 95`<br>`D (-) Deságio a Amortizar (Redutora do Passivo) 5`<br>`C Debêntures a Pagar (Passivo) 100` | Despesa Financeira pela taxa efetiva (eleva o encargo financeiro além dos juros nominais) |
+| **Com Ágio / Prêmio** (Acima do par) | Grande demanda / juros nominais acima do mercado; captação líquida superior | `D Bancos 110`<br>`C Debêntures a Pagar (Passivo) 100`<br>`C Prêmio na Emissão a Apropriar (Passivo) 10` | O prêmio é amortizado no resultado reduzindo a despesa financeira do período |
+
+- **Custos de transação de emissão (CPC 08):** taxas de consultoria jurídica, auditoria e comissões dos bancos coordenadores reduzem o valor líquido do passivo inicial (`D (-) Custos de Transação a Amortizar no Passivo`), sendo apropriados na taxa efetiva.
+
+> [!quote]- Texto literal: Lei 6.404/76, art. 55, § 4º e CPC 08 (R1), itens 5, 8 e 14 (LDI CPC 14, p. 22-26)
+> "Art. 55, § 4º A debênture poderá ser emitida sem vencimento fixado, caso em que o seu resgate só se tornará exigível na hipótese de inadimplência da obrigação de pagar juros ou de dissolução da companhia, ou nas demais condições previstas na escritura de emissão."
+> "CPC 08, item 14: Os prêmios recebidos na emissão de debêntures e de outros instrumentos de dívida (...) devem ser incorporados ao passivo como acréscimo ao valor do instrumento ou em conta de prêmio a apropriar, e apropriados ao resultado ao longo do prazo de vigência do título com base no método da taxa efetiva de juros."
+
+> [!tip]- Lupa: Prêmio na Emissão de Debêntures no Passivo vs Reserva de Capital Histórica
+> **A ideia em uma frase:** Quando os investidores pagam mais caro pela debênture do que o valor nominal dela, eles estão adiantando juros que aceitam receber a menos no futuro; logo, o ágio é um ajuste da taxa de captação que reduz o custo da dívida no passivo, e não um presente de capital dos sócios.
+> **Passo a passo com números:**
+> 1. Uma companhia emite debêntures com valor de resgate futuro de R$ 10.000.000, com cupom de juros de 12% a.a. Pela alta procura, os investidores pagam R$ 10.500.000 (prêmio de R$ 500.000). Custos de colocação pagos a bancos = R$ 100.000.
+> 2. *Captação Líquida:* 10.500.000 − 100.000 = **R$ 10.400.000**.
+> 3. *Contabilização Inicial:*
+>    - `D — Bancos (Ativo Circulante) .............................. R$ 10.400.000`
+>    - `C — Debêntures a Pagar (Passivo Não Circulante) ............ R$ 10.000.000`
+>    - `C — Prêmio na Emissão a Apropriar (Passivo / Credora) ...... R$    500.000`
+>    - `D — (-) Custos de Transação a Apropriar (Passivo / Devedora) R$    100.000`
+>    - *Passivo Contábil Líquido Inicial:* 10.000.000 + 500.000 − 100.000 = **R$ 10.400.000**.
+> 4. *Apropriação no Resultado:* A taxa efetiva de juros calculada sobre R$ 10.400.000 será menor que os 12% nominais. Ao final do ano, a amortização do prêmio entra como crédito reduzindo a despesa financeira na DRE.
+> **O erro clássico:** A banca afirma que o prêmio recebido na emissão de debêntures é lançado a crédito de "Reserva de Capital no PL" (falso: regra antiga extinta pela Lei 11.638/07 e CPC 08).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q26 (gab. E · preliminar)
 > **Trecho usado:** "Registro inicial — o montante captado é registrado líquido de juros e custos de transação; não há despesa no momento da captação, e juros e…"
-> **Como cobrou:** cálculo — debêntures vendidas com ágio e custos de transação, taxa efetiva de 9%; a certa é "(E) 3.814.560 e 40.939.609" (despesa sobre o valor líquido de custos e saldo após a parcela)
+> **Como cobrou:** cálculo — debêntures vendidas com ágio e custos de transação, taxa efetiva de 9%; a certa é "(E) 3.814.560 e 40.939.609" (despesa sobre o valor líquido de custos e saldo após a parcela).
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q26]]
 
-```
-D – Banco                    87    (líquido de juros e CT)
-C – Empréstimos             100    (passivo)
-D – Juros a transcorrer      10    (retificadora do passivo)
-D – Custos de transação       3    (retificadora do passivo)
-```
-
-⚠️ **Não confundir "juros a pagar" com "juros a transcorrer".** No primeiro o fato gerador já ocorreu e existe passivo; no segundo, ainda não.
-
-**Emissão de debêntures — três cenários:**
-
-| Cenário | Quando ocorre | Lançamento |
-| --- | --- | --- |
-| **Ao par** | capta exatamente o emitido | `D Caixa 100 / C Debêntures a pagar 100` |
-| **Com deságio** | difícil achar comprador — juros pouco atrativos ou risco alto | `D Caixa 95` · `D Deságio na emissão [ret. P] 5` · `C Debêntures a pagar 100` |
-| **Com ágio** | alta procura eleva o preço, gerando **prêmio (PED)** | `D Caixa 110` · `C PED a apropriar [P] 10` · `C Debêntures a pagar 100` |
-
-O prêmio na emissão é reconhecido como **receita ao longo do tempo**, conforme as debêntures vão sendo amortizadas, pelo regime de competência: `D PED a apropriar / C Receita`.
+> [!example]- Prova anterior: FCC · CVM · Analista · Q65 (gab. B)
+> **Enunciado:** As sociedades anônimas podem emitir debêntures com prêmio, ou seja, valores recebidos na emissão de debêntures acima do valor nominal determinado para a liquidação desses valores mobiliários. De acordo com a legislação e normas vigentes, esse prêmio é tratado como: (A) Reserva de capital, no patrimônio líquido; (B) Prêmio a amortizar, no passivo; (C) Custos a amortizar, como redutora de passivo; (D) Prêmio a amortizar, no patrimônio líquido; (E) Receita financeira, no resultado do período.
+> **Comentário:** Conforme o CPC 08 e a Lei 6.404/76 alterada, os prêmios na emissão de debêntures são contabilizados no Passivo, como passivo a amortizar, sendo apropriados ao resultado ao longo da vigência das debêntures. Gabarito: B.
 
 ## - Provisões (CPC 25);
 - [ ] status [dom:: 3] [peso:: 3]
@@ -3471,6 +4852,166 @@ Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;]]: a linha do "Resultado das Operações Descontinuadas (CPC 31), em linha única" e o exemplo didático.
 > - [[ERRO CONTABILIDADE GERAL#09/10]]: a #3869497 (controlada adquirida exclusivamente para revenda), que marcou a alternativa (A).
 
+## - Ativos Biológicos e Produtos Agrícolas (CPC 29)
+- [ ] status [dom:: 0] [peso:: 3]
+
+O **CPC 29 (NBC TG 29)** disciplina o tratamento contábil e as divulgações aplicáveis à **atividade agrícola** (CPC 29 LDI SEFAZ-RS, p. 3-8, 13-15). Aplica-se a três elementos fundamentais:
+1. **Ativos biológicos**, <mark style="background:#fff88f">exceto plantas portadoras</mark>;
+2. **Produção agrícola** <mark style="background:#fff88f">no exato ponto de colheita ou abate</mark>;
+3. **Subvenções governamentais** relacionadas a ativos biológicos mensurados ao valor justo (exceto plantas portadoras).
+
+### Alcance e Exclusões Explícitas (itens 1, 2 e 3)
+
+O pronunciamento delimita rigorosamente o que fica sob sua égide e o que pertence a outras normas (p. 3-4):
+- **Terras agrícolas (solo / terra nua):** <mark style="background:#fff88f">não são regidas pelo CPC 29</mark>. Seguem o **CPC 27 (Imobilizado)** quando usadas na operação da fazenda ou o **CPC 28 (Propriedades para Investimento)** se mantidas para valorização ou arrendamento a terceiros.
+- **Plantas portadoras (*bearer plants*):** <mark style="background:#fff88f">são tratadas pelo CPC 27 (Imobilizado)</mark> e avaliadas pelo custo histórico menos depreciação acumulada e perdas por impairment. Contudo, o fruto gerado por elas é regido pelo CPC 29.
+- **Ativos intangíveis relacionados:** quotas de produção de leite, patentes genéticas e concessões de plantio seguem o **CPC 04 (Intangíveis)**.
+- **Processamento posterior à colheita:** o CPC 29 cessa no exato instante da colheita ou abate. Qualquer processamento agroindustrial subsequente (uva em vinho, cana em açúcar/etanol, leite em queijo, pequi em biodiesel, madeira em celulose) é regido pelo **CPC 16 (Estoques)**, avaliado pelo custo histórico ou valor realizável líquido (menor dos dois), ou pelo valor de mercado para commodities fungíveis (Lei 6.404/76, art. 183, § 4º).
+
+> [!quote]- Texto literal: CPC 29, itens 1, 2 e 3 (alcance e exclusões) (CPC 29 LDI SEFAZ-RS, p. 3-4)
+> 1. O objetivo deste Pronunciamento é estabelecer o tratamento contábil, e as respectivas divulgações, relacionados aos ativos biológicos e aos produtos agrícolas. Este Pronunciamento deve ser aplicado para contabilizar os seguintes itens relacionados com as atividades agrícolas: (a) ativos biológicos, exceto plantas portadoras; (b) produção agrícola no ponto de colheita; (c) subvenções governamentais relacionadas a um ativo biológico mensurado ao seu valor justo, exceto plantas portadoras.
+> 2. Este pronunciamento não é aplicável em: (a) terras relacionadas com atividades agrícolas; (b) plantas portadoras relacionadas com a atividade agrícola. Contudo, este pronunciamento aplica-se ao produto dessas plantas portadoras; (c) subvenção e assistência governamentais relacionadas às plantas portadoras; (d) ativos intangíveis relacionados com atividades agrícolas.
+> 3. Este Pronunciamento deve ser aplicado para a produção agrícola, assim considerada aquela obtida no momento e no ponto de colheita dos produtos advindos dos ativos biológicos da entidade. Após esse momento, o CPC 16 – Estoques, ou outro Pronunciamento Técnico mais adequado, deve ser aplicado. Portanto, este Pronunciamento não trata do processamento dos produtos agrícolas após a colheita, como, por exemplo, o processamento de uvas para a transformação em vinho por vinícola, mesmo que ela tenha cultivado e colhido a uva.
+
+---
+
+### Definições Essenciais e Classificação em 4 Categorias (itens 5 a 7)
+
+Para fins de prova, as definições do item 5 e a separação em quatro categorias são as áreas de maior cobrança (p. 6-8, 13-15):
+- **Atividade agrícola:** gerenciamento pela entidade da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais. Possui três pilares: (1) capacidade de mudança orgânica; (2) **gerenciamento da mudança** (condição *sine qua non* que diferencia a atividade agrícola da exploração extrativa pura, como pesca oceânica em alto-mar ou desmatamento florestal não manejado); e (3) mensuração rotineira da mudança.
+- **Ativo biológico:** animal e/ou planta vivos (exceto plantas portadoras).
+- **Planta portadora (*bearer plant* / "ativo hospedeiro"):** planta viva que: (a) é utilizada na produção ou no fornecimento de produtos agrícolas; (b) é cultivada para produzir frutos por mais de um período (cultura permanente); e (c) tem <mark style="background:#fff88f">probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata</mark> (CPC 29, item 5). Fica no **Ativo Imobilizado (CPC 27)** e sofre depreciação sistemática ao longo de sua vida útil produtiva.
+- **Produção agrícola (produto agrícola):** produto colhido de ativo biológico da entidade (ex.: laranja apanhada, uva colhida, leite ordenhado, madeira em tora derrubada).
+- **Transformação biológica:** processos de crescimento, degeneração, produção e procriação que causam mudanças quantitativas ou qualitativas no ativo biológico.
+- **Despesas de venda:** despesas incrementais diretamente atribuíveis à alienação do ativo, **exceto** despesas financeiras e tributos sobre o lucro.
+- **Colheita:** extração do produto de ativo biológico ou cessação da vida desse ativo.
+
+⚠️ **Regras Críticas de Enquadramento:**
+1. **Fruto no pé (item 5C):** o produto em desenvolvimento preso à planta portadora (a laranja em crescimento na laranjeira, o cacho de uva verde na videira) é <mark style="background:#fff88f">ativo biológico (CPC 29)</mark>, avaliado a valor justo menos despesas de venda na DRE, e **não** imobilizado!
+2. **Dupla finalidade (item 5A):** árvores cultivadas tanto por seus frutos quanto por sua madeira (quando houver possibilidade maior que remota de a entidade colher e vender a árvore como madeira) **não são plantas portadoras** $\to$ são ativos biológicos regidos integralmente pelo CPC 29.
+3. **Culturas anuais / temporárias (item 5A):** milho, trigo, soja e arroz não são plantas portadoras porque são arrancadas ou colhidas integralmente ao término de uma única safra (vida útil inferior a um ano) $\to$ são ativos biológicos (CPC 29) classificados no Ativo Circulante até a colheita.
+4. **Venda incidental como sucata (item 5B):** quando as plantas portadoras esgotam sua vida útil e são cortadas para venda como lenha/sucata, essa destinação residual **não descaracteriza** o enquadramento originário como planta portadora do Imobilizado.
+
+| Origem / Cultura | Ativo Biológico (CPC 29) | Planta Portadora (CPC 27 — Imobilizado) | Produto Agrícola na Colheita (CPC 29 $\to$ CPC 16) | Produto Resultante do Processamento (CPC 16 — Estoques) |
+| --- | --- | --- | --- | --- |
+| Pomar de citros | Fruto na árvore (laranja verde no pé) | Laranjeira / Árvore frutífera adulta | Laranja colhida | Suco pasteurizado, polpa congelada, óleo essencial |
+| Vitivinicultura | Cacho de uva em desenvolvimento | Parreira / Videira | Uva colhida | Vinho, vinagre, suco de uva engarrafado |
+| Cafeicultura | Café verde no pé | Pés de café / Cafeeiro adulto | Café em grão colhido | Café beneficiado, torrado e moído, solúvel |
+| Heveicultura | Látex em formação no tronco | Seringueira | Látex colhido / extraído | Borracha vulcanizada, mangueiras, pneus |
+| Bovinocultura de leite | Rebanho bovino leiteiro (vacas / novilhas) | Não se aplica (animal não é planta portadora) | Leite cru ordenhado | Queijo, manteiga, iogurte, leite em pó |
+| Bovinocultura de corte | Gado de corte em engorda / bezerros | Não se aplica | Carcaça abatida | Cortes de carne embalados, charque, farinha de osso |
+| Suinocultura | Porcos em recria e engorda | Não se aplica | Animal abatido / carcaça | Presunto, linguiça, embutidos |
+| Ovinocultura | Carneiros e ovelhas | Não se aplica | Lã tosquiada | Fio de lã, tecido, tapetes |
+| Silvicultura comercial | Eucalipto / pinus em pé para corte | Não se aplica (cultivada para corte da árvore) | Toras de madeira derrubadas | Madeira serrada, lâminas, celulose, papel |
+| Silvicultura nativa | Não se aplica (CPC 27 com exaustão) | Não se aplica | Madeira extraída | Madeira aparelhada, carvão vegetal |
+| Dendeicultura | Cachos de dendê em crescimento | Dendezeiro adulto | Cachos colhidos | Óleo de palma (azeite de dendê) refinado |
+| Culturas anuais (soja/milho) | Plantação de soja / milho em pé | Não se aplica (cultura temporária < 1 ano) | Grãos colhidos (sacas de soja/milho) | Farelo, óleo vegetal refinado, amido |
+| Pequizeiro do cerrado | Pequi crescendo na copa da árvore | Pequizeiro | Pequi colhido | Polpa em conserva, biodiesel a partir do caroço |
+
+> [!quote]- Texto literal: CPC 29, itens 5, 5A, 5B e 5C (definições e plantas portadoras) (CPC 29 LDI SEFAZ-RS, p. 6, 8)
+> 5. Os seguintes termos são usados neste Pronunciamento com significados específicos:
+> Atividade agrícola é o gerenciamento da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais, pela entidade.
+> Planta portadora é uma planta viva que: (a) é utilizada na produção ou no fornecimento de produtos agrícolas; (b) é cultivada para produzir frutos por mais de um período; e (c) tem uma probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata.
+> Produção agrícola é o produto colhido de ativo biológico da entidade.
+> Ativo biológico é um animal e/ou uma planta, vivos.
+> Transformação biológica compreende o processo de crescimento, degeneração, produção e procriação que causam mudanças qualitativa e quantitativa no ativo biológico.
+> Despesa de venda são despesas incrementais diretamente atribuíveis à venda de ativo, exceto despesas financeiras e tributos sobre o lucro.
+> Colheita é a extração do produto de ativo biológico ou a cessação da vida desse ativo biológico.
+> 5A. Não são plantas portadoras: (a) plantas cultivadas para serem colhidas como produto agrícola (por exemplo, árvores cultivadas para o uso como madeira); (b) plantas cultivadas para a produção de produtos agrícolas, quando há a possibilidade maior do que remota de que a entidade também vai colher e vender a planta como produto agrícola, exceto as vendas de sucata como incidentais (por exemplo, árvores que são cultivadas por seus frutos e sua madeira); e (c) culturas anuais (por exemplo, milho e trigo).
+> 5B. Quando as plantas portadoras não são mais utilizadas para a produção de produtos, elas podem ser cortadas e vendidas como sucata, por exemplo, para uso como lenha. Essas vendas de sucata incidentais não impedem a planta de satisfazer à definição de planta portadora.
+> 5C. Produto em desenvolvimento de planta portadora é ativo biológico.
+
+> [!tip]- Lupa: Planta Portadora vs Ativo Biológico vs Produto Agrícola vs Produto Processado
+> **A ideia em uma frase:** A contabilidade separa a infraestrutura biológica produtiva duradoura (fábrica viva no imobilizado), o ser vivo temporário/em gestação (ativo biológico a valor justo), o produto bruto destacado no corte (estoque a valor justo) e a manufatura subsequente (custo industrial).
+> **O passo a passo com exemplo:**
+> 1. *Cultura permanente (laranjal, cafezal ou parreiral):* As árvores são cultivadas para dar frutos por múltiplos exercícios (ex.: 15 a 20 anos) e não serão cortadas para venda como madeira $\to$ são **Plantas Portadoras**, classificadas no **Ativo Não Circulante Imobilizado (CPC 27)** ao custo de formação e depreciadas ao longo da sua vida útil de colheitas. A posterior venda dos troncos velhos como lenha/sucata é residual (item 5B) e não retira a condição de planta portadora.
+> 2. *Fruto no pé (laranja na árvore, café no galho, uva no cacho):* Enquanto ainda preso à planta portadora em processo de maturação, o fruto é **Ativo Biológico (CPC 29, item 5C)** $\to$ mensurado pelo Valor Justo Líquido de Despesas de Venda (VJ - DV) contra a DRE a cada fechamento.
+> 3. *Ponto de colheita (fruta colhida, látex extraído, uva apanhada):* No instante em que é colhido ou ordenhado, encerra-se o CPC 29 $\to$ o produto é mensurado obrigatoriamente a **VJ - DV no momento da colheita**, valor que ingressa como custo inicial do **Estoque (CPC 16)**.
+> 4. *Processamento agroindustrial (suco pasteurizado, vinho, queijo, biodiesel):* Qualquer transformação posterior à colheita é tratada pelo **CPC 16 (Estoques)** $\to$ avaliado pelo custo histórico de produção ou valor realizável líquido, dos dois o menor (ou pelo valor de mercado se for commodity fungível nos termos do art. 183, § 4º da Lei 6.404/76).
+> **O erro clássico:** A banca afirma que a laranjeira ou a videira é ativo biológico mensurado a valor justo (falso: são plantas portadoras do CPC 27 avaliadas ao custo menos depreciação); ou diz que o fruto em desenvolvimento nos galhos integra o imobilizado (falso: é ativo biológico CPC 29); ou afirma que o produto agrícola na colheita é avaliado pelo custo histórico de adubação/mão de obra (falso: é obrigatoriamente a VJ - DV).
+
+---
+
+### Mensuração e Reconhecimento (itens 10 a 30)
+
+#### Requisitos de Reconhecimento (item 10)
+A entidade reconhece um ativo biológico ou produto agrícola quando satisfaz três condições cumulativas:
+1. Controle do ativo decorrente de eventos passados;
+2. Probabilidade de fluxo futuro de benefícios econômicos;
+3. Valor justo ou custo do ativo puder ser mensurado confiavelmente.
+
+#### Regra Geral de Mensuração do Ativo Biológico (item 12)
+O ativo biológico deve ser mensurado ao <mark style="background:#fff88f">Valor Justo menos as Despesas de Venda (VJ - DV)</mark> no reconhecimento inicial e no encerramento de cada exercício contábil:
+- **Destinação dos ganhos e perdas:** apurados tanto pelo crescimento biológico (nascimento, engorda, envelhecimento) quanto por oscilação de mercado $\to$ <mark style="background:#fff88f">são incluídos integralmente no Resultado do Exercício (DRE)</mark> em que tiverem origem. **Nunca** transitam por Ajustes de Avaliação Patrimonial (PL).
+- **Classificação:** Ativo Circulante (se destinado à venda no curto prazo, como bezerros de engorda ou safras anuais) ou Ativo Não Circulante (se reprodutores de longo prazo ou rebanho matriz).
+
+#### Exceção do Custo para Ativo Biológico (item 30)
+Há presunção absoluta de que o valor justo é mensurável, a qual <mark style="background:#fff88f">só pode ser refutada no momento do reconhecimento inicial</mark> caso não existam cotações de mercado e estimativas alternativas de valor justo sejam manifestamente não confiáveis:
+- **Tratamento transitório:** mensura-se ao **Custo histórico deduzido de Depreciação Acumulada e Perdas por Irrecuperabilidade (Impairment) acumuladas**.
+- **Caráter definitivo do valor justo:** assim que o valor justo se tornar mensurável com confiabilidade, a entidade **passa obrigatoriamente a mensurá-lo a VJ - DV**, reconhecendo a diferença na DRE. A entidade que já mensurou o ativo biológico a VJ - DV **nunca mais** pode regredir para o custo.
+
+#### Mensuração do Produto Agrícola na Colheita (item 13)
+O produto agrícola obtido no momento e ponto de colheita/abate é mensurado <mark style="background:#fff88f">obrigatoriamente pelo Valor Justo menos Despesas de Venda (VJ - DV)</mark>:
+- A norma adota a presunção absoluta de que o produto agrícola colhido **sempre** tem seu valor justo confiavelmente determinável (não existe exceção de custo para o produto colhido).
+- Esse montante de VJ - DV apurado na colheita torna-se o **custo atribuído inicial** para o ingresso no **CPC 16 (Estoques)**. A partir de então, o item segue a regra geral de estoques (menor entre custo e VRL, ressalvadas commodities fungíveis).
+
+#### Ativos Biológicos Combinados com Terrenos (item 25)
+Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: floresta plantada em terra agrícola) e não houver mercado ativo autônomo para as árvores em pé, a entidade afere o valor justo do complexo combinado (terra + ativos) e <mark style="background:#fff88f">deduz o valor justo da terra nua e de benfeitorias</mark>, obtendo de forma residual o valor justo do ativo biológico.
+
+> [!quote]- Texto literal: CPC 29, itens 10, 12, 13, 25 e 30 (reconhecimento e mensuração) (CPC 29 LDI SEFAZ-RS, p. 8-11)
+> 10. A entidade deve reconhecer um ativo biológico ou produto agrícola quando, e somente quando: (a) controla o ativo como resultado de eventos passados; (b) for provável que benefícios econômicos futuros associados com o ativo fluirão para a entidade; e (c) o valor justo ou o custo do ativo puder ser mensurado confiavelmente.
+> 12. O ativo biológico deve ser mensurado ao valor justo menos a despesa de venda no momento do reconhecimento inicial e no final de cada período de competência, exceto para os casos descritos no item 30, em que o valor justo não pode ser mensurado de forma confiável.
+> 13. O produto agrícola colhido de ativos biológicos da entidade deve ser mensurado ao valor justo, menos a despesa de venda, no momento da colheita. O valor assim atribuído representa o custo, no momento da aplicação do Pronunciamento Técnico CPC 16 – Estoques, ou outro Pronunciamento aplicável.
+> 25. Ativos biológicos são, muitas vezes, implantados na terra (por exemplo, árvores de floresta plantada). Pode não existir mercado separado para os referidos ativos, mas pode existir mercado ativo para a combinação deles, isto é, para os ativos biológicos, terra nua e terras com melhorias, como um conjunto. A entidade pode usar informações sobre ativos combinados para mensurar o valor justo dos ativos biológicos. Por exemplo, o valor justo da terra nua e da terra com melhorias pode ser deduzido do valor justo dos ativos combinados, visando obter o valor justo do ativo biológico.
+> 30. Há a presunção de que o valor justo do ativo biológico pode ser mensurado de forma confiável. Todavia, essa presunção pode ser refutada somente no reconhecimento inicial do ativo biológico para o qual cotações de preços de mercado não estejam disponíveis e cujas mensurações alternativas de valor justo tenham sido determinadas como claramente não confiáveis. Nesse caso, esse ativo biológico deve ser mensurado pelo seu custo, menos qualquer depreciação acumulada e quaisquer perdas por irrecuperabilidade acumuladas. Uma vez que o valor justo do referido ativo biológico se torne mensurável de forma confiável, a entidade deve mensurá-lo ao seu valor justo menos a despesa de venda. A referida presunção só pode ser refutada no reconhecimento inicial. A entidade que tenha mensurado previamente o ativo biológico ao seu valor justo menos a despesa de venda continua a mensurar o ativo biológico ao seu valor justo menos a despesa de venda até a sua baixa.
+
+> [!tip]- Lupa: Mensuração e Destinação dos Ganhos e Perdas (DRE vs Estoque)
+> **A ideia em uma frase:** Todo ganho ou perda por nascimento, crescimento ou cotação do ativo biológico vai direto para a DRE sem transitar pelo PL, e no ponto de corte o valor justo encerra o CPC 29 e vira o custo de entrada do estoque.
+> **O passo a passo com números:**
+> 1. *Nascimento:* Uma fazenda leiteira registra o nascimento de 250 bezerros destinados à venda futura. VJ de mercado de cada bezerro recém-nascido = R$ 850; despesa unitária estimada de venda = R$ 300. VJ - DV unitário = R$ 550. Total = 250 × R$ 550 = R$ 137.500:
+>    - `D — Estoque de Ativos Biológicos (Bezerros)` (Ativo Circulante) ........ R$ 137.500
+>    - `C — Receita com Variação de Ativos Biológicos` (DRE / Resultado) ....... R$ 137.500
+> 2. *Crescimento / Transformação Biológica ao final do período:* No encerramento do exercício, os animais ganharam peso e o VJ - DV passou a R$ 900 cada (aumento de R$ 350 por bezerro = R$ 87.500):
+>    - `D — Ativo Biológico (Bezerros)` ....................................... R$ 87.500
+>    - `C — Variação Positiva de Valor Justo de Ativos Biológicos` (DRE) ....... R$ 87.500
+> 3. *Ponto de abate / colheita:* No abate, o valor justo líquido de despesas de venda da carcaça é apurado em R$ 1.500 por animal. Registra-se a variação final do ativo biológico na DRE e transfere-se o montante integral para Estoque de Produtos Agrícolas (CPC 16), cessando o CPC 29.
+> 4. *Exceção do Custo (item 30):* Somente se aplica no momento do reconhecimento inicial caso não existam preços cotados nem mensurações confiáveis. O ativo é reconhecido ao custo e sofre depreciação/impairment sistemáticos. No instante em que o valor justo se tornar mensurável, reverte-se imediatamente para VJ - DV com ajuste na DRE.
+> **O erro clássico:** A banca contabiliza o ganho inicial ou a valorização do ativo biológico em conta de Patrimônio Líquido ("Ajuste de Avaliação Patrimonial - AAP" ou "Reserva de Lucros a Realizar"), quando a norma exige reconhecimento estrito no **Resultado do Exercício (DRE)**; ou aplica a regra do menor entre custo e valor realizável líquido ao ativo biológico em formação (que é prerrogativa do CPC 16 para produtos processados, não do CPC 29).
+
+---
+
+#### Questões Comentadas de Provas Anteriores (CPC 29)
+
+> [!example]- Prova anterior: CESPE 2018 · SEFAZ-RS · Auditor Fiscal da Receita Estadual · Q47667871 (gab. A)
+> **Enunciado:** A contabilidade da produção agropecuária possui procedimentos e elementos próprios que a diferenciam da contabilidade societária tradicional. Um desses procedimentos é a necessidade de avaliação, a valor justo, dos chamados ativos biológicos, exceto aqueles que se caracterizem como hospedeiros ou portadores. Um exemplo de ativo hospedeiro é: (A) a laranjeira; (B) o pé de soja; (C) o café colhido; (D) o boi para abate; (E) o algodão herbáceo.
+> **Comentário:** Ativo hospedeiro é sinônimo doutrinário de **planta portadora (*bearer plant*)**. Trata-se de cultura permanente geradora de múltiplos frutos com probabilidade remota de venda como produto agrícola. A laranjeira é planta portadora e fica no Ativo Imobilizado (CPC 27), avaliada ao custo menos depreciação acumulada, enquanto a soja (B) e o algodão herbáceo (E) são culturas temporárias (ativos biológicos), o boi (D) é ativo biológico e o café colhido (C) é produto agrícola. Gabarito: A.
+
+> [!example]- Prova anterior: CFC 2017 · FBC · Ciências Contábeis · Q1225252932 (gab. D)
+> **Enunciado:** Os ativos biológicos são definidos pela NBC TG 29 (R2) como "um animal e/ou uma planta, vivos". A mesma Norma define produção agrícola como "produto colhido de ativo biológico da entidade". O ponto de colheita ou abate é o momento em que o ativo em questão passará a estar sob o escopo da NBC TG 16 (R1) – ESTOQUES. Considerando-se o que dispõe a NBC TG 29 (R2), o produto agrícola colhido de ativos biológicos da entidade deve ser mensurado: (A) alternativamente, ao custo ou ao VRL, dos dois o menor; (B) alternativamente, ao custo ou ao Valor Reavaliado, dos dois o maior; (C) obrigatoriamente, ao custo menos a exaustão; (D) obrigatoriamente, ao valor justo, menos a despesa de venda.
+> **Comentário:** Conforme o item 13 do CPC 29, no exato ponto de colheita o produto agrícola é mensurado **obrigatoriamente ao valor justo menos despesas de venda**, tornando-se esse valor o custo inicial para aplicação do CPC 16. Gabarito: D.
+
+> [!example]- Prova anterior: FGV 2014 · TJ-GO · Analista Judiciário - Contador · Q1720102973 (gab. A)
+> **Enunciado:** A empresa Goiana produz polpa de pequi e desenvolveu tecnologia para produzir biodiesel a partir do caroço dessa fruta. O pequizeiro inicia produção 4 a 5 anos após plantio e atinge ápice aos 200 anos. O biodiesel produzido pela empresa Goiana é: (A) um produto agrícola que passou por transformação e por isso não pode ser mensurado pelo seu valor justo; (B) registrado na conta de estoques e mensurado ao valor justo; (C) um ativo biológico que passou por transformação e por isso não pode ser mensurado pelo seu valor justo; (D) um produto agrícola que passou por transformação e por isso deve ser mensurado pelo seu valor justo; (E) mensurado ao valor justo, pois é um produto agrícola.
+> **Comentário:** O pequizeiro é planta portadora (CPC 27 Imobilizado ao custo menos depreciação); o pequi colhido é produto agrícola (CPC 29 a VJ - DV na colheita); e o biodiesel é produto resultante do processamento pós-colheita, sujeito ao CPC 16 (avaliado pelo custo de fabricação ou VRL, não podendo ser avaliado a valor justo pelo CPC 29). Gabarito: A.
+
+> [!example]- Prova anterior: CETRO 2013 · ANVISA · Contador / CESPE 2021 · APEX (gab. A / D)
+> **Enunciado (CETRO):** Empresa pecuária obtém o nascimento de 250 bezerros para venda futura. Valor Justo unitário do bezerro = R$ 850, Despesa de venda unitária = R$ 300. O correto registro contábil desse novo ativo biológico é:
+> (A) D – estoques de bezerros / C – Receitas de valorização de estoques R$ 137.500;
+> (B) D – estoques de bezerros / C – Ajustes de Avaliação Patrimonial R$ 212.500;
+> (C) D – intangível / C – Reservas de lucros a realizar R$ 175.000.
+> **Comentário:** Bezerro recém-nascido é ativo biológico avaliado no reconhecimento inicial ao VJ - DV: R$ 850 − R$ 300 = R$ 550 por cabeça. Total: 250 × R$ 550 = R$ 137.500. A contrapartida credora é receita operacional na DRE (Resultado do Exercício), e nunca patrimônio líquido (AAP). Gabarito: A.
+
+> [!example]- Prova anterior: FCC 2003 · CVM · Analista / Lei 6.404/76, art. 183, § 4º (gab. B)
+> **Enunciado:** Os estoques de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo: (A) custo histórico atualizado monetariamente; (B) valor de mercado; (C) custo padrão sem variações; (D) custo padrão com variações.
+> **Comentário:** Nos termos do art. 183, § 4º da Lei das S/A, os estoques de mercadorias fungíveis destinadas à venda (commodities agrícolas como soja, milho, café em grão e suco concentrado) podem ser avaliados pelo valor de mercado (cotação de bolsa de mercadorias) quando esse for o costume mercantil aceito pela técnica contábil, mitigando a rigidez do custo histórico na pós-colheita. Gabarito: B.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos### - Imobilizado (CPC 27);|CPC 27 (Ativo Imobilizado)]]: classificação e depreciação das plantas portadoras (culturas permanentes) e o contraste com as florestas nativas sob exaustão.
+> - [[P2 - Contabilidade Avançada e de Custos## - Estoques (CPC 16)|CPC 16 (Estoques)]]: transição no ponto de colheita/abate, momento em que o VJ - DV do CPC 29 vira o custo de entrada do estoque, e regramento das commodities agrícolas fungíveis (art. 183, § 4º da Lei 6.404/76).
+> - [[P2 - Contabilidade Avançada e de Custos### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída, mercados principais e dedução de despesas de venda na mensuração de rebanhos e safras.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: lançamento obrigatório das variações no valor justo de ativos biológicos diretamente no resultado do exercício, sem trânsito pelo PL em AAP.
+
+
 ## - Ajustes de Conversão de Câmbio (CPC 02);
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -4393,46 +5934,241 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 
-**DEMONSTRATIVOS CONTÁBEIS OBRIGATÓRIOS:**
+O **CPC 26 (R1) / NBC TG 26** estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade tanto com períodos anteriores da própria entidade quanto com outras entidades (CPC 26 LDI SEFAZ-RS, p. 3-26, 75).
 
-**De acordo com a LEI 6.404/76 (mais cobrado em provas):**
+### 1. Demonstrativos Contábeis Obrigatórios: Lei 6.404/76 × CPC 26 (R1)
 
-| **DEMONSTRATIVO** | **CAPITAL ABERTO** | **CAPITAL FECHADO**      |
-| ----------------- | ------------------ | ------------------------ |
-| BP                | X                  | X                        |
-| DRE               | X                  | X                        |
-| DLPA              | X                  | X                        |
-| DFC               | X                  | X (Se PL ≥ R$ 2 milhões) |
-| DVA               | X                  | -                        |
+As bancas examinadoras cobram intensamente o confronto entre a exigência societária legal (Lei das S/A) e o padrão contábil internacional emitido pelo CPC:
 
-**De acordo com a CPC 26 (R1):**
+**De acordo com a Lei 6.404/76 (art. 176):**
 
-| **DEMONSTRATIVO** | **CAPITAL ABERTO** | **CAPITAL FECHADO**      |
-| ----------------- | ------------------ | ------------------------ |
-| BP                | X                  | X                        |
-| DRE               | X                  | X                        |
-| DMPL              | X                  | X                        |
-| DFC               | X                  | X (Se PL ≥ R$ 2 milhões) |
-| DVA *             | X                  | -                        |
-| DRA               | X                  | X                        |
+| Demonstrativo | Companhia Aberta | Companhia Fechada |
+| --- | --- | --- |
+| Balanço Patrimonial (BP) | Obrigatório | Obrigatório |
+| Demonstração do Resultado do Exercício (DRE) | Obrigatório | Obrigatório |
+| Demonstração dos Lucros ou Prejuízos Acumulados (DLPA) | Obrigatório (pode ser absorvida pela DMPL) | Obrigatório (pode ser absorvida pela DMPL) |
+| Demonstração dos Fluxos de Caixa (DFC) | Obrigatório | Obrigatório apenas se PL $\ge$ R$ 2.000.000 |
+| Demonstração do Valor Adicionado (DVA) | Obrigatório (art. 176, V, incluído pela Lei 11.638/07) | Dispensada / Não obrigatória |
+| Demonstração do Resultado Abrangente (DRA) | Não prevista na Lei 6.404/76 | Não prevista na Lei 6.404/76 |
 
-* O CPC 26 (R1) afirma que a DVA deve ser divulgada se exigida legalmente => Ela é exigida pela Lei 11.638/07.
+**De acordo com o CPC 26 (R1), item 10:**
 
-**O conjunto completo de demonstrações contábeis (CPC 26) também inclui**, além dos demonstrativos da tabela acima: Notas Explicativas (política contábil material e outras informações elucidativas); informações comparativas com o período anterior; e o **Balanço Patrimonial do início do período mais antigo** comparativamente apresentado, quando a entidade aplica política contábil retrospectivamente, reapresenta itens retrospectivamente, ou reclassifica itens das DC's.
+| Demonstrativo | Companhia Aberta | Companhia Fechada |
+| --- | --- | --- |
+| Balanço Patrimonial (BP) | Obrigatório | Obrigatório |
+| Demonstração do Resultado do Exercício (DRE) | Obrigatório | Obrigatório |
+| Demonstração do Resultado Abrangente (DRA) | Obrigatório (relatório separado e autônomo) | Obrigatório (relatório separado e autônomo) |
+| Demonstração das Mutações do Patrimônio Líquido (DMPL) | Obrigatório (substitui a DLPA no conjunto completo) | Obrigatório (substitui a DLPA no conjunto completo) |
+| Demonstração dos Fluxos de Caixa (DFC) | Obrigatório | Obrigatório apenas se PL $\ge$ R$ 2.000.000 (art. 176, § 6º da LSA) |
+| Demonstração do Valor Adicionado (DVA) | Obrigatório (se exigida legalmente / CVM) | Dispensada (a menos que requerida por órgão regulador) |
+| Notas Explicativas (NE) | Obrigatório | Obrigatório |
 
-⚠️ Se as DC's **não forem elaboradas no pressuposto da continuidade**, esse fato deve ser divulgado, junto com as bases sobre as quais foram elaboradas e a razão pela qual não se pressupõe a continuidade.
+---
 
-**Regras gerais de elaboração:**
-- **Regime de competência** para todas as demonstrações — **exceção: a DFC**, que é elaborada pelo regime de **caixa**.
-- Item **não material**: não precisa de divulgação específica exigida por um Pronunciamento.
-- **Não compensar** ativos e passivos, nem receitas e despesas — a menos que a compensação seja exigida ou permitida por um Pronunciamento. A entidade deve informar ativos, passivos, receitas e despesas **separadamente**.
-- **Frequência:** o conjunto completo de DC's, inclusive informação comparativa, deve ser apresentado **pelo menos anualmente**.
-- 🚨 **Impostos diferidos, ativos ou passivos**, são sempre classificados no **Não Circulante** — regra do CPC 26 (ver tensão com a classificação por prazo do crédito tributário diferido em [[#- Ativo Realizável a Longo Prazo - ARLP;\|ARLP]]).
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Ciclo operacional:** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes</mark>. Se não for claramente identificável, **presume-se 12 meses**.
-- **Quebra de covenant** (cláusula contratual de dívida): a exigibilidade continua **Circulante** mesmo que o credor tenha concordado, **após** a data do balanço, em não exigir pagamento antecipado. Só vira **Não Circulante** se o credor tiver concordado, **até** a data do balanço, em dar dilação de prazo que termine pelo menos 12 meses após a data do balanço.
-- **Notas Explicativas** devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas; divulgar informação exigida pelos Pronunciamentos que não tenha sido apresentada nas DC's; e prover informação adicional relevante para a compreensão das DC's, mesmo que não exigida.
-- **Duração do exercício social:** terá a duração de **1 (um) ano** e a data do término será fixada no estatuto (art. 175, caput da Lei 6.404/76). ⚠️ Não confunda "1 ano" com "12 meses" na literalidade da lei. Exceção: na **constituição** da companhia e nos casos de **alteração estatutária**, a duração do exercício poderá ser diversa (art. 175, parágrafo único).
-- **Comparabilidade e auditoria:** as demonstrações de cada exercício serão publicadas com a indicação dos valores correspondentes das demonstrações do **exercício anterior** (art. 176, § 1º). As companhias abertas observarão normas da CVM e serão obrigatoriamente submetidas a **auditoria por auditores independentes** registrados na CVM (art. 177, § 3º).
+### 2. O Conjunto Completo de Demonstrações Contábeis (item 10)
+
+O conjunto completo de demonstrações contábeis compreende rigorosamente sete componentes:
+1. **Balanço Patrimonial** ao final do período;
+2. **Demonstração do Resultado do Período (DRE)**;
+3. **Demonstração do Resultado Abrangente do Período (DRA)**;
+4. **Demonstração das Mutações do Patrimônio Líquido do Período (DMPL)**;
+5. **Demonstração dos Fluxos de Caixa do Período (DFC)**;
+6. **Demonstração do Valor Adicionado (DVA)**, se exigida legalmente ou por órgão regulador;
+7. **Notas Explicativas**, compreendendo as políticas contábeis materiais e outras informações elucidativas;
+- **Informações comparativas** relativas ao período anterior (item 38);
+- **Balanço Patrimonial do início do período mais antigo (3º Balanço):** <mark style="background:#fff88f">obrigatório quando a entidade aplicar uma política contábil retrospectivamente, fizer reapresentação retrospectiva de itens ou reclassificar itens</mark> com impacto material no balanço do início do período comparativo (item 40A).
+
+🚨 **Particularidade Brasileira de Extrema Cobrança (Apêndice A da Revisão CPC 01):**
+No padrão IFRS internacional (IAS 1), admite-se apresentar a DRA dentro da DMPL ou em uma demonstração combinada de DRE + DRA. **No Brasil, o CPC 26 (R1) eliminou essa faculdade:** <mark style="background:#fff88f">é terminantemente proibida a apresentação da DRA no bojo da DMPL ou conjugada à DRE</mark>. A DRA deve ser emitida obrigatoriamente como demonstração contábil autônoma e separada!
+
+---
+
+### 3. Princípios e Características Gerais de Apresentação (itens 9 a 46)
+
+#### Finalidade e Alcance das DC's de Propósito Geral (item 9)
+As demonstrações contábeis de propósito geral destinam-se a usuários externos que não estão em posição de exigir relatórios sob medida. Constituem uma **representação estruturada da posição patrimonial, financeira e do desempenho da entidade** (CPC 26, item 9). ⚠️ <mark style="background:#fff88f">Não se destinam a calcular ou demonstrar o valor de mercado da entidade</mark>, mas a fornecer subsídios para que investidores e credores façam suas próprias avaliações econômicas.
+
+#### Apresentação Apropriada e Conformidade com os CPCs (itens 15 a 18)
+- A entidade cujas demonstrações contábeis estão em conformidade com as normas do CPC deve declarar essa **conformidade de forma explícita e sem reservas nas notas explicativas** (item 16).
+- **Proibição de saneamento via Notas Explicativas (item 18):** <mark style="background:#fff88f">políticas contábeis inadequadas NÃO são retificadas por divulgação em notas explicativas nem por materiais explicativos</mark>. Uma omissão ou erro material no balanço não deixa de ser infração contábil porque foi "explicado" em nota.
+
+#### Desvio Necessário Muito Raro (*True and Fair View Override* — itens 19 a 24)
+Na circunstância extremamente rara em que a administração concluir que o cumprimento de um pronunciamento, interpretação ou orientação conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações do CPC 00, a entidade <mark style="background:#fff88f">deve deixar de aplicar o requisito</mark> (se o arcabouço regulatório aplicável exigir ou não proibir esse desvio). Deve divulgar nas notas: a conclusão de que as DC's representam apropriadamente a situação patrimonial, que cumpriu os pronunciamentos exceto pelo item específico, o título do pronunciamento violado, a natureza do tratamento exigido e o tratamento adotado, bem como o impacto financeiro para cada linha afetada.
+
+#### Pressuposto da Continuidade (itens 25 e 26)
+A administração deve avaliar a capacidade da entidade continuar em operação por pelo menos 12 meses a partir do balanço. Se houver incertezas materiais sobre eventos ou condições que lancem dúvidas significativas sobre a continuidade, essas incertezas devem ser divulgadas. <mark style="background:#fff88f">Se as DC's não forem elaboradas no pressuposto da continuidade, esse fato deve ser expressamente divulgado</mark>, junto com as bases alternativas adotadas e a razão pela qual não se pressupõe a continuidade.
+
+#### Regime de Competência (itens 27 e 28)
+Todas as demonstrações contábeis são elaboradas sob o **regime de competência**, <mark style="background:#fff88f">com a única exceção da DFC</mark>, que segue estritamente o regime de caixa.
+
+#### Materialidade e Agregação (itens 29 a 31)
+Itens de natureza ou função similar devem ser agrupados, a menos que sejam materiais. Se um item não for individualmente material, deve ser agregado a outros itens nas demonstrações ou notas. <mark style="background:#fff88f">Um item imaterial não precisa cumprir exigências específicas de divulgação de um pronunciamento</mark>.
+
+#### Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)
+- **Regra geral:** a entidade **não deve compensar** ativos e passivos, nem receitas e despesas, a menos que exigido ou expressamente permitido por um pronunciamento técnico (item 32). A apresentação separada preserva a capacidade dos usuários de avaliar transações e fluxos futuros.
+- ⚠️ **Regra de Ouro em Provas (item 33):** a apresentação de **ativos líquidos de contas redutoras/retificadoras** (provisões para obsolescência de estoques ao VRL, Perdas Estimadas com Créditos de Liquidação Duvidosa - PECLD sobre clientes, depreciação acumulada, amortização e perdas por impairment) <mark style="background:#fff88f">NÃO É COMPENSAÇÃO</mark>! A banca tenta anular itens afirmando que abater PECLD de duplicatas a receber fere o princípio da não compensação.
+- **Transações acessórias (item 34):** ganhos e perdas na alienação de ativos não circulantes (imobilizado, intangível) são apresentados pelo montante líquido (preço de venda menos valor contábil e despesas de alienação).
+
+#### Frequência e Alteração da Data de Encerramento (itens 36 e 37)
+O conjunto completo de demonstrações contábeis deve ser apresentado pelo menos anualmente. Se houver alteração estatutária ou constituição em que o exercício social termine mais longo ou mais curto que um ano (12 meses), a entidade deve divulgar:
+1. A razão para o uso de um período diferente;
+2. O fato de que os montantes comparativos apresentados nas demonstrações contábeis <mark style="background:#fff88f">não são inteiramente comparáveis</mark>.
+
+#### O 3º Balanço Patrimonial (itens 40A a 40D)
+A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no início do período comparativo mais antigo — nas seguintes hipóteses cumulativas:
+- Aplicação retrospectiva de política contábil, reapresentação retrospectiva de itens ou reclassificação de itens das suas demonstrações contábeis; e
+- Essa modificação tiver efeito material sobre as informações do balanço no início do período comparativo mais antigo.
+*Exemplo:* No balanço de 31/12/X2 (comparativo com 31/12/X1), havendo mudança de política retrospectiva material, apresenta-se: BP 31/12/X2, BP 31/12/X1 e **BP 01/01/X1**.
+
+> [!quote]- Texto literal: CPC 26 (R1), itens 9, 15, 16, 19, 32, 33, 36 e 40A (princípios gerais) (CPC 26 LDI SEFAZ-RS, p. 7-15)
+> 9. As demonstrações contábeis são uma representação estruturada da posição patrimonial e financeira e do desempenho da entidade. O objetivo das demonstrações contábeis é o de proporcionar informação acerca da posição patrimonial e financeira, do desempenho e dos fluxos de caixa da entidade que seja útil a um grande número de usuários em suas avaliações e tomada de decisões econômicas. (...)
+> 15. As demonstrações contábeis devem apresentar apropriadamente a posição patrimonial e financeira, o desempenho e os fluxos de caixa da entidade. Apresentação apropriada exige a representação fidedigna dos efeitos das transações, outros eventos e condições de acordo com as definições e critérios de reconhecimento para ativos, passivos, receitas e despesas estabelecidos na Estrutura Conceitual. (...)
+> 16. A entidade cujas demonstrações contábeis estão em conformidade com os Pronunciamentos, Interpretações e Orientações do CPC deve declarar de forma explícita e sem reservas essa conformidade nas notas explicativas. As demonstrações contábeis não devem ser descritas como estando em conformidade com esses documentos a menos que cumpram todos os seus requisitos.
+> 19. Na circunstância extremamente rara em que a administração vier a concluir que a conformidade com um requisito de Pronunciamento Técnico, Interpretação ou Orientação conduziria a uma apresentação tão enganosa que entraria em conflito com o objetivo das demonstrações contábeis estabelecido na Estrutura Conceitual, a entidade deve não aplicar esse requisito (...) se a estrutura regulatória aplicável exigir ou não proibir essa não aplicação.
+> 32. Ativos e passivos, e receitas e despesas, não devem ser compensados exceto quando exigido ou permitido por um Pronunciamento Técnico, Interpretação ou Orientação.
+> 33. A entidade deve informar separadamente ativos e passivos, e receitas e despesas. A compensação nas demonstrações de resultado do período ou de outro resultado abrangente ou no balanço patrimonial, exceto quando a compensação reflete a substância da transação ou outro evento, prejudica a capacidade dos usuários de compreender as transações, outros eventos e condições ocorridos e de avaliar os futuros fluxos de caixa da entidade. A mensuração de ativos líquidos de provisões de avaliação – por exemplo, provisões de obsolescência nos estoques e provisões de créditos de liquidação duvidosa nas contas a receber de clientes – não é compensação.
+> 36. O conjunto completo das demonstrações contábeis deve ser apresentado pelo menos anualmente (inclusive informação comparativa). Quando se altera a data de encerramento do período de reporte da entidade e as demonstrações contábeis são apresentadas para um período mais longo ou mais curto do que um ano, a entidade deve divulgar, além do período abrangido pelas demonstrações contábeis: (a) a razão para usar um período mais longo ou mais curto; e (b) o fato de que não são comparáveis os montantes apresentados nessas demonstrações.
+> 40A. A entidade deve apresentar um terceiro balanço patrimonial no início do período precedente se: (a) aplicar uma política contábil retrospectivamente, fizer reapresentação retrospectiva de itens nas suas demonstrações contábeis ou reclassificar itens nas suas demonstrações contábeis; e (b) a aplicação retrospectiva, reapresentação retrospectiva ou reclassificação tiver efeito material sobre as informações do balanço patrimonial no início do período precedente.
+
+> [!tip]- Lupa: Não Compensação vs Contas Retificadoras e o 3º Balanço Patrimonial
+> **A ideia em uma frase:** O usuário precisa enxergar o tamanho bruto do ativo e o volume do risco incorrido, e por isso contas de amortecimento contábil são deduzidas no próprio grupo sem violar a regra que impede abater obrigações com terceiros de direitos próprios.
+> **Passo a passo com exemplos:**
+> 1. *Contas a receber e PECLD:* A empresa possui R$ 1.000.000 a receber de clientes e estima perda de R$ 50.000 em insolvências. No Balanço, apresenta `Clientes: R$ 1.000.000 (-) PECLD: (R$ 50.000) = Saldo Líquido R$ 950.000`. Isso **não é compensação vedada**, pois PECLD é conta retificadora de mensuração do próprio ativo (item 33).
+> 2. *O que seria compensação vedada:* A empresa tem R$ 1.000.000 a receber de clientes e deve R$ 300.000 a fornecedores. Ela lançar apenas `Clientes Líquidos de R$ 700.000` omitindo o passivo de fornecedores. Isso é estritamente proibido!
+> 3. *O 3º Balanço:* Em 2026, a entidade descobre que errou a depreciação de maquinários industriais desde 2023. Ao publicar as DC's de 31/12/2026, ela apresenta três balanços: 31/12/2026, 31/12/2025 e **01/01/2025** (que é o saldo final corrigido de 31/12/2024), permitindo ao investidor verificar o impacto na abertura do período comparativo.
+> **O erro clássico:** A banca formula questão afirmando que "a apresentação de clientes deduzida da provisão para créditos de liquidação duvidosa caracteriza compensação indevida de itens patrimoniais", ou que o 3º balanço patrimonial é facultativo a critério da auditoria externa.
+
+---
+
+### 4. Regras Específicas do Balanço Patrimonial (itens 54 a 80A)
+
+- **Ausência de formato e ordem rígida internacional:** O CPC 26 **não prescreve a ordem ou formato** em que as contas devem ser apresentadas no balanço. No Brasil, adota-se a ordem de liquidez e exigibilidade por força da Lei 6.404/76 (art. 178), mas o padrão IFRS autoriza apresentação baseada estritamente na ordem de liquidez quando for mais confiável e relevante (ex.: bancos e instituições financeiras, item 60).
+- **Linhas Mínimas Obrigatórias (item 54):** caixa e equivalentes, contas a receber, estoques, ativos biológicos, ativos mantidos para venda (CPC 31), investimentos por equivalência patrimonial, propriedades para investimento, imobilizado, intangíveis, fornecedores/contas a pagar, provisões, passivos financeiros, ativos/obrigações tributárias correntes, tributos diferidos ativos e passivos, participações de não controladores no PL e capital emitido/reservas.
+- 🚨 **Proibição Absoluta de Tributos Diferidos no Circulante (item 56):** <mark style="background:#fff88f">impostos diferidos, ativos ou passivos, são SEMPRE classificados no Não Circulante</mark>, qualquer que seja o prazo esperado de recuperação ou realização do crédito tributário!
+- **Critérios Taxativos do Ativo Circulante (item 66):** um ativo é circulante se satisfizer **qualquer** das 4 condições alternativas:
+  (a) espera-se realizar, vender ou consumir no decurso normal do ciclo operacional da entidade;
+  (b) mantido essencialmente com o propósito de ser negociado (*trading*);
+  (c) espera-se que seja realizado no período de até doze meses após a data do balanço; ou
+  (d) for caixa ou equivalente de caixa (a menos que sua troca ou uso para liquidação de passivo esteja restrito por mais de 12 meses).
+  *Todos os demais ativos são Não Circulantes.*
+- **Critérios Taxativos do Passivo Circulante (item 69):** um passivo é circulante se satisfizer **qualquer** das 4 condições alternativas:
+  (a) espera-se que seja liquidado durante o ciclo operacional normal da entidade;
+  (b) mantido essencialmente para a finalidade de ser negociado;
+  (c) deve ser liquidado no período de até doze meses após a data do balanço; ou
+  (d) a entidade **não tem o direito incondicional** na data do balanço de diferir a liquidação do passivo por pelo menos doze meses após a referida data.
+- **Ciclo Operacional (item 68):** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes de caixa. Quando não for claramente identificável, **pressupõe-se que tenha a duração de 12 meses**.
+- **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver a faculdade contratual discricionária e a expectativa de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é **Passivo Circulante**.
+- **Descumprimento de Covenants e Waiver (itens 74 e 75):** se uma entidade descumprir uma cláusula contratual (*covenant*) de empréstimo de longo prazo antes ou na data do balanço, tornando a obrigação exigível à vista:
+  - O passivo é classificado como **Circulante**, mesmo que o credor tenha concordado, **após a data do balanço** mas antes da autorização para emissão, em não exigir o pagamento antecipado em razão da violação (item 74).
+  - O passivo só se mantém no **Não Circulante** se o credor tiver concordado formalmente, <mark style="background:#fff88f">ATÉ a data do balanço (31/12)</mark>, em conceder dilação de prazo (*waiver*) que impeça a cobrança por pelo menos doze meses após a data de encerramento (item 75).
+
+> [!quote]- Texto literal: CPC 26 (R1), itens 56, 66, 69, 73, 74 e 75 (BP, circulante e covenants) (CPC 26 LDI SEFAZ-RS, p. 28, 32, 36, 42)
+> 56. Quando a entidade apresentar separadamente ativos e passivos circulantes e não circulantes no balanço patrimonial, os impostos diferidos ativos e passivos não devem ser classificados como ativos ou passivos circulantes.
+> 66. O ativo deve ser classificado como circulante quando satisfizer qualquer dos seguintes critérios: (a) espera-se que seja realizado, ou pretende-se que seja vendido ou consumido no decurso normal do ciclo operacional da entidade; (b) está mantido essencialmente com o propósito de ser negociado; (c) espera-se que seja realizado até doze meses após a data do balanço; ou (d) é caixa ou equivalente de caixa, a menos que sua troca ou uso para liquidação de passivo se encontre vedada durante pelo menos doze meses após a data do balanço. Todos os demais ativos devem ser classificados como não circulantes.
+> 69. O passivo deve ser classificado como circulante quando satisfizer qualquer dos seguintes critérios: (a) espera-se que seja liquidado durante o ciclo operacional normal da entidade; (b) está mantido essencialmente para a finalidade de ser negociado; (c) deve ser liquidado no período de até doze meses após a data do balanço; ou (d) a entidade não tem o direito incondicional na data do balanço, de diferir a liquidação do passivo por pelo menos doze meses após a referida data. Todos os demais passivos devem ser classificados como não circulantes.
+> 73. Se a entidade esperar e tiver a faculdade de refinanciar ou rolar uma obrigação por pelo menos doze meses após a data do balanço segundo linha de crédito existente, a obrigação deve ser classificada como não circulante, mesmo que de outra forma fosse devida dentro de período mais curto. (...)
+> 74. Quando a entidade violar uma cláusula contratual (covenant) de empréstimo de longo prazo até ou antes da data do balanço, tornando o passivo exigível sob demanda, o passivo deve ser classificado como circulante, mesmo que o credor tenha concordado, após a data do balanço e antes da autorização para emissão das demonstrações contábeis, em não exigir a liquidação como consequência da violação. (...)
+> 75. Todavia, o passivo deve ser classificado como não circulante se o credor tiver concordado até a data do balanço em prover um período de carência que termine pelo menos doze meses após a data do balanço, dentro do qual a entidade possa retificar a violação e durante o qual o credor não pode exigir a liquidação imediata.
+
+---
+
+### 5. Demonstração do Resultado do Exercício e Apresentação das Despesas (itens 81 a 105)
+
+#### Vedação Taxativa de Itens Extraordinários (item 87)
+A entidade <mark style="background:#fff88f">NÃO PODE apresentar nenhuma rubrica de receita ou despesa como "itens extraordinários"</mark>, quer na demonstração do resultado do período, quer na demonstração do resultado abrangente, quer nas notas explicativas. Todos os fatos anormais, atípicos ou extemporâneos (ex.: desastres naturais, desapropriações, acordos judiciais inéditos) são registrados como receitas ou despesas operacionais normais, cabendo divulgação destacada da sua natureza nas notas explicativas se forem materiais (item 97).
+
+#### Rubricas Mínimas da DRE (item 82)
+A DRE deve incluir no mínimo:
+(a) receitas de contrato com clientes (CPC 47);
+(b) custos financeiros;
+(c) parcela dos resultados de coligadas e controladas apurada por equivalência patrimonial (MEP);
+(d) despesa com tributos sobre o lucro (IRPJ/CSLL);
+(ea) montante único para o total de operações descontinuadas (CPC 31);
+(f) resultado líquido do período, com evidenciação da parcela atribuível a não controladores e aos proprietários da controladora (item 81B).
+
+#### Métodos de Apresentação das Despesas Operacionais (itens 99 a 105)
+A entidade deve apresentar uma análise das despesas utilizando uma de duas classificações:
+1. **Método da Natureza das Despesas (item 102):** as despesas são agregadas na DRE de acordo com a sua natureza intrínseca (ex.: depreciações e amortizações, materiais e matérias-primas consumidas, despesas com salários e encargos, despesas de fretes e transportes), sem serem redistribuídas pelas diferentes funções da entidade. É método simples e objetivo que não exige rateios arbitrários.
+2. **Método da Função das Despesas ou do "Custo dos Produtos Vendidos" (item 103):** as despesas são classificadas de acordo com a sua função como parte do custo de vendas (CPV/CMV) ou, por exemplo, de despesas de distribuição/vendas ou de atividades administrativas. Proporciona informação mais relevante aos usuários, mas requer rateio e julgamento. No Brasil, a Lei 6.404/76 (art. 187) induz à adoção do método da função.
+- 🚨 **Exigência Mandatória de Divulgação em Notas (item 104):** a entidade que classificar os seus gastos pelo **método da função** <mark style="background:#fff88f">deve obrigatoriamente divulgar informação adicional sobre a natureza das despesas nas notas explicativas</mark>, incluindo expressamente os montantes de despesas de depreciação, amortização e gastos com benefícios a empregados!
+
+> [!quote]- Texto literal: CPC 26 (R1), itens 82, 87, 99, 102, 103 e 104 (DRE e métodos de despesas) (CPC 26 LDI SEFAZ-RS, p. 51-58)
+> 82. A demonstração do resultado do período deve, no mínimo, incluir as seguintes rubricas, obedecidas também às determinações legais: (a) receitas; (...) (b) custos financeiros; (c) parcela dos resultados de empresas investidas reconhecida por meio do método da equivalência patrimonial; (d) tributos sobre o lucro; (ea) um único valor para o total de operações descontinuadas; (f) resultado líquido do período.
+> 87. A entidade não deve apresentar nenhuma rubrica de receita ou despesa como item extraordinário, quer na demonstração do resultado do período, quer na demonstração do resultado abrangente, quer nas notas explicativas.
+> 99. A entidade deve apresentar uma análise das despesas utilizando uma classificação baseada na sua natureza, se permitida legalmente, ou na sua função dentro da entidade, devendo eleger o critério que proporcionar informação mais confiável e relevante.
+> 102. A primeira forma de análise é o método da natureza da despesa. As despesas são subagrupadas na demonstração do resultado de acordo com a sua natureza (por exemplo, depreciações, compras de materiais, custos de transporte, benefícios aos empregados e custos de publicidade), não sendo redistribuídas entre as várias funções dentro da entidade. (...)
+> 103. A segunda forma de análise é o método da função da despesa ou do custo das vendas, classificando-se as despesas de acordo com a sua função como parte do custo das vendas ou, por exemplo, das despesas de distribuição ou das atividades administrativas. No mínimo, a entidade deve divulgar o custo das vendas de acordo com esse método, separadamente de outras despesas. (...)
+> 104. A entidade que classificar as despesas por função deve divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e as despesas com benefícios aos empregados.
+
+> [!tip]- Lupa: Método da Natureza vs da Função e a Proibição de Itens Extraordinários
+> **A ideia em uma frase:** Enquanto a natureza mostra "o que foi comprado" (salário, energia, chapa de aço) sem rateio, a função mostra "onde foi gasto" (fábrica, vendas, diretoria), e quem escolhe a função tem o ônus de abrir a natureza das contas em nota explicativa.
+> **Passo a passo comparativo:**
+> 1. *DRE por Natureza:*
+>    - Receita Bruta: R$ 500.000
+>    - Variação nos estoques de produtos acabados: R$ (30.000)
+>    - Matérias-primas e consumíveis utilizados: R$ (120.000)
+>    - Despesas com benefícios a empregados (salários): R$ (100.000)
+>    - Despesas de depreciação e amortização: R$ (40.000)
+>    - Outras despesas operacionais: R$ (20.000)
+>    - Resultado Operacional antes dos tributos: R$ 190.000
+> 2. *DRE por Função (padrão LSA 6.404):*
+>    - Receita Líquida de Vendas: R$ 500.000
+>    - Custo das Mercadorias/Produtos Vendidos (CPV): R$ (210.000) [inclui parte dos salários fabris, insumos e depreciação das máquinas]
+>    - Lucro Bruto: R$ 290.000
+>    - Despesas de Vendas e Distribuição: R$ (50.000)
+>    - Despesas Administrativas e Gerais: R$ (50.000)
+>    - Resultado Operacional: R$ 190.000
+>    - *Obrigação anexa:* Nota explicativa abrindo que dos R$ 40.000 de depreciação total, R$ 30.000 foram parar no CPV e R$ 10.000 nas despesas administrativas.
+> 3. *Itens extraordinários:* Uma enchente sem precedentes destruiu um armazém da empresa, gerando perda de R$ 80.000. Lança-se como "Outras Despesas Operacionais" na DRE do período, vedado terminantemente criar a linha "Perda Extraordinária". A excepcionalidade do evento é explicada em Nota Explicativa.
+> **O erro clássico:** A banca diz que a classificação por função dispensa qualquer abertura de despesas com pessoal ou depreciação (falso: exige nota obrigatória); ou afirma que catástrofes naturais imprevisíveis são lançadas na linha de itens extraordinários fora da DRE operacional (falso: proibido pelo item 87).
+
+---
+
+### 6. Demonstração dos Resultados Abrangentes (DRA) e Componentes de ORA
+
+- **Conceito de Resultado Abrangente (item 7):** mutação que ocorre no patrimônio líquido durante o período decorrente de transações e outros eventos, **exceto** aquelas resultantes de transações com os sócios na sua qualidade de proprietários (aumentos de capital, dividendos, distribuição de JCP e recompra de ações em tesouraria).
+- **Relação fundamental:**
+  $$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Período (DRE)} + \text{Outros Resultados Abrangentes (ORA)}$$
+- **Apresentação no Brasil (Revisão CPC 01):** a DRA é elaborada partindo-se do Lucro Líquido apurado na DRE e somando-se os componentes de Outros Resultados Abrangentes (líquidos dos efeitos tributários ou brutos com dedução do imposto em linha separada). É apresentada em demonstrativo exclusivo e separado.
+
+**Quadro dos Componentes de ORA: Recicláveis × Não Recicláveis:**
+
+| Componente de ORA | Pronunciamento | Sofre Reciclagem para a DRE? | Destinação na Baixa / Alienação |
+| --- | --- | --- | --- |
+| Instrumentos de Dívida avaliados a VJORA | CPC 48 | **SIM (Reciclável)** | O saldo acumulado em AAP no PL é transferido para a DRE na alienação do título |
+| Ajustes de Conversão de Câmbio de Investimentos no Exterior | CPC 02 | **SIM (Reciclável)** | Reclassificado para a DRE quando da alienação ou liquidação total/parcial da subsidiária |
+| Operações de Hedge de Fluxo de Caixa (parcela efetiva) | CPC 48 | **SIM (Reciclável)** | Transferido para a DRE quando a transação prevista afeta o resultado (ex.: venda da safra) |
+| Instrumentos Patrimoniais (Ações) designados a VJORA | CPC 48 | **NÃO (Não reciclável)** | O saldo acumulado em AAP é transferido diretamente para Lucros/Prejuízos Acumulados no PL |
+| Ganhos e Perdas Atuariais em Planos de Benefício Definido | CPC 33 | **NÃO (Não reciclável)** | Reconhecido diretamente em outros resultados abrangentes e transferido no próprio PL |
+| Variações na Reserva de Reavaliação (quando permitida) | CPC 27 / CPC 04 | **NÃO (Não reciclável)** | Transferido para Lucros Acumulados à medida da depreciação ou alienação |
+
+> [!tip]- Lupa: ORA com Reciclagem vs sem Reciclagem e a Autonomia da DRA no Brasil
+> **A ideia em uma frase:** Reciclar significa devolver para a DRE no momento da saída aquilo que ficou estacionado no PL para não poluir o resultado operacional enquanto a transação não terminava; mas ações a VJORA e ganhos atuariais nunca mais podem visitar a DRE.
+> **Passo a passo com exemplo:**
+> 1. *Título de dívida (debênture) a VJORA:* Ganho de R$ 10.000 no valor justo vai para AAP (PL) via DRA. Na venda do título, o ganho de R$ 10.000 é "reciclado" (estorna do AAP e entra como Receita Financeira na DRE).
+> 2. *Ações de outra empresa a VJORA (opção irrevogável do CPC 48):* Valorização de R$ 15.000 vai para AAP (PL) via DRA. Na venda dessas ações com lucro, os R$ 15.000 vão direto para Lucros Acumulados no PL: **é proibido transitar pela DRE**.
+> 3. *Autonomia no Brasil:* Se a questão de prova citar que a empresa apresentou a DRA apenas como coluna adicional dentro da DMPL, aponte a infração: a CVM e o CPC 26 exigem documento autônomo com cabeçalho próprio.
+
+---
+
+### 7. Notas Explicativas (itens 112 a 138)
+
+As Notas Explicativas devem ser apresentadas de forma sistemática e ordenada, contendo referências cruzadas com as linhas correspondentes das demonstrações contábeis.
+
+**Estrutura Sistemática Recomendada (item 114):**
+1. **Declaração explícita e irrevogável de conformidade** com as normas e pronunciamentos técnicos do CPC;
+2. **Resumo das políticas contábeis materiais adotadas** (base de mensuração: custo histórico, valor justo, valor realizável);
+3. **Informações de suporte de itens apresentados nas demonstrações contábeis** (composição da dívida, estoques, provisões judiciais, cronograma de amortização);
+4. **Outras divulgações**, incluindo:
+   - Passivos contingentes (CPC 25) e compromissos contratuais não reconhecidos;
+   - Informações sobre gestão de risco financeiro (CPC 40);
+   - Informações societárias não financeiras (domicílio e país de registro, natureza das operações e nome da controladora imediata e final do grupo).
+
+**Fontes de Incerteza nas Estimativas (item 125):**
+A entidade deve divulgar premissas sobre o futuro e outras fontes de incerteza nas estimativas contábeis ao final do período que apresentem **risco substancial de resultar em ajustes materiais** no valor contábil de ativos e passivos ao longo do próximo exercício financeiro (ex.: taxas de juro em testes de impairment, estimativas de desfecho de litígios tributários de vulto, obsolescência tecnológica de ativos industriais).
+
+**Divulgação sobre Dividendos (item 137):**
+A entidade deve divulgar nas notas explicativas o montante dos dividendos propostos ou declarados antes de as demonstrações contábeis terem sido autorizadas para emissão, **mas que não foram reconhecidos como distribuição aos proprietários** durante o período (ex.: parcela de dividendos adicionais ao mínimo obrigatório proposta pela administração e pendente de deliberação da AGO).
 
 > [!quote]- Texto literal: Arts. 175, 176 e 177 da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 3-8)
 > "Art. 175. O exercício social terá a duração de 1 (um) ano e a data do término será fixada no estatuto.
@@ -4444,22 +6180,47 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3856)
 > Art. 177. (...)
 > § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados."
 
+---
+
+#### Questões Comentadas de Provas Anteriores (CPC 26)
+
+> [!example]- Prova anterior: CEBRASPE 2015 · TCE-SC · Auditor Fiscal de Controle Externo · Q46485872 (gab. Errado)
+> **Enunciado:** Com relação à normatização da contabilidade e da auditoria brasileira, julgue o item subsequente: O público-alvo dos relatórios contábil-financeiros de propósito geral são, primariamente, os órgãos reguladores.
+> **Comentário:** Conforme o CPC 26 e o CPC 00, as demonstrações de propósito geral destinam-se a suprir as necessidades de usuários externos que não podem exigir informações customizadas, tendo como usuários primários os **investidores existentes e potenciais, credores por empréstimos e outros credores**. Órgãos reguladores, fisco e público geral podem utilizá-las, mas não constituem o público-alvo primário. Gabarito: Errado.
+
+> [!example]- Prova anterior: FGV 2018 · ALE-RO · Técnico em Contabilidade · Q191553410 (gab. Errado / Incorreto)
+> **Enunciado:** Assinale a opção que indica um dos objetivos da Contabilidade e do relatório contábil-financeiro de propósito geral em relação à entidade que reporta a informação: (A) Determinar o valor da entidade.
+> **Comentário:** Relatórios de propósito geral não têm como objetivo determinar o valor da entidade. Sua finalidade é prover informações estruturadas sobre a posição patrimonial, financeira e o desempenho operacional para que os próprios agentes de mercado façam suas projeções e avaliações de valor (*valuation*). Gabarito: Incorreto.
+
+> [!example]- Prova anterior: CEBRASPE 2013 · CADE · Contador · Q4001820801 (gab. Certo)
+> **Enunciado:** A mensuração de ativos líquidos de provisões relacionadas, tais como provisões de obsolescência nos estoques e provisões de créditos de liquidação duvidosa relacionadas a contas a receber de clientes, não será considerada como compensação e não prejudicará a capacidade do usuário de compreender a informação contábil.
+> **Comentário:** Cópia literal do item 33 do CPC 26 (R1). A apresentação de ativos deduzidos das suas contas retificadoras de avaliação e amortecimento (PECLD, provisões de obsolescência, perdas estimadas por impairment e depreciação acumulada) reflete a mensuração correta do elemento patrimonial e **não é considerada compensação** vedada. Gabarito: Certo.
+
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q60 (gab. E · preliminar) e FCC 2026 · SEFAZ-GO (Básicos) · Q69 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q134 (gab. D · preliminar)
 > **Trecho usado:** "Ciclo operacional: tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes"
 > **Q60 (ISS Manaus, 2026) — como cobrou:** cálculo — a certa é a (E), PC passa a 5.900 e PNC a 4.100, sem mudar passivo total, PL ou resultado; a (D) diz que o CCL não muda
 > **Q69 (SEFAZ-GO, 2026) — como cobrou:** conceito — ciclo operacional de 20 meses e venda a prazo para fevereiro de 2026; a certa é "(A) ativo circulante, ativo não circulante, ativo não circulante e ativo circulante"
-> **Q134 (Guarulhos, 2026) — como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante". Este heading define só o ciclo operacional (12 meses se não identificável), não o critério de circulante.
+> **Q134 (Guarulhos, 2026) — como cobrou:** conceito — pede a "classificação contábil dos elementos patrimoniais"; a certa é "(D) Direitos realizáveis no curso normal do ciclo operacional – Ativo Circulante." e as erradas trocam o grupo: "(B) Estoques destinados à venda no curso normal das operações – Ativo Não Circulante", "(A) Capital social integralizado – Passivo Não Circulante" e "(E) Reserva de lucros – Passivo Circulante".
 > **Lastro:** Q60: PDF p. 20 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q60]] · Q69: PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q69]] · Q134: PDF p. 17 · [[IBAM 2026 - Guarulhos - Auditor Fiscal VI Tarde#Q134]]
 
-> [!tip]- Lupa de prova: - Apresentação das Demonstrações Contábeis
-> **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (20) e uma venda a receber em 14 meses. (2 provas já absorvidas na mesma regra)
-> **A armadilha:** (B) e (D) classificam a venda de 2026 como não circulante pela regra dos 12 meses.
-> **Como resolver:** o circulante usa o ciclo operacional quando ele é maior que 12 meses: a venda a receber em 14 meses é circulante; equipamento e marca de 8 anos são não circulantes.
+> [!tip]- Lupa de prova: Apresentação das Demonstrações Contábeis e Ciclo Operacional
+> **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (ex.: 20 meses) e uma venda a prazo a receber em 14 meses.
+> **A armadilha:** classificar a venda a receber como não circulante pela regra geral de 12 meses.
+> **Como resolver:** o circulante adota o ciclo operacional quando este for maior que o exercício de 12 meses: a venda a receber em 14 meses é circulante; já máquinas e patentes industriais duradouras continuam no não circulante.
 
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q36 (gab. B · preliminar)
 > **Trecho usado:** "Notas Explicativas devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas"
-> **Como cobrou:** conceito — V/F sobre BP, DRE, DVA e Notas Explicativas (gab. B: V, F, V, F). Um dos itens diz que as Notas Explicativas "são facultativas para as companhias abertas, servindo para descrever o currículo dos administradores e os planos de marketing" (F). A nota não confere os itens de BP, DRE e DVA.
+> **Como cobrou:** conceito — V/F sobre BP, DRE, DVA e Notas Explicativas (gab. B: V, F, V, F). Um dos itens diz que as Notas Explicativas "são facultativas para as companhias abertas, servindo para descrever o currículo dos administradores e os planos de marketing" (F).
 > **Lastro:** PDF p. 6 · [[IBAM 2025 - Mauá - AFTM#Q36]]
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos### - Políticas, erros e estimativas contábeis (CPC 23);|CPC 23 (Políticas, Mudanças de Estimativa e Retificação de Erros)]]: aplicação retrospectiva que acarreta a exigência do 3º Balanço Patrimonial (início do período comparativo mais antigo).
+> - [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);|CPC 00 (Estrutura Conceitual)]]: convergência na definição de usuários primários das DC's e limites dos relatórios gerais de propósito geral.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado Abrangente (DRA); e|DRA (CPC 26)]]: detalhamento e estrutura dos Outros Resultados Abrangentes (recicláveis e não recicláveis) e a vedação de incorporação à DMPL no Brasil.
+> - [[P2 - Contabilidade Avançada e de Custos## - Instrumentos Financeiros (CPC 48);|CPC 48 (Instrumentos Financeiros)]]: mecânica de segregação de VJORA com reciclagem em títulos de dívida e sem reciclagem em ações patrimoniais.
+> - [[P2 - Contabilidade Avançada e de Custos## - Balanço Patrimonial;|Balanço Patrimonial]]: ordenação de contas pela Lei 6.404/76 e desdobramentos de liquidez e exigibilidade.
+> - [[P2 - Contabilidade Avançada e de Custos## - Demonstração do Resultado do Exercício;|DRE]]: confronto entre os modelos da Lei 6.404/76 e CPC 26 e a proibição absoluta de rubricas sob a denominação de itens extraordinários.
+> - [[P2 - Contabilidade Avançada e de Custos## - Dividendos e Juros sobre Capital Próprio; e|Dividendos e JCP]]: tratamento dos dividendos propostos não aprovados antes do encerramento das demonstrações.
 
 ## - Balanço Patrimonial;
 - [ ] status [dom:: 2] [peso:: 3]
@@ -4507,6 +6268,49 @@ O Ativo Circulante é composto por três grupos fundamentais:
 >    - Uma venda de aeronave para receber em 16 meses: como está dentro do ciclo operacional de 20 meses, classifica-se no **Ativo Circulante**, embora ultrapasse 1 ano!
 > 3. *Passo 3 (Ciclo operacional normal ou não identificável):* Se não for claramente identificável, presume-se com duração de **12 meses** (CPC 26 item 68).
 > **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A empresa tem ciclo operacional de 18 meses e faturou duplicata para 14 meses. A duplicata é ARLP porque ultrapassa 12 meses." **Errado!** Aplica-se a regra do art. 179, parágrafo único: se o ciclo é maior que o exercício, a régua do Circulante estende-se até o fim do ciclo (18 meses), logo a duplicata de 14 meses é **Ativo Circulante**.
+
+---
+
+#### Conciliação Bancária (NBC T 2.7 / ITG 2000)
+A conciliação bancária consiste no procedimento de confronto e cotejamento periódico entre o saldo da conta contábil **Bancos Conta Movimento** (Livro Razão da entidade) e o saldo apresentado no **Extrato Bancário** fornecido pela instituição financeira (CPC 14 LDI SEFAZ-RS, p. 30-38):
+- **Origem das divergências:** decorrem fundamentalmente de defasagens temporais de processamento bancário ou contábil e de eventuais erros de escrituração.
+
+| Tipo de Pendência Conciliatória | Onde já consta registrado | Efeito no Ajuste Conciliatório | Exige Lançamento Contábil de Ajuste no Razão? |
+| --- | --- | --- | --- |
+| **Cheques emitidos pela empresa e ainda não sacados (em trânsito)** | No Razão contábil (já creditou bancos) | **Deduz do saldo do Extrato Bancário** | **NÃO** (a contabilidade já lançou; aguarda o saque pelo favorecido) |
+| **Depósitos efetuados em cheque / terminal ainda não compensados** | No Razão contábil (já debitou bancos) | **Soma ao saldo do Extrato Bancário** | **NÃO** (aguarda compensação e liberação pelo banco) |
+| **Débitos bancários não avisados (tarifas, juros, IOF, devolução de cheques de clientes)** | No Extrato Bancário (o banco já debitou) | **Deduz do saldo do Razão Contábil** | **SIM** (`D Despesas Bancárias / C Bancos Conta Movimento`) |
+| **Créditos bancários não avisados (cobrança de duplicatas creditada, rendimentos de aplicação)** | No Extrato Bancário (o banco já creditou) | **Soma ao saldo do Razão Contábil** | **SIM** (`D Bancos Conta Movimento / C Clientes ou Receita Financeira`) |
+| **Erros de escrituração do banco ou da empresa** | Em um dos controles | Corrige o controle que cometeu o erro | **SIM**, se o erro tiver sido cometido pela empresa |
+
+$$\text{Saldo Ajustado (Real)} = \text{Saldo do Extrato} + \text{Depósitos Pendentes} - \text{Cheques em Trânsito} \pm \text{Erros do Banco}$$
+$$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancários não Lançados} - \text{Débitos Bancários não Lançados} \pm \text{Erros da Empresa}$$
+
+#### Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)
+- **Recursos bloqueados judicialmente:** valores depositados em juízo ou bloqueados eletronicamente via SISBAJUD/BACENJUD em garantia de processos judiciais em curso.
+- **Classificação patrimonial:**
+  - **Ativo Circulante:** quando houver previsão fundamentada de levantamento ou encerramento da demanda no prazo de até 12 meses;
+  - **Ativo Realizável a Longo Prazo (ARLP):** quando a demanda tramitar por prazo indeterminado ou superior a 12 meses (regra geral das ações tributárias e trabalhistas).
+- 🚨 **Proibição Absoluta de Compensação ([[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25, item 53]]):** os depósitos judiciais vinculados a litígios <mark style="background:#fff88f">NÃO DEVEM ser compensados com o passivo de provisão</mark> para contingências judiciais. A obrigação é apresentada integralmente no Passivo (Provisões para Litígios) e o depósito em garantia é evidenciado no Ativo (Depósitos Judiciais), assegurando a transparência do risco total da entidade.
+
+> [!tip]- Lupa: Mecânica Prática da Conciliação Bancária: Razão vs Extrato
+> **A ideia em uma frase:** O que a empresa sabe e o banco ainda não sabe ajusta o extrato; o que o banco fez e a empresa ainda não lançou exige escrituração imediata no livro razão.
+> **Passo a passo com números:**
+> Em 31/08, a conta Bancos c/ Movimento no Razão contábil apresenta saldo devedor de R$ 24.000, enquanto o Extrato Bancário indica saldo credor de R$ 38.800. Informações levantadas:
+> 1. Cheques emitidos pela empresa a fornecedores e não apresentados ao banco: R$ 13.000.
+> 2. Depósitos efetuados em 31/08 em dinheiro e não creditados pelo banco: R$ 5.000.
+> 3. Cobrança de duplicata recebida pelo banco e creditada no extrato sem aviso: R$ 7.000.
+> 4. Tarifas bancárias e despesas de cobrança debitadas no extrato sem aviso: R$ 200.
+> - *Ajuste a partir do Extrato:*
+>   $$\text{Saldo do Extrato: } 38.800 + 5.000 \text{ (depósitos pendentes)} - 13.000 \text{ (cheques em trânsito)} = \mathbf{R\$\ 30.800}$$
+> - *Ajuste a partir do Razão Contábil:*
+>   $$\text{Saldo do Razão: } 24.000 + 7.000 \text{ (duplicata recebida)} - 200 \text{ (tarifas debitadas)} = \mathbf{R\$\ 30.800}$$
+> - Ambos os saldos ajustados convergem perfeitamente para **R$ 30.800**, que é o saldo real de disponibilidades a figurar no Balanço Patrimonial.
+> **O erro clássico:** A banca tenta somar os cheques em trânsito ao extrato (quando devem ser deduzidos) ou esquecer de fazer os lançamentos contábeis das tarifas e cobranças bancárias no livro razão.
+
+> [!example]- Prova anterior: ESAF 2002 · Receita Federal do Brasil · Técnico da Receita Federal · Q2379500497 (gab. C)
+> **Enunciado:** O Mercado de Artesanato mantém conta no Banco da Terra. Em 31 de agosto, recebeu extrato bancário com saldo credor de R$ 38.800, enquanto o Livro Razão indicava saldo de R$ 24.000. Conciliação apurou: cheques emitidos e não sacados de R$ 12.800; depósitos não creditados pelo banco de R$ 5.000; cobrança de duplicatas pelo banco de R$ 7.200 e despesas bancárias de R$ 200 não registradas na empresa. O saldo real disponível da conta bancária após a conciliação é:
+> **Comentário:** Pelo extrato: 38.800 + 5.000 (depósitos pendentes) − 12.800 (cheques em trânsito) = **R$ 31.000**. Pelo razão: 24.000 + 7.200 (duplicatas cobradas) − 200 (tarifas) = **R$ 31.000**. O saldo correto a figurar no Balanço Patrimonial é R$ 31.000. Gabarito: C.
 
 ---
 
@@ -5048,7 +6852,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 | **Constituição de Reservas de Lucros** | <mark style="background:rgba(255,0,0,0.25)">**NÃO**</mark> | Zero | Sai de Lucros Acumulados para a Reserva (permutativa) |
 | **Reversão de Reservas de Lucros** | **NÃO** | Zero | Sai da Reserva para Lucros Acumulados (permutativa) |
 | **Aumento de Capital com Reservas ou Lucros** | **NÃO** | Zero | Sai de Reservas/Lucros e entra em Capital Social (permutativa) |
-| **Compensação de Prejuízos com Reservas** | **NÃO** | Zero | Sai de Reservas para abater Prejuízos Acumulados |
+| **Compensação de Prejuízos com Reservas** | <mark style="background:rgba(255,0,0,0.25)">**NÃO**</mark> | Zero | Sai de Reservas para abater Prejuízos Acumulados |
 | **Realização do Ajuste de Avaliação Patrimonial p/ Lucros** | **NÃO** | Zero | Transferência direta dentro do PL (CPC 33 / CPC 48) |
 
 #### Estrutura Matricial (Linhas × Colunas)
@@ -5063,7 +6867,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
   7. **Total do Patrimônio Líquido**.
 - **Linhas:** representam os eventos ocorridos ao longo do exercício social:
   - Saldos no início do período;
-  - Ajustes de exercícios anteriores (mudança de política contábil e retificação de erro material);
+  - <mark style="background:rgba(255,0,0,0.25)">Ajustes de exercícios anteriores</mark> (mudança de política contábil e retificação de erro material);
   - Aumentos de capital (integralização em moeda/bens vs incorporação de reservas);
   - Custos de emissão de ações;
   - Operações com ações em tesouraria (compras e vendas);

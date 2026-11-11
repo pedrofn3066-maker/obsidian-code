@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 11/11
+
+> [!question]- 11/11/2026 · Reforma Tributária · Ressarcimento: Selic mensal mais 1% no mês do pagamento (P4 da /slot S5, chute, reincidente)
+> **Explicação do Tutor:**
+> Pagou no prazo, mas ==a partir do 2º mês== seguinte ao pedido: ==Selic acumulada mensalmente + 1% no mês do pagamento==. Só quando o Fisco ==perde o prazo== é que a ==Selic vira diária==, contada ==desde o início do prazo de apreciação==. Simples, MEI ou quem deixa de ser contribuinte: prazos ==suspensos até 5 anos==, sem essa correção.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Certo | Troca da banca |
+> > | --- | --- | --- |
+> > | início | pagamento a partir do 2º mês seguinte ao pedido | desde a data do pedido |
+> > | acréscimo | + 1% no mês do pagamento | sem acréscimo / + 2% |
+> > | prazo descumprido | Selic diária desde o início do prazo | Selic mensal |
+>
+> > [!info] 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Ressarcimento: prazos (art. 39, §§ 3º a 11)]]
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Reforma Tributária · Split simplificado é opcional (R8 da /revisao, 3ª vez)

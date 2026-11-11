@@ -32,6 +32,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 >   * **Assunto:** Lei 13.036: exclusão do diferido vale para ME e EPP; só as taxas da Junta são da microempresa (aula L4).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
+* **Assunto:** Divulgação de devedores (Lei 6.537/73, art. 13): exige crédito inscrito em Dívida Ativa, exceto parcelado; marquei crédito apenas vencido (aula 7).
+  * **Ação:** Salvo em Claude - P2 - Legislação Tributária Estadual (RS) (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Macro Economia|P1 - Macro Economia]]
 >   * **Assunto:** IS-LM: gasto público desloca a IS (não a LM), renda e juros sobem (lote CD1 da /caderno, 1 erro).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
@@ -59,9 +61,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
 >   * **Assunto:** Expectativas racionais × OA de Lucas: agentes usam toda a informação; só o não antecipado move o produto (lote 8 da /aula, 1 erro, reincidente).
 >   * **Ação:** Salvo em Claude - P1 - Macro Economia (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Ressarcimento: saldo credor corrigido pela Selic mensal mais 1% no mês do pagamento (P4 da /slot S5, chute).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** DMPL: reserva de lucros não altera o total do PL, só muda de conta (aula de DMPL, item 1, 5ª vez).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** DMPL: ajuste retrospectivo de política vai aos ajustes de exercícios anteriores, não à DRE (aula de DMPL, item 2, intermediário).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** DMPL: absorver prejuízo com reserva de lucros não altera o total do PL (aula de DMPL, item 3, de chute).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
 
 > [!calendar]- 📅 10/11/2026 (Clique para expandir)

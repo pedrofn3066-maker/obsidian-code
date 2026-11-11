@@ -3,14 +3,14 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 10.399829440646702
+    "scroll": 6.677753411688605
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 15.615384615384615
+    "scroll": 83.93950822288424
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -19,9 +19,10 @@
       "item-1-28",
       "item-1-44",
       "item-1-79",
-      "item-2-8"
+      "item-2-8",
+      "item-2-45"
     ],
-    "scroll": 130.92727272727274
+    "scroll": 3359.415134803922
   },
   "Questoes/Provas/IBAM 2026 - Guarulhos - Agente de Fiscalização G.md": {
     "expandedKeys": [],
@@ -29,7 +30,7 @@
   },
   "Painel/Hoje.md": {
     "expandedKeys": [],
-    "scroll": 31.07705279478093,
+    "scroll": 0.6639061289385331,
     "cursor": {
       "from": {
         "line": 3,
@@ -79,9 +80,10 @@
     "expandedKeys": [
       "item-1-0",
       "item-1-2",
-      "item-1-4"
+      "item-1-80",
+      "item-1-85"
     ],
-    "scroll": 1.6534181240063592
+    "scroll": 10834.535845588236
   },
   "MATERIAS/P1 - Direito Empresarial.md": {
     "scroll": 891.652380952381,
@@ -128,5 +130,38 @@
   },
   "Agenda.md": {
     "expandedKeys": []
+  },
+  "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 52.73432078986122
+  },
+  "MATERIAS/MOC - Contabilidades.md": {
+    "expandedKeys": [
+      "item-1-0"
+    ],
+    "scroll": 118.93591538915095
+  },
+  "MATERIAS/P1 - Direito Financeiro.md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-4",
+      "item-1-3",
+      "item-2-8",
+      "item-3-10"
+    ],
+    "scroll": 145.55110891241776
+  },
+  "Excalidraw/Direito Tributário/Direito Tributário.md": {
+    "expandedKeys": []
+  },
+  "Erradas/ERRO P2 - Legislação Tributária Estadual (RS).md": {
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-2"
+    ],
+    "scroll": 25.936977687026516
   }
 }
